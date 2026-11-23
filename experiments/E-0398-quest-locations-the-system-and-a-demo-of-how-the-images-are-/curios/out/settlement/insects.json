@@ -1,0 +1,386 @@
+{
+ "locationType": "Settlement",
+ "enemy": "Insects",
+ "location": "The hive village",
+ "curios": [
+  {
+   "name": "Well bucket of coins",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "an old wooden well bucket lying on its side, dry insect husks and tarnished coins spilling from it, grey web strands over it",
+   "opened": "the same bucket set upright and empty, the husks swept aside",
+   "skills": [
+    "Nature",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Box in a webbed rocking chair",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden rocking chair wrapped thick in grey web, a sealed iron-bound coffer cocooned on its seat",
+   "opened": "the same rocking chair with the web cut open, its seat empty",
+   "skills": [
+    "Survival",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Man silked to the pump",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad muscular bare-chested man sitting against a cast-iron village pump, wound to it from chest to knees in thick grey silk, head lolling, his face hidden by his hair",
+   "opened": "the same village pump with cut grey silk hanging off it, nobody there",
+   "skills": [
+    "Melee",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Thatcher who stayed",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad muscular bare-chested man sitting on a log with a smoking clay pot beside him, a bundle of thatching reed at his feet, his face shadowed under a straw hat",
+   "opened": "the same log with the clay pot gone cold and the straw hat left on it, nobody there",
+   "skills": [
+    "Negotiation",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Hive-feeder at the trough",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit curvy woman in a homespun dress with a laced bodice kneeling at a low wooden trough, pouring a bucket of honey-water into it, her hair hanging over her face",
+   "opened": "the same woman kneeling by the trough with her hands tied behind her back, the bucket tipped over beside her",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Shed spider skin",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "the shed, empty grey skin of a giant spider as big as a cart, lying crumpled with its hairy legs folded",
+   "opened": "the same crumpled spider skin with long strips cut out of its back",
+   "skills": [
+    "Tailoring",
+    "Nature",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Webbed apple barrels",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "medium",
+   "look": "three apple barrels bound together in grey web, red apples showing through the silk at their tops",
+   "opened": "the same three barrels cut free of the web, empty",
+   "skills": [
+    "Cooking",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Webbed blanket chest",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a painted wooden blanket chest on feet webbed shut, an embroidered shawl and a silver brooch caught in the web on its lid",
+   "opened": "the same blanket chest with the web cut away and its lid open, empty",
+   "skills": [
+    "Tailoring",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Healer in a veiled hat",
+   "holds": [
+    "healing"
+   ],
+   "type": "Healer",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a beekeeper's veiled hat and a laced leather vest over a linen shirt, sitting on a stool beside a basket of honey jars and poultices",
+   "opened": "the same stool with the honey basket emptied beside it, the veiled hat on the seat, nobody there",
+   "skills": [
+    "Doctor",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Wasp-filled dovecote",
+   "holds": [
+    "injure"
+   ],
+   "type": "Vermin",
+   "form": "object",
+   "size": "large",
+   "look": "a toppled wooden dovecote on its broken post, its little doors crawling with buzzing wasps the size of birds, grey paper nest bulging out of it",
+   "opened": "the same toppled dovecote with its nest broken open and quiet",
+   "skills": [
+    "Nature",
+    "Alchemy",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Poison sprayer barrel",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a small barrel on a handcart with a brass hand pump and a coiled leather hose, green poison in the barrel, spare nozzles in a box",
+   "opened": "the same handcart with the barrel nearly empty and the hose hung up",
+   "skills": [
+    "Alchemy",
+    "Crafting",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Husk-choked well",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "medium",
+   "look": "a round stone well with a wooden windlass, its water black, dry insect husks heaped round its rim and floating in it",
+   "opened": "the same stone well with a wooden lid nailed over it, the husks swept away",
+   "skills": [
+    "Doctor",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Webbed hay wain",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a hay wain wrapped thick in grey web, standing across the way, dry husks stuck in the silk",
+   "opened": "the same hay wain with its web burned off, rolled aside",
+   "skills": [
+    "Magic",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Spider in the water butt",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a big wooden water butt with its lid lifted a finger's width, long hairy black legs curled out from under the lid",
+   "opened": "the same water butt with its lid off, empty and still",
+   "skills": [
+    "Melee",
+    "Nature",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Webbed lane",
+   "look": "the walking ground is a dirt lane between cottages; behind it grey webs strung between the houses, husks caught in them, egg sacs under the eaves",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Well green",
+   "look": "the walking ground is the trampled village green; behind it the roofed well at one side, webbed benches, cottages with burrows dug under their walls",
+   "curioTypes": [
+    "Sickness",
+    "Stash",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cottage garden",
+   "look": "the walking ground is a brick path through a cottage garden; behind it rows of cabbages eaten to lace, bean poles webbed together, a cottage with its door open",
+   "curioTypes": [
+    "Storage",
+    "Vermin",
+    "Hire",
+    "Healer"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Orchard",
+   "look": "the walking ground is long grass under apple trees; behind it trees draped in web, husks and egg sacs hung in the branches, windfalls on the ground",
+   "curioTypes": [
+    "Storage",
+    "Harvest",
+    "Lurker",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Dovecote yard",
+   "look": "the walking ground is the cobbled yard of the manor farm; behind it a tall round dovecote, a webbed cart, buzzing paper nests under the barn eaves",
+   "curioTypes": [
+    "Vermin",
+    "Arms cache",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Village church",
+   "look": "the walking ground is the stone aisle of the small church; behind it pews webbed to each other, egg sacs on the font, a stained window cracked by a burrow",
+   "curioTypes": [
+    "Healer",
+    "Cabinet",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Webbed barn",
+   "look": "the walking ground is the threshing floor of a barn; behind it hay bales wrapped in silk, a loft hung with webs like sails, husks heaped in the stalls",
+   "curioTypes": [
+    "Barrier",
+    "Lucky find",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cottage parlour",
+   "look": "the walking ground is the floorboards of a cottage parlour; behind it a hearth with webbed chairs round it, a dresser of plates, husks on the windowsill",
+   "curioTypes": [
+    "Cabinet",
+    "Stash",
+    "Healer"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Burrowed field",
+   "look": "the walking ground is a cart track along a field; behind it a field of wheat holed with big burrows, heaped earth round each hole, a scarecrow wrapped in silk",
+   "curioTypes": [
+    "Capture",
+    "Sickness",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Pump yard",
+   "look": "the walking ground is the flagged yard round the village pump; behind it the smithy with its forge cold, a horse trough, webbed washing on a line",
+   "curioTypes": [
+    "Rescue",
+    "Lurker",
+    "Vermin",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Mound path",
+   "look": "the walking ground is a sandy path out of the village; behind it hedges hung with husks, the hive mound rising over the fields beyond",
+   "curioTypes": [],
+   "hosts": [
+    "fight"
+   ]
+  },
+  {
+   "name": "Egg-sac mill",
+   "look": "the walking ground is the floor of the watermill; behind it the millstones stopped, white egg sacs clustered on every beam at both sides, the wheel turning outside the window",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Hive mound",
+   "look": "the walking ground is the trodden earth at the foot of the hive mound; behind it a great mound of chewed earth and paper at one side with tunnel mouths, husks heaped round it",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Vermin": "a nest or swarm of stinging or biting creatures: bats, wasps, rats, crows, gulls, snakes (injure; the image model refuses rigged weapons, E-0398 v25)"
+ }
+}

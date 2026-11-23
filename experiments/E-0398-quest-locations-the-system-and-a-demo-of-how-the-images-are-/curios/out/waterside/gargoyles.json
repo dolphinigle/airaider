@@ -1,0 +1,357 @@
+{
+ "locationType": "Waterside",
+ "enemy": "Gargoyles",
+ "location": "The lighthouse cliffs",
+ "curios": [
+  {
+   "name": "Oil can of coins",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "a big dented copper lamp-oil can with a long spout, its lid off and coins packed to the brim, a coil of lamp wick beside it",
+   "opened": "the same dented oil can lying on its side, empty, the coil of wick beside it",
+   "skills": [
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Box in the fallen lens",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "a fallen brass lens frame from a lighthouse lamp, taller than a man, its ring of cracked glass prisms bent, a small sealed box caught inside its frame",
+   "opened": "the same bent brass lens frame with its cracked prisms, the box gone from inside",
+   "skills": [
+    "Crafting",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Cliff rope-woman",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit, curvy woman in a fisher's jumper with the sleeves pushed up and a bare midriff, sitting on a big coil of cliff rope, iron climbing hooks and a coiled harness beside her, hair blown over her face",
+   "opened": "the same coil of cliff rope with the iron hooks and harness gone, nobody there",
+   "skills": [
+    "Negotiation",
+    "Athletics",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Wrecker with a false light",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad bearded man in an open oilskin over a bare chest sitting on a lobster creel, both hands on a long pole with a shuttered lantern hung from its top, looking out to sea with his back half turned",
+   "opened": "the same man sitting on the creel tied hand and foot with rope, a cloth gag in his mouth, glaring, the lantern pole on the rock beside him",
+   "skills": [
+    "Roguery",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Broken gargoyle wing",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a broken stone wing as long as a man lying on the rock, its feathers carved in grey stone, the cracked end showing glittering crystal veins inside",
+   "opened": "the same broken stone wing with its cracked end chipped hollow, the crystal veins gone, stone chips round it",
+   "skills": [
+    "Mining",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Seabird egg baskets",
+   "holds": [
+    "goods"
+   ],
+   "type": "Forage",
+   "form": "object",
+   "size": "medium",
+   "look": "two big wicker baskets heaped with speckled seabird eggs packed in sea grass, a coil of cliff rope and a wooden egg scoop beside them",
+   "opened": "the same two wicker baskets empty but for sea grass, the rope and scoop gone",
+   "skills": [
+    "Survival",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Lens-grinder's bench",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "large",
+   "look": "a wooden bench with a treadle grinding wheel, polished glass lens discs in a rack, a brass spyglass in an open velvet-lined case",
+   "opened": "the same bench with the velvet case open and empty, the lens rack half bare",
+   "skills": [
+    "Crafting",
+    "Artistry",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Peat fire in a windbreak",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "medium",
+   "look": "a low curved windbreak of piled flat stones, a peat fire glowing in its lee with a black kettle hung on an iron tripod, a sheepskin spread beside it",
+   "opened": "the same stone windbreak with the peat fire burned to grey ash, the kettle tipped empty on the sheepskin",
+   "skills": [
+    "Survival",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Cracked statue on wedges",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a headless stone statue of a sea captain leaning badly on wooden wedges, a deep crack through its knees, rubble at its foot",
+   "opened": "the same headless statue lying broken in two pieces on the ground, safe, the wedges pulled out",
+   "skills": [
+    "Athletics",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Brass foghorn on a stand",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "War cry",
+   "form": "object",
+   "size": "large",
+   "look": "a huge flared brass foghorn on a timber stand, a leather hand bellows fixed to its narrow end, salt-green streaks down its bell",
+   "opened": "the same brass foghorn on its stand with the bellows squeezed flat, a rag stuffed back in its mouth",
+   "skills": [
+    "Leadership",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Guano-heaped plinth",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high heap of white and grey seabird guano piled round an empty stone plinth, reeking and crusted, feathers and fish bones stuck in it",
+   "opened": "the same stone plinth with the guano shovelled away and limed over, only a pale ring left round it",
+   "skills": [
+    "Nature",
+    "Alchemy",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Fallen lantern cage",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "the great iron lantern cage from a lighthouse top lying fallen on its side, taller than a man, its bent bars and broken glass panes filling the way",
+   "opened": "the same iron lantern cage rolled half aside, two bent bars pulled wide open to make a gap",
+   "skills": [
+    "Athletics",
+    "Smithing",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Gull-limed fisherwoman statue",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "large",
+   "look": "a weathered stone statue of a fisherwoman with a basket, streaked white with gull droppings, one hand ending in long stone claws, her stone eyes looking left",
+   "opened": "the same stone fisherwoman cracked through at the neck and wrist, the clawed hand broken off and lying at her feet",
+   "skills": [
+    "Mining",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Cliff road",
+   "look": "the walking ground is a stony road along the cliff top; behind it the cliff edge with a broken statue on an empty plinth, and far below the sea breaking on black rocks",
+   "curioTypes": [
+    "Barrier",
+    "Rockfall",
+    "Forage",
+    "War cry"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Lighthouse yard",
+   "look": "the walking ground is the flagged yard round the lighthouse foot; behind it the white lighthouse tower rising out of the picture, a keeper's cottage at one side, cracked statues along the wall",
+   "curioTypes": [
+    "Stash",
+    "Rest spot",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Lamp room",
+   "look": "the walking ground is the iron floor of the lamp room, filling the bottom quarter from edge to edge; behind it the great brass lamp and its glass lens at one side, tall windows all round onto the grey sky and sea",
+   "curioTypes": [
+    "Cabinet",
+    "Stash",
+    "War cry"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ward stair",
+   "look": "the walking ground is a broad stone landing on the cliff stair; behind it the stair climbing the rock face, carved wards on the steps, a row of statues on the ledges",
+   "curioTypes": [
+    "Rockfall",
+    "Lurker",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Gull rocks",
+   "look": "the walking ground is flat sea rock splashed white; behind it jagged rocks crowded with seabirds, surf spraying beyond",
+   "curioTypes": [
+    "Foul air",
+    "Forage",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Statue garden",
+   "look": "the walking ground is a weedy gravel path; behind it a walled garden of weathered winged statues and empty plinths, salt-burnt hedges",
+   "curioTypes": [
+    "Lurker",
+    "Harvest",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Oil store",
+   "look": "the walking ground is the stone floor of the oil store; behind it racks of oil casks and wick reels, a small barred window onto the sea",
+   "curioTypes": [
+    "Stash",
+    "Capture",
+    "Rest spot"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sea cave",
+   "look": "the walking ground is wet shingle inside a sea cave; behind it the cave's mouth framing grey surf, stone rubble and a fallen statue head against the wall",
+   "curioTypes": [
+    "Lucky find",
+    "Foul air",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Wreckers' beach",
+   "look": "the walking ground is a narrow shingle beach; behind it a wrecked ship's ribs on the rocks, the cliff and the lighthouse high above",
+   "curioTypes": [
+    "Lucky find",
+    "Hire",
+    "Rockfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Keeper's cottage",
+   "look": "the walking ground is the flagstone floor of a keeper's cottage; behind it a hearth with a kettle, a table under a small window onto the sea, oilskins hung on pegs",
+   "curioTypes": [
+    "War cry",
+    "Cabinet",
+    "Rest spot"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Lighthouse gallery",
+   "look": "the walking ground is the iron balcony round the lighthouse top, filling the bottom quarter from edge to edge; behind its railing grey sky and the sea far below, the lamp-room glass at one side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Statue-crowned tower",
+   "look": "the walking ground is the flat stone roof of a tower, filling the bottom quarter from edge to edge; behind it crouching winged statues on the battlements at both sides, open sky and sea beyond",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

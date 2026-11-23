@@ -1,0 +1,375 @@
+{
+ "locationType": "Wastes",
+ "enemy": "Greenskins",
+ "location": "The horde camp",
+ "curios": [
+  {
+   "name": "Gold-tooth jar",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "a big cracked clay jar packed with gold teeth and loose gold coins, its mouth tied over with a scrap of hide and sinew, a small goblin skull set on top as a lid weight",
+   "opened": "the same cracked clay jar with the hide torn off and the goblin skull knocked aside, empty inside",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Coffer in a spiked wheel",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a broken iron-spiked war-wagon wheel lying flat on a red rock, a small sealed iron coffer wedged in its splintered hub",
+   "opened": "the same broken spiked wheel lying on the red rock with its hub empty, the coffer gone",
+   "skills": [
+    "Athletics",
+    "Crafting",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Slave in the yoke",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad, hairy-chested, bare-chested man kneeling in red dust, his neck and both wrists locked in a heavy wooden yoke chained to a half-buried stone, head bowed, face hidden by long dark hair",
+   "opened": "the same half-buried stone with the wooden yoke split in two and lying open beside it, the chain slack, nobody there",
+   "skills": [
+    "Smithing",
+    "Roguery",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Wounded outrider",
+   "holds": [
+    "captive"
+   ],
+   "type": "Tend",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit, curvy woman in a torn sleeveless leather riding vest and dusty breeches lying propped on one elbow on a hide blanket, a blood-soaked bandage round her thigh, a horn-and-hide saddle beside her, her face turned away under tangled hair",
+   "opened": "the same woman sitting up on the hide blanket with a clean bandage on her thigh, her wrists and ankles tied with rope, a cloth gag in her mouth, glaring, the saddle beside her",
+   "skills": [
+    "Doctor",
+    "Intimidation",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Thunder-lizard horn",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a curved grey horn as long as a man, cut from some huge beast, propped on two red stones and wound with torn red rags",
+   "opened": "the same two red stones with only a sawn stump of horn left on them, horn shavings and the cut rags in the dust",
+   "skills": [
+    "Crafting",
+    "Lore",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Lizard-smoking rack",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a tall frame of lashed bones and poles hung with whole skinned giant lizards, a low smoky fire of thorn twigs beneath it",
+   "opened": "the same frame of lashed bones and poles hanging empty, its fire burned down to grey ash",
+   "skills": [
+    "Cooking",
+    "Survival",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Goblin luck-pile",
+   "holds": [
+    "item"
+   ],
+   "type": "Shrine",
+   "form": "object",
+   "size": "small",
+   "look": "a knee-high heap of shiny junk, bent spoons, coloured bottles, buttons and little bells, a ring of teeth round its foot and a small silver amulet on a chain laid on top",
+   "opened": "the same heap of shiny junk with a hollow at its top where the silver amulet lay, the ring of teeth scattered",
+   "skills": [
+    "Spirit",
+    "Lore",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Hide awning and water butt",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "large",
+   "look": "a lean awning of stitched hides on two bone poles shading a big wooden water butt with a dipper and a straw pallet",
+   "opened": "the same hide awning with the water butt drained to its bottom, the dipper lying in it and the straw pallet flattened",
+   "skills": [
+    "Survival",
+    "Doctor",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Split tar barrels",
+   "holds": [
+    "injure"
+   ],
+   "type": "Exposure",
+   "form": "object",
+   "size": "medium",
+   "look": "three blackened tar barrels stacked on their sides, the top one split and oozing hot black tar, heat shimmer and black smoke rising from it",
+   "opened": "the same three tar barrels rolled apart and cold, the tar crusted dull, no smoke",
+   "skills": [
+    "Survival",
+    "Alchemy",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Torn red war banner",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "War cry",
+   "form": "object",
+   "size": "large",
+   "look": "a tall pole flying a torn red war banner, a ring of horned skulls bound at its foot and a small hide drum lashed to the pole",
+   "opened": "the same tall pole with the torn red banner hanging slack, the hide drum split, the skulls scattered round its foot",
+   "skills": [
+    "Leadership",
+    "Intimidation",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Plague-rat cage",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "medium",
+   "look": "a big wicker cage crammed with mangy black rats, standing on a heap of filthy straw, droppings and gnawed bones under it",
+   "opened": "the same wicker cage with its door hanging open and nothing inside, the filthy straw raked away",
+   "skills": [
+    "Doctor",
+    "Animal Handling",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Tusk-lashed pen gate",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a tall gate of logs and great curved tusks lashed together with hide, hung between two thick posts and shut with a heavy iron chain",
+   "opened": "the same tusk-lashed gate swung open on its posts, the chain hanging broken",
+   "skills": [
+    "Athletics",
+    "Melee",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Hyena in the bone pile",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a big spotted hyena crouched low behind a heap of gnawed bones, ears flat and teeth bared",
+   "opened": "the same heap of gnawed bones with nothing behind it, a chewed leash end lying on top",
+   "skills": [
+    "Animal Handling",
+    "Ranged",
+    "Melee"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Badlands track",
+   "look": "the walking ground is a cracked red-clay track; behind it flat-topped red mesas under a hard sky, a leaning skull totem at the roadside and a dead thorn tree at one side",
+   "curioTypes": [
+    "Lucky find",
+    "Exposure",
+    "Barrier",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Beast pens",
+   "look": "the walking ground is trampled dusty earth outside the pens; behind it pens walled with lashed bones and logs, hulking tusked war boars inside, a long feed trough at one side",
+   "curioTypes": [
+    "Lurker",
+    "Rescue",
+    "Barrier",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Wagon circle",
+   "look": "the walking ground is hard-packed dirt inside a ring of wagons; behind it spiked war wagons chained wheel to wheel, hide tents stretched over some of them, torn red banners on poles",
+   "curioTypes": [
+    "Stash",
+    "Rest spot",
+    "Lucky find",
+    "Tend"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Smoking yard",
+   "look": "the walking ground is ash-dusted earth; behind it rows of smoking frames over low fire pits, a heap of bones at one side and hide tents beyond",
+   "curioTypes": [
+    "Storage",
+    "Sickness",
+    "Exposure",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Slave lines",
+   "look": "the walking ground is packed earth; behind it a row of thick posts with empty yokes and chains, a sagging hide awning at one side, spiked logs fencing the back",
+   "curioTypes": [
+    "Rescue",
+    "Tend",
+    "Rest spot",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Trophy row",
+   "look": "the walking ground is a dusty lane; behind it a long row of skull totems on tall poles and torn red banners snapping in the wind, hide tents beyond",
+   "curioTypes": [
+    "War cry",
+    "Shrine",
+    "Lurker",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Scrap forge",
+   "look": "the walking ground is cinder-strewn earth; behind it a squat clay furnace with a glowing mouth, heaps of bent scrap armour and a stone anvil at one side",
+   "curioTypes": [
+    "Harvest",
+    "Exposure",
+    "War cry",
+    "Shrine"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Dry wash",
+   "look": "the walking ground is the gravel floor of a dry wash; behind it steep red clay banks with dens dug into them, a few dead bushes at the top",
+   "curioTypes": [
+    "Harvest",
+    "Sickness",
+    "Tend",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Raided caravan",
+   "look": "the walking ground is a sandy track; behind it burned caravan wagons tipped against a red rock, broken crates and scattered cloth, a skull totem planted beside them",
+   "curioTypes": [
+    "Lucky find",
+    "Shrine",
+    "Storage",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Mesa lookout",
+   "look": "the walking ground is the flat rock top of a mesa, its deck filling the whole bottom quarter from edge to edge; behind its far edge the red badlands spread far below, a signal pyre of logs at one side",
+   "curioTypes": [
+    "War cry",
+    "Rest spot",
+    "Sickness"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Palisade gate",
+   "look": "the walking ground is trampled earth before the camp wall; behind it a palisade of spiked logs with a tall gate of lashed logs standing open, torn red banners and skull totems on its posts, the open ground just inside the gate clear",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "War camp",
+   "look": "the walking ground is the trampled earth at the heart of the war camp; behind it the warboss's great hide tent on a ring of tusks, war drums and skull totems at both sides, the spiked palisade beyond, an open patch of ground before the tent",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

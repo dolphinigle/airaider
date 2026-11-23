@@ -1,0 +1,363 @@
+{
+ "locationType": "Waterside",
+ "enemy": "Tribesmen",
+ "location": "The stilt village",
+ "curios": [
+  {
+   "name": "Shell-money rack",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a small wooden frame rack hung with long strings of polished shell money, copper rings and drilled teeth, a carved fish on its top",
+   "opened": "the same wooden frame rack with its strings taken down, only one broken string left hanging",
+   "skills": [
+    "Negotiation",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Box in a fish-weir basket",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "a big cone-shaped wicker fish-weir basket hauled up on the mud, a small sealed box caught inside among a few silver perch",
+   "opened": "the same wicker fish-weir basket on the mud, open at its mouth and empty",
+   "skills": [
+    "Crafting",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Fisher-girl who wants out",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit, curvy woman in a short bark-cloth wrap with a bare midriff and painted arms, sitting on a rolled reed mat with a bundle tied up beside her, her back half turned",
+   "opened": "the same spot with only the rolled reed mat left, the bundle gone, nobody there",
+   "skills": [
+    "Negotiation",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Net-hauler at the drying poles",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a hunky bare-chested man with painted shoulders standing at a pair of drying poles, both hands on a wet net hung over them, face turned away",
+   "opened": "the same man sitting at the foot of the drying poles, tied hand and foot with net cord, a cloth gag in his mouth, the net hanging",
+   "skills": [
+    "Intimidation",
+    "Roguery",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Catfish skull on a post",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a huge flat-headed catfish skull as wide as a man's arms set on a painted post, its long bone whiskers bound with red cord",
+   "opened": "the same painted post bare, red cord hanging loose from its top",
+   "skills": [
+    "Crafting",
+    "Artistry",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Reed mats and fish-oil jars",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "stacks of tightly woven reed mats and rolled baskets beside a row of clay jars of fish oil stoppered with leaves",
+   "opened": "the same spot with one torn reed mat and a single cracked jar left",
+   "skills": [
+    "Tailoring",
+    "Negotiation",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Bone fetish frame",
+   "holds": [
+    "item"
+   ],
+   "type": "Shrine",
+   "form": "object",
+   "size": "medium",
+   "look": "a small frame of bound sticks hung with bone fetishes, feathers and beaks, a carved green jade charm hanging in its middle",
+   "opened": "the same frame with its bone fetishes and feathers, the jade charm's cord cut and hanging empty",
+   "skills": [
+    "Spirit",
+    "Lore",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Rain-catch jar",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a huge round clay jar on a wooden stand under a funnel of broad leaves, brimming with clean rainwater, a gourd dipper floating in it",
+   "opened": "the same clay jar with its water drunk to the bottom, the gourd dipper inside",
+   "skills": [
+    "Doctor",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Snapping-turtle pen",
+   "holds": [
+    "injure"
+   ],
+   "type": "Vermin",
+   "form": "object",
+   "size": "medium",
+   "look": "a knee-high round pen of woven stakes crowded with snapping turtles, their hooked beaks open over the rim",
+   "opened": "the same woven pen with a lid of lashed sticks tied down over it, quiet",
+   "skills": [
+    "Animal Handling",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Log slit-drum",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "War cry",
+   "form": "object",
+   "size": "large",
+   "look": "a long hollowed log slit-drum painted with red and white bands, set on two forked posts, two heavy wooden beaters laid on top",
+   "opened": "the same painted slit-drum with its beaters left in its slot, fresh red paint on its lip",
+   "skills": [
+    "Artistry",
+    "Leadership",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Fermenting fish-head pot",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "medium",
+   "look": "a huge clay pot of fermenting fish heads in brown brine, flies over it, a leaf lid pushed aside",
+   "opened": "the same clay pot sealed under a lid of clay, the flies gone",
+   "skills": [
+    "Cooking",
+    "Doctor",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Canoe-stack barricade",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "four long dugout canoes stood on their sides and lashed into a wall between stakes, painted eyes on their prows, thorny brush stuffed in the gaps",
+   "opened": "the same canoes untied and one of them dragged out of the middle, a gap through the wall",
+   "skills": [
+    "Athletics",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Caiman in a dugout",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "large",
+   "look": "a big beached dugout canoe with a huge caiman lying still inside it, only its knobbed back and open toothy jaws showing over the side",
+   "opened": "the same dugout canoe empty, the caiman gone, a gnawed paddle left inside",
+   "skills": [
+    "Animal Handling",
+    "Ranged",
+    "Melee"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Stilt walkway",
+   "look": "the walking ground is a broad walkway of lashed poles between the huts, filling the bottom quarter from edge to edge; behind it hide huts raised on stilts over the lake, ladders down to moored dugout canoes",
+   "curioTypes": [
+    "Stash",
+    "Barrier",
+    "Capture",
+    "War cry"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Canoe beach",
+   "look": "the walking ground is a muddy beach; behind it dugout canoes pulled up in a row, painted poles at the water's edge, the stilt village beyond",
+   "curioTypes": [
+    "Lucky find",
+    "Lurker",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fish weirs",
+   "look": "the walking ground is a log causeway, filling the bottom quarter from edge to edge; behind it lines of stake fish weirs in the shallows, herons on the stakes",
+   "curioTypes": [
+    "Lucky find",
+    "Storage",
+    "Vermin"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Drum platform",
+   "look": "the walking ground is a broad platform of poles, filling the bottom quarter from edge to edge; behind it painted poles hung with bone fetishes, the lake and the huts at the sides",
+   "curioTypes": [
+    "War cry",
+    "Hire",
+    "Shrine"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Smoking huts",
+   "look": "the walking ground is a mat-covered platform; behind it open huts with fish smoking on racks, clay pots stacked at the sides",
+   "curioTypes": [
+    "Storage",
+    "Sickness",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Reed marsh",
+   "look": "the walking ground is a boardwalk of split logs through the marsh, filling the bottom quarter from edge to edge; behind it tall reeds and still black water",
+   "curioTypes": [
+    "Lurker",
+    "Vermin",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ancestor isle",
+   "look": "the walking ground is the packed earth of a small isle; behind it carved ancestor poles with skulls on top, offerings at their feet, the lake round it",
+   "curioTypes": [
+    "Shrine",
+    "Harvest",
+    "War cry"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Weaving deck",
+   "look": "the walking ground is a platform of woven mats; behind it a loom in the open front of a hide hut, reed baskets and dye pots",
+   "curioTypes": [
+    "Hire",
+    "Storage",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Lake shore",
+   "look": "the walking ground is a shingle shore; behind it the open lake, trees at the shore hung with nets and bones",
+   "curioTypes": [
+    "Harvest",
+    "Sickness",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Lookout hut",
+   "look": "the walking ground is the pole floor of a hut on stilts; behind it walls of woven reed with a lookout gap, a horn and spare paddles on pegs",
+   "curioTypes": [
+    "Capture",
+    "Stash",
+    "Vermin"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Chieftain's longhall",
+   "look": "the walking ground is the polished pole floor of the longhall; behind it a long hide-roofed hall with carved posts at the sides, a high seat under antlers at the left side, fires in clay hearths",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "War canoe landing",
+   "look": "the walking ground is the wide plank landing stage, filling the bottom quarter from edge to edge; behind it great war canoes with carved prows moored at both sides, painted poles and drums on the stage edges",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Vermin": "a nest or heap of stinging, biting or draining creatures: leeches, sand-fleas, jellyfish, urchins, rats (the image model refuses rigged weapons, E-0398 v25)"
+ }
+}

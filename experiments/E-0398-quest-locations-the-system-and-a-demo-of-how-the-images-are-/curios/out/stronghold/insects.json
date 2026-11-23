@@ -1,0 +1,380 @@
+{
+ "locationType": "Stronghold",
+ "enemy": "Insects",
+ "location": "The hollowed fort",
+ "curios": [
+  {
+   "name": "Gnawed pay chest",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "a wooden pay chest riddled with round beetle holes, its lid half eaten away, gold coins spilling from the holes, a few shiny black beetles on it",
+   "opened": "the same riddled wooden chest with its broken lid off, empty, the beetles gone",
+   "skills": [
+    "Animal Handling",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Webbed soldier's pack",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a soldier's canvas pack and dented helmet leaning on a broken shield, a small sealed box strapped to the pack, all of it spun over with thick grey web",
+   "opened": "the same pack, helmet and shield with the web cut away in strips, the strap on the pack empty",
+   "skills": [
+    "Tailoring",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Cocooned survivor",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad muscular man lying on his side wrapped from the feet to the chest in a thick white silk cocoon, his bare shoulders and dark hair showing, face turned away",
+   "opened": "the same spot with the white silk cocoon slit open and empty, nobody there",
+   "skills": [
+    "Tailoring",
+    "Doctor",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Hive tender",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a low-cut smock and a long beekeeper's veil, kneeling with her back turned, scooping pale jelly from a big waxy cell into a clay jar",
+   "opened": "the same woman kneeling by the waxy cell, wrists roped behind her back and ankles tied, a cloth gag under her veil, the clay jar tipped",
+   "skills": [
+    "Animal Handling",
+    "Ranged",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Shed wing heap",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a heap of huge shed insect wings, thin as glass, veined with shimmering rainbow colours",
+   "opened": "the same spot with only a few cracked wing pieces left",
+   "skills": [
+    "Nature",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Fungus heap",
+   "holds": [
+    "goods"
+   ],
+   "type": "Forage",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high heap of chewed green leaf pulp sprouting clusters of fat pale mushrooms",
+   "opened": "the same heap of leaf pulp picked clean, only small stumps of mushroom left",
+   "skills": [
+    "Cooking",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Bug-hunter's specimen case",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "an upright scholar's trunk standing open, rows of pinned giant beetles behind glass, jars of specimens and a small locked drawer",
+   "opened": "the same open trunk with its small drawer pulled out and empty, a jar or two missing",
+   "skills": [
+    "Lore",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Smoke-pot lean-to",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "medium",
+   "look": "a small canvas lean-to on poles with a bedroll inside, a clay pot of smouldering herbs in front of it, a kettle on a flat stone",
+   "opened": "the same canvas lean-to with the bedroll rumpled, the smoke pot burned out and the kettle empty",
+   "skills": [
+    "Survival",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Red ant mound",
+   "holds": [
+    "injure"
+   ],
+   "type": "Vermin",
+   "form": "object",
+   "size": "medium",
+   "look": "a knee-high red earth ant mound with big red ants swarming over it",
+   "opened": "the same red earth mound with a smear of honey drawing the ants into a heap at its far side, its near side quiet",
+   "skills": [
+    "Nature",
+    "Cooking",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Burner's barrow",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden wheelbarrow loaded with pitch torches, clay jugs of lamp oil, a bundle of rag-tipped arrows and a small bellows",
+   "opened": "the same wheelbarrow empty but for one jug and the bellows",
+   "skills": [
+    "Ranged",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Egg-sac cluster",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "medium",
+   "look": "a cluster of waist-high translucent egg sacs on a slick of goo, a sickly yellow haze hanging over them",
+   "opened": "the same spot with the egg sacs burst and shrivelled flat, the haze gone",
+   "skills": [
+    "Melee",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Burrow-eaten wall section",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a short slumped section of fort wall honeycombed through with round burrow holes, blocking the way",
+   "opened": "the same burrow-eaten wall section broken through in the middle, its stones heaped to the sides",
+   "skills": [
+    "Mining",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Husk that is not empty",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a huge brown beetle husk standing upright, split down its back, dark inside, one hooked leg poking out of the split",
+   "opened": "the same beetle husk lying broken on its side, empty and still",
+   "skills": [
+    "Melee",
+    "Ranged",
+    "Animal Handling"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Burrowed causeway",
+   "look": "the walking ground is a cracked causeway road; behind it the fort's wall riddled with round burrow holes, husks lying at its foot",
+   "curioTypes": [
+    "Barrier",
+    "Lurker",
+    "Vermin"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Breached gate",
+   "look": "the walking ground is rubble-strewn earth in the gateway; behind it a gate tower eaten half through, its gate hanging, webs in the arch",
+   "curioTypes": [
+    "Barrier",
+    "Lucky find",
+    "Vermin",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Webbed bailey",
+   "look": "the walking ground is the bailey's flagstones; behind it sheets of grey web strung between the buildings, egg sacs in the corners",
+   "curioTypes": [
+    "Rescue",
+    "Foul air",
+    "Lucky find",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Gnawed barracks",
+   "look": "the walking ground is gnawed floorboards; behind it bunks chewed to splinters, burrow holes in the walls, a rusted helmet on a peg",
+   "curioTypes": [
+    "Stash",
+    "Lucky find",
+    "Rest spot",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Egg chamber",
+   "look": "the walking ground is a waxy floor; behind it walls lined with rows of egg sacs and pale grubs",
+   "curioTypes": [
+    "Foul air",
+    "Capture",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Husk hall",
+   "look": "the walking ground is the flagstone floor of the old hall; behind it heaps of shed husks and wings, a fallen chandelier among them",
+   "curioTypes": [
+    "Harvest",
+    "Lurker",
+    "Stash",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Eaten tower",
+   "look": "the walking ground is a rubble floor inside a broken tower; behind it the tower wall eaten into lace, sky through the holes",
+   "curioTypes": [
+    "Barrier",
+    "Vermin",
+    "Arms cache",
+    "Rest spot"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hollow granary",
+   "look": "the walking ground is floorboards dusted with chaff; behind it sacks chewed open, bins hollowed, a fungus garden growing from spilled grain",
+   "curioTypes": [
+    "Forage",
+    "Stash",
+    "Capture",
+    "Vermin"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Wall-walk",
+   "look": "the walking ground is the broad stone wall-walk, its deck filling the whole bottom quarter from edge to edge; behind it a parapet pocked with burrow holes, the wooded valley far below",
+   "curioTypes": [
+    "Arms cache",
+    "Rest spot",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fungus cellar",
+   "look": "the walking ground is damp earth in a cellar; behind it beds of pale fungus on chewed pulp, burrows leading off",
+   "curioTypes": [
+    "Forage",
+    "Cabinet",
+    "Rescue",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Officer's quarters",
+   "look": "the walking ground is a rug on floorboards; behind it a webbed bed, a desk with papers, a cracked window",
+   "curioTypes": [
+    "Cabinet",
+    "Rest spot",
+    "Forage",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hive mound",
+   "look": "the walking ground is chewed earth; behind it a huge hive mound of mud and pulp rising against the inner wall, tunnel mouths in its sides",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Webbed great hall",
+   "look": "the walking ground is the long flagstone floor of the great hall; behind it enormous webs filling the vault, husks wrapped in silk, a broken throne at one side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Vermin": "a nest of stinging or biting creatures: hornets, ants, rats, bees (the image model refuses rigged weapons, E-0398 v25)"
+ }
+}

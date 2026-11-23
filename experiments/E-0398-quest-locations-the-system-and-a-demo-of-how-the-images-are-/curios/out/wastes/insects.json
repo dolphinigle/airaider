@@ -1,0 +1,378 @@
+{
+ "locationType": "Wastes",
+ "enemy": "Insects",
+ "location": "The pit desert",
+ "curios": [
+  {
+   "name": "Dung ball of coins",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a huge round ball of dried dung rolled together with gold coins and trinkets stuck all over it",
+   "opened": "the same dung ball broken in half, picked clean of its coins",
+   "skills": [
+    "Nature",
+    "Roguery",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Coffer in an ant mound",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a knee-high sand mound of an ant nest, a small sealed coffer half dragged into the hole at its top",
+   "opened": "the same sand mound dug open at its top, the hole empty",
+   "skills": [
+    "Mining",
+    "Nature",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Woman in the wax",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman sitting stuck in a lump of yellow hive wax up to her hips, her arms free and her face hidden by her hair",
+   "opened": "the same lump of yellow wax cut open, an empty hollow where she sat",
+   "skills": [
+    "Alchemy",
+    "Tailoring",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Larva farmer",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a muscular, hairy-chested man in a grimy apron and no shirt kneeling at a wicker pen of fat white larvae, feeding them from a bucket, his back half turned",
+   "opened": "the same muscular man sitting by the larva pen tied hand and foot with rope, a cloth gag in his mouth, the bucket tipped over",
+   "skills": [
+    "Intimidation",
+    "Roguery",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Giant stinger",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a giant scorpion's tail stinger as long as a man lying curved on the sand, a bead of amber venom at its tip",
+   "opened": "the same giant stinger with its tip cut off and its venom sac slit and empty",
+   "skills": [
+    "Alchemy",
+    "Crafting",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Locust basket",
+   "holds": [
+    "goods"
+   ],
+   "type": "Forage",
+   "form": "object",
+   "size": "medium",
+   "look": "a big woven basket heaped with dried brown locusts, a bundle of dried grasses beside it",
+   "opened": "the same woven basket, empty, a few dried legs in its bottom",
+   "skills": [
+    "Cooking",
+    "Nature",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Resin hive idol",
+   "holds": [
+    "item"
+   ],
+   "type": "Shrine",
+   "form": "object",
+   "size": "medium",
+   "look": "a knee-high idol moulded from amber resin with insects trapped inside it, a silver locket and small offerings round its base",
+   "opened": "the same amber resin idol with its base bare",
+   "skills": [
+    "Spirit",
+    "Artistry",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Beetle-shell water bowl",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a huge upturned beetle shell lying on the sand like a bowl, full of clear rainwater",
+   "opened": "the same upturned beetle shell, dry inside",
+   "skills": [
+    "Survival",
+    "Nature",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Fly-crowded camel ribs",
+   "holds": [
+    "injure"
+   ],
+   "type": "Vermin",
+   "form": "object",
+   "size": "medium",
+   "look": "a dead camel's ribcage on the sand with a dark cloud of biting flies round it",
+   "opened": "the same camel ribcage on the sand, no flies, smoke from a burned-out bundle beside it",
+   "skills": [
+    "Alchemy",
+    "Nature",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Bug-hunters' net rack",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden rack of long-handled nets, clay smoke pots and sulphur bundles",
+   "opened": "the same wooden rack with its nets and smoke pots taken, one net left",
+   "skills": [
+    "Alchemy",
+    "Crafting",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Sour hive chimney",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "medium",
+   "look": "a man-high clay chimney of a hive mound breathing a sour yellow haze from its top",
+   "opened": "the same clay chimney plugged with a wad of grass, no haze",
+   "skills": [
+    "Alchemy",
+    "Doctor",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Sand-glued spire",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a man-high spire of hard sand cemented by insects and full of holes, wider than a cart",
+   "opened": "the same spire broken through at its base, a gap of loose sand",
+   "skills": [
+    "Mining",
+    "Melee",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Antlion jaws",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "small",
+   "look": "a small cone of loose sand with two huge curved pincers jutting up from its middle",
+   "opened": "the same small sand cone, flattened, no pincers",
+   "skills": [
+    "Ranged",
+    "Nature",
+    "Melee"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Dune pits",
+   "look": "the walking ground is firm sand between the pits; behind it dunes pocked with round sand pits like craters, husks lying at their lips",
+   "curioTypes": [
+    "Lurker",
+    "Lucky find",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Burrow field",
+   "look": "the walking ground is crusted earth; behind it burrow holes in rows, little mounds of thrown-out sand round each",
+   "curioTypes": [
+    "Lurker",
+    "Forage",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Webbed rocks",
+   "look": "the walking ground is a rocky path; behind it boulders shrouded in white webs, egg sacs hanging in them",
+   "curioTypes": [
+    "Rescue",
+    "Shrine",
+    "Vermin"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Husk field",
+   "look": "the walking ground is packed sand; behind it shed husks of giant insects lying everywhere, some as big as carts",
+   "curioTypes": [
+    "Harvest",
+    "Spring",
+    "Stash",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Webbed caravan",
+   "look": "the walking ground is a sandy track; behind it a caravan's wagons wrapped in webs, camels husked dry",
+   "curioTypes": [
+    "Lucky find",
+    "Rescue",
+    "Vermin",
+    "Forage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Wasp spires",
+   "look": "the walking ground is hard red earth; behind it tall mud spires of wasp nests, wasps circling them",
+   "curioTypes": [
+    "Barrier",
+    "Foul air",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Egg nursery",
+   "look": "the walking ground is warm sand; behind it clusters of pale egg sacs half buried and glistening",
+   "curioTypes": [
+    "Rescue",
+    "Capture",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Dry wash",
+   "look": "the walking ground is the gravel floor of a dry wash; behind it crumbling banks honeycombed with burrows",
+   "curioTypes": [
+    "Harvest",
+    "Vermin",
+    "Spring",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ant trails",
+   "look": "the walking ground is packed earth; behind it worn trails of ants carrying leaves and bones up to their mounds",
+   "curioTypes": [
+    "Stash",
+    "Forage",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bug-hunters' camp",
+   "look": "the walking ground is trodden sand; behind it a small camp of tents, nets on poles and jars of specimens",
+   "curioTypes": [
+    "Arms cache",
+    "Shrine",
+    "Capture",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hive mound",
+   "look": "the walking ground is crusted sand before the mound; behind it a hive mound as big as a hill, holes all over it and insects pouring in and out, an open patch at the back centre",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Queen's chamber",
+   "look": "the walking ground is the waxy floor of a great chamber; behind it walls of wax combs and egg cells, a vast pale queen's bed at one side, an open space at the back centre",
+   "curioTypes": [
+    "Harvest",
+    "Barrier",
+    "Shrine",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Vermin": "a nest or swarm of stinging or biting creatures: bats, scorpions, flies (the image model refuses rigged weapons, E-0398 v25)"
+ }
+}

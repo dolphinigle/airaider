@@ -1,0 +1,382 @@
+{
+ "locationType": "Settlement",
+ "enemy": "Demons",
+ "location": "The possessed town",
+ "curios": [
+  {
+   "name": "Coins in a red-hot stove",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a pot-bellied iron stove glowing red from within, a heap of gold coins showing behind its little grated door",
+   "opened": "the same iron stove gone cold and grey, its grated door open, empty inside",
+   "skills": [
+    "Smithing",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Box in a charred armchair",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a charred high-backed armchair, its stuffing burned black, a small sealed coffer wedged deep in its scorched cushions",
+   "opened": "the same charred armchair with its cushions pulled out and the coffer gone",
+   "skills": [
+    "Roguery",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Exorcist in a ring of chains",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad muscular man in a torn black cassock open to the waist kneeling inside a ring of heavy chains staked into the ground, red sigils glowing on the links round his wrists, head bowed",
+   "opened": "the same staked ring of chains lying open and slack, the sigils dark, nobody there",
+   "skills": [
+    "Spirit",
+    "Smithing",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Bucket-line woman who stayed",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit curvy woman in a soot-blackened shirt knotted above her bare midriff, sitting on a wooden bucket of water, a wet rag over her shoulder, her face turned away",
+   "opened": "the same wooden bucket with the wet rag left over its rim, nobody there",
+   "skills": [
+    "Leadership",
+    "Negotiation",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Mayor with sigils on his chest",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "large",
+   "look": "a broad muscular middle-aged man in a fine open coat over a bare hairy chest, slumped in a tall carved chair, red sigils glowing on his chest, his face shadowed",
+   "opened": "the same man sitting in the carved chair with his hands tied behind it, the red sigils faded on his chest",
+   "skills": [
+    "Intimidation",
+    "Spirit",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Sigil-burned door",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a charred house door lying across two trestles, a red sigil burned glowing deep into its planks",
+   "opened": "the same door on its trestles with the burned sigil cut out of it, a ragged hole in the planks",
+   "skills": [
+    "Magic",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Saved household heap",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a heap of goods dragged from burning houses: chairs, rolled rugs, a copper pot, a chest spilling folded linens",
+   "opened": "the same spot with one broken chair and a scorched rug left",
+   "skills": [
+    "Tailoring",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Exorcist's satchel",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "small",
+   "look": "a worn leather satchel open on a stool, a silver hand bell, a stoppered vial of holy water and a little clasped book inside",
+   "opened": "the same satchel on the stool, open and empty",
+   "skills": [
+    "Spirit",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Salve-woman with honey pots",
+   "holds": [
+    "healing"
+   ],
+   "type": "Healer",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a soot-streaked apron over a low-cut blouse sitting on a stool, a basket of honey pots and rolled linen strips at her feet, her face shadowed under a headscarf",
+   "opened": "the same stool with the basket emptied beside it, nobody there",
+   "skills": [
+    "Doctor",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Burning wardrobe",
+   "holds": [
+    "injure"
+   ],
+   "type": "Exposure",
+   "form": "object",
+   "size": "large",
+   "look": "a tall wooden wardrobe with its doors shut, red fire licking out of its keyhole and every seam",
+   "opened": "the same wardrobe charred black and cold, its doors hanging open on ash",
+   "skills": [
+    "Athletics",
+    "Magic",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Unburned saint's panel",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "medium",
+   "look": "a painted wooden panel of a robed saint with a gold halo on a tall wooden easel, untouched by the soot round it, a candle burning before it",
+   "opened": "the same saint's panel on its easel, the candle burned down to a stub",
+   "skills": [
+    "Spirit",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Puppet booth with red eyes",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "large",
+   "look": "a little striped puppet booth with its curtain open, three puppets hanging still inside with glowing red eyes, red sigils daubed on its boards",
+   "opened": "the same puppet booth with its curtain torn down, the puppets lying limp on its ledge, eyes dark",
+   "skills": [
+    "Artistry",
+    "Magic",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Fallen burning house front",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "the half-timbered upper front of a house fallen in one piece, a frame of charred beams and burning plaster, red sigils on its beams",
+   "opened": "the same fallen house front burned out and broken through the middle, a gap in it",
+   "skills": [
+    "Athletics",
+    "Magic",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Imp under a wash cauldron",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a big upturned iron wash cauldron, red claws curled out from under its rim, a red glow beneath it",
+   "opened": "the same cauldron tipped right side up, empty, a scorch ring on the ground where it stood",
+   "skills": [
+    "Melee",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Sigil street",
+   "look": "the walking ground is a cobbled street; behind it tall houses with red sigils painted on every door, fire glowing inside their windows, smoke rolling from the eaves",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Burning row",
+   "look": "the walking ground is charred cobbles; behind it a row of houses burning from within, their walls standing, flames behind every pane, chains strung between the doorposts",
+   "curioTypes": [
+    "Exposure",
+    "Storage",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Town square",
+   "look": "the walking ground is the scorched flagstones of the square; behind it a stone fountain with its water boiled away, hellfire braziers at its corners, the town hall's blackened front",
+   "curioTypes": [
+    "Rescue",
+    "Blessing",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Well and bucket line",
+   "look": "the walking ground is the trodden yard round the town well; behind it the roofed well with a long line of dropped buckets, houses smoking behind it",
+   "curioTypes": [
+    "Hire",
+    "Healer",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Almshouse",
+   "look": "the walking ground is the stone floor of the almshouse hall; behind it rows of plain beds, a lit hearth, a small altar under a narrow window, the only room in town with no sigils",
+   "curioTypes": [
+    "Blessing",
+    "Cabinet",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Town hall",
+   "look": "the walking ground is the floorboards of the council chamber; behind it a long table with fallen chairs, portraits with burned-out faces, red sigils painted across the panelling",
+   "curioTypes": [
+    "Capture",
+    "Stash",
+    "Curse"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Market",
+   "look": "the walking ground is the charred cobbles of the market; behind it burned stalls, a puppet theatre's striped frame, chains hung from an iron market cross",
+   "curioTypes": [
+    "Curse",
+    "Lucky find",
+    "Healer"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bakery",
+   "look": "the walking ground is the flagged floor of the bakery; behind it a great brick oven roaring with red fire, flour sacks smouldering, trays of blackened loaves",
+   "curioTypes": [
+    "Stash",
+    "Exposure",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Smithy",
+   "look": "the walking ground is the cinder floor of the smithy; behind it a forge burning hellfire red, chains and fetters hanging from hooks on the walls, an anvil at one side",
+   "curioTypes": [
+    "Harvest",
+    "Barrier",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cellar",
+   "look": "the walking ground is the earth floor of a wine cellar; behind it racks of bottles, a ritual circle scratched on the wall, red light seeping up between the floorstones at the back",
+   "curioTypes": [
+    "Cabinet",
+    "Harvest",
+    "Lurker",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Charred lane",
+   "look": "the walking ground is a narrow lane of charred ground; behind it blackened house walls, a melted lamp post, chains strung from window to window overhead",
+   "curioTypes": [],
+   "hosts": [
+    "fight"
+   ]
+  },
+  {
+   "name": "Burning church",
+   "look": "the walking ground is the scorched aisle of the church; behind it pews burning at one side, the roof timbers aflame, chains hanging from the rafters, the altar at the other side under red sigils",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "The rift",
+   "look": "the walking ground is the cracked cobbles at the rift's edge; behind it a great glowing crack where the street split open, red fire rising from below, chains staked round it on iron posts",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ]
+}

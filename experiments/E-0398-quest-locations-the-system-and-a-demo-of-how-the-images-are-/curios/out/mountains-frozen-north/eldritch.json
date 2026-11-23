@@ -1,0 +1,362 @@
+{
+ "locationType": "Mountains / Frozen North",
+ "enemy": "Eldritch",
+ "location": "The impossible peak",
+ "curios": [
+  {
+   "name": "Telescope case of coins",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a long brass-bound wooden telescope case on a wooden stand, its lid ajar, gold coins packed inside where the lens should lie",
+   "opened": "the same long wooden case on its stand with its lid thrown open, empty and lined with worn velvet",
+   "skills": [
+    "Lore",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Box half swallowed by stone",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a lump of warped grey stone that looks like melted wax, a small sealed box half swallowed into its side",
+   "opened": "the same warped stone lump with a box-shaped hollow in its side, empty",
+   "skills": [
+    "Mining",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Climber caught by tentacles",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "large",
+   "look": "a fit woman with a bare midriff and a fur-lined jacket sitting tangled in pale tentacles coming out of a cracked boulder, one arm pulling free, her face turned away",
+   "opened": "the same cracked boulder with the pale tentacles hacked short and limp, a torn jacket on the ground, nobody there",
+   "skills": [
+    "Melee",
+    "Magic",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Stargazer at the eyepiece",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad hairy-chested man in a star-patterned robe open to the waist, sitting on a stool at a brass telescope on a tripod, eye to the eyepiece, his back to us",
+   "opened": "the same broad man on the stool by the telescope with his wrists tied behind him and his ankles roped to the stool legs, a gag in his mouth",
+   "skills": [
+    "Roguery",
+    "Lore",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Violet glass lens",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a huge cracked round lens of violet glass standing upright in a brass ring frame on short legs",
+   "opened": "the same brass ring frame standing empty, a few violet glass shards in its bottom",
+   "skills": [
+    "Crafting",
+    "Magic",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Three same crates",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "three identical supply crates stacked one on another, each with the same dent in the same corner and the same frost",
+   "opened": "the same spot with only the bottom crate left, its lid pried off, empty",
+   "skills": [
+    "Cooking",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Star-chart cabinet",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "large",
+   "look": "a tall brass-handled cabinet of shallow drawers, one drawer pulled open holding rolled charts and a small glowing violet lens",
+   "opened": "the same tall cabinet with all its drawers pulled out and empty, rolled charts on the floor",
+   "skills": [
+    "Lore",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Observatory stove",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "large",
+   "look": "a squat cast-iron stove with a steaming kettle on top, two worn leather armchairs drawn up facing it, a rug beneath",
+   "opened": "the same stove gone cold with the kettle empty, the armchairs pushed back",
+   "skills": [
+    "Cooking",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Tentacle-split boulder",
+   "holds": [
+    "injure"
+   ],
+   "type": "Trap",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high split boulder with many small pale tentacles curling up out of the crack",
+   "opened": "the same split boulder with the tentacles shrunk back, only a dark wet stain in the crack",
+   "skills": [
+    "Melee",
+    "Magic",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Glowing armillary",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "medium",
+   "look": "a brass armillary sphere of nested rings on a stone pedestal, glowing soft white at its centre",
+   "opened": "the same brass armillary sphere on its pedestal, its rings stopped and its centre dark",
+   "skills": [
+    "Lore",
+    "Magic",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Mirror of eyes",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "large",
+   "look": "a tall standing mirror in a warped brass frame, the glass showing many staring eyes instead of a reflection",
+   "opened": "the same tall mirror with a cloth thrown over it, the cloth tied at the back",
+   "skills": [
+    "Spirit",
+    "Artistry",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Archway that leads back",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a lone stone archway standing by itself on bare rock, warped and leaning, violet light filling the space inside it",
+   "opened": "the same lone stone archway with plain empty air inside it, the violet light gone",
+   "skills": [
+    "Lore",
+    "Magic",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Pilgrim with too-long arms",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "person",
+   "size": "medium",
+   "look": "a hooded pilgrim figure sitting on a rock with its arms wrapped round its knees, the arms far too long and thin, its face hidden in the hood",
+   "opened": "the same rock with an empty pilgrim's cloak draped over it, nothing inside",
+   "skills": [
+    "Spirit",
+    "Ranged",
+    "Melee"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Looping path",
+   "look": "the walking ground is a rocky mountain path; behind it the path curving up the slope ahead and the same path curving down below it, a lone cairn on the bend",
+   "curioTypes": [
+    "Trap",
+    "Save",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "The same bend again",
+   "look": "the walking ground is the same rocky mountain path; behind it the same lone cairn on the bend, now leaning the other way, the peak strangely closer",
+   "curioTypes": [
+    "Barrier",
+    "Lurker",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Warped stair",
+   "look": "the walking ground is a landing of a stone stair; behind it the stair twisting up and over itself, some steps upside down, warped stone glowing violet in the cracks",
+   "curioTypes": [
+    "Barrier",
+    "Trap",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Observatory courtyard",
+   "look": "the walking ground is the flagstones of a courtyard; behind it an old stone observatory with a dome, its walls warped and bulging, a broken telescope on a tripod",
+   "curioTypes": [
+    "Storage",
+    "Stash",
+    "Rest spot"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Lens workshop",
+   "look": "the walking ground is the plank floor of a workshop; behind it grinding wheels and racks of lenses, star charts pinned to the wall, a violet glow from a lens on a bench",
+   "curioTypes": [
+    "Harvest",
+    "Cabinet",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Chart library",
+   "look": "the walking ground is the boarded floor of a round room; behind it curved shelves of star charts and brass instruments, a ladder on a rail, a staring eye painted on the ceiling",
+   "curioTypes": [
+    "Cabinet",
+    "Curse",
+    "Blessing"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cracked ridge",
+   "look": "the walking ground is a ridge of grey rock; behind it pale tentacles reaching out of cracks in the rock, the valley below lit violet",
+   "curioTypes": [
+    "Trap",
+    "Lurker",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Violet hollow",
+   "look": "the walking ground is frost over grey grit; behind it a hollow of warped stone glowing violet from within, rocks bent like melted wax",
+   "curioTypes": [
+    "Harvest",
+    "Curse",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Rising waterfall",
+   "look": "the walking ground is a shelf of wet rock; behind it a waterfall flowing upward into the sky from a pool, ice hanging upside down on the cliff",
+   "curioTypes": [
+    "Rest spot",
+    "Barrier",
+    "Trap"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Snowfield of eyes",
+   "look": "the walking ground is smooth snow; behind it a snowfield dotted with dark round staring eyes open in the snow, the peak above",
+   "curioTypes": [
+    "Curse",
+    "Lurker",
+    "Capture",
+    "Blessing"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Dome room",
+   "look": "the walking ground is the stone floor under the dome; behind it a giant brass telescope pointing up through the open slit of the dome, star charts on the curved walls, violet light falling from the sky",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Drowned altar",
+   "look": "the walking ground is a stone causeway; behind it a still black mountain lake with an altar standing in the water, tentacles breaking the surface round it, violet light where the world is thin",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

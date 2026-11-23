@@ -1,0 +1,379 @@
+{
+ "locationType": "Ruins",
+ "enemy": "Dragons",
+ "location": "The razed city",
+ "curios": [
+  {
+   "name": "Kobold-run coin press",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "large",
+   "look": "a heavy iron screw press on a stone block, a tray of freshly struck gold coins under it, little kobold footstools round it",
+   "opened": "the same iron coin press on its block, its tray empty",
+   "skills": [
+    "Smithing",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Melted dragon-slayer statue",
+   "holds": [
+    "gold",
+    "item"
+   ],
+   "type": "Hidden treasure",
+   "form": "object",
+   "size": "large",
+   "look": "a bronze statue of an armoured hero slumped by heat into a twisted lump, a jewelled crown still on its sagging head, gold coins melted into its folds",
+   "opened": "the same slumped bronze lump with the crown gone and the coins chiselled out of its folds",
+   "skills": [
+    "Smithing",
+    "Mining",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Box in a slumped spire tip",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "the melted copper tip of a tower spire lying on the ground, slumped like candle wax, a small sealed box in its hollow end",
+   "opened": "the same slumped copper spire tip with its hollow end empty",
+   "skills": [
+    "Athletics",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Woman in a pen of fused shields",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "large",
+   "look": "a low round pen of shields melted together at their edges, a fit woman in a soot-streaked tunic sitting inside it with her knees drawn up, face hidden by her hair",
+   "opened": "the same pen of fused shields with a gap hammered open in its side, nobody inside",
+   "skills": [
+    "Smithing",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Treasure hunter waiting",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad man in a soot-stained open shirt sitting on a scorched trunk, an empty sack folded over his knee, watching the sky with his face shaded by his hand",
+   "opened": "the same scorched trunk with the empty sack left on it, nobody there",
+   "skills": [
+    "Negotiation",
+    "Leadership",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Dragon priestess at the ash stone",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a woman in a long red robe patterned like scales kneeling with her forehead to a scorched stone, her back turned and her hair hanging over it",
+   "opened": "the same woman kneeling by the scorched stone with her hands tied behind her back with rope",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Fused gem lump",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a knee-high black melted lump from the jewellers' row, cut gems glinting red, green and blue all through it",
+   "opened": "the same black lump with its gems chipped out, empty pits left",
+   "skills": [
+    "Mining",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Charred grain jars",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a row of tall clay grain jars blackened by fire but whole, their wooden lids weighted with stones",
+   "opened": "the same row of clay jars with their lids off and empty inside",
+   "skills": [
+    "Cooking",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Well-head with its bucket",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a round stone well-head blackened by fire, its wooden winch and bucket still whole, clean water in the bucket",
+   "opened": "the same well-head with the bucket hanging empty and the winch unwound",
+   "skills": [
+    "Survival",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Glowing tower stub",
+   "holds": [
+    "injure"
+   ],
+   "type": "Exposure",
+   "form": "object",
+   "size": "large",
+   "look": "the slumped stub of a melted stone tower, still glowing dull red at its core, heat shimmering off it",
+   "opened": "the same tower stub cooled grey and cracked, no glow",
+   "skills": [
+    "Survival",
+    "Magic",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Wyrm-scale armour stand",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden armour stand wearing a coat of overlapping red dragon scales, a scale-covered shield leaning against its foot",
+   "opened": "the same armour stand bare, a few loose scales on the ground",
+   "skills": [
+    "Smithing",
+    "Tailoring",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Fuming lead roof slab",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "large",
+   "look": "a fallen slab of roof with its lead covering melted into dripping runs, grey fumes rising off it",
+   "opened": "the same fallen roof slab with its lead cooled into dull hard runs, no fumes",
+   "skills": [
+    "Alchemy",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Slumped portcullis",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "an iron portcullis melted and slumped into a twisted mass between two scorched stone posts",
+   "opened": "the same slumped portcullis with its bars cut and bent apart, a gap open through it",
+   "skills": [
+    "Smithing",
+    "Athletics",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Drake in a chimney stub",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "large",
+   "look": "a broken brick chimney stub standing alone, a scaly red tail curled out of its foot and thin smoke rising from its top",
+   "opened": "the same chimney stub cold and quiet, a shed red scale at its foot",
+   "skills": [
+    "Ranged",
+    "Melee",
+    "Animal Handling"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Glassed avenue",
+   "look": "the walking ground is street paving fused into black glass; behind it house fronts melted at their tops, huge claw marks down their walls",
+   "curioTypes": [
+    "Barrier",
+    "Exposure",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Melted tower plaza",
+   "look": "the walking ground is a scorched plaza; behind it three towers melted like candles with their tops slumped over, glints of gold in the rubble",
+   "curioTypes": [
+    "Lucky find",
+    "Exposure",
+    "Hidden treasure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Kobold hut town",
+   "look": "the walking ground is a trodden market square; behind it kobold huts of scorched planks and shields built in the old stalls, little ladders and smoke holes",
+   "curioTypes": [
+    "Stash",
+    "Storage",
+    "Rescue",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Clawed city gate",
+   "look": "the walking ground is the road through the city gate; behind it the gatehouse torn open by huge claws, its towers scorched black",
+   "curioTypes": [
+    "Barrier",
+    "Arms cache",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Jewellers' row",
+   "look": "the walking ground is a narrow cobbled lane; behind it shopfronts melted shut, glittering slag on their sills",
+   "curioTypes": [
+    "Harvest",
+    "Stash",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Broken bridge",
+   "look": "the walking ground is the broad stone deck of a bridge's last span, its deck filling the whole bottom quarter from edge to edge; behind its far edge the broken span dropping away and the scorched riverbanks",
+   "curioTypes": [
+    "Barrier",
+    "Lurker",
+    "Spring",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ash-buried temple",
+   "look": "the walking ground is a temple floor under drifts of ash; behind it scorched columns with the roof gone, a toppled altar",
+   "curioTypes": [
+    "Capture",
+    "Harvest",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Kobold cellar tunnels",
+   "look": "the walking ground is the brick floor of a cellar; behind it tunnels dug by kobolds through the walls, little lamps, heaps of scavenged pots",
+   "curioTypes": [
+    "Storage",
+    "Rescue",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Burnt gardens",
+   "look": "the walking ground is a gravel path; behind it black stumps of trees, a dry pond, a well-head and a scorched summer house",
+   "curioTypes": [
+    "Spring",
+    "Hire",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Scorched cathedral",
+   "look": "the walking ground is the long nave floor; behind it blackened pillars, the vault fallen in with sky showing, lead frozen in drips from the window frames",
+   "curioTypes": [
+    "Hidden treasure",
+    "Foul air",
+    "Arms cache",
+    "Exposure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Roost on a heap of gold",
+   "look": "the walking ground is scorched rock at the foot of the roost; behind it a broken tower top serving as a roost at one side, gold spilled down its rubble, huge claw marks in the stone",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Melted throne hall",
+   "look": "the walking ground is the scorched floor of a palace hall; behind it pillars slumped by heat, the throne melted on its dais at one side, glints of gold in the ash",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

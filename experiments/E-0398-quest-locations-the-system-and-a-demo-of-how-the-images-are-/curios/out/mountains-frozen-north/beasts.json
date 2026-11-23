@@ -1,0 +1,360 @@
+{
+ "locationType": "Mountains / Frozen North",
+ "enemy": "Beasts",
+ "location": "The snow wastes",
+ "curios": [
+  {
+   "name": "Clawed fur-trader's box",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "a small iron strongbox lying among gnawed bones, deep claw marks scored across its lid",
+   "opened": "the same iron strongbox with its scored lid wrenched open, empty among the bones",
+   "skills": [
+    "Smithing",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Box in the drift",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "small",
+   "look": "a small sealed box half buried in a snowdrift, a frozen boot beside it, huge paw prints round it",
+   "opened": "the same snowdrift dug open, a box-shaped hollow and the frozen boot left",
+   "skills": [
+    "Nature",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Hunter pinned by a dead elk",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "large",
+   "look": "a muscular man in torn furs lying pinned under a huge dead elk, his hairy chest bare under his torn coat, one arm free",
+   "opened": "the same dead elk lying on the snow, rolled aside, a torn fur coat beside it, nobody there",
+   "skills": [
+    "Athletics",
+    "Animal Handling",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Wolf-rider at rest",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit woman in a white wolf-pelt cloak and a fur bodice sitting on a rock, a bone whistle on a cord, a wolf saddle at her feet",
+   "opened": "the same fit woman sitting on the rock with her wrists roped together and her ankles tied, a gag in her mouth, the wolf saddle beside her",
+   "skills": [
+    "Animal Handling",
+    "Intimidation",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Giant ram's horn",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a huge curled horn from some giant ram, frozen half into the snow",
+   "opened": "the same patch of snow with a curled hollow where the horn lay",
+   "skills": [
+    "Crafting",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Fresh-killed reindeer",
+   "holds": [
+    "goods"
+   ],
+   "type": "Forage",
+   "form": "object",
+   "size": "medium",
+   "look": "a reindeer carcass lying on the snow, newly killed and unspoiled, its antlers wide",
+   "opened": "the same patch of snow with only antlers and a few bones left",
+   "skills": [
+    "Cooking",
+    "Survival",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Healer's sled kit",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a small sled with a frozen leather bag of bottles and bandages tied on it, a carved horn amulet hanging off its rail",
+   "opened": "the same small sled with the leather bag open and empty, the amulet gone",
+   "skills": [
+    "Doctor",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Hot spring rocks",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high ring of dark rocks round a pool of steaming clear water in the snow",
+   "opened": "the same ring of dark rocks with the pool drained low, steam thinning",
+   "skills": [
+    "Survival",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Snow-capped boulder",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a big boulder capped with a heavy overhanging lip of snow and ice, cracks through the snow",
+   "opened": "the same boulder with its snow cap broken off and heaped round its foot",
+   "skills": [
+    "Survival",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Pack-leader skull pole",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "large",
+   "look": "a huge wolf skull on a pole with hide streamers, a ring of stones round its foot",
+   "opened": "the same pole with the skull taken down and set on the stones, the streamers torn",
+   "skills": [
+    "Spirit",
+    "Intimidation",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Festering elk carcass",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "large",
+   "look": "a half-eaten elk carcass lying on the snow, its wounds black and festering",
+   "opened": "the same carcass dragged aside and covered with snow",
+   "skills": [
+    "Doctor",
+    "Nature",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Ice-slab jumble",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a jumble of great upended ice slabs, each taller than a man, claw marks scored on them",
+   "opened": "the same ice slabs with a gap broken through, slabs toppled to the sides",
+   "skills": [
+    "Athletics",
+    "Mining",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "White wolf in the drift",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a big white wolf lying flat in a snowdrift, only its eyes and ears showing",
+   "opened": "the same snowdrift with a wolf-shaped hollow in it, empty",
+   "skills": [
+    "Ranged",
+    "Animal Handling",
+    "Melee"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Track field",
+   "look": "the walking ground is wind-packed snow; behind it a white plain crossed by huge tracks, a lone dead tree, low hills",
+   "curioTypes": [
+    "Lucky find",
+    "Rockfall",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Claw-marked pines",
+   "look": "the walking ground is snow under pines; behind it pine trunks scored with deep claw marks, broken branches, tracks between the trees",
+   "curioTypes": [
+    "Lurker",
+    "Forage",
+    "Blessing"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Drift ridge",
+   "look": "the walking ground is a hard crust of snow; behind it a long wind-carved drift ridge, a cave mouth dark in its side",
+   "curioTypes": [
+    "Rockfall",
+    "Barrier",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Gnawed-bone hollow",
+   "look": "the walking ground is snow strewn with bones; behind it a hollow full of gnawed bones and torn hides, a frozen kill half eaten",
+   "curioTypes": [
+    "Stash",
+    "Sickness",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Frozen lake",
+   "look": "the walking ground is the ice of a frozen lake; behind it the flat ice stretching away, huge tracks crossing it, black mountains on the far shore",
+   "curioTypes": [
+    "Barrier",
+    "Save",
+    "Forage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Den slope",
+   "look": "the walking ground is a path across a snowy slope; behind it den mouths dug into the slope, bones at their doors, tracks in and out",
+   "curioTypes": [
+    "Lurker",
+    "Capture",
+    "Rockfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hot-spring rocks",
+   "look": "the walking ground is wet dark rock; behind it steaming pools among dark rocks, green moss in the warmth, steam drifting",
+   "curioTypes": [
+    "Spring",
+    "Cabinet",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hunters' camp ruin",
+   "look": "the walking ground is trampled snow; behind it a torn hunters' tent and a broken sled, gnawed bones, claw marks on a cache post",
+   "curioTypes": [
+    "Cabinet",
+    "Stash",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ice-slab field",
+   "look": "the walking ground is a path through ice; behind it great tilted slabs of ice like broken teeth, claw marks on them",
+   "curioTypes": [
+    "Barrier",
+    "Harvest",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Wind-carved rocks",
+   "look": "the walking ground is bare wind-scoured rock; behind it strange rocks carved by wind, a skull pole among them, the snow plain beyond",
+   "curioTypes": [
+    "Blessing",
+    "Sickness",
+    "Forage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Great den",
+   "look": "the walking ground is the floor of a huge cave; behind it a vast den lined with bones and hides, a great bed of furs at the right side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Mammoth graveyard",
+   "look": "the walking ground is snow among bones; behind it huge mammoth skeletons half buried in the snow, tusks curving up like arches",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

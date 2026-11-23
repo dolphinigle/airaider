@@ -1,0 +1,379 @@
+{
+ "locationType": "Settlement",
+ "enemy": "Mermen",
+ "location": "The harbour town",
+ "curios": [
+  {
+   "name": "Coins in a barnacled diving bell",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "large",
+   "look": "a small brass diving bell lying tipped on its side on the planks, crusted with barnacles and green weed, old coins heaped in its open mouth",
+   "opened": "the same diving bell on its side with its mouth empty, barnacles chipped off its rim",
+   "skills": [
+    "Mining",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Shell-hoard basket",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Treasure room",
+   "form": "object",
+   "size": "medium",
+   "look": "a big woven seaweed basket crusted with shells, a sealed iron-bound coffer sitting among pearls and coral in it, two big crabs on its rim",
+   "opened": "the same seaweed basket with the pearls and coral pushed aside, the coffer gone, the crabs gone",
+   "skills": [
+    "Animal Handling",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Dockhand under a fallen crate",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "large",
+   "look": "a broad muscular bare-chested man lying on his back pinned under a big fallen cargo crate, one arm thrown over his face",
+   "opened": "the same cargo crate levered off onto its side, a dropped cargo hook beside it, nobody there",
+   "skills": [
+    "Doctor",
+    "Crafting",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Smuggler between crews",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit curvy woman in a long sea coat open over a laced corset, a tricorn hat low over her face, sitting on a sea chest with a coil of rope at her boots",
+   "opened": "the same sea chest with the coil of rope and the tricorn hat left on its lid, nobody there",
+   "skills": [
+    "Negotiation",
+    "Leadership",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Harbourmaster on the take",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad muscular bearded man in an open harbourmaster's coat over a bare chest, sitting on a bollard, counting a heap of pearls from a shell into a pouch",
+   "opened": "the same man sitting on the bollard with his hands tied behind him, the shell of pearls on the planks beside him",
+   "skills": [
+    "Intimidation",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Kraken beak in a crate",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a huge black hooked beak as big as a barrel lying in an open crate of wet straw, lashed down with rope",
+   "opened": "the same open crate with the rope cut and only wet straw left inside",
+   "skills": [
+    "Lore",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Chandler's shelf",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a ship chandler's tall shelf of brass lanterns, coiled rope, tins of tar and folded sailcloth",
+   "opened": "the same shelf stripped bare but for one dented lantern",
+   "skills": [
+    "Crafting",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Pawnbroker's counter",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "large",
+   "look": "a pawnbroker's wooden counter with a glass top, pocket watches, rings and a pearl necklace laid out inside, a little brass bell on the counter",
+   "opened": "the same counter with its glass top lifted, the velvet inside bare",
+   "skills": [
+    "Artistry",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Mussel-pot brazier",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "medium",
+   "look": "a big iron pot of steaming mussels on a brazier, a round loaf and a jug of ale on a crate beside it",
+   "opened": "the same pot on its brazier full of empty shells, the fire burned low",
+   "skills": [
+    "Cooking",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Boiling tar cauldron",
+   "holds": [
+    "injure"
+   ],
+   "type": "Exposure",
+   "form": "object",
+   "size": "large",
+   "look": "a big iron cauldron of black pitch on a fire, bubbling and spitting over the rim, a long tar mop leaning in it",
+   "opened": "the same cauldron with its fire out, the pitch set hard and black",
+   "skills": [
+    "Crafting",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Figurehead with candles",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "large",
+   "look": "a carved and painted wooden ship's figurehead of a crowned woman standing upright on a crate, candles and flowers set at its foot",
+   "opened": "the same figurehead on its crate with the candles burned to stubs",
+   "skills": [
+    "Spirit",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Bad oyster stall",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "large",
+   "look": "a fishmonger's stall table heaped with gaping grey oysters, flies over them, a slop bucket under the table",
+   "opened": "the same stall table scraped bare, the oysters dumped in the slop bucket",
+   "skills": [
+    "Cooking",
+    "Doctor",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Toppled harbour crane",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a toppled wooden harbour crane lying in a heap of beams, its iron hook and chain tangled through the wreck",
+   "opened": "the same crane beams dragged apart, a way open through them",
+   "skills": [
+    "Smithing",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Fishmonger with webbed hands",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "person",
+   "size": "medium",
+   "look": "a tall figure in a hooded oilskin cloak standing behind a fish crate, webbed green fingers resting on the crate's edge, face hidden in the hood",
+   "opened": "the same fish crate with a wet oilskin cloak dropped over it, nobody there",
+   "skills": [
+    "Ranged",
+    "Melee",
+    "Intimidation"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Wharf",
+   "look": "the walking ground is the broad plank wharf, filling the whole bottom quarter from edge to edge; behind it moored ships with furled sails, cargo nets on the cranes, the harbour water",
+   "curioTypes": [
+    "Barrier",
+    "Storage",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fish market",
+   "look": "the walking ground is the wet cobbles of the fish market; behind it stalls under striped awnings heaped with fish, scales hanging from beams, shell totems on the posts",
+   "curioTypes": [
+    "Sickness",
+    "Lurker",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Customs house",
+   "look": "the walking ground is the flagged floor of the customs hall; behind it a long counter with scales, ledgers on shelves, seized goods stacked in a barred cage",
+   "curioTypes": [
+    "Stash",
+    "Capture",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Chandlery",
+   "look": "the walking ground is the boards of a ship chandler's shop; behind it shelves of lanterns and rope, sails folded on a counter, a ship's model in the window",
+   "curioTypes": [
+    "Storage",
+    "Cabinet",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tar yard",
+   "look": "the walking ground is a tarry yard by the slipway; behind it a boat hauled up on the slip, tar barrels and fires, coils of rope",
+   "curioTypes": [
+    "Exposure",
+    "Save",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Seamen's tavern",
+   "look": "the walking ground is the sawdust floor of a seamen's tavern; behind it a bar of kegs, nets and floats hung from the beams, a shark's jaw over the hearth",
+   "curioTypes": [
+    "Hire",
+    "Rest spot",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tide pools",
+   "look": "the walking ground is a flat shelf of rock below the seawall, filling the whole bottom quarter; behind it tide pools glinting among weed-hung rocks, shell totems stacked on the boulders, the sea beyond",
+   "curioTypes": [
+    "Treasure room",
+    "Harvest",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sailors' chapel",
+   "look": "the walking ground is the flagged aisle of a little sailors' chapel; behind it model ships hung from the roof, candles at the altar, an anchor leaning in the corner",
+   "curioTypes": [
+    "Blessing",
+    "Rest spot",
+    "Treasure room"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Wreck yard",
+   "look": "the walking ground is shingle among wrecked boats; behind it boats stove in and broken, ribs of a hull, a shell totem built from wreckage",
+   "curioTypes": [
+    "Barrier",
+    "Exposure",
+    "Blessing"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Net-drying green",
+   "look": "the walking ground is the grass above the beach; behind it nets hung to dry on tall poles, upturned boats, a row of fishermen's cottages",
+   "curioTypes": [
+    "Sickness",
+    "Lurker",
+    "Treasure room"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Lighthouse jetty",
+   "look": "the walking ground is the broad stone jetty, filling the whole bottom quarter from edge to edge; behind it the open sea on both sides, the lighthouse at the far end",
+   "curioTypes": [],
+   "hosts": [
+    "fight"
+   ]
+  },
+  {
+   "name": "Flooded warehouse",
+   "look": "the walking ground is a raised loading platform in a warehouse, filling the whole bottom quarter; behind it the floor flooded with sea water, floating crates, shell totems hung from the beams at both sides",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Tide grotto",
+   "look": "the walking ground is a wet rock ledge in the tide grotto, filling the whole bottom quarter; behind it a sea cave with green water, a coral shrine heaped with offerings at one side, shell totems along the walls",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ]
+}

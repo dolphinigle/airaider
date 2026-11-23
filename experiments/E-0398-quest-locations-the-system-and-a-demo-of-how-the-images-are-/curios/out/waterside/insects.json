@@ -1,0 +1,365 @@
+{
+ "locationType": "Waterside",
+ "enemy": "Insects",
+ "location": "The burrow beach",
+ "curios": [
+  {
+   "name": "Coin jar in a burrow mound",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "a fat clay jar of coins half dug out of a knee-high mound of sand with a burrow hole beside it, its wax seal cracked",
+   "opened": "the same sand mound dug open, the clay jar lying on its side, empty",
+   "skills": [
+    "Mining",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Box webbed to a buoy",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "an old red barrel-buoy lying on its side wrapped in thick grey web, a small sealed box caught in the web against it",
+   "opened": "the same barrel-buoy with its web cut open and peeled back, the box gone",
+   "skills": [
+    "Tailoring",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Swimmer stuck in a burrow mound",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit, curvy woman in a wet bathing shift stuck to her waist in the mouth of a big sand burrow mound, both arms braced on its rim, hair over her face",
+   "opened": "the same burrow mound with its mouth dug wide and empty, handprints in the sand of its rim, nobody there",
+   "skills": [
+    "Athletics",
+    "Animal Handling",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Egg-collector at his basket",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a hunky man in a wide straw hat and an open shirt kneeling by a basket of pale glistening egg sacs, a long spoon in his hand, the hat brim hiding his face",
+   "opened": "the same man kneeling by his basket with his wrists roped behind his back and his ankles tied, a cloth gag in his mouth, the straw hat knocked off",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Iridescent wing case",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a single huge beetle wing case as tall as a man propped on its edge in the sand, shining green, blue and gold",
+   "opened": "the same wing case with a big piece sawn out of it, a clean square edge, shell dust on the sand",
+   "skills": [
+    "Crafting",
+    "Artistry",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Salt-works crates",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a stack of wooden crates of coarse sea salt and tied sacks of dried fish, a long wooden salt rake laid on top",
+   "opened": "the same spot with one broken salt crate left, white salt spilled round it",
+   "skills": [
+    "Cooking",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Venom-milker's bench",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "large",
+   "look": "a low wooden bench with a padded clamp and a glass milking cup, a rack of little stoppered vials of amber antidote",
+   "opened": "the same bench with the vial rack empty, the clamp undone",
+   "skills": [
+    "Alchemy",
+    "Doctor",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Aloe barrel",
+   "holds": [
+    "healing"
+   ],
+   "type": "Remedy",
+   "form": "object",
+   "size": "medium",
+   "look": "a half-barrel planter full of fat, spiky green aloe plants, a few leaves cut open and oozing clear healing gel",
+   "opened": "the same half-barrel with its aloe plants cut back to stumps",
+   "skills": [
+    "Nature",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Sand-flea mound",
+   "holds": [
+    "injure"
+   ],
+   "type": "Vermin",
+   "form": "object",
+   "size": "medium",
+   "look": "a knee-high mound of damp sand pocked all over with holes, swarming with black biting sand-fleas the size of thumbs",
+   "opened": "the same sand mound soaked dark with brine and quiet, a few dead fleas on top",
+   "skills": [
+    "Nature",
+    "Alchemy",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Rack of beetle-shell shields",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "large",
+   "look": "a driftwood rack of round shields cut from glossy black beetle shell, a heap of chitin spear tips in a basket at its foot",
+   "opened": "the same driftwood rack with only two cracked shields left on it",
+   "skills": [
+    "Melee",
+    "Smithing",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Pheromone-soaked log",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "large",
+   "look": "a big driftwood log oozing a thick sticky yellow pheromone from cracks along its length, a haze of sweet yellow fumes over it",
+   "opened": "the same driftwood log with the yellow ooze scraped off and sand thrown over it",
+   "skills": [
+    "Alchemy",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Webbed wreck spars",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "broken ship spars and planks stood up and bound into a high barricade with thick white web, a few husks stuck in it",
+   "opened": "the same webbed spars burned and cut through in the middle, a gap through them",
+   "skills": [
+    "Melee",
+    "Tailoring",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Legs under a fishing net",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a heap of old brown fishing net on the sand, long hairy jointed legs poking out from under it here and there",
+   "opened": "the same heap of fishing net lifted and pinned down, a shrivelled empty husk beneath it",
+   "skills": [
+    "Melee",
+    "Ranged",
+    "Animal Handling"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Burrow dunes",
+   "look": "the walking ground is firm sand; behind it dunes riddled with round burrow holes, husks lying at their mouths",
+   "curioTypes": [
+    "Stash",
+    "Vermin",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Webbed boat",
+   "look": "the walking ground is wet sand; behind it a beached fishing boat shrouded in grey webs, egg sacs hung in its rigging",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Egg flats",
+   "look": "the walking ground is crusted sand; behind it clusters of pale egg sacs half buried along the shore, the sea calm beyond",
+   "curioTypes": [
+    "Foul air",
+    "Harvest",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fishers' camp",
+   "look": "the walking ground is trampled shingle; behind it torn canvas shelters and abandoned net racks, a cold fire ring",
+   "curioTypes": [
+    "Storage",
+    "Capture",
+    "Remedy"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Husk heaps",
+   "look": "the walking ground is shingle; behind it heaps of shed husks as big as boats, sand blown into them",
+   "curioTypes": [
+    "Harvest",
+    "Lurker",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Salt pans",
+   "look": "the walking ground is a raised dyke path, filling the bottom quarter from edge to edge; behind it square salt pans glinting white, a salt shed at one side, burrows in the dyke bank",
+   "curioTypes": [
+    "Storage",
+    "Remedy",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Wrack line",
+   "look": "the walking ground is sand with a line of wrack; behind it driftwood tangled with webs, the sea breaking",
+   "curioTypes": [
+    "Lucky find",
+    "Vermin",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Dune grass",
+   "look": "the walking ground is a sandy path through marram grass; behind it tall grass, a webbed fence of old posts, burrows in the slope",
+   "curioTypes": [
+    "Capture",
+    "Barrier",
+    "Cabinet",
+    "Remedy"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Burrowed cliff",
+   "look": "the walking ground is a rock shelf at the cliff foot; behind it a soft sandstone cliff honeycombed with burrows, husks hanging out of them",
+   "curioTypes": [
+    "Arms cache",
+    "Cabinet",
+    "Vermin"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Burrow tunnel",
+   "look": "the walking ground is the floor of a broad tunnel of packed sand; behind it rounded walls with side burrows, roots hanging from the roof, daylight from one side",
+   "curioTypes": [
+    "Save",
+    "Foul air",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hive mound",
+   "look": "the walking ground is hardened sand before the hive; behind it a towering hive mound of grey sand and spit, its openings at the sides, husks heaped round its foot",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Brood chamber",
+   "look": "the walking ground is the smooth floor of a great chamber in the hive; behind it walls of combed sand cells, egg sacs glistening in niches at the sides",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Remedy": "a natural cure to take where it grows or is kept: a seaweed poultice tub, fire-lilies, aloe (healing that is neither water, a rest nor a person)",
+  "Vermin": "a nest or heap of stinging, biting or draining creatures: leeches, sand-fleas, jellyfish, urchins, rats (the image model refuses rigged weapons, E-0398 v25)"
+ }
+}

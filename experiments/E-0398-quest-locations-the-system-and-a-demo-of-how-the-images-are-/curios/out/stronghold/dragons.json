@@ -1,0 +1,391 @@
+{
+ "locationType": "Stronghold",
+ "enemy": "Dragons",
+ "location": "The roosted castle",
+ "curios": [
+  {
+   "name": "Kobold coin nest",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a knee-high nest of twigs, rags and scorched cloth heaped with stolen gold coins, brass buttons and spoons",
+   "opened": "the same nest of twigs and rags pulled apart, a few brass buttons left in it",
+   "skills": [
+    "Intimidation",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Box fused in melted gold",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Treasure room",
+   "form": "object",
+   "size": "medium",
+   "look": "a lumpy waist-high heap of gold coins melted together by dragonfire, a small sealed iron box stuck fast in its top",
+   "opened": "the same lump of melted gold with a box-shaped hole chipped out of its top",
+   "skills": [
+    "Smithing",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Dragon's prize on a chain",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a torn low-cut fine gown sitting on the ground, chained by one ankle to a big iron ring set in a boulder, hair over her face",
+   "opened": "the same boulder with its iron ring and broken chain lying open, a torn strip of gown beside it, nobody there",
+   "skills": [
+    "Smithing",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Knight who came too late",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a hunky broad knight in scorched plate sitting on a boulder, his helmet in his lap, his sword planted point down before him, head bowed with dark hair over his face",
+   "opened": "the same boulder with a scorched gauntlet left on it, nobody there",
+   "skills": [
+    "Leadership",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Dragonkin polishing gold",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy dragonkin woman with small horns, red-scaled forearms and a tail, in a short wrap showing her midriff, kneeling with her back turned, polishing a gold goblet from a small heap of treasure",
+   "opened": "the same dragonkin woman kneeling by the treasure, wrists roped behind her back and ankles tied, a cloth gag in her mouth, the goblet dropped",
+   "skills": [
+    "Intimidation",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Shed scale heap",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a heap of huge shed red dragon scales, each the size of a shield, shining like enamel",
+   "opened": "the same spot with only a few cracked small scales left",
+   "skills": [
+    "Tailoring",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Kobold trade sledge",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a small wooden sledge stacked with bolts of looted cloth, copper pots and sacks, a squat grey pack lizard in harness at its front",
+   "opened": "the same wooden sledge emptied, the pack lizard lying beside it asleep in its harness",
+   "skills": [
+    "Animal Handling",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Kobold altar",
+   "holds": [
+    "item"
+   ],
+   "type": "Shrine",
+   "form": "object",
+   "size": "medium",
+   "look": "a small stone altar with a crude carved dragon idol, a jewelled cup, a silver dagger and a heap of shiny trinkets laid before it",
+   "opened": "the same small stone altar with its dragon idol, the jewelled cup and dagger gone, a few trinkets left",
+   "skills": [
+    "Artistry",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Cracked hot cistern",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a big stone cistern cracked by dragonfire, brimming with steaming hot water, a wooden bucket on its rim",
+   "opened": "the same cracked stone cistern drained low, the bucket upturned on its rim",
+   "skills": [
+    "Mining",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Burning beams",
+   "holds": [
+    "injure"
+   ],
+   "type": "Exposure",
+   "form": "object",
+   "size": "large",
+   "look": "a heap of fallen charred roof beams and slates still burning, heat and smoke rising",
+   "opened": "the same heap of charred beams black and cold, a little grey smoke",
+   "skills": [
+    "Athletics",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Dead knights' gear",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a heap of scorched armour, notched swords and shields, a long dragon lance lying across the top",
+   "opened": "the same heap thinned out, the lance and the best swords gone",
+   "skills": [
+    "Smithing",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Cursed gold heap",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "medium",
+   "look": "a small heap of red-gold coins on a black scorched stone, a faint red shimmer on them, claw marks scored round it",
+   "opened": "the same small heap of coins covered with a heavy cloth weighted down with stones",
+   "skills": [
+    "Lore",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Fallen roof beams",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a tangle of huge charred roof beams and broken slates fallen across the way",
+   "opened": "the same charred beams hauled aside, a clear way through the middle",
+   "skills": [
+    "Crafting",
+    "Mining",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Sleeping drake",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "large",
+   "look": "a horse-sized red drake curled asleep on a heap of rubble, smoke curling from its nostrils, one eye a slit",
+   "opened": "the same red drake curled on its rubble deep asleep, a heavy leather hood tied over its head",
+   "skills": [
+    "Animal Handling",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Scorched gate",
+   "look": "the walking ground is a cobbled road blackened by fire; behind it the castle gate with its gate burned away, huge claw marks gouged down the gate towers",
+   "curioTypes": [
+    "Barrier",
+    "Lurker",
+    "Exposure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Kobold yard",
+   "look": "the walking ground is the trampled outer court; behind it crude kobold huts of scrap built against the walls, washing lines and little cookfires",
+   "curioTypes": [
+    "Stash",
+    "Storage",
+    "Capture",
+    "Shrine"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Claw-scored wall-walk",
+   "look": "the walking ground is the broad stone wall-walk, its deck filling the whole bottom quarter from edge to edge; behind it the battlements torn by huge claw marks, the scorched hills far below",
+   "curioTypes": [
+    "Lurker",
+    "Exposure",
+    "Hire",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Burned chapel",
+   "look": "the walking ground is the scorched aisle of the chapel; behind it charred pews, melted windows, a fallen bell",
+   "curioTypes": [
+    "Shrine",
+    "Curse",
+    "Rescue",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Roofless great hall",
+   "look": "the walking ground is the great hall's floor strewn with slates; behind it walls standing open to the sky, the roof beams torn away, a scorched long table",
+   "curioTypes": [
+    "Barrier",
+    "Arms cache",
+    "Exposure",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Kitchens",
+   "look": "the walking ground is the flagstone kitchen floor; behind it a great hearth, kobold-sized stools, copper pots stolen off their hooks",
+   "curioTypes": [
+    "Storage",
+    "Spring",
+    "Stash",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Kobold warren",
+   "look": "the walking ground is the earth floor of a cellar; behind it kobold tunnels dug into the walls, ladders, heaps of shiny trinkets",
+   "curioTypes": [
+    "Stash",
+    "Shrine",
+    "Capture",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Melted armoury",
+   "look": "the walking ground is the armoury's flagstones; behind it racks of armour melted together, puddles of cooled steel on the walls",
+   "curioTypes": [
+    "Arms cache",
+    "Harvest",
+    "Treasure room"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tower stair",
+   "look": "the walking ground is a wide stone landing in a broken tower; behind it a stair climbing up to open sky, scorched rock, a hole torn in the wall",
+   "curioTypes": [
+    "Rescue",
+    "Curse",
+    "Harvest",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Broken treasury",
+   "look": "the walking ground is the stone floor of the treasury; behind it a vault door torn off its hinges, empty shelves, glints of gold in the cracks",
+   "curioTypes": [
+    "Treasure room",
+    "Curse",
+    "Harvest",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hot spring court",
+   "look": "the walking ground is cracked flagstones; behind it steam rising from split cisterns, scorched trees, a fallen statue",
+   "curioTypes": [
+    "Spring",
+    "Hire",
+    "Exposure",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "The roost",
+   "look": "the walking ground is a slope of scattered coins at the foot of the hoard; behind it a great heap of gold and treasure in the roofless keep, huge claw marks in the walls, scorched rock all round",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Keep top",
+   "look": "the walking ground is the broken floor at the top of the roofless keep; behind it jagged walls open to the sky, scorched rock and a huge claw-scored chimney at one side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

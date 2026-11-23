@@ -1,0 +1,383 @@
+{
+ "locationType": "Stronghold",
+ "enemy": "Ghosts",
+ "location": "The feast hall",
+ "curios": [
+  {
+   "name": "Frosted coin tureen",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a big silver tureen with a domed lid on a small wheeled serving cart, white frost over its lid, gold coins heaped inside showing under the lid's rim",
+   "opened": "the same serving cart with the tureen's lid set beside it, the tureen empty, the frost melting",
+   "skills": [
+    "Roguery",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Bride's dowry casket",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Treasure room",
+   "form": "object",
+   "size": "small",
+   "look": "a small painted wooden casket with gilt corners and a locked clasp on a frosted velvet footstool, a dried bridal wreath laid over it",
+   "opened": "the same frosted velvet footstool with the dried bridal wreath on it, the casket gone",
+   "skills": [
+    "Artistry",
+    "Lore",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Entranced guest",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a low-cut dark velvet gown sitting stiffly on a high stool at a small frosted side table, head bowed, face hidden by her hair, a goblet in her hand, white frost creeping over her bare shoulders",
+   "opened": "the same stool pushed back from the small table, the goblet tipped over, a velvet shawl left on the stool, nobody there",
+   "skills": [
+    "Spirit",
+    "Doctor",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Medium at the seance table",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad-shouldered man in a loose open-necked shirt kneeling with his back turned at a small round table, hands spread flat on it, a crystal ball and a candle on the table",
+   "opened": "the same man kneeling by the round table, wrists roped behind his back and ankles tied, a cloth gag in his mouth, the candle out",
+   "skills": [
+    "Spirit",
+    "Roguery",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Frost-hung chandelier",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a big fallen iron chandelier lying on the floor on its side, its candles toppled, long pale icicles of ghost-frost hanging from its arms",
+   "opened": "the same fallen iron chandelier with its icicles snapped off, only stubs left on its arms",
+   "skills": [
+    "Magic",
+    "Alchemy",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Cold feast sideboard",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a long carved oak sideboard laden with frosted roast fowl, round loaves, wheels of cheese and stoppered wine jugs",
+   "opened": "the same carved oak sideboard cleared but for crumbs and one empty jug",
+   "skills": [
+    "Cooking",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Lady's vanity",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall carved dressing table with a frost-clouded oval mirror, crystal perfume bottles and a closed jewel case with a tiny lock",
+   "opened": "the same dressing table with the jewel case standing open and empty, the perfume bottles pushed aside",
+   "skills": [
+    "Artistry",
+    "Roguery",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Warm hearth chair",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "medium",
+   "look": "a winged leather armchair with a fur throw beside an iron fire basket burning with a warm fire, a kettle on a hook over it",
+   "opened": "the same armchair with the fur throw rumpled, the fire basket burned down to red embers, the kettle empty",
+   "skills": [
+    "Survival",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Frozen wine fountain",
+   "holds": [
+    "injure"
+   ],
+   "type": "Exposure",
+   "form": "object",
+   "size": "medium",
+   "look": "a tiered silver wine fountain on a round stone foot frozen solid, red ice hanging from its tiers, white cold rolling off it",
+   "opened": "the same tiered silver fountain thawed, dripping, a puddle of red wine in its bottom bowl",
+   "skills": [
+    "Survival",
+    "Magic",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "The knight's empty chair",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "medium",
+   "look": "a carved high-backed chair with a sword laid across its seat and a full silver goblet on its arm, a folded blue cloak hung over its back",
+   "opened": "the same high-backed chair with the sword laid across its seat, the silver goblet drained and set upside down on its arm",
+   "skills": [
+    "Spirit",
+    "Leadership",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Weeping portrait",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall gilt-framed portrait of a pale lady on a wooden easel, her painted face scratched out, frost tears running down the canvas",
+   "opened": "the same portrait on its easel with a black cloth draped over it",
+   "skills": [
+    "Spirit",
+    "Artistry",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Ice-sealed door",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a tall carved oak door in a free-standing stone frame, shut and coated in a thick layer of blue-white ice",
+   "opened": "the same carved oak door standing open in its stone frame, broken ice heaped at its foot",
+   "skills": [
+    "Magic",
+    "Mining",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Headless armour",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a full suit of plate armour standing on a wooden stand, one gauntlet gripping a long poleaxe upright, its empty helm sitting on the floor at its feet",
+   "opened": "the same wooden stand with the armour collapsed into a heap of plates at its foot, the poleaxe lying across them",
+   "skills": [
+    "Melee",
+    "Spirit",
+    "Lore"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Snowbound gate",
+   "look": "the walking ground is a frosted cobble road; behind it the castle's gatehouse with frost on its stones, candles lit in a high window, a snow-heavy pine at one side",
+   "curioTypes": [
+    "Barrier",
+    "Lurker",
+    "Exposure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Entrance hall",
+   "look": "the walking ground is a chequered marble floor; behind it a wide sweeping staircase, family portraits in gilt frames, toppled candlesticks on the steps",
+   "curioTypes": [
+    "Curse",
+    "Lurker",
+    "Treasure room",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Minstrels' gallery",
+   "look": "the walking ground is the plank deck of the minstrels' gallery, filling the whole bottom quarter from edge to edge; behind its carved balustrade the great hall drops away below with its long table, music stands and an abandoned harp at one side",
+   "curioTypes": [
+    "Capture",
+    "Curse",
+    "Blessing"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Kitchens",
+   "look": "the walking ground is the flagstone kitchen floor; behind it roasting spits over a cold great hearth, copper pots on hooks, frost on the bread ovens",
+   "curioTypes": [
+    "Storage",
+    "Rest spot",
+    "Exposure",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ballroom",
+   "look": "the walking ground is polished parquet; behind it tall frosted windows and gilt mirrors between them, toppled candelabra, a dais for musicians at one side",
+   "curioTypes": [
+    "Save",
+    "Stash",
+    "Blessing",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Lady's bedchamber",
+   "look": "the walking ground is rugs over floorboards; behind it a curtained four-poster bed, a tall wardrobe and a frosted window seat",
+   "curioTypes": [
+    "Cabinet",
+    "Treasure room",
+    "Save",
+    "Curse"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Library",
+   "look": "the walking ground is rugs over floorboards; behind it tall shelves of books with a rolling ladder, a reading desk, a cold fireplace, a globe at one side",
+   "curioTypes": [
+    "Capture",
+    "Cabinet",
+    "Rest spot",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Winter garden",
+   "look": "the walking ground is a raked gravel path; behind it the frosted glass panes of a garden house, dead orange trees in big tubs, a dry stone fish basin",
+   "curioTypes": [
+    "Exposure",
+    "Harvest",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Frozen courtyard",
+   "look": "the walking ground is snow-dusted flagstones; behind it frosted statues of the court, the hall's tall lit windows, an iron lantern post",
+   "curioTypes": [
+    "Barrier",
+    "Blessing",
+    "Storage",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Family vault",
+   "look": "the walking ground is the stone floor of a vault; behind it marble effigy tombs and frosted family crypts, iron candle stands",
+   "curioTypes": [
+    "Stash",
+    "Lurker",
+    "Barrier",
+    "Treasure room"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Servants' passage",
+   "look": "the walking ground is a narrow bare-boarded corridor; behind it plain doors and a row of service bells on springs along the wall, a candle on a shelf",
+   "curioTypes": [
+    "Rest spot",
+    "Storage",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "The last feast",
+   "look": "the walking ground is the long flagstone floor of the feast hall; behind it the endless feast table laid with frosted dishes and pale courtiers seated along it, iron chandeliers above, the minstrels' gallery high on the back wall",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Lord's solar",
+   "look": "the walking ground is a rug over the stone floor of the haunted lord's solar; behind it a great carved fireplace, the lord's tall chair beside it at one side, frost on the windows and furs on the floor",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

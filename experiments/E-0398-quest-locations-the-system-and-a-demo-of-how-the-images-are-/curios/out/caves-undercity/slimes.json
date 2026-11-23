@@ -1,0 +1,356 @@
+{
+ "locationType": "Caves / Undercity",
+ "enemy": "Slimes",
+ "location": "The sewers",
+ "curios": [
+  {
+   "name": "Strongbox in the jelly",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a small iron strongbox half sunk in a mound of clear green jelly, gold coins visible through the slime round it",
+   "opened": "the same mound of green jelly hollowed out where the strongbox was, empty",
+   "skills": [
+    "Alchemy",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Flotsam heap",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a heap of waterlogged planks, rope ends and broken crates washed into a pile, a small sealed coffer on its top",
+   "opened": "the same heap of waterlogged planks and broken crates with nothing on top",
+   "skills": [
+    "Survival",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "On top of the crates",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "large",
+   "look": "a fit woman with a bare midriff in a soaked shirt crouched on top of a stack of crates, knees drawn up, hair hiding her face, thick green ooze lapping round the foot of the crates",
+   "opened": "the same stack of crates with the ooze gone from its foot, nobody on top",
+   "skills": [
+    "Ranged",
+    "Alchemy",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Rat-catcher",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad bare-chested man in thigh-high waders sitting on an upturned bucket mending a net, a small cage of rats at his side",
+   "opened": "the same broad man sitting on the upturned bucket bound hand and foot with rope, a cloth gag in his mouth, the rat cage at his side",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Crystal-cored ooze",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high quivering blob of amber slime, a glowing yellow crystal core suspended in its middle",
+   "opened": "the same blob of amber slime sagged low and dull, an empty hollow where the crystal was",
+   "skills": [
+    "Alchemy",
+    "Magic",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Sewer-men's barrow",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a wooden barrow piled with spades, rakes, oil lamps and coils of rope",
+   "opened": "the same wooden barrow with its load gone, a single bent rake left in it",
+   "skills": [
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Picked-clean adventurer",
+   "holds": [
+    "item"
+   ],
+   "type": "Hidden treasure",
+   "form": "object",
+   "size": "medium",
+   "look": "a clean white skeleton slumped in a mound of drying slime, a satchel on its shoulder and a glinting amulet still hung round its neck bones",
+   "opened": "the same skeleton slumped in the drying slime with the satchel and the amulet gone",
+   "skills": [
+    "Alchemy",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Cistern tap",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a squat stone cistern head with a brass tap on its front, a wooden bucket of clear water under the tap",
+   "opened": "the same stone cistern head with its tap closed, the wooden bucket empty beneath it",
+   "skills": [
+    "Nature",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Fizzing acid vat",
+   "holds": [
+    "injure"
+   ],
+   "type": "Exposure",
+   "form": "object",
+   "size": "large",
+   "look": "a big rusted iron vat brimming with fizzing green acid, holes eaten through its sides, acid-eaten wood stacked beside it",
+   "opened": "the same iron vat with its holes plugged and its lid on, a sack of lime emptied over the spills",
+   "skills": [
+    "Alchemy",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Drain-guards' locker",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "large",
+   "look": "a rusted iron locker on short legs, its door ajar, oilskin coats, round shields and long hooked poles inside",
+   "opened": "the same iron locker with its door open wide and its hooks bare",
+   "skills": [
+    "Smithing",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Gassing manhole",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "medium",
+   "look": "a round iron manhole cover on a short stone collar, thick foul yellow gas seeping round its rim",
+   "opened": "the same iron manhole cover on its collar sealed tight with clay round the rim, no gas",
+   "skills": [
+    "Alchemy",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Clogged drain grate",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a tall iron drain grate standing in a stone frame, the gaps between its bars clogged solid with thick green jelly",
+   "opened": "the same iron grate in its stone frame with the jelly burned out of it and the grate bent open, a gap through the middle",
+   "skills": [
+    "Alchemy",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Ooze in a split barrel",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a split barrel lying on its side, a thick tongue of clear slime oozing out of it, half a dissolved bone floating inside the slime",
+   "opened": "the same split barrel lying empty on its side, the slime dried to a crust",
+   "skills": [
+    "Ranged",
+    "Magic",
+    "Melee"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Drain mouth",
+   "look": "the walking ground is a stone walkway along the channel; behind it a big round drain mouth with a rusted grate, foul water running in the channel behind the walkway",
+   "curioTypes": [
+    "Barrier",
+    "Lurker",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Brick tunnel",
+   "look": "the walking ground is a narrow brick ledge; behind it a long arched brick tunnel, its channel of dark water behind the ledge, ooze dripping from the vault",
+   "curioTypes": [
+    "Lurker",
+    "Foul air",
+    "Exposure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cistern",
+   "look": "the walking ground is a stone gallery round the cistern; behind it a great vaulted cistern of still water, rows of pillars standing in it",
+   "curioTypes": [
+    "Spring",
+    "Stash",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Overflow chamber",
+   "look": "the walking ground is a flagstone floor; behind it several pipes spilling into a wide basin, glistening pools along the walls",
+   "curioTypes": [
+    "Harvest",
+    "Lucky find",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sluice room",
+   "look": "the walking ground is iron-plated floor; behind it a row of big iron sluice gates and wheels, water roaring through one open gate",
+   "curioTypes": [
+    "Barrier",
+    "Arms cache",
+    "Exposure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tosher's camp",
+   "look": "the walking ground is a dry ledge; behind it a nook with a hammock, a brazier and sieves hung on nails, a heap of scavenged junk",
+   "curioTypes": [
+    "Capture",
+    "Storage",
+    "Hidden treasure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bone midden",
+   "look": "the walking ground is a crunching floor of small bones; behind it heaps of dissolved and pitted bones against the wall, a slime trail down the bricks",
+   "curioTypes": [
+    "Hidden treasure",
+    "Harvest",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Rotten bridge",
+   "look": "the walking ground is the broad plank deck of a wooden bridge, filling the bottom quarter from edge to edge; behind its acid-eaten rail a wide sewer channel flows",
+   "curioTypes": [
+    "Save",
+    "Lurker",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sewer-men's store",
+   "look": "the walking ground is a swept brick floor; behind it shelves of buckets, lamps, ropes and waders, a workbench at one side",
+   "curioTypes": [
+    "Storage",
+    "Arms cache",
+    "Capture",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Collapsed cellar",
+   "look": "the walking ground is the broken floor of an old house cellar; behind it fallen beams, a broken cellar stair up to daylight, ooze creeping down the walls",
+   "curioTypes": [
+    "Save",
+    "Foul air",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Dripping sinkhole",
+   "look": "the walking ground is a rim of cracked paving; behind it a great round sinkhole falling away into darkness, ooze dripping down its sides from the streets far above",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Great sump",
+   "look": "the walking ground is a stone quay; behind it a huge chamber where all the drains meet in a churning green pool, pipes pouring in from every side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ]
+}

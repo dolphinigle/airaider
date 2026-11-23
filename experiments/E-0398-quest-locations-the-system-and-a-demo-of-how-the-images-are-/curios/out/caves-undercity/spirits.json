@@ -1,0 +1,360 @@
+{
+ "locationType": "Caves / Undercity",
+ "enemy": "Spirits",
+ "location": "The holy grotto",
+ "curios": [
+  {
+   "name": "Tithe stone",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a hollowed boulder with a flat wooden lid weighted down by a round stone, copper and gold coins heaped inside showing round the lid's edge",
+   "opened": "the same hollowed boulder with its lid and weight stone rolled off beside it, empty inside",
+   "skills": [
+    "Spirit",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Mask post with a coffer",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a short wooden post with a carved and painted spirit mask nailed to its top, a small sealed coffer resting on a little shelf behind the mask",
+   "opened": "the same mask post with the little shelf behind the mask empty",
+   "skills": [
+    "Negotiation",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Pilgrim in meditation",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit woman with a bare midriff in a wrapped hide skirt and top, sitting cross-legged on a flat stone in meditation, eyes closed, palms up on her knees, a small antler headdress in her hair",
+   "opened": "the same flat stone with a folded hide wrap and the antler headdress left on it, nobody there",
+   "skills": [
+    "Spirit",
+    "Negotiation",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Masked grotto keeper",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad hairy-chested man in a fur loincloth and a painted antler mask, kneeling to pour water from a clay jug at the foot of a small carved totem",
+   "opened": "the same masked man kneeling by the small totem with his wrists roped behind his back and his ankles bound, a cloth gag under his mask, the jug on its side",
+   "skills": [
+    "Roguery",
+    "Melee",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Shed great antlers",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a huge pair of shed stag antlers lying across a mossy rock, wrapped with faded offering ribbons",
+   "opened": "the same mossy rock bare, a few faded ribbons left lying on it",
+   "skills": [
+    "Nature",
+    "Crafting",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Pale-root trough",
+   "holds": [
+    "goods"
+   ],
+   "type": "Forage",
+   "form": "object",
+   "size": "large",
+   "look": "a long carved stone trough of damp black soil grown thick with pale roots and small white cave herbs",
+   "opened": "the same stone trough of black soil dug over, its roots and herbs pulled up and gone",
+   "skills": [
+    "Nature",
+    "Cooking",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Offering totem",
+   "holds": [
+    "item"
+   ],
+   "type": "Shrine",
+   "form": "object",
+   "size": "large",
+   "look": "a short carved wooden totem pole with a little ledge halfway up, a carved bone amulet and a small stoppered clay flask resting on the ledge",
+   "opened": "the same short carved totem with its ledge empty",
+   "skills": [
+    "Lore",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Holy spring basin",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a round carved stone basin overflowing with clear blue water, smooth white pebbles and flower petals in its bottom",
+   "opened": "the same carved stone basin holding still water a hand lower, no longer overflowing",
+   "skills": [
+    "Spirit",
+    "Nature",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Leaning stalagmite",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a tall cracked stalagmite of pale wet stone leaning badly over, its base split, broken shards lying round its foot",
+   "opened": "the same stalagmite broken off and lying along the ground in two pieces, only its short base left standing",
+   "skills": [
+    "Mining",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Antler altar",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "medium",
+   "look": "a low stone altar stacked with antlers and garlands of cave flowers, a clay bowl of red ochre paint on its top",
+   "opened": "the same stone altar with the clay bowl wiped empty of ochre, the garlands wilted",
+   "skills": [
+    "Spirit",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Broken totem",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "large",
+   "look": "a toppled totem pole broken in two lying across a low rock, its carved faces cracked and gouged, dark creeping moss spreading over it",
+   "opened": "the same broken totem pole with its two halves bound back together with cord and the dark moss scraped off",
+   "skills": [
+    "Spirit",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Spirit-knot screen",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a tall wooden frame filled with a dense woven screen of branches, hung thick with bone charms, feathers and knotted cords",
+   "opened": "the same wooden frame with its woven screen untied and pulled aside, the charms gathered in a heap at its foot",
+   "skills": [
+    "Spirit",
+    "Nature",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Eyes in the hollow log",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "large",
+   "look": "a fallen hollow log covered in moss, lying on the ground, two pale lights glinting deep inside its dark open end",
+   "opened": "the same mossy hollow log with its open end dark and empty",
+   "skills": [
+    "Animal Handling",
+    "Survival",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Grotto mouth",
+   "look": "the walking ground is smooth wet rock at the cave mouth; behind it a wide arch of rock hung with roots and offering ribbons, daylight and trees beyond",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Totem walk",
+   "look": "the walking ground is a path of flat stepping stones; behind it a row of tall carved totem poles standing against the cave wall",
+   "curioTypes": [
+    "Shrine",
+    "Curse",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Spring pool",
+   "look": "the walking ground is a mossy rock shelf by the water; behind it a clear blue underground spring pool lit from far above, water dripping into it",
+   "curioTypes": [
+    "Spring",
+    "Forage",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Offering ledges",
+   "look": "the walking ground is a worn rock floor; behind it natural ledges in the cave wall heaped with clay bowls, beads, flowers and small carvings",
+   "curioTypes": [
+    "Stash",
+    "Shrine",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Dripping gallery",
+   "look": "the walking ground is a damp rock passage; behind it rows of long dripping stalactites over pale stone, little pools in hollows along the wall",
+   "curioTypes": [
+    "Spring",
+    "Rockfall",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Antler hollow",
+   "look": "the walking ground is soft cave earth; behind it a cave where pale roots of trees above hang through the roof, hung with antlers",
+   "curioTypes": [
+    "Harvest",
+    "Blessing",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Root cave",
+   "look": "the walking ground is a floor of tangled roots and moss; behind it great tree roots twisting down the cave walls from the roof, small cave flowers in the cracks",
+   "curioTypes": [
+    "Forage",
+    "Harvest",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Pilgrim camp",
+   "look": "the walking ground is trodden earth; behind it a sheltered nook with old firepits, bedrolls and a pilgrims' rope hung along the wall",
+   "curioTypes": [
+    "Lucky find",
+    "Capture",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Moss stair",
+   "look": "the walking ground is a broad mossy landing; behind it a wide stair of natural rock climbing up beside a small waterfall",
+   "curioTypes": [
+    "Curse",
+    "Blessing",
+    "Stash",
+    "Rockfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Smoke chamber",
+   "look": "the walking ground is a smooth clay floor; behind it a low round chamber with a smoke hole in its roof, carved masks hung round the walls",
+   "curioTypes": [
+    "Capture",
+    "Shrine",
+    "Curse"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sacred grove",
+   "look": "the walking ground is soft grass under a skylight; behind it a ring of pale trees growing in a great cavern under a shaft of daylight, antlers hung in their branches",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Shrine of the spring",
+   "look": "the walking ground is the stone floor of a carved shrine; behind it a wide carved stone basin at the left side where the spring rises, tall totem poles standing along the back wall",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ]
+}

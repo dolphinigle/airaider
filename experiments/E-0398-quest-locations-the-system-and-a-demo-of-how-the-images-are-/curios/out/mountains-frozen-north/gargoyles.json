@@ -1,0 +1,378 @@
+{
+ "locationType": "Mountains / Frozen North",
+ "enemy": "Gargoyles",
+ "location": "The carved cliffs",
+ "curios": [
+  {
+   "name": "Coins in a carved mouth",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "large",
+   "look": "a giant carved stone face lying on its back in rubble, its mouth gaping open, a pile of gold coins inside its mouth",
+   "opened": "the same giant stone face lying on its back with its gaping mouth empty, a crack through its chin",
+   "skills": [
+    "Mining",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Hollow statue base",
+   "holds": [
+    "item"
+   ],
+   "type": "Hidden treasure",
+   "form": "object",
+   "size": "medium",
+   "look": "a square carved stone plinth with weathered carved wards on its sides, one side panel cracked loose, a glint of a jewelled box inside",
+   "opened": "the same square plinth with its loose panel pulled off and lying beside it, the hollow inside empty",
+   "skills": [
+    "Mining",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Box in an eagle's nest",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a big untidy eagle's nest of sticks and feathers sitting on a broken boulder, a small sealed box lying among the feathers",
+   "opened": "the same nest on its boulder pulled half apart, sticks and feathers round it, the box gone",
+   "skills": [
+    "Nature",
+    "Animal Handling",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Climber in a stone grip",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "large",
+   "look": "a huge carved stone hand rising out of rubble, its fingers closed round the waist of a fit woman climber in a cropped leather top, face turned away, a coil of rope on her shoulder",
+   "opened": "the same huge stone hand with two fingers broken off, its grip empty, a coil of rope left in the rubble",
+   "skills": [
+    "Mining",
+    "Magic",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Rope guide for hire",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a fur-trimmed leather vest open at the cleavage sitting on a coil of climbing rope, seen half from behind, iron pitons hung from her belt",
+   "opened": "the same coil of climbing rope left on the rock, nobody there",
+   "skills": [
+    "Negotiation",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Stone-carver at the ward",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a muscular bare-armed man in a stone-dusty leather apron with a hairy chest kneeling by a tall carved ward stone, recutting it with a mallet and chisel",
+   "opened": "the same muscular man sitting by the ward stone tied hand and foot with rope, a cloth gag in his mouth, his mallet and chisel lying out of reach",
+   "skills": [
+    "Intimidation",
+    "Roguery",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Weeping ward stone",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a knee-high carved stone with a crack down its middle oozing a silvery mineral crust",
+   "opened": "the same carved stone with its crack chiselled clean, the silvery crust gone, stone chips round it",
+   "skills": [
+    "Mining",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Juniper on a boulder",
+   "holds": [
+    "goods"
+   ],
+   "type": "Forage",
+   "form": "object",
+   "size": "medium",
+   "look": "a gnarled juniper bush growing out of a split boulder, heavy with frosted blue berries, a few fallen berries round it",
+   "opened": "the same gnarled juniper on its boulder, stripped of berries and a few branches cut away",
+   "skills": [
+    "Nature",
+    "Cooking",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Mason's slab shelter",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "large",
+   "look": "a lean-to of flat stone slabs over a stone bench, a fur on the bench and a blackened cook pot on a small fire",
+   "opened": "the same slab shelter with the fire burned out and the cook pot empty",
+   "skills": [
+    "Crafting",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Teetering carved head",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a huge carved stone head balanced on a heap of rubble, a deep crack through its brow, loose pebbles round it",
+   "opened": "the same carved stone head tipped over and settled on its side in the rubble, still",
+   "skills": [
+    "Leadership",
+    "Mining",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Guardian saint statue",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "large",
+   "look": "a weathered carved guardian saint holding a stone shield before him on a low plinth, small offerings of coins and flowers at his feet",
+   "opened": "the same guardian saint on his plinth with the offerings gone and a fresh flower laid at his feet",
+   "skills": [
+    "Spirit",
+    "Lore",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Defaced ward",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "medium",
+   "look": "a carved ward stone with its carved faces chiselled away, black soot smeared over it, a dead crow on top",
+   "opened": "the same ward stone with the soot washed off and a new rough face cut into it",
+   "skills": [
+    "Magic",
+    "Spirit",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Fallen statue torso",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a giant toppled stone statue torso lying on its side, broken arms jutting out, rubble heaped round it",
+   "opened": "the same giant stone torso levered over and split in two, a gap opened between the halves",
+   "skills": [
+    "Athletics",
+    "Mining",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Statue with its back turned",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "large",
+   "look": "a winged stone figure standing on a cracked plinth with its back turned, claws folded, its head half turned over its shoulder",
+   "opened": "the same winged stone figure smashed on its plinth, its wings broken off and lying in pieces",
+   "skills": [
+    "Ranged",
+    "Spirit",
+    "Melee"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Gorge path",
+   "look": "the walking ground is a narrow rock ledge path cut in the cliff; behind it the cliff wall carved with huge stone faces, and at its left side the gorge dropping away behind a low rail",
+   "curioTypes": [
+    "Rockfall",
+    "Lurker",
+    "Forage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Face wall",
+   "look": "the walking ground is a gravel shelf at the cliff foot; behind it the cliff carved into a row of giant faces with empty eyes, cracked statues in niches",
+   "curioTypes": [
+    "Curse",
+    "Harvest",
+    "Lurker",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Rope bridge",
+   "look": "the walking ground is the broad plank deck of a rope bridge, filling the whole bottom quarter from edge to edge; behind its rope rail the gorge drops deep with a white river far below, carved faces on the far cliff",
+   "curioTypes": [
+    "Barrier",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Rubble scree",
+   "look": "the walking ground is a path through a slope of broken statues; behind it a steep scree of stone rubble with carved hands and heads sticking out of it, the cliff above",
+   "curioTypes": [
+    "Rockfall",
+    "Stash",
+    "Rescue",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Plinth terrace",
+   "look": "the walking ground is a flagged stone terrace; behind it a row of empty plinths and a few cracked statues, a carved balustrade with the gorge beyond it",
+   "curioTypes": [
+    "Hidden treasure",
+    "Blessing",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Carver's ledge",
+   "look": "the walking ground is a broad ledge of cut stone; behind it a half-carved face in the cliff with wooden scaffolding against it, a mason's tools and stone blocks",
+   "curioTypes": [
+    "Capture",
+    "Rest spot",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Eyrie rocks",
+   "look": "the walking ground is bare broken rock high on the cliff; behind it jagged rocks spattered white by eagles, the gorge and far peaks below",
+   "curioTypes": [
+    "Lucky find",
+    "Forage",
+    "Rockfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ward stair",
+   "look": "the walking ground is a landing on a stair cut in the cliff; behind it the stair climbing past carved wards and stone guardians in niches",
+   "curioTypes": [
+    "Curse",
+    "Barrier",
+    "Blessing"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Crumbled shrine",
+   "look": "the walking ground is the cracked floor of a small open shrine; behind it broken columns and a roofless stone wall with a carved face, a cold offering bowl",
+   "curioTypes": [
+    "Blessing",
+    "Hidden treasure",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Gorge-side camp",
+   "look": "the walking ground is a flat grassy shelf; behind it a climbers' camp of a canvas lean-to and ropes on pegs, the carved cliff across the gorge",
+   "curioTypes": [
+    "Rest spot",
+    "Hire",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tower foot",
+   "look": "the walking ground is the flagstones before a tower; behind it a tall round stone tower crowned with crouching statues, its door at the base, cracked statues on the steps",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Tower top",
+   "look": "the walking ground is the broad stone floor of the tower top, filling the whole bottom quarter from edge to edge; behind its crenellated parapet crouching gargoyle statues sit on the merlons, the gorge and peaks far below",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

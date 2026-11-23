@@ -1,0 +1,387 @@
+{
+ "locationType": "Settlement",
+ "enemy": "Plants",
+ "location": "The wild orchard",
+ "curios": [
+  {
+   "name": "Giant apple of coins",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a giant red apple as big as a barrel with a bite-sized hole in its side, coins packed into its hollow core",
+   "opened": "the same giant apple split open in two halves, its core empty",
+   "skills": [
+    "Nature",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Box in an apple basket",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a big wicker picking basket heaped with red apples, a sealed iron-bound coffer under them, green vines grown through the wicker",
+   "opened": "the same basket with the vines cut and the apples tipped out, the coffer gone",
+   "skills": [
+    "Nature",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Cider-maker caught in the press",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "large",
+   "look": "a broad hairy muscular man sitting jammed in a big wooden cider press, the press board screwed down on his legs, green vines grown tight round the screw, his face turned away",
+   "opened": "the same cider press with its board wound up and the vines cut, nobody there",
+   "skills": [
+    "Crafting",
+    "Athletics",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Picker who wants out",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a loose blouse knotted above her bare midriff and a wide straw hat, sitting on the low rung of a free-standing picking ladder, her face hidden by the hat's brim",
+   "opened": "the same picking ladder with the straw hat hung on its rung, nobody there",
+   "skills": [
+    "Negotiation",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Grafter at his stump",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad muscular bare-chested man with green leafy tattoos on his arms kneeling at a stump, binding a glowing graft onto it with twine",
+   "opened": "the same man kneeling by the stump with his hands tied behind his back, the twine on the ground",
+   "skills": [
+    "Intimidation",
+    "Nature",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Golden apple on a sapling",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a young apple sapling in a stone tub, one heavy golden apple hanging from it and glowing faintly",
+   "opened": "the same sapling in its tub with a cut stalk where the golden apple hung",
+   "skills": [
+    "Nature",
+    "Magic",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Cider dray",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a long flat brewer's dray stacked with cider barrels, a heavy dray horse dozing in its shafts, vines creeping up its wheels",
+   "opened": "the same dray with two barrels left on it, the horse still dozing in its shafts, the vines cut from its wheels",
+   "skills": [
+    "Cooking",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Seed cabinet",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "large",
+   "look": "a tall wooden seed cabinet with dozens of little drawers, vines bursting out of a few, a small bottle of glowing green tonic on top",
+   "opened": "the same seed cabinet with its top bare and its drawers pulled out",
+   "skills": [
+    "Nature",
+    "Alchemy",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Balm-flower barrow",
+   "holds": [
+    "healing"
+   ],
+   "type": "Remedy",
+   "form": "object",
+   "size": "medium",
+   "look": "a wheelbarrow brimming with blooming pale blue balm flowers, a sweet mist hanging over them",
+   "opened": "the same wheelbarrow with its flowers picked down to bare green stems",
+   "skills": [
+    "Doctor",
+    "Nature",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Wasp-crawled windfalls",
+   "holds": [
+    "injure"
+   ],
+   "type": "Vermin",
+   "form": "object",
+   "size": "medium",
+   "look": "a heap of rotting windfall apples crawling with fat striped wasps, a sticky brown ooze under them",
+   "opened": "the same windfall heap smoked over and quiet, the wasps gone",
+   "skills": [
+    "Survival",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Wassail bowl",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "medium",
+   "look": "a huge carved wooden wassail bowl on a stool, full of steaming spiced cider with roasted apples floating in it, a ladle on the rim",
+   "opened": "the same wassail bowl on its stool drunk dry, the ladle inside",
+   "skills": [
+    "Cooking",
+    "Spirit",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Spore-stuffed scarecrow",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "large",
+   "look": "a scarecrow of sacking on a pole, fat grey puffball fungus bursting from its head and sleeves, a cloud of spores round it",
+   "opened": "the same scarecrow with its puffballs burst and flat, the air round it clear",
+   "skills": [
+    "Alchemy",
+    "Survival",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Vine-tangled ladder heap",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a chest-high jumble of picking ladders, baskets and handcarts bound together by thick green vines",
+   "opened": "the same jumble with its vines cut and the ladders pulled aside, a gap through the middle",
+   "skills": [
+    "Nature",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Vine man on a trellis",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "large",
+   "look": "a wooden garden trellis grown over with vines into the shape of a hunched man, thorny fingers hanging at its sides",
+   "opened": "the same trellis with its vines cut down and wilting on the ground",
+   "skills": [
+    "Nature",
+    "Melee",
+    "Magic"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Orchard lane",
+   "look": "the walking ground is a grassy lane between orchard walls; behind it apple trees grown huge over the walls, vines hanging from them, cottages half hidden in green",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Apple rows",
+   "look": "the walking ground is long grass between rows of apple trees; behind it trees heavy with giant apples, ladders swallowed by vines, windfalls in the grass",
+   "curioTypes": [
+    "Stash",
+    "Lucky find",
+    "Vermin"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cider house",
+   "look": "the walking ground is the stone floor of the cider house; behind it a great screw press, barrels on cradles, vines pushing in through the windows",
+   "curioTypes": [
+    "Save",
+    "Storage",
+    "Blessing"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Greenhouse",
+   "look": "the walking ground is the brick path through a glasshouse; behind it panes cracked by giant blooms pressing out, staging of pots, a vine as thick as a leg along the roof",
+   "curioTypes": [
+    "Cabinet",
+    "Harvest",
+    "Remedy"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Potting yard",
+   "look": "the walking ground is the gravel of the potting yard; behind it a potting shed with its door burst by roots, heaps of pots, a compost bay sprouting giant fungi",
+   "curioTypes": [
+    "Remedy",
+    "Capture",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Village green",
+   "look": "the walking ground is the overgrown village green; behind it a stone cross wrapped in ivy, a giant bloom where the pump stood, cottages under thorn",
+   "curioTypes": [
+    "Hire",
+    "Blessing",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Beehive meadow",
+   "look": "the walking ground is a mown path through a wildflower meadow; behind it a row of straw beehives, flowers taller than a man, a stone wall with a gate",
+   "curioTypes": [
+    "Vermin",
+    "Remedy",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Pressing yard",
+   "look": "the walking ground is the cobbled yard behind the cider house; behind it apple heaps, empty barrels, a horse-mill with its wheel stopped under vines",
+   "curioTypes": [
+    "Save",
+    "Storage",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Grafting nursery",
+   "look": "the walking ground is a path between nursery beds; behind it rows of young trees in tubs, odd grafted trees bearing different fruits on every branch",
+   "curioTypes": [
+    "Capture",
+    "Harvest",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Farmhouse kitchen",
+   "look": "the walking ground is the flagged floor of the farmhouse kitchen; behind it a range with roots growing out of the oven, a dresser of jars, vines through the window",
+   "curioTypes": [
+    "Cabinet",
+    "Barrier",
+    "Blessing"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Thorn lane",
+   "look": "the walking ground is a narrow lane between two thorn walls; behind it thorns taller than a cart, apple branches poking through, a buried cottage roof",
+   "curioTypes": [],
+   "hosts": [
+    "fight"
+   ]
+  },
+  {
+   "name": "Giant bloom field",
+   "look": "the walking ground is trampled grass in the old hay field; behind it giant blooms as big as cottages at both sides, spore clouds drifting from them",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Heart-tree garden",
+   "look": "the walking ground is the flagged path of an overgrown walled garden; behind it a great twisted heart-tree at one side with a glowing hollow in its trunk, thorn walls round the garden, a sundial lost in roots",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Remedy": "a natural cure taken where it grows or is kept: a barrow of balm flowers (healing that is neither water, a rest nor a person)",
+  "Vermin": "a nest or swarm of stinging or biting creatures: bats, wasps, rats, crows, gulls, snakes (injure; the image model refuses rigged weapons, E-0398 v25)"
+ }
+}

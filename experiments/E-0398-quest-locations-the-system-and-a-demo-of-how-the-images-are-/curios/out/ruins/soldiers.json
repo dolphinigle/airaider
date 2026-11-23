@@ -1,0 +1,374 @@
+{
+ "locationType": "Ruins",
+ "enemy": "Soldiers",
+ "location": "The dug-in ruins",
+ "curios": [
+  {
+   "name": "Sergeant's footlocker",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "an iron-cornered wooden footlocker at the foot of a camp cot, padlocked, a folded wool blanket on the cot above it",
+   "opened": "the same footlocker by the camp cot with its lid thrown open and empty, the broken padlock on the floor",
+   "skills": [
+    "Smithing",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Box in a heap of mail sacks",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a heap of canvas mail sacks tied at the neck and spilling letters, a small sealed box half buried among them",
+   "opened": "the same heap of mail sacks pulled apart, letters scattered, the box gone",
+   "skills": [
+    "Survival"
+   ]
+  },
+  {
+   "name": "Scout half buried in rubble",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit woman in a torn army shirt half buried to the waist in a heap of broken bricks, her arms free and braced on the rubble, her face turned down under her hair",
+   "opened": "the same heap of broken bricks dug open into a hollow, nobody there",
+   "skills": [
+    "Athletics",
+    "Doctor",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Field cook at his kettle",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad, hairy-chested bara man in a stained apron and no shirt, sitting on a crate beside a big kettle on a wheeled field stove, tasting from a ladle",
+   "opened": "the same wheeled field stove with the kettle steaming and the ladle hung on it, the crate empty, nobody there",
+   "skills": [
+    "Cooking",
+    "Negotiation",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Officer in a field bath",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad hairy-chested man soaking in a wooden barrel-tub with his eyes shut and head back, a towel over one shoulder, his officer's coat hung on a stand beside it",
+   "opened": "the same man sitting in the wooden tub with his wrists roped together in front of him, glaring, the coat stand knocked over",
+   "skills": [
+    "Roguery",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Rolled roof lead",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "rolls of dull grey lead sheet stripped from the city's roofs, stacked on a wooden sledge and roped down",
+   "opened": "the same wooden sledge with the lead rolls gone, a cut rope left on it",
+   "skills": [
+    "Smithing",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Quartermaster's boot cart",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a handcart heaped with pairs of new boots tied together, rolled wool blankets and folded greatcoats",
+   "opened": "the same handcart emptied but for one odd boot",
+   "skills": [
+    "Tailoring",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Battered upright piano",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "large",
+   "look": "a battered upright piano with a cracked lid and a candle stub on top, a silver flask and a ribboned medal box tucked inside its open front panel",
+   "opened": "the same upright piano with its front panel open and empty inside",
+   "skills": [
+    "Artistry",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Camp nurse rolling bandages",
+   "holds": [
+    "healing"
+   ],
+   "type": "Healer",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a rolled-sleeve nurse's dress and apron sitting on a crate rolling linen bandages, a basket of rolls and a brown bottle beside her, her face turned to her work",
+   "opened": "the same woman sitting on the crate with her basket empty and the bottle uncorked, her hands resting in her lap",
+   "skills": [
+    "Doctor",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Shell-cracked wall section",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a free-standing section of a ruined house wall with a window hole, cracked through and leaning hard, bricks hanging loose at its top",
+   "opened": "the same wall section pushed over into a low heap of bricks",
+   "skills": [
+    "Mining",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Tower shields in a rack",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden rack of tall painted tower shields standing in a row, a bundle of short spears tied at its end",
+   "opened": "the same wooden rack with most of its shields gone, two left leaning in it",
+   "skills": [
+    "Melee",
+    "Smithing",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Trench-foot boot pile",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "medium",
+   "look": "a heap of wet rotting boots and grey woollen socks furred with mould, a scummy bucket of trench water beside it",
+   "opened": "the same heap burned down to a black smouldering ring, the bucket tipped empty",
+   "skills": [
+    "Doctor",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Toppled siege tower",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a wooden siege tower lying on its side across the way, its hide-covered front torn, its great wheels in the air",
+   "opened": "the same siege tower with a section of its side hacked open, a way cut through it",
+   "skills": [
+    "Athletics",
+    "Crafting",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Eyes in the sandbag hide",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a low sandbagged hide with a plank roof, a helmeted shape crouched in the dark slit at its front",
+   "opened": "the same sandbagged hide with its plank roof pulled off and nobody inside",
+   "skills": [
+    "Ranged",
+    "Melee"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Front trench",
+   "look": "the walking ground is the duckboard floor of a deep trench; behind it a sandbagged parapet with a firing step, company banners on poles above it, the broken skyline of the city beyond",
+   "curioTypes": [
+    "Lurker",
+    "Sickness",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Communication trench",
+   "look": "the walking ground is a narrow trench floor of trodden mud and planks; behind it a wall of wicker and planks, a dugout doorway with a canvas curtain, an alarm bell on a post",
+   "curioTypes": [
+    "Stash",
+    "Lucky find",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Street barricade",
+   "look": "the walking ground is a cobbled street; behind it a barricade of carts, doors and rubble across a side street, a ruined house front with sandbagged windows",
+   "curioTypes": [
+    "Barrier",
+    "Rockfall",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tent lines",
+   "look": "the walking ground is a trampled square; behind it rows of canvas tents in straight lines, weapon racks between them, a company banner on a pole",
+   "curioTypes": [
+    "Hire",
+    "Storage",
+    "Arms cache",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Field hospital",
+   "look": "the walking ground is the flagstone aisle of a ruined church; behind it rows of cots and stretchers between the pillars, a curtained surgery at one side",
+   "curioTypes": [
+    "Healer",
+    "Sickness",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bakery mess",
+   "look": "the walking ground is the brick floor of a bakery; behind it its great ovens lit for the army's bread, long tables and benches, sacks of flour",
+   "curioTypes": [
+    "Hire",
+    "Storage",
+    "Healer",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Gun pit",
+   "look": "the walking ground is packed earth; behind it a sandbagged pit with a bronze cannon looking out over the ruins, cannonballs stacked in rows",
+   "curioTypes": [
+    "Arms cache",
+    "Rockfall",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Officers' cellar",
+   "look": "the walking ground is the flagstone floor of a vaulted wine cellar; behind it a map table under a hanging lantern, wine racks turned into shelves, a rug and armchairs",
+   "curioTypes": [
+    "Cabinet",
+    "Capture",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "No man's land",
+   "look": "the walking ground is a rubble path between shell holes; behind it the broken stumps of buildings, tangled scrap and abandoned shields",
+   "curioTypes": [
+    "Save",
+    "Barrier",
+    "Rockfall",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Supply depot",
+   "look": "the walking ground is the floor of a roofless market hall; behind it crates and barrels in stacks under tarps, a mule line at one side",
+   "curioTypes": [
+    "Harvest",
+    "Storage",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fort and command tent",
+   "look": "the walking ground is a parade yard inside a log palisade; behind it a large command tent with its flaps tied open, company banners at both sides, weapon racks along the palisade",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Citadel breach",
+   "look": "the walking ground is rubble-strewn paving inside a citadel's broken wall; behind it the breach heaped with fallen stone at one side, a battered keep at the other side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

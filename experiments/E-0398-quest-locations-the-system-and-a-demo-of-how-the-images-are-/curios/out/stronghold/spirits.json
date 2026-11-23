@@ -1,0 +1,374 @@
+{
+ "locationType": "Stronghold",
+ "enemy": "Spirits",
+ "location": "The ancestral hillfort",
+ "curios": [
+  {
+   "name": "Chieftain's burial urn",
+   "holds": [
+    "gold",
+    "item"
+   ],
+   "type": "Hidden treasure",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall clay urn painted with red spirals, its mouth sealed with wax, half sunk in a small mound of dug earth, the glint of a bronze torc and gold coins through a crack in its side",
+   "opened": "the same clay urn with its wax seal broken off, lying tipped in its mound of earth, empty",
+   "skills": [
+    "Spirit",
+    "Mining",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Box in the antler stump",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high carved tree stump with great antlers lashed to its top, a small wooden box tucked among its roots",
+   "opened": "the same carved stump with its lashed antlers, the space among its roots empty",
+   "skills": [
+    "Nature",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Spirit-sleeper on the bier",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit woman in a short fur wrap lying asleep on a flat stone bier, arms crossed on her chest, eyes closed, long braids over her shoulder",
+   "opened": "the same flat stone bier with an empty fur cloak lying on it, nobody there",
+   "skills": [
+    "Spirit",
+    "Artistry",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Spirit-talker at the smoke bowl",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a burly hairy bare-chested man in fur leggings and an antler headdress sitting cross-legged with his back turned before a clay bowl of smoking herbs",
+   "opened": "the same man sitting by the clay bowl with wrists bound behind his back and ankles roped, a cloth gag in his mouth, the antler headdress knocked askew",
+   "skills": [
+    "Spirit",
+    "Intimidation",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Shed antler pile",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a big heap of great shed stag antlers, mossy and pale, tangled together on a patch of moss",
+   "opened": "the same patch of moss with only a few small broken antler tines left on it",
+   "skills": [
+    "Nature",
+    "Crafting",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Wild honey log",
+   "holds": [
+    "goods"
+   ],
+   "type": "Forage",
+   "form": "object",
+   "size": "medium",
+   "look": "a hollow fallen log lying on its side, golden wild honeycomb bulging from a split in it, bees about it",
+   "opened": "the same hollow log with the honeycomb cut out of its split, a few empty wax scraps left",
+   "skills": [
+    "Nature",
+    "Animal Handling",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Offering stone",
+   "holds": [
+    "item"
+   ],
+   "type": "Shrine",
+   "form": "object",
+   "size": "medium",
+   "look": "a flat grey stone table on two standing stones, clay bowls of berries, a bone necklace, a small carved wooden figure and a twisted bronze arm-ring laid on it",
+   "opened": "the same flat stone table with the clay bowls and the wooden figure on it, the arm-ring gone, a fresh sprig laid in its place",
+   "skills": [
+    "Spirit",
+    "Negotiation",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Hollowed stone basin",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a round grey boulder hollowed into a basin brimming with clear water, moss round its rim, a wooden cup beside it",
+   "opened": "the same hollowed boulder with its water drunk low, the wooden cup upturned on its rim",
+   "skills": [
+    "Spirit",
+    "Nature",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Leaning cairn",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall cairn of stacked flat grey stones leaning hard to one side, a few stones already slipping",
+   "opened": "the same cairn rebuilt low and squat, steady, the extra stones laid round its foot",
+   "skills": [
+    "Mining",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Clan totem pole",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "large",
+   "look": "a tall totem pole of stacked carved animal faces painted red, black and white, set in a stone base, faded paint peeling",
+   "opened": "the same totem pole with fresh red paint on its carved faces, a ring of new feathers tied round it",
+   "skills": [
+    "Spirit",
+    "Artistry",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Desecrated grave ring",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "medium",
+   "look": "a small ring of standing stones knocked askew round a grave, bones scattered out of it, a broken antler totem lying across the ring",
+   "opened": "the same ring of stones set upright again round the grave, the bones laid back, the antler totem mended and standing",
+   "skills": [
+    "Spirit",
+    "Crafting",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Thorn-woven gateway",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "two carved wooden gate posts with a gate of thick woven thorn branches between them, lashed shut with knotted rawhide",
+   "opened": "the same carved gate posts with the thorn gate unlaced and swung back, the rawhide coiled on one post",
+   "skills": [
+    "Tailoring",
+    "Nature",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Pale stag",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "large",
+   "look": "a huge pale white stag standing still, head lowered and its great antlers pointed forward",
+   "opened": "the same pale white stag lying down calmly with its head raised and its antlers back",
+   "skills": [
+    "Animal Handling",
+    "Spirit",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Hill path",
+   "look": "the walking ground is a turf path up the hillside; behind it the grass ramparts and an old timber palisade on the hilltop, antlers nailed high in old oaks at one side",
+   "curioTypes": [
+    "Lurker",
+    "Forage",
+    "Rockfall",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Rampart gap",
+   "look": "the walking ground is the trampled turf of a gateway gap in the earth ramparts; behind it rotted timber gate posts, painted totem poles standing on the banks",
+   "curioTypes": [
+    "Barrier",
+    "Blessing",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Roundhouse ring",
+   "look": "the walking ground is beaten earth; behind it ruined roundhouses with collapsed thatch roofs, a cold fire ring, offerings on a doorstep",
+   "curioTypes": [
+    "Rescue",
+    "Capture",
+    "Shrine",
+    "Forage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Rampart top",
+   "look": "the walking ground is the broad turf top of the earth rampart, filling the whole bottom quarter from edge to edge; behind it old palisade stakes and the green valley far below",
+   "curioTypes": [
+    "Rockfall",
+    "Blessing",
+    "Lucky find",
+    "Curse"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Barrow field",
+   "look": "the walking ground is a grass path between low grassy burial mounds; behind them more mounds and a standing stone, ravens on it",
+   "curioTypes": [
+    "Hidden treasure",
+    "Curse",
+    "Rescue",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Burned longhouse",
+   "look": "the walking ground is the earth floor of a longhouse; behind it charred posts and the outline of its fallen roof, a stone hearth in the middle",
+   "curioTypes": [
+    "Capture",
+    "Hidden treasure",
+    "Shrine",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Smithy hollow",
+   "look": "the walking ground is ash-grey earth in a hollow; behind it a ruined stone forge, slag heaps, a broken anvil on a stump",
+   "curioTypes": [
+    "Harvest",
+    "Spring",
+    "Lucky find",
+    "Rockfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Clan well",
+   "look": "the walking ground is worn flagstones round the old well; behind it a ring of short carved posts hung with offerings, an oak leaning over",
+   "curioTypes": [
+    "Spring",
+    "Shrine",
+    "Capture",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Antler grove edge",
+   "look": "the walking ground is a leaf-mould path; behind it old oaks with antlers wedged in their branches, ferns between the trunks",
+   "curioTypes": [
+    "Lucky find",
+    "Harvest",
+    "Forage",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Lookout knoll",
+   "look": "the walking ground is short grass on top of a knoll; behind it a lone standing stone at one side, the valley and the far hills spread out below",
+   "curioTypes": [
+    "Blessing",
+    "Rescue",
+    "Curse",
+    "Hidden treasure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sacred grove",
+   "look": "the walking ground is mossy earth inside a ring of ancient oaks; behind it a timber shrine roofed with antlers, offerings heaped at its door",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Chieftain's mound",
+   "look": "the walking ground is the flat grass top of a great barrow; behind it standing stones in a ring and a carved throne-stone at one side, the sky wide above",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

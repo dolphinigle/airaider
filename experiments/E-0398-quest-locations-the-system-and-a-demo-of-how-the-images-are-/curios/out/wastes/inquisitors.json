@@ -1,0 +1,391 @@
+{
+ "locationType": "Wastes",
+ "enemy": "Inquisitors",
+ "location": "The crusade camp",
+ "curios": [
+  {
+   "name": "Collection plate stack",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "a waist-high stack of brass collection plates on a wooden stool, the top one heaped with coins",
+   "opened": "the same stack of brass plates on the stool, the top one empty",
+   "skills": [
+    "Roguery",
+    "Negotiation",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Coffer under a fallen banner",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a white holy banner on a broken pole lying across a drift of sand, its cloth draped over a small sealed coffer",
+   "opened": "the same holy banner on its broken pole lying on the sand, the cloth flat, nothing under it",
+   "skills": [
+    "Athletics",
+    "Lore",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Desert witch on the kindling",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a ragged dress sitting on a heap of bound kindling bundles, her wrists chained before her, a sackcloth hood over her head",
+   "opened": "the same heap of kindling bundles with an open chain and a sackcloth hood lying on it, nobody there",
+   "skills": [
+    "Roguery",
+    "Spirit",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Sellsword in crusade pay",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a hulking, hairy-chested man in a dusty white tabard over his bare chest sitting on a supply crate, counting a few coins in his palm, his face shaded by a hood",
+   "opened": "the same supply crate with the white tabard dropped on it, nobody there",
+   "skills": [
+    "Negotiation",
+    "Leadership",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Sun-struck flagellant",
+   "holds": [
+    "captive"
+   ],
+   "type": "Tend",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit woman in a rough hair-shirt slip collapsed on her knees, her bare back sunburnt red, her face hidden by her hair",
+   "opened": "the same woman kneeling with her back salved and bandaged, her wrists and ankles roped, a cloth gag in her mouth",
+   "skills": [
+    "Doctor",
+    "Negotiation",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Myrrh shrub",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a squat twisted myrrh shrub growing from cracked earth, beads of amber resin weeping from cuts in its bark",
+   "opened": "the same twisted myrrh shrub with its resin scraped off, raw cuts on its bark",
+   "skills": [
+    "Nature",
+    "Alchemy",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Sacrament crates",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "medium",
+   "look": "crates of wine bottles packed in straw and a stack of round bread loaves under a cloth",
+   "opened": "the same crates, empty, loose straw spilling, the cloth bare",
+   "skills": [
+    "Cooking",
+    "Negotiation",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Illuminator's desk",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a slanted scribe's desk under a canvas parasol, ink pots, a dish of gold leaf and a jewelled book clasped shut on it",
+   "opened": "the same slanted desk under its parasol, the jewelled book gone, the ink pots spilled",
+   "skills": [
+    "Artistry",
+    "Lore",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Monk with a salve pot",
+   "holds": [
+    "healing"
+   ],
+   "type": "Healer",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad, hairy-chested monk with his brown habit rolled down to the waist sitting on a stool, a salve pot and rolls of linen on a crate beside him",
+   "opened": "the same stool and crate, the salve pot scraped empty and the linen gone, nobody there",
+   "skills": [
+    "Doctor",
+    "Spirit",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Stacked siege stones",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a pyramid of round catapult stones on a timber cradle, one of its chocks knocked out",
+   "opened": "the same catapult stones rolled loose off the cradle and lying apart on the sand",
+   "skills": [
+    "Athletics",
+    "Crafting",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Folding field altar",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "medium",
+   "look": "a folding wooden altar on trestles with a white cloth, two silver candlesticks and a painted sun icon",
+   "opened": "the same folding altar with its candles burned down to stubs",
+   "skills": [
+    "Spirit",
+    "Leadership",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Smouldering seized herbs",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "medium",
+   "look": "a heap of seized dried herbs and poppy bundles smouldering on a scorched rug, thick sweet smoke curling up",
+   "opened": "the same scorched rug with a heap of cold grey ash on it",
+   "skills": [
+    "Alchemy",
+    "Nature",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Chained mantlet row",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a row of three tall wooden siege mantlets on wheels, chained together, a holy banner nailed on the middle one",
+   "opened": "the same mantlets unchained and wheeled apart, a gap between them",
+   "skills": [
+    "Smithing",
+    "Melee",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Falcon on its perch",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a big hunting falcon unhooded on a wooden perch block, its wings half raised and its beak open",
+   "opened": "the same wooden perch block, empty, a leather hood and a feather lying on it",
+   "skills": [
+    "Animal Handling",
+    "Ranged",
+    "Melee"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Pilgrim road",
+   "look": "the walking ground is a trodden desert road; behind it the crusade camp spreading over the sand, white tents and holy banners, smoke from pyres",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "White tent rows",
+   "look": "the walking ground is a sandy lane; behind it rows of white canvas tents with sun crosses painted on them",
+   "curioTypes": [
+    "Hire",
+    "Storage",
+    "Healer",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Pyre ground",
+   "look": "the walking ground is ash-dusted sand; behind it tall pyres of stacked wood round stakes, one smouldering",
+   "curioTypes": [
+    "Rescue",
+    "Foul air",
+    "Rockfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Gibbet line",
+   "look": "the walking ground is hard earth; behind it a line of gibbets with hanging iron cages, empty and swaying",
+   "curioTypes": [
+    "Rescue",
+    "Lurker",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Book-burning pit",
+   "look": "the walking ground is scorched sand; behind it a pit of burned books, charred pages blowing, a cart of books waiting",
+   "curioTypes": [
+    "Cabinet",
+    "Foul air",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Siege park",
+   "look": "the walking ground is rutted sand; behind it catapults, mantlets and piles of stones under canvas",
+   "curioTypes": [
+    "Rockfall",
+    "Barrier",
+    "Blessing"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Horse lines",
+   "look": "the walking ground is trampled earth; behind it horses in barding tied along a rope, a falconer's perches and water barrels",
+   "curioTypes": [
+    "Lurker",
+    "Storage",
+    "Tend",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Field chapel",
+   "look": "the walking ground is rugs on sand under a great canvas roof; behind it rows of benches and a field altar with candles",
+   "curioTypes": [
+    "Blessing",
+    "Healer",
+    "Stash",
+    "Tend"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Infirmary tents",
+   "look": "the walking ground is a sandy yard; behind it open-sided tents with cots, bloody linen on lines and water jars",
+   "curioTypes": [
+    "Healer",
+    "Tend",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Dune shrine",
+   "look": "the walking ground is a stone path; behind it a small old desert shrine with a broken dome, myrrh shrubs round it",
+   "curioTypes": [
+    "Harvest",
+    "Stash",
+    "Blessing",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Chapter house gate",
+   "look": "the walking ground is cobbles before the gate; behind it the fortified chapter house with high walls and a gatehouse, holy banners hung on it and pyres at both sides, the cobbles before the gate clear",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Chapter house court",
+   "look": "the walking ground is the flagstones of the court; behind it the chapter house's chapel front with pyres burning before it and gibbets at the sides, an open space at the back centre",
+   "curioTypes": [
+    "Stash",
+    "Cabinet",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

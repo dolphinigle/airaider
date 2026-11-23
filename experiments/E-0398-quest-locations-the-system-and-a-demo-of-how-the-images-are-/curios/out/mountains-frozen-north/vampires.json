@@ -1,0 +1,380 @@
+{
+ "locationType": "Mountains / Frozen North",
+ "enemy": "Vampires",
+ "location": "The ice palace",
+ "curios": [
+  {
+   "name": "Coins frozen in clear ice",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high block of clear blue ice with gold coins and rings frozen deep inside it, a small silver chisel resting on its top",
+   "opened": "the same block of blue ice with a deep hollow chipped into its front, the coins gone, ice chips round its foot",
+   "skills": [
+    "Mining",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Coffer on a bat pedestal",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Treasure room",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high pedestal of carved ice shaped like a bat with folded wings, a small black lacquered coffer held in its claws on top",
+   "opened": "the same ice bat pedestal with its claws empty, one claw snapped off, the coffer gone",
+   "skills": [
+    "Roguery",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Noble frozen in a pillar",
+   "holds": [
+    "item"
+   ],
+   "type": "Hidden treasure",
+   "form": "object",
+   "size": "large",
+   "look": "a tall pillar of clear ice with a pale robed figure frozen upright inside, hands crossed on its chest over a jewelled silver amulet",
+   "opened": "the same ice pillar split open down the front, the pale robed figure inside with its chest bare, the amulet gone",
+   "skills": [
+    "Mining",
+    "Magic",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Sleeper in an ice coffin",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "large",
+   "look": "a coffin carved from clear blue ice lying on a low black stone plinth, a broad muscular bare-chested man lying inside under the clear lid, eyes closed, frost in his dark hair",
+   "opened": "the same ice coffin on its plinth with its lid cracked and slid aside, empty, a torn fur cloak left in it",
+   "skills": [
+    "Magic",
+    "Mining",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Courtier tired of the cold",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a low-cut black velvet gown sitting on a frosted stone bench, face turned away, pulling a white fur stole round her bare shoulders",
+   "opened": "the same frosted stone bench with the white fur stole left lying on it, nobody there",
+   "skills": [
+    "Negotiation",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Ice-carver at her bust",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a fur-trimmed leather apron over a low-cut shirt kneeling at a half-carved ice bust of a noble, a mallet and chisel on the floor beside her, her face turned to the ice",
+   "opened": "the same curvy woman sitting on the floor tied hand and foot with rope beside the half-carved ice bust, a cloth gag in her mouth, the mallet and chisel out of reach",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Blood-ice crystals",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a knee-high clump of dark red ice crystals growing up from a cracked black stone, glinting like garnets",
+   "opened": "the same cracked black stone with only short sawn-off stumps of red crystal left on it, red ice chips round its foot",
+   "skills": [
+    "Mining",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Fur wardrobe",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a tall black wardrobe with its doors ajar, packed full of white fur cloaks and dark velvet gowns, frost on its carved top",
+   "opened": "the same tall black wardrobe with its doors wide open, empty but for a few bare hangers",
+   "skills": [
+    "Tailoring",
+    "Athletics",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Steaming stone bath",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a round black stone tub of steaming clear water on short legs, a glowing iron brazier under it, a white fur towel over its rim",
+   "opened": "the same stone tub with its water down to a shallow puddle, the brazier under it cold, the towel dropped on the floor",
+   "skills": [
+    "Doctor",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Fallen chandelier of bats",
+   "holds": [
+    "injure"
+   ],
+   "type": "Vermin",
+   "form": "object",
+   "size": "large",
+   "look": "a huge black iron chandelier lying on its side, its arms crowded with hanging black bats, blood-red candle stubs on it",
+   "opened": "the same iron chandelier lying on its side, empty and quiet, its candle stubs knocked off",
+   "skills": [
+    "Animal Handling",
+    "Ranged",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Silver mirror on a stand",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "large",
+   "look": "a tall oval mirror of polished silver on a swivelling stand of dark wood, a black velvet cloth half slipped off its frame",
+   "opened": "the same silver mirror turned to face out, the black velvet cloth lying on the floor at its foot",
+   "skills": [
+    "Spirit",
+    "Artistry",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Frozen heart on a stand",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "medium",
+   "look": "a heart-shaped lump of dark red-veined ice on a black iron stand, blood-red candles burning round its foot",
+   "opened": "the same black iron stand with the ice heart cracked in two halves, the candles snuffed to cold black wicks",
+   "skills": [
+    "Spirit",
+    "Magic",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Ice-grown portcullis",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "an iron portcullis between two pillars of blue ice, its bars grown solid with thick ice, black banners frozen stiff on the pillars",
+   "opened": "the same two ice pillars with the portcullis raised, the ice on its bars smashed off and lying in chunks",
+   "skills": [
+    "Smithing",
+    "Magic",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Statue with red eyes",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "large",
+   "look": "a life-size ice statue of a tall robed noble with clawed hands half raised, two red eyes glowing deep inside the ice",
+   "opened": "the same ice statue with its head knocked off and its clawed hands broken, the red eyes dark",
+   "skills": [
+    "Spirit",
+    "Melee",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Glacier gate",
+   "look": "the walking ground is packed snow before the palace; behind it a great arched gate carved into the blue glacier face, black banners hanging stiff with frost on either side, the ice wall rising out of sight",
+   "curioTypes": [
+    "Barrier",
+    "Hire",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ice stair",
+   "look": "the walking ground is a broad landing of cut ice steps; behind it a grand stair carved in the glacier climbing out of sight, ice balusters, blood-red candles in niches along it",
+   "curioTypes": [
+    "Barrier",
+    "Blessing",
+    "Vermin"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hall of frozen banners",
+   "look": "the walking ground is the smooth blue ice floor of a long hall; behind it tall ice columns hung with stiff black banners, an iron chandelier of blood-red candles above, an open space at the back",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Ice throne room",
+   "look": "the walking ground is a black carpet laid on a floor of blue ice; behind it a stepped dais at the right side with a throne carved of ice, tall black candelabra with blood-red candles at both sides",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Bath hall",
+   "look": "the walking ground is a black stone floor sweating with damp; behind it steaming stone baths set in the ice, carved ice benches, a brazier glowing between them",
+   "curioTypes": [
+    "Spring",
+    "Hire",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Coffin crypt",
+   "look": "the walking ground is a frosted stone floor; behind it coffins standing in niches cut in the ice wall, frozen bats clustered on the vault above",
+   "curioTypes": [
+    "Rescue",
+    "Hidden treasure",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ice bridge",
+   "look": "the walking ground is the broad deck of a bridge of blue ice, filling the whole bottom quarter from edge to edge; behind its low ice rail a deep crevasse drops away inside the glacier, the far wall glowing faint blue",
+   "curioTypes": [
+    "Barrier",
+    "Lurker",
+    "Vermin"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Frozen ballroom",
+   "look": "the walking ground is a polished floor of clear ice; behind it frozen dancers' gowns on stands, a frosted harp, tall ice windows with the glacier glowing through them",
+   "curioTypes": [
+    "Capture",
+    "Blessing",
+    "Curse"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Blood cellar",
+   "look": "the walking ground is a cold flagstone floor; behind it racks of dark bottles and blood-red casks in alcoves cut in the ice, a lantern on a hook",
+   "curioTypes": [
+    "Storage",
+    "Curse",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Gallery of ice statues",
+   "look": "the walking ground is a long runner carpet on blue ice; behind it a row of ice statues of nobles on plinths between frosted mirrors",
+   "curioTypes": [
+    "Capture",
+    "Treasure room",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bat roost",
+   "look": "the walking ground is a ledge of rough ice inside a high cave; behind it a vast frozen cavern with bats hanging in black masses from the ceiling, icicles like columns",
+   "curioTypes": [
+    "Vermin",
+    "Stash",
+    "Treasure room"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Servants' tunnel",
+   "look": "the walking ground is a narrow rough-hewn ice tunnel floor; behind it frosted wooden doors and shelves of linen in the ice wall, a single lantern on a hook",
+   "curioTypes": [
+    "Storage",
+    "Spring",
+    "Rescue",
+    "Hidden treasure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Vermin": "a nest or heap of stinging or biting creatures: hornets, rats, bats (the image model refuses rigged weapons, E-0398 v25)"
+ }
+}

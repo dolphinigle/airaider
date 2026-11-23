@@ -1,0 +1,360 @@
+{
+ "locationType": "Caves / Undercity",
+ "enemy": "Mermen",
+ "location": "The underground sea",
+ "curios": [
+  {
+   "name": "Clam of coins",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a giant ridged clam shell as wide as a cartwheel lying on wet shingle, its lips shut tight, gold coins showing in the seam",
+   "opened": "the same giant clam shell pried open, its two halves gaping, empty inside",
+   "skills": [
+    "Nature",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Holed rowboat",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "a broken wooden rowboat lying tipped on its side on the shingle, a hole stove in its planks, a small sealed coffer wedged under its middle seat",
+   "opened": "the same holed rowboat on its side with nothing under its middle seat",
+   "skills": [
+    "Survival",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Prisoner in a driftwood cage",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "large",
+   "look": "a fit woman in a torn shirt knotted at the midriff sitting inside a cage of lashed driftwood and whalebone, her knees drawn up, wet hair hanging over her face",
+   "opened": "the same driftwood-and-whalebone cage with its lashings cut and its side pulled open, nobody inside",
+   "skills": [
+    "Crafting",
+    "Roguery",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Lamp-filler on the hull",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad bare-chested man with a hairy chest sitting on an upturned boat hull, filling a row of clay lamps with fish oil from a jug, a shell necklace on his chest",
+   "opened": "the same broad man sitting on the upturned hull bound hand and foot with rope, a cloth gag in his mouth, the oil jug knocked over",
+   "skills": [
+    "Intimidation",
+    "Negotiation",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Black coral branch",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a big branching tree of glossy black coral, taller than a man, rising out of a heap of wet shells",
+   "opened": "the same heap of wet shells with the black coral sawn off at a short stump",
+   "skills": [
+    "Nature",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Fish-drying rack",
+   "holds": [
+    "goods"
+   ],
+   "type": "Forage",
+   "form": "object",
+   "size": "large",
+   "look": "a rack of lashed driftwood poles hung with rows of split pale cave fish drying, wicker baskets of coarse salt on the ground below",
+   "opened": "the same driftwood rack with its rows bare, the salt baskets tipped over",
+   "skills": [
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Fish idol's offering",
+   "holds": [
+    "item"
+   ],
+   "type": "Shrine",
+   "form": "object",
+   "size": "large",
+   "look": "a squat carved stone fish idol on a rock, its wide mouth hollow, a pearl necklace and a small blue glass vial resting inside the mouth",
+   "opened": "the same stone fish idol with its mouth empty",
+   "skills": [
+    "Spirit",
+    "Artistry",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Whale-skull hot pool",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a huge bleached whale skull lying on its jaw, its hollow brimming with steaming warm water, small shells stuck to its bone",
+   "opened": "the same whale skull with its hollow drained, no longer steaming",
+   "skills": [
+    "Nature",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Tangle of old nets",
+   "holds": [
+    "injure"
+   ],
+   "type": "Trap",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high heap of tangled old fishing nets studded with rusted hooks, cork floats and broken shells",
+   "opened": "the same nets cut apart and laid out flat in a low pile, the hooks pulled out and dropped in a heap",
+   "skills": [
+    "Tailoring",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Harpoon canoe",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "large",
+   "look": "a small dugout canoe drawn up on the shingle, a bundle of bone-barbed harpoons and three-pronged tridents lying in it, a basket of coiled hooked lines in its stern",
+   "opened": "the same dugout canoe on the shingle with only two broken harpoons left in it, the basket empty",
+   "skills": [
+    "Ranged",
+    "Smithing",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Red-tide basin",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "medium",
+   "look": "a rock basin of stagnant water thick with red scum, pale dead fish floating belly-up in it",
+   "opened": "the same rock basin emptied and scrubbed, a damp red stain left in its bottom",
+   "skills": [
+    "Doctor",
+    "Alchemy",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Wreck pile",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a head-high pile of broken boat hulls, snapped masts and tarred planks heaped up into a wall, old netting tangled through it",
+   "opened": "the same broken hulls and planks dragged apart into two heaps, a gap through the middle",
+   "skills": [
+    "Athletics",
+    "Crafting",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Fingers under the boat",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "large",
+   "look": "an upturned rowboat lying on the shingle, long webbed clawed fingers curled out from under its edge",
+   "opened": "the same upturned rowboat flipped right way up, nothing under it, wet drag marks beside it",
+   "skills": [
+    "Survival",
+    "Ranged",
+    "Melee"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Black shore",
+   "look": "the walking ground is a shingle beach; behind it a vast dark lake stretching away under the mountain roof, wrecked boats lying at the water's edge",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Net cave",
+   "look": "the walking ground is wet rock; behind it a cave hung with drying nets, strings of shell floats and wicker baskets",
+   "curioTypes": [
+    "Trap",
+    "Capture",
+    "Forage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tide pools",
+   "look": "the walking ground is a flat rock shelf; behind it a chain of tide pools in the rock, anemones and shells in them, the dark lake beyond",
+   "curioTypes": [
+    "Spring",
+    "Sickness",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Wreck cove",
+   "look": "the walking ground is a beach of wet black sand; behind it the hulls of wrecked ships piled up against the cave wall, masts leaning",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Shell shrine",
+   "look": "the walking ground is a floor of crushed shell; behind it shell totems standing round a pool, a carved fish idol on a rock",
+   "curioTypes": [
+    "Shrine",
+    "Arms cache",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Pearl beds",
+   "look": "the walking ground is a stone quay; behind it a shallow bay of clear water, clam beds showing under the surface",
+   "curioTypes": [
+    "Stash",
+    "Capture",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Drying grounds",
+   "look": "the walking ground is driftwood decking; behind it racks of drying fish and salted eels along the cave wall, salt heaped in baskets",
+   "curioTypes": [
+    "Forage",
+    "Sickness",
+    "Trap",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Pier",
+   "look": "the walking ground is the broad plank deck of a pier, filling the whole bottom quarter from edge to edge; behind it the dark lake stretching away, small boats tied to posts",
+   "curioTypes": [
+    "Lurker",
+    "Rescue",
+    "Arms cache",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Prison grotto",
+   "look": "the walking ground is a ledge of wet rock; behind it driftwood cages standing in the shallows, chains hanging from the rock",
+   "curioTypes": [
+    "Rescue",
+    "Trap",
+    "Shrine"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Coral gallery",
+   "look": "the walking ground is a path of smooth stones; behind it walls grown with black and red coral, water dripping from the roof",
+   "curioTypes": [
+    "Harvest",
+    "Sickness",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tide grotto",
+   "look": "the walking ground is a wet stone ledge; behind it a grotto where the lake water rises and falls, a coral shrine on a rock at the right side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "The great wreck",
+   "look": "the walking ground is the broad deck of a huge wrecked ship, filling the whole bottom quarter from edge to edge; behind it its broken masts and hanging rigging, the lake lapping at the hull",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ]
+}

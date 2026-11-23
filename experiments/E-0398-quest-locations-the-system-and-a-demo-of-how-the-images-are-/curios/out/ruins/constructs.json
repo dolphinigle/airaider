@@ -1,0 +1,382 @@
+{
+ "locationType": "Ruins",
+ "enemy": "Constructs",
+ "location": "The city of gears",
+ "curios": [
+  {
+   "name": "Fortune-teller booth",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "large",
+   "look": "a tall glass-fronted wooden booth with a brass automaton fortune-teller bust inside, a coin slot and a small locked coin drawer in its base, the glass cracked",
+   "opened": "the same fortune-teller booth with its coin drawer pulled out and empty, the brass bust slumped",
+   "skills": [
+    "Crafting",
+    "Roguery",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Stalled brass tram",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "a small stalled brass tram car on iron wheels, its windows cracked, a small sealed box left on its wooden bench seat",
+   "opened": "the same stalled tram car with its bench seat empty and its door hanging open",
+   "skills": [
+    "Athletics",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Held in the orrery rings",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "large",
+   "look": "a great brass orrery with its rings locked shut round a chair, a woman in a leather work apron sitting slumped in the chair inside the rings, head bowed and face hidden by her hair",
+   "opened": "the same brass orrery with its rings swung apart and the chair inside empty",
+   "skills": [
+    "Magic",
+    "Crafting",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Lamplighter with no lamps",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad, bearded, hairy-chested man in a soot-stained shirt open to the waist, sitting on the base of a dead iron street lamp, his long hooked lamplighter's pole propped against it",
+   "opened": "the same dead street lamp with the lamplighter's pole left leaning against it, nobody there",
+   "skills": [
+    "Negotiation",
+    "Leadership",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Tinker oiling an automaton",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "large",
+   "look": "a fit woman in a leather apron with rolled sleeves kneeling with her back half turned, oiling the knee joint of a toppled brass automaton from a long-spouted oil can",
+   "opened": "the same woman kneeling beside the toppled automaton with her hands tied behind her back with rope, the oil can on the ground",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Giant mainspring",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a giant coiled steel mainspring as tall as a man standing on edge in a cradle of riveted iron, blue steel bright under the rust",
+   "opened": "the same iron cradle with the mainspring uncoiled and cut, a short length left lying in it",
+   "skills": [
+    "Smithing",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Brass vending cart",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a brass-bodied street vendor's cart with gear-driven drawers, racks of tea tins, jars of lamp oil and bags of dried beans behind its glass front",
+   "opened": "the same brass vending cart with its drawers wrenched open and its racks empty",
+   "skills": [
+    "Crafting",
+    "Cooking",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Clockwork songbird under glass",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "small",
+   "look": "a gilded clockwork songbird on a branch under a tall glass dome on a carved walnut stand, a tiny winding key in its back",
+   "opened": "the same glass dome lifted off and set beside the walnut stand, the branch inside bare",
+   "skills": [
+    "Artistry",
+    "Crafting",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Enamel nurse automaton",
+   "holds": [
+    "healing"
+   ],
+   "type": "Healer",
+   "form": "object",
+   "size": "medium",
+   "look": "a slender white enamelled automaton seated on a stool with its hands folded, a drawer in its chest standing slightly open over rolled bandages and small brown bottles",
+   "opened": "the same white automaton seated on its stool with its chest drawer pulled out and empty, its head bowed",
+   "skills": [
+    "Crafting",
+    "Doctor",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Teetering clock face",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a huge cracked clock face disc taller than a man, with iron hands, standing on its rim in a broken iron frame and leaning hard to one side",
+   "opened": "the same clock face laid flat on its back beside its broken frame",
+   "skills": [
+    "Athletics",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Steam calliope",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "War cry",
+   "form": "object",
+   "size": "large",
+   "look": "a brass steam organ on a wheeled wooden wagon bed, a row of tall brass pipes, a small boiler under them and a keyboard at one end",
+   "opened": "the same steam calliope with its boiler fire lit and steam curling from its pipes",
+   "skills": [
+    "Artistry",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Cracked battery jars",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden rack of tall glass battery jars full of green liquid with copper plates in them, several cracked and fuming a sharp green vapour",
+   "opened": "the same wooden rack with the cracked jars emptied and the copper plates pulled out, no vapour",
+   "skills": [
+    "Alchemy",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Clockwork turnstile",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high brass turnstile between two riveted iron posts, its gear housing locked shut, a row of small brass dials on one post",
+   "opened": "the same brass turnstile with its gear housing open and its arms turned aside, the way through clear",
+   "skills": [
+    "Roguery",
+    "Lore",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Hanging counterweight frame",
+   "holds": [
+    "wound"
+   ],
+   "type": "Deadfall",
+   "form": "object",
+   "size": "large",
+   "look": "a tall iron frame with a heavy iron counterweight block hung from a chain over its middle, the chain wound round a ratchet with a worn catch",
+   "opened": "the same iron frame with the counterweight let down to rest on the ground, its chain slack",
+   "skills": [
+    "Ranged",
+    "Smithing"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Avenue of dead lamps",
+   "look": "the walking ground is a paved avenue with brass kerbs; behind it rows of tall iron street lamps gone dark, shopfronts with cracked glass, a broken automaton slumped in a doorway",
+   "curioTypes": [
+    "Hire",
+    "Stash",
+    "Barrier",
+    "Rockfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Clock tower plaza",
+   "look": "the walking ground is a cracked flagstone plaza; behind it the foot of a great clock tower with its face shattered and its hands stopped, gears spilling from a hole in its side",
+   "curioTypes": [
+    "Rockfall",
+    "War cry",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tram depot",
+   "look": "the walking ground is a paved yard with iron rails set flush in it; behind it an open shed of iron arches with stalled tram cars inside, scorch marks on the walls",
+   "curioTypes": [
+    "Lucky find",
+    "Storage",
+    "Deadfall",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Pipe alley",
+   "look": "the walking ground is a narrow cobbled alley; behind it walls hung with tangled rusted steam pipes and valves, a cold vent dripping at one side",
+   "curioTypes": [
+    "Foul air",
+    "Deadfall",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Automaton theatre",
+   "look": "the walking ground is the wide plank stage of a theatre; behind it a painted backdrop torn in strips, mechanical scenery on rails, rows of empty seats showing at the left side",
+   "curioTypes": [
+    "War cry",
+    "Cabinet",
+    "Hire",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Boiler hall",
+   "look": "the walking ground is the iron-plated floor of a boiler hall; behind it three huge cold boilers with burst seams and pressure gauges, iron catwalks above them",
+   "curioTypes": [
+    "Foul air",
+    "Healer",
+    "Harvest",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Workshop row",
+   "look": "the walking ground is a cobbled lane; behind it open-fronted workshops with lathes, vices and benches of half-built gears, scorch marks over their doors",
+   "curioTypes": [
+    "Harvest",
+    "Storage",
+    "Capture",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Observatory",
+   "look": "the walking ground is the round marble floor of an observatory; behind it a great brass telescope on a geared mount, a split dome open to the sky, star charts curling on the walls",
+   "curioTypes": [
+    "Rescue",
+    "Cabinet",
+    "Healer"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Lift landing",
+   "look": "the walking ground is the iron deck of a lift landing, its deck filling the whole bottom quarter from edge to edge; behind it an open lift shaft with a cage stuck halfway, chains and counterweights hanging down",
+   "curioTypes": [
+    "Deadfall",
+    "Barrier",
+    "Rockfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Gear canal",
+   "look": "the walking ground is the stone towpath of a dry canal; behind it the canal bed choked with giant gears, a lock gate with a wheel-driven sluice at one side",
+   "curioTypes": [
+    "Capture",
+    "Healer",
+    "Rescue",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Clockwork foundry",
+   "look": "the walking ground is the scorched stone floor of a foundry; behind it a great furnace mouth at the left side, crucibles hanging on chains, moulds of automaton limbs stacked at the right side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "The great clock's works",
+   "look": "the walking ground is an iron gantry deck inside a giant clock, its deck filling the whole bottom quarter from edge to edge; behind it huge interlocking gear wheels, a pendulum as long as a tower at one side, light through the clock face's cracked glass at the other",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

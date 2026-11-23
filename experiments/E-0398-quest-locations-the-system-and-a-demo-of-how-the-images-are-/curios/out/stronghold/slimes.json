@@ -1,0 +1,372 @@
+{
+ "locationType": "Stronghold",
+ "enemy": "Slimes",
+ "location": "The moat and drains",
+ "curios": [
+  {
+   "name": "Ooze with things inside",
+   "holds": [
+    "gold",
+    "item"
+   ],
+   "type": "Hidden treasure",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high wobbling blob of clear green ooze, gold coins, a silver ring and a sword hilt floating inside it",
+   "opened": "the same spot with the ooze shrunk to a small dry shrivelled skin, nothing inside it",
+   "skills": [
+    "Alchemy",
+    "Magic",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Snagged on a mooring post",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a short rotten mooring post wrapped in a heap of green weed and old net, a small sealed box caught in the tangle",
+   "opened": "the same rotten mooring post with the weed and net pulled loose, the box gone",
+   "skills": [
+    "Survival",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Stuck in the ooze",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "medium",
+   "look": "a muscular bare-chested man stuck waist deep in a mound of glistening green ooze, arms braced on its top, head down, wet hair over his face",
+   "opened": "the same mound of green ooze with a man-shaped hole in its top, a lost boot beside it, nobody there",
+   "skills": [
+    "Athletics",
+    "Alchemy",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Slime-keeper at her buckets",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a tight oilskin apron over a low-cut shirt, gloves to her elbows, kneeling with her back turned, ladling green slime from a bucket into glass jars",
+   "opened": "the same woman kneeling among her buckets, wrists roped behind her back and ankles tied, a cloth gag in her mouth, a bucket tipped over",
+   "skills": [
+    "Intimidation",
+    "Roguery",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Hardened ooze lump",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a big lump of hardened amber-green slime like glass, a bright glowing core deep inside it",
+   "opened": "the same hardened lump split open, its glowing core cut out, a hollow left",
+   "skills": [
+    "Alchemy",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Waterlogged cargo",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "medium",
+   "look": "a stack of slime-streaked wooden crates and a sodden roll of canvas on a wooden pallet, a coil of rope on top",
+   "opened": "the same wooden pallet empty, a wet patch and a loose rope end on it",
+   "skills": [
+    "Crafting",
+    "Survival",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Sluice-keeper's locker",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall wooden locker on legs streaked with slime, its door ajar showing shelves of stoppered potion jars and a coiled rope",
+   "opened": "the same tall locker with its door wide open, its shelves bare",
+   "skills": [
+    "Lore",
+    "Roguery",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Drain hermit",
+   "holds": [
+    "healing"
+   ],
+   "type": "Healer",
+   "form": "person",
+   "size": "medium",
+   "look": "a hunky long-haired man in a patched open coat over a bare hairy chest sitting on an upturned bucket, stirring a pot over a small fire, face turned down",
+   "opened": "the same upturned bucket by the small fire burned low, the pot left empty on the coals, nobody there",
+   "skills": [
+    "Negotiation",
+    "Cooking",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Bubbling acid trough",
+   "holds": [
+    "injure"
+   ],
+   "type": "Exposure",
+   "form": "object",
+   "size": "medium",
+   "look": "a cracked stone trough on short legs brimming with bubbling green acid, its rim eaten away, pale fumes over it",
+   "opened": "the same cracked stone trough emptied, dry and grey, its eaten rim still showing",
+   "skills": [
+    "Alchemy",
+    "Survival",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Oil cauldron and arrows",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "an iron cauldron of black lamp oil on a tripod, a bundle of rag-wrapped arrows and a stack of torches leaning against it",
+   "opened": "the same iron cauldron on its tripod with only a little oil left, the arrows and torches gone",
+   "skills": [
+    "Crafting",
+    "Ranged",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Gas-swollen pipe",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "medium",
+   "look": "a big broken clay drain pipe lying on the ground, swollen with ooze, belching thick green fumes from its end",
+   "opened": "the same broken clay pipe stuffed shut with rags and stones, no fumes",
+   "skills": [
+    "Alchemy",
+    "Doctor",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Rusted sluice gate",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a free-standing iron sluice gate in a stone frame, shut tight, a big rusted winch wheel on its top, slime dripping from its bars",
+   "opened": "the same iron sluice gate wound up high in its stone frame, its winch wheel turned",
+   "skills": [
+    "Smithing",
+    "Athletics",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Barrel of slime",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "an old open barrel filled to the brim with clear wobbling ooze, a skull dissolving inside it",
+   "opened": "the same old barrel knocked on its side and empty, a sticky smear on the ground beside it",
+   "skills": [
+    "Melee",
+    "Magic"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Moat towpath",
+   "look": "the walking ground is a muddy towpath along the moat; behind it the green-scummed moat and the castle wall rising from the water, an outflow pipe dripping into it",
+   "curioTypes": [
+    "Lucky find",
+    "Save",
+    "Exposure",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Drawbridge",
+   "look": "the walking ground is the plank deck of the lowered drawbridge, filling the whole bottom quarter from edge to edge; behind its chains the moat's scummy water and the gatehouse arch",
+   "curioTypes": [
+    "Barrier",
+    "Arms cache",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Outflow arch",
+   "look": "the walking ground is slimy gravel at the mouth of a great drain arch; behind it the dark arch pouring a sludgy trickle, dissolved bones caught in a grate",
+   "curioTypes": [
+    "Foul air",
+    "Save",
+    "Hidden treasure",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sewer ledge",
+   "look": "the walking ground is a broad stone ledge along a sewer, filling the whole bottom quarter from edge to edge; behind it the channel of brown sludge running along the back, brick vaults above",
+   "curioTypes": [
+    "Foul air",
+    "Lurker",
+    "Capture",
+    "Hidden treasure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cistern",
+   "look": "the walking ground is a stone walk round a cistern; behind it stone pillars standing in still black water, slime on their bases",
+   "curioTypes": [
+    "Hidden treasure",
+    "Harvest",
+    "Lurker",
+    "Healer"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sluice house",
+   "look": "the walking ground is a plank floor; behind it winch wheels, chains and the tops of sluice gates, a slime-streaked window",
+   "curioTypes": [
+    "Barrier",
+    "Cabinet",
+    "Capture",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Rat warren",
+   "look": "the walking ground is cracked brick floor; behind it heaped bones and rags, holes chewed in the walls, a broken lantern",
+   "curioTypes": [
+    "Capture",
+    "Healer",
+    "Storage",
+    "Exposure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Midden yard",
+   "look": "the walking ground is refuse-strewn cobbles under the kitchen outflow; behind it heaps of refuse, a chute in the castle wall, acid-eaten barrels",
+   "curioTypes": [
+    "Exposure",
+    "Storage",
+    "Arms cache",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Boathouse",
+   "look": "the walking ground is a wet plank floor; behind it rotted boats on slips, nets and oars hung on the walls, the moat water through the open doors",
+   "curioTypes": [
+    "Lucky find",
+    "Arms cache",
+    "Cabinet",
+    "Healer"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Collapsed drain",
+   "look": "the walking ground is rubble and slime on the floor of a broken drain; behind it cracked pipes hanging from a fallen brick vault, a glistening pool at one side",
+   "curioTypes": [
+    "Harvest",
+    "Foul air",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Dripping sinkhole",
+   "look": "the walking ground is a wide rim of wet rock round the sinkhole; behind it the dark pit's far wall dripping with ooze, dissolved bones on its ledges",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Flooded undercroft",
+   "look": "the walking ground is a raised stone walk through the undercroft; behind it a vaulted cellar flooded with glistening sludge, acid-eaten wooden beams sticking out of it",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

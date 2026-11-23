@@ -1,0 +1,377 @@
+{
+ "locationType": "Wastes",
+ "enemy": "Mermen",
+ "location": "The dead oasis",
+ "curios": [
+  {
+   "name": "Coins in a dry fish trap",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall wicker fish trap stood upright on cracked mud, dried out, gold coins heaped in its bottom",
+   "opened": "the same wicker fish trap tipped over on its side, empty",
+   "skills": [
+    "Roguery",
+    "Crafting",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Coffer in a shell-hung reed boat",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "a beached reed boat lying on cracked mud, hung with shell charms, a small sealed coffer in its bow",
+   "opened": "the same beached reed boat with its bow empty",
+   "skills": [
+    "Athletics",
+    "Crafting",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Water-seller in a shell cage",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a cage of giant clam shells lashed together with dried kelp, a curvy woman sitting inside with her knees drawn up, her hair over her face",
+   "opened": "the same clam-shell cage with its kelp lashings cut and one shell pulled away, nobody inside",
+   "skills": [
+    "Roguery",
+    "Negotiation",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Shell-diver on a boat's edge",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad, bare-chested man sitting on the edge of a stranded rowboat, wringing out his wet hair, a diver's basket of shells beside him",
+   "opened": "the same broad man sitting on the rowboat's edge tied hand and foot with net cord, a cloth gag in his mouth, the shell basket tipped over",
+   "skills": [
+    "Intimidation",
+    "Roguery",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Fossil coral branch",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a man-high branch of white fossil coral from some old sea, standing up out of a lump of sandstone",
+   "opened": "the same lump of sandstone with only the sawn stump of the coral branch left in it",
+   "skills": [
+    "Mining",
+    "Artistry",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Salted fish jars",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "medium",
+   "look": "a stack of clay jars sealed with wax, a string of dried fish hung over the top one",
+   "opened": "the same spot with one cracked empty jar left",
+   "skills": [
+    "Cooking",
+    "Negotiation",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Water-diviner's case",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "small",
+   "look": "a leather case open on a stool, forked divining rods, a brass water compass and a silver pendant in its fitted slots",
+   "opened": "the same leather case on its stool, its fitted slots empty",
+   "skills": [
+    "Lore",
+    "Nature",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Reed-mat shelter",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "large",
+   "look": "a low lean of reed mats on poles shading a rope hammock and a big jar of water",
+   "opened": "the same reed-mat lean with its hammock hanging slack and the water jar empty",
+   "skills": [
+    "Survival",
+    "Tailoring",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Leech bucket",
+   "holds": [
+    "injure"
+   ],
+   "type": "Vermin",
+   "form": "object",
+   "size": "small",
+   "look": "a big wooden bucket of murky water squirming with fat black leeches, some on its rim",
+   "opened": "the same wooden bucket tipped over and dry, a few shrivelled leeches on the mud",
+   "skills": [
+    "Doctor",
+    "Alchemy",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Well-god stone",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "medium",
+   "look": "a squat carved stone figure with a round belly, little water pots and shells left at its feet",
+   "opened": "the same squat stone figure, its water pots drunk dry",
+   "skills": [
+    "Spirit",
+    "Lore",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Algae cistern jar",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "medium",
+   "look": "a cracked clay cistern jar as tall as a man full of thick green algae water, scum on its rim",
+   "opened": "the same cracked cistern jar drained and empty, its inside scraped",
+   "skills": [
+    "Doctor",
+    "Alchemy",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Net-hung reed fence",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a fence of tall reed bundles lashed between posts, heavy fishing nets hung all over it",
+   "opened": "the same reed fence with its nets cut down and a gap pulled through its middle",
+   "skills": [
+    "Tailoring",
+    "Crafting",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Merman in the water jar",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a huge clay water jar, a scaly finned head with large gold eyes peering over its rim",
+   "opened": "the same huge clay water jar with nothing in it, a wet fin-print on its rim",
+   "skills": [
+    "Ranged",
+    "Nature",
+    "Melee"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Cracked shore",
+   "look": "the walking ground is cracked dry mud; behind it the shrunken pool of the oasis far from its old shore, dead palms leaning",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Shrunken pool",
+   "look": "the walking ground is a shingle of shells; behind it the last murky pool, fish fins breaking its surface",
+   "curioTypes": [
+    "Lurker",
+    "Vermin",
+    "Rest spot"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Stranded boats",
+   "look": "the walking ground is caked mud; behind it rowboats and reed boats lying on the dry bed, oars sticking up",
+   "curioTypes": [
+    "Lucky find",
+    "Capture",
+    "Stash",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Net frames",
+   "look": "the walking ground is trodden mud; behind it tall frames of drying nets and racks of fish",
+   "curioTypes": [
+    "Barrier",
+    "Storage",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Shell totem ring",
+   "look": "the walking ground is packed sand; behind it a ring of totems built of stacked shells and fish skulls",
+   "curioTypes": [
+    "Blessing",
+    "Rescue",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Dead palms",
+   "look": "the walking ground is fallen fronds; behind it a grove of dead and dying palms, their trunks grey",
+   "curioTypes": [
+    "Rest spot",
+    "Harvest",
+    "Sickness"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Mud flats",
+   "look": "the walking ground is crusted mud; behind it wide flats of cracked mud with tide pools of green water in them",
+   "curioTypes": [
+    "Vermin",
+    "Capture",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fishers' huts",
+   "look": "the walking ground is a sandy lane; behind it reed huts with nets on their roofs, empty",
+   "curioTypes": [
+    "Storage",
+    "Cabinet",
+    "Rest spot",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Old cistern",
+   "look": "the walking ground is cracked flagstones; behind it a stone cistern with steps going down into green water",
+   "curioTypes": [
+    "Sickness",
+    "Blessing",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Reed beds",
+   "look": "the walking ground is a path of trampled reeds; behind it dry reed beds as tall as a man round a murky channel",
+   "curioTypes": [
+    "Sickness",
+    "Vermin",
+    "Harvest",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tide grotto",
+   "look": "the walking ground is wet stone in a rock grotto; behind it a pool rising and falling as if with a tide, shells crusted on the walls, an open space at the back centre",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Coral shrine",
+   "look": "the walking ground is a floor of shells; behind it a shrine grown of coral in the grotto's back, offerings on its steps and a pool before it, an open space at the back centre",
+   "curioTypes": [
+    "Rescue",
+    "Lurker",
+    "Blessing",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Vermin": "a nest or swarm of stinging or biting creatures: bats, scorpions, flies, leeches (the image model refuses rigged weapons, E-0398 v25)"
+ }
+}

@@ -1,0 +1,387 @@
+{
+ "locationType": "Settlement",
+ "enemy": "Spirits",
+ "location": "The festival village",
+ "curios": [
+  {
+   "name": "Pumpkin lantern of coins",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "a huge orange pumpkin carved with a grinning face, a candle glowing inside, silver coins heaped round the candle and spilling from its mouth",
+   "opened": "the same carved pumpkin with its candle out and its lid off, empty inside",
+   "skills": [
+    "Nature",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Box in a ribboned hay wain",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "a festival hay wain decked with ribbons and flower garlands, a sealed iron-bound coffer half buried in its hay, a garlanded white ox still yoked to its shaft",
+   "opened": "the same hay wain with its hay dug through and the coffer gone, the ox still yoked and chewing",
+   "skills": [
+    "Animal Handling",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Harvest king wound in ribbons",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad-shouldered bare-chested man with a hairy chest sitting at the foot of a short ribbon-wound pole, glowing ribbons wound round him from chest to knees, a crown of wheat and antlers on his head, eyes closed",
+   "opened": "the same short pole with cut ribbons trailing at its foot and the antler crown left on the ground, nobody there",
+   "skills": [
+    "Spirit",
+    "Magic",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Fiddler with no dancers",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a laced bodice and a flowered skirt sitting on a barrel, a fiddle resting on her knee, her face hidden by loose curls",
+   "opened": "the same barrel with the fiddle laid on its lid, nobody there",
+   "skills": [
+    "Artistry",
+    "Negotiation",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Stag-masked mummer",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad muscular bare-chested man wearing a stag-skull mask with tall antlers and a loose straw cloak, sitting on a stool threading red apples onto a cord",
+   "opened": "the same masked man sitting on the stool with his wrists roped in front of him, the cord of apples spilled at his feet",
+   "skills": [
+    "Intimidation",
+    "Ranged",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Glowing last sheaf",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "the last sheaf of the harvest standing on its own, tied with a red ribbon, every ear of wheat glowing gold, wisps of light drifting round it",
+   "opened": "the same sheaf cut down to a short ring of stubble, the red ribbon lying cut beside it",
+   "skills": [
+    "Nature",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Apple-bobbing tub",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "medium",
+   "look": "a wide wooden tub of water full of floating red apples, heaped baskets of apples and pears round its foot",
+   "opened": "the same wooden tub with only water left in it, the baskets empty",
+   "skills": [
+    "Cooking",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Harvest altar of offerings",
+   "holds": [
+    "item"
+   ],
+   "type": "Shrine",
+   "form": "object",
+   "size": "large",
+   "look": "a trestle table draped in green cloth heaped with fruit, bread and flowers, a carved bone amulet on a cord laid at its centre between two candles",
+   "opened": "the same trestle of offerings with the amulet gone from its centre, the candles burned low",
+   "skills": [
+    "Spirit",
+    "Lore",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Herb-wife at the cider tent",
+   "holds": [
+    "healing"
+   ],
+   "type": "Healer",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a green laced bodice and an apron, sleeves rolled, sitting on a bench beside a steaming pot of spiced cider, bundles of herbs hanging from a pole beside her, her face shadowed under a straw hat",
+   "opened": "the same bench with the cider pot empty and the herb bundles gone, a straw hat left on the seat, nobody there",
+   "skills": [
+    "Doctor",
+    "Cooking",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Spirit-mad ram",
+   "holds": [
+    "injure"
+   ],
+   "type": "Beast",
+   "form": "object",
+   "size": "large",
+   "look": "a small hurdle pen holding a huge curly-horned black ram with glowing white eyes, ribbons tangled in its fleece, its head lowered",
+   "opened": "the same hurdle pen with the ram lying calm on the straw, its eyes dark, chewing",
+   "skills": [
+    "Animal Handling",
+    "Athletics",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Corn mother",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "large",
+   "look": "a tall figure woven of straw and wheat ears with a crown of apples and antlers, glowing wisps circling its head",
+   "opened": "the same straw figure standing quiet, its wisps gone, a few apples taken from its crown",
+   "skills": [
+    "Spirit",
+    "Artistry",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Fey wine cask",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "medium",
+   "look": "a big wooden cask on trestles, its tap dripping glowing green wine into a tin cup, empty tankards heaped beneath it",
+   "opened": "the same cask with its tap knocked out and drained, the tankards turned upside down",
+   "skills": [
+    "Alchemy",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Wisp-hung hurdle fence",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a tall fence of woven hazel hurdles hung with antlers, ribbons and glowing wisps of light caught in the weave",
+   "opened": "the same hurdle fence with one hurdle pulled down, the wisps gone, a gap through it",
+   "skills": [
+    "Magic",
+    "Crafting",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Hobby-horse with nobody in it",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "large",
+   "look": "a tall hobby-horse costume standing on its own, a long sackcloth body hanging to the ground, a horse skull with glowing eye holes on top, its jaws open",
+   "opened": "the same hobby-horse costume collapsed in a heap of sackcloth, the skull lying dark on top",
+   "skills": [
+    "Spirit",
+    "Melee",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Festival green",
+   "look": "the walking ground is the trampled village green; behind it bunting strung between poles, dropped garlands in the grass, cottages decked with sheaves and antlers",
+   "curioTypes": [
+    "Storage",
+    "Hire",
+    "Shrine"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Maypole ring",
+   "look": "the walking ground is a ring of worn grass; behind it a tall maypole wound with ribbons, their loose ends floating in the air, flower crowns hung on its top",
+   "curioTypes": [
+    "Rescue",
+    "Barrier",
+    "Blessing"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cider tent",
+   "look": "the walking ground is straw laid inside a big striped tent; behind it trestles of cups and jugs, cider barrels stacked against the canvas, lanterns hung from the tent poles",
+   "curioTypes": [
+    "Healer",
+    "Sickness",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fair stalls",
+   "look": "the walking ground is a trodden path between fair stalls; behind it striped booths with games, cakes and ribbons",
+   "curioTypes": [
+    "Stash",
+    "Storage",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Barn dance",
+   "look": "the walking ground is the swept threshing floor of a barn; behind it hay bales for seats, a fiddlers' platform, sheaves and lanterns hung from the beams",
+   "curioTypes": [
+    "Stash",
+    "Lurker",
+    "Healer"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Orchard",
+   "look": "the walking ground is grass under apple trees; behind it trees heavy with red apples, ladders and baskets left among them, antlers hung in the branches",
+   "curioTypes": [
+    "Harvest",
+    "Beast",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Harvest field",
+   "look": "the walking ground is the stubble at a field's edge; behind it a field of standing sheaves in rows, a straw figure on a pole at one side",
+   "curioTypes": [
+    "Harvest",
+    "Lucky find",
+    "Blessing"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Lantern lane",
+   "look": "the walking ground is a lane of beaten earth; behind it cottages with carved turnip lanterns on every sill, antlers nailed over the doors, a painted totem pole at the lane's end",
+   "curioTypes": [
+    "Lurker",
+    "Barrier",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Animal pens",
+   "look": "the walking ground is a straw-strewn path between hurdle pens; behind it pens of prize sheep and goats garlanded with flowers, a judging table with rosettes at one side",
+   "curioTypes": [
+    "Beast",
+    "Storage",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Offering stones",
+   "look": "the walking ground is a mossy path; behind it a ring of standing stones heaped with offerings of bread, fruit and flowers",
+   "curioTypes": [
+    "Shrine",
+    "Sickness",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Mill lane",
+   "look": "the walking ground is a rutted lane by the mill race; behind it the mill with garlands on its wheel, painted poles along the lane, revellers' dropped masks in the hedge",
+   "curioTypes": [],
+   "hosts": [
+    "fight"
+   ]
+  },
+  {
+   "name": "Wicker giant",
+   "look": "the walking ground is trampled stubble before the great bonfire; behind it a towering wicker giant at one side, half aflame, totem poles in a ring at the other side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Sacred grove",
+   "look": "the walking ground is soft moss among great old trees; behind it an ancient oak at one side with a small shrine of carved wood at its foot and antlers hung in its branches, offerings heaped round the shrine",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Beast": "an ill-tempered animal in the way that butts, kicks or gores: a spirit-mad ram, a cavalry horse, a hurt bull (injure; neither a trap nor a nest of vermin)"
+ }
+}

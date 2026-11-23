@@ -1,0 +1,361 @@
+{
+ "locationType": "Mountains / Frozen North",
+ "enemy": "Ghosts",
+ "location": "The lost camp",
+ "curios": [
+  {
+   "name": "Frosted cash box on a stool",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "a battered tin cash box sitting on a folding camp stool, both furred white with frost, a toppled candle stub beside it",
+   "opened": "the same folding camp stool with the tin cash box open on it and empty, its frosted lid thrown back",
+   "skills": [
+    "Roguery",
+    "Spirit",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Box on a frozen sled",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a small wooden sled frozen fast to a slab of grey ice, a sealed iron-bound box roped on it, frost thick on the ropes",
+   "opened": "the same small sled on its slab of ice with the frozen ropes cut, the box gone",
+   "skills": [
+    "Mining",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Last survivor in the tent door",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "large",
+   "look": "a small frost-stiff canvas tent, a fit woman bundled in furs sitting in its open door hugging her knees, her face hidden deep in her fur hood",
+   "opened": "the same frost-stiff tent with its door flap open and an empty fur bedroll inside, nobody there",
+   "skills": [
+    "Doctor",
+    "Tailoring",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Frostbitten guide",
+   "holds": [
+    "captive"
+   ],
+   "type": "Tend",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad muscular man lying on a fur by a cold iron stove, his hairy chest bare under an open parka, his hands wrapped in rags, eyes closed",
+   "opened": "the same broad man sitting up on the fur wrapped in a blanket, his ragged hands bound together with rope at the wrists, his ankles tied",
+   "skills": [
+    "Doctor",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Wisp-frost boulder",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a knee-high boulder furred all over with long feathery blue frost that glows faintly",
+   "opened": "the same boulder scraped bare on one side, grey stone showing, a little blue frost left on the other",
+   "skills": [
+    "Alchemy",
+    "Magic",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Crates under a frozen tarp",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a stack of wooden crates and sacks under a canvas tarp stiff with frost, a toppled lantern on top",
+   "opened": "the same stack with the frozen tarp cut away and folded, most crates gone, two left open and empty",
+   "skills": [
+    "Crafting",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Expedition leader's desk",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a folding camp desk with a frozen ink pot, rolled maps and a small locked brass instrument case on it",
+   "opened": "the same folding desk with the small brass case lying open and empty among the maps",
+   "skills": [
+    "Lore",
+    "Roguery",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Stove tent",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "large",
+   "look": "a small canvas tent with its flap tied open, a squat iron stove glowing inside, its pipe out through the roof, furs on the floor",
+   "opened": "the same canvas tent with the stove cold and the furs rumpled, the flap hanging loose",
+   "skills": [
+    "Survival",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Tent breathing cold mist",
+   "holds": [
+    "injure"
+   ],
+   "type": "Exposure",
+   "form": "object",
+   "size": "large",
+   "look": "a small tent of frost-stiff canvas, its flap open, thick blue-white mist pouring out at its foot",
+   "opened": "the same frost-stiff tent with its flap tied shut, no mist, frost melted off its front",
+   "skills": [
+    "Spirit",
+    "Survival",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Flag cairn with a bugle",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "War cry",
+   "form": "object",
+   "size": "large",
+   "look": "a stone cairn with a tattered expedition flag on a pole, a brass bugle hanging from a cord on the pole",
+   "opened": "the same stone cairn and pole, the tattered flag gone and the bugle hanging by its cord",
+   "skills": [
+    "Leadership",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Ring of toppled candles",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "medium",
+   "look": "a frozen fur bedroll on the ice inside a ring of toppled candles, their wax spilled and frozen, a small mirror lying face down in the middle",
+   "opened": "the same bedroll with the candles stood up again and burned down to stubs, the mirror turned face up",
+   "skills": [
+    "Spirit",
+    "Lore",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Iced sled barricade",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a chest-high wall of upturned sleds and crates frozen together into one block of grey ice, white mist creeping between them",
+   "opened": "the same frozen barricade with the middle sleds pulled out, a wide gap through it",
+   "skills": [
+    "Athletics",
+    "Mining",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Figure hunched by the fire ring",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "person",
+   "size": "medium",
+   "look": "a frost-white figure sitting hunched by a cold stone fire ring, wrapped in a stiff blanket, face hidden, its fingers long and blue",
+   "opened": "the same cold stone fire ring with the stiff blanket lying empty and flat beside it",
+   "skills": [
+    "Spirit",
+    "Melee",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Camp edge on the ice",
+   "look": "the walking ground is wind-polished ice dusted with snow; behind it the first tents of the camp standing stiff with frost, a toppled sled and a flag pole, cold mist low over the ice",
+   "curioTypes": [
+    "Barrier",
+    "Save",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tent rows",
+   "look": "the walking ground is a snowy lane between tents; behind it rows of frost-stiff canvas tents still standing, their flaps open on dark insides, guy ropes rimed white",
+   "curioTypes": [
+    "Save",
+    "Rest spot",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Mess tent",
+   "look": "the walking ground is the trodden snow floor of a big open-sided tent; behind it long trestle tables with frozen plates and cups, toppled candles, a cold iron stove",
+   "curioTypes": [
+    "Rest spot",
+    "Storage",
+    "Curse"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Dog lines",
+   "look": "the walking ground is snow trampled round stakes; behind it a row of empty dog stakes and frozen harnesses, upturned sleds against a snowbank",
+   "curioTypes": [
+    "Storage",
+    "Exposure",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fishing holes",
+   "look": "the walking ground is the grey ice of the lake; behind it round fishing holes cut in the ice, abandoned rods and frozen lines, drifting lights low over the ice",
+   "curioTypes": [
+    "Lucky find",
+    "Harvest",
+    "Exposure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Leader's tent",
+   "look": "the walking ground is a fur-strewn floor inside a large tent; behind it the tent's frosted canvas walls, a cot with a frozen blanket, a map board, candles toppled on a chest",
+   "curioTypes": [
+    "Cabinet",
+    "Stash",
+    "Tend"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ice ridge",
+   "look": "the walking ground is a hard ridge of piled ice; behind it great tilted slabs of pressure ice, cold mist pouring over them, the camp small below",
+   "curioTypes": [
+    "Barrier",
+    "Harvest",
+    "War cry"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Frozen lake",
+   "look": "the walking ground is open lake ice swept clear; behind it flat white ice to the far shore, a line of black peaks, drifting lights over the ice",
+   "curioTypes": [
+    "Exposure",
+    "Curse",
+    "Tend"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sled track",
+   "look": "the walking ground is a hard-packed sled track in the snow; behind it a line of marker poles leading away into the mist, an abandoned sled at the side",
+   "curioTypes": [
+    "War cry",
+    "Stash",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Graves on the shore",
+   "look": "the walking ground is snowy shingle on the lake shore; behind it a row of stone cairns and plank markers, frost on the stones, mist rising from the ice",
+   "curioTypes": [
+    "Lurker",
+    "Curse",
+    "Tend"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Lodge porch",
+   "look": "the walking ground is the snowy yard before a big log house; behind it a tall timber lodge with a deep porch and frost-blind windows, candlelight moving in one window, icicles on its eaves",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Lodge hall",
+   "look": "the walking ground is the bare plank floor of a long hall; behind it a cold stone hearth, a long table still laid for supper, frost on the walls and portraits, candles toppled along the table",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

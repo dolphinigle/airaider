@@ -1,0 +1,348 @@
+{
+ "locationType": "Waterside",
+ "enemy": "Vampires",
+ "location": "The misty lake isle",
+ "curios": [
+  {
+   "name": "Chained casket from the lake",
+   "holds": [
+    "gold",
+    "item"
+   ],
+   "type": "Hidden treasure",
+   "form": "object",
+   "size": "medium",
+   "look": "a waterlogged black lacquered casket wrapped in rusted chain, green lake weed hanging off it, sitting on a mossy square stone mooring block, a padlock on the chain",
+   "opened": "the same black casket on the mooring block with its chain cut away and its lid open, empty inside but for weed",
+   "skills": [
+    "Smithing",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Coffer in a swan boat",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "a small black pleasure boat with a carved swan neck at its prow, tilted on a bed of reeds, a small sealed silver-cornered coffer on its red velvet seat",
+   "opened": "the same swan boat tilted on the reeds, its red velvet seat empty",
+   "skills": [
+    "Survival",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Swimmer chained to the mooring block",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a torn, wet white shift sitting on a big stone mooring block, chained by one ankle to its iron ring, two small bite marks on her bare shoulder, wet dark hair hiding her face",
+   "opened": "the same stone mooring block with the chain broken and an empty iron cuff lying by the ring, nobody there",
+   "skills": [
+    "Smithing",
+    "Magic",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Ferryman of the black boat",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad-shouldered muscular man in a black hooded cloak open over a bare hairy chest, sitting on a coil of mooring rope trimming the wick of a lit lantern at his feet, hood low over his face",
+   "opened": "the same man sitting on the coil of rope tied hand and foot, his hood pushed back, a cloth gag in his mouth, glaring, the lantern beside him",
+   "skills": [
+    "Roguery",
+    "Melee",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Basket of black mussels",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "small",
+   "look": "a wicker fishing basket heaped with big black lake mussels, a few prised open showing dark glossy pearls inside",
+   "opened": "the same wicker basket with only empty broken shells left in it",
+   "skills": [
+    "Nature",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Crates of red candles",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "open wooden crates packed with tall blood-red candles and blocks of red wax, stacked three high on a pallet, a black ribbon tied round the top crate",
+   "opened": "the same pallet with one empty crate left on it, red wax crumbs scattered round",
+   "skills": [
+    "Crafting",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Silver-handled pump",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "an iron hand pump with a silver handle standing on a stone trough of clear water, a tin cup hanging from a chain on the pump",
+   "opened": "the same pump and stone trough with the water drunk down to the bottom, the tin cup left inside",
+   "skills": [
+    "Doctor",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Leech barrel",
+   "holds": [
+    "injure"
+   ],
+   "type": "Vermin",
+   "form": "object",
+   "size": "medium",
+   "look": "a rotting barrel full of dark lake water seething with fat black leeches, leeches clinging all round its rim and down its staves",
+   "opened": "the same rotting barrel with its lid nailed on, salt crusted round the rim, quiet",
+   "skills": [
+    "Nature",
+    "Alchemy",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Dawn bell frame",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "War cry",
+   "form": "object",
+   "size": "large",
+   "look": "a green bronze bell hanging in a sturdy oak frame on a stone base, a carved sun on its side, its rope tied up out of reach on the frame",
+   "opened": "the same bronze bell in its oak frame with the rope untied and hanging down to the base",
+   "skills": [
+    "Leadership",
+    "Spirit",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Coffin raft",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "large",
+   "look": "a small raft of black planks washed up on the shore, an open coffin lashed on it full of dark water, blood-red candle stubs burning round the coffin edge",
+   "opened": "the same raft with its coffin lid nailed shut, the candle stubs snuffed out to cold wicks",
+   "skills": [
+    "Spirit",
+    "Magic",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Locked ferry capstan",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a heavy wooden ferry capstan on a round stone base, its bars pulled out and chained across the drum with a padlocked iron chain, a black ribbon on the padlock",
+   "opened": "the same capstan with the chain cut and lying at its foot, its wooden bars set back into the drum",
+   "skills": [
+    "Smithing",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Veiled lady on the bench",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "person",
+   "size": "medium",
+   "look": "a pale, curvy woman in a low-cut black gown sitting very still on a wrought-iron garden bench, a black lace veil over her face, long sharp nails on the hands folded in her lap",
+   "opened": "the same wrought-iron bench empty, the black lace veil left draped over its back",
+   "skills": [
+    "Spirit",
+    "Ranged",
+    "Intimidation"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Black jetty",
+   "look": "the walking ground is the broad plank deck of a jetty, filling the bottom quarter from edge to edge; behind it a black boat with a high curled prow moored at the jetty's far edge, mist lying on the dark lake, the manor's towers dim beyond",
+   "curioTypes": [
+    "Capture",
+    "Barrier",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Reed landing",
+   "look": "the walking ground is a muddy path through the reeds; behind it tall reeds and bulrushes, the misty lake beyond them, a rotting punt pulled up at one side",
+   "curioTypes": [
+    "Lucky find",
+    "Harvest",
+    "Vermin"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Boathouse",
+   "look": "the walking ground is the stone floor of a boathouse; behind it a slip of black water with a covered gondola moored in it, bats hanging from the roof beams, a lantern on a hook",
+   "curioTypes": [
+    "Capture",
+    "Storage",
+    "Barrier",
+    "Vermin"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Swan lawn",
+   "look": "the walking ground is a mown lawn path; behind it a sloping lawn down to the water, black swans on the shore, a white stone summerhouse at one side",
+   "curioTypes": [
+    "Spring",
+    "Curse",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Willow walk",
+   "look": "the walking ground is a gravel path along the shore; behind it weeping willows trailing into the misty water, iron lamp posts with blood-red candles behind their glass",
+   "curioTypes": [
+    "Harvest",
+    "Lurker",
+    "War cry"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Island chapel",
+   "look": "the walking ground is the cracked flagstone floor of a roofless chapel; behind it broken pointed windows open to the mist, a bare altar with red candles, ivy over the walls",
+   "curioTypes": [
+    "War cry",
+    "Curse",
+    "Hidden treasure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Drowned garden",
+   "look": "the walking ground is a mossy brick path; behind it a flooded formal garden, clipped hedges and stone urns standing in still water, a half-sunk marble bench at one side",
+   "curioTypes": [
+    "Hidden treasure",
+    "Lucky find",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Kitchen yard",
+   "look": "the walking ground is the cobbles of the manor's kitchen yard; behind it the scullery door, a water butt and stacked firewood, black banners hanging from the upper windows",
+   "curioTypes": [
+    "Storage",
+    "Rescue",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Causeway",
+   "look": "the walking ground is a stone causeway, its paving filling the bottom quarter from edge to edge; behind it still black water out to the misty far shore, crooked mooring posts standing out of it",
+   "curioTypes": [
+    "Barrier",
+    "Vermin",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Roof walk",
+   "look": "the walking ground is the lead roof walk of the manor, filling the bottom quarter from edge to edge; behind it a low stone balustrade, the bell tower at one side, the lake grey with mist far below",
+   "curioTypes": [
+    "War cry",
+    "Lurker",
+    "Hidden treasure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Manor gate",
+   "look": "the walking ground is the gravel drive before the manor; behind it a tall wrought-iron gate standing open between stone pillars at one side, black banners on the pillars, the manor's dark front with lit windows beyond",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Great hall",
+   "look": "the walking ground is the black-and-white tiled floor of the great hall; behind it tall arched windows onto the misty lake, a great fireplace at the left side and a black throne on a dais at the right side, candelabra of red candles at both sides",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Vermin": "a nest or heap of stinging, biting or draining creatures: leeches, sand-fleas, jellyfish, urchins, rats (the image model refuses rigged weapons, E-0398 v25)"
+ }
+}

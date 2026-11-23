@@ -1,0 +1,388 @@
+{
+ "locationType": "Settlement",
+ "enemy": "Ghosts",
+ "location": "The quiet village",
+ "curios": [
+  {
+   "name": "Miser's stocking",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden clothes horse with frost on its rails, a pair of knitted wool stockings hung over it, one stocking bulging heavy with coins at the toe",
+   "opened": "the same clothes horse with both stockings hanging limp and empty, the darned toe unpicked",
+   "skills": [
+    "Roguery",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Box in a rocking cradle",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden cradle on rockers, frost on its rails, a small sealed coffer lying in it under a lace blanket",
+   "opened": "the same frosted cradle with its lace blanket thrown back, empty",
+   "skills": [
+    "Spirit",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Farmhand in cold hands",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "medium",
+   "look": "a muscular bare-chested man with a hairy chest sitting on a frosted stone trough, frost spreading over his shoulders, pale misty hands gripping his arms from behind, his face turned away",
+   "opened": "the same frosted stone trough with the frost melting off it, nobody there",
+   "skills": [
+    "Spirit",
+    "Magic",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Widow keeping vigil",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a black mourning dress with a low square neckline sitting on a wooden stool beside a tall lit candle, her face hidden behind a black lace veil",
+   "opened": "the same stool with the candle burned out, the black lace veil left on the seat, nobody there",
+   "skills": [
+    "Negotiation",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Manor maid polishing silver",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit curvy woman in a dark maid's dress with rolled sleeves and a white apron, sitting on a wooden box polishing a tall silver candelabrum, her hair pinned up, face bent over her work",
+   "opened": "the same woman sitting on the wooden box with her wrists roped in front of her, the silver candelabrum on the ground beside her",
+   "skills": [
+    "Intimidation",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Glowing wedding veil",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a long veil of pale lace hung on a wooden dress form, glowing faintly blue-white, frost along its hem",
+   "opened": "the same wooden dress form standing bare, the veil cut away, a few lace threads on its shoulders",
+   "skills": [
+    "Tailoring",
+    "Spirit",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Frosted cheese rack",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a tall wooden rack of big round cheeses and wrapped butter pats, frost crusted on every rind",
+   "opened": "the same wooden rack with its shelves bare, one cracked cheese left on the bottom shelf",
+   "skills": [
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Sewing box that opens",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "small",
+   "look": "a lacquered sewing box on four tall legs, its drawers standing half open on their own, a silver thimble and a jewelled brooch in the top tray, frost on its lid",
+   "opened": "the same sewing box with every drawer pulled out and empty",
+   "skills": [
+    "Tailoring",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Travellers' wagon bed",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "large",
+   "look": "a covered wagon with its canvas rolled up, straw and wool blankets heaped inside, a little iron brazier glowing on its tailboard",
+   "opened": "the same wagon with the blankets rumpled and the brazier burned out",
+   "skills": [
+    "Survival",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Floating crockery cart",
+   "holds": [
+    "injure"
+   ],
+   "type": "Haunting",
+   "form": "object",
+   "size": "large",
+   "look": "a farm handcart piled with plates, jugs, pots and a kitchen chair, the whole pile floating a hand's width above the cart's bed, frost on its rails",
+   "opened": "the same handcart with its load fallen back into its bed, broken crockery round its wheels",
+   "skills": [
+    "Spirit",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Horseshoe ward post",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "medium",
+   "look": "a short wooden post nailed thick with old iron horseshoes and hung with little brass bells, a bowl of salt at its foot",
+   "opened": "the same post with its horseshoes shining, the bells still, the salt bowl empty",
+   "skills": [
+    "Spirit",
+    "Smithing",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Haunted doll's house",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall wooden doll's house on a stand, a frosted copy of a grand manor with tiny windows, little pale lights drifting in its rooms",
+   "opened": "the same doll's house with its front swung open, its tiny rooms dark and empty",
+   "skills": [
+    "Spirit",
+    "Artistry",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Slammed oak door",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a free-standing stone doorway arch with a heavy studded oak door shut in it, thick frost spreading over the planks",
+   "opened": "the same stone doorway with the oak door standing wide open, the frost melted to drips",
+   "skills": [
+    "Athletics",
+    "Magic",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Wing chair with a pale arm",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a high-backed wing armchair turned half away, a pale misty arm with long thin fingers resting on its armrest, frost on its upholstery",
+   "opened": "the same armchair standing empty, the frost melted off it",
+   "skills": [
+    "Spirit",
+    "Magic",
+    "Melee"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Misty lane",
+   "look": "the walking ground is a cobbled lane in cold mist; behind it whitewashed cottages with their doors standing open on dark rooms, toppled candles on the doorsteps, frost on the stones",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Village green",
+   "look": "the walking ground is frosted grass on the green; behind it a stone market cross, an empty swing hanging from an old oak, cottages round the green with dark windows",
+   "curioTypes": [
+    "Save",
+    "Haunting",
+    "Blessing"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cottage parlour",
+   "look": "the walking ground is the plank floor of a cottage parlour; behind it a cold hearth, a dresser of plates, a window with frost on its panes, a door ajar on darkness",
+   "curioTypes": [
+    "Stash",
+    "Cabinet",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Dairy",
+   "look": "the walking ground is the stone-flagged floor of the dairy; behind it slate shelves of milk pans, a butter churn, a small window crusted with frost",
+   "curioTypes": [
+    "Storage",
+    "Capture",
+    "Haunting"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Churchyard",
+   "look": "the walking ground is the frosted path through the churchyard; behind it mossy headstones in cold mist, the small church's dark porch",
+   "curioTypes": [
+    "Hire",
+    "Blessing",
+    "Curse"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Village inn",
+   "look": "the walking ground is the plank floor of the inn's taproom; behind it the bar with full tankards left standing, a cold hearth, chairs pushed back from the tables",
+   "curioTypes": [
+    "Rest spot",
+    "Hire",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tithe barn",
+   "look": "the walking ground is the threshing floor of a great barn; behind it hay stacked to the rafters, a hay wain, the barn's big doors swinging open on the mist",
+   "curioTypes": [
+    "Rest spot",
+    "Storage",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hill road",
+   "look": "the walking ground is a frosted cart road climbing the hill; behind it dry-stone walls, bare hawthorns, the cold manor dark on the hilltop above",
+   "curioTypes": [
+    "Barrier",
+    "Lucky find",
+    "Blessing"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Manor gates",
+   "look": "the walking ground is the gravel drive inside the manor gates; behind it a long frosted lawn, dead topiary, the manor's grey front with one lit window",
+   "curioTypes": [
+    "Barrier",
+    "Harvest",
+    "Haunting"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Manor gallery",
+   "look": "the walking ground is the long floorboards of the manor gallery; behind it tall windows with torn curtains, portraits in gilt frames, frost creeping up the wallpaper",
+   "curioTypes": [
+    "Harvest",
+    "Curse",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Manor nursery",
+   "look": "the walking ground is the boards of an attic nursery; behind it a sloping ceiling, a rocking horse, shelves of dolls, a small round window with frost on it",
+   "curioTypes": [
+    "Curse",
+    "Lucky find",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Frozen mill pond",
+   "look": "the walking ground is the stone bank by the mill pond; behind it the pond frozen white, the watermill at one side with its wheel locked in ice, cold mist on the ice",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Manor ballroom",
+   "look": "the walking ground is the polished floor of the manor ballroom; behind it tall frosted windows, a great chandelier hanging dark, gilt chairs along the walls, a dais with music stands at one side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Haunting": "a thing a ghost moves or chills that hurts whoever comes near: a cart of floating crockery (injure; neither a trap nor weather)"
+ }
+}

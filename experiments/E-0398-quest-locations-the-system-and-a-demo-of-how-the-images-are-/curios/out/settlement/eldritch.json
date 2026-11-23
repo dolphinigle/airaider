@@ -1,0 +1,369 @@
+{
+ "locationType": "Settlement",
+ "enemy": "Eldritch",
+ "location": "The fishing village",
+ "curios": [
+  {
+   "name": "Coins in a gutted fish",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a fish-gutting table on trestles, a huge pale fish with too many eyes split open on it, a spill of old gold coins from its belly",
+   "opened": "the same gutting table with the fish cleaned out and empty, its eyes shut",
+   "skills": [
+    "Cooking",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Box in a warped font",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a twisted stone font, its bowl stretched and bent like soft wax, a small sealed coffer sitting in the bowl, violet glow in its cracks",
+   "opened": "the same warped stone font with its bowl empty, the glow gone",
+   "skills": [
+    "Magic",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Fisherman in a blindfold",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad muscular bearded man in an oilskin coat open over a bare chest, sitting on a lobster crate with a band of sailcloth tied over his eyes, his hands on his knees",
+   "opened": "the same lobster crate with the sailcloth blindfold left on it, nobody there",
+   "skills": [
+    "Negotiation",
+    "Spirit",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Eye-painter at her floats",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a fisher's knit sweater pulled off one shoulder, sitting on a stool painting staring eyes onto round wooden net floats, a pot of violet paint at her feet",
+   "opened": "the same woman sitting on the stool with her wrists roped in front of her, the floats and the paint pot on the ground beside her",
+   "skills": [
+    "Intimidation",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Warped bell buoy",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a big iron bell buoy lying on its side, its metal twisted and rippled like melted wax, faint violet glow in its cracks",
+   "opened": "the same bell buoy with a ragged piece cut out of its side, the glow gone",
+   "skills": [
+    "Smithing",
+    "Magic",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Oilskin rack",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden rack of yellow oilskin coats and sou'westers on pegs, sea boots lined up beneath",
+   "opened": "the same wooden rack with its pegs bare, one odd boot left beneath",
+   "skills": [
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Scrimshaw case",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a glass-topped wooden display case on legs, carved whale-tooth pieces and a silver compass laid on blue velvet inside",
+   "opened": "the same display case with its glass lid up and its velvet bare",
+   "skills": [
+    "Artistry",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Lighthouse keeper with blankets",
+   "holds": [
+    "healing"
+   ],
+   "type": "Healer",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad muscular bearded man in a thick cable-knit sweater with the sleeves pushed up, sitting on a sea chest beside a stack of wool blankets and a steaming kettle, a knitted cap low over his eyes",
+   "opened": "the same sea chest with the blankets gone and the kettle empty, nobody there",
+   "skills": [
+    "Doctor",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Gull-mobbed fish barrel",
+   "holds": [
+    "injure"
+   ],
+   "type": "Vermin",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall barrel of fish heads, a crowd of big grey gulls with violet eyes perched round its rim, beaks open",
+   "opened": "the same barrel with its lid nailed on, the gulls gone, a few feathers on top",
+   "skills": [
+    "Animal Handling",
+    "Ranged",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Gutting knives on a board",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a long wooden board on trestles laid with rows of sharp gutting knives and hooks, a whetstone and a coil of line at one end",
+   "opened": "the same board with most of the knives gone, the whetstone worn",
+   "skills": [
+    "Cooking",
+    "Melee",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Window full of eyes",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "large",
+   "look": "a fallen cottage window frame standing on its sill, every small pane filled by a big staring wet eye",
+   "opened": "the same window frame with its panes cracked and clouded, the eyes shut",
+   "skills": [
+    "Spirit",
+    "Magic",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Warped stone stile",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a stone stile and a stub of dry-stone wall twisted like dough, its steps melted together, violet glow in the cracks",
+   "opened": "the same stone stile with its top stones knocked down, a way over it",
+   "skills": [
+    "Athletics",
+    "Magic",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Net-mender with too many fingers",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "person",
+   "size": "medium",
+   "look": "a hunched figure in a grey shawl sitting on a stool mending a net, far too many long grey fingers working the twine, its face hidden under the shawl",
+   "opened": "the same stool with the half-mended net and the grey shawl dropped on it, nobody there",
+   "skills": [
+    "Spirit",
+    "Melee",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Harbour lane",
+   "look": "the walking ground is a steep cobbled lane down to the harbour; behind it fishermen's cottages with a pale face pressed to every window, nets drying over the walls",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fish quay",
+   "look": "the walking ground is the stone quay, filling the whole bottom quarter from edge to edge; behind it the harbour with moored fishing boats, gulls on the mooring posts, a tentacle curled round one bollard",
+   "curioTypes": [
+    "Stash",
+    "Vermin",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Net lofts",
+   "look": "the walking ground is the plank floor of a long net loft; behind it nets hung from the beams like curtains, coils of rope, a loft door open on the grey sea",
+   "curioTypes": [
+    "Storage",
+    "Lurker",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Smokehouse yard",
+   "look": "the walking ground is a cobbled yard; behind it a tarred smokehouse with smoke leaking from its louvres, racks of split fish, barrels of salt",
+   "curioTypes": [
+    "Stash",
+    "Storage",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Old chapel",
+   "look": "the walking ground is the flagged aisle of a seamen's chapel; behind it model ships hung from the ceiling, warped pews, a round window with an eye staring in",
+   "curioTypes": [
+    "Lucky find",
+    "Healer",
+    "Curse"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Boat shed",
+   "look": "the walking ground is the shingle floor of a boat shed; behind it a half-built hull on its stocks, oars and masts racked on the walls, the sea showing through the open end",
+   "curioTypes": [
+    "Harvest",
+    "Capture",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Lighthouse foot",
+   "look": "the walking ground is the rock platform round the lighthouse, filling the whole bottom quarter; behind it the white tower going up out of the picture, its door ajar, the sea beyond",
+   "curioTypes": [
+    "Healer",
+    "Harvest",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cliff path",
+   "look": "the walking ground is a broad cliff path, filling the whole bottom quarter from edge to edge; behind it the drop to the sea, warped rocks below, the village roofs further down the cliff",
+   "curioTypes": [
+    "Barrier",
+    "Vermin",
+    "Curse"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Captain's house",
+   "look": "the walking ground is the floorboards of a sea captain's parlour; behind it a ship's wheel on the wall, charts, a bay window onto the harbour with something tall standing in the water",
+   "curioTypes": [
+    "Cabinet",
+    "Stash",
+    "Healer"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fish market",
+   "look": "the walking ground is the wet stone floor of the covered fish market; behind it marble slabs heaped with fish, hanging scales, eyes staring up from every crate",
+   "curioTypes": [
+    "Cabinet",
+    "Vermin",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "The beach",
+   "look": "the walking ground is wet sand at low tide; behind it the sea with warped rocks standing out of it, boats drawn up on the shingle, tentacles in the shallows",
+   "curioTypes": [],
+   "hosts": [
+    "fight"
+   ]
+  },
+  {
+   "name": "Flooded church",
+   "look": "the walking ground is the raised altar steps of a flooded church; behind it the nave under still black water, pews floating, violet light through the windows at one side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Drowned altar",
+   "look": "the walking ground is a causeway of warped stone across the shallows, filling the whole bottom quarter; behind it a ring of bent standing stones in the sea, violet glow, a drowned altar at one side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Vermin": "a nest or swarm of stinging or biting creatures: bats, wasps, rats, crows, gulls, snakes (injure; the image model refuses rigged weapons, E-0398 v25)"
+ }
+}

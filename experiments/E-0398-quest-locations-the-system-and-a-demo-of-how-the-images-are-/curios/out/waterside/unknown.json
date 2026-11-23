@@ -1,0 +1,356 @@
+{
+ "locationType": "Waterside",
+ "enemy": "Unknown",
+ "location": "The fog shore",
+ "curios": [
+  {
+   "name": "Money belt on an oar",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a single oar stuck upright in the sand, a salt-stiff leather money belt fat with coins hung on its handle, deep claw marks on its blade",
+   "opened": "the same oar standing in the sand with its claw marks, the money belt gone from its handle",
+   "skills": [
+    "Roguery",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Box in the drifted boat",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "a small rowing boat grounded in the sand, its oars shipped neatly, a small sealed box on its stern seat and nothing else in it, water in its bilge",
+   "opened": "the same grounded rowing boat with its oars shipped, the stern seat empty",
+   "skills": [
+    "Athletics",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Clam-digger frozen in fear",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad, muscular man in rolled-up breeches and an open shirt kneeling on the sand clutching a lantern, staring left into the fog with wide eyes, a clam basket spilled beside him",
+   "opened": "the same spilled clam basket and the lantern left on the sand, nobody there",
+   "skills": [
+    "Leadership",
+    "Negotiation",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Fisherwoman with a clawed back",
+   "holds": [
+    "captive"
+   ],
+   "type": "Tend",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a torn fisher's shirt lying face down on a pile of sailcloth, three deep claw wounds across her bare back, hair over her face",
+   "opened": "the same woman sitting up on the sailcloth with her back bandaged, her wrists roped together and her ankles tied",
+   "skills": [
+    "Doctor",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Mist-pearl oyster crate",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a slatted wooden crate of rough grey oysters, one big oyster prised open on top showing a pearl that glows grey like fog",
+   "opened": "the same oyster crate with the big oyster shell open and empty on top",
+   "skills": [
+    "Nature",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Salted herring trough",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a long wooden trough heaped with salted silver herrings left half packed, a barrel of coarse salt and a wooden scoop at its end",
+   "opened": "the same wooden trough emptied to a few fish scales, the salt barrel lid on",
+   "skills": [
+    "Cooking",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Fisher's tackle box of charms",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "small",
+   "look": "an open fishing tackle box of trays, hooks and floats, a carved bone talisman and a corked vial of sea-blue liquid in its top tray",
+   "opened": "the same tackle box open, the top tray empty, hooks and floats left below",
+   "skills": [
+    "Lore",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Wicker chair by a brazier",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "medium",
+   "look": "a wicker armchair with a thick blanket over it beside an iron brazier still glowing, a kettle warming on the brazier rim",
+   "opened": "the same wicker chair with the blanket thrown back, the brazier gone dark and the kettle empty",
+   "skills": [
+    "Survival",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Snarl of hooked line",
+   "holds": [
+    "injure"
+   ],
+   "type": "Trap",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high snarl of fishing line and old net strung with hundreds of rusty fish hooks, wound round three driftwood stakes",
+   "opened": "the same three driftwood stakes with the hooked line wound up into a tight safe ball at their foot",
+   "skills": [
+    "Survival",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Signal fire basket",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "War cry",
+   "form": "object",
+   "size": "large",
+   "look": "an iron fire basket on a tall tripod of poles, heaped with dry driftwood and tarred rags, unlit, a tinderbox tied to one leg",
+   "opened": "the same iron fire basket blazing with flame, the tinderbox open beside it",
+   "skills": [
+    "Survival",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Driftwood watcher",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "large",
+   "look": "a tall crude figure of lashed driftwood with a net for a shawl and two pale shells for eyes, standing facing left, longer in the arm than any person",
+   "opened": "the same driftwood figure pulled down and lying in pieces on the sand, its shell eyes turned face down",
+   "skills": [
+    "Spirit",
+    "Lore",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Claw-shredded boat on trestles",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a fishing boat sitting on trestles broadside on, its hull shredded open by great claws, gear and nets spilled out under it",
+   "opened": "the same shredded boat pushed off its trestles end-on, a clear gap beside it",
+   "skills": [
+    "Athletics",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Something in the lobster keep",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a big slatted wooden lobster keep box with its lid ajar, long pale fingers with dark nails curled over its edge",
+   "opened": "the same lobster keep box with its lid nailed down, quiet, a dark wet stain on its slats",
+   "skills": [
+    "Melee",
+    "Ranged",
+    "Intimidation"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Fog shallows",
+   "look": "the walking ground is wet sand at the waterline; behind it grey shallows fading into fog, an empty rowboat drifting a little way out",
+   "curioTypes": [
+    "Lucky find",
+    "Lurker",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Empty camp",
+   "look": "the walking ground is trampled sand; behind it fishers' tents standing with their flaps open, cookpots left on cold fires, claw marks in the canvas",
+   "curioTypes": [
+    "Rest spot",
+    "Tend",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Net posts",
+   "look": "the walking ground is shingle; behind it a row of net posts with their nets torn down, floats scattered, fog between the posts",
+   "curioTypes": [
+    "Trap",
+    "Stash",
+    "War cry"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Boat shed",
+   "look": "the walking ground is the plank floor of a long boat shed; behind it empty boat cradles, oars racked along the wall, the big doors open on the fog",
+   "curioTypes": [
+    "Barrier",
+    "Storage",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Dune hollow",
+   "look": "the walking ground is soft sand in a hollow; behind it dunes topped with grass, shapes half seen in the fog on their crest",
+   "curioTypes": [
+    "Save",
+    "Curse",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fish shacks",
+   "look": "the walking ground is a boardwalk, filling the bottom quarter from edge to edge; behind it shacks on posts with salt fish hanging untouched, doors ajar",
+   "curioTypes": [
+    "Storage",
+    "Cabinet",
+    "Tend"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Breakwater",
+   "look": "the walking ground is the broad stone top of a breakwater, filling the bottom quarter from edge to edge; behind it fog on grey water, an unlit lamp post at the far end",
+   "curioTypes": [
+    "Barrier",
+    "War cry",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Wreck in the fog",
+   "look": "the walking ground is wet shingle; behind it the dim hull of a fishing boat aground, its sides clawed open",
+   "curioTypes": [
+    "Lucky find",
+    "Harvest",
+    "Trap"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Chapel of the drowned",
+   "look": "the walking ground is the sandy floor of a small roofless chapel; behind it a plain altar with dead candles, wooden memorial boards on the walls",
+   "curioTypes": [
+    "Curse",
+    "Stash",
+    "Rest spot"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Lighthouse foot",
+   "look": "the walking ground is the stone ground at the foot of a squat lighthouse; behind it its door standing open, the lamp dark at the top, fog curling round",
+   "curioTypes": [
+    "Cabinet",
+    "Trap",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tidal flats",
+   "look": "the walking ground is wide hard sand; behind it flat empty sand into the fog, a ring of standing posts at the sides where something waited",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "The waiting place",
+   "look": "the walking ground is a flat shelf of rock; behind it a cove walled with cliffs, the rock scored with huge claw marks at the sides, a great hollow where something lay, the fog thick",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

@@ -1,0 +1,396 @@
+{
+ "locationType": "Wastes",
+ "enemy": "Unknown",
+ "location": "Footprints in the sand",
+ "curios": [
+  {
+   "name": "Spilled moneychanger's box",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "a brass-cornered moneychanger's box knocked on its side, gold coins spilled in the sand, deep claw gouges in its lid",
+   "opened": "the same brass-cornered box knocked on its side, empty, the sand round it raked bare",
+   "skills": [
+    "Roguery",
+    "Negotiation",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Coffer by a trampled tent",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a flattened tent pressed into the sand, a small sealed coffer showing under its edge",
+   "opened": "the same flattened tent lifted at its edge, nothing under it",
+   "skills": [
+    "Athletics",
+    "Survival",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Buried to the shoulders",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad, bare-chested man buried to the shoulders in a mound of sand, his head bowed, hair over his face",
+   "opened": "the same mound of sand dug open, an empty hollow in its middle",
+   "skills": [
+    "Athletics",
+    "Mining",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Guard who saw it",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit, curvy woman in a guard's open vest sitting with her back against a saddle, knees drawn up and arms round them, staring, her face shaded by her head-wrap",
+   "opened": "the same saddle on the sand with nobody against it, her head-wrap dropped beside it",
+   "skills": [
+    "Negotiation",
+    "Leadership",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Looter at an abandoned trunk",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit, curvy woman in a sand-coloured wrap kneeling at an abandoned travel trunk, stuffing a sack, her back half turned",
+   "opened": "the same woman sitting by the trunk tied hand and foot with rope, a cloth gag in her mouth, the sack on the sand",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Fused-sand toe",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a man-high lump of sand fused to glass in the shape of a huge clawed toe",
+   "opened": "the same lump of fused sand with its claw tip broken off",
+   "skills": [
+    "Mining",
+    "Magic",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Untouched spice cart",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a two-wheeled cart of spice sacks, its shafts empty, one wheel clawed",
+   "opened": "the same two-wheeled cart, empty, its shafts on the sand",
+   "skills": [
+    "Negotiation",
+    "Animal Handling",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Offerings left for it",
+   "holds": [
+    "item"
+   ],
+   "type": "Shrine",
+   "form": "object",
+   "size": "medium",
+   "look": "a ring of stones round meat, bowls of milk and a silver bracelet set out on a cloth",
+   "opened": "the same ring of stones round a bare cloth",
+   "skills": [
+    "Spirit",
+    "Lore",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Full water skins on a frame",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden frame hung with full goatskin water bags, sweating with cool damp",
+   "opened": "the same wooden frame with its water bags hanging empty and flat",
+   "skills": [
+    "Survival",
+    "Doctor",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Shoved boulder",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a huge boulder balanced on a smaller one, fresh claw gouges where it was shoved",
+   "opened": "the same huge boulder rolled off and lying on the sand",
+   "skills": [
+    "Mining",
+    "Survival",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Caravan standard",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "War cry",
+   "form": "object",
+   "size": "large",
+   "look": "a tall striped caravan standard with tassels and bells, still planted in the sand",
+   "opened": "the same caravan standard pulled up and laid on the sand",
+   "skills": [
+    "Leadership",
+    "Spirit",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Spiral of bones",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "medium",
+   "look": "a knee-high pile of camel bones stacked into a neat spiral tower",
+   "opened": "the same camel bones knocked down and scattered",
+   "skills": [
+    "Spirit",
+    "Lore",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Wagon tossed onto rocks",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a caravan wagon lying upside down across two boulders, its wheels in the air, claw gouges on its boards",
+   "opened": "the same wagon rolled off the boulders onto its side, a gap between them",
+   "skills": [
+    "Athletics",
+    "Crafting",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Something under the sand",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a long low hump of sand with a row of dark ridged spines breaking through it",
+   "opened": "the same hump of sand flattened, the spines gone",
+   "skills": [
+    "Ranged",
+    "Melee",
+    "Magic"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Footprint trail",
+   "look": "the walking ground is firm sand; behind it a line of huge three-toed footprints climbing a dune, each one big enough to lie in",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Empty camp",
+   "look": "the walking ground is trodden sand; behind it tents standing with their flaps open, a cold fire and food left out",
+   "curioTypes": [
+    "Spring",
+    "Capture",
+    "Hire",
+    "Shrine"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Trampled tents",
+   "look": "the walking ground is churned sand; behind it tents crushed flat, poles snapped, saddles thrown about",
+   "curioTypes": [
+    "Lucky find",
+    "Storage",
+    "Save",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Mist hollow",
+   "look": "the walking ground is cool damp sand; behind it a hollow filled with low white mist, shapes half seen in it",
+   "curioTypes": [
+    "Lurker",
+    "Curse",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Overturned caravan",
+   "look": "the walking ground is a caravan road; behind it wagons tipped over and spilled, a camel's harness torn",
+   "curioTypes": [
+    "Barrier",
+    "Storage",
+    "Stash",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Rock garden",
+   "look": "the walking ground is packed gravel; behind it boulders tumbled and some balanced on others, claw marks on them",
+   "curioTypes": [
+    "Rockfall",
+    "Harvest",
+    "Shrine",
+    "Lurker",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Dry well yard",
+   "look": "the walking ground is cracked flagstones; behind it a well with its rope cut, buckets thrown about",
+   "curioTypes": [
+    "Spring",
+    "Curse",
+    "Hire",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Claw-marked cliff",
+   "look": "the walking ground is a gravel path; behind it a sandstone cliff scored with huge deep claw marks",
+   "curioTypes": [
+    "Rockfall",
+    "Harvest",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Dune crest",
+   "look": "the walking ground is the firm crest of a dune, filling the whole bottom quarter from edge to edge; behind it dunes rolling off, a far shape on one of them",
+   "curioTypes": [
+    "Save",
+    "Spring",
+    "War cry",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Camel bones",
+   "look": "the walking ground is packed sand; behind it camel skeletons scattered in a ring, bones arranged in strange heaps",
+   "curioTypes": [
+    "War cry",
+    "Curse",
+    "Rockfall",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "The waiting place",
+   "look": "the walking ground is sand swept smooth; behind it a ring of standing stones in a hollow, the sand inside swept clean as if something lay there, an open space at the back centre",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "End of the track",
+   "look": "the walking ground is firm sand at the edge of a huge print; behind it the print sinking into a hollow, mist pooling in it, an open space at the back centre",
+   "curioTypes": [
+    "Harvest",
+    "War cry",
+    "Shrine",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

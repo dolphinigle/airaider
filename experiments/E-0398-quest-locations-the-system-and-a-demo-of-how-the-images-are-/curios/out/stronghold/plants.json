@@ -1,0 +1,378 @@
+{
+ "locationType": "Stronghold",
+ "enemy": "Plants",
+ "location": "The thorn castle",
+ "curios": [
+  {
+   "name": "Root-gripped strongbox",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "a small iron strongbox gripped tight in a knot of thick twisting roots, a padlock on its hasp, coins in the cracks",
+   "opened": "the same knot of roots cut back, the strongbox inside open and empty",
+   "skills": [
+    "Nature",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Overgrown wheelbarrow",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "an old wooden wheelbarrow swallowed by green vines and leaves, a small sealed box showing in its bed",
+   "opened": "the same vine-covered wheelbarrow with the vines pulled back from its bed, empty",
+   "skills": [
+    "Survival",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Vine-bound knight",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad hunky man in battered armour standing wrapped to the chest in thick thorny green vines, his arms pinned, head slumped, face hidden",
+   "opened": "the same spot with a heap of cut thorny vines and a dented breastplate left, nobody there",
+   "skills": [
+    "Melee",
+    "Nature",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Druid at her sapling",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a leaf-green dress with bare shoulders and a bare back, kneeling with her back turned, pruning a thorny sapling in a clay pot",
+   "opened": "the same woman kneeling by the potted sapling, wrists roped behind her back and ankles tied, a cloth gag in her mouth, her pruning knife dropped",
+   "skills": [
+    "Nature",
+    "Intimidation",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Amber-sap burl",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a huge knotty root burl lying on its side, beads of golden amber sap welling from its cracks",
+   "opened": "the same root burl with its amber sap scraped off, bright scars in the bark",
+   "skills": [
+    "Alchemy",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Giant gourds",
+   "holds": [
+    "goods"
+   ],
+   "type": "Forage",
+   "form": "object",
+   "size": "medium",
+   "look": "a cluster of huge striped gourds and orange pumpkins on a tangle of thick vine and broad leaves",
+   "opened": "the same tangle of vine and leaves with cut stalks, the gourds gone",
+   "skills": [
+    "Cooking",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Herbalist's potting bench",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden potting bench with seed jars, a rack of tincture bottles, small pots of seedlings and a locked tin box",
+   "opened": "the same potting bench with the tin box open and empty, the tincture rack half bare",
+   "skills": [
+    "Alchemy",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Dew-cup lily",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a giant white lily on a thick stem, its wide cup holding a pool of clear sparkling dew",
+   "opened": "the same giant white lily with its cup drained and drooping",
+   "skills": [
+    "Nature",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Thorn knot",
+   "holds": [
+    "injure"
+   ],
+   "type": "Trap",
+   "form": "object",
+   "size": "medium",
+   "look": "a dense waist-high ball of tangled bramble with long hooked thorns",
+   "opened": "the same bramble ball hacked down into a low flat tangle",
+   "skills": [
+    "Melee",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Vine-wrapped saint",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "large",
+   "look": "a weathered stone statue of a saint on a plinth with its hands raised, wrapped in creeping vines and moss",
+   "opened": "the same stone saint on its plinth cleared of vines, its face and hands clean",
+   "skills": [
+    "Artistry",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Spore puffballs",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "medium",
+   "look": "a cluster of huge grey puffball fungi on a rotting log, brown spores leaking from their tops",
+   "opened": "the same rotting log with the puffballs burst and flattened, wet and harmless",
+   "skills": [
+    "Doctor",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Thorn wall",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a wall of woven thorn branches thick as arms, taller than a man, set across the way",
+   "opened": "the same thorn wall with a wide gap hacked through its middle, cut branches heaped at its foot",
+   "skills": [
+    "Melee",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Giant flytrap",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high giant flytrap plant with red-lined jaws open, long spines on their edges, its leaves fanned on the ground",
+   "opened": "the same giant flytrap with its jaws shut tight on a joint of meat",
+   "skills": [
+    "Ranged",
+    "Nature",
+    "Cooking"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Root-heaved road",
+   "look": "the walking ground is broken cobbles pushed up by roots; behind it the castle's walls split by huge roots, vines over the gatehouse",
+   "curioTypes": [
+    "Barrier",
+    "Lurker",
+    "Trap"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Split gatehouse",
+   "look": "the walking ground is the flagstones under the gate arch; behind it a gate burst off its hinges by a great root, thorn walls on both sides",
+   "curioTypes": [
+    "Barrier",
+    "Save",
+    "Trap",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Courtyard jungle",
+   "look": "the walking ground is a mossy path through the courtyard; behind it giant blooms, ferns and vines over the old well and stables",
+   "curioTypes": [
+    "Lurker",
+    "Forage",
+    "Spring",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hall of the tree",
+   "look": "the walking ground is the cracked floor of the great hall; behind it a huge tree trunk growing up through the roof, roots across the tables",
+   "curioTypes": [
+    "Harvest",
+    "Stash",
+    "Blessing",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Glasshouse",
+   "look": "the walking ground is a tiled path in a glasshouse; behind it broken glass panes, giant blooms pressing against them, potting tables",
+   "curioTypes": [
+    "Cabinet",
+    "Spring",
+    "Capture",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Thorn maze",
+   "look": "the walking ground is a gravel path; behind it high hedges of thorn, a stone bench in a nook, giant flowers above the hedges",
+   "curioTypes": [
+    "Trap",
+    "Capture",
+    "Lucky find",
+    "Blessing"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Kitchen garden",
+   "look": "the walking ground is a brick path; behind it raised beds burst with giant vegetables, a toolshed, a well",
+   "curioTypes": [
+    "Forage",
+    "Cabinet",
+    "Lucky find",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Overgrown library",
+   "look": "the walking ground is a rug over floorboards; behind it bookcases split by vines, moss on the books, a reading desk",
+   "curioTypes": [
+    "Cabinet",
+    "Foul air",
+    "Stash",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Vine-choked wall-walk",
+   "look": "the walking ground is the broad stone wall-walk, its deck filling the whole bottom quarter from edge to edge; behind it battlements under thick vines, the forest pressing in far below",
+   "curioTypes": [
+    "Trap",
+    "Save",
+    "Blessing"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Root cellar",
+   "look": "the walking ground is damp earth; behind it a vaulted cellar full of hanging roots, puffball fungi on the barrels",
+   "curioTypes": [
+    "Foul air",
+    "Harvest",
+    "Forage",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Chapel garden",
+   "look": "the walking ground is a flagstone path; behind it a roofless chapel full of flowers, its statues wrapped in vines",
+   "curioTypes": [
+    "Blessing",
+    "Spring",
+    "Save",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Heart-tree garden",
+   "look": "the walking ground is a mossy lawn; behind it the heart-tree, a vast gnarled tree with a glowing hollow in its trunk, roots spreading out through an overgrown garden",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Bloom-choked throne room",
+   "look": "the walking ground is a red carpet half buried in moss; behind it the throne on its dais at one side swallowed by giant blooms, vines hanging from the vault",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

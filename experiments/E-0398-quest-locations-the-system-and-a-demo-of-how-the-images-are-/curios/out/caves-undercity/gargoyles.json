@@ -1,0 +1,359 @@
+{
+ "locationType": "Caves / Undercity",
+ "enemy": "Gargoyles",
+ "location": "The carved underhall",
+ "curios": [
+  {
+   "name": "Monk statue with a hollow belly",
+   "holds": [
+    "gold",
+    "item"
+   ],
+   "type": "Hidden treasure",
+   "form": "object",
+   "size": "medium",
+   "look": "a seated stone monk statue on a low base, his round stone belly cracked open on a dark hollow glinting with gold coins and a jade charm",
+   "opened": "the same seated stone monk with the hollow in his belly empty, the cracked-off piece lying at his base",
+   "skills": [
+    "Artistry",
+    "Mining",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Coffer in a stone hand",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Treasure room",
+   "form": "object",
+   "size": "large",
+   "look": "a giant carved stone hand rising out of a heap of rubble, its palm turned up, a small sealed coffer resting in the cupped fingers",
+   "opened": "the same giant stone hand rising from the rubble with its palm empty",
+   "skills": [
+    "Athletics",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Held in the ward ring",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit woman in a torn short tunic kneeling inside a low ring of carved warding stones, her head bowed, long hair hiding her face, her arms wrapped round herself",
+   "opened": "the same low ring of carved warding stones with two stones knocked out of line, nobody inside",
+   "skills": [
+    "Magic",
+    "Spirit",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Dust-choked looter",
+   "holds": [
+    "captive"
+   ],
+   "type": "Tend",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad bare-chested man coated in grey stone dust lying propped against a heap of rubble, a blood-stained cloth bound round his thigh, his head lolled to one side",
+   "opened": "the same dusty man sitting against the rubble heap with his leg freshly bandaged, his wrists roped together and his ankles bound, a cloth gag in his mouth",
+   "skills": [
+    "Doctor",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Shattered gargoyle",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a gargoyle statue broken into pieces on the ground, its wings snapped off, a glowing red stone set at the centre of its cracked chest",
+   "opened": "the same broken gargoyle lying in pieces with an empty socket in its chest where the red stone was",
+   "skills": [
+    "Mining",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Masons' sledge",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a wooden sledge heaped with cut stone blocks, chisels, wooden mallets and coils of rope",
+   "opened": "the same wooden sledge with the tools and rope gone, two plain stone blocks left on its bed",
+   "skills": [
+    "Crafting",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Lectern of rubbings",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a carved stone lectern with a heavy book of charcoal rubbings open on it, a locked bronze case for scrolls set in the shelf below",
+   "opened": "the same stone lectern with the book closed and the bronze case open and empty on the shelf",
+   "skills": [
+    "Lore",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Lion-head fountain",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a carved stone fountain bowl on a fluted column, a carved lion head rising from the bowl's back with clear water pouring from its mouth into the bowl",
+   "opened": "the same stone fountain with the lion head dry and the bowl holding only a little water at its bottom",
+   "skills": [
+    "Doctor",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Split pillar",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a broken carved stone column standing on its base, split through the middle, its heavy top section balanced crooked on the crack",
+   "opened": "the same column with its top section pushed off and lying in pieces on the ground, only the short safe stump left standing",
+   "skills": [
+    "Mining",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Hero statue",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "large",
+   "look": "a life-size stone statue of a warrior on a low plinth, both hands resting on a carved stone sword set point-down in front of him, offerings of wax and coins at his feet",
+   "opened": "the same warrior statue with the offerings burned down to wax stubs, a new laurel of cave fern laid across the carved sword",
+   "skills": [
+    "Spirit",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Weeping ward-stone",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "large",
+   "look": "a tall standing stone carved all over with ward lines, thick black ichor oozing from its cracks and pooling round its base",
+   "opened": "the same standing stone with its cracks dried and crusted over, the black pool gone dull and hard",
+   "skills": [
+    "Magic",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Crossed guardians",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a pair of stone guardian statues standing shoulder to shoulder on one plinth, their carved stone halberds crossed in front of them",
+   "opened": "the same pair of stone guardians turned to face each other, their carved halberds raised apart, a gap between them",
+   "skills": [
+    "Magic",
+    "Artistry",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Shape under a dust sheet",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a crouching shape on a squat plinth draped under a grey dust sheet, one stone claw showing beneath its hem, gripping the plinth edge",
+   "opened": "the same plinth with the dust sheet pulled off, a broken gargoyle lying in pieces on top",
+   "skills": [
+    "Ranged",
+    "Melee",
+    "Survival"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Guardian hall",
+   "look": "the walking ground is the long flagstone floor of the hall; behind it rows of stone guardian statues standing in alcoves along the back wall, carved ward lines between them",
+   "curioTypes": [
+    "Barrier",
+    "Lurker",
+    "Blessing",
+    "Curse"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cracked colonnade",
+   "look": "the walking ground is cracked paving between columns; behind it a row of tall carved columns, some fallen and broken across the back",
+   "curioTypes": [
+    "Rockfall",
+    "Lurker",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Gallery of empty plinths",
+   "look": "the walking ground is polished stone; behind it a long gallery of empty plinths where statues once stood, rubble heaped round a few of them",
+   "curioTypes": [
+    "Hidden treasure",
+    "Lurker",
+    "Treasure room",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sculptor's workshop",
+   "look": "the walking ground is a floor of stone chips; behind it half-carved statues standing in rough blocks, scaffolds and chisels along the walls",
+   "curioTypes": [
+    "Storage",
+    "Harvest",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ward chamber",
+   "look": "the walking ground is a round flagstone floor; behind it walls carved floor to ceiling with ward lines, standing stones set round the room",
+   "curioTypes": [
+    "Rescue",
+    "Curse",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Collapsed stair",
+   "look": "the walking ground is a landing of broken slabs; behind it a grand stair broken away halfway up, its upper flight hanging over a dark gap",
+   "curioTypes": [
+    "Rockfall",
+    "Tend",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fountain court",
+   "look": "the walking ground is mossy paving; behind it a sunken court with a dry fountain basin, carved benches and moss on the walls",
+   "curioTypes": [
+    "Spring",
+    "Tend",
+    "Hidden treasure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Rubble choke",
+   "look": "the walking ground is a path through rubble; behind it a hall half buried by a fallen ceiling, broken statues sticking out of the stone heap",
+   "curioTypes": [
+    "Tend",
+    "Treasure room",
+    "Rockfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hall of crests",
+   "look": "the walking ground is a marble floor; behind it carved stone crests set high on the back wall above tall arched niches, rubble along the foot of the wall",
+   "curioTypes": [
+    "Blessing",
+    "Cabinet",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Wardens' shrine",
+   "look": "the walking ground is the shrine's flagstone floor; behind it a carved altar under a row of kneeling stone figures, a broken ward-stone at one side",
+   "curioTypes": [
+    "Curse",
+    "Rescue",
+    "Blessing"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Foot of the statue tower",
+   "look": "the walking ground is the tower's ring of floor stones; behind it the inside of a great round tower rising up into darkness, statues perched on ledges all the way up its walls",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Throne of the guardians",
+   "look": "the walking ground is a wide stone dais floor; behind it a huge carved stone throne at the right side flanked by giant guardian statues, cracked and leaning, carved wards on the back wall",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ]
+}

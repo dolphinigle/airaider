@@ -1,0 +1,360 @@
+{
+ "locationType": "Wastes",
+ "enemy": "Cultists",
+ "location": "The sun pyramid",
+ "curios": [
+  {
+   "name": "Sealed canopic jars",
+   "holds": [
+    "gold",
+    "item"
+   ],
+   "type": "Hidden treasure",
+   "form": "object",
+   "size": "medium",
+   "look": "four lidded alabaster jars with animal-head lids on a low stone stand, gold coins glinting through a cracked one and a gold scarab amulet tied to another",
+   "opened": "the same four alabaster jars on their stand with their lids off and their insides empty",
+   "skills": [
+    "Lore",
+    "Roguery",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Coffer in a sun-barque",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Treasure room",
+   "form": "object",
+   "size": "medium",
+   "look": "a small gilded model boat on a carved wooden stand, a sealed coffer set in its little cabin",
+   "opened": "the same gilded model boat on its stand with its cabin empty",
+   "skills": [
+    "Artistry",
+    "Lore",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Bride of the sun",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in thin gold-trimmed linen standing tied by the wrists to a tall gilded sun disc on a stand, her face turned away and hidden by her hair",
+   "opened": "the same tall gilded sun disc on its stand with the cut cords hanging from it, nobody there",
+   "skills": [
+    "Roguery",
+    "Spirit",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Sun-struck acolyte",
+   "holds": [
+    "captive"
+   ],
+   "type": "Tend",
+   "form": "person",
+   "size": "medium",
+   "look": "a muscular, bare-chested man in a red linen kilt slumped against a sandstone block, sunburnt, lips cracked, an empty water gourd at his side, head hung",
+   "opened": "the same muscular man sitting against the sandstone block, his wrists and ankles roped, a cloth gag in his mouth, a full water gourd beside him",
+   "skills": [
+    "Doctor",
+    "Intimidation",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Gold-veined capstone shard",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a broken corner of a pyramid capstone of polished white stone veined with gold, lying on the sand",
+   "opened": "the same broken capstone shard with its gold veins chiselled out, grooves left",
+   "skills": [
+    "Mining",
+    "Artistry",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Pilgrim offering baskets",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "medium",
+   "look": "a heap of woven baskets of dates, grain and folded linen, ribbons tied on their handles",
+   "opened": "the same spot with only empty woven baskets left in a stack",
+   "skills": [
+    "Cooking",
+    "Negotiation",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Lotus basin",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a square carved stone basin of clear water, blue lotus flowers floating on it",
+   "opened": "the same square stone basin drained low, the lotus flowers lying on its wet bottom",
+   "skills": [
+    "Doctor",
+    "Nature",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Bronze sun mirror",
+   "holds": [
+    "injure"
+   ],
+   "type": "Exposure",
+   "form": "object",
+   "size": "large",
+   "look": "a tall polished bronze mirror on a wooden stand, tilted to throw a hot white glare, heat shimmer in front of it",
+   "opened": "the same bronze mirror on its stand, turned face down, dull",
+   "skills": [
+    "Athletics",
+    "Magic",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Temple guards' shields",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a stack of round bronze sun-shields and curved bronze swords laid on a stone bench",
+   "opened": "the same stone bench with only one shield left on it",
+   "skills": [
+    "Melee",
+    "Smithing",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Embalming trough",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "large",
+   "look": "a long stone trough of dark natron brine, strips of linen soaking in it and a haze of flies",
+   "opened": "the same long stone trough drained, its linen strips dried stiff on its rim",
+   "skills": [
+    "Alchemy",
+    "Doctor",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Sun-stone on rollers",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a huge carved sandstone block on wooden rollers, a sun disc carved on its face",
+   "opened": "the same carved block rolled aside off its rollers, the rollers lying loose",
+   "skills": [
+    "Athletics",
+    "Lore",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Robed effigy with a sting",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a straw effigy in a red robe on a pole, its hood stuffed with straw, a big red scorpion curled in the folds of its sleeve",
+   "opened": "the same straw effigy on its pole, its sleeve shaken out and empty",
+   "skills": [
+    "Animal Handling",
+    "Alchemy",
+    "Melee"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Sand causeway",
+   "look": "the walking ground is a paved causeway half drifted with sand; behind it the great stepped pyramid rising in the haze, robed effigies along the causeway's edge",
+   "curioTypes": [
+    "Storage",
+    "Barrier",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Pilgrim tents",
+   "look": "the walking ground is trodden sand; behind it rows of white pilgrim tents and cook-fires, linen awnings on poles",
+   "curioTypes": [
+    "Storage",
+    "Spring",
+    "Tend",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "First terrace",
+   "look": "the walking ground is the broad stone terrace of the pyramid's first step, its deck filling the whole bottom quarter from edge to edge; behind it the next steps rising",
+   "curioTypes": [
+    "Exposure",
+    "Arms cache",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sun court",
+   "look": "the walking ground is gold-dusted flagstones; behind it a great ritual circle of candles and a tall gilded sun disc on a pillar",
+   "curioTypes": [
+    "Rescue",
+    "Exposure",
+    "Harvest",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Effigy avenue",
+   "look": "the walking ground is a sandstone path; behind it a long double row of robed straw effigies on poles, candle rings at their feet",
+   "curioTypes": [
+    "Lurker",
+    "Treasure room",
+    "Tend"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Embalmers' tent",
+   "look": "the walking ground is a reed-matted floor; behind it a big open-sided tent with linen strips drying and jars of natron",
+   "curioTypes": [
+    "Sickness",
+    "Hidden treasure",
+    "Tend",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Obelisk plaza",
+   "look": "the walking ground is cracked paving; behind it two tall obelisks and a sun dial of standing stones",
+   "curioTypes": [
+    "Harvest",
+    "Barrier",
+    "Exposure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Upper steps",
+   "look": "the walking ground is a broad high step of the pyramid, its deck filling the whole bottom quarter from edge to edge; behind its edge the desert far below",
+   "curioTypes": [
+    "Rescue",
+    "Lurker",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Inner passage",
+   "look": "the walking ground is the stone floor of a corridor; behind it walls painted with sun processions, oil lamps in niches",
+   "curioTypes": [
+    "Barrier",
+    "Treasure room",
+    "Sickness"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Burial chamber",
+   "look": "the walking ground is the floor of a stone chamber; behind it a great stone sarcophagus, painted walls and grave goods on shelves",
+   "curioTypes": [
+    "Hidden treasure",
+    "Treasure room",
+    "Sickness",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hidden ritual temple",
+   "look": "the walking ground is the black stone floor of a hidden chamber; behind it an altar under a shaft of sunlight, rings of candles and robed effigies round the walls, an open space at the back centre",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Sun altar at the apex",
+   "look": "the walking ground is the flat stone top of the pyramid, filling the whole bottom quarter from edge to edge; behind it a gilded sun altar against the sky and the desert far below, an open space at the back centre",
+   "curioTypes": [
+    "Spring",
+    "Hidden treasure",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

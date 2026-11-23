@@ -1,0 +1,359 @@
+{
+ "locationType": "Waterside",
+ "enemy": "Soldiers",
+ "location": "The river crossing",
+ "curios": [
+  {
+   "name": "Bridge-toll lockbox",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "an iron-bound lockbox on a folding camp trestle, a slot in its lid, a company pennant tied to the trestle leg and a tally board leaning on it",
+   "opened": "the same camp trestle with the lockbox standing open and empty, the pennant still tied on",
+   "skills": [
+    "Roguery",
+    "Negotiation",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Box on a barrel raft",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "a little raft of four barrels lashed under planks, pulled up on the gravel, a small sealed box roped to its middle plank",
+   "opened": "the same barrel raft on the gravel with the cut rope on its bare middle plank",
+   "skills": [
+    "Crafting",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Soldier under a pontoon boat",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "large",
+   "look": "a broad, muscular soldier with his shirt torn open lying pinned on his back under a heavy overturned flat pontoon boat, one arm free, face turned away under short dark hair",
+   "opened": "the same flat pontoon boat levered up onto a log, nobody under it, a dented helmet on the gravel",
+   "skills": [
+    "Athletics",
+    "Leadership",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Sentry soaking her feet",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit, curvy woman soldier in a loose shirt and leather breeches sitting on a crate with her boots off, both feet in a bucket of water, head tipped back and eyes closed, a bugle on the crate",
+   "opened": "the same woman sitting on the crate, tied hand and foot with rope, a cloth gag in her mouth, her boots beside the bucket",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Smith's scrap heap",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a heap of broken helmets, horseshoes, buckles and snapped chain beside a cold field anvil on a stump",
+   "opened": "the same cold anvil on its stump with the scrap heap picked down to a few rusty nails",
+   "skills": [
+    "Smithing",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Ration crates on a pontoon",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "crates of hard biscuit and casks of salt beef lashed onto a short flat pontoon section pulled up on the bank, a company stamp on each crate",
+   "opened": "the same flat pontoon section bare, its lashings cut and hanging",
+   "skills": [
+    "Leadership",
+    "Negotiation",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Signal-flag locker",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "large",
+   "look": "a tall wooden locker standing open, rolled coloured signal flags in its pigeonholes and a brass signal telescope in a leather case on its shelf",
+   "opened": "the same tall locker with its flags pulled out in a heap and the telescope case open and empty",
+   "skills": [
+    "Lore",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Charcoal filter barrel",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall barrel on a timber stand with a layer of charcoal and sand showing at its open top, a brass tap at its foot dripping clean water into a tin mug",
+   "opened": "the same filter barrel with its tap dry, the tin mug upside down on the stand",
+   "skills": [
+    "Crafting",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Stack of pontoon boats",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a tall stack of five upturned flat pontoon boats on log trestles, leaning badly, the top boat sliding off its ropes",
+   "opened": "the same pontoon boats taken down and laid side by side on the ground, the trestles empty",
+   "skills": [
+    "Athletics",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Pike and shield rack",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "large",
+   "look": "a long timber rack of tall pikes and painted kite shields, a company banner on its end post, a grindstone beside it",
+   "opened": "the same timber rack with half its pikes and shields gone, the banner furled",
+   "skills": [
+    "Melee",
+    "Smithing",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Camp-fever cot",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "medium",
+   "look": "a folding camp cot with sweat-stained grey blankets thrown back, a slop pail and a cup of cloudy water on the ground beside it, flies over it",
+   "opened": "the same camp cot stripped to bare canvas, the pail and cup scrubbed and turned over",
+   "skills": [
+    "Doctor",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Locked ford-chain winch",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a heavy wooden winch post with a big iron crank, a thick ford chain wound tight on its drum, the crank padlocked to the post",
+   "opened": "the same winch post with the padlock broken off and the chain run out in a heap at its foot",
+   "skills": [
+    "Smithing",
+    "Athletics",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Undermined gabion wall",
+   "holds": [
+    "wound"
+   ],
+   "type": "Deadfall",
+   "form": "object",
+   "size": "large",
+   "look": "a wall of three tall wicker gabion baskets packed with stones, the earth dug away under their front so they lean out, one basket split",
+   "opened": "the same gabion baskets pulled down on their sides and emptied, stones heaped flat beside them",
+   "skills": [
+    "Mining",
+    "Leadership"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Ford bank",
+   "look": "the walking ground is a gravel bank; behind it the wide shallow ford with marker posts, a palisaded earthwork on the far bank",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Deadfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Pontoon bridge",
+   "look": "the walking ground is the plank deck of the pontoon bridge, filling the bottom quarter from edge to edge; behind it its rope rail and the line of moored boats carrying it, brown water beyond",
+   "curioTypes": [
+    "Stash",
+    "Barrier",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tent rows",
+   "look": "the walking ground is a trampled lane; behind it rows of canvas tents with company banners, cookfire smoke, laundry on lines",
+   "curioTypes": [
+    "Capture",
+    "Storage",
+    "Sickness"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Weapon park",
+   "look": "the walking ground is packed earth; behind it weapon racks under an awning, a field forge glowing, a grindstone and an anvil",
+   "curioTypes": [
+    "Arms cache",
+    "Harvest",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bridgehead redoubt",
+   "look": "the walking ground is sandbagged earth; behind it a wall of wicker gabions, a covered firing step at one side, the bridge's end beyond",
+   "curioTypes": [
+    "Deadfall",
+    "Rockfall",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Boat yard",
+   "look": "the walking ground is a muddy slip; behind it spare pontoon boats stacked on trestles, anchors and coils of chain",
+   "curioTypes": [
+    "Rockfall",
+    "Save",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Supply dump",
+   "look": "the walking ground is a rutted cart yard; behind it crates and barrels under tarps, wagons with their shafts down",
+   "curioTypes": [
+    "Storage",
+    "Lucky find",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hospital tent",
+   "look": "the walking ground is the boarded floor of a big hospital tent; behind it rows of cots, a surgeon's table with lamps, rolled-up side walls showing the camp",
+   "curioTypes": [
+    "Spring",
+    "Sickness",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Signal hill",
+   "look": "the walking ground is a grassy rise; behind it a signal mast with flags, a small watch hut, the ford and the bridge spread out below",
+   "curioTypes": [
+    "Cabinet",
+    "Arms cache",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Picket line",
+   "look": "the walking ground is a muddy track along the bank; behind it tethered horses at a long rope line, hay heaps and water buckets",
+   "curioTypes": [
+    "Capture",
+    "Deadfall",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fort gate",
+   "look": "the walking ground is the trodden road before the fort; behind it a timber palisade with a gatehouse at one side, company banners on its towers, a ditch lined with sharpened stakes",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Command tent",
+   "look": "the walking ground is a carpet laid on boards inside a great command tent; behind it a map table at the left side, a camp bed and an armour stand at the right side, the company's banners hung on the tent poles",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

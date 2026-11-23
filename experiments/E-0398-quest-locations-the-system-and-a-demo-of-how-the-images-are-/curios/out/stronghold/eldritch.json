@@ -1,0 +1,365 @@
+{
+ "locationType": "Stronghold",
+ "enemy": "Eldritch",
+ "location": "The asylum keep",
+ "curios": [
+  {
+   "name": "Patients' valuables locker",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall grey iron locker of many small doors with little padlocks, one door bulging with a coin purse, violet-stained rust down its front",
+   "opened": "the same tall iron locker with its small doors hanging open, all empty",
+   "skills": [
+    "Roguery",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Box in a straw mattress",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a narrow iron cot frame with a lumpy striped straw mattress, the square shape of a small box bulging under its stitched seam",
+   "opened": "the same iron cot with its mattress seam slit open, straw spilling out, the box gone",
+   "skills": [
+    "Tailoring",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Patient in a strait-jacket",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit woman in a buckled canvas strait-jacket sitting on a straw pallet with her bare knees drawn up, head down, long hair over her face",
+   "opened": "the same straw pallet with an empty unbuckled strait-jacket lying on it, nobody there",
+   "skills": [
+    "Doctor",
+    "Tailoring",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Mauled orderly",
+   "holds": [
+    "captive"
+   ],
+   "type": "Tend",
+   "form": "person",
+   "size": "medium",
+   "look": "a big muscular man in a torn white orderly's shirt slumped sitting against an overturned wooden cart, his shirt ripped open across a broad chest, one leg stretched out hurt, head hung",
+   "opened": "the same man sitting against the overturned cart, his leg splinted and bandaged, wrists roped together and ankles tied, a cloth gag in his mouth",
+   "skills": [
+    "Doctor",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Severed tentacle",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a huge rubbery violet tentacle lying coiled on the floor, its suckers glistening, its cut end oozing",
+   "opened": "the same coiled tentacle with its thickest part cut away in clean slices, a small heap of trimmings",
+   "skills": [
+    "Cooking",
+    "Melee",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Laundry cart",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "medium",
+   "look": "a big wooden laundry cart on small wheels heaped with folded linen, grey blankets and bars of yellow soap",
+   "opened": "the same wooden laundry cart empty, one grey blanket left in its corner",
+   "skills": [
+    "Tailoring",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Apothecary trolley",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a two-tier wooden trolley of brown glass bottles, tincture jars and a brass scale, a small locked medicine box on its top",
+   "opened": "the same wooden trolley with the small medicine box open and empty, bottles pushed aside",
+   "skills": [
+    "Alchemy",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Calm night nurse",
+   "holds": [
+    "healing"
+   ],
+   "type": "Healer",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a nurse's apron over a fitted dress, sitting on a stool by a small table with a basin and rolled bandages, knitting, her face shadowed by her cap",
+   "opened": "the same stool and small table with the knitting left on the stool and the bandages used up, nobody there",
+   "skills": [
+    "Doctor",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Warped stone pillar",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a free-standing stone pillar twisted and buckling like soft clay, violet light glowing from its cracks, chunks of stone loosening near its top",
+   "opened": "the same twisted pillar broken off at waist height, its fallen chunks lying still on the floor, the violet light gone",
+   "skills": [
+    "Mining",
+    "Magic",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Orderlies' cudgel rack",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden rack of iron-banded cudgels, padded leather shields and weighted nets, a jar of salve on its shelf",
+   "opened": "the same wooden rack with its cudgels and shields gone, a net and the salve jar left",
+   "skills": [
+    "Melee",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Eye-studded stone",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "medium",
+   "look": "a lumpy waist-high block of warped grey stone studded all over with staring eyes of many sizes",
+   "opened": "the same warped stone block with all its eyes shut tight, its surface gone dull and grey",
+   "skills": [
+    "Ranged",
+    "Spirit",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Iron-strapped cell door",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a heavy iron-strapped wooden door in a free-standing stone frame, a small barred window and a big lock, violet tentacle tips curling out from the gap under it",
+   "opened": "the same iron-strapped door standing open in its stone frame, its lock broken, nothing under it",
+   "skills": [
+    "Roguery",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Hunched patient",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "person",
+   "size": "medium",
+   "look": "a hunched thin figure in a filthy grey gown sitting on a stool with its back turned, long grey fingers hanging to the floor",
+   "opened": "the same stool tipped on its side, an empty grey gown lying crumpled beside it",
+   "skills": [
+    "Melee",
+    "Intimidation"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Asylum gate",
+   "look": "the walking ground is cracked cobbles; behind it high walls topped with iron spikes, a grim gatehouse, its stones bulging and warped",
+   "curioTypes": [
+    "Barrier",
+    "Lurker",
+    "Rockfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Exercise yard",
+   "look": "the walking ground is packed earth; behind it high walls with rows of small barred windows, a dead tree, an iron bench",
+   "curioTypes": [
+    "Rescue",
+    "Arms cache",
+    "Curse",
+    "Healer"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ward corridor",
+   "look": "the walking ground is a long flagstone corridor; behind it a row of cell doors with small grilles, oil lamps between them, a crack in the wall leaking violet light",
+   "curioTypes": [
+    "Barrier",
+    "Lurker",
+    "Stash",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hydrotherapy hall",
+   "look": "the walking ground is a wet tiled floor; behind it iron baths in a row, pipes along the wall, a tiled pool at one side",
+   "curioTypes": [
+    "Healer",
+    "Storage",
+    "Tend",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Infirmary",
+   "look": "the walking ground is scrubbed floorboards; behind it rows of iron beds with grey blankets, a screen, a medicine shelf",
+   "curioTypes": [
+    "Cabinet",
+    "Healer",
+    "Lucky find",
+    "Tend"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Refectory",
+   "look": "the walking ground is the flagstone floor of the refectory; behind it long tables with tin bowls and benches, a serving hatch",
+   "curioTypes": [
+    "Storage",
+    "Arms cache",
+    "Curse",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Laundry",
+   "look": "the walking ground is wet flagstones; behind it big copper boilers, lines of grey sheets hung to dry, a mangle at one side",
+   "curioTypes": [
+    "Storage",
+    "Harvest",
+    "Rescue",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Warden's office",
+   "look": "the walking ground is a rug on floorboards; behind it a big desk with files, a locked cabinet, a barred window with a view of the yard",
+   "curioTypes": [
+    "Stash",
+    "Cabinet",
+    "Arms cache",
+    "Tend"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Lecture theatre",
+   "look": "the walking ground is the stone floor before tiers of wooden benches rising behind it, a slate board on a stand at one side",
+   "curioTypes": [
+    "Curse",
+    "Cabinet",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Broken wing",
+   "look": "the walking ground is a floor of buckled flagstones; behind it walls bent out of true, staring eyes in the stone, tentacles curling from the cracks",
+   "curioTypes": [
+    "Rockfall",
+    "Harvest",
+    "Lurker",
+    "Curse"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Drowned altar",
+   "look": "the walking ground is a causeway of wet stones through a flooded cellar; behind it a black altar standing in still dark water, the walls bending in toward it",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Day room",
+   "look": "the walking ground is the floor of the keep's old great hall turned day room; behind it chairs in a ring, barred high windows, a great warped hearth",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

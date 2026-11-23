@@ -1,0 +1,348 @@
+{
+ "locationType": "Waterside",
+ "enemy": "Eldritch",
+ "location": "The black cove",
+ "curios": [
+  {
+   "name": "Drowned idol's lap",
+   "holds": [
+    "gold",
+    "item"
+   ],
+   "type": "Hidden treasure",
+   "form": "object",
+   "size": "large",
+   "look": "a squat warped stone idol with too many arms sitting cross-legged on a barnacled base, its lap heaped with tarnished gold coins and a strange coiled amulet",
+   "opened": "the same squat stone idol with its lap empty, a few barnacles knocked off",
+   "skills": [
+    "Lore",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Box in a knotted anchor",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "a ship's anchor of black iron twisted into a loose knot like rope, a small sealed box caught in the loop of the knot",
+   "opened": "the same knotted black anchor with its loop empty",
+   "skills": [
+    "Smithing",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Haunted harpooner",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad, scarred, bare-chested man with a thick beard sitting on a huge whale vertebra, staring out to sea with his back half turned, a coil of harpoon line in his lap",
+   "opened": "the same whale vertebra with the coil of harpoon line left on it, nobody there",
+   "skills": [
+    "Negotiation",
+    "Leadership",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Half-changed fisherwoman",
+   "holds": [
+    "captive"
+   ],
+   "type": "Tend",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a torn fisher's smock lying feverish on a flat rock, pale scales spreading up one bare arm and her neck, wet hair hiding her face",
+   "opened": "the same woman sitting up on the flat rock, her scaled arm bandaged, her wrists roped together and her ankles tied",
+   "skills": [
+    "Doctor",
+    "Magic",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Eye-studded sponge",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a big purple sea sponge as high as a waist on a wet rock, dotted all over with small staring eyes that glow faint violet",
+   "opened": "the same wet rock with only a cut stump of the purple sponge left on it, the eyes closed",
+   "skills": [
+    "Alchemy",
+    "Nature",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Fish-salting barrels",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a row of wooden barrels packed with salted herring, a sack of coarse salt slumped against them, gutting knives on a plank lid",
+   "opened": "the same spot with one lidless barrel left, empty, the salt sack flat",
+   "skills": [
+    "Cooking",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Copper rainwater still",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a copper still on an iron stand with a coiled pipe, a little peat fire under its pot and clean water dripping from the coil into a wooden bucket",
+   "opened": "the same copper still with its fire out and the wooden bucket empty",
+   "skills": [
+    "Alchemy",
+    "Crafting",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Wax-melted boulder",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a boulder taller than a man warped like melted wax, slumped forward over its own foot, deep cracks in it glowing violet",
+   "opened": "the same warped boulder split apart into three resting slabs, its cracks gone dark",
+   "skills": [
+    "Mining",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Salt-ward cairn",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "medium",
+   "look": "a cairn of white salt blocks stacked waist high, old carved charms of bone and driftwood tucked between the blocks",
+   "opened": "the same white salt cairn with new charms tucked in, fresh salt sprinkled round its foot",
+   "skills": [
+    "Spirit",
+    "Lore",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Whispering conch",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "medium",
+   "look": "a huge pink and violet spiral conch shell on a stand of driftwood, its mouth turned left, faint violet light inside the spiral",
+   "opened": "the same conch on its driftwood stand stuffed with a wad of rag, the light gone",
+   "skills": [
+    "Lore",
+    "Spirit",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Leaning twisted pillars",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "two tall stone pillars leaning and twisting toward each other until they nearly touch, the narrow gap between them filled with black and violet darkness",
+   "opened": "the same two twisted pillars with the dark gap between them clear, plain grey stone, a gap to walk through",
+   "skills": [
+    "Magic",
+    "Lore",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Eye in the barrel",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a barnacled barrel on its side with a split stave, one huge wet eye looking out of the split, a tentacle tip curling over the rim",
+   "opened": "the same barnacled barrel cracked wide open and empty, a little dark water inside",
+   "skills": [
+    "Melee",
+    "Ranged",
+    "Magic"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Black sand",
+   "look": "the walking ground is black sand; behind it a cove of warped black rock, the sea flat and dark under a violet-tinged sky",
+   "curioTypes": [
+    "Lucky find",
+    "Lurker",
+    "Rockfall",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fishing hamlet",
+   "look": "the walking ground is a muddy lane; behind it fishers' cottages with their doors hanging open, nets torn on the racks, an upturned boat",
+   "curioTypes": [
+    "Storage",
+    "Hire",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Warped jetty",
+   "look": "the walking ground is the twisted plank deck of a jetty, filling the bottom quarter from edge to edge; behind it its piles bending at wrong angles into the black water",
+   "curioTypes": [
+    "Lurker",
+    "Tend",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Eye rocks",
+   "look": "the walking ground is flat wet rock; behind it boulders split open with staring eyes in the cracks, tentacle tips curling from the gaps",
+   "curioTypes": [
+    "Curse",
+    "Harvest",
+    "Rockfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Watchers' hut",
+   "look": "the walking ground is packed earth; behind it a stone hut with salt lines along its sill, a lantern in the window, a bench by the door",
+   "curioTypes": [
+    "Blessing",
+    "Hire",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Drowned road",
+   "look": "the walking ground is old paving running down into the sea; behind it the stone posts of a drowned road marching out under the water",
+   "curioTypes": [
+    "Barrier",
+    "Curse",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tide cave",
+   "look": "the walking ground is wet rock inside a tide cave; behind it walls of warped stone like melted wax, a violet glow deep in the cave",
+   "curioTypes": [
+    "Harvest",
+    "Lurker",
+    "Tend"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Wreck strand",
+   "look": "the walking ground is shingle; behind it a fishing ketch lying on its side, its hull grown over with pale barnacles in spirals",
+   "curioTypes": [
+    "Lucky find",
+    "Storage",
+    "Rockfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Stone ring headland",
+   "look": "the walking ground is short salt grass on a headland; behind it a ring of leaning stones, the cove below and the black sea",
+   "curioTypes": [
+    "Blessing",
+    "Curse",
+    "Hidden treasure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tidal flat",
+   "look": "the walking ground is hard wet sand; behind it shallow water to the horizon with a stone arch standing out in it",
+   "curioTypes": [
+    "Hidden treasure",
+    "Barrier",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Drowned altar",
+   "look": "the walking ground is a stone causeway, filling the bottom quarter from edge to edge; behind it a great altar of warped stone rising out of the black water at the left side, tentacles coiling from the sea at the right side, violet light under the surface",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "The thin place",
+   "look": "the walking ground is glassy black rock; behind it the sea and sky meeting wrongly, standing stones at both sides, violet light seeping from cracks",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

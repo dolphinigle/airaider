@@ -92,7 +92,7 @@ async function poll(t) {
       for (const line of text.split('\n')) {
         if (!line.trim()) continue;
         const o = JSON.parse(line), [e, id] = o.custom_id.split('|'), body = o.response?.body;
-        if (!body?.data) { failed++; continue; }
+        if (!body?.data) { failed++; fs.appendFileSync(path.join(here, 'bulk', t, 'errors.jsonl'), JSON.stringify({ custom_id: o.custom_id, batch: bt.id, error: body?.error ?? o.error ?? o.response?.status_code }) + '\n'); continue; }
         fs.writeFileSync(path.join(here, 'bulk', t, e, 'raw', id + '.png'), Buffer.from(body.data[0].b64_json, 'base64'));
         const c = price(body.usage) / 2; cost += c; saved++;
         log.push({ at: new Date().toISOString(), round: 'bulk', tag: `${t}/${e}/${id}`, batch: bt.id, usage: body.usage ?? null, cost: +c.toFixed(5) });

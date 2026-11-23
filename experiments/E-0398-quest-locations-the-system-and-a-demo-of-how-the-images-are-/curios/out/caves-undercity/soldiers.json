@@ -1,0 +1,361 @@
+{
+ "locationType": "Caves / Undercity",
+ "enemy": "Soldiers",
+ "location": "The siege tunnels",
+ "curios": [
+  {
+   "name": "Sappers' pay chest",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "a heavy oak pay chest on two carrying poles, a company crest painted on its lid, a big padlock on its hasp",
+   "opened": "the same oak chest on its poles with its lid thrown open, empty, the padlock broken",
+   "skills": [
+    "Roguery",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Officer's baggage",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Treasure room",
+   "form": "object",
+   "size": "medium",
+   "look": "a stack of leather travelling trunks beside a folding camp table, a small sealed coffer sitting on the table",
+   "opened": "the same stack of trunks and folding table with the table top bare",
+   "skills": [
+    "Leadership",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Sapper fed up with digging",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a muscular bare-chested man with a hairy chest covered in tunnel dirt, sitting on a pile of sandbags and drinking from a tin canteen, his face streaked with dirt",
+   "opened": "the same pile of sandbags with the tin canteen left on top, nobody there",
+   "skills": [
+    "Negotiation",
+    "Leadership",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Engineer at the map",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit woman in a sleeveless officer's shirt leaning over a folding table with a tunnel map spread on it, seen from behind",
+   "opened": "the same woman sitting by the folding table bound hand and foot with rope, a cloth gag in her mouth, the map crumpled on the table",
+   "skills": [
+    "Melee",
+    "Intimidation",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Old foundation stone",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a huge carved foundation block from the city's old wall, dug out of the earth, veins of gold streaking its pale marble",
+   "opened": "the same carved block with a deep cut where the gold-veined part was taken out",
+   "skills": [
+    "Mining",
+    "Lore",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Stack of pit props",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a stack of fresh-cut timber pit props tied with rope, shovels and picks leaning against it",
+   "opened": "the same rope lying loose on the ground, two props left of the stack",
+   "skills": [
+    "Crafting",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Field surgeon's chest",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden chest on folding legs, open, rows of corked bottles, bandage rolls and a brass bone saw inside",
+   "opened": "the same wooden chest on its legs with its rows emptied, a single bandage roll left",
+   "skills": [
+    "Doctor",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Sandbag bunk nook",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "large",
+   "look": "a low sandbag wall round a straw-filled bunk, a small cook pot steaming on a brazier beside it",
+   "opened": "the same sandbag nook with the bunk flattened and the brazier cold, the pot empty",
+   "skills": [
+    "Cooking",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Sagging sandbag wall",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a chest-high wall of sandbags, the top courses sagging and split, sand spilling from the gaps",
+   "opened": "the same sandbag wall knocked down into a low safe heap",
+   "skills": [
+    "Athletics",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Company banner",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "War cry",
+   "form": "object",
+   "size": "large",
+   "look": "a company banner on a tall pole planted in a base of sandbags, a war drum resting at its foot",
+   "opened": "the same banner pole leaning in its sandbag base, the drum turned over",
+   "skills": [
+    "Leadership",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Sulphur smoke-pot",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "medium",
+   "look": "a big clay pot of smouldering sulphur on an iron tripod, thick yellow smoke pouring out of it",
+   "opened": "the same clay pot on its tripod capped with a wet sack, the smoke gone",
+   "skills": [
+    "Alchemy",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Braced tunnel door",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a heavy timber door in a standing timber frame, braced with crossbars and a chain",
+   "opened": "the same timber door in its frame, its crossbars knocked out, standing open",
+   "skills": [
+    "Athletics",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Listening post",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a small round nest of sandbags with an iron helmet showing over the top and a gloved hand resting on the bags",
+   "opened": "the same round sandbag nest, empty, the helmet lying on top",
+   "skills": [
+    "Ranged",
+    "Intimidation",
+    "Melee"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Tunnel entrance",
+   "look": "the walking ground is churned mud; behind it the timbered mouth of a tunnel dug into the hillside, company banners on poles at both sides",
+   "curioTypes": [
+    "Barrier",
+    "Lurker",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sap trench",
+   "look": "the walking ground is a duckboard path; behind it the trench wall of earth and wicker, ladders leaning up and rows of tents beyond the top",
+   "curioTypes": [
+    "Storage",
+    "Hire",
+    "Rockfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Timbered gallery",
+   "look": "the walking ground is packed earth; behind it a long tunnel shored with fresh timber props, lamps on hooks, a cart on wooden rails",
+   "curioTypes": [
+    "Rockfall",
+    "Lurker",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Listening chamber",
+   "look": "the walking ground is soft earth; behind it a small chamber with drums of water set on the floor along the back, a sentry stool and tin cups",
+   "curioTypes": [
+    "Lurker",
+    "Foul air",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Countermine breach",
+   "look": "the walking ground is broken earth and rubble; behind it a jagged hole where an enemy tunnel broke into this one, smoke drifting through",
+   "curioTypes": [
+    "Foul air",
+    "Barrier",
+    "Rockfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Under the wall",
+   "look": "the walking ground is a dug floor; behind it the huge foundation stones of the city wall showing in the tunnel roof and wall",
+   "curioTypes": [
+    "Harvest",
+    "Stash",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Supply depot",
+   "look": "the walking ground is a flattened earth floor; behind it crates, barrels and timber stacked high, a lantern on a post",
+   "curioTypes": [
+    "Storage",
+    "Treasure room",
+    "Rest spot"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Surgeon's alcove",
+   "look": "the walking ground is boards over mud; behind it a nook with cots, bandage lines and a lamp, a red cloth hung over the opening",
+   "curioTypes": [
+    "Cabinet",
+    "Rest spot",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Command dugout",
+   "look": "the walking ground is plank flooring; behind it a dugout with a map table, an officer's chest and banners against the earth wall",
+   "curioTypes": [
+    "Capture",
+    "Treasure room",
+    "Cabinet",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Muster gallery",
+   "look": "the walking ground is a wide trodden floor; behind it a wide tunnel with weapon racks along the wall and a company banner",
+   "curioTypes": [
+    "War cry",
+    "Hire",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fort courtyard",
+   "look": "the walking ground is churned mud inside the fort; behind it a palisade of sharpened logs, rows of tents and a watchtower at one side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Command tent",
+   "look": "the walking ground is a carpet laid over the earth; behind it a great striped command tent with its front tied open, a map table and company banners inside",
+   "curioTypes": [
+    "War cry",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight",
+    "boss"
+   ]
+  }
+ ]
+}

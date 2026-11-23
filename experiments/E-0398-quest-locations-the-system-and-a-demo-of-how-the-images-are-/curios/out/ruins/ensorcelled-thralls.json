@@ -1,0 +1,377 @@
+{
+ "locationType": "Ruins",
+ "enemy": "Ensorcelled thralls",
+ "location": "The dig site",
+ "curios": [
+  {
+   "name": "Finds tray of gold coins",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden finds tray on trestle legs, rows of cleaned ancient gold coins laid out on cloth in it, a brush and a magnifying lens beside them",
+   "opened": "the same finds tray on its trestles with the cloth bare, the brush and lens left",
+   "skills": [
+    "Lore",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Box caught in a sieve",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a big wooden sieving frame on four legs, a heap of dug earth on its mesh with a small sealed box caught in it",
+   "opened": "the same sieving frame with its mesh shaken clear, nothing on it",
+   "skills": [
+    "Survival",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Woman threaded to a winch",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit woman in a dusty work vest standing slack at the handle of a wooden winch, eyes closed, faint threads of dark light trailing from her wrists and fading into the air above her",
+   "opened": "the same wooden winch with snapped threads of dark light hanging from its handle, nobody there",
+   "skills": [
+    "Magic",
+    "Spirit",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Unpaid guard eating alone",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad bare-chested man sitting on an upturned wheelbarrow, eating from a tin bowl, his back half turned, a rolled blanket at his feet",
+   "opened": "the same upturned wheelbarrow with the empty tin bowl left on it, nobody there",
+   "skills": [
+    "Negotiation",
+    "Leadership",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Dig scholar at her catalogue",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a woman in a dusty blouse and long skirt sitting at a folding desk writing in a catalogue, her back half turned, a thin thread of dark light trailing from behind her ear",
+   "opened": "the same woman sitting on the folding chair with her wrists roped together in front of her, the catalogue closed on the desk",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Half-dug bronze idol",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "the head and shoulders of a bronze idol sticking up out of a mound of dug earth, green and gold under the dirt",
+   "opened": "the same mound of dug earth with a deep empty hole where the idol was",
+   "skills": [
+    "Mining",
+    "Lore",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Crated finds pots",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "three open crates packed with straw, whole ancient amphorae and painted pots nested in them",
+   "opened": "the same three crates with only loose straw left in them",
+   "skills": [
+    "Negotiation",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Antiquarian's plan chest",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden plan chest of shallow drawers on legs, one drawer pulled out showing old maps and a gold-rimmed lens",
+   "opened": "the same plan chest with all its drawers pulled out and empty",
+   "skills": [
+    "Lore",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Water cart",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "large",
+   "look": "a two-wheeled cart carrying a big wooden water barrel with a brass tap, a tin ladle hung on its side",
+   "opened": "the same water cart with its barrel tap open and dry, the ladle hanging",
+   "skills": [
+    "Survival",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Undercut column",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "an ancient column standing alone, dug out to its base and leaning, its rotten wooden props cracked under it",
+   "opened": "the same column let down to lie on the ground, its props stacked beside it",
+   "skills": [
+    "Mining",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Ward stele",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "large",
+   "look": "an ancient carved stone stele half dug out of the earth, covered in protective carvings that glow faintly gold",
+   "opened": "the same stone stele dug out to its foot, its carvings glowing bright gold",
+   "skills": [
+    "Spirit",
+    "Lore",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Scarecrow of empty clothes",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden cross-frame dressed in a digger's shirt and trousers with no one in them, threads of dark light trailing from its sleeves",
+   "opened": "the same wooden frame with the clothes pulled off and dropped at its foot, no threads",
+   "skills": [
+    "Spirit",
+    "Magic",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Fallen excavation shoring",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "timber shoring frames collapsed in a tangle, heaped with fallen earth and rubble",
+   "opened": "the same shoring timbers pulled apart and the earth dug back, a gap open through them",
+   "skills": [
+    "Crafting",
+    "Mining",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Tomb pressure stone",
+   "holds": [
+    "wound"
+   ],
+   "type": "Trap",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high carved stone block with a loose stone plate in its top, a heavy stone ball resting in a groove along its upper edge",
+   "opened": "the same carved block with the stone ball rolled off and lying on the ground beside it, the plate jammed with a wedge",
+   "skills": [
+    "Roguery",
+    "Lore",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Dig camp gate",
+   "look": "the walking ground is a rutted dirt track; behind it a rope-and-post fence with an empty guard post, empty armour hung on its posts, tents beyond",
+   "curioTypes": [
+    "Hire",
+    "Barrier",
+    "Curse"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Spoil heaps",
+   "look": "the walking ground is trodden earth between heaps; behind it tall heaps of dug soil and rubble, wheelbarrows and planks leaning on them",
+   "curioTypes": [
+    "Lucky find",
+    "Rockfall",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Main trench",
+   "look": "the walking ground is the plank-lined floor of a wide trench; behind it the trench wall of layered earth with old walls showing in it, ladders leaning against it",
+   "curioTypes": [
+    "Trap",
+    "Harvest",
+    "Barrier",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Finds tents",
+   "look": "the walking ground is packed earth; behind it a row of open canvas tents with tables of cleaned pots, threads of dark light hanging still in the air between them",
+   "curioTypes": [
+    "Stash",
+    "Cabinet",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Mosaic floor",
+   "look": "the walking ground is an ancient mosaic floor just uncovered and brushed clean; behind it the stumps of old walls and the earth bank of the dig",
+   "curioTypes": [
+    "Stash",
+    "Blessing",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Shored tunnel mouth",
+   "look": "the walking ground is the trench floor at a tunnel mouth; behind it a tunnel cut into the earth, timber shoring framing its dark entrance, a lantern on a nail",
+   "curioTypes": [
+    "Barrier",
+    "Trap",
+    "Rockfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Winch house",
+   "look": "the walking ground is a plank platform beside a shaft; behind it a wooden winch tower over the shaft, ropes and buckets hanging, empty armour slumped by the winch",
+   "curioTypes": [
+    "Rescue",
+    "Spring",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Deserted guard post",
+   "look": "the walking ground is gravel; behind it a wooden watch platform with no one on it, a weapon rack with empty pegs, a cold brazier",
+   "curioTypes": [
+    "Hire",
+    "Curse",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Workers' tents",
+   "look": "the walking ground is a trampled path; behind it rows of small tents with their flaps open and bedrolls still laid out, cookpots gone cold",
+   "curioTypes": [
+    "Storage",
+    "Capture",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Uncovered colonnade",
+   "look": "the walking ground is ancient paving; behind it a row of dug-out columns, the stranger's sigil burned on the tallest, threads of dark light strung between them",
+   "curioTypes": [
+    "Blessing",
+    "Cabinet",
+    "Curse"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Puppet-master's hall",
+   "look": "the walking ground is the polished stone floor of an ancient hall dug clear; behind it tall pillars with threads of dark light hanging from the dark ceiling like puppet strings, a seat on a dais at one side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Opened tomb",
+   "look": "the walking ground is the stone floor of a great tomb chamber; behind it carved walls, a huge open stone coffin at one side, diggers' ladders and lamps left where they stood",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

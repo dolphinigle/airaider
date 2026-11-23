@@ -1,0 +1,383 @@
+{
+ "locationType": "Mountains / Frozen North",
+ "enemy": "Skeletons",
+ "location": "The frozen battlefield",
+ "curios": [
+  {
+   "name": "Coin chest in a war chariot",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "large",
+   "look": "a broken wooden war chariot tipped on its side in the snow, one wheel off, an iron coin chest chained in its bed",
+   "opened": "the same tipped chariot with the chain cut and the iron chest standing open and empty in its bed",
+   "skills": [
+    "Smithing",
+    "Roguery",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Knight under the snow",
+   "holds": [
+    "gold",
+    "item"
+   ],
+   "type": "Hidden treasure",
+   "form": "object",
+   "size": "medium",
+   "look": "a long low snow mound with a steel gauntlet and the gilded rim of a shield sticking out of it, a broken sword standing at its head",
+   "opened": "the same snow mound dug open, the bare armoured bones of a knight lying in the hollow, the gilded shield gone",
+   "skills": [
+    "Athletics",
+    "Lore",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Box in a split war drum",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a big split war drum lying frozen in the snow, its torn skin flapping, a small sealed box wedged inside its broken shell",
+   "opened": "the same split war drum lying in the snow, empty inside its broken shell",
+   "skills": [
+    "Survival",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Scavenger under a siege wheel",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "large",
+   "look": "a fit woman in a fur-lined cloak and bodice lying pinned under a huge broken siege-engine wheel in the snow, one arm reaching out, face hidden by her hood",
+   "opened": "the same broken siege wheel lying on its side in the snow, levered off, a torn cloak beside it, nobody there",
+   "skills": [
+    "Athletics",
+    "Crafting",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Bone-gatherer at his sled",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad hairy-chested man in an open fur coat kneeling by a small sled heaped with skulls, sorting them, a shaggy pony harnessed to the sled",
+   "opened": "the same broad man kneeling by his sled of skulls with his wrists roped behind his back and his ankles tied, a gag in his mouth, the pony standing by",
+   "skills": [
+    "Intimidation",
+    "Ranged",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Grave-light ice",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a knee-high spike of green-glowing ice growing up from a heap of skulls and rusted helmets",
+   "opened": "the same heap of skulls and helmets with the green ice spike broken off to a stump, its glow gone",
+   "skills": [
+    "Magic",
+    "Mining",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Ration sled half buried",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a toppled army supply sled half buried in a drift, frozen sacks of grain and iron-hooped salt pork barrels spilling from it",
+   "opened": "the same toppled sled dug clear, its load gone, a few burst grain sacks left on it",
+   "skills": [
+    "Cooking",
+    "Athletics",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Cairn of helmets",
+   "holds": [
+    "item"
+   ],
+   "type": "Shrine",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high cairn of rusted helmets stacked on flat stones, a silver ring and a small glass vial laid on the top helmet",
+   "opened": "the same cairn of rusted helmets with its top helmet bare, the ring and vial gone",
+   "skills": [
+    "Spirit",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Shield lean-to",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "large",
+   "look": "a lean-to of big rusted shields propped against a broken cart wheel, a small fire and a fur pelt under it",
+   "opened": "the same shield lean-to with the fire burned out to ash and the fur pelt rolled up",
+   "skills": [
+    "Survival",
+    "Crafting",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Rat-gnawed horse carcass",
+   "holds": [
+    "injure"
+   ],
+   "type": "Vermin",
+   "form": "object",
+   "size": "large",
+   "look": "a frozen warhorse carcass lying on its side in the snow, its ribs showing, fat black rats nesting among the bones",
+   "opened": "the same frozen carcass lying still, the rats gone, a few gnawed scraps round it",
+   "skills": [
+    "Animal Handling",
+    "Ranged",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Weapon heap in the ice",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a heap of swords, axes and spears frozen together in grey ice, a few good bright blades sticking out clean",
+   "opened": "the same frozen heap chipped apart, its best blades pulled out, only rusted ones left in the ice",
+   "skills": [
+    "Smithing",
+    "Melee",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Green-lit grave marker",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "medium",
+   "look": "a broken stone grave marker leaning in the snow, glowing faint green, a ring of small bones round its foot",
+   "opened": "the same broken grave marker dark and cold, the ring of bones scattered",
+   "skills": [
+    "Spirit",
+    "Magic",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Frozen shield wall",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a long chest-high wall of rusted shields and spear shafts frozen together into one block of grey ice",
+   "opened": "the same frozen shield wall with a wide breach hacked through its middle, shields lying loose",
+   "skills": [
+    "Athletics",
+    "Mining",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Skeleton by the shield",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a skeleton in rusted mail sitting slumped against a broken round shield in the snow, green light in its eye sockets",
+   "opened": "the same skeleton lying in pieces in the snow by the broken shield, its eye sockets dark",
+   "skills": [
+    "Spirit",
+    "Melee",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Snowfield of the fallen",
+   "look": "the walking ground is trampled snow over the battlefield; behind it rows of half-buried fallen soldiers, broken spears and torn standards poking from the snow, grey mountains beyond",
+   "curioTypes": [
+    "Vermin",
+    "Save",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Shield-wall line",
+   "look": "the walking ground is snow strewn with rusted shields; behind it a long line of frozen shields and bones where an army held, banners frozen on their poles",
+   "curioTypes": [
+    "Barrier",
+    "Arms cache",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Siege lines",
+   "look": "the walking ground is churned frozen earth; behind it broken catapults and toppled siege towers half buried in drifts, a burned palisade at one side",
+   "curioTypes": [
+    "Save",
+    "Stash",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Frozen river ford",
+   "look": "the walking ground is the frozen surface of a river with snowy banks; behind it the far bank piled with dead horses and broken carts, a stone bridge broken in the middle",
+   "curioTypes": [
+    "Barrier",
+    "Vermin",
+    "Hidden treasure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Command hill",
+   "look": "the walking ground is the snowy crest of a low hill; behind it a ruined command tent of torn canvas on broken poles, a toppled war banner, the battlefield spread out below",
+   "curioTypes": [
+    "Stash",
+    "Curse",
+    "Shrine"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Burial trench",
+   "look": "the walking ground is the snowy lip of a long trench; behind it the trench filled with bones and broken grave markers, a few leaning crosses of planks",
+   "curioTypes": [
+    "Hidden treasure",
+    "Curse",
+    "Rest spot"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ravens' ridge",
+   "look": "the walking ground is a windswept rocky ridge; behind it black ravens sitting on bare rocks and broken spears, the cold valley falling away beyond",
+   "curioTypes": [
+    "Lurker",
+    "Shrine",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Camp of the fallen",
+   "look": "the walking ground is snow between ruined tents; behind it collapsed army tents, cold fire rings and a weapon rack fallen over, drifts against everything",
+   "curioTypes": [
+    "Rest spot",
+    "Storage",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Grave-marker field",
+   "look": "the walking ground is a snowy path between graves; behind it rows of broken stone grave markers glowing faint green, bone piles between them",
+   "curioTypes": [
+    "Harvest",
+    "Curse",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bone pits",
+   "look": "the walking ground is frozen grey earth; behind it open pits heaped with bones and rusted armour, a bone-gatherer's sled track winding away",
+   "curioTypes": [
+    "Harvest",
+    "Capture",
+    "Vermin"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Barrow mouth",
+   "look": "the walking ground is packed snow before a mound; behind it a great snow-covered barrow with a dark stone doorway, green grave-light in the doorway, standing stones at its sides",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Necromancer's barrow",
+   "look": "the walking ground is the stone floor of a burial chamber; behind it stone walls lined with skulls, a stone bier at one side, green grave-light from candles on bone stands",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Vermin": "a nest or heap of stinging or biting creatures: hornets, rats, bats (the image model refuses rigged weapons, E-0398 v25)"
+ }
+}

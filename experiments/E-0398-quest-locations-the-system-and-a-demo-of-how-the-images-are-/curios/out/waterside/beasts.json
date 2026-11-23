@@ -1,0 +1,359 @@
+{
+ "locationType": "Waterside",
+ "enemy": "Beasts",
+ "location": "The river banks",
+ "curios": [
+  {
+   "name": "Mud-sunk crock",
+   "holds": [
+    "gold",
+    "item"
+   ],
+   "type": "Hidden treasure",
+   "form": "object",
+   "size": "small",
+   "look": "a big lidded clay crock sunk to its shoulders in brown bank mud, big paw prints round it, a glint of gold coins and a bone-handled charm under its cracked lid",
+   "opened": "the same clay crock dug half out of the mud with its lid off, empty inside",
+   "skills": [
+    "Mining",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Box in a gnawed-stick heap",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high heap of beaver-gnawed sticks and mud, the pale gnawed ends showing, a small sealed box wedged among the sticks",
+   "opened": "the same heap of gnawed sticks pulled apart on one side, the box gone",
+   "skills": [
+    "Nature",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Hunter cornered on a log pile",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "large",
+   "look": "a fit, curvy woman hunter in a torn leather jerkin and bare midriff sitting on top of a waist-high pile of cut logs, knees drawn up, deep claw marks scored down the logs below her",
+   "opened": "the same pile of cut logs with their claw marks, nobody on top",
+   "skills": [
+    "Animal Handling",
+    "Ranged",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Poacher at his skinning frame",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad, hairy-chested man in an open fur vest standing at a wooden skinning frame, his big hands spread on a stretched otter pelt, his back half turned",
+   "opened": "the same man sitting at the foot of his skinning frame, tied hand and foot with rope, a cloth gag in his mouth",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Crocodile hide on a frame",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a huge scaly crocodile hide stretched on a wooden frame of lashed poles, its armoured back plates thick and dark",
+   "opened": "the same wooden pole frame with the hide cut down, only cord loops left on it",
+   "skills": [
+    "Tailoring",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Wild-rice sheaves",
+   "holds": [
+    "goods"
+   ],
+   "type": "Forage",
+   "form": "object",
+   "size": "large",
+   "look": "sheaves of wild rice tied in bundles and leaning in a tall pole tripod to dry, a woven winnowing tray at its foot",
+   "opened": "the same pole tripod bare, a few loose rice stalks round the winnowing tray",
+   "skills": [
+    "Survival",
+    "Cooking",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Naturalist's folding desk",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a folding camp desk on crossed legs, open sketchbooks of otters and herons on it, a brass magnifying lens on a stand and a stoppered flask of amber beast-bile tonic",
+   "opened": "the same folding desk with its sketchbooks scattered, the brass lens and the flask gone",
+   "skills": [
+    "Lore",
+    "Artistry",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Canoe shelter and fire",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "large",
+   "look": "a birch-bark canoe propped upside down on two forked sticks as a roof, a small fire with a fish on a stick in front of it, a fur rug beneath",
+   "opened": "the same upside-down canoe on its sticks, the fire burned out, the fur rug rolled up",
+   "skills": [
+    "Survival",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Beaver-gnawed trunk",
+   "holds": [
+    "injure"
+   ],
+   "type": "Deadfall",
+   "form": "object",
+   "size": "large",
+   "look": "a short thick tree trunk gnawed by beavers to an hourglass at its foot, leaning hard to one side, chips heaped round it",
+   "opened": "the same gnawed trunk pulled down and lying on its side, harmless",
+   "skills": [
+    "Nature",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Clawed bear idol",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "large",
+   "look": "a carved wooden bear idol as tall as a man, its belly scored by real claw marks, tallow candles and fish bones laid at its feet",
+   "opened": "the same bear idol with fresh tallow candles lit at its feet and a smear of red ochre on its brow",
+   "skills": [
+    "Spirit",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Drowned stag in a net",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "large",
+   "look": "a bloated drowned stag tangled in a torn fishing net on the bank, flies over it, its antlers caught in the mesh",
+   "opened": "the same torn net dragged clear and burned to a black heap, the stag gone",
+   "skills": [
+    "Doctor",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Cart sunk to its axles",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a heavy farm cart sunk in thick mud up to its axles, slewed sideways, its shafts empty and its bed piled with stones",
+   "opened": "the same farm cart hauled up onto planks out of the mud, turned straight, its bed emptied",
+   "skills": [
+    "Animal Handling",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Crocodile like a log",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "large",
+   "look": "a huge crocodile lying flat and still on the bank like a mossy log, only its knobbed back, its closed eye and the line of its teeth showing",
+   "opened": "the same crocodile lying asleep with its jaws roped shut",
+   "skills": [
+    "Animal Handling",
+    "Melee",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Mud bank",
+   "look": "the walking ground is a muddy bank trail; behind it brown water with eyes and snouts just above the surface, reeds and a fallen willow",
+   "curioTypes": [
+    "Lucky find",
+    "Lurker",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Otter slides",
+   "look": "the walking ground is the muddy foot of a steep bank; behind it the bank worn smooth with otter slides, den holes among the roots",
+   "curioTypes": [
+    "Forage",
+    "Lurker",
+    "Hidden treasure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Claw trees",
+   "look": "the walking ground is a leaf-strewn path; behind it big alders scored with deep claw marks, gnawed bones at their roots",
+   "curioTypes": [
+    "Deadfall",
+    "Blessing",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Rope ferry landing",
+   "look": "the walking ground is a plank landing, filling the bottom quarter from edge to edge; behind it an abandoned rope ferry raft and a ferryman's shack with the door torn off",
+   "curioTypes": [
+    "Save",
+    "Barrier",
+    "Rest spot"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hunters' camp",
+   "look": "the walking ground is trampled grass; behind it hide lean-tos, pelts stretched on frames, a cold fire pit",
+   "curioTypes": [
+    "Capture",
+    "Cabinet",
+    "Rest spot"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Gravel bar",
+   "look": "the walking ground is a gravel bar; behind it shallows full of fish traps and drowned branches, a heron on a post",
+   "curioTypes": [
+    "Harvest",
+    "Forage",
+    "Sickness"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Beaver dam",
+   "look": "the walking ground is the broad top of a beaver dam of sticks and mud, filling the bottom quarter from edge to edge; behind it still ponds with gnawed stumps standing in them, a lodge of sticks",
+   "curioTypes": [
+    "Deadfall",
+    "Lucky find",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Mill ruin",
+   "look": "the walking ground is the broken flagstones of a mill floor; behind it a rotted water wheel and a roofless wall, nests in the beams",
+   "curioTypes": [
+    "Cabinet",
+    "Save",
+    "Sickness"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Willow reach",
+   "look": "the walking ground is a grassy bank; behind it weeping willows over slow water, big paw prints pressed in the mud",
+   "curioTypes": [
+    "Blessing",
+    "Hidden treasure",
+    "Rest spot"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Wild-rice marsh",
+   "look": "the walking ground is a ridge of firm ground; behind it tall wild rice and reeds, trampled lanes through them where something big walks",
+   "curioTypes": [
+    "Harvest",
+    "Capture",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bone beach",
+   "look": "the walking ground is a shingle beach; behind it heaps of gnawed bones at the sides and a cliff of clay riddled with dens",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Pack leader's den",
+   "look": "the walking ground is the packed floor of a great den under the bank; behind it a roof of roots, bones and torn hides at the sides, the den mouth open onto the water at one side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

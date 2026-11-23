@@ -1,0 +1,381 @@
+{
+ "locationType": "Settlement",
+ "enemy": "Slimes",
+ "location": "The spill town",
+ "curios": [
+  {
+   "name": "Gold-plating bath",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a stone tub on iron feet full of bright yellow plating fluid, gold-plated coins, spoons and buttons lying on its bottom",
+   "opened": "the same stone tub drained, its bottom bare but for a yellow crust",
+   "skills": [
+    "Alchemy",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Box in a specimen jar",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "a man-tall glass specimen jar on an iron stand, cloudy green fluid inside, a small sealed coffer floating in it",
+   "opened": "the same glass jar on its stand drained and empty, its lid lifted off",
+   "skills": [
+    "Alchemy",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Apprentice in a slime tank",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "large",
+   "look": "a tall glass tank on an iron stand, a curvy woman in a scorched leather apron over a low-cut shift standing inside it with pale green slime up to her waist, her palms against the glass, her face hidden by wet hair",
+   "opened": "the same glass tank drained and empty, slime dripping down its insides, its hatch smashed open",
+   "skills": [
+    "Alchemy",
+    "Magic",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Rat-catcher who knows the drains",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad hairy muscular man in a leather vest and waders sitting on an upturned crate, a terrier sitting at his boots, his face shadowed under a wide hat",
+   "opened": "the same upturned crate with a wide hat left on it, nobody there",
+   "skills": [
+    "Animal Handling",
+    "Negotiation",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Alchemist bottling ooze",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit curvy woman in long rubber gloves and a leather apron over a corset, goggles over her eyes, sitting on a stool filling a glass flask from a bubbling green jar",
+   "opened": "the same woman sitting on the stool with her wrists roped in front of her, goggles pushed up, the jar and flask on the ground beside her",
+   "skills": [
+    "Intimidation",
+    "Roguery",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Crystal-crusted retort",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a big copper retort on a brick stand, its long spout crusted with glittering blue crystals as long as fingers",
+   "opened": "the same copper retort on its stand, its spout scraped clean",
+   "skills": [
+    "Alchemy",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Crates of new glassware",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "medium",
+   "look": "a stack of open wooden crates packed in straw with new glass flasks, tubes and bottles",
+   "opened": "the same crates emptied, loose straw heaped round them",
+   "skills": [
+    "Crafting",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Glass-door potion case",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "large",
+   "look": "a tall acid-spotted cabinet with glass doors, shelves of stoppered bottles, a sealed red potion on a little velvet stand on the middle shelf",
+   "opened": "the same cabinet with its glass door open, the velvet stand empty",
+   "skills": [
+    "Alchemy",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Fire pump cart",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "large",
+   "look": "a wooden fire pump cart with a big brass pump handle, a coiled leather hose and an open tank of clean water",
+   "opened": "the same pump cart with its tank empty and its hose uncoiled on the ground",
+   "skills": [
+    "Doctor",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Cracked acid carboys",
+   "holds": [
+    "injure"
+   ],
+   "type": "Exposure",
+   "form": "object",
+   "size": "large",
+   "look": "a row of big glass carboys in wicker cages, two of them cracked and fuming, yellow acid hissing and eating at the wicker",
+   "opened": "the same carboys stoppered and still, the cracked two emptied and lying on their sides",
+   "skills": [
+    "Alchemy",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Fire brigade rack",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall wooden rack of leather fire buckets, long iron-hooked poles and brass fire helmets on pegs",
+   "opened": "the same wooden rack with half its pegs empty",
+   "skills": [
+    "Leadership",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Leaking gas bag",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "large",
+   "look": "a big tarred silk gas bag on a wooden frame, sagging, thick yellow gas seeping from a split seam",
+   "opened": "the same gas bag hanging limp on its frame, its split seam stitched shut",
+   "skills": [
+    "Tailoring",
+    "Alchemy",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Fallen distilling column",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a tall copper distilling column fallen on its side across a heap of broken bricks, ooze dripping from its burst seams",
+   "opened": "the same copper column dragged round end-on, a way open past it",
+   "skills": [
+    "Smithing",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Bench under clear slime",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a park bench of wood and iron with a clear glistening slime lying over it like glass, dissolved bones and a pocket watch floating in its belly",
+   "opened": "the same bench with a dried crust of slime on it, the pocket watch lying on the seat",
+   "skills": [
+    "Alchemy",
+    "Melee",
+    "Magic"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "High street",
+   "look": "the walking ground is a cobbled high street slick with ooze; behind it shopfronts with acid-eaten signs and sagging awnings, green slime dripping from the gutters, a glistening pool against the far kerb",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Works yard",
+   "look": "the walking ground is the flagged yard of the alchemist's works; behind it burst copper tanks on brick plinths, pipes torn open and dripping, the works' blown-out windows",
+   "curioTypes": [
+    "Harvest",
+    "Exposure",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Glasshouse",
+   "look": "the walking ground is the brick floor of a glass-blowing shop; behind it a glowing furnace with blowpipes racked beside it, shelves of bottles, cracked panes in the roof",
+   "curioTypes": [
+    "Storage",
+    "Stash",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Apothecary",
+   "look": "the walking ground is the tiled floor of an apothecary's shop; behind it a long counter, walls of little drawers, coloured carboys in the window, ooze creeping under the door",
+   "curioTypes": [
+    "Cabinet",
+    "Stash",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Laboratory",
+   "look": "the walking ground is the stone floor of a laboratory; behind it long benches of glass coils and retorts, a burst tank against the back wall, dissolved bones in a glistening pool at one side",
+   "curioTypes": [
+    "Save",
+    "Cabinet",
+    "Capture",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Drain culvert",
+   "look": "the walking ground is the broad stone ledge along a big drain, filling the whole bottom quarter; behind it the culvert's brick arch with green ooze running in its channel, iron grates high in the wall",
+   "curioTypes": [
+    "Hire",
+    "Lurker",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fire station",
+   "look": "the walking ground is the cobbled yard of the fire station; behind it the station's open doors, a tall hose-drying tower, a bell on a bracket, a horse trough",
+   "curioTypes": [
+    "Arms cache",
+    "Spring",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Market",
+   "look": "the walking ground is the cobbles of the market place; behind it abandoned stalls with acid-eaten awnings, crates of produce melting in green puddles, a stone pump in the middle distance",
+   "curioTypes": [
+    "Storage",
+    "Lucky find",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tank house",
+   "look": "the walking ground is the iron grating floor of the tank house; behind it great riveted vats on legs, one split open and drooling ooze, gauges and ladders along their sides",
+   "curioTypes": [
+    "Exposure",
+    "Barrier",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bathhouse",
+   "look": "the walking ground is the tiled floor of the public baths; behind it a sunken pool filled with glistening slime, tiled columns, steam clinging to the ceiling",
+   "curioTypes": [
+    "Spring",
+    "Lurker",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Canal bridge",
+   "look": "the walking ground is the broad stone deck of a canal bridge, filling the whole bottom quarter from edge to edge; behind its parapet the canal far below choked with green slime",
+   "curioTypes": [],
+   "hosts": [
+    "fight"
+   ]
+  },
+  {
+   "name": "Burst still hall",
+   "look": "the walking ground is the scorched floor of the main still hall; behind it a giant copper still burst open at one side, its ooze frozen in a great hanging drip, broken gantries at the other side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "The sinkhole",
+   "look": "the walking ground is the cracked paving at the sinkhole's lip; behind it a huge round pit where the street fell in, ooze dripping down its sides, houses leaning over its far edge",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,379 @@
+{
+ "locationType": "Caves / Undercity",
+ "enemy": "Bandits",
+ "location": "The smugglers' caves",
+ "curios": [
+  {
+   "name": "False-bottomed fish crate",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "a plain wooden crate packed with silvery salt fish, its bottom board slid a little out, gold coins glinting in the hidden gap beneath",
+   "opened": "the same crate of salt fish with its bottom board pulled right out and lying beside it, the hidden space empty",
+   "skills": [
+    "Roguery",
+    "Crafting",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Coffer in a lobster pot",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a big round wicker lobster pot lying on a heap of wet rocks and brown seaweed, a small sealed coffer caught inside it",
+   "opened": "the same wicker lobster pot with its side torn open, nothing inside but seaweed",
+   "skills": [
+    "Nature",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Hostage in a shipping crate",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "large",
+   "look": "a fit woman in a torn blouse sitting inside a big wooden shipping crate with one side knocked out, her wrists roped in front of her, her hair hanging over her face, straw round her bare feet",
+   "opened": "the same big open-sided crate with cut ropes in the straw on its floor, nobody inside",
+   "skills": [
+    "Negotiation",
+    "Crafting",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Captain without a ship",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad bearded man with his shirt open on a hairy chest sitting on a barrel, mending a torn sail spread across his knees with a big needle and twine, a sea chest at his feet",
+   "opened": "the same barrel with the half-mended sail folded on top, the sea chest gone, nobody there",
+   "skills": [
+    "Negotiation",
+    "Tailoring",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Tally-keeper",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a low-cut shirt and a red sash sitting on a crate, writing in a tally book on her knee, a lantern and a row of dark bottles on the crate beside her",
+   "opened": "the same woman sitting on the crate bound hand and foot with rope, a cloth gag in her mouth, the tally book dropped on the ground",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Ambergris on a sack",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "small",
+   "look": "a big grey waxy lump of ambergris the size of a pumpkin sitting on an opened burlap sack, a fishing knife stuck in its side",
+   "opened": "the same opened burlap sack lying flat and empty, a few grey crumbs on it",
+   "skills": [
+    "Alchemy",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Contraband stack",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a head-high stack of wooden crates, bolts of silk and small kegs roped together, a tarred tarpaulin pulled half over the top",
+   "opened": "the same rope lying slack round the two bottom crates, the rest gone, the tarpaulin crumpled on the ground",
+   "skills": [
+    "Negotiation",
+    "Crafting",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Perfume smuggler's case",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a velvet-lined travelling case standing open on a crate, rows of cut-glass perfume bottles and a jewelled snuffbox inside, a small lock on its inner tray",
+   "opened": "the same open velvet case on the crate with its inner tray empty, only one cracked bottle left",
+   "skills": [
+    "Artistry",
+    "Negotiation",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Hammock and brazier",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "large",
+   "look": "a canvas hammock slung on its own wooden frame with a folded blanket in it, a small iron brazier with a steaming kettle beside it",
+   "opened": "the same hammock frame with the hammock sagging empty, the brazier gone cold and the kettle tipped",
+   "skills": [
+    "Cooking",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Rat-eaten grain sacks",
+   "holds": [
+    "injure"
+   ],
+   "type": "Vermin",
+   "form": "object",
+   "size": "medium",
+   "look": "a heap of chewed-open grain sacks with grain spilling out, big brown rats crawling all over it",
+   "opened": "the same heap of torn sacks, quiet, the rats gone and the grain swept into one sack",
+   "skills": [
+    "Animal Handling",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Smuggled armour bale",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a big burlap bale burst open along one side, new chain shirts and polished steel helmets spilling out of it, a rope still tied round it",
+   "opened": "the same burlap bale lying flat and empty, the cut rope beside it",
+   "skills": [
+    "Smithing",
+    "Tailoring",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Bad rum keg",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "medium",
+   "look": "a leaking keg of cloudy green-tinged rum lying on a trestle, a tin cup on top, flies buzzing over the sticky spill beneath it",
+   "opened": "the same keg on its trestle with its tap knocked out and drained, the spill sanded over",
+   "skills": [
+    "Cooking",
+    "Alchemy",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Lashed crate wall",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a wall of heavy crates stacked higher than a man, lashed together with chains and ship's cable, a padlock on the chain",
+   "opened": "the same crates dragged apart into two stacks, the cut chain lying on the ground between them",
+   "skills": [
+    "Smithing",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Teetering crate stack",
+   "holds": [
+    "wound"
+   ],
+   "type": "Deadfall",
+   "form": "object",
+   "size": "large",
+   "look": "a tall tower of crates propped up on one loose wedge, the heavy top crate hanging out over the edge",
+   "opened": "the same crates taken down and set in a low safe row, the wedge lying beside them",
+   "skills": [
+    "Survival",
+    "Crafting"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Sea cave mouth",
+   "look": "the walking ground is wet sand at the cave mouth; behind it the sea washing in under a rock arch, a rowboat drawn up on the sand at one side",
+   "curioTypes": [
+    "Lucky find",
+    "Harvest",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Landing stage",
+   "look": "the walking ground is the broad plank deck of a landing stage, filling the whole bottom quarter from edge to edge; behind it dark sea water in the cave, a lantern on a post and a moored boat",
+   "curioTypes": [
+    "Lucky find",
+    "Storage",
+    "Barrier",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Crate tunnel",
+   "look": "the walking ground is a narrow packed-earth tunnel floor; behind it crates stacked to the roof along the back wall, a lantern hung on a nail",
+   "curioTypes": [
+    "Storage",
+    "Deadfall",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hoist shaft",
+   "look": "the walking ground is a plank landing; behind it a rope and pulley hoist running up a shaft to a cellar trapdoor far above",
+   "curioTypes": [
+    "Barrier",
+    "Deadfall",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cookfire cave",
+   "look": "the walking ground is trampled sand; behind it lean-tos against the cave wall round a cookfire, a stewpot on a tripod",
+   "curioTypes": [
+    "Rest spot",
+    "Hire",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tally room",
+   "look": "the walking ground is a plank floor; behind it a cut-rock room with a table, ledgers, scales and wanted posters nailed to a board",
+   "curioTypes": [
+    "Capture",
+    "Cabinet",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Granary cave",
+   "look": "the walking ground is a dusty earth floor; behind it sacks of grain and flour stacked against the walls, a broken barrow",
+   "curioTypes": [
+    "Vermin",
+    "Stash",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Rum cellar",
+   "look": "the walking ground is stone; behind it racks of kegs and casks, a still with copper pipes at one side",
+   "curioTypes": [
+    "Sickness",
+    "Arms cache",
+    "Rest spot"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hostage hold",
+   "look": "the walking ground is damp rock; behind it a low cave with ring bolts in the wall, a few crates turned into cells",
+   "curioTypes": [
+    "Rescue",
+    "Vermin",
+    "Sickness"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Perfumer's nook",
+   "look": "the walking ground is a rug over stone; behind it a nook with a press, drying papers hung on strings and lamps on shelves",
+   "curioTypes": [
+    "Cabinet",
+    "Capture",
+    "Vermin"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Smugglers' den",
+   "look": "the walking ground is a sandy cave floor; behind it a big cave lit by lanterns, loot piled under tarps, a table of cards and bottles at one side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Hidden harbour",
+   "look": "the walking ground is a stone quay along the water; behind it a great sea cave with a small ship moored in the water, its masts reaching up into the dark",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Vermin": "a nest of stinging or biting creatures: rats, ants, bats (the image model refuses rigged weapons, E-0398 v25)"
+ }
+}

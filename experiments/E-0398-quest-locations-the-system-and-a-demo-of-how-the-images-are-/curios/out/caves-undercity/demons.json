@@ -1,0 +1,357 @@
+{
+ "locationType": "Caves / Undercity",
+ "enemy": "Demons",
+ "location": "The red depths",
+ "curios": [
+  {
+   "name": "Chained tithe chest",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a black iron chest chained to an iron stake standing in a ring of charred ground, its big padlock glowing red-hot",
+   "opened": "the same black iron chest with its chain cut and its lid thrown back, empty, the padlock cooled and black",
+   "skills": [
+    "Smithing",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Coffer in the coiled chains",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Treasure room",
+   "form": "object",
+   "size": "medium",
+   "look": "a small sealed coffer sitting inside a ring of red-glowing chains coiled on a black stone slab",
+   "opened": "the same black stone slab with the chains cooled black and slack, the coffer gone from the middle",
+   "skills": [
+    "Magic",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Cage of chains",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "large",
+   "look": "a muscular bare-chested man with a hairy chest kneeling inside a cage of hanging chains on a black iron frame, his wrists chained, his head down and face hidden",
+   "opened": "the same black iron frame with its hanging chains pulled apart and broken, nobody inside",
+   "skills": [
+    "Smithing",
+    "Doctor",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Brazier tender",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a scorched leather vest with a bare midriff, kneeling to stir the coals of a small iron brazier with long iron tongs, her face turned away",
+   "opened": "the same woman kneeling by the cold brazier with her wrists roped behind her back and her ankles bound, a cloth gag in her mouth",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Demon's broken horn",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a huge curved black horn snapped off at the root, longer than a man, lying across a lump of charred rock and still faintly smoking",
+   "opened": "the same lump of charred rock with the horn gone, black flakes left where it lay",
+   "skills": [
+    "Crafting",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Scorched supply crates",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "three iron-bound crates stacked, scorched black at the edges, coils of rope and clay jars of lamp oil on top",
+   "opened": "the same three crates with their lids pried off and the contents gone, the rope gone from the top",
+   "skills": [
+    "Crafting",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Caged soul-gem",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a small cage of black iron bars on a short stone pillar, a glowing red gem bound in silver wire locked inside it",
+   "opened": "the same black iron cage on its pillar with its door bent open, empty",
+   "skills": [
+    "Lore",
+    "Magic",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Cold basalt basin",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a black basalt basin full of cold clear water, a ring of white frost round its rim against the red heat",
+   "opened": "the same basalt basin drained low, the frost gone from its rim",
+   "skills": [
+    "Nature",
+    "Spirit",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Spitting vent",
+   "holds": [
+    "injure"
+   ],
+   "type": "Exposure",
+   "form": "object",
+   "size": "medium",
+   "look": "a knee-high cone of cracked black rock with a glowing red vent at its top, sparks and embers spitting from it",
+   "opened": "the same cone of black rock with its vent plugged by a heaped rock, dark and quiet",
+   "skills": [
+    "Survival",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Infernal anvil",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a black anvil on a stump of charred wood, glowing red-hot, half-finished blades and a heavy hammer lying beside it",
+   "opened": "the same black anvil cooled to dull iron, the blades taken, the hammer lying on top",
+   "skills": [
+    "Smithing",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Red sigil stone",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "large",
+   "look": "a standing slab of black rock carved with a glowing red sigil, broken chains lying round its foot",
+   "opened": "the same black slab with its sigil gone dark and chipped away",
+   "skills": [
+    "Magic",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Sealed obsidian doors",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "two tall slabs of black obsidian standing edge to edge like doors in a frame of red rock, a glowing red seal across the seam between them",
+   "opened": "the same obsidian slabs pushed apart in their red rock frame, the seal broken and dark, a gap between them",
+   "skills": [
+    "Magic",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Imp in the coals",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "small",
+   "look": "a heap of glowing coals with a small horned red head and a clawed hand poking out of it",
+   "opened": "the same heap of coals burned down to grey ash, nothing in it",
+   "skills": [
+    "Survival",
+    "Ranged",
+    "Animal Handling"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Red stair",
+   "look": "the walking ground is a landing of cracked black rock; behind it a stair cut down into red-glowing depths, hellfire braziers on either side",
+   "curioTypes": [
+    "Barrier",
+    "Exposure",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Charred gallery",
+   "look": "the walking ground is charred rock; behind it a long gallery blackened by fire, chains hanging from the roof, red light from cracks in the walls",
+   "curioTypes": [
+    "Lurker",
+    "Curse",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Lava channel",
+   "look": "the walking ground is a rock ledge along the channel; behind it a slow river of glowing lava running along the back of the cave",
+   "curioTypes": [
+    "Exposure",
+    "Harvest",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Chain hall",
+   "look": "the walking ground is iron-plated floor; behind it a hall hung with chains from wall to wall, iron hooks and cages swaying",
+   "curioTypes": [
+    "Rescue",
+    "Barrier",
+    "Treasure room"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Summoners' chamber",
+   "look": "the walking ground is a black stone floor; behind it red sigils carved round the walls, iron braziers in a ring, a lectern stand at one side",
+   "curioTypes": [
+    "Cabinet",
+    "Curse",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Brimstone pit",
+   "look": "the walking ground is a crust of yellow rock; behind it a pit of steaming yellow brimstone, yellow fumes rising from it",
+   "curioTypes": [
+    "Harvest",
+    "Exposure",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Slave forge",
+   "look": "the walking ground is soot-black stone; behind it forges glowing red along the wall, chains and shackles hanging on hooks",
+   "curioTypes": [
+    "Arms cache",
+    "Rescue",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Basalt columns",
+   "look": "the walking ground is a floor of flat black columns; behind it tall six-sided basalt columns rising like organ pipes, a cold seep down one of them",
+   "curioTypes": [
+    "Spring",
+    "Lurker",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tithe vault",
+   "look": "the walking ground is black flagstones; behind it iron chests chained on stone shelves along the walls, a red sigil on the back wall",
+   "curioTypes": [
+    "Stash",
+    "Treasure room",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ember bridge",
+   "look": "the walking ground is the broad stone deck of a natural rock bridge, filling the bottom quarter from edge to edge; behind it a deep chasm glowing red far below",
+   "curioTypes": [
+    "Barrier",
+    "Arms cache",
+    "Curse"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Burning rift",
+   "look": "the walking ground is cracked glowing rock at the rift's edge; behind it a great burning rift splitting the cave wall at the right side, red fire rising out of it, chains strung across it",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Throne of chains",
+   "look": "the walking ground is a black obsidian floor; behind it a throne built of chains and black iron on a stepped dais at the right side, hellfire braziers burning along the back wall",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ]
+}

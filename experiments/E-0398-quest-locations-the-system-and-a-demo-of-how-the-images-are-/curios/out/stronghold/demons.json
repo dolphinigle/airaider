@@ -1,0 +1,384 @@
+{
+ "locationType": "Stronghold",
+ "enemy": "Demons",
+ "location": "The black iron keep",
+ "curios": [
+  {
+   "name": "Molten-gold crucible",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a black iron crucible on three legs full of gold coins half melted together, cooling red at the edges",
+   "opened": "the same black iron crucible on its legs, empty, a crust of gold at its bottom",
+   "skills": [
+    "Smithing",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Box in a chain frame",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Treasure room",
+   "form": "object",
+   "size": "large",
+   "look": "a tall black iron frame hung with dangling chains, a small sealed box hung in the middle of them by a hook",
+   "opened": "the same black iron frame with its chains swinging, the hook in the middle empty",
+   "skills": [
+    "Roguery",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Shackled to the black block",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a muscular bare-chested man kneeling with his wrists chained to an iron ring on a block of black stone, soot on his broad shoulders, head bowed, hair over his face",
+   "opened": "the same black stone block with its iron ring and broken chains hanging empty, nobody there",
+   "skills": [
+    "Smithing",
+    "Magic",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Pact-sworn sellsword",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a tall curvy woman in black plate armour with a bare midriff, sitting on a stone block, her helmet held in both hands, head bowed, face hidden by her hair",
+   "opened": "the same stone block with the black helmet left on it, nobody there",
+   "skills": [
+    "Negotiation",
+    "Spirit",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Summoner at the brazier",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad-shouldered man in an open black robe showing a muscular chest, kneeling with hands on his knees before a small iron brazier, hood up and face in shadow",
+   "opened": "the same man kneeling by the cold brazier, wrists roped behind his back and ankles tied, a cloth gag in his mouth, hood thrown back, head down",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Brimstone lump",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a big lump of yellow sulphur rock crusted with glowing red crystals, a little smoke rising from it",
+   "opened": "the same yellow sulphur lump with its red crystals broken off, rough scars where they were",
+   "skills": [
+    "Mining",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Scorched grain barrels",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "medium",
+   "look": "a pyramid of iron-banded barrels with charred edges, one barrel cracked and spilling grain",
+   "opened": "the same spot with only the cracked barrel left, lying on its side, a little grain on the ground",
+   "skills": [
+    "Cooking",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Pact lectern",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a black iron lectern holding a big book bound in red leather with iron clasps, a black quill in a stand, a small iron casket at its foot",
+   "opened": "the same black iron lectern with the book shut and clasped, the small iron casket at its foot open and empty",
+   "skills": [
+    "Lore",
+    "Magic",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Quench trough",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a long black iron trough brimming with cold clear water, a tin dipper hung on its rim",
+   "opened": "the same iron trough with its water drunk low, the tin dipper inside it",
+   "skills": [
+    "Doctor",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Hellfire brazier",
+   "holds": [
+    "injure"
+   ],
+   "type": "Exposure",
+   "form": "object",
+   "size": "large",
+   "look": "a tall black iron brazier on clawed legs roaring with red fire, the air shimmering with heat above it",
+   "opened": "the same tall iron brazier cold and dark, a heap of grey ash in its bowl",
+   "skills": [
+    "Magic",
+    "Survival",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Brimstone forge",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a small black anvil beside a squat stone forge pot glowing red, tongs and a hammer laid across the anvil, a few blank blades stacked beside",
+   "opened": "the same small anvil and forge pot burning low, the blank blades gone, the tongs hung on the pot",
+   "skills": [
+    "Smithing",
+    "Crafting",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Chained idol",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "medium",
+   "look": "a squat black iron horned idol on a stone base, bound round and round with heavy chains, its eyes glowing red-hot",
+   "opened": "the same squat black idol with a cloth sack pulled over its head, its eyes dark",
+   "skills": [
+    "Spirit",
+    "Magic",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Chain curtain gate",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a heavy black iron gate frame hung with a dense curtain of thick black chains, locked together at the bottom with a big padlock",
+   "opened": "the same black iron frame with its chain curtain parted and hooked back to both sides",
+   "skills": [
+    "Smithing",
+    "Athletics",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Cowled crouching shape",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "person",
+   "size": "medium",
+   "look": "a hunched shape under a soot-black cloak crouched beside an iron post, one long grey clawed hand showing from its sleeve",
+   "opened": "the same iron post with an empty soot-black cloak crumpled at its foot",
+   "skills": [
+    "Melee",
+    "Spirit"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Scorched road",
+   "look": "the walking ground is cracked black earth; behind it the black iron keep on its crag at one side, hellfire braziers along the road, a red sky",
+   "curioTypes": [
+    "Barrier",
+    "Exposure",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Iron gate",
+   "look": "the walking ground is a road of riveted iron plates; behind it a huge spiked iron gate standing open, chains hanging from the gatehouse",
+   "curioTypes": [
+    "Barrier",
+    "Hire",
+    "Treasure room",
+    "Exposure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Chain yard",
+   "look": "the walking ground is charred earth; behind it rows of iron posts strung with chains, empty iron cages and smoking pits",
+   "curioTypes": [
+    "Rescue",
+    "Lurker",
+    "Storage",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Forge of the damned",
+   "look": "the walking ground is the scorched stone floor of a great forge; behind it furnaces glowing red, slag heaps, chains hanging from the beams",
+   "curioTypes": [
+    "Arms cache",
+    "Stash",
+    "Spring",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Iron wall-walk",
+   "look": "the walking ground is the iron-plated wall-walk of the keep wall, its deck filling the whole bottom quarter from edge to edge; behind it spiked battlements and a red sky over the scorched plain far below",
+   "curioTypes": [
+    "Exposure",
+    "Arms cache",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Summoning chamber",
+   "look": "the walking ground is black stone floor; behind it black pillars, braziers between them, a raised stone ring at one side",
+   "curioTypes": [
+    "Capture",
+    "Curse",
+    "Cabinet",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Slave pens",
+   "look": "the walking ground is straw over iron plates; behind it iron-barred pens along the wall, chains and empty bowls",
+   "curioTypes": [
+    "Rescue",
+    "Storage",
+    "Capture",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Brimstone pits",
+   "look": "the walking ground is a crust of yellow rock; behind it steaming yellow sulphur pools and cracked vents, the keep's wall above",
+   "curioTypes": [
+    "Harvest",
+    "Exposure",
+    "Curse",
+    "Treasure room"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Pact library",
+   "look": "the walking ground is black stone floor; behind it iron shelves of red-bound books, a reading table with an iron lamp, a narrow red window",
+   "curioTypes": [
+    "Cabinet",
+    "Curse",
+    "Treasure room",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Barracks of the damned",
+   "look": "the walking ground is iron floor plates; behind it bunks of black iron, armour on hooks, a long iron table",
+   "curioTypes": [
+    "Hire",
+    "Arms cache",
+    "Storage",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Burning rift",
+   "look": "the walking ground is a ledge of cracked black rock; behind it a wide glowing red fissure in the ground, fire and smoke rising from it, broken chains staked round its edge",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Iron throne hall",
+   "look": "the walking ground is the iron floor of the throne hall; behind it a throne of black chains and spikes on a stepped dais at one side, hellfire braziers along the walls, red banners",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

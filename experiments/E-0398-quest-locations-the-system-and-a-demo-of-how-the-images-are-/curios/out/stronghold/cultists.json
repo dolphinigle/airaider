@@ -1,0 +1,400 @@
+{
+ "locationType": "Stronghold",
+ "enemy": "Cultists",
+ "location": "The patron's manor",
+ "curios": [
+  {
+   "name": "Tall clock with a false case",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "large",
+   "look": "a tall carved walnut longcase clock with a glass face, its long case door shut on a small brass lock, coin bags showing through a gap at its foot",
+   "opened": "the same tall clock with its long case door hanging open, empty inside but for the pendulum",
+   "skills": [
+    "Roguery",
+    "Crafting",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Box in a robed effigy",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a life-sized straw effigy in a dark hooded robe on a wooden stand, its arms folded, a small box sewn into the robe's front showing as a square bulge",
+   "opened": "the same robed effigy on its stand with its robe front unstitched and hanging open, straw showing, the box gone",
+   "skills": [
+    "Tailoring",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Bound on the altar slab",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a thin white shift lying on her back on a low stone altar slab, ropes at her wrists and ankles, face turned away, hair spilling over the edge",
+   "opened": "the same low stone altar slab with cut ropes lying on it, nobody there",
+   "skills": [
+    "Melee",
+    "Roguery",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Doubting acolyte",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad-shouldered hooded man in a dark robe open to his muscular chest, sitting on the end of a pew bench with his head in his hands",
+   "opened": "the same pew bench with a folded dark robe left on it, nobody there",
+   "skills": [
+    "Negotiation",
+    "Spirit",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Masked guest asleep",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a low-cut gown asleep on a velvet chaise longue, a black mask over her eyes, mouth open, an empty goblet dangling from her hand",
+   "opened": "the same woman now awake on the chaise longue, tied hand and foot with rope, a cloth gag in her mouth, her mask still on",
+   "skills": [
+    "Roguery",
+    "Negotiation",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Star-iron on a cushion",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "small",
+   "look": "a lump of dark pitted star-iron on a red velvet cushion on top of a short marble pedestal",
+   "opened": "the same short marble pedestal with the dented red velvet cushion empty",
+   "skills": [
+    "Lore",
+    "Mining",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Rack of spare robes",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden clothes rack on wheels hung with dark ritual robes, bolts of black velvet and a box of candles on its shelf below",
+   "opened": "the same clothes rack with bare hangers, the shelf below empty",
+   "skills": [
+    "Tailoring",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Patron's curio cabinet",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "large",
+   "look": "a tall glass-fronted cabinet on carved legs with skulls, jars of pickled things, a curved dagger and a small bound book on its shelves",
+   "opened": "the same tall cabinet with its glass door open, the small book and the dagger gone, the jars left",
+   "skills": [
+    "Lore",
+    "Artistry",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Kitchen range",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "medium",
+   "look": "a squat black iron kitchen range with a kettle steaming on top and a big pot of soup, a wooden stool and a bread board beside it",
+   "opened": "the same iron range with its fire low, the soup pot empty and the bread board bare",
+   "skills": [
+    "Cooking",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Ring of tall candles",
+   "holds": [
+    "injure"
+   ],
+   "type": "Exposure",
+   "form": "object",
+   "size": "medium",
+   "look": "a ring of tall black candles on iron stands burning round an oil-soaked rug, thick smoke and heat rising",
+   "opened": "the same ring of iron candle stands with the candles snuffed out, the rug pulled away",
+   "skills": [
+    "Magic",
+    "Survival",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Hunting trophy rack",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a dark oak rack under a mounted stag's head, holding boar spears, a hunting bow, a quiver of arrows and a brass hunting horn",
+   "opened": "the same oak rack with the spears and bow gone, only the empty pegs and the brass horn left",
+   "skills": [
+    "Ranged",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Incense censer",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall brass censer on a three-legged stand pouring thick sweet purple smoke from its pierced lid",
+   "opened": "the same brass censer on its stand with its lid off and its coals tipped out, cold",
+   "skills": [
+    "Alchemy",
+    "Doctor",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Sealed ritual door",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a round stone door in a carved free-standing stone frame, sealed round its edge with black wax and crossed with chains",
+   "opened": "the same round stone door rolled aside in its frame, cracked black wax and loose chains at its foot",
+   "skills": [
+    "Lore",
+    "Magic",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Toppling bookcase",
+   "holds": [
+    "wound"
+   ],
+   "type": "Deadfall",
+   "form": "object",
+   "size": "large",
+   "look": "a tall overloaded bookcase leaning far forward, books slipping off its shelves, its back feet off the floor",
+   "opened": "the same tall bookcase pushed back upright and steady, books stacked on the floor beside it",
+   "skills": [
+    "Athletics",
+    "Lore",
+    "Crafting"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Manor drive",
+   "look": "the walking ground is a raked gravel drive; behind it a tall wrought-iron fence and gate lodge, clipped yews, the manor's lit windows beyond",
+   "curioTypes": [
+    "Barrier",
+    "Arms cache",
+    "Exposure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Front courtyard",
+   "look": "the walking ground is cobbles before the manor; behind it the manor's stone front with its steps and a black carriage at one side, robed effigies by the door",
+   "curioTypes": [
+    "Lucky find",
+    "Hire",
+    "Storage",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Entrance hall",
+   "look": "the walking ground is a marble floor; behind it a double staircase, robed effigies on the landings, candle rings on the steps",
+   "curioTypes": [
+    "Lucky find",
+    "Stash",
+    "Deadfall",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Salon",
+   "look": "the walking ground is polished parquet; behind it velvet chaises and card tables, candle rings on the floor, tall curtained windows",
+   "curioTypes": [
+    "Capture",
+    "Foul air",
+    "Stash",
+    "Exposure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Library",
+   "look": "the walking ground is rugs over floorboards; behind it tall bookcases to the ceiling, a reading table with an open tome, a ladder",
+   "curioTypes": [
+    "Deadfall",
+    "Cabinet",
+    "Harvest",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Kitchens",
+   "look": "the walking ground is the flagstone floor of the kitchens; behind it a great hearth, copper pans hanging, a long scrubbed table",
+   "curioTypes": [
+    "Rest spot",
+    "Storage",
+    "Hire",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Black chapel",
+   "look": "the walking ground is the flagstone aisle of the manor chapel; behind it an altar draped in black, candles in rings, pews with robed effigies seated",
+   "curioTypes": [
+    "Rescue",
+    "Hire",
+    "Foul air",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Patron's study",
+   "look": "the walking ground is a rug over floorboards; behind it a big desk with a globe, portraits of the patron, a locked cabinet, a cold hearth",
+   "curioTypes": [
+    "Cabinet",
+    "Harvest",
+    "Stash",
+    "Deadfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Topiary garden",
+   "look": "the walking ground is a gravel path; behind it clipped hedges and statues, a ritual circle cut into the lawn at one side",
+   "curioTypes": [
+    "Arms cache",
+    "Exposure",
+    "Rescue",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Servants' hall",
+   "look": "the walking ground is bare boards; behind it a long table with benches, a row of bells on the wall, coats on pegs",
+   "curioTypes": [
+    "Rest spot",
+    "Storage",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Gallery stair",
+   "look": "the walking ground is the broad wooden deck of the upper gallery, filling the whole bottom quarter from edge to edge; behind its carved balustrade the entrance hall drops away below, portraits on the far wall",
+   "curioTypes": [
+    "Harvest",
+    "Arms cache",
+    "Cabinet",
+    "Rest spot"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hidden temple",
+   "look": "the walking ground is the stone floor of a cavern temple under the manor; behind it carved pillars, robed effigies in rows, candle rings round a black altar at one side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Great dining hall",
+   "look": "the walking ground is the long floor of the dining hall; behind it a long table laid for a ritual feast, chandeliers of black candles, tall windows",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

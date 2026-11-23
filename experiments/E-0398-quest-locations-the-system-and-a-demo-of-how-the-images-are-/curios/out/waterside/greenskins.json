@@ -1,0 +1,346 @@
+{
+ "locationType": "Waterside",
+ "enemy": "Greenskins",
+ "location": "The raider beach",
+ "curios": [
+  {
+   "name": "Coin-filled war helm",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "a huge upturned horned iron war helm set on a driftwood stump, brimming with stolen silver and gold coins, a red rag knotted round one horn",
+   "opened": "the same horned helm on its driftwood stump, empty inside, a few coins left in the sand at the stump foot",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Box in a broken keel",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "a short broken section of a longboat keel and its curved ribs half buried in grey shingle, a small sealed iron-bound box lashed among the ribs with tarred rope",
+   "opened": "the same broken keel and ribs in the shingle, the tarred rope cut and hanging, the box gone",
+   "skills": [
+    "Survival",
+    "Mining",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Thrall at the oar bench",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad, muscular bare-chested man sitting slumped on a loose plank oar bench, his ankle chained to an iron ring bolted in it, rope burns on his shoulders, head hung low and face hidden by long wet hair",
+   "opened": "the same plank oar bench with the chain cut and the empty ankle iron lying open, nobody there",
+   "skills": [
+    "Smithing",
+    "Doctor",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Turncoat pilot asleep on the nets",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit, curvy woman in a sleeveless hide vest and bare midriff asleep on a heap of hauled fishing nets, head tipped back, eyes closed, mouth open in a snore, a coil of rope and a horn beside her",
+   "opened": "the same woman now awake, sitting on the heap of nets tied hand and foot with rope, a cloth gag in her mouth, glaring, the horn on the shingle beside her",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Walrus tusk pile",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a heap of long yellowed walrus tusks and carved ivory pieces on a spread seal hide, a skull totem stuck upright behind it",
+   "opened": "the same seal hide with only two cracked tusks left on it, the skull totem still standing behind",
+   "skills": [
+    "Crafting",
+    "Artistry",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Stolen sailcloth heap",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "rolls of new white sailcloth and bolts of dyed blue and red wool stacked on an upturned rowing boat, tied down with a fishing net",
+   "opened": "the same upturned rowing boat bare, the fishing net thrown back, one torn roll of cloth left on it",
+   "skills": [
+    "Tailoring",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Skull totem with an amulet",
+   "holds": [
+    "item"
+   ],
+   "type": "Shrine",
+   "form": "object",
+   "size": "medium",
+   "look": "a driftwood pole as tall as a man topped with a horned beast skull daubed red, a carved amber amulet hanging from its jaw on a leather thong, gull feathers tied below",
+   "opened": "the same skull totem on its driftwood pole, the thong hanging empty from its jaw",
+   "skills": [
+    "Spirit",
+    "Lore",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Driftwood fire and furs",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "medium",
+   "look": "a driftwood fire burning in a ring of grey stones, a gutted fish roasting on a stick over it, a heap of thick furs spread beside it",
+   "opened": "the same stone ring burned down to embers, the fish stick bare, the furs rumpled and flattened",
+   "skills": [
+    "Cooking",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Hull on rotten props",
+   "holds": [
+    "injure",
+    "wound"
+   ],
+   "type": "Deadfall",
+   "form": "object",
+   "size": "large",
+   "look": "a small longboat hull tipped up on its side for tarring, held up by three rotten leaning log props, black pitch dripping from its seams",
+   "opened": "the same longboat hull lowered flat onto the shingle, the rotten props pulled out and lying beside it",
+   "skills": [
+    "Crafting",
+    "Athletics",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Axe-sharpening wheel",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a foot-pedalled grindstone wheel on a rough timber trestle, a heap of notched axe heads and a clay pot of fish oil at its foot",
+   "opened": "the same grindstone trestle with the axe heads gone, the oil pot tipped empty beside it",
+   "skills": [
+    "Smithing",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Blubber rendering pot",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "medium",
+   "look": "a huge black iron cauldron of bubbling grey seal blubber on a bed of embers, thick black oily smoke rolling off it, bones heaped beside",
+   "opened": "the same iron cauldron tipped on its side and empty, the embers under it stamped out and cold",
+   "skills": [
+    "Cooking",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Mast-and-sail barricade",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a broken longboat mast laid across two big barrels, a torn red sail nailed along it as a hanging wall, long iron spikes hammered through the mast",
+   "opened": "the same mast rolled off one barrel to the ground, the torn red sail slashed open, a clear gap between the barrels",
+   "skills": [
+    "Athletics",
+    "Melee"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Shingle landing",
+   "look": "the walking ground is a bank of grey shingle; behind it three longboats dragged up the beach with carved prows and furled striped sails, the grey sea breaking beyond them",
+   "curioTypes": [
+    "Lucky find",
+    "Deadfall",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Driftwood fire",
+   "look": "the walking ground is trampled sand and shingle; behind it a great driftwood bonfire burning in a ring of stones, hide tents round it and skull totems on poles at the sides",
+   "curioTypes": [
+    "Rest spot",
+    "Capture",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tent row",
+   "look": "the walking ground is a muddy track between tents; behind it a row of sagging hide tents with torn red banners on their poles, plunder sacks heaped at their doors",
+   "curioTypes": [
+    "Storage",
+    "Rescue",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Totem dune",
+   "look": "the walking ground is a sandy path over a low dune; behind it marram grass and a line of skull totems on tall poles against a grey sky",
+   "curioTypes": [
+    "Shrine",
+    "Harvest",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tarring yard",
+   "look": "the walking ground is tar-blackened shingle; behind it a longboat hull upside down on log trestles, pitch pots smoking over small fires, heaps of oars at the sides",
+   "curioTypes": [
+    "Deadfall",
+    "Foul air",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tideline rocks",
+   "look": "the walking ground is flat wet rock with weed in its cracks; behind it black rocks and breaking white surf, a gull-picked seal carcass at one side",
+   "curioTypes": [
+    "Lucky find",
+    "Harvest",
+    "Rest spot"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Butchering strand",
+   "look": "the walking ground is trodden, blood-darkened sand; behind it a beached whale carcass half cut away, racks of blubber strips drying at the sides",
+   "curioTypes": [
+    "Foul air",
+    "Harvest",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Oar shed",
+   "look": "the walking ground is the plank floor of an open-sided shed; behind it racks of long oars and round shields along its back wall, a torn red banner nailed to a post",
+   "curioTypes": [
+    "Rescue",
+    "Arms cache",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sea cave mouth",
+   "look": "the walking ground is damp sand at the mouth of a sea cave; behind it the dark arch of the cave with a skull totem at each side, kelp heaped against the rock",
+   "curioTypes": [
+    "Shrine",
+    "Stash",
+    "Deadfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cliff top",
+   "look": "the walking ground is short wind-flattened turf along the cliff top; behind it the cliff edge and, far below, the beach with its longboats and the open grey sea",
+   "curioTypes": [
+    "Barrier",
+    "Rest spot",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "War camp gate",
+   "look": "the walking ground is trampled mud before the war camp; behind it a palisade of spiked logs hung with skulls and torn red banners, an open gate of lashed logs at one side, torches on its posts",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Inside the war camp",
+   "look": "the walking ground is packed earth inside the palisade; behind it the spiked log wall with a lookout platform, the chieftain's great hide tent at the left side and a bonfire with heaped plunder at the right side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

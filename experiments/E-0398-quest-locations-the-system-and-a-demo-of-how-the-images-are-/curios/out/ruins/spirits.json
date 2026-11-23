@@ -1,0 +1,386 @@
+{
+ "locationType": "Ruins",
+ "enemy": "Spirits",
+ "location": "The old gods' shrine",
+ "curios": [
+  {
+   "name": "Coin-filled stone lantern",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a moss-covered stone lantern on a short pillar with a little roofed fire-box, the fire-box stuffed with old green coins",
+   "opened": "the same moss-covered stone lantern with its fire-box empty",
+   "skills": [
+    "Lore",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Box in a rotted palanquin",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "a ruined wooden god-palanquin on its carrying poles, its carved roof cracked and its silk hangings rotted to rags, a small sealed box on its floor",
+   "opened": "the same ruined palanquin with its rotted hangings pushed aside, the floor inside empty",
+   "skills": [
+    "Survival",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Man in a spirit-bound sleep",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad bare-chested man sitting asleep against a moss-grown stone post, a thick straw rope hung with white paper streamers tied round him and the post, head hung and face hidden by long hair",
+   "opened": "the same moss-grown stone post with the straw rope cut and lying round its foot, nobody there",
+   "skills": [
+    "Spirit",
+    "Magic",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Guardian of the old order",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit woman with tattooed arms in a sleeveless temple robe tied at the waist, sitting cross-legged in meditation on a flat stone, eyes closed, her face half hidden by her hair",
+   "opened": "the same flat stone with a folded robe sash left on it, nobody there",
+   "skills": [
+    "Spirit",
+    "Negotiation",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Thief asleep on stolen offerings",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad muscular man in a short cloak asleep sitting against a heap of looted bronze offering bowls and little bells, head tipped back, eyes closed, mouth open in a snore",
+   "opened": "the same muscular man now awake, sitting against the heap of bronze bowls with his wrists roped together in front of him",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Resin-heart log",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a fallen dark resinous log resting on two stone blocks, its broken end oozing glossy amber resin, moss on its bark",
+   "opened": "the same dark log on its stone blocks with its resin-rich end sawn off and gone, fresh sawdust below",
+   "skills": [
+    "Nature",
+    "Crafting",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Wild roots in a cracked planter",
+   "holds": [
+    "goods"
+   ],
+   "type": "Forage",
+   "form": "object",
+   "size": "medium",
+   "look": "a big cracked stone planter carved with leaves, overgrown with wild ginseng, mint and mountain herbs",
+   "opened": "the same cracked stone planter dug over, the herbs pulled, bare dark soil left",
+   "skills": [
+    "Nature",
+    "Cooking",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Altar of three faces",
+   "holds": [
+    "item"
+   ],
+   "type": "Shrine",
+   "form": "object",
+   "size": "medium",
+   "look": "a square stone altar block carved with three weathered god faces looking three ways, a carved jade amulet lying in its offering dish",
+   "opened": "the same three-faced stone altar with its offering dish empty",
+   "skills": [
+    "Spirit",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Stone tortoise basin",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a carved stone tortoise carrying a wide basin of clear spring water on its back, moss on its shell",
+   "opened": "the same stone tortoise with its basin drained to a little water at the bottom",
+   "skills": [
+    "Spirit",
+    "Doctor",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Hornet-filled temple drum",
+   "holds": [
+    "injure"
+   ],
+   "type": "Vermin",
+   "form": "object",
+   "size": "medium",
+   "look": "a big hide temple drum on a wooden stand, its skin torn, a grey papery hornet nest built inside it, hornets about the tear",
+   "opened": "the same temple drum on its stand with the hornet nest smoked out and broken, quiet and empty",
+   "skills": [
+    "Nature",
+    "Animal Handling",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Bronze incense burner",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "medium",
+   "look": "a big bronze incense burner on three lion legs, cold and green with age, a bundle of unlit incense sticks laid beside it",
+   "opened": "the same bronze incense burner with sweet smoke rising from lit incense sticks in its bowl",
+   "skills": [
+    "Spirit",
+    "Lore",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Overturned offering table",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "medium",
+   "look": "a low lacquered offering table knocked on its side, rotten fruit and broken cups spilled round it, a cold blue wisp hanging over it",
+   "opened": "the same low table set upright with fresh rice cakes and a full cup laid on it, no wisp",
+   "skills": [
+    "Spirit",
+    "Negotiation",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Collapsed shrine roof",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a fallen curved shrine roof of moss-grown grey tiles lying on the ground, broken beams jutting out from under it",
+   "opened": "the same fallen roof with its beams pried apart and its tiles cleared, a gap open beneath it",
+   "skills": [
+    "Athletics",
+    "Spirit",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Hollow wooden god",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "large",
+   "look": "a tall weathered wooden god statue with an open, hollow chest, two pale glowing eyes looking out of the dark inside",
+   "opened": "the same tall wooden god statue with its hollow chest dark and empty",
+   "skills": [
+    "Spirit",
+    "Melee",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Shrine stairway",
+   "look": "the walking ground is a broad moss-grown stone landing on a long stair, its deck filling the whole bottom quarter from edge to edge; behind it the stair climbing on between cedars, stone lanterns at its sides",
+   "curioTypes": [
+    "Stash",
+    "Vermin",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Lantern path",
+   "look": "the walking ground is a path of worn stepping stones set in moss; behind it a long row of mossy stone lanterns under tall cedars, glowing wisps among the trunks",
+   "curioTypes": [
+    "Stash",
+    "Lurker",
+    "Forage",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Gate of the gods",
+   "look": "the walking ground is a gravel path; behind it a tall weathered wooden gate of two posts and two crossbeams, painted totem poles hung with offerings at each side",
+   "curioTypes": [
+    "Barrier",
+    "Capture",
+    "Curse"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Offering hall",
+   "look": "the walking ground is the wooden floor of a hall open on one side; behind it a long altar shelf heaped with old offerings, cracked bells hanging from the beams, totem poles at the corners",
+   "curioTypes": [
+    "Shrine",
+    "Curse",
+    "Capture",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bell pavilion",
+   "look": "the walking ground is a stone terrace; behind it an open pavilion with a great bronze bell under its roof, antlers hung in the trees behind it",
+   "curioTypes": [
+    "Blessing",
+    "Vermin",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sacred pool",
+   "look": "the walking ground is the flat stone rim of a sacred pool; behind it the still green pool with stepping stones out to a little island shrine, willows trailing",
+   "curioTypes": [
+    "Spring",
+    "Rescue",
+    "Forage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hall of faces",
+   "look": "the walking ground is a cracked flagstone floor; behind it a roofless hall lined with huge carved stone god faces, vines growing from their eyes",
+   "curioTypes": [
+    "Shrine",
+    "Lurker",
+    "Blessing",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cedar grove",
+   "look": "the walking ground is a soft path of needles; behind it towering old cedars wrapped in straw rope, antlers caught high in their branches",
+   "curioTypes": [
+    "Harvest",
+    "Rescue",
+    "Spring",
+    "Vermin"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cloister of wisps",
+   "look": "the walking ground is the stone walk of a ruined cloister; behind it a row of broken pillars round an overgrown garden, glowing wisps drifting over it",
+   "curioTypes": [
+    "Curse",
+    "Lurker",
+    "Lucky find",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Priests' houses",
+   "look": "the walking ground is the packed-earth yard of the priests' houses; behind it low wooden houses with sagging roofs and torn sliding doors, a well with a pulley at one side",
+   "curioTypes": [
+    "Lucky find",
+    "Forage",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sacred grove",
+   "look": "the walking ground is a mossy clearing; behind it a ring of ancient trees hung with offerings and antlers, an old wooden shrine among their roots at one side, glowing wisps in the branches",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Inner sanctum",
+   "look": "the walking ground is the worn stone floor of the main shrine hall; behind it pillars wrapped in faded cloth, carved totem poles at both sides, the roof broken open to the sky, an empty dais at one side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Vermin": "a nest or pen of stinging or biting creatures: hornets, rats, bats, geese (the image model refuses rigged weapons, E-0398 v25)"
+ }
+}

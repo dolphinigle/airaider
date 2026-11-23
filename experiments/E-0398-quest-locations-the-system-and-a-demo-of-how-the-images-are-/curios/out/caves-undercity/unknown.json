@@ -1,0 +1,357 @@
+{
+ "locationType": "Caves / Undercity",
+ "enemy": "Unknown",
+ "location": "The empty mine",
+ "curios": [
+  {
+   "name": "Foreman's cash tin",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "a dented tin cash box with a padlock sitting on an upturned crate, beside a cold lamp and a tin plate of half-eaten bread and cheese",
+   "opened": "the same tin cash box on the crate with its lid bent open and empty, the meal untouched",
+   "skills": [
+    "Roguery",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Coffer in a full ore cart",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "an iron ore cart heaped high with dark ore standing on a short length of rail, a small sealed coffer half buried in the top of the heap",
+   "opened": "the same ore cart with a hollow dug in the top of its heap where the coffer was",
+   "skills": [
+    "Mining",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Last miner in the lift cage",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "large",
+   "look": "a muscular bare-chested man sitting on the floor of a wooden lift cage, hugging his knees with his head buried in his arms, the cage door pulled shut and roped from inside",
+   "opened": "the same wooden lift cage with its door hanging open and the rope cut, nobody inside",
+   "skills": [
+    "Leadership",
+    "Negotiation",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Prospector at the pack",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a dusty open-necked shirt and braces, her hood up, kneeling to rummage through an abandoned miner's pack",
+   "opened": "the same woman kneeling by the pack with her wrists roped behind her back and her ankles bound, a cloth gag in her mouth, her hood pushed back",
+   "skills": [
+    "Intimidation",
+    "Negotiation",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Claw-scored crystal",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a waist-high lump of milky white crystal standing on the rock, gouged deep by four parallel claw marks far bigger than any beast's",
+   "opened": "the same crystal lump broken down to a low stump, a few clean white shards round it",
+   "skills": [
+    "Mining",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Abandoned tool cart",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a wooden handcart heaped with picks, shovels, tin lamps and a coil of rope, one handle resting on the ground",
+   "opened": "the same handcart empty, one handle still resting on the ground",
+   "skills": [
+    "Mining",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Doctor's abandoned bag",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "small",
+   "look": "a leather doctor's bag standing half open on a folding camp stool, small glass vials glinting in its pockets, a rolled bandage on the stool beside it",
+   "opened": "the same doctor's bag on the stool, open wide and empty",
+   "skills": [
+    "Doctor",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Still-warm campfire",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "medium",
+   "look": "a ring of stones round a low fire, a tin kettle on the coals, two bedrolls laid out beside it as if just left",
+   "opened": "the same fire ring cold and grey, the kettle empty, the bedrolls rolled up",
+   "skills": [
+    "Cooking",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Frayed bucket hoist",
+   "holds": [
+    "injure"
+   ],
+   "type": "Deadfall",
+   "form": "object",
+   "size": "large",
+   "look": "a tall timber hoist frame with a heavy iron ore bucket hanging high from a frayed rope over its pulley, the rope half worn through",
+   "opened": "the same timber hoist frame with the bucket let down to sit on the ground, the rope slack",
+   "skills": [
+    "Crafting",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Deserted guard rack",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "large",
+   "look": "a wooden rack at a deserted post holding iron helmets, round shields and short swords, a lamp hung on its end post, a stool knocked over beside it",
+   "opened": "the same wooden rack bare, the lamp still hanging on its end post",
+   "skills": [
+    "Smithing",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Mist from a split boulder",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "large",
+   "look": "a split grey boulder as tall as a man, cold grey mist pouring slowly out of the split and spilling round its foot",
+   "opened": "the same split boulder with the split packed tight with rubble, the mist gone",
+   "skills": [
+    "Spirit",
+    "Alchemy",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Clawed tunnel door",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a heavy plank door in a standing timber frame, barred shut with a thick beam, deep claw marks gouged through its planks",
+   "opened": "the same plank door standing open in its frame, the beam lying on the ground",
+   "skills": [
+    "Athletics",
+    "Leadership",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Shape in the mist",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "large",
+   "look": "a column of thick grey mist taller than a man, a tall thin dark shape with long limbs half seen standing inside it",
+   "opened": "the same spot with the mist thinned to a faint wisp, nothing inside it",
+   "skills": [
+    "Ranged",
+    "Spirit",
+    "Leadership"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Silent pithead",
+   "look": "the walking ground is muddy gravel at the mine head; behind it the timber headframe with its wheel still, empty miners' huts with doors open, mist creeping out of the shaft",
+   "curioTypes": [
+    "Barrier",
+    "Arms cache",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Empty camp",
+   "look": "the walking ground is trampled earth; behind it tents standing empty with their flaps open, a cooking pot on a cold fire, clothes hung on a line",
+   "curioTypes": [
+    "Rest spot",
+    "Capture",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Main gallery",
+   "look": "the walking ground is a gravel bed between rails; behind it a long timbered gallery, lamps still hanging lit on the props, a cart standing alone on a siding at the back",
+   "curioTypes": [
+    "Lucky find",
+    "Deadfall",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Dropped tools",
+   "look": "the walking ground is broken rock; behind it a rock face with picks still stuck in it, tools dropped and scattered along its foot",
+   "curioTypes": [
+    "Harvest",
+    "Storage",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hoist chamber",
+   "look": "the walking ground is a plank landing; behind it a winze shaft dropping away into the dark behind a low rail, a rope still running down into it",
+   "curioTypes": [
+    "Deadfall",
+    "Rescue",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Clawed passage",
+   "look": "the walking ground is a narrow rock floor; behind it walls scored with great claw marks, a dropped lamp lying in a side niche",
+   "curioTypes": [
+    "Lurker",
+    "Foul air",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Mist hollow",
+   "look": "the walking ground is damp rock; behind it a low cavern filled waist-deep with grey mist at its back, shapes of rocks half seen in it",
+   "curioTypes": [
+    "Foul air",
+    "Lurker",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Infirmary hut",
+   "look": "the walking ground is a plank floor; behind it a hut built inside the cave, cots with blankets thrown back, a cupboard standing open",
+   "curioTypes": [
+    "Cabinet",
+    "Rest spot",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Guard post",
+   "look": "the walking ground is packed earth; behind it a sentry box and a weapon rack at a tunnel mouth, a stool knocked over",
+   "curioTypes": [
+    "Arms cache",
+    "Capture",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Foreman's office",
+   "look": "the walking ground is boards; behind it a desk with a ledger lying open, a lamp, a map on the wall and a chair pushed back",
+   "curioTypes": [
+    "Stash",
+    "Cabinet",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "The empty hall",
+   "look": "the walking ground is a smooth rock floor; behind it a huge round cavern, empty and swept bare, a ring of deep claw marks round a hollow in the rock at the left side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "The deepest drift",
+   "look": "the walking ground is broken rock at the end of the tunnel; behind it the newest dig breaking into a black open space, the miners' last lamps lying on the ground at its edge",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ]
+}

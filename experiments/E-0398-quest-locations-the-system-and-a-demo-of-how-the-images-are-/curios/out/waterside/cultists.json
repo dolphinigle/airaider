@@ -1,0 +1,363 @@
+{
+ "locationType": "Waterside",
+ "enemy": "Cultists",
+ "location": "The drowning cove",
+ "curios": [
+  {
+   "name": "Weighted net of coins",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "a fishing-net bag bulging with coins tied to a round grey stone weight with a hole through it, sitting on a wet rock, seaweed caught in the mesh",
+   "opened": "the same stone weight on the rock with the net bag cut open and empty beside it",
+   "skills": [
+    "Roguery",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Box on the drowning stone",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a big rounded stone with a rusted iron ring set in it, a small sealed box chained to the ring, candle wax dripped over the stone",
+   "opened": "the same big stone and iron ring with the chain cut and hanging, the box gone",
+   "skills": [
+    "Smithing",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Bound to the tide post",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a hunky bare-chested man kneeling with his arms bound behind a barnacled wooden tide post with seaweed rope, wet hair hanging over his face, the post's foot sunk in wet sand",
+   "opened": "the same barnacled tide post with cut seaweed ropes lying at its foot, nobody there",
+   "skills": [
+    "Tailoring",
+    "Melee",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Tide-priestess at prayer",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a wet, clinging hooded sea-green robe kneeling before a ring of black candles, arms raised, hood shading her face",
+   "opened": "the same woman kneeling inside the snuffed candle ring, her wrists roped behind her back and her ankles tied, a cloth gag in her mouth",
+   "skills": [
+    "Intimidation",
+    "Roguery",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Kraken ink amphora",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall clay amphora standing in a rope cradle, brimming with glossy black ink, a huge parrot-like squid beak tied to its neck",
+   "opened": "the same clay amphora in its rope cradle, empty, black stains down its side",
+   "skills": [
+    "Alchemy",
+    "Artistry",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Pilgrims' food baskets",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "medium",
+   "look": "a stack of wicker baskets full of round loaves, salt fish, onions and bundled candles, a striped cloth over the top basket",
+   "opened": "the same spot with one empty wicker basket left, a striped cloth on the ground",
+   "skills": [
+    "Cooking",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Cult scribe's sea chest",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "small",
+   "look": "an open sea chest of rolled scrolls, an inkhorn and quills, a silver tide-dial disc on a chain lying on top",
+   "opened": "the same open sea chest with the scrolls rummaged, the silver tide-dial gone",
+   "skills": [
+    "Lore",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Freshwater amphora rack",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "large",
+   "look": "a wooden rack holding four big sealed clay amphorae of fresh water, a tin dipper hung on the rack end",
+   "opened": "the same wooden rack with its amphorae unsealed and tipped empty, the dipper hanging",
+   "skills": [
+    "Doctor",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Crab-crawled effigy",
+   "holds": [
+    "injure"
+   ],
+   "type": "Vermin",
+   "form": "object",
+   "size": "medium",
+   "look": "a robed straw effigy on a stake, its sea-wet robe crawling with dozens of big green shore crabs, more crabs piled at its foot",
+   "opened": "the same robed straw effigy on its stake, quiet, the crabs gone, a few empty shells at its foot",
+   "skills": [
+    "Animal Handling",
+    "Nature",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Rack of gaff hooks",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden rack of long iron gaff hooks and barbed harpoons, a whetstone and a pot of fish oil on its shelf",
+   "opened": "the same wooden rack half empty, the whetstone worn and the oil pot tipped",
+   "skills": [
+    "Melee",
+    "Ranged",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Black candle altar",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "large",
+   "look": "a low flat altar stone at the tideline covered in black candles, a ring painted round its top, a dead fish laid in the middle",
+   "opened": "the same flat altar stone with every candle snuffed and knocked over, the painted ring scrubbed out",
+   "skills": [
+    "Spirit",
+    "Magic",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Cordon of effigies",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a row of three robed straw effigies on stakes standing shoulder to shoulder, a rope strung with shells and bones tied tight between them",
+   "opened": "the same three effigies with the middle one pulled down and the shell rope cut, a clear gap",
+   "skills": [
+    "Melee",
+    "Spirit",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Drowning cage",
+   "holds": [
+    "wound"
+   ],
+   "type": "Trap",
+   "form": "object",
+   "size": "large",
+   "look": "an iron cage as tall as a man on the tideline, its barred door held open on a hair-trigger spring catch, a weighted chain coiled at its foot",
+   "opened": "the same iron cage with its door slammed shut on a piece of driftwood, harmless",
+   "skills": [
+    "Roguery",
+    "Smithing",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Tideline altars",
+   "look": "the walking ground is wet sand at the tideline; behind it a row of low stone altars standing in the shallows with candle rings on them, the grey sea beyond",
+   "curioTypes": [
+    "Rescue",
+    "Curse",
+    "Vermin"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Effigy dunes",
+   "look": "the walking ground is a sandy path; behind it dunes with robed straw effigies on stakes facing the sea",
+   "curioTypes": [
+    "Barrier",
+    "Vermin",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Drowning steps",
+   "look": "the walking ground is a broad stone landing at the top of steps that run down into the sea, filling the bottom quarter from edge to edge; behind it the steps vanishing under green water, iron rings set in them",
+   "curioTypes": [
+    "Trap",
+    "Rescue",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Robing tents",
+   "look": "the walking ground is trodden sand; behind it striped canvas tents with robes hung outside, braziers between them",
+   "curioTypes": [
+    "Storage",
+    "Arms cache",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ritual circle",
+   "look": "the walking ground is flat rock carved with a great circle; behind it standing stones round the circle's edge, black candles on every stone",
+   "curioTypes": [
+    "Curse",
+    "Capture",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fishers' huts",
+   "look": "the walking ground is a shingle lane; behind it fishers' huts with their doors nailed shut, nets left on the racks, a robed effigy at one door",
+   "curioTypes": [
+    "Storage",
+    "Spring",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cave shrine",
+   "look": "the walking ground is damp rock inside a sea cave; behind it a natural altar of rock covered in melted candles, shells and bones in the niches",
+   "curioTypes": [
+    "Cabinet",
+    "Harvest",
+    "Trap"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Kelp shallows",
+   "look": "the walking ground is rock heaped with stranded kelp; behind it the cove's kelp forest breaking the surface, a half-sunk statue among it",
+   "curioTypes": [
+    "Harvest",
+    "Vermin",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Pilgrim road",
+   "look": "the walking ground is a sandy cart road down to the cove; behind it a low wall of piled stones with candle niches, the cove opening below",
+   "curioTypes": [
+    "Spring",
+    "Stash",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cliff stair",
+   "look": "the walking ground is a broad landing on a stair cut in the cliff, filling the bottom quarter from edge to edge; behind it the stair climbing on, carved hooded faces in the rock",
+   "curioTypes": [
+    "Arms cache",
+    "Trap",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hidden temple",
+   "look": "the walking ground is the polished stone floor of a temple cut into the cliff; behind it a great altar under a carved sea idol at the left side, rows of robed effigies at the right side, sea-light rippling on the walls",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Drowning pool",
+   "look": "the walking ground is the flat rim of a sea pool in the cave floor, filling the bottom quarter from edge to edge; behind it the deep green pool lit from below, chains hanging into it, candle rings at the sides",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Vermin": "a nest or heap of stinging, biting or draining creatures: leeches, sand-fleas, jellyfish, urchins, rats (the image model refuses rigged weapons, E-0398 v25)"
+ }
+}

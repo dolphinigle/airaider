@@ -1,0 +1,377 @@
+{
+ "locationType": "Wastes",
+ "enemy": "Demons",
+ "location": "The ash waste",
+ "curios": [
+  {
+   "name": "Ember coin urn",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall black iron urn with a lid shaped like a horned head, gold coins heaped inside it glowing faintly red-hot",
+   "opened": "the same black iron urn with its horned lid off, empty and cold inside",
+   "skills": [
+    "Roguery",
+    "Smithing",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Coffer under a burnt wing",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "a huge leathery bat-like wing lying burned on grey ash, a small sealed coffer showing under its edge",
+   "opened": "the same burned wing lying on the ash, folded back, nothing under it",
+   "skills": [
+    "Melee",
+    "Alchemy",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Pilgrim in a ring of fire",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad, muscular, bare-chested man kneeling inside a small ring of low red flames on the ash, his arms crossed over his head, face hidden",
+   "opened": "the same ring on the ash burned out to black, nobody inside it",
+   "skills": [
+    "Magic",
+    "Spirit",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Brander at the coals",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit, curvy woman in a scorched leather apron over a bare midriff kneeling at a bed of glowing coals, fanning them with a leather fan, her back half turned and her hair tied up",
+   "opened": "the same woman sitting by the bed of coals tied hand and foot with chain, a cloth gag in her mouth, glaring, the leather fan in the ash",
+   "skills": [
+    "Intimidation",
+    "Roguery",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Giant chain links",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a heap of giant iron chain links, each as big as a cartwheel, glowing dull red on a scorched rock",
+   "opened": "the same scorched rock with one cut link left on it, cooled black",
+   "skills": [
+    "Smithing",
+    "Magic",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Ash-cactus stand",
+   "holds": [
+    "goods"
+   ],
+   "type": "Forage",
+   "form": "object",
+   "size": "medium",
+   "look": "a stand of black, ash-dusted cactus with fat red fruit on its paddles",
+   "opened": "the same black cactus picked bare of its red fruit",
+   "skills": [
+    "Nature",
+    "Cooking",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Soul-bottle rack",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a black iron rack of stoppered glass bottles each with a small red flame inside, one larger silver-capped bottle on its top shelf",
+   "opened": "the same black iron rack with its bottles unstoppered and dark, the top shelf empty",
+   "skills": [
+    "Magic",
+    "Alchemy",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Ash-cloth tent",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "medium",
+   "look": "a squat tent of grey stone-cloth pegged down with chains, a water jug and bedrolls inside its open flap",
+   "opened": "the same grey tent with its flap down, the water jug tipped and empty outside it",
+   "skills": [
+    "Survival",
+    "Tailoring",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Smouldering ash heap",
+   "holds": [
+    "injure"
+   ],
+   "type": "Exposure",
+   "form": "object",
+   "size": "medium",
+   "look": "a man-high heap of grey ash glowing red at its heart, smoke and sparks rising from it",
+   "opened": "the same heap of grey ash, cold and dark, no smoke",
+   "skills": [
+    "Survival",
+    "Alchemy",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Cracked angel statue",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "medium",
+   "look": "a weathered white stone angel with one broken wing standing knee-deep in grey ash, its hands cupped before it",
+   "opened": "the same white stone angel in the ash, its cupped hands empty and grey",
+   "skills": [
+    "Spirit",
+    "Lore",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Horned idol in a brazier",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "medium",
+   "look": "a squat horned bronze idol sitting in a wide iron brazier of red hellfire, red sigils glowing on the brazier's rim",
+   "opened": "the same horned bronze idol knocked over in its cold brazier, the sigils dark",
+   "skills": [
+    "Spirit",
+    "Magic",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Rift-split boulder",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a huge black boulder split by a glowing red crack, heavy chains wrapped round it",
+   "opened": "the same black boulder broken in two along its crack, the chains slack on the ash",
+   "skills": [
+    "Magic",
+    "Mining",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Hell-thorn snare",
+   "holds": [
+    "wound"
+   ],
+   "type": "Trap",
+   "form": "object",
+   "size": "small",
+   "look": "a tangle of black iron thorns sticking up out of a patch of ash, their tips glowing red",
+   "opened": "the same tangle of black iron thorns bent flat into the ash, cold",
+   "skills": [
+    "Survival",
+    "Roguery",
+    "Smithing"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Ash road",
+   "look": "the walking ground is a road of trodden grey ash; behind it charred rocks with chains wrapped round them, a red glow on the far horizon",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Trap",
+    "Forage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Chained rocks",
+   "look": "the walking ground is cracked black rock; behind it tall rocks bound with great chains running down into the ground, sigils burned on them",
+   "curioTypes": [
+    "Harvest",
+    "Save",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Brimstone flats",
+   "look": "the walking ground is yellow-crusted ash; behind it yellow brimstone mounds smoking, black rocks among them",
+   "curioTypes": [
+    "Exposure",
+    "Forage",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Lava crust",
+   "look": "the walking ground is cooled black lava crust; behind it cracks in the crust glowing red and a slow orange flow at one side",
+   "curioTypes": [
+    "Exposure",
+    "Trap",
+    "Harvest",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Slave quarry",
+   "look": "the walking ground is a terrace of cut black stone; behind it a quarry face with chains hanging down it, stone blocks on sledges",
+   "curioTypes": [
+    "Capture",
+    "Stash",
+    "Rest spot"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Branding pens",
+   "look": "the walking ground is scorched earth; behind it iron pens and a bed of coals with irons in it, hellfire braziers on posts",
+   "curioTypes": [
+    "Capture",
+    "Exposure",
+    "Curse",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Pilgrims' last path",
+   "look": "the walking ground is a stony path through ash; behind it a white stone way-shrine, its roof fallen, ash drifted on its steps",
+   "curioTypes": [
+    "Rest spot",
+    "Blessing",
+    "Save",
+    "Trap"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sigil circle",
+   "look": "the walking ground is charred flat ground; behind it a great ring of standing stones with red sigils glowing on them, chains between them",
+   "curioTypes": [
+    "Curse",
+    "Cabinet",
+    "Blessing"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ash dunes",
+   "look": "the walking ground is firm grey ash; behind it rolling grey ash dunes, black dead trees sticking out of them",
+   "curioTypes": [
+    "Rest spot",
+    "Lucky find",
+    "Harvest",
+    "Forage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Summoner's ruin",
+   "look": "the walking ground is cracked flagstones; behind it the burned walls of a tower, bookshelves charred, a hellfire brazier at one side",
+   "curioTypes": [
+    "Cabinet",
+    "Stash",
+    "Curse",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Rift bridge",
+   "look": "the walking ground is a broad bridge of black stone, its deck filling the whole bottom quarter from edge to edge; behind it the red-glowing rift far below and chains strung across it, an open space at the back centre of the deck",
+   "curioTypes": [
+    "Blessing",
+    "Cabinet",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Burning rift",
+   "look": "the walking ground is cracked black rock at the rift's edge; behind it the rift opening to below, red fire roaring up out of it, chains running down into it, an open space at the back centre",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

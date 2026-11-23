@@ -1,0 +1,365 @@
+{
+ "locationType": "Caves / Undercity",
+ "enemy": "Insects",
+ "location": "The web caves",
+ "curios": [
+  {
+   "name": "Silk-wrapped strongbox",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "a small iron strongbox wrapped in thick layers of grey silk, only its padlock showing",
+   "opened": "the same strongbox with the silk cut away and lying round it, the lid open and empty",
+   "skills": [
+    "Tailoring",
+    "Roguery",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Coffer in a beetle husk",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "the huge empty husk of a giant beetle lying on its back, a small sealed coffer inside its split shell",
+   "opened": "the same empty beetle husk on its back, nothing inside",
+   "skills": [
+    "Nature",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Stuck to the webbed rock",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "medium",
+   "look": "a muscular bare-chested man sitting stuck to a boulder wrapped in sticky silk, his arms bound to his sides by strands, his head hung",
+   "opened": "the same silk-wrapped boulder with the strands torn open, nobody there",
+   "skills": [
+    "Magic",
+    "Athletics",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Silk gatherer",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman with a bare midriff in a wrap top, kneeling to wind spider silk onto a wooden spindle, her face hidden under a wide hood",
+   "opened": "the same woman kneeling with her wrists roped together and her ankles bound, a cloth gag in her mouth, the spindle dropped",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Shed chitin plate",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a huge shed chitin plate, glossy black-green, propped against a rock",
+   "opened": "the same rock with a few broken chitin flakes at its foot",
+   "skills": [
+    "Crafting",
+    "Smithing",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Grub log",
+   "holds": [
+    "goods"
+   ],
+   "type": "Forage",
+   "form": "object",
+   "size": "large",
+   "look": "a rotten log broken open, full of fat white grubs and pale honeydew comb",
+   "opened": "the same rotten log scraped hollow, empty",
+   "skills": [
+    "Cooking",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Cocooned adventurer",
+   "holds": [
+    "item"
+   ],
+   "type": "Hidden treasure",
+   "form": "object",
+   "size": "large",
+   "look": "a man-sized silk cocoon lying on the ground, a gloved hand with a jewelled ring showing through a tear",
+   "opened": "the same silk cocoon cut open and empty",
+   "skills": [
+    "Tailoring",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Royal jelly cell",
+   "holds": [
+    "healing"
+   ],
+   "type": "Remedy",
+   "form": "object",
+   "size": "medium",
+   "look": "a waxy six-sided cell the size of a barrel, filled to the brim with pale golden jelly",
+   "opened": "the same waxy cell scraped empty to its bottom",
+   "skills": [
+    "Nature",
+    "Doctor",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Ant mound",
+   "holds": [
+    "injure"
+   ],
+   "type": "Vermin",
+   "form": "object",
+   "size": "large",
+   "look": "a mound of dirt as tall as a man with dark burrow holes, giant red ants crawling over it",
+   "opened": "the same dirt mound with its holes plugged with clay, quiet",
+   "skills": [
+    "Nature",
+    "Alchemy",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Venom gland",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a swollen green venom gland the size of a pumpkin, sitting in a cracked husk",
+   "opened": "the same cracked husk with the gland drained flat inside it",
+   "skills": [
+    "Alchemy",
+    "Animal Handling",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Fungus-grown beetle",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "large",
+   "look": "a dead giant beetle lying on its side, pale fungus stalks sprouting from the joints of its shell, a sour yellow spore haze rising off it",
+   "opened": "the same dead beetle with its fungus stalks burned to black stubs, the haze gone",
+   "skills": [
+    "Doctor",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Silk-bound rubble",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a head-high heap of fallen rocks bound together into a wall by thick grey ropes of silk",
+   "opened": "the same rocks with the silk burned off them, dragged into two heaps with a gap between",
+   "skills": [
+    "Mining",
+    "Magic",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Trapdoor burrow",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a low dirt mound with a round silk-lined trapdoor lid in its top, lifted slightly, two hairy legs peeking out",
+   "opened": "the same dirt mound with its trapdoor lid pinned shut with a stake",
+   "skills": [
+    "Survival",
+    "Ranged",
+    "Animal Handling"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Webbed entrance",
+   "look": "the walking ground is dusty rock; behind it the cave mouth curtained with old grey webs, daylight beyond",
+   "curioTypes": [
+    "Barrier",
+    "Lurker",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Web tunnel",
+   "look": "the walking ground is a smooth rock floor; behind it a tunnel draped with webs from roof to walls, husks hanging in them",
+   "curioTypes": [
+    "Barrier",
+    "Save",
+    "Vermin"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Egg chamber",
+   "look": "the walking ground is soft earth; behind it walls covered in clusters of pale egg sacs, webs strung between them",
+   "curioTypes": [
+    "Remedy",
+    "Arms cache",
+    "Sickness"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Husk gallery",
+   "look": "the walking ground is a floor crunching with husks; behind it heaps of empty insect husks and old cocoons along the walls",
+   "curioTypes": [
+    "Sickness",
+    "Hidden treasure",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Burrow field",
+   "look": "the walking ground is churned dirt; behind it the cave wall riddled with round burrow holes of many sizes",
+   "curioTypes": [
+    "Vermin",
+    "Lurker",
+    "Forage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Silk works",
+   "look": "the walking ground is a swept floor; behind it frames of stretched silk and spindles, baskets of silk and a lamp",
+   "curioTypes": [
+    "Capture",
+    "Stash",
+    "Remedy"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cocoon hall",
+   "look": "the walking ground is a stone floor; behind it many cocoons hanging from the roof, some man-sized, webs strung across the walls",
+   "curioTypes": [
+    "Hidden treasure",
+    "Save",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Rotting cave",
+   "look": "the walking ground is damp rock; behind it a cave of rotting logs and fungus, beetles swarming the walls",
+   "curioTypes": [
+    "Forage",
+    "Harvest",
+    "Sickness"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Molting chamber",
+   "look": "the walking ground is a smooth floor; behind it shed chitin plates propped against the walls, sticky silk on the floor",
+   "curioTypes": [
+    "Harvest",
+    "Arms cache",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Spider bridge",
+   "look": "the walking ground is a broad natural rock arch, its deck filling the bottom quarter from edge to edge; behind it a deep chasm with thick webs strung across it",
+   "curioTypes": [
+    "Barrier",
+    "Vermin",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hive mound",
+   "look": "the walking ground is the trampled earth before the mound; behind it a huge hive mound rising to the cave roof at the left side, its walls riddled with tunnels, smaller mounds along the back",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "The queen's web",
+   "look": "the walking ground is a ledge of stone; behind it a huge web stretched across the back of the cavern high above the floor, egg sacs and cocoons hung in it",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Vermin": "a nest of stinging or biting creatures: rats, ants, bats (the image model refuses rigged weapons, E-0398 v25)",
+  "Remedy": "a natural cure to eat or take where it grows: a honey cell, a healing moss (healing that is neither water, a rest nor a person)"
+ }
+}

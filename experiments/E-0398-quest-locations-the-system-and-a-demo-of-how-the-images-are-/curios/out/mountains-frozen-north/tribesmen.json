@@ -1,0 +1,362 @@
+{
+ "locationType": "Mountains / Frozen North",
+ "enemy": "Tribesmen",
+ "location": "The frost camp",
+ "curios": [
+  {
+   "name": "Coin-sewn parka",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a heavy hide parka on a frame of bone poles, silver and gold coins sewn in rows all over its front",
+   "opened": "the same hide parka on its frame with its rows of coins cut away, loose threads left hanging",
+   "skills": [
+    "Tailoring",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Box under a kayak",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "an upturned hide kayak resting on two bone trestles, the corner of a small sealed box showing under its hull",
+   "opened": "the same upturned kayak on its bone trestles, nothing underneath it",
+   "skills": [
+    "Crafting",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Hunter who lost the contest",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad hairy-chested man in fur trousers and boots sitting on a sled, his head bowed, a bloodied bandage round his upper arm",
+   "opened": "the same sled with a fur cloak and the bloodied bandage left on it, nobody there",
+   "skills": [
+    "Leadership",
+    "Negotiation",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Bone-carver at her tusk",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a short fur top that bares her midriff kneeling by a walrus tusk on a hide, carving it with a small bone scraper",
+   "opened": "the same curvy woman kneeling by the tusk with her wrists roped behind her and her ankles tied, a gag in her mouth, the scraper on the hide",
+   "skills": [
+    "Intimidation",
+    "Roguery",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Ice-bear pelt on a frame",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a huge white bear pelt laced onto a standing frame of bone poles to stretch, its head and claws still on",
+   "opened": "the same bone frame standing bare, cut laces hanging from its poles",
+   "skills": [
+    "Tailoring",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Meat cache under stones",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "medium",
+   "look": "a low heap of flat stones over a cache of frozen seal meat and blubber, a painted pole standing in the heap",
+   "opened": "the same heap of flat stones pulled open, the hollow under them empty, the pole fallen",
+   "skills": [
+    "Cooking",
+    "Survival",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Shaman's whalebone chest",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a small chest of carved whalebone panels bound in sinew, spirit masks carved on its sides, a shell charm tied to its lid",
+   "opened": "the same whalebone chest with its lid open and empty, the sinew bindings cut",
+   "skills": [
+    "Lore",
+    "Spirit",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Snow dome with an oil lamp",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "large",
+   "look": "a small dome shelter of snow blocks with a low doorway, a glowing stone oil lamp and thick furs inside it",
+   "opened": "the same snow dome with its lamp out and the furs rumpled, the doorway dark",
+   "skills": [
+    "Survival",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Stack of cut ice blocks",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a tall stack of cut ice blocks for building, leaning to one side with a crack through the bottom block",
+   "opened": "the same ice blocks toppled into a low jumble, cracked and still",
+   "skills": [
+    "Athletics",
+    "Mining",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Whale-skin war drum",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "War cry",
+   "form": "object",
+   "size": "large",
+   "look": "a huge round drum of stretched whale skin on a frame of great bones, painted with red rings, two bone beaters on top",
+   "opened": "the same whale-skin drum on its bone frame, its beaters lying on the ground before it",
+   "skills": [
+    "Artistry",
+    "Leadership",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Leaking blubber barrel",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "medium",
+   "look": "a hide-wrapped barrel of rancid yellow blubber leaking down its side, a cloud of flies, gull feathers stuck in the mess",
+   "opened": "the same barrel lidded and lashed shut, the leak plugged with moss",
+   "skills": [
+    "Cooking",
+    "Doctor",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Wall of lashed sleds",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a row of sleds stood on end and lashed together with sinew into a wall, painted poles between them",
+   "opened": "the same sled wall with two sleds cut loose and laid flat, a gap through it",
+   "skills": [
+    "Athletics",
+    "Crafting",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Bear on a bone stake",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "large",
+   "look": "a big white bear lying chained to a bone stake, gnawing a bone, its small dark eyes watching",
+   "opened": "the same bone stake with the bear's chain lying slack, the bear asleep on its side beside it",
+   "skills": [
+    "Animal Handling",
+    "Ranged",
+    "Melee"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Ice field edge",
+   "look": "the walking ground is wind-packed snow on the sea ice; behind it the frost camp's first hide huts, great bones standing up as tent poles, sleds drawn up in a row",
+   "curioTypes": [
+    "Rockfall",
+    "Barrier",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fishing holes",
+   "look": "the walking ground is the bare grey sea ice; behind it round holes cut in the ice with bone racks of drying fish beside them, kayaks laid on trestles",
+   "curioTypes": [
+    "Lucky find",
+    "Storage",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hide-hut row",
+   "look": "the walking ground is a trodden snow lane between huts; behind it a row of round hide huts on frames of great bones, smoke rising from their tops, bone fetishes on the doors",
+   "curioTypes": [
+    "Hire",
+    "Rest spot",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bone-pole circle",
+   "look": "the walking ground is packed snow in a ring; behind it a circle of tall painted poles and mammoth bones, skulls on the pole tops, the huts beyond",
+   "curioTypes": [
+    "Cabinet",
+    "War cry",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Drum ground",
+   "look": "the walking ground is stamped snow; behind it a row of war drums on bone frames, painted poles hung with feathers, a great fire pit",
+   "curioTypes": [
+    "War cry",
+    "Hire",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sled lines",
+   "look": "the walking ground is churned snow; behind it long sleds loaded with hides, shaggy dogs curled on the snow at their stakes, harness hung on poles",
+   "curioTypes": [
+    "Barrier",
+    "Storage",
+    "Rockfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Butchering ice",
+   "look": "the walking ground is blood-stained ice; behind it a seal and a walrus laid out on the ice, hide frames stretched to dry, gulls on a bone heap",
+   "curioTypes": [
+    "Sickness",
+    "Harvest",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Painted-pole ridge",
+   "look": "the walking ground is a hard snow ridge above the camp; behind it painted poles in a line along the crest, the camp and the ice far below",
+   "curioTypes": [
+    "Cabinet",
+    "Barrier",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Seal rocks",
+   "look": "the walking ground is a flat shelf of dark rock at the ice edge; behind it a jumble of black rocks with seals lying on them, the open sea grey beyond",
+   "curioTypes": [
+    "Sickness",
+    "Stash",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Snow-house hollow",
+   "look": "the walking ground is a snowy hollow; behind it round snow houses with glowing doorways, a drying rack of furs between them",
+   "curioTypes": [
+    "Rest spot",
+    "Harvest",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Chieftain's longhall",
+   "look": "the walking ground is the fur-strewn floor of a long hall; behind it walls of hide over a ribcage of whale bones, a great fire in a stone hearth, a carved bone high seat at the right side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Whale-skeleton arch",
+   "look": "the walking ground is packed snow on the shore; behind it the huge arched ribs of a whale skeleton standing in the snow, painted poles and drums round it",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

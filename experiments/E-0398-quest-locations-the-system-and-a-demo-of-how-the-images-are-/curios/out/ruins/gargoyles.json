@@ -1,0 +1,381 @@
+{
+ "locationType": "Ruins",
+ "enemy": "Gargoyles",
+ "location": "The statue plaza",
+ "curios": [
+  {
+   "name": "Plaster cast with a glint",
+   "holds": [
+    "gold",
+    "item"
+   ],
+   "type": "Hidden treasure",
+   "form": "object",
+   "size": "medium",
+   "look": "a white plaster cast of a seated robed figure on a wooden pallet, a crack down its side with a glint of gold showing inside",
+   "opened": "the same plaster cast split open down its side, its hollow inside empty, white plaster dust on the pallet",
+   "skills": [
+    "Artistry",
+    "Crafting",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Box under a stone chess table",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a carved stone chess table on a thick pedestal with two stone stools, stone pieces knocked over on its board, a small iron box tucked under it",
+   "opened": "the same stone chess table and stools, nothing under it",
+   "skills": [
+    "Lore",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Woman in a stone shell",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "medium",
+   "look": "a woman in a plain linen shirt encased to the waist in a rough shell of grey stone, her shoulders and arms free, her head slumped forward and face hidden by her hair",
+   "opened": "the same stone shell cracked open and empty, grey rubble round it",
+   "skills": [
+    "Magic",
+    "Mining",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Sketch artist at his easel",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad-shouldered man in a paint-stained shirt open on a hairy chest, sitting on a stool at a wooden easel sketching, his back half turned",
+   "opened": "the same wooden easel with an unfinished charcoal sketch of a statue on it, the stool empty, nobody there",
+   "skills": [
+    "Negotiation",
+    "Artistry",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Living statue on a plinth",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a muscular bare-chested man painted all over in stone grey, in grey wraps, sitting perfectly still on a low empty plinth in the pose of a statue, eyes half closed",
+   "opened": "the same grey-painted man sitting on the low plinth with his wrists roped together in front of him",
+   "skills": [
+    "Artistry",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Black glass column drum",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a fallen drum section of a black volcanic-glass column lying on its side, its broken face glittering, carved wards round its rim",
+   "opened": "the same black column drum with a big wedge cut out of its broken face",
+   "skills": [
+    "Mining",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Toppled flower cart",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a wooden market flower cart tipped on its side, tin buckets of wilting white lilies, sacks of bulbs and bundles of seed spilled against it",
+   "opened": "the same flower cart set back on its wheels and emptied, one empty tin bucket on its bed",
+   "skills": [
+    "Nature",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Patron statue with offerings",
+   "holds": [
+    "item"
+   ],
+   "type": "Shrine",
+   "form": "object",
+   "size": "medium",
+   "look": "a weathered stone statue of a robed woman on a low plinth, wilted garlands and a silver locket on a chain left at her feet",
+   "opened": "the same robed statue on her plinth with the wilted garlands at her feet, the silver locket gone",
+   "skills": [
+    "Spirit",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Bench under an awning",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "large",
+   "look": "a curved marble bench with carved lion-paw ends, a faded canvas awning on two poles over it, cushions and a water jug set on the seat",
+   "opened": "the same curved marble bench with its cushions flattened and the water jug empty",
+   "skills": [
+    "Survival",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Stacked plinths",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a tall stack of three empty stone plinths set one on another, leaning hard, the top one hanging over the edge",
+   "opened": "the same plinths taken down and set side by side on the ground",
+   "skills": [
+    "Athletics",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Warrior statue with real bronze",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "large",
+   "look": "a stone warrior statue on a low base carrying a real bronze shield on its arm and a real bronze helm on its head, both green with age but whole",
+   "opened": "the same stone warrior statue with its bronze shield and helm taken off, bare stone showing",
+   "skills": [
+    "Smithing",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Cracked dust urn",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "medium",
+   "look": "a huge cracked stone urn brimming with fine grey stone dust, a thin cloud of dust drifting from the crack in its side",
+   "opened": "the same stone urn tipped over and empty, the grey dust damped down into a wet heap",
+   "skills": [
+    "Alchemy",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Wall of statue torsos",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "broken marble statue torsos stacked like sandbags into a wall as tall as a man, stone arms and heads jammed in the gaps",
+   "opened": "the same statue torsos rolled aside, a gap opened through the middle",
+   "skills": [
+    "Athletics",
+    "Mining",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Stone sitter with claws",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a grey stone statue of a hooded figure sitting on a stone bench, its stone fingers ending in long hooked claws, one eye-crack glinting",
+   "opened": "the same hooded stone figure on its bench broken off at the neck, its hooded head lying on the ground",
+   "skills": [
+    "Melee",
+    "Ranged",
+    "Lore"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Plaza of plinths",
+   "look": "the walking ground is a vast cracked flagstone plaza; behind it rows of empty plinths and a few toppled statues, carved wards on the plinths, a colonnade far behind",
+   "curioTypes": [
+    "Capture",
+    "Lurker",
+    "Rockfall",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Colonnade",
+   "look": "the walking ground is the paved walk of a long colonnade; behind it a row of tall columns, some cracked and leaning, statues set between them, stone rubble at their feet",
+   "curioTypes": [
+    "Lurker",
+    "Shrine",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sculptors' yard",
+   "look": "the walking ground is chip-strewn packed earth; behind it half-finished statues on wooden pallets, blocks of marble and a lean-to with tools hanging",
+   "curioTypes": [
+    "Hidden treasure",
+    "Harvest",
+    "Hire",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fountain court",
+   "look": "the walking ground is cracked paving round a fountain; behind it a dry fountain with a broken stone horse rearing in its middle and statues on its rim",
+   "curioTypes": [
+    "Rest spot",
+    "Save",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Avenue of heroes",
+   "look": "the walking ground is a broad paved avenue; behind it great statues of armoured heroes on tall plinths along both sides, several toppled with their heads at the road's edge",
+   "curioTypes": [
+    "Arms cache",
+    "Rockfall",
+    "Barrier",
+    "Shrine"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Broken triumphal arch",
+   "look": "the walking ground is a paved road through the footing of an arch; behind it the two piers of a huge triumphal arch with its top fallen, carved soldiers marching round the piers",
+   "curioTypes": [
+    "Barrier",
+    "Hire",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Statue garden",
+   "look": "the walking ground is a gravel garden path; behind it clipped yews gone wild with marble nymphs and urns among them, a domed garden pavilion at one side",
+   "curioTypes": [
+    "Storage",
+    "Rest spot",
+    "Lucky find",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Temple podium stair",
+   "look": "the walking ground is the broad lowest step of a temple podium; behind it the steps rising to a row of columns and an empty niche, guardian statues at the stair's sides",
+   "curioTypes": [
+    "Shrine",
+    "Arms cache",
+    "Foul air",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bronze-casters' yard",
+   "look": "the walking ground is scorched earth; behind it a brick furnace, clay moulds of statue limbs, and a bronze statue hung in a timber frame at one side",
+   "curioTypes": [
+    "Harvest",
+    "Hidden treasure",
+    "Rockfall",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Niche lane",
+   "look": "the walking ground is a narrow cobbled lane; behind it tall houses with statue niches in their fronts, the statues broken, rubble heaped in the doorways",
+   "curioTypes": [
+    "Foul air",
+    "Capture",
+    "Save",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Statue-crowned tower",
+   "look": "the walking ground is the flagstone court at the foot of a tower; behind it a tall round stone tower crowned with a ring of crouching statues, its door at one side, rubble heaped round its foot",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Hall of the stone kings",
+   "look": "the walking ground is the polished marble floor of a roofless hall; behind it rows of statues of kings along both walls, a cracked throne dais at one side, sky through the broken roof",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

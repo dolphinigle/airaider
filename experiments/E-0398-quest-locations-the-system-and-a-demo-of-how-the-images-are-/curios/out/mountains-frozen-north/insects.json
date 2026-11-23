@@ -1,0 +1,365 @@
+{
+ "locationType": "Mountains / Frozen North",
+ "enemy": "Insects",
+ "location": "The nest cliffs",
+ "curios": [
+  {
+   "name": "Coins in paper comb",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a knee-high chunk of grey paper nest comb lying on a rock, gold coins packed into its six-sided cells",
+   "opened": "the same chunk of paper comb broken open, its cells empty and torn",
+   "skills": [
+    "Nature",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Satchel in a husk",
+   "holds": [
+    "gold",
+    "item"
+   ],
+   "type": "Hidden treasure",
+   "form": "object",
+   "size": "large",
+   "look": "a huge empty insect husk lying on its back, legs folded, a leather satchel with a jewelled buckle stuck inside its split shell",
+   "opened": "the same huge husk on its back with its shell pried wider, empty inside",
+   "skills": [
+    "Survival",
+    "Alchemy",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Box bound in old silk",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a boulder draped in grey old web, a small sealed box bound in silk strands on its top",
+   "opened": "the same boulder with the silk cut away, the box gone, cut strands hanging",
+   "skills": [
+    "Nature",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Climber stuck in resin",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad muscular bare-chested man sitting stuck to the waist in a hardened lump of golden resin, his arms free, his head hanging",
+   "opened": "the same lump of golden resin with a hollow broken into it, empty, a cut-off boot inside",
+   "skills": [
+    "Alchemy",
+    "Mining",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Wasp-keeper with a smoke pot",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a cropped leather vest and a wide hat with a veil over her face, kneeling by a clay smoke pot",
+   "opened": "the same curvy woman sitting by her smoke pot tied hand and foot with rope, a gag under her veil",
+   "skills": [
+    "Animal Handling",
+    "Roguery",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Giant mandibles",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a pair of huge glossy black mandibles still on a cracked insect head lying on rocks",
+   "opened": "the same cracked insect head on the rocks with its mandibles sawn off",
+   "skills": [
+    "Crafting",
+    "Smithing",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Wax-sealed honey pots",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "medium",
+   "look": "a cluster of big clay pots of dark honey sealed with yellow wax, stacked in a woven basket frame",
+   "opened": "the same basket frame with only one cracked pot left in it",
+   "skills": [
+    "Cooking",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Pine-smoke fire",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "medium",
+   "look": "a ring of stones round a smoky fire of green pine boughs, a fur and a waterskin beside it",
+   "opened": "the same stone ring with the fire burned out, the fur rolled up and the waterskin empty",
+   "skills": [
+    "Survival",
+    "Nature",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Fallen paper nest",
+   "holds": [
+    "injure"
+   ],
+   "type": "Vermin",
+   "form": "object",
+   "size": "large",
+   "look": "a huge broken grey paper nest lying on the ground, giant wasps crawling over it",
+   "opened": "the same broken paper nest lying quiet and empty, a few dead wasps by it",
+   "skills": [
+    "Animal Handling",
+    "Alchemy",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Venom pot and arrows",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a clay pot of yellow wasp venom on a flat rock, a bundle of arrows standing in it",
+   "opened": "the same clay pot on its flat rock with the arrows gone, only yellow stains left",
+   "skills": [
+    "Alchemy",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Pheromone comb",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "medium",
+   "look": "a dripping slab of orange comb on a rock, a sticky orange haze over it",
+   "opened": "the same rock with the slab of comb scraped off, a sticky stain left",
+   "skills": [
+    "Alchemy",
+    "Animal Handling",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Wall of nest paper",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a wall of layered grey nest paper as tall as a man, built up between two boulders",
+   "opened": "the same wall of nest paper with a big hole torn through its middle",
+   "skills": [
+    "Melee",
+    "Alchemy",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Mantis on a rock",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "large",
+   "look": "a giant pale mantis standing still on a boulder, its spiked forelegs folded, frost on its back",
+   "opened": "the same boulder bare, a cracked pale foreleg lying beside it",
+   "skills": [
+    "Ranged",
+    "Nature",
+    "Melee"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Cliff path",
+   "look": "the walking ground is a narrow rock path along the cliff; behind it the cliff face hung with grey paper nests the size of houses, wasps drifting round them",
+   "curioTypes": [
+    "Vermin",
+    "Lurker",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Under the nests",
+   "look": "the walking ground is gravel strewn with paper scraps; behind it giant grey paper nests clinging to the overhang above, shed husks heaped at the cliff foot",
+   "curioTypes": [
+    "Vermin",
+    "Hidden treasure",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Burrow slope",
+   "look": "the walking ground is a path across a slope of loose earth; behind it the slope riddled with round burrows, husks at their mouths",
+   "curioTypes": [
+    "Lurker",
+    "Barrier",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Husk field",
+   "look": "the walking ground is grey shale; behind it a field of huge empty insect husks lying among the rocks, wing shards glinting",
+   "curioTypes": [
+    "Hidden treasure",
+    "Harvest",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Webbed gully",
+   "look": "the walking ground is the stony floor of a gully; behind it webs strung from rock to rock, wrapped bundles hanging in them",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Egg-sac hollow",
+   "look": "the walking ground is a sticky rock floor; behind it clusters of pale egg sacs stuck to the rock walls, a warm haze in the air",
+   "curioTypes": [
+    "Foul air",
+    "Rescue",
+    "Vermin"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Smoke-fire camp",
+   "look": "the walking ground is a ledge of flat rock; behind it a hunters' camp of a hide shelter and smoke fires, nets and racks of drying wings",
+   "curioTypes": [
+    "Rest spot",
+    "Capture",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Honey rocks",
+   "look": "the walking ground is warm rock; behind it boulders crusted with old comb and honey, broken nest paper and buzzing gaps in the rock",
+   "curioTypes": [
+    "Storage",
+    "Stash",
+    "Rest spot"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Collapsed nest heap",
+   "look": "the walking ground is a slope of grey paper scraps; behind it a huge collapsed nest heaped against the cliff, its inner combs showing",
+   "curioTypes": [
+    "Rescue",
+    "Storage",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cliff stair",
+   "look": "the walking ground is a landing of a rough stair; behind it steps cut in the cliff climbing between nests, a rope rail on iron pins",
+   "curioTypes": [
+    "Arms cache",
+    "Barrier",
+    "Rest spot"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hive mound",
+   "look": "the walking ground is packed earth before a mound; behind it a huge earthen hive mound riddled with tunnels, paper walls built over it, insects crawling on its slopes",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Queen's chamber",
+   "look": "the walking ground is the floor of a great hollow inside the hive; behind it walls of paper comb rising high, egg sacs in rows, a dim amber light",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Vermin": "a nest or heap of stinging or biting creatures: hornets, rats, bats (the image model refuses rigged weapons, E-0398 v25)"
+ }
+}

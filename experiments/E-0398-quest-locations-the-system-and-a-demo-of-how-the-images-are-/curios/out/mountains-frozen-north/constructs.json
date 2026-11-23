@@ -1,0 +1,364 @@
+{
+ "locationType": "Mountains / Frozen North",
+ "enemy": "Constructs",
+ "location": "The sealed gate",
+ "curios": [
+  {
+   "name": "Coin hopper on iron feet",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a squat brass coin hopper on clawed iron feet, a coin slot on top and a hand crank on its side, gold coins glinting behind a small round glass window",
+   "opened": "the same brass hopper with its side panel unscrewed and hanging open, the glass window empty",
+   "skills": [
+    "Crafting",
+    "Roguery",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Dial safe",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Treasure room",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high iron safe with a round brass dial door, small gears showing through a grille on its side, scorch marks on its top",
+   "opened": "the same iron safe with its round dial door swung wide open, empty inside",
+   "skills": [
+    "Crafting",
+    "Lore",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Engineer in a brass hand",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "large",
+   "look": "a huge detached brass guardian hand lying palm up on the floor, its fingers closed like a cage round a sitting muscular bare-chested man, face hidden by his arms",
+   "opened": "the same huge brass hand with its fingers pried open and bent back, nobody inside",
+   "skills": [
+    "Smithing",
+    "Athletics",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Gatekeeper with an oil can",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a leather apron over a low-cut shirt, hair tied up in a scarf, kneeling by the knee of a broken brass automaton with a long-spouted oil can",
+   "opened": "the same curvy woman sitting by the broken automaton with her wrists and ankles roped, a cloth gag in her mouth, the oil can on its side",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Cracked furnace heart",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a round riveted brass boiler the size of a barrel, split open down one side, a glowing orange crystal core inside it",
+   "opened": "the same split brass boiler with the hollow inside empty and dark, the core gone",
+   "skills": [
+    "Smithing",
+    "Magic",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Coal tubs on a rail cart",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a small four-wheeled iron rail cart with two tubs heaped with coal and a coil of copper pipe on it",
+   "opened": "the same rail cart with its two tubs empty and a few lumps of coal on its bed",
+   "skills": [
+    "Mining",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Clockmaker's tool chest",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall red-lacquered tool chest on legs with many small brass-handled drawers, fine instruments and a jewelled key on top",
+   "opened": "the same red tool chest with its drawers pulled out and empty, the jewelled key gone from its top",
+   "skills": [
+    "Crafting",
+    "Lore",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Steam-warmed cistern",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a riveted copper tank of warm clear water on legs, a steam pipe curling into it, a tin ladle hanging on its rim",
+   "opened": "the same copper tank with only a little water left in its bottom, the ladle lying on the floor",
+   "skills": [
+    "Survival",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Scalding vent stand",
+   "holds": [
+    "injure"
+   ],
+   "type": "Exposure",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high brass pipe stand with a big pressure valve and a cracked vent puffing white steam, scorch marks round its base",
+   "opened": "the same brass pipe stand with its valve wrenched shut, cold and quiet, a rag tied round the crack",
+   "skills": [
+    "Crafting",
+    "Alchemy",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Armour plates on a trestle",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "brass and steel armour plates laid out on a wooden trestle, leather straps, rivets in a tin and a mallet beside them",
+   "opened": "the same wooden trestle with only a few dented plates left on it, straps hanging off its edge",
+   "skills": [
+    "Smithing",
+    "Crafting",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Choking smelter flue",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "medium",
+   "look": "a short squat brick flue with a cracked iron hood, thick grey smoke curling out of the crack and its open mouth",
+   "opened": "the same brick flue with a wet sack stuffed in its mouth and the crack plugged, no smoke",
+   "skills": [
+    "Alchemy",
+    "Crafting",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Gear-locked pillar",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a tall stone pillar set with three big brass gear wheels and a long iron lever, a thick iron bolt across its face",
+   "opened": "the same stone pillar with its gears turned and the iron bolt drawn back, the lever pulled down",
+   "skills": [
+    "Crafting",
+    "Lore",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Guardian with one lit eye",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "large",
+   "look": "a tall brass automaton standing still on a square plinth, one glass eye lit red, steam leaking from its joints, its heavy fists folded",
+   "opened": "the same brass automaton slumped on its plinth, its glass eye dark and cracked, its chest panel open",
+   "skills": [
+    "Crafting",
+    "Magic",
+    "Melee"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Approach road",
+   "look": "the walking ground is a paved mountain road under snow; behind it the cliff rising sheer with steam pipes running up it, broken automatons fallen at the roadside",
+   "curioTypes": [
+    "Barrier",
+    "Exposure",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Gate terrace",
+   "look": "the walking ground is the broad stone terrace before the door; behind it the great mountain door of bronze and stone set in the cliff, two huge brass guardians standing at its sides, open stone at the back",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Pipe gallery",
+   "look": "the walking ground is an iron grate walkway; behind it a wall of copper and brass steam pipes with valves and gauges, steam leaking from joints, scorch marks on the rock",
+   "curioTypes": [
+    "Exposure",
+    "Foul air",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Guardian rows",
+   "look": "the walking ground is the flagstone floor of a hall; behind it rows of tall dormant brass guardians in alcoves, some broken and toppled, gears scattered",
+   "curioTypes": [
+    "Lurker",
+    "Arms cache",
+    "Treasure room"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Slag heaps",
+   "look": "the walking ground is crunching black slag; behind it heaps of slag and broken castings, a cooling channel, the cliff black with soot",
+   "curioTypes": [
+    "Harvest",
+    "Storage",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Rail siding",
+   "look": "the walking ground is the gravel bed beside an iron rail track; behind it a rail line running into a tunnel in the rock, a turntable and parked carts",
+   "curioTypes": [
+    "Storage",
+    "Rescue",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Workshop alcove",
+   "look": "the walking ground is the oily plank floor of a workshop; behind it workbenches with half-built automaton limbs, tools on racks, a lamp on a chain",
+   "curioTypes": [
+    "Cabinet",
+    "Capture",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Steam vents",
+   "look": "the walking ground is wet black rock; behind it steam rising from vents in the mountain rock, copper pipes drawing it off, frost and steam meeting",
+   "curioTypes": [
+    "Exposure",
+    "Spring",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Gear hall",
+   "look": "the walking ground is an iron floor plate; behind it great brass gear wheels set into the rock wall, chains and counterweights hanging, one huge gear stopped",
+   "curioTypes": [
+    "Barrier",
+    "Treasure room",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cistern room",
+   "look": "the walking ground is the stone rim of a cistern; behind it a large square tank of water with copper pipes feeding it, a pump wheel at one side",
+   "curioTypes": [
+    "Spring",
+    "Capture",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Mountain stair",
+   "look": "the walking ground is a broad landing of a stone stair; behind it the stair zigzagging up the cliff to the door, a broken automaton fallen on the steps, snow on the rails",
+   "curioTypes": [
+    "Foul air",
+    "Stash",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Clockwork foundry",
+   "look": "the walking ground is the scorched stone floor of a foundry; behind it a great furnace with a glowing mouth, crucibles on chains, moulds and half-cast brass bodies, steam pipes along the walls",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

@@ -1,0 +1,364 @@
+{
+ "locationType": "Caves / Undercity",
+ "enemy": "Greenskins",
+ "location": "The warrens",
+ "curios": [
+  {
+   "name": "Boss's plunder sack",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "a fat stitched leather sack bulging with coins, chained to a squat stump studded with iron spikes, a goblin skull nailed on top of the stump",
+   "opened": "the same spiked stump with the chain cut, the leather sack slit open and lying empty at its foot",
+   "skills": [
+    "Roguery",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Coffer in the mushroom bed",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a low raised bed of dark soil boxed in with rough planks, crowded with pale fat mushrooms, the corner of a small sealed iron-bound coffer sticking up among the stalks",
+   "opened": "the same plank-boxed mushroom bed with a fresh hole dug among the stalks, the coffer gone, a few broken caps beside the hole",
+   "skills": [
+    "Nature",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Miner in the dig pen",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "large",
+   "look": "a muscular bare-chested man with a hairy chest, smeared with dirt, sitting slumped inside a low pen of lashed sticks and bones, an iron collar on his neck chained to a stake, his head hung and face hidden by sweat-matted hair",
+   "opened": "the same pen of lashed sticks and bones with its gate pulled open, the iron collar lying open at the end of its chain, nobody there",
+   "skills": [
+    "Smithing",
+    "Doctor",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Turncoat slave-driver",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a fur-trimmed hide vest with a bare midriff asleep sitting on an upturned crate, her head tipped back against a sack, eyes closed, mouth open in a snore, a ring of iron keys and a tally stick in her lap, a tipped grog mug at her feet",
+   "opened": "the same woman now awake, sitting on the upturned crate bound hand and foot with rope, a cloth gag in her mouth, glaring, the keys and tally stick on the ground beside her",
+   "skills": [
+    "Intimidation",
+    "Melee",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Troll-skull totem",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a tall pole planted in a cairn of stones, topped with a huge horned troll skull, torn red rags and strings of small bones tied under it",
+   "opened": "the same pole in its cairn of stones with the troll skull gone from its top, the torn red rags and bone strings still tied on",
+   "skills": [
+    "Spirit",
+    "Crafting",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Hides on a bone sledge",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a low sledge of lashed long bones heaped with rolled raw hides and bundled furs, tied down with sinew cords",
+   "opened": "the same bone sledge emptied, its sinew cords cut and trailing, a few tufts of fur on its runners",
+   "skills": [
+    "Tailoring",
+    "Athletics",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Shaman's hide trunk",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "small",
+   "look": "a squat wooden trunk covered in stitched hide and painted with red handprints, bundles of feathers and small bone charms tied to its lid, its lid sewn shut with thong",
+   "opened": "the same hide-covered trunk with the thong stitches cut and the lid thrown open, empty inside, a loose feather on its rim",
+   "skills": [
+    "Lore",
+    "Magic",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Mushroom-stump bed",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "medium",
+   "look": "a hollowed-out stump of a giant mushroom as high as a waist, heaped inside with soft furs and dry straw, a stone jug of water beside it",
+   "opened": "the same hollow mushroom stump with its furs flattened and pushed aside, the stone jug tipped over and empty",
+   "skills": [
+    "Survival",
+    "Nature",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Propped rock pile",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a tottering pile of loose grey boulders held back by a crude frame of lashed timbers, the timbers bowed and cracked, pebbles trickling from the gaps",
+   "opened": "the same frame of lashed timbers lying flat, the boulders rolled down into a low harmless heap in front of it",
+   "skills": [
+    "Mining",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Hollow-log war drum",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "War cry",
+   "form": "object",
+   "size": "medium",
+   "look": "a huge war drum made from a hollow log standing on end, a hide head stretched over its top with sinew pegs, two bone beaters resting on it, a torn red banner on a short pole lashed to its side",
+   "opened": "the same hollow-log drum with its hide head slack and split from beating, the bone beaters lying on the ground beside it",
+   "skills": [
+    "Artistry",
+    "Leadership",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Frothing grog vat",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "large",
+   "look": "a big open wooden vat on stubby legs brimming with thick frothing green-brown brew, scummy fungus floating on top, sour green fumes rising off it",
+   "opened": "the same wooden vat knocked off its legs onto its side, drained, a dark stain at its mouth and no fumes",
+   "skills": [
+    "Alchemy",
+    "Cooking",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Sewn hide gate",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a tall gate frame of lashed huge bones, a heavy curtain of stitched hides filling it, sewn shut down the middle with thick sinew, a skull hung at its top",
+   "opened": "the same bone frame with the hide curtain cut down the middle and dragged aside, a clear gap through it",
+   "skills": [
+    "Tailoring",
+    "Melee",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Barrel with eyes",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a big lidded barrel standing on end, its lid lifted a crack, two yellow eyes glinting in the dark gap and long knobbly green fingers curled over the rim",
+   "opened": "the same barrel with its lid hammered shut with a crude iron spike, quiet",
+   "skills": [
+    "Survival",
+    "Ranged",
+    "Animal Handling"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Tunnel mouth",
+   "look": "the walking ground is trodden dirt at the warren entrance; behind it a low earthen tunnel mouth shored with crooked timbers, a skull totem planted beside it, grey daylight falling in at the left side",
+   "curioTypes": [
+    "Barrier",
+    "Rockfall",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Mushroom beds",
+   "look": "the walking ground is a dirt path between the beds; behind it rows of raised soil beds crowded with pale fat mushrooms, a low earthen roof held up on crooked posts",
+   "curioTypes": [
+    "Lucky find",
+    "Rest spot",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Rope bridge over the pit",
+   "look": "the walking ground is the broad plank deck of a rope bridge, filling the whole bottom quarter from edge to edge; behind its rope rail a deep dark pit drops away, the far earthen wall of the pit hung with rope ladders",
+   "curioTypes": [
+    "Rockfall",
+    "Lurker",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Dig face",
+   "look": "the walking ground is broken rubble over packed earth; behind it a raw tunnel face hacked with picks, wicker baskets of spoil and crude ladders leaning against it",
+   "curioTypes": [
+    "Rescue",
+    "Rockfall",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Slave pens",
+   "look": "the walking ground is muddy trampled earth; behind it a row of low pens of lashed sticks and bones against the tunnel wall, a torch burning in a bracket between them",
+   "curioTypes": [
+    "Rescue",
+    "Capture",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Grog den",
+   "look": "the walking ground is a sticky earthen floor; behind it overturned barrels and a long plank table on trestles, hide tents pitched along the cave walls, a fire pit glowing at one side",
+   "curioTypes": [
+    "Capture",
+    "Rest spot",
+    "Foul air",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Totem hollow",
+   "look": "the walking ground is a round floor of packed earth; behind it a domed cave ringed with skull totems on poles, torn red banners hanging between them",
+   "curioTypes": [
+    "Harvest",
+    "War cry",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Shaman's burrow",
+   "look": "the walking ground is a worn dirt floor; behind it a low burrow hung with bones, bundles of dried herbs and feathers, a small smoking fire at the back",
+   "curioTypes": [
+    "Cabinet",
+    "Stash",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Muster cave",
+   "look": "the walking ground is a wide trampled floor; behind it a high cave hung with torn red banners, racks of crude spears against the walls and spiked logs stacked at one side",
+   "curioTypes": [
+    "War cry",
+    "Storage",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hide tents",
+   "look": "the walking ground is beaten earth; behind it a cluster of patched hide tents under the low cave roof, cooking smoke curling from one tent flap",
+   "curioTypes": [
+    "Storage",
+    "Stash",
+    "Lucky find",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "War camp",
+   "look": "the walking ground is trampled earth before the palisade; behind it a spiked log palisade across a great cavern, its gate standing open, hide tents and skull totems inside, torches on the palisade posts",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Pit arena",
+   "look": "the walking ground is the sandy floor of a sunken fighting pit; behind it the pit's earthen wall ringed with spiked logs, a crude throne of bones on a ledge at the left side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ]
+}

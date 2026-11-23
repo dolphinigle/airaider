@@ -1,0 +1,364 @@
+{
+ "locationType": "Mountains / Frozen North",
+ "enemy": "Mermen",
+ "location": "The frozen fjord",
+ "curios": [
+  {
+   "name": "Anchor with a coin net",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "large",
+   "look": "a big rusted ship's anchor lying on the ice, a net bag bulging with gold coins knotted to its ring, frozen kelp on its flukes",
+   "opened": "the same rusted anchor on the ice with the net bag cut open and hanging empty from its ring",
+   "skills": [
+    "Smithing",
+    "Athletics",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Box under a stove-in rowboat",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "a small wrecked rowboat frozen into a slab of sea ice, its hull stove in, a sealed box wedged under its seat",
+   "opened": "the same wrecked rowboat in its slab of ice with nothing under its seat",
+   "skills": [
+    "Crafting",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Sealer chained to a buoy",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a fur-lined sealskin top and a bare midriff kneeling on the ice, her wrists chained to a big iron buoy, her wet hair over her face",
+   "opened": "the same big iron buoy on the ice with its chain broken and lying open, nobody there",
+   "skills": [
+    "Smithing",
+    "Roguery",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Net-mender on a crate",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad hairy-chested man in an open oilskin coat sitting on a fish crate, mending a heap of net across his knees, shell charms on a cord round his neck",
+   "opened": "the same broad man sitting on the fish crate with his wrists tied behind him and his ankles roped, a gag in his mouth, the net heaped at his feet",
+   "skills": [
+    "Intimidation",
+    "Negotiation",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Narwhal tusk on ice blocks",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a long spiral ivory narwhal tusk lying across two blocks of sea ice",
+   "opened": "the same two blocks of sea ice with the tusk gone, a groove melted where it lay",
+   "skills": [
+    "Crafting",
+    "Artistry",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Whale-oil kegs and cod",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a stack of tarred kegs of whale oil and a heap of frozen gutted cod on a tarp",
+   "opened": "the same tarp with only a single keg and a few cod left on it",
+   "skills": [
+    "Cooking",
+    "Athletics",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Pearl-hung whale skull",
+   "holds": [
+    "item"
+   ],
+   "type": "Shrine",
+   "form": "object",
+   "size": "large",
+   "look": "a big whale skull lying on the ice hung with strings of pearls and shells, a small silver flask set in its eye socket",
+   "opened": "the same whale skull with its pearl strings cut, the eye socket empty",
+   "skills": [
+    "Spirit",
+    "Lore",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Stove under a sail awning",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "large",
+   "look": "an iron stove with a glowing door under a slanting sailcloth awning on two oars, a bench of fish crates beside it",
+   "opened": "the same stove cold under its sail awning, the fish-crate bench pushed over",
+   "skills": [
+    "Cooking",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Net on an oar frame",
+   "holds": [
+    "injure"
+   ],
+   "type": "Trap",
+   "form": "object",
+   "size": "large",
+   "look": "a big net weighted with iron sinkers hanging gathered on a tall frame of lashed oars, a trip line looped at its foot",
+   "opened": "the same oar frame with the net lying heaped on the ice under it, its sinkers in a pile",
+   "skills": [
+    "Roguery",
+    "Tailoring",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Whaler's harpoon stand",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "large",
+   "look": "a driftwood rack of whaling harpoons and coiled lines, a whetstone hanging on a cord",
+   "opened": "the same driftwood rack with only two harpoons left on it, the lines gone",
+   "skills": [
+    "Ranged",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Rotting tide basin",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "medium",
+   "look": "a big stone basin of black tide water, rotting fish and green slime in it, a shell totem on its rim",
+   "opened": "the same stone basin tipped and emptied, its rotten fish scraped out",
+   "skills": [
+    "Doctor",
+    "Nature",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Wreck in the ice slabs",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a broken fishing boat on its side frozen into a heap of upended ice slabs, its mast snapped",
+   "opened": "the same wreck with its hull hacked apart down the middle, a way through the ice slabs",
+   "skills": [
+    "Athletics",
+    "Crafting",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Shape under the sealskins",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a hulking shape under a heap of sealskins on the ice, one webbed and scaly hand showing at its edge",
+   "opened": "the same heap of sealskins thrown back flat, nothing under them but a wet patch",
+   "skills": [
+    "Ranged",
+    "Melee",
+    "Animal Handling"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Fjord shore",
+   "look": "the walking ground is the shingle of the fjord shore; behind it the frozen fjord stretching away between steep black cliffs, wrecked boats frozen into the ice",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ice holes",
+   "look": "the walking ground is the bare grey sea ice; behind it round holes cut in the ice, open black water in them, nets and shell totems on stakes beside them",
+   "curioTypes": [
+    "Trap",
+    "Lurker",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Net racks",
+   "look": "the walking ground is packed snow on the shore; behind it long racks of nets hung to dry, floats and lines, a fisher's hut at one side",
+   "curioTypes": [
+    "Trap",
+    "Capture",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Boat wrecks",
+   "look": "the walking ground is ice by the shore; behind it the ribs of wrecked boats sticking out of the ice, a broken mast leaning, gulls on the ribs",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Seal rocks",
+   "look": "the walking ground is a flat shelf of black rock; behind it black rocks crusted with ice, tide pools frozen at their edges, shells heaped",
+   "curioTypes": [
+    "Harvest",
+    "Sickness",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sea cliffs",
+   "look": "the walking ground is a ledge at the foot of the cliff; behind it a black sea cliff hung with icicles, shell totems in its cracks, the fjord below",
+   "curioTypes": [
+    "Rescue",
+    "Shrine",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fishers' huts",
+   "look": "the walking ground is a trodden snow lane; behind it turf-roofed fisher huts half buried in snow, fish drying on lines, boats drawn up on the snow",
+   "curioTypes": [
+    "Rest spot",
+    "Storage",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Pressure ridges",
+   "look": "the walking ground is a flat lane of ice; behind it tilted slabs of sea ice piled into ridges, the dark open water beyond them",
+   "curioTypes": [
+    "Barrier",
+    "Trap",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Frozen waterfall",
+   "look": "the walking ground is the ice of a cove; behind it a great waterfall frozen into blue columns down the cliff, shells hung on cords at its foot",
+   "curioTypes": [
+    "Rest spot",
+    "Rescue",
+    "Shrine"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Totem ice",
+   "look": "the walking ground is snow on the ice; behind it a ring of shell totems and whale bones standing in the ice, a hole cut at its centre",
+   "curioTypes": [
+    "Shrine",
+    "Sickness",
+    "Arms cache",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tide grotto",
+   "look": "the walking ground is wet rock in a sea cave; behind it a grotto of ice and black rock, tide water lapping in from the dark, nets and shells on the walls",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Coral shrine",
+   "look": "the walking ground is the rim of a cave pool; behind it a shrine of red coral and shells built against the rock, kelp hanging, a pale glow in the water",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

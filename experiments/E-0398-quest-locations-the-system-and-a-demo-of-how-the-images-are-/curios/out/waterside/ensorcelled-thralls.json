@@ -1,0 +1,359 @@
+{
+ "locationType": "Waterside",
+ "enemy": "Ensorcelled thralls",
+ "location": "The river barges",
+ "curios": [
+  {
+   "name": "Purse in a hawser coil",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "a big coil of thick tarred hawser rope on the planks, a fat leather purse of coins tucked down in its middle, dark threads wound round the top turns",
+   "opened": "the same coil of hawser rope with its middle pulled apart, empty",
+   "skills": [
+    "Roguery",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Box on a towpath barrow",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden towpath barrow left standing on its legs, a small sealed iron-cornered box in it under a rolled oilcloth",
+   "opened": "the same towpath barrow with only the rolled oilcloth left in it",
+   "skills": [
+    "Roguery",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Barge-girl in dark threads",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit woman in a sweat-damp shirt knotted at the midriff sitting on a cargo bale, wrists and ankles wound with glowing threads of dark light, head bowed and hair over her face",
+   "opened": "the same cargo bale with cut threads of dark light lying slack and dim across it, nobody there",
+   "skills": [
+    "Magic",
+    "Spirit",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Bargemaster at the tiller",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a big, hairy-chested bargemaster in an open waistcoat standing with one hand on a tiller bar fixed to a short post, eyes glazed and staring, dark threads trailing from his fingers",
+   "opened": "the same man sitting at the foot of the tiller post, tied to it hand and foot with rope, a cloth gag in his mouth, his eyes clear and angry",
+   "skills": [
+    "Intimidation",
+    "Melee",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Sigil-burned hatch cover",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a square barge hatch cover of heavy planks leaning on a crate, a strange sigil burned deep into it and glowing with dark light",
+   "opened": "the same plank hatch cover with the sigil cut out of it, a square hole in the middle",
+   "skills": [
+    "Magic",
+    "Crafting",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Wool bales and wine crates",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a pallet stacked with fat wool bales in sacking and wooden crates of wine bottles in straw, a cargo net over it all",
+   "opened": "the same pallet with the cargo net thrown back and only one wool bale left",
+   "skills": [
+    "Negotiation",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Lantern of the stranger",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "small",
+   "look": "an iron ship's lantern with a locked glass door standing on a barrel head, a cold dark-violet light trapped inside it",
+   "opened": "the same iron lantern on the barrel head with its glass door open and nothing inside",
+   "skills": [
+    "Magic",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Towpath tea stall",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "large",
+   "look": "a little wooden stall on cart wheels with a striped awning, a big kettle steaming on a brazier, tin cups and a plate of buns on its counter, a bench in front",
+   "opened": "the same tea stall with the brazier gone cold, the kettle and cups empty, crumbs on the plate",
+   "skills": [
+    "Cooking",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Overloaded cargo derrick",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a wooden derrick crane on a squat timber base, a net heavy with barrels hanging from its short arm, its rope frayed thin",
+   "opened": "the same derrick with its net of barrels lowered to rest on the ground, the frayed rope tied off",
+   "skills": [
+    "Crafting",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Bundle of iron-shod poles",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a tied bundle of long iron-shod barge poles and boathooks standing in a barrel, a pot of grease and a whetstone beside it",
+   "opened": "the same barrel with only two poles left standing in it",
+   "skills": [
+    "Melee",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Sigil rowing drum",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "medium",
+   "look": "a bargemen's rowing drum on a short wooden stand, its skin painted with a strange sigil, dark threads trailing from its rim to nothing",
+   "opened": "the same rowing drum with its skin slit open and the threads cut, silent",
+   "skills": [
+    "Spirit",
+    "Artistry",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Thread-webbed bollards",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "two fat iron bollards a little apart, a dense web of glowing dark-light threads strung between them, a stranger's sigil hanging in its middle",
+   "opened": "the same two iron bollards with the web cut away, a few dim threads hanging from them",
+   "skills": [
+    "Magic",
+    "Tailoring",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Hooded poler at the rail",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "person",
+   "size": "medium",
+   "look": "a tall, curvy woman in a dark hooded cloak standing very still by a short length of rail, a long barge pole planted upright beside her, hood down over her face, dark threads at her fingertips",
+   "opened": "the same length of rail with the barge pole leaning on it and the dark cloak dropped at its foot, nobody there",
+   "skills": [
+    "Ranged",
+    "Spirit",
+    "Intimidation"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Towpath",
+   "look": "the walking ground is a gravel towpath; behind it the wide brown water with a line of barges poled in step, willows on the far bank",
+   "curioTypes": [
+    "Lucky find",
+    "Rest spot",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Barge deck",
+   "look": "the walking ground is the broad deck of a moored barge, filling the bottom quarter from edge to edge; behind it its low cabin roof and stacked cargo, the next barge moored beyond",
+   "curioTypes": [
+    "Storage",
+    "Lurker",
+    "Curse"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Canal lock",
+   "look": "the walking ground is the stone edge of a canal lock, filling the bottom quarter from edge to edge; behind it the lock's heavy wooden gates with balance beams, the lock-keeper's empty hut",
+   "curioTypes": [
+    "Barrier",
+    "Rockfall",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Wharf",
+   "look": "the walking ground is the plank wharf, filling the bottom quarter from edge to edge; behind it warehouses with hoist doors, bales and barrels lined up untouched",
+   "curioTypes": [
+    "Storage",
+    "Rockfall",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Deserted guard post",
+   "look": "the walking ground is a cobbled quay; behind it a deserted guard post with empty armour standing at its door, a pike rack and a cold brazier",
+   "curioTypes": [
+    "Arms cache",
+    "Lurker",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ferry landing",
+   "look": "the walking ground is a timber ferry landing, filling the bottom quarter from edge to edge; behind it a flat ferry moored by a thick rope, the far bank low in haze",
+   "curioTypes": [
+    "Rescue",
+    "Lucky find",
+    "Rest spot"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bargemen's inn",
+   "look": "the walking ground is the flagstone floor of a waterside inn; behind it a bar with full tankards left standing, a window onto barges passing, dark threads strung across the rafters",
+   "curioTypes": [
+    "Rest spot",
+    "Stash",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Barge cabin",
+   "look": "the walking ground is the plank floor of a barge cabin; behind it a low curved ceiling, bunks with untouched blankets, a small round window",
+   "curioTypes": [
+    "Cabinet",
+    "Rescue",
+    "Curse"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Reed bank",
+   "look": "the walking ground is a muddy bank path; behind it reeds and a barge run aground in them, its hold open, poles left standing in the mud",
+   "curioTypes": [
+    "Harvest",
+    "Lurker",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Arched bridge",
+   "look": "the walking ground is the stone deck of an arched bridge, filling the bottom quarter from edge to edge; behind its parapet the water with barges passing under, threads of dark light trailing from the arch",
+   "curioTypes": [
+    "Harvest",
+    "Arms cache",
+    "Curse"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Flagship barge",
+   "look": "the walking ground is the long deck of the largest barge, filling the bottom quarter from edge to edge; behind it a raised stern cabin at the left side, a canopy of dark cloth at the right side, poles standing upright along the rail",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Puppet-master's hall",
+   "look": "the walking ground is the polished floor of a long hall; behind it tall windows onto the water, dark threads strung from a high gallery down to the floor at both sides, rows of still figures along the walls",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

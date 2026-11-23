@@ -1,0 +1,359 @@
+{
+ "locationType": "Mountains / Frozen North",
+ "enemy": "Unknown",
+ "location": "The empty pass",
+ "curios": [
+  {
+   "name": "Coin pouch on a staff",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a walking staff stuck upright in the snow, a heavy coin pouch tied to its top",
+   "opened": "the same walking staff with its cord cut, the pouch gone",
+   "skills": [
+    "Survival",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Box where the tracks end",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "small",
+   "look": "a small sealed box sitting alone on clean snow, a few boot prints ending beside it",
+   "opened": "the same clean snow with a box-shaped dent, the boot prints still ending there",
+   "skills": [
+    "Survival",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Last one in the snow hole",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit woman in a torn parka crouched in a small snow hole dug against a boulder, knees drawn up, face hidden in her arms",
+   "opened": "the same small snow hole against the boulder, empty, a torn parka sleeve left in it",
+   "skills": [
+    "Doctor",
+    "Cooking",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Tracker reading a print",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad hairy-chested man in an open fur coat crouched in the snow, touching a huge clawed print",
+   "opened": "the same broad man kneeling in the snow with his wrists roped behind him and his ankles tied, a gag in his mouth, the huge clawed print beside him",
+   "skills": [
+    "Intimidation",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Shed black hide",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a huge torn piece of black hide draped over a boulder, thick as leather, coarse grey hairs on it",
+   "opened": "the same rock bare, a few coarse grey hairs left on it",
+   "skills": [
+    "Tailoring",
+    "Alchemy",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Abandoned mule packs",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "medium",
+   "look": "two mule pack baskets standing in the snow, full of flour, salt and dried meat, a halter chewed through beside them",
+   "opened": "the same two pack baskets standing empty in the snow",
+   "skills": [
+    "Cooking",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Scholar's clawed trunk",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a small trunk on a folding stand, its lid frozen shut, deep claw scratches across it, a brass astrolabe tied to its side",
+   "opened": "the same trunk on its folding stand with its lid pried open, empty",
+   "skills": [
+    "Lore",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Stove alone in the snow",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "medium",
+   "look": "a small iron stove standing alone in the snow, its fire still alive, a kettle steaming on top",
+   "opened": "the same small iron stove cold and dark, the kettle empty",
+   "skills": [
+    "Cooking",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Cairn in the whiteout",
+   "holds": [
+    "injure"
+   ],
+   "type": "Exposure",
+   "form": "object",
+   "size": "medium",
+   "look": "a lone stone cairn half lost in thick white mist curling round its foot",
+   "opened": "the same stone cairn standing clear, the mist gone from round it",
+   "skills": [
+    "Survival",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Signal horn on a tripod",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "War cry",
+   "form": "object",
+   "size": "large",
+   "look": "a long brass signal horn on a wooden tripod, frost on its bell",
+   "opened": "the same brass horn on its tripod with the frost wiped off its bell",
+   "skills": [
+    "Leadership",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Idol nobody made",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high lump of black stone shaped vaguely like a crouching thing, frost round it in rings",
+   "opened": "the same lump of black stone knocked over on its side, the frost rings melted",
+   "skills": [
+    "Spirit",
+    "Magic",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Avalanche heap with a boot",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a high heap of packed snow and broken ice blocks, a single boot sticking out of it",
+   "opened": "the same snow heap with a path dug through its middle, the boot gone",
+   "skills": [
+    "Athletics",
+    "Mining",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Figure standing in the mist",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "person",
+   "size": "large",
+   "look": "a tall thin dark figure standing far too still in a curl of mist, arms long, no face to see",
+   "opened": "the same curl of mist with nobody in it",
+   "skills": [
+    "Spirit",
+    "Ranged",
+    "Melee"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Tracks in the snow",
+   "look": "the walking ground is fresh snow on the pass road; behind it lines of tracks in the snow going up the pass, the peaks hidden in mist",
+   "curioTypes": [
+    "Lucky find",
+    "Exposure",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Where the tracks end",
+   "look": "the walking ground is untouched snow; behind it the tracks stopping in the middle of a snowfield, mist drifting, nothing beyond",
+   "curioTypes": [
+    "Lucky find",
+    "Lurker",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Empty camp",
+   "look": "the walking ground is trampled snow; behind it an empty camp of tents with their flaps open, a cold fire, packs left lying",
+   "curioTypes": [
+    "Rest spot",
+    "Storage",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Mist-filled col",
+   "look": "the walking ground is a snowy saddle; behind it thick mist filling the col, shapes half seen in it, a cairn at one side",
+   "curioTypes": [
+    "Exposure",
+    "Lurker",
+    "Curse"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Clawed rocks",
+   "look": "the walking ground is broken rock; behind it boulders scored with deep claw marks, a torn tent caught on a rock",
+   "curioTypes": [
+    "Harvest",
+    "Barrier",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Frozen waterfall",
+   "look": "the walking ground is ice at a cliff foot; behind it a frozen waterfall in blue columns, a dark crack behind the ice",
+   "curioTypes": [
+    "Save",
+    "War cry",
+    "Curse"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Snow tunnel",
+   "look": "the walking ground is packed snow in a tunnel; behind it walls of snow, a cut through a drift, scratches on the walls",
+   "curioTypes": [
+    "Barrier",
+    "Save",
+    "Storage",
+    "Rest spot"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Abandoned waystation",
+   "look": "the walking ground is a stone yard; behind it a stone waystation hut with its door open, a cold chimney, a horn on a tripod outside",
+   "curioTypes": [
+    "Rest spot",
+    "Cabinet",
+    "War cry"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Whiteout ridge",
+   "look": "the walking ground is a narrow snow ridge; behind it white mist on both sides, the ridge disappearing into it",
+   "curioTypes": [
+    "Exposure",
+    "War cry",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ice cave mouth",
+   "look": "the walking ground is ice at a cave mouth; behind it a dark ice cave, deep claw marks in the ice of its mouth",
+   "curioTypes": [
+    "Harvest",
+    "Curse",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "The waiting place",
+   "look": "the walking ground is a flat snowy hollow; behind it a ring of standing stones in the mist, everything still, a great shape outlined in the snow where something lay",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Cairn summit",
+   "look": "the walking ground is bare rock at the summit; behind it a great cairn, the mist below, a single torn flag on a pole",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

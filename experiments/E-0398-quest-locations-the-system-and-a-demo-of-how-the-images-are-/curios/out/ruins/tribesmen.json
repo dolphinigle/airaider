@@ -1,0 +1,377 @@
+{
+ "locationType": "Ruins",
+ "enemy": "Tribesmen",
+ "location": "The giants' halls",
+ "curios": [
+  {
+   "name": "Coins in a giant's goblet",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "large",
+   "look": "a giant's stone goblet lying on its side, as tall as a man, its bowl heaped with tribal offering coins and painted pebbles",
+   "opened": "the same giant stone goblet on its side, its bowl empty but for a few painted pebbles",
+   "skills": [
+    "Roguery",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Box in a giant's thimble",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a giant's dented brass thimble standing on the floor, waist high, a small sealed box resting inside it",
+   "opened": "the same giant brass thimble standing empty",
+   "skills": [
+    "Survival",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Captive in a hide sack",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a stitched hide sack hung from a tripod of painted poles, the shape of a person curled inside it, a woman's bare feet showing from its open end",
+   "opened": "the same tripod of painted poles with the hide sack cut open and hanging empty",
+   "skills": [
+    "Roguery",
+    "Doctor",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Drum-maker lacing a hide",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit woman with ochre-painted arms and a bare midriff kneeling beside a big round drum frame, lacing a hide skin over it with cord, her hair tied up and her face turned away",
+   "opened": "the same drum frame with its hide laced tight and a coil of cord beside it, nobody there",
+   "skills": [
+    "Artistry",
+    "Negotiation",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Hunter asleep in a giant's bowl",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "large",
+   "look": "a broad bara man with a hairy chest asleep curled in a giant stone bowl lined with furs, head back, eyes closed, mouth open in a snore",
+   "opened": "the same broad man sitting up in the fur-lined stone bowl with his wrists roped together in front of him",
+   "skills": [
+    "Intimidation",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Giant's cracked stone crown",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a giant's stone crown as wide as a cart wheel lying cracked on the floor, set with dull uncut gems",
+   "opened": "the same cracked stone crown with its gems prised out, empty sockets left",
+   "skills": [
+    "Mining",
+    "Smithing",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Furs on a giant's footstool",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a giant's carved wooden footstool as high as a man's waist, piled with tanned furs and bundles of dried meat tied with cord",
+   "opened": "the same giant footstool bare, a few loose hairs and a cut cord on its top",
+   "skills": [
+    "Tailoring",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Painted giant's skull",
+   "holds": [
+    "item"
+   ],
+   "type": "Shrine",
+   "form": "object",
+   "size": "large",
+   "look": "a huge painted giant's skull resting on a mat of hides, strung with bone fetishes, a carved bone amulet laid in one eye socket",
+   "opened": "the same painted giant's skull with its eye socket empty",
+   "skills": [
+    "Spirit",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Fire in a giant's brazier",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "large",
+   "look": "a giant's iron brazier bowl set low on stones with the tribe's fire burning in it, furs spread round it and a stewpot on the coals",
+   "opened": "the same giant brazier with its fire burned down to embers, the stewpot empty and the furs rumpled",
+   "skills": [
+    "Survival",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Giant's stacked plates",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a tall teetering stack of a giant's stone plates, each as wide as a cart wheel, leaning hard to one side",
+   "opened": "the same giant plates laid out flat side by side on the floor",
+   "skills": [
+    "Survival",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Cooking-pot war drum",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "War cry",
+   "form": "object",
+   "size": "large",
+   "look": "a giant's iron cooking pot turned upside down with a hide stretched tight over its mouth, two bone beaters lying on it, painted handprints round its sides",
+   "opened": "the same upturned pot drum with its hide skin beaten slack, the bone beaters dropped beside it",
+   "skills": [
+    "Artistry",
+    "Leadership",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Mouldy giant's loaf",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "large",
+   "look": "a giant's loaf of bread as big as a cart, its crust split and furred with grey-green mould, a haze of spores drifting from the cracks",
+   "opened": "the same giant loaf burned black and cold, no spores",
+   "skills": [
+    "Alchemy",
+    "Nature",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Giant's toppled stool",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a huge wooden stool lying on its side, its legs jutting out like beams, wedged into place with rubble and bone",
+   "opened": "the same giant stool levered round, a gap open between its legs",
+   "skills": [
+    "Athletics",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Giant's mousetrap",
+   "holds": [
+    "wound"
+   ],
+   "type": "Trap",
+   "form": "object",
+   "size": "large",
+   "look": "a huge rusted iron spring mousetrap set wide open on a wooden board, a hunk of cheese on its catch",
+   "opened": "the same giant mousetrap snapped shut on a log, harmless",
+   "skills": [
+    "Crafting",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Giants' doorstep",
+   "look": "the walking ground is the top of a giant's doorstep, a stone slab as wide as a road, its top filling the whole bottom quarter from edge to edge; behind it a doorway taller than a tower, hide curtains hung across its lower part",
+   "curioTypes": [
+    "Barrier",
+    "Trap",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Great hall floor",
+   "look": "the walking ground is a floor of huge cracked flagstones; behind it pillars as thick as towers, hide huts clustered round their feet, painted poles between them",
+   "curioTypes": [
+    "Rescue",
+    "War cry",
+    "Rockfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Under the giants' table",
+   "look": "the walking ground is the floor beneath a giant's table; behind it the table's legs like tree trunks, its underside far overhead, hide huts and drying racks in its shade",
+   "curioTypes": [
+    "Storage",
+    "Lucky find",
+    "Rest spot",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Giants' hearth",
+   "look": "the walking ground is the soot-black floor before a giant's fireplace; behind it the fireplace as tall as a house with the tribe's small fires inside it, bone fetishes hung along its edge",
+   "curioTypes": [
+    "Rest spot",
+    "Foul air",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hide-hut village",
+   "look": "the walking ground is a trodden path; behind it hide huts and bone fetish poles built among fallen giant furniture, smoke rising from the huts",
+   "curioTypes": [
+    "Hire",
+    "Storage",
+    "Shrine",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fallen column bridge",
+   "look": "the walking ground is the top of a fallen giant column lying across a gap, broad and flat, its top filling the whole bottom quarter from edge to edge; behind it the hall floor far below with hide huts as small as tents",
+   "curioTypes": [
+    "Barrier",
+    "Rockfall",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Giants' kitchen",
+   "look": "the walking ground is a flagstone floor; behind it giant shelves of cracked pots and jars, a giant's spoon leaning on the wall, the tribe's meat racks below",
+   "curioTypes": [
+    "Foul air",
+    "Stash",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Painted pole court",
+   "look": "the walking ground is beaten earth; behind it a ring of painted poles and war drums, giant statues' broken faces set in the walls",
+   "curioTypes": [
+    "War cry",
+    "Shrine",
+    "Trap",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Drum pit",
+   "look": "the walking ground is the rim of a shallow pit; behind it war drums of every size round the pit, hide banners on poles",
+   "curioTypes": [
+    "War cry",
+    "Capture",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Giant's bedchamber",
+   "look": "the walking ground is a floor of worn stone; behind it a giant's bed frame like a hill of timber, its rotten mattress turned into a village of hides, a giant's chest at one side",
+   "curioTypes": [
+    "Rescue",
+    "Trap",
+    "Harvest",
+    "Rest spot"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Chieftain's longhall",
+   "look": "the walking ground is the plank floor of a longhall built inside the giants' hall; behind it carved roof posts, hides on the walls, a chieftain's high seat of giant bones at one side, a long hearth at the other",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Giant king's throne steps",
+   "look": "the walking ground is the lowest step of a giant's throne dais, as broad as a road; behind it the steps rising to a toppled throne the size of a house, painted poles and skulls along the steps' sides",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

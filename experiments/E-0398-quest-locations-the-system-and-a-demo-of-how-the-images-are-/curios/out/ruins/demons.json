@@ -1,0 +1,397 @@
+{
+ "locationType": "Ruins",
+ "enemy": "Demons",
+ "location": "The cursed city",
+ "curios": [
+  {
+   "name": "Councillors' ballot urn",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall bronze urn on a tripod, scorched black on one side, stuffed to the lip with gold coins",
+   "opened": "the same scorched bronze urn on its tripod, tipped and empty",
+   "skills": [
+    "Lore",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Bricked-up bread oven",
+   "holds": [
+    "gold"
+   ],
+   "type": "Hidden treasure",
+   "form": "object",
+   "size": "large",
+   "look": "a ruined domed brick bread oven standing alone, its mouth bricked shut with fresh mortar, a red sigil daubed on the bricks",
+   "opened": "the same brick oven with its mouth broken open, loose bricks at its foot, the inside empty",
+   "skills": [
+    "Mining",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Box under a fallen bell",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "a big cracked bronze bell lying mouth-down on charred stones, the corner of a small iron box sticking out under its rim",
+   "opened": "the same cracked bronze bell levered up and tipped on its side, nothing under it",
+   "skills": [
+    "Athletics",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Prisoner in a confession booth",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "large",
+   "look": "a charred wooden confession booth with its latticed door chained shut, a broad bare-shouldered man seated inside, his face hidden in shadow behind the lattice",
+   "opened": "the same charred confession booth with its door hanging open and the chain cut, the seat inside empty",
+   "skills": [
+    "Roguery",
+    "Smithing",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Fire-dancer without a stage",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a scorched silk top and a bare midriff sitting on a burnt crate, unlit fire-dancing chains coiled beside her, her face turned away",
+   "opened": "the same burnt crate with the coiled fire-dancing chains left on it, nobody there",
+   "skills": [
+    "Negotiation",
+    "Artistry",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Soul-tax collector asleep",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "large",
+   "look": "a broad hairy-chested man in an open red waistcoat asleep in a scorched leather armchair, head tipped back, eyes closed, mouth open in a snore, a fat ledger in his lap",
+   "opened": "the same man now awake, sitting in the scorched armchair with his wrists roped together in front of him, the ledger on the floor",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Melted lamp post",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a city lamp post melted from the top down into a twisted drip of glowing red hellfire glass, its iron foot still standing",
+   "opened": "the same iron lamp-post foot with the red glass broken off and gone, only a stump of glass left",
+   "skills": [
+    "Smithing",
+    "Alchemy",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Silk-merchant's scorched handcart",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a merchant's handcart piled with bolts of red and gold silk, their outer edges scorched black",
+   "opened": "the same handcart with its silk bolts gone, a few scorched scraps left on its bed",
+   "skills": [
+    "Tailoring",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Mayor's robe on a stand",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a tailor's stand wearing a mayor's long red robe trimmed with fur, a heavy gold chain of office hung round its shoulders, soot on the hem",
+   "opened": "the same red robe on its stand with the gold chain of office gone",
+   "skills": [
+    "Tailoring",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Half-burnt tavern booth",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "large",
+   "look": "a high-backed wooden tavern booth with two benches and a table, charred down one side, cushions on the benches and a clay teapot on the table",
+   "opened": "the same tavern booth with its cushions flattened, the teapot empty and the cups turned over",
+   "skills": [
+    "Cooking",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Charred house frame",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a standing burnt corner of a timber house frame, two storeys of black beams with nothing between them, leaning over a heap of ash",
+   "opened": "the same timber frame pulled down into a heap of charred beams",
+   "skills": [
+    "Athletics",
+    "Survival"
+   ]
+  },
+  {
+   "name": "City watch's last banner",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "War cry",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall pole set in a stone base flying the city watch's charred blue banner, a dented bugle hanging from the pole on a cord",
+   "opened": "the same pole flying the banner high and straightened, the bugle gone from its cord",
+   "skills": [
+    "Leadership",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Black blood fountain",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "medium",
+   "look": "a charred stone city fountain bowl full of thick black liquid with a red sheen, bubbles rising slowly",
+   "opened": "the same fountain bowl drained and dry, black stains up its sides",
+   "skills": [
+    "Spirit",
+    "Magic",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Fallen bell-tower spire",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "the broken pointed spire of a bell tower lying across the way, its slate roof scorched, charred beams sticking out of its broken end",
+   "opened": "the same fallen spire broken in two and dragged apart, a gap open between the parts",
+   "skills": [
+    "Athletics",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Cauldron on a fraying chain",
+   "holds": [
+    "wound"
+   ],
+   "type": "Deadfall",
+   "form": "object",
+   "size": "large",
+   "look": "a giant iron cauldron hung from a tall iron tripod by a single fraying chain, scorched black, red sigils on its side",
+   "opened": "the same giant cauldron let down to rest on the ground under its tripod, the chain slack",
+   "skills": [
+    "Crafting",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Charred high street",
+   "look": "the walking ground is a cobbled street black with soot; behind it burnt-out shopfronts with chains hanging across their doorways, red sigils painted on the walls",
+   "curioTypes": [
+    "Rockfall",
+    "Barrier",
+    "Hire",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Council square",
+   "look": "the walking ground is a cracked charred square; behind it the scorched council house with its columns blackened, hellfire braziers burning at its steps",
+   "curioTypes": [
+    "Stash",
+    "War cry",
+    "Curse",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Burned market",
+   "look": "the walking ground is ash-strewn paving; behind it the iron skeletons of market stalls, charred awnings, chains hung from their frames",
+   "curioTypes": [
+    "Storage",
+    "Lucky find",
+    "Rest spot",
+    "Deadfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bell tower stump",
+   "look": "the walking ground is rubble-strewn flagstones; behind it the stump of a bell tower with its spire gone, its bell frame hanging empty",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Harvest",
+    "Rockfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Collapsed tavern",
+   "look": "the walking ground is the charred plank floor of a tavern open to the sky; behind it a long bar counter, burst barrels and a fireplace still glowing",
+   "curioTypes": [
+    "Rest spot",
+    "Hire",
+    "Hidden treasure",
+    "Deadfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Debtors' prison yard",
+   "look": "the walking ground is a flagstone yard; behind it iron-barred cells with their doors torn open, chains hanging from rings in the walls",
+   "curioTypes": [
+    "Rescue",
+    "Capture",
+    "Deadfall",
+    "Rockfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Defiled chapel",
+   "look": "the walking ground is the flagstone aisle of a chapel; behind it a red sigil painted over the altar, a hellfire brazier where the font stood, pews heaped at the sides",
+   "curioTypes": [
+    "Rescue",
+    "Curse",
+    "Cabinet",
+    "War cry"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sigil bridge",
+   "look": "the walking ground is the stone deck of a bridge, its deck filling the whole bottom quarter from edge to edge; behind its far parapet a dry riverbed of charred ground, chains strung along the parapet",
+   "curioTypes": [
+    "Barrier",
+    "Harvest",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bakers' lane",
+   "look": "the walking ground is a narrow cobbled lane; behind it a row of burnt bakeries with their brick ovens, soot on every wall",
+   "curioTypes": [
+    "Hidden treasure",
+    "Storage",
+    "Rest spot",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Burned noble garden",
+   "look": "the walking ground is a charred gravel path; behind it dead black topiary, a scorched pavilion and a dry fountain with chains wound round it",
+   "curioTypes": [
+    "Curse",
+    "Harvest",
+    "Cabinet",
+    "War cry"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Burning rift",
+   "look": "the walking ground is charred cracked rock at the edge of a rift; behind it a great glowing crack torn through the city streets with fire rising from it, house fronts tumbled into it at both sides",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Pact hall",
+   "look": "the walking ground is the scorched marble floor of the city's great hall; behind it tall pillars hung with chains, hellfire braziers at both sides, a dais at one side with a charred high seat",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

@@ -1,0 +1,360 @@
+{
+ "locationType": "Waterside",
+ "enemy": "Mermen",
+ "location": "The tide grotto",
+ "curios": [
+  {
+   "name": "Upturned bell of coins",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a big barnacled bronze ship's bell lying upturned on a rock like a bowl, brimming with green-stained gold and silver coins, starfish clinging to its lip",
+   "opened": "the same barnacled bronze bell lying upturned on the rock, empty inside but for sand",
+   "skills": [
+    "Roguery",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Box in a barnacle cluster",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a knee-high cluster of huge grey barnacles on a lump of rock, a small sealed box half grown into it, only its brass corner and lid showing",
+   "opened": "the same barnacle cluster chipped open, a box-shaped hollow left in it",
+   "skills": [
+    "Mining",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Fisherman in a coral cage",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "large",
+   "look": "a cage grown of white and pink branching coral standing on the rock, a hunky bare-chested man sitting inside with his knees drawn up, wet hair hiding his face, a shell bowl of water beside him",
+   "opened": "the same coral cage with its front branches broken away, an empty shell bowl inside, nobody there",
+   "skills": [
+    "Mining",
+    "Smithing",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Shore-wife of the mermen",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a bodice of sewn shell beads and a wet sarong, sitting on a rock combing a heap of kelp with a carved bone comb, long wet hair over her face",
+   "opened": "the same woman sitting on the rock with her wrists roped together and her ankles tied with net cord, a cloth gag in her mouth, the bone comb dropped",
+   "skills": [
+    "Negotiation",
+    "Intimidation",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Abalone shell heap",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a heap of huge abalone shells, their insides shining blue, green and pink, on a spread of wet kelp",
+   "opened": "the same spread of kelp with only a few cracked abalone shells left on it",
+   "skills": [
+    "Artistry",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Sponge harvest on an oar tripod",
+   "holds": [
+    "goods"
+   ],
+   "type": "Forage",
+   "form": "object",
+   "size": "large",
+   "look": "three oars lashed into a tripod, a big net bag of golden bath sponges hanging from the top, more sponges drying on a flat rock below",
+   "opened": "the same oar tripod with its net bag hanging empty, the drying rock bare",
+   "skills": [
+    "Negotiation",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Coral shrine offering",
+   "holds": [
+    "item"
+   ],
+   "type": "Shrine",
+   "form": "object",
+   "size": "medium",
+   "look": "a small altar of red coral and stacked shells, a pearl-studded silver comb laid on it among offerings of fish and sea glass",
+   "opened": "the same red coral altar with its fish and sea glass, the silver comb gone",
+   "skills": [
+    "Spirit",
+    "Lore",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Scallop basin of fresh water",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a giant scallop shell set on a rock like a basin, brimming with clear fresh water, a small cup of shell resting on its fluted rim",
+   "opened": "the same giant scallop shell with only a little water left in its bottom, the shell cup inside",
+   "skills": [
+    "Nature",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Urchin-covered rock",
+   "holds": [
+    "injure"
+   ],
+   "type": "Vermin",
+   "form": "object",
+   "size": "medium",
+   "look": "a knee-high rock covered all over in black spiny sea urchins, their long needle spines sticking out every way",
+   "opened": "the same rock with the urchins knocked off and heaped in a bucket beside it, the rock bare and pink",
+   "skills": [
+    "Nature",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Unrolled sealskin of shark-tooth blades",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a sealskin bundle unrolled on a flat rock, laid with clubs edged in rows of shark teeth, coral-tipped spears and a pouch of sling stones",
+   "opened": "the same sealskin on the flat rock with only one cracked shark-tooth club left on it",
+   "skills": [
+    "Melee",
+    "Ranged",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Pufferfish tub",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "medium",
+   "look": "a stone tub of oily water full of dead spiny pufferfish swollen round, a greasy film and a fish-gutting board on its rim",
+   "opened": "the same stone tub tipped out and rinsed, the pufferfish buried in a sand heap beside it",
+   "skills": [
+    "Cooking",
+    "Doctor",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Net curtain on whale ribs",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "two tall whale ribs set upright in the rock, a heavy curtain of knotted fishing nets strung between them, weighted along the bottom with round stones",
+   "opened": "the same two whale ribs with the net curtain cut and pulled aside to one rib",
+   "skills": [
+    "Tailoring",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Octopus in an amphora",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a big barnacled amphora lying on its side, the long arms of a huge octopus curling out of its mouth, suckers wide",
+   "opened": "the same barnacled amphora on its side, its mouth stoppered with a rock, quiet",
+   "skills": [
+    "Animal Handling",
+    "Melee"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Grotto mouth",
+   "look": "the walking ground is wet rock at the grotto mouth; behind it the sea cave's great arch with surf rolling in, shell totems on the rocks at both sides",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Vermin"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Net galleries",
+   "look": "the walking ground is a rock ledge; behind it fishing nets hung in curtains from the cave roof, floats and shells strung on them",
+   "curioTypes": [
+    "Forage",
+    "Capture",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Wreck chamber",
+   "look": "the walking ground is wet sand inside the cave; behind it wrecked boats piled against the wall, a broken mast leaning on the rock",
+   "curioTypes": [
+    "Lucky find",
+    "Stash",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tide-pool terraces",
+   "look": "the walking ground is a flat shelf of rock; behind it stepped tide pools full of anemones and starfish, water dripping from above",
+   "curioTypes": [
+    "Spring",
+    "Vermin",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Pearl beds",
+   "look": "the walking ground is a sandbar; behind it shallow green water over oyster beds, a sunken statue's head looking out of it",
+   "curioTypes": [
+    "Harvest",
+    "Stash",
+    "Sickness"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Shell market",
+   "look": "the walking ground is a ledge of smooth stone; behind it shelves cut in the rock heaped with shells, fish and salvage for trade, shell totems at the sides",
+   "curioTypes": [
+    "Capture",
+    "Forage",
+    "Shrine"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Drowned crossroads",
+   "look": "the walking ground is a causeway of flat rock, filling the bottom quarter from edge to edge; behind it dark water where tunnels meet, coral growing on the walls",
+   "curioTypes": [
+    "Rescue",
+    "Arms cache",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Kelp hall",
+   "look": "the walking ground is a sandy floor; behind it tall kelp hanging from a hole in the roof, light falling through green water",
+   "curioTypes": [
+    "Sickness",
+    "Rescue",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Coral garden",
+   "look": "the walking ground is a path of crushed coral; behind it coral grown in branching red and white trees round still pools",
+   "curioTypes": [
+    "Shrine",
+    "Spring",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Blowhole ledge",
+   "look": "the walking ground is a ledge of rock; behind it a blowhole in the cave wall sending up spray, barnacles thick on the walls",
+   "curioTypes": [
+    "Vermin",
+    "Capture",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Coral shrine",
+   "look": "the walking ground is a floor of polished shell inlay; behind it a great shrine of red coral at the left side, a pool lit from below at the right side, shell totems and offerings round the walls",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Tide throne",
+   "look": "the walking ground is a wide rock shelf, filling the bottom quarter from edge to edge; behind it a throne carved in the rock at one side, the tide pouring in through a high gap, wrecked boats' figureheads on the walls",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Vermin": "a nest or heap of stinging, biting or draining creatures: leeches, sand-fleas, jellyfish, urchins, rats (the image model refuses rigged weapons, E-0398 v25)"
+ }
+}

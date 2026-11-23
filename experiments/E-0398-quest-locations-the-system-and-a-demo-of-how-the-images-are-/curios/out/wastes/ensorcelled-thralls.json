@@ -1,0 +1,376 @@
+{
+ "locationType": "Wastes",
+ "enemy": "Ensorcelled thralls",
+ "location": "The quarry",
+ "curios": [
+  {
+   "name": "Masons' coin bucket",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden bucket full of gold coins hanging from a timber tripod hoist by a rope",
+   "opened": "the same wooden bucket on its timber tripod, lowered to the ground, empty",
+   "skills": [
+    "Roguery",
+    "Crafting",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Coffer in a giant stone ear",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "a giant carved stone ear broken off the face, lying on the gravel, a small sealed coffer tucked in its hollow",
+   "opened": "the same giant stone ear lying on the gravel, its hollow empty",
+   "skills": [
+    "Athletics",
+    "Mining",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Overseer who broke free",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a sweat-darkened sleeveless tunic sitting on a squared stone block rubbing her temples, cut dark threads trailing from her wrists, her face hidden by her hands",
+   "opened": "the same squared stone block with only a few cut dark threads lying on it, nobody there",
+   "skills": [
+    "Negotiation",
+    "Leadership",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Rope-hauler",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a muscular, bare-chested man standing stiff with a thick hauling rope over his shoulder, eyes blank, a thread of dark light rising from the back of his neck",
+   "opened": "the same muscular man sitting on the ground, tied hand and foot with the hauling rope, a cloth gag in his mouth, the dark thread cut",
+   "skills": [
+    "Magic",
+    "Spirit",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Granite with a black seam",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a squared block of pink granite split by a glittering seam of black stone",
+   "opened": "the same pink granite block with its black seam cut out, a groove left",
+   "skills": [
+    "Mining",
+    "Smithing",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Quarry tool rack",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden rack of chisels, mallets, iron wedges and coiled rope standing alone in the dust",
+   "opened": "the same wooden rack with its pegs bare, one coil of rope left",
+   "skills": [
+    "Smithing",
+    "Crafting",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Carver's satchel",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "small",
+   "look": "a leather satchel lying open on a squared stone block, carving tools spilling out and a small jade figurine on top",
+   "opened": "the same leather satchel on the block, empty and flat",
+   "skills": [
+    "Artistry",
+    "Lore",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Quarrymen's shade",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "large",
+   "look": "a canvas shade on four poles over a wooden bench, a clay water jug and flat bread left on the bench",
+   "opened": "the same canvas shade over the bench, the water jug empty and the bread gone",
+   "skills": [
+    "Survival",
+    "Cooking",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Crane with a hanging block",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a timber crane with a huge squared stone block hanging from its arm on frayed ropes",
+   "opened": "the same timber crane with its stone block lowered to the ground, the ropes slack",
+   "skills": [
+    "Crafting",
+    "Mining",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Masons' altar",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "medium",
+   "look": "a small altar of dressed stone with a carved square and compass and a lit oil lamp on it",
+   "opened": "the same dressed stone altar with its lamp burned out",
+   "skills": [
+    "Spirit",
+    "Leadership",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Stone dust heap",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "medium",
+   "look": "a man-high heap of fine white rock dust, a pale cloud hanging round it",
+   "opened": "the same heap of white dust damped dark with water, no cloud",
+   "skills": [
+    "Doctor",
+    "Alchemy",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Fallen stone tooth",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a giant squared stone tooth broken from the carved face, lying on its side, threads of dark light wound round it",
+   "opened": "the same giant stone tooth levered aside, its dark threads cut",
+   "skills": [
+    "Athletics",
+    "Mining",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Dust-grey thrall",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman so grey with stone dust she looks carved, standing still with her head bowed, a thread of dark light rising from her back",
+   "opened": "the same spot with only a woman-shaped smudge of grey dust on the ground",
+   "skills": [
+    "Magic",
+    "Spirit",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Haul road",
+   "look": "the walking ground is a rutted haul road; behind it the giant face carved in the cliff, its stone eyes looking down, deserted guard posts along the road",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Rockfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Under the chin",
+   "look": "the walking ground is a broad ledge under the colossal carved chin, filling the whole bottom quarter from edge to edge; behind it the quarry floor far below",
+   "curioTypes": [
+    "Barrier",
+    "Lucky find",
+    "Harvest",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cutting floor",
+   "look": "the walking ground is chipped stone; behind it half-cut blocks still in the rock, drill holes and wedges",
+   "curioTypes": [
+    "Harvest",
+    "Rockfall",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Crane yard",
+   "look": "the walking ground is packed earth; behind it timber cranes over stacks of dressed stone, ropes and sledges",
+   "curioTypes": [
+    "Rockfall",
+    "Storage",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Masons' camp",
+   "look": "the walking ground is trodden earth; behind it canvas tents, a cook-fire and work benches, empty",
+   "curioTypes": [
+    "Rest spot",
+    "Hire",
+    "Storage",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Deserted post",
+   "look": "the walking ground is a gravel yard; behind it a guard post with empty armour standing at its door",
+   "curioTypes": [
+    "Stash",
+    "Lurker",
+    "Capture",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Spoil heaps",
+   "look": "the walking ground is a path through rubble; behind it grey heaps of spoil, dust blowing off them",
+   "curioTypes": [
+    "Foul air",
+    "Lurker",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Scaffold walk",
+   "look": "the walking ground is a broad plank scaffold deck, filling the whole bottom quarter from edge to edge; behind it one giant carved eye of the face, half finished",
+   "curioTypes": [
+    "Blessing",
+    "Hire",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Water cistern yard",
+   "look": "the walking ground is wet flagstones; behind it a cut-stone cistern with a wooden wheel and buckets",
+   "curioTypes": [
+    "Rest spot",
+    "Blessing",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Upper tier",
+   "look": "the walking ground is a stepped quarry tier; behind it the cliff above with threads of dark light running up it into the face's brow",
+   "curioTypes": [
+    "Capture",
+    "Rest spot",
+    "Foul air",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Puppet-master's hall",
+   "look": "the walking ground is the polished stone floor of a hall cut into the rock; behind it threads of dark light strung from the ceiling to empty armour standing in rows, a high seat at one side, an open space at the back centre",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "The great mouth",
+   "look": "the walking ground is the stone floor inside the carved face's open mouth; behind it great stone teeth, and the quarry seen through the lips beyond, an open space at the back centre",
+   "curioTypes": [
+    "Stash",
+    "Cabinet",
+    "Blessing",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

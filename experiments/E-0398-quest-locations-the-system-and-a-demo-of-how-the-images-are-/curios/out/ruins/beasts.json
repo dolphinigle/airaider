@@ -1,0 +1,372 @@
+{
+ "locationType": "Ruins",
+ "enemy": "Beasts",
+ "location": "The den ruins",
+ "curios": [
+  {
+   "name": "Jackdaw hoard in a birdbath",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a stone birdbath on a stem heaped with stolen shiny coins, buttons and rings, black feathers and twigs woven round them",
+   "opened": "the same stone birdbath with only twigs and black feathers left in its bowl",
+   "skills": [
+    "Animal Handling",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Box in a gnawed carriage",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "a city carriage with its doors torn off, straw and gnawed bones heaped inside, a small sealed box under its seat",
+   "opened": "the same gnawed carriage with the straw raked out and nothing under its seat",
+   "skills": [
+    "Animal Handling",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Keeper locked in a menagerie cage",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "large",
+   "look": "an old iron menagerie cage on wooden wheels, a broad bare-chested man sitting inside it with his back to the bars, head hung and face hidden, claw marks on the cage",
+   "opened": "the same menagerie cage with its door hanging open, an empty water bowl on its floor, nobody there",
+   "skills": [
+    "Smithing",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Kennel-mistress without kennels",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit woman in a leather vest and a bare midriff sitting on an overturned trough, a coiled leash in her hands, an empty studded collar beside her",
+   "opened": "the same overturned trough with the empty collar and the leash left on it, nobody there",
+   "skills": [
+    "Animal Handling",
+    "Negotiation",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Wolf-pelted feeder",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad hairy-chested man wearing a wolf's head pelt as a hood, kneeling to lay raw meat on a flat stone, his face shadowed by the wolf's jaws",
+   "opened": "the same broad man kneeling by the flat stone with his hands tied behind his back with rope, the wolf-pelt hood pushed back",
+   "skills": [
+    "Intimidation",
+    "Animal Handling",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Tusk through a gnawed door",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a fallen oak door lying on rubble, a great yellow boar's tusk snapped off and stuck right through it",
+   "opened": "the same fallen oak door with a splintered hole where the tusk was",
+   "skills": [
+    "Crafting",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Tannery drying rack",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a wooden drying rack hung with supple tanned leather hides, a bundle of rolled hides at its foot",
+   "opened": "the same drying rack hung bare, one torn scrap left on a peg",
+   "skills": [
+    "Tailoring",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Menagerie keeper's desk",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "large",
+   "look": "a scarred wooden desk with a locked drawer, a ring of iron keys, rolled feeding charts and a leather muzzle lying on top, claw marks down its legs",
+   "opened": "the same scarred desk with its drawer forced open and empty",
+   "skills": [
+    "Lore",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Fountain watering hole",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "large",
+   "look": "a broad stone city fountain basin of clear water, paw prints in the trodden mud round its foot",
+   "opened": "the same stone fountain basin drunk down to a little water",
+   "skills": [
+    "Nature",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Rat nest in a wardrobe",
+   "holds": [
+    "injure"
+   ],
+   "type": "Vermin",
+   "form": "object",
+   "size": "large",
+   "look": "a toppled wardrobe lying on its back with its doors broken, crawling with big brown rats, shredded cloth heaped inside",
+   "opened": "the same toppled wardrobe empty and quiet, the shredded cloth scattered",
+   "skills": [
+    "Animal Handling",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Huntress statue with a hound",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "large",
+   "look": "a stone statue of a huntress with a hound at her side on a low plinth, offerings of bone and feathers left at her feet",
+   "opened": "the same huntress statue with a fresh garland round her neck and the offerings laid neatly",
+   "skills": [
+    "Spirit",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Flyblown butcher's block",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "medium",
+   "look": "a thick wooden butcher's block on legs, rotting meat heaped on it, black flies swarming over it",
+   "opened": "the same butcher's block scraped and scrubbed clean, no flies",
+   "skills": [
+    "Cooking",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Toppled menagerie gate",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "two stone gateposts carved with lions and bears, the iron menagerie gate torn off its hinges and lying chained across between them",
+   "opened": "the same stone gateposts with the iron gate dragged aside and the chain cut",
+   "skills": [
+    "Smithing",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Old menagerie drop-gate",
+   "holds": [
+    "wound"
+   ],
+   "type": "Deadfall",
+   "form": "object",
+   "size": "large",
+   "look": "a heavy wooden drop-gate raised high in a free-standing timber frame, held up by a single frayed rope",
+   "opened": "the same timber frame with the drop-gate let down to rest on the ground",
+   "skills": [
+    "Crafting",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Clawed avenue",
+   "look": "the walking ground is a cracked paved street scored with claw marks; behind it house fronts with dens dug under their doorsteps, gnawed bones in the gutters",
+   "curioTypes": [
+    "Barrier",
+    "Vermin",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Old menagerie",
+   "look": "the walking ground is a gravel path; behind it rows of empty iron cages with their doors bent open, a stone bear pit at one side",
+   "curioTypes": [
+    "Rescue",
+    "Cabinet",
+    "Deadfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Den-riddled library",
+   "look": "the walking ground is a floor of shredded paper; behind it toppled bookshelves made into dens, nests of torn books, claw marks on the reading tables",
+   "curioTypes": [
+    "Vermin",
+    "Stash",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fountain square",
+   "look": "the walking ground is trodden mud round a fountain square; behind it a broad fountain with its statue broken, tracks of every size round its rim",
+   "curioTypes": [
+    "Spring",
+    "Hire",
+    "Blessing"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Butchers' row",
+   "look": "the walking ground is a narrow lane; behind it open butcher shops with empty hooks and blocks, gnawed bones heaped in the doorways",
+   "curioTypes": [
+    "Sickness",
+    "Storage",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bone-strewn plaza",
+   "look": "the walking ground is a plaza of cracked paving; behind it heaps of gnawed bones round a toppled statue, claw-marked trees grown up through the paving",
+   "curioTypes": [
+    "Blessing",
+    "Harvest",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Gutted coach house",
+   "look": "the walking ground is a straw-strewn yard; behind it a coach house with its doors torn off, carriages turned into dens, hay heaped in the stalls",
+   "curioTypes": [
+    "Lucky find",
+    "Storage",
+    "Deadfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bathhouse den",
+   "look": "the walking ground is the tiled edge of a drained bath; behind it the empty pool full of bedding and bones, a cracked dome above",
+   "curioTypes": [
+    "Rescue",
+    "Sickness",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "City wall gap",
+   "look": "the walking ground is a rubble path; behind it the city wall with a great gap clawed through it, the forest pushing in, tracks leading through",
+   "curioTypes": [
+    "Barrier",
+    "Hire",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tannery yard",
+   "look": "the walking ground is a cobbled yard; behind it tanning pits and drying frames, stone vats, den holes dug under the sheds",
+   "curioTypes": [
+    "Capture",
+    "Deadfall",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Pack leader's great den",
+   "look": "the walking ground is trampled earth before a great den; behind it the collapsed front of a temple dug out into a huge den, bones heaped round its mouth at both sides, claw marks down its columns",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Arena pit",
+   "look": "the walking ground is the sanded floor of an old arena; behind it tiers of broken stone seats, beast gates in the wall at both sides, dens dug under the seats",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Vermin": "a nest or pen of stinging or biting creatures: hornets, rats, bats, geese (the image model refuses rigged weapons, E-0398 v25)"
+ }
+}

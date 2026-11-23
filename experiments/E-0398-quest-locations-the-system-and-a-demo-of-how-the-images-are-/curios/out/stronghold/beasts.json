@@ -1,0 +1,397 @@
+{
+ "locationType": "Stronghold",
+ "enemy": "Beasts",
+ "location": "The broken menagerie",
+ "curios": [
+  {
+   "name": "Feed bin with a lockbox",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a big wooden feed bin with its lid propped open on oats, the corner of a small iron lockbox showing under the grain, rats on its rim",
+   "opened": "the same wooden feed bin with oats spilled down its front, the lockbox lying open and empty on top",
+   "skills": [
+    "Roguery",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Box in the den bedding",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a heap of trampled straw and gnawed bones, a small sealed box half buried in it",
+   "opened": "the same heap of straw and gnawed bones, a box-shaped hollow in it",
+   "skills": [
+    "Animal Handling",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Keeper on the crates",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a torn keeper's shirt crouched on top of a stack of crates, hugging her knees, face hidden in her hair, claw marks down the crates",
+   "opened": "the same stack of claw-marked crates with nobody on top, a lost boot at its foot",
+   "skills": [
+    "Animal Handling",
+    "Ranged",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Out-of-work beast tamer",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a hunky man in an open red tailcoat over a bare hairy chest, sitting on an upturned tub, a coiled whip in his lap, face turned away",
+   "opened": "the same upturned tub with the coiled whip left on it, nobody there",
+   "skills": [
+    "Negotiation",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Mauled poacher",
+   "holds": [
+    "captive"
+   ],
+   "type": "Tend",
+   "form": "person",
+   "size": "medium",
+   "look": "a big bare-chested muscular man sitting slumped against a feed sack, his trousers torn by claws, one hand pressed to his side, head down",
+   "opened": "the same man sitting against the feed sack, his side bandaged, wrists roped together and ankles tied, a cloth gag in his mouth",
+   "skills": [
+    "Doctor",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Horned skull trophy",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a huge shaggy horned beast skull lying on a heap of gnawed bones, its long curled horns intact",
+   "opened": "the same heap of gnawed bones with the skull still there, its horns sawn off at the base",
+   "skills": [
+    "Crafting",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Spilled hay cart",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a tipped wooden cart spilling hay bales and buckets of feed, one wheel off",
+   "opened": "the same wooden cart set upright with its wheel back on, emptied",
+   "skills": [
+    "Animal Handling",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Beast doctor's case",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a big wooden case on legs standing open, jars of salve, a leather muzzle, bandage rolls and a small locked bottle case",
+   "opened": "the same wooden case with the small bottle case open and empty",
+   "skills": [
+    "Doctor",
+    "Animal Handling",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Stone drinking basin",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a big round stone drinking basin of clean water with an iron hand pump on its side",
+   "opened": "the same stone basin drained low, the pump handle up",
+   "skills": [
+    "Survival",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Snake basket",
+   "holds": [
+    "injure"
+   ],
+   "type": "Vermin",
+   "form": "object",
+   "size": "medium",
+   "look": "a big open woven basket full of coiled snakes, heads raised over its rim",
+   "opened": "the same woven basket with its lid tied on tight, a reed flute laid on top",
+   "skills": [
+    "Animal Handling",
+    "Nature",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Keepers' prod rack",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden rack of long iron-tipped poles, weighted nets and rope bolas, a pair of padded gloves hung on the end",
+   "opened": "the same wooden rack with the poles and nets gone, the gloves left on the end",
+   "skills": [
+    "Melee",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Dung heap",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high heap of steaming dung and soiled straw, flies over it",
+   "opened": "the same heap covered over with a thick layer of fresh straw and quicklime",
+   "skills": [
+    "Survival",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Toppled cage wagon",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a big iron beast-cage wagon lying on its side, its bars bent outward, one wheel in the air",
+   "opened": "the same cage wagon pushed back onto its wheels and rolled aside",
+   "skills": [
+    "Leadership",
+    "Athletics",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Big cat on a crate",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a huge striped great cat crouched flat on a broken crate, tail curled round, eyes narrowed",
+   "opened": "the same broken crate with the great cat lying asleep on it, a gnawed haunch of meat between its paws",
+   "skills": [
+    "Animal Handling",
+    "Ranged",
+    "Cooking"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Menagerie gate",
+   "look": "the walking ground is a cobbled road; behind it the menagerie's gateway in the castle wall, its iron gate bent open, claw marks on the stone",
+   "curioTypes": [
+    "Barrier",
+    "Lurker",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Lion court",
+   "look": "the walking ground is the sanded floor of a court; behind it broken iron cages along the walls, gnawed bones, a fountain at one side",
+   "curioTypes": [
+    "Lurker",
+    "Spring",
+    "Hire",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Pit rim",
+   "look": "the walking ground is the broad stone walk round a beast pit, its deck filling the whole bottom quarter from edge to edge; behind its low wall the pit drops away, a den mouth in the far side",
+   "curioTypes": [
+    "Vermin",
+    "Lurker",
+    "Save",
+    "Tend"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Elephant house",
+   "look": "the walking ground is the brick floor of a tall house; behind it a broken great stall, a hay loft, chains hanging",
+   "curioTypes": [
+    "Storage",
+    "Spring",
+    "Lucky find",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Keeper's lodge",
+   "look": "the walking ground is floorboards; behind it a table, bunks, hooks with keeper's coats and leashes, a barred window",
+   "curioTypes": [
+    "Cabinet",
+    "Hire",
+    "Stash",
+    "Tend"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Feed store",
+   "look": "the walking ground is chaff-strewn boards; behind it sacks, bins and hanging meat hooks, a cleaver block at one side",
+   "curioTypes": [
+    "Stash",
+    "Storage",
+    "Vermin",
+    "Tend"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Claw-marked orchard",
+   "look": "the walking ground is a grass path; behind it old fruit trees with bark clawed off, tracks in the earth, a broken bench",
+   "curioTypes": [
+    "Harvest",
+    "Spring",
+    "Lucky find",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Broken cage walk",
+   "look": "the walking ground is a gravel path; behind it a long row of bent open cages, straw and bones in them",
+   "curioTypes": [
+    "Harvest",
+    "Lucky find",
+    "Barrier",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Reptile house",
+   "look": "the walking ground is warm tiles; behind it cracked glass tanks, a stove, sand pits",
+   "curioTypes": [
+    "Vermin",
+    "Cabinet",
+    "Arms cache",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Aviary",
+   "look": "the walking ground is a stone path under the broken mesh dome of an aviary; behind it dead trees, feathers, nests",
+   "curioTypes": [
+    "Foul air",
+    "Harvest",
+    "Storage",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Viewing balcony",
+   "look": "the walking ground is the wooden deck of the lord's viewing balcony, filling the whole bottom quarter from edge to edge; behind its rail the menagerie's pits and pens far below",
+   "curioTypes": [
+    "Arms cache",
+    "Foul air",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Pack leader's great den",
+   "look": "the walking ground is churned earth before the great den; behind it a huge cave dug under the castle wall, bones heaped round its mouth, claw marks up the stones",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Arena pit",
+   "look": "the walking ground is the sand floor of the old show arena; behind it tiered stone seats and an iron gate at one side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Vermin": "a heap or nest of stinging or biting creatures: hornets, ants, rats, snakes (the image model refuses rigged weapons, E-0398 v25)"
+ }
+}

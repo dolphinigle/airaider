@@ -1,0 +1,373 @@
+{
+ "locationType": "Wastes",
+ "enemy": "Ghosts",
+ "location": "The mirage road",
+ "curios": [
+  {
+   "name": "Frosted saddle of coins",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a camel saddle sitting alone on the sand, white frost on its leather, its two saddlebags bulging and spilling gold coins",
+   "opened": "the same frosted camel saddle with its saddlebags slack and empty",
+   "skills": [
+    "Roguery",
+    "Spirit",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Coffer in a frozen jar",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall clay water jar standing on the sand, white frost up its sides, a small sealed coffer frozen into a plug of ice in its mouth",
+   "opened": "the same frosted clay jar with its mouth empty and the ice broken out",
+   "skills": [
+    "Magic",
+    "Mining",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Sleepwalker on the dune",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a light desert robe standing barefoot on a small mound of sand, eyes closed, arms slack at her sides, frost on her bare shoulders, her hair over her face",
+   "opened": "the same small mound of sand with only her footprints in it and a dropped shawl, nobody there",
+   "skills": [
+    "Spirit",
+    "Doctor",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Looter wrapped in a rug",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad, hairy-chested man huddled shivering in a stolen silk rug, sitting on a bulging sack of loot, frost in his beard, his face down",
+   "opened": "the same man sitting on the sack, his wrists and ankles roped, a cloth gag in his mouth, the silk rug slipped off his bare shoulders",
+   "skills": [
+    "Intimidation",
+    "Negotiation",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Ghost-lantern glass",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "small",
+   "look": "a broken brass caravan lantern lying on its side, its cracked glass panes glowing a cold pale blue",
+   "opened": "the same broken brass lantern with its glass panes taken out, the frame dark and empty",
+   "skills": [
+    "Magic",
+    "Artistry",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Frosted silk bales",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a heap of silk bales and rolled carpets with frost on their ropes, a brass-bound camel pack on top",
+   "opened": "the same spot with only a few cut ropes and one torn carpet left",
+   "skills": [
+    "Tailoring",
+    "Negotiation",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Traveller's grave cairn",
+   "holds": [
+    "item"
+   ],
+   "type": "Shrine",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high cairn of flat stones with a carved wooden grave post, a silver flask and a gold ring left in a niche at its foot, a toppled candle beside them",
+   "opened": "the same cairn and grave post, the niche at its foot empty, the candle set upright",
+   "skills": [
+    "Spirit",
+    "Lore",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Tent left pitched",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "medium",
+   "look": "a small striped canvas tent with its flap tied back, a rug, cushions and a water skin inside, a lantern on its pole",
+   "opened": "the same striped tent with its flap hanging loose, the cushions flattened and the water skin empty",
+   "skills": [
+    "Survival",
+    "Tailoring",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Candelabrum breathing cold",
+   "holds": [
+    "injure"
+   ],
+   "type": "Exposure",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall iron candelabrum stuck upright in the sand, its candles toppled from their cups, cold white mist pouring from it and frost on its feet",
+   "opened": "the same iron candelabrum with its candles set back in their cups and lit, no mist, the frost melted",
+   "skills": [
+    "Magic",
+    "Spirit",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Salt ring and censer",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "small",
+   "look": "a brass incense burner on three legs standing inside a ring of white salt on a flat stone",
+   "opened": "the same brass incense burner on its flat stone, burned out, the salt ring scattered",
+   "skills": [
+    "Spirit",
+    "Alchemy",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Cold curtained litter",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "large",
+   "look": "an empty curtained caravan litter set down on the sand, frost on its faded silks, its curtains drawn tight, cold mist seeping out at the hem",
+   "opened": "the same caravan litter with its curtains torn open, empty inside, no mist",
+   "skills": [
+    "Spirit",
+    "Magic",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Fallen waymark slab",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a long carved stone waymark slab lying fallen on its side, frost on its carvings, sand drifted against it",
+   "opened": "the same waymark slab levered upright on its end, a trench in the sand where it lay",
+   "skills": [
+    "Athletics",
+    "Mining",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Empty cloak on a post",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden waymark post with a long grey hooded traveller's cloak hanging on it, frost on its folds, no one inside it but two faint pale lights in the hood",
+   "opened": "the same wooden waymark post with the grey cloak fallen in a heap at its foot",
+   "skills": [
+    "Spirit",
+    "Magic",
+    "Melee"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Caravan trail at dusk",
+   "look": "the walking ground is a hoof-trodden sand trail; behind it long dunes under a red dusk sky, a line of faint camel-shaped shapes walking a far ridge",
+   "curioTypes": [
+    "Lucky find",
+    "Storage",
+    "Lurker",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Waymark stones",
+   "look": "the walking ground is firm gravel; behind it a row of leaning carved waymark stones running off over the dunes, frost on their faces",
+   "curioTypes": [
+    "Barrier",
+    "Lurker",
+    "Shrine"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Mirage lake",
+   "look": "the walking ground is cracked clay; behind it a shimmering false lake with palms reflected upside down in it, the dunes wavering beyond",
+   "curioTypes": [
+    "Save",
+    "Harvest",
+    "Exposure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Abandoned camp",
+   "look": "the walking ground is trodden sand among the tents; behind it half-fallen tents, saddles and toppled candles in the sand, cold mist low on the ground",
+   "curioTypes": [
+    "Rest spot",
+    "Storage",
+    "Capture",
+    "Curse"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Dune crest",
+   "look": "the walking ground is the broad firm crest of a dune, filling the whole bottom quarter from edge to edge; behind it the dunes fall away into troughs filled with cold mist",
+   "curioTypes": [
+    "Save",
+    "Blessing",
+    "Exposure",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Graveyard of travellers",
+   "look": "the walking ground is a sandy path; behind it small cairns and wooden grave posts among the dunes, drifting pale lights between them",
+   "curioTypes": [
+    "Shrine",
+    "Curse",
+    "Blessing",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ruined waystation",
+   "look": "the walking ground is a flagstone yard; behind it broken mud-brick walls, a dry stone trough and an empty arched doorway",
+   "curioTypes": [
+    "Rest spot",
+    "Capture",
+    "Barrier",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Salt road",
+   "look": "the walking ground is a white salt-crust road; behind it bleached camel bones, frost-white salt cairns and a far line of mesas",
+   "curioTypes": [
+    "Stash",
+    "Exposure",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cold oasis",
+   "look": "the walking ground is a sandy path; behind it dead palms round a frozen pond white with frost, a broken well-sweep at one side",
+   "curioTypes": [
+    "Rest spot",
+    "Curse",
+    "Lucky find",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Dusk camp",
+   "look": "the walking ground is trodden sand round a cold fire pit; behind it bedrolls laid out for sleepers who are not there, camel saddles in a row",
+   "curioTypes": [
+    "Stash",
+    "Capture",
+    "Blessing",
+    "Shrine"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Manor gate",
+   "look": "the walking ground is a tiled path before the manor; behind it a tall white manor house standing alone in the dunes, its shutters frosted and its lanterns cold, an open patch of sand before its steps",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Manor hall",
+   "look": "the walking ground is a dusty marble floor; behind it a grand curving staircase, toppled candelabra and frost on the portraits, an open space at the back centre of the hall",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

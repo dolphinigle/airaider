@@ -1,0 +1,373 @@
+{
+ "locationType": "Ruins",
+ "enemy": "Unknown",
+ "location": "The silent ruins",
+ "curios": [
+  {
+   "name": "Coins in an empty birdcage",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall brass birdcage on a stand with its door open, grey feathers on its floor and a neat pile of coins where the bird should be",
+   "opened": "the same brass birdcage with only the grey feathers left on its floor",
+   "skills": [
+    "Nature",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Box at a laid-out bedroll",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "small",
+   "look": "a bedroll and blanket laid out neatly on the stones as if someone had just left it, a small sealed box set at its pillow end",
+   "opened": "the same laid-out bedroll with nothing at its pillow end",
+   "skills": [
+    "Survival",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Survivor hiding in a wardrobe",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "large",
+   "look": "a tall wardrobe standing alone with one door open a crack, a woman's bare knee and a hand holding the door shut from inside",
+   "opened": "the same wardrobe with both doors standing open and nobody inside, a blanket on its floor",
+   "skills": [
+    "Doctor",
+    "Negotiation",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Lantern-bearer who stayed",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad man in an open-necked shirt sitting on a stone with his back half turned, a lit lantern at his feet, looking into the mist",
+   "opened": "the same stone with the lantern still burning at its foot, nobody there",
+   "skills": [
+    "Negotiation",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Silent woman sweeping",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a woman in a long ragged dress sweeping bones into a neat pile with a birch broom, her back turned, her hair hanging loose",
+   "opened": "the same woman sitting by the neat pile of bones with her wrists roped together in front of her, the broom on the ground",
+   "skills": [
+    "Roguery",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Black feather as tall as a man",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a single huge glossy black feather as tall as a man, its quill stuck upright in a crack in a broken paving slab",
+   "opened": "the same cracked paving slab with an empty slot where the quill was",
+   "skills": [
+    "Nature",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Bread stall with no baker",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a wooden market stall laden with fresh round loaves, cheeses and apples in baskets, an apron folded on its counter",
+   "opened": "the same market stall emptied, the apron still folded on its counter",
+   "skills": [
+    "Cooking",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Easel with a paintbox",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden easel holding an unfinished painting of grey mist, a closed paintbox with a brass clasp on the stool beside it",
+   "opened": "the same easel and unfinished painting, the paintbox open and empty on the stool",
+   "skills": [
+    "Artistry",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Copper kettle on warm coals",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "medium",
+   "look": "a copper kettle on an iron trivet over glowing coals, three tin cups set out beside it and a folding camp stool",
+   "opened": "the same iron trivet over grey ash, the kettle and the three tin cups empty",
+   "skills": [
+    "Cooking",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Claw-gouged pillar",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a lone stone column with deep claw gouges carved through it, cracked nearly in two and leaning",
+   "opened": "the same column broken and lying on the ground in two pieces",
+   "skills": [
+    "Athletics",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Wind chimes that hang still",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "War cry",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden frame hung with long bronze wind chimes that hang dead still",
+   "opened": "the same wooden frame with its bronze chimes knocked askew and tangled where they were struck",
+   "skills": [
+    "Artistry",
+    "Spirit",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Nest of hair and cloth",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "medium",
+   "look": "a big round nest woven from long human hair, torn cloth and twigs, sitting on the stones, waist high",
+   "opened": "the same nest pulled apart and burned black",
+   "skills": [
+    "Spirit",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Doors nailed shut",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a free-standing arched doorway in a fragment of wall, its double doors nailed shut with planks across them",
+   "opened": "the same arched doorway with the planks pried off and the doors standing open",
+   "skills": [
+    "Athletics",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Something under the awning",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "large",
+   "look": "a collapsed market awning sagging on its poles, the canvas draped over something tall and thin standing quite still beneath it",
+   "opened": "the same awning pulled down flat on the ground, nothing under it",
+   "skills": [
+    "Spirit",
+    "Ranged",
+    "Melee"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "The silent gate",
+   "look": "the walking ground is a paved road through a city gate; behind it the gate's arch with its doors open, nobody on the walls, a single boot left on the steps",
+   "curioTypes": [
+    "Barrier",
+    "Lurker",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Empty camp in a square",
+   "look": "the walking ground is a paved square; behind it a camp of tents with their flaps open and fires gone out, packs left by the bedrolls, claw marks on a tent pole",
+   "curioTypes": [
+    "Lucky find",
+    "Rest spot",
+    "Capture",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Mist-filled avenue",
+   "look": "the walking ground is a straight paved avenue; behind it tall empty houses fading into thick mist, a shape half seen far down the street",
+   "curioTypes": [
+    "Lurker",
+    "Rockfall",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bell tower with no bell",
+   "look": "the walking ground is the flagstone yard of a bell tower; behind it the tower with its bell frame empty and its rope cut short",
+   "curioTypes": [
+    "War cry",
+    "Curse",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Abandoned market",
+   "look": "the walking ground is a market square; behind it stalls still set out with goods, nobody at any of them, awnings hanging still",
+   "curioTypes": [
+    "Storage",
+    "Lurker",
+    "Hire",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Library of open books",
+   "look": "the walking ground is a library floor; behind it reading tables with books lying open, chairs pushed back, candles burned to stubs",
+   "curioTypes": [
+    "Cabinet",
+    "Curse",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Clawed bathhouse",
+   "look": "the walking ground is the tiled walk of a bathhouse; behind it pools of still water, deep claw marks down the columns",
+   "curioTypes": [
+    "Rockfall",
+    "Rest spot",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Dry canal bridge",
+   "look": "the walking ground is the broad stone deck of a bridge, its deck filling the whole bottom quarter from edge to edge; behind its far parapet a dry canal bed with boats lying on their sides",
+   "curioTypes": [
+    "Barrier",
+    "Harvest",
+    "War cry"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Stopped clock square",
+   "look": "the walking ground is a paved square; behind it a clock tower with its hands stopped, empty benches, an empty birdcage hung outside a window",
+   "curioTypes": [
+    "Stash",
+    "Cabinet",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Still cemetery",
+   "look": "the walking ground is a path through long still grass; behind it leaning headstones, open graves at one side, no birds in the trees",
+   "curioTypes": [
+    "Curse",
+    "Save",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Where something waited",
+   "look": "the walking ground is a bare paved court; behind it a vast ring of claw-scored pillars round an empty space, a great hollow worn into the paving at one side, mist hanging between the pillars",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Great empty hall",
+   "look": "the walking ground is the polished floor of a great hall; behind it long tables laid for a feast nobody ate, chairs pushed back at both sides, tall windows full of grey mist",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

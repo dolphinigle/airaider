@@ -1,0 +1,369 @@
+{
+ "locationType": "Settlement",
+ "enemy": "Skeletons",
+ "location": "The open churchyard",
+ "curios": [
+  {
+   "name": "Split coffin with grave goods",
+   "holds": [
+    "gold",
+    "item"
+   ],
+   "type": "Hidden treasure",
+   "form": "object",
+   "size": "large",
+   "look": "a rotten wooden coffin pulled half out of a heap of dug earth, its lid split, a gold chain, a jewelled cup and old coins glinting among brown bones inside",
+   "opened": "the same split coffin on the dug earth with only bones left inside",
+   "skills": [
+    "Mining",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Box under a fallen grave marker",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a big broken stone grave marker toppled onto a small sealed iron-bound coffer, pinning it to the grass, moss on the stone",
+   "opened": "the same broken grave marker levered off to one side, a pressed hollow in the grass where the coffer lay",
+   "skills": [
+    "Athletics",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Sexton cornered on a tomb",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "large",
+   "look": "a stocky muscular man in a sweat-dark open shirt standing on top of a stone tomb chest, a lantern held high, bony skeleton hands reaching up over the tomb's edge from below, face shadowed under his cap",
+   "opened": "the same stone tomb chest with a dropped lantern on its lid and broken bones round its foot, nobody there",
+   "skills": [
+    "Melee",
+    "Ranged",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Lay sister who won't leave",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a grey wool habit with the sleeves cut away, kneeling before a broken grave marker with a lit candle, seen from behind, her veil down her back",
+   "opened": "the same broken grave marker with a burned-out candle stub before it, nobody there",
+   "skills": [
+    "Spirit",
+    "Negotiation",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Grave-robber filling a sack",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit curvy woman in a hooded dark cloak and a laced leather bodice kneeling by a heap of dug earth, stuffing grave goods into a sack, her face hidden by the hood",
+   "opened": "the same woman kneeling by the dug earth with her hands tied behind her back, the hood pushed back, the sack beside her",
+   "skills": [
+    "Roguery",
+    "Ranged",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Grave-light skull",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "small",
+   "look": "a yellowed skull resting on the stump of a broken headstone, a cold green light glowing in its eye sockets",
+   "opened": "the same headstone stump with the skull gone, a few chips of bone on top",
+   "skills": [
+    "Magic",
+    "Spirit",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Bier cart of shrouds",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a long wooden bier cart stacked with folded white linen shrouds, coils of rope and bundles of tallow candles",
+   "opened": "the same bier cart nearly bare, one shroud left trailing off its end",
+   "skills": [
+    "Tailoring",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Bench under the lych lantern",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "medium",
+   "look": "a stone bench beside a lit iron lantern on a short pole, a folded blanket, a round loaf and a stoneware jug of ale on the bench",
+   "opened": "the same stone bench with the blanket unfolded, the jug empty, the lantern burned low",
+   "skills": [
+    "Doctor",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Tomb leaking green fire",
+   "holds": [
+    "injure"
+   ],
+   "type": "Exposure",
+   "form": "object",
+   "size": "large",
+   "look": "a cracked stone tomb chest with cold green fire flickering out of every seam of its lid",
+   "opened": "the same cracked tomb chest dark and still, its seams cold",
+   "skills": [
+    "Magic",
+    "Athletics",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Rack of grave spades",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden rack of iron grave spades, mattocks and a crowbar, a pail of quicklime beside it",
+   "opened": "the same wooden rack with only one spade left in it, the pail tipped over",
+   "skills": [
+    "Mining",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Black gravewater cistern",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "medium",
+   "look": "a square stone rain cistern on short legs, brimming with black oily water, a finger bone and grey scum floating in it",
+   "opened": "the same stone cistern drained, its plug pulled, a ring of black scum on its sides",
+   "skills": [
+    "Alchemy",
+    "Doctor",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Wall of broken headstones",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a chest-high wall of broken headstones and grave markers piled together, bones jammed in the gaps between them",
+   "opened": "the same pile of headstones pushed apart, a gap through the middle",
+   "skills": [
+    "Athletics",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Hand in the iron mortsafe",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high rusted iron cage over a grave plot, a bony hand gripping its bars from inside, a dim green light within",
+   "opened": "the same iron cage dark and still, broken bones lying inside it",
+   "skills": [
+    "Melee",
+    "Spirit",
+    "Smithing"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Churchyard gate",
+   "look": "the walking ground is the flagged path through the churchyard gate; behind it a roofed lych-gate at one side, broken grave markers leaning in long grass, the church tower beyond",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Broken graves",
+   "look": "the walking ground is trampled grass between graves; behind it graves dug open from below, heaps of earth and splintered coffin lids, green grave-light in the holes",
+   "curioTypes": [
+    "Hidden treasure",
+    "Capture",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Village street",
+   "look": "the walking ground is the village street running past the churchyard; behind it the low churchyard wall burst open in places, bone piles spilling through, cottages with shut doors further off",
+   "curioTypes": [
+    "Save",
+    "Barrier",
+    "Exposure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Church porch",
+   "look": "the walking ground is the worn flagstones before the church porch; behind it the stone porch with its door ajar, rusted shields propped by the steps",
+   "curioTypes": [
+    "Hire",
+    "Rest spot",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Nave",
+   "look": "the walking ground is the stone aisle of the nave; behind it rows of pews knocked askew, tall plain windows, burial slabs in the floor lifted and broken",
+   "curioTypes": [
+    "Hidden treasure",
+    "Hire",
+    "Exposure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bell tower foot",
+   "look": "the walking ground is the flagged floor at the foot of the bell tower; behind it bell ropes hanging down, a narrow stair winding up one side, a rusted shield nailed to the wall",
+   "curioTypes": [
+    "Arms cache",
+    "Save",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sexton's yard",
+   "look": "the walking ground is a gravel yard behind the church; behind it the sexton's shed with its door open, a wheelbarrow, heaped soil and spare coffin boards",
+   "curioTypes": [
+    "Arms cache",
+    "Storage",
+    "Rest spot",
+    "Sickness"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Charnel house",
+   "look": "the walking ground is the earth floor of a low charnel house; behind it shelves of stacked skulls and long bones, a small barred window letting in green light",
+   "curioTypes": [
+    "Harvest",
+    "Sickness",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Yew walk",
+   "look": "the walking ground is a mossy path under dark yews; behind it old leaning headstones under the branches, a broken stone urn, grave-light glowing between the trunks",
+   "curioTypes": [
+    "Harvest",
+    "Capture",
+    "Sickness"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Family tombs",
+   "look": "the walking ground is a gravel walk between family tombs; behind it small stone tomb houses with iron doors, one door torn off, carved urns on their roofs",
+   "curioTypes": [
+    "Exposure",
+    "Lurker",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Village green",
+   "look": "the walking ground is the village green; behind it a maypole stump, a covered well, cottages round the green with bone piles in their doorways",
+   "curioTypes": [],
+   "hosts": [
+    "fight"
+   ]
+  },
+  {
+   "name": "Church crypt",
+   "look": "the walking ground is the stone floor of the crypt; behind it low vaulted bays of stone coffins broken open, a narrow stair to the church at one side, green light in the far bays",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Necromancer's barrow",
+   "look": "the walking ground is trodden earth before a long grassy barrow mound; behind it the barrow's stone-lined entrance glowing green, standing stones at both sides, rusted shields stuck in the turf",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ]
+}

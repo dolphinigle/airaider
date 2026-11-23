@@ -1,0 +1,357 @@
+{
+ "locationType": "Wastes",
+ "enemy": "Slimes",
+ "location": "The tar pits",
+ "curios": [
+  {
+   "name": "Tar-fossil rider",
+   "holds": [
+    "gold",
+    "item"
+   ],
+   "type": "Hidden treasure",
+   "form": "object",
+   "size": "large",
+   "look": "a barrel-sized lump of hardened black tar with a rusted helmet, a bony hand with a gold ring and a bulging belt purse sticking out of it",
+   "opened": "the same lump of hardened tar chipped open, the helmet still in it, the ring and purse gone",
+   "skills": [
+    "Mining",
+    "Alchemy",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Coffer in an acid-eaten cart",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "the front half of a wooden cart, its planks eaten through with acid holes, a sealed iron coffer still sitting in its bed",
+   "opened": "the same half-eaten wooden cart with its bed empty",
+   "skills": [
+    "Crafting",
+    "Alchemy",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Stuck on a tar sledge",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a torn shirt sitting stuck fast on a tar-soaked wooden sledge, black tar up to her thighs, her arms held up clear of it, hair over her face",
+   "opened": "the same tar-soaked wooden sledge with a clean patch on its seat where someone sat, nobody there",
+   "skills": [
+    "Athletics",
+    "Alchemy",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Pitch-boiler",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad, bare-chested, hairy-chested man with tar-smeared forearms stirring a big iron pitch kettle over a small fire with a long wooden paddle, his face turned to the kettle",
+   "opened": "the same broad man sitting by the pitch kettle with his wrists and ankles roped, a cloth gag in his mouth, glaring, the paddle on the ground",
+   "skills": [
+    "Intimidation",
+    "Roguery",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Amber in a tar dome",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high glossy dome of hardened black tar, a big clear amber lump set in its top",
+   "opened": "the same tar dome with a raw hollow chipped out of its top",
+   "skills": [
+    "Mining",
+    "Alchemy",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Pitch bricks on a pallet",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "medium",
+   "look": "a neat stack of black pitch bricks wrapped in palm matting on a wooden pallet",
+   "opened": "the same wooden pallet, bare, a few torn mats on it",
+   "skills": [
+    "Negotiation",
+    "Crafting",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Seep-water basin",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a round stone basin fed by a little copper pipe stuck in a rock, brimming with clear water",
+   "opened": "the same round stone basin with its water drunk down to a puddle at the bottom",
+   "skills": [
+    "Survival",
+    "Doctor",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Acid-blister rock",
+   "holds": [
+    "injure"
+   ],
+   "type": "Trap",
+   "form": "object",
+   "size": "medium",
+   "look": "a black rock with a man-high glistening green slime blister swelling from it, drops of acid beading on the rock",
+   "opened": "the same black rock with the blister burst and shrivelled flat, the acid dried white",
+   "skills": [
+    "Alchemy",
+    "Ranged",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Pitch torch rack",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden rack of pitch-soaked torches and clay fire-pots, a tar bucket at its foot",
+   "opened": "the same wooden rack with most of its torches and fire-pots gone",
+   "skills": [
+    "Alchemy",
+    "Crafting",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Fuming vent pot",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "medium",
+   "look": "a cracked clay chimney pot set over a hole in a rock, thick yellow fumes rising from it",
+   "opened": "the same clay chimney pot capped with a flat stone, no fumes",
+   "skills": [
+    "Alchemy",
+    "Doctor",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Tar-glued rock heap",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a man-high heap of rocks glued together with hardened black tar, dissolved bones stuck in it",
+   "opened": "the same heap of rocks broken through, a gap cut in its middle",
+   "skills": [
+    "Mining",
+    "Alchemy",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Glistening black lump",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "small",
+   "look": "a knee-high glistening black lump that looks like a tar mound, a half-dissolved bone sticking out of it and a faint shine in its middle",
+   "opened": "the same spot with only a dried black stain and the bone left",
+   "skills": [
+    "Ranged",
+    "Alchemy",
+    "Nature"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Badlands rim",
+   "look": "the walking ground is a stony rim trail; behind it the badlands dropping to a basin of black glistening pools",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Lurker",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Pitch-boilers' camp",
+   "look": "the walking ground is tar-stained earth; behind it iron kettles on cold fires, stacks of pitch bricks and a palm-frond shade",
+   "curioTypes": [
+    "Capture",
+    "Storage",
+    "Arms cache",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bone shore",
+   "look": "the walking ground is a cracked crust along the pools; behind it black tar pools with dissolved bones sticking out of them, a mammoth tusk among them",
+   "curioTypes": [
+    "Hidden treasure",
+    "Lurker",
+    "Trap"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Plank walkway",
+   "look": "the walking ground is a broad plank walkway, its deck filling the whole bottom quarter from edge to edge; behind it black tar pools bubbling, acid-eaten posts standing in them",
+   "curioTypes": [
+    "Save",
+    "Trap",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bubbling flats",
+   "look": "the walking ground is cracked grey clay; behind it small tar pools bubbling and steaming, a dead tree black with tar",
+   "curioTypes": [
+    "Foul air",
+    "Harvest",
+    "Save",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Old derrick",
+   "look": "the walking ground is trodden earth; behind it a tall wooden derrick of acid-eaten timbers over a tar seep, buckets on ropes",
+   "curioTypes": [
+    "Storage",
+    "Arms cache",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fossil bank",
+   "look": "the walking ground is a clay bank path; behind it a clay cliff full of black tar seams and fossil bones",
+   "curioTypes": [
+    "Hidden treasure",
+    "Harvest",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sulphur vents",
+   "look": "the walking ground is yellow-crusted rock; behind it vents breathing yellow fumes, crystals round their lips",
+   "curioTypes": [
+    "Foul air",
+    "Spring",
+    "Trap",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sunken caravan",
+   "look": "the walking ground is a sandy track; behind it wagons sunk to their axles in a tar pool, a camel skeleton in the black",
+   "curioTypes": [
+    "Lucky find",
+    "Hidden treasure",
+    "Save",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ridge path",
+   "look": "the walking ground is a narrow ridge path of red rock, its rock filling the whole bottom quarter from edge to edge; behind it tar pools on both sides below",
+   "curioTypes": [
+    "Arms cache",
+    "Lurker",
+    "Capture",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Dripping sinkhole",
+   "look": "the walking ground is the slick rock lip of a sinkhole; behind it the great hole dropping into darkness, ooze dripping from its edges, an open space of rock at the back centre",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Tar lake shore",
+   "look": "the walking ground is a shingle of black pebbles; behind it a wide lake of glistening tar with great bubbles, bones sticking up from it, an open patch at the back centre",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

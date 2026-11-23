@@ -1,0 +1,404 @@
+{
+ "locationType": "Wastes",
+ "enemy": "Vampires",
+ "location": "The desert caravanserai",
+ "curios": [
+  {
+   "name": "Moneychanger's brass tray",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "a low round brass tray table on carved wooden legs, stacks of gold coins under its hinged, locked brass lid of pierced work",
+   "opened": "the same low brass tray table with its pierced lid hinged back, the tray bare",
+   "skills": [
+    "Roguery",
+    "Negotiation",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Coffer on a saddle stand",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden saddle stand holding an ornate tasselled camel saddle, a small sealed coffer strapped between its two horns",
+   "opened": "the same saddle stand and tasselled camel saddle, the straps between its horns cut and hanging, the coffer gone",
+   "skills": [
+    "Animal Handling",
+    "Roguery",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Bride in the litter",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "large",
+   "look": "a curtained wooden litter set down on its carrying poles, its silk curtains half open, a curvy woman in silk veils sitting inside on cushions with her wrists bound in red silk cord, her face hidden behind a veil",
+   "opened": "the same curtained litter on its carrying poles with its silk curtains thrown back, cut red silk cords on the empty cushions, nobody there",
+   "skills": [
+    "Roguery",
+    "Tailoring",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Guard who hates the nights",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad, muscular man in a loose desert robe open over his bare chest sitting on a rolled carpet with his head in his hands, face hidden, a packed camel bag at his feet",
+   "opened": "the same rolled carpet with nobody on it, the camel bag gone, a few footprints leading off in the dust",
+   "skills": [
+    "Negotiation",
+    "Leadership",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Day-keeper asleep",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a loose robe slipping off one shoulder asleep on a low stool, leaning back against a stack of rolled carpets, head tipped, eyes closed, mouth open, a ring of iron keys at her belt",
+   "opened": "the same woman awake on the low stool, tied hand and foot to it with rope, a cloth gag in her mouth, glaring, the ring of keys on the floor at her feet",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Blood cactus in a pot",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a squat ribbed barrel cactus in a big glazed clay pot, crowned with dark red flowers, red sap weeping from its spines",
+   "opened": "the same barrel cactus in its clay pot with its flowers cut away and the red sap scraped from its ribs",
+   "skills": [
+    "Nature",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Black silk bolts",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a cedar trestle stacked high with bolts of black silk and red velvet, a rolled length of gold brocade on top",
+   "opened": "the same cedar trestle left bare but for one unrolled scrap of black silk",
+   "skills": [
+    "Tailoring",
+    "Negotiation",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Lacquered vial cabinet",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a black-lacquered cabinet of many small drawers on short legs, a silver tea set on its top, one drawer half open showing small corked vials of dark red liquid",
+   "opened": "the same black-lacquered cabinet with every drawer pulled out and empty, the silver tea set pushed aside",
+   "skills": [
+    "Alchemy",
+    "Lore",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Cool water jars",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "three tall porous clay water jars on a wooden stand, beaded with cool damp, a brass cup hung on a peg",
+   "opened": "the same wooden stand with its three clay jars tipped and empty, the brass cup lying beside them",
+   "skills": [
+    "Doctor",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Bat-packed amphorae",
+   "holds": [
+    "injure"
+   ],
+   "type": "Vermin",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden rack of tall clay amphorae lying on their sides, black bats packed into their mouths and clinging to their necks",
+   "opened": "the same wooden rack of amphorae, their mouths empty and quiet, droppings on the rack",
+   "skills": [
+    "Animal Handling",
+    "Survival",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Pilgrim's sun lamp",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall brass oil lamp on a tripod, a polished brass sun disc fixed behind its wick, its oil bowl full",
+   "opened": "the same tall brass lamp and sun disc, its wick burned black and its oil bowl empty",
+   "skills": [
+    "Spirit",
+    "Lore",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Candle-ringed feast tray",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "medium",
+   "look": "a low brass feast tray on a carved stand ringed with burning blood-red candles, goblets of dark wine and a dish of figs gone black",
+   "opened": "the same brass feast tray with its candles snuffed to cold black wicks, the goblets tipped over and empty",
+   "skills": [
+    "Spirit",
+    "Magic",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Barred day shutters",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "two tall cedar shutter panels studded with iron, standing shut together in a timber frame, a heavy wooden bar across them and a black banner draped over the top",
+   "opened": "the same timber frame with its cedar shutters swung open, the wooden bar lying on the ground",
+   "skills": [
+    "Athletics",
+    "Crafting",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Dancer who stands too still",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in silk veils standing very still on a round cushion, her face hidden by veils, long pale fingers with sharp nails folded at her waist",
+   "opened": "the same round cushion empty, her silk veils fallen in a heap on it",
+   "skills": [
+    "Spirit",
+    "Melee",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Sand road to the walls",
+   "look": "the walking ground is a sandy caravan road; behind it the caravanserai's high mud-brick wall with black banners hanging limp, two date palms at one side and dunes beyond",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Hire",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Courtyard",
+   "look": "the walking ground is the worn flagstones of the courtyard; behind it arcades of sealed rooms with shuttered doors, a dry fountain at the back and a palm in a stone planter",
+   "curioTypes": [
+    "Spring",
+    "Storage",
+    "Capture",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Stables",
+   "look": "the walking ground is straw-strewn packed earth; behind it wooden stalls with dozing camels, saddles and bridles on pegs, a hay loft above",
+   "curioTypes": [
+    "Lucky find",
+    "Storage",
+    "Hire",
+    "Vermin"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Gallery of sealed rooms",
+   "look": "the walking ground is the tiled deck of a covered upper walkway, filling the whole bottom quarter from edge to edge; behind it a row of doors nailed shut with planks, blood-red candles burning in niches between them",
+   "curioTypes": [
+    "Rescue",
+    "Curse",
+    "Lurker",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Kitchen yard",
+   "look": "the walking ground is ash-strewn tiles; behind it domed clay bread ovens, copper pots on hooks, sacks and jars along the wall",
+   "curioTypes": [
+    "Storage",
+    "Spring",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tea room",
+   "look": "the walking ground is a carpeted floor; behind it low cushions and carved latticed screens, brass lamps hanging on chains, shuttered windows",
+   "curioTypes": [
+    "Cabinet",
+    "Curse",
+    "Stash",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bathhouse",
+   "look": "the walking ground is wet blue-tiled floor; behind it a domed hall with star-shaped holes in the dome, a sunken pool behind a low marble rail, steam drifting",
+   "curioTypes": [
+    "Spring",
+    "Lurker",
+    "Blessing"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Rooftop",
+   "look": "the walking ground is the flat mud-brick roof, its deck filling the whole bottom quarter from edge to edge; behind it a low parapet, wind-catcher towers and the dunes at dusk beyond",
+   "curioTypes": [
+    "Blessing",
+    "Vermin",
+    "Barrier",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cellar of coffins",
+   "look": "the walking ground is the packed-earth floor of a vaulted cellar; behind it plain wooden coffins on trestles and racks of amphorae, bats hanging from the vault",
+   "curioTypes": [
+    "Curse",
+    "Vermin",
+    "Lurker",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Moneychanger's hall",
+   "look": "the walking ground is polished tiles; behind it a long counter with brass scales and ledgers, a black banner on the wall and iron-bound strongboxes behind the counter",
+   "curioTypes": [
+    "Stash",
+    "Barrier",
+    "Capture",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Moon garden",
+   "look": "the walking ground is a raked gravel path; behind it a walled garden of dark-flowering cacti in stone beds and dry marble fountains, a crescent moon above",
+   "curioTypes": [
+    "Harvest",
+    "Blessing",
+    "Stash",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Great gate",
+   "look": "the walking ground is packed sand before the gate; behind it the caravanserai's tall arched gate of iron-studded cedar standing ajar, black banners on either side and bats roosting in the arch, the sand inside the arch clear",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Master's hall",
+   "look": "the walking ground is a long red carpet over black tiles; behind it a stepped dais at one side with a high carved cedar throne, blood-red candles on tall iron stands, black banners on the walls, an open space at the back centre",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Vermin": "a nest or swarm of stinging or biting creatures: bats, scorpions, flies (the image model refuses rigged weapons, E-0398 v25)"
+ }
+}

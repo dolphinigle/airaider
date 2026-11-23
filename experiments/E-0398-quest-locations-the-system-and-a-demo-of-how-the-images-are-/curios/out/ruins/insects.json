@@ -1,0 +1,383 @@
+{
+ "locationType": "Ruins",
+ "enemy": "Insects",
+ "location": "The mound ruins",
+ "curios": [
+  {
+   "name": "Clay-crusted wishing fountain",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a small round city fountain basin crusted over with hard red termite clay, old coins glinting through the clay in its bowl",
+   "opened": "the same clay-crusted fountain basin with its bowl chipped open and the coins gone",
+   "skills": [
+    "Mining",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Box in a termite chimney",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "a man-tall chimney of ridged red termite clay, the corner of a small iron-bound box jutting from its side",
+   "opened": "the same termite chimney with a hole broken in its side where the box was",
+   "skills": [
+    "Mining",
+    "Nature",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Paralysed hunter on a clay shelf",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "large",
+   "look": "a broad bare-chested man lying stiff on a ledge of hard mound clay, glistening resin on his limbs, his head turned away",
+   "opened": "the same ledge of mound clay with broken resin flakes on it, nobody there",
+   "skills": [
+    "Doctor",
+    "Alchemy",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Exterminator for hire",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit woman in a leather apron over a bare midriff, goggles pushed up on her head, sitting on a cask of smoke powder with a bellows smoker at her feet",
+   "opened": "the same cask with the bellows smoker left on it, nobody there",
+   "skills": [
+    "Negotiation",
+    "Leadership",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Herder milking a giant aphid",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "large",
+   "look": "a broad hairy-chested man kneeling beside a giant pale-green aphid, milking sweet honeydew from it into a clay jar, his back half turned",
+   "opened": "the same broad man kneeling beside the giant aphid with his hands tied behind his back with rope, the clay jar tipped over",
+   "skills": [
+    "Roguery",
+    "Animal Handling",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Giant moth cocoon",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a huge empty golden moth cocoon as tall as a man standing on end, split at its top, its raw silk shining",
+   "opened": "the same cocoon unwound to a thin husk, loose silk threads round its foot",
+   "skills": [
+    "Tailoring",
+    "Nature",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Gnawed grain bin",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a tall wooden city grain bin on legs, gnawed holes in its sides, still half full of golden grain",
+   "opened": "the same grain bin scooped empty, a little grain spilled below its holes",
+   "skills": [
+    "Cooking",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Statue swallowed by a mound",
+   "holds": [
+    "gold",
+    "item"
+   ],
+   "type": "Hidden treasure",
+   "form": "object",
+   "size": "large",
+   "look": "a marble statue's head and shoulders poking out of a mound of chewed red clay, a jewelled necklace round its stone neck",
+   "opened": "the same marble head in its clay mound with the necklace gone and the clay dug away from its neck",
+   "skills": [
+    "Mining",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Shelter in a giant wine cask",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "large",
+   "look": "a giant wine cask lying on its side with a door cut in its end, cleared of bugs, a smoky fire burning in a pot before it",
+   "opened": "the same giant cask with its smoke pot burned out, blankets rumpled inside the door",
+   "skills": [
+    "Survival",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Bombardier beetle on a block",
+   "holds": [
+    "injure"
+   ],
+   "type": "Vermin",
+   "form": "object",
+   "size": "medium",
+   "look": "a big dark beetle the size of a dog crouched on a stone block, steam hissing from its rear end",
+   "opened": "the same stone block bare, a smear of scorched black on it",
+   "skills": [
+    "Animal Handling",
+    "Nature",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Bug-hunters' fire-pot crate",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "an open crate of round clay fire-pots with rag wicks, packed in straw, a tinderbox on top",
+   "opened": "the same crate with only loose straw and one cracked pot left in it",
+   "skills": [
+    "Alchemy",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Mosquito-thick rain barrel",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden rain barrel brimming with still green water, wriggling larvae in it and a black cloud of mosquitoes over it",
+   "opened": "the same rain barrel tipped over and drained, no mosquitoes",
+   "skills": [
+    "Nature",
+    "Doctor",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Clay mound over an arch",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a tall heap of hard red mound clay grown over a stone street arch, sealing it shut, burrow holes all over it",
+   "opened": "the same clay mound broken open through the middle, the stone arch showing through",
+   "skills": [
+    "Mining",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Centipede in a drainpipe",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a broad broken clay drainpipe section lying on its side, long red legs and feelers showing in its dark open end",
+   "opened": "the same clay drainpipe lying empty, a shed leg left at its mouth",
+   "skills": [
+    "Ranged",
+    "Melee",
+    "Animal Handling"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Mound-choked avenue",
+   "look": "the walking ground is a cleared strip of old paving; behind it red clay mounds swallowing house fronts to their roofs, burrow holes everywhere, husks heaped at the mounds' feet",
+   "curioTypes": [
+    "Barrier",
+    "Lucky find",
+    "Lurker",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Burrowed city wall",
+   "look": "the walking ground is trampled earth along the old city wall; behind it the wall riddled with round burrows, webs over some, chewed rubble below",
+   "curioTypes": [
+    "Lurker",
+    "Vermin",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Termite cathedral",
+   "look": "the walking ground is the old nave floor; behind it the cathedral's pillars and arches coated in ridged red clay, clay spires grown up through the broken roof",
+   "curioTypes": [
+    "Hidden treasure",
+    "Stash",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Larder tunnels",
+   "look": "the walking ground is the smooth clay floor of a wide tunnel; behind it clay walls with ledges holding webbed bundles, egg sacs hanging in the dark",
+   "curioTypes": [
+    "Rescue",
+    "Storage",
+    "Sickness"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Egg chamber",
+   "look": "the walking ground is a clay floor; behind it rows of pale glistening egg sacs on the walls, a husk-strewn ramp at one side",
+   "curioTypes": [
+    "Rescue",
+    "Vermin",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fungus garden",
+   "look": "the walking ground is a damp earth path; behind it beds of pale fungus on chewed leaves, tended rows under a clay vault",
+   "curioTypes": [
+    "Storage",
+    "Rest spot",
+    "Sickness"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Webbed bell tower",
+   "look": "the walking ground is the flagstone yard of a bell tower; behind it the tower wrapped in thick grey webs from top to foot, its bell hanging in silk",
+   "curioTypes": [
+    "Harvest",
+    "Lurker",
+    "Barrier",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Husk-strewn market",
+   "look": "the walking ground is a market square; behind it stalls buried in clay, empty insect husks heaped on the counters, burrows under the awnings",
+   "curioTypes": [
+    "Stash",
+    "Arms cache",
+    "Hire",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Aphid pens",
+   "look": "the walking ground is a gravel path; behind it an old city park fenced into pens of giant aphids grazing on vines, clay mounds at the corners",
+   "curioTypes": [
+    "Capture",
+    "Rest spot",
+    "Vermin",
+    "Hidden treasure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Buried aqueduct",
+   "look": "the walking ground is a rubble path; behind it aqueduct arches buried in a long ridge of clay mounds, a few arches still open",
+   "curioTypes": [
+    "Sickness",
+    "Barrier",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hive mound",
+   "look": "the walking ground is chewed rubble before a great mound; behind it a hive mound taller than any tower with burrow mouths in its sides, husks and bones heaped at its foot at both sides",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Queen's chamber",
+   "look": "the walking ground is the smooth floor of a vast clay hall; behind it glistening ridged clay walls, egg sacs in rows at both sides, a dark opening at one side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Vermin": "a nest or pen of stinging or biting creatures: hornets, rats, bats, geese (the image model refuses rigged weapons, E-0398 v25)"
+ }
+}

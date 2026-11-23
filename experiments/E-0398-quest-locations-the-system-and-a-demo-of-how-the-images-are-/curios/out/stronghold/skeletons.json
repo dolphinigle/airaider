@@ -1,0 +1,367 @@
+{
+ "locationType": "Stronghold",
+ "enemy": "Skeletons",
+ "location": "The fallen keep",
+ "curios": [
+  {
+   "name": "Paymaster's last coffer",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "person",
+   "size": "medium",
+   "look": "a seated skeleton in rusted chain mail on a stone bench, an iron pay coffer with a hasp clutched in its bony arms, its skull bowed over it",
+   "opened": "the same skeleton slumped to one side on the bench, the iron coffer open and empty in its bony lap",
+   "skills": [
+    "Spirit",
+    "Roguery",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Ossuary shelf",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Treasure room",
+   "form": "object",
+   "size": "large",
+   "look": "a free-standing stone shelf stacked tight with skulls and long bones in neat rows, a small sealed bronze box showing between two skulls on its middle shelf",
+   "opened": "the same stone shelf of skulls and bones with a gap on its middle shelf where the box was, two skulls set aside",
+   "skills": [
+    "Lore",
+    "Mining",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Adventurer under a pillar",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in torn leathers lying on her side, both legs trapped under a fallen stone pillar, face turned away, long hair spilling over the stone",
+   "opened": "the same fallen stone pillar rolled aside, a dropped sword and a torn strip of leather beside it, nobody there",
+   "skills": [
+    "Athletics",
+    "Doctor",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Apprentice at the bone pile",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad-shouldered man in a sleeveless black hooded robe kneeling with his back turned, sorting bones into a heap, a small lantern burning green beside him",
+   "opened": "the same man kneeling by the bone heap, wrists roped behind his back and ankles tied, a cloth gag in his mouth, hood fallen back, head down",
+   "skills": [
+    "Magic",
+    "Roguery",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Grave-moss marker",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a toppled grey grave marker lying on a mound of earth, crusted thick with pale glowing green moss",
+   "opened": "the same toppled grave marker scraped bare, a few green tufts of moss on the earth below it",
+   "skills": [
+    "Nature",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Gravedigger's barrow",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden wheelbarrow loaded with spades, picks, coils of rope, a folded canvas and an unlit lantern, earth caked on its wheel",
+   "opened": "the same wooden wheelbarrow empty, a little loose earth in its bed",
+   "skills": [
+    "Crafting",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Knight's grave gifts",
+   "holds": [
+    "item"
+   ],
+   "type": "Shrine",
+   "form": "object",
+   "size": "medium",
+   "look": "a cracked stone grave marker with a rusted knight's helm set on top, a cloth-wrapped bundle and a silver locket on a chain laid at its foot",
+   "opened": "the same grave marker with the rusted helm on top, the ground at its foot bare, a single dry flower left there",
+   "skills": [
+    "Spirit",
+    "Lore",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Chapel well",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a round stone well-head with a wooden winch and rope, a wooden bucket of clear water on its rim",
+   "opened": "the same stone well-head with the bucket upturned and empty on its rim, the rope wound up",
+   "skills": [
+    "Spirit",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Leaning masonry stack",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a tall leaning stack of cracked masonry blocks from a fallen tower, the top blocks tilting out over nothing",
+   "opened": "the same stack of masonry blocks pushed down into a low safe heap of tumbled stones",
+   "skills": [
+    "Mining",
+    "Crafting",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Garrison grindstone",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a big round grindstone on a wooden pedal frame, a bucket of oil and a bundle of rusted swords beside it",
+   "opened": "the same grindstone frame, the bucket of oil half used, the swords gone, bright metal dust on the stone",
+   "skills": [
+    "Smithing",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Mouldering bone heap",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high heap of mouldering bones and rotted rags giving off a faint green haze",
+   "opened": "the same heap of bones and rags burned down to a low black, smokeless heap",
+   "skills": [
+    "Doctor",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Bone-woven portcullis",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a short iron portcullis set between two square stone posts, lowered to the ground, long bones and ribs woven through its bars",
+   "opened": "the same stone posts with the iron portcullis raised high between them, scattered bones at its foot",
+   "skills": [
+    "Magic",
+    "Spirit",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Skeleton playing dead",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "person",
+   "size": "medium",
+   "look": "a skeleton in rusted mail sprawled sitting against a heap of bones, a rusted sword under its bony hand, one eye socket with a faint green glow",
+   "opened": "the same spot with the skeleton broken apart into loose bones, its rusted sword snapped beside them",
+   "skills": [
+    "Melee",
+    "Survival"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Graveyard approach",
+   "look": "the walking ground is a weed-grown causeway; behind it broken grave markers leaning in long grass, the keep's gate tower rising at one side, rusted shields lying in the weeds",
+   "curioTypes": [
+    "Save",
+    "Harvest",
+    "Shrine",
+    "Rockfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Gatehouse passage",
+   "look": "the walking ground is the flagstone passage under the gate arch; behind it a rusted portcullis raised in its slot, murder holes in the vault, bones swept into the corners",
+   "curioTypes": [
+    "Barrier",
+    "Lurker",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bone-strewn bailey",
+   "look": "the walking ground is cracked flags strewn with bones; behind it collapsed barracks with fallen roofs, a broken cart, the keep's grey wall",
+   "curioTypes": [
+    "Spring",
+    "Storage",
+    "Foul air",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Silent barracks",
+   "look": "the walking ground is rotted floorboards; behind it rows of rotted bunks with skeletons lying in them, rusted shields hung on pegs above",
+   "curioTypes": [
+    "Stash",
+    "Capture",
+    "Arms cache",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Chapel of the dead",
+   "look": "the walking ground is the flagstone aisle of a chapel; behind it broken pews, a cracked altar, grave markers stacked against the walls under a broken window",
+   "curioTypes": [
+    "Spring",
+    "Shrine",
+    "Barrier",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Wall-walk",
+   "look": "the walking ground is the broad stone wall-walk of the keep wall, its deck filling the whole bottom quarter from edge to edge; behind it the crenellations with rusted shields wedged in the gaps, beyond it a misty graveyard far below",
+   "curioTypes": [
+    "Rockfall",
+    "Arms cache",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Garrison graveyard",
+   "look": "the walking ground is a muddy path; behind it rows of leaning grave markers, some dug open, an iron fence and a black yew",
+   "curioTypes": [
+    "Harvest",
+    "Storage",
+    "Capture",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Collapsed tower",
+   "look": "the walking ground is a rubble-strewn floor; behind it the tower's cracked inner wall open to the sky, fallen beams and blocks heaped at the sides",
+   "curioTypes": [
+    "Rockfall",
+    "Save",
+    "Barrier",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Mess hall",
+   "look": "the walking ground is the long flagstone floor of the mess; behind it trestle tables with skeletons seated at dusty plates, a cold hearth, rusted shields on the wall",
+   "curioTypes": [
+    "Arms cache",
+    "Stash",
+    "Treasure room"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ossuary",
+   "look": "the walking ground is the stone floor of a low vaulted ossuary; behind it walls built of stacked skulls and long bones, a bone-framed niche at one side",
+   "curioTypes": [
+    "Treasure room",
+    "Foul air",
+    "Shrine",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Necromancer's barrow",
+   "look": "the walking ground is the earth floor of a long barrow; behind it standing stones lining the walls, bones heaped against them, green grave-light from a stone altar far at the back",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Commander's hall",
+   "look": "the walking ground is the flagstone floor of the keep's high hall; behind it rotted banners hanging from the beams, a skeletal lord seated on a stone throne at one side, rusted shields along the walls",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

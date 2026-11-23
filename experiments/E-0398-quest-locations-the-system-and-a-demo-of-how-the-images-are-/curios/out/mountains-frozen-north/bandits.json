@@ -1,0 +1,376 @@
+{
+ "locationType": "Mountains / Frozen North",
+ "enemy": "Bandits",
+ "location": "The toll pass",
+ "curios": [
+  {
+   "name": "Toll keg on a stump",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a small iron-hooped keg set on a stump by the road, a coin slot cut in its top, a padlock on its lid",
+   "opened": "the same keg on its stump with its lid broken open, empty",
+   "skills": [
+    "Roguery",
+    "Smithing",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Box under a wagon wheel",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a broken wagon wheel lying flat in the snow on top of a small sealed box",
+   "opened": "the same broken wheel tipped up, a box-shaped dent in the snow under it",
+   "skills": [
+    "Athletics",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Roped to the toll post",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad bare-chested man roped sitting to the toll barrier post, snow on his shoulders, head bowed",
+   "opened": "the same toll post with cut ropes lying slack round its foot, nobody there",
+   "skills": [
+    "Roguery",
+    "Melee",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Mule-driver without pay",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a fur-trimmed vest open over a low-cut shirt, sitting on a pack saddle with a mule's halter in her lap, her back half turned",
+   "opened": "the same pack saddle in the snow with the halter left on it, nobody there",
+   "skills": [
+    "Negotiation",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Toll-keeper asleep in his chair",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a burly hairy-chested man in an open sheepskin coat asleep in a wooden chair by a brazier, eyes closed, mouth open in a snore, a money bag on his belt",
+   "opened": "the same burly man now awake, tied hand and foot to the chair with rope, a gag in his mouth, the money bag gone",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Split geode",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a waist-high grey geode boulder split open down the middle, its hollow inside lined with glittering purple crystals",
+   "opened": "the same split geode with its crystals chipped out, grey and bare inside",
+   "skills": [
+    "Mining",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Seized trade bales",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "bales of wool and bolts of dyed cloth stacked under a stretched hide, ropes round them",
+   "opened": "the same stretched hide with only a single bale left under it",
+   "skills": [
+    "Tailoring",
+    "Negotiation",
+    "Animal Handling"
+   ]
+  },
+  {
+   "name": "Disguise trunk",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "an open leather trunk spilling fine clothes, wigs and a hand mirror, a small velvet jewel case on top",
+   "opened": "the same leather trunk with its clothes pulled out and the velvet jewel case gone",
+   "skills": [
+    "Tailoring",
+    "Roguery",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Roadside cookfire",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "medium",
+   "look": "a stone fire ring with a goat haunch on a spit, a log seat and a pot of tea",
+   "opened": "the same fire ring burned down to embers, the spit bare and the tea pot empty",
+   "skills": [
+    "Cooking",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Boulders on a prop",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a tall stack of rounded grey boulders on a slope of scree, held back by a single wooden prop wedged under the bottom one",
+   "opened": "the same boulders tumbled down into a low heap, the prop lying broken",
+   "skills": [
+    "Ranged",
+    "Athletics",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Looted armour heap",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a heap of looted helmets, mail shirts and round shields on a tarp",
+   "opened": "the same tarp with the best pieces gone, a few dented helmets left",
+   "skills": [
+    "Smithing",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Drugged wine cask",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "medium",
+   "look": "a wine cask on a trestle with a tap, a little blue bottle of sleeping draught tipped beside it",
+   "opened": "the same wine cask on its trestle with its tap knocked out, empty, the blue bottle gone",
+   "skills": [
+    "Alchemy",
+    "Cooking",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Weighted toll barrier",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a heavy log toll barrier on a pivot post, weighted with a stone, chained down and padlocked",
+   "opened": "the same log barrier swung up on its pivot, the chain hanging loose",
+   "skills": [
+    "Negotiation",
+    "Smithing",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Ambusher behind a rock pile",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "person",
+   "size": "medium",
+   "look": "a waist-high pile of stacked rocks, a hooded man crouched low behind it, only his hood and one bare muscular shoulder showing",
+   "opened": "the same rock pile with nobody behind it, a scuffed hollow in the snow",
+   "skills": [
+    "Melee",
+    "Ranged",
+    "Intimidation"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Toll barrier road",
+   "look": "the walking ground is a rutted mountain road; behind it a heavy log toll barrier at a stone hut, a wanted poster on a post, the pass climbing beyond",
+   "curioTypes": [
+    "Barrier",
+    "Stash",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Wanted-poster bend",
+   "look": "the walking ground is the snowy bend of the road; behind it a post covered with wanted posters, a cliff above, a broken wagon at the roadside",
+   "curioTypes": [
+    "Lucky find",
+    "Rockfall",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Lean-to camp",
+   "look": "the walking ground is trampled snow; behind it lean-tos of poles and hides round a cookfire, loot piled under tarps, a pot on a tripod",
+   "curioTypes": [
+    "Rest spot",
+    "Hire",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Loot heap",
+   "look": "the walking ground is muddy snow; behind it heaps of looted goods, carts and barrels, a canvas tarp half pulled off",
+   "curioTypes": [
+    "Arms cache",
+    "Storage",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cookfire ledge",
+   "look": "the walking ground is a ledge of flat rock; behind it a cookfire under an overhang, a spit and kettles, the valley below",
+   "curioTypes": [
+    "Rest spot",
+    "Sickness",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Rope bridge",
+   "look": "the walking ground is the broad plank deck of a rope bridge, filling the whole bottom quarter from edge to edge; behind its rope rail a deep gorge drops away, the far side's road beyond",
+   "curioTypes": [
+    "Barrier",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Rockfall chute",
+   "look": "the walking ground is a gravel path below a chute; behind it a steep gully of loose rock, boulders stacked at its top",
+   "curioTypes": [
+    "Rockfall",
+    "Lurker",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Lookout rocks",
+   "look": "the walking ground is bare rock; behind it a lookout rock with a signal fire pile, the road winding below",
+   "curioTypes": [
+    "Capture",
+    "Arms cache",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Mule track",
+   "look": "the walking ground is a narrow snowy track; behind it a mule train's tracks along a cliff, a dropped load and a fallen mule's harness",
+   "curioTypes": [
+    "Hire",
+    "Lucky find",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Snow-buried wagon road",
+   "look": "the walking ground is a snowy road; behind it a line of snowed-in wagons, a broken axle, crates lying open",
+   "curioTypes": [
+    "Cabinet",
+    "Sickness",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Smugglers' cave",
+   "look": "the walking ground is the rock floor of a cave; behind it a smugglers' cave piled with crates and barrels, lanterns on hooks, a ladder up to a loft",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Hideout",
+   "look": "the walking ground is trampled snow before a hideout; behind it a log hall built into the rock face, torches by its door, loot piled outside",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

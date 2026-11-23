@@ -1,0 +1,385 @@
+{
+ "locationType": "Settlement",
+ "enemy": "Gargoyles",
+ "location": "The rooftops",
+ "curios": [
+  {
+   "name": "Purse in a chimney pot",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a squat brick chimney base with three tall clay chimney pots, a knotted rope tied round one pot and a cloth purse wedged in its sooty mouth",
+   "opened": "the same chimney base and pots with the knotted rope cut, the pot's mouth empty",
+   "skills": [
+    "Athletics",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Box in a gargoyle's claws",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a crouching stone gargoyle, cracked and still, a small sealed iron-bound coffer clutched in its stone claws",
+   "opened": "the same stone gargoyle with its claws broken open and empty, chips of stone at its feet",
+   "skills": [
+    "Mining",
+    "Magic",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Bell-ringer's daughter under a fallen block",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a laced bodice and long skirt lying on her side pinned at the legs under a fallen carved stone block, her face hidden in her arm, dust on her hair",
+   "opened": "the same carved stone block rolled aside, a dropped bell rope in the dust, nobody there",
+   "skills": [
+    "Athletics",
+    "Mining",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Steeplejack coiling rope",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit woman in a sleeveless shirt and a climbing harness sitting on a roll of lead sheeting, coiling a long climbing rope on her knee, seen from behind",
+   "opened": "the same roll of lead sheeting with an empty climbing harness left on it, nobody there",
+   "skills": [
+    "Negotiation",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Statue thief on a plinth",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad muscular man in a dark sleeveless jerkin sitting on an empty stone plinth, a carved stone head in a sack beside him, a coil of climbing rope over his shoulder, face hidden under a hood",
+   "opened": "the same man sitting on the plinth with his hands tied behind him, the rope coil and the sack on the leads beside him",
+   "skills": [
+    "Ranged",
+    "Athletics",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Fallen stained-glass panel",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a tall broken stained-glass window panel in a lead frame, leaning against a crate, pieces of deep red, blue and gold glass still in it",
+   "opened": "the same lead frame leaning against the crate, its coloured glass carefully taken out, empty",
+   "skills": [
+    "Artistry",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Roofers' slate pallet",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden pallet stacked with grey roof slates, rolls of lead sheet and a coil of rope, a roofer's hammer on top",
+   "opened": "the same pallet with a few cracked slates left on it",
+   "skills": [
+    "Mining",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Ward-carver's casket",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "small",
+   "look": "a small oak casket on a folding stool, its lid carved with spirals, small polished carved stones in a velvet tray inside",
+   "opened": "the same casket on the folding stool, its velvet tray empty",
+   "skills": [
+    "Lore",
+    "Magic",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Rooftop herb garden bench",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "large",
+   "look": "a carved stone bench among clay pots of herbs and a little lemon tree in a tub, a folded blanket on the bench",
+   "opened": "the same stone bench with the blanket thrown off, the herb pots picked bare",
+   "skills": [
+    "Nature",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Leaning chimney stack",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a tall brick chimney stack leaning badly out of true, loose bricks perched on its top, a long crack up its side",
+   "opened": "the same chimney stack pushed down into a low heap of bricks",
+   "skills": [
+    "Mining",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Bell-ringers' frame",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "War cry",
+   "form": "object",
+   "size": "large",
+   "look": "a wooden frame on legs hung with a row of bronze hand bells, smallest to largest, leather handles on each",
+   "opened": "the same wooden frame with the bells hung still, two of them lifted off and set on top",
+   "skills": [
+    "Artistry",
+    "Leadership",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Burst soot sacks",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "medium",
+   "look": "three bulging sweep's sacks of soot, one split open, a cloud of black soot hanging thick over them",
+   "opened": "the same sacks tied shut and stacked, the soot settled in a black ring round them",
+   "skills": [
+    "Survival",
+    "Tailoring",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Collapsed scaffold",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a chest-high jumble of fallen scaffold poles and planks still lashed with rope, a roofer's ladder snapped in two on top",
+   "opened": "the same scaffold poles cut loose and stacked to one side, a clear way past",
+   "skills": [
+    "Athletics",
+    "Crafting",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Monk statue with claws",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a weathered stone statue of a hooded monk on a low plinth, stone wings folded under the robe, a clawed stone foot showing at its hem",
+   "opened": "the same statue broken off at the knees, its hooded top half lying cracked beside the plinth",
+   "skills": [
+    "Spirit",
+    "Melee",
+    "Lore"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Roof ridge",
+   "look": "the walking ground is the broad lead walkway along a roof ridge, filling the whole bottom quarter from edge to edge; behind it steep slate roofs and chimney stacks, the town's roofs falling away below, the cathedral spire beyond",
+   "curioTypes": [
+    "Lucky find",
+    "Rockfall",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Gutter walk",
+   "look": "the walking ground is the wide lead gutter between two roofs, its floor filling the whole bottom quarter; behind it a steep slate roof with dormer windows, a rain spout shaped as a snarling face",
+   "curioTypes": [
+    "Stash",
+    "Save",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Parapet walk",
+   "look": "the walking ground is the stone parapet walk along the cathedral roof, its deck filling the whole bottom quarter; behind its low carved parapet the night town far below, empty plinths along the rail",
+   "curioTypes": [
+    "War cry",
+    "Lurker",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bell chamber",
+   "look": "the walking ground is the plank floor of the bell chamber; behind it great bronze bells hanging in a timber frame, open louvred arches looking out on the night",
+   "curioTypes": [
+    "War cry",
+    "Save",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cathedral leads",
+   "look": "the walking ground is the flat lead roof of the cathedral aisle; behind it the tall clerestory windows glowing faintly, flying buttresses arching over, cracked statues on their tops",
+   "curioTypes": [
+    "Harvest",
+    "Rest spot",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Roof garden",
+   "look": "the walking ground is the flagged roof terrace of a rich house; behind it a low balustrade with urns, potted trees, the cathedral's dark bulk beyond the roofs",
+   "curioTypes": [
+    "Rest spot",
+    "Hire",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Scaffold deck",
+   "look": "the walking ground is a wide plank scaffold deck, filling the whole bottom quarter from edge to edge; behind it a half-mended roof with stripped battens, a hoist wheel, stone rubble heaped on the planks at the sides",
+   "curioTypes": [
+    "Storage",
+    "Barrier",
+    "Rockfall",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Chimney forest",
+   "look": "the walking ground is a flat roof among chimneys; behind it dozens of brick chimney stacks and clay pots of all heights, thin smoke from a few, washing on a line between two",
+   "curioTypes": [
+    "Foul air",
+    "Stash",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Plinth gallery",
+   "look": "the walking ground is the stone gallery round the transept roof, its deck filling the whole bottom quarter; behind it a row of empty plinths, stone rubble and broken wings at their feet, carved wards on the wall",
+   "curioTypes": [
+    "Capture",
+    "Lucky find",
+    "Lurker",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Clock face ledge",
+   "look": "the walking ground is the broad stone ledge below the town clock, its deck filling the whole bottom quarter; behind it the huge clock face, its hands stopped, the drop to the square far below beyond the ledge",
+   "curioTypes": [
+    "Cabinet",
+    "Rockfall",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Flying buttress",
+   "look": "the walking ground is the broad top of a flying buttress, its stone deck filling the whole bottom quarter from edge to edge; behind it the cathedral's tall pointed windows, the town far below",
+   "curioTypes": [],
+   "hosts": [
+    "fight"
+   ]
+  },
+  {
+   "name": "Spire gallery",
+   "look": "the walking ground is the broad stone gallery round the foot of the spire, its deck filling the whole bottom quarter; behind it the carved spire climbing out of the picture, cracked statues along the gallery rail at both sides",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Statue-crowned tower",
+   "look": "the walking ground is the flat stone roof of the tower, filling the whole bottom quarter; behind it a crown of tall winged statues round the rim at both sides, stone rubble heaped among them, the night town far below",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ]
+}

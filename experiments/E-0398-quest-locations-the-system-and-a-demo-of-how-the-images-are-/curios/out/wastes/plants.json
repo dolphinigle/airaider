@@ -1,0 +1,376 @@
+{
+ "locationType": "Wastes",
+ "enemy": "Plants",
+ "location": "The hungry oasis",
+ "curios": [
+  {
+   "name": "Coin-seeded pod",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a giant dry seed pod split open on the sand, gold coins packed inside it like seeds",
+   "opened": "the same split seed pod, empty inside",
+   "skills": [
+    "Nature",
+    "Roguery",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Coffer in a date cluster",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a huge fallen cluster of ripe dates on its stalk, a small sealed coffer tangled in among the stalks",
+   "opened": "the same fallen date cluster, its stalks pulled apart, nothing inside",
+   "skills": [
+    "Nature",
+    "Cooking",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Man in a flower bud",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Save",
+   "form": "person",
+   "size": "medium",
+   "look": "a huge closed pink tulip bud on a thick stalk, a broad, bare-chested man's head and shoulders sticking out of its top, eyes heavy with sleep",
+   "opened": "the same huge bud split open and empty, its petals hanging",
+   "skills": [
+    "Nature",
+    "Alchemy",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Pollen-drunk harvester",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a loose linen dress sitting in a basket of yellow pollen, eyes half closed, her skin and hair dusted gold",
+   "opened": "the same woman sitting by the pollen basket with her wrists and ankles roped, a cloth gag in her mouth, awake and glaring",
+   "skills": [
+    "Alchemy",
+    "Doctor",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Glowing lotus",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a giant lotus flower in a cracked stone basin of water, its petals glowing a faint gold",
+   "opened": "the same cracked stone basin with the lotus cut away, only its pad left floating",
+   "skills": [
+    "Nature",
+    "Alchemy",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Fig and pomegranate bush",
+   "holds": [
+    "goods"
+   ],
+   "type": "Forage",
+   "form": "object",
+   "size": "medium",
+   "look": "a squat thorny bush with glossy leaves, heavy with purple figs and split red pomegranates",
+   "opened": "the same thorny bush picked bare, a few leaves on the ground",
+   "skills": [
+    "Nature",
+    "Cooking",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Perfumer's still",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a copper still on a little brick stand, a heap of rose petals and a rack of small glass perfume bottles beside it",
+   "opened": "the same copper still on its brick stand, the bottle rack empty",
+   "skills": [
+    "Alchemy",
+    "Artistry",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Oasis spring",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a ring of mossy stones round a pool of clear bubbling water, reeds growing from its edge",
+   "opened": "the same ring of mossy stones with its pool sunk low and still",
+   "skills": [
+    "Nature",
+    "Doctor",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Spine-pod cactus",
+   "holds": [
+    "injure"
+   ],
+   "type": "Trap",
+   "form": "object",
+   "size": "medium",
+   "look": "a barrel cactus covered in long spines, swollen spiny pods ready to burst on its top",
+   "opened": "the same barrel cactus with its pods burst open and empty, spines scattered round it",
+   "skills": [
+    "Nature",
+    "Alchemy",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Torches and cane knives",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Arms cache",
+   "form": "object",
+   "size": "medium",
+   "look": "a bundle of oil-soaked torches and long cane knives leaning against a big clay water jar",
+   "opened": "the same clay water jar with one torch left leaning on it",
+   "skills": [
+    "Alchemy",
+    "Melee",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Musk flower",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "medium",
+   "look": "a waist-high fleshy purple flower with a wide open throat, a sweet pink haze rising from it",
+   "opened": "the same purple flower with its throat closed and wilted, no haze",
+   "skills": [
+    "Nature",
+    "Alchemy",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Root-lifted boulder",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a big boulder wrapped and lifted off the ground in thick knotted roots",
+   "opened": "the same thick roots cut through and hanging slack, the boulder rolled aside",
+   "skills": [
+    "Nature",
+    "Melee",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Blossom with teeth",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall stalk bent over under a heavy red blossom, a ring of thorny teeth inside its petals",
+   "opened": "the same tall stalk cut down, the red blossom lying shut on the ground",
+   "skills": [
+    "Nature",
+    "Ranged",
+    "Melee"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Desert edge",
+   "look": "the walking ground is firm sand; behind it the green of the oasis starting, palms and the great tree towering in the middle",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Trap"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Palm grove path",
+   "look": "the walking ground is a path of fallen fronds; behind it date palms heavy with fruit, vines hanging from them",
+   "curioTypes": [
+    "Lucky find",
+    "Forage",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Reed bank",
+   "look": "the walking ground is a muddy path along the water; behind it tall reeds and the blue pool, giant blooms in the shallows",
+   "curioTypes": [
+    "Spring",
+    "Harvest",
+    "Save"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Pool shore",
+   "look": "the walking ground is a shore of white sand; behind it the clear oasis pool and the great tree's roots reaching into it",
+   "curioTypes": [
+    "Spring",
+    "Harvest",
+    "Foul air",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fruit thicket",
+   "look": "the walking ground is a leafy path; behind it thickets of fruit bushes, pomegranates and figs, thorns among them",
+   "curioTypes": [
+    "Forage",
+    "Trap",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ruined caravan stop",
+   "look": "the walking ground is cracked flagstones; behind it a ruined mud-brick caravan stop overgrown with vines, flowers in its windows",
+   "curioTypes": [
+    "Cabinet",
+    "Capture",
+    "Stash",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bloom terrace",
+   "look": "the walking ground is a terrace of old paving; behind it giant blooms as tall as people, pollen drifting",
+   "curioTypes": [
+    "Foul air",
+    "Save",
+    "Arms cache",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Old aqueduct",
+   "look": "the walking ground is the broad stone top of a low aqueduct, filling the whole bottom quarter from edge to edge; behind it the green oasis below, vines on the arches",
+   "curioTypes": [
+    "Arms cache",
+    "Barrier",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Spore hollow",
+   "look": "the walking ground is soft mossy earth; behind it a hollow of fat pods puffing spore clouds, thorn walls round it",
+   "curioTypes": [
+    "Foul air",
+    "Lurker",
+    "Trap"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Root-buckled courtyard",
+   "look": "the walking ground is paving heaved up by roots; behind it the walls of an old garden house split by great roots",
+   "curioTypes": [
+    "Cabinet",
+    "Save",
+    "Capture",
+    "Arms cache"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Overgrown garden",
+   "look": "the walking ground is a garden path half lost in moss; behind it thorn walls, giant blooms and the trunk of the heart-tree throbbing faintly, an open space at the back centre",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Under the heart-tree",
+   "look": "the walking ground is a bed of fallen leaves among roots; behind it the vast trunk of the great tree, roots like walls and glowing sap in its bark, an open space at the back centre",
+   "curioTypes": [
+    "Harvest",
+    "Stash",
+    "Cabinet",
+    "Forage"
+   ],
+   "hosts": [
+    "curio",
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

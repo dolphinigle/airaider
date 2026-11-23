@@ -1,0 +1,385 @@
+{
+ "locationType": "Ruins",
+ "enemy": "Vampires",
+ "location": "The old noble quarter",
+ "curios": [
+  {
+   "name": "Harpsichord with a false lid",
+   "holds": [
+    "gold",
+    "item"
+   ],
+   "type": "Hidden treasure",
+   "form": "object",
+   "size": "large",
+   "look": "a dusty black harpsichord on carved legs, its painted lid shut, cobwebs strung between the legs, a few ivory keys missing",
+   "opened": "the same harpsichord with its lid raised and a hidden compartment under the keys standing open and empty",
+   "skills": [
+    "Artistry",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Black box on a velvet chaise",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a faded red velvet chaise longue with gilt feet, a small sealed black box shaped like a coffin lying on its cushion",
+   "opened": "the same red velvet chaise longue with a dent in its cushion where the box lay, nothing on it",
+   "skills": [
+    "Magic",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Blood servant on a four-poster",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "large",
+   "look": "a pale, broad-shouldered bare-chested man sitting on the edge of a ruined four-poster bed hung with torn black drapes, one wrist chained to a bedpost, head hung, face hidden by dark hair, a bandage round his neck",
+   "opened": "the same ruined four-poster with the chain cut and hanging from the post, the bed rumpled and empty, nobody there",
+   "skills": [
+    "Smithing",
+    "Roguery",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Hunter drinking alone",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a low-cut leather bodice and a long coat sitting on a stool at an overturned table, a string of garlic bulbs round her neck, a bottle by her hand, her face shaded by a wide-brimmed hat",
+   "opened": "the same overturned table with the bottle and the string of garlic left on it, the stool empty, nobody there",
+   "skills": [
+    "Negotiation",
+    "Leadership",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Valet at the silver",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad-shouldered muscular man in a black waistcoat with rolled shirtsleeves, kneeling with his back half turned, polishing a tall silver candelabrum with a cloth, a ring of keys at his belt",
+   "opened": "the same muscular man kneeling beside the silver candelabrum with his hands tied behind his back with rope, the cloth dropped on the floor, glaring",
+   "skills": [
+    "Intimidation",
+    "Negotiation",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Red-veined marble bust",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a toppled marble bust of a noble lying beside its fluted pedestal, the white stone shot through with dark blood-red veins",
+   "opened": "the same fluted pedestal with the bust gone, only marble chips and red-veined dust at its foot",
+   "skills": [
+    "Mining",
+    "Artistry",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Dress form in red velvet",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "medium",
+   "look": "a tailor's dress form on a wooden stand wearing a half-finished blood-red velvet gown, bolts of black silk and lace stacked at its foot",
+   "opened": "the same bare dress form on its stand, the gown and the bolts of cloth gone, a few pins on the floor",
+   "skills": [
+    "Tailoring",
+    "Crafting",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Locked writing bureau",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "large",
+   "look": "a tall walnut writing bureau with its pull-down lid locked shut, ink pots, a stick of red sealing wax and a guttered blood-red candle on its top",
+   "opened": "the same walnut bureau with its lid down and open, its small drawers pulled out and empty",
+   "skills": [
+    "Lore",
+    "Roguery",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Rose-garden birdbath",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a carved stone birdbath on a fluted stem, its bowl brimming with clear rainwater, dead black rose petals round its foot",
+   "opened": "the same stone birdbath with its bowl drained nearly dry",
+   "skills": [
+    "Doctor",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Propped balcony",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a fallen carved stone balcony with a curly iron railing, lying tilted on a heap of rubble and held up by a single cracked wooden prop",
+   "opened": "the same stone balcony let down flat onto the rubble, the prop pulled out and lying beside it",
+   "skills": [
+    "Athletics",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Shrine of the sun saint",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "medium",
+   "look": "a small wooden shrine on a post with a peaked roof, a silver sun disc inside and unlit white candles before it, dust and cobwebs over everything",
+   "opened": "the same wooden shrine with its white candles lit and the dust wiped off its silver sun disc",
+   "skills": [
+    "Spirit",
+    "Lore",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Mouldy wedding cake",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall tiered wedding cake gone grey and furred with mould on a silver serving trolley, black roses wilting on its tiers, flies about it",
+   "opened": "the same silver trolley with the mouldy cake tipped off and cleared away, only crumbs left",
+   "skills": [
+    "Cooking",
+    "Alchemy",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Barricade of gilded furniture",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "wardrobes, a gilded dining table and velvet armchairs piled high and chained together into a wall, a torn black banner draped over the top",
+   "opened": "the same furniture pulled apart, the chains cut, a wide gap opened through the middle",
+   "skills": [
+    "Athletics",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Wing chair with its back turned",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a high-backed red wing chair turned away, a pale hand with long black nails resting on one of its arms",
+   "opened": "the same red wing chair turned round to face left, empty, deep scratches in its arm",
+   "skills": [
+    "Spirit",
+    "Melee",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Mansion row",
+   "look": "the walking ground is a weed-cracked cobbled street; behind it the gutted fronts of tall mansions, their windows black, torn black banners hanging from the balconies, bats under the eaves",
+   "curioTypes": [
+    "Barrier",
+    "Rockfall",
+    "Hire",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Garden gate",
+   "look": "the walking ground is a mossy gravel drive; behind it a rusted iron garden fence with a sagging gate, a dark overgrown lawn and a mansion beyond with one candle-lit window",
+   "curioTypes": [
+    "Spring",
+    "Harvest",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Entrance hall",
+   "look": "the walking ground is the black-and-white tiled floor of an entrance hall; behind it a sweeping double staircase with a broken banister, slashed portraits in gilt frames, blood-red candles guttering on the newel posts",
+   "curioTypes": [
+    "Hidden treasure",
+    "Lurker",
+    "Capture",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Conservatory",
+   "look": "the walking ground is a tiled path between planting beds; behind it a glasshouse of broken panes on iron ribs, dead palms and dark red roses run wild, bats hanging from the ribs",
+   "curioTypes": [
+    "Harvest",
+    "Spring",
+    "Sickness",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Family chapel",
+   "look": "the walking ground is the flagstone aisle of a roofless private chapel; behind it a stone altar under an empty pointed window, rows of rotted pews, ivy down the walls",
+   "curioTypes": [
+    "Blessing",
+    "Lurker",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Coach house",
+   "look": "the walking ground is the packed-earth floor of a coach house; behind it a wrecked black carriage at one side, harness rotting on pegs, a hayloft with its ladder broken",
+   "curioTypes": [
+    "Storage",
+    "Barrier",
+    "Rockfall",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Servants' kitchen",
+   "look": "the walking ground is the stone floor of a vaulted kitchen; behind it a great cold hearth with iron spits, a long scrubbed table, copper pans hanging dull green",
+   "curioTypes": [
+    "Sickness",
+    "Storage",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Family crypt",
+   "look": "the walking ground is the stone floor of a low crypt; behind it coffins in wall niches with a few lids pushed aside, blood-red candles burning in iron stands",
+   "curioTypes": [
+    "Rescue",
+    "Lucky find",
+    "Lurker",
+    "Rockfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Master bedchamber",
+   "look": "the walking ground is a threadbare carpet on a wooden floor; behind it tall shuttered windows, a cold marble fireplace, torn wallpaper with gilt candle sconces",
+   "curioTypes": [
+    "Rescue",
+    "Lucky find",
+    "Storage",
+    "Hidden treasure"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Library",
+   "look": "the walking ground is a long faded rug; behind it two storeys of bookshelves with a rolling ladder, books heaped where shelves gave way, a round reading table with a candelabrum",
+   "curioTypes": [
+    "Cabinet",
+    "Capture",
+    "Blessing",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ballroom",
+   "look": "the walking ground is a cracked parquet dance floor; behind it tall arched windows with rotted velvet curtains, a fallen chandelier at the left side, a musicians' gallery at the right side, coffins stood upright along the walls",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Castle hall",
+   "look": "the walking ground is the long flagstone floor of a great hall; behind it a huge cold hearth at the left side, black banners hanging from the beams, a high-backed throne on a dais at the right side, tall candelabra of blood-red candles at both sides",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

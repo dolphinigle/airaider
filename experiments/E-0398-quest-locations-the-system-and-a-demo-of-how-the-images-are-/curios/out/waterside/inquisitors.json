@@ -1,0 +1,360 @@
+{
+ "locationType": "Waterside",
+ "enemy": "Inquisitors",
+ "location": "The ducking river",
+ "curios": [
+  {
+   "name": "Fines box on a post",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "an iron-bound fines box on a carved oak post, a gilded sun disc on its front and a slot in its lid, a padlock on its hasp",
+   "opened": "the same fines box on its post with the lid hanging open and empty, the padlock broken",
+   "skills": [
+    "Roguery",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Box in a holy banner",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a sealed box wrapped in a white and gold holy banner and tied with cord, dumped on top of a stack of split firewood",
+   "opened": "the same stack of split firewood with the holy banner lying unwrapped and empty on top",
+   "skills": [
+    "Tailoring",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Accused in the ducking chair",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a soaked white shift strapped into a heavy oak ducking chair on short wooden runners, iron bands over her arms and waist, wet hair hanging over her face",
+   "opened": "the same oak ducking chair with its iron bands broken open, nobody in it, water pooled on its seat",
+   "skills": [
+    "Smithing",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Crane-winder on his stool",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a hulking bare-chested man in a black hood with eye holes asleep on a stool beside a big wooden winch drum, arms folded on his belly, head lolled sideways",
+   "opened": "the same man sitting on his stool tied to the winch drum with rope round his chest, wrists and ankles bound, a cloth gag in his mouth, the hood pushed up",
+   "skills": [
+    "Intimidation",
+    "Roguery",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Gibbet chain heap",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a heap of old blessed gibbet chains, iron collars and cuffs, each link stamped with a small sun, on a sackcloth by a pyre stake",
+   "opened": "the same sackcloth by the pyre stake with only a few broken links left on it",
+   "skills": [
+    "Smithing",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Seized tavern stock",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a cart-sized heap of seized kegs of ale, smoked hams on strings, cheeses and sacks, a tithe tag tied to every one",
+   "opened": "the same spot with one empty keg on its side and torn tithe tags on the ground",
+   "skills": [
+    "Cooking",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Inquisitor's instrument case",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "small",
+   "look": "an open leather case on a stool, brass instruments in velvet slots, a stoppered flask of holy water and a small silver relic box",
+   "opened": "the same leather case open on the stool, the velvet slots and the relic box empty",
+   "skills": [
+    "Lore",
+    "Doctor",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Hedge-witch in hiding",
+   "holds": [
+    "healing"
+   ],
+   "type": "Healer",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit, curvy woman in a low-necked green hooded cloak sitting on a log, a basket of herbs, rolled bandages and a mortar on her knees, the hood shading her face",
+   "opened": "the same log with a few herb stalks dropped on it, the basket gone, nobody there",
+   "skills": [
+    "Negotiation",
+    "Doctor",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Crane counterweight in a cradle",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a huge square stone counterweight sitting in a creaking timber cradle on tall legs, the rope holding it frayed to a few strands",
+   "opened": "the same timber cradle with the counterweight lowered to rest on the ground, the frayed rope cut",
+   "skills": [
+    "Crafting",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Sun-disc altar",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "medium",
+   "look": "a portable wooden altar on carrying poles, a gilded sun disc standing on it between two tall lit candles, a white altar cloth",
+   "opened": "the same portable altar with its candles burned low, a prayer ribbon laid across the cloth",
+   "skills": [
+    "Spirit",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Ducked effigy",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Curse",
+   "form": "object",
+   "size": "medium",
+   "look": "a dripping straw effigy in a soaked dress tied to a short stake, iron pins stuck all through its body, a hex bag at its throat",
+   "opened": "the same straw effigy with its pins pulled out and the hex bag cut away, lying limp on the ground",
+   "skills": [
+    "Spirit",
+    "Magic",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Inquisition road block",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a heavy striped barrier pole across two trestles, holy banners on tall staffs at both ends and a brass handbell hanging from the middle",
+   "opened": "the same barrier pole swung up and tied back on one trestle, the banners still standing",
+   "skills": [
+    "Negotiation",
+    "Intimidation",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Gibbet on a rotten post",
+   "holds": [
+    "wound"
+   ],
+   "type": "Deadfall",
+   "form": "object",
+   "size": "large",
+   "look": "a gibbet post with a heavy iron cage hanging from its short arm, the post rotten and leaning, the cage rope frayed thin",
+   "opened": "the same gibbet post with its iron cage lowered to the ground and propped, the rope cut",
+   "skills": [
+    "Smithing",
+    "Mining"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Ducking crane",
+   "look": "the walking ground is a timber quay; behind it a tall wooden crane leaning out over the water with an iron cage hanging from its arm, trampled mud at one side where the crowd stood",
+   "curioTypes": [
+    "Rescue",
+    "Rockfall",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Pyre field",
+   "look": "the walking ground is ash-grey trodden earth; behind it the charred stakes of burned pyres in a row, a gibbet at one side",
+   "curioTypes": [
+    "Curse",
+    "Deadfall",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bank road",
+   "look": "the walking ground is a muddy road along the bank; behind it a hedge with holy banners on poles, the water beyond and a stone bridge",
+   "curioTypes": [
+    "Barrier",
+    "Lucky find",
+    "Healer",
+    "Deadfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tithe barn",
+   "look": "the walking ground is the straw floor of a big barn; behind it seized goods heaped to the rafters, sacks and kegs, a clerk's desk at one side",
+   "curioTypes": [
+    "Storage",
+    "Stash",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Washing steps",
+   "look": "the walking ground is the broad top of stone washing steps, filling the bottom quarter from edge to edge; behind it the water and washerwomen's paddles left on the steps",
+   "curioTypes": [
+    "Rescue",
+    "Healer",
+    "Curse"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Book burning square",
+   "look": "the walking ground is a cobbled square; behind it a smouldering heap of burned books, a preaching platform hung with holy banners, shuttered houses",
+   "curioTypes": [
+    "Cabinet",
+    "Blessing",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Gibbet hill",
+   "look": "the walking ground is a stony track up a rise; behind it gibbets on the skyline with crows on the beams, the water below",
+   "curioTypes": [
+    "Deadfall",
+    "Rockfall",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Village green",
+   "look": "the walking ground is a grassy green; behind it a well, a church with a holy banner on its tower, cottages with chalk marks on their doors",
+   "curioTypes": [
+    "Healer",
+    "Lucky find",
+    "Stash",
+    "Blessing"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Chapter chapel",
+   "look": "the walking ground is the flagged nave of a chapel; behind it a gilded sun disc over the altar, holy banners hanging between the pillars",
+   "curioTypes": [
+    "Blessing",
+    "Cabinet",
+    "Curse"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ferry landing",
+   "look": "the walking ground is a wooden ferry landing, filling the bottom quarter from edge to edge; behind it a chain ferry raft and the far bank with a pyre stacked on it",
+   "curioTypes": [
+    "Barrier",
+    "Storage",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Chapter house gate",
+   "look": "the walking ground is the cobbled approach; behind it the fortified chapter house's iron-studded gate at one side, its walls hung with holy banners, two pyres stacked at the sides",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Chapter house court",
+   "look": "the walking ground is the flagged inner court; behind it cloister arches, a tall pyre stake at the left side and a judgement dais at the right side, burned books in heaps",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

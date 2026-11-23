@@ -1,0 +1,395 @@
+{
+ "locationType": "Settlement",
+ "enemy": "Bandits",
+ "location": "The thieves' quarter",
+ "curios": [
+  {
+   "name": "Hat full of lifted purses",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "an upturned black top hat on a wooden stool, heaped with stolen purses and loose coins, a gold watch chain hanging over its brim",
+   "opened": "the same top hat on the stool, empty, the watch chain gone",
+   "skills": [
+    "Roguery",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Coffer in a pie cart",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "large",
+   "look": "a pie-seller's wheeled oven cart with its little door open, a sealed iron-bound coffer tucked among the pies inside",
+   "opened": "the same pie cart with its oven door open, a few pies and no coffer",
+   "skills": [
+    "Cooking",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Watchman held in the guild",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad muscular man in a torn guard's shirt sitting in a heavy oak chair, his wrists chained to its arms, a sack over his head",
+   "opened": "the same heavy oak chair with its chains hanging open and the sack on the seat, nobody there",
+   "skills": [
+    "Roguery",
+    "Negotiation",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Card-sharp between jobs",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a lean muscular man in an unlaced doublet open over a hairy chest, sitting on a barrel laying out cards on a drumhead, his face shadowed under a feathered hat",
+   "opened": "the same barrel and drumhead with a hand of cards left face down, nobody there",
+   "skills": [
+    "Negotiation",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Lookout at the cookfire",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a fit curvy woman in a sleeveless jerkin with a bare midriff, sitting on a crate by a small cookfire turning a spitted chicken",
+   "opened": "the same woman sitting on the crate by the cookfire with her wrists roped in front of her, the chicken still on its spit",
+   "skills": [
+    "Intimidation",
+    "Ranged",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Fence's melt pot",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "medium",
+   "look": "a sack of bent silver candlesticks and plates slumped beside a little iron melting pot on a brazier, a bright silver ingot cooling in a mould",
+   "opened": "the same brazier gone cold beside an empty sack, the mould empty",
+   "skills": [
+    "Smithing",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Rail of stolen coats",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a wheeled clothes rail of fine stolen coats and cloaks on hangers, mismatched boots lined up beneath",
+   "opened": "the same clothes rail with bare hangers, one odd boot beneath",
+   "skills": [
+    "Tailoring",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Pickpocket's practice dummy",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a tailor's dummy in a long coat hung all over with little brass bells, a jewelled brooch pinned on its chest and a wallet in its pocket",
+   "opened": "the same dummy in its belled coat, the brooch and the wallet gone",
+   "skills": [
+    "Roguery",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Tavern booth",
+   "holds": [
+    "healing"
+   ],
+   "type": "Rest spot",
+   "form": "object",
+   "size": "large",
+   "look": "a high-backed wooden tavern booth with cushioned benches, a jug of ale, bread and cheese on its little table",
+   "opened": "the same booth with the jug drained and crumbs on the table",
+   "skills": [
+    "Cooking",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Tipped rat cage",
+   "holds": [
+    "injure"
+   ],
+   "type": "Vermin",
+   "form": "object",
+   "size": "medium",
+   "look": "a big wire ratcatcher's cage tipped over with its door open, dozens of brown rats swarming over and round it",
+   "opened": "the same wire cage set upright and shut, empty",
+   "skills": [
+    "Animal Handling",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Thieves' saint",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "medium",
+   "look": "a small painted wooden saint in a box shrine on a post, coins, dice and candle stubs at its foot",
+   "opened": "the same box shrine with fresh candles burning, the coins taken",
+   "skills": [
+    "Spirit",
+    "Artistry"
+   ]
+  },
+  {
+   "name": "Bathtub gin",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "large",
+   "look": "a copper bathtub on claw feet full of cloudy gin, tin cups hung round its rim, a fat juniper sack slumped beside it",
+   "opened": "the same copper bathtub drained, the tin cups on the ground",
+   "skills": [
+    "Alchemy",
+    "Cooking",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Wall of nailed doors",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a wall of old doors, shutters and planks nailed together on posts, a sliding peephole in one door",
+   "opened": "the same wall of doors with one door pried off, a gap through it",
+   "skills": [
+    "Negotiation",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Rag heap with eyes",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "object",
+   "size": "medium",
+   "look": "a heap of filthy rags and blankets against a crate, a pair of eyes and a bare tattooed arm showing under the rags",
+   "opened": "the same rag heap kicked flat against the crate, nobody under it",
+   "skills": [
+    "Survival",
+    "Melee",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Back alley",
+   "look": "the walking ground is a narrow cobbled alley; behind it leaning houses almost touching overhead, wanted posters on the walls, washing strung across",
+   "curioTypes": [
+    "Lucky find",
+    "Barrier",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Lean-to court",
+   "look": "the walking ground is a muddy court; behind it lean-tos of planks and sailcloth against the walls, a cookfire, loot heaped under tarps",
+   "curioTypes": [
+    "Capture",
+    "Vermin",
+    "Rest spot"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fence's shop",
+   "look": "the walking ground is the floorboards of a junk shop; behind it shelves of mismatched silver and clocks, a back room curtained off, a counter with a scale",
+   "curioTypes": [
+    "Harvest",
+    "Stash",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Guild house hall",
+   "look": "the walking ground is the worn floor of the guild house hall; behind it a long table with candles, a gallery overhead, a painted saint above the hearth",
+   "curioTypes": [
+    "Rescue",
+    "Blessing",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Gambling den",
+   "look": "the walking ground is the boards of a gambling cellar; behind it card tables under hanging lamps, a dice pit, a bar of bottles",
+   "curioTypes": [
+    "Hire",
+    "Stash",
+    "Sickness"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tavern",
+   "look": "the walking ground is the sawdust floor of a thieves' tavern; behind it high-backed booths, a bar with kegs, wanted posters round the door",
+   "curioTypes": [
+    "Rest spot",
+    "Hire",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Pie market",
+   "look": "the walking ground is the cobbled corner of the night market; behind it pie and gin stalls, hanging lanterns, a ballad-seller's pitch",
+   "curioTypes": [
+    "Lucky find",
+    "Storage",
+    "Blessing"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ratcatcher's yard",
+   "look": "the walking ground is a filthy yard; behind it stacked wire cages, a kennel of terriers, a midden heap at one side",
+   "curioTypes": [
+    "Vermin",
+    "Harvest",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Gin cellar",
+   "look": "the walking ground is the brick floor of a gin cellar; behind it copper stills and barrels, a juniper sack heap, a hatch to the street above",
+   "curioTypes": [
+    "Sickness",
+    "Rescue",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tailor's back room",
+   "look": "the walking ground is the boards of a tailor's back room; behind it rails of coats, a cutting table, a bell-hung dummy, a trapdoor ajar",
+   "curioTypes": [
+    "Storage",
+    "Cabinet",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Rooftop crossing",
+   "look": "the walking ground is a plank bridge between two roofs, filling the whole bottom quarter from edge to edge; behind it the alley far below, chimneys and washing lines across the quarter",
+   "curioTypes": [
+    "Capture",
+    "Lurker",
+    "Stash"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Canal steps",
+   "look": "the walking ground is the stone landing at the canal steps; behind it the black canal, a moored skiff, bridges arching over",
+   "curioTypes": [],
+   "hosts": [
+    "fight"
+   ]
+  },
+  {
+   "name": "Guild strongroom",
+   "look": "the walking ground is the flagstone floor of the guild's strongroom; behind it iron-barred alcoves at one side, a guildmaster's carved chair at the other, lockboxes on shelves",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Smugglers' den",
+   "look": "the walking ground is the stone quay of a cellar dock, filling the whole bottom quarter; behind it a flooded cellar with a hidden boat, lanterns on hooks, contraband stacked at both sides",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {
+  "Vermin": "a nest or swarm of stinging or biting creatures: bats, wasps, rats, crows, gulls, snakes (injure; the image model refuses rigged weapons, E-0398 v25)"
+ }
+}

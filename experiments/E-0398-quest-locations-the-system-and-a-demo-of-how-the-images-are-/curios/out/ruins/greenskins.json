@@ -1,0 +1,386 @@
+{
+ "locationType": "Ruins",
+ "enemy": "Greenskins",
+ "location": "The junk town",
+ "curios": [
+  {
+   "name": "Scrap-iron tribute drum",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "a dented rusted iron oil drum daubed with red paint, its lid wired shut with twists of scrap wire, gold coins showing through a rust hole in its side",
+   "opened": "the same rusted drum with its lid torn off and tossed beside it, empty inside, the scrap wire cut",
+   "skills": [
+    "Smithing",
+    "Crafting",
+    "Melee"
+   ]
+  },
+  {
+   "name": "Statue head with a hoard",
+   "holds": [
+    "gold",
+    "item"
+   ],
+   "type": "Hidden treasure",
+   "form": "object",
+   "size": "large",
+   "look": "a huge toppled marble statue head lying on its cheek, as tall as a man, its hollow broken neck stuffed with a bulging sack, a gold chain spilling out",
+   "opened": "the same toppled marble head with its hollow neck emptied, the sack gone, a few marble chips at its base",
+   "skills": [
+    "Mining",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Box under a wheelbarrow",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "small",
+   "look": "a rusted iron wheelbarrow lying upside down on a small heap of rubble, the corner of a small iron-bound box showing from under its rim",
+   "opened": "the same rusted wheelbarrow tipped right side up on the rubble, nothing under it",
+   "skills": [
+    "Survival",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Captive in a railing cage",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "large",
+   "look": "a crude cage of bent iron railings and cart wheels wired together, a fit woman in a patched leather vest sitting inside with her knees drawn up, face hidden by tangled hair, a padlocked chain on its door",
+   "opened": "the same railing cage with its door bent open and the chain hanging loose, an empty tin cup on its floor, nobody there",
+   "skills": [
+    "Smithing",
+    "Roguery"
+   ]
+  },
+  {
+   "name": "Drunk renegade on a scrap throne",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "large",
+   "look": "a broad, hairy-chested, muscular man in a torn red sash asleep sprawled on a throne built of shields and cart wheels, head tipped back, eyes closed, mouth open in a snore, an empty grog jug by his foot",
+   "opened": "the same muscular man now awake, sitting on the scrap throne with his wrists roped together in front of him, the grog jug knocked over",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Verdigris bronze fist",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a giant bronze fist broken off a colossal statue, lying knuckles up, green with verdigris, axe notches hacked into its wrist",
+   "opened": "the same green bronze fist with two fingers sawn off and gone, bright bronze showing at the cuts, filings on the ground",
+   "skills": [
+    "Smithing",
+    "Mining",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Door-plank handcart",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a two-wheeled handcart made of an old carved door on mismatched wheels, heaped with grain sacks, copper cooking pots and rolled hides, lashed down with rope",
+   "opened": "the same door-plank handcart unlashed and emptied, a loose rope and a little spilled grain on its bed",
+   "skills": [
+    "Crafting",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Shaman's charm cauldron",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a squat black iron cauldron on three stumpy legs, hung round its rim with bone charms and feathers, stoppered gourds and a carved green-stone amulet piled inside",
+   "opened": "the same iron cauldron with its bone charms still hanging, the gourds tipped out beside it and the amulet gone",
+   "skills": [
+    "Alchemy",
+    "Magic",
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Rain in an upturned shield",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a huge round dented iron shield laid face down on three rocks like a bowl, brimming with clear rainwater",
+   "opened": "the same upturned shield on its three rocks, drained to a little water at the bottom",
+   "skills": [
+    "Survival",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Teetering scrap stack",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a tall leaning stack of rusted cart wheels, cracked pots and broken statue limbs lashed with fraying rope, tilting hard to one side",
+   "opened": "the same scrap pulled down into a low, safe heap, the rope cut",
+   "skills": [
+    "Athletics",
+    "Leadership",
+    "Ranged"
+   ]
+  },
+  {
+   "name": "Bathtub war drum",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "War cry",
+   "form": "object",
+   "size": "medium",
+   "look": "a big iron bathtub turned upside down on four rocks, painted with red stripes, small skulls tied to its feet, two thigh-bone beaters resting on top",
+   "opened": "the same upturned bathtub drum dented all over from beating, its red paint chipped, the bone beaters dropped beside it",
+   "skills": [
+    "Artistry",
+    "Leadership",
+    "Intimidation"
+   ]
+  },
+  {
+   "name": "Smouldering hide heap",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "medium",
+   "look": "a heap of old hides, rags and bones smouldering on a bed of ash, thick oily yellow smoke rising from it",
+   "opened": "the same heap doused and cold, black and wet, no smoke",
+   "skills": [
+    "Alchemy",
+    "Nature"
+   ]
+  },
+  {
+   "name": "Railing-and-statue barricade",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a barricade of bent iron railings, sharpened logs and broken marble statue arms wired together, skulls stuck on the spikes",
+   "opened": "the same barricade dragged apart, a wide gap pulled open through its middle",
+   "skills": [
+    "Athletics",
+    "Smithing",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Cart-spring jaw trap",
+   "holds": [
+    "wound"
+   ],
+   "type": "Trap",
+   "form": "object",
+   "size": "small",
+   "look": "a crude trap made of a bent cart leaf-spring and two jagged scrap-iron jaws, set wide open on a bit of rubble, a rusted chain staked beside it",
+   "opened": "the same scrap trap snapped shut on a broken plank, harmless, its chain still staked",
+   "skills": [
+    "Roguery",
+    "Smithing",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Scrap wall gate",
+   "look": "the walking ground is a rubble-strewn road; behind it a towering wall of piled scrap, cart wheels and toppled statues with a gap for a gate, torn red banners on poles along its top, spiked logs at its foot",
+   "curioTypes": [
+    "Barrier",
+    "Trap",
+    "Capture",
+    "Rockfall"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Avenue of toppled statues",
+   "look": "the walking ground is cracked paving stones; behind it a row of broken marble statues lying where they fell, skull totems stuck between them, gutted townhouse fronts beyond",
+   "curioTypes": [
+    "Hidden treasure",
+    "Harvest",
+    "Lucky find",
+    "War cry"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fallen market",
+   "look": "the walking ground is a broken cobbled square; behind it collapsed stone market arcades patched with hide awnings, heaps of scavenged pots and wheels under them",
+   "curioTypes": [
+    "Storage",
+    "Stash",
+    "Lucky find",
+    "Spring"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Hide-tent hall",
+   "look": "the walking ground is the cracked marble floor of a roofless hall; behind it hide tents pitched between tall broken columns, smoke holes in their tops, a skull totem at each tent door",
+   "curioTypes": [
+    "Rescue",
+    "Cabinet",
+    "Foul air",
+    "Capture"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Scrap forge yard",
+   "look": "the walking ground is packed black cinders; behind it a crude forge of piled bricks glowing red, anvils made of statue plinths, heaps of rusted armour waiting to be beaten",
+   "curioTypes": [
+    "Harvest",
+    "Stash",
+    "Rockfall",
+    "War cry"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Drained bathhouse",
+   "look": "the walking ground is the tiled edge of a drained stone bath; behind it the empty pool with junk heaped in its bottom, cracked tiled walls and a broken dome open to the sky",
+   "curioTypes": [
+    "Spring",
+    "Foul air",
+    "Hidden treasure",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Toppled aqueduct",
+   "look": "the walking ground is a rubble path under the arches; behind it a line of tall stone aqueduct arches, two of them fallen, spiked logs wedged into the gaps",
+   "curioTypes": [
+    "Barrier",
+    "Rockfall",
+    "Lucky find",
+    "Trap"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fighting pit rim",
+   "look": "the walking ground is the trampled earth rim of a fighting pit; behind it the sunken pit ringed with spiked logs, a bench of stacked stone blocks on its far side",
+   "curioTypes": [
+    "War cry",
+    "Capture",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Skull-totem alley",
+   "look": "the walking ground is a narrow muddy lane; behind it leaning ruined house walls hung with skull totems and torn red banners, a dark doorway at one side",
+   "curioTypes": [
+    "Trap",
+    "Stash",
+    "Storage",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Old city gatehouse",
+   "look": "the walking ground is a cobbled road through a ruined gatehouse; behind it the old city gate's stone arch with its doors gone, scrap shields nailed across its upper windows",
+   "curioTypes": [
+    "Barrier",
+    "Rescue",
+    "Storage",
+    "Cabinet"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "War camp",
+   "look": "the walking ground is trampled mud before a spiked palisade; behind it the palisade of sharpened logs and scrap with an open gate, hide tents and a tall skull totem showing inside, torn red banners on the gate posts",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Colossus's feet",
+   "look": "the walking ground is the cracked paving of a great plaza; behind it at both sides the broken feet and shins of a colossal statue, as tall as houses, a hide throne-tent pitched against one of them, scrap heaped at their bases",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

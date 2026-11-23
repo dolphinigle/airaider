@@ -1,0 +1,380 @@
+{
+ "locationType": "Mountains / Frozen North",
+ "enemy": "Inquisitors",
+ "location": "The penitents' road",
+ "curios": [
+  {
+   "name": "Indulgence chest",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "medium",
+   "look": "a heavy oak alms chest on short legs, banded with iron, a coin slot cut in its lid, a white holy banner draped over its back",
+   "opened": "the same oak alms chest with its iron-banded lid broken open, empty inside, the banner pulled off",
+   "skills": [
+    "Roguery",
+    "Intimidation",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Box in a burned shrine",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a small roadside shrine of stone scorched black, a sealed box behind its bent iron grille",
+   "opened": "the same scorched shrine with its iron grille bent aside, the niche empty",
+   "skills": [
+    "Spirit",
+    "Lore",
+    "Smithing"
+   ]
+  },
+  {
+   "name": "Heretic in the gibbet cage",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Rescue",
+   "form": "person",
+   "size": "large",
+   "look": "an iron gibbet cage hanging from a short post-and-arm on a stone base, a broad muscular bare-chested man crouched inside, his face hidden by his arms",
+   "opened": "the same gibbet cage hanging on its post with its door hanging open, empty",
+   "skills": [
+    "Smithing",
+    "Roguery",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Penitent who has had enough",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a torn sackcloth robe slipping from her bare shoulders, kneeling by a roadside stone, a coil of rope dropped beside her, her hair hiding her face",
+   "opened": "the same roadside stone with the sackcloth robe left folded on it, nobody there",
+   "skills": [
+    "Negotiation",
+    "Spirit",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Book-burner at his fire",
+   "holds": [
+    "captive"
+   ],
+   "type": "Capture",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad muscular man in a white tabard with his sleeves rolled up, kneeling by a pile of books, feeding them into a small fire",
+   "opened": "the same broad man kneeling by the pile of books with his wrists bound behind him and his ankles roped, a gag in his mouth, the fire gone out",
+   "skills": [
+    "Intimidation",
+    "Roguery",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Pyre-hardened stake",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a tall blackened ironwood stake from an old pyre standing in a heap of grey ash, glassy and hard from the heat",
+   "opened": "the same heap of grey ash with only the stake's sawn-off stump left in it",
+   "skills": [
+    "Crafting",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Tithe handcart",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a two-wheeled handcart heaped with tithed sacks of flour, bundles of candles and bales of wool",
+   "opened": "the same handcart standing empty on its two wheels, a spilled trail of flour on its bed",
+   "skills": [
+    "Athletics",
+    "Cooking",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Saved book pile",
+   "holds": [
+    "item"
+   ],
+   "type": "Cabinet",
+   "form": "object",
+   "size": "medium",
+   "look": "a half-burned pile of books on a flat stone, one thick tome with a silver clasp lying unburned on its top",
+   "opened": "the same flat stone with only the half-burned books left, the silver-clasped tome gone",
+   "skills": [
+    "Lore",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Shrine well",
+   "holds": [
+    "healing"
+   ],
+   "type": "Spring",
+   "form": "object",
+   "size": "medium",
+   "look": "a small round stone well-head with a bronze cup on a chain, a holy banner on a pole beside it, a ladle of clear water on its rim",
+   "opened": "the same stone well-head with the bronze cup hanging empty and the water low",
+   "skills": [
+    "Spirit",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Toppled saint heap",
+   "holds": [
+    "injure"
+   ],
+   "type": "Rockfall",
+   "form": "object",
+   "size": "large",
+   "look": "a broken saint statue lying in a heap of loose stones, its arm still raised, the stones shifting under it",
+   "opened": "the same broken statue settled flat with its stones spread and still",
+   "skills": [
+    "Leadership",
+    "Mining",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Bell-cote shrine",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "large",
+   "look": "a small stone bell-cote with a bronze bell hanging under its little roof, a pull rope hanging down",
+   "opened": "the same stone bell-cote with its pull rope hanging loose and frayed, the bronze bell still",
+   "skills": [
+    "Spirit",
+    "Artistry",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Pitch-smoke brazier",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Foul air",
+   "form": "object",
+   "size": "medium",
+   "look": "a tall iron brazier of burning black pitch, thick black smoke rolling up from it",
+   "opened": "the same iron brazier smothered and black, a thin last thread of smoke",
+   "skills": [
+    "Tailoring",
+    "Alchemy",
+    "Doctor"
+   ]
+  },
+  {
+   "name": "Gibbet-gate",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a barred timber road gate under a crossbeam, an empty gibbet chain hanging from the beam, holy banners on its posts",
+   "opened": "the same timber road gate swung open under its crossbeam, the bar lifted aside",
+   "skills": [
+    "Negotiation",
+    "Athletics",
+    "Crafting"
+   ]
+  },
+  {
+   "name": "Kneeling hooded penitent",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "person",
+   "size": "medium",
+   "look": "a hooded penitent in grey sackcloth kneeling face down on the stones, perfectly still, both hands hidden in the robe's sleeves",
+   "opened": "the same grey sackcloth robe lying flat and empty on the stones",
+   "skills": [
+    "Spirit",
+    "Melee",
+    "Intimidation"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Road of shrines",
+   "look": "the walking ground is a worn stone road up the mountain; behind it small stone shrines every few paces along the road, holy banners on poles, the peaks above",
+   "curioTypes": [
+    "Lucky find",
+    "Rockfall",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Gibbet bend",
+   "look": "the walking ground is the paved bend of the road; behind it a row of gibbets on posts at the cliff edge, empty cages turning, the valley far below",
+   "curioTypes": [
+    "Rescue",
+    "Barrier",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Burned-book clearing",
+   "look": "the walking ground is ashy gravel; behind it a heap of burned books still smoking, scorched lecterns and broken book chests, a pyre post",
+   "curioTypes": [
+    "Cabinet",
+    "Capture",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Pyre terrace",
+   "look": "the walking ground is a stone terrace; behind it a row of old pyres of blackened stakes and ash, holy banners stiff on their poles, a statue of a saint",
+   "curioTypes": [
+    "Harvest",
+    "Foul air",
+    "Rescue"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Pilgrim hospice",
+   "look": "the walking ground is the swept yard of a hospice; behind it a low stone hospice with a bell over its door, penitents' cots under its eaves, a well in the yard",
+   "curioTypes": [
+    "Spring",
+    "Hire",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Bell shrine col",
+   "look": "the walking ground is a grassy saddle; behind it a small stone chapel with a bell tower in the col, banners strung from it, mountains on both sides",
+   "curioTypes": [
+    "Blessing",
+    "Stash",
+    "Lucky find"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Switchback stair",
+   "look": "the walking ground is a landing of a stone stair; behind it the stair climbing in tight turns, penitents' shrines cut into the rock beside every turn",
+   "curioTypes": [
+    "Rockfall",
+    "Blessing",
+    "Hire"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Cave chapel",
+   "look": "the walking ground is the stone floor of a chapel cut into the rock; behind it a carved altar under a rough rock ceiling, candles, a holy banner on the wall",
+   "curioTypes": [
+    "Spring",
+    "Cabinet",
+    "Foul air"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Tithe gate",
+   "look": "the walking ground is the paved road at a checkpoint; behind it a stone guardhouse and a tithe barn, a pyre post by the road, banners on the wall",
+   "curioTypes": [
+    "Barrier",
+    "Stash",
+    "Storage"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Penitents' ledge",
+   "look": "the walking ground is a narrow rock ledge on the road; behind it a long line of kneeling stone figures along the cliff, chains on iron rings",
+   "curioTypes": [
+    "Capture",
+    "Harvest",
+    "Blessing",
+    "Lurker"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Chapter house gate",
+   "look": "the walking ground is the paved approach to a fortress; behind it the fortified chapter house with a gatehouse and towers, holy banners over the gate, a pyre on each side of it",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Pyre yard",
+   "look": "the walking ground is the flagstones of a walled yard; behind it tall pyres on stone platforms, gibbets along the wall, a chapel door and a burning brazier",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}

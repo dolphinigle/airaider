@@ -1,0 +1,361 @@
+{
+ "locationType": "Waterside",
+ "enemy": "Ghosts",
+ "location": "The ghost ship",
+ "curios": [
+  {
+   "name": "Frosted harbour-dues box",
+   "holds": [
+    "gold"
+   ],
+   "type": "Stash",
+   "form": "object",
+   "size": "small",
+   "look": "a heavy iron-bound dues box bolted on top of a short stone pillar, white frost thick on its lid and lock, a slot in its top",
+   "opened": "the same dues box on its stone pillar with the lid wrenched open, empty, the frost melted off the lock",
+   "skills": [
+    "Smithing",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Coffer in a dock barrow",
+   "holds": [
+    "lootbox"
+   ],
+   "type": "Lucky find",
+   "form": "object",
+   "size": "medium",
+   "look": "a wooden dockside barrow with one iron wheel, frost on its handles, a small sealed brass-bound coffer sitting in it on a folded tarp",
+   "opened": "the same frosted barrow with only the folded tarp left in it",
+   "skills": [
+    "Athletics",
+    "Survival"
+   ]
+  },
+  {
+   "name": "Living deckhand of the ghost crew",
+   "holds": [
+    "recruit"
+   ],
+   "type": "Hire",
+   "form": "person",
+   "size": "medium",
+   "look": "a muscular man in a frost-rimed striped shirt open to the chest, standing stiffly with both hands on a ship's wheel set on a wooden stand, face turned away, frost in his beard",
+   "opened": "the same ship's wheel on its stand with a frosted cap hung on one spoke, nobody there",
+   "skills": [
+    "Spirit",
+    "Negotiation",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Fainted ghost-caller",
+   "holds": [
+    "captive"
+   ],
+   "type": "Tend",
+   "form": "person",
+   "size": "medium",
+   "look": "a curvy woman in a dark wet dress with bare shoulders lying fainted on a coil of mooring rope, frost on her skin, dark hair over her face, a tipped lantern beside her",
+   "opened": "the same woman sitting up on the coil of rope wrapped in a blanket, her wrists roped and her ankles tied, the lantern set upright beside her",
+   "skills": [
+    "Doctor",
+    "Spirit",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Spirit-frosted anchor",
+   "holds": [
+    "material"
+   ],
+   "type": "Harvest",
+   "form": "object",
+   "size": "large",
+   "look": "a big ship's anchor lying on its side, its black iron coated in thick pale blue rime that glows faintly, frozen chain links heaped by it",
+   "opened": "the same anchor with its flukes chipped bare to black iron, pale blue ice chips round it",
+   "skills": [
+    "Smithing",
+    "Magic",
+    "Mining"
+   ]
+  },
+  {
+   "name": "Frosted cargo stack",
+   "holds": [
+    "goods"
+   ],
+   "type": "Storage",
+   "form": "object",
+   "size": "large",
+   "look": "a stack of wooden crates and burlap bales draped with old cobweb and white frost, a frozen cargo hook and chain lying on top",
+   "opened": "the same spot with one broken crate and a torn bale left, frost crumbs round them",
+   "skills": [
+    "Athletics",
+    "Negotiation"
+   ]
+  },
+  {
+   "name": "Offering boat on a stand",
+   "holds": [
+    "item"
+   ],
+   "type": "Shrine",
+   "form": "object",
+   "size": "medium",
+   "look": "a little model sailing boat on a carved wooden stand, its deck crowded with candle stubs, dried flowers and a silver locket on a chain",
+   "opened": "the same model boat on its stand, the candle stubs and dried flowers left, the locket gone",
+   "skills": [
+    "Spirit",
+    "Artistry",
+    "Lore"
+   ]
+  },
+  {
+   "name": "Lamplighter with a kettle",
+   "holds": [
+    "healing"
+   ],
+   "type": "Healer",
+   "form": "person",
+   "size": "medium",
+   "look": "a broad, bearded hunk of a man in an open oilskin coat sitting on an upturned crate, a steaming tin kettle on a small spirit stove at his feet, folded blankets on his knee",
+   "opened": "the same upturned crate with the spirit stove out, the kettle empty and the blankets gone, nobody there",
+   "skills": [
+    "Negotiation",
+    "Doctor",
+    "Cooking"
+   ]
+  },
+  {
+   "name": "Net of grasping hands",
+   "holds": [
+    "injure"
+   ],
+   "type": "Trap",
+   "form": "object",
+   "size": "medium",
+   "look": "a big heap of grey frosted fishing net on the stones, pale glowing hands and fingers woven right into its mesh, reaching out of the knots",
+   "opened": "the same heap of net cut through and spread flat, the pale hands faded to plain grey knots",
+   "skills": [
+    "Survival",
+    "Spirit",
+    "Tailoring"
+   ]
+  },
+  {
+   "name": "Saint of sailors on a post",
+   "holds": [
+    "strengthen"
+   ],
+   "type": "Blessing",
+   "form": "object",
+   "size": "medium",
+   "look": "a small painted wooden shrine box on a tall post, a carved saint holding a little boat inside it, frost on its roof, candles at its foot",
+   "opened": "the same shrine box on its post with fresh candles lit at its foot, the frost melted off its roof",
+   "skills": [
+    "Spirit",
+    "Leadership"
+   ]
+  },
+  {
+   "name": "Ghost-ship ration barrel",
+   "holds": [
+    "weaken"
+   ],
+   "type": "Sickness",
+   "form": "object",
+   "size": "medium",
+   "look": "an open barrel of grey frozen brine full of salted fish heads with milky eyes, a frost-rimed ladle on its rim, a cold mist rising off it",
+   "opened": "the same barrel with its lid hammered on, the ladle hung on its side",
+   "skills": [
+    "Cooking",
+    "Doctor",
+    "Alchemy"
+   ]
+  },
+  {
+   "name": "Frost-locked cargo gate",
+   "holds": [
+    "gate"
+   ],
+   "type": "Barrier",
+   "form": "object",
+   "size": "large",
+   "look": "a tall wooden cargo gate hung between two heavy dock posts, its iron bolts and hinges sealed under thick white frost, pale hand-prints of frost on its planks",
+   "opened": "the same cargo gate swung open between its posts, the frost on its bolts cracked and dripping",
+   "skills": [
+    "Magic",
+    "Spirit",
+    "Athletics"
+   ]
+  },
+  {
+   "name": "Woman in a wet shawl",
+   "holds": [
+    "wound"
+   ],
+   "type": "Lurker",
+   "form": "person",
+   "size": "medium",
+   "look": "a pale woman in a wet clinging dress and a soaked black shawl standing very still with her back half turned, sea water dripping from her hem, hair hanging over her face",
+   "opened": "the same spot with only the wet black shawl lying crumpled on the stones, frost round it, nobody there",
+   "skills": [
+    "Spirit",
+    "Ranged"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Empty dock",
+   "look": "the walking ground is the wide plank deck of a dock, filling the bottom quarter from edge to edge; behind it a pale phantom ship moored in thick fog at the dock's edge, its tattered sails glowing faintly, frost on the bollards",
+   "curioTypes": [
+    "Stash",
+    "Lurker",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Fish market",
+   "look": "the walking ground is wet cobbles; behind it empty market stalls with frosted awnings, toppled candles on the counters, baskets left behind",
+   "curioTypes": [
+    "Storage",
+    "Sickness",
+    "Healer"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Harbour wall",
+   "look": "the walking ground is the broad stone top of the harbour wall, filling the bottom quarter from edge to edge; behind it a low parapet and grey fog over the open sea, a small stone light-tower at one side",
+   "curioTypes": [
+    "Blessing",
+    "Hire",
+    "Trap"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Customs hall",
+   "look": "the walking ground is the flagstone floor of an empty customs hall; behind it a long counter with ledgers left open, tall frosted windows onto the fog, toppled candlesticks",
+   "curioTypes": [
+    "Stash",
+    "Storage",
+    "Tend"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Net loft",
+   "look": "the walking ground is the boards of a net loft; behind it grey nets hung over the beams in heaps, a big loft door open onto the fog at one side",
+   "curioTypes": [
+    "Trap",
+    "Lucky find",
+    "Harvest"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Chandlery yard",
+   "look": "the walking ground is a cobbled yard; behind it stacks of anchors, chain and coiled rope against a warehouse wall, frost on every link",
+   "curioTypes": [
+    "Lucky find",
+    "Harvest",
+    "Barrier"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Sailors' chapel",
+   "look": "the walking ground is the worn floor of a little harbour chapel; behind it rows of plain pews, model ships hanging from the rafters, votive candles fallen over on the altar",
+   "curioTypes": [
+    "Shrine",
+    "Blessing",
+    "Sickness"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Dockside tavern",
+   "look": "the walking ground is the sawdust floor of a dockside tavern; behind it a bar of dark wood with tankards left on it, a cold hearth at one side, a frosted bay window onto the fog",
+   "curioTypes": [
+    "Healer",
+    "Tend",
+    "Shrine"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Ghost ship's deck",
+   "look": "the walking ground is the broad main deck of the phantom ship, filling the bottom quarter from edge to edge; behind it the pale mast and rigging hung with frost, glowing lanterns on the rail, fog all round",
+   "curioTypes": [
+    "Hire",
+    "Barrier",
+    "Trap"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Lamp row",
+   "look": "the walking ground is a fog-wet quay; behind it a row of iron street lamps with pale flames, shuttered warehouses with frost on their doors",
+   "curioTypes": [
+    "Lurker",
+    "Stash",
+    "Healer"
+   ],
+   "hosts": [
+    "curio",
+    "fight"
+   ]
+  },
+  {
+   "name": "Captain's cabin",
+   "look": "the walking ground is the plank floor of a great stern cabin; behind it a row of leaded stern windows pale with fog-light, a carved bed at the left side and a long table with toppled candles at the right side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Harbourmaster's manor",
+   "look": "the walking ground is the frost-cracked flagstones of a manor hall; behind it a grand staircase at the left side, portraits of sea captains on the walls, a cold fireplace with frost on its mantel at the right side",
+   "curioTypes": [],
+   "hosts": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "newTypes": {}
+}
