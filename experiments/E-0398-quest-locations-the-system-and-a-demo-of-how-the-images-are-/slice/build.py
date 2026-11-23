@@ -25,6 +25,11 @@ A = json.loads(subprocess.run(['node', '-e', 'const fs=require("fs");const A=new
 log = json.load(open(os.path.join(E, 'cost.json')))
 sl = [e for e in log if e.get('round') == 'slice']
 cost = f"{len(sl)} images drawn for the slice (round A and B, the trials and the retry), ${sum(e['cost'] for e in sl):.2f} in all, direct (a trial)."
+# the designer (E-0398 v26): the wolfkin two-hander replaces the demo's Brann; his game frames, halved to the demo's 320 x 256 cell
+WK = os.path.join(E, '..', '..', 'v5', 'public', 'img', 'units', 'wolfkin-man')
+for fr in ('idle', 'walk', 'walk-b', 'attack', 'celebrate'):
+    im = Image.open(os.path.join(WK, f'two-handed-heavy-{fr}.webp')); im = im.resize((im.width // 2, im.height // 2), Image.LANCZOS)
+    bb = io.BytesIO(); im.save(bb, 'WEBP', quality=85); A[f'wolf-{fr}'] = 'data:image/webp;base64,' + base64.b64encode(bb.getvalue()).decode()
 data = {'loc': loc, 'rooms': rooms, 'curios': curios, 'units': A, 'cost': cost}
 s = open(os.path.join(S, 'slice.src.html')).read()
 s = s.replace('/*PARTICLES*/', open(os.path.join(E, '..', '..', 'docs', 'design', 'particles.js')).read()).replace('/*DATA*/', 'const DATA = ' + json.dumps(data) + ';')

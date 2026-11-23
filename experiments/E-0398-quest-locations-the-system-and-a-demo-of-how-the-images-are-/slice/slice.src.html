@@ -66,7 +66,7 @@ header, section { display: flex; flex-direction: column; gap: 14px; }
 <header>
   <div class="eyebrow">E-0398 version 25 · the vertical slice · D-1103 points 221-231</div>
   <h1>Quest Slice</h1>
-  <p class="lede">One LOCATION drawn end to end: Bandits in the Wilderness, "the robbers' woods". Its 12 rooms and 14 curios are drawn, cut out and read for particles by Haiku. Here a dealt quest walks through them, with the hour, the weather and the glows. The squad's sprites are the demo's three mercs, and the foe is a stand-in.</p>
+  <p class="lede">One LOCATION drawn end to end: Bandits in the Wilderness, "the robbers' woods". Its 12 rooms and 14 curios are drawn, cut out and read for particles by Haiku. Here a dealt quest walks through them, with the hour, the weather and the glows. The squad is the wolfkin two-hander and two of the demo's mercs; the foe is a stand-in.</p>
 </header>
 
 <section>
@@ -115,6 +115,7 @@ header, section { display: flex; flex-direction: column; gap: 14px; }
 (() => {
   const cv = document.getElementById('cv'), cx = cv.getContext('2d'), W = cv.width, H = cv.height;
   const land = document.createElement('canvas'); land.width = W; land.height = H; const lx = land.getContext('2d');
+  const act = document.createElement('canvas'); act.width = W; act.height = H; const ax = act.getContext('2d'); // the actors: lit more softly than the room
   const IMG = {}; const img = (k, src) => IMG[k] || (IMG[k] = Object.assign(new Image(), { src }));
   const LOC = DATA.loc, CUR = DATA.curios, ROOMS = DATA.rooms.map(r => ({ ...LOC.rooms.find(x => x.name === r.name), ...r }));
   const roomBy = Object.fromEntries(ROOMS.map(r => [r.name, r]));
@@ -123,8 +124,8 @@ header, section { display: flex; flex-direction: column; gap: 14px; }
     ['healing', 'Healing'], ['injure', 'Injure'], ['strengthen', 'Strengthen'], ['weaken', 'Weaken'], ['gate', 'Gate'], ['wound', 'Wound']];
   const LBL = Object.fromEntries(KEYS);
   // the hour: darkness for the particles, a multiply tint for the land, a sky gradient (method B)
-  const HOURS = { morning: { dark: .15, tint: [255, 232, 205], sky: ['#9cc7ef', '#f6d9b8'] }, noon: { dark: 0, tint: null, sky: ['#6fb1ee', '#cfe6f7'] },
-    dusk: { dark: .6, tint: [255, 165, 125], sky: ['#3b3f7a', '#f19a6b'] }, night: { dark: 1, tint: [62, 80, 145], sky: ['#060a1c', '#1d2a55'] } };
+  const HOURS = { morning: { dark: .15, tint: [255, 232, 205], actTint: 'rgba(255,190,140,.08)', sky: ['#9cc7ef', '#f6d9b8'] }, noon: { dark: 0, tint: null, actTint: null, sky: ['#6fb1ee', '#cfe6f7'] },
+    dusk: { dark: .6, tint: [255, 165, 125], actTint: 'rgba(130,60,40,.18)', sky: ['#3b3f7a', '#f19a6b'] }, night: { dark: 1, tint: [62, 80, 145], actTint: 'rgba(22,30,72,.40)', sky: ['#060a1c', '#1d2a55'] } };
   const S = { hour: 'dusk', weather: 'clear', showSrc: false, quest: null, at: 0, free: null, opened: false, t0: 0, flash: 0 };
 
   // ---------- the quest deal (as the page's dealing rule; the boss first, so the lair stays for it) ----------
@@ -157,20 +158,23 @@ header, section { display: flex; flex-direction: column; gap: 14px; }
   const em = (k, sources) => EM[k] || (EM[k] = Particles.emitters(sources));
 
   // ---------- drawing ----------
-  const FOOT = H * .885, UH = H * .36, CFOOT = H * .80, CSIZE = { small: .5, medium: .95, large: 1.25 };
+  const FOOT = H * .865, UH = H * .42, CFOOT = H * .80, CSIZE = { small: .5, medium: .95, large: 1.2 };
   function sprite(ctx, key, x, foot, h, flip, alpha = 1) {
     const src = DATA.units[key]; if (!src) return; const im = img('u-' + key, src); if (!im.complete || !im.width) return;
     const w = h * im.width / im.height; ctx.save(); ctx.globalAlpha = alpha;
     if (flip) { ctx.translate(x + w, 0); ctx.scale(-1, 1); ctx.drawImage(im, 0, foot - h, w, h); } else ctx.drawImage(im, x, foot - h, w, h);
     ctx.restore(); return w;
   }
-  function curioBox(c, scale = 1, cxAt = W * .64, foot = CFOOT) {
-    const st = CUR[c.name]; const h = UH * CSIZE[c.size] * scale, w = h * st.w / st.h;
+  const inPath = c => c.type === 'Barrier';
+  function curioBox(c, scale = 1, cxAt = inPath(c) ? W * .8 : W * .64, foot = inPath(c) ? FOOT + H * .01 : CFOOT) {
+    const st = CUR[c.name]; const h = UH * CSIZE[c.size] * scale * (inPath(c) ? 1.05 : 1), w = h * st.w / st.h;
     return { x: cxAt - w / 2, y: foot - h, w, h };
   }
-  function drawCurio(ctx, c, state, box, alpha = 1) {
+  function drawCurio(ctx, c, state, box, alpha = 1, aura = false) {
     const im = img(`c-${c.name}-${state}`, CUR[c.name][state].src); if (!im.complete) return;
-    ctx.save(); ctx.globalAlpha = alpha; ctx.drawImage(im, box.x, box.y, box.w, box.h); ctx.restore();
+    ctx.save(); ctx.globalAlpha = alpha;
+    if (aura) { const pulse = .65 + .35 * Math.sin(performance.now() / 420); ctx.shadowColor = `rgba(255,214,120,${.95 * pulse})`; ctx.shadowBlur = 26; ctx.drawImage(im, box.x, box.y, box.w, box.h); ctx.shadowBlur = 12; }
+    ctx.drawImage(im, box.x, box.y, box.w, box.h); ctx.restore();
   }
   function frame(now) {
     const H0 = HOURS[S.hour], r = roomNow(), n = node(), el = (now - S.t0) / 1000;
@@ -178,26 +182,27 @@ header, section { display: flex; flex-direction: column; gap: 14px; }
     const g = cx.createLinearGradient(0, 0, 0, H * .7); g.addColorStop(0, H0.sky[0]); g.addColorStop(1, H0.sky[1]); cx.fillStyle = g; cx.fillRect(0, 0, W, H);
     if (S.hour === 'night') { cx.fillStyle = '#fff'; for (let i = 0; i < 90; i++) { const x = (Math.sin(i * 91.7) * .5 + .5) * W, y = (Math.sin(i * 47.3) * .5 + .5) * H * .55; cx.globalAlpha = .4 + .4 * Math.sin(now / 700 + i); cx.fillRect(x, y, 2, 2); } cx.globalAlpha = 1; }
     // the land: room, curio, units, then the hour's tint
-    lx.clearRect(0, 0, W, H);
+    lx.clearRect(0, 0, W, H); ax.clearRect(0, 0, W, H);
     const rim = img('r-' + r.name, r.src); if (rim.complete) lx.drawImage(rim, 0, 0, W, H);
     let cbox = null, cstate = null, hoard = [];
     if (n && n.kind === 'check') { cbox = curioBox(n.curio); cstate = S.opened ? 'open' : 'closed'; const fade = S.opened ? Math.min(1, (now - S.flash) / 350) : 1;
-      if (S.opened && fade < 1) drawCurio(lx, n.curio, 'closed', cbox, 1 - fade); drawCurio(lx, n.curio, cstate, cbox, S.opened ? fade : 1); }
+      if (S.opened && fade < 1) drawCurio(ax, n.curio, 'closed', cbox, 1 - fade); drawCurio(ax, n.curio, cstate, cbox, S.opened ? fade : 1, !S.opened); }
     if (n && n.kind === 'boss') { // the hoard: the quest's prize kinds piled at the back centre (points 176-178)
       const hc = LOC.curios.filter(c => c.holds.some(k => ['gold', 'item', 'lootbox'].includes(k))).slice(0, 2);
-      hc.forEach((c, i) => { const b = curioBox(c, .7, W * (.5 + (i - .5) * .1), H * .77); hoard.push([c, b]); drawCurio(lx, c, 'closed', b); }); }
+      hc.forEach((c, i) => { const b = curioBox(c, .7, W * (.5 + (i - .5) * .1), H * .77); hoard.push([c, b]); drawCurio(ax, c, 'closed', b); }); }
     const step = Math.floor(now / 170) % 2, walkIn = Math.min(1, el / 1.4);
-    ['brann', 'lyse', 'mira'].forEach((k, i) => {
-      const home = W * (.30 - i * .105), x = -W * .3 + (home + W * .3) * (walkIn * walkIn * (3 - 2 * walkIn));
+    ['wolf', 'lyse', 'mira'].forEach((k, i) => {
+      const home = W * (.33 - i * .12), x = -W * .3 + (home + W * .3) * (walkIn * walkIn * (3 - 2 * walkIn));
       let fr = walkIn < 1 ? (step ? 'walk' : 'walk-b') : 'idle';
       if (walkIn >= 1 && n && (n.kind === 'fight' || n.kind === 'boss') && Math.floor(el * 2.4) % 3 === i) fr = 'attack';
       if (walkIn >= 1 && n && n.kind === 'check' && S.opened && i === 0) fr = 'celebrate';
-      sprite(lx, `${k}-${fr}`, x, FOOT + (fr.startsWith('walk') && step ? -3 : 0), UH / .93, false);
+      sprite(ax, `${k}-${fr}`, x, FOOT + (fr.startsWith('walk') && step ? -3 : 0), UH / .93, false);
     });
-    if (n && (n.kind === 'fight' || n.kind === 'boss')) sprite(lx, Math.floor(el * 2.4) % 3 === 1 ? 'orc-hurt' : 'orc-idle', W * (n.kind === 'boss' ? .66 : .7), FOOT, UH * (n.kind === 'boss' ? 1.25 : 1) / .93, true);
+    if (n && (n.kind === 'fight' || n.kind === 'boss')) sprite(ax, Math.floor(el * 2.4) % 3 === 1 ? 'orc-hurt' : 'orc-idle', W * (n.kind === 'boss' ? .66 : .7), FOOT, UH * (n.kind === 'boss' ? 1.25 : 1) / .93, true);
     if (H0.tint) { lx.save(); lx.globalCompositeOperation = 'multiply'; lx.fillStyle = `rgb(${H0.tint})`; lx.fillRect(0, 0, W, H);
       if (S.hour === 'night') { lx.globalCompositeOperation = 'source-atop'; lx.fillStyle = 'rgba(8,12,36,.35)'; lx.fillRect(0, 0, W, H); } lx.restore(); }
-    cx.drawImage(land, 0, 0);
+    if (H0.actTint) { ax.save(); ax.globalCompositeOperation = 'source-atop'; ax.fillStyle = H0.actTint; ax.fillRect(0, 0, W, H); ax.restore(); } // only over the actors' own pixels
+    cx.drawImage(land, 0, 0); cx.drawImage(act, 0, 0);
     // the weather (code)
     if (S.weather === 'rain') { cx.save(); cx.strokeStyle = 'rgba(200,215,235,.35)'; cx.lineWidth = 2; cx.beginPath(); for (let i = 0; i < 160; i++) { const x = ((i * 137.5 + now * .9) % (W + 200)) - 100, y = ((i * 73.1 + now * 1.6) % H); cx.moveTo(x, y); cx.lineTo(x - 12, y + 34); } cx.stroke(); cx.restore(); }
     if (S.weather === 'fog') { const f = cx.createLinearGradient(0, H * .45, 0, H); f.addColorStop(0, 'rgba(220,226,232,0)'); f.addColorStop(1, `rgba(220,226,232,${S.hour === 'night' ? .28 : .5})`); cx.fillStyle = f; cx.fillRect(0, 0, W, H); }

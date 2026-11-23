@@ -1479,5 +1479,27 @@
    "total_tokens": 1050
   },
   "cost": 0.02095
+ },
+ {
+  "at": "2026-11-23T19:21:12.176Z",
+  "round": "slice",
+  "tag": "room-toll-crossing",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 449,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 449
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 751
+  },
+  "cost": 0.01131
  }
 ]

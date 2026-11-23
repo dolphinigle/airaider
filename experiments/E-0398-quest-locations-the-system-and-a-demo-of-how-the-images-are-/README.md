@@ -209,6 +209,7 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
   - **The central particle system** (point 229): `docs/design/particles.js` (13 types, the read prompt, a canvas renderer; non-glowing particles dim with the hour), its page the Particle System (https://claude.ai/artifact/LihtHssQDyXZNB1XMSwJkL), in the docs map.
   - **Still open in the slice:** the LOCATION line ("lean-tos and a lookout in the trees") still puts a lookout tower in most rooms; the style is painterly rather than anime-flat; the squad and the foe are the old demo's stand-ins.
   - **Cost:** 39 images, $0.71 (direct, a trial). Reads, prompts and the cut report: `slice/reads/`.
+- **Version 26 (point 232): the slice's first feedback.** Actors (squad, foe, curios) on their own layer, tinted by the hour more softly than the room (night: a 40% blue over them only); an unopened curio has a pulsing gold aura; the Gate's Barrier stands in the path at the right; sprites two fifths of the screen (were a third); the wolfkin two-hander (two-handed-heavy) leads the squad; the room prompt gets a scale line (an adult two fifths of the picture) and the brief a bridge rule; the toll crossing redrawn with the deck filling the bottom quarter (the squad had stood on air). A Haiku read measured at $0.0037 at API rates. Checked by screenshot: the Gate at night, the bridge at noon.
 
 ## Verdict
 

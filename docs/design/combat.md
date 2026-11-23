@@ -191,7 +191,7 @@ None.
 10. The clock starts at 30 s (40 s with a boss) with an event, and grows every foe hit 9% a second past it (D-0575); a fight at 240 s is lost (D-0561 item 6).
 11. A sure hit is never cut by Evasive; Evasive cuts the next hit on a foe by 75% and renews every 4 s (D-0295).
 12. Foes never dodge; a merc's dodge is rolled per hit it takes (D-0293, D-0315).
-13. Swarm fights have 5 foes, Single target 1, others 2–4 (D-0295, D-0310).
+13. A fight has 2–4 foes, the elite or boss among them (R100 step 1, D-1103 points 136, 232); Swarm (5 foes) and Single target left with their mods in E-0387 Build 3.
 14. Weak, Resistant and Immune come from the quest's family table; Unknown takes a pair from a deal (D-0310).
 15. Thorns hurts a touching attacker on every touching hit, except a Warded one (D-0294, D-0556).
 16. Regenerating foes heal over time, and none heals under a no-heal effect (D-0294, D-0315).
