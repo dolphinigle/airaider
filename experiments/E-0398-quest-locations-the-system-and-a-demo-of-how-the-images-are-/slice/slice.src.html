@@ -158,16 +158,16 @@ header, section { display: flex; flex-direction: column; gap: 14px; }
   const em = (k, sources) => EM[k] || (EM[k] = Particles.emitters(sources));
 
   // ---------- drawing ----------
-  const FOOT = H * .865, UH = H * .42, CFOOT = H * .80, CSIZE = { small: .5, medium: .95, large: 1.2 };
+  // point 235: a curio stands on the side, on the walking line to the right, a merc's visible height (a sprite's body fills ~.95 of its frame)
+  const FOOT = H * .865, UH = H * .42, CSIZE = { small: .6, medium: 1, large: 1.1 };
   function sprite(ctx, key, x, foot, h, flip, alpha = 1) {
     const src = DATA.units[key]; if (!src) return; const im = img('u-' + key, src); if (!im.complete || !im.width) return;
     const w = h * im.width / im.height; ctx.save(); ctx.globalAlpha = alpha;
     if (flip) { ctx.translate(x + w, 0); ctx.scale(-1, 1); ctx.drawImage(im, 0, foot - h, w, h); } else ctx.drawImage(im, x, foot - h, w, h);
     ctx.restore(); return w;
   }
-  const inPath = c => c.type === 'Barrier';
-  function curioBox(c, scale = 1, cxAt = inPath(c) ? W * .8 : W * .64, foot = inPath(c) ? FOOT + H * .01 : CFOOT) {
-    const st = CUR[c.name]; const h = UH * CSIZE[c.size] * scale * (inPath(c) ? 1.05 : 1), w = h * st.w / st.h;
+  function curioBox(c, scale = 1, cxAt = W * .78, foot = FOOT + H * .005) {
+    const st = CUR[c.name]; const h = UH * CSIZE[c.size] * scale, w = h * st.w / st.h;
     return { x: cxAt - w / 2, y: foot - h, w, h };
   }
   function drawCurio(ctx, c, state, box, alpha = 1, aura = false) {
@@ -189,7 +189,7 @@ header, section { display: flex; flex-direction: column; gap: 14px; }
       if (S.opened && fade < 1) drawCurio(ax, n.curio, 'closed', cbox, 1 - fade); drawCurio(ax, n.curio, cstate, cbox, S.opened ? fade : 1, !S.opened); }
     if (n && n.kind === 'boss') { // the hoard: the quest's prize kinds piled at the back centre (points 176-178)
       const hc = LOC.curios.filter(c => c.holds.some(k => ['gold', 'item', 'lootbox'].includes(k))).slice(0, 2);
-      hc.forEach((c, i) => { const b = curioBox(c, .7, W * (.5 + (i - .5) * .1), H * .77); hoard.push([c, b]); drawCurio(ax, c, 'closed', b); }); }
+      hc.forEach((c, i) => { const b = curioBox(c, .55, W * (.5 + (i - .5) * .1), H * .77); hoard.push([c, b]); drawCurio(ax, c, 'closed', b); }); }
     const step = Math.floor(now / 170) % 2, walkIn = Math.min(1, el / 1.4);
     ['wolf', 'lyse', 'mira'].forEach((k, i) => {
       const home = W * (.33 - i * .12), x = -W * .3 + (home + W * .3) * (walkIn * walkIn * (3 - 2 * walkIn));

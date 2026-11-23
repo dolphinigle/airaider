@@ -17,7 +17,10 @@ curios = {}
 for c in loc['curios']:
     st = {}
     for k in ('closed', 'open'):
-        f = os.path.join(S, 'cut', f"curio-{slug(c['name'])}-{k}.png"); st[k] = {'src': webp(f, 85), 'particles': reads(f)}
+        # point 234: the curios were drawn facing right; mirrored so they face the squad coming from the left (image and particle x)
+        f = os.path.join(S, 'cut', f"curio-{slug(c['name'])}-{k}.png")
+        b = io.BytesIO(); Image.open(f).transpose(Image.FLIP_LEFT_RIGHT).save(b, 'WEBP', quality=85, method=4)
+        st[k] = {'src': 'data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode(), 'particles': [dict(q, x=round(1 - q['x'], 4)) for q in reads(f)]}
     w, h = Image.open(f).size; st['w'], st['h'] = w, h; curios[c['name']] = st
 A = json.loads(subprocess.run(['node', '-e', 'const fs=require("fs");const A=new Function(fs.readFileSync(process.argv[1],"utf8")+";return A")();'
     'process.stdout.write(JSON.stringify(Object.fromEntries(Object.entries(A).filter(([k])=>k.startsWith("u-")).map(([k,v])=>[k.slice(2),v]))))',
