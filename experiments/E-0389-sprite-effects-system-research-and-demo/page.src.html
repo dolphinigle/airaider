@@ -1,0 +1,190 @@
+<title>Sprite Effects Lab</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: one column, the live stage first, then how it is built, layer by layer; dark by choice (effects read on dark, like the battle screen). */
+:root {
+  --ink: #120d18; --panel: #1b1423; --panel2: #231a2d; --line: #3a2d48; --fg: #ece6f2; --muted: #a99cb8;
+  --ember: #ff8a3d; --ice: #7fd6ff; --gold: #ffd36b; --violet: #b48cff;
+  --display: "Chakra Petch", "Trebuchet MS", sans-serif; --body: "IBM Plex Sans", system-ui, sans-serif; --mono: "JetBrains Mono", ui-monospace, monospace;
+  color-scheme: dark;
+}
+body { background: var(--ink); color: var(--fg); font: 15px/1.6 var(--body); }
+.wrap { max-width: 1160px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 28px 64px; display: grid; gap: 40px; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.15; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(30px, 5vw, 46px); letter-spacing: 0.01em; }
+h2 { font-size: 26px; }
+h3 { font-size: 17px; letter-spacing: 0.02em; }
+p { margin: 0; max-width: 70ch; }
+.lede { color: var(--muted); font-size: 17px; }
+.eyebrow { font: 600 12px/1 var(--display); letter-spacing: 0.16em; text-transform: uppercase; color: var(--ember); }
+header { display: grid; gap: 12px; }
+section { display: grid; gap: 16px; min-width: 0; }
+.stagecard { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+#stage canvas { display: block; width: 100% !important; height: auto !important; aspect-ratio: 1100 / 470; background: #1b1530; }
+.controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px 28px; padding: 18px 20px 20px; border-top: 1px solid var(--line); }
+.group { display: grid; gap: 8px; align-content: start; min-width: 0; }
+.group > span { font: 600 11px/1 var(--display); letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { --sw: var(--muted); font: 600 13px/1 var(--display); color: var(--fg); background: var(--panel2); border: 1px solid var(--line); border-radius: 999px; padding: 8px 12px 8px 10px; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; }
+#els .chip::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--sw); box-shadow: 0 0 8px var(--sw); }
+.chip[aria-pressed="true"] { border-color: var(--ember); background: #3a2330; }
+.chip:focus-visible, .btn:focus-visible, input:focus-visible + span { outline: 2px solid var(--ice); outline-offset: 2px; }
+.btn { font: 700 14px/1 var(--display); letter-spacing: 0.06em; text-transform: uppercase; color: #1a0f08; background: var(--ember); border: 0; border-radius: 8px; padding: 12px 18px; cursor: pointer; }
+.btn:disabled { opacity: 0.5; cursor: default; }
+.btn.ghost { background: transparent; color: var(--fg); border: 1px solid var(--line); text-transform: none; letter-spacing: 0; font-weight: 600; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.toggles { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+.toggles label { display: inline-flex; gap: 6px; align-items: center; font-size: 13.5px; cursor: pointer; }
+.toggles input { accent-color: var(--ember); }
+.note { color: var(--muted); font-size: 13px; }
+.layers { display: grid; gap: 10px; }
+.layer { display: grid; grid-template-columns: 150px 1fr; gap: 14px; padding: 14px 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+.layer b { font-family: var(--display); font-size: 15px; }
+.layer small { display: block; color: var(--muted); font-size: 12px; font-family: var(--mono); }
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+th { font: 600 12px/1.3 var(--display); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); background: var(--panel2); }
+tr:last-child td { border-bottom: 0; }
+td.k { white-space: nowrap; font-weight: 600; }
+.pill { display: inline-block; font: 600 11px/1 var(--display); letter-spacing: 0.06em; padding: 4px 8px; border-radius: 999px; border: 1px solid var(--line); white-space: nowrap; }
+.p0 { color: #8fe3a2; border-color: #2e5a3a; } .p1 { color: var(--gold); border-color: #5a4a22; } .p2 { color: #ff9a8a; border-color: #5a2a2a; }
+#anchors { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+#anchors figure { margin: 0; background: #241b30; border: 1px solid var(--line); border-radius: 10px; padding: 8px; display: grid; gap: 6px; }
+#anchors canvas { width: 100%; height: auto; display: block; }
+#anchors figcaption { font: 600 12px/1 var(--display); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+pre { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; overflow-x: auto; font: 12.5px/1.55 var(--mono); color: #d9cfe6; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+.two > * { min-width: 0; }
+.callout { border-left: 3px solid var(--ember); padding: 4px 0 4px 14px; }
+ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; max-width: 75ch; }
+a { color: var(--ice); }
+@media (max-width: 640px) { .layer { grid-template-columns: 1fr; gap: 4px; } }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">airaider · presentation research · E-0389</div>
+  <h1>Sprite Effects Lab</h1>
+  <p class="lede">Our characters are flat AI-drawn frames, so the game decorates them at runtime: one shader on every sprite, a blade cut from each frame, particles, trails, hit stop and shake. Every effect below runs live on the game's own sprites. Pick an element and an ability.</p>
+</header>
+
+<section aria-labelledby="demo-h">
+  <h2 id="demo-h" hidden>Live demo</h2>
+  <div class="stagecard">
+    <div id="stage"></div>
+    <div class="controls">
+      <div class="group"><span>Damage type</span><div class="chips" id="els"></div></div>
+      <div class="group"><span>Ability</span><div class="chips" id="abs"></div></div>
+      <div class="group"><span>Play</span>
+        <div class="row"><button class="btn" id="play" type="button">Swing again</button>
+          <label class="toggles"><span style="display:inline-flex;gap:6px;align-items:center"><input type="checkbox" id="slow"> slow motion ×¼</span></label></div>
+        <div class="row"><button class="btn ghost" id="bare" type="button">Show today's game (frames only)</button></div>
+      </div>
+      <div class="group"><span>Lasting decoration</span>
+        <div class="toggles">
+          <label><input type="checkbox" id="S-enchant"> weapon enchant (the blade keeps its glow)</label>
+          <label><input type="checkbox" id="S-elite"> elite aura on the bandit</label>
+          <label><input type="checkbox" id="S-buff"> Strength aura on the merc</label>
+        </div>
+      </div>
+      <div class="group"><span>Layers (switch one off to see what it adds)</span>
+        <div class="toggles">
+          <label><input type="checkbox" id="L-shader" checked> sprite shader</label>
+          <label><input type="checkbox" id="L-blade" checked> weapon glow</label>
+          <label><input type="checkbox" id="L-trail" checked> swing trail</label>
+          <label><input type="checkbox" id="L-particles" checked> particles</label>
+          <label><input type="checkbox" id="L-stop" checked> hit stop</label>
+          <label><input type="checkbox" id="L-shake" checked> shake and flash</label>
+          <label><input type="checkbox" id="L-numbers" checked> numbers and tags</label>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="note">The sprites are the game's own frames (a Westerner swordsman; the bandit and skeleton family placeholders), drawn with no changes. Nothing here was hand-animated: every effect is code plus two points a frame on the merc's sword. Built with PixiJS 7 (WebGL), the same kind of renderer the real game would use.</p>
+</section>
+
+<section aria-labelledby="layers-h">
+  <div class="eyebrow">How a hit is built</div>
+  <h2 id="layers-h">Four layers on a flat frame</h2>
+  <p>The frame itself never changes. Effects sit in four layers around it, and each layer is a different kind of tool:</p>
+  <div class="layers">
+    <div class="layer"><div><b>Behind</b><small>under the sprite</small></div><p>Auras and afterimages: the elite's red outline, the Strength flames rising, the ghost of the wind-up when the swing lands, the area attack's ground ring.</p></div>
+    <div class="layer"><div><b>On the sprite</b><small>one shader, every unit</small></div><p>One fragment shader on every sprite does the white hit flash, the colour tint, the outline glow, and the element overlay clipped to the body's alpha: flames licking up a burning foe, frost rime, crawling arcs, violet blight, holy light, bleeding streaks. It needs no data beyond the frame.</p></div>
+    <div class="layer"><div><b>Front</b><small>additive blending</small></div><p>The weapon glow (the blade drawn again from its mask, lit and glowing), the swing trail from the wind-up's tip to the attack's tip, impact bursts, sparks, embers, shards, bolts, smoke, shields and stars. Particles and simple shapes, coloured by the element.</p></div>
+    <div class="layer"><div><b>Screen</b><small>the camera and the clock</small></div><p>Hit stop (the game clock freezes for 50-150 ms on impact, so a heavy blow lands), screen shake, a quick screen flash for lightning, and the damage numbers and status tags.</p></div>
+  </div>
+</section>
+
+<section aria-labelledby="data-h">
+  <div class="eyebrow">What each effect needs</div>
+  <h2 id="data-h">Most of it needs nothing; the weapon needs two points</h2>
+  <p>A frame is one flat picture: the game cannot tell the sword from the arm. So effects come in three kinds, by the data they need:</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Needs</th><th>Effects</th><th>How we get the data</th></tr></thead>
+    <tbody>
+      <tr><td class="k"><span class="pill p0">nothing</span></td><td>Hit flash, tint, outline aura, element overlays on the body, dissolve, afterimages, squash, knock-back, impact bursts at the body's centre, hit stop, shake, numbers.</td><td>The sprite's own alpha and bounding box. Works on every frame we already have, today.</td></tr>
+      <tr><td class="k"><span class="pill p1">anchors</span></td><td>Weapon glow on the blade only, the swing trail, embers off the blade, a muzzle flash, a spell leaving the hand, the exact impact point.</td><td>A few points a frame: weapon hilt and tip, the casting hand. A vision model reads them off each frame at generation time (one cheap call a sheet), stored with the sprite. The blade mask is then derived in code: the metal-coloured pixels between the two points.</td></tr>
+      <tr><td class="k"><span class="pill p2">masks</span></td><td>Glowing eyes, a burning cloak, a coloured gem, any part that is not a straight weapon.</td><td>A second picture a sheet: the image model redraws the same sheet with only that part in a flat colour, or a segmentation model cuts it. Possible, not needed for the core set.</td></tr>
+    </tbody>
+  </table></div>
+  <p>Below are the demo's merc frames with their two anchors (blue hilt, yellow tip) and the blade mask derived from them (red). These four masks drive the weapon glow in the demo. Claude placed these anchors by reading the frames; in the pipeline a vision model does it.</p>
+  <div id="anchors"></div>
+</section>
+
+<section aria-labelledby="lib-h">
+  <div class="eyebrow">The system</div>
+  <h2 id="lib-h">The effect library is data</h2>
+  <div class="two">
+    <div style="display:grid;gap:12px">
+      <p>Every ability already has a damage type and a shape in the one ability system (Foe Archetypes section 5). An effect is a recipe looked up by those two keys, so 6 elements × about 10 shapes come from about 16 small recipes, not 60 drawn animations:</p>
+      <ul>
+        <li><b>The element</b> gives the palette (core, middle, edge), the overlay type, the particle kind (sparks, embers, shards, arcs, smoke, motes) and the impact's signature (a bolt from above, a pillar of light).</li>
+        <li><b>The shape</b> gives the choreography: wind-up length, which targets, the trail, hit stop and shake weight, and the lingering status (burn ticks, the stun's stars, Weak's dimming, Ward's shield).</li>
+        <li><b>Mods and states</b> are lasting decoration: an enchanted blade, an elite's aura, a buff's glow, all on the same shader's uniforms.</li>
+      </ul>
+      <p>The same recipes serve the mercs and the foes: abilities are one system, so are their effects.</p>
+    </div>
+    <pre>{
+  "element": "Fire",
+  "palette": ["#fff1a8", "#ff8a1f", "#ff3b1f"],
+  "overlay": "flames",          // the sprite shader's mode
+  "windup":  { "blade": "glow", "emit": "embers" },
+  "impact":  { "burst": "star", "particles": "embers×26",
+               "overlay": [0.9, 0, "700ms"] },
+  "status":  { "dot": "flames", "tag": "BURNING" }
+}
+{
+  "shape": "heavy",
+  "windup": 760, "charge": "converge",
+  "trail": "arc-wide", "hitStop": 150,
+  "shake": 11, "knockback": 34, "number": "big"
+}</pre>
+  </div>
+</section>
+
+<section aria-labelledby="art-h">
+  <div class="eyebrow">What this asks of the art</div>
+  <h2 id="art-h">Draw clean frames; let the game add the light</h2>
+  <div class="callout"><p>Most of our merc attack frames already have a swoosh drawn into them, and one swordsman's blade is drawn on fire. A drawn effect cannot change colour with the damage type, and it fights the runtime trail. For the real sheets: ask the image model for clean frames (no swooshes, sparks or glows), and run the anchor pass on every sheet. Both are small changes to the existing sheet prompt and pipeline.</p></div>
+  <ul>
+    <li><b>The prompt:</b> "no motion lines, swooshes, sparks, glows or magic effects; the weapon drawn plain" in every sheet prompt; the game draws all of them.</li>
+    <li><b>The anchor pass:</b> one vision-model call a sheet returns, for each frame, the weapon's hilt and tip, the casting hand and the head, as numbers stored beside the frames. About 1,000 sheets at a fraction of a cent each.</li>
+    <li><b>Clean wide attack frames:</b> the attack box's empty right half is where the trail and impact play, so it stays empty.</li>
+  </ul>
+</section>
+
+<!--RESEARCH-->
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pixi.js/7.4.2/pixi.min.js"></script>
+<script>
+/*ASSETS*/
+</script>
+<script>
+/*DEMO*/
+</script>
