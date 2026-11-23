@@ -1,0 +1,190 @@
+<header>
+  <div class="eyebrow">Airaider · design · D-1103 points 182, 192, 199-202 · E-0398</div>
+  <h1>Quest Locations</h1>
+  <p class="lede">Where a quest happens and what you watch while it plays. The system, version 2, after the designer's rulings on round 2: ten wide location types, a LOCATION for every pair with an enemy type, rooms walked through one by one, and how a quest's nodes (fights, checks, the treasure) map onto rooms. In the form of the enemy design (Foe Archetypes).</p>
+  <div class="legend"><span class="tag dec">decided</span> the designer's ruling <span class="tag pro">Claude</span> Claude's proposal <span class="tag open">open</span> for the designer</div>
+  <nav>
+    <a href="#concepts">1 · The concepts</a><a href="#types">2 · The ten location types</a><a href="#lean">3 · Enemy types weight them</a>
+    <a href="#locs">4 · A LOCATION and its rooms</a><a href="#nodes">5 · Nodes and rooms (checks)</a><a href="#light">6 · Hour, weather, particles</a>
+    <a href="#import">7 · Making a room</a><a href="#count">8 · Count and cost</a><a href="#games">9 · What other games do</a><a href="#ask">10 · For the designer</a>
+    <a href="#demo">Appendix · round 1</a>
+  </nav>
+</header>
+
+<section id="concepts">
+  <div class="sec-head"><div class="eyebrow">1</div><h2>The concepts: a quest walks its nodes, one room each, through one LOCATION</h2></div>
+  <p>Six words carry the system. All of it is presentation, like the foe archetypes: no location, room or weather changes a number in a fight or a check.</p>
+  <div class="concepts">
+    <div class="concept"><h3>Location type <span class="tag pro">Claude</span></h3><p>A wide kind of place: Forest, Waterside, Settlement. Ten of them, each wide enough that every enemy type has a sensible version of it (point 201). A row in one data table: its eight rooms, its place names, its weather and its particles.</p></div>
+    <div class="concept"><h3>LOCATION <span class="tag dec">decided</span></h3><p>One (location type, enemy type) pair, drawn as its own art (points 182, 201): "Vampires in a Settlement". 22 × 10 = 220. A quest happens at one LOCATION, named from its type's list or by the card call.</p></div>
+    <div class="concept"><h3>Room <span class="tag dec">decided</span></h3><p>One screen of a LOCATION (point 201). Ten a LOCATION: one for each of its type's eight room seeds, plus two lairs. Any room may be outdoors or indoors: the Settlement's street is open sky, its tavern hall has windows.</p></div>
+    <div class="concept"><h3>Node <span class="tag dec">exists</span></h3><p>The engine's steps of a quest: a fight, a check or the treasure. <b>One node plays in one room.</b> The squad walks in from the left, the node happens, and they walk off the right (section 5).</p></div>
+    <div class="concept"><h3>Thing <span class="tag pro">Claude</span></h3><p>What a check node brings into its room: the Strongbox, the Stranger in need, the Sucking bog. Drawn once per check on magenta, so any check fits any room of any LOCATION. Step 2 designs each one.</p></div>
+    <div class="concept"><h3>Sky, hour, weather <span class="tag dec">decided</span></h3><p>The sky is its own layer behind every room (method B, point 201) and carries on across rooms. The hour and the weather are set once per quest (point 192); indoor rooms shift a little with the hour too (point 202).</p></div>
+  </div>
+  <div class="flow" aria-label="How a quest becomes what you watch">quest ── enemy type: Vampires ─────┐
+        location type: Settlement ◄─┘ dealt from the type's leanings (section 3)
+        = LOCATION "Vampires in a Settlement", named "Ravenhold"
+        hour: dusk · weather: fog
+
+nodes:  fight ─────► check ───────────► fight ──────► boss fight ──► treasure
+room:   the village  the market street  the tavern    └──── the lair: the lord's manor ────┘
+        square       + its thing:       hall (indoor)       the hoard opens where the boss stood
+                     a Locked chest
+           ──walk off right, cut, walk in from the left──►</div>
+</section>
+
+<section id="types">
+  <div class="sec-head"><div class="eyebrow">2</div><h2>The ten location types <span class="tag pro">Claude's draft</span></h2></div>
+  <ul class="rules">
+    <li class="dec"><b>Cover as wide as possible</b>, like the enemy types (point 201). Round 1's twelve were too narrow: a Castle keep is one building, so a keep full of spiders reads oddly.</li>
+    <li class="pro"><b>The test for the list:</b> every one of the 22 enemy types has a sensible version of every location type, because every pair is drawn. So a type is a whole family of places: Waterside is rivers, lakes, beaches and docks; Settlement is villages, towns, forts and ports, lived in or overrun.</li>
+    <li class="pro"><b>Eight room seeds a type</b> span its family, so the rooms of one LOCATION differ: a river ford, a lake shore, a wrecked ship. Seeds marked <i>in</i> are indoor rooms, with windows or openings where the sky shows.</li>
+  </ul>
+  <div class="scroll"><table id="types-table"><thead><tr><th>Type</th><th>The family</th><th>The eight room seeds</th><th>Place names</th><th>Weather</th><th>Particles</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section id="lean">
+  <div class="sec-head"><div class="eyebrow">3</div><h2>Enemy types weight the location types <span class="tag pro">Claude's leanings</span></h2></div>
+  <p>As each enemy type weights the sixteen foe archetypes, it weights the ten location types from 1 (rare) to 3 (its home). A quest's location type is drawn by these weights. Every weight is at least 1, because every pair is drawn. Unknown is 1 everywhere. The signs are what the type leaves on a place: they go into every room prompt of its LOCATIONS.</p>
+  <div class="scroll"><table class="lean" id="lean-table"><thead></thead><tbody></tbody></table></div>
+  <p>Each of the 220 LOCATIONS gets one line saying how this enemy holds this kind of place. Claude writes them once, and the designer reviews samples. The odd pairs are where the line matters most:</p>
+  <div class="scroll"><table><thead><tr><th>LOCATION</th><th>Its line (Claude's samples)</th></tr></thead><tbody>
+    <tr><td>Insects in a Settlement</td><td>a village the hive has taken: webs strung between the houses, egg sacs in the doorways, husks in the well</td></tr>
+    <tr><td>Mermen in the Wastes</td><td>the last water of a dead oasis, held by sea folk come up the dry riverbed: nets on dead palms, shell totems in the salt</td></tr>
+    <tr><td>Vampires on the Plains</td><td>a lord's manor among the fields: black banners on the barns, the farmhands pale and gone</td></tr>
+    <tr><td>Constructs in a Swamp</td><td>rusting war machines sunk in the bog, steam rising through the reeds, brass gears in the mud</td></tr>
+    <tr><td>Dragons in a Settlement</td><td>a burned town where a drake roosts on the bell tower, kobold huts in the rubble, scorched gold in the gutters</td></tr>
+    <tr><td>Spirits in the Caves</td><td>a sacred grotto of glowing wisps, ancestor totems carved into the stone, offerings at an underground spring</td></tr>
+  </tbody></table></div>
+</section>
+
+<section id="locs">
+  <div class="sec-head"><div class="eyebrow">4</div><h2>A LOCATION and its rooms, demoed</h2></div>
+  <ul class="rules">
+    <li class="dec"><b>Rooms are walked through:</b> fight, walk off the right edge, appear from the left in the next room (point 201). The demo below plays it; a cut is the designer's version, the quick fade is there to compare.</li>
+    <li class="dec"><b>The style is anime film background painting</b> (point 202). Matching the units' sprites came out too chibi for a background.</li>
+    <li class="pro"><b>Ten rooms a LOCATION:</b> its type's eight room seeds, each with the enemy's signs, plus two lairs. A quest uses 2-6 road rooms and one lair, so a LOCATION seen again shows other rooms in another order.</li>
+    <li class="pro"><b>One place, ten rooms:</b> room 1 is drawn first; rooms 2-10 take it as a reference image, so the rooms keep one palette and one set of materials, as in this demo.</li>
+    <li class="pro"><b>The board poster</b> shows the LOCATION's lair at the quest's hour.</li>
+  </ul>
+  <div class="demo">
+    <div class="stage"><canvas id="cv2" width="1280" height="720" aria-label="A location walked room to room"></canvas><div class="cap" id="cap2"></div></div>
+    <div class="controls">
+      <div class="row" id="q-loc"><span class="lbl">Location</span></div>
+      <div class="row" id="q-style"><span class="lbl">Style</span></div>
+      <div class="row" id="q-room"><span class="lbl">Room</span></div>
+      <div class="row" id="q-hour"><span class="lbl">Hour</span></div>
+      <div class="row" id="q-weather"><span class="lbl">Weather</span></div>
+      <div class="row" id="q-trans"><span class="lbl">Between</span></div>
+    </div>
+    <p class="note" id="measure2"></p>
+  </div>
+  <p class="note">The demo's two LOCATIONS were drawn before the wide list: the Castle is the Settlement family's fort rooms. Indoor rooms now shift a little with the hour (point 202). Background particles (candles, embers) come with the next images, once their light points are read (section 7).</p>
+</section>
+
+<section id="nodes">
+  <div class="sec-head"><div class="eyebrow">5</div><h2>Nodes and rooms: one node, one room, checks included</h2></div>
+  <ul class="rules">
+    <li class="pro"><b>One node plays in one room.</b> Every room has the same beat: the squad walks in from the left, the node happens, they walk off the right, and the next room cuts in. There are no empty rooms, since each one costs watching time (fights stay short, D-1103 point 5).</li>
+    <li class="pro"><b>A fight node:</b> the foes stand on the right of a road room. Its room shows the enemy's signs, since it is their camp.</li>
+    <li class="pro"><b>A check node</b> takes a road room of its own and brings its <b>thing</b>. The thing stands on the right, where the foes would stand. The checker steps forward, the stake shows, then the roll, and the outcome plays on the thing; the loot pops out of it (E-0394, points 175-177). The room still shows the enemy's signs, because it is their land, but no foes.</li>
+    <li class="pro"><b>Two kinds of thing</b>, both drawn once per check on magenta in the same style, so any check fits any room:
+      <ul>
+        <li>a <b>standing thing</b>, a prop or a person: the Strongbox, the Toll keeper, the Old shrine, the Checkpoint's barrier, the Spooked mounts;</li>
+        <li>a <b>ground thing</b>, laid over the walking ground for a hazard in the terrain: the Sucking bog's mud, the Rockslide's fallen rocks, the Rope bridge over a gap, a frozen stretch for the Freezing pass.</li>
+      </ul>
+      Step 2 settles which checks are which, and their pass and fail looks.</li>
+    <li class="pro"><b>The boss fight</b> plays in a lair, and the <b>treasure</b> opens in the same lair, where the boss stood (point 178). It is the only room with two nodes.</li>
+    <li class="pro"><b>Dealing rooms to nodes:</b> each fight and check takes a road room the quest has not used, in random order; the boss takes one of the two lairs. The most road nodes a quest has is five (nightmare: two fights before the boss and three checks), within the eight.</li>
+    <li class="open"><b>A hazard's room:</b> should a ground-thing hazard prefer a room seed that suits it (the Sucking bog in a boardwalk room, the Rope bridge in a gorge)? It only changes which room is picked, never the check. Decided with step 2.</li>
+  </ul>
+  <div class="flow" aria-label="A check room, beat by beat">a check room, beat by beat
+  1  the squad walks in from the left            (the room: the market street)
+  2  the thing stands on the right               (a Locked chest)
+  3  the checker steps forward; the stake shows  (Roguery 7 · prize: a relic)
+  4  the roll; the outcome plays on the thing    (pass: the lid springs open)
+  5  the loot pops out of it, into the bag
+  6  the squad walks off the right; cut</div>
+</section>
+
+<section id="light">
+  <div class="sec-head"><div class="eyebrow">6</div><h2>Hour, weather and particles: code on top of the rooms</h2></div>
+  <ul class="rules">
+    <li class="dec"><b>Weather is set once per quest</b> and works indoors through the windows (point 192).</li>
+    <li class="dec"><b>Indoor rooms shift a little with the hour</b>, not only at night (point 202).</li>
+    <li class="pro"><b>The hour:</b> a quest starts at a dealt hour (morning, noon, dusk or night), and the light moves one step over the quest. The undead lean to night: Vampires, Ghosts and Skeletons start at dusk or night twice as often.</li>
+    <li class="pro"><b>The weather</b> is dealt from the location type's list (section 2): clear half the time, the rest spread over its others.</li>
+    <li class="dec"><b>Rooms get particles</b> (point 202), in two kinds:
+      <ul>
+        <li><b>ambient, by location type:</b> drifting leaves, fireflies at night, spores, dust motes in a light shaft, sand or ash on the wind, spray;</li>
+        <li><b>from the room's own light points:</b> candles, torches, fires, braziers, glowing crystals. The flames flicker and glow, more at night.</li>
+      </ul></li>
+    <li class="pro"><b>The light points are read once per room image</b> by the cheap vision model and checked by code, the same import step as the sprites' anchors (point 196). No AI runs while a quest plays.</li>
+  </ul>
+</section>
+
+<section id="import">
+  <div class="sec-head"><div class="eyebrow">7</div><h2>Making a room: prompt, import, checks</h2></div>
+  <ul class="rules">
+    <li class="pro"><b>The prompt</b> is built from dealt parts:
+      <ul>
+        <li>the style (anime film painting);</li>
+        <li>the stage line: side-on, the walking ground in the bottom quarter running out of both edges, nobody in it;</li>
+        <li>the LOCATION's line;</li>
+        <li>the room seed with two of the enemy's signs;</li>
+        <li>the sky as flat magenta;</li>
+        <li>for rooms 2-10, room 1 as a reference.</li>
+      </ul></li>
+    <li class="dec"><b>A note for later:</b> nothing stands on or in front of the walking ground, since the units would step on it and break immersion (point 202). The prompt will say so.</li>
+    <li class="pro"><b>The import,</b> once per image, saved beside it:
+      <ul>
+        <li>code keys the magenta out, with a soft edge and the pink pulled back;</li>
+        <li>code checks that the sky was opened, that little pink is left, and that the ground band is calm;</li>
+        <li>the cheap vision model reads the light points;</li>
+        <li>code checks each point: it sits on the land, and it is brighter than around it.</li>
+      </ul>
+      A room that fails a check is flagged for a redraw.</li>
+    <li class="pro"><b>Claude does not view the images</b> (point 197). The full set gets code checks, not a look at every image; the designer judges a gallery of samples.</li>
+  </ul>
+</section>
+
+<section id="count">
+  <div class="sec-head"><div class="eyebrow">8</div><h2>Count and cost</h2></div>
+  <p>The prices measured in this experiment: room 1 (text only) $0.011 and rooms 2-10 (with room 1 as a reference) $0.023, direct at 1824 × 1024, medium. The Batch API halves both.</p>
+  <div class="scroll"><table><thead><tr><th>What</th><th class="num">Count</th><th class="num">On Batch</th></tr></thead><tbody>
+    <tr><td>LOCATIONS: 22 enemy types × 10 location types</td><td class="num">220</td><td class="num"></td></tr>
+    <tr><td>Rooms: 10 a LOCATION (room 1, then 9 with it as a reference)</td><td class="num">2,200</td><td class="num">≈ $24</td></tr>
+    <tr><td>Or rooms with no reference (text only; the rooms may drift apart)</td><td class="num">2,200</td><td class="num">≈ $12</td></tr>
+    <tr><td>Skies (4 hours × clear, cloudy, storm)</td><td class="num">12</td><td class="num">≈ $0.10</td></tr>
+    <tr><td>Check things (step 2)</td><td class="num">≈ 30</td><td class="num">≈ $0.30</td></tr>
+    <tr><td>Light points: one cheap-model read a room (the subscription)</td><td class="num">2,200</td><td class="num">$0</td></tr>
+    <tr><td><b>A pilot:</b> 2 location types × 2 enemy types × 10 rooms</td><td class="num">40</td><td class="num">≈ $0.45</td></tr>
+  </tbody></table></div>
+</section>
+
+<section id="games">
+  <div class="sec-head"><div class="eyebrow">9</div><h2>What other games do</h2></div>
+  <p>From the presentation research (E-0395 research.md, section 2). [E]: a source says it. [R]: Claude's reading.</p>
+  <div class="scroll"><table><thead><tr><th>Game</th><th>What it does</th><th>What we take</th></tr></thead><tbody>
+    <tr><td>Darkest Dungeon</td><td>Each region has 7-10 corridor wall tiles, far and middle layers, and a few room walls; curios are props placed in the corridor where something can happen; torchlight grades every room [E]</td><td>A pool of rooms; checks as things placed in a room; one grade over everything</td></tr>
+    <tr><td>Darkest Dungeon II</td><td>Each biome has its own faction tied to it [E]</td><td>The enemy's signs on every room of its LOCATION</td></tr>
+    <tr><td>Slay the Spire</td><td>Every room is re-rolled from one atlas, with a random faint tint [E]</td><td>Variety from dealt parts; we deal whole rooms</td></tr>
+    <tr><td>Battle Brothers</td><td>The battle map comes from the world tile; camps add their own pieces [E]</td><td>The location type follows the enemy's leaning</td></tr>
+    <tr><td>Kingdom Two Crowns</td><td>One side-view strip graded through day, night and weather [R]</td><td>Hour and weather as code on painted rooms</td></tr>
+    <tr><td>JRPGs, Fire Emblem Heroes</td><td>10-50 terrain backdrops for hundreds of fights [E/R]</td><td>Our 220 × 10 is far past what players expect</td></tr>
+    <tr><td>Legend of Keepers</td><td>Reviews: "rooms are stationary and most fights feel the exact same" [E]</td><td>The risk the rooms and the walk answer</td></tr>
+  </tbody></table></div>
+</section>
+
+<section id="ask">
+  <div class="sec-head"><div class="eyebrow">10</div><h2>For the designer</h2></div>
+  <div class="q"><ol>
+    <li><b>The ten location types:</b> wide enough, and distinct enough? Any to add, cut or rename?</li>
+    <li><b>Nodes and rooms:</b> one node, one room; a check brings its thing, standing or on the ground, into a room of its own. Right?</li>
+    <li><b>Rooms a LOCATION:</b> ten (eight road rooms, two lairs), or more?</li>
+    <li><b>Room 1 as the reference for the others</b> (about $24 for all), or text only (about $12, the rooms may drift)?</li>
+    <li><b>Unknown:</b> its LOCATIONS are the bare place with no camp, only mist and claw marks, since its foes are borrowed from every type. Fine?</li>
+  </ol></div>
+  <p class="note">After your answers: the pilot, 40 rooms with their light points and particles, on a gallery with the walk. Then step 2, the check things.</p>
+</section>
