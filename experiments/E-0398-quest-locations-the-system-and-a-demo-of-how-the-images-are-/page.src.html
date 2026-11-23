@@ -55,6 +55,15 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; t
 tr:last-child td { border-bottom: 0; }
 table.lean td.w { text-align: center; font-family: var(--mono); font-variant-numeric: tabular-nums; padding: 6px 4px; min-width: 34px; }
 table.lean th.c { text-align: center; padding: 6px 4px; }
+table.mx { border-collapse: separate; border-spacing: 0; font-size: 12.5px; }
+table.mx th, table.mx td { vertical-align: top; min-width: 168px; max-width: 200px; padding: 8px; border-bottom: 1px solid var(--line, rgba(127,127,127,.25)); }
+table.mx th:first-child, table.mx td:first-child { position: sticky; left: 0; z-index: 1; min-width: 104px; background: var(--bg); }
+table.mx td .opt + .opt { margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--line, rgba(127,127,127,.35)); }
+table.mx td .opt b { display: block; margin-bottom: 2px; }
+table.mx td .ab { font-family: var(--mono); font-size: 11px; margin-right: 4px; opacity: .8; }
+table.mx td .lw { float: right; font-family: var(--mono); font-size: 11px; padding: 0 5px; border-radius: 4px; margin-left: 6px; }
+table.mx td.mxw3 { background: var(--w3); } table.mx td.mxw2 { background: var(--w2); }
+.mx-tools { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 8px 0; }
 td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--w2); } td.w3 { background: var(--w3); font-weight: 600; }
 .concepts { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
 .concept { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
@@ -88,10 +97,10 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
 <header>
   <div class="eyebrow">Airaider · design · D-1103 points 182, 192, 199-215 · E-0398</div>
   <h1>Quest Locations</h1>
-  <p class="lede">Where a quest happens and what you watch while it plays. The system, version 13: the reward list first, every skill check's possible effects (points 208-217), then curios and rooms, on ten wide location types, a LOCATION for every pair with an enemy type, rooms walked through one by one, and how a quest's nodes (fights, checks, the treasure) map onto rooms. In the form of the enemy design (Foe Archetypes).</p>
+  <p class="lede">Where a quest happens and what you watch while it plays. The system, version 14: the 220 LOCATIONS; the reward list first, every skill check's possible effects (points 208-217), then curios and rooms, on ten wide location types, a LOCATION for every pair with an enemy type, rooms walked through one by one, and how a quest's nodes (fights, checks, the treasure) map onto rooms. In the form of the enemy design (Foe Archetypes).</p>
   <div class="legend"><span class="tag dec">decided</span> the designer's ruling <span class="tag pro">Claude</span> Claude's proposal <span class="tag open">open</span> for the designer</div>
   <nav>
-    <a href="#concepts">1 · The concepts</a><a href="#effects"><b>The reward list (version 13)</b></a><a href="#model">Rooms and curios (version 7, drafts)</a><a href="#v3">What changed in version 3</a><a href="#types">2 · The ten location types</a><a href="#lean">3 · Enemy types weight them</a>
+    <a href="#concepts">1 · The concepts</a><a href="#matrix"><b>The 220 LOCATIONS (version 14)</b></a><a href="#effects">The reward list (version 13)</a><a href="#model">Rooms and curios (version 7, drafts)</a><a href="#v3">What changed in version 3</a><a href="#types">2 · The ten location types</a><a href="#lean">3 · Enemy types weight them</a>
     <a href="#locs">4 · A LOCATION and its rooms</a><a href="#nodes">5 · Quest nodes, rooms and curios</a><a href="#light">6 · Hour, weather, particles</a>
     <a href="#import">7 · Making a room</a><a href="#count">8 · Count and cost</a><a href="#games">9 · What other games do</a><a href="#ask">10 · For the designer</a>
     <a href="#demo">Appendix · round 1</a>
@@ -115,7 +124,7 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
   <h3>1 · Seven prizes and their role ideas <span class="tag dec">point 217</span></h3>
   <ul class="rules">
     <li class="dec"><b>The prize</b> is the quest's most valuable piece worth at most 40% of the reward budget, otherwise 30% of the budget in gold (points 154, 212, 215).</li>
-    <li class="dec"><b>A role is an idea, not a rule:</b> a way the squad might come by the prize. A prize can have more than two. When the curios are designed for each location, each one picks whichever idea fits best, and a curio may go outside this list (point 217).</li>
+    <li class="dec"><b>Principle: the roles are only ideas, never rules.</b> Each is one way the squad might come by the prize, and a prize can have any number. When the curios are designed for each location, each one picks whichever idea fits best, and a curio may go outside this list (point 217).</li>
     <li class="dec"><b>The curio sets the skills, never the prize.</b> A strongbox in a crypt might open with Spirit. Any skill can be a check skill, the combat ones included.</li>
     <li class="dec"><b>One curio can give several prizes.</b> A prison cell can give a recruit (Rescue) or a captive. So a curio lists the prizes it can hold.</li>
     <li class="pro"><b>How the engine deals it:</b> it picks the prize first, then a curio in this LOCATION that can hold that prize, then the skill from the curio's list by the check lean (quests.md). So each curio needs a list of several skills, wide enough that the lean finds one the squad can answer.</li>
@@ -177,6 +186,18 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
 
   <h3>7 · The ten location types <span class="tag dec">point 210</span></h3>
   <p>Wilderness · Mountains / Frozen North · Caves / Undercity · Waterside · Wastes · Ruins · Settlement · Stronghold · Sanctum · Otherworld. 22 × 10 = 220 LOCATIONS. Curios pair with location types plus chosen LOCATIONS, added rather than multiplied (point 211).</p>
+</section>
+
+<section id="matrix">
+  <div class="sec-head"><div class="eyebrow">Version 14 · point 218</div><h2>The 220 LOCATIONS: every enemy type in every location type <span class="tag pro">Claude's draft</span></h2></div>
+  <ul class="rules">
+    <li class="pro"><b>Each cell is one LOCATION:</b> a name, and one line on how this enemy holds this kind of place. The line goes into every room prompt of the LOCATION, with the enemy's signs (section 3).</li>
+    <li class="pro"><b>Ten cells give two options</b>, marked A and B, where both feel good and are clearly different. Pick one, or keep both: then the location type has two LOCATIONS for that enemy, drawn at random.</li>
+    <li class="pro"><b>The number in each cell is the leaning</b> (section 3): 3 is the enemy's home and drawn most often, 1 is rare. Every cell is drawn sometimes.</li>
+    <li class="pro"><b>Breadth first,</b> as in the enemy design: a pair that sounds odd (Insects in a Settlement, Mermen in the Wastes) gets a line that makes it make sense.</li>
+  </ul>
+  <div class="mx-tools"><label>Show <select id="mx-pick"><option value="">all enemy types</option></select></label> <span class="note" id="mx-count"></span></div>
+  <div class="scroll mx-wrap"><table class="mx" id="mx-table"><thead></thead><tbody></tbody></table></div>
 </section>
 
 <section id="model">
@@ -517,6 +538,7 @@ room:   the village  the market street  the tavern    └──── the lair: 
 
 <script>/*ASSETS*/</script>
 <script>/*CHECKS*/</script>
+<script>/*LOCS*/</script>
 <script>
 // ---------- the system's data (Claude's drafts) ----------
 const LT = [
@@ -574,6 +596,29 @@ const LEAN = [
   const tr = document.createElement('tr');
   tr.innerHTML = `<td class="note" colspan="${COLS.length + 3}">Columns: ` + COLS.map((c, i) => `${c} ${LT[i][0]}`).join(' · ') + '.</td>';
   tb2.appendChild(tr);
+}
+
+
+// ---------- version 14: the 220 LOCATIONS (point 218) ----------
+{
+  const t = document.getElementById('mx-table');
+  t.querySelector('thead').innerHTML = '<tr><th>Enemy type</th>' + LT.map(l => `<th>${l[0]}</th>`).join('') + '</tr>';
+  const tb = t.querySelector('tbody'), pick = document.getElementById('mx-pick');
+  let opts = 0;
+  for (const [n, , , w] of LEAN) {
+    const tr = document.createElement('tr'); tr.dataset.e = n;
+    tr.innerHTML = `<td><b>${n}</b></td>` + LOCS[n].map((c, i) => {
+      const os = c.split(' || '); opts += os.length;
+      return `<td class="mxw${w[i]}"><span class="lw">${w[i]}</span>` + os.map((o, k) => {
+        const j = o.indexOf(': ');
+        return `<div class="opt">${os.length > 1 ? `<span class="ab">${'AB'[k]}</span>` : ''}<b>${o.slice(0, j)}</b>${o.slice(j + 2)}</div>`;
+      }).join('') + '</td>';
+    }).join('');
+    tb.appendChild(tr);
+    pick.insertAdjacentHTML('beforeend', `<option>${n}</option>`);
+  }
+  document.getElementById('mx-count').textContent = `220 cells, ${opts} LOCATIONS drafted`;
+  pick.addEventListener('change', () => { for (const tr of tb.rows) tr.hidden = !!pick.value && tr.dataset.e !== pick.value; });
 }
 
 // ---------- version 7: room types, curio types, curios (points 206-207) ----------

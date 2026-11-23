@@ -188,9 +188,11 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
 
 - **Version 13 (point 217):** prize roles as ideas (the curio sets the skills, any skill; a curio can hold several prizes); the fractions accepted; Gate binary, its 15% a deal frequency.
 
+- **Version 14 (point 218):** the 220 LOCATIONS matrix (`locations.js`, inlined by `build-page.py`): a name and a line per cell, ten cells with options A and B (230 drafted), the leaning in each cell, a filter by enemy type; the roles-are-ideas principle on the page.
+
 ## Verdict
 
-Version 12 (point 216): the fourteen prize roles (two per prize, all 17 check skills covered) and the hazard maths derived from the fight rules (R93, R95, R100): a fail is h of a normal fight's budget, exact as a damage ÷ (1 + h), a damage taken × (1 + h), or h × 15% of max HP; next to the boss it is converted to equal cost by the edge's closed form. The fractions are accepted (point 217): h 0.5 / 0.75 / 1.0 (medium / hard / nightmare, ±0.1), Gate 15% of hazard checks on hard+ (binary), Wound 15%. Version 13: the roles are ideas, and the curio sets the skills. Then, in order:
+Version 12 (point 216): the fourteen prize roles (two per prize, all 17 check skills covered) and the hazard maths derived from the fight rules (R93, R95, R100): a fail is h of a normal fight's budget, exact as a damage ÷ (1 + h), a damage taken × (1 + h), or h × 15% of max HP; next to the boss it is converted to equal cost by the edge's closed form. The fractions are accepted (point 217): h 0.5 / 0.75 / 1.0 (medium / hard / nightmare, ±0.1), Gate 15% of hazard checks on hard+ (binary), Wound 15%. Version 13: the roles are ideas, and the curio sets the skills. Version 14: the LOCATIONS matrix drafted, waiting on the designer's picks. Then, in order:
 
 1. injuries with values;
 2. curio types, curios, room types;

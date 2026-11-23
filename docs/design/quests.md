@@ -79,7 +79,7 @@ The card shows, before the pick (D-0305, D-0310):
 - **The checks are being redesigned** (E-0398, D-1103 points 208-216; not built):
   - a check's prize is at most 40% of the reward budget, so a piece worth more, an item included, is not eligible (point 212);
   - items can be prizes, as one kind: a valuable item (point 215);
-  - each prize kind has role ideas; the curio sets the check's skills (any skill, combat ones included) and may hold several prizes (point 217);
+  - each prize kind has role ideas, and as a principle they are only ideas, never rules (point 218); the curio sets the check's skills (any skill, combat ones included) and may hold several prizes (point 217);
   - a hazard is a semi-random share h of a normal fight's budget; a fail costs exactly that: the squad's damage ÷ (1 + h) or damage taken × (1 + h) for a whole fight, or h × 15% of max HP; next to the boss it is converted to equal cost (point 216, derived from balance.md R93, R95, R100); h 0.5 / 0.75 / 1.0 on medium / hard / nightmare; Gate (binary, hard+) and Wound are each 15% of hazard checks (point 217);
   - Weaken and Strengthen carry into the next fight (point 210; D-0305's rule replaced, point 214).
 - **Drops sit on nodes;** passing a node banks its drop (D-0305).
