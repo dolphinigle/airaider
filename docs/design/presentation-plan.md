@@ -33,7 +33,7 @@ The test that gates the full enemy run (point 180). Claude's proposed order:
   - by element × move kind (slash, thrust, shot, cast, beam, burst, status);
   - the foe abilities and mods mapped to them;
   - auras for buffs, debuffs and elites, and partial glows for mods (point 194).
-- **The shared effect texture library:** about 40-50 gpt-image sheets on magenta (flames, sparks, slash arcs, magic circles), about $1-2, replacing E-0397's code-made textures.
+- **The effect textures (optional):** the small images every particle is made of (a flame wisp, a spark, a smoke puff, a slash arc, a magic circle), shared by all units' effects. E-0397 makes them in code. Painting about 40-50 of them with gpt-image on magenta (about $1-2) would add a hand-drawn look; an option for the designer to judge against the code ones, not a step (point 198).
 
 ## Step 1: quest locations
 
@@ -65,9 +65,10 @@ Design, with the designer:
 ## Also on the road (Claude's additions)
 
 - **Sound:**
-  - the designer downloads the free packs (below);
-  - Claude picks about 60 sounds from them and maps each to its event (hits by element and tier, casts, checks, loot, footsteps, ambience by place, stingers).
-- **Building it into v5:** the WebGL stage (PixiJS, E-0389's suggestion) inside the prototype, fed by the sim's events, in both UIs (the text UI keeps its log lines). It waits until the art above exists.
+  - the four Kenney packs are in `/home/irvan/airaider-assets/sound/` (334 sounds, point 198): hits by material, footsteps by ground, cloth, blades, coins, doors, the interface;
+  - missing: magic, fire, whooshes, creature cries, explosions, ambience. A Sonniss GDC bundle or another CC0 pack fills these;
+  - Claude picks about 60 sounds and maps each to its event (hits by element and tier, casts, checks, loot, footsteps by ground, ambience by place, stingers).
+- **The quest player in v5:** the code that plays a quest on its location's layers (step 1's art): the walk, the checks, the fights, the effects and the sounds. WebGL (PixiJS, E-0389's suggestion), fed by the sim's events, in both UIs (the text UI keeps its log lines). It waits until the art above exists.
 - **Graphics settings** (Low, Medium, High) from the start (point 195).
 - **After v5:**
   - redraw the merc frames' painted effects (FT-030);
@@ -76,7 +77,6 @@ Design, with the designer:
 
 ## The designer's to-do
 
-- **Download the sound packs** into `/home/irvan/airaider-assets/sound/`, one folder per pack. All are free for commercial use:
-  - **Kenney:** Impact Sounds, RPG Audio, Interface Sounds, UI Audio (kenney.nl/assets, CC0).
-  - **Sonniss:** the GDC Game Audio Bundles (sonniss.com/gameaudiogdc). They are large, so one or two years is enough to start.
+- ~~Kenney's four sound packs~~: done (point 198).
+- **Still wanted for magic, fire, whooshes and creature cries:** one Sonniss GDC Game Audio Bundle (sonniss.com/gameaudiogdc, free for commercial use; large, so one year is enough), into `~/Downloads/sonniss/`. Claude unpacks it.
 - **Optional:** Kenney's Particle Pack (CC0) into `/home/irvan/airaider-assets/particles/`, to compare with the code-made textures.
