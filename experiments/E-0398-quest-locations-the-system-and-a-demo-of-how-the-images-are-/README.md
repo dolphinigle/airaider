@@ -184,15 +184,15 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
   - D-0305's "no buff or debuff carries to a later fight" is replaced (point 214).
 - **The page now shows** the thirteen prizes (gold, loot box, the recruit, captive and material tickets, goods, and the seven items) under the 40% cap.
 
+- **Version 12 (point 216):** the fourteen prize roles; the hazard maths derived (sections 2-3 of the page); the fractions in section 4 for the designer; the old version 11 section is kept as `effects-v11.html`.
+
 ## Verdict
 
-The prize list is settled at seven (point 215): gold, loot box, the recruit, captive and Material tickets, goods, a valuable item. After the compaction, in order:
+Version 12 (point 216): the fourteen prize roles (two per prize, all 17 check skills covered) and the hazard maths derived from the fight rules (R93, R95, R100): a fail is h of a normal fight's budget, exact as a damage ÷ (1 + h), a damage taken × (1 + h), or h × 15% of max HP; next to the boss it is converted to equal cost by the edge's closed form. The designer sets the fractions only: Claude proposes h 0.5 / 0.75 / 1.0 (medium / hard / nightmare, ±0.1), Gate 15% on hard+, Wound 15%. Then, in order:
 
-1. two roles per prize;
-2. the hazard formula and shares;
-3. injuries with values;
-4. curio types, curios, room types;
-5. a pilot of 40 rooms.
+1. injuries with values;
+2. curio types, curios, room types;
+3. a pilot of 40 rooms.
 
 Claude's own image spend so far: $0.48 of the $2 cap.
 

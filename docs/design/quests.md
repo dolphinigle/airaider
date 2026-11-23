@@ -76,11 +76,11 @@ The card shows, before the pick (D-0305, D-0310):
 - **Fights** are autobattles; HP carries between fights. Detail: [combat.md](combat.md) (D-0293, D-0305, D-0315).
 - **Checks name one skill; the engine sends the squad's best merc** for it (D-0305, D-0308). The check's skill gains XP (D-0298).
 - **A check's outcome:** the quest fails, the reward shrinks or grows, or (being designed, E-0398) a hazard's effect carries into the next fight. D-0305's "no buff or debuff carries to a later fight" is replaced (D-1103 point 214): Weaken and Strengthen last the whole next combat (point 210).
-- **The checks are being redesigned** (E-0398, D-1103 points 208-212; not built):
+- **The checks are being redesigned** (E-0398, D-1103 points 208-216; not built):
   - a check's prize is at most 40% of the reward budget, so a piece worth more, an item included, is not eligible (point 212);
   - items can be prizes, as one kind: a valuable item (point 215);
-  - each prize kind has two source roles;
-  - a hazard is a semi-random share of a neighbouring fight's budget;
+  - each prize kind has two source roles (Claude's draft of fourteen, point 216);
+  - a hazard is a semi-random share h of a normal fight's budget; a fail costs exactly that: the squad's damage ÷ (1 + h) or damage taken × (1 + h) for a whole fight, or h × 15% of max HP; next to the boss it is converted to equal cost (point 216, derived from balance.md R93, R95, R100; the fractions are the designer's);
   - Weaken and Strengthen carry into the next fight (point 210; D-0305's rule replaced, point 214).
 - **Drops sit on nodes;** passing a node banks its drop (D-0305).
 - **No Retreat** (D-0730, the designer: "remove retreat. its not working anyways."): a quest sent plays to its end. A run that ends early (a wipe, a failed quest-ending check, a fight past the hard stop) keeps what was found plus the gold of the fights cleared (D-0289, D-0308).
