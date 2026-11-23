@@ -126,7 +126,7 @@ describe('the week\'s notes (D-0600, D-0607)', () => {
     for (const x of s.report!.morale) x.before = x.after; // no Morale swing, so no level lost to Morale (D-1101 point 4) in this fixture
     const squad = s.roster.mercs.slice(0, 2).map(m => m.id);
     const ticket = { id: 'tq', kind: 'recruit' as const, star: 3, level: 3, leans: [], text: 'Stranger (recruit) ★★★: a drifter', from: 'quest' as const, week: s.week };
-    s.quest.run = { squad, deaths: [], result: 'win', quest: { title: 'Rats at the Ford' }, banked: { gold, goods: {}, tickets: [ticket] }, paid: gold } as unknown as typeof s.quest.run;
+    s.quest.run = { squad, result: 'win', quest: { title: 'Rats at the Ford' }, banked: { gold, goods: {}, tickets: [ticket] }, paid: gold } as unknown as typeof s.quest.run;
     for (const h of s.history) h.quest = { difficulty: 'easy', level: 1, outcome: 'win', gold: past };
     return { s, squad };
   };
@@ -290,7 +290,7 @@ describe('skill XP by source (D-1020)', () => {
     const work = (Object.keys(m.skills) as SkillName[]).find(k => k !== fight)!;
     m.level = 10; m.morale = 99; s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4);
     for (const v of Object.values(m.skills)) { v!.level = 1; v!.xp = 0; }
-    s.quest.run = { squad: [m.id], deaths: [], result: 'win', at: 3, quest: { difficulty: 'easy', level: 1, nodes: [{}, {}, {}] }, skillUse: { [m.id]: [fight, fight, work] } } as unknown as typeof s.quest.run;
+    s.quest.run = { squad: [m.id], result: 'win', at: 3, quest: { difficulty: 'easy', level: 1, nodes: [{}, {}, {}] }, skillUse: { [m.id]: [fight, fight, work] } } as unknown as typeof s.quest.run;
     const ev: GameEvent[] = [];
     weeklyXp(s, [], true, ev);
     const mine = ofKind(ev, 'skillXp').filter(e => e.unit === m.id);

@@ -177,7 +177,7 @@ interface LeansSeen { tickets: number; leans: number; rolls: Record<string, { n:
  * HP share at each quest's start (carried HP, D-0451), and the quests won, all and those that started with a wounded goer.
  */
 interface RationsSeen { food: number; drink: number; winterLeft: number; out: Record<string, number>; medOut: number; unhealed: number; starts: number[]; quests: number; wins: number; woundedStarts: number; woundedWins: number }
-interface SeedRun { unlocks: { beds: number | null; forge: number | null }; seed: number; weeks: WeekSeen[]; seconds: number; deaths: number; left: number; units: UnitsSeen; winterFood: number[]; stuck: string | null; errors: string[]; steps: number; final: GameState; finds: FindsSeen; rations: RationsSeen }
+interface SeedRun { unlocks: { beds: number | null; forge: number | null }; seed: number; weeks: WeekSeen[]; seconds: number; hurtStars: number; left: number; units: UnitsSeen; winterFood: number[]; stuck: string | null; errors: string[]; steps: number; final: GameState; finds: FindsSeen; rations: RationsSeen }
 
 const wpOf = goodValue; // D-0800: goods in WP at the one value the engine prices them at
 /** E-0363 (D-0916): the goods the Morale and dread tiers above tier 1 draw (the upper Morale goods: made at home or bought). */
@@ -412,11 +412,11 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       goldIn = 0; goldSpent = 0; goal = null; guard = 0; weekErrors = 0; gained = {}; questGold = 0;
     }
   }
-  const deaths = s.roster.fallen.filter(f => f.cause === 'injury').length;
+  const hurtStars = s.roster.mercs.reduce((a, m) => a + m.injuries.reduce((b, i) => b + i.star, 0), 0); // D-1112: injury stars held at the end (no deaths)
   const left = s.roster.fallen.filter(f => f.cause === 'hunger' || f.cause === 'thirst').length; // D-0426, D-0449: mercs gone over Food or Drink (not deaths)
   rations.food = s.roster.fallen.filter(f => f.cause === 'hunger').length;
   rations.drink = s.roster.fallen.filter(f => f.cause === 'thirst').length;
-  return { unlocks, seed, weeks: seen, seconds: (performance.now() - t0) / 1000, deaths, left, units, winterFood, stuck, errors, steps, final: s, finds, rations };
+  return { unlocks, seed, weeks: seen, seconds: (performance.now() - t0) / 1000, hurtStars, left, units, winterFood, stuck, errors, steps, final: s, finds, rations };
 }
 
 /** Longest run of weeks where `f` holds. */
@@ -451,7 +451,7 @@ function seedLine(r: SeedRun): string {
     `seed ${r.seed}: ${n} wk in ${r1(r.seconds)}s · no-progress ${noProg} (${pct(noProg / Math.max(1, n))}), longest stall ${stall} · big drought ${drought}`,
     `  gap<4wk ${pct(nearEarly / Math.max(1, early.length))} in wk 1-${GAP_WEEKS} (${pct(near / Math.max(1, gaps.length))} all) · walls (of ${blocked.length} blocked wk) Prestige ${wallShare('Prestige')} gold ${wallShare('gold')} goods ${wallShare('goods')} (of it bought at the stall ${pct(blocked.filter(x => x.goal!.stall).length / Math.max(1, blocked.length))})`,
     `  waits on: ${topGoals || '-'}`,
-    `  Morale-walled ${pct(walledShare)} of mercs (fighters ${pct(fWalled)}), longest ${maxWall} wk · piles: gold ${goldPile} wk, stock ${stockPile} wk · deaths ${r.deaths} · left over Food/Drink ${r.left} · Food stock at each winter's start ${r.winterFood.map(x => Math.round(x * 10) / 10).join(' / ') || '-'}`,
+    `  Morale-walled ${pct(walledShare)} of mercs (fighters ${pct(fWalled)}), longest ${maxWall} wk · piles: gold ${goldPile} wk, stock ${stockPile} wk · injury stars held at the end ${r.hurtStars} · left over Food/Drink ${r.left} · Food stock at each winter's start ${r.winterFood.map(x => Math.round(x * 10) / 10).join(' / ') || '-'}`,
     `  rations (D-0449..D-0452): ${rationsLine(r.rations)}`,
     `  big events per 30 wk: ${big30.join(' ')} · end: ${last?.mercs} mercs, ${last?.thralls} thralls, top Lv ${last?.levelMax}, Prestige ${last?.prestigeHeld}/${last?.prestigeInUse}, gold ${last?.gold}`,
     `  gold in a week by avenue: ${avenueLine(w)}`,
@@ -472,7 +472,7 @@ function rationsTable(runs: SeedRun[]): string {
   const med = (f: (x: RationsSeen) => number): string => r1(median(runs.map(r => f(r.rations))));
   const starts = runs.flatMap(r => r.rations.starts);
   return [
-    `left over Food ${sum(x => x.food)}, over Drink ${sum(x => x.drink)} (in winter ${sum(x => x.winterLeft)}) over ${runs.length} seeds · deaths ${runs.reduce((a, r) => a + r.deaths, 0)}`,
+    `left over Food ${sum(x => x.food)}, over Drink ${sum(x => x.drink)} (in winter ${sum(x => x.winterLeft)}) over ${runs.length} seeds · injury stars held at the end ${runs.reduce((a, r) => a + r.hurtStars, 0)}`,
     `weeks out (median a seed): ${Object.values(RATION_GOOD).map(g => `${g} ${med(x => x.out[g] ?? 0)}`).join(', ')} · no medicine ${med(x => x.medOut)} wk · unhealed ${med(x => x.unhealed)} wk`,
     `squad HP at quest start: ${starts.length ? `${pct(median(starts))} median, under 90% in ${pct(starts.filter(v => v < 0.9).length / starts.length)} of ${starts.length} runs` : '-'} · quests won ${pct(sum(x => x.wins) / Math.max(1, sum(x => x.quests)))} (${sum(x => x.wins)}/${sum(x => x.quests)}), with a wounded goer ${pct(sum(x => x.woundedWins) / Math.max(1, sum(x => x.woundedStarts)))} (${sum(x => x.woundedWins)}/${sum(x => x.woundedStarts)})`,
   ].join('\n');
@@ -501,10 +501,10 @@ function unitsTable(runs: SeedRun[]): string {
     const alive = u.starters.filter(id => ids.has(id)), recent = new Set(Object.keys(u.went).filter(id => u.went[id]! > last - 10));
     const to = [...new Set(u.to)].sort((a, b) => a - b).map(x => `${x}★ ${u.to.filter(y => y === x).length}`).join(', ');
     const dismissed = r.final.roster.fallen.filter(f => f.cause === 'dismissed').length;
-    return `seed ${r.seed}: star-ups ${u.starUps}, ${u.gold} g (${pct(u.gold / Math.max(1, spent))} of gold spent at home) · first week ${u.firstWeek ?? '-'} · to ${to || '-'} · starting roster alive at the end ${alive.length}/${u.starters.length} (questing in the last 10 wk ${alive.filter(id => recent.has(id)).length}) · dismissals ${dismissed} · deaths ${r.deaths}`;
+    return `seed ${r.seed}: star-ups ${u.starUps}, ${u.gold} g (${pct(u.gold / Math.max(1, spent))} of gold spent at home) · first week ${u.firstWeek ?? '-'} · to ${to || '-'} · starting roster alive at the end ${alive.length}/${u.starters.length} (questing in the last 10 wk ${alive.filter(id => recent.has(id)).length}) · dismissals ${dismissed} · injury stars held ${r.hurtStars}`;
   });
   const sum = (f: (r: SeedRun) => number): number => runs.reduce((a, r) => a + f(r), 0);
-  lines.push(`all seeds: star-ups ${sum(r => r.units.starUps)} (${sum(r => r.units.gold)} g) · starting roster alive ${sum(r => r.units.starters.filter(id => r.final.roster.mercs.some(m => m.id === id)).length)}/${sum(r => r.units.starters.length)} · dismissals ${r1(sum(r => r.final.roster.fallen.filter(f => f.cause === 'dismissed').length) / Math.max(1, runs.length))} a run · deaths ${r1(sum(r => r.deaths) / Math.max(1, runs.length))} a run`);
+  lines.push(`all seeds: star-ups ${sum(r => r.units.starUps)} (${sum(r => r.units.gold)} g) · starting roster alive ${sum(r => r.units.starters.filter(id => r.final.roster.mercs.some(m => m.id === id)).length)}/${sum(r => r.units.starters.length)} · dismissals ${r1(sum(r => r.final.roster.fallen.filter(f => f.cause === 'dismissed').length) / Math.max(1, runs.length))} a run · injury stars held at the end ${r1(sum(r => r.hurtStars) / Math.max(1, runs.length))} a run`);
   return lines.join('\n');
 }
 
@@ -741,7 +741,7 @@ function pressureTable(runs: SeedRun[], weeks: number): string {
 function dumpRuns(runs: SeedRun[], file: string): void {
   writeFileSync(file, JSON.stringify(runs.map(r => ({
     seed: r.seed, unlocks: r.unlocks, star: r.final.roster.mercs.map(m => unitStar(m)), // D-0632: each merc's best skill star at the end (star growth on or off)
-    deaths: r.final.roster.fallen.filter(f => f.cause === 'injury').map(f => f.week), left: r.final.roster.fallen.filter(f => f.cause === 'hunger' || f.cause === 'thirst').map(f => f.week),
+    hurtStars: r.hurtStars, left: r.final.roster.fallen.filter(f => f.cause === 'hunger' || f.cause === 'thirst').map(f => f.week),
     weeks: r.weeks.map(w => ({ w: w.week, o: Object.fromEntries(Object.entries(w.odds).map(([d, x]) => [d, x!.win])), q: w.log.quest?.difficulty ?? null, out: w.log.quest?.outcome ?? null, g: w.gold.quest, r: w.rungs, med: w.world?.med ?? null, band: w.world?.band ?? null,
       at: Math.round(w.atGate * 1000) / 1000, fw: Math.round(w.fightersWalled * 1000) / 1000, h: w.hands, nh: w.needHands, mh: w.moraleHands, mo: Math.round(w.log.moraleAvg * 100) / 100, hu: w.hungry, wg: w.log.wages, tr: w.log.treatment ?? 0, gold: w.log.gold,
       gl: !w.goal ? 0 : !w.goal.short.length ? 1 : w.goal.short.includes('gold') ? 3 : 2, st: w.starters, m: w.log.mercs, un: w.unmet,
@@ -829,11 +829,10 @@ function econTable(runs: SeedRun[], weeks: number): string {
     const x = ws(bd), t = (k: keyof WeekSeen['spine']): number => x.reduce((a, w) => a + (w.spine?.[k] ?? 0), 0), lv = t('lv') / Math.max(1, x.length), sp = spineAt(lv), pw = t('pw') / Math.max(1, t('ph'));
     out.push(`${lab(bd)} Lv ${r1(lv)} · spine ${r1(sp)} · production hand ${r1(pw)} WP (${pct(pw / sp)}) · Effectiveness ${sgnPct(t('pe') / Math.max(1, t('ph')))} / ${sgnPct(t('we') / Math.max(1, t('wh')))} · Job skill star ${r1(t('ps') / Math.max(1, t('ph')))} / ${r1(t('ws') / Math.max(1, t('wh')))}`);
   }
-  out.push('the Market: Unknowns seen and bought (plain, premium) over all seed-weeks; weeks with a Market, with a Trader at work · deaths and injuries per 100 weeks · Morale-walled share');
+  out.push('the Market: Unknowns seen and bought (plain, premium) over all seed-weeks; weeks with a Market, with a Trader at work · injuries per 100 weeks · Morale-walled share');
   for (const bd of bands) {
     const x = ws(bd), n = Math.max(1, x.length), t = [0, 1, 2, 3].map(i => x.reduce((a, w) => a + w.tix[i]!, 0));
-    const deaths = runs.reduce((a, r) => a + r.final.roster.fallen.filter(f => f.cause === 'injury' && f.week > bd[0] && f.week <= bd[1]).length, 0);
-    out.push(`${lab(bd)} plain ${t[2]}/${t[0]}, premium ${t[3]}/${t[1]} bought/seen · Market ${x.filter(w => w.mkt > 0).length} wk, Trader ${x.filter(w => w.mkt === 2).length} wk · deaths ${r1((100 * deaths) / n)} injuries ${r1((100 * x.reduce((a, w) => a + w.injuries, 0)) / n)} · walled ${pct(x.reduce((a, w) => a + w.moraleWalled / Math.max(1, w.log.mercs), 0) / n)}`);
+    out.push(`${lab(bd)} plain ${t[2]}/${t[0]}, premium ${t[3]}/${t[1]} bought/seen · Market ${x.filter(w => w.mkt > 0).length} wk, Trader ${x.filter(w => w.mkt === 2).length} wk · injuries ${r1((100 * x.reduce((a, w) => a + w.injuries, 0)) / n)} · walled ${pct(x.reduce((a, w) => a + w.moraleWalled / Math.max(1, w.log.mercs), 0) / n)}`);
   }
   for (const r of runs) {
     const fs = r.weeks.flatMap(w => w.forge), last = r.weeks.at(-1);

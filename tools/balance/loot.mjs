@@ -44,11 +44,12 @@ export function lootModel(C, o) {
     if (row[st] != null) return row[st];
     const at = x => row[Math.max(ks[0], Math.min(ks.at(-1), x))] ?? row[ks.reduce((b, k) => (Math.abs(k - x) < Math.abs(b - x) ? k : b), ks[0])];
     return Math.round((at(Math.floor(st)) + at(Math.ceil(st))) / 2); };
-  const itemStars = it => { const row = PL.itemLevel[it.form ? `${it.kind}:${it.form}` : it.kind]; if (!row) return [1]; const ks = Object.keys(row).map(Number), out = []; for (let x = Math.min(...ks); x <= Math.max(...ks) + 1e-9; x += 0.5) out.push(x); return out; };
+  const itemStars = it => { if (it.kind === 'heal') return C.P.roster.injuryFee.map((_, i) => 1 + i / 2); const row = PL.itemLevel[it.form ? `${it.kind}:${it.form}` : it.kind]; if (!row) return [1]; const ks = Object.keys(row).map(Number), out = []; for (let x = Math.min(...ks); x <= Math.max(...ks) + 1e-9; x += 0.5) out.push(x); return out; };
   // the engine's itemValue (loot/table.ts): a Skill XP item x its form's scale (D-1100 point 29: the paper's derived scale, o.skillXpScale, else
   // the written P.loot.skillXpScale); a 1★ Random or Specific one x skillXpOneStar (D-1100 point 25)
   const sxs = o.skillXpScale ?? PL.skillXpScale ?? {};
-  const itemValue = it => (it.kind === 'skillXp' ? Math.round(o.easyReward(itemLevel(it)) * (sxs[it.form] ?? 5) * ((it.form === 'random' || it.form === 'specific') && (it.star ?? 1) === 1 ? PL.skillXpOneStar ?? 1 : 1)) : o.easyReward(itemLevel(it)));
+  // D-1112: a healing potion's value is its star's injury fee (P.roster.injuryFee, 1★ to 5★ in half stars)
+  const itemValue = it => (it.kind === 'heal' ? C.P.roster.injuryFee[Math.round(((it.star ?? 1) - 1) * 2)] : it.kind === 'skillXp' ? Math.round(o.easyReward(itemLevel(it)) * (sxs[it.form] ?? 5) * ((it.form === 'random' || it.form === 'specific') && (it.star ?? 1) === 1 ? PL.skillXpOneStar ?? 1 : 1)) : o.easyReward(itemLevel(it)));
   const ticketValue = star => Math.round(PL.ticketValue.base + PL.ticketValue.perStar * (star - 1));
   const goodsGold = o.goodGold; // [tier] -> sorted gold values of the tier's goods
   const t1Names = o.goodNames?.[1] ?? []; // the tier-1 goods' names, in goodGold[1]'s order (each tracked at K.t1 + its index)

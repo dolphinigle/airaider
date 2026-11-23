@@ -80,16 +80,6 @@ describe('D-0358 sparse dialogue', () => {
     expect(events.indexOf(speech[1]!)).toBeGreaterThan(events.indexOf(check));
   });
 
-  it('never assigns a bubble to a dead merc', () => {
-    const s = game(), run = s.quest.run!, [a, b, c] = run.squad;
-    run.deaths.push(a!, b!);
-    run.dialogue = { 0: { before: [{ speaker: a!, text: 'Look out!' }], after: [{ speaker: b!, text: 'Ouch!' }, { speaker: c!, text: 'Still here.' }] } };
-    run.facts = [clone(run.foreseen!.nodes[0]!)];
-    const ev: GameEvent[] = [];
-    speakNode(s, run, 0, 'before', ev);
-    expect(ev.filter(e => e.t === 'speech').map(e => e.unit)).toEqual([c]);
-  });
-
   it('lands valid bubbles independently, keeps invalid fallbacks, and skips played scenes', () => {
     const s = game(), req = aiRequests(s).find(r => r.kind === 'run' && !r.after) as RunReq;
     const run = s.quest.run!, idx = req.speaking.at(-1)!, k = `n${idx + 1}`;
@@ -201,7 +191,6 @@ describe('D-0358 sparse dialogue', () => {
     expect(s.rng).toEqual(twin.rng);
     expect(run.banked).toEqual(twin.quest.run!.banked);
     for (const id of [a!, b!, c!]) {
-      if (run.deaths.includes(id)) { expect(rewardComment(s, run, id)).toBeNull(); continue; }
       const line = rewardComment(s, run, id)!;
       expect(line).toBeTruthy();
       expect(rewardComment(twin, twin.quest.run!, id)).toBeTruthy(); // the stock line with the AI off
@@ -379,7 +368,7 @@ describe('D-0625, D-0626: a merc\'s lines for a job, a quest and a gift', () => 
   it('D-0784: put in a Patient bed, a merc says its thanks (the given-an-item line), not the job line', () => {
     const s = newGame({ seed: 9 }), m = s.roster.mercs[0]!;
     s.base.buildings.Infirmary = bedsInfirmary(11);
-    m.injuries = [{ name: 'Fever', attr: 'CON', week: 1 }];
+    m.injuries = [{ kind: 'chest' as const, star: 1, name: 'Fever', attr: 'CON' as const, week: 1 }];
     s.phase = 'plan'; s.screen = { name: 'jobs' };
     const r = step(s, { t: 'assign', unit: m.id, building: 'Infirmary', job: 1 });
     expect(r.state.base.buildings.Infirmary!.jobs[1]!.workers).toEqual([m.id]);

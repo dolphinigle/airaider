@@ -86,11 +86,11 @@ export interface FightEstimate { power: number; foePower: number; ratio: number;
 export interface Sims { won: number; of: number }
 
 /**
- * A quest's odds (E-0043 round 8a: the real fight played out, HP carried, downed mercs back at 1 HP, D-0324's heal, the 4th
- * injury kills): win = the share of runs that clear every fight; fights = each fight's odds given the run reached it;
- * downs = injuries a run on average; hurt = the share of runs where someone goes down; dies = the share where someone dies.
+ * A quest's odds (E-0043 round 8a: the real fight played out, HP carried, downed mercs back at 1 HP, D-0324's heal; no death,
+ * D-1112): win = the share of runs that clear every fight; fights = each fight's odds given the run reached it;
+ * downs = injuries a run on average; hurt = the share of runs where someone goes down.
  */
-export interface QuestEstimate { win: number; fights: FightEstimate[]; downs: number; hurt: number; dies: number; note: string; sims?: Sims }
+export interface QuestEstimate { win: number; fights: FightEstimate[]; downs: number; hurt: number; note: string; sims?: Sims }
 
 /** D-0561 item 14: a unit as the stage draws it at the start: side, place, HP, its timer (cooldown) and when its first attack comes. */
 export interface FightUnit {

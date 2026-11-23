@@ -126,9 +126,9 @@ describe('the Infirmary\'s beds (D-0799 item 3)', () => {
     s.base.buildings.Infirmary.nodes[BEDS_NODE] = 1; s.base.buildings.Infirmary.jobs[1]!.slots = 1;
     expect(line({ ...s })).toBe('+1 Patient place (1 → 2)');
     const m = s.roster.mercs[0]!;
-    m.injuries = [{ name: 'Broken Arm', attr: 'STR', week: s.week } as never];
+    m.injuries = [{ kind: 'arm' as const, star: 1, name: 'Broken Arm', attr: 'STR' as const, week: s.week } as never];
     const r = step({ ...s, screen: { name: 'building', id: 'Infirmary', from: 'base' } }, { t: 'assign', building: 'Infirmary', job: 1, unit: m.id });
     const info = r.events.find(e => e.t === 'info');
-    expect(info && 'text' in info ? info.text : '').toMatch(new RegExp(`^${m.name} rests in a bed at the Infirmary: Broken Arm, treatment \\d+ gold`));
+    expect(info && 'text' in info ? info.text : '').toMatch(new RegExp(`^${m.name} rests in a bed at the Infirmary: Broken Arm 1★, treatment \\d+ gold`));
   });
 });

@@ -28,7 +28,7 @@ const r = make();
 const q = r.quest.board[0]!;
 r.phase = 'reward'; r.screen = { name: 'reward' };
 r.quest.run = {
-  quest: q, squad: [r.roster.mercs[0]!.id], at: q.nodes.length, hp: { [r.roster.mercs[0]!.id]: 10 }, fightsWon: 3, injuries: {}, deaths: [], skillUse: {}, log: ['The squad won.'], result: 'win', paid: 40,
+  quest: q, squad: [r.roster.mercs[0]!.id], at: q.nodes.length, hp: { [r.roster.mercs[0]!.id]: 10 }, fightsWon: 3, injuries: {}, skillUse: {}, log: ['The squad won.'], result: 'win', paid: 40,
   banked: { gold: 40, goods: {}, tickets: [newTicket(r, 'material', 1, 5, 'quest'), newTicket(r, 'recruit', 1, 5, 'quest')] },
 };
 writeFileSync(join(dir, 'finds-reward.json'), JSON.stringify(r));

@@ -5,7 +5,7 @@ import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import { stepHp } from '../src/engine/fight/steps';
 import { abilityCd, attackType, balancedMerc, edgeLast, estimateFight, estimateQuest, fighterView, fightMerc, makeFoes, matchups, partsOf, power, runFight, starValue, traitWants } from '../src/engine/fight';
-import { improvisedAttack, maxHp, newMerc, rollBattleSkill } from '../src/engine/roster';
+import { improvisedAttack, maxHp, newInjury, newMerc, rollBattleSkill } from '../src/engine/roster';
 import { ARCHETYPE, CLASS_ABILITIES, DAMAGE_TYPES, ELEMENTS, ENEMY_TYPE, FOE_ABILITIES, elementType, qualityGlyph, typeLabel, type BattleSkill, type DamageType } from '../src/engine/data';
 import { seedRng } from '../src/engine/rng';
 import { hardGame } from './unlock-helpers';
@@ -447,13 +447,15 @@ describe('combat.md: HP, injuries, wipes (with the quest run)', () => {
     expect(seen).toBeGreaterThan(0);
   });
 
-  it('C26/C27: the 4th injury kills; when every merc is out the quest ends as a wipe', () => {
+  it('C26/C27 (D-1112): no injury kills, a down past three stacks; when every merc is out the quest ends as a wipe', () => {
     let s = inRun(12, 14);
     const id = s.quest.run!.squad[0]!;
-    s.roster.mercs.find(m => m.id === id)!.injuries = [0, 1, 2].map(i => ({ name: 'Fever', attr: 'CON' as const, week: i }));
+    s.roster.mercs.find(m => m.id === id)!.injuries = (['arm', 'leg', 'chest'] as const).map((kind, i) => newInjury(kind, 1, i));
     for (let k = 0; k < 12 && !s.quest.run!.result; k++) s = go(s).s;
     expect(s.quest.run!.result).toBe('wipe');
-    expect(s.roster.mercs.some(m => m.id === id)).toBe(false);
+    const m = s.roster.mercs.find(x => x.id === id)!;
+    expect(m.injuries).toHaveLength(3);
+    expect(Math.max(...m.injuries.map(i => i.star))).toBeGreaterThan(1);
   });
 
   it('D-0561 item 11: a fight trains the class skill, or a no-skill merc\'s best skill at the fight\'s rate', () => {

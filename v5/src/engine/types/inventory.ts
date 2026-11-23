@@ -7,9 +7,9 @@ import type { SkillName } from '../data/content';
 export type ItemKind = 'raise' | 'addSkill' | 'skillXp' | 'attrTrade' | 'heal' | 'rerollAttack' | 'annul';
 /**
  * A consumable's form: raise random / specific / generic / volatile (specific with `skill`, generic without); Add a skill craft /
- * martial / volatile; Skill XP specific / random / generic; the healing potion one (Rare) / all (Epic). Absent: one form only.
+ * martial / volatile; Skill XP specific / random / generic. Absent: one form only (the healing potion: its star, D-1112).
  */
-export type ItemForm = 'random' | 'specific' | 'generic' | 'volatile' | 'craft' | 'martial' | 'one' | 'all';
+export type ItemForm = 'random' | 'specific' | 'generic' | 'volatile' | 'craft' | 'martial';
 
 /** One consumable: its kind, form, star (its power; absent where power doesn't scale, D-0972) and, on a specific form, its skill. */
 export interface Item { kind: ItemKind; form?: ItemForm; star?: number; skill?: SkillName }

@@ -115,16 +115,15 @@ export function runRequest(s: GameState, run: Run): void {
 export function runAfterRequest(s: GameState, run: Run): void {
   const f = run.foreseen;
   if (!f) return;
-  const q = run.quest, base = runReq(s, run, true), deadBy = new Set<string>();
+  const q = run.quest, base = runReq(s, run, true);
   const speaking: number[] = [], facts: string[] = [];
   for (const n of f.nodes) {
-    for (const d of n.down ?? []) if (d.dead) deadBy.add(d.unit);
-    if (!speaksAfter(s, run, n) || run.squad.every(id => deadBy.has(id))) continue;
+    if (!speaksAfter(s, run, n)) continue;
     const node = q.nodes[n.index]!;
     speaking.push(n.index);
     facts.push(`n${n.index + 1} (${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${q.bossName}` : `fight with ${fightFoes(q, n.index).join(', ')}` : node.kind === 'check' ? `${node.place}, a ${node.skill} check` : 'treasure'}): ${factWords(s, n, q.bossName)}`);
   }
-  put(s, { ...base, id: `runAfter:${q.id}`, speaking, after: { facts, end: endWords(s, run), alive: run.squad.filter(id => !deadBy.has(id)), talk: Object.fromEntries(Object.entries(endTalk(s, run)).map(([id, t]) => [id, t.words])) }, fallback: {} });
+  put(s, { ...base, id: `runAfter:${q.id}`, speaking, after: { facts, end: endWords(s, run), alive: run.squad, talk: Object.fromEntries(Object.entries(endTalk(s, run)).map(([id, t]) => [id, t.words])) }, fallback: {} });
 }
 
 /**

@@ -7,7 +7,7 @@ import { P } from '../params';
 import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, GENDERS, RACES, raceLabel, JOBS, NEEDS, QUALITY_VALUES, RELIC_SKILLS, RESEARCH, RESEARCH_NODES, SKILL_ATTR, isBattleSkill, parentsMet, type RelicType, type SkillName } from '../data';
 import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Relic, RelicSlotRef, Want } from '../types';
 import { pick, seedRng } from '../rng';
-import { INN_SEEK_NODE, KIN_BUILDINGS, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, isLocked, PIT, dealAsk, openForge, effLevel, effLevelText, roomEffectText, minStar, timesText, traitMorale, traitTerror, valueBonus } from '../roster';
+import { INN_SEEK_NODE, KIN_BUILDINGS, injuryLabel, worstInjury, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, isLocked, PIT, dealAsk, openForge, effLevel, effLevelText, roomEffectText, minStar, timesText, traitMorale, traitTerror, valueBonus } from '../roster';
 import { allUnits, err, findUnit, hash, hashPick, idNum, info, round1, tally } from '../util';
 import { themeRequest } from '../text';
 import { needFree } from '../events/read';
@@ -874,7 +874,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (b.jobs[cmd.job]!.workers.filter(w => w !== m.id).length >= activeSlots(activeNodes(s, b), cmd.job, b.name)) return err(ev, `${j.name}: no free slot.`);
       for (const x of Object.values(s.base.buildings)) for (const y of x.jobs) y.workers = y.workers.filter(w => w !== m.id); // one Job each
       b.jobs[cmd.job]!.workers.push(m.id);
-      info(ev, j.kind === 'patient' ? `${m.name} rests in a bed at the ${b.name}${m.injuries[0] ? `: ${m.injuries[0].name}, ${healFeeText(s, m)}` : ''}.` : `${m.name} works as ${j.name} at ${b.name}.`); // D-0671: a bed, not a job
+      info(ev, j.kind === 'patient' ? `${m.name} rests in a bed at the ${b.name}${m.injuries.length ? `: ${injuryLabel(worstInjury(m)!)}, ${healFeeText(s, m)}` : ''}.` : `${m.name} works as ${j.name} at ${b.name}.`); // D-0671: a bed, not a job
       return bark(s, m, j.kind === 'patient' ? 'gift' : 'job', ev); // D-0625; D-0784 (designer): a Patient bed is thanked for, not taken as a job
     }
     case 'unassign': {

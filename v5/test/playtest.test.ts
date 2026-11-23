@@ -2,7 +2,8 @@
 import { itemDrawShare } from '../src/engine/base/tree';
 import { describe, expect, it } from 'vitest';
 import { hardGame, openBeds } from './unlock-helpers';
-import { choices, newGame, step } from '../src/engine';
+import { choices, dealtStar, injuryStarText, newGame, step } from '../src/engine';
+import { newInjury } from '../src/engine/roster';
 import { estimateFight } from '../src/engine/fight';
 import { applyBaseCommand, costText, seedGold } from '../src/engine/base';
 import type { Cost } from '../src/engine/base/tree';
@@ -364,15 +365,14 @@ describe('E-0042 playtest round 6 fixes', () => {
     expect(v.have).toBeLessThan(v.need);
   });
 
-  it('Send names a squad merc whose next injury kills (D-0305)', () => {
+  it('D-1112: the Add choice says what a down would cost the merc: a new injury at the dealt star, or a held one stacked', () => {
     let s = newGame({ seed: 4 });
-    const m = s.roster.mercs[0]!;
-    s = step(s, { t: 'selectQuest', quest: s.quest.board[0]!.id } as never).state;
-    s = step(s, { t: 'squad', unit: m.id, op: 'add' }).state;
-    const ok = () => choices(s).find(c => c.id === 'ok')!;
-    expect(ok().label).not.toContain('next injury kills');
-    s.roster.mercs[0]!.injuries.push('Black Eye' as never, 'Fever' as never, 'Bad Back' as never); // step returns a new state
-    expect(ok().label).toContain(`(the next injury kills: ${m.name})`);
+    const m = s.roster.mercs[0]!, q = s.quest.board[0]!;
+    s = step(s, { t: 'selectQuest', quest: q.id } as never).state;
+    const add = () => choices(s).find(c => c.cmd.t === 'squad' && (c.cmd as { unit?: string }).unit === m.id && (c.cmd as { op?: string }).op === 'add')!;
+    expect(add().label).toContain(`a down: ${injuryStarText(dealtStar(q))} new`);
+    s.roster.mercs[0]!.injuries.push(newInjury('arm', 1, 1));
+    expect(add().label).toMatch(/Pulled Muscle 1★ → \d½?★ \(1 in 5\)/);
   });
 });
 

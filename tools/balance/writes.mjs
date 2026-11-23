@@ -71,7 +71,8 @@ export function writes(D, C) {
     { path: 'roster.levelWeeks', value: [0, ...D.weeks.slice(0, T.MAX_LEVEL - 1).map(r2)], cite: `${doc('time')}: the key table's weeks at each level: a week of a Job gives the bar at the merc's level / this (D-1094 point 30)` },
     { path: 'roster.wagePerW', value: D.misc.wagePerW, cite: `${doc('misc')}: wages about ${Math.round(T.WAGE_SHARE * 100)}% of progress at the T2 middle level` },
     { path: 'roster.wagePerLevel', value: 0, cite: `${doc('misc')}: the wage follows base work alone` },
-    { path: 'roster.healFee', value: D.misc.healFee, cite: `${doc('misc')}: an injury's treatment, ${Math.round(T.HEAL_WEEKS * 100)}% of a merc's week: base (1 - INCREMENT), perLevel INCREMENT of it (D-1055)` },
+    { path: 'roster.injuryFee', value: D.misc.injuryFee, cite: `${doc('misc')}: the weekly quest's injury cap (injuryCapShare x (1 - 1/mult) x its reward) at T.INJURY_LEVELS (D-1112)` },
+    { path: 'roster.injuryCapShare', value: T.INJURY_CAP_SHARE, cite: `${doc('misc')}: INJURY_CAP_SHARE (D-1112)` },
     { path: 'food.fedShare', value: D.morale.fedShare, cite: `${doc('misc')}: fed = 1 / BASIC_NEEDS of the Food (Drink) item (one basic need of the Lv 1 row's five)` },
     // relics.md section 8: the Forge's need table goes; the Warden's Resistance keeps its numbers (P.captives.resistance)
     { path: 'captives.resistance', value: D.misc.forgeNeed, cite: `${doc('misc')}: 1★ a skill-3 worker in a bare building, 5★ a skill-15 one with every step and upgrade, at base WP 1 + INCREMENT x (skill - 1) (the old Forge need table)` },

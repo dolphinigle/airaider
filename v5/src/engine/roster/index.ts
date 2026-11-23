@@ -13,7 +13,7 @@
 import { P, levelRow, workW } from '../params';
 import { chance, float, int, pick, seedRng, shuffle, weighted, type RngState } from '../rng';
 import {
-  ABILITY_MODS, ALL_SKILLS, BATTLE_ITEMS, ATTRS, BACKGROUNDS, BACKGROUND_STYLES, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, ELEMENTS, FIGHT_STYLES, GENDERS, styleFits, GOODS, INJURIES, JOBS, LEDGER,
+  ABILITY_MODS, ALL_SKILLS, BATTLE_ITEMS, ATTRS, BACKGROUNDS, BACKGROUND_STYLES, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, ELEMENTS, FIGHT_STYLES, GENDERS, styleFits, GOODS, JOBS, LEDGER,
   ELEMENT_STYLE, MAGIC_OTHER_STYLES, MAGIC_TYPES, MARKS, MOODS, PASSIVE_MODS, PERSONALITY_PAIRS, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_TYPES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
   ATTR_NAME, CLASS_ABILITIES, FOE_ABILITIES, SKILL_ATTR, WORK_SKILLS, isBattleSkill, isWorkSkill, raceLabel, typeLabel, type Attr, type BattleSkill, type DamageType, type Race, type RelicType, type SkillName,
   type WorkSkill,
@@ -31,6 +31,7 @@ import { STAR_NUM, STRENGTH_WORD, pickRace, dealMaterialLeans, dealUnitLeans, le
 export * from './forge';
 export * from './captives';
 export * from './ward';
+export * from './injury';
 export * from './hunger';
 export * from './finds';
 export * from './tickets';
@@ -41,6 +42,7 @@ export * from './value';
 import { fallbackPersona, unitArchetypes } from './archetypes';
 import { applyStarUp, starUpChoices } from './starup';
 import { pushFind, rareReveal } from './finds';
+import { injuryFee, injuryLabel, injuryStarText, injuryTenths, landInjury } from './injury';
 import { marketMult } from '../calendar';
 import { RARITY, lootTable, tierOdds } from '../loot/table';
 import { applyWardCommand, isLocked, wardChoices, wardOf } from './ward';
@@ -61,7 +63,9 @@ export function newRoster(): RosterState {
 export function attrTenths(m: Merc, a: Attr, relic = true): number {
   let v = m.attrs[a];
   for (const t of m.traits) v += (t.kind === 'race' ? RACE_ATTRS[t.name as Race]?.[a] : TRAIT_ATTRS[t.name]?.[a]) ?? 0;
-  for (const i of m.injuries) if (i.attr === a) v += P.roster.injuryAttrTenths;
+  // D-1112: −1 a star of each injury on it, never pushing it under the attribute floor (5.0)
+  const hurt = m.injuries.reduce((x, i) => x + (i.attr === a ? injuryTenths(i) : 0), 0);
+  if (hurt) v = Math.max(Math.min(v, P.roster.attrRange[0]), v + hurt);
   // D-1109 (Foe Archetypes 5b, points 109, 120): a passive mod on its attack, +1 to its attribute (10 tenths)
   for (const x of attackOf(m)?.mods ?? []) if (PASSIVE_MODS[x.mod as keyof typeof PASSIVE_MODS] === a) v += 10;
   return v + (relic ? m.worn?.attrs[a] ?? 0 : 0);
@@ -1432,8 +1436,8 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
   }
 }
 
-/** A unit leaves for good (death, dismissal, or the Food or Drink leave from roster/hunger.ts, D-0426, D-0449, D-0291): out of its Job, room and the plan's squad. */
-export function removeUnit(s: GameState, id: string, cause: 'injury' | 'dismissed' | 'hunger' | 'thirst', ev: GameEvent[]): void {
+/** A unit leaves for good (dismissal, or the Food or Drink leave from roster/hunger.ts, D-0426, D-0449, D-0291): out of its Job, room and the plan's squad. */
+export function removeUnit(s: GameState, id: string, cause: 'dismissed' | 'hunger' | 'thirst', ev: GameEvent[]): void {
   const ro = s.roster, m = findUnit(s, id);
   if (!m) return;
   const ward = wardOf(s), lost = ward?.warden === id ? ro.pens.find(c => c.id === ward.captive) : undefined;
@@ -1442,10 +1446,8 @@ export function removeUnit(s: GameState, id: string, cause: 'injury' | 'dismisse
   ro.thralls = ro.thralls.filter(x => x.id !== id);
   s.quest.plan.squad = s.quest.plan.squad.filter(x => x !== id);
   ro.fallen.push({ id, name: m.name, week: s.week, cause });
-  tally(s, cause === 'injury' ? 'death' : cause === 'dismissed' ? 'dismiss' : 'leave');
-  ev.push(cause === 'injury'
-    ? { t: 'death', unit: id, text: `${m.name} dies of their wounds.` }
-    : cause === 'hunger' ? { t: 'leave', unit: id, text: `${m.name} leaves for good: Food was short ${m.hunger ?? P.food.leaveAt} weeks in a row.` }
+  tally(s, cause === 'dismissed' ? 'dismiss' : 'leave');
+  ev.push(cause === 'hunger' ? { t: 'leave', unit: id, text: `${m.name} leaves for good: Food was short ${m.hunger ?? P.food.leaveAt} weeks in a row.` }
     : cause === 'thirst' ? { t: 'leave', unit: id, text: `${m.name} leaves for good: Drink was short ${m.thirst ?? P.food.leaveAt} weeks in a row.` }
     : { t: 'dismiss', unit: id, text: `${m.name} is dismissed and leaves for good.` });
   if (lost) { ro.ward = null; ev.push({ t: 'info', text: `The ${YARD}'s Captive place is unlocked: the work on ${lost.name} is lost.` }); } // D-0859: the Warden gone ends the pair
@@ -1513,22 +1515,16 @@ export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: 
 }
 
 /**
- * A merc reaches 0 HP in a fight: one injury trait (−4 to one attribute, D-0298, D-0305), rolled from s.rng among those it
- * doesn't hold. The 4th kills: killMerc runs and this returns true (combat.md Open details "Death timing").
+ * D-1112: a merc reaches 0 HP in a fight and takes a down of `star` (the quest's dealtStar), rolled from s.rng (injury.ts landInjury: a
+ * random kind; a held kind stacks a star above). No death (D-0305's 4th injury no longer kills). Returns the injury's label.
  */
-export function injure(s: GameState, id: string, ev: GameEvent[]): boolean {
+export function injure(s: GameState, id: string, star: number, ev: GameEvent[]): string {
   const m = findUnit(s, id);
-  if (!m) return false;
-  const name = pick(s.rng, Object.keys(INJURIES).filter(n => !m.injuries.some(i => i.name === n)));
-  m.injuries.push({ name, attr: INJURIES[name]!, week: s.week });
-  ev.push({ t: 'injury', unit: id, injury: name, text: `${m.name} is injured: ${name} (${INJURIES[name]} ${signedTenths(P.roster.injuryAttrTenths)}; ${m.injuries.length}/${P.roster.maxInjuries}).` });
-  if (m.injuries.length > P.roster.maxInjuries) { killMerc(s, id, ev); return true; }
-  return false;
-}
-
-/** A merc dies (4th injury, D-0305): it leaves for good (roster.fallen, cause 'injury'), freeing its Job slot and room; tally 'death'. */
-export function killMerc(s: GameState, id: string, ev: GameEvent[]): void {
-  removeUnit(s, id, 'injury', ev);
+  if (!m) return '';
+  const { injury: i, from } = landInjury(s.rng, m, star, s.week), label = injuryLabel(i), fee = injuryFee(i.star);
+  const what = from == null ? `${label}` : `${i.name} ${injuryStarText(from)} → ${injuryStarText(i.star)}`;
+  ev.push({ t: 'injury', unit: id, injury: label, text: `${m.name} is injured: ${what} (${i.attr} ${signedTenths(injuryTenths(i))}; treatment ${fee} gold; ${m.injuries.length}/${P.roster.maxInjuries}).` });
+  return label;
 }
 
 /** D-0605: the weeks a met Stranger still waits after this one (0: it leaves at this week's end unless hired, kept or sold). */

@@ -198,7 +198,7 @@ describe('D-0426 item 4: each rare find gets a reveal moment', () => {
   it('a rare Unknown come home from a quest gets its moment (the event, the Reward screen in the text UI); a plain one does not', () => {
     const s = newGame({ seed: 6 });
     const q = s.quest.board[0]!, plain = newTicket(s, 'recruit', 1, 3, 'quest'), rare = newTicket(s, 'material', P.finds.ticketStar, 3, 'quest'); // D-0808: rare by its star
-    s.quest.run = { quest: q, squad: [], at: q.nodes.length, hp: {}, banked: { gold: 10, goods: {}, tickets: [plain, rare] }, result: 'win', log: [], injuries: {}, deaths: [], skillUse: {}, paid: null } as unknown as GameState['quest']['run'];
+    s.quest.run = { quest: q, squad: [], at: q.nodes.length, hp: {}, banked: { gold: 10, goods: {}, tickets: [plain, rare] }, result: 'win', log: [], injuries: {}, skillUse: {}, paid: null } as unknown as GameState['quest']['run'];
     const ev: GameEvent[] = [];
     bankRun(s, ev);
     expect(finds(ev)).toEqual([expect.objectContaining({ at: 'drop', kind: 'material', ref: rare.id, headline: 'A rare find: a 2★ Material Unknown!' })]);

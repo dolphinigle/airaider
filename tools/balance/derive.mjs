@@ -93,6 +93,11 @@ export function quest(d, L) {
 /** R75 (D-1096 point 51: "5* is like a full nightmare gold reward"; D-1099 point 26: "its fine that not even 21 can get 5* materia value"):
  *  a Material's Value bands, the easy quest's whole reward at Lv 1 / 6 / 11 / 16, and 5★ a full nightmare reward at Lv 21, its whole
  *  budget (Claude's reading, E-0383: its gold alone let the mean Lv 21 Material reach 5★ under the Gold tier). */
+/** D-1112: the weekly quest's difficulty at a level, its tier's (T1 easy .. T4 nightmare), and a difficulty's injury cap share of a reward. */
+export const weeklyDiff = L => Object.keys(T.QUEST)[tierOf(L) - 1];
+export const injuryCap = d => T.INJURY_CAP_SHARE * (1 - 1 / T.QUEST[d].mult);
+/** D-1112: the star a down deals on a quest of reward `gold`: the highest whose fee fits the difficulty's cap (1★ when none). */
+export const dealtStar = (fees, d, gold) => fees.reduce((b, f, i) => (f <= injuryCap(d) * gold ? 1 + i / 2 : b), 1);
 export const valueBands = () => { const nm = quest('nightmare', T.MAX_LEVEL); return [...[1, 6, 11, 16].map(L => Math.round(quest('easy', L).budget * T.WP_TO_GOLD)), Math.round(nm.budget * T.WP_TO_GOLD)]; };
 /** R9 (D-1105): the row's squad, its weekly quest's. */
 export const rowSquad = L => weeklyQuest(L).n;
@@ -890,14 +895,18 @@ function deriveOnce(C) {
 
   // ---------------------------------------------------------- 13. what else reads a point of work or an old Morale point
   const mid2 = row(T.TIER_MID[1]);
+  const injuryFees = T.INJURY_LEVELS.map((L, i) => (i === 0 ? T.INJURY_FIRST : Math.floor(injuryCap(weeklyDiff(L)) * quest(weeklyDiff(L), L).budget * T.WP_TO_GOLD))); // floored: the anchor quest deals its star
   D.misc = {
     wagePerW, // section 2 (the thrall peg reads the wage): WAGE_SHARE of progress at the T2 middle level
     // training is progression: a Trainer's week buys what a purchase buys. A T2 tier step on a one-worker building pays back in
     // price / (step x base WP) weeks; a skill level (+1 base WP at the row's Effectiveness) is worth that many weeks of its gain
     trainPayback: D.priceWp[1] / (T.STEPS[6] * mid2.base), // D-1055: a skill level is +INCREMENT base WP (was +1 under the 1.0 increment)
     trainXpPerWp: r1(D.skillXpToNext[mid2.L] / ((D.priceWp[1] / (T.STEPS[6] * mid2.base)) * T.INCREMENT * (1 + mid2.eff))), traineeXp: r1(D.xpToNext[mid2.L] / ((D.priceWp[1] / (T.STEPS[6] * mid2.base)) * T.INCREMENT * (1 + mid2.eff))),
-    // an injury's treatment: HEAL_WEEKS of a merc's week (1 + INCREMENT x (L - 1) = (1 - INCREMENT) + INCREMENT x L) at the T2 middle level's Effectiveness (D-1055)
-    healFee: { base: r1(T.HEAL_WEEKS * (1 + mid2.eff) * T.WP_TO_GOLD * (1 - T.INCREMENT)), perLevel: r1(T.HEAL_WEEKS * (1 + mid2.eff) * T.WP_TO_GOLD * T.INCREMENT) },
+    // D-1112: an injury's fee by star, the weekly quest's injury cap (INJURY_CAP_SHARE x (1 - 1/mult) of its whole reward) at INJURY_LEVELS,
+    // the weekly quest being its tier's difficulty (T1 easy .. T4 nightmare); 1★ INJURY_FIRST. `bill`: one down's fee (R95: a balanced quest
+    // costs about one) as a share of the weekly quest's reward and of its won profit, Lv 1 to 21 (inside the quest's pay, as before)
+    injuryFee: injuryFees,
+    injuryBill: LEVELS.map(L => { const d = weeklyDiff(L), q = quest(d, L), gold = q.budget * T.WP_TO_GOLD, star = dealtStar(injuryFees, d, gold), fee = injuryFees[(star - 1) * 2]; return { L, d, star, fee, reward: Math.round(gold), ofReward: fee / gold, ofProfit: fee / (q.win * T.WP_TO_GOLD) }; }),
     innRowPerOutput: 1, // the designer (D-0668): "1star should be gone by wp 4, 1.5 by wp 8": one row a point of work (D-1057)
     forgeNeed: (() => { const lo = BASE(3), hi = BASE(15) * (1 + 3 * (C.P.forge.tierStepMod ?? 0.05) + 3 * C.P.forge.upgradeMod); return [0, 1, 2, 3, 4].map(i => r1(lo * (hi / lo) ** (i / 4))); })(), // its own written method: 1★ a skill-3 Forger in a bare Forge, 5★ a skill-15 one with every step and upgrade
     bonusK: { Library: Math.round(pr.held[11]), Garden: Math.round(row(12).producers * row(12).p) }, // the stat about Lv 12: Prestige in use, goods made a week

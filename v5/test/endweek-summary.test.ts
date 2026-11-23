@@ -55,7 +55,7 @@ describe('End week summary (D-0628)', () => {
   it('D-0662: a heal due this week shows its treatment fee in the expected gold, and one short of gold says so', () => {
     const s = fixture(), m = s.roster.mercs[2]!, inf = s.base.buildings.Infirmary ??= bedsInfirmary(6);
     inf.jobs[1]!.workers = [m.id];
-    m.injuries = [{ name: 'Fever', attr: 'CON', week: 1 }];
+    m.injuries = [{ kind: 'chest' as const, star: 1, name: 'Fever', attr: 'CON' as const, week: 1 }];
     const fee = healFee(m);
     s.gold = fee + 50;
     const w = endWeekSummary(s);
@@ -65,7 +65,7 @@ describe('End week summary (D-0628)', () => {
     s.gold = fee - 10;
     const v = endWeekSummary(s);
     expect(v.gold.treatment).toBe(0);
-    expect(v.gold.treatShort).toEqual([`${m.name}'s Fever is ready to heal: 10 gold short (treatment ${fee} gold).`]);
+    expect(v.gold.treatShort).toEqual([`${m.name}'s Fever 1★ is ready to heal: 10 gold short (treatment ${fee} gold).`]);
     expect(endWeekText(s).join('\n')).toContain('ready to heal: 10 gold short');
   });
 });

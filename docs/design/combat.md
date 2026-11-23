@@ -132,12 +132,12 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 - **Foes grow by a hand-tuned table per quest level, not a formula** (D-0297): about +20% HP and damage a level. Early rows keep foes level with a bare merc; later rows run ahead of skill level alone, so late quests need the right classes and decent mods (D-0297).
 - **Skill level is the main Power lever;** relics, Morale and room effects close the late gap (D-0297).
 
-## HP, injuries, death
+## HP and injuries
 
 - **Merc HP comes from merc level and CON** (D-0297, D-0298).
 - **HP carries over between a quest's fights,** and heals fully when the squad comes home (D-0293, D-0305, D-0450), except in a Medicine shortage (D-0451; [mercs.md](mercs.md)). **After each won fight every merc in the squad heals 15% of max HP** (D-0324). *D-1047 (designer: "the "herbs heal wounded mercs" mechanic should be removed."): the Medicine-shortage exception is gone; the squad always comes home whole.*
-- **0 HP: out of the fight and 1 injury.** The merc returns with 1 HP in the next fight, plus the heal after the fight (D-0324). No Death's Door (D-0305).
-- **The 4th injury kills** (D-0305, D-0308). Injury traits and their treatment: [mercs.md](mercs.md), [base.md](base.md).
+- **0 HP: out of the fight and a down** (the quest's star, D-1112). The merc returns with 1 HP in the next fight, plus the heal after the fight (D-0324). No Death's Door (D-0305).
+- **No injury kills** (D-1112: a down past 3 injuries stacks on a held one; D-0305's 4th-injury death removed). Injuries and their treatment: [mercs.md](mercs.md), [quests.md](quests.md), [base.md](base.md).
 - **A wipe ends the quest** (D-0305).
 - **No Retreat** (D-0730, the designer: "remove retreat. its not working anyways."): a quest sent plays to its end; a wipe or the hard stop ends it early with what was banked (D-0305, D-0315 had a Retreat button).
 - **Skill XP:** a fight trains the class skill (never a second combat skill, D-0585); a merc with no combat skill trains its best skill at the fight's rate (D-0561 item 11).

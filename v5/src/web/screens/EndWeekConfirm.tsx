@@ -58,7 +58,7 @@ export function EndWeekConfirm({ s, cs, send, act, onConfirm, onClose }: Pick<Sc
                   </span>
                 ))}
                 {w.quest.hurt >= 0.05 && <span className="wp-goodrow"><span className="wp-good" aria-hidden="true">🩹</span><span className="wp-gname">someone hurt</span><b className="wp-gnum">{pctOf(w.quest.hurt)}</b></span>}
-                {w.quest.dies >= 0.01 && <span className="wp-goodrow"><span className="wp-good" aria-hidden="true">☠</span><span className="wp-gname">a death</span><b className="wp-gnum bad">{pctOf(w.quest.dies)}</b></span>}
+                <span className="wp-goodrow" data-testid="ew-down"><span className="wp-good" aria-hidden="true">🩹</span><span className="wp-gname">{w.quest.down}</span></span>
                 {w.quest.gate < 1 && <span className="wp-goodrow"><span className="wp-good" aria-hidden="true">⛔</span><span className="wp-gname">passes its checks</span><b className="wp-gnum">{pctOf(w.quest.gate)}</b></span>}
               </div>
               {!w.quest.full && <p className="ew-qoff" data-testid="ew-qoff">Squad {w.quest.squad.length}/{w.quest.size}: the quest will not run this week</p>}

@@ -123,27 +123,26 @@ function LevelLine({ s, m }: { s: GameState; m: Merc }) {
   );
 }
 
-/** A squad member's splash card: corner badges (🩹 injuries, ☠ died, ⤒ can level), their comment in a speech bubble under the art, the name, the skills used with their XP bars. */
+/** A squad member's splash card: corner badges (🩹 injuries, ⤒ can level), their comment in a speech bubble under the art, the name, the skills used with their XP bars. */
 function Victor({ s, id, say }: { s: GameState; id: string; say?: string }) {
   const run = s.quest.run!, m = s.roster.mercs.find(x => x.id === id), card = useUnitCard(); // D-0545: the splash opens the card popup
-  const name = nameOf(s, id), dead = run.deaths.includes(id), inj = run.injuries[id] ?? [];
+  const name = nameOf(s, id), inj = run.injuries[id] ?? [];
   useSpeakOnShow(m, say ? faceKey(run.result === 'win' ? 'happy' : 'serious') : null, `${id}:${say}`); // D-0785
   const badges: BadgeSpec[] = [
     ...(inj.length ? [{ kind: 'hurt' as const, n: inj.length, tip: ['Injured', ...inj] }] : []),
   ];
   const used = [...new Set((run.skillUse[id] ?? []).map(u => u.replace(/^fight:/, '')))]; // a weak ability trains its base skill (D-0331)
   return (
-    <figure className={`rw-card${dead ? ' dead' : ''}`} data-testid="victor" data-card={m ? id : undefined} style={m ? { cursor: 'pointer' } : undefined} onClick={m ? () => card.openUnit(id) : undefined}
+    <figure className="rw-card" data-testid="victor" data-card={m ? id : undefined} style={m ? { cursor: 'pointer' } : undefined} onClick={m ? () => card.openUnit(id) : undefined}
       onContextMenu={m ? e => { e.preventDefault(); card.openUnit(id); } : undefined}>
       <span className="rw-badges">
-        {dead && <span className="k-badge b-bad" role="img" {...tip(['Died', ...inj])}><span className="k-bg" aria-hidden="true">☠</span></span>}
         {badges.map(b => <Badge key={b.kind} kind={b.kind} n={b.n} tip={b.tip} />)}
       </span>
-      <Splash m={m} name={name} className="rw-splash" pose={dead ? 'hurt' : run.result === 'win' ? 'celebrate' : 'idle'} />
+      <Splash m={m} name={name} className="rw-splash" pose={run.result === 'win' ? 'celebrate' : 'idle'} />
       {say && <span className="rw-say" data-testid="reward-say" role="status" aria-label={`${name} says`}><Face m={m} name={name} mood={run.result === 'win' ? 'happy' : 'serious'} />{say}</span>}
       <figcaption>
         <b className="rw-name">{name}</b>
-        {m && !dead && <LevelLine s={s} m={m} />}
+        {m && <LevelLine s={s} m={m} />}
         {m && used.length > 0 && <span className="rw-skills">{used.map(k => <SkillXp key={k} m={m} k={k} />)}</span>}
       </figcaption>
     </figure>
@@ -191,10 +190,10 @@ export function Reward({ s, cs, send }: ScreenProps) {
           icon={<span className="find-icon">{KIND_ICON[x.ticket.kind]}<Badge kind="new" tip={['Rare find', `Lv ${x.ticket.level}`]} /></span>} title={x.headline} />
       ))}
       <Checks s={s} />
-      <SkillXpBlock s={s} only={run.squad.filter(id => !run.deaths.includes(id))} rule={QUEST_XP_RULE} /> {/* D-1020 */}
+      <SkillXpBlock s={s} only={run.squad} rule={QUEST_XP_RULE} /> {/* D-1020 */}
       {/* each living merc's short comment (the designer, 2026-11-09): the run call's line, else the stock line */}
       {(() => {
-        const notes = run.squad.filter(id => !run.deaths.includes(id)).map(id => s.roster.mercs.find(x => x.id === id)).filter((m): m is Merc => !!m).map(m => ({ m, n: levelNote(s, m) }));
+        const notes = run.squad.map(id => s.roster.mercs.find(x => x.id === id)).filter((m): m is Merc => !!m).map(m => ({ m, n: levelNote(s, m) }));
         const ready = notes.filter(x => x.n.state === 'ready'), held = notes.filter(x => x.n.state === 'held');
         return ready.length + held.length > 0 && (
           <div className="rw-lvsum" data-testid="lvl-summary" role="status">

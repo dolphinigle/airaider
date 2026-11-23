@@ -13,6 +13,7 @@ import {
   NEED_GLYPH, awayCost, checkPreview, checkStakeText, questDrops, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, matchups, maxHp, nextSquadStep, power, questGold,
   attackOf, placeBonus, placeRule, shownSquad, targetingOpen, ticketShown, worldView, lockedPlaces, weeksLeft, P, type LockedPlace,
   BATTLE_ITEM, eliteLine, itemLabel, itemOptions, itemSlots, itemText, arsenalOpen, packOf, RARITY_COLOR, LOOT_RARITY, dropLabel, dropWords, type ItemOption,
+  dealtStar, downCostText, downText, injuryLabel, injuryStarText,
 } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, byId, findChoice, foeIcon, foeTypeImg, goodIcon, pct } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -49,7 +50,7 @@ function LockedCard({ l, small }: { l: LockedPlace; small?: boolean }) {
   );
 }
 /** Display bands for the poster's risk badges (display only, no rule): red from these shares of the test runs. */
-const HURT_RED = 0.5, DEATH_RED = 0.1;
+const HURT_RED = 0.5;
 
 export function jobText(s: GameState, id: string): string {
   const j = jobOf(s, id);
@@ -150,10 +151,8 @@ function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picke
       <span className="qb-gold" data-testid="pay-gold" {...tip(goldTip(questGold(q)))}><span aria-hidden="true">🪙</span>{num(questGold(q))}</span>
       {drops.length > 0 && <span className="qb-drops">{drops.map((d, i) => <DropIcon key={i} d={d} />)}</span>}
       <span className="qb-risk">
-        {est.hurt >= 0.05 && <Chip icon="🩹" tone={est.hurt >= HURT_RED ? 'bad' : 'plain'}
-          tip={['Injuries', `someone goes down in ${pct(est.hurt)} of runs`, `about ${num(est.downs)} a run`, sims]} />}
-        {est.dies >= 0.01 && <Chip icon="☠" tone={est.dies >= DEATH_RED ? 'bad' : 'plain'}
-          tip={['Deaths', `a merc dies in ${pct(est.dies)} of runs`, sims]} />}
+        <span data-testid="down-cost"><Chip icon="🩹" text={injuryStarText(dealtStar(q))} tone={est.hurt >= HURT_RED ? 'bad' : 'plain'}
+          tip={['Injuries', downCostText(q), est.hurt >= 0.05 ? `someone goes down in ${pct(est.hurt)} of runs` : 'rarely anyone goes down', est.hurt >= 0.05 ? `about ${num(est.downs)} a run` : null, sims]} /></span>
         {gate < 1 && <span data-testid="gate"><Chip icon="⛔" text={pct(gate)} tone="bad"
           tip={['Checks that end the quest', `passes the checks that end it ${pct(gate)}`, 'the win odds leave these out']} /></span>}
         <span data-testid="win"><Ring size="sm" pct={est.win * 100} tip={[`Win ${pct(est.win)}`, who ? `with ${who}` : null,
@@ -274,6 +273,7 @@ function SquadSlot({ s, q, i, cs, send, goes }: { s: GameState; q: Quest; i: num
       {m && <ItemPicker s={s} q={q} id={m.id} cs={cs} send={send} />}
       {m && <span className="qb-fit">
         <Chip size="sm" icon="⚔" n={power(s, m)} tip={['⚔ Power', 'abilities × damage × speed × HP']} />
+        <span data-testid="squad-down"><Chip size="sm" icon="🩹" n={m.injuries.length} tone={m.injuries.length ? 'bad' : 'plain'} tip={['A down', downText(m, dealtStar(q)), ...m.injuries.map(injuryLabel)]} /></span>
         {matchups(fightMerc(s, m, m.hp), q).map(c => <Chip key={c.trait} size="sm" tone={c.good ? 'ok' : 'bad'} icon={c.good ? '▲' : '▼'} tip={[c.trait, c.why]} />)}
         {skills.map(k => {
           const lv = effLevel(m, k);
@@ -289,7 +289,7 @@ function SquadSlot({ s, q, i, cs, send, goes }: { s: GameState; q: Quest; i: num
 function SquadPanel({ s, q, cs, send }: { s: GameState; q: Quest; cs: Choice[]; send: Send }) {
   const plan = s.quest.plan, ok = byId(cs, 'ok'), fill = byId(cs, 'fill'), skip = byId(cs, 'skip');
   const est = plan.squad.length ? estimateQuest(s, q, plan.squad, undefined, packOf(s, q)) : null;
-  const pv = ok?.preview as { goldMult?: number; gold?: number; brink?: string[]; away?: ReturnType<typeof awayCost> } | undefined;
+  const pv = ok?.preview as { goldMult?: number; gold?: number; away?: ReturnType<typeof awayCost> } | undefined;
   const away = pv?.away ?? (plan.squad.length ? awayCost(s, plan.squad) : null);
   const mult = plan.squad.length ? (pv?.goldMult ?? goldMult(plan.squad.map(id => mercOf(s, id)).filter((m): m is Merc => !!m))) : null;
   const next = nextSquadStep(s);
@@ -306,13 +306,12 @@ function SquadPanel({ s, q, cs, send }: { s: GameState; q: Quest; cs: Choice[]; 
       </span>
       <span className="qb-sum">
         {est ? <Ring pct={est.win * 100} size="md" tip={[`Win ${pct(est.win)}`, est.fights.length ? `per fight ${est.fights.map(f => pct(f.win)).join(' · ')}` : null,
-          est.hurt >= 0.05 ? `🩹 someone goes down in ${pct(est.hurt)} of runs` : null, est.dies >= 0.01 ? `☠ a merc dies in ${pct(est.dies)} of runs` : null, sims]} /> : null}
+          est.hurt >= 0.05 ? `🩹 someone goes down in ${pct(est.hurt)} of runs` : null, `🩹 ${downCostText(q)}`, sims]} /> : null}
         {mult != null && <span data-testid="squad-cha"><Chip size="sm" icon="💖" text={`CHA × ${mult.toFixed(2)}`} tone={mult >= 1 ? 'ok' : 'bad'}
           tip={["The squad's CHA and traits", `× ${mult.toFixed(2)} on the reward's gold`]} /></span>}
         <span className="qb-dgold" data-testid="squad-gold" {...tip(goldTip(questGold(q), mult))}>
           <span aria-hidden="true">🪙</span>{num(pv?.gold ?? questGold(q))}</span>
         <span className="qb-drops">{questDrops(q).map((d, i) => <DropIcon key={i} d={d} />)}</span>
-        {(pv?.brink ?? []).map(n => <Chip key={n} size="sm" icon="☠" short tip={['The next injury kills', n]} />)}
         {(away?.needs ?? []).map(n => <Chip key={n.need} size="sm" icon={NEED_GLYPH[n.need] ?? '❗'} n="✖" short tip={[`${n.need} unserved`, n.text]} />)}
         {away?.prestige ? <Chip size="sm" icon="◆" n={`−${away.prestige}`} tone="prestige" short tip={['Prestige held next week', `−${away.prestige}: the squad leaves Prestige Jobs idle`]} /> : null}
       </span>

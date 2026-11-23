@@ -80,7 +80,7 @@ export function canPack(s: GameState, q: Quest, unit: string, d: BattleItemDef, 
 /**
  * R99 (Enemy Mods sections 4-6): what an item does for this card, as tags both UIs show (D-0467: data, not text). `counters`: the
  * card's counter mod its T3 item answers (MOD_ANSWERS), the nightmare's elite mod for its T4 item; `helps`: a long quest, a risky
- * check, a merc on its last injury.
+ * check, a merc whose next down stacks on a held injury (D-1112).
  */
 export interface ItemAnswers { counters: string[]; helps: string[] }
 export function answers(s: GameState, q: Quest, d: BattleItemDef, unit?: string): ItemAnswers {
@@ -95,7 +95,7 @@ export function answers(s: GameState, q: Quest, d: BattleItemDef, unit?: string)
   const fights = q.nodes.filter(n => n.kind === 'fight').length, gate = q.nodes.some(n => n.kind === 'check' && n.ends);
   if ((d.effect === 'bandages' || d.effect === 'jack' || d.effect === 'draught') && fights >= 3) helps.push('long quest');
   if (d.effect === 'map' && gate) helps.push('risky check');
-  if (d.effect === 'salts') { const m = unit ? findMerc(s, unit) : undefined; if (m && m.injuries.length >= P.roster.maxInjuries) helps.push('next injury kills'); }
+  if (d.effect === 'salts') { const m = unit ? findMerc(s, unit) : undefined; if (m && m.injuries.length >= P.roster.maxInjuries) helps.push('next down stacks'); }
   return { counters, helps };
 }
 

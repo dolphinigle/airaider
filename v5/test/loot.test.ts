@@ -126,7 +126,7 @@ describe('a lootbox is opened the moment it is won (D-1099 points 1, 8)', () => 
     const s = newGame({ seed: 13 }), q = clone(s.quest.board[0]!), m = s.roster.mercs[0]!;
     q.mods = []; q.level = 1;
     q.nodes = [{ kind: 'fight', foes: 2, boss: true, gold: 5 }, { kind: 'treasure', gold: 0, drops: [boxDrop(s, 2, 200)] }];
-    s.quest.run = { quest: q, squad: [m.id], at: 0, hp: { [m.id]: m.hp }, banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, deaths: [], skillUse: {}, log: [], result: null, paid: null, checks: [] };
+    s.quest.run = { quest: q, squad: [m.id], at: 0, hp: { [m.id]: m.hp }, banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, skillUse: {}, log: [], result: null, paid: null, checks: [] };
     const ev: GameEvent[] = [];
     advanceRun(s, ev);
     const run = s.quest.run!;

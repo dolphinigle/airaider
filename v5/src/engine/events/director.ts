@@ -70,7 +70,7 @@ export function pickEvent(s: GameState, good: boolean, taken: ReadonlySet<string
 /** A hard week: a quest lost, someone hurt or dead, or the gold in debt (the history line of a resolved week). */
 export function isHardWeek(s: GameState): boolean {
   const run = s.quest.run;
-  return !!run && (run.result === 'wipe' || run.result === 'failed' || run.deaths.length > 0 || Object.keys(run.injuries).length > 0) || s.gold < 0;
+  return !!run && (run.result === 'wipe' || run.result === 'failed' || Object.keys(run.injuries).length > 0) || s.gold < 0;
 }
 
 const median = (xs: number[]): number => { const a = xs.slice().sort((x, y) => x - y); return a.length ? a[Math.floor(a.length / 2)]! : 1; };

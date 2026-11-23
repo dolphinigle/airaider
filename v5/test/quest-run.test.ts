@@ -23,6 +23,7 @@ import { clone } from '../src/engine/util';
 import { advanceRun, checkChance, checkPreview, checker, startRun } from '../src/engine/quest';
 import { living } from '../src/engine/quest/run';
 import { chance } from '../src/engine/rng';
+import { dealtStar } from '../src/engine/roster';
 import { renderScreen } from '../src/cli/screen';
 import { SKILL_ATTR } from '../src/engine/data/content';
 
@@ -93,16 +94,17 @@ describe('injuries and HP in a run (quests.md "Injuries and healing")', () => {
     expect(c.level).toMatch(/^\d+(\.\d)? \([\d.]+ with [A-Z]{3} \d+\.\d(, INT \d+\.\d)?\)$/); // D-0457: attributes with one decimal // D-0334: INT's 1% on a non-battle skill
   });
 
-  it('15. a merc\'s 4th injury kills it, and it fights no more', () => {
+  it('15. D-1112: a merc with three injuries goes down, stacks one, and fights on', () => {
     const { s, a } = run2(42);
     const m = s.roster.mercs.find(x => x.id === a)!;
-    m.injuries = [{ name: 'x1', attr: 'STR', week: 1 }, { name: 'x2', attr: 'DEX', week: 1 }, { name: 'x3', attr: 'CON', week: 1 }];
+    m.injuries = [{ kind: 'arm' as const, star: 1, name: 'x1', attr: 'STR' as const, week: 1 }, { kind: 'leg' as const, star: 1, name: 'x2', attr: 'DEX' as const, week: 1 }, { kind: 'chest' as const, star: 1, name: 'x3', attr: 'CON' as const, week: 1 }];
     fight.script = [{ down: [a], won: true }, { down: [], won: true }];
     advanceRun(s, []);
-    expect(s.roster.mercs.some(x => x.id === a)).toBe(false);
-    expect(s.quest.run!.deaths).toEqual([a]);
+    expect(s.roster.mercs.some(x => x.id === a)).toBe(true);
+    expect(m.injuries).toHaveLength(3);
+    expect(m.injuries.map(i => i.star).sort()).toEqual([1, 1, dealtStar(s.quest.run!.quest) + 1].sort());
     advanceRun(s, []);
-    expect(fight.inputs[1]!.mercs.map(x => x.id)).not.toContain(a);
+    expect(fight.inputs[1]!.mercs.map(x => x.id)).toContain(a);
   });
 
   it('16. after the quest every merc has full HP and keeps its injuries', () => {

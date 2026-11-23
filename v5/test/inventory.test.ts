@@ -7,7 +7,7 @@ import { DECAY_NODE, claimRungs, decayFactor, makeBuilding, rung, rungFor } from
 import {
   COMBINE_NODE, RARITY, combineCost, combineView, combineWeek, drawItem, giftItem, giveItem, inventoryOpen, inventoryView, itemKey, itemTargets, itemTier, rarityWord, rungCap, rungItem, xpOf,
 } from '../src/engine/inventory';
-import { newTicket, prepareUnit, prizeRelic } from '../src/engine/roster';
+import { newInjury, newTicket, prepareUnit, prizeRelic } from '../src/engine/roster';
 import { drawEvents } from '../src/engine/events/director';
 import { seedRng } from '../src/engine/rng';
 import type { GameEvent, GameState, Item, Merc } from '../src/engine/types';
@@ -48,8 +48,7 @@ describe('rarity (D-0971 to D-0975)', () => {
     expect(rarityWord({ kind: 'addSkill', form: 'volatile', star: 4 })).toBe('Mythic++');
     expect(rarityWord({ kind: 'skillXp', form: 'random', star: 2 })).toBe('Uncommon'); // D-1097 point 33: by form
     expect(rarityWord({ kind: 'skillXp', form: 'generic', star: 5 })).toBe('Rare');
-    expect(rarityWord({ kind: 'heal', form: 'one' })).toBe('Rare');
-    expect(rarityWord({ kind: 'heal', form: 'all' })).toBe('Epic');
+    expect([1, 3, 5].map(star => rarityWord({ kind: 'heal', star }))).toEqual(['Common+', 'Rare+', 'Legendary+']); // D-1112: a recruit ticket's
     expect(rarityWord({ kind: 'attrTrade' })).toBe('Epic');
   });
   it('a Skill XP item holds its value in XP, 1 XP a gold (D-1097 point 32)', () => {
@@ -191,14 +190,16 @@ describe('each consumable (D-0972, D-0973, the artifact)', () => {
     expect(Object.values(a.attrs).reduce((x, y) => x + y, 0)).toBe(sum);
     expect(Object.values(a.attrs).every(v => v >= 50 && v <= 150)).toBe(true);
   });
-  it('healing: Rare heals the injury picked, Epic every one; an unhurt unit is dimmed', () => {
+  it('healing (D-1112): a potion heals the injury picked of its star or less, whole; a worse one and an unhurt unit are dimmed', () => {
     const s = warehouse(), m = merc(s);
-    m.injuries = [{ name: 'Broken Arm', attr: 'STR', week: 1 }, { name: 'Cracked Ribs', attr: 'CON', week: 1 }];
-    const one = merc(use(s, { kind: 'heal', form: 'one' }, t => t.target.unit === m.id && t.target.injury === 1).s);
+    m.injuries = [newInjury('arm', 3, 1), newInjury('chest', 2, 1)];
+    const one = merc(use(s, { kind: 'heal', star: 2 }, t => t.target.unit === m.id && t.target.injury === 1).s);
     expect(one.injuries.map(j => j.name)).toEqual(['Broken Arm']);
-    expect(merc(use(s, { kind: 'heal', form: 'all' }, t => t.target.unit === m.id).s).injuries).toEqual([]);
-    giveItem(s, { kind: 'heal', form: 'all' });
-    expect(itemTargets(s, itemKey({ kind: 'heal', form: 'all' })).find(t => t.target.unit === merc(s, 1).id)!.ok).toBe(false);
+    giveItem(s, { kind: 'heal', star: 2 });
+    const rows = itemTargets(s, itemKey({ kind: 'heal', star: 2 }));
+    expect(rows.find(t => t.target.unit === m.id && t.target.injury === 0)!.ok).toBe(false); // 3★ is past a 2★ potion
+    expect(rows.find(t => t.target.unit === merc(s, 1).id)!.ok).toBe(false);
+    expect(merc(use(s, { kind: 'heal', star: 3 }, t => t.target.unit === m.id && t.target.injury === 0).s).injuries.map(j => j.name)).toEqual(['Cracked Ribs']);
   });
   it('rerolling an attack redoes it and asks the AI again, its picks open', () => {
     const s = warehouse(), m = merc(s), was = JSON.stringify(m.battle[0]);

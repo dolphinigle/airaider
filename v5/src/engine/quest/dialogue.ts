@@ -49,7 +49,6 @@ const same = (a: NodeFacts | undefined, b: NodeFacts | undefined): boolean => !!
  * is about, 'mate' a living squadmate (to them, {n} their first name), 'any' a living merc. Flavor only (D-0467).
  */
 const AFTER: Record<string, { by: 'self' | 'mate' | 'any'; lines: readonly string[] }> = {
-  fell: { by: 'mate', lines: ['{n}! No...', 'We lost {n}.', "{n} isn't getting up.", "No, no. {n}'s gone.", "{n}'s not breathing."] },
   down: { by: 'mate', lines: ['{n}! Stay with me!', 'Get up, {n}!', "Easy, {n}. I've got you.", "{n}'s down! Cover them!", 'Breathe, {n}. Just breathe.'] },
   hurt: { by: 'self', lines: ['That one went deep.', "Ow. That'll scar.", "I'm hurt. I can still walk.", 'That really hurts.', 'Somebody hold this shut.'] },
   killer: { by: 'self', lines: ["Got it! It's over.", "That's the one we came for.", 'Down it goes.', "Done. It's dead.", 'Is it dead? Good.'] },
@@ -68,12 +67,12 @@ const AFTER: Record<string, { by: 'self' | 'mate' | 'any'; lines: readonly strin
 /** One or two stock bubbles for a node's facts (a fact's merc gone, or no squadmate to say it, passes it to the next). A death or a
  *  down comes first; a once-a-quest item used up after the boss's killer, an item that just fired (a bomb, a poison) after the top hitter. */
 export function stockAfter(s: GameState, run: Run, f: NodeFacts): SpeechLine[] {
-  const alive = run.squad.filter(id => !run.deaths.includes(id) && findMerc(s, id)), key = `${s.seed}:${run.quest.id}:${f.index}`;
+  const alive = run.squad.filter(id => findMerc(s, id)), key = `${s.seed}:${run.quest.id}:${f.index}`;
   const name = (id: string): string => callName(s, run.squad, id);
   const facts: [string, string][] = f.kind === 'check' ? [[f.passed ? 'pass' : f.ends ? 'ends' : 'fail', f.actor ?? '']]
-    : f.outcome === 'wipe' || f.outcome === 'stall' ? (f.down ?? []).filter(d => !d.dead).map(d => ['hurt', d.unit] as [string, string]).concat([['cut', '']])
+    : f.outcome === 'wipe' || f.outcome === 'stall' ? (f.down ?? []).map(d => ['hurt', d.unit] as [string, string]).concat([['cut', '']])
     : [
-      ...(f.down ?? []).flatMap((d): [string, string][] => (d.dead ? [['fell', d.unit]] : [['down', d.unit], ['hurt', d.unit]])),
+      ...(f.down ?? []).flatMap((d): [string, string][] => [['down', d.unit], ['hurt', d.unit]]),
       ...(f.killer ? [['killer', f.killer] as [string, string]] : []), ...usedUp(f).map(x => ['item', x.unit] as [string, string]),
       ...(f.close ? [['close', f.close.unit] as [string, string]] : []),
       ...(f.top && (f.top.share >= 0.5 || !f.down?.length) ? [['top', f.top.unit] as [string, string]] : []),
@@ -86,7 +85,7 @@ export function stockAfter(s: GameState, run: Run, f: NodeFacts): SpeechLine[] {
     const t = AFTER[kind]!, k = `${key}:${kind}:${about}`;
     const mates = alive.filter(id => id !== about && !out.some(o => o.speaker === id));
     const speaker = t.by === 'self' ? (alive.includes(about) && !out.some(o => o.speaker === about) ? about : '')
-      : t.by === 'mate' ? (alive.includes(about) || kind === 'fell' ? mates[hash(k) % Math.max(1, mates.length)] ?? '' : '')
+      : t.by === 'mate' ? (alive.includes(about) ? mates[hash(k) % Math.max(1, mates.length)] ?? '' : '')
       : alive.filter(id => !out.some(o => o.speaker === id))[hash(k) % Math.max(1, alive.length - out.length)] ?? '';
     if (!speaker || said.has(kind) || (kind === 'win' && out.length)) continue; // the plain win only when nothing else was said
     said.add(kind);
@@ -103,7 +102,7 @@ export function stockAfter(s: GameState, run: Run, f: NodeFacts): SpeechLine[] {
  * thing the run really did, dealt per merc (hashed), no two mercs the same topic and at most one on the purse. The departure call
  * writes the line to that topic; the stock line is the topic's. Flavor only (D-0467).
  */
-export type EndTopic = 'bossEasy' | 'bossHard' | 'bossLost' | 'top' | 'tank' | 'hurt' | 'close' | 'dead' | 'full' | 'part' | 'none' | 'find' | 'itemGood' | 'itemIdle'
+export type EndTopic = 'bossEasy' | 'bossHard' | 'bossLost' | 'top' | 'tank' | 'hurt' | 'close' | 'full' | 'part' | 'none' | 'find' | 'itemGood' | 'itemIdle'
   | 'checkPass' | 'checkFail' | 'win' | 'costly' | 'fail' | 'retreat' | 'home';
 export interface EndTalk { topic: EndTopic; about: string; words: string } // about: the merc the fact is about ('' none); words: the topic for the AI
 /** a topic's stock lines: `self` said by the merc it is about, `mate` by another ({n} their first name) */
@@ -122,7 +121,6 @@ const END_LINES: Record<EndTopic, { self?: readonly string[]; mate?: readonly st
     mate: ['Lean on me, {n}.', 'Get {n} to the healer.', '{n} needs rest, not a lecture.', 'Easy, {n}. Almost home.', "Hang on, {n}. We're close."] },
   close: { self: ['I nearly died back there.', 'My hands are still shaking.', 'Too close. Far too close.', "I thought that was the end of me.", 'I owe someone my life.'],
     mate: ['We nearly lost {n}.', '{n} was this close to the grave.', "Don't scare me like that, {n}.", '{n}, you look half dead.', 'Keep {n} out of the front for a while.'] },
-  dead: { mate: ["{n} isn't coming home.", "I keep waiting for {n}'s voice.", "We'll drink for {n} tonight.", '{n} deserved better.', 'Somebody tell me {n} is fine.'] },
   full: { self: ['Heavy purse this time.', 'Every coin they promised.', "Now that's a payday.", 'Good haul. I am buying.', 'The client paid in full.'] },
   part: { self: ['Only part of the pay.', 'Lighter purse than promised.', 'Could have earned more.', 'Half a payday is still a payday.', 'We left coin on the table.'] },
   none: { self: ['Not a coin to show for it.', 'All that for nothing.', 'No pay this time.', 'Empty purse, sore feet.', "We'll earn it next time."] },
@@ -144,15 +142,15 @@ const PURSE = new Set<EndTopic>(['full', 'part', 'none']);
 /** D-1072: what each merc alive at the end talks about on the Reward screen (from the run as foreseen, which is the real run, D-0730). */
 export function endTalk(s: GameState, run: Run): Record<string, EndTalk> {
   const f = run.foreseen, nodes = f?.nodes ?? run.facts ?? [], result = f?.result ?? run.result ?? 'win';
-  const downs = nodes.flatMap(n => n.down ?? []), dead = new Set(downs.filter(d => d.dead).map(d => d.unit));
-  const alive = run.squad.filter(id => !dead.has(id) && !run.deaths.includes(id) && findMerc(s, id));
+  const downs = nodes.flatMap(n => n.down ?? []);
+  const alive = run.squad.filter(id => findMerc(s, id));
   const name = (id: string): string => callName(s, run.squad, id);
   const most = (xs: string[]): string => { const c: Record<string, number> = {}; for (const x of xs) c[x] = (c[x] ?? 0) + 1; return Object.entries(c).sort((a, b) => b[1] - a[1])[0]?.[0] ?? ''; };
   const fights = nodes.filter(n => n.kind === 'fight'), bossFight = fights.find(n => { const q = run.quest.nodes[n.index]; return q?.kind === 'fight' && q.boss; });
   const killer = bossFight?.killer ?? '', bossHard = !!bossFight && (!!bossFight.down?.length || !!bossFight.close || !!bossFight.slow);
   const top = most(fights.flatMap(n => (n.top ? [n.top.unit] : []))), tank = most(fights.flatMap(n => (n.tank ? [n.tank] : [])));
-  const close = fights.flatMap(n => (n.close ? [n.close.unit] : [])).find(u => !dead.has(u)) ?? '';
-  const hurt = [...new Set(downs.filter(d => !d.dead).map(d => d.unit))].filter(u => !dead.has(u));
+  const close = fights.flatMap(n => (n.close ? [n.close.unit] : []))[0] ?? '';
+  const hurt = [...new Set(downs.map(d => d.unit))];
   const injury = (u: string): string => downs.filter(d => d.unit === u).map(d => d.injury.toLowerCase()).find(Boolean) ?? 'a wound';
   const checks = nodes.filter(n => n.kind === 'check' && n.actor), gold = f?.gold ?? (run.banked.gold > 0 ? 'part' : 'none'), finds = f?.finds ?? [];
   const item = (u: string): { name: string; good: boolean } | null => {
@@ -161,7 +159,7 @@ export function endTalk(s: GameState, run: Run): Record<string, EndTalk> {
     const a = answers(s, run.quest, d, u);
     return { name: d.name, good: !!run.spent?.[u] || nodes.some(n => n.items?.some(x => x.unit === u)) || a.counters.length + a.helps.length > 0 };
   };
-  const end: EndTopic = result === 'win' ? (dead.size || hurt.length ? 'costly' : 'win') : result === 'retreat' ? 'retreat' : 'fail';
+  const end: EndTopic = result === 'win' ? (hurt.length ? 'costly' : 'win') : result === 'retreat' ? 'retreat' : 'fail';
   const how: Record<string, string> = { win: 'how the quest went', costly: 'winning at a cost', fail: 'how the quest went wrong', retreat: 'pulling back alive' };
   // every topic the run offers: [topic, about, words for the model]
   const all: [EndTopic, string, string][] = [
@@ -171,7 +169,6 @@ export function endTalk(s: GameState, run: Run): Record<string, EndTalk> {
     ...(tank && tank !== top ? [['tank', tank, `${name(tank)} taking the most hits`] as [EndTopic, string, string]] : []),
     ...hurt.map((u): [EndTopic, string, string] => ['hurt', u, `${name(u)}'s injury (${injury(u)})`]),
     ...(close && !hurt.includes(close) ? [['close', close, `${name(close)} nearly dying`] as [EndTopic, string, string]] : []),
-    ...[...dead].map((u): [EndTopic, string, string] => ['dead', u, `losing ${name(u)}`]),
     [gold, '', gold === 'full' ? 'bringing home the full purse' : gold === 'part' ? 'bringing home only part of the purse' : 'coming home with no gold'],
     ...(finds.length ? [['find', '', `what they found: ${finds.join(', ')}`] as [EndTopic, string, string]] : []),
     ...checks.map((n): [EndTopic, string, string] => [n.passed ? 'checkPass' : 'checkFail', n.actor!, `${name(n.actor!)} ${n.passed ? 'pulling off' : 'failing'} the ${n.skill ?? ''} check on the way`.replace('  ', ' ')]),
@@ -201,7 +198,7 @@ export const asForeseen = (run: Run): boolean => !!run.foreseen && run.result ==
 /** A merc's Reward comment: the departure call's end line when the run ended as foreseen, else the stock line for its topic (D-1072);
  *  none for a merc who died or a run still going. Flavor only (D-0467). */
 export function rewardComment(s: GameState, run: Run, unit: string): string | null {
-  if (!run.result || run.deaths.includes(unit) || !run.squad.includes(unit)) return null;
+  if (!run.result || !run.squad.includes(unit)) return null;
   const c = run.comments?.[unit], fore = asForeseen(run);
   if (fore && c?.end) return c.end;
   const talk = endTalk(s, run), used = new Set<string>();
@@ -391,7 +388,7 @@ export function bark(s: GameState, m: Merc | undefined, on: BarkOn, ev: GameEven
 
 /** Say a node's bubbles in order; a dead speaker is replaced by a living squadmate, never a corpse; a merc speaks once a moment. */
 function say(s: GameState, run: Run, index: number, moment: 'intro' | 'before' | 'after', lines: SpeechLine[], ev: GameEvent[], actor = ''): void {
-  const alive = run.squad.filter(id => !run.deaths.includes(id) && findMerc(s, id));
+  const alive = run.squad.filter(id => findMerc(s, id));
   if (!alive.length) return;
   const limit = moment === 'before' || alive.length === 1 ? 1 : P.ai.dialogueReplies, used = new Set<string>();
   for (const line of lines.slice(0, limit)) {

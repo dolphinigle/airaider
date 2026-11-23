@@ -62,7 +62,7 @@ export function factWords(s: GameState, f: NodeFacts, boss: string): string {
     return `${n(f.actor ?? '')} tried it and ${f.passed ? (f.prize ? 'pulled it off: the prize is theirs' : 'pulled it off: the squad got through') : f.ends ? 'failed: the quest is over' : f.prize ? 'failed: the prize is lost, the quest goes on' : 'failed: the squad got hurt, the quest goes on'}${items.map(x => `; ${x}`).join('')}.`;
   }
   const out: string[] = [f.outcome === 'win' ? 'won' : f.outcome === 'wipe' ? 'lost: the whole squad went down' : f.outcome === 'stall' ? 'dragged on too long: the squad pulled back' : 'cut short: the squad pulled back'];
-  for (const d of f.down ?? []) out.push(d.dead ? `${n(d.unit)} went down and died` : `${n(d.unit)} went down (injury: ${d.injury.toLowerCase() || 'hurt'})`);
+  for (const d of f.down ?? []) out.push(`${n(d.unit)} went down (injury: ${d.injury.toLowerCase() || 'hurt'})`);
   if (f.killer) out.push(`${n(f.killer)} landed the killing blow on the boss, ${boss}`);
   out.push(...items);
   if (f.top) out.push(`${n(f.top.unit)} dealt ${f.top.share >= 0.6 ? 'most of the' : 'the most'} damage`);
@@ -78,8 +78,8 @@ export function endWords(s: GameState, run: Run): string {
   const f = run.foreseen!, last = f.nodes.at(-1), n = (id: string): string => first(s, id);
   const where = last ? `n${last.index + 1}` : 'the start';
   const how = f.result === 'win' ? 'the quest was done' : f.result === 'failed' ? `the quest failed at ${where}` : f.result === 'wipe' ? `the squad was beaten at ${where}` : `the squad pulled back at ${where}`;
-  const downs = f.nodes.flatMap(x => x.down ?? []), dead = downs.filter(d => d.dead).map(d => n(d.unit));
-  const hurt = [...new Set(downs.filter(d => !d.dead).map(d => d.unit))].filter(u => !dead.includes(n(u))).map(u => `${n(u)} (injury: ${downs.filter(d => d.unit === u).map(d => d.injury.toLowerCase()).join(', ')})`);
+  const downs = f.nodes.flatMap(x => x.down ?? []);
+  const hurt = [...new Set(downs.map(d => d.unit))].map(u => `${n(u)} (injury: ${downs.filter(d => d.unit === u).map(d => d.injury.toLowerCase()).join(', ')})`);
   const gold = f.gold === 'full' ? 'the full purse' : f.gold === 'part' ? 'part of the purse' : 'no gold';
-  return [`End: ${how}`, ...(dead.length ? [`dead: ${dead.join(', ')}`] : []), ...(hurt.length ? [`came home hurt: ${hurt.join(', ')}`] : []), `brought home ${gold}${f.finds.length ? ` and ${f.finds.join(', ')}` : ''}`].join('; ') + '.';
+  return [`End: ${how}`, ...(hurt.length ? [`came home hurt: ${hurt.join(', ')}`] : []), `brought home ${gold}${f.finds.length ? ` and ${f.finds.join(', ')}` : ''}`].join('; ') + '.';
 }

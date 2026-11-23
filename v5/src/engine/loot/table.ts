@@ -5,6 +5,7 @@
 
 import { P } from '../params';
 import type { Item, ItemForm, ItemKind } from '../types';
+import { INJURY_STARS, injuryFee } from '../roster/injury';
 
 /** D-0974, D-0975: the thirteen rarity tiers, Common (0) to Mythic++ (12); a whole word sits at an even place, its "+" tier after it. */
 export const RARITY = ['Common', 'Common+', 'Uncommon', 'Uncommon+', 'Rare', 'Rare+', 'Epic', 'Epic+', 'Legendary', 'Legendary+', 'Mythic', 'Mythic+', 'Mythic++'] as const;
@@ -107,16 +108,17 @@ export function itemLevel(it: Item): number {
 }
 /** The stars an item family comes in (whole and half, D-1098 point 25), lowest first. */
 export function itemStars(kind: ItemKind, form?: ItemForm): number[] {
+  if (kind === 'heal') return [...INJURY_STARS]; // D-1112: a potion of each injury star
   const row = P.loot.itemLevel[familyKey({ kind, form })];
   if (!row) return [1];
   const ks = Object.keys(row).map(Number), lo = Math.min(...ks), hi = Math.max(...ks), out: number[] = [];
   for (let x = lo; x <= hi + 1e-9; x += 0.5) out.push(x);
   return out;
 }
-/** D-1097 points 8, 15: an item's gold value: the easy quest's whole reward at its level; a Skill XP item's x its form's P.loot.skillXpScale
+/** D-1097 points 8, 15: an item's gold value: the easy quest's whole reward at its level (D-1112: a healing potion's, its star's injury fee); a Skill XP item's x its form's P.loot.skillXpScale
  *  (D-1100 point 29: a form's 4★ is a nightmare quest's mean loot part at Lv 19; derived on paper); D-1100 point 25: a 1★ Random or
  *  Specific Skill XP item's x P.loot.skillXpOneStar (half). */
-export const itemValue = (it: Item): number => (it.kind === 'skillXp' ? Math.round(easyReward(itemLevel(it)) * (P.loot.skillXpScale[it.form ?? ''] ?? 5) * (oneStarHalf(it) ? P.loot.skillXpOneStar : 1)) : easyReward(itemLevel(it))); // whole gold (and XP)
+export const itemValue = (it: Item): number => (it.kind === 'heal' ? injuryFee(it.star ?? 1) : it.kind === 'skillXp' ? Math.round(easyReward(itemLevel(it)) * (P.loot.skillXpScale[it.form ?? ''] ?? 5) * (oneStarHalf(it) ? P.loot.skillXpOneStar : 1)) : easyReward(itemLevel(it))); // whole gold (and XP)
 const oneStarHalf = (it: Item): boolean => (it.form === 'random' || it.form === 'specific') && (it.star ?? 1) === 1;
 /** D-1094 point 32: a recruit or captive ticket's value by its star: base + perStar x (star - 1), rounded. */
 export const unitTicketValue = (star: number): number => Math.round(P.loot.ticketValue.base + P.loot.ticketValue.perStar * (star - 1));

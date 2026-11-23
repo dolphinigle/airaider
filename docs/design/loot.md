@@ -38,7 +38,7 @@ Each row is one self-contained loot type (no gold row: gold is its own tier, D-1
 | Skill XP | random Uncommon, Uncommon+; specific Uncommon+, Rare; generic Rare, Rare+ (D-1097 point 33, point 28) | the highest star that fits | 1.0 | 1 | always |
 | Raise a skill | by star, 2½★ to 5★ (D-0972's rarities) | one item at that star | 1.0 | 1 | always |
 | Add a skill | by star (D-0972's) | one item | 1.0 | 1 | always |
-| Healing potion | one injury Rare, Rare+; all Epic, Epic+ | one potion | 1.0 | 1 | always |
+| Healing potion | 1★ Common+, 1½★ Uncommon … 5★ Legendary+ (a recruit ticket's rarity; D-1112) | one potion | 1.0 | 1 | always |
 | Attribute trade, Reroll an attack, Annul a skill (a row each) | Epic, Epic+ | one item | 1.0 | 1 | always |
 | Lootbox | its star + half a tier: 1★ Common+ to 5★ Legendary+ (point 23) | all the budget left is its worth; ends | 0.9 | 1 | always |
 

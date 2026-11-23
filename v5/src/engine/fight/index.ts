@@ -10,7 +10,7 @@ import { P, workW } from '../params';
 import { seedRng, type RngState } from '../rng';
 import { ABILITY_WORDS, BATTLE_ITEM, CLASS_RULE, PASSIVE_MODS, isPassive, SKINNED, TOUCHED, typeLabel, type BattleItemDef, type BattleMod, type BattleSkill, type DamageType } from '../data';
 import type { FightEstimate, FightInput, FightMerc, Foe, GameState, Merc, Quest, QuestEstimate, Sims } from '../types';
-import { abilityLevel, attackOf, bestSkill, hasTrait, maxHp, styleOf, workingLevel } from '../roster';
+import { abilityLevel, attackOf, bestSkill, dealtStar, hasTrait, injuryFee, injuryStarText, maxHp, styleOf, workingLevel } from '../roster';
 import { startHpShare } from '../events/read';
 import { abilityCd, abilityOf, MERC_USER, partsOf, ruleOf } from './abilities';
 import { dealLine, defaultFoeName, effectiveness } from './foes';
@@ -324,7 +324,7 @@ export function startHp(s: GameState, m: Merc, item?: string): number {
  */
 export function quickQuest(s: GameState, q: Quest, squad: string[]): QuestEstimate {
   const ms = squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m);
-  if (!ms.length) return { win: 0, fights: [], downs: 0, hurt: 0, dies: 0, note: 'no squad' };
+  if (!ms.length) return { win: 0, fights: [], downs: 0, hurt: 0, note: 'no squad' };
   const hp: Record<string, number> = Object.fromEntries(ms.map(m => [m.id, startHp(s, m)]));
   const fights: FightEstimate[] = [];
   let win = 1, downs = 0;
@@ -343,7 +343,7 @@ export function quickQuest(s: GameState, q: Quest, squad: string[]): QuestEstima
     for (const m of ms) hp[m.id] = Math.min(maxHp(m), hp[m.id]! + P.fight.healAfterFight * maxHp(m)); // D-0324: the heal after each fight
   });
   const w = Math.round(win * 100) / 100;
-  return { win: w, fights, downs, hurt: Math.min(1, downs), dies: 0, note: `${Math.round(w * 100)}% to clear ${fights.length} fights${downs ? `, about ${downs} ${downs === 1 ? 'injury' : 'injuries'} on the way` : ''}` };
+  return { win: w, fights, downs, hurt: Math.min(1, downs), note: `${Math.round(w * 100)}% to clear ${fights.length} fights${downs ? `, about ${downs} ${downs === 1 ? 'injury' : 'injuries'} on the way` : ''}` };
 }
 
 // ------------------------------------------------------------ the shown odds: the real fight, played out (E-0043 round 8a)
@@ -363,8 +363,7 @@ const ODDS = new Map<string, QuestEstimate>();
 
 /**
  * The odds of a run from fight node `from` on (combat.md Open details "Estimate", E-0043 r8a): the real fight (runFight)
- * played out P.fight.oddsRuns times with HP carried, the downed back at 1 HP with an injury (the 4th kills: that merc leaves
- * the line), D-0324's heal after each won fight, a lost or stalled fight ending the run. Checks are left out (the board shows
+ * played out P.fight.oddsRuns times with HP carried, the downed back at 1 HP with an injury (no death, D-1112), D-0324's heal after each won fight, a lost or stalled fight ending the run. Checks are left out (the board shows
  * the gate odds beside these). The rng is local, seeded from the quest and node, never s.rng; the same seeds for every squad,
  * so squads compare on the same luck. Memoized on everything it reads, so a UI may call it every render.
  */
@@ -373,19 +372,19 @@ function playOut(s: GameState, q: Quest, ms: Merc[], hp0: Record<string, number>
   // D-0977: each merc's line entry with its item counted (R99: fightInput passes the whole pack); `spent` its once-a-quest item used already
   const line0 = fightLine(s, ms, Object.fromEntries(ms.map(m => [m.id, 1])), items, spent0), base = Object.fromEntries(line0.map(f => [f.id, f]));
   const soft = softens(q, items), fightsN = q.nodes.filter(n => n.kind === 'fight').length;
-  const key = JSON.stringify([q.id, q.level, q.size, q.difficulty, q.mods, q.stars, q.weak, q.resist, q.elite, soft, items ?? null, q.nodes, q.bossName, q.foeMult, q.foeExtra, from, runs, ms.map(m => [base[m.id], hp0[m.id], m.injuries.length]),
-    q.foeType, q.foeNames, P.fight, P.foes, P.items, P.roster.maxInjuries]);
+  const key = JSON.stringify([q.id, q.level, q.size, q.difficulty, q.mods, q.stars, q.weak, q.resist, q.elite, soft, items ?? null, q.nodes, q.bossName, q.foeMult, q.foeExtra, from, runs, ms.map(m => [base[m.id], hp0[m.id]]),
+    q.foeType, q.foeNames, P.fight, P.foes, P.items, P.roster.injuryFee, P.roster.injuryCapShare, q.budget]);
   const hit = ODDS.get(key);
   if (hit) return hit;
   const F = P.fight, foes = nodes.map(i => makeFoes(q, i));
   const per = nodes.map(() => ({ reached: 0, won: 0, stalls: 0, seconds: 0, lost: 0, quick: null as FightEstimate | null }));
   const seed0 = [...`${q.id}:${from}`].reduce((h, c) => (Math.imul(h, 31) + c.charCodeAt(0)) >>> 0, 17);
-  let done = 0, wins = 0, downs = 0, hurt = 0, dies = 0;
+  let done = 0, wins = 0, downs = 0, hurt = 0;
   for (let k = 0; k < runs && ms.length && nodes.length; k++) {
     if (k === Math.min(F.oddsFirstRuns, Math.ceil(runs / 2)) && (wins === 0 || wins === k)) break; // every run so far won, or every one lost: settled
     const rng = seedRng((seed0 + Math.imul(k + 1, 0x9e3779b9)) >>> 0);
-    const hp = { ...hp0 }, inj: Record<string, number> = Object.fromEntries(ms.map(m => [m.id, m.injuries.length])), spent: Record<string, boolean> = { ...spent0 };
-    let line = ms, cleared = true, d = 0, died = false;
+    const hp = { ...hp0 }, spent: Record<string, boolean> = { ...spent0 }, line = ms;
+    let cleared = true, d = 0;
     for (let j = 0; j < nodes.length && cleared; j++) {
       const pj = per[j]!;
       pj.reached++;
@@ -399,15 +398,13 @@ function playOut(s: GameState, q: Quest, ms: Merc[], hp0: Record<string, number>
         pj.lost += hp[x.id]! - (x.downed ? 0 : x.hp);
         hp[x.id] = x.downed ? 1 : x.hp; // D-0305: back at 1 HP in the next fight
         if (x.spent) spent[x.id] = true;
-        if (!x.downed) continue;
-        d++;
-        if (++inj[x.id]! > P.roster.maxInjuries) { line = line.filter(m => m.id !== x.id); died = true; } // D-0305: the 4th injury kills
+        if (x.downed) d++;
       }
       if (!r.won) { cleared = false; if (r.outcome === 'stall') pj.stalls++; break; }
       pj.won++;
       for (const m of line) { const mx = questMaxHp(m, items?.[m.id]); hp[m.id] = Math.min(mx, hp[m.id]! + Math.round(healShare(items?.[m.id], fightsN, j < nodes.length - 1) * mx)); } // D-0324; D-0983: the Bandages, the Padded jack
     }
-    done++; wins += cleared ? 1 : 0; downs += d; hurt += d ? 1 : 0; dies += died ? 1 : 0;
+    done++; wins += cleared ? 1 : 0; downs += d; hurt += d ? 1 : 0;
   }
   // a run count's last half-run: never a flat 0% or 100% from a finite sample
   const share = (x: number, n: number): number => (n ? (x + 0.5) / (n + 1) : 0);
@@ -418,13 +415,12 @@ function playOut(s: GameState, q: Quest, ms: Merc[], hp0: Record<string, number>
     return { power: q0?.power ?? 0, foePower: q0?.foePower ?? 0, ratio: q0?.ratio ?? 0, win: Math.round(win * 100) / 100, seconds: p.reached ? Math.round((p.seconds / p.reached) * 10) / 10 : 0, hpLost: p.reached ? Math.round(p.lost / p.reached) : 0, note, sims: { won: p.won, of: p.reached } };
   });
   const win = Math.round(share(wins, done) * 100) / 100, n = Math.max(1, done);
-  const mean = downs / n, hurtP = hurt / n, diesP = dies / n;
+  const mean = downs / n, hurtP = hurt / n, star = dealtStar(q);
   // E-0042: runs shown at 84–96% wiped with 4–5 injuries; the odds say what a run costs once someone may go down
-  const cost = hurtP >= 0.05 ? `; someone goes down in ${pct(hurtP)} of runs (about ${Math.round(mean * 10) / 10} ${mean >= 0.95 && mean < 1.05 ? 'injury' : 'injuries'} a run)` : '';
-  const death = diesP >= 0.01 ? `; a merc dies in ${pct(diesP)} of runs` : '';
+  const cost = hurtP >= 0.05 ? `; someone goes down in ${pct(hurtP)} of runs (about ${Math.round(mean * 10) / 10} ${mean >= 0.95 && mean < 1.05 ? 'injury' : 'injuries'} a run; a down: ${injuryStarText(star)}, ${injuryFee(star)} gold)` : '';
   const sims: Sims = { won: wins, of: done };
-  const out: QuestEstimate = { win: ms.length ? win : 0, fights, downs: Math.round(mean * 100) / 100, hurt: Math.round(hurtP * 100) / 100, dies: Math.round(diesP * 100) / 100,
-    note: !ms.length ? 'no squad' : `${oddsText({ win, sims })} to clear ${fights.length} ${fights.length === 1 ? 'fight' : 'fights'}${cost}${death}`, sims };
+  const out: QuestEstimate = { win: ms.length ? win : 0, fights, downs: Math.round(mean * 100) / 100, hurt: Math.round(hurtP * 100) / 100,
+    note: !ms.length ? 'no squad' : `${oddsText({ win, sims })} to clear ${fights.length} ${fights.length === 1 ? 'fight' : 'fights'}${cost}`, sims };
   if (ODDS.size > 500) ODDS.clear();
   ODDS.set(key, out);
   return out;
@@ -457,6 +453,6 @@ export function nextFight(s: GameState): { node: number; foes: Foe[]; estimate: 
 export function restOfRun(s: GameState): QuestEstimate | null {
   const run = s.quest.run, q = run?.quest;
   if (!run || !q || run.result || !q.nodes.some((n, i) => i >= run.at && n.kind === 'fight')) return null;
-  const ms = run.squad.filter(id => !run.deaths.includes(id)).map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m);
+  const ms = run.squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m);
   return playOut(s, q, ms, Object.fromEntries(ms.map(m => [m.id, run.hp[m.id] ?? 1])), run.at, P.fight.oddsRuns, run.items, run.spent);
 }

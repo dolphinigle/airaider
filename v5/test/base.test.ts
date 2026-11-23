@@ -9,7 +9,8 @@ import {
   noFed, prestigeFree, prestigeInUse, projectDims, recountPrestige, researchCost, runHomeWork, setMorale, toggleUnits, toggleWork, treeOf, unitWork,
 } from '../src/engine/base';
 import { BUILDINGS, GOODS, JOBS, LEDGER, RELIC_TYPES, RESEARCH } from '../src/engine/data';
-import { restockMarket, sellables } from '../src/engine/roster';
+import { injuryFee, newInjury, restockMarket, sellables } from '../src/engine/roster';
+import { healFee } from '../src/engine/base/week';
 import { clone } from '../src/engine/util';
 import { applyEff, buildingMods, entryEffs, relicMod } from '../src/engine/base/rules';
 import { toggleShown } from '../src/engine/base/wp';
@@ -631,28 +632,29 @@ describe('housing, relics, theme (B15–B17, B27)', () => {
   });
 });
 
-describe('the Infirmary: one injury a week for its fee (D-0671)', () => {
+describe('the Infirmary: one injury a week, the worst first, for its fee (D-0671, D-1112)', () => {
   const setup = (level: number, injuries: number, doctor: boolean) => {
     const s = rich(), [doc, pat] = s.roster.mercs;
     plain(doc!, { Doctor: 9 }); plain(pat!);
     pat!.level = level;
-    pat!.injuries = ['Fever', 'Black Eye', 'Bad Back'].slice(0, injuries).map(name => ({ name, attr: 'CON' as const, week: 1 }));
+    pat!.injuries = [newInjury('chest', 1, 1), newInjury('face', 2, 1), newInjury('arm', 1.5, 1)].slice(0, injuries);
     build(s, 'Infirmary'); openBeds(s.base.buildings.Infirmary!); // D-0799: the beds are an upgrade
     if (doctor) run(s, { t: 'assign', unit: doc!.id, building: 'Infirmary', job: 0 });
     run(s, { t: 'assign', unit: pat!.id, building: 'Infirmary', job: 1 });
-    return { s, pat: pat!, fee: Math.round(P.roster.healFee.base + level * P.roster.healFee.perLevel) };
+    return { s, pat: pat!, fee: healFee(pat!) };
   };
-  it('a Patient heals its oldest injury a week and pays the fee; two injuries take two weeks; a healed merc leaves the bed', () => {
+  it('a Patient heals its worst injury a week, whole, and pays its fee; two injuries take two weeks; a healed merc leaves the bed', () => {
     const { s, pat, fee } = setup(4, 2, true);
     s.gold = 1000;
+    expect(fee).toBe(injuryFee(2));
     const ev = week(s);
-    expect(ev.filter(e => e.t === 'injury' && e.healed).map(e => (e as { injury: string }).injury)).toEqual(['Fever']);
+    expect(ev.filter(e => e.t === 'injury' && e.healed).map(e => (e as { injury: string }).injury)).toEqual(['Split Lip 2★']);
     expect(s.gold).toBe(1000 - fee);
-    expect(pat.injuries.map(i => i.name)).toEqual(['Black Eye']);
+    expect(pat.injuries.map(i => i.name)).toEqual(['Bruised Ribs']);
     expect(s.base.buildings.Infirmary!.jobs[1]!.workers).toEqual([pat.id]);
     week(s);
     expect(pat.injuries).toEqual([]);
-    expect(s.gold).toBe(1000 - 2 * fee);
+    expect(s.gold).toBe(1000 - fee - injuryFee(1));
     expect(s.base.buildings.Infirmary!.jobs[1]!.workers).toEqual([]);
   });
   it('one injury a week even with three', () => {

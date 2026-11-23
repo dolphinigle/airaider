@@ -12,13 +12,13 @@ import { BATTLE_ITEM } from '../data';
 import { giveItem, itemLabel } from '../inventory';
 import { boxText, dropLabel, noteBox } from '../loot';
 import { answers, packAtDeparture, packCost } from './items';
-import { attrFrom10, effLevel, hasTrait, injure, maxHp, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
+import { attrFrom10, dealtStar, effLevel, hasTrait, injure, maxHp, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
 import { runAfterRequest, runRequest } from '../text';
 import { ensureDialogue, speakAfter, speakIntro, speakNode } from './dialogue';
 import { foreseeCopy } from './foresee';
 
-/** The squad's living mercs, in order (a dead merc has left the roster, D-0305). */
-export const living = (s: GameState, run: Run): Merc[] => run.squad.filter(id => !run.deaths.includes(id)).map(id => findMerc(s, id)).filter((m): m is Merc => !!m);
+/** The squad's mercs still on the roster, in order. */
+export const living = (s: GameState, run: Run): Merc[] => run.squad.map(id => findMerc(s, id)).filter((m): m is Merc => !!m);
 
 /** D-0298: squad CHA (+1% a point from 10, summed) and Temperate/Greedy adjust the quest's gold, on top of the budget. */
 export function goldMult(mercs: Merc[]): number {
@@ -53,7 +53,7 @@ export function startRun(s: GameState, ev: GameEvent[]): GameState {
   const items = packAtDeparture(s, quest, ev), upkeep = packCost(s, quest, items);
   s.quest.run = {
     quest: clone(quest) as Quest, squad, at: 0, hp: Object.fromEntries(squad.map(id => [id, startHp(s, findMerc(s, id)!, items[id])])), // D-0406: Dread Fog starts the squad at half HP
-    banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, deaths: [], skillUse: {}, log: [], result: null, paid: null, checks: [],
+    banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, skillUse: {}, log: [], result: null, paid: null, checks: [],
     ...(Object.keys(items).length ? { items, upkeep, spent: {}, soft: softens(quest, items), right: Object.entries(items).filter(([u, i]) => answers(s, quest, BATTLE_ITEM[i]!, u).counters.length).length } : {}),
   };
   const text = `The squad sets out: ${quest.title}.${Object.keys(items).length ? ` Packed: ${Object.entries(items).map(([u, i]) => `${findMerc(s, u)?.name ?? u} ${BATTLE_ITEM[i]?.name ?? i}`).join(', ')}.` : ''}`;
@@ -94,7 +94,7 @@ function bankDrop(s: GameState, run: Run, d: Drop | null, ev: GameEvent[]): void
 }
 
 /**
- * A fight node: HP carries; 0 HP = out, 1 injury, back at 1 HP next fight; the 4th injury kills (D-0305; roster's injure).
+ * A fight node: HP carries; 0 HP = out, one down (the quest's dealtStar, D-1112; roster's injure), back at 1 HP next fight; no death.
  */
 function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   const node = run.quest.nodes[idx]!, q = run.quest;
@@ -109,11 +109,9 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
     run.hp[m.id] = m.downed ? 1 : m.hp; // D-0305: back at 1 HP in the next fight
     if (m.spent) (run.spent ??= {})[m.id] = true; // a once-a-quest item used up
     if (!m.downed) continue;
-    const name = findMerc(s, m.id)?.name ?? m.id, from = ev.length, died = injure(s, m.id, ev);
-    const inj = ev.slice(from).find(e => e.t === 'injury');
-    if (inj && inj.t === 'injury') { (run.injuries[m.id] ??= []).push(inj.injury); run.log.push(`${name} goes down: ${inj.injury}.`); }
-    if (died) { run.deaths.push(m.id); run.log.push(`${name} dies of the 4th injury.`); }
-    facts.down!.push({ unit: m.id, injury: inj?.t === 'injury' ? inj.injury : '', dead: died });
+    const name = findMerc(s, m.id)?.name ?? m.id, inj = injure(s, m.id, dealtStar(q), ev);
+    if (inj) { (run.injuries[m.id] ??= []).push(inj); run.log.push(`${name} goes down: ${inj}.`); }
+    facts.down!.push({ unit: m.id, injury: inj });
   }
   const fired = itemsFired(res, run.items);
   if (fired.length) facts.items = fired;

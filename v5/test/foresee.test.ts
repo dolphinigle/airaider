@@ -48,7 +48,7 @@ describe('D-0599 stock lines keyed by the facts (AI off)', () => {
   const fight = (x: Partial<NodeFacts>): NodeFacts => ({ index: 0, kind: 'fight', outcome: 'win', down: [], ...x });
 
   it('a merc who went down: a squadmate speaks to them by name, then they answer; the same on a replay', () => {
-    const f = fight({ down: [{ unit: b, injury: 'Broken Arm', dead: false }], top: { unit: a, share: 0.4 } });
+    const f = fight({ down: [{ unit: b, injury: 'Broken Arm' }], top: { unit: a, share: 0.4 } });
     const lines = stockAfter(s, run, f);
     expect(lines).toHaveLength(2);
     expect(lines[0]!.speaker).not.toBe(b);
@@ -62,7 +62,7 @@ describe('D-0599 stock lines keyed by the facts (AI off)', () => {
     expect(lines[0]!.speaker).not.toBe(c);
     expect(lines[0]!.text).toContain(first(c));
     const solo = { ...clone(run), squad: [a] };
-    const one = stockAfter(s, solo, fight({ down: [{ unit: a, injury: 'Cracked Rib', dead: false }] }));
+    const one = stockAfter(s, solo, fight({ down: [{ unit: a, injury: 'Cracked Rib' }] }));
     expect(one).toHaveLength(1);
     expect(one[0]!.speaker).toBe(a);
   });
@@ -80,7 +80,7 @@ describe('D-1072 the Reward comment talks about one thing the run did, dealt per
     const topics = new Set<string>();
     for (let seed = 1; seed <= 12; seed++) for (const [qi, size, up] of [[0, 3, 0], [1, 3, 3], [2, 3, 5]] as const) {
       const s = depart(seed, qi, size, up), run = s.quest.run!, talk = endTalk(s, run), ids = Object.keys(talk);
-      const alive = run.squad.filter(id => !run.foreseen!.nodes.some(n => n.down?.some(d => d.dead && d.unit === id)));
+      const alive = run.squad;
       expect(ids.sort()).toEqual([...alive].sort());
       const keys = ids.map(id => `${talk[id]!.topic}:${talk[id]!.about}`);
       expect(new Set(keys).size).toBe(keys.length);
@@ -165,7 +165,7 @@ describe('designer 2026-11-20: mercs comment on the battle items they packed, wh
     expect(ITEM_LINES).toContain(used[0]!.text);
     const bomb = stockAfter(s, run, fight({ items: [{ unit: b, item: 'bomb-physical' }] }));
     expect(bomb.some(l => l.speaker === b && ITEM_LINES.includes(l.text))).toBe(true);
-    const down = stockAfter(s, run, fight({ down: [{ unit: b, injury: 'Broken Arm', dead: false }], items: [{ unit: a, item: 'draught' }] }));
+    const down = stockAfter(s, run, fight({ down: [{ unit: b, injury: 'Broken Arm' }], items: [{ unit: a, item: 'draught' }] }));
     expect(ITEM_LINES).not.toContain(down[0]!.text);
     expect(JSON.stringify(s.rng)).toBe(rng);
     // the Map on its carrier's check, in words
@@ -178,7 +178,7 @@ describe('D-0599 the two run calls', () => {
   const find = (): GameState => {
     for (let seed = 1; seed <= 30; seed++) for (const up of [3, 5, 7]) {
       const s = depart(seed, 0, 3, up);
-      if (s.quest.run!.squad.length === 3 && s.quest.run!.foreseen!.nodes.some(n => n.down?.length && n.down.some(d => !d.dead))) return s;
+      if (s.quest.run!.squad.length === 3 && s.quest.run!.foreseen!.nodes.some(n => n.down?.length)) return s;
     }
     throw new Error('no three-merc run with a merc down');
   };
@@ -188,7 +188,7 @@ describe('D-0599 the two run calls', () => {
     const pb = promptFor(before), pa = promptFor(after);
     expect(`${pb.system}\n${pb.user}`).not.toMatch(/went down|won;|killing blow|End:|dealt the most/);
     expect(JSON.stringify(pb.schema)).not.toMatch(/"(win|pass|fail|after|end|retreat|reward)"/);
-    const downed = run.foreseen!.nodes.flatMap(n => n.down ?? []).find(d => !d.dead)!;
+    const downed = run.foreseen!.nodes.flatMap(n => n.down ?? [])[0]!;
     const name = callName(s, run.squad, downed.unit);
     expect(pa.user).toContain(`${name} went down (injury: ${downed.injury.toLowerCase()})`);
     expect(pa.user).toMatch(/^End: /m);
@@ -203,7 +203,7 @@ describe('D-0599 the two run calls', () => {
     applyAiText(s, { t: 'aiText', id: after.id, out }, []);
     const ev = playAll(s), said = ev.filter(e => e.t === 'speech' && e.moment === 'after');
     for (const i of after.speaking) expect(said.some(e => e.t === 'speech' && e.index === i && e.line === `Node ${'x'.repeat(i + 1)} done.`)).toBe(true);
-    for (const id of run.squad.filter(x => !run.deaths.includes(x))) expect(rewardComment(s, run, id)).toMatch(/^Home at last, /);
+    for (const id of run.squad) expect(rewardComment(s, run, id)).toMatch(/^Home at last, /);
     s.phase = 'run'; s.screen = { name: 'run' };
     expect(run.log.some(l => l.endsWith(`“Node ${'x'.repeat(after.speaking[0]! + 1)} done.”`))).toBe(true); // the text UI's log, in quotes
   });

@@ -21,7 +21,7 @@ const nightGame = (seed: number): GameState => { const s = openNightmare(newGame
 const facts = (q: Quest) => [q.id, q.difficulty, q.level, q.size, q.foeType, q.weak, q.resist, q.immune, q.mods, q.nodes, q.budget, q.stands];
 /** the run that just ended on `q`: `at` nodes played, the result */
 const ended = (q: Quest, result: Run['result'], at: number): Run => ({
-  quest: clone(q), squad: [], at, hp: {}, banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, deaths: [], skillUse: {}, log: [], result, paid: null, checks: [],
+  quest: clone(q), squad: [], at, hp: {}, banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, skillUse: {}, log: [], result, paid: null, checks: [],
 });
 
 describe('D-0804, D-0991: the weekly board and the War Room\'s Medium and Hard quests upgrades', () => {

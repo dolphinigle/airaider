@@ -11,7 +11,7 @@ import { P } from '../params';
 import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../types';
 import { err, findMerc, idNum, tally } from '../util';
 import { power, restOfRun } from '../fight';
-import { buyWare, captiveMarketTicket, lookFor, isLocked, effLevelText, innSeek, innTicket, ticketShown, maxHp, pensOpen, newTicket, prepareUnit, restockMarket, sellables, sellThing, wareOffer } from '../roster';
+import { buyWare, dealtStar, downText, captiveMarketTicket, lookFor, isLocked, effLevelText, innSeek, innTicket, ticketShown, maxHp, pensOpen, newTicket, prepareUnit, restockMarket, sellables, sellThing, wareOffer } from '../roster';
 import { CAPTIVE_MARKET, awayCost, buildingOutput, resting } from '../base';
 import { starText } from '../text';
 import { eventMarket, merchantStall, quietRoad } from '../events/read';
@@ -69,7 +69,7 @@ export function gateChance(s: GameState, quest: Quest, squad: string[]): number 
 export function restClear(s: GameState, rest: QuestEstimate | null = restOfRun(s)): { check: ReturnType<typeof checkPreview>[number] | null; gate: number; clear: number | null; rest: QuestEstimate | null } {
   const run = s.quest.run;
   if (!run || run.result) return { check: null, gate: 1, clear: null, rest: null };
-  const preview = checkPreview(s, run.quest, run.squad.filter(id => !run.deaths.includes(id)));
+  const preview = checkPreview(s, run.quest, run.squad);
   const at = run.quest.nodes.flatMap((n, i) => (n.kind === 'check' ? [i] : [])); // each preview entry's node index
   const check = run.quest.nodes[run.at]?.kind === 'check' ? preview[at.indexOf(run.at)] ?? null : null;
   const gate = preview.filter((c, k) => at[k]! > run.at && c.failsQuest).reduce((p, c) => p * c.chance, 1);
@@ -83,8 +83,7 @@ export function newQuestState(): QuestState {
 const mercNo = (s: GameState, id: string): number => s.roster.mercs.findIndex(m => m.id === id) + 1;
 /** Mercs free to go (D-0299: thralls never quest; D-0308: a merc with no battle skill may go, for checks). */
 const goers = (s: GameState) => s.roster.mercs.filter(m => !isLoaned(s, m.id) && !isLocked(s, m.id)); // a merc on a Merc loan (D-0405) is away already; D-0859: a locked Warden stays home
-/** Auto-pick's order (fillSquad, shownSquad): Patients last (playtest round 6: Fill sent a merc one injury from death off its
- *  Infirmary bed), then the strongest by Power, then the fewest injuries. */
+/** Auto-pick's order (fillSquad, shownSquad): Patients last (playtest round 6: Fill sent a hurt merc off its Infirmary bed), then the strongest by Power, then the fewest injuries. */
 const autoOrder = (s: GameState, ms: GameState['roster']['mercs']) => {
   const rest = (id: string): number => (resting(s, id) ? 1 : 0);
   return [...ms].sort((a, b) => rest(a.id) - rest(b.id) || power(s, b) - power(s, a) || a.injuries.length - b.injuries.length);
@@ -98,17 +97,14 @@ export function questChoices(s: GameState): Choice[] {
     const plan = q.plan, sel = q.board.find(x => x.id === plan.quest);
     if (sel && plan.squad.length === sel.size) {
       const mult = goldMult(plan.squad.map(id => findMerc(s, id)!).filter(Boolean));
-      // D-0305: the injury past the cap kills; say so where the squad is sent (playtest round 6: the odds line never did)
-      const brink = plan.squad.map(id => findMerc(s, id)).filter(m => m && m.injuries.length >= P.roster.maxInjuries).map(m => m!.name);
       // E-0043 r8b: and what the squad leaves unserved at home (their slots idle, D-0320), so Morale and Prestige move in steps
       // the player chose (E-0042: fighters holding need Jobs swung Morale 4–9 points a week)
       const away = awayCost(s, plan.squad);
       const notes = [
-        ...(brink.length ? [`the next injury kills: ${brink.join(', ')}`] : []),
         ...away.needs.map(n => n.text),
         ...(away.prestige ? [`Prestige held −${away.prestige} next week`] : []),
       ];
-      out.push({ id: 'ok', label: `Send ${plan.squad.map(id => findMerc(s, id)?.name).join(', ')} on ${sel.title}, then go to the base${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'confirmPlan' }, preview: { goldMult: mult, gold: Math.round(questGold(sel) * mult), brink, away } });
+      out.push({ id: 'ok', label: `Send ${plan.squad.map(id => findMerc(s, id)?.name).join(', ')} on ${sel.title}, then go to the base${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'confirmPlan' }, preview: { goldMult: mult, gold: Math.round(questGold(sel) * mult), away } });
     }
     if (sel && plan.squad.length < sel.size && goers(s).length >= sel.size) out.push({ id: 'fill', label: 'Fill the squad', group: 'squad', cmd: { t: 'fillSquad' } });
     q.board.forEach((x, i) => {
@@ -121,7 +117,7 @@ export function questChoices(s: GameState): Choice[] {
           out.push({ id: `x${n}`, label: `Remove ${m.name}`, group: 'squad', cmd: { t: 'squad', unit: m.id, op: 'remove' } });
           if (at > 0) out.push({ id: `u${n}`, label: `Move ${m.name} up to ${at}`, group: 'squad', cmd: { t: 'squad', unit: m.id, op: 'up' } });
         } else if (plan.squad.length < sel.size) {
-          out.push({ id: `a${n}`, label: `Add ${m.name} (Power ${power(s, m)}, HP ${m.hp}/${maxHp(m)}, injuries ${m.injuries.length}/${P.roster.maxInjuries})`, group: 'squad', cmd: { t: 'squad', unit: m.id, op: 'add' }, preview: { power: power(s, m), injuries: m.injuries.length, hp: m.hp, maxHp: maxHp(m) } });
+          out.push({ id: `a${n}`, label: `Add ${m.name} (Power ${power(s, m)}, HP ${m.hp}/${maxHp(m)}, injuries ${m.injuries.length}/${P.roster.maxInjuries}; a down: ${downText(m, dealtStar(sel))})`, group: 'squad', cmd: { t: 'squad', unit: m.id, op: 'add' }, preview: { power: power(s, m), injuries: m.injuries.length, hp: m.hp, maxHp: maxHp(m) } });
         }
       }
       out.push(...itemChoices(s, sel)); // D-0993: each squad merc's battle item, picked on the quest screen

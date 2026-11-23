@@ -80,7 +80,7 @@ describe('D-0799 item 3: the Infirmary heals only with its Patient beds upgrade'
     expect(inf.jobs[k]!.slots).toBe(0);
     expect(activeSlots(activeNodes(s, inf), k, 'Infirmary')).toBe(0);
     const m = s.roster.mercs[0]!;
-    m.injuries = [{ name: 'Fever', attr: 'CON', week: 1 }];
+    m.injuries = [{ kind: 'chest' as const, star: 1, name: 'Fever', attr: 'CON' as const, week: 1 }];
     expect(choices(on(s, 'Infirmary')).some(c => c.cmd.t === 'assign' && c.cmd.building === 'Infirmary' && c.cmd.job === k)).toBe(false);
     expect(buyOf(s, 'Infirmary', 'slot1')).toBeUndefined(); // the second bed: after the first
     const r = step(on(s, 'Infirmary'), buyOf(s, 'Infirmary', BEDS_NODE)!.cmd);

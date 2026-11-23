@@ -26,7 +26,7 @@ function mid(seed = 1, week = 40): GameState {
   ['Farm', 'Pasture', "Hunter's Lodge", 'Mine', 'Workshop', 'Tailor', 'Smithy', 'Alchemy Lab', 'Apothecary', 'Kitchen', 'Shrine', 'Laboratory',
     'Bathhouse', 'Mess Hall', 'Tavern', 'Laundry', 'Infirmary', 'Inn', 'Market'].forEach((b, i) => { s.base.buildings[b] = makeBuilding(b, 10 + i); });
   for (const b of Object.keys(s.base.buildings)) s.base.output[b] = 2;
-  s.roster.mercs[0]!.injuries.push({ name: 'Bruised', attr: 'CON', week: 1 });
+  s.roster.mercs[0]!.injuries.push({ kind: 'chest' as const, star: 1, name: 'Bruised', attr: 'CON' as const, week: 1 });
   s.events.keysDone = ['key.inn', 'key.market']; // D-0603: a mid-game base's key events fired long ago
   return s;
 }
@@ -390,7 +390,7 @@ describe('D-0406: Quest Danger and Quest Boon', () => {
     // banked: a won run pays 1.25 × its gold (the squad's own factor on top)
     const pay = (s: GameState): number => {
       const g0 = s.gold;
-      s.quest.run = { quest: s.quest.board[0]!, squad: [], at: 0, hp: {}, banked: { gold: 100, goods: {}, tickets: [] }, fightsWon: 1, injuries: {}, deaths: [], skillUse: {}, log: [], result: 'win', paid: null };
+      s.quest.run = { quest: s.quest.board[0]!, squad: [], at: 0, hp: {}, banked: { gold: 100, goods: {}, tickets: [] }, fightsWon: 1, injuries: {}, skillUse: {}, log: [], result: 'win', paid: null };
       bankRun(s, []);
       return s.gold - g0;
     };

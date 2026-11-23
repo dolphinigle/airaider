@@ -17,7 +17,7 @@
 import { memo, useEffect, useRef, useState, type ReactNode } from 'react';
 import type { FightHit, Foe, GameEvent, GameState, Merc, Run as RunT } from '../../engine/types';
 import { typeLabel } from '../../engine/data';
-import { P, attackOf, bestSkill, foeText, checkPreview, checkStakeText, dropWords, choices, improvisedText, itemLabel, maxHp, modLabel, nextFight, rarityColor, restClear, styleOf } from '../../engine/index';
+import { P, attackOf, bestSkill, downCostText, foeText, checkPreview, checkStakeText, dropWords, choices, improvisedText, itemLabel, maxHp, modLabel, nextFight, rarityColor, restClear, styleOf } from '../../engine/index';
 import { CLASS_IMG, KIND_ICON, PROPS, SKILL_ICON, boltTone, byId, cap, checkProp, foeCasts, foeFrames, foeImg, foeTypeImg, goodIcon, hasFoeArt, mercImg, pct, stillPose, tokenLabel, unitById, type Act, type Pose } from '../look';
 import { StarRow } from '../icons';
 import { Face, FoeSprite, HpBar, Sprite, Stars, preloadArt, preloadUnit } from '../ui';
@@ -69,7 +69,7 @@ const foeX = (j: number, n: number): number => (n <= 1 ? 72 : 58 + (j * 30) / (n
 
 function mercActors(s: GameState): Actor[] {
   const run = s.quest.run!;
-  return run.squad.filter(id => !run.deaths.includes(id)).map((id, i) => {
+  return run.squad.map((id, i) => {
     const m = s.roster.mercs.find(x => x.id === id);
     return { id, name: m?.name ?? id, side: 'merc' as const, hp: run.hp[id] ?? 0, max: m ? maxHp(m) : 1, pose: 'idle' as Pose, down: false, x: mercX(i), merc: m, tokens: [] };
   });
@@ -112,7 +112,7 @@ const Odds = memo(function Odds({ s }: { s: GameState }) {
   const head = ck ? `Next: ${SKILL_ICON[ck.skill] ?? ''} ${ck.place}, ${ck.skill} check ${pct(ck.chance)}` : `Clear the rest: ${pct(clear!)}`;
   const after = ck && clear != null ? `then clear the rest: ${pct(clear)}` : null;
   const gateLine = gateAfter < 1 ? `the checks ahead that end it pass ${pct(gateAfter)}` : null;
-  const risk = rest ? [rest.hurt >= 0.05 ? `someone goes down in ${pct(rest.hurt)} of runs` : null, rest.dies >= 0.01 ? `a merc dies in ${pct(rest.dies)} of runs` : null] : [];
+  const risk = rest ? [rest.hurt >= 0.05 ? `someone goes down in ${pct(rest.hurt)} of runs` : null, downCostText(run.quest)] : [];
   const from = rest?.sims?.of ? `${rest.fights.length} ${rest.fights.length === 1 ? 'fight' : 'fights'} left, from ${rest.sims.of} test runs` : null;
   return <span className="r-odds" data-testid="run-odds"><Ring size="sm" pct={odds * 100} tip={[head, ...lines, after, rest ? `win the fights ${pct(rest.win)}` : null, gateLine, from, ...risk]} /></span>;
 }); // memo: it changes only when a node has played out (view), not at every hit
@@ -122,7 +122,7 @@ const Odds = memo(function Odds({ s }: { s: GameState }) {
  * A node is failed when its check failed (run.checks) or the run ended on it lost: a fight lost, cut or stalled (fewer fights
  * won than played), or a check with no record that the run ended on (nobody left to try it). Each chip's tip: what the node is and pays. */
 const PathBar = memo(function PathBar({ s, run, at, ended }: { s: GameState; run: RunT; at: number; ended: boolean }) {
-  const q = run.quest, living = run.squad.filter(id => !run.deaths.includes(id));
+  const q = run.quest, living = run.squad;
   const preview = checkPreview(s, q, living), front = s.roster.mercs.find(m => m.id === living[0]);
   const played = ended ? run.at : at, here = ended ? Math.max(0, run.at - 1) : at;
   const fightsPlayed = q.nodes.slice(0, played).filter(n => n.kind === 'fight').length;
@@ -757,10 +757,6 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting }: ScreenProp
               </span>
             </div>
           );
-        })}
-        {run.deaths.map(id => {
-          const f = s.roster.fallen.find(x => x.id === id);
-          return <div key={id} className="r-pm dead" data-testid="run-party-merc"><Face name={f?.name ?? id} title={`${f?.name ?? id} died`} /><span className="r-pn">{(f?.name ?? id).split(' ')[0]}</span><span className="r-dead" {...tip(['Died'])}>☠</span></div>;
         })}
       </div>
       <Drawer open={logOpen} onClose={() => setLogOpen(false)} title="Log" icon="📜" testid="run-log">

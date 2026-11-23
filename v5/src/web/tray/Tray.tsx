@@ -12,7 +12,7 @@
 import { useMemo, useState, type KeyboardEvent as ReactKeyboardEvent, type MouseEvent as ReactMouseEvent } from 'react';
 import type { Choice, GameState, Merc, Quest } from '../../engine/types';
 import type { HungerLine, PlanRow } from '../../engine/index';
-import { NEED_GLYPH, RESOURCE_GLYPH, supported, buildingKey, effLevel, fightMerc, goodGlyph, levelSummary, matchups, maxHp, power, weekPlan } from '../../engine/index';
+import { NEED_GLYPH, RESOURCE_GLYPH, supported, buildingKey, effLevel, fightMerc, goodGlyph, injuryLabel, levelSummary, matchups, maxHp, power, weekPlan } from '../../engine/index';
 import { findChoice } from '../look';
 import { ChoiceBtn } from '../ui';
 import { Chip, PortraitCard, num, tip, useUnitCard } from '../kit';
@@ -100,7 +100,7 @@ function Card({ s, m, f, q, inSquad, sortKey }: { s: GameState; m: Merc; f: Card
   const what = d.mode?.kind === 'squad' ? (m.thrall ? 'Thralls do not go on quests' : inSquad ? 'click: take out of the squad' : 'click: add to the squad') : d.mode ? 'click, then a place; or drag' : 'click: the card';
   const state = [
     f.leaving ? `WILL LEAVE if ${f.leaving.need} is short this week` : null,
-    m.injuries.length ? `🩹 ${m.injuries.map(x => x.name).join(', ')}` : null,
+    m.injuries.length ? `🩹 ${m.injuries.map(injuryLabel).join(', ')}` : null,
     f.lv || f.ready ? '⤒ can level up' : f.blocked ? `🔒 level held by Morale (needs ${num(f.blocked.need)})` : null,
   ];
   // The designer: "when you sort by power, it should show the power. when you sort by level, it should show the level. etc": the

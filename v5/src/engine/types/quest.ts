@@ -93,7 +93,7 @@ export interface EncounterDialogue {
 
 /**
  * D-0599: what one node did, recorded as it played (Run.facts) and on the foreseeing copy (Run.foreseen): flavor's input only, no
- * rule reads it. Fights: the outcome; who went down (their injury, `dead` the 4th), who dealt the most damage (`top`, its share of
+ * rule reads it. Fights: the outcome; who went down (their injury), who dealt the most damage (`top`, its share of
  * the squad's) and took the most (`tank`); the survivor left lowest (`close`, its HP share, under P.ai.closeCall); `flawless` when
  * nobody went down or ended under P.ai.flawless; `slow` when the clock started; `killer` who struck the boss down. Checks: who
  * tried, whether it passed, whether the fail ended the quest. `items` (designer 2026-11-20: "mercs can comment on the battle items
@@ -104,7 +104,7 @@ export interface NodeFacts {
   index: number; kind: 'fight' | 'check';
   prize?: boolean;         // a check: the reward check (its prize won or lost), else a hazard
   outcome?: 'win' | 'wipe' | 'stall';
-  down?: { unit: string; injury: string; dead: boolean }[];
+  down?: { unit: string; injury: string }[];
   top?: { unit: string; share: number }; tank?: string; close?: { unit: string; share: number };
   flawless?: boolean; slow?: boolean; killer?: string;
   skill?: string; actor?: string; passed?: boolean; ends?: boolean;
@@ -142,7 +142,6 @@ export interface Run {
   banked: { gold: number; goods: Record<string, number>; tickets: Ticket[]; items?: Item[]; boxes?: Lootbox[] }; // items: a consumable won; boxes: the lootboxes opened on the way (their contents banked with the rest, D-1099)
   fightsWon: number;
   injuries: Record<string, string[]>; // injuries taken this run, by merc
-  deaths: string[];
   skillUse: Record<string, string[]>; // skills used per merc (skill XP, D-0298)
   log: string[];           // the run's lines (text UI log)
   result: RunResult | null;

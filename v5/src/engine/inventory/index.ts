@@ -15,9 +15,9 @@ import {
   isBattleSkill, raceLabel, type Attr, type BattleSkill, type SkillName,
 } from '../data';
 import type { Choice, GameEvent, GameState, InventoryCommand, InventoryState, Item, ItemTarget, Lean, Merc, Stack, Strength, Ticket } from '../types';
-import { err, hash, idNum, tally, tenths } from '../util';
+import { err, hash, idNum, signedTenths, tally, tenths } from '../util';
 import {
-  STAR_NUM, STRENGTH_WORD, attackOf, attrTenths, bestSkill, curveText, fightingSkill, gainSkillXp, improvisedAttack, leanText, maxHp, minStar, pickRace,
+  STAR_NUM, STRENGTH_WORD, injuryFee, injuryLabel, injuryTenths, attackOf, attrTenths, bestSkill, curveText, fightingSkill, gainSkillXp, improvisedAttack, leanText, maxHp, minStar, pickRace,
   rollBattleSkill, rollCurve, sortLeans, styleTrait, ticketShown, unitTicketStar, xpBar, syncLevel,
 } from '../roster';
 import { abilitiesRequest, ticketLine } from '../text';
@@ -44,8 +44,7 @@ const FAMILIES: Family[] = [
   { kind: 'skillXp', form: 'random' },
   { kind: 'skillXp', form: 'generic' },
   { kind: 'attrTrade' },
-  { kind: 'heal', form: 'one' },
-  { kind: 'heal', form: 'all' },
+  { kind: 'heal' },
   { kind: 'rerollAttack' },
   { kind: 'annul' },
 ];
@@ -59,7 +58,7 @@ export const rarityColor = (it: Item): string => RARITY_COLOR[itemTier(it)]!;
 // ------------------------------------------------------------ words (both UIs)
 
 const st = (x: number | undefined): string => (x == null ? '' : ` ${STAR_NUM(x)}`);
-/** A consumable's name: "Raise Cooking 3★", "Healing potion (one injury)". Never "ticket" (the player-facing word is Unknown). */
+/** A consumable's name: "Raise Cooking 3★", "Healing potion 3½★". Never "ticket" (the player-facing word is Unknown). */
 export function itemName(it: Item): string {
   switch (it.kind) {
     case 'raise': return it.form === 'generic' ? `Raise any skill${st(it.star)}`
@@ -67,7 +66,7 @@ export function itemName(it: Item): string {
     case 'addSkill': return it.form === 'volatile' ? `Volatile Add a skill${st(it.star)}` : `Add a ${it.form} skill${st(it.star)}`;
     case 'skillXp': return it.form === 'specific' ? `${it.skill} XP${st(it.star)}` : it.form === 'random' ? `Random skill XP${st(it.star)}` : `Skill XP, any skill${st(it.star)}`;
     case 'attrTrade': return 'Attribute trade';
-    case 'heal': return it.form === 'all' ? 'Greater healing potion (all injuries)' : 'Healing potion (one injury)';
+    case 'heal': return `Healing potion${st(it.star)}`;
     case 'rerollAttack': return 'Reroll an attack';
     case 'annul': return 'Annul a skill';
   }
@@ -87,7 +86,7 @@ export function itemText(it: Item): string {
       : `adds a random skill, ${STAR_NUM(Math.max(1.5, x))} or better, and removes a random other starred skill`;
     case 'skillXp': return `${xp} XP into ${it.form === 'specific' ? it.skill : it.form === 'random' ? 'a random held skill' : 'a skill you pick'} (past its star cap the XP is cut steeply); captives too`;
     case 'attrTrade': return '+1 to one attribute, −1 to another, leaning to even the unit out';
-    case 'heal': return it.form === 'all' ? 'heals every injury of one unit' : 'heals one injury you pick';
+    case 'heal': return `heals one injury you pick, whole, of ${STAR_NUM(x)} or less`; // D-1112
     case 'rerollAttack': return 'redoes an attack: a new move, mods at the skill\'s star odds and a new name';
     case 'annul': return 'removes a random starred skill (never a common one)';
   }
@@ -262,8 +261,10 @@ export function itemTargets(s: GameState, key: string): UseTarget[] {
     case 'heal':
       for (const m of units(s, false)) {
         if (!m.injuries.length) { row({ unit: m.id }, whoOf(m), whoOf(m), { ok: false, why: 'not injured', odds: '' }); continue; }
-        if (it.form === 'all') row({ unit: m.id }, whoOf(m), whoOf(m), { ok: true, why: null, odds: `heals ${m.injuries.map(j => j.name).join(', ')}` });
-        else m.injuries.forEach((j, i) => row({ unit: m.id, injury: i }, whoOf(m), `${whoOf(m)}: ${j.name}`, { ok: true, why: null, odds: `heals ${j.name} (−${Math.abs(P.roster.injuryAttrTenths) / 10} ${j.attr})` }));
+        // D-1112: an injury of the potion's star or less; a worse one is listed as out of its reach
+        m.injuries.forEach((j, i) => row({ unit: m.id, injury: i }, whoOf(m), `${whoOf(m)}: ${injuryLabel(j)}`, j.star <= (it.star ?? 1) + 1e-9
+          ? { ok: true, why: null, odds: `heals ${injuryLabel(j)} (${j.attr} ${signedTenths(injuryTenths(j))}; saves its ${injuryFee(j.star)} gold treatment)` }
+          : { ok: false, why: `${injuryLabel(j)} is worse than ${STAR_NUM(it.star ?? 1)}`, odds: '' }));
       }
       break;
     case 'rerollAttack':
@@ -370,9 +371,9 @@ function applyUse(s: GameState, it: Stack, tg: ItemTarget, r: RngState, ev: Game
       return `${u.name}: ${upA} ${tenths(u.attrs[upA] - 10)} → ${tenths(u.attrs[upA])}, ${dnA} ${tenths(u.attrs[dnA] + 10)} → ${tenths(u.attrs[dnA])}`;
     }
     case 'heal': {
-      const u = m!, gone = it.form === 'all' ? u.injuries.splice(0) : u.injuries.splice(tg.injury ?? 0, 1);
+      const u = m!, gone = u.injuries.splice(tg.injury ?? 0, 1);
       u.hp = maxHp(u);
-      return `${u.name} is healed of ${gone.map(j => j.name).join(', ')}`;
+      return `${u.name} is healed of ${gone.map(injuryLabel).join(', ')}`;
     }
     case 'rerollAttack': {
       const u = m!, b = attackOf(u)!, star = attackStar(u), was = b.name;

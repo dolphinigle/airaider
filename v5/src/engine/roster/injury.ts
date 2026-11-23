@@ -1,0 +1,78 @@
+// D-1112: injuries with stars. A down deals one fixed star (the highest whose fee fits the quest's cap) on a random kind; a kind held
+// stacks a star above; a Patient bed or a healing potion heals one whole. No death. Design: docs/design/mercs.md "Injuries".
+
+import { P } from '../params';
+import { pick, type RngState } from '../rng';
+import { INJURY_KINDS, type InjuryKind } from '../data/content';
+import type { Difficulty } from '../types/quest';
+import type { Injury, Merc } from '../types/roster';
+
+export const INJURY_KIND_LIST = Object.keys(INJURY_KINDS) as InjuryKind[];
+/** The injury stars, 1★ to 5★ in half stars (P.roster.injuryFee's order). */
+export const INJURY_STARS: readonly number[] = P.roster.injuryFee.map((_, i) => 1 + i / 2);
+export const INJURY_TOP = INJURY_STARS.at(-1)!;
+
+/** D-1112: an injury's fee by its star (its value: a Patient bed's price, a healing potion's value). */
+export const injuryFee = (star: number): number => P.roster.injuryFee[Math.max(0, Math.min(P.roster.injuryFee.length - 1, Math.round((star - 1) * 2)))]!;
+/** D-1112: a difficulty's cap, the share of a quest's whole reward a down may cost: injuryCapShare x (1 - 1/mult) (easy 29% .. nightmare 40%). */
+export const injuryCap = (d: Difficulty): number => P.roster.injuryCapShare * (1 - 1 / (P.quest.mult[d] ?? 1));
+/** D-1112: the star a down deals on a quest: the highest whose fee is at most its cap x its whole reward; 1★ when none fits (Lv 1-2). */
+export const dealtStar = (q: { budget: number; difficulty: Difficulty }): number => {
+  const cap = injuryCap(q.difficulty) * q.budget;
+  return INJURY_STARS.reduce((b, x) => (injuryFee(x) <= cap ? x : b), INJURY_STARS[0]!);
+};
+
+/** The injury's name at its star (a half star takes the whole star's name below). */
+export const injuryName = (kind: InjuryKind, star: number): string => INJURY_KINDS[kind].names[Math.max(0, Math.min(4, Math.floor(star) - 1))]!;
+/** A new injury of a kind and star, this week. */
+export const newInjury = (kind: InjuryKind, star: number, week: number): Injury => ({ kind, star, name: injuryName(kind, star), attr: INJURY_KINDS[kind].attr, week });
+/** Raises a held injury to a star (its name follows). */
+export const setInjuryStar = (i: Injury, star: number): void => { i.star = star; i.name = injuryName(i.kind, star); };
+/** D-1112: a kind already held rises to one star over the higher of the dealt star and its own, up to 5★. */
+export const stackedStar = (held: number, dealt: number): number => Math.min(INJURY_TOP, Math.max(held, dealt) + 1);
+/** An injury's attribute cost in tenths (−10 a star). */
+export const injuryTenths = (i: Pick<Injury, 'star'>): number => Math.round(P.roster.injuryAttrTenths * i.star);
+
+/** D-1112: the kinds a down can land on: any of the five, or only the held ones once the merc carries P.roster.maxInjuries. */
+export const landingKinds = (m: Pick<Merc, 'injuries'>): InjuryKind[] =>
+  m.injuries.length >= P.roster.maxInjuries ? m.injuries.map(i => i.kind) : INJURY_KIND_LIST;
+
+/**
+ * D-1112: a down of `star` on a merc: a random kind (landingKinds); a new kind is a new injury at the star, a held one rises
+ * (stackedStar). Returns the injury and its star before (null: new).
+ */
+export function landInjury(r: RngState, m: Merc, star: number, week: number): { injury: Injury; from: number | null } {
+  const kind = pick(r, landingKinds(m)), held = m.injuries.find(i => i.kind === kind);
+  if (!held) { const injury = newInjury(kind, star, week); m.injuries.push(injury); return { injury, from: null }; }
+  const from = held.star;
+  setInjuryStar(held, stackedStar(from, star));
+  held.week = week;
+  return { injury: held, from };
+}
+
+/** The worst injury first (the Patient bed's order): the highest star, then the oldest. */
+export const worstInjury = (m: Pick<Merc, 'injuries'>): Injury | undefined =>
+  m.injuries.reduce<Injury | undefined>((b, i) => (!b || i.star > b.star ? i : b), undefined);
+
+/** "3½★" */
+export const injuryStarText = (star: number): string => `${Math.floor(star)}${star % 1 ? '½' : ''}★`;
+/** "Broken Arm 3½★" */
+export const injuryLabel = (i: Pick<Injury, 'name' | 'star'>): string => `${i.name} ${injuryStarText(i.star)}`;
+
+/**
+ * D-1112 (shown as data): what a down costs a merc on a quest dealing `star`: "3½★ new" and each held kind it may stack on, with its odds
+ * ("Broken Arm 3½★ → 4½★ (1 in 5)").
+ */
+export function downText(m: Pick<Merc, 'injuries'>, star: number): string {
+  const kinds = landingKinds(m), n = kinds.length, held = m.injuries.filter(i => kinds.includes(i.kind));
+  const fresh = n - held.length, parts: string[] = [];
+  if (fresh > 0) parts.push(`${injuryStarText(star)} new${held.length ? ` (${fresh} in ${n})` : ''}`);
+  for (const i of held) {
+    const to = stackedStar(i.star, star);
+    parts.push(`${injuryLabel(i)} → ${injuryStarText(to)}${i.star >= INJURY_TOP ? ' (no worse)' : ''} (1 in ${n})`);
+  }
+  return parts.join(', or ');
+}
+
+/** D-1112 (shown as data on the quest card): what one down costs on this quest: "a down: 3½★, 536 gold". */
+export const downCostText = (q: { budget: number; difficulty: Difficulty }): string => { const x = dealtStar(q); return `a down: ${injuryStarText(x)}, ${injuryFee(x)} gold`; };

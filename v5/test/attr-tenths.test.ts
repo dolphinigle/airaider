@@ -65,9 +65,9 @@ describe('D-0457: shifts, the relic and the formulas', () => {
     expect(attrFrom10(m, 'CON')).toBeCloseTo(1.3, 9);
     m.traits.push({ kind: 'body', name: 'Tough' });
     expect(attrTenths(m, 'CON')).toBe(123);
-    m.injuries.push({ name: 'Fever', attr: 'CON', week: 1 });
-    expect(attrTenths(m, 'CON')).toBe(123 + P.roster.injuryAttrTenths);
-    expect(P.roster.injuryAttrTenths).toBe(-40);
+    m.injuries.push({ kind: 'chest' as const, star: 2.5, name: 'Cracked Ribs', attr: 'CON' as const, week: 1 });
+    expect(attrTenths(m, 'CON')).toBe(123 + 2.5 * P.roster.injuryAttrTenths);
+    expect(P.roster.injuryAttrTenths).toBe(-10); // D-1112: −1 a star
   });
   it('an Attribute quality adds 0.5 a star (5 tenths), a Skill quality 0.4 a star (4), with no cap (D-1022)', () => {
     expect(P.slots.attrPerStarTenths).toBe(5); // D-1048: a Skill quality's tenths come from the relic star table (roomSkillTenths)

@@ -6,7 +6,7 @@ import {
   P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, controlView, defianceOf, joinBlock, manpowerWarn, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, skillXpNeed, captivePrice, marketSale, captiveWants, brokerLines, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
   roomEffectText, fighterView, hungerStatus, moraleArrowText, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines, metWeeksLeft,
-  healFeeText, forgeStep, ticketFrom, relicSlotState, starRarity,
+  healFeeText, injuryFee, injuryLabel, injuryTenths, worstInjury, forgeStep, ticketFrom, relicSlotState, starRarity,
 } from '../../engine/index';
 import { gateText, mercLine, r1, type Render } from './common';
 import { lessonBlock } from './base';
@@ -82,7 +82,7 @@ function mercCard(s: GameState, m: Merc): string[] {
     `  Work skills: ${work.map(k => skillRow(m, k)).join(' · ')}`,
     ...starUpLines(s, m), // D-0308, D-0468, D-0474: every skill's next ½★ and its cost (the listed su<k> choices buy it)
     `  Traits: ${m.traits.map(t => `${t.name} (${t.kind}${t.skin ? `, shown as ${t.skin}` : ''})`).join(', ')}`,
-    `  Injuries: ${m.injuries.map(i => `${i.name} ${i.attr} ${signedTenths(P.roster.injuryAttrTenths)}`).join(', ') || 'none'} (${m.injuries.length}/${P.roster.maxInjuries})${m.injuries.length ? ` · ${healFeeText(s, m)} (each injury, paid as it heals)` : ''}`,
+    `  Injuries: ${m.injuries.map(i => `${injuryLabel(i)} ${i.attr} ${signedTenths(injuryTenths(i))} (${injuryFee(i.star)} gold)`).join(', ') || 'none'} (${m.injuries.length}/${P.roster.maxInjuries}; a down past them stacks on one)${m.injuries.length ? ` · a bed heals the worst first: ${injuryLabel(worstInjury(m)!)}, ${healFeeText(s, m)}` : ''}`,
     ...slotLines(s, m),
   ];
 }

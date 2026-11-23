@@ -1,7 +1,7 @@
 // The roster's state: mercs and thralls (one shape; D-0428: the shipped captive renamed), Unknowns (tickets), revealed Strangers waiting, relics and identified
 // Materials (D-0427). Rules: docs/design/mercs.md; tickets: quests.md; Materials and the forge: forge.md.
 
-import type { AbilityModName, Attr, BattleSkill, DamageType, QualityGroup, RelicTrait, RelicType, SkillName, TraitKind, WorkSkill } from '../data/content';
+import type { AbilityModName, Attr, BattleSkill, DamageType, InjuryKind, QualityGroup, RelicTrait, RelicType, SkillName, TraitKind, WorkSkill } from '../data/content';
 import type { RelicSlotRef, Want } from './base';
 import type { BarkOn, SkillXpWhy } from './core';
 
@@ -18,8 +18,11 @@ export interface SkillState {
 /** skin: the AI's reskin (a background, D-0298; the fighting style's exact weapon or school, D-0584). skill: a style trait's class (D-0585). */
 export interface Trait { kind: TraitKind; name: string; skin?: string; skill?: BattleSkill }
 
-/** D-0305: an injury trait, −4 to one attribute until healed by the Infirmary's Patient Job. */
-export interface Injury { name: string; attr: Attr; week: number } // D-0671: a bed heals one a week for its fee (no work counted)
+/**
+ * D-1112: an injury: its kind and star (1★ to 5★ in half stars), −1 to its kind's attribute a star until healed (a Patient bed, one a week
+ * for its fee, D-0671; or a healing potion of its star or more). `name` and `attr` follow the kind and star (roster's setInjuryStar).
+ */
+export interface Injury { kind: InjuryKind; star: number; name: string; attr: Attr; week: number }
 
 /** D-0294, D-1109: one mod on a fighter's ability (Foe Archetypes 5b) or a passive (+1 to an attribute); an Element is { mod: 'to', type }. */
 export interface AbilityMod { mod: AbilityModName | 'to'; type?: DamageType }
@@ -61,7 +64,7 @@ export interface Merc {
   battle: BattleSkillState[]; // 0 or 1: the fighting combat skill (D-0556: it is the class; D-0585: a second combat skill lives in `skills` only and never fights)
   improvised?: BattleSkillState; // D-0631: a merc with no combat skill's attack, dealt as a fighter's from its best skill's class (roster improvisedAttack); absent on a fighter. It is no combat skill: `battle` stays empty
   traits: Trait[];         // race, gender, background, body, mark, personality, mood, a style per combat skill, the fighting one's first (D-0584, D-0585; injuries live in `injuries`)
-  injuries: Injury[];      // at most 3; the 4th kills (D-0305)
+  injuries: Injury[];      // at most 3 (D-0305); a down past them stacks on a held one (D-1112: no death)
   morale: number;          // last week's Morale (Terror for a thrall) score (D-0291, D-0299)
   needs: Record<string, number>; // last week's score per need (per dread for a thrall): the Needs screen
   unmet?: string[];        // D-0546: the basic needs last week left unmet (P.morale.unmetPenalty's keys; consumeNeeds sets it, setMorale reads it); mercs only
@@ -205,7 +208,7 @@ export interface RosterState {
   // D-0720, D-0802: the relic the foresee copy forged at the End week click (its id) with its name and line as they stand: its AI call
   // is asked then, so the real week's relic takes the written text; a late answer writes text only
   forgeAhead?: { relic: string; name: string; text: string } | null;
-  fallen: { id: string; name: string; week: number; cause: 'injury' | 'dismissed' | 'hunger' | 'thirst' }[]; // D-0426: 'hunger', a merc who left over Food, D-0449: 'thirst', over Drink (not deaths)
+  fallen: { id: string; name: string; week: number; cause: 'dismissed' | 'hunger' | 'thirst' }[]; // D-0426: 'hunger', a merc who left over Food, D-0449: 'thirst', over Drink (not deaths)
 }
 
 // ------------------------------------------------------------ commands (engine/roster)

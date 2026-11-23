@@ -9,7 +9,7 @@
 import { useState } from 'react';
 import type { Choice, GameState, Merc } from '../../engine/types';
 import { ABILITY_WORDS, JOBS, isWorkSkill } from '../../engine/data';
-import { P, awayIds, bestSkill, controlView, hungerStatus, improvisedText, jobOf, levelGate, lockText, maxHp, power, skillAttrText, styleText, trainedLevel, unitStar, xpBar } from '../../engine/index';
+import { P, awayIds, bestSkill, controlView, hungerStatus, improvisedText, injuryLabel, jobOf, levelGate, lockText, maxHp, power, skillAttrText, styleText, trainedLevel, unitStar, xpBar } from '../../engine/index';
 import { SKILL_ICON, classIcon, buildingImg, findChoice, initials } from '../look';
 import { SkillStars } from '../icons';
 import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, Tabs, num, tip, type BadgeSpec } from '../kit';
@@ -36,7 +36,7 @@ function JobArt({ name, tier }: { name: string; tier: number }) {
 function badgesOf(s: GameState, m: Merc, away: boolean, frozen: string): BadgeSpec[] {
   const bs: BadgeSpec[] = [];
   if (away) bs.push({ kind: 'away', tip: ['Away', 'on the quest or on loan this week'] });
-  if (m.injuries.length) bs.push({ kind: 'hurt', n: m.injuries.length, tip: ['Injuries', ...m.injuries.map(i => i.name)] });
+  if (m.injuries.length) bs.push({ kind: 'hurt', n: m.injuries.length, tip: ['Injuries', ...m.injuries.map(injuryLabel)] });
   for (const h of hungerStatus(m)) {
     const word = h.need === 'Food' ? 'Hungry' : 'Thirsty';
     bs.push({ kind: `${h.need === 'Food' ? 'hungry' : 'thirsty'}${h.leaving ? 'Leaving' : ''}` as const, n: h.streak, tip: [`${word}${h.leaving ? ', leaving' : ''} ${h.streak}/${P.food.leaveAt}`, h.text] });

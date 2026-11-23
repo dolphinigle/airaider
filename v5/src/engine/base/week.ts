@@ -6,7 +6,7 @@ import { P } from '../params';
 import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, LEAVE_NEEDS, NEED_BUILDING, NEEDS, needName, type LeaveNeed } from '../data';
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, PrestigeDetail, TilePlan, WorkLine, Wp } from '../types';
 import { allUnits, round1 } from '../util';
-import { overLost, supported, traitMorale, traitPrestige, traitTerror, valueBonus } from '../roster';
+import { injuryFee, injuryLabel, overLost, supported, traitMorale, traitPrestige, traitTerror, valueBonus, worstInjury } from '../roster';
 import { drainMult, needFree, outputMult } from '../events/read';
 import { loanedOut } from '../contracts/read';
 import { haltsGood } from '../calendar';
@@ -148,33 +148,33 @@ function applyTiles(s: GameState, b: BuildingState, plan: TilePlan): { made: Rec
   return { made, starved };
 }
 
-/** D-0662, D-0670: an injury's treatment fee, base + perLevel × the merc's level in gold (P.roster.healFee); the one function the
- *  engine, both UIs and the auto-player read. */
-export const healFee = (m: Merc): number => Math.round(P.roster.healFee.base + P.roster.healFee.perLevel * m.level);
+/** D-1112: the next bed heal's fee, its worst injury's (injuryFee by its star; 0 with none); the one function the engine, both UIs and
+ *  the auto-player read. */
+export const healFee = (m: Merc): number => { const i = worstInjury(m); return i ? injuryFee(i.star) : 0; };
 /** D-0662: the fee line both UIs show beside an injured merc ("treatment 39 gold", "treatment 39 gold: can't pay"); null with no injury. */
 export const healFeeText = (s: GameState, m: Merc): string | null =>
   m.injuries.length ? `treatment ${healFee(m)} gold${s.gold < healFee(m) ? ": can't pay" : ''}` : null;
 
 /**
  * D-0671 (the designer: "i think it should heal one injury per week as long as the injury fee is paid. like in darkest dungeon"): a
- * Patient heals its oldest injury each week the company pays the treatment fee (healFee); no work is counted toward an injury and
+ * Patient heals its worst injury whole each week the company pays its fee (healFee; D-1112: the highest star first); no work is counted toward an injury and
  * no Doctor is needed (the Doctor serves the Medicine need, as a server does its need building). Short of the gold the injury stays, the merc keeps the bed,
  * and it heals the first week the fee is paid (D-0670). A merc with no injury left leaves the bed. The line carries the fee paid or the gold short.
  */
 function heal(s: GameState, b: BuildingState, id: string, ev: GameEvent[]): WorkLine {
   const m = s.roster.mercs.find(u => u.id === id);
   const line: WorkLine = { unit: id, building: b.name, job: 'Patient', wp: 0, made: {}, note: 'patient' };
-  const inj = m?.injuries[0];
+  const inj = m && worstInjury(m);
   if (m && inj) {
-    const fee = healFee(m);
+    const fee = healFee(m), label = injuryLabel(inj);
     if (s.gold < fee) {
       line.short = fee - s.gold;
-      ev.push({ t: 'injury', unit: m.id, injury: inj.name, healed: false, fee, short: fee - s.gold, text: `${m.name}'s ${inj.name} is ready to heal: ${fee - s.gold} gold short (treatment ${fee} gold).` });
+      ev.push({ t: 'injury', unit: m.id, injury: label, healed: false, fee, short: fee - s.gold, text: `${m.name}'s ${label} is ready to heal: ${fee - s.gold} gold short (treatment ${fee} gold).` });
     } else {
       s.gold -= fee;
       line.fee = fee;
-      m.injuries.shift();
-      ev.push({ t: 'injury', unit: m.id, injury: inj.name, healed: true, fee, text: `${m.name}'s ${inj.name} is healed: treatment ${fee} gold.` });
+      m.injuries = m.injuries.filter(i => i !== inj);
+      ev.push({ t: 'injury', unit: m.id, injury: label, healed: true, fee, text: `${m.name}'s ${label} is healed: treatment ${fee} gold.` });
     }
   }
   if (m && !m.injuries.length) for (const j of b.jobs) j.workers = j.workers.filter(w => w !== id);

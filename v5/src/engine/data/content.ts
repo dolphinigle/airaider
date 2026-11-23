@@ -141,10 +141,15 @@ export const BODY_AXES: [string, string][] = [
 export const MARKS = ['Sharp-eyed', 'Scarred'] as const;
 export const MOODS = ['Depressive', 'Pessimist', 'Optimist', 'Sanguine'] as const;
 
-/** D-0298, D-0305: injury traits, each P.roster.injuryAttrTenths to one attribute until treated. */
-export const INJURIES: Record<string, Attr> = {
-  'Broken Arm': 'STR', 'Torn Muscle': 'STR', 'Bad Back': 'STR', 'Twisted Ankle': 'DEX', 'Sprained Wrist': 'DEX', Concussion: 'INT', 'Ringing Ears': 'INT',
-  'Black Eye': 'CHA', Shaken: 'CHA', 'Cracked Ribs': 'CON', 'Deep Gash': 'CON', Fever: 'CON',
+/** D-1112: an injury's kind, one a body part, each on one attribute (INJURY_KINDS). */
+export type InjuryKind = 'arm' | 'leg' | 'head' | 'face' | 'chest';
+/** D-1112: the injury kinds, one a body part and attribute, each with a name a whole star (1★ to 5★; a half star takes the name below). */
+export const INJURY_KINDS: Record<InjuryKind, { attr: Attr; names: readonly [string, string, string, string, string] }> = {
+  arm: { attr: 'STR', names: ['Pulled Muscle', 'Torn Muscle', 'Broken Arm', 'Shattered Shoulder', 'Crushed Limb'] },
+  leg: { attr: 'DEX', names: ['Twisted Ankle', 'Sprained Knee', 'Broken Leg', 'Shattered Knee', 'Severed Tendons'] },
+  head: { attr: 'INT', names: ['Ringing Ears', 'Concussion', 'Cracked Skull', 'Brain Swelling', 'Shattered Skull'] },
+  face: { attr: 'CHA', names: ['Black Eye', 'Split Lip', 'Broken Nose', 'Slashed Face', 'Ruined Face'] },
+  chest: { attr: 'CON', names: ['Bruised Ribs', 'Cracked Ribs', 'Deep Gash', 'Punctured Lung', 'Gut Wound'] },
 };
 
 // ------------------------------------------------------------ combat content (combat.md)

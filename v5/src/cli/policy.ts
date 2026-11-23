@@ -33,7 +33,7 @@ import {
   PIT, bestBase, pensOpen,
   FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
-  healFee, innSeekOpen, INN_SEEK_NODE, PLACE_NODE, placeShut, manpowerLimit, manpowerTake, manpowerUsed, TORTURE,
+  healFee, dealtStar, injuryFee, itemGold, innSeekOpen, INN_SEEK_NODE, PLACE_NODE, placeShut, manpowerLimit, manpowerTake, manpowerUsed, TORTURE,
   supported, xpBar, YARD, ORDER_SKILL, defianceOf, defianceSum, mastersAtWork, WARD_NODE, isLocked, wardForecast, wardOf, wardOpen, wardenBusy, wardenOf, manpowerOver,
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
@@ -49,9 +49,9 @@ export const HABITS = {
   // against 0: `npm run -s cli -- bench --seeds 6 --weeks 60 --set HABITS.overManpower=1`, or the experiment's compare.ts.
   overManpower: 0,
   minWin: 0.6,            // takes a quest only if the estimate clears it at least this often
-  injuryCost: 0.4,        // a merc downed costs this × the easy quest's budget in the quest's value (E-0371: 0.5 -> 0.4 with easy's pay 2.5 -> 3.2, the same gold a down)
-  deathCost: 8,           // E-0371: 0 -> 8 (packed hard quests killed 1.9 mercs per 100 weeks on held-out seeds and 7 in seed 3 x 240, 1 of 3 starters left; a grown merc is worth far more than 8 easy quests, D-0468); B3 (E-0119): a merc expected to die (the shown odds' death share) costs this × the easy quest's budget in the quest's value
+  // D-1112: a down costs its treatment fee (the quest's dealt star's injuryFee) in the quest's value; no death (deathCost gone)
   maxInjuriesToGo: 1,     // a merc with more injuries than this stays home
+  potionUse: 0.5,         // D-1112: a healing potion is used on the worst injury it heals once that injury's fee is at least this share of the potion's value
   riskyWin: 0.9,          // ... with a badly hurt merc in the squad, only this sure and with nobody expected down
   wageReserveWeeks: 1,    // keeps this many weeks of wages in gold after a gold purchase
   pileWeeks: 15,          // gold above this many weeks of wages is spare (the Market, forging)
@@ -605,7 +605,7 @@ const listed = (s: GameState, at: Target, cmd: Command | undefined): Act | null 
 // ------------------------------------------------------------ the quest board
 
 /**
- * The fighters fit to go (a merc one injury from death never goes; badly hurt ones only on a risky pick), by Power. Fighters
+ * The fighters fit to go (a merc whose next down surely stacks, at P.roster.maxInjuries, never goes; badly hurt ones only on a risky pick), by Power. Fighters
  * are mercs with a real battle skill: a merc with only D-0331's weak abilities fights at half power on a work skill, so the
  * auto-player (and the bench's fighter stats) keep it out of this pool, and pickSquad seats it only when fighters run short,
  * as the board's own squad does (quest/board.ts boardSquad).
@@ -732,7 +732,7 @@ function crashKeepers(s: GameState): Set<string> {
   return out;
 }
 
-export function bestSquad(s: GameState, q: GameState['quest']['board'][number], risky: boolean): { squad: string[]; win: number; downs: number; checks: number; dies: number; dim: number; alts?: string[][] } | null {
+export function bestSquad(s: GameState, q: GameState['quest']['board'][number], risky: boolean): { squad: string[]; win: number; downs: number; checks: number; dim: number; alts?: string[][] } | null {
   const home = HABITS.keepPrestigeWorker ? prestigeKeepers(s) : new Set<string>(), all = fitFighters(s, risky);
   const kept = all.filter(m => !home.has(m.id)), fills = pickSquad(s, q.size, risky).filter(id => !home.has(id));
   // the kept-home workers stay home unless the squad cannot be filled without them
@@ -746,11 +746,11 @@ export function bestSquad(s: GameState, q: GameState['quest']['board'][number], 
     if (m && !pool.includes(m) && !(keep && home.has(m.id))) pool.push(m);
   }
   const fill = (keep ? fills : pickSquad(s, q.size, risky)).filter(id => !pool.some(m => m.id === id));
-  type Pick = { squad: string[]; win: number; downs: number; checks: number; dies: number; dim: number; v: number };
+  type Pick = { squad: string[]; win: number; downs: number; checks: number; dim: number; v: number };
   const tries = pool.length >= q.size ? combos(pool, q.size) : [pool];
   // E-0043 r8a: the shown odds play the fight out (costly), so the analytic estimate ranks every combination first and the
   // shown odds judge the best few
-  const value = (squad: string[], e: { win: number; downs: number; dies?: number }): Pick => {
+  const value = (squad: string[], e: { win: number; downs: number }): Pick => {
     // D-1103 points 153-154: each check's loss at its fail odds, as a share of the budget: the reward check its prize's value, a hazard
     // that ends the quest the whole quest; a hurting hazard 0 here (its HP is not priced in gold: Claude's, flagged)
     const cks = q.nodes.flatMap(n => (n.kind === 'check' ? [n] : []));
@@ -764,7 +764,7 @@ export function bestSquad(s: GameState, q: GameState['quest']['board'][number], 
     // D-0426: a squad with every hand who could serve it leaves each merc a short week (a third in a row and one leaves)
     const home = HABITS.awayNeedCost * away.needs.length + (takesServers(s, squad) || takesMakers(s, squad) ? HABITS.awayFoodCost : 0) + HABITS.awayPrestigeCost * Math.min(1, away.prestige / held) + HABITS.prestigeJobCost * idlePrestigeJobs(s, squad) + HABITS.awayDimCost * dim;
     const v = e.win * (1 + checks) - HABITS.soleJobCost * squad.reduce((a, id) => a + soleJobs(s, s.roster.mercs.find(m => m.id === id)!), 0) - home;
-    return { squad, win: e.win, downs: e.downs, checks, dies: e.dies ?? 0, dim, v };
+    return { squad, win: e.win, downs: e.downs, checks, dim, v };
   };
   const quick: Pick[] = [];
   for (const c of tries) {
@@ -806,7 +806,6 @@ export function chooseQuest(s: GameState): Chosen | null {
   const key = boardKey(s);
   if (CHOSEN.has(key)) return CHOSEN.get(key)!;
   const seen: Partial<Record<Difficulty, { win: number; downs: number; empty?: number; items?: number }>> = {};
-  const easy = s.quest.board.find(q => q.difficulty === 'easy')?.budget ?? 0;
   let best: (Chosen & { value: number }) | null = null;
   for (const q of s.quest.board) {
     for (const risky of [false, true]) {
@@ -827,7 +826,7 @@ export function chooseQuest(s: GameState): Chosen | null {
       // E-0376: never the only worker of a Prestige building whose absence dims the base (bestSquad sends one only when the squad cannot
       // fill without it; seed 2 then sent its Scribe every week, held fell to 0 and every need building went dark)
       if (e.squad.some(id => crashKeepers(s).has(id))) continue;
-      const value = win * (q.budget * (1 + e.checks) + rationDropValue(s, q)) - HABITS.itemCostShare * cost - e.downs * HABITS.injuryCost * easy - e.dies * HABITS.deathCost * easy - e.dim * HABITS.awayDimCost * q.budget;
+      const value = win * (q.budget * (1 + e.checks) + rationDropValue(s, q)) - HABITS.itemCostShare * cost - e.downs * injuryFee(dealtStar(q)) - e.dim * HABITS.awayDimCost * q.budget;
       if (!best || value > best.value) best = { quest: q.id, squad: e.squad, win, items: pk.items, value };
       break; // the safer squad, when it qualifies
     }
@@ -1243,7 +1242,7 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
   let spareGold = s.gold - HABITS.wageReserveWeeks * weeklyWages(s) - feesDue(s);
   const affords = (m: Merc): boolean => { const inBed = inf?.jobs[pk]?.workers.includes(m.id); if (inBed) return true; if (spareGold < healFee(m)) return false; spareGold -= healFee(m); return true; };
   const sick = inf ? s.roster.mercs.filter(m => m !== bestDoc && m !== soleServer && !away.has(m.id) && m.injuries.length > 0)
-    .sort((a, b) => b.injuries.length - a.injuries.length || b.battle.length - a.battle.length)
+    .sort((a, b) => healFee(b) - healFee(a) || b.injuries.length - a.injuries.length || b.battle.length - a.battle.length) // D-1112: the costliest heal first
     .filter(m => m.injuries.length >= 2 || m.battle.length > 0 || (HABITS.bedAnyInjured && affords(m))).slice(0, inf.jobs[pk]?.slots ?? 0) : [];
   const r = place(sick); // D-0671: a bed heals one injury a week for its fee, Doctor or not
   const spare = units.filter(u => !away.has(u.id) && (!r.out.has(u.id) || (r.prio.get(u.id) ?? 100) < 50)).length;
@@ -2196,7 +2195,10 @@ function itemPick(s: GameState, it: Stack, ts: UseTarget[]): UseTarget | null {
     case 'skillXp':
       if (it.form === 'random') return best(ok.filter(t => !unit(t)!.captive), t => unit(t)!.level);
       return best(ok.filter(t => levelGain(t) > 0 && skillUse(s, unit(t)!, t.target.skill!) >= 3), t => levelGain(t) * 10 + skillUse(s, unit(t)!, t.target.skill!));
-    case 'heal': return best(ok.filter(t => (unit(t)?.injuries.length ?? 0) >= 2), t => unit(t)!.injuries.length * 10 + unit(t)!.level);
+    case 'heal': { // D-1112: the worst injury it heals, once its fee is worth the potion (HABITS.potionUse of its value)
+      const fee = (t: UseTarget): number => { const j = unit(t)?.injuries[t.target.injury ?? -1]; return j ? injuryFee(j.star) : 0; };
+      return best(ok.filter(t => fee(t) >= HABITS.potionUse * itemGold(it)), t => fee(t) * 100 + unit(t)!.level);
+    }
     case 'addSkill':
       if (it.form === 'volatile') return best(ok.filter(t => !/removes one of [A-Z]/.test(t.odds)), t => unit(t)!.level);
       return best(ok.filter(t => !unit(t)!.thrall), t => unit(t)!.level);

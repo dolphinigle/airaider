@@ -35,7 +35,7 @@ r.phase = 'reward'; r.screen = { name: 'reward' };
 const drops = [newTicket(r, 'recruit', 3, 5, 'quest'), newTicket(r, 'recruit', 2, 5, 'quest'), newTicket(r, 'material', 2.5, 5, 'quest')];
 r.roster.tickets.push(...drops);
 r.quest.run = {
-  quest: q, squad: [r.roster.mercs[0]!.id], at: q.nodes.length, hp: { [r.roster.mercs[0]!.id]: 10 }, fightsWon: 3, injuries: {}, deaths: [], skillUse: {}, log: ['The squad won.'], result: 'win', paid: 40,
+  quest: q, squad: [r.roster.mercs[0]!.id], at: q.nodes.length, hp: { [r.roster.mercs[0]!.id]: 10 }, fightsWon: 3, injuries: {}, skillUse: {}, log: ['The squad won.'], result: 'win', paid: 40,
   banked: { gold: 40, goods: {}, tickets: drops },
 };
 writeFileSync(join(dir, 'pull-reward.json'), JSON.stringify(r));

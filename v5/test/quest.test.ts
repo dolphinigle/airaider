@@ -6,7 +6,7 @@ import type { Command, GameEvent, GameState, Quest } from '../src/engine/types';
 import { clone } from '../src/engine/util';
 import { applyBaseCommand, goodValue, makeBuilding, runHomeWork, treeOf } from '../src/engine/base';
 import { ATTRS, GOODS, JOBS } from '../src/engine/data';
-import { newMaterial, sellables } from '../src/engine/roster';
+import { newInjury, newMaterial, sellables } from '../src/engine/roster';
 import { autoPick } from '../src/cli/policy';
 import { makeFoes, questMaxHp } from '../src/engine/fight';
 import { advanceRun, bankRun, checkChance, checker, goldMult, makeBoard, nextWeekQuest, questBudget, questGold, questTier, questValue, rewardText, startRun } from '../src/engine/quest';
@@ -468,15 +468,15 @@ describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
     expect(sellables(s).every(x => ['relic', 'thrall', 'material', 'ticket'].includes(x.kind))).toBe(true);
   });
 
-  it('17. only a Patient (2 slots at most) loses injuries, the oldest first; an injured merc at another Job keeps them', () => {
+  it('17. only a Patient (2 slots at most) loses injuries, the worst first (D-1112); an injured merc at another Job keeps them', () => {
     const s = newGame({ seed: 36 });
+    s.gold = 5000; // D-1112: fees by star
     s.base.buildings.Infirmary = bedsInfirmary(9);
     expect(JOBS.Infirmary![1]).toMatchObject({ kind: 'patient', max: 2 });
     expect(JSON.stringify(treeOf('Infirmary')).match(/slot1"/g)).toHaveLength(1); // 1 slot + one copy node
     const [, pat, other] = s.roster.mercs; // no Doctor: a Patient heals a share of an injury a week alone (Open details)
-    const inj = (name: string, week: number) => ({ name, attr: 'CON' as const, week });
-    pat!.injuries = [inj('Old Wound', 1), inj('New Wound', 2)];
-    other!.injuries = [inj('Limp', 1)];
+    pat!.injuries = [newInjury('chest', 1, 1), newInjury('face', 2, 2)];
+    other!.injuries = [newInjury('leg', 1, 1)];
     const ev: GameEvent[] = [];
     applyBaseCommand(s, { t: 'assign', unit: pat!.id, building: 'Infirmary', job: 1 }, ev);
     expect(ev.filter(e => e.t === 'error')).toEqual([]);
@@ -486,9 +486,9 @@ describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
       runHomeWork(s, [], out);
       if (!first && pat!.injuries.length < before.length) first = before.find(n => !pat!.injuries.some(i => i.name === n))!;
     }
-    expect(first).toBe('Old Wound');
+    expect(first).toBe('Split Lip');
     expect(pat!.injuries).toEqual([]);
-    expect(other!.injuries.map(i => i.name)).toEqual(['Limp']);
+    expect(other!.injuries.map(i => i.name)).toEqual(['Twisted Ankle']);
   });
 
   it('a won quest banks its gold, goods and Unknowns at week\'s end (auto-play smoke)', () => {

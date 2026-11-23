@@ -6,6 +6,7 @@ import type { Drop, GameState } from '../types';
 import { estimateQuest } from '../fight';
 import { dropWords, gateChance, questDrops, questGold } from '../quest';
 import { ticketShown } from '../roster/tickets';
+import { downCostText } from '../roster/injury';
 import { previewWeek, stockView, type GoodLine } from './index';
 import { weekPlan, type PlanKind, type PlanRow, type PlanWarning } from './plan';
 
@@ -33,7 +34,7 @@ export interface EndWeekSummary {
    *  planned: its pay, the finds on its path (as data and in words), the squad's estimated odds and risks. `full`: the squad is filled
    *  (an unfilled squad means no quest runs). */
   quest: { title: string; difficulty: string; level: number; size: number; squad: string[]; full: boolean; gold: number; fights: number; checks: number;
-    win: number; gate: number; hurt: number; dies: number; drops: Drop[]; dropWords: string[] } | null;
+    win: number; gate: number; hurt: number; down: string; drops: Drop[]; dropWords: string[] } | null;
   /** D-0637: Prestige held before and after this week's work (previewWeek's), with the sources that dim */
   prestige: { before: number; after: number; change: number; dims: { label: string; eff: number }[] };
   goods: EndWeekGood[];          // short ones first, then the biggest weekly change first
@@ -62,7 +63,7 @@ export function endWeekSummary(s: GameState): EndWeekSummary {
   const quest = q && est ? {
     title: q.title, difficulty: q.difficulty, level: q.level, size: q.size, squad: [...sq], full: sq.length === q.size, gold: questGold(q),
     fights: q.nodes.filter(n => n.kind === 'fight').length, checks: q.nodes.filter(n => n.kind === 'check').length,
-    win: est.win, gate: gateChance(s, q, sq), hurt: est.hurt, dies: est.dies, drops,
+    win: est.win, gate: gateChance(s, q, sq), hurt: est.hurt, down: downCostText(q), drops,
     dropWords: drops.map(dropWords),
   } : null;
   return {

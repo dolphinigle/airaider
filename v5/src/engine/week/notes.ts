@@ -48,13 +48,13 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
   const order = (ids: string[]): string[] => [...ids].sort((a, b) => key(a) - key(b) || (a < b ? -1 : 1));
   const mercs = s.roster.mercs, all = order(mercs.map(m => m.id));
   const run = away.length ? s.quest.run : null;
-  const squad = run ? order(run.squad.filter(id => !run.deaths.includes(id) && findMerc(s, id))) : [];
+  const squad = run ? order(run.squad.filter(id => findMerc(s, id))) : [];
   const there = squad.length ? squad : all; // the quest's news: a squad member who was there, else a hashed merc
   const raw: Raw[] = [];
   const own = (m: Merc, kind: NoteKind, why: string): void => { raw.push({ kind, why, who: [m.id] }); };
 
   for (const f of s.roster.fallen.filter(x => x.week === s.week && x.cause !== 'dismissed')) {
-    raw.push(f.cause === 'injury' ? { kind: 'death', why: `lost ${f.name} on the job`, who: there, big: true } : { kind: 'left', why: `saw ${f.name} leave the company`, who: all });
+    raw.push({ kind: 'left', why: `saw ${f.name} leave the company`, who: all });
   }
   for (const m of mercs) {
     const x = r.xp?.[m.id], bar = xpBar(m), up = (r.skillUps ?? []).find(u => u.unit === m.id), hurt = m.injuries.find(i => i.week === s.week);

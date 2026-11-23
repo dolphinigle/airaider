@@ -3,7 +3,7 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, decayText, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, isHalt, isPlaceNode, levelNote, levelSummary, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, rationView, reportTalk, topBar } from '../engine/index';
+import { NEED_OF, P, decayText, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, injuryLabel, worstInjury, isHalt, isPlaceNode, levelNote, levelSummary, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, rationView, reportTalk, topBar } from '../engine/index';
 import { BUILDINGS, JOBS } from '../engine/data';
 import { r1, skillXpLines, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
@@ -50,9 +50,9 @@ function goodsLine(s: GameState): string {
 /** What a Job that makes no goods did this week, for the report (E-0039 playtest: "→ nothing" hid service and Prestige). */
 function effectOf(s: GameState, building: string, w?: { unit: string; note?: string; skill?: string }): string {
   if (w?.note === 'patient') { // E-0039 playtest r3: a Patient read "serves Medicine"; show the healing left (D-0305, balance.md)
-    const m = s.roster.mercs.find(u => u.id === w.unit), inj = m?.injuries[0];
+    const m = s.roster.mercs.find(u => u.id === w.unit), inj = m && worstInjury(m);
     if (!m || !inj) return 'healed';
-    return `in bed: ${inj.name} next (${m.injuries.length} injur${m.injuries.length > 1 ? 'ies' : 'y'} left, one a week; ${healFeeText(s, m)})`; // D-0671
+    return `in bed: ${injuryLabel(inj)} next (${m.injuries.length} injur${m.injuries.length > 1 ? 'ies' : 'y'} left, one a week; ${healFeeText(s, m)})`; // D-0671
   }
   // E-0043 playtest r9: a Trainee's line read "trains the Trainees" (the Trainer's words); the GUI says "training" (text parity)
   if (w?.note === 'lesson') return `learns ${w.skill} (its XP shows in the week's XP lines)`; // D-0405

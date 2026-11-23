@@ -95,7 +95,7 @@ describe('loop.md checklist: the week', () => {
     let s = hardGame(7); // D-0804: the hard quest on the board
     for (const id of ['q3', 'fill', 'ok', 'end']) s = by(s, id);
     const id = s.quest.run!.squad[0]!;
-    injure(s, id, []); // before the run: a wound that stays
+    injure(s, id, 1, []); // before the run: a wound that stays
     s = by(s, 'goall');
     const m = s.roster.mercs.find(x => x.id === id)!;
     expect(m.injuries.length).toBeGreaterThanOrEqual(1);

@@ -483,13 +483,15 @@ export const P = {
     markChance: 0.4,         // D-0298
     personalityCount: [25, 50, 25], // D-0298 sketch: 1 / 2 / 3
     moodChance: 0.3,         // sketch: chance of one mood trait
-    injuryAttrTenths: -40,   // D-0305: −4 to one attribute; D-0457: in tenths
-    maxInjuries: 3,          // D-0305: the 4th kills
-    // D-0662, D-0670 (E-0250): an injury healed costs base + perLevel × the merc's level in gold (Darkest Dungeon's treatment fee);
-    // short of it the injury waits one step from healed. 15 + 8: Lv 3 39, Lv 12 111; about 100 gold a week late (9% of quest pay),
-    // gold at 120 2,641 -> 1,560, rungs 39.7 -> 38.0, hard's odds 55.5 -> 51.2%; 20 + 10 cost the ladder (35 rungs at 120)
-    // D-0671: a Patient bed heals one injury a week as long as this fee is paid
-    healFee: { base: 3.4, perLevel: 3.4 }, // balance-numbers.md "misc": an injury's treatment, 50% of a merc's week: base (1 - INCREMENT), perLevel INCREMENT of it (D-1055); was { base: 0, perLevel: 6.7 }
+    injuryAttrTenths: -10,   // D-1112: −1 to its attribute a star (−½ a half star); D-0457: in tenths
+    maxInjuries: 3,          // D-0305, D-1112: a merc carries up to 3; a down past them lands on a held one (no death)
+    // D-1112 (the designer: "the healing price goes up not linearly (but derived from the core wp table)"): an injury's fee (its value,
+    // what a Patient bed charges, a healing potion's value) by its star, 1★ to 5★ in half stars: the weekly quest's injury cap at
+    // Lv 3 / 5 / 7 / 10 / 12 / 14 / 17 / 19 / 21 (its tier's difficulty), floored, 1★ the designer's 20 gold (the early game sacrificed)
+    injuryFee: [20, 32, 122, 198, 402, 536, 1570, 2072, 2627] as number[], // balance-numbers.md "misc": the weekly quest's injury cap (injuryCapShare x (1 - 1/mult) x its reward) at T.INJURY_LEVELS (D-1112)
+    // D-1112: a down deals one fixed star: the highest whose fee is at most this x (1 - 1/mult) of the quest's whole reward (easy 29%, medium
+    // 33%, hard 37%, nightmare 40%: two thirds of a won quest's profit share)
+    injuryCapShare: 0.6666666666666666, // balance-numbers.md "misc": INJURY_CAP_SHARE (D-1112)
     ladderStop: [[1, 0.5], [1.5, 0.6], [2, 0.7], [2.5, 0.52], [3, 0.7], [3.5, 0.75], [4, 0.8], [4.5, 0.85], [5, 1]] as [number, number][], // D-0304 / balance.md (v4): stop chance per step; D-0466 item 8: a Material's inherent star only (units have no ladder)
     levelStarCap: [[5, 1], [7, 1.5], [9, 2], [11, 2.5], [13, 3], [15, 3.5], [17, 4], [19, 4.5], [999, 5]] as [number, number][], // D-0299/D-0304: level ≤ n → max quality star
     veryLooksChance: 0.25,   // sketch: a Looks body trait is the Very step (±2 CHA) this often
@@ -936,7 +938,7 @@ innRows: [
       'addSkill:martial': { 1: 16, 2: 17, 3: 18, 4: 20, 5: 21 },
       'addSkill:volatile': { 1: 16, 2: 17, 3: 18, 4: 20, 5: 21 },
       // D-1097 point 20: the items whose power does not scale: one fixed star, its level on the tier rows (1★ Lv 1, 2★ 6, 3★ 11, 4★ 16, 5★ 21)
-      'heal:one': { 2: 6 }, 'heal:all': { 3: 11 }, attrTrade: { 3: 11 }, rerollAttack: { 3: 11 }, annul: { 4: 16 },
+      attrTrade: { 3: 11 }, rerollAttack: { 3: 11 }, annul: { 4: 16 },
     } as Record<string, Record<number, number>>,
     // D-1098 points 27 to 38, D-1099 point 7: THE loot table, one row a loot type. `cells`: what the row gives at each rarity tier (0 Common ..
     // 12 Mythic++), its options equally likely (point 29): 'gold'; 'goods:T' (whole units of one good of tier T, point 16); 'recruit:★',
@@ -961,7 +963,8 @@ innRows: [
         7: ['item:addSkill:craft:2.5', 'item:addSkill:martial:2.5'], 8: ['item:addSkill:craft:3', 'item:addSkill:martial:3', 'item:addSkill:volatile:2'],
         9: ['item:addSkill:craft:3.5', 'item:addSkill:martial:3.5', 'item:addSkill:volatile:2.5'], 10: ['item:addSkill:craft:4', 'item:addSkill:martial:4', 'item:addSkill:volatile:3'],
         11: ['item:addSkill:craft:4.5', 'item:addSkill:martial:4.5', 'item:addSkill:volatile:3.5'], 12: ['item:addSkill:craft:5', 'item:addSkill:martial:5', 'item:addSkill:volatile:4'] } },
-      { row: 'heal', price: 1, weight: 1, unlock: 'always', cells: { 4: ['item:heal:one'], 5: ['item:heal:one'], 6: ['item:heal:all'], 7: ['item:heal:all'] } },
+      // D-1112: a healing potion of each star, its rarity as a recruit ticket's (its star half a tier up: 1★ Common+ .. 5★ Legendary+); its value the star's injury fee
+      { row: 'heal', price: 1, weight: 1, unlock: 'always', cells: { 1: ['item:heal:1'], 2: ['item:heal:1.5'], 3: ['item:heal:2'], 4: ['item:heal:2.5'], 5: ['item:heal:3'], 6: ['item:heal:3.5'], 7: ['item:heal:4'], 8: ['item:heal:4.5'], 9: ['item:heal:5'] } },
       { row: 'attrTrade', price: 1, weight: 1, unlock: 'always', cells: { 6: ['item:attrTrade'], 7: ['item:attrTrade'] } },
       { row: 'rerollAttack', price: 1, weight: 1, unlock: 'always', cells: { 6: ['item:rerollAttack'], 7: ['item:rerollAttack'] } },
       { row: 'annul', price: 1, weight: 1, unlock: 'always', cells: { 6: ['item:annul'], 7: ['item:annul'] } },

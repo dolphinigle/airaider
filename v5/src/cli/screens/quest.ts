@@ -2,7 +2,7 @@
 
 import type { Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { typeLabel } from '../../engine/data';
-import { P, checkPreview, skillGlyph, goldMult, nextSquadStep, questGold, rewardText, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, marketTicketText, placeTier, merchantStall, isHalt, projectDims, placeBonus, slotName, unplacePreview, rewardComment, levelNote, traitWants, worldView, lockedPlaces, weeksLeft, eliteLine, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM, modChips, modStar, modText, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
+import { P, checkPreview, downCostText, skillGlyph, goldMult, nextSquadStep, questGold, rewardText, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, marketTicketText, placeTier, merchantStall, isHalt, projectDims, placeBonus, slotName, unplacePreview, rewardComment, levelNote, traitWants, worldView, lockedPlaces, weeksLeft, eliteLine, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM, modChips, modStar, modText, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
 import { mercLine, skillXpLines, unitName, type Render } from './common';
 import { foeText, makeFoes } from '../../engine/index';
 import { metLines } from './roster';
@@ -41,6 +41,7 @@ function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[]
     ...q.nodes.flatMap((n, k) => (n.kind === 'fight' ? [`     node ${k + 1} foes: ${makeFoes(q, k).map(foeText).join(' | ')}`] : [])),
     `     mods: ${modChips(q).map(c => `${c.mod} (${c.text})`).join(' · ') || 'none'} · budget ${q.budget}`, // R99: the counter mods, on every foe, no stars
     `     REWARD on a win: ${rewardText(q)} (the reward check's prize if passed; the fights' gold as won, the rest at the treasure after the last fight; gold × the squad's CHA)`,
+    `     INJURY: ${downCostText(q)} (a held kind stacks a star over; a bed heals it for that fee)`, // D-1112
     ...(traitWants(q).length ? [`     wants: ${traitWants(q).map(w => `${w.trait} ${w.wants}`).join(' · ')}`] : []), // D-0556 item 7
     `     line: ${q.nodes.map((n, k) => `${k + 1}.${nodeText(n)}`).join(' → ')}`,
     ...(eliteLine(q) ? [`     ELITE ${eliteLine(q)!.mod}: ${eliteLine(q)!.text}; ${eliteLine(q)!.softener} (${eliteLine(q)!.who}) answers it for the whole squad: ${eliteLine(q)!.answered}`] : []), // D-0982, R99
@@ -85,7 +86,7 @@ function nextCheck(s: GameState): string[] {
   const run = s.quest.run, n = run?.quest.nodes[run.at];
   if (!run || run.result || n?.kind !== 'check') return [];
   const before = run.quest.nodes.slice(0, run.at).filter(x => x.kind === 'check').length;
-  const c = checkPreview(s, run.quest, run.squad.filter(id => !run.deaths.includes(id)))[before];
+  const c = checkPreview(s, run.quest, run.squad)[before];
   return c ? [`Next check (node ${run.at + 1}): ${c.place}, ${c.skill} by ${c.name} (${c.skill} ${c.level}) ${pct(c.chance)}; ${c.stake}`] : [];
 }
 
@@ -118,7 +119,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
       tallyLine(run), // D-1002: the rewards gained so far, first and loud, after every step
       `${run.quest.title} · ${run.quest.difficulty} Lv ${run.quest.level} · ${line}`,
       `Mods: ${modChips(run.quest).map(c => `${c.mod}${(run.items && Object.values(run.items).some(i => BATTLE_ITEM[i]?.mod === c.mod)) ? ' (answered)' : ''}`).join(' · ') || 'none'}`,
-      `Squad: ${run.squad.map(id => `${unitName(s, id)} ${run.deaths.includes(id) ? 'DEAD' : `${run.hp[id]} HP`}${run.injuries[id]?.length ? ` (+${run.injuries[id]!.length} inj)` : ''}`).join(' · ')}`,
+      `Squad: ${run.squad.map(id => `${unitName(s, id)} ${run.hp[id]} HP${run.injuries[id]?.length ? ` (+${run.injuries[id]!.length} inj)` : ''}`).join(' · ')}`,
       ...(run.items ? [`Packed: ${Object.entries(run.items).map(([u, i]) => `${unitName(s, u)} ${BATTLE_ITEM[i]?.name}${run.spent?.[u] ? ' (used)' : ''}`).join(' · ')}${run.quest.elite ? ` · ${run.quest.elite} ${run.soft ? 'mitigated' : 'in full'}` : ''} · upkeep ${packText(run.upkeep ?? {})}`] : run.quest.elite ? [`Elite: ${run.quest.elite} in full (its T4 item not packed)`] : []),
       ...run.log.slice(-8).map(l => '  ' + l),
       ...nextCheck(s),
@@ -131,11 +132,11 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     return [
       `${run.quest.title}: ${run.result?.toUpperCase()} · ${run.paid ?? run.banked.gold} gold paid (${run.banked.gold} banked${run.payout && run.payout.omens !== 1 ? ` × ${run.payout.omens} omens` : ''}${run.payout ? ` × ${run.payout.cha.toFixed(2)} CHA and traits` : ''}) · ${goods || 'no goods'} · ${run.banked.tickets.length} Unknowns${(run.banked.items ?? []).map(x => ` · ${itemLabel(x)}`).join('')}`,
       ...checksLine(s),
-      ...(s.report ? skillXpLines(s, `SKILL XP: ${QUEST_XP_RULE}`, run.squad.filter(id => !run.deaths.includes(id))) : []), // D-1020
+      ...(s.report ? skillXpLines(s, `SKILL XP: ${QUEST_XP_RULE}`, run.squad) : []), // D-1020
       ...(run.banked.boxes ?? []).map(b => `  ${boxText(b)}`), // D-1099: each lootbox opened on the way, its stars and contents
       ...run.banked.tickets.map(t => `  Unknown: ${ticketShown(t)}`),
       ...rareDrops(run.banked.tickets).map(x => `  *** ${x.headline.toUpperCase()} *** ${ticketShown(x.ticket)} (Lv ${x.ticket.level})`), // D-0426 item 4: the rare find's moment
-      ...run.squad.map(id => `  ${unitName(s, id)}${run.deaths.includes(id) ? ' DIED' : ''}${run.injuries[id]?.length ? ` · injured: ${run.injuries[id]!.join(', ')}` : ''}${(() => { const m = s.roster.mercs.find(x => x.id === id), n = m && !run.deaths.includes(id) ? levelNote(s, m) : null; return n?.state ? ` · ${n.state === 'ready' ? 'LEVEL UP READY' : n.line.toUpperCase()}` : ''; })()}${rewardComment(s, run, id) ? ` · “${rewardComment(s, run, id)}”` : ''}`),
+      ...run.squad.map(id => `  ${unitName(s, id)}${run.injuries[id]?.length ? ` · injured: ${run.injuries[id]!.join(', ')}` : ''}${(() => { const m = s.roster.mercs.find(x => x.id === id), n = m ? levelNote(s, m) : null; return n?.state ? ` · ${n.state === 'ready' ? 'LEVEL UP READY' : n.line.toUpperCase()}` : ''; })()}${rewardComment(s, run, id) ? ` · “${rewardComment(s, run, id)}”` : ''}`),
       ...run.log.map(l => '  · ' + l),
       ...metLines(s),
     ];

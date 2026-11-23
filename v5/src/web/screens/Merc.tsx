@@ -13,7 +13,7 @@ import {
   controlView, defianceOf,
   P, awayIds, jobOf, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captivePrice, marketSale, captiveWants, lessonsFor, lessonStatus, skillXpNeed, costView, effLevel, fightMerc,
   findCaptive, hungerStatus, levelGate, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillAttrText, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
-  tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, attackOf, improvisedText, healFee, healFeeText, relicSlotState, type StarUpRow,
+  tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, attackOf, improvisedText, healFee, healFeeText, injuryFee, injuryLabel, injuryStarText, injuryTenths, worstInjury, relicSlotState, type StarUpRow,
   captiveWardNote, lockText,
 } from '../../engine/index';
 import { MOD } from '../../ai/prompts/common';
@@ -286,11 +286,11 @@ function Traits({ s, m }: { s: GameState; m: Merc }) {
   if (!n) return null;
   return (
     <div className="mc-traits" data-testid="traits">
-      {m.injuries.map((x, i) => <span key={`i${i}`} className="mc-trait inj" {...tip([`✚ ${x.name}`, `${x.attr} ${signedTenths(P.roster.injuryAttrTenths)} until healed`, 'a bed in the Infirmary heals one a week for its fee'])}><span aria-hidden="true">✚</span></span>)}
-      {n > 0 && <span className="mc-injpips" role="img" {...tip(['Injuries', `${n} of ${max}`, `the ${max === 3 ? 'third' : 'last'} one kills`])}>
-        ✚ {Array.from({ length: max }, (_, i) => i === max - 1 ? <span key={i} className={`mc-ip skull${i < n ? ' on' : ''}`}>☠</span> : <span key={i} className={`mc-ip${i < n ? ' on' : ''}`} />)}
+      {m.injuries.map((x, i) => <span key={`i${i}`} className="mc-trait inj" data-testid="injury" {...tip([`✚ ${injuryLabel(x)}`, `${x.attr} ${signedTenths(injuryTenths(x))} until healed`, `treatment ${injuryFee(x.star)} gold`, 'a bed in the Infirmary heals the worst one a week for its fee'])}><span aria-hidden="true">✚</span> {injuryStarText(x.star)}</span>)}
+      {n > 0 && <span className="mc-injpips" role="img" {...tip(['Injuries', `${n} of ${max}`, `past ${max}, a down stacks on a held one`])}>
+        ✚ {Array.from({ length: max }, (_, i) => <span key={i} className={`mc-ip${i < n ? ' on' : ''}`} />)}
       </span>}
-      {n > 0 && !m.thrall && !m.captive && <span className={`mc-injfee${s.gold < healFee(m) ? ' short' : ''}`} data-testid="heal-fee" {...tip(['Treatment fee', `${healFee(m)} gold an injury; a bed heals one a week`, 'short of gold, it waits in the bed'])}>🩹 {healFeeText(s, m)}</span>}
+      {n > 0 && !m.thrall && !m.captive && <span className={`mc-injfee${s.gold < healFee(m) ? ' short' : ''}`} data-testid="heal-fee" {...tip(['Treatment fee', `${injuryLabel(worstInjury(m)!)} next: ${healFee(m)} gold`, 'a bed heals the worst injury a week', 'short of gold, it waits in the bed'])}>🩹 {healFeeText(s, m)}</span>}
     </div>
   );
 }
