@@ -6,8 +6,10 @@ import json, os, sys, re
 from PIL import Image
 import numpy as np
 # round B: text-only rooms, transparent curio sheets
-E = sys.argv[1]; R = os.path.join(E, 'slice', 'raw-b'); C = os.path.join(E, 'slice', 'cut'); os.makedirs(C, exist_ok=True)
-RS = os.path.join(E, 'slice', sys.argv[2] if len(sys.argv) > 2 else 'raw-b')  # the curio sheets' round (raw-c: the sprites' style, point 233)
+# usage: process.py <experiment dir> [sheets dir] [rooms dir] [cut dir] [LOCATION file]  (defaults: the woods, point 239 adds more)
+E = sys.argv[1]; arg = lambda i, d: os.path.join(E, sys.argv[i] if len(sys.argv) > i else d)
+RS = arg(2, 'slice/raw-b')  # the curio sheets (raw-c: the sprites' style, point 233)
+R = arg(3, 'slice/raw-b'); C = arg(4, 'slice/cut'); os.makedirs(C, exist_ok=True); LOCF = arg(5, 'curios/out/wilderness/bandits.json')
 slug = lambda s: re.sub(r'^-|-$', '', re.sub(r'[^a-z0-9]+', '-', s.lower()))
 
 def key(im):
@@ -24,7 +26,7 @@ def key(im):
     return Image.fromarray(rgba, 'RGBA'), alpha
 
 report = {'curios': {}, 'rooms': {}}
-loc = json.load(open(os.path.join(E, 'curios', 'out', 'wilderness', 'bandits.json')))
+loc = json.load(open(LOCF))
 by = {c['name']: c for c in loc['curios']}
 for sh in json.load(open(os.path.join(RS, 'sheets.json'))):
     im = Image.open(os.path.join(RS, sh['id'] + '.png')).convert('RGBA'); W, H = im.size

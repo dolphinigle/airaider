@@ -8,17 +8,32 @@ import fs from 'node:fs';
 
 const STYLE = 'Art style: a hand-painted anime film background, like the backgrounds of a Japanese animated feature film: simplified, clean shapes, soft visible brushwork, gentle gradients, clear light and fresh, bright colour, a little softer and lower in contrast than the cel-shaded characters that will stand in front of it.';
 // round B (the slice's first rooms all copied room 1): one shared palette line instead of room 1 as an input image
-const PALETTE = 'The palette for the whole place: fresh leaf greens, golden-brown earth, grey-green stone, soft midday light.';
-const ROOMLINE = 'This picture is one room of a walk through a single place, seen side-on like a theatre stage from the stalls, at standing height. The walking ground is open and level across the full width, its top edge three quarters of the way down from the top, so the ground fills the bottom quarter, and it runs out through the left edge and the right edge at that same height, so characters can walk in from the left and out to the right. Nothing stands on the walking ground or in front of it: the scene\'s detail stands behind the ground and at the sides. The place shows no people or creatures (statues and carvings are part of the place): it waits for the units the game places on it. Scale: an adult standing on the walking ground would be about two fifths of the picture\'s height, so draw doors, tents, crates, carts and trees to that scale. Lit by plain, even daylight.';
+// one palette a location type (the slice's second LOCATION showed the woods' palette did not fit a castle, point 239)
+const PALETTES = {
+  'Wilderness': 'fresh leaf greens, golden-brown earth, grey-green stone, soft midday light',
+  'Mountains / Frozen North': 'snow white, cold blue shadow, grey granite, dark pine green, pale clear light',
+  'Caves / Undercity': 'deep slate and umber stone, damp green moss, dark water, cool shadow with warm lamplight',
+  'Waterside': 'sea and lake blues, wet sand, weathered grey wood, white foam, bright open light',
+  'Wastes': 'sun-baked ochre and rust, pale sand, bleached bone, hard bright light',
+  'Ruins': 'mossy grey stone, faded ochre plaster, creeping green, soft dusty light',
+  'Settlement': 'warm timber browns, whitewashed walls, red tile roofs, cobble grey, friendly daylight',
+  'Stronghold': 'cold grey castle stone, deep crimson and black hangings, dark oak, warm candle gold, pale light through tall windows',
+  'Sanctum': 'pale marble and limestone, gold leaf, coloured glass, soft holy light',
+  'Otherworld': 'strange violets and teals, glowing pale accents, dreamlike soft light',
+};
+const palette = (type) => `The palette for the whole place: ${PALETTES[type] || PALETTES.Wilderness}.`;
+// a sign that is a creature (bats, crows) would break "no creatures": skip it here; the particle read adds flocks where the image has a roost
+const CREATURE = /^(bats|crows|ravens|rats|spiders|flies|gulls)$/i;
+const ROOMLINE = 'This picture is one room of a walk through a single place, seen side-on like a theatre stage from the stalls, at standing height. The walking ground is open and level across the full width, its top edge three quarters of the way down from the top, so the ground fills the bottom quarter, and it runs out through the left edge and the right edge at that same height, so characters can walk in from the left and out to the right. Nothing stands on the walking ground or in front of it: the scene\'s detail stands behind the ground and at the sides. The place shows no people or creatures (statues and carvings are part of the place): it waits for the units the game places on it. Scale: an adult standing on the walking ground would be about two fifths of the picture\'s height, so draw doors, furniture, crates and trees to that scale. Lit by plain, even daylight.';
 const SKY = 'Every part of the picture where sky would show, the open sky and each gap of sky between trees or through windows, is filled with one flat, pure magenta colour (#FF00FF), exactly the same colour everywhere, with crisp edges and no haze, mist or soft fading into it; the land and buildings themselves hold no magenta.';
 const SAME = 'The input image is an earlier room of this same place: keep its art style, palette, materials and light exactly; this is a different spot further along the same walk.';
 // a boss room keeps the back centre clear: the game places the hoard's curios there behind the boss (points 176-178)
 const HOARD = 'Behind the walking ground at the centre, leave an open, empty patch of floor: the game places a treasure pile there.';
 
 export function roomPrompt(loc, room, first, signs, line, i = 0) {
-  const sign = signs.split(', ')[i % signs.split(', ').length]; // one sign of the enemy a room, in turn (round B)
+  const sg = signs.split(', ').filter((x) => !CREATURE.test(x)), sign = sg[i % sg.length]; // one sign of the enemy a room, in turn (round B); no creatures
   return [
-    STYLE, PALETTE, ROOMLINE,
+    STYLE, palette(loc.locationType), ROOMLINE,
     `The place: ${loc.location.replace(/^The /, 'the ')}, ${line}, held by ${loc.enemy.toLowerCase()}; in this spot one small sign of them shows at the side: ${sign}.`,
     `This room: ${room.look}.`,
     room.hosts.includes('boss') ? HOARD : '',
@@ -30,12 +45,12 @@ export function roomPrompt(loc, room, first, signs, line, i = 0) {
 // the curios take the sprites' art style (point 233), the mercs' style strip (E-0393 style-ref.png) as the input image, not the rooms' painting
 const CURIO_STYLE = 'Art style: props for a Japanese anime mobile gacha game, drawn to match the game\'s character sprites: clean anime art with crisp lineart, cel shading in flat colour areas with one soft shadow tone, bright clear colours. The input image shows four of the game\'s hero sprites, a style reference only: match their line, shading and colouring; the picture shows only the props described below.';
 const SIZE_WORD = { small: 'a small thing, knee to waist high', medium: 'about a person\'s size', large: 'large, a little taller and wider than a person' };
-export function curioSheetPrompt(a, b) {
+export function curioSheetPrompt(a, b, type = 'Wilderness') {
   const row = (c, which) => `${which} row, ${c.name.toLowerCase()} (${SIZE_WORD[c.size]}): the left cell shows ${c.look}; the right cell shows ${c.opened}.`;
   return [
-    CURIO_STYLE, PALETTE.replace('the whole place', 'these props'),
+    CURIO_STYLE, palette(type).replace('the whole place', 'these props'),
     'This picture is a sheet of four separate cut-out game props in a 2 × 2 grid: each cell is one quarter of the picture, and wide empty gaps lie between the cells. The background is fully transparent: no floor, no ground band, no scenery, no sky, no glow or vignette, only a small soft shadow right under each prop.',
-    row(a, 'The top'), row(b, 'The bottom'),
+    row(a, 'The top'), b ? row(b, 'The bottom') : 'The bottom row is left empty.',
     'Each prop is seen side-on at standing height, as it will stand on the ground of a side-on game stage: whole, centred in its cell, its base on the lower part of the cell, never touching the cell\'s edges. The two cells of a row are the same prop at the same size, position and view; only its state changes. Each prop\'s front faces the left side of the picture, where the heroes walk in from (point 234). No text, no labels, no frames or grid lines. Lit by plain, even daylight. Any person shown is an adult, kept unspecific (no named or famous look; the face shows only as much as the scene needs) and attractive in the game\'s way: a man is a broad-shouldered, muscular hunk, a woman curvy and fit; tasteful and non-explicit.',
   ].join(' ');
 }

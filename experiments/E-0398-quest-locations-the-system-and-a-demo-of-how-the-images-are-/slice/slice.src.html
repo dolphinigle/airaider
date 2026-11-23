@@ -66,11 +66,12 @@ header, section { display: flex; flex-direction: column; gap: 14px; }
 <header>
   <div class="eyebrow">E-0398 version 25 · the vertical slice · D-1103 points 221-231</div>
   <h1>Quest Slice</h1>
-  <p class="lede">One LOCATION drawn end to end: Bandits in the Wilderness, "the robbers' woods". Its 12 rooms and 14 curios are drawn, cut out and read for particles by Haiku. Here a dealt quest walks through them, with the hour, the weather and the glows. The squad is the wolfkin two-hander and two of the demo's mercs; the foe is a stand-in.</p>
+  <p class="lede">LOCATIONs drawn end to end through one pipeline: their 12 rooms and their curios drawn, cut out and read for particles by Haiku, then a dealt quest walked through them with the hour, the weather and the glows. First Bandits in the Wilderness (approved, point 239), then Vampires in the Stronghold. The squad is the wolfkin two-hander and two of the demo's mercs; the foe is a stand-in.</p>
 </header>
 
 <section>
   <div class="bar">
+    <label class="note">LOCATION <select id="locpick"></select></label>
     <button class="btn" id="deal">Deal a quest</button>
     <button class="btn" id="prev">◀</button><button class="btn" id="next">Next ▶</button>
     <button class="btn go" id="pass">Pass the check</button>
@@ -98,13 +99,13 @@ header, section { display: flex; flex-direction: column; gap: 14px; }
 </section>
 
 <section>
-  <div class="sec-head"><h2>The 12 rooms</h2></div>
+  <div class="sec-head"><h2 id="rooms-h">The rooms</h2></div>
   <p class="note">Click one to show it on the stage. Each shows its hosts and the particle sources the read found.</p>
   <div class="rooms" id="rooms"></div>
 </section>
 
 <section>
-  <div class="sec-head"><h2>The 14 curios, unopened and opened</h2></div>
+  <div class="sec-head"><h2 id="curios-h">The curios, unopened and opened</h2></div>
   <div class="curios" id="curios"></div>
 </section>
 </div>
@@ -117,8 +118,10 @@ header, section { display: flex; flex-direction: column; gap: 14px; }
   const land = document.createElement('canvas'); land.width = W; land.height = H; const lx = land.getContext('2d');
   const act = document.createElement('canvas'); act.width = W; act.height = H; const ax = act.getContext('2d'); // the actors: lit more softly than the room
   const IMG = {}; const img = (k, src) => IMG[k] || (IMG[k] = Object.assign(new Image(), { src }));
-  const LOC = DATA.loc, CUR = DATA.curios, ROOMS = DATA.rooms.map(r => ({ ...LOC.rooms.find(x => x.name === r.name), ...r }));
-  const roomBy = Object.fromEntries(ROOMS.map(r => [r.name, r]));
+  // several LOCATIONs (point 239: one more after the woods); the picker switches the stage and the galleries
+  let LOC, CUR, ROOMS, roomBy;
+  function setLoc(i) { const L = DATA.locs[i]; LOC = L.loc; CUR = L.curios; ROOMS = L.rooms.map(r => ({ ...LOC.rooms.find(x => x.name === r.name), ...r })); roomBy = Object.fromEntries(ROOMS.map(r => [r.name, r])); }
+  setLoc(0);
   const rnd = a => a[Math.floor(Math.random() * a.length)];
   const KEYS = [['gold', 'Gold'], ['lootbox', 'Loot box'], ['recruit', 'Recruit'], ['captive', 'Captive'], ['material', 'Material'], ['goods', 'Goods'], ['item', 'Valuable item'],
     ['healing', 'Healing'], ['injure', 'Injure'], ['strengthen', 'Strengthen'], ['weaken', 'Weaken'], ['gate', 'Gate'], ['wound', 'Wound']];
@@ -240,6 +243,7 @@ header, section { display: flex; flex-direction: column; gap: 14px; }
   $('nodes').onclick = e => { const i = e.target.dataset.i; if (i !== undefined) { S.free = null; go(+i); } };
 
   // ---------- the galleries ----------
+  function galleries() {
   $('rooms').innerHTML = ROOMS.map(r => `<div class="room" data-r="${r.name}"><img src="${r.src}" alt="${r.name}" loading="lazy"><span><b>${r.name}</b> · ${LOC.rooms.find(x => x.name === r.name).hosts.join(', ')}</span><span class="note">particles: ${r.particles.map(s => s.type).join(', ') || 'none'}</span></div>`).join('');
   $('rooms').onclick = e => { const el = e.target.closest('.room'); if (!el) return; S.free = el.dataset.r; S.t0 = performance.now(); ui(); $('cv').scrollIntoView({ behavior: 'smooth', block: 'center' }); };
   $('curios').innerHTML = LOC.curios.map(c => { const st = CUR[c.name];
@@ -248,7 +252,11 @@ header, section { display: flex; flex-direction: column; gap: 14px; }
       <div class="pair"><figure><img src="${st.closed.src}" alt="${c.name}, unopened"><figcaption>unopened · ${st.closed.particles.map(s => s.type).join(', ') || 'no particles'}</figcaption></figure>
       <figure><img src="${st.open.src}" alt="${c.name}, opened"><figcaption>opened · ${st.open.particles.map(s => s.type).join(', ') || 'no particles'}</figcaption></figure></div>
       <div class="note">${c.look}<br>Opened: ${c.opened}</div></div>`; }).join('');
+  $('rooms-h').textContent = `The ${ROOMS.length} rooms`; $('curios-h').textContent = `The ${LOC.curios.length} curios, unopened and opened`;
+  }
+  $('locpick').innerHTML = DATA.locs.map((L, i) => `<option value="${i}">${L.loc.enemy} in the ${L.loc.locationType}: ${L.loc.location}</option>`).join('');
+  $('locpick').onchange = e => { setLoc(+e.target.value); galleries(); deal(); };
   $('cost').textContent = DATA.cost;
-  deal(); requestAnimationFrame(frame);
+  galleries(); deal(); requestAnimationFrame(frame);
 })();
 </script>

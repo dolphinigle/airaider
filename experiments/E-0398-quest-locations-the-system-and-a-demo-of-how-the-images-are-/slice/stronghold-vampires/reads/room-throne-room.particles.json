@@ -1,0 +1,58 @@
+{
+ "_doc": "Particle sources read by Haiku (tools/particles-read.mjs, kind \"room background\"), checked by code; x/y centre, w/h size, fractions of the image.",
+ "sources": [
+  {
+   "type": "flame",
+   "x": 0.166,
+   "y": 0.42,
+   "w": 0.049,
+   "h": 0.056,
+   "color": "#ffb35c"
+  },
+  {
+   "type": "flame",
+   "x": 0.776,
+   "y": 0.42,
+   "w": 0.046,
+   "h": 0.062,
+   "color": "#ffb35c"
+  },
+  {
+   "type": "flame",
+   "x": 0.986,
+   "y": 0.438,
+   "w": 0.029,
+   "h": 0.061,
+   "color": "#ffb35c"
+  }
+ ],
+ "dropped": [
+  {
+   "type": "window",
+   "x": 0.281,
+   "y": 0.289,
+   "w": 0.056,
+   "h": 0.515,
+   "color": "#ff2bd6",
+   "why": "no bright warm pixel there"
+  },
+  {
+   "type": "window",
+   "x": 0.476,
+   "y": 0.277,
+   "w": 0.098,
+   "h": 0.541,
+   "color": "#ff2bd6",
+   "why": "no bright warm pixel there"
+  },
+  {
+   "type": "window",
+   "x": 0.67,
+   "y": 0.287,
+   "w": 0.057,
+   "h": 0.521,
+   "color": "#ff2bd6",
+   "why": "no bright warm pixel there"
+  }
+ ]
+}

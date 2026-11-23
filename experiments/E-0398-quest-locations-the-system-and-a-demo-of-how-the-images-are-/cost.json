@@ -1739,5 +1739,467 @@
    "total_tokens": 1592
   },
   "cost": 0.0252
+ },
+ {
+  "at": "2026-11-23T19:59:45.145Z",
+  "round": "slice",
+  "tag": "room-rose-garden",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 444,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 444
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 746
+  },
+  "cost": 0.01128
+ },
+ {
+  "at": "2026-11-23T19:59:45.997Z",
+  "round": "slice",
+  "tag": "room-castle-gate",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 448,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 448
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 750
+  },
+  "cost": 0.0113
+ },
+ {
+  "at": "2026-11-23T19:59:46.773Z",
+  "round": "slice",
+  "tag": "room-great-hall",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 482,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 482
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 784
+  },
+  "cost": 0.01147
+ },
+ {
+  "at": "2026-11-23T19:59:46.914Z",
+  "round": "slice",
+  "tag": "room-outer-courtyard",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 447,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 447
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 749
+  },
+  "cost": 0.01129
+ },
+ {
+  "at": "2026-11-23T20:00:01.375Z",
+  "round": "slice",
+  "tag": "room-throne-room",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 476,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 476
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 778
+  },
+  "cost": 0.01144
+ },
+ {
+  "at": "2026-11-23T20:00:04.122Z",
+  "round": "slice",
+  "tag": "room-wine-cellar",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 445,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 445
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 747
+  },
+  "cost": 0.01128
+ },
+ {
+  "at": "2026-11-23T20:00:04.190Z",
+  "round": "slice",
+  "tag": "room-crypt",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 440,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 440
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 742
+  },
+  "cost": 0.01126
+ },
+ {
+  "at": "2026-11-23T20:00:05.622Z",
+  "round": "slice",
+  "tag": "room-chapel",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 438,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 438
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 740
+  },
+  "cost": 0.01125
+ },
+ {
+  "at": "2026-11-23T20:00:17.793Z",
+  "round": "slice",
+  "tag": "room-dungeon",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 439,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 439
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 741
+  },
+  "cost": 0.01125
+ },
+ {
+  "at": "2026-11-23T20:00:21.851Z",
+  "round": "slice",
+  "tag": "room-portrait-gallery",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 439,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 439
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 741
+  },
+  "cost": 0.01125
+ },
+ {
+  "at": "2026-11-23T20:00:22.160Z",
+  "round": "slice",
+  "tag": "room-armoury",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 448,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 448
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 750
+  },
+  "cost": 0.0113
+ },
+ {
+  "at": "2026-11-23T20:00:23.164Z",
+  "round": "slice",
+  "tag": "room-blood-laboratory",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 447,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 447
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 749
+  },
+  "cost": 0.01129
+ },
+ {
+  "at": "2026-11-23T20:00:33.049Z",
+  "round": "slice",
+  "tag": "room-battlements",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 469,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 469
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 771
+  },
+  "cost": 0.01141
+ },
+ {
+  "at": "2026-11-23T20:00:39.137Z",
+  "round": "slice",
+  "tag": "room-treasury",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 451,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 451
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 753
+  },
+  "cost": 0.01132
+ },
+ {
+  "at": "2026-11-23T20:01:01.606Z",
+  "round": "slice",
+  "tag": "sheet-noble-s-sarcophagus",
+  "size": "1536x1536",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1066,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 554
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1694
+  },
+  "cost": 0.02571
+ },
+ {
+  "at": "2026-11-23T20:01:03.931Z",
+  "round": "slice",
+  "tag": "sheet-bled-prisoner-in-a-cage",
+  "size": "1536x1536",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1089,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 577
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1717
+  },
+  "cost": 0.02582
+ },
+ {
+  "at": "2026-11-23T20:01:06.044Z",
+  "round": "slice",
+  "tag": "sheet-dozing-steward",
+  "size": "1536x1536",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1090,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 578
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1718
+  },
+  "cost": 0.02583
+ },
+ {
+  "at": "2026-11-23T20:01:07.696Z",
+  "round": "slice",
+  "tag": "sheet-blood-wine-casks",
+  "size": "1536x1536",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1059,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 547
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1687
+  },
+  "cost": 0.02567
+ },
+ {
+  "at": "2026-11-23T20:01:25.149Z",
+  "round": "slice",
+  "tag": "sheet-chapel-font",
+  "size": "1536x1536",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1032,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 520
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1660
+  },
+  "cost": 0.02554
+ },
+ {
+  "at": "2026-11-23T20:01:28.968Z",
+  "round": "slice",
+  "tag": "sheet-rack-of-silver-blades",
+  "size": "1536x1536",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1046,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 534
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1674
+  },
+  "cost": 0.02561
+ },
+ {
+  "at": "2026-11-23T20:01:29.990Z",
+  "round": "slice",
+  "tag": "sheet-chained-iron-gate",
+  "size": "1536x1536",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1040,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 528
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1668
+  },
+  "cost": 0.02558
  }
 ]

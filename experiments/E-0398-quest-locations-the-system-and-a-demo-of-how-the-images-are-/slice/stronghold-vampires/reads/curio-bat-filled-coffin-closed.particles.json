@@ -1,0 +1,64 @@
+{
+ "_doc": "Particle sources read by Haiku (tools/particles-read.mjs, kind \"prop on a transparent background (shown on grey)\"), checked by code; x/y centre, w/h size, fractions of the image.",
+ "sources": [
+  {
+   "type": "breath",
+   "x": 0.243,
+   "y": 0.245,
+   "w": 0.02,
+   "h": 0.02,
+   "color": "#d8dde3"
+  },
+  {
+   "type": "breath",
+   "x": 0.357,
+   "y": 0.245,
+   "w": 0.02,
+   "h": 0.02,
+   "color": "#d8dde3"
+  },
+  {
+   "type": "breath",
+   "x": 0.525,
+   "y": 0.248,
+   "w": 0.02,
+   "h": 0.02,
+   "color": "#d8dde3"
+  },
+  {
+   "type": "breath",
+   "x": 0.743,
+   "y": 0.324,
+   "w": 0.02,
+   "h": 0.02,
+   "color": "#d8dde3"
+  },
+  {
+   "type": "breath",
+   "x": 0.321,
+   "y": 0.381,
+   "w": 0.02,
+   "h": 0.02,
+   "color": "#d8dde3"
+  },
+  {
+   "type": "breath",
+   "x": 0.729,
+   "y": 0.439,
+   "w": 0.02,
+   "h": 0.02,
+   "color": "#d8dde3"
+  }
+ ],
+ "dropped": [
+  {
+   "type": "flock",
+   "x": 0.5,
+   "y": 0.27,
+   "w": 0.9,
+   "h": 0.4,
+   "color": "#2b1f33",
+   "why": "an ambient room effect on a prop"
+  }
+ ]
+}

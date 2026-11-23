@@ -1,0 +1,54 @@
+{
+ "_doc": "Particle sources read by Haiku (tools/particles-read.mjs, kind \"prop on a transparent background (shown on grey)\"), checked by code; x/y centre, w/h size, fractions of the image.",
+ "sources": [
+  {
+   "type": "flame",
+   "x": 0.209,
+   "y": 0.44,
+   "w": 0.03,
+   "h": 0.05,
+   "color": "#ffb35c"
+  },
+  {
+   "type": "flame",
+   "x": 0.723,
+   "y": 0.262,
+   "w": 0.02,
+   "h": 0.04,
+   "color": "#ffc766"
+  },
+  {
+   "type": "flame",
+   "x": 0.766,
+   "y": 0.302,
+   "w": 0.02,
+   "h": 0.03,
+   "color": "#ffc766"
+  },
+  {
+   "type": "flame",
+   "x": 0.685,
+   "y": 0.316,
+   "w": 0.02,
+   "h": 0.03,
+   "color": "#ffc766"
+  },
+  {
+   "type": "bubbles",
+   "x": 0.651,
+   "y": 0.467,
+   "w": 0.06,
+   "h": 0.1,
+   "color": "#e0405a"
+  },
+  {
+   "type": "bubbles",
+   "x": 0.45,
+   "y": 0.385,
+   "w": 0.1,
+   "h": 0.1,
+   "color": "#e0405a"
+  }
+ ],
+ "dropped": []
+}

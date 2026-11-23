@@ -1,0 +1,60 @@
+{
+ "_doc": "Particle sources read by Haiku (tools/particles-read.mjs, kind \"prop on a transparent background (shown on grey)\"), checked by code; x/y centre, w/h size, fractions of the image.",
+ "sources": [
+  {
+   "type": "drips",
+   "x": 0.135,
+   "y": 0.47,
+   "w": 0.07,
+   "h": 0.13,
+   "color": "#8b0000"
+  }
+ ],
+ "dropped": [
+  {
+   "type": "flame",
+   "x": 0.152,
+   "y": 0.177,
+   "w": 0.017,
+   "h": 0.038,
+   "color": "#ffb35c",
+   "why": "no bright warm pixel there"
+  },
+  {
+   "type": "flame",
+   "x": 0.274,
+   "y": 0.123,
+   "w": 0.017,
+   "h": 0.046,
+   "color": "#ffb35c",
+   "why": "no bright warm pixel there"
+  },
+  {
+   "type": "flame",
+   "x": 0.341,
+   "y": 0.254,
+   "w": 0.015,
+   "h": 0.035,
+   "color": "#ffb35c",
+   "why": "no bright warm pixel there"
+  },
+  {
+   "type": "flame",
+   "x": 0.781,
+   "y": 0.162,
+   "w": 0.017,
+   "h": 0.04,
+   "color": "#ffb35c",
+   "why": "no bright warm pixel there"
+  },
+  {
+   "type": "flame",
+   "x": 0.871,
+   "y": 0.219,
+   "w": 0.017,
+   "h": 0.035,
+   "color": "#ffb35c",
+   "why": "no bright warm pixel there"
+  }
+ ]
+}

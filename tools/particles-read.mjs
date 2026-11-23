@@ -2,6 +2,9 @@
 // once per image, a cheap vision model (Haiku, through the Claude CLI on the subscription) lists the image's particle sources;
 // code checks them, and the answer is saved beside the image as <image>.particles.json. No AI runs while the game plays.
 // Always a CHEAP model (D-1103 point 233): Haiku here; in the shipped game the provider's cheapest vision model, never the quest-text model.
+// Cost (measured, E-0398): one read $0.0037 at API rates; our prompt ~1k tokens, the image ~1.5k, the CLI's own overhead ~49k (mostly cached),
+// the answer ~1.1k (745 of it thinking). At scale (thousands of images): call the API directly (no CLI overhead), cache the fixed prompt,
+// no thinking; the type lines stay, they are what tells a torch from a lit window (D-1103 point 240).
 //   node tools/particles-read.mjs <kind> <image.png>...     kind: "room background" | "prop on a magenta background" | "character sprite"
 // An image that already has its .particles.json is skipped. Runs two reads at a time (machine limits).
 import fs from 'node:fs';

@@ -1,0 +1,14 @@
+{
+ "_doc": "Particle sources read by Haiku (tools/particles-read.mjs, kind \"prop on a transparent background (shown on grey)\"), checked by code; x/y centre, w/h size, fractions of the image.",
+ "sources": [
+  {
+   "type": "water",
+   "x": 0.43,
+   "y": 0.15,
+   "w": 0.66,
+   "h": 0.11,
+   "color": "#a8d8ea"
+  }
+ ],
+ "dropped": []
+}

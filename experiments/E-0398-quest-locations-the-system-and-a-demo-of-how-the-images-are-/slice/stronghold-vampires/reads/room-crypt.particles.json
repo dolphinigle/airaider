@@ -1,0 +1,94 @@
+{
+ "_doc": "Particle sources read by Haiku (tools/particles-read.mjs, kind \"room background\"), checked by code; x/y centre, w/h size, fractions of the image.",
+ "sources": [
+  {
+   "type": "flame",
+   "x": 0.155,
+   "y": 0.52,
+   "w": 0.035,
+   "h": 0.06,
+   "color": "#ffb35c"
+  },
+  {
+   "type": "flame",
+   "x": 0.416,
+   "y": 0.502,
+   "w": 0.03,
+   "h": 0.06,
+   "color": "#ffb35c"
+  },
+  {
+   "type": "flame",
+   "x": 0.657,
+   "y": 0.502,
+   "w": 0.03,
+   "h": 0.06,
+   "color": "#ffb35c"
+  },
+  {
+   "type": "flame",
+   "x": 0.926,
+   "y": 0.524,
+   "w": 0.035,
+   "h": 0.06,
+   "color": "#ffb35c"
+  },
+  {
+   "type": "flame",
+   "x": 0.364,
+   "y": 0.216,
+   "w": 0.015,
+   "h": 0.03,
+   "color": "#ffb35c"
+  },
+  {
+   "type": "flame",
+   "x": 0.754,
+   "y": 0.216,
+   "w": 0.015,
+   "h": 0.03,
+   "color": "#ffb35c"
+  },
+  {
+   "type": "flame",
+   "x": 0.361,
+   "y": 0.368,
+   "w": 0.015,
+   "h": 0.03,
+   "color": "#ffb35c"
+  },
+  {
+   "type": "flame",
+   "x": 0.763,
+   "y": 0.368,
+   "w": 0.015,
+   "h": 0.03,
+   "color": "#ffb35c"
+  },
+  {
+   "type": "flame",
+   "x": 0.311,
+   "y": 0.515,
+   "w": 0.015,
+   "h": 0.03,
+   "color": "#ffb35c"
+  },
+  {
+   "type": "flame",
+   "x": 0.379,
+   "y": 0.515,
+   "w": 0.015,
+   "h": 0.03,
+   "color": "#ffb35c"
+  },
+  {
+   "type": "flame",
+   "x": 0.689,
+   "y": 0.515,
+   "w": 0.015,
+   "h": 0.03,
+   "color": "#ffb35c"
+  }
+ ],
+ "dropped": []
+}

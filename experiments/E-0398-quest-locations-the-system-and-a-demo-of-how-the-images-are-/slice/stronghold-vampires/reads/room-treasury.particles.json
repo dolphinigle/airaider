@@ -1,0 +1,30 @@
+{
+ "_doc": "Particle sources read by Haiku (tools/particles-read.mjs, kind \"room background\"), checked by code; x/y centre, w/h size, fractions of the image.",
+ "sources": [
+  {
+   "type": "flame",
+   "x": 0.313,
+   "y": 0.481,
+   "w": 0.02,
+   "h": 0.04,
+   "color": "#ffb35c"
+  },
+  {
+   "type": "flame",
+   "x": 0.673,
+   "y": 0.479,
+   "w": 0.02,
+   "h": 0.04,
+   "color": "#ffb35c"
+  },
+  {
+   "type": "rays",
+   "x": 0.818,
+   "y": 0.165,
+   "w": 0.071,
+   "h": 0.204,
+   "color": "#ff33ff"
+  }
+ ],
+ "dropped": []
+}

@@ -10,7 +10,7 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const MODEL = 'gpt-image-2.5-sunburst', Q = 'medium', RUN_CAP = 1.2;
 const env = fs.readFileSync('/home/irvan/airaider/.env', 'utf8');
 const KEY = env.match(/^OPENAI_API_KEY=(.*)$/m)?.[1].trim().replace(/^["']|["']$/g, '');
-const LOCF = path.join(here, 'curios/out/wilderness/bandits.json');
+const LOCF = path.join(here, process.env.LOC || 'curios/out/wilderness/bandits.json'); // point 239: any LOCATION
 const STYLE_PNG = path.join(here, '../E-0393-enemy-sprite-sheets-third-layout-narrow-corpse-pile-battle-c/style-ref.png'); // the sprites' style (point 233)
 const loc = JSON.parse(fs.readFileSync(LOCF, 'utf8'));
 const inp = JSON.parse(fs.readFileSync(path.join(here, 'curios/input.json'), 'utf8'))[loc.locationType].find((x) => x.enemy === loc.enemy);
@@ -55,8 +55,8 @@ if (what === 'rooms') {
 }
 if (what === 'curios') {
   const cs = loc.curios, pairs = [];
-  for (let i = 0; i < cs.length; i += 2) pairs.push([cs[i], cs[i + 1] || cs[0]]);
-  fs.writeFileSync(path.join(dir, 'sheets.json'), JSON.stringify(pairs.map(([a, b]) => ({ id: 'sheet-' + slug(a.name), top: a.name, bottom: b.name })), null, 1));
-  await pool(pairs.map(([a, b]) => () => draw('sheet-' + slug(a.name), curioSheetPrompt(a, b), '1536x1536', STYLE_PNG)));
+  for (let i = 0; i < cs.length; i += 2) pairs.push([cs[i], cs[i + 1] || null]);
+  fs.writeFileSync(path.join(dir, 'sheets.json'), JSON.stringify(pairs.map(([a, b]) => ({ id: 'sheet-' + slug(a.name), top: a.name, bottom: b ? b.name : null })), null, 1));
+  await pool(pairs.map(([a, b]) => () => draw('sheet-' + slug(a.name), curioSheetPrompt(a, b, loc.locationType), '1536x1536', STYLE_PNG)));
 }
 console.log('this run $' + runSpent.toFixed(4));
