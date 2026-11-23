@@ -2,9 +2,11 @@
 // and small formatting. No rule, number or game decision lives here (D-0201): anything a screen needs that the rules decide comes from the
 // engine's state, choices() or its read helpers.
 
-import type { Choice, Command, GameState, Merc } from '../engine/types';
+import type { Choice, Command, Foe, GameState, Merc } from '../engine/types';
 import { BATTLE_GLYPH, SKILL_GLYPH, TYPE_GLYPH, artKey, manpowerWarn } from '../engine/index';
 import UNIT_ART from './unit-art.json';
+import FOE_ART_JSON from './foe-art.json';
+import FOES_JSON from '../engine/data/foes.json';
 
 /** X2: the skills' glyphs from the engine's one icon registry (data/icons.ts). */
 export const SKILL_ICON: Record<string, string> = { ...SKILL_GLYPH, ...BATTLE_GLYPH };
@@ -100,9 +102,45 @@ export const mercFace = (m: Pick<Merc, 'skills' | 'traits'> | undefined, mood: M
   return k ? `img/units/${k}-face${mood !== 'neutral' && hasArt(k) ? '-' + mood : ''}.webp` : null;
 };
 /** A foe family's sheet (D-0310, D-0323): a boss wears its family's -boss sheet; no splash, celebrate or work cells, so those show idle.
- * 'face' is the 256px head crop of the idle cell (scripts/cut-foe-faces.py), for the quest posters. */
+ * 'face' is the 256px head crop of the idle cell (scripts/cut-foe-faces.py), for the quest posters. The fallback for an enemy type
+ * without its own sheet (foeTypeImg). */
 export const foeImg = (family: string, pose: Pose | 'face', boss = false): string =>
   `img/units/foes/${(family || 'Unknown').toLowerCase()}${boss ? '-boss' : ''}-${pose === 'celebrate' || pose === 'work' ? 'idle' : pose}.webp`;
+
+// ------------------------------------------------------------ enemy-type sheets (D-1103 points 168-169, E-0388; scripts/cut-foe-sheets.py)
+
+/** The enemy types with their own sheet (foe-art.json: slug -> type and the figure's height). One sheet a type; a boss wears it bigger. */
+const FOE_ART = FOE_ART_JSON as Record<string, { type: string; cm: number }>;
+export const foeSlug = (type: string | undefined): string => (type ?? '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+export const hasFoeArt = (type: string | undefined): boolean => foeSlug(type) in FOE_ART;
+/** Abilities that work by an effect, not a big hit (heal, ward, rally, weaken, mark, the area spells): their user plays the cast pair. */
+const CAST_ABILITIES = new Set(['heal', 'selfheal', 'ward', 'rally', 'inspire', 'empower', 'weaken', 'areaweak', 'mark', 'area', 'slowarea', 'areastun', 'areadot', 'puredot', 'slowpuredot']);
+const ARCH_CLS = new Map((FOES_JSON as { archetypes: { name: string; cls: string }[] }).archetypes.map(a => [a.name, a.cls]));
+/** Whether a foe plays the cast wind-up and cast for its action: a Magic or Spirit archetype, or an effect ability (E-0388). */
+export const foeCasts = (f: Pick<Foe, 'arch' | 'ability'>): boolean =>
+  (!!f.arch && ['Magic', 'Spirit'].includes(ARCH_CLS.get(f.arch) ?? '')) || (!!f.ability && CAST_ABILITIES.has(f.ability));
+/** A type sheet's frame for an act (the sheet: idle, idle-b, windup, attack, hurt, corpse, cast-windup, cast). Idle loops its breath;
+ * a foe without a walk frame enters in idle while the ground scrolls; the beat's wind-up and blow are the attack pair, or the cast pair
+ * for a caster; a downed foe lies as its corpse; a held pose stands idle. */
+export const foePlay = (type: string | undefined, act: Act, cast = false, down = false): { src: string[]; ms: number; loop: boolean } | null => {
+  const k = foeSlug(type);
+  if (!(k in FOE_ART)) return null;
+  const f = (...n: string[]): string[] => n.map(x => `img/units/foes/type/${k}-${x}.webp`);
+  if (down) return { src: f('corpse'), ms: 0, loop: false };
+  if (act === 'windup') return { src: f(cast ? 'cast-windup' : 'windup'), ms: 0, loop: false };
+  if (act === 'blow') return { src: f(cast ? 'cast' : 'attack'), ms: 0, loop: false };
+  if (act === 'attack') return { src: f(cast ? 'cast-windup' : 'windup', cast ? 'cast' : 'attack'), ms: 140, loop: false };
+  if (act === 'hurt') return { src: f('hurt'), ms: 0, loop: false };
+  return { src: f('idle', 'idle-b'), ms: 520, loop: true };
+};
+/** Every frame of a type's sheet (preloading, and the stage keeps them all mounted). */
+export const foeFrames = (type: string | undefined): string[] => {
+  const k = foeSlug(type);
+  return k in FOE_ART ? ['idle', 'idle-b', 'windup', 'attack', 'hurt', 'corpse', 'cast-windup', 'cast'].map(x => `img/units/foes/type/${k}-${x}.webp`) : [];
+};
+/** A type's still picture (the quest card, the bars' headroom): its own sheet, else the family's (foeImg). */
+export const foeTypeImg = (type: string | undefined, family: string, pose: 'idle' | 'face', boss = false): string =>
+  hasFoeArt(type) ? `img/units/foes/type/${foeSlug(type)}-${pose}.webp` : foeImg(family, pose, boss);
 
 /** Heights in cm, top of head (E-0041 prompt.mjs HEIGHTS): the GUI scales sprites and splashes by them. Looks only. */
 const HEIGHTS: Record<string, [number, number]> = {

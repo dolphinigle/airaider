@@ -1,0 +1,86 @@
+{
+ "bandits": {
+  "type": "Bandits",
+  "cm": 172
+ },
+ "beasts": {
+  "type": "Beasts",
+  "cm": 240
+ },
+ "constructs": {
+  "type": "Constructs",
+  "cm": 230
+ },
+ "cultists": {
+  "type": "Cultists",
+  "cm": 170
+ },
+ "demons": {
+  "type": "Demons",
+  "cm": 225
+ },
+ "dragons": {
+  "type": "Dragons",
+  "cm": 270
+ },
+ "eldritch": {
+  "type": "Eldritch",
+  "cm": 200
+ },
+ "ensorcelled-thralls": {
+  "type": "Ensorcelled thralls",
+  "cm": 182
+ },
+ "gargoyles": {
+  "type": "Gargoyles",
+  "cm": 210
+ },
+ "ghosts": {
+  "type": "Ghosts",
+  "cm": 195
+ },
+ "greenskins": {
+  "type": "Greenskins",
+  "cm": 205
+ },
+ "inquisitors": {
+  "type": "Inquisitors",
+  "cm": 176
+ },
+ "insects": {
+  "type": "Insects",
+  "cm": 200
+ },
+ "mermen": {
+  "type": "Mermen",
+  "cm": 190
+ },
+ "plants": {
+  "type": "Plants",
+  "cm": 190
+ },
+ "skeletons": {
+  "type": "Skeletons",
+  "cm": 180
+ },
+ "slimes": {
+  "type": "Slimes",
+  "cm": 130
+ },
+ "soldiers": {
+  "type": "Soldiers",
+  "cm": 183
+ },
+ "tribesmen": {
+  "type": "Tribesmen",
+  "cm": 188
+ },
+ "unknown": {
+  "type": "Unknown",
+  "cm": 180
+ },
+ "vampires": {
+  "type": "Vampires",
+  "cm": 178
+ }
+}

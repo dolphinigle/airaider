@@ -14,7 +14,7 @@ import {
   attackOf, placeBonus, placeRule, shownSquad, targetingOpen, ticketShown, worldView, lockedPlaces, weeksLeft, P, type LockedPlace,
   BATTLE_ITEM, eliteLine, itemLabel, itemOptions, itemSlots, itemText, arsenalOpen, packOf, RARITY_COLOR, LOOT_RARITY, dropLabel, dropWords, type ItemOption,
 } from '../../engine/index';
-import { FAMILY_ICON, KIND_ICON, SKILL_ICON, byId, findChoice, foeImg, goodIcon, pct } from '../look';
+import { FAMILY_ICON, KIND_ICON, SKILL_ICON, byId, findChoice, foeTypeImg, goodIcon, pct } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { StarRow, TicketChips, starNum } from '../icons';
 import { Chip, NodeChip, Pips, Popover, PortraitCard, Ring, ScreenHead, Slot, num, tip } from '../kit';
@@ -108,9 +108,10 @@ function Path({ s, q, sq }: { s: GameState; q: Quest; sq: string[] }) {
   );
 }
 
-/** The foe picture: the family's boss face (the art cuts), else its boss idle sheet cropped. */
+/** The foe picture: the enemy type's face (E-0388, cut from its idle), else its idle cropped; a type without a sheet shows its
+ * family's boss face, else that boss idle (the art cuts). */
 function FoeArt({ q }: { q: Quest }) {
-  const face = foeImg(q.family, 'face', true), idle = foeImg(q.family, 'idle', true);
+  const face = foeTypeImg(q.foeType, q.family, 'face', true), idle = foeTypeImg(q.foeType, q.family, 'idle', true);
   const [src, setSrc] = useState(face);
   return <img className={`qb-foe${src === idle ? ' idle' : ''}`} src={src} alt="" draggable={false} onError={() => { if (src !== idle) setSrc(idle); }} />;
 }
@@ -126,7 +127,7 @@ function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picke
       <span className="qb-size" {...tip([`Squad of ${q.size}`])}><span aria-hidden="true">👤</span><b>{q.size}</b></span>
     </span>
     <span className="qb-art">
-      <FoeArt key={q.family} q={q} />
+      <FoeArt key={`${q.foeType}|${q.family}`} q={q} />
       <span className="qb-fam" {...tip([q.foeType, q.difficulty === 'easy' ? null : `boss ${q.bossName}`].filter((x): x is string => !!x))}>{FAMILY_ICON[q.family]}</span>
       <span className="qb-types">
         <TypeChips q={q} />

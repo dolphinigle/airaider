@@ -8,7 +8,7 @@ import { SkillStar, StarRow, type StarSize } from './icons';
 import { tip, type TipLines } from './kit/tip';
 import { useUnitCard } from './kit/portrait';
 import { useSpeakOnShow, type VoiceKey } from './voice';
-import { BATTLE_CM, SKILL_ICON, V3_K, frameClass, initials, isV3, mercFace, mercImg, mercPlay, stillPose, unitCm, type Act, type Mood, type Pose } from './look';
+import { BATTLE_CM, SKILL_ICON, V3_K, foeFrames, foePlay, frameClass, initials, isV3, mercFace, mercImg, mercPlay, stillPose, unitCm, type Act, type Mood, type Pose } from './look';
 
 export type Send = (c: Choice) => void;
 
@@ -95,6 +95,26 @@ export function Sprite({ m, pose, name }: { m?: Merc; pose: Act; name?: string }
   if (!src) return <Silhouette name={m?.name ?? name ?? '?'} tone={m?.thrall ? 'cap' : 'merc'} pose={stillPose(pose)} />;
   return <span className="spr" style={{ ['--k' as string]: isV3(m) ? V3_K : unitCm(m) / BATTLE_CM }}>
     {play ? <Frames play={play} alt={m?.name ?? name ?? ''} all={unitFrames(m)} /> : <img className={`cell ${frameClass(src)}`} src={src} alt={m?.name ?? name ?? ''} />}
+  </span>;
+}
+
+/** A foe on an enemy-type sheet (E-0388, look.ts foePlay): a box one canvas wide (640 × 768, the v3 mercs' scale: V3_K × 768 / 512),
+ * a boss 1.3× bigger. Every frame stays mounted and only the shown one is visible, as Frames does; the stage mirrors foe art, and the
+ * wide frames (attack, cast) stand on the box's right edge so, mirrored, the body stays put and the reach runs left. */
+export function FoeSprite({ type, pose, cast, down, boss, name }: { type?: string; pose: Act; cast?: boolean; down?: boolean; boss?: boolean; name: string }) {
+  const play = foePlay(type, pose, cast, down)!, key = play.src.join('|');
+  const [i, setI] = useState(0);
+  useEffect(() => {
+    setI(0);
+    const n = play.src.length;
+    if (n < 2 || (play.loop && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+    let k = 0;
+    const t = window.setInterval(() => { k++; if (!play.loop && k >= n - 1) { setI(n - 1); window.clearInterval(t); } else setI(k % n); }, play.ms);
+    return () => window.clearInterval(t);
+  }, [key]); // eslint-disable-line react-hooks/exhaustive-deps
+  const shown = play.src[Math.min(i, play.src.length - 1)];
+  return <span className="spr fspr" style={{ ['--k' as string]: V3_K * 1.5 * (boss ? 1.3 : 1) }}>
+    {foeFrames(type).map(s => <img key={s} className={`cell${/-(attack|cast)\.webp$/.test(s) ? ' fw' : ''}`} src={s} alt={s === shown ? name : ''} style={s === shown ? undefined : { visibility: 'hidden' }} />)}
   </span>;
 }
 
