@@ -2,10 +2,10 @@
 id: E-0394
 title: Quest flow mock: checks, loot, fights and the ending (guarded hoard or treasure room)
 date: 2026-11-23
-status: running
+status: done
 type: playtest
 question: How should a quest run look from setting out to the result, with its checks (pass and fail), its fights' drops and its end (the boss guarding the hoard, or a treasure room of its own)?
-verdict:
+verdict: "Approved by the designer (D-1103 point 179): a watched run with each check's stake shown before its roll, loot popping on the stage from a source that fits its kind before it flies into the bag, and the boss guarding the reward in the background, which comes forward once the guard falls; no treasure room"
 decisions: [D-1103]
 commit:
 ---
@@ -43,4 +43,6 @@ Claude's picks, on the page:
 
 Seen in passing: the Greenskins corpse frame (E-0388's narrow corpse) reads as a slumped orc, not a dead one: the designer's point 174 complaint, which E-0393's third layout addresses.
 
-Waiting on the designer: the ending, the lost prize's display, the roll's suspense.
+## Verdict
+
+The designer approved the fourth version: "ok looks good. save and record. whats next?" (D-1103 point 179). Still open: a lost prize on the result card, the roll's needle, the run prompts' shared samples (Claude's read: they teach the format but little voice, and the after call's locked-chest example invites copying).

@@ -14,10 +14,9 @@
 
 ## Next
 
-- **Waiting on the designer:**
-  - **The quest flow mock (E-0394; https://claude.ai/artifact/CVL9wYfSEs6jniZ5W3NH2E):** the ending (Claude's pick: the boss guards the hoard; or a treasure room), the lost prize's display, the roll's suspense.
-  - **The enemy sheet's third layout (E-0393, point 174; https://claude.ai/artifact/JcLbSb59hP9JWSN7VBBfod):** clean on all five, but the orc and drake corpses still read as asleep (proposal: a death cue on every corpse). Then the other 17 types and the game wiring.
-  - **Done:** D-1111, the step waste (E-0392, audited; the 3-fight edge is 4-7% off, cause open).
+- **The quest flow's presentation is designed (E-0394, approved, D-1103 points 175-179; https://claude.ai/artifact/CVL9wYfSEs6jniZ5W3NH2E):** stakes shown before each roll, loot shown on the stage from a fitting source then flown into the bag, the boss guarding the rest in the background (no treasure room). Not built. Open: a lost prize on the result card, the roll's needle, the run prompts' shared samples.
+- **The enemy sheet's third layout (E-0393, point 174; https://claude.ai/artifact/JcLbSb59hP9JWSN7VBBfod):** clean on all five, but the orc's and drake's corpses read as asleep (proposal: a death cue on every corpse); then the other 17 types and the game wiring.
+- **Done:** D-1111, the step waste (E-0392, audited; the 3-fight edge is 4-7% off, cause open).
 - **The designer's order (D-1103 point 164):**
   1. The designer's quest-difficulty playtest.
   2. The foe sprites: E-0388 done (21 of 22 in the game; Spirits on its family art; gallery https://claude.ai/artifact/Wbg9g2dWH5JLYrY9nN3kUw); the second layout's samples (E-0391) wait on the designer.
