@@ -1,7 +1,120 @@
 {
-  "_doc": "E-0396: per-frame anchor settings, in the frame's own pixels (merc frames 640x512, the attack frame 1280x512; foe frames 640x768, attack 1280x768), as drawn, before any flip. Read by Claude from a gridded frame and checked by overlay (6 of 6 on the first set).",
-  "brann": { "kind": "slash", "element": "Fire", "frames": { "windup": { "grip": [212, 165], "tip": [320, 15] }, "attack": { "grip": [585, 290], "tip": [828, 192] } } },
-  "lyse": { "kind": "shot", "element": "Physical", "status": "weak", "frames": { "windup": { "origin": [488, 203] }, "attack": { "origin": [520, 206] } } },
-  "mira": { "kind": "cast", "element": "Spirit", "frames": { "windup": { "origin": [170, 390] }, "attack": { "origin": [612, 240] } } },
-  "orc": { "kind": "slash", "element": "Physical", "frames": { "windup": { "grip": [240, 480], "tip": [262, 278] }, "attack": { "grip": [590, 535], "tip": [915, 540] } } }
+ "_doc": "E-0396: per-frame anchor settings, in the frame's own pixels (merc frames 640x512, the attack frame 1280x512; foe frames 640x768, attack 1280x768), as drawn, before any flip. Read by Claude from a gridded frame and checked by overlay (6 of 6 on the first set). A 'head' point marks a weapon's glowing part on frames that show the weapon at rest (idle, kneel), for a partial glow (D-1103 point 194).",
+ "brann": {
+  "kind": "slash",
+  "element": "Fire",
+  "frames": {
+   "windup": {
+    "grip": [
+     212,
+     165
+    ],
+    "tip": [
+     320,
+     15
+    ]
+   },
+   "attack": {
+    "grip": [
+     585,
+     290
+    ],
+    "tip": [
+     828,
+     192
+    ]
+   }
+  }
+ },
+ "lyse": {
+  "kind": "shot",
+  "element": "Physical",
+  "status": "weak",
+  "frames": {
+   "windup": {
+    "origin": [
+     488,
+     203
+    ]
+   },
+   "attack": {
+    "origin": [
+     520,
+     206
+    ]
+   }
+  }
+ },
+ "mira": {
+  "kind": "cast",
+  "element": "Spirit",
+  "frames": {
+   "windup": {
+    "origin": [
+     170,
+     390
+    ]
+   },
+   "attack": {
+    "origin": [
+     612,
+     240
+    ]
+   }
+  }
+ },
+ "orc": {
+  "kind": "slash",
+  "element": "Physical",
+  "frames": {
+   "windup": {
+    "grip": [
+     240,
+     480
+    ],
+    "tip": [
+     262,
+     278
+    ],
+    "head": [
+     248,
+     330
+    ]
+   },
+   "attack": {
+    "grip": [
+     590,
+     535
+    ],
+    "tip": [
+     915,
+     540
+    ],
+    "head": [
+     860,
+     540
+    ]
+   },
+   "idle": {
+    "grip": [
+     441,
+     561
+    ],
+    "head": [
+     470,
+     430
+    ]
+   },
+   "kneel": {
+    "grip": [
+     436,
+     436
+    ],
+    "head": [
+     480,
+     676
+    ]
+   }
+  }
+ }
 }

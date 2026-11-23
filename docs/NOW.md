@@ -30,10 +30,10 @@
   - **Weather:** once per quest, indoors through windows.
   - **Painted-in effects:** redrawn after v5 (FT-030).
   - **No matchup banner** (point 191).
+  - **Shipped-quality look:** the WebGL mock is E-0397 (https://claude.ai/artifact/2GfFQAarbCSRSGRxsUZY1W). It adds a weapon's partial glow for mods (point 194). It waits on the designer's read.
   - **Next for the presentation:** build it in the game when the designer says. The enemy sheets wait on it (point 180).
 - **The quest flow's presentation is designed (E-0394, approved, D-1103 points 175-179; https://claude.ai/artifact/CVL9wYfSEs6jniZ5W3NH2E):** stakes shown before each roll, loot shown on the stage from a fitting source then flown into the bag, the boss guarding the rest in the background (no treasure room). Not built. Open: a lost prize on the result card, the roll's needle, the run prompts' shared samples.
 - **Enemy sheets:** E-0388's set is in the game (21 of 22); the third layout's samples (E-0393, point 174; https://claude.ai/artifact/JcLbSb59hP9JWSN7VBBfod) stand: the orc's and drake's corpses read as asleep (proposal: a death cue on every corpse). On hold (point 180).
-- **Effects:** researched and demoed (E-0389, https://claude.ai/artifact/FNT6bBXKtDQQLYWU93E2VS); its three questions wait for the presentation (point 173).
 
 - **The designer's core issues for v5 after playtest 2 (D-1102 point 1): event design next** (with forecasts and a calendar, FT-023, and Enemy at the Gates, FT-024), **then the combat's presentation as the combat work's final phase** (D-1103 point 17).
 

@@ -1,0 +1,93 @@
+<title>Battle VFX</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral+SC:wght@600;700;800&family=Source+Sans+3:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700;800&display=swap">
+<style>
+/* The game's look (v5 tokens): parchment page, dark stage. One theme on purpose. */
+:root {
+  --bg: #efe9dc; --panel: #fbfaf7; --card: #f4efe4; --hair: #d8d2c6; --edge: #8c8170; --ink: #23201b; --muted: #645d52;
+  --dark: #2a221a; --dark-ink: #f6eedc; --gold: #83651e; --gold-l: #e8c25a;
+  --display: "Spectral SC", Georgia, serif; --body: "Source Sans 3", system-ui, sans-serif; --mono: "JetBrains Mono", ui-monospace, monospace;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.5 var(--body); }
+.page { max-width: 1280px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 22px 60px; display: grid; gap: 16px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.15; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(26px, 4vw, 36px); } h3 { font-size: 17px; }
+p { margin: 0; } .lede { color: var(--muted); max-width: 84ch; }
+.eyebrow { font: 600 12px/1 var(--display); letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
+.panel { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px 16px; display: grid; gap: 10px; min-width: 0; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: flex-end; }
+.seg { display: inline-flex; flex-direction: column; gap: 4px; }
+.seg > span { font: 600 11px/1 var(--display); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.opts { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--edge); border-radius: 10px; overflow: hidden; }
+.opts button { font: 600 13px/1 var(--body); padding: 8px 11px; border: 0; background: var(--panel); color: var(--ink); cursor: pointer; }
+.opts button + button { border-left: 1px solid var(--edge); }
+.opts button[aria-pressed="true"] { background: var(--dark); color: var(--dark-ink); }
+.demos { display: flex; flex-wrap: wrap; gap: 8px; }
+.btn { font: 700 14px/1 var(--body); padding: 10px 14px; border-radius: 8px; border: 1px solid var(--edge); background: var(--panel); color: var(--ink); cursor: pointer; }
+.btn.go { background: var(--dark); color: var(--dark-ink); border-color: var(--dark); }
+button:focus-visible { outline: 3px solid var(--gold-l); outline-offset: 2px; }
+.stage { position: relative; width: 100%; aspect-ratio: 16 / 7; overflow: hidden; border-radius: 12px; background: #151a14; isolation: isolate; }
+@media (max-width: 620px) { .stage { aspect-ratio: 4 / 3; } }
+.stage canvas { position: absolute; inset: 0; width: 100% !important; height: 100% !important; display: block; }
+.hud { position: absolute; inset: 0; pointer-events: none; }
+.num { position: absolute; transform: translate(-50%, 0); font: 800 var(--fs, 24px)/1 var(--mono); color: #fff; text-shadow: 0 2px 0 #000, 0 0 6px rgba(0,0,0,.9); white-space: nowrap; animation: num 1.2s cubic-bezier(.2,.9,.3,1) forwards; text-align: center; }
+@keyframes num { 0% { opacity: 0; transform: translate(-50%, 8px) scale(.4); } 14% { opacity: 1; transform: translate(-50%, -6px) scale(1.25); } 26% { transform: translate(-50%, -8px) scale(1); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -44px); } }
+.bw { display: block; margin: 0 auto 3px; width: max-content; font: 800 16px/1 var(--body); letter-spacing: .08em; padding: 4px 8px 3px; border-radius: 6px; border: 2px solid #1a0f06; color: #1a0f06; box-shadow: 0 2px 0 #000; text-shadow: none; }
+.cap { position: absolute; left: 12px; bottom: 10px; font: 700 13px/1.3 var(--body); color: var(--dark-ink); background: rgba(20,14,8,.78); padding: 6px 10px; border-radius: 8px; max-width: 72%; }
+.err { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; font: 700 15px/1.4 var(--body); padding: 20px; text-align: center; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 14px; }
+ul { margin: 0; padding-left: 20px; display: grid; gap: 7px; } li { max-width: 80ch; }
+code { font: 500 .9em var(--mono); }
+</style>
+
+<div class="page">
+  <header style="display:grid;gap:8px">
+    <div class="eyebrow">airaider · particles and trails at shipped quality · E-0397</div>
+    <h1>Battle VFX: what the effects look like for real</h1>
+    <p class="lede">The same sprites and anchor points as the effects lab, now drawn the way a shipped game draws effects:
+      <b>WebGL</b> (PixiJS), particles in the hundreds with real textures (soft glows, spark streaks, noise smoke, animated flame frames),
+      <b>additive blending under a bloom pass</b>, <b>mesh ribbon trails</b> swept along the blade, heat haze and glow outlines.
+      Every texture is generated in code when the page loads; no images were made. Slow it to ¼ to see the layers. Switch Bloom off to see what it adds.</p>
+  </header>
+  <div class="panel">
+    <div class="demos" id="demos"></div>
+    <div class="controls">
+      <div class="seg"><span>Speed</span><div class="opts" id="o-speed"><button type="button" data-v="1" aria-pressed="true">1×</button><button type="button" data-v=".25" aria-pressed="false">¼× (slow)</button></div></div>
+      <div class="seg"><span>Light</span><div class="opts" id="o-light"><button type="button" data-v=".42" aria-pressed="false">Day</button><button type="button" data-v=".74" aria-pressed="true">Dusk</button><button type="button" data-v=".97" aria-pressed="false">Night</button></div></div>
+      <div class="seg"><span>Bloom</span><div class="opts" id="o-bloom"><button type="button" data-v="on" aria-pressed="true">On</button><button type="button" data-v="off" aria-pressed="false">Off</button></div></div>
+      <div class="seg"><span>Particles</span><div class="opts" id="o-count"><button type="button" data-v="1" aria-pressed="true">Full</button><button type="button" data-v=".35" aria-pressed="false">Light</button></div></div>
+      <div class="seg"><span>Sound</span><div class="opts" id="o-snd"><button type="button" data-v="on" aria-pressed="true">On</button><button type="button" data-v="off" aria-pressed="false">Off</button></div></div>
+    </div>
+  </div>
+  <div class="stage" id="stage"><canvas id="bg"></canvas><div class="hud" id="hud"></div></div>
+  <div class="grid2">
+    <div class="panel">
+      <h3>What makes it look real</h3>
+      <ul>
+        <li><b>Textures, not dots:</b> each particle is a small painted image: a soft glow, a long spark streak, a noise smoke puff, a 16-frame flame flipbook.</li>
+        <li><b>Additive blending plus bloom:</b> overlapping fire adds up to white-hot, and a blur pass makes it glow past its edges. This is most of the "real" look.</li>
+        <li><b>Ribbon trails:</b> the blade's path is built into a triangle-strip mesh between the grip side and the tip, frame by frame, textured and faded at the tail.</li>
+        <li><b>Layers per effect:</b> a fire hit is a flash, a flame burst, sparks, embers, smoke, a shockwave ring, heat haze and a lingering burn, each a few lines of settings.</li>
+        <li><b>Timing:</b> a held wind-up, a fast release, a hit-stop, then the tail.</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>What the real game adds on top</h3>
+      <ul>
+        <li><b>Painted textures:</b> the shared effect library (flames, slash arcs, magic circles; about $1-2 of gpt-image sheets, E-0396) instead of these code-made ones.</li>
+        <li><b>Clean attack frames:</b> Mira's and the orc's frames still carry their painted rings and arc (FT-030).</li>
+        <li><b>Real sounds</b> from the free packs; here they are browser stand-ins.</li>
+        <li><b>Tuning</b> per effect, and a sprite shader (E-0389) for element overlays on the body.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pixi.js/7.4.2/pixi.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/pixi-filters@5.3.0/dist/browser/pixi-filters.min.js"></script>
+<script>/*PLACES*/</script>
+<script>/*ASSETS*/</script>
+<script>/*ANCHORS*/</script>
+<script>/*VFX*/</script>
