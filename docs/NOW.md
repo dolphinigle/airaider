@@ -12,27 +12,15 @@
 
 ## Next
 
-- **The quest's presentation is approved (E-0395, D-1103 points 181-189; https://claude.ai/artifact/5tFEAZjrZxVT2zbYNTSH8M).** Not built.
-  - **What stands:**
-    - places drawn per location × enemy type;
-    - the route walked;
-    - three tiers of beat with fast cut-ins;
-    - auto or click-to-continue;
-    - a boss splash intro;
-    - statuses with an injured idle;
-    - the recap on the reward screen;
-    - the send-off and homecoming.
-  - **The full game is full screen** (FT-029).
-- **Effects approved (E-0396, D-1103 points 189-192; lab https://claude.ai/artifact/JuQ8YnQjRfjeUWfyP55KMV).** Not built.
-  - **The effects:** drawn in code from a few anchors per action frame (a cheap vision model reads them, code checks them).
-  - **Auras:** for buffs, debuffs and elites.
-  - **Sound:** free packs for v5.
-  - **Weather:** once per quest, indoors through windows.
-  - **Painted-in effects:** redrawn after v5 (FT-030).
-  - **No matchup banner** (point 191).
-  - **Shipped-quality look approved** (E-0397, point 195). The engine must run it (FT-031).
-  - **Next for the presentation:** build it in the game when the designer says. The enemy sheets wait on it (point 180).
-- **The quest flow's presentation is designed (E-0394, approved, D-1103 points 175-179; https://claude.ai/artifact/CVL9wYfSEs6jniZ5W3NH2E):** stakes shown before each roll, loot shown on the stage from a fitting source then flown into the bag, the boss guarding the rest in the background (no treasure room). Not built. Open: a lost prize on the result card, the roll's needle, the run prompts' shared samples.
+- **The presentation is designed and approved; the plan is next (D-1103 points 175-197).**
+  - **The page:** [design/presentation.md](design/presentation.md), with links to every mock. **The plan:** [design/presentation-plan.md](design/presentation-plan.md).
+  - **First, the step-3 test:**
+    - a few enemy sheets drawn with no painted effects;
+    - Haiku reads their anchor points, and code checks them;
+    - a gallery for the designer.
+    - Claude does not look at the images (point 197).
+  - **Then:** locations, check nodes, the full enemy run.
+  - **The designer:** download the free sound packs (the plan's last section).
 - **Enemy sheets:** E-0388's set is in the game (21 of 22); the third layout's samples (E-0393, point 174; https://claude.ai/artifact/JcLbSb59hP9JWSN7VBBfod) stand: the orc's and drake's corpses read as asleep (proposal: a death cue on every corpse). On hold (point 180).
 
 - **The designer's core issues for v5 after playtest 2 (D-1102 point 1): event design next** (with forecasts and a calendar, FT-023, and Enemy at the Gates, FT-024), **then the combat's presentation as the combat work's final phase** (D-1103 point 17).

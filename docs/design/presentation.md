@@ -1,0 +1,74 @@
+# The quest's presentation
+
+> How everything about a quest is shown: the board, places, the walk, checks, fights, effects, sound and the way home. Settled with the designer in D-1103 points 175-196; the mocks are below. **Nothing here is built yet.** The road to building it: [presentation-plan.md](presentation-plan.md).
+
+## The mocks (approved)
+
+| Mock | What it shows | Record |
+|---|---|---|
+| Quest Run Mock, https://claude.ai/artifact/CVL9wYfSEs6jniZ5W3NH2E | The quest flow: checks with stakes, loot from a fitting source, the boss guarding the hoard | E-0394, points 175-179 |
+| Quest Presentation, https://claude.ai/artifact/5tFEAZjrZxVT2zbYNTSH8M | The goal, the board, places, the run with two real fights replayed, coming home | E-0395, points 181-191 |
+| Effects Lab, https://claude.ai/artifact/JuQ8YnQjRfjeUWfyP55KMV | Effects placed by per-frame anchors; the proposal on anchors, sound and weather | E-0396, points 189-192 |
+| Battle VFX, https://claude.ai/artifact/2GfFQAarbCSRSGRxsUZY1W | Particles and trails at shipped quality (WebGL, bloom, ribbons, auras, a mod's partial glow) | E-0397, points 193-195 |
+| Sprite Effects (earlier), https://claude.ai/artifact/FNT6bBXKtDQQLYWU93E2VS | The sprite shader: flash, tint, element overlay, aura | E-0389, point 171 |
+
+## The goal (D-1103 point 181)
+
+The goal is a watched quest that is fun because it is **a show** and because **every merc visibly counts**.
+- **A show:** every hit lands; there are many small beats and a few big ones; you can name the place from the picture; something moves every second or two.
+- **Every merc counts:** the pick pays where it fires, each merc has a look, credit shows on screen, and growth shows.
+
+## The board (E-0395)
+
+- **A poster is a window onto its place:** the place's own layers at the hour the quest starts, the foe line with the boss glowing, and the prize in the background.
+- **The briefing is the stage:** the picked mercs walk into their slots, Power fills toward the target (point 24), and each merc's matchup line shows.
+- **The send-off:** the squad shouts, gives a battle cry and marches out, and the poster is stamped SENT. "adds a LOT to the soul of the game" (point 182).
+
+## Places (points 182, 190, 192)
+
+- **A place is a location archetype × the enemy type camped there,** and every combination is drawn (point 182).
+- **Layers:** sky, far, mid with the camp, ground, and a foreground frame. The sky is its own layer; the land is painted in plain daylight.
+- **Code adds the rest:** the time of day, weather (rain, storm, fog, wet ground) and parallax.
+- **Weather** is set once per quest (point 192) and works indoors, through windows (point 192).
+
+## The run (E-0394, E-0395)
+
+- **The route is walked:** the layers scroll and the light moves from morning to dusk. Each stop is a set piece of its kind: a camp, a check place, or the lair with its hoard (points 176-178).
+- **Advancing:** auto, or a click before each fight and on each claim (point 182).
+- **Checks:**
+  - the checker steps forward;
+  - the stake shows before the roll, then the needle;
+  - the outcome plays on the obstacle (points 13-15, 175);
+  - loot pops from a source that fits its kind, then flies into the bag (points 176-177).
+- **The fallen** stay where they fell, and the walk scrolls them away.
+
+## Fights (points 182-187, 191)
+
+- **Three tiers of beat, picked from the sim's own facts** (the hit's share of HP, its tags, kills); no new mechanics (point 12).
+  - **Small:** the hit lands.
+  - **Medium:** a word, a hit-stop and a shake.
+  - **Big:** a fast cut-in (point 183), a zoom, slow motion on the kill.
+- **WEAK and CRIT** are stamped badges over the number (point 183). There is no matchup banner; the WEAK on the hit is enough (point 191).
+- **The boss** opens on a full-screen intro: its splash art, name, ability and each mod with its effect (point 184). Only bosses get splash art.
+- **Statuses show** (point 187):
+  - Weakened, Poisoned and Stunned appear as pills over the HP bar.
+  - A weakened or poisoned foe idles in its kneeling *injured* frame; *hurt* is the flinch when hit.
+  - The foes give their battle cry as a fight opens.
+- **Credit:** ability names on use, kills flying to the killer, and a live meter. The full stats show once, on the quest's reward screen (point 186).
+
+## Effects (points 189-196)
+
+- **When, where, what:** an event on the pose says when, a point on the frame says where, and a shared recipe by element and move kind says what.
+- **Each frame's points** (grip, tip, origin, head) are read once per image by a cheap vision model and checked by code. They are saved with the image, and the animation makes no AI calls (points 192, 194). This works for any image imported later, user-made or generated in-game (point 196).
+- **Shipped quality** (E-0397, point 195): textured GPU particles under bloom, ribbon trails, heat haze, glow outlines.
+- **Auras** mark buffs, debuffs and elites. A partial glow shows a mod on the weapon (Convert to Fire: the axe head smoulders, point 194).
+- **Painted-in effects** clash with the code effects. New sprites are drawn without them, and the existing ones are redrawn after v5 (FT-030).
+
+## Sound (points 185, 192)
+
+v5 uses free packs (Sonniss GDC, Kenney CC0); GPT makes no sound effects. The set is about 60 sounds, varied by pitch, volume and alternating takes.
+
+## The full game
+
+- Everything is full screen (point 188, FT-029).
+- The engine must run the effects with graphics settings for integrated graphics (point 195, FT-031).
