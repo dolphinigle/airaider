@@ -2,10 +2,10 @@
 id: E-0397
 title: "Particles and trails at shipped quality: a WebGL mock on the game's sprites"
 date: 2026-11-23
-status: running
+status: done
 type: playtest
 question: What do the battle effects look like when drawn the way a shipped game draws them (textured particles, additive blending under bloom, ribbon trails), on our own sprites and anchors, and does that answer the designer's worry about particles and trails?
-verdict:
+verdict: "Approved (D-1103 point 195): textured GPU particles under bloom, ribbon trails, haze, auras and a mod's partial glow on our own sprites and anchors is the battle look; it lagged on the designer's PC without a graphics card, so the engine must run it with graphics settings for integrated graphics (FT-031)."
 decisions: [D-1103]
 commit:
 ---
@@ -63,3 +63,10 @@ The designer, verbatim (D-1103 point 193): "ok are these demos teh real thing or
   - the code-made flames are serviceable, but painted flipbooks (E-0396's effect library) would be better.
 
 ## Verdict
+
+The designer: "looks good! laggy though, but probably because my pc doesnt have graphic card." and "ok just pls add a note for this when we later need to decide engine, has to support this. looks good!" (D-1103 point 195).
+
+**What this means:**
+- The look stands.
+- The lag is most likely the browser drawing WebGL in software, or the bloom pass.
+- The engine requirements are in FT-031.

@@ -258,6 +258,27 @@ The designer, verbatim: "finally, pls note that for the ful game, we want EVERYT
 
 The designer, verbatim: "(4) effects painted should be redrawn but yea later after v5. IF we settle with this, we update the sprite generator to not draw painted effects since itll be code-drawn." Most attack frames have a swoosh, trail, rings or a fire wave painted in, in a random colour (E-0389, E-0396). These clash with the effects drawn in code by element, and they cannot be cleanly removed afterwards. After v5, redraw the affected wind-up and attack frames clean. Once the code-drawn effects are settled, the sprite generator's sheet prompt asks for no painted effects.
 
+## FT-031 — Choosing the game engine: what it must support
+
+**Status:** for the engine decision after v5 (D-1103 point 195) · **Reported:** 2026-11-23
+
+The designer, verbatim: "ok just pls add a note for this when we later need to decide engine, has to support this. looks good!" (on E-0397's battle effects, which lagged on the designer's PC without a graphics card).
+
+The engine must support:
+- **The approved battle look** (E-0397, https://claude.ai/artifact/2GfFQAarbCSRSGRxsUZY1W):
+  - GPU particles in the hundreds, with textures and flipbooks;
+  - additive blending under a bloom pass;
+  - mesh ribbon trails;
+  - displacement (heat haze);
+  - glow-outline and colour shaders on sprites;
+  - E-0389's sprite shader (flash, tint, element overlay, aura).
+- **Data-driven effects:** per-frame anchor points (grip, tip, origin, head) read from a data file, with effect recipes by element and move kind (E-0396).
+- **Graphics settings** (Low, Medium, High) for bloom quality, particle count and render resolution, smooth on integrated graphics.
+- **Full screen everywhere** (point 188, FT-029).
+- **Parallax layers, with weather and light graded in code** (E-0395, E-0396).
+
+E-0389's comparison: Godot 4 is the best all-round fit, and PixiJS in Electron is the least migration from v5.
+
 ## Source and priority
 
 Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-0376 now retained in consolidated **D-0389**. Read D-0389 for final confirmed request/training/progression rules and explicit remaining details; older drafts/rolled-Docile recommendations are superseded history. Research E-0082–0085 supplies inspiration, not evidence of airaider balance. Request/event/refactor gameplay still unimplemented. Remaining design/events separately, main UI mock, agreed implementation, focused checks/fast balance, playtest.
