@@ -21,6 +21,9 @@ for k, key in SQUAD.items():
         A[f'{k}-{fr}'] = uri(f'units/{key}-{fr}.webp')
     for fr in ('face', 'face-happy', 'face-shocked', 'face-serious'):
         A[f'{k}-{fr}'] = uri(f'units/{key}-{fr}.webp', 0.4)
+# the prisoner the boss holds (an Unknown recruit's source, D-1103 point 177): a captive's art, seated and bound, then standing
+for fr in ('rest', 'idle'):
+    A[f'prisoner-{fr}'] = uri(f'units/elf-man/thrall-athletics-{fr}.webp')
 # the foes: Greenskins (E-0388's type sheet)
 for fr in ('idle', 'idle-b', 'windup', 'attack', 'hurt', 'corpse', 'face'):
     A[f'orc-{fr}'] = uri(f'units/foes/type/greenskins-{fr}.webp')

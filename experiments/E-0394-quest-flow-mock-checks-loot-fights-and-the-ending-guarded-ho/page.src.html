@@ -173,6 +173,31 @@ mark.ex { background: #f1dc8f; color: var(--ink); border-radius: 3px; padding: 0
 mark.vo { background: #cfe6d6; color: var(--ink); border-radius: 3px; padding: 0 2px; }
 code { font: 500 .9em var(--mono); }
 
+/* the hoard in the background (D-1103 point 176) */
+.prop.far { z-index: 0; } .prop.prisoner img { filter: brightness(.22) saturate(0) drop-shadow(0 0 3px #c08cf0) drop-shadow(0 0 10px rgba(192,140,240,.8)); } .prop.far img { filter: brightness(.88) saturate(.9) drop-shadow(0 0 10px rgba(232,194,90,.55)); }
+.farglow { position: absolute; bottom: 31%; width: 15%; aspect-ratio: 2.4; transform: translateX(-50%); border-radius: 50%; background: radial-gradient(closest-side, rgba(232,194,90,.45), transparent); pointer-events: none; }
+/* loot on the stage, then into the bag */
+.lootshow { position: absolute; left: 50%; top: 9%; transform: translateX(-50%); display: flex; gap: clamp(6px, 2vw, 22px); z-index: 5; pointer-events: none; }
+.li { --rc: var(--gold-l); position: relative; display: grid; justify-items: center; gap: 6px; width: clamp(62px, 11vw, 124px); transition: transform .55s cubic-bezier(.2,1.5,.4,1), opacity .25s; }
+.li .art { position: relative; width: clamp(44px, 7.5vw, 86px); aspect-ratio: 1; display: grid; place-items: center; }
+.li .glow { position: absolute; inset: -30%; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--rc) 70%, white) 0%, color-mix(in srgb, var(--rc) 40%, transparent) 38%, transparent 70%); animation: throb 1.1s ease-in-out infinite; }
+.li .rays { position: absolute; inset: -65%; border-radius: 50%; background: repeating-conic-gradient(color-mix(in srgb, var(--rc) 50%, transparent) 0 7deg, transparent 7deg 30deg); -webkit-mask: radial-gradient(circle, #000 18%, transparent 62%); mask: radial-gradient(circle, #000 18%, transparent 62%); animation: spin 7s linear infinite; }
+.li img, .li .em, .li .unk { position: relative; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 4px 8px rgba(0,0,0,.65)); }
+.li .em { display: grid; place-items: center; font: clamp(36px, 6vw, 70px)/1 var(--emoji); }
+.li .unk { background: #3a2f24; font-size: clamp(26px, 4.5vw, 48px); }
+.li .nm { position: relative; font: 700 clamp(10px, 1.3vw, 14px)/1.2 var(--body); color: #fff; background: rgba(20,14,8,.85); border: 2px solid var(--rc); border-radius: 10px; padding: 3px 8px; text-align: center; max-width: 100%; }
+@media (max-width: 560px) { .li { width: 21vw; } .lootshow { top: 5%; } }
+.li.r-green { --rc: #5fc46f; } .li.r-blue { --rc: #6aa4f0; } .li.r-purple { --rc: #c08cf0; } .li.r-gold { --rc: var(--gold-l); }
+.sp { position: absolute; left: 50%; top: 50%; font: 700 15px/1 var(--body); color: #fff8d6; text-shadow: 0 0 6px var(--gold-l), 0 0 2px #fff; opacity: 0; animation: spark 1.3s ease-out infinite; animation-delay: var(--d); }
+@keyframes spark { 0% { opacity: 0; transform: translate(-50%, -50%) rotate(var(--a)) translateY(-10px) scale(.4); } 30% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -50%) rotate(var(--a)) translateY(-62px) scale(1.1); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes throb { 50% { transform: scale(1.14); opacity: .8; } }
+.flyer { position: fixed; z-index: 60; pointer-events: none; transform-origin: 0 0; transition: left .7s cubic-bezier(.5,0,.6,1), top .7s cubic-bezier(.4,-.6,.6,1), transform .7s ease-in, opacity .2s .6s; display: grid; place-items: center; }
+.flyer img, .flyer .em, .flyer .unk { width: 100%; height: 100%; object-fit: contain; }
+.flyer .em { display: grid; place-items: center; font: 52px/1 var(--emoji); }
+.bag.bump { animation: bump .4s ease; }
+@keyframes bump { 40% { transform: scale(1.03); box-shadow: 0 0 0 3px var(--gold-l); } }
+
 /* the notes */
 .notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; }
 .notes section { background: var(--panel); border: 1px solid var(--hair); border-radius: var(--r-lg); padding: 14px 16px; display: grid; gap: 10px; align-content: start; min-width: 0; }
@@ -189,13 +214,12 @@ code { font: 500 .9em var(--mono); }
     <div class="chips">
       <span class="chip med">Medium</span><span class="chip">Lv 11</span><span class="chip">Greenskins</span><span class="chip">2 fights</span><span class="chip">2 checks: 1 reward, 1 hazard</span>
     </div>
-    <p class="lede">The squad goes on its own and you watch. The choices were made at the board, when you picked the squad and its pack. Step through the run, flip how each check lands, and compare the two endings. Every picture is the game's own art; the numbers are example numbers at the real odds.</p>
+    <p class="lede">The squad goes on its own and you watch. The choices were made at the board, when you picked the squad and its pack. Step through the run and flip how each check lands. Every picture is the game's own art; the numbers are example numbers at the real odds.</p>
   </header>
 
   <div class="controls" role="group" aria-label="Scenario and playback">
     <div class="seg"><span>Locked chest (reward)</span><div class="opts" data-key="lock"><button type="button" data-v="pass" aria-pressed="true">Pass</button><button type="button" data-v="fail" aria-pressed="false">Fail</button></div></div>
     <div class="seg"><span>Trapped hall (hazard)</span><div class="opts" data-key="trap"><button type="button" data-v="pass" aria-pressed="false">Pass</button><button type="button" data-v="fail" aria-pressed="true">Fail</button></div></div>
-    <div class="seg"><span>The ending</span><div class="opts" data-key="end"><button type="button" data-v="guard" aria-pressed="true">Boss guards the hoard</button><button type="button" data-v="room" aria-pressed="false">Treasure room</button></div></div>
     <div class="nav">
       <span class="beatno" id="beatno"></span>
       <button type="button" class="btn" id="back">◀ Back</button>
@@ -228,7 +252,9 @@ code { font: 500 .9em var(--mono); }
     <section>
       <h2>Claude's picks</h2>
       <ol>
-        <li class="pick"><b>The ending: the boss guards the hoard</b> (Darkest Dungeon's guarded loot). The run is watched, so a treasure room is one more screen with nothing to decide in it. With the chest behind the boss you see what the last fight is for the whole time, and the payoff still comes: the chest opens in the same room once the last foe falls. The treasure room is here to compare; it adds a walk and a scene, about 3 seconds.</li>
+        <li class="pick"><b>The ending (your ruling, D-1103 point 176): the boss guards the hoard.</b> The chest stands in the scene's background, as Darkest Dungeon's curios do, through the whole boss fight, and opens where it stands once the last foe falls. No treasure room.</li>
+        <li class="pick"><b>Each piece comes from a source that fits it</b> (your ruling, point 177), from the same prize → place table the reward checks use: gold and goods from a chest, a recruit from a prisoner (shown in shadow, since the recruit stays an Unknown until the fort), a captive from a cornered fugitive, a Material from a vault. So the boss can guard more than one thing.</li>
+        <li class="pick"><b>Loot shows on the stage first:</b> each piece pops out of where it came from (the fallen foes, the chest), big, with its rarity's glow and sparkles and its name, long enough to read; then it flies into the bag, which bumps as it lands.</li>
         <li><b>Every check shows its stake before the roll.</b> The reward check shows its prize, on the route and over the chest. A hazard shows its cost: 15% of each merc's HP, or on hard and nightmare sometimes the end of the quest.</li>
         <li><b>The engine picks the checker</b> (the best odds in the squad). That merc steps forward with their face and skill, and the bar shows the same odds the quest card showed at the board.</li>
         <li><b>A failed reward check costs only its prize.</b> The chest stays shut and the prize is struck out in the bag and on the result, so you see what a better skill would have won.</li>
@@ -240,10 +266,9 @@ code { font: 500 .9em var(--mono); }
     <section>
       <h2>For you to decide</h2>
       <ol>
-        <li>The ending: the boss guards the hoard, or a treasure room of its own?</li>
         <li>A lost prize: keep it struck out on the result card (it stings, and it teaches), or let it simply vanish?</li>
         <li>The roll: a sweeping needle (about a second of suspense, as here), or the result at once?</li>
-        <li>Later (point 155): one image for each check place. The chest and trap props stand in here.</li>
+        <li>Later (point 155): one image for each check place and each guarded source. The chest, trap and a captive's sprite stand in here.</li>
       </ol>
       <h3>Not in this mock</h3>
       <ul>
@@ -260,7 +285,7 @@ code { font: 500 .9em var(--mono); }
 <script>
 (() => {
   // ---------------------------------------------------------------- the scenario
-  const opt = { lock: 'pass', trap: 'fail', end: 'guard' };
+  const opt = { lock: 'pass', trap: 'fail' };
   const MAX = 300;
   const SQUAD = [
     { id: 'brann', name: 'Brann', x: .36 }, // front
@@ -268,15 +293,15 @@ code { font: 500 .9em var(--mono); }
     { id: 'lyse', name: 'Lyse', x: .10 },
   ];
   const LOCKBOX = [
-    { ic: A['good-iron'], name: 'Iron', n: '×6', r: 'r-green' },
-    { ic: A['good-magic-scrolls'], name: 'Magic scrolls', n: '×2', r: 'r-blue' },
-    { em: '🪙', name: '14 gold', n: 'in the box', r: 'r-gold', gold: 14 },
+    { ic: A['good-iron'], name: 'Iron', n: '×6', r: 'r-green', label: 'Iron ×6' },
+    { ic: A['good-magic-scrolls'], name: 'Magic scrolls', n: '×2', r: 'r-blue', label: 'Magic scrolls ×2' },
+    { em: '🪙', name: '14 gold', n: 'in the box', r: 'r-gold', gold: 14, label: '14 gold' },
   ];
   const HOARD = [
-    { em: '🪙', name: '120 gold', n: 'the toll chest', r: 'r-gold', gold: 120 },
-    { ic: A['good-hides'], name: 'Hides', n: '×6', r: 'r-green' },
-    { ic: A['good-gems'], name: 'Gems', n: '×2', r: 'r-blue' },
-    { unk: true, name: 'Unknown recruit', n: '2★ · a stranger to meet', r: 'r-purple' },
+    { em: '🪙', name: '120 gold', n: 'the toll chest', r: 'r-gold', gold: 120, label: '120 gold' },
+    { ic: A['good-hides'], name: 'Hides', n: '×6', r: 'r-green', label: 'Hides ×6' },
+    { ic: A['good-gems'], name: 'Gems', n: '×2', r: 'r-blue', label: 'Gems ×2' },
+    { unk: true, name: 'Unknown recruit', n: '2★ · a stranger to meet', r: 'r-purple', label: 'Unknown recruit 2★', from: { x: .52, b: 40 } },
   ];
   const BOX_CHIP = { em: '📦', name: 'Iron-bound lockbox', r: 'r-blue' };
 
@@ -316,17 +341,17 @@ code { font: 500 .9em var(--mono); }
     if (u.hp <= 0 && !u.foe) downMerc(u, true);
     return u;
   }
-  function setHp(u, hp) { u.hp = Math.max(0, hp); if (!u.bar) return; u.bar.querySelector('i').style.width = (100 * u.hp / u.max) + '%'; u.bar.querySelector('b').textContent = `${u.name ? u.name + ' ' : ''}${Math.round(u.hp)}`; }
+  function setHp(u, hp) { u.hp = Math.max(0, hp); if (!u.bar) return; u.bar.querySelector('i').style.width = (100 * u.hp / u.max) + '%'; u.bar.querySelector('b').textContent = `${u.name && dims().W > 560 ? u.name + ' ' : ''}${Math.round(u.hp)}`; }
   function addProp(key, x, w, cls = '') { const p = el('div', `prop ${cls}`); p.style.left = (x * 100) + '%'; p.style.width = w + '%'; const i = el('img'); i.src = A[key]; i.alt = ''; p.appendChild(i); stage.appendChild(p); props.push(p); return p; }
   function fx(u, text, cls, dy = 0) { const { H } = dims(); const f = el('div', `fx ${cls}`, text); f.style.left = (u.x * 100) + '%'; f.style.bottom = (u.foe ? 60 : 52) + dy + '%'; stage.appendChild(f); setTimeout(() => f.remove(), 1200); }
   function fxAt(x, bottom, text, cls) { const f = el('div', `fx ${cls}`, text); f.style.left = (x * 100) + '%'; f.style.bottom = bottom + '%'; stage.appendChild(f); setTimeout(() => f.remove(), 1200); }
   function banner(text, bad) { const b = el('div', `banner${bad ? ' bad' : ''}`, text); stage.appendChild(b); return b; }
-  function say(u, text) { stage.querySelectorAll('.say').forEach(s => s.remove()); const s = el('div', 'say', text); s.style.left = (u.x * 100) + '%'; s.style.bottom = (u.foe ? 78 : 70) + '%'; stage.appendChild(s); return s; }
+  function say(u, text) { stage.querySelectorAll('.say').forEach(s => s.remove()); const s = el('div', 'say', text); s.style.left = (Math.max(.1, u.x) * 100) + '%'; s.style.bottom = (u.foe ? 78 : 70) + '%'; stage.appendChild(s); return s; }
   function downMerc(u, still) { u.el.classList.add('down'); frame(u, 'hurt'); if (u.bar) u.bar.style.opacity = '.5'; const t = el('div', 'tag down', 'Down'); t.style.bottom = '74%'; stage.appendChild(t); u.tag = t; place(u); }
   function clearStage(room) { stage.querySelectorAll(':scope > :not(.shade)').forEach(n => n.remove()); units = {}; props = []; stage.classList.toggle('room', !!room); }
   window.addEventListener('resize', () => Object.values(units).forEach(place));
 
-  function squadOn(st, frameName = 'idle') { for (const m of SQUAD) addUnit(m.id, m.id, m.x, { hp: st.hp[m.id], name: m.name, frame: st.hp[m.id] > 0 ? frameName : 'hurt' }); }
+  function squadOn(st, frameName = 'idle', dx = 0) { for (const m of SQUAD) addUnit(m.id, m.id, m.x + dx, { hp: st.hp[m.id], name: m.name, frame: st.hp[m.id] > 0 ? frameName : 'hurt' }); }
 
   // coins fly from a stage point to the bag's gold line
   function coins(x, bottomPct, n) {
@@ -370,9 +395,8 @@ code { font: 500 .9em var(--mono); }
       { k: 'f1', ic: '⚔️', lab: 'Road ambush', sub: 'fight' },
       { k: 'lock', ic: '🔒', lab: 'Locked chest', sub: 'Roguery', prize: BOX_CHIP.name },
       { k: 'trap', ic: '⚠️', lab: 'Trapped hall', sub: 'Lore · hazard' },
-      { k: 'boss', ic: opt.end === 'guard' ? '👑' : '👑', lab: opt.end === 'guard' ? 'The toll-house' : 'Gorruk', sub: opt.end === 'guard' ? 'boss + hoard' : 'boss fight' },
+      { k: 'boss', ic: '👑', lab: 'The toll-house', sub: 'boss + hoard' },
     ];
-    if (opt.end === 'room') n.push({ k: 'room', ic: '💰', lab: 'Treasure room', sub: 'the reward' });
     return n;
   }
   function drawRoute(st, now) {
@@ -418,17 +442,46 @@ code { font: 500 .9em var(--mono); }
     $('#ckres').innerHTML = `<span class="result ${pass ? 'ok' : 'no'}">${pass ? 'Passed' : 'Failed'}</span>`;
     $('#ckface').src = A[`${c.who}-face-${pass ? 'happy' : 'shocked'}`];
   }
-  async function reveal(g, items, host) {
-    host.innerHTML = items.map((x, i) => `<div class="card ${x.r}" data-i="${i}"><div class="in"><div class="b">❔</div><div class="f">${x.unk ? '<div class="unk">?</div>' : x.ic ? `<img src="${x.ic}" alt="">` : `<span class="em">${x.em}</span>`}<b>${x.name}</b><small>${x.n || ''}</small></div></div></div>`).join('');
-    for (const c of host.querySelectorAll('.card')) { await sleep(380, g); c.classList.add('open'); }
-    await sleep(500, g);
+  const sparks = () => Array.from({ length: 7 }, (_, k) => `<span class="sp" style="--a:${k * 51 + 10}deg;--d:${(k * 170) % 1000}ms">✦</span>`).join('');
+  /** Loot on the stage: each piece pops out of its source (from: x 0-1, b % from the bottom), glows and sparkles with its name long
+   *  enough to read, then flies into the bag (gold to the gold line); `after` is the bag once it lands. */
+  async function lootShow(g, items, from, after) {
+    stage.querySelectorAll('.banner').forEach(b => b.remove());
+    const box = el('div', 'lootshow'); stage.appendChild(box);
+    const nodes = items.map(x => {
+      const d = el('div', `li ${x.r || ''}`, `<div class="art"><div class="rays"></div><div class="glow"></div>${x.unk ? '<div class="unk">?</div>' : x.ic ? `<img src="${x.ic}" alt="">` : `<span class="em">${x.em}</span>`}${sparks()}</div><span class="nm">${x.label || x.name}</span>`);
+      box.appendChild(d); return d;
+    });
+    const sr = stage.getBoundingClientRect();
+    for (const d of nodes) {
+      const k = nodes.indexOf(d), src = items[k].from || from, r = d.getBoundingClientRect(), dx = sr.left + src.x * sr.width - (r.left + r.width / 2), dy = sr.bottom - src.b / 100 * sr.height - (r.top + r.height / 2);
+      d.style.transition = 'none'; d.style.opacity = '0'; d.style.transform = `translate(${dx}px, ${dy}px) scale(.2)`;
+    }
+    void box.offsetWidth;
+    for (const d of nodes) { await sleep(230, g); d.style.transition = ''; d.style.opacity = '1'; d.style.transform = ''; }
+    await sleep(1700, g);
+    const bag = $('#bag');
+    nodes.forEach((d, k) => setTimeout(() => {
+      if (g !== gen) return;
+      const x = items[k], art = d.querySelector('.art'), r = art.getBoundingClientRect(), t = (x.gold ? $('#goldline') : $('#bag .list'))?.getBoundingClientRect();
+      if (!t) return;
+      const f = el('div', 'flyer', art.querySelector('img, .em, .unk').outerHTML);
+      Object.assign(f.style, { left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px' });
+      document.body.appendChild(f); d.style.opacity = '0';
+      requestAnimationFrame(() => requestAnimationFrame(() => { Object.assign(f.style, { left: (t.left + 6) + 'px', top: (t.top + 2) + 'px', transform: 'scale(.32)', opacity: '0' }); }));
+      setTimeout(() => f.remove(), 950);
+    }, k * 160));
+    await sleep(160 * items.length + 700, g);
+    box.remove();
+    if (after) { drawBag(after); const b2 = $('#bag'); b2.classList.remove('bump'); void b2.offsetWidth; b2.classList.add('bump'); }
   }
+
 
   // ---------------------------------------------------------------- the beats
   // each: node (route key it stands on), title, apply(st) (what it leaves behind), play(st, g) (draws it, animated, from the state before)
   const ORCS = [{ id: 'o1', x: .62 }, { id: 'o2', x: .75 }, { id: 'o3', x: .88 }];
   function beats() {
-    const L = opt.lock === 'pass', T = opt.trap === 'pass', G = opt.end === 'guard';
+    const L = opt.lock === 'pass', T = opt.trap === 'pass';
     const B = [];
     B.push({ node: 'f1', title: 'Setting out',
       apply() {},
@@ -456,10 +509,10 @@ code { font: 500 .9em var(--mono); }
         clearStage(); squadOn(st);
         for (const o of ORCS) addUnit(o.id, 'orc', o.x, { foe: true, hp: 0, max: 90, nobar: true, frame: 'corpse' });
         banner('Victory');
-        card('Won: the drop', 'Fights pay gold only. Coins burst from the fallen and fly into the bag; then every merc patches up 15% of max HP.', '', 'Fight 1 won: +38 gold. Patched up after it: Brann +45 HP (210/300).');
-        await sleep(500, g);
-        for (const o of ORCS) { coins(o.x, 18, 4); fxAt(o.x, 30, '+13', 'gold'); }
-        countGold(st.gold, st.gold + 38, g); await sleep(900, g);
+        card('Won: the drop', 'Fights pay gold only. The gold pops out of the fallen, shows on the stage, then flies into the bag; then every merc patches up 15% of max HP.', '', 'Fight 1 won: +38 gold. Patched up after it: Brann +45 HP (210/300).');
+        await sleep(700, g);
+        const nb = structuredClone(st); nb.gold += 38;
+        await lootShow(g, [{ em: '🪙', name: '38 gold', gold: 38, r: 'r-gold', label: '38 gold' }], { x: .75, b: 18 }, nb);
         frame(units.brann, 'celebrate'); setHp(units.brann, st.hp.brann + 45); fx(units.brann, '+45', 'heal');
         for (const m of SQUAD) if (m.id !== 'brann') frame(units[m.id], 'celebrate');
       } });
@@ -483,14 +536,13 @@ code { font: 500 .9em var(--mono); }
         clearStage(); squadOn(st); units.mira.x = .55; place(units.mira); frame(units.mira, 'work');
         const ch = addProp('prop-chest', .72, 17);
         const o = el('div', 'over', chip(BOX_CHIP)); o.style.left = '72%'; o.style.bottom = '44%'; stage.appendChild(o);
-        card(L ? 'Passed: the lockbox is yours' : 'Failed: the lock holds', '', checkCard(lockC) + '<div class="reveal" id="rv"></div>', L ? 'Locked chest (Roguery): Mira passes (76%). Found: Iron-bound lockbox: Iron ×6, Magic scrolls ×2, 14 gold.' : 'Locked chest (Roguery): Mira fails (76%). Lost: Iron-bound lockbox.');
+        card(L ? 'Passed: the lockbox is yours' : 'Failed: the lock holds', '', checkCard(lockC), L ? 'Locked chest (Roguery): Mira passes (76%). Found: Iron-bound lockbox: Iron ×6, Magic scrolls ×2, 14 gold.' : 'Locked chest (Roguery): Mira fails (76%). Lost: Iron-bound lockbox.');
         await roll(g, L, lockC);
         if (L) {
-          ch.querySelector('img').src = A['prop-chest-open']; o.remove(); frame(units.mira, 'celebrate'); banner('Opened');
+          ch.querySelector('img').src = A['prop-chest-open']; o.remove(); frame(units.mira, 'celebrate');
           say(units.mira, 'Easy. Who\'s carrying the box?'); aiSlot('n2 after, Mira (the after call)');
-          await reveal(g, LOCKBOX, $('#rv'));
-          coins(.72, 20, 4); countGold(st.gold, st.gold + 14, g);
-          const nb = { ...st, bag: [...st.bag, ...LOCKBOX.filter(x => !x.gold)], gold: st.gold + 14 }; await sleep(700, g); drawBag(nb);
+          const nb = { ...st, bag: [...st.bag, ...LOCKBOX.filter(x => !x.gold)], gold: st.gold + 14 };
+          await sleep(500, g); await lootShow(g, LOCKBOX, { x: .72, b: 22 }, nb);
         } else {
           ch.classList.add('shut'); frame(units.mira, 'hurt'); banner('Locked', true);
           o.innerHTML = chip(BOX_CHIP, 'lost');
@@ -522,28 +574,33 @@ code { font: 500 .9em var(--mono); }
           const nb = JSON.parse(JSON.stringify(st)); for (const m of SQUAD) nb.hp[m.id] = Math.max(1, nb.hp[m.id] - 45); drawBag(nb);
         }
       } });
-    const BOSS = [{ id: 'o1', x: .55, hp: 90 }, { id: 'o3', x: .67, hp: 90 }, { id: 'boss', x: .80, hp: 240, scale: 1.3 }];
+    const BOSS = [{ id: 'o1', x: .63, hp: 90 }, { id: 'o3', x: .745, hp: 90 }, { id: 'boss', x: .87, hp: 240, scale: 1.3 }];
+    const SPREAD = -.07; // the boss room: the two lines stand apart, the background between them clear
+    // D-1103 point 176: the hoard stands in the scene's background (Darkest Dungeon's curios), between the two lines, behind the fight
+    // D-1103 point 177: each piece shows at a source that fits its kind (the checks' prize → place table): the gold and goods in the
+    // toll chest, the Unknown recruit a prisoner the orcs hold (in shadow: who it is stays unknown until the fort)
     const hoardOn = (open) => {
-      const p = addProp(open ? 'prop-chest-open' : 'prop-chest', .935, 11); p.style.bottom = '7%';
-      if (!open) { const t = el('div', 'tag guard', '🛡️ Guarded'); t.style.left = '93.5%'; t.style.bottom = '34%'; stage.appendChild(t); }
+      const glow = el('div', 'farglow'); glow.style.left = '46.5%'; stage.appendChild(glow);
+      const p = addProp(open ? 'prop-chest-open' : 'prop-chest', .43, 7.5, 'far'); p.style.bottom = '35%';
+      const pr = addProp('prisoner-rest', .52, 14, 'far prisoner'); pr.style.bottom = '31%';
+      if (!open) { const t = el('div', 'tag guard', '🛡️ Guarded'); t.style.left = '46.5%'; t.style.bottom = '52%'; stage.appendChild(t); }
+      p.prisoner = pr;
       return p;
     };
-    B.push({ node: 'boss', title: G ? 'The toll-house: the boss guards the hoard' : 'Gorruk the Tollkeeper',
+    B.push({ node: 'boss', title: 'The toll-house: the boss guards the hoard',
       apply() {},
       async play(st, g) {
-        clearStage(); if (G) hoardOn(false); squadOn(st);
+        clearStage(); hoardOn(false); squadOn(st, 'idle', SPREAD);
         for (const o of BOSS) addUnit(o.id, 'orc', o.x, { foe: true, hp: o.hp, max: o.hp, scale: o.scale, name: o.id === 'boss' ? 'Gorruk' : 'Orc' });
-        say(units.lyse, G ? 'The chest is behind him. Careful.' : 'That one\'s the tollkeeper. Careful.'); aiSlot('n4 before, Lyse (the before call)');
-        card(G ? 'The boss guards the hoard' : 'The boss fight', G
-          ? 'The rest of the quest\'s reward sits in the toll chest behind Gorruk. You see what the last fight is for from its first second.'
-          : 'The last fight. The rest of the reward waits in a room of its own after it.',
-          G ? `<div class="stake"><span>Behind him</span>${HOARD.map(x => chip(x)).join('')}</div>` : '',
-          `Fight 2 (boss): Gorruk the Tollkeeper and 2 orc bruisers.${G ? ' Guarding: the toll chest.' : ''}`);
+        say(units.lyse, 'There\'s the toll chest. Careful.'); aiSlot('n4 before, Lyse (the before call)');
+        card('The boss guards the hoard', 'The rest of the quest\'s reward waits in the background, each piece where it makes sense: the gold and goods in the toll chest, the recruit a prisoner the orcs hold. You see what the last fight is for from its first second.',
+          `<div class="stake"><span>In the chest</span>${HOARD.filter(x => !x.unk).map(x => chip(x)).join('')}</div><div class="stake"><span>Their prisoner</span>${HOARD.filter(x => x.unk).map(x => chip(x)).join('')}</div>`,
+          'Fight 2 (boss): Gorruk the Tollkeeper and 2 orc bruisers. Guarding: the toll chest.');
       } });
     B.push({ node: 'boss', title: 'Fight: the boss',
       apply(st) { st.inj.brann = 'Cracked ribs'; st.hp.brann = 0; st.hp.mira = Math.max(1, st.hp.mira - 45); st.hp.lyse = Math.max(1, st.hp.lyse - 45); },
       async play(st, g) {
-        clearStage(); if (G) hoardOn(false); squadOn(st);
+        clearStage(); hoardOn(false); squadOn(st, 'idle', SPREAD);
         for (const o of BOSS) addUnit(o.id, 'orc', o.x, { foe: true, hp: o.hp, max: o.hp, scale: o.scale, name: o.id === 'boss' ? 'Gorruk' : 'Orc' });
         card('Fight: the boss', 'A balanced medium quest costs about one merc a quest at the edge: Brann goes down near the end.', '', 'Fight 2: the squad against Gorruk the Tollkeeper.');
         const bh = st.hp.brann, a = Math.ceil(bh / 3), fh = [{ t: 'brann', d: a }, { t: 'brann', d: a }, { t: 'brann', d: bh - 2 * a }, { t: 'mira', d: 45 }, { t: 'lyse', d: 45 }];
@@ -552,43 +609,33 @@ code { font: 500 .9em var(--mono); }
     B.push({ node: 'boss', title: 'Won: the boss falls',
       apply(st) { st.gold += 46; st.done.boss = 'won'; for (const m of SQUAD) if (st.hp[m.id] > 0) st.hp[m.id] = Math.min(MAX, st.hp[m.id] + 45); },
       async play(st, g) {
-        clearStage(); const hp = G ? hoardOn(false) : null; squadOn(st);
+        clearStage(); hoardOn(false); squadOn(st, 'idle', SPREAD);
         for (const o of BOSS) addUnit(o.id, 'orc', o.x, { foe: true, hp: 0, max: o.hp, scale: o.scale, nobar: true, frame: 'corpse' });
         banner('Victory');
-        card('Won: the boss falls', G ? 'Coins from the fallen, as in every fight. The guard is down: the chest unlocks where it stands.' : 'Coins from the fallen, as in every fight. The way to the treasure room opens.', '',
+        card('Won: the boss falls', 'Gold from the fallen, as in every fight. The guard is down: the chest unlocks where it stands.', '',
           'Fight 2 won (Gorruk the Tollkeeper): +46 gold. Brann goes down: Cracked ribs. Patched up after it: Mira +45 HP, Lyse +45 HP.');
-        await sleep(500, g); for (const o of BOSS) { coins(o.x, 18, o.id === 'boss' ? 6 : 3); } fxAt(.80, 40, '+46', 'gold'); countGold(st.gold, st.gold + 46, g);
-        await sleep(800, g); for (const m of SQUAD) if (st.hp[m.id] > 0) { frame(units[m.id], 'celebrate'); setHp(units[m.id], Math.min(MAX, st.hp[m.id] + 45)); fx(units[m.id], '+45', 'heal'); }
+        await sleep(700, g); const nb = structuredClone(st); nb.gold += 46;
+        await lootShow(g, [{ em: '🪙', name: '46 gold', gold: 46, r: 'r-gold', label: '46 gold' }], { x: .87, b: 18 }, nb);
+        for (const m of SQUAD) if (st.hp[m.id] > 0) { frame(units[m.id], 'celebrate'); setHp(units[m.id], Math.min(MAX, st.hp[m.id] + 45)); fx(units[m.id], '+45', 'heal'); }
         say(units.brann, 'Ribs. Just the ribs. Go on.'); aiSlot('n4 after, Brann, down and hurt (the after call)');
-        if (G) { stage.querySelector('.tag.guard')?.remove(); const t = el('div', 'tag guard', '🔓 Unguarded'); t.style.left = '93.5%'; t.style.bottom = '34%'; stage.appendChild(t); }
+        stage.querySelector('.tag.guard')?.remove(); const t = el('div', 'tag guard', '🔓 Unguarded'); t.style.left = '46.5%'; t.style.bottom = '52%'; stage.appendChild(t);
       } });
-    B.push({ node: G ? 'boss' : 'room', title: G ? 'The hoard opens' : 'The treasure room',
-      apply(st) { st.done[G ? 'hoard' : 'room'] = 'won'; if (!G) st.done.room = 'won'; for (const x of HOARD) { if (x.gold) st.gold += x.gold; else st.bag.push(x); } },
+    B.push({ node: 'boss', title: 'The hoard opens',
+      apply(st) { st.done.hoard = 'won'; for (const x of HOARD) { if (x.gold) st.gold += x.gold; else st.bag.push(x); } },
       async play(st, g) {
-        let chest;
-        if (G) {
-          clearStage(); squadOn(st);
-          for (const o of BOSS) addUnit(o.id, 'orc', o.x, { foe: true, hp: 0, max: o.hp, scale: o.scale, nobar: true, frame: 'corpse' });
-          chest = hoardOn(false);
-        } else {
-          clearStage(true); squadOn(st, 'walk'); for (const m of SQUAD) { const u = units[m.id]; u.x = m.x - .3; place(u); }
-          chest = addProp('prop-chest', .7, 20);
-          await sleep(60, g); for (const m of SQUAD) { const u = units[m.id]; u.x = m.x + .12; place(u); }
-          let w = 0; const step = setInterval(() => { if (g !== gen) return clearInterval(step); for (const m of SQUAD) if (units[m.id].hp > 0) frame(units[m.id], w % 2 ? 'walk' : 'walk-b'); w++; }, 220);
-          await sleep(950, g); clearInterval(step); for (const m of SQUAD) frame(units[m.id], units[m.id].hp > 0 ? 'idle' : 'hurt');
-        }
-        card(G ? 'The hoard opens' : 'The treasure room', 'The rest of the quest\'s reward, turned over card by card (the game\'s lootbox reveal).', '<div class="reveal" id="rv"></div>',
-          `${G ? 'The toll chest' : 'Treasure room'}: 120 gold, Hides ×6, Gems ×2, an Unknown recruit (2★).`);
-        await sleep(300, g); chest.querySelector('img').src = A['prop-chest-open']; stage.querySelector('.tag.guard')?.remove(); banner('The reward');
-        await reveal(g, HOARD, $('#rv'));
-        coins(G ? .935 : .7, 20, 8); countGold(st.gold, st.gold + 120, g);
+        clearStage(); const chest = hoardOn(false); squadOn(st, 'idle', SPREAD);
+        for (const o of BOSS) addUnit(o.id, 'orc', o.x, { foe: true, hp: 0, max: o.hp, scale: o.scale, nobar: true, frame: 'corpse' });
+        card('The hoard opens', 'The chest opens and the prisoner is freed. Each piece shows on the stage from where it came, then goes into the bag. The recruit stays an Unknown: you meet them at the fort.', '',
+          'The toll chest: 120 gold, Hides ×6, Gems ×2. The freed prisoner: an Unknown recruit (2★).');
+        await sleep(500, g); chest.querySelector('img').src = A['prop-chest-open']; chest.prisoner.querySelector('img').src = A['prisoner-idle']; stage.querySelector('.tag.guard')?.remove();
         for (const m of SQUAD) if (units[m.id].hp > 0) frame(units[m.id], 'celebrate');
-        const nb = JSON.parse(JSON.stringify(st)); for (const x of HOARD) { if (x.gold) nb.gold += x.gold; else nb.bag.push(x); } await sleep(700, g); drawBag(nb);
+        const nb = structuredClone(st); for (const x of HOARD) { if (x.gold) nb.gold += x.gold; else nb.bag.push(x); }
+        await sleep(300, g); await lootShow(g, HOARD, { x: .43, b: 40 }, nb);
       } });
     B.push({ node: null, title: 'Quest complete',
       apply() {},
       async play(st, g) {
-        clearStage(G ? false : true); squadOn(st);
+        clearStage(); squadOn(st);
         for (const m of SQUAD) if (st.hp[m.id] > 0) frame(units[m.id], 'celebrate');
         banner('Quest complete');
         const got = `<div class="stake"><span>Banked</span><span class="lc r-gold"><span class="em">🪙</span>${st.gold} gold</span>${st.bag.map(x => chip(x)).join('')}</div>`;
