@@ -6,7 +6,7 @@
 import type { QuestReq } from '../../engine/types';
 import type { AiPrompt } from '../types';
 import { hash } from '../../engine/util';
-import { BATTLE_MOD, FAMILY, SYSTEM, an, arr, gloss, list, num, obj, str, strEnum, type Schema } from './common';
+import { BATTLE_MOD, SYSTEM, an, arr, gloss, list, num, obj, str, strEnum, foeWords, type Schema } from './common';
 
 const KIND: Record<string, string> = { recruit: 'recruit', captive: 'captive', relic: 'relic (an old thing)', material: 'crafting material (raw stuff)' };
 /** D-0624: the crier samples; one is dealt per quest by hash, so the hooks do not all take one sample's shape */
@@ -15,7 +15,7 @@ const CRIER = ['Bandits infest a deep cave rumoured full of riches!', "Hunt the 
 export function questPrompt(r: QuestReq): AiPrompt {
   const props: Record<string, Schema> = {};
   const lines = [
-    `A quest card on the company's board. Foes: ${FAMILY[r.family] ?? r.family}. Place: ${r.place}. The card may mention ${r.atoms.join(' or ')}, as things found there.`,
+    `A quest card on the company's board. Foes: ${foeWords(r.foeType)}. Place: ${r.place}. The card may mention ${r.atoms.join(' or ')}, as things found there.`,
     '',
   ];
   if (r.mods.n) { // R99: hard and nightmare pick their counter mod; easy and medium are plain (point 134)

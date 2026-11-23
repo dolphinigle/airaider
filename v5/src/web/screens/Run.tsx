@@ -31,7 +31,7 @@ import { SkillIcon } from '../SkillIcon';
 
 interface Actor {
   id: string; name: string; side: 'merc' | 'foe' | 'prop'; hp: number; max: number; pose: Act; down: boolean; x: number;
-  boss?: boolean; merc?: Merc; family?: string; foeType?: string; cast?: boolean; prop?: string; tokens: string[]; leaving?: boolean; info?: string; // info: a foe's line as dealt (E-0387, foeText)
+  boss?: boolean; merc?: Merc; foeType?: string; cast?: boolean; prop?: string; tokens: string[]; leaving?: boolean; info?: string; // info: a foe's line as dealt (E-0387, foeText)
   // in a fight (fightStart): the class and move on the name plate, the attack bar from t0 to t1 (fight seconds); fx: the bar's
   // last jump (push back, rally forward) and glint a ward's shine, each keyed so it replays
   cls?: string | null; move?: string; t0?: number; t1?: number; fx?: { kind: 'push' | 'rally'; key: number }; glint?: number;
@@ -229,7 +229,7 @@ function useHeadroom(src: string | null): number {
 
 /** A unit's bars over its own head (D-0556 item 8): the name tag on hover, the merc's plate, the HP bar and in a fight the attack bar. */
 function Overhead({ a, fight, alt, children }: { a: Actor; fight: boolean; alt: boolean; children?: ReactNode }) {
-  const hd = useHeadroom(a.side === 'merc' ? mercImg(a.merc, 'idle') : a.side === 'foe' ? foeTypeImg(a.foeType, a.family ?? '', 'idle', a.boss) : null);
+  const hd = useHeadroom(a.side === 'merc' ? mercImg(a.merc, 'idle') : a.side === 'foe' ? foeTypeImg(a.foeType, 'idle', a.boss) : null);
   if (a.side === 'prop') return null;
   return (
     <span className={`r-over${alt ? ' alt' : ''}`} style={{ ['--hd' as string]: hd }}>
@@ -311,7 +311,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting }: ScreenProp
   const [actors, setActors] = useState<Actor[]>(() => (run0 ? mercActors(first.current) : []));
   useEffect(() => { for (const id of run0?.squad ?? []) preloadUnit(first.current.roster.mercs.find(x => x.id === id)); }, []); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { preloadVoices(actors.filter(a => a.side === 'merc').map(a => a.merc)); }, [actors.length]); // eslint-disable-line react-hooks/exhaustive-deps
-  useEffect(() => { preloadArt(actors.filter(a => a.side === 'foe').flatMap(a => (hasFoeArt(a.foeType) ? foeFrames(a.foeType) : (['idle', 'walk', 'attack', 'hurt'] as Pose[]).map(p => foeImg(a.family ?? '', p, a.boss))))); }, [actors.length]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { preloadArt(actors.filter(a => a.side === 'foe').flatMap(a => (hasFoeArt(a.foeType) ? foeFrames(a.foeType) : (['idle', 'walk', 'attack', 'hurt'] as Pose[]).map(p => foeImg(a.foeType, p, a.boss))))); }, [actors.length]); // eslint-disable-line react-hooks/exhaustive-deps
   const [pops, setPops] = useState<Pop[]>([]);
   const [bolts, setBolts] = useState<Bolt[]>([]);
   const [waves, setWaves] = useState<Wave[]>([]);
@@ -554,7 +554,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting }: ScreenProp
         setNodeNow(idx);
         if (node.kind === 'fight' && foes) {
           c.bosses = new Set(foes.filter(f => f.boss).map(f => f.id));
-          await travel(foes.map((f, j) => ({ id: f.id, name: f.name, side: 'foe', hp: f.hp, max: f.maxHp, pose: 'idle', down: false, x: foeX(j, foes.length), boss: f.boss, family: run.quest.family, foeType: run.quest.foeType, cast: foeCasts(f), info: foeText(f), tokens: [] })));
+          await travel(foes.map((f, j) => ({ id: f.id, name: f.name, side: 'foe', hp: f.hp, max: f.maxHp, pose: 'idle', down: false, x: foeX(j, foes.length), boss: f.boss, foeType: run.quest.foeType, cast: foeCasts(f), info: foeText(f), tokens: [] })));
           if (node.boss) setBanner(`Boss: ${run.quest.bossName}`); // the banner shows beats only; the foes' names are on hover
         } else if (node.kind === 'check') {
           await travel([{ id: 'prop', name: `${node.place}: ${node.skill}`, side: 'prop', hp: 0, max: 0, pose: 'idle', down: false, x: 66, prop: checkProp(node.skill), tokens: [] }]);
@@ -713,7 +713,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting }: ScreenProp
               <span className="art">
                 <span className="body">
                   {a.side === 'merc' ? <Sprite m={a.merc} pose={a.pose} name={a.name} />
-                    : a.side === 'foe' ? (hasFoeArt(a.foeType) ? <FoeSprite type={a.foeType} pose={a.pose} cast={a.cast} down={a.down} boss={a.boss} name={a.name} /> : <img className="cell" src={foeImg(a.family ?? '', stillPose(a.pose), a.boss)} alt={a.name} />)
+                    : a.side === 'foe' ? (hasFoeArt(a.foeType) ? <FoeSprite type={a.foeType} pose={a.pose} cast={a.cast} down={a.down} boss={a.boss} name={a.name} /> : <img className="cell" src={foeImg(a.foeType, stillPose(a.pose), a.boss)} alt={a.name} />)
                       : <img src={PROPS[a.prop ?? 'stone']} alt={a.name} />}
                   {a.glint != null && <span key={a.glint} className="r-glint" aria-hidden="true" />}
                 </span>

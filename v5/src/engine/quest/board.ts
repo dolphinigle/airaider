@@ -4,7 +4,7 @@
 
 import { P, levelValue } from '../params';
 import { chance, float, int, pick, shuffle } from '../rng';
-import { BATTLE_MODS, DAMAGE_TYPES, ELITE_MODS, ENEMY_TYPES, STARRED_MODS, WORK_SKILLS, artFamily, elementType, type BattleMod, type DamageType, type SkillName, type StarredMod } from '../data';
+import { BATTLE_MODS, DAMAGE_TYPES, ELITE_MODS, ENEMY_TYPES, STARRED_MODS, WORK_SKILLS, elementType, type BattleMod, type DamageType, type SkillName, type StarredMod } from '../data';
 import type { CheckPrize, Difficulty, Drop, GameState, Merc, Quest, QuestNode, Run, TargetKind } from '../types';
 import { HAZARD_PLACES, prizeKind, prizePlaces, type CheckPlace } from '../data/checks';
 import { newId } from '../util';
@@ -227,7 +227,7 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
   const id = newId(s, 'q'), level = Math.max(1, baseLevel); // R88 (D-1103 point 51): every card at the squad's level, no level offset
   // E-0387 (D-1103 points 144-152): the enemy type fixes Weak and Resist (Storm = Lightning, Dark = Chaos); Bandits have none; Unknown
   // keeps D-0310's deal of about 3 ordered pairs or none, of Physical, Fire, Frost, Lightning and Chaos (never Spirit, point 144)
-  const type = pick(r, ENEMY_TYPES), family = artFamily(type.name);
+  const type = pick(r, ENEMY_TYPES);
   let weak: DamageType | null, resist: DamageType | null;
   const pairs: ([DamageType, DamageType] | null)[] = [];
   if (type.name === 'Unknown') {
@@ -269,7 +269,7 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
   const starList = q.modStar[difficulty] ?? [1], stars: Partial<Record<StarredMod, number>> = {};
   for (const m of STARRED_MODS) stars[m] = pick(r, starList);
   const quest: Quest = {
-    id, difficulty, level, size, family, foeType: type.name, foeRoll, weak, resist, immune, mods, stars, nodes, wp, budget,
+    id, difficulty, level, size, foeType: type.name, foeRoll, weak, resist, immune, mods, stars, nodes, wp, budget,
     title: '', hook: '', foeNames: [], bossName: '', targeted: false,
   };
   if (difficulty === 'nightmare') quest.elite = pick(r, ELITE_MODS); // D-0981, D-0982: one elite mod, the nightmare's only

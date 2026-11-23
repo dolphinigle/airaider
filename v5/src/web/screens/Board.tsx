@@ -14,7 +14,7 @@ import {
   attackOf, placeBonus, placeRule, shownSquad, targetingOpen, ticketShown, worldView, lockedPlaces, weeksLeft, P, type LockedPlace,
   BATTLE_ITEM, eliteLine, itemLabel, itemOptions, itemSlots, itemText, arsenalOpen, packOf, RARITY_COLOR, LOOT_RARITY, dropLabel, dropWords, type ItemOption,
 } from '../../engine/index';
-import { FAMILY_ICON, KIND_ICON, SKILL_ICON, byId, findChoice, foeTypeImg, goodIcon, pct } from '../look';
+import { KIND_ICON, SKILL_ICON, byId, findChoice, foeIcon, foeTypeImg, goodIcon, pct } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { StarRow, TicketChips, starNum } from '../icons';
 import { Chip, NodeChip, Pips, Popover, PortraitCard, Ring, ScreenHead, Slot, num, tip } from '../kit';
@@ -109,9 +109,9 @@ function Path({ s, q, sq }: { s: GameState; q: Quest; sq: string[] }) {
 }
 
 /** The foe picture: the enemy type's face (E-0388, cut from its idle), else its idle cropped; a type without a sheet shows its
- * family's boss face, else that boss idle (the art cuts). */
+ * nearest family's boss face (look.ts), else that boss idle (the art cuts). */
 function FoeArt({ q }: { q: Quest }) {
-  const face = foeTypeImg(q.foeType, q.family, 'face', true), idle = foeTypeImg(q.foeType, q.family, 'idle', true);
+  const face = foeTypeImg(q.foeType, 'face', true), idle = foeTypeImg(q.foeType, 'idle', true);
   const [src, setSrc] = useState(face);
   return <img className={`qb-foe${src === idle ? ' idle' : ''}`} src={src} alt="" draggable={false} onError={() => { if (src !== idle) setSrc(idle); }} />;
 }
@@ -127,8 +127,8 @@ function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picke
       <span className="qb-size" {...tip([`Squad of ${q.size}`])}><span aria-hidden="true">👤</span><b>{q.size}</b></span>
     </span>
     <span className="qb-art">
-      <FoeArt key={`${q.foeType}|${q.family}`} q={q} />
-      <span className="qb-fam" {...tip([q.foeType, q.difficulty === 'easy' ? null : `boss ${q.bossName}`].filter((x): x is string => !!x))}>{FAMILY_ICON[q.family]}</span>
+      <FoeArt key={q.foeType} q={q} />
+      <span className="qb-fam" {...tip([q.foeType, q.difficulty === 'easy' ? null : `boss ${q.bossName}`].filter((x): x is string => !!x))}>{foeIcon(q.foeType)}</span>
       <span className="qb-types">
         <TypeChips q={q} />
       </span>

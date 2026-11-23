@@ -966,4 +966,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1107](D-1107-the-checks-build-engine-choices-for-the-reward-check-the-haz.md) | "The checks build: engine choices for the reward check, the hazards and the treasure node" | accepted | claude | 2026-11-23 |
 | [D-1108](D-1108-the-counter-mods-build-engine-choices-for-the-t3-and-t4-coun.md) | "The counter mods build: engine choices for the T3 and T4 counters, the new item list and Build 3's extras" | accepted | claude | 2026-11-23 |
 | [D-1109](D-1109-the-abilities-build-engine-choices-for-the-one-ability-and-m.md) | "The abilities build: engine choices for the one ability and mod system for foes and mercs" | accepted | claude | 2026-11-23 |
+| [D-1110](D-1110-quest-family-removed-every-reader-keys-by-the-enemy-type.md) | "Quest.family removed: every reader keys by the enemy type" | accepted | claude | 2026-11-23 |
 <!-- index:end -->

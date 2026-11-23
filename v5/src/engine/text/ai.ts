@@ -28,8 +28,8 @@ import type {
 } from '../types';
 import { allUnits, findMerc, hash, hashPick, voiceExamples } from '../util';
 import { attackOf, bestSkill, handStars, improvisedAttack, rollCombat, skillLeans, styleOf, typeLeans, unitArchetypes } from '../roster';
-import { ATOMS, BOSS_WORDS, GOALS, INITIALS, QUIRKS, STUFF, hashDeal } from './atoms';
-import { materialLead, materialName, questPlace, ticketPrefix } from './index';
+import { ATOMS, GOALS, INITIALS, QUIRKS, STUFF, hashDeal } from './atoms';
+import { bossWord, materialLead, materialName, questPlace, ticketPrefix } from './index';
 
 type Req<K extends AiRequest['kind']> = Extract<AiRequest, { kind: K }>;
 
@@ -53,7 +53,7 @@ const foundWords = (text: string): string => {
 export const starWord = (star: number): string => (star >= 3 ? 'rare' : star >= 2 ? 'fine' : 'plain');
 /** a mod's label in a menu: "Potent", "to Fire" */
 export const modLabel = (m: AbilityMod): string => (m.mod === 'to' ? `to ${typeLabel(m.type)}` : m.mod);
-/** an Unknown family's Weak/Resist pair in words */
+/** an Unknown type's Weak/Resist pair in words */
 const pairWords = (p: [DamageType, DamageType] | null): string => (p ? `weak to ${typeLabel(p[0]).toLowerCase()}, resists ${typeLabel(p[1]).toLowerCase()}` : 'no weakness, no resistance');
 const traitOf = (m: Merc, kind: string): string => m.traits.find(t => t.kind === kind)?.name ?? '';
 
@@ -79,14 +79,14 @@ export function questRequest(s: GameState, q: Quest): void {
   if (!d) return;
   put(s, {
     id: `quest:${q.id}`, kind: 'quest', ref: q.id, week: s.week,
-    family: q.foeType ?? q.family, place: d.place, atoms: d.atoms, // E-0387: the card names its enemy type (the prompt's FAMILY gloss falls back to the type's name)
+    foeType: q.foeType, place: d.place, atoms: d.atoms, // E-0387, D-1110: the card names its enemy type (the prompt glosses it with its look)
     mods: { deal: d.mods, n: q.mods.length }, checks: { deal: d.skills, n: 0 }, // D-1103 point 155: the engine picks the checks' skills; the card narrates
-    pairs: q.family === 'Unknown' ? d.pairs.map(pairWords) : null, foes: q.foeNames.length,
+    pairs: q.foeType === 'Unknown' ? d.pairs.map(pairWords) : null, foes: q.foeNames.length,
     drops: questTickets(q).map(t => ({ kind: t.kind, star: starWord(t.star), leans: leanWords(t.leans), is: isWords(t.leans) })),
-    goal: hashPick(`${s.seed}:${q.id}:goal`, GOALS), bossWord: hashPick(`${s.seed}:${q.id}:boss`, BOSS_WORDS), boss: q.difficulty !== 'easy', // E-0387 section 9: easy has no boss (point 136)
+    goal: hashPick(`${s.seed}:${q.id}:goal`, GOALS), bossWord: bossWord(s, q), boss: q.difficulty !== 'easy', // E-0387 section 9: easy has no boss (point 136)
     fallback: {
       title: q.title, hook: q.hook, mods: q.mods, foes: q.foeNames,
-      boss: q.bossName, ...(q.family === 'Unknown' ? { pair: pairWords(q.weak && q.resist ? [q.weak, q.resist] : null) } : {}),
+      boss: q.bossName, ...(q.foeType === 'Unknown' ? { pair: pairWords(q.weak && q.resist ? [q.weak, q.resist] : null) } : {}),
     },
   });
 }
@@ -152,7 +152,7 @@ function runReq(s: GameState, run: Run, quirk = false): RunReq {
   const q = run.quest, d = q.deal;
   return {
     id: `run:${q.id}`, kind: 'run', ref: q.id, week: s.week,
-    title: q.title, hook: q.hook, family: q.foeType ?? q.family, place: d?.place ?? '', foes: q.foeNames, boss: q.bossName,
+    title: q.title, hook: q.hook, foeType: q.foeType, place: d?.place ?? '', foes: q.foeNames, boss: q.bossName,
     // the line before its treasure node (D-1103 point 153: the treasure never speaks), so the indices stay the nodes'
     nodes: q.nodes.flatMap((n, i): RunReq['nodes'] => (n.kind === 'fight' ? [{ kind: 'fight' as const, boss: n.boss, foes: fightFoes(q, i) }] : n.kind === 'check' ? [{ kind: 'check' as const, skill: n.skill, place: n.place, prize: !!n.prize, endsQuest: n.ends }] : [])),
     party: run.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean).map(m => {

@@ -1,7 +1,7 @@
 // The quest side: the board, the plan (quest + squad), the run node by node, the War Room target and the Market.
 // Rules: docs/design/quests.md; fights: combat.md.
 
-import type { BattleMod, DamageType, Family, SkillName, StarredMod } from '../data/content';
+import type { BattleMod, DamageType, SkillName, StarredMod } from '../data/content';
 import type { EliteMod } from '../data/battleItems';
 import type { Item } from './inventory';
 import type { Ticket } from './roster';
@@ -48,7 +48,6 @@ export interface Quest {
   difficulty: Difficulty;
   level: number;
   size: 1 | 2 | 3;         // squad size, set on the card (D-0293)
-  family: Family;          // the foes' art sheet: the enemy type's nearest family (data/foes.ts artFamily; no new images, E-0387)
   foeType: string;         // E-0387 (D-1103 points 144-152): the enemy type (data/foes.ts ENEMY_TYPES); its Weak / Resist are the card's
   foeRoll?: number;        // R96: the quest's ±5% roll on its foes' budget (P.foes.questRoll)
   weak: DamageType | null;

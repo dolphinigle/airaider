@@ -5,7 +5,7 @@ import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import { abilityCd, attackType, balancedMerc, edgeLast, estimateFight, estimateQuest, fighterView, fightMerc, makeFoes, matchups, partsOf, power, runFight, starValue, traitWants } from '../src/engine/fight';
 import { improvisedAttack, maxHp, newMerc, rollBattleSkill } from '../src/engine/roster';
-import { ARCHETYPE, CLASS_ABILITIES, DAMAGE_TYPES, ELEMENTS, ENEMY_TYPE, FOE_ABILITIES, artFamily, elementType, qualityGlyph, typeLabel, type BattleSkill, type DamageType } from '../src/engine/data';
+import { ARCHETYPE, CLASS_ABILITIES, DAMAGE_TYPES, ELEMENTS, ENEMY_TYPE, FOE_ABILITIES, elementType, qualityGlyph, typeLabel, type BattleSkill, type DamageType } from '../src/engine/data';
 import { seedRng } from '../src/engine/rng';
 import { hardGame } from './unlock-helpers';
 import { eventLine } from '../src/cli/screen';
@@ -207,7 +207,7 @@ describe('D-0556 item 1, R102: the classes fight with the one ability set', () =
       const v = fighterView(s, m);
       expect(v.type).toBe('Spirit');
       expect(JSON.stringify(v)).not.toMatch(/no type/i);
-      const q = { ...s.quest.board[0]!, family: 'Unknown' as const, weak: 'Spirit' as const, resist: 'Fire' as const, immune: false };
+      const q = { ...s.quest.board[0]!, foeType: 'Unknown', weak: 'Spirit' as const, resist: 'Fire' as const, immune: false };
       expect(matchups(fightMerc(s, m, 100), q).map(c => c.trait)).toContain('Weak to Spirit');
       expect(traitWants(q).map(w => w.trait)).toContain('Weak to Spirit');
     }
@@ -323,7 +323,6 @@ describe('combat.md: foes and battle mods', () => {
     for (const q of boards()) {
       const t = ENEMY_TYPE[q.foeType]!;
       expect(t).toBeTruthy();
-      expect(q.family).toBe(artFamily(q.foeType));
       if (q.foeType === 'Unknown') { if (q.weak) { expect(q.resist).not.toBe(q.weak); expect([q.weak, q.resist]).not.toContain('Spirit'); } else expect(q.resist).toBeNull(); }
       else expect({ weak: q.weak, resist: q.resist }).toEqual({ weak: elementType(t.weak), resist: elementType(t.resist) });
     }

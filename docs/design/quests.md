@@ -24,7 +24,7 @@ The [Contracts Office board](requests.md) holds the weekly offers beside the one
 
 The card shows, before the pick (D-0305, D-0310):
 - **Difficulty** (easy, medium, hard, nightmare; D-0804: a nightmare card also writes the weeks it has left), **level**, **star** and **squad size**.
-- **Family** (Humanoid, Beast, Undead, Construct, Eldritch, Unknown) with its Weak and Resist (D-0310).
+- **Enemy type** (one of the 22 in `data/foes.json`, Unknown among them; they replace D-0310's six families, D-1103 points 144-152 and 170) with its Weak and Resist.
 - **Battle mods** of its fights (D-0295, D-0310).
 - **Each check's skill**, so a check that can fail the quest is answerable (D-0305).
 - **Drops** (each Unknown and goods bundle, with the node it sits on) and the **gold** (D-0305).
@@ -187,7 +187,7 @@ None.
 
 1. Each week's board offers one easy and one medium quest, rerolled every week, and the hard quest while the War Room's Hard Quests upgrade runs (D-0305, D-0804).
 2. The player can skip the quest, and then no merc is away (D-0305).
-3. A quest card shows difficulty, level, star, squad size, family, battle mods, each check's skill, each drop on its node, the gold and the node line, and has no branch or "???" node (D-0305, D-0310).
+3. A quest card shows difficulty, level, star, squad size, enemy type, battle mods, each check's skill, each drop on its node, the gold and the node line, and has no branch or "???" node (D-0305, D-0310).
 4. As generated (before squad CHA, traits and check outcomes), a quest's drops plus its gold add up to its value budget, with goods counted at their discounted value and gold at full value (D-0305).
 5. At equal star, a harder quest on the same board has a larger budget and a larger enemy budget than an easier one, and no more fights (D-0305, D-0321, D-0604).
 6. With the AI off, the board, cards and rewards still generate in full (D-0289, D-0321).

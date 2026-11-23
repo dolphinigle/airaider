@@ -15,7 +15,7 @@ interface ReqBase {
 /** A quest card (D-0310): picks from the card's deals, names, title, hook and a line per Unknown it drops. */
 export interface QuestReq extends ReqBase {
   kind: 'quest';
-  family: string; place: string; atoms: string[];
+  foeType: string; place: string; atoms: string[]; // the enemy type (data/foes.ts ENEMY_TYPES)
   mods: { deal: string[]; n: number };          // battle mods: pick n from the deal (D-0295)
   checks: { deal: string[]; n: number };        // check skills: pick n from the deal
   pairs: string[] | null;                        // Unknown only: the Weak/Resist pairs in words ("weak to fire, resists frost", "no weakness")
@@ -30,7 +30,7 @@ export interface QuestReq extends ReqBase {
 /** A quest run (D-0309): lines in the order the run shows them. */
 export interface RunReq extends ReqBase {
   kind: 'run';
-  title: string; hook: string; family: string; place: string;
+  title: string; hook: string; foeType: string; place: string;
   foes: string[]; boss: string;
   nodes: ({ kind: 'fight'; boss: boolean; foes?: string[] } | { kind: 'check'; skill: string; place?: string; prize?: boolean; endsQuest?: boolean })[]; // foes: E-0387, the fight's own foes (not the boss); a check: its node's name, the reward check (prize) or a hazard (D-1103 point 154)
   party: { id: string; name: string; persona: string; speech: string; speechExamples?: string[]; speechExample?: string; traits: string[] }[];

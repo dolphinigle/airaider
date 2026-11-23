@@ -7,7 +7,7 @@
 ## What the code did before (traced 2026-11-15)
 
 - Next week's events, quest board, Inn ticket, Market and contracts were all made when the player LEFT THE REPORT (`startNextWeek`, `v5/src/engine/week/index.ts`), on the one shared random stream. Each quest's AI call fired at that moment, so the board opened on the engine's stand-in content and swapped when the answer landed.
-- The quest call picks GAME FACTS from lists the engine deals: the battle twists (`mods`, which also reset foe counts and foe strength), the check skills, and for the Unknown family the weak / resist pair (`applyQuest`, `v5/src/engine/text/ai.ts`). The win ring simulates the real fight from those facts (`estimateQuest`), so the shown odds moved when the answer landed, and it could land any time up to the End week click, even after the squad was sent.
+- The quest call picks GAME FACTS from lists the engine deals: the battle twists (`mods`, which also reset foe counts and foe strength), the check skills, and for the Unknown enemy type the weak / resist pair (`applyQuest`, `v5/src/engine/text/ai.ts`). The win ring simulates the real fight from those facts (`estimateQuest`), so the shown odds moved when the answer landed, and it could land any time up to the End week click, even after the squad was sent.
 - The quest run is already played out in full on a hidden copy when the player ends the week (`foresee`, `v5/src/engine/quest/foresee.ts`); the watch replays it. Only a Retreat changes it.
 - A recruit was created at the reveal click (`reveal` → `newMerc`, `v5/src/engine/roster/index.ts`), and its two AI calls (the recruit, then its abilities) were asked then; both pick game facts (which skills, the room's Style, the move, the mods, the Magic element).
 

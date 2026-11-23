@@ -11,7 +11,6 @@ import FOES_JSON from '../engine/data/foes.json';
 /** X2: the skills' glyphs from the engine's one icon registry (data/icons.ts). */
 export const SKILL_ICON: Record<string, string> = { ...SKILL_GLYPH, ...BATTLE_GLYPH };
 export const TYPE_ICON: Record<string, string> = { Physical: '🗡️', Fire: '🔥', Frost: '❄️', Lightning: '⚡', Chaos: '🌀', Spirit: '💫' };
-export const FAMILY_ICON: Record<string, string> = { Humanoid: '🧑', Beast: '🐗', Undead: '💀', Construct: '⚙️', Eldritch: '👁️', Unknown: '❓' };
 export const MOD_ICON: Record<string, string> = {
   Thorns: '🌵', Regenerating: '💚', Vampiric: '🦇', Ambush: '🕸️', Mirrored: '🪞', Ethereal: '👻', // R99: the T3 counter mods
   'Fire-touched': '🔥', 'Frost-touched': '❄️', 'Storm-touched': '⚡', 'Iron-skinned': '🛡️', 'Hex-skinned': '🔮', 'Radiant-skinned': '🌟',
@@ -101,11 +100,22 @@ export const mercFace = (m: Pick<Merc, 'skills' | 'traits'> | undefined, mood: M
   const k = shownKey(m);
   return k ? `img/units/${k}-face${mood !== 'neutral' && hasArt(k) ? '-' + mood : ''}.webp` : null;
 };
-/** A foe family's sheet (D-0310, D-0323): a boss wears its family's -boss sheet; no splash, celebrate or work cells, so those show idle.
- * 'face' is the 256px head crop of the idle cell (scripts/cut-foe-faces.py), for the quest posters. The fallback for an enemy type
+/** The old six family sheets (D-0310) stand in for an enemy type without its own sheet (today Spirits; D-1110): each type's nearest
+ * family (E-0387 build spec section 2); the people types Humanoid. */
+const ART_FAMILY: Record<string, string> = {
+  Skeletons: 'Undead', Ghosts: 'Undead', Vampires: 'Undead',
+  Beasts: 'Beast', Insects: 'Beast', Dragons: 'Beast', Slimes: 'Beast', Plants: 'Beast',
+  Constructs: 'Construct', Gargoyles: 'Construct', Eldritch: 'Eldritch', Spirits: 'Eldritch', Demons: 'Eldritch', Unknown: 'Unknown',
+};
+const artFamily = (type: string | undefined): string => (type ? ART_FAMILY[type] ?? 'Humanoid' : 'Unknown');
+const FAMILY_ICON: Record<string, string> = { Humanoid: '🧑', Beast: '🐗', Undead: '💀', Construct: '⚙️', Eldritch: '👁️', Unknown: '❓' };
+/** An enemy type's icon on the quest poster: its family's. */
+export const foeIcon = (type: string | undefined): string => FAMILY_ICON[artFamily(type)]!;
+/** An enemy type's family sheet (D-0310, D-0323): a boss wears the family's -boss sheet; no splash, celebrate or work cells, so those show
+ * idle. 'face' is the 256px head crop of the idle cell (scripts/cut-foe-faces.py), for the quest posters. The fallback for an enemy type
  * without its own sheet (foeTypeImg). */
-export const foeImg = (family: string, pose: Pose | 'face', boss = false): string =>
-  `img/units/foes/${(family || 'Unknown').toLowerCase()}${boss ? '-boss' : ''}-${pose === 'celebrate' || pose === 'work' ? 'idle' : pose}.webp`;
+export const foeImg = (type: string | undefined, pose: Pose | 'face', boss = false): string =>
+  `img/units/foes/${artFamily(type).toLowerCase()}${boss ? '-boss' : ''}-${pose === 'celebrate' || pose === 'work' ? 'idle' : pose}.webp`;
 
 // ------------------------------------------------------------ enemy-type sheets (D-1103 points 168-169, E-0388; scripts/cut-foe-sheets.py)
 
@@ -139,8 +149,8 @@ export const foeFrames = (type: string | undefined): string[] => {
   return k in FOE_ART ? ['idle', 'idle-b', 'windup', 'attack', 'hurt', 'corpse', 'cast-windup', 'cast'].map(x => `img/units/foes/type/${k}-${x}.webp`) : [];
 };
 /** A type's still picture (the quest card, the bars' headroom): its own sheet, else the family's (foeImg). */
-export const foeTypeImg = (type: string | undefined, family: string, pose: 'idle' | 'face', boss = false): string =>
-  hasFoeArt(type) ? `img/units/foes/type/${foeSlug(type)}-${pose}.webp` : foeImg(family, pose, boss);
+export const foeTypeImg = (type: string | undefined, pose: 'idle' | 'face', boss = false): string =>
+  hasFoeArt(type) ? `img/units/foes/type/${foeSlug(type)}-${pose}.webp` : foeImg(type, pose, boss);
 
 /** Heights in cm, top of head (E-0041 prompt.mjs HEIGHTS): the GUI scales sprites and splashes by them. Looks only. */
 const HEIGHTS: Record<string, [number, number]> = {

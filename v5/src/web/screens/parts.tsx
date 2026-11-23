@@ -15,7 +15,7 @@ import { Badge, Chip, Cost, Gauge, Modal, Popover, Slot, tip } from '../kit';
 export { LeanChips } from '../icons';
 import './base.css';
 
-/** A quest's family Weak / Resist as chips (the contract poster's, and the fight stage's top row); D-1000: Weak a flat x2, the Resist with its star. */
+/** A quest's enemy type's Weak / Resist as chips (the contract poster's, and the fight stage's top row); D-1000: Weak a flat x2, the Resist with its star. */
 export function TypeChips({ q }: { q: Quest }) {
   const rs = q.resist ? modStar(q, 'Resist') : 0;
   return <>
