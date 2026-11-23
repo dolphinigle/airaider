@@ -112,7 +112,7 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
   <p class="lede">Where a quest happens and what you watch while it plays. The system, version 16: the 220 LOCATIONS; the reward list first, every skill check's possible effects (points 208-217), then curios and rooms, on ten wide location types, a LOCATION for every pair with an enemy type, rooms walked through one by one, and how a quest's nodes (fights, checks, the treasure) map onto rooms. In the form of the enemy design (Foe Archetypes).</p>
   <div class="legend"><span class="tag dec">decided</span> the designer's ruling <span class="tag pro">Claude</span> Claude's proposal <span class="tag open">open</span> for the designer</div>
   <nav>
-    <a href="#concepts">1 · The concepts</a><a href="#curios"><b>The curios and rooms (version 18, trial)</b></a><a href="#matrix">The 220 LOCATIONS (version 16)</a><a href="#effects">The reward list (version 13)</a><a href="#model">Rooms and curios (version 7, drafts)</a><a href="#v3">What changed in version 3</a><a href="#types">2 · The ten location types</a><a href="#lean">3 · Enemy types weight them</a>
+    <a href="#concepts">1 · The concepts</a><a href="#curios"><b>The curios and rooms (version 19, trial)</b></a><a href="#matrix">The 220 LOCATIONS (version 16)</a><a href="#effects">The reward list (version 13)</a><a href="#model">Rooms and curios (version 7, drafts)</a><a href="#v3">What changed in version 3</a><a href="#types">2 · The ten location types</a><a href="#lean">3 · Enemy types weight them</a>
     <a href="#locs">4 · A LOCATION and its rooms</a><a href="#nodes">5 · Quest nodes, rooms and curios</a><a href="#light">6 · Hour, weather, particles</a>
     <a href="#import">7 · Making a room</a><a href="#count">8 · Count and cost</a><a href="#games">9 · What other games do</a><a href="#ask">10 · For the designer</a>
     <a href="#demo">Appendix · round 1</a>
@@ -208,10 +208,10 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
 </section>
 
 <section id="curios">
-  <div class="sec-head"><div class="eyebrow">Version 18 · points 221-222 · a trial on one LOCATION</div><h2>The curios and rooms of a LOCATION <span class="tag pro">Claude's draft</span></h2></div>
+  <div class="sec-head"><div class="eyebrow">Version 19 · points 221-223 · a trial on one LOCATION</div><h2>The curios and rooms of a LOCATION <span class="tag pro">Claude's draft</span></h2></div>
   <ul class="rules">
     <li class="dec"><b>One LOCATION at a time, all 13 prizes and hazards</b> (point 221): one curio each, two only when both are strong and distinct, and at most two of the 13 with two (point 222). Generic where it can be; a curio that shows the enemy or the place is welcome. A closing pass merges the curios that are the same thing across LOCATIONS.</li>
-    <li class="dec"><b>Recruit and captive curios never fix the person</b> (point 222): the ticket can give anyone, so the curio names the situation ("Bandit about to quit") and its look draws only the props; the person is the ticket's own unit art, placed in by the game <span class="tag pro">Claude's reading</span>. The same for a lurker: draw the blind, not the archer.</li>
+    <li class="dec"><b>Recruit and captive curios draw their person, kept unspecific</b> (points 222-223): the curio names the situation ("Bandit about to quit"), and its look draws a character who need not match the ticket: a silhouette, a figure from behind, a face in shadow or hair; what the scene needs is fine (a bare-chested captive). The same for a lurker: the dark shape of the archer in the blind.</li>
     <li class="dec"><b>The look is an image prompt</b> (point 222): the thing alone on a plain background, in shapes, materials and colours a painter can draw; no writing, no feelings, no second scene.</li>
     <li class="dec"><b>Each curio lists 1-4 skills,</b> each a real way to deal with it. The engine deals one (by the lean, quests.md); the quest call writes the scene.</li>
     <li class="dec"><b>Rooms have no room types</b> (point 221). Each room lists the curio types that can stand in it and what it hosts: <span class="chip h-curio">curio</span><span class="chip h-fight">fight</span><span class="chip h-boss">boss</span>, in any combination. Most host fights. <b>12 rooms a LOCATION</b> (point 222).</li>
