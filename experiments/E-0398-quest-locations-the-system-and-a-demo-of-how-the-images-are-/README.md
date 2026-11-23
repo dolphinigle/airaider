@@ -198,6 +198,7 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
 - **Version 19 (point 223):** recruit and captive curios draw their person after all, kept unspecific (a silhouette, from behind, the face in shadow); point 222's props-only reading replaced.
 - **Version 20 (point 224):** Stash is gold's own; Hidden treasure is wealth (a valuable item, or gold, sometimes a Material), placed in the item cell; the trial's buried box is that curio, next to the fence's trunk.
 - **Version 21 (points 225-226):** each curio lists what it holds (point 225); a curio must stand in a room's picture (one still thing on the walking ground, no motion, nothing to hold it, nothing past its footprint): the trial's lookout, prisoner, blind, hut, tripwire, strongbox and cart redrawn.
+- **Version 22 (point 227):** point 226 eased: a curio's own ground or campfire may clash; the bandit's campfire and the strongbox's leaf litter are back.
 
 ## Verdict
 
