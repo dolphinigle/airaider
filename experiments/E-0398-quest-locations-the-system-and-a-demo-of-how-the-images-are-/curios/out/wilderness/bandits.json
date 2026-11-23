@@ -15,7 +15,9 @@
     "Roguery",
     "Smithing",
     "Melee"
-   ]
+   ],
+   "size": "small",
+   "opened": "the same money box with its lid hanging open and empty, the broken padlock dangling"
   },
   {
    "name": "Buried strongbox",
@@ -30,7 +32,9 @@
     "Athletics",
     "Roguery",
     "Mining"
-   ]
+   ],
+   "size": "small",
+   "opened": "the same strongbox in the leaf litter with its lid thrown open, empty inside"
   },
   {
    "name": "Hollow-tree drop",
@@ -44,7 +48,9 @@
     "Nature",
     "Athletics",
     "Survival"
-   ]
+   ],
+   "size": "medium",
+   "opened": "the same hollow stump with its opening empty, the coffer gone, the red rag still tied to the twig"
   },
   {
    "name": "Prisoner at the stake",
@@ -58,7 +64,9 @@
     "Roguery",
     "Ranged",
     "Doctor"
-   ]
+   ],
+   "size": "medium",
+   "opened": "the same wooden stake with cut ropes lying slack around its foot, a torn pack beside it, nobody there"
   },
   {
    "name": "Bandit about to quit",
@@ -72,7 +80,9 @@
     "Negotiation",
     "Leadership",
     "Intimidation"
-   ]
+   ],
+   "size": "medium",
+   "opened": "the same spot with the campfire stamped out to a few grey embers, a trampled bedroll left behind, nobody there"
   },
   {
    "name": "Dozing lookout",
@@ -86,7 +96,9 @@
     "Roguery",
     "Athletics",
     "Intimidation"
-   ]
+   ],
+   "size": "medium",
+   "opened": "the same crate with a coil of cut rope and the brass signal horn left on top, nobody there"
   },
   {
    "name": "Lightning-struck oak",
@@ -100,7 +112,9 @@
     "Crafting",
     "Nature",
     "Melee"
-   ]
+   ],
+   "size": "large",
+   "opened": "the same split trunk with a clean-cut notch where the black heartwood was taken, wood chips at its foot"
   },
   {
    "name": "Plunder cart",
@@ -114,7 +128,9 @@
     "Crafting",
     "Animal Handling",
     "Athletics"
-   ]
+   ],
+   "size": "large",
+   "opened": "the same cart with its wheel back on, emptied of its load, a few loose straws on its bed"
   },
   {
    "name": "Charcoal burner's fire",
@@ -128,21 +144,25 @@
     "Negotiation",
     "Cooking",
     "Survival"
-   ]
+   ],
+   "size": "medium",
+   "opened": "the same stone ring with the fire burned down to glowing embers, the stew pot empty and tipped on its side"
   },
   {
-   "name": "Tripwire volley",
+   "name": "Hornet nest",
    "holds": [
     "injure"
    ],
-   "type": "Trap",
+   "type": "Vermin",
    "form": "object",
-   "look": "four loaded crossbows lashed side by side on a low stake frame, a taut cord running from their triggers along the ground",
+   "look": "a fallen branch lying on the ground, a huge grey papery hornet nest hanging from it, a few hornets about it",
    "skills": [
-    "Roguery",
+    "Nature",
     "Survival",
-    "Athletics"
-   ]
+    "Alchemy"
+   ],
+   "size": "medium",
+   "opened": "the same fallen branch with the hornet nest broken open, hollow and quiet"
   },
   {
    "name": "Robbers' arms cache",
@@ -156,7 +176,9 @@
     "Smithing",
     "Ranged",
     "Crafting"
-   ]
+   ],
+   "size": "medium",
+   "opened": "the same tarp thrown right back, the pile thinned out, a few bolts scattered beside it"
   },
   {
    "name": "Fouled stream",
@@ -170,7 +192,9 @@
     "Nature",
     "Alchemy",
     "Doctor"
-   ]
+   ],
+   "size": "large",
+   "opened": "the same strip of stream with the offal and bones cleared away, the water running clearer"
   },
   {
    "name": "Felled-tree barricade",
@@ -184,7 +208,9 @@
     "Athletics",
     "Crafting",
     "Melee"
-   ]
+   ],
+   "size": "large",
+   "opened": "the same felled trunks rolled apart, a clear gap through the middle"
   },
   {
    "name": "Hidden archer's blind",
@@ -198,7 +224,9 @@
     "Ranged",
     "Survival",
     "Magic"
-   ]
+   ],
+   "size": "medium",
+   "opened": "the same hide of woven branches torn open and empty, a dropped bow inside"
   }
  ],
  "rooms": [
@@ -209,7 +237,7 @@
     "Lucky find",
     "Rescue",
     "Storage",
-    "Trap",
+    "Vermin",
     "Barrier",
     "Lurker"
    ],
@@ -237,7 +265,7 @@
    "curioTypes": [
     "Capture",
     "Arms cache",
-    "Trap",
+    "Vermin",
     "Lurker"
    ],
    "hosts": [
@@ -252,7 +280,7 @@
     "Harvest",
     "Rest spot",
     "Sickness",
-    "Trap"
+    "Vermin"
    ],
    "hosts": [
     "curio",
@@ -318,7 +346,7 @@
    "name": "Thorn thicket",
    "look": "the walking ground is a narrow dirt path; behind it and at the sides dense thorny scrub, low branches arching overhead",
    "curioTypes": [
-    "Trap",
+    "Vermin",
     "Lurker",
     "Lucky find"
    ],
@@ -359,5 +387,7 @@
    ]
   }
  ],
- "newTypes": {}
+ "newTypes": {
+  "Vermin": "a nest of stinging or biting creatures: hornets, ants, rats (the image model refuses rigged weapons, E-0398 v25)"
+ }
 }

@@ -1,0 +1,46 @@
+// E-0398 version 24: the room prompt for the vertical slice, built from a LOCATION file (curios/out/<type>/<enemy>.json).
+// Carries the settled parts: the anime film painting style, text only (point 202); the sky left magenta for code (method B, point 201);
+// nothing on or in front of the walking ground (point 202); rooms after the first take the first as a style reference (round 2).
+// New: the look staged (the walking ground first, the rest behind it); a boss room keeps the hoard's patch clear. Particles are not prompted:
+// the central particle system reads them off the finished image (point 229).
+// Usage: node prompts3.mjs curios/out/wilderness/bandits.json "Forest track"   (or --all: every room's prompt as JSON)
+import fs from 'node:fs';
+
+const STYLE = 'Art style: a hand-painted anime film background, like the backgrounds of a Japanese animated feature film: simplified, clean shapes, soft visible brushwork, gentle gradients, clear light and fresh, bright colour, a little softer and lower in contrast than the cel-shaded characters that will stand in front of it.';
+// round B (the slice's first rooms all copied room 1): one shared palette line instead of room 1 as an input image
+const PALETTE = 'The palette for the whole place: fresh leaf greens, golden-brown earth, grey-green stone, soft midday light.';
+const ROOMLINE = 'This picture is one room of a walk through a single place, seen side-on like a theatre stage from the stalls, at standing height. The walking ground is open and level across the full width, its top edge three quarters of the way down from the top, so the ground fills the bottom quarter, and it runs out through the left edge and the right edge at that same height, so characters can walk in from the left and out to the right. Nothing stands on the walking ground or in front of it: the scene\'s detail stands behind the ground and at the sides. The place shows no people or creatures (statues and carvings are part of the place): it waits for the units the game places on it. Lit by plain, even daylight.';
+const SKY = 'Every part of the picture where sky would show, the open sky and each gap of sky between trees or through windows, is filled with one flat, pure magenta colour (#FF00FF), exactly the same colour everywhere, with crisp edges and no haze, mist or soft fading into it; the land and buildings themselves hold no magenta.';
+const SAME = 'The input image is an earlier room of this same place: keep its art style, palette, materials and light exactly; this is a different spot further along the same walk.';
+// a boss room keeps the back centre clear: the game places the hoard's curios there behind the boss (points 176-178)
+const HOARD = 'Behind the walking ground at the centre, leave an open, empty patch of floor: the game places a treasure pile there.';
+
+export function roomPrompt(loc, room, first, signs, line, i = 0) {
+  const sign = signs.split(', ')[i % signs.split(', ').length]; // one sign of the enemy a room, in turn (round B)
+  return [
+    STYLE, PALETTE, ROOMLINE,
+    `The place: ${loc.location.replace(/^The /, 'the ')}, ${line}, held by ${loc.enemy.toLowerCase()}; in this spot one small sign of them shows at the side: ${sign}.`,
+    `This room: ${room.look}.`,
+    room.hosts.includes('boss') ? HOARD : '',
+    SKY,
+  ].filter(Boolean).join(' ');
+}
+
+// a curio sheet (point 231): four quadrants, a row a curio, unopened then opened; cut out on magenta; placed by the game on a room's walking ground
+const SIZE_WORD = { small: 'a small thing, knee to waist high', medium: 'about a person\'s size', large: 'large, a little taller and wider than a person' };
+export function curioSheetPrompt(a, b) {
+  const row = (c, which) => `${which} row, ${c.name.toLowerCase()} (${SIZE_WORD[c.size]}): the left cell shows ${c.look}; the right cell shows ${c.opened}.`;
+  return [
+    STYLE.replace('background,', 'prop, to stand in its painted backgrounds,'), PALETTE.replace('the whole place', 'these props'),
+    'This picture is a sheet of four separate cut-out game props in a 2 × 2 grid: each cell is one quarter of the picture, and wide empty gaps lie between the cells. The background is fully transparent: no floor, no ground band, no scenery, no sky, no glow or vignette, only a small soft shadow right under each prop.',
+    row(a, 'The top'), row(b, 'The bottom'),
+    'Each prop is seen side-on at standing height, as it will stand on the ground of a side-on game stage: whole, centred in its cell, its base on the lower part of the cell, never touching the cell\'s edges. The two cells of a row are the same prop at the same size, position and view; only its state changes. No text, no labels, no frames or grid lines. Lit by plain, even daylight. Any person shown is an adult, kept unspecific: face hidden by a hood, hair or shadow.',
+  ].join(' ');
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) {
+  const loc = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
+  const inp = JSON.parse(fs.readFileSync(new URL('./curios/input.json', import.meta.url), 'utf8'))[loc.locationType].find((x) => x.enemy === loc.enemy);
+  if (process.argv[3] === '--all') console.log(JSON.stringify(loc.rooms.map((r, i) => roomPrompt(loc, r, i === 0, inp.signs, inp.line, i))));
+  else { const i = loc.rooms.findIndex((r) => r.name === process.argv[3]); console.log(roomPrompt(loc, loc.rooms[i], i === 0, inp.signs, inp.line, i)); }
+}

@@ -1,0 +1,14 @@
+{
+ "_doc": "Particle sources read by Haiku (tools/particles-read.mjs, kind \"room background\"), checked by code; x/y centre, w/h size, fractions of the image.",
+ "sources": [
+  {
+   "type": "mist",
+   "x": 0.5,
+   "y": 0.8,
+   "w": 0.22,
+   "h": 0.32,
+   "color": "#cfd9d6"
+  }
+ ],
+ "dropped": []
+}

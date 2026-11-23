@@ -1,0 +1,280 @@
+{
+ "curios": {
+  "Toll box": {
+   "closed": {
+    "file": "curio-toll-box-closed.png",
+    "empty": false,
+    "touches_edge": false
+   },
+   "open": {
+    "file": "curio-toll-box-open.png",
+    "empty": false,
+    "touches_edge": false
+   },
+   "size": "small",
+   "box": [
+    405,
+    662
+   ]
+  },
+  "Buried strongbox": {
+   "closed": {
+    "file": "curio-buried-strongbox-closed.png",
+    "empty": false,
+    "touches_edge": false
+   },
+   "open": {
+    "file": "curio-buried-strongbox-open.png",
+    "empty": false,
+    "touches_edge": false
+   },
+   "size": "small",
+   "box": [
+    743,
+    521
+   ]
+  },
+  "Hollow-tree drop": {
+   "closed": {
+    "file": "curio-hollow-tree-drop-closed.png",
+    "empty": false,
+    "touches_edge": true
+   },
+   "open": {
+    "file": "curio-hollow-tree-drop-open.png",
+    "empty": false,
+    "touches_edge": true
+   },
+   "size": "medium",
+   "box": [
+    736,
+    700
+   ]
+  },
+  "Prisoner at the stake": {
+   "closed": {
+    "file": "curio-prisoner-at-the-stake-closed.png",
+    "empty": false,
+    "touches_edge": true
+   },
+   "open": {
+    "file": "curio-prisoner-at-the-stake-open.png",
+    "empty": false,
+    "touches_edge": true
+   },
+   "size": "medium",
+   "box": [
+    604,
+    650
+   ]
+  },
+  "Bandit about to quit": {
+   "closed": {
+    "file": "curio-bandit-about-to-quit-closed.png",
+    "empty": false,
+    "touches_edge": false
+   },
+   "open": {
+    "file": "curio-bandit-about-to-quit-open.png",
+    "empty": false,
+    "touches_edge": false
+   },
+   "size": "medium",
+   "box": [
+    736,
+    472
+   ]
+  },
+  "Dozing lookout": {
+   "closed": {
+    "file": "curio-dozing-lookout-closed.png",
+    "empty": false,
+    "touches_edge": false
+   },
+   "open": {
+    "file": "curio-dozing-lookout-open.png",
+    "empty": false,
+    "touches_edge": false
+   },
+   "size": "medium",
+   "box": [
+    643,
+    477
+   ]
+  },
+  "Lightning-struck oak": {
+   "closed": {
+    "file": "curio-lightning-struck-oak-closed.png",
+    "empty": false,
+    "touches_edge": false
+   },
+   "open": {
+    "file": "curio-lightning-struck-oak-open.png",
+    "empty": false,
+    "touches_edge": true
+   },
+   "size": "large",
+   "box": [
+    736,
+    763
+   ]
+  },
+  "Plunder cart": {
+   "closed": {
+    "file": "curio-plunder-cart-closed.png",
+    "empty": false,
+    "touches_edge": false
+   },
+   "open": {
+    "file": "curio-plunder-cart-open.png",
+    "empty": false,
+    "touches_edge": true
+   },
+   "size": "large",
+   "box": [
+    744,
+    675
+   ]
+  },
+  "Charcoal burner's fire": {
+   "closed": {
+    "file": "curio-charcoal-burner-s-fire-closed.png",
+    "empty": false,
+    "touches_edge": false
+   },
+   "open": {
+    "file": "curio-charcoal-burner-s-fire-open.png",
+    "empty": false,
+    "touches_edge": false
+   },
+   "size": "medium",
+   "box": [
+    725,
+    562
+   ]
+  },
+  "Hornet nest": {
+   "closed": {
+    "file": "curio-hornet-nest-closed.png",
+    "empty": false,
+    "touches_edge": false
+   },
+   "open": {
+    "file": "curio-hornet-nest-open.png",
+    "empty": false,
+    "touches_edge": false
+   },
+   "size": "medium",
+   "box": [
+    709,
+    527
+   ]
+  },
+  "Robbers' arms cache": {
+   "closed": {
+    "file": "curio-robbers-arms-cache-closed.png",
+    "empty": false,
+    "touches_edge": false
+   },
+   "open": {
+    "file": "curio-robbers-arms-cache-open.png",
+    "empty": false,
+    "touches_edge": false
+   },
+   "size": "medium",
+   "box": [
+    742,
+    482
+   ]
+  },
+  "Fouled stream": {
+   "closed": {
+    "file": "curio-fouled-stream-closed.png",
+    "empty": false,
+    "touches_edge": false
+   },
+   "open": {
+    "file": "curio-fouled-stream-open.png",
+    "empty": false,
+    "touches_edge": false
+   },
+   "size": "large",
+   "box": [
+    716,
+    566
+   ]
+  },
+  "Felled-tree barricade": {
+   "closed": {
+    "file": "curio-felled-tree-barricade-closed.png",
+    "empty": false,
+    "touches_edge": false
+   },
+   "open": {
+    "file": "curio-felled-tree-barricade-open.png",
+    "empty": false,
+    "touches_edge": false
+   },
+   "size": "large",
+   "box": [
+    739,
+    565
+   ]
+  },
+  "Hidden archer's blind": {
+   "closed": {
+    "file": "curio-hidden-archer-s-blind-closed.png",
+    "empty": false,
+    "touches_edge": false
+   },
+   "open": {
+    "file": "curio-hidden-archer-s-blind-open.png",
+    "empty": false,
+    "touches_edge": false
+   },
+   "size": "medium",
+   "box": [
+    726,
+    411
+   ]
+  }
+ },
+ "rooms": {
+  "room-bramble-hollow.png": {
+   "sky_share": 0.09
+  },
+  "room-charcoal-clearing.png": {
+   "sky_share": 0.107
+  },
+  "room-forest-track.png": {
+   "sky_share": 0.072
+  },
+  "room-hilltop-clearing.png": {
+   "sky_share": 0.135
+  },
+  "room-lookout-tree.png": {
+   "sky_share": 0.093
+  },
+  "room-robbers-camp.png": {
+   "sky_share": 0.08
+  },
+  "room-stream-ford.png": {
+   "sky_share": 0.098
+  },
+  "room-sunken-road.png": {
+   "sky_share": 0.075
+  },
+  "room-the-hideout.png": {
+   "sky_share": 0.073
+  },
+  "room-the-old-oak-glade.png": {
+   "sky_share": 0.092
+  },
+  "room-thorn-thicket.png": {
+   "sky_share": 0.097
+  },
+  "room-toll-crossing.png": {
+   "sky_share": 0.114
+  }
+ }
+}

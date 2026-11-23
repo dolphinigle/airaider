@@ -53,3 +53,6 @@ v5/test/screens/
 # the bench's baseline cache (bench --baseline <commit>, v5/src/cli/bench-cache.ts)
 experiments/.bench-cache/
 __pycache__/
+experiments/E-0398-*/slice/cut/
+experiments/E-0398-*/slice/raw*/
+experiments/E-0398-*/slice-*.log

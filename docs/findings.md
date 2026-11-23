@@ -175,6 +175,8 @@ Rules:
 - **Replaying the real sim's events with tiered juice gives drama for free: big moments come from the fight's own facts** (E-0395)
 - **Per-frame anchors read by a vision model off a gridded frame place code effects on flat AI sprites** (E-0396)
 - **Textured GPU particles under bloom with ribbon trails make code effects read as shipped quality on flat AI sprites** (E-0397)
+- **Props come cut out with the API's transparent background.** Curio sheets in four quadrants (unopened and opened) came back transparent with matching states, where a magenta background was ignored (drawn on black). (E-0398)
+- **Haiku reads particle sources off a gridded image, with a code check.** It found torches, embers, mist and water on 40 images; a bright-warm-pixel check drops its false flames on sunlit leaves. (E-0398)
 
 ## Doesn't work
 
@@ -261,6 +263,7 @@ Rules:
 - **Organic, glowing foe figures sometimes come back on a dark teal glow background instead of the asked magenta.** 2 of 27 E-0388 sheets (the antlered forest spirit sprite-only, the grizzly with its splash): the key leaves a teal box in every frame and the figure ignores the head line, so the sheet is unusable as cut. (E-0388)
 - **Scaling a figure drawn to the 2 m line up inside the cut clips it on the fixed foe canvas.** The 1.35x drake's tail and fire breath left the 640/1280 x 768 canvas by up to 1,122 px; cut it at 2 m and record the scale (foe-art.json) for the game to enlarge the whole sprite, as it does a boss. (E-0391)
 - **Corpse words alone ("dead, limp and lifeless", "a twisted heap", "eyes shut tight") still draw a big curled body as asleep.** The orc (slumped sitting) and the drake (curled, head down) read as sleeping in E-0393; the skeleton's bone pile and the slime's deflated puddle read dead. The narrow corpses also filled their box's width, past "no wider than the figure standing". (E-0393)
+- **An input reference image makes the image model copy the room.** Rooms 2-12 drawn with room 1 as an input image repeated its tents, banners and tower; text-only rooms with one shared palette line came out distinct and still matched. (E-0398)
 
 ## Open
 

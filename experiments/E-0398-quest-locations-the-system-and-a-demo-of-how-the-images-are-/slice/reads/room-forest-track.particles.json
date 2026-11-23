@@ -1,0 +1,24 @@
+{
+ "_doc": "Particle sources read by Haiku (tools/particles-read.mjs, kind \"room background\"), checked by code; x/y centre, w/h size, fractions of the image.",
+ "sources": [
+  {
+   "type": "leaves",
+   "x": 0.5,
+   "y": 0.17,
+   "w": 1,
+   "h": 0.36,
+   "color": "#9bb85a"
+  }
+ ],
+ "dropped": [
+  {
+   "type": "flame",
+   "x": 0.151,
+   "y": 0.659,
+   "w": 0.025,
+   "h": 0.028,
+   "color": "#ffb35c",
+   "why": "no bright warm pixel there"
+  }
+ ]
+}

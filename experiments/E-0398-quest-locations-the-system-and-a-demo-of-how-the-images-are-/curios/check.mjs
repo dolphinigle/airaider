@@ -51,6 +51,8 @@ for (const { enemy } of input[type]) {
     if (!Array.isArray(c.holds) || !c.holds.length || c.holds.some((k) => !KEYS.includes(k))) E(`${w}: holds must list keys from ${KEYS.join(', ')}`);
     else for (const k of c.holds) held[k].push(c);
     if (!FORMS.includes(c.form)) E(`${w}: form must be one of ${FORMS.join(', ')}`);
+    if (!c.opened) E(`${w}: opened (the look after the check is passed) is required (point 231)`);
+    if (!['small', 'medium', 'large'].includes(c.size)) E(`${w}: size must be small, medium or large`);
     if (!Array.isArray(c.skills) || c.skills.length < 1 || c.skills.length > 4) E(`${w}: 1-4 skills`);
     else for (const s of c.skills) { if (!SKILLS.includes(s)) E(`${w}: unknown skill ${s}`); else skillCount[s]++; }
     if (new Set(c.skills).size !== c.skills?.length) E(`${w}: a skill repeats`);

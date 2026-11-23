@@ -1,0 +1,295 @@
+<title>Particle System</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* The central particle system's reference page (D-1103 points 228-231). Source: docs/design/particles.page.html + particles.js;
+   built by tools/build-particles-page.py into particles.artifact.html. Same look as the Quest Locations page. */
+:root {
+  --bg: #f3f4f6; --panel: #ffffff; --ink: #1b2230; --muted: #5b6474; --line: #d9dde4;
+  --gold: #a8740d; --gold-soft: #f6ead0; --safe: #1f7a5a; --safe-soft: #dcefe6; --info: #3c5a99; --info-soft: #e1e8f6;
+  --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12161d; --panel: #1a2029; --ink: #e6e9ef; --muted: #98a1b1; --line: #2c3441;
+  --gold: #e5b14a; --gold-soft: #3a2f17; --safe: #5cc79c; --safe-soft: #173329; --info: #8eaaf0; --info-soft: #1e2a45; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #12161d; --panel: #1a2029; --ink: #e6e9ef; --muted: #98a1b1; --line: #2c3441;
+  --gold: #e5b14a; --gold-soft: #3a2f17; --safe: #5cc79c; --safe-soft: #173329; --info: #8eaaf0; --info-soft: #1e2a45; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.55; margin: 0; }
+.wrap { max-width: 1080px; margin: 0 auto; padding-block: 40px 72px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 40px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.1; margin: 0; text-wrap: balance; }
+h1 { font-size: 44px; } h2 { font-size: 30px; } h3 { font-size: 21px; }
+p { margin: 0; max-width: 78ch; }
+header, section { display: flex; flex-direction: column; gap: 14px; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.lede { color: var(--muted); font-size: 16px; }
+.sec-head { display: flex; flex-direction: column; gap: 6px; border-bottom: 2px solid var(--ink); padding-bottom: 8px; }
+.rules { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.rules li { padding: 2px 0 2px 14px; border-left: 2px solid var(--safe); max-width: 84ch; overflow-wrap: anywhere; }
+.rules li.pro { border-left-color: var(--gold); }
+.tag { display: inline-flex; font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; white-space: nowrap; vertical-align: middle; color: var(--safe); background: var(--safe-soft); }
+.tag.pro { color: var(--gold); background: var(--gold-soft); }
+.note { font-size: 13px; color: var(--muted); }
+.scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+tr:last-child td { border-bottom: 0; }
+code, pre { font-family: var(--mono); font-size: 12.5px; }
+pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywhere; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
+.tools { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; font-size: 14px; }
+.tools input[type=range] { width: 200px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+.tile { display: flex; flex-direction: column; gap: 6px; }
+.tile canvas { width: 100%; aspect-ratio: 16 / 10; border-radius: 6px; border: 1px solid var(--line); background: #0b0e14; display: block; }
+.tile b { font-family: var(--mono); font-size: 13px; }
+.sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -1px; border: 1px solid var(--line); }
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">The central particle system · D-1103 points 228-231 · E-0398</div>
+  <h1>Particle System</h1>
+  <p class="lede">One system, built once, for every image the game shows: rooms, curios, merc sprites, and later buildings. A cheap vision model reads each image once for where its particles come from, and code draws them, so night scenes glow and nothing is designed around particles.</p>
+</header>
+
+<section>
+  <div class="sec-head"><h2>The system <span class="tag">decided</span></h2></div>
+  <ul class="rules">
+    <li><b>Built once, used everywhere</b> (point 229): rooms, curio images in both states (point 231), merc sprites, later building images. The frame anchors (point 194) and the battle VFX (E-0397) are part of it.</li>
+    <li><b>Images are not designed around particles</b> (point 229): a prompt describes the thing as it is, and the particles are added after, from the image, wherever it has a source. Many images have none.</li>
+    <li><b>Three parts, one source file</b> (<code>docs/design/particles.js</code>): the <b>types</b> (each one code effect), the <b>read</b> (what Haiku is asked, and the code checks) and the <b>renderer</b>.</li>
+    <li class="pro"><b>The renderer here is plain canvas 2D with additive glow.</b> The shipped one is E-0397's WebGL with bloom, fed the same sources and the same darkness. <span class="tag pro">Claude's</span></li>
+  </ul>
+</section>
+
+<section>
+  <div class="sec-head"><h2>The thirteen types, live</h2></div>
+  <div class="tools">
+    <label>Hour <input type="range" id="dark" min="0" max="100" value="70"></label> <span id="dark-v" class="note"></span>
+  </div>
+  <div class="grid" id="tiles"></div>
+  <div class="scroll"><table><thead><tr><th>Type</th><th>Glows</th><th>Kind</th><th>Its sources</th><th>The effect</th></tr></thead><tbody id="types"></tbody></table></div>
+  <p class="note">The darkness runs from 0 at noon to 1 at night. Flames and glows strengthen with it, fireflies and wisps come out with it, and motes in a light shaft fade out with it. A point source spawns particles at its spot (a torch). An area source fills its box (fireflies over the reeds).</p>
+</section>
+
+<section>
+  <div class="sec-head"><h2>The read: once per image <span class="tag">decided</span></h2></div>
+  <ul class="rules">
+    <li><b>Who:</b> Haiku, through the Claude CLI on the subscription (<code>node tools/particles-read.mjs &lt;kind&gt; &lt;image&gt;…</code>). It runs once, at import, and never while the game plays.</li>
+    <li><b>How:</b> the image gets a labelled grid (lines every tenth, numbered 0-10, E-0396's method for reading points), and Haiku answers with JSON.</li>
+    <li><b>The answer is saved beside the image</b> as <code>&lt;image&gt;.particles.json</code>: <code>{ sources: [{ type, x, y, w, h, color }] }</code>. x and y are the centre, w and h the size, all as fractions of the image.</li>
+    <li class="pro"><b>The code checks</b>, which drop a source and log why:
+      <ul>
+        <li>a type from the list;</li>
+        <li>inside the image, and not too large;</li>
+        <li>a hex colour;</li>
+        <li>a flame, ember or window must sit on a bright, warm pixel;</li>
+        <li>a crystal or a mushroom on a bright, coloured one;</li>
+        <li>a point source never on a curio's empty background.</li>
+      </ul>
+      Added after the first trial, where Haiku put a flame on sunlit leaves. <span class="tag pro">Claude's</span></li>
+  </ul>
+  <h3>What Haiku is asked</h3>
+  <pre id="prompt"></pre>
+</section>
+
+<section>
+  <div class="sec-head"><h2>Who uses it</h2></div>
+  <div class="scroll"><table><thead><tr><th>Images</th><th>Status</th><th>Where</th></tr></thead><tbody>
+    <tr><td><b>Rooms</b> (the 220 LOCATIONS × 12)</td><td>the vertical slice: Bandits in the Wilderness</td><td>E-0398, the Quest Slice page</td></tr>
+    <tr><td><b>Curios</b>, unopened and opened</td><td>the vertical slice</td><td>E-0398 (point 231)</td></tr>
+    <tr><td><b>Merc and foe sprites</b></td><td>the frame anchors (grip, tip, origin, head) are read the same way; particles on sprites come with them</td><td>E-0396, points 192-196</td></tr>
+    <tr><td><b>Battle effects</b></td><td>the shipped renderer (WebGL, bloom, trails)</td><td>E-0397, point 195</td></tr>
+    <tr><td><b>Buildings</b></td><td>later, as needed</td><td>point 229</td></tr>
+  </tbody></table></div>
+</section>
+</div>
+
+<script>/* The central particle system (D-1103 points 228-229, 231): built once, used by every image the game shows
+ * (rooms, curios, merc sprites, later buildings). Three parts:
+ *   1. TYPES: the particle types, each one code effect (glowing or not, a point or an area);
+ *   2. READ_PROMPT: what the cheap vision model (Haiku) is asked, once per image; its answer is saved with the image
+ *      (`<image>.particles.json`: { sources: [{ type, x, y, w, h, color }] }, x/y the centre and w/h the size, all as
+ *      fractions of the image) and checked by code (tools/particles-read.mjs);
+ *   3. the renderer: Particles.emitters(sources) -> { step(dt, env), draw(ctx, box, env) }, env.dark 0 (noon) .. 1 (night).
+ * Plain canvas 2D with additive glow; the shipped renderer (WebGL, bloom: E-0397) takes the same sources and env.
+ * Works in a page (window.Particles) and in Node (require).
+ */
+(function (root) {
+  const TYPES = {
+    flame:     { glow: true,  area: false, color: '#ffb35c', label: 'Flame',     sources: 'a torch, candle, lantern, brazier, campfire, chandelier', effect: 'a flicker and a warm glow, strongest at night' },
+    embers:    { glow: true,  area: false, color: '#ff7a2e', label: 'Embers',    sources: 'a big fire, glowing coals, a forge, a charcoal vent',     effect: 'sparks rising and fading' },
+    window:    { glow: true,  area: true,  color: '#ffc874', label: 'Window',    sources: 'a window or doorway lit from inside, a lantern-lit cave mouth', effect: 'a steady warm glow at dusk and night' },
+    magic:     { glow: true,  area: false, color: '#8fd3ff', label: 'Magic',     sources: 'a crystal, sigil, rift, runes, a glowing relic',          effect: 'a cool, slow pulse with orbiting motes' },
+    fungi:     { glow: true,  area: true,  color: '#7dffcf', label: 'Fungi',     sources: 'glowing mushrooms or moss',                                effect: 'a soft pulse and drifting spores' },
+    wisps:     { glow: true,  area: true,  color: '#c8f0ff', label: 'Wisps',     sources: 'spirit lights, will-o\'-the-wisps',                         effect: 'glowing orbs drifting about the area' },
+    fireflies: { glow: true,  area: true,  color: '#e6ff7a', label: 'Fireflies', sources: 'grass, reeds, brambles, a meadow at dusk',                 effect: 'tiny blinking points, dusk and night' },
+    smoke:     { glow: false, area: false, color: '#9a9a9a', label: 'Smoke',     sources: 'a chimney, a smouldering mound, a fire, a ruin',           effect: 'a slow plume rising and spreading' },
+    leaves:    { glow: false, area: true,  color: '#9bb35a', label: 'Leaves',    sources: 'a tree canopy, branches overhead',                         effect: 'leaves falling and drifting' },
+    motes:     { glow: false, area: true,  color: '#fff3d0', label: 'Motes',     sources: 'a shaft of light through a canopy, window or roof',        effect: 'dust floating in the light, by day' },
+    mist:      { glow: false, area: true,  color: '#dfe8f0', label: 'Mist',      sources: 'low ground, a gully, water, a bog',                        effect: 'a low band drifting slowly' },
+    water:     { glow: false, area: true,  color: '#e8f6ff', label: 'Water',     sources: 'a stream, a pool, a ford, a wet wall',                     effect: 'glints and sparkles on the surface' },
+    ash:       { glow: false, area: true,  color: '#b8aca4', label: 'Ash',       sources: 'a burning or burned place',                                effect: 'cinders drifting down' },
+  };
+
+  const READ_PROMPT = (kind) => [
+    `This image is a ${kind} from a 2D side-view fantasy game, drawn in daylight. The game adds animated particle effects on top of it, and needs to know where they come from.`,
+    'A labelled grid is drawn over the image: lines every tenth of the width and height, numbered 0 to 10 from the left and from the top. Use it to place things.',
+    'List every place in the image that is a clear source of one of these effects (only what is really drawn there; many images have none, and then the list is empty):',
+    ...Object.entries(TYPES).map(([k, t]) => `- ${k}: ${t.sources} (${t.effect})`),
+    'For each source give: type (one of the names above), x and y (its centre) and w and h (its size), all as fractions of the image\'s width and height between 0 and 1 (5 on the grid is 0.5), and color: the colour its light or particles should have, as a hex code. A point source (a torch, a lantern) is small: its box covers only the flame or the lit part. An area source (fireflies over reeds, mist in a gully, leaves under a canopy) covers that area. One source per torch or lantern, at most 12 sources.',
+    'Answer with only JSON, no other text: {"sources":[{"type":"flame","x":0.42,"y":0.31,"w":0.02,"h":0.03,"color":"#ffb35c"}]}',
+  ].join('\n');
+
+  // ---------- the renderer ----------
+  const hash = (i) => { const s = Math.sin(i * 127.1 + 311.7) * 43758.5453; return s - Math.floor(s); };
+  const glowCache = {};
+  function glowSprite(color) { // a soft white-to-color radial sprite, cached per color
+    if (glowCache[color]) return glowCache[color];
+    if (typeof document === 'undefined') return null;
+    const c = document.createElement('canvas'); c.width = c.height = 64;
+    const g = c.getContext('2d'), gr = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+    gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(0.18, color); gr.addColorStop(1, 'rgba(0,0,0,0)');
+    g.fillStyle = gr; g.fillRect(0, 0, 64, 64);
+    return (glowCache[color] = c);
+  }
+  const rgba = (hex, a) => { const n = parseInt(hex.slice(1), 16); return `rgba(${n >> 16 & 255},${n >> 8 & 255},${n & 255},${a})`; };
+  // a non-glowing particle takes the hour's light like the painting under it: dimmed and cooled toward night
+  const lit = (hex, dark) => { const n = parseInt(hex.slice(1), 16), k = 1 - 0.72 * dark; return '#' + [n >> 16 & 255, n >> 8 & 255, n & 255].map((v, i) => Math.round(v * k * (i === 2 ? 1 + 0.25 * dark : 1)) | 0).map((v) => Math.min(255, v).toString(16).padStart(2, '0')).join(''); };
+
+  function emitters(sources) {
+    const live = []; // { s, kind, x, y, vx, vy, age, life, size, seed }
+    let t = 0, n = 0;
+    const src = (sources || []).filter((s) => TYPES[s.type]).map((s, i) => ({ ...s, color: s.color || TYPES[s.type].color, i, acc: 0 }));
+    // area types keep a fixed population of members; point types spawn
+    for (const s of src) {
+      const pop = { fireflies: 16, wisps: 4, water: 22, mist: 5, motes: 18, fungi: 7 }[s.type] || 0;
+      for (let k = 0; k < pop; k++) live.push({ s, x: s.x + (hash(k + s.i * 31) - 0.5) * s.w, y: s.y + (hash(k * 7 + s.i) - 0.5) * s.h, seed: hash(k * 13 + s.i * 3) * 100, age: 0, life: Infinity, fixed: true });
+    }
+    const RATE = { flame: 10, embers: 7, smoke: 2.5, leaves: 0.5, ash: 2, magic: 2, fungi: 0.6 };
+    function spawn(s) {
+      const r = hash(++n), r2 = hash(n * 3.1);
+      const p = { s, x: s.x + (r - 0.5) * s.w, y: s.y + (r2 - 0.5) * s.h, age: 0, seed: r * 100 };
+      if (s.type === 'flame') Object.assign(p, { y: s.y + s.h * 0.2, vx: (r2 - 0.5) * 0.004, vy: -0.03 - r * 0.02, life: 0.35 + r * 0.25, size: 0.6 + r2 * 0.6 });
+      if (s.type === 'embers') Object.assign(p, { vx: (r2 - 0.5) * 0.02, vy: -0.05 - r * 0.05, life: 1.2 + r * 1.2, size: 0.4 + r2 * 0.4 });
+      if (s.type === 'smoke') Object.assign(p, { y: s.y - s.h * 0.3, vx: 0.004 + (r2 - 0.5) * 0.006, vy: -0.018 - r * 0.01, life: 4 + r * 2, size: 1 });
+      if (s.type === 'leaves') Object.assign(p, { y: s.y - s.h / 2, vx: 0.03 + (r2 - 0.5) * 0.04, vy: 0.08 + r * 0.05, life: 9, size: 0.8 + r2 * 0.7 });
+      if (s.type === 'ash') Object.assign(p, { y: s.y - s.h / 2, vx: 0.01 + (r2 - 0.5) * 0.02, vy: 0.05 + r * 0.04, life: 9, size: 0.6 + r2 * 0.6 });
+      if (s.type === 'magic') Object.assign(p, { vx: 0, vy: -0.01, life: 2 + r, size: 0.5 });
+      if (s.type === 'fungi') Object.assign(p, { vx: (r2 - 0.5) * 0.006, vy: -0.008 - r * 0.006, life: 3 + r * 2, size: 0.4 });
+      live.push(p);
+    }
+    return {
+      sources: src,
+      step(dt) {
+        t += dt;
+        for (const s of src) { const r = RATE[s.type]; if (!r) continue; s.acc += dt * r * (s.type === 'flame' ? 1 : Math.max(1, Math.sqrt((s.w * s.h) / 0.004))); while (s.acc > 1) { s.acc--; spawn(s); } }
+        for (let i = live.length - 1; i >= 0; i--) {
+          const p = live[i]; p.age += dt;
+          if (p.fixed) continue;
+          if (p.s.type === 'leaves') p.vx += Math.sin(t * 2 + p.seed) * 0.0004;
+          p.x += (p.vx || 0) * dt; p.y += (p.vy || 0) * dt;
+          if (p.age > p.life) live.splice(i, 1);
+        }
+        if (live.length > 900) live.splice(0, live.length - 900);
+      },
+      // box: where the image is drawn on ctx { x, y, w, h } in canvas pixels; env.dark 0..1
+      draw(ctx, box, env = {}) {
+        const dark = env.dark ?? 0, X = (fx) => box.x + fx * box.w, Y = (fy) => box.y + fy * box.h, U = box.h / 100; // U: 1% of the image height
+        ctx.save();
+        // 1. the steady glows under everything (additive)
+        ctx.globalCompositeOperation = 'lighter';
+        for (const s of src) {
+          const T = TYPES[s.type]; if (!T.glow || s.type === 'fungi') continue;
+          const flick = s.type === 'flame' ? 0.85 + 0.15 * Math.sin(t * 17 + s.i) * Math.sin(t * 7.3 + s.i * 2) : s.type === 'magic' || s.type === 'fungi' ? 0.75 + 0.25 * Math.sin(t * 1.6 + s.i) : 1;
+          const a = { flame: 0.25 + 0.75 * dark, embers: 0.15 + 0.6 * dark, window: 0.9 * dark, magic: 0.3 + 0.6 * dark, fungi: 0.15 + 0.75 * dark, wisps: 0, fireflies: 0 }[s.type] * flick;
+          if (a <= 0.01) continue;
+          const sp = glowSprite(s.color), R = Math.max(s.w * box.w, s.h * box.h) * (s.type === 'window' ? 1.2 : 3.2) + 4 * U * (s.type === 'flame' ? 1 : 0.5);
+          ctx.globalAlpha = Math.min(1, a);
+          if (sp) ctx.drawImage(sp, X(s.x) - R, Y(s.y) - R, R * 2, R * 2);
+        }
+        // 2. the particles
+        for (const p of live) {
+          const s0 = p.s, k = s0.type, T = TYPES[k], x = X(p.x), y = Y(p.y), s = T.glow ? s0 : { ...s0, color: lit(s0.color, dark) };
+          const life = p.life === Infinity ? 1 : 1 - p.age / p.life;
+          ctx.globalCompositeOperation = T.glow ? 'lighter' : 'source-over';
+          if (k === 'flame') { ctx.globalAlpha = life * 0.9; const sp = glowSprite(s.color), r = U * 0.9 * p.size * (0.5 + life); if (sp) ctx.drawImage(sp, x - r, y - r, r * 2, r * 2); }
+          else if (k === 'fungi' && p.fixed) { ctx.globalAlpha = (0.2 + 0.7 * dark) * (0.7 + 0.3 * Math.sin(t * 1.3 + p.seed)); const sp = glowSprite(s.color), r = U * 3; if (sp) ctx.drawImage(sp, x - r, y - r, r * 2, r * 2); }
+          else if (k === 'embers' || k === 'magic' || k === 'fungi') { ctx.globalAlpha = life * (0.5 + 0.5 * dark) * (k === 'magic' ? 0.8 : 1); const r = U * 0.35 * (p.size || 0.5); ctx.fillStyle = rgba(s.color, 1); ctx.beginPath(); ctx.arc(x + (k === 'magic' ? Math.cos(t * 2 + p.seed) * U * 2 : 0), y, r, 0, 7); ctx.fill(); }
+          else if (k === 'fireflies') { const b = Math.max(0, Math.sin(t * 2.2 + p.seed * 3)); const a = b * b * (0.15 + 0.85 * dark); if (a < 0.02) continue; ctx.globalAlpha = a; const jx = x + Math.sin(t * 0.7 + p.seed) * U * 2, jy = y + Math.cos(t * 0.9 + p.seed * 1.7) * U * 1.5, sp = glowSprite(s.color), r = U * 1.6; if (sp) ctx.drawImage(sp, jx - r, jy - r, r * 2, r * 2); }
+          else if (k === 'wisps') { ctx.globalAlpha = 0.35 + 0.55 * dark; const jx = x + Math.sin(t * 0.4 + p.seed) * s.w * box.w * 0.4, jy = y + Math.sin(t * 0.6 + p.seed * 2) * s.h * box.h * 0.3, sp = glowSprite(s.color), r = U * (2.2 + Math.sin(t * 2 + p.seed)); if (sp) ctx.drawImage(sp, jx - r, jy - r, r * 2, r * 2); }
+          else if (k === 'smoke') { ctx.globalAlpha = 0.16 * life; ctx.fillStyle = rgba(s.color, 1); const r = U * (1.2 + (1 - life) * 4); ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); }
+          else if (k === 'leaves') { ctx.globalAlpha = Math.min(1, life * 3) * 0.9; ctx.fillStyle = rgba(s.color, 1); ctx.save(); ctx.translate(x, y); ctx.rotate(t * 1.5 + p.seed); ctx.beginPath(); ctx.ellipse(0, 0, U * 1.3 * p.size, U * 0.55 * p.size, 0, 0, 7); ctx.fill(); ctx.restore(); }
+          else if (k === 'ash') { ctx.globalAlpha = Math.min(1, life * 3) * 0.7; ctx.fillStyle = rgba(s.color, 1); ctx.fillRect(x, y, U * 0.5 * p.size, U * 0.5 * p.size); }
+          else if (k === 'motes') { const a = (1 - dark) * 0.55 * (0.5 + 0.5 * Math.sin(t * 0.8 + p.seed)); if (a < 0.02) continue; ctx.globalAlpha = a; ctx.fillStyle = rgba(s.color, 1); const jx = x + Math.sin(t * 0.3 + p.seed) * U * 1.5, jy = y + Math.cos(t * 0.25 + p.seed) * U * 1.5; ctx.fillRect(jx, jy, U * 0.18, U * 0.18); }
+          else if (k === 'mist') { ctx.globalAlpha = 0.12 + 0.06 * dark; const jx = x + Math.sin(t * 0.08 + p.seed) * s.w * box.w * 0.3, r = s.h * box.h * 0.7 + U * 2; ctx.save(); ctx.translate(jx, y); ctx.scale(2.2, 1); const g = ctx.createRadialGradient(0, 0, 0, 0, 0, r); g.addColorStop(0, rgba(s.color, 0.9)); g.addColorStop(1, rgba(s.color, 0)); ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, r, 0, 7); ctx.fill(); ctx.restore(); }
+          else if (k === 'water') { const b = Math.max(0, Math.sin(t * 3 + p.seed * 5)); const a = Math.pow(b, 4) * (1 - 0.4 * dark); if (a < 0.03) continue; ctx.globalAlpha = a; ctx.fillStyle = rgba(s.color, 1); ctx.fillRect(x - U * 0.8, y - U * 0.1, U * 1.6, U * 0.2); ctx.fillRect(x - U * 0.1, y - U * 0.5, U * 0.2, U * 1); }
+        }
+        ctx.restore();
+      },
+    };
+  }
+
+  const Particles = { TYPES, READ_PROMPT, emitters };
+  if (typeof module !== 'undefined' && module.exports) module.exports = Particles;
+  root.Particles = Particles;
+})(typeof window !== 'undefined' ? window : globalThis);
+</script>
+<script>
+(() => {
+  const T = Particles.TYPES;
+  document.getElementById('types').innerHTML = Object.entries(T).map(([k, t]) =>
+    `<tr><td><span class="sw" style="background:${t.color}"></span> <b>${k}</b></td><td>${t.glow ? 'yes' : 'no'}</td><td>${t.area ? 'area' : 'point'}</td><td>${t.sources}</td><td>${t.effect}</td></tr>`).join('');
+  document.getElementById('prompt').textContent = Particles.READ_PROMPT('room background');
+  // a little scene per type: a dark painted ground, the source drawn as a simple shape, the effect on top
+  const SRC = {
+    flame: [{ x: .5, y: .45, w: .03, h: .05 }], embers: [{ x: .5, y: .62, w: .12, h: .05 }], window: [{ x: .5, y: .42, w: .16, h: .22 }],
+    magic: [{ x: .5, y: .5, w: .05, h: .08 }], fungi: [{ x: .5, y: .72, w: .4, h: .08 }], wisps: [{ x: .5, y: .45, w: .7, h: .4 }],
+    fireflies: [{ x: .5, y: .62, w: .8, h: .25 }], smoke: [{ x: .5, y: .55, w: .06, h: .06 }], leaves: [{ x: .5, y: .2, w: .9, h: .2 }],
+    motes: [{ x: .5, y: .45, w: .25, h: .6 }], mist: [{ x: .5, y: .75, w: .9, h: .12 }], water: [{ x: .5, y: .82, w: .8, h: .1 }], ash: [{ x: .5, y: .2, w: .9, h: .2 }],
+  };
+  const grid = document.getElementById('tiles'), scenes = [];
+  for (const k of Object.keys(T)) {
+    const d = document.createElement('div'); d.className = 'tile';
+    d.innerHTML = `<canvas width="460" height="288"></canvas><div><b>${k}</b> <span class="note">${T[k].glow ? 'glows' : ''}</span></div>`;
+    grid.appendChild(d);
+    const cv = d.querySelector('canvas');
+    scenes.push({ k, cv, ctx: cv.getContext('2d'), em: Particles.emitters(SRC[k].map(s => ({ ...s, type: k }))) });
+  }
+  const slider = document.getElementById('dark'), label = document.getElementById('dark-v');
+  const hourName = v => v < .15 ? 'noon' : v < .45 ? 'morning or afternoon' : v < .8 ? 'dusk' : 'night';
+  function bg(c, k, dark) {
+    const W = c.canvas.width, H = c.canvas.height, day = 1 - dark;
+    const sky = c.createLinearGradient(0, 0, 0, H * .7);
+    sky.addColorStop(0, `rgb(${40 + 120 * day},${55 + 140 * day},${90 + 140 * day})`); sky.addColorStop(1, `rgb(${70 + 130 * day},${80 + 130 * day},${95 + 110 * day})`);
+    c.fillStyle = sky; c.fillRect(0, 0, W, H);
+    c.fillStyle = `rgb(${30 + 70 * day},${40 + 80 * day},${28 + 50 * day})`; c.fillRect(0, H * .7, W, H * .3);
+    c.fillStyle = `rgb(${25 + 45 * day},${22 + 40 * day},${20 + 35 * day})`;
+    if (k === 'flame') { c.fillRect(W * .495, H * .48, W * .01, H * .22); }
+    if (k === 'window') { c.fillRect(W * .32, H * .2, W * .36, H * .5); c.fillStyle = `rgb(${60 + 140 * dark},${50 + 100 * dark},${30 + 40 * dark})`; c.fillRect(W * .42, H * .31, W * .16, H * .22); }
+    if (k === 'embers' || k === 'smoke') { c.beginPath(); c.ellipse(W * .5, H * .66, W * .08, H * .05, 0, 0, 7); c.fill(); }
+    if (k === 'magic') { c.fillStyle = `rgb(${80 + 60 * day},${120 + 60 * day},${160 + 60 * day})`; c.beginPath(); c.moveTo(W * .5, H * .4); c.lineTo(W * .53, H * .5); c.lineTo(W * .5, H * .6); c.lineTo(W * .47, H * .5); c.fill(); }
+    if (k === 'motes') { c.fillStyle = `rgba(255,240,200,${.25 * day})`; c.beginPath(); c.moveTo(W * .42, 0); c.lineTo(W * .58, 0); c.lineTo(W * .64, H * .75); c.lineTo(W * .36, H * .75); c.fill(); }
+    if (k === 'leaves' || k === 'ash') { c.fillStyle = `rgb(${30 + 50 * day},${50 + 70 * day},${30 + 40 * day})`; c.fillRect(0, 0, W, H * .14); }
+    if (k === 'water') { c.fillStyle = `rgb(${30 + 60 * day},${50 + 90 * day},${70 + 110 * day})`; c.fillRect(W * .1, H * .77, W * .8, H * .1); }
+    if (k === 'fungi') { c.fillStyle = `rgb(${60 + 40 * day},${70 + 40 * day},${80 + 40 * day})`; for (let i = 0; i < 6; i++) { c.beginPath(); c.ellipse(W * (.33 + i * .07), H * .71, W * .02, H * .025, 0, Math.PI, 0); c.fill(); } }
+    if (dark > 0) { c.fillStyle = `rgba(8,12,32,${.55 * dark})`; c.fillRect(0, 0, W, H); }
+  }
+  let last = performance.now();
+  function frame(now) {
+    const dt = Math.min(.05, (now - last) / 1000); last = now;
+    const dark = slider.value / 100; label.textContent = `darkness ${dark.toFixed(2)} (${hourName(dark)})`;
+    for (const s of scenes) {
+      const r = s.cv.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) continue;
+      bg(s.ctx, s.k, dark); s.em.step(dt); s.em.draw(s.ctx, { x: 0, y: 0, w: s.cv.width, h: s.cv.height }, { dark });
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>

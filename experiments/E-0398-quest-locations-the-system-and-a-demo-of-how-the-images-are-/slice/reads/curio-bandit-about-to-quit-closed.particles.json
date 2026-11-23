@@ -1,0 +1,14 @@
+{
+ "_doc": "Particle sources read by Haiku (tools/particles-read.mjs, kind \"prop on a transparent background (shown on grey)\"), checked by code; x/y centre, w/h size, fractions of the image.",
+ "sources": [
+  {
+   "type": "flame",
+   "x": 0.81,
+   "y": 0.67,
+   "w": 0.09,
+   "h": 0.25,
+   "color": "#ffb35c"
+  }
+ ],
+ "dropped": []
+}

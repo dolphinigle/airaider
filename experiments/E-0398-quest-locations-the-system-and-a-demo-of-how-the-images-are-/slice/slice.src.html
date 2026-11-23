@@ -1,0 +1,249 @@
+<title>Quest Slice</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* E-0398 version 25: the vertical slice (D-1103 points 221-231). Source: slice/slice.src.html, built by slice/build.py.
+   The particles come from docs/design/particles.js (the central system) and each image's .particles.json (Haiku's read). */
+:root {
+  --bg: #f3f4f6; --panel: #ffffff; --ink: #1b2230; --muted: #5b6474; --line: #d9dde4;
+  --gold: #a8740d; --gold-soft: #f6ead0; --safe: #1f7a5a; --safe-soft: #dcefe6; --risk: #b23a2e; --risk-soft: #f6dedb; --info: #3c5a99; --info-soft: #e1e8f6;
+  --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12161d; --panel: #1a2029; --ink: #e6e9ef; --muted: #98a1b1; --line: #2c3441;
+  --gold: #e5b14a; --gold-soft: #3a2f17; --safe: #5cc79c; --safe-soft: #173329; --risk: #ef7b6e; --risk-soft: #3d1f1c; --info: #8eaaf0; --info-soft: #1e2a45; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #12161d; --panel: #1a2029; --ink: #e6e9ef; --muted: #98a1b1; --line: #2c3441;
+  --gold: #e5b14a; --gold-soft: #3a2f17; --safe: #5cc79c; --safe-soft: #173329; --risk: #ef7b6e; --risk-soft: #3d1f1c; --info: #8eaaf0; --info-soft: #1e2a45; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.55; margin: 0; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-block: 36px 72px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 36px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.1; margin: 0; text-wrap: balance; }
+h1 { font-size: 42px; } h2 { font-size: 28px; } h3 { font-size: 20px; }
+p { margin: 0; max-width: 80ch; }
+header, section { display: flex; flex-direction: column; gap: 14px; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.lede { color: var(--muted); font-size: 16px; }
+.sec-head { border-bottom: 2px solid var(--ink); padding-bottom: 8px; }
+.rules { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 9px; }
+.rules li { padding: 2px 0 2px 14px; border-left: 2px solid var(--gold); max-width: 86ch; }
+.rules li.dec { border-left-color: var(--safe); }
+.note { font-size: 13px; color: var(--muted); }
+.stage { position: relative; width: 100%; aspect-ratio: 1824 / 1024; border-radius: 8px; overflow: hidden; background: #000; }
+.stage canvas { width: 100%; height: 100%; display: block; }
+.bar { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button, .btn { font: inherit; font-size: 13.5px; padding: 6px 12px; border: 0; background: var(--panel); color: var(--ink); cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button.on { background: var(--info-soft); color: var(--info); font-weight: 600; }
+.btn { border: 1px solid var(--line); border-radius: 6px; }
+.btn.go { background: var(--safe-soft); color: var(--safe); border-color: transparent; font-weight: 600; }
+.btn:disabled { opacity: .45; cursor: default; }
+.nodes { display: flex; flex-wrap: wrap; gap: 6px; }
+.node { font-size: 12.5px; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); cursor: pointer; }
+.node.on { border-color: var(--info); background: var(--info-soft); color: var(--info); font-weight: 600; }
+.cap { font-size: 14px; min-height: 1.5em; }
+.cap b { font-weight: 600; }
+.chip { display: inline-block; font-size: 12px; padding: 1px 7px; margin: 1px 2px 1px 0; border-radius: 999px; background: var(--info-soft); color: var(--info); white-space: nowrap; }
+.chip.p { background: var(--gold-soft); color: var(--gold); }
+.chip.s { background: var(--panel); color: var(--ink); border: 1px solid var(--line); }
+.rooms { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.room { display: flex; flex-direction: column; gap: 4px; cursor: pointer; }
+.room img { width: 100%; aspect-ratio: 1824 / 1024; object-fit: cover; border-radius: 6px; border: 1px solid var(--line); background: #c8a; }
+.room span { font-size: 13px; }
+.curios { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.curio { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.pair figure { margin: 0; display: flex; flex-direction: column; gap: 2px; }
+.pair img { width: 100%; aspect-ratio: 1; object-fit: contain; border-radius: 6px; background: linear-gradient(#7e9a72, #5d7552); }
+.pair figcaption { font-family: var(--mono); font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">E-0398 version 25 · the vertical slice · D-1103 points 221-231</div>
+  <h1>Quest Slice</h1>
+  <p class="lede">One LOCATION drawn end to end: Bandits in the Wilderness, "the robbers' woods". Its 12 rooms and 14 curios are drawn, cut out and read for particles by Haiku. Here a dealt quest walks through them, with the hour, the weather and the glows. The squad's sprites are the demo's three mercs, and the foe is a stand-in.</p>
+</header>
+
+<section>
+  <div class="bar">
+    <button class="btn" id="deal">Deal a quest</button>
+    <button class="btn" id="prev">◀</button><button class="btn" id="next">Next ▶</button>
+    <button class="btn go" id="pass">Pass the check</button>
+  </div>
+  <div class="nodes" id="nodes"></div>
+  <div class="stage"><canvas id="cv" width="1824" height="1024"></canvas></div>
+  <div class="cap" id="cap"></div>
+  <div class="bar">
+    <span class="note">Hour</span><span class="seg" id="hour"></span>
+    <span class="note">Weather</span><span class="seg" id="weather"></span>
+    <label class="note"><input type="checkbox" id="src"> show the particle sources Haiku read</label>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><h2>How it was made</h2></div>
+  <ul class="rules">
+    <li class="dec"><b>Rooms:</b> one image prompt each, built by <code>prompts3.mjs</code> from the room's look. The look is staged: the walking ground first, the rest behind it. Painted in daylight, with the sky left magenta for the code. A boss room keeps the hoard's patch clear.</li>
+    <li class="dec"><b>Curios:</b> one image prompt per pair. Each image has four quadrants: a curio unopened and opened in the top row, the second curio in the bottom row (point 231). Drawn on a transparent background and cut at the quadrants. A curio's two states share one crop, so they line up.</li>
+    <li class="dec"><b>Particles:</b> the central system (the Particle System page). Haiku read every room and every curio state once (<code>tools/particles-read.mjs</code>), code checked it, and the renderer draws it. The darkness of the hour drives the glow.</li>
+    <li><b>Round A, thrown away:</b> rooms 2-12 took room 1 as an input image and copied it (the same tents, banners and tower everywhere). Half the skies blurred to violet, and the curio sheets came back on black. Round B fixed it with text-only rooms, one shared palette line, one enemy sign per room, a firmer magenta line, and the curios drawn transparent.</li>
+    <li><b>The image model refused the crossbow trap</b> (rigged weapons, twice), so the slice's Injure curio is a hornet nest. That's now a line in the brief.</li>
+    <li><b>Cost:</b> <span id="cost"></span></li>
+  </ul>
+</section>
+
+<section>
+  <div class="sec-head"><h2>The 12 rooms</h2></div>
+  <p class="note">Click one to show it on the stage. Each shows its hosts and the particle sources the read found.</p>
+  <div class="rooms" id="rooms"></div>
+</section>
+
+<section>
+  <div class="sec-head"><h2>The 14 curios, unopened and opened</h2></div>
+  <div class="curios" id="curios"></div>
+</section>
+</div>
+
+<script>/*PARTICLES*/</script>
+<script>/*DATA*/</script>
+<script>
+(() => {
+  const cv = document.getElementById('cv'), cx = cv.getContext('2d'), W = cv.width, H = cv.height;
+  const land = document.createElement('canvas'); land.width = W; land.height = H; const lx = land.getContext('2d');
+  const IMG = {}; const img = (k, src) => IMG[k] || (IMG[k] = Object.assign(new Image(), { src }));
+  const LOC = DATA.loc, CUR = DATA.curios, ROOMS = DATA.rooms.map(r => ({ ...LOC.rooms.find(x => x.name === r.name), ...r }));
+  const roomBy = Object.fromEntries(ROOMS.map(r => [r.name, r]));
+  const rnd = a => a[Math.floor(Math.random() * a.length)];
+  const KEYS = [['gold', 'Gold'], ['lootbox', 'Loot box'], ['recruit', 'Recruit'], ['captive', 'Captive'], ['material', 'Material'], ['goods', 'Goods'], ['item', 'Valuable item'],
+    ['healing', 'Healing'], ['injure', 'Injure'], ['strengthen', 'Strengthen'], ['weaken', 'Weaken'], ['gate', 'Gate'], ['wound', 'Wound']];
+  const LBL = Object.fromEntries(KEYS);
+  // the hour: darkness for the particles, a multiply tint for the land, a sky gradient (method B)
+  const HOURS = { morning: { dark: .15, tint: [255, 232, 205], sky: ['#9cc7ef', '#f6d9b8'] }, noon: { dark: 0, tint: null, sky: ['#6fb1ee', '#cfe6f7'] },
+    dusk: { dark: .6, tint: [255, 165, 125], sky: ['#3b3f7a', '#f19a6b'] }, night: { dark: 1, tint: [62, 80, 145], sky: ['#060a1c', '#1d2a55'] } };
+  const S = { hour: 'dusk', weather: 'clear', showSrc: false, quest: null, at: 0, free: null, opened: false, t0: 0, flash: 0 };
+
+  // ---------- the quest deal (as the page's dealing rule; the boss first, so the lair stays for it) ----------
+  function place(nodes, rooms) {
+    const used = new Set(), out = [], seq = [nodes.length - 1, ...nodes.slice(0, -1).map((_, i) => i)];
+    const sh = rooms.map((_, i) => i).sort(() => Math.random() - .5);
+    const order = [...sh.filter(i => !rooms[i].hosts.includes('boss')), ...sh.filter(i => rooms[i].hosts.includes('boss'))];
+    const go = j => { if (j === seq.length) return true; const i = seq[j];
+      for (const r of order) if (!used.has(r) && nodes[i].ok(rooms[r])) { used.add(r); out[i] = rooms[r]; if (go(j + 1)) return true; used.delete(r); } return false; };
+    return go(0) ? out : null;
+  }
+  function deal() {
+    const of = k => LOC.curios.filter(c => c.holds.includes(k));
+    const pk = rnd(KEYS.slice(0, 7)), h1 = rnd(KEYS.slice(7)), h2 = rnd(KEYS.slice(7).filter(k => k !== h1));
+    const pc = rnd(of(pk[0])), c1 = rnd(of(h1[0])), c2 = rnd(of(h2[0]));
+    const cur = t => ({ ok: r => r.hosts.includes('curio') && r.curioTypes.includes(t) });
+    const fight = { ok: r => r.hosts.includes('fight') }, boss = { ok: r => r.hosts.includes('boss') };
+    const nodes = [{ kind: 'fight', ...fight }, { kind: 'check', key: h1[0], curio: c1, ...cur(c1.type) }, { kind: 'check', key: pk[0], curio: pc, prize: true, ...cur(pc.type) },
+      { kind: 'fight', ...fight }, { kind: 'check', key: h2[0], curio: c2, ...cur(c2.type) }, { kind: 'boss', ...boss }];
+    const rooms = place(nodes, LOC.rooms);
+    nodes.forEach((n, i) => { n.room = rooms[i].name; if (n.curio) n.skill = rnd(n.curio.skills); });
+    S.quest = nodes; S.free = null; go(0);
+  }
+  function go(i) { S.at = Math.max(0, Math.min(S.quest.length - 1, i)); S.opened = false; S.t0 = performance.now(); S.flash = 0; ui(); }
+  const node = () => S.free ? null : S.quest[S.at];
+  const roomNow = () => roomBy[S.free || node().room];
+
+  // ---------- emitters: one for the room, one per curio state, built from the Haiku reads ----------
+  const EM = {};
+  const em = (k, sources) => EM[k] || (EM[k] = Particles.emitters(sources));
+
+  // ---------- drawing ----------
+  const FOOT = H * .885, UH = H * .36, CFOOT = H * .80, CSIZE = { small: .5, medium: .95, large: 1.25 };
+  function sprite(ctx, key, x, foot, h, flip, alpha = 1) {
+    const src = DATA.units[key]; if (!src) return; const im = img('u-' + key, src); if (!im.complete || !im.width) return;
+    const w = h * im.width / im.height; ctx.save(); ctx.globalAlpha = alpha;
+    if (flip) { ctx.translate(x + w, 0); ctx.scale(-1, 1); ctx.drawImage(im, 0, foot - h, w, h); } else ctx.drawImage(im, x, foot - h, w, h);
+    ctx.restore(); return w;
+  }
+  function curioBox(c, scale = 1, cxAt = W * .64, foot = CFOOT) {
+    const st = CUR[c.name]; const h = UH * CSIZE[c.size] * scale, w = h * st.w / st.h;
+    return { x: cxAt - w / 2, y: foot - h, w, h };
+  }
+  function drawCurio(ctx, c, state, box, alpha = 1) {
+    const im = img(`c-${c.name}-${state}`, CUR[c.name][state].src); if (!im.complete) return;
+    ctx.save(); ctx.globalAlpha = alpha; ctx.drawImage(im, box.x, box.y, box.w, box.h); ctx.restore();
+  }
+  function frame(now) {
+    const H0 = HOURS[S.hour], r = roomNow(), n = node(), el = (now - S.t0) / 1000;
+    // the sky (code), with stars at night
+    const g = cx.createLinearGradient(0, 0, 0, H * .7); g.addColorStop(0, H0.sky[0]); g.addColorStop(1, H0.sky[1]); cx.fillStyle = g; cx.fillRect(0, 0, W, H);
+    if (S.hour === 'night') { cx.fillStyle = '#fff'; for (let i = 0; i < 90; i++) { const x = (Math.sin(i * 91.7) * .5 + .5) * W, y = (Math.sin(i * 47.3) * .5 + .5) * H * .55; cx.globalAlpha = .4 + .4 * Math.sin(now / 700 + i); cx.fillRect(x, y, 2, 2); } cx.globalAlpha = 1; }
+    // the land: room, curio, units, then the hour's tint
+    lx.clearRect(0, 0, W, H);
+    const rim = img('r-' + r.name, r.src); if (rim.complete) lx.drawImage(rim, 0, 0, W, H);
+    let cbox = null, cstate = null, hoard = [];
+    if (n && n.kind === 'check') { cbox = curioBox(n.curio); cstate = S.opened ? 'open' : 'closed'; const fade = S.opened ? Math.min(1, (now - S.flash) / 350) : 1;
+      if (S.opened && fade < 1) drawCurio(lx, n.curio, 'closed', cbox, 1 - fade); drawCurio(lx, n.curio, cstate, cbox, S.opened ? fade : 1); }
+    if (n && n.kind === 'boss') { // the hoard: the quest's prize kinds piled at the back centre (points 176-178)
+      const hc = LOC.curios.filter(c => c.holds.some(k => ['gold', 'item', 'lootbox'].includes(k))).slice(0, 2);
+      hc.forEach((c, i) => { const b = curioBox(c, .7, W * (.5 + (i - .5) * .1), H * .77); hoard.push([c, b]); drawCurio(lx, c, 'closed', b); }); }
+    const step = Math.floor(now / 170) % 2, walkIn = Math.min(1, el / 1.4);
+    ['brann', 'lyse', 'mira'].forEach((k, i) => {
+      const home = W * (.30 - i * .105), x = -W * .3 + (home + W * .3) * (walkIn * walkIn * (3 - 2 * walkIn));
+      let fr = walkIn < 1 ? (step ? 'walk' : 'walk-b') : 'idle';
+      if (walkIn >= 1 && n && (n.kind === 'fight' || n.kind === 'boss') && Math.floor(el * 2.4) % 3 === i) fr = 'attack';
+      if (walkIn >= 1 && n && n.kind === 'check' && S.opened && i === 0) fr = 'celebrate';
+      sprite(lx, `${k}-${fr}`, x, FOOT + (fr.startsWith('walk') && step ? -3 : 0), UH / .93, false);
+    });
+    if (n && (n.kind === 'fight' || n.kind === 'boss')) sprite(lx, Math.floor(el * 2.4) % 3 === 1 ? 'orc-hurt' : 'orc-idle', W * (n.kind === 'boss' ? .66 : .7), FOOT, UH * (n.kind === 'boss' ? 1.25 : 1) / .93, true);
+    if (H0.tint) { lx.save(); lx.globalCompositeOperation = 'multiply'; lx.fillStyle = `rgb(${H0.tint})`; lx.fillRect(0, 0, W, H);
+      if (S.hour === 'night') { lx.globalCompositeOperation = 'source-atop'; lx.fillStyle = 'rgba(8,12,36,.35)'; lx.fillRect(0, 0, W, H); } lx.restore(); }
+    cx.drawImage(land, 0, 0);
+    // the weather (code)
+    if (S.weather === 'rain') { cx.save(); cx.strokeStyle = 'rgba(200,215,235,.35)'; cx.lineWidth = 2; cx.beginPath(); for (let i = 0; i < 160; i++) { const x = ((i * 137.5 + now * .9) % (W + 200)) - 100, y = ((i * 73.1 + now * 1.6) % H); cx.moveTo(x, y); cx.lineTo(x - 12, y + 34); } cx.stroke(); cx.restore(); }
+    if (S.weather === 'fog') { const f = cx.createLinearGradient(0, H * .45, 0, H); f.addColorStop(0, 'rgba(220,226,232,0)'); f.addColorStop(1, `rgba(220,226,232,${S.hour === 'night' ? .28 : .5})`); cx.fillStyle = f; cx.fillRect(0, 0, W, H); }
+    // the particles: the room's, the curio's (its current state's read), the hoard's
+    const dt = Math.min(.05, (now - (frame.last || now)) / 1000); frame.last = now;
+    const dark = H0.dark, full = { x: 0, y: 0, w: W, h: H };
+    const er = em('r-' + r.name, r.particles); er.step(dt); er.draw(cx, full, { dark });
+    const boxes = [[er, full]];
+    if (cbox) { const ec = em(`c-${n.curio.name}-${cstate}`, CUR[n.curio.name][cstate].particles); ec.step(dt); ec.draw(cx, cbox, { dark }); boxes.push([ec, cbox]); }
+    for (const [c, b] of hoard) { const eh = em(`h-${c.name}`, CUR[c.name].closed.particles); eh.step(dt); eh.draw(cx, b, { dark }); boxes.push([eh, b]); }
+    if (S.opened && cbox) { const a = 1 - (now - S.flash) / 700; if (a > 0) { const gg = cx.createRadialGradient(cbox.x + cbox.w / 2, cbox.y + cbox.h / 2, 0, cbox.x + cbox.w / 2, cbox.y + cbox.h / 2, cbox.h); gg.addColorStop(0, `rgba(255,240,190,${.7 * a})`); gg.addColorStop(1, 'rgba(255,240,190,0)'); cx.save(); cx.globalCompositeOperation = 'lighter'; cx.fillStyle = gg; cx.fillRect(cbox.x - cbox.h, cbox.y - cbox.h, cbox.w + cbox.h * 2, cbox.h * 3); cx.restore(); } }
+    if (S.showSrc) { cx.save(); cx.lineWidth = 3; cx.font = '600 22px JetBrains Mono, monospace';
+      for (const [e, b] of boxes) for (const s of e.sources) { const x = b.x + (s.x - s.w / 2) * b.w, y = b.y + (s.y - s.h / 2) * b.h; cx.strokeStyle = Particles.TYPES[s.type].glow ? '#ffd23f' : '#7fe3ff'; cx.strokeRect(x, y, Math.max(6, s.w * b.w), Math.max(6, s.h * b.h)); cx.fillStyle = cx.strokeStyle; cx.fillText(s.type, x, y - 6); }
+      cx.restore(); }
+    requestAnimationFrame(frame);
+  }
+
+  // ---------- the controls ----------
+  const $ = id => document.getElementById(id);
+  function seg(id, opts, get, set) { const el = $(id); el.innerHTML = opts.map(o => `<button data-v="${o}">${o}</button>`).join('');
+    const sync = () => [...el.children].forEach(b => b.classList.toggle('on', b.dataset.v === get())); el.onclick = e => { if (e.target.dataset.v) { set(e.target.dataset.v); sync(); } }; sync(); }
+  seg('hour', Object.keys(HOURS), () => S.hour, v => S.hour = v);
+  seg('weather', ['clear', 'rain', 'fog'], () => S.weather, v => S.weather = v);
+  $('src').onchange = e => S.showSrc = e.target.checked;
+  $('deal').onclick = deal; $('prev').onclick = () => { if (S.free) { S.free = null; } go(S.at - 1); }; $('next').onclick = () => { if (S.free) { S.free = null; go(S.at); } else go(S.at + 1); };
+  $('pass').onclick = () => { if (node()?.kind === 'check' && !S.opened) { S.opened = true; S.flash = performance.now(); ui(); } };
+  function ui() {
+    $('nodes').innerHTML = S.quest.map((q, i) => `<span class="node ${!S.free && i === S.at ? 'on' : ''}" data-i="${i}">${i + 1}. ${q.kind === 'check' ? LBL[q.key] + (q.prize ? ' (prize)' : '') : q.kind === 'boss' ? 'Boss' : 'Fight'}</span>`).join('');
+    const n = node(), r = roomNow();
+    $('pass').disabled = !(n && n.kind === 'check' && !S.opened);
+    $('cap').innerHTML = S.free ? `<b>${r.name}</b> (shown on its own) · hosts ${r.hosts.join(', ')} · ${r.look}`
+      : n.kind === 'check' ? `<b>${n.room}</b> · ${n.prize ? 'the prize' : 'a hazard'}: <b>${LBL[n.key]}</b> · the curio: <b>${n.curio.name}</b> [${n.curio.type}] · the check: <b>${n.skill}</b>${S.opened ? ' · passed: it opens' : ''}`
+      : n.kind === 'boss' ? `<b>${n.room}</b> · the boss, the hoard piled behind (stand-in foe)` : `<b>${n.room}</b> · a fight (stand-in foe)`;
+  }
+  $('nodes').onclick = e => { const i = e.target.dataset.i; if (i !== undefined) { S.free = null; go(+i); } };
+
+  // ---------- the galleries ----------
+  $('rooms').innerHTML = ROOMS.map(r => `<div class="room" data-r="${r.name}"><img src="${r.src}" alt="${r.name}" loading="lazy"><span><b>${r.name}</b> · ${LOC.rooms.find(x => x.name === r.name).hosts.join(', ')}</span><span class="note">particles: ${r.particles.map(s => s.type).join(', ') || 'none'}</span></div>`).join('');
+  $('rooms').onclick = e => { const el = e.target.closest('.room'); if (!el) return; S.free = el.dataset.r; S.t0 = performance.now(); ui(); $('cv').scrollIntoView({ behavior: 'smooth', block: 'center' }); };
+  $('curios').innerHTML = LOC.curios.map(c => { const st = CUR[c.name];
+    return `<div class="curio"><div><b>${c.name}</b> <span class="note">${c.form} · ${c.size}</span></div>
+      <div>${c.holds.map(k => `<span class="chip p">${LBL[k]}</span>`).join('')}<span class="chip">${c.type}</span> ${c.skills.map(s => `<span class="chip s">${s}</span>`).join('')}</div>
+      <div class="pair"><figure><img src="${st.closed.src}" alt="${c.name}, unopened"><figcaption>unopened · ${st.closed.particles.map(s => s.type).join(', ') || 'no particles'}</figcaption></figure>
+      <figure><img src="${st.open.src}" alt="${c.name}, opened"><figcaption>opened · ${st.open.particles.map(s => s.type).join(', ') || 'no particles'}</figcaption></figure></div>
+      <div class="note">${c.look}<br>Opened: ${c.opened}</div></div>`; }).join('');
+  $('cost').textContent = DATA.cost;
+  deal(); requestAnimationFrame(frame);
+})();
+</script>
