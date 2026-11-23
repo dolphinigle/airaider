@@ -18,7 +18,7 @@ const skip = (s: GameState): GameState => go(s, { t: 'skipQuest' }, { t: 'endWee
 /** a new game with the War Room's nightmare open from week 1's board on */
 const nightGame = (seed: number): GameState => { const s = openNightmare(newGame({ seed })); s.quest.board = makeBoard(s); return s; };
 /** the card's facts, the AI's text aside */
-const facts = (q: Quest) => [q.id, q.difficulty, q.level, q.size, q.family, q.weak, q.resist, q.immune, q.mods, q.nodes, q.budget, q.stands];
+const facts = (q: Quest) => [q.id, q.difficulty, q.level, q.size, q.foeType, q.weak, q.resist, q.immune, q.mods, q.nodes, q.budget, q.stands];
 /** the run that just ended on `q`: `at` nodes played, the result */
 const ended = (q: Quest, result: Run['result'], at: number): Run => ({
   quest: clone(q), squad: [], at, hp: {}, banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, deaths: [], skillUse: {}, log: [], result, paid: null, checks: [],

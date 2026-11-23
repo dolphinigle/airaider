@@ -5,7 +5,7 @@
 
 import type { RunReq } from '../../engine/types';
 import type { AiPrompt } from '../types';
-import { BUBBLE, FAMILY, arr, obj, str, strEnum, type Schema } from './common';
+import { BUBBLE, arr, foeWords, obj, str, strEnum, type Schema } from './common';
 
 // E-0218, D-0624 (the designer: "cheap ai models need clear concise instruction"): one plain line a merc, the shared bubble length
 const VOICE = 'speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.';
@@ -23,7 +23,7 @@ function mercLine(m: RunReq['party'][number]): string {
 }
 const header = (r: RunReq): string[] => [
   `Quest: ${r.title}. ${r.hook}`,
-  `Place: ${r.place}. Foes: ${FAMILY[r.family] ?? r.family}.`,
+  `Place: ${r.place}. Foes: ${foeWords(r.foeType)}.`,
   'Mercs:',
   ...r.party.map(mercLine),
 ];

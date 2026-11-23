@@ -4,6 +4,8 @@
 // order (picks first, then names, then lines). E-0218, D-0624 (the designer: "cheap ai models need clear concise instruction"): each
 // field line says what to write, not where the game shows it.
 
+import { ENEMY_TYPE } from '../../engine/data';
+
 /** the shared system prompt: v4's world line and the one rule every call keeps (the engine prints every number) */
 export const SYSTEM = 'You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.';
 
@@ -11,11 +13,9 @@ export const SYSTEM = 'You write text for a fantasy mercenary game. Plain, concr
 export const BUBBLE = 'Plain spoken words, three to eight words a bubble.';
 export const LINE = 'line: one plain sentence, under twelve words, on how it looks or feels.';
 
-/** D-0310: what each foe family is, in words the model can picture */
-export const FAMILY: Record<string, string> = {
-  Humanoid: 'bandits, raiders and cultists', Beast: 'beasts', Undead: 'the undead', Construct: 'golems and clockwork',
-  Eldritch: 'eldritch horrors', Unknown: 'something nobody can name',
-};
+/** D-1110: an enemy type in words the model can picture: its name and its look line (foes.json); Unknown's look is a rule, so its own words */
+export const foeWords = (type: string): string =>
+  `${type} (${type === 'Unknown' ? 'something nobody can name' : ENEMY_TYPE[type]?.look ?? type.toLowerCase()})`;
 /** D-0295: battle mods as the fight twist they make */
 export const BATTLE_MOD: Record<string, string> = {
   // R99: the T3 counter mods

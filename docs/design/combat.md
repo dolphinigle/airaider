@@ -101,8 +101,8 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 | Swarm | 5 foes, the first a Guardian with 2 / 3 / 5 / 8 / 12x a foe's HP, the damage dealers behind it | the Bombs and Explosion hit every foe |
 | Single target | 1 foe holding the whole strength (no star) | Arcana, Whetstone, Healing draught |
 | Boss | one bigger foe in the quest's last fight | none needed; Slayer helps |
-| Weak to X | from the family: x2, no star (D-1000) | deal X; the X Bomb |
-| Resist X | from the family: x0.7 / 0.5 / 0.3 / 0.1 / 0.01 (Immune folds into the top stars) | avoid X; a bomb of another element |
+| Weak to X | from the enemy type: x2, no star (D-1000) | deal X; the X Bomb |
+| Resist X | from the enemy type: x0.7 / 0.5 / 0.3 / 0.1 / 0.01 (Immune folds into the top stars) | avoid X; a bomb of another element |
 
 - **Matchup chips** (D-0561 item 9): one pure engine function (`matchups`) reads the fields the fight reads (class rule, ability, mods, damage type) and says good or bad with a reason for a merc on a quest; both UIs show them in the squad picker, and the quest card says which classes each trait wants (`traitWants`). A chip exists only where a fight rule does; a hard quest gives the healing and warding abilities a "long quest" chip.
 - **Most fights have 2–4 foes;** Swarm makes 5, Single target 1 (D-0295, D-0310).
@@ -125,7 +125,7 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 - **No Immune roll** (D-1000): the Resist's star sets its cut, x0.1 and x0.01 at the top stars (was: some hard quests' Resist became Immune, D-0310).
 - **A solo squad's foes are the table's** (`P.quest.sizeThreat` 1 / 1.12 / 1 for squads of 1 / 2 / 3; E-0207: the squad-1 factor was 1.4 when the founder fought with two abilities, and made a solo fight 1.4× long with one attack).
 - **Numbers come from the quest level's table:** HP, hit size and timer, the same for every foe in a fight (D-0297, D-0315), × the two foe scales of D-0561 item 7 (HP 0.367, hits 3.0: D-0575's two thirds of a fight; the hits went to 2.9 for the overkill the bigger hits waste, then back to 3.0 in D-0582's pass after Spirit's help, the Magic prices and D-0583's place passive made play easier; were 0.55 and 2.0 on E-0207). **Each fight's foes take its share of the quest's enemy budget** (D-0604; quests.md "Length"): HP and hits × budget ÷ (normal fights + 1.2), the boss fight × 1.2 of that (`bossShare`; was the boss fight's HP × 1.4 with its hits kept, the coordinator's ruling on E-0207 for D-0556 item 8, and a per-fight `difficultyThreat`). Fewer fights on harder quests, so each hard fight is stronger.
-- **Looks:** one normal and one boss sprite sheet per family; AI-named foes wear their family's sprite (D-0310). Detail: [ui-ai.md](ui-ai.md).
+- **Looks:** one sprite sheet per enemy type, a boss wearing it bigger (E-0388); a type without its own sheet (today Spirits) wears its nearest old family's sheet, normal or boss (D-0310, D-1110); AI-named foes wear their type's sprite. Detail: [ui-ai.md](ui-ai.md).
 
 ## The ramp with quest level
 

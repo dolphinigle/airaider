@@ -5,7 +5,8 @@
 import type { GameState, Lean, Quest, Ticket } from '../types';
 import { hash, hashPick } from '../util';
 import { defaultFoeName } from '../fight/foes';
-import { raceWord } from '../data';
+import { raceWord, typeSingular } from '../data';
+import { BOSS_WORDS } from './atoms';
 
 export {
   abilitiesRequest, ruleWords, aiRequests, applyAiText, auditAi, checkReply, forgeRequest, line, materialRequest, modLabel, NAME, pruneAi,
@@ -66,24 +67,17 @@ export function questText(s: GameState, q: Pick<Quest, 'id' | 'foeType' | 'diffi
 /** The quest's place (the fallback title's, and the word the quest card call is dealt). */
 export const questPlace = (s: GameState, q: Pick<Quest, 'id'>): string => hashPick(`${s.seed}:${q.id}:p`, PLACES);
 
-const FOES: Record<string, { foes: string[]; boss: string[] }> = {
-  Humanoid: { foes: ['Bandit', 'Cutthroat', 'Deserter', 'Raider', 'Trafficker'], boss: ['Bandit Chief', 'Warlord', 'Renegade Captain'] },
-  Beast: { foes: ['Wolf', 'Boar', 'Marsh Lizard', 'Carrion Bird', 'Cave Bear'], boss: ['Alpha Wolf', 'Old Tusker', 'Great Wyrm'] },
-  Undead: { foes: ['Skeleton', 'Ghoul', 'Wight', 'Restless Dead', 'Bone Hound'], boss: ['Barrow King', 'Lich', 'Grave Lord'] },
-  Construct: { foes: ['Clockwork Guard', 'Stone Sentinel', 'Iron Hound', 'Golem Shard', 'Brass Drone'], boss: ['Iron Colossus', 'Forge Golem', 'Warden Engine'] },
-  Eldritch: { foes: ['Spawn', 'Gibberer', 'Void Eye', 'Tendril Horror', 'Shade'], boss: ['Dreaming Maw', 'Star Spawn', 'Hollow Prophet'] },
-  Unknown: { foes: ['Thing', 'Stalker', 'Mimic', 'Shape', 'Lurker'], boss: ['Nameless One', 'The Hunger', 'Veiled Horror'] },
-};
+/** The word the quest's boss name is built on: the card call's dealt word (E-0040: variety), and the fallback's. */
+export const bossWord = (s: GameState, q: Pick<Quest, 'id'>): string => hashPick(`${s.seed}:${q.id}:boss`, BOSS_WORDS);
 
 /**
  * A quest's fallback foe names and boss name (D-0310: the quest card call names them). E-0387 section 5: every foe but the boss, in line
  * order fight by fight, is named its type's singular + archetype ("Skeleton Guardian"); the card call's names replace them in order. The
- * boss's fallback name comes from its art family's list.
+ * boss is its type's singular + the card's boss word ("Skeleton Widow"; D-1110).
  */
-export function questFoes(s: GameState, q: Pick<Quest, 'id' | 'family' | 'foeType' | 'nodes'>): { foeNames: string[]; bossName: string } {
-  const t = FOES[q.family] ?? FOES.Unknown!;
+export function questFoes(s: GameState, q: Pick<Quest, 'id' | 'foeType' | 'nodes'>): { foeNames: string[]; bossName: string } {
   const foeNames = q.nodes.flatMap(n => (n.kind === 'fight' ? (n.line ?? []).filter(f => !f.boss).map(f => defaultFoeName(q.foeType, f.arch)) : []));
-  return { foeNames, bossName: hashPick(`${s.seed}:${q.id}:b`, t.boss) };
+  return { foeNames, bossName: `${typeSingular(q.foeType)} ${bossWord(s, q)}` };
 }
 
 const STAR = (n: number): string => '★'.repeat(Math.floor(n)) + (n % 1 ? '½' : '');

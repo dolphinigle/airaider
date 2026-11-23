@@ -1,4 +1,4 @@
-// Hand-written content lists from the design pages (rules, not tunables): skills, attributes, traits, injuries, families,
+// Hand-written content lists from the design pages (rules, not tunables): skills, attributes, traits, injuries,
 // battle mods, relic shapes. The ported tables (goods, buildings, abilities, research) are the JSON next to this file.
 // Odds and sizes that testing may change live in params.ts, not here.
 
@@ -152,14 +152,6 @@ export const INJURIES: Record<string, Attr> = {
 /** D-0633: six damage types (Spirit is a proper one; no untyped player hit). A foe's hit stays untyped inside the engine. */
 export const DAMAGE_TYPES = ['Physical', 'Fire', 'Frost', 'Lightning', 'Chaos', 'Spirit'] as const;
 export type DamageType = (typeof DAMAGE_TYPES)[number];
-
-/** D-0310: quest families and their fixed Weak / Resist (Unknown: dealt per quest). */
-export const FAMILIES = ['Humanoid', 'Beast', 'Undead', 'Construct', 'Eldritch', 'Unknown'] as const;
-export type Family = (typeof FAMILIES)[number];
-export const FAMILY_TYPES: Record<Exclude<Family, 'Unknown'>, { weak: DamageType; resist: DamageType }> = {
-  Undead: { weak: 'Fire', resist: 'Frost' }, Eldritch: { weak: 'Physical', resist: 'Chaos' }, Construct: { weak: 'Lightning', resist: 'Physical' },
-  Beast: { weak: 'Frost', resist: 'Lightning' }, Humanoid: { weak: 'Chaos', resist: 'Fire' },
-};
 
 /**
  * R99, Enemy Mods section 4 (D-1103 points 121-134): the quest mods are the T3 counter mods only, no stars, on every foe of the quest:

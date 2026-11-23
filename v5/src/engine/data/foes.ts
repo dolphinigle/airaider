@@ -3,7 +3,7 @@
 // types (TYPES). D-1103 points 89-166; E-0387 build spec 2-3; D-1109.
 
 import foesJson from './foes.json';
-import type { BattleSkill, DamageType, Family } from './content';
+import type { BattleSkill, DamageType } from './content';
 
 /** One part of an ability: its %/s (of the foe's damage a second; an effect's size for an effect part), its worth on the budget. */
 export interface AbilityPart { label: string; pct: number | null; worth: number | null }
@@ -26,17 +26,6 @@ export const ENEMY_TYPE: Record<string, EnemyType> = Object.fromEntries(F.types.
 
 /** The build spec section 2: the page's element words as the engine's damage types (Storm = Lightning, Dark = Chaos; typeLabel shows them back). */
 export const elementType = (w: string | null): DamageType | null => (!w ? null : w === 'Storm' ? 'Lightning' : w === 'Dark' ? 'Chaos' : (w as DamageType));
-
-/**
- * The build spec section 2 (no new images): each type's art is the nearest existing family's sheet. Undead: Skeletons, Ghosts, Vampires;
- * Beast: Beasts, Insects, Dragons, Slimes, Plants; Construct: Constructs, Gargoyles; Eldritch: Eldritch, Spirits, Demons; the rest Humanoid (Unknown its own).
- */
-const ART: Record<string, Family> = {
-  Skeletons: 'Undead', Ghosts: 'Undead', Vampires: 'Undead',
-  Beasts: 'Beast', Insects: 'Beast', Dragons: 'Beast', Slimes: 'Beast', Plants: 'Beast',
-  Constructs: 'Construct', Gargoyles: 'Construct', Eldritch: 'Eldritch', Spirits: 'Eldritch', Demons: 'Eldritch', Unknown: 'Unknown',
-};
-export const artFamily = (type: string): Family => ART[type] ?? 'Humanoid';
 
 /** A type's name for one foe: "Skeletons" → "Skeleton", "Mermen" → "Merman", "Ensorcelled thralls" → "Ensorcelled thrall" ("Eldritch", "Unknown" as they are). */
 export const typeSingular = (type: string): string => (/men$/.test(type) ? type.replace(/men$/, 'man') : /s$/.test(type) ? type.slice(0, -1) : type);
