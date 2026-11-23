@@ -273,6 +273,7 @@ The engine must support:
   - glow-outline and colour shaders on sprites;
   - E-0389's sprite shader (flash, tint, element overlay, aura).
 - **Data-driven effects:** per-frame anchor points (grip, tip, origin, head) read from a data file, with effect recipes by element and move kind (E-0396).
+- **Points for new images at import:** the anchors are read once when any image enters, including user-made and in-game ones (D-1103 point 196). So the import must cut the frames, make one cheap vision call a frame, check the points, and save them with the image. A failed read falls back to an aura.
 - **Graphics settings** (Low, Medium, High) for bloom quality, particle count and render resolution, smooth on integrated graphics.
 - **Full screen everywhere** (point 188, FT-029).
 - **Parallax layers, with weather and light graded in code** (E-0395, E-0396).
