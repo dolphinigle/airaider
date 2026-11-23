@@ -25,7 +25,7 @@
    ],
    "type": "Hidden treasure",
    "form": "object",
-   "look": "an iron-banded wooden strongbox half dug out of brown leaf litter, a rusted padlock on its hasp",
+   "look": "an iron-banded wooden strongbox in a shallow freshly dug hole, a mound of earth and a spade beside it",
    "skills": [
     "Athletics",
     "Roguery",
@@ -47,13 +47,13 @@
    ]
   },
   {
-   "name": "Prisoner tied to a tree",
+   "name": "Prisoner at the stake",
    "holds": [
     "recruit"
    ],
    "type": "Rescue",
    "form": "person",
-   "look": "a bare-chested figure slumped against a stout tree trunk, bound with coils of rope, head hung low and face hidden by hair, a torn pack at its feet",
+   "look": "a bare-chested figure slumped on their knees, bound with coils of rope to a thick wooden stake driven into the ground, head hung low and face hidden by hair",
    "skills": [
     "Roguery",
     "Ranged",
@@ -67,7 +67,7 @@
    ],
    "type": "Hire",
    "form": "person",
-   "look": "a hooded figure seen from behind, sitting hunched by a small campfire, a packed knapsack and a rolled bedroll beside them",
+   "look": "a hooded figure seen from behind, sitting on a tree stump, a sword laid across the knees, a packed knapsack and a rolled bedroll beside them",
    "skills": [
     "Negotiation",
     "Leadership",
@@ -75,17 +75,17 @@
    ]
   },
   {
-   "name": "Fleeing lookout",
+   "name": "Dozing lookout",
    "holds": [
     "captive"
    ],
    "type": "Capture",
    "form": "person",
-   "look": "a cloaked figure seen from behind, running into the trees, a brass signal horn bouncing at the hip",
+   "look": "a cloaked figure asleep sitting against a crate, hood down over the face, a brass signal horn in the lap",
    "skills": [
-    "Ranged",
+    "Roguery",
     "Athletics",
-    "Survival"
+    "Intimidation"
    ]
   },
   {
@@ -109,7 +109,7 @@
    ],
    "type": "Storage",
    "form": "object",
-   "look": "a wooden farm cart piled with cloth bales and casks, one wheel off and lying against it",
+   "look": "a wooden farm cart piled with cloth bales and casks, one wheel off and leaning against its side",
    "skills": [
     "Crafting",
     "Animal Handling",
@@ -117,13 +117,13 @@
    ]
   },
   {
-   "name": "Charcoal burner's hut",
+   "name": "Charcoal burner's fire",
    "holds": [
     "healing"
    ],
    "type": "Rest spot",
    "form": "object",
-   "look": "a small domed turf hut with a smoking chimney hole, a stew pot hung over a fire at its door",
+   "look": "a ring of stones round a low fire, a stew pot on an iron tripod, a log bench and a folded blanket beside it",
    "skills": [
     "Negotiation",
     "Cooking",
@@ -137,7 +137,7 @@
    ],
    "type": "Trap",
    "form": "object",
-   "look": "a wooden rack of four loaded crossbows lashed together in a low bush, a taut cord running from the triggers",
+   "look": "four loaded crossbows lashed side by side on a low stake frame, a taut cord running from their triggers along the ground",
    "skills": [
     "Roguery",
     "Survival",
@@ -193,7 +193,7 @@
    ],
    "type": "Lurker",
    "form": "object",
-   "look": "a leafy blind of woven branches on a platform in an oak fork, the dark shape of an archer drawing a bow inside",
+   "look": "a low hide of woven branches and brush on the ground, the dark shape of an archer drawing a bow through a gap",
    "skills": [
     "Ranged",
     "Survival",
@@ -233,7 +233,7 @@
   },
   {
    "name": "Lookout tree",
-   "look": "a huge oak with a ladder and a plank platform in its crown",
+   "look": "the foot of a huge oak with a ladder up to a plank platform in its crown",
    "curioTypes": [
     "Capture",
     "Arms cache",
