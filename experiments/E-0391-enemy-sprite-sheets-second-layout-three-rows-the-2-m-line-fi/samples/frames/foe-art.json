@@ -1,0 +1,25 @@
+{
+ "beasts": {
+  "type": "Beasts",
+  "cm": 240,
+  "scale": 1.2
+ },
+ "dragons": {
+  "type": "Dragons",
+  "cm": 270,
+  "scale": 1.35
+ },
+ "greenskins": {
+  "type": "Greenskins",
+  "cm": 205,
+  "scale": 1.025
+ },
+ "skeletons": {
+  "type": "Skeletons",
+  "cm": 180
+ },
+ "slimes": {
+  "type": "Slimes",
+  "cm": 130
+ }
+}

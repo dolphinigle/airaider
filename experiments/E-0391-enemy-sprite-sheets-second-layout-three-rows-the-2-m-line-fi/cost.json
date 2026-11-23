@@ -1,0 +1,112 @@
+[
+ {
+  "at": "2026-11-23T07:44:46.415Z",
+  "run": "set2",
+  "tag": "greenskins-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03ea777e5c81909d92b601dc32f9b4",
+  "usage": {
+   "input_tokens": 2801,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1457
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3179
+  },
+  "syncPrice": 0.02938,
+  "cost": 0.01469
+ },
+ {
+  "at": "2026-11-23T07:44:46.441Z",
+  "run": "set2",
+  "tag": "beasts-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03ea777e5c81909d92b601dc32f9b4",
+  "usage": {
+   "input_tokens": 2554,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1210
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 2932
+  },
+  "syncPrice": 0.02814,
+  "cost": 0.01407
+ },
+ {
+  "at": "2026-11-23T07:44:46.452Z",
+  "run": "set2",
+  "tag": "skeletons-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03ea777e5c81909d92b601dc32f9b4",
+  "usage": {
+   "input_tokens": 2655,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1311
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3033
+  },
+  "syncPrice": 0.02865,
+  "cost": 0.01432
+ },
+ {
+  "at": "2026-11-23T07:44:46.460Z",
+  "run": "set2",
+  "tag": "slimes-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03ea777e5c81909d92b601dc32f9b4",
+  "usage": {
+   "input_tokens": 2561,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1217
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 2939
+  },
+  "syncPrice": 0.02818,
+  "cost": 0.01409
+ },
+ {
+  "at": "2026-11-23T07:44:46.469Z",
+  "run": "set2",
+  "tag": "dragons-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03ea777e5c81909d92b601dc32f9b4",
+  "usage": {
+   "input_tokens": 2599,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1255
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 2977
+  },
+  "syncPrice": 0.02837,
+  "cost": 0.01418
+ }
+]

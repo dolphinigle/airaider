@@ -1,0 +1,109 @@
+<title>Enemy Sheets, Second Layout</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: one column of sheets and measurements, the old-vs-new pairs last. Colours: a slate ground with the sheet's own magenta and
+   cyan as accents, so the page frames the art the way the template does. */
+:root {
+  --bg: #f3f1f6; --panel: #ffffff; --line: #d9d3e2; --fg: #1c1724; --muted: #5d5470; --accent: #b0128f; --cyan: #0b7f8c;
+  --good: #1e7a3d; --warn: #9a5b00;
+  --display: "Chakra Petch", "Trebuchet MS", sans-serif; --body: "IBM Plex Sans", system-ui, sans-serif; --mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #15111b; --panel: #1e1827; --line: #3a3048; --fg: #ece6f2; --muted: #a99cb8; --accent: #ff6ad5; --cyan: #5fd8e6;
+  --good: #6fd391; --warn: #f0b45a; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #15111b; --panel: #1e1827; --line: #3a3048; --fg: #ece6f2; --muted: #a99cb8; --accent: #ff6ad5; --cyan: #5fd8e6;
+  --good: #6fd391; --warn: #f0b45a; color-scheme: dark; }
+body { background: var(--bg); color: var(--fg); font: 15px/1.6 var(--body); }
+.wrap { max-width: 1240px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 28px 64px; display: grid; gap: 40px; }
+h1, h2 { font-family: var(--display); line-height: 1.15; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(28px, 5vw, 42px); } h2 { font-size: 23px; }
+p { margin: 0; max-width: 72ch; } .lede { color: var(--muted); font-size: 17px; }
+.eyebrow { font: 600 12px/1 var(--display); letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); }
+section, header { display: grid; gap: 14px; min-width: 0; }
+figure { margin: 0; display: grid; gap: 6px; min-width: 0; }
+figure img { width: 100%; height: auto; display: block; border-radius: 6px; border: 1px solid var(--line); }
+figcaption { color: var(--muted); font-size: 13px; }
+ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; max-width: 78ch; }
+.callout { border-left: 3px solid var(--cyan); padding: 4px 0 4px 14px; }
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid var(--line); }
+th { font: 600 12px/1.3 var(--display); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+td.n { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+.ok { color: var(--good); font-weight: 600; } .warn { color: var(--warn); font-weight: 600; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 10px; }
+.grid .cell { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; font-size: 14px; }
+.grid .cell b { font-family: var(--display); }
+</style>
+<div class="wrap">
+<header>
+  <div class="eyebrow">airaider · enemy sprite sheets · E-0391</div>
+  <h1>Enemy Sheets, Second Layout</h1>
+  <p class="lede">The five sample types redrawn in your three-row layout, sheet alone, on the Batch API: $0.07 for all five, no re-rolls. All nine boxes came back on all five sheets, every background is magenta, and every head line sits where the template put it.</p>
+</header>
+
+<section>
+  <div class="eyebrow">The layout</div>
+  <h2>Three rows, a 2.2 m box, the line capped at 2 m</h2>
+  <div class="grid">
+    <div class="cell"><b>Row 1</b><br>base-1 · attack wind-up · attack (wide)</div>
+    <div class="cell"><b>Row 2</b><br>base-2 · cast wind-up · cast (wide)</div>
+    <div class="cell"><b>Row 3</b><br>damaged · victory · corpse (wide, lying full length)</div>
+  </div>
+  <p>Each box stands for 2.2 m, the same as the merc sheet. The yellow head line sits at the figure's height, but never above 2 m. The orc (205 cm), the grizzly (240) and the drake (270) were drawn to the 2 m line. The game enlarges them by 1.025, 1.2 and 1.35.</p>
+</section>
+
+<section>
+  <div class="eyebrow">The set</div>
+  <h2>The five sheets</h2>
+  <figure><img src="IMG_contact-5" alt="The five new enemy sheets: orc bruiser, grizzly bear, skeleton warrior, green slime and red drake, nine frames each"><figcaption>Labelled with type, figure and height. A figure over 2 m shows its game scale.</figcaption></figure>
+</section>
+
+<section>
+  <div class="eyebrow">Measured</div>
+  <h2>What the cutter found</h2>
+  <p>Head line: the dashed line's measured y, against the template's. Base-1 top: the topmost drawn pixel in base-1, in px below (+) or above (−) the line. This counts horns, plumes and helmet spikes, which the prompt leaves out of the height. 1.5 px is 1 cm.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Type</th><th>Boxes</th><th>Background</th><th>Head line, drawn / template</th><th>Base-1 top vs line</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td>Greenskins, orc 205 cm</td><td class="n ok">9 / 9</td><td class="ok">magenta</td><td class="n">27 / 26.6</td><td class="n">+26 px</td><td>The head is about 17 cm under the line. He stands with his knees bent.</td></tr>
+      <tr><td>Beasts, grizzly 240 cm</td><td class="n ok">9 / 9</td><td class="ok">magenta</td><td class="n">27 / 26.4</td><td class="n">0 px</td><td>On the line. The magenta held this time; E-0388's grizzly with splash came back on teal.</td></tr>
+      <tr><td>Skeletons, warrior 180 cm</td><td class="n ok">9 / 9</td><td class="ok">magenta</td><td class="n">56 / 55.7</td><td class="n">−7 px</td><td>The plume is over the line and the skull is under it.</td></tr>
+      <tr><td>Slimes, slime 130 cm</td><td class="n ok">9 / 9</td><td class="ok">magenta</td><td class="n">134 / 130</td><td class="n">−40 px</td><td>The helmet spike is over the line. The jelly dome is about on it.</td></tr>
+      <tr><td>Dragons, drake 270 cm</td><td class="n ok">9 / 9</td><td class="ok">magenta</td><td class="n">25 / 26.2</td><td class="n">+1 px</td><td>The horn tips are on the line. In the cut attack frame, the tail runs past the canvas's left edge (74 px).</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li><b>The wide corpse worked on all five.</b> Each lies full length with its head to the left: the orc on his back, the bear and the drake on their sides, the skeleton as a line of bones, the slime as a long puddle.</li>
+    <li><b>Victory fits one cell on all five.</b> Three raise something above the line: the skeleton's sword salute (55 px over), the slime's arms and spike (62 over), the drake's raised head (21 over).</li>
+    <li><b>The figures are no bigger in pixels than before.</b> A 2.2 m box in a 341 px row is 1.5 px a cm. That is the same as E-0388's 3.3 m box in a 512 px row, so a figure under 2 m gets the same resolution. Base-1 of the four big types measured 275–300 px here, top pixel to feet with props included, against 312–398 px in E-0388. The slime grew from 200 to 234 px. The new boxes are wider (320 px, against 256). For bigger figures, a box would have to stand for less than 2.2 m.</li>
+  </ul>
+</section>
+
+<section>
+  <div class="eyebrow">In the game's scale</div>
+  <h2>The five side by side</h2>
+  <figure><img src="IMG_lineup" alt="The five cut base-1 frames on one ground line at the game's scale, the tall ones enlarged by their scale"><figcaption>Cut base-1 frames at the mercs' scale, each enlarged by its recorded scale. The red dashes mark 2 m and the grey dashes mark 1 m.</figcaption></figure>
+  <div class="callout"><p><b>How the cut handles the tall ones.</b> The cutter cuts a tall figure at its 2 m size and records the scale in the type's art file (1.2 for the bear). The game then enlarges the whole sprite, the same way it already enlarges a boss. Scaling inside the cut was tried first. It pushed the drake's tail and fire breath off the fixed canvas, by up to 1,122 px.</p></div>
+</section>
+
+<section>
+  <div class="eyebrow">Old and new</div>
+  <h2>First layout against second</h2>
+  <p>Left: E-0388's sheet (two rows, a 3.3 m box, the line at the true height). Right: this one.</p>
+  <figure><img src="IMG_compare-greenskins" alt="Greenskins: the first layout and the second"><figcaption>Greenskins</figcaption></figure>
+  <figure><img src="IMG_compare-beasts" alt="Beasts: the first layout and the second"><figcaption>Beasts</figcaption></figure>
+  <figure><img src="IMG_compare-skeletons" alt="Skeletons: the first layout and the second"><figcaption>Skeletons</figcaption></figure>
+  <figure><img src="IMG_compare-slimes" alt="Slimes: the first layout and the second"><figcaption>Slimes</figcaption></figure>
+  <figure><img src="IMG_compare-dragons" alt="Dragons: the first layout and the second"><figcaption>Dragons</figcaption></figure>
+</section>
+
+<section>
+  <div class="eyebrow">Next</div>
+  <h2>If the layout is right</h2>
+  <p>Run the other 17 types the same way, on Batch, for about $0.25. Then wire the game: the victory frame, the wide corpse, and the scale for tall foes. None of this is in the game yet.</p>
+</section>
+</div>
