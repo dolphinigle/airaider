@@ -168,6 +168,7 @@ Rules:
 - **At the wipe edge a squad of three wins with everyone down; one injury needs about × 1.18 its power and none about × 1.8.** So the edge alone is not a playable balance point; the margin that sets the balanced squad's injuries is read off the paper's power bands (E-0387).
 - **A style strip of cut merc sprites as an extra input image keeps foe sheets in the mercs' style without a splash.** Four cut merc idle frames on grey (E-0388 style-ref.png), sent after the height template and named a style reference only, held the mercs' head-to-body proportions and put the head on the template's line; text and template alone drew about 5.5 heads tall (mercs: 4) and the model even moved the head line. No human traits leaked onto monsters (slime, bear, mantis, eye-horror). (E-0388)
 - **The three-row foe sheet draws clean on Batch, sheet alone with the merc style strip.** Two narrow boxes and a wide one per row, the mercs' 2.2 m box, the head line capped at 2 m: all nine boxes on 5 of 5 sheets, magenta kept, the drawn line within 4 px of the template's, a one-cell victory and a wide corpse lying full length (head left) on every type, at about $0.014 a sheet. (E-0391)
+- **The third foe sheet layout (four narrow cells on top; a kneeling injured base, wind-up and wide attack; a narrow corpse, cast wind-up and wide cast) draws on Batch with the cutter finding all ten boxes on 5 of 5 sheets.** The kneeling base keeps base-1's spot (body centre within 12 cm), so it can alternate with base-1 for a debuffed foe; three-row layouts are told apart by the first row's box widths. (E-0393)
 
 ## Doesn't work
 
@@ -253,6 +254,7 @@ Rules:
 - **A key row that counts the squad's quest WP as Morale goods one for one does not sum in play.** Gold becomes goods only at the Market's markup (2-5x) and a new game has no Market; with a level asking the row's whole Morale make, one imperfect week froze every bar (seeds 3 and 7 sat at Lv 1-2 for ten weeks). Count the markup as its own column and ask a level 80% of the row. (E-0376)
 - **Organic, glowing foe figures sometimes come back on a dark teal glow background instead of the asked magenta.** 2 of 27 E-0388 sheets (the antlered forest spirit sprite-only, the grizzly with its splash): the key leaves a teal box in every frame and the figure ignores the head line, so the sheet is unusable as cut. (E-0388)
 - **Scaling a figure drawn to the 2 m line up inside the cut clips it on the fixed foe canvas.** The 1.35x drake's tail and fire breath left the 640/1280 x 768 canvas by up to 1,122 px; cut it at 2 m and record the scale (foe-art.json) for the game to enlarge the whole sprite, as it does a boss. (E-0391)
+- **Corpse words alone ("dead, limp and lifeless", "a twisted heap", "eyes shut tight") still draw a big curled body as asleep.** The orc (slumped sitting) and the drake (curled, head down) read as sleeping in E-0393; the skeleton's bone pile and the slime's deflated puddle read dead. The narrow corpses also filled their box's width, past "no wider than the figure standing". (E-0393)
 
 ## Open
 

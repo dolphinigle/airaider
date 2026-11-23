@@ -1,5 +1,6 @@
 # Cuts the foe sheets (one sheet per enemy type, drawn on the foe height template) into the files the GUI loads
-# (public/img/units/foes/type/<slug>-<frame>.webp), and records each type in src/web/foe-art.json. Two layouts, told apart by their rows:
+# (public/img/units/foes/type/<slug>-<frame>.webp), and records each type in src/web/foe-art.json. Three layouts, told apart by their
+# rows (two or three) and, for three rows, by the first row's boxes (four narrow ones: E-0393; two narrow and a wide one: E-0391):
 #   E-0388 (D-1103 point 169), two rows of 512 px, each three narrow boxes and one wide box:
 #     row 1: idle (base-1), idle-b (base-2), windup, attack (wide); row 2: hurt (damaged), corpse, cast-windup, cast (wide).
 #     Every box stands for 330 cm (E-0388 make-template.py: from 3 px under the row's top to 12 px over its bottom), the figure drawn at
@@ -10,6 +11,9 @@
 #     line at min(height_cm, 200): a taller figure is drawn to 2 m and cut at that size; foe-art.json gets its "scale" (height_cm / 200)
 #     and the game enlarges the whole sprite by it, as it already enlarges a boss (E-0391: scaling it up in the cut pushed the drake's
 #     tail and fire breath off the fixed canvas).
+#   E-0393 (D-1103 point 174), three rows of 341 px of four 320 px units, the box and the line as E-0391:
+#     row 1: idle, idle-b, hurt, cry (the battle cry), four narrow boxes; row 2: kneel (the injured base, alternating with idle for a
+#     debuffed unit), windup, attack (wide); row 3: corpse (a narrow pile in the foe's slot), cast-windup, cast (wide).
 # Each box maps to one canvas at the v3 mercs' scale (cut-unit-v3.py: 220 cm on 501 px), so foes and mercs share one scale in the GUI:
 # 768 px tall (330 cm on 751 px, feet on GROUND), 640 wide (1280 for the wide boxes), the body on the narrow canvas's centre (a wide
 # attack or cast keeps the body there, the reach running right; the wide corpse has its box's centre on the wide canvas's centre).
@@ -17,7 +21,8 @@
 #   python3 scripts/cut-foe-sheets.py <run> [<run> ...] [-- <slug> ...]   (from v5/; runs = E-0388 raw/<run>, later ones win)
 #   options: --exp E-0391 (the experiment folder holding raw/<run> and specs.json; default E-0388)
 #            --out <dir> (write the frames and foe-art.json there instead of the game's folders; also OUT_DIR)
-#            --report <file.json> (the per-sheet measurements: boxes, head top against the head line, edges, background)
+#            --report <file.json> (the per-sheet measurements: boxes, head top against the head line, edges, background, each frame's
+#            figure size and feet x, and the kneel frame against idle)
 import glob, importlib.util, json, os, sys
 import numpy as np
 from PIL import Image
@@ -27,42 +32,54 @@ HERE = os.path.dirname(os.path.abspath(__file__)); V5 = os.path.dirname(HERE); E
 def load(name):
     spec = importlib.util.spec_from_file_location(name.replace('-', '_'), os.path.join(HERE, name + '.py')); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
 old, v3 = load('cut-unit-sheets'), load('cut-unit-v3')
-# per layout: the boxes in each row, the frame names in reading order, the wide frames, what a box stands for, the template's row
-# (px) and its top and ground margins, and the head line's cap (a taller figure is drawn to it; the game scales it up)
+# per layout: each row's (box count, last box wide), the frame names in reading order, the wide frames, what a box stands for, the
+# template's row (px) and its top and ground margins, and the head line's cap (a taller figure is drawn to it; the game scales it up).
+# Layouts with the same row count are tried in this order, the first whose rows all parse winning.
 LAYOUTS = {
-    2: dict(per_row=4, names=['idle', 'idle-b', 'windup', 'attack', 'hurt', 'corpse', 'cast-windup', 'cast'], wide={'attack', 'cast'},
-            box_cm=330, row=512, top=3, bot=12, cap=None),
-    3: dict(per_row=3, names=['idle', 'windup', 'attack', 'idle-b', 'cast-windup', 'cast', 'hurt', 'victory', 'corpse'],
-            wide={'attack', 'cast', 'corpse'}, box_cm=220, row=341, top=2, bot=8, cap=200),
+    'E-0388': dict(rows=[(4, True), (4, True)], names=['idle', 'idle-b', 'windup', 'attack', 'hurt', 'corpse', 'cast-windup', 'cast'],
+                   wide={'attack', 'cast'}, box_cm=330, row=512, top=3, bot=12, cap=None),
+    'E-0393': dict(rows=[(4, False), (3, True), (3, True)],
+                   names=['idle', 'idle-b', 'hurt', 'cry', 'kneel', 'windup', 'attack', 'corpse', 'cast-windup', 'cast'],
+                   wide={'attack', 'cast'}, box_cm=220, row=341, top=2, bot=8, cap=200),
+    'E-0391': dict(rows=[(3, True), (3, True), (3, True)], names=['idle', 'windup', 'attack', 'idle-b', 'cast-windup', 'cast', 'hurt', 'victory', 'corpse'],
+                   wide={'attack', 'cast', 'corpse'}, box_cm=220, row=341, top=2, bot=8, cap=200),
 }
-STANDING = ['idle', 'idle-b', 'windup', 'cast-windup', 'victory']   # the frames whose head top should touch the line
+STANDING = ['idle', 'idle-b', 'windup', 'cast-windup', 'victory', 'cry']   # the frames whose head top should touch the line
 CW, CH = 640, 768
 GROUND = CH - 11                    # feet; a 330 cm box top lands 6 px under the canvas top
 PPC = 501 / 220                     # the v3 mercs' px a cm
 
+def row_boxes(cy, y0, y1, want, last_wide):
+    """One row's boxes inside their cyan lines, or None: thresholds from strict to loose until the row gives `want` boxes, the last one
+    wide (last_wide) or all about one width."""
+    W = cy.shape[1]
+    for th in (0.85, 0.7, 0.6, 0.5, 0.4):
+        vl = v3.runs(cy[y0 + 20:y1 - 20].mean(0) > th)
+        if not vl or vl[0][0] > 6: vl = [(-1, -1)] + vl
+        if vl[-1][1] < W - 6: vl.append((W, W))
+        row = [(vl[c][1] + 1, y0, vl[c + 1][0], y1) for c in range(len(vl) - 1) if vl[c + 1][0] - vl[c][1] > 60]
+        if len(row) != want: continue
+        ws = [b[2] - b[0] for b in row]
+        if (ws[-1] > 1.5 * ws[0]) if last_wide else (max(ws) < 1.3 * min(ws)): return row
+    return None
+
 def boxes(rgb):
-    """The boxes in reading order, (x0, y0, x1, y1) inside their cyan lines, and the layout (2 or 3 rows): each row some narrow boxes
-    and one wide one, last. As cut-unit-v3.boxes: thresholds from strict to loose until the rows give their boxes, the last one wide."""
+    """The boxes in reading order, (x0, y0, x1, y1) inside their cyan lines, and the layout's key. As cut-unit-v3.boxes: the row lines
+    from strict thresholds to loose until two or three rows show; then the first layout with that many rows whose rows all parse."""
     cy = v3.cyan(rgb); H, W = cy.shape
+    counts = {len(L['rows']) for L in LAYOUTS.values()}
     bands = []
     for th in (0.85, 0.7, 0.6, 0.5):
         hl = v3.runs(cy.mean(1) > th)
         if not hl or hl[0][0] > 6: hl = [(-1, -1)] + hl
         if hl[-1][1] < H - 6: hl.append((H, H))
         bands = [(hl[k][1] + 1, hl[k + 1][0]) for k in range(len(hl) - 1) if hl[k + 1][0] - hl[k][1] - 1 >= 150]
-        if len(bands) in LAYOUTS: break
-    if len(bands) not in LAYOUTS: return [], len(bands)
-    want = LAYOUTS[len(bands)]['per_row']
-    out = []
-    for (y0, y1) in bands:
-        for th in (0.85, 0.7, 0.6, 0.5, 0.4):
-            vl = v3.runs(cy[y0 + 20:y1 - 20].mean(0) > th)
-            if not vl or vl[0][0] > 6: vl = [(-1, -1)] + vl
-            if vl[-1][1] < W - 6: vl.append((W, W))
-            row = [(vl[c][1] + 1, y0, vl[c + 1][0], y1) for c in range(len(vl) - 1) if vl[c + 1][0] - vl[c][1] > 60]
-            if len(row) == want and row[-1][2] - row[-1][0] > 1.5 * (row[0][2] - row[0][0]): break
-        out += row
-    return out, len(bands)
+        if len(bands) in counts: break
+    for key, L in LAYOUTS.items():
+        if len(L['rows']) != len(bands): continue
+        rows = [row_boxes(cy, y0, y1, want, lw) for (y0, y1), (want, lw) in zip(bands, L['rows'])]
+        if all(r is not None for r in rows): return [b for r in rows for b in r], key
+    return [], f'{len(bands)} rows, no layout fits'
 
 def clean(arr, right_edge=True):
     """cut-unit-sheets.clean, but a wide box keeps blobs on its right edge: that is the picture's edge, where a spell or a thrown bomb
@@ -98,9 +115,9 @@ def face(idle, cm):
     return sq.resize((256, 256), Image.LANCZOS)
 
 def cut(slug, sheet, cm, out_dir):
-    rgb = np.asarray(Image.open(sheet).convert('RGB')); bx, nrows = boxes(rgb)
-    if nrows not in LAYOUTS: raise SystemExit(f'{slug}: {nrows} rows in {sheet}')
-    L = LAYOUTS[nrows]; names, wide = L['names'], L['wide']
+    rgb = np.asarray(Image.open(sheet).convert('RGB')); bx, layout = boxes(rgb)
+    if layout not in LAYOUTS: raise SystemExit(f'{slug}: {layout} in {sheet}')
+    L = LAYOUTS[layout]; names, wide = L['names'], L['wide']
     if len(bx) != len(names): raise SystemExit(f'{slug}: {len(bx)} of {len(names)} boxes in {sheet}')
     line_cm = min(cm, L['cap']) if L['cap'] else cm
     up = cm / line_cm                                       # > 1 only for a figure drawn to the capped line
@@ -144,10 +161,17 @@ def cut(slug, sheet, cm, out_dir):
         meas[n] = {'box': [int(x0), int(y0), int(x1), int(y1)], 'top': int(top), 'feet': int(feet), 'line_template': round(float(want), 1),
                    'line_drawn': None if yl is None else int(yl), 'rim_keyed': round(rim_clear, 3), 'canvas_edge_px': edge}
         if n in STANDING: meas[n]['head_vs_line'] = round(float(top - (yl if yl is not None else want)), 1)   # < 0: above the line
+        ys, xs = np.where(a); fb = ys >= ys.max() - max(3, int(0.05 * (ys.max() - ys.min())))   # the figure's bottom 5%: its feet or base
+        meas[n].update(size=[int(xs.max() - xs.min() + 1), int(ys.max() - ys.min() + 1)], feet_x=round(float(np.median(xs[fb])), 1),
+                       mid_x=round(float(np.median(xs)), 1))
         if n == 'idle': idle = np.asarray(cv)
         cv.save(os.path.join(out_dir, f'{slug}-{n}.webp'), 'WEBP', quality=90, method=4)
     face(idle, cm).save(os.path.join(out_dir, f'{slug}-face.webp'), 'WEBP', quality=90, method=4)
-    return report, {'rows': nrows, 'boxes': len(bx), 'line_cm': line_cm, 'scale': round(up, 3), 'frames': meas}
+    if 'kneel' in meas:   # the injured base alternates with idle: how far its top, feet and body move against idle's, in sheet px
+        k, i = meas['kneel'], meas['idle']
+        k['vs_idle'] = {'top': k['top'] - i['top'], 'feet_x': round(k['feet_x'] - i['feet_x'], 1), 'mid_x': round(k['mid_x'] - i['mid_x'], 1),
+                        'height_share': round(k['size'][1] / i['size'][1], 2)}
+    return report, {'layout': layout, 'rows': len(L['rows']), 'boxes': len(bx), 'line_cm': line_cm, 'scale': round(up, 3), 'frames': meas}
 
 def opt(args, name, default=None):
     if name in args:
@@ -174,6 +198,6 @@ if __name__ == '__main__':
         except SystemExit as e: print(slug, 'FAILED', e); full[slug] = {'failed': str(e)}; continue
         meta[slug] = {'type': sp['type'], 'cm': sp['height_cm'], **({'scale': m['scale']} if m['scale'] != 1 else {})}
         full[slug] = {'type': sp['type'], 'cm': sp['height_cm'], **m, 'notes': rep}
-        print(slug, 'ok', f"{m['rows']} rows, {m['boxes']} boxes, scale x{m['scale']}", '; '.join(rep))
+        print(slug, 'ok', f"{m['layout']} layout, {m['rows']} rows, {m['boxes']} boxes, scale x{m['scale']}", '; '.join(rep))
     json.dump(dict(sorted(meta.items())), open(META, 'w'), indent=1); open(META, 'a').write('\n')
     if rep_file: json.dump(full, open(rep_file, 'w'), indent=1); open(rep_file, 'a').write('\n')
