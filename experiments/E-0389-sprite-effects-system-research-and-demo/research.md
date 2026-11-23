@@ -14,13 +14,84 @@ E-0389 research, 2026-11-23. Written for the designer, as input to the effects-s
 
 ## 0. Summary
 
-GAMES_SUMMARY_PLACEHOLDER
+1. **Every game draws the same line.** The art holds a few strong poses, and code adds the impact:
+   - lunge, recoil and snap-back tweens;
+   - a 0.03–0.25 s colour flash;
+   - hit stop (freeze or slow time);
+   - unit and screen shake scaled by damage;
+   - an impact flipbook at the target;
+   - sized damage numbers;
+   - a few particles.
+
+   Limbus, Library of Ruina, Darkest Dungeon, Slay the Spire and Backpack Battles move single stills almost entirely by code. **Our frame set is already the "Limbus kind" of art**, and Limbus itself uses one still per state.
+2. **Most of the feel needs no per-frame data.** Hit stop, tweens, flash, shake and zoom, impact flipbooks at the target, auras and outlines from the silhouette, element overlays clipped to the alpha, particles from the silhouette, and dissolve all work from the alpha channel alone.
+3. **Weapon-only effects need two points per frame** (weapon base and tip). Getting them automatically is unproven:
+   - No shipped game or published pipeline does it for flat AI images.
+   - A probe on our own frames found that pure silhouette geometry gets the tip right about **1 time in 3**.
+   - A matching mask sheet from the image model won't line up with the frames (our sheets drift 30–80 px between draws).
+   - The most promising route is **SAM 3 "segment the sword" plus geometry, with a confidence fallback**. Measure it on about 50 frames first.
+4. **Our attack frames already have baked swing arcs and impact bursts, in random colours.** This is a core design question: should the sheet draw arcs in a fixed key colour so the game can recolour them per element, or should arcs be banned and drawn by the game?
+5. **Architecture:**
+   - One effect library composed from **6 element "materials" × ~9 shape "choreographies"**, rather than 54 hand-made effects.
+   - Four layers: behind, sprite, front, screen.
+   - Named anchors with fallbacks.
+   - Per-frame metadata from the cutter.
+   - An engine-free event stream from the sim.
+6. **Engine take:**
+   - **Godot 4** is the best fit for this effect set. It is free, and Slay the Spire 2 and Backpack Battles show the genre ships there.
+   - **Unity** has the deepest VFX tooling. Limbus, Ruina and Arknights are Unity.
+   - **PixiJS in Electron** means the least migration from our TypeScript prototype.
+   - The effect data, metadata and event stream carry over to any of them. Build those now, behind a PixiJS stage in the prototype.
 
 ---
 
 ## 1. Games list
 
-GAMES_TABLE_PLACEHOLDER
+Twenty-one games. Two web-research agents gathered most of the sources. For Slay the Spire 1, Hades, Cult of the Lamb and Hollow Knight they read the actual shipped or decompiled combat code (Hades ships readable Lua), so those numbers are hard data.
+
+| Game | Engine | Sprite tech | Runtime decoration | Where it draws the line | Sources |
+|---|---|---|---|---|---|
+| **Limbus Company** (Project Moon) | Unity [C] | **One flat still per state**: idle, move, guard, evade, hurt, a shared dead sprite. Each skill is a few drawn frames shown as short sequences [C]. Story art comes in separate drawn sets (injured, bloody, E.G.O. form) [C]. The flat "standee" sprites stand on a 3D-lit stage [O]. | Camera dollies, tracks, tilts and zooms per coin hit. Units rush together in clashes; the loser is knocked back. Each frame is held and moved by tweens (lunge, slide) rather than drawn in between. Slash and impact effects, damage numbers and shake. **Status effects show mostly as icons plus a burst when they trigger** (tremor, rupture, sinking), not as constant glows. E.G.O. skills cut to full-screen art [O/C]. The UI carries HP, shield, stagger ticks, sanity and the clash-odds label [C]. | Every pose and state is drawn art. Movement, camera, hit effects, numbers and status are runtime. **The closest match to our art set.** | [Wiki: Sinclair](https://limbuscompany.wiki.gg/wiki/LCB_Sinner_Sinclair), [Wiki: Battle](https://limbuscompany.wiki.gg/wiki/Battle), [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Limbus_Company), [Steam thread](https://steamcommunity.com/app/1973530/discussions/0/4759829624077501044) |
+| **Library of Ruina** (Project Moon) | Unity (`_Data` folder, BepInEx mods) [C] | **Paper dolls.** The official custom-appearance tool wants 8 motions (Default, Guard, Evade, Damaged, Slash, Penetrate, Hit, Move). Each is a body PNG, an optional front layer and a head. **Each motion stores a foot pivot and a head position and rotation**, which is per-frame anchor data, set by hand [C]. | "Zoom across the screen… single-frame animations" with "satisfying visual and sound effects" [V-review]. Dice clash, lunge, a slash, pierce or blunt effect, knock-back, camera zoom and pan [O]. Big pages chain many poses with their own effect prefabs. Effects are 2D sprite effects [C]. | One still per motion type, swapped and moved. All motion is tweens, camera and effects. **Like ours, except they hand-place pivot and head anchors per motion.** | [Steam: official guide thread](https://steamcommunity.com/app/1256670/discussions/0/4203492762826565021), [mod-tool guide](https://docs.google.com/presentation/d/11T9-2mE2H6u080ugyT_QL0nmNG76x2uM8899SwUBP3M/htmlpresent), [Noisy Pixel review](https://noisypixel.net/library-of-ruina-review-card-battling-visual-novel/) |
+| **Darkest Dungeon** (Red Hook) | Custom C++ [V] | Drawn in Photoshop, animated in **Spine** (2.1), with one skeleton per move [V/C]. | **Scripted zoom per attack** (`scripts/timescript`); attacker and target cut to held attack and defend poses, slide to centre, the effect and number pop, then everyone snaps back [C/O]. Modders keep the zoom only on crits "because it should be more impactful". Shared `fx` folders (blood splatter) [C]. | Poses are authored per skill. Zoom, slide, timing, effects and text are scripted at runtime. | [80.lv](https://80.lv/articles/red-hook-studios-talks-about-the-creation-of-darkest-dungeon), [Game Developer](https://www.gamedeveloper.com/audio/road-to-the-igf-red-hook-studios-i-darkest-dungeon-i-), [zoom mod thread](https://steamcommunity.com/app/262060/discussions/4/618453594749180956/) |
+| **Darkest Dungeon II** (Red Hook) | Unity [C] | **Real-time 3D** characters with textures hand-painted in DD1's brushes, plus a grit wash [V]. | "Lighting is handled with a mix of shaders and real-time lights" [V]. Camera pulls back for heavy follow-through, sparks on impact [C]. GDC 2024 talk on its **combat presentation tools**: previs-driven tools for sequencing animation and VFX, built by one programmer for many artists [V]. | Went 3D because "3D characters allow more animations, effects and presentation" [V]. Painted textures keep the 2D look. | [Game Developer](https://gamedeveloper.com/design/how-a-theme-of-a-road-trip-from-hell-would-shape-darkest-dungeon-ii), [GDC Vault](https://gdcvault.com/play/1034466/Independent-Games-Summit-Critical-Combat), [Shacknews](https://www.shacknews.com/article/126046/darkest-dungeon-2-interview-new-gameplay-features-changes-coming) |
+| **Octopath Traveler I/II** (HD-2D) | Unreal 4 [V] | Pixel-art **billboards ("flat sheets of paper") in 3D scenes** [V]. Enemies are large still images [C/O]. | **A point light fires with every battle effect** because the effects alone "didn't look good enough"; the light casts character shadows [V]. Tilt-shift, depth of field, bloom, volumetric fog, particles [C]. Enemies shake and flash when hit, Break shatters a shield, Boost adds a glow [O]. Octopath II tested how far the camera could rotate before the image broke [V]. | Sprites stay pure pixel art. Light, shadow, post effects and VFX are all runtime. **Light following the effect** is the transferable idea. | [Unreal spotlight](https://www.unrealengine.com/en-US/spotlights/octopath-traveler-s-hd-2d-art-style-and-story-make-for-a-jrpg-dream-come-true), [Unreal: OT2](https://www.unrealengine.com/en-US/developer-interviews/octopath-traveler-ii-builds-a-bigger-bolder-world-in-its-stunning-hd-2d-style), [Nintendo Everything](https://nintendoeverything.com/octopath-traveler-devs-on-character-origins-visual-style-initial-hd-rumble-plans-much-more/), [HD-2D](https://en.wikipedia.org/wiki/HD-2D) |
+| **Arknights** (Hypergryph) | Unity [C] | **Spine** chibis (3.8), front and back skeletons; 3D battle map with a perspective camera [C]. | Skill activation glow and particles plus a short portrait cut-in. Additive hit sprites. HP and skill gauges under each unit [O]. | Skeletal chibis are authored. Effects and gauges are runtime; full illustrations stay outside combat. | [Arknights-Base dump](https://github.com/kiraio-moe/Arknights-Base), [Wikipedia](https://en.wikipedia.org/wiki/Arknights) |
+| **Brown Dust 2** (Neowiz) | Unity [C] | **Spine** idles and high-budget Spine skill cutscenes [C]. | The cutscenes carry the impact, and grid combat is light. | **A warning for us.** The developers apologised for cutscenes that looked "easily generated with AI" and for clothing that changed between shots. Players punish frame-to-frame inconsistency. | [Spine viewer](https://browndust2modding.pages.dev/browndust2spineviewer), [dev notes 50](https://dotgg.gg/brown-dust-2/%F0%9F%93%8B50th-developer-notes-regarding-the-glacia-skill-cutscene/), [Glacia notice](https://dotgg.gg/brown-dust-2/📢-additional-notice-regarding-glacias-skill-cutscene/) |
+| **Live A Hero** (Lifewonders) | Unconfirmed | Bouncing chest and belly in end poses suggests mesh deformation (Spine meshes or Live2D-like) [C, weak]. | Cinematic ultimates ([compilation](https://www.youtube.com/watch?v=J66d0aHsRpU)). | Engine and tool not confirmable from any source. | [QooApp](https://news.qoo-app.com/en/post/60124) |
+| **Fire Emblem Heroes** (Intelligent Systems) | Unconfirmed (HSDArc assets) | **Four drawn illustrations per hero: Default, Attack, Special, Injured.** The torn-clothes Injured art is drawn, not a runtime effect [C]. Battle chibis look like 2D cutout puppets [O]. | The illustration slides in as a cut-in when a Special fires; tweens, flash, numbers [O]. | Drawn pose art carries the drama, **including the hurt state**, as ours does. | [Wikipedia](https://en.wikipedia.org/wiki/Fire_Emblem_Heroes), [GamePress](https://gamepress.gg/feheroes/node/611946) |
+| **Slay the Spire** (Mega Crit) | libGDX + Spine [V, decompiled] | Spine idle loops; **most monster attacks are code**: `AnimateFast/SlowAttackAction` slides the sprite along X over 0.4 s or 1.0 s. | Target stagger 20 px over 0.3 s. **An impact "stamp" per attack type** over the target for 0.6 s (12 types: blunt light/heavy, 4 slashes, smash, fire, poison, lightning, shield, none). Damage number plus 23 impact lines. **Screen shake by damage band** (under 5 / under 20 / 20+). A handful of shaders (white or red silhouette, outline, grayscale, tint). | Spine idles are baked. **All impact is runtime and the element is a stamp, not a tint of the unit.** | [decompiled source](https://github.com/Li-Binghui/MySlayTheSpire), [BaseMod wiki](https://github-wiki-see.page/m/daviscook477/BaseMod/wiki/Custom-Character-Animations) |
+| **Slay the Spire 2** (Mega Crit) | **Godot 4.5.1** ("MegaDot"), C# / .NET 9 [C/V] | Spine 4.2 via spine-godot [C]. | Combat effects are Godot scenes: damage numbers, hit sparks, slashes, fire bursts, with shaders [C]. | Same split as StS1. Moved off Unity after the 2023 fee change, more than two years in. | [PC Gamer](https://pcgamer.com/games/card-games/slay-the-spire-2-ditched-unity-for-open-source-engine-godot-after-2-years-of-development), [ModSmith setup](https://cpimhoff.github.io/Sts2-ModSmith/docs/setup/manual.html), [Sts2MobileLauncher](https://github.com/ModinMobileSTS/Sts2MobileLauncher) |
+| **Hades** (Supergiant) | In-house C++ on The Forge, Lua gameplay [V] | **Pre-rendered from 3D** (Maya, much of it mocap), painted unlit with a hand-inked line layer. It shipped 942k character frames and 32k effect frames [V]. | **Data-driven per weapon** in `CombatPresentation.lua`. **Hit stop as time scale:** a hammer hit drops the game to 10% speed after 0.04 s and eases back over 0.03 s; crits and kills add 0.04 s. **Red flash 0.03 s plus a 6 px unit shake 0.15 s** on a normal hit; gold flash 0.24 s on armour. `ShakeScreen{Distance, Duration…}` (for example 4 px, 0.3 s). Damage-number size scales with damage. Last kill: freeze, radial blur, zoom 1.25, bloom, 35% speed for 0.6 s. | Bodies and effect flipbooks are baked. **Flash, shake, time scale, blur and numbers are runtime data.** The best public reference for numbers. | [CombatPresentation.lua](https://github.com/crazytuzi/LuaFramework/blob/master/Hades/CombatPresentation.lua), [MCV](https://mcvuk.com/business-news/behind-the-art-of-hades-we-value-artistic-integrity-and-excellence-in-artistic-craft-at-supergiant-however-were-first-and-foremost-a-game-design-lead-team/), [Game Developer](https://www.gamedeveloper.com/art/learn-how-supergiant-brought-i-hades-i-hand-painted-characters-to-life), [80.lv FX](https://80.lv/articles/a-behind-the-scenes-look-at-the-effects-in-hades) |
+| **Sea of Stars** (Sabotage) | Unity with a custom render pipeline [V] | Frame-by-frame pixel art. The Kickstarter lists "dynamic lighting of sprites including normal mapping, pixel depth writing and shadow receiving" [V, via search excerpt]. | Full dynamic lighting (one engineer since 2018), day-night shadows, puddle reflections. Combat feel comes from timed hits. | Pixel art and normals are baked; all lighting is runtime. Expensive: per-frame normals and a lighting engineer. | [Press kit](https://sabotagestudio.com/presskits/sea-of-stars/), [MobileSyrup](https://mobilesyrup.com/2023/09/11/sea-of-stars-level-design-sabotage-studio-thierry-boulanger-interview/), [Nintendo Life](https://www.nintendolife.com/news/2020/03/hands_on_first_impressions_of_sea_of_stars_the_next_project_from_the_messenger_dev_sabotage) |
+| **Cult of the Lamb** (Massive Monster) | Unity URP, 2.5D sprites in 3D [V] | **Spine** (3.8); about 300 Lamb animations on one rig [C/V]. | Enemy hit: `FlashWhite()` then `FlashFillRed()`, a Spine "hurt-eyes" overlay, face the attacker, a knock-back force. `SkeletonGhost` afterimages. Native `HitStop(duration)`. Camera shake. Shader Graph sprite shaders [C/V]. | The skeleton is baked. Flashes, overlays, knock-back, hit stop, shake and light are runtime. | [Unity blog](https://unity.com/blog/games/recipe-behind-smash-hit-cult-of-the-lamb), [COTL_API](https://github.com/Khaomi/COTL_API/blob/master/COTL_API/CustomEnemy/CustomEnemyController.cs), [MM shader blog](https://massivemonster.com/blog/intro-to-2d-unity-shaders) |
+| **Battle Chasers: Nightwar** (Airship Syndicate) | Unity [V] | **Real-time 3D** characters with hand-painted textures against 2D painted battle backdrops [V]. | Side-on line-up; specifics of camera and VFX not found. | Painted look, 3D motion: the "go 3D" route, which needs rigged models. | [ComicsAlliance](https://comicsalliance.com/battle-chasers-nightwar-preview-e3/), [GamingTrend](https://gamingtrend.com/interviews/battle-chasers-nightwar-hands-on-with-joe-mad-at-e3/) |
+| **Dead Cells** (Motion Twin) | Haxe / Heaps [V] | **3D models rendered to tiny pixel frames without antialiasing; a normal map is exported with every frame** for a toon shader [V]. Pose-to-pose, with in-betweens only next to keys. | Attacks rely on VFX for "movement, impact and strength". The designer's public game-feel demo toggles blink on impact, flash, cam shake, cam bump and zoom, squash and stretch, physical reactions, slow-mo. | Pose, timing and normals are baked; light and every effect are runtime. Shows how far a free per-frame data channel (normals) can go when the pipeline makes it. | [Game Developer deep dive](https://www.gamedeveloper.com/production/art-design-deep-dive-using-a-3d-pipeline-for-2d-animation-in-i-dead-cells-i-), [deepnight/gamefeel](https://github.com/deepnight/gamefeel) |
+| **Cobalt Core** (Rocket Rat) | XNA-style C# [V] | Aseprite pixel sprites [V]. | Cannon, missile and explosion animations are "the primary source of visual excitement". **"An instant attack + thud + shake"** on a deliberately still, readable screen [V]. | A few strong effect animations and sound carry everything. | [Game Developer](https://www.gamedeveloper.com/design/how-cobalt-core-makes-movement-as-exciting-as-fighting-in-its-roguelike-deckbuilder-combat) |
+| **Backpack Battles** (PlayWithFurcifer), autobattler | **Godot** [V] | **One still image per item.** | Item activations "jump, swing, wave, squish etc depending on their type". Squash on damage taken. Red crit numbers. Particles added item by item over patches. **Players can switch off damage numbers and buff popups.** | Stills plus procedural tweens, particles and numbers. **The closest genre match, shipped on Godot.** | [itch](https://playwithfurcifer.itch.io/backpack-battles), [Steam news: animations](https://store.steampowered.com/news/app/2427700/view/1786573930650188), [squash](https://store.steampowered.com/news/app/2427700/view/5410576585166387498) |
+| **Wildfrost** (Deadpan) | Unity (prototype in GameMaker) [V] | Flat painted card art. | Moved to 3D "because we wanted cards to be able to wobble around… the 2D version doesn't feel anywhere near as nice". Cards react to attacks with impact. | Flat art plus 3D transforms. | [MCV](https://mcvuk.com/?p=224506) |
+| **Super Auto Pets** (Team Wood), autobattler | Unity [V] | Single still per pet [C]. | Tweens only (bump, shake, fly). | Proof that an autobattler can sell on stills plus tweens. | [Wikipedia](https://en.wikipedia.org/wiki/Super_Auto_Pets) |
+| **Hollow Knight** (Team Cherry), comparison | Unity [V] | Hand-drawn frames in a layered 3D scene [V]. | `SpriteFlash` drives the shader's flash amount and colour with up, hold and down times (for example 0.7 strength, 0.1 s / 0.01 s / 0.1 s). `FreezeMoment` ramps the time scale down and back (0.35 s hold on big hits). | Frames are baked; flash and freeze are runtime data. | [Unity case study](https://unity.com/case-study/hollow-knight), [decompiled SpriteFlash](https://github.com/ayushpaharia/hollow-knight-code/blob/master/Assembly-CSharp/SpriteFlash.cs) |
+
+### What the games have in common
+
+1. **Few drawn poses plus runtime motion.** Limbus, Library of Ruina, Darkest Dungeon, Slay the Spire, Backpack Battles and Super Auto Pets get their motion from lunges, slides, knock-back and snap-back tweens on held poses. **This is exactly our setup.**
+2. **The impact package is the same everywhere:**
+   - a short colour flash (0.03–0.25 s);
+   - hit stop by freezing or slowing time;
+   - a unit shake;
+   - screen shake scaled by damage;
+   - an impact stamp or flipbook at the target;
+   - a damage number sized by damage;
+   - a few particles.
+   
+   Hades, Slay the Spire, Cult of the Lamb and Hollow Knight all keep these as **per-weapon or per-attack data**.
+3. **The camera sells big moments.** Darkest Dungeon zooms per attack (or only on crits), Limbus tracks per coin, and Hades zooms and slows on the last kill.
+4. **Element is mostly an effect laid on top, not a tint of the unit.** Slay the Spire's fire, poison and lightning are stamps. Limbus's statuses are icons plus a trigger burst. Persistent glowing overlays on the body are rare and short.
+5. **States that change the body are drawn.** Limbus's injured and E.G.O. sets and FEH's Injured art are drawn, like our hurt frame. Runtime auras and glows are for short-lived things (skill bursts, buffs, Boost).
+6. **Light that follows the effect** gives flat art volume: Octopath's point light per effect, Dead Cells' and Sea of Stars' normals. We can get a cheap version with no normals (rim light, section 2).
+7. **Data for per-frame anchors exists only where a rig or a hand-made tool produces it:** Ruina's pivot and head per motion, Spine bones, Dead Cells' normal export. **None of these games derives weapon anchors from flat images automatically.** We would be doing something new, so it needs a trial (section 3).
+8. **Consistency between frames matters to players.** Brown Dust 2 was punished for inconsistent, "AI-looking" cutscenes.
 
 ---
 
@@ -141,7 +212,19 @@ Ratings are for our needs: 2D sprite shaders, particles, additive blending and g
 
 **Steam examples.**
 
-STEAM_EXAMPLES_PLACEHOLDER
+- **Godot:**
+  - Slay the Spire 2 (4.5.1, C#) and **Backpack Battles** (an autobattler).
+  - Brotato, Dome Keeper, Cassette Beasts, Halls of Torment, Buckshot Roulette, Luck be a Landlord, The Case of the Golden Idol ([showcase](https://godotengine.org/showcase/)). Several of these are Godot 3.x.
+  - Melvor Idle 2 is moving from TypeScript and HTML5 to Godot and C# ([GamingOnLinux](https://www.gamingonlinux.com/2026/10/jagex-are-now-publishing-melvor-idle-2-as-an-official-runescape-game/)).
+- **Unity 2D / 2.5D:** Limbus Company, Library of Ruina, Arknights, Brown Dust 2, Darkest Dungeon II, Cult of the Lamb, Sea of Stars, Hollow Knight ([case study](https://unity.com/case-study/hollow-knight)), Dave the Diver, Wildfrost, Super Auto Pets, Battle Chasers.
+- **Web tech in a desktop wrapper:**
+  - Vampire Survivors: Phaser plus Electron until its Unity move.
+  - CrossCode: a custom HTML5 engine on NW.js, Canvas2D ([Siliconera](https://www.siliconera.com/crosscode-developer-reflects-rpgs-six-years-evolution/)).
+  - Cookie Clicker: Electron plus Greenworks ([PCGamesN](https://www.pcgamesn.com/cookie-clicker/steam)).
+  - Melvor Idle: TypeScript on NW.js.
+  - I found no big VFX-heavy PixiJS game on Steam. The web-stack games that succeeded are light on effects or ported away.
+- **Defold** ([games](https://defold.com/games)): Craftomation 101, Fates of Ort, Void Scrappers, Bore Blasters. These are small titles.
+- **GameMaker:** Hyper Light Drifter, Katana Zero, Pizza Tower, Chicory, Loop Hero ([postmortem](https://gamedeveloper.com/design/postmortem-loop-hero)), Undertale ([SteamDB](https://steamdb.info/tech/Engine/GameMaker)). Hyper Light Drifter and Katana Zero are proof it handles stylish 2D effects.
 
 **Platform notes.**
 - **Electron vs Tauri.** Electron bundles Chromium, so WebGL behaves the same everywhere. Tauri uses the system webview; on Linux that is WebKitGTK, which Tauri's own docs warn about for WebGL-heavy apps (NVIDIA conflicts, masked GPU strings, [docs](https://v2.tauri.app/develop/debug/linux-graphics/)). For a Steam game that should run on the Deck, **choose Electron over Tauri**.
@@ -175,6 +258,15 @@ Do not author 6 × 9 = 54 effects. Author **6 element "materials" and about 9 sh
   - wind-up: a Fire aura behind the attacker, and a blade glow if the frame has base and tip, else the aura only;
   - strike: the attacker lunges and the baked arc is recoloured Fire (or a Fire swoosh is drawn);
   - impact: the Fire flipbook at the target's chest, 80 ms hit stop for both, the target flashes orange, embers spawn from the target's silhouette, and the target slides back on its hurt frame.
+
+**Starting numbers, taken from the shipped data above:**
+- **Flash:** 0.03 s for a normal hit, about 0.15–0.24 s for a block or armour hit (Hades). Hollow Knight uses 0.1 s up and 0.1 s down.
+- **Unit shake:** 6 px for 0.15 s (Hades).
+- **Hit stop:** about 0.04 s on ordinary hits (Hades' slow-down); longer, up to about 0.1 s, for heavy hits and crits.
+- **Screen shake:** three damage bands (Slay the Spire).
+- **Damage numbers:** scaled by amount (Hades).
+
+These are guides to tune in play, not targets.
 
 ### 5.2 Four layers per effect
 
@@ -221,7 +313,7 @@ The stage can go two ways:
 
 - **Godot 4 is the best all-round fit for this effect set.**
   - Free, with no fee risk.
-  - A close-genre precedent: Slay the Spire 2 moved there from Unity and shipped as a hit.
+  - Close-genre precedents: Slay the Spire 2 moved there from Unity and shipped as a hit, and Backpack Battles is a Godot autobattler built on stills and tweens.
   - It has built-in particle emission from a sprite mask, 2D particle trails, 2D HDR glow, and a simple shader language near GLSL.
   - Costs: rewriting the TypeScript sim in GDScript or C#, and a weaker text-UI story than the web's.
 - **Unity URP 2D has the most mature VFX tools.** Shuriken, VFX Graph, Shader Graph and a deep asset store. It is the closest match to Limbus, Ruina, Arknights and Darkest Dungeon II, which are all Unity. Costs: the heaviest editor and licence history, plus the same rewrite.

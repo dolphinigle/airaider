@@ -2,11 +2,11 @@
 
 > The status board: live state only, in these four sections, under 10 KB (`rec.mjs check` enforces both). **Rewrite it, never append:** what is done leaves (its record is the decision, the experiment or the commit), deferred ideas go to [future-todo.md](future-todo.md), balance feedback to [balancer-todo.md](balancer-todo.md), working rules to `AGENTS.md`. The board before the 2026-11-18 rewrite: `git show e02a51e4e:docs/NOW.md`.
 
-**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1109, E-0388 (D-1076 reserved: the manpower limit and Prestige held, awaiting the designer) (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
+**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1110, E-0391 (D-1076 reserved: the manpower limit and Prestige held, awaiting the designer) (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
 
 ## In flight
 
-- **Quest play: built for the designer's playthrough (D-1103 points 160-162; E-0387, D-1107, D-1108), on main.** In the game now: the 22 enemy types (Weak / Resist on the card), the sixteen archetypes and 29 abilities, versions, ability and starred mods, R100's generator with the derived length (HP ÷ λ, damage × λ; exact at the edge on paper, k in closed form, no per-fight solve), merc HP 50 × base WP and damage 5 × base WP, no dodge; fights easy 1 (elite, 12 s), medium 2, hard 2-3, nightmare 3; the checks (one reward check on the quest's best piece, deterrent hazards, gold-only fights, a treasure node); the counter mods (hard one T3, nightmare T3 + T4, all on every foe) and their items; T1 / T2 at +10%; `formSpread` 0; no level offsets. Pages: Quest Play v86 (https://claude.ai/artifact/9vTR4x1u9P2BFGgMpFFnka), Foe Archetypes v41 (https://claude.ai/artifact/WBVCxrsRuj9LB9Z81KsYk7), Enemy Mods v14 (https://claude.ai/artifact/PwsoTFfzSgQnbsFKBcdMxG); balance.md R93, R100, R101. The real sim with the table's squad and pack: medium and hard 12 / 12 won (about 1.5 downs), nightmare 8 / 12 (losses under Ironclad / Undying, cause not yet on paper), easy 7 / 12 (big hits in a short two-merc fight), week 1's one-merc easy 5 / 6. Presentation is not designed (point 162); no images made.
+- **Quest play: built for the designer's playthrough (D-1103 points 160-162; E-0387, D-1107, D-1108), on main.** In the game: the 22 enemy types, the archetypes and abilities, R100's generator with the derived length, the checks, the counter mods and their items (the full list: E-0387). Pages: Quest Play v86 (https://claude.ai/artifact/9vTR4x1u9P2BFGgMpFFnka), Foe Archetypes v41 (https://claude.ai/artifact/WBVCxrsRuj9LB9Z81KsYk7), Enemy Mods v14 (https://claude.ai/artifact/PwsoTFfzSgQnbsFKBcdMxG); balance.md R93, R100, R101. The real sim with the table's squad and pack: medium and hard 12 / 12 won (about 1.5 downs), nightmare 8 / 12 (losses under Ironclad / Undying, cause not yet on paper), easy 7 / 12 (big hits in a short two-merc fight), week 1's one-merc easy 5 / 6. Presentation is not designed (point 162); no images made.
 
 - **Playtest 1 of the loot rework, fixed and the paper redone** (D-1100, E-0383): one balance document, [balance.md](design/balance.md) (rules R1-R87, each with its `--check`). Known: War Room tier 2 bought in T1 gives medium cards whose boxes run 12-16%; late nightmare Skill XP 4.5-5★ at Lv 20-21 (the designer to judge in play); the week preview does not foresee the ladder's goods.
 
@@ -14,7 +14,13 @@
 
 ## Next
 
-- **The designer's order (D-1103 point 164):** (1) the designer's quest-difficulty playtest (Claude's reminder: memory `quest-difficulty-state`, E-0387, balance.md R100 / R101, section 6 points 5-9); (2) the foe sprites by Batch, after designing with the designer how a sprite looks and what the enemies are (point 159); (3) the skill checks' images; (4) presentation, last. **Also to build: the one ability / mod system (point 165, R102):** the mercs on the new abilities (each class every ability of its four archetypes' pools: Melee 13, Ranged 12, Magic 14, Spirit 15), the 5b mod pool and the passives, one name set, priced on one rule for both sides; the AI names merc abilities only.
+- **The designer's order (D-1103 point 164):**
+  1. The designer's quest-difficulty playtest. Claude's reminder: memory `quest-difficulty-state`, E-0387, balance.md R100 / R101 and section 6 points 5-9.
+  2. The foe sprites: E-0388, 22 sheets on Batch (one a type, no re-rolls; 5 types also drawn with a splash for comparison), in flight on `code/foe-sprites`.
+  3. The skill checks' images.
+  4. Presentation, last. Its effects system is researched and demoed in E-0389 (https://claude.ai/artifact/FNT6bBXKtDQQLYWU93E2VS); three questions are open for the designer.
+
+  The one ability / mod system is built (D-1109). E-0390's confirming run is weaker than E-0387 (medium 9/12, nightmare 6/12): the 2 s normal cooldown wastes a step a kill, and pricing that waste is the balance pass's job (findings.md). Claude's cleanup to do: remove `Quest.family`, so everything keys by the enemy type (point 170).
 
 - **The designer's core issues for v5 after playtest 2 (D-1102 point 1): event design next** (with forecasts and a calendar, FT-023, and Enemy at the Gates, FT-024), **then the combat's presentation as the combat work's final phase** (D-1103 point 17).
 

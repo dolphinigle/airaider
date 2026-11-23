@@ -1,0 +1,73 @@
+<section aria-labelledby="games-h">
+  <div class="eyebrow">What shipped games do</div>
+  <h2 id="games-h">Few drawn poses, the impact in code</h2>
+  <p>We studied 21 games with 2D or 2.5D sprite combat. They split the work the same way: a few strong drawn poses, with motion and impact added in code. For Slay the Spire, Hades, Cult of the Lamb and Hollow Knight the timings below come from their actual combat code. Limbus Company uses one still image per state, so our frame set is already Limbus-style art.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Game</th><th>Engine</th><th>The art</th><th>Added at runtime</th><th>What we take from it</th></tr></thead>
+    <tbody>
+      <tr><td class="k"><a href="https://limbuscompany.wiki.gg/wiki/Battle">Limbus Company</a></td><td>Unity</td><td>One flat still per state (idle, move, guard, evade, hurt), standees on a lit 3D stage</td><td>Camera moves per hit, lunges and knock-back tweens, slash and impact effects, numbers, shake. Statuses are icons plus a burst when they trigger.</td><td>The closest match to our art: motion and impact are all runtime.</td></tr>
+      <tr><td class="k"><a href="https://steamcommunity.com/app/1256670/discussions/0/4203492762826565021">Library of Ruina</a></td><td>Unity</td><td>8 still motions a character, each with a hand-set foot pivot and head point</td><td>Dashes, clashes, slash, pierce and blunt effects, knock-back, camera zoom</td><td>Like ours, but they place anchors by hand; we must get ours automatically.</td></tr>
+      <tr><td class="k"><a href="https://github.com/Li-Binghui/MySlayTheSpire">Slay the Spire</a></td><td>libGDX + Spine</td><td>Spine idle loops; attacks are code</td><td>A 0.4 or 1.0 s slide, a 20 px stagger, an impact "stamp" per attack type (fire, poison, lightning…), shake in three damage bands</td><td>The element is an effect laid over the target, not a recolour of the unit.</td></tr>
+      <tr><td class="k"><a href="https://pcgamer.com/games/card-games/slay-the-spire-2-ditched-unity-for-open-source-engine-godot-after-2-years-of-development">Slay the Spire 2</a></td><td>Godot 4.5</td><td>Spine</td><td>Effects as Godot scenes with shaders</td><td>A big hit moved from Unity to Godot.</td></tr>
+      <tr><td class="k"><a href="https://github.com/crazytuzi/LuaFramework/blob/master/Hades/CombatPresentation.lua">Hades</a></td><td>In-house</td><td>Pre-rendered frames</td><td>Per-weapon data: hit stop as slow motion (10% speed for 0.04 s), a 0.03 s red flash, a 6 px unit shake, damage-sized numbers, a zoom on the last kill</td><td>The best public numbers to start tuning from.</td></tr>
+      <tr><td class="k"><a href="https://www.gamedeveloper.com/audio/road-to-the-igf-red-hook-studios-i-darkest-dungeon-i-">Darkest Dungeon</a></td><td>Custom + Spine</td><td>Held attack and defend poses per skill</td><td>A scripted zoom, a slide to centre, the effect and number, then a snap back</td><td>Held poses plus camera feel like animation.</td></tr>
+      <tr><td class="k"><a href="https://www.unrealengine.com/en-US/spotlights/octopath-traveler-s-hd-2d-art-style-and-story-make-for-a-jrpg-dream-come-true">Octopath Traveler</a></td><td>Unreal 4</td><td>Pixel billboards in 3D scenes</td><td>A point light fires with every battle effect; bloom, depth of field</td><td>Light that follows the effect gives flat art volume.</td></tr>
+      <tr><td class="k"><a href="https://unity.com/blog/games/recipe-behind-smash-hit-cult-of-the-lamb">Cult of the Lamb</a></td><td>Unity URP</td><td>Spine</td><td>White then red flash, knock-back, afterimages, hit stop, shake, sprite shaders</td><td>The standard hit package, all data-driven.</td></tr>
+      <tr><td class="k"><a href="https://store.steampowered.com/news/app/2427700/view/1786573930650188">Backpack Battles</a></td><td>Godot</td><td>One still per item</td><td>Jumps, swings, squash, particles, crit numbers; players can switch numbers off</td><td>The closest genre (an autobattler), shipped on stills and tweens.</td></tr>
+      <tr><td class="k"><a href="https://en.wikipedia.org/wiki/Fire_Emblem_Heroes">Fire Emblem Heroes</a></td><td>In-house</td><td>Four drawn illustrations a hero, including Injured</td><td>Cut-ins, tweens, flash, numbers</td><td>States that change the body are drawn, as our hurt frame is.</td></tr>
+      <tr><td class="k"><a href="https://www.gamedeveloper.com/production/art-design-deep-dive-using-a-3d-pipeline-for-2d-animation-in-i-dead-cells-i-">Dead Cells</a></td><td>Heaps</td><td>3D rendered to pixel frames, a normal map per frame</td><td>Toon lighting, flash, shake, slow motion</td><td>A per-frame data channel pays off when the pipeline makes it for free.</td></tr>
+      <tr><td class="k"><a href="https://dotgg.gg/brown-dust-2/%F0%9F%93%8B50th-developer-notes-regarding-the-glacia-skill-cutscene/">Brown Dust 2</a></td><td>Unity</td><td>Spine cutscenes</td><td>The cutscenes carry the impact</td><td>A warning: players punished frames that looked "generated with AI" and outfits that changed between shots.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Also studied: Darkest Dungeon II, Arknights, Live A Hero, Sea of Stars, Battle Chasers, Cobalt Core, Wildfrost, Super Auto Pets, Hollow Knight. The full table with all sources is in the report (E-0389 research.md).</p>
+  <ul>
+    <li><b>The impact package is the same everywhere:</b> a short colour flash (0.03-0.25 s), hit stop by freezing or slowing time, a unit shake, screen shake by damage, an effect at the target, a damage-sized number and a few particles. The demo plays exactly this.</li>
+    <li><b>The camera sells the big moments:</b> zooms on crits and last kills. Ration it in an autobattler or the screen never rests.</li>
+    <li><b>Glowing overlays on the body are kept short:</b> a pulse on the hit, a low pulse for a status, never a permanent wash over the face.</li>
+    <li><b>No shipped game derives weapon anchors from flat images automatically.</b> Where anchors exist, a rig or a person made them.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="anch-h">
+  <div class="eyebrow">The one unproven part</div>
+  <h2 id="anch-h">Getting the weapon's two points automatically</h2>
+  <p>Everything in the demo except the blade glow and the trail runs on any frame we have today. Those two need the weapon's hilt and tip on the wind-up and attack frames. The research probed our own 180 shipped wind-up and attack frames:</p>
+  <ul>
+    <li><b>Shape alone finds the tip about 1 time in 3</b> (10 of 27 checked): fine on straight blades held clear, wrong on hammers, tassels, tails and the drawn-in swooshes.</li>
+    <li><b>A second "weapon only" sheet from the image model will not line up:</b> our sheets drift 30-80 px between draws, and the sword comes out slightly different.</li>
+    <li><b>Pose models are weak on drawn figures,</b> and wrists, the hand points we would want, are their worst joint.</li>
+    <li><b>The best bet:</b> a segmentation model asked for the weapon by name (SAM 3, "sword"), then geometry to turn its mask into two points with a confidence score. It is unmeasured on anime sprites.</li>
+  </ul>
+  <div class="callout"><p><b>The plan:</b> measure it first, on 50 frames scored against hand-placed points. In the pipeline, a frame below the confidence bar stores no points, and its effect falls back on its own: the blade glow becomes a whole-body aura in the element's colour, and the trail becomes a swoosh at the front of the attack frame. No frame is ever fixed by hand.</p></div>
+</section>
+
+<section aria-labelledby="eng-h">
+  <div class="eyebrow">For the engine choice</div>
+  <h2 id="eng-h">Every candidate can do this; they differ in effort</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>Godot 4</th><th>Unity 6 (URP 2D)</th><th>PixiJS in Electron</th></tr></thead>
+    <tbody>
+      <tr><td class="k">Sprite shaders</td><td>Easy (a GLSL-like language, a large free library)</td><td>Easy (Shader Graph; sprite-effect packs)</td><td>Easy (GLSL filters; the demo's shader is one)</td></tr>
+      <tr><td class="k">Particles</td><td>Strong: built-in emission from a sprite's pixels, built-in trails</td><td>Strongest (Shuriken, VFX Graph)</td><td>Hand-written or a small library (the demo's is 30 lines)</td></tr>
+      <tr><td class="k">Glow (2D HDR bloom)</td><td>Built in</td><td>Built in</td><td>No HDR; stylised glow only (as in the demo)</td></tr>
+      <tr><td class="k">Our code</td><td>Rewrite the TypeScript sim (GDScript or C#)</td><td>Rewrite the sim (C#)</td><td>Keeps the sim, the data and the UI as they are</td></tr>
+      <tr><td class="k">Shipped examples</td><td>Slay the Spire 2, Backpack Battles, Brotato, Dome Keeper</td><td>Limbus, Library of Ruina, Arknights, Cult of the Lamb, Hollow Knight</td><td>Vampire Survivors (then moved to Unity for performance), Cookie Clicker; no big effects-heavy one</td></tr>
+      <tr><td class="k">Fit for us</td><td><span class="pill p0">best all-round</span></td><td><span class="pill p1">deepest tools, heaviest</span></td><td><span class="pill p1">least migration</span></td></tr>
+    </tbody>
+  </table></div>
+  <p><b>Electron, not Tauri,</b> if we stay on the web stack: Tauri uses the system browser engine, which has WebGL problems on Linux and the Steam Deck.</p>
+  <div class="callout"><p><b>What carries over whatever we pick:</b> the effect recipes (element looks × ability choreographies, as data), the per-frame data the sheet cutter writes, the tuning numbers found in play, and the short GLSL shaders, which port to Godot's language or Unity's with little change. So the suggestion is to build the effects now as a PixiJS battle stage inside the React prototype, fed by the sim's events, and choose the engine later from what the stage needed and how it ran. Godot is the default if we leave the web stack; Electron with PixiJS if we stay.</p></div>
+</section>
+
+<section aria-labelledby="q-h">
+  <div class="eyebrow">For the designer</div>
+  <h2 id="q-h">Three questions</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Question</th><th>Options</th><th>Claude's pick</th></tr></thead>
+    <tbody>
+      <tr><td class="k">1. The swooshes drawn into our attack frames</td><td>(a) Ban them in the sheet prompt; the game draws every trail. (b) Ask the sheet to draw them in one fixed key colour, so the game can recolour them per element (needs a small trial).</td><td>(a): one trail system for every element, and the wide box's right half stays clean for the impact.</td></tr>
+      <tr><td class="k">2. A frame with no confident weapon points</td><td>(a) Show a whole-body aura in the element's colour instead of the blade glow. (b) Always show a weapon-only glow (needs hand fixes, or no glow at all on those frames).</td><td>(a): the aura reads well and keeps the pipeline hands-free.</td></tr>
+      <tr><td class="k">3. How much screen effect</td><td>(a) Hit stop on every hit, but screen shake, flash and zoom only for crits, kills, heavy and area hits. (b) Screen effects on every hit.</td><td>(a): an autobattler has many hits a second; the screen needs rest.</td></tr>
+    </tbody>
+  </table></div>
+</section>

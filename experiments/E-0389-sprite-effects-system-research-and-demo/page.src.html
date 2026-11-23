@@ -54,6 +54,8 @@ td.k { white-space: nowrap; font-weight: 600; }
 #anchors { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
 #anchors figure { margin: 0; background: #241b30; border: 1px solid var(--line); border-radius: 10px; padding: 8px; display: grid; gap: 6px; }
 #anchors canvas { width: 100%; height: auto; display: block; }
+#anchors figure.wide { grid-column: span 2; }
+@media (max-width: 520px) { #anchors figure.wide { grid-column: auto; } }
 #anchors figcaption { font: 600 12px/1 var(--display); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 pre { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; overflow-x: auto; font: 12.5px/1.55 var(--mono); color: #d9cfe6; }
 .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
@@ -127,11 +129,11 @@ a { color: var(--ice); }
     <thead><tr><th>Needs</th><th>Effects</th><th>How we get the data</th></tr></thead>
     <tbody>
       <tr><td class="k"><span class="pill p0">nothing</span></td><td>Hit flash, tint, outline aura, element overlays on the body, dissolve, afterimages, squash, knock-back, impact bursts at the body's centre, hit stop, shake, numbers.</td><td>The sprite's own alpha and bounding box. Works on every frame we already have, today.</td></tr>
-      <tr><td class="k"><span class="pill p1">anchors</span></td><td>Weapon glow on the blade only, the swing trail, embers off the blade, a muzzle flash, a spell leaving the hand, the exact impact point.</td><td>A few points a frame: weapon hilt and tip, the casting hand. A vision model reads them off each frame at generation time (one cheap call a sheet), stored with the sprite. The blade mask is then derived in code: the metal-coloured pixels between the two points.</td></tr>
+      <tr><td class="k"><span class="pill p1">anchors</span></td><td>Weapon glow on the blade only, the swing trail, embers off the blade, a muzzle flash, a spell leaving the hand, the exact impact point.</td><td>A few points a frame: weapon hilt and tip, the casting hand. The best automatic route is a segmentation model asked for the weapon by name, then geometry for the two points; it needs a trial (below). The blade mask is then derived in code: the metal-coloured pixels between the two points.</td></tr>
       <tr><td class="k"><span class="pill p2">masks</span></td><td>Glowing eyes, a burning cloak, a coloured gem, any part that is not a straight weapon.</td><td>A second picture a sheet: the image model redraws the same sheet with only that part in a flat colour, or a segmentation model cuts it. Possible, not needed for the core set.</td></tr>
     </tbody>
   </table></div>
-  <p>Below are the demo's merc frames with their two anchors (blue hilt, yellow tip) and the blade mask derived from them (red). These four masks drive the weapon glow in the demo. Claude placed these anchors by reading the frames; in the pipeline a vision model does it.</p>
+  <p>Below are the demo's merc frames with their two anchors (blue hilt, yellow tip) and the blade mask derived from them (red). These four masks drive the weapon glow in the demo. Claude placed these anchors by hand; getting them automatically is the one unproven step (see below).</p>
   <div id="anchors"></div>
 </section>
 
@@ -169,10 +171,10 @@ a { color: var(--ice); }
 <section aria-labelledby="art-h">
   <div class="eyebrow">What this asks of the art</div>
   <h2 id="art-h">Draw clean frames; let the game add the light</h2>
-  <div class="callout"><p>Most of our merc attack frames already have a swoosh drawn into them, and one swordsman's blade is drawn on fire. A drawn effect cannot change colour with the damage type, and it fights the runtime trail. For the real sheets: ask the image model for clean frames (no swooshes, sparks or glows), and run the anchor pass on every sheet. Both are small changes to the existing sheet prompt and pipeline.</p></div>
+  <div class="callout"><p>Most of our merc attack frames already have a swoosh drawn into them, in random colours (pink, lavender, teal), and one swordsman's blade is drawn on fire. A drawn effect cannot change colour with the damage type, and it doubles up with the runtime trail. For the real sheets: ask the image model for clean frames, or for the swoosh in one key colour (question 1 below), and let the cutter write each frame's data.</p></div>
   <ul>
-    <li><b>The prompt:</b> "no motion lines, swooshes, sparks, glows or magic effects; the weapon drawn plain" in every sheet prompt; the game draws all of them.</li>
-    <li><b>The anchor pass:</b> one vision-model call a sheet returns, for each frame, the weapon's hilt and tip, the casting hand and the head, as numbers stored beside the frames. About 1,000 sheets at a fraction of a cent each.</li>
+    <li><b>The prompt</b> (if question 1 goes to banning them): "no motion lines, swooshes, sparks, glows or magic effects; the weapon drawn plain" in every sheet prompt; the game draws all of them.</li>
+    <li><b>The cutter writes each frame's data:</b> from the alpha alone, for free, the feet, the body's centre, chest and head, the front edge, a distance field for outlines, and points to spawn particles from. After a trial, the weapon's two points from a segmentation pass, with a confidence score.</li>
     <li><b>Clean wide attack frames:</b> the attack box's empty right half is where the trail and impact play, so it stays empty.</li>
   </ul>
 </section>

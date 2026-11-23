@@ -68,7 +68,7 @@ void main(){
       float n = fbm(vec2(px.x * 0.03 + uSeed, px.y * 0.022 + uTime * 2.6));
       if (uOv < 1.5) {            // Fire: flames licking up from below, clipped to the body
         float f = smoothstep(0.42, 0.78, n + rel * 0.38);
-        base += uOvCol * f * 1.3 * uOvAmt; base = mix(base, base * vec3(1.0, 0.75, 0.55), 0.35 * uOvAmt);
+        base += uOvCol * f * 1.05 * uOvAmt; base = mix(base, base * vec3(1.0, 0.75, 0.55), 0.35 * uOvAmt);
       } else if (uOv < 2.5) {     // Frost: blue cast, pale rime and glints
         base = mix(base, base * vec3(0.55, 0.82, 1.2) + vec3(0.06, 0.16, 0.3), 0.85 * uOvAmt);
         float s = step(0.988, hash(floor(px / 3.0) + floor(uTime * 5.0)));
@@ -145,7 +145,7 @@ app.ticker.add(() => {
   if (stop > 0) stop -= real; else dt = real * state.speed;
   gt += dt;
   for (let i = waits.length - 1; i >= 0; i--) if (waits[i].t <= gt) { waits[i].res(); waits.splice(i, 1); }
-  for (let i = tweens.length - 1; i >= 0; i--) { const w = tweens[i], p = Math.min(1, (gt - w.t0) / w.dur); w.fn(p); if (p >= 1) { tweens.splice(i, 1); w.done && w.done(); } }
+  for (const w of tweens.slice()) { const p = Math.min(1, (gt - w.t0) / w.dur); w.fn(p); if (p >= 1) { tweens.splice(tweens.indexOf(w), 1); w.done && w.done(); } } // in start order: a later tween (a lasting status) wins over an earlier one (the hit)
   for (let i = parts.length - 1; i >= 0; i--) {
     const q = parts[i]; q.life += dt;
     const p = q.life / q.max;
@@ -347,7 +347,7 @@ function impact(u, e, scale = 1) {
   } else if (el === 'Fire') {
     for (let i = 0; i < 26 * scale; i++) { const a = rnd(-Math.PI, Math.PI), v = rnd(60, 340); part({ x: p.x, y: p.y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 80, grav: -120, color: [e.core, e.mid, e.edge][i % 3], s0: rnd(0.25, 0.55), s1: 0, life: rnd(400, 800), drag: 0.93 }); }
     for (let i = 0; i < 7; i++) part({ tex: P.smoke, x: p.x + rnd(-20, 20), y: p.y + rnd(-20, 20), vx: rnd(40, 120), vy: -rnd(40, 100), color: e.mid, s0: 0.4, s1: 1.1, a: 0.75, life: 500 });
-    overlay(u, e, 700, 0.6, 0);
+    overlay(u, e, 700, 0.45, 0);
   } else if (el === 'Frost') {
     for (let i = 0; i < 18 * scale; i++) { const a = rnd(-1.6, 1.6), v = rnd(200, 480); part({ tex: P.shard, x: p.x, y: p.y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, color: i % 2 ? e.mid : e.core, s0: 0.45, s1: 0.2, align: true, life: rnd(300, 520), drag: 0.9 }); }
     for (let i = 0; i < 10; i++) part({ tex: P.smoke, x: p.x + rnd(-30, 30), y: p.y + rnd(-30, 30), vy: rnd(5, 30), color: e.mid, s0: 0.3, s1: 0.8, a: 0.4, life: 900 });
@@ -526,7 +526,7 @@ const strip = document.getElementById('anchors');
 if (strip) {
   for (const k of ['idle', 'windup', 'attack', 'hurt']) {
     const fig = document.createElement('figure'), cv = document.createElement('canvas'), a = ASSETS.anch[k];
-    cv.width = a.w; cv.height = a.h; fig.appendChild(cv);
+    cv.width = a.w; cv.height = a.h; fig.appendChild(cv); if (k === 'attack') fig.className = 'wide';
     const cap = document.createElement('figcaption'); cap.textContent = k === 'windup' ? 'wind-up' : k; fig.appendChild(cap); strip.appendChild(fig);
     const im = new Image(), mk = new Image(); let n = 0;
     const go = () => {
