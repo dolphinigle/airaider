@@ -9,7 +9,8 @@ import { float, int, pick, type RngState } from '../rng';
 import { ARCHETYPE, ARCHETYPES, ENEMY_TYPE, typeSingular, type FoeAbility } from '../data';
 import { abilityCd, abilityOf, partsOf, ruleOf, type FoeRule } from './abilities';
 import type { Difficulty, Foe, FoeStarMod, FoeVersion, Quest } from '../types';
-import { last } from './edge';
+import { last, state } from './edge';
+import { steps } from './steps';
 
 /** R98: a starred mod's factor at ★ (half stars on the curve): f = 1.2 + 1.8 × ((★ − 1) ÷ 4)². */
 export const starF = (star: number): number => P.foes.starCurve[0] + P.foes.starCurve[1] * ((star - 1) / 4) ** 2;
@@ -114,12 +115,14 @@ export function dealLine(rng: RngState, q: Pick<Quest, 'difficulty' | 'level' | 
   let C = 0, Sum = 0;
   pts.forEach((p, i) => { C += HP[i]!; Sum += p.Dp * C; });
   const dRef = (k * X * lam) / slot.T, target = (dRef * B * (Z + 1)) / (2 * lam), margin = slot.last ? F.edgeMargin : 1;
+  const M = F.abilityMods, f = (x: Dealt, m: FoeStarMod['mod']): number => { const st = x.starred.find(y => y.mod === m); return st ? starF(st.star) : 1; };
+  const cds = line.map(x => abilityCd(x.ability) * (x.mods.includes('Quick') ? M.Quick!.cd! : 1) * (x.mods.includes('Heavy') ? M.Heavy!.cd! : 1) / f(x, 'Fast'));
+  const g = steps(HP, pts.map(p => (target / Sum) * p.Dp), cds, N, X, Y, slot.last ? state(N, fights, F.fightShare, P.fight.healAfterFight) : null);
   return line.map((x, i) => {
-    const dps = ((target / Sum) * pts[i]!.Dp * margin) / x.dm, M = F.abilityMods, has = (m: string): boolean => x.mods.includes(m);
-    const f = (m: FoeStarMod['mod']): number => { const st = x.starred.find(y => y.mod === m); return st ? starF(st.star) : 1; };
-    const cd = abilityCd(x.ability) * (has('Quick') ? M.Quick!.cd! : 1) * (has('Heavy') ? M.Heavy!.cd! : 1) / f('Fast');
-    const hit = Math.max(1, Math.round(dps * abilityCd(x.ability) * (has('Potent') ? M.Potent!.hit! : 1) * (has('Heavy') ? M.Heavy!.hit! : 1) * (has('Element') ? M.Element!.hit! : 1) * f('Strong')));
-    const res = f('Resistant'), hp = Math.max(1, Math.round(HP[i]! / res)), pois = x.starred.some(y => y.mod === 'Poisonous') ? F.poisonStar * (f('Poisonous') - 1) : 0;
+    const dps = ((target / Sum) * pts[i]!.Dp * g * margin) / x.dm, has = (m: string): boolean => x.mods.includes(m);
+    const cd = cds[i]!;
+    const hit = Math.max(1, Math.round(dps * abilityCd(x.ability) * (has('Potent') ? M.Potent!.hit! : 1) * (has('Heavy') ? M.Heavy!.hit! : 1) * (has('Element') ? M.Element!.hit! : 1) * f(x, 'Strong')));
+    const res = f(x, 'Resistant'), hp = Math.max(1, Math.round(HP[i]! / res)), pois = x.starred.some(y => y.mod === 'Poisonous') ? F.poisonStar * (f(x, 'Poisonous') - 1) : 0;
     return {
       id: `f${node}-${i}`, name: '', hp, maxHp: hp, hit, timer: Math.round(cd * 1000) / 1000, boss: x.ver === 'boss',
       arch: x.arch, ver: x.ver, ability: x.ability, mods: x.mods, starred: x.starred,

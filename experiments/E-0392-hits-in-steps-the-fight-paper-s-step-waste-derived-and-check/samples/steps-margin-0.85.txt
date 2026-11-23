@@ -1,0 +1,13 @@
+phase constants (s): mercs' first use 1.4 offset 0.4 | foe lead by cd {1.0: 0.05, 2.0: 0.55, 4.0: 0.577} | merc fall waste by the killer's cd {1.0: -0.065, 2.0: 0.268, 4.0: -0.041}
+edgeMargin on the last fight: 0.85
+normal fights (they should last T and deal the share s = 15%):
+  cont : length 10.00 s (T 10)  length/T 1.000  dealt / s 1.000   n 1800
+  step : length 11.26 s (T 10)  length/T 1.126  dealt / s 1.180   n 1800
+  fixed: length  9.75 s (T 10)  length/T 0.975  dealt / s 0.989   n 1800
+quests (the last fight at the edge x margin):
+  easy      Lv 1 1 fights 1 mercs: | cont won 100% downs 0.00 left 0.24 last L/T 0.90 | step won  67% downs 0.33 left 0.08 last L/T 1.02 | fixed won  99% downs 0.01 left 0.22 last L/T 0.91
+  easy      Lv 6 1 fights 2 mercs: | cont won 100% downs 0.98 left 0.35 last L/T 0.73 | step won  69% downs 1.31 left 0.12 last L/T 0.99 | fixed won  99% downs 0.93 left 0.35 last L/T 0.76
+  medium    Lv11 2 fights 3 mercs: | cont won 100% downs 1.94 left 0.25 last L/T 0.80 | step won  51% downs 2.48 left 0.08 last L/T 0.98 | fixed won  98% downs 1.70 left 0.26 last L/T 0.79
+  hard      Lv16 2 fights 3 mercs: | cont won 100% downs 1.94 left 0.25 last L/T 0.79 | step won  60% downs 2.38 left 0.09 last L/T 0.97 | fixed won  98% downs 1.78 left 0.26 last L/T 0.79
+  hard      Lv16 3 fights 3 mercs: | cont won 100% downs 2.00 left 0.21 last L/T 0.83 | step won  31% downs 2.69 left 0.04 last L/T 0.92 | fixed won  98% downs 1.94 left 0.23 last L/T 0.82
+  nightmare Lv21 3 fights 3 mercs: | cont won 100% downs 2.00 left 0.21 last L/T 0.82 | step won  32% downs 2.68 left 0.04 last L/T 0.93 | fixed won  97% downs 1.97 left 0.22 last L/T 0.82

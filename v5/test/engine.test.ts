@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, questBudget, questWp, step, wage, workW } from '../src/engine';
 import { balancedMerc, edgeLast, makeFoes } from '../src/engine/fight';
+import { stepHp } from '../src/engine/fight/steps';
 import { sameCmd } from '../src/engine/util';
 import type { GameState } from '../src/engine/types';
 import { autoPick } from '../src/cli/policy';
@@ -157,13 +158,14 @@ describe('params follow docs/design/balance.md', () => {
     expect(questBudget(s, 3, 'hard', questWp(s, 12))).toBe(Math.round((3 + 2 * q.itemWp[0]! + q.itemWp[2]!) * wp(12) * q.mult.hard! * P.base.wpToGold)); // two T1, one T3
     expect(questBudget(s, 3, 'nightmare', questWp(s, 17))).toBe(Math.round((3 + q.itemWp[0]! + q.itemWp[2]! + q.itemWp[3]!) * wp(17) * q.mult.nightmare! * P.base.wpToGold)); // one T1/T2, one T3, one T4
   });
-  it('E-0387 (R100): a one-fight quest\'s foes hold the derived budget: HP N x Y x T x leeway x roll ÷ λ, the balanced merc\'s numbers', () => {
+  it('E-0387 (R100): a one-fight quest\'s foes hold the derived budget: HP N x Y x T x leeway x roll ÷ λ less the steps\' waste, the balanced merc\'s numbers', () => {
     const s = newGame({ seed: 1 }), q = { ...s.quest.board[1]!, level: 10, size: 2 as const, difficulty: 'easy' as const, mods: [] };
     q.nodes = [{ kind: 'fight', foes: 3, boss: false, gold: 0 }];
     const foes = makeFoes(q, 0, s.rng), { Y } = balancedMerc('easy', 10), [, lam] = edgeLast(2, foes.length, 1, P.foes.fightShare, P.fight.healAfterFight);
     const hp = foes.reduce((a, f) => a + f.hp / (f.taken ?? 1), 0), B = 2 * Y * P.foes.length.easy! * (q.foeRoll ?? 1); // Resistant shows HP ÷ f
-    expect(hp).toBeGreaterThanOrEqual((B * P.foes.leeway[0]) / lam - foes.length); // whole numbers: within a point a foe
-    expect(hp).toBeLessThanOrEqual((B * P.foes.leeway[1]) / lam + foes.length);
+    const cut = stepHp(foes, 2, 2, Y, true); // E-0392 (R100 step 5): hits land in steps, so the line holds the budget less their expected waste
+    expect(hp).toBeGreaterThanOrEqual((B * P.foes.leeway[0]) / lam - cut - foes.length); // whole numbers: within a point a foe
+    expect(hp).toBeLessThanOrEqual((B * P.foes.leeway[1]) / lam - cut + foes.length);
     expect(foes.filter(f => f.ver === 'elite')).toHaveLength(1); // easy: an elite-led fight, no boss
     expect(foes.some(f => f.boss)).toBe(false);
   });

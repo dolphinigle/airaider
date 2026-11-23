@@ -3,6 +3,7 @@
 // mods, HP and injuries with the quest run, Power and the estimate. Every merc and fight is built explicitly (no auto-played weeks).
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
+import { stepHp } from '../src/engine/fight/steps';
 import { abilityCd, attackType, balancedMerc, edgeLast, estimateFight, estimateQuest, fighterView, fightMerc, makeFoes, matchups, partsOf, power, runFight, starValue, traitWants } from '../src/engine/fight';
 import { improvisedAttack, maxHp, newMerc, rollBattleSkill } from '../src/engine/roster';
 import { ARCHETYPE, CLASS_ABILITIES, DAMAGE_TYPES, ELEMENTS, ENEMY_TYPE, FOE_ABILITIES, elementType, qualityGlyph, typeLabel, type BattleSkill, type DamageType } from '../src/engine/data';
@@ -328,20 +329,20 @@ describe('combat.md: foes and battle mods', () => {
     }
   });
 
-  it('C22, E-0387 (R100): a fight\'s HP is its budget ÷ λ and its damage the plain line\'s threat (R89\'s sum) at k x λ; the boss is the card\'s', () => {
+  it('C22, E-0387 (R100): a fight\'s HP is its budget ÷ λ less the steps\' waste (E-0392) and its damage the plain line\'s threat (R89\'s sum) at k x λ; the boss is the card\'s', () => {
     const q = newGame({ seed: 9 }).quest.board[1]!;
     Object.assign(q, { size: 3, level: 8, difficulty: 'hard', mods: [], foeRoll: 1 });
     q.nodes = [{ kind: 'fight', foes: 4, boss: false, elite: true, gold: 0 }, { kind: 'fight', foes: 3, boss: true, gold: 0 }];
     const { X, Y } = balancedMerc('hard', 8), s0 = P.foes.fightShare;
     const normal = makeFoes(q, 0), B = 3 * Y * P.foes.length.normal!, eff = (f: Foe) => f.hp / (f.taken ?? 1);
-    expect(normal.reduce((a, f) => a + eff(f), 0)).toBeCloseTo(B, -1); // λ = 1 in a normal fight
+    expect(normal.reduce((a, f) => a + eff(f), 0)).toBeCloseTo(B - stepHp(normal, 3, 3, Y, false), -1); // λ = 1 in a normal fight; E-0392: less the steps' waste
     expect(normal.filter(f => f.ver === 'elite')).toHaveLength(1);
     const bossFight = makeFoes(q, 1), boss = bossFight.find(f => f.boss)!;
     expect(bossFight.filter(f => f.boss)).toHaveLength(1);
     expect(boss.name).toBe(q.bossName);
     expect(boss.starred?.[0]?.mod).toBe('Tough');
     const [k, lam] = edgeLast(3, bossFight.length, 2, s0, P.fight.healAfterFight);
-    expect(bossFight.reduce((a, f) => a + eff(f), 0)).toBeCloseTo((3 * Y * P.foes.length.boss!) / lam, -1);
+    expect(bossFight.reduce((a, f) => a + eff(f), 0)).toBeCloseTo((3 * Y * P.foes.length.boss!) / lam - stepHp(bossFight, 3, 3, Y, true), -1);
     expect(k).toBeGreaterThan(0); expect(X).toBe(P.fight.wpHp * (1 + 0.5 * 7));
   });
 
