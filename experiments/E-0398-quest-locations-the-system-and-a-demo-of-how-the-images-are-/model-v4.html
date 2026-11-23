@@ -1,0 +1,90 @@
+<section id="model">
+  <div class="sec-head"><div class="eyebrow">Version 4 · points 203-204</div><h2>The model: every concept and its links</h2></div>
+  <p>The designer asked for the links between the concepts (point 204). The diagram shows every concept and how many of each link to each. Below it are the fields that matter, then the exact dealing rules, so "a room that fits" has one meaning.</p>
+  <div class="scroll" style="padding:12px">
+<pre class="mermaid">
+erDiagram
+  ENEMY_TYPE ||--|{ LOCATION : "one per location type"
+  LOCATION_TYPE ||--|{ LOCATION : "one per enemy type"
+  ENEMY_TYPE ||--|| LAIR : "has one"
+  LOCATION_TYPE ||--|{ ROOM_SEED : "has 8"
+  ROOM_SEED }o--|{ ROOM_TAG : "carries 1-3"
+  LOCATION ||--|{ ROOM : "has 10: 8 road, 2 lair"
+  ROOM }o--o| ROOM_SEED : "a road room is drawn from"
+  ROOM }o--o| LAIR : "a lair room is drawn from"
+  QUEST }o--|| LOCATION : "happens at"
+  QUEST ||--|{ QUEST_NODE : "has, in route order"
+  QUEST_NODE }o--|| ROOM : "plays in"
+  QUEST_NODE ||--o| CURIO : "a check node has one"
+  CURIO_ROLE ||--|{ CURIO : "groups"
+  CURIO }o--o{ ROOM_TAG : "suits"
+  CURIO }o--o{ LOCATION_TYPE : "leans 0-3 on each"
+  CURIO }o--o{ ENEMY_TYPE : "leans 0-3 on a few"
+  QUEST_NODE {
+    string kind "fight, check or treasure"
+    string effect "check: the prize or the hazard's cost (engine)"
+    string skill "check: from the curio's skills (engine)"
+  }
+  CURIO {
+    string name "Prisoner in a cell, Spike trap"
+    string role "a prize kind, or hazard"
+    list skills "the skills that can solve it"
+    string form "standing or ground"
+    list suits "room tags"
+    map lean "per location type, and a few enemy types"
+  }
+  ROOM {
+    string role "road or lair"
+    list tags "from its seed"
+    file image "keyed sky, light points"
+  }
+</pre>
+  </div>
+  <ul class="rules">
+    <li class="pro"><b>Many curios, each with leans, rather than a few shared ones</b> (the designer's second option). This is the enemy design's pattern: a curio leans on each location type from 0 to 3, as an enemy type leans on archetypes, and on a few enemy types where it is theirs. It differs in one way: <b>0 is allowed</b>, meaning never there. Every LOCATION is drawn, so its weights start at 1; a curio is one picture that fits any room, so it can be limited. The prisoner in a cell leans 3 on Stronghold, 2 on Sanctum, 1 on Settlement and Caves, and 0 elsewhere; it leans 2 on Vampires, Soldiers and Inquisitors.</li>
+    <li class="pro"><b>The curio's "type" is its role</b>, and the engine already has the roles: one per prize kind (gold, box, recruit, captive, material, library, heal, shrine, goods) and one for hazards. No other grouping is needed. About 8 curios a role gives about 100, each one picture (plus its open or broken state), about $1-2 on Batch. Today's 24 check places are the first of them. Step 2 writes the full list.</li>
+    <li class="pro"><b>The curio and the effect:</b> the <b>quest node owns the effect</b>, dealt by the engine as today: a reward check guards its prize, a hazard costs on a fail, and on hard and nightmare one may end the quest. The <b>curio owns the look and the skills</b>: what stands in the room, which skills can solve it (as a check place's skills do today), its pass and fail states, and where it appears.</li>
+    <li class="pro"><b>A trap is a curio:</b> the Spike trap has the hazard role and the skills Roguery, Crafting and Athletics. It is a ground curio that suits the hall, corridor and cave tags. It leans 3 on Ruins and Sanctum, 2 on Stronghold and Caves, 1 elsewhere. On a fail the spikes spring, and the cost is the quest node's, the same as for any hazard.</li>
+    <li class="pro"><b>One coupling to mechanics, guarded:</b> the location type weights which reward curio comes up, so it shifts which skills a reward check can ask for. A code check keeps it fair: in every location type, every skill has at least one reward curio and one hazard curio with a lean above 0, today's "no skill starved" rule taken per type.</li>
+  </ul>
+  <h3>The dealing rules, in order</h3>
+  <div class="flow" aria-label="The dealing rules">1  ENGINE, as today: the enemy type, the quest nodes, the prize, and each check's kind (reward or hazard).
+2  LOCATION TYPE: drawn by the enemy type's leans (section 3). The LOCATION is that pair.
+3  CURIOS, one per check node, in route order. A curio's weight = its lean on the location type
+   × its lean on the enemy type (1 when it names none).
+     reward check: the curios of the prize's role with weight > 0
+                   → today's skill filter (the ones holding a skill the squad answers best)
+                   → one by weight → the check's skill from the curio's skills (as today)
+     hazard check: the skill from today's lean (unchanged) → the hazard curios holding that skill,
+                   weight > 0, not used yet in this quest → one by weight
+     none at all : drop the weights (any curio of that role and skill); the coverage check keeps this rare
+4  ROOMS:
+     the lair  : one of the LOCATION's two lair rooms at random → the boss fight, then the treasure
+     checks    : in route order. "Unused" = a road room of this LOCATION not yet given to a node of this quest.
+                 "Fits"   = the room's seed shares at least one tag with the curio's suits list.
+                 → a random unused room that fits; if none, a random unused road room.
+                 A curio with no suits list takes any unused road room.
+     fights    : random unused road rooms.
+   Always enough: at most five road nodes (nightmare), eight road rooms.
+
+Example: Vampires in a Stronghold, the prize a recruit
+   → the recruit curios there: Prisoner in a cell (3 × 2 = 6), Stranger in need (1), ...  → Prisoner in a cell
+   → it suits [cells]; the Stronghold seed "dungeon cells" carries [cells, indoor, stone] → that room
+   → the squad walks into the dungeon, the checker picks the lock (Roguery), and the prisoner joins.</div>
+  <h3>Room tags and sample curios <span class="tag pro">Claude's draft</span></h3>
+  <p><b>Room tags</b> (each seed carries 1-3): water, crossing, cells, hall, shrine, camp, road, gate, cave, ruin, fire, high, market, grave, library. For example: a boardwalk [water, crossing]; dungeon cells [cells, indoor]; a temple nave [hall, shrine]; a gorge [crossing, high]; a churchyard [grave, shrine].</p>
+  <div class="scroll"><table><thead><tr><th>Curio</th><th>Role</th><th>Skills</th><th>Form</th><th>Suits</th><th>Leans (location; enemy)</th></tr></thead><tbody>
+    <tr><td>Prisoner in a cell</td><td>recruit</td><td>Roguery, Smithing, Negotiation</td><td>standing</td><td>cells</td><td>St 3, Sa 2, Se 1, Ca 1, else 0; Vampires, Soldiers, Inquisitors 2</td></tr>
+    <tr><td>Stranger in need</td><td>recruit</td><td>Doctor, Cooking, Negotiation</td><td>standing</td><td>any</td><td>1 everywhere</td></tr>
+    <tr><td>Shipwreck survivor</td><td>recruit</td><td>Athletics, Doctor, Survival</td><td>standing</td><td>water</td><td>Wa 3, Sw 1, else 0</td></tr>
+    <tr><td>Web-wrapped traveller</td><td>recruit</td><td>Athletics, Doctor, Alchemy</td><td>standing</td><td>any</td><td>1 everywhere; Insects 3, every other enemy 0</td></tr>
+    <tr><td>Strongbox</td><td>gold</td><td>Roguery, Smithing, Athletics</td><td>standing</td><td>hall, camp</td><td>1 everywhere</td></tr>
+    <tr><td>Buried cache</td><td>gold</td><td>Survival, Mining, Nature</td><td>ground</td><td>grave, ruin, road</td><td>outdoor types 2, Caves 1, St 0, Sa 0</td></tr>
+    <tr><td>Spike trap</td><td>hazard</td><td>Roguery, Crafting, Athletics</td><td>ground</td><td>hall, cave</td><td>Ru 3, Sa 3, St 2, Ca 2, else 1</td></tr>
+    <tr><td>Rope bridge</td><td>hazard</td><td>Athletics, Crafting, Survival</td><td>ground</td><td>crossing, high</td><td>Mo 3, Fo 2, Ca 2, Wa 1, else 0</td></tr>
+    <tr><td>Sucking bog</td><td>hazard</td><td>Nature, Survival, Animal Handling</td><td>ground</td><td>water</td><td>Sw 3, Fo 1, Wa 1, else 0</td></tr>
+    <tr><td>Checkpoint</td><td>hazard</td><td>Negotiation, Intimidation, Roguery</td><td>standing</td><td>gate, road</td><td>Se 3, St 3, Pl 2, else 1</td></tr>
+    <tr><td>Sealed door</td><td>hazard</td><td>Lore, Smithing, Artistry</td><td>standing</td><td>hall, cells, cave</td><td>Sa 3, St 2, Ru 2, Ca 1, else 0</td></tr>
+  </tbody></table></div>
+  <p class="note">Columns as in section 3: Fo Forest, Sw Swamp, Mo Mountains, Pl Plains, Wa Waterside, Ws Wastes, Ru Ruins, Ca Caves, Se Settlement, St Stronghold, Sa Sanctum.</p>
+</section>

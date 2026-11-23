@@ -86,28 +86,122 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
 
 <div class="wrap">
 <header>
-  <div class="eyebrow">Airaider · design · D-1103 points 182, 192, 199-203 · E-0398</div>
+  <div class="eyebrow">Airaider · design · D-1103 points 182, 192, 199-204 · E-0398</div>
   <h1>Quest Locations</h1>
-  <p class="lede">Where a quest happens and what you watch while it plays. The system, version 3, after the designer's rulings on version 2 (point 203): eleven wide location types, a LOCATION for every pair with an enemy type, rooms walked through one by one, and how a quest's nodes (fights, checks, the treasure) map onto rooms. In the form of the enemy design (Foe Archetypes).</p>
+  <p class="lede">Where a quest happens and what you watch while it plays. The system, version 4: the model with its links (point 204), on top of version 3 (point 203): eight wide location types, a LOCATION for every pair with an enemy type, rooms walked through one by one, and how a quest's nodes (fights, checks, the treasure) map onto rooms. In the form of the enemy design (Foe Archetypes).</p>
   <div class="legend"><span class="tag dec">decided</span> the designer's ruling <span class="tag pro">Claude</span> Claude's proposal <span class="tag open">open</span> for the designer</div>
   <nav>
-    <a href="#concepts">1 · The concepts</a><a href="#v3">What changed in version 3</a><a href="#types">2 · The eleven location types</a><a href="#lean">3 · Enemy types weight them</a>
+    <a href="#concepts">1 · The concepts</a><a href="#model"><b>The model (version 4)</b></a><a href="#v3">What changed in version 3</a><a href="#types">2 · The eight location types</a><a href="#lean">3 · Enemy types weight them</a>
     <a href="#locs">4 · A LOCATION and its rooms</a><a href="#nodes">5 · Quest nodes, rooms and curios</a><a href="#light">6 · Hour, weather, particles</a>
     <a href="#import">7 · Making a room</a><a href="#count">8 · Count and cost</a><a href="#games">9 · What other games do</a><a href="#ask">10 · For the designer</a>
     <a href="#demo">Appendix · round 1</a>
   </nav>
 </header>
 
+<section id="model">
+  <div class="sec-head"><div class="eyebrow">Version 4 · points 203-204</div><h2>The model: every concept and its links</h2></div>
+  <p>The designer asked for the links between the concepts (point 204). The diagram shows every concept and how many of each link to each. Below it are the fields that matter, then the exact dealing rules, so "a room that fits" has one meaning.</p>
+  <div class="scroll" style="padding:12px">
+<pre class="mermaid">
+erDiagram
+  ENEMY_TYPE ||--|{ LOCATION : "one per location type"
+  LOCATION_TYPE ||--|{ LOCATION : "one per enemy type"
+  ENEMY_TYPE ||--|| LAIR : "has one"
+  LOCATION_TYPE ||--|{ ROOM_SEED : "has 8"
+  ROOM_SEED }o--|{ ROOM_TAG : "carries 1-3"
+  LOCATION ||--|{ ROOM : "has 10: 8 road, 2 lair"
+  ROOM }o--o| ROOM_SEED : "a road room is drawn from"
+  ROOM }o--o| LAIR : "a lair room is drawn from"
+  QUEST }o--|| LOCATION : "happens at"
+  QUEST ||--|{ QUEST_NODE : "has, in route order"
+  QUEST_NODE }o--|| ROOM : "plays in"
+  QUEST_NODE ||--o| CURIO : "a check node has one"
+  CURIO_ROLE ||--|{ CURIO : "groups"
+  CURIO }o--o{ ROOM_TAG : "suits"
+  CURIO }o--o{ LOCATION_TYPE : "leans 0-3 on each"
+  CURIO }o--o{ ENEMY_TYPE : "leans 0-3 on a few"
+  QUEST_NODE {
+    string kind "fight, check or treasure"
+    string effect "check: the prize or the hazard's cost (engine)"
+    string skill "check: from the curio's skills (engine)"
+  }
+  CURIO {
+    string name "Prisoner in a cell, Spike trap"
+    string role "a prize kind, or hazard"
+    list skills "the skills that can solve it"
+    string form "standing or ground"
+    list suits "room tags"
+    map lean "per location type, and a few enemy types"
+  }
+  ROOM {
+    string role "road or lair"
+    list tags "from its seed"
+    file image "keyed sky, light points"
+  }
+</pre>
+  </div>
+  <ul class="rules">
+    <li class="dec"><b>Eight location types</b> (point 205): Plains is removed (its farms and roads go to Settlement, its battlefield to Ruins); Forest, Swamp and jungle become Wilderness; Mountains take in Caves. 22 × 8 = 176 LOCATIONS.</li>
+    <li class="pro"><b>Many curios, each with leans, rather than a few shared ones</b> (the designer's second option). This is the enemy design's pattern: a curio leans on each location type from 0 to 3, as an enemy type leans on archetypes, and on a few enemy types where it is theirs. It differs in one way: <b>0 is allowed</b>, meaning never there. Every LOCATION is drawn, so its weights start at 1; a curio is one picture that fits any room, so it can be limited. The prisoner in a cell leans 3 on Stronghold, 2 on Sanctum, 1 on Settlement and Mountains, and 0 elsewhere; it leans 2 on Vampires, Soldiers and Inquisitors.</li>
+    <li class="pro"><b>The curio's "type" is its role</b>, and the engine already has the roles: one per prize kind (gold, box, recruit, captive, material, library, heal, shrine, goods) and one for hazards. No other grouping is needed. About 8 curios a role gives about 100, each one picture (plus its open or broken state), about $1-2 on Batch. Today's 24 check places are the first of them. Step 2 writes the full list.</li>
+    <li class="pro"><b>The curio and the effect:</b> the <b>quest node owns the effect</b>, dealt by the engine as today: a reward check guards its prize, a hazard costs on a fail, and on hard and nightmare one may end the quest. The <b>curio owns the look and the skills</b>: what stands in the room, which skills can solve it (as a check place's skills do today), its pass and fail states, and where it appears.</li>
+    <li class="pro"><b>A trap is a curio:</b> the Spike trap has the hazard role and the skills Roguery, Crafting and Athletics. It is a ground curio that suits the hall, corridor and cave tags. It leans 3 on Ruins and Sanctum, 2 on Stronghold and Mountains, 1 elsewhere. On a fail the spikes spring, and the cost is the quest node's, the same as for any hazard.</li>
+    <li class="pro"><b>One coupling to mechanics, guarded:</b> the location type weights which reward curio comes up, so it shifts which skills a reward check can ask for. A code check keeps it fair: in every location type, every skill has at least one reward curio and one hazard curio with a lean above 0, today's "no skill starved" rule taken per type.</li>
+  </ul>
+  <h3>The dealing rules, in order</h3>
+  <div class="flow" aria-label="The dealing rules">1  ENGINE, as today: the enemy type, the quest nodes, the prize, and each check's kind (reward or hazard).
+2  LOCATION TYPE: drawn by the enemy type's leans (section 3). The LOCATION is that pair.
+3  CURIOS, one per check node, in route order. A curio's weight = its lean on the location type
+   × its lean on the enemy type (1 when it names none).
+     reward check: the curios of the prize's role with weight > 0
+                   → today's skill filter (the ones holding a skill the squad answers best)
+                   → one by weight → the check's skill from the curio's skills (as today)
+     hazard check: the skill from today's lean (unchanged) → the hazard curios holding that skill,
+                   weight > 0, not used yet in this quest → one by weight
+     none at all : drop the weights (any curio of that role and skill); the coverage check keeps this rare
+4  ROOMS:
+     the lair  : one of the LOCATION's two lair rooms at random → the boss fight, then the treasure
+     checks    : in route order. "Unused" = a road room of this LOCATION not yet given to a node of this quest.
+                 "Fits"   = the room's seed shares at least one tag with the curio's suits list.
+                 → a random unused room that fits; if none, a random unused road room.
+                 A curio with no suits list takes any unused road room.
+     fights    : random unused road rooms.
+   Always enough: at most five road nodes (nightmare), eight road rooms.
+
+Example: Vampires in a Stronghold, the prize a recruit
+   → the recruit curios there: Prisoner in a cell (3 × 2 = 6), Stranger in need (1), ...  → Prisoner in a cell
+   → it suits [cells]; the Stronghold seed "dungeon cells" carries [cells, indoor, stone] → that room
+   → the squad walks into the dungeon, the checker picks the lock (Roguery), and the prisoner joins.</div>
+  <h3>Room tags and sample curios <span class="tag pro">Claude's draft</span></h3>
+  <p><b>Room tags</b> (each seed carries 1-3): water, crossing, cells, hall, shrine, camp, road, gate, cave, ruin, fire, high, market, grave, library. For example: dungeon cells [cells, indoor]; a temple nave [hall, shrine]; a gorge [crossing, high]; a swamp boardwalk [water, crossing]; a churchyard [grave, shrine].</p>
+  <div class="scroll"><table><thead><tr><th>Curio</th><th>Role</th><th>Skills</th><th>Form</th><th>Suits</th><th>Leans (location; enemy)</th></tr></thead><tbody>
+    <tr><td>Prisoner in a cell</td><td>recruit</td><td>Roguery, Smithing, Negotiation</td><td>standing</td><td>cells</td><td>St 3, Sa 2, Se 1, Mo 1, else 0; Vampires, Soldiers, Inquisitors 2</td></tr>
+    <tr><td>Stranger in need</td><td>recruit</td><td>Doctor, Cooking, Negotiation</td><td>standing</td><td>any</td><td>1 everywhere</td></tr>
+    <tr><td>Shipwreck survivor</td><td>recruit</td><td>Athletics, Doctor, Survival</td><td>standing</td><td>water</td><td>Wa 3, Wi 1, else 0</td></tr>
+    <tr><td>Web-wrapped traveller</td><td>recruit</td><td>Athletics, Doctor, Alchemy</td><td>standing</td><td>any</td><td>1 everywhere; Insects 3, every other enemy 0</td></tr>
+    <tr><td>Strongbox</td><td>gold</td><td>Roguery, Smithing, Athletics</td><td>standing</td><td>hall, camp</td><td>1 everywhere</td></tr>
+    <tr><td>Buried cache</td><td>gold</td><td>Survival, Mining, Nature</td><td>ground</td><td>grave, ruin, road</td><td>Wi, Mo, Wa, Ws, Ru 2, Se 1, St 0, Sa 0</td></tr>
+    <tr><td>Spike trap</td><td>hazard</td><td>Roguery, Crafting, Athletics</td><td>ground</td><td>hall, cave</td><td>Ru 3, Sa 3, St 2, Mo 2, else 1</td></tr>
+    <tr><td>Rope bridge</td><td>hazard</td><td>Athletics, Crafting, Survival</td><td>ground</td><td>crossing, high</td><td>Mo 3, Wi 2, Wa 1, else 0</td></tr>
+    <tr><td>Sucking bog</td><td>hazard</td><td>Nature, Survival, Animal Handling</td><td>ground</td><td>water</td><td>Wi 3, Wa 1, else 0</td></tr>
+    <tr><td>Checkpoint</td><td>hazard</td><td>Negotiation, Intimidation, Roguery</td><td>standing</td><td>gate, road</td><td>Se 3, St 3, else 1</td></tr>
+    <tr><td>Sealed door</td><td>hazard</td><td>Lore, Smithing, Artistry</td><td>standing</td><td>hall, cells, cave</td><td>Sa 3, St 2, Ru 2, Mo 1, else 0</td></tr>
+  </tbody></table></div>
+  <p class="note">Columns as in section 3: Wi Wilderness, Mo Mountains, Wa Waterside, Ws Wastes, Ru Ruins, Se Settlement, St Stronghold, Sa Sanctum.</p>
+</section>
+
 <section id="v3">
   <div class="sec-head"><div class="eyebrow">Version 3 · point 203</div><h2>What changed, and the answers to the designer's questions</h2></div>
   <ul class="rules">
     <li class="dec"><b>The concepts stand:</b> Location Type, Location, Room, and Quest Node (renamed from Node).</li>
     <li class="pro"><b>The "thing" is now a curio</b>, the designer's own word: the object or person a check quest node puts in its room (a Strongbox, a Stranger in need, the Sucking bog's mud). <b>The quest node has the curio:</b> a check node has exactly one curio, dealt as its check place is dealt today (the prize's kind picks a reward curio, the skill picks a hazard curio). A curio has no node of its own and never appears without one.</li>
+    <li class="dec"><b>"Curio" is the name</b> (point 204).</li>
     <li class="dec"><b>Curios only for checks and loot,</b> never as decoration, since they could clash with the rooms (point 203).</li>
     <li class="pro"><b>Factions: after v5, with relationships</b> (FT-006 beside FT-007). They need not touch the location art: a faction shows as its banners or marks drawn on a room by code, or through the faction-like enemy types (Soldiers, Inquisitors, Cultists, Bandits). So nothing here is blocked by waiting, and the room prompts keep named heraldry out.</li>
-    <li class="pro"><b>Buildings:</b> a camp or a castle is the enemy's, not a location type. Bandits in the Forest <i>is</i> the bandit camp in the woods. Every enemy type has a <b>lair</b> (the Vampires' castle, the Greenskins' war camp, the Insects' hive), and a LOCATION's two lair rooms show that lair built into its type: a vampire castle in the woods, on the cliffs, above the village (section 3). On top, the list gains <b>Stronghold</b> (castles, forts, keeps, towers), which Settlement and Sanctum did not cover: eleven types, four of them built (Ruins, Settlement, Stronghold, Sanctum).</li>
+    <li class="dec"><b>Stronghold is added</b> (point 204).</li>
+    <li class="pro"><b>Buildings:</b> a camp or a castle is the enemy's, not a location type. Bandits in the Wilderness <i>is</i> the bandit camp in the woods. Every enemy type has a <b>lair</b> (the Vampires' castle, the Greenskins' war camp, the Insects' hive), and a LOCATION's two lair rooms show that lair built into its type: a vampire castle in the woods, on the cliffs, above the village (section 3). On top, the list gains <b>Stronghold</b> (castles, forts, keeps, towers), which Settlement and Sanctum did not cover. Four of the eight types are built (Ruins, Settlement, Stronghold, Sanctum).</li>
     <li class="pro"><b>Rooms never change what a quest node is,</b> since the engine deals the nodes and that stays presentation-free. But a node may <b>pick a room that fits</b>: a curio names the room seeds it suits. A prisoner to free (a recruit) suits the Stronghold's dungeon cells, and the Sucking bog suits a boardwalk. If the LOCATION has an unused fitting room, the node takes it; otherwise any room (section 5).</li>
-    <li class="dec"><b>Rooms are drawn without a reference image</b> at this stage (text only, about $12 for the set), and no one inspects them one by one (point 203; now an AGENTS.md rule).</li>
+    <li class="dec"><b>Rooms are drawn without a reference image</b> at this stage (text only, about $10 for the set), and no one inspects them one by one (point 203; now an AGENTS.md rule).</li>
     <li class="dec"><b>A little foreground, later:</b> a thin silhouette at the screen's edges (a candle for the vampire castle, branches in the forest), never over the walking ground and never disruptive (point 203).</li>
   </ul>
 </section>
@@ -116,8 +210,8 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
   <div class="sec-head"><div class="eyebrow">1</div><h2>The concepts: a quest walks its nodes, one room each, through one LOCATION</h2></div>
   <p>Six words carry the system (point 203 agreed the first four). All of it is presentation, like the foe archetypes: no location, room or weather changes a number in a fight or a check.</p>
   <div class="concepts">
-    <div class="concept"><h3>Location type <span class="tag dec">decided</span></h3><p>A wide kind of place: Forest, Waterside, Stronghold. Eleven of them (Claude's list), each wide enough that every enemy type has a sensible version of it (point 201). A row in one data table: its eight rooms, its place names, its weather and its particles.</p></div>
-    <div class="concept"><h3>LOCATION <span class="tag dec">decided</span></h3><p>One (location type, enemy type) pair, drawn as its own art (points 182, 201): "Vampires in a Settlement". 22 × 11 = 242. A quest happens at one LOCATION, named from its type's list or by the card call.</p></div>
+    <div class="concept"><h3>Location type <span class="tag dec">decided</span></h3><p>A wide kind of place: Wilderness, Waterside, Stronghold. Eight of them (points 204-205), each wide enough that every enemy type has a sensible version of it (point 201). A row in one data table: its eight rooms, its place names, its weather and its particles.</p></div>
+    <div class="concept"><h3>LOCATION <span class="tag dec">decided</span></h3><p>One (location type, enemy type) pair, drawn as its own art (points 182, 201): "Vampires in a Settlement". 22 × 8 = 176. A quest happens at one LOCATION, named from its type's list or by the card call.</p></div>
     <div class="concept"><h3>Room <span class="tag dec">decided</span></h3><p>One screen of a LOCATION (point 201). Ten a LOCATION: one for each of its type's eight room seeds, plus two lairs. Any room may be outdoors or indoors: the Settlement's street is open sky, its tavern hall has windows.</p></div>
     <div class="concept"><h3>Quest node <span class="tag dec">decided</span></h3><p>The engine's steps of a quest: a fight, a check or the treasure. <b>One node plays in one room.</b> The squad walks in from the left, the node happens, and they walk off the right (section 5).</p></div>
     <div class="concept"><h3>Curio <span class="tag pro">Claude</span></h3><p>What a check quest node has and brings into its room: the Strongbox, the Stranger in need, the Sucking bog. Drawn once per curio on magenta, so it fits any room of any LOCATION. Step 2 designs each one.</p></div>
@@ -136,10 +230,10 @@ room:   the village  the market street  the tavern    └──── the lair: 
 </section>
 
 <section id="types">
-  <div class="sec-head"><div class="eyebrow">2</div><h2>The eleven location types <span class="tag pro">Claude's draft</span></h2></div>
+  <div class="sec-head"><div class="eyebrow">2</div><h2>The eight location types <span class="tag dec">the designer's merge</span></h2></div>
   <ul class="rules">
     <li class="dec"><b>Cover as wide as possible</b>, like the enemy types (point 201). Round 1's twelve were too narrow: a Castle keep is one building, so a keep full of spiders reads oddly.</li>
-    <li class="pro"><b>The test for the list:</b> every one of the 22 enemy types has a sensible version of every location type, because every pair is drawn. So a type is a whole family of places: Waterside is rivers, lakes, beaches and docks; Settlement is villages, towns and ports, lived in or overrun; Stronghold is castles, forts, keeps and towers.</li>
+    <li class="pro"><b>The test for the list:</b> every one of the 22 enemy types has a sensible version of every location type, because every pair is drawn. So a type is a whole family of places: Waterside is rivers, lakes, beaches and docks; Settlement is villages, towns, farms and ports, lived in or overrun; Stronghold is castles, forts, keeps and towers.</li>
     <li class="pro"><b>Eight room seeds a type</b> span its family, so the rooms of one LOCATION differ: a river ford, a lake shore, a wrecked ship. Seeds marked <i>in</i> are indoor rooms, with windows or openings where the sky shows.</li>
   </ul>
   <div class="scroll"><table id="types-table"><thead><tr><th>Type</th><th>The family</th><th>The eight room seeds</th><th>Place names</th><th>Weather</th><th>Particles</th></tr></thead><tbody></tbody></table></div>
@@ -147,16 +241,16 @@ room:   the village  the market street  the tavern    └──── the lair: 
 
 <section id="lean">
   <div class="sec-head"><div class="eyebrow">3</div><h2>Enemy types weight the location types <span class="tag pro">Claude's leanings</span></h2></div>
-  <p>As each enemy type weights the sixteen foe archetypes, it weights the eleven location types from 1 (rare) to 3 (its home). A quest's location type is drawn by these weights. Every weight is at least 1, because every pair is drawn. Unknown is 1 everywhere. The signs are what the type leaves on a place: they go into every room prompt of its LOCATIONS. The lair is the type's home, built into whichever location type it is in: its LOCATIONS' two lair rooms.</p>
+  <p>As each enemy type weights the sixteen foe archetypes, it weights the eight location types from 1 (rare) to 3 (its home). A quest's location type is drawn by these weights. Every weight is at least 1, because every pair is drawn. Unknown is 1 everywhere. The signs are what the type leaves on a place: they go into every room prompt of its LOCATIONS. The lair is the type's home, built into whichever location type it is in: its LOCATIONS' two lair rooms.</p>
   <div class="scroll"><table class="lean" id="lean-table"><thead></thead><tbody></tbody></table></div>
-  <p>Each of the 242 LOCATIONS gets one line saying how this enemy holds this kind of place. Claude writes them once, and the designer reviews samples. The odd pairs are where the line matters most:</p>
+  <p>Each of the 176 LOCATIONS gets one line saying how this enemy holds this kind of place. Claude writes them once, and the designer reviews samples. The odd pairs are where the line matters most:</p>
   <div class="scroll"><table><thead><tr><th>LOCATION</th><th>Its line (Claude's samples)</th></tr></thead><tbody>
     <tr><td>Insects in a Settlement</td><td>a village the hive has taken: webs strung between the houses, egg sacs in the doorways, husks in the well</td></tr>
     <tr><td>Mermen in the Wastes</td><td>the last water of a dead oasis, held by sea folk come up the dry riverbed: nets on dead palms, shell totems in the salt</td></tr>
-    <tr><td>Vampires on the Plains</td><td>a lord's manor among the fields: black banners on the barns, the farmhands pale and gone</td></tr>
-    <tr><td>Constructs in a Swamp</td><td>rusting war machines sunk in the bog, steam rising through the reeds, brass gears in the mud</td></tr>
+    <tr><td>Vampires in the Wilderness</td><td>a lord's hunting lodge deep in the black woods: black banners in the trees, the woodsmen pale and gone</td></tr>
+    <tr><td>Constructs in the Wilderness</td><td>rusting war machines sunk in the bog, steam rising through the reeds, brass gears in the mud</td></tr>
     <tr><td>Dragons in a Settlement</td><td>a burned town where a drake roosts on the bell tower, kobold huts in the rubble, scorched gold in the gutters</td></tr>
-    <tr><td>Spirits in the Caves</td><td>a sacred grotto of glowing wisps, ancestor totems carved into the stone, offerings at an underground spring</td></tr>
+    <tr><td>Spirits in the Mountains</td><td>a sacred grotto of glowing wisps, ancestor totems carved into the stone, offerings at an underground spring</td></tr>
   </tbody></table></div>
 </section>
 
@@ -181,7 +275,7 @@ room:   the village  the market street  the tavern    └──── the lair: 
     </div>
     <p class="note" id="measure2"></p>
   </div>
-  <p class="note">The demo's two LOCATIONS were drawn before the wide list: the Castle is the Settlement family's fort rooms. Indoor rooms now shift a little with the hour (point 202). Background particles (candles, embers) come with the next images, once their light points are read (section 7).</p>
+  <p class="note">The demo's two LOCATIONS were drawn before the list: its forest is Wilderness rooms, its castle a Stronghold. Indoor rooms now shift a little with the hour (point 202). Background particles (candles, embers) come with the next images, once their light points are read (section 7).</p>
 </section>
 
 <section id="nodes">
@@ -253,11 +347,11 @@ room:   the village  the market street  the tavern    └──── the lair: 
   <div class="sec-head"><div class="eyebrow">8</div><h2>Count and cost</h2></div>
   <p>The price measured in this experiment: $0.011 a room drawn from text, direct at 1824 × 1024, medium. The Batch API halves it.</p>
   <div class="scroll"><table><thead><tr><th>What</th><th class="num">Count</th><th class="num">On Batch</th></tr></thead><tbody>
-    <tr><td>LOCATIONS: 22 enemy types × 11 location types</td><td class="num">242</td><td class="num"></td></tr>
-    <tr><td>Rooms: 10 a LOCATION, text only (point 203)</td><td class="num">2,420</td><td class="num">≈ $13</td></tr>
+    <tr><td>LOCATIONS: 22 enemy types × 8 location types</td><td class="num">176</td><td class="num"></td></tr>
+    <tr><td>Rooms: 10 a LOCATION, text only (point 203)</td><td class="num">1,760</td><td class="num">≈ $10</td></tr>
     <tr><td>Skies (4 hours × clear, cloudy, storm)</td><td class="num">12</td><td class="num">≈ $0.10</td></tr>
     <tr><td>Curios (step 2)</td><td class="num">≈ 30</td><td class="num">≈ $0.30</td></tr>
-    <tr><td>Light points: one cheap-model read a room (the subscription)</td><td class="num">2,420</td><td class="num">$0</td></tr>
+    <tr><td>Light points: one cheap-model read a room (the subscription)</td><td class="num">1,760</td><td class="num">$0</td></tr>
     <tr><td><b>A pilot:</b> 2 location types × 2 enemy types × 10 rooms, direct</td><td class="num">40</td><td class="num">≈ $0.45</td></tr>
   </tbody></table></div>
 </section>
@@ -271,7 +365,7 @@ room:   the village  the market street  the tavern    └──── the lair: 
     <tr><td>Slay the Spire</td><td>Every room is re-rolled from one atlas, with a random faint tint [E]</td><td>Variety from dealt parts; we deal whole rooms</td></tr>
     <tr><td>Battle Brothers</td><td>The battle map comes from the world tile; camps add their own pieces [E]</td><td>The location type follows the enemy's leaning</td></tr>
     <tr><td>Kingdom Two Crowns</td><td>One side-view strip graded through day, night and weather [R]</td><td>Hour and weather as code on painted rooms</td></tr>
-    <tr><td>JRPGs, Fire Emblem Heroes</td><td>10-50 terrain backdrops for hundreds of fights [E/R]</td><td>Our 242 × 10 is far past what players expect</td></tr>
+    <tr><td>JRPGs, Fire Emblem Heroes</td><td>10-50 terrain backdrops for hundreds of fights [E/R]</td><td>Our 176 × 10 is far past what players expect</td></tr>
     <tr><td>Legend of Keepers</td><td>Reviews: "rooms are stationary and most fights feel the exact same" [E]</td><td>The risk the rooms and the walk answer</td></tr>
   </tbody></table></div>
 </section>
@@ -279,10 +373,10 @@ room:   the village  the market street  the tavern    └──── the lair: 
 <section id="ask">
   <div class="sec-head"><div class="eyebrow">10</div><h2>For the designer</h2></div>
   <div class="q"><ol>
-    <li><b>The curio's name:</b> "curio" for every check's object or person, standing or on the ground? Or another word?</li>
-    <li><b>Stronghold:</b> add it, making eleven types (Settlement for lived-in places, Stronghold for castles and forts)?</li>
-    <li><b>Lairs:</b> each enemy type's lair (section 3) built into whichever location type it is in. Right?</li>
-    <li><b>Rooms that fit:</b> a curio prefers rooms that suit it (a prisoner in the cells) when the LOCATION has one. Right?</li>
+    <li><b>The model:</b> many curios, each leaning 0-3 on location types and on a few enemy types; the curio's type is its role (a prize kind or hazard). Right?</li>
+    <li><b>The effect:</b> the quest node owns the effect, and the curio owns the look and the skills. A trap is a hazard curio. Right?</li>
+    <li><b>The one coupling:</b> the location type shifts which skills a reward check can ask for, guarded by the per-type coverage check. Acceptable, or should the skill be dealt first and the curio follow, as hazards do?</li>
+    <li><b>Lairs:</b> each enemy type's lair built into whichever location type it is in. Right?</li>
     <li><b>Unknown:</b> its LOCATIONS are the bare place with no camp, only mist and claw marks. Fine?</li>
   </ol></div>
   <p class="note">After your answers: the pilot, 40 rooms with their light points and particles, on a gallery with the walk. Then step 2, the curios.</p>
@@ -332,42 +426,39 @@ room:   the village  the market street  the tavern    └──── the lair: 
 <script>
 // ---------- the system's data (Claude's drafts) ----------
 const LT = [
-  ['Forest', 'woods, groves, jungle', 'a woodland trail · a sunlit clearing · a stream crossing · giant old trunks · a mossy ravine · a woodcutters\' camp · a jungle thicket · a grove of standing stones', 'Greywood, the Hollow Wood, Ashen Vale', 'all', 'leaves, fireflies, pollen'],
-  ['Swamp', 'marsh, bog, mangrove', 'a boardwalk · reed beds · a drowned hut · a mangrove tangle · a mudflat · a sunken tree line · a misty pool · a stilt village', 'the Salt Marsh, Greyfen, the Weeping Mire', 'clear, rain, storm, fog', 'fireflies, spores, mist'],
-  ['Mountains', 'passes, cliffs, peaks', 'a high pass · a cliff-ledge path · a gorge · a quarry · an alpine meadow · a snowfield · a cave mouth · a watchtower ridge', 'the High Pass, Wolftooth, the Grey Peaks', 'all, snow often', 'snow dust, drifting cloud'],
-  ['Plains', 'grassland, farms, roads, hills', 'a dirt road · wheat fields · a farmstead · rolling hills · a windmill · a crossroads shrine · an old battlefield · a heath of standing stones', 'the North Road, Harrow Fields, Kingsway', 'all', 'seeds on the wind, birds'],
+  ['Wilderness', 'forests, jungles, swamps', 'a woodland trail · a stream crossing · giant old trunks · a jungle thicket · a mangrove tangle · a swamp boardwalk · reed beds · a drowned hut', 'Greywood, Greyfen, the Weeping Mire', 'all', 'leaves, fireflies, spores, mist'],
+  ['Mountains', 'peaks, passes, caves, mines', 'a high pass · a cliff-ledge path · a gorge · a snowfield · a cave mouth · a cavern hall <i>in</i> · a crystal grotto <i>in</i> · a mine gallery <i>in</i>', 'the High Pass, Wolftooth, the Deep Delve', 'all, snow often (inside: through shafts and cave mouths)', 'snow dust, drips, glowing spores'],
   ['Waterside', 'rivers, lakes, coasts', 'a river ford · a lake shore · a sandy beach · sea cliffs · a fishing dock · a wrecked ship · a waterfall pool · a reed bank', 'the River Ford, Wrecker\'s Bay, Millbrook', 'clear, rain, storm, fog', 'spray, gulls, glints'],
   ['Wastes', 'desert, ash, badlands, tundra', 'sand dunes · an ash field · cracked badlands · a salt flat · a frozen tundra · a lava field · a bone-strewn canyon · a dead oasis', 'the Cinders, the Bone Flats, Emberfall', 'clear, storm, sand or ash, snow on the tundra', 'sand or ash on the wind, embers'],
-  ['Ruins', 'fallen cities, old temples, battlefields', 'a fallen colonnade · a broken plaza · a toppled giant statue · an overgrown temple · a sunken street · a ruined tower\'s foot · a dry fountain court · a crumbling arena', 'the Old Capital, Fallen Arden, the Drowned Stair', 'all', 'dust, drifting leaves'],
-  ['Caves', 'caverns, mines, the deep', 'a cavern hall <i>in</i> · a crystal grotto <i>in</i> · an underground lake <i>in</i> · a mine gallery <i>in</i> · a fungus cave <i>in</i> · a lava tube <i>in</i> · a bone-strewn den <i>in</i> · a shaft of daylight <i>in</i>', 'the Deep Delve, Copperhole, the Black Seam', 'through shafts and cave mouths', 'dust, drips, glowing spores'],
-  ['Settlement', 'villages, towns, ports: lived in or overrun', 'a village square · a market street · a harbour wharf · a tavern hall <i>in</i> · a barn <i>in</i> · a mill yard · a churchyard · a burned-out street', 'Dunmore, Saltport, Hollin Cross', 'all (indoors through windows)', 'chimney smoke, moths'],
+  ['Ruins', 'fallen cities, old temples, battlefields', 'a fallen colonnade · a broken plaza · a toppled giant statue · an overgrown temple · a sunken street · a ruined tower\'s foot · an old battlefield · a crumbling arena', 'the Old Capital, Fallen Arden, the Drowned Stair', 'all', 'dust, drifting leaves'],
+  ['Settlement', 'villages, towns, farms, ports: lived in or overrun', 'a village square · a market street · a farmstead · a mill yard · a harbour wharf · a tavern hall <i>in</i> · a barn <i>in</i> · a churchyard', 'Dunmore, Saltport, Harrow Fields', 'all (indoors through windows)', 'chimney smoke, seeds on the wind, moths'],
   ['Stronghold', 'castles, forts, keeps, towers', 'a gatehouse · a castle courtyard · a great hall <i>in</i> · a barracks <i>in</i> · dungeon cells <i>in</i> · a battlement walk · a keep\'s stair <i>in</i> · a siege-scarred wall', 'Ravenhold, the Border Fort, Castle Varro', 'all (indoors through windows)', 'torch sparks, smoke'],
   ['Sanctum', 'temples, crypts, arcane towers', 'a temple nave <i>in</i> · a crypt <i>in</i> · a wizard\'s tower stair <i>in</i> · a library <i>in</i> · a cloister · an altar dais <i>in</i> · a bell tower\'s foot · an ossuary <i>in</i>', 'the Sunken Chapel, Saint Ombra\'s, the Pale Abbey', 'through windows', 'dust in the light, incense'],
 ];
-const COLS = ['Fo', 'Sw', 'Mo', 'Pl', 'Wa', 'Ws', 'Ru', 'Ca', 'Se', 'St', 'Sa'];
+const COLS = ['Wi', 'Mo', 'Wa', 'Ws', 'Ru', 'Se', 'St', 'Sa'];
 const LEAN = [
-  ['Greenskins', 'hide tents, skull totems, spiked logs, torn red banners', 'a war camp behind a spiked palisade', [3,2,3,2,1,2,2,3,2,2,1]],
-  ['Vampires', 'black banners, bats, coffins, blood-red candles', 'a castle: its gate, hall or throne room', [2,2,1,1,1,1,2,2,2,3,2]],
-  ['Skeletons', 'bone piles, broken grave markers, rusted shields, green grave-light', 'a necromancer\'s barrow', [1,2,1,2,1,2,3,3,1,2,3]],
-  ['Ghosts', 'cold mist, drifting lights, toppled candles, frost on stone', 'a haunted manor', [2,3,1,1,2,1,3,2,2,2,3]],
-  ['Constructs', 'brass gears, steam pipes, scorch marks, broken automatons', 'a clockwork foundry', [1,1,2,1,1,2,3,3,2,2,2]],
-  ['Gargoyles', 'cracked statues, empty plinths, stone rubble, carved wards', 'a statue-crowned tower', [1,1,3,1,1,1,3,2,2,3,3]],
-  ['Spirits', 'glowing wisps, totem poles, offerings, antlers in the trees', 'a sacred grove and its shrine', [3,2,3,2,3,1,2,1,1,1,2]],
-  ['Slimes', 'dripping ooze, dissolved bones, glistening pools, acid-eaten wood', 'a dripping sinkhole', [2,3,1,1,2,1,1,3,1,1,1]],
-  ['Demons', 'hellfire braziers, chains, charred ground, red sigils', 'a burning rift to below', [1,1,2,1,1,3,2,2,2,2,3]],
-  ['Cultists', 'candle rings, ritual circles, robed effigies, altars', 'a hidden ritual temple', [2,2,1,1,1,2,2,2,2,1,3]],
-  ['Eldritch', 'tentacles from cracks, staring eyes, warped stone, violet glow', 'a drowned altar where the world is thin', [1,2,1,1,3,1,3,3,1,1,2]],
-  ['Ensorcelled thralls', 'deserted posts, empty armour, threads of dark light, a stranger\'s sigil', 'the puppet-master\'s hall', [1,1,1,2,1,1,1,1,3,2,2]],
-  ['Soldiers', 'tents in rows, a palisade, company banners, weapon racks', 'a fort and its command tent', [2,1,2,3,2,1,1,1,2,3,1]],
-  ['Tribesmen', 'hide huts, bone fetishes, war drums, painted poles', 'the chieftain\'s longhall', [3,2,3,2,2,2,1,2,1,1,1]],
-  ['Inquisitors', 'pyres, gibbets, holy banners, burned books', 'a fortified chapter house with pyres', [1,1,1,2,1,1,2,1,3,2,3]],
-  ['Insects', 'webs, egg sacs, husks, burrows', 'a hive mound', [3,3,1,1,1,3,2,3,1,1,1]],
-  ['Plants', 'vines, giant blooms, spore clouds, thorn walls', 'a heart-tree in an overgrown garden', [3,3,1,1,2,1,3,2,1,1,1]],
-  ['Mermen', 'nets, shell totems, wrecked boats, tide pools', 'a tide grotto with a coral shrine', [1,2,1,1,3,1,2,2,2,1,1]],
-  ['Beasts', 'dens, gnawed bones, claw-marked trees, tracks', 'the pack leader\'s great den', [3,2,3,3,2,2,1,2,1,1,1]],
-  ['Dragons', 'scorched rock, kobold huts, glints of gold, huge claw marks', 'a roost on a heap of gold', [1,1,3,1,2,3,2,3,1,2,1]],
-  ['Bandits', 'lean-tos, loot piles, wanted posters, a cookfire', 'a hideout or smugglers\' den', [3,2,2,3,2,2,2,2,3,2,1]],
-  ['Unknown', 'an empty camp, claw marks, mist, things half-seen', 'an empty place where something waited', [1,1,1,1,1,1,1,1,1,1,1]],
+  ['Greenskins', 'hide tents, skull totems, spiked logs, torn red banners', 'a war camp behind a spiked palisade', [3,3,1,2,2,2,2,1]],
+  ['Vampires', 'black banners, bats, coffins, blood-red candles', 'a castle: its gate, hall or throne room', [2,2,1,1,2,2,3,2]],
+  ['Skeletons', 'bone piles, broken grave markers, rusted shields, green grave-light', 'a necromancer\'s barrow', [2,3,1,2,3,2,2,3]],
+  ['Ghosts', 'cold mist, drifting lights, toppled candles, frost on stone', 'a haunted manor', [3,2,2,1,3,2,2,3]],
+  ['Constructs', 'brass gears, steam pipes, scorch marks, broken automatons', 'a clockwork foundry', [1,3,1,2,3,2,2,2]],
+  ['Gargoyles', 'cracked statues, empty plinths, stone rubble, carved wards', 'a statue-crowned tower', [1,3,1,1,3,2,3,3]],
+  ['Spirits', 'glowing wisps, totem poles, offerings, antlers in the trees', 'a sacred grove and its shrine', [3,3,3,1,2,2,1,2]],
+  ['Slimes', 'dripping ooze, dissolved bones, glistening pools, acid-eaten wood', 'a dripping sinkhole', [3,3,2,1,1,1,1,1]],
+  ['Demons', 'hellfire braziers, chains, charred ground, red sigils', 'a burning rift to below', [1,2,1,3,2,2,2,3]],
+  ['Cultists', 'candle rings, ritual circles, robed effigies, altars', 'a hidden ritual temple', [2,2,1,2,2,2,1,3]],
+  ['Eldritch', 'tentacles from cracks, staring eyes, warped stone, violet glow', 'a drowned altar where the world is thin', [2,3,3,1,3,1,1,2]],
+  ['Ensorcelled thralls', 'deserted posts, empty armour, threads of dark light, a stranger\'s sigil', 'the puppet-master\'s hall', [1,1,1,1,1,3,2,2]],
+  ['Soldiers', 'tents in rows, a palisade, company banners, weapon racks', 'a fort and its command tent', [2,2,2,1,1,3,3,1]],
+  ['Tribesmen', 'hide huts, bone fetishes, war drums, painted poles', 'the chieftain\'s longhall', [3,3,2,2,1,2,1,1]],
+  ['Inquisitors', 'pyres, gibbets, holy banners, burned books', 'a fortified chapter house with pyres', [1,1,1,1,2,3,2,3]],
+  ['Insects', 'webs, egg sacs, husks, burrows', 'a hive mound', [3,3,1,3,2,1,1,1]],
+  ['Plants', 'vines, giant blooms, spore clouds, thorn walls', 'a heart-tree in an overgrown garden', [3,2,2,1,3,1,1,1]],
+  ['Mermen', 'nets, shell totems, wrecked boats, tide pools', 'a tide grotto with a coral shrine', [2,2,3,1,2,2,1,1]],
+  ['Beasts', 'dens, gnawed bones, claw-marked trees, tracks', 'the pack leader\'s great den', [3,3,2,2,1,3,1,1]],
+  ['Dragons', 'scorched rock, kobold huts, glints of gold, huge claw marks', 'a roost on a heap of gold', [1,3,2,3,2,1,2,1]],
+  ['Bandits', 'lean-tos, loot piles, wanted posters, a cookfire', 'a hideout or smugglers\' den', [3,2,2,2,2,3,2,1]],
+  ['Unknown', 'an empty camp, claw marks, mist, things half-seen', 'an empty place where something waited', [1,1,1,1,1,1,1,1]],
 ];
 {
   const tb = document.querySelector('#types-table tbody');
@@ -396,7 +487,7 @@ const IMG = {};
 const load = k => IMG[k] || (IMG[k] = Object.assign(new Image(), { src: A[k] }));
 Object.keys(A).forEach(load);
 const PAIRS = {
-  forest: { name: 'Greenskins in the Forest', indoor: false, foe: 'u-orc-idle',
+  forest: { name: 'Greenskins in the Wilderness', indoor: false, foe: 'u-orc-idle',
     A: [['forest-camp-A', 'the camp'], ['forest-path-A', 'the trail'], ['forest-lair-A', 'the lair']], B: [['forest-camp-B', 'the camp']], C: true },
   keep: { name: 'Vampires in the Castle keep', indoor: true, foe: 'u-vamp-idle',
     A: [['keep-hall-A', 'the great hall'], ['keep-lair-A', 'the throne room (lair)']], B: [['keep-hall-B', 'the great hall']], C: false },
@@ -550,7 +641,7 @@ ui(); requestAnimationFrame(frame);
 const cv2 = document.getElementById('cv2'), c2 = cv2.getContext('2d');
 const R = { loc: 'forest', style: 'film', hour: 'noon', weather: 'clear', trans: 'cut' };
 const LOC2 = {
-  forest: { name: 'Greenskins in the Forest', foe: 'orc', indoor: [false, false, false, false], rooms: ['the forest edge', 'the camp', 'the stream crossing', 'the lair'] },
+  forest: { name: 'Greenskins in the Wilderness', foe: 'orc', indoor: [false, false, false, false], rooms: ['the forest edge', 'the camp', 'the stream crossing', 'the lair'] },
   castle: { name: 'Vampires in the Castle', foe: 'vamp', indoor: [false, true, true, true], rooms: ['the courtyard', 'the great hall', 'the portrait gallery', 'the throne room (lair)'] },
 };
 const STY = { film: 'anime film painting (chosen)', anime: 'matched to the units (too chibi)' };

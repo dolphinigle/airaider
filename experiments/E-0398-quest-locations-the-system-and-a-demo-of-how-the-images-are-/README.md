@@ -100,9 +100,23 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
   - the room page's five new questions.
 - `system-v2.html` is the version 2 text, kept as the record; the page itself holds version 3.
 
+### The model, version 4-5 (D-1103 points 204-205)
+
+- **The designer confirmed** curio and Stronghold, and asked for the links.
+- **The model section** (`model-v4.html`, spliced in at the top of the page):
+  - an ER diagram (Mermaid) of every concept and its links;
+  - many curios, each leaning 0-3 on location types and on a few enemy types; 0 means never;
+  - a curio's type is its role, the engine's prize kind or hazard;
+  - the quest node owns the effect, and the curio owns the look and the skills; a trap is a hazard curio;
+  - the one coupling to mechanics (the location type shifts a reward check's skills), guarded by a per-type coverage check;
+  - the exact dealing rules, including "unused" and "fits" for rooms;
+  - room tags;
+  - eleven sample curios.
+- **Then point 205:** eight location types: Plains is removed, Forest, Swamp and jungle become Wilderness, and Mountains take in Caves. The leanings were merged by the higher weight. There are 176 LOCATIONS, 1,760 rooms, about $10 on Batch.
+
 ## Verdict
 
-Waiting for the designer's answers on version 3.
+Waiting for the designer's answers on the model.
 
 ## Next
 
