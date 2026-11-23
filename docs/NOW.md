@@ -18,11 +18,11 @@
   - **Now, step 1 (quest locations, with the skill checks folded in):** the Quest Locations page (E-0398, https://claude.ai/artifact/KDdizXRfpkNVwTi889waX1; D-1103 points 199-214).
     - **Settled:**
       - ten location types (Wilderness, Mountains / Frozen North, Caves / Undercity, Waterside, Wastes, Ruins, Settlement, Stronghold, Sanctum, Otherworld);
-      - LOCATION = (location type, enemy type); rooms walked one by one; method B (a code-filled sky); the anime film style; no reference image;
+      - LOCATION = (location type, enemy type); rooms walked one by one; method B (a code-filled sky); anime film style; no reference image;
       - curios per location type plus LOCATION extras;
-      - hazards as a share of a fight's budget (Healing, Strengthen, Injure, Weaken); Gate and Wound as specials;
+      - hazards: a share of a fight's budget (Healing, Strengthen, Injure, Weaken); specials Gate, Wound;
       - items can be prizes, capped at 40% of the budget.
-    - **Waiting on the designer:** the thirteen-prize list (point 213).
+    - **The prize list (point 215):** gold, loot box, recruit, captive and Material tickets, goods, a valuable item.
     - **Resume order after the compaction:**
       1. two roles per prize (no forced thing-or-person split);
       2. the hazard formula and shares;
@@ -30,7 +30,7 @@
       4. curio types, then curios, then room types;
       5. a pilot of 40 rooms.
   - **Sound:** the Kenney packs are in `/home/irvan/airaider-assets/sound/` (point 198); Sonniss GDC 2026 is unpacked beside them (347 WAVs, a sampler).
-- **Enemy sheets:** E-0388's set is in the game (21 of 22); the third layout's samples (E-0393, point 174; https://claude.ai/artifact/JcLbSb59hP9JWSN7VBBfod) stand: the orc's and drake's corpses read as asleep (proposal: a death cue on every corpse). On hold (point 180).
+- **Enemy sheets:** E-0388's set is in the game (21 of 22); E-0393's third-layout samples stand (corpses read as asleep: add a death cue). On hold (point 180).
 
 - **The designer's core issues for v5 after playtest 2 (D-1102 point 1): event design next** (with forecasts and a calendar, FT-023, and Enemy at the Gates, FT-024), **then the combat's presentation as the combat work's final phase** (D-1103 point 17).
 

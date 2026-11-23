@@ -78,7 +78,7 @@ The card shows, before the pick (D-0305, D-0310):
 - **A check's outcome:** the quest fails, the reward shrinks or grows, or (being designed, E-0398) a hazard's effect carries into the next fight. D-0305's "no buff or debuff carries to a later fight" is replaced (D-1103 point 214): Weaken and Strengthen last the whole next combat (point 210).
 - **The checks are being redesigned** (E-0398, D-1103 points 208-212; not built):
   - a check's prize is at most 40% of the reward budget, so a piece worth more, an item included, is not eligible (point 212);
-  - items can be prizes;
+  - items can be prizes, as one kind: a valuable item (point 215);
   - each prize kind has two source roles;
   - a hazard is a semi-random share of a neighbouring fight's budget;
   - Weaken and Strengthen carry into the next fight (point 210; D-0305's rule replaced, point 214).

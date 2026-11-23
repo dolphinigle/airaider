@@ -186,7 +186,7 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
 
 ## Verdict
 
-Waiting for the designer on the prize list. Then, after the compaction, in order:
+The prize list is settled at seven (point 215): gold, loot box, the recruit, captive and Material tickets, goods, a valuable item. After the compaction, in order:
 
 1. two roles per prize;
 2. the hazard formula and shares;
