@@ -2,7 +2,7 @@
 
 > The status board: live state only, in these four sections, under 10 KB (`rec.mjs check` enforces both). **Rewrite it, never append:** what is done leaves (its record is the decision, the experiment or the commit), deferred ideas go to [future-todo.md](future-todo.md), balance feedback to [balancer-todo.md](balancer-todo.md), working rules to `AGENTS.md`. The board before the 2026-11-18 rewrite: `git show e02a51e4e:docs/NOW.md`.
 
-**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1111, E-0391 (D-1076 reserved: the manpower limit and Prestige held, awaiting the designer) (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
+**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1112, E-0393 (D-1076 reserved: the manpower limit and Prestige held, awaiting the designer) (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
 
 ## In flight
 
@@ -14,16 +14,10 @@
 
 ## Next
 
-- **After the compaction, Claude's two jobs (D-1103 points 172-173):**
-  1. **The second enemy sample set on Batch.** The layout is three rows, each narrow, narrow, wide: base-1, wind-up, attack | base-2, cast wind-up, cast | damaged, victory, corpse.
-     - The mercs' 2.2 m cell, figures over 2 m drawn to the 2 m line and scaled in the game.
-     - Sheet alone with the merc style strip, no re-rolls.
-     - The five sample types first: Greenskins, Beasts, Skeletons, Slimes, Dragons.
-     - Reuse E-0388's runner, template maker and cutter; a new experiment.
-  2. **Tune on paper E-0390's weakening.** The 2 s normal cooldown's step waste: normal fights 11.4 s against 10, medium 9/12, nightmare 6/12. Find the formula line, derive the fix (the cooldown, its waste in the paper, or the merc's opening), and never seed-loop (memory `quest-difficulty-state`).
+- **Done after the compaction (D-1103 point 173):** (1) the second enemy sample set, E-0391 (five types, three rows, the 2 m line; $0.07; gallery https://claude.ai/artifact/9WPnR6iueco4j1yBstVkDJ): it draws clean, but the figures are no bigger in pixels (a 2.2 m box in a 341 px row is E-0388's 1.5 px a cm); waits on the designer's layout call, then the other 17 types and the game wiring. (2) The weakening after D-1109, fixed on paper: hits land in steps, so the generator takes their expected waste out (D-1111, E-0392); the confirming run wins every easy, medium and packed hard quest and 10/12 packed nightmares, no tunable moved.
 - **The designer's order (D-1103 point 164):**
   1. The designer's quest-difficulty playtest.
-  2. The foe sprites: E-0388 done (21 of 22 in the game; Spirits on its family art; the gallery is https://claude.ai/artifact/Wbg9g2dWH5JLYrY9nN3kUw); the second layout is above.
+  2. The foe sprites: E-0388 done (21 of 22 in the game; Spirits on its family art; gallery https://claude.ai/artifact/Wbg9g2dWH5JLYrY9nN3kUw); the second layout's samples (E-0391) wait on the designer.
   3. The skill checks' images.
   4. Presentation, last. Its effects are researched and demoed (E-0389, https://claude.ai/artifact/FNT6bBXKtDQQLYWU93E2VS), proven doable; its three questions wait for that phase (point 173).
 
