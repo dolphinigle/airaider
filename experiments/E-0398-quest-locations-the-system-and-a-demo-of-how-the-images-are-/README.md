@@ -200,6 +200,7 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
 - **Version 21 (points 225-226):** each curio lists what it holds (point 225); a curio must stand in a room's picture (one still thing on the walking ground, no motion, nothing to hold it, nothing past its footprint): the trial's lookout, prisoner, blind, hut, tripwire, strongbox and cart redrawn.
 - **Version 22 (point 227):** point 226 eased: a curio's own ground or campfire may clash; the bandit's campfire and the strongbox's leaf litter are back.
 - **Version 23 (point 228):** rooms first, toward a vertical slice: each room lists its particle effects (13 types, 7 glowing; a type and its source, named in the look), read later by Haiku for coordinates and colour; the trial's 12 rooms have theirs (11 of 12 glow); the brief and checker enforce two in three rooms glowing and every boss room.
+- **Version 24 (point 229):** one central particle system for every image (rooms, curios, sprites, buildings; types, Haiku read, renderer; noted in presentation.md); rooms are not designed around particles, so point 228's lists and quota are gone; the room looks are staged (the walking ground first, the rest behind), the boss rooms keep the hoard's patch, and the page shows each room's image prompt (`prompts3.mjs`).
 
 ## Verdict
 

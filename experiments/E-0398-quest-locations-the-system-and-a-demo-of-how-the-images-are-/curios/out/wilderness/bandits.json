@@ -204,7 +204,7 @@
  "rooms": [
   {
    "name": "Forest track",
-   "look": "a rutted cart road under tall oaks, a wanted poster and a hanging lantern on a post at the roadside",
+   "look": "the walking ground is a rutted dirt cart road; behind it tall oaks, and at the roadside behind the road a post with a wanted poster nailed to it",
    "curioTypes": [
     "Lucky find",
     "Rescue",
@@ -216,21 +216,11 @@
    "hosts": [
     "curio",
     "fight"
-   ],
-   "particles": [
-    {
-     "type": "flame",
-     "source": "the lantern on the roadside post"
-    },
-    {
-     "type": "leaves",
-     "source": "the oak canopy"
-    }
    ]
   },
   {
    "name": "Toll crossing",
-   "look": "a plank bridge over a misty gully, a rope barrier and two torch-topped toll posts at its end",
+   "look": "the walking ground is a plank bridge across a gully, the misty gully showing below it; behind the bridge two toll posts with a rope slung between them",
    "curioTypes": [
     "Stash",
     "Capture",
@@ -239,21 +229,11 @@
    "hosts": [
     "curio",
     "fight"
-   ],
-   "particles": [
-    {
-     "type": "flame",
-     "source": "the torches on the toll posts"
-    },
-    {
-     "type": "mist",
-     "source": "the gully under the bridge"
-    }
    ]
   },
   {
    "name": "Lookout tree",
-   "look": "the foot of a huge oak with a ladder up to a plank platform in its crown, a lantern hung from the platform",
+   "look": "the walking ground is packed earth among roots; behind it the foot of a huge oak, a ladder up its trunk to a plank platform in its crown",
    "curioTypes": [
     "Capture",
     "Arms cache",
@@ -263,21 +243,11 @@
    "hosts": [
     "curio",
     "fight"
-   ],
-   "particles": [
-    {
-     "type": "flame",
-     "source": "the lantern under the platform"
-    },
-    {
-     "type": "leaves",
-     "source": "the oak's crown"
-    }
    ]
   },
   {
    "name": "Bramble hollow",
-   "look": "a damp dip choked with brambles round a trickle of water, a dry overhang at one side",
+   "look": "the walking ground is a damp path through a dip; behind it brambles choke the slope round a trickle of water, a dry rock overhang at one side",
    "curioTypes": [
     "Harvest",
     "Rest spot",
@@ -287,25 +257,11 @@
    "hosts": [
     "curio",
     "fight"
-   ],
-   "particles": [
-    {
-     "type": "fireflies",
-     "source": "over the brambles"
-    },
-    {
-     "type": "mist",
-     "source": "along the hollow's floor"
-    },
-    {
-     "type": "water",
-     "source": "the trickle of water"
-    }
    ]
   },
   {
    "name": "Charcoal clearing",
-   "look": "smouldering charcoal mounds in a clearing, glowing vents in their sides, a turf hut and stacked wood",
+   "look": "the walking ground is grey, ash-trodden earth; behind it smouldering charcoal mounds with glowing vents in their sides, a turf hut and stacked wood",
    "curioTypes": [
     "Rest spot",
     "Storage",
@@ -314,21 +270,11 @@
    "hosts": [
     "curio",
     "fight"
-   ],
-   "particles": [
-    {
-     "type": "smoke",
-     "source": "the charcoal mounds"
-    },
-    {
-     "type": "embers",
-     "source": "the mounds' glowing vents"
-    }
    ]
   },
   {
    "name": "The old oak glade",
-   "look": "a glade round one ancient oak, a shaft of light through the canopy, ferns and fallen branches",
+   "look": "the walking ground is soft grass and ferns; behind it one ancient oak, a shaft of light falling through the canopy, fallen branches at the sides",
    "curioTypes": [
     "Harvest",
     "Hidden treasure",
@@ -337,25 +283,11 @@
    "hosts": [
     "curio",
     "fight"
-   ],
-   "particles": [
-    {
-     "type": "motes",
-     "source": "the shaft of light"
-    },
-    {
-     "type": "fireflies",
-     "source": "round the ancient oak"
-    },
-    {
-     "type": "leaves",
-     "source": "the canopy"
-    }
    ]
   },
   {
    "name": "Robbers' camp",
-   "look": "lean-tos round a cookfire, lanterns hung from their poles, loot piled under tarps, a stewpot on a tripod",
+   "look": "the walking ground is trampled earth; behind it lean-tos round a cookfire with a stewpot on a tripod, lanterns hung from the lean-to poles, loot piled under tarps",
    "curioTypes": [
     "Stash",
     "Rescue",
@@ -366,25 +298,11 @@
    "hosts": [
     "curio",
     "fight"
-   ],
-   "particles": [
-    {
-     "type": "flame",
-     "source": "the cookfire"
-    },
-    {
-     "type": "embers",
-     "source": "the cookfire"
-    },
-    {
-     "type": "flame",
-     "source": "the lanterns on the lean-to poles"
-    }
    ]
   },
   {
    "name": "Stream ford",
-   "look": "a shallow ford over stepping stones, reeds and a muddy bank",
+   "look": "the walking ground is a gravel bar along the stream; behind it a shallow ford over stepping stones, reeds and a muddy far bank",
    "curioTypes": [
     "Hidden treasure",
     "Capture",
@@ -394,25 +312,11 @@
    "hosts": [
     "curio",
     "fight"
-   ],
-   "particles": [
-    {
-     "type": "water",
-     "source": "the ford's ripples"
-    },
-    {
-     "type": "mist",
-     "source": "over the reeds"
-    },
-    {
-     "type": "fireflies",
-     "source": "among the reeds"
-    }
    ]
   },
   {
    "name": "Thorn thicket",
-   "look": "a narrow path squeezed through thorny scrub, low branches overhead",
+   "look": "the walking ground is a narrow dirt path; behind it and at the sides dense thorny scrub, low branches arching overhead",
    "curioTypes": [
     "Trap",
     "Lurker",
@@ -421,17 +325,11 @@
    "hosts": [
     "curio",
     "fight"
-   ],
-   "particles": [
-    {
-     "type": "leaves",
-     "source": "the low branches"
-    }
    ]
   },
   {
    "name": "Hilltop clearing",
-   "look": "a bare rise above the treetops, a beacon fire smouldering on a pile of logs, wind-bent grass",
+   "look": "the walking ground is wind-bent grass on a bare rise; behind it at one side a beacon fire smouldering on a pile of logs, the treetops falling away below",
    "curioTypes": [
     "Capture",
     "Stash",
@@ -440,62 +338,24 @@
    "hosts": [
     "curio",
     "fight"
-   ],
-   "particles": [
-    {
-     "type": "flame",
-     "source": "the beacon fire"
-    },
-    {
-     "type": "smoke",
-     "source": "the beacon fire"
-    },
-    {
-     "type": "embers",
-     "source": "the beacon fire"
-    }
    ]
   },
   {
    "name": "Sunken road",
-   "look": "a deep cutting between root-hung banks, an overturned coach in the middle, its lamp still burning",
+   "look": "the walking ground is the rutted floor of a deep cutting; root-hung banks rise behind it, an overturned coach lies against the back bank",
    "curioTypes": [],
    "hosts": [
     "fight",
     "boss"
-   ],
-   "particles": [
-    {
-     "type": "flame",
-     "source": "the coach's lamp"
-    },
-    {
-     "type": "motes",
-     "source": "the light down the cutting"
-    }
    ]
   },
   {
    "name": "The hideout",
-   "look": "a cave mouth behind a log wall, torches on the wall, lanterns and stolen goods inside",
+   "look": "the walking ground is trampled earth before the hideout; behind it a log wall with torches on it, a lantern-lit cave mouth in the hillside behind the wall",
    "curioTypes": [],
    "hosts": [
     "fight",
     "boss"
-   ],
-   "particles": [
-    {
-     "type": "flame",
-     "source": "the torches on the log wall"
-    },
-    {
-     "type": "window",
-     "source": "the lantern-lit cave mouth"
-    },
-    {
-     "type": "smoke",
-     "source": "a smoke hole above the cave"
-    }
    ]
   }
  ],
