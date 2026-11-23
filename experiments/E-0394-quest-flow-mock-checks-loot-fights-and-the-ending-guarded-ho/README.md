@@ -25,6 +25,7 @@ The designer, verbatim (D-1103 point 175): "next lets do skill checks in the for
   - three merc sprite sets (Northerner sword and shield, Catkin Roguery, Elf bow) and their faces;
   - E-0388's Greenskins sheet;
   - the ground, the chest, chest-open and trap props, and skill and goods icons.
+- `prompts.ts` renders the game's two real run prompts (v5/src/ai/prompts/run.ts) for this quest, the after call at each lock and trap outcome, into `prompts.json`. The request is built by hand in the engine's shapes; the three mercs' persona, speech and voice samples are stand-ins. The page shows both calls, with the shared examples and the voice samples marked (the designer: "pls put the "sample" you give to the ai with the lines in the artifact too, i wanna see if you give good samples or not").
 - `build-page.py` builds `page.html`. Both builds are gitignored.
 - Artifact: https://claude.ai/artifact/CVL9wYfSEs6jniZ5W3NH2E
 - Checked once in headless Chrome. All 12 beats ran in both endings with no console errors and no sideways scroll at 400 px; the screenshots are in `shots/` (gitignored).
@@ -38,6 +39,7 @@ Claude's picks, on the page:
 4. A failed reward check loses only its prize. The prize is struck out in the bag and on the result.
 5. Fights drop gold as coins from the fallen.
 6. One text-UI log line a beat.
+7. Only mercs speak (foes have no bubbles in the game). The bubbles are Claude's stand-ins for the AI's lines, kept to the prompt's rules (3-8 words, in each merc's voice); each beat names its prompt slot.
 
 Seen in passing: the Greenskins corpse frame (E-0388's narrow corpse) reads as a slumped orc, not a dead one: the designer's point 174 complaint, which E-0393's third layout addresses.
 

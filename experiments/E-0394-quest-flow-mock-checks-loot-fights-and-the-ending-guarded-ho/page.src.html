@@ -158,6 +158,21 @@ button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 .sq .inj { color: var(--bad); font-size: 12px; font-weight: 600; }
 .lostlab { font: 600 11px/1 var(--display); letter-spacing: .1em; text-transform: uppercase; color: var(--bad); }
 
+.aislot { font: 600 12px/1.4 var(--body); color: var(--gold-l); }
+.aislot:empty { display: none; }
+.beat ul.home { margin: 0; padding-left: 18px; display: grid; gap: 4px; font-size: 14px; color: var(--dark-ink); }
+.prompts { background: var(--panel); border: 1px solid var(--hair); border-radius: var(--r-lg); padding: 14px 16px; display: grid; gap: 12px; min-width: 0; }
+.phead { display: grid; gap: 6px; }
+.pgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px; }
+.pcol { display: grid; gap: 6px; align-content: start; min-width: 0; }
+.pcol h3 { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.pvar { font: 500 12px/1.2 var(--mono); color: var(--muted); }
+.plabel { font: 600 11px/1 var(--display); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.prompts pre { margin: 0; white-space: pre-wrap; word-break: break-word; font: 500 12.5px/1.5 var(--mono); background: var(--card); border: 1px solid var(--hair); border-radius: var(--r); padding: 10px 12px; overflow-x: auto; }
+mark.ex { background: #f1dc8f; color: var(--ink); border-radius: 3px; padding: 0 2px; }
+mark.vo { background: #cfe6d6; color: var(--ink); border-radius: 3px; padding: 0 2px; }
+code { font: 500 .9em var(--mono); }
+
 /* the notes */
 .notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; }
 .notes section { background: var(--panel); border: 1px solid var(--hair); border-radius: var(--r-lg); padding: 14px 16px; display: grid; gap: 10px; align-content: start; min-width: 0; }
@@ -198,6 +213,17 @@ button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
     <aside class="bag" id="bag" aria-label="What the squad carries home"></aside>
   </div>
 
+  <section class="prompts" aria-label="What the AI is given">
+    <div class="phead">
+      <h2>What the AI is given</h2>
+      <p class="lede">The game's real prompts for this quest, rendered by the game's own prompt code (<code>v5/src/ai/prompts/run.ts</code>). Two calls a quest. The <b>before</b> call, made when the squad is assigned, writes one bubble before each step and knows nothing of the outcome. The <b>after</b> call, made at departure from the run the engine has already played, writes the bubbles after each step and each merc's line on the way home; it follows the check toggles above. <mark class="ex">Shared examples</mark> are the sample lines every quest's call carries. <mark class="vo">Voice samples</mark> are each merc's own lines, written by their recruit call (here stand-in mercs). The schema (the reply's shape) is left out.</p>
+    </div>
+    <div class="pgrid">
+      <div class="pcol"><h3>Before call</h3><div class="plabel">system</div><pre id="pb-sys"></pre><div class="plabel">user</div><pre id="pb-user"></pre></div>
+      <div class="pcol"><h3>After call <span class="pvar" id="pa-var"></span></h3><div class="plabel">system</div><pre id="pa-sys"></pre><div class="plabel">user</div><pre id="pa-user"></pre></div>
+    </div>
+  </section>
+
   <div class="notes">
     <section>
       <h2>Claude's picks</h2>
@@ -208,6 +234,7 @@ button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
         <li><b>A failed reward check costs only its prize.</b> The chest stays shut and the prize is struck out in the bag and on the result, so you see what a better skill would have won.</li>
         <li><b>Fights drop gold only:</b> coins burst from the fallen foes into the bag, then the patch-up heal shows.</li>
         <li><b>Each beat is also one log line,</b> the text UI's version of the same beat.</li>
+        <li><b>Only mercs speak.</b> The bubbles are Claude's stand-ins, written to the prompt's own rules (3 to 8 words, in the merc's voice); the real input is in "What the AI is given".</li>
       </ol>
     </section>
     <section>
@@ -229,6 +256,7 @@ button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 </div>
 
 <script>/*ASSETS*/</script>
+<script>/*PROMPTS*/</script>
 <script>
 (() => {
   // ---------------------------------------------------------------- the scenario
@@ -375,7 +403,9 @@ button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
   }
 
   // ---------------------------------------------------------------- the beat card
-  const card = (title, what, body, log) => { beatEl.innerHTML = `<h3>${title}</h3>${what ? `<p class="what">${what}</p>` : ''}${body || ''}${log ? `<div class="log">${log}</div>` : ''}`; };
+  let slot = '';
+  function aiSlot(t) { slot = 'Speech bubble: ' + t + '. The line is Claude\'s stand-in for what the AI writes; its input is below.'; const n = $('#aislot'); if (n) n.textContent = slot; }
+  const card = (title, what, body, log) => { beatEl.innerHTML = `<h3>${title}</h3>${what ? `<p class="what">${what}</p>` : ''}${body || ''}${log ? `<div class="log">${log}</div>` : ''}<div class="aislot" id="aislot">${slot}</div>`; };
   function checkCard(c) {
     return `<div class="check"><div class="face"><img id="ckface" src="${A[c.who + '-face']}" alt=""></div>
       <div class="who"><b>${c.name} ${c.verb}</b><span class="skl"><img src="${A['skill-' + c.skill.toLowerCase()]}" alt="">${c.skill} ${c.lv}, against a Lv 11 quest</span><span class="what">The engine sent the squad's best at ${c.skill}.</span></div>
@@ -408,7 +438,7 @@ button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
         await sleep(60, g); for (const m of SQUAD) { const u = units[m.id]; u.x = m.x; place(u); }
         let w = 0; const step = setInterval(() => { if (g !== gen) return clearInterval(step); for (const m of SQUAD) frame(units[m.id], w % 2 ? 'walk' : 'walk-b'); w++; }, 220);
         await sleep(950, g); clearInterval(step); for (const m of SQUAD) frame(units[m.id], 'idle');
-        say(units.brann, 'Toll\'s due on the old bridge. Let\'s see who\'s collecting.');
+        say(units.brann, 'Orcs on the bridge. Stay behind me.'); aiSlot('intro, Brann (the before call)');
         card('Setting out', 'The squad walks onto the route. The route above shows every stop, and the prize the reward check guards.', '', 'The squad sets out: Toll on the Old Bridge.');
       } });
     B.push({ node: 'f1', title: 'Fight: road ambush',
@@ -417,7 +447,7 @@ button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
         clearStage(); squadOn(st);
         for (const o of ORCS) addUnit(o.id, 'orc', o.x, { foe: true, hp: 90, max: 90, name: 'Orc' });
         card('Fight: road ambush', 'Three orc bruisers. The fight plays itself (the real fight\'s look is E-0389\'s work).', '', 'Fight 1: Brann, Mira, Lyse against 3 orc bruisers.');
-        say(units.o2, 'Bridge is ours. Pay up!'); await sleep(900, g);
+        say(units.brann, 'Behind me. Here they come.'); aiSlot('n1 before, Brann (the before call)'); await sleep(900, g);
         await fight(g, hits(['brann', 'mira', 'lyse'], ORCS.map(o => units[o.id]), 45, [{ t: 'brann', d: 45 }, { t: 'brann', d: 45 }, { t: 'brann', d: 45 }]), st);
       } });
     B.push({ node: 'f1', title: 'Won: the drop',
@@ -441,7 +471,7 @@ button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
         const ch = addProp('prop-chest', .72, 17);
         const o = el('div', 'over', chip(BOX_CHIP)); o.style.left = '72%'; o.style.bottom = '44%'; stage.appendChild(o);
         units.mira.x = .55; place(units.mira); frame(units.mira, 'work');
-        say(units.mira, 'Somebody locked this up tight. Give me a minute.');
+        say(units.mira, 'Ooh, a lock. My favourite.'); aiSlot('n2 before, the actor: Mira (the before call)');
         card('Reward check: the locked chest', 'The quest\'s best loot piece sits in this chest. Its kind chose the place (a box: a locked chest), the place gave the skill.', checkCard(lockC), 'Locked chest (Roguery): Mira tries it, 76% to pass. Inside: Iron-bound lockbox.');
       } });
     B.push({ node: 'lock', title: L ? 'Passed: the lockbox opens' : 'Failed: it stays locked',
@@ -457,14 +487,14 @@ button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
         await roll(g, L, lockC);
         if (L) {
           ch.querySelector('img').src = A['prop-chest-open']; o.remove(); frame(units.mira, 'celebrate'); banner('Opened');
-          say(units.mira, 'Got it. Told you.');
+          say(units.mira, 'Easy. Who\'s carrying the box?'); aiSlot('n2 after, Mira (the after call)');
           await reveal(g, LOCKBOX, $('#rv'));
           coins(.72, 20, 4); countGold(st.gold, st.gold + 14, g);
           const nb = { ...st, bag: [...st.bag, ...LOCKBOX.filter(x => !x.gold)], gold: st.gold + 14 }; await sleep(700, g); drawBag(nb);
         } else {
           ch.classList.add('shut'); frame(units.mira, 'hurt'); banner('Locked', true);
           o.innerHTML = chip(BOX_CHIP, 'lost');
-          say(units.mira, 'The pins are rusted solid. It\'s not opening.');
+          say(units.mira, 'Rusted solid. That\'s just rude.'); aiSlot('n2 after, Mira (the after call)');
           await sleep(900, g); drawBag({ ...st, lost: [...st.lost, BOX_CHIP] });
         }
       } });
@@ -474,7 +504,7 @@ button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
       async play(st, g) {
         clearStage(); squadOn(st); addProp('prop-trap', .7, 20);
         units.lyse.x = .5; place(units.lyse); frame(units.lyse, 'work');
-        say(units.lyse, 'Wait. Those floor stones are wired.');
+        say(units.lyse, 'Mind the floor. Those stones are wired.'); aiSlot('n3 before, the actor: Lyse (the before call)');
         card('Hazard: the trapped hall', 'A deterrent check: it costs HP when it fails, and guards nothing.', checkCard(trapC), 'Trapped hall (Lore): Lyse tries it, 52% to pass. Fail: each merc loses 15% of max HP.');
       } });
     B.push({ node: 'trap', title: T ? 'Passed: disarmed' : 'Failed: the darts fly',
@@ -483,10 +513,11 @@ button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
         clearStage(); squadOn(st); const tp = addProp('prop-trap', .7, 20); units.lyse.x = .5; place(units.lyse); frame(units.lyse, 'work');
         card(T ? 'Passed: disarmed' : 'Failed: the darts fly', '', checkCard(trapC), T ? 'Trapped hall (Lore): Lyse passes (52%).' : 'Trapped hall (Lore): Lyse fails (52%). Each merc loses 15% of max HP: Brann −45, Mira −45, Lyse −45.');
         await roll(g, T, trapC);
-        if (T) { tp.style.opacity = '.35'; frame(units.lyse, 'celebrate'); banner('Disarmed'); say(units.lyse, 'Step where I step.'); }
+        if (T) { tp.style.opacity = '.35'; frame(units.lyse, 'celebrate'); banner('Disarmed'); say(units.lyse, 'Step where I step.'); aiSlot('n3 after, Lyse (the after call)'); }
         else {
           banner('Darts!', true);
           for (const m of SQUAD) { const u = units[m.id]; frame(u, 'hurt'); setHp(u, u.hp - 45); fx(u, '−45', 'bad'); }
+          say(units.lyse, 'Sorry. I misread the marks.'); aiSlot('n3 after, Lyse (the after call)');
           await sleep(900, g); for (const m of SQUAD) frame(units[m.id], 'idle');
           const nb = JSON.parse(JSON.stringify(st)); for (const m of SQUAD) nb.hp[m.id] = Math.max(1, nb.hp[m.id] - 45); drawBag(nb);
         }
@@ -502,7 +533,7 @@ button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
       async play(st, g) {
         clearStage(); if (G) hoardOn(false); squadOn(st);
         for (const o of BOSS) addUnit(o.id, 'orc', o.x, { foe: true, hp: o.hp, max: o.hp, scale: o.scale, name: o.id === 'boss' ? 'Gorruk' : 'Orc' });
-        say(units.boss, G ? 'Every coin in that chest is mine. Come take it.' : 'Pay the toll or bleed for it.');
+        say(units.lyse, G ? 'The chest is behind him. Careful.' : 'That one\'s the tollkeeper. Careful.'); aiSlot('n4 before, Lyse (the before call)');
         card(G ? 'The boss guards the hoard' : 'The boss fight', G
           ? 'The rest of the quest\'s reward sits in the toll chest behind Gorruk. You see what the last fight is for from its first second.'
           : 'The last fight. The rest of the reward waits in a room of its own after it.',
@@ -528,6 +559,7 @@ button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
           'Fight 2 won (Gorruk the Tollkeeper): +46 gold. Brann goes down: Cracked ribs. Patched up after it: Mira +45 HP, Lyse +45 HP.');
         await sleep(500, g); for (const o of BOSS) { coins(o.x, 18, o.id === 'boss' ? 6 : 3); } fxAt(.80, 40, '+46', 'gold'); countGold(st.gold, st.gold + 46, g);
         await sleep(800, g); for (const m of SQUAD) if (st.hp[m.id] > 0) { frame(units[m.id], 'celebrate'); setHp(units[m.id], Math.min(MAX, st.hp[m.id] + 45)); fx(units[m.id], '+45', 'heal'); }
+        say(units.brann, 'Ribs. Just the ribs. Go on.'); aiSlot('n4 after, Brann, down and hurt (the after call)');
         if (G) { stage.querySelector('.tag.guard')?.remove(); const t = el('div', 'tag guard', '🔓 Unguarded'); t.style.left = '93.5%'; t.style.bottom = '34%'; stage.appendChild(t); }
       } });
     B.push({ node: G ? 'boss' : 'room', title: G ? 'The hoard opens' : 'The treasure room',
@@ -561,10 +593,26 @@ button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
         banner('Quest complete');
         const got = `<div class="stake"><span>Banked</span><span class="lc r-gold"><span class="em">🪙</span>${st.gold} gold</span>${st.bag.map(x => chip(x)).join('')}</div>`;
         const lost = st.lost.length ? `<div class="stake"><span>Lost</span>${st.lost.map(x => chip(x, 'lost')).join('')}<span class="what">Mira's Roguery 12 gave 76%.</span></div>` : '';
-        card('Quest complete', 'The result card: everything banked, anything lost on the way, and who comes home hurt.', got + lost + `<div class="stake"><span>Hurt</span><span class="lc" style="--rc:#f07a6a"><span class="em">🩹</span>Brann: Cracked ribs</span></div>`,
+        const home = `<div class="stake"><span>On the way home</span></div><ul class="home"><li><b>Brann</b> (his injury): “Ribs will mend. Eat first.”</li><li><b>Mira</b> (${opt.lock === 'pass' ? 'pulling off the lock' : 'failing the lock'}): “${opt.lock === 'pass' ? 'Best lock I picked all month.' : 'That lock owes me a box.'}”</li><li><b>Lyse</b> (felling the boss): “He fell hard. Good shot, though.”</li></ul>`;
+        card('Quest complete', 'The result card: everything banked, anything lost on the way, who comes home hurt, and each merc\'s line on the way home (the after call\'s reward lines, on the topic the engine dealt).', got + lost + `<div class="stake"><span>Hurt</span><span class="lc" style="--rc:#f07a6a"><span class="em">🩹</span>Brann: Cracked ribs</span></div>` + home,
           `Quest complete. Banked: ${st.gold} gold, ${st.bag.map(x => x.name + (x.n && !x.unk ? ' ' + x.n : '')).join(', ')}.${st.lost.length ? ' Lost: Iron-bound lockbox.' : ''} Brann: Cracked ribs.`);
       } });
     return B;
+  }
+
+  // ---------------------------------------------------------------- the AI's input (prompts.json, rendered by prompts.ts)
+  const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  function marked(t) {
+    let h = esc(t);
+    h = h.replace(/(Examples? from another quest:[\s\S]*)$/, '<mark class="ex">$1</mark>'); // the shared examples close the system text
+    h = h.replace(/(Says things like: [^\n]*)/g, '<mark class="vo">$1</mark>');
+    return h;
+  }
+  function drawPrompts() {
+    const a = PR.after[`${opt.lock}-${opt.trap}`];
+    $('#pb-sys').innerHTML = marked(PR.before.system); $('#pb-user').innerHTML = marked(PR.before.user);
+    $('#pa-sys').innerHTML = marked(a.system); $('#pa-user').innerHTML = marked(a.user);
+    $('#pa-var').textContent = `lock ${opt.lock}, trap ${opt.trap}`;
   }
 
   // ---------------------------------------------------------------- navigation
@@ -573,7 +621,7 @@ button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
     const B = beats(); i = Math.max(0, Math.min(B.length - 1, k)); gen++; const g = gen;
     document.querySelectorAll('.coin').forEach(c => c.remove());
     const st = fresh(); for (let j = 0; j < i; j++) B[j].apply(st);
-    drawRoute(st, B[i].node); drawBag(st);
+    slot = ''; drawRoute(st, B[i].node); drawBag(st); drawPrompts();
     $('#beatno').textContent = `Beat ${i + 1} of ${B.length}: ${B[i].title}`;
     $('#back').disabled = i === 0; $('#next').disabled = i === B.length - 1;
     try {
