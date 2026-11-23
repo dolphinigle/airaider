@@ -61,6 +61,7 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
   <div class="sec-head"><h2>The system <span class="tag">decided</span></h2></div>
   <ul class="rules">
     <li><b>Built once, used everywhere</b> (point 229): rooms, curio images in both states (point 231), merc sprites, later building images. The frame anchors (point 194) and the battle VFX (E-0397) are part of it.</li>
+    <li><b>Draw order</b> (point 241): an image's particles draw right above that image's own layer, under anything in front of it. A room's particles go behind the units and curios, a curio's go on the curio, a sprite's on the sprite.</li>
     <li><b>Images are not designed around particles</b> (point 229): a prompt describes the thing as it is, and the particles are added after, from the image, wherever it has a source. Many images have none.</li>
     <li><b>Three parts, one source file</b> (<code>docs/design/particles.js</code>): the <b>types</b> (each one code effect), the <b>read</b> (what Haiku is asked, and the code checks) and the <b>renderer</b>.</li>
     <li><b>The type list is the game's whole list</b> (point 236): every kind of source any room, curio, sprite or building will show. When an image needs a kind that isn't here, a type is added here, one row and one effect; there is never a second list.</li>
@@ -127,6 +128,8 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
  * REBUILD THE EFFECTS (how each type looks) at the proper particle system's quality (E-0397's WebGL mock: textured GPU particles,
  * bloom, trails), but KEEP THE SYSTEM: the type list, the read and its prompt, the saved .particles.json sources and the
  * emitters(sources) -> step / draw(box, { dark }) interface.
+ * DRAW ORDER (D-1103 point 241): an image's particles draw right above that image's own layer, under anything in front of it:
+ *   a room's particles behind the units and curios, a curio's on the curio, a sprite's on the sprite.
  * Works in a page (window.Particles) and in Node (require).
  */
 (function (root) {

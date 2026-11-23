@@ -23,7 +23,7 @@
       - items can be prizes, capped at 40% of the budget.
     - **The prize list (point 215):** gold, loot box, recruit, captive and Material tickets, goods, a valuable item.
     - **Versions 13-24 (points 216-229):** the 220 LOCATIONS; curio types; a LOCATION's curios (what each holds, 1-4 skills, two states) and 12 rooms (curio types; hosts); brief and checker in `curios/`; one particle system (its page is in the docs map).
-    - **Now (points 230-239):** the vertical slice is approved (Quest Slice, https://claude.ai/artifact/SxCRotzbcbDwAH4Us2Ab74); next one more LOCATION through it, then the other 218.
+    - **Now (points 230-241):** slice approved (https://claude.ai/artifact/SxCRotzbcbDwAH4Us2Ab74); overnight: the other 218 LOCATIONs, per E-0398 README "Overnight".
   - **Sound:** the Kenney packs are in `/home/irvan/airaider-assets/sound/` (point 198); Sonniss GDC 2026 is unpacked beside them (347 WAVs, a sampler).
 - **Enemy sheets:** E-0388's set is in the game (21 of 22); E-0393's third-layout samples stand (corpses read as asleep: add a death cue). On hold (point 180).
 

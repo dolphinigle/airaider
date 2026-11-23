@@ -13,6 +13,8 @@
  * REBUILD THE EFFECTS (how each type looks) at the proper particle system's quality (E-0397's WebGL mock: textured GPU particles,
  * bloom, trails), but KEEP THE SYSTEM: the type list, the read and its prompt, the saved .particles.json sources and the
  * emitters(sources) -> step / draw(box, { dark }) interface.
+ * DRAW ORDER (D-1103 point 241): an image's particles draw right above that image's own layer, under anything in front of it:
+ *   a room's particles behind the units and curios, a curio's on the curio, a sprite's on the sprite.
  * Works in a page (window.Particles) and in Node (require).
  */
 (function (root) {

@@ -217,6 +217,14 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
 - **Version 31 (point 238):** human curios breathe: the read prompt gives every living person or creature a slight breath source (sleep too when asleep); the prisoner, the quitting bandit and the bound guard re-read, each got its breath.
 - **Approved (point 239):** the designer: "i think theyre good now". The slice's pipeline stands; one more LOCATION is drawn through it next.
 - **Version 32 (points 239-240): a second LOCATION, Vampires in the Stronghold ("the dark castle"),** designed by an Opus agent from the brief alone (a test of the brief for the other 218), drawn and read through the same pipeline: 14 rooms (gothic halls, chapel, crypt, dungeon, battlements, rose garden; boss rooms the great hall and the throne room), 14 curios (the caged prisoner, the charmed guard, the snoring steward tied to his chair when opened, the upright coffin with a clawed hand, staked when opened, the bat coffin). The agent's findings fixed in the prompt builder: one palette a location type (the woods' palette was hard-coded), no creature signs in rooms (bats broke "no creatures"), neutral scale words. Haiku found candles, braziers, rays through the windows and the steward's sleep; the code check dropped 22 false sources. The page holds both LOCATIONs (a picker), images shrunk to keep it under 16 MB. $0.34; the slice's total $1.33.
+- **Version 33 (point 241):** the room's particles draw behind the actors (an image's particles right above its own layer); people in curios vary between men and women, hot by default (brief, curio prompt).
+
+**Overnight (point 241), the plan written before the /compact:** fill in the rooms and curios of the other 218 LOCATIONs.
+  1. One Opus agent per location type, two at a time (machine limits), each with `curios/BRIEF.md`, `input.json` and the two approved examples (`curios/out/wilderness/bandits.json`, `curios/out/stronghold/vampires.json`) as quality references; each writes `curios/out/<type>/<enemy>.json` for its 22 enemy types (skipping the two done) and fixes every `check.mjs` error.
+  2. Claude spot-reads a sample of each type's files against the brief's rules (staged looks, no ground curios, captives tied up when opened, men and women, hot), re-delegates fixes.
+  3. The merge pass: exact names merged by code; an agent proposes merges of near-duplicates; a catalogue of the unified curios (where each is used).
+  4. The E-0398 page shows all 220 LOCATIONs (a picker, as the slice section) and the catalogue; records, NOW.
+  Images for the 218 only if the designer said so (see NOW).
 
 ## Verdict
 

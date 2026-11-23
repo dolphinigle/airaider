@@ -125,6 +125,8 @@ header, section { display: flex; flex-direction: column; gap: 14px; }
  * REBUILD THE EFFECTS (how each type looks) at the proper particle system's quality (E-0397's WebGL mock: textured GPU particles,
  * bloom, trails), but KEEP THE SYSTEM: the type list, the read and its prompt, the saved .particles.json sources and the
  * emitters(sources) -> step / draw(box, { dark }) interface.
+ * DRAW ORDER (D-1103 point 241): an image's particles draw right above that image's own layer, under anything in front of it:
+ *   a room's particles behind the units and curios, a curio's on the curio, a sprite's on the sprite.
  * Works in a page (window.Particles) and in Node (require).
  */
 (function (root) {
@@ -389,14 +391,16 @@ header, section { display: flex; flex-direction: column; gap: 14px; }
     if (H0.tint) { lx.save(); lx.globalCompositeOperation = 'multiply'; lx.fillStyle = `rgb(${H0.tint})`; lx.fillRect(0, 0, W, H);
       if (S.hour === 'night') { lx.globalCompositeOperation = 'source-atop'; lx.fillStyle = 'rgba(8,12,36,.35)'; lx.fillRect(0, 0, W, H); } lx.restore(); }
     if (H0.actTint) { ax.save(); ax.globalCompositeOperation = 'source-atop'; ax.fillStyle = H0.actTint; ax.fillRect(0, 0, W, H); ax.restore(); } // only over the actors' own pixels
-    cx.drawImage(land, 0, 0); cx.drawImage(act, 0, 0);
+    // point 241: an image's particles draw right above that image's own layer: the room's behind the actors, the curio's on the curio
+    const dt = Math.min(.05, (now - (frame.last || now)) / 1000); frame.last = now;
+    const dark = H0.dark, full = { x: 0, y: 0, w: W, h: H };
+    cx.drawImage(land, 0, 0);
+    const er = em('r-' + r.name, r.particles); er.step(dt); er.draw(cx, full, { dark });
+    cx.drawImage(act, 0, 0);
     // the weather (code)
     if (S.weather === 'rain') { cx.save(); cx.strokeStyle = 'rgba(200,215,235,.35)'; cx.lineWidth = 2; cx.beginPath(); for (let i = 0; i < 160; i++) { const x = ((i * 137.5 + now * .9) % (W + 200)) - 100, y = ((i * 73.1 + now * 1.6) % H); cx.moveTo(x, y); cx.lineTo(x - 12, y + 34); } cx.stroke(); cx.restore(); }
     if (S.weather === 'fog') { const f = cx.createLinearGradient(0, H * .45, 0, H); f.addColorStop(0, 'rgba(220,226,232,0)'); f.addColorStop(1, `rgba(220,226,232,${S.hour === 'night' ? .28 : .5})`); cx.fillStyle = f; cx.fillRect(0, 0, W, H); }
     // the particles: the room's, the curio's (its current state's read), the hoard's
-    const dt = Math.min(.05, (now - (frame.last || now)) / 1000); frame.last = now;
-    const dark = H0.dark, full = { x: 0, y: 0, w: W, h: H };
-    const er = em('r-' + r.name, r.particles); er.step(dt); er.draw(cx, full, { dark });
     const boxes = [[er, full]];
     if (cbox) { const ec = em(`c-${n.curio.name}-${cstate}`, CUR[n.curio.name][cstate].particles); ec.step(dt); ec.draw(cx, cbox, { dark }); boxes.push([ec, cbox]); }
     for (const [c, b] of hoard) { const eh = em(`h-${c.name}`, CUR[c.name].closed.particles); eh.step(dt); eh.draw(cx, b, { dark }); boxes.push([eh, b]); }
