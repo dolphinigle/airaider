@@ -246,6 +246,12 @@ The designer, verbatim: "so order is, engine picks athe prize first (not all pri
 
 The designer, verbatim: "(btw for the "making ai draw effects on sprite), just put this as idea for later: comparing $ between using image genrator to generate the points for teh swords etc, or usng text ai and just giving it the image and asking for coordinates". E-0389's weapon-only glow and trail need two points a frame (the hilt and the tip) on the wind-up and attack frames, and getting them automatically was its one unproven step (segmentation was the plan). Compare the cost and the hit rate of two ways: the image generator drawing the points (or a marked copy) when it draws the sheet, versus a text model with vision given the frame and asked for the coordinates. Check on E-0389's 50-frame trial set; below the confidence bar a frame falls back to the whole-body aura.
 
+## FT-029 — The full game is full screen
+
+**Status:** for the full game (D-1103 point 188) · **Reported:** 2026-11-23
+
+The designer, verbatim: "finally, pls note that for the ful game, we want EVERYTHING to be full screen instead of having borders etc like in v5. i understand in v5 we do that because its a prototype." Every screen of the full game (the board, the run's stage, home, the menus) fills the window, without v5's framed panels and page borders. v5 keeps its prototype layout.
+
 ## Source and priority
 
 Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-0376 now retained in consolidated **D-0389**. Read D-0389 for final confirmed request/training/progression rules and explicit remaining details; older drafts/rolled-Docile recommendations are superseded history. Research E-0082–0085 supplies inspiration, not evidence of airaider balance. Request/event/refactor gameplay still unimplemented. Remaining design/events separately, main UI mock, agreed implementation, focused checks/fast balance, playtest.

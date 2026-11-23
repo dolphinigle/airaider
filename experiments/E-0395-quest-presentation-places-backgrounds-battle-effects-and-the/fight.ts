@@ -11,6 +11,8 @@ const s = newGame({ seed: 11 });
 const mk = (skill: string) => newMerc(s, { battle: 1, leans: [{ group: 'Skill', name: skill, strength: 'guaranteed' }] } as any);
 const ms = [mk('Melee'), mk('Ranged'), mk('Spirit')];
 (ms[0] as any).battle[0].mods.push({ mod: 'to', type: 'Fire' });
+// D-1103 point 187: a merc that applies a status, so the foes' injured idle (weakened) shows: Lyse's Ranged ability is Weaken (her class pool's)
+if (process.argv[4] !== 'plain') { (ms[1] as any).battle[0].ability = 'weaken'; (ms[1] as any).battle[0].name = 'Weaken'; }
 import { maxHp } from '../../v5/src/engine/roster';
 const L0 = fightLine(s, ms as any, {}); const L = Math.max(1, Math.round(L0.reduce((a, m) => a + m.level, 0) / 3)); console.log('levels', L0.map(m => m.level));
 const q: any = { difficulty: 'medium', level: L, size: 3, foeRoll: 1, foeType: 'Greenskins', weak: 'Fire', resist: 'Frost', mods: [], stars: {} };

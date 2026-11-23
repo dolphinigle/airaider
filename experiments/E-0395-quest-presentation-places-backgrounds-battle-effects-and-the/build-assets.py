@@ -31,8 +31,10 @@ for k, key in {'ines': 'orc-woman/weapon-and-shield', 'sela': 'wolfkin-woman/bow
 for fr in ('rest', 'idle'):
     A[f'prisoner-{fr}'] = uri(f'units/elf-man/thrall-athletics-{fr}.webp')
 # the foes: Greenskins (E-0388's type sheet), every frame; idles and faces of the other board posters' types
-for fr in ('idle', 'idle-b', 'windup', 'attack', 'hurt', 'corpse', 'face', 'cast-windup', 'cast'):
-    A[f'orc-{fr}'] = uri(f'units/foes/type/greenskins-{fr}.webp')
+# the third layout's Greenskins sample (E-0393, point 174): its kneeling injured base and battle cry are used (point 187)
+L3 = '../../../experiments/E-0393-enemy-sprite-sheets-third-layout-narrow-corpse-pile-battle-c/samples/frames'
+for fr in ('idle', 'idle-b', 'windup', 'attack', 'hurt', 'corpse', 'face', 'cast-windup', 'cast', 'kneel', 'cry'):
+    A[f'orc-{fr}'] = uri(f'{L3}/greenskins-{fr}.webp')
 for t in ('skeletons', 'cultists', 'beasts', 'bandits'):
     A[f'{t}-idle'] = uri(f'units/foes/type/{t}-idle.webp', 0.35)
     A[f'{t}-face'] = uri(f'units/foes/type/{t}-face.webp', 0.35)

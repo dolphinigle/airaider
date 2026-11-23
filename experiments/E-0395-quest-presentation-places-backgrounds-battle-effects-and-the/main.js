@@ -11,16 +11,17 @@ const HAS_PLACES = typeof window.Places === 'object' && typeof window.Places.dra
 // ------------------------------------------------------------------ the cast
 const MERC = {
   brann: { name: 'Brann', cls: 'Melee', type: 'Fire', move: 'Kindling Cleave', mech: 'Slow Cleave', mc: 'var(--c-brann)', hex: '#ff8a3d', melee: true, aura: 'aura-fire' },
-  lyse: { name: 'Lyse', cls: 'Ranged', type: 'Physical', move: 'Twin Fang', mech: 'Double Attack', mc: 'var(--c-lyse)', hex: '#7fd6a0', shot: 'arrow' },
+  lyse: { name: 'Lyse', cls: 'Ranged', type: 'Physical', move: 'Hamstring Shot', mech: 'Weaken', mc: 'var(--c-lyse)', hex: '#7fd6a0', shot: 'arrow' },
   mira: { name: 'Mira', cls: 'Spirit', type: 'Spirit', move: 'Sun Bulwark', mech: 'Shield Wall', mc: 'var(--c-mira)', hex: '#ffd970', shot: 'orb' },
   ines: { name: 'Ines', cls: 'Melee', type: 'Physical', mc: 'var(--c-ines)', hex: '#e07a6a' },
   sela: { name: 'Sela', cls: 'Ranged', type: 'Frost', mc: 'var(--c-sela)', hex: '#8fdcff' },
 };
 const SIMID = { m7: 'brann', m8: 'lyse', m9: 'mira' };
 const mid = id => SIMID[id] || id;
-const FOE_LABEL = { Paladin: 'Orc Paladin', Rogue: 'Goblin Rogue', Thrower: 'Goblin Thrower', Witch: 'Orc Witch', Heavyweight: 'Ogre Heavyweight', 'Animal Master': 'Gorruk', Alchemist: 'Goblin Alchemist' };
+const FOE_LABEL = { 'Support Mage': 'Orc Shaman', Paladin: 'Orc Paladin', Rogue: 'Goblin Rogue', Thrower: 'Goblin Thrower', Witch: 'Orc Witch', Heavyweight: 'Ogre Heavyweight', 'Animal Master': 'Gorruk', Alchemist: 'Goblin Alchemist' };
 const CASTS = new Set(['selfheal', 'guard', 'area', 'areadot', 'heal', 'ward', 'rally', 'inspire', 'empower']);
-const ABIL_LABEL = { selfheal: 'Self Heal', guard: 'Guard', area: 'Area Attack', areadot: 'Area DoT', dot: 'Poison Strike', heavy: 'Heavy Attack', stun: 'Stun', rally: 'Rally', empower: 'Empower' };
+const STATUS = { weak: ['⬇', 'Weakened', 'st-weak'], poison: ['☠', 'Poisoned', 'st-poison'], stun: ['💫', 'Stunned', 'st-stun'] };
+const ABIL_LABEL = { heal: 'Heal', selfheal: 'Self Heal', guard: 'Guard', area: 'Area Attack', areadot: 'Area DoT', dot: 'Poison Strike', heavy: 'Heavy Attack', stun: 'Stun', rally: 'Rally', empower: 'Empower' };
 const EL = { // particle palettes by damage type
   Fire: ['#fff3b0', '#ffc35a', '#ff7a2b', '#e0381a'], Physical: ['#ffffff', '#f1ead6', '#cfc6ae'], Spirit: ['#fffbe0', '#ffe68a', '#f2c443'],
   Frost: ['#effcff', '#a8e8ff', '#5ab8f0'], Poison: ['#e8ffd0', '#9be86a', '#4fa83a'], Foe: ['#ffffff', '#ffd0c4', '#ff6a55'],
@@ -82,13 +83,14 @@ function makeStage(root) {
     u.cx = cx; u.cy = S.H * (1 - (u.bottom ?? 5) / 100) - h * (u.foe ? .36 : .45); u.top = S.H * (1 - (u.bottom ?? 5) / 100) - h * (u.foe ? .78 : .9);
     if (u.bar) { u.bar.style.left = cx + 'px'; u.bar.style.width = Math.max(44, nw * .42) + 'px'; u.bar.style.bottom = Math.max(1, (u.bottom ?? 5) - 3.2) + '%'; }
     if (u.tagEl) u.tagEl.style.left = cx + 'px';
+    if (u.stx) { u.stx.style.left = cx + 'px'; u.stx.style.bottom = ((u.bottom ?? 5) + .6) + '%'; }
   };
   S.add = (id, art, o = {}) => {
     const u = { id, art, x: o.x ?? .5, wx: o.wx, anchor: o.wx != null, par: o.par, foe: !!o.foe, flip: !!o.flip, scale: o.scale, hp: o.hp ?? 100, max: o.max ?? o.hp ?? 100, name: o.name || '', bottom: o.bottom, f: '' };
     u.el = el('div', `u${u.foe ? ' foe' : ''}${u.flip ? ' flipped' : ''}${o.cls ? ' ' + o.cls : ''}`); u.bd = el('div', 'bd'); u.img = el('img'); u.img.alt = u.name; u.bd.appendChild(u.img); u.el.appendChild(u.bd);
     if (o.z) u.el.style.zIndex = o.z;
     S.world.appendChild(u.el);
-    if (o.bar) { u.bar = el('div', `hpb${u.foe ? ' foe' : ''}`, '<s></s><i></i><span class="ward"></span><b></b>'); S.world.appendChild(u.bar); }
+    if (o.bar) { u.bar = el('div', `hpb${u.foe ? ' foe' : ''}`, '<s></s><i></i><span class="ward"></span><b></b>'); S.world.appendChild(u.bar); u.stx = el('div', 'stx'); S.world.appendChild(u.stx); }
     S.units[id] = u; S.frame(u, o.frame || 'idle'); if (u.bar) S.setHp(u, u.hp, true);
     return u;
   };
@@ -98,6 +100,15 @@ function makeStage(root) {
     const p = (100 * u.hp / u.max) + '%'; $('i', u.bar).style.width = p; if (now) $('s', u.bar).style.width = p; else requestAnimationFrame(() => { $('s', u.bar).style.width = p; });
     $('b', u.bar).textContent = `${u.name && S.W > 640 ? u.name + ' ' : ''}${Math.ceil(u.hp)}`;
   };
+  // D-1103 point 187: the rest pose. A foe weakened or poisoned idles in its injured (kneeling) frame; hurt stays the flinch when hit
+  S.rest = u => { if (u.hp <= 0) return; S.frame(u, u.injured && A[`${u.art}-kneel`] ? 'kneel' : 'idle'); };
+  S.setStatus = (u, set) => {
+    const key = [...set].sort().join(','); if (u.stKey === key) return; u.stKey = key;
+    if (u.stx) u.stx.innerHTML = [...set].map(k => `<span class="${STATUS[k][2]}">${STATUS[k][0]} ${STATUS[k][1]}</span>`).join('');
+    const inj = u.foe && (set.has('weak') || set.has('poison'));
+    if (inj !== !!u.injured) { u.injured = inj; if (u.f === 'idle' || u.f === 'idle-b' || u.f === 'kneel') S.rest(u); }
+    u.el.classList.toggle('poison', set.has('poison'));
+  };
   S.tag = (u, text, cls = '') => { u.tagEl?.remove(); const t = el('div', `tagd ${cls}`, text); t.style.bottom = (u.foe ? 82 : 70) + '%'; S.world.appendChild(t); u.tagEl = t; S.placeU(u); return t; };
   S.say = (u, text, ms = 2200) => {
     $$('.say', S.hud).forEach(s => s.remove()); const s = el('div', 'say', text);
@@ -105,9 +116,10 @@ function makeStage(root) {
     S.after(ms, () => s.remove()); return s;
   };
   S.num = (u, text, o = {}) => {
-    const n = el('div', 'num', `${text}${o.word ? `<span class="w">${o.word}</span>` : ''}`);
+    const n = el('div', `num${o.badge ? ' hasb' : ''}`, `${o.badge ? `<span class="bws">${o.badge}</span>` : ''}${text}${o.word ? `<span class="w">${o.word}</span>` : ''}`);
     n.style.setProperty('--fs', (o.size || 18) + 'px'); n.style.setProperty('--c', o.color || '#fff'); n.style.setProperty('--dur', (o.dur || 1.05) + 's'); n.style.setProperty('--dx', (o.dx ?? rnd(-16, 16)) + 'px');
-    n.style.left = (u.cx / S.W * 100 + (o.ox || 0)) + '%'; n.style.top = ((u.top - 6) / S.H * 100 + (o.oy || 0)) + '%';
+    const now = performance.now(); u.numAt = (u.numAt || []).filter(x => now - x < 450); const stack = u.numAt.length; u.numAt.push(now); // numbers landing together stack, not overlap
+    n.style.left = (u.cx / S.W * 100 + (o.ox || 0) + stack * 2.2) + '%'; n.style.top = ((u.top - 6) / S.H * 100 + (o.oy || 0) - stack * 7) + '%';
     S.hud.appendChild(n); setTimeout(() => n.remove(), (o.dur || 1.05) * 1000 / S.speed + 400); return n;
   };
   S.label = (u, text, sub, foe) => {
@@ -187,15 +199,15 @@ function bagHud(S, bag) {
   b.innerHTML = `<span class="ic">🎒</span><span>🪙 ${bag.gold}</span><span class="items">${bag.items.map(x => (x.ic ? `<img src="${x.ic}" alt="">` : `<span class="em">${x.unk ? '❔' : x.em}</span>`)).join('')}</span>`;
   return b;
 }
-async function lootShow(S, items, from, bag) {
+async function lootShow(S, items, from, bag, claim) {
   const box = el('div', 'lootshow'); S.hud.appendChild(box);
   const nodes = items.map(x => { const d = el('div', `li ${x.r || ''}`, `<div class="art"><div class="rays"></div><div class="glow"></div>${x.unk ? '<div class="unk">?</div>' : x.ic ? `<img src="${x.ic}" alt="">` : `<span class="em">${x.em}</span>`}${sparks()}</div><span class="nm">${x.label}</span>`); box.appendChild(d); return d; });
   const sr = S.root.getBoundingClientRect();
   nodes.forEach((d, k) => { const src = items[k].from || from, r = d.getBoundingClientRect(); d.style.transition = 'none'; d.style.opacity = '0'; d.style.transform = `translate(${sr.left + src.x * sr.width - (r.left + r.width / 2)}px, ${sr.bottom - src.b / 100 * sr.height - (r.top + r.height / 2)}px) scale(.2)`; });
   void box.offsetWidth;
-  for (const d of nodes) { await S.sleep(220); d.style.transition = ''; d.style.opacity = '1'; d.style.transform = ''; burst(S, 'mote', d.getBoundingClientRect().left - sr.left + 40, 90, 8, { el: 'Spirit' }); }
-  await S.sleep(1600);
-  const hb = bagHud(S, bag.before || bag);
+  for (const d of nodes) { await S.sleep(220); SFX.coin(nodes.indexOf(d)); d.style.transition = ''; d.style.opacity = '1'; d.style.transform = ''; burst(S, 'mote', d.getBoundingClientRect().left - sr.left + 40, 90, 8, { el: 'Spirit' }); }
+  await (claim ? claim() : S.sleep(1600)); // auto: held to be read; click mode: waits for Claim
+  const hb = bagHud(S, bag.before || bag); SFX.claim();
   nodes.forEach((d, k) => setTimeout(() => {
     const art = $('.art', d), r = art.getBoundingClientRect(), t = hb.getBoundingClientRect();
     const f = el('div', 'flyer', $('img, .em, .unk', art).outerHTML); Object.assign(f.style, { left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px' });
@@ -209,7 +221,7 @@ async function lootShow(S, items, from, bag) {
 
 // ------------------------------------------------------------------ the fight replay: the sim's events, drawn
 const tierOf = (h, t, isLastKill, killsBig) => {
-  const share = h.amount / Math.max(1, t.max), crit = h.tags.includes('crit'), weak = h.tags.some(x => x.startsWith('weak'));
+  const share = h.amount / Math.max(1, t.max), crit = h.tags.includes('crit'), weak = h.tags.some(x => x.startsWith('weak to'));
   if (h.hp === 0 && (isLastKill || killsBig)) return 3;
   if (share >= .3 || (crit && weak)) return 3;
   if (crit || weak || h.hp === 0 || share >= .15) return 2;
@@ -224,6 +236,14 @@ function playFight(S, fight, o) {
   for (const u of start.units) { nextAt[mid(u.id)] = u.first; lastAt[mid(u.id)] = 0; }
   const killer = {};
   let lastCut = -9, T = 0;
+  const win = {}, addW = (id, k, a, b) => (win[mid(id)] ??= []).push({ k, a, b });
+  const cdOf = Object.fromEntries(start.units.map(u => [u.id, u.cooldown])), abOf = Object.fromEntries(start.units.map(u => [u.id, u.ability]));
+  const lastTick = (id, from) => { let at = from; for (const x of ev) if (x.t === 'hurt' && x.unit === id && x.cause === 'DoT' && x.at > at && x.at - at <= 1.3) at = x.at; return at; };
+  for (const e of ev) if (e.t === 'act') {
+    for (const h of e.hits) { if (abOf[e.unit] === 'weaken' && h.amount > 0) addW(h.to, 'weak', e.at, e.at + (cdOf[e.unit] || 2)); if (h.tags.includes('DoT')) addW(h.to, 'poison', e.at, lastTick(h.to, e.at) + .3); }
+    for (const h of e.help || []) if (h.kind === 'push') addW(h.to, 'stun', e.at, e.at + .9);
+  }
+  const statusTick = () => { for (const [id, ws] of Object.entries(win)) { const u = units[id]; if (!u || u.hp <= 0) { if (u) S.setStatus(u, new Set()); continue; } S.setStatus(u, S.juice ? new Set(ws.filter(w => T >= w.a && T < w.b).map(w => w.k)) : new Set()); } };
   const Q = [];
   for (const e of ev) {
     if (e.t === 'act') {
@@ -244,9 +264,10 @@ function playFight(S, fight, o) {
       while (Q.length && Q[0].t <= T) {
         const q = Q.shift();
         try { handle(q); } catch (err) { console.error(err); }
-        if (q.k === 'fightEnd') { S.onTick = null; o.strip && o.strip(T, nextAt, lastAt, true); resolve(q.e); return; }
+        if (q.k === 'fightEnd') { for (const u of Object.values(units)) if (u.stx) S.setStatus(u, new Set()); S.onTick = null; o.strip && o.strip(T, nextAt, lastAt, true); resolve(q.e); return; }
         if (S.rate(performance.now()) === 0) break; // a hit-stop began: the rest waits
       }
+      statusTick();
       o.strip && o.strip(T, nextAt, lastAt);
       if (o.clock) o.clock.textContent = `${T.toFixed(1)} s`;
     };
@@ -257,13 +278,13 @@ function playFight(S, fight, o) {
       if (!q.atk || q.atk.hp <= 0) return;
       if (J) S.frame(q.atk, q.merc ? 'windup' : CASTS.has(abilOf(e.unit)) ? 'cast-windup' : 'windup');
       // a big moment is announced before it lands: the merc's cut-in holds the fight (the anticipation)
-      if (J && q.merc && q.maxTier >= 3 && T - lastCut > 2.5) { lastCut = T; cutin(S, mid(e.unit)); S.hitstop(950); }
+      if (J && q.merc && q.maxTier >= 3 && T - lastCut > 2.5) { lastCut = T; cutin(S, mid(e.unit)); SFX.swish(); S.hitstop(480); }
       return;
     }
-    if (q.k === 'shoot') { const m = MERC[mid(e.unit)], t = units[mid(e.hits[0]?.to)]; if (t && q.atk) proj(S, m.shot, q.atk.cx + 30, q.atk.cy - 10, t.cx, t.cy, m.shot === 'orb' ? m.hex : '#fff', .16); return; }
+    if (q.k === 'shoot') { const m = MERC[mid(e.unit)], t = units[mid(e.hits[0]?.to)]; if (t && q.atk && S.juice) SFX.shot(); if (t && q.atk) proj(S, m.shot, q.atk.cx + 30, q.atk.cy - 10, t.cx, t.cy, m.shot === 'orb' ? m.hex : '#fff', .16); return; }
     if (q.k === 'lunge') { const t = units[mid(e.hits[0]?.to)]; if (t && q.atk) S.lunge(q.atk, Math.max(0, (t.cx - q.atk.cx) - S.uh() * .55), 260); return; }
     if (q.k === 'act') return act(q);
-    if (q.k === 'hurt') { const u = units[mid(e.unit)]; if (!u) return; S.setHp(u, e.hp); if (e.amount >= .5) S.num(u, `−${fmt(e.amount)}`, { size: 13, color: '#b8f08a', dur: .8 }); if (u.foe === false && st[mid(e.unit)]) st[mid(e.unit)].taken += e.amount; return; }
+    if (q.k === 'hurt') { const u = units[mid(e.unit)]; if (!u) return; S.setHp(u, e.hp); if (e.amount >= 2) S.num(u, `−${fmt(e.amount)}`, { size: 13, color: '#b8f08a', dur: .8 }); if (u.foe === false && st[mid(e.unit)]) st[mid(e.unit)].taken += e.amount; return; }
     if (q.k === 'down') return down(e);
     if (q.k === 'heal') return;
   }
@@ -273,33 +294,37 @@ function playFight(S, fight, o) {
     if (!a || a.hp <= 0) return;
     const id = mid(e.unit), M = MERC[id], cast = !merc && CASTS.has(abilOf(e.unit));
     S.frame(a, merc ? 'attack' : cast ? 'cast' : 'attack');
-    S.after(merc ? 380 : 320, () => { if (a.hp > 0 && (a.f === 'attack' || a.f === 'cast')) S.frame(a, 'idle'); });
+    S.after(merc ? 380 : 320, () => { if (a.hp > 0 && (a.f === 'attack' || a.f === 'cast')) S.rest(a); });
     if (merc) { lastAt[id] = e.at; nextAt[id] = e.next; o.pulse && o.pulse(id); }
     else { lastAt[e.unit] = e.at; nextAt[e.unit] = e.next; }
     // the ability's name over the user, the rule that touched it under it (Lumbering +15%, Slow Start +2%)
     if (J) {
       const rule = (e.tags || []).filter(t => /%/.test(t)).join(' · ');
       if (merc) S.label(a, M.move, rule || null);
-      else if (cast || q.maxTier >= 2) S.label(a, ABIL_LABEL[abilOf(e.unit)] || e.move, null, true);
+      else if (cast) S.label(a, ABIL_LABEL[abilOf(e.unit)] || e.move, null, true);
     }
+    if (merc && J && M.melee) SFX.slash();
     if (merc && J && M.melee) slash(S, (units[mid(e.hits[0]?.to)] || a).cx, (units[mid(e.hits[0]?.to)] || a).cy - 10, EL[M.type][2], 1 + (q.maxTier - 1) * .25);
-    let worst = 0;
+    let worst = 0, anyWeak = false, anyCrit = false;
     e.hits.forEach((h, i) => {
       const t = units[mid(h.to)]; if (!t) return;
       const tier = tierOf(h, t, h.hp === 0 && e.at === lastDownAt, big.has(h.to)); worst = Math.max(worst, tier);
-      const blocked = h.tags.find(x => x.startsWith('block')), weak = h.tags.some(x => x.startsWith('weak')), crit = h.tags.includes('crit'), dot = h.tags.includes('DoT');
-      const type = merc ? (M.type === 'Fire' && !h.tags.some(x => x.startsWith('weak')) && !(e.tags || []).includes('to Fire') ? 'Physical' : M.type) : dot ? 'Poison' : 'Foe';
+      const blocked = h.tags.find(x => x.startsWith('block')), weak = h.tags.some(x => x.startsWith('weak to')), crit = h.tags.includes('crit'), dot = h.tags.includes('DoT'); if (weak) anyWeak = true; if (crit) anyCrit = true;
+      const type = merc ? (M.type === 'Fire' && !h.tags.some(x => x.startsWith('weak to')) && !(e.tags || []).includes('to Fire') ? 'Physical' : M.type) : dot ? 'Poison' : 'Foe';
       S.setHp(t, h.hp);
       if (merc && st[id]) { st[id].dealt += h.amount; if (weak) st[id].weak++; if (crit) st[id].crits++; if (h.amount > st[id].best.amount) st[id].best = { amount: h.amount, on: t.name, weak, crit, move: M.move }; }
       if (!merc && st[mid(h.to)]) st[mid(h.to)].taken += h.amount;
       if (h.hp === 0 && merc) killer[h.to] = id;
       // the impact
-      if (h.amount > 0.05) { S.flash(t, tier >= 2 ? 90 : 55); if (t.hp > 0 && tier >= 2 && t.f !== 'hurt') { S.frame(t, 'hurt'); S.after(260, () => { if (t.hp > 0 && t.f === 'hurt') S.frame(t, 'idle'); }); } }
+      if (h.amount > 0.05) { S.flash(t, tier >= 2 ? 90 : 55); if (t.hp > 0 && tier >= 2 && t.f !== 'hurt') { S.frame(t, 'hurt'); S.after(260, () => { if (t.hp > 0 && t.f === 'hurt') S.rest(t); }); } }
       S.knock(t, (t.foe ? 1 : -1) * (tier * 5));
       const sz = J ? [0, 15, 22, 32][tier] : 16;
       const col = !J ? '#fff' : weak ? 'var(--fire)' : crit ? '#ffe066' : merc ? '#fff' : '#ffb0a0';
-      const word = J ? (weak && crit ? 'WEAK · CRIT!' : weak ? 'WEAK!' : crit ? 'CRIT!' : blocked ? `🛡 ${blocked.replace('block ', '')}` : null) : (h.tags.filter(x => !x.startsWith('cleave') && x !== 'DoT')[0] || null);
-      if (h.amount > 0.05) S.after(i * 70, () => S.num(t, fmt(h.amount), { size: sz, color: col, word, dur: tier >= 3 ? 1.35 : 1.05 }));
+      const EICON = { Fire: '🔥', Frost: '❄️', Spirit: '✨', Storm: '⚡', Dark: '🌑' };
+      const badge = J ? [weak ? `<b class="bw weak">${EICON[M?.type] || ''}WEAK</b>` : '', crit ? '<b class="bw crit">💥CRIT</b>' : ''].join('') : '';
+      const weakened = h.tags.find(x => /^weak −/.test(x));
+      const word = J ? (badge ? null : weakened ? `⬇ ${weakened.replace('weak ', '')}` : blocked ? `🛡 ${blocked.replace('block ', '')}` : null) : (h.tags.filter(x => !x.startsWith('cleave') && x !== 'DoT')[0] || null);
+      if (h.amount >= 1 || tier >= 2) S.after(i * 70, () => S.num(t, fmt(h.amount), { size: sz, color: col, word, badge, dur: badge ? 1.5 : tier >= 3 ? 1.35 : 1.05 }));
       else if (blocked && J) S.num(t, '🛡', { size: 14, color: 'var(--ward)', dur: .7 });
       if (J) {
         const pe = EL[type] ? type : 'Physical', n = [0, 6, 14, 26][tier];
@@ -310,15 +335,16 @@ function playFight(S, fight, o) {
         if (!merc) burst(S, 'drop', t.cx, t.cy, 4 + tier * 3, { el: 'Foe', v: 260 });
         if (tier >= 2) ring(S, t.cx, t.cy, '#fff', 30 + tier * 14, 2);
       }
-      if (dot && !merc) { t.el.classList.add('poison'); S.after(3000, () => t.el.classList.remove('poison')); }
+      
     });
+    if (J && worst) { SFX.hit(merc ? (anyWeak ? M.type : M.type === 'Fire' ? 'Physical' : M.type) : e.hits.some(h => h.tags.includes('DoT')) ? 'Poison' : 'Foe', worst); if (anyWeak) SFX.weak(); if (anyCrit) SFX.crit(); }
     if (J) {
       if (worst === 2) { S.hitstop(70); S.shake(4, 180); }
       if (worst >= 3) { S.hitstop(150); S.shake(10, 320); const t = units[mid(e.hits.find(h => h.amount > 0)?.to)]; if (t) S.punch(1.06, t.cx / S.W, t.cy / S.H, 480); }
     }
     for (const h of e.help || []) {
       const t = units[mid(h.to)]; if (!t) continue;
-      if (h.kind === 'ward') { if (merc && st[id]) st[id].warded += h.amount; const w = $('.ward', t.bar); if (w) { w.classList.add('on'); S.after(1600, () => w.classList.remove('on')); } if (J && merc) { ring(S, t.cx, t.cy, '#7fb8ff', 70, 5, .45); S.num(t, `+${fmt(h.amount)}`, { size: 14, color: 'var(--ward)', word: 'WARD', oy: 4 }); } }
+      if (h.kind === 'ward') { if (merc && st[id]) st[id].warded += h.amount; const w = $('.ward', t.bar); if (w) { w.classList.add('on'); S.after(1600, () => w.classList.remove('on')); } if (J && merc) { SFX.ward(); ring(S, t.cx, t.cy, '#7fb8ff', 70, 5, .45); S.num(t, `+${fmt(h.amount)}`, { size: 14, color: 'var(--ward)', word: 'WARD', oy: 4 }); } }
       if (h.kind === 'heal') { S.setHp(t, h.hp); S.num(t, `+${fmt(h.amount)}`, { size: 15, color: 'var(--ok-l)' }); if (J) burst(S, 'mote', t.cx, t.cy, 10, { el: 'Poison' }); }
       if (h.kind === 'push') { nextAt[mid(h.to)] = h.next; if (J) S.num(t, 'STUNNED', { size: 13, color: '#d9b8ff', oy: -4, dur: .9 }); }
       if (h.kind === 'rally') { if (J) { t.el.classList.add('rallied'); S.after(700, () => t.el.classList.remove('rallied')); } nextAt[h.to] = h.next; }
@@ -330,7 +356,7 @@ function playFight(S, fight, o) {
       const last = e.at === lastDownAt && ev.filter(x => x.t === 'down' && x.side === 'foe' && x.at === lastDownAt).pop() === e;
       const bigOne = big.has(e.unit) || last;
       const k = killer[e.unit];
-      S.flash(u, 140); S.knock(u, bigOne ? 34 : 18);
+      S.flash(u, 140); S.knock(u, bigOne ? 34 : 18); if (J) SFX.kill(bigOne);
       S.after(J ? 150 : 0, () => { S.frame(u, 'corpse'); u.el.classList.remove('aura-boss', 'aura-elite'); if (u.bar) u.bar.style.opacity = '0'; });
       if (J) { burst(S, 'spark', u.cx, u.cy, bigOne ? 30 : 12, { el: 'Foe', v: 300 }); burst(S, 'drop', u.cx, u.cy + 20, 10, { el: 'Foe' }); }
       if (bigOne) { S.slowmo(last ? 900 : 600); S.punch(last ? 1.08 : 1.05, u.cx / S.W, u.cy / S.H, 900); }
@@ -339,16 +365,55 @@ function playFight(S, fight, o) {
     } else {
       const id = mid(e.unit); S.frame(u, 'hurt'); u.el.classList.add('down'); if (u.bar) u.bar.style.opacity = '.5'; S.tag(u, 'Down');
       if (st[id]) st[id].down = true;
-      if (J) { S.vigEl.classList.add('on'); S.after(900, () => S.vigEl.classList.remove('on')); S.slowmo(700); S.shake(8, 300); }
+      if (J) { SFX.down(); S.vigEl.classList.add('on'); S.after(900, () => S.vigEl.classList.remove('on')); S.slowmo(700); S.shake(8, 300); }
       o.onMercDown && o.onMercDown(id);
     }
   }
 }
+
+// ------------------------------------------------------------------ sound (D-1103 point 185): stand-ins synthesized in the browser, no files
+const SFX = (() => {
+  let ac = null, master = null, nbuf = null, on = true;
+  const ctx = () => {
+    if (!on) return null;
+    try { if (!ac) { ac = new (window.AudioContext || window.webkitAudioContext)(); master = ac.createGain(); master.gain.value = .45; master.connect(ac.destination); } if (ac.state === 'suspended') ac.resume(); } catch { return null; }
+    return ac;
+  };
+  const buf = a => { if (nbuf) return nbuf; nbuf = a.createBuffer(1, a.sampleRate, a.sampleRate); const d = nbuf.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; return nbuf; };
+  function noise(dur, type, f0, f1, g = .5, delay = 0) {
+    const a = ctx(); if (!a) return; const t = a.currentTime + delay, s = a.createBufferSource(), fl = a.createBiquadFilter(), gn = a.createGain();
+    s.buffer = buf(a); fl.type = type; fl.frequency.setValueAtTime(f0, t); fl.frequency.exponentialRampToValueAtTime(Math.max(30, f1), t + dur);
+    gn.gain.setValueAtTime(g, t); gn.gain.exponentialRampToValueAtTime(.001, t + dur); s.connect(fl).connect(gn).connect(master); s.start(t, Math.random() * .5); s.stop(t + dur + .02);
+  }
+  function tone(f0, f1, dur, type = 'sine', g = .4, delay = 0) {
+    const a = ctx(); if (!a) return; const t = a.currentTime + delay, o = a.createOscillator(), gn = a.createGain();
+    o.type = type; o.frequency.setValueAtTime(f0, t); o.frequency.exponentialRampToValueAtTime(Math.max(20, f1), t + dur);
+    gn.gain.setValueAtTime(.0001, t); gn.gain.exponentialRampToValueAtTime(g, t + .006); gn.gain.exponentialRampToValueAtTime(.001, t + dur); o.connect(gn).connect(master); o.start(t); o.stop(t + dur + .02);
+  }
+  return {
+    set on(v) { on = v; }, get on() { return on; }, unlock: ctx,
+    hit(el, tier) { const k = [0, .3, .5, .8][tier] || .3; tone(150, 48, .1 + .05 * tier, 'sine', k); noise(.07 + .03 * tier, 'lowpass', 2600, 300, k * .7); if (el === 'Fire') noise(.32, 'bandpass', 700, 2600, k * .55); if (el === 'Spirit') tone(880, 1320, .22, 'triangle', k * .25); if (el === 'Poison') noise(.22, 'highpass', 3200, 1500, .12); },
+    slash() { noise(.13, 'bandpass', 1500, 5200, .22); },
+    shot() { noise(.09, 'highpass', 4200, 2000, .16); tone(900, 480, .08, 'triangle', .07); },
+    weak() { tone(520, 820, .16, 'sawtooth', .09); noise(.28, 'bandpass', 600, 2200, .28); },
+    crit() { tone(1600, 1600, .14, 'square', .06); tone(2400, 2350, .24, 'sine', .12, .02); },
+    swish() { noise(.26, 'bandpass', 500, 4200, .32); tone(240, 120, .26, 'sawtooth', .06); },
+    kill(big) { tone(110, 38, big ? .6 : .28, 'sine', big ? .9 : .5); noise(big ? .55 : .22, 'lowpass', 1300, 80, big ? .55 : .3); },
+    down() { tone(196, 98, .5, 'sawtooth', .14); tone(233, 110, .5, 'sawtooth', .11); tone(70, 38, .45, 'sine', .55); },
+    ward() { tone(620, 930, .26, 'sine', .1); },
+    coin(i = 0) { tone(1318, 1318, .1, 'triangle', .15, i * .08); tone(1975, 1975, .16, 'triangle', .1, i * .08 + .05); },
+    claim() { [784, 988, 1175].forEach((f, i) => tone(f, f, .15, 'triangle', .13, i * .05)); },
+    fanfare() { [523, 659, 784, 1046].forEach((f, i) => tone(f, f, i === 3 ? .5 : .22, 'square', .06, i * .1)); },
+    drum() { tone(92, 38, .8, 'sine', 1); noise(.7, 'lowpass', 900, 60, .55); tone(62, 30, 1.1, 'sine', .7, .32); noise(.5, 'lowpass', 500, 60, .4, .32); },
+    lvl() { [523, 659, 784, 1046, 1318].forEach((f, i) => tone(f, f, .22, 'triangle', .13, i * .08)); },
+    step() { noise(.045, 'lowpass', 520, 180, .07); },
+  };
+})();
 const fmt = n => (n >= 10 ? Math.round(n) : Math.round(n * 10) / 10).toString();
 function cutin(S, id) {
   const M = MERC[id], c = el('div', 'cutin', `<img src="${A[id + '-face-serious'] || A[id + '-face']}" alt=""><div class="t"><span>${M.name} · ${M.cls}${M.type !== 'Physical' && M.type !== 'Spirit' ? ' · ' + M.type : ''}</span><b>${M.move}</b></div>`);
   c.style.setProperty('--cc', M.hex); S.hud.appendChild(c); S.dimEl.classList.add('on');
-  setTimeout(() => { S.dimEl.classList.remove('on'); }, 900 / S.speed); setTimeout(() => c.remove(), 1300 / S.speed);
+  setTimeout(() => { S.dimEl.classList.remove('on'); }, 450 / S.speed); setTimeout(() => c.remove(), 720 / S.speed);
 }
 
 // ------------------------------------------------------------------ the squad strip and the live meter (the run view)
@@ -372,7 +437,14 @@ const RUN = (() => {
   const LOCKBOX = [
     { ic: A['good-iron'], label: 'Iron ×6', r: 'r-green' }, { ic: A['good-magic-scrolls'], label: 'Magic scrolls ×2', r: 'r-blue' }, { em: '🪙', label: '14 gold', gold: 14, r: 'r-gold' }];
   const HOARD = [{ em: '🪙', label: '120 gold', gold: 120, r: 'r-gold' }, { ic: A['good-hides'], label: 'Hides ×6', r: 'r-green' }, { ic: A['good-gems'], label: 'Gems ×2', r: 'r-blue' }, { unk: true, label: 'Unknown recruit 2★', r: 'r-purple', from: { x: .83, b: 28 } }];
-  let stats, bag, hp, playing = false;
+  let stats, bag, hp, playing = false, adv = 'auto';
+  // D-1103 point 182: two ways to watch. Auto runs on its own; Click waits for the player before each fight and on each claim.
+  function gate(label, sub) {
+    if (adv !== 'click') return Promise.resolve();
+    const g = S.gen, b = el('button', 'gate', `${label}${sub ? `<small>${sub}</small>` : ''}`); b.type = 'button'; S.hud.appendChild(b);
+    return new Promise(res => { b.onclick = () => { if (g !== S.gen) return; b.remove(); res(); }; });
+  }
+  const claim = () => (adv === 'click' ? gate('✋ Claim', 'into the bag') : S.sleep(1600));
   const MAXHP = {}; for (const u of FIGHTS[0].events[0].units) if (u.side === 'merc') MAXHP[mid(u.id)] = u.maxHp;
   const NODES = [{ k: 'start', ic: '🏕️', lab: 'Setting out' }, { k: 'f1', ic: '⚔️', lab: 'Ambush at the ford' }, { k: 'chest', ic: '🔒', lab: 'Locked chest' }, { k: 'boss', ic: '👑', lab: 'The toll-house' }];
   const SKY = t => (t < .2 ? '🌅' : t < .6 ? '☀️' : t < .85 ? '🌇' : '🌙');
@@ -411,16 +483,16 @@ const RUN = (() => {
     }
   }
   function foes(fight, at) {
-    const n = fight.foes.length, xs = n === 4 ? [.6, .7, .8, .9] : [.62, .75, .88];
+    const n = fight.foes.length, xs = n === 4 ? [.6, .7, .8, .9] : n === 2 ? [.66, .84] : [.62, .75, .88];
     fight.foes.forEach((f, i) => {
       const u0 = fight.events[0].units.find(x => x.id === f.id);
-      const u = S.add(f.id, 'orc', { wx: at + xs[i], foe: true, hp: u0.hp, max: u0.maxHp, name: FOE_LABEL[f.arch] || f.arch, bar: true, scale: f.ver === 'boss' ? 1.28 : f.ver === 'elite' ? 1.1 : 1, cls: S.juice ? (f.ver === 'boss' ? 'aura-boss' : f.ver === 'elite' ? 'aura-elite' : '') : '', z: 2 });
+      const u = S.add(f.id, 'orc', { wx: at + xs[i], foe: true, hp: u0.hp, max: u0.maxHp, name: f.ver === 'boss' ? 'Gorruk' : FOE_LABEL[f.arch] || f.arch, bar: true, scale: f.ver === 'boss' ? 1.28 : f.ver === 'elite' ? 1.1 : 1, cls: S.juice ? (f.ver === 'boss' ? 'aura-boss' : f.ver === 'elite' ? 'aura-elite' : '') : '', z: 2 });
       u.idleK = i;
     });
   }
   function idleBob(on) { // the idle breath: base-1 and base-2 alternate (point 174)
     clearInterval(idleBob.t); if (!on) return;
-    let k = 0; idleBob.t = setInterval(() => { k++; for (const u of Object.values(S.units)) if (u.hp > 0 && (u.f === 'idle' || u.f === 'idle-b') && !u.walking) S.frame(u, (k + (u.idleK || 0)) % 2 ? 'idle-b' : 'idle'); }, 520);
+    let k = 0; idleBob.t = setInterval(() => { k++; for (const u of Object.values(S.units)) if (u.hp > 0 && !u.injured && (u.f === 'idle' || u.f === 'idle-b') && !u.walking) S.frame(u, (k + (u.idleK || 0)) % 2 ? 'idle-b' : 'idle'); }, 520);
   }
   async function walk(to, ms, t0, t1) {
     const s0 = S.scroll, s1 = to * S.W, V0 = S.V;
@@ -434,7 +506,7 @@ const RUN = (() => {
         const e = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
         S.scroll = lerp(s0, s1, e); if (k > .35 && S.place.time !== t1) S.place.time = t1; // one light change a walk (each change rebuilds the layer cache)
         const step = Math.floor((S.V - V0) / .2);
-        if (step !== w) { w = step; for (const id of IDS) { const u = S.units[id]; if (u && u.hp > 0) S.frame(u, step % 2 ? 'walk' : 'walk-b'); } }
+        if (step !== w) { w = step; if (S.juice) SFX.step(); for (const id of IDS) { const u = S.units[id]; if (u && u.hp > 0) S.frame(u, step % 2 ? 'walk' : 'walk-b'); } }
         Object.values(S.units).forEach(u => u.anchor && S.placeU(u));
         if (k >= 1) return res();
         requestAnimationFrame(tick);
@@ -443,7 +515,7 @@ const RUN = (() => {
     });
     for (const id of IDS) { const u = S.units[id]; if (u) { u.walking = false; if (u.hp > 0) S.frame(u, 'idle'); } }
   }
-  function report(title, fs) {
+  function report(title, fs, extra = '') {
     const tot = IDS.reduce((a, id) => a + fs[id].dealt, 0) || 1, mvp = IDS.slice().sort((a, b) => score(fs[b]) - score(fs[a]))[0];
     const mx = Math.max(...IDS.map(id => Math.max(fs[id].dealt, fs[id].taken, fs[id].warded)), 1);
     const best = IDS.map(id => ({ id, ...fs[id].best })).sort((a, b) => b.amount - a.amount)[0];
@@ -454,7 +526,7 @@ const RUN = (() => {
     const r = el('div', 'report', `<h4>${title}</h4>${IDS.map(id => `<div class="rrow" style="--mc:${MERC[id].hex}"><img src="${A[id + (id === mvp ? '-face-happy' : fs[id].down ? '-face-shocked' : '-face')]}" alt=""><b>${id === mvp ? '<span class="crown">👑</span> ' : ''}${MERC[id].name}</b><div class="rb">
       <div>dealt<span class="bar"><i class="dl" style="width:${100 * fs[id].dealt / mx}%"></i></span>${Math.round(fs[id].dealt)}</div>
       <div>taken<span class="bar"><i class="tk" style="width:${100 * fs[id].taken / mx}%"></i></span>${Math.round(fs[id].taken)}</div>
-      ${fs[id].warded ? `<div>warded<span class="bar"><i class="wd" style="width:${100 * fs[id].warded / mx}%"></i></span>${Math.round(fs[id].warded)}</div>` : ''}</div><span>${'☠'.repeat(fs[id].kills)}${fs[id].down ? ' 🩹' : ''}</span></div>`).join('')}<div class="rhigh">${hi.map(h => `<span>${h}</span>`).join('')}</div>`);
+      ${fs[id].warded ? `<div>warded<span class="bar"><i class="wd" style="width:${100 * fs[id].warded / mx}%"></i></span>${Math.round(fs[id].warded)}</div>` : ''}</div><span>${'☠'.repeat(fs[id].kills)}${fs[id].down ? ' 🩹' : ''}</span></div>`).join('')}<div class="rhigh">${hi.map(h => `<span>${h}</span>`).join('')}</div>${extra}`);
     S.hud.appendChild(r); return r;
   }
   const score = s => s.dealt + s.warded * .8 + s.kills * 8;
@@ -503,22 +575,24 @@ const RUN = (() => {
     foes(FIGHTS[0], SC.f1);
     cap('Walking to the ford', 'The world scrolls past in layers while the squad walks; the light moves on. The foes stand in their camp before the fight starts.', '');
     await walk(SC.f1, 2600, S.place.time, TOD.f1);
-    cap('Fight: ambush at the ford', 'An elite Orc Paladin and three goblins. Watch for the matchup banner: the pick you made at the board, named before the first blow.', 'Fight 1: Brann, Lyse, Mira against an elite Orc Paladin, a Goblin Rogue, a Goblin Thrower, an Orc Witch.');
+    cap('Fight: ambush at the ford', 'An Ogre, an elite Orc Shaman and an Orc Shaman. Lyse\'s shots weaken the front foe: it drops to its knees while it lasts.', 'Fight 1: Brann, Lyse, Mira against an Ogre Heavyweight, an elite Orc Shaman, an Orc Shaman.');
+    for (const k of Object.keys(S.units)) if (k.startsWith('f0-')) { const u = S.units[k]; S.frame(u, 'cry'); S.after(1100, () => S.rest(u)); }
     if (S.juice) {
-      const m = el('div', 'matchup', `<img src="${A['brann-face-serious']}" alt=""><span>Brann's blade burns with <em>Fire</em>. Greenskins are <em>weak to Fire</em>.<br><small style="color:var(--dark-muted)">Frost is resisted. Nobody in the squad carries Frost.</small></span>`);
+      const m = el('div', 'matchup', `<img src="${A['brann-face-serious']}" alt="Brann"><span class="el">🔥</span><span class="arr">➜</span><img src="${A['orc-face']}" alt="Greenskins"><b class="bw weak">WEAK</b>`);
       S.hud.appendChild(m); await S.sleep(2300); m.classList.add('out'); S.after(500, () => m.remove());
     } else await S.sleep(600);
+    await gate('⚔ Fight!', 'the squad engages');
     const before = snap();
     await playFight(S, FIGHTS[0], { stats, strip: stripTick, pulse, credit, clock: null });
     for (const r of FIGHTS[0].result.mercs) hp[mid(r.id)] = r.downed ? 0 : r.hp;
     await S.sleep(500);
-    S.banner('Victory', '', 1400);
+    S.banner('Victory', '', 1400); if (S.juice) SFX.fanfare();
     for (const id of IDS) if (S.units[id].hp > 0) S.frame(S.units[id], 'celebrate');
     await S.sleep(900);
-    const rep = report('Fight 1 · Ambush at the ford', delta(stats, before)); await S.sleep(4200); rep.remove();
+    await S.sleep(1300); // no recap here: the stats show once, on the quest's reward screen (point 186)
     cap('Won: gold from the fallen', 'Fights pay gold only; it pops out of the fallen, then into the bag. Everyone patches up 15% of max HP.', 'Fight 1 won: +38 gold. Patched up after it.');
     bag = { ...bag, gold: bag.gold + 38 };
-    await lootShow(S, [{ em: '🪙', label: '38 gold', gold: 38, r: 'r-gold' }], { x: .78, b: 16 }, bag);
+    await lootShow(S, [{ em: '🪙', label: '38 gold', gold: 38, r: 'r-gold' }], { x: .78, b: 16 }, bag, claim);
     for (const id of IDS) { const u = S.units[id]; if (u.hp > 0) { const add = Math.round(.15 * MAXHP[id]); const nh = Math.min(MAXHP[id], u.hp + add); if (nh > u.hp) { S.num(u, `+${nh - u.hp}`, { size: 16, color: 'var(--ok-l)' }); S.setHp(u, nh); } hp[id] = nh; S.frame(u, 'idle'); } }
     await S.sleep(900);
   };
@@ -542,7 +616,7 @@ const RUN = (() => {
     ch.img.src = A['prop-chest-open']; burst(S, 'mote', ch.cx, ch.cy, 22, { el: 'Spirit' }); ring(S, ch.cx, ch.cy, '#ffe68a', 90, 4, .5); S.frame(L, 'celebrate');
     await S.sleep(700); card.remove();
     bag = { gold: bag.gold + 14, items: [...bag.items, ...LOCKBOX.filter(x => !x.gold)] };
-    await lootShow(S, LOCKBOX, { x: .72, b: 20 }, bag);
+    await lootShow(S, LOCKBOX, { x: .72, b: 20 }, bag, claim);
     L.x = POS.lyse; L.el.classList.add('walk-in'); S.placeU(L); S.frame(L, 'walk'); await S.sleep(1300); L.el.classList.remove('walk-in'); S.frame(L, 'idle');
   };
   STEPS.boss = async () => {
@@ -557,25 +631,36 @@ const RUN = (() => {
     await walk(SC.boss, 3000, S.place.time, TOD.boss);
     const gtag = el('div', 'tagd guard', '🛡️ Guarded'); gtag.style.left = (S.sx(H.ch) * 100 + 3) + '%'; gtag.style.bottom = '58%'; S.world.appendChild(gtag);
     const boss = S.units['f1-1'];
-    if (S.juice) { const nc = el('div', 'namecard', `<b>GORRUK THE TOLLKEEPER</b><span>Boss · Animal Master · Heavy · Potent · Keen</span>`); S.hud.appendChild(nc); S.shake(5, 300); S.after(2400, () => { nc.classList.add('out'); S.after(500, () => nc.remove()); }); }
     S.say(S.units.lyse, 'There\'s the chest. And someone in chains.', 2000);
-    cap('The boss guards the hoard', 'Gorruk the Tollkeeper, a Goblin Alchemist and an Ogre. What the fight is for is on screen from its first second.', 'Fight 2 (boss): Gorruk the Tollkeeper, an Ogre Heavyweight, a Goblin Alchemist. Guarding: the toll chest and a prisoner.');
-    await S.sleep(2600);
+    await S.sleep(1400);
+    // the boss's full-screen intro (D-1103 point 184): its splash, name, ability and every mod with its effect in small
+    const bf = FIGHTS[1].foes.find(f => f.ver === 'boss');
+    const MODFX = { Potent: '+10% damage on every hit', Keen: '+10% crit chance', Heavy: 'hits 1.68× as hard, 1.5× as slow', Quick: 'acts 9% faster', Guarded: 'blocks part of the next hit', Tough: 'takes less damage', Poisonous: 'its hits poison' };
+    const ABFX = { dot: 'Poison Strike: a hit that poisons, ticking each second', stun: 'Stun: a hit that pushes your merc\'s next action back', heavy: 'Heavy Attack: one slow, huge hit' };
+    const intro = el('div', 'bossintro', `<div class="bi-art"><img src="${A['orc-idle']}" alt="Gorruk"><span class="bi-note">splash art to come (point 184); the sprite stands in</span></div>
+      <div class="bi-txt"><span class="bi-eye">☠ Boss · Greenskins · Lv 11</span><b>Gorruk the Tollkeeper</b><span class="bi-arch">${bf.arch}</span>
+      <div class="bi-ab">${ABFX[bf.ability] || bf.ability}</div>
+      <ul class="bi-mods">${bf.mods.map(m => `<li><b>${m}</b><small>${MODFX[m] || ''}</small></li>`).join('')}${(bf.starred || []).map(s => `<li><b>${s.mod} ${s.star}★</b><small>${MODFX[s.mod] || ''}</small></li>`).join('')}</ul>
+      <div class="bi-wr"><span>Weak <b>🔥 Fire</b></span><span>Resists <b>❄️ Frost</b></span></div></div>`);
+    S.hud.appendChild(intro); S.shake(6, 320); for (const k of Object.keys(S.units)) if (k.startsWith('f1-')) { const u = S.units[k]; S.frame(u, 'cry'); S.after(1600, () => S.rest(u)); } if (S.juice) SFX.drum();
+    if (adv === 'click') await gate('⚔ Fight the boss!', 'Gorruk guards the hoard'); else await S.sleep(3200);
+    intro.classList.add('out'); await S.sleep(450); intro.remove();
+    cap('The boss guards the hoard', 'Gorruk the Tollkeeper and a Goblin Thrower. What the fight is for is on screen from its first second.', 'Fight 2 (boss): Gorruk the Tollkeeper, a Goblin Thrower. Guarding: the toll chest and a prisoner.');
     const before = snap();
-    cap('Fight: the boss', 'Poison ticks from the Alchemist; Gorruk\'s Keen crits. Watch the strip: the ability bars fill before each blow, kills fly to the killer, the meter shows who carries it.', 'Fight 2: the squad against Gorruk the Tollkeeper.');
+    cap('Fight: the boss', 'Gorruk poisons, and his Keen crits. Watch the statuses over the bars: Weakened, Poisoned, Stunned.', 'Fight 2: the squad against Gorruk the Tollkeeper.');
     await playFight(S, FIGHTS[1], {
       stats, strip: stripTick, pulse, credit,
       onMercDown: id => { const other = id === 'brann' ? S.units.mira : S.units.brann; if (other && S.juice) S.after(400, () => S.say(other, 'Brann! Stay down, I\'ve got him!', 1800)); },
-      onBoss: u => { S.banner('Gorruk falls', '', 1500); },
+      onBoss: u => { S.banner('Gorruk falls', '', 1500); if (S.juice) SFX.fanfare(); },
     });
     for (const r of FIGHTS[1].result.mercs) hp[mid(r.id)] = r.downed ? 0 : r.hp;
     gtag.remove();
     await S.sleep(600);
     for (const id of IDS) if (S.units[id].hp > 0) S.frame(S.units[id], 'celebrate');
-    const rep = report('Fight 2 · Gorruk the Tollkeeper', delta(stats, before)); await S.sleep(4400); rep.remove();
+    await S.sleep(1300);
     bag = { ...bag, gold: bag.gold + 46 };
     cap('Won: the boss falls', 'Gold from the fallen, then the guard is gone: the fallen fade and the hoard comes forward into their place (point 178).', 'Fight 2 won (Gorruk the Tollkeeper): +46 gold. Brann goes down: Cracked ribs.');
-    await lootShow(S, [{ em: '🪙', label: '46 gold', gold: 46, r: 'r-gold' }], { x: .78, b: 16 }, bag);
+    await lootShow(S, [{ em: '🪙', label: '46 gold', gold: 46, r: 'r-gold' }], { x: .78, b: 16 }, bag, claim);
     for (const k of Object.keys(S.units)) if (k.startsWith('f1-')) { S.units[k].el.classList.add('fade'); S.units[k].bar?.remove(); }
     await S.sleep(800);
     // the hoard comes forward
@@ -583,17 +668,22 @@ const RUN = (() => {
     await S.sleep(1300);
     H.ch.img.src = A['prop-chest-open']; S.frame(H.pr, 'idle'); burst(S, 'mote', H.ch.cx, H.ch.cy, 26, { el: 'Spirit' }); ring(S, H.ch.cx, H.ch.cy, '#ffe68a', 110, 5, .55);
     const nb = { gold: bag.gold + 120, items: [...bag.items, ...HOARD.filter(x => !x.gold)] };
-    await lootShow(S, HOARD, { x: .66, b: 18 }, nb); bag = nb;
-    S.banner('Quest complete<small>see tab 5, Coming home</small>', '', 0);
+    await lootShow(S, HOARD, { x: .66, b: 18 }, nb, claim); bag = nb;
+    // the quest's reward screen: the haul and the run's combat stats, shown once (point 186)
+    await S.sleep(600);
+    const haul = `<div class="rhaul"><span class="rh-l">The haul</span><span>🪙 ${bag.gold} gold</span>${bag.items.map(x => `<span>${x.ic ? `<img src="${x.ic}" alt="">` : x.unk ? '❔' : x.em} ${x.label}</span>`).join('')}</div>`;
+    report('Quest complete · Toll at the River Ford', stats, haul); if (S.juice) SFX.fanfare();
     cap('Quest complete', 'Next: the squad comes home (tab 5).', `Quest complete. Banked: ${bag.gold} gold, Iron ×6, Magic scrolls ×2, Hides ×6, Gems ×2, an Unknown recruit (2★). Brann: Cracked ribs.`);
     drawRoute(null, ['start', 'f1', 'chest', 'boss']);
     RUN.final = structuredClone(stats);
   };
   // controls
-  $('#rn-play').onclick = () => run('start');
+  $('#rn-play').onclick = () => { SFX.unlock(); run('start'); };
+  seg($('#rn-sound'), v => { SFX.on = v === 'on'; });
   const jump = $('#rn-jump'); jump.innerHTML = [['f1', 'Fight 1'], ['chest', 'The chest'], ['boss', 'The boss']].map(([k, l]) => `<button type="button" data-v="${k}" aria-pressed="false">${l}</button>`).join('');
-  jump.onclick = e => { const b = e.target.closest('button'); if (b) run(b.dataset.v); };
+  jump.onclick = e => { const b = e.target.closest('button'); if (b) { SFX.unlock(); run(b.dataset.v); } };
   seg($('#rn-speed'), v => { S.speed = +v; });
+  seg($('#rn-adv'), v => { adv = v; });
   seg($('#rn-juice'), v => { S.juice = v === 'on'; if (playing) run('start'); });
   // a still before play
   S.reset(); stats = freshStats(IDS); hp = { ...MAXHP }; bag = { gold: 0, items: [] }; buildStrip(IDS); share();
@@ -677,7 +767,7 @@ const BOARD = (() => {
     const us = picked.map(id => S.units[id]);
     S.say(us[0], cur.id === 'ford' ? 'Packs on. We move!' : 'Move out!', 1500);
     for (const u of us) { S.frame(u, A[u.art + '-celebrate'] ? 'celebrate' : 'idle'); burst(S, 'mote', u.cx, u.cy, 8, { el: 'Spirit' }); }
-    S.shake(3, 200);
+    S.shake(3, 200); SFX.drum();
     await S.sleep(1100);
     let w = 0; const step = setInterval(() => { w++; for (const u of us) S.frame(u, w % 2 ? 'walk' : 'walk-b'); }, 200);
     for (const u of us) { u.el.style.transition = 'left 2s ease-in'; u.x += 1.1; S.placeU(u); }
@@ -742,7 +832,7 @@ const HOME = (() => {
     for (const f of FIGHTS) {
       const last = {};
       for (const e of f.events) {
-        if (e.t === 'act' && e.side === 'merc') { const id = mid(e.unit); for (const h of e.hits) { st[id].dealt += h.amount; if (h.tags.some(t => t.startsWith('weak'))) st[id].weak++; if (h.tags.includes('crit')) st[id].crits++; if (h.hp === 0) last[h.to] = id; if (h.amount > st[id].best.amount) st[id].best = { amount: h.amount, move: MERC[id].move, weak: h.tags.some(t => t.startsWith('weak')), crit: h.tags.includes('crit') }; } for (const h of e.help || []) if (h.kind === 'ward') st[id].warded += h.amount; }
+        if (e.t === 'act' && e.side === 'merc') { const id = mid(e.unit); for (const h of e.hits) { st[id].dealt += h.amount; if (h.tags.some(t => t.startsWith('weak to'))) st[id].weak++; if (h.tags.includes('crit')) st[id].crits++; if (h.hp === 0) last[h.to] = id; if (h.amount > st[id].best.amount) st[id].best = { amount: h.amount, move: MERC[id].move, weak: h.tags.some(t => t.startsWith('weak to')), crit: h.tags.includes('crit') }; } for (const h of e.help || []) if (h.kind === 'ward') st[id].warded += h.amount; }
         if (e.t === 'act' && e.side === 'foe') for (const h of e.hits) if (st[mid(h.to)]) st[mid(h.to)].taken += h.amount;
         if (e.t === 'down' && e.side === 'foe' && last[e.unit]) st[last[e.unit]].kills++;
         if (e.t === 'down' && e.side === 'merc') st[mid(e.unit)].down = true;
@@ -751,7 +841,7 @@ const HOME = (() => {
     return st;
   }
   const XP = { brann: [62, 81, 0], lyse: [78, 100, 1], mira: [40, 58, 0] };
-  const QUOTE = { brann: 'Ribs will mend. Eat first, then the healer.', lyse: 'Last arrow was the one. Mark it down.', mira: 'Held the line. Mostly held Brann.' };
+  const QUOTE = { brann: 'Ribs will mend. Eat first, then the healer.', lyse: 'Kept their knees bent. You\'re welcome.', mira: 'Last blow was mine. Somebody tell Brann.' };
   async function play() {
     S.reset(); S.active = true;
     S.place = { terrain: 'fort', time: .8, weather: 'clear', dressing: 'none', dressingAt: 0 }; S.scroll = 0;
@@ -769,18 +859,18 @@ const HOME = (() => {
     for (const id of IDS) {
       const s = st[id], M = MERC[id], [x0, x1, up] = XP[id];
       const badge = (id === mvp ? '<span class="badge">👑 MVP</span>' : '') + (s.down ? '<span class="badge inj">🩹 Cracked ribs</span>' : '') + (id !== mvp && s.warded > 20 ? '<span class="badge anchor">🛡 The anchor</span>' : '');
-      const role = id === 'lyse' ? 'Felled the boss with the last arrow' : id === 'brann' ? `Burned through the line: ${s.weak} weak-spot hits` : `Warded ${Math.round(s.warded)} damage off the squad`;
+      const role = id === 'lyse' ? 'Kept the front foe weakened all quest' : id === 'brann' ? `Burned through the line: ${s.weak} weak-spot hits` : `Warded ${Math.round(s.warded)} and landed the boss's last blow`;
       const c = el('div', `hc${id === mvp ? ' mvp' : ''}`, `<div class="fc"><img src="${A[id + (s.down ? '-face-shocked' : id === mvp ? '-face-happy' : '-face')]}" alt=""></div><div style="display:grid;gap:5px;align-content:start;min-width:0"><b>${M.name}</b>${badge}<span style="font-size:13px;color:var(--dark-muted)">${role}</span></div>
         <div class="stats"><div>${Math.round(s.dealt)}<small>dealt</small></div><div>${s.kills}<small>kills</small></div><div>${Math.round(s.taken)}<small>taken</small></div><div>${Math.round(s.warded)}<small>warded</small></div></div>
         <div class="xp"><div class="lab"><span>${M.cls} XP</span><span>${up ? 'Lv 11 → 12' : 'Lv 11'}</span></div><div class="bar"><i style="width:${x0}%"></i></div></div><div class="quote">“${QUOTE[id]}”</div>`);
       c.style.setProperty('--mc', M.hex); cards.appendChild(c);
       await S.sleep(350);
       $('.xp .bar i', c).style.width = x1 + '%';
-      if (up) setTimeout(() => { $('.xp .bar i', c).style.width = '100%'; c.appendChild(el('span', 'lvup', 'LEVEL UP!')); const u = S.units[id]; burst(S, 'mote', u.cx, u.cy, 26, { el: 'Spirit' }); ring(S, u.cx, u.cy, '#ffe68a', 90, 5, .6); S.num(u, 'Lv 12!', { size: 26, color: 'var(--gold-l)', dur: 1.8 }); }, 1300);
+      if (up) setTimeout(() => { $('.xp .bar i', c).style.width = '100%'; c.appendChild(el('span', 'lvup', 'LEVEL UP!')); SFX.lvl(); const u = S.units[id]; burst(S, 'mote', u.cx, u.cy, 26, { el: 'Spirit' }); ring(S, u.cx, u.cy, '#ffe68a', 90, 5, .6); S.num(u, 'Lv 12!', { size: 26, color: 'var(--gold-l)', dur: 1.8 }); }, 1300);
       await S.sleep(500);
     }
   }
-  $('#hm-play').onclick = play;
+  $('#hm-play').onclick = () => { SFX.unlock(); play(); };
   return { S, show() { S.active = true; if (!S.world.children.length) play(); }, hide() { S.active = false; } };
 })();
 

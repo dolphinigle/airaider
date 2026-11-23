@@ -171,6 +171,8 @@ Rules:
 - **A style strip of cut merc sprites as an extra input image keeps foe sheets in the mercs' style without a splash.** Four cut merc idle frames on grey (E-0388 style-ref.png), sent after the height template and named a style reference only, held the mercs' head-to-body proportions and put the head on the template's line; text and template alone drew about 5.5 heads tall (mercs: 4) and the model even moved the head line. No human traits leaked onto monsters (slime, bear, mantis, eye-horror). (E-0388)
 - **The three-row foe sheet draws clean on Batch, sheet alone with the merc style strip.** Two narrow boxes and a wide one per row, the mercs' 2.2 m box, the head line capped at 2 m: all nine boxes on 5 of 5 sheets, magenta kept, the drawn line within 4 px of the template's, a one-cell victory and a wide corpse lying full length (head left) on every type, at about $0.014 a sheet. (E-0391)
 - **The third foe sheet layout (four narrow cells on top; a kneeling injured base, wind-up and wide attack; a narrow corpse, cast wind-up and wide cast) draws on Batch with the cutter finding all ten boxes on 5 of 5 sheets.** The kneeling base keeps base-1's spot (body centre within 12 cm), so it can alternate with base-1 for a debuffed foe; three-row layouts are told apart by the first row's box widths. (E-0393)
+- **A watched quest feels alive when the squad visibly moves (sets out, walks the route, comes home) and each merc gets credit at the hit, the build-up and the end** (E-0395)
+- **Replaying the real sim's events with tiered juice gives drama for free: big moments come from the fight's own facts** (E-0395)
 
 ## Doesn't work
 
