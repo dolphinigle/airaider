@@ -134,9 +134,20 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
   - every location type offers 8 room types including a Path and a Camp;
   - two rooms host no curio (the Waterside Path and the Settlement Camp; fights still use them).
 
+### Every check effect, version 8 (D-1103 point 208)
+
+- **The order:** effects, then curio types and roles, then curios, then room types.
+- **The new top section** (`effects-v8.html`):
+  - **effect families:** prize and hazard (decided), gate as a hazard's flag (decided), Edge as a candidate for after v5;
+  - **every loot kind as a prize:** gold, box, the recruit, captive and material tickets, goods, and the seven items. Each kind's fitting sources give nine prize roles: Wealth, Rescue, Hire, Capture, Relic, Supplies, Knowledge, Healing, Blessing;
+  - **a menu of hazard costs priced equal to today's:** Batter (today's), Injure, Sicken, Exhaust, Rob, giving five hazard roles;
+  - **the mapping from effects to roles.**
+- **Location type ideas:** Otherworld (Claude's pick), Undercity, Frozen North, At sea (skip).
+- Version 7's curio and room sections are marked as drafts to be rebuilt.
+
 ## Verdict
 
-Waiting for the designer's answers on version 7.
+Waiting for the designer's answers on version 8.
 
 ## Next
 

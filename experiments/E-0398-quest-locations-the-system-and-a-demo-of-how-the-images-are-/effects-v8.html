@@ -1,0 +1,78 @@
+<section id="effects">
+  <div class="sec-head"><div class="eyebrow">Version 8 · point 208</div><h2>Every skill check's possible effects</h2></div>
+  <ul class="rules">
+    <li class="dec"><b>The order:</b>
+      <ol>
+        <li>the check effects: what a check can stake, give and cost;</li>
+        <li>the curio types and their roles, from those effects;</li>
+        <li>the curios;</li>
+        <li>last, the room types the curios need (point 208).</li>
+      </ol>
+      Version 7's curio types and room types below are drafts that will be rebuilt from this section.</li>
+    <li class="pro"><b>An effect is three things, all shown before the roll:</b> the <b>stake</b> (what is on the line), what a <b>pass</b> does, and what a <b>fail</b> does. The quest node holds the effect; the curio shows it.</li>
+  </ul>
+
+  <h3>1 · The families of effect</h3>
+  <div class="scroll"><table><thead><tr><th>Family</th><th>How many a quest</th><th>Stake</th><th>Pass</th><th>Fail</th><th>Status</th></tr></thead><tbody>
+    <tr><td><b>Prize</b></td><td>exactly one: the reward check</td><td>one prize (section 2)</td><td>the squad takes it</td><td>it is lost; the quest goes on</td><td><span class="tag dec">decided</span> points 153-154</td></tr>
+    <tr><td><b>Hazard</b></td><td>the rest: 0 to 2 (easy 0, medium 0-1, hard and nightmare 1-2)</td><td>a cost (section 3)</td><td>the squad gets through</td><td>the cost</td><td><span class="tag dec">decided</span> points 154, 158</td></tr>
+    <tr><td><b>Gate</b></td><td>a hazard on hard and nightmare, by chance</td><td>the quest itself</td><td>through</td><td>the quest ends</td><td><span class="tag dec">decided</span> point 154 (a flag on a hazard, not its own curio)</td></tr>
+    <tr><td><b>Edge</b></td><td>would replace some hazards</td><td>the next fight's opening</td><td>the foes start the fight Weakened (a scouted ambush)</td><td>the squad starts it Weakened (spotted)</td><td><span class="tag open">candidate</span> ties checks to fights; a new mechanic</td></tr>
+  </tbody></table></div>
+  <p class="note">Claude's lean: keep the three decided families for v5, and file Edge for after v5. It would make checks matter in fights, but it is a new mechanic, and the prototype keeps to the core game.</p>
+
+  <h3>2 · The prize: every loot kind that can be the stake</h3>
+  <p>The prize is the quest's most valuable loot piece of a kind a curio can hold, or else 30% of the reward budget in gold (point 154). Every loot kind in v5 can be a prize. Each needs a source that fits it (point 177), and the source is what the curio is.</p>
+  <div class="scroll"><table><thead><tr><th>Prize</th><th>What it is</th><th>Sources that fit it</th><th>Source family (a prize curio role)</th></tr></thead><tbody>
+    <tr><td>Gold</td><td>coin; also the fallback prize</td><td>a hidden stash, a toll's takings, a contest's purse</td><td rowspan="2"><b>Wealth</b>: something that holds or pays out money</td></tr>
+    <tr><td>Loot box</td><td>opened at once, its contents hidden until then (D-1099)</td><td>a locked chest, a sunken chest, a strongroom</td></tr>
+    <tr><td>Recruit ticket</td><td>a new merc joins</td><td>someone held prisoner, someone in need</td><td><b>Rescue</b>: a person you free or save</td></tr>
+    <tr><td>Recruit ticket</td><td>(the same prize, another source)</td><td>a fighter who wants in: a deserter, a brawler, a sailor</td><td><b>Hire</b>: a person you win over</td></tr>
+    <tr><td>Captive ticket</td><td>a thrall for the base</td><td>a fleeing foe, a wounded straggler</td><td><b>Capture</b>: a foe you run down</td></tr>
+    <tr><td>Material ticket</td><td>a Material for crafting</td><td>a sealed vault or tomb, a relic trader</td><td><b>Relic</b>: something old and rare</td></tr>
+    <tr><td>Goods</td><td>a stack of one good</td><td>stores, cargo, a stockpile, a merchant's wagon</td><td><b>Supplies</b></td></tr>
+    <tr><td>Raise · Add skill · Skill XP</td><td>a merc learns: a skill level, a new skill, skill experience</td><td>books, tablets, rune stones; or a master who teaches</td><td><b>Knowledge</b>: writings, or a teacher</td></tr>
+    <tr><td>Heal</td><td>a healing potion: one merc (Rare) or all (Epic)</td><td>a cabinet, herbs, a spring; or a healer</td><td><b>Healing</b></td></tr>
+    <tr><td>Attribute trade · Reroll attack · Annul</td><td>a merc changes: an attribute moved, an attack re-rolled, a trait removed</td><td>a shrine, an altar, a sacred tree, a holy relic</td><td><b>Blessing</b></td></tr>
+  </tbody></table></div>
+  <p class="note">So the prize side has nine roles: Wealth, Rescue, Hire, Capture, Relic, Supplies, Knowledge, Healing and Blessing. Recruit has two of them, Rescue and Hire. Every curio type will belong to one role, and the role decides which prizes it can hold.</p>
+
+  <h3>3 · The hazard: what a fail can cost</h3>
+  <p>Today one cost exists: every living merc loses a fight's share of max HP (15%, never below 1 HP). One cost for every hazard makes every hazard feel the same. A small menu of costs, each priced to the same expected value as today's, would give each hazard type its own bite without moving the balance:</p>
+  <div class="scroll"><table><thead><tr><th>Cost</th><th>What happens on a fail</th><th>Fits hazards like</th><th>Status</th></tr></thead><tbody>
+    <tr><td><b>Batter</b></td><td>every living merc loses a share of max HP (today's cost)</td><td>a rockslide, a collapse, a storm</td><td><span class="tag dec">exists</span></td></tr>
+    <tr><td><b>Injure</b></td><td>the checker alone loses a bigger share, never below 1 HP: the same total, on one merc</td><td>a trap, a fall from a bridge, a forced door</td><td><span class="tag pro">Claude</span> no new mechanic</td></tr>
+    <tr><td><b>Sicken</b></td><td>the squad starts the next fight Poisoned (the damage over time foes already use)</td><td>bad water, rot fumes, spores</td><td><span class="tag pro">Claude</span> needs a status at a fight's start</td></tr>
+    <tr><td><b>Exhaust</b></td><td>the squad starts the next fight Weakened (the foes' existing Weaken)</td><td>bitter cold, a long night, a curse</td><td><span class="tag pro">Claude</span> the same engine step</td></tr>
+    <tr><td><b>Rob</b></td><td>a share of the gold banked so far this quest is lost</td><td>guards taking a bribe, a toll, bolting mounts scattering the bags</td><td><span class="tag pro">Claude</span> no new mechanic</td></tr>
+    <tr><td><b>Gate</b></td><td>the quest ends (on top of any of the above, by the hard and nightmare chance)</td><td>any hazard</td><td><span class="tag dec">decided</span></td></tr>
+  </tbody></table></div>
+  <ul class="rules">
+    <li class="pro"><b>Priced equal:</b> each cost is set on paper to the same expected loss as Batter, so which hazard comes up never changes a quest's difficulty, only its story. Sicken and Exhaust use statuses the fight already has; only applying them at a fight's start is new. If the next node is not a fight, they act on the boss fight.</li>
+    <li class="pro"><b>The hazard side then has five roles,</b> one per cost: Batter, Injure, Sicken, Exhaust, Rob. Every hazard curio type belongs to one.</li>
+  </ul>
+
+  <h3>4 · From effects to curio roles</h3>
+  <div class="flow" aria-label="Effects to curio roles">effect family   role (one per curio type)          what the role decides
+Prize           Wealth, Rescue, Hire, Capture,     which prizes its curios can hold
+                Relic, Supplies, Knowledge,
+                Healing, Blessing  (9)
+Hazard          Batter, Injure, Sicken,            what a fail costs
+                Exhaust, Rob  (5)
+Gate            a flag on any hazard               the quest ends on a fail
+Edge            (candidate, after v5)
+
+Next, in order:
+  curio types  → several per role, each with its own skills (all 17 skills covered on both sides)
+  curios       → one per (location type, curio type), themed to the place (point 207)
+  room types   → whatever rooms those curios stand in (point 208)</div>
+
+  <h3>5 · More location type ideas (asked in point 208)</h3>
+  <ul class="rules">
+    <li class="pro"><b>Otherworld:</b> the fey wilds, the Abyss, the spirit realm, dream and nightmare places. It is the one big gap in the eight: fantasy's magical realms. It is home ground for Spirits, Demons, Eldritch, Ghosts and Plants, and the wide test holds when it includes fey forests and nightmare towns. Claude's first pick.</li>
+    <li class="pro"><b>Undercity:</b> sewers, smugglers' tunnels, catacombs under a town. Slimes, Insects, Bandits, Cultists and Skeletons live there, and it is a built place underground, which nothing else covers.</li>
+    <li class="pro"><b>Frozen North</b>, split out of Wastes: snowfields, ice caves, frozen lakes. It makes snow a place of its own; the cost is splitting a wide type.</li>
+    <li class="pro"><b>At sea:</b> on a ship's deck, a raft, a reef. Distinctive, but narrow: most enemy types do not sail. Claude would skip it.</li>
+  </ul>
+  <p class="note">Each added location type costs 22 LOCATIONS (220 rooms, about $1.20 on Batch) and one curio per curio type.</p>
+</section>
