@@ -125,7 +125,7 @@ export const foeCasts = (f: Pick<Foe, 'arch' | 'ability'>): boolean =>
 export const foePlay = (type: string | undefined, act: Act, cast = false, down = false): { src: string[]; ms: number; loop: boolean } | null => {
   const k = foeSlug(type);
   if (!(k in FOE_ART)) return null;
-  const f = (...n: string[]): string[] => n.map(x => `img/units/foes/${k}-${x}.webp`);
+  const f = (...n: string[]): string[] => n.map(x => `img/units/foes/type/${k}-${x}.webp`);
   if (down) return { src: f('corpse'), ms: 0, loop: false };
   if (act === 'windup') return { src: f(cast ? 'cast-windup' : 'windup'), ms: 0, loop: false };
   if (act === 'blow') return { src: f(cast ? 'cast' : 'attack'), ms: 0, loop: false };
@@ -136,11 +136,11 @@ export const foePlay = (type: string | undefined, act: Act, cast = false, down =
 /** Every frame of a type's sheet (preloading, and the stage keeps them all mounted). */
 export const foeFrames = (type: string | undefined): string[] => {
   const k = foeSlug(type);
-  return k in FOE_ART ? ['idle', 'idle-b', 'windup', 'attack', 'hurt', 'corpse', 'cast-windup', 'cast'].map(x => `img/units/foes/${k}-${x}.webp`) : [];
+  return k in FOE_ART ? ['idle', 'idle-b', 'windup', 'attack', 'hurt', 'corpse', 'cast-windup', 'cast'].map(x => `img/units/foes/type/${k}-${x}.webp`) : [];
 };
 /** A type's still picture (the quest card, the bars' headroom): its own sheet, else the family's (foeImg). */
 export const foeTypeImg = (type: string | undefined, family: string, pose: 'idle' | 'face', boss = false): string =>
-  hasFoeArt(type) ? `img/units/foes/${foeSlug(type)}-${pose}.webp` : foeImg(family, pose, boss);
+  hasFoeArt(type) ? `img/units/foes/type/${foeSlug(type)}-${pose}.webp` : foeImg(family, pose, boss);
 
 /** Heights in cm, top of head (E-0041 prompt.mjs HEIGHTS): the GUI scales sprites and splashes by them. Looks only. */
 const HEIGHTS: Record<string, [number, number]> = {

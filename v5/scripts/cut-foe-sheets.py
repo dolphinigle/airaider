@@ -1,5 +1,5 @@
 # Cuts the E-0388 foe sheets (D-1103 points 168-169: one sheet per enemy type, two rows of three narrow boxes and one wide box, drawn
-# on the foe height template) into the files the GUI loads, and records each type in src/web/foe-art.json.
+# on the foe height template) into the files the GUI loads (public/img/units/foes/type/<slug>-<frame>.webp), and records each type in src/web/foe-art.json.
 #   row 1: idle (base-1), idle-b (base-2), windup, attack (wide); row 2: hurt (damaged), corpse, cast-windup, cast (wide).
 # The sheets are drawn to scale: every box stands for 330 cm (E-0388 make-template.py: from 3 px under the row's top to 12 px over its
 # bottom, of a 512 px row), the figure at its height_cm on the box's ground line. Each box maps to one canvas at the v3 mercs' scale
@@ -13,7 +13,8 @@ from scipy import ndimage
 
 HERE = os.path.dirname(os.path.abspath(__file__)); V5 = os.path.dirname(HERE); EXP = os.path.join(os.path.dirname(V5), 'experiments')
 E88 = os.path.join(EXP, next(d for d in os.listdir(EXP) if d.startswith('E-0388-')))
-OUT = os.environ.get('OUT_DIR') or os.path.join(V5, 'public', 'img', 'units', 'foes'); META = os.path.join(V5, 'src', 'web', 'foe-art.json')
+# a folder of its own: the type slugs Eldritch and Unknown are also the old family sheets' file names
+OUT = os.environ.get('OUT_DIR') or os.path.join(V5, 'public', 'img', 'units', 'foes', 'type'); META = os.path.join(V5, 'src', 'web', 'foe-art.json')
 def load(name):
     spec = importlib.util.spec_from_file_location(name.replace('-', '_'), os.path.join(HERE, name + '.py')); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
 old, v3 = load('cut-unit-sheets'), load('cut-unit-v3')

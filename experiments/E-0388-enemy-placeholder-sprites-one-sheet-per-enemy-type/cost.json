@@ -103,5 +103,489 @@
    "total_tokens": 2889
   },
   "cost": 0.02793
+ },
+ {
+  "at": "2026-11-23T04:21:57.187Z",
+  "run": "set",
+  "tag": "greenskins-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bb8009f88190ba17e0a1c5999a5d",
+  "usage": {
+   "input_tokens": 2737,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1393
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3115
+  },
+  "syncPrice": 0.02906,
+  "cost": 0.01453
+ },
+ {
+  "at": "2026-11-23T04:21:57.192Z",
+  "run": "set",
+  "tag": "vampires-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bb8009f88190ba17e0a1c5999a5d",
+  "usage": {
+   "input_tokens": 2726,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1382
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3104
+  },
+  "syncPrice": 0.029,
+  "cost": 0.0145
+ },
+ {
+  "at": "2026-11-23T04:21:57.196Z",
+  "run": "set",
+  "tag": "skeletons-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bb8009f88190ba17e0a1c5999a5d",
+  "usage": {
+   "input_tokens": 2605,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1261
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 2983
+  },
+  "syncPrice": 0.0284,
+  "cost": 0.0142
+ },
+ {
+  "at": "2026-11-23T04:21:57.200Z",
+  "run": "set",
+  "tag": "ghosts-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bb8009f88190ba17e0a1c5999a5d",
+  "usage": {
+   "input_tokens": 2614,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1270
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 2992
+  },
+  "syncPrice": 0.02844,
+  "cost": 0.01422
+ },
+ {
+  "at": "2026-11-23T04:21:57.204Z",
+  "run": "set",
+  "tag": "constructs-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bb8009f88190ba17e0a1c5999a5d",
+  "usage": {
+   "input_tokens": 2564,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1220
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 2942
+  },
+  "syncPrice": 0.02819,
+  "cost": 0.0141
+ },
+ {
+  "at": "2026-11-23T04:21:57.211Z",
+  "run": "set",
+  "tag": "gargoyles-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bb8009f88190ba17e0a1c5999a5d",
+  "usage": {
+   "input_tokens": 2518,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1174
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 2896
+  },
+  "syncPrice": 0.02796,
+  "cost": 0.01398
+ },
+ {
+  "at": "2026-11-23T04:21:57.217Z",
+  "run": "set",
+  "tag": "spirits-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bb8009f88190ba17e0a1c5999a5d",
+  "usage": {
+   "input_tokens": 2580,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1236
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 2958
+  },
+  "syncPrice": 0.02827,
+  "cost": 0.01414
+ },
+ {
+  "at": "2026-11-23T04:21:57.227Z",
+  "run": "set",
+  "tag": "slimes-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bb8009f88190ba17e0a1c5999a5d",
+  "usage": {
+   "input_tokens": 2511,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1167
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 2889
+  },
+  "syncPrice": 0.02793,
+  "cost": 0.01396
+ },
+ {
+  "at": "2026-11-23T04:21:57.231Z",
+  "run": "set",
+  "tag": "demons-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bb8009f88190ba17e0a1c5999a5d",
+  "usage": {
+   "input_tokens": 2730,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1386
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3108
+  },
+  "syncPrice": 0.02902,
+  "cost": 0.01451
+ },
+ {
+  "at": "2026-11-23T04:21:57.236Z",
+  "run": "set",
+  "tag": "cultists-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bb8009f88190ba17e0a1c5999a5d",
+  "usage": {
+   "input_tokens": 2708,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1364
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3086
+  },
+  "syncPrice": 0.02891,
+  "cost": 0.01446
+ },
+ {
+  "at": "2026-11-23T04:21:57.240Z",
+  "run": "set",
+  "tag": "eldritch-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bb8009f88190ba17e0a1c5999a5d",
+  "usage": {
+   "input_tokens": 2549,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1205
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 2927
+  },
+  "syncPrice": 0.02812,
+  "cost": 0.01406
+ },
+ {
+  "at": "2026-11-23T04:21:57.244Z",
+  "run": "set",
+  "tag": "ensorcelled-thralls-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bb8009f88190ba17e0a1c5999a5d",
+  "usage": {
+   "input_tokens": 2679,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1335
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3057
+  },
+  "syncPrice": 0.02877,
+  "cost": 0.01438
+ },
+ {
+  "at": "2026-11-23T04:21:57.248Z",
+  "run": "set",
+  "tag": "soldiers-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bb8009f88190ba17e0a1c5999a5d",
+  "usage": {
+   "input_tokens": 2658,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1314
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3036
+  },
+  "syncPrice": 0.02866,
+  "cost": 0.01433
+ },
+ {
+  "at": "2026-11-23T04:21:57.254Z",
+  "run": "set",
+  "tag": "tribesmen-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bb8009f88190ba17e0a1c5999a5d",
+  "usage": {
+   "input_tokens": 2696,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1352
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3074
+  },
+  "syncPrice": 0.02885,
+  "cost": 0.01443
+ },
+ {
+  "at": "2026-11-23T04:21:57.258Z",
+  "run": "set",
+  "tag": "inquisitors-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bb8009f88190ba17e0a1c5999a5d",
+  "usage": {
+   "input_tokens": 2678,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1334
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3056
+  },
+  "syncPrice": 0.02876,
+  "cost": 0.01438
+ },
+ {
+  "at": "2026-11-23T04:21:57.262Z",
+  "run": "set",
+  "tag": "insects-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bb8009f88190ba17e0a1c5999a5d",
+  "usage": {
+   "input_tokens": 2523,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1179
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 2901
+  },
+  "syncPrice": 0.02799,
+  "cost": 0.01399
+ },
+ {
+  "at": "2026-11-23T04:21:57.268Z",
+  "run": "set",
+  "tag": "plants-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bb8009f88190ba17e0a1c5999a5d",
+  "usage": {
+   "input_tokens": 2512,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1168
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 2890
+  },
+  "syncPrice": 0.02793,
+  "cost": 0.01397
+ },
+ {
+  "at": "2026-11-23T04:21:57.272Z",
+  "run": "set",
+  "tag": "mermen-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bb8009f88190ba17e0a1c5999a5d",
+  "usage": {
+   "input_tokens": 2689,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1345
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3067
+  },
+  "syncPrice": 0.02882,
+  "cost": 0.01441
+ },
+ {
+  "at": "2026-11-23T04:21:57.276Z",
+  "run": "set",
+  "tag": "beasts-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bb8009f88190ba17e0a1c5999a5d",
+  "usage": {
+   "input_tokens": 2489,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1145
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 2867
+  },
+  "syncPrice": 0.02782,
+  "cost": 0.01391
+ },
+ {
+  "at": "2026-11-23T04:21:57.281Z",
+  "run": "set",
+  "tag": "dragons-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bb8009f88190ba17e0a1c5999a5d",
+  "usage": {
+   "input_tokens": 2538,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1194
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 2916
+  },
+  "syncPrice": 0.02806,
+  "cost": 0.01403
+ },
+ {
+  "at": "2026-11-23T04:21:57.285Z",
+  "run": "set",
+  "tag": "bandits-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bb8009f88190ba17e0a1c5999a5d",
+  "usage": {
+   "input_tokens": 2698,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1354
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3076
+  },
+  "syncPrice": 0.02886,
+  "cost": 0.01443
+ },
+ {
+  "at": "2026-11-23T04:21:57.289Z",
+  "run": "set",
+  "tag": "unknown-sheet",
+  "quality": "medium",
+  "batch": "batch_6b03bb8009f88190ba17e0a1c5999a5d",
+  "usage": {
+   "input_tokens": 2572,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1228
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 2950
+  },
+  "syncPrice": 0.02823,
+  "cost": 0.01412
  }
 ]
