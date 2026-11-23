@@ -66,7 +66,7 @@ Design, with the designer:
 
 - **Sound:**
   - the four Kenney packs are in `/home/irvan/airaider-assets/sound/` (334 sounds, point 198): hits by material, footsteps by ground, cloth, blades, coins, doors, the interface;
-  - missing: magic, fire, whooshes, creature cries, explosions, ambience. A Sonniss GDC bundle or another CC0 pack fills these;
+  - Sonniss GDC 2026 is in `/home/irvan/airaider-assets/sound/sonniss-gdc2026/` (7.5 GB). It is a sampler, about 3 files from each of 125 packs, 347 WAVs: impacts, fire, magic, whooshes, rain, wind, storms, creature and fight voices, haunting and nature ambiences. Its median length is 6 s, and 64 files run over a minute (ambiences). Magic and monster cries are thin; a CC0 pack can fill them if the picks fall short;
   - Claude picks about 60 sounds and maps each to its event (hits by element and tier, casts, checks, loot, footsteps by ground, ambience by place, stingers).
 - **The quest player in v5:** the code that plays a quest on its location's layers (step 1's art): the walk, the checks, the fights, the effects and the sounds. WebGL (PixiJS, E-0389's suggestion), fed by the sim's events, in both UIs (the text UI keeps its log lines). It waits until the art above exists.
 - **Graphics settings** (Low, Medium, High) from the start (point 195).
@@ -77,6 +77,5 @@ Design, with the designer:
 
 ## The designer's to-do
 
-- ~~Kenney's four sound packs~~: done (point 198).
-- **Still wanted for magic, fire, whooshes and creature cries:** one Sonniss GDC Game Audio Bundle (sonniss.com/gameaudiogdc, free for commercial use; large, so one year is enough), into `~/Downloads/sonniss/`. Claude unpacks it.
+- ~~Kenney's four sound packs; Sonniss GDC 2026~~: done and unpacked. The zips in `~/Downloads/kenney/` (about 7 GB) can be deleted.
 - **Optional:** Kenney's Particle Pack (CC0) into `/home/irvan/airaider-assets/particles/`, to compare with the code-made textures.
