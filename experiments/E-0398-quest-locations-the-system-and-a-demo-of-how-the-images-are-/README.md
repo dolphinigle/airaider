@@ -145,9 +145,24 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
 - **Location type ideas:** Otherworld (Claude's pick), Undercity, Frozen North, At sea (skip).
 - Version 7's curio and room sections are marked as drafts to be rebuilt.
 
+### Check effects, version 9 (D-1103 points 209-211)
+
+- **The designer's rulings:**
+  - Edge is removed;
+  - the prize roles are Wealth, Rescue, Hire, Capture, Supplies and Material (Knowledge and Healing are out);
+  - the hazard effects are Healing (a boon: the fight before it gets extra budget), Injure, Rob, Gate, Weaken (a whole-combat debuff) and Strengthen (a whole-combat buff, paid for with more enemy budget);
+  - ten location types: Otherworld is added, Caves / Undercity and Mountains / Frozen North split from the old Mountains;
+  - curios pair with location types plus chosen LOCATIONS, added rather than multiplied.
+- **The page** (`effects-v9.html`):
+  - the prize table;
+  - the seven consumables explained, with Claude's proposal that they are never the prize and ride in the hoard's chest;
+  - the hazard table with pass, fail and pricing, plus Claude's ideas (Separated, Ambush, Wound, Spoil, Shortcut);
+  - enemy-limited curios;
+  - ten location types with new leanings (22 × 10), 220 LOCATIONS and 2,200 rooms, about $12.
+
 ## Verdict
 
-Waiting for the designer's answers on version 8.
+Waiting for the designer's answers on version 9.
 
 ## Next
 

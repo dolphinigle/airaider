@@ -86,12 +86,12 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
 
 <div class="wrap">
 <header>
-  <div class="eyebrow">Airaider · design · D-1103 points 182, 192, 199-209 · E-0398</div>
+  <div class="eyebrow">Airaider · design · D-1103 points 182, 192, 199-211 · E-0398</div>
   <h1>Quest Locations</h1>
-  <p class="lede">Where a quest happens and what you watch while it plays. The system, version 8: every skill check's possible effects first (point 208), then curios and rooms (points 206-207), on eight wide location types, a LOCATION for every pair with an enemy type, rooms walked through one by one, and how a quest's nodes (fights, checks, the treasure) map onto rooms. In the form of the enemy design (Foe Archetypes).</p>
+  <p class="lede">Where a quest happens and what you watch while it plays. The system, version 9: every skill check's possible effects first (points 208-211), then curios and rooms, on ten wide location types, a LOCATION for every pair with an enemy type, rooms walked through one by one, and how a quest's nodes (fights, checks, the treasure) map onto rooms. In the form of the enemy design (Foe Archetypes).</p>
   <div class="legend"><span class="tag dec">decided</span> the designer's ruling <span class="tag pro">Claude</span> Claude's proposal <span class="tag open">open</span> for the designer</div>
   <nav>
-    <a href="#concepts">1 · The concepts</a><a href="#effects"><b>Check effects (version 8)</b></a><a href="#model">Rooms and curios (version 7, drafts)</a><a href="#v3">What changed in version 3</a><a href="#types">2 · The eight location types</a><a href="#lean">3 · Enemy types weight them</a>
+    <a href="#concepts">1 · The concepts</a><a href="#effects"><b>Check effects (version 9)</b></a><a href="#model">Rooms and curios (version 7, drafts)</a><a href="#v3">What changed in version 3</a><a href="#types">2 · The ten location types</a><a href="#lean">3 · Enemy types weight them</a>
     <a href="#locs">4 · A LOCATION and its rooms</a><a href="#nodes">5 · Quest nodes, rooms and curios</a><a href="#light">6 · Hour, weather, particles</a>
     <a href="#import">7 · Making a room</a><a href="#count">8 · Count and cost</a><a href="#games">9 · What other games do</a><a href="#ask">10 · For the designer</a>
     <a href="#demo">Appendix · round 1</a>
@@ -99,80 +99,87 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
 </header>
 
 <section id="effects">
-  <div class="sec-head"><div class="eyebrow">Version 8 · point 208</div><h2>Every skill check's possible effects</h2></div>
+  <div class="sec-head"><div class="eyebrow">Version 9 · points 208-211</div><h2>Every skill check's possible effects</h2></div>
   <ul class="rules">
     <li class="dec"><b>The order:</b>
       <ol>
-        <li>the check effects: what a check can stake, give and cost;</li>
-        <li>the curio types and their roles, from those effects;</li>
+        <li>the check effects;</li>
+        <li>the curio types and their roles;</li>
         <li>the curios;</li>
-        <li>last, the room types the curios need (point 208).</li>
+        <li>the room types the curios need (point 208).</li>
       </ol>
-      Version 7's curio types and room types below are drafts that will be rebuilt from this section.</li>
-    <li class="pro"><b>An effect is three things, all shown before the roll:</b> the <b>stake</b> (what is on the line), what a <b>pass</b> does, and what a <b>fail</b> does. The quest node holds the effect; the curio shows it.</li>
+      The version 7 curio and room sections further down are drafts on the old eight location types, to be rebuilt.</li>
+    <li class="dec"><b>Two families:</b> the <b>prize</b>, exactly one a quest, where a pass takes it and a fail loses it; and the <b>hazard</b> checks, the rest (points 153-154). Edge is removed (point 209).</li>
+    <li class="pro"><b>Every effect shows three things before the roll:</b> the stake, what a pass does, and what a fail does. The quest node holds the effect; the curio shows it.</li>
   </ul>
 
-  <h3>1 · The families of effect</h3>
-  <div class="scroll"><table><thead><tr><th>Family</th><th>How many a quest</th><th>Stake</th><th>Pass</th><th>Fail</th><th>Status</th></tr></thead><tbody>
-    <tr><td><b>Prize</b></td><td>exactly one: the reward check</td><td>one prize (section 2)</td><td>the squad takes it</td><td>it is lost; the quest goes on</td><td><span class="tag dec">decided</span> points 153-154</td></tr>
-    <tr><td><b>Hazard</b></td><td>the rest: 0 to 2 (easy 0, medium 0-1, hard and nightmare 1-2)</td><td>a cost (section 3)</td><td>the squad gets through</td><td>the cost</td><td><span class="tag dec">decided</span> points 154, 158</td></tr>
-    <tr><td><b>Gate</b></td><td>a hazard on hard and nightmare, by chance</td><td>the quest itself</td><td>through</td><td>the quest ends</td><td><span class="tag dec">decided</span> point 154 (a flag on a hazard, not its own curio)</td></tr>
-  </tbody></table></div>
-  <p class="note">Edge (a check that sets up the next fight) is removed: "edge bad, remove it" (point 209).</p>
-
-  <h3>2 · The prize: every loot kind that can be the stake</h3>
-  <p>The prize is the quest's most valuable loot piece of a kind a curio can hold, or else 30% of the reward budget in gold (point 154). Every loot kind in v5 can be a prize. Each needs a source that fits it (point 177), and the source is what the curio is.</p>
-  <div class="scroll"><table><thead><tr><th>Prize</th><th>What it is</th><th>Sources that fit it</th><th>Source family (a prize curio role)</th></tr></thead><tbody>
-    <tr><td>Gold</td><td>coin; also the fallback prize</td><td>a hidden stash, a toll's takings, a contest's purse</td><td rowspan="2"><b>Wealth</b>: something that holds or pays out money</td></tr>
-    <tr><td>Loot box</td><td>opened at once, its contents hidden until then (D-1099)</td><td>a locked chest, a sunken chest, a strongroom</td></tr>
-    <tr><td>Recruit ticket</td><td>a new merc joins</td><td>someone held prisoner, someone in need</td><td><b>Rescue</b>: a person you free or save</td></tr>
-    <tr><td>Recruit ticket</td><td>(the same prize, another source)</td><td>a fighter who wants in: a deserter, a brawler, a sailor</td><td><b>Hire</b>: a person you win over</td></tr>
-    <tr><td>Captive ticket</td><td>a thrall for the base</td><td>a fleeing foe, a wounded straggler</td><td><b>Capture</b>: a foe you run down</td></tr>
-    <tr><td>Material ticket</td><td>a Material for crafting</td><td>a sealed vault or tomb, a relic trader</td><td><b>Relic</b>: something old and rare</td></tr>
-    <tr><td>Goods</td><td>a stack of one good</td><td>stores, cargo, a stockpile, a merchant's wagon</td><td><b>Supplies</b></td></tr>
-    <tr><td>Raise · Add skill · Skill XP</td><td>a merc learns: a skill level, a new skill, skill experience</td><td>books, tablets, rune stones; or a master who teaches</td><td><b>Knowledge</b>: writings, or a teacher</td></tr>
-    <tr><td>Heal</td><td>a healing potion: one merc (Rare) or all (Epic)</td><td>a cabinet, herbs, a spring; or a healer</td><td><b>Healing</b></td></tr>
-    <tr><td>Attribute trade · Reroll attack · Annul</td><td>a merc changes: an attribute moved, an attack re-rolled, a trait removed</td><td>a shrine, an altar, a sacred tree, a holy relic</td><td><b>Blessing</b></td></tr>
-  </tbody></table></div>
-  <p class="note">So the prize side has nine roles: Wealth, Rescue, Hire, Capture, Relic, Supplies, Knowledge, Healing and Blessing. Recruit has two of them, Rescue and Hire. Every curio type will belong to one role, and the role decides which prizes it can hold.</p>
-
-  <h3>3 · The hazard: what a fail can cost</h3>
-  <p>Today one cost exists: every living merc loses a fight's share of max HP (15%, never below 1 HP). One cost for every hazard makes every hazard feel the same. A small menu of costs, each priced to the same expected value as today's, would give each hazard type its own bite without moving the balance:</p>
-  <div class="scroll"><table><thead><tr><th>Cost</th><th>What happens on a fail</th><th>Fits hazards like</th><th>Status</th></tr></thead><tbody>
-    <tr><td><b>Batter</b></td><td>every living merc loses a share of max HP (today's cost)</td><td>a rockslide, a collapse, a storm</td><td><span class="tag dec">exists</span></td></tr>
-    <tr><td><b>Injure</b></td><td>the checker alone loses a bigger share, never below 1 HP: the same total, on one merc</td><td>a trap, a fall from a bridge, a forced door</td><td><span class="tag pro">Claude</span> no new mechanic</td></tr>
-    <tr><td><b>Sicken</b></td><td>the squad starts the next fight Poisoned (the damage over time foes already use)</td><td>bad water, rot fumes, spores</td><td><span class="tag pro">Claude</span> needs a status at a fight's start</td></tr>
-    <tr><td><b>Exhaust</b></td><td>the squad starts the next fight Weakened (the foes' existing Weaken)</td><td>bitter cold, a long night, a curse</td><td><span class="tag pro">Claude</span> the same engine step</td></tr>
-    <tr><td><b>Rob</b></td><td>a share of the gold banked so far this quest is lost</td><td>guards taking a bribe, a toll, bolting mounts scattering the bags</td><td><span class="tag pro">Claude</span> no new mechanic</td></tr>
-    <tr><td><b>Gate</b></td><td>the quest ends (on top of any of the above, by the hard and nightmare chance)</td><td>any hazard</td><td><span class="tag dec">decided</span></td></tr>
+  <h3>1 · The prize roles <span class="tag dec">the designer's six</span></h3>
+  <div class="scroll"><table><thead><tr><th>Role</th><th>The prize it holds</th><th>Sources that fit (curios to come)</th></tr></thead><tbody>
+    <tr><td><b>Wealth</b></td><td>gold; a loot box</td><td>a hidden stash, a strongbox, a toll's takings, a contest's purse, a locked chest</td></tr>
+    <tr><td><b>Rescue</b></td><td>a recruit ticket</td><td>someone held prisoner or in need: a cage, a cell, a castaway</td></tr>
+    <tr><td><b>Hire</b></td><td>a recruit ticket</td><td>a fighter you win over: a deserter, a brawler, a sellsword</td></tr>
+    <tr><td><b>Capture</b></td><td>a captive ticket</td><td>a foe you run down: a fleeing scout, a wounded straggler</td></tr>
+    <tr><td><b>Supplies</b></td><td>goods</td><td>stores, cargo, a stockpile, a merchant's wagon</td></tr>
+    <tr><td><b>Material</b></td><td>a Material ticket</td><td>a sealed vault or tomb, a relic trader</td></tr>
   </tbody></table></div>
   <ul class="rules">
-    <li class="pro"><b>Priced equal:</b> each cost is set on paper to the same expected loss as Batter, so which hazard comes up never changes a quest's difficulty, only its story. Sicken and Exhaust use statuses the fight already has; only applying them at a fight's start is new. If the next node is not a fight, they act on the boss fight.</li>
-    <li class="pro"><b>The hazard side then has five roles,</b> one per cost: Batter, Injure, Sicken, Exhaust, Rob. Every hazard curio type belongs to one.</li>
+    <li class="pro"><b>The items are not prizes now.</b> Knowledge (Raise, Add skill, Skill XP) and Healing (the Heal item) are out as roles (point 210). The "three shrine items" were the other three consumables:
+      <ul>
+        <li><b>Attribute trade:</b> +1 to one attribute, −1 to another, evening the unit out;</li>
+        <li><b>Reroll attack:</b> redoes an attack, with a new move, new mods and a new name;</li>
+        <li><b>Annul:</b> removes a random starred skill.</li>
+      </ul>
+      Claude's proposal: none of the seven items is ever the reward check's prize. They ride in the hoard behind the boss, in its chest (a Wealth curio). So the prize is the quest's best piece among gold, a box, the three tickets and goods; otherwise it is 30% of the budget in gold (point 154).</li>
   </ul>
 
-  <h3>4 · From effects to curio roles</h3>
-  <div class="flow" aria-label="Effects to curio roles">effect family   role (one per curio type)          what the role decides
-Prize           Wealth, Rescue, Hire, Capture,     which prizes its curios can hold
-                Relic, Supplies, Knowledge,
-                Healing, Blessing  (9)
-Hazard          Batter, Injure, Sicken,            what a fail costs
-                Exhaust, Rob  (5)
-Gate            a flag on any hazard               the quest ends on a fail
+  <h3>2 · The hazard effects <span class="tag dec">the designer's six</span> plus Claude's ideas</h3>
+  <p>Two kinds: <b>boons</b>, where a pass helps and a fail gives nothing, and <b>banes</b>, where a fail costs and a pass gets through. Each is priced in fight budget, so the quest stays on its difficulty target (Claude's reading of point 210's "extra budget").</p>
+  <div class="scroll"><table><thead><tr><th>Effect</th><th>Kind</th><th>Pass</th><th>Fail</th><th>How it is priced</th><th>Status</th></tr></thead><tbody>
+    <tr><td><b>Healing</b></td><td>boon</td><td>the squad heals a share of max HP</td><td>no heal</td><td>the fight before it gets extra enemy budget, since the heal lets the company take more damage</td><td><span class="tag dec">designer</span></td></tr>
+    <tr><td><b>Strengthen</b></td><td>boon</td><td>the squad fights the whole next combat buffed</td><td>no buff</td><td>the next fight gets extra enemy budget to match</td><td><span class="tag dec">designer</span></td></tr>
+    <tr><td><b>Injure</b></td><td>bane</td><td>through</td><td>every merc loses a share of max HP (today's cost)</td><td>as today: a fight's share</td><td><span class="tag dec">designer</span></td></tr>
+    <tr><td><b>Weaken</b></td><td>bane</td><td>through</td><td>the squad fights the whole next combat debuffed</td><td>the next fight's budget counts it (Claude's: the mirror of Strengthen)</td><td><span class="tag dec">designer</span></td></tr>
+    <tr><td><b>Rob</b></td><td>bane</td><td>through</td><td>a share of the gold banked this quest is lost</td><td>a share of the gold, not of the fights</td><td><span class="tag dec">designer</span></td></tr>
+    <tr><td><b>Gate</b></td><td>bane</td><td>through</td><td>the quest fails</td><td>in the quest's odds, as today (hard and nightmare)</td><td><span class="tag dec">designer</span></td></tr>
+    <tr><td><b>Separated</b></td><td>bane</td><td>through</td><td>one merc is lost in the fog or a collapse and sits out the next fight, then catches up</td><td>the next fight's budget counts one merc fewer</td><td><span class="tag open">Claude's idea</span></td></tr>
+    <tr><td><b>Ambush</b></td><td>bane</td><td>through</td><td>an extra foe joins the next fight</td><td>that foe is the cost; the fight's budget leaves room for it</td><td><span class="tag open">Claude's idea</span></td></tr>
+    <tr><td><b>Wound</b></td><td>bane</td><td>through</td><td>one merc takes an injury that lasts after the quest (the Heal item cures it)</td><td>priced on the base side, like a fight's injury</td><td><span class="tag open">Claude's idea</span></td></tr>
+    <tr><td><b>Spoil</b></td><td>bane</td><td>through</td><td>one piece of the hoard is ruined before the boss</td><td>a share of the reward, like Rob</td><td><span class="tag open">Claude's idea</span></td></tr>
+    <tr><td><b>Shortcut</b></td><td>boon</td><td>the squad slips past the next fight (its gold is lost with it)</td><td>the fight as normal</td><td>the skipped fight's budget moves to the boss</td><td><span class="tag open">Claude's idea</span></td></tr>
+  </tbody></table></div>
+  <ul class="rules">
+    <li class="pro"><b>A hazard curio type has exactly one effect.</b> Its effect is its role, as a prize curio's role is what it holds. So the hazard roles are the effects kept from this table.</li>
+    <li class="pro"><b>Boons and banes on one quest:</b> the deterrent count stays as decided (point 158). Each one is dealt from all the kept effects, so a quest can bring a heal as well as a trap.</li>
+    <li class="pro"><b>Engine notes:</b> Strengthen and Weaken need a status that lasts a whole fight (the fight already has Weaken from foe abilities); Healing, Rob and Separated need no new combat rule.</li>
+  </ul>
+
+  <h3>3 · Curios pair with location types, and may be limited to enemy types <span class="tag dec">point 211</span></h3>
+  <ul class="rules">
+    <li class="dec"><b>A curio belongs to a location type,</b> and may also be limited to some enemy types. That makes it a curio of some LOCATIONS only: a booby trap in the Wilderness for Greenskins or Insects, never for Demons.</li>
+    <li class="pro"><b>Every LOCATION keeps every curio type:</b> each (location type, curio type) pair has at least one curio open to every enemy type, and enemy-limited curios add flavour on top. Example, Trap in the Wilderness:
+      <ul>
+        <li>a snare line, for any enemy;</li>
+        <li>a goblin booby trap, Greenskins only;</li>
+        <li>a web tripline, Insects only.</li>
+      </ul>
+      The deal picks among the curios open to this LOCATION's enemy type.</li>
+    <li class="dec"><b>Added, not multiplied</b> (point 211): the count is one set per location type (curio types × 10) <i>plus</i> extra curios for chosen LOCATIONS. It is never curio types × 220 LOCATIONS. With about 20 curio types that is about 200 curios, plus the extras.</li>
+  </ul>
+
+  <h3>4 · The ten location types <span class="tag dec">point 210</span></h3>
+  <p>Wilderness · Mountains / Frozen North · Caves / Undercity · Waterside · Wastes · Ruins · Settlement · Stronghold · Sanctum · Otherworld. 22 × 10 = 220 LOCATIONS. Section 2 below lists each one's family; its room seeds will be redrawn from the room types once the curios are done.</p>
+
+  <h3>5 · From effects to curio roles</h3>
+  <div class="flow" aria-label="Effects to curio roles">family   roles                                           a curio type's role decides
+prize    Wealth, Rescue, Hire, Capture, Supplies,        which prize it holds
+         Material  (6)
+hazard   Healing, Strengthen, Injure, Weaken, Rob,       its one effect
+         Gate  (6), plus any of Claude's ideas kept
 
 Next, in order:
-  curio types  → several per role, each with its own skills (all 17 skills covered on both sides)
-  curios       → one per (location type, curio type), themed to the place (point 207)
-  room types   → whatever rooms those curios stand in (point 208)</div>
-
-  <h3>5 · More location type ideas (asked in point 208)</h3>
-  <ul class="rules">
-    <li class="pro"><b>Otherworld:</b> the fey wilds, the Abyss, the spirit realm, dream and nightmare places. It is the one big gap in the eight: fantasy's magical realms. It is home ground for Spirits, Demons, Eldritch, Ghosts and Plants, and the wide test holds when it includes fey forests and nightmare towns. Claude's first pick.</li>
-    <li class="pro"><b>Undercity:</b> sewers, smugglers' tunnels, catacombs under a town. Slimes, Insects, Bandits, Cultists and Skeletons live there, and it is a built place underground, which nothing else covers.</li>
-    <li class="pro"><b>Frozen North</b>, split out of Wastes: snowfields, ice caves, frozen lakes. It makes snow a place of its own; the cost is splitting a wide type.</li>
-    <li class="pro"><b>At sea:</b> on a ship's deck, a raft, a reef. Distinctive, but narrow: most enemy types do not sail. Claude would skip it.</li>
-  </ul>
-  <p class="note">Each added location type costs 22 LOCATIONS (220 rooms, about $1.20 on Batch) and one curio per curio type.</p>
+  curio types → several per role, each with its own skills (all 17 skills on both sides)
+  curios      → per (location type, curio type), some limited to enemy types (point 211)
+  room types  → the rooms those curios stand in (point 208)</div>
 </section>
 
 <section id="model">
@@ -302,8 +309,8 @@ Example: Vampires in a Stronghold, the prize a recruit ticket
   <div class="sec-head"><div class="eyebrow">1</div><h2>The concepts: a quest walks its nodes, one room each, through one LOCATION</h2></div>
   <p>Six words carry the system (point 203 agreed the first four). All of it is presentation, like the foe archetypes: no location, room or weather changes a number in a fight or a check.</p>
   <div class="concepts">
-    <div class="concept"><h3>Location type <span class="tag dec">decided</span></h3><p>A wide kind of place: Wilderness, Waterside, Stronghold. Eight of them (points 204-205), each wide enough that every enemy type has a sensible version of it (point 201). A row in one data table: its eight rooms, its place names, its weather and its particles.</p></div>
-    <div class="concept"><h3>LOCATION <span class="tag dec">decided</span></h3><p>One (location type, enemy type) pair, drawn as its own art (points 182, 201): "Vampires in a Settlement". 22 × 8 = 176. A quest happens at one LOCATION, named from its type's list or by the card call.</p></div>
+    <div class="concept"><h3>Location type <span class="tag dec">decided</span></h3><p>A wide kind of place: Wilderness, Waterside, Otherworld. Ten of them (points 204-210), each wide enough that every enemy type has a sensible version of it (point 201). A row in one data table: its eight rooms, its place names, its weather and its particles.</p></div>
+    <div class="concept"><h3>LOCATION <span class="tag dec">decided</span></h3><p>One (location type, enemy type) pair, drawn as its own art (points 182, 201): "Vampires in a Settlement". 22 × 10 = 220. A quest happens at one LOCATION, named from its type's list or by the card call.</p></div>
     <div class="concept"><h3>Room <span class="tag dec">decided</span></h3><p>One screen of a LOCATION (point 201). Ten a LOCATION: one for each of its type's eight room seeds, plus two lairs. Any room may be outdoors or indoors: the Settlement's street is open sky, its tavern hall has windows.</p></div>
     <div class="concept"><h3>Quest node <span class="tag dec">decided</span></h3><p>The engine's steps of a quest: a fight, a check or the treasure. <b>One node plays in one room.</b> The squad walks in from the left, the node happens, and they walk off the right (section 5).</p></div>
     <div class="concept"><h3>Curio <span class="tag pro">Claude</span></h3><p>What a check quest node has and brings into its room: the Strongbox, the Stranger in need, the Sucking bog. Drawn once per curio on magenta, so it fits any room of any LOCATION. Step 2 designs each one.</p></div>
@@ -322,7 +329,7 @@ room:   the village  the market street  the tavern    └──── the lair: 
 </section>
 
 <section id="types">
-  <div class="sec-head"><div class="eyebrow">2</div><h2>The eight location types <span class="tag dec">the designer's merge</span></h2></div>
+  <div class="sec-head"><div class="eyebrow">2</div><h2>The ten location types <span class="tag dec">the designer's list (point 210)</span></h2></div>
   <ul class="rules">
     <li class="dec"><b>Cover as wide as possible</b>, like the enemy types (point 201). Round 1's twelve were too narrow: a Castle keep is one building, so a keep full of spiders reads oddly.</li>
     <li class="pro"><b>The test for the list:</b> every one of the 22 enemy types has a sensible version of every location type, because every pair is drawn. So a type is a whole family of places: Waterside is rivers, lakes, beaches and docks; Settlement is villages, towns, farms and ports, lived in or overrun; Stronghold is castles, forts, keeps and towers.</li>
@@ -333,16 +340,16 @@ room:   the village  the market street  the tavern    └──── the lair: 
 
 <section id="lean">
   <div class="sec-head"><div class="eyebrow">3</div><h2>Enemy types weight the location types <span class="tag pro">Claude's leanings</span></h2></div>
-  <p>As each enemy type weights the sixteen foe archetypes, it weights the eight location types from 1 (rare) to 3 (its home). A quest's location type is drawn by these weights. Every weight is at least 1, because every pair is drawn. Unknown is 1 everywhere. The signs are what the type leaves on a place: they go into every room prompt of its LOCATIONS. The lair is the type's home, built into whichever location type it is in: its LOCATIONS' two lair rooms.</p>
+  <p>As each enemy type weights the sixteen foe archetypes, it weights the ten location types from 1 (rare) to 3 (its home). A quest's location type is drawn by these weights. Every weight is at least 1, because every pair is drawn. Unknown is 1 everywhere. The signs are what the type leaves on a place: they go into every room prompt of its LOCATIONS. The lair is the type's home, built into whichever location type it is in: its LOCATIONS' two lair rooms.</p>
   <div class="scroll"><table class="lean" id="lean-table"><thead></thead><tbody></tbody></table></div>
-  <p>Each of the 176 LOCATIONS gets one line saying how this enemy holds this kind of place. Claude writes them once, and the designer reviews samples. The odd pairs are where the line matters most:</p>
+  <p>Each of the 220 LOCATIONS gets one line saying how this enemy holds this kind of place. Claude writes them once, and the designer reviews samples. The odd pairs are where the line matters most:</p>
   <div class="scroll"><table><thead><tr><th>LOCATION</th><th>Its line (Claude's samples)</th></tr></thead><tbody>
     <tr><td>Insects in a Settlement</td><td>a village the hive has taken: webs strung between the houses, egg sacs in the doorways, husks in the well</td></tr>
     <tr><td>Mermen in the Wastes</td><td>the last water of a dead oasis, held by sea folk come up the dry riverbed: nets on dead palms, shell totems in the salt</td></tr>
     <tr><td>Vampires in the Wilderness</td><td>a lord's hunting lodge deep in the black woods: black banners in the trees, the woodsmen pale and gone</td></tr>
     <tr><td>Constructs in the Wilderness</td><td>rusting war machines sunk in the bog, steam rising through the reeds, brass gears in the mud</td></tr>
     <tr><td>Dragons in a Settlement</td><td>a burned town where a drake roosts on the bell tower, kobold huts in the rubble, scorched gold in the gutters</td></tr>
-    <tr><td>Spirits in the Mountains</td><td>a sacred grotto of glowing wisps, ancestor totems carved into the stone, offerings at an underground spring</td></tr>
+    <tr><td>Spirits in the Caves / Undercity</td><td>a sacred grotto of glowing wisps, ancestor totems carved into the stone, offerings at an underground spring</td></tr>
   </tbody></table></div>
 </section>
 
@@ -439,11 +446,11 @@ room:   the village  the market street  the tavern    └──── the lair: 
   <div class="sec-head"><div class="eyebrow">8</div><h2>Count and cost</h2></div>
   <p>The price measured in this experiment: $0.011 a room drawn from text, direct at 1824 × 1024, medium. The Batch API halves it.</p>
   <div class="scroll"><table><thead><tr><th>What</th><th class="num">Count</th><th class="num">On Batch</th></tr></thead><tbody>
-    <tr><td>LOCATIONS: 22 enemy types × 8 location types</td><td class="num">176</td><td class="num"></td></tr>
-    <tr><td>Rooms: 10 a LOCATION, text only (point 203)</td><td class="num">1,760</td><td class="num">≈ $10</td></tr>
+    <tr><td>LOCATIONS: 22 enemy types × 10 location types</td><td class="num">220</td><td class="num"></td></tr>
+    <tr><td>Rooms: 10 a LOCATION, text only (point 203)</td><td class="num">2,200</td><td class="num">≈ $12</td></tr>
     <tr><td>Skies (4 hours × clear, cloudy, storm)</td><td class="num">12</td><td class="num">≈ $0.10</td></tr>
     <tr><td>Curios (step 2)</td><td class="num">≈ 30</td><td class="num">≈ $0.30</td></tr>
-    <tr><td>Light points: one cheap-model read a room (the subscription)</td><td class="num">1,760</td><td class="num">$0</td></tr>
+    <tr><td>Light points: one cheap-model read a room (the subscription)</td><td class="num">2,200</td><td class="num">$0</td></tr>
     <tr><td><b>A pilot:</b> 2 location types × 2 enemy types × 10 rooms, direct</td><td class="num">40</td><td class="num">≈ $0.45</td></tr>
   </tbody></table></div>
 </section>
@@ -457,7 +464,7 @@ room:   the village  the market street  the tavern    └──── the lair: 
     <tr><td>Slay the Spire</td><td>Every room is re-rolled from one atlas, with a random faint tint [E]</td><td>Variety from dealt parts; we deal whole rooms</td></tr>
     <tr><td>Battle Brothers</td><td>The battle map comes from the world tile; camps add their own pieces [E]</td><td>The location type follows the enemy's leaning</td></tr>
     <tr><td>Kingdom Two Crowns</td><td>One side-view strip graded through day, night and weather [R]</td><td>Hour and weather as code on painted rooms</td></tr>
-    <tr><td>JRPGs, Fire Emblem Heroes</td><td>10-50 terrain backdrops for hundreds of fights [E/R]</td><td>Our 176 × 10 is far past what players expect</td></tr>
+    <tr><td>JRPGs, Fire Emblem Heroes</td><td>10-50 terrain backdrops for hundreds of fights [E/R]</td><td>Our 220 × 10 is far past what players expect</td></tr>
     <tr><td>Legend of Keepers</td><td>Reviews: "rooms are stationary and most fights feel the exact same" [E]</td><td>The risk the rooms and the walk answer</td></tr>
   </tbody></table></div>
 </section>
@@ -465,10 +472,10 @@ room:   the village  the market street  the tavern    └──── the lair: 
 <section id="ask">
   <div class="sec-head"><div class="eyebrow">10</div><h2>For the designer</h2></div>
   <div class="q"><ol>
-    <li><b>The prize roles:</b> nine source families (Wealth, Rescue, Hire, Capture, Relic, Supplies, Knowledge, Healing, Blessing). Can Knowledge and Healing come from a person (a teacher, a healer) as well as from objects?</li>
-    <li><b>The hazard costs:</b> keep today's one cost (Batter), or the menu of five priced equal (Batter, Injure, Sicken, Exhaust, Rob)?</li>
-    <li><b>Location types:</b> add Otherworld? Undercity? Frozen North?</li>
-    <li><b>"Location" in the curio pair:</b> the location type (about 200 curios), or each LOCATION (thousands)?</li>
+    <li><b>The items:</b> none of the seven consumables (Raise, Add skill, Skill XP, Heal, Attribute trade, Reroll attack, Annul) is ever the reward check's prize; they ride in the hoard's chest. Right?</li>
+    <li><b>Claude's hazard ideas:</b> keep any of Separated, Ambush, Wound, Spoil, Shortcut?</li>
+    <li><b>Weaken's price:</b> the next fight's budget counts it, the mirror of Strengthen. Right?</li>
+    <li><b>Next step:</b> the curio types, several per role, each with its skills, so that all 17 skills appear on both sides?</li>
   </ol></div>
   <p class="note">After your answers: the pilot, 40 rooms with their light points and particles, on a gallery with the walk. Then step 2, the curios.</p>
 </section>
@@ -518,38 +525,40 @@ room:   the village  the market street  the tavern    └──── the lair: 
 // ---------- the system's data (Claude's drafts) ----------
 const LT = [
   ['Wilderness', 'forests, jungles, swamps', 'a woodland trail · a stream crossing · giant old trunks · a jungle thicket · a mangrove tangle · a swamp boardwalk · reed beds · a drowned hut', 'Greywood, Greyfen, the Weeping Mire', 'all', 'leaves, fireflies, spores, mist'],
-  ['Mountains', 'peaks, passes, caves, mines', 'a high pass · a cliff-ledge path · a gorge · a snowfield · a cave mouth · a cavern hall <i>in</i> · a crystal grotto <i>in</i> · a mine gallery <i>in</i>', 'the High Pass, Wolftooth, the Deep Delve', 'all, snow often (inside: through shafts and cave mouths)', 'snow dust, drips, glowing spores'],
+  ['Mountains / Frozen North', 'peaks, passes, snowfields, ice', 'a high pass · a cliff-ledge path · a gorge · a snowfield · a frozen lake · an ice cave\'s mouth · an alpine meadow · a watchtower ridge', 'the High Pass, Wolftooth, the White Waste', 'all, snow often', 'snow, drifting cloud'],
+  ['Caves / Undercity', 'caverns, mines, sewers, tunnels under towns', 'a cavern hall <i>in</i> · a crystal grotto <i>in</i> · a mine gallery <i>in</i> · an underground lake <i>in</i> · a sewer channel <i>in</i> · smugglers\' tunnels <i>in</i> · a catacomb passage <i>in</i> · a cave mouth to daylight', 'the Deep Delve, the Black Seam, the Undercroft', 'through shafts, grates and cave mouths', 'dust, drips, glowing spores'],
   ['Waterside', 'rivers, lakes, coasts', 'a river ford · a lake shore · a sandy beach · sea cliffs · a fishing dock · a wrecked ship · a waterfall pool · a reed bank', 'the River Ford, Wrecker\'s Bay, Millbrook', 'clear, rain, storm, fog', 'spray, gulls, glints'],
-  ['Wastes', 'desert, ash, badlands, tundra', 'sand dunes · an ash field · cracked badlands · a salt flat · a frozen tundra · a lava field · a bone-strewn canyon · a dead oasis', 'the Cinders, the Bone Flats, Emberfall', 'clear, storm, sand or ash, snow on the tundra', 'sand or ash on the wind, embers'],
+  ['Wastes', 'desert, ash, badlands', 'sand dunes · an ash field · cracked badlands · a salt flat · a lava field · a bone-strewn canyon · a dead oasis · a sandstone arch', 'the Cinders, the Bone Flats, Emberfall', 'clear, storm, sand or ash', 'sand or ash on the wind, embers'],
   ['Ruins', 'fallen cities, old temples, battlefields', 'a fallen colonnade · a broken plaza · a toppled giant statue · an overgrown temple · a sunken street · a ruined tower\'s foot · an old battlefield · a crumbling arena', 'the Old Capital, Fallen Arden, the Drowned Stair', 'all', 'dust, drifting leaves'],
   ['Settlement', 'villages, towns, farms, ports: lived in or overrun', 'a village square · a market street · a farmstead · a mill yard · a harbour wharf · a tavern hall <i>in</i> · a barn <i>in</i> · a churchyard', 'Dunmore, Saltport, Harrow Fields', 'all (indoors through windows)', 'chimney smoke, seeds on the wind, moths'],
   ['Stronghold', 'castles, forts, keeps, towers', 'a gatehouse · a castle courtyard · a great hall <i>in</i> · a barracks <i>in</i> · dungeon cells <i>in</i> · a battlement walk · a keep\'s stair <i>in</i> · a siege-scarred wall', 'Ravenhold, the Border Fort, Castle Varro', 'all (indoors through windows)', 'torch sparks, smoke'],
   ['Sanctum', 'temples, crypts, arcane towers', 'a temple nave <i>in</i> · a crypt <i>in</i> · a wizard\'s tower stair <i>in</i> · a library <i>in</i> · a cloister · an altar dais <i>in</i> · a bell tower\'s foot · an ossuary <i>in</i>', 'the Sunken Chapel, Saint Ombra\'s, the Pale Abbey', 'through windows', 'dust in the light, incense'],
+  ['Otherworld', 'the fey wilds, the Abyss, spirit realms, dreams', 'a glowing fey glade · a floating stone path · a mirror lake · a nightmare town\'s street · a ledge above the Abyss · a spirit tree\'s hollow · a bridge of crystal · a dream library <i>in</i>', 'the Hollow Court, the Pale Shore, Hearthless', 'strange skies: aurora, red sun, falling stars', 'motes, wisps, embers'],
 ];
-const COLS = ['Wi', 'Mo', 'Wa', 'Ws', 'Ru', 'Se', 'St', 'Sa'];
+const COLS = ['Wi', 'Mo', 'Cu', 'Wa', 'Ws', 'Ru', 'Se', 'St', 'Sa', 'Ow'];
 const LEAN = [
-  ['Greenskins', 'hide tents, skull totems, spiked logs, torn red banners', 'a war camp behind a spiked palisade', [3,3,1,2,2,2,2,1]],
-  ['Vampires', 'black banners, bats, coffins, blood-red candles', 'a castle: its gate, hall or throne room', [2,2,1,1,2,2,3,2]],
-  ['Skeletons', 'bone piles, broken grave markers, rusted shields, green grave-light', 'a necromancer\'s barrow', [2,3,1,2,3,2,2,3]],
-  ['Ghosts', 'cold mist, drifting lights, toppled candles, frost on stone', 'a haunted manor', [3,2,2,1,3,2,2,3]],
-  ['Constructs', 'brass gears, steam pipes, scorch marks, broken automatons', 'a clockwork foundry', [1,3,1,2,3,2,2,2]],
-  ['Gargoyles', 'cracked statues, empty plinths, stone rubble, carved wards', 'a statue-crowned tower', [1,3,1,1,3,2,3,3]],
-  ['Spirits', 'glowing wisps, totem poles, offerings, antlers in the trees', 'a sacred grove and its shrine', [3,3,3,1,2,2,1,2]],
-  ['Slimes', 'dripping ooze, dissolved bones, glistening pools, acid-eaten wood', 'a dripping sinkhole', [3,3,2,1,1,1,1,1]],
-  ['Demons', 'hellfire braziers, chains, charred ground, red sigils', 'a burning rift to below', [1,2,1,3,2,2,2,3]],
-  ['Cultists', 'candle rings, ritual circles, robed effigies, altars', 'a hidden ritual temple', [2,2,1,2,2,2,1,3]],
-  ['Eldritch', 'tentacles from cracks, staring eyes, warped stone, violet glow', 'a drowned altar where the world is thin', [2,3,3,1,3,1,1,2]],
-  ['Ensorcelled thralls', 'deserted posts, empty armour, threads of dark light, a stranger\'s sigil', 'the puppet-master\'s hall', [1,1,1,1,1,3,2,2]],
-  ['Soldiers', 'tents in rows, a palisade, company banners, weapon racks', 'a fort and its command tent', [2,2,2,1,1,3,3,1]],
-  ['Tribesmen', 'hide huts, bone fetishes, war drums, painted poles', 'the chieftain\'s longhall', [3,3,2,2,1,2,1,1]],
-  ['Inquisitors', 'pyres, gibbets, holy banners, burned books', 'a fortified chapter house with pyres', [1,1,1,1,2,3,2,3]],
-  ['Insects', 'webs, egg sacs, husks, burrows', 'a hive mound', [3,3,1,3,2,1,1,1]],
-  ['Plants', 'vines, giant blooms, spore clouds, thorn walls', 'a heart-tree in an overgrown garden', [3,2,2,1,3,1,1,1]],
-  ['Mermen', 'nets, shell totems, wrecked boats, tide pools', 'a tide grotto with a coral shrine', [2,2,3,1,2,2,1,1]],
-  ['Beasts', 'dens, gnawed bones, claw-marked trees, tracks', 'the pack leader\'s great den', [3,3,2,2,1,3,1,1]],
-  ['Dragons', 'scorched rock, kobold huts, glints of gold, huge claw marks', 'a roost on a heap of gold', [1,3,2,3,2,1,2,1]],
-  ['Bandits', 'lean-tos, loot piles, wanted posters, a cookfire', 'a hideout or smugglers\' den', [3,2,2,2,2,3,2,1]],
-  ['Unknown', 'an empty camp, claw marks, mist, things half-seen', 'an empty place where something waited', [1,1,1,1,1,1,1,1]],
+  ['Greenskins', 'hide tents, skull totems, spiked logs, torn red banners', 'a war camp behind a spiked palisade', [3,3,3,1,2,2,2,2,1,1]],
+  ['Vampires', 'black banners, bats, coffins, blood-red candles', 'a castle: its gate, hall or throne room', [2,1,2,1,1,2,2,3,2,2]],
+  ['Skeletons', 'bone piles, broken grave markers, rusted shields, green grave-light', 'a necromancer\'s barrow', [2,1,3,1,2,3,1,2,3,2]],
+  ['Ghosts', 'cold mist, drifting lights, toppled candles, frost on stone', 'a haunted manor', [3,1,2,2,1,3,2,2,3,3]],
+  ['Constructs', 'brass gears, steam pipes, scorch marks, broken automatons', 'a clockwork foundry', [1,2,3,1,2,3,2,2,2,1]],
+  ['Gargoyles', 'cracked statues, empty plinths, stone rubble, carved wards', 'a statue-crowned tower', [1,3,2,1,1,3,2,3,3,2]],
+  ['Spirits', 'glowing wisps, totem poles, offerings, antlers in the trees', 'a sacred grove and its shrine', [3,3,1,3,1,2,1,1,2,3]],
+  ['Slimes', 'dripping ooze, dissolved bones, glistening pools, acid-eaten wood', 'a dripping sinkhole', [3,1,3,2,1,1,1,1,1,2]],
+  ['Demons', 'hellfire braziers, chains, charred ground, red sigils', 'a burning rift to below', [1,2,2,1,3,2,2,2,3,3]],
+  ['Cultists', 'candle rings, ritual circles, robed effigies, altars', 'a hidden ritual temple', [2,1,3,1,2,2,2,1,3,2]],
+  ['Eldritch', 'tentacles from cracks, staring eyes, warped stone, violet glow', 'a drowned altar where the world is thin', [2,1,3,3,1,3,1,1,2,3]],
+  ['Ensorcelled thralls', 'deserted posts, empty armour, threads of dark light, a stranger\'s sigil', 'the puppet-master\'s hall', [1,1,2,1,1,1,3,2,2,2]],
+  ['Soldiers', 'tents in rows, a palisade, company banners, weapon racks', 'a fort and its command tent', [2,2,1,2,1,1,3,3,1,1]],
+  ['Tribesmen', 'hide huts, bone fetishes, war drums, painted poles', 'the chieftain\'s longhall', [3,3,2,2,2,1,1,1,1,1]],
+  ['Inquisitors', 'pyres, gibbets, holy banners, burned books', 'a fortified chapter house with pyres', [1,1,2,1,1,2,3,2,3,1]],
+  ['Insects', 'webs, egg sacs, husks, burrows', 'a hive mound', [3,1,3,1,3,2,1,1,1,2]],
+  ['Plants', 'vines, giant blooms, spore clouds, thorn walls', 'a heart-tree in an overgrown garden', [3,1,2,2,1,3,1,1,1,3]],
+  ['Mermen', 'nets, shell totems, wrecked boats, tide pools', 'a tide grotto with a coral shrine', [2,1,2,3,1,2,2,1,1,1]],
+  ['Beasts', 'dens, gnawed bones, claw-marked trees, tracks', 'the pack leader\'s great den', [3,3,2,2,2,1,1,1,1,2]],
+  ['Dragons', 'scorched rock, kobold huts, glints of gold, huge claw marks', 'a roost on a heap of gold', [1,3,3,2,3,2,1,2,1,1]],
+  ['Bandits', 'lean-tos, loot piles, wanted posters, a cookfire', 'a hideout or smugglers\' den', [3,2,3,2,2,2,3,2,1,1]],
+  ['Unknown', 'an empty camp, claw marks, mist, things half-seen', 'an empty place where something waited', [1,1,1,1,1,1,1,1,1,1]],
 ];
 {
   const tb = document.querySelector('#types-table tbody');
