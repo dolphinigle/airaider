@@ -38,6 +38,8 @@ Contextual explanations for Prestige production, Morale/food and workforce bottl
 
 Add factions later; requests could come from named factions and connect to relationships and differing interests. Persistent reputation, competing employers and faction-specific demand/rewards are possible future design questions, not accepted mechanics. V5 requests work without factions. Do not introduce a v5 faction dependency or revive rejected sponsored expeditions/paid burdens through this TODO. Designer's verbatim instruction is in D-0376.
 
+**2026-11-23 (D-1103 point 203):** the designer, verbatim: "plas add todo to add factions featuer, done at the same time with relationship after v5 maybe." So factions are built together with relationships (FT-007), probably after v5. On locations, Claude's answer: a faction need not redraw the location art. Its presence can be its banners and marks drawn on a room by code, or a faction-run enemy type (Soldiers, Inquisitors, Cultists, Bandits are faction-like already), so the location rooms stay faction-free. The E-0398 room prompts keep named heraldry out for that reason.
+
 ## FT-007 — Merc relationships
 
 **Status:** future todo, not designed, not approved for building · **Reported:** 2026-11-14

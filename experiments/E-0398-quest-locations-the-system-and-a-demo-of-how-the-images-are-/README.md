@@ -83,9 +83,26 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
   - the cost: about $24 on Batch for 2,200 rooms with the reference, $12 without;
   - five questions.
 
+### The system, version 3 (D-1103 point 203)
+
+- **The designer agreed** Location Type, Location, Room and Quest Node (renamed from Node).
+- **What changed on the page:**
+  - the check's "thing" becomes a **curio**, the designer's own word, and the quest node has the curio;
+  - curios appear only for checks and loot, never as decoration;
+  - **Stronghold** is added (11 types, 4 of them built; 242 LOCATIONS);
+  - every enemy type has a **lair**, built into whichever location type it is in, and its LOCATIONS' two lair rooms show it;
+  - a curio may pick a room that fits it, such as a prisoner in the dungeon cells, without changing the quest node;
+  - rooms are drawn from text, with no reference image (about $13 for 2,420 rooms on Batch);
+  - foreground silhouettes later;
+  - factions after v5, with relationships (FT-006).
+- **The rules recorded:**
+  - never inspect images one by one at scale (AGENTS.md);
+  - the room page's five new questions.
+- `system-v2.html` is the version 2 text, kept as the record; the page itself holds version 3.
+
 ## Verdict
 
-Waiting for the designer's answers on the system, version 2.
+Waiting for the designer's answers on version 3.
 
 ## Next
 
