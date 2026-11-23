@@ -105,8 +105,8 @@ describe('E-0039 playtest r3 fixes', () => {
 
   it('the estimate loses the squad damage front merc first: a fragile front reads worse than a sturdy one', () => {
     const fm = (id: string, hp: number): FightMerc => ({
-      id, name: id, hp, maxHp: hp, cls: 'Ranged', move: 'quick-shots', moveName: 'x', skill: 'Ranged', level: 1, hit: 30, cooldown: 3, type: 'Physical', mods: [],
-      dodge: 0, damageTaken: 1, crit: 0,
+      id, name: id, hp, maxHp: hp, cls: 'Ranged', ability: 'attack', moveName: 'x', skill: 'Ranged', level: 1, hit: 30, cooldown: 3, type: 'Physical', mods: [],
+      crit: 0, dps: 10,
     });
     const foes: Foe[] = [0, 1, 2].map(i => ({ id: `f${i}`, name: 'f', hp: 200, maxHp: 200, hit: 14, timer: 3, boss: false })); // D-0556: a fight under the clock
     const input = (mercs: FightMerc[]): FightInput => ({ level: 5, mercs, foes, mods: [], weak: null, resist: null, immune: false });

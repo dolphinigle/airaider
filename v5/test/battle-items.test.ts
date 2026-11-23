@@ -37,9 +37,12 @@ function picked(seed = 5): { s: GameState; q: Quest } {
   for (const m of s.roster.mercs.slice(0, q.size)) s = go(s, { t: 'squad', unit: m.id, op: 'add' });
   return { s, q: s.quest.board.find(x => x.id === q.id)! };
 }
-const plainMerc = (id: string, o: Partial<FightMerc> = {}): FightMerc => ({
-  id, name: id, hp: 100, maxHp: 100, cls: 'Melee', move: 'quick-strikes', moveName: 'Strike', skill: 'Melee', level: 5, hit: 20, cooldown: 2, type: 'Physical', mods: [], dodge: 0, damageTaken: 1, crit: 0, ...o,
-});
+/** R102: an Attack (its whole hit on the front foe); its damage a second (its HPS) the hit ÷ the cooldown unless given */
+const plainMerc = (id: string, o: Partial<FightMerc> = {}): FightMerc => {
+  const m: FightMerc = {
+  id, name: id, hp: 100, maxHp: 100, cls: 'Melee', ability: 'attack', moveName: 'Strike', skill: 'Melee', level: 5, hit: 20, cooldown: 2, type: 'Physical', mods: [], crit: 0, dps: 0, ...o };
+  return o.dps === undefined ? { ...m, dps: m.hit / m.cooldown } : m;
+};
 const foe = (id: string, o: Partial<Foe> = {}): Foe => ({ id, name: id, hp: 200, maxHp: 200, hit: 5, timer: 3, boss: false, ...o });
 const fight = (o: Partial<FightInput>): FightInput => ({ level: 5, mercs: [plainMerc('a')], foes: [foe('f')], mods: [], weak: null, resist: null, immune: false, ...o });
 

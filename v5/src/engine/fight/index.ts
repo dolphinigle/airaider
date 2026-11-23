@@ -3,16 +3,16 @@
 // Contract: the fight is a pure function of its input and the rng it is handed (combat.md "Simulation": fixed time step,
 // the save's seeded RNG, cheap enough for thousands of bench fights). It never reads or writes GameState: the quest module
 // builds the input (fightMerc, makeFoes), calls runFight, and applies HP, injuries and skill use from the result.
-// Files: classes.ts (a fighter's rules: class row + move row, D-0561 item 1), sim.ts (runFight), matchup.ts (the quest
-// trait chips, D-0561 item 9), this file (inputs, Power, estimates).
+// Files: abilities.ts (the one ability and mod system for foes and mercs, R102), foes.ts (the foe generator), sim.ts (runFight),
+// matchup.ts (the quest trait chips, D-0561 item 9), mods.ts (the counter mods in words), this file (inputs, Power, estimates).
 
 import { P, workW } from '../params';
 import { seedRng, type RngState } from '../rng';
-import { BATTLE_ITEM, CLASS_RULE, MOVES, SKINNED, TOUCHED, typeLabel, type BattleItemDef, type BattleMod, type BattleSkill, type DamageType } from '../data';
+import { ABILITY_WORDS, BATTLE_ITEM, CLASS_RULE, PASSIVE_MODS, isPassive, SKINNED, TOUCHED, typeLabel, type BattleItemDef, type BattleMod, type BattleSkill, type DamageType } from '../data';
 import type { FightEstimate, FightInput, FightMerc, Foe, GameState, Merc, Quest, QuestEstimate, Sims } from '../types';
 import { abilityLevel, attackOf, bestSkill, hasTrait, maxHp, styleOf, workingLevel } from '../roster';
 import { startHpShare } from '../events/read';
-import { rulesFor, rulesOf } from './classes';
+import { abilityCd, abilityOf, MERC_USER, partsOf, ruleOf } from './abilities';
 import { dealLine, defaultFoeName, effectiveness } from './foes';
 export { balancedMerc, dealLine, defaultFoeName, effectiveness, fightSlots, foeAbility, foeParts, foeRule, foeText, starF, FOE_RULES } from './foes';
 export { last as edgeLast, state as edgeState } from './edge';
@@ -21,7 +21,7 @@ export { modChips, modStar, modValue, modText, starValue, type ModChip } from '.
 
 import { runFight } from './sim';
 export { runFight } from './sim';
-export { rulesOf, rulesFor, classOf } from './classes';
+export { abilityCd, abilityOf, MERC_USER, modFits, partsOf, ruleOf } from './abilities';
 export { matchups, traitWants, type Matchup } from './matchup';
 
 const EPS = 1e-9;
@@ -34,35 +34,28 @@ export function attackType(m: Merc): DamageType {
 }
 
 /**
- * The fight's view of a merc at `hp` (D-0556, D-0561; E-0387 section 1, R91, R94): its one attack at its fighting skill's level (the class
- * skill; D-0631: an improvised attack's at its best skill's, everything it does × P.fight.improvised). Its damage a second = wpDps × base WP
- * at its ability level (the attribute factor in) × Tall/Short × its room relic's Effectiveness on its class (none without one); the hit =
- * moveShare × the move's cooldown × that damage a second, whole (R94). The ability mods, battle items and counters are the sim's to play, never multiplied in here. The cooldown after Quick, Heavy and
- * Tall; damage taken after the move's Tough and Guarded; no dodging (D-1103 point 108: the Short trait's dodge and the Evasive mod are inert).
+ * The fight's view of a merc at `hp` (D-0556, D-0561; E-0387 section 1, R91, R94; R102, D-1109): its one ability at its fighting skill's
+ * level (the class skill; D-0631: an improvised attack's at its best skill's, everything it does × P.fight.improvised). Its damage a second
+ * = wpDps × base WP at its ability level (the attribute factor in) × Tall/Short × its room relic's Effectiveness on its class (none without
+ * one). As a foe's (fight/foes.ts dealLine): the hit = that damage a second × the ability's cooldown (× slowCd or quickCd) × Potent, Heavy
+ * and Element, whole (R94), the 100% hit the sim takes each part's share of; the cooldown × Quick, Heavy and Tall; Keen in the crit. The
+ * other ability mods, battle items and counters are the sim's to play. No dodging (D-1103 point 108).
  */
-/**
- * D-0306 worth 100, point 52, audit fix (E-0387): every class's plain move deals R94's damage a second (point 49: "abilities roughly deal the
- * same DPS"; the class rows' %/s are written off); a move keeps only its parity inside its class (its %/s ÷ its class row's), and a move that
- * hits every foe (Magic's `all`) deals half to each (D-0306's × 2 for every foe, the Area Attack's 50% a foe). Spirit's help rides on top as
- * built (Claude's reading, flagged).
- */
-export const moveShare = (cls: BattleSkill, R: { pct: number; all?: boolean }): number => (R.pct / (P.fight.classes[cls]?.pct ?? R.pct)) * (R.all ? 0.5 : 1);
 export function fightMerc(_s: GameState, m: Merc, hp: number): FightMerc {
-  const F = P.fight, T = F.traits, M = F.mods, b = attackOf(m)!, improvised = !m.battle.length, R = rulesFor({ move: b.move, improvised });
+  const F = P.fight, T = F.traits, AM = P.foes.abilityMods, b = attackOf(m)!, improvised = !m.battle.length;
   const has = (n: string): boolean => b.mods.some(x => x.mod === n);
   const tall = hasTrait(m, 'Tall'), short = hasTrait(m, 'Short');
   const skill = improvised ? bestSkill(m) : b.skill, level = abilityLevel(m, skill);
   const relic = m.worn?.fight?.[b.skill] ?? 0; // E-0387 section 1: the room relic's Effectiveness, if the merc has one today
-  const dps = F.wpDps * workW(level) * (1 + (tall ? T.tallDamage : 0) + (short ? T.shortDamage : 0)) * (1 + relic);
+  const dps = F.wpDps * workW(level) * (1 + (tall ? T.tallDamage : 0) + (short ? T.shortDamage : 0)) * (1 + relic) * (improvised ? F.improvised : 1);
+  const cd = abilityCd(b.ability);
   return {
     id: m.id, name: m.name, hp, maxHp: maxHp(m),
-    cls: b.skill, move: b.move, moveName: b.name, ...(improvised ? { improvised } : {}), skill, level,
-    hit: Math.max(1, Math.round(moveShare(b.skill, R) * R.cd * dps * (improvised ? F.improvised : 1))),
-    cooldown: R.cd * (has('Quick') ? 1 - M.quick : 1) * (has('Heavy') ? 1 + M.heavyCd : 1) * (tall ? 1 + T.tallCooldown : 1),
+    cls: b.skill, ability: b.ability, moveName: b.name, ...(improvised ? { improvised } : {}), skill, level, dps,
+    hit: Math.max(1, Math.round(dps * cd * (has('Potent') ? AM.Potent!.hit! : 1) * (has('Heavy') ? AM.Heavy!.hit! : 1) * (has('to') ? AM.Element!.hit! : 1))),
+    cooldown: cd * (has('Quick') ? AM.Quick!.cd! : 1) * (has('Heavy') ? AM.Heavy!.cd! : 1) * (tall ? 1 + T.tallCooldown : 1),
     type: attackType(m), mods: b.mods,
-    dodge: 0, // D-1103 point 108: no dodging
-    damageTaken: (1 - (R.tough ?? 0)) * (has('Guarded') ? 1 - M.guarded : 1),
-    crit: F.critChance + (hasTrait(m, 'Sharp-eyed') ? T.sharpCrit : 0),
+    crit: F.critChance + (hasTrait(m, 'Sharp-eyed') ? T.sharpCrit : 0) + (has('Keen') ? AM.Keen!.crit! : 0),
   };
 }
 
@@ -92,8 +85,9 @@ export function fightLine(s: GameState, ms: Merc[], hp: Record<string, number>, 
   return ms.map(m => {
     const item = items?.[m.id], def = item ? BATTLE_ITEM[item] : undefined, fm = fightMerc(s, m, hp[m.id] ?? 1);
     if (!def) return fm;
+    const w = def.effect === 'whetstone' ? 1 + P.items.whetstone : 1;
     return {
-      ...fm, maxHp: questMaxHp(m, item), item, hit: Math.max(1, Math.round(fm.hit * (def.effect === 'whetstone' ? 1 + P.items.whetstone : 1))),
+      ...fm, maxHp: questMaxHp(m, item), item, hit: Math.max(1, Math.round(fm.hit * w)), dps: fm.dps * w,
       ...(spent?.[m.id] ? { spent: true } : {}),
     };
   });
@@ -109,44 +103,44 @@ export function fightInput(q: Quest, mercs: FightMerc[], foes: Foe[], items?: Re
 
 /** D-0583: a merc's damage change at a place in the squad (the front or behind), as a signed share: Melee +0.1 at the front. */
 export function placeBonus(m: Merc, front: boolean): number {
-  const b = attackOf(m), f = b ? rulesOf(b.move).front ?? 0 : 0;
+  const b = attackOf(m), f = b ? P.fight.place[b.skill] ?? 0 : 0;
   return front ? f : -f;
 }
 /** D-0583: the place passive in plain words for the class rule line ('' for a class without one). */
 export function placeRule(cls: BattleSkill): string {
-  const f = P.fight.classes[cls]?.front ?? 0, a = Math.round(Math.abs(f) * 100);
+  const f = P.fight.place[cls] ?? 0, a = Math.round(Math.abs(f) * 100);
   return !f ? '' : `${f > 0 ? '+' : '−'}${a}% damage at the front, ${f > 0 ? '−' : '+'}${a}% behind`;
 }
 
 /**
- * A merc's fighter card as both UIs show it (D-0556 item 13: class, move with its rule in plain words, mods, style, weapon, type).
+ * A merc's fighter card as both UIs show it (D-0556 item 13: class, ability with its rule in plain words, mods, style, weapon, type; R102:
+ * `ability` its id, `generic` its generic name, `moveName` its own, `hit` its front hit: the 100% hit × its damage part's share).
  * D-0631: an improvised attack the same, with `improvised` its line ("improvised with Mining, −50% effectiveness"; '' for a fighter).
  */
 export interface FighterView {
-  cls: string; classRule: string; move: string; moveName: string; moveRule: string; mods: string[]; style: string; weapon: string;
-  type: string; skill: string; level: number; hit: number; cooldown: number; dodge: number; damageTaken: number; crit: number; improvised: string;
+  cls: string; classRule: string; ability: string; generic: string; moveName: string; moveRule: string; mods: string[]; style: string; weapon: string;
+  type: string; skill: string; level: number; hit: number; cooldown: number; crit: number; improvised: string;
 }
 /** D-0631: the IMPROVISED tag's line, "−50% effectiveness". */
 export const improvisedText = (): string => `−${Math.round((1 - P.fight.improvised) * 100)}% effectiveness`;
 export function fighterView(s: GameState, m: Merc): FighterView {
   const fm = fightMerc(s, m, maxHp(m)), st = m.battle.length ? styleOf(m) : undefined;
   return {
-    cls: fm.cls, classRule: [CLASS_RULE[fm.cls], placeRule(fm.cls)].filter(Boolean).join('; '), move: fm.move, moveName: fm.moveName,
-    moveRule: MOVES[fm.move]?.rule ?? '', mods: fm.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : x.mod)), style: st?.name ?? '', weapon: st?.skin ?? '',
+    cls: fm.cls, classRule: [CLASS_RULE[fm.cls], placeRule(fm.cls)].filter(Boolean).join('; '), ability: fm.ability, generic: abilityOf(fm.ability).name, moveName: fm.moveName,
+    moveRule: ABILITY_WORDS[fm.ability] ?? '', mods: fm.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : isPassive(x.mod) ? `${x.mod} (+1 ${PASSIVE_MODS[x.mod]})` : x.mod)), style: st?.name ?? '', weapon: st?.skin ?? '',
     improvised: fm.improvised ? `improvised with ${fm.skill}, ${improvisedText()}` : '',
-    type: typeLabel(fm.type), skill: fm.skill, level: fm.level, hit: fm.hit, cooldown: fm.cooldown, dodge: fm.dodge, damageTaken: fm.damageTaken, crit: fm.crit,
+    type: typeLabel(fm.type), skill: fm.skill, level: fm.level, hit: Math.round(fm.hit * partsOf(fm.ability, MERC_USER)[0]), cooldown: fm.cooldown, crit: fm.crit,
   };
 }
 
 /**
- * A merc's Power (D-0561 item 10, Claude's reading of D-0289): its attack at its plain-fight worth (P.fight.nominalPct: 200%/s)
- * × base damage (D-0631: an improvised attack's × P.fight.improvised, as its hit), each mod at +10% (D-0294), × its max HP
- * relative to a bare merc of its level (R91). One relative number: about 10 for a bare Lv 1 fighter, about 5 for a merc with no combat skill.
+ * A merc's Power (D-0561 item 10, Claude's reading of D-0289): its damage a second (R94's; every ability is worth 100, R102) at its
+ * plain-fight worth (P.fight.nominalPct: 200%/s; D-0631: an improvised attack's × P.fight.improvised), each mod at +10% (D-0294), × its max
+ * HP relative to a bare merc of its level (R91). One relative number: about 10 for a bare Lv 1 fighter, about 5 for a merc with no combat skill.
  */
 export function power(s: GameState, m: Merc): number {
-  const fm = fightMerc(s, m, maxHp(m)), R = rulesOf(fm.move);
-  const baseDps = fm.hit / (moveShare(fm.cls, R) * R.cd); // E-0387: its damage a second (R94's, before its move's parity)
-  const dps = (P.fight.nominalPct / 100) * baseDps * (1 + P.fight.modPower * fm.mods.length);
+  const fm = fightMerc(s, m, maxHp(m));
+  const dps = (P.fight.nominalPct / 100) * fm.dps * (1 + P.fight.modPower * fm.mods.length);
   return Math.round(dps * (fm.maxHp / (P.fight.wpHp * workW(workingLevel(m))))); // × its max HP relative to a bare merc of its level (R91)
 }
 
@@ -189,15 +183,16 @@ function seededLine(q: Quest, node: number): Foe[] {
 // ------------------------------------------------------------ estimates (no rng drawn)
 
 /**
- * A quick estimate of one fight (the auto-player's quick squad search; no rng drawn). Rebuilt for D-0556 from the class table
- * (D-0561 item 10): each merc's damage a second against these foes (reach: every foe, two foes, the cleave; types, crits, mods,
- * Rallying), less Regenerating's and Vampiric's heals; the foes' damage a second, cut by the front merc's Tough, the pushes, Spirit's
- * heals and wards, grown by the clock, plus Thorns. R99: the counter mods at their fixed numbers and the pack's answers (the gains, the
- * ward scroll, the bomb), roughly. ratio = time to wipe ÷ time to kill (the Power ratio); a fight past the hard stop counts as lost.
- * Calibrated by one measured table (P.fight.estimateCal).
+ * A quick estimate of one fight (the auto-player's quick squad search; no rng drawn). Rebuilt for D-0556 (D-0561 item 10) and read from
+ * the abilities (R102, D-1109), roughly: each merc's damage a second against these foes (its ability's parts on its reach, its DoT, its
+ * Spikes in front; crits, Berserk and Execute averaged, the dynamic mods at their average; Rally and Strength from its allies), less
+ * Regenerating's and Vampiric's heals; the foes' damage a second, cut by the knock backs and Weak, the squad's heals and blocks, grown by
+ * the clock, plus Thorns. R99: the counter mods at their fixed numbers and the pack's answers (the gains, the ward scroll, the bomb),
+ * roughly. ratio = time to wipe ÷ time to kill (the Power ratio); a fight past the hard stop counts as lost. Calibrated by one measured
+ * table (P.fight.estimateCal).
  */
 export function estimateFight(input: FightInput): FightEstimate {
-  const F = P.fight, M = F.mods, I = P.items, C = F.counter;
+  const F = P.fight, I = P.items, C = F.counter, AM = P.foes.abilityMods;
   // R99: the pack's answers, squad-wide: a T3 counter switches its mod off and lifts the squad's damage, a ward cuts its element, a bomb breaks its skin
   const packed = [...new Set(Object.values(input.pack ?? {}))].map(i => BATTLE_ITEM[i]).filter((d): d is BattleItemDef => !!d);
   const mods = new Set<BattleMod>();
@@ -214,68 +209,87 @@ export function estimateFight(input: FightInput): FightEstimate {
   const el = input.elite ? I.elite[input.elite]![input.soft ? 1 : 0]! : 0;
   const rise = input.elite === 'Undying' ? 1 + el : 1, clad = (input.elite === 'Ironclad' ? el : 1) * gain, fury = input.elite === 'Frenzied' || input.elite === 'Herculean' ? el : 1;
   const foeHp = foes.reduce((a, f) => a + f.hp, 0) * rise, squadHp = mercs.reduce((a, m) => a + m.hp, 0);
-  const avgAlive = (n + 1) / 2, bossShare = foeHp ? foes.filter(f => f.boss).reduce((a, f) => a + f.hp, 0) / foeHp : 0;
+  const avgAlive = (n + 1) / 2;
   const skinType = [...mods].map(m => SKINNED[m]).find(Boolean), skin = skinType && !bomb ? C.skin : 1;
   const touched = [...mods].some(m => TOUCHED[m]) ? C.touched * (warded ? I.ward : 1) : 1;
   const resist = modValue(input, 'Resist');
   const typeMult = (t: DamageType | null): number => (!t ? 1 : t === input.weak ? F.typeWeak : t === input.resist ? resist : 1);
-  const all = mercs.map(m => ({ m, R: rulesFor(m), has: (x: string) => m.mods.some(y => y.mod === x) }));
-  const foeRate = foes.reduce((a, f) => a + 1 / f.timer, 0) * (n ? (n + 1) / (2 * n) : 0);
-  // Rallying Strike: each other non-Spirit merc gains rally × its cooldown of bar per Spirit attack
-  const rallyOf = (m: FightMerc): number => m.cls === 'Spirit' ? 0 : all.reduce((a, x) => a + (x.m !== m && x.R.rally ? x.R.rally * m.cooldown / x.m.cooldown : 0), 0);
+  const all = mercs.map(m => {
+    const R = ruleOf(m.ability), [p0, p1] = partsOf(m.ability, MERC_USER), has = (x: string): boolean => m.mods.some(y => y.mod === x);
+    return { m, R, p0, p1, has, k: m.improvised ? F.improvised : 1, scale: abilityOf(m.ability).scale ?? 0 };
+  });
+  type One = (typeof all)[number];
+  const helps = (x: One): boolean => x.m.cls !== 'Spirit'; // D-0556 item 11b
+  // Rally: each other non-Spirit merc gains p1 of the user's cooldown of bar a use, so acts (1 + p1) as often; Strength (Inspire on every
+  // other, Empower and Strengthening on the front-most other) for about its whole time
+  const rallyOf = (x: One): number => !helps(x) ? 0 : all.reduce((a, y) => a + (y !== x && y.R.fx === 'rally' ? y.p1 * y.k : 0), 0);
+  const strOf = (x: One): number => !helps(x) ? 0 : all.reduce((a, y) => {
+    if (y === x) return a;
+    const first = all.find(z => z !== y && helps(z)) === x;
+    return a + (y.R.fx === 'inspire' ? y.p1 * y.k : 0) + (y.R.fx === 'empower' && first ? y.p1 * y.k : 0) + (y.has('Strengthening') && first ? AM.Strengthening!.str! * AM.Strengthening!.time! * y.k : 0);
+  }, 0);
   const boss = foes.some(f => f.boss), ambush = mods.has('Ambush') ? (boss ? P.foes.length.boss! : P.foes.length.normal!) : 0; // R99: the fight's length
-  const squadDps = mercs.reduce((a, m) => a + m.hit / m.cooldown, 0), hps = mercs.length ? squadDps / mercs.length : 0;
-  const dpsAt = (seconds: number, who?: Set<FightMerc>, alive = avgAlive): number => all.reduce((sum, { m, R, has }) => {
+  const squadDps = mercs.reduce((a, m) => a + m.dps, 0), hps = mercs.length ? squadDps / mercs.length : 0;
+  /** a dynamic mod's mean over `uses` uses (Slow Start, Lumbering) */
+  const ramp = (x: One, seconds: number): number => {
+    const uses = Math.max(1, seconds / Math.max(0.1, x.m.cooldown)), SS = AM['Slow Start']!, L = AM.Lumbering!;
+    let k = 1;
+    if (x.has('Slow Start')) k *= 1 + Math.min(SS.max!, SS.step! * (uses + 1) / 2);
+    if (x.has('Lumbering')) k *= 1 + Math.max(L.min!, L.start! + L.step! * (uses - 1) / 2);
+    return k;
+  };
+  const dpsAt = (seconds: number, who?: Set<FightMerc>, alive = avgAlive): number => all.reduce((sum, x) => {
+    const { m, R, p0, p1, has } = x;
     if (who && !who.has(m)) return sum;
-    const lead = who ? mercs.find(x => who.has(x)) : mercs[0]; // D-0583: the front of those still standing
-    const early = Math.min(1, M.chargeSeconds / Math.max(1, seconds));
-    let mult = 1 + (has('Potent') ? M.potent : 0) + (m.mods.some(y => y.mod === 'to') ? M.convert : 0) + (has('Heavy') ? M.heavyDmg : 0)
-      + (has('Charging') ? M.charging * early : 0) + (has('Slow Start') ? M.slowStart * (1 - 2 * early) : 0)
-      + (has('Focused') && n === 1 ? M.focused : 0) + (has('Slayer') ? M.slayer * bossShare : 0);
-    mult *= 1 + (m.crit + (has('Keen') ? M.keen : 0)) * (F.critMult - 1);
-    if (R.rage) mult *= 1 + R.rage * 0.3; // Furious Strike: about 30% hurt on average while it fights
-    const back = R.all ? alive - 1 : R.two ? Math.min(1, alive - 1) : R.cleave ? R.cleave * Math.min(1, alive - 1) : 0;
-    const splash = has('Cleaving') ? M.cleaving * Math.max(0, alive - 1 - (R.all ? alive - 1 : R.two ? 1 : 0)) : 0;
-    const counter = R.counter && m === mercs[0] ? R.counter * m.cooldown * foeRate : 0; // Counter Strike: a share of its hit each time it is hit in front
+    const lead = who ? mercs.find(y => who.has(y)) : mercs[0]; // D-0583: the front of those still standing
+    let mult = (1 + m.crit * (F.critMult - 1)) * ramp(x, seconds) * (R.scale ? 1 + x.scale / 2 : 1);
+    if (has('Berserking')) mult *= 1 + AM.Berserking!.scale! / 2;
+    if (has('Executioner')) mult *= 1 + AM.Executioner!.scale! / 2;
+    const reach = p0 * (R.reach === 'all' ? alive : R.reach === 'two' ? Math.min(2, alive) : 1) + (R.reach === 'cleave' ? p1 * Math.min(1, alive - 1) : 0);
+    const dot = (R.fx === 'dot' ? p1 : 0) + (has('Poisonous') ? AM.Poisonous!.dot! * reach : 0);
+    const spikes = R.fx === 'spikes' && m === lead ? p1 : 0; // struck about once a cooldown in front
     const slow = 1 - (1 - F.ambushSpeed) * Math.min(1, ambush / Math.max(1, seconds)); // D-1001: Ambush's half speed at the start
     const ether = mods.has('Ethereal') && (m.cls === 'Melee' || m.cls === 'Ranged') ? C.ethereal : 1;
-    const rate = (m.hit / m.cooldown) * (1 + rallyOf(m)) * mult * typeMult(m.type) * slow * ether * skin * (1 + (R.front ? (m === lead ? R.front : -R.front) : 0));
-    return sum + clad * rate * (1 + counter + back + splash);
+    const pl = P.fight.place[m.cls] ?? 0;
+    const rate = (m.hit / m.cooldown) * (1 + rallyOf(x)) * (1 + strOf(x)) * mult * typeMult(m.type) * slow * ether * skin * (1 + (pl ? (m === lead ? pl : -pl) : 0));
+    return sum + clad * rate * (reach + dot + spikes);
   }, 0) + (bomb ? clad * I.bombShare * squadDps * I.bombSkin * typeMult(bomb.type!) * alive : 0); // R99: the bomb on every foe, its broken skin × 2
-  // R99: Regenerating: a hurt foe heals regen × the squad's mean merc damage a second unless it cannot heal (Withering Blast, Wounding);
-  // the hurt ones are the front foe plus those the reach past the front keeps hurt
+  // R99: Regenerating: a hurt foe heals regen × the squad's mean merc damage a second; the hurt ones are the front foe plus those the reach
+  // past the front keeps hurt
   const regenRate = C.regen * hps;
-  const wound = Math.min(1, all.reduce((a, x) => a + (x.R.noHeal ? x.R.noHeal / x.m.cooldown : 0) + (x.has('Wounding') ? F.noHealSeconds / x.m.cooldown : 0), 0));
   const rawDps = all.reduce((a, x) => a + x.m.hit / x.m.cooldown, 0);
-  const hurt = 1 + (rawDps > 0 ? all.reduce((a, x) => a + (x.m.hit / x.m.cooldown / rawDps) * (x.R.all ? avgAlive - 1 : x.R.two || x.R.cleave ? Math.min(1, avgAlive - 1) : 0), 0) : 0);
-  // the foes: damage a second (falling as foes die), the front merc's dodge and damage taken (Tough, Guarded), the pushes
+  const hurt = 1 + (rawDps > 0 ? all.reduce((a, x) => a + (x.m.hit / x.m.cooldown / rawDps) * (x.R.reach === 'all' ? avgAlive - 1 : x.R.reach === 'two' || x.R.reach === 'cleave' ? Math.min(1, avgAlive - 1) : 0), 0) : 0);
+  // the foes: damage a second (falling as foes die), less the time their bars are knocked back and their Weak
   const front = mercs[0], clockAt = boss ? F.clockBoss : F.clockAt;
   const foeDps0 = fury * touched * foes.reduce((a, f) => a + f.hit / f.timer, 0) * (n ? (n + 1) / (2 * n) : 0);
-  const avgTaken = mercs.length ? mercs.reduce((a, m) => a + m.damageTaken * (1 - m.dodge), 0) / mercs.length : 1;
-  const frontTaken = front ? front.damageTaken * (1 - front.dodge) : 1, taken = 0.6 * frontTaken + 0.4 * avgTaken;
-  const pushed = n ? Math.min(0.5, all.reduce((a, x) => a + (x.R.push ? (x.R.push / x.m.cooldown) * (x.R.all ? 1 : 1 / n) : 0), 0)) : 0; // a push removes push ÷ timer of one foe's attack
+  const on = (x: One, many: boolean): number => (many ? 1 : n ? 1 / n : 0); // a debuff on every foe, or on the front one of n
+  const pushed = Math.min(0.5, all.reduce((a, x) => a + (x.R.fx === 'knock' ? x.p1 * x.k * on(x, !!x.R.fxAll) : 0) + (x.has('Stunning') ? AM.Stunning!.knock! * x.k * on(x, false) : 0), 0));
+  const weakened = Math.min(0.5, all.reduce((a, x) => a + (x.R.fx === 'weak' ? x.p1 * x.k * on(x, !!x.R.fxAll) : 0) + (x.has('Weakening') ? AM.Weakening!.weak! * AM.Weakening!.time! * x.k * on(x, false) : 0), 0));
   // R99: Vampiric foes heal (1 + E) ÷ vampDiv of the damage they deal (a regeneration fed by their hits)
   const vampK = (1 + (input.difficulty ? effectiveness(input.difficulty as Quest['difficulty'], input.level) : 0)) / C.vampDiv;
-  const vamp = mods.has('Vampiric') ? vampK * foeDps0 * (1 - pushed) * taken : 0;
-  const regen = (mods.has('Regenerating') && n ? regenRate * hurt * (1 - wound) : 0) + vamp;
+  const vamp = mods.has('Vampiric') ? vampK * foeDps0 * (1 - pushed) * (1 - weakened) : 0;
+  const regen = (mods.has('Regenerating') && n ? regenRate * hurt : 0) + vamp;
   let net = dpsAt(F.estimateGuessSeconds) - regen, seconds = net > 0 ? foeHp / net : Infinity;
   if (Number.isFinite(seconds)) { net = dpsAt(seconds) - regen; seconds = net > 0 ? foeHp / net : Infinity; }
   // E-0039 r7: the last foe standing (in a boss fight, the boss) regenerates alone; damage on one foe that can't outpace it stalls
-  const lastRegen = mods.has('Regenerating') && n ? regenRate * (1 - wound) : 0;
+  const lastRegen = mods.has('Regenerating') && n ? regenRate : 0;
   if (lastRegen > 0 && dpsAt(F.estimateGuessSeconds, undefined, 1) <= lastRegen) seconds = Infinity;
   const cal = F.estimateCal, size = cal[`squad ${Math.min(3, input.mercs.length)}`];
   const calS = (size?.[0] ?? 1) * input.mods.reduce((a, m) => a * (cal[m]?.[0] ?? 1), 1);
   const calD = (size?.[1] ?? 1) * input.mods.reduce((a, m) => a * (cal[m]?.[1] ?? 1), 1);
   seconds *= calS;
-  // Spirit's heals and wards give some back; the clock grows the hits past its start; Thorns on every Melee or Ranged hit, Mirrored
-  // on every Magic or Spirit one (R99: reflect × the foe's hit)
+  // the squad's heals and blocks give some back (X% of the user's HPS a second, Foe Archetypes section 4); the clock grows the hits past
+  // its start; Thorns on every Melee or Ranged hit on a foe, Mirrored on every Magic or Spirit one (R99: reflect × the foe's hit)
   const tLen = Number.isFinite(seconds) ? seconds : F.hardStop;
   const clockMult = tLen > clockAt ? 1 + F.clockRate * (tLen - clockAt) ** 2 / (2 * tLen) : 1;
-  const help = all.reduce((a, x) => a + (x.m.hit / x.m.cooldown) * ((x.R.heal ?? 0) + (x.R.regrow ?? 0) * Math.max(1, mercs.filter(m => m.cls !== 'Spirit').length - 0.5) + (x.R.ward ?? 0)), 0);
+  const help = all.reduce((a, x) => a + x.m.dps * ((x.R.fx === 'heal' || x.R.fx === 'selfheal' || x.R.fx === 'ward' || x.R.fx === 'block' ? x.p1 : 0)
+    + (x.has('Guarded') ? AM.Guarded!.block! : 0) + (x.has('Leeching') ? AM.Leeching!.heal! : 0)), 0);
   const avgFoeHit = n ? foes.reduce((a, f) => a + f.hit, 0) / n : 0;
-  const reflect = (mod: 'Thorns' | 'Mirrored', phys: boolean): number => !mods.has(mod) ? 0 : all.filter(x => (x.m.cls === 'Melee' || x.m.cls === 'Ranged') === phys && !x.has('Warded')).reduce((a, x) => a + (1 + (x.R.cleave ? 1 : 0)) / x.m.cooldown * x.m.damageTaken, 0) * C.reflect * avgFoeHit;
+  const struckBy = (x: One): number => (x.R.reach === 'all' ? avgAlive : x.R.reach === 'two' || x.R.reach === 'cleave' ? Math.min(2, avgAlive) : 1);
+  const reflect = (mod: 'Thorns' | 'Mirrored', phys: boolean): number => !mods.has(mod) ? 0 : all.filter(x => (x.m.cls === 'Melee' || x.m.cls === 'Ranged') === phys).reduce((a, x) => a + struckBy(x) / x.m.cooldown, 0) * C.reflect * avgFoeHit;
   const thornDps = reflect('Thorns', true) + reflect('Mirrored', false);
-  const foeHit = foeDps0 * (1 - pushed) * taken * clockMult;
+  const braced = front ? all.filter(x => x.m === front && x.R.fx === 'brace').reduce((a, x) => a + x.p1 * x.k, 0) : 0; // the front merc's Brace, off about one hit a cooldown
+  const foeHit = foeDps0 * (1 - pushed) * (1 - weakened) * (1 - Math.min(0.5, braced * (n ? 1 / n : 0))) * clockMult;
   const foeDps = Math.max(foeHit * 0.2, foeHit - help + thornDps) * calD;
   // The foes hit the front merc first (the sim's targeting), so the squad loses its damage one merc at a time: power sums
   // each merc's HP × the net damage of those still standing while it holds the front (E-0039 playtest r3)

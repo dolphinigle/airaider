@@ -297,7 +297,7 @@
   },
   "rally": {
    "name": "Rally",
-   "rule": "pushes the other allies' bars forward 10% of its cooldown; worth more the less its user hits: a Support Mage 84 damage + 16, an Animal Master 81 + 19",
+   "rule": "pushes the other allies' bars forward 10% of its cooldown; worth more the less its user hits: a Support Mage 84 damage + 16, an Animal Master 81 + 19, a Merc 81 + 19",
    "parts": [
     {
      "label": "damage (a Support Mage)",
@@ -312,15 +312,16 @@
    ],
    "byArch": {
     "Support Mage": 84,
-    "Animal Master": 81
+    "Animal Master": 81,
+    "Merc": 81
    }
   },
   "inspire": {
    "name": "Inspire",
-   "rule": "every other ally has Strength (deals 15% more) for a cooldown",
+   "rule": "every other ally has Strength (deals 15% more) for a cooldown; worth more the less its user hits: a Paladin 55 damage + 45, a Merc 73 + 27",
    "parts": [
     {
-     "label": "damage",
+     "label": "damage (a Paladin)",
      "pct": 55,
      "worth": 55
     },
@@ -329,7 +330,11 @@
      "pct": 15,
      "worth": 45
     }
-   ]
+   ],
+   "byArch": {
+    "Paladin": 55,
+    "Merc": 73
+   }
   },
   "empower": {
    "name": "Empower",
@@ -670,6 +675,63 @@
    "job": "Fights through its animal, which can be anything; the animal is flavour, the attack is the master's."
   }
  ],
+ "mercPools": {
+  "Melee": [
+   "wall",
+   "guard",
+   "spikes",
+   "brace",
+   "heavy",
+   "slowcleave",
+   "stun",
+   "quick",
+   "dot",
+   "berserk",
+   "execute",
+   "attack",
+   "cleave"
+  ],
+  "Ranged": [
+   "heavy",
+   "stun",
+   "double",
+   "execute",
+   "quick",
+   "dot",
+   "attack",
+   "weaken",
+   "puredot"
+  ],
+  "Magic": [
+   "areaweak",
+   "areastun",
+   "area",
+   "slowarea",
+   "cleave",
+   "dot",
+   "heavy",
+   "stun",
+   "weaken",
+   "slowpuredot",
+   "attack"
+  ],
+  "Spirit": [
+   "rally",
+   "ward",
+   "heal",
+   "dot",
+   "area",
+   "slowpuredot",
+   "areadot",
+   "wall",
+   "selfheal",
+   "inspire",
+   "quick",
+   "cleave",
+   "stun",
+   "weaken"
+  ]
+ },
  "types": [
   {
    "name": "Greenskins",

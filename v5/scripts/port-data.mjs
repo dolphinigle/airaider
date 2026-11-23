@@ -219,11 +219,11 @@ for (const [b, t] of Object.entries(trees)) {
 const research = { source: 'docs/research-mock.html', sections, trees, genericTree };
 
 // ---------- design/foe-archetypes.artifact.html → foes.json (D-1103 points 89-152; the build spec E-0387) ----------
-// AB: the abilities (each part [label, %/s, worth]); CLS: the sixteen archetypes by class; TYPES: the 22 enemy types and their leanings.
+// AB: the abilities (each part [label, %/s, worth]); CLS: the sixteen archetypes by class; MERC: the mercs' pools by class; TYPES: the 22 enemy types and their leanings.
 // Where a part's %/s is per archetype (Mark "77 / 76", Rally's damage in its rule text), the page names each archetype's number in
 // words ("a Witch 77, a Hexer 76"): read them as `byArch` (the archetype's damage %/s), so no number is typed here.
 const FA = 'design/foe-archetypes.artifact.html';
-const F = plain(load(FA, ['AB', 'CLS', 'TYPES']));
+const F = plain(load(FA, ['AB', 'CLS', 'TYPES', 'MERC']));
 const perArch = text => Object.fromEntries([...String(text).matchAll(/\ban? ([A-Z][A-Za-z ]+?) (\d+(?:\.\d+)?)\b/g)].map(m => [m[1], +m[2]]));
 const abilities = Object.fromEntries(Object.entries(F.AB).map(([id, a]) => {
   const parts = a.p.map(([label, pct, worth]) => ({ label, pct: typeof pct === 'number' ? pct : null, worth: typeof worth === 'number' ? worth : null }));
@@ -236,7 +236,10 @@ const CLASS = { melee: 'Melee', ranged: 'Ranged', magic: 'Magic', spirit: 'Spiri
 const archetypes = F.CLS.flatMap(c => c.a.map(a => ({ name: a.n, cls: CLASS[c.k], role: a.role, ranks: a.rk, hp: a.hp, pool: a.pool, job: a.job })));
 for (const a of archetypes) for (const id of a.pool) if (!abilities[id]) warn(FA, `${a.name}: pool ability ${id} not in AB`);
 for (const t of F.TYPES) for (const a of archetypes) if (!(t.lean[a.name] >= 1)) warn(FA, `${t.name}: no lean for ${a.name}`);
-const foes = { source: `docs/${FA}`, abilities, archetypes, types: F.TYPES };
+// MERC: the mercs' pools by class (D-1103 point 166); a merc's own per-user worths (Rally, Inspire) are `byArch.Merc`
+for (const [cls, pool] of Object.entries(F.MERC)) for (const id of pool) if (!abilities[id]) warn(FA, `${cls} mercs: pool ability ${id} not in AB`);
+for (const [id, a] of Object.entries(abilities)) if (a.byArch && Object.values(F.MERC).some(p => p.includes(id)) && a.byArch.Merc == null) warn(FA, `${id}: a merc pool ability priced by user, with no "a Merc N"`);
+const foes = { source: `docs/${FA}`, abilities, archetypes, mercPools: F.MERC, types: F.TYPES };
 
 // ---------- write ----------
 // The pages cite their records ("(D-0427)", "upgrade (D-0799):"); the game shows this text to the player, who never sees a record

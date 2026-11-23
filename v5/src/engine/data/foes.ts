@@ -1,21 +1,25 @@
 // Typed access to foes.json (ported by `npm run port-data` from docs/design/foe-archetypes.artifact.html; never hand-edit the JSON):
-// the foe abilities (AB), the sixteen archetypes (CLS) and the 22 enemy types (TYPES). D-1103 points 89-152; E-0387 build spec 2-3.
+// the abilities (AB: one set for foes and mercs, R102), the sixteen archetypes (CLS), the mercs' pools by class (MERC) and the 22 enemy
+// types (TYPES). D-1103 points 89-166; E-0387 build spec 2-3; D-1109.
 
 import foesJson from './foes.json';
 import type { BattleSkill, DamageType, Family } from './content';
 
 /** One part of an ability: its %/s (of the foe's damage a second; an effect's size for an effect part), its worth on the budget. */
 export interface AbilityPart { label: string; pct: number | null; worth: number | null }
-/** A foe ability (Foe Archetypes section 5): `byArch` the damage part's %/s by archetype where the page gives one each (Mark, Rally); `scale` Berserk's and Execute's 0.9. */
+/** An ability (Foe Archetypes section 5; one set for foes and mercs, R102): `byArch` the damage part's %/s by user where the page gives one each
+ *  (Mark, Rally, Inspire; the key is the archetype, or `Merc` for a merc); `scale` Berserk's and Execute's 0.9. */
 export interface FoeAbility { name: string; rule: string; parts: AbilityPart[]; byArch?: Record<string, number>; scale?: number }
 /** An archetype (Foe Archetypes section 2): its class, the ranks it wants (S strong, w weak, - none, ranks 1-4), its HP share, its ability pool. */
 export interface Archetype { name: string; cls: BattleSkill; role: string; ranks: string; hp: number; pool: string[]; job: string }
 /** An enemy type (section 6, D-1103 points 144-152): its Resist and Weak in the page's words (Storm, Dark), and its lean by archetype (1-3). */
 export interface EnemyType { name: string; resist: string | null; weak: string | null; people: boolean; look: string; lean: Record<string, number> }
 
-const F = foesJson as unknown as { abilities: Record<string, FoeAbility>; archetypes: Archetype[]; types: EnemyType[] };
+const F = foesJson as unknown as { abilities: Record<string, FoeAbility>; archetypes: Archetype[]; mercPools: Record<BattleSkill, string[]>; types: EnemyType[] };
 export const FOE_ABILITIES: Record<string, FoeAbility> = F.abilities;
 export const ARCHETYPES: Archetype[] = F.archetypes;
+/** D-1103 point 166 (R102): the abilities each merc class is dealt from (its four archetypes' pools, less the designer's cuts). */
+export const CLASS_ABILITIES: Record<BattleSkill, string[]> = F.mercPools;
 export const ARCHETYPE: Record<string, Archetype> = Object.fromEntries(F.archetypes.map(a => [a.name, a]));
 export const ENEMY_TYPES: EnemyType[] = F.types;
 export const ENEMY_TYPE: Record<string, EnemyType> = Object.fromEntries(F.types.map(t => [t.name, t]));

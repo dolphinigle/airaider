@@ -20,7 +20,7 @@ import { makeFoes } from '../fight';
 import { questDrops } from '../quest/board';
 import { seedRng } from '../rng';
 import {
-  ALL_SKILLS, BATTLE_SKILLS, BODY_AXES, BUILDINGS, CLASS_RULE, ELEMENT_STYLE, isBattleSkill, COMMON_SKILLS, JOBS, MARKS, MOODS, MOVES, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES, raceForAi, typeLabel,
+  ALL_SKILLS, BATTLE_SKILLS, BODY_AXES, BUILDINGS, ABILITY_WORDS, CLASS_RULE, ELEMENT_STYLE, FOE_ABILITIES, isBattleSkill, isPassive, COMMON_SKILLS, JOBS, MARKS, MOODS, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES, raceForAi, typeLabel,
   type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
 } from '../data';
 import type {
@@ -205,8 +205,8 @@ export const ruleWords = (rule: string): string => rule.replace(/\s*\([^)]*\)/g,
 
 /**
  * D-0561 item 8: one call a merc, after the reveal call landed its picks (applyRecruit). A fighter: its class, the three dealt
- * moves (plain name and rule), the mod offer and three styles; out the style, the exact weapon or school, the move, the mods and
- * the move's name. D-0631: an improvised attack (no combat skill) the same call, with `uses` its best skill and no style or
+ * abilities (R102: the generic name and its rule in plain words, ABILITY_WORDS), the mod offer and three styles; out the style, the
+ * exact weapon or school, the move (the ability), the mods and the move's own name (the AI names merc abilities only, never a foe's). D-0631: an improvised attack (no combat skill) the same call, with `uses` its best skill and no style or
  * weapon (its look stays its work skill's). With the AI off the engine's picks and the plain names stand.
  */
 export function abilitiesRequest(s: GameState, m: Merc, b: BattleSkillState, week = s.week): void {
@@ -215,10 +215,10 @@ export function abilitiesRequest(s: GameState, m: Merc, b: BattleSkillState, wee
   put(s, {
     id: `abilities:${m.id}:${b.skill}`, kind: 'abilities', ref: m.id, week, skill: b.skill, name: m.name, who: abilitiesWho(m), // D-0721 `week`: a prepared recruit's second call lives as long as its first
     ...(improvised ? { uses: bestSkill(m) } : {}),
-    rule: ruleWords(CLASS_RULE[b.skill]), elements: (b.deal.elements ?? []).map(typeLabel),
-    deal: b.deal.moves.map(id => ({ name: MOVES[id]?.name ?? id, text: ruleWords(MOVES[id]?.rule ?? '') })),
+    rule: ruleWords(CLASS_RULE[b.skill].split(';')[0]!), elements: (b.deal.elements ?? []).map(typeLabel), // the class rule's first clause (its counter-mod notes are the UIs')
+    deal: b.deal.abilities.map(id => ({ name: FOE_ABILITIES[id]?.name ?? id, text: ABILITY_WORDS[id] ?? '' })), // R102: the generic name and its rule in plain words
     offer: b.deal.offer.map(modLabel), take: b.deal.take, styles: b.deal.styles,
-    fallback: { ...(b.deal.styles.length ? { style: st?.name ?? b.deal.styles[0]!, weapon: st?.skin ?? '' } : {}), ...(b.type && b.deal.elements ? { element: typeLabel(b.type) } : {}), move: MOVES[b.move]?.name ?? b.move, mods: b.mods.map(modLabel), name: b.name },
+    fallback: { ...(b.deal.styles.length ? { style: st?.name ?? b.deal.styles[0]!, weapon: st?.skin ?? '' } : {}), ...(b.type && b.deal.elements ? { element: typeLabel(b.type) } : {}), move: FOE_ABILITIES[b.ability]?.name ?? b.ability, mods: b.mods.map(modLabel), name: b.name },
   });
 }
 
@@ -403,7 +403,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       f('move', pickOne(out.move, req.deal.map(d => d.name)));
       if (req.take) {
         const mods = pickN(out.mods, req.offer, req.take);
-        f('mods', mods && mods.filter(m => m.startsWith('to ')).length <= 1 ? mods : null); // D-0294: at most one conversion
+        f('mods', mods && mods.filter(m => m.startsWith('to ')).length <= 1 && mods.filter(isPassive).length <= 1 ? mods : null); // D-0294: at most one Element; D-1109: one passive
       }
       f('name', nameOf(out.name, 28, 3));
       break;
@@ -574,8 +574,8 @@ function applyAbilities(s: GameState, req: Req<'abilities'>, ok: Record<string, 
   if (!b?.deal || b.skill !== req.skill || (!st && !req.uses)) return;
   const open = picksOpen(s, m) || !!b.open, deal = b.deal; // D-0973: a consumable's redone attack keeps its picks open until this reply
   delete b.open;
-  const chosen = deal.moves.find(id => MOVES[id]?.name === ok.move);
-  if (open && chosen) { b.move = chosen; b.name = MOVES[chosen]!.name; }
+  const chosen = deal.abilities.find(id => FOE_ABILITIES[id]?.name === ok.move);
+  if (open && chosen) { b.ability = chosen; b.name = FOE_ABILITIES[chosen]!.name; }
   if (open && ok.mods && !sameSet(ok.mods as string[], b.mods.map(modLabel))) b.mods = (ok.mods as string[]).map(l => deal.offer.find(o => modLabel(o) === l)!);
   if (open && st && typeof ok.style === 'string' && deal.styles.includes(ok.style)) st.name = ok.style; // D-0584: the AI's pick replaces the style trait
   // D-0562: a Magic merc's element: a style named for an element sets it, else the AI's element of the two dealt stands
@@ -584,8 +584,8 @@ function applyAbilities(s: GameState, req: Req<'abilities'>, ok: Record<string, 
     b.type = byStyle ?? byPick ?? b.type;
   }
   if (st && typeof ok.weapon === 'string') st.skin = ok.weapon;
-  if (typeof ok.name === 'string' && chosen === b.move) b.name = ok.name; // the name fits the pick
-  if (hiddenUnit(s, m.id) !== m) say(ev, `${m.name}'s ${b.skill}${req.uses ? ` (improvised, ${req.uses})` : ''}: ${b.name} (${MOVES[b.move]?.name ?? b.move}${b.mods.length ? `; ${b.mods.map(modLabel).join(', ')}` : ''})${st ? `, ${st.name}${st.skin ? `: ${st.skin}` : ''}` : ''}${b.type ? `, ${typeLabel(b.type)}` : ''}.`);
+  if (typeof ok.name === 'string' && chosen === b.ability) b.name = ok.name; // the name fits the pick
+  if (hiddenUnit(s, m.id) !== m) say(ev, `${m.name}'s ${b.skill}${req.uses ? ` (improvised, ${req.uses})` : ''}: ${b.name} (${FOE_ABILITIES[b.ability]?.name ?? b.ability}${b.mods.length ? `; ${b.mods.map(modLabel).join(', ')}` : ''})${st ? `, ${st.name}${st.skin ? `: ${st.skin}` : ''}` : ''}${b.type ? `, ${typeLabel(b.type)}` : ''}.`);
 }
 
 /**

@@ -1,7 +1,7 @@
 // Text views of the roster module's screens: roster, merc card, unknowns (roster agent's file).
 
 import type { GameState, Merc, RelicSlotRef } from '../../engine/types';
-import { ALL_SKILLS, ATTRS, MOVES, isBattleSkill, type SkillName } from '../../engine/data';
+import { ALL_SKILLS, ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
 import {
   P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, controlView, defianceOf, joinBlock, manpowerWarn, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, skillXpNeed, captivePrice, marketSale, captiveWants, brokerLines, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
@@ -55,12 +55,12 @@ function moraleLines(s: GameState, m: Merc): string[] {
   ];
 }
 
-/** D-0556 item 13: the fighter: class (its skill row) and rule, the move with its rule in plain words, mods, style and weapon, the hit. */
+/** D-0556 item 13: the fighter: class (its skill row) and rule, the ability (R102) with its rule in plain words, mods, style and weapon, the hit. */
 function fighterLines(s: GameState, m: Merc): string[] {
   const f = fighterView(s, m), b = m.battle[0];
   return [
     b ? `  Class: ${skillRow(m, b.skill)} · ${f.classRule}` : `  Class: ${f.cls}, IMPROVISED (no combat skill): ${f.improvised} · ${f.classRule} · ${skillRow(m, f.skill as SkillName)}`,
-    `  Move: ${f.moveName}${f.moveName !== MOVES[f.move]?.name ? ` (${MOVES[f.move]?.name})` : ''}: ${f.moveRule} · hits ${Math.round(f.hit)} ${f.type} every ${r1(f.cooldown)}s`,
+    `  Ability: ${f.moveName}${f.moveName !== f.generic ? ` (${f.generic})` : ''}: ${f.moveRule} · hits ${Math.round(f.hit)} ${f.type} every ${r1(f.cooldown)}s`,
     `  Mods: ${f.mods.join(', ') || 'none'}${b ? ` · Style: ${f.style}${f.weapon ? ` (${f.weapon})` : ''}` : ''}`,
   ];
 }

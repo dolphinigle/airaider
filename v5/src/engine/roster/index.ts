@@ -13,15 +13,16 @@
 import { P, levelRow, workW } from '../params';
 import { chance, float, int, pick, seedRng, shuffle, weighted, type RngState } from '../rng';
 import {
-  ABILITY_MODS, ALL_SKILLS, BATTLE_ITEMS, ATTRS, BACKGROUNDS, BACKGROUND_STYLES, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, DAMAGE_TYPES, ELEMENTS, FIGHT_STYLES, GENDERS, styleFits, GOODS, INJURIES, JOBS, LEDGER,
-  ELEMENT_STYLE, MAGIC_OTHER_STYLES, MAGIC_TYPES, MARKS, MOODS, MOVES, PERSONALITY_PAIRS, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_TYPES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
-  ATTR_NAME, SKILL_ATTR, WORK_SKILLS, classMoves, isBattleSkill, isWorkSkill, raceLabel, typeLabel, type Attr, type BattleSkill, type DamageType, type Race, type RelicType, type SkillName,
+  ABILITY_MODS, ALL_SKILLS, BATTLE_ITEMS, ATTRS, BACKGROUNDS, BACKGROUND_STYLES, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, ELEMENTS, FIGHT_STYLES, GENDERS, styleFits, GOODS, INJURIES, JOBS, LEDGER,
+  ELEMENT_STYLE, MAGIC_OTHER_STYLES, MAGIC_TYPES, MARKS, MOODS, PASSIVE_MODS, PERSONALITY_PAIRS, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_TYPES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
+  ATTR_NAME, CLASS_ABILITIES, FOE_ABILITIES, SKILL_ATTR, WORK_SKILLS, isBattleSkill, isWorkSkill, raceLabel, typeLabel, type Attr, type BattleSkill, type DamageType, type Race, type RelicType, type SkillName,
   type WorkSkill,
 } from '../data';
 import type {
   AbilityMod, BattleSkillState, Choice, GameEvent, GameState, Lean, Merc, Relic, RosterCommand, RosterState, SkillXpWhy, Strength, Ticket, TicketKind, Trait, Want, Ware, WorkLine, WornEffect,
 } from '../types';
 import { allUnits, clamp, err, findUnit, hash, idNum, newId, round1, signedTenths, tally, tenths } from '../util';
+import { modFits } from '../fight/abilities';
 import { applyForgeCommand, drawKind, forgeChoices, forgeNotice, forgeOpen, marketPrice, materialSummary, newMaterial, qualityText, traitText } from './forge';
 import { effStar, outsideValue, valueBonus, valueStar } from './value';
 import { backstoryLine, fallbackName, materialRequest, recruitRequest, starText, styleDeal, ticketLine } from '../text';
@@ -61,6 +62,8 @@ export function attrTenths(m: Merc, a: Attr, relic = true): number {
   let v = m.attrs[a];
   for (const t of m.traits) v += (t.kind === 'race' ? RACE_ATTRS[t.name as Race]?.[a] : TRAIT_ATTRS[t.name]?.[a]) ?? 0;
   for (const i of m.injuries) if (i.attr === a) v += P.roster.injuryAttrTenths;
+  // D-1109 (Foe Archetypes 5b, points 109, 120): a passive mod on its attack, +1 to its attribute (10 tenths)
+  for (const x of attackOf(m)?.mods ?? []) if (PASSIVE_MODS[x.mod as keyof typeof PASSIVE_MODS] === a) v += 10;
   return v + (relic ? m.worn?.attrs[a] ?? 0 : 0);
 }
 /**
@@ -366,29 +369,32 @@ export function handStars(r: RngState, picks: SkillName[], stars: number[]): num
 }
 
 /**
- * D-0556 item 13, D-0561 items 4, 5: a combat skill's state. The move: three dealt from the class's own pool, the engine picks
- * one (the AI's pick once its reply lands). The mods: the count from the skill star's odds (combat.md Open details), dealt from
- * the list less what repeats the class (Accurate to Ranged, Cleaving to Magic, Warded to all but Melee, Wounding beside Withering
- * Blast) and the conversions (none to Magic or Spirit, never to its own type), at most one conversion. A Magic merc
- * is dealt two elements, the first standing until the fight call picks (D-0562). The style (flavour): three dealt, the background's
- * old skill's style first where it is one (D-0561 item 2), a Magic merc's its two elements' own and one other; the engine's pick is the first.
+ * D-0556 item 13, D-0561 items 4, 5; R102, D-1109: a combat skill's state. The ability: three dealt from the class's merc pool
+ * (CLASS_ABILITIES, D-1103 point 166), the engine picks one (the AI's pick once its reply lands). The mods: the count from the skill
+ * star's odds (combat.md Open details), dealt from Foe Archetypes 5b's pool, each where it fits every dealt ability (its "Dealt to", so
+ * the AI's pick of any of the three keeps them true), an Element ('to X', Fire, Frost, Lightning or Dark) to Melee and Ranged only (a
+ * Magic merc's element is dealt, D-0562; a Spirit hit is Spirit, D-0633), at most one Element; and one of the passive mods (+1 to an
+ * attribute, one entry for the five, so at most one). A Magic merc is dealt two elements, the first standing until the fight call picks (D-0562). The style
+ * (flavour): three dealt, the background's old skill's style first where it is one (D-0561 item 2), a Magic merc's its two elements'
+ * own and one other; the engine's pick is the first.
  */
 export function rollBattleSkill(r: RngState, skill: BattleSkill, star: number, background = '', race = ''): BattleSkillState {
-  const moves = pickSome(r, classMoves(skill), P.roster.moveDeal), move = pick(r, moves);
+  const abilities = pickSome(r, CLASS_ABILITIES[skill], P.roster.moveDeal), ability = pick(r, abilities);
   const elements: DamageType[] | undefined = skill === 'Magic' ? pickSome(r, MAGIC_TYPES, 2) : undefined; // D-0562: two dealt, the AI picks
   const type = elements?.[0];
   const odds = P.fight.modOdds[star] ?? P.fight.modOdds[Math.floor(star)] ?? [100];
   const count = weighted(r, odds.map((_, i) => i), i => odds[i]!);
-  const no = new Set<string>([
-    ...(skill === 'Ranged' ? ['Accurate'] : []), ...(skill === 'Magic' ? ['Cleaving'] : []), ...(skill !== 'Melee' ? ['Warded'] : []),
-    ...(moves.includes('withering-blast') ? ['Wounding'] : []),
-  ]);
   const convert = skill === 'Melee' || skill === 'Ranged';
-  const pool: AbilityMod[] = [...ABILITY_MODS.filter(x => !no.has(x)).map(mod => ({ mod })), ...(convert ? DAMAGE_TYPES.filter(t => t !== 'Physical').map(t => ({ mod: 'to' as const, type: t })) : [])];
+  const pool: AbilityMod[] = [
+    ...ABILITY_MODS.filter(x => abilities.every(id => modFits(x, id))).map(mod => ({ mod })),
+    { mod: pick(r, Object.keys(PASSIVE_MODS) as (keyof typeof PASSIVE_MODS)[]) }, // the five passives one entry: a passive as likely as one ability mod (Claude's, D-1109)
+    ...(convert ? MAGIC_TYPES.map(t => ({ mod: 'to' as const, type: t as DamageType })) : []),
+  ];
   const mods: AbilityMod[] = [], mixed = shuffle(r, pool);
+  const one = (m: AbilityMod): string => (m.mod === 'to' ? 'to' : m.mod in PASSIVE_MODS ? 'passive' : m.mod); // at most one Element, one passive
   for (const m of mixed) {
     if (mods.length >= count) break;
-    if (m.mod === 'to' && mods.some(x => x.mod === 'to')) continue;
+    if ((m.mod === 'to' || m.mod in PASSIVE_MODS) && mods.some(x => one(x) === one(m))) continue;
     mods.push(m);
   }
   // D-0294: the AI picks from an offer of about 2 × the count (the engine's picks and the next of the same shuffle: no extra draw)
@@ -401,7 +407,7 @@ export function rollBattleSkill(r: RngState, skill: BattleSkill, star: number, b
     const hint = (BACKGROUND_STYLES[background] ?? []).filter(x => fits.includes(x)).slice(0, n);
     styles = [...hint, ...pickSome(r, fits.filter(x => !hint.includes(x)), n - hint.length)];
   }
-  return { skill, move, mods, name: MOVES[move]!.name, ...(type ? { type } : {}), deal: { moves, offer, take: mods.length, styles, ...(elements ? { elements } : {}) } };
+  return { skill, ability, mods, name: FOE_ABILITIES[ability]!.name, ...(type ? { type } : {}), deal: { abilities, offer, take: mods.length, styles, ...(elements ? { elements } : {}) } };
 }
 
 /** D-0584: the fighting skill's style trait as dealt: the engine's pick (the deal's first), no weapon until the fight call names one. */
@@ -435,7 +441,7 @@ export function rollCombat(r: RngState, skills: Merc['skills'], order: readonly 
  */
 export const improvisedClass = (skill: SkillName): BattleSkill => BATTLE_SKILLS.find(b => SKILL_ATTR[b] === SKILL_ATTR[skill]) ?? 'Melee';
 /**
- * D-0631: a merc with no combat skill's attack, dealt the way a fighter's is (rollBattleSkill: three moves of the class's pool,
+ * D-0631: a merc with no combat skill's attack, dealt the way a fighter's is (rollBattleSkill: three abilities of the class's pool,
  * mods by the star of the skill it uses, two elements for Magic) from its best skill's class, on a local rng (the game's seed and
  * the merc's id: never s.rng); no style (its art and look stay its work skill's). Absent on a fighter.
  */
@@ -1211,10 +1217,10 @@ export function artKey(m: Pick<Merc, 'skills' | 'traits'> & { battle?: Merc['bat
 
 // ------------------------------------------------------------ short text summaries (labels and event lines)
 
-/** A unit's attack in words: "Bone Splitter (Melee, Cleaving Strike)"; D-0631: an improvised one "Pick Jab (Melee, Cleaving Strike; improvised, Mining, −50%)". */
+/** A unit's attack in words: "Bone Splitter (Melee, Cleave)"; D-0631: an improvised one "Pick Jab (Melee, Cleave; improvised, Mining, −50%)". */
 export function abilityText(m: Merc): string {
   const b = attackOf(m);
-  return !b ? 'no attack' : `${b.name} (${b.skill}, ${MOVES[b.move]?.name ?? b.move}${m.battle.length ? '' : `; improvised, ${bestSkill(m)}, −${Math.round((1 - P.fight.improvised) * 100)}%`})`;
+  return !b ? 'no attack' : `${b.name} (${b.skill}, ${FOE_ABILITIES[b.ability]?.name ?? b.ability}${m.battle.length ? '' : `; improvised, ${bestSkill(m)}, −${Math.round((1 - P.fight.improvised) * 100)}%`})`;
 }
 /** A unit's attributes in words: D-0325, an attribute scales every skill it pairs with (±5% a point from 10, D-0346), so the keep /
  * hire choice shows them (E-0039 playtest r5); D-0457: one decimal. */

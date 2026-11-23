@@ -8,7 +8,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc, RelicSlotRef } from '../../engine/types';
-import { ATTRS, ATTR_NAME, JOBS, MOVES, typeLabel, raceLabel, traitGlyph, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
+import { ATTRS, ATTR_NAME, JOBS, PASSIVE_MODS, typeLabel, raceLabel, traitGlyph, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
 import {
   controlView, defianceOf,
   P, awayIds, jobOf, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captivePrice, marketSale, captiveWants, lessonsFor, lessonStatus, skillXpNeed, costView, effLevel, fightMerc,
@@ -36,8 +36,9 @@ const round1 = (x: number): number => Math.round(x * 10) / 10;
 const gateMax = (need: number | null, a: number, b: number): number => Math.max(1, need ?? 0, a, b) * 1.25;
 /** Ability mods as icons (display only; the words from the AI prompts' MOD table go in the tip). */
 const MOD_ICON: Record<string, string> = {
-  Potent: '💥', Leech: '🩸', Keen: '✴️', Quick: '⚡', Heavy: '🔨', Charging: '🐂', 'Slow Start': '⏳', Guarded: '🛡️', Evasive: '💨',
-  Cleaving: '🌀', Focused: '🔍', Accurate: '🎯', Warded: '🧿', Wounding: '🗡️', Slayer: '🐉',
+  Potent: '💥', Keen: '✴️', Quick: '⚡', Heavy: '🔨', Guarded: '🛡️', Leeching: '🩸', Poisonous: '🧪', Stunning: '💫', Weakening: '🥀',
+  Strengthening: '💪', Berserking: '😤', Executioner: '🪓', 'Slow Start': '⏳', Lumbering: '🐢',
+  Strong: '🏋️', Dexterous: '🤹', Clever: '🧠', Charming: '😊', Hardy: '🪨',
 };
 const WHO = ['race', 'gender', 'background'];
 
@@ -92,7 +93,7 @@ function Who({ s, m }: { s: GameState; m: Merc }) {
 function PowerEmblem({ s, m }: { s: GameState; m: Merc }) {
   const fm = fightMerc(s, m, maxHp(m));
   return (
-    <span className="mc-emblem" data-testid="merc-power" {...tip(['⚔ Power', `dodge ${pct(fm.dodge)}`, `damage taken ${pct(fm.damageTaken)}`, `crit ${pct(fm.crit)}`])}>
+    <span className="mc-emblem" data-testid="merc-power" {...tip(['⚔ Power', `crit ${pct(fm.crit)}`])}>
       <span className="mc-eic" aria-hidden="true">⚔</span><b className="mc-en">{power(s, m)}</b>
     </span>
   );
@@ -201,9 +202,9 @@ function Abilities({ s, m }: { s: GameState; m: Merc }) {
   const f = fighterView(s, m), b = attackOf(m), sk = (f.improvised ? f.skill : f.cls) as SkillName, v = m.skills[sk];
   return (
     <div className="mc-abils" data-testid="abilities">
-      <span className="mc-abil" {...tip([f.moveName, `${f.cls}: ${f.classRule}`, f.improvised ? `Improvised: no combat skill, ${f.improvised}` : null, `${MOVES[f.move]?.name ?? f.move}: ${f.moveRule}`,
+      <span className="mc-abil" {...tip([f.moveName, `${f.cls}: ${f.classRule}`, f.improvised ? `Improvised: no combat skill, ${f.improvised}` : null, `${f.generic}: ${f.moveRule}`,
         `hits ${Math.round(f.hit)} ${f.type} every ${r1(f.cooldown)}s · fights at Lv ${r1(f.level)}`, f.style ? `Style: ${f.style}${f.weapon ? ` (${f.weapon})` : ''}` : null,
-        b?.mods.length ? b.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : `${x.mod}: ${MOD[x.mod] ?? ''}`)).join(' · ') : null])}>
+        b?.mods.length ? b.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : x.mod in PASSIVE_MODS ? `${x.mod}: +1 ${PASSIVE_MODS[x.mod as keyof typeof PASSIVE_MODS]}` : `${x.mod}: ${MOD[x.mod] ?? ''}`)).join(' · ') : null])}>
         <span className="mc-abic" aria-hidden="true"><SkillIcon skill={sk} /></span>
         <span className="mc-abody">
           <b className="mc-aname">{f.moveName}</b>

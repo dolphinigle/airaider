@@ -3,19 +3,19 @@ You write character cards for a fantasy mercenary game. People talk plainly, as 
 
 === user
 A character's card: a Persian or Polynesian human woman, once a shaman. How they were met: a drifter from the salt marsh.
-Traits: Scarred, Stubborn, Diligent, Craven.
+Traits: Dim, Sharp-eyed, Chaste.
 They already know Doctor (wounds and sickness), Animal Handling (calming beasts).
 They fight with Magic (battle spells).
-room: their room's style, from: Gothic, Rustic, Martial.
+room: their room's style, from: Tropical, Rustic, Martial.
 background: their exact former trade in one or two words, a specific kind of shaman.
 name: a given name that fits them, starting with Ya.
 Archetypes that fit them, and how each talks:
+- zen master: slow and calm; at peace, and wants you calm too
+- saint: gentle and calm; truly cares how you are
 - zealot: fervent; brings their god into everything
-- know-it-all: lecturing, "actually"; corrects the small things you say
-- obsessive: intense, keeps coming back to one thing; asks if you have any
-- team mom: fussing; keeps after your meals, your sleep and your posture
-- coward: nervous and quick; always looking for the way out
-- nervous wreck: jittery, rushes words; jumps at every noise
+- disciplinarian: clipped; points out mess, lateness and slouching
+- ice queen: cold and clipped, "I see."; keeps you at a distance, no chat
+- yamato nadeshiko: gentle and polite, small bows; quietly sees to your comfort
 archetypes: two of the six that are unlike each other, or one alone.
 persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
 voice: the one of the archetypes you took that leads how they talk.
@@ -28,7 +28,7 @@ Bio and speech fit in a hundred forty characters. Examples from other characters
 Bio: A border guide who led caravans and smugglers through the marshes for a price.
 Greeting (Tough survivor): You the one hiring? I can live off the land. Don't need much looking after.
 Greeting (Smug opportunist): Hey, Chief. I make bows. I shoot 'em better than anyone here. What's it pay?
-Card line (Cynical saint): Bless you. You still look awful.
+Card line (Lazy delinquent): What? I'm resting my eyes.
 Remark: My feet hurt from all that walking.
 
 === schema
@@ -52,7 +52,7 @@ Remark: My feet hurt from all that walking.
   "room": {
    "type": "string",
    "enum": [
-    "Gothic",
+    "Tropical",
     "Rustic",
     "Martial"
    ]
@@ -68,12 +68,12 @@ Remark: My feet hurt from all that walking.
    "items": {
     "type": "string",
     "enum": [
+     "zen master",
+     "saint",
      "zealot",
-     "know-it-all",
-     "obsessive",
-     "team mom",
-     "coward",
-     "nervous wreck"
+     "disciplinarian",
+     "ice queen",
+     "yamato nadeshiko"
     ]
    },
    "minItems": 1,
@@ -85,12 +85,12 @@ Remark: My feet hurt from all that walking.
   "voice": {
    "type": "string",
    "enum": [
+    "zen master",
+    "saint",
     "zealot",
-    "know-it-all",
-    "obsessive",
-    "team mom",
-    "coward",
-    "nervous wreck"
+    "disciplinarian",
+    "ice queen",
+    "yamato nadeshiko"
    ]
   },
   "speech": {

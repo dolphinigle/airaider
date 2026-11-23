@@ -16,9 +16,12 @@ import { BATTLE_ITEMS, BATTLE_MODS, ELITE_MODS, MOD_ANSWERS, STARRED_MODS } from
 import { tallyLine } from '../src/cli/screens/quest';
 import { hardGame, mediumGame, openHard, openMedium, openNightmare } from './unlock-helpers';
 
-const merc = (id: string, o: Partial<FightMerc> = {}): FightMerc => ({
-  id, name: id, hp: 1000, maxHp: 1000, cls: 'Melee', move: 'quick-strikes', moveName: 'Strike', skill: 'Melee', level: 5, hit: 20, cooldown: 2, type: 'Physical', mods: [], dodge: 0, damageTaken: 1, crit: 0, ...o,
-});
+/** R102: an Attack (its whole hit on the front foe); its damage a second (its HPS) the hit ÷ the cooldown unless given */
+const merc = (id: string, o: Partial<FightMerc> = {}): FightMerc => {
+  const m: FightMerc = {
+  id, name: id, hp: 1000, maxHp: 1000, cls: 'Melee', ability: 'attack', moveName: 'Strike', skill: 'Melee', level: 5, hit: 20, cooldown: 2, type: 'Physical', mods: [], crit: 0, dps: 0, ...o };
+  return o.dps === undefined ? { ...m, dps: m.hit / m.cooldown } : m;
+};
 const foe = (id: string, o: Partial<Foe> = {}): Foe => ({ id, name: id, hp: 500, maxHp: 500, hit: 5, timer: 3, boss: false, ...o });
 const fight = (o: Partial<FightInput>): FightInput => ({ level: 5, mercs: [merc('a')], foes: [foe('f')], mods: [], weak: null, resist: null, ...o });
 const run = (o: Partial<FightInput>, seed = 3): FightResult => runFight(fight(o), seedRng(seed));
@@ -81,8 +84,8 @@ describe('R99: each T3 counter mod left on, at its number', () => {
   it('Ethereal: the foes take half from Melee and Ranged; Magic and Spirit whole', () => {
     const first = (o: Partial<FightMerc>, on: boolean) => hitsBy(run({ mercs: [merc('a', o)], foes: [big()], ...(on ? { mods: ['Ethereal'] } : {}) }), 'a')[0]!.amount;
     expect(first({}, true)).toBeCloseTo(first({}, false) * 0.5, 1);
-    expect(first({ cls: 'Ranged', move: 'quick-shots' }, true)).toBeCloseTo(first({ cls: 'Ranged', move: 'quick-shots' }, false) * 0.5, 1);
-    expect(first({ cls: 'Magic', move: 'blast', type: 'Fire' }, true)).toBeCloseTo(first({ cls: 'Magic', move: 'blast', type: 'Fire' }, false), 1);
+    expect(first({ cls: 'Ranged', ability: 'attack' }, true)).toBeCloseTo(first({ cls: 'Ranged', ability: 'attack' }, false) * 0.5, 1);
+    expect(first({ cls: 'Magic', ability: 'attack', type: 'Fire' }, true)).toBeCloseTo(first({ cls: 'Magic', ability: 'attack', type: 'Fire' }, false), 1);
   });
   it('Ambush: the squad at half speed for the first 10 s of each fight, 20 s in the boss fight', () => {
     const acts = (o: Partial<FightInput>) => run({ mercs: [merc('a', { cooldown: 3 })], foes: [big()], ...o }).events.filter(e => e.t === 'act' && e.unit === 'a').map(e => e.at).slice(0, 4);
@@ -100,7 +103,7 @@ describe('R99: each T3 counter mod left on, at its number', () => {
   it('Iron-skinned: each foe takes ⅔ of all damage until its bomb breaks it; the Shrapnel Bomb breaks every skin as the fight opens, then hits every foe every 2 s, × 2 on the broken skin', () => {
     const r0 = run({ mercs: [merc('a', { hit: 30 })], foes: [big()] }), whole = hitsBy(r0, 'a')[0]!.amount;
     expect(hitsBy(run({ mercs: [merc('a', { hit: 30 })], foes: [big()], mods: ['Iron-skinned'] }), 'a')[0]!.amount).toBeCloseTo(whole * 2 / 3, 1);
-    const r = run({ mercs: [merc('a', { hit: 30 }), merc('b', { cls: 'Ranged', move: 'quick-shots', hit: 30, cooldown: 1.5 })], foes: [big(), big({ id: 'g', name: 'g' })], mods: ['Iron-skinned'], pack: { b: 'bomb-physical' } });
+    const r = run({ mercs: [merc('a', { hit: 30 }), merc('b', { cls: 'Ranged', ability: 'attack', hit: 30, cooldown: 1.5 })], foes: [big(), big({ id: 'g', name: 'g' })], mods: ['Iron-skinned'], pack: { b: 'bomb-physical' } });
     expect(hitsBy(r, 'a')[0]!.amount).toBeCloseTo(whole, 1); // the skin broke at the start
     const throws = r.events.filter(e => e.t === 'act' && e.kind === 'item');
     expect(throws[0]!.at).toBe(0);
@@ -116,7 +119,7 @@ describe('R99: each T3 counter mod left on, at its number', () => {
 
 describe('R99: a T3 counter disables its mod and the squad deals +20% to the foes with it; squad-wide, carrier down or not', () => {
   it('each coating and charm switches its own mod off, packed by a merc not in the fight', () => {
-    const mirror = (pack?: Record<string, string>) => hitsBy(run({ mercs: [merc('a', { cls: 'Magic', move: 'blast', type: 'Fire', cooldown: 1 })], foes: [big()], mods: ['Mirrored'], ...(pack ? { pack } : {}) }), 'a', 'a');
+    const mirror = (pack?: Record<string, string>) => hitsBy(run({ mercs: [merc('a', { cls: 'Magic', ability: 'attack', type: 'Fire', cooldown: 1 })], foes: [big()], mods: ['Mirrored'], ...(pack ? { pack } : {}) }), 'a', 'a');
     expect(mirror().length).toBeGreaterThan(0);
     expect(mirror(away('nullward'))).toEqual([]);
     const thorns = (pack?: Record<string, string>) => hitsBy(run({ mercs: [merc('a', { cooldown: 1 })], foes: [big()], mods: ['Thorns'], ...(pack ? { pack } : {}) }), 'a', 'a');
