@@ -1,0 +1,115 @@
+<title>Enemy Sheets, Third Layout</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: one column of sheets and measurements, the old-vs-new pairs last. Colours: a slate ground with the sheet's own magenta and
+   cyan as accents, so the page frames the art the way the template does. */
+:root {
+  --bg: #f3f1f6; --panel: #ffffff; --line: #d9d3e2; --fg: #1c1724; --muted: #5d5470; --accent: #b0128f; --cyan: #0b7f8c;
+  --good: #1e7a3d; --warn: #9a5b00;
+  --display: "Chakra Petch", "Trebuchet MS", sans-serif; --body: "IBM Plex Sans", system-ui, sans-serif; --mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #15111b; --panel: #1e1827; --line: #3a3048; --fg: #ece6f2; --muted: #a99cb8; --accent: #ff6ad5; --cyan: #5fd8e6;
+  --good: #6fd391; --warn: #f0b45a; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #15111b; --panel: #1e1827; --line: #3a3048; --fg: #ece6f2; --muted: #a99cb8; --accent: #ff6ad5; --cyan: #5fd8e6;
+  --good: #6fd391; --warn: #f0b45a; color-scheme: dark; }
+body { background: var(--bg); color: var(--fg); font: 15px/1.6 var(--body); }
+.wrap { max-width: 1240px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 28px 64px; display: grid; gap: 40px; }
+h1, h2 { font-family: var(--display); line-height: 1.15; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(28px, 5vw, 42px); } h2 { font-size: 23px; }
+p { margin: 0; max-width: 72ch; } .lede { color: var(--muted); font-size: 17px; }
+.eyebrow { font: 600 12px/1 var(--display); letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); }
+section, header { display: grid; gap: 14px; min-width: 0; }
+figure { margin: 0; display: grid; gap: 6px; min-width: 0; }
+figure img { width: 100%; height: auto; display: block; border-radius: 6px; border: 1px solid var(--line); }
+figcaption { color: var(--muted); font-size: 13px; }
+ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; max-width: 78ch; }
+.callout { border-left: 3px solid var(--cyan); padding: 4px 0 4px 14px; }
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid var(--line); }
+th { font: 600 12px/1.3 var(--display); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+td.n { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+.ok { color: var(--good); font-weight: 600; } .warn { color: var(--warn); font-weight: 600; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 10px; }
+.grid .cell { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; font-size: 14px; }
+.grid .cell b { font-family: var(--display); }
+</style>
+<div class="wrap">
+<header>
+  <div class="eyebrow">airaider · enemy sprite sheets · E-0393</div>
+  <h1>Enemy Sheets, Third Layout</h1>
+  <p class="lede">The five sample types in your third layout: a narrow corpse pile, a battle cry, and a kneeling injured base. Sheet alone, on the Batch API, $0.07 for all five, with no re-rolls. All ten boxes came back on every sheet, and every background is magenta. The skeleton and slime corpses read as dead. The orc and the drake still read as asleep.</p>
+</header>
+
+<section>
+  <div class="eyebrow">The layout</div>
+  <h2>Three rows of four units</h2>
+  <div class="grid">
+    <div class="cell"><b>Row 1</b><br>base-1 · base-2 · hurt · battle cry</div>
+    <div class="cell"><b>Row 2</b><br>kneeling injured base · attack wind-up · attack (wide)</div>
+    <div class="cell"><b>Row 3</b><br>corpse pile · cast wind-up · cast (wide)</div>
+  </div>
+  <p>The box still stands for 2.2 m and the head line is still capped at 2 m. The game enlarges the orc, the grizzly and the drake by 1.025, 1.2 and 1.35. Base-1 and the kneeling base share the first column, so they sit in the same spot.</p>
+</section>
+
+<section>
+  <div class="eyebrow">The set</div>
+  <h2>The five sheets</h2>
+  <figure><img src="IMG_contact-5" alt="The five third-layout enemy sheets: orc bruiser, grizzly bear, skeleton warrior, green slime and red drake, ten frames each"><figcaption>Labelled with type, figure and height.</figcaption></figure>
+</section>
+
+<section>
+  <div class="eyebrow">Base, injured, dead</div>
+  <h2>The frames that swap in place</h2>
+  <figure><img src="IMG_lineup" alt="For each type, the cut base-1, kneeling and corpse frames side by side at the game's scale"><figcaption>Cut frames at the game's scale, the tall ones enlarged by their recorded scale. In the game, base-1 alternates with the kneeling frame for a debuffed foe, and the corpse replaces the figure in its slot. Red dashes mark 2 m and grey dashes mark 1 m.</figcaption></figure>
+  <ul>
+    <li><b>Corpses, Claude's read.</b> The skeleton (a pile of bones under its helmet) and the slime (a deflated puddle, helmet on top) read as dead. The bear lies flat with its tongue out and is close. The orc sits slumped forward and the drake lies curled with its eyes shut, and both still read as asleep. Words like limp, twisted and lifeless were not enough for those two.</li>
+    <li><b>Kneeling.</b> All five lower in place and keep their weapon or claws. The kneeling figure stands 72–89% of base-1's height. Its body's centre sits within 18 sheet px (about 12 cm) of base-1's. The cutter centres both frames on the body, so they line up in the game.</li>
+  </ul>
+</section>
+
+<section>
+  <div class="eyebrow">Measured</div>
+  <h2>What the cutter found</h2>
+  <p>Base-1 top is the topmost drawn pixel against the drawn head line, in sheet px: + is under the line, − is over it. It counts horns, plumes and spikes. 1.5 px is 1 cm. Corpse sizes are in sheet px; a narrow box is about 314 px wide inside its lines.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Type</th><th>Boxes</th><th>Background</th><th>Head line, drawn / template</th><th>Base-1 top vs line</th><th>Corpse, w × h</th><th>Kneel against base-1</th></tr></thead>
+    <tbody>
+      <tr><td>Greenskins, orc 205 cm</td><td class="n ok">10 / 10</td><td class="ok">magenta</td><td class="n">29 / 29.5</td><td class="n">+20</td><td class="n">278 × 195</td><td class="n">top +44, 72% tall, feet −40, body +17</td></tr>
+      <tr><td>Beasts, grizzly 240 cm</td><td class="n ok">10 / 10</td><td class="ok">magenta</td><td class="n">27 / 26.5</td><td class="n">+22</td><td class="n">310 × 181</td><td class="n">top +45, 81% tall, feet −11, body −5</td></tr>
+      <tr><td>Skeletons, warrior 180 cm</td><td class="n ok">10 / 10</td><td class="ok">magenta</td><td class="n">56 / 56.1</td><td class="n">+12</td><td class="n">292 × 144</td><td class="n">top +34, 86% tall, feet −34, body +18</td></tr>
+      <tr><td>Slimes, slime 130 cm</td><td class="n ok">10 / 10</td><td class="ok">magenta</td><td class="n">131 / 129.2</td><td class="n">−10 (spike)</td><td class="n">282 × 146</td><td class="n">top +23, 89% tall, feet +4, body +5</td></tr>
+      <tr><td>Dragons, drake 270 cm</td><td class="n ok">10 / 10</td><td class="ok">magenta</td><td class="n">27 / 26.3</td><td class="n">+19</td><td class="n">309 × 168</td><td class="n">top +65, 72% tall, feet +21, body −1</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li><b>The corpses fill their box's width,</b> 278–310 px, wider than the standing figure (base-1 is 214–271 px). The prompt asked for no wider than the figure standing.</li>
+    <li><b>Base-1 stands lower than in E-0391.</b> The heads are 12–22 px (8–15 cm) under the line, against 0–1 px for the bear and drake before. With four boxes in the top row, the figures came out smaller.</li>
+    <li><b>The battle cry fits one cell on all five.</b> Raised axes, swords and arms go up to 58 px over the line (the slime's arms). The bear stays under it, and the drake roars fire.</li>
+  </ul>
+</section>
+
+<section>
+  <div class="eyebrow">Second and third</div>
+  <h2>E-0391 against E-0393</h2>
+  <p>Left: the second layout (E-0391). Right: this one.</p>
+  <figure><img src="IMG_compare-greenskins" alt="Greenskins: the second layout and the third"><figcaption>Greenskins</figcaption></figure>
+  <figure><img src="IMG_compare-beasts" alt="Beasts: the second layout and the third"><figcaption>Beasts</figcaption></figure>
+  <figure><img src="IMG_compare-skeletons" alt="Skeletons: the second layout and the third"><figcaption>Skeletons</figcaption></figure>
+  <figure><img src="IMG_compare-slimes" alt="Slimes: the second layout and the third"><figcaption>Slimes</figcaption></figure>
+  <figure><img src="IMG_compare-dragons" alt="Dragons: the second layout and the third"><figcaption>Dragons</figcaption></figure>
+</section>
+
+<section>
+  <div class="eyebrow">Next</div>
+  <h2>Open points</h2>
+  <ul>
+    <li>The orc's and drake's corpses need a pose that can't be read as sleep. One option is to state a clear death cue for every type (cartoon X eyes, lying on the back). Another is to change those two poses only.</li>
+    <li>If the layout is right, run the other 17 types on Batch (about $0.25), then wire the game: the cry, kneel and corpse frames and the scale.</li>
+  </ul>
+</section>
+</div>
