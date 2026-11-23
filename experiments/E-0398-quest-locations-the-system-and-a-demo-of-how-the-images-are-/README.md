@@ -193,6 +193,7 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
 - **Version 15 (point 219):** the Greenskins row general (no goblin or orc), Vampires × Mountains the ice palace; the general-place principle; four cells proposed to keep two options (Slimes × Caves; Tribesmen, Spirits, Beasts × Mountains / Frozen North). The general redo of all 220 is next.
 
 - **Version 16 (point 220):** all 220 LOCATIONS one option, general place names; injuries with values off the task list.
+- **Version 17 (point 221):** "role ideas" renamed curio types (a concept), with types for the six hazards too; a trial of one LOCATION's curios and rooms (Bandits in the Wilderness: 16 curios with 1-4 skills each, 10 rooms with curio types and hosts), by Claude; the brief for the other 219 (`curios/BRIEF.md`, one agent a location type) and the checker (`curios/check.mjs`), which places every longest quest in six different rooms. The two agents started were stopped for the trial, before writing anything.
 
 ## Verdict
 

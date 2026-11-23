@@ -1,0 +1,73 @@
+# Brief: the curios and rooms of one location type (E-0398 version 17, D-1103 point 221)
+
+You design, for **each of the 22 LOCATIONS of one location type**, its curios (for all 13 prizes and hazards) and its rooms. One JSON file per LOCATION. Read this whole brief first; the input data is `curios/input.json` (the key is your location type; each entry: the enemy type, the LOCATION's name and line, the enemy's signs, its lair, and its lean 1-3: 3 = the enemy's home).
+
+## The game, in the few facts you need
+
+A fantasy mercenary-company game. A **quest** sends a squad of mercs to one **LOCATION** (an enemy type in a location type: "Vampires in a Settlement" is "the plague town", say). The quest is a line of at most six **quest nodes**: 2-3 fights (the last holds the boss), one **prize check**, and 0-2 **hazard checks**. **Each node plays in its own room** of the LOCATION: the squad walks in from the left, the node happens, they walk off the right. A check node has one **curio**: the thing in that room the check is about. One merc rolls one skill against it.
+
+- A **curio** is an object, a person or a patch of ground, drawn once as its own picture and placed into a room. It has a **name**, a **curio type** (a label), a **form** (object / person / ground), a **look** (one line for its picture) and **1-4 skills**: the skills a merc could plausibly use on it. The engine picks one of them at random (leaning to what the squad has); the quest's AI call later writes the scene so it makes sense ("a jammed chest" for Athletics). Example: a treasure chest: Roguery (pick the lock) or Athletics (force the jammed lid).
+- A **room** is one screen of the LOCATION: a spot in that place, drawn as a wide side-on background with walking ground. Rooms have **no room types**: you design each room for this LOCATION. Each room says which **curio types** can occur in it and which kinds of node it **hosts**: `curio` (a check), `fight` (a normal fight), `boss` (the boss fight), in any combination.
+
+## The 13 prizes and hazards (one key each in the JSON)
+
+**Prizes** (the one prize check: a pass takes the prize, a fail loses it, and the curio shows it: the cage stays shut, the stranger walks off):
+
+| key | prize | starting curio types |
+|---|---|---|
+| `gold` | gold coin | **Stash** (coin put away: a strongbox, a toll box, a miser's floorboard) · **Hidden treasure** (buried, sunk, walled up) |
+| `lootbox` | a **loot box**, carried home closed (it is never opened here, so the curio is where a closed box is found) | **Treasure room** (a hoard chamber, a vault) · **Lucky find** (a box left on the road, in a hollow tree, washed up) |
+| `recruit` | a person who joins the company as a merc | **Rescue** (someone held: a cage, a cell) · **Hire** (a fighter won over) · **Save** (someone in danger right now: drowning, cornered, under rubble) |
+| `captive` | a person taken prisoner to the company's Prison (always an adult person of the game's peoples, never a monster; with a monster enemy it is someone among them: a cultist feeding the slimes, a beastmaster, a scavenger) | **Capture** (a foe run down) · **Tend** (a wounded foe healed and taken along) |
+| `material` | a crafting Material (relic stuff) | **Harvest** (an ore vein, a rare bloom, a beast's trophy) · **Hidden treasure** |
+| `goods` | trade goods (food, herbs, timber, cloth, tools) | **Storage** (a storeroom, a cargo hold, a supply dump) · **Forage** (game, herbs, timber on the way) |
+| `item` | a valuable item (a tome, a potion, a charm) | **Hidden treasure** · **Cabinet** (an alchemist's bench, a healer's kit, a scholar's trunk) · **Shrine** (a gift left as an offering) |
+
+**Hazards** (every other check; boon or bane is only how it feels):
+
+| key | hazard | pass | fail | starting curio types |
+|---|---|---|---|---|
+| `healing` | boon | the squad heals | no heal | **Spring** (clean water, a hot pool) · **Rest spot** (a shelter, a safe fire) · **Healer** (a hermit, a herb-wife) |
+| `injure` | bane | through | every merc loses some HP | **Trap** · **Rockfall** · **Exposure** (cold, heat, smoke, a long climb) |
+| `strengthen` | boon | the squad is buffed for the next fight | no buff | **Arms cache** (better weapons, oil, arrows) · **Blessing** (an altar, a war idol) · **War cry** (a rallying spot: a drum, a banner) |
+| `weaken` | bane | through | the squad is weakened for the next fight | **Curse** · **Foul air** (spores, fumes, miasma) · **Sickness** (bad water, rot, a bite that festers) |
+| `gate` | hard and nightmare quests only | through | **the quest fails**: the way is shut | **Barrier** (a sealed door, a broken bridge, a flood, a rockslide across the pass) |
+| `wound` | special | through | one merc takes a lasting injury | **Trap** · **Deadfall** · **Lurker** (something that strikes one person from hiding) |
+
+## The rules for curios
+
+1. **Every key gets one curio. Two only when both are strong and clearly different** (a different form or a different curio type, not two flavours of one thing). Most keys have one.
+2. **Generic where it can be, flavoured where it shines.** A curio that fits any enemy here (a rope bridge, a woodcutter's hut) is good, and *reuse the exact same name* across the LOCATIONS of your type where it really is the same thing, so the merge pass can join them. But a curio that shows this enemy or this place well (a blood-wine cask in the vampire cellars, an egg sac in a hive) is welcome: the designer likes curios that represent the faction and the place.
+3. **Names** are plain and short: "Hanging cage", "Miser's strongbox", "Rope bridge". No proper nouns. One curio can serve several keys: a prison cell under both `recruit` and `captive` with the same name is fine and good.
+4. **The look** is one line, the thing alone as its picture will show it (no room around it, no squad): "an iron cage hung from a branch, a ragged man inside". Adults only.
+5. **Skills: 1-4 per curio, each one a real way to deal with it**, from this list of 21: Melee, Ranged, Magic, Spirit (the combat skills count too), Nature, Athletics, Cooking, Crafting, Tailoring, Mining, Artistry, Negotiation, Leadership, Intimidation, Lore, Smithing, Roguery, Animal Handling, Doctor, Alchemy, Survival. Spread them: across your 22 LOCATIONS every skill should appear often, and Roguery and Athletics must not take over. A curio with one obvious skill gets one; four only when all four make sense.
+6. **Curio types:** use the starting types above. You may add a new curio type when no starting type fits; give it a short name and list it, with a one-line meaning, in `newTypes`. A curio type may appear under several keys (Trap under `injure` and `wound`, Hidden treasure under `gold`, `material` and `item`).
+
+## The rules for rooms
+
+1. **8-10 rooms a LOCATION**, more when the place logically has more spots (a town, a castle). Each room: a short name, a one-line look (the spot itself: what fills the back, what the ground is; the enemy's signs will be added by the code), its `curioTypes`, its `hosts`.
+2. **Most rooms host fights** (variety: the designer wants places able to be used for fights). A room with `curio` in `hosts` lists the curio types that can stand in it (a cage fits the camp's edge; a spring fits the glade); a room without `curio` has an empty list.
+3. **At least two rooms host `boss`**: the enemy's lair built into this place (the input's `lair`) is one; another strong set-piece spot is the other. The boss room shows the quest's other loot piled in its background.
+4. **Coverage** (the checker enforces it): every curio type you used in this LOCATION's curios stands in at least two rooms; at least 5 rooms host `fight`; and any quest (one prize curio, two hazard curios, two fights, the boss) can always be given six different rooms.
+
+## The output
+
+One file a LOCATION: `curios/out/<location-type-slug>/<enemy-slug>.json` (slug: lower case, letters and digits, words joined by `-`: `mountains-frozen-north/ensorcelled-thralls.json`). Write each with the Write tool, then run `node curios/check.mjs curios/out/<location-type-slug>` from the experiment folder and fix every error it prints before you finish. Shape:
+
+```json
+{
+  "locationType": "Wilderness", "enemy": "Bandits", "location": "The outlaw camp",
+  "curios": {
+    "gold": [{"name": "Buried strongbox", "type": "Hidden treasure", "form": "object", "look": "an iron-banded box half dug out of the leaf litter", "skills": ["Athletics", "Roguery", "Survival"]}],
+    "lootbox": [...], "recruit": [...], "captive": [...], "material": [...], "goods": [...], "item": [...],
+    "healing": [...], "injure": [...], "strengthen": [...], "weaken": [...], "gate": [...], "wound": [...]
+  },
+  "rooms": [
+    {"name": "Camp edge", "look": "lean-tos under pines, a trampled clearing", "curioTypes": ["Rescue", "Storage", "Trap"], "hosts": ["curio", "fight"]},
+    {"name": "The hideout", "look": "a cave mouth behind a log wall, loot piled inside", "curioTypes": [], "hosts": ["fight", "boss"]}
+  ],
+  "newTypes": {"Ferry": "a crossing the squad must work"}
+}
+```
+
+When all 22 files pass the checker, finish with a short report (your return value): the new curio types you added and why, and anything in this brief that did not fit your location type. No file dumps.

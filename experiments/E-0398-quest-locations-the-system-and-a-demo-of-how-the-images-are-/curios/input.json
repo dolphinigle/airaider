@@ -1,0 +1,1782 @@
+{
+ "Wilderness": [
+  {
+   "enemy": "Greenskins",
+   "location": "The war camp in the woods",
+   "line": "a spiked palisade between the trunks, hide tents",
+   "signs": "hide tents, skull totems, spiked logs, torn red banners",
+   "lair": "a war camp behind a spiked palisade",
+   "lean": 3
+  },
+  {
+   "enemy": "Vampires",
+   "location": "The black woods",
+   "line": "a hunting lodge deep in dark trees",
+   "signs": "black banners, bats, coffins, blood-red candles",
+   "lair": "a castle: its gate, hall or throne room",
+   "lean": 2
+  },
+  {
+   "enemy": "Skeletons",
+   "location": "The barrow woods",
+   "line": "burial mounds among the roots",
+   "signs": "bone piles, broken grave markers, rusted shields, green grave-light",
+   "lair": "a necromancer's barrow",
+   "lean": 2
+  },
+  {
+   "enemy": "Ghosts",
+   "location": "The fog woods",
+   "line": "fog between the trees, lights carried by no one",
+   "signs": "cold mist, drifting lights, toppled candles, frost on stone",
+   "lair": "a haunted manor",
+   "lean": 3
+  },
+  {
+   "enemy": "Constructs",
+   "location": "The sunken engines",
+   "line": "rusting machines in the bog, steam through the reeds",
+   "signs": "brass gears, steam pipes, scorch marks, broken automatons",
+   "lair": "a clockwork foundry",
+   "lean": 1
+  },
+  {
+   "enemy": "Gargoyles",
+   "location": "The statue garden",
+   "line": "a lost estate's statues swallowed by the forest",
+   "signs": "cracked statues, empty plinths, stone rubble, carved wards",
+   "lair": "a statue-crowned tower",
+   "lean": 1
+  },
+  {
+   "enemy": "Spirits",
+   "location": "The sacred grove",
+   "line": "offerings at the roots, lights between the trunks",
+   "signs": "glowing wisps, totem poles, offerings, antlers in the trees",
+   "lair": "a sacred grove and its shrine",
+   "lean": 3
+  },
+  {
+   "enemy": "Slimes",
+   "location": "The ooze swamp",
+   "line": "bubbling pools, bones in the reeds",
+   "signs": "dripping ooze, dissolved bones, glistening pools, acid-eaten wood",
+   "lair": "a dripping sinkhole",
+   "lean": 3
+  },
+  {
+   "enemy": "Demons",
+   "location": "The burning forest",
+   "line": "a rift in the woods, the trees aflame",
+   "signs": "hellfire braziers, chains, charred ground, red sigils",
+   "lair": "a burning rift to below",
+   "lean": 1
+  },
+  {
+   "enemy": "Cultists",
+   "location": "The standing stones",
+   "line": "a ritual circle in the woods",
+   "signs": "candle rings, ritual circles, robed effigies, altars",
+   "lair": "a hidden ritual temple",
+   "lean": 2
+  },
+  {
+   "enemy": "Eldritch",
+   "location": "The warped forest",
+   "line": "trees grown wrong, branches bent into angles",
+   "signs": "tentacles from cracks, staring eyes, warped stone, violet glow",
+   "lair": "a drowned altar where the world is thin",
+   "lean": 2
+  },
+  {
+   "enemy": "Ensorcelled thralls",
+   "location": "The logging camp",
+   "line": "woodcutters working without a word",
+   "signs": "deserted posts, empty armour, threads of dark light, a stranger's sigil",
+   "lair": "the puppet-master's hall",
+   "lean": 1
+  },
+  {
+   "enemy": "Soldiers",
+   "location": "The forest camp",
+   "line": "tents in rows between the trees",
+   "signs": "tents in rows, a palisade, company banners, weapon racks",
+   "lair": "a fort and its command tent",
+   "lean": 2
+  },
+  {
+   "enemy": "Tribesmen",
+   "location": "The jungle village",
+   "line": "hide huts in a clearing",
+   "signs": "hide huts, bone fetishes, war drums, painted poles",
+   "lair": "the chieftain's longhall",
+   "lean": 3
+  },
+  {
+   "enemy": "Inquisitors",
+   "location": "The witch hunt",
+   "line": "pyres at the forest's edge",
+   "signs": "pyres, gibbets, holy banners, burned books",
+   "lair": "a fortified chapter house with pyres",
+   "lean": 1
+  },
+  {
+   "enemy": "Insects",
+   "location": "The webbed forest",
+   "line": "trees wrapped in silk",
+   "signs": "webs, egg sacs, husks, burrows",
+   "lair": "a hive mound",
+   "lean": 3
+  },
+  {
+   "enemy": "Plants",
+   "location": "The strangling jungle",
+   "line": "vines thick as arms",
+   "signs": "vines, giant blooms, spore clouds, thorn walls",
+   "lair": "a heart-tree in an overgrown garden",
+   "lean": 3
+  },
+  {
+   "enemy": "Mermen",
+   "location": "The flooded mangroves",
+   "line": "drowned roots hung with nets",
+   "signs": "nets, shell totems, wrecked boats, tide pools",
+   "lair": "a tide grotto with a coral shrine",
+   "lean": 2
+  },
+  {
+   "enemy": "Beasts",
+   "location": "The hunting woods",
+   "line": "claw-marked trees, howling at dusk",
+   "signs": "dens, gnawed bones, claw-marked trees, tracks",
+   "lair": "the pack leader's great den",
+   "lean": 3
+  },
+  {
+   "enemy": "Dragons",
+   "location": "The scorched forest",
+   "line": "burned trees, a nest in a lightning-struck oak",
+   "signs": "scorched rock, kobold huts, glints of gold, huge claw marks",
+   "lair": "a roost on a heap of gold",
+   "lean": 1
+  },
+  {
+   "enemy": "Bandits",
+   "location": "The robbers' woods",
+   "line": "lean-tos and a lookout in the trees",
+   "signs": "lean-tos, loot piles, wanted posters, a cookfire",
+   "lair": "a hideout or smugglers' den",
+   "lean": 3
+  },
+  {
+   "enemy": "Unknown",
+   "location": "The silent woods",
+   "line": "an empty camp, the fire still warm",
+   "signs": "an empty camp, claw marks, mist, things half-seen",
+   "lair": "an empty place where something waited",
+   "lean": 1
+  }
+ ],
+ "Mountains / Frozen North": [
+  {
+   "enemy": "Greenskins",
+   "location": "The pass stockade",
+   "line": "a log wall across the high pass, a horn on every tower",
+   "signs": "hide tents, skull totems, spiked logs, torn red banners",
+   "lair": "a war camp behind a spiked palisade",
+   "lean": 3
+  },
+  {
+   "enemy": "Vampires",
+   "location": "The ice palace",
+   "line": "a frozen hall carved in a glacier",
+   "signs": "black banners, bats, coffins, blood-red candles",
+   "lair": "a castle: its gate, hall or throne room",
+   "lean": 1
+  },
+  {
+   "enemy": "Skeletons",
+   "location": "The frozen battlefield",
+   "line": "an old army's fallen half buried in the snow",
+   "signs": "bone piles, broken grave markers, rusted shields, green grave-light",
+   "lair": "a necromancer's barrow",
+   "lean": 1
+  },
+  {
+   "enemy": "Ghosts",
+   "location": "The lost camp",
+   "line": "a frozen camp on the ice, its tents still standing",
+   "signs": "cold mist, drifting lights, toppled candles, frost on stone",
+   "lair": "a haunted manor",
+   "lean": 1
+  },
+  {
+   "enemy": "Constructs",
+   "location": "The sealed gate",
+   "line": "a great mountain door kept by metal guardians",
+   "signs": "brass gears, steam pipes, scorch marks, broken automatons",
+   "lair": "a clockwork foundry",
+   "lean": 2
+  },
+  {
+   "enemy": "Gargoyles",
+   "location": "The carved cliffs",
+   "line": "faces carved into the cliffs above a gorge",
+   "signs": "cracked statues, empty plinths, stone rubble, carved wards",
+   "lair": "a statue-crowned tower",
+   "lean": 3
+  },
+  {
+   "enemy": "Spirits",
+   "location": "The peak shrine",
+   "line": "prayer flags on a summit",
+   "signs": "glowing wisps, totem poles, offerings, antlers in the trees",
+   "lair": "a sacred grove and its shrine",
+   "lean": 3
+  },
+  {
+   "enemy": "Slimes",
+   "location": "The ice crevasse",
+   "line": "deep cracks in a glacier",
+   "signs": "dripping ooze, dissolved bones, glistening pools, acid-eaten wood",
+   "lair": "a dripping sinkhole",
+   "lean": 1
+  },
+  {
+   "enemy": "Demons",
+   "location": "The volcano",
+   "line": "a caldera, rivers of fire",
+   "signs": "hellfire braziers, chains, charred ground, red sigils",
+   "lair": "a burning rift to below",
+   "lean": 2
+  },
+  {
+   "enemy": "Cultists",
+   "location": "The summit cairn",
+   "line": "offerings on a snowy peak",
+   "signs": "candle rings, ritual circles, robed effigies, altars",
+   "lair": "a hidden ritual temple",
+   "lean": 1
+  },
+  {
+   "enemy": "Eldritch",
+   "location": "The impossible peak",
+   "line": "a path that loops back on itself, an old observatory",
+   "signs": "tentacles from cracks, staring eyes, warped stone, violet glow",
+   "lair": "a drowned altar where the world is thin",
+   "lean": 1
+  },
+  {
+   "enemy": "Ensorcelled thralls",
+   "location": "The pilgrim road",
+   "line": "a long line climbing the pass",
+   "signs": "deserted posts, empty armour, threads of dark light, a stranger's sigil",
+   "lair": "the puppet-master's hall",
+   "lean": 1
+  },
+  {
+   "enemy": "Soldiers",
+   "location": "The border wall",
+   "line": "a wall across a mountain pass",
+   "signs": "tents in rows, a palisade, company banners, weapon racks",
+   "lair": "a fort and its command tent",
+   "lean": 2
+  },
+  {
+   "enemy": "Tribesmen",
+   "location": "The frost camp",
+   "line": "hunters camped on the ice, great bones for tent poles",
+   "signs": "hide huts, bone fetishes, war drums, painted poles",
+   "lair": "the chieftain's longhall",
+   "lean": 3
+  },
+  {
+   "enemy": "Inquisitors",
+   "location": "The penitents' road",
+   "line": "a mountain road of shrines",
+   "signs": "pyres, gibbets, holy banners, burned books",
+   "lair": "a fortified chapter house with pyres",
+   "lean": 1
+  },
+  {
+   "enemy": "Insects",
+   "location": "The nest cliffs",
+   "line": "paper nests the size of houses",
+   "signs": "webs, egg sacs, husks, burrows",
+   "lair": "a hive mound",
+   "lean": 1
+  },
+  {
+   "enemy": "Plants",
+   "location": "The frost-bloom slopes",
+   "line": "crystal flowers through the snow",
+   "signs": "vines, giant blooms, spore clouds, thorn walls",
+   "lair": "a heart-tree in an overgrown garden",
+   "lean": 1
+  },
+  {
+   "enemy": "Mermen",
+   "location": "The frozen fjord",
+   "line": "holes cut in the sea ice",
+   "signs": "nets, shell totems, wrecked boats, tide pools",
+   "lair": "a tide grotto with a coral shrine",
+   "lean": 1
+  },
+  {
+   "enemy": "Beasts",
+   "location": "The snow wastes",
+   "line": "huge tracks across the ice, a cave in a drift",
+   "signs": "dens, gnawed bones, claw-marked trees, tracks",
+   "lair": "the pack leader's great den",
+   "lean": 3
+  },
+  {
+   "enemy": "Dragons",
+   "location": "The scorched peak",
+   "line": "burned rock up to a roost",
+   "signs": "scorched rock, kobold huts, glints of gold, huge claw marks",
+   "lair": "a roost on a heap of gold",
+   "lean": 3
+  },
+  {
+   "enemy": "Bandits",
+   "location": "The toll pass",
+   "line": "a toll on the mountain road",
+   "signs": "lean-tos, loot piles, wanted posters, a cookfire",
+   "lair": "a hideout or smugglers' den",
+   "lean": 2
+  },
+  {
+   "enemy": "Unknown",
+   "location": "The empty pass",
+   "line": "tracks in the snow that end",
+   "signs": "an empty camp, claw marks, mist, things half-seen",
+   "lair": "an empty place where something waited",
+   "lean": 1
+  }
+ ],
+ "Caves / Undercity": [
+  {
+   "enemy": "Greenskins",
+   "location": "The warrens",
+   "line": "tunnels dug under a hill, mushroom beds, rope bridges over pits",
+   "signs": "hide tents, skull totems, spiked logs, torn red banners",
+   "lair": "a war camp behind a spiked palisade",
+   "lean": 3
+  },
+  {
+   "enemy": "Vampires",
+   "location": "The blood cellars",
+   "line": "wine vaults under the city, coffins in the racks",
+   "signs": "black banners, bats, coffins, blood-red candles",
+   "lair": "a castle: its gate, hall or throne room",
+   "lean": 2
+  },
+  {
+   "enemy": "Skeletons",
+   "location": "The catacombs",
+   "line": "bone-lined tunnels, skulls in every niche",
+   "signs": "bone piles, broken grave markers, rusted shields, green grave-light",
+   "lair": "a necromancer's barrow",
+   "lean": 3
+  },
+  {
+   "enemy": "Ghosts",
+   "location": "The flooded mine",
+   "line": "a collapsed gallery, lamps moving under the water",
+   "signs": "cold mist, drifting lights, toppled candles, frost on stone",
+   "lair": "a haunted manor",
+   "lean": 2
+  },
+  {
+   "enemy": "Constructs",
+   "location": "The deep mine",
+   "line": "rails, ore carts and drills still turning",
+   "signs": "brass gears, steam pipes, scorch marks, broken automatons",
+   "lair": "a clockwork foundry",
+   "lean": 3
+  },
+  {
+   "enemy": "Gargoyles",
+   "location": "The carved underhall",
+   "line": "a stone hall lined with guardians",
+   "signs": "cracked statues, empty plinths, stone rubble, carved wards",
+   "lair": "a statue-crowned tower",
+   "lean": 2
+  },
+  {
+   "enemy": "Spirits",
+   "location": "The holy grotto",
+   "line": "carved totems and an underground spring",
+   "signs": "glowing wisps, totem poles, offerings, antlers in the trees",
+   "lair": "a sacred grove and its shrine",
+   "lean": 1
+  },
+  {
+   "enemy": "Slimes",
+   "location": "The sewers",
+   "line": "the city's drains and cisterns",
+   "signs": "dripping ooze, dissolved bones, glistening pools, acid-eaten wood",
+   "lair": "a dripping sinkhole",
+   "lean": 3
+  },
+  {
+   "enemy": "Demons",
+   "location": "The red depths",
+   "line": "the lowest galleries glowing red",
+   "signs": "hellfire braziers, chains, charred ground, red sigils",
+   "lair": "a burning rift to below",
+   "lean": 2
+  },
+  {
+   "enemy": "Cultists",
+   "location": "The temple under the town",
+   "line": "a hidden temple reached through the cellars",
+   "signs": "candle rings, ritual circles, robed effigies, altars",
+   "lair": "a hidden ritual temple",
+   "lean": 3
+  },
+  {
+   "enemy": "Eldritch",
+   "location": "The breathing deep",
+   "line": "a cavern where the stone rises and falls",
+   "signs": "tentacles from cracks, staring eyes, warped stone, violet glow",
+   "lair": "a drowned altar where the world is thin",
+   "lean": 3
+  },
+  {
+   "enemy": "Ensorcelled thralls",
+   "location": "The thrall mines",
+   "line": "miners digging for something below",
+   "signs": "deserted posts, empty armour, threads of dark light, a stranger's sigil",
+   "lair": "the puppet-master's hall",
+   "lean": 2
+  },
+  {
+   "enemy": "Soldiers",
+   "location": "The siege tunnels",
+   "line": "tunnels under a city's walls",
+   "signs": "tents in rows, a palisade, company banners, weapon racks",
+   "lair": "a fort and its command tent",
+   "lean": 1
+  },
+  {
+   "enemy": "Tribesmen",
+   "location": "The painted caves",
+   "line": "caves of wall paintings",
+   "signs": "hide huts, bone fetishes, war drums, painted poles",
+   "lair": "the chieftain's longhall",
+   "lean": 2
+  },
+  {
+   "enemy": "Inquisitors",
+   "location": "The dungeons",
+   "line": "cells and racks under the city",
+   "signs": "pyres, gibbets, holy banners, burned books",
+   "lair": "a fortified chapter house with pyres",
+   "lean": 2
+  },
+  {
+   "enemy": "Insects",
+   "location": "The web caves",
+   "line": "webs across every tunnel",
+   "signs": "webs, egg sacs, husks, burrows",
+   "lair": "a hive mound",
+   "lean": 3
+  },
+  {
+   "enemy": "Plants",
+   "location": "The fungal caverns",
+   "line": "glowing mushrooms as big as trees",
+   "signs": "vines, giant blooms, spore clouds, thorn walls",
+   "lair": "a heart-tree in an overgrown garden",
+   "lean": 2
+  },
+  {
+   "enemy": "Mermen",
+   "location": "The underground sea",
+   "line": "a dark lake under the mountains",
+   "signs": "nets, shell totems, wrecked boats, tide pools",
+   "lair": "a tide grotto with a coral shrine",
+   "lean": 2
+  },
+  {
+   "enemy": "Beasts",
+   "location": "The great den",
+   "line": "a cave of gnawed bones",
+   "signs": "dens, gnawed bones, claw-marked trees, tracks",
+   "lair": "the pack leader's great den",
+   "lean": 2
+  },
+  {
+   "enemy": "Dragons",
+   "location": "The hoard cavern",
+   "line": "a roost on a heap of gold",
+   "signs": "scorched rock, kobold huts, glints of gold, huge claw marks",
+   "lair": "a roost on a heap of gold",
+   "lean": 3
+  },
+  {
+   "enemy": "Bandits",
+   "location": "The smugglers' caves",
+   "line": "crates stacked in the tunnels",
+   "signs": "lean-tos, loot piles, wanted posters, a cookfire",
+   "lair": "a hideout or smugglers' den",
+   "lean": 3
+  },
+  {
+   "enemy": "Unknown",
+   "location": "The empty mine",
+   "line": "tools dropped, the carts still loaded",
+   "signs": "an empty camp, claw marks, mist, things half-seen",
+   "lair": "an empty place where something waited",
+   "lean": 1
+  }
+ ],
+ "Waterside": [
+  {
+   "enemy": "Greenskins",
+   "location": "The raider beach",
+   "line": "longboats dragged up the shingle round a driftwood fire",
+   "signs": "hide tents, skull totems, spiked logs, torn red banners",
+   "lair": "a war camp behind a spiked palisade",
+   "lean": 1
+  },
+  {
+   "enemy": "Vampires",
+   "location": "The misty lake isle",
+   "line": "a manor on an island, a black boat at the jetty",
+   "signs": "black banners, bats, coffins, blood-red candles",
+   "lair": "a castle: its gate, hall or throne room",
+   "lean": 1
+  },
+  {
+   "enemy": "Skeletons",
+   "location": "The wreck shore",
+   "line": "beached warships along a grey coast",
+   "signs": "bone piles, broken grave markers, rusted shields, green grave-light",
+   "lair": "a necromancer's barrow",
+   "lean": 1
+  },
+  {
+   "enemy": "Ghosts",
+   "location": "The ghost ship",
+   "line": "a phantom ship moored in fog at an empty dock",
+   "signs": "cold mist, drifting lights, toppled candles, frost on stone",
+   "lair": "a haunted manor",
+   "lean": 2
+  },
+  {
+   "enemy": "Constructs",
+   "location": "The waterworks",
+   "line": "a great dam and its turning mill wheels",
+   "signs": "brass gears, steam pipes, scorch marks, broken automatons",
+   "lair": "a clockwork foundry",
+   "lean": 1
+  },
+  {
+   "enemy": "Gargoyles",
+   "location": "The lighthouse cliffs",
+   "line": "a lighthouse on the sea rocks",
+   "signs": "cracked statues, empty plinths, stone rubble, carved wards",
+   "lair": "a statue-crowned tower",
+   "lean": 1
+  },
+  {
+   "enemy": "Spirits",
+   "location": "The holy lake",
+   "line": "lanterns floating on still water",
+   "signs": "glowing wisps, totem poles, offerings, antlers in the trees",
+   "lair": "a sacred grove and its shrine",
+   "lean": 3
+  },
+  {
+   "enemy": "Slimes",
+   "location": "The tide pools",
+   "line": "rock pools at low tide",
+   "signs": "dripping ooze, dissolved bones, glistening pools, acid-eaten wood",
+   "lair": "a dripping sinkhole",
+   "lean": 2
+  },
+  {
+   "enemy": "Demons",
+   "location": "The boiling lake",
+   "line": "sulphur waters steaming under a red sky",
+   "signs": "hellfire braziers, chains, charred ground, red sigils",
+   "lair": "a burning rift to below",
+   "lean": 1
+  },
+  {
+   "enemy": "Cultists",
+   "location": "The drowning cove",
+   "line": "altars at the tideline",
+   "signs": "candle rings, ritual circles, robed effigies, altars",
+   "lair": "a hidden ritual temple",
+   "lean": 1
+  },
+  {
+   "enemy": "Eldritch",
+   "location": "The black cove",
+   "line": "a drowned altar where the world is thin",
+   "signs": "tentacles from cracks, staring eyes, warped stone, violet glow",
+   "lair": "a drowned altar where the world is thin",
+   "lean": 3
+  },
+  {
+   "enemy": "Ensorcelled thralls",
+   "location": "The river barges",
+   "line": "barges poled in unison",
+   "signs": "deserted posts, empty armour, threads of dark light, a stranger's sigil",
+   "lair": "the puppet-master's hall",
+   "lean": 1
+  },
+  {
+   "enemy": "Soldiers",
+   "location": "The river crossing",
+   "line": "a held ford and a pontoon bridge",
+   "signs": "tents in rows, a palisade, company banners, weapon racks",
+   "lair": "a fort and its command tent",
+   "lean": 2
+  },
+  {
+   "enemy": "Tribesmen",
+   "location": "The stilt village",
+   "line": "a lake village on stilts, dugout canoes",
+   "signs": "hide huts, bone fetishes, war drums, painted poles",
+   "lair": "the chieftain's longhall",
+   "lean": 2
+  },
+  {
+   "enemy": "Inquisitors",
+   "location": "The ducking river",
+   "line": "a cage on a crane over the water",
+   "signs": "pyres, gibbets, holy banners, burned books",
+   "lair": "a fortified chapter house with pyres",
+   "lean": 1
+  },
+  {
+   "enemy": "Insects",
+   "location": "The burrow beach",
+   "line": "a shore riddled with burrows",
+   "signs": "webs, egg sacs, husks, burrows",
+   "lair": "a hive mound",
+   "lean": 1
+  },
+  {
+   "enemy": "Plants",
+   "location": "The lily lake",
+   "line": "huge lilies on a still lake",
+   "signs": "vines, giant blooms, spore clouds, thorn walls",
+   "lair": "a heart-tree in an overgrown garden",
+   "lean": 2
+  },
+  {
+   "enemy": "Mermen",
+   "location": "The tide grotto",
+   "line": "a sea cave with a coral shrine",
+   "signs": "nets, shell totems, wrecked boats, tide pools",
+   "lair": "a tide grotto with a coral shrine",
+   "lean": 3
+  },
+  {
+   "enemy": "Beasts",
+   "location": "The river banks",
+   "line": "muddy banks, eyes in the water",
+   "signs": "dens, gnawed bones, claw-marked trees, tracks",
+   "lair": "the pack leader's great den",
+   "lean": 2
+  },
+  {
+   "enemy": "Dragons",
+   "location": "The serpent cove",
+   "line": "wrecks on the rocks",
+   "signs": "scorched rock, kobold huts, glints of gold, huge claw marks",
+   "lair": "a roost on a heap of gold",
+   "lean": 2
+  },
+  {
+   "enemy": "Bandits",
+   "location": "The pirate cove",
+   "line": "a hidden harbour",
+   "signs": "lean-tos, loot piles, wanted posters, a cookfire",
+   "lair": "a hideout or smugglers' den",
+   "lean": 2
+  },
+  {
+   "enemy": "Unknown",
+   "location": "The fog shore",
+   "line": "an empty boat drifting in the shallows",
+   "signs": "an empty camp, claw marks, mist, things half-seen",
+   "lair": "an empty place where something waited",
+   "lean": 1
+  }
+ ],
+ "Wastes": [
+  {
+   "enemy": "Greenskins",
+   "location": "The horde camp",
+   "line": "a sprawl of war wagons and beast pens in the badlands",
+   "signs": "hide tents, skull totems, spiked logs, torn red banners",
+   "lair": "a war camp behind a spiked palisade",
+   "lean": 2
+  },
+  {
+   "enemy": "Vampires",
+   "location": "The desert caravanserai",
+   "line": "a walled inn in the sand, its rooms sealed by day",
+   "signs": "black banners, bats, coffins, blood-red candles",
+   "lair": "a castle: its gate, hall or throne room",
+   "lean": 1
+  },
+  {
+   "enemy": "Skeletons",
+   "location": "The bone flats",
+   "line": "a desert of bleached bones",
+   "signs": "bone piles, broken grave markers, rusted shields, green grave-light",
+   "lair": "a necromancer's barrow",
+   "lean": 2
+  },
+  {
+   "enemy": "Ghosts",
+   "location": "The mirage road",
+   "line": "a caravan trail where shapes cross the dunes at dusk",
+   "signs": "cold mist, drifting lights, toppled candles, frost on stone",
+   "lair": "a haunted manor",
+   "lean": 1
+  },
+  {
+   "enemy": "Constructs",
+   "location": "The buried colossus",
+   "line": "a giant machine half sunk in the dunes",
+   "signs": "brass gears, steam pipes, scorch marks, broken automatons",
+   "lair": "a clockwork foundry",
+   "lean": 2
+  },
+  {
+   "enemy": "Gargoyles",
+   "location": "The valley of statues",
+   "line": "stone figures lining a desert valley",
+   "signs": "cracked statues, empty plinths, stone rubble, carved wards",
+   "lair": "a statue-crowned tower",
+   "lean": 1
+  },
+  {
+   "enemy": "Spirits",
+   "location": "The cairn wastes",
+   "line": "wind and sand whirling among the cairns",
+   "signs": "glowing wisps, totem poles, offerings, antlers in the trees",
+   "lair": "a sacred grove and its shrine",
+   "lean": 1
+  },
+  {
+   "enemy": "Slimes",
+   "location": "The tar pits",
+   "line": "black pools in the badlands",
+   "signs": "dripping ooze, dissolved bones, glistening pools, acid-eaten wood",
+   "lair": "a dripping sinkhole",
+   "lean": 1
+  },
+  {
+   "enemy": "Demons",
+   "location": "The ash waste",
+   "line": "a burning rift, chains on the rocks",
+   "signs": "hellfire braziers, chains, charred ground, red sigils",
+   "lair": "a burning rift to below",
+   "lean": 3
+  },
+  {
+   "enemy": "Cultists",
+   "location": "The sun pyramid",
+   "line": "a stepped pyramid in the sand",
+   "signs": "candle rings, ritual circles, robed effigies, altars",
+   "lair": "a hidden ritual temple",
+   "lean": 2
+  },
+  {
+   "enemy": "Eldritch",
+   "location": "The fallen star",
+   "line": "a crater glowing violet, sand turned to glass",
+   "signs": "tentacles from cracks, staring eyes, warped stone, violet glow",
+   "lair": "a drowned altar where the world is thin",
+   "lean": 1
+  },
+  {
+   "enemy": "Ensorcelled thralls",
+   "location": "The quarry",
+   "line": "a giant face carved from the rock",
+   "signs": "deserted posts, empty armour, threads of dark light, a stranger's sigil",
+   "lair": "the puppet-master's hall",
+   "lean": 1
+  },
+  {
+   "enemy": "Soldiers",
+   "location": "The desert fort",
+   "line": "a mud-brick fort in the sand",
+   "signs": "tents in rows, a palisade, company banners, weapon racks",
+   "lair": "a fort and its command tent",
+   "lean": 1
+  },
+  {
+   "enemy": "Tribesmen",
+   "location": "The nomad tents",
+   "line": "a dune camp of striped tents",
+   "signs": "hide huts, bone fetishes, war drums, painted poles",
+   "lair": "the chieftain's longhall",
+   "lean": 2
+  },
+  {
+   "enemy": "Inquisitors",
+   "location": "The crusade camp",
+   "line": "a holy army camped in the desert",
+   "signs": "pyres, gibbets, holy banners, burned books",
+   "lair": "a fortified chapter house with pyres",
+   "lean": 1
+  },
+  {
+   "enemy": "Insects",
+   "location": "The pit desert",
+   "line": "sand pits and burrows in the dunes",
+   "signs": "webs, egg sacs, husks, burrows",
+   "lair": "a hive mound",
+   "lean": 3
+  },
+  {
+   "enemy": "Plants",
+   "location": "The hungry oasis",
+   "line": "an oasis around one great tree",
+   "signs": "vines, giant blooms, spore clouds, thorn walls",
+   "lair": "a heart-tree in an overgrown garden",
+   "lean": 1
+  },
+  {
+   "enemy": "Mermen",
+   "location": "The dead oasis",
+   "line": "the last water of a dying oasis",
+   "signs": "nets, shell totems, wrecked boats, tide pools",
+   "lair": "a tide grotto with a coral shrine",
+   "lean": 1
+  },
+  {
+   "enemy": "Beasts",
+   "location": "The canyon lands",
+   "line": "packs moving through the canyons",
+   "signs": "dens, gnawed bones, claw-marked trees, tracks",
+   "lair": "the pack leader's great den",
+   "lean": 2
+  },
+  {
+   "enemy": "Dragons",
+   "location": "The glass desert",
+   "line": "glassed sand and molten dunes",
+   "signs": "scorched rock, kobold huts, glints of gold, huge claw marks",
+   "lair": "a roost on a heap of gold",
+   "lean": 3
+  },
+  {
+   "enemy": "Bandits",
+   "location": "The raiders' oasis",
+   "line": "a camp at a waterhole",
+   "signs": "lean-tos, loot piles, wanted posters, a cookfire",
+   "lair": "a hideout or smugglers' den",
+   "lean": 2
+  },
+  {
+   "enemy": "Unknown",
+   "location": "Footprints in the sand",
+   "line": "something walked here, and it was big",
+   "signs": "an empty camp, claw marks, mist, things half-seen",
+   "lair": "an empty place where something waited",
+   "lean": 1
+  }
+ ],
+ "Ruins": [
+  {
+   "enemy": "Greenskins",
+   "location": "The junk town",
+   "line": "a fallen city walled in with scrap and toppled statues",
+   "signs": "hide tents, skull totems, spiked logs, torn red banners",
+   "lair": "a war camp behind a spiked palisade",
+   "lean": 2
+  },
+  {
+   "enemy": "Vampires",
+   "location": "The old noble quarter",
+   "line": "the ruined mansions of a dead city",
+   "signs": "black banners, bats, coffins, blood-red candles",
+   "lair": "a castle: its gate, hall or throne room",
+   "lean": 2
+  },
+  {
+   "enemy": "Skeletons",
+   "location": "The necropolis",
+   "line": "a fallen city of tombs, doors standing open",
+   "signs": "bone piles, broken grave markers, rusted shields, green grave-light",
+   "lair": "a necromancer's barrow",
+   "lean": 3
+  },
+  {
+   "enemy": "Ghosts",
+   "location": "The plague city",
+   "line": "a dead city, voices in the windows",
+   "signs": "cold mist, drifting lights, toppled candles, frost on stone",
+   "lair": "a haunted manor",
+   "lean": 3
+  },
+  {
+   "enemy": "Constructs",
+   "location": "The city of gears",
+   "line": "dead lamps and gears in a fallen city",
+   "signs": "brass gears, steam pipes, scorch marks, broken automatons",
+   "lair": "a clockwork foundry",
+   "lean": 3
+  },
+  {
+   "enemy": "Gargoyles",
+   "location": "The statue plaza",
+   "line": "the toppled statues of a fallen city",
+   "signs": "cracked statues, empty plinths, stone rubble, carved wards",
+   "lair": "a statue-crowned tower",
+   "lean": 3
+  },
+  {
+   "enemy": "Spirits",
+   "location": "The old gods' shrine",
+   "line": "a ruined shrine to forgotten gods",
+   "signs": "glowing wisps, totem poles, offerings, antlers in the trees",
+   "lair": "a sacred grove and its shrine",
+   "lean": 2
+  },
+  {
+   "enemy": "Slimes",
+   "location": "The flooded ruins",
+   "line": "the sunken streets of a fallen city",
+   "signs": "dripping ooze, dissolved bones, glistening pools, acid-eaten wood",
+   "lair": "a dripping sinkhole",
+   "lean": 1
+  },
+  {
+   "enemy": "Demons",
+   "location": "The cursed city",
+   "line": "a ruined city that made a pact",
+   "signs": "hellfire braziers, chains, charred ground, red sigils",
+   "lair": "a burning rift to below",
+   "lean": 2
+  },
+  {
+   "enemy": "Cultists",
+   "location": "The reclaimed temple",
+   "line": "new candles on old stone",
+   "signs": "candle rings, ritual circles, robed effigies, altars",
+   "lair": "a hidden ritual temple",
+   "lean": 2
+  },
+  {
+   "enemy": "Eldritch",
+   "location": "The elder ruins",
+   "line": "vast wrong-angled ruins older than any people",
+   "signs": "tentacles from cracks, staring eyes, warped stone, violet glow",
+   "lair": "a drowned altar where the world is thin",
+   "lean": 3
+  },
+  {
+   "enemy": "Ensorcelled thralls",
+   "location": "The dig site",
+   "line": "a ruin being dug out",
+   "signs": "deserted posts, empty armour, threads of dark light, a stranger's sigil",
+   "lair": "the puppet-master's hall",
+   "lean": 1
+  },
+  {
+   "enemy": "Soldiers",
+   "location": "The dug-in ruins",
+   "line": "trenches through a fallen city",
+   "signs": "tents in rows, a palisade, company banners, weapon racks",
+   "lair": "a fort and its command tent",
+   "lean": 1
+  },
+  {
+   "enemy": "Tribesmen",
+   "location": "The giants' halls",
+   "line": "vast fallen halls lived in again",
+   "signs": "hide huts, bone fetishes, war drums, painted poles",
+   "lair": "the chieftain's longhall",
+   "lean": 1
+  },
+  {
+   "enemy": "Inquisitors",
+   "location": "The burned city",
+   "line": "a city put to the torch",
+   "signs": "pyres, gibbets, holy banners, burned books",
+   "lair": "a fortified chapter house with pyres",
+   "lean": 2
+  },
+  {
+   "enemy": "Insects",
+   "location": "The mound ruins",
+   "line": "a fallen city swallowed by mounds",
+   "signs": "webs, egg sacs, husks, burrows",
+   "lair": "a hive mound",
+   "lean": 2
+  },
+  {
+   "enemy": "Plants",
+   "location": "The overgrown city",
+   "line": "a fallen city buried in thorns",
+   "signs": "vines, giant blooms, spore clouds, thorn walls",
+   "lair": "a heart-tree in an overgrown garden",
+   "lean": 3
+  },
+  {
+   "enemy": "Mermen",
+   "location": "The sunken city",
+   "line": "a city half under the sea",
+   "signs": "nets, shell totems, wrecked boats, tide pools",
+   "lair": "a tide grotto with a coral shrine",
+   "lean": 2
+  },
+  {
+   "enemy": "Beasts",
+   "location": "The den ruins",
+   "line": "a fallen city turned to dens",
+   "signs": "dens, gnawed bones, claw-marked trees, tracks",
+   "lair": "the pack leader's great den",
+   "lean": 1
+  },
+  {
+   "enemy": "Dragons",
+   "location": "The razed city",
+   "line": "its towers melted",
+   "signs": "scorched rock, kobold huts, glints of gold, huge claw marks",
+   "lair": "a roost on a heap of gold",
+   "lean": 2
+  },
+  {
+   "enemy": "Bandits",
+   "location": "The outlaw ruins",
+   "line": "a hideout in a fallen city",
+   "signs": "lean-tos, loot piles, wanted posters, a cookfire",
+   "lair": "a hideout or smugglers' den",
+   "lean": 2
+  },
+  {
+   "enemy": "Unknown",
+   "location": "The silent ruins",
+   "line": "no birds, no wind",
+   "signs": "an empty camp, claw marks, mist, things half-seen",
+   "lair": "an empty place where something waited",
+   "lean": 1
+  }
+ ],
+ "Settlement": [
+  {
+   "enemy": "Greenskins",
+   "location": "The raided village",
+   "line": "barns burning, the square taken",
+   "signs": "hide tents, skull totems, spiked logs, torn red banners",
+   "lair": "a war camp behind a spiked palisade",
+   "lean": 2
+  },
+  {
+   "enemy": "Vampires",
+   "location": "The shuttered town",
+   "line": "doors barred at dusk, charms on every door",
+   "signs": "black banners, bats, coffins, blood-red candles",
+   "lair": "a castle: its gate, hall or throne room",
+   "lean": 2
+  },
+  {
+   "enemy": "Skeletons",
+   "location": "The open churchyard",
+   "line": "the graves broken open into the village",
+   "signs": "bone piles, broken grave markers, rusted shields, green grave-light",
+   "lair": "a necromancer's barrow",
+   "lean": 1
+  },
+  {
+   "enemy": "Ghosts",
+   "location": "The quiet village",
+   "line": "doors that open on their own, a cold manor on the hill",
+   "signs": "cold mist, drifting lights, toppled candles, frost on stone",
+   "lair": "a haunted manor",
+   "lean": 2
+  },
+  {
+   "enemy": "Constructs",
+   "location": "The mill town",
+   "line": "a factory town of chimneys and belts",
+   "signs": "brass gears, steam pipes, scorch marks, broken automatons",
+   "lair": "a clockwork foundry",
+   "lean": 2
+  },
+  {
+   "enemy": "Gargoyles",
+   "location": "The rooftops",
+   "line": "a cathedral town's roofs at night",
+   "signs": "cracked statues, empty plinths, stone rubble, carved wards",
+   "lair": "a statue-crowned tower",
+   "lean": 2
+  },
+  {
+   "enemy": "Spirits",
+   "location": "The festival village",
+   "line": "a harvest festival gone wild",
+   "signs": "glowing wisps, totem poles, offerings, antlers in the trees",
+   "lair": "a sacred grove and its shrine",
+   "lean": 1
+  },
+  {
+   "enemy": "Slimes",
+   "location": "The spill town",
+   "line": "an alchemist's works burst open over the streets",
+   "signs": "dripping ooze, dissolved bones, glistening pools, acid-eaten wood",
+   "lair": "a dripping sinkhole",
+   "lean": 1
+  },
+  {
+   "enemy": "Demons",
+   "location": "The possessed town",
+   "line": "sigils on the doors, houses burning from within",
+   "signs": "hellfire braziers, chains, charred ground, red sigils",
+   "lair": "a burning rift to below",
+   "lean": 2
+  },
+  {
+   "enemy": "Cultists",
+   "location": "The masked town",
+   "line": "a quiet town with a secret",
+   "signs": "candle rings, ritual circles, robed effigies, altars",
+   "lair": "a hidden ritual temple",
+   "lean": 2
+  },
+  {
+   "enemy": "Eldritch",
+   "location": "The fishing village",
+   "line": "nets, boats and eyes in every window",
+   "signs": "tentacles from cracks, staring eyes, warped stone, violet glow",
+   "lair": "a drowned altar where the world is thin",
+   "lean": 1
+  },
+  {
+   "enemy": "Ensorcelled thralls",
+   "location": "The smiling town",
+   "line": "a whole town waving in step",
+   "signs": "deserted posts, empty armour, threads of dark light, a stranger's sigil",
+   "lair": "the puppet-master's hall",
+   "lean": 3
+  },
+  {
+   "enemy": "Soldiers",
+   "location": "The occupied town",
+   "line": "soldiers in every house, a curfew bell",
+   "signs": "tents in rows, a palisade, company banners, weapon racks",
+   "lair": "a fort and its command tent",
+   "lean": 3
+  },
+  {
+   "enemy": "Tribesmen",
+   "location": "The frontier post",
+   "line": "a frontier trading town",
+   "signs": "hide huts, bone fetishes, war drums, painted poles",
+   "lair": "the chieftain's longhall",
+   "lean": 1
+  },
+  {
+   "enemy": "Inquisitors",
+   "location": "The town on trial",
+   "line": "gibbets in the square",
+   "signs": "pyres, gibbets, holy banners, burned books",
+   "lair": "a fortified chapter house with pyres",
+   "lean": 3
+  },
+  {
+   "enemy": "Insects",
+   "location": "The hive village",
+   "line": "webs between the houses, husks in the well",
+   "signs": "webs, egg sacs, husks, burrows",
+   "lair": "a hive mound",
+   "lean": 1
+  },
+  {
+   "enemy": "Plants",
+   "location": "The wild orchard",
+   "line": "an orchard village gone wild",
+   "signs": "vines, giant blooms, spore clouds, thorn walls",
+   "lair": "a heart-tree in an overgrown garden",
+   "lean": 1
+  },
+  {
+   "enemy": "Mermen",
+   "location": "The harbour town",
+   "line": "wharves and fish markets",
+   "signs": "nets, shell totems, wrecked boats, tide pools",
+   "lair": "a tide grotto with a coral shrine",
+   "lean": 2
+  },
+  {
+   "enemy": "Beasts",
+   "location": "The farmstead",
+   "line": "livestock killed, the barn doors broken",
+   "signs": "dens, gnawed bones, claw-marked trees, tracks",
+   "lair": "the pack leader's great den",
+   "lean": 1
+  },
+  {
+   "enemy": "Dragons",
+   "location": "The burned town",
+   "line": "a roost on the bell tower, gold in the gutters",
+   "signs": "scorched rock, kobold huts, glints of gold, huge claw marks",
+   "lair": "a roost on a heap of gold",
+   "lean": 1
+  },
+  {
+   "enemy": "Bandits",
+   "location": "The thieves' quarter",
+   "line": "alleys and a guild house",
+   "signs": "lean-tos, loot piles, wanted posters, a cookfire",
+   "lair": "a hideout or smugglers' den",
+   "lean": 3
+  },
+  {
+   "enemy": "Unknown",
+   "location": "The empty village",
+   "line": "tables set, nobody home",
+   "signs": "an empty camp, claw marks, mist, things half-seen",
+   "lair": "an empty place where something waited",
+   "lean": 1
+  }
+ ],
+ "Stronghold": [
+  {
+   "enemy": "Greenskins",
+   "location": "The captured fort",
+   "line": "crude banners over the walls, the old crest smashed",
+   "signs": "hide tents, skull totems, spiked logs, torn red banners",
+   "lair": "a war camp behind a spiked palisade",
+   "lean": 2
+  },
+  {
+   "enemy": "Vampires",
+   "location": "The dark castle",
+   "line": "its gate, its hall, its throne room",
+   "signs": "black banners, bats, coffins, blood-red candles",
+   "lair": "a castle: its gate, hall or throne room",
+   "lean": 3
+  },
+  {
+   "enemy": "Skeletons",
+   "location": "The fallen keep",
+   "line": "a keep held by its long-dead garrison",
+   "signs": "bone piles, broken grave markers, rusted shields, green grave-light",
+   "lair": "a necromancer's barrow",
+   "lean": 2
+  },
+  {
+   "enemy": "Ghosts",
+   "location": "The feast hall",
+   "line": "a castle whose court still sits at its last feast",
+   "signs": "cold mist, drifting lights, toppled candles, frost on stone",
+   "lair": "a haunted manor",
+   "lean": 2
+  },
+  {
+   "enemy": "Constructs",
+   "location": "The turret fort",
+   "line": "a fort of iron sentries and turrets",
+   "signs": "brass gears, steam pipes, scorch marks, broken automatons",
+   "lair": "a clockwork foundry",
+   "lean": 2
+  },
+  {
+   "enemy": "Gargoyles",
+   "location": "The watchtower",
+   "line": "a statue-crowned tower and its walls",
+   "signs": "cracked statues, empty plinths, stone rubble, carved wards",
+   "lair": "a statue-crowned tower",
+   "lean": 3
+  },
+  {
+   "enemy": "Spirits",
+   "location": "The ancestral hillfort",
+   "line": "an old clan fort on a hill",
+   "signs": "glowing wisps, totem poles, offerings, antlers in the trees",
+   "lair": "a sacred grove and its shrine",
+   "lean": 1
+  },
+  {
+   "enemy": "Slimes",
+   "location": "The moat and drains",
+   "line": "a castle's moat and its outflows",
+   "signs": "dripping ooze, dissolved bones, glistening pools, acid-eaten wood",
+   "lair": "a dripping sinkhole",
+   "lean": 1
+  },
+  {
+   "enemy": "Demons",
+   "location": "The black iron keep",
+   "line": "a fortress on scorched ground",
+   "signs": "hellfire braziers, chains, charred ground, red sigils",
+   "lair": "a burning rift to below",
+   "lean": 2
+  },
+  {
+   "enemy": "Cultists",
+   "location": "The patron's manor",
+   "line": "a noble's fortified manor",
+   "signs": "candle rings, ritual circles, robed effigies, altars",
+   "lair": "a hidden ritual temple",
+   "lean": 1
+  },
+  {
+   "enemy": "Eldritch",
+   "location": "The asylum keep",
+   "line": "a fortress madhouse",
+   "signs": "tentacles from cracks, staring eyes, warped stone, violet glow",
+   "lair": "a drowned altar where the world is thin",
+   "lean": 1
+  },
+  {
+   "enemy": "Ensorcelled thralls",
+   "location": "The puppet castle",
+   "line": "guards who never blink",
+   "signs": "deserted posts, empty armour, threads of dark light, a stranger's sigil",
+   "lair": "the puppet-master's hall",
+   "lean": 2
+  },
+  {
+   "enemy": "Soldiers",
+   "location": "The fort",
+   "line": "walls, barracks and a command tent",
+   "signs": "tents in rows, a palisade, company banners, weapon racks",
+   "lair": "a fort and its command tent",
+   "lean": 3
+  },
+  {
+   "enemy": "Tribesmen",
+   "location": "The hillfort",
+   "line": "a palisade, a longhall and a totem gate",
+   "signs": "hide huts, bone fetishes, war drums, painted poles",
+   "lair": "the chieftain's longhall",
+   "lean": 1
+  },
+  {
+   "enemy": "Inquisitors",
+   "location": "The chapter house",
+   "line": "a fortified house with pyres in the yard",
+   "signs": "pyres, gibbets, holy banners, burned books",
+   "lair": "a fortified chapter house with pyres",
+   "lean": 2
+  },
+  {
+   "enemy": "Insects",
+   "location": "The hollowed fort",
+   "line": "walls eaten through with burrows",
+   "signs": "webs, egg sacs, husks, burrows",
+   "lair": "a hive mound",
+   "lean": 1
+  },
+  {
+   "enemy": "Plants",
+   "location": "The thorn castle",
+   "line": "a castle crushed by roots",
+   "signs": "vines, giant blooms, spore clouds, thorn walls",
+   "lair": "a heart-tree in an overgrown garden",
+   "lean": 1
+  },
+  {
+   "enemy": "Mermen",
+   "location": "The sea fort",
+   "line": "a fort on a rock, its gate open to the tide",
+   "signs": "nets, shell totems, wrecked boats, tide pools",
+   "lair": "a tide grotto with a coral shrine",
+   "lean": 1
+  },
+  {
+   "enemy": "Beasts",
+   "location": "The broken menagerie",
+   "line": "a castle's beast pits broken open",
+   "signs": "dens, gnawed bones, claw-marked trees, tracks",
+   "lair": "the pack leader's great den",
+   "lean": 1
+  },
+  {
+   "enemy": "Dragons",
+   "location": "The roosted castle",
+   "line": "a keep with its roof torn off",
+   "signs": "scorched rock, kobold huts, glints of gold, huge claw marks",
+   "lair": "a roost on a heap of gold",
+   "lean": 2
+  },
+  {
+   "enemy": "Bandits",
+   "location": "The outlaw fort",
+   "line": "an old fort taken",
+   "signs": "lean-tos, loot piles, wanted posters, a cookfire",
+   "lair": "a hideout or smugglers' den",
+   "lean": 2
+  },
+  {
+   "enemy": "Unknown",
+   "location": "The abandoned fort",
+   "line": "the gate open, the garrison gone",
+   "signs": "an empty camp, claw marks, mist, things half-seen",
+   "lair": "an empty place where something waited",
+   "lean": 1
+  }
+ ],
+ "Sanctum": [
+  {
+   "enemy": "Greenskins",
+   "location": "The looted temple",
+   "line": "the altar stripped of its gold, war paint on the walls",
+   "signs": "hide tents, skull totems, spiked logs, torn red banners",
+   "lair": "a war camp behind a spiked palisade",
+   "lean": 1
+  },
+  {
+   "enemy": "Vampires",
+   "location": "The desecrated cathedral",
+   "line": "saints' faces scratched out, the altar broken",
+   "signs": "black banners, bats, coffins, blood-red candles",
+   "lair": "a castle: its gate, hall or throne room",
+   "lean": 2
+  },
+  {
+   "enemy": "Skeletons",
+   "location": "The crypt",
+   "line": "candles, grave-light and a circle on the floor",
+   "signs": "bone piles, broken grave markers, rusted shields, green grave-light",
+   "lair": "a necromancer's barrow",
+   "lean": 3
+  },
+  {
+   "enemy": "Ghosts",
+   "location": "The empty abbey",
+   "line": "singing in a chapel with no one in it",
+   "signs": "cold mist, drifting lights, toppled candles, frost on stone",
+   "lair": "a haunted manor",
+   "lean": 3
+  },
+  {
+   "enemy": "Constructs",
+   "location": "The artificer's tower",
+   "line": "a spiral workshop of half-built servants",
+   "signs": "brass gears, steam pipes, scorch marks, broken automatons",
+   "lair": "a clockwork foundry",
+   "lean": 2
+  },
+  {
+   "enemy": "Gargoyles",
+   "location": "The cathedral spires",
+   "line": "buttresses and spires high above the city",
+   "signs": "cracked statues, empty plinths, stone rubble, carved wards",
+   "lair": "a statue-crowned tower",
+   "lean": 3
+  },
+  {
+   "enemy": "Spirits",
+   "location": "The bell temple",
+   "line": "bells and incense smoke",
+   "signs": "glowing wisps, totem poles, offerings, antlers in the trees",
+   "lair": "a sacred grove and its shrine",
+   "lean": 2
+  },
+  {
+   "enemy": "Slimes",
+   "location": "The broken laboratory",
+   "line": "a wizard's workrooms, shattered jars",
+   "signs": "dripping ooze, dissolved bones, glistening pools, acid-eaten wood",
+   "lair": "a dripping sinkhole",
+   "lean": 1
+  },
+  {
+   "enemy": "Demons",
+   "location": "The summoning temple",
+   "line": "a temple with a gate in its floor",
+   "signs": "hellfire braziers, chains, charred ground, red sigils",
+   "lair": "a burning rift to below",
+   "lean": 3
+  },
+  {
+   "enemy": "Cultists",
+   "location": "The hijacked cathedral",
+   "line": "a great church under new robes",
+   "signs": "candle rings, ritual circles, robed effigies, altars",
+   "lair": "a hidden ritual temple",
+   "lean": 3
+  },
+  {
+   "enemy": "Eldritch",
+   "location": "The forbidden library",
+   "line": "shelves without end",
+   "signs": "tentacles from cracks, staring eyes, warped stone, violet glow",
+   "lair": "a drowned altar where the world is thin",
+   "lean": 2
+  },
+  {
+   "enemy": "Ensorcelled thralls",
+   "location": "The mesmerist's temple",
+   "line": "a congregation swaying to one voice",
+   "signs": "deserted posts, empty armour, threads of dark light, a stranger's sigil",
+   "lair": "the puppet-master's hall",
+   "lean": 2
+  },
+  {
+   "enemy": "Soldiers",
+   "location": "The garrisoned abbey",
+   "line": "an abbey turned barracks",
+   "signs": "tents in rows, a palisade, company banners, weapon racks",
+   "lair": "a fort and its command tent",
+   "lean": 1
+  },
+  {
+   "enemy": "Tribesmen",
+   "location": "The ancestor mound",
+   "line": "a temple mound of painted poles",
+   "signs": "hide huts, bone fetishes, war drums, painted poles",
+   "lair": "the chieftain's longhall",
+   "lean": 1
+  },
+  {
+   "enemy": "Inquisitors",
+   "location": "The white cathedral",
+   "line": "every door guarded",
+   "signs": "pyres, gibbets, holy banners, burned books",
+   "lair": "a fortified chapter house with pyres",
+   "lean": 3
+  },
+  {
+   "enemy": "Insects",
+   "location": "The swarmed temple",
+   "line": "a temple blackened by a swarm",
+   "signs": "webs, egg sacs, husks, burrows",
+   "lair": "a hive mound",
+   "lean": 1
+  },
+  {
+   "enemy": "Plants",
+   "location": "The glasshouse",
+   "line": "a tower of glass, its plants loose",
+   "signs": "vines, giant blooms, spore clouds, thorn walls",
+   "lair": "a heart-tree in an overgrown garden",
+   "lean": 1
+  },
+  {
+   "enemy": "Mermen",
+   "location": "The drowned temple",
+   "line": "a sea god's temple under the waves",
+   "signs": "nets, shell totems, wrecked boats, tide pools",
+   "lair": "a tide grotto with a coral shrine",
+   "lean": 1
+  },
+  {
+   "enemy": "Beasts",
+   "location": "The beast idol",
+   "line": "an animal-headed temple",
+   "signs": "dens, gnawed bones, claw-marked trees, tracks",
+   "lair": "the pack leader's great den",
+   "lean": 1
+  },
+  {
+   "enemy": "Dragons",
+   "location": "The dragon idol",
+   "line": "a temple to a golden dragon",
+   "signs": "scorched rock, kobold huts, glints of gold, huge claw marks",
+   "lair": "a roost on a heap of gold",
+   "lean": 1
+  },
+  {
+   "enemy": "Bandits",
+   "location": "The robbed crypt",
+   "line": "diggers in a royal crypt",
+   "signs": "lean-tos, loot piles, wanted posters, a cookfire",
+   "lair": "a hideout or smugglers' den",
+   "lean": 1
+  },
+  {
+   "enemy": "Unknown",
+   "location": "The empty chapel",
+   "line": "candles burning for no one",
+   "signs": "an empty camp, claw marks, mist, things half-seen",
+   "lair": "an empty place where something waited",
+   "lean": 1
+  }
+ ],
+ "Otherworld": [
+  {
+   "enemy": "Greenskins",
+   "location": "The mushroom wild",
+   "line": "a glowing toadstool forest seen in a trance",
+   "signs": "hide tents, skull totems, spiked logs, torn red banners",
+   "lair": "a war camp behind a spiked palisade",
+   "lean": 1
+  },
+  {
+   "enemy": "Vampires",
+   "location": "The red-moon ballroom",
+   "line": "an endless masquerade under a red moon",
+   "signs": "black banners, bats, coffins, blood-red candles",
+   "lair": "a castle: its gate, hall or throne room",
+   "lean": 2
+  },
+  {
+   "enemy": "Skeletons",
+   "location": "The grey shore",
+   "line": "the land of the dead by a black sea",
+   "signs": "bone piles, broken grave markers, rusted shields, green grave-light",
+   "lair": "a necromancer's barrow",
+   "lean": 2
+  },
+  {
+   "enemy": "Ghosts",
+   "location": "The Veil",
+   "line": "the grey between worlds, memories drifting like snow",
+   "signs": "cold mist, drifting lights, toppled candles, frost on stone",
+   "lair": "a haunted manor",
+   "lean": 3
+  },
+  {
+   "enemy": "Constructs",
+   "location": "The great clock",
+   "line": "a world of turning gears",
+   "signs": "brass gears, steam pipes, scorch marks, broken automatons",
+   "lair": "a clockwork foundry",
+   "lean": 1
+  },
+  {
+   "enemy": "Gargoyles",
+   "location": "The petrified realm",
+   "line": "a world turned to stone",
+   "signs": "cracked statues, empty plinths, stone rubble, carved wards",
+   "lair": "a statue-crowned tower",
+   "lean": 2
+  },
+  {
+   "enemy": "Spirits",
+   "location": "The spirit tree",
+   "line": "a realm beneath a vast glowing tree",
+   "signs": "glowing wisps, totem poles, offerings, antlers in the trees",
+   "lair": "a sacred grove and its shrine",
+   "lean": 3
+  },
+  {
+   "enemy": "Slimes",
+   "location": "The primordial sea",
+   "line": "a world of living goo under a green sky",
+   "signs": "dripping ooze, dissolved bones, glistening pools, acid-eaten wood",
+   "lair": "a dripping sinkhole",
+   "lean": 2
+  },
+  {
+   "enemy": "Demons",
+   "location": "The Abyss",
+   "line": "ledges over an endless burning drop",
+   "signs": "hellfire braziers, chains, charred ground, red sigils",
+   "lair": "a burning rift to below",
+   "lean": 3
+  },
+  {
+   "enemy": "Cultists",
+   "location": "The dreaming god",
+   "line": "a sky full of eyes and candles",
+   "signs": "candle rings, ritual circles, robed effigies, altars",
+   "lair": "a hidden ritual temple",
+   "lean": 2
+  },
+  {
+   "enemy": "Eldritch",
+   "location": "Beyond the stars",
+   "line": "a void of floating stones",
+   "signs": "tentacles from cracks, staring eyes, warped stone, violet glow",
+   "lair": "a drowned altar where the world is thin",
+   "lean": 3
+  },
+  {
+   "enemy": "Ensorcelled thralls",
+   "location": "The puppet stage",
+   "line": "a dream theatre on strings",
+   "signs": "deserted posts, empty armour, threads of dark light, a stranger's sigil",
+   "lair": "the puppet-master's hall",
+   "lean": 2
+  },
+  {
+   "enemy": "Soldiers",
+   "location": "The endless war",
+   "line": "a limbo battlefield",
+   "signs": "tents in rows, a palisade, company banners, weapon racks",
+   "lair": "a fort and its command tent",
+   "lean": 1
+  },
+  {
+   "enemy": "Tribesmen",
+   "location": "The ancestors' hunting grounds",
+   "line": "the great hunt of the spirit world",
+   "signs": "hide huts, bone fetishes, war drums, painted poles",
+   "lair": "the chieftain's longhall",
+   "lean": 1
+  },
+  {
+   "enemy": "Inquisitors",
+   "location": "The white heaven",
+   "line": "a realm of blinding light",
+   "signs": "pyres, gibbets, holy banners, burned books",
+   "lair": "a fortified chapter house with pyres",
+   "lean": 1
+  },
+  {
+   "enemy": "Insects",
+   "location": "The hive world",
+   "line": "wax towers and humming air",
+   "signs": "webs, egg sacs, husks, burrows",
+   "lair": "a hive mound",
+   "lean": 2
+  },
+  {
+   "enemy": "Plants",
+   "location": "The fey garden",
+   "line": "a garden that grows people",
+   "signs": "vines, giant blooms, spore clouds, thorn walls",
+   "lair": "a heart-tree in an overgrown garden",
+   "lean": 3
+  },
+  {
+   "enemy": "Mermen",
+   "location": "The deep",
+   "line": "an abyssal ocean lit by glowing fish",
+   "signs": "nets, shell totems, wrecked boats, tide pools",
+   "lair": "a tide grotto with a coral shrine",
+   "lean": 1
+  },
+  {
+   "enemy": "Beasts",
+   "location": "The primal wilds",
+   "line": "giant beasts under a huge sun",
+   "signs": "dens, gnawed bones, claw-marked trees, tracks",
+   "lair": "the pack leader's great den",
+   "lean": 2
+  },
+  {
+   "enemy": "Dragons",
+   "location": "The sky isles",
+   "line": "floating islands",
+   "signs": "scorched rock, kobold huts, glints of gold, huge claw marks",
+   "lair": "a roost on a heap of gold",
+   "lean": 1
+  },
+  {
+   "enemy": "Bandits",
+   "location": "The stolen market",
+   "line": "a fey market on a road that moves",
+   "signs": "lean-tos, loot piles, wanted posters, a cookfire",
+   "lair": "a hideout or smugglers' den",
+   "lean": 1
+  },
+  {
+   "enemy": "Unknown",
+   "location": "The blank",
+   "line": "a place that has not decided what it is yet",
+   "signs": "an empty camp, claw marks, mist, things half-seen",
+   "lair": "an empty place where something waited",
+   "lean": 1
+  }
+ ]
+}
