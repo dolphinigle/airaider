@@ -16,7 +16,7 @@
 
 - **Waiting on the designer:**
   - **The quest flow mock (E-0394; https://claude.ai/artifact/CVL9wYfSEs6jniZ5W3NH2E):** the ending (Claude's pick: the boss guards the hoard; or a treasure room), the lost prize's display, the roll's suspense.
-  - **The enemy sheet's third layout (E-0393, point 174; https://claude.ai/artifact/9eJs2uQVRtbbQRSDnpG5EA):** clean on all five, but the orc and drake corpses still read as asleep (proposal: a death cue on every corpse). Then the other 17 types and the game wiring.
+  - **The enemy sheet's third layout (E-0393, point 174; https://claude.ai/artifact/JcLbSb59hP9JWSN7VBBfod):** clean on all five, but the orc and drake corpses still read as asleep (proposal: a death cue on every corpse). Then the other 17 types and the game wiring.
   - **Done:** D-1111, the step waste (E-0392, audited; the 3-fight edge is 4-7% off, cause open).
 - **The designer's order (D-1103 point 164):**
   1. The designer's quest-difficulty playtest.
