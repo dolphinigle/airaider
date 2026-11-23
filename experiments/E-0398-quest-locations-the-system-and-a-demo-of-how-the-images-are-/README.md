@@ -176,9 +176,25 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
   - **the Gate and Wound specials;**
   - **a first sketch of injuries with values:** rarity, a penalty by rarity, the fee as the value, potions by rarity.
 
+### The prize list, version 11 (D-1103 points 213-214)
+
+- **The designer's rulings:**
+  - Claude's forced thing-or-person roles are dropped;
+  - the prize list is settled first, and the rest resumes after the compaction;
+  - D-0305's "no buff or debuff carries to a later fight" is replaced (point 214).
+- **The page now shows** the thirteen prizes (gold, loot box, the recruit, captive and material tickets, goods, and the seven items) under the 40% cap.
+
 ## Verdict
 
-Waiting for the designer's answers on version 10.
+Waiting for the designer on the prize list. Then, after the compaction, in order:
+
+1. two roles per prize;
+2. the hazard formula and shares;
+3. injuries with values;
+4. curio types, curios, room types;
+5. a pilot of 40 rooms.
+
+Claude's own image spend so far: $0.48 of the $2 cap.
 
 ## Next
 

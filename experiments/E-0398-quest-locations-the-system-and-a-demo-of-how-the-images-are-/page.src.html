@@ -86,7 +86,7 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
 
 <div class="wrap">
 <header>
-  <div class="eyebrow">Airaider · design · D-1103 points 182, 192, 199-212 · E-0398</div>
+  <div class="eyebrow">Airaider · design · D-1103 points 182, 192, 199-213 · E-0398</div>
   <h1>Quest Locations</h1>
   <p class="lede">Where a quest happens and what you watch while it plays. The system, version 10: the reward list first, every skill check's possible effects (points 208-212), then curios and rooms, on ten wide location types, a LOCATION for every pair with an enemy type, rooms walked through one by one, and how a quest's nodes (fights, checks, the treasure) map onto rooms. In the form of the enemy design (Foe Archetypes).</p>
   <div class="legend"><span class="tag dec">decided</span> the designer's ruling <span class="tag pro">Claude</span> Claude's proposal <span class="tag open">open</span> for the designer</div>
@@ -112,23 +112,27 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
     <li class="dec"><b>Two families:</b> the <b>prize</b> (one a quest: a pass takes it, a fail loses it) and the <b>hazards</b> (the rest). Edge, Rob, Separated, Ambush, Spoil and Shortcut are removed (points 209, 212). Ambush is out because an extra foe would need more AI calls, and a quest wants one.</li>
   </ul>
 
-  <h3>1 · The prize: every loot kind, two roles each <span class="tag pro">Claude's draft of point 212</span></h3>
+  <h3>1 · The prize list <span class="tag pro">for the designer to settle (point 213)</span></h3>
   <ul class="rules">
-    <li class="dec"><b>Items can be prizes,</b> and a check's prize is <b>at most 40% of the quest's reward budget</b>: a piece worth more is not eligible (point 212, noted in quests.md). So the prize is the quest's most valuable piece worth up to 40% of the budget, otherwise 30% of the budget in gold.</li>
-    <li class="dec"><b>Two roles per prize,</b> as the recruit has Rescue and Hire (point 212). Claude's pattern: one role is <b>a thing you take</b>, the other <b>a person you deal with</b>.</li>
+    <li class="dec"><b>Items can be prizes,</b> and a check's prize is <b>at most 40% of the quest's reward budget</b>: a piece worth more is not eligible (point 212, noted in quests.md). The prize is the quest's most valuable piece worth up to 40% of the budget, otherwise 30% of the budget in gold (point 154).</li>
+    <li class="dec"><b>Two roles per prize, named later</b> (points 212-213). There is no fixed thing-or-person split; the roles come after the compaction.</li>
   </ul>
-  <div class="scroll"><table><thead><tr><th>Prize</th><th>What it is</th><th>Role 1: a thing you take</th><th>Role 2: a person you deal with</th></tr></thead><tbody>
-    <tr><td><b>Gold</b></td><td>coin; also the fallback prize</td><td><b>Stash</b>: a hidden or locked store of coin (a strongbox, a buried cache, a collection box)</td><td><b>Purse</b>: someone pays out (a toll's takings, a contest's purse, a bounty)</td></tr>
-    <tr><td><b>Loot box</b></td><td>opened at once, its contents hidden</td><td><b>Chest</b>: a locked or sunken chest</td><td><b>Remains</b>: a fallen adventurer's pack, taken off the dead (a body, not a person to talk to; Claude's stretch)</td></tr>
-    <tr><td><b>Recruit</b></td><td>a new merc joins</td><td><b>Rescue</b>: someone held or in need, freed or saved</td><td><b>Hire</b>: a fighter won over</td></tr>
-    <tr><td><b>Captive</b></td><td>a thrall for the base</td><td><b>Capture</b>: a foe run down (a fleeing scout, a wounded straggler)</td><td><b>Claim</b>: a prisoner someone else holds, bargained or bullied away (a slaver, a jailer)</td></tr>
-    <tr><td><b>Material</b></td><td>a Material for crafting</td><td><b>Vault</b>: a sealed vault, tomb or reliquary</td><td><b>Dealer</b>: a relic trader</td></tr>
-    <tr><td><b>Goods</b></td><td>a stack of one good</td><td><b>Stores</b>: a stockpile, cargo, a storeroom</td><td><b>Merchant</b>: a trader's wagon, a market deal</td></tr>
-    <tr><td><b>Raise · Add skill · Skill XP</b></td><td>a merc learns: a skill level, a new skill, skill experience</td><td><b>Writings</b>: books, tablets, rune stones</td><td><b>Mentor</b>: a master who teaches</td></tr>
-    <tr><td><b>Heal</b> (the item)</td><td>a potion that heals an injury</td><td><b>Remedy</b>: an apothecary's cabinet, rare herbs</td><td><b>Healer</b>: a hermit, a field surgeon</td></tr>
-    <tr><td><b>Attribute trade · Reroll attack · Annul</b></td><td>a merc changes: +1 to one attribute and −1 to another; an attack redone (a new move, mods and name); a random starred skill removed</td><td><b>Shrine</b>: an altar, a sacred tree, a holy relic</td><td><b>Mystic</b>: a witch, an oracle, a hedge priest</td></tr>
+  <div class="scroll"><table><thead><tr><th>Prize</th><th>What it gives</th><th>Where it comes from in v5</th></tr></thead><tbody>
+    <tr><td><b>Gold</b></td><td>coin; the fallback prize, 30% of the budget</td><td>every quest</td></tr>
+    <tr><td><b>Loot box</b></td><td>opened at once; a loot pull on its worth, hidden until it opens (D-1099)</td><td>the loot pull</td></tr>
+    <tr><td><b>Recruit ticket</b></td><td>a new merc joins</td><td>the loot pull (a ticket)</td></tr>
+    <tr><td><b>Captive ticket</b></td><td>a thrall for the base</td><td>the loot pull (a ticket)</td></tr>
+    <tr><td><b>Material ticket</b></td><td>a Material for crafting</td><td>the loot pull (a ticket)</td></tr>
+    <tr><td><b>Goods</b></td><td>a stack of one good</td><td>the loot pull</td></tr>
+    <tr><td><b>Raise</b></td><td>+½★ to a skill (or a volatile ±½★)</td><td>the loot pull (an item)</td></tr>
+    <tr><td><b>Add skill</b></td><td>a new skill, a new combat class, or a swap</td><td>the loot pull (an item)</td></tr>
+    <tr><td><b>Skill XP</b></td><td>XP into a skill</td><td>the loot pull (an item)</td></tr>
+    <tr><td><b>Heal</b></td><td>heals one injury (Rare) or all of one unit's (Epic)</td><td>the loot pull (an item)</td></tr>
+    <tr><td><b>Attribute trade</b></td><td>+1 to one attribute, −1 to another</td><td>the loot pull (an item)</td></tr>
+    <tr><td><b>Reroll attack</b></td><td>an attack redone: a new move, mods and name</td><td>the loot pull (an item)</td></tr>
+    <tr><td><b>Annul</b></td><td>removes a random starred skill</td><td>the loot pull (an item)</td></tr>
   </tbody></table></div>
-  <p class="note">That gives eighteen prize roles. The designer's earlier six fit in: Wealth splits into Stash and Purse (gold) and Chest (box); Rescue, Hire, Capture, Supplies (Stores and Merchant) and Material (Vault and Dealer) stand. The Remains role is the weakest; the loot box could take Purse or Stash's sources instead.</p>
+  <p class="note">Thirteen prizes. Any of them can be the check's prize when its value fits under 40% of the budget. Questions for the designer: is any prize missing (a Prestige box, a relic), and should any be kept out of checks?</p>
 
   <h3>2 · The hazards: a share of a fight's budget <span class="tag dec">point 212</span></h3>
   <ul class="rules">
@@ -460,10 +464,8 @@ room:   the village  the market street  the tavern    └──── the lair: 
 <section id="ask">
   <div class="sec-head"><div class="eyebrow">10</div><h2>For the designer</h2></div>
   <div class="q"><ol>
-    <li><b>The prize roles:</b> eighteen, two per prize (section 1). Any role to rename, swap or cut? Remains (the loot box's second role) is the weakest.</li>
-    <li><b>The hazard formula:</b> a bane costs what <i>s</i> more budget would; a boon raises its fight by <i>s</i> and a pass gives it back. Right?</li>
-    <li><b>The share by difficulty:</b> medium 0.2-0.3, hard 0.3-0.4, nightmare 0.4-0.5 as placeholders for the balancer?</li>
-    <li><b>Injuries with values:</b> is the sketch in section 4 the right direction to talk through?</li>
+    <li><b>The prize list (now):</b> the thirteen in section 1. Any missing, or any to keep out of checks?</li>
+    <li><b>After the compaction:</b> two roles per prize; the hazard formula and shares; injuries with values; then curio types, curios and room types.</li>
   </ol></div>
   <p class="note">After your answers: the pilot, 40 rooms with their light points and particles, on a gallery with the walk. Then step 2, the curios.</p>
 </section>
