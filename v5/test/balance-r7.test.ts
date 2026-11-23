@@ -35,7 +35,7 @@ describe('E-0039 r7: the board level follows the squad\'s strength', () => {
 });
 
 describe('E-0039 r7: checks', () => {
-  const s = played(3, 30);
+  const s = played(4, 30); // D-1109 moved the auto-played roster: a seed whose week-30 roster answers several skills
   const qs: Quest[] = Array.from({ length: 30 }, (_, i) => { const x = clone(s); x.rng = newGame({ seed: 700 + i }).rng; return makeBoard(x); }).flat();
   const checks = qs.flatMap(q => q.nodes.flatMap(n => (n.kind === 'check' ? [{ q, n }] : [])));
 
@@ -56,7 +56,7 @@ describe('E-0039 r7: checks', () => {
 });
 
 describe('E-0039 r7: even-threat battle mods and the Regenerating stall', () => {
-  const s = played(2, 20);
+  const s = played(1, 20); // D-1109: seed 2's company runs dry of Drink by week 15; seed 1 stands
   const q0 = s.quest.board[1]!;
 
   it('R99 (E-0387 section 5): a counter mod sits outside the budget: it leaves the foes as dealt', () => {
