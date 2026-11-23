@@ -168,6 +168,7 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
     'A labelled grid is drawn over the image: lines every tenth of the width and height, numbered 0 to 10 from the left and from the top. Use it to place things.',
     'List every place in the image that is a clear source of one of these effects (only what is really drawn there; many images have none, and then the list is empty):',
     ...Object.entries(TYPES).map(([k, t]) => `- ${k}: ${t.sources} (${t.effect})`),
+    'A living person or creature in the image always gets a slight breath source at the mouth or nose (point 238); one asleep also gets sleep at the head.',
     'For each source give: type (one of the names above), x and y (its centre) and w and h (its size), all as fractions of the image\'s width and height between 0 and 1 (5 on the grid is 0.5), and color: the colour its light or particles should have, as a hex code. A point source (a torch, a lantern) is small: its box covers only the flame or the lit part. An area source (fireflies over reeds, mist in a gully, leaves under a canopy) covers that area. One source per torch or lantern, at most 12 sources.',
     'Answer with only JSON, no other text: {"sources":[{"type":"flame","x":0.42,"y":0.31,"w":0.02,"h":0.03,"color":"#ffb35c"}]}',
   ].join('\n');

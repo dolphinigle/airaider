@@ -278,6 +278,8 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 
 237. **A captive's opened state shows the person tied up; the sleeping guard breathes; the hidden archer is gone.** On E-0398 version 29, the designer, verbatim: "for captive, e.g, the bandit, the \"opened\" should be the bandit tied up. similar for most captives i think." Then, verbatim: "for sleeping guard, also add particle effect i think for the \"sleeping\" or \"breathing\"" and "the archer hidden thing doesnt work, looks terrible." and "probably just remove / change it". So: (1) a captive curio's opened state shows the same person taken, tied up (the guard: awake, bound hand and foot, gagged, glaring); in the brief; (2) two particle types join the list, sleep (Z letters rising from a sleeper's head) and breath (a slow puff), and Haiku placed them on the guard's head and mouth; (3) the hidden archer's blind is replaced by a jaw-trap (open in the leaves, then snapped shut on a stick).
 
+238. **Human curios breathe.** On E-0398 version 30, the designer, verbatim: "in general for human curios, you want slight particles, e.g., breathign from their mouth etc". So the read's prompt (particles.js) now gives every living person or creature in an image a slight breath source at the mouth or nose, and sleep at the head when asleep; the slice's prisoner, quitting bandit and bound guard were re-read and breathe.
+
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
 Problem now: a foe is a name on its family's one sprite, every foe in a fight alike, the battle mods quest-wide and invisible; an attack has up to 5 mods, most +10% and unfelt, emoji icons; a normal fight about 14 s of fight time, about 21 s watched at 1x (a held beat on every hit).
