@@ -55,20 +55,25 @@ def stepped(HP, mercs, Y, dps, cds, R):
 # mercs' uses on their fixed grid; ticks; mercs act first in a tick), not the uniform-phase guesses: with the mercs and most foes on the
 # same 2 s cooldown the phases lock (a foe's first hit always lands before the mercs' first use).
 O_M = first_tick(C * OP); OFF_M = O_M - C / 2      # the mercs' first use and its offset from half a cooldown
-def _taus(cd, n=600): return [first_tick(cd * OP * (i + 0.5) / n) for i in range(n)]
+def _taus(cd, n=600): return [cd * OP * (i + 0.5) / n for i in range(n)]   # unrounded: the sim keeps fo.next += cd off the tick grid
+def _act(tau, k, cd): return first_tick(tau + k * cd)                        # each act at the first tick at or after it (audit fix)
 def foe_lead(cd):
     """A foe's damage over its life = d x (its life + lead): its hits before it dies at a merc use, less the paper's d x t."""
     ts = [O_M + C * j for j in range(4, 16)]
-    return st.mean(cd * sum(1 for k in range(200) if tau + k * cd < t - 1e-9) - t for tau in _taus(cd) for t in ts)
+    return st.mean(cd * sum(1 for k in range(200) if _act(tau, k, cd) < t - 1e-9) - t for tau in _taus(cd) for t in ts)
 def merc_fall_waste(cd):
     """A merc felled by a foe of cooldown cd has delivered Y x (t_f - OFF_M - this): its uses up to the fall (it acts first in a tick)."""
     out = []
     for tau in _taus(cd):
         for k in range(8, 20):
-            tf = tau + k * cd; out.append((tf - OFF_M) - C * sum(1 for j in range(200) if O_M + C * j <= tf + 1e-9))
+            tf = _act(tau, k, cd); out.append((tf - OFF_M) - C * sum(1 for j in range(200) if O_M + C * j <= tf + 1e-9))
     return st.mean(out)
-LEAD = {cd: foe_lead(cd) for cd in (C * QUICK, C, C * SLOW)}
-MFW = {cd: merc_fall_waste(cd) for cd in (C * QUICK, C, C * SLOW)}
+from functools import lru_cache
+LEAD_ = lru_cache(None)(foe_lead); MFW_ = lru_cache(None)(merc_fall_waste)
+class _K(dict):
+    def __init__(self, f): self.f = f
+    def __getitem__(self, cd): return self.f(round(cd, 6))
+LEAD, MFW = _K(LEAD_), _K(MFW_)
 
 def correct(HP, dps, cds, n, Y, X, hs, last):
     """The derived correction (R89 with hits in steps): each side's damage over a life is its continuous damage shifted by its phase
@@ -130,7 +135,7 @@ def quest(diff, lv, nf, N, seed):
     return rows
 
 if __name__ == "__main__":
-    print("phase constants (s): mercs' first use", round(O_M, 3), "offset", round(OFF_M, 3), "| foe lead by cd", {k: round(v, 3) for k, v in LEAD.items()}, "| merc fall waste by the killer's cd", {k: round(v, 3) for k, v in MFW.items()})
+    print("phase constants (s): mercs' first use", round(O_M, 3), "offset", round(OFF_M, 3), "| foe lead by cd", {cd: round(LEAD[cd], 3) for cd in (1.0, 2.0, 4.0, 2 * 0.917)}, "| merc fall waste by the killer's cd", {cd: round(MFW[cd], 3) for cd in (1.0, 2.0, 4.0, 2 * 0.917)})
     rows = []
     for seed in range(1, 301):
         for s in SHAPES: rows += quest(*s, seed)

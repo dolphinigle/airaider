@@ -45,7 +45,8 @@ is fitted (`fight/steps.ts`, a port of E-0392 `steps.py` `correct`).
     overkill moved into the state, g = 1 ÷ (1 − n ((n − 1) w ÷ 2 − l) ÷ (S × X)), with S = Σ (n − j + 1) hⱼ.
   - The edge's (n − j + 1) weights carry what a flat damage count misses: a hit that fells the front merc early costs its damage for the
     rest of the fight.
-- **The phase constants** (s), at the sim's dt 0.1, opening 2/3 and the 2 s Attack:
+- **The phase constants** (s), at the sim's dt 0.1, opening 2/3 and the 2 s Attack. Each foe's own cooldown is used; off the tick grid
+  it has its own, e.g. Quick's 1.834 s: lead 0.19, fall waste −0.05.
 
   | Constant | at a 1 s cooldown | at 2 s | at 4 s |
   |---|---|---|---|
@@ -62,8 +63,24 @@ No tunable moved: `edgeMargin` 0.85, `fightShare` 15%, the 2 s cooldown, the ope
 - Normal fights deal 0.99 of their share, against 1.18 as built. They last 9.75 s mean: they end on the 2 s grid, at 9.4 or 11.4.
 - At `edgeMargin` 0.85 the balanced squad wins 97-99% with 1.7-2.0 downs, against the continuous paper's 100% with 1.94-2.00. As built it
   won 31-69% with 1.3-2.7 downs.
-- **The residual (Claude's, not modelled):** at the bare edge, 2-fight quests sit at 45-47% against the paper's 52%. 3-fight quests sit
-  at 69-74%, because their worn front merc can fall before its second use. That is about ±3% of foe damage.
+- **The residual:** at the bare edge, 2-fight quests sit at 45-47% against the paper's 52%, centred (median 0.994 of the foes'
+  damage). 3-fight quests sit at 69-74%, and the audit below finds the 3-fight edge 4-7% off, its sign following the line's shape.
+
+**The fresh audit (Opus, zero context):**
+- Confirmed: the port, the 1/2/4 s constants (recomputed by hand), the algebra for g, and that nothing numeric is fitted.
+- Its corrections:
+  - **Off-grid cooldowns, fixed:** the sim fires each act at the first tick after an unrounded timer, so Quick's 1.834 s and Fast's cooldowns have their own constants. For example the lead is 0.19 s, not 0.23.
+  - **The 3-fight edge is off by 4-7%, and its sign follows the line's shape.** This experiment's lines lean to the mercs (mean 1.04-1.07); the audit's equal-damage lines lean to the foes (0.96). The cause is not found; the "early front fall" story is unverified.
+  - **Normal fights:** 0.99 of the share and 9.75 s mean, because the volley count is pinned (T is a multiple of the 2 s cooldown, and the roll is only ±5%). The uniform phase behind the mercs' ½-cooldown offset does not hold.
+- **Known approximations:**
+  - The foes' lead at a fall instant is about 0.31 s at 2 s, not the 0.55 at a death.
+  - w and the fall waste average over all foes, the dead ones included.
+  - The fall waste comes off the back foes.
+  - D ignores the roll and the leeway (≤ 1% in g).
+  - The squad size N stands for the mercs alive.
+  - The merc side assumes the balanced squad on the 2 s Attack.
+  - Keen, Ethereal, Ironclad, Ambush, Smelling salts and Frenzied are not modelled.
+- **The method, flagged:** the model's structure was corrected three times against the stepped paper check: Z − 1 kills, the edge's weighting, the phase lock. Each was a derivation fix, but each was found with that check's seed runs.
 
 **The confirming run (report only):** E-0390's quests on the corrected generator. Easy wins 12/12 (was 7/12), medium 12/12 (9/12), hard
 with the counter packed 12/12 (11/12), and nightmare packed 10/12 (6/12). Downs run 0.4-1.75 a quest. With the counters missing, hard

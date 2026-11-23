@@ -20,7 +20,7 @@ for shape in (("medium",11,2,3),("nightmare",21,3,3)):
         # fresh squad at the last fight's start state from edge.state (as the table assumes)
         h=EDGE.state(N,nf,paper.SHARE); mercs=[x*X for x in h]+[0]*(N-len(h))
         kl=EDGE.last(N,Z,nf,paper.SHARE); dps=paper.derive(F,N,T,B,X,kl); HP=[x["HP"] for x in F]; cds=[foe_cd(x["arch"],R) for x in F]
-        hp,dd=correct(HP,dps,cds,len(h),Y,True) if nf_fixed else (HP,dps)
+        hp,dd=correct(HP,dps,cds,len(h),Y,X,h,True) if nf_fixed else (HP,dps)
         st0=R.getstate()
         def wins(m):
             R.setstate(st0); return stepped(hp,mercs,Y,[d*m for d in dd],cds,R)[3]

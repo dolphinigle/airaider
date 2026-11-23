@@ -13,8 +13,10 @@ const tick = (x: number): number => Math.ceil(x / P.fight.dt - 1e-9) * P.fight.d
 /** The mercs' first use and its offset from half a cooldown (their late start against the paper's continuous damage). */
 const mercFirst = (): number => tick(P.foes.cooldown * P.fight.opening);
 export const mercOffset = (): number => mercFirst() - P.foes.cooldown / 2;
-/** A foe's first act, rounded up to a tick, at n even points of its draw. */
-const taus = (cd: number, n = 600): number[] => Array.from({ length: n }, (_, i) => tick(cd * P.fight.opening * (i + 0.5) / n));
+/** A foe's first timer (unrounded: the sim keeps `fo.next += cd` off the tick grid and fires each act at the first tick at or after it), at n even points of its draw. */
+const taus = (cd: number, n = 600): number[] => Array.from({ length: n }, (_, i) => cd * P.fight.opening * (i + 0.5) / n);
+/** The foe's k-th act: the first tick at or after tau + k × cd (E-0392 audit: exact for cooldowns off the 0.1 s grid, Quick's 1.834 s, Fast's). */
+const act = (tau: number, k: number, cd: number): number => tick(tau + k * cd);
 const mean = (xs: number[]): number => xs.reduce((a, x) => a + x, 0) / xs.length;
 
 const LEAD = new Map<number, number>(), FALL = new Map<number, number>();
@@ -25,7 +27,8 @@ export function foeLead(cd: number): number {
   const c = P.foes.cooldown, o = mercFirst(), xs: number[] = [];
   for (const tau of taus(cd)) for (let j = 4; j < 16; j++) {
     const t = o + c * j;
-    xs.push(cd * Math.max(0, Math.ceil((t - 1e-9 - tau) / cd)) - t); // the hits at tau + k × cd strictly before t
+    let k = 0; while (act(tau, k, cd) < t - 1e-9) k++; // its acts strictly before t (the mercs act first in a tick)
+    xs.push(cd * k - t);
   }
   const v = mean(xs); LEAD.set(key, v); return v;
 }
@@ -35,7 +38,7 @@ export function mercFallWaste(cd: number): number {
   if (hit !== undefined) return hit;
   const c = P.foes.cooldown, o = mercFirst(), off = mercOffset(), xs: number[] = [];
   for (const tau of taus(cd)) for (let k = 8; k < 20; k++) {
-    const tf = tau + k * cd;
+    const tf = act(tau, k, cd);
     xs.push(tf - off - c * Math.max(0, Math.floor((tf + 1e-9 - o) / c) + 1));
   }
   const v = mean(xs); FALL.set(key, v); return v;

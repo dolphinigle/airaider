@@ -1,4 +1,4 @@
-phase constants (s): mercs' first use 1.4 offset 0.4 | foe lead by cd {1.0: 0.05, 2.0: 0.55, 4.0: 0.577} | merc fall waste by the killer's cd {1.0: -0.065, 2.0: 0.268, 4.0: -0.041}
+phase constants (s): mercs' first use 1.4 offset 0.4 | foe lead by cd {1.0: 0.05, 2.0: 0.55, 4.0: 0.577, 1.834: 0.186} | merc fall waste by the killer's cd {1.0: -0.065, 2.0: 0.268, 4.0: -0.041, 1.834: -0.05}
 edgeMargin on the last fight: 1.0
 normal fights (they should last T and deal the share s = 15%):
   cont : length 10.00 s (T 10)  length/T 1.000  dealt / s 1.000   n 1800

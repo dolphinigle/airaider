@@ -5,7 +5,7 @@ date: 2026-11-23
 status: done
 type: sim
 question: E-0390's real sim runs normal fights at 11.4 s against the paper's 10 and loses ground at every difficulty; which line of the paper is wrong, and what is its derived correction?
-verdict: "R89's kill time read damage as continuous while the sim lands it a hit every 2 s; the generator now takes the steps' expected waste out (overkill, both sides' phase, the falls; D-1111): on paper the share is back to 0.99 and the edge within about 3%, and the real sim wins every easy, medium and packed hard quest and 10/12 packed nightmares, no tunable moved"
+verdict: "R89's kill time read damage as continuous while the sim lands it a hit every 2 s; the generator now takes the steps' expected waste out (overkill, both sides' phase, the falls; D-1111): on paper the share is back to 0.99 and the 2-fight edge centred (3-fight 4-7% off, cause open), and the real sim wins every easy, medium and packed hard quest and 10/12 packed nightmares, no tunable moved"
 decisions: [D-1111]
 commit:
 ---
@@ -55,7 +55,23 @@ What would change our minds: if the paper's step model does not reproduce E-0390
 | stepped, as built | 1.180 | 11.26 s | 67 / 69 / 51 / 60 / 31 / 32% | 0.33 / 1.31 / 2.48 / 2.38 / 2.69 / 2.68 |
 | stepped, corrected | 0.989 | 9.75 s | 99 / 99 / 98 / 98 / 98 / 97% | 0.01 / 0.93 / 1.70 / 1.78 / 1.94 / 1.97 |
 
-The shapes, in order: easy Lv 1 (1 merc), easy Lv 6 (2 mercs), medium, hard 2 fights, hard 3 fights, nightmare. The corrected length sits under 10 s because fights end on the 2 s grid (9.4 or 11.4). At the bare edge the corrected last fight wins 45-47% of 2-fight quests (paper 52%) and 69-74% of 3-fight quests. **The residual is Claude's, not modelled:** a 3-fight quest's front merc enters at 40% HP and can fall before its second use, which the steady-state fall waste misses. That is about ±3% of foe damage.
+The shapes, in order: easy Lv 1 (1 merc), easy Lv 6 (2 mercs), medium, hard 2 fights, hard 3 fights, nightmare. At the bare edge the corrected last fight wins 45-47% of 2-fight quests (paper 52%) and 69-74% of 3-fight quests.
+
+**The fresh audit (Opus, zero context):**
+- Confirmed: the port, the 1/2/4 s constants (recomputed by hand), the algebra for g, and that nothing numeric is fitted.
+- Its corrections:
+  - **Off-grid cooldowns, fixed:** the sim fires each act at the first tick after an unrounded timer, so Quick's 1.834 s and Fast's cooldowns have their own constants. For example the lead is 0.19 s, not 0.23.
+  - **The 3-fight edge is off by 4-7%, and its sign follows the line's shape.** This experiment's lines lean to the mercs (mean 1.04-1.07); the audit's equal-damage lines lean to the foes (0.96). The cause is not found; the "early front fall" story is unverified.
+  - **Normal fights:** 0.99 of the share and 9.75 s mean, because the volley count is pinned (T is a multiple of the 2 s cooldown, and the roll is only ±5%). The uniform phase behind the mercs' ½-cooldown offset does not hold.
+- **Known approximations:**
+  - The foes' lead at a fall instant is about 0.31 s at 2 s, not the 0.55 at a death.
+  - w and the fall waste average over all foes, the dead ones included.
+  - The fall waste comes off the back foes.
+  - D ignores the roll and the leeway (≤ 1% in g).
+  - The squad size N stands for the mercs alive.
+  - The merc side assumes the balanced squad on the 2 s Attack.
+  - Keen, Ethereal, Ironclad, Ambush, Smelling salts and Frenzied are not modelled.
+- **The method, flagged:** the model's structure was corrected three times against the stepped paper check: Z − 1 kills, the edge's weighting, the phase lock. Each was a derivation fix, but each was found with that check's seed runs.
 
 **4. The confirming run (the real sim, report only).** E-0390's quests on the corrected generator:
 
@@ -68,14 +84,14 @@ The shapes, in order: easy Lv 1 (1 merc), easy Lv 6 (2 mercs), medium, hard 2 fi
 | nightmare, counters packed | 10/12 | 1.75 | 24% | 11.4 s (7.4-23.4) | 6/12 | 8/12 |
 | nightmare, counters missing | 0/12 | 3.50 | 0% | 35.5 s | 0/12 | 0/12 |
 
-Easy's old losses (E-0387: "big hits in a short two-merc fight") were this same step waste.
+Easy's old losses (E-0387: "big hits in a short two-merc fight") were this same step waste. The run predates the audit's off-grid cooldown fix, which moves only foes with the Quick mod or a Fast star (a lead about 0.05 s smaller). It is not rerun: one confirming run.
 
 ## Verdict
 
-**The paper's damage was continuous where the sim's comes in steps** (R89's kill time). The generator now takes the steps' expected waste out of the dealt line (D-1111, `fight/steps.ts`): the overkill, both sides' opening phase, and at the wipe edge the falls. The phase constants are exact expectations over the sim's timing, and nothing is fitted or tuned. On paper the stepped line plays the continuous one: share 0.99, edge within about ±3%. In the real sim the balanced squad wins every easy, medium and packed hard quest and 10 of 12 packed nightmares, at 0.4-1.75 downs. No tunable moved.
+**The paper's damage was continuous where the sim's comes in steps** (R89's kill time). The generator now takes the steps' expected waste out of the dealt line (D-1111, `fight/steps.ts`): the overkill, both sides' opening phase, and at the wipe edge the falls. The phase constants are exact expectations over the sim's timing, and nothing is fitted or tuned. On paper: share 0.99; the 2-fight edge is centred, while the 3-fight edge is 4-7% off with a shape-dependent sign and no cause found (the audit). In the real sim the balanced squad wins every easy, medium and packed hard quest and 10 of 12 packed nightmares, at 0.4-1.75 downs. No tunable moved.
 
 ## Next
 
 - **Nightmare packed, 2 losses:** losses there have been the Ironclad / Undying shapes since E-0387, still not on paper.
-- **The 3-fight edge residual:** the early front fall. Model it only if the playtest shows 3-fight quests too easy.
+- **The 3-fight edge residual (4-7%, sign by line shape, cause open):** look into it only if the playtest shows 3-fight quests off. The audit's leads: the lead at fall instants, and where the fall waste comes off.
 - **`edgeMargin` 0.85 sits on a band boundary:** on the continuous paper the balanced squad has 1.94-2.00 downs at 0.85, the edge between 1 and 2 injuries (E-0387's "1 down from × 1.17-1.18"). That is the designer's open point 5.
