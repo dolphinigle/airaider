@@ -31,4 +31,42 @@ This builds on two earlier experiments:
 
 ## Result
 
+**The anchor trial (Claude reading coordinates off a gridded frame).**
+- **The set:** 10 frames: Brann's wind-up and attack (a sword), Lyse's wind-up and attack (a bow), Mira's wind-up and attack (a holy staff), a fire mage's attack, a dual-wield orc's attack, and the third-layout Greenskins' wind-up and attack (an axe).
+- **The method:** each frame gets a labelled 64 px grid. Claude reads the grip and the tip, or the shot or cast origin.
+- **The check:** the points are drawn back on the frames (scratch `overlay.png`). All 10 land on the right spot: blade tips, the bow hand, the arrow tip, the staff head, the fire nozzle, the axe head.
+- **The output:** the per-frame "settings" are a grip and a tip for a swing frame, an origin for a shot or a cast, kept in `anchors.json` in frame pixels.
+- **Not tested:** a cheaper model (Haiku or Sonnet over the API).
+
+**The painted-in effects.**
+- **What the frames carry:** most attack frames already have an effect drawn in, in a random colour (E-0389 saw this too): Brann's pink swoosh, Lyse's pink arrow trail, Mira's pink and gold rings, the fire mage's whole fire wave, the orc's orange swoosh. Over code effects they double up or clash (Brann's pink swoosh on a Fire sword; Mira's rings swamp the beam).
+- **Stripping them by colour half-works.** Brann's swoosh came off; Lyse's arrow lost its shaft with the trail (cut past the bow instead, since the arrow is a code projectile). Mira's rings and the fire wave cannot be keyed out.
+- **The fix belongs in the sheet prompt:** attack frames drawn with no effects, the effects drawn in code.
+
+**The effects lab** (`lab.html`, built by `build-lab.py`; checked in headless Chrome at ¼ speed with the anchors shown, no console errors). Effects drawn in code from the anchors:
+- a blade that lights along grip → tip at the wind-up and sheds embers;
+- a swing smear swept from the wind-up blade to the attack blade, taken after the lunge and the short way round;
+- an arrow fired from the bow's origin with a trail;
+- light gathering at a staff head, then a beam;
+- a ward bubble;
+- a fire burst with the target left burning;
+- falling chevrons, the kneeling injured frame and a pill for Weakened;
+- a foe's mirrored anchors for its chop;
+- a reward check with needle ticks, a pass chime and coins;
+- footsteps with dust puffs.
+
+Each effect has a synthesized stand-in sound.
+
+**The research** (`research.md`, about 25 games and tools, sourced):
+- **How games attach effects:** an event on the pose (when), a named point on the frame (where), and one shared effect per move kind (what).
+- **No GPT sound:** OpenAI's audio is speech only. ElevenLabs Sound Effects allows commercial game use; the Sonniss GDC bundles and Kenney CC0 are free. About 60 sounds, 150-200 files with variants.
+- **The points:** a cheap vision model plus code checks, with a fallback to an aura. About $0.30 with Haiku for ~2,400 action frames.
+- **Rejected for the points:** gpt-image finding them (it drifts 30-80 px), pose estimation, Spine skeletons.
+- **gpt-image's job** is the shared effect library, about $1-2.
+- **Weather:** the sky as its own layer (8 × 5 = 40 skies), the land painted in plain light, the rest done in code; only lying snow needs extra strips.
+
+**Artifact:** https://claude.ai/artifact/JuQ8YnQjRfjeUWfyP55KMV, with the proposal and three questions under the lab.
+
 ## Verdict
+
+Waiting on the designer's three questions: attack frames drawn with no painted effects (Claude's pick), ElevenLabs plus free libraries for sound, and weather once per quest.

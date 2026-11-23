@@ -1,0 +1,84 @@
+<div class="grid2">
+  <div class="panel">
+    <div class="eyebrow">How games do it</div>
+    <h3>When, where, what: an event, a point, a shared effect</h3>
+    <p>Spine, Aseprite, Unity, Godot and fighting-game frame data all split it the same way (research.md, section A):</p>
+    <ul>
+      <li><b>When:</b> an event on the pose ("on the attack frame, play the impact"). Every unit has the same poses, so for us this is <b>one global table</b>, written once.</li>
+      <li><b>What:</b> one shared effect per move kind and element (slash, shot, cast, beam, status × Fire, Frost, Spirit…). Ours comes straight from the ability's row in the data: no AI involved.</li>
+      <li><b>Where:</b> a named point on the frame. We need at most three, and only on the wind-up and attack frames: <code>grip</code> and <code>tip</code> for a weapon, <code>origin</code> for a shot or cast. Slay the Spire puts every impact on the target's centre, which needs no point at all.</li>
+    </ul>
+    <p class="pick">So each sprite's "settings" are a few points per action frame (this page's <code>anchors.json</code>). Everything else is shared.</p>
+  </div>
+  <div class="panel">
+    <div class="eyebrow">Where the points come from</div>
+    <h3>A cheap vision model gives them; code checks them</h3>
+    <ul>
+      <li><b>Tried here:</b> Claude read the points off a gridded frame. 10 of 10 landed right (turn on Show anchors).</li>
+      <li><b>Recommended:</b>
+        <ul>
+          <li>Haiku or Sonnet reads each action frame.</li>
+          <li>Code checks each point: it sits on the silhouette, the tip is farther from the body than the grip, and the weapon is the same length in the wind-up and the attack.</li>
+          <li>A frame that fails falls back to a body aura and a hit at the target's centre, never a hand fix.</li>
+        </ul>
+        About 2,400 action frames cost about <b>$0.30 with Haiku, $6 with Sonnet</b>. A 50-frame trial comparing them comes first.</li>
+      <li><b>Not:</b>
+        <ul>
+          <li>gpt-image finding the points or drawing markers: a second draw drifts 30-80 px, and markers spoil the art.</li>
+          <li>Pose estimation: wrists are its weakest joint on illustrations.</li>
+          <li>A Spine skeleton: it is made for layered art, not flat frames.</li>
+        </ul></li>
+      <li><b>gpt-image's job</b> is the shared effect library: flames, sparks, slash textures and magic circles on magenta, about 40-50 3×3 sheets for <b>$1-2</b>.</li>
+    </ul>
+  </div>
+  <div class="panel">
+    <div class="eyebrow">The catch found here</div>
+    <h3>The attack frames already have effects painted in</h3>
+    <p>Brann's pink swoosh, Mira's rings, the fire mage's whole wave, the orc's orange arc. Each is in a random colour, so it fights the element's code effect (a pink trail on a fire sword), and it can't be cleanly removed afterwards. Mira's rings and the fire wave can't be keyed out; Lyse's arrow lost its shaft. Flip <b>Attack frames</b> to see both.</p>
+    <p class="pick">My pick: attack frames are drawn with no effects (one line in the sheet prompt), and every effect is drawn in code by element. The foe sheets are still to come (point 180), so they can start clean; the merc sheets would need their wind-up and attack frames redrawn.</p>
+  </div>
+  <div class="panel">
+    <div class="eyebrow">Sound</div>
+    <h3>GPT can't; ElevenLabs and libraries can</h3>
+    <ul>
+      <li><b>OpenAI's audio is speech only.</b> Sora 2, which made video with sound, shut down in September.</li>
+      <li><b>ElevenLabs Sound Effects:</b> made to order, games named in its commercial terms, loops, WAV. About <b>$22</b> for a month of the Creator plan covers the set.</li>
+      <li><b>Free libraries:</b> the Sonniss GDC bundles (commercial use, no credit needed) and Kenney's CC0 packs. AudioGen and Woosh are non-commercial only.</li>
+      <li><b>The set:</b> about 60 distinct sounds, 150-200 files with their variants. Small changes in pitch (±5-10%) and volume (±2-3 dB), and taking turns between variants, stop repetition. Each hit layers a whoosh, an impact and an element sweetener. This page does that with synthesized stand-ins.</li>
+    </ul>
+  </div>
+  <div class="panel">
+    <div class="eyebrow">Weather (point 190)</div>
+    <h3>Yes: ask for the sky on its own, and the land in plain light</h3>
+    <ul>
+      <li><b>The sky is a separate layer:</b> 8 location archetypes × 5 states (clear, overcast, storm, dusk, night) = 40 skies.</li>
+      <li><b>The land layers</b> are painted in even daylight on magenta. Code adds the light of the hour, overcast, rain in three depth bands, a storm's flashes, fog banks and wet ground. Disco Elysium, Happy Harvest and Darkest Dungeon mods all work this way.</li>
+      <li><b>Only lying snow needs extra art:</b> about 3-4 strips. Weather made by editing each land layer would not line up between layers.</li>
+    </ul>
+  </div>
+  <div class="panel">
+    <div class="eyebrow">What else gets effects and sound</div>
+    <h3>In order of what pays most</h3>
+    <ol>
+      <li>The hit, by kind and outcome (small, WEAK, crit, block, kill).</li>
+      <li>Element impacts.</li>
+      <li>Trails and projectiles from the points.</li>
+      <li>The cast package (gather, release, landing).</li>
+      <li>Skill checks: the needle's ticks, a beat of pause, then a pass or fail stinger.</li>
+      <li>Loot: coins, and a chime by rarity.</li>
+      <li>Deaths, and the boss's fall.</li>
+      <li>Ambience and weather loops by place.</li>
+      <li>Walking: yes, footsteps and dust while the squad walks.</li>
+      <li>Music and its stingers.</li>
+      <li>Quiet UI sounds last.</li>
+    </ol>
+  </div>
+</div>
+<div class="panel">
+  <h3>Questions for you</h3>
+  <ol>
+    <li><b>Draw attack frames with no painted effects</b>, all effects in code (my pick)? The merc sheets' wind-up and attack frames would be redrawn.</li>
+    <li><b>Sound from ElevenLabs</b> (about $22 for a month) plus the free libraries (my pick), or libraries only?</li>
+    <li><b>Weather once per quest</b>, dealt with the place (my pick), or changing during the quest (rain rolling in at the boss)?</li>
+  </ol>
+</div>

@@ -12,18 +12,23 @@
 
 ## Next
 
-- **The quest's presentation, proposed with mocks (D-1103 point 181; E-0395; https://claude.ai/artifact/5tFEAZjrZxVT2zbYNTSH8M), waiting on the designer's read.**
-  - **The goal first:** a show, and every merc counts.
-  - **P1-P6:**
-    - 8 terrain kits (the PLACES words), dressed by the foe type and graded by the light;
-    - the route walked, with a set piece at each stop;
-    - three tiers of beat from the sim's own facts;
-    - credit at three times;
-    - posters as windows onto their places, with a send-off;
-    - a homecoming card for each merc.
-  - **Its four questions:** what a place is, when cut-ins show, the MVP crown, how loud the effects are.
-  - **The mock and its research:** two real fights replayed; the places drawn in code (`places.js`); the games survey in `research.md`. No game code changed; no images made (points 157, 159).
-  - **Today's game:** one forest, `v5/public/img/ground.jpg`, behind everything; a place is a word only (FT-027).
+- **The quest's presentation is approved (E-0395, D-1103 points 181-189; https://claude.ai/artifact/5tFEAZjrZxVT2zbYNTSH8M).** Not built.
+  - **What stands:**
+    - places drawn per location × enemy type;
+    - the route walked;
+    - three tiers of beat with fast cut-ins;
+    - auto or click-to-continue;
+    - a boss splash intro;
+    - statuses with an injured idle;
+    - the recap on the reward screen;
+    - the send-off and homecoming.
+  - **The full game is full screen** (FT-029).
+- **Effects, anchors, sound, weather (E-0396, point 189-190; lab https://claude.ai/artifact/JuQ8YnQjRfjeUWfyP55KMV)**, waiting on 3 questions:
+  1. attack frames with no painted effects, all effects in code (Claude's pick);
+  2. ElevenLabs sound plus free libraries;
+  3. weather once per quest.
+  - **The anchors:** read by a vision model, checked by code (10 of 10 by Claude; a Haiku/Sonnet 50-frame trial next).
+  - **GPT cannot make sound effects.**
 - **The quest flow's presentation is designed (E-0394, approved, D-1103 points 175-179; https://claude.ai/artifact/CVL9wYfSEs6jniZ5W3NH2E):** stakes shown before each roll, loot shown on the stage from a fitting source then flown into the bag, the boss guarding the rest in the background (no treasure room). Not built. Open: a lost prize on the result card, the roll's needle, the run prompts' shared samples.
 - **Enemy sheets:** E-0388's set is in the game (21 of 22); the third layout's samples (E-0393, point 174; https://claude.ai/artifact/JcLbSb59hP9JWSN7VBBfod) stand: the orc's and drake's corpses read as asleep (proposal: a death cue on every corpse). On hold (point 180).
 - **Effects:** researched and demoed (E-0389, https://claude.ai/artifact/FNT6bBXKtDQQLYWU93E2VS); its three questions wait for the presentation (point 173).
