@@ -67,6 +67,9 @@ The designer's answer (point 169) replaced the layout below: no taunt, no walk, 
 - `contact.py`: the contact sheet of all 22 and the five-type comparison images.
 - In the game: `v5/scripts/cut-foe-sheets.py` cuts each sheet into eight frames at the v3 mercs' scale (220 cm on 501 px; a 640 × 768 canvas, 1280 wide for the wide boxes) plus a face cut from base-1's head, into `v5/public/img/units/foes/<type slug>-<frame>.webp`, and lists the type in `v5/src/web/foe-art.json`.
 
+- `restore-raw.mjs`: after the merge, the worktree's gitignored `raw/` was removed with it. The 32 batch images (22 sheets, 5 splashes and 5 with-splash sheets) were re-downloaded free from the batch output files into `raw/set` and `raw/cmp5`. The 5 direct trial images are lost.
+- The gallery for the designer: `page/` (https://claude.ai/artifact/Wbg9g2dWH5JLYrY9nN3kUw).
+
 ## Result
 
 **Trial 1 (direct, sprite-only, template only; orc bruiser and red drake, $0.048).** Both sheets drew all eight boxes in place: the wind-ups inside their boxes, the corpses compact in their slot (the orc slumped on his knees, the drake coiled), the cast pair readable (a fire bomb, fire breath). But beside a merc sheet the orc was about 5.5 heads tall and grittier, against the mercs' 4 heads and cleaner finish, and the model redrew his head line higher (at 75% of the box, not the template's 62%), so he stood about 250 cm, not 205 cm.

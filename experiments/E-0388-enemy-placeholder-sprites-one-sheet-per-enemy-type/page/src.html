@@ -1,0 +1,78 @@
+<title>Enemy Sheets</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: one column; the 22 sheets first, then the splash comparison, then what changed in the game. Dark by choice, like the Sprite Effects Lab. */
+:root { --ink: #120d18; --panel: #1b1423; --line: #3a2d48; --fg: #ece6f2; --muted: #a99cb8; --ember: #ff8a3d; --ice: #7fd6ff;
+  --display: "Chakra Petch", "Trebuchet MS", sans-serif; --body: "IBM Plex Sans", system-ui, sans-serif; color-scheme: dark; }
+body { background: var(--ink); color: var(--fg); font: 15px/1.6 var(--body); }
+.wrap { max-width: 1240px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 28px 64px; display: grid; gap: 36px; }
+h1, h2 { font-family: var(--display); line-height: 1.15; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(30px, 5vw, 44px); } h2 { font-size: 24px; }
+p { margin: 0; max-width: 72ch; } .lede { color: var(--muted); font-size: 17px; }
+.eyebrow { font: 600 12px/1 var(--display); letter-spacing: 0.16em; text-transform: uppercase; color: var(--ember); }
+section, header { display: grid; gap: 14px; min-width: 0; }
+figure { margin: 0; display: grid; gap: 6px; }
+figure img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid var(--line); }
+figcaption { color: var(--muted); font-size: 13px; }
+ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; max-width: 78ch; }
+.callout { border-left: 3px solid var(--ember); padding: 4px 0 4px 14px; }
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid var(--line); }
+th { font: 600 12px/1.3 var(--display); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); background: #231a2d; }
+tr:last-child td { border-bottom: 0; }
+a { color: var(--ice); }
+</style>
+<div class="wrap">
+<header>
+  <div class="eyebrow">airaider · enemy placeholders · E-0388</div>
+  <h1>Enemy Sheets</h1>
+  <p class="lede">One sheet per enemy type, made on the Batch API and wired into the game: base-1, base-2, wind-up, attack (wide); damaged, corpse, cast wind-up, cast (wide). 21 of 22 are in the game. The whole run cost $0.57, with no re-rolls.</p>
+</header>
+
+<section>
+  <div class="eyebrow">The set</div>
+  <h2>All 22 types</h2>
+  <figure><img src="IMG_contact" alt="Contact sheet of the 22 enemy-type sprite sheets, each with eight frames"><figcaption>Each sheet is labelled with its type, figure and height. The yellow dashed line is the head line from the height template; the game scales each foe to its height beside the mercs.</figcaption></figure>
+  <ul>
+    <li><b>Spirits came back unusable:</b> the sheet was drawn on a teal glow instead of magenta, so its frames can't be cut. It stays on the old family art. One re-roll would cost about $0.015; none was made, as you asked.</li>
+    <li><b>The Inquisitor's flaming sword</b> touches the top of its wind-up cell. That's fine for a placeholder.</li>
+    <li><b>Each figure is its type's most common foe.</b> Every archetype of that type wears it for now: a Greenskin caster is the orc with his fire bomb.</li>
+  </ul>
+</section>
+
+<section>
+  <div class="eyebrow">Your experiment</div>
+  <h2>Splash first, or the sheet alone?</h2>
+  <p>For five types we drew both: the mercs' method (a splash and faces first, then the sheet drawn from the splash), and the sheet alone from text and the height template. In each row, left to right: the splash and faces | the sheet drawn from the splash | the sheet without a splash.</p>
+  <figure><img src="IMG_cg" alt="Greenskins: splash, sheet with splash, sheet without"><figcaption>Greenskins</figcaption></figure>
+  <figure><img src="IMG_cs" alt="Skeletons comparison"><figcaption>Skeletons</figcaption></figure>
+  <figure><img src="IMG_csl" alt="Slimes comparison"><figcaption>Slimes</figcaption></figure>
+  <figure><img src="IMG_cd" alt="Dragons comparison"><figcaption>Dragons</figcaption></figure>
+  <figure><img src="IMG_cb" alt="Beasts comparison"><figcaption>Beasts (the sheet drawn from the splash came back on teal, like Spirits)</figcaption></figure>
+  <div class="callout"><p><b>What we saw.</b> The sheets drawn from a splash take on its richer, grittier rendering. The sheets drawn without one are cleaner and closer to the mercs' mini style. The sheet alone needed one help: a strip of four cut merc idle frames sent as a "style reference only" second image. Without it, the orc drew about 5.5 heads tall and stood well over his head line; with it, heads land on the line and the proportions match the mercs. The splash adds about $0.009 a type and gives the card a proper face; without it, the card's face is cropped from base-1.</p></div>
+  <p>Claude's pick for placeholders: the sheet alone, with the merc style strip. A splash is worth adding when a foe needs a big portrait (bosses, the quest card).</p>
+</section>
+
+<section>
+  <div class="eyebrow">In the game now</div>
+  <h2>What changed on the battle stage</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Moment</th><th>Frame</th></tr></thead>
+    <tbody>
+      <tr><td>Standing, and entering while the ground scrolls</td><td>base-1 and base-2, looping (no walk)</td></tr>
+      <tr><td>Attacking</td><td>wind-up, then attack</td></tr>
+      <tr><td>Casting: Magic and Spirit archetypes, or an ability that works by its effect (heal, ward, rally, inspire, weaken, mark, area spells, pure DoTs)</td><td>cast wind-up, then cast</td></tr>
+      <tr><td>Hit</td><td>damaged</td></tr>
+      <tr><td>Down</td><td>corpse, staying in its slot with its bars hidden (before, foes faded out)</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li>Foe art is now looked up by enemy type. The old family art is only the fallback (Spirits today).</li>
+    <li>Foes are drawn at the mercs' scale, so a 270 cm drake towers over a 130 cm slime; a boss is 1.3× bigger.</li>
+    <li>The quest card shows the type's face.</li>
+    <li>Like the merc frames, many attack and cast frames have their effect drawn in (slashes, fire breath, beams). See question 1 on the <a href="https://claude.ai/artifact/FNT6bBXKtDQQLYWU93E2VS">Sprite Effects Lab</a>.</li>
+  </ul>
+</section>
+</div>
