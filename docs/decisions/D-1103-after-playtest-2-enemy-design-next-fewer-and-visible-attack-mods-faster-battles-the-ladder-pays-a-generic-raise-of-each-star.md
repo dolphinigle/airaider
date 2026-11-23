@@ -280,6 +280,8 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 
 238. **Human curios breathe.** On E-0398 version 30, the designer, verbatim: "in general for human curios, you want slight particles, e.g., breathign from their mouth etc". So the read's prompt (particles.js) now gives every living person or creature in an image a slight breath source at the mouth or nose, and sleep at the head when asleep; the slice's prisoner, quitting bandit and bound guard were re-read and breathe.
 
+239. **The slice is approved; one more LOCATION next.** On E-0398 version 31, the designer, verbatim: "the sleeping gaurd zs are very good. ok save and record, i think theyre good now. after this i want you to generate 1 more location/room." So the vertical slice's system stands as built: rooms (staged looks, a scale line, the hoard patch), curios (four-quadrant sheets in the sprites' style, unopened and opened, standing forward at a merc's height, facing left, an aura until opened), the central particle system with its cheap read, and the hour's lighting with softer light on the actors. Next, Claude draws one more LOCATION through the same pipeline.
+
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
 Problem now: a foe is a name on its family's one sprite, every foe in a fight alike, the battle mods quest-wide and invisible; an attack has up to 5 mods, most +10% and unfelt, emoji icons; a normal fight about 14 s of fight time, about 21 s watched at 1x (a held beat on every hit).

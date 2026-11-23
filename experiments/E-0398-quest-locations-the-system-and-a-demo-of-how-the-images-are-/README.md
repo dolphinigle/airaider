@@ -215,6 +215,7 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
 - **Version 29 (point 235):** curios stand on the side, forward on the walking line to the squad's right, at a merc's visible height (small 0.6, large 1.1); standing behind the squad at full size had made them look huge. The dozing lookout redrawn as a snoring guard with his face showing (one-curio sheet, $0.03). Checked by screenshot: the guard, the bandit, the chest.
 - **Version 30 (points 236-237):** the particle list grown to the game's whole list (29 types) with stand-in effects, and the rule "rebuild the effects at E-0397's quality, keep the system"; a captive's opened state is the person tied up (the guard redrawn bound and gagged); sleep and breath types, read by Haiku on the guard's head and mouth; the hidden archer replaced by a jaw-trap; $0.05.
 - **Version 31 (point 238):** human curios breathe: the read prompt gives every living person or creature a slight breath source (sleep too when asleep); the prisoner, the quitting bandit and the bound guard re-read, each got its breath.
+- **Approved (point 239):** the designer: "i think theyre good now". The slice's pipeline stands; one more LOCATION is drawn through it next.
 
 ## Verdict
 
