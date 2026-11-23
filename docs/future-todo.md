@@ -240,6 +240,12 @@ The designer, verbatim: "remove targeting mods for now, we have enough. can revi
 
 The designer, verbatim: "so order is, engine picks athe prize first (not all prizes are allowed, it picks whats allowed to be in skill checks, i.e., the ones that has “entries“ in the prize -> node). also add a todo later: “quest location“ also probably needs images etc. anyways ill leave the node table etc to you overnight. try to make it so every skill can appear there. is there anything else before i let u work overnight?" A quest's location (where the line of fights and checks plays) probably needs its own images, like the obstacle nodes' (point 155). To design with the node images.
 
+## FT-028 — Weapon points for sprite effects: the image model or a vision model, compared by cost
+
+**Status:** idea for later (the designer, 2026-11-23, during E-0395) · **Reported:** 2026-11-23
+
+The designer, verbatim: "(btw for the "making ai draw effects on sprite), just put this as idea for later: comparing $ between using image genrator to generate the points for teh swords etc, or usng text ai and just giving it the image and asking for coordinates". E-0389's weapon-only glow and trail need two points a frame (the hilt and the tip) on the wind-up and attack frames, and getting them automatically was its one unproven step (segmentation was the plan). Compare the cost and the hit rate of two ways: the image generator drawing the points (or a marked copy) when it draws the sheet, versus a text model with vision given the frame and asked for the coordinates. Check on E-0389's 50-frame trial set; below the confidence bar a frame falls back to the whole-body aura.
+
 ## Source and priority
 
 Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-0376 now retained in consolidated **D-0389**. Read D-0389 for final confirmed request/training/progression rules and explicit remaining details; older drafts/rolled-Docile recommendations are superseded history. Research E-0082–0085 supplies inspiration, not evidence of airaider balance. Request/event/refactor gameplay still unimplemented. Remaining design/events separately, main UI mock, agreed implementation, focused checks/fast balance, playtest.

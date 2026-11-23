@@ -1,0 +1,88 @@
+<div class="panel">
+  <h2>What I propose, piece by piece</h2>
+  <p class="lede">Each piece names the tests from tab 1 it serves and the games it comes from. The research behind it (about 25 games, sources in <code>research.md</code>) adds to E-0385's work on watching fights and E-0389's work on effects. No piece adds a fight rule (point 12): everything drawn comes from facts the sim already emits.</p>
+</div>
+<div class="grid2">
+  <div class="panel">
+    <div class="eyebrow">P1 · Places (tab 3)</div>
+    <h3>A place is a terrain kit, dressed by the foe type, graded by the light</h3>
+    <ul>
+      <li><b>8 terrains,</b> one for each place word the engine already deals (the salt marsh, the old mill, the north road, the sunken chapel, the quarry, the border fort, the ash woods, the river ford). The card, the AI's lines and the picture finally agree.</li>
+      <li><b>Each terrain is a kit</b> (Darkest Dungeon, about 15-20 images a region; Slay the Spire re-rolls each room from one atlas): sky, far, mid, 3-4 tiling ground strips, a foreground frame, 6-8 props placed from the quest's seed. The same kit, scrolled and re-rolled, gives every quest there a different-looking walk.</li>
+      <li><b>The foe type dresses it</b> with 2-4 camp props (an orc palisade and skull totem, a cult's standing stones). Battle Brothers builds its battle maps from the world tile plus camp pieces this way. So 8 terrains × 22 types read as their own places from 8 kits plus 22 small sets.</li>
+      <li><b>The light moves along the route:</b> morning at the first stop, dusk at the boss; nightmare quests start at night. One colour grade, no new art (Pokémon's terrains by time of day; Kingdom).</li>
+    </ul>
+    <p class="pick">My pick over one biome per foe type (Darkest Dungeon II): 22 biomes is 22 kits, and the place words would stop meaning anything.</p>
+  </div>
+  <div class="panel">
+    <div class="eyebrow">P2 · The route on the stage (tab 4)</div>
+    <h3>The squad walks the route; each stop is a set piece</h3>
+    <ul>
+      <li><b>Between stops the squad walks</b> and the layers scroll at their own speeds; the next stop slides in from the right before it starts, so you see what is coming (the foes' camp, the chest, the lair with its hoard).</li>
+      <li><b>Each stop is a set piece by its kind:</b> a fight is the foes' camp; a check is its place (the strongbox, the stranger, the shrine: REWARD_PLACES and HAZARD_PLACES); the boss is the lair with the hoard in the background (points 176-178). Legend of Keepers is our format, and its reviews say "most fights feel the exact same": the set pieces are what makes stops differ.</li>
+      <li><b>The fallen stay where they fell</b> and scroll away behind the squad (Darkest Dungeon's corpses), so the run leaves a trail.</li>
+    </ul>
+  </div>
+  <div class="panel">
+    <div class="eyebrow">P3 · The fight's rhythm (tab 4, Effects on)</div>
+    <h3>Three tiers of beat, picked from what the sim already says</h3>
+    <ul>
+      <li><b>Every hit:</b> a wind-up, a lunge (melee) or a shot (ranged, spirit), the impact (a white flash, particles in the attack's element, a number sized by the hit), and the target's recoil. Vlambeer's and Sakurai's grammar, done with the frames we have.</li>
+      <li><b>Small</b> (most hits): just that. <b>Medium</b> (a weak-spot hit, a crit, a kill, or 15% or more of the target's HP): a word on the number (WEAK!, CRIT!, 🛡 −2), a short hit-stop and a small shake. <b>Big</b> (30% or more, a weak crit, killing an elite or boss, the fight's last blow): the merc's cut-in holds the fight just before the blow lands, then a zoom-in, a bigger shake and slow motion on the kill.</li>
+      <li><b>Deaths:</b> a flash, a knock-back, the corpse frame. A merc going down turns the screen edge red in slow motion.</li>
+      <li><b>Lasting looks:</b> the element on the weapon (Brann's fire aura), elite and boss auras, poison tint while a DoT runs, a ward ring on the HP bar. These are E-0389's shader layers, shown here as stand-ins.</li>
+    </ul>
+    <p class="pick">The rule that sets the tiers is presentation only: it reads hit share, tags and kills from the events.</p>
+  </div>
+  <div class="panel">
+    <div class="eyebrow">P4 · Every merc counts (tab 4)</div>
+    <h3>Credit at three times: the moment, the build-up, the recap</h3>
+    <ul>
+      <li><b>Before the first blow, the matchup banner</b> names the pick that pays: "Brann's blade burns with Fire. Greenskins are weak to Fire."</li>
+      <li><b>At the moment:</b> the ability's own name over the merc on every use, with the rule that touched it under it (Lumbering +15%); kills fly as "☠ Lyse" to the killer's portrait. Items do the same when they fire (The Bazaar, Backpack Battles).</li>
+      <li><b>The build-up:</b> the strip under the stage holds each merc's big face, HP and ability bar. You see the blow coming, as in AFK Arena's ultimate gauges. A live meter shows who is carrying the fight.</li>
+      <li><b>After each fight, the recap:</b> dealt, taken and warded per merc, and the highlights (the biggest hit, the most kills, the most warded). It has a column per role, as TFT's does, because Overwatch's damage-only Play of the Game kept crowning damage heroes.</li>
+    </ul>
+  </div>
+  <div class="panel">
+    <div class="eyebrow">P5 · The board (tab 2)</div>
+    <h3>Each quest is a window onto its place</h3>
+    <ul>
+      <li><b>The poster's picture is its place:</b> the same kit at the time of day it starts, the foe line with the boss glowing, the prize in the background.</li>
+      <li><b>It reads in a fixed order</b> (Darkest Dungeon, Monster Hunter, Battle Brothers): threat, foe, length (the route's icons), reward. Slay the Spire shows the boss from the start.</li>
+      <li><b>The briefing is the stage itself.</b> Picked mercs walk into their slots facing the foes; Power fills toward the quest's target (point 24); each merc's matchup line shows (✔ Fire hits the weakness, ✖ Frost is resisted).</li>
+      <li><b>The send-off is a beat:</b> a shout, a battle cry, the squad marches out, and the poster is stamped SENT (XCOM's walk-out, Darkest Dungeon's coach).</li>
+    </ul>
+  </div>
+  <div class="panel">
+    <div class="eyebrow">P6 · Coming home (tab 5)</div>
+    <h3>The squad comes back, and each merc gets a card</h3>
+    <ul>
+      <li><b>They walk into the yard at dusk</b> (the hurt one limps), and the haul spills out.</li>
+      <li><b>One card a merc:</b> dealt, kills, taken and warded across the run; a badge for the part they played (MVP, the anchor, the injury); their XP filling, with a level-up burst; their line on the way home. Darkest Dungeon pays out in this order: the reward, the loot, then each hero.</li>
+      <li><b>Later, the merc carries it:</b> kill and quest counts on the merc's page, titles earned (XCOM's nicknames at Sergeant, Wildermyth's scars). That is a feature for after the presentation.</li>
+    </ul>
+  </div>
+</div>
+<div class="panel">
+  <h3>What it asks of the art (the image set, to settle together before any call)</h3>
+  <div class="tw"><table class="t">
+    <tr><th>Set</th><th>Count</th><th>Notes</th></tr>
+    <tr><td>Terrain kits</td><td>8 × about 12-16 = about 100-130 images</td><td>sky, far, mid, ground strips, a foreground frame, props; side view, the ground line at the bottom 5%; the light graded in code, not painted</td></tr>
+    <tr><td>Camp dressing</td><td>22 types × 2-4 = about 45-90 props</td><td>on transparent backgrounds, placed on the foes' side</td></tr>
+    <tr><td>Check set pieces</td><td>about 15-20 props</td><td>one for each check place (the strongbox, the stranger, the shrine…), each with a pass state (open, freed)</td></tr>
+    <tr><td>Effects</td><td>a handful of sheets</td><td>slash arcs, an impact star, embers, motes and shards; drawn in code here, painted sheets later (E-0389)</td></tr>
+    <tr><td>Sprites</td><td>none new</td><td>the merc frames as they are; the foe sheets wait for this to be settled (point 180)</td></tr>
+  </table></div>
+  <p class="muted">All of it is placeholder-grade on Batch at medium quality, as the foe sheets were. Sound (an impact per element, a stinger on big beats, the boss music cut on its death as in Slay the Spire) is not mocked.</p>
+</div>
+<div class="panel">
+  <h3>Questions for you</h3>
+  <ol>
+    <li><b>What is a place?</b> 8 terrains dressed by the foe type (my pick), or a biome per foe type?</li>
+    <li><b>Cut-ins:</b> only on big moments, about 2-3 a fight (my pick), or on every ability use, as Limbus shows its skill names?</li>
+    <li><b>An MVP crown</b> on each recap (my pick, scored across dealing, warding and kills), or only the numbers per merc?</li>
+    <li><b>How loud:</b> is the proposed hit-stop, shake and zoom the right amount? This is E-0389's open question 3, now on the real fight.</li>
+  </ol>
+  <p class="muted">Seen in the mock, not settled: the run is longer to watch than today's. Speed 2× and Skip stay, as in the game.</p>
+</div>

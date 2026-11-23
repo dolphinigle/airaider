@@ -12,9 +12,18 @@
 
 ## Next
 
-- **After the compaction: design places and quest backgrounds (D-1103 point 180; FT-027).** The designer, verbatim: "i think next instead is designing places AND quest bakcgrounds. right now everything uses the same background forest which is definitely placeholder right? we want to fix it."
-  - **Today:** one forest, `v5/public/img/ground.jpg`, behind every run, check and the start screen (`.qground` in web/styles.css). A quest's place is only a word: eight in `engine/text/index.ts` PLACES, hashed per quest, fed to the card and run prompts. The check places (data/checks.ts REWARD_PLACES, HAZARD_PLACES) and the guarded sources (point 177) have no images; the mock (E-0394) used the chest, trap and a captive's sprite.
-  - **Start by proposing, no images yet** (points 157, 159): what a place is (enemy type × terrain, or its own list?), how backgrounds vary along a route (per quest or per node), how check places and guarded sources sit in a scene (props on the background, as in the mock), the art rules (side-view band, ground line ~6% up). Survey real games first, games list first (Darkest Dungeon, Slay the Spire, others).
+- **The quest's presentation, proposed with mocks (D-1103 point 181; E-0395; https://claude.ai/artifact/5tFEAZjrZxVT2zbYNTSH8M), waiting on the designer's read.**
+  - **The goal first:** a show, and every merc counts.
+  - **P1-P6:**
+    - 8 terrain kits (the PLACES words), dressed by the foe type and graded by the light;
+    - the route walked, with a set piece at each stop;
+    - three tiers of beat from the sim's own facts;
+    - credit at three times;
+    - posters as windows onto their places, with a send-off;
+    - a homecoming card for each merc.
+  - **Its four questions:** what a place is, when cut-ins show, the MVP crown, how loud the effects are.
+  - **The mock and its research:** two real fights replayed; the places drawn in code (`places.js`); the games survey in `research.md`. No game code changed; no images made (points 157, 159).
+  - **Today's game:** one forest, `v5/public/img/ground.jpg`, behind everything; a place is a word only (FT-027).
 - **The quest flow's presentation is designed (E-0394, approved, D-1103 points 175-179; https://claude.ai/artifact/CVL9wYfSEs6jniZ5W3NH2E):** stakes shown before each roll, loot shown on the stage from a fitting source then flown into the bag, the boss guarding the rest in the background (no treasure room). Not built. Open: a lost prize on the result card, the roll's needle, the run prompts' shared samples.
 - **Enemy sheets:** E-0388's set is in the game (21 of 22); the third layout's samples (E-0393, point 174; https://claude.ai/artifact/JcLbSb59hP9JWSN7VBBfod) stand: the orc's and drake's corpses read as asleep (proposal: a death cue on every corpse). On hold (point 180).
 - **Effects:** researched and demoed (E-0389, https://claude.ai/artifact/FNT6bBXKtDQQLYWU93E2VS); its three questions wait for the presentation (point 173).
