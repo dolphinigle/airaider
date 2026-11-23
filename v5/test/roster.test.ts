@@ -11,7 +11,7 @@ import { fightMerc } from '../src/engine/fight';
 import { seedRng } from '../src/engine/rng';
 import { canWork, consumeNeeds, makeBuilding, runHomeWork } from '../src/engine/base';
 import {
-  BACKGROUND_STYLES, BATTLE_SKILLS, COMMON_SKILLS, ELEMENT_STYLE, FIGHT_STYLES, JOBS, MAGIC_OTHER_STYLES, MOVES, classMoves, PERSONALITY_PAIRS, RELIC_SKILLS, SKILL_ATTR, SKILL_MIN_STAR, SPECIFIC_SKILLS, TRAIT_ATTRS, isBattleSkill, isWorkSkill, type SkillName,
+  BACKGROUND_STYLES, BATTLE_SKILLS, COMMON_SKILLS, ELEMENT_STYLE, FIGHT_STYLES, JOBS, MAGIC_OTHER_STYLES, CLASS_ABILITIES, PERSONALITY_PAIRS, RELIC_SKILLS, SKILL_ATTR, SKILL_MIN_STAR, SPECIFIC_SKILLS, TRAIT_ATTRS, isBattleSkill, isWorkSkill, type SkillName,
 } from '../src/engine/data';
 import type { Command, GameEvent, GameState, Merc, Relic, Run, Ware } from '../src/engine/types';
 
@@ -114,7 +114,7 @@ describe('mercs.md checklist: rolling a merc', () => {
       expect((v!.star * 2) % 1).toBe(0);
     }
   });
-  it('M10 (D-0561 item 3, D-0585): 0, 1 or 2 combat skills, the higher star fights (only it has a state), the class even; its move from the class\'s own pool; the founder holds exactly one, never Spirit', () => {
+  it('M10 (D-0561 item 3, D-0585): 0, 1 or 2 combat skills, the higher star fights (only it has a state), the class even; its ability from the class\'s merc pool; the founder holds exactly one, never Spirit', () => {
     const counts = [0, 0, 0], cls: Record<string, number> = {};
     for (const m of ms) {
       const held = BATTLE_SKILLS.filter(k => m.skills[k]);
@@ -122,10 +122,10 @@ describe('mercs.md checklist: rolling a merc', () => {
       expect(m.battle.length).toBe(held.length ? 1 : 0);
       for (const k of held) expect(m.skills[k]!.star).toBeLessThanOrEqual(m.skills[m.battle[0]!.skill]!.star); // the higher star fights
       for (const b of m.battle) {
-        expect(MOVES[b.move]!.cls).toBe(b.skill);
-        expect(b.deal!.moves).toHaveLength(P.roster.moveDeal);
-        for (const mv of b.deal!.moves) expect(MOVES[mv]!.cls).toBe(b.skill);
-        expect(b.deal!.moves).toContain(b.move);
+        expect(CLASS_ABILITIES[b.skill]).toContain(b.ability); // R102: its class's merc pool (D-1103 point 166)
+        expect(b.deal!.abilities).toHaveLength(P.roster.moveDeal);
+        for (const id of b.deal!.abilities) expect(CLASS_ABILITIES[b.skill]).toContain(id);
+        expect(b.deal!.abilities).toContain(b.ability);
         expect(m.skills[b.skill]).toBeDefined();
         cls[b.skill] = (cls[b.skill] ?? 0) + 1;
       }
@@ -571,7 +571,7 @@ describe('mercs.md checklist: art (D-0327)', () => {
   const unit = (race: string, gender: string, skills: Merc['skills'], f: Fighter = { battle: [], styles: [] }): Pick<Merc, 'skills' | 'traits' | 'battle'> =>
     ({ traits: [{ kind: 'race', name: race }, { kind: 'gender', name: gender }, ...f.styles], skills, battle: f.battle });
   const fighter = (skill: Merc['battle'][number]['skill'], style: string, type?: Merc['battle'][number]['type']): Fighter =>
-    ({ battle: [{ skill, move: classMoves(skill)[0]!, mods: [], name: '', ...(type ? { type } : {}) }], styles: [{ kind: 'style', name: style, skill }] });
+    ({ battle: [{ skill, ability: CLASS_ABILITIES[skill][0]!, mods: [], name: '', ...(type ? { type } : {}) }], styles: [{ kind: 'style', name: style, skill }] });
   const st = (star: number) => ({ star, level: 1, xp: 0 });
   it('M27 (D-0561 item 13): the sheet of race, gender and highest-star skill; a combat skill\'s by its style\'s E-0208 row (E-0213), Unorthodox per class, Natural weapons and Beast form by race', () => {
     expect(artKey(unit('orc', 'woman', { Nature: st(1), Cooking: st(2), Melee: st(3) }, fighter('Melee', 'Two-handed heavy')))).toBe('orc-woman/two-handed-heavy');
@@ -640,10 +640,10 @@ describe('D-0631: an improvised attack, dealt from the class pools', () => {
       const b = m.improvised!, sk = bestSkill(m);
       expect(m.battle).toEqual([]);
       expect(b.skill).toBe(improvisedClass(sk));
-      expect(classMoves(b.skill)).toContain(b.move);
-      expect(b.deal!.moves).toContain(b.move);
+      expect(CLASS_ABILITIES[b.skill]).toContain(b.ability);
+      expect(b.deal!.abilities).toContain(b.ability);
       expect(b.deal!.styles).toEqual([]);
-      expect(b.deal!.moves.every(mv => MOVES[mv]!.cls === b.skill)).toBe(true);
+      expect(b.deal!.abilities.every(id => CLASS_ABILITIES[b.skill].includes(id))).toBe(true);
       expect(P.fight.modOdds[m.skills[sk]!.star]![b.mods.length]).toBeGreaterThan(0);
       if (b.skill === 'Magic') { expect(b.deal!.elements).toHaveLength(2); expect(b.type).toBe(b.deal!.elements![0]); }
       expect(attackOf(m)).toBe(b);
@@ -683,7 +683,7 @@ describe('D-0556 item 1: the plain hit and the founder', () => {
     const a = SKILL_ATTR.Lore;
     m.attrs[a] += 100 - attrTenths(m, a);
     const f = fightMerc(s, m, maxHp(m));
-    expect(f).toMatchObject({ cls: m.improvised!.skill, move: m.improvised!.move, improvised: true, skill: 'Lore' }); // D-0631
+    expect(f).toMatchObject({ cls: m.improvised!.skill, ability: m.improvised!.ability, improvised: true, skill: 'Lore' }); // D-0631
     expect(f.level).toBe(skillLevel(m, 'Lore'));
   });
   it('D-0464 item 6, D-0561 item 3: a new game\'s first merc has a Guaranteed 4★ combat skill lean (never Spirit) and that one class; the other two are plain and roll like any recruit', () => {

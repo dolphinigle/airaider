@@ -215,7 +215,7 @@ export function abilitiesRequest(s: GameState, m: Merc, b: BattleSkillState, wee
   put(s, {
     id: `abilities:${m.id}:${b.skill}`, kind: 'abilities', ref: m.id, week, skill: b.skill, name: m.name, who: abilitiesWho(m), // D-0721 `week`: a prepared recruit's second call lives as long as its first
     ...(improvised ? { uses: bestSkill(m) } : {}),
-    rule: ruleWords(CLASS_RULE[b.skill]), elements: (b.deal.elements ?? []).map(typeLabel),
+    rule: ruleWords(CLASS_RULE[b.skill].split(';')[0]!), elements: (b.deal.elements ?? []).map(typeLabel), // the class rule's first clause (its counter-mod notes are the UIs')
     deal: b.deal.abilities.map(id => ({ name: FOE_ABILITIES[id]?.name ?? id, text: ABILITY_WORDS[id] ?? '' })), // R102: the generic name and its rule in plain words
     offer: b.deal.offer.map(modLabel), take: b.deal.take, styles: b.deal.styles,
     fallback: { ...(b.deal.styles.length ? { style: st?.name ?? b.deal.styles[0]!, weapon: st?.skin ?? '' } : {}), ...(b.type && b.deal.elements ? { element: typeLabel(b.type) } : {}), move: FOE_ABILITIES[b.ability]?.name ?? b.ability, mods: b.mods.map(modLabel), name: b.name },

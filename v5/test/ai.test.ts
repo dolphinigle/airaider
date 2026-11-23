@@ -14,7 +14,9 @@ import type { AiPrompt, Transport } from '../src/ai/types';
 import { sampleKey, sampleRequests } from '../src/cli/ai';
 import { autoPick } from '../src/cli/policy';
 import { abilitiesRequest, checkReply } from '../src/engine/text';
-import { ELEMENT_STYLE, MOVES, typeLabel } from '../src/engine/data';
+import { ELEMENT_STYLE, FOE_ABILITIES, isPassive, typeLabel } from '../src/engine/data';
+/** a legal mod pick from an offer: the plain mods first, then one passive and one Element (D-0294, D-1109) */
+const legal = (offer: string[], take: number): string[] => [...offer.filter(o => !o.startsWith('to ') && !isPassive(o)), ...offer.filter(isPassive).slice(0, 1), ...offer.filter(o => o.startsWith('to ')).slice(0, 1)].slice(0, take);
 import { bestSkill, newMerc, prepareUnit, rollBattleSkill, styleOf, styleTrait } from '../src/engine/roster';
 import { seedRng } from '../src/engine/rng';
 import { questDrops } from '../src/engine/quest/board';
@@ -197,20 +199,20 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     const r = aiRequests(s)[0]!;
     if (r.kind !== 'abilities') throw new Error('no fight request');
     expect(r.styles).toEqual(b.deal!.styles);
-    expect(r.deal.map(d => d.name)).toEqual(b.deal!.moves.map(id => MOVES[id]!.name));
+    expect(r.deal.map(d => d.name)).toEqual(b.deal!.abilities.map(id => FOE_ABILITIES[id]!.name));
     for (const d of r.deal) expect(d.text).not.toMatch(/\d/); // the model never sees a number
     const p = promptFor(r);
     expect(Object.keys((p.schema as Sc).properties!)).toEqual(['style', 'weapon', 'move', ...(r.take ? ['mods'] : []), 'name']);
-    const move = b.deal!.moves.find(id => id !== b.move) ?? b.move, style = b.deal!.styles.at(-1)!;
-    const mods = [...r.offer.filter(o => !o.startsWith('to ')), ...r.offer.filter(o => o.startsWith('to ')).slice(0, 1)].slice(0, r.take);
-    const out = { style, weapon: 'notched war axe', move: MOVES[move]!.name, ...(r.take ? { mods } : {}), name: 'Bone Splitter' };
+    const move = b.deal!.abilities.find(id => id !== b.ability) ?? b.ability, style = b.deal!.styles.at(-1)!;
+    const mods = legal(r.offer, r.take);
+    const out = { style, weapon: 'notched war axe', move: FOE_ABILITIES[move]!.name, ...(r.take ? { mods } : {}), name: 'Bone Splitter' };
     const s2 = step(s, { t: 'aiText', id: r.id, out }).state, m2 = s2.roster.mercs.find(x => x.id === m.id)!, b2 = m2.battle[0]!;
-    expect(b2).toMatchObject({ move, name: 'Bone Splitter' });
+    expect(b2).toMatchObject({ ability: move, name: 'Bone Splitter' });
     expect(styleOf(m2)).toEqual({ kind: 'style', name: style, skin: 'notched war axe', skill: b.skill }); // D-0584: the style is a trait, the weapon its skin
     expect(s2.rng).toEqual(s.rng);
     // a move outside the deal is refused, the rest lands
     const s3 = step(s, { t: 'aiText', id: r.id, out: { ...out, move: 'Moonbeam' } }).state, m3 = s3.roster.mercs.find(x => x.id === m.id)!;
-    expect(m3.battle[0]!.move).toBe(b.move);
+    expect(m3.battle[0]!.ability).toBe(b.ability);
     expect(styleOf(m3)!.skin).toBe('notched war axe');
   });
 
@@ -227,7 +229,7 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     if (r.kind !== 'abilities') throw new Error('no fight request');
     expect(r.elements).toEqual([typeLabel(e0), typeLabel(e1)]);
     expect(Object.keys((promptFor(r).schema as Sc).properties!).slice(0, 2)).toEqual(['style', 'element']);
-    const out = (style: string, element: string) => ({ style, element, weapon: 'rune-cut staff', move: r.deal[0]!.name, ...(r.take ? { mods: [...r.offer.filter(o => !o.startsWith('to '))].slice(0, r.take) } : {}), name: 'Cold Hand' });
+    const out = (style: string, element: string) => ({ style, element, weapon: 'rune-cut staff', move: r.deal[0]!.name, ...(r.take ? { mods: legal(r.offer, r.take) } : {}), name: 'Cold Hand' });
     const land = (o: Record<string, unknown>) => step(s, { t: 'aiText', id: r.id, out: o }).state.roster.met.find(x => x.id === m.id)!.battle[0]!;
     const own1 = ELEMENT_STYLE[e1 as keyof typeof ELEMENT_STYLE]!, other = b.deal!.styles[2]!;
     expect(land(out(own1, typeLabel(e0))).type).toBe(e1);    // the style named for an element wins
@@ -249,13 +251,13 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
       expect(keys).toEqual([...(r.elements.length ? ['element'] : []), 'move', ...(r.take ? ['mods'] : []), 'name']);
       expect(p.user).toContain(`They fight as ${b.skill}`);
       expect(p.user).toContain(`Untrained in fighting, they use their ${bestSkill(m)}`);
-      const move = b.deal!.moves.find(id => id !== b.move)!, mods = [...r.offer.filter(o => !o.startsWith('to '))].slice(0, r.take);
+      const move = b.deal!.abilities.find(id => id !== b.ability)!, mods = legal(r.offer, r.take);
       if (!r.take || mods.length < r.take || n++ > 3) continue;
-      const out = { ...(r.elements.length ? { element: r.elements.at(-1) } : {}), move: MOVES[move]!.name, mods, name: 'Pick Jab' };
+      const out = { ...(r.elements.length ? { element: r.elements.at(-1) } : {}), move: FOE_ABILITIES[move]!.name, mods, name: 'Pick Jab' };
       expect(checkReply(r, out).bad).toEqual([]);
       const s2 = step(s, { t: 'aiText', id: r.id, out }).state, m2 = s2.roster.met.find(x => x.id === m.id)!;
-      expect(m2.improvised).toMatchObject({ skill: b.skill, move, name: 'Pick Jab' });
-      expect(m2.improvised!.mods.map(x => x.mod)).toEqual(mods);
+      expect(m2.improvised).toMatchObject({ skill: b.skill, ability: move, name: 'Pick Jab' });
+      expect(m2.improvised!.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : x.mod)).sort()).toEqual([...mods].sort());
       expect(m2.battle).toEqual([]);
       expect(styleOf(m2)).toBeUndefined();
       expect(s2.rng).toEqual(s.rng);

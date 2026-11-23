@@ -373,8 +373,8 @@ export function handStars(r: RngState, picks: SkillName[], stars: number[]): num
  * (CLASS_ABILITIES, D-1103 point 166), the engine picks one (the AI's pick once its reply lands). The mods: the count from the skill
  * star's odds (combat.md Open details), dealt from Foe Archetypes 5b's pool, each where it fits every dealt ability (its "Dealt to", so
  * the AI's pick of any of the three keeps them true), an Element ('to X', Fire, Frost, Lightning or Dark) to Melee and Ranged only (a
- * Magic merc's element is dealt, D-0562; a Spirit hit is Spirit, D-0633), at most one Element; and the passive mods (+1 to an
- * attribute), at most one. A Magic merc is dealt two elements, the first standing until the fight call picks (D-0562). The style
+ * Magic merc's element is dealt, D-0562; a Spirit hit is Spirit, D-0633), at most one Element; and one of the passive mods (+1 to an
+ * attribute, one entry for the five, so at most one). A Magic merc is dealt two elements, the first standing until the fight call picks (D-0562). The style
  * (flavour): three dealt, the background's old skill's style first where it is one (D-0561 item 2), a Magic merc's its two elements'
  * own and one other; the engine's pick is the first.
  */
@@ -387,7 +387,7 @@ export function rollBattleSkill(r: RngState, skill: BattleSkill, star: number, b
   const convert = skill === 'Melee' || skill === 'Ranged';
   const pool: AbilityMod[] = [
     ...ABILITY_MODS.filter(x => abilities.every(id => modFits(x, id))).map(mod => ({ mod })),
-    ...(Object.keys(PASSIVE_MODS) as (keyof typeof PASSIVE_MODS)[]).map(mod => ({ mod })),
+    { mod: pick(r, Object.keys(PASSIVE_MODS) as (keyof typeof PASSIVE_MODS)[]) }, // the five passives one entry: a passive as likely as one ability mod (Claude's, D-1109)
     ...(convert ? MAGIC_TYPES.map(t => ({ mod: 'to' as const, type: t as DamageType })) : []),
   ];
   const mods: AbilityMod[] = [], mixed = shuffle(r, pool);
