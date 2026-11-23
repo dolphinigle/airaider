@@ -577,10 +577,7 @@ const RUN = (() => {
     await walk(SC.f1, 2600, S.place.time, TOD.f1);
     cap('Fight: ambush at the ford', 'An Ogre, an elite Orc Shaman and an Orc Shaman. Lyse\'s shots weaken the front foe: it drops to its knees while it lasts.', 'Fight 1: Brann, Lyse, Mira against an Ogre Heavyweight, an elite Orc Shaman, an Orc Shaman.');
     for (const k of Object.keys(S.units)) if (k.startsWith('f0-')) { const u = S.units[k]; S.frame(u, 'cry'); S.after(1100, () => S.rest(u)); }
-    if (S.juice) {
-      const m = el('div', 'matchup', `<img src="${A['brann-face-serious']}" alt="Brann"><span class="el">🔥</span><span class="arr">➜</span><img src="${A['orc-face']}" alt="Greenskins"><b class="bw weak">WEAK</b>`);
-      S.hud.appendChild(m); await S.sleep(2300); m.classList.add('out'); S.after(500, () => m.remove());
-    } else await S.sleep(600);
+    await S.sleep(1100); // no matchup banner (D-1103 point 191): the weakness shows on the hits, as WEAK on the number
     await gate('⚔ Fight!', 'the squad engages');
     const before = snap();
     await playFight(S, FIGHTS[0], { stats, strip: stripTick, pulse, credit, clock: null });
