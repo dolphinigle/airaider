@@ -88,10 +88,10 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
 <header>
   <div class="eyebrow">Airaider · design · D-1103 points 182, 192, 199-215 · E-0398</div>
   <h1>Quest Locations</h1>
-  <p class="lede">Where a quest happens and what you watch while it plays. The system, version 12: the reward list first, every skill check's possible effects (points 208-216), then curios and rooms, on ten wide location types, a LOCATION for every pair with an enemy type, rooms walked through one by one, and how a quest's nodes (fights, checks, the treasure) map onto rooms. In the form of the enemy design (Foe Archetypes).</p>
+  <p class="lede">Where a quest happens and what you watch while it plays. The system, version 13: the reward list first, every skill check's possible effects (points 208-217), then curios and rooms, on ten wide location types, a LOCATION for every pair with an enemy type, rooms walked through one by one, and how a quest's nodes (fights, checks, the treasure) map onto rooms. In the form of the enemy design (Foe Archetypes).</p>
   <div class="legend"><span class="tag dec">decided</span> the designer's ruling <span class="tag pro">Claude</span> Claude's proposal <span class="tag open">open</span> for the designer</div>
   <nav>
-    <a href="#concepts">1 · The concepts</a><a href="#effects"><b>The reward list (version 12)</b></a><a href="#model">Rooms and curios (version 7, drafts)</a><a href="#v3">What changed in version 3</a><a href="#types">2 · The ten location types</a><a href="#lean">3 · Enemy types weight them</a>
+    <a href="#concepts">1 · The concepts</a><a href="#effects"><b>The reward list (version 13)</b></a><a href="#model">Rooms and curios (version 7, drafts)</a><a href="#v3">What changed in version 3</a><a href="#types">2 · The ten location types</a><a href="#lean">3 · Enemy types weight them</a>
     <a href="#locs">4 · A LOCATION and its rooms</a><a href="#nodes">5 · Quest nodes, rooms and curios</a><a href="#light">6 · Hour, weather, particles</a>
     <a href="#import">7 · Making a room</a><a href="#count">8 · Count and cost</a><a href="#games">9 · What other games do</a><a href="#ask">10 · For the designer</a>
     <a href="#demo">Appendix · round 1</a>
@@ -99,7 +99,7 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
 </header>
 
 <section id="effects">
-  <div class="sec-head"><div class="eyebrow">Version 12 · points 212-216</div><h2>The reward list: every skill check's possible effects</h2></div>
+  <div class="sec-head"><div class="eyebrow">Version 13 · points 212-217</div><h2>The reward list: every skill check's possible effects</h2></div>
   <ul class="rules">
     <li class="dec"><b>The order:</b>
       <ol>
@@ -112,29 +112,25 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
     <li class="dec"><b>Two families:</b> the <b>prize</b> (one per quest: a pass takes it, a fail loses it) and the <b>hazards</b> (every other check). Edge, Rob, Separated, Ambush, Spoil and Shortcut are removed (points 209, 212).</li>
   </ul>
 
-  <h3>1 · Seven prizes, two roles each <span class="tag pro">Claude's draft</span></h3>
+  <h3>1 · Seven prizes and their role ideas <span class="tag dec">point 217</span></h3>
   <ul class="rules">
     <li class="dec"><b>The prize</b> is the quest's most valuable piece worth at most 40% of the reward budget, otherwise 30% of the budget in gold (points 154, 212, 215).</li>
-    <li class="pro"><b>What a role is:</b> one way the squad wins the prize. The two roles of a prize differ in the situation and in the skills they call for, the way Rescue (breaking someone out) and Hire (winning someone over) do. Neither side has to be a thing or a person (point 213).</li>
-    <li class="pro"><b>The roles cover the 17 check skills</b> (the 3 common and the 14 specific skills). Every skill appears in at least two roles, so the check-skill lean (quests.md) always has roles to choose from. The engine picks the prize, then a role whose skills include the skill the lean dealt.</li>
+    <li class="dec"><b>A role is an idea, not a rule:</b> a way the squad might come by the prize. A prize can have more than two. When the curios are designed for each location, each one picks whichever idea fits best, and a curio may go outside this list (point 217).</li>
+    <li class="dec"><b>The curio sets the skills, never the prize.</b> A strongbox in a crypt might open with Spirit. Any skill can be a check skill, the combat ones included.</li>
+    <li class="dec"><b>One curio can give several prizes.</b> A prison cell can give a recruit (Rescue) or a captive. So a curio lists the prizes it can hold.</li>
+    <li class="pro"><b>How the engine deals it:</b> it picks the prize first, then a curio in this LOCATION that can hold that prize, then the skill from the curio's list by the check lean (quests.md). So each curio needs a list of several skills, wide enough that the lean finds one the squad can answer.</li>
+    <li class="pro"><b>Hidden treasure is shared:</b> one idea for gold, a Material and a valuable item. A treasure curio can hold any of the three.</li>
   </ul>
-  <div class="scroll"><table><thead><tr><th>Prize</th><th>Role</th><th>The situation</th><th>Skills</th></tr></thead><tbody>
-    <tr><td rowspan="2"><b>Gold</b></td><td><b>Stash</b></td><td>hidden or locked coin: a buried cache, a strongbox in the wall, a toll box, a miser's floorboard</td><td>Roguery, Survival, Lore, Mining</td></tr>
-    <tr><td><b>Purse</b></td><td>coin won from people: a contest's purse, a wager, a toll talked down, a bounty paid out</td><td>Athletics, Artistry, Negotiation, Cooking, Intimidation</td></tr>
-    <tr><td rowspan="2"><b>Loot box</b></td><td><b>Chest</b></td><td>a locked, trapped or sunken chest, opened on the spot</td><td>Roguery, Crafting, Smithing, Athletics</td></tr>
-    <tr><td><b>Salvage</b></td><td>a wreck to pick through: an overturned cart, a fallen adventurer's pack, a collapsed camp, a spooked pack mule</td><td>Survival, Crafting, Tailoring, Animal Handling</td></tr>
-    <tr><td rowspan="2"><b>Recruit ticket</b></td><td><b>Rescue</b></td><td>someone held or in danger: a cage, a cell, a pit, a castaway, a wounded scout</td><td>Athletics, Roguery, Smithing, Doctor, Survival</td></tr>
-    <tr><td><b>Hire</b></td><td>a fighter won over: a deserter, a brawler, a sellsword between jobs</td><td>Negotiation, Leadership, Artistry, Cooking, Intimidation</td></tr>
-    <tr><td rowspan="2"><b>Captive ticket</b></td><td><b>Capture</b></td><td>a foe run down: a fleeing scout, a straggler, a beast in a snare</td><td>Survival, Athletics, Animal Handling, Crafting, Tailoring</td></tr>
-    <tr><td><b>Surrender</b></td><td>a foe who gives up: one cornered, one wounded, one tired of the war</td><td>Intimidation, Leadership, Negotiation, Doctor</td></tr>
-    <tr><td rowspan="2"><b>Material ticket</b></td><td><b>Reliquary</b></td><td>a sealed place: a tomb, a vault, an altar's hidden drawer, a warded box</td><td>Lore, Roguery, Alchemy, Mining</td></tr>
-    <tr><td><b>Harvest</b></td><td>taken from the land or a beast: an ore vein, a rare bloom, a trophy off a slain creature</td><td>Mining, Nature, Alchemy, Smithing, Survival</td></tr>
-    <tr><td rowspan="2"><b>Goods</b></td><td><b>Stores</b></td><td>a stockpile to haul off: a storeroom, a cargo hold, a supply dump</td><td>Athletics, Crafting, Tailoring, Animal Handling, Leadership</td></tr>
-    <tr><td><b>Forage</b></td><td>gathered on the way: game, herbs, timber, a wild orchard</td><td>Nature, Survival, Cooking, Animal Handling</td></tr>
-    <tr><td rowspan="2"><b>Valuable item</b></td><td><b>Cabinet</b></td><td>a stocked shelf to sort through: an alchemist's bench, a healer's kit, a scholar's trunk</td><td>Alchemy, Doctor, Lore, Roguery</td></tr>
-    <tr><td><b>Shrine</b></td><td>a gift for an offering: an altar, a spirit tree, a hermit's blessing</td><td>Artistry, Nature, Lore, Cooking, Leadership</td></tr>
+  <div class="scroll"><table><thead><tr><th>Prize</th><th>Role ideas</th></tr></thead><tbody>
+    <tr><td><b>Gold</b></td><td><b>Stash</b> (coin put away: a strongbox, a toll box, a miser's floorboard) · <b>Hidden treasure</b></td></tr>
+    <tr><td><b>Loot box</b></td><td>The prize is a loot box, carried home closed, so these are places that hold one: <b>Treasure room</b> · <b>Lucky find</b> (a box left on the road, in a hollow tree, washed up on a shore)</td></tr>
+    <tr><td><b>Recruit ticket</b></td><td><b>Rescue</b> (someone held: a cage, a cell) · <b>Hire</b> (a fighter won over) · <b>Save</b> (someone in danger right now: drowning, cornered, trapped under rubble)</td></tr>
+    <tr><td><b>Captive ticket</b></td><td><b>Capture</b> (a foe run down) · <b>Tend</b> (the designer's "rescue" of an enemy: a wounded foe healed and taken along)</td></tr>
+    <tr><td><b>Material ticket</b></td><td><b>Harvest</b> (an ore vein, a rare bloom, a beast's trophy) · <b>Hidden treasure</b></td></tr>
+    <tr><td><b>Goods</b></td><td><b>Storage</b> (a storeroom, a cargo hold, a supply dump) · <b>Forage</b> (game, herbs, timber on the way)</td></tr>
+    <tr><td><b>Valuable item</b></td><td><b>Hidden treasure</b> · <b>Cabinet</b> (an alchemist's bench, a healer's kit, a scholar's trunk) · <b>Shrine</b> (a gift for an offering) <span class="tag pro">Claude's ideas</span></td></tr>
   </tbody></table></div>
-  <p class="note">Fourteen roles. Each skill appears in this many roles: Athletics 5, Survival 6, Nature 3, Roguery 5, Crafting 4, Tailoring 3, Mining 3, Smithing 3, Lore 4, Alchemy 3, Doctor 3, Artistry 3, Negotiation 3, Leadership 4, Intimidation 3, Cooking 4, Animal Handling 4. Every role fits most of the ten location types; the curios will place each one.</p>
+  <p class="note">Some curios that could hold more than one prize: a prison cell holds a recruit (Rescue) or a captive (Capture); a buried hoard holds gold, a Material or a valuable item (Hidden treasure); a wrecked wagon holds goods (Storage) or a loot box (Lucky find).</p>
 
   <h3>2 · The hazards: one formula, derived <span class="tag dec">point 212</span> <span class="tag pro">Claude's derivation</span></h3>
   <ul class="rules">
@@ -159,20 +155,20 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
     <li class="pro"><b>The rule:</b> <i>h</i> is always a share of a <b>normal</b> fight. Next to the boss, the generator converts it to the boss budget that costs the same, using the edge's closed form (R100 step 5, linear in the squad's state). That gives one fraction per difficulty, and a fail costs the same wherever it sits. Without the conversion, a medium Strengthen just before the boss would cost more than the whole edge margin and lose the quest: a Gate on medium.</li>
   </ul>
 
-  <h3>4 · The fractions: what is the designer's to set <span class="tag open">for the designer</span></h3>
+  <h3>4 · The fractions <span class="tag dec">point 217: accepted</span></h3>
   <p>The yardstick is the edge margin (×0.85, R100 step 5). It takes the balanced squad from 2-3 downs to about one. Spending the whole margin costs about one to two more downs. Today's deterrent (15% of HP from every merc) is <i>h</i> = 1, about the whole margin.</p>
   <div class="scroll"><table><thead><tr><th></th><th>Easy</th><th>Medium</th><th>Hard</th><th>Nightmare</th></tr></thead><tbody>
     <tr><td><b>Hazard checks a quest</b> (point 158)</td><td>0</td><td>0-1</td><td>1-2</td><td>1-2</td></tr>
     <tr><td><b>The designer's example</b> (point 212)</td><td>none</td><td>0.25: a fail costs 3.75% of HP, a quarter of the margin</td><td></td><td></td></tr>
-    <tr><td><b><i>h</i>, Claude's proposal</b> (rolled ±0.1)</td><td>none</td><td><b>0.5</b>: 7.5% of HP, half the margin</td><td><b>0.75</b>: 11% of HP, three quarters</td><td><b>1.0</b>: 15% of HP, the whole margin; two fails go past the edge</td></tr>
-    <tr><td><b>Gate's share of the hazards</b> (today 15%, <code>checkFailChance</code>)</td><td>none</td><td>none</td><td><b>15%</b></td><td><b>15%</b></td></tr>
-    <tr><td><b>Wound's share of the hazards</b></td><td>none</td><td><b>15%</b></td><td><b>15%</b></td><td><b>15%</b></td></tr>
+    <tr><td><b><i>h</i></b> (rolled ±0.1)</td><td>none</td><td><b>0.5</b>: 7.5% of HP, half the margin</td><td><b>0.75</b>: 11% of HP, three quarters</td><td><b>1.0</b>: 15% of HP, the whole margin; two fails go past the edge</td></tr>
+    <tr><td><b>How often a hazard check is a Gate</b></td><td>none</td><td>none</td><td><b>15%</b></td><td><b>15%</b></td></tr>
+    <tr><td><b>How often a hazard check is a Wound</b></td><td>none</td><td><b>15%</b></td><td><b>15%</b></td><td><b>15%</b></td></tr>
   </tbody></table></div>
   <p class="note">The rest of the hazard checks split evenly among Healing, Injure, Strengthen and Weaken, since their fails cost the same. Healing is never dealt before the first fight, because there is nothing to heal yet. Claude's reason for the larger <i>h</i>: at 0.25 a medium fail costs a merc of 300 HP about 11 HP, which barely shows next to the 15% heal between fights.</p>
 
   <h3>5 · The specials: off the budget <span class="tag dec">point 212</span></h3>
   <div class="scroll"><table><thead><tr><th>Special</th><th>When</th><th>Pass</th><th>Fail</th></tr></thead><tbody>
-    <tr><td><b>Gate</b></td><td>hard and nightmare only</td><td>through</td><td>the quest fails (replaces today's 15% quest-ending fail)</td></tr>
+    <tr><td><b>Gate</b></td><td>hard and nightmare only</td><td>through</td><td>the quest fails, always (binary). The 15% above is how often a hazard check is dealt as a Gate, not a chance after a fail. This replaces today's rule, where a failed deterrent ends the quest only 15% of the time.</td></tr>
     <tr><td><b>Wound</b></td><td>any quest with a hazard check</td><td>through</td><td>one merc takes an injury, at a rarity set for the quest (next step); no effect on the fight budget</td></tr>
   </tbody></table></div>
 
@@ -473,8 +469,7 @@ room:   the village  the market street  the tavern    └──── the lair: 
 <section id="ask">
   <div class="sec-head"><div class="eyebrow">10</div><h2>For the designer</h2></div>
   <div class="q"><ol>
-    <li><b>The fourteen prize roles</b> (section 1): keep, rename or swap any?</li>
-    <li><b>The fractions</b> (section 4): <i>h</i> 0.5 / 0.75 / 1.0 on medium / hard / nightmare (or your 0.25 example); Gate 15% of hazards on hard+; Wound 15%.</li>
+    <li><b>The valuable item's ideas</b> (section 1): Hidden treasure, Cabinet, Shrine. Fine?</li>
     <li><b>The boss conversion</b> (section 3): one fraction a difficulty, converted next to the boss so a fail costs the same anywhere. OK?</li>
     <li><b>Next:</b> injuries with values; then curio types, curios and room types.</li>
   </ol></div>

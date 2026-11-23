@@ -23,7 +23,7 @@
       - hazards: a share of a fight's budget (Healing, Strengthen, Injure, Weaken); specials Gate, Wound;
       - items can be prizes, capped at 40% of the budget.
     - **The prize list (point 215):** gold, loot box, recruit, captive and Material tickets, goods, a valuable item.
-    - **Version 12 (point 216), waiting on the designer:** fourteen prize roles (two a prize); the hazard maths derived from R93/R95/R100, the designer sets only the fractions (Claude's: h 0.5 / 0.75 / 1.0 of a normal fight, Gate 15% on hard+, Wound 15%).
+    - **Version 13 (points 216-217):** prize role ideas (the curio sets the skills, may hold several prizes); hazards derived (R93/R95/R100); fractions accepted (h 0.5 / 0.75 / 1.0, Gate 15% binary, Wound 15%).
     - **Then:** injuries with values (a rarity; the fee is the value); curio types, curios, room types; a pilot of 40 rooms.
   - **Sound:** the Kenney packs are in `/home/irvan/airaider-assets/sound/` (point 198); Sonniss GDC 2026 is unpacked beside them (347 WAVs, a sampler).
 - **Enemy sheets:** E-0388's set is in the game (21 of 22); E-0393's third-layout samples stand (corpses read as asleep: add a death cue). On hold (point 180).
