@@ -2,7 +2,7 @@
 
 > The status board: live state only, in these four sections, under 10 KB (`rec.mjs check` enforces both). **Rewrite it, never append:** what is done leaves (its record is the decision, the experiment or the commit), deferred ideas go to [future-todo.md](future-todo.md), balance feedback to [balancer-todo.md](balancer-todo.md), working rules to `AGENTS.md`. The board before the 2026-11-18 rewrite: `git show e02a51e4e:docs/NOW.md`.
 
-**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1110, E-0391 (D-1076 reserved: the manpower limit and Prestige held, awaiting the designer) (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
+**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1111, E-0391 (D-1076 reserved: the manpower limit and Prestige held, awaiting the designer) (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
 
 ## In flight
 
@@ -16,11 +16,11 @@
 
 - **The designer's order (D-1103 point 164):**
   1. The designer's quest-difficulty playtest. Claude's reminder: memory `quest-difficulty-state`, E-0387, balance.md R100 / R101 and section 6 points 5-9.
-  2. The foe sprites: E-0388, 22 sheets on Batch (one a type, no re-rolls; 5 types also drawn with a splash for comparison), in flight on `code/foe-sprites`.
+  2. The foe sprites: E-0388 done. The gallery is https://claude.ai/artifact/Wbg9g2dWH5JLYrY9nN3kUw. 21 type sheets are in the game; Spirits came back on teal and stays on its family art (a re-roll is the designer's call). The 5-type splash comparison is waiting on the designer.
   3. The skill checks' images.
   4. Presentation, last. Its effects system is researched and demoed in E-0389 (https://claude.ai/artifact/FNT6bBXKtDQQLYWU93E2VS); three questions are open for the designer.
 
-  The one ability / mod system is built (D-1109). E-0390's confirming run is weaker than E-0387 (medium 9/12, nightmare 6/12): the 2 s normal cooldown wastes a step a kill, and pricing that waste is the balance pass's job (findings.md). Claude's cleanup to do: remove `Quest.family`, so everything keys by the enemy type (point 170).
+  The one ability / mod system is built (D-1109). E-0390's confirming run is weaker than E-0387 (medium 9/12, nightmare 6/12): the 2 s normal cooldown wastes a step a kill, and pricing that waste is the balance pass's job (findings.md). `Quest.family` is removed; everything keys by the enemy type (D-1110).
 
 - **The designer's core issues for v5 after playtest 2 (D-1102 point 1): event design next** (with forecasts and a calendar, FT-023, and Enemy at the Gates, FT-024), **then the combat's presentation as the combat work's final phase** (D-1103 point 17).
 
