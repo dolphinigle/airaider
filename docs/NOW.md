@@ -2,7 +2,7 @@
 
 > The status board: live state only, in these four sections, under 10 KB (`rec.mjs check` enforces both). **Rewrite it, never append:** what is done leaves (its record is the decision, the experiment or the commit), deferred ideas go to [future-todo.md](future-todo.md), balance feedback to [balancer-todo.md](balancer-todo.md), working rules to `AGENTS.md`. The board before the 2026-11-18 rewrite: `git show e02a51e4e:docs/NOW.md`.
 
-**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1112, E-0395 (D-1076 reserved: the manpower limit and Prestige held, awaiting the designer) (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
+**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1112, E-0399 (D-1076 reserved: the manpower limit and Prestige held, awaiting the designer) (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
 
 ## In flight
 
@@ -14,13 +14,9 @@
 
 - **The presentation is designed and approved; the plan is next (D-1103 points 175-197).**
   - **The page:** [design/presentation.md](design/presentation.md), with links to every mock. **The plan:** [design/presentation-plan.md](design/presentation-plan.md).
-  - **First, the step-3 test:**
-    - a few enemy sheets drawn with no painted effects;
-    - Haiku reads their anchor points, and code checks them;
-    - a gallery for the designer.
-    - Claude does not look at the images (point 197).
-  - **Then:** locations, check nodes, the full enemy run.
-  - **The designer:** download the free sound packs (the plan's last section).
+  - **The order (point 199):** locations, then skill-check places, then the effects system (tried on enemies first). Claude does not look at generated images (point 197); Claude's own gpt-image spend is capped at $2 (point 200).
+  - **Now, step 1:** the Quest Locations page (E-0398, https://claude.ai/artifact/KDdizXRfpkNVwTi889waX1): the system (12 location types, enemy leanings, 10 scenes a location, quest nodes) and a demo of three image methods. Waiting for the designer's look and five answers.
+  - **Sound:** the Kenney packs are in `/home/irvan/airaider-assets/sound/` (point 198); the designer is fetching Sonniss 2026 (7 GB) for magic, fire and cries.
 - **Enemy sheets:** E-0388's set is in the game (21 of 22); the third layout's samples (E-0393, point 174; https://claude.ai/artifact/JcLbSb59hP9JWSN7VBBfod) stand: the orc's and drake's corpses read as asleep (proposal: a death cue on every corpse). On hold (point 180).
 
 - **The designer's core issues for v5 after playtest 2 (D-1102 point 1): event design next** (with forecasts and a calendar, FT-023, and Enemy at the Gates, FT-024), **then the combat's presentation as the combat work's final phase** (D-1103 point 17).

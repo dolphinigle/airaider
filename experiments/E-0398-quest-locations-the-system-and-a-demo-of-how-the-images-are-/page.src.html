@@ -1,0 +1,458 @@
+<title>Quest Locations</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Same look as Foe Archetypes and Quest Play: a design page, every rule tagged decided / Claude's proposal / open. History: D-1103. */
+:root {
+  --bg: #f3f4f6; --panel: #ffffff; --ink: #1b2230; --muted: #5b6474; --line: #d9dde4;
+  --gold: #a8740d; --gold-soft: #f6ead0; --safe: #1f7a5a; --safe-soft: #dcefe6;
+  --risk: #b23a2e; --risk-soft: #f6dedb; --info: #3c5a99; --info-soft: #e1e8f6;
+  --w1: #eef0f4; --w2: #d6e0f2; --w3: #9fb6e4; --stage: #0d1016;
+  --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12161d; --panel: #1a2029; --ink: #e6e9ef; --muted: #98a1b1; --line: #2c3441;
+  --gold: #e5b14a; --gold-soft: #3a2f17; --safe: #5cc79c; --safe-soft: #173329;
+  --risk: #ef7b6e; --risk-soft: #3d1f1c; --info: #8eaaf0; --info-soft: #1e2a45;
+  --w1: #1d232d; --w2: #23324f; --w3: #3b5a9a; --stage: #07090d; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #12161d; --panel: #1a2029; --ink: #e6e9ef; --muted: #98a1b1; --line: #2c3441;
+  --gold: #e5b14a; --gold-soft: #3a2f17; --safe: #5cc79c; --safe-soft: #173329;
+  --risk: #ef7b6e; --risk-soft: #3d1f1c; --info: #8eaaf0; --info-soft: #1e2a45;
+  --w1: #1d232d; --w2: #23324f; --w3: #3b5a9a; --stage: #07090d; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.55; margin: 0; }
+.wrap { max-width: 1080px; margin: 0 auto; padding-block: 40px 72px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 44px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.1; margin: 0; text-wrap: balance; }
+h1 { font-size: 44px; } h2 { font-size: 30px; } h3 { font-size: 22px; }
+p { margin: 0; max-width: 78ch; }
+header, section { display: flex; flex-direction: column; gap: 16px; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.lede { color: var(--muted); font-size: 16px; }
+nav { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; }
+a { color: var(--info); text-decoration: none; } a:hover { text-decoration: underline; }
+.tag { display: inline-flex; align-items: center; font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; white-space: nowrap; vertical-align: 2px; }
+.tag.dec { color: var(--safe); background: var(--safe-soft); }
+.tag.pro { color: var(--gold); background: var(--gold-soft); }
+.tag.open { color: var(--info); background: var(--info-soft); }
+.legend { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; color: var(--muted); }
+.sec-head { display: flex; flex-direction: column; gap: 6px; border-bottom: 2px solid var(--ink); padding-bottom: 8px; }
+.rules { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.rules li { padding: 2px 0 2px 14px; border-left: 2px solid var(--line); max-width: 84ch; }
+.rules li.dec { border-left-color: var(--safe); } .rules li.pro { border-left-color: var(--gold); } .rules li.open { border-left-color: var(--info); }
+.rules b { font-weight: 600; }
+.note { font-size: 13px; color: var(--muted); }
+.scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; text-align: right; }
+tr:last-child td { border-bottom: 0; }
+table.lean td.w { text-align: center; font-family: var(--mono); font-variant-numeric: tabular-nums; padding: 6px 4px; min-width: 34px; }
+table.lean th.c { text-align: center; padding: 6px 4px; }
+td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--w2); } td.w3 { background: var(--w3); font-weight: 600; }
+.concepts { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.concept { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.concept h3 { font-size: 20px; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.concept p { font-size: 14px; }
+.flow { font-family: var(--mono); font-size: 13px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; overflow-x: auto; white-space: pre; line-height: 1.6; }
+/* the demo stage */
+.demo { display: flex; flex-direction: column; gap: 12px; }
+.stage { position: relative; width: 100%; aspect-ratio: 16 / 9; max-width: 100%; background: var(--stage); border-radius: 8px; overflow: hidden; }
+.stage canvas { width: 100%; height: 100%; display: block; }
+.stage .cap { position: absolute; left: 10px; top: 8px; font-family: var(--mono); font-size: 12px; color: #fff; background: rgba(0,0,0,.55); padding: 3px 8px; border-radius: 4px; max-width: calc(100% - 20px); }
+.controls { display: flex; flex-direction: column; gap: 8px; }
+.row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.row .lbl { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); width: 74px; }
+.seg { font: 500 13px var(--body); color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 5px 10px; cursor: pointer; }
+.seg[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.seg:disabled { opacity: .4; cursor: not-allowed; }
+.seg:focus-visible { outline: 2px solid var(--info); outline-offset: 2px; }
+.methods { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.method { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.method h3 { font-size: 20px; }
+.method ul { margin: 0; padding-left: 18px; font-size: 14px; display: flex; flex-direction: column; gap: 4px; }
+.plus { color: var(--safe); } .minus { color: var(--risk); }
+.q { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; }
+.q ol { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; }
+@media (max-width: 560px) { h1 { font-size: 36px; } .row .lbl { width: 100%; } }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">Airaider · design · D-1103 points 182, 192, 199-200 · E-0398</div>
+  <h1>Quest Locations</h1>
+  <p class="lede">Where a quest happens and what you see while it plays: the concepts, the list of location types, which enemy types camp where, the pool of scenes that keeps repeat runs fresh, and a live demo of three ways to make the images. Claude's draft for the designer, in the form of the enemy design (Foe Archetypes).</p>
+  <div class="legend"><span class="tag dec">decided</span> the designer's ruling <span class="tag pro">Claude</span> Claude's proposal <span class="tag open">open</span> for the designer</div>
+  <nav>
+    <a href="#concepts">1 · The concepts</a><a href="#types">2 · The twelve location types</a><a href="#lean">3 · Enemy types weight them</a>
+    <a href="#scenes">4 · Scenes: the pool</a><a href="#demo">5 · How an image is made (demo)</a><a href="#light">6 · Hour and weather</a>
+    <a href="#count">7 · Count and cost</a><a href="#games">8 · What other games do</a><a href="#ask">9 · For the designer</a>
+  </nav>
+</header>
+
+<section id="concepts">
+  <div class="sec-head"><div class="eyebrow">1</div><h2>The concepts: a quest walks its nodes through scenes of one location</h2></div>
+  <p>Five words carry the whole system. A location is presentation, like a foe archetype: it never changes a number in a fight or a check.</p>
+  <div class="concepts">
+    <div class="concept"><h3>Location type <span class="tag pro">Claude</span></h3><p>A kind of place: Forest, Marsh, Castle keep. A row in one data table with its spots, its place names and the weather it allows. Twelve of them, eight outdoors and four indoors (section 2).</p></div>
+    <div class="concept"><h3>Location <span class="tag dec">decided</span></h3><p>One pair of enemy type and location type, drawn as its own art: "Greenskins in the Forest" is a different set of pictures from "Bandits in the Forest" (points 182, 200). 22 × 12 = 264 locations. A quest happens at one location.</p></div>
+    <div class="concept"><h3>Scene <span class="tag pro">Claude</span></h3><p>One drawn spot in a location, filling the screen: a clearing with the orcs' totems, a stream bank, the lair. Each location has a pool of ten: eight road scenes and two lairs (section 4).</p></div>
+    <div class="concept"><h3>Quest node <span class="tag dec">exists</span></h3><p>Already in the engine: the route's steps, each a fight, a check or the treasure. The presentation adds one thing to each node: the scene it plays in. No new mechanics.</p></div>
+    <div class="concept"><h3>Hour and weather <span class="tag open">open</span></h3><p>Set once per quest (point 192), drawn by code over the scenes: the light moving from morning to dusk, rain, fog, snow. Whether they earn their place over a bigger pool is the demo's question (section 6).</p></div>
+  </div>
+  <div class="flow" aria-label="How a quest becomes what you watch">quest ── enemy type: Greenskins ─┐
+        location type: Forest ◄──┘ dealt from the type's leanings (section 3)
+        = location "Greenskins in the Forest", named "Greywood"
+        hour: morning · weather: rain (if kept)
+
+nodes:  fight ──► check ──► fight ──► boss fight ──► treasure
+scene:  clearing  stream    fallen    └──── the lair ────┘
+        (road)    bank      tree        (one of two lairs)
+              walk      walk      walk        the hoard opens where the boss stood</div>
+</section>
+
+<section id="types">
+  <div class="sec-head"><div class="eyebrow">2</div><h2>The twelve location types <span class="tag pro">Claude's draft</span></h2></div>
+  <p>Today's eight place words become location types (the mill joins the river, the border fort the keep), plus a coast for the sea folk, ruins for the old things, and four indoor types so weather shows through windows (point 192). Each type has eight <b>spots</b>, the seeds of its road scenes: the variety comes from these dealt words, the way names and looks are dealt elsewhere.</p>
+  <div class="scroll"><table id="types-table"><thead><tr><th>Type</th><th>Where</th><th>The eight spots (road scenes)</th><th>Place names</th><th>Weather</th><th>Today</th></tr></thead><tbody></tbody></table></div>
+  <p class="note">Indoor openings: the keep and the temple have tall windows, the crypt has light shafts and grates, the mine has shafts and cave mouths. That is where the sky, and any weather, shows.</p>
+</section>
+
+<section id="lean">
+  <div class="sec-head"><div class="eyebrow">3</div><h2>Enemy types weight the location types <span class="tag pro">Claude's leanings</span></h2></div>
+  <p>As each enemy type weights the sixteen foe archetypes, each weights the twelve location types from 1 (rare) to 3 (its home). A quest's location type is drawn by these weights. Every weight is at least 1, because every pair is drawn: you will meet Vampires in a mine, just rarely. Unknown is 1 everywhere. The signs column is what the type leaves on a place: these words go into every scene prompt of its locations.</p>
+  <div class="scroll"><table class="lean" id="lean-table"><thead></thead><tbody></tbody></table></div>
+</section>
+
+<section id="scenes">
+  <div class="sec-head"><div class="eyebrow">4</div><h2>Scenes: a pool per location, so repeat runs differ</h2></div>
+  <ul class="rules">
+    <li class="dec"><b>Repeat runs should feel different</b> (the designer, point 200). The designer leans to a large pool of drawn pictures over code weather and time of day.</li>
+    <li class="pro"><b>Ten scenes a location:</b> one road scene for each of its type's eight spots, plus two lairs. A scene prompt is the stage line (side view, open ground in the bottom third, nobody in it) + the spot + the enemy type's signs + the role (road or lair).</li>
+    <li class="pro"><b>Dealing scenes to nodes:</b> each fight and check takes a road scene the quest has not used yet, in a random order. The boss fight and the treasure share one of the two lairs. A nightmare quest has up to six road nodes, so it never repeats a scene inside the quest.</li>
+    <li class="pro"><b>Why ten is enough:</b> the same location comes back rarely. A game deals about a hundred quests over 264 locations, so a pair turns up a few times a game at most, at its enemy's home a little more. Each visit shows a different 2-6 of its 8 road scenes, in a different order, under a different lair.</li>
+    <li class="pro"><b>Between nodes the squad walks:</b> out of frame to the right, and the next scene slides or fades in. A check's prop or person stands on its scene (step 2), and the foes stand on theirs.</li>
+    <li class="pro"><b>The board poster</b> shows the location's lair scene, at the quest's hour if hours are kept.</li>
+    <li class="open"><b>The pool's size</b> is cheap to change: ten a location costs about $13 on Batch (section 7). Twenty would be about $26.</li>
+  </ul>
+</section>
+
+<section id="demo">
+  <div class="sec-head"><div class="eyebrow">5</div><h2>How an image is made: three ways, demoed on real images</h2></div>
+  <p>Two locations, drawn three ways by gpt-image (13 images, $0.13): Greenskins in the Forest, outdoors, and Vampires in the Castle keep, indoors. Claude has not looked at any of them (point 197); the numbers under the stage are measured in code. Switch the method, the hour and the weather, show the squad, and play the walk.</p>
+  <div class="methods">
+    <div class="method"><h3>A · One whole painting</h3><ul>
+      <li class="plus">The best-looking picture: one call paints sky, light and land together.</li>
+      <li class="plus">One image a scene. The simplest pipeline.</li>
+      <li class="minus">The painted sky is fixed: rain under a sunny sky, a dusk grade over a noon sky.</li>
+      <li class="minus">Indoors, code cannot tell a window from a wall, so weather covers the whole room.</li></ul></div>
+    <div class="method"><h3>B · The sky left magenta, filled by code</h3><ul>
+      <li class="plus">Still one image a scene; code keys the magenta out.</li>
+      <li class="plus">The sky changes with the hour and the weather, and it carries on across scene cuts, so the walk feels like one place.</li>
+      <li class="plus">Indoors the weather shows only through the windows (point 192).</li>
+      <li class="minus">The land is lit for midday; under a storm or dusk sky only a code grade ties them together. Watch the window and tree edges for a pink rim.</li></ul></div>
+    <div class="method"><h3>C · Separate layers</h3><ul>
+      <li class="plus">True parallax: far, middle and ground move at their own speeds while walking.</li>
+      <li class="minus">Three or four calls a scene, each painted alone: the layers may not match in light, palette or scale.</li>
+      <li class="minus">The layers must tile sideways; the demo mirrors them, which can show.</li>
+      <li class="minus">Three times the images to make and judge.</li></ul></div>
+  </div>
+  <div class="demo">
+    <div class="stage"><canvas id="cv" width="1280" height="720" aria-label="The location demo stage"></canvas><div class="cap" id="cap"></div></div>
+    <div class="controls">
+      <div class="row" id="r-pair"><span class="lbl">Location</span></div>
+      <div class="row" id="r-method"><span class="lbl">Method</span></div>
+      <div class="row" id="r-scene"><span class="lbl">Scene</span></div>
+      <div class="row" id="r-hour"><span class="lbl">Hour</span></div>
+      <div class="row" id="r-weather"><span class="lbl">Weather</span></div>
+      <div class="row" id="r-show"><span class="lbl">Show</span></div>
+    </div>
+    <p class="note" id="measure"></p>
+  </div>
+  <ul class="rules">
+    <li class="pro"><b>Claude's lean, before your look:</b> B, if its sky edges hold up for you: one image a scene like A, but with a sky that moves and weather that works indoors. Then the scene pool supplies most of the variety, and the hour and weather are a cheap layer on top.</li>
+    <li class="open"><b>What to judge:</b> (1) does B's code-filled sky look pasted in, at the tree gaps and the windows? (2) does A's fixed sky bother you under rain or at dusk? (3) do C's layers look like one place, and is the parallax worth three images? (4) do the units stand on the ground at a believable size?</li>
+  </ul>
+</section>
+
+<section id="light">
+  <div class="sec-head"><div class="eyebrow">6</div><h2>Hour and weather: a cheap layer on top, if kept</h2></div>
+  <ul class="rules">
+    <li class="dec"><b>Weather is set once per quest</b> and works indoors through windows (point 192).</li>
+    <li class="pro"><b>The hour:</b> a quest starts at a dealt hour (morning, noon, dusk or night) and the light moves one step as it goes, as in the presentation mock. The undead lean to night: Vampires, Ghosts and Skeletons start at dusk or night twice as often.</li>
+    <li class="pro"><b>The weather:</b> dealt from the location type's list (section 2): clear half the time, the rest spread over its others. No snow in the ash wastes; ash falls there instead.</li>
+    <li class="pro"><b>How it is drawn:</b> a grade on the land (warm morning, orange dusk, blue night, grey rain), the sky picked to match, and particles: rain streaks, drifting fog, snow or ash, a lightning flash.</li>
+    <li class="pro"><b>Presentation only:</b> no weather or hour changes a number. A rule like "rain dampens fire" would be a mechanic, and mechanics wait for the core game.</li>
+    <li class="open"><b>Keep, or drop for a bigger pool?</b> Both are cheap. The demo shows whether the grades look right on these images.</li>
+  </ul>
+</section>
+
+<section id="count">
+  <div class="sec-head"><div class="eyebrow">7</div><h2>Count and cost</h2></div>
+  <p>Measured on this demo: $0.0093-0.0103 an image at 1824 × 1024, medium quality, direct. The Batch API halves it (about $0.005), as the full enemy run used.</p>
+  <div class="scroll"><table><thead><tr><th>What</th><th class="num">A · whole</th><th class="num">B · code sky</th><th class="num">C · layers</th></tr></thead><tbody>
+    <tr><td>Locations (22 enemy types × 12 location types)</td><td class="num">264</td><td class="num">264</td><td class="num">264</td></tr>
+    <tr><td>Images a scene</td><td class="num">1</td><td class="num">1</td><td class="num">3</td></tr>
+    <tr><td>Scene images (10 a location)</td><td class="num">2,640</td><td class="num">2,640</td><td class="num">7,920</td></tr>
+    <tr><td>Skies (hours × clear, cloudy, storm)</td><td class="num">0</td><td class="num">12</td><td class="num">12</td></tr>
+    <tr><td><b>The full set on Batch</b></td><td class="num"><b>≈ $13</b></td><td class="num"><b>≈ $13</b></td><td class="num"><b>≈ $40</b></td></tr>
+    <tr><td>A pilot: 2 location types × 2 enemy types × 10 scenes, direct</td><td class="num">≈ $0.40</td><td class="num">≈ $0.45</td><td class="num">≈ $1.20</td></tr>
+  </tbody></table></div>
+  <p class="note">Hand-painted games keep backdrops to 15-50 images a region because each costs an artist days. At half a cent an image, a large pool of whole scenes is the cheap option here; the cost is the designer's time to judge them. Like the thrall sheets, the full set gets code checks (the sky keyed, the ground clear), not a per-image look.</p>
+</section>
+
+<section id="games">
+  <div class="sec-head"><div class="eyebrow">8</div><h2>What other games do</h2></div>
+  <p>From the presentation research (E-0395 research.md, section 2). [E] a source says it, [R] Claude's reading.</p>
+  <div class="scroll"><table><thead><tr><th>Game</th><th>What it does</th><th>What we take</th></tr></thead><tbody>
+    <tr><td>Darkest Dungeon</td><td>Each region: 7-10 corridor wall tiles, one far and one middle layer, foreground strips, a few room walls; torchlight grades every room [E]</td><td>Scenes in a pool; one grade changes every scene at no art cost</td></tr>
+    <tr><td>Darkest Dungeon II</td><td>Each biome has its own faction tied to it; the Mountain stays on the horizon all run [E]</td><td>The place and the foes say the same thing: the enemy's signs on every scene</td></tr>
+    <tr><td>Slay the Spire</td><td>Every room re-rolled from one atlas: wall combinations, 64 ceiling overlays, a random faint tint [E]</td><td>Variety from dealt pieces; we deal whole scenes instead</td></tr>
+    <tr><td>Battle Brothers</td><td>The battle map comes from the world tile; camps add their own pieces (palisades, bedrolls) [E]</td><td>The location type comes from the enemy's leaning; its camp is in the art</td></tr>
+    <tr><td>Banner Saga</td><td>Up to 160 parallax layers, light baked in; a travel scene takes weeks [E]</td><td>Parallax is lovely and costly; method C is our small version</td></tr>
+    <tr><td>Kingdom Two Crowns</td><td>One side-view strip, graded through day, night and weather [R]</td><td>Hour and weather as code grades on painted land</td></tr>
+    <tr><td>Hades</td><td>One palette per biome; a screenshot reads as one region [R]</td><td>Each location type keeps its own palette in the prompt</td></tr>
+    <tr><td>JRPGs, Fire Emblem Heroes</td><td>10-50 terrain backdrops for hundreds of fights; the backdrop follows the tile [E/R]</td><td>Players accept a forest fight that looks like the forest; our 264 × 10 is far past that</td></tr>
+    <tr><td>Legend of Keepers</td><td>Reviews: "rooms are stationary and most fights feel the exact same" [E]</td><td>The risk we answer with the pool and the walk</td></tr>
+  </tbody></table></div>
+</section>
+
+<section id="ask">
+  <div class="sec-head"><div class="eyebrow">9</div><h2>For the designer</h2></div>
+  <div class="q"><ol>
+    <li><b>The method:</b> A (one whole painting), B (the sky filled by code) or C (layers), from the demo?</li>
+    <li><b>Hour and weather:</b> keep them as a cheap layer on top of the pool, or drop them?</li>
+    <li><b>The list:</b> the twelve location types (eight outdoors, four indoors): add, cut or rename any?</li>
+    <li><b>The pool:</b> ten scenes a location (eight road, two lairs, about $13 for all), or bigger?</li>
+    <li><b>Unknown:</b> its locations are the bare place with no camp, only mist and claw marks, since its foes are borrowed from every type. Fine?</li>
+  </ol></div>
+  <p class="note">Next, after your answers: a pilot of 2 location types × 2 enemy types × 10 scenes (under $0.50) on a gallery page, then step 2 (the skill-check places stand on these scenes).</p>
+</section>
+</div>
+
+<script>/*ASSETS*/</script>
+<script>/*CHECKS*/</script>
+<script>
+// ---------- the system's data (Claude's drafts) ----------
+const LT = [
+  ['Forest', 'out', 'a clearing · a fallen-tree crossing · a stream bank · a mossy rise · dense old trunks · a woodcutter\'s ruin · a hunter\'s hide · a ring of standing stones', 'Greywood, the Hollow Wood, Ashen Vale', 'all', 'the ash woods (part)'],
+  ['Marsh', 'out', 'a boardwalk · reed beds · a drowned hut · a mudflat · a sunken tree line · a peat cutting · a misty pool · a stilt house', 'the Salt Marsh, Greyfen, the Weeping Mire', 'all but snow', 'the salt marsh'],
+  ['Farmland road', 'out', 'a crossroads · a burned farmstead · a hedge lane · a mill by fields · a wayside shrine · a toll gate · an orchard · a village edge', 'the North Road, Harrow Fields, Kingsway', 'all', 'the north road'],
+  ['River', 'out', 'a ford · a wooden bridge · a watermill · a shingle bank · a ferry landing · a weir · a rocky rapid · a willow bend', 'the River Ford, Millbrook, the Cold Run', 'all', 'the river ford, the old mill'],
+  ['Coast', 'out', 'a beach · sea cliffs · a wrecked ship · a fishing jetty · a sea cave mouth · a lighthouse foot · dunes · tide rocks', 'Wrecker\'s Bay, the Grey Strand, Saltcliff', 'clear, rain, storm, fog', 'new'],
+  ['Mountain pass', 'out', 'a pass · a rope-bridge gorge · a quarry · a scree slope · a cliff path · a frozen tarn · a cave mouth · a watch post', 'the High Pass, the Quarry, Wolftooth', 'all, snow often', 'the quarry'],
+  ['Ash wastes', 'out', 'burned trees · lava vents · a cinder field · an ash-buried village · a black glass ridge · a smoking crater · a dead riverbed · a charred shrine', 'the Ash Woods, the Cinders, Emberfall', 'clear, storm, ash', 'the ash woods'],
+  ['Ruins', 'out', 'a fallen colonnade · a broken plaza · a toppled statue · an overgrown arch · a sunken street · a ruined tower · a dry fountain · a crumbling amphitheatre', 'the Old Capital, Fallen Arden, the Drowned Stair', 'all', 'new'],
+  ['Crypt', 'in', 'an ossuary · a hall of burial niches · a collapsed vault · a stair down · a row of sarcophagi · a flooded crypt · a light shaft · a bone chapel', 'the Barrows, Saint Ivo\'s Crypt, the Deep Graves', 'through shafts and grates', 'new'],
+  ['Mine', 'in', 'a cart track · a timbered shaft · a crystal seam · a flooded gallery · a cave mouth · an ore hoist · a collapsed tunnel · a smelter', 'the Deep Delve, Copperhole, the Black Seam', 'through shafts and cave mouths', 'new'],
+  ['Castle keep', 'in', 'a great hall · a gatehouse · a barracks · a library · a kitchen · a chapel · a battlement walk · a dungeon', 'the Border Fort, Ravenhold, Castle Dunmore', 'through windows', 'the border fort'],
+  ['Temple', 'in', 'a nave · a crypt chapel · a cloister · a bell tower\'s foot · a flooded nave · a scriptorium · an altar dais · a ruined apse', 'the Sunken Chapel, Saint Ombra\'s, the Pale Abbey', 'through windows', 'the sunken chapel'],
+];
+const COLS = ['Fo', 'Ma', 'Rd', 'Ri', 'Co', 'Mt', 'As', 'Ru', 'Cr', 'Mi', 'Ke', 'Te'];
+const LEAN = [
+  ['Greenskins', 'hide tents, skull totems, spiked logs, torn red banners', [3,2,2,1,1,3,1,2,1,3,1,1]],
+  ['Vampires', 'black banners, bats, coffins, blood-red candles', [2,1,2,1,1,1,1,2,3,1,3,2]],
+  ['Skeletons', 'bone piles, broken grave markers, rusted shields, green grave-light', [1,2,1,1,1,1,2,3,3,2,2,2]],
+  ['Ghosts', 'cold mist, drifting lights, toppled candles, frost on stone', [1,3,1,2,2,1,1,2,3,1,3,2]],
+  ['Constructs', 'brass gears, steam pipes, scorch marks, broken automatons', [1,1,2,1,1,2,2,3,1,3,2,1]],
+  ['Gargoyles', 'cracked statues, empty plinths, stone rubble, carved wards', [1,1,1,1,2,3,1,3,2,1,2,3]],
+  ['Spirits', 'glowing wisps, totem poles, offerings, antlers in the trees', [3,2,1,3,1,2,1,2,1,1,1,2]],
+  ['Slimes', 'dripping ooze, dissolved bones, glistening pools, acid-eaten wood', [1,3,1,2,2,1,1,1,2,3,1,1]],
+  ['Demons', 'hellfire braziers, chains, charred ground, red sigils', [1,1,2,1,1,2,3,2,2,2,1,3]],
+  ['Cultists', 'candle rings, ritual circles, robed effigies, altars', [2,2,1,1,2,1,2,2,3,1,1,3]],
+  ['Eldritch', 'tentacles from cracks, staring eyes, warped stone, violet glow', [1,2,1,1,3,1,1,3,2,2,1,2]],
+  ['Ensorcelled thralls', 'deserted posts, empty armour, threads of dark light, a stranger\'s sigil', [1,1,3,2,1,1,1,1,1,2,3,2]],
+  ['Soldiers', 'tents in rows, a palisade, company banners, weapon racks', [2,1,3,3,1,2,1,1,1,1,3,1]],
+  ['Tribesmen', 'hide huts, bone fetishes, war drums, painted poles', [3,2,1,2,2,3,2,1,1,1,1,1]],
+  ['Inquisitors', 'pyres, gibbets, holy banners, burned books', [1,1,3,1,1,1,2,1,2,1,2,3]],
+  ['Insects', 'webs, egg sacs, husks, burrows', [3,3,1,1,1,1,2,2,2,3,1,1]],
+  ['Plants', 'vines, giant blooms, spore clouds, thorn walls', [3,3,1,2,1,1,1,3,1,1,1,1]],
+  ['Mermen', 'nets, shell totems, wrecked boats, tide pools', [1,2,1,3,3,1,1,1,1,1,1,2]],
+  ['Beasts', 'dens, gnawed bones, claw-marked trees, tracks', [3,2,2,2,1,3,1,1,1,2,1,1]],
+  ['Dragons', 'scorched rock, kobold huts, glints of gold, huge claw marks', [1,1,1,1,2,3,3,2,1,3,1,1]],
+  ['Bandits', 'lean-tos, loot piles, wanted posters, a cookfire', [3,1,3,3,2,2,1,2,1,1,2,1]],
+  ['Unknown', 'an empty camp, claw marks, mist, things half-seen', [1,1,1,1,1,1,1,1,1,1,1,1]],
+];
+{
+  const tb = document.querySelector('#types-table tbody');
+  for (const [n, w, spots, names, weather, today] of LT) {
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td><b>${n}</b></td><td>${w === 'in' ? 'indoors' : 'outdoors'}</td><td>${spots}</td><td>${names}</td><td>${weather}</td><td>${today}</td>`;
+    tb.appendChild(tr);
+  }
+  const t = document.getElementById('lean-table');
+  t.querySelector('thead').innerHTML = '<tr><th>Enemy type</th>' + COLS.map((c, i) => `<th class="c" title="${LT[i][0]}">${c}</th>`).join('') + '<th>Signs on the place</th></tr>';
+  const tb2 = t.querySelector('tbody');
+  for (const [n, signs, w] of LEAN) {
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td><b>${n}</b></td>` + w.map(x => `<td class="w w${x}">${x}</td>`).join('') + `<td class="note">${signs}</td>`;
+    tb2.appendChild(tr);
+  }
+  const tr = document.createElement('tr');
+  tr.innerHTML = '<td class="note" colspan="14">Columns: ' + COLS.map((c, i) => `${c} ${LT[i][0]}`).join(' · ') + '. Indoors: Cr, Mi, Ke, Te.</td>';
+  tb2.appendChild(tr);
+}
+
+// ---------- the demo stage ----------
+const cv = document.getElementById('cv'), cx = cv.getContext('2d'), W = cv.width, H = cv.height;
+const IMG = {};
+const load = k => IMG[k] || (IMG[k] = Object.assign(new Image(), { src: A[k] }));
+Object.keys(A).forEach(load);
+const PAIRS = {
+  forest: { name: 'Greenskins in the Forest', indoor: false, foe: 'u-orc-idle',
+    A: [['forest-camp-A', 'the camp'], ['forest-path-A', 'the trail'], ['forest-lair-A', 'the lair']], B: [['forest-camp-B', 'the camp']], C: true },
+  keep: { name: 'Vampires in the Castle keep', indoor: true, foe: 'u-vamp-idle',
+    A: [['keep-hall-A', 'the great hall'], ['keep-lair-A', 'the throne room (lair)']], B: [['keep-hall-B', 'the great hall']], C: false },
+};
+const HOURS = ['as painted', 'morning', 'noon', 'dusk', 'night'], WEATHERS = ['clear', 'rain', 'storm', 'fog', 'snow'];
+const S = { pair: 'forest', method: 'A', scene: 0, hour: 'as painted', weather: 'clear', units: true, walk: false };
+
+function seg(rowId, items, get, set, dis) {
+  const row = document.getElementById(rowId);
+  row.querySelectorAll('button').forEach(b => b.remove());
+  items.forEach(([v, label]) => {
+    const b = document.createElement('button'); b.className = 'seg'; b.type = 'button'; b.textContent = label; b.id = `${rowId}-${String(v).replace(/\W+/g, '-')}`;
+    b.setAttribute('aria-pressed', String(get() === v)); if (dis && dis(v)) b.disabled = true;
+    b.onclick = () => { set(v); ui(); };
+    row.appendChild(b);
+  });
+}
+function scenes() { const p = PAIRS[S.pair]; return S.method === 'C' ? [['C', 'the camp, as layers']] : p[S.method]; }
+function ui() {
+  const p = PAIRS[S.pair];
+  if (S.method === 'C' && !p.C) S.method = 'B';
+  if (S.scene >= scenes().length) S.scene = 0;
+  seg('r-pair', Object.entries(PAIRS).map(([k, v]) => [k, v.name]), () => S.pair, v => { S.pair = v; S.scene = 0; });
+  seg('r-method', [['A', 'A · one whole painting'], ['B', 'B · code-filled sky'], ['C', 'C · layers']], () => S.method, v => { S.method = v; S.scene = 0; }, v => v === 'C' && !p.C);
+  seg('r-scene', scenes().map((s, i) => [i, s[1]]), () => S.scene, v => { S.scene = v; });
+  seg('r-hour', HOURS.map(h => [h, h]), () => S.hour, v => { S.hour = v; });
+  seg('r-weather', WEATHERS.map(w => [w, w]), () => S.weather, v => { S.weather = v; });
+  seg('r-show', [['units', 'the squad and a foe'], ['walk', 'play the walk']], () => null, v => { S[v] = !S[v]; });
+  document.getElementById('r-show-units').setAttribute('aria-pressed', String(S.units));
+  document.getElementById('r-show-walk').setAttribute('aria-pressed', String(S.walk));
+  const cap = { A: 'A: one whole painting, sky included', B: 'B: sky keyed out, a painted sky filled in by code', C: 'C: sky + far + middle + ground layers, parallax' }[S.method];
+  document.getElementById('cap').textContent = `${p.name} · ${cap}` + (S.method === 'A' && p.indoor && S.weather !== 'clear' ? ' · indoors, A cannot keep weather to the windows' : '');
+  measure(); graded.clear();
+}
+function measure() {
+  const ids = S.method === 'C' ? ['forest-far-C', 'forest-mid-C', 'forest-ground-C'] : [scenes()[S.scene][0]];
+  const f = (id) => { const c = CHECKS[id]; if (!c) return ''; const k = c.keyed_top_mid_bottom;
+    return `${id}: ${c.size.join('×')}` + (k ? `; keyed share top / middle / bottom ${k.map(x => Math.round(x * 100) + '%').join(' / ')}; pinkish pixels left in the kept land ${(c.pink_left_in_kept * 100).toFixed(1)}%` : '') + `; detail top / middle / bottom ${c.busy_top_mid_bottom.join(' / ')}`; };
+  document.getElementById('measure').textContent = 'Measured in code (Claude has not viewed these images): ' + ids.map(f).join(' · ') + '. A calmer bottom band means a clearer walking ground.';
+}
+
+// the grades: [multiply colour, then a brightness lift]
+const GRADE = { 'as painted': null, morning: [255, 228, 200], noon: null, dusk: [255, 160, 115], night: [70, 88, 150] };
+const WGRADE = { clear: null, rain: [165, 175, 190], storm: [120, 130, 150], fog: [215, 220, 225], snow: [210, 222, 240] };
+const graded = new Map();
+function gradeOf(key) { // the land graded for hour + weather, cached per image
+  const k = key + '|' + S.hour + '|' + S.weather + '|' + (PAIRS[S.pair].indoor ? 'in' : 'out');
+  if (graded.has(k)) return graded.get(k);
+  const im = load(key); if (!im.complete || !im.naturalWidth) return null;
+  const c = document.createElement('canvas'); c.width = im.naturalWidth; c.height = im.naturalHeight;
+  const g = c.getContext('2d'); g.drawImage(im, 0, 0);
+  const indoor = PAIRS[S.pair].indoor && S.method !== 'A';
+  let hc = GRADE[S.hour];
+  if (indoor && S.hour === 'night') hc = [125, 100, 90]; // a candle-lit room at night
+  for (const col of [hc, indoor ? null : WGRADE[S.weather]]) {
+    if (!col) continue;
+    g.globalCompositeOperation = 'multiply'; g.fillStyle = `rgb(${col})`; g.fillRect(0, 0, c.width, c.height);
+  }
+  g.globalCompositeOperation = 'destination-in'; g.drawImage(im, 0, 0); g.globalCompositeOperation = 'source-over';
+  graded.set(k, c); return c;
+}
+function skyKey() {
+  if (S.weather === 'rain' || S.weather === 'storm' || S.weather === 'snow') return 'sky-storm';
+  if (S.hour === 'dusk' || S.hour === 'night') return 'sky-dusk';
+  return 'sky-day';
+}
+const STARS = Array.from({ length: 140 }, (_, i) => [(i * 997) % W, (i * 613) % (H * .55), (i % 3) + .5]);
+function drawSky(t, pan) {
+  const im = load(skyKey()); if (!im.complete) return;
+  const w = W * 1.25, x = -((pan * .15 + t * .004) % (w - W));
+  cx.drawImage(im, x, 0, w, H);
+  if (S.hour === 'night') { cx.fillStyle = 'rgba(10,16,48,.62)'; cx.fillRect(0, 0, W, H);
+    if (S.weather === 'clear' || S.weather === 'fog') { cx.fillStyle = '#fff'; for (const [sx, sy, r] of STARS) { cx.globalAlpha = .4 + .4 * Math.sin(t / 700 + sx); cx.fillRect(sx, sy, r, r); } cx.globalAlpha = 1; } }
+  if (S.hour === 'morning') { cx.fillStyle = 'rgba(255,200,150,.18)'; cx.fillRect(0, 0, W, H); }
+  if (S.weather === 'snow') { cx.fillStyle = 'rgba(220,228,240,.35)'; cx.fillRect(0, 0, W, H); }
+  if (S.weather === 'fog') { cx.fillStyle = 'rgba(220,224,228,.45)'; cx.fillRect(0, 0, W, H); }
+  weather(t, .45, true); // far weather lives on the sky layer, so indoors it shows only through windows
+}
+// particles
+const DROPS = Array.from({ length: 260 }, (_, i) => ({ x: Math.random() * W, y: Math.random() * H, v: .8 + Math.random() * .6 }));
+let flash = 0, bolt = null;
+function weather(t, depth, far) {
+  if (S.weather === 'rain' || S.weather === 'storm') {
+    cx.strokeStyle = far ? 'rgba(200,210,230,.35)' : 'rgba(210,220,240,.5)'; cx.lineWidth = far ? 1 : 1.6; cx.beginPath();
+    for (const d of DROPS) { const sp = (S.weather === 'storm' ? 1.7 : 1.2) * d.v * (far ? .6 : 1);
+      const y = (d.y + t * sp * (far ? .9 : 1.4)) % H, x = (d.x - y * .18 + W) % W; const len = (far ? 10 : 22) * d.v;
+      cx.moveTo(x, y); cx.lineTo(x - len * .18, y + len); }
+    cx.stroke();
+  }
+  if (S.weather === 'snow') { cx.fillStyle = far ? 'rgba(255,255,255,.55)' : 'rgba(255,255,255,.9)';
+    for (const d of DROPS) { const y = (d.y + t * .05 * d.v * (far ? .6 : 1)) % H, x = (d.x + Math.sin(t / 900 + d.y) * 20 + W) % W; const r = far ? 1.4 : 2.4 * d.v; cx.fillRect(x, y, r, r); } }
+  if (S.weather === 'storm' && far) {
+    if (!bolt && Math.random() < .006) { flash = 1; let x = W * (.2 + Math.random() * .6), y = 0; bolt = [[x, y]]; while (y < H * .5) { x += (Math.random() - .5) * 60; y += 30 + Math.random() * 30; bolt.push([x, y]); } }
+    if (bolt) { cx.strokeStyle = `rgba(235,240,255,${flash})`; cx.lineWidth = 3; cx.beginPath(); bolt.forEach(([x, y], i) => i ? cx.lineTo(x, y) : cx.moveTo(x, y)); cx.stroke(); }
+  }
+}
+function fog(t) { if (S.weather !== 'fog') return;
+  for (let i = 0; i < 6; i++) { const x = ((i * 300 + t * .02 * (i % 2 ? 1 : -1)) % (W + 600)) - 300, y = H * (.45 + (i % 3) * .14);
+    const g = cx.createRadialGradient(x, y, 0, x, y, 420); g.addColorStop(0, 'rgba(225,230,235,.45)'); g.addColorStop(1, 'rgba(225,230,235,0)'); cx.fillStyle = g; cx.fillRect(x - 420, y - 420, 840, 840); } }
+function drawCover(img, ox, zoom) { // a scene image filling the stage, with a slow pan
+  const s = Math.max(W / img.width, H / img.height) * zoom, w = img.width * s, h = img.height * s;
+  cx.drawImage(img, (W - w) / 2 - ox, (H - h) / 2, w, h);
+}
+function drawTiled(img, speed, pan) { // mirrored copies side by side, so the edges meet
+  const s = H / img.height, w = img.width * s; let x = -((pan * speed) % (2 * w));
+  for (let i = 0; x + i * w < W; i++) { const flip = i % 2 === 1, X = x + i * w;
+    if (flip) { cx.save(); cx.translate(X + w, 0); cx.scale(-1, 1); cx.drawImage(img, 0, 0, w, H); cx.restore(); } else cx.drawImage(img, X, 0, w, H); }
+}
+function units(t) {
+  if (!S.units) return;
+  const foot = H * .93, walking = S.walk, step = Math.floor(t / 180) % 2;
+  ['brann', 'lyse', 'mira'].forEach((k, i) => {
+    const im = load(`u-${k}-${walking ? (step ? 'walk' : 'walk-b') : 'idle'}`); if (!im.complete) return;
+    const h = H * .40, w = h * im.width / im.height, x = W * (.08 + i * .12) + (walking ? Math.sin(t / 300 + i) * 4 : 0);
+    cx.drawImage(im, x, foot - h + (walking && step ? -3 : 0), w, h);
+  });
+  if (!walking) { const im = load(PAIRS[S.pair].foe); if (im.complete) { const h = H * .60, w = h * im.width / im.height; cx.drawImage(im, W * .68, foot - h, w, h); } }
+}
+let pan = 0, last = 0, cutAt = 0, from = null;
+function frame(t) {
+  const dt = Math.min(50, t - (last || t)); last = t;
+  if (flash > 0) { flash -= dt / 400; if (flash <= 0) { flash = 0; bolt = null; } }
+  if (S.walk) pan += dt * .12;
+  cx.fillStyle = '#000'; cx.fillRect(0, 0, W, H);
+  const p = PAIRS[S.pair];
+  if (S.method === 'C') {
+    drawSky(t, pan);
+    for (const [k, sp] of [['forest-far-C', .25], ['forest-mid-C', .6], ['forest-ground-C', 1]]) { const g = gradeOf(k); if (g) drawTiled(g, sp, pan); }
+  } else {
+    const list = scenes();
+    if (S.walk && t - cutAt > 5200 && list.length > 1) { from = S.scene; S.scene = (S.scene + 1) % list.length; cutAt = t; pan = 0; }
+    const draw = (i, alpha) => {
+      const key = list[i][0], g = gradeOf(key);
+      if (!g) return; cx.globalAlpha = alpha;
+      drawCover(g, S.walk ? Math.min(pan * .15, 90) - 45 : 0, S.walk ? 1.08 : 1);
+      cx.globalAlpha = 1;
+    };
+    if (S.method === 'B') drawSky(t, pan + (S.walk ? t * .05 : 0));
+    const fade = from !== null ? Math.min(1, (t - cutAt) / 700) : 1;
+    if (from !== null && fade < 1) { draw(from, 1 - fade); draw(S.scene, fade); } else { from = null; draw(S.scene, 1); }
+  }
+  units(t);
+  const indoorKept = p.indoor && S.method !== 'A';
+  if (!indoorKept) { weather(t, 1, false); fog(t); if (S.weather === 'storm' && S.method === 'A' && Math.random() < .004) flash = 1; }
+  if (flash > 0 && !indoorKept) { cx.fillStyle = `rgba(230,235,255,${flash * .35})`; cx.fillRect(0, 0, W, H); }
+  requestAnimationFrame(frame);
+}
+ui(); requestAnimationFrame(frame);
+</script>

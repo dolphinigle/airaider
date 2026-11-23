@@ -1,0 +1,185 @@
+{
+ "forest-camp-A": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   12.0,
+   15.7,
+   11.3
+  ]
+ },
+ "forest-camp-B": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   11.0,
+   12.6,
+   12.6
+  ],
+  "keyed_top_mid_bottom": [
+   0.23,
+   0.0,
+   0.0
+  ],
+  "keyed_all": 0.092,
+  "soft_edge_px_share": 0.0098,
+  "pink_left_in_kept": 0.0069
+ },
+ "forest-far-C": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   0.6,
+   4.9,
+   5.9
+  ],
+  "keyed_top_mid_bottom": [
+   0.998,
+   0.494,
+   0.0
+  ],
+  "keyed_all": 0.572,
+  "soft_edge_px_share": 0.0029,
+  "pink_left_in_kept": 0.0035
+ },
+ "forest-ground-C": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   0.5,
+   11.7,
+   15.7
+  ],
+  "keyed_top_mid_bottom": [
+   1.0,
+   0.446,
+   0.0
+  ],
+  "keyed_all": 0.556,
+  "soft_edge_px_share": 0.003,
+  "pink_left_in_kept": 0.0035
+ },
+ "forest-lair-A": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   11.9,
+   13.3,
+   9.1
+  ]
+ },
+ "forest-mid-C": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   9.9,
+   11.0,
+   0.5
+  ],
+  "keyed_top_mid_bottom": [
+   0.398,
+   0.145,
+   1.0
+  ],
+  "keyed_all": 0.46,
+  "soft_edge_px_share": 0.0136,
+  "pink_left_in_kept": 0.0198
+ },
+ "forest-path-A": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   12.8,
+   11.7,
+   9.3
+  ]
+ },
+ "keep-hall-A": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   10.1,
+   12.9,
+   8.5
+  ]
+ },
+ "keep-hall-B": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   9.2,
+   11.8,
+   9.1
+  ],
+  "keyed_top_mid_bottom": [
+   0.148,
+   0.004,
+   0.0
+  ],
+  "keyed_all": 0.061,
+  "soft_edge_px_share": 0.0041,
+  "pink_left_in_kept": 0.0026
+ },
+ "keep-lair-A": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   10.8,
+   14.4,
+   7.4
+  ]
+ },
+ "sky-day": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   2.8,
+   2.6,
+   1.9
+  ]
+ },
+ "sky-dusk": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   2.2,
+   3.0,
+   3.0
+  ]
+ },
+ "sky-storm": {
+  "size": [
+   1824,
+   1024
+  ],
+  "busy_top_mid_bottom": [
+   2.6,
+   2.4,
+   4.9
+  ]
+ }
+}

@@ -1,6 +1,6 @@
 # The presentation: the plan
 
-> The road from the approved mocks ([presentation.md](presentation.md), E-0394 to E-0397) to the presentation in the game. The designer's order (D-1103 point 197): (1) quest locations, (2) skill-check nodes, (3) the effects system together with enemy generation, which is tested first on a few enemies. Each step is designed with the designer, then piloted small, then run in full. **No image run starts before the designer has settled its set** (points 157, 159), except the step-3 test the designer ordered.
+> The road from the approved mocks ([presentation.md](presentation.md), E-0394 to E-0397) to the presentation in the game. The designer's order (D-1103 points 197, 199): (1) quest locations, (2) skill-check nodes, (3) the effects system, tried on enemies before mercs. **Now: step 1**, the system and an image-method demo on the Quest Locations page (E-0398, https://claude.ai/artifact/KDdizXRfpkNVwTi889waX1). Claude's own gpt-image spend is capped at $2 (point 200). Each step is designed with the designer, then piloted small, then run in full. **No image run starts before the designer has settled its set** (points 157, 159), except the step-3 test the designer ordered.
 
 ## The working rules for these steps
 
@@ -8,7 +8,7 @@
 - **Image runs go on Batch at medium quality,** with no re-rolls and `cost.json` logged (the standing rules).
 - **The cheap vision model** is Haiku through the `claude -p` CLI on the subscription. It is already the game's transport (`v5/src/ai/claude.ts`), so no new key is needed. The 50-frame trial compares it with Sonnet; an OpenAI mini model is the fallback.
 
-## Step 3 first: enemy sheets without painted effects, and their anchor points (the test)
+## Step 3 (last, point 199): the effects system, tried on enemies first: sheets without painted effects, and their anchor points
 
 The test that gates the full enemy run (point 180). Claude's proposed order:
 

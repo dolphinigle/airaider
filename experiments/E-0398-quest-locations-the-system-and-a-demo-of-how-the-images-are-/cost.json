@@ -1,0 +1,275 @@
+[
+ {
+  "at": "2026-11-23T12:04:57.545Z",
+  "tag": "sky-day",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 53,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 53
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 355
+  },
+  "cost": 0.00932
+ },
+ {
+  "at": "2026-11-23T12:05:23.988Z",
+  "tag": "forest-lair-A",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 208,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 208
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 510
+  },
+  "cost": 0.0101
+ },
+ {
+  "at": "2026-11-23T12:05:24.782Z",
+  "tag": "forest-path-A",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 199,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 199
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 501
+  },
+  "cost": 0.01005
+ },
+ {
+  "at": "2026-11-23T12:05:26.899Z",
+  "tag": "forest-camp-A",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 208,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 208
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 510
+  },
+  "cost": 0.0101
+ },
+ {
+  "at": "2026-11-23T12:05:41.496Z",
+  "tag": "keep-hall-A",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 204,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 204
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 506
+  },
+  "cost": 0.01008
+ },
+ {
+  "at": "2026-11-23T12:05:45.031Z",
+  "tag": "keep-lair-A",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 187,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 187
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 489
+  },
+  "cost": 0.01
+ },
+ {
+  "at": "2026-11-23T12:05:49.345Z",
+  "tag": "forest-camp-B",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 253,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 253
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 555
+  },
+  "cost": 0.01033
+ },
+ {
+  "at": "2026-11-23T12:05:57.442Z",
+  "tag": "keep-hall-B",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 249,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 249
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 551
+  },
+  "cost": 0.0103
+ },
+ {
+  "at": "2026-11-23T12:05:58.334Z",
+  "tag": "forest-far-C",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 130,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 130
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 432
+  },
+  "cost": 0.00971
+ },
+ {
+  "at": "2026-11-23T12:06:09.236Z",
+  "tag": "forest-mid-C",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 148,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 148
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 450
+  },
+  "cost": 0.0098
+ },
+ {
+  "at": "2026-11-23T12:06:12.794Z",
+  "tag": "forest-ground-C",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 120,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 120
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 422
+  },
+  "cost": 0.00966
+ },
+ {
+  "at": "2026-11-23T12:06:12.830Z",
+  "tag": "sky-dusk",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 50,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 50
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 352
+  },
+  "cost": 0.00931
+ },
+ {
+  "at": "2026-11-23T12:06:23.523Z",
+  "tag": "sky-storm",
+  "size": "1824x1024",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 51,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 51
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 353
+  },
+  "cost": 0.00932
+ }
+]
