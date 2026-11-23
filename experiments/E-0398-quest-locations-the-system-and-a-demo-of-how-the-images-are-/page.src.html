@@ -112,7 +112,7 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
   <p class="lede">Where a quest happens and what you watch while it plays. The system, version 16: the 220 LOCATIONS; the reward list first, every skill check's possible effects (points 208-217), then curios and rooms, on ten wide location types, a LOCATION for every pair with an enemy type, rooms walked through one by one, and how a quest's nodes (fights, checks, the treasure) map onto rooms. In the form of the enemy design (Foe Archetypes).</p>
   <div class="legend"><span class="tag dec">decided</span> the designer's ruling <span class="tag pro">Claude</span> Claude's proposal <span class="tag open">open</span> for the designer</div>
   <nav>
-    <a href="#concepts">1 · The concepts</a><a href="#curios"><b>The curios and rooms (version 22, trial)</b></a><a href="#matrix">The 220 LOCATIONS (version 16)</a><a href="#effects">The reward list (version 13)</a><a href="#model">Rooms and curios (version 7, drafts)</a><a href="#v3">What changed in version 3</a><a href="#types">2 · The ten location types</a><a href="#lean">3 · Enemy types weight them</a>
+    <a href="#concepts">1 · The concepts</a><a href="#curios"><b>The curios and rooms (version 23, trial)</b></a><a href="#matrix">The 220 LOCATIONS (version 16)</a><a href="#effects">The reward list (version 13)</a><a href="#model">Rooms and curios (version 7, drafts)</a><a href="#v3">What changed in version 3</a><a href="#types">2 · The ten location types</a><a href="#lean">3 · Enemy types weight them</a>
     <a href="#locs">4 · A LOCATION and its rooms</a><a href="#nodes">5 · Quest nodes, rooms and curios</a><a href="#light">6 · Hour, weather, particles</a>
     <a href="#import">7 · Making a room</a><a href="#count">8 · Count and cost</a><a href="#games">9 · What other games do</a><a href="#ask">10 · For the designer</a>
     <a href="#demo">Appendix · round 1</a>
@@ -208,7 +208,7 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
 </section>
 
 <section id="curios">
-  <div class="sec-head"><div class="eyebrow">Version 22 · points 221-227 · a trial on one LOCATION</div><h2>The curios and rooms of a LOCATION <span class="tag pro">Claude's draft</span></h2></div>
+  <div class="sec-head"><div class="eyebrow">Version 23 · points 221-228 · a trial on one LOCATION</div><h2>The curios and rooms of a LOCATION <span class="tag pro">Claude's draft</span></h2></div>
   <ul class="rules">
     <li class="dec"><b>One list of curios a LOCATION, each naming what it holds</b> (point 225): "Buried strongbox: gold, valuable item"; a prison cell: recruit, captive. Every prize and hazard is held by one curio, or two when both are strong and distinct, and at most two of the 13 by two (points 221-222). Generic where it can be; a curio that shows the enemy or the place is welcome. A closing pass merges the curios that are the same thing across LOCATIONS.</li>
     <li class="dec"><b>Recruit and captive curios draw their person, kept unspecific</b> (points 222-223): the curio names the situation ("Bandit about to quit"), and its look draws a character who need not match the ticket: a silhouette, a figure from behind, a face in shadow or hair; what the scene needs is fine (a bare-chested captive). The same for a lurker: the dark shape of the archer in the blind.</li>
@@ -221,6 +221,28 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
     <li class="pro"><b>Placing a quest:</b> the boss takes a boss room first; the other nodes take rooms without a boss spot when they can, so the lair stays for the boss. The button below deals one at random.</li>
     <li class="pro"><b>The trial:</b> Bandits in the Wilderness, written by Claude, before the 219 others go to the agents (one agent a location type).</li>
   </ul>
+  <h3>Particles: what each room's painting gives off <span class="tag dec">point 228</span></h3>
+  <ul class="rules">
+    <li class="dec"><b>Each room lists its particle effects:</b> a type and the thing in the painting that gives it ("the torches on the log wall"). The room's look names every source, so the painting has it. Most rooms have some, so night scenes glow.</li>
+    <li class="dec"><b>A cheap vision model (Haiku) reads each room image once</b> for every particle's coordinates, type and colour; code draws the effect.</li>
+    <li class="pro"><b>Most rooms glow:</b> at least two in three, and every boss room. A room uses its place's own light: glowing mushrooms in a cave, wisps in a spirit wood, a chandelier and lit windows in a castle, not a torch everywhere. <span class="tag pro">Claude's</span></li>
+  </ul>
+  <div class="scroll"><table><thead><tr><th>Type</th><th>Glows</th><th>Sources</th><th>The code effect</th></tr></thead><tbody>
+    <tr><td><b>flame</b></td><td>yes</td><td>a torch, candle, lantern, brazier, campfire, chandelier</td><td>a flicker and a warm glow, strongest at night</td></tr>
+    <tr><td><b>embers</b></td><td>yes</td><td>a big fire, coals, a forge</td><td>sparks rising and fading</td></tr>
+    <tr><td><b>window</b></td><td>yes</td><td>a window or doorway lit from inside</td><td>a steady warm glow at dusk and night</td></tr>
+    <tr><td><b>magic</b></td><td>yes</td><td>a crystal, sigil, rift, runes</td><td>a cool, slow pulse</td></tr>
+    <tr><td><b>fungi</b></td><td>yes</td><td>glowing mushrooms or moss</td><td>a soft pulse, a few spores</td></tr>
+    <tr><td><b>wisps</b></td><td>yes</td><td>spirit lights</td><td>glowing orbs drifting about the source</td></tr>
+    <tr><td><b>fireflies</b></td><td>yes</td><td>over grass, reeds, brambles</td><td>tiny blinking points over an area, dusk and night</td></tr>
+    <tr><td><b>smoke</b></td><td>no</td><td>a chimney, a mound, a smouldering ruin</td><td>a slow plume rising</td></tr>
+    <tr><td><b>leaves</b></td><td>no</td><td>a canopy, a tree</td><td>leaves falling and drifting</td></tr>
+    <tr><td><b>motes</b></td><td>no</td><td>a shaft of light</td><td>dust floating in the shaft, by day</td></tr>
+    <tr><td><b>mist</b></td><td>no</td><td>low ground, water</td><td>a low band drifting slowly</td></tr>
+    <tr><td><b>water</b></td><td>no</td><td>a stream, a pool, a wet wall</td><td>glints, ripples, drips</td></tr>
+    <tr><td><b>ash</b></td><td>no</td><td>a burning place</td><td>cinders drifting down</td></tr>
+  </tbody></table></div>
+  <p class="note">The location type's ambient particles (section 2: drifting leaves, sand, spray) stay too; these are the room's own.</p>
   <div class="mx-tools"><label>LOCATION <select id="cu-pick"></select></label> <span class="note" id="cu-count"></span></div>
   <div id="cu-view" style="display:flex;flex-direction:column;gap:16px"></div>
 </section>
@@ -644,6 +666,7 @@ const LEAN = [
 {
   const KEYS = [['gold','Gold','prize'],['lootbox','Loot box','prize'],['recruit','Recruit ticket','prize'],['captive','Captive ticket','prize'],['material','Material ticket','prize'],['goods','Goods','prize'],['item','Valuable item','prize'],
     ['healing','Healing','hazard'],['injure','Injure','hazard'],['strengthen','Strengthen','hazard'],['weaken','Weaken','hazard'],['gate','Gate','hazard · hard+'],['wound','Wound','hazard']];
+  const GLOWS = ['flame', 'embers', 'window', 'magic', 'fungi', 'wisps', 'fireflies'];
   const pick = document.getElementById('cu-pick'), view = document.getElementById('cu-view');
   CURIOS.forEach((d, i) => pick.insertAdjacentHTML('beforeend', `<option value="${i}">${d.enemy} in the ${d.locationType}: ${d.location}</option>`));
   const n = CURIOS.reduce((a, d) => a + d.curios.length, 0);
@@ -682,11 +705,11 @@ const LEAN = [
     for (const c of d.curios) h += `<tr><td><b>${c.name}</b><div class="fm">${c.form}</div></td><td>${c.holds.map(k => `<span class="chip ${KEYS.findIndex(x => x[0] === k) < 7 ? 'h-curio' : 'h-boss'}">${LBL[k]}</span>`).join('')}</td><td>${chips([c.type], 'ty')}</td><td>${chips(c.skills)}</td><td class="note">${c.look}</td></tr>`;
     h += '<p class="note">Who holds each prize and hazard: ' + KEYS.map(([k, l]) => `<b>${l}</b> ${d.curios.filter(c => c.holds.includes(k)).map(c => c.name).join(' or ')}`).join(' · ') + '.</p>';
     h += '</tbody></table></div>';
-    h += `<h3>Its ${d.rooms.length} rooms</h3><div class="scroll"><table class="cu"><thead><tr><th>Room</th><th>Hosts</th><th>Curio types that can stand here</th><th>Its look</th></tr></thead><tbody>`;
-    for (const r of d.rooms) h += `<tr><td class="k">${r.name}</td><td>${r.hosts.map(x => `<span class="chip h-${x}">${x}</span>`).join('')}</td><td>${chips(r.curioTypes, 'ty') || '<span class="note">none</span>'}</td><td class="note">${r.look}</td></tr>`;
+    h += `<h3>Its ${d.rooms.length} rooms</h3><div class="scroll"><table class="cu"><thead><tr><th>Room</th><th>Hosts</th><th>Curio types that can stand here</th><th>Particles</th><th>Its look</th></tr></thead><tbody>`;
+    for (const r of d.rooms) h += `<tr><td class="k">${r.name}</td><td>${r.hosts.map(x => `<span class="chip h-${x}">${x}</span>`).join('')}</td><td>${chips(r.curioTypes, 'ty') || '<span class="note">none</span>'}</td><td>${(r.particles || []).map(q => `<div><span class="chip ${GLOWS.includes(q.type) ? 'h-curio' : ''}">${q.type}</span> <span class="note">${q.source}</span></div>`).join('')}</td><td class="note">${r.look}</td></tr>`;
     h += '</tbody></table></div>';
     const per = [...used].map(t => `${t} ${d.rooms.filter(r => r.curioTypes.includes(t)).length}`).join(' · ');
-    h += `<p class="note">Rooms each curio type can use: ${per}. Fight rooms ${d.rooms.filter(r => r.hosts.includes('fight')).length}, boss rooms ${d.rooms.filter(r => r.hosts.includes('boss')).length}.</p>`;
+    h += `<p class="note">Rooms each curio type can use: ${per}. Fight rooms ${d.rooms.filter(r => r.hosts.includes('fight')).length}, boss rooms ${d.rooms.filter(r => r.hosts.includes('boss')).length}, rooms that glow at night ${d.rooms.filter(r => (r.particles || []).some(q => GLOWS.includes(q.type))).length} of ${d.rooms.length}.</p>`;
     h += `<div><button class="btn" id="cu-deal">Deal a quest here</button></div><div class="deal" id="cu-out"></div>`;
     view.innerHTML = h;
     const out = document.getElementById('cu-out');

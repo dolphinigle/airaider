@@ -204,7 +204,7 @@
  "rooms": [
   {
    "name": "Forest track",
-   "look": "a rutted cart road under tall oaks, a wanted poster nailed to a trunk",
+   "look": "a rutted cart road under tall oaks, a wanted poster and a hanging lantern on a post at the roadside",
    "curioTypes": [
     "Lucky find",
     "Rescue",
@@ -216,11 +216,21 @@
    "hosts": [
     "curio",
     "fight"
+   ],
+   "particles": [
+    {
+     "type": "flame",
+     "source": "the lantern on the roadside post"
+    },
+    {
+     "type": "leaves",
+     "source": "the oak canopy"
+    }
    ]
   },
   {
    "name": "Toll crossing",
-   "look": "a plank bridge over a gully, a rope barrier and a toll post at its end",
+   "look": "a plank bridge over a misty gully, a rope barrier and two torch-topped toll posts at its end",
    "curioTypes": [
     "Stash",
     "Capture",
@@ -229,11 +239,21 @@
    "hosts": [
     "curio",
     "fight"
+   ],
+   "particles": [
+    {
+     "type": "flame",
+     "source": "the torches on the toll posts"
+    },
+    {
+     "type": "mist",
+     "source": "the gully under the bridge"
+    }
    ]
   },
   {
    "name": "Lookout tree",
-   "look": "the foot of a huge oak with a ladder up to a plank platform in its crown",
+   "look": "the foot of a huge oak with a ladder up to a plank platform in its crown, a lantern hung from the platform",
    "curioTypes": [
     "Capture",
     "Arms cache",
@@ -243,11 +263,21 @@
    "hosts": [
     "curio",
     "fight"
+   ],
+   "particles": [
+    {
+     "type": "flame",
+     "source": "the lantern under the platform"
+    },
+    {
+     "type": "leaves",
+     "source": "the oak's crown"
+    }
    ]
   },
   {
    "name": "Bramble hollow",
-   "look": "a dip choked with brambles round a trickle of water, a dry overhang at one side",
+   "look": "a damp dip choked with brambles round a trickle of water, a dry overhang at one side",
    "curioTypes": [
     "Harvest",
     "Rest spot",
@@ -257,11 +287,25 @@
    "hosts": [
     "curio",
     "fight"
+   ],
+   "particles": [
+    {
+     "type": "fireflies",
+     "source": "over the brambles"
+    },
+    {
+     "type": "mist",
+     "source": "along the hollow's floor"
+    },
+    {
+     "type": "water",
+     "source": "the trickle of water"
+    }
    ]
   },
   {
    "name": "Charcoal clearing",
-   "look": "smoking charcoal mounds in a clearing, a turf hut and stacked wood",
+   "look": "smouldering charcoal mounds in a clearing, glowing vents in their sides, a turf hut and stacked wood",
    "curioTypes": [
     "Rest spot",
     "Storage",
@@ -270,11 +314,21 @@
    "hosts": [
     "curio",
     "fight"
+   ],
+   "particles": [
+    {
+     "type": "smoke",
+     "source": "the charcoal mounds"
+    },
+    {
+     "type": "embers",
+     "source": "the mounds' glowing vents"
+    }
    ]
   },
   {
    "name": "The old oak glade",
-   "look": "a sunlit glade round one ancient oak, ferns and fallen branches",
+   "look": "a glade round one ancient oak, a shaft of light through the canopy, ferns and fallen branches",
    "curioTypes": [
     "Harvest",
     "Hidden treasure",
@@ -283,11 +337,25 @@
    "hosts": [
     "curio",
     "fight"
+   ],
+   "particles": [
+    {
+     "type": "motes",
+     "source": "the shaft of light"
+    },
+    {
+     "type": "fireflies",
+     "source": "round the ancient oak"
+    },
+    {
+     "type": "leaves",
+     "source": "the canopy"
+    }
    ]
   },
   {
    "name": "Robbers' camp",
-   "look": "lean-tos round a cookfire, loot piled under tarps, a stewpot on a tripod",
+   "look": "lean-tos round a cookfire, lanterns hung from their poles, loot piled under tarps, a stewpot on a tripod",
    "curioTypes": [
     "Stash",
     "Rescue",
@@ -298,6 +366,20 @@
    "hosts": [
     "curio",
     "fight"
+   ],
+   "particles": [
+    {
+     "type": "flame",
+     "source": "the cookfire"
+    },
+    {
+     "type": "embers",
+     "source": "the cookfire"
+    },
+    {
+     "type": "flame",
+     "source": "the lanterns on the lean-to poles"
+    }
    ]
   },
   {
@@ -312,6 +394,20 @@
    "hosts": [
     "curio",
     "fight"
+   ],
+   "particles": [
+    {
+     "type": "water",
+     "source": "the ford's ripples"
+    },
+    {
+     "type": "mist",
+     "source": "over the reeds"
+    },
+    {
+     "type": "fireflies",
+     "source": "among the reeds"
+    }
    ]
   },
   {
@@ -325,11 +421,17 @@
    "hosts": [
     "curio",
     "fight"
+   ],
+   "particles": [
+    {
+     "type": "leaves",
+     "source": "the low branches"
+    }
    ]
   },
   {
    "name": "Hilltop clearing",
-   "look": "a bare rise above the treetops, a cold beacon pile of logs, wind-bent grass",
+   "look": "a bare rise above the treetops, a beacon fire smouldering on a pile of logs, wind-bent grass",
    "curioTypes": [
     "Capture",
     "Stash",
@@ -338,24 +440,62 @@
    "hosts": [
     "curio",
     "fight"
+   ],
+   "particles": [
+    {
+     "type": "flame",
+     "source": "the beacon fire"
+    },
+    {
+     "type": "smoke",
+     "source": "the beacon fire"
+    },
+    {
+     "type": "embers",
+     "source": "the beacon fire"
+    }
    ]
   },
   {
    "name": "Sunken road",
-   "look": "a deep cutting between root-hung banks, an overturned coach in the middle",
+   "look": "a deep cutting between root-hung banks, an overturned coach in the middle, its lamp still burning",
    "curioTypes": [],
    "hosts": [
     "fight",
     "boss"
+   ],
+   "particles": [
+    {
+     "type": "flame",
+     "source": "the coach's lamp"
+    },
+    {
+     "type": "motes",
+     "source": "the light down the cutting"
+    }
    ]
   },
   {
    "name": "The hideout",
-   "look": "a cave mouth behind a log wall, lanterns and stolen goods inside",
+   "look": "a cave mouth behind a log wall, torches on the wall, lanterns and stolen goods inside",
    "curioTypes": [],
    "hosts": [
     "fight",
     "boss"
+   ],
+   "particles": [
+    {
+     "type": "flame",
+     "source": "the torches on the log wall"
+    },
+    {
+     "type": "window",
+     "source": "the lantern-lit cave mouth"
+    },
+    {
+     "type": "smoke",
+     "source": "a smoke hole above the cave"
+    }
    ]
   }
  ],

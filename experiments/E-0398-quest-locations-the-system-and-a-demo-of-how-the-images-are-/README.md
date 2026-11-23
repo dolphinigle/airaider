@@ -199,6 +199,7 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
 - **Version 20 (point 224):** Stash is gold's own; Hidden treasure is wealth (a valuable item, or gold, sometimes a Material), placed in the item cell; the trial's buried box is that curio, next to the fence's trunk.
 - **Version 21 (points 225-226):** each curio lists what it holds (point 225); a curio must stand in a room's picture (one still thing on the walking ground, no motion, nothing to hold it, nothing past its footprint): the trial's lookout, prisoner, blind, hut, tripwire, strongbox and cart redrawn.
 - **Version 22 (point 227):** point 226 eased: a curio's own ground or campfire may clash; the bandit's campfire and the strongbox's leaf litter are back.
+- **Version 23 (point 228):** rooms first, toward a vertical slice: each room lists its particle effects (13 types, 7 glowing; a type and its source, named in the look), read later by Haiku for coordinates and colour; the trial's 12 rooms have theirs (11 of 12 glow); the brief and checker enforce two in three rooms glowing and every boss room.
 
 ## Verdict
 

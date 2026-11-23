@@ -8,6 +8,9 @@ const PRIZES = KEYS.slice(0, 7), HAZARDS = KEYS.slice(7);
 const SKILLS = ['Melee', 'Ranged', 'Magic', 'Spirit', 'Nature', 'Athletics', 'Cooking', 'Crafting', 'Tailoring', 'Mining', 'Artistry', 'Negotiation',
   'Leadership', 'Intimidation', 'Lore', 'Smithing', 'Roguery', 'Animal Handling', 'Doctor', 'Alchemy', 'Survival'];
 const FORMS = ['object', 'person', 'ground'], HOSTS = ['curio', 'fight', 'boss'];
+// the particle types (point 228), each one code effect; the glowing ones light the night
+const PARTICLES = ['flame', 'embers', 'smoke', 'window', 'magic', 'fungi', 'wisps', 'fireflies', 'leaves', 'motes', 'mist', 'water', 'ash'];
+const GLOW = ['flame', 'embers', 'window', 'magic', 'fungi', 'wisps', 'fireflies'];
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 const dir = process.argv[2];
@@ -69,9 +72,14 @@ for (const { enemy } of input[type]) {
     if (!Array.isArray(r.curioTypes)) { E(`room "${r.name}": curioTypes list`); r.curioTypes = []; }
     if (r.hosts?.includes('curio') !== r.curioTypes.length > 0) E(`room "${r.name}": lists curio types exactly when it hosts "curio"`);
     for (const t of r.curioTypes) if (!used.has(t)) E(`room "${r.name}": curio type ${t} is not used by any curio here`);
+    if (!Array.isArray(r.particles) || !r.particles.length || r.particles.length > 4) E(`room "${r.name}": 1-4 particles (point 228)`);
+    else for (const q of r.particles) if (!PARTICLES.includes(q.type) || !q.source) E(`room "${r.name}": particle needs a type from ${PARTICLES.join(', ')} and its source`);
+    if (r.hosts?.includes('boss') && !r.particles?.some((q) => GLOW.includes(q.type))) E(`room "${r.name}": a boss room needs a glowing particle`);
   }
   for (const t of used) { const n = rooms.filter((r) => r.curioTypes.includes(t)).length; if (n < 2) E(`curio type ${t} stands in ${n} room(s), needs 2`); }
   if (rooms.filter((r) => r.hosts?.includes('fight')).length < 5) E('fewer than 5 fight rooms');
+  const lit = rooms.filter((r) => r.particles?.some((q) => GLOW.includes(q.type))).length;
+  if (lit < Math.ceil(rooms.length * 2 / 3)) E(`only ${lit} rooms have a glowing particle; most rooms need one (two in three)`);
   if (rooms.filter((r) => r.hosts?.includes('boss')).length < 2) E('fewer than 2 boss rooms');
 
   // the longest quest (a prize, two hazards, two fights, the boss) always gets six different rooms

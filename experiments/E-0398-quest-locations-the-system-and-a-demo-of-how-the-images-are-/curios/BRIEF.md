@@ -1,4 +1,4 @@
-# Brief: the curios and rooms of one location type (E-0398 version 22, D-1103 points 221-227)
+# Brief: the curios and rooms of one location type (E-0398 version 23, D-1103 points 221-228)
 
 You design, for **each of the 22 LOCATIONS of one location type**, its curios (for all 13 prizes and hazards) and its rooms. One JSON file per LOCATION. Read this whole brief first; the input data is `curios/input.json` (the key is your location type; each entry: the enemy type, the LOCATION's name and line, the enemy's signs, its lair, and its lean 1-3: 3 = the enemy's home).
 
@@ -51,7 +51,10 @@ A fantasy mercenary-company game. A **quest** sends a squad of mercs to one **LO
 1. **12 rooms a LOCATION** (up to 14 when the place logically has more spots: a town, a castle). Each room: a short name, a one-line look (the spot itself: what fills the back, what the ground is; the enemy's signs will be added by the code), its `curioTypes`, its `hosts`.
 2. **Most rooms host fights** (variety: the designer wants places able to be used for fights). A room with `curio` in `hosts` lists the curio types that can stand in it (a cage fits the camp's edge; a spring fits the glade); a room without `curio` has an empty list.
 3. **At least two rooms host `boss`**: the enemy's lair built into this place (the input's `lair`) is one; another strong set-piece spot is the other. The boss room shows the quest's other loot piled in its background.
-4. **Coverage** (the checker enforces it): a LOCATION need not use every curio type, but every curio type it uses stands in at least two rooms; at least 5 rooms host `fight`; and any quest (one prize curio, two hazard curios, two fights, the boss) can always be given six different rooms.
+4. **Particles** (point 228): each room lists 1-4 particle effects, each a `type` and its `source`, the thing in the painting that gives it ("the torches on the log wall"). The room's look must name every source, so the painting has it; a cheap vision model later reads each one's coordinates and colour off the image, and code draws the effect, so night scenes glow. **Most rooms have a glowing one** (at least two in three, and every boss room): torches, lanterns, a chandelier, lit windows, glowing mushrooms in a cave, wisps in a spirit wood, a rift's light. Use the place's own light, not a torch in every room. The types:
+   - glowing: `flame` (a torch, candle, lantern, brazier, campfire, chandelier: flickers), `embers` (sparks rising from a fire, coals, a forge), `window` (a window or doorway lit from inside), `magic` (a crystal, sigil, rift, runes: a cool pulse), `fungi` (glowing mushrooms or moss), `wisps` (drifting glowing orbs), `fireflies` (tiny blinking points over an area);
+   - not glowing: `smoke` (a plume from a chimney, mound or ruin), `leaves` (falling from a canopy), `motes` (dust in a light shaft), `mist` (low over ground or water), `water` (glints, ripples, drips), `ash` (cinders drifting down).
+5. **Coverage** (the checker enforces it): a LOCATION need not use every curio type, but every curio type it uses stands in at least two rooms; at least 5 rooms host `fight`; and any quest (one prize curio, two hazard curios, two fights, the boss) can always be given six different rooms.
 
 ## The output
 
@@ -66,8 +69,8 @@ One file a LOCATION: `curios/out/<location-type-slug>/<enemy-slug>.json` (slug: 
     ...
   ],
   "rooms": [
-    {"name": "Camp edge", "look": "lean-tos under pines, a trampled clearing", "curioTypes": ["Rescue", "Storage", "Trap"], "hosts": ["curio", "fight"]},
-    {"name": "The hideout", "look": "a cave mouth behind a log wall, loot piled inside", "curioTypes": [], "hosts": ["fight", "boss"]}
+    {"name": "Camp edge", "look": "lean-tos under pines round a trampled clearing, lanterns hung from their poles", "curioTypes": ["Rescue", "Storage", "Trap"], "hosts": ["curio", "fight"], "particles": [{"type": "flame", "source": "the lanterns on the lean-to poles"}, {"type": "leaves", "source": "the pines"}]},
+    {"name": "The hideout", "look": "a cave mouth behind a log wall, torches on the wall, loot piled inside", "curioTypes": [], "hosts": ["fight", "boss"], "particles": [{"type": "flame", "source": "the torches on the log wall"}, {"type": "smoke", "source": "a smoke hole above the cave"}]}
   ],
   "newTypes": {"Ferry": "a crossing the squad must work"}
 }
