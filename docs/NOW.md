@@ -2,7 +2,7 @@
 
 > The status board: live state only, in these four sections, under 10 KB (`rec.mjs check` enforces both). **Rewrite it, never append:** what is done leaves (its record is the decision, the experiment or the commit), deferred ideas go to [future-todo.md](future-todo.md), balance feedback to [balancer-todo.md](balancer-todo.md), working rules to `AGENTS.md`. The board before the 2026-11-18 rewrite: `git show e02a51e4e:docs/NOW.md`.
 
-**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1112, E-0393 (D-1076 reserved: the manpower limit and Prestige held, awaiting the designer) (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
+**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1112, E-0395 (D-1076 reserved: the manpower limit and Prestige held, awaiting the designer) (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
 
 ## In flight
 
@@ -14,7 +14,10 @@
 
 ## Next
 
-- **Done after the compaction (D-1103 point 173):** (1) the second enemy sample set, E-0391 (five types, three rows, the 2 m line; $0.07; gallery https://claude.ai/artifact/9WPnR6iueco4j1yBstVkDJ): it draws clean, but the figures are no bigger in pixels (a 2.2 m box in a 341 px row is E-0388's 1.5 px a cm); waits on the designer's layout call, then the other 17 types and the game wiring. (2) The weakening after D-1109, fixed on paper: hits land in steps, so the generator takes their expected waste out (D-1111, E-0392); the confirming run wins every easy, medium and packed hard quest and 10/12 packed nightmares, no tunable moved.
+- **Waiting on the designer:**
+  - **The quest flow mock (E-0394; https://claude.ai/artifact/CVL9wYfSEs6jniZ5W3NH2E):** the ending (Claude's pick: the boss guards the hoard; or a treasure room), the lost prize's display, the roll's suspense.
+  - **The enemy sheet's third layout (E-0393, point 174; https://claude.ai/artifact/9eJs2uQVRtbbQRSDnpG5EA):** clean on all five, but the orc and drake corpses still read as asleep (proposal: a death cue on every corpse). Then the other 17 types and the game wiring.
+  - **Done:** D-1111, the step waste (E-0392, audited; the 3-fight edge is 4-7% off, cause open).
 - **The designer's order (D-1103 point 164):**
   1. The designer's quest-difficulty playtest.
   2. The foe sprites: E-0388 done (21 of 22 in the game; Spirits on its family art; gallery https://claude.ai/artifact/Wbg9g2dWH5JLYrY9nN3kUw); the second layout's samples (E-0391) wait on the designer.
