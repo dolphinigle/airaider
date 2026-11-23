@@ -196,6 +196,7 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
 - **Version 17 (point 221):** "role ideas" renamed curio types (a concept), with types for the six hazards too; a trial of one LOCATION's curios and rooms (Bandits in the Wilderness: 16 curios with 1-4 skills each, 10 rooms with curio types and hosts), by Claude; the brief for the other 219 (`curios/BRIEF.md`, one agent a location type) and the checker (`curios/check.mjs`), which places every longest quest in six different rooms. The two agents started were stopped for the trial, before writing anything.
 - **Version 18 (point 222):** the trial revised: recruit and captive curios name the situation, never the person (looks draw the props, the ticket's unit art is the person); looks written as image prompts; at most two keys with two curios (Wound back to one); 12 rooms (Thorn thicket, Hilltop clearing added); the brief and checker enforce it.
 - **Version 19 (point 223):** recruit and captive curios draw their person after all, kept unspecific (a silhouette, from behind, the face in shadow); point 222's props-only reading replaced.
+- **Version 20 (point 224):** Stash is gold's own; Hidden treasure is wealth (a valuable item, or gold, sometimes a Material), placed in the item cell; the trial's buried box is that curio, next to the fence's trunk.
 
 ## Verdict
 

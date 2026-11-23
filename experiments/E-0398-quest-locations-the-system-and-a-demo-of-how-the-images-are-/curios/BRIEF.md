@@ -1,4 +1,4 @@
-# Brief: the curios and rooms of one location type (E-0398 version 18, D-1103 points 221-222)
+# Brief: the curios and rooms of one location type (E-0398 version 20, D-1103 points 221-225)
 
 You design, for **each of the 22 LOCATIONS of one location type**, its curios (for all 13 prizes and hazards) and its rooms. One JSON file per LOCATION. Read this whole brief first; the input data is `curios/input.json` (the key is your location type; each entry: the enemy type, the LOCATION's name and line, the enemy's signs, its lair, and its lean 1-3: 3 = the enemy's home).
 
@@ -6,22 +6,22 @@ You design, for **each of the 22 LOCATIONS of one location type**, its curios (f
 
 A fantasy mercenary-company game. A **quest** sends a squad of mercs to one **LOCATION** (an enemy type in a location type: "Vampires in a Settlement" is "the plague town", say). The quest is a line of at most six **quest nodes**: 2-3 fights (the last holds the boss), one **prize check**, and 0-2 **hazard checks**. **Each node plays in its own room** of the LOCATION: the squad walks in from the left, the node happens, they walk off the right. A check node has one **curio**: the thing in that room the check is about. One merc rolls one skill against it.
 
-- A **curio** is an object, a person or a patch of ground, drawn once as its own picture and placed into a room. It has a **name**, a **curio type** (a label), a **form** (object / person / ground), a **look** (one line for its picture) and **1-4 skills**: the skills a merc could plausibly use on it. The engine picks one of them at random (leaning to what the squad has); the quest's AI call later writes the scene so it makes sense ("a jammed chest" for Athletics). Example: a treasure chest: Roguery (pick the lock) or Athletics (force the jammed lid).
+- A **curio** is an object, a person or a patch of ground, drawn once as its own picture and placed into a room. It has a **name**, the **prizes and hazards it holds** (one or more keys below), a **curio type** (a label), a **form** (object / person / ground), a **look** (one line for its picture) and **1-4 skills**: the skills a merc could plausibly use on it. The engine picks one of them at random (leaning to what the squad has); the quest's AI call later writes the scene so it makes sense ("a jammed chest" for Athletics). Example: a treasure chest: Roguery (pick the lock) or Athletics (force the jammed lid).
 - A **room** is one screen of the LOCATION: a spot in that place, drawn as a wide side-on background with walking ground. Rooms have **no room types**: you design each room for this LOCATION. Each room says which **curio types** can occur in it and which kinds of node it **hosts**: `curio` (a check), `fight` (a normal fight), `boss` (the boss fight), in any combination.
 
-## The 13 prizes and hazards (one key each in the JSON)
+## The 13 prizes and hazards (the keys a curio's `holds` lists)
 
 **Prizes** (the one prize check: a pass takes the prize, a fail loses it, and the curio shows it: the cage stays shut, the stranger walks off):
 
 | key | prize | starting curio types |
 |---|---|---|
-| `gold` | gold coin | **Stash** (coin put away: a strongbox, a toll box, a miser's floorboard) · **Hidden treasure** (buried, sunk, walled up) |
+| `gold` | gold coin | **Stash** (coin put away: a strongbox, a toll box, a miser's floorboard; gold only) |
 | `lootbox` | a **loot box**, carried home closed (it is never opened here, so the curio is where a closed box is found) | **Treasure room** (a hoard chamber, a vault) · **Lucky find** (a box left on the road, in a hollow tree, washed up) |
 | `recruit` | a person who joins the company as a merc | **Rescue** (someone held: a cage, a cell) · **Hire** (a fighter won over) · **Save** (someone in danger right now: drowning, cornered, under rubble) |
 | `captive` | a person taken prisoner to the company's Prison (always an adult person of the game's peoples, never a monster; with a monster enemy it is someone among them: a cultist feeding the slimes, a beastmaster, a scavenger) | **Capture** (a foe run down) · **Tend** (a wounded foe healed and taken along) |
-| `material` | a crafting Material (relic stuff) | **Harvest** (an ore vein, a rare bloom, a beast's trophy) · **Hidden treasure** |
+| `material` | a crafting Material (relic stuff) | **Harvest** (an ore vein, a rare bloom, a beast's trophy) |
 | `goods` | trade goods (food, herbs, timber, cloth, tools) | **Storage** (a storeroom, a cargo hold, a supply dump) · **Forage** (game, herbs, timber on the way) |
-| `item` | a valuable item (a tome, a potion, a charm) | **Hidden treasure** · **Cabinet** (an alchemist's bench, a healer's kit, a scholar's trunk) · **Shrine** (a gift left as an offering) |
+| `item` | a valuable item (a tome, a potion, a charm) | **Hidden treasure** (buried, sunk, walled up: the wealth type; such a curio usually holds `item` and `gold`, and sometimes `material` too) · **Cabinet** (an alchemist's bench, a healer's kit, a scholar's trunk) · **Shrine** (a gift left as an offering) |
 
 **Hazards** (every other check; boon or bane is only how it feels):
 
@@ -36,13 +36,14 @@ A fantasy mercenary-company game. A **quest** sends a squad of mercs to one **LO
 
 ## The rules for curios
 
-1. **Every key gets one curio. Two only when both are strong and clearly different** (a different form or a different curio type, not two flavours of one thing), and **at most two keys of a LOCATION have two**. Most keys have one.
+1. **One list of curios a LOCATION; each curio lists what it holds** (point 225): "Buried strongbox: gold, item"; a prison cell: recruit, captive; a pit: injure, wound, gate. A curio holds every key it truly fits.
+1b. **Every key is held by one curio, or two when both are strong and clearly different** (a different form or a different curio type, not two flavours of one thing), and **at most two of the 13 keys are held by two**. So most keys are held by one curio, and a curio that holds several keys saves a picture.
 2. **Generic where it can be, flavoured where it shines.** A curio that fits any enemy here (a rope bridge, a woodcutter's hut) is good, and *reuse the exact same name* across the LOCATIONS of your type where it really is the same thing, so the merge pass can join them. But a curio that shows this enemy or this place well (a blood-wine cask in the vampire cellars, an egg sac in a hive) is welcome: the designer likes curios that represent the faction and the place.
-3. **Names** are plain and short: "Hanging cage", "Miser's strongbox", "Rope bridge". No proper nouns. One curio can serve several keys: a prison cell under both `recruit` and `captive` with the same name is fine and good.
+3. **Names** are plain and short: "Hanging cage", "Miser's strongbox", "Rope bridge". No proper nouns. A name appears once in a LOCATION's list.
 4. **The look is an image prompt:** one line, the thing alone as its picture will show it, cut out on a plain background (no room around it, no squad, no sky): concrete shapes, materials and colours a painter can draw ("an iron-banded wooden strongbox half dug out of brown leaf litter, a rusted padlock on its hasp"). No writing or symbols to read, no feelings or story ("the only water for miles" can't be drawn), nothing that needs a second scene. Keep the size sensible for something standing in a side-on room (a trunk, a cart, a stump, not a whole forest).
 5. **Recruit and captive curios draw their person, kept unspecific** (points 222-223). Name the situation, not who ("Bandit about to quit", not "scarred robber"): the ticket can give anyone, and the drawing need not match it. In the look, draw the character, but never too specific: a silhouette, a figure seen from behind, a face hidden in shadow, a hood or hair ("a hooded figure seen from behind, sitting hunched by a small campfire, a packed knapsack beside them"; "a gaunt silhouette rotting in a cell, chained by one wrist"). Show what the scene needs for immersion (a bare-chested captive is fine). No face details, no named people, adults only. The same for any other person in a curio (a lurker: the dark shape of an archer in the blind).
 6. **Skills: 1-4 per curio, each one a real way to deal with it**, from this list of 21: Melee, Ranged, Magic, Spirit (the combat skills count too), Nature, Athletics, Cooking, Crafting, Tailoring, Mining, Artistry, Negotiation, Leadership, Intimidation, Lore, Smithing, Roguery, Animal Handling, Doctor, Alchemy, Survival. Spread them: across your 22 LOCATIONS every skill should appear often, and Roguery and Athletics must not take over. A curio with one obvious skill gets one; four only when all four make sense.
-7. **Curio types:** use the starting types above. You may add a new curio type when no starting type fits; give it a short name and list it, with a one-line meaning, in `newTypes`. A curio type may appear under several keys (Trap under `injure` and `wound`, Hidden treasure under `gold`, `material` and `item`).
+7. **Curio types:** use the starting types above. You may add a new curio type when no starting type fits; give it a short name and list it, with a one-line meaning, in `newTypes`. A curio type may serve several keys (Trap for `injure` and `wound`).
 
 ## The rules for rooms
 
@@ -58,11 +59,11 @@ One file a LOCATION: `curios/out/<location-type-slug>/<enemy-slug>.json` (slug: 
 ```json
 {
   "locationType": "Wilderness", "enemy": "Bandits", "location": "The outlaw camp",
-  "curios": {
-    "gold": [{"name": "Buried strongbox", "type": "Hidden treasure", "form": "object", "look": "an iron-banded box half dug out of the leaf litter", "skills": ["Athletics", "Roguery", "Survival"]}],
-    "lootbox": [...], "recruit": [...], "captive": [...], "material": [...], "goods": [...], "item": [...],
-    "healing": [...], "injure": [...], "strengthen": [...], "weaken": [...], "gate": [...], "wound": [...]
-  },
+  "curios": [
+    {"name": "Buried strongbox", "holds": ["gold", "item"], "type": "Hidden treasure", "form": "object", "look": "an iron-banded wooden strongbox half dug out of brown leaf litter, a rusted padlock on its hasp", "skills": ["Athletics", "Roguery", "Mining"]},
+    {"name": "Prisoner tied to a tree", "holds": ["recruit", "captive"], "type": "Rescue", "form": "person", "look": "a bare-chested figure slumped against a stout tree trunk, bound with coils of rope, head hung low and face hidden by hair", "skills": ["Roguery", "Ranged", "Doctor"]},
+    ...
+  ],
   "rooms": [
     {"name": "Camp edge", "look": "lean-tos under pines, a trampled clearing", "curioTypes": ["Rescue", "Storage", "Trap"], "hosts": ["curio", "fight"]},
     {"name": "The hideout", "look": "a cave mouth behind a log wall, loot piled inside", "curioTypes": [], "hosts": ["fight", "boss"]}

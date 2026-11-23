@@ -112,7 +112,7 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
   <p class="lede">Where a quest happens and what you watch while it plays. The system, version 16: the 220 LOCATIONS; the reward list first, every skill check's possible effects (points 208-217), then curios and rooms, on ten wide location types, a LOCATION for every pair with an enemy type, rooms walked through one by one, and how a quest's nodes (fights, checks, the treasure) map onto rooms. In the form of the enemy design (Foe Archetypes).</p>
   <div class="legend"><span class="tag dec">decided</span> the designer's ruling <span class="tag pro">Claude</span> Claude's proposal <span class="tag open">open</span> for the designer</div>
   <nav>
-    <a href="#concepts">1 · The concepts</a><a href="#curios"><b>The curios and rooms (version 19, trial)</b></a><a href="#matrix">The 220 LOCATIONS (version 16)</a><a href="#effects">The reward list (version 13)</a><a href="#model">Rooms and curios (version 7, drafts)</a><a href="#v3">What changed in version 3</a><a href="#types">2 · The ten location types</a><a href="#lean">3 · Enemy types weight them</a>
+    <a href="#concepts">1 · The concepts</a><a href="#curios"><b>The curios and rooms (version 20, trial)</b></a><a href="#matrix">The 220 LOCATIONS (version 16)</a><a href="#effects">The reward list (version 13)</a><a href="#model">Rooms and curios (version 7, drafts)</a><a href="#v3">What changed in version 3</a><a href="#types">2 · The ten location types</a><a href="#lean">3 · Enemy types weight them</a>
     <a href="#locs">4 · A LOCATION and its rooms</a><a href="#nodes">5 · Quest nodes, rooms and curios</a><a href="#light">6 · Hour, weather, particles</a>
     <a href="#import">7 · Making a room</a><a href="#count">8 · Count and cost</a><a href="#games">9 · What other games do</a><a href="#ask">10 · For the designer</a>
     <a href="#demo">Appendix · round 1</a>
@@ -140,16 +140,16 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
     <li class="dec"><b>The curio sets the skills, never the prize.</b> Each curio lists 1-4 skills that make sense for it; the engine picks one at random, and the quest call writes the scene: a treasure chest takes Roguery, or Athletics for a jammed lid (point 221). Any skill can be a check skill, the combat ones included.</li>
     <li class="dec"><b>One curio can give several prizes.</b> A prison cell can give a recruit (Rescue) or a captive. So a curio lists the prizes it can hold.</li>
     <li class="pro"><b>How the engine deals it:</b> it picks the prize first, then a curio in this LOCATION that can hold that prize, then the skill from the curio's list by the check lean (quests.md). So each curio needs a list of several skills, wide enough that the lean finds one the squad can answer.</li>
-    <li class="pro"><b>Hidden treasure is shared:</b> one idea for gold, a Material and a valuable item. A treasure curio can hold any of the three.</li>
+    <li class="dec"><b>Stash is gold's own; Hidden treasure is wealth</b> (point 224): buried, sunk or walled up, its curio usually holds a valuable item and gold, and sometimes a Material ticket. Each curio lists what it holds (point 225).</li>
   </ul>
   <div class="scroll"><table><thead><tr><th>Prize or hazard</th><th>Curio types</th></tr></thead><tbody>
-    <tr><td><b>Gold</b></td><td><b>Stash</b> (coin put away: a strongbox, a toll box, a miser's floorboard) · <b>Hidden treasure</b></td></tr>
+    <tr><td><b>Gold</b></td><td><b>Stash</b> (coin put away: a strongbox, a toll box, a miser's floorboard; gold only) · also <b>Hidden treasure</b></td></tr>
     <tr><td><b>Loot box</b></td><td>The prize is a loot box, carried home closed, so these are places that hold one: <b>Treasure room</b> · <b>Lucky find</b> (a box left on the road, in a hollow tree, washed up on a shore)</td></tr>
     <tr><td><b>Recruit ticket</b></td><td><b>Rescue</b> (someone held: a cage, a cell) · <b>Hire</b> (a fighter won over) · <b>Save</b> (someone in danger right now: drowning, cornered, trapped under rubble)</td></tr>
     <tr><td><b>Captive ticket</b></td><td><b>Capture</b> (a foe run down) · <b>Tend</b> (the designer's "rescue" of an enemy: a wounded foe healed and taken along)</td></tr>
-    <tr><td><b>Material ticket</b></td><td><b>Harvest</b> (an ore vein, a rare bloom, a beast's trophy) · <b>Hidden treasure</b></td></tr>
+    <tr><td><b>Material ticket</b></td><td><b>Harvest</b> (an ore vein, a rare bloom, a beast's trophy) · sometimes <b>Hidden treasure</b></td></tr>
     <tr><td><b>Goods</b></td><td><b>Storage</b> (a storeroom, a cargo hold, a supply dump) · <b>Forage</b> (game, herbs, timber on the way)</td></tr>
-    <tr><td><b>Valuable item</b></td><td><b>Hidden treasure</b> · <b>Cabinet</b> (an alchemist's bench, a healer's kit, a scholar's trunk) · <b>Shrine</b> (a gift for an offering) <span class="tag pro">Claude's ideas</span></td></tr>
+    <tr><td><b>Valuable item</b></td><td><b>Hidden treasure</b> (wealth: buried, sunk, walled up; point 224) · <b>Cabinet</b> (an alchemist's bench, a healer's kit, a scholar's trunk) · <b>Shrine</b> (a gift for an offering) <span class="tag pro">Claude's ideas</span></td></tr>
     <tr><td><b>Healing</b></td><td><b>Spring</b> (clean water, a hot pool) · <b>Rest spot</b> (a shelter, a safe fire) · <b>Healer</b> (a hermit, a herb-wife) <span class="tag pro">Claude's</span></td></tr>
     <tr><td><b>Injure</b></td><td><b>Trap</b> · <b>Rockfall</b> · <b>Exposure</b> (cold, heat, smoke, a long climb) <span class="tag pro">Claude's</span></td></tr>
     <tr><td><b>Strengthen</b></td><td><b>Arms cache</b> (better weapons, oil, arrows) · <b>Blessing</b> (an altar, a war idol) · <b>War cry</b> (a drum, a banner) <span class="tag pro">Claude's</span></td></tr>
@@ -158,7 +158,7 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
     <tr><td><b>Wound</b></td><td><b>Trap</b> · <b>Deadfall</b> · <b>Lurker</b> (something that strikes one person from hiding) <span class="tag pro">Claude's</span></td></tr>
   </tbody></table></div>
   <p class="note">Gate and Wound were never removed: they stand in sections 4 and 5. Until point 221 only the prizes had curio types. Every removal so far is the designer's: Edge (point 209); Rob, Separated, Ambush, Spoil and Shortcut (point 212); Knowledge and Healing as prizes (point 210); injuries with values (point 220).</p>
-  <p class="note">Some curios that could hold more than one prize: a prison cell holds a recruit (Rescue) or a captive (Capture); a buried hoard holds gold, a Material or a valuable item (Hidden treasure); a wrecked wagon holds goods (Storage) or a loot box (Lucky find).</p>
+  <p class="note">Some curios that could hold more than one prize: a prison cell holds a recruit (Rescue) or a captive (Capture); a strongbox holds gold (Stash) or a loot box (Treasure room); a wrecked wagon holds goods (Storage) or a loot box (Lucky find).</p>
 
   <h3>2 · The hazards: one formula, derived <span class="tag dec">point 212</span> <span class="tag pro">Claude's derivation</span></h3>
   <ul class="rules">
@@ -208,9 +208,9 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
 </section>
 
 <section id="curios">
-  <div class="sec-head"><div class="eyebrow">Version 19 · points 221-223 · a trial on one LOCATION</div><h2>The curios and rooms of a LOCATION <span class="tag pro">Claude's draft</span></h2></div>
+  <div class="sec-head"><div class="eyebrow">Version 20 · points 221-225 · a trial on one LOCATION</div><h2>The curios and rooms of a LOCATION <span class="tag pro">Claude's draft</span></h2></div>
   <ul class="rules">
-    <li class="dec"><b>One LOCATION at a time, all 13 prizes and hazards</b> (point 221): one curio each, two only when both are strong and distinct, and at most two of the 13 with two (point 222). Generic where it can be; a curio that shows the enemy or the place is welcome. A closing pass merges the curios that are the same thing across LOCATIONS.</li>
+    <li class="dec"><b>One list of curios a LOCATION, each naming what it holds</b> (point 225): "Buried strongbox: gold, valuable item"; a prison cell: recruit, captive. Every prize and hazard is held by one curio, or two when both are strong and distinct, and at most two of the 13 by two (points 221-222). Generic where it can be; a curio that shows the enemy or the place is welcome. A closing pass merges the curios that are the same thing across LOCATIONS.</li>
     <li class="dec"><b>Recruit and captive curios draw their person, kept unspecific</b> (points 222-223): the curio names the situation ("Bandit about to quit"), and its look draws a character who need not match the ticket: a silhouette, a figure from behind, a face in shadow or hair; what the scene needs is fine (a bare-chested captive). The same for a lurker: the dark shape of the archer in the blind.</li>
     <li class="dec"><b>The look is an image prompt</b> (point 222): the thing alone on a plain background, in shapes, materials and colours a painter can draw; no writing, no feelings, no second scene.</li>
     <li class="dec"><b>Each curio lists 1-4 skills,</b> each a real way to deal with it. The engine deals one (by the lean, quests.md); the quest call writes the scene.</li>
@@ -528,7 +528,7 @@ room:   the village  the market street  the tavern    └──── the lair: 
 <section id="ask">
   <div class="sec-head"><div class="eyebrow">10</div><h2>For the designer</h2></div>
   <div class="q"><ol>
-    <li><b>The valuable item's ideas</b> (section 1): Hidden treasure, Cabinet, Shrine. Fine?</li>
+    <li><b>The valuable item's curio types</b> (section 1): Hidden treasure (point 224), Cabinet, Shrine.</li>
     <li><b>The boss conversion</b> (section 3): one fraction a difficulty, converted next to the boss so a fail costs the same anywhere. OK?</li>
     <li><b>Next:</b> back to the curios: curio types, curios, then room types.</li>
   </ol></div>
@@ -645,7 +645,7 @@ const LEAN = [
     ['healing','Healing','hazard'],['injure','Injure','hazard'],['strengthen','Strengthen','hazard'],['weaken','Weaken','hazard'],['gate','Gate','hazard · hard+'],['wound','Wound','hazard']];
   const pick = document.getElementById('cu-pick'), view = document.getElementById('cu-view');
   CURIOS.forEach((d, i) => pick.insertAdjacentHTML('beforeend', `<option value="${i}">${d.enemy} in the ${d.locationType}: ${d.location}</option>`));
-  const n = CURIOS.reduce((a, d) => a + Object.values(d.curios).flat().length, 0);
+  const n = CURIOS.reduce((a, d) => a + d.curios.length, 0);
   document.getElementById('cu-count').textContent = `${CURIOS.length} of 220 LOCATIONS drafted, ${n} curios`;
   const chips = (xs, c = '') => xs.map(x => `<span class="chip ${c}">${x}</span>`).join('');
   const rnd = a => a[Math.floor(Math.random() * a.length)];
@@ -661,7 +661,8 @@ const LEAN = [
   }
   function deal(d) {
     const pk = rnd(KEYS.slice(0, 7)), h1 = rnd(KEYS.slice(7)), h2 = rnd(KEYS.slice(7).filter(k => k !== h1));
-    const pc = rnd(d.curios[pk[0]]), c1 = rnd(d.curios[h1[0]]), c2 = rnd(d.curios[h2[0]]);
+    const of = k => d.curios.filter(c => c.holds.includes(k));
+    const pc = rnd(of(pk[0])), c1 = rnd(of(h1[0])), c2 = rnd(of(h2[0]));
     const cur = t => ({ ok: r => r.hosts.includes('curio') && r.curioTypes.includes(t) });
     const fight = { ok: r => r.hosts.includes('fight') }, boss = { ok: r => r.hosts.includes('boss') };
     const nodes = [['Fight', fight, null], [h1[1], cur(c1.type), c1], [pk[1] + ' (the prize)', cur(pc.type), pc], ['Fight', fight, null], [h2[1], cur(c2.type), c2], ['Boss', boss, null]];
@@ -674,13 +675,11 @@ const LEAN = [
   }
   function show() {
     const d = CURIOS[+pick.value];
-    const used = new Set(Object.values(d.curios).flat().map(c => c.type));
+    const used = new Set(d.curios.map(c => c.type)), LBL = Object.fromEntries(KEYS.map(k => [k[0], k[1]]));
     let h = `<div class="cu-head"><h3>${d.location} <span class="tag pro">Claude's draft</span></h3><p class="note">${d.enemy} in the ${d.locationType}.</p></div>`;
-    h += '<div class="scroll"><table class="cu"><thead><tr><th>Prize or hazard</th><th>Curio</th><th>Curio type</th><th>Skills</th><th>Its look</th></tr></thead><tbody>';
-    for (const [k, label, fam] of KEYS) {
-      const cs = d.curios[k];
-      cs.forEach((c, j) => { h += `<tr>${j === 0 ? `<td class="k" rowspan="${cs.length}">${label}<div class="fm">${fam}</div></td>` : ''}<td><b>${c.name}</b><div class="fm">${c.form}</div></td><td>${chips([c.type], 'ty')}</td><td>${chips(c.skills)}</td><td class="note">${c.look}</td></tr>`; });
-    }
+    h += '<div class="scroll"><table class="cu"><thead><tr><th>Curio</th><th>Holds</th><th>Curio type</th><th>Skills</th><th>Its look</th></tr></thead><tbody>';
+    for (const c of d.curios) h += `<tr><td><b>${c.name}</b><div class="fm">${c.form}</div></td><td>${c.holds.map(k => `<span class="chip ${KEYS.findIndex(x => x[0] === k) < 7 ? 'h-curio' : 'h-boss'}">${LBL[k]}</span>`).join('')}</td><td>${chips([c.type], 'ty')}</td><td>${chips(c.skills)}</td><td class="note">${c.look}</td></tr>`;
+    h += '<p class="note">Who holds each prize and hazard: ' + KEYS.map(([k, l]) => `<b>${l}</b> ${d.curios.filter(c => c.holds.includes(k)).map(c => c.name).join(' or ')}`).join(' · ') + '.</p>';
     h += '</tbody></table></div>';
     h += `<h3>Its ${d.rooms.length} rooms</h3><div class="scroll"><table class="cu"><thead><tr><th>Room</th><th>Hosts</th><th>Curio types that can stand here</th><th>Its look</th></tr></thead><tbody>`;
     for (const r of d.rooms) h += `<tr><td class="k">${r.name}</td><td>${r.hosts.map(x => `<span class="chip h-${x}">${x}</span>`).join('')}</td><td>${chips(r.curioTypes, 'ty') || '<span class="note">none</span>'}</td><td class="note">${r.look}</td></tr>`;
