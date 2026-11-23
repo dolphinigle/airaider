@@ -219,12 +219,17 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
 - **Version 32 (points 239-240): a second LOCATION, Vampires in the Stronghold ("the dark castle"),** designed by an Opus agent from the brief alone (a test of the brief for the other 218), drawn and read through the same pipeline: 14 rooms (gothic halls, chapel, crypt, dungeon, battlements, rose garden; boss rooms the great hall and the throne room), 14 curios (the caged prisoner, the charmed guard, the snoring steward tied to his chair when opened, the upright coffin with a clawed hand, staked when opened, the bat coffin). The agent's findings fixed in the prompt builder: one palette a location type (the woods' palette was hard-coded), no creature signs in rooms (bats broke "no creatures"), neutral scale words. Haiku found candles, braziers, rays through the windows and the steward's sleep; the code check dropped 22 false sources. The page holds both LOCATIONs (a picker), images shrunk to keep it under 16 MB. $0.34; the slice's total $1.33.
 - **Version 33 (point 241):** the room's particles draw behind the actors (an image's particles right above its own layer); people in curios vary between men and women, hot by default (brief, curio prompt).
 
-**Overnight (point 241), the plan written before the /compact:** fill in the rooms and curios of the other 218 LOCATIONs.
-  1. One Opus agent per location type, two at a time (machine limits), each with `curios/BRIEF.md`, `input.json` and the two approved examples (`curios/out/wilderness/bandits.json`, `curios/out/stronghold/vampires.json`) as quality references; each writes `curios/out/<type>/<enemy>.json` for its 22 enemy types (skipping the two done) and fixes every `check.mjs` error.
-  2. Claude spot-reads a sample of each type's files against the brief's rules (staged looks, no ground curios, captives tied up when opened, men and women, hot), re-delegates fixes.
-  3. The merge pass: exact names merged by code; an agent proposes merges of near-duplicates; a catalogue of the unified curios (where each is used).
-  4. The E-0398 page shows all 220 LOCATIONs (a picker, as the slice section) and the catalogue; records, NOW.
-  Images for the 218 only if the designer said so (see NOW).
+- **Version 34 (point 242): the overnight run.**
+  - **Curios belong to one LOCATION.** The merge pass, the catalogue and point 211's pairing of curios with location types are dropped (brief rule 2, the page). A curio still holds several keys.
+  - **Rule: never read many images.** Added to AGENTS.md. A few while testing is fine; Haiku is better.
+  - **The run:**
+    1. **Design:** one Opus agent a location type, two at a time, from `curios/BRIEF.md` with the two approved files as the bar. Each passes `check.mjs`. Claude spot-reads the text, then writes `bulk/<type>/approved`.
+    2. **Draw:** `bulk.mjs` submits every room (text, 1824 × 1024) and curio sheet (two curios, four quadrants, the style strip by file_id, transparent) through the Batch API, 50 requests a batch, using the slice's prompts (`prompts3.mjs`). It saves into `bulk/<type>/<enemy>/raw/` and logs half the sync price in `cost.json`.
+    3. **Cut:** `bulk.py cut` keys the rooms (the sky share, and a check that the walking band kept its ground) and cuts the sheets (shared crop boxes, empty or edge flags).
+    4. **Read:** the lean Haiku read (`tools/particles-read.mjs`, now the image inline with no tools: ~$0.0013 and ~8 s, was ~49k tokens) reads every room, and every curio sheet once for its four cells. `bulk.py map` maps the sheet's sources onto each cut. A test on three castle sheets matched the per-cut reads to within 0.03.
+    5. `bulk-drive.mjs` drives steps 2-4 in a loop and logs to `bulk/drive.log`.
+  - `bulk/` is git-ignored: the images and their reads.
+  - No game integration yet. The enemy presentation comes next, and Claude stops and asks.
 
 ## Verdict
 

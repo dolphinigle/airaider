@@ -5,8 +5,11 @@
 // Cost (measured, E-0398): one read $0.0037 at API rates; our prompt ~1k tokens, the image ~1.5k, the CLI's own overhead ~49k (mostly cached),
 // the answer ~1.1k (745 of it thinking). At scale (thousands of images): call the API directly (no CLI overhead), cache the fixed prompt,
 // no thinking; the type lines stay, they are what tells a torch from a lit window (D-1103 point 240).
-//   node tools/particles-read.mjs <kind> <image.png>...     kind: "room background" | "prop on a magenta background" | "character sprite"
-// An image that already has its .particles.json is skipped. Runs two reads at a time (machine limits).
+// The lean call (E-0398 v34): the gridded image goes inline to `claude -p --model haiku` as a stream-json message, with no tools,
+// no settings, no MCP and a one-line system prompt: ~3.6k tokens, ~$0.0013 and ~8 s a read (was ~49k tokens through the Read tool).
+//   node tools/particles-read.mjs <kind> <image.png>... | --list <file of paths>     kind: "room background" | "prop on a magenta background"
+//     | "character sprite" | "prop sheet: ..." (a curio sheet, read once for its four cells; the cutter maps the sources to each cut)
+// An image that already has its .particles.json is skipped. READS=n sets how many run at once (default 4: they wait on the network).
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -15,7 +18,8 @@ import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const Particles = require('../docs/design/particles.js');
 
-const [kind, ...imgs] = process.argv.slice(2);
+const [kind, ...rest] = process.argv.slice(2);
+const imgs = (rest[0] === '--list' ? fs.readFileSync(rest[1], 'utf8').split('\n').filter(Boolean) : rest).map((f) => path.resolve(f));
 if (!kind || !imgs.length) { console.error('usage: node tools/particles-read.mjs <kind> <image.png>...'); process.exit(2); }
 const work = fs.mkdtempSync(path.join(os.tmpdir(), 'particles-read-'));
 
@@ -38,7 +42,7 @@ for i in range(11):
     d.line([(x, 0), (x, H)], fill=(0, 255, 255), width=2); d.line([(0, y), (W, y)], fill=(0, 255, 255), width=2)
     for (tx, ty) in [(x + 4, 4), (x + 4, H - 28)]: d.text((tx, ty), str(i), fill=(0, 255, 255), font=f, stroke_width=3, stroke_fill=(0, 0, 0))
     for (tx, ty) in [(4, y + 2), (W - 30, y + 2)]: d.text((tx, ty), str(i), fill=(0, 255, 255), font=f, stroke_width=3, stroke_fill=(0, 0, 0))
-im.save(out)
+im.save(out, quality=85)
 `;
 const gridPy = path.join(work, 'grid.py'); fs.writeFileSync(gridPy, GRID);
 
@@ -88,28 +92,39 @@ function check(img, sources) {
 
 function ask(img) {
   return new Promise((resolve) => {
-    const grid = path.join(work, path.basename(img).replace(/\.\w+$/, '') + '-grid.png');
+    const grid = path.join(work, path.basename(img).replace(/\.\w+$/, '') + '-grid.jpg');
     execFileSync('python3', ['-I', gridPy, img, grid]);
-    const prompt = `Read the image file ${grid} with the Read tool and look at it carefully.\n\n` + Particles.READ_PROMPT(kind);
-    // run outside the repo, so its session hooks do not fire; Haiku is the cheap reader
-    execFile('claude', ['-p', prompt, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', work, '--no-session-persistence', '--output-format', 'text'],
-      { cwd: work, encoding: 'utf8', timeout: 180000, maxBuffer: 1 << 22 }, (err, out) => {
+    const msg = { type: 'user', message: { role: 'user', content: [
+      { type: 'image', source: { type: 'base64', media_type: 'image/jpeg', data: fs.readFileSync(grid).toString('base64') } },
+      { type: 'text', text: Particles.READ_PROMPT(kind) }] } };
+    // run outside the repo with no tools, settings or MCP, so nothing but the image and the prompt is sent; Haiku is the cheap reader
+    const ch = execFile('claude', ['-p', '--model', 'haiku', '--input-format', 'stream-json', '--output-format', 'stream-json', '--verbose', '--tools', '',
+      '--strict-mcp-config', '--disable-slash-commands', '--no-session-persistence', '--system-prompt', 'You locate particle-effect sources in game images and answer with JSON only.'],
+      { cwd: work, encoding: 'utf8', timeout: 180000, maxBuffer: 1 << 24 }, (err, out) => {
+        fs.rmSync(grid, { force: true });
         if (err) return resolve({ error: String(err.message || err).slice(0, 200) });
-        const m = out.match(/\{[\s\S]*\}/);
-        try { resolve(JSON.parse(m[0])); } catch { resolve({ error: 'no JSON: ' + out.slice(0, 200) }); }
+        try {
+          const res = out.trim().split('\n').map((l) => JSON.parse(l)).filter((o) => o.type === 'result').at(-1);
+          const m = String(res.result).match(/\{[\s\S]*\}/);
+          resolve({ ...JSON.parse(m[0]), cost: res.total_cost_usd });
+        } catch { resolve({ error: 'no JSON: ' + out.slice(-200) }); }
       });
+    ch.stdin.on('error', () => {}); ch.stdin.end(JSON.stringify(msg) + '\n');
   });
 }
 
 const queue = imgs.filter((f) => !fs.existsSync(f.replace(/\.\w+$/, '.particles.json')));
-await Promise.all([0, 1].map(async () => {
+let spent = 0, done = 0; const total = queue.length;
+await Promise.all(Array.from({ length: +(process.env.READS || 4) }, async () => {
   while (queue.length) {
     const img = queue.shift(), out = img.replace(/\.\w+$/, '.particles.json');
-    const a = await ask(img);
+    let a = await ask(img);
+    if (a.error) a = await ask(img); // one retry (a timeout or a rate limit)
     if (a.error) { console.log('fail', path.basename(img), a.error); continue; }
+    spent += a.cost || 0; done++;
     const { kept, dropped } = check(img, a.sources || []);
     fs.writeFileSync(out, JSON.stringify({ _doc: `Particle sources read by Haiku (tools/particles-read.mjs, kind "${kind}"), checked by code; x/y centre, w/h size, fractions of the image.`, sources: kept, dropped }, null, 1));
-    console.log('ok', path.basename(img), kept.map((s) => s.type).join(' ') || '(none)', dropped.length ? `dropped ${dropped.length}: ${dropped.map((d) => d.type + ' ' + d.why).join('; ')}` : '');
+    console.log('ok', done + '/' + total, '$' + spent.toFixed(3), path.basename(img), kept.map((s) => s.type).join(' ') || '(none)', dropped.length ? `dropped ${dropped.length}: ${dropped.map((d) => d.type + ' ' + d.why).join('; ')}` : '');
   }
 }));
 fs.rmSync(work, { recursive: true, force: true });
