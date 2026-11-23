@@ -114,9 +114,29 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
   - eleven sample curios.
 - **Then point 205:** eight location types: Plains is removed, Forest, Swamp and jungle become Wilderness, and Mountains take in Caves. The leanings were merged by the higher weight. There are 176 LOCATIONS, 1,760 rooms, about $10 on Batch.
 
+### Rooms and curios, version 7 (D-1103 points 206-207)
+
+- **The designer's direction:**
+  - design rooms and curios together;
+  - every room has a room type;
+  - the curio's role is designed, not taken from the placeholder;
+  - a curio for every (location, curio type) pair, themed to its place, with exceptions marked by hand afterwards;
+  - strongbox and buried cache merge into one type.
+- **The page** (`rooms-curios-v6.html` and `.js`, replacing the model section):
+  - **two curio roles:** prize (the one reward check, and the hoard behind the boss) and hazard (a deterrent);
+  - **12 room types:** each location type offers 8, always with a Path and a Camp, and each offered room is drawn per location type;
+  - **26 curio types:** 15 prize, 11 hazard, each with its role, the loot kinds it holds and its skills;
+  - **208 curios:** one per (location type, curio type) pair, each a look plus the room type it stands in;
+  - **the dealing rules:** "fits" means the curio's own room type, and "unused" means no other node of the quest has taken the room.
+- **The live coverage checks:**
+  - every curio stands in an offered room type;
+  - every loot kind and every one of the 17 skills is covered by both prize and hazard types;
+  - every location type offers 8 room types including a Path and a Camp;
+  - two rooms host no curio (the Waterside Path and the Settlement Camp; fights still use them).
+
 ## Verdict
 
-Waiting for the designer's answers on the model.
+Waiting for the designer's answers on version 7.
 
 ## Next
 

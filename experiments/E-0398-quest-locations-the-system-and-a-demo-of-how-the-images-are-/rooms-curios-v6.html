@@ -1,0 +1,106 @@
+<section id="model">
+  <div class="sec-head"><div class="eyebrow">Version 7 · points 204-207</div><h2>Rooms and curios, designed together</h2></div>
+  <ul class="rules">
+    <li class="dec"><b>Every room has a room type.</b> Curios are tied to room types and locations, and the curio's role is designed here, since the old check-place table was a placeholder (point 206).</li>
+    <li class="dec"><b>A curio for every (location, curio type) pair, themed to its place</b> (point 207). A curio type is designed once; each location type gets its own curio of it. Imprisoned becomes a hanging cage in the Wilderness and a dungeon cell in a Stronghold. Strongbox and buried cache become one type, Hidden gold. Once all the curios exist, some are marked by hand to also appear in other locations or for other curio types.</li>
+    <li class="dec"><b>Carried rulings:</b>
+      <ul>
+        <li>one reward check a quest, guarding the best loot piece, or 30% of the budget in gold; pass takes it, fail loses it;</li>
+        <li>the other checks are deterrents: a fail costs HP or may end the quest (points 153-154);</li>
+        <li>the prize first, then its node, then the skill by the lean; every skill can appear (points 155-156);</li>
+        <li>loot comes from a source that fits it;</li>
+        <li>the boss guards the hoard in the background, and it comes forward once the guard falls (points 176-178).</li>
+      </ul></li>
+  </ul>
+  <div class="scroll" style="padding:12px">
+<pre class="mermaid">
+erDiagram
+  ENEMY_TYPE ||--|{ LOCATION : "one per location type"
+  LOCATION_TYPE ||--|{ LOCATION : "one per enemy type"
+  LOCATION_TYPE }o--|{ ROOM_TYPE : "offers 8 of the 12"
+  ENEMY_TYPE ||--|| LAIR : "has one"
+  LOCATION ||--|{ ROOM : "one per offered room type, plus 2 lairs"
+  ROOM }o--|| ROOM_TYPE : "is of"
+  CURIO_TYPE ||--|{ CURIO : "one per location type"
+  LOCATION_TYPE ||--|{ CURIO : "one per curio type"
+  CURIO }o--|| ROOM_TYPE : "stands in"
+  CURIO }o--o{ LOCATION_TYPE : "also in (set by hand)"
+  CURIO }o--o{ CURIO_TYPE : "also serves (set by hand)"
+  QUEST }o--|| LOCATION : "happens at"
+  QUEST ||--|{ QUEST_NODE : "has, in route order"
+  QUEST_NODE }o--|| ROOM : "plays in"
+  QUEST_NODE ||--o| CURIO : "a check node has one"
+  LAIR ||--o{ CURIO : "shows prize curios as the hoard"
+  CURIO_TYPE {
+    string role "prize or hazard"
+    list holds "prize: the loot kinds"
+    list skills "the skills that solve it"
+  }
+  CURIO {
+    string look "themed to its location type"
+    string room "one of its location type's room types"
+    string form "object, person or ground"
+    image sheet "its states"
+  }
+</pre>
+  </div>
+
+  <h3>The curio's role <span class="tag pro">Claude's design</span></h3>
+  <div class="scroll"><table><thead><tr><th>Role</th><th>Where</th><th>Its stake</th><th>Pass</th><th>Fail</th></tr></thead><tbody>
+    <tr><td><b>Prize</b></td><td>Its room: the quest's one reward check</td><td>The prize it holds, shown before the roll</td><td>It opens, and the prize pops out into the bag</td><td>The prize is lost, and the curio shows it: the cage stays shut, the chest jams, the stranger walks off</td></tr>
+    <tr><td><b>Prize, as the hoard</b></td><td>The lair's background, behind the boss</td><td>The rest of the reward, one piece per curio</td><td colspan="2">No check: once the boss falls, it comes forward and opens (point 178)</td></tr>
+    <tr><td><b>Hazard</b></td><td>Its room: a deterrent check</td><td>HP, or on hard and nightmare, the quest</td><td>The squad gets through</td><td>The cost, and the curio shows it: the spikes spring, the bridge snaps</td></tr>
+  </tbody></table></div>
+  <ul class="rules">
+    <li class="pro"><b>The curio type carries the rules:</b> its role (prize or hazard), the loot kinds a prize holds, and its skills. Every curio of the type shares them, so the balance is designed on 26 rows, not 208. <b>The curio carries the look:</b> its theme, its room type, its form and its picture. The quest node carries the stake and the roll.</li>
+    <li class="pro"><b>Forms:</b>
+      <ul>
+        <li><b>object</b>: drawn once on magenta with its states;</li>
+        <li><b>person</b>: drawn on the unit template, so it idles and reacts;</li>
+        <li><b>ground</b>: laid over the walking ground.</li>
+      </ul>
+      Ground curios cannot stand in the hoard.</li>
+    <li class="pro"><b>Themed to the location type, not to each enemy:</b> the room around it already carries the enemy's signs. Pairing curios with each LOCATION would make 26 × 176 = 4,576.</li>
+  </ul>
+
+  <h3>The twelve room types <span class="tag pro">Claude's design</span></h3>
+  <p>A room type is the kind of spot, shared by every location type. A location type offers eight of the twelve and draws each in its own look. Every location type has a Path and a Camp. The two lair rooms are the enemy's own (section 3).</p>
+  <div class="scroll"><table id="rt-table"><thead></thead><tbody></tbody></table></div>
+  <p class="note">Each cell is that location type's room of that type: what gets drawn, once per enemy type. (in) marks indoor rooms, where the sky shows through windows or openings.</p>
+
+  <h3>The curio types <span class="tag pro">Claude's design</span></h3>
+  <div class="scroll"><table id="ct-table"><thead><tr><th>Curio type</th><th>Role · holds</th><th>Skills</th></tr></thead><tbody></tbody></table></div>
+
+  <h3>The curios: every (location type, curio type) pair <span class="tag pro">Claude's draft</span></h3>
+  <p>Each cell is one curio: its look and, in brackets, the room type it stands in. Once they exist, the designer marks exceptions by hand: "also in" another location type, or "also serves" another curio type (for example, the armoury's strongbox could also serve as a Locked chest).</p>
+  <div class="scroll"><table id="cu-grid" style="font-size:13px"><thead></thead><tbody></tbody></table></div>
+
+  <h3>The dealing rules, in order</h3>
+  <div class="flow" aria-label="The dealing rules">1  THE PRIZE (as point 156): the quest's best loot piece of a kind some prize curio type holds,
+   else 30% of the budget in gold.
+2  THE LOCATION TYPE: drawn by the enemy type's leans; the LOCATION is that pair.
+3  THE REWARD CHECK: the prize curio types holding the prize's kind
+   → today's skill filter (types with a skill the squad answers, else the roster, else any)
+   → one type at random → THE CURIO = that type's curio for this location type
+     (or one marked "also" for this location type or this curio type)
+   → it plays in this LOCATION's room of the curio's room type → the skill by the lean among the type's skills.
+4  EACH DETERRENT, in route order: the skill by the lean among the hazard types whose curio here
+   has its room still UNUSED → a hazard type holding that skill, not used yet in this quest
+   → its curio here → its room.
+5  FIGHTS: the unused road rooms, at random. The boss: one of the two lair rooms.
+6  THE HOARD: the rest of the reward, each piece at a prize curio of this location type (object or person)
+   holding its kind, in the lair's background; it comes forward when the boss falls.
+
+"Unused" = a road room of this LOCATION that no other quest node of this quest has taken.
+"Fits" has one meaning: the curio's own room type. A curio never stands in another room.
+
+Example: Vampires in a Stronghold, the prize a recruit ticket
+   → the recruit types: Imprisoned, In need, Would-be recruit → the skill filter keeps Imprisoned
+   → the Stronghold's Imprisoned curio: a prisoner in a dungeon cell [Cells]
+   → the squad walks into the dungeon cells; the checker picks the lock (Roguery); the prisoner joins.</div>
+
+  <h3>The coverage checks, computed from the tables above</h3>
+  <p>The code runs these over the data, as the enemy design checks its budgets. The page computes them live:</p>
+  <ul class="rules" id="cov"></ul>
+  <p class="note">The images: 208 curio sheets with their states, about $3 on Batch, plus the rooms (section 8).</p>
+</section>
