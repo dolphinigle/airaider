@@ -86,12 +86,12 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
 
 <div class="wrap">
 <header>
-  <div class="eyebrow">Airaider · design · D-1103 points 182, 192, 199-211 · E-0398</div>
+  <div class="eyebrow">Airaider · design · D-1103 points 182, 192, 199-212 · E-0398</div>
   <h1>Quest Locations</h1>
-  <p class="lede">Where a quest happens and what you watch while it plays. The system, version 9: every skill check's possible effects first (points 208-211), then curios and rooms, on ten wide location types, a LOCATION for every pair with an enemy type, rooms walked through one by one, and how a quest's nodes (fights, checks, the treasure) map onto rooms. In the form of the enemy design (Foe Archetypes).</p>
+  <p class="lede">Where a quest happens and what you watch while it plays. The system, version 10: the reward list first, every skill check's possible effects (points 208-212), then curios and rooms, on ten wide location types, a LOCATION for every pair with an enemy type, rooms walked through one by one, and how a quest's nodes (fights, checks, the treasure) map onto rooms. In the form of the enemy design (Foe Archetypes).</p>
   <div class="legend"><span class="tag dec">decided</span> the designer's ruling <span class="tag pro">Claude</span> Claude's proposal <span class="tag open">open</span> for the designer</div>
   <nav>
-    <a href="#concepts">1 · The concepts</a><a href="#effects"><b>Check effects (version 9)</b></a><a href="#model">Rooms and curios (version 7, drafts)</a><a href="#v3">What changed in version 3</a><a href="#types">2 · The ten location types</a><a href="#lean">3 · Enemy types weight them</a>
+    <a href="#concepts">1 · The concepts</a><a href="#effects"><b>The reward list (version 10)</b></a><a href="#model">Rooms and curios (version 7, drafts)</a><a href="#v3">What changed in version 3</a><a href="#types">2 · The ten location types</a><a href="#lean">3 · Enemy types weight them</a>
     <a href="#locs">4 · A LOCATION and its rooms</a><a href="#nodes">5 · Quest nodes, rooms and curios</a><a href="#light">6 · Hour, weather, particles</a>
     <a href="#import">7 · Making a room</a><a href="#count">8 · Count and cost</a><a href="#games">9 · What other games do</a><a href="#ask">10 · For the designer</a>
     <a href="#demo">Appendix · round 1</a>
@@ -99,87 +99,75 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
 </header>
 
 <section id="effects">
-  <div class="sec-head"><div class="eyebrow">Version 9 · points 208-211</div><h2>Every skill check's possible effects</h2></div>
+  <div class="sec-head"><div class="eyebrow">Version 10 · points 208-212</div><h2>The reward list: every skill check's possible effects</h2></div>
   <ul class="rules">
     <li class="dec"><b>The order:</b>
       <ol>
-        <li>the check effects;</li>
-        <li>the curio types and their roles;</li>
+        <li>this reward list;</li>
+        <li>the curio types, not before this list is settled (point 212);</li>
         <li>the curios;</li>
-        <li>the room types the curios need (point 208).</li>
+        <li>the room types (point 208).</li>
       </ol>
-      The version 7 curio and room sections further down are drafts on the old eight location types, to be rebuilt.</li>
-    <li class="dec"><b>Two families:</b> the <b>prize</b>, exactly one a quest, where a pass takes it and a fail loses it; and the <b>hazard</b> checks, the rest (points 153-154). Edge is removed (point 209).</li>
-    <li class="pro"><b>Every effect shows three things before the roll:</b> the stake, what a pass does, and what a fail does. The quest node holds the effect; the curio shows it.</li>
+      The version 7 curio and room sections further down are old drafts.</li>
+    <li class="dec"><b>Two families:</b> the <b>prize</b> (one a quest: a pass takes it, a fail loses it) and the <b>hazards</b> (the rest). Edge, Rob, Separated, Ambush, Spoil and Shortcut are removed (points 209, 212). Ambush is out because an extra foe would need more AI calls, and a quest wants one.</li>
   </ul>
 
-  <h3>1 · The prize roles <span class="tag dec">the designer's six</span></h3>
-  <div class="scroll"><table><thead><tr><th>Role</th><th>The prize it holds</th><th>Sources that fit (curios to come)</th></tr></thead><tbody>
-    <tr><td><b>Wealth</b></td><td>gold; a loot box</td><td>a hidden stash, a strongbox, a toll's takings, a contest's purse, a locked chest</td></tr>
-    <tr><td><b>Rescue</b></td><td>a recruit ticket</td><td>someone held prisoner or in need: a cage, a cell, a castaway</td></tr>
-    <tr><td><b>Hire</b></td><td>a recruit ticket</td><td>a fighter you win over: a deserter, a brawler, a sellsword</td></tr>
-    <tr><td><b>Capture</b></td><td>a captive ticket</td><td>a foe you run down: a fleeing scout, a wounded straggler</td></tr>
-    <tr><td><b>Supplies</b></td><td>goods</td><td>stores, cargo, a stockpile, a merchant's wagon</td></tr>
-    <tr><td><b>Material</b></td><td>a Material ticket</td><td>a sealed vault or tomb, a relic trader</td></tr>
+  <h3>1 · The prize: every loot kind, two roles each <span class="tag pro">Claude's draft of point 212</span></h3>
+  <ul class="rules">
+    <li class="dec"><b>Items can be prizes,</b> and a check's prize is <b>at most 40% of the quest's reward budget</b>: a piece worth more is not eligible (point 212, noted in quests.md). So the prize is the quest's most valuable piece worth up to 40% of the budget, otherwise 30% of the budget in gold.</li>
+    <li class="dec"><b>Two roles per prize,</b> as the recruit has Rescue and Hire (point 212). Claude's pattern: one role is <b>a thing you take</b>, the other <b>a person you deal with</b>.</li>
+  </ul>
+  <div class="scroll"><table><thead><tr><th>Prize</th><th>What it is</th><th>Role 1: a thing you take</th><th>Role 2: a person you deal with</th></tr></thead><tbody>
+    <tr><td><b>Gold</b></td><td>coin; also the fallback prize</td><td><b>Stash</b>: a hidden or locked store of coin (a strongbox, a buried cache, a collection box)</td><td><b>Purse</b>: someone pays out (a toll's takings, a contest's purse, a bounty)</td></tr>
+    <tr><td><b>Loot box</b></td><td>opened at once, its contents hidden</td><td><b>Chest</b>: a locked or sunken chest</td><td><b>Remains</b>: a fallen adventurer's pack, taken off the dead (a body, not a person to talk to; Claude's stretch)</td></tr>
+    <tr><td><b>Recruit</b></td><td>a new merc joins</td><td><b>Rescue</b>: someone held or in need, freed or saved</td><td><b>Hire</b>: a fighter won over</td></tr>
+    <tr><td><b>Captive</b></td><td>a thrall for the base</td><td><b>Capture</b>: a foe run down (a fleeing scout, a wounded straggler)</td><td><b>Claim</b>: a prisoner someone else holds, bargained or bullied away (a slaver, a jailer)</td></tr>
+    <tr><td><b>Material</b></td><td>a Material for crafting</td><td><b>Vault</b>: a sealed vault, tomb or reliquary</td><td><b>Dealer</b>: a relic trader</td></tr>
+    <tr><td><b>Goods</b></td><td>a stack of one good</td><td><b>Stores</b>: a stockpile, cargo, a storeroom</td><td><b>Merchant</b>: a trader's wagon, a market deal</td></tr>
+    <tr><td><b>Raise · Add skill · Skill XP</b></td><td>a merc learns: a skill level, a new skill, skill experience</td><td><b>Writings</b>: books, tablets, rune stones</td><td><b>Mentor</b>: a master who teaches</td></tr>
+    <tr><td><b>Heal</b> (the item)</td><td>a potion that heals an injury</td><td><b>Remedy</b>: an apothecary's cabinet, rare herbs</td><td><b>Healer</b>: a hermit, a field surgeon</td></tr>
+    <tr><td><b>Attribute trade · Reroll attack · Annul</b></td><td>a merc changes: +1 to one attribute and −1 to another; an attack redone (a new move, mods and name); a random starred skill removed</td><td><b>Shrine</b>: an altar, a sacred tree, a holy relic</td><td><b>Mystic</b>: a witch, an oracle, a hedge priest</td></tr>
   </tbody></table></div>
-  <ul class="rules">
-    <li class="pro"><b>The items are not prizes now.</b> Knowledge (Raise, Add skill, Skill XP) and Healing (the Heal item) are out as roles (point 210). The "three shrine items" were the other three consumables:
-      <ul>
-        <li><b>Attribute trade:</b> +1 to one attribute, −1 to another, evening the unit out;</li>
-        <li><b>Reroll attack:</b> redoes an attack, with a new move, new mods and a new name;</li>
-        <li><b>Annul:</b> removes a random starred skill.</li>
-      </ul>
-      Claude's proposal: none of the seven items is ever the reward check's prize. They ride in the hoard behind the boss, in its chest (a Wealth curio). So the prize is the quest's best piece among gold, a box, the three tickets and goods; otherwise it is 30% of the budget in gold (point 154).</li>
-  </ul>
+  <p class="note">That gives eighteen prize roles. The designer's earlier six fit in: Wealth splits into Stash and Purse (gold) and Chest (box); Rescue, Hire, Capture, Supplies (Stores and Merchant) and Material (Vault and Dealer) stand. The Remains role is the weakest; the loot box could take Purse or Stash's sources instead.</p>
 
-  <h3>2 · The hazard effects <span class="tag dec">the designer's six</span> plus Claude's ideas</h3>
-  <p>Two kinds: <b>boons</b>, where a pass helps and a fail gives nothing, and <b>banes</b>, where a fail costs and a pass gets through. Each is priced in fight budget, so the quest stays on its difficulty target (Claude's reading of point 210's "extra budget").</p>
-  <div class="scroll"><table><thead><tr><th>Effect</th><th>Kind</th><th>Pass</th><th>Fail</th><th>How it is priced</th><th>Status</th></tr></thead><tbody>
-    <tr><td><b>Healing</b></td><td>boon</td><td>the squad heals a share of max HP</td><td>no heal</td><td>the fight before it gets extra enemy budget, since the heal lets the company take more damage</td><td><span class="tag dec">designer</span></td></tr>
-    <tr><td><b>Strengthen</b></td><td>boon</td><td>the squad fights the whole next combat buffed</td><td>no buff</td><td>the next fight gets extra enemy budget to match</td><td><span class="tag dec">designer</span></td></tr>
-    <tr><td><b>Injure</b></td><td>bane</td><td>through</td><td>every merc loses a share of max HP (today's cost)</td><td>as today: a fight's share</td><td><span class="tag dec">designer</span></td></tr>
-    <tr><td><b>Weaken</b></td><td>bane</td><td>through</td><td>the squad fights the whole next combat debuffed</td><td>the next fight's budget counts it (Claude's: the mirror of Strengthen)</td><td><span class="tag dec">designer</span></td></tr>
-    <tr><td><b>Rob</b></td><td>bane</td><td>through</td><td>a share of the gold banked this quest is lost</td><td>a share of the gold, not of the fights</td><td><span class="tag dec">designer</span></td></tr>
-    <tr><td><b>Gate</b></td><td>bane</td><td>through</td><td>the quest fails</td><td>in the quest's odds, as today (hard and nightmare)</td><td><span class="tag dec">designer</span></td></tr>
-    <tr><td><b>Separated</b></td><td>bane</td><td>through</td><td>one merc is lost in the fog or a collapse and sits out the next fight, then catches up</td><td>the next fight's budget counts one merc fewer</td><td><span class="tag open">Claude's idea</span></td></tr>
-    <tr><td><b>Ambush</b></td><td>bane</td><td>through</td><td>an extra foe joins the next fight</td><td>that foe is the cost; the fight's budget leaves room for it</td><td><span class="tag open">Claude's idea</span></td></tr>
-    <tr><td><b>Wound</b></td><td>bane</td><td>through</td><td>one merc takes an injury that lasts after the quest (the Heal item cures it)</td><td>priced on the base side, like a fight's injury</td><td><span class="tag open">Claude's idea</span></td></tr>
-    <tr><td><b>Spoil</b></td><td>bane</td><td>through</td><td>one piece of the hoard is ruined before the boss</td><td>a share of the reward, like Rob</td><td><span class="tag open">Claude's idea</span></td></tr>
-    <tr><td><b>Shortcut</b></td><td>boon</td><td>the squad slips past the next fight (its gold is lost with it)</td><td>the fight as normal</td><td>the skipped fight's budget moves to the boss</td><td><span class="tag open">Claude's idea</span></td></tr>
+  <h3>2 · The hazards: a share of a fight's budget <span class="tag dec">point 212</span></h3>
+  <ul class="rules">
+    <li class="dec"><b>A hazard is a (semi-random) share of a fight's budget,</b> for example 0.25 on medium. Failing it adds that share of extra budget to the next or the previous fight, and the hazard's potency is set to match (point 212).</li>
+    <li class="pro"><b>Claude's reading, one formula for all four:</b> a hazard has a share <i>s</i> and a neighbouring fight.
+      <ul>
+        <li>A <b>bane</b> leaves the fight alone. A fail costs what <i>s</i> more budget in that fight would cost.</li>
+        <li>A <b>boon</b> raises that fight's budget by <i>s</i> up front. A pass gives back what that much budget takes away.</li>
+      </ul>
+      Either way a fail is worth <i>s</i> of a fight. Today's deterrent (15% of max HP from every merc) is the same as <i>s</i> = 1: a whole normal fight's damage.</li>
+  </ul>
+  <div class="scroll"><table><thead><tr><th>Hazard</th><th>Kind</th><th>Its fight</th><th>Pass</th><th>Fail</th><th>Potency, set from <i>s</i></th></tr></thead><tbody>
+    <tr><td><b>Healing</b></td><td>boon</td><td>the one before (+<i>s</i> budget)</td><td>the squad heals</td><td>no heal</td><td>heals what <i>s</i> of that fight deals</td></tr>
+    <tr><td><b>Strengthen</b></td><td>boon</td><td>the next (+<i>s</i> budget)</td><td>the squad is buffed the whole fight</td><td>no buff</td><td>a buff worth <i>s</i> of that fight</td></tr>
+    <tr><td><b>Injure</b></td><td>bane</td><td>the one before</td><td>through</td><td>every merc loses HP</td><td>the HP that <i>s</i> of that fight deals</td></tr>
+    <tr><td><b>Weaken</b></td><td>bane</td><td>the next</td><td>through</td><td>the squad is debuffed the whole fight</td><td>a debuff worth <i>s</i> of that fight</td></tr>
   </tbody></table></div>
+  <p class="note">The share <i>s</i> by difficulty, Claude's placeholder for the balancer: easy has no hazards; medium 0.2-0.3; hard 0.3-0.4; nightmare 0.4-0.5, rolled within the range. If a hazard has no fight on its side (a heal before any fight), the deal gives it the other side, or picks a bane.</p>
+
+  <h3>3 · The specials: off the budget <span class="tag dec">point 212</span></h3>
+  <div class="scroll"><table><thead><tr><th>Special</th><th>When</th><th>Pass</th><th>Fail</th></tr></thead><tbody>
+    <tr><td><b>Gate</b></td><td>hard and nightmare only</td><td>through</td><td>the quest fails</td></tr>
+    <tr><td><b>Wound</b></td><td>any hazard check</td><td>through</td><td>one merc takes an injury, at a rarity set for the quest (below); no effect on the fight budget</td></tr>
+  </tbody></table></div>
+
+  <h3>4 · Injuries with values <span class="tag open">to talk through</span></h3>
+  <p class="note">Folded into this rework (point 212).</p>
+  <p>Today an injury is binary: −4 to one attribute until healed, three at most, the fourth kills. The Infirmary's fee is a base plus a part a merc level. The Heal item heals one injury (Rare) or all of one unit (Epic). Claude's first sketch of the designer's direction:</p>
   <ul class="rules">
-    <li class="pro"><b>A hazard curio type has exactly one effect.</b> Its effect is its role, as a prize curio's role is what it holds. So the hazard roles are the effects kept from this table.</li>
-    <li class="pro"><b>Boons and banes on one quest:</b> the deterrent count stays as decided (point 158). Each one is dealt from all the kept effects, so a quest can bring a heal as well as a trap.</li>
-    <li class="pro"><b>Engine notes:</b> Strengthen and Weaken need a status that lasts a whole fight (the fight already has Weaken from foe abilities); Healing, Rob and Separated need no new combat rule.</li>
+    <li class="pro"><b>An injury has a rarity</b>, the loot tiers (Common to Legendary). Its <b>value</b> comes from its rarity and level as an item's does (currency.md).</li>
+    <li class="pro"><b>The penalty grows with the rarity:</b> a Common sprain −2 to one attribute, up to a Legendary maiming −8, or −4 to two attributes.</li>
+    <li class="pro"><b>The Infirmary's fee is the injury's value</b> (point 212), replacing base + level.</li>
+    <li class="pro"><b>A Heal potion has a rarity too</b> and heals one injury of its rarity or lower. The all-injuries form can stay Epic or rarer.</li>
+    <li class="pro"><b>The rarity a fight or a Wound deals</b> follows the quest's difficulty: an easy quest's down is Common, and a nightmare's can be Epic.</li>
+    <li class="open"><b>Open:</b> the 3-injury death rule (count, or a sum of values), the penalty table, and how the downs' rarity is rolled.</li>
   </ul>
 
-  <h3>3 · Curios pair with location types, and may be limited to enemy types <span class="tag dec">point 211</span></h3>
-  <ul class="rules">
-    <li class="dec"><b>A curio belongs to a location type,</b> and may also be limited to some enemy types. That makes it a curio of some LOCATIONS only: a booby trap in the Wilderness for Greenskins or Insects, never for Demons.</li>
-    <li class="pro"><b>Every LOCATION keeps every curio type:</b> each (location type, curio type) pair has at least one curio open to every enemy type, and enemy-limited curios add flavour on top. Example, Trap in the Wilderness:
-      <ul>
-        <li>a snare line, for any enemy;</li>
-        <li>a goblin booby trap, Greenskins only;</li>
-        <li>a web tripline, Insects only.</li>
-      </ul>
-      The deal picks among the curios open to this LOCATION's enemy type.</li>
-    <li class="dec"><b>Added, not multiplied</b> (point 211): the count is one set per location type (curio types × 10) <i>plus</i> extra curios for chosen LOCATIONS. It is never curio types × 220 LOCATIONS. With about 20 curio types that is about 200 curios, plus the extras.</li>
-  </ul>
-
-  <h3>4 · The ten location types <span class="tag dec">point 210</span></h3>
-  <p>Wilderness · Mountains / Frozen North · Caves / Undercity · Waterside · Wastes · Ruins · Settlement · Stronghold · Sanctum · Otherworld. 22 × 10 = 220 LOCATIONS. Section 2 below lists each one's family; its room seeds will be redrawn from the room types once the curios are done.</p>
-
-  <h3>5 · From effects to curio roles</h3>
-  <div class="flow" aria-label="Effects to curio roles">family   roles                                           a curio type's role decides
-prize    Wealth, Rescue, Hire, Capture, Supplies,        which prize it holds
-         Material  (6)
-hazard   Healing, Strengthen, Injure, Weaken, Rob,       its one effect
-         Gate  (6), plus any of Claude's ideas kept
-
-Next, in order:
-  curio types → several per role, each with its own skills (all 17 skills on both sides)
-  curios      → per (location type, curio type), some limited to enemy types (point 211)
-  room types  → the rooms those curios stand in (point 208)</div>
+  <h3>5 · The ten location types <span class="tag dec">point 210</span></h3>
+  <p>Wilderness · Mountains / Frozen North · Caves / Undercity · Waterside · Wastes · Ruins · Settlement · Stronghold · Sanctum · Otherworld. That is 22 × 10 = 220 LOCATIONS. Curios pair with location types plus chosen LOCATIONS, added rather than multiplied (point 211).</p>
 </section>
 
 <section id="model">
@@ -472,10 +460,10 @@ room:   the village  the market street  the tavern    └──── the lair: 
 <section id="ask">
   <div class="sec-head"><div class="eyebrow">10</div><h2>For the designer</h2></div>
   <div class="q"><ol>
-    <li><b>The items:</b> none of the seven consumables (Raise, Add skill, Skill XP, Heal, Attribute trade, Reroll attack, Annul) is ever the reward check's prize; they ride in the hoard's chest. Right?</li>
-    <li><b>Claude's hazard ideas:</b> keep any of Separated, Ambush, Wound, Spoil, Shortcut?</li>
-    <li><b>Weaken's price:</b> the next fight's budget counts it, the mirror of Strengthen. Right?</li>
-    <li><b>Next step:</b> the curio types, several per role, each with its skills, so that all 17 skills appear on both sides?</li>
+    <li><b>The prize roles:</b> eighteen, two per prize (section 1). Any role to rename, swap or cut? Remains (the loot box's second role) is the weakest.</li>
+    <li><b>The hazard formula:</b> a bane costs what <i>s</i> more budget would; a boon raises its fight by <i>s</i> and a pass gives it back. Right?</li>
+    <li><b>The share by difficulty:</b> medium 0.2-0.3, hard 0.3-0.4, nightmare 0.4-0.5 as placeholders for the balancer?</li>
+    <li><b>Injuries with values:</b> is the sketch in section 4 the right direction to talk through?</li>
   </ol></div>
   <p class="note">After your answers: the pilot, 40 rooms with their light points and particles, on a gallery with the walk. Then step 2, the curios.</p>
 </section>

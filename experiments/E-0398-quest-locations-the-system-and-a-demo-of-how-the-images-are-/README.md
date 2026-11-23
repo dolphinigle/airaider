@@ -160,9 +160,25 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
   - enemy-limited curios;
   - ten location types with new leanings (22 × 10), 220 LOCATIONS and 2,200 rooms, about $12.
 
+### The reward list, version 10 (D-1103 point 212)
+
+- **The designer's rulings:**
+  - two roles per prize;
+  - a hazard is a semi-random share of a neighbouring fight's budget, its potency set to match;
+  - Rob, Separated, Ambush (more AI calls), Spoil and Shortcut are removed;
+  - Gate is a special on hard and nightmare only;
+  - Wound (an injury) is a special off the budget, and injuries get values (a rarity, the Infirmary fee being their value), folded into the rework;
+  - items can be prizes, capped at 40% of the budget (noted in quests.md);
+  - no curio types until the list is settled.
+- **The page** (`effects-v10.html`):
+  - **18 prize roles:** two per prize kind, one a thing you take and one a person you deal with;
+  - **one hazard formula:** a bane costs what s more budget would; a boon raises its fight by s and a pass gives it back. Today's 15% deterrent equals s = 1. The share s by difficulty is a placeholder;
+  - **the Gate and Wound specials;**
+  - **a first sketch of injuries with values:** rarity, a penalty by rarity, the fee as the value, potions by rarity.
+
 ## Verdict
 
-Waiting for the designer's answers on version 9.
+Waiting for the designer's answers on version 10.
 
 ## Next
 

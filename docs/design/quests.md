@@ -76,6 +76,12 @@ The card shows, before the pick (D-0305, D-0310):
 - **Fights** are autobattles; HP carries between fights. Detail: [combat.md](combat.md) (D-0293, D-0305, D-0315).
 - **Checks name one skill; the engine sends the squad's best merc** for it (D-0305, D-0308). The check's skill gains XP (D-0298).
 - **A check has immediate impact only:** its outcome is one of the quest fails, the reward shrinks, or the reward grows. No buff or debuff carries to a later fight (D-0305).
+- **The checks are being redesigned** (E-0398, D-1103 points 208-212; not built):
+  - a check's prize is at most 40% of the reward budget, so a piece worth more, an item included, is not eligible (point 212);
+  - items can be prizes;
+  - each prize kind has two source roles;
+  - a hazard is a semi-random share of a neighbouring fight's budget;
+  - Weaken and Strengthen carry into the next fight (point 210). This will replace the line above that no buff or debuff carries to a later fight.
 - **Drops sit on nodes;** passing a node banks its drop (D-0305).
 - **No Retreat** (D-0730, the designer: "remove retreat. its not working anyways."): a quest sent plays to its end. A run that ends early (a wipe, a failed quest-ending check, a fight past the hard stop) keeps what was found plus the gold of the fights cleared (D-0289, D-0308).
 - **Win:** the full reward. **Wipe** (every goer at 0 HP): the quest ends (D-0305).

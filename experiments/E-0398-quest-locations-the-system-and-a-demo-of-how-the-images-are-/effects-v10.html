@@ -1,0 +1,71 @@
+<section id="effects">
+  <div class="sec-head"><div class="eyebrow">Version 10 · points 208-212</div><h2>The reward list: every skill check's possible effects</h2></div>
+  <ul class="rules">
+    <li class="dec"><b>The order:</b>
+      <ol>
+        <li>this reward list;</li>
+        <li>the curio types, not before this list is settled (point 212);</li>
+        <li>the curios;</li>
+        <li>the room types (point 208).</li>
+      </ol>
+      The version 7 curio and room sections further down are old drafts.</li>
+    <li class="dec"><b>Two families:</b> the <b>prize</b> (one a quest: a pass takes it, a fail loses it) and the <b>hazards</b> (the rest). Edge, Rob, Separated, Ambush, Spoil and Shortcut are removed (points 209, 212). Ambush is out because an extra foe would need more AI calls, and a quest wants one.</li>
+  </ul>
+
+  <h3>1 · The prize: every loot kind, two roles each <span class="tag pro">Claude's draft of point 212</span></h3>
+  <ul class="rules">
+    <li class="dec"><b>Items can be prizes,</b> and a check's prize is <b>at most 40% of the quest's reward budget</b>: a piece worth more is not eligible (point 212, noted in quests.md). So the prize is the quest's most valuable piece worth up to 40% of the budget, otherwise 30% of the budget in gold.</li>
+    <li class="dec"><b>Two roles per prize,</b> as the recruit has Rescue and Hire (point 212). Claude's pattern: one role is <b>a thing you take</b>, the other <b>a person you deal with</b>.</li>
+  </ul>
+  <div class="scroll"><table><thead><tr><th>Prize</th><th>What it is</th><th>Role 1: a thing you take</th><th>Role 2: a person you deal with</th></tr></thead><tbody>
+    <tr><td><b>Gold</b></td><td>coin; also the fallback prize</td><td><b>Stash</b>: a hidden or locked store of coin (a strongbox, a buried cache, a collection box)</td><td><b>Purse</b>: someone pays out (a toll's takings, a contest's purse, a bounty)</td></tr>
+    <tr><td><b>Loot box</b></td><td>opened at once, its contents hidden</td><td><b>Chest</b>: a locked or sunken chest</td><td><b>Remains</b>: a fallen adventurer's pack, taken off the dead (a body, not a person to talk to; Claude's stretch)</td></tr>
+    <tr><td><b>Recruit</b></td><td>a new merc joins</td><td><b>Rescue</b>: someone held or in need, freed or saved</td><td><b>Hire</b>: a fighter won over</td></tr>
+    <tr><td><b>Captive</b></td><td>a thrall for the base</td><td><b>Capture</b>: a foe run down (a fleeing scout, a wounded straggler)</td><td><b>Claim</b>: a prisoner someone else holds, bargained or bullied away (a slaver, a jailer)</td></tr>
+    <tr><td><b>Material</b></td><td>a Material for crafting</td><td><b>Vault</b>: a sealed vault, tomb or reliquary</td><td><b>Dealer</b>: a relic trader</td></tr>
+    <tr><td><b>Goods</b></td><td>a stack of one good</td><td><b>Stores</b>: a stockpile, cargo, a storeroom</td><td><b>Merchant</b>: a trader's wagon, a market deal</td></tr>
+    <tr><td><b>Raise · Add skill · Skill XP</b></td><td>a merc learns: a skill level, a new skill, skill experience</td><td><b>Writings</b>: books, tablets, rune stones</td><td><b>Mentor</b>: a master who teaches</td></tr>
+    <tr><td><b>Heal</b> (the item)</td><td>a potion that heals an injury</td><td><b>Remedy</b>: an apothecary's cabinet, rare herbs</td><td><b>Healer</b>: a hermit, a field surgeon</td></tr>
+    <tr><td><b>Attribute trade · Reroll attack · Annul</b></td><td>a merc changes: +1 to one attribute and −1 to another; an attack redone (a new move, mods and name); a random starred skill removed</td><td><b>Shrine</b>: an altar, a sacred tree, a holy relic</td><td><b>Mystic</b>: a witch, an oracle, a hedge priest</td></tr>
+  </tbody></table></div>
+  <p class="note">That gives eighteen prize roles. The designer's earlier six fit in: Wealth splits into Stash and Purse (gold) and Chest (box); Rescue, Hire, Capture, Supplies (Stores and Merchant) and Material (Vault and Dealer) stand. The Remains role is the weakest; the loot box could take Purse or Stash's sources instead.</p>
+
+  <h3>2 · The hazards: a share of a fight's budget <span class="tag dec">point 212</span></h3>
+  <ul class="rules">
+    <li class="dec"><b>A hazard is a (semi-random) share of a fight's budget,</b> for example 0.25 on medium. Failing it adds that share of extra budget to the next or the previous fight, and the hazard's potency is set to match (point 212).</li>
+    <li class="pro"><b>Claude's reading, one formula for all four:</b> a hazard has a share <i>s</i> and a neighbouring fight.
+      <ul>
+        <li>A <b>bane</b> leaves the fight alone. A fail costs what <i>s</i> more budget in that fight would cost.</li>
+        <li>A <b>boon</b> raises that fight's budget by <i>s</i> up front. A pass gives back what that much budget takes away.</li>
+      </ul>
+      Either way a fail is worth <i>s</i> of a fight. Today's deterrent (15% of max HP from every merc) is the same as <i>s</i> = 1: a whole normal fight's damage.</li>
+  </ul>
+  <div class="scroll"><table><thead><tr><th>Hazard</th><th>Kind</th><th>Its fight</th><th>Pass</th><th>Fail</th><th>Potency, set from <i>s</i></th></tr></thead><tbody>
+    <tr><td><b>Healing</b></td><td>boon</td><td>the one before (+<i>s</i> budget)</td><td>the squad heals</td><td>no heal</td><td>heals what <i>s</i> of that fight deals</td></tr>
+    <tr><td><b>Strengthen</b></td><td>boon</td><td>the next (+<i>s</i> budget)</td><td>the squad is buffed the whole fight</td><td>no buff</td><td>a buff worth <i>s</i> of that fight</td></tr>
+    <tr><td><b>Injure</b></td><td>bane</td><td>the one before</td><td>through</td><td>every merc loses HP</td><td>the HP that <i>s</i> of that fight deals</td></tr>
+    <tr><td><b>Weaken</b></td><td>bane</td><td>the next</td><td>through</td><td>the squad is debuffed the whole fight</td><td>a debuff worth <i>s</i> of that fight</td></tr>
+  </tbody></table></div>
+  <p class="note">The share <i>s</i> by difficulty, Claude's placeholder for the balancer: easy has no hazards; medium 0.2-0.3; hard 0.3-0.4; nightmare 0.4-0.5, rolled within the range. If a hazard has no fight on its side (a heal before any fight), the deal gives it the other side, or picks a bane.</p>
+
+  <h3>3 · The specials: off the budget <span class="tag dec">point 212</span></h3>
+  <div class="scroll"><table><thead><tr><th>Special</th><th>When</th><th>Pass</th><th>Fail</th></tr></thead><tbody>
+    <tr><td><b>Gate</b></td><td>hard and nightmare only</td><td>through</td><td>the quest fails</td></tr>
+    <tr><td><b>Wound</b></td><td>any hazard check</td><td>through</td><td>one merc takes an injury, at a rarity set for the quest (below); no effect on the fight budget</td></tr>
+  </tbody></table></div>
+
+  <h3>4 · Injuries with values <span class="tag open">to talk through</span></h3>
+  <p class="note">Folded into this rework (point 212).</p>
+  <p>Today an injury is binary: −4 to one attribute until healed, three at most, the fourth kills. The Infirmary's fee is a base plus a part a merc level. The Heal item heals one injury (Rare) or all of one unit (Epic). Claude's first sketch of the designer's direction:</p>
+  <ul class="rules">
+    <li class="pro"><b>An injury has a rarity</b>, the loot tiers (Common to Legendary). Its <b>value</b> comes from its rarity and level as an item's does (currency.md).</li>
+    <li class="pro"><b>The penalty grows with the rarity:</b> a Common sprain −2 to one attribute, up to a Legendary maiming −8, or −4 to two attributes.</li>
+    <li class="pro"><b>The Infirmary's fee is the injury's value</b> (point 212), replacing base + level.</li>
+    <li class="pro"><b>A Heal potion has a rarity too</b> and heals one injury of its rarity or lower. The all-injuries form can stay Epic or rarer.</li>
+    <li class="pro"><b>The rarity a fight or a Wound deals</b> follows the quest's difficulty: an easy quest's down is Common, and a nightmare's can be Epic.</li>
+    <li class="open"><b>Open:</b> the 3-injury death rule (count, or a sum of values), the penalty table, and how the downs' rarity is rolled.</li>
+  </ul>
+
+  <h3>5 · The ten location types <span class="tag dec">point 210</span></h3>
+  <p>Wilderness · Mountains / Frozen North · Caves / Undercity · Waterside · Wastes · Ruins · Settlement · Stronghold · Sanctum · Otherworld. That is 22 × 10 = 220 LOCATIONS. Curios pair with location types plus chosen LOCATIONS, added rather than multiplied (point 211).</p>
+</section>
