@@ -97,10 +97,10 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
 <header>
   <div class="eyebrow">Airaider · design · D-1103 points 182, 192, 199-215 · E-0398</div>
   <h1>Quest Locations</h1>
-  <p class="lede">Where a quest happens and what you watch while it plays. The system, version 14: the 220 LOCATIONS; the reward list first, every skill check's possible effects (points 208-217), then curios and rooms, on ten wide location types, a LOCATION for every pair with an enemy type, rooms walked through one by one, and how a quest's nodes (fights, checks, the treasure) map onto rooms. In the form of the enemy design (Foe Archetypes).</p>
+  <p class="lede">Where a quest happens and what you watch while it plays. The system, version 15: the 220 LOCATIONS; the reward list first, every skill check's possible effects (points 208-217), then curios and rooms, on ten wide location types, a LOCATION for every pair with an enemy type, rooms walked through one by one, and how a quest's nodes (fights, checks, the treasure) map onto rooms. In the form of the enemy design (Foe Archetypes).</p>
   <div class="legend"><span class="tag dec">decided</span> the designer's ruling <span class="tag pro">Claude</span> Claude's proposal <span class="tag open">open</span> for the designer</div>
   <nav>
-    <a href="#concepts">1 · The concepts</a><a href="#matrix"><b>The 220 LOCATIONS (version 14)</b></a><a href="#effects">The reward list (version 13)</a><a href="#model">Rooms and curios (version 7, drafts)</a><a href="#v3">What changed in version 3</a><a href="#types">2 · The ten location types</a><a href="#lean">3 · Enemy types weight them</a>
+    <a href="#concepts">1 · The concepts</a><a href="#matrix"><b>The 220 LOCATIONS (version 15)</b></a><a href="#effects">The reward list (version 13)</a><a href="#model">Rooms and curios (version 7, drafts)</a><a href="#v3">What changed in version 3</a><a href="#types">2 · The ten location types</a><a href="#lean">3 · Enemy types weight them</a>
     <a href="#locs">4 · A LOCATION and its rooms</a><a href="#nodes">5 · Quest nodes, rooms and curios</a><a href="#light">6 · Hour, weather, particles</a>
     <a href="#import">7 · Making a room</a><a href="#count">8 · Count and cost</a><a href="#games">9 · What other games do</a><a href="#ask">10 · For the designer</a>
     <a href="#demo">Appendix · round 1</a>
@@ -189,10 +189,19 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
 </section>
 
 <section id="matrix">
-  <div class="sec-head"><div class="eyebrow">Version 14 · point 218</div><h2>The 220 LOCATIONS: every enemy type in every location type <span class="tag pro">Claude's draft</span></h2></div>
+  <div class="sec-head"><div class="eyebrow">Version 15 · points 218-219</div><h2>The 220 LOCATIONS: every enemy type in every location type <span class="tag pro">Claude's draft</span></h2></div>
   <ul class="rules">
     <li class="pro"><b>Each cell is one LOCATION:</b> a name, and one line on how this enemy holds this kind of place. The line goes into every room prompt of the LOCATION, with the enemy's signs (section 3).</li>
-    <li class="pro"><b>Ten cells give two options</b>, marked A and B, where both feel good and are clearly different. Pick one, or keep both: then the location type has two LOCATIONS for that enemy, drawn at random.</li>
+    <li class="dec"><b>Principle: a LOCATION is a general place, not tied to its enemy</b> (point 219). "The burning forest" works for Demons and for Cultists alike. The enemy's signs dress the place (section 3), so the name and the line stay general. Greenskins are never split into goblins and orcs.</li>
+    <li class="pro"><b>One option a cell by default.</b> The redo of all 220 to the general principle is Claude's, next (point 219).</li>
+    <li class="pro"><b>Where Claude would keep two, proposed:</b> only in the two joined location types, where one name covers two looks that share nothing. Mountains / Frozen North covers bare rock peaks and flat ice; Caves / Undercity covers natural caves and built tunnels. The pair is kept only where the enemy truly lives in both looks:
+      <div class="scroll"><table><thead><tr><th>Cell</th><th>A</th><th>B</th><th>Why both</th></tr></thead><tbody>
+        <tr><td>Slimes × Caves / Undercity</td><td>the dripping sinkhole (a natural cave)</td><td>the sewers (the undercity)</td><td>the two classic slime homes; rock and water against brick and drains</td></tr>
+        <tr><td>Tribesmen × Mountains / Frozen North</td><td>the highland hold (stone huts on the peaks)</td><td>the frost camp (hunters on the ice)</td><td>two peoples of their own: mountain clans and northern ice hunters</td></tr>
+        <tr><td>Spirits × Mountains / Frozen North</td><td>the peak shrine (prayer flags on the summit)</td><td>the ancestors' tundra (aurora over the ice)</td><td>the summit and the aurora are both core spirit images</td></tr>
+        <tr><td>Beasts × Mountains / Frozen North</td><td>the high crags (dens on the ledges)</td><td>the snow wastes (huge tracks across the ice)</td><td>the beasts of the peaks and of the north are different animals</td></tr>
+      </tbody></table></div>
+      The other four A/B cells keep one: Ghosts × Waterside the ghost ship; Constructs × Caves the deep mine (the foundry is a Stronghold or Ruins room); Mermen × Waterside the tide grotto; Bandits × Sanctum the grave robbers' crypt. Vampires × Mountains is the ice palace (the designer's B).</li>
     <li class="pro"><b>The number in each cell is the leaning</b> (section 3): 3 is the enemy's home and drawn most often, 1 is rare. Every cell is drawn sometimes.</li>
     <li class="pro"><b>Breadth first,</b> as in the enemy design: a pair that sounds odd (Insects in a Settlement, Mermen in the Wastes) gets a line that makes it make sense.</li>
   </ul>
