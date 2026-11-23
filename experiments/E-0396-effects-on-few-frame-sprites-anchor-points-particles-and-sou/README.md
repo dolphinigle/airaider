@@ -2,10 +2,10 @@
 id: E-0396
 title: Effects on few-frame sprites: anchor points, particles and sound
 date: 2026-11-23
-status: running
+status: done
 type: research
 question: How do we put real effects (sword slashes, casts, flame hits, projectiles) and sound on our few-frame AI sprites, where do the per-frame anchor points come from (the image model, a vision model, code or a skeleton), and how is weather done on AI-drawn backdrops?
-verdict:
+verdict: "Approved (D-1103 point 192): effects are drawn in code from a few anchor points per action frame (grip, tip, origin), read by a cheap vision model and checked by code; auras mark buffs, debuffs and elites; v5's sound comes from free packs (GPT makes none); weather once per quest, working indoors through windows; the painted-in effects are redrawn after v5 (FT-030), and the sprite generator then draws none."
 decisions: [D-1103]
 commit:
 ---
@@ -69,4 +69,19 @@ Each effect has a synthesized stand-in sound.
 
 ## Verdict
 
-Waiting on the designer's three questions: attack frames drawn with no painted effects (Claude's pick), ElevenLabs plus free libraries for sound, and weather once per quest.
+**The designer approved the lab** (D-1103 point 192): "the effects lab looks excellent. in aprticular, this can make two mercs that are the same feels slightly different."
+
+What is settled:
+- **Sound:** free packs for v5 (Sonniss, Kenney); no ElevenLabs.
+- **The anchors:** a cheap vision model, checked by code.
+- **Weather:** works indoors too (through windows), once per quest.
+- **Painted-in effects:** redrawn after v5. Once settled, the sprite generator draws none (FT-030).
+- **Auras:** for buffs, debuffs and elites.
+
+**Claude's answer on the orc:** its big orange arc is painted in the frame. The lunge, the white trail edge, the hit-stop, sparks, shake and flash are code.
+
+## Next
+
+- A 50-frame anchor trial: Haiku against Sonnet, with the code checks, when the effects are built.
+- The shared effect library (gpt-image sheets on magenta), when images are allowed (points 157, 159).
+- Indoor kits: window openings onto the sky layer.

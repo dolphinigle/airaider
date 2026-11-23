@@ -173,6 +173,7 @@ Rules:
 - **The third foe sheet layout (four narrow cells on top; a kneeling injured base, wind-up and wide attack; a narrow corpse, cast wind-up and wide cast) draws on Batch with the cutter finding all ten boxes on 5 of 5 sheets.** The kneeling base keeps base-1's spot (body centre within 12 cm), so it can alternate with base-1 for a debuffed foe; three-row layouts are told apart by the first row's box widths. (E-0393)
 - **A watched quest feels alive when the squad visibly moves (sets out, walks the route, comes home) and each merc gets credit at the hit, the build-up and the end** (E-0395)
 - **Replaying the real sim's events with tiered juice gives drama for free: big moments come from the fight's own facts** (E-0395)
+- **Per-frame anchors read by a vision model off a gridded frame place code effects on flat AI sprites** (E-0396)
 
 ## Doesn't work
 

@@ -252,6 +252,12 @@ The designer, verbatim: "(btw for the "making ai draw effects on sprite), just p
 
 The designer, verbatim: "finally, pls note that for the ful game, we want EVERYTHING to be full screen instead of having borders etc like in v5. i understand in v5 we do that because its a prototype." Every screen of the full game (the board, the run's stage, home, the menus) fills the window, without v5's framed panels and page borders. v5 keeps its prototype layout.
 
+## FT-030 — Redraw the painted-in effects; the sprite generator draws none
+
+**Status:** after v5 (D-1103 point 192) · **Reported:** 2026-11-23
+
+The designer, verbatim: "(4) effects painted should be redrawn but yea later after v5. IF we settle with this, we update the sprite generator to not draw painted effects since itll be code-drawn." Most attack frames have a swoosh, trail, rings or a fire wave painted in, in a random colour (E-0389, E-0396). These clash with the effects drawn in code by element, and they cannot be cleanly removed afterwards. After v5, redraw the affected wind-up and attack frames clean. Once the code-drawn effects are settled, the sprite generator's sheet prompt asks for no painted effects.
+
 ## Source and priority
 
 Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-0376 now retained in consolidated **D-0389**. Read D-0389 for final confirmed request/training/progression rules and explicit remaining details; older drafts/rolled-Docile recommendations are superseded history. Research E-0082–0085 supplies inspiration, not evidence of airaider balance. Request/event/refactor gameplay still unimplemented. Remaining design/events separately, main UI mock, agreed implementation, focused checks/fast balance, playtest.

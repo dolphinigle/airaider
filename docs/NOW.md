@@ -23,12 +23,14 @@
     - the recap on the reward screen;
     - the send-off and homecoming.
   - **The full game is full screen** (FT-029).
-- **Effects, anchors, sound, weather (E-0396, point 189-190; lab https://claude.ai/artifact/JuQ8YnQjRfjeUWfyP55KMV)**, waiting on 3 questions:
-  1. attack frames with no painted effects, all effects in code (Claude's pick);
-  2. ElevenLabs sound plus free libraries;
-  3. weather once per quest.
-  - **The anchors:** read by a vision model, checked by code (10 of 10 by Claude; a Haiku/Sonnet 50-frame trial next).
-  - **GPT cannot make sound effects.**
+- **Effects approved (E-0396, D-1103 points 189-192; lab https://claude.ai/artifact/JuQ8YnQjRfjeUWfyP55KMV).** Not built.
+  - **The effects:** drawn in code from a few anchors per action frame (a cheap vision model reads them, code checks them).
+  - **Auras:** for buffs, debuffs and elites.
+  - **Sound:** free packs for v5.
+  - **Weather:** once per quest, indoors through windows.
+  - **Painted-in effects:** redrawn after v5 (FT-030).
+  - **No matchup banner** (point 191).
+  - **Next for the presentation:** build it in the game when the designer says. The enemy sheets wait on it (point 180).
 - **The quest flow's presentation is designed (E-0394, approved, D-1103 points 175-179; https://claude.ai/artifact/CVL9wYfSEs6jniZ5W3NH2E):** stakes shown before each roll, loot shown on the stage from a fitting source then flown into the bag, the boss guarding the rest in the background (no treasure room). Not built. Open: a lost prize on the result card, the roll's needle, the run prompts' shared samples.
 - **Enemy sheets:** E-0388's set is in the game (21 of 22); the third layout's samples (E-0393, point 174; https://claude.ai/artifact/JcLbSb59hP9JWSN7VBBfod) stand: the orc's and drake's corpses read as asleep (proposal: a death cue on every corpse). On hold (point 180).
 - **Effects:** researched and demoed (E-0389, https://claude.ai/artifact/FNT6bBXKtDQQLYWU93E2VS); its three questions wait for the presentation (point 173).
