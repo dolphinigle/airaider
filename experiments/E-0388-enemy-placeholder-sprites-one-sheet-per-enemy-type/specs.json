@@ -1,0 +1,457 @@
+{
+ "_note": "E-0388: one figure per enemy type (v5/src/engine/data/foes.json types): the type's top-leaning foe drawn from its look; Unknown its own hooded stranger. Keys are the type's file slug. Written by Claude under E-0206 pose-writer-rules.md. height_cm: the figure's standing height, the template's head line in a 330 cm box.",
+ "greenskins": {
+  "type": "Greenskins", "name": "Orc bruiser", "people": true, "gender": "man", "height_cm": 205,
+  "body": "a huge muscular build, broad shoulders and thick arms, olive-green skin",
+  "face": "a handsome orc face: olive-green skin, two short ivory tusks from the lower jaw, a black topknot with shaved sides, amber eyes, a strong brow",
+  "expression": "a cocky tusked grin",
+  "personality": "brash, loud, loves a brawl",
+  "details": "a bone ring in one ear, a white war-paint stripe across the nose",
+  "clothes": "a spiked iron pauldron on the left shoulder, a crossed leather strap harness over his bare chest, a wide leather belt with nothing hanging from it, baggy brown trousers, wrapped shins, heavy hide boots",
+  "gear": "a huge iron cleaver-axe",
+  "colors": ["olive green", "rust brown", "iron grey"],
+  "poses": {
+   "splash": "a wide power stance, feet planted apart, the cleaver-axe swung up diagonally across the panel in both hands, grinning at the viewer",
+   "idle": "feet planted wide, knees bent, the cleaver-axe held upright in his right hand beside him, its head at shoulder height, the left fist at his hip",
+   "windup": "feet planted wide, both hands gripping the cleaver-axe upright behind his right shoulder, the blade pointing up, his body coiled, teeth bared",
+   "attack": "a lunge to the right, front foot stamped forward, the cleaver-axe swung level in both hands at full reach, a heavy whoosh trail behind the blade",
+   "hurt": "staggering back on his left foot, the cleaver-axe dropped low in his right hand, the left arm raised to guard, wincing",
+   "corpse": "slumped down on both knees, folded forward over his thighs, head bowed, eyes shut, the cleaver-axe lying flat on the ground beside his knees",
+   "castWindup": "feet planted apart, a round clay fire bomb held up at head height in his left hand, its fuse sparking, the cleaver-axe upright in his right hand",
+   "cast": "feet planted apart, the left arm thrown forward, the fire bomb flying right in an arc and bursting in orange flame at the far end, the cleaver-axe in his right hand"
+  }
+ },
+ "vampires": {
+  "type": "Vampires", "name": "Vampire noblewoman", "people": true, "gender": "woman", "height_cm": 178,
+  "body": "a tall, slender, curvy adult build, porcelain-pale skin",
+  "face": "a striking aristocratic face: porcelain-pale skin, long wavy black hair over one shoulder, crimson eyes, dark red lips, two small fangs, sharp mature features",
+  "expression": "a cold, amused smile showing her fangs",
+  "personality": "elegant, cruel, playful",
+  "details": "a ruby choker, long black-lacquered claw nails",
+  "clothes": "a black tailcoat with long coat-tails over a laced black corset bodice and a high-necked crimson blouse, the bust fully covered, a short black cape lined in crimson, fitted black trousers, knee-high black heeled boots",
+  "gear": "her own long clawed fingers, and blood magic as glowing crimson light",
+  "colors": ["black", "crimson", "ivory"],
+  "poses": {
+   "splash": "a twisting lunge to the side, one clawed hand slashing forward trailing crimson light, the other raised by her face, the cape flaring, looking at the viewer",
+   "idle": "standing poised, feet apart in heeled boots, weight on the back foot, the right clawed hand curled before her chest, the left hand on her hip",
+   "windup": "crouched low, feet apart, the right clawed hand drawn back beside her shoulder with the claws spread, the left hand forward, fangs bared",
+   "attack": "a fast lunge to the right, front foot far forward, the right clawed hand slashing out at full reach, three crimson claw streaks hanging in the air ahead",
+   "hurt": "recoiling, stepping back on her left heel, one arm raised to shield her face, hissing, the cape twisted",
+   "corpse": "collapsed kneeling, sitting back on her heels and slumped forward, head bowed, her long hair over her face, the cape pooled around her",
+   "castWindup": "standing feet together, her right palm raised open at chin height, an orb of glowing crimson light gathering above it, the left hand on her hip",
+   "cast": "feet apart, the right arm thrust forward, a stream of glowing crimson light needles flying right across the box and bursting at its far end"
+  }
+ },
+ "skeletons": {
+  "type": "Skeletons", "name": "Skeleton warrior", "people": false, "height_cm": 180,
+  "body": "a lean skeleton of clean ivory bones, a grinning skull, cold blue lights in the eye sockets",
+  "face": "a clean ivory skull with a grinning jaw and two cold blue glowing eye lights",
+  "expression": "a rattling grin",
+  "personality": "relentless, silent, dutiful",
+  "details": "a dented rusted iron helmet with a short red plume",
+  "clothes": "a rusted iron breastplate strapped over the ribcage, a torn dark-blue tabard hanging from it, a short mail skirt at the hips",
+  "gear": "a notched iron short sword and a round wooden shield with an iron rim",
+  "colors": ["ivory", "rust brown", "dark blue"],
+  "poses": {
+   "splash": "a guard stance braced wide, the round shield raised before the chest, the sword drawn back above the helmet, the skull turned to the viewer",
+   "idle": "standing braced, bony feet apart, the round shield held in front on the left arm, the short sword in the right hand pointing up beside the shoulder",
+   "windup": "feet apart, the shield forward on the left arm, the sword drawn back upright beside the helmet in the right hand, the body twisted to strike",
+   "attack": "a lunge to the right, front foot forward, the shield tucked to the chest, the short sword thrust straight out right at full reach, a blue spectral trail behind it",
+   "hurt": "knocked back onto one foot, the shield arm flung wide, the skull tilted back, a few bone chips flying",
+   "corpse": "a heap of loose ivory bones piled on the ground, the skull on top with dark eye sockets, the helmet beside it, the round shield lying flat",
+   "castWindup": "feet apart, the shield held low on the left arm, the sword raised upright before the face in the right hand, cold blue flame running up the blade",
+   "cast": "feet apart, the sword swept forward to the right, a wave of cold blue ghost-flame rolling right across the box to its far end, the shield on the left arm"
+  }
+ },
+ "ghosts": {
+  "type": "Ghosts", "name": "Hooded wraith", "people": false, "height_cm": 195,
+  "body": "a tall floating wraith with no legs, its body a hooded shroud that thins into a tail of pale blue mist near the ground",
+  "face": "a deep hood of shadow with no face inside, only two glowing white-blue eyes",
+  "expression": "a silent, menacing stare",
+  "personality": "restless, cold, mournful",
+  "details": "a rusted iron chain wrapped once around its waist, a faint pale-blue glow at its edges",
+  "clothes": "a long tattered grey-blue hooded shroud with long ragged sleeves",
+  "gear": "long thin spectral claws of pale light from its sleeves, and a small iron lantern with a blue flame in its left hand",
+  "colors": ["grey-blue", "pale cyan", "black"],
+  "poses": {
+   "splash": "floating high mid-swoop, the shroud billowing up the panel, one clawed hand reaching toward the viewer, the lantern swinging out in the other",
+   "idle": "floating upright, its misty tail curling on the ground, the lantern hanging from its left hand, the right claws hanging at its side",
+   "windup": "floating, leaning back, the misty tail on the ground, the right spectral claws drawn back beside the hood, the lantern held at the left hip",
+   "attack": "swooping right, the shroud streaming behind, the misty tail low to the ground, the right claws raking out at full reach, three pale claw streaks ahead",
+   "hurt": "floating, flung back, the shroud blown out, the hood tilted back, the glow flickering, wisps scattering, the misty tail on the ground",
+   "corpse": "the empty shroud collapsed in a small heap on the ground, the lantern lying on its side with a dim flame, faint wisps rising",
+   "castWindup": "floating upright, the misty tail on the ground, the lantern raised at head height in its left hand, its blue flame swelling, the right claws spread",
+   "cast": "floating, the misty tail on the ground, the lantern swung forward, a swirling stream of pale blue ghost-light pouring right across the box"
+  }
+ },
+ "constructs": {
+  "type": "Constructs", "name": "Clockwork automaton", "people": false, "height_cm": 230,
+  "body": "a tall, bulky clockwork automaton of riveted brass and iron plates, a barrel chest with a glowing furnace grate, thick arms, short sturdy legs with flat iron feet",
+  "face": "a round brass helm-head with a narrow visor slit glowing orange, small exhaust pipes on the shoulders",
+  "expression": "a steady orange glow in the visor",
+  "personality": "tireless, mechanical, unstoppable",
+  "details": "gears turning at the elbows and knees, small puffs of steam",
+  "gear": "a riveted tower-shield plate fixed to its left forearm and a short flamer nozzle on its right forearm",
+  "colors": ["brass", "iron grey", "furnace orange"],
+  "poses": {
+   "splash": "a heavy stomp forward, the tower-shield raised on the left arm, the right arm's flamer spitting a burst of orange flame across the panel, steam puffing",
+   "idle": "standing heavy, flat iron feet apart, the tower-shield held upright in front on the left arm, the right arm's flamer pointed down at its side",
+   "windup": "feet planted apart, the tower-shield braced forward, the right arm drawn back at the shoulder, its flamer nozzle glowing, steam venting",
+   "attack": "feet planted, the right arm thrust out level, the flamer roaring a jet of orange flame right across the box, ending in a burst at its far end, the shield on the left arm",
+   "hurt": "rocked back on one heel, a dent and sparks on its chest plate, a gear popping loose, steam bursting, the shield on the left arm",
+   "corpse": "collapsed into a compact heap of slumped brass plates on the ground, the head drooped forward, the visor dark, thin smoke rising, the shield beside it",
+   "castWindup": "feet apart, the tower-shield raised to head height on the left arm, its rivets glowing orange as it charges, the flamer arm at its side",
+   "cast": "feet apart, the tower-shield thrust forward, a wide rippling wall of glowing orange force rolling right from it across the box"
+  }
+ },
+ "gargoyles": {
+  "type": "Gargoyles", "name": "Stone gargoyle", "people": false, "height_cm": 210,
+  "body": "a hulking stone gargoyle of grey granite: broad muscular shoulders, long arms with heavy stone fists, clawed digitigrade legs, a short stone tail, bat wings folded tight behind its back",
+  "face": "a horned stone gargoyle face with a heavy brow, a wide fanged mouth and glowing green eyes",
+  "expression": "a stony snarl",
+  "personality": "patient, watchful, immovable",
+  "details": "moss in the cracks of its shoulders, a band of carved plain grooves around one arm",
+  "gear": "its own huge stone fists",
+  "colors": ["granite grey", "moss green", "glowing green"],
+  "poses": {
+   "splash": "a power stance, clawed feet planted wide, both stone fists clenched before its chest, the wings spread wide across the panel, snarling at the viewer",
+   "idle": "standing hunched, clawed feet apart, wings folded tight behind its back, both heavy stone fists hanging before its knees, the tail on the ground",
+   "windup": "feet planted wide, wings folded tight, the right stone fist drawn back beside its horned head, the left fist forward, shoulders hunched",
+   "attack": "a lunge to the right, front foot stamped forward, wings folded, the right stone fist punched out at full reach, rock chunks and a shock ring bursting ahead",
+   "hurt": "knocked back onto one foot, a crack across its stone shoulder, stone chips flying, wings half open",
+   "corpse": "crumbled into a compact heap of broken grey stone blocks on the ground, the horned head resting on top, eyes dark",
+   "castWindup": "standing feet apart, wings folded tight, both stone fists brought together before its chest, green light glowing in its cracks",
+   "cast": "feet apart, both palms thrust forward, a whirl of floating rock shards glowing green spinning right across the box"
+  }
+ },
+ "spirits": {
+  "type": "Spirits", "name": "Antlered forest spirit", "people": false, "height_cm": 200,
+  "body": "a tall, slender forest spirit of living bark and leaves, long limbs, root-like feet, a mossy body glowing softly from within",
+  "face": "a smooth wooden mask-like face with glowing green eyes and no mouth, a crown of pale stag antlers sprouting small leaves",
+  "expression": "a serene, glowing gaze",
+  "personality": "ancient, calm, protective",
+  "details": "small glowing green wisps circling its antlers",
+  "clothes": "a short cloak of hanging moss and leaves over its shoulders",
+  "gear": "a gnarled wooden staff topped with a glowing green crystal",
+  "colors": ["moss green", "bark brown", "glowing jade"],
+  "poses": {
+   "splash": "a graceful twist, root feet just above the ground, the staff swept diagonally across the panel, wisps spiralling around it, its eyes on the viewer",
+   "idle": "standing tall on its root feet apart, the staff held upright in its right hand beside it, the left hand open at its side, wisps around the antlers",
+   "windup": "root feet apart, the staff drawn back upright beside its antlers in both hands, the crystal flaring, leaves stirring",
+   "attack": "stepping right, front root foot forward, the staff thrust out level, a lashing thorny vine shooting right across the box",
+   "hurt": "staggering back on its root feet, bark chips and leaves scattering, the staff held low, the glow dimming",
+   "corpse": "sunk into a compact heap of dry roots and dead leaves on the ground, the antlered mask resting on top, eyes dark, the staff lying beside it",
+   "castWindup": "standing on its root feet apart, the staff raised upright before its face, the crystal glowing bright green, wisps gathering",
+   "cast": "root feet apart, the staff swept forward, a stream of glowing green leaves and wisps spiralling right across the box"
+  }
+ },
+ "slimes": {
+  "type": "Slimes", "name": "Green slime", "people": false, "height_cm": 130,
+  "body": "a big round translucent green slime, a wobbling dome of jelly with a glowing yellow core inside and two stubby jelly arms",
+  "face": "two large dark glossy eyes and a wide mouth on the front of the jelly",
+  "expression": "a mischievous gooey grin",
+  "personality": "hungry, bouncy, sticky",
+  "details": "a rusty helmet and a few coins floating inside the jelly",
+  "gear": "its own sticky jelly arms, and acid spit",
+  "colors": ["lime green", "acid yellow", "dark teal"],
+  "poses": {
+   "splash": "bouncing mid-leap, the jelly stretched tall, both stubby arms thrown up, drips flying, grinning at the viewer",
+   "idle": "sitting on the ground on its flat jelly base, the dome squashed a little, both stubby arms at its sides, the core glowing",
+   "windup": "squashed low on its flat base, the jelly pulled back and leaning left, the right arm drawn back, ready to spring",
+   "attack": "stretching right from its base on the ground, the right jelly arm lashing out at full reach as a long sticky whip, a splash of goo at the tip",
+   "hurt": "its base on the ground, the jelly dented in on the right side, wobbling, droplets flying, eyes squeezed shut",
+   "corpse": "melted into a flat round puddle of green jelly on the ground, the dim core and the rusty helmet in the middle, small bubbles",
+   "castWindup": "sitting on its flat base, puffed up tall, cheeks full, the jelly glowing acid yellow inside, both arms at its sides",
+   "cast": "on its base, mouth wide open, spitting a long arcing stream of acid-yellow goo right across the box, splashing into a bubbling puddle at its far end"
+  }
+ },
+ "demons": {
+  "type": "Demons", "name": "Horned demon brute", "people": true, "gender": "man", "height_cm": 225,
+  "body": "a huge muscular build, broad chest and thick arms, crimson-red skin, a long thin tail with a spade tip, bat wings folded behind his back",
+  "face": "a handsome demon face: crimson skin, two thick curved black horns, swept-back white hair, glowing golden eyes, a strong jaw, small fangs",
+  "expression": "a wicked, confident smirk",
+  "personality": "proud, brutal, hot-tempered",
+  "details": "gold rings on his horns, glowing ember cracks on his forearms",
+  "clothes": "a spiked black iron pauldron on his left shoulder with one strap across his bare chest, black iron vambraces, a wide belt with nothing hanging from it, loose dark-red trousers, black iron greaves",
+  "gear": "a long black greatsword with a blade of hellfire",
+  "colors": ["crimson", "black", "ember orange"],
+  "poses": {
+   "splash": "a power stance, feet planted wide, the flaming greatsword planted point-down before him with both hands stacked on the pommel, wings spread, smirking at the viewer",
+   "idle": "standing feet apart, wings folded, the flaming greatsword held upright in his right hand beside him, its point on the ground, the left fist at his hip",
+   "windup": "feet planted wide, wings folded, both hands holding the flaming greatsword upright beside his right shoulder, the blade pointing straight up",
+   "attack": "a lunge to the right, front foot forward, the flaming greatsword swung level at full reach in both hands, a wide arc of hellfire trailing it",
+   "hurt": "staggering back on his left foot, the greatsword lowered in his right hand, wings half open, gritting his teeth",
+   "corpse": "slumped on both knees, folded forward with his head bowed and eyes shut, the wings drooping over his back, the greatsword lying flat beside him, its flame out",
+   "castWindup": "standing feet apart, wings folded, the greatsword upright in his right hand, the left palm raised at head height holding a ball of hellfire",
+   "cast": "feet apart, the left arm thrust forward, a roaring blast of hellfire rushing right across the box, the greatsword upright in his right hand"
+  }
+ },
+ "cultists": {
+  "type": "Cultists", "name": "Robed cultist", "people": true, "gender": "woman", "height_cm": 170,
+  "body": "a slender, curvy adult build",
+  "face": "a sharp, mature face: pale olive skin, long straight black hair under the hood, dark kohl-lined eyes glowing violet, dark red lips",
+  "expression": "a fervent, unsettling smile",
+  "personality": "devout, fanatical, smug",
+  "details": "a small bone pendant on a cord, a plain painted mark on her forehead",
+  "clothes": "a deep crimson hooded robe open at the front over a laced black leather bodice and a long-sleeved black shirt, the bust fully covered, a long black skirt to the ankles, black ankle boots",
+  "gear": "a curved ritual dagger, and violet hex fire on her free hand",
+  "colors": ["crimson", "black", "violet"],
+  "poses": {
+   "splash": "a twisting stance, feet apart, the robe swirling, the dagger held low and ready, the other hand raised high with a burst of violet hex fire, smiling at the viewer",
+   "idle": "standing feet apart, the ritual dagger held low in her right hand by her hip, the left hand open before her waist with a small violet flame",
+   "windup": "feet apart, leaning back, the ritual dagger drawn back beside her right shoulder, point up, the left hand forward",
+   "attack": "a lunge to the right, front foot forward, the ritual dagger slashing out at full reach, a violet crescent of hex light flying from its edge",
+   "hurt": "stepping back on her left foot, the hood blown back, the dagger held low in her right hand, the left arm raised to shield her face",
+   "corpse": "collapsed kneeling, sitting back on her heels and slumped forward, head bowed, the hood over her face, the dagger on the ground before her knees",
+   "castWindup": "standing feet together, the dagger low at her right side, the left hand raised open at chin height, a ring of violet hex light forming above the palm",
+   "cast": "feet apart, the left hand thrust forward, a swirling stream of violet hex fire rolling right across the box, the dagger low in her right hand"
+  }
+ },
+ "eldritch": {
+  "type": "Eldritch", "name": "Eldritch watcher", "people": false, "height_cm": 200,
+  "body": "a floating eldritch horror: a large round dark-purple body with one huge watching eye in its middle, a crown of small eyes on short stalks, and a skirt of long curling tentacles hanging beneath it",
+  "face": "one huge glowing golden eye with a slit pupil, ringed by small glowing eyes on short stalks",
+  "expression": "an unblinking stare",
+  "personality": "alien, curious, cold",
+  "details": "a glossy sheen on its skin, small rings of violet light circling it",
+  "gear": "its own long tentacles, and mind blasts from its great eye",
+  "colors": ["deep purple", "teal", "glowing gold"],
+  "poses": {
+   "splash": "floating high, the tentacles flung wide across the panel, the great eye wide open and glowing, the small eyes all turned to the viewer",
+   "idle": "floating upright, its tentacle tips curled on the ground beneath it, the great eye half-lidded, the small eyes looking around",
+   "windup": "floating, the tentacle tips on the ground, the body drawn back, two tentacles coiled up beside it at eye height, the great eye narrowing",
+   "attack": "floating, the tentacle tips on the ground, two tentacles lashing out right at full reach, their curled ends snapping at the far end of the box",
+   "hurt": "knocked back, the tentacle tips on the ground, the great eye squeezed shut, the tentacles flailing, the small eyes wincing",
+   "corpse": "sunk to the ground in a compact heap of limp coiled tentacles, the great eye closed, the small eye-stalks drooping",
+   "castWindup": "floating upright, the tentacle tips on the ground, the great eye wide open and glowing gold, a ring of violet light gathering before it",
+   "cast": "floating, the tentacle tips on the ground, a beam of golden light blasting right from the great eye across the box, rippling rings along it"
+  }
+ },
+ "ensorcelled-thralls": {
+  "type": "Ensorcelled thralls", "name": "Spellbound swordsman", "people": true, "gender": "man", "height_cm": 182,
+  "body": "a lean, athletic adult build",
+  "face": "a handsome face: tan skin, messy ash-blond hair, empty glowing violet eyes with no pupils, a blank calm look",
+  "expression": "a blank, entranced stare",
+  "personality": "silent, obedient, tireless",
+  "details": "a glowing violet collar of plain marks around his neck, faint violet threads of light rising from his shoulders like puppet strings",
+  "clothes": "a dark grey padded gambeson with a leather belt, a short grey cloak, fitted dark trousers, worn brown boots",
+  "gear": "a plain longsword and a small round buckler",
+  "colors": ["dark grey", "violet", "steel"],
+  "poses": {
+   "splash": "a stiff puppet-like lunge, the longsword thrust forward, the buckler arm flung back, violet strings of light rising above him, staring blankly at the viewer",
+   "idle": "standing stiffly, feet apart, arms slack, the longsword hanging point-down in his right hand, the buckler on his left forearm, head tilted",
+   "windup": "feet apart, the longsword drawn back upright beside his right shoulder, the buckler forward on his left arm, the violet strings taut",
+   "attack": "a lunge to the right, front foot forward, the longsword thrust straight out right at full reach, a violet streak trailing it, the buckler on his left arm",
+   "hurt": "jolted back onto his left foot, the head snapped back, arms flung loose, the longsword still in his right hand",
+   "corpse": "slumped on both knees, folded forward, head hanging, the violet strings cut and fading, the longsword and buckler on the ground beside him",
+   "castWindup": "standing feet apart, the longsword hanging point-down in his right hand, the left hand raised at head height, violet light swirling up the strings",
+   "cast": "feet apart, the left hand thrust forward, a wave of violet light spreading right across the box, the longsword in his right hand"
+  }
+ },
+ "soldiers": {
+  "type": "Soldiers", "name": "Shield-line soldier", "people": true, "gender": "man", "height_cm": 183,
+  "body": "a sturdy, muscular adult build",
+  "face": "a handsome face: fair skin, short brown hair, a square jaw, steady grey eyes",
+  "expression": "a disciplined, determined look",
+  "personality": "disciplined, loyal, steady",
+  "details": "a small scar on his chin",
+  "clothes": "an open-faced steel helmet, a steel breastplate over a blue padded gambeson, a blue tabard, steel vambraces, fitted brown trousers, steel greaves over brown boots",
+  "gear": "an arming sword and a tall blue kite shield with a plain white chevron",
+  "colors": ["royal blue", "steel", "white"],
+  "poses": {
+   "splash": "a braced forward stance, the kite shield raised before him, the sword raised over the shield's rim, shouting an order toward the viewer",
+   "idle": "standing braced, feet apart, the kite shield held upright before him on his left arm, the sword held upright beside the shield in his right hand",
+   "windup": "feet apart, the kite shield forward on his left arm, the sword drawn back upright beside his helmet in his right hand",
+   "attack": "a lunge to the right, front foot forward, the shield tucked to his chest, the sword thrust straight out right at full reach",
+   "hurt": "staggering back on his left foot, the shield knocked aside on his left arm, the helmet tilted, grimacing, the sword in his right hand",
+   "corpse": "slumped on both knees, folded forward over the kite shield lying flat before him, the helmet bowed, the sword on the ground beside him",
+   "castWindup": "standing feet apart, the shield on his left arm, the sword raised upright before his face, shouting a rallying order",
+   "cast": "feet apart, the sword swept forward pointing right, a wave of golden rallying light rolling right across the box, the shield on his left arm"
+  }
+ },
+ "tribesmen": {
+  "type": "Tribesmen", "name": "Tribal spear warrior", "people": true, "gender": "man", "height_cm": 188,
+  "body": "a tall, lean, muscular adult build, deep brown skin",
+  "face": "a handsome face: deep brown skin, long black braids tied back, a strong jaw, sharp amber eyes, white war-paint lines on the cheeks",
+  "expression": "a fierce, confident grin",
+  "personality": "proud, fearless, wild",
+  "details": "a bone-and-bead necklace, a feather in his braids",
+  "clothes": "a crossed leather strap harness over his bare chest, a hide kilt over loose hide trousers to the shin, a wide belt with nothing hanging from it, wrapped sandals",
+  "gear": "a long hunting spear, and three short javelins in a quiver on his back",
+  "colors": ["earth brown", "bone white", "ochre red"],
+  "poses": {
+   "splash": "a leaping throw to the side, a javelin drawn back level by his ear, the spear in the other hand, grinning at the viewer",
+   "idle": "standing feet apart, knees bent, the long spear held upright in his right hand beside him, its point just above his head, the javelins on his back",
+   "windup": "feet apart, a javelin drawn back upright behind his right shoulder, point up, the spear upright in his left hand",
+   "attack": "a throwing lunge to the right, front foot forward, his right arm flung out, the javelin flying straight right across the box, the spear in his left hand",
+   "hurt": "knocked back on his left foot, the spear held low in his right hand, the left arm raised, gritting his teeth",
+   "corpse": "slumped on both knees, folded forward, head bowed and braids hanging, the long spear lying on the ground beside him",
+   "castWindup": "standing feet apart, the spear upright in his right hand, the left hand raised at head height shaking a bone rattle, ochre smoke rising",
+   "cast": "feet apart, the rattle thrust forward, a spirit wolf of ochre smoke running right across the box, the spear upright in his right hand"
+  }
+ },
+ "inquisitors": {
+  "type": "Inquisitors", "name": "Inquisitor knight", "people": true, "gender": "woman", "height_cm": 176,
+  "body": "a tall, athletic, curvy adult build",
+  "face": "a striking mature face: fair skin, short platinum-blond hair, piercing blue eyes, a stern mouth",
+  "expression": "a stern, zealous glare",
+  "personality": "righteous, cold, unyielding",
+  "details": "a small golden sun pin on her collar, a thin scar over one eyebrow",
+  "clothes": "a wide-brimmed black hat, a polished steel breastplate over a white long-sleeved tunic, a long black coat with gold trim open over it, fitted black trousers, tall black boots",
+  "gear": "a longsword with a burning blade of golden holy fire",
+  "colors": ["black", "white", "gold"],
+  "poses": {
+   "splash": "a striding stance, feet apart, the burning longsword raised diagonally across the panel, the coat flaring, the hat brim shading one eye, glaring at the viewer",
+   "idle": "standing feet apart, the burning longsword held upright before her in both hands, its point at head height, the coat still",
+   "windup": "feet apart, the burning longsword drawn back upright beside her right shoulder in both hands, flames climbing the blade",
+   "attack": "a lunge to the right, front foot forward, the burning longsword swung level at full reach, a wide arc of golden fire trailing it",
+   "hurt": "stepping back on her left foot, the hat knocked askew, the sword lowered in her right hand, gritting her teeth",
+   "corpse": "collapsed kneeling, sitting back on her heels and slumped forward, head bowed, the hat on the ground before her, the sword lying flat, its flame out",
+   "castWindup": "standing feet apart, the longsword held low in her right hand, the left palm raised at head height holding a small golden sun of holy fire",
+   "cast": "feet apart, the left hand thrust forward, a beam of golden holy fire blasting right across the box, the longsword in her right hand"
+  }
+ },
+ "insects": {
+  "type": "Insects", "name": "Giant mantis", "people": false, "height_cm": 200,
+  "body": "a giant praying mantis standing upright on its four back legs, a long emerald-green body, two huge serrated scythe forelegs, folded translucent wings",
+  "face": "a triangular mantis head with two big glossy compound eyes, small mandibles and thin antennae",
+  "expression": "an alien, still stare",
+  "personality": "patient, swift, merciless",
+  "details": "yellow and black warning stripes on its abdomen",
+  "gear": "its own two scythe forelegs, and a venom sting",
+  "colors": ["emerald green", "yellow", "black"],
+  "poses": {
+   "splash": "a rearing strike, both scythe forelegs spread wide and raised, the wings flared across the panel, the head tilted toward the viewer",
+   "idle": "standing upright on its four back legs, the scythe forelegs folded before its chest at head height, wings folded, antennae twitching",
+   "windup": "on its four back legs, the body drawn back, both scythe forelegs pulled back upright beside its head, ready to strike",
+   "attack": "lunging right, back legs planted, both scythe forelegs slashing out right at full reach, two green slash streaks ahead",
+   "hurt": "knocked back on its four legs, the scythes flung wide, a crack in its carapace, one antenna bent",
+   "corpse": "collapsed in a compact heap on its folded legs, the scythe forelegs curled under it, the head drooped, the wings crumpled flat",
+   "castWindup": "on its four back legs, scythes folded before its chest, its abdomen curled forward between its legs, the tip glowing toxic yellow",
+   "cast": "on its four back legs, spraying a long arcing stream of toxic yellow venom right across the box from its curled abdomen, splashing at the far end"
+  }
+ },
+ "plants": {
+  "type": "Plants", "name": "Carnivorous bloom", "people": false, "height_cm": 190,
+  "body": "a walking carnivorous plant: a thick thorny green stalk body on a spread of root legs, two long thorny vine arms, a huge crimson flower head",
+  "face": "a huge crimson flytrap flower head with a wide mouth lined with soft green spikes and a glowing yellow center",
+  "expression": "a hungry, gaping bloom",
+  "personality": "hungry, patient, territorial",
+  "details": "small yellow spore pods on its shoulders, a ruff of leaves around the neck",
+  "gear": "its own thorny vine arms, and its spore pods",
+  "colors": ["leaf green", "crimson", "pollen yellow"],
+  "poses": {
+   "splash": "rearing tall on its roots, the flower head gaping toward the viewer, both thorny vine arms whipping out wide across the panel",
+   "idle": "standing on its spread of root legs, the stalk swaying, both vine arms hanging coiled at its sides, the flower head half open",
+   "windup": "on its roots, the stalk leaning back, the right vine arm coiled back beside the flower head, thorns bristling",
+   "attack": "on its roots, the right vine arm whipping out right at full reach in a long thorny lash, its tip snapping at the far end",
+   "hurt": "on its roots, bent back, petals torn loose and flying, leaves scattering, the vines flailing",
+   "corpse": "wilted into a compact heap of limp brown vines and leaves on the ground, the closed, drooping flower head on top",
+   "castWindup": "on its roots, the flower head tilted up, the yellow spore pods on its shoulders swelling and glowing, the vines curled close",
+   "cast": "on its roots, the flower head facing right, blowing a thick cloud of glowing yellow spores drifting right across the box"
+  }
+ },
+ "mermen": {
+  "type": "Mermen", "name": "Merman trident fighter", "people": true, "gender": "man", "height_cm": 190,
+  "body": "a tall, muscular adult build, sea-green skin with teal scales on the shoulders and forearms, webbed hands, fin ridges on the forearms",
+  "face": "a handsome merman face: sea-green skin, long wet dark-teal hair, finned ears, golden eyes, a strong jaw",
+  "expression": "a cocky, confident smirk",
+  "personality": "proud, bold, playful",
+  "details": "a shell earring, a pearl necklace",
+  "clothes": "a coral-pink sash across his bare chest, a scaled teal kilt over fitted dark-blue trousers, a wide belt with nothing hanging from it, bare webbed feet",
+  "gear": "a long golden trident",
+  "colors": ["sea green", "teal", "gold"],
+  "poses": {
+   "splash": "a twisting stance, feet apart, the trident swept diagonally across the panel, a splash of water curling around him, smirking at the viewer",
+   "idle": "standing feet apart, knees bent, the trident held upright in his right hand beside him, its prongs just above his head, the left hand on his hip",
+   "windup": "feet apart, the trident drawn back upright beside his right shoulder, prongs up, the left hand forward, water dripping",
+   "attack": "a lunge to the right, front foot forward, the trident thrust straight out right at full reach, a jet of water bursting from its prongs",
+   "hurt": "staggering back on his left foot, the trident low in his right hand, the left arm up, water splashing",
+   "corpse": "slumped on both knees, folded forward, head bowed and hair hanging, the trident lying on the ground beside him in a small puddle",
+   "castWindup": "standing feet apart, the trident upright in his right hand, the left palm raised at head height holding a swirling ball of sea water",
+   "cast": "feet apart, the left hand thrust forward, a curling wave of sea water rolling right across the box, the trident upright in his right hand"
+  }
+ },
+ "beasts": {
+  "type": "Beasts", "name": "Grizzly bear", "people": false, "height_cm": 240,
+  "body": "a huge brown grizzly bear standing upright on its hind legs, a thick shaggy coat, a heavy shoulder hump, big clawed paws",
+  "face": "a broad bear head with small fierce amber eyes, a scarred muzzle and rounded ears",
+  "expression": "a roaring snarl",
+  "personality": "territorial, fierce, powerful",
+  "details": "a pale scar across its muzzle, a tuft of grey fur on its chest",
+  "gear": "its own huge clawed paws",
+  "colors": ["brown", "dark umber", "tan"],
+  "poses": {
+   "splash": "rearing high on its hind legs, both clawed paws raised wide, jaws open in a roar toward the viewer, fur bristling",
+   "idle": "standing upright on its hind legs, feet apart, hunched forward, both clawed paws held before its chest, the head low",
+   "windup": "on its hind legs, feet planted, the right clawed paw drawn back beside its head, the left paw forward, jaws open",
+   "attack": "lunging right on its hind legs, the right paw swiping out right at full reach, four claw streaks slashing ahead",
+   "hurt": "on its hind legs, knocked back, flinching, fur ruffled, eyes squeezed shut, one paw raised",
+   "corpse": "lying curled on its side in a compact furry heap on the ground, the paws tucked in, the head down, eyes shut",
+   "castWindup": "on its hind legs, feet planted, chest swelling, the head thrown back drawing a huge breath, both paws at its sides",
+   "cast": "on its hind legs, jaws wide open, a roar of shockwave rings rushing right across the box"
+  }
+ },
+ "dragons": {
+  "type": "Dragons", "name": "Red drake", "people": false, "height_cm": 270,
+  "body": "a rearing red drake standing upright on its strong hind legs, a muscular scaled body, a long tail curling on the ground, wings folded tight against its back, clawed forelegs",
+  "face": "a horned dragon head with a long snout, glowing orange eyes and a row of small spikes down the neck",
+  "expression": "a smoldering snarl, smoke curling from the nostrils",
+  "personality": "proud, greedy, fierce",
+  "details": "a cream-colored scaled belly, an ember glow between its teeth",
+  "gear": "its own claws, jaws and fire breath",
+  "colors": ["crimson red", "cream", "gold"],
+  "poses": {
+   "splash": "rearing high on its hind legs, the wings spread wide across the panel, the tail curling around, the head turned to the viewer, fire curling from the jaws",
+   "idle": "standing upright on its hind legs, feet apart, the tail curled on the ground, wings folded tight, clawed forelegs before its chest, smoke from its nostrils",
+   "windup": "on its hind legs, feet planted, wings folded, the right clawed foreleg drawn back beside its head, jaws open",
+   "attack": "lunging right on its hind legs, wings folded, the right clawed foreleg swiping out at full reach, jaws snapping, claw streaks ahead",
+   "hurt": "on its hind legs, recoiling, wings half open, the head jerked back, a few scales flying, the tail on the ground",
+   "corpse": "collapsed in a compact coiled heap on the ground, the tail wrapped around, the wings folded over it, the head resting on its forelegs, eyes shut",
+   "castWindup": "on its hind legs, wings folded tight, the head and neck drawn back upright, chest swelling, fire glowing in its throat",
+   "cast": "on its hind legs, neck thrust forward, a roaring stream of orange fire breath blasting right across the box, a burst of flame at its far end"
+  }
+ },
+ "bandits": {
+  "type": "Bandits", "name": "Outlaw cutthroat", "people": true, "gender": "woman", "height_cm": 172,
+  "body": "a lean, athletic, curvy adult build",
+  "face": "a sharp, mature face: sun-tanned skin, a messy auburn ponytail, green eyes, a dark cloth scarf pulled down around her neck",
+  "expression": "a cocky, dangerous smirk",
+  "personality": "sly, greedy, quick",
+  "details": "a gold hoop earring, a small scar on her cheek",
+  "clothes": "a short hooded brown cloak, a laced dark leather bodice over a long-sleeved cream shirt, the bust fully covered, fitted brown trousers, a wide belt with pouches, tall worn boots",
+  "gear": "two curved daggers, one in each hand",
+  "colors": ["brown", "cream", "dark red"],
+  "poses": {
+   "splash": "a low twisting lunge, one dagger slashing forward, the other held back by her face, the cloak flaring, smirking at the viewer",
+   "idle": "standing in a loose crouch, feet apart, a curved dagger in each hand held low by her hips, blades forward, the hood down",
+   "windup": "crouched, feet apart, both daggers drawn back crossed before her chest at shoulder height, ready to spring",
+   "attack": "a darting lunge to the right, front foot far forward, both daggers slashing out right at full reach, two silver slash streaks ahead",
+   "hurt": "stepping back on her left foot, the right dagger raised to guard her face, the left dagger low, wincing, the cloak twisted",
+   "corpse": "collapsed kneeling, sitting back on her heels and slumped forward, head bowed under the hood, both daggers on the ground before her",
+   "castWindup": "standing feet apart, one dagger low in her right hand, the left hand raised at head height holding a small smoke bomb, its fuse lit",
+   "cast": "feet apart, the left arm flung forward, the smoke bomb flying right and bursting in a thick grey cloud at the far end of the box, a dagger in her right hand"
+  }
+ },
+ "unknown": {
+  "type": "Unknown", "name": "Masked stranger", "people": false, "height_cm": 180,
+  "body": "a figure of average height wrapped in a long dark cloak, the shape and kind of its body hidden",
+  "face": "a deep hood of shadow and a smooth blank white mask with two narrow eye slits glowing faint grey, nothing else of the face visible",
+  "expression": "an unreadable, still stare",
+  "personality": "silent, mysterious, watchful",
+  "details": "wisps of grey shadow curling off the cloak's edges",
+  "clothes": "a long charcoal hooded cloak closed to the ankles, dark wrappings on the hands, dark boots",
+  "gear": "a plain dark curved blade",
+  "colors": ["charcoal", "grey", "white"],
+  "poses": {
+   "splash": "standing still, feet apart, the cloak flowing wide across the panel, the curved blade held low at its side, the masked face turned to the viewer",
+   "idle": "standing still, feet apart, the cloak closed, the curved blade held low at its right side, point down, the mask tilted slightly",
+   "windup": "feet apart, the cloak parting, the curved blade drawn back upright beside its right shoulder",
+   "attack": "a gliding lunge to the right, front foot forward, the curved blade slashing out right at full reach, a grey shadow streak trailing it",
+   "hurt": "staggering back on its left foot, the cloak whipping, the mask tilted, shadows scattering, the blade in its right hand",
+   "corpse": "an empty cloak collapsed in a heap on the ground, the white mask lying face-up on top, the blade beside it, shadow wisps fading",
+   "castWindup": "standing feet apart, the blade low at its right side, the left hand raised at head height, grey shadow gathering in the palm",
+   "cast": "feet apart, the left hand thrust forward, a stream of grey shadow tendrils rushing right across the box, the blade in its right hand"
+  }
+ }
+}

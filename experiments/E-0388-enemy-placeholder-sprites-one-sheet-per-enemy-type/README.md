@@ -2,7 +2,7 @@
 id: E-0388
 title: Enemy placeholder sprites, one sheet per enemy type
 date: 2026-11-23
-status: planned
+status: running
 type: lab
 question: What does one placeholder sprite sheet per enemy type hold (poses, layout, height line), so the 21 drawn types can go to the Batch API?
 verdict:
@@ -23,7 +23,9 @@ The method is E-0206 / E-0211 / E-0213, and the pose rules are E-0206 `pose-writ
 - **Cost.** About $0.026 a merc on Batch (splash plus sheet).
 - **Today's foe art** is ten family placeholders (E-0033): idle, walk, attack, hurt, face, and a boss version of each. The stage walks foes in, and the quest card shows the boss's face.
 
-## Claude's proposal (awaiting the designer)
+## Claude's proposal (superseded by D-1103 point 169)
+
+The designer's answer (point 169) replaced the layout below: no taunt, no walk, the corpse a narrow cell, a cast pair, taller rows, no 2 m cap. Kept as the record of what was proposed.
 
 1. **Height line: yes.** Use the merc template method: a stand-in at the type's height with the yellow head line in every narrow box. It is the one thing that kept the rows even and the frames at one scale (E-0211 tm1, ps6).
    - Each type gets a `height_cm` for its figure.
@@ -54,8 +56,24 @@ The method is E-0206 / E-0211 / E-0213, and the pose rules are E-0206 `pose-writ
 
 ## Setup
 
-Not started.
+**The spec (the designer, verbatim):** "just generate for the 22 enemy types, one spritesheet for each for now. with batch api. please keep them styles similarly to how we raw mercs so they dont feel out of place in the game." The layout is point 169's. Mid-task rulings, verbatim: "we dont need splash for enemies though do we?"; "\"whole run is capped at 2$\" remove this cap for tasks that i specifiaclly instruct you to."; "do not reroll at all since reroll means you have to check the result and that consumes a lot of token."; "ok you can experiment: one you generate the splash and sprite, the 2nd is just the sprite without the splash. once i come back you can show to me. so for example, you can pick 5 enemy types and them have both the spalsh with spries and sprite only. for the rest just use sprite only for now."
+
+- **The sheet** (1280 × 1024): two rows of 512 px, each three narrow boxes (256 px) and one wide box. Row 1: base-1, base-2, wind-up, attack (wide). Row 2: damaged, corpse, cast wind-up, cast (wide). A box stands for 3.3 m at the mercs' scale.
+- `specs.json`: one figure per type, its top-leaning foe drawn from the type's `look` (Foe Archetypes), written by Claude under E-0206 `pose-writer-rules.md`: eight poses of 15-30 words, the feet and the weapon named in each, raised things at head height or below in the narrow boxes, the wind-ups drawn back upright. Long-bodied creatures stand upright (a grizzly on its hind legs, a mantis, a rearing drake); Unknown is a hooded, masked stranger. Each type has a `height_cm` (Claude's), the head line's height.
+- `foe-prompt.mjs`: the E-0206 prompts on the foe sheet. The mercs' STYLE, RENDER, MINI, NO_TEXT, LAYERS and default faces are imported unchanged. The people foes (orc, vampire, demon, cultist, thrall, soldier, tribesman, inquisitor, merman, bandit) follow the mercs' art rules (adult, attractive, the SFW hurt tears); monsters get "a cool, fearsome monster drawn with clean, appealing shapes, never grotesque: no gore" and a hurt that marks only where the blow lands. The corpse line: "like a fallen enemy in Darkest Dungeon: it lies where the figure stood, in the middle of its box, a compact low shape no wider than the figure standing".
+- `make-template.py`: the E-0211 empty template (tm2 / ts5b: cyan boxes on magenta, a yellow dashed head line in every narrow box, half size with 1 px lines) on the foe layout; one file per height in `templates/`.
+- `style-ref.png`: four cut merc idle frames (orc polearm, westerner swordswoman, wolfkin dual-wield, elf fire mage) on grey, the style reference (trial 2).
+- `run.mjs`: the E-0213 runner (direct for trials; Batch API for the set). gpt-image-2.5-sunburst, medium. Two sheet paths: **sprite-only** (the game's: the template and the style strip as input images, the whole character in the text) and **with splash** (`SPLASH=1`, the mercs' method: a splash and four faces, then the edit with the template and the splash). `cost.json` logs every call.
+- `contact.py`: the contact sheet of all 22 and the five-type comparison images.
+- In the game: `v5/scripts/cut-foe-sheets.py` cuts each sheet into eight frames at the v3 mercs' scale (220 cm on 501 px; a 640 × 768 canvas, 1280 wide for the wide boxes) plus a face cut from base-1's head, into `v5/public/img/units/foes/<type slug>-<frame>.webp`, and lists the type in `v5/src/web/foe-art.json`.
 
 ## Result
+
+**Trial 1 (direct, sprite-only, template only; orc bruiser and red drake, $0.048).** Both sheets drew all eight boxes in place: the wind-ups inside their boxes, the corpses compact in their slot (the orc slumped on his knees, the drake coiled), the cast pair readable (a fire bomb, fire breath). But beside a merc sheet the orc was about 5.5 heads tall and grittier, against the mercs' 4 heads and cleaner finish, and the model redrew his head line higher (at 75% of the box, not the template's 62%), so he stood about 250 cm, not 205 cm.
+
+**Trial 2 (direct, the orc twice and the slime, $0.083).** (a) Template only, with the head's share said in numbers ("a big head about a quarter of the standing height"): bigger head and chunkier build, closer to the mercs, but the head 40 px over its line. (b) The same plus `style-ref.png` as a second input image ("a style reference only (not this enemy, and not part of the sheet): draw every sprite in exactly their style"): the head on its line, the mercs' proportions and finish. The outfit drifted a little from the text (the pauldron on the other shoulder, the cleaver drawn as a double-bitted axe), which is what text-only costs. The slime with the strip came out clean: no human traits taken from the strip, its head on the line, the corpse a puddle. So the sprite-only path keeps the strip (about $0.002 a sheet on Batch). The five splash sheets keep the mercs' method exactly (no strip), for the comparison.
+
+**Cutter test (the trial sheets).** All eight boxes found on all three sheets. The orc's drawn drop shadow came out dark magenta under the feet; the cutter now keys magenta-hued pixels out of the bottom 6% of the figure.
+
 
 ## Verdict

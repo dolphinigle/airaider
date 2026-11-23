@@ -140,6 +140,13 @@ button { font: inherit; color: inherit; }
 .actor.prop img { height: calc(var(--sh) * .55); }
 .actor.down { opacity: .28; filter: grayscale(1); }
 .actor.foe.down { opacity: 0; }
+/* an enemy-type sheet (E-0388, ui.tsx FoeSprite): a 640 × 768 canvas at the v3 mercs' scale, mirrored; the wide frames stand on the right
+   edge so the mirrored body stays put; a downed foe lies as its corpse in its slot (Darkest Dungeon), its bars hidden */
+.actor .fspr { width: calc(var(--sh) * var(--k, 1) * 640 / 768); }
+.actor.foe .fspr img { position: absolute; left: 0; bottom: 0; height: 100%; width: auto; transform: scaleX(-1); }
+.actor.foe .fspr img.fw { left: auto; right: 0; }
+.actor.foe.down.corpse { opacity: 1; filter: saturate(.7); }
+.actor.foe.down.corpse .r-over { visibility: hidden; }
 .aname { font: 600 .85rem var(--body); color: #fff; background: rgba(20,18,15,.72); border-radius: 4px; padding: 0 6px; white-space: nowrap; }
 .actor .hpb { width: 96px; }
 .hpb { height: 7px; border-radius: 4px; background: rgba(0,0,0,.4); overflow: hidden; width: 100%; }
