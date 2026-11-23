@@ -86,24 +86,74 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
 
 <div class="wrap">
 <header>
-  <div class="eyebrow">Airaider · design · D-1103 points 182, 192, 199-200 · E-0398</div>
+  <div class="eyebrow">Airaider · design · D-1103 points 182, 192, 199-202 · E-0398</div>
   <h1>Quest Locations</h1>
-  <p class="lede">Where a quest happens and what you see while it plays: the concepts, the list of location types, which enemy types camp where, the pool of scenes that keeps repeat runs fresh, and a live demo of three ways to make the images. Claude's draft for the designer, in the form of the enemy design (Foe Archetypes).</p>
+  <p class="lede">Where a quest happens and what you watch while it plays. The system, version 2, after the designer's rulings on round 2: ten wide location types, a LOCATION for every pair with an enemy type, rooms walked through one by one, and how a quest's nodes (fights, checks, the treasure) map onto rooms. In the form of the enemy design (Foe Archetypes).</p>
   <div class="legend"><span class="tag dec">decided</span> the designer's ruling <span class="tag pro">Claude</span> Claude's proposal <span class="tag open">open</span> for the designer</div>
   <nav>
-    <a href="#rooms"><b>Round 2 · rooms</b></a><a href="#concepts">1 · The concepts</a><a href="#types">2 · The twelve location types</a><a href="#lean">3 · Enemy types weight them</a>
-    <a href="#scenes">4 · Scenes: the pool</a><a href="#demo">5 · How an image is made (demo)</a><a href="#light">6 · Hour and weather</a>
-    <a href="#count">7 · Count and cost</a><a href="#games">8 · What other games do</a><a href="#ask">9 · For the designer</a>
+    <a href="#concepts">1 · The concepts</a><a href="#types">2 · The ten location types</a><a href="#lean">3 · Enemy types weight them</a>
+    <a href="#locs">4 · A LOCATION and its rooms</a><a href="#nodes">5 · Nodes and rooms (checks)</a><a href="#light">6 · Hour, weather, particles</a>
+    <a href="#import">7 · Making a room</a><a href="#count">8 · Count and cost</a><a href="#games">9 · What other games do</a><a href="#ask">10 · For the designer</a>
+    <a href="#demo">Appendix · round 1</a>
   </nav>
 </header>
 
-<section id="rooms">
-  <div class="sec-head"><div class="eyebrow">Round 2 · point 201</div><h2>A LOCATION walked room to room, in the units' art style</h2></div>
+<section id="concepts">
+  <div class="sec-head"><div class="eyebrow">1</div><h2>The concepts: a quest walks its nodes, one room each, through one LOCATION</h2></div>
+  <p>Six words carry the system. All of it is presentation, like the foe archetypes: no location, room or weather changes a number in a fight or a check.</p>
+  <div class="concepts">
+    <div class="concept"><h3>Location type <span class="tag pro">Claude</span></h3><p>A wide kind of place: Forest, Waterside, Settlement. Ten of them, each wide enough that every enemy type has a sensible version of it (point 201). A row in one data table: its eight rooms, its place names, its weather and its particles.</p></div>
+    <div class="concept"><h3>LOCATION <span class="tag dec">decided</span></h3><p>One (location type, enemy type) pair, drawn as its own art (points 182, 201): "Vampires in a Settlement". 22 × 10 = 220. A quest happens at one LOCATION, named from its type's list or by the card call.</p></div>
+    <div class="concept"><h3>Room <span class="tag dec">decided</span></h3><p>One screen of a LOCATION (point 201). Ten a LOCATION: one for each of its type's eight room seeds, plus two lairs. Any room may be outdoors or indoors: the Settlement's street is open sky, its tavern hall has windows.</p></div>
+    <div class="concept"><h3>Node <span class="tag dec">exists</span></h3><p>The engine's steps of a quest: a fight, a check or the treasure. <b>One node plays in one room.</b> The squad walks in from the left, the node happens, and they walk off the right (section 5).</p></div>
+    <div class="concept"><h3>Thing <span class="tag pro">Claude</span></h3><p>What a check node brings into its room: the Strongbox, the Stranger in need, the Sucking bog. Drawn once per check on magenta, so any check fits any room of any LOCATION. Step 2 designs each one.</p></div>
+    <div class="concept"><h3>Sky, hour, weather <span class="tag dec">decided</span></h3><p>The sky is its own layer behind every room (method B, point 201) and carries on across rooms. The hour and the weather are set once per quest (point 192); indoor rooms shift a little with the hour too (point 202).</p></div>
+  </div>
+  <div class="flow" aria-label="How a quest becomes what you watch">quest ── enemy type: Vampires ─────┐
+        location type: Settlement ◄─┘ dealt from the type's leanings (section 3)
+        = LOCATION "Vampires in a Settlement", named "Ravenhold"
+        hour: dusk · weather: fog
+
+nodes:  fight ─────► check ───────────► fight ──────► boss fight ──► treasure
+room:   the village  the market street  the tavern    └──── the lair: the lord's manor ────┘
+        square       + its thing:       hall (indoor)       the hoard opens where the boss stood
+                     a Locked chest
+           ──walk off right, cut, walk in from the left──►</div>
+</section>
+
+<section id="types">
+  <div class="sec-head"><div class="eyebrow">2</div><h2>The ten location types <span class="tag pro">Claude's draft</span></h2></div>
   <ul class="rules">
-    <li class="dec"><b>Method B</b> (the sky left magenta, filled by code); A is out. A sky behind is great (point 201).</li>
-    <li class="dec"><b>A LOCATION is one (location type, enemy type) pair, and it has ROOMS.</b> The squad fights in a room, walks off the right edge, and appears from the left in the next room (point 201).</li>
-    <li class="pro"><b>The art style, two tries.</b> Round 1 asked for hand-painted dark fantasy, while the units are anime gacha sprites with cel shading and clean lines. <b>Anime</b> passes the mercs' own style strip as a reference and asks for their line and shading, a little softer. <b>Anime film</b> asks for anime film background painting, text only. In both, rooms 2-4 take room 1 as a reference, so the four rooms read as one place.</li>
-    <li class="open"><b>Judge:</b> which style sits right behind the units? Do the four rooms feel like one place? Does the walk-off, walk-in read well, as a cut or a quick fade? Claude has not viewed these images.</li>
+    <li class="dec"><b>Cover as wide as possible</b>, like the enemy types (point 201). Round 1's twelve were too narrow: a Castle keep is one building, so a keep full of spiders reads oddly.</li>
+    <li class="pro"><b>The test for the list:</b> every one of the 22 enemy types has a sensible version of every location type, because every pair is drawn. So a type is a whole family of places: Waterside is rivers, lakes, beaches and docks; Settlement is villages, towns, forts and ports, lived in or overrun.</li>
+    <li class="pro"><b>Eight room seeds a type</b> span its family, so the rooms of one LOCATION differ: a river ford, a lake shore, a wrecked ship. Seeds marked <i>in</i> are indoor rooms, with windows or openings where the sky shows.</li>
+  </ul>
+  <div class="scroll"><table id="types-table"><thead><tr><th>Type</th><th>The family</th><th>The eight room seeds</th><th>Place names</th><th>Weather</th><th>Particles</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section id="lean">
+  <div class="sec-head"><div class="eyebrow">3</div><h2>Enemy types weight the location types <span class="tag pro">Claude's leanings</span></h2></div>
+  <p>As each enemy type weights the sixteen foe archetypes, it weights the ten location types from 1 (rare) to 3 (its home). A quest's location type is drawn by these weights. Every weight is at least 1, because every pair is drawn. Unknown is 1 everywhere. The signs are what the type leaves on a place: they go into every room prompt of its LOCATIONS.</p>
+  <div class="scroll"><table class="lean" id="lean-table"><thead></thead><tbody></tbody></table></div>
+  <p>Each of the 220 LOCATIONS gets one line saying how this enemy holds this kind of place. Claude writes them once, and the designer reviews samples. The odd pairs are where the line matters most:</p>
+  <div class="scroll"><table><thead><tr><th>LOCATION</th><th>Its line (Claude's samples)</th></tr></thead><tbody>
+    <tr><td>Insects in a Settlement</td><td>a village the hive has taken: webs strung between the houses, egg sacs in the doorways, husks in the well</td></tr>
+    <tr><td>Mermen in the Wastes</td><td>the last water of a dead oasis, held by sea folk come up the dry riverbed: nets on dead palms, shell totems in the salt</td></tr>
+    <tr><td>Vampires on the Plains</td><td>a lord's manor among the fields: black banners on the barns, the farmhands pale and gone</td></tr>
+    <tr><td>Constructs in a Swamp</td><td>rusting war machines sunk in the bog, steam rising through the reeds, brass gears in the mud</td></tr>
+    <tr><td>Dragons in a Settlement</td><td>a burned town where a drake roosts on the bell tower, kobold huts in the rubble, scorched gold in the gutters</td></tr>
+    <tr><td>Spirits in the Caves</td><td>a sacred grotto of glowing wisps, ancestor totems carved into the stone, offerings at an underground spring</td></tr>
+  </tbody></table></div>
+</section>
+
+<section id="locs">
+  <div class="sec-head"><div class="eyebrow">4</div><h2>A LOCATION and its rooms, demoed</h2></div>
+  <ul class="rules">
+    <li class="dec"><b>Rooms are walked through:</b> fight, walk off the right edge, appear from the left in the next room (point 201). The demo below plays it; a cut is the designer's version, the quick fade is there to compare.</li>
+    <li class="dec"><b>The style is anime film background painting</b> (point 202). Matching the units' sprites came out too chibi for a background.</li>
+    <li class="pro"><b>Ten rooms a LOCATION:</b> its type's eight room seeds, each with the enemy's signs, plus two lairs. A quest uses 2-6 road rooms and one lair, so a LOCATION seen again shows other rooms in another order.</li>
+    <li class="pro"><b>One place, ten rooms:</b> room 1 is drawn first; rooms 2-10 take it as a reference image, so the rooms keep one palette and one set of materials, as in this demo.</li>
+    <li class="pro"><b>The board poster</b> shows the LOCATION's lair at the quest's hour.</li>
   </ul>
   <div class="demo">
     <div class="stage"><canvas id="cv2" width="1280" height="720" aria-label="A location walked room to room"></canvas><div class="cap" id="cap2"></div></div>
@@ -117,58 +167,117 @@ td.w1 { background: var(--w1); color: var(--muted); } td.w2 { background: var(--
     </div>
     <p class="note" id="measure2"></p>
   </div>
-  <p class="note">Still to redo after the images: the location types list, to cover as wide as the enemy types do, so every enemy type has a sensible version of every type (point 201: "castle keep x spiders, does it make sense?"). Sections 1-9 below are round 1, kept for the record.</p>
+  <p class="note">The demo's two LOCATIONS were drawn before the wide list: the Castle is the Settlement family's fort rooms. Indoor rooms now shift a little with the hour (point 202). Background particles (candles, embers) come with the next images, once their light points are read (section 7).</p>
 </section>
 
-<section id="concepts">
-  <div class="sec-head"><div class="eyebrow">1</div><h2>The concepts: a quest walks its nodes through scenes of one location</h2></div>
-  <p>Five words carry the whole system. A location is presentation, like a foe archetype: it never changes a number in a fight or a check.</p>
-  <div class="concepts">
-    <div class="concept"><h3>Location type <span class="tag pro">Claude</span></h3><p>A kind of place: Forest, Marsh, Castle keep. A row in one data table with its spots, its place names and the weather it allows. Twelve of them, eight outdoors and four indoors (section 2).</p></div>
-    <div class="concept"><h3>Location <span class="tag dec">decided</span></h3><p>One pair of enemy type and location type, drawn as its own art: "Greenskins in the Forest" is a different set of pictures from "Bandits in the Forest" (points 182, 200). 22 × 12 = 264 locations. A quest happens at one location.</p></div>
-    <div class="concept"><h3>Scene <span class="tag pro">Claude</span></h3><p>One drawn spot in a location, filling the screen: a clearing with the orcs' totems, a stream bank, the lair. Each location has a pool of ten: eight road scenes and two lairs (section 4).</p></div>
-    <div class="concept"><h3>Quest node <span class="tag dec">exists</span></h3><p>Already in the engine: the route's steps, each a fight, a check or the treasure. The presentation adds one thing to each node: the scene it plays in. No new mechanics.</p></div>
-    <div class="concept"><h3>Hour and weather <span class="tag open">open</span></h3><p>Set once per quest (point 192), drawn by code over the scenes: the light moving from morning to dusk, rain, fog, snow. Whether they earn their place over a bigger pool is the demo's question (section 6).</p></div>
-  </div>
-  <div class="flow" aria-label="How a quest becomes what you watch">quest ── enemy type: Greenskins ─┐
-        location type: Forest ◄──┘ dealt from the type's leanings (section 3)
-        = location "Greenskins in the Forest", named "Greywood"
-        hour: morning · weather: rain (if kept)
-
-nodes:  fight ──► check ──► fight ──► boss fight ──► treasure
-scene:  clearing  stream    fallen    └──── the lair ────┘
-        (road)    bank      tree        (one of two lairs)
-              walk      walk      walk        the hoard opens where the boss stood</div>
-</section>
-
-<section id="types">
-  <div class="sec-head"><div class="eyebrow">2</div><h2>The twelve location types <span class="tag pro">Claude's draft</span></h2></div>
-  <p>Today's eight place words become location types (the mill joins the river, the border fort the keep), plus a coast for the sea folk, ruins for the old things, and four indoor types so weather shows through windows (point 192). Each type has eight <b>spots</b>, the seeds of its road scenes: the variety comes from these dealt words, the way names and looks are dealt elsewhere.</p>
-  <div class="scroll"><table id="types-table"><thead><tr><th>Type</th><th>Where</th><th>The eight spots (road scenes)</th><th>Place names</th><th>Weather</th><th>Today</th></tr></thead><tbody></tbody></table></div>
-  <p class="note">Indoor openings: the keep and the temple have tall windows, the crypt has light shafts and grates, the mine has shafts and cave mouths. That is where the sky, and any weather, shows.</p>
-</section>
-
-<section id="lean">
-  <div class="sec-head"><div class="eyebrow">3</div><h2>Enemy types weight the location types <span class="tag pro">Claude's leanings</span></h2></div>
-  <p>As each enemy type weights the sixteen foe archetypes, each weights the twelve location types from 1 (rare) to 3 (its home). A quest's location type is drawn by these weights. Every weight is at least 1, because every pair is drawn: you will meet Vampires in a mine, just rarely. Unknown is 1 everywhere. The signs column is what the type leaves on a place: these words go into every scene prompt of its locations.</p>
-  <div class="scroll"><table class="lean" id="lean-table"><thead></thead><tbody></tbody></table></div>
-</section>
-
-<section id="scenes">
-  <div class="sec-head"><div class="eyebrow">4</div><h2>Scenes: a pool per location, so repeat runs differ</h2></div>
+<section id="nodes">
+  <div class="sec-head"><div class="eyebrow">5</div><h2>Nodes and rooms: one node, one room, checks included</h2></div>
   <ul class="rules">
-    <li class="dec"><b>Repeat runs should feel different</b> (the designer, point 200). The designer leans to a large pool of drawn pictures over code weather and time of day.</li>
-    <li class="pro"><b>Ten scenes a location:</b> one road scene for each of its type's eight spots, plus two lairs. A scene prompt is the stage line (side view, open ground in the bottom third, nobody in it) + the spot + the enemy type's signs + the role (road or lair).</li>
-    <li class="pro"><b>Dealing scenes to nodes:</b> each fight and check takes a road scene the quest has not used yet, in a random order. The boss fight and the treasure share one of the two lairs. A nightmare quest has up to six road nodes, so it never repeats a scene inside the quest.</li>
-    <li class="pro"><b>Why ten is enough:</b> the same location comes back rarely. A game deals about a hundred quests over 264 locations, so a pair turns up a few times a game at most, at its enemy's home a little more. Each visit shows a different 2-6 of its 8 road scenes, in a different order, under a different lair.</li>
-    <li class="pro"><b>Between nodes the squad walks:</b> out of frame to the right, and the next scene slides or fades in. A check's prop or person stands on its scene (step 2), and the foes stand on theirs.</li>
-    <li class="pro"><b>The board poster</b> shows the location's lair scene, at the quest's hour if hours are kept.</li>
-    <li class="open"><b>The pool's size</b> is cheap to change: ten a location costs about $13 on Batch (section 7). Twenty would be about $26.</li>
+    <li class="pro"><b>One node plays in one room.</b> Every room has the same beat: the squad walks in from the left, the node happens, they walk off the right, and the next room cuts in. There are no empty rooms, since each one costs watching time (fights stay short, D-1103 point 5).</li>
+    <li class="pro"><b>A fight node:</b> the foes stand on the right of a road room. Its room shows the enemy's signs, since it is their camp.</li>
+    <li class="pro"><b>A check node</b> takes a road room of its own and brings its <b>thing</b>. The thing stands on the right, where the foes would stand. The checker steps forward, the stake shows, then the roll, and the outcome plays on the thing; the loot pops out of it (E-0394, points 175-177). The room still shows the enemy's signs, because it is their land, but no foes.</li>
+    <li class="pro"><b>Two kinds of thing</b>, both drawn once per check on magenta in the same style, so any check fits any room:
+      <ul>
+        <li>a <b>standing thing</b>, a prop or a person: the Strongbox, the Toll keeper, the Old shrine, the Checkpoint's barrier, the Spooked mounts;</li>
+        <li>a <b>ground thing</b>, laid over the walking ground for a hazard in the terrain: the Sucking bog's mud, the Rockslide's fallen rocks, the Rope bridge over a gap, a frozen stretch for the Freezing pass.</li>
+      </ul>
+      Step 2 settles which checks are which, and their pass and fail looks.</li>
+    <li class="pro"><b>The boss fight</b> plays in a lair, and the <b>treasure</b> opens in the same lair, where the boss stood (point 178). It is the only room with two nodes.</li>
+    <li class="pro"><b>Dealing rooms to nodes:</b> each fight and check takes a road room the quest has not used, in random order; the boss takes one of the two lairs. The most road nodes a quest has is five (nightmare: two fights before the boss and three checks), within the eight.</li>
+    <li class="open"><b>A hazard's room:</b> should a ground-thing hazard prefer a room seed that suits it (the Sucking bog in a boardwalk room, the Rope bridge in a gorge)? It only changes which room is picked, never the check. Decided with step 2.</li>
+  </ul>
+  <div class="flow" aria-label="A check room, beat by beat">a check room, beat by beat
+  1  the squad walks in from the left            (the room: the market street)
+  2  the thing stands on the right               (a Locked chest)
+  3  the checker steps forward; the stake shows  (Roguery 7 · prize: a relic)
+  4  the roll; the outcome plays on the thing    (pass: the lid springs open)
+  5  the loot pops out of it, into the bag
+  6  the squad walks off the right; cut</div>
+</section>
+
+<section id="light">
+  <div class="sec-head"><div class="eyebrow">6</div><h2>Hour, weather and particles: code on top of the rooms</h2></div>
+  <ul class="rules">
+    <li class="dec"><b>Weather is set once per quest</b> and works indoors through the windows (point 192).</li>
+    <li class="dec"><b>Indoor rooms shift a little with the hour</b>, not only at night (point 202).</li>
+    <li class="pro"><b>The hour:</b> a quest starts at a dealt hour (morning, noon, dusk or night), and the light moves one step over the quest. The undead lean to night: Vampires, Ghosts and Skeletons start at dusk or night twice as often.</li>
+    <li class="pro"><b>The weather</b> is dealt from the location type's list (section 2): clear half the time, the rest spread over its others.</li>
+    <li class="dec"><b>Rooms get particles</b> (point 202), in two kinds:
+      <ul>
+        <li><b>ambient, by location type:</b> drifting leaves, fireflies at night, spores, dust motes in a light shaft, sand or ash on the wind, spray;</li>
+        <li><b>from the room's own light points:</b> candles, torches, fires, braziers, glowing crystals. The flames flicker and glow, more at night.</li>
+      </ul></li>
+    <li class="pro"><b>The light points are read once per room image</b> by the cheap vision model and checked by code, the same import step as the sprites' anchors (point 196). No AI runs while a quest plays.</li>
   </ul>
 </section>
 
+<section id="import">
+  <div class="sec-head"><div class="eyebrow">7</div><h2>Making a room: prompt, import, checks</h2></div>
+  <ul class="rules">
+    <li class="pro"><b>The prompt</b> is built from dealt parts:
+      <ul>
+        <li>the style (anime film painting);</li>
+        <li>the stage line: side-on, the walking ground in the bottom quarter running out of both edges, nobody in it;</li>
+        <li>the LOCATION's line;</li>
+        <li>the room seed with two of the enemy's signs;</li>
+        <li>the sky as flat magenta;</li>
+        <li>for rooms 2-10, room 1 as a reference.</li>
+      </ul></li>
+    <li class="dec"><b>A note for later:</b> nothing stands on or in front of the walking ground, since the units would step on it and break immersion (point 202). The prompt will say so.</li>
+    <li class="pro"><b>The import,</b> once per image, saved beside it:
+      <ul>
+        <li>code keys the magenta out, with a soft edge and the pink pulled back;</li>
+        <li>code checks that the sky was opened, that little pink is left, and that the ground band is calm;</li>
+        <li>the cheap vision model reads the light points;</li>
+        <li>code checks each point: it sits on the land, and it is brighter than around it.</li>
+      </ul>
+      A room that fails a check is flagged for a redraw.</li>
+    <li class="pro"><b>Claude does not view the images</b> (point 197). The full set gets code checks, not a look at every image; the designer judges a gallery of samples.</li>
+  </ul>
+</section>
+
+<section id="count">
+  <div class="sec-head"><div class="eyebrow">8</div><h2>Count and cost</h2></div>
+  <p>The prices measured in this experiment: room 1 (text only) $0.011 and rooms 2-10 (with room 1 as a reference) $0.023, direct at 1824 × 1024, medium. The Batch API halves both.</p>
+  <div class="scroll"><table><thead><tr><th>What</th><th class="num">Count</th><th class="num">On Batch</th></tr></thead><tbody>
+    <tr><td>LOCATIONS: 22 enemy types × 10 location types</td><td class="num">220</td><td class="num"></td></tr>
+    <tr><td>Rooms: 10 a LOCATION (room 1, then 9 with it as a reference)</td><td class="num">2,200</td><td class="num">≈ $24</td></tr>
+    <tr><td>Or rooms with no reference (text only; the rooms may drift apart)</td><td class="num">2,200</td><td class="num">≈ $12</td></tr>
+    <tr><td>Skies (4 hours × clear, cloudy, storm)</td><td class="num">12</td><td class="num">≈ $0.10</td></tr>
+    <tr><td>Check things (step 2)</td><td class="num">≈ 30</td><td class="num">≈ $0.30</td></tr>
+    <tr><td>Light points: one cheap-model read a room (the subscription)</td><td class="num">2,200</td><td class="num">$0</td></tr>
+    <tr><td><b>A pilot:</b> 2 location types × 2 enemy types × 10 rooms</td><td class="num">40</td><td class="num">≈ $0.45</td></tr>
+  </tbody></table></div>
+</section>
+
+<section id="games">
+  <div class="sec-head"><div class="eyebrow">9</div><h2>What other games do</h2></div>
+  <p>From the presentation research (E-0395 research.md, section 2). [E]: a source says it. [R]: Claude's reading.</p>
+  <div class="scroll"><table><thead><tr><th>Game</th><th>What it does</th><th>What we take</th></tr></thead><tbody>
+    <tr><td>Darkest Dungeon</td><td>Each region has 7-10 corridor wall tiles, far and middle layers, and a few room walls; curios are props placed in the corridor where something can happen; torchlight grades every room [E]</td><td>A pool of rooms; checks as things placed in a room; one grade over everything</td></tr>
+    <tr><td>Darkest Dungeon II</td><td>Each biome has its own faction tied to it [E]</td><td>The enemy's signs on every room of its LOCATION</td></tr>
+    <tr><td>Slay the Spire</td><td>Every room is re-rolled from one atlas, with a random faint tint [E]</td><td>Variety from dealt parts; we deal whole rooms</td></tr>
+    <tr><td>Battle Brothers</td><td>The battle map comes from the world tile; camps add their own pieces [E]</td><td>The location type follows the enemy's leaning</td></tr>
+    <tr><td>Kingdom Two Crowns</td><td>One side-view strip graded through day, night and weather [R]</td><td>Hour and weather as code on painted rooms</td></tr>
+    <tr><td>JRPGs, Fire Emblem Heroes</td><td>10-50 terrain backdrops for hundreds of fights [E/R]</td><td>Our 220 × 10 is far past what players expect</td></tr>
+    <tr><td>Legend of Keepers</td><td>Reviews: "rooms are stationary and most fights feel the exact same" [E]</td><td>The risk the rooms and the walk answer</td></tr>
+  </tbody></table></div>
+</section>
+
+<section id="ask">
+  <div class="sec-head"><div class="eyebrow">10</div><h2>For the designer</h2></div>
+  <div class="q"><ol>
+    <li><b>The ten location types:</b> wide enough, and distinct enough? Any to add, cut or rename?</li>
+    <li><b>Nodes and rooms:</b> one node, one room; a check brings its thing, standing or on the ground, into a room of its own. Right?</li>
+    <li><b>Rooms a LOCATION:</b> ten (eight road rooms, two lairs), or more?</li>
+    <li><b>Room 1 as the reference for the others</b> (about $24 for all), or text only (about $12, the rooms may drift)?</li>
+    <li><b>Unknown:</b> its LOCATIONS are the bare place with no camp, only mist and claw marks, since its foes are borrowed from every type. Fine?</li>
+  </ol></div>
+  <p class="note">After your answers: the pilot, 40 rooms with their light points and particles, on a gallery with the walk. Then step 2, the check things.</p>
+</section>
+
 <section id="demo">
-  <div class="sec-head"><div class="eyebrow">5</div><h2>How an image is made: three ways, demoed on real images</h2></div>
+  <div class="sec-head"><div class="eyebrow">Appendix · round 1 (A is out, point 201)</div><h2>Round 1: three ways to make an image</h2></div>
   <p>Two locations, drawn three ways by gpt-image (13 images, $0.13): Greenskins in the Forest, outdoors, and Vampires in the Castle keep, indoors. Claude has not looked at any of them (point 197); the numbers under the stage are measured in code. Switch the method, the hour and the weather, show the squad, and play the walk.</p>
   <div class="methods">
     <div class="method"><h3>A · One whole painting</h3><ul>
@@ -204,60 +313,6 @@ scene:  clearing  stream    fallen    └──── the lair ────┘
     <li class="open"><b>What to judge:</b> (1) does B's code-filled sky look pasted in, at the tree gaps and the windows? (2) does A's fixed sky bother you under rain or at dusk? (3) do C's layers look like one place, and is the parallax worth three images? (4) do the units stand on the ground at a believable size?</li>
   </ul>
 </section>
-
-<section id="light">
-  <div class="sec-head"><div class="eyebrow">6</div><h2>Hour and weather: a cheap layer on top, if kept</h2></div>
-  <ul class="rules">
-    <li class="dec"><b>Weather is set once per quest</b> and works indoors through windows (point 192).</li>
-    <li class="pro"><b>The hour:</b> a quest starts at a dealt hour (morning, noon, dusk or night) and the light moves one step as it goes, as in the presentation mock. The undead lean to night: Vampires, Ghosts and Skeletons start at dusk or night twice as often.</li>
-    <li class="pro"><b>The weather:</b> dealt from the location type's list (section 2): clear half the time, the rest spread over its others. No snow in the ash wastes; ash falls there instead.</li>
-    <li class="pro"><b>How it is drawn:</b> a grade on the land (warm morning, orange dusk, blue night, grey rain), the sky picked to match, and particles: rain streaks, drifting fog, snow or ash, a lightning flash.</li>
-    <li class="pro"><b>Presentation only:</b> no weather or hour changes a number. A rule like "rain dampens fire" would be a mechanic, and mechanics wait for the core game.</li>
-    <li class="open"><b>Keep, or drop for a bigger pool?</b> Both are cheap. The demo shows whether the grades look right on these images.</li>
-  </ul>
-</section>
-
-<section id="count">
-  <div class="sec-head"><div class="eyebrow">7</div><h2>Count and cost</h2></div>
-  <p>Measured on this demo: $0.0093-0.0103 an image at 1824 × 1024, medium quality, direct. The Batch API halves it (about $0.005), as the full enemy run used.</p>
-  <div class="scroll"><table><thead><tr><th>What</th><th class="num">A · whole</th><th class="num">B · code sky</th><th class="num">C · layers</th></tr></thead><tbody>
-    <tr><td>Locations (22 enemy types × 12 location types)</td><td class="num">264</td><td class="num">264</td><td class="num">264</td></tr>
-    <tr><td>Images a scene</td><td class="num">1</td><td class="num">1</td><td class="num">3</td></tr>
-    <tr><td>Scene images (10 a location)</td><td class="num">2,640</td><td class="num">2,640</td><td class="num">7,920</td></tr>
-    <tr><td>Skies (hours × clear, cloudy, storm)</td><td class="num">0</td><td class="num">12</td><td class="num">12</td></tr>
-    <tr><td><b>The full set on Batch</b></td><td class="num"><b>≈ $13</b></td><td class="num"><b>≈ $13</b></td><td class="num"><b>≈ $40</b></td></tr>
-    <tr><td>A pilot: 2 location types × 2 enemy types × 10 scenes, direct</td><td class="num">≈ $0.40</td><td class="num">≈ $0.45</td><td class="num">≈ $1.20</td></tr>
-  </tbody></table></div>
-  <p class="note">Hand-painted games keep backdrops to 15-50 images a region because each costs an artist days. At half a cent an image, a large pool of whole scenes is the cheap option here; the cost is the designer's time to judge them. Like the thrall sheets, the full set gets code checks (the sky keyed, the ground clear), not a per-image look.</p>
-</section>
-
-<section id="games">
-  <div class="sec-head"><div class="eyebrow">8</div><h2>What other games do</h2></div>
-  <p>From the presentation research (E-0395 research.md, section 2). [E] a source says it, [R] Claude's reading.</p>
-  <div class="scroll"><table><thead><tr><th>Game</th><th>What it does</th><th>What we take</th></tr></thead><tbody>
-    <tr><td>Darkest Dungeon</td><td>Each region: 7-10 corridor wall tiles, one far and one middle layer, foreground strips, a few room walls; torchlight grades every room [E]</td><td>Scenes in a pool; one grade changes every scene at no art cost</td></tr>
-    <tr><td>Darkest Dungeon II</td><td>Each biome has its own faction tied to it; the Mountain stays on the horizon all run [E]</td><td>The place and the foes say the same thing: the enemy's signs on every scene</td></tr>
-    <tr><td>Slay the Spire</td><td>Every room re-rolled from one atlas: wall combinations, 64 ceiling overlays, a random faint tint [E]</td><td>Variety from dealt pieces; we deal whole scenes instead</td></tr>
-    <tr><td>Battle Brothers</td><td>The battle map comes from the world tile; camps add their own pieces (palisades, bedrolls) [E]</td><td>The location type comes from the enemy's leaning; its camp is in the art</td></tr>
-    <tr><td>Banner Saga</td><td>Up to 160 parallax layers, light baked in; a travel scene takes weeks [E]</td><td>Parallax is lovely and costly; method C is our small version</td></tr>
-    <tr><td>Kingdom Two Crowns</td><td>One side-view strip, graded through day, night and weather [R]</td><td>Hour and weather as code grades on painted land</td></tr>
-    <tr><td>Hades</td><td>One palette per biome; a screenshot reads as one region [R]</td><td>Each location type keeps its own palette in the prompt</td></tr>
-    <tr><td>JRPGs, Fire Emblem Heroes</td><td>10-50 terrain backdrops for hundreds of fights; the backdrop follows the tile [E/R]</td><td>Players accept a forest fight that looks like the forest; our 264 × 10 is far past that</td></tr>
-    <tr><td>Legend of Keepers</td><td>Reviews: "rooms are stationary and most fights feel the exact same" [E]</td><td>The risk we answer with the pool and the walk</td></tr>
-  </tbody></table></div>
-</section>
-
-<section id="ask">
-  <div class="sec-head"><div class="eyebrow">9</div><h2>For the designer</h2></div>
-  <div class="q"><ol>
-    <li><b>The method:</b> A (one whole painting), B (the sky filled by code) or C (layers), from the demo?</li>
-    <li><b>Hour and weather:</b> keep them as a cheap layer on top of the pool, or drop them?</li>
-    <li><b>The list:</b> the twelve location types (eight outdoors, four indoors): add, cut or rename any?</li>
-    <li><b>The pool:</b> ten scenes a location (eight road, two lairs, about $13 for all), or bigger?</li>
-    <li><b>Unknown:</b> its locations are the bare place with no camp, only mist and claw marks, since its foes are borrowed from every type. Fine?</li>
-  </ol></div>
-  <p class="note">Next, after your answers: a pilot of 2 location types × 2 enemy types × 10 scenes (under $0.50) on a gallery page, then step 2 (the skill-check places stand on these scenes).</p>
-</section>
 </div>
 
 <script>/*ASSETS*/</script>
@@ -265,49 +320,47 @@ scene:  clearing  stream    fallen    └──── the lair ────┘
 <script>
 // ---------- the system's data (Claude's drafts) ----------
 const LT = [
-  ['Forest', 'out', 'a clearing · a fallen-tree crossing · a stream bank · a mossy rise · dense old trunks · a woodcutter\'s ruin · a hunter\'s hide · a ring of standing stones', 'Greywood, the Hollow Wood, Ashen Vale', 'all', 'the ash woods (part)'],
-  ['Marsh', 'out', 'a boardwalk · reed beds · a drowned hut · a mudflat · a sunken tree line · a peat cutting · a misty pool · a stilt house', 'the Salt Marsh, Greyfen, the Weeping Mire', 'all but snow', 'the salt marsh'],
-  ['Farmland road', 'out', 'a crossroads · a burned farmstead · a hedge lane · a mill by fields · a wayside shrine · a toll gate · an orchard · a village edge', 'the North Road, Harrow Fields, Kingsway', 'all', 'the north road'],
-  ['River', 'out', 'a ford · a wooden bridge · a watermill · a shingle bank · a ferry landing · a weir · a rocky rapid · a willow bend', 'the River Ford, Millbrook, the Cold Run', 'all', 'the river ford, the old mill'],
-  ['Coast', 'out', 'a beach · sea cliffs · a wrecked ship · a fishing jetty · a sea cave mouth · a lighthouse foot · dunes · tide rocks', 'Wrecker\'s Bay, the Grey Strand, Saltcliff', 'clear, rain, storm, fog', 'new'],
-  ['Mountain pass', 'out', 'a pass · a rope-bridge gorge · a quarry · a scree slope · a cliff path · a frozen tarn · a cave mouth · a watch post', 'the High Pass, the Quarry, Wolftooth', 'all, snow often', 'the quarry'],
-  ['Ash wastes', 'out', 'burned trees · lava vents · a cinder field · an ash-buried village · a black glass ridge · a smoking crater · a dead riverbed · a charred shrine', 'the Ash Woods, the Cinders, Emberfall', 'clear, storm, ash', 'the ash woods'],
-  ['Ruins', 'out', 'a fallen colonnade · a broken plaza · a toppled statue · an overgrown arch · a sunken street · a ruined tower · a dry fountain · a crumbling amphitheatre', 'the Old Capital, Fallen Arden, the Drowned Stair', 'all', 'new'],
-  ['Crypt', 'in', 'an ossuary · a hall of burial niches · a collapsed vault · a stair down · a row of sarcophagi · a flooded crypt · a light shaft · a bone chapel', 'the Barrows, Saint Ivo\'s Crypt, the Deep Graves', 'through shafts and grates', 'new'],
-  ['Mine', 'in', 'a cart track · a timbered shaft · a crystal seam · a flooded gallery · a cave mouth · an ore hoist · a collapsed tunnel · a smelter', 'the Deep Delve, Copperhole, the Black Seam', 'through shafts and cave mouths', 'new'],
-  ['Castle keep', 'in', 'a great hall · a gatehouse · a barracks · a library · a kitchen · a chapel · a battlement walk · a dungeon', 'the Border Fort, Ravenhold, Castle Dunmore', 'through windows', 'the border fort'],
-  ['Temple', 'in', 'a nave · a crypt chapel · a cloister · a bell tower\'s foot · a flooded nave · a scriptorium · an altar dais · a ruined apse', 'the Sunken Chapel, Saint Ombra\'s, the Pale Abbey', 'through windows', 'the sunken chapel'],
+  ['Forest', 'woods, groves, jungle', 'a woodland trail · a sunlit clearing · a stream crossing · giant old trunks · a mossy ravine · a woodcutters\' camp · a jungle thicket · a grove of standing stones', 'Greywood, the Hollow Wood, Ashen Vale', 'all', 'leaves, fireflies, pollen'],
+  ['Swamp', 'marsh, bog, mangrove', 'a boardwalk · reed beds · a drowned hut · a mangrove tangle · a mudflat · a sunken tree line · a misty pool · a stilt village', 'the Salt Marsh, Greyfen, the Weeping Mire', 'clear, rain, storm, fog', 'fireflies, spores, mist'],
+  ['Mountains', 'passes, cliffs, peaks', 'a high pass · a cliff-ledge path · a gorge · a quarry · an alpine meadow · a snowfield · a cave mouth · a watchtower ridge', 'the High Pass, Wolftooth, the Grey Peaks', 'all, snow often', 'snow dust, drifting cloud'],
+  ['Plains', 'grassland, farms, roads, hills', 'a dirt road · wheat fields · a farmstead · rolling hills · a windmill · a crossroads shrine · an old battlefield · a heath of standing stones', 'the North Road, Harrow Fields, Kingsway', 'all', 'seeds on the wind, birds'],
+  ['Waterside', 'rivers, lakes, coasts', 'a river ford · a lake shore · a sandy beach · sea cliffs · a fishing dock · a wrecked ship · a waterfall pool · a reed bank', 'the River Ford, Wrecker\'s Bay, Millbrook', 'clear, rain, storm, fog', 'spray, gulls, glints'],
+  ['Wastes', 'desert, ash, badlands, tundra', 'sand dunes · an ash field · cracked badlands · a salt flat · a frozen tundra · a lava field · a bone-strewn canyon · a dead oasis', 'the Cinders, the Bone Flats, Emberfall', 'clear, storm, sand or ash, snow on the tundra', 'sand or ash on the wind, embers'],
+  ['Ruins', 'fallen cities, old temples, battlefields', 'a fallen colonnade · a broken plaza · a toppled giant statue · an overgrown temple · a sunken street · a ruined tower\'s foot · a dry fountain court · a crumbling arena', 'the Old Capital, Fallen Arden, the Drowned Stair', 'all', 'dust, drifting leaves'],
+  ['Caves', 'caverns, mines, the deep', 'a cavern hall <i>in</i> · a crystal grotto <i>in</i> · an underground lake <i>in</i> · a mine gallery <i>in</i> · a fungus cave <i>in</i> · a lava tube <i>in</i> · a bone-strewn den <i>in</i> · a shaft of daylight <i>in</i>', 'the Deep Delve, Copperhole, the Black Seam', 'through shafts and cave mouths', 'dust, drips, glowing spores'],
+  ['Settlement', 'villages, towns, forts, ports', 'a village square · a market street · a harbour wharf · a palisade gate · a tavern hall <i>in</i> · a barn <i>in</i> · a fort courtyard · a burned-out street', 'Ravenhold, Dunmore, Saltport', 'all (indoors through windows)', 'chimney smoke, sparks, moths'],
+  ['Sanctum', 'temples, crypts, towers, palaces', 'a temple nave <i>in</i> · a crypt <i>in</i> · a tower stair <i>in</i> · a palace hall <i>in</i> · a library <i>in</i> · a cloister · a throne room <i>in</i> · an ossuary <i>in</i>', 'the Sunken Chapel, Saint Ombra\'s, the Pale Abbey', 'through windows', 'dust in the light, incense'],
 ];
-const COLS = ['Fo', 'Ma', 'Rd', 'Ri', 'Co', 'Mt', 'As', 'Ru', 'Cr', 'Mi', 'Ke', 'Te'];
+const COLS = ['Fo', 'Sw', 'Mo', 'Pl', 'Wa', 'Ws', 'Ru', 'Ca', 'Se', 'Sa'];
 const LEAN = [
-  ['Greenskins', 'hide tents, skull totems, spiked logs, torn red banners', [3,2,2,1,1,3,1,2,1,3,1,1]],
-  ['Vampires', 'black banners, bats, coffins, blood-red candles', [2,1,2,1,1,1,1,2,3,1,3,2]],
-  ['Skeletons', 'bone piles, broken grave markers, rusted shields, green grave-light', [1,2,1,1,1,1,2,3,3,2,2,2]],
-  ['Ghosts', 'cold mist, drifting lights, toppled candles, frost on stone', [1,3,1,2,2,1,1,2,3,1,3,2]],
-  ['Constructs', 'brass gears, steam pipes, scorch marks, broken automatons', [1,1,2,1,1,2,2,3,1,3,2,1]],
-  ['Gargoyles', 'cracked statues, empty plinths, stone rubble, carved wards', [1,1,1,1,2,3,1,3,2,1,2,3]],
-  ['Spirits', 'glowing wisps, totem poles, offerings, antlers in the trees', [3,2,1,3,1,2,1,2,1,1,1,2]],
-  ['Slimes', 'dripping ooze, dissolved bones, glistening pools, acid-eaten wood', [1,3,1,2,2,1,1,1,2,3,1,1]],
-  ['Demons', 'hellfire braziers, chains, charred ground, red sigils', [1,1,2,1,1,2,3,2,2,2,1,3]],
-  ['Cultists', 'candle rings, ritual circles, robed effigies, altars', [2,2,1,1,2,1,2,2,3,1,1,3]],
-  ['Eldritch', 'tentacles from cracks, staring eyes, warped stone, violet glow', [1,2,1,1,3,1,1,3,2,2,1,2]],
-  ['Ensorcelled thralls', 'deserted posts, empty armour, threads of dark light, a stranger\'s sigil', [1,1,3,2,1,1,1,1,1,2,3,2]],
-  ['Soldiers', 'tents in rows, a palisade, company banners, weapon racks', [2,1,3,3,1,2,1,1,1,1,3,1]],
-  ['Tribesmen', 'hide huts, bone fetishes, war drums, painted poles', [3,2,1,2,2,3,2,1,1,1,1,1]],
-  ['Inquisitors', 'pyres, gibbets, holy banners, burned books', [1,1,3,1,1,1,2,1,2,1,2,3]],
-  ['Insects', 'webs, egg sacs, husks, burrows', [3,3,1,1,1,1,2,2,2,3,1,1]],
-  ['Plants', 'vines, giant blooms, spore clouds, thorn walls', [3,3,1,2,1,1,1,3,1,1,1,1]],
-  ['Mermen', 'nets, shell totems, wrecked boats, tide pools', [1,2,1,3,3,1,1,1,1,1,1,2]],
-  ['Beasts', 'dens, gnawed bones, claw-marked trees, tracks', [3,2,2,2,1,3,1,1,1,2,1,1]],
-  ['Dragons', 'scorched rock, kobold huts, glints of gold, huge claw marks', [1,1,1,1,2,3,3,2,1,3,1,1]],
-  ['Bandits', 'lean-tos, loot piles, wanted posters, a cookfire', [3,1,3,3,2,2,1,2,1,1,2,1]],
-  ['Unknown', 'an empty camp, claw marks, mist, things half-seen', [1,1,1,1,1,1,1,1,1,1,1,1]],
+  ['Greenskins', 'hide tents, skull totems, spiked logs, torn red banners', [3,2,3,2,1,2,2,3,2,1]],
+  ['Vampires', 'black banners, bats, coffins, blood-red candles', [2,2,1,1,1,1,2,2,3,3]],
+  ['Skeletons', 'bone piles, broken grave markers, rusted shields, green grave-light', [1,2,1,2,1,2,3,3,1,3]],
+  ['Ghosts', 'cold mist, drifting lights, toppled candles, frost on stone', [2,3,1,1,2,1,3,2,2,3]],
+  ['Constructs', 'brass gears, steam pipes, scorch marks, broken automatons', [1,1,2,1,1,2,3,3,2,2]],
+  ['Gargoyles', 'cracked statues, empty plinths, stone rubble, carved wards', [1,1,3,1,1,1,3,2,2,3]],
+  ['Spirits', 'glowing wisps, totem poles, offerings, antlers in the trees', [3,2,3,2,3,1,2,1,1,2]],
+  ['Slimes', 'dripping ooze, dissolved bones, glistening pools, acid-eaten wood', [2,3,1,1,2,1,1,3,1,1]],
+  ['Demons', 'hellfire braziers, chains, charred ground, red sigils', [1,1,2,1,1,3,2,2,2,3]],
+  ['Cultists', 'candle rings, ritual circles, robed effigies, altars', [2,2,1,1,1,2,2,2,2,3]],
+  ['Eldritch', 'tentacles from cracks, staring eyes, warped stone, violet glow', [1,2,1,1,3,1,3,3,1,2]],
+  ['Ensorcelled thralls', 'deserted posts, empty armour, threads of dark light, a stranger\'s sigil', [1,1,1,2,1,1,1,1,3,3]],
+  ['Soldiers', 'tents in rows, a palisade, company banners, weapon racks', [2,1,2,3,2,1,1,1,3,1]],
+  ['Tribesmen', 'hide huts, bone fetishes, war drums, painted poles', [3,2,3,2,2,2,1,2,1,1]],
+  ['Inquisitors', 'pyres, gibbets, holy banners, burned books', [1,1,1,2,1,1,2,1,3,3]],
+  ['Insects', 'webs, egg sacs, husks, burrows', [3,3,1,1,1,3,2,3,1,1]],
+  ['Plants', 'vines, giant blooms, spore clouds, thorn walls', [3,3,1,1,2,1,3,2,1,1]],
+  ['Mermen', 'nets, shell totems, wrecked boats, tide pools', [1,2,1,1,3,1,2,2,2,1]],
+  ['Beasts', 'dens, gnawed bones, claw-marked trees, tracks', [3,2,3,3,2,2,1,2,1,1]],
+  ['Dragons', 'scorched rock, kobold huts, glints of gold, huge claw marks', [1,1,3,1,2,3,2,3,1,1]],
+  ['Bandits', 'lean-tos, loot piles, wanted posters, a cookfire', [3,2,2,3,2,2,2,2,3,1]],
+  ['Unknown', 'an empty camp, claw marks, mist, things half-seen', [1,1,1,1,1,1,1,1,1,1]],
 ];
 {
   const tb = document.querySelector('#types-table tbody');
-  for (const [n, w, spots, names, weather, today] of LT) {
+  for (const [n, fam, seeds, names, weather, parts] of LT) {
     const tr = document.createElement('tr');
-    tr.innerHTML = `<td><b>${n}</b></td><td>${w === 'in' ? 'indoors' : 'outdoors'}</td><td>${spots}</td><td>${names}</td><td>${weather}</td><td>${today}</td>`;
+    tr.innerHTML = `<td><b>${n}</b></td><td>${fam}</td><td>${seeds}</td><td>${names}</td><td>${weather}</td><td>${parts}</td>`;
     tb.appendChild(tr);
   }
   const t = document.getElementById('lean-table');
@@ -319,7 +372,7 @@ const LEAN = [
     tb2.appendChild(tr);
   }
   const tr = document.createElement('tr');
-  tr.innerHTML = '<td class="note" colspan="14">Columns: ' + COLS.map((c, i) => `${c} ${LT[i][0]}`).join(' · ') + '. Indoors: Cr, Mi, Ke, Te.</td>';
+  tr.innerHTML = `<td class="note" colspan="${COLS.length + 2}">Columns: ` + COLS.map((c, i) => `${c} ${LT[i][0]}`).join(' · ') + '.</td>';
   tb2.appendChild(tr);
 }
 
@@ -482,12 +535,12 @@ ui(); requestAnimationFrame(frame);
 
 // ---------- round 2: a LOCATION walked room to room (point 201) ----------
 const cv2 = document.getElementById('cv2'), c2 = cv2.getContext('2d');
-const R = { loc: 'forest', style: 'anime', hour: 'noon', weather: 'clear', trans: 'cut' };
+const R = { loc: 'forest', style: 'film', hour: 'noon', weather: 'clear', trans: 'cut' };
 const LOC2 = {
   forest: { name: 'Greenskins in the Forest', foe: 'orc', indoor: [false, false, false, false], rooms: ['the forest edge', 'the camp', 'the stream crossing', 'the lair'] },
   castle: { name: 'Vampires in the Castle', foe: 'vamp', indoor: [false, true, true, true], rooms: ['the courtyard', 'the great hall', 'the portrait gallery', 'the throne room (lair)'] },
 };
-const STY = { anime: 'anime, matched to the units', film: 'anime film painting' };
+const STY = { film: 'anime film painting (chosen)', anime: 'matched to the units (too chibi)' };
 const PH = { enter: 1900, fight: 2800, hoard: 1600, exit: 1900, fade: 450 };
 const Q = { room: 0, phase: 'enter', t0: null };
 const rk = i => `r2-${R.style}-${R.loc}-${i + 1}`;
@@ -498,7 +551,8 @@ function grade2(key, indoor) {
   const im = A[key] && load(key); if (!im || !im.complete || !im.naturalWidth) return null;
   const c = document.createElement('canvas'); c.width = im.naturalWidth; c.height = im.naturalHeight;
   const g = c.getContext('2d'); g.drawImage(im, 0, 0);
-  let hc = GRADE[R.hour]; if (indoor && R.hour === 'night') hc = [125, 100, 90];
+  let hc = GRADE[R.hour];
+  if (indoor) hc = { morning: [255, 240, 225], noon: null, dusk: [255, 205, 170], night: [140, 115, 100] }[R.hour]; // indoors: a smaller shift with the hour (point 202)
   for (const col of [hc, indoor ? null : WGRADE[R.weather]]) { if (!col) continue; g.globalCompositeOperation = 'multiply'; g.fillStyle = `rgb(${col})`; g.fillRect(0, 0, c.width, c.height); }
   g.globalCompositeOperation = 'destination-in'; g.drawImage(im, 0, 0);
   g2.set(k, c); return c;

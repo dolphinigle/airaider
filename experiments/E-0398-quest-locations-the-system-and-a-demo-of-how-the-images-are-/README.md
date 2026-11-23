@@ -65,9 +65,27 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
   - the stream crossing has the busiest bottom band in both styles (the stream in front).
 - **The demo:** the page's Round 2 section. The squad walks in from the left, fights two foes (a glowing boss in the lair), and walks off the right. The next room follows as a cut or a quick fade. The sky carries on across rooms; indoors, weather shows only through the windows. Page check: no errors, no sideways scroll.
 
+### Round 2's verdict and the system, version 2 (D-1103 point 202)
+
+- **The designer's verdict on round 2:**
+  - the anime film painting style wins; the unit-matched style is too chibi for a background;
+  - later, the room prompt says nothing stands on or in front of the walking ground;
+  - indoor light shifts a little with the hour;
+  - backgrounds get particles, such as candles.
+- **The demo now:** it defaults to the film style, and indoor rooms take a smaller grade for every hour.
+- **The system, version 2** (`system-v2.html`, spliced into the page; round 1's sections were replaced and its A/B/C demo kept as an appendix):
+  - ten wide location types (Forest, Swamp, Mountains, Plains, Waterside, Wastes, Ruins, Caves, Settlement, Sanctum), each a family of places with eight room seeds, outdoor or indoor;
+  - new leanings, 22 × 10;
+  - one line per LOCATION on how its enemy holds the place, with six samples for the odd pairs;
+  - ten rooms a LOCATION (eight road rooms and two lairs), rooms 2-10 drawn with room 1 as a reference;
+  - one node, one room: a check brings its "thing", either a standing prop or person, or a ground piece over the walking ground for terrain hazards; the boss fight and the treasure share the lair;
+  - ambient particles by location type, plus light points read once per room by the cheap model and checked by code;
+  - the cost: about $24 on Batch for 2,200 rooms with the reference, $12 without;
+  - five questions.
+
 ## Verdict
 
-Waiting for the designer's look at round 2: the style, the rooms as one place, the cut or the fade.
+Waiting for the designer's answers on the system, version 2.
 
 ## Next
 
