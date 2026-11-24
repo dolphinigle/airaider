@@ -19,7 +19,7 @@ import { ambOf, wxOf, stepSound, type SoundCue, type SoundHook, type SoundName }
 const PXCM = 0.85, Z = UNIT_H / (180 * PXCM), WW = W / Z, GY = FOOT / Z;
 const SQUAD_X = (i: number): number => WW * (0.37 - i * 0.11), FOE_X = (i: number): number => WW * (0.62 + i * 0.13);
 
-export interface ActorSpec { id: string; side: 'squad' | 'foe'; sheet: SheetRef; slot?: number; hp?: number; max?: number; boss?: boolean; status?: Partial<Status> }
+export interface ActorSpec { id: string; side: 'squad' | 'foe'; sheet: SheetRef; slot?: number; at?: number; hp?: number; max?: number; boss?: boolean; status?: Partial<Status> }
 /** A timeline beat. The quest player builds a list of these from the sim's events and hands it to `play`. */
 export type StageBeat =
   | { t: 'room'; room: string }                                         // cut to a room (the first one)
@@ -184,7 +184,7 @@ export class Stage implements BeatHost {
     this.syncLoops();
   }
   private squad(): Actor[] { return [...this.actors.values()].filter((a) => a.side === 'squad' && !a.dead); }
-  private slotX(a: Actor): number { const list = [...this.actors.values()].filter((u) => u.side === a.side), i = list.indexOf(a); return a.side === 'squad' ? SQUAD_X(a.slot ?? i) : FOE_X(a.slot ?? i); }
+  private slotX(a: Actor): number { if (a.at !== undefined) return WW * a.at; const list = [...this.actors.values()].filter((u) => u.side === a.side), i = list.indexOf(a); return a.side === 'squad' ? SQUAD_X(a.slot ?? i) : FOE_X(a.slot ?? i); }
   private walkTo(a: Actor, to: number, ms: number): (dt: number) => boolean { // returns a stepper: true when arrived
     const from = a.x; let t = 0; a.loop = a.has('walk') ? { roles: ['walk', 'walk-b'], ms: 190 } : { roles: ['idle', 'idle-b'], ms: 260 };
     a.f = to >= from ? (a.side === 'squad' ? 1 : 1) : -1;
@@ -220,7 +220,7 @@ export class Stage implements BeatHost {
       made = [];
       specs.forEach((s, i) => { const sh = loaded[i]; if (!sh) return;
         const a = new Actor(this, s.id, sh, 0, s.side === 'squad' ? 1 : -1, PXCM, s.side, !!s.boss);
-        a.slot = s.slot; a.onFrame = this.stepHook;
+        a.slot = s.slot; a.at = s.at; a.onFrame = this.stepHook;
         if (s.hp !== undefined || s.max !== undefined) a.bars = { hp: s.hp ?? s.max ?? 1, max: s.max ?? s.hp ?? 1 };
         if (s.status) { Object.assign(a.st, s.status); if (s.status.glow) a.st.glow = elementOf(s.status.glow); if (s.status.dot) a.st.dot = elementOf(s.status.dot); }
         this.actors.set(s.id, a); made.push(a); });

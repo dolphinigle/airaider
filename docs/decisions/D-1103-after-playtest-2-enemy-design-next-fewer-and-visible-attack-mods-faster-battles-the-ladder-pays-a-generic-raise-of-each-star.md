@@ -418,6 +418,8 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 
 307. **The normal foes drawn on Batch; bosses borrow them for now.** On the four samples, the designer, verbatim: "ok looks good. goa head and make the images with batch API for the NON BOSS enemies. we dont have enough token for the boss enemies. once done just wire them, no need to reroll etc not enough tokens. haiku them first for particle locations etc. use them for bosses too atm, for boss splash art placehodler just use their base asrts". So the 352 normal rows of E-0403 are drawn on the Batch API (no re-rolls, no per-image checks), cut, read by Haiku for the effects' anchor points (tools/fx-read.py), and wired into v5: each foe shows its own type and archetype's sheet; a boss uses the normal sheet of its type and archetype; the boss intro's splash is that sheet's base (idle) frame until boss art is drawn.
 
+308. **The homecoming spreads the squad.** On the homecoming, the designer, verbatim: "(1) for the winning one where they walk and return should pose them spread apart instea dof lumped up at the left". So the squad walks into the yard to spots spread over its width (the front merc rightmost, the rest evenly to about a fifth from the left; one merc in the middle), not the fight line's slots on the left (`ActorSpec.at`; `present/Homecoming.tsx`).
+
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
 Problem now: a foe is a name on its family's one sprite, every foe in a fight alike, the battle mods quest-wide and invisible; an attack has up to 5 mods, most +10% and unfelt, emoji icons; a normal fight about 14 s of fight time, about 21 s watched at 1x (a held beat on every hit).

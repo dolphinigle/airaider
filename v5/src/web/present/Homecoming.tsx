@@ -62,7 +62,9 @@ export function Homecoming({ s }: { s: GameState }) {
     if (!stage || setUp.current === stage) return; // once a stage (StrictMode runs effects twice)
     setUp.current = stage;
     stage.setPlace({ location: HOME.location, hour: HOME.hour, weather: HOME.weather });
-    const specs = mercs.map((m, i) => mercSpec(m, i)).filter((x): x is NonNullable<typeof x> => !!x);
+    // D-1103 point 308: spread over the yard, not lumped at the left (the front merc rightmost, as in the squad's line)
+    const spread = (i: number): number => (mercs.length < 2 ? 0.5 : 0.8 - i * (0.6 / (mercs.length - 1)));
+    const specs = mercs.map((m, i) => { const sp = mercSpec(m, i); return sp ? { ...sp, at: spread(i) } : null; }).filter((x): x is NonNullable<typeof x> => !!x);
     playOnce('homecoming');
     void stage.play([{ t: 'room', room: HOME.room }, { t: 'spawn', actors: specs, enter: 'walk' }]).then(() => {
       if (!live.current) return;

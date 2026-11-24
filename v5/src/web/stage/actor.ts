@@ -136,7 +136,7 @@ export interface Bars { hp: number; max: number }
 export class Actor {
   S: Sheet; fh: number; k: number; gx0: number; H: number;
   force: string | null = null; loop: { roles: string[]; ms: number } = { roles: ['idle', 'idle-b'], ms: 520 }; lt = Math.random() * 500; role = 'idle';
-  lunge = 0; kb = 0; alpha = 1; flash = 0; rime = 0; wash = -1; ghost = false; bubble = 0; crack = 0; markStamp: number | undefined; dead = false; back = 0; slot: number | undefined;
+  lunge = 0; kb = 0; alpha = 1; flash = 0; rime = 0; wash = -1; ghost = false; bubble = 0; crack = 0; markStamp: number | undefined; dead = false; back = 0; slot: number | undefined; at: number | undefined; // at: its own spot as a share of the stage width (the homecoming spreads the squad, point 308)
   st: Status = { dot: null, stun: false, weak: false, mark: false, glow: null, look: 'aura', aura: null, ring: null, sources: true, breath: false };
   em: Record<string, Emitters> = {}; anc: Record<string, any> = {}; dotEm: Emitters | null = null; dotEl: Element | null = null; glowEm: Emitters | null = null; glowEl: Element | null = null; breathEm: Emitters | null = null;
   tick = 0; t = 0; glowA = 0;
