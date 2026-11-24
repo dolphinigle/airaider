@@ -53,13 +53,14 @@ function HomeCardView({ s, c, shown, win }: { s: GameState; c: HomeCard; shown: 
 export function Homecoming({ s }: { s: GameState }) {
   const run = s.quest.run!, cards = useMemo(() => homecoming(s, run), [s, run]), win = run.result === 'win';
   const [stage, setStage] = useState<Stage | null>(null), [n, setN] = useState(0), [skipped, setSkipped] = useState(false);
-  const live = useRef(true);
-  useEffect(() => () => { live.current = false; }, []);
+  const live = useRef(true), setUp = useRef<Stage | null>(null);
+  useEffect(() => { live.current = true; return () => { live.current = false; }; }, []); // StrictMode mounts twice
   const mercs = run.squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m);
 
   // the yard, then the squad walking in from the left; the hurt hold their hurt frame, a win cheers
   useEffect(() => {
-    if (!stage) return;
+    if (!stage || setUp.current === stage) return; // once a stage (StrictMode runs effects twice)
+    setUp.current = stage;
     stage.setPlace({ location: HOME.location, hour: HOME.hour, weather: HOME.weather });
     const specs = mercs.map((m, i) => mercSpec(m, i)).filter((x): x is NonNullable<typeof x> => !!x);
     playOnce('homecoming');

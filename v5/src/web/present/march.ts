@@ -12,7 +12,7 @@ export function marchOut(stage: Stage, ids: string[], ms = 1700): { done: Promis
   const from = us.map(a => a.x), to = us.map((a, i) => WORLD_W + 120 + (us.length - 1 - i) * 60);
   for (const a of us) { a.force = null; a.f = 1; a.loop = a.has('walk') ? { roles: ['walk', 'walk-b'], ms: 190 } : { roles: ['idle', 'idle-b'], ms: 260 }; }
   let raf = 0, t0 = 0, end: () => void = () => {};
-  const finish = (): void => { cancelAnimationFrame(raf); us.forEach((a, i) => { a.x = to[i]!; }); end(); };
+  const finish = (): void => { cancelAnimationFrame(raf); us.forEach((a, i) => { a.x = to[i]!; a.loop = { roles: ['idle', 'idle-b'], ms: 520 }; }); end(); }; // gone: no more footsteps
   const done = new Promise<void>(res => {
     end = res;
     const tick = (now: number): void => {

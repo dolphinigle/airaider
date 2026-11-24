@@ -22,15 +22,17 @@ const sleep = (ms: number): Promise<void> => new Promise(r => setTimeout(r, ms))
 
 export const Briefing = forwardRef<BriefingHandle, { s: GameState; q: Quest; squad: string[]; children?: ReactNode }>(function Briefing({ s, q, squad, children }, ref) {
   const sc = useMemo(() => questScene(q), [q.id]); // eslint-disable-line react-hooks/exhaustive-deps
-  const [stage, setStage] = useState<Stage | null>(null), [ready, setReady] = useState(false), [sent, setSent] = useState(false);
-  const shown = useRef<string[]>([]), live = useRef(true), sending = useRef<{ skip: () => void } | null>(null);
+  const [stage, setStage] = useState<Stage | null>(null), [ready, setReady] = useState(false), [sent, setSent] = useState(false), [going, setGoing] = useState(false);
+  const shown = useRef<string[]>([]), live = useRef(true), sending = useRef<{ skip: () => void } | null>(null), setUp = useRef<Stage | null>(null);
   const box = useRef<HTMLSpanElement>(null), tags = useRef<Record<string, HTMLSpanElement | null>>({});
   const mercs = squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m);
-  useEffect(() => () => { live.current = false; }, []);
+  useEffect(() => { live.current = true; return () => { live.current = false; }; }, []); // StrictMode mounts twice
 
   // the place, the prize and the foes, once the canvas is up
   useEffect(() => {
-    if (!stage) return;
+    if (!stage || setUp.current === stage) return; // once a stage (StrictMode runs effects twice)
+    setUp.current = stage;
+    (window as unknown as { __briefing?: Stage }).__briefing = stage; // GUI checks read its actors (like the dev page's __stage)
     stage.setPlace({ location: sc.location, hour: sc.hour, weather: sc.weather });
     void stage.play(sceneBeats(sc)).then(() => { if (live.current) setReady(true); });
   }, [stage, sc]);
@@ -59,10 +61,14 @@ export const Briefing = forwardRef<BriefingHandle, { s: GameState; q: Quest; squ
     let raf = 0;
     const place = (): void => {
       const w = box.current?.clientWidth ?? 0, h = box.current?.clientHeight ?? 0;
+      // one row a merc above the highest head, the front merc's row lowest, each tag over its own merc (they never cover each other)
+      const ps = squad.map((id, i) => stage.screenPos(id, 'head') ?? { x: SLOT_LEFT(i) * w, y: h * 0.3 }), top = Math.min(...ps.map(p => p.y), h);
+      let y = top - 4;
       squad.forEach((id, i) => {
-        const el = tags.current[id]; if (!el) return;
-        const p = stage.screenPos(id, 'head'), x = p ? p.x : SLOT_LEFT(i) * w, y = p ? p.y : h * 0.3;
-        el.style.transform = `translate(${Math.round(x)}px, ${Math.round(y)}px) translate(-50%, -100%)`;
+        const el = tags.current[id], p = ps[i]; if (!el || !p) return;
+        const half = el.offsetWidth / 2, x = Math.max(half + 2, Math.min(w - half - 2, p.x)); // inside the window
+        el.style.transform = `translate(${Math.round(x)}px, ${Math.round(Math.max(el.offsetHeight + 2, y))}px) translate(-50%, -100%)`;
+        y -= el.offsetHeight + 3;
       });
       raf = requestAnimationFrame(place);
     };
@@ -75,6 +81,7 @@ export const Briefing = forwardRef<BriefingHandle, { s: GameState; q: Quest; squ
     let over = false, march: ReturnType<typeof marchOut> | null = null;
     const end = (): void => { if (over) return; over = true; sending.current = null; go(); };
     sending.current = { skip: () => { stage.skip(); march?.finish(); end(); } };
+    setGoing(true); // the tags make room for the shout's bubble
     const ids = mercs.map(m => m.id).filter(id => stage.actors.has(id)), sh = sendOffLine(s, q.id, squad);
     void (async () => {
       stage.skip();                                                     // the walk-ins land in their slots
@@ -102,14 +109,14 @@ export const Briefing = forwardRef<BriefingHandle, { s: GameState; q: Quest; squ
       {mercs.map(m => {
         const ms = matchups(fightMerc(s, m, m.hp), q);
         return (
-          <span key={m.id} className="pb-tag" ref={el => { tags.current[m.id] = el; }} data-testid="brief-tag" data-unit={m.id} hidden={sent}>
+          <span key={m.id} className="pb-tag" ref={el => { tags.current[m.id] = el; }} data-testid="brief-tag" data-unit={m.id} hidden={going}>
             <b>{m.name.split(' ')[0]}</b> <span className="pb-pw">⚔ {power(s, m)}</span>
             {ms.map(c => <span key={c.trait} className={`pb-mu ${c.good ? 'ok' : 'bad'}`} {...tip([c.trait, c.why])}>{c.good ? '▲' : '▼'} {c.trait}</span>)}
           </span>
         );
       })}
       <span className="pb-power" data-testid="brief-power" {...tip(['⚔ Power sent', `the squad's Power ${P}`, `target ${T}: the Power of the squad the quest is dealt for`])}>
-        <span className="pb-plab"><span>⚔ Power sent</span><b>{P}</b><span className="pb-pt">target {T}</span></span>
+        <span className="pb-plab"><span>⚔ Power</span><b>{P}</b><span className="pb-pt">/ target {T}</span></span>
         <span className="pb-bar"><i className={P >= T ? 'ok' : ''} style={{ width: `${(100 * P) / top}%` }} /><span className="pb-tick" style={{ left: `${(100 * T) / top}%` }} /></span>
       </span>
       {sent && <span className="pb-stamp" data-testid="sent-stamp">SENT</span>}
