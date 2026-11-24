@@ -416,6 +416,8 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 
 306. **Foes are already in the room.** On the quest player, the designer, verbatim: "(impl feedbacks: enemies should not walk into the scene, enemies should appear at room and mercs just walk to them)". So a fight's foes (and the boss's hoard, and a check's curio) are placed standing in the next room at the walk's cut, and only the squad walks in (the stage's `walk` beat takes the room's `setup`; `quest/beats.ts`); in the first room they stand there before the squad walks in.
 
+307. **The normal foes drawn on Batch; bosses borrow them for now.** On the four samples, the designer, verbatim: "ok looks good. goa head and make the images with batch API for the NON BOSS enemies. we dont have enough token for the boss enemies. once done just wire them, no need to reroll etc not enough tokens. haiku them first for particle locations etc. use them for bosses too atm, for boss splash art placehodler just use their base asrts". So the 352 normal rows of E-0403 are drawn on the Batch API (no re-rolls, no per-image checks), cut, read by Haiku for the effects' anchor points (tools/fx-read.py), and wired into v5: each foe shows its own type and archetype's sheet; a boss uses the normal sheet of its type and archetype; the boss intro's splash is that sheet's base (idle) frame until boss art is drawn.
+
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
 Problem now: a foe is a name on its family's one sprite, every foe in a fight alike, the battle mods quest-wide and invisible; an attack has up to 5 mods, most +10% and unfelt, emoji icons; a normal fight about 14 s of fight time, about 21 s watched at 1x (a held beat on every hit).
