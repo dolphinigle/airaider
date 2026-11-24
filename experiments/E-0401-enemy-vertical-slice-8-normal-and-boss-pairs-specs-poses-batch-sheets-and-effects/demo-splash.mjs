@@ -90,6 +90,8 @@ const line = (text, head) => text.split('\n').find(l => l.startsWith(head + ':')
 // A body with no feet (a slime, or the queen's jelly mound) is framed to its base; a jelly body is opaque to the background (it keys
 // out), and its rendering names jelly, not muscle, cloth and fur.
 const blob = sp => sp.jelly || (!sp.people && sp.type === 'Slimes'); // a jelly body: a slime (point 283: a dragon is not one)
+// The clear band names only what the figure has (the cold read: "wingtips, tail" on a figure with neither invites them).
+const reach = sp => { const b = `${sp.body ?? ''} ${sp.gear ?? ''}`; return [/\bwing/i.test(b) && 'the wingtips', /\btail\b/i.test(b) && 'the tail', 'the reaching limbs and weapon'].filter(Boolean).join(', '); };
 export function bossSplashPrompt(sp, d) {
   // Point 286: a monster may be fearsome, cool or attractive (a muscular dragon); its spec chooses.
   let merc = splashPrompt({ ...sp, tone: sp.people ? sp.tone : (sp.tone ?? 'fearsome'), face: Array.isArray(d.face) ? sp.face.replace(...d.face) : sp.face, expression: d.expression, personality: d.traits ?? sp.personality.split(';')[0] });
@@ -98,18 +100,18 @@ export function bossSplashPrompt(sp, d) {
   const beast = !sp.people; // no face or chest: the eyes and mouths are its face
   const ends = blob(sp) ? 'the top of the head to the bottom of its base' : 'head to feet';
   return [
-    'Use: a boss enemy\'s splash art for a Japanese anime mobile gacha game: one full-body illustration of the boss facing the viewer, who is the player\'s squad it is about to fight.',
+    'Use: a boss enemy\'s splash art for a Japanese anime mobile gacha game: one full-body illustration of the boss alone, facing the viewer, who is the player\'s squad it is about to fight (the squad is never drawn).',
     line(merc, 'Subject'),
     sp.people ? 'Mood: a villain meeting the heroes: dangerous, hostile and in command, the threat aimed straight at the viewer; still attractive and appealing, never ugly or grotesque; no friendly smile and no flirting.'
       : 'Mood: a monster meeting the heroes: dangerous, hostile and in command, the threat aimed straight at the viewer.',
-    `Splash: the whole figure from ${ends} inside the image, large, seen from a full-body distance with the camera a little below ${beast ? 'the middle of the figure' : 'chest height'} so the boss looms over the viewer, a clear band of empty background on every side: above the head, below the ${blob(sp) ? 'base' : 'feet'}, and beyond the wingtips, tail and reaching limbs, ${beast ? 'the head, eyes and jaws fully visible and turned' : 'the face fully visible and turned'} toward the viewer; ${d.pose}.`,
-    `Light: a strong rim light in ${rim(sp.type, sp)} outlines the whole figure.`,
+    `Splash: the whole figure from ${ends} inside the image, large, seen from a full-body distance with the camera a little below ${beast ? 'the middle of the figure' : 'chest height'} so the boss looms over the viewer, a clear band of empty background on every side: above the head, below the ${blob(sp) ? 'base' : 'feet'}, and beyond ${reach(sp)}, ${beast ? `${/no mouth|mouthless/i.test(sp.face ?? '') ? 'the head and eyes' : 'the head, eyes and jaws'} fully visible and turned` : 'the face fully visible and turned'} toward the viewer; ${d.pose}.`,
+    `Light: a strong rim light in ${rim(sp.type, sp)} on the figure's own edges, no glow or halo around it.`,
     ...(blob(sp) ? ['The jelly is dense and deep-toned, glossy, lit from inside by its own glow, and solid against the background: the background never shows through it.'] : []),
     ...(sp.people && !sp.jelly ? ['The clothes are whole and undamaged.', 'Every layer the outfit names is drawn in full and opaque.'] : []),
     line(merc, 'Writing'),
     line(merc, 'Style').replace(' and a strong rim light on the splash', ''),
-    beast && !blob(sp) ? line(merc, 'Rendering').replace('muscles, cloth and leather, textured strokes on hair and fur', 'muscles, scales, horns and wing membranes') : blob(sp) ? line(merc, 'Rendering').replace('muscles, cloth and leather, textured strokes on hair and fur', 'the jelly\'s folds and curves, glossy highlights on the jelly').replace('dense ink hatching', 'ink hatching') : line(merc, 'Rendering'),
-    `Background: transparent behind the figure, with no frame, border or card; the image holds only the boss${blob(sp) && beast ? ' (its body and the pool it rises from) and the acid dripping from its jaws' : beast ? ', and only the small flame, embers or smoke its subject names' : ' and what it holds'}.`,
+    beast && !blob(sp) ? line(merc, 'Rendering').replace('muscles, cloth and leather, textured strokes on hair and fur', /\bwing/i.test(sp.body ?? '') ? 'muscles, scales, horns and wing membranes' : 'its own hide, shell, joints and plates') : blob(sp) ? line(merc, 'Rendering').replace('muscles, cloth and leather, textured strokes on hair and fur', 'the jelly\'s folds and curves, glossy highlights on the jelly').replace('dense ink hatching', 'ink hatching') : line(merc, 'Rendering'),
+    `Background: transparent behind the figure, with no frame, border or card; the image holds only the boss${blob(sp) && beast ? ' (its body and the pool it rises from) and the acid dripping from its jaws' : beast ? (/flame|ember|smoke|fire/i.test(`${sp.body} ${sp.details}`) ? ', and only the small flame, embers or smoke its subject names' : ' and nothing else') : ' and what it holds'}.`,
   ].join('\n');
 }
 

@@ -1423,5 +1423,145 @@
   "why": "a corpse flat on its back is wider than the figure standing (narrow box); Claude, picking the samples",
   "before": "sprawled dead on his back, the arms flung wide, the eyes blank and the jaw slack, the tail limp, the hammer fallen from his open hand",
   "after": "slumped dead on his knees in a narrow heap where he stood, the horned head hung forward, the eyes blank, the tail limp, the hammer fallen beside him"
+ },
+ {
+  "slug": "vampires",
+  "index": 7,
+  "name": "The Rapier Duchess",
+  "file": "table",
+  "field": "body",
+  "why": "\"with a tall voluptuous vampire woman\" read as a second person (Claude, from the samples' cold read)",
+  "before": "a tall voluptuous vampire woman, a full bust and wide hips, ashen umber-brown skin",
+  "after": "a tall voluptuous build, a full bust and wide hips, ashen umber-brown skin"
+ },
+ {
+  "slug": "vampires",
+  "index": 7,
+  "name": "The Rapier Duchess",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "the rapier past the narrow box (upright before the face, flicked out wide, raised to head height); a rose petal not in her gear (Claude, from the samples' cold read)",
+  "before": "feet apart in a fencer's stance, the rapier held low in her right hand, the gold swept hilt at her hip, the left hand raised, a cold, appraising stare",
+  "after": "feet apart in a fencer's stance, the rapier held point-down at her right side, the gold swept hilt at her hip, the left hand raised, a cold, appraising stare"
+ },
+ {
+  "slug": "vampires",
+  "index": 7,
+  "name": "The Rapier Duchess",
+  "file": "poses",
+  "field": "poses.hurt",
+  "why": "the rapier past the narrow box (upright before the face, flicked out wide, raised to head height); a rose petal not in her gear (Claude, from the samples' cold read)",
+  "before": "stepping back on her left foot, the rapier flicked out wide, the ringlets tossed, the red lips drawn back from the fangs",
+  "after": "stepping back on her left foot, the rapier swept down beside her right leg, the ringlets tossed, the red lips drawn back from the fangs"
+ },
+ {
+  "slug": "vampires",
+  "index": 7,
+  "name": "The Rapier Duchess",
+  "file": "poses",
+  "field": "poses.cry",
+  "why": "the rapier past the narrow box (upright before the face, flicked out wide, raised to head height); a rose petal not in her gear (Claude, from the samples' cold read)",
+  "before": "feet apart, the rapier raised upright to head height in a salute, the left hand on her hip, a cold laugh",
+  "after": "feet apart, the rapier held point-down at her right side, the left hand on her hip, a cold laugh at the heroes to the right"
+ },
+ {
+  "slug": "vampires",
+  "index": 7,
+  "name": "The Rapier Duchess",
+  "file": "poses",
+  "field": "poses.windup",
+  "why": "the rapier past the narrow box (upright before the face, flicked out wide, raised to head height); a rose petal not in her gear (Claude, from the samples' cold read)",
+  "before": "feet apart, the left foot forward, the rapier drawn upright before her face, the left hand raised at her shoulder, the eyes narrowed",
+  "after": "feet apart, the left foot forward, the rapier drawn back across her body with its point low by her left hip, the eyes narrowed"
+ },
+ {
+  "slug": "vampires",
+  "index": 7,
+  "name": "The Rapier Duchess",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "the rapier past the narrow box (upright before the face, flicked out wide, raised to head height); a rose petal not in her gear (Claude, from the samples' cold read)",
+  "before": "a fencer's long lunge to the right, the back leg straight, the rapier thrust out at full reach, the left hand raised high",
+  "after": "a fencer's lunge to the right, the back leg straight, the rapier thrust out at full reach, the left hand raised behind her at shoulder height"
+ },
+ {
+  "slug": "vampires",
+  "index": 7,
+  "name": "The Rapier Duchess",
+  "file": "poses",
+  "field": "poses.castWindup",
+  "why": "the rapier past the narrow box (upright before the face, flicked out wide, raised to head height); a rose petal not in her gear (Claude, from the samples' cold read)",
+  "before": "feet apart, the rapier held upright before her face, a single rose petal held to the blade in her left hand, the eyes cold",
+  "after": "feet apart, the rapier angled down across her body, the left hand raised palm out before her chest, the eyes cold"
+ },
+ {
+  "slug": "vampires",
+  "index": 7,
+  "name": "The Rapier Duchess",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "\"along the diagonal with its point toward the viewer\" contradicted itself (Claude, from the samples' cold read)",
+  "before": "a fencer's lunge toward the viewer, the rapier held out along the panel's diagonal with its point toward the viewer, the left hand raised high behind her, the frock coat flaring",
+  "after": "a fencer's lunge toward the viewer, the rapier thrust out along the panel's diagonal toward the viewer, the left hand raised high behind her, the frock coat flaring"
+ },
+ {
+  "slug": "demons",
+  "index": 2,
+  "name": "Brute hammerer",
+  "file": "poses",
+  "field": "poses.cry",
+  "why": "head thrown back turned the face away from the heroes (Claude, from the samples' cold read)",
+  "before": "hooves planted wide, the hammer held upright in his right fist at his side, the left fist pounding his chest, the horned head thrown back in a roar",
+  "after": "hooves planted wide, the hammer held upright in his right fist at his side, the left fist pounding his chest, the horned head roaring toward the right"
+ },
+ {
+  "slug": "demons",
+  "index": 2,
+  "name": "Brute hammerer",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "a rising uppercut ended the hammer above the box top (Claude, from the samples' cold read)",
+  "before": "a heavy step to the right, the hammer swung in a rising uppercut arc in both hands at full reach, past the end of its swing",
+  "after": "a heavy step to the right, the hammer swung low and level in both hands at full reach, its head at waist height, past the end of its swing"
+ },
+ {
+  "slug": "eldritch",
+  "index": 23,
+  "name": "The Lashing Dark",
+  "file": "poses",
+  "field": "poses.hurt",
+  "why": "blades flung wide past the narrow box (Claude, from the samples' cold read)",
+  "before": "rocked back on its four jointed legs, the tentacle arms flung wide, a bone blade chipped, the narrow head jerked aside",
+  "after": "rocked back on its four jointed legs, the tentacle arms jerked in close, a bone blade chipped, the narrow head jerked aside"
+ },
+ {
+  "slug": "eldritch",
+  "index": 23,
+  "name": "The Lashing Dark",
+  "file": "poses",
+  "field": "poses.cry",
+  "why": "rearing tall with blades spread crossed the box top and sides (Claude, from the samples' cold read)",
+  "before": "reared up on its hind pair of jointed legs, the tentacle arms raised to head height, the bone blades spread, the eyes narrowed right",
+  "after": "risen a little on its hind pair of jointed legs, the tentacle arms raised beside its head, the bone blades held close, the eyes narrowed right"
+ },
+ {
+  "slug": "spirits",
+  "index": 10,
+  "name": "Thorn sprite",
+  "file": "table",
+  "field": "body",
+  "why": "\"a small round sprite\" clashed with the sheet's \"sprites\"; wings folded while hovering (Claude, from the samples' cold read)",
+  "before": "a small round sprite of smooth birch bark and thorny briar, short arms with long thin fingers, leaf-like wings folded on its back",
+  "after": "a small round spirit of smooth birch bark and thorny briar, short arms with long thin fingers, leaf-like wings on its back"
+ },
+ {
+  "slug": "spirits",
+  "index": 10,
+  "name": "Thorn sprite",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "hovering on folded wings (Claude, from the samples' cold read)",
+  "before": "hovering low on its folded leaf wings, the long thin fingers spread with thorns between them, the thorn crown bristling, a spiteful glare right",
+  "after": "hovering low on its half-raised leaf wings, the long thin fingers spread with thorns between them, the thorn crown bristling, a spiteful glare right"
  }
 ]

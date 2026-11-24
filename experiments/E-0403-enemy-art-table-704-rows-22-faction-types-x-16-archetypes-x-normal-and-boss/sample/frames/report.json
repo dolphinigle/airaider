@@ -1,0 +1,899 @@
+{
+ "demons-2": {
+  "type": "Demons",
+  "cm": 225,
+  "layout": "E-0393",
+  "rows": 3,
+  "boxes": 10,
+  "line_cm": 200,
+  "scale": 1.125,
+  "frames": {
+   "idle": {
+    "box": [
+     6,
+     6,
+     315,
+     372
+    ],
+    "top": 33,
+    "feet": 355,
+    "line_template": 29.4,
+    "line_drawn": 19,
+    "rim_keyed": 0.869,
+    "canvas_edge_px": 0,
+    "head_vs_line": 14.0,
+    "size": [
+     274,
+     323
+    ],
+    "feet_x": 114.0,
+    "mid_x": 141.0
+   },
+   "idle-b": {
+    "box": [
+     326,
+     6,
+     635,
+     372
+    ],
+    "top": 33,
+    "feet": 355,
+    "line_template": 29.4,
+    "line_drawn": 19,
+    "rim_keyed": 0.874,
+    "canvas_edge_px": 0,
+    "head_vs_line": 14.0,
+    "size": [
+     272,
+     323
+    ],
+    "feet_x": 114.0,
+    "mid_x": 142.0
+   },
+   "hurt": {
+    "box": [
+     645,
+     6,
+     955,
+     372
+    ],
+    "top": 50,
+    "feet": 359,
+    "line_template": 29.4,
+    "line_drawn": 19,
+    "rim_keyed": 0.787,
+    "canvas_edge_px": 0,
+    "size": [
+     297,
+     310
+    ],
+    "feet_x": 104.0,
+    "mid_x": 130.0
+   },
+   "cry": {
+    "box": [
+     965,
+     6,
+     1267,
+     372
+    ],
+    "top": 33,
+    "feet": 355,
+    "line_template": 29.4,
+    "line_drawn": 19,
+    "rim_keyed": 0.839,
+    "canvas_edge_px": 0,
+    "head_vs_line": 14.0,
+    "size": [
+     278,
+     323
+    ],
+    "feet_x": 114.0,
+    "mid_x": 137.0
+   },
+   "kneel": {
+    "box": [
+     7,
+     382,
+     315,
+     698
+    ],
+    "top": 74,
+    "feet": 308,
+    "line_template": 24.6,
+    "line_drawn": 22,
+    "rim_keyed": 0.776,
+    "canvas_edge_px": 0,
+    "size": [
+     276,
+     235
+    ],
+    "feet_x": 179.0,
+    "mid_x": 154.0,
+    "vs_idle": {
+     "top": 41,
+     "feet_x": 65.0,
+     "mid_x": 13.0,
+     "height_share": 0.73
+    }
+   },
+   "windup": {
+    "box": [
+     326,
+     382,
+     633,
+     698
+    ],
+    "top": 6,
+    "feet": 307,
+    "line_template": 24.6,
+    "line_drawn": 23,
+    "rim_keyed": 0.859,
+    "canvas_edge_px": 0,
+    "head_vs_line": -17.0,
+    "size": [
+     271,
+     302
+    ],
+    "feet_x": 95.0,
+    "mid_x": 149.0
+   },
+   "attack": {
+    "box": [
+     646,
+     382,
+     1274,
+     698
+    ],
+    "top": 18,
+    "feet": 308,
+    "line_template": 24.6,
+    "line_drawn": null,
+    "rim_keyed": 0.911,
+    "canvas_edge_px": 180,
+    "size": [
+     600,
+     291
+    ],
+    "feet_x": 92.0,
+    "mid_x": 265.0
+   },
+   "corpse": {
+    "box": [
+     7,
+     709,
+     315,
+     1017
+    ],
+    "top": 46,
+    "feet": 299,
+    "line_template": 23.8,
+    "line_drawn": 21,
+    "rim_keyed": 0.848,
+    "canvas_edge_px": 0,
+    "size": [
+     289,
+     254
+    ],
+    "feet_x": 233.0,
+    "mid_x": 167.0
+   },
+   "cast-windup": {
+    "box": [
+     326,
+     709,
+     632,
+     1017
+    ],
+    "top": 9,
+    "feet": 297,
+    "line_template": 23.8,
+    "line_drawn": 21,
+    "rim_keyed": 0.861,
+    "canvas_edge_px": 0,
+    "head_vs_line": -12.0,
+    "size": [
+     271,
+     289
+    ],
+    "feet_x": 196.0,
+    "mid_x": 161.0
+   },
+   "cast": {
+    "box": [
+     652,
+     709,
+     1273,
+     1017
+    ],
+    "top": 51,
+    "feet": 294,
+    "line_template": 23.8,
+    "line_drawn": null,
+    "rim_keyed": 0.907,
+    "canvas_edge_px": 0,
+    "size": [
+     458,
+     244
+    ],
+    "feet_x": 390.0,
+    "mid_x": 357.0
+   }
+  },
+  "notes": [
+   "attack touches the canvas edge (180 px)"
+  ]
+ },
+ "eldritch-23": {
+  "type": "Eldritch",
+  "cm": 290,
+  "layout": "E-0393",
+  "rows": 3,
+  "boxes": 10,
+  "line_cm": 200,
+  "scale": 1.45,
+  "frames": {
+   "idle": {
+    "box": [
+     15,
+     8,
+     291,
+     354
+    ],
+    "top": 6,
+    "feet": 339,
+    "line_template": 27.5,
+    "line_drawn": 20,
+    "rim_keyed": 0.888,
+    "canvas_edge_px": 0,
+    "head_vs_line": -14.0,
+    "size": [
+     261,
+     334
+    ],
+    "feet_x": 136.0,
+    "mid_x": 138.0
+   },
+   "idle-b": {
+    "box": [
+     337,
+     8,
+     611,
+     354
+    ],
+    "top": 6,
+    "feet": 339,
+    "line_template": 27.5,
+    "line_drawn": 20,
+    "rim_keyed": 0.887,
+    "canvas_edge_px": 0,
+    "head_vs_line": -14.0,
+    "size": [
+     260,
+     334
+    ],
+    "feet_x": 139.0,
+    "mid_x": 138.0
+   },
+   "hurt": {
+    "box": [
+     657,
+     8,
+     939,
+     354
+    ],
+    "top": 38,
+    "feet": 339,
+    "line_template": 27.5,
+    "line_drawn": 20,
+    "rim_keyed": 0.896,
+    "canvas_edge_px": 0,
+    "size": [
+     268,
+     302
+    ],
+    "feet_x": 134.0,
+    "mid_x": 147.0
+   },
+   "cry": {
+    "box": [
+     974,
+     8,
+     1244,
+     354
+    ],
+    "top": 4,
+    "feet": 339,
+    "line_template": 27.5,
+    "line_drawn": 19,
+    "rim_keyed": 0.883,
+    "canvas_edge_px": 0,
+    "head_vs_line": -15.0,
+    "size": [
+     260,
+     336
+    ],
+    "feet_x": 213.0,
+    "mid_x": 137.0
+   },
+   "kneel": {
+    "box": [
+     13,
+     366,
+     298,
+     689
+    ],
+    "top": 73,
+    "feet": 316,
+    "line_template": 25.3,
+    "line_drawn": 23,
+    "rim_keyed": 0.87,
+    "canvas_edge_px": 0,
+    "size": [
+     279,
+     244
+    ],
+    "feet_x": 198.0,
+    "mid_x": 155.0,
+    "vs_idle": {
+     "top": 67,
+     "feet_x": 62.0,
+     "mid_x": 17.0,
+     "height_share": 0.73
+    }
+   },
+   "windup": {
+    "box": [
+     333,
+     366,
+     624,
+     689
+    ],
+    "top": 27,
+    "feet": 316,
+    "line_template": 25.3,
+    "line_drawn": 23,
+    "rim_keyed": 0.876,
+    "canvas_edge_px": 0,
+    "head_vs_line": 4.0,
+    "size": [
+     284,
+     290
+    ],
+    "feet_x": 144.0,
+    "mid_x": 149.0
+   },
+   "attack": {
+    "box": [
+     653,
+     366,
+     1255,
+     689
+    ],
+    "top": 19,
+    "feet": 316,
+    "line_template": 25.3,
+    "line_drawn": null,
+    "rim_keyed": 0.941,
+    "canvas_edge_px": 101,
+    "size": [
+     596,
+     298
+    ],
+    "feet_x": 78.0,
+    "mid_x": 264.0
+   },
+   "corpse": {
+    "box": [
+     10,
+     701,
+     314,
+     1007
+    ],
+    "top": 133,
+    "feet": 299,
+    "line_template": 23.6,
+    "line_drawn": 22,
+    "rim_keyed": 0.711,
+    "canvas_edge_px": 0,
+    "size": [
+     298,
+     167
+    ],
+    "feet_x": 159.0,
+    "mid_x": 151.0
+   },
+   "cast-windup": {
+    "box": [
+     327,
+     701,
+     625,
+     1007
+    ],
+    "top": 42,
+    "feet": 296,
+    "line_template": 23.6,
+    "line_drawn": 22,
+    "rim_keyed": 0.881,
+    "canvas_edge_px": 0,
+    "head_vs_line": 20.0,
+    "size": [
+     292,
+     255
+    ],
+    "feet_x": 56.0,
+    "mid_x": 162.0
+   },
+   "cast": {
+    "box": [
+     652,
+     701,
+     1254,
+     1007
+    ],
+    "top": 18,
+    "feet": 299,
+    "line_template": 23.6,
+    "line_drawn": null,
+    "rim_keyed": 0.932,
+    "canvas_edge_px": 80,
+    "size": [
+     596,
+     282
+    ],
+    "feet_x": 82.0,
+    "mid_x": 279.0
+   }
+  },
+  "notes": [
+   "attack touches the canvas edge (101 px)",
+   "cast touches the canvas edge (80 px)"
+  ]
+ },
+ "spirits-10": {
+  "type": "Spirits",
+  "cm": 100,
+  "layout": "E-0393",
+  "rows": 3,
+  "boxes": 10,
+  "line_cm": 100,
+  "scale": 1.0,
+  "frames": {
+   "idle": {
+    "box": [
+     7,
+     50,
+     314,
+     333
+    ],
+    "top": 62,
+    "feet": 276,
+    "line_template": 145.9,
+    "line_drawn": 124,
+    "rim_keyed": 0.944,
+    "canvas_edge_px": 0,
+    "head_vs_line": -62.0,
+    "size": [
+     279,
+     215
+    ],
+    "feet_x": 131.0,
+    "mid_x": 140.0
+   },
+   "idle-b": {
+    "box": [
+     326,
+     50,
+     634,
+     333
+    ],
+    "top": 60,
+    "feet": 276,
+    "line_template": 145.9,
+    "line_drawn": 124,
+    "rim_keyed": 0.95,
+    "canvas_edge_px": 0,
+    "head_vs_line": -64.0,
+    "size": [
+     279,
+     217
+    ],
+    "feet_x": 151.0,
+    "mid_x": 149.0
+   },
+   "hurt": {
+    "box": [
+     646,
+     50,
+     953,
+     333
+    ],
+    "top": 40,
+    "feet": 276,
+    "line_template": 145.9,
+    "line_drawn": 123,
+    "rim_keyed": 0.904,
+    "canvas_edge_px": 0,
+    "size": [
+     279,
+     237
+    ],
+    "feet_x": 175.0,
+    "mid_x": 123.0
+   },
+   "cry": {
+    "box": [
+     966,
+     50,
+     1273,
+     333
+    ],
+    "top": 58,
+    "feet": 276,
+    "line_template": 145.9,
+    "line_drawn": 124,
+    "rim_keyed": 0.945,
+    "canvas_edge_px": 0,
+    "head_vs_line": -66.0,
+    "size": [
+     284,
+     219
+    ],
+    "feet_x": 126.0,
+    "mid_x": 152.0
+   },
+   "kneel": {
+    "box": [
+     14,
+     375,
+     314,
+     671
+    ],
+    "top": 146,
+    "feet": 287,
+    "line_template": 152.9,
+    "line_drawn": 141,
+    "rim_keyed": 0.806,
+    "canvas_edge_px": 0,
+    "size": [
+     282,
+     142
+    ],
+    "feet_x": 146.0,
+    "mid_x": 151.0,
+    "vs_idle": {
+     "top": 84,
+     "feet_x": 15.0,
+     "mid_x": 11.0,
+     "height_share": 0.66
+    }
+   },
+   "windup": {
+    "box": [
+     326,
+     375,
+     631,
+     671
+    ],
+    "top": 58,
+    "feet": 276,
+    "line_template": 152.9,
+    "line_drawn": 141,
+    "rim_keyed": 0.984,
+    "canvas_edge_px": 0,
+    "head_vs_line": -83.0,
+    "size": [
+     270,
+     219
+    ],
+    "feet_x": 121.0,
+    "mid_x": 135.0
+   },
+   "attack": {
+    "box": [
+     652,
+     375,
+     1262,
+     671
+    ],
+    "top": 58,
+    "feet": 271,
+    "line_template": 152.9,
+    "line_drawn": null,
+    "rim_keyed": 0.991,
+    "canvas_edge_px": 0,
+    "size": [
+     604,
+     214
+    ],
+    "feet_x": 180.0,
+    "mid_x": 227.0
+   },
+   "corpse": {
+    "box": [
+     10,
+     715,
+     314,
+     1015
+    ],
+    "top": 155,
+    "feet": 285,
+    "line_template": 155.0,
+    "line_drawn": 140,
+    "rim_keyed": 0.883,
+    "canvas_edge_px": 0,
+    "size": [
+     285,
+     131
+    ],
+    "feet_x": 144.0,
+    "mid_x": 151.0
+   },
+   "cast-windup": {
+    "box": [
+     326,
+     715,
+     633,
+     1015
+    ],
+    "top": 42,
+    "feet": 267,
+    "line_template": 155.0,
+    "line_drawn": 139,
+    "rim_keyed": 0.986,
+    "canvas_edge_px": 0,
+    "head_vs_line": -97.0,
+    "size": [
+     270,
+     226
+    ],
+    "feet_x": 136.5,
+    "mid_x": 152.0
+   },
+   "cast": {
+    "box": [
+     650,
+     715,
+     1242,
+     1015
+    ],
+    "top": 54,
+    "feet": 267,
+    "line_template": 155.0,
+    "line_drawn": null,
+    "rim_keyed": 1.0,
+    "canvas_edge_px": 0,
+    "size": [
+     547,
+     214
+    ],
+    "feet_x": 131.0,
+    "mid_x": 179.0
+   }
+  },
+  "notes": []
+ },
+ "vampires-7": {
+  "type": "Vampires",
+  "cm": 210,
+  "layout": "E-0393",
+  "rows": 3,
+  "boxes": 10,
+  "line_cm": 200,
+  "scale": 1.05,
+  "frames": {
+   "idle": {
+    "box": [
+     22,
+     7,
+     304,
+     332
+    ],
+    "top": 18,
+    "feet": 318,
+    "line_template": 25.5,
+    "line_drawn": 19,
+    "rim_keyed": 0.905,
+    "canvas_edge_px": 0,
+    "head_vs_line": -1.0,
+    "size": [
+     230,
+     301
+    ],
+    "feet_x": 164.0,
+    "mid_x": 119.0
+   },
+   "idle-b": {
+    "box": [
+     334,
+     7,
+     623,
+     332
+    ],
+    "top": 16,
+    "feet": 318,
+    "line_template": 25.5,
+    "line_drawn": 20,
+    "rim_keyed": 0.909,
+    "canvas_edge_px": 0,
+    "head_vs_line": -4.0,
+    "size": [
+     230,
+     303
+    ],
+    "feet_x": 169.0,
+    "mid_x": 129.0
+   },
+   "hurt": {
+    "box": [
+     655,
+     7,
+     947,
+     332
+    ],
+    "top": 19,
+    "feet": 318,
+    "line_template": 25.5,
+    "line_drawn": 20,
+    "rim_keyed": 0.916,
+    "canvas_edge_px": 0,
+    "size": [
+     224,
+     300
+    ],
+    "feet_x": 101.0,
+    "mid_x": 137.0
+   },
+   "cry": {
+    "box": [
+     973,
+     7,
+     1253,
+     332
+    ],
+    "top": 15,
+    "feet": 318,
+    "line_template": 25.5,
+    "line_drawn": 19,
+    "rim_keyed": 0.903,
+    "canvas_edge_px": 0,
+    "head_vs_line": -4.0,
+    "size": [
+     228,
+     304
+    ],
+    "feet_x": 175.0,
+    "mid_x": 129.0
+   },
+   "kneel": {
+    "box": [
+     18,
+     344,
+     303,
+     670
+    ],
+    "top": 77,
+    "feet": 319,
+    "line_template": 25.5,
+    "line_drawn": 23,
+    "rim_keyed": 0.788,
+    "canvas_edge_px": 0,
+    "size": [
+     242,
+     243
+    ],
+    "feet_x": 125.0,
+    "mid_x": 143.0,
+    "vs_idle": {
+     "top": 59,
+     "feet_x": -39.0,
+     "mid_x": 24.0,
+     "height_share": 0.81
+    }
+   },
+   "windup": {
+    "box": [
+     330,
+     344,
+     625,
+     670
+    ],
+    "top": 17,
+    "feet": 319,
+    "line_template": 25.5,
+    "line_drawn": 21,
+    "rim_keyed": 0.941,
+    "canvas_edge_px": 0,
+    "head_vs_line": -4.0,
+    "size": [
+     253,
+     303
+    ],
+    "feet_x": 222.0,
+    "mid_x": 139.0
+   },
+   "attack": {
+    "box": [
+     649,
+     344,
+     1252,
+     670
+    ],
+    "top": 21,
+    "feet": 319,
+    "line_template": 25.5,
+    "line_drawn": null,
+    "rim_keyed": 0.946,
+    "canvas_edge_px": 0,
+    "size": [
+     578,
+     299
+    ],
+    "feet_x": 282.0,
+    "mid_x": 201.0
+   },
+   "corpse": {
+    "box": [
+     8,
+     683,
+     313,
+     1016
+    ],
+    "top": 201,
+    "feet": 322,
+    "line_template": 26.2,
+    "line_drawn": 22,
+    "rim_keyed": 0.832,
+    "canvas_edge_px": 0,
+    "size": [
+     298,
+     122
+    ],
+    "feet_x": 236.0,
+    "mid_x": 141.0
+   },
+   "cast-windup": {
+    "box": [
+     329,
+     683,
+     627,
+     1016
+    ],
+    "top": 16,
+    "feet": 324,
+    "line_template": 26.2,
+    "line_drawn": 21,
+    "rim_keyed": 0.928,
+    "canvas_edge_px": 0,
+    "head_vs_line": -5.0,
+    "size": [
+     235,
+     309
+    ],
+    "feet_x": 186.0,
+    "mid_x": 137.0
+   },
+   "cast": {
+    "box": [
+     656,
+     683,
+     1251,
+     1016
+    ],
+    "top": 16,
+    "feet": 325,
+    "line_template": 26.2,
+    "line_drawn": null,
+    "rim_keyed": 0.947,
+    "canvas_edge_px": 0,
+    "size": [
+     559,
+     310
+    ],
+    "feet_x": 277.0,
+    "mid_x": 175.0
+   }
+  },
+  "notes": []
+ }
+}

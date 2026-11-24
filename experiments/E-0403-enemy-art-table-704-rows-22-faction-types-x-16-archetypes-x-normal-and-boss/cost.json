@@ -1,0 +1,122 @@
+[
+ {
+  "at": "2026-11-24T18:30:10.497Z",
+  "run": "sample",
+  "tag": "eldritch-23-splash",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 542,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 542
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 981
+  },
+  "cost": 0.01588
+ },
+ {
+  "at": "2026-11-24T18:30:10.975Z",
+  "run": "sample",
+  "tag": "vampires-7-splash",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 599,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 599
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1038
+  },
+  "cost": 0.01616
+ },
+ {
+  "at": "2026-11-24T18:30:43.444Z",
+  "run": "sample",
+  "tag": "spirits-10-sheet",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2805,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1461
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3183
+  },
+  "cost": 0.0294
+ },
+ {
+  "at": "2026-11-24T18:30:43.968Z",
+  "run": "sample",
+  "tag": "vampires-7-sheet",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 4124,
+   "input_tokens_details": {
+    "image_tokens": 2368,
+    "text_tokens": 1756
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4502
+  },
+  "cost": 0.03906
+ },
+ {
+  "at": "2026-11-24T18:30:44.900Z",
+  "run": "sample",
+  "tag": "eldritch-23-sheet",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 3919,
+   "input_tokens_details": {
+    "image_tokens": 2368,
+    "text_tokens": 1551
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4297
+  },
+  "cost": 0.03804
+ },
+ {
+  "at": "2026-11-24T18:30:44.984Z",
+  "run": "sample",
+  "tag": "demons-2-sheet",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 3048,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1704
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3426
+  },
+  "cost": 0.03061
+ }
+]

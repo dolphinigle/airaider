@@ -26,10 +26,10 @@ export function splashPrompt(sp) {
 const CLEAN = [
   'Every held weapon, tool, focus or shield is drawn whole in every box, in a clear silhouette, never cut off by the box or hidden behind the body.',
   'The move reads in the pose: the wind-up drawn pulled back and loaded, the attack at full extension past the end of its swing, the cast with the casting hand, mouth or focus thrust forward and clear of the body.',
-  'No effects are painted at all: no motion arcs or trails, no fire, glows, rings, waves, bursts, spit, spells or breath streams (the game draws every effect); a thrown weapon or rock is drawn only where the pose says, just leaving the hand.',
+  'No effects are painted at all: no motion arcs or trails, no fire, glows, rings, waves, bursts, spit, spells or breath streams around the figure (the game draws every effect); the figure\'s own eyes and markings keep the colours the subject names; a thrown weapon or rock is drawn only where the pose says, just leaving the hand.',
   'Gear the subject names is drawn where it says it is worn; nothing else is added.',
 ];
-const DEAD = 'clearly dead, never asleep or resting: lying flat on the ground, the limbs limp and splayed, the eyes blank, the whole body inside its narrow box';
+const DEAD = 'clearly dead, never asleep or resting: a limp heap where the figure stood, no wider than the figure standing, the limbs slack, the eyes blank, the whole body inside its narrow box';
 const DEAD_BLOB = 'clearly dead, never asleep or resting: collapsed flat and still, the eyes blank, the whole body inside its narrow box';
 // A creature with no clothes or limbs (a slime) takes the monster's lines where the people lines name garments, a chest or hero proportions.
 const MONSTER_HURT = 'a mark only where the blow lands (a crack, a dent, scuffed fur or scales, a few chips or drops flying), the body whole';
@@ -45,6 +45,8 @@ const MONSTER93 = 'A cool, fearsome monster drawn with clean, appealing shapes, 
 export function sheetPrompt(sp, { splash = false } = {}) {
   const s = { ...sp, clothes: sp.clothes ? E206.noBulge(sp.clothes) : sp.clothes };
   let t = E93.sheetPrompt(s)
+    .replace('Every layer the outfit names is drawn in full and opaque', 'Every layer the outfit names is drawn in full and opaque, torn only in the damaged box')
+    .replace('scuffed fur or scales', sp.people ? 'scuffed fur or scales' : 'a scuff in its own skin, shell, bark or scales')
     .replace('the reach, projectile or spell fills the right half', 'the reach fills the right half')
     .replace(' and an effect is drawn short, a burst just leaving the hand or weapon.', '.')
     .replace('the figures, their gear and small effects.', 'the figures and their gear.')
