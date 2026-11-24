@@ -13,7 +13,7 @@ import { FX, clamp, easeIO, elementOf, lerp, rnd, type WorkMaterial } from './fx
 import { Particles } from './particle-system';
 import { QUALITY, type Quality, type QualitySpec } from './quality';
 import { CurioOnStage, FOOT, H, Land, UNIT_H, W, Weather, breathShows, cleanSources, coverLight, drawSky, lightAt, loadImage, loadJson, sunAt, weatherLook, type CurioArt, type RoomArt } from './room';
-import { AMB, WX, stepSound, type SoundCue, type SoundHook, type SoundName } from './sound';
+import { ambOf, wxOf, stepSound, type SoundCue, type SoundHook, type SoundName } from './sound';
 
 /** E-0399's world scale: px per cm in world px (a 180 cm unit is 153 world px tall); the stage maps world px onto the room's px by Z. */
 const PXCM = 0.85, Z = UNIT_H / (180 * PXCM), WW = W / Z, GY = FOOT / Z;
@@ -65,7 +65,7 @@ export class Stage implements BeatHost {
     this.cv = canvas; this.ctx = canvas.getContext('2d')!;
     this.quality = o.quality ?? 'medium'; this.q = QUALITY[this.quality];
     this.fx = new FX(this); this.onSound = o.onSound ?? null; this.onCueFn = o.onCue ?? null; this.base = o.assetBase ?? ''; this.hud = o.hud ?? true;
-    this.wx.onThunder = () => this.sound('wx-storm');
+    this.wx.onThunder = () => this.sound('thunder');
     if (typeof ResizeObserver !== 'undefined') { this.ro = new ResizeObserver(() => this.resize()); this.ro.observe(canvas); }
     this.resize();
     this.raf = requestAnimationFrame(this.frame);
@@ -274,12 +274,12 @@ export class Stage implements BeatHost {
   }
 
   // ------------------------------------------------------------------ sound and cues
-  sound(name: SoundName, volume?: number): void { this.onSound?.({ name, kind: 'once', ...(volume !== undefined ? { volume } : {}), ...(this.cover === 'indoor' && name.startsWith('wx-') ? { muffled: true } : {}) }); }
+  sound(name: SoundName, volume?: number): void { this.onSound?.({ name, kind: 'once', ...(volume !== undefined ? { volume } : {}), ...(this.cover === 'indoor' && (name === 'thunder' || name.startsWith('wx:')) ? { muffled: true } : {}) }); }
   cue(name: string, data: any): void { this.onCueFn?.(name, data); }
   private syncLoops(): void { // the ambience by place and the weather layer over it, muffled indoors
     const want = new Map<string, SoundCue>(), muffled = this.cover === 'indoor';
-    const amb = this.loc ? AMB[this.loc.type] : undefined; if (amb) want.set(amb, { name: amb, kind: 'loop-start' });
-    const wx = WX[this.weather]; if (wx) want.set(wx, { name: wx, kind: 'loop-start', muffled });
+    const amb = this.loc ? ambOf(this.loc.dir) : undefined; if (amb) want.set(amb, { name: amb, kind: 'loop-start' });
+    const wx = wxOf(this.weather); if (wx) want.set(wx, { name: wx, kind: 'loop-start', muffled });
     for (const [k, c] of this.loops) { const w = want.get(k); if (!w || w.muffled !== c.muffled) { this.onSound?.({ ...c, kind: 'loop-stop' }); this.loops.delete(k); } }
     for (const [k, c] of want) if (!this.loops.has(k)) { this.loops.set(k, c); this.onSound?.(c); }
     for (const a of this.actors.values()) a.st.breath = breathShows(this.weather, this.cover);
