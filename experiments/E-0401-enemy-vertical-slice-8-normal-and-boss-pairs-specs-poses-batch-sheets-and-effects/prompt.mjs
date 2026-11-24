@@ -33,7 +33,7 @@ const DEAD = 'clearly dead, never asleep or resting: lying flat on the ground, t
 const DEAD_BLOB = 'clearly dead, never asleep or resting: collapsed flat and still, the eyes blank, the whole body inside its narrow box';
 // A creature with no clothes or limbs (a slime) takes the monster's lines where the people lines name garments, a chest or hero proportions.
 const MONSTER_HURT = 'a mark only where the blow lands (a crack, a dent, scuffed fur or scales, a few chips or drops flying), the body whole';
-const blob = sp => !sp.people || sp.jelly;
+const blob = sp => sp.jelly || (!sp.people && sp.type === 'Slimes'); // a jelly body: a slime (point 283: a dragon is not one)
 const SPLASH_REF = 'The second input image is this enemy\'s splash art (the large panel) and four face portraits (the column on the right): draw the sprites as exactly this character, with the same face, hair, skin, outfit, colors and gear. The third input image shows four of the game\'s hero sprites, a style reference only';
 // Point 275: a boss splash is now one image (no faces column); its sheet takes it as the second input image.
 const SPLASH_SOLO_REF = sp => `The second input image is this enemy's splash art: draw the sprites as exactly this ${sp.people ? 'character, with the same face, hair, skin, outfit, colors and gear' : 'creature, with the same shape, features, colors and markings'}. The third input image shows four of the game's hero sprites, a style reference only`;

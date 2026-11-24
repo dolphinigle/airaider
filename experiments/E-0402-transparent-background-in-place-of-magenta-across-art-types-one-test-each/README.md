@@ -32,6 +32,8 @@ E-0401 found that asked to keep a flat magenta key, the model sometimes repaints
 
 Cost $0.073 (`cost.json`). Claude looked at one checkerboard contact sheet of the four. Shown: https://claude.ai/artifact/A67nG82w1tVDvCW4AtbLqE
 
+**Semi-transparency (the designer: "does it also support transparency? eg semi transparent?"):** `semi.mjs`, four see-through props in a 2 x 2 sheet (low, $0.006). Share of each subject's pixels with alpha 10-245: a ghost 79% (median alpha 200), smoke 50% (fading at the edges), a glass bottle 34% (the glass), a jelly slime 3% (drawn nearly opaque). In the merc tests, 4-7% of the image is partial alpha more than 3 px inside the figure (hair strands, fur tips, the glow). So partial alpha is real, where the subject reads as see-through.
+
 ## Verdict
 
 Every type works: the transparent background is the global rule (AGENTS.md, D-1103 point 282; findings.md). The cutters flatten a transparent sheet onto magenta on load (`v5/scripts/cut-unit-sheets.py` `load_rgb`, used by the merc and foe cutters); E-0379's `cut.py` and E-0398's sky fill take the alpha when those types are next drawn.

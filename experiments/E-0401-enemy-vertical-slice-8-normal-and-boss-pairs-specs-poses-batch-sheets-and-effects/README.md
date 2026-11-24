@@ -67,6 +67,8 @@ Running. Submitted 2026-11-24 as run `s1`: the 8 boss splashes (batch `splash-s1
 - **The dragon:** E-0393's red drake as a normal foe (`specs.json` dr-drake: a cool, stunning look, its own powerful proportions, the painted fire taken out of its poses) in place of the rose bud; cut cleanly, its attack and cast reaching the frame edge.
 - Diagnosis cost, all direct: about $1.45 in this round and the last.
 
+**The dragon boss (D-1103 point 283):** the designer asked for a dragon boss with splash art; the slice had only the red drake as a normal foe. `specs.json` dr-elder, the elder flame dragon (Dragons, Area Damage Wizard, boss, 420 cm; a majestic, terrifying look), the drake's boss: its splash (`demo-splash.mjs`, now drawn on the API's real transparency, $0.013; the spread wings reach the image edge) and its sheet from the splash (transparent, $0.042), and the drake's sheet drawn again ($0.030) because E-0401's jelly-body test (`blob`: every non-person) had given it the slime lines ("head to base", "a splash of jelly"); `blob` is now a slime's alone. Both cut cleanly (`raw/clear`, `sample/frames-clear`; the attack and cast reach the frame edge). Gallery version 8.
+
 ## Verdict
 
 ## Next

@@ -38,6 +38,7 @@ const SAMPLE = {
   'gs-bruiser': {}, 'gs-bomber': {}, 'iq-shield': {}, 'sl-bud': { spec: BUD },
   // Point 281: a dragon in place of a slime (E-0393's red drake as a normal foe, its painted fire taken out of the poses; specs.json dr-drake).
   'dr-drake': {},
+  'dr-elder': { splash: 'dr-elder' }, // point 283: the dragon boss, its sheet from its splash
 };
 const spec = id => { const sp = { ...(DEMO[id] ? specOf(id) : SPECS[id]), enemyFace: true, ...(SAMPLE[id].spec ?? {}) }; return { ...sp, personality: sp.personality.split(';')[0] }; };
 const prompt0 = id => sheetPrompt(spec(id), { splash: SAMPLE[id].splash ? 'solo' : false });

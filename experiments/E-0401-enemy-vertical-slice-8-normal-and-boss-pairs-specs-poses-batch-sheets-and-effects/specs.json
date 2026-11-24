@@ -557,5 +557,36 @@
   },
   "look": "A cool, stunning creature design: a majestic, dangerous dragon with a strong clear silhouette and convincing weight and anatomy, drawn as seriously as a raid boss; no gore.",
   "spriteShape": "the creature's own powerful proportions, the same shape and build as described, with a strong, dangerous silhouette;"
+ },
+ "dr-elder": {
+  "type": "Dragons",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "Elder flame dragon",
+  "people": false,
+  "height_cm": 420,
+  "body": "a colossal crimson elder dragon standing upright on its powerful hind legs, a massive armoured scaled body, huge wings with tattered edges, a long spiked tail, great clawed forelegs",
+  "face": "a long horned dragon head crowned with swept-back horns, a jaw of long fangs, molten gold eyes with slit pupils",
+  "personality": "ancient, proud, merciless",
+  "details": "gold coins and broken armour stuck among the scales of its belly, glowing cracks like embers between its chest scales",
+  "gear": "its own claws, jaws and fire breath",
+  "colors": [
+   "crimson",
+   "black",
+   "molten gold"
+  ],
+  "look": "A majestic, terrifying creature design: an ancient dragon of immense power with a strong clear silhouette and convincing weight and anatomy, drawn as seriously as a raid boss; no gore.",
+  "spriteShape": "the creature's own powerful proportions, the same shape and build as described, with a strong, dangerous silhouette;",
+  "poses": {
+   "idle": "standing upright on its hind legs, feet apart, the tail curled on the ground, the wings half folded, the clawed forelegs before its chest, the head high and facing right",
+   "hurt": "on its hind legs, recoiling, wings half open, the head jerked back, a few scales flying, the tail on the ground",
+   "cry": "upright on its hind legs, feet planted, the wings flared up behind it, the head thrown back in a roar, the jaws wide",
+   "kneel": "sagged down on its haunches, one clawed foreleg braced on the ground, the wings drooping, the head low and facing right, glaring",
+   "windup": "on its hind legs, feet planted, wings folded, the right clawed foreleg drawn back beside its head, jaws open",
+   "attack": "lunging right on its hind legs, wings folded, the right clawed foreleg swiping out at full reach, jaws snapping",
+   "corpse": "collapsed dead in a low twisted heap, the neck limp over its body, the head on the ground with the eyes blank, the wings crumpled, the tail slack",
+   "castWindup": "on its hind legs, wings folded tight, the head and neck drawn back upright, the chest swelling, the jaws shut",
+   "cast": "on its hind legs, the neck thrust forward to the right, the jaws wide open toward the enemy, breathing out"
+  }
  }
 }

@@ -1164,5 +1164,65 @@
    "total_tokens": 4982
   },
   "cost": 0.043
+ },
+ {
+  "at": "2026-11-24T14:04:19.386Z",
+  "run": "demo",
+  "tag": "dr-elder",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 530,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 530
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 873
+  },
+  "cost": 0.01294
+ },
+ {
+  "at": "2026-11-24T14:05:00.349Z",
+  "run": "sample",
+  "tag": "dr-drake",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2835,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1491
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3213
+  },
+  "cost": 0.02955
+ },
+ {
+  "at": "2026-11-24T14:05:05.157Z",
+  "run": "sample",
+  "tag": "dr-elder",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 4416,
+   "input_tokens_details": {
+    "image_tokens": 2880,
+    "text_tokens": 1536
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4794
+  },
+  "cost": 0.04206
  }
 ]
