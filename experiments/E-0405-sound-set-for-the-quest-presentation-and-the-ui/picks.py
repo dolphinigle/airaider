@@ -3,13 +3,15 @@
 #   source: a path under /home/irvan/airaider-assets/sound/ ; K* = Kenney packs, S/ = sonniss-gdc2026
 #   kind: 'one' (mono one-shot, -16 LUFS, trimmed of silence) or 'amb' (stereo loop, -24 LUFS, crossfaded)
 #   opts: start/dur (s) = the window taken first; cap (s) = max length with a fade-out; seg='first' = the first take of a multi-take file;
-#         len (s) = the loop length for 'amb'; tile = repeat a short source loop before looping
+#         len (s) = the loop length for 'amb'; tile = repeat a short source loop before looping;
+#         at_peak (s) = start this long before the loudest moment (a thunder crack late in a long file); cand = a round-2 candidate (A/B/C)
 #   vary: (pitch lo, hi, volume lo, hi); the volume is the mix level, since every one-shot is normalized alike
 KI = 'kenney-impact-sounds/Audio/'
 KF = 'kenney-interface-sounds/Audio/'
 KR = 'kenney-rpg-audio/Audio/'
 KU = 'kenney-ui-audio/Audio/'
 S = 'sonniss-gdc2026/'
+X = 'sonniss-extra/'  # round 2: single files from the Sonniss GDC bundles 2015-2024 (fetch.py), <year>/<pack>/<file>
 
 HIT = (0.92, 1.08, 0.8, 1.0)
 SOFT = (0.95, 1.05, 0.6, 0.8)
@@ -33,7 +35,7 @@ PICKS = [
   ('fight', 'hit-small', 'tier layer under the material: a small hit (under a fifth of HP)', KI + 'impactSoft_medium_000.ogg', 'one', {}, SOFT),
   ('fight', 'hit-medium', 'tier layer under the material: a medium hit', S + 'Epic Stock Media - Anime Game/FGHTImpt_Combat Punch Impact Light Hit Delay Crunchy Vintage Quick Smack 05_ESM_AG.wav', 'one', {}, HIT),
   ('fight', 'hit-big', 'tier layer under the material: a big hit (half the HP or more)', S + '344 Audio - Cinematic Fight Vol. 1/FGHTImpt_4 x Punch, Body 02_344 Audio_Cinematic Fight Vol 1.wav', 'one', {'seg': 'first'}, HIT),
-  ('fight', 'crit', 'a critical hit, over the material hit', S + 'David Dumais Audio - Melee Weapons Sound Effects Pack 2/METLImpt_METAL SWING HIT Weapon Swing To Metallic Body Impact And Resonant Tail 01_DDUMAIS_MWP2.wav', 'one', {}, (0.95, 1.05, 0.9, 1.0)),
+  ('fight', 'crit', 'a critical hit, over the material hit (D-1103 point 294: the hit-medium take)', S + 'Epic Stock Media - Anime Game/FGHTImpt_Combat Punch Impact Light Hit Delay Crunchy Vintage Quick Smack 05_ESM_AG.wav', 'one', {}, (0.95, 1.05, 0.9, 1.0)),
   ('fight', 'miss', 'an attack whiffs past (miss or dodge)', S + 'Cinematic Sound Design - Ultra Transitions & Impacts/Woosh Sweep Slide Infographics Basic.wav', 'one', {}, (0.9, 1.1, 0.6, 0.75)),
   ('fight', 'swing-light', 'the wind-up of a light melee attack (dagger, sword, claw)', KR + 'knifeSlice.ogg', 'one', {}, (0.9, 1.1, 0.5, 0.65)),
   ('fight', 'swing-light', 'the wind-up of a light melee attack (dagger, sword, claw)', KR + 'knifeSlice2.ogg', 'one', {}, (0.9, 1.1, 0.5, 0.65)),
@@ -42,14 +44,17 @@ PICKS = [
   ('fight', 'shot-bow', 'a bow or crossbow shot (the string snap)', S + 'David Dumais Audio - Melee Weapons Sound Effects Pack 2/WEAPWhip_WHIP Snap Crack 05_DDUMAIS_MWP2.wav', 'one', {'cap': 0.6}, (1.0, 1.15, 0.45, 0.6)),
   ('fight', 'shot-gun', 'a gun shot (pistol, musket)', S + 'InMotionAudio - Christmas Cracker/OBJMisc_CrackerPull_WithBang_Effected_03_InMotionAudio_ChristmasCracker.wav', 'one', {}, (0.75, 0.9, 0.85, 1.0)),
   ('fight', 'throw', 'a thrown object (rock, knife, flask) flies', S + 'Cinematic Sound Design - Colossal Impacts/Woosh Debris.wav', 'one', {'cap': 1.2}, (0.95, 1.1, 0.6, 0.75)),
-  ('fight', 'bomb', 'a bomb or blast bursts', S + 'Federico Soler - Effective Trailer Booms Vol. 2/EffectiveTrailer_Booms_Vol2_214.wav', 'one', {'cap': 2.5}, (0.9, 1.05, 0.85, 1.0)),
+  ('fight', 'bomb', 'a bomb or blast bursts (short)', X + '2017/Gamemaster Audio -  Explosion Sound Pack/explosion_large_no_tail_03.wav', 'one', {'cap': 1.2, 'cand': 'A'}, (0.9, 1.05, 0.85, 1.0)),
+  ('fight', 'bomb', 'a bomb or blast bursts (short)', X + '2020/David Dumais Audio - Magic Sound FX Pack 1/Magic_Explosion_Short19.wav', 'one', {'cap': 1.2, 'cand': 'B'}, (0.9, 1.05, 0.85, 1.0)),
+  ('fight', 'bomb', 'a bomb or blast bursts (short)', X + '2018/Olivier Girardot - Guns & Explosions/Explosion 8.wav', 'one', {'cap': 1.2, 'cand': 'C'}, (0.9, 1.05, 0.85, 1.0)),
   ('fight', 'cast-physical', 'a Physical skill or special move goes off', S + 'Epic Stock Media - Tower Defense Game/DSGNStngr_Action Deploy Units Sword Slice Special Move Layered Swish 04_ESM_TDG.wav', 'one', {'cap': 1.8}, CAST),
   ('fight', 'cast-fire', 'a Fire spell goes off', S + 'Epic Stock Media - Elemental Mutation Whooshes and Impacts/FIREWhsh_Whoosh Fire Deep Growl Monster Saturated Crisp 03_ESM_EMWI.wav', 'one', {'cap': 2.0}, CAST),
   ('fight', 'cast-frost', 'a Frost spell goes off', S + 'Epic Stock Media - Tower Defense Game/ICEBrk_Skill Freeze Whoosh Break Impact Layered Movement Shatter 03_ESM_TDG.wav', 'one', {'cap': 2.0}, CAST),
-  ('fight', 'cast-storm', 'a Storm (lightning) spell goes off', S + 'InMotionAudio - Arc/ELECArc_ArcDesign15_InMotionAudio_Arc.wav', 'one', {}, CAST),
+  ('fight', 'cast-storm', 'a Storm spell goes off (a lightning strike and its thunder)', X + '2018/Soundrangers – Thunder/thunder_strike_03.wav', 'one', {'at_peak': 0.25, 'cap': 1.8, 'cand': 'A'}, CAST),
+  ('fight', 'cast-storm', 'a Storm spell goes off (a lightning strike and its thunder)', X + '2015/Soundopolis - Natures Fury_Thunder/Thunder_Crack_Fienup_016.wav', 'one', {'at_peak': 0.25, 'cap': 1.8, 'cand': 'B'}, CAST),
+  ('fight', 'cast-storm', 'a Storm spell goes off (a lightning strike and its thunder)', X + '2019/InspectorJ - 44.1 General Library/Thunder_Very-Close_Rain_08.wav', 'one', {'at_peak': 0.25, 'cap': 1.8, 'cand': 'C'}, CAST),
   ('fight', 'cast-dark', 'a Dark spell goes off (hex, curse, shadow)', S + 'Epic Stock Media - Anime Game/DSGNMisc_Misc Monster Tentacle Modulated Creature Shadow Abstract Swept Wobble Lfo 02_ESM_AG.wav', 'one', {}, CAST),
   ('fight', 'cast-spirit', 'a Spirit (holy) spell goes off', S + 'Epic Stock Media - Fantasy Game 2 - Sound Kit for Enchanted Realms/MAGAngl_Magic Light Spell Enchantment Potion Effect Tonal Bright 03_ESM_FG2.wav', 'one', {'cap': 2.5}, CAST),
-  ('fight', 'charge-up', 'a big skill or a boss move charges before it fires', S + 'InMotionAudio - Arc/ELECArc_ArcPowerUpDesign04_InMotionAudio_Arc.wav', 'one', {'cap': 2.2}, (0.95, 1.05, 0.6, 0.75)),
   ('fight', 'heal', 'a unit is healed', S + 'Cinematic Sound Design - User Interface/Button Arp Twinkle.wav', 'one', {}, (0.97, 1.03, 0.55, 0.7)),
   ('fight', 'ward', 'a ward or shield goes up on a unit', KI + 'impactBell_heavy_000.ogg', 'one', {}, (0.95, 1.05, 0.5, 0.65)),
   ('fight', 'buff', 'a buff lands (strengthened, hastened)', S + 'CB_Sounddesign - Applicable Sounds - Organic UI and Building Games SFX/UIMisc_Kalimba 3 Up_CB Sounddesign_APPlicable Sounds.wav', 'one', {}, (0.97, 1.03, 0.55, 0.7)),
@@ -62,28 +67,42 @@ PICKS = [
   ('fight', 'merc-downed', 'a merc falls at 0 HP (a low sting)', S + '344 Audio - Bass Drops & Downers Vol. 2/DSGNBass_Bass Drop & Downer Medium 15_344 Audio_Bass Drops & Downers Vol 2.wav', 'one', {'cap': 2.5}, STING),
   ('fight', 'boss-death', 'the boss dies', S + 'Epic Stock Media - Humanoid Creatures Vol 4 - Monstrous and Undead Creature Vocalization Sound Sets/CREAMnstr_Designed Sea Beast Creature Pain Intense Yell Long 04_ESM_HC4.wav', 'one', {}, STING),
   ('fight', 'cutin', 'the cut-in whoosh when a skill banner or close-up slides in', S + 'Cinematic Sound Design - Colossal Impacts/Transition Frantic Shaker Snap.wav', 'one', {}, (0.97, 1.03, 0.6, 0.75)),
-  ('fight', 'cry-man', "a man's battle cry (a merc's big attack)", S + "344 Audio - Anime Fight Voices Vol. 1/VOXMale_Male Adventurer, Active Yell 19_344 Audio_Anime Fight Voices.wav", 'one', {}, VOX),
-  ('fight', 'cry-man', "a man's battle cry (a merc's big attack)", S + "344 Audio - Anime Fight Voices Vol. 1/VOXMale_Warrior Opponent Attack, 'Ai yah' 2_344 Audio_Anime Fight Voices.wav", 'one', {}, VOX),
-  ('fight', 'cry-woman', "a woman's battle cry (a merc's big attack)", S + '344 Audio - Anime Fight Voices Vol. 2/VOXFem_Anime, Warrior Elf Princess Aggressive Yell_344 Audio_Anime Fight Voices Vol 2_14.wav', 'one', {}, VOX),
-  ('fight', 'cry-monster', "a monster's roar (a foe's big attack, an elite's entrance)", S + 'Epic Stock Media - Humanoid Creatures Vol 4 - Monstrous and Undead Creature Vocalization Sound Sets/CREAHmn_Designed Orc Male Attack Long Heavy Hit Charged Up 03_ESM_HC4.wav', 'one', {}, VOX),
-  ('fight', 'cry-monster', "a monster's roar (a foe's big attack, an elite's entrance)", S + 'Epic Stock Media - Halloween Game - Haunted House and Horror Audio Scare Kit/CREABeast_Creature Werewolf Growl Menacing Monstrous 06_ESM_HALG.wav', 'one', {'cap': 2.5}, VOX),
-  ('fight', 'cry-monster', "a monster's roar (insects, crawlers)", S + 'SoundBits - Vox Bestiae - Source Elements/CREAInsc_Insectoid Creature Tremble Attack Long 1_SNDBTS_VB-SE.wav', 'one', {}, VOX),
-  ('fight', 'boss-intro', 'the boss-intro stinger as the boss splash comes up', S + 'Jake Fielding - Cinematic Horn Braams/DSGNBram____Cinematic Horn Braam, Epic, Cinematic, Dark, Instrument, Huge-32.wav', 'one', {'cap': 8.0}, STING),
-  ('fight', 'boss-intro', 'the boss-intro roar, after the stinger (beast and dragon bosses)', S + '344 Audio - Dinosaurs Vol. 1/ANMLRept_T Rex_344 Audio_Dinosaurs.wav', 'one', {}, STING),
+  ('fight', 'cry-man', "a man's battle cry: a merc's big attack, and the start of a boss fight (the boss plays its battle-cry pose)", S + "344 Audio - Anime Fight Voices Vol. 1/VOXMale_Male Adventurer, Active Yell 19_344 Audio_Anime Fight Voices.wav", 'one', {}, VOX),
+  ('fight', 'cry-man', "a man's battle cry: a merc's big attack, and the start of a boss fight (the boss plays its battle-cry pose)", S + "344 Audio - Anime Fight Voices Vol. 1/VOXMale_Warrior Opponent Attack, 'Ai yah' 2_344 Audio_Anime Fight Voices.wav", 'one', {}, VOX),
+  ('fight', 'cry-man', "a man's battle cry: a merc's big attack, and the start of a boss fight (the boss plays its battle-cry pose)", X + '2020/344 Audio - Medieval Battle/Male Warrior 2 Scream, Battle, War, Cry, Fight, Shout 3.wav', 'one', {'cand': 'A'}, VOX),
+  ('fight', 'cry-man', "a man's battle cry: a merc's big attack, and the start of a boss fight (the boss plays its battle-cry pose)", X + '2017/Gamemaster Audio -  Human Vocalizations/voice_male_b_battle_shout_short_09.wav', 'one', {'cand': 'B'}, VOX),
+  ('fight', 'cry-man', "a man's battle cry: a merc's big attack, and the start of a boss fight (the boss plays its battle-cry pose)", X + '2019/Articulated Sounds - Fight Vocalizations/EMOTE David, Man, Anger Fight Grunt Special Power 03.wav', 'one', {'cand': 'C'}, VOX),
+  ('fight', 'cry-woman', "a woman's battle cry: a merc's big attack, and the start of a boss fight (the boss plays its battle-cry pose)", S + '344 Audio - Anime Fight Voices Vol. 2/VOXFem_Anime, Warrior Elf Princess Aggressive Yell_344 Audio_Anime Fight Voices Vol 2_14.wav', 'one', {}, VOX),
+  ('fight', 'cry-woman', "a woman's battle cry: a merc's big attack, and the start of a boss fight (the boss plays its battle-cry pose)", X + '2020/344 Audio - Medieval Battle/Female Warrior 3 Scream, Battle, War, Cry, Fight, Shout 3.wav', 'one', {'cand': 'A'}, VOX),
+  ('fight', 'cry-woman', "a woman's battle cry: a merc's big attack, and the start of a boss fight (the boss plays its battle-cry pose)", X + '2017/Gamemaster Audio -  Human Vocalizations/voice_female_a_attack_02.wav', 'one', {'cand': 'B'}, VOX),
+  ('fight', 'cry-woman', "a woman's battle cry: a merc's big attack, and the start of a boss fight (the boss plays its battle-cry pose)", X + '2018/Articulated Sounds - Universal Emotes/EMOTE Ashley, Woman, Anger Fight Grunt Big 02, Mic B.wav', 'one', {'cand': 'C'}, VOX),
+  ('fight', 'cry-monster', "a monster's roar: a foe's big attack, an elite's entrance, and the start of a boss fight (the boss plays its battle-cry pose)", S + 'Epic Stock Media - Humanoid Creatures Vol 4 - Monstrous and Undead Creature Vocalization Sound Sets/CREAHmn_Designed Orc Male Attack Long Heavy Hit Charged Up 03_ESM_HC4.wav', 'one', {}, VOX),
+  ('fight', 'cry-monster', "a monster's roar: a foe's big attack, an elite's entrance, and the start of a boss fight (the boss plays its battle-cry pose)", S + 'Epic Stock Media - Halloween Game - Haunted House and Horror Audio Scare Kit/CREABeast_Creature Werewolf Growl Menacing Monstrous 06_ESM_HALG.wav', 'one', {'cap': 2.5}, VOX),
+  ('fight', 'cry-monster', "a monster's roar (insects, crawlers): a foe's big attack, and the start of a boss fight (the boss plays its battle-cry pose)", S + 'SoundBits - Vox Bestiae - Source Elements/CREAInsc_Insectoid Creature Tremble Attack Long 1_SNDBTS_VB-SE.wav', 'one', {}, VOX),
   # ---------------------------------------------------------------- checks
   ('check', 'check-step', 'the checker steps up to the curio', KR + 'clothBelt.ogg', 'one', {}, (0.95, 1.05, 0.5, 0.6)),
   ('check', 'roll-tick', "the roll's needle ticks past a mark", KF + 'tick_002.ogg', 'one', {}, (0.9, 1.15, 0.35, 0.45)),
   ('check', 'pass', 'the check passes (a chime)', S + 'Cinematic Sound Design - User Interface/Interface Plucks Happy.wav', 'one', {}, (1.0, 1.0, 0.7, 0.8)),
-  ('check', 'fail', 'the check fails: "the lock holds", a dull clunk', S + 'Epic Stock Media - HD Lock And Mechanism Sound Design Kit/MECHLtch_Click Deep Mechanism Latch Button Nearfield Thunk 02_ESM_HDLM.wav', 'one', {}, (0.85, 0.95, 0.75, 0.85)),
+  ('check', 'fail', 'the check fails: a soft, clearly negative thud or sting', X + '2023/InspectorJ - RPG Orchestral Essentials (Music FX)/Failure_01-10_Ensemble-Small_DRY.wav', 'one', {'cand': 'A'}, (1.0, 1.0, 0.7, 0.8)),
+  ('check', 'fail', 'the check fails: a soft, clearly negative thud or sting', X + '2023/InspectorJ - RPG Orchestral Essentials (Music FX)/Failure_05-01_Piano-A_DRY.wav', 'one', {'cap': 2.5, 'cand': 'B'}, (1.0, 1.0, 0.65, 0.75)),
+  ('check', 'fail', 'the check fails: a soft, clearly negative thud or sting', X + '2023/David Dumais Audio - Melee Weapons Sound Effects Pack 1/WOODImpt_Impact Wood 23_DDUMAIS_NONE.wav', 'one', {'cand': 'C'}, (0.8, 0.9, 0.75, 0.85)),
   ('check', 'lock-open', 'a lock opens', KR + 'metalClick.ogg', 'one', {}, (0.95, 1.05, 0.6, 0.7)),
   ('check', 'chest', 'a chest lid creaks open', KR + 'creak1.ogg', 'one', {}, (0.9, 1.05, 0.6, 0.7)),
   ('check', 'door', 'a door opens (a room, a gate)', KR + 'doorOpen_1.ogg', 'one', {}, (0.9, 1.05, 0.6, 0.7)),
   ('check', 'coins-few', 'a few coins (a small gold prize, a payout tick)', KR + 'handleCoins2.ogg', 'one', {}, (0.95, 1.08, 0.55, 0.65)),
   ('check', 'coins-pile', 'a pile of coins (a big gold prize, quest pay)', KR + 'handleCoins.ogg', 'one', {}, (0.95, 1.05, 0.7, 0.8)),
-  ('check', 'loot-common', 'a common item drops', S + 'Cinematic Sound Design - Interface & Infographics/Interface Pop High Short.wav', 'one', {}, (0.97, 1.03, 0.5, 0.6)),
-  ('check', 'loot-rare', 'a rare item drops', S + 'Cinematic Sound Design - Hybrid Game & UI Elements/Game Entry Happy Short.wav', 'one', {}, (1.0, 1.0, 0.65, 0.75)),
-  ('check', 'loot-epic', 'an epic item drops', S + 'Cinematic Sound Design - Hybrid Game & UI Elements/Cofetti Whoosh Pluck Spill.wav', 'one', {}, (1.0, 1.0, 0.75, 0.85)),
-  ('check', 'loot-legendary', 'a legendary item drops', S + 'Cinematic Sound Design - Ultra Transitions & Impacts/Impact Hit Rapid Chord Reverb.wav', 'one', {}, (1.0, 1.0, 0.85, 0.95)),
+  ('check', 'loot-common', 'a common item drops (a rising reward chime)', X + '2020/The Sound Pack Tree - Money/262703 - Drop Couple of Gold Coins on Coins 03.wav', 'one', {'cand': 'A'}, (1.0, 1.0, 0.5, 0.6)),
+  ('check', 'loot-common', 'a common item drops (a rising reward chime)', X + '2019/3maze - UI FX/marimba_tone_007.wav', 'one', {'cand': 'B'}, (1.0, 1.0, 0.5, 0.6)),
+  ('check', 'loot-common', 'a common item drops (a rising reward chime)', X + '2017/Gamemaster Audio -  Fun Casual Sounds/collect_item_14.wav', 'one', {'cand': 'C'}, (1.0, 1.0, 0.5, 0.6)),
+  ('check', 'loot-rare', 'a rare item drops (a rising reward chime)', X + '2016/Mechanical Wave - Toys/Xylophone Toy Stick Gliss Up_TS 05.wav', 'one', {'cap': 1.5, 'cand': 'A'}, (1.0, 1.0, 0.65, 0.75)),
+  ('check', 'loot-rare', 'a rare item drops (a rising reward chime)', X + '2019/The Chris Alan - Gliss Bliss/Bell Guitar Gliss Up 01.wav', 'one', {'cand': 'B'}, (1.0, 1.0, 0.65, 0.75)),
+  ('check', 'loot-rare', 'a rare item drops (a rising reward chime)', X + '2019/The Chris Alan - Gliss Bliss/Xylophone Gliss Up Down Flourish Slow 01.wav', 'one', {'seg': 'first', 'cand': 'C'}, (1.0, 1.0, 0.65, 0.75)),
+  ('check', 'loot-epic', 'an epic item drops (a rising reward chime)', X + '2018/Sounds Visual - 50 Flat Design Sound Effects/33 FX3184 Ascending Harp Glissando.wav', 'one', {'cap': 2.5, 'cand': 'A'}, (1.0, 1.0, 0.75, 0.85)),
+  ('check', 'loot-epic', 'an epic item drops (a rising reward chime)', X + '2023/CB Sound Design - Dreamcatcher - The Sound of Dreams & Magic/Harp_Glissando_10b.wav', 'one', {'cap': 2.5, 'cand': 'B'}, (1.0, 1.0, 0.75, 0.85)),
+  ('check', 'loot-epic', 'an epic item drops (a rising reward chime)', X + '2019/Sound Spark LLC – Magic Spells, Buffs and Attacks/Ice_Spell_Ice_Spell_Buff_Positive_02.wav', 'one', {'cand': 'C'}, (1.0, 1.0, 0.75, 0.85)),
+  ('check', 'loot-legendary', 'a legendary item drops (a rising reward chime)', X + '2023/InspectorJ - RPG Orchestral Essentials (Music FX)/Discovery_01-03_Organ-A_WET.wav', 'one', {'cap': 3.5, 'cand': 'A'}, (1.0, 1.0, 0.85, 0.95)),
+  ('check', 'loot-legendary', 'a legendary item drops (a rising reward chime)', X + '2019/Airborne Sound - Crisis Accents/Impact,Sound Design,Hit,Chime,Resonant Hit,Chime Accent,Tinkle,Fast.wav', 'one', {'cap': 3.0, 'cand': 'B'}, (1.0, 1.0, 0.85, 0.95)),
+  ('check', 'loot-legendary', 'a legendary item drops (a rising reward chime)', X + '2019/Chris Logsdon - Ambient Puzzle SFX Pack/Success 2a.wav', 'one', {'cand': 'C'}, (1.0, 1.0, 0.85, 0.95)),
   ('check', 'bag', 'a loot bag lands on the ground', KR + 'dropLeather.ogg', 'one', {}, (0.9, 1.05, 0.6, 0.7)),
   # ---------------------------------------------------------------- walk and world
   ('walk', 'step-dirt', 'a footstep on dirt or grass', KI + 'footstep_grass_000.ogg', 'one', {'cap': 0.35}, STEP),

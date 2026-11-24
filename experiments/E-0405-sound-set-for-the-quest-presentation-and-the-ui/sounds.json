@@ -261,10 +261,10 @@
   "section": "fight",
   "event": "crit",
   "file": "crit-1.ogg",
-  "source": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/David Dumais Audio - Melee Weapons Sound Effects Pack 2/METLImpt_METAL SWING HIT Weapon Swing To Metallic Body Impact And Resonant Tail 01_DDUMAIS_MWP2.wav",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/Epic Stock Media - Anime Game/FGHTImpt_Combat Punch Impact Light Hit Delay Crunchy Vintage Quick Smack 05_ESM_AG.wav",
   "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2026)",
-  "seconds": 2.53,
-  "use": "a critical hit, over the material hit",
+  "seconds": 0.92,
+  "use": "a critical hit, over the material hit (D-1103 point 294: the hit-medium take)",
   "loop": false,
   "vary": {
    "pitch": [
@@ -276,9 +276,9 @@
     1.0
    ]
   },
-  "lufs_in": -17.9,
-  "gain_db": 1.9,
-  "lufs_out": -16.5
+  "lufs_in": -14.5,
+  "gain_db": -1.5,
+  "lufs_out": -16.2
  },
  {
   "section": "fight",
@@ -471,10 +471,10 @@
   "section": "fight",
   "event": "bomb",
   "file": "bomb-1.ogg",
-  "source": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/Federico Soler - Effective Trailer Booms Vol. 2/EffectiveTrailer_Booms_Vol2_214.wav",
-  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2026)",
-  "seconds": 2.5,
-  "use": "a bomb or blast bursts",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2017/Gamemaster Audio -  Explosion Sound Pack/explosion_large_no_tail_03.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2017)",
+  "seconds": 1.06,
+  "use": "a bomb or blast bursts (short)",
   "loop": false,
   "vary": {
    "pitch": [
@@ -486,9 +486,61 @@
     1.0
    ]
   },
-  "lufs_in": -12.5,
-  "gain_db": -3.5,
-  "lufs_out": -16.0
+  "candidate": "A",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -8.4,
+  "gain_db": -7.6,
+  "lufs_out": -16.1
+ },
+ {
+  "section": "fight",
+  "event": "bomb",
+  "file": "bomb-2.ogg",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2020/David Dumais Audio - Magic Sound FX Pack 1/Magic_Explosion_Short19.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2020)",
+  "seconds": 1.05,
+  "use": "a bomb or blast bursts (short)",
+  "loop": false,
+  "vary": {
+   "pitch": [
+    0.9,
+    1.05
+   ],
+   "volume": [
+    0.85,
+    1.0
+   ]
+  },
+  "candidate": "B",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -14.2,
+  "gain_db": -1.8,
+  "lufs_out": -16.2
+ },
+ {
+  "section": "fight",
+  "event": "bomb",
+  "file": "bomb-3.ogg",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2018/Olivier Girardot - Guns & Explosions/Explosion 8.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2018)",
+  "seconds": 1.2,
+  "use": "a bomb or blast bursts (short)",
+  "loop": false,
+  "vary": {
+   "pitch": [
+    0.9,
+    1.05
+   ],
+   "volume": [
+    0.85,
+    1.0
+   ]
+  },
+  "candidate": "C",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -7.5,
+  "gain_db": -8.5,
+  "lufs_out": -16.1
  },
  {
   "section": "fight",
@@ -563,10 +615,10 @@
   "section": "fight",
   "event": "cast-storm",
   "file": "cast-storm-1.ogg",
-  "source": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/InMotionAudio - Arc/ELECArc_ArcDesign15_InMotionAudio_Arc.wav",
-  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2026)",
-  "seconds": 1.01,
-  "use": "a Storm (lightning) spell goes off",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2018/Soundrangers \u2013 Thunder/thunder_strike_03.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2018)",
+  "seconds": 1.8,
+  "use": "a Storm spell goes off (a lightning strike and its thunder)",
   "loop": false,
   "vary": {
    "pitch": [
@@ -578,9 +630,61 @@
     0.9
    ]
   },
-  "lufs_in": -17.1,
-  "gain_db": 1.1,
-  "lufs_out": -16.7
+  "candidate": "A",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -12.8,
+  "gain_db": -3.2,
+  "lufs_out": -16.1
+ },
+ {
+  "section": "fight",
+  "event": "cast-storm",
+  "file": "cast-storm-2.ogg",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2015/Soundopolis - Natures Fury_Thunder/Thunder_Crack_Fienup_016.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2015)",
+  "seconds": 1.8,
+  "use": "a Storm spell goes off (a lightning strike and its thunder)",
+  "loop": false,
+  "vary": {
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "volume": [
+    0.75,
+    0.9
+   ]
+  },
+  "candidate": "B",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -16.1,
+  "gain_db": 0.1,
+  "lufs_out": -16.1
+ },
+ {
+  "section": "fight",
+  "event": "cast-storm",
+  "file": "cast-storm-3.ogg",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2019/InspectorJ - 44.1 General Library/Thunder_Very-Close_Rain_08.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2019)",
+  "seconds": 1.8,
+  "use": "a Storm spell goes off (a lightning strike and its thunder)",
+  "loop": false,
+  "vary": {
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "volume": [
+    0.75,
+    0.9
+   ]
+  },
+  "candidate": "C",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -14.7,
+  "gain_db": -1.3,
+  "lufs_out": -16.8
  },
  {
   "section": "fight",
@@ -627,29 +731,6 @@
   "lufs_in": -13.6,
   "gain_db": -2.4,
   "lufs_out": -16.1
- },
- {
-  "section": "fight",
-  "event": "charge-up",
-  "file": "charge-up-1.ogg",
-  "source": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/InMotionAudio - Arc/ELECArc_ArcPowerUpDesign04_InMotionAudio_Arc.wav",
-  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2026)",
-  "seconds": 2.2,
-  "use": "a big skill or a boss move charges before it fires",
-  "loop": false,
-  "vary": {
-   "pitch": [
-    0.95,
-    1.05
-   ],
-   "volume": [
-    0.6,
-    0.75
-   ]
-  },
-  "lufs_in": -16.5,
-  "gain_db": 0.5,
-  "lufs_out": -16.2
  },
  {
   "section": "fight",
@@ -940,7 +1021,7 @@
   "source": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/344 Audio - Anime Fight Voices Vol. 1/VOXMale_Male Adventurer, Active Yell 19_344 Audio_Anime Fight Voices.wav",
   "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2026)",
   "seconds": 0.37,
-  "use": "a man's battle cry (a merc's big attack)",
+  "use": "a man's battle cry: a merc's big attack, and the start of a boss fight (the boss plays its battle-cry pose)",
   "loop": false,
   "vary": {
    "pitch": [
@@ -963,7 +1044,7 @@
   "source": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/344 Audio - Anime Fight Voices Vol. 1/VOXMale_Warrior Opponent Attack, 'Ai yah' 2_344 Audio_Anime Fight Voices.wav",
   "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2026)",
   "seconds": 0.84,
-  "use": "a man's battle cry (a merc's big attack)",
+  "use": "a man's battle cry: a merc's big attack, and the start of a boss fight (the boss plays its battle-cry pose)",
   "loop": false,
   "vary": {
    "pitch": [
@@ -981,12 +1062,87 @@
  },
  {
   "section": "fight",
+  "event": "cry-man",
+  "file": "cry-man-3.ogg",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2020/344 Audio - Medieval Battle/Male Warrior 2 Scream, Battle, War, Cry, Fight, Shout 3.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2020)",
+  "seconds": 1.14,
+  "use": "a man's battle cry: a merc's big attack, and the start of a boss fight (the boss plays its battle-cry pose)",
+  "loop": false,
+  "vary": {
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "volume": [
+    0.7,
+    0.85
+   ]
+  },
+  "candidate": "A",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -18.8,
+  "gain_db": 2.8,
+  "lufs_out": -16.0
+ },
+ {
+  "section": "fight",
+  "event": "cry-man",
+  "file": "cry-man-4.ogg",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2017/Gamemaster Audio -  Human Vocalizations/voice_male_b_battle_shout_short_09.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2017)",
+  "seconds": 0.9,
+  "use": "a man's battle cry: a merc's big attack, and the start of a boss fight (the boss plays its battle-cry pose)",
+  "loop": false,
+  "vary": {
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "volume": [
+    0.7,
+    0.85
+   ]
+  },
+  "candidate": "B",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -15.0,
+  "gain_db": -1.0,
+  "lufs_out": -16.3
+ },
+ {
+  "section": "fight",
+  "event": "cry-man",
+  "file": "cry-man-5.ogg",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2019/Articulated Sounds - Fight Vocalizations/EMOTE David, Man, Anger Fight Grunt Special Power 03.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2019)",
+  "seconds": 1.48,
+  "use": "a man's battle cry: a merc's big attack, and the start of a boss fight (the boss plays its battle-cry pose)",
+  "loop": false,
+  "vary": {
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "volume": [
+    0.7,
+    0.85
+   ]
+  },
+  "candidate": "C",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -17.8,
+  "gain_db": 1.8,
+  "lufs_out": -16.1
+ },
+ {
+  "section": "fight",
   "event": "cry-woman",
   "file": "cry-woman-1.ogg",
   "source": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/344 Audio - Anime Fight Voices Vol. 2/VOXFem_Anime, Warrior Elf Princess Aggressive Yell_344 Audio_Anime Fight Voices Vol 2_14.wav",
   "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2026)",
   "seconds": 1.21,
-  "use": "a woman's battle cry (a merc's big attack)",
+  "use": "a woman's battle cry: a merc's big attack, and the start of a boss fight (the boss plays its battle-cry pose)",
   "loop": false,
   "vary": {
    "pitch": [
@@ -1004,12 +1160,87 @@
  },
  {
   "section": "fight",
+  "event": "cry-woman",
+  "file": "cry-woman-2.ogg",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2020/344 Audio - Medieval Battle/Female Warrior 3 Scream, Battle, War, Cry, Fight, Shout 3.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2020)",
+  "seconds": 0.49,
+  "use": "a woman's battle cry: a merc's big attack, and the start of a boss fight (the boss plays its battle-cry pose)",
+  "loop": false,
+  "vary": {
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "volume": [
+    0.7,
+    0.85
+   ]
+  },
+  "candidate": "A",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -22.6,
+  "gain_db": 6.6,
+  "lufs_out": -16.1
+ },
+ {
+  "section": "fight",
+  "event": "cry-woman",
+  "file": "cry-woman-3.ogg",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2017/Gamemaster Audio -  Human Vocalizations/voice_female_a_attack_02.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2017)",
+  "seconds": 0.62,
+  "use": "a woman's battle cry: a merc's big attack, and the start of a boss fight (the boss plays its battle-cry pose)",
+  "loop": false,
+  "vary": {
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "volume": [
+    0.7,
+    0.85
+   ]
+  },
+  "candidate": "B",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -13.0,
+  "gain_db": -3.0,
+  "lufs_out": -16.1
+ },
+ {
+  "section": "fight",
+  "event": "cry-woman",
+  "file": "cry-woman-4.ogg",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2018/Articulated Sounds - Universal Emotes/EMOTE Ashley, Woman, Anger Fight Grunt Big 02, Mic B.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2018)",
+  "seconds": 0.64,
+  "use": "a woman's battle cry: a merc's big attack, and the start of a boss fight (the boss plays its battle-cry pose)",
+  "loop": false,
+  "vary": {
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "volume": [
+    0.7,
+    0.85
+   ]
+  },
+  "candidate": "C",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -14.5,
+  "gain_db": -1.5,
+  "lufs_out": -16.0
+ },
+ {
+  "section": "fight",
   "event": "cry-monster",
   "file": "cry-monster-1.ogg",
   "source": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/Epic Stock Media - Humanoid Creatures Vol 4 - Monstrous and Undead Creature Vocalization Sound Sets/CREAHmn_Designed Orc Male Attack Long Heavy Hit Charged Up 03_ESM_HC4.wav",
   "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2026)",
   "seconds": 2.52,
-  "use": "a monster's roar (a foe's big attack, an elite's entrance)",
+  "use": "a monster's roar: a foe's big attack, an elite's entrance, and the start of a boss fight (the boss plays its battle-cry pose)",
   "loop": false,
   "vary": {
    "pitch": [
@@ -1032,7 +1263,7 @@
   "source": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/Epic Stock Media - Halloween Game - Haunted House and Horror Audio Scare Kit/CREABeast_Creature Werewolf Growl Menacing Monstrous 06_ESM_HALG.wav",
   "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2026)",
   "seconds": 2.5,
-  "use": "a monster's roar (a foe's big attack, an elite's entrance)",
+  "use": "a monster's roar: a foe's big attack, an elite's entrance, and the start of a boss fight (the boss plays its battle-cry pose)",
   "loop": false,
   "vary": {
    "pitch": [
@@ -1055,7 +1286,7 @@
   "source": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/SoundBits - Vox Bestiae - Source Elements/CREAInsc_Insectoid Creature Tremble Attack Long 1_SNDBTS_VB-SE.wav",
   "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2026)",
   "seconds": 2.42,
-  "use": "a monster's roar (insects, crawlers)",
+  "use": "a monster's roar (insects, crawlers): a foe's big attack, and the start of a boss fight (the boss plays its battle-cry pose)",
   "loop": false,
   "vary": {
    "pitch": [
@@ -1070,52 +1301,6 @@
   "lufs_in": -20.0,
   "gain_db": 4.0,
   "lufs_out": -16.1
- },
- {
-  "section": "fight",
-  "event": "boss-intro",
-  "file": "boss-intro-1.ogg",
-  "source": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/Jake Fielding - Cinematic Horn Braams/DSGNBram____Cinematic Horn Braam, Epic, Cinematic, Dark, Instrument, Huge-32.wav",
-  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2026)",
-  "seconds": 8.0,
-  "use": "the boss-intro stinger as the boss splash comes up",
-  "loop": false,
-  "vary": {
-   "pitch": [
-    1.0,
-    1.0
-   ],
-   "volume": [
-    0.85,
-    0.95
-   ]
-  },
-  "lufs_in": -20.9,
-  "gain_db": 4.9,
-  "lufs_out": -16.1
- },
- {
-  "section": "fight",
-  "event": "boss-intro",
-  "file": "boss-intro-2.ogg",
-  "source": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/344 Audio - Dinosaurs Vol. 1/ANMLRept_T Rex_344 Audio_Dinosaurs.wav",
-  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2026)",
-  "seconds": 5.6,
-  "use": "the boss-intro roar, after the stinger (beast and dragon bosses)",
-  "loop": false,
-  "vary": {
-   "pitch": [
-    1.0,
-    1.0
-   ],
-   "volume": [
-    0.85,
-    0.95
-   ]
-  },
-  "lufs_in": -18.3,
-  "gain_db": 2.3,
-  "lufs_out": -16.0
  },
  {
   "section": "check",
@@ -1192,25 +1377,76 @@
   "section": "check",
   "event": "fail",
   "file": "fail-1.ogg",
-  "source": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/Epic Stock Media - HD Lock And Mechanism Sound Design Kit/MECHLtch_Click Deep Mechanism Latch Button Nearfield Thunk 02_ESM_HDLM.wav",
-  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2026)",
-  "seconds": 0.19,
-  "use": "the check fails: \"the lock holds\", a dull clunk",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2023/InspectorJ - RPG Orchestral Essentials (Music FX)/Failure_01-10_Ensemble-Small_DRY.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2023)",
+  "seconds": 0.97,
+  "use": "the check fails: a soft, clearly negative thud or sting",
   "loop": false,
   "vary": {
    "pitch": [
-    0.85,
-    0.95
+    1.0,
+    1.0
+   ],
+   "volume": [
+    0.7,
+    0.8
+   ]
+  },
+  "candidate": "A",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -11.4,
+  "gain_db": -4.6,
+  "lufs_out": -16.0
+ },
+ {
+  "section": "check",
+  "event": "fail",
+  "file": "fail-2.ogg",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2023/InspectorJ - RPG Orchestral Essentials (Music FX)/Failure_05-01_Piano-A_DRY.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2023)",
+  "seconds": 1.96,
+  "use": "the check fails: a soft, clearly negative thud or sting",
+  "loop": false,
+  "vary": {
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "volume": [
+    0.65,
+    0.75
+   ]
+  },
+  "candidate": "B",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -16.5,
+  "gain_db": 0.5,
+  "lufs_out": -16.0
+ },
+ {
+  "section": "check",
+  "event": "fail",
+  "file": "fail-3.ogg",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2023/David Dumais Audio - Melee Weapons Sound Effects Pack 1/WOODImpt_Impact Wood 23_DDUMAIS_NONE.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2023)",
+  "seconds": 0.94,
+  "use": "the check fails: a soft, clearly negative thud or sting",
+  "loop": false,
+  "vary": {
+   "pitch": [
+    0.8,
+    0.9
    ],
    "volume": [
     0.75,
     0.85
    ]
   },
-  "lufs_in": -28.1,
-  "gain_db": 6.6,
-  "lufs_out": -24.6,
-  "held_by_peak": true
+  "candidate": "C",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -17.3,
+  "gain_db": 1.3,
+  "lufs_out": -17.0
  },
  {
   "section": "check",
@@ -1334,33 +1570,85 @@
   "section": "check",
   "event": "loot-common",
   "file": "loot-common-1.ogg",
-  "source": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/Cinematic Sound Design - Interface & Infographics/Interface Pop High Short.wav",
-  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2026)",
-  "seconds": 0.14,
-  "use": "a common item drops",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2020/The Sound Pack Tree - Money/262703 - Drop Couple of Gold Coins on Coins 03.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2020)",
+  "seconds": 0.45,
+  "use": "a common item drops (a rising reward chime)",
   "loop": false,
   "vary": {
    "pitch": [
-    0.97,
-    1.03
+    1.0,
+    1.0
    ],
    "volume": [
     0.5,
     0.6
    ]
   },
-  "lufs_in": -15.8,
-  "gain_db": -0.2,
-  "lufs_out": -17.9
+  "candidate": "A",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -15.2,
+  "gain_db": -0.8,
+  "lufs_out": -20.0
+ },
+ {
+  "section": "check",
+  "event": "loot-common",
+  "file": "loot-common-2.ogg",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2019/3maze - UI FX/marimba_tone_007.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2019)",
+  "seconds": 0.43,
+  "use": "a common item drops (a rising reward chime)",
+  "loop": false,
+  "vary": {
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "volume": [
+    0.5,
+    0.6
+   ]
+  },
+  "candidate": "B",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -19.0,
+  "gain_db": 3.0,
+  "lufs_out": -16.3
+ },
+ {
+  "section": "check",
+  "event": "loot-common",
+  "file": "loot-common-3.ogg",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2017/Gamemaster Audio -  Fun Casual Sounds/collect_item_14.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2017)",
+  "seconds": 1.09,
+  "use": "a common item drops (a rising reward chime)",
+  "loop": false,
+  "vary": {
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "volume": [
+    0.5,
+    0.6
+   ]
+  },
+  "candidate": "C",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -15.2,
+  "gain_db": -0.8,
+  "lufs_out": -16.0
  },
  {
   "section": "check",
   "event": "loot-rare",
   "file": "loot-rare-1.ogg",
-  "source": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/Cinematic Sound Design - Hybrid Game & UI Elements/Game Entry Happy Short.wav",
-  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2026)",
-  "seconds": 0.34,
-  "use": "a rare item drops",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2016/Mechanical Wave - Toys/Xylophone Toy Stick Gliss Up_TS 05.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2016)",
+  "seconds": 1.5,
+  "use": "a rare item drops (a rising reward chime)",
   "loop": false,
   "vary": {
    "pitch": [
@@ -1372,18 +1660,70 @@
     0.75
    ]
   },
-  "lufs_in": -19.1,
-  "gain_db": 3.1,
-  "lufs_out": -16.1
+  "candidate": "A",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -20.3,
+  "gain_db": 4.3,
+  "lufs_out": -16.6
+ },
+ {
+  "section": "check",
+  "event": "loot-rare",
+  "file": "loot-rare-2.ogg",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2019/The Chris Alan - Gliss Bliss/Bell Guitar Gliss Up 01.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2019)",
+  "seconds": 1.55,
+  "use": "a rare item drops (a rising reward chime)",
+  "loop": false,
+  "vary": {
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "volume": [
+    0.65,
+    0.75
+   ]
+  },
+  "candidate": "B",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -12.1,
+  "gain_db": -3.9,
+  "lufs_out": -16.0
+ },
+ {
+  "section": "check",
+  "event": "loot-rare",
+  "file": "loot-rare-3.ogg",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2019/The Chris Alan - Gliss Bliss/Xylophone Gliss Up Down Flourish Slow 01.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2019)",
+  "seconds": 0.71,
+  "use": "a rare item drops (a rising reward chime)",
+  "loop": false,
+  "vary": {
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "volume": [
+    0.65,
+    0.75
+   ]
+  },
+  "candidate": "C",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -24.4,
+  "gain_db": 8.4,
+  "lufs_out": -17.4
  },
  {
   "section": "check",
   "event": "loot-epic",
   "file": "loot-epic-1.ogg",
-  "source": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/Cinematic Sound Design - Hybrid Game & UI Elements/Cofetti Whoosh Pluck Spill.wav",
-  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2026)",
-  "seconds": 1.78,
-  "use": "an epic item drops",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2018/Sounds Visual - 50 Flat Design Sound Effects/33 FX3184 Ascending Harp Glissando.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2018)",
+  "seconds": 2.5,
+  "use": "an epic item drops (a rising reward chime)",
   "loop": false,
   "vary": {
    "pitch": [
@@ -1395,19 +1735,70 @@
     0.85
    ]
   },
-  "lufs_in": -23.2,
-  "gain_db": 2.2,
-  "lufs_out": -22.5,
-  "held_by_peak": true
+  "candidate": "A",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -11.5,
+  "gain_db": -4.5,
+  "lufs_out": -16.0
+ },
+ {
+  "section": "check",
+  "event": "loot-epic",
+  "file": "loot-epic-2.ogg",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2023/CB Sound Design - Dreamcatcher - The Sound of Dreams & Magic/Harp_Glissando_10b.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2023)",
+  "seconds": 2.5,
+  "use": "an epic item drops (a rising reward chime)",
+  "loop": false,
+  "vary": {
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "volume": [
+    0.75,
+    0.85
+   ]
+  },
+  "candidate": "B",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -14.9,
+  "gain_db": -1.1,
+  "lufs_out": -16.0
+ },
+ {
+  "section": "check",
+  "event": "loot-epic",
+  "file": "loot-epic-3.ogg",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2019/Sound Spark LLC \u2013 Magic Spells, Buffs and Attacks/Ice_Spell_Ice_Spell_Buff_Positive_02.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2019)",
+  "seconds": 1.38,
+  "use": "an epic item drops (a rising reward chime)",
+  "loop": false,
+  "vary": {
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "volume": [
+    0.75,
+    0.85
+   ]
+  },
+  "candidate": "C",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -12.8,
+  "gain_db": -3.2,
+  "lufs_out": -16.3
  },
  {
   "section": "check",
   "event": "loot-legendary",
   "file": "loot-legendary-1.ogg",
-  "source": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/Cinematic Sound Design - Ultra Transitions & Impacts/Impact Hit Rapid Chord Reverb.wav",
-  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2026)",
-  "seconds": 2.79,
-  "use": "a legendary item drops",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2023/InspectorJ - RPG Orchestral Essentials (Music FX)/Discovery_01-03_Organ-A_WET.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2023)",
+  "seconds": 3.5,
+  "use": "a legendary item drops (a rising reward chime)",
   "loop": false,
   "vary": {
    "pitch": [
@@ -1419,10 +1810,61 @@
     0.95
    ]
   },
-  "lufs_in": -21.8,
-  "gain_db": 2.0,
-  "lufs_out": -20.5,
-  "held_by_peak": true
+  "candidate": "A",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -15.2,
+  "gain_db": -0.8,
+  "lufs_out": -16.0
+ },
+ {
+  "section": "check",
+  "event": "loot-legendary",
+  "file": "loot-legendary-2.ogg",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2019/Airborne Sound - Crisis Accents/Impact,Sound Design,Hit,Chime,Resonant Hit,Chime Accent,Tinkle,Fast.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2019)",
+  "seconds": 3.0,
+  "use": "a legendary item drops (a rising reward chime)",
+  "loop": false,
+  "vary": {
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "volume": [
+    0.85,
+    0.95
+   ]
+  },
+  "candidate": "B",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -13.4,
+  "gain_db": -2.6,
+  "lufs_out": -16.2
+ },
+ {
+  "section": "check",
+  "event": "loot-legendary",
+  "file": "loot-legendary-3.ogg",
+  "source": "/home/irvan/airaider-assets/sound/sonniss-extra/2019/Chris Logsdon - Ambient Puzzle SFX Pack/Success 2a.wav",
+  "license": "Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2019)",
+  "seconds": 2.23,
+  "use": "a legendary item drops (a rising reward chime)",
+  "loop": false,
+  "vary": {
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "volume": [
+    0.85,
+    0.95
+   ]
+  },
+  "candidate": "C",
+  "new_in": "round 2 (D-1103 point 294)",
+  "lufs_in": -19.9,
+  "gain_db": 3.9,
+  "lufs_out": -16.2
  },
  {
   "section": "check",

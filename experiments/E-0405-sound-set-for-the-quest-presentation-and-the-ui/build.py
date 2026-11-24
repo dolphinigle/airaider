@@ -19,6 +19,8 @@ XF = 2.0  # ambience crossfade, s
 def lic(src):
     if src.startswith('kenney'):
         return 'CC0 1.0 (Kenney, kenney.nl)'
+    if src.startswith('sonniss-extra/'):
+        return f'Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle {src.split("/")[1]})'
     return 'Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2026)'
 
 def decode(path, ch, start=None, dur=None):
@@ -100,6 +102,12 @@ def build():
         path = ROOT + src
         if kind == 'one':
             x = decode(path, 1, opts.get('start'), opts.get('dur'))
+            if 'at_peak' in opts:  # start just before the loudest 50 ms (a crack late in a long take)
+                w = int(0.05 * SR)
+                n = len(x) // w
+                rms = np.sqrt((x[:n * w, 0].reshape(n, w) ** 2).mean(1))
+                first = np.where(rms > rms.max() * 0.5)[0][0]
+                x = x[max(0, first * w - int(opts['at_peak'] * SR)):]
             x = trim_one(x, opts.get('seg'))
             cap = opts.get('cap')
             if cap and len(x) > cap * SR:
@@ -135,6 +143,7 @@ def build():
             'section': section, 'event': event, 'file': name, 'source': path, 'license': lic(src), 'seconds': secs,
             'use': use, 'loop': kind == 'amb',
             'vary': {'pitch': [vary[0], vary[1]], 'volume': [vary[2], vary[3]]},
+            **({'candidate': opts['cand'], 'new_in': 'round 2 (D-1103 point 294)'} if 'cand' in opts else {}),
             'lufs_in': round(float(li), 1), 'gain_db': round(float(gain), 1), 'lufs_out': round(float(out_i), 1), **({'held_by_peak': True} if held else {}),
         })
         print(f'{name:28s} {secs:6.2f}s  in {li:6.1f} LUFS  gain {gain:+5.1f} dB  out {out_i:6.1f} {held}')

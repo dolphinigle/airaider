@@ -19,6 +19,10 @@ def short_source(path):
     if p.startswith('kenney-'):
         pack, _, name = p.partition('/Audio/')
         return f'{pack.replace("kenney-", "Kenney ").replace("-", " ")} / {name}'
+    if p.startswith('sonniss-extra/'):
+        _, year, rest = p.split('/', 2)
+        pack, _, name = rest.partition('/')
+        return f'Sonniss {year}: {pack} / {name}'
     p = p.replace('sonniss-gdc2026/', '')
     pack, _, name = p.partition('/')
     return f'Sonniss: {pack} / {name}'
@@ -45,21 +49,23 @@ def main():
                     uses.append(t['use'])
             loop = any(t['loop'] for t in takes)
             btns = []
+            tag = lambda i, t: ('candidate ' + t['candidate']) if t.get('candidate') else str(i)
             for i, t in enumerate(takes, 1):
                 v = t['vary']
                 label = 'loop' if t['loop'] else f'{t["seconds"]:.2f} s'
                 btns.append(
                     f'<button class="play" data-file="{t["file"]}" data-loop="{1 if t["loop"] else 0}" '
                     f'data-p="{v["pitch"][0]},{v["pitch"][1]}" data-v="{v["volume"][0]},{v["volume"][1]}" '
-                    f'aria-label="Play {html.escape(ev)} take {i}"><span class="tri" aria-hidden="true"></span>'
-                    f'<span class="tn">{i}</span><span class="tl">{label if not t["loop"] else str(round(t["seconds"])) + " s loop"}</span></button>')
+                    f'aria-label="Play {html.escape(ev)} {tag(i, t)}"><span class="tri" aria-hidden="true"></span>'
+                    f'<span class="tn">{tag(i, t)}</span><span class="tl">{label if not t["loop"] else str(round(t["seconds"])) + " s loop"}</span></button>')
             srcs = ''.join(
-                f'<li><span class="tn">{i}</span> {html.escape(short_source(t["source"]))} '
+                f'<li><span class="tn">{tag(i, t)}</span> {html.escape(short_source(t["source"]))} '
                 f'<span class="meta">· {t["seconds"]:.2f} s · pitch {t["vary"]["pitch"][0]}-{t["vary"]["pitch"][1]} · vol {t["vary"]["volume"][0]}-{t["vary"]["volume"][1]}</span></li>'
                 for i, t in enumerate(takes, 1))
             looptoggle = (f'<label class="looptog"><input type="checkbox" class="loopbox" checked> loop</label>' if loop else '')
             parts.append(
                 f'<div class="row{" amb" if loop else ""}"><div class="head"><code class="ev">{html.escape(ev)}</code>'
+                + ('<span class="new">new: pick one</span>' if any(t.get('candidate') for t in takes) else '') +
                 f'<span class="use">{html.escape(" / ".join(uses))}</span></div>'
                 f'<div class="ctl">{"".join(btns)}{looptoggle}<span class="last" aria-live="polite"></span></div>'
                 f'<ul class="src">{srcs}</ul></div>')
@@ -130,6 +136,7 @@ h2 { font-size: 17px; margin: 0 0 2px; font-weight: 650; display: flex; flex-wra
 .head { min-width: 0; }
 .ev { font: 600 13px/1.3 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--surface-2); padding: 2px 6px; border-radius: 5px; margin-right: 8px; }
 .use { font-size: 14px; }
+.new { font-size: 12px; font-weight: 600; color: var(--playing); border: 1px solid currentColor; border-radius: 999px; padding: 0 7px; margin-right: 8px; white-space: nowrap; }
 .ctl { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: flex-end; }
 .play { font: inherit; font-size: 13px; display: inline-flex; align-items: center; gap: 6px; border: 1px solid transparent; background: var(--accent); color: var(--accent-text); border-radius: 8px; padding: 6px 10px 6px 9px; cursor: pointer; min-height: 34px; }
 .play:hover { filter: brightness(1.08); }
@@ -156,7 +163,7 @@ footer { margin-top: 32px; color: var(--muted); font-size: 13px; }
 </head>
 <body>
 <header><div class="wrap">
-  <div><h1>Quest Sound Board</h1><div class="sub">%EVENTS% events · %TOTAL% files · Kenney CC0 and Sonniss GDC 2026</div></div>
+  <div><h1>Quest Sound Board</h1><div class="sub">%EVENTS% events · %TOTAL% files · Kenney CC0 and Sonniss GDC 2015-2026</div></div>
   <div class="tools">
     <label>Volume <input id="master" type="range" min="0" max="1" step="0.01" value="0.7"></label>
     <button class="btn" id="stop" type="button">Stop all</button>
@@ -165,9 +172,9 @@ footer { margin-top: 32px; color: var(--muted); font-size: 13px; }
   <nav>%NAV%</nav>
 </div></header>
 <main class="wrap">
-<p class="intro">Each button plays one take, with a random pitch and volume picked inside that sound's range, as the game would play it, so the same button sounds a little different every press. Loops keep going until you press them again or Stop all. Every one-shot is normalized to about the same loudness; the volume range is its place in the mix.</p>
+<p class="intro">Each button plays one take, with a random pitch and volume picked inside that sound's range, as the game would play it, so the same button sounds a little different every press. Loops keep going until you press them again or Stop all. Every one-shot is normalized to about the same loudness; the volume range is its place in the mix. Round 2: rows marked <b>new: pick one</b> carry candidates A, B and C for the takes you turned down; numbered takes are the ones you kept.</p>
 %BODY%
-<footer>E-0405. Picked by file name and length only; nobody listened before this page. Licenses: Kenney packs CC0 1.0; Sonniss #GameAudioGDC 2026 royalty-free for commercial use, no attribution required.</footer>
+<footer>E-0405. Picked by file name and length only; nobody listened before this page. Licenses: Kenney packs CC0 1.0; Sonniss #GameAudioGDC bundles (2015-2024, 2026) royalty-free for commercial use, no attribution required.</footer>
 </main>
 <script>
 const SND = %DATA%;
