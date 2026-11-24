@@ -82,8 +82,8 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
 
 <section>
   <div class="sec-head"><h2>The weather <span class="tag">decided</span></h2></div>
-  <div class="scroll"><table><thead><tr><th>Weather</th><th>The effect</th><th>Falls on</th></tr></thead><tbody id="weather"></tbody></table></div>
-  <p class="note">Clear is always allowed. Dealt at random once per quest: clear half the time, else one of the location type's kinds, evenly (<code>Particles.dealWeather</code>). Drawn by the stage's code; today's stand-ins (rain, fog) are on the Quest Slice page.</p>
+  <div class="scroll"><table><thead><tr><th>Weather</th><th>Rooms</th><th>The effect</th><th>Comes on</th></tr></thead><tbody id="weather"></tbody></table></div>
+  <p class="note">Clear is always allowed. Indoor rooms have weather too (point 248), such as gloom, an ominous smoke along the floor. A quest is dealt one outdoor and one indoor weather at random, each clear half the time, else one of the location type's kinds evenly (<code>Particles.dealWeather(type, rand, indoor)</code>). The outdoor weather still shows through an indoor room's windows. Drawn by the stage's code; today's stand-ins (rain, fog) are on the Quest Slice page.</p>
 </section>
 
 <section>
@@ -149,7 +149,7 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
     flame:     { glow: true,  area: false, color: '#ffb35c', label: 'Flame',     sources: 'a torch, candle, lantern, brazier, campfire, chandelier', effect: 'a flicker and a warm glow, strongest at night' },
     embers:    { glow: true,  area: false, color: '#ff7a2e', label: 'Embers',    sources: 'a big fire, glowing coals, a forge, a charcoal vent',     effect: 'sparks rising and fading' },
     window:    { glow: true,  area: true,  color: '#ffc874', label: 'Window',    sources: 'a window or doorway lit from inside, a lantern-lit cave mouth', effect: 'a steady warm glow at dusk and night' },
-    magic:     { glow: true,  area: false, color: '#8fd3ff', label: 'Magic',     sources: 'a crystal, sigil, rift, runes, a glowing relic',          effect: 'a cool, slow pulse with orbiting motes' },
+    magic:     { glow: true,  area: false, color: '#8fd3ff', label: 'Magic',     sources: 'a crystal, a glowing relic, arcane runes or a sigil of no clear element (dark, storm and frost ones are hex, arcs, rime)', effect: 'a cool, slow pulse with orbiting motes' },
     fungi:     { glow: true,  area: true,  color: '#7dffcf', label: 'Fungi',     sources: 'glowing mushrooms or moss',                                effect: 'a soft pulse and drifting spores' },
     wisps:     { glow: true,  area: true,  color: '#c8f0ff', label: 'Wisps',     sources: 'spirit lights, will-o\'-the-wisps',                         effect: 'glowing orbs drifting about the area' },
     fireflies: { glow: true,  area: true,  color: '#e6ff7a', label: 'Fireflies', sources: 'grass, reeds, brambles, a meadow at dusk',                 effect: 'tiny blinking points, dusk and night' },
@@ -158,6 +158,7 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
     motes:     { glow: false, area: true,  color: '#fff3d0', label: 'Motes',     sources: 'a shaft of light through a canopy, window or roof',        effect: 'dust floating in the light, by day' },
     mist:      { glow: false, area: true,  color: '#dfe8f0', label: 'Mist',      sources: 'low ground, a gully, water, a bog',                        effect: 'a low band drifting slowly' },
     water:     { glow: false, area: true,  color: '#e8f6ff', label: 'Water',     sources: 'a stream, a pool, a ford, a wet wall',                     effect: 'glints and sparkles on the surface' },
+    flow:      { glow: false, area: true,  color: '#eaf6ff', label: 'Flow',      sources: 'water that runs: a river, a sewer channel, a millrace, the face of a waterfall (its box along the current)', effect: 'pale streaks and ripples sliding along with the current' }, // point 248
     ash:       { glow: false, area: true,  color: '#b8aca4', label: 'Ash',       sources: 'a burning or burned place',                                effect: 'cinders drifting down' },
     // point 236: the rest of the game's list (all ten location types, the 22 enemy types, curios, sprites, buildings)
     lava:      { glow: true,  area: true,  color: '#ff6a1a', label: 'Lava',      sources: 'molten rock, a lava pool or crack, a smelting crucible',   effect: 'a breathing red-orange glow, blobs welling up' },
@@ -178,7 +179,10 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
     spray:     { glow: false, area: true,  color: '#ffffff', label: 'Spray',     sources: 'a waterfall\'s foot, surf on rocks, a fountain',            effect: 'white droplets thrown up and falling' },
     bubbles:   { glow: false, area: true,  color: '#c6f0c0', label: 'Bubbles',   sources: 'a bog, a slime pool, a cauldron, an alchemist\'s flask',   effect: 'bubbles rising and popping' },
     snow:      { glow: false, area: true,  color: '#ffffff', label: 'Snow',      sources: 'snow blown off a ledge, a drift, a snowy roof (a source in the image; falling snow is WEATHER)',            effect: 'flakes blowing off and drifting' },
-    shadow:    { glow: false, area: true,  color: '#2a1838', label: 'Shadow',    sources: 'a cursed or eldritch thing, a rift, a dark altar',         effect: 'dark wisps curling upward' },
+    shadow:    { glow: false, area: true,  color: '#2a1838', label: 'Shadow',    sources: 'a rift, a dark altar, an eldritch growth, a cursed corpse (what seeps darkness; a binding or controlling spell is hex)', effect: 'dark wisps curling upward' },
+    hex:       { glow: false, area: false, color: '#3a1a4a', label: 'Hex',       sources: 'a dark spell that binds or controls: an ensorcelment sigil, a puppeteer\'s circle, a bound thrall\'s glowing collar, a hex circle, a cursed idol', effect: 'dark purple smoke spiralling round a point, slowly drawn inward' }, // D-1103 point 248: magic for the elements
+    arcs:      { glow: true,  area: false, color: '#bfe4ff', label: 'Arcs',      sources: 'storm magic: storm runes, a charged coil or orb, a lightning-struck stone, a conductor rod', effect: 'small lightning arcs crackling between points' }, // point 248
+    rime:      { glow: false, area: false, color: '#cdeeff', label: 'Rime',      sources: 'frost magic: frost runes, an ice relic, a frozen sigil, a cold font (plain ice is frost)', effect: 'cold blue vapour curling off, tiny ice crystals circling' }, // point 248
     sleep:     { glow: false, unlit: true, area: false, color: '#f4f6ff', label: 'Sleep',     sources: 'the head of someone asleep: a dozing guard, a sleeping beast', effect: 'Z letters floating up and fading' },
     breath:    { glow: false, area: false, color: '#ffffff', label: 'Breath',    sources: 'the mouth or nose of a sleeper, or of anyone in the cold', effect: 'a small puff, slow and regular, like breathing' },
     flock:     { glow: false, area: true,  color: '#1f1f26', label: 'Flock',     sources: 'bats under a roof, crows over a ruin, gulls by the sea',   effect: 'small dark shapes flitting about' },
@@ -216,10 +220,10 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
     const src = (sources || []).filter((s) => TYPES[s.type]).map((s, i) => ({ ...s, color: s.color || TYPES[s.type].color, i, acc: 0 }));
     // area types keep a fixed population of members; point types spawn
     for (const s of src) {
-      const pop = { swarm: 14, haze: 5, fireflies: 16, wisps: 4, water: 22, mist: 5, motes: 18, fungi: 7, frost: 18, rays: 3, flock: 6, lava: 6, glint: 9 }[s.type] || 0;
+      const pop = { swarm: 14, haze: 5, fireflies: 16, wisps: 4, water: 22, mist: 5, motes: 18, fungi: 7, frost: 18, rays: 3, flock: 6, lava: 6, glint: 9, flow: 14 }[s.type] || 0;
       for (let k = 0; k < pop; k++) live.push({ s, x: s.x + (hash(k + s.i * 31) - 0.5) * s.w, y: s.y + (hash(k * 7 + s.i) - 0.5) * s.h, seed: hash(k * 13 + s.i * 3) * 100, age: 0, life: Infinity, fixed: true });
     }
-    const RATE = { fumes: 2.2, swarm: 0, blood: 0.6, debris: 0.5, flame: 10, embers: 7, smoke: 2.5, leaves: 0.5, ash: 2, magic: 2, fungi: 0.6, sparks: 6, steam: 4, petals: 0.6, spores: 1.2, dust: 8, drips: 2, spray: 14, bubbles: 2, snow: 3, shadow: 2.5, lava: 1, sleep: 0.7, breath: 0.45 };
+    const RATE = { fumes: 2.2, swarm: 0, blood: 0.6, debris: 0.5, flame: 10, embers: 7, smoke: 2.5, leaves: 0.5, ash: 2, magic: 2, fungi: 0.6, sparks: 6, steam: 4, petals: 0.6, spores: 1.2, dust: 8, drips: 2, spray: 14, bubbles: 2, snow: 3, shadow: 2.5, hex: 5, arcs: 3, rime: 3, lava: 1, sleep: 0.7, breath: 0.45 };
     function spawn(s) {
       const r = hash(++n), r2 = hash(n * 3.1);
       const p = { s, x: s.x + (r - 0.5) * s.w, y: s.y + (r2 - 0.5) * s.h, age: 0, seed: r * 100 };
@@ -245,6 +249,9 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
       if (s.type === 'fumes') Object.assign(p, { y: s.y + s.h * 0.2, vx: (r2 - 0.5) * 0.012, vy: -0.012 - r * 0.008, life: 3 + r * 2, size: 1 });
       if (s.type === 'blood') Object.assign(p, { x: s.x + (r - 0.5) * s.w * 0.6, y: s.y + s.h * 0.3, vx: 0, vy: 0.12, life: 0.7 + r * 0.3, size: 0.4 });
       if (s.type === 'debris') Object.assign(p, { x: s.x + (r - 0.5) * s.w, y: s.y, vx: (r2 - 0.5) * 0.01, vy: 0.05, life: 1.2, size: 0.3 + r2 * 0.5, g: 0.5 });
+      if (s.type === 'hex') { const a = r * 6.283; Object.assign(p, { x: s.x, y: s.y, a, rad: 0.5 + r2 * 0.5, life: 2.4 + r, size: 1 }); }
+      if (s.type === 'arcs') Object.assign(p, { x: s.x + (r - 0.5) * s.w, y: s.y + (r2 - 0.5) * s.h, x2: s.x + (hash(n * 5.7) - 0.5) * s.w, y2: s.y + (hash(n * 9.3) - 0.5) * s.h, life: 0.12 + r * 0.1, size: 1 });
+      if (s.type === 'rime') Object.assign(p, r < 0.5 ? { vx: (r2 - 0.5) * 0.008, vy: -0.008, life: 3 + r * 2, size: 1, vap: true } : { x: s.x, y: s.y, a: r2 * 6.283, rad: 0.6 + r * 0.6, life: 2.5, size: 0.4 });
       if (s.type === 'fungi') Object.assign(p, { vx: (r2 - 0.5) * 0.006, vy: -0.008 - r * 0.006, life: 3 + r * 2, size: 0.4 });
       live.push(p);
     }
@@ -272,7 +279,7 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
         for (const s of src) {
           const T = TYPES[s.type]; if (!T.glow || s.type === 'fungi') continue;
           const flick = s.type === 'flame' ? 0.85 + 0.15 * Math.sin(t * 17 + s.i) * Math.sin(t * 7.3 + s.i * 2) : s.type === 'magic' || s.type === 'fungi' ? 0.75 + 0.25 * Math.sin(t * 1.6 + s.i) : 1;
-          const a = ({ flame: 0.25 + 0.75 * dark, embers: 0.15 + 0.6 * dark, window: 0.9 * dark, magic: 0.3 + 0.6 * dark, fungi: 0.15 + 0.75 * dark, lava: (0.45 + 0.55 * dark) * (0.8 + 0.2 * Math.sin(t * 1.1 + s.i)), sparks: 0.15 + 0.4 * dark }[s.type] ?? 0) * flick;
+          const a = ({ flame: 0.25 + 0.75 * dark, embers: 0.15 + 0.6 * dark, window: 0.9 * dark, magic: 0.3 + 0.6 * dark, fungi: 0.15 + 0.75 * dark, lava: (0.45 + 0.55 * dark) * (0.8 + 0.2 * Math.sin(t * 1.1 + s.i)), sparks: 0.15 + 0.4 * dark, arcs: (0.2 + 0.45 * dark) * (0.6 + 0.4 * Math.abs(Math.sin(t * 9 + s.i))) }[s.type] ?? 0) * flick;
           if (a <= 0.01) continue;
           const sp = glowSprite(s.color), R = Math.max(s.w * box.w, s.h * box.h) * (s.type === 'window' ? 1.2 : T.area ? 0.75 : 3.2) + 4 * U * (s.type === 'flame' ? 1 : 0.5);
           ctx.globalAlpha = Math.min(1, a);
@@ -316,6 +323,10 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
           else if (k === 'sleep') { const age = 1 - life; ctx.globalAlpha = Math.min(1, life * 2.5) * 0.95; ctx.fillStyle = rgba(s.color, 1); ctx.strokeStyle = 'rgba(30,34,60,.6)'; ctx.lineWidth = U * 0.6;
             ctx.font = `800 ${Math.round(U * (5 + age * 6) * p.size)}px system-ui, sans-serif`; const zx = x + Math.sin(t * 2 + p.seed) * U * 0.8; ctx.strokeText('z', zx, y); ctx.fillText('z', zx, y); }
           else if (k === 'breath') { const age = 1 - life; ctx.globalAlpha = 0.45 * life; ctx.fillStyle = rgba(s.color, 1); ctx.beginPath(); ctx.arc(x, y, U * (0.6 + age * 1.6), 0, 7); ctx.fill(); }
+          else if (k === 'hex') { const f = 1 - life, ang = p.a + f * 5, rr = p.rad * (1 - f) * Math.max(s.w * box.w, s.h * box.h) * 0.9 + U; ctx.globalAlpha = 0.4 * Math.min(1, life * 2) * Math.min(1, f * 4); ctx.fillStyle = rgba(s.color, 1); ctx.beginPath(); ctx.arc(X(s.x) + Math.cos(ang) * rr, Y(s.y) + Math.sin(ang) * rr * 0.6, U * (0.8 + life * 1.4), 0, 7); ctx.fill(); }
+          else if (k === 'arcs') { ctx.globalAlpha = 0.6 + 0.4 * life * (0.5 + 0.5 * dark); ctx.strokeStyle = rgba(s.color, 1); ctx.lineWidth = U * 0.3; const x2 = X(p.x2), y2 = Y(p.y2); ctx.beginPath(); ctx.moveTo(x, y); for (let j = 1; j < 5; j++) { const q = j / 5; ctx.lineTo(x + (x2 - x) * q + (hash(p.seed + j) - 0.5) * U * 2.5, y + (y2 - y) * q + (hash(p.seed * 2 + j) - 0.5) * U * 2.5); } ctx.lineTo(x2, y2); ctx.stroke(); }
+          else if (k === 'rime') { if (p.vap) { ctx.globalAlpha = 0.25 * life; ctx.fillStyle = rgba(s.color, 1); ctx.beginPath(); ctx.arc(x + Math.sin(t + p.seed) * U, y, U * (1 + (1 - life) * 2.5), 0, 7); ctx.fill(); } else { const ang = p.a + t * 1.2, rr = p.rad * Math.max(s.w * box.w, s.h * box.h) * 0.7 + U; const cx = X(s.x) + Math.cos(ang) * rr, cy = Y(s.y) + Math.sin(ang) * rr * 0.5; ctx.globalAlpha = 0.9 * Math.min(1, life * 2); ctx.fillStyle = rgba(s.color, 1); ctx.fillRect(cx - U * 0.6, cy - U * 0.1, U * 1.2, U * 0.2); ctx.fillRect(cx - U * 0.1, cy - U * 0.6, U * 0.2, U * 1.2); } }
+          else if (k === 'flow') { const dir = s.w >= s.h, span = dir ? s.w : s.h, ph = ((t * 0.12 + p.seed) % 1); const fx = dir ? s.x - s.w / 2 + ph * s.w : p.x, fy = dir ? p.y : s.y - s.h / 2 + ph * s.h; const a = Math.sin(ph * 3.1416) * 0.55 * (1 - 0.4 * dark); ctx.globalAlpha = a; ctx.fillStyle = rgba(s.color, 1); const L = U * 3; if (dir) ctx.fillRect(X(fx) - L / 2, Y(fy) - U * 0.12, L, U * 0.24); else ctx.fillRect(X(fx) - U * 0.15, Y(fy) - L / 2, U * 0.3, L); }
           else if (k === 'water') { const b = Math.max(0, Math.sin(t * 3 + p.seed * 5)); const a = Math.pow(b, 4) * (1 - 0.4 * dark); if (a < 0.03) continue; ctx.globalAlpha = a; ctx.fillStyle = rgba(s.color, 1); ctx.fillRect(x - U * 0.8, y - U * 0.1, U * 1.6, U * 0.2); ctx.fillRect(x - U * 0.1, y - U * 0.5, U * 0.2, U * 1); }
         }
         ctx.restore();
@@ -326,8 +337,9 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
   // the quest's weather (point 192, point 247): code-drawn over the whole scene by the stage, dealt per quest by the location type's
   // allowed states; never read by the vision model. Today's stand-ins live in the slice page's stage (rain, fog).
   // Each kind lists the location types it can fall on (point 247: "some weather (eg snow, sandstorm) only on certain locations");
-  // clear is always allowed. A room marked indoor (its LOCATION file: rooms[].indoor) shows weather only through its windows and
-  // openings (the sky layer), never over the room itself.
+  // clear is always allowed. Point 248: "indoor can also have weather, e.g. ominous smokes": each kind is for outdoor rooms or for
+  // indoor ones (inside: true). A quest is dealt one of each: its outdoor weather falls on the outdoor rooms and shows through an indoor
+  // room's windows and openings (the sky layer); its indoor weather hangs in the air of the indoor rooms (rooms[].indoor).
   const ALL = ['Wilderness', 'Mountains / Frozen North', 'Caves / Undercity', 'Waterside', 'Wastes', 'Ruins', 'Settlement', 'Stronghold', 'Sanctum', 'Otherworld'];
   const WEATHER = {
     rain:      { label: 'Rain',      effect: 'slanted streaks over the scene, a darker grade', where: ['Wilderness', 'Waterside', 'Ruins', 'Settlement', 'Stronghold', 'Sanctum', 'Caves / Undercity'] },
@@ -336,13 +348,19 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
     fog:       { label: 'Fog',       effect: 'a pale veil, thicker toward the back', where: ['Wilderness', 'Waterside', 'Ruins', 'Settlement', 'Stronghold', 'Sanctum', 'Mountains / Frozen North', 'Otherworld'] },
     sandstorm: { label: 'Sandstorm', effect: 'blown sand streaming sideways, an ochre grade', where: ['Wastes'] },
     ashfall:   { label: 'Ashfall',   effect: 'grey ash drifting down, a smoky grade', where: ['Wastes', 'Otherworld'] },
+    gloom:     { inside: true, label: 'Gloom',  effect: 'ominous dark smoke creeping low along the floor, a darker grade', where: ['Caves / Undercity', 'Ruins', 'Stronghold', 'Sanctum', 'Otherworld', 'Settlement'] },
+    dusty:     { inside: true, label: 'Dusty',  effect: 'dust hanging in the air, catching any light, a dry grade', where: ['Ruins', 'Wastes', 'Settlement', 'Stronghold', 'Sanctum', 'Caves / Undercity', 'Mountains / Frozen North'] },
+    damp:      { inside: true, label: 'Damp',   effect: 'a cold wet haze and a stray drip from above, a cool grade', where: ['Caves / Undercity', 'Waterside', 'Ruins', 'Stronghold', 'Settlement', 'Mountains / Frozen North', 'Wilderness'] },
+    smoky:     { inside: true, label: 'Smoky',  effect: 'hearth or torch smoke hanging under the ceiling, a warm grade', where: ['Settlement', 'Stronghold', 'Wilderness', 'Mountains / Frozen North', 'Wastes', 'Waterside', 'Caves / Undercity'] },
+    chill:     { inside: true, label: 'Chill',  effect: 'frost creeping on the edges and every breath showing, a cold grade', where: ['Mountains / Frozen North', 'Ruins', 'Otherworld'] },
   };
   for (const w of Object.values(WEATHER)) w.where = w.where.filter((t) => ALL.includes(t));
-  // the weather a location type allows (clear always first)
-  const weatherFor = (locationType) => ['clear', ...Object.keys(WEATHER).filter((k) => WEATHER[k].where.includes(locationType))];
+  // the weather a location type allows for outdoor rooms, or for indoor ones (clear always first)
+  const weatherFor = (locationType, indoor = false) => ['clear', ...Object.keys(WEATHER).filter((k) => !!WEATHER[k].inside === indoor && WEATHER[k].where.includes(locationType))];
   // dealt AT RANDOM once per quest (point 247: "weather should be random yea? to make the same place varies"; point 192: once per quest):
-  // clear half the time, else one of the location type's other kinds, evenly. rand: the quest's seeded 0..1.
-  const dealWeather = (locationType, rand) => { const k = weatherFor(locationType); return rand < 0.5 || k.length === 1 ? 'clear' : k[1 + Math.floor(((rand - 0.5) / 0.5) * (k.length - 1)) % (k.length - 1)]; };
+  // clear half the time, else one of the location type's other kinds, evenly. rand: the quest's seeded 0..1. Call it twice a quest,
+  // once for the outdoor rooms and once (indoor true, its own rand) for the indoor rooms.
+  const dealWeather = (locationType, rand, indoor = false) => { const k = weatherFor(locationType, indoor); return rand < 0.5 || k.length === 1 ? 'clear' : k[1 + Math.floor(((rand - 0.5) / 0.5) * (k.length - 1)) % (k.length - 1)]; };
   const Particles = { TYPES, WEATHER, weatherFor, dealWeather, READ_PROMPT, emitters };
   if (typeof module !== 'undefined' && module.exports) module.exports = Particles;
   root.Particles = Particles;
@@ -353,7 +371,7 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
   const T = Particles.TYPES;
   document.getElementById('types').innerHTML = Object.entries(T).map(([k, t]) =>
     `<tr><td><span class="sw" style="background:${t.color}"></span> <b>${k}</b></td><td>${t.glow ? 'yes' : 'no'}</td><td>${t.area ? 'area' : 'point'}</td><td>${t.sources}</td><td>${t.effect}</td></tr>`).join('');
-  document.getElementById('weather').innerHTML = Object.entries(Particles.WEATHER).map(([k, w]) => `<tr><td><b>${w.label}</b></td><td>${w.effect}</td><td>${w.where.join(', ')}</td></tr>`).join('');
+  document.getElementById('weather').innerHTML = Object.entries(Particles.WEATHER).map(([k, w]) => `<tr><td><b>${w.label}</b></td><td>${w.inside ? 'indoor' : 'outdoor'}</td><td>${w.effect}</td><td>${w.where.join(', ')}</td></tr>`).join('');
   document.getElementById('prompt').textContent = Particles.READ_PROMPT('room background');
   // a little scene per type: a dark painted ground, the source drawn as a simple shape, the effect on top
   const SRC = {
@@ -368,6 +386,7 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
     sleep: [{ x: .5, y: .5, w: .05, h: .05 }], breath: [{ x: .45, y: .55, w: .03, h: .03 }],
     glint: [{ x: .5, y: .7, w: .4, h: .15 }], fumes: [{ x: .5, y: .72, w: .1, h: .05 }], swarm: [{ x: .5, y: .5, w: .12, h: .1 }],
     blood: [{ x: .5, y: .3, w: .04, h: .02 }], debris: [{ x: .5, y: .1, w: .2, h: .02 }], haze: [{ x: .5, y: .6, w: .6, h: .2 }],
+    hex: [{ x: .5, y: .55, w: .14, h: .14 }], arcs: [{ x: .5, y: .5, w: .25, h: .2 }], rime: [{ x: .5, y: .6, w: .1, h: .1 }], flow: [{ x: .5, y: .8, w: .8, h: .08 }],
   };
   const grid = document.getElementById('tiles'), scenes = [];
   for (const k of Object.keys(T)) {

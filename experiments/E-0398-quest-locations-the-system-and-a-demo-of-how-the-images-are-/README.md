@@ -235,6 +235,7 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
     - The 218 original LOCATIONs are drawn, except their last refusal retries. Slavers is on Batch.
     - The re-reads are queued, for glint, fumes, swarm, blood, debris and haze. The done markers were removed, so the driver reprocesses every type.
     - The driver loop is running in the background (`bulk-drive.mjs` every 4 min, logging to `bulk/drive.log`), with an error watcher on that log.
+    - Point 248 (after the /compact): four more types (hex, arcs, rime, flow; 39 in all) and indoor weather kinds (gloom, dusty, damp, smoky, chill) in `docs/design/particles.js`; 58 rooms and 53 sheets whose looks name the new sources were queued for re-reading (their saved reads deleted, so `bulk.py list` returns them); Waterside, Settlement and Otherworld were not cut yet and read them fresh.
     - Spent: about $31 on OpenAI. The designer said $13 of credit was left before the Slavers run, which comes to about $1.60.
   - **Still to do, in order:**
     1. **When every type has `bulk/<type>/done`:**
