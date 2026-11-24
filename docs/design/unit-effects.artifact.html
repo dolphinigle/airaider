@@ -166,7 +166,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
       <div style="display:flex;flex-direction:column;gap:10px;min-width:0">
         <p>When a sheet is cut into frames, the cheap vision model (Haiku now, the provider's cheapest in the shipped game) reads every frame once. It gives two things:</p>
         <ul class="rules">
-          <li><b>The body's points:</b> <code>head</code>, <code>mouth</code>, <code>neck</code> (a charm or ward hangs here), <code>chest</code>, each <code>hand</code>, the <code>belt</code> (bombs, flasks) and the <code>feet</code> line.</li>
+          <li><b>The body's points:</b> <code>head</code>, <code>mouth</code>, <code>neck</code> (a charm or ward hangs here), <code>chest</code>, each <code>hand</code>, the <code>belt</code> (bombs, flasks) and the <code>ground</code> point (where it meets the ground, or the spot under a flying unit).</li>
           <li><b>Each held item</b> (up to two: a sword and shield, two daggers, a staff and a book): its <b>shape</b> from the list below and the points that shape needs. Every point is a fraction of the frame, as with the particle sources.</li>
           <li><b>The sprite's own sources</b> (A6), from the same TYPES list and READ prompt as the rooms, with the kind "unit sprite".</li>
         </ul>
@@ -211,7 +211,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
             <text x="226" y="112">grip · hand</text><line x1="224" y1="108" x2="216" y2="94" stroke="var(--muted)"/>
             <text x="286" y="62">head</text><line x1="284" y1="58" x2="272" y2="46" stroke="var(--muted)"/>
             <text x="296" y="26">tip</text>
-            <text x="200" y="266">feet</text>
+            <text x="200" y="266">ground</text>
           </g>
           <text x="10" y="292" font-family="Inter, sans-serif" font-size="12" fill="var(--muted)">gold: points read per frame · blue: where a cast or shot leaves</text>
         </svg>
@@ -224,8 +224,8 @@ code { font-family: var(--mono); font-size: 12.5px; }
     <div class="scroll"><table><thead><tr><th>Channel</th><th>What it is</th><th>Anchored to</th><th>Limit</th><th>Shows</th></tr></thead><tbody>
       <tr><td>held item</td><td>A glow over the item or its head, with an emitter at the head or emit point (embers, drips, sparks)</td><td>the shape's points</td><td>1 glow</td><td>A1, A3, A6, C1, C2, D1</td></tr>
       <tr><td>aura</td><td>A soft outline glow around the figure</td><td>the figure's outline</td><td>1</td><td>A2, A5, A6, B1, B11, B14</td></tr>
-      <tr><td>ground</td><td>A ring or mark at the feet</td><td>feet</td><td>1</td><td>A4, B3</td></tr>
-      <tr><td>body</td><td>Particle emitters from the points (any TYPE and the new ones below)</td><td>head, mouth, core, feet</td><td>the sprite's own + 2 states</td><td>A3, A4, A6, B2, B5-B8, B10, B13, D3, D4, E1, E2</td></tr>
+      <tr><td>ground</td><td>A ring or mark at the ground point</td><td>ground</td><td>1</td><td>A4, B3</td></tr>
+      <tr><td>body</td><td>Particle emitters from the points (any TYPE and the new ones below)</td><td>head, mouth, neck, chest, hand, belt, ground</td><td>the sprite's own + 2 states</td><td>A3, A4, A6, B2, B5-B8, B10, B13, D3, D4, E1, E2</td></tr>
       <tr><td>shader</td><td>The figure's colour: tint, desaturate, see-through, sheen, flash</td><td>the figure</td><td>1 standing + flashes</td><td>A3-A5, B4, B12, B13, E3</td></tr>
       <tr><td>pose</td><td>Which frame plays: idle, kneel, battle cry, victory, corpse</td><td>the sheet</td><td>1</td><td>B4, B10, B15, C10, C11, C13</td></tr>
       <tr><td>event</td><td>Trails, shots, casts, impacts, threads between units, ground marks (a scorch)</td><td>points of both units</td><td>one beat at a time</td><td>C1-C14, D1, D2, D5</td></tr>
