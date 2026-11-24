@@ -15,7 +15,8 @@ const out = path.join(here, 'demo'); fs.mkdirSync(out, { recursive: true });
 
 // The type's cast colour (Enemy Concepts) rims the boss, its sign.
 const RIM = { Greenskins: 'storm yellow-green (#d8e04a)', Inquisitors: 'holy gold (#f0c24a)', Slimes: 'acid green (#a8f03c)', Dragons: 'ember orange (#ff8a3c)' };
-const rim = t => { if (!RIM[t]) throw new Error('no rim colour for the type ' + t + ' (add it to RIM)'); return RIM[t]; };
+// E-0403's rows carry their type's cast colour as `rim` (quotas.json), so every type has one.
+const rim = (t, sp) => { if (sp?.rim) return sp.rim; if (!RIM[t]) throw new Error('no rim colour for the type ' + t + ' (add it to RIM)'); return RIM[t]; };
 // Each boss's hostile look and its splash pose toward the viewer, by its type's menace (Greenskins brutal joy, Inquisitors cold
 // contempt, Slimes predatory hunger).
 // The personality is its traits only (as the sprite call), so a habit ("strokes her small slimes like pets") adds no friendly beat or
@@ -101,7 +102,7 @@ export function bossSplashPrompt(sp, d) {
     sp.people ? 'Mood: a villain meeting the heroes: dangerous, hostile and in command, the threat aimed straight at the viewer; still attractive and appealing, never ugly or grotesque; no friendly smile and no flirting.'
       : 'Mood: a monster meeting the heroes: dangerous, hostile and in command, the threat aimed straight at the viewer.',
     `Splash: the whole figure from ${ends} inside the image, large, seen from a full-body distance with the camera a little below ${beast ? 'the middle of the figure' : 'chest height'} so the boss looms over the viewer, a clear band of empty background on every side: above the head, below the ${blob(sp) ? 'base' : 'feet'}, and beyond the wingtips, tail and reaching limbs, ${beast ? 'the head, eyes and jaws fully visible and turned' : 'the face fully visible and turned'} toward the viewer; ${d.pose}.`,
-    `Light: a strong rim light in ${rim(sp.type)} outlines the whole figure.`,
+    `Light: a strong rim light in ${rim(sp.type, sp)} outlines the whole figure.`,
     ...(blob(sp) ? ['The jelly is dense and deep-toned, glossy, lit from inside by its own glow, and solid against the background: the background never shows through it.'] : []),
     ...(sp.people && !sp.jelly ? ['The clothes are whole and undamaged.', 'Every layer the outfit names is drawn in full and opaque.'] : []),
     line(merc, 'Writing'),
