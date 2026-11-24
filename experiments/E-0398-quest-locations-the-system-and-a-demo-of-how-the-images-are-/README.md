@@ -230,6 +230,27 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
     5. `bulk-drive.mjs` drives steps 2-4 in a loop and logs to `bulk/drive.log`.
   - `bulk/` is git-ignored: the images and their reads.
   - No game integration yet. The enemy presentation comes next, and Claude stops and asks.
+  - **State at 2026-11-24 ~04:20 UTC (written for the /compact):**
+    - All 230 LOCATIONs are designed and pass the checker.
+    - The 218 original LOCATIONs are drawn, except their last refusal retries. Slavers is on Batch.
+    - The re-reads are queued, for glint, fumes, swarm, blood, debris and haze. The done markers were removed, so the driver reprocesses every type.
+    - The driver loop is running in the background (`bulk-drive.mjs` every 4 min, logging to `bulk/drive.log`), with an error watcher on that log.
+    - Spent: about $31 on OpenAI. The designer said $13 of credit was left before the Slavers run, which comes to about $1.60.
+  - **Still to do, in order:**
+    1. **When every type has `bulk/<type>/done`:**
+       - list what is missing with `node bulk.mjs missing <type>`;
+       - rewrite any new refusals plainer in `curios/refusals.py` (the FIX table), apply it, run `node bulk.mjs resubmit <type>`, remove that type's `done` and let the driver finish it.
+    2. **Code checks over the whole set**, never viewing images:
+       - from each `report.json`: rooms whose walking band keyed out (`ground_keyed` > 0.02), curios with an empty state or touching the sheet edge;
+       - particle reads that failed;
+       - list the flagged images for the designer's re-roll pick. Do not re-roll on my own.
+    3. **A samples page:** `SAMPLES="type/enemy,type/enemy" python3 slice/build.py` writes `slice/samples.html`. Pick 2 LOCATIONs, for example a Slavers one and a Dragons one with glint; it must stay under 16 MB. Publish it as a new artifact.
+    4. **Records:**
+       - this README's Result and Verdict;
+       - `docs/findings.md`: the lean Haiku read, the sheet read mapped onto cuts, the shape cutter, the refusal patterns, the 1M enqueued-token batch limit, the driver-crash lesson, and the costs;
+       - NOW;
+       - commit, rebase and merge.
+    5. **Stop and ask the designer.** The enemy presentation is next: sprites for (type, archetype, rank), and a boss's splash before its sprites (point 244). Slavers enters the engine's `foes.json` with its sprites (point 245).
 
 ## Verdict
 
