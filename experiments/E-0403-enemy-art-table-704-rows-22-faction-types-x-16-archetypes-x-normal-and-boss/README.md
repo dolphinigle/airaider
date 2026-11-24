@@ -28,7 +28,8 @@ The designer (D-1103 point 286): "create the full (enemy type x archetype x [nor
 
 ## Next
 
-1. **The retune** (point 298, agent running): monsters about 15% attractive and 10% cute (at most 4 cute a type, spiteful, never a person), women athletic about 10%; log `retune.json`; `check.mjs` ok.
-2. Commit; run `node stats.mjs`; give the designer statistics and a few sample rows, never the whole table (point 293).
-3. Then, only if the designer wants it: the Enemies tab on the Unit Art Roster (E-0359 `roster.py`, https://claude.ai/artifact/5QZxedoXwV5zCT3rWi5xei).
-4. No image run until the designer allows it (point 289). Cost on Batch: about $20 a version (352 normal sheets, 352 boss splashes and sheets, effects reads, edge redraws), about $40 for male and female (FT-034).
+The table stands (point 299: "ok sounds good"). Retune done (76 rows, `retune.json`; monsters attractive 32, cute 21; women athletic 10%); `stats.md` current.
+
+1. **Poses** (point 299: "next is posing right? again, pls check merc posing rules. again, this will later be redone so just do a light pass on critics"): read E-0206 `pose-writer-rules.md` in full first (one cell per pose, only the attack spans two; 15-30 words, feet named, the weapon in every box, narrow boxes upright, raised things at head height or below, wind-ups inside the figure's width) and E-0401's README and `specs.json` (its poses for 18 foes, the enemy face line, the third foe layout's ten boxes, the designer's rulings 274-286). Writers by the same five type groups (Opus, two at a time), `poses/<slug>.json`, plus a small code check (every row's boxes, word counts, banned words); then ONE light critic pass (point 299).
+2. Then the designer's statistics and a few samples; no image run until the designer allows it (point 289; about $20 a version on Batch).
+3. Optional: the Enemies tab on the Unit Art Roster (E-0359 `roster.py`).
