@@ -2,7 +2,7 @@
 
 > The status board: live state only, in these four sections, under 10 KB (`rec.mjs check` enforces both). **Rewrite it, never append:** what is done leaves (its record is the decision, the experiment or the commit), deferred ideas go to [future-todo.md](future-todo.md), balance feedback to [balancer-todo.md](balancer-todo.md), working rules to `AGENTS.md`. The board before the 2026-11-18 rewrite: `git show e02a51e4e:docs/NOW.md`.
 
-**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1114, E-0400 (D-1076 reserved: the manpower limit and Prestige held, awaiting the designer) (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
+**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1114, E-0401 (D-1076 reserved: the manpower limit and Prestige held, awaiting the designer) (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
 
 ## In flight
 
@@ -18,8 +18,8 @@
   - **Now, step 1 (quest locations, with the skill checks folded in):** the Quest Locations page (E-0398, https://claude.ai/artifact/KDdizXRfpkNVwTi889waX1; D-1103 points 199-214).
     - **Done (points 199-249), awaiting the re-roll pick:** E-0398 v34, all 230 LOCATIONs drawn and read; samples https://claude.ai/artifact/St2DH29J34cKsr4B2bmDkW; flags in its `flags.txt`.
     - **Done (points 250-271): unit effects, approved for v5.** System https://claude.ai/artifact/TNVFvjzDNunAumXZtJTQWR, goals https://claude.ai/artifact/FaG48FXj9XuNG9ZTHj7ajj, trial E-0399 https://claude.ai/artifact/7iJN9y8dsnLMtoyLLDE2gM.
-    - **Next (point 271): enemy design.** Alongside it, Haiku reads all 810 v3 merc sets in the background (`tools/fx-read.py`, merc layout, the skill or fight style as the hint, about $5, `.fx.json` beside each set's frames; the 378 thrall sets not asked).
-    - **Running at the compact: E-0398 v35** brightness re-read (`restrength.mjs`, 8 of 11 types done, 0 failed; `bulk/restrength.log`). If stopped, rerun (it resumes); when done, put the strength counts in E-0398's v35 result.
+    - **Now (point 272): enemy concepts,** one per (type, archetype, rank); a sample of three types on Enemy Concepts (https://claude.ai/artifact/BoHo26HZus33A5KR8j7aUK), awaiting the designer before the other 19.
+    - **Running: E-0400,** Haiku reads all 810 v3 merc sets (`run.py` there, resumes; `.fx.json` beside each set's frames). **E-0398 v35** brightness re-read (`restrength.mjs`, resumes; `bulk/restrength.log`); when done, put the strength counts in E-0398's v35 result.
   - **Sound:** the Kenney packs are in `/home/irvan/airaider-assets/sound/` (point 198); Sonniss GDC 2026 is unpacked beside them (347 WAVs, a sampler).
 - **Enemy sheets:** E-0388's set is in the game (21 of 22); E-0393's third layout stands; the death cue is in the effects system (point 250). Next after the effects trial: sprites per type, archetype and rank, a boss's splash first (point 244).
 

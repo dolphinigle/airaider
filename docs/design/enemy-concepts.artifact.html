@@ -1,0 +1,347 @@
+<title>Enemy Concepts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* The Foe Archetypes page's look (its sibling). Rows: one archetype; columns: common, elite, boss. Every concept is Claude's draft (D-1103 point 272). */
+:root {
+  --bg: #f3f4f6; --panel: #ffffff; --ink: #1b2230; --muted: #5b6474; --line: #d9dde4;
+  --gold: #a8740d; --gold-soft: #f6ead0; --info: #3c5a99; --info-soft: #e1e8f6; --risk: #b23a2e; --risk-soft: #f6dedb;
+  --melee: #b5532a; --ranged: #2f7d4f; --magic: #6a48b8; --spirit: #a07a10;
+  --elite: #3c5a99; --boss: #b23a2e;
+  --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12161d; --panel: #1a2029; --ink: #e6e9ef; --muted: #98a1b1; --line: #2c3441;
+  --gold: #e5b14a; --gold-soft: #3a2f17; --info: #8eaaf0; --info-soft: #1e2a45; --risk: #ef7b6e; --risk-soft: #3d1f1c;
+  --melee: #ee8a5c; --ranged: #6cc690; --magic: #b39af0; --spirit: #e8c25a; --elite: #8eaaf0; --boss: #ef7b6e; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #12161d; --panel: #1a2029; --ink: #e6e9ef; --muted: #98a1b1; --line: #2c3441;
+  --gold: #e5b14a; --gold-soft: #3a2f17; --info: #8eaaf0; --info-soft: #1e2a45; --risk: #ef7b6e; --risk-soft: #3d1f1c;
+  --melee: #ee8a5c; --ranged: #6cc690; --magic: #b39af0; --spirit: #e8c25a; --elite: #8eaaf0; --boss: #ef7b6e; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.55; margin: 0; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-block: 40px 72px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 36px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.1; margin: 0; text-wrap: balance; }
+h1 { font-size: 44px; } h2 { font-size: 30px; } h3 { font-size: 22px; }
+p { margin: 0; max-width: 80ch; }
+header, section { display: flex; flex-direction: column; gap: 14px; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.lede { color: var(--muted); font-size: 16px; }
+.tag { display: inline-flex; align-items: center; font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.tag.pro { color: var(--gold); background: var(--gold-soft); }
+.tag.open { color: var(--info); background: var(--info-soft); }
+.sec-head { display: flex; flex-direction: column; gap: 6px; border-bottom: 2px solid var(--ink); padding-bottom: 8px; }
+.rules { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.rules li { padding: 2px 0 2px 14px; border-left: 2px solid var(--gold); max-width: 86ch; }
+.rules li.open { border-left-color: var(--info); }
+.rules b { font-weight: 600; }
+.note { font-size: 13px; color: var(--muted); }
+
+.tabs { display: flex; flex-wrap: wrap; gap: 8px; position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); padding-block: 10px; border-bottom: 1px solid var(--line); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.tabs button { font-family: var(--display); font-size: 19px; font-weight: 600; letter-spacing: .02em; padding: 6px 16px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.tabs button[aria-selected="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.tabs button:focus-visible { outline: 2px solid var(--info); outline-offset: 2px; }
+
+.typehead { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 16px 28px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
+.typehead .facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 14px; font-size: 14px; align-content: start; }
+.typehead .facts dt { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+.typehead .facts dd { margin: 0; min-width: 0; }
+.swatches { display: flex; gap: 6px; flex-wrap: wrap; }
+.swatches span { width: 26px; height: 26px; border-radius: 6px; border: 1px solid var(--line); }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip { font-family: var(--mono); font-size: 11px; letter-spacing: .03em; padding: 2px 8px; border-radius: 6px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+.chip.res { color: var(--info); border-color: var(--info); }
+.chip.weak { color: var(--risk); border-color: var(--risk); }
+
+.classhead { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; border-left: 5px solid var(--c); padding-left: 10px; margin-top: 10px; }
+.classhead h3 { color: var(--c); }
+.colheads, .row { display: grid; grid-template-columns: 170px repeat(3, minmax(0, 1fr)); gap: 10px; }
+.colheads div { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding-left: 2px; }
+.colheads .e { color: var(--elite); } .colheads .b { color: var(--boss); }
+.row { padding-block: 10px; border-top: 1px solid var(--line); }
+.arch { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.arch b { font-family: var(--display); font-size: 20px; font-weight: 600; line-height: 1.1; }
+.arch .role { font-size: 13px; color: var(--muted); }
+.lean { font-family: var(--mono); font-size: 11px; color: var(--muted); letter-spacing: .04em; }
+.lean i { font-style: normal; color: var(--c); letter-spacing: 1px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.card.elite { border-top: 3px solid var(--elite); }
+.card.boss { border-top: 3px solid var(--boss); }
+.card .top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.card .nm { font-weight: 600; font-size: 15px; line-height: 1.25; }
+.card .h { font-family: var(--mono); font-size: 11px; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.card .who { font-size: 12px; color: var(--muted); }
+.card .look { font-size: 13.5px; line-height: 1.45; }
+.card .fx { font-family: var(--mono); font-size: 11px; color: var(--muted); border-top: 1px dashed var(--line); padding-top: 6px; }
+.rk { display: none; font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; }
+.card.elite .rk { color: var(--elite); } .card.boss .rk { color: var(--boss); } .card.common .rk { color: var(--muted); }
+
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+.scroll { overflow-x: auto; }
+
+@media (max-width: 820px) {
+  .typehead { grid-template-columns: minmax(0, 1fr); }
+  .colheads { display: none; }
+  .row { grid-template-columns: minmax(0, 1fr); }
+  .rk { display: block; }
+}
+@media (prefers-reduced-motion: no-preference) { .tabs button { transition: background .15s, color .15s; } }
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">airaider v5 · enemy presentation · D-1103 point 272 · 2026-11-24</div>
+  <h1>Enemy Concepts</h1>
+  <p class="lede">One concept for every (enemy type, archetype, rank): what each of the 1,056 sprite sheets will show. A sample of three types first, picked to be unlike each other: a monster people (Greenskins), a human-role people (Inquisitors) and a creature with no body plan (Slimes). Every concept here is <span class="tag pro">Claude's draft</span> for the designer to review.</p>
+</header>
+
+<section>
+  <div class="sec-head"><div class="eyebrow">1</div><h2>How the ranks differ</h2></div>
+  <ul class="rules">
+    <li><b>The role reads the same at every rank.</b> A rank keeps its archetype's weapon family and stance: a Heavyweight always swings something two-handed and slow, a Sniper always has the long launcher. A player learns the role from the shape, then the rank from the size and finish.</li>
+    <li><b>Common:</b> the rank and file. Plain gear in the type's palette, one clear weapon that reads at sprite size, a body the type's own.</li>
+    <li><b>Elite:</b> the same role a step up, about 10% taller. Finer or heavier gear and one signature piece: a trophy, a banner, a rune-cut or gilded weapon. Its enemy mod and its aura are drawn by code, never painted (the effects system).</li>
+    <li><b>Boss:</b> a champion with a title, 20-40% taller, with something no common has: a mount, an outsized weapon, a crown, a whole creature trapped inside. Splash art first, then its sheet drawn from the splash (point 244).</li>
+    <li><b>The sheet draws no effects.</b> The weapon shows whole in every pose; glow, trails, casts and impacts are the effects system's. Each card's last line names the item the read will find and where a cast leaves from, so the system has something to hang its effects on.</li>
+    <li><b>A foe's hit has no element</b> (only a merc's does), so each type gets a <b>cast colour</b> of its own for its casters' beams, orbs and glows. Drawn from the type's flavour, never from its Weakness, so a colour never lies about a matchup.</li>
+    <li><b>The art rules are the mercs'.</b> People are hot but SFW: men hunks, women sexy; adults only, goblins included (small, wiry, sharp-featured grown-ups, never childlike). The human-role types field the game's nine peoples, men and women.</li>
+  </ul>
+</section>
+
+<nav class="tabs" role="tablist" aria-label="Enemy type" id="tabs"></nav>
+<div id="type"></div>
+
+<section>
+  <div class="sec-head"><div class="eyebrow">3</div><h2>The count</h2></div>
+  <div class="scroll"><table>
+    <thead><tr><th>What</th><th>How many</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td>Sprite sheets</td><td>1,056</td><td>22 drawn types (Unknown borrows the others) × 16 archetypes × 3 ranks (point 152, Slavers added at point 245)</td></tr>
+      <tr><td>Boss splash art</td><td>352</td><td>one per (type, archetype) boss, drawn before its sheet (point 244)</td></tr>
+      <tr><td>Concepts in this sample</td><td>144</td><td>3 types × 48</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">The type's leaning (1 rare to 3 common, Foe Archetypes section 6) is shown beside each archetype: a rare one is still drawn, since every combination can be dealt.</p>
+</section>
+</div>
+
+<script>
+const CLS = { Melee: '--melee', Ranged: '--ranged', Magic: '--magic', Spirit: '--spirit' };
+const ARCH = [
+  ['Melee', 'Guardian', 'tank: holds the front'], ['Melee', 'Heavyweight', 'slow, big hits'], ['Melee', 'Rogue', 'fast hits, dies fast'], ['Melee', 'Balanced Fighter', 'the plain fighter'],
+  ['Ranged', 'Sniper', 'slow big shots from the back'], ['Ranged', 'Shooter', 'steady fast shots'], ['Ranged', 'Thrower', 'throws from the front'], ['Ranged', 'Alchemist', 'bombs, poison, brews'],
+  ['Magic', 'Hexer', 'weakens and slows the squad'], ['Magic', 'Area Damage Wizard', 'hits every merc at once'], ['Magic', 'Single Target Wizard', 'one big bolt'], ['Magic', 'Frontline Mage', 'an elemental blade in front'],
+  ['Spirit', 'Support Mage', 'buffs, shields, small heals'], ['Spirit', 'Witch', 'marks, burns, curses'], ['Spirit', 'Paladin', 'tank who lifts the line'], ['Spirit', 'Animal Master', 'fights through its animal'],
+];
+// each concept: [name, height cm, who, look, item for the read · where a cast leaves]
+const TYPES = [
+ { id: 'greenskins', name: 'Greenskins', res: 'Frost', weak: 'Fire',
+   who: 'Orcs, big and broad (men hunks, women strong and sexy), and goblins: small adult skirmishers. Wolf and boar riders.',
+   palette: ['#6f7f3a', '#8a4b2a', '#5d6066', '#d9cfb4', '#a8302a'], paletteName: 'olive and moss skin, rust leather, iron, bone, red war paint',
+   cast: 'storm yellow-green: crackle from copper-wound totems and bone wands', castTone: '#d8e04a',
+   lean: [1,3,2,3, 1,2,2,2, 1,1,1,1, 1,2,1,2],
+   rows: [
+   [['Orc Plankwall', 210, 'orc man', 'Bare-chested orc crouched behind a door-sized shield of nailed planks and iron bands, a short spiked club in the other fist.', 'shield + haft'],
+    ['Orc Ironhide', 225, 'orc woman', 'Muscular orc woman in riveted scrap plate, a tower shield with a boar skull bolted to its face, a flanged cudgel.', 'shield + haft'],
+    ['The Gate Warden', 270, 'orc man', 'A giant orc carrying a torn-off fortress gate as his shield, chains wrapped round both forearms, a crown of hammered helmets.', 'shield + unarmed (the gate slams)']],
+   [['Orc Bruiser', 205, 'orc man', 'Huge bare-chested orc, a spiked pauldron and a strap harness, a two-handed iron cleaver-axe (today\'s E-0393 sheet).', 'haft: the axe head glows'],
+    ['Orc Skullsplitter', 220, 'orc woman', 'Broad-shouldered orc woman in a hide kilt and chest wrap, white skull paint on her face, a maul made of an anvil on a log.', 'haft'],
+    ['The Tusk Warchief', 280, 'orc man', 'A towering orc in a mantle of wolf pelts, the helmets of beaten foes hung on a rack on his back, a double-bladed great axe taller than a goblin.', 'haft']],
+   [['Goblin Cutter', 135, 'goblin man', 'Wiry goblin with long ears, a leather vest and bandaged hands, two notched knives held low.', 'blade ×2'],
+    ['Goblin Nightblade', 140, 'goblin woman', 'Lithe goblin woman in black wraps and a hood, soot stripes over the eyes, twin hooked sickles.', 'blade ×2'],
+    ['The Red Fang', 200, 'orc woman', 'A lean, tall orc assassin, red paint across her eyes, a long coat sewn with stolen knives, a curved fang-blade in each hand.', 'blade ×2']],
+   [['Orc Raider', 200, 'orc man', 'Orc in a studded jerkin, a heavy chopping sword in one hand, a wooden buckler slung on his back.', 'blade'],
+    ['Orc Veteran', 215, 'orc woman', 'Scarred orc woman with one iron pauldron and a necklace of tusks, a long notched blade in both hands.', 'blade'],
+    ['The Pit Champion', 260, 'orc man', 'An oiled pit fighter with chain wraps on his arms and a champion\'s belt of iron plates, a slab greatsword.', 'blade']],
+   [['Goblin Longshot', 135, 'goblin man', 'A goblin with a bow twice his height, a quiver of long black arrows, a feathered cap.', 'launcher (bow)'],
+    ['Goblin Harpooner', 140, 'goblin woman', 'Goblin woman behind a heavy crossbow on a forked prop stick, a barbed harpoon bolt loaded, goggles pushed up.', 'launcher (crossbow)'],
+    ['Old One-Eye', 240, 'orc man', 'A grey-tusked orc with an eyepatch, a siege crossbow braced on his shoulder, a bandolier of iron bolts as long as spears.', 'launcher (crossbow)']],
+   [['Goblin Archer', 130, 'goblin woman', 'Goblin in a patched hood, a short horn bow, arrows stuck in the ground at her feet.', 'launcher (bow)'],
+    ['Goblin Sharpshot', 140, 'goblin man', 'Goblin in a feathered cloak, a recurve bow and bone-tipped arrows, war-paint dots across his cheeks.', 'launcher (bow)'],
+    ['The Boomstick Boss', 230, 'orc woman', 'A strapping orc woman with a hand cannon of six scrap barrels bound with wire, a powder horn and fuse cord across her chest.', 'launcher (gun)']],
+   [['Orc Spearchucker', 200, 'orc man', 'Orc with a bundle of crude javelins on his back and one cocked to throw, a hide skirt and shin wraps.', 'thrown (javelin)'],
+    ['Orc Axe-Hurler', 210, 'orc woman', 'Orc woman with a harness of throwing axes across her chest and a hatchet in each hand.', 'thrown (axe)'],
+    ['The Rock-Thrower', 290, 'orc man', 'The clan\'s biggest orc, a boulder held over his head, a sling bag of rocks at his hip, handprints painted on his bare torso.', 'thrown (boulder)']],
+   [['Goblin Bomber', 130, 'goblin man', 'Goblin in a soot-stained apron with a satchel of clay pots, one held up with its fuse lit.', 'thrown (bomb)'],
+    ['Goblin Sapper', 140, 'goblin woman', 'Goblin woman in brass goggles, a powder keg on her back, a belt of corked flasks, a lit fuse-stick.', 'thrown (flask)'],
+    ['The Brew-Mother', 215, 'orc woman', 'A broad orc woman with a bubbling still on her back, its tubes feeding a long flinging ladle, a necklace of corks.', 'thrown (ladle flings brew)']],
+   [['Goblin Hexer', 130, 'goblin man', 'Goblin under a carved wooden mask, a rattle staff hung with teeth and little bones.', 'focus · casts from the rattle'],
+    ['Goblin Mojo-Man', 140, 'goblin man', 'Goblin in a cloak of feathers and bells, a stitched doll in one hand and a long pin in the other.', 'focus (doll) · casts from the doll'],
+    ['The Great Mask', 235, 'orc man', 'An old orc shaman under a mask as tall as his torso with eyes painted all over it, a staff of tied skulls.', 'focus · casts from the mask\'s mouth']],
+   [['Goblin Storm-Caller', 135, 'goblin woman', 'Goblin woman with a totem staff topped by a copper rod and a bird skull, her hair standing up on end.', 'focus · casts from the rod'],
+    ['Orc Sky-Shaman', 215, 'orc man', 'Orc in a horned headdress and bead strings, a staff made from a lightning-split branch bound in copper.', 'focus · casts from the split'],
+    ['The Storm Mother', 245, 'orc woman', 'An orc shamaness in a cloak of storm-crow feathers, a whole totem pole carried on her shoulder, copper rings at its top.', 'focus · casts from the pole\'s top']],
+   [['Goblin Sparker', 130, 'goblin man', 'Goblin with a bone wand tipped with a copper nail, a satchel of lodestones, singed eyebrows.', 'focus (wand) · casts from the tip'],
+    ['Goblin Zapper', 140, 'goblin woman', 'Goblin woman with a forked copper staff, burn-scarred gloves, frizzled hair tied up in a rag.', 'focus · casts from the fork'],
+    ['The Lightning-Eye', 240, 'orc man', 'A one-eyed orc shaman with a lodestone set in the empty socket, a long copper-wound spear-staff.', 'focus · casts from the eye and the staff']],
+   [['Orc Thunderfist', 205, 'orc man', 'Bare-chested orc with copper knuckle bands and wire-wrapped forearms, fists up.', 'unarmed: the fists glow'],
+    ['Orc Storm-Axe', 215, 'orc woman', 'Orc woman with a copper-inlaid war axe and a lightning rune shaved into the side of her scalp.', 'haft'],
+    ['The Storm-Blade', 265, 'orc man', 'A huge orc warlord-shaman in a totem headdress with a copper-wound greatsword.', 'blade']],
+   [['Goblin Drummer', 135, 'goblin man', 'Goblin with a hide war drum on a strap and two bone drumsticks.', 'focus (drum) · casts from the drum'],
+    ['Orc War-Chanter', 210, 'orc woman', 'Orc woman with a long horn trumpet and a staff hung with clan tokens.', 'focus · casts from the horn'],
+    ['The Big Drum', 260, 'orc man', 'An orc chief-priest with a drum as big as a cart wheel on his back, beating it with a club over his shoulder.', 'focus (drum)']],
+   [['Goblin Bone-Witch', 130, 'goblin woman', 'Goblin woman in a tattered shawl and bone jewellery, a rat-skull staff.', 'focus · casts from the skull'],
+    ['Orc Blood-Witch', 210, 'orc woman', 'Tall, curvy orc witch in a hide wrap with red handprints painted on her skin, a curved ritual knife and a bowl.', 'focus (bowl) · casts from the bowl'],
+    ['The Swamp Mother', 235, 'orc woman', 'A voluptuous orc witch in a gown of moss and reeds, a staff grown from a dead tree with crows perched on it.', 'focus · casts from the staff']],
+   [['Orc Totem-Guard', 210, 'orc man', 'Orc with a round shield painted with a clan eye and a short totem mace.', 'shield + haft'],
+    ['Orc Banner-Bearer', 220, 'orc woman', 'Orc woman with the clan banner on a pole strapped to her back, a shield and a hammer.', 'shield + haft'],
+    ['The Clan Father', 270, 'orc man', 'A huge grey orc in hide and iron, an ancestor-skull shield, a war banner of clan trophies on his back.', 'shield + haft']],
+   [['Goblin Wolf Rider', 180, 'goblin man on a wolf', 'Goblin riding a lean grey wolf, a short spear in hand; the wolf bites.', 'companion (wolf) + point'],
+    ['Orc Boar Rider', 230, 'orc woman on a boar', 'Orc woman on a tusked war boar in iron barding, a cleaver in her hand.', 'companion (boar) + blade'],
+    ['The Beast Chief', 300, 'orc man on a dire wolf', 'An orc chief in a pelt cloak riding a scarred dire wolf the size of a horse, a hooked spear.', 'companion (dire wolf) + point']],
+ ]},
+ { id: 'inquisitors', name: 'Inquisitors', res: 'Dark', weak: 'Frost',
+   who: 'Zealous witch hunters of all nine peoples, men and women: knights, crossbows, priests. Men hunks, women sexy, all in their order\'s white and crimson.',
+   palette: ['#f2efe6', '#9e1f2a', '#c9a13b', '#2b2d33', '#7a6248'], paletteName: 'white surcoats, crimson hoods, gold trim, blackened steel, wax seals',
+   cast: 'holy gold, with pyre fire on the burning blades and censers', castTone: '#f0c24a',
+   lean: [2,1,1,2, 2,1,1,1, 1,1,2,3, 2,1,3,1],
+   rows: [
+   [['Shield Brother', 190, 'northerner man', 'Square-jawed man in a white surcoat over mail, a tall shield painted with a gold sun, a flanged mace.', 'shield + haft'],
+    ['Bastion Sister', 200, 'orc woman', 'Muscular orc woman in polished white plate, a kite shield wrapped in prayer chains, a warhammer.', 'shield + haft'],
+    ['The Wall of Saints', 250, 'dragonkin man', 'A towering dragonkin knight in gold-chased plate, a shield like a cathedral door with relic boxes set into it.', 'shield + haft']],
+   [['Headsman Acolyte', 195, 'westerner man', 'Bare-chested man in a crimson hood and leather apron, a headsman\'s axe over his shoulder.', 'haft'],
+    ['Flagellant Brute', 210, 'wolfkin man', 'Heavily muscled wolfkin with old scourge scars across his back, a spiked two-handed maul, chains for a belt.', 'haft'],
+    ['The Lord Executioner', 255, 'orc man', 'A colossal orc in a crimson mantle and a gilt half-mask, a great axe with a blade the size of a door.', 'haft']],
+   [['Witch-Finder', 175, 'elf woman', 'Elf woman in a long black coat and a wide-brimmed hat, twin silver stilettos.', 'blade ×2'],
+    ['Silent Sister', 180, 'catkin woman', 'Masked catkin woman in a fitted grey habit slit at the thigh, a hooked dagger in each hand.', 'blade ×2'],
+    ['The Mother Confessor', 205, 'southerner woman', 'A tall, striking woman in a crimson habit with a gold collar, two long thin knives, a ring of iron keys at her belt.', 'blade ×2']],
+   [['Inquisition Blade', 185, 'easterner man', 'Man in a white tabard with a red seal on the chest over a gambeson, an arming sword.', 'blade'],
+    ['Knight of the Pyre', 195, 'southerner woman', 'Woman in a fitted breastplate with a flame-shaped crest, a longsword held in both hands.', 'blade'],
+    ['The High Templar', 235, 'westerner man', 'A heroic knight in white-and-gold plate and a crimson cape, a bastard sword with a gold sun for a pommel.', 'blade']],
+   [['Bolt Warden', 180, 'westerner woman', 'Woman in a leather coat and wide hat with a heavy crossbow and its windlass.', 'launcher (crossbow)'],
+    ['Heretic Hunter', 190, 'elf man', 'Elf with a long arbalest and silver-tipped bolts, a lens on a chain over one eye.', 'launcher (crossbow)'],
+    ['The Eye of Judgement', 225, 'dragonkin woman', 'A dragonkin woman in gilded scale with a crossbow as long as she is tall, its sight a gold ring shaped like a halo.', 'launcher (crossbow)']],
+   [['Crossbow Sister', 175, 'easterner woman', 'Woman in a white habit and leather bracers, a light crossbow, a bolt case at her hip.', 'launcher (crossbow)'],
+    ['Repeater Brother', 185, 'northerner man', 'Man in a crimson scarf with a repeating crossbow fed from a box on top.', 'launcher (crossbow)'],
+    ['The Twin Judges', 215, 'catkin man', 'A catkin priest-gunslinger in a long white coat hung with gold seals, a hand crossbow in each hand.', 'launcher ×2']],
+   [['Javelin Brother', 190, 'orc man', 'Orc in a white tabard with blessed javelins tied with prayer ribbons on his back.', 'thrown (javelin)'],
+    ['Heretic Catcher', 195, 'wolfkin woman', 'Wolfkin woman with weighted bolas spinning in one hand and a coil of chain on her shoulder.', 'thrown (bolas)'],
+    ['The Hammer of Heretics', 240, 'northerner woman', 'A tall, muscular woman in a gold-trimmed hauberk who throws a warhammer that comes back to her hand, a second on her belt.', 'thrown (hammer)']],
+   [['Holy Water Bearer', 180, 'elf man', 'Elf in a grey habit with a bandolier of glass flasks of holy water.', 'thrown (flask)'],
+    ['Pyre Chemist', 185, 'dragonkin woman', 'Dragonkin woman in a leather apron and goggles, clay fire-oil bombs in a sling bag.', 'thrown (bomb)'],
+    ['The Purifier', 230, 'orc woman', 'A broad orc woman with a brass tank of holy oil on her back and a long censer-nozzle on a hose.', 'focus (nozzle) · a stream from the nozzle']],
+   [['Penitent Chanter', 180, 'westerner man', 'Man in sackcloth with his hood up, a prayer book held open, a censer at his belt.', 'focus (book) · casts from the book'],
+    ['The Lector', 190, 'easterner woman', 'Woman in a crimson robe reading condemnations from a book chained to her wrist.', 'focus (book)'],
+    ['The Censor', 235, 'elf man', 'An elf high cleric in a tall mitre with a lectern-sized tome on a chain harness across his chest.', 'focus (tome)']],
+   [['Pyre Priest', 185, 'southerner man', 'Man in a red robe swinging a brass censer on a long chain.', 'focus (censer) · casts from the censer'],
+    ['Flame Confessor', 190, 'catkin woman', 'Catkin woman in a crimson robe with a brazier-topped staff.', 'focus · casts from the brazier'],
+    ['The Burning Saint', 240, 'dragonkin man', 'A dragonkin saint in white robes, a sunburst halo of gold on a frame behind his head, a brazier staff.', 'focus · casts from the halo and staff']],
+   [['Lightbearer', 180, 'elf woman', 'Elf woman in a white habit holding a brass lantern on a pole.', 'focus (lantern) · casts from the lantern'],
+    ['Sunlance Cleric', 190, 'northerner man', 'Man in a gold-trimmed robe with a mirrored sun disc on a staff.', 'focus · casts from the disc'],
+    ['The Grand Inquisitor', 230, 'westerner woman', 'A commanding woman in crimson and gold robes, a tall gold staff topped by an eye in a sunburst, a seal ring.', 'focus · casts from the eye']],
+   [['Burning Blade', 185, 'orc woman', 'Orc woman in a mail shirt and white tabard, a broad sword with a blackened, oil-soaked blade.', 'blade: the blade glows fire'],
+    ['Flame Templar', 200, 'wolfkin man', 'Muscular wolfkin knight in half plate with a flamberge, its wavy blade notched along both edges.', 'blade'],
+    ['The Pyre Knight', 245, 'northerner man', 'A huge knight in fire-blackened plate with gold edges and a burnt crimson cape, a great flamberge.', 'blade']],
+   [['Choir Sister', 175, 'catkin woman', 'Catkin woman in a white habit with a hymnal and a handbell.', 'focus (bell) · casts from the bell'],
+    ['The Abbess', 185, 'southerner woman', 'Woman in a gold-trimmed habit with a crook staff and a long rosary.', 'focus (crook)'],
+    ['The Voice of Dawn', 220, 'elf woman', 'A radiant elf matriarch in layered white silks, a tall staff hung with bells, a gold halo frame.', 'focus (staff)']],
+   [['Brand-Bearer', 185, 'wolfkin man', 'Wolfkin in a leather apron holding a long branding iron with a sun seal at its end.', 'focus (iron) · casts from the seal'],
+    ['Mistress of Brands', 190, 'elf woman', 'Elf woman in a black-and-crimson habit, a branding staff and a book of names.', 'focus'],
+    ['The Anathema', 235, 'orc man', 'A hulking orc prelate in black vestments with a heavy chain censer and a long scroll of the damned.', 'focus (censer)']],
+   [['Oathsworn', 190, 'northerner woman', 'Woman knight in white plate with a sun-painted shield and a mace.', 'shield + haft'],
+    ['Sun Paladin', 200, 'dragonkin man', 'Dragonkin knight in gilded plate with a round sun shield and a warhammer.', 'shield + haft'],
+    ['The Lord Paladin', 245, 'easterner man', 'A towering knight in white-and-gold full plate with gold metal wings on the helm, a great shield and a long sword.', 'shield + blade']],
+   [['Hound Warden', 185, 'westerner man + mastiff', 'Man with a short spear and a war mastiff in a spiked collar at his side.', 'companion (mastiff) + point'],
+    ['Hawk Inquisitor', 190, 'elf woman + hawk', 'Elf woman with a hooded hunting hawk on her gauntlet, a rapier at her hip.', 'companion (hawk) + point'],
+    ['The Lion Knight', 245, 'northerner man + lion', 'A knight in white plate beside a white-maned lion in gold barding, a sword raised.', 'companion (lion) + blade']],
+ ]},
+ { id: 'slimes', name: 'Slimes', res: 'Physical', weak: 'Frost',
+   who: 'Oozes and jellies, see-through, with what they have swallowed floating inside: bones, coins, swords. Commons are blobs; some elites and bosses take a body shape: slime women and slime men, glossy and hot.',
+   palette: ['#9ed64a', '#3fb8a6', '#8a5ad1', '#e2a73a', '#e889b4'], paletteName: 'lime, teal, violet, amber and rose slime, each with a darker core and a bright rim',
+   cast: 'acid green: bubbling orbs and sprays from the mouth or the core', castTone: '#a8f03c',
+   lean: [3,2,2,2, 1,1,2,3, 1,2,1,1, 1,1,1,1],
+   rows: [
+   [['Wall Jelly', 150, 'ooze', 'A broad, wobbly wall of cloudy green jelly with old shields stuck inside it; it slams with its whole body.', 'natural (whole body)'],
+    ['Iron Ooze', 170, 'ooze', 'A dense slate-grey ooze that swallowed a suit of armour; the plates float near its skin like scales.', 'natural (whole body)'],
+    ['The Engulfing Mound', 260, 'ooze', 'A hill of jelly with a whole knight trapped and floating inside, swords and helmets drifting through it.', 'natural (whole body)']],
+   [['Lead Blob', 140, 'ooze', 'A heavy, low grey-violet blob that rises tall and crashes down.', 'natural (whole body)'],
+    ['Boulder Ooze', 165, 'ooze', 'A thick blob with a swallowed boulder in its core, which it swings forward like a fist.', 'natural (the boulder)'],
+    ['The Crushing Mother', 270, 'ooze', 'A towering mass of dark purple slime with two huge pseudopod fists.', 'natural (fists)']],
+   [['Quickling Slime', 80, 'ooze', 'A small bright lime droplet that darts in with a thin, blade-shaped tendril.', 'flexible (tendril)'],
+    ['Razor Jelly', 110, 'ooze', 'A clear jelly holding three swallowed daggers in quick tendrils.', 'flexible + blades'],
+    ['The Silk Ooze', 190, 'slime woman', 'A curvy woman of glossy rose slime from the hips up, melting into a puddle below, her forearms ending in long knife-thin tendrils.', 'flexible ×2']],
+   [['Mimic Ooze', 170, 'ooze in a soldier\'s shape', 'A teal slime that copied a soldier\'s outline, holding a swallowed sword in a dripping hand.', 'blade'],
+    ['Ooze Knight', 185, 'ooze in armour', 'A slime filling a rusted knight\'s armour, oozing out at the joints, sword in hand.', 'blade'],
+    ['The Slime Knight', 230, 'slime man', 'A muscular man of glossy blue slime in a captured breastplate and crown, a greatsword held half inside his arm.', 'blade']],
+   [['Spitter', 120, 'ooze', 'A squat amber slime with a wide mouth-hole that lobs acid gobs.', 'natural (mouth) · casts from the mouth'],
+    ['Lance Jelly', 180, 'ooze', 'A tall, stalk-necked jelly that leans back and spits one long shot.', 'natural (mouth)'],
+    ['The Long Spitter', 280, 'ooze', 'A towering stalk of acid-green slime with three mouths up its neck.', 'natural (mouths)']],
+   [['Bubbler', 110, 'ooze', 'A round slime that puffs volleys of small acid bubbles from its pores.', 'natural (body) · casts from the pores'],
+    ['Seether', 140, 'ooze', 'A frothing teal slime ringed with spitting vents.', 'natural (vents)'],
+    ['The Boiling Pool', 220, 'ooze', 'A wide, steaming pool of slime that rears up at its centre, spraying from a dozen mouths.', 'natural (mouths)']],
+   [['Glob Lobber', 130, 'ooze', 'A slime that tears off chunks of itself and flings them.', 'thrown (glob)'],
+    ['Bone Flinger', 150, 'ooze', 'A murky slime full of bones, which it pulls out and throws.', 'thrown (bone)'],
+    ['The Hoarder', 250, 'ooze', 'A gold-tinted ooze stuffed with coins, crowns and swords, which it throws (its treasure glints).', 'thrown (treasure)']],
+   [['Bile Pod', 100, 'ooze', 'A bulging yellow pod-slime with sacs on its back that it bursts at the foe.', 'thrown (sac)'],
+    ['Fume Ooze', 140, 'ooze', 'A sickly green slime venting foul vapour (a fumes source), lobbing gas bubbles.', 'thrown (bubble)'],
+    ['The Rot Vat', 240, 'ooze', 'A huge slime that swallowed a whole alchemist\'s vat and still brews through it, flinging the brews.', 'thrown (brew)']],
+   [['Leech Jelly', 110, 'ooze', 'A red-black jelly with leech mouths along its rim.', 'natural (mouths) · casts from the rim'],
+    ['Mind Jelly', 130, 'ooze', 'A pale jelly with a floating, brain-like core and drifting nerve threads.', 'focus (core)'],
+    ['The Dreaming Ooze', 240, 'ooze', 'A violet ooze with the sleeping faces of its victims pressed against its skin.', 'focus (core)']],
+   [['Acid Geyser', 130, 'ooze', 'A slime that spurts acid straight up to rain down on the line.', 'natural (top) · on target'],
+    ['Boil Ooze', 150, 'ooze', 'An orange slime that swells until it bursts in hot sprays.', 'natural (body)'],
+    ['The Flood', 260, 'ooze', 'A wave-shaped mass of sea-green slime that rears up to crash over the whole line.', 'natural (the wave)']],
+   [['Glow Jelly', 110, 'ooze', 'A jellyfish-like slime floating a hand above the ground with a glowing core (a light source).', 'focus (core) · casts from the core'],
+    ['Prism Jelly', 140, 'ooze', 'A clear jelly with a crystal core that focuses light into a beam.', 'focus (crystal)'],
+    ['The Eye in the Ooze', 240, 'ooze', 'A huge jelly around a single giant eye.', 'focus (eye)']],
+   [['Acid Blade Ooze', 160, 'ooze, standing', 'A standing slime whose arm hardens into a dripping acid blade.', 'blade (its arm)'],
+    ['Slime Duelist', 175, 'slime woman', 'A lithe teal slime woman with a sabre of hardened acid grown from her arm.', 'blade (her arm)'],
+    ['The Corrosion', 235, 'slime man', 'A towering, muscular man of green slime with an acid blade for each forearm.', 'blade ×2 (his arms)']],
+   [['Bud Slime', 90, 'ooze', 'A small rose slime that buds off tiny droplets that heal its kin.', 'focus (body)'],
+    ['Royal Jelly', 140, 'ooze', 'An amber, honey-thick slime with a soft inner light.', 'focus (core)'],
+    ['The Slime Queen', 240, 'slime woman', 'A glossy violet slime woman rising from a throne of her own jelly, a gold crown floating inside her head, a sceptre in hand.', 'focus (sceptre)']],
+   [['Rot Jelly', 110, 'ooze', 'A dark green slime with pale toadstools growing out of it.', 'focus (body)'],
+    ['Murk Ooze', 140, 'ooze', 'A black, ink-like slime with runes drifting inside.', 'focus (runes)'],
+    ['The Black Bile', 240, 'slime woman', 'A tall woman of black, tar-glossy slime, a veil of dripping strands, a swallowed witch\'s staff in her hand.', 'focus (staff)']],
+   [['Amber Ooze', 150, 'ooze', 'A resin-gold slime holding a swallowed round shield on its front.', 'shield'],
+    ['Reliquary Ooze', 170, 'ooze', 'A clear slime with a swallowed golden reliquary glowing in its core.', 'shield + focus (reliquary)'],
+    ['The Gilded Slime', 240, 'slime man', 'A slime knight of gold slime in an engulfed paladin\'s armour, a shield and a mace.', 'shield + haft']],
+   [['Slime Herder', 120, 'ooze + pup', 'A slime with a smaller slime pup it flings at the foe.', 'companion (pup)'],
+    ['Snail Rider', 160, 'ooze on a snail', 'A slime riding a giant snail with a cracked shell.', 'companion (snail)'],
+    ['The Hive Mother', 230, 'ooze + brood', 'A huge slime trailing a swarm of little slimes that strike for her.', 'companion (brood)']],
+ ]},
+];
+
+const tabs = document.getElementById('tabs'), host = document.getElementById('type');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+function card(c, rank) {
+  const [n, h, who, look, fx] = c;
+  return `<div class="card ${rank}"><div class="rk">${rank}</div><div class="top"><span class="nm">${esc(n)}</span><span class="h">${h} cm</span></div>
+    <div class="who">${esc(who)}</div><div class="look">${esc(look)}</div><div class="fx">${esc(fx)}</div></div>`;
+}
+function render(id) {
+  const t = TYPES.find(x => x.id === id) || TYPES[0];
+  [...tabs.children].forEach(b => b.setAttribute('aria-selected', b.dataset.id === t.id));
+  let html = `<section><div class="sec-head"><div class="eyebrow">2 · ${TYPES.indexOf(t) + 1} of ${TYPES.length}</div><h2>${t.name}</h2></div>
+  <div class="typehead"><dl class="facts">
+    <dt>Matchup</dt><dd class="chips"><span class="chip res">resists ${t.res}</span><span class="chip weak">weak to ${t.weak}</span></dd>
+    <dt>Who</dt><dd>${esc(t.who)}</dd>
+    <dt>Palette</dt><dd><div class="swatches">${t.palette.map(c => `<span style="background:${c}" title="${c}"></span>`).join('')}</div><div class="note">${esc(t.paletteName)}</div></dd>
+  </dl><dl class="facts">
+    <dt>Cast colour</dt><dd><div class="swatches"><span style="background:${t.castTone}"></span></div><div class="note">${esc(t.cast)}</div></dd>
+    <dt>Sheets</dt><dd>48: 16 archetypes × common, elite, boss; 16 boss splashes</dd>
+  </dl></div>
+  <div class="colheads"><div>Archetype</div><div>Common</div><div class="e">Elite</div><div class="b">Boss · splash first</div></div>`;
+  let cls = '';
+  ARCH.forEach(([c, a, role], i) => {
+    if (c !== cls) { cls = c; html += `<div class="classhead" style="--c:var(${CLS[c]})"><h3>${c}</h3></div>`; }
+    const r = t.rows[i], L = t.lean[i];
+    html += `<div class="row" style="--c:var(${CLS[c]})"><div class="arch"><b>${a}</b><span class="role">${role}</span>
+      <span class="lean">lean <i>${'●'.repeat(L)}${'○'.repeat(3 - L)}</i></span></div>${card(r[0], 'common')}${card(r[1], 'elite')}${card(r[2], 'boss')}</div>`;
+  });
+  host.innerHTML = html + '</section>';
+}
+TYPES.forEach(t => { const b = document.createElement('button'); b.textContent = t.name; b.dataset.id = t.id; b.setAttribute('role', 'tab');
+  b.onclick = () => { history.replaceState(null, '', '#' + t.id); render(t.id); }; tabs.appendChild(b); });
+addEventListener('hashchange', () => render(location.hash.slice(1)));
+render(location.hash.slice(1));
+</script>
