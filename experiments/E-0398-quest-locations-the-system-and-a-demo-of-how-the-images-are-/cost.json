@@ -81649,5 +81649,2085 @@
    "total_tokens": 1738
   },
   "cost": 0.01296
+ },
+ {
+  "at": "2026-11-24T04:19:57.648Z",
+  "round": "bulk",
+  "tag": "mountains-frozen-north/slavers/sheet-stone-cutter-who-wants-out",
+  "batch": "batch_6b050f4b7e8881908f1c46c63d73e1e0",
+  "usage": {
+   "input_tokens": 1143,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 631
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1771
+  },
+  "cost": 0.01305
+ },
+ {
+  "at": "2026-11-24T04:19:57.656Z",
+  "round": "bulk",
+  "tag": "mountains-frozen-north/slavers/sheet-taker-pinned-by-a-block",
+  "batch": "batch_6b050f4b7e8881908f1c46c63d73e1e0",
+  "usage": {
+   "input_tokens": 1114,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 602
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1742
+  },
+  "cost": 0.01297
+ },
+ {
+  "at": "2026-11-24T04:20:01.447Z",
+  "round": "bulk",
+  "tag": "caves-undercity/slavers/sheet-collared-miner-who-wants-out",
+  "batch": "batch_6b050f4959388190a600428e4effa0f1",
+  "usage": {
+   "input_tokens": 1128,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 616
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1756
+  },
+  "cost": 0.01301
+ },
+ {
+  "at": "2026-11-24T04:20:01.456Z",
+  "round": "bulk",
+  "tag": "caves-undercity/slavers/sheet-overseer-s-chair-over-the-pit",
+  "batch": "batch_6b050f4959388190a600428e4effa0f1",
+  "usage": {
+   "input_tokens": 1129,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 617
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1757
+  },
+  "cost": 0.01301
+ },
+ {
+  "at": "2026-11-24T04:20:06.584Z",
+  "round": "bulk",
+  "tag": "wastes/slavers/sheet-shade-cage",
+  "batch": "batch_6b050f5cf4e48190aee2cd2d0531ef27",
+  "usage": {
+   "input_tokens": 1137,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 625
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1765
+  },
+  "cost": 0.01303
+ },
+ {
+  "at": "2026-11-24T04:20:06.591Z",
+  "round": "bulk",
+  "tag": "wastes/slavers/sheet-pen-master-asleep-on-a-litter",
+  "batch": "batch_6b050f5cf4e48190aee2cd2d0531ef27",
+  "usage": {
+   "input_tokens": 1119,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 607
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1747
+  },
+  "cost": 0.01299
+ },
+ {
+  "at": "2026-11-24T04:20:35.984Z",
+  "round": "bulk",
+  "tag": "settlement/slavers/room-village-lane",
+  "batch": "batch_6b050f566d5c8190b376a7f2fb6f9518",
+  "usage": {
+   "input_tokens": 439,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 439
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 741
+  },
+  "cost": 0.00563
+ },
+ {
+  "at": "2026-11-24T04:20:35.994Z",
+  "round": "bulk",
+  "tag": "settlement/slavers/room-village-square",
+  "batch": "batch_6b050f566d5c8190b376a7f2fb6f9518",
+  "usage": {
+   "input_tokens": 441,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 441
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 743
+  },
+  "cost": 0.00563
+ },
+ {
+  "at": "2026-11-24T04:20:36.002Z",
+  "round": "bulk",
+  "tag": "settlement/slavers/room-broken-cottage",
+  "batch": "batch_6b050f566d5c8190b376a7f2fb6f9518",
+  "usage": {
+   "input_tokens": 445,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 445
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 747
+  },
+  "cost": 0.00564
+ },
+ {
+  "at": "2026-11-24T04:20:36.010Z",
+  "round": "bulk",
+  "tag": "settlement/slavers/room-chapel-yard",
+  "batch": "batch_6b050f566d5c8190b376a7f2fb6f9518",
+  "usage": {
+   "input_tokens": 442,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 442
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 744
+  },
+  "cost": 0.00564
+ },
+ {
+  "at": "2026-11-24T04:20:36.018Z",
+  "round": "bulk",
+  "tag": "settlement/slavers/room-smithy",
+  "batch": "batch_6b050f566d5c8190b376a7f2fb6f9518",
+  "usage": {
+   "input_tokens": 439,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 439
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 741
+  },
+  "cost": 0.00563
+ },
+ {
+  "at": "2026-11-24T04:20:36.029Z",
+  "round": "bulk",
+  "tag": "settlement/slavers/room-well-green",
+  "batch": "batch_6b050f566d5c8190b376a7f2fb6f9518",
+  "usage": {
+   "input_tokens": 440,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 440
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 742
+  },
+  "cost": 0.00563
+ },
+ {
+  "at": "2026-11-24T04:20:36.037Z",
+  "round": "bulk",
+  "tag": "settlement/slavers/room-farmyard",
+  "batch": "batch_6b050f566d5c8190b376a7f2fb6f9518",
+  "usage": {
+   "input_tokens": 441,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 441
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 743
+  },
+  "cost": 0.00563
+ },
+ {
+  "at": "2026-11-24T04:20:36.046Z",
+  "round": "bulk",
+  "tag": "settlement/slavers/room-burned-row",
+  "batch": "batch_6b050f566d5c8190b376a7f2fb6f9518",
+  "usage": {
+   "input_tokens": 438,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 438
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 740
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T04:20:36.056Z",
+  "round": "bulk",
+  "tag": "settlement/slavers/room-healer-s-house",
+  "batch": "batch_6b050f566d5c8190b376a7f2fb6f9518",
+  "usage": {
+   "input_tokens": 440,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 440
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 742
+  },
+  "cost": 0.00563
+ },
+ {
+  "at": "2026-11-24T04:20:36.065Z",
+  "round": "bulk",
+  "tag": "settlement/slavers/room-village-edge",
+  "batch": "batch_6b050f566d5c8190b376a7f2fb6f9518",
+  "usage": {
+   "input_tokens": 446,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 446
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 748
+  },
+  "cost": 0.00564
+ },
+ {
+  "at": "2026-11-24T04:20:36.073Z",
+  "round": "bulk",
+  "tag": "settlement/slavers/room-mill-yard",
+  "batch": "batch_6b050f566d5c8190b376a7f2fb6f9518",
+  "usage": {
+   "input_tokens": 438,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 438
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 740
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T04:20:36.083Z",
+  "round": "bulk",
+  "tag": "settlement/slavers/room-square-holding-yard",
+  "batch": "batch_6b050f566d5c8190b376a7f2fb6f9518",
+  "usage": {
+   "input_tokens": 482,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 482
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 784
+  },
+  "cost": 0.00573
+ },
+ {
+  "at": "2026-11-24T04:20:36.096Z",
+  "round": "bulk",
+  "tag": "settlement/slavers/room-the-taken-inn",
+  "batch": "batch_6b050f566d5c8190b376a7f2fb6f9518",
+  "usage": {
+   "input_tokens": 479,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 479
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 781
+  },
+  "cost": 0.00573
+ },
+ {
+  "at": "2026-11-24T04:20:36.104Z",
+  "round": "bulk",
+  "tag": "settlement/slavers/sheet-crock-under-the-hearthstone",
+  "batch": "batch_6b050f566d5c8190b376a7f2fb6f9518",
+  "usage": {
+   "input_tokens": 533,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 533
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1161
+  },
+  "cost": 0.01075
+ },
+ {
+  "at": "2026-11-24T04:20:36.113Z",
+  "round": "bulk",
+  "tag": "settlement/slavers/sheet-takers-loot-cart",
+  "batch": "batch_6b050f566d5c8190b376a7f2fb6f9518",
+  "usage": {
+   "input_tokens": 531,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 531
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1159
+  },
+  "cost": 0.01075
+ },
+ {
+  "at": "2026-11-24T04:20:36.122Z",
+  "round": "bulk",
+  "tag": "settlement/slavers/sheet-village-well",
+  "batch": "batch_6b050f566d5c8190b376a7f2fb6f9518",
+  "usage": {
+   "input_tokens": 535,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 535
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1163
+  },
+  "cost": 0.01076
+ },
+ {
+  "at": "2026-11-24T04:20:36.130Z",
+  "round": "bulk",
+  "tag": "settlement/slavers/sheet-heap-of-seized-farm-tools",
+  "batch": "batch_6b050f566d5c8190b376a7f2fb6f9518",
+  "usage": {
+   "input_tokens": 522,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 522
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1150
+  },
+  "cost": 0.01073
+ },
+ {
+  "at": "2026-11-24T04:20:36.140Z",
+  "round": "bulk",
+  "tag": "settlement/slavers/sheet-pile-of-broken-doors",
+  "batch": "batch_6b050f566d5c8190b376a7f2fb6f9518",
+  "usage": {
+   "input_tokens": 528,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 528
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1156
+  },
+  "cost": 0.01074
+ },
+ {
+  "at": "2026-11-24T04:20:39.521Z",
+  "round": "bulk",
+  "tag": "settlement/slavers/sheet-survivor-in-the-root-cellar",
+  "batch": "batch_6b050f578b388190a2b4714f0b89c948",
+  "usage": {
+   "input_tokens": 1133,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 621
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1761
+  },
+  "cost": 0.01302
+ },
+ {
+  "at": "2026-11-24T04:20:39.527Z",
+  "round": "bulk",
+  "tag": "settlement/slavers/sheet-taker-left-with-the-carts",
+  "batch": "batch_6b050f578b388190a2b4714f0b89c948",
+  "usage": {
+   "input_tokens": 1104,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 592
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1732
+  },
+  "cost": 0.01295
+ },
+ {
+  "at": "2026-11-24T04:21:03.248Z",
+  "round": "bulk",
+  "tag": "stronghold/slavers/room-prison-causeway",
+  "batch": "batch_6b050f58bf408190ad2f7eef90cc9e9c",
+  "usage": {
+   "input_tokens": 440,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 440
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 742
+  },
+  "cost": 0.00563
+ },
+ {
+  "at": "2026-11-24T04:21:03.257Z",
+  "round": "bulk",
+  "tag": "stronghold/slavers/room-gate-passage",
+  "batch": "batch_6b050f58bf408190ad2f7eef90cc9e9c",
+  "usage": {
+   "input_tokens": 441,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 441
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 743
+  },
+  "cost": 0.00563
+ },
+ {
+  "at": "2026-11-24T04:21:03.264Z",
+  "round": "bulk",
+  "tag": "stronghold/slavers/room-walled-yard",
+  "batch": "batch_6b050f58bf408190ad2f7eef90cc9e9c",
+  "usage": {
+   "input_tokens": 443,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 443
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 745
+  },
+  "cost": 0.00564
+ },
+ {
+  "at": "2026-11-24T04:21:03.271Z",
+  "round": "bulk",
+  "tag": "stronghold/slavers/room-cell-block",
+  "batch": "batch_6b050f58bf408190ad2f7eef90cc9e9c",
+  "usage": {
+   "input_tokens": 442,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 442
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 744
+  },
+  "cost": 0.00564
+ },
+ {
+  "at": "2026-11-24T04:21:03.277Z",
+  "round": "bulk",
+  "tag": "stronghold/slavers/room-warden-s-office",
+  "batch": "batch_6b050f58bf408190ad2f7eef90cc9e9c",
+  "usage": {
+   "input_tokens": 435,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 435
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 737
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T04:21:03.284Z",
+  "round": "bulk",
+  "tag": "stronghold/slavers/room-guardroom",
+  "batch": "batch_6b050f58bf408190ad2f7eef90cc9e9c",
+  "usage": {
+   "input_tokens": 437,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 437
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 739
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T04:21:03.291Z",
+  "round": "bulk",
+  "tag": "stronghold/slavers/room-kennel-block",
+  "batch": "batch_6b050f58bf408190ad2f7eef90cc9e9c",
+  "usage": {
+   "input_tokens": 437,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 437
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 739
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T04:21:03.298Z",
+  "round": "bulk",
+  "tag": "stronghold/slavers/room-prison-kitchen",
+  "batch": "batch_6b050f58bf408190ad2f7eef90cc9e9c",
+  "usage": {
+   "input_tokens": 438,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 438
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 740
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T04:21:03.305Z",
+  "round": "bulk",
+  "tag": "stronghold/slavers/room-collar-smithy",
+  "batch": "batch_6b050f58bf408190ad2f7eef90cc9e9c",
+  "usage": {
+   "input_tokens": 443,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 443
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 745
+  },
+  "cost": 0.00564
+ },
+ {
+  "at": "2026-11-24T04:21:03.323Z",
+  "round": "bulk",
+  "tag": "stronghold/slavers/room-infirmary",
+  "batch": "batch_6b050f58bf408190ad2f7eef90cc9e9c",
+  "usage": {
+   "input_tokens": 434,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 434
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 736
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T04:21:03.328Z",
+  "round": "bulk",
+  "tag": "stronghold/slavers/room-property-room",
+  "batch": "batch_6b050f58bf408190ad2f7eef90cc9e9c",
+  "usage": {
+   "input_tokens": 440,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 440
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 742
+  },
+  "cost": 0.00563
+ },
+ {
+  "at": "2026-11-24T04:21:03.335Z",
+  "round": "bulk",
+  "tag": "stronghold/slavers/room-prison-holding-yard",
+  "batch": "batch_6b050f58bf408190ad2f7eef90cc9e9c",
+  "usage": {
+   "input_tokens": 479,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 479
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 781
+  },
+  "cost": 0.00573
+ },
+ {
+  "at": "2026-11-24T04:21:03.342Z",
+  "round": "bulk",
+  "tag": "stronghold/slavers/room-keep-roof",
+  "batch": "batch_6b050f58bf408190ad2f7eef90cc9e9c",
+  "usage": {
+   "input_tokens": 476,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 476
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 778
+  },
+  "cost": 0.00572
+ },
+ {
+  "at": "2026-11-24T04:21:03.351Z",
+  "round": "bulk",
+  "tag": "stronghold/slavers/sheet-ransom-chest",
+  "batch": "batch_6b050f58bf408190ad2f7eef90cc9e9c",
+  "usage": {
+   "input_tokens": 559,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 559
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1187
+  },
+  "cost": 0.01082
+ },
+ {
+  "at": "2026-11-24T04:21:03.359Z",
+  "round": "bulk",
+  "tag": "stronghold/slavers/sheet-gruel-sacks-and-pork-barrels",
+  "batch": "batch_6b050f58bf408190ad2f7eef90cc9e9c",
+  "usage": {
+   "input_tokens": 530,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 530
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1158
+  },
+  "cost": 0.01074
+ },
+ {
+  "at": "2026-11-24T04:21:03.365Z",
+  "round": "bulk",
+  "tag": "stronghold/slavers/sheet-guardroom-hearth",
+  "batch": "batch_6b050f58bf408190ad2f7eef90cc9e9c",
+  "usage": {
+   "input_tokens": 545,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 545
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1173
+  },
+  "cost": 0.01078
+ },
+ {
+  "at": "2026-11-24T04:21:03.372Z",
+  "round": "bulk",
+  "tag": "stronghold/slavers/sheet-rack-of-clubs-and-shields",
+  "batch": "batch_6b050f58bf408190ad2f7eef90cc9e9c",
+  "usage": {
+   "input_tokens": 540,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 540
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1168
+  },
+  "cost": 0.01077
+ },
+ {
+  "at": "2026-11-24T04:21:03.381Z",
+  "round": "bulk",
+  "tag": "stronghold/slavers/sheet-barred-cell-block-door",
+  "batch": "batch_6b050f58bf408190ad2f7eef90cc9e9c",
+  "usage": {
+   "input_tokens": 558,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 558
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1186
+  },
+  "cost": 0.01081
+ },
+ {
+  "at": "2026-11-24T04:21:07.519Z",
+  "round": "bulk",
+  "tag": "sanctum/slavers/sheet-captive-in-the-relic-cage",
+  "batch": "batch_6b050f54857c8190b5f7e3ddaf755fab",
+  "usage": {
+   "input_tokens": 1125,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 613
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1753
+  },
+  "cost": 0.013
+ },
+ {
+  "at": "2026-11-24T04:21:07.527Z",
+  "round": "bulk",
+  "tag": "sanctum/slavers/sheet-taker-sacking-the-temple-plate",
+  "batch": "batch_6b050f54857c8190b5f7e3ddaf755fab",
+  "usage": {
+   "input_tokens": 1082,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 570
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1710
+  },
+  "cost": 0.01289
+ },
+ {
+  "at": "2026-11-24T04:25:34.409Z",
+  "round": "bulk",
+  "tag": "wilderness/slavers/room-forest-road",
+  "batch": "batch_6b050f605fcc8190bc5e5fcb04c4a1a3",
+  "usage": {
+   "input_tokens": 432,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 432
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 734
+  },
+  "cost": 0.00561
+ },
+ {
+  "at": "2026-11-24T04:25:34.419Z",
+  "round": "bulk",
+  "tag": "wilderness/slavers/room-snare-line",
+  "batch": "batch_6b050f605fcc8190bc5e5fcb04c4a1a3",
+  "usage": {
+   "input_tokens": 432,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 432
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 734
+  },
+  "cost": 0.00561
+ },
+ {
+  "at": "2026-11-24T04:25:34.428Z",
+  "round": "bulk",
+  "tag": "wilderness/slavers/room-netting-glade",
+  "batch": "batch_6b050f605fcc8190bc5e5fcb04c4a1a3",
+  "usage": {
+   "input_tokens": 434,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 434
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 736
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T04:25:34.436Z",
+  "round": "bulk",
+  "tag": "wilderness/slavers/room-kennel-run",
+  "batch": "batch_6b050f605fcc8190bc5e5fcb04c4a1a3",
+  "usage": {
+   "input_tokens": 435,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 435
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 737
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T04:25:34.445Z",
+  "round": "bulk",
+  "tag": "wilderness/slavers/room-wagon-halt",
+  "batch": "batch_6b050f605fcc8190bc5e5fcb04c4a1a3",
+  "usage": {
+   "input_tokens": 437,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 437
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 739
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T04:25:34.452Z",
+  "round": "bulk",
+  "tag": "wilderness/slavers/room-stew-camp",
+  "batch": "batch_6b050f605fcc8190bc5e5fcb04c4a1a3",
+  "usage": {
+   "input_tokens": 432,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 432
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 734
+  },
+  "cost": 0.00561
+ },
+ {
+  "at": "2026-11-24T04:25:34.460Z",
+  "round": "bulk",
+  "tag": "wilderness/slavers/room-sawpit",
+  "batch": "batch_6b050f605fcc8190bc5e5fcb04c4a1a3",
+  "usage": {
+   "input_tokens": 435,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 435
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 737
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T04:25:34.471Z",
+  "round": "bulk",
+  "tag": "wilderness/slavers/room-watering-stream",
+  "batch": "batch_6b050f605fcc8190bc5e5fcb04c4a1a3",
+  "usage": {
+   "input_tokens": 431,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 431
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 733
+  },
+  "cost": 0.00561
+ },
+ {
+  "at": "2026-11-24T04:25:34.481Z",
+  "round": "bulk",
+  "tag": "wilderness/slavers/room-bracken-hollow",
+  "batch": "batch_6b050f605fcc8190bc5e5fcb04c4a1a3",
+  "usage": {
+   "input_tokens": 429,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 429
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 731
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T04:25:34.490Z",
+  "round": "bulk",
+  "tag": "wilderness/slavers/room-thralls-lean-tos",
+  "batch": "batch_6b050f605fcc8190bc5e5fcb04c4a1a3",
+  "usage": {
+   "input_tokens": 435,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 435
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 737
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T04:25:34.500Z",
+  "round": "bulk",
+  "tag": "wilderness/slavers/room-roadside-holding-yard",
+  "batch": "batch_6b050f605fcc8190bc5e5fcb04c4a1a3",
+  "usage": {
+   "input_tokens": 477,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 477
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 779
+  },
+  "cost": 0.00572
+ },
+ {
+  "at": "2026-11-24T04:25:34.512Z",
+  "round": "bulk",
+  "tag": "wilderness/slavers/room-hunt-lodge-porch",
+  "batch": "batch_6b050f605fcc8190bc5e5fcb04c4a1a3",
+  "usage": {
+   "input_tokens": 475,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 475
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 777
+  },
+  "cost": 0.00572
+ },
+ {
+  "at": "2026-11-24T04:25:34.522Z",
+  "round": "bulk",
+  "tag": "wilderness/slavers/sheet-price-board-and-takings-box",
+  "batch": "batch_6b050f605fcc8190bc5e5fcb04c4a1a3",
+  "usage": {
+   "input_tokens": 572,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 572
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1200
+  },
+  "cost": 0.01085
+ },
+ {
+  "at": "2026-11-24T04:25:34.530Z",
+  "round": "bulk",
+  "tag": "wilderness/slavers/sheet-captives-bundles",
+  "batch": "batch_6b050f605fcc8190bc5e5fcb04c4a1a3",
+  "usage": {
+   "input_tokens": 549,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 549
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1177
+  },
+  "cost": 0.01079
+ },
+ {
+  "at": "2026-11-24T04:25:34.539Z",
+  "round": "bulk",
+  "tag": "wilderness/slavers/sheet-takers-stew-fire",
+  "batch": "batch_6b050f605fcc8190bc5e5fcb04c4a1a3",
+  "usage": {
+   "input_tokens": 564,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 564
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1192
+  },
+  "cost": 0.01083
+ },
+ {
+  "at": "2026-11-24T04:25:34.549Z",
+  "round": "bulk",
+  "tag": "wilderness/slavers/sheet-rack-of-weighted-nets",
+  "batch": "batch_6b050f605fcc8190bc5e5fcb04c4a1a3",
+  "usage": {
+   "input_tokens": 546,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 546
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1174
+  },
+  "cost": 0.01078
+ },
+ {
+  "at": "2026-11-24T04:25:34.558Z",
+  "round": "bulk",
+  "tag": "wilderness/slavers/sheet-overturned-wagon-bed",
+  "batch": "batch_6b050f605fcc8190bc5e5fcb04c4a1a3",
+  "usage": {
+   "input_tokens": 554,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 554
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1182
+  },
+  "cost": 0.01081
+ },
+ {
+  "at": "2026-11-24T04:25:38.292Z",
+  "round": "bulk",
+  "tag": "wilderness/slavers/sheet-cage-wagon-of-the-sold",
+  "batch": "batch_6b050f61747c81909831e2a4c722ddcb",
+  "usage": {
+   "input_tokens": 1151,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 639
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1779
+  },
+  "cost": 0.01307
+ },
+ {
+  "at": "2026-11-24T04:25:38.301Z",
+  "round": "bulk",
+  "tag": "wilderness/slavers/sheet-dozing-hound-keeper",
+  "batch": "batch_6b050f61747c81909831e2a4c722ddcb",
+  "usage": {
+   "input_tokens": 1135,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 623
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1763
+  },
+  "cost": 0.01303
+ },
+ {
+  "at": "2026-11-24T04:30:32.654Z",
+  "round": "bulk",
+  "tag": "caves-undercity/slavers/room-mine-mouth",
+  "batch": "batch_6b050f48381c8190b8d0818d3f76e2c6",
+  "usage": {
+   "input_tokens": 442,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 442
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 744
+  },
+  "cost": 0.00564
+ },
+ {
+  "at": "2026-11-24T04:30:32.660Z",
+  "round": "bulk",
+  "tag": "caves-undercity/slavers/room-rail-tunnel",
+  "batch": "batch_6b050f48381c8190b8d0818d3f76e2c6",
+  "usage": {
+   "input_tokens": 444,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 444
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 746
+  },
+  "cost": 0.00564
+ },
+ {
+  "at": "2026-11-24T04:30:32.667Z",
+  "round": "bulk",
+  "tag": "caves-undercity/slavers/room-overseers-post",
+  "batch": "batch_6b050f48381c8190b8d0818d3f76e2c6",
+  "usage": {
+   "input_tokens": 448,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 448
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 750
+  },
+  "cost": 0.00565
+ },
+ {
+  "at": "2026-11-24T04:30:32.673Z",
+  "round": "bulk",
+  "tag": "caves-undercity/slavers/room-working-face",
+  "batch": "batch_6b050f48381c8190b8d0818d3f76e2c6",
+  "usage": {
+   "input_tokens": 445,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 445
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 747
+  },
+  "cost": 0.00564
+ },
+ {
+  "at": "2026-11-24T04:30:32.680Z",
+  "round": "bulk",
+  "tag": "caves-undercity/slavers/room-pit-gallery",
+  "batch": "batch_6b050f48381c8190b8d0818d3f76e2c6",
+  "usage": {
+   "input_tokens": 447,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 447
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 749
+  },
+  "cost": 0.00565
+ },
+ {
+  "at": "2026-11-24T04:30:32.687Z",
+  "round": "bulk",
+  "tag": "caves-undercity/slavers/room-thrall-pens",
+  "batch": "batch_6b050f48381c8190b8d0818d3f76e2c6",
+  "usage": {
+   "input_tokens": 439,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 439
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 741
+  },
+  "cost": 0.00563
+ },
+ {
+  "at": "2026-11-24T04:30:32.695Z",
+  "round": "bulk",
+  "tag": "caves-undercity/slavers/room-gruel-hall",
+  "batch": "batch_6b050f48381c8190b8d0818d3f76e2c6",
+  "usage": {
+   "input_tokens": 442,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 442
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 744
+  },
+  "cost": 0.00564
+ },
+ {
+  "at": "2026-11-24T04:30:32.702Z",
+  "round": "bulk",
+  "tag": "caves-undercity/slavers/room-store-cave",
+  "batch": "batch_6b050f48381c8190b8d0818d3f76e2c6",
+  "usage": {
+   "input_tokens": 437,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 437
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 739
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T04:30:32.709Z",
+  "round": "bulk",
+  "tag": "caves-undercity/slavers/room-flooded-sump",
+  "batch": "batch_6b050f48381c8190b8d0818d3f76e2c6",
+  "usage": {
+   "input_tokens": 440,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 440
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 742
+  },
+  "cost": 0.00563
+ },
+ {
+  "at": "2026-11-24T04:30:32.718Z",
+  "round": "bulk",
+  "tag": "caves-undercity/slavers/room-ore-chute",
+  "batch": "batch_6b050f48381c8190b8d0818d3f76e2c6",
+  "usage": {
+   "input_tokens": 441,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 441
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 743
+  },
+  "cost": 0.00563
+ },
+ {
+  "at": "2026-11-24T04:30:32.724Z",
+  "round": "bulk",
+  "tag": "caves-undercity/slavers/room-pit-holding-yard",
+  "batch": "batch_6b050f48381c8190b8d0818d3f76e2c6",
+  "usage": {
+   "input_tokens": 489,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 489
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 791
+  },
+  "cost": 0.00575
+ },
+ {
+  "at": "2026-11-24T04:30:32.731Z",
+  "round": "bulk",
+  "tag": "caves-undercity/slavers/room-great-winding-hall",
+  "batch": "batch_6b050f48381c8190b8d0818d3f76e2c6",
+  "usage": {
+   "input_tokens": 476,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 476
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 778
+  },
+  "cost": 0.00572
+ },
+ {
+  "at": "2026-11-24T04:30:32.743Z",
+  "round": "bulk",
+  "tag": "caves-undercity/slavers/sheet-overseer-s-pay-chest",
+  "batch": "batch_6b050f48381c8190b8d0818d3f76e2c6",
+  "usage": {
+   "input_tokens": 569,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 569
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1197
+  },
+  "cost": 0.01084
+ },
+ {
+  "at": "2026-11-24T04:30:32.751Z",
+  "round": "bulk",
+  "tag": "caves-undercity/slavers/sheet-lamp-oil-and-bread-stack",
+  "batch": "batch_6b050f48381c8190b8d0818d3f76e2c6",
+  "usage": {
+   "input_tokens": 543,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 543
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1171
+  },
+  "cost": 0.01078
+ },
+ {
+  "at": "2026-11-24T04:30:32.762Z",
+  "round": "bulk",
+  "tag": "caves-undercity/slavers/sheet-drip-water-cistern",
+  "batch": "batch_6b050f48381c8190b8d0818d3f76e2c6",
+  "usage": {
+   "input_tokens": 538,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 538
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1166
+  },
+  "cost": 0.01077
+ },
+ {
+  "at": "2026-11-24T04:30:32.770Z",
+  "round": "bulk",
+  "tag": "caves-undercity/slavers/sheet-club-and-net-barrel",
+  "batch": "batch_6b050f48381c8190b8d0818d3f76e2c6",
+  "usage": {
+   "input_tokens": 526,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 526
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1154
+  },
+  "cost": 0.01073
+ },
+ {
+  "at": "2026-11-24T04:30:32.777Z",
+  "round": "bulk",
+  "tag": "caves-undercity/slavers/sheet-locked-shaft-grille",
+  "batch": "batch_6b050f48381c8190b8d0818d3f76e2c6",
+  "usage": {
+   "input_tokens": 543,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 543
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1171
+  },
+  "cost": 0.01078
+ },
+ {
+  "at": "2026-11-24T04:35:45.210Z",
+  "round": "bulk",
+  "tag": "waterside/slavers/sheet-rower-on-a-galley-bench",
+  "batch": "batch_6b050f5f29bc8190bd1eef14238fd7b6",
+  "usage": {
+   "input_tokens": 1160,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 648
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1788
+  },
+  "cost": 0.01309
+ },
+ {
+  "at": "2026-11-24T04:35:45.218Z",
+  "round": "bulk",
+  "tag": "waterside/slavers/sheet-taker-pulled-from-the-harbour",
+  "batch": "batch_6b050f5f29bc8190bd1eef14238fd7b6",
+  "usage": {
+   "input_tokens": 1117,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 605
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1745
+  },
+  "cost": 0.01298
+ },
+ {
+  "at": "2026-11-24T04:35:48.511Z",
+  "round": "bulk",
+  "tag": "ruins/insects/sheet-herder-with-a-giant-aphid",
+  "batch": "batch_6b0501da6fac8190bf20fd7192628d4d",
+  "usage": {
+   "input_tokens": 1115,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 603
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1743
+  },
+  "cost": 0.01298
+ },
+ {
+  "at": "2026-11-24T04:36:13.615Z",
+  "round": "bulk",
+  "tag": "ruins/slavers/room-dig-trench",
+  "batch": "batch_6b050f513b048190b40a9dd4ca7c3635",
+  "usage": {
+   "input_tokens": 436,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 436
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 738
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T04:36:13.622Z",
+  "round": "bulk",
+  "tag": "ruins/slavers/room-spoil-heaps",
+  "batch": "batch_6b050f513b048190b40a9dd4ca7c3635",
+  "usage": {
+   "input_tokens": 425,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 425
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 727
+  },
+  "cost": 0.00559
+ },
+ {
+  "at": "2026-11-24T04:36:13.630Z",
+  "round": "bulk",
+  "tag": "ruins/slavers/room-colonnade",
+  "batch": "batch_6b050f513b048190b40a9dd4ca7c3635",
+  "usage": {
+   "input_tokens": 426,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 426
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 728
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T04:36:13.638Z",
+  "round": "bulk",
+  "tag": "ruins/slavers/room-sorting-tent",
+  "batch": "batch_6b050f513b048190b40a9dd4ca7c3635",
+  "usage": {
+   "input_tokens": 430,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 430
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 732
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T04:36:13.645Z",
+  "round": "bulk",
+  "tag": "ruins/slavers/room-diggers-camp",
+  "batch": "batch_6b050f513b048190b40a9dd4ca7c3635",
+  "usage": {
+   "input_tokens": 421,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 421
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 723
+  },
+  "cost": 0.00558
+ },
+ {
+  "at": "2026-11-24T04:36:13.652Z",
+  "round": "bulk",
+  "tag": "ruins/slavers/room-buried-street",
+  "batch": "batch_6b050f513b048190b40a9dd4ca7c3635",
+  "usage": {
+   "input_tokens": 430,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 430
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 732
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T04:36:13.660Z",
+  "round": "bulk",
+  "tag": "ruins/slavers/room-temple-steps",
+  "batch": "batch_6b050f513b048190b40a9dd4ca7c3635",
+  "usage": {
+   "input_tokens": 427,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 427
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 729
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T04:36:13.667Z",
+  "round": "bulk",
+  "tag": "ruins/slavers/room-tomb-cut",
+  "batch": "batch_6b050f513b048190b40a9dd4ca7c3635",
+  "usage": {
+   "input_tokens": 433,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 433
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 735
+  },
+  "cost": 0.00561
+ },
+ {
+  "at": "2026-11-24T04:36:13.674Z",
+  "round": "bulk",
+  "tag": "ruins/slavers/room-supply-yard",
+  "batch": "batch_6b050f513b048190b40a9dd4ca7c3635",
+  "usage": {
+   "input_tokens": 421,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 421
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 723
+  },
+  "cost": 0.00558
+ },
+ {
+  "at": "2026-11-24T04:36:13.683Z",
+  "round": "bulk",
+  "tag": "ruins/slavers/room-mosaic-floor",
+  "batch": "batch_6b050f513b048190b40a9dd4ca7c3635",
+  "usage": {
+   "input_tokens": 420,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 420
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 722
+  },
+  "cost": 0.00558
+ },
+ {
+  "at": "2026-11-24T04:36:13.690Z",
+  "round": "bulk",
+  "tag": "ruins/slavers/room-dig-holding-yard",
+  "batch": "batch_6b050f513b048190b40a9dd4ca7c3635",
+  "usage": {
+   "input_tokens": 466,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 466
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 768
+  },
+  "cost": 0.0057
+ },
+ {
+  "at": "2026-11-24T04:36:13.696Z",
+  "round": "bulk",
+  "tag": "ruins/slavers/room-buried-palace-hall",
+  "batch": "batch_6b050f513b048190b40a9dd4ca7c3635",
+  "usage": {
+   "input_tokens": 459,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 459
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 761
+  },
+  "cost": 0.00568
+ },
+ {
+  "at": "2026-11-24T04:36:13.704Z",
+  "round": "bulk",
+  "tag": "ruins/slavers/sheet-hollow-column-stump",
+  "batch": "batch_6b050f513b048190b40a9dd4ca7c3635",
+  "usage": {
+   "input_tokens": 524,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 524
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1152
+  },
+  "cost": 0.01073
+ },
+ {
+  "at": "2026-11-24T04:36:13.710Z",
+  "round": "bulk",
+  "tag": "ruins/slavers/sheet-heap-of-blue-glazed-tiles",
+  "batch": "batch_6b050f513b048190b40a9dd4ca7c3635",
+  "usage": {
+   "input_tokens": 527,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 527
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1155
+  },
+  "cost": 0.01074
+ },
+ {
+  "at": "2026-11-24T04:36:13.717Z",
+  "round": "bulk",
+  "tag": "ruins/slavers/sheet-case-of-clay-tablets",
+  "batch": "batch_6b050f513b048190b40a9dd4ca7c3635",
+  "usage": {
+   "input_tokens": 525,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 525
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1153
+  },
+  "cost": 0.01073
+ },
+ {
+  "at": "2026-11-24T04:36:13.724Z",
+  "round": "bulk",
+  "tag": "ruins/slavers/sheet-undercut-wall-stub",
+  "batch": "batch_6b050f513b048190b40a9dd4ca7c3635",
+  "usage": {
+   "input_tokens": 535,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 535
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1163
+  },
+  "cost": 0.01076
+ },
+ {
+  "at": "2026-11-24T04:36:13.732Z",
+  "round": "bulk",
+  "tag": "ruins/slavers/sheet-opened-tomb-jar",
+  "batch": "batch_6b050f513b048190b40a9dd4ca7c3635",
+  "usage": {
+   "input_tokens": 525,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 525
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1153
+  },
+  "cost": 0.01073
+ },
+ {
+  "at": "2026-11-24T04:36:13.736Z",
+  "round": "bulk",
+  "tag": "ruins/slavers/sheet-propped-lintel-stone",
+  "batch": "batch_6b050f513b048190b40a9dd4ca7c3635",
+  "usage": {
+   "input_tokens": 469,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 469
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1097
+  },
+  "cost": 0.01059
+ },
+ {
+  "at": "2026-11-24T04:36:16.026Z",
+  "round": "bulk",
+  "tag": "ruins/slavers/sheet-digger-who-wants-out",
+  "batch": "batch_6b050f522e3c8190a07f60088136be35",
+  "usage": {
+   "input_tokens": 1134,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 622
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1762
+  },
+  "cost": 0.01302
  }
 ]
