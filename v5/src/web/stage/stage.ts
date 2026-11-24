@@ -119,6 +119,8 @@ export class Stage implements BeatHost {
   /** Skip (point 254: "Skip plays none"): every queued beat jumps to its end state at once. */
   skip(): void {
     if (this.run) { this.run.finish(); this.run = null; }
+    // the beat that was playing resolves too: a play() awaiting it (the quest player's batch) would otherwise hang (Skip stuck at the start)
+    const cur = this.current; this.current = null; this.waiting = false; cur?.resolve?.();
     this.beat = null;
     while (this.queue.length) { const q = this.queue.shift()!; const r = this.runner(q.beat); r.finish(); q.resolve?.(); }
     this.fx.clear();
