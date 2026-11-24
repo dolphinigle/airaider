@@ -30,9 +30,10 @@ export function demoBeats(loc: Location): StageBeat[] {
     { t: 'attack', actor: 'm1', hits: [{ target: 'f1', dmg: 14, hp: 26 }], el: 'Physical' },                               // a sweep and a hit
     { t: 'attack', actor: 'f2', kind: 'cast', hits: [{ target: 'm1', dmg: 9, hp: 51 }], el: 'Chaos', applies: 'weaken', ability: 'Hex' }, // a cast
     { t: 'attack', actor: 'f1', hits: [{ target: 'm1', dmg: 6, hp: 45 }], el: 'Physical', outcome: 'normal' },
+    { t: 'status', actor: 'm1', set: { glow: 'Fire' } },                                                                    // the blade takes fire (the item glow)
     { t: 'attack', actor: 'm1', hits: [{ target: 'f1', dmg: 31, hp: 0, kill: true }], el: 'Fire', outcome: 'crit', weight: 'heavy' }, // a kill
     { t: 'attack', actor: 'm1', hits: [{ target: 'f2', dmg: 44, hp: 0, kill: true }], el: 'Physical', outcome: 'weak' },
-    { t: 'status', actor: 'm1', set: { weak: false } },
+    { t: 'status', actor: 'm1', set: { weak: false, glow: null } },
     { t: 'say', actor: 'm1', text: "That's the lot.", ms: 1500, wait: true }, { t: 'wait', ms: 800 },
   ];
 }

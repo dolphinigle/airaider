@@ -123,6 +123,13 @@ export function loadSheet(ref: SheetRef): Promise<Sheet> {
 }
 
 // ------------------------------------------------------------------ the actor
+const smallCache = new WeakMap<HTMLImageElement, HTMLCanvasElement>();
+/** a frame scaled down to about 260 px tall, for the item glow's filters */
+function small(img: HTMLImageElement): HTMLCanvasElement {
+  const hit = smallCache.get(img); if (hit) return hit;
+  const k = Math.min(1, 260 / img.height), c = document.createElement('canvas'); c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+  c.getContext('2d')!.drawImage(img, 0, 0, c.width, c.height); smallCache.set(img, c); return c;
+}
 export interface Status { dot: Element | null; stun: boolean; weak: boolean; mark: boolean; glow: Element | null; look: 'aura' | 'lit' | 'both'; aura: 'elite' | 'boss' | 'str' | null; ring: string | null; sources: boolean; breath: boolean }
 export interface Bars { hp: number; max: number }
 
@@ -252,7 +259,11 @@ export class Actor {
     const it = this.mainItem(F); if (!it) return;
     const end = it[END[it.shape]!]; if (!end || !it.glow || !it.glow.length) return;
     // the read's circles on the glowing part (points 257-259), drawn by the central particle system; Low draws the cheap 'lit' look
-    Particles.itemGlow(ctx, img, F.size[0], F.size[1], it.glow, EL[this.st.glow], { look: this.w.q.glow ? this.st.look : 'lit', t: this.t, a: this.glowA, from: it.grip, to: end });
+    // drawn on a cached copy of the frame about 260 px tall (E-0399's size): its blur filters on a full 768 px frame cost ~250 ms a frame
+    const sm = small(img), k = sm.width / img.width, sc = (p: number[]): number[] => p.map((v) => v * k);
+    ctx.save(); ctx.scale(1 / k, 1 / k);
+    Particles.itemGlow(ctx, sm, sm.width, sm.height, it.glow.map(sc), EL[this.st.glow], { look: this.w.q.glow ? this.st.look : 'lit', t: this.t, a: this.glowA, from: it.grip && sc(it.grip), to: sc(end) });
+    ctx.restore();
   }
   /** the body: aura, sprite, the hour's tint on its own pixels, flash, rime, the weaken wash, the item glow and the sprite's own particles */
   draw(ctx: CanvasRenderingContext2D, env: { dark: number; tint: [string, number][] }): void {

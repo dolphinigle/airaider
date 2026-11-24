@@ -248,14 +248,17 @@
   // The element's particles rise from inside the circles (pointInCircles). The strength (faint, normal, bright) scales it like a source.
   // ctx is set so that the frame draws at (0, 0, W, H); draw it right after the sprite.
   const ITEM_GLOW_LOOKS = { aura: 'an aura around the glowing part only', lit: 'the glowing part itself lit, a shimmer running along it', both: 'the aura and the lit part together' };
-  let gA = null, gB = null;
-  function itemGlow(ctx, img, W, H, circles, color, o = {}) {
-    if (!circles || !circles.length || typeof document === 'undefined') return;
-    const look = o.look || 'aura', t = o.t || 0, S = strengthOf(o), A = (o.a ?? 1) * S.glow, pad = Math.ceil(0.2 * H);
-    if (!gA) { gA = document.createElement('canvas'); gB = document.createElement('canvas'); }
-    for (const c of [gA, gB]) { if (c.width < W + 2 * pad) c.width = Math.ceil(W + 2 * pad); if (c.height < H + 2 * pad) c.height = Math.ceil(H + 2 * pad); }
-    const m = gA.getContext('2d'), g = gB.getContext('2d');
-    for (const q of [m, g]) { q.setTransform(1, 0, 0, 1, 0, 0); q.globalCompositeOperation = 'source-over'; q.globalAlpha = 1; q.filter = 'none'; q.clearRect(0, 0, gA.width, gA.height); }
+  // The halo, the part and the lit part do not change while a frame shows: they are made once per (frame, circles, colour, strength) and
+  // cached (D-1115: built every frame, the blur filters and the 'color' blend cost 10-30 ms a frame on a software canvas); a frame only
+  // draws them with the pulse's alpha, plus the shimmer.
+  const glowStore = typeof WeakMap !== 'undefined' ? new WeakMap() : null;
+  let gS = null;
+  function glowParts(img, W, H, circles, color, S) {
+    const key = `${W}x${H}|${color}|${S.reach}|${circles.map((c) => c.map((v) => Math.round(v)).join(',')).join(';')}`;
+    let per = glowStore && glowStore.get(img); if (!per) { per = new Map(); if (glowStore) glowStore.set(img, per); }
+    const hit = per.get(key); if (hit) return hit;
+    const pad = Math.ceil(0.2 * H), cw = Math.ceil(W + 2 * pad), ch = Math.ceil(H + 2 * pad), mk = () => { const c = document.createElement('canvas'); c.width = cw; c.height = ch; return c; };
+    const gA = mk(), m = gA.getContext('2d');
     // the glowing part: the sprite's own pixels inside the circles, filled with the colour
     // each circle soft-edged (full to 70% of its radius, fading out by 125%), so the glow fades toward the hilt or the handle instead
     // of stopping in a hard line where a circle ends across the blade (the designer: "the circle somehow has a wierd cut on the base")
@@ -265,33 +268,47 @@
     m.strokeStyle = '#ffffff'; m.lineCap = 'round';
     for (let i = 1; i < circles.length; i++) { const [xa, ya, ra] = circles[i - 1], [xb, yb, rb] = circles[i]; if (Math.hypot(xb - xa, yb - ya) > 4 * Math.max(ra, rb)) continue; m.lineWidth = 2 * Math.min(ra, rb); m.beginPath(); m.moveTo(xa, ya); m.lineTo(xb, yb); m.stroke(); } m.globalCompositeOperation = 'destination-in'; m.drawImage(img, 0, 0, W, H);
     m.globalCompositeOperation = 'source-in'; m.fillStyle = color; m.fillRect(-pad, -pad, W + 2 * pad, H + 2 * pad);
+    // the halo: the part thickened a little and blurred (a tight rim, so a thin blade's or prong's light shows, and a wide soft
+    // glow), then the part's own pixels cut out of it, so the light falls AROUND the part, over whatever is behind it (a leg, a
+    // cape), and never brightens the part itself (E-0399: drawn over the blade, a sword already painted in flames blew out white;
+    // drawn behind the sprite, a sword crossing the body was hidden by it)
+    const gB = mk(), g = gB.getContext('2d'), d = 0.012 * H * S.reach;
+    g.filter = `blur(${(0.014 * H).toFixed(1)}px)`;
+    for (let i = 0; i < 8; i++) { const an = i * Math.PI / 4; g.drawImage(gA, Math.cos(an) * d, Math.sin(an) * d); }
+    g.filter = `blur(${(0.05 * H * S.reach).toFixed(1)}px)`; g.globalAlpha = 0.8; g.drawImage(gA, 0, 0); g.drawImage(gA, 0, 0);
+    g.filter = 'none'; g.globalAlpha = 1; g.globalCompositeOperation = 'destination-out'; g.drawImage(gA, 0, 0);
+    // the lit part: the sprite's own part recoloured by the 'color' blend (each pixel keeps its lightness, so painted fire cannot
+    // blow out), cut to the part's soft mask; drawn over the sprite at the pulse's alpha
+    const gL = mk(), l = gL.getContext('2d');
+    l.drawImage(img, pad, pad, W, H); l.globalCompositeOperation = 'color'; l.drawImage(gA, 0, 0); l.globalCompositeOperation = 'destination-in'; l.drawImage(gA, 0, 0);
+    const out = { part: gA, halo: gB, lit: gL, pad };
+    if (per.size > 24) per.clear();
+    per.set(key, out); return out;
+  }
+  function itemGlow(ctx, img, W, H, circles, color, o = {}) {
+    if (!circles || !circles.length || typeof document === 'undefined') return;
+    const look = o.look || 'aura', t = o.t || 0, S = strengthOf(o), A = (o.a ?? 1) * S.glow;
+    const { part, halo, lit, pad } = glowParts(img, W, H, circles, color, S);
     const pul = 0.85 + 0.15 * Math.sin(t * 2.4);
     ctx.save(); ctx.globalCompositeOperation = 'lighter';
     if (look === 'aura' || look === 'both') {
-      // the halo: the part thickened a little and blurred (a tight rim, so a thin blade's or prong's light shows, and a wide soft
-      // glow), then the part's own pixels cut out of it, so the light falls AROUND the part, over whatever is behind it (a leg, a
-      // cape), and never brightens the part itself (E-0399: drawn over the blade, a sword already painted in flames blew out white;
-      // drawn behind the sprite, a sword crossing the body was hidden by it)
-      const d = 0.012 * H * S.reach;
-      g.filter = `blur(${(0.014 * H).toFixed(1)}px)`; g.globalAlpha = 1;
-      for (let i = 0; i < 8; i++) { const an = i * Math.PI / 4; g.drawImage(gA, Math.cos(an) * d, Math.sin(an) * d); }
-      g.filter = `blur(${(0.05 * H * S.reach).toFixed(1)}px)`; g.globalAlpha = 0.8; g.drawImage(gA, 0, 0); g.drawImage(gA, 0, 0);
-      g.filter = 'none'; g.globalAlpha = 1; g.globalCompositeOperation = 'destination-out'; g.drawImage(gA, 0, 0);
-      ctx.globalAlpha = Math.min(1, A * pul); ctx.drawImage(gB, -pad, -pad);
-      if (A * pul > 1) { ctx.globalAlpha = Math.min(1, A * pul - 1); ctx.drawImage(gB, -pad, -pad); }
-      if (look === 'aura') { ctx.globalAlpha = Math.min(1, 0.12 * A * pul); ctx.drawImage(gA, -pad, -pad); } // a faint tint, so the blade belongs to its light
-      g.globalCompositeOperation = 'source-over'; g.clearRect(0, 0, gB.width, gB.height);
+      ctx.globalAlpha = Math.min(1, A * pul); ctx.drawImage(halo, -pad, -pad);
+      if (A * pul > 1) { ctx.globalAlpha = Math.min(1, A * pul - 1); ctx.drawImage(halo, -pad, -pad); }
+      if (look === 'aura') { ctx.globalAlpha = Math.min(1, 0.12 * A * pul); ctx.drawImage(part, -pad, -pad); } // a faint tint, so the blade belongs to its light
     }
     if (look === 'lit' || look === 'both') {
-      ctx.globalCompositeOperation = 'color'; ctx.globalAlpha = Math.min(1, (look === 'both' ? 0.5 : 0.75) * A * pul); ctx.drawImage(gA, -pad, -pad);
-      ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = Math.min(1, 0.12 * A * pul); ctx.drawImage(gA, -pad, -pad);
+      ctx.globalCompositeOperation = 'source-over'; ctx.globalAlpha = Math.min(1, (look === 'both' ? 0.5 : 0.75) * A * pul); ctx.drawImage(lit, -pad, -pad);
+      ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = Math.min(1, 0.12 * A * pul); ctx.drawImage(part, -pad, -pad);
       // the shimmer: a bright band sweeping along the part, from the grip side (o.from) to the end (o.to)
+      if (!gS) gS = document.createElement('canvas');
+      if (gS.width < part.width) gS.width = part.width; if (gS.height < part.height) gS.height = part.height;
+      const g = gS.getContext('2d'); g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1; g.clearRect(0, 0, gS.width, gS.height);
       const c0 = circles[0], c1 = circles[circles.length - 1];
       const [x0, y0] = o.from || (circles.length > 1 ? c0 : [c0[0] - c0[2], c0[1]]), [x1, y1] = o.to || (circles.length > 1 ? c1 : [c0[0] + c0[2], c0[1]]);
       const ph = ((t * 0.6) % 1.4) - 0.2, gr = g.createLinearGradient(x0 + pad, y0 + pad, x1 + pad, y1 + pad), cl = (v) => Math.max(0, Math.min(1, v));
       gr.addColorStop(0, 'rgba(255,255,255,0)'); gr.addColorStop(cl(ph - 0.18), 'rgba(255,255,255,0)'); gr.addColorStop(cl(ph), 'rgba(255,255,255,0.95)'); gr.addColorStop(cl(ph + 0.18), 'rgba(255,255,255,0)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
-      g.fillStyle = gr; g.fillRect(0, 0, gB.width, gB.height); g.globalCompositeOperation = 'destination-in'; g.drawImage(gA, 0, 0);
-      ctx.globalAlpha = Math.min(1, 0.45 * A); ctx.drawImage(gB, -pad, -pad);
+      g.fillStyle = gr; g.fillRect(0, 0, part.width, part.height); g.globalCompositeOperation = 'destination-in'; g.drawImage(part, 0, 0);
+      ctx.globalAlpha = Math.min(1, 0.45 * A); ctx.drawImage(gS, 0, 0, part.width, part.height, -pad, -pad, part.width, part.height);
     }
     ctx.restore();
   }
