@@ -41,6 +41,7 @@ await stage.play(beats);    // resolves when the last beat has played (or Skip)
 - **Foe sheets:** `foeSheet('Cultists')` takes a type name or slug (`img/units/foes/type/<slug>-<pose>.webp` + `.fx.json`). The cm come from `foe-art.json`, the material from `FOE_MATERIAL`.
 - **Missing reads:** a missing or broken read falls back to body points from the frame's alpha, with centre hits and a body aura (point 196).
 - **Room and curio art:** read from `loc/<location.dir>/cut/room-<slug>.png` and `curio-<slug>-closed|open.png`, each with its `.particles.json`. `v5/public/loc` must link to `/home/irvan/airaider-assets/locations`.
+- **Sound:** the cues are played by `web/audio/player.ts` (D-1118) from `sound/`; `v5/public/sound` must link to `/home/irvan/airaider-assets/sound/picked`.
 
 ## Beats (`StageBeat`, all data)
 
@@ -65,7 +66,7 @@ await stage.play(beats);    // resolves when the last beat has played (or Skip)
 
 - `stage.speed` (1 = normal), `stage.paused`, `stage.skip()`: Skip plays none. Every queued beat jumps to its end state.
 - `stage.setQuality('low' | 'medium' | 'high')`, `setHour(h, ms?)`, `setWeather(kind)`, `stage.hud = false` (hides the HP bars, the pills and the bubbles).
-- `onSound(cue)`: `{ name, kind: 'once' | 'loop-start' | 'loop-stop', volume?, muffled? }`. The names are E-0405's sounds.json events (`hit-flesh`, `step-stone`, `cast-fire`, `amb-wilderness`, `wx-rain` and the rest; see `sound.ts`). The stage plays nothing itself.
+- `onSound(cue)`: `{ name, kind: 'once' | 'loop-start' | 'loop-stop', volume?, muffled? }`. The names are E-0405's sounds.json events (`hit-flesh`, `step-stone`, `cast-fire` and the rest) and the ambience.json loops (`amb:<LOCATION dir>`, `wx:<kind>`; see `sound.ts`). The stage plays nothing itself; the GUI's player (`web/audio`, D-1118) does, through the quest player's `setStagePlayer`.
 - `onCue(name, data)` fires on these:
   - `hit`: `{ target, actor, key, index, outcome, kill, dmg }` (`key`: the attack's own `key`, D-1116)
   - `kill`: `{ target, actor, key }`
@@ -79,4 +80,3 @@ await stage.play(beats);    // resolves when the last beat has played (or Skip)
 
 - The odds bar and needle, cut-ins, the boss's full-screen intro, the hoard opening, loot flying to the bag, speed tabs: built as DOM overlays on the cues by the quest player (`screens/Run.tsx`, `quest/beats.ts`; D-1116).
 - The posters, the briefing and the homecoming.
-- Wiring the sounds.
