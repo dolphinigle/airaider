@@ -41,7 +41,9 @@ describe('E-0039 r5: checks', () => {
       squadOnes += checks.filter(({ q, n }) => bestIn(q, n.skill) > none(q) + 1e-9).length;
       for (const { q, n } of checks) if (n.ends) expect(bestIn(q, n.skill)).toBeGreaterThanOrEqual(P.quest.gateMinChance);
     }
-    expect(squadOnes / all).toBeGreaterThan(0.6);
+    // D-1114 (D-1103 point 217: the curio sets the skills, 1-4 of its own): the lean picks only within the curios that hold the check's kind,
+    // so fewer checks find a skill the squad holds: 46% on these fixtures (was over 60% when a hazard's skill came from every skill)
+    expect(squadOnes / all).toBeGreaterThan(0.4);
   }, 120000);
 
   it('R99: a quest carries its difficulty\'s counter mods only (hard and nightmare one, easy and medium none): no two mods ever share a quest', () => {

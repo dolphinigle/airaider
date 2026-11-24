@@ -54,3 +54,11 @@ Written by `node tools/balance-apply.mjs` from the balance derivation (`tools/ba
 | `abilities` | AB | `{id: {name, rule, parts, byArch?, scale?}}`: the 29 foe abilities. `parts[]` `{label, pct, worth}`: the first part is the damage %/s (of the foe's damage a second), the second its effect's size (Block 20, Weak 15, a DoT's 44.4, a cleave's next-foe 40); `pct` null where the page gives none. `byArch`: the damage %/s by archetype where the page names one each (Mark, Rally). `scale`: Berserk's and Execute's 0.9. The rules each id plays are `fight/foes.ts` `FOE_RULES`. |
 | `archetypes[]` | CLS | `{name, cls, role, ranks, hp, pool, job}`: the sixteen archetypes. `ranks` four letters for ranks 1-4 (S strong, w weak, - none); `hp` the HP share (damage share 1 − hp); `pool` ability ids. |
 | `types[]` | TYPES | `{name, resist, weak, people, look, lean}`: the 22 enemy types; `resist`/`weak` in the page's words (Storm, Dark: `elementType` maps them to Lightning, Chaos); `lean` 1-3 by archetype name. |
+
+## locations.json ← experiments/E-0398-*/curios (D-1114; `node scripts/port-locations.mjs`, not part of port-data)
+
+- `weather`: `{kind: label}`, the quest weather kinds of docs/design/particles.js WEATHER (point 248: ONE a quest).
+- `types`: `{locationType: {weather, lean}}`: the kinds that location type allows (clear among them) and each enemy type's leaning 1-3 (input.json).
+- `locations[]`: `{type, enemy, name, dir, rooms, curios}`, one a (location type, enemy type) pair; `dir` the image folder `<type slug>/<enemy slug>` under E-0398 `bulk/` (gitignored).
+- `rooms[]`: `{name, slug, hosts, curioTypes, cover}`: `hosts` of curio / fight / boss; `cover` outdoor / sheltered / indoor (point 249); images `cut/room-<slug>.png`.
+- `curios[]`: `{name, slug, type, holds, skills, size, form}`: `holds` the prizes (gold, lootbox, recruit, captive, material, goods, item) and hazards (healing, injure, strengthen, weaken, gate, wound) it can serve; `skills` its 1-4 check skills; images `cut/curio-<slug>-closed|open.png`.
