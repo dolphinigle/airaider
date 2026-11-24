@@ -64,7 +64,7 @@ export function Homecoming({ s }: { s: GameState }) {
     stage.setPlace({ location: HOME.location, hour: HOME.hour, weather: HOME.weather });
     // D-1103 point 308: spread over the yard, not lumped at the left (the front merc rightmost, as in the squad's line)
     const spread = (i: number): number => (mercs.length < 2 ? 0.5 : 0.8 - i * (0.6 / (mercs.length - 1)));
-    const specs = mercs.map((m, i) => { const sp = mercSpec(m, i); return sp ? { ...sp, at: spread(i), ...(i === 0 && mercs.length > 1 ? { facing: -1 as const } : {}) } : null; // point 309: the rightmost turns to the others }).filter((x): x is NonNullable<typeof x> => !!x);
+    const specs = mercs.map((m, i) => { const sp = mercSpec(m, i); return sp ? { ...sp, at: spread(i), ...(i === 0 && mercs.length > 1 ? { facing: -1 as const } : {}) } : null; }).filter((x): x is NonNullable<typeof x> => !!x); // point 309: the rightmost turns to the others
     playOnce('homecoming');
     void stage.play([{ t: 'room', room: HOME.room }, { t: 'spawn', actors: specs, enter: 'walk' }]).then(() => {
       if (!live.current) return;
