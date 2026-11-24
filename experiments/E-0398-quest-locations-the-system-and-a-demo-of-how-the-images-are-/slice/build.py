@@ -49,6 +49,8 @@ if os.environ.get('SAMPLES'):
     bk = [e for e in log if e.get('round') == 'bulk']
     sl = sl + bk
 cost = f"{len(sl)} images drawn for the slice (rounds A to C, the trials and the retries), ${sum(e['cost'] for e in sl):.2f} in all, direct (a trial)."
+if os.environ.get('SAMPLES'):
+    cost = f"{len(bk)} images drawn for all 230 LOCATIONs on the Batch API, ${sum(e['cost'] for e in bk):.2f}; with the slice's {len(sl) - len(bk)} trial images, ${sum(e['cost'] for e in sl):.2f} in all."
 # the designer (E-0398 v26): the wolfkin two-hander replaces the demo's Brann; his game frames, halved to the demo's 320 x 256 cell
 WK = os.path.join(E, '..', '..', 'v5', 'public', 'img', 'units', 'wolfkin-man')
 for fr in ('idle', 'walk', 'walk-b', 'attack', 'celebrate'):
@@ -56,6 +58,8 @@ for fr in ('idle', 'walk', 'walk-b', 'attack', 'celebrate'):
     bb = io.BytesIO(); im.save(bb, 'WEBP', quality=85); A[f'wolf-{fr}'] = 'data:image/webp;base64,' + base64.b64encode(bb.getvalue()).decode()
 data = {'locs': locs, 'units': A, 'cost': cost}
 s = open(os.path.join(S, 'slice.src.html')).read()
+if os.environ.get('SAMPLES'):  # v34: its own name, so the samples page is told apart from the slice in the gallery
+    s = s.replace('<title>Quest Slice</title>', '<title>Quest Location Samples</title>').replace('<h1>Quest Slice</h1>', '<h1>Quest Location Samples</h1>')
 s = s.replace('/*PARTICLES*/', open(os.path.join(E, '..', '..', 'docs', 'design', 'particles.js')).read()).replace('/*DATA*/', 'const DATA = ' + json.dumps(data) + ';')
 open(os.path.join(S, OUT), 'w').write(s)
 print('ok', OUT, round(len(s) / 1e6, 2), 'MB;', cost)

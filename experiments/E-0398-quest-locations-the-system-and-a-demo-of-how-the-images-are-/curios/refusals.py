@@ -36,6 +36,9 @@ FIX = {
  ('ruins', 'insects', 'Herder milking a giant aphid'): dict(name='Herder with a giant aphid', look='a broad man in a leather apron kneeling beside a giant pale-green aphid, holding a clay jar under a drop of sweet honeydew, his back half turned', opened='the same broad man kneeling beside the giant aphid with his wrists roped together in front of him, the clay jar set down'),
  ('waterside', 'demons', 'Bather chained in the scalding tub'): dict(name='Prisoner by the scalding tub', look='a muscular man in a wet shirt sitting on the rim of a big iron tub of steaming water, iron cuffs on his wrists, head bowed and face hidden', opened='the same big iron tub of steaming water with open iron cuffs on its rim, nobody there'),
  ('waterside', 'demons', 'Pact-broker at her ledger'): dict(look='a woman in a red velvet coat sitting at a small iron table, a thick ledger open before her, a quill in her hand and a red candle burning, small horns in her dark hair', opened='the same woman sitting at the iron table with her wrists roped together in front of her, the ledger shut'),
+ ('waterside', 'insects', 'Swimmer stuck in a burrow mound'): dict(name='Swimmer at a burrow mound', look='a fit woman in a plain swimming tunic sitting at the mouth of a big sand burrow mound, one leg down inside it, both hands braced on its rim, her hair hiding her face'),
+ ('waterside', 'mermen', 'Fisherman in a coral cage'): dict(look='a cage grown of white and pink branching coral standing on the rock, a broad-shouldered fisherman in a plain shirt sitting inside with his knees drawn up, looking out through the branches, a shell bowl of water beside him'),
+ ('waterside', 'dragons', 'Sailor tied to a mast stump'): dict(look='a woman sailor in a plain shirt and trousers sitting against a broken mast stump among the rocks, her wrists roped in front of her, soot on her cheeks, her hair hiding her face'),
 }
 if __name__ == '__main__':
     for (t, e, n), ch in FIX.items():

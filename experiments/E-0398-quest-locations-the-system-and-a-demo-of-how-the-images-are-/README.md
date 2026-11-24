@@ -2,7 +2,7 @@
 id: E-0398
 title: Quest locations: the system and a demo of how the images are made (one painted scene, a code-filled sky, layers)
 date: 2026-11-23
-status: running           # planned | running | done | abandoned
+status: running           # planned | running | done | abandoned  (the run is done; the verdict waits for the designer's look)
 type: lab                 # sim | playtest | lab | judge | research
 question: What is the quest location system (its concepts, list, leanings and scene pool), and which way of making the images (one whole painting, a magenta sky filled by code, separate layers) looks right?
 verdict:                  # filled in after the designer's look
@@ -230,28 +230,13 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
     5. `bulk-drive.mjs` drives steps 2-4 in a loop and logs to `bulk/drive.log`.
   - `bulk/` is git-ignored: the images and their reads.
   - No game integration yet. The enemy presentation comes next, and Claude stops and asks.
-  - **State at 2026-11-24 ~04:20 UTC (written for the /compact):**
-    - All 230 LOCATIONs are designed and pass the checker.
-    - The 218 original LOCATIONs are drawn, except their last refusal retries. Slavers is on Batch.
-    - The re-reads are queued, for glint, fumes, swarm, blood, debris and haze. The done markers were removed, so the driver reprocesses every type.
-    - The driver loop is running in the background (`bulk-drive.mjs` every 4 min, logging to `bulk/drive.log`), with an error watcher on that log.
-    - Point 248 (after the /compact): four more types (hex, arcs, rime, flow; 39 in all) and one weather a quest over the whole location (a quest mod can set it; clear one of the kinds; gloom, dust, smoke and cold snap added), with an effect per room cover; point 249: every room is outdoor, sheltered or indoor (`rooms[].cover`, replacing `indoor`; `curios/indoor.mjs`, Haiku text only): 1,377 outdoor, 634 sheltered, 793 indoor, none at odds with the drawn sky in `docs/design/particles.js`; 58 rooms and 53 sheets whose looks name the new sources were queued for re-reading (their saved reads deleted, so `bulk.py list` returns them); Waterside, Settlement and Otherworld were not cut yet and read them fresh.
-    - Spent: about $31 on OpenAI. The designer said $13 of credit was left before the Slavers run, which comes to about $1.60.
-  - **Still to do, in order:**
-    1. **When every type has `bulk/<type>/done`:**
-       - list what is missing with `node bulk.mjs missing <type>`;
-       - rewrite any new refusals plainer in `curios/refusals.py` (the FIX table), apply it, run `node bulk.mjs resubmit <type>`, remove that type's `done` and let the driver finish it.
-    2. **Code checks over the whole set**, never viewing images:
-       - from each `report.json`: rooms whose walking band keyed out (`ground_keyed` > 0.02), curios with an empty state or touching the sheet edge;
-       - particle reads that failed;
-       - list the flagged images for the designer's re-roll pick. Do not re-roll on my own.
-    3. **A samples page:** `SAMPLES="type/enemy,type/enemy" python3 slice/build.py` writes `slice/samples.html`. Pick 2 LOCATIONs, for example a Slavers one and a Dragons one with glint; it must stay under 16 MB. Publish it as a new artifact.
-    4. **Records:**
-       - this README's Result and Verdict;
-       - `docs/findings.md`: the lean Haiku read, the sheet read mapped onto cuts, the shape cutter, the refusal patterns, the 1M enqueued-token batch limit, the driver-crash lesson, and the costs;
-       - NOW;
-       - commit, rebase and merge.
-    5. **Stop and ask the designer.** The enemy presentation is next: sprites for (type, archetype, rank), and a boss's splash before its sprites (point 244). Slavers enters the engine's `foes.json` with its sprites (point 245).
+  - **The result (2026-11-24 ~07:40 UTC).**
+    - **Drawn:** all 230 LOCATIONs (22 enemy types and Slavers, × 10 location types): 4357 images on Batch, $35.34 (half the sync price; the slice's 72 trial images make it $36.67 in all). 2,778 rooms and 3,042 curios cut and read; the 3 last refusals (Waterside: a swimmer, a caged fisherman, a tied sailor) rewritten plainly and resubmitted.
+    - **Read:** every room and curio has its particle read (Haiku, about $0.0013 a read; the 39 types, glint and the new ones re-read where the looks name them); 0 reads failed in the final pass.
+    - **Rooms marked** outdoor, sheltered or indoor (point 249): 1,377 / 634 / 793, none at odds with the drawn sky.
+    - **The code checks** (never viewing images), for the designer's re-roll pick, none re-rolled: 1 room whose walking band keyed out (otherworld/eldritch "Plain of staring sky", 3.5%); 30 curios touching the sheet edge in one state (9 closed, 26 open; listed in `flags.txt`); 3 opened states drawn empty (stronghold/ensorcelled-thralls "Smiling footman", stronghold/ghosts "Headless armour", waterside/ghosts "Woman in a wet shawl"; a vanishing ghost may be meant).
+    - **Samples page:** two caves LOCATIONs, the Slavers' thrall mines and the Dragons' hoard (glint), built by `SAMPLES=... python3 slice/build.py`: Quest Location Samples, https://claude.ai/artifact/St2DH29J34cKsr4B2bmDkW (11.2 MB).
+    - **Lessons** (in docs/findings.md): the lean read; one sheet read mapped onto its cuts; cutting by shapes (about 40% of props crossed their quadrant's midline); the refusal patterns; Batch's 1M enqueued-token limit; one type's error must never stop the driver.
 
 ## Verdict
 

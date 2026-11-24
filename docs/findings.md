@@ -10,6 +10,11 @@ Rules:
 
 ## Works
 
+- **A cheap vision read is one lean call with the image inline.** Haiku through `claude -p` with stream-json, no tools, no settings and a one-line system prompt costs about $0.0013 and 8 s a read; through the Read tool it was about 49k tokens. (E-0398)
+- **Read a sheet once and map the answer onto its cuts.** One read of a four-cell curio sheet, mapped onto each cut, matched the per-cut reads to within 0.03 at a quarter of the calls. (E-0398)
+- **Cut generated sheets by shapes, not by fixed cells.** About 40% of props crossed their quadrant's midline; connected components assigned to the cell holding most of their mass cut them cleanly. (E-0398)
+- **Tell the sprite read what the unit is.** Passing the known archetype or fight style ("a dragon strikes with claws and jaws, breathes from the mouth") took natural and companion strikers from a few frames to nearly all. (E-0399)
+
 - **One balance document, one check per rule, then a fresh audit that walks the rules.** balance.md holds every rule with the designer's words, the row it reads and its own `--check` indicator; a zero-context audit of the whole rulebook plus an engine-vs-paper pull comparison found what `--check` hid (unaffordable T4 purchases, early medium boxes, a coin-flip Skill XP anchor). A small simulator of real quest boards let the designer judge the reward feel before any build. (E-0383)
 
 - **Put a player decision before every roll, with the odds and stakes shown on a named merc.** Research: every loved chance game puts a choice (who, approach, spend) before the roll; hidden math reads as cheating. (E-0002)
@@ -179,6 +184,10 @@ Rules:
 - **Haiku reads particle sources off a gridded image, with a code check.** It found torches, embers, mist and water on 40 images; a bright-warm-pixel check drops its false flames on sunlit leaves. (E-0398)
 
 ## Doesn't work
+
+- **Image moderation refuses captives drawn as appealing.** A sexily dressed woman tied, gagged or stuck (tar, ooze, a burrow), a "slave", a person on an altar, a bare-chested man caged: rewritten plainly (wrists roped, ordinary clothes, sitting) they pass. (E-0398)
+- **Batch caps the tokens queued per model.** Over 1,000,000 enqueued tokens, new image batches fail with token_limit_exceeded; submit the next type once the queue drains. (E-0398)
+- **One type's error must never stop a batch driver.** An empty read list threw and stalled every type behind it for 3 hours; each type now runs in its own try/catch and an empty list is skipped, with a watcher on the log. (E-0398)
 
 - **An audit that checks numbers against their own formulas misses broken rules.** Two passes and two audits kept the squad's WP out of the Core Balancing Table's consumption (since E-0380) and read "easy is 70% gold" as a total to fit; `--check` stayed clean because its share check divided by consumption itself. Rules scattered over about 60 decision records invited it. (E-0383)
 
