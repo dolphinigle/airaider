@@ -422,6 +422,8 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 
 309. **The rightmost merc turns to the others.** Then, verbatim: "(the quest complete -- the rightmost merc should face left)". So at the homecoming the front (rightmost) merc faces left, toward the rest of the squad, once in place (`ActorSpec.facing`); with one merc nobody turns.
 
+310. **One to three foes a fight.** On the quest player, the designer, verbatim: "enemy count should be 1-3 instead of 2-4 i think. 4 is too much clutter". So `P.foes.count` is [1, 3] (R100 step 1). Nothing else moves: the fight's budget never depended on the count, and the derivation (the edge's λ, k = 2 × share × N ÷ (Z + 1), the steps' waste) takes the count as dealt, so every fight keeps its length and edge; a lone foe carries the whole budget. A boss fight with one foe is the boss alone.
+
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
 Problem now: a foe is a name on its family's one sprite, every foe in a fight alike, the battle mods quest-wide and invisible; an attack has up to 5 mods, most +10% and unfelt, emoji icons; a normal fight about 14 s of fight time, about 21 s watched at 1x (a held beat on every hit).

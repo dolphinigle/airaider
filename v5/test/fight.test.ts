@@ -308,7 +308,7 @@ describe('D-0561 items 6, 14: the clock, the events and the result', () => {
 describe('combat.md: foes and battle mods', () => {
   const boards = (): Quest[] => Array.from({ length: 40 }, (_, i) => hardGame(100 + i).quest.board).flat(); // D-0804: the hard quest on (its Immune, its three fights)
 
-  it('C17, E-0387 section 4: every fight holds 2-4 foes; no mod moves the count (R99: the counter mods only, Swarm and Single target gone)', () => {
+  it('C17, E-0387 section 4: every fight holds P.foes.count foes (1-3, D-1103 point 310); no mod moves the count (R99: the counter mods only, Swarm and Single target gone)', () => {
     for (const q of boards()) {
       expect(q.mods.length).toBe(P.quest.modsPerQuest[q.difficulty]);
       q.nodes.forEach((n, i) => {

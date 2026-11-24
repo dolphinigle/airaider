@@ -845,7 +845,7 @@ innRows: [
   foes: {
     versionBonus: 0.5,       // R100 step 2 (Claude's, D-1103 point 142): a foe's weight × (1 + this a rarity step): normal 1, elite 1.5, boss 2
     roll: [0.9, 1.1] as [number, number],   // R100 step 2 (D-1103 point 139): each foe's weight × uniform(roll)
-    count: [2, 4] as [number, number],      // R100 step 1 (point 136): foes a fight, random, every difficulty; no mod moves it (point 132)
+    count: [1, 3] as [number, number],      // R100 step 1: foes a fight, random, every difficulty (point 136's 2-4, then the designer's 1-3 for clutter, D-1103 point 310); no mod moves it (point 132)
     fightShare: 0.15,        // R100 step 4 (Claude's 15%): a normal fight deals this share of the squad's max HP (nobody falls)
     // R100 step 5 / R95 ("a later simulation may add a slight multiplier"), E-0387 power bands: × 1 ÷ 1.18 puts the balanced squad at one
     // injury (R95 "a balanced fight may cost one"); Claude's reading, flagged. On the last fight's foe damage only (easy's one fight too)

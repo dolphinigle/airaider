@@ -63,10 +63,10 @@ const HAZARD_FAIL: Record<HazardKind, string> = { gate: 'the quest is over', wou
 export function factWords(s: GameState, f: NodeFacts, boss: string): string {
   const n = (id: string): string => first(s, id), items = (f.items ?? []).map(x => itemWords(n(x.unit), x.item));
   if (f.kind === 'check') {
-    return `${n(f.actor ?? '')} tried it and ${f.passed ? `pulled it off: ${f.prize ? 'the prize is theirs' : HAZARD_PASS[f.hazard ?? 'injure']}` : f.ends ? 'failed: the quest is over' : f.prize ? 'failed: the prize is lost, the quest goes on' : `failed: ${f.hazard === 'wound' ? `${n(f.actor ?? '')} got hurt (injury: ${(f.injury ?? 'hurt').toLowerCase()})` : HAZARD_FAIL[f.hazard ?? 'injure']}, the quest goes on`}${items.map(x => `; ${x}`).join('')}.`;
+    return `${n(f.actor ?? '')} tried it and ${f.passed ? `pulled it off: ${f.prize ? 'the prize is theirs' : HAZARD_PASS[f.hazard ?? 'injure']}` : f.ends ? 'failed: the quest is over' : f.prize ? 'failed: the prize is lost, the quest goes on' : `failed: ${f.hazard === 'wound' ? `${n(f.actor ?? '')} got hurt (injury: ${injuryWords(f.injury ?? 'hurt')})` : HAZARD_FAIL[f.hazard ?? 'injure']}, the quest goes on`}${items.map(x => `; ${x}`).join('')}.`;
   }
   const out: string[] = [f.outcome === 'win' ? 'won' : f.outcome === 'wipe' ? 'lost: the whole squad went down' : f.outcome === 'stall' ? 'dragged on too long: the squad pulled back' : 'cut short: the squad pulled back'];
-  for (const d of f.down ?? []) out.push(`${n(d.unit)} went down (injury: ${d.injury.toLowerCase() || 'hurt'})`);
+  for (const d of f.down ?? []) out.push(`${n(d.unit)} went down (injury: ${injuryWords(d.injury) || 'hurt'})`);
   if (f.killer) out.push(`${n(f.killer)} landed the killing blow on the boss, ${boss}`);
   out.push(...items);
   if (f.top) out.push(`${n(f.top.unit)} dealt ${f.top.share >= 0.6 ? 'most of the' : 'the most'} damage`);
@@ -77,13 +77,16 @@ export function factWords(s: GameState, f: NodeFacts, boss: string): string {
   return `${out.join('; ')}.`;
 }
 
+/** An injury's name for the model, without its star ("Bruised ribs 1★" is "bruised ribs"): the model never sees a number (ui-ai.md). */
+const injuryWords = (x: string): string => x.replace(/\s*\d*½?★/g, '').trim().toLowerCase();
+
 /** The end in words: how the run ended, who died and who came home hurt, the gold and the finds. */
 export function endWords(s: GameState, run: Run): string {
   const f = run.foreseen!, last = f.nodes.at(-1), n = (id: string): string => first(s, id);
   const where = last ? `n${last.index + 1}` : 'the start';
   const how = f.result === 'win' ? 'the quest was done' : f.result === 'failed' ? `the quest failed at ${where}` : f.result === 'wipe' ? `the squad was beaten at ${where}` : `the squad pulled back at ${where}`;
   const downs = f.nodes.flatMap(x => x.down ?? []);
-  const hurt = [...new Set(downs.map(d => d.unit))].map(u => `${n(u)} (injury: ${downs.filter(d => d.unit === u).map(d => d.injury.toLowerCase()).join(', ')})`);
+  const hurt = [...new Set(downs.map(d => d.unit))].map(u => `${n(u)} (injury: ${downs.filter(d => d.unit === u).map(d => injuryWords(d.injury)).join(', ')})`);
   const gold = f.gold === 'full' ? 'the full purse' : f.gold === 'part' ? 'part of the purse' : 'no gold';
   return [`End: ${how}`, ...(hurt.length ? [`came home hurt: ${hurt.join(', ')}`] : []), `brought home ${gold}${f.finds.length ? ` and ${f.finds.join(', ')}` : ''}`].join('; ') + '.';
 }

@@ -147,9 +147,9 @@ describe('the quest card (quests.md "The quest card")', () => {
     expect(questFoeHp(hard)).toBeGreaterThan(questFoeHp(easy));
   });
 
-  it('E-0387 section 4: no battle mod sets the foe count: 2-4 in every fight (point 132)', () => {
+  it('E-0387 section 4: no battle mod sets the foe count: P.foes.count in every fight (point 132; 1-3 since point 310)', () => {
     for (const b of boards(newGame({ seed: 2 }), 40)) for (const q of b) for (const n of q.nodes) if (n.kind === 'fight') {
-      expect(n.foes).toBeGreaterThanOrEqual(2); expect(n.foes).toBeLessThanOrEqual(4);
+      expect(n.foes).toBeGreaterThanOrEqual(P.foes.count[0]); expect(n.foes).toBeLessThanOrEqual(P.foes.count[1]); // 1-3 since D-1103 point 310
     }
   });
 });
@@ -183,8 +183,9 @@ describe('the value budget (quests.md "The value budget")', () => {
       expect(m!.budget).toBeLessThan(h!.budget);
       const fights = (q: Quest) => q.nodes.filter(n => n.kind === 'fight').length;
       expect([fights(e!), fights(m!)]).toEqual([1, 2]); expect([2, 3]).toContain(fights(h!)); // R88: "hard = 2/3 (random)"
-      expect(questFoeHp(e!)).toBeLessThan(questFoeHp(m!)); // the whole quest's foe HP, its card level in (D-0604)
-      expect(questFoeHp(m!)).toBeLessThan(questFoeHp(h!));
+      // The whole quest's foe HP is not monotone in the difficulty since one foe a fight can be dealt (D-1103 point 310): R100 step 4 gives a
+      // lone foe the budget ÷ a smaller λ (more HP, less damage, the same fight length), so the budget above is the measure that rises.
+      expect(questFoeHp(e!)).toBeGreaterThan(0);
       expect(questBudget(s, h!.size, 'nightmare', h!.wp)).toBeGreaterThan(questBudget(s, h!.size, 'hard', h!.wp)); // D-0804: the nightmare the richest, at hard's level
     }
     expect(P.foes.pack.nightmare!).toBeGreaterThan(P.foes.pack.hard!); // R93: the balanced pack grows with the difficulty, so the foes do
