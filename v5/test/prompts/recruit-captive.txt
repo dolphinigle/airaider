@@ -2,20 +2,20 @@
 You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
-A character's card: a catfolk woman, once a bandit. How they were met: a chained smuggler from the river docks.
-Traits: Clever, Chaste, Proud, Craven.
-They already know Roguery (locks, traps and sneaking), Nature (plants and weather).
-work: the other skill that fits them best, from: Smithing (metal and forges), Cooking (food).
-room: their room's style, from: Arabesque, Gothic, Ancient.
-background: their exact former trade in one or two words, a specific kind of bandit.
+A character's card: an elf woman, once a wizard. How they were met: a chained smuggler from the river docks.
+Traits: Temperate, Brave, Cynical.
+They already know Roguery (locks, traps and sneaking), Cooking (food).
+work: the other skill that fits them best, from: Lore (old writing and riddles), Survival (tracking and the wild).
+room: their room's style, from: Ancient, Elven, Arabesque.
+background: their exact former trade in one or two words, a specific kind of wizard.
 name: a given name that fits them, starting with Dre.
 Archetypes that fit them, and how each talks:
-- disciplinarian: clipped; points out mess, lateness and slouching
-- ice queen: cold and clipped, "I see."; keeps you at a distance, no chat
-- tsundere: snappy, then flustered; helps you, then says it was nothing
-- genius: quick and confident, a bit impatient; has already worked it out
-- superstitious: worried, knocks on wood; points out unlucky signs
-- nervous wreck: jittery, rushes words; jumps at every noise
+- zen master: slow and calm; at peace, and wants you calm too
+- recluse: awkward and mumbling; wants to get back to their own tent
+- tomboy: blunt and sporty; turns everything into a contest
+- knight in shining armor: noble and earnest; looks out for the weak and anyone in danger
+- death seeker: calm and flat, careless about danger; volunteers for the worst job
+- mercenary professional: calm and matter-of-fact; all business: the job and the terms
 archetypes: two of the six that are unlike each other, or one alone.
 persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
 voice: the one of the archetypes you took that leads how they talk.
@@ -47,8 +47,8 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
    "items": {
     "type": "string",
     "enum": [
-     "Smithing",
-     "Cooking"
+     "Lore",
+     "Survival"
     ]
    },
    "minItems": 1,
@@ -57,9 +57,9 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
   "room": {
    "type": "string",
    "enum": [
-    "Arabesque",
-    "Gothic",
-    "Ancient"
+    "Ancient",
+    "Elven",
+    "Arabesque"
    ]
   },
   "background": {
@@ -73,12 +73,12 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
    "items": {
     "type": "string",
     "enum": [
-     "disciplinarian",
-     "ice queen",
-     "tsundere",
-     "genius",
-     "superstitious",
-     "nervous wreck"
+     "zen master",
+     "recluse",
+     "tomboy",
+     "knight in shining armor",
+     "death seeker",
+     "mercenary professional"
     ]
    },
    "minItems": 1,
@@ -90,12 +90,12 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
   "voice": {
    "type": "string",
    "enum": [
-    "disciplinarian",
-    "ice queen",
-    "tsundere",
-    "genius",
-    "superstitious",
-    "nervous wreck"
+    "zen master",
+    "recluse",
+    "tomboy",
+    "knight in shining armor",
+    "death seeker",
+    "mercenary professional"
    ]
   },
   "speech": {

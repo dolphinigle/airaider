@@ -7,7 +7,7 @@
 import type { GameState, NodeFacts, Run } from '../types';
 import { clone, findMerc } from '../util';
 import { starWord } from '../text';
-import { BATTLE_ITEM } from '../data';
+import { BATTLE_ITEM, type HazardKind } from '../data';
 import { advanceRun } from './run';
 import { lineGold } from './board';
 import { callName } from './dialogue';
@@ -55,11 +55,15 @@ function itemWords(who: string, id: string): string {
   }
 }
 
+/** D-1114: what a hazard's pass and fail did, in words for the departure call (no numbers). */
+const HAZARD_PASS: Record<HazardKind, string> = { gate: 'the way is open', wound: 'nobody got hurt', injure: 'nobody got hurt', healing: 'the squad rested and healed there', strengthen: 'the squad goes into the next fight stronger', weaken: 'the squad got through unharmed' };
+const HAZARD_FAIL: Record<HazardKind, string> = { gate: 'the quest is over', wound: 'someone got hurt', injure: 'the whole squad got hurt', healing: 'no rest there', strengthen: 'no edge for the next fight', weaken: 'the squad goes into the next fight weakened' };
+
 /** One node's facts as a data line: "won; Ines went down (a broken arm); Sela dealt the most damage; Yara was left barely standing." */
 export function factWords(s: GameState, f: NodeFacts, boss: string): string {
   const n = (id: string): string => first(s, id), items = (f.items ?? []).map(x => itemWords(n(x.unit), x.item));
   if (f.kind === 'check') {
-    return `${n(f.actor ?? '')} tried it and ${f.passed ? (f.prize ? 'pulled it off: the prize is theirs' : 'pulled it off: the squad got through') : f.ends ? 'failed: the quest is over' : f.prize ? 'failed: the prize is lost, the quest goes on' : 'failed: the squad got hurt, the quest goes on'}${items.map(x => `; ${x}`).join('')}.`;
+    return `${n(f.actor ?? '')} tried it and ${f.passed ? `pulled it off: ${f.prize ? 'the prize is theirs' : HAZARD_PASS[f.hazard ?? 'injure']}` : f.ends ? 'failed: the quest is over' : f.prize ? 'failed: the prize is lost, the quest goes on' : `failed: ${f.hazard === 'wound' ? `${n(f.actor ?? '')} got hurt (injury: ${(f.injury ?? 'hurt').toLowerCase()})` : HAZARD_FAIL[f.hazard ?? 'injure']}, the quest goes on`}${items.map(x => `; ${x}`).join('')}.`;
   }
   const out: string[] = [f.outcome === 'win' ? 'won' : f.outcome === 'wipe' ? 'lost: the whole squad went down' : f.outcome === 'stall' ? 'dragged on too long: the squad pulled back' : 'cut short: the squad pulled back'];
   for (const d of f.down ?? []) out.push(`${n(d.unit)} went down (injury: ${d.injury.toLowerCase() || 'hurt'})`);

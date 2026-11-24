@@ -4,7 +4,7 @@ import type { Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types
 import { typeLabel } from '../../engine/data';
 import { P, checkPreview, downCostText, skillGlyph, goldMult, nextSquadStep, questGold, rewardText, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, marketTicketText, placeTier, merchantStall, isHalt, projectDims, placeBonus, slotName, unplacePreview, rewardComment, levelNote, traitWants, worldView, lockedPlaces, weeksLeft, eliteLine, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM, modChips, modStar, modText, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
 import { mercLine, skillXpLines, unitName, type Render } from './common';
-import { foeText, makeFoes } from '../../engine/index';
+import { foeText, makeFoes, HAZARD_WORD, hazardText, placeText, roomName } from '../../engine/index';
 import { metLines } from './roster';
 import { chipText } from './fight';
 
@@ -16,11 +16,13 @@ const pct = (x: number): string => `${Math.round(x * 100)}%`;
 /** D-1000: a mod's star as the text UI writes it: "★3 Rare" (the GUI colours the chip's stars by the same rarity, D-0996). */
 const starWord = (star: number): string => `★${star} ${starRarity(star)}`;
 
-/** D-1103 points 153-154: a fight pays gold only; a check names its node, skill and stake; the treasure holds the rest of the reward. */
-function nodeText(n: QuestNode): string {
-  if (n.kind === 'fight') return `${n.boss ? 'BOSS' : n.elite ? 'Elite fight' : 'Fight'} (${n.foes} foes${n.gold ? `, ${n.gold}g` : ''})`;
-  if (n.kind === 'treasure') return `TREASURE (${[`${n.gold}g`, ...n.drops.map(dropText)].join(', ')})`;
-  return `${n.place}: ${n.skill} check (${n.prize ? `PRIZE ${n.prize.kind === 'gold' ? `${n.prize.amount}g` : dropText(n.prize.drop)}, a fail loses it` : n.ends ? 'hazard: a fail ENDS THE QUEST' : `hazard: a fail costs each merc ${pct(P.foes.fightShare)} HP`})`;
+/** D-1103 points 153-154: a fight pays gold only; a check names its curio, skill and stake; the treasure holds the rest of the reward.
+ *  D-1114: each node's room first ("Forest track: ..."), a hazard its kind and effect, a fight its boon's extra foe HP. */
+function nodeText(q: Quest, n: QuestNode): string {
+  const room = roomName(q, n.room), at = room ? `${room}: ` : '';
+  if (n.kind === 'fight') return `${at}${n.boss ? 'BOSS' : n.elite ? 'Elite fight' : 'Fight'} (${n.foes} foes${n.gold ? `, ${n.gold}g` : ''}${n.extra ? `, +${pct(n.extra)} foe HP` : ''})`;
+  if (n.kind === 'treasure') return `${at}TREASURE (${[`${n.gold}g`, ...n.drops.map(dropText)].join(', ')})`;
+  return `${at}${n.place}, ${n.skill} check (${n.prize ? `PRIZE ${n.prize.kind === 'gold' ? `${n.prize.amount}g` : dropText(n.prize.drop)}, a fail loses it` : `hazard ${n.ends ? hazardText(n).toUpperCase() : hazardText(n)}`})`;
 }
 
 /** D-0804, D-0828: a standing nightmare's clock in words: the weeks it has left and what replaces it (one try). */
@@ -43,7 +45,8 @@ function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[]
     `     REWARD on a win: ${rewardText(q)} (the reward check's prize if passed; the fights' gold as won, the rest at the treasure after the last fight; gold × the squad's CHA)`,
     `     INJURY: ${downCostText(q)} (a held kind stacks a star over; a bed heals it for that fee)`, // D-1112
     ...(traitWants(q).length ? [`     wants: ${traitWants(q).map(w => `${w.trait} ${w.wants}`).join(' · ')}`] : []), // D-0556 item 7
-    `     line: ${q.nodes.map((n, k) => `${k + 1}.${nodeText(n)}`).join(' → ')}`,
+    `     place: ${placeText(q)}`, // D-1114: the LOCATION, its type, the one weather and the hour it starts
+    `     line: ${q.nodes.map((n, k) => `${k + 1}.${nodeText(q, n)}`).join(' → ')}`,
     ...(eliteLine(q) ? [`     ELITE ${eliteLine(q)!.mod}: ${eliteLine(q)!.text}; ${eliteLine(q)!.softener} (${eliteLine(q)!.who}) answers it for the whole squad: ${eliteLine(q)!.answered}`] : []), // D-0982, R99
     `     items: ${itemSlots(q) ? `one battle item a merc${arsenalOpen(s) ? '' : ' (build the Arsenal to unlock them)'}${q.difficulty === 'easy' ? '; easy: rarely worth it' : ''}` : 'none'}`, // D-0991, D-1001
   ];
@@ -93,7 +96,8 @@ function nextCheck(s: GameState): string[] {
 /** The Reward screen's checks summary (the designer, NOW.md: "the reward for quest should have summary of failed/success checks too"). */
 function checksLine(s: GameState): string[] {
   const cs = s.quest.run?.checks ?? [];
-  return cs.length ? [`Checks: ${cs.map(c => `${c.place ? `${c.place}: ` : ''}${skillGlyph(c.skill)} ${c.skill} ${unitName(s, c.unit)} ${pct(c.chance)} ${c.pass ? 'passed' : 'failed'}${c.prize ? ` (prize ${c.prize} ${c.pass ? 'won' : 'lost'})` : c.ends ? ' (the quest ended)' : c.hurt ? ` (each merc −${pct(c.hurt)} HP)` : ''}`).join(' · ')}`] : [];
+  // D-1114: a hazard's kind and what it did ("Weaken: the squad deals −33% damage in the next fight")
+  return cs.length ? [`Checks: ${cs.map(c => `${c.place ? `${c.place}: ` : ''}${skillGlyph(c.skill)} ${c.skill} ${unitName(s, c.unit)} ${pct(c.chance)} ${c.pass ? 'passed' : 'failed'}${c.prize ? ` (prize ${c.prize} ${c.pass ? 'won' : 'lost'})` : c.hazard ? ` (${HAZARD_WORD[c.hazard]}: ${c.effect ?? ''})` : c.ends ? ' (the quest ended)' : c.hurt ? ` (each merc −${pct(c.hurt)} HP)` : ''}`).join(' · ')}`] : [];
 }
 
 export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
@@ -118,6 +122,8 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     return [
       tallyLine(run), // D-1002: the rewards gained so far, first and loud, after every step
       `${run.quest.title} · ${run.quest.difficulty} Lv ${run.quest.level} · ${line}`,
+      // D-1114: the place, and the room the next node plays in; a Strengthen's or Weaken's damage factor waiting for the next fight
+      `Place: ${placeText(run.quest)}${!run.result && roomName(run.quest, run.quest.nodes[run.at]?.room) ? ` · next room: ${roomName(run.quest, run.quest.nodes[run.at]?.room)}` : ''}${run.buff && run.buff !== 1 ? ` · next fight: squad damage ×${run.buff.toFixed(2)}` : ''}`,
       `Mods: ${modChips(run.quest).map(c => `${c.mod}${(run.items && Object.values(run.items).some(i => BATTLE_ITEM[i]?.mod === c.mod)) ? ' (answered)' : ''}`).join(' · ') || 'none'}`,
       `Squad: ${run.squad.map(id => `${unitName(s, id)} ${run.hp[id]} HP${run.injuries[id]?.length ? ` (+${run.injuries[id]!.length} inj)` : ''}`).join(' · ')}`,
       ...(run.items ? [`Packed: ${Object.entries(run.items).map(([u, i]) => `${unitName(s, u)} ${BATTLE_ITEM[i]?.name}${run.spent?.[u] ? ' (used)' : ''}`).join(' · ')}${run.quest.elite ? ` · ${run.quest.elite} ${run.soft ? 'mitigated' : 'in full'}` : ''} · upkeep ${packText(run.upkeep ?? {})}`] : run.quest.elite ? [`Elite: ${run.quest.elite} in full (its T4 item not packed)`] : []),

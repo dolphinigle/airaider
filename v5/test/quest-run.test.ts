@@ -149,7 +149,8 @@ describe('the run keeps each check as it resolved (the Reward screen\'s checks s
       expect(s.rng).toEqual(rng); // the record adds no draw
       const c = run.checks!;
       expect(c).toHaveLength(1);
-      expect(c[0]).toEqual({ node: 0, skill: 'Nature', unit: m.id, chance: p, pass: expected, ends: !expected, place: 'Sucking bog' });
+      // D-1114: a hand-built node that ends the quest reads as a Gate; the record names it and what it did
+      expect(c[0]).toEqual({ node: 0, skill: 'Nature', unit: m.id, chance: p, pass: expected, ends: !expected, place: 'Sucking bog', hazard: 'gate', effect: expected ? 'the way is open' : 'the quest fails' });
       const e = ev.find(x => x.t === 'check');
       expect(e && e.t === 'check' && e.passed).toBe(expected);
       expect(run.result).toBe(expected ? null : 'failed');

@@ -369,8 +369,8 @@ const ODDS = new Map<string, QuestEstimate>();
 
 /**
  * The odds of a run from fight node `from` on (combat.md Open details "Estimate", E-0043 r8a): the real fight (runFight)
- * played out P.fight.oddsRuns times with HP carried, the downed back at 1 HP with an injury (no death, D-1112), D-0324's heal after each won fight, a lost or stalled fight ending the run. Checks are left out (the board shows
- * the gate odds beside these). The rng is local, seeded from the quest and node, never s.rng; the same seeds for every squad,
+ * played out P.fight.oddsRuns times with HP carried, the downed back at 1 HP with an injury (no death, D-1112), D-0324's heal after each won fight, a lost or stalled fight ending the run. Checks are read as passed (the board shows
+ * the gate odds beside these; D-1114: so a Strengthen's buff and a Healing's heal act, the pass being the balanced quest). The rng is local, seeded from the quest and node, never s.rng; the same seeds for every squad,
  * so squads compare on the same luck. Memoized on everything it reads, so a UI may call it every render.
  */
 /**

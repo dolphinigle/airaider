@@ -24,7 +24,7 @@ import type { Quest, QuestEstimate } from '../types';
 
 export type { LockedPlace, SquadStep } from './board';
 export { dropWords, questTier, rewardText } from './board';
-export { hardOpen, mediumOpen, weeklyDiffs, cardSize, MEDIUM_NODE, lockedPlaces, longQuest, makeBoard, nightmareOpen, nextSquadStep, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SUPER_LEAN_NODE, leanMult, questBudget, questWp, packWp, questGold, questValue, questDrops, lineGold, checkStakeText, squadSize, worldSquad, targetingOpen, TARGET_KINDS, worldView } from './board';
+export { hardOpen, mediumOpen, weeklyDiffs, cardSize, MEDIUM_NODE, lockedPlaces, longQuest, makeBoard, nightmareOpen, nextSquadStep, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SUPER_LEAN_NODE, leanMult, questBudget, questWp, packWp, questGold, questValue, questDrops, lineGold, checkStakeText, hazardText, hazardOf, placeText, roomName, questLocation, weatherWord, bossShare, squadSize, worldSquad, targetingOpen, TARGET_KINDS, worldView } from './board';
 export { advanceRun, bankRun, checkChance, checker, goldMult, nodeWords, startRun } from './run';
 export { answers, arsenalE, arsenalOpen, canCarry, canPack, carryClass, packText, eliteLine, itemCost, itemOptions, itemSlots, packCost, packLines, planUpkeep, unlockedItems, type ItemOption, type ItemAnswers } from './items';
 

@@ -7,14 +7,14 @@ speaker: the id of the merc who speaks (the examples show names). Each bubble is
 
 An example from another quest:
 intro: Lior: Bandits again? Easy money.
-n1 (fight with a bandit captain): Lior: Stay close, Isolde.
+n1 (room "Forest track": fight with a bandit captain): Lior: Stay close, Isolde.
 
 === user
-Quest: Hunt in the sunken chapel. Slimes gather near the sunken chapel.
-Place: the sunken chapel. Foes: Slimes (oozes and jellies: engulfing blobs, acid spitters).
+Quest: Hunt in the primordial sea. Slimes gather near the primordial sea.
+Place: the primordial sea. Weather: cold snap. Foes: Slimes (oozes and jellies: engulfing blobs, acid spitters).
 Mercs:
 m1 Ines Ashford: Hot-blooded; Brave, Proud.
-n2: fight with Elite Slime Thrower, Slime Support Mage.
+n2: room "Mother-slime basin": fight with Elite Slime Thrower, Slime Support Mage.
 
 === schema
 {

@@ -60,12 +60,14 @@ const PLACES = ['the salt marsh', 'the old mill', 'the north road', 'the sunken 
 const GOALS = ['Clear', 'Scout', 'Raid', 'Escort through', 'Hunt in', 'Secure'];
 
 /** A quest card's fallback title and hook (stage 6: the quest card call writes them). TODO(text): v4's tone (D-0309). */
-export function questText(s: GameState, q: Pick<Quest, 'id' | 'foeType' | 'difficulty'>): { title: string; hook: string } {
+export function questText(s: GameState, q: Pick<Quest, 'id' | 'foeType' | 'difficulty'> & Partial<Pick<Quest, 'place'>>): { title: string; hook: string } {
   const place = questPlace(s, q);
   return { title: `${hashPick(`${s.seed}:${q.id}:g`, GOALS)} ${place}`, hook: `${q.foeType} gather near ${place}.` };
 }
-/** The quest's place (the fallback title's, and the word the quest card call is dealt). */
-export const questPlace = (s: GameState, q: Pick<Quest, 'id'>): string => hashPick(`${s.seed}:${q.id}:p`, PLACES);
+/** The quest's place (the fallback title's, and the words the quest card call is dealt): D-1114, its LOCATION's name ("the robbers'
+ *  woods"); a hand-built quest without one, a hashed place word. */
+export const questPlace = (s: GameState, q: Pick<Quest, 'id'> & Partial<Pick<Quest, 'place'>>): string =>
+  q.place?.location ? q.place.location.replace(/^The /, 'the ') : hashPick(`${s.seed}:${q.id}:p`, PLACES);
 
 /** The word the quest's boss name is built on: the card call's dealt word (E-0040: variety), and the fallback's. */
 export const bossWord = (s: GameState, q: Pick<Quest, 'id'>): string => hashPick(`${s.seed}:${q.id}:boss`, BOSS_WORDS);

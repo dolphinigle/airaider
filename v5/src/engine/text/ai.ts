@@ -17,7 +17,7 @@ import { P } from '../params';
 import { endTalk, ensureDialogue, greetingOf, greetingUtterance, shortUtterance, speaksAfter } from '../quest/dialogue';
 import { endWords, factWords } from '../quest/foresee';
 import { makeFoes } from '../fight';
-import { questDrops } from '../quest/board';
+import { hazardOf, questDrops, roomName, weatherWord } from '../quest/board';
 import { seedRng } from '../rng';
 import {
   ALL_SKILLS, BATTLE_SKILLS, BODY_AXES, BUILDINGS, ABILITY_WORDS, CLASS_RULE, ELEMENT_STYLE, FOE_ABILITIES, isBattleSkill, isPassive, COMMON_SKILLS, JOBS, MARKS, MOODS, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES, raceForAi, typeLabel,
@@ -121,7 +121,8 @@ export function runAfterRequest(s: GameState, run: Run): void {
     if (!speaksAfter(s, run, n)) continue;
     const node = q.nodes[n.index]!;
     speaking.push(n.index);
-    facts.push(`n${n.index + 1} (${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${q.bossName}` : `fight with ${fightFoes(q, n.index).join(', ')}` : node.kind === 'check' ? `${node.place}, a ${node.skill} check` : 'treasure'}): ${factWords(s, n, q.bossName)}`);
+    const room = roomName(q, node.room); // D-1114: the room it played in first
+    facts.push(`n${n.index + 1} (${room ? `room "${room}": ` : ''}${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${q.bossName}` : `fight with ${fightFoes(q, n.index).join(', ')}` : node.kind === 'check' ? `${node.place}, ${/^[AEIOU]/.test(node.skill) ? 'an' : 'a'} ${node.skill} check` : 'treasure'}): ${factWords(s, n, q.bossName)}`);
   }
   put(s, { ...base, id: `runAfter:${q.id}`, speaking, after: { facts, end: endWords(s, run), alive: run.squad, talk: Object.fromEntries(Object.entries(endTalk(s, run)).map(([id, t]) => [id, t.words])) }, fallback: {} });
 }
@@ -152,8 +153,14 @@ function runReq(s: GameState, run: Run, quirk = false): RunReq {
   return {
     id: `run:${q.id}`, kind: 'run', ref: q.id, week: s.week,
     title: q.title, hook: q.hook, foeType: q.foeType, place: d?.place ?? '', foes: q.foeNames, boss: q.bossName,
-    // the line before its treasure node (D-1103 point 153: the treasure never speaks), so the indices stay the nodes'
-    nodes: q.nodes.flatMap((n, i): RunReq['nodes'] => (n.kind === 'fight' ? [{ kind: 'fight' as const, boss: n.boss, foes: fightFoes(q, i) }] : n.kind === 'check' ? [{ kind: 'check' as const, skill: n.skill, place: n.place, prize: !!n.prize, endsQuest: n.ends }] : [])),
+    ...(q.place && q.place.weather !== 'clear' ? { weather: weatherWord(q.place.weather) } : {}), // D-1114: the one weather, named when not clear
+    // the line before its treasure node (D-1103 point 153: the treasure never speaks), so the indices stay the nodes'; D-1114: each node's
+    // room and a hazard's kind, so the lines narrate the room, the curio and what rides on it (D-1103 point 221)
+    nodes: q.nodes.flatMap((n, i): RunReq['nodes'] => {
+      const room = roomName(q, n.room), at = room ? { room } : {};
+      return n.kind === 'fight' ? [{ kind: 'fight' as const, boss: n.boss, foes: fightFoes(q, i), ...at }]
+        : n.kind === 'check' ? [{ kind: 'check' as const, skill: n.skill, place: n.place, prize: !!n.prize, endsQuest: n.ends, ...(n.prize ? {} : { hazard: hazardOf(n).kind }), ...at }] : [];
+    }),
     party: run.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean).map(m => {
       const speech = quirkSpeech(m.speech ?? '', `${s.seed}:${q.id}:${m.id}:quirk`);
       return { id: m.id, name: m.name, persona: m.persona ?? '', speech: quirk ? speech : speech.split(';')[0]!.trim(), speechExamples: voiceExamples(m), traits: m.traits.filter(t => t.kind === 'personality').map(t => t.name) };
