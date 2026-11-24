@@ -59,6 +59,6 @@ Written by `node tools/balance-apply.mjs` from the balance derivation (`tools/ba
 
 - `weather`: `{kind: label}`, the quest weather kinds of docs/design/particles.js WEATHER (point 248: ONE a quest).
 - `types`: `{locationType: {weather, lean}}`: the kinds that location type allows (clear among them) and each enemy type's leaning 1-3 (input.json).
-- `locations[]`: `{type, enemy, name, dir, rooms, curios}`, one a (location type, enemy type) pair; `dir` the image folder `<type slug>/<enemy slug>` under E-0398 `bulk/` (gitignored).
+- `locations[]`: `{type, enemy, name, dir, rooms, curios}`, one a (location type, enemy type) pair; `dir` the image folder `<type slug>/<enemy slug>` in /home/irvan/airaider-assets/locations, served at `/loc/<dir>/cut/` (v5/public/loc, gitignored).
 - `rooms[]`: `{name, slug, hosts, curioTypes, cover}`: `hosts` of curio / fight / boss; `cover` outdoor / sheltered / indoor (point 249); images `cut/room-<slug>.png`.
 - `curios[]`: `{name, slug, type, holds, skills, size, form}`: `holds` the prizes (gold, lootbox, recruit, captive, material, goods, item) and hazards (healing, injure, strengthen, weaken, gate, wound) it can serve; `skills` its 1-4 check skills; images `cut/curio-<slug>-closed|open.png`.

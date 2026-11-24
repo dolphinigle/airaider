@@ -2,7 +2,7 @@
 // docs/design/particles.js; never hand-edit the JSON). D-1103 points 221-249 (the LOCATIONs, rooms and curios), 287-289 (built into v5).
 // A LOCATION is one (location type, enemy type) pair: its rooms (each hosting curios of some curio types, fights and/or the boss fight,
 // outdoor, sheltered or indoor) and its curios (each holding some prizes and hazards, with 1-4 skills). Images, gitignored, at
-// experiments/E-0398-*/bulk/<dir>/cut/room-<slug>.png and curio-<slug>-closed|open.png.
+// /home/irvan/airaider-assets/locations, served by the GUI at /loc/<dir>/cut/room-<slug>.png and curio-<slug>-closed|open.png (v5/public/loc).
 
 import locJson from './locations.json';
 import type { SkillName } from './content';
