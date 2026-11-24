@@ -44,8 +44,8 @@ if __name__ == '__main__':
     for (t, e, n), ch in FIX.items():
         f = os.path.join(HERE, 'curios/out', t, e + '.json'); d = json.load(open(f))
         c = next((c for c in d['curios'] if c['name'] == n), None)
-        if not c: continue  # already applied
-        c.update(ch); json.dump(d, open(f, 'w'), indent=2, ensure_ascii=False)
+        if not c or all(c.get(k) == v for k, v in ch.items()): continue  # already applied
+        c.update(ch); open(f, 'w').write(json.dumps(d, indent=2, ensure_ascii=False) + '\n')
         # drop the refused sheet's prompt (and its sheets.json entry by name) so bulk.mjs rebuilds both
         raw = os.path.join(HERE, 'bulk', t, e, 'raw'); sj = os.path.join(raw, 'sheets.json')
         if os.path.exists(sj):
