@@ -54,7 +54,7 @@ const keepInputs = (id, sp) => { fs.copyFileSync(template(sp), path.join(dir, `$
 const submit = async (endpoint, lines, tag) => {
   const input = await upload(Buffer.from(lines.map(l => JSON.stringify(l)).join('\n') + '\n'), tag + '.jsonl', 'application/jsonl', 'batch');
   const b = JSON.parse(await api('batches', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ input_file_id: input, endpoint, completion_window: '24h' }) }));
-  state.batches[tag] = { id: b.id, at: new Date().toISOString(), n: lines.length }; save();
+  state.batches[tag] = { id: b.id, at: new Date().toISOString(), n: lines.length, ids: lines.map(l => l.custom_id.replace(/-(sheet|splash)$/, '')) }; save();
   console.log('submitted', tag, b.id, lines.length, 'lines');
 };
 if (mode === 'splash') {
@@ -62,7 +62,9 @@ if (mode === 'splash') {
   for (const id of todo) fs.writeFileSync(path.join(dir, `${id}-input-splash-prompt.txt`), splashPrompt(SPECS[id]));
   if (todo.length) await submit('/v1/images/generations', todo.map(id => ({ custom_id: `${id}-splash`, method: 'POST', url: '/v1/images/generations', body: { model: MODEL, prompt: splashPrompt(SPECS[id]), size: '1024x1024', quality: Q, n: 1 } })), `splash-${run}-${Date.now()}`);
 } else if (mode === 'sheets') {
-  const todo = ids.filter(id => !fs.existsSync(path.join(dir, `${id}-sheet.png`)));
+  // A sheet already sent in an unfinished batch is skipped (its ids are in state).
+  const pending = new Set(Object.entries(state.batches).filter(([t, r]) => t.startsWith('sheets-') && !r.saved).flatMap(([, r]) => r.ids ?? []));
+  const todo = ids.filter(id => !fs.existsSync(path.join(dir, `${id}-sheet.png`)) && !pending.has(id));
   state.files ??= {};
   const fileId = async (p, name) => (state.files[p] ??= await upload(fs.readFileSync(p), name, 'image/png', 'vision'), save(), state.files[p]);
   const lines = [];

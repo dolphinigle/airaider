@@ -1,0 +1,55 @@
+<title>Enemy Slice Gallery</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#f4f1ea;--card:#fffdf8;--fg:#24201a;--muted:#6d6558;--line:#ddd5c6;--gs:#4f7a2a;--iq:#a8741a;--sl:#7a4aa8;--chip:#ece6da;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16140f;--card:#211e17;--fg:#ece6da;--muted:#a59c8c;--line:#3a3428;--gs:#8cc25a;--iq:#e0ac4c;--sl:#b98ae6;--chip:#2c271e;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#16140f;--card:#211e17;--fg:#ece6da;--muted:#a59c8c;--line:#3a3428;--gs:#8cc25a;--iq:#e0ac4c;--sl:#b98ae6;--chip:#2c271e;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+.wrap{max-width:1240px;margin:0 auto;padding-block:28px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1{font:700 30px/1.15 Cinzel,Georgia,serif;margin:0 0 6px;text-wrap:balance}
+.lede{color:var(--muted);max-width:70ch;margin:0 0 22px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.tabs button{font:600 13px Inter,sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:7px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,370px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.card img{display:block;width:100%;aspect-ratio:1;object-fit:cover;cursor:zoom-in;background:var(--chip)}
+.meta{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px}
+.name{font:700 18px/1.2 Cinzel,Georgia,serif}
+.row{display:flex;flex-wrap:wrap;gap:6px;font-size:12.5px}
+.chip{background:var(--chip);padding:2px 9px;border-radius:99px}
+.t{font-weight:600;color:var(--c)}
+.pair{color:var(--muted);font-size:13px}
+.box{position:fixed;inset:0;background:rgba(0,0,0,.88);display:flex;align-items:center;justify-content:center;padding:env(safe-area-inset-top,0px) 12px env(safe-area-inset-bottom,0px);z-index:20;cursor:zoom-out}
+.box img{max-width:100%;max-height:100%;object-fit:contain}
+</style>
+<div class="wrap">
+  <h1>Enemy slice: boss splashes</h1>
+  <p class="lede">The 8 boss splashes from E-0401 run s1, drawn first so each boss's sheet can be drawn from its splash. Each image is one 1024 × 1024 generation: the splash panel plus 4 face portraits, made with the mercs' splash-and-faces prompt. No re-rolls. Click an image to see it full size. The boss sheets and the 8 normal sheets will be added to this page when their batches finish.</p>
+  <div class="tabs" id="tabs"></div>
+  <div class="grid" id="grid"></div>
+</div>
+<div class="box" id="box" hidden><img alt=""></div>
+<script>
+const B=[
+ ["gs-warchief","Orc tusk warchief","Greenskins","Heavyweight",280,"orc man, musclegut","Orc bruiser"],
+ ["gs-rockthrower","Ogre rock-thrower","Greenskins","Thrower",320,"ogre man, musclegut","Orc spearchucker"],
+ ["gs-bombking","Goblin bomb-king","Greenskins","Alchemist",160,"goblin man, musclegut","Goblin bomber"],
+ ["iq-wallofsaints","Dragonkin wall of saints","Inquisitors","Guardian",250,"dragonkin man, bear","Inquisitor shield brother"],
+ ["iq-pyreknight","Inquisitor pyre knight","Inquisitors","Frontline Mage",245,"northerner man, bear","Orc burning blade"],
+ ["iq-grandinquisitor","Grand inquisitor","Inquisitors","Single Target Wizard",230,"westerner woman, voluptuous","Elf lightbearer"],
+ ["sl-longspitter","Long spitter slime","Slimes","Sniper",280,"monster","Amber spitter slime"],
+ ["sl-queen","Slime queen","Slimes","Support Mage",240,"slime woman, voluptuous","Rose bud slime"]];
+const C={Greenskins:"var(--gs)",Inquisitors:"var(--iq)",Slimes:"var(--sl)"};
+const grid=document.getElementById("grid"),tabs=document.getElementById("tabs"),box=document.getElementById("box");
+let cur="All";
+function draw(){grid.innerHTML="";for(const[id,n,t,a,h,who,nm]of B){if(cur!=="All"&&t!==cur)continue;
+ const c=document.createElement("article");c.className="card";c.style.setProperty("--c",C[t]);
+ c.innerHTML=`<img loading="lazy" src="img/${id}-splash.png" alt="${n} splash"><div class="meta"><div class="name">${n}</div><div class="row"><span class="chip t">${t}</span><span class="chip">${a}</span><span class="chip">${h} cm</span><span class="chip">${who}</span></div><div class="pair">Boss of the pair; its normal foe is the ${nm}.</div></div>`;
+ c.querySelector("img").onclick=()=>{box.querySelector("img").src=`img/${id}-splash.png`;box.hidden=false};grid.append(c)}
+ for(const b of tabs.children)b.setAttribute("aria-pressed",b.textContent===cur)}
+for(const t of["All","Greenskins","Inquisitors","Slimes"]){const b=document.createElement("button");b.textContent=t;b.onclick=()=>{cur=t;draw()};tabs.append(b)}
+box.onclick=()=>box.hidden=true;draw();
+</script>

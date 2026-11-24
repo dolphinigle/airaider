@@ -32,6 +32,15 @@ What would change our minds: bosses that drift from their splash on the sheet, c
 
 Running. Submitted 2026-11-24 as run `s1`: the 8 boss splashes (batch `splash-s1-…`, generations) and the 8 normal sheets (batch `sheets-s1-…`, edits). At 29 min the splashes were 2 of 8 done (slower than E-0393's 6 min). The context-free read of six prompts found real faults, fixed before the run in prompt.mjs and specs.json: the "bombs at the belt" line added gear (now: only what the subject names); "no flying projectiles" clashed with a thrown item (now: a thrown weapon only just leaving the hand); human-only lines on slimes (hero proportions, chest and shoulders, garment tears, chest-up portraits, the outfit layers line; a `jelly` flag gives the slime queen the monster lines); big weapons and the boulder raised to head height in narrow boxes (now held at the side or across the chest); gear on the hidden far side (moved to the near side).
 
+**The splashes, shown (https://claude.ai/artifact/Akdb9cazbsSJVXS9Pdd1Y3), and the designer's read (D-1103 point 275):** "(1) no need faces for them. (2) i think the focus is a little different than mercs, their faces / expressions are basically enemies right? so suggest". Claude's suggestion, awaiting the designer:
+- **A splash alone:** one 1024 × 1536 portrait splash, no faces column and no cyan layout (the faces feed the merc portrait UI; foes have none). The figure fills the frame; tall bosses read tall.
+- **The focus: a boss meeting the squad.** A merc's splash sells a companion (a grin at the viewer, the appeal); a boss's sells a threat aimed at the viewer, who is the squad. Still attractive, by the mercs' art rules: a hot villain, not a monster face.
+  - **The face:** hostile intent at the viewer, one look per boss in the `expression` field, by its type's menace: Greenskins brutal joy (a roar, a tusked sneer, laughing at the viewer), Inquisitors cold contempt (looking down the nose, narrowed eyes, a thin smile of judgement), Slimes predatory hunger (a hungry smile, a possessive reach). No friendly grins, no flirting at the viewer.
+  - **The pose:** coming at the viewer or barring the way (stepping forward, the weapon or cast aimed at the viewer, a looming lean), the camera a little low so the boss towers.
+  - **The light:** a rim of the type's cast colour, as the boss's sign; the background a plain dark wash in that colour (no scene; the game places it).
+- **The sheets:** the battle faces follow (idle a glare at the squad, hurt a snarl, battle cry a roar or threat, kneel beaten but defiant); the sheet poses already mostly say so, and the faces line moves from the merc wording to these.
+- **This run:** the 8 boss sheets from the current splashes finish anyway (they test the cut and the effects read); with the rule agreed, the 8 splashes and the boss sheets redraw (well under $1 on Batch).
+
 ## Verdict
 
 ## Next
