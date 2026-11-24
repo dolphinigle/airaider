@@ -79,6 +79,13 @@ Running. Submitted 2026-11-24 as run `s1`: the 8 boss splashes (batch `splash-s1
 
 ## Next
 
+**After the /compact (D-1103 point 286), the next task: the full enemy table** — every enemy type (22 drawn types, `v5/src/engine/data/foes.json`) x archetype (16) x normal and boss (704 rows), **mirroring how the mercs' table is made**, with a palette, an expression and variations per row. Read first, in order:
+1. The mercs' table and its method: E-0208 README (`experiments/E-0208-unit-art-table-v3-…`: the 45-rows-per-race-and-gender table, its `brief.md`, the colour check `color-check.mjs` (three-colour schemes compared by mean RGB distance after best matching: under 35 within a table fails, under 30 across), `colortool.py`, the audit and critic passes), E-0354 (the four human races, v4 table), E-0359 (`roster.py`: the Unit Art Roster page, Mercs and Thralls tabs) and memory "Unit Art Roster artifact".
+2. The enemy rules so far: the Enemy Concepts page (`docs/design/enemy-concepts.artifact.html`, https://claude.ai/artifact/BoHo26HZus33A5KR8j7aUK: 3 sample types x 16 archetypes x normal and boss, body types by the mercs' quotas, Greenskins mixing orcs, goblins and ogres), D-1103 points 272-286, and this slice's `specs.json` (the spec fields a row needs: type, archetype, rank, name, people, gender, race, height_cm, body, face, expression, personality, details, clothes, gear, colors, look, tone, poses).
+3. The settled rules a row must carry: normal and boss only (point 273); one version in v5, two in production (FT-034); the role reads the same at both ranks, the creature may change (273); body types varied by the mercs' distribution (273); the enemy focus (a hostile look at the viewer; a monster's own menace, terrifying, majestic, cool, and it may be attractive, e.g. a muscular dragon; never goofy or cheesy) (275, 276, 278, 286); a cast colour per type, never its Weakness's colour (272); no painted effects on sheets (261); the mercs' art rules (hot but SFW, adults only, bulge none or large on a third of the heavy men, splash only).
+- Then the slice's rest: the designer picks the dragon (dr-v1 to dr-v4), its sheet is drawn from it; the other boss splashes redrawn square on real transparency; the effects reads and the renderer (`read.sh`).
+
+
 The steps to finish, in order (each resumes):
 1. `node run.mjs poll s1` until both batches are saved (wait by the status word: `grep -E "^splash-s1-[0-9]+ (saved|completed|failed|expired)"`; the counts JSON contains the word "failed"). Saves `raw/s1/<id>-splash.png` and `<id>-sheet.png`.
 2. `node run.mjs sheets s1 all`: sends the 8 boss sheets (a boss's sheet takes its splash as the second input image; the normal ones are skipped as done). Poll again until saved.

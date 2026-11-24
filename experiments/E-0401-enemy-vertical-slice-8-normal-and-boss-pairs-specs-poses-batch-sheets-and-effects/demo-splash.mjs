@@ -90,7 +90,7 @@ const line = (text, head) => text.split('\n').find(l => l.startsWith(head + ':')
 // out), and its rendering names jelly, not muscle, cloth and fur.
 const blob = sp => sp.jelly || (!sp.people && sp.type === 'Slimes'); // a jelly body: a slime (point 283: a dragon is not one)
 export function bossSplashPrompt(sp, d) {
-  let merc = splashPrompt({ ...sp, tone: sp.people ? sp.tone : 'fearsome', face: Array.isArray(d.face) ? sp.face.replace(...d.face) : sp.face, expression: d.expression, personality: d.traits ?? sp.personality.split(';')[0] });
+  let merc = splashPrompt({ ...sp, tone: sp.people ? sp.tone : (sp.tone ?? 'fearsome'), // point 286: a monster may be fearsome, cool or attractive (a muscular dragon); its spec chooses face: Array.isArray(d.face) ? sp.face.replace(...d.face) : sp.face, expression: d.expression, personality: d.traits ?? sp.personality.split(';')[0] });
   const look = d.look ?? sp.look;
   if (look) merc = merc.replace('A cool, fearsome monster drawn with clean, appealing shapes, never grotesque: no gore.', look);
   const beast = !sp.people; // no face or chest: the eyes and mouths are its face

@@ -374,6 +374,8 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 
 285. **Four versions of the dragon boss, to pick the coolest.** The designer, verbatim: "ok sounds good. can you do several versions of the dragon, so we can get which one is \"coolest\"?" and "like 4 versions". So E-0401 draws four dragon boss splashes (square, real transparency), each a different design, for the designer's pick.
 
+286. **A monster is fearsome and cool, and may be attractive too; next, the full enemy table.** On the four dragons, the designer, verbatim: "monsters are fearsome, cool, and can be attractive too (eg a muscular dragon). ok i think you get it. pls ready for /compact. after /compact i want u to create the full (enemy type x archetype x [normal, boss]) table, mirroring how we do it for mercs. we want pallete color, expression, and variations." So a monster's spec chooses its own tone (fearsome, cool or attractive, e.g. a muscular dragon), not always "fearsome"; and after the /compact Claude builds the full enemy table, every enemy type x archetype x normal and boss, mirroring the mercs' table (the Unit Art Roster and its specs), with a palette, an expression and variations per row.
+
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
 Problem now: a foe is a name on its family's one sprite, every foe in a fight alike, the battle mods quest-wide and invisible; an attack has up to 5 mods, most +10% and unfelt, emoji icons; a normal fight about 14 s of fight time, about 21 s watched at 1x (a held beat on every hit).
