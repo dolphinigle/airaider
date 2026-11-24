@@ -24,7 +24,8 @@ let shots = 0;
 const heard: string[] = []; // the last cues that sounded (the GUI check reads them)
 const hear = (n: string): void => { heard.push(n); if (heard.length > 300) heard.shift(); };
 
-interface Loop { name: string; src: AudioBufferSourceNode | null; gain: GainNode | null; lp: BiquadFilterNode | null; want: boolean; target: Cue; stopAt: number }
+// refs: the stages holding it (the quest's, the briefing's, the homecoming's may overlap a moment); it fades out when the last lets go
+interface Loop { name: string; src: AudioBufferSourceNode | null; gain: GainNode | null; lp: BiquadFilterNode | null; want: boolean; refs: number; target: Cue; stopAt: number }
 const loops = new Map<string, Loop>();
 const bedsDone: string[] = []; // loop files no longer playing, oldest first
 
@@ -108,11 +109,11 @@ function loopStart(cue: Cue): void {
   if (!fileOf(cue.name)) return;
   const l = loops.get(cue.name);
   if (l) { // already playing or fading out (a cover change sends a stop and a start): ramp to the new level and muffle
-    l.want = true; l.target = cue; l.stopAt = 0;
+    l.refs = l.want ? l.refs + 1 : 1; l.want = true; l.target = cue; l.stopAt = 0;
     if (l.src && ctx) ramp(l, MUFFLE_S); else if (ctx) void startLoop(l);
     return;
   }
-  const n: Loop = { name: cue.name, src: null, gain: null, lp: null, want: true, target: cue, stopAt: 0 };
+  const n: Loop = { name: cue.name, src: null, gain: null, lp: null, want: true, refs: 1, target: cue, stopAt: 0 };
   loops.set(cue.name, n);
   if (ctx) void startLoop(n);
 }
@@ -145,7 +146,8 @@ async function startLoop(l: Loop): Promise<void> {
 
 function loopStop(cue: Cue): void {
   const l = loops.get(cue.name);
-  if (!l) return;
+  if (!l || !l.want) return;
+  if (--l.refs > 0) return; // another stage still holds it
   l.want = false;
   if (!ctx || !l.src || !l.gain) { loops.delete(cue.name); return; }
   const t = ctx.currentTime, g = l.gain.gain;

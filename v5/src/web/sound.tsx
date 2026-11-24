@@ -1,6 +1,7 @@
 // Sound in the GUI (the CLI is silent; D-1118): E-0405's picked takes through the one audio player (web/audio/player.ts), and the
 // mercs' recorded voice clips (voiceClip, web/voice.ts, D-0785) on its effects bus. The player starts on the first user gesture
-// (browsers block audio before one). The stage's cues reach it through the quest player's hook (quest/sound.ts, setStagePlayer).
+// (browsers block audio before one). The stage's cues reach it through the quest player's hook (quest/sound.ts, setStagePlayer) and the
+// presentation's (present/sound.ts: the board, the briefing and send-off, the homecoming; D-1117).
 // The interface sounds are wired once, here and on the shared kit parts, never screen by screen: every button press clicks, a tab or
 // pressed toggle toggles, a primary (go) button confirms, a press on a disabled button denies, the pointer onto a button hovers (very
 // soft); the kit's overlays open and close (kit/frames.tsx); toasts notify (kit/toast.tsx); a drag picks up and drops (tray/drag.tsx).
@@ -9,6 +10,7 @@ import { useEffect, useSyncExternalStore } from 'react';
 import { audioState, output, play, probe, setLevels, unlock } from './audio/player';
 import { eventsOf, type SfxOpts, type SoundEvent, type Sfx as OldSfx } from './audio/table';
 import { setStagePlayer } from './quest/sound';
+import { onPresentSound } from './present/sound';
 
 /** A sound to play: a sounds.json event (E-0405), or one of the earlier synth names, mapped onto the set (audio/table.ts eventsOf). */
 export type Sfx = SoundEvent | OldSfx;
@@ -124,6 +126,7 @@ export function installSound(): void {
   if (installed || typeof document === 'undefined') return;
   installed = true;
   setStagePlayer(play);
+  onPresentSound(play); // the board's posters, briefing, send-off and the homecoming (D-1117), their stages' cues too
   (window as unknown as { __audio?: unknown }).__audio = { state: audioState, probe }; // for scripts (test/gui/sound.mjs)
   const start = (): void => unlock();
   document.addEventListener('pointerdown', start, true);

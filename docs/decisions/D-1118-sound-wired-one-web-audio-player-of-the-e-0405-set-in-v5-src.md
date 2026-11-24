@@ -29,7 +29,8 @@ E-0405 settled the sound set: 75 sound effects, one take each, with a pitch and 
 - The audio is served at `sound/` through a gitignored link, `v5/public/sound` → `/home/irvan/airaider-assets/sound/picked`, beside `v5/public/loc`. Every checkout needs its own link.
 
 **Plugged in.**
-- `installSound` (main.tsx) calls `setStagePlayer(play)`. Every stage cue now plays its take. The synth is deleted.
+- `installSound` (main.tsx) calls `setStagePlayer(play)` and subscribes to the presentation's hook (`onPresentSound(play)`, `present/sound.ts`, D-1117: the briefing and send-off, the homecoming and their stages' cues). Every stage cue now plays its take. The synth is deleted.
+- A loop is held by count: when two stages (the briefing's, the quest's, the homecoming's) want the same bed for a moment, the first one's stop does not cut the other's.
 - The earlier synth names stay valid through `sfx()`, mapped onto the set as E-0405 lists them (`eventsOf`: a hit is its material plus its tier by `k`, coins by `n`, `turn` plays nothing). So RewardPopup's `sound="success"`, BoxReveal and the voice clips need no change.
 - The stage dev page plays the cues after a first click.
 
@@ -58,6 +59,6 @@ E-0405 settled the sound set: 75 sound effects, one take each, with a pitch and 
 
 ## Consequences
 
-- The board, send-off and homecoming screens (D-1117's agent) call `sfx('send-off')`, `sfx('stamp')` and `sfx('homecoming')` from `web/sound`. A stage they own takes `onSound={stageSound}` (`quest/sound.ts`), as Run.tsx does. Their buttons already click, confirm and toggle through the delegation.
+- The board, send-off and homecoming (D-1117) are heard through their own hook, `present/sound.ts`; their buttons click, confirm and toggle through the delegation. The Skill XP block ticks on the week's report only: on the Reward the homecoming's cards tick.
 - The GUI check is `test/gui/sound.mjs`. Every one of the 315 files loads (200) and decodes, the interface events sound, a quest plays its bed, weather, steps, fight and check sounds, the loops stop when the run is left, and there are no console errors.
 - Not done: music (no files); a per-event mix pass by ear (the designer's listen in play); the weak ambience fits E-0405 lists.

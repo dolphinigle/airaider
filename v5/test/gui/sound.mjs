@@ -102,10 +102,13 @@ check(shots.some(x => x.startsWith('hit-') || x === 'crit' || x === 'miss'), 'th
 check(shots.some(x => x === 'pass' || x === 'fail'), 'a check sounds');
 console.log(`heard ${shots.length} one-shots of ${kinds.size} kinds: ${[...kinds].join(' ')}`);
 if (ended) {
+  const runLoops = a.loops.map(l => l.name);
   await page.locator('[data-testid="run-end"] button, button:has-text("See the reward")').first().click();
-  await page.waitForTimeout(2000);
+  await page.waitForTimeout(3000);
   a = await audio();
-  check(a.loops.length === 0, `the loops stop when the run is left (${a.loops.map(l => l.name).join(', ') || 'none'})`);
+  const left = a.loops.filter(l => runLoops.includes(l.name)).map(l => l.name);
+  check(left.length === 0, `the run's loops stop when it is left (still: ${left.join(', ') || 'none'}; now: ${a.loops.map(l => l.name).join(', ') || 'none'})`);
+  check(a.heard.includes('homecoming'), 'the homecoming sounds (present/sound.ts, D-1117)');
 }
 check(errors.length === 0, `no console errors${errors.length ? `: ${errors.slice(0, 3).join(' | ')}` : ''}`);
 await browser.close();
