@@ -388,6 +388,8 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 
 292. **The faction table is approved; compact first; the build goes to an agent.** On Claude's ready notes, the designer, verbatim: "ok but can we compact first before you start? im ok with those. pl ensure you do NOT lose the plan for the impl. its best if you delegate the impl to an agent". So the faction members (points 288-291) and Claude's two calls (brands out; the Slavers' thralls keep hide) stand; the table writers start after the /compact; the build plan lives in presentation-plan.md "The build" and E-0403's README "Next"; the build itself is delegated to agents, Claude coordinating.
 
+293. **Write the table; the review is by statistics and a few samples.** After the /compact, the designer, verbatim: "compacted. pls realign yourself, and make sure you did NOT lose any lessons. then go ahead and write the table. once the table is done ask me for feedback, but do NOT ask me to read everything (too much), just give staitstics etc and a few samples". So E-0403's writers and critics run now; when the 704 rows pass, Claude reports statistics (members, people and monsters, men and women, builds, persona families, tones, colours) and a handful of sample rows, never the whole table, for the designer's feedback.
+
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
 Problem now: a foe is a name on its family's one sprite, every foe in a fight alike, the battle mods quest-wide and invisible; an attack has up to 5 mods, most +10% and unfelt, emoji icons; a normal fight about 14 s of fight time, about 21 s watched at 1x (a held beat on every hit).
