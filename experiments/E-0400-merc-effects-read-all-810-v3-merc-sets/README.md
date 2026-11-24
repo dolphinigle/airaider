@@ -2,10 +2,10 @@
 id: E-0400
 title: Merc effects read, all 810 v3 merc sets
 date: 2026-11-24
-status: running
+status: done
 type: lab
 question: Does the Unit Effects read (E-0399's tools/fx-read.py, the skill as the hint) give every v3 merc set usable points, items, glow circles and arcs?
-verdict:
+verdict: "Every merc set has its effects read ($6.27); a quarter (ranged and casting) have no attack arc, their effect is the projectile"
 decisions: [D-1103]
 commit:
 ---
@@ -23,10 +23,14 @@ The designer, D-1103 point 271: "While were doing enemh design you should ask ha
 
 ## Result
 
-Running (started 2026-11-24). The first 32 sets: 12 frames each, 1-2 arcs, 3-10 flags a set.
+Done 2026-11-24: all 810 v3 merc sets read (18 race-gender groups × 45 skills; 12 frames each), $6.27 in Haiku calls by the reads' own cost fields. Each set's `.fx.json` is copied beside its frames in `v5/public/img/units/<race-gender>/<skill>.fx.json` (810 files, 12 MB, committed); the reads and their overlay JPEGs stay in `reads/` here, not committed (205 MB; the JSON is the same as the game copy).
+- **Attack arcs:** 603 sets have one or more, 207 (26%) none. The no-arc sets are mostly ranged and casting skills, where the swing has no blade or haft to trace (crossbow 16, firearm 14, dark magic 14, alchemy 12, bow 12, lore 12, unorthodox magic and ranged 11 each, holy, lightning, nature and spirit nature 10 each); there the effect is the projectile or the cast, not a trail.
+- **The read's own checks:** 784 sets carry at least one flag, 5,297 in all, spread over every frame (work-b 564 to idle-b 322). By kind: ground off the figure 1,267; a grip far from a hand 1,147 (blade 352, haft 344, focus 281, launcher 170); a blade glow circle off the figure 273; a swing point not between the tips 208; a focus glow circle on the handle 205; a haft head or blade tip pulled onto the figure 222. Each flag is a point the read corrected or dropped, so the files load as they are; the flags show where a renderer may place a glow or a trail slightly off.
 
 ## Verdict
 
+Every merc set now has its effects read, the system approved for v5 (D-1103 point 271) runs on all mercs. Not inspected image by image (point 197); the overlays are here for the designer's spot check if a set looks wrong in play.
+
 ## Next
 
-- When done: the counts (sets with no attack arc, flags by kind, cost), and a small overlay gallery for the designer if the flags call for it.
+- The game reads the `.fx.json` beside each set when the effects system is wired into v5 (not yet; no game integration until the designer says).

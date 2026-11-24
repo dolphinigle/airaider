@@ -14,6 +14,7 @@ Rules:
 - **Read a sheet once and map the answer onto its cuts.** One read of a four-cell curio sheet, mapped onto each cut, matched the per-cut reads to within 0.03 at a quarter of the calls. (E-0398)
 - **Cut generated sheets by shapes, not by fixed cells.** About 40% of props crossed their quadrant's midline; connected components assigned to the cell holding most of their mass cut them cleanly. (E-0398)
 - **Tell the sprite read what the unit is.** Passing the known archetype or fight style ("a dragon strikes with claws and jaws, breathes from the mouth") took natural and companion strikers from a few frames to nearly all. (E-0399)
+- **A whole-roster effects read is cheap and runs unattended.** All 810 merc sets read in the background for $6.27 (under a cent a set), resuming after a stop; a quarter of the sets get no attack arc, nearly all ranged or casting skills, where the effect is the projectile, not a trail. The read's own checks flag about 6 points a set and correct or drop each, so the output loads without review. (E-0400)
 
 - **One balance document, one check per rule, then a fresh audit that walks the rules.** balance.md holds every rule with the designer's words, the row it reads and its own `--check` indicator; a zero-context audit of the whole rulebook plus an engine-vs-paper pull comparison found what `--check` hid (unaffordable T4 purchases, early medium boxes, a coin-flip Skill XP anchor). A small simulator of real quest boards let the designer judge the reward feel before any build. (E-0383)
 

@@ -1,0 +1,827 @@
+{
+ "v": 1,
+ "set": "negotiation",
+ "layout": "merc",
+ "frames": {
+  "idle": {
+   "role": "idle",
+   "size": [
+    640,
+    512
+   ],
+   "box": [
+    208,
+    103,
+    410,
+    501
+   ],
+   "low": 501,
+   "front": 410,
+   "points": {
+    "head": [
+     320.0,
+     148.5
+    ],
+    "mouth": [
+     320.0,
+     174.1
+    ],
+    "neck": [
+     320.0,
+     209.9
+    ],
+    "chest": [
+     320.0,
+     250.9
+    ],
+    "handF": [
+     358.4,
+     276.5
+    ],
+    "handB": [
+     288.0,
+     276.5
+    ],
+    "belt": [
+     320.0,
+     297.0
+    ],
+    "ground": [
+     339.2,
+     496.6
+    ]
+   },
+   "items": [],
+   "sources": []
+  },
+  "idle-b": {
+   "role": "idle-b",
+   "size": [
+    640,
+    512
+   ],
+   "box": [
+    211,
+    102,
+    413,
+    502
+   ],
+   "low": 502,
+   "front": 413,
+   "points": {
+    "head": [
+     320.0,
+     148.5
+    ],
+    "mouth": [
+     320.0,
+     174.1
+    ],
+    "neck": [
+     320.0,
+     209.9
+    ],
+    "chest": [
+     320.0,
+     250.9
+    ],
+    "handF": [
+     358.4,
+     276.5
+    ],
+    "handB": [
+     288.0,
+     276.5
+    ],
+    "belt": [
+     320.0,
+     297.0
+    ],
+    "ground": [
+     332.8,
+     496.6
+    ]
+   },
+   "items": [],
+   "sources": []
+  },
+  "windup": {
+   "role": "windup",
+   "size": [
+    640,
+    512
+   ],
+   "box": [
+    175,
+    85,
+    442,
+    502
+   ],
+   "low": 502,
+   "front": 442,
+   "points": {
+    "head": [
+     313.6,
+     138.2
+    ],
+    "mouth": [
+     307.2,
+     163.8
+    ],
+    "neck": [
+     300.8,
+     199.7
+    ],
+    "chest": [
+     262.4,
+     266.2
+    ],
+    "handF": [
+     390.4,
+     189.4
+    ],
+    "handB": [
+     268.8,
+     312.3
+    ],
+    "belt": [
+     256.0,
+     337.9
+    ],
+    "ground": [
+     268.8,
+     491.5
+    ]
+   },
+   "items": [],
+   "sources": []
+  },
+  "attack": {
+   "role": "attack",
+   "size": [
+    1280,
+    512
+   ],
+   "box": [
+    91,
+    76,
+    746,
+    501
+   ],
+   "low": 501,
+   "front": 746,
+   "points": {
+    "head": [
+     384.0,
+     128.0
+    ],
+    "mouth": [
+     384.0,
+     153.6
+    ],
+    "neck": [
+     396.8,
+     174.1
+    ],
+    "chest": [
+     358.4,
+     209.9
+    ],
+    "handF": [
+     640.0,
+     209.9
+    ],
+    "handB": [
+     281.6,
+     230.4
+    ],
+    "belt": [
+     332.8,
+     276.5
+    ],
+    "ground": [
+     320.0,
+     501.8
+    ]
+   },
+   "items": [
+    {
+     "slot": "main",
+     "shape": "unarmed",
+     "ok": true,
+     "strike": [
+      640.0,
+      209.9
+     ],
+     "swing": [
+      742.4,
+      240.6
+     ],
+     "glow": [
+      [
+       627.2,
+       209.9,
+       15.4
+      ]
+     ],
+     "glowFrom": "read"
+    }
+   ],
+   "sources": []
+  },
+  "hurt": {
+   "role": "hurt",
+   "size": [
+    640,
+    512
+   ],
+   "box": [
+    151,
+    110,
+    460,
+    502
+   ],
+   "low": 502,
+   "front": 460,
+   "points": {
+    "head": [
+     300.8,
+     163.8
+    ],
+    "mouth": [
+     300.8,
+     199.7
+    ],
+    "neck": [
+     300.8,
+     225.3
+    ],
+    "chest": [
+     307.2,
+     276.5
+    ],
+    "handF": [
+     403.2,
+     215.0
+    ],
+    "handB": [
+     185.6,
+     297.0
+    ],
+    "belt": [
+     307.2,
+     337.9
+    ],
+    "ground": [
+     300.8,
+     491.5
+    ]
+   },
+   "items": [],
+   "sources": []
+  },
+  "celebrate": {
+   "role": "celebrate",
+   "size": [
+    640,
+    512
+   ],
+   "box": [
+    184,
+    107,
+    413,
+    502
+   ],
+   "low": 502,
+   "front": 413,
+   "points": {
+    "head": [
+     345.6,
+     148.5
+    ],
+    "mouth": [
+     345.6,
+     179.2
+    ],
+    "neck": [
+     339.2,
+     209.9
+    ],
+    "chest": [
+     339.2,
+     245.8
+    ],
+    "handB": [
+     256.0,
+     307.2
+    ],
+    "belt": [
+     332.8,
+     307.2
+    ],
+    "ground": [
+     320.0,
+     496.6
+    ]
+   },
+   "items": [],
+   "sources": []
+  },
+  "walk": {
+   "role": "walk",
+   "size": [
+    640,
+    512
+   ],
+   "box": [
+    175,
+    85,
+    457,
+    501
+   ],
+   "low": 501,
+   "front": 457,
+   "points": {
+    "head": [
+     326.4,
+     143.4
+    ],
+    "mouth": [
+     352.0,
+     158.7
+    ],
+    "neck": [
+     313.6,
+     209.9
+    ],
+    "chest": [
+     326.4,
+     261.1
+    ],
+    "handF": [
+     416.0,
+     322.6
+    ],
+    "handB": [
+     262.4,
+     281.6
+    ],
+    "belt": [
+     320.0,
+     302.1
+    ],
+    "ground": [
+     316.0,
+     501
+    ],
+    "_fallback": [
+     "ground"
+    ]
+   },
+   "items": [
+    {
+     "slot": "main",
+     "shape": "focus",
+     "ok": true,
+     "grip": [
+      268.8,
+      281.6
+     ],
+     "emit": [
+      281.6,
+      266.2
+     ],
+     "glow": [
+      [
+       281.6,
+       266.2,
+       15.8
+      ]
+     ],
+     "glowFrom": "code"
+    }
+   ],
+   "sources": []
+  },
+  "walk-b": {
+   "role": "walk-b",
+   "size": [
+    640,
+    512
+   ],
+   "box": [
+    212,
+    81,
+    407,
+    502
+   ],
+   "low": 502,
+   "front": 407,
+   "points": {
+    "head": [
+     326.4,
+     138.2
+    ],
+    "mouth": [
+     345.6,
+     163.8
+    ],
+    "neck": [
+     326.4,
+     215.0
+    ],
+    "chest": [
+     320.0,
+     256.0
+    ],
+    "handF": [
+     390.4,
+     317.4
+    ],
+    "handB": [
+     300.8,
+     286.7
+    ],
+    "belt": [
+     352.0,
+     307.2
+    ],
+    "ground": [
+     345.6,
+     486.4
+    ]
+   },
+   "items": [
+    {
+     "slot": "main",
+     "shape": "focus",
+     "ok": true,
+     "grip": [
+      307.2,
+      286.7
+     ],
+     "emit": [
+      320.0,
+      271.4
+     ],
+     "glow": [
+      [
+       320.0,
+       271.4,
+       18.0
+      ]
+     ],
+     "glowFrom": "code"
+    }
+   ],
+   "sources": []
+  },
+  "work": {
+   "role": "work",
+   "size": [
+    640,
+    512
+   ],
+   "box": [
+    201,
+    103,
+    445,
+    502
+   ],
+   "low": 502,
+   "front": 445,
+   "points": {
+    "head": [
+     320.0,
+     148.5
+    ],
+    "mouth": [
+     339.2,
+     179.2
+    ],
+    "neck": [
+     320.0,
+     215.0
+    ],
+    "chest": [
+     320.0,
+     256.0
+    ],
+    "handF": [
+     371.2,
+     266.2
+    ],
+    "handB": [
+     294.4,
+     286.7
+    ],
+    "belt": [
+     320.0,
+     307.2
+    ],
+    "ground": [
+     320.0,
+     486.4
+    ]
+   },
+   "items": [
+    {
+     "slot": "main",
+     "shape": "point",
+     "ok": false,
+     "grip": [
+      371.2,
+      266.2
+     ],
+     "base": [
+      390.4,
+      250.9
+     ],
+     "tip": [
+      396.8,
+      245.8
+     ],
+     "glow": [
+      [
+       400.0,
+       260.0,
+       6.1
+      ],
+      [
+       393.6,
+       248.3,
+       6.1
+      ],
+      [
+       396.6,
+       245.9,
+       6.1
+      ]
+     ],
+     "glowFrom": "code",
+     "baseFrom": "code"
+    },
+    {
+     "slot": "off",
+     "shape": "focus",
+     "ok": true,
+     "grip": [
+      294.4,
+      286.7
+     ],
+     "emit": [
+      320.0,
+      281.6
+     ],
+     "glow": [
+      [
+       320.0,
+       281.6,
+       23.5
+      ]
+     ],
+     "glowFrom": "code"
+    }
+   ],
+   "sources": []
+  },
+  "work-b": {
+   "role": "work-b",
+   "size": [
+    640,
+    512
+   ],
+   "box": [
+    208,
+    102,
+    433,
+    502
+   ],
+   "low": 502,
+   "front": 433,
+   "points": {
+    "head": [
+     326.4,
+     158.7
+    ],
+    "mouth": [
+     339.2,
+     184.3
+    ],
+    "neck": [
+     320.0,
+     215.0
+    ],
+    "chest": [
+     320.0,
+     256.0
+    ],
+    "handF": [
+     396.8,
+     307.2
+    ],
+    "handB": [
+     268.8,
+     297.0
+    ],
+    "belt": [
+     313.6,
+     322.6
+    ],
+    "ground": [
+     307.2,
+     491.5
+    ]
+   },
+   "items": [
+    {
+     "slot": "main",
+     "shape": "focus",
+     "ok": true,
+     "grip": [
+      320.0,
+      307.2
+     ],
+     "emit": [
+      384.0,
+      307.2
+     ],
+     "glow": [
+      [
+       358.4,
+       307.2,
+       25.6
+      ]
+     ],
+     "glowFrom": "read"
+    }
+   ],
+   "sources": []
+  },
+  "rest": {
+   "role": "rest",
+   "size": [
+    640,
+    512
+   ],
+   "box": [
+    78,
+    305,
+    433,
+    502
+   ],
+   "low": 502,
+   "front": 433,
+   "points": {
+    "head": [
+     320.0,
+     353.3
+    ],
+    "mouth": [
+     358.4,
+     384.0
+    ],
+    "neck": [
+     320.0,
+     399.4
+    ],
+    "chest": [
+     345.6,
+     435.2
+    ],
+    "handF": [
+     364.8,
+     476.2
+    ],
+    "handB": [
+     396.8,
+     471.0
+    ],
+    "belt": [
+     288.0,
+     445.4
+    ],
+    "ground": [
+     128.0,
+     496.6
+    ]
+   },
+   "items": [
+    {
+     "slot": "main",
+     "shape": "focus",
+     "ok": true,
+     "grip": [
+      364.8,
+      435.2
+     ],
+     "emit": [
+      384.0,
+      430.1
+     ],
+     "glow": [
+      [
+       384.0,
+       430.1,
+       17.9
+      ]
+     ],
+     "glowFrom": "code"
+    }
+   ],
+   "sources": []
+  },
+  "leisure": {
+   "role": "leisure",
+   "size": [
+    640,
+    512
+   ],
+   "box": [
+    207,
+    102,
+    422,
+    502
+   ],
+   "low": 502,
+   "front": 422,
+   "points": {
+    "head": [
+     313.6,
+     169.0
+    ],
+    "mouth": [
+     332.8,
+     204.8
+    ],
+    "neck": [
+     313.6,
+     240.6
+    ],
+    "chest": [
+     313.6,
+     281.6
+    ],
+    "handF": [
+     384.0,
+     235.5
+    ],
+    "handB": [
+     294.4,
+     291.8
+    ],
+    "belt": [
+     320.0,
+     322.6
+    ],
+    "ground": [
+     320.0,
+     486.4
+    ]
+   },
+   "items": [
+    {
+     "slot": "main",
+     "shape": "focus",
+     "ok": true,
+     "grip": [
+      288.0,
+      307.2
+     ],
+     "emit": [
+      320.0,
+      291.8
+     ],
+     "glow": [
+      [
+       320.0,
+       291.8,
+       31.9
+      ]
+     ],
+     "glowFrom": "code"
+    }
+   ],
+   "sources": []
+  }
+ },
+ "arcs": {},
+ "checks": {
+  "ok": false,
+  "flags": [
+   "celebrate: handF off the figure",
+   "walk: ground off the figure",
+   "walk: focus glow circle on the handle",
+   "walk-b: focus glow circle on the handle",
+   "work: point glow circle off the figure",
+   "work: point tip off the figure",
+   "work: point base not between grip and end",
+   "work: focus glow circle on the handle",
+   "work-b: focus grip far from a hand",
+   "rest: focus glow circle on the handle",
+   "rest: focus grip far from a hand",
+   "leisure: focus glow circle on the handle"
+  ]
+ },
+ "cost": 0.0071
+}
