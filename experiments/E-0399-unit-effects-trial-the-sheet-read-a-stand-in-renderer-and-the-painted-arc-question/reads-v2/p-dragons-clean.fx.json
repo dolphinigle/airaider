@@ -1,0 +1,692 @@
+{
+ "v": 1,
+ "set": "p-dragons-clean",
+ "layout": "foe3",
+ "frames": {
+  "idle": {
+   "role": "idle",
+   "size": [
+    640,
+    768
+   ],
+   "box": [
+    74,
+    284,
+    528,
+    757
+   ],
+   "low": 757,
+   "front": 528,
+   "points": {
+    "head": [
+     403.2,
+     384.0
+    ],
+    "mouth": [
+     428.8,
+     430.1
+    ],
+    "neck": [
+     371.2,
+     460.8
+    ],
+    "chest": [
+     352.0,
+     537.6
+    ],
+    "handF": [
+     467.2,
+     568.3
+    ],
+    "handB": [
+     358.4,
+     576.0
+    ],
+    "belt": [
+     358.4,
+     606.7
+    ],
+    "ground": [
+     371.2,
+     745.0
+    ]
+   },
+   "items": [
+    {
+     "slot": "main",
+     "shape": "natural",
+     "ok": false,
+     "strike": [
+      480.0,
+      568.3
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "type": "smoke",
+     "x": 0.77,
+     "y": 0.48,
+     "w": 0.11,
+     "h": 0.18,
+     "color": "purple"
+    }
+   ]
+  },
+  "idle-b": {
+   "role": "idle-b",
+   "size": [
+    640,
+    768
+   ],
+   "box": [
+    77,
+    292,
+    496,
+    757
+   ],
+   "low": 757,
+   "front": 496,
+   "points": {
+    "head": [
+     345.6,
+     391.7
+    ],
+    "mouth": [
+     409.6,
+     430.1
+    ],
+    "neck": [
+     307.2,
+     460.8
+    ],
+    "chest": [
+     332.8,
+     537.6
+    ],
+    "handF": [
+     473.6,
+     583.7
+    ],
+    "handB": [
+     352.0,
+     576.0
+    ],
+    "belt": [
+     358.4,
+     606.7
+    ],
+    "ground": [
+     332.8,
+     745.0
+    ]
+   },
+   "items": [
+    {
+     "slot": "main",
+     "shape": "natural",
+     "ok": true,
+     "strike": [
+      486.4,
+      583.7
+     ]
+    }
+   ],
+   "sources": []
+  },
+  "windup": {
+   "role": "windup",
+   "size": [
+    640,
+    768
+   ],
+   "box": [
+    86,
+    279,
+    525,
+    756
+   ],
+   "low": 756,
+   "front": 525,
+   "points": {
+    "head": [
+     403.2,
+     345.6
+    ],
+    "mouth": [
+     460.8,
+     368.6
+    ],
+    "neck": [
+     352.0,
+     430.1
+    ],
+    "chest": [
+     320.0,
+     514.6
+    ],
+    "handF": [
+     512.0,
+     529.9
+    ],
+    "handB": [
+     249.6,
+     345.6
+    ],
+    "belt": [
+     352.0,
+     606.7
+    ],
+    "ground": [
+     358.4,
+     745.0
+    ]
+   },
+   "items": [
+    {
+     "slot": "main",
+     "shape": "natural",
+     "ok": true,
+     "strike": [
+      524.8,
+      529.9
+     ]
+    }
+   ],
+   "sources": []
+  },
+  "attack": {
+   "role": "attack",
+   "size": [
+    1280,
+    768
+   ],
+   "box": [
+    0,
+    346,
+    918,
+    756
+   ],
+   "low": 756,
+   "front": 918,
+   "points": {
+    "head": [
+     627.2,
+     422.4
+    ],
+    "mouth": [
+     665.6,
+     460.8
+    ],
+    "neck": [
+     576.0,
+     483.8
+    ],
+    "chest": [
+     473.6,
+     522.2
+    ],
+    "handF": [
+     793.6,
+     491.5
+    ],
+    "handB": [
+     396.8,
+     599.0
+    ],
+    "belt": [
+     460.8,
+     599.0
+    ],
+    "ground": [
+     459.0,
+     756
+    ],
+    "_fallback": [
+     "ground"
+    ]
+   },
+   "items": [
+    {
+     "slot": "main",
+     "shape": "natural",
+     "ok": true,
+     "strike": [
+      908.8,
+      514.6
+     ],
+     "swing": [
+      985.6,
+      522.2
+     ]
+    }
+   ],
+   "sources": []
+  },
+  "hurt": {
+   "role": "hurt",
+   "size": [
+    640,
+    768
+   ],
+   "box": [
+    125,
+    306,
+    559,
+    757
+   ],
+   "low": 757,
+   "front": 559,
+   "points": {
+    "head": [
+     326.4,
+     368.6
+    ],
+    "mouth": [
+     384.0,
+     399.4
+    ],
+    "neck": [
+     288.0,
+     437.8
+    ],
+    "chest": [
+     326.4,
+     499.2
+    ],
+    "handF": [
+     512.0,
+     522.2
+    ],
+    "handB": [
+     268.8,
+     568.3
+    ],
+    "belt": [
+     352.0,
+     576.0
+    ],
+    "ground": [
+     342.0,
+     757
+    ],
+    "_fallback": [
+     "ground"
+    ]
+   },
+   "items": [
+    {
+     "slot": "main",
+     "shape": "natural",
+     "ok": true,
+     "strike": [
+      537.6,
+      522.2
+     ]
+    }
+   ],
+   "sources": []
+  },
+  "cry": {
+   "role": "cry",
+   "size": [
+    640,
+    768
+   ],
+   "box": [
+    89,
+    278,
+    549,
+    757
+   ],
+   "low": 757,
+   "front": 549,
+   "points": {
+    "head": [
+     377.6,
+     337.9
+    ],
+    "mouth": [
+     448.0,
+     322.6
+    ],
+    "neck": [
+     358.4,
+     414.7
+    ],
+    "chest": [
+     339.2,
+     506.9
+    ],
+    "handF": [
+     512.0,
+     560.6
+    ],
+    "handB": [
+     217.6,
+     568.3
+    ],
+    "belt": [
+     358.4,
+     599.0
+    ],
+    "ground": [
+     319.0,
+     757
+    ],
+    "_fallback": [
+     "ground"
+    ]
+   },
+   "items": [
+    {
+     "slot": "main",
+     "shape": "natural",
+     "ok": false,
+     "strike": [
+      537.6,
+      568.3
+     ]
+    }
+   ],
+   "sources": []
+  },
+  "kneel": {
+   "role": "kneel",
+   "size": [
+    640,
+    768
+   ],
+   "box": [
+    72,
+    403,
+    542,
+    757
+   ],
+   "low": 757,
+   "front": 542,
+   "points": {
+    "head": [
+     448.0,
+     514.6
+    ],
+    "mouth": [
+     480.0,
+     606.7
+    ],
+    "neck": [
+     384.0,
+     514.6
+    ],
+    "chest": [
+     352.0,
+     606.7
+    ],
+    "handF": [
+     409.6,
+     637.4
+    ],
+    "handB": [
+     345.6,
+     629.8
+    ],
+    "belt": [
+     352.0,
+     652.8
+    ],
+    "ground": [
+     332.8,
+     752.6
+    ]
+   },
+   "items": [
+    {
+     "slot": "main",
+     "shape": "natural",
+     "ok": true,
+     "strike": [
+      480.0,
+      614.4
+     ]
+    }
+   ],
+   "sources": []
+  },
+  "corpse": {
+   "role": "corpse",
+   "size": [
+    640,
+    768
+   ],
+   "box": [
+    93,
+    521,
+    551,
+    757
+   ],
+   "low": 757,
+   "front": 551,
+   "points": {
+    "head": [
+     364.8,
+     691.2
+    ],
+    "mouth": [
+     396.8,
+     721.9
+    ],
+    "neck": [
+     294.4,
+     668.2
+    ],
+    "chest": [
+     224.0,
+     637.4
+    ],
+    "handF": [
+     416.0,
+     652.8
+    ],
+    "handB": [
+     288.0,
+     675.8
+    ],
+    "belt": [
+     256.0,
+     660.5
+    ],
+    "ground": [
+     326.4,
+     752.6
+    ]
+   },
+   "items": [
+    {
+     "slot": "main",
+     "shape": "natural",
+     "ok": true,
+     "strike": [
+      396.8,
+      714.2
+     ]
+    }
+   ],
+   "sources": []
+  },
+  "cast-windup": {
+   "role": "cast-windup",
+   "size": [
+    640,
+    768
+   ],
+   "box": [
+    88,
+    290,
+    523,
+    756
+   ],
+   "low": 756,
+   "front": 523,
+   "points": {
+    "head": [
+     345.6,
+     345.6
+    ],
+    "mouth": [
+     390.4,
+     361.0
+    ],
+    "neck": [
+     326.4,
+     399.4
+    ],
+    "chest": [
+     409.6,
+     514.6
+    ],
+    "handF": [
+     480.0,
+     537.6
+    ],
+    "handB": [
+     384.0,
+     553.0
+    ],
+    "belt": [
+     384.0,
+     599.0
+    ],
+    "ground": [
+     288.0,
+     760.3
+    ]
+   },
+   "items": [
+    {
+     "slot": "main",
+     "shape": "natural",
+     "ok": true,
+     "strike": [
+      390.4,
+      361.0
+     ]
+    }
+   ],
+   "sources": []
+  },
+  "cast": {
+   "role": "cast",
+   "size": [
+    1280,
+    768
+   ],
+   "box": [
+    0,
+    307,
+    783,
+    758
+   ],
+   "low": 758,
+   "front": 783,
+   "points": {
+    "head": [
+     716.8,
+     361.0
+    ],
+    "mouth": [
+     729.6,
+     407.0
+    ],
+    "neck": [
+     614.4,
+     391.7
+    ],
+    "chest": [
+     422.4,
+     568.3
+    ],
+    "handF": [
+     512.0,
+     622.1
+    ],
+    "handB": [
+     384.0,
+     599.0
+    ],
+    "belt": [
+     448.0,
+     629.8
+    ],
+    "ground": [
+     422.4,
+     760.3
+    ]
+   },
+   "items": [
+    {
+     "slot": "main",
+     "shape": "natural",
+     "ok": true,
+     "strike": [
+      729.6,
+      407.0
+     ],
+     "swing": [
+      755.2,
+      384.0
+     ]
+    }
+   ],
+   "sources": []
+  }
+ },
+ "arcs": {
+  "attack:natural": {
+   "item": "main",
+   "shape": "natural",
+   "from": [
+    524.8,
+    529.92
+   ],
+   "to": [
+    908.8,
+    514.5600000000001
+   ],
+   "travel": 0.937,
+   "trail": true,
+   "via": [
+    985.6,
+    522.24
+   ]
+  },
+  "cast:natural": {
+   "item": "main",
+   "shape": "natural",
+   "from": [
+    390.4,
+    360.96
+   ],
+   "to": [
+    729.5999999999999,
+    407.04
+   ],
+   "travel": 0.759,
+   "trail": true,
+   "via": [
+    755.1999999999999,
+    384.0
+   ]
+  }
+ },
+ "checks": {
+  "ok": false,
+  "flags": [
+   "idle: natural strike off the figure",
+   "attack: ground off the figure",
+   "hurt: ground off the figure",
+   "cry: ground off the figure",
+   "cry: natural strike off the figure"
+  ]
+ },
+ "cost": 0.0063
+}

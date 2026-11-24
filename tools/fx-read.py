@@ -39,7 +39,7 @@ For every cell give:
   blade (sword, dagger, saw, scythe): grip, tip | haft (axe, hammer, mace, club, pick, a staff swung): grip, head (the heavy end) | point (spear, rapier, needle, quill): grip, tip | flexible (whip, chain, flail, vine, tentacle): grip, tip | launcher (bow, crossbow, gun, sling): grip, emit (where the shot leaves) | focus (staff, wand, orb, tome, holy symbol used for magic): grip, emit (where the magic leaves) | shield: face (its centre), rim (its front edge) | thrown (bomb, flask, throwing knife): emit (the hand holding it) | unarmed (fist, kick, an open casting hand): strike | natural (claw, jaws, horn, stinger, tail; a breath's mouth; a slime's whole body): strike | companion (an animal fighting beside the character): strike.
   A character with nothing in its hands that fights barehanded gets one unarmed item. A creature with no held weapon (a beast, a dragon, a slime, a plant) gives its natural or flexible striker as an item in EVERY cell, even at rest. A tool used for work (a pick, hammer, saw, ladle, needle) is an item too.
 - On the cells named attack, cast and work-b, every blade, haft, point, flexible, unarmed, natural or companion item also gets "swing": where its tip (or head or strike point) was HALFWAY through the motion that ends in this frame. The motion starts from the pose in the windup, cast-windup or work cell.
-- "sources": only what the drawing itself shows burning, glowing, dripping or smoking (a flaming weapon, glowing eyes, a lantern, a glowing collar, a pipe's smoke, a sleeper's head), each {{"type", "x", "y", "w", "h", "color"}} with x/y its centre and w/h its size as fractions of the frame, and a type from: {types}. Most cells have none. Plain metal, cloth and skin are not sources.
+- "sources": only what the drawing itself shows burning, glowing, dripping or smoking (a flaming weapon, glowing eyes, a lantern, a glowing collar, a pipe's smoke, a sleeper's head), each {{"type", "x", "y", "w", "h", "color"}} with x/y its centre and w/h its size as fractions of the frame, color as a hex code like "#ff8a30", and a type from: {types}. Most cells have none. Plain metal, cloth and skin are not sources.
 
 {hint}Answer with only JSON: {{"cells": [{{"cell": "attack", "points": {{"head": [0.5, 0.2], "ground": [0.45, 0.98]}}, "items": [{{"slot": "main", "shape": "haft", "grip": [0.55, 0.45], "head": [0.8, 0.6], "swing": [0.75, 0.2]}}], "sources": []}}]}}"""
 
@@ -158,7 +158,10 @@ def check(role, path, cell):
             dh = min(np.hypot(q['grip'][0] - pts[h][0], q['grip'][1] - pts[h][1]) for h in ['handF', 'handB'] if h in pts)
             if dh > 0.1 * hgt: flags.append(f'{role}: {sh} grip far from a hand')
         items.append(q)
-    srcs = [s for s in (cell.get('sources') or []) if s.get('type') in TYPES]
+    # a sprite's own source is small (a lantern, eyes, a burning blade); a huge one is a painted effect misread (E-0399: a 0.59 x 0.55
+    # "flame" on the greenskins' painted swoosh); colours must be hex
+    srcs = [s for s in (cell.get('sources') or []) if s.get('type') in TYPES and float(s.get('w', 1)) * float(s.get('h', 1)) <= 0.12
+            and re.fullmatch(r'#[0-9a-fA-F]{6}', str(s.get('color', '')))]
     return {'role': role, 'size': [W, H], 'box': box, 'low': box[3], 'front': box[2], 'points': pts, 'items': items, 'sources': srcs}, flags
 
 

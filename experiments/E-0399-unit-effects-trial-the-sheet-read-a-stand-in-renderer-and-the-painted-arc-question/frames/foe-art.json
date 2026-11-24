@@ -1,0 +1,30 @@
+{
+ "dragons-clean": {
+  "type": "Dragons",
+  "cm": 270,
+  "scale": 1.35
+ },
+ "dragons-slight": {
+  "type": "Dragons",
+  "cm": 270,
+  "scale": 1.35
+ },
+ "greenskins-clean": {
+  "type": "Greenskins",
+  "cm": 205,
+  "scale": 1.025
+ },
+ "greenskins-slight": {
+  "type": "Greenskins",
+  "cm": 205,
+  "scale": 1.025
+ },
+ "skeletons-clean": {
+  "type": "Skeletons",
+  "cm": 180
+ },
+ "skeletons-slight": {
+  "type": "Skeletons",
+  "cm": 180
+ }
+}
