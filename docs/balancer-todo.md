@@ -175,6 +175,12 @@ Claude's reading: the consumables are the valued drops of D-0996 (hard quests dr
 
 `fitFighters` (`v5/src/engine/policy.ts`, about line 575) skips a merc with no combat skill; a sensible player compares the candidates by Power instead (the auto-player stands for a competent human: fix the habit, never bend numbers around it). Leftover proposals from the same old board: "XP full" shown on the squad picker (or banked XP), and the Market's tier-1 build in gold only.
 
+### BT-020 — The auto-player never builds the Warehouse, so quest items are never used
+
+**Priority:** medium · **Status:** open (found 2026-11-25 with D-1103 point 311)
+
+The designer made the Warehouse a tier-1 building "so you can use the items you get" (D-1103 point 311). The quick bench (seeds 1-2 × 60, seed 1 × 120) shows "Warehouse not built" on every seed both before and after: seed 1 wins 19 items by week 120 and uses 0. So the bench never prices the Inventory or the battle items, and the tier change moved nothing in it. Give the auto-player the engine's own reason to build it (an item held and a medium-or-harder quest sent) and bench again.
+
 ### BT-019 — Questions to re-ask from fresh numbers in the facts-first balance session (from NOW.md, 2026-11-18 cleanup)
 
 **Priority:** the balance walkthrough with the designer · **Status:** CLOSED 2026-11-18 by the designer, verbatim: "close all of them, its not relevant to our lesson in teaching you balancing."
