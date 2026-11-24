@@ -48,7 +48,7 @@ The designer (point 287): this is the last part of the presentation; build it al
 |---|---|---|
 | Engine: locations.json from E-0398, the deal (location type, LOCATION, weather, hour, rooms, curios), the ruled checks, R101, text UI, prompts; D-1114, E-0404 | engine agent, own worktree | running; Claude integrates its branch |
 | Sound: about 70 picks from Kenney and Sonniss as ogg in `/home/irvan/airaider-assets/sound/picked/`, `sounds.json`, the Quest Sound Board page; E-0405 | sound agent | running; Claude publishes the board for the designer |
-| Foe effects reads (21 type sheets, foe1) | Claude, background | running |
+| Foe effects reads (21 type sheets, foe1) | Claude | done: `v5/public/img/units/foes/type/<slug>.fx.json`, $0.12 (log: E-0403 `foe-reads-log.txt`) |
 | The stage: E-0399's renderer (`experiments/E-0399-*/renderer/app.js`: units from fx reads, beats, sweep bands, casts, bursts, shadows, auras, states, work impacts) and `docs/design/particles.js` (one source; every reader updated if it moves) and the E-0398 slice's room stage (`slice/slice.src.html`: sky by hour, weather by cover, curios with aura, the walk) as one canvas module in `v5/src/web/stage/`, with Low/Medium/High settings and a dev page | next agent | after the sound agent |
 | The quest player: Run.tsx rebuilt full screen on the stage, driven by the sim's events and the engine's new fields (item 3) | agent | after the engine and the stage |
 | The board posters, briefing stage, send-off; the homecoming; the reward screen's recap (items 3, 6) | agent | after the stage |
