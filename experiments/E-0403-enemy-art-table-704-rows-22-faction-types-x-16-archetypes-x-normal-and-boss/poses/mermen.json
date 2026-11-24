@@ -1,0 +1,660 @@
+[
+ {
+  "name": "Shield-claw crab",
+  "rank": "normal",
+  "archetype": "Guardian",
+  "held": [],
+  "poses": {
+   "idle": "braced sideways on eight armoured legs, the shield claw raised before it, the small claw tucked behind its edge, the stalk eyes peering right over it",
+   "hurt": "rocked back on its legs, the shield claw jolted aside, the small claw flung up, a chip knocked off the shell, the stalk eyes pulled in",
+   "cry": "risen tall on its eight legs, the shield claw lifted at head height, the small claw snapping, the stalk eyes up, menacing the right",
+   "kneel": "sagged low on its legs, the belly shell on the ground, the shield claw propped upright before it, the stalk eyes on the right",
+   "windup": "braced on its eight legs, the small claw drawn in beside the shield claw's edge, open, the stalk eyes narrowed",
+   "attack": "scuttling a step to the right on its legs, the small sharp claw jabbed out at full reach past the shield claw's edge, pinching",
+   "corpse": "flipped dead on its back in a low heap, the eight legs curled up limp, the shield claw fallen across it, the stalk eyes drooped and blank",
+   "castWindup": "braced low on its eight legs dug in, the shield claw lowered before it to the ground, the shell hunched behind it",
+   "cast": "a shoving scuttle to the right on its legs, the shield claw slammed forward at full reach, the whole shell behind it"
+  }
+ },
+ {
+  "name": "The Breakwater",
+  "rank": "boss",
+  "archetype": "Guardian",
+  "held": [
+   "clam shell",
+   "club"
+  ],
+  "poses": {
+   "idle": "webbed feet planted wide, the clam shell held upright before him on his left arm, the club low in his right hand, a contemptuous glare right",
+   "hurt": "rocked back on his left foot, the scute breastplate cracked open on the chest, the clam shell jolted aside, the club swung wide, grimacing",
+   "cry": "webbed feet planted wide, the clam shell braced before him, the coral club raised in his right fist to head height, roaring right",
+   "kneel": "down on his right knee, the clam shell planted upright before him, the club across his thigh, the kelp hair hanging, glaring right",
+   "windup": "webbed feet planted wide, the clam shell held before his chest, the club pulled in level against his right side, its butt aimed right",
+   "attack": "a heavy step to the right, the clam shell held to his chest, the coral club driven out past its edge at full reach in a straight jab",
+   "corpse": "slumped dead on his side in a heap, the clam shell fallen open beside him, the arms limp, the eyes blank, the club beside his open hand",
+   "castWindup": "webbed feet braced wide, the clam shell set down upright before him on its edge, both hands on its rim, the club hanging from his wrist",
+   "cast": "webbed feet planted wide, the clam shell slammed down into the ground before him at the right, his weight on it, the club raised beside it"
+  },
+  "splash": {
+   "expression": "an immovable, contemptuous glare at the viewer over the rim of the giant clam shell, the gold eyes hard",
+   "pose": "standing like a sea wall with the webbed feet planted wide, the clam shell set before him, the club rested on its top edge, the kelp hair swept back, looking down at the viewer"
+  }
+ },
+ {
+  "name": "Hammerhead anchor-swinger",
+  "rank": "normal",
+  "archetype": "Heavyweight",
+  "held": [
+   "anchor"
+  ],
+  "poses": {
+   "idle": "webbed feet planted wide, the anchor hanging on its short chain from both fists before his legs, the shark tail low, a toothy glare right",
+   "hurt": "staggering back on his left foot, the rope harness snapped, the breeches torn at the knee, the anchor swinging loose on its chain, the teeth bared",
+   "cry": "webbed feet planted wide, the anchor's chain wound round his right fist, the anchor raised at head height, the left fist on his chest, the jaws wide",
+   "kneel": "down on his right knee, the anchor planted on the ground before him, both hands on its chain, the hammer head lowered, glaring right",
+   "windup": "webbed feet planted wide, the anchor swung across his body on its chain to his left side, both hands on the chain, the body twisted",
+   "attack": "a heavy step to the right, the anchor swung level on its chain at full reach in both hands, the flukes hooking at the end",
+   "corpse": "slumped dead on his side in a heap, the tail limp, the eyes blank, the anchor fallen beside him, the chain tangled round his arm",
+   "castWindup": "webbed feet planted wide, the anchor swinging in a low loop beside his right leg on its short chain, both fists on the chain, eyes right",
+   "cast": "webbed feet braced wide, the body leaned back, the anchor cast out to the right at full reach on its taut chain, the flukes hooked, hauling back"
+  }
+ },
+ {
+  "name": "The Great White",
+  "rank": "boss",
+  "archetype": "Heavyweight",
+  "held": [
+   "warship anchor"
+  ],
+  "poses": {
+   "idle": "webbed feet planted wide, the warship anchor stood upright beside him on its crown under his right hand, the left hand on his belly, a triumphant toothy grin",
+   "hurt": "rocked back on his left foot, the squid mantle torn, the breeches torn at the knee, the warship anchor swung wide, the jaws gaping",
+   "cry": "webbed feet planted wide, the warship anchor held upright in his right fist, the left fist pounding his belly, the jaws wide open in a roar",
+   "kneel": "down on his left knee, both hands gripping the warship anchor planted upright before him, the dorsal fin bowed, glaring right",
+   "windup": "webbed feet planted wide, the warship anchor drawn back across his chest in both hands, the flukes beside his left shoulder, the jaws open",
+   "attack": "a heavy stride to the right, the warship anchor brought down in both hands at full reach, the coral-crusted flukes crashing at the end",
+   "corpse": "slumped dead on his knees in a heavy heap, folded forward over his belly, the tail limp, the eyes blank, the warship anchor fallen beside him",
+   "castWindup": "webbed feet planted wide, the warship anchor held upright before his chest in both hands, the flukes at chin height, about to slam it down",
+   "cast": "crouched low on bent knees, the warship anchor driven flukes-first into the ground before him to the right, both hands on the shank, roaring"
+  },
+  "splash": {
+   "expression": "a triumphant, terrifying jaws-open roar at the viewer, the black eyes flat and cold, the jagged teeth bared",
+   "pose": "lunging toward the viewer with the warship anchor swung up beside him in both hands, the jaws gaping open, the squid mantle flying, the heavy tail swept behind"
+  }
+ },
+ {
+  "name": "Reef moray",
+  "rank": "normal",
+  "archetype": "Rogue",
+  "held": [],
+  "poses": {
+   "idle": "rising from its smooth coils, the long body raised in a curve, the head level and facing right, the jaw a little agape, the hooked fangs showing",
+   "hurt": "the coils jolted back to the left, the long body twisted, the head thrown back, the jaw gaping",
+   "cry": "reared up tall on its coils, the head thrust toward the right, the jaw gaping wide, the dark ridge fin raised along its back",
+   "kneel": "slumped low over its coils, the head drooping, the jaw slack open, the ridge fin flattened, the cold gold eyes still on the right",
+   "windup": "low on its coils, the neck drawn back to the left in an S, the jaw open, the eyes fixed right",
+   "attack": "the head struck forward to the right at full reach off its coils, the hooked fangs snapping in a double bite, the body stretched behind",
+   "corpse": "collapsed dead in a low heap of slack coils, the head lying limp across them, the jaw open, the eyes blank, the gold coins spilled",
+   "castWindup": "wound tight on its coils, the head tucked low behind them, the jaw shut, the body tensed to spring",
+   "cast": "lunged out to the right off its coils at full reach, the long body stretched, the jaw wide, twisting as it bites"
+  }
+ },
+ {
+  "name": "The Red Tide",
+  "rank": "boss",
+  "archetype": "Rogue",
+  "held": [
+   "shark-tooth blade"
+  ],
+  "poses": {
+   "idle": "feet apart in a low crouch, a shark-tooth blade held reversed in each hand, the arms crossed before her, a bloodthirsty snarl right",
+   "hurt": "stepping back on her left foot, the fins on her forearm torn, the coral cuffs snapped, both shark-tooth blades flung wide, snarling",
+   "cry": "feet planted apart, both shark-tooth blades raised at head height, the crimson hair flung back, a vicious snarl toward the right",
+   "kneel": "down on her right knee, one shark-tooth blade planted in the ground, the other held across her thigh, glaring right",
+   "windup": "feet apart, the left foot forward, both shark-tooth blades crossed before her chest, the body coiled, the eyes on the right",
+   "attack": "a darting lunge to the right, both shark-tooth blades slashing out at full reach in a quick crossing pair, the hair flying",
+   "corpse": "crumpled dead on her side, the crimson hair spread, the eyes blank, both shark-tooth blades fallen from her open hands",
+   "castWindup": "crouched low on bent legs, both shark-tooth blades held point-down at her hips, the head down, about to spring",
+   "cast": "a spinning leap to the right off both feet, both shark-tooth blades whirled out at full reach, the body twisted round, the hair flying"
+  },
+  "splash": {
+   "expression": "a vicious, bloodthirsty snarl at the viewer, the golden eyes wide, the sharp teeth bared",
+   "pose": "a low lunge toward the viewer, the back foot braced, both shark-tooth blades fanned out at the viewer, the crimson hair flying across the panel, the tattooed arms spread"
+  }
+ },
+ {
+  "name": "Trident merman",
+  "rank": "normal",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "trident"
+  ],
+  "poses": {
+   "idle": "webbed feet apart, the trident held upright in his right hand beside him, its tines above his head, the left hand on his belt net, a haughty glare",
+   "hurt": "stepping back on his left foot, the coat torn open on the chest, the trident tilted, the left arm raised, grimacing",
+   "cry": "webbed feet planted apart, the trident raised upright in his right fist, the left fist clenched at head height, shouting toward the right",
+   "kneel": "down on his right knee, leaning on the trident planted upright beside him, the left hand on his thigh, glaring right",
+   "windup": "webbed feet apart, the trident held level at his waist in both hands, the shaft along his body, the barbed tines aimed right",
+   "attack": "a long lunge to the right, the trident thrust straight out in both hands at full reach, the barbed tines driving in",
+   "corpse": "crumpled dead on his side in a narrow heap, the knees drawn up, the arms limp, the eyes blank, the trident fallen across him",
+   "castWindup": "webbed feet apart, the trident raised beside his head, the tines aimed down at a slant, about to stab down",
+   "cast": "a step to the right, the trident stabbed down and forward at full reach, pinning, his weight on the shaft"
+  }
+ },
+ {
+  "name": "The Tide Champion",
+  "rank": "boss",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "gold trident"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the gold trident held upright in his right hand beside him, its tines above his head, the left fist on his hip, an imperious glare right",
+   "hurt": "rocked back on his left foot, the gold breastplate torn open on the chest, the gold trident tilted, the cape torn, grimacing",
+   "cry": "feet planted apart, the gold trident raised upright in his right fist, the left arm thrown out toward the right, the mouth open in a wrathful shout",
+   "kneel": "down on his right knee, the gold trident planted upright before him, both hands on the shaft, the coral crown bowed, glaring right",
+   "windup": "feet planted apart, the gold trident held diagonally across his chest in both hands, the tines beside his left shoulder, the eyes cold",
+   "attack": "a sweeping step to the right, the gold trident swung level in both hands at full reach, the tines raking past the end of the swing",
+   "corpse": "slumped dead on his knees in a narrow heap, folded forward, the cape over him, the eyes blank, the gold trident fallen from his open hand",
+   "castWindup": "feet planted apart, the gold trident held level before his chest, drawn in, the tines aimed right, the eyes narrowed",
+   "cast": "a duellist's lunge to the right, the gold trident thrust straight out at full reach in his right hand, the left arm flung back"
+  },
+  "splash": {
+   "expression": "an imperious, wrathful glare down at the viewer, the pale gold eyes blazing under the white coral crown",
+   "pose": "the gold trident planted beside him, taller than he is, both hands stacked on its shaft, the chest squared to the viewer, the white hair and cape streaming back"
+  }
+ },
+ {
+  "name": "Harpoon-gunner",
+  "rank": "normal",
+  "archetype": "Sniper",
+  "held": [
+   "harpoon gun"
+  ],
+  "poses": {
+   "idle": "feet apart, the harpoon gun held upright in his right hand beside him, its muzzle above his head, the left hand on the harpoon quiver, a patient stare right",
+   "hurt": "stumbling back on his left foot, the sharkskin jerkin torn open on the chest, the harpoon gun tilted, the left arm raised",
+   "cry": "feet planted apart, the harpoon gun raised upright in his right fist, the left fist clenched, a predatory shout toward the right",
+   "kneel": "down on his right knee, the harpoon gun planted upright beside him, the left hand on his thigh, glaring right",
+   "windup": "down on his right knee, the harpoon gun braced upright before him, a harpoon slid into its muzzle, the spring wound tight",
+   "attack": "kneeling on his right knee, the harpoon gun levelled to the right at full reach, the stock to his shoulder, the harpoon just leaving the muzzle",
+   "corpse": "crumpled dead on his side in a narrow heap, the knees drawn up, the eyes blank, the harpoon gun fallen beside him, the harpoons spilled from the quiver",
+   "castWindup": "feet planted apart, the harpoon gun tipped up toward the upper right, the stock at his hip, the eyes on the sky",
+   "cast": "feet planted apart, the harpoon gun aimed high to the upper right at full reach, the stock to his cheek, the harpoon just leaving it"
+  }
+ },
+ {
+  "name": "The Thunderclaw",
+  "rank": "boss",
+  "archetype": "Sniper",
+  "held": [],
+  "poses": {
+   "idle": "standing high on its armoured legs, the long fanned tail curled under, the enormous claw held cocked before it, the black eyes on the right",
+   "hurt": "rocked back on its legs, the enormous claw flung aside, the tail flicked, the whip feelers lashed back",
+   "cry": "risen up on its armoured legs, the enormous claw lifted at head height and snapped open, the feelers lashing toward the right",
+   "kneel": "sagged low on its legs, the enormous claw resting on the ground before it, the tail drooped, the eyes still on the right",
+   "windup": "braced on its armoured legs, the enormous claw opened wide and drawn in before its body, the tail curled tight",
+   "attack": "braced on its armoured legs, the enormous claw thrust out to the right at full reach and snapped shut, the body jolted back",
+   "corpse": "flipped dead on its back in a heap, the legs curled limp, the enormous claw lying open, the tail fanned flat, the eyes blank",
+   "castWindup": "crouched low on its armoured legs, the enormous claw tipped up toward the upper right, opened wide, the tail braced",
+   "cast": "braced on its armoured legs, the enormous claw snapped shut aimed up to the upper right, the whole body jolted back by the snap"
+  },
+  "splash": {
+   "expression": "a dead-still aim at the viewer, the black eyes fixed under the hooded shell, the great claw cocked",
+   "pose": "standing high on its armoured legs, the enormous claw raised and cocked open straight at the viewer, the long feelers swept back, the fanned tail spread behind"
+  }
+ },
+ {
+  "name": "Scorpionfish spiner",
+  "rank": "normal",
+  "archetype": "Shooter",
+  "held": [],
+  "poses": {
+   "idle": "feet apart in a low stance, both forearms raised before his chest with the spine-fins standing up, a cold flat stare right",
+   "hurt": "rocked back on his left foot, the coral arm rings snapped, spines broken off, the rope belt still tied, grimacing",
+   "cry": "feet planted apart, both forearms raised at head height, every spine-fin standing up, the mouth open in a hoarse shout toward the right",
+   "kneel": "down on his right knee, the left forearm across his thigh with the spines flat, the right hand on the ground, glaring right",
+   "windup": "feet apart, the left foot forward, the right forearm drawn back across his chest, the spine-fins raised, the eyes on the right",
+   "attack": "a sharp step to the right, the right forearm flung out at full reach, a volley of spines just leaving it",
+   "corpse": "slumped dead on his side in a heap, the knees drawn up, the arms limp, the spines flat, the eyes blank",
+   "castWindup": "feet planted apart, both forearms crossed before his face, the spine-fins along them raised and quivering",
+   "cast": "feet planted apart, both forearms swept out to the right at full reach in turn, two volleys of spines just leaving them"
+  }
+ },
+ {
+  "name": "The Lionfish",
+  "rank": "boss",
+  "archetype": "Shooter",
+  "held": [],
+  "poses": {
+   "idle": "feet apart, the long spine-fins fanned from her shoulders and forearms, one hand on her hip, the other raised, a mocking cruel smile right",
+   "hurt": "stepping back on her left foot, spine-fins torn on the forearms, the coral bracelets snapped, one arm raised, a snarl of anger",
+   "cry": "feet planted apart, both arms flung wide at shoulder height, every spine-fin fanned out, the striped mane raised, a cruel laugh toward the right",
+   "kneel": "down on her right knee, the spine-fins drooping round her, one hand on the ground, the mane fallen forward, glaring right",
+   "windup": "feet apart, side on, the body turned left, the spine-fins of her shoulders and forearms drawn back flat and quivering",
+   "attack": "a twirling step to the right, the right arm swept out at full reach, the spine-fins snapped forward, a volley of spines leaving them",
+   "corpse": "crumpled dead on her side, the spine-fins limp round her, the striped mane spread, the eyes blank",
+   "castWindup": "feet apart, the back arched, the spine-fins on her back and shoulders fanned up to head height, the arms spread low",
+   "cast": "feet apart, the body swayed forward to the right, every spine-fin snapped forward at once, a fan of spines leaving them over the right"
+  },
+  "splash": {
+   "expression": "a mocking, cruel smile at the viewer, the dark red eyes heavy-lidded, the striped spine-fins fanned like a crown",
+   "pose": "a slow turning sway, the long venomous spine-fins fanned from her shoulders, forearms and back into a mantle, one hand on her hip, the other stretched toward the viewer"
+  }
+ },
+ {
+  "name": "Net-and-spear merman",
+  "rank": "normal",
+  "archetype": "Thrower",
+  "held": [
+   "net",
+   "spear"
+  ],
+  "poses": {
+   "idle": "webbed feet planted wide, the weighted net hanging from his left hand, the spear held low in his right, a mocking sneer right",
+   "hurt": "rocked back on his heels, the sailcloth coat torn open on the chest, the net dropped low, the spear swung wide",
+   "cry": "webbed feet planted wide, the spear raised in his right fist to head height, the net swinging from his left, a mocking roar toward the right",
+   "kneel": "down on his right knee, the net bunched on the ground, leaning on the spear planted upright beside him, glaring right",
+   "windup": "webbed feet apart, the net drawn across his body in his left hand, the spear upright in his right, the body twisted",
+   "attack": "a big step to the right, the left arm flung forward at full reach, the weighted net just leaving the hand and spreading, the spear held back",
+   "corpse": "slumped dead on his side, the eyes blank, the net tangled over his legs, the spear fallen beside his open hand",
+   "castWindup": "webbed feet apart, the left foot forward, the spear drawn back beside his right ear, the net hanging at his left side",
+   "cast": "a stride to the right, the right arm thrown forward at full reach, the hand just opened as the spear leaves it, the net in his left"
+  }
+ },
+ {
+  "name": "The Wreck-Thrower",
+  "rank": "boss",
+  "archetype": "Thrower",
+  "held": [
+   "figurehead"
+  ],
+  "poses": {
+   "idle": "settled on its thick lower tentacles, the domed mantle upright, a ship's figurehead held up in one tentacle beside it, the gold eyes on the right",
+   "hurt": "rocked back on its lower tentacles, the mantle dented, the figurehead swung wide, a barrel dropped, the gold eyes squeezed shut",
+   "cry": "risen on its lower tentacles, the figurehead and a spar lifted at head height, the mantle swelled, the beak open toward the right",
+   "kneel": "sagged low on its spread tentacles, the mantle slumped, the figurehead resting on the ground under one tentacle, the eyes on the right",
+   "windup": "on its lower tentacles, the figurehead drawn back in one tentacle across its mantle to the left, the body twisted",
+   "attack": "lurching to the right on its lower tentacles, one tentacle flung forward at full reach, the figurehead just leaving it",
+   "corpse": "collapsed dead in a heap of limp tentacles, the mantle sagged flat, the figurehead and barrels fallen round it, the gold eyes blank",
+   "castWindup": "on its lower tentacles, two barrels and a spar gripped in raised tentacles close beside its mantle, the figurehead held in another",
+   "cast": "on its lower tentacles, three tentacles flung forward to the right at full reach, a barrel and a spar just leaving them, the figurehead held back"
+  },
+  "splash": {
+   "expression": "a terrifying rise over the viewer, the huge gold eyes with dark bar pupils fixed on the viewer",
+   "pose": "rising tall on its spread tentacles, four tentacles raised high around its mantle gripping barrels, spars and the ship's figurehead, one swung back to hurl at the viewer"
+  }
+ },
+ {
+  "name": "Ink squid",
+  "rank": "normal",
+  "archetype": "Alchemist",
+  "held": [
+   "ink sac"
+  ],
+  "poses": {
+   "idle": "standing on its eight short arms, the round mantle upright, one long tentacle curled round the ink sac at its side, a spiteful narrow-eyed glare right",
+   "hurt": "knocked back on its short arms, the mantle dented, the ink sac clutched tight in a long tentacle, the eyes squeezed shut",
+   "cry": "risen tall on its short arms, the ink sac held up on a tentacle at head height, the other tentacle shaking at the right",
+   "kneel": "sagged low on its splayed arms, the mantle drooping, the ink sac on the ground under a limp tentacle, the eyes still glaring right",
+   "windup": "standing on its short arms, the long tentacle drawn back beside the mantle with the ink sac, the eyes narrowed",
+   "attack": "leaning to the right on its short arms, the long tentacle flung forward at full reach, the ink sac just leaving its tip",
+   "corpse": "collapsed dead in a small heap of limp arms, the mantle flattened, the eyes blank, the ink sac lying split beside it",
+   "castWindup": "standing on its short arms, both long tentacles pulling a second ink sac from under the mantle, the eyes narrowed",
+   "cast": "squatting low on its short arms, both long tentacles flung forward to the right at full reach, two ink sacs just leaving them"
+  }
+ },
+ {
+  "name": "The Poison Pearl",
+  "rank": "boss",
+  "archetype": "Alchemist",
+  "held": [
+   "venom pearl"
+  ],
+  "poses": {
+   "idle": "feet apart, a venom pearl held up between finger and thumb at chest height, the left hand on her belt of pearls, a cold appraising stare right",
+   "hurt": "stepping back on her left foot, the silk gown torn below the knee, the venom pearl clutched to her chest, a gold anklet snapped, wincing",
+   "cry": "feet apart, the venom pearl raised in her right fist to head height, the left hand on her hip, a cold laugh toward the right",
+   "kneel": "down on her right knee, the venom pearl held in her lap, the left hand on the belt of pearls, glaring right",
+   "windup": "feet apart, the left foot forward, the venom pearl drawn back beside her ear in her right hand, the left arm pointing right",
+   "attack": "a step to the right, the right hand flicked forward at full reach, the venom pearl just leaving the fingers",
+   "corpse": "crumpled dead on her side, the sea-green hair spread, the eyes blank, a venom pearl rolled from her open hand",
+   "castWindup": "feet apart, a venom pearl uncorked and raised to her glossy lips, the eyes half closed, the left hand on her belt",
+   "cast": "feet apart, the venom pearl held out to the right at full reach, tipped open toward the enemy, the left hand on her hip"
+  },
+  "splash": {
+   "expression": "a cold, appraising stare at the viewer, the heavy-lidded amber eyes narrowed, the glossy lips pursed",
+   "pose": "a slow sidelong turn toward the viewer, a venom pearl held up before her face between two fingers, the other hand resting on the belt of pearls, the coiled hair swinging"
+  }
+ },
+ {
+  "name": "Lantern angler",
+  "rank": "normal",
+  "archetype": "Hexer",
+  "held": [],
+  "poses": {
+   "idle": "propped up on its thick fin-limbs, the sleek black body upright, the spine rod arching over its brow, the pale lure dangling before it to the right",
+   "hurt": "rocked back on its fin-limbs, the rod jerked aside, the lure swinging, the jaw gaping",
+   "cry": "heaved up on its fin-limbs, the huge jaw gaping wide toward the right, the needle fangs bared, the lure swinging",
+   "kneel": "sagged flat on its fin-limbs, the belly on the ground, the rod drooping, the lure on the ground, the cold eyes still on the right",
+   "windup": "propped on its fin-limbs, the body leaned back, the spine rod drawn back along its brow, the lure swinging over its back",
+   "attack": "heaved forward on its fin-limbs, the spine rod whipped down to the right at full reach, the lure cracking on the enemy like a flail",
+   "corpse": "slumped dead in a heap on its folded fin-limbs, the rod bent over and the lure dark on the ground, the jaw slack, the eyes blank",
+   "castWindup": "propped on its fin-limbs, motionless, the rod bent forward before its brow, the lure swaying slowly, the jaw half open",
+   "cast": "propped on its fin-limbs, the rod swung forward to the right at full reach, the lure dangled toward the enemy, the jaw half open"
+  }
+ },
+ {
+  "name": "The Siren of the Rocks",
+  "rank": "boss",
+  "archetype": "Hexer",
+  "held": [
+   "comb"
+  ],
+  "poses": {
+   "idle": "feet together, the silver comb held at her breast in her right hand, the left hand at her hair, the lips parted, a cold merciless gaze right",
+   "hurt": "stepping back on her left foot, the sea-silk skirt torn below the knee, a fin torn, the comb clutched to her chest, wincing",
+   "cry": "feet apart, the comb raised in her right hand to head height, the left arm thrown out toward the right, the mouth open in a cold high note",
+   "kneel": "sunk down on both knees, the long skirt fallen over them, the comb held in her lap, the silver hair pooled, glaring right",
+   "windup": "feet apart, the comb drawn back beside her face in her right hand, the left hand reaching forward, the eyes narrowed",
+   "attack": "a gliding step to the right, the comb raked forward at full reach in her right hand, the silver hair swept behind",
+   "corpse": "crumpled dead on her side, the silver hair spread, the fins limp, the eyes blank, the comb fallen from her open hand",
+   "castWindup": "feet together, the comb held to her lips, the head tipped back, the throat bared, drawing breath to sing",
+   "cast": "feet apart, the comb held out to the right at full reach, the black pearl toward the enemy, the head thrown forward, singing"
+  },
+  "splash": {
+   "expression": "a cold, merciless gaze at the viewer, the sea-grey eyes wide, the dark lips parted to sing",
+   "pose": "standing tall with the long silver hair and fins streaming to one side, the comb held up by her cheek, the other hand reaching toward the viewer, the head tilted back, singing"
+  }
+ },
+ {
+  "name": "Man-o'-war",
+  "rank": "normal",
+  "archetype": "Area Damage Wizard",
+  "held": [],
+  "poses": {
+   "idle": "drifting upright a little above the ground, the crested float tall, the curtain of tentacles hanging to the ground, the dark knot inside turned right",
+   "hurt": "knocked aside in the air, the float dented on the right side, the tentacles flung back to the left",
+   "cry": "drifting up tall, the crest of the float raised, the tentacles spread wide at its sides, swaying toward the right",
+   "kneel": "sunk to the ground, the float slumped low, the tentacles pooled round it, the dark knot still turned right",
+   "windup": "drifting low, the float leaned back to the left, the tentacles drawn up and gathered under it",
+   "attack": "drifting low to the right, a bundle of tentacles lashed forward at full reach, stinging",
+   "corpse": "collapsed dead in a flattened heap of float and limp tentacles on the ground, the crest crumpled, the knot blank",
+   "castWindup": "drifting low, the float swelled tall, the whole curtain of tentacles drawn up tight beneath it, gathering",
+   "cast": "drifting forward to the right, the float tipped low, the whole curtain of tentacles flung out wide over the right at full reach"
+  }
+ },
+ {
+  "name": "The Kraken",
+  "rank": "boss",
+  "archetype": "Area Damage Wizard",
+  "held": [],
+  "poses": {
+   "idle": "risen on its thick lower tentacles, the vast mantle upright, the other tentacles coiled close round it, one gripping the broken mast, the gold eyes on the right",
+   "hurt": "rocked back on its tentacles, the mantle dented on the right side, the tentacles thrashing, the broken mast swung wide, the beak gaping",
+   "cry": "risen tall on its tentacles, the upper tentacles raised and writhing at head height, the beak wide open toward the right, the mast held up",
+   "kneel": "sagged low on its spread tentacles, the mantle slumped, the tentacles limp on the ground, the broken mast fallen across them, glaring right",
+   "windup": "on its lower tentacles, the near tentacles drawn back and coiled beside the mantle, the broken mast held in one",
+   "attack": "lurching to the right on its lower tentacles, the broken mast swung down in one tentacle at full reach, crashing",
+   "corpse": "collapsed dead in a heap of limp tentacles, the vast mantle sagged over them, the gold eyes blank, the broken mast beside it",
+   "castWindup": "risen on its lower tentacles, every upper tentacle lifted and coiled close above its mantle, about to crash down",
+   "cast": "on its lower tentacles, every upper tentacle crashed down together at the right at full reach, the mantle thrown forward, the beak open"
+  },
+  "splash": {
+   "expression": "a majestic, terrifying rise over the viewer, the enormous gold eyes fixed, the hooked beak open",
+   "pose": "the vast mantle leaning low toward the viewer, a forest of tentacles spread wide across the panel on both sides, the broken mast gripped in one, the gold eyes level with the viewer"
+  }
+ },
+ {
+  "name": "Coral-wand mermaid",
+  "rank": "normal",
+  "archetype": "Single Target Wizard",
+  "held": [
+   "pearl"
+  ],
+  "poses": {
+   "idle": "feet together, the great pearl held in its open clam shell before her waist in both palms, the chin raised, a cold pitiless glare right",
+   "hurt": "stepping back on her left foot, the white cape torn, the bodysuit torn below the knee, the pearl clutched to her chest, wincing",
+   "cry": "feet apart, the pearl in its clam raised in her right palm to head height, the left hand thrown out toward the right, a cold command",
+   "kneel": "down on her right knee, the pearl in its clam held in her lap, the head bowed, the pale eyes on the right",
+   "windup": "feet apart, the pearl in its clam drawn in close to her chest, the left hand curved over it, the eyes narrowed",
+   "attack": "a step to the right, the pearl in its clam thrust forward at full reach in both palms, held toward the enemy",
+   "corpse": "crumpled dead on her side, the white hair spread, the eyes blank, the pearl rolled from its open clam beside her limp hand",
+   "castWindup": "feet apart, the pearl in its clam held at her hip in her left palm, the right hand raised beside her face, palm out",
+   "cast": "feet apart, the pearl at her hip in her left palm, the right arm thrust forward at full reach to the right, the tattooed palm open toward the enemy"
+  }
+ },
+ {
+  "name": "The Tide Serpent",
+  "rank": "boss",
+  "archetype": "Single Target Wizard",
+  "held": [],
+  "poses": {
+   "idle": "reared up from its coils in a tall S, the frilled crest standing along its back, the head level and facing right, the jaw closed",
+   "hurt": "the coils jolted back to the left, the crest flattened, the head thrown back, the jaw gaping",
+   "cry": "reared tall on its coils, the crest fanned wide, the jaw opened in a hiss toward the right, the fins spread",
+   "kneel": "slumped low over its coils, the crest drooping, the head bowed toward the right, the jaw half open, still glaring right",
+   "windup": "wound low on its coils, the long finned tail curled in tight before them, the head reared back, the crest flared",
+   "attack": "reared on its coils at the left, the long finned tail lashed out to the right at full reach in a sweeping blow, the head held back",
+   "corpse": "collapsed dead in a low heap of slack coils, the head lying limp across them, the crest folded, the eyes blank",
+   "castWindup": "reared up tall on its coils, the head drawn back, the crest fanned, the jaw clamped, the throat swollen full",
+   "cast": "leaned forward to the right over its coils, the jaw wide open toward the enemy, the neck straight, the crest flared"
+  },
+  "splash": {
+   "expression": "a majestic, cold stare down at the viewer, the pale gold slit eyes narrowed, the jaw opening",
+   "pose": "rising tall in a great S over its coils, the gold-edged crest raised like a sail, the long head lowered toward the viewer, the jaw opening, the fins spread"
+  }
+ },
+ {
+  "name": "Sawfin sharkman",
+  "rank": "normal",
+  "archetype": "Frontline Mage",
+  "held": [
+   "sawfish bill"
+  ],
+  "poses": {
+   "idle": "feet apart, the sawfish bill held upright in his right hand beside him, its teeth toward the right, the tail low, a cold cutting glare right",
+   "hurt": "stepping back on his left foot, the shoulder guard torn loose, the breeches torn at the knee, the sawfish bill swept low, the jaws open",
+   "cry": "feet planted apart, the sawfish bill raised upright in his right fist to head height, the left fist clenched, the serrated jaws open",
+   "kneel": "down on his right knee, the sawfish bill planted point-down beside him, the left hand on the hilt, the tail curled, glaring right",
+   "windup": "feet apart, the sawfish bill drawn back across his chest, its tip beside his left shoulder, the body coiled",
+   "attack": "a lunge to the right, the sawfish bill swept level at full reach, the saw teeth raking past the end of its swing",
+   "corpse": "crumpled dead on his side in a narrow heap, the knees drawn up, the tail limp, the eyes blank, the sawfish bill fallen beside his open hand",
+   "castWindup": "feet apart, the sawfish bill held upright before his face, the flat of the saw toward him, the black eyes narrowed",
+   "cast": "a step to the right, the sawfish bill laid level at full reach and drawn back across the enemy in a sawing pull, the body leaning back"
+  }
+ },
+ {
+  "name": "The Tiger of the Reef",
+  "rank": "boss",
+  "archetype": "Frontline Mage",
+  "held": [
+   "sawfish blade"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the sawfish blade held upright before him in both hands, the saw beside his snout, the tail heavy behind, a wrathful glare right",
+   "hurt": "rocked back on his left foot, the turtle-shell plates torn from his chest, the sawfish blade swept low, the jaws open in a roar",
+   "cry": "feet planted wide, the sawfish blade raised upright in his right fist, the left fist pounding his chest, the jaws wide in a roar",
+   "kneel": "down on his right knee, the sawfish blade planted point-down before him, both hands on the hilt, the snout lowered, glaring right",
+   "windup": "feet planted wide, the sawfish blade drawn back upright beside his right shoulder in both hands, the body turned",
+   "attack": "a heavy lunge to the right, the sawfish blade brought down in a diagonal at full reach in both hands, the saw teeth ripping",
+   "corpse": "slumped dead on his knees in a heavy heap, folded forward, the tail limp, the jaws slack, the eyes blank, the sawfish blade fallen beside him",
+   "castWindup": "feet planted wide, the sawfish blade held upright before his snout in both hands, the gold hilt at his jaw, the eyes narrowed",
+   "cast": "a heavy step to the right, the sawfish blade thrust straight out at full reach in both hands, pointing at the enemy, the jaws open"
+  },
+  "splash": {
+   "expression": "a wrathful, jaws-open roar at the viewer, the black eyes fixed, the hooked serrated teeth bared",
+   "pose": "a twisting heave mid-swing, the sawfish blade swept up across the panel in both hands, the heavy tail swung round, the jaws open at the viewer"
+  }
+ },
+ {
+  "name": "Sharkskin drummer",
+  "rank": "normal",
+  "archetype": "Support Mage",
+  "held": [
+   "drum"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the drum slung at his belly on its whalebone frame, a whale-rib stick in each hand, the shell rattles at his ankles, snarling right",
+   "hurt": "rocked back on his left foot, the silk sash torn away, the drum jolted aside, both sticks flung wide, grimacing",
+   "cry": "feet planted wide, the drum at his belly, both sticks raised at head height, the mouth wide in a war chant toward the right",
+   "kneel": "down on his right knee, the drum resting on his thigh, the sticks crossed on it, panting, glaring right",
+   "windup": "feet apart, the drum at his belly, the right stick drawn back upright beside his ear, the left stick on the drumhead",
+   "attack": "a stamping step to the right, the drum at his belly, the right whale-rib stick swung out at full reach, striking like a club",
+   "corpse": "slumped dead on his side, the belly heavy, the eyes blank, the drum rolled beside him, the sticks fallen from his open hands",
+   "castWindup": "feet stamping, the drum at his belly, both sticks raised before his chest, the shell rattles at his ankles shaking",
+   "cast": "feet apart, the drum tipped forward to the right, both sticks pounding the drumhead, the head thrown back, chanting"
+  }
+ },
+ {
+  "name": "The Conch Admiral",
+  "rank": "boss",
+  "archetype": "Support Mage",
+  "held": [
+   "conch"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the conch held at his hip in both hands, the admiral's coat open, the bicorne on his head, an imperious cold command right",
+   "hurt": "rocked back on his left foot, the coat torn at the sleeves, the crimson sash torn, the conch clutched to his chest, the bicorne knocked crooked",
+   "cry": "feet planted apart, the conch raised in his right fist to head height, the left arm thrust out toward the right, the mouth open in a cold command",
+   "kneel": "down on his right knee, the conch resting on his thigh, the bicorne tipped low, the coat spread, glaring right",
+   "windup": "feet apart, the conch drawn back upright beside his right shoulder in his right hand, the left fist on his hip",
+   "attack": "a step to the right, the conch swung down at full reach in his right hand like a club, the coat flying",
+   "corpse": "crumpled dead on his side in a narrow heap, the knees drawn up, the coat over him, the bicorne fallen, the eyes blank, the conch rolled from his hand",
+   "castWindup": "feet planted apart, the conch lifted to his lips in both hands, the chest swelling, the eyes on the right",
+   "cast": "feet planted apart, the conch blown at his lips, its mouth turned out toward the right, the cheeks full, the coat swept back"
+  },
+  "splash": {
+   "expression": "an imperious, cold command aimed at the viewer, the sea-blue eyes hard under the bicorne",
+   "pose": "a commanding stride forward, the conch raised to his lips in his right hand, the left arm pointing at the viewer, the open coat and crimson sash swept back"
+  }
+ },
+ {
+  "name": "Drowning witch",
+  "rank": "normal",
+  "archetype": "Witch",
+  "held": [
+   "kelp cord",
+   "skull lantern"
+  ],
+  "poses": {
+   "idle": "webbed feet apart, the kelp cord held up in her right hand, the skull lantern hanging from her left at her side, a dead-eyed hateful stare right",
+   "hurt": "stepping back on her left foot, the hood torn, the dress torn below the knee, the kelp cord jerked aside, the skull lantern swinging",
+   "cry": "webbed feet apart, the kelp cord raised in her right fist to head height, the skull lantern held out to the right, a hateful hiss",
+   "kneel": "down on her right knee, the skull lantern set on the ground beside her, the kelp cord in her lap, glaring right",
+   "windup": "webbed feet apart, the kelp cord stretched between her hands before her chest, the skull lantern hanging from her left wrist",
+   "attack": "a step to the right, the kelp cord whipped out at full reach in her right hand, the knotted end snapping, the skull lantern held back",
+   "corpse": "crumpled dead on her side, the kelp hair spread, the eyes blank, the kelp cord slack in her open hand, the skull lantern tipped over",
+   "castWindup": "webbed feet apart, the kelp cord held up in her left hand, the right fingers tying a new knot, the skull lantern at her wrist",
+   "cast": "webbed feet apart, the kelp cord held out to the right at full reach, the knot yanked tight, the skull lantern raised beside her face"
+  }
+ },
+ {
+  "name": "The Deep Mother",
+  "rank": "boss",
+  "archetype": "Witch",
+  "held": [
+   "staff"
+  ],
+  "poses": {
+   "idle": "standing on her eight coiled tentacles, the staff held upright in her right hand beside her, the nautilus shell above her head, a cold wicked contempt right",
+   "hurt": "rocked back on her tentacles, the black pearl ropes snapped, the voice jars swinging, the staff tilted, a snarl of anger",
+   "cry": "risen tall on her tentacles, the staff raised upright in her right fist, the left hand clawed toward the right, the mouth open in a curse",
+   "kneel": "sunk low on her spread tentacles, leaning on the staff planted upright beside her, the white hair falling, glaring right",
+   "windup": "on her coiled tentacles, the staff drawn in upright close to her body, both hands on it, the nautilus beside her face",
+   "attack": "surging to the right on her tentacles, two front tentacles lashed out at full reach, the staff held upright",
+   "corpse": "collapsed dead in a heap of limp tentacles, the body slumped over them, the white hair spread, the eyes blank, the staff fallen beside her",
+   "castWindup": "on her coiled tentacles, the staff upright, a voice jar unstoppered in her left hand, held up beside her face",
+   "cast": "on her tentacles, the staff thrust out to the right at full reach, the nautilus shell toward the enemy, the open jar in her left hand"
+  },
+  "splash": {
+   "expression": "a cold, wicked contempt down at the viewer, the pale gold eyes heavy-lidded, the dark lips curled",
+   "pose": "risen tall on her spread tentacles, several tentacles curling toward the viewer, the staff swept out to one side, the left hand cupping a jar of stolen voices"
+  }
+ },
+ {
+  "name": "Coral-shield sharkman",
+  "rank": "normal",
+  "archetype": "Paladin",
+  "held": [
+   "coral shield",
+   "mace"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the coral shield held upright before him on his left arm, the mace low in his right hand, the tail low, a hard zealous glare right",
+   "hurt": "rocked back on his left foot, the coral breastplate cracked open on the chest, the coral shield jolted aside, the mace swung wide",
+   "cry": "feet planted apart, the coral shield braced, the mace raised in his right fist to head height, the jaws open in a zealous roar",
+   "kneel": "down on his right knee, the coral shield planted upright before him, the mace on his thigh, the snout bowed, glaring right over the rim",
+   "windup": "feet planted apart, the coral shield before him, the mace drawn back upright beside his right shoulder, the eyes cold",
+   "attack": "a step to the right, the coral shield held to his chest, the mace swung down past its rim at full reach, the teeth bared",
+   "corpse": "slumped dead on his knees in a heap, folded forward over the coral shield, the tail limp, the eyes blank, the mace beside his open hand",
+   "castWindup": "feet planted apart, the coral shield held close, the mace pressed to the kraken's eye on his breastplate, the head bowed",
+   "cast": "a firm step to the right, the coral shield thrust forward at full reach on his left arm, his weight behind it, the mace low"
+  }
+ },
+ {
+  "name": "The Dragon Turtle",
+  "rank": "boss",
+  "archetype": "Paladin",
+  "held": [],
+  "poses": {
+   "idle": "standing high on four thick scaled legs gathered close, the domed shell up, the long neck raised, the head lowered behind the shell's rim, the gold eyes on the right",
+   "hurt": "rocked back on its hind legs, the forelegs lifted, the neck drawn in, a coral spike knocked off the shell",
+   "cry": "raised up on its thick hind legs, the forelegs braced, the long neck stretched up, the beak open in a deep roar toward the right",
+   "kneel": "sunk low on its folded legs, the shell resting on the ground, the head drawn half inside, the eyes on the right",
+   "windup": "braced on its thick legs, the long neck drawn back in an S, the hooked beak open",
+   "attack": "braced on its thick legs, the long neck shot forward to the right at full reach, the hooked beak snapping",
+   "corpse": "collapsed dead flat on its belly in a low heap, the legs splayed limp, the neck sagged down before it, the head on the ground, the eyes blank",
+   "castWindup": "braced low on its legs, the head and neck drawn into the shell, the spiked shell tipped toward the right",
+   "cast": "a slow shove to the right on its thick legs, the spiked coral shell driven forward at full reach like a shield, the head tucked behind"
+  },
+  "splash": {
+   "expression": "a majestic, unshakable calm on the viewer, the narrow gold eyes level under the swept-back horns",
+   "pose": "standing broad on four thick scaled legs, the coral-spiked shell with its temple ruins towering behind the head, the long neck lowered toward the viewer, the beak half open"
+  }
+ },
+ {
+  "name": "Crab-keeper sharkman",
+  "rank": "normal",
+  "archetype": "Animal Master",
+  "held": [
+   "hook",
+   "crab"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the iron hook held low in his right hand, the chain in his left, the spiny crab at his feet facing right, a sullen glare",
+   "hurt": "rocked back on his left foot, the chain harness snapped, the breeches torn at the knee, the hook swung wide, the crab scuttling at his feet",
+   "cry": "feet planted wide, the hook raised in his right fist to head height, the crab rearing on its chain at his feet, its claws open toward the right",
+   "kneel": "down on his right knee, leaning on the hook planted beside him, the crab crouched close against his side, glaring right",
+   "windup": "feet apart, the hook drawn back upright beside his right shoulder, the chain slipped in his left hand, the crab crouched at his feet",
+   "attack": "a step to the right, the hook pointed at the enemy, the crab scuttling right at full reach off its chain, the claws snapping",
+   "corpse": "slumped dead on his side, the tail limp, the eyes blank, the hook fallen beside him, the crab lying still on its back at his feet",
+   "castWindup": "feet apart, the hook upright, the left hand hauling the crab close on its chain, the crab's claws raised at his knee",
+   "cast": "a lunge to the right, the hook swept forward at full reach, catching, the crab beside his knee with its claws open toward the enemy"
+  }
+ },
+ {
+  "name": "The Kraken's Bride",
+  "rank": "boss",
+  "archetype": "Animal Master",
+  "held": [
+   "goad",
+   "kraken spawn"
+  ],
+  "poses": {
+   "idle": "feet apart, the goad held upright in her right hand, the kraken spawn coiled close round her feet, its mantle at her hip, a triumphant glare right",
+   "hurt": "stepping back on her left foot, the gold arm rings snapped, a fin torn, the goad tilted, the kraken spawn's tentacles thrashing round her feet, wincing",
+   "cry": "feet planted apart, the goad raised upright in her right fist, the kraken spawn rising at her side, its tentacles lifted toward the right",
+   "kneel": "down on her right knee, leaning on the goad planted upright, the kraken spawn wrapped close round her, its eyes on the right",
+   "windup": "feet apart, the goad drawn back upright beside her right shoulder, the kraken spawn's tentacles uncoiling from her feet, gathering",
+   "attack": "a step to the right, the goad pointed at the enemy, the kraken spawn lunging right at full reach beside her, its tentacles lashing",
+   "corpse": "crumpled dead on her side, the braided hair spread, the eyes blank, the goad fallen, the kraken spawn slumped limp round her feet",
+   "castWindup": "feet apart, the goad upright, the left hand laid on the mantle of the kraken spawn at her hip, the eyes narrowed",
+   "cast": "feet apart, the goad swept forward to the right at full reach, the kraken spawn rearing beside her, every tentacle reaching toward the enemy"
+  },
+  "splash": {
+   "expression": "a triumphant, commanding glare at the viewer, the narrow gold eyes shining, the chin lifted",
+   "pose": "standing amid the coiling kraken spawn, its tentacles curling round her legs and reaching toward the viewer, the goad held out at the viewer, the braided hair swept back"
+  }
+ }
+]

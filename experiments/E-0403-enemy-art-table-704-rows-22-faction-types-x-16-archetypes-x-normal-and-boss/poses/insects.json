@@ -1,0 +1,640 @@
+[
+ {
+  "name": "Shieldback beetle",
+  "rank": "normal",
+  "archetype": "Guardian",
+  "held": [],
+  "poses": {
+   "idle": "braced low on six thick legs dug into the ground, the domed carapace high, the flared shield-plate turned to the right, the amber eyes peering under it",
+   "hurt": "rocked back on its hind legs, the front legs lifted, the shield-plate tipped up, a crack across the shell, the mandibles gaping",
+   "cry": "reared up on its four hind legs, the front legs raised, the shield-plate tipped up, the serrated mandibles clacking open toward the right",
+   "kneel": "sagged low on its six legs, the belly on the ground, the shield-plate tilted, the legs splayed, the eyes still fixed right",
+   "windup": "reared back on its hind legs, the front of the body lifted, the shield-plate raised before it, the legs bunched under, ready to drop",
+   "attack": "slammed forward to the right off its hind legs, the flared shield-plate driven down and forward at full reach, the front legs stamping",
+   "corpse": "flipped dead on its back in a low heap, the six legs curled up limp, the shield-plate in the dirt, the eyes blank",
+   "castWindup": "braced low on all six legs dug deep, the shield-plate lowered to the ground before it, the shell edge set, unmoving",
+   "cast": "a shoving crawl to the right on six legs, the flared shield-plate pushed forward along the ground at full reach, the legs digging"
+  }
+ },
+ {
+  "name": "The Door of the Mound",
+  "rank": "boss",
+  "archetype": "Guardian",
+  "held": [],
+  "poses": {
+   "idle": "standing on six thick legs, the heavy abdomen low behind, the plug-shaped armoured head lowered toward the right, the crossed mandibles closed",
+   "hurt": "rocked back on its hind legs, the armoured head tossed up, a chip knocked off the head plate, the mandibles opening, the legs scrabbling",
+   "cry": "reared up on its four hind legs, the front legs lifted, the plug-shaped head thrown up, the crossed scythe mandibles spread wide toward the right",
+   "kneel": "sagged low on its six legs, the abdomen dragging, the armoured head resting on the ground, the mandibles half open, turned right",
+   "windup": "reared up on its four hind legs, the front legs lifted, the plug-shaped head raised before it, the scythe mandibles crossed",
+   "attack": "slamming down to the right off its hind legs, the plug-shaped head brought down at full reach, the crossed scythe mandibles cutting down",
+   "corpse": "collapsed dead on its side, the six legs curled limp, the armoured head lolled on the ground, the mandibles slack, the sensing pits dark",
+   "castWindup": "braced on six legs, the plug-shaped head lowered flat before it like a ram, the mandibles crossed, the abdomen raised behind",
+   "cast": "a ramming charge to the right on six legs, the plug-shaped head driven forward at full reach like a battering ram, the mandibles crossed"
+  },
+  "splash": {
+   "expression": "a blind, implacable menace aimed at the viewer, the scythe mandibles crossed, the pale sensing pits turned on the viewer",
+   "pose": "advancing on six thick legs, the plug-shaped armoured head lowered and filling the panel toward the viewer, the crossed scythe mandibles opened wide"
+  }
+ },
+ {
+  "name": "Infested beetle-brute",
+  "rank": "normal",
+  "archetype": "Heavyweight",
+  "held": [
+   "maul"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the maul held upright in his right hand beside him, its head at shoulder height, the left fist at his belt, a hollow glare right",
+   "hurt": "staggering back on his left foot, a chitin plate cracked at his collarbone, the trousers torn at the knee, the maul dropped low, the left arm raised",
+   "cry": "feet planted wide, the maul held upright in his right fist, the left fist pounding his chest, the jaw gaping in a hollow roar toward the right",
+   "kneel": "down on his right knee, the left foot planted, leaning on the maul planted upright beside him, the black eyes empty, glaring right",
+   "windup": "feet planted wide, the maul drawn back across his chest in both hands, its head beside his left shoulder, the body coiled, the face blank",
+   "attack": "a heavy step to the right, the maul brought down in both hands at full reach, its iron head crashing down at the end of the swing",
+   "corpse": "crumpled dead on his side in a narrow heap, the knees drawn up, the arms limp, the black eyes blank, the maul fallen beside his open hand",
+   "castWindup": "feet planted wide, the maul held upright before his chest in both hands, its head at chin height, about to slam it down",
+   "cast": "crouched low with knees bent, the maul slammed head-first into the ground before him to the right at arm's length, both hands on the haft"
+  }
+ },
+ {
+  "name": "The Antlered Titan",
+  "rank": "boss",
+  "archetype": "Heavyweight",
+  "held": [],
+  "poses": {
+   "idle": "reared up on its hind legs, the four forelegs raised before its thorax, the antler mandibles half open at head height, facing right",
+   "hurt": "rocked back on its hind legs, the forelegs flailing, the antler mandibles flung apart, the broken lance shaft jolted in its shell",
+   "cry": "reared tall on its hind legs, the four forelegs spread, the antler mandibles flung wide open toward the right, the shell gleaming",
+   "kneel": "sunk onto its middle legs, the hind legs folded, the antler mandibles lowered to the ground, the forelegs braced, turned right",
+   "windup": "reared up on its hind legs, the head tipped back, the antler mandibles opened wide, the four forelegs drawn in",
+   "attack": "crashing forward to the right off its hind legs, the antler mandibles slammed shut at full reach, crushing, the forelegs reaching",
+   "corpse": "collapsed dead in a heap where it stood, the legs folded under it, the antler mandibles sagged open on the ground, the eyes blank",
+   "castWindup": "reared on its hind legs, the antler mandibles lowered and scooping forward near the ground, the forelegs braced, about to lift",
+   "cast": "on its hind legs, the antler mandibles flung up and forward to the right at full reach in a tossing heave, the forelegs spread"
+  },
+  "splash": {
+   "expression": "a rearing, terrifying threat at the viewer, the man-long mandibles flung open, the small glossy eyes fixed",
+   "pose": "reared to its full height on its hind legs, the four forelegs spread, the branching mandibles flung wide open above the viewer, the broad head tilted down"
+  }
+ },
+ {
+  "name": "Reaper mantis",
+  "rank": "normal",
+  "archetype": "Rogue",
+  "held": [],
+  "poses": {
+   "idle": "standing upright on its four thin legs, the long body swaying, the two foreleg blades folded before its chest, the triangular head turned right",
+   "hurt": "rocked back on its thin legs, the foreleg blades flung apart, the wings half lifted, the head jerked aside",
+   "cry": "risen tall on its thin legs, the foreleg blades spread wide at head height, the wings half flared, the mandibles open toward the right",
+   "kneel": "sunk low on its bent legs, the long body bowed, the foreleg blades braced on the ground, the head turned right",
+   "windup": "upright on its thin legs, both foreleg blades raised beside its head, folded and cocked, the head tilted, still",
+   "attack": "lunging right on its thin legs, both foreleg blades scything forward at full reach one after the other, the mandibles open",
+   "corpse": "crumpled dead in a narrow heap of green limbs, the thin legs folded, the blades limp across the body, the head twisted, the eyes blank",
+   "castWindup": "crouched low on its thin legs, the long body leaned back, the foreleg blades folded tight to its chest, the head turned right, still as a reed",
+   "cast": "springing right off its thin legs, the long body stretched, both foreleg blades snapped out at full reach to seize, the mandibles wide"
+  }
+ },
+ {
+  "name": "The Orchid Empress",
+  "rank": "boss",
+  "archetype": "Rogue",
+  "held": [],
+  "poses": {
+   "idle": "standing tall on petal-lobed legs, the slender thorax upright, the scythe blades raised before her like a dancer's arms, the violet eyes on the right",
+   "hurt": "rocked back on her petal-lobed legs, the scythe blades flung apart, a petal lobe torn, the head jerked aside",
+   "cry": "risen tall on her petal-lobed legs, the scythe blades spread wide at head height, the petal crown raised, the mandibles open toward the right",
+   "kneel": "sunk low on folded petal-lobed legs, the thorax bowed, one scythe blade planted on the ground, the other raised, the violet eyes on the right",
+   "windup": "poised on her petal-lobed legs, the thorax twisted to the left, both scythe blades crossed before her chest, the head tilted",
+   "attack": "a gliding step to the right on her petal-lobed legs, both scythe blades sweeping out in a cross cut at full reach",
+   "corpse": "crumpled dead in a narrow heap of pale petals, the legs folded, the scythe blades limp across her, the violet eyes blank",
+   "castWindup": "turning on her petal-lobed legs, one scythe blade raised beside her head, the other held low, the thorax arched like a dancer's",
+   "cast": "a spinning lunge to the right on her petal-lobed legs, one scythe blade slashing high and the other low, both at full reach"
+  },
+  "splash": {
+   "expression": "a beautiful, merciless poise toward the viewer, the huge violet eyes cold, the fine mandibles parted",
+   "pose": "a dancer's twist on her petal-lobed legs, the slender thorax arched, both scythe blades raised wide like a dancer's arms framing her head, looking down at the viewer"
+  }
+ },
+ {
+  "name": "Ant soldier",
+  "rank": "normal",
+  "archetype": "Balanced Fighter",
+  "held": [],
+  "poses": {
+   "idle": "standing high on six legs gathered under it, the narrow waist arched, the heavy head lifted and turned right, the curved mandibles open",
+   "hurt": "knocked back on its hind legs, the front legs raised, the head jerked aside, the bent feelers flung back",
+   "cry": "reared up on its four hind legs, the front legs lifted, the mandibles flung wide, the feelers swept forward toward the right",
+   "kneel": "sagged low on its six legs, the abdomen on the ground, the head drooping, the mandibles half open, the feelers still pointed right",
+   "windup": "reared back on its hind legs, the heavy head drawn up, the curved mandibles opened wide, the front legs raised",
+   "attack": "lunging right on six legs, the heavy head thrust forward at full reach, the curved mandibles clamping shut",
+   "corpse": "curled dead on its side in a heap, the six legs folded in limp, the feelers drooping, the mandibles slack, the eyes blank",
+   "castWindup": "braced on six legs, the heavy head turned aside to the left, the mandibles open wide, the feelers flat",
+   "cast": "braced on six legs, the heavy head swung across to the right, the open mandibles slashing level at full reach"
+  }
+ },
+ {
+  "name": "The Silk Marshal",
+  "rank": "boss",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "glaive"
+  ],
+  "poses": {
+   "idle": "standing on eight long legs, the glaive held upright in her right hand beside her, its blade above her head, the left hand on her hip, a cold glare right",
+   "hurt": "rocked back on her spider legs, the chitin vambraces cracked, the glaive held out wide, the left arm raised, the teeth gritted",
+   "cry": "risen tall on her eight legs, the glaive held upright in her right fist, the left arm thrust out toward the right, the mouth open in a command",
+   "kneel": "sunk low on her bent spider legs, leaning on the glaive planted upright beside her, the left hand on her flank, glaring right",
+   "windup": "braced on her eight legs, the glaive drawn back across her body in both hands, its curved blade beside her left shoulder",
+   "attack": "a scuttling lunge to the right on her eight legs, the glaive swept level in both hands at full reach, past the end of its swing",
+   "corpse": "collapsed dead with her spider legs curled under her, the woman's body slumped forward over them, the eyes blank, the glaive fallen beside her",
+   "castWindup": "braced on her eight legs, the front pair raised, the glaive held level at her hip in both hands, the point aimed right",
+   "cast": "lunging on her eight legs, the glaive thrust straight out to the right at full reach, the front spider legs raised"
+  },
+  "splash": {
+   "expression": "a cold, commanding glare down at the viewer, the narrow violet eyes hard, the mouth set",
+   "pose": "a scuttling charge across the panel on eight legs, the glaive swept back in both hands, the woman's body twisted toward the viewer, the front spider legs reaching"
+  }
+ },
+ {
+  "name": "Spine-tail scorpion",
+  "rank": "normal",
+  "archetype": "Sniper",
+  "held": [],
+  "poses": {
+   "idle": "crouched low on eight legs, the heavy pincers held low before it, the long tail arched over its back, the barbed spine aimed right",
+   "hurt": "rocked back on its legs, the pincers flung apart, the tail jerked aside, a plate cracked on its back",
+   "cry": "risen tall on its eight legs, the pincers spread wide and snapping, the tail arched tall, the barbed spine pointed right",
+   "kneel": "sagged low on its legs, the belly on the ground, the pincers resting before it, the tail drooping, still aimed right",
+   "windup": "crouched low on its eight legs, the tail drawn far over and curled tight above its body, the barbed spine cocked, the pincers tucked",
+   "attack": "braced on its eight legs, the tail whipped forward over its head, the barbed spine just leaving the stinger toward the right",
+   "corpse": "flipped dead on its back in a heap, the eight legs curled limp, the tail uncurled flat beside it, the pincers open, the eyes blank",
+   "castWindup": "dug low on its eight legs, the body pressed flat, the tail arched tall and tipped back, the barbed spine aimed upward",
+   "cast": "braced on its eight legs, the tail snapped up to the upper right, the barbed spine just leaving the stinger in a high arc"
+  }
+ },
+ {
+  "name": "The Spitting Widow",
+  "rank": "boss",
+  "archetype": "Sniper",
+  "held": [],
+  "poses": {
+   "idle": "standing on long banded legs drawn in close under it, the domed head-shell high, the short fangs held forward, the two big eyes on the right",
+   "hurt": "rocked back on its banded legs, the front legs raised, the domed head jerked aside, the fangs splayed",
+   "cry": "reared up on its hind legs, the front banded legs raised and spread, the fangs open wide toward the right",
+   "kneel": "sagged low on its folded banded legs, the abdomen on the ground, the fangs lowered, the big eyes still fixed right",
+   "windup": "reared back on its banded legs, the domed head tipped up, the fangs pulled in, the body swelling",
+   "attack": "braced on its long banded legs, the domed head thrust forward to the right, the fangs levelled and wide open as it spits",
+   "corpse": "curled dead on its back in a heap, the banded legs folded up limp over its body, the fangs slack, the eyes blank",
+   "castWindup": "crouched on its banded legs, the domed head turned aside to the left, the fangs pulled in tight, the body tensed",
+   "cast": "braced on its banded legs, the domed head swept across to the right, the fangs open wide, spitting in one long sweep"
+  },
+  "splash": {
+   "expression": "a dead-still, patient aim at the viewer, the two large glossy eyes fixed, the curved fangs levelled",
+   "pose": "crouched low on long banded legs spread wide, the domed head tipped down toward the viewer, the curved fangs levelled straight at the viewer, ready to spit"
+  }
+ },
+ {
+  "name": "Needle wasp",
+  "rank": "normal",
+  "archetype": "Shooter",
+  "held": [],
+  "poses": {
+   "idle": "hovering a little above the ground, the four amber wings half raised, the long legs hanging, the banded abdomen curled under, the stinger aimed right",
+   "hurt": "knocked back in the air, the wings beating crooked, the legs flailing, the abdomen jerked aside",
+   "cry": "hovering low, the wings half raised, the legs spread, the sharp mandibles open toward the right, the abdomen pumping",
+   "kneel": "dropped to the ground on its bent legs, the wings drooping, the abdomen dragging, the head still turned right",
+   "windup": "hovering low, the wings half raised, the abdomen curled forward under the body, the stinger aimed right between the legs",
+   "attack": "hovering low, the wings half raised, the abdomen thrust forward under it to the right at full reach, a needle just leaving the stinger",
+   "corpse": "fallen dead on its back in a small heap, the legs curled up limp, the wings crumpled, the stinger slack, the eyes blank",
+   "castWindup": "hovering a little higher, the wings half raised, the abdomen pumping, curled tight under the body, the legs drawn up",
+   "cast": "darting low to the right, the wings half raised, the abdomen jabbed forward at full reach, two needles just leaving the stinger"
+  }
+ },
+ {
+  "name": "The Red Hornet",
+  "rank": "boss",
+  "archetype": "Shooter",
+  "held": [],
+  "poses": {
+   "idle": "hovering a little above the ground, the four broad wings half raised, the long legs hanging, the heavy banded abdomen curled under, the stinger aimed right",
+   "hurt": "knocked aside in the air, the wings tilted, the legs flailing, the heavy abdomen swung left, the mandibles gaping",
+   "cry": "hovering low, the wings half raised, the long legs spread wide, the jagged mandibles clashing open toward the right",
+   "kneel": "landed on its long legs, the wings drooping, the heavy abdomen on the ground, the head still turned right, the mandibles open",
+   "windup": "hovering low, the wings half raised, the heavy abdomen swung forward and down, the sword-long stinger pointed right under the body",
+   "attack": "hovering low, the wings half raised, the sword-long stinger thrust forward at full reach toward the right, a barbed needle just leaving it",
+   "corpse": "fallen dead on its side in a heap, the long legs curled limp, the wings crumpled, the heavy abdomen slack, the eyes blank",
+   "castWindup": "hovering low, the wings half raised, the long legs gripping forward, the abdomen curled, the head lowered, about to dive",
+   "cast": "diving low to the right, the wings half raised, the legs reaching, the jagged mandibles open wide at full reach, the stinger stabbing under it"
+  },
+  "splash": {
+   "expression": "a terrifying, droning fury at the viewer, the huge dark eyes fixed, the jagged mandibles open",
+   "pose": "diving at the viewer, the four broad wings spread wide, the long legs reaching forward, the heavy abdomen curled under so the sword-long stinger points at the viewer"
+  }
+ },
+ {
+  "name": "Net-weaver spider",
+  "rank": "normal",
+  "archetype": "Thrower",
+  "held": [
+   "net"
+  ],
+  "poses": {
+   "idle": "standing on its long hind legs, the two front legs held up and stretched apart before it, the square of sticky net spread between them, the eyes on the right",
+   "hurt": "rocked back on its long legs, the net crumpled between the front legs, the body jerked aside, the fangs splayed",
+   "cry": "reared tall on its hind legs, the front legs raised to head height with the net stretched wide between them, the fangs open toward the right",
+   "kneel": "sagged low on its folded legs, the body on the ground, the net drooping from the front legs, the eyes still on the right",
+   "windup": "reared up on its hind legs, the front legs drawn up beside its head, the net stretched between them, about to cast",
+   "attack": "lunging right on its long legs, the front legs thrown forward at full reach, the net just leaving them, spread wide",
+   "corpse": "curled dead in a heap, the long legs folded up limp over the body, the net tangled round them, the eyes blank",
+   "castWindup": "crouched on its long legs, the front legs bundling the net into a ball, the body drawn in, the fangs open",
+   "cast": "springing to the right on its long legs, the front legs flung forward, the balled net just leaving them toward the enemy"
+  }
+ },
+ {
+  "name": "The Trapdoor Tyrant",
+  "rank": "boss",
+  "archetype": "Thrower",
+  "held": [
+   "stone lid"
+  ],
+  "poses": {
+   "idle": "reared up on its short powerful legs, the stone lid held upright before it in the front legs, its edge at head height, the eyes glinting over it",
+   "hurt": "rocked back on its hind legs, the stone lid tipped aside, the massive fangs splayed, the legs scrabbling",
+   "cry": "reared up on its hind legs, the stone lid held up beside it at head height, the massive fangs spread wide toward the right",
+   "kneel": "sagged low on its folded legs, the stone lid propped upright before it, the fangs lowered, the eyes glinting right",
+   "windup": "reared up on its hind legs, the stone lid heaved to head height in its front legs, the body twisted left, ready to hurl",
+   "attack": "a lunge to the right on its short legs, the front legs flung forward at full reach, the stone lid just leaving them",
+   "corpse": "flipped dead on its back in a heap, the short legs curled up limp, the stone lid fallen across it, the fangs slack, the eyes blank",
+   "castWindup": "crouched on its short legs, the stone lid held flat before it like a shield, the fangs showing over its edge",
+   "cast": "a ramming lunge to the right on its short legs, the stone lid shoved forward at full reach like a shield, the fangs bared behind it"
+  },
+  "splash": {
+   "expression": "a terrifying lunge at the viewer, the tight cluster of eyes glinting, the two massive fangs bared",
+   "pose": "lunging out of a crouch toward the viewer on short powerful legs, the stone lid held up before it like a shield, the massive fangs bared under its edge"
+  }
+ },
+ {
+  "name": "Bombardier beetle",
+  "rank": "normal",
+  "archetype": "Alchemist",
+  "held": [],
+  "poses": {
+   "idle": "standing on stubby legs, the round shell high, the abdomen tip tipped up and aimed forward over its back, the amber head lowered, a spiteful glare right",
+   "hurt": "knocked back on its stubby legs, the shell tipped, the abdomen tucked under, the head jerked aside, hissing",
+   "cry": "risen on its stubby hind legs, the front legs waving, the short mandibles open in a hiss toward the right, the abdomen raised",
+   "kneel": "sagged on its stubby legs, the shell low on the ground, the abdomen drooping, the head still turned right",
+   "windup": "braced on its stubby legs, the abdomen swung up and over its back, the tip pointed forward, the shell shivering",
+   "attack": "braced on its stubby legs, the abdomen tip curled over its back and thrust toward the right at full reach, the body jolted by the shot",
+   "corpse": "flipped dead on its back, the stubby legs curled up limp, the abdomen slack, the eyes blank",
+   "castWindup": "squatting on its stubby legs, the abdomen tucked forward under the body, the tip aimed down between the legs, the head low",
+   "cast": "hopping on its stubby legs, the abdomen tip swung up to the upper right, the body jolted back by the shot, the head turned right"
+  }
+ },
+ {
+  "name": "The Brood-Bearer",
+  "rank": "boss",
+  "archetype": "Alchemist",
+  "held": [
+   "flask"
+  ],
+  "poses": {
+   "idle": "feet apart, a flask of grubs raised in her right hand at chest height, the left hand on her belt of flasks, the dragonfly wings folded, an empty cold smile",
+   "hurt": "stepping back on her left foot, the silk skirt torn below the knee, a dragonfly wing torn, the flask clutched to her chest, wincing",
+   "cry": "feet apart, the flask raised in her right fist to head height, the dragonfly wings half lifted, the left arm thrown out, a cold shriek toward the right",
+   "kneel": "down on her right knee, the flask held on her thigh, the wings drooping, the left hand on the belt of flasks, the emerald eyes on the right",
+   "windup": "feet apart, the left foot forward, the flask drawn back beside her ear in her right hand, the left arm pointing right, the wings folded",
+   "attack": "a step to the right, the right arm thrown forward at full reach, the hand just opened as the flask leaves it, the wings flicked open",
+   "corpse": "crumpled dead on her side in a narrow heap, the knees drawn up, the wings crumpled over her, the eyes blank, a flask rolled from her open hand",
+   "castWindup": "feet apart, the wings half raised, a flask uncorked under her chin in both hands, the glossy eyes empty",
+   "cast": "feet planted apart, both arms flung forward to the right at full reach, two flasks just leaving the hands together, the wings spread"
+  },
+  "splash": {
+   "expression": "an empty, serene smile at the viewer, cold and wrong, the glossy emerald eyes unblinking",
+   "pose": "rising on a half-lifted stride with the dragonfly wings spread behind her, the flask of grubs held out toward the viewer on her palm, the other hand on her belt"
+  }
+ },
+ {
+  "name": "Moth-winged seer",
+  "rank": "normal",
+  "archetype": "Hexer",
+  "held": [
+   "reed staff"
+  ],
+  "poses": {
+   "idle": "feet together, the reed staff held upright in his right hand beside him, the cocoon above his head, the moth wings folded, swaying in a blank trance",
+   "hurt": "stepping back on his left foot, the robe torn open on the chest, a moth wing torn, the reed staff tilted, the black eyes squeezed shut",
+   "cry": "feet apart, the reed staff raised upright in his right fist, the moth wings half spread, the left hand thrown out, a droning chant toward the right",
+   "kneel": "down on his right knee, leaning on the reed staff planted upright, the moth wings drooping to the ground, the black eyes fixed right",
+   "windup": "feet apart, the reed staff drawn in upright close to his body, the moth wings half raised and quivering, the antennae lowered",
+   "attack": "a step to the right, the reed staff jabbed straight out at full reach in his right hand, the cocoon end driving at the enemy, the moth wings flicked open",
+   "corpse": "crumpled dead on his side in a narrow heap, the knees drawn up, the moth wings crumpled over him, the black eyes blank, the reed staff beside him",
+   "castWindup": "feet apart, the reed staff upright before him in both hands, the moth wings raised up close behind his head, the eyes rolled up",
+   "cast": "feet apart, the moth wings spread and beating forward toward the right, the reed staff held upright, the left palm open toward the enemy"
+  }
+ },
+ {
+  "name": "The Death's-Head",
+  "rank": "boss",
+  "archetype": "Hexer",
+  "held": [],
+  "poses": {
+   "idle": "hovering a little above the ground, the vast wings half raised close behind it, the furred thorax upright, the legs hanging, the dark eyes on the right",
+   "hurt": "knocked back in the air, the vast wings bent and crooked, scales knocked loose, the legs flailing",
+   "cry": "hovering low, the vast wings half raised to show the eyespots, the antennae swept up, the legs spread toward the right",
+   "kneel": "sunk onto the ground on its folded legs, the vast wings drooping round it, the antennae limp, the dark eyes still on the right",
+   "windup": "hovering low, the vast wings drawn up and pressed together over its back, the legs drawn in",
+   "attack": "surging low to the right, the vast wings swept forward in one buffeting beat, the legs reaching at full reach",
+   "corpse": "fallen dead on the ground in a heap, the vast wings crumpled over its body, the antennae limp, the legs curled, the eyes blank",
+   "castWindup": "hovering low, the vast wings closed upright over its back, the skull marking turned toward the right, the legs drawn up",
+   "cast": "hovering low, the vast wings flung open toward the right, the eyespots and skull marking shown full, the legs spread"
+  },
+  "splash": {
+   "expression": "an eerie, looming menace over the viewer, the great dark eyes glossy, the antennae swept back",
+   "pose": "hovering over the viewer, the vast dark wings spread wide across the panel with their pale eyespots, the skull marking on the thorax turned to the viewer, the legs reaching down"
+  }
+ },
+ {
+  "name": "Shrieking cicada",
+  "rank": "normal",
+  "archetype": "Area Damage Wizard",
+  "held": [],
+  "poses": {
+   "idle": "standing upright on its six short legs, the thick body tall, the veined wings folded like a roof, the drum plates on its sides, the red eyes on the right",
+   "hurt": "rocked back on its short legs, the wings flung apart, the body twisted aside, a drum plate dented",
+   "cry": "upright on its short legs, the front legs raised, the wings lifted, the blunt head thrust toward the right in a rasping cry",
+   "kneel": "sagged low on its folded legs, the wings drooping, the drum plates slack, the blunt head still turned right",
+   "windup": "upright on its short legs, the body rocked back, the front legs drawn up before it, the wings lifted",
+   "attack": "lunging right on its short legs, the blunt head butting forward at full reach, the front legs grabbing, the wings flicked open",
+   "corpse": "toppled dead on its back, the six legs curled up limp, the wings crumpled, the drum plates still, the eyes blank",
+   "castWindup": "braced upright on its short legs, the body hunched, the drum plates swelling out on its sides, the wings clamped tight",
+   "cast": "braced upright on its short legs, the body turned toward the right, the drum plates flexed out, shuddering, the wings lifted, shrieking"
+  }
+ },
+ {
+  "name": "The Locust King",
+  "rank": "boss",
+  "archetype": "Area Damage Wizard",
+  "held": [],
+  "poses": {
+   "idle": "reared up on its great hind legs, the long wings folded along its back, the armoured thorax upright, the forelegs raised, the amber eyes on the right",
+   "hurt": "rocked back on its hind legs, the wings half opened, the forelegs flailing, the head jerked aside, the mandibles gaping",
+   "cry": "reared tall on its hind legs, the wings half raised, the feelers swept back like a crown, the black mandibles wide toward the right",
+   "kneel": "sunk onto its folded hind legs, the wings drooping, the forelegs braced on the ground, the head low and turned right",
+   "windup": "reared on its great hind legs, the spined forelegs drawn up before its thorax, the black mandibles open",
+   "attack": "reared on its great hind legs, the spined forelegs raking down and forward to the right at full reach, the black mandibles snapping",
+   "corpse": "collapsed dead in a heap where it stood, the great hind legs folded under, the wings crumpled, the feelers bent, the eyes blank",
+   "castWindup": "reared up on its hind legs, the long wings raised half open, the head tipped back, the forelegs drawn in",
+   "cast": "reared on its hind legs, the long wings beating forward toward the right, the body leaned in, the mandibles wide in a ravenous roar"
+  },
+  "splash": {
+   "expression": "a terrifying, ravenous roar at the viewer, the huge amber eyes wide, the black mandibles spread",
+   "pose": "leaping toward the viewer off its great hind legs, the long brown wings spread wide behind, the forelegs reaching out, the swept feelers like a crown"
+  }
+ },
+ {
+  "name": "Jewel jumper",
+  "rank": "normal",
+  "archetype": "Single Target Wizard",
+  "held": [],
+  "poses": {
+   "idle": "crouched on its short powerful legs, the fuzzy body round and low, the two huge front eyes on the right under the scowling white fringe",
+   "hurt": "knocked back on its short legs, the front legs raised, the fuzz bristling, the body jerked aside, the green fangs splayed",
+   "cry": "reared up on its short hind legs, the front legs raised and waved wide, the emerald fangs open toward the right, scowling",
+   "kneel": "sagged flat on its folded legs, the fuzzy body on the ground, the fringe drooping, the huge eyes still on the right",
+   "windup": "crouched low on its short legs, the body gathered back, the front legs raised, about to leap",
+   "attack": "leaping right off its short legs, the front legs thrown forward at full reach, the emerald fangs out",
+   "corpse": "curled dead on its back in a small fuzzy heap, the short legs folded up limp, the huge eyes blank",
+   "castWindup": "crouched on its short legs, the body still, the square head tilted, the huge eyes locked forward under the fringe",
+   "cast": "braced on its short legs, the square head thrust forward to the right, the huge eyes staring wide at the enemy, the front legs raised"
+  }
+ },
+ {
+  "name": "The Silk Seer",
+  "rank": "boss",
+  "archetype": "Single Target Wizard",
+  "held": [
+   "orb"
+  ],
+  "poses": {
+   "idle": "standing on eight violet-banded legs, the orb in its silk cradle held at her chest in her right hand, the left hand at her side, a cold stare right",
+   "hurt": "rocked back on her spider legs, the long sleeves torn, the orb clutched to her chest, the left arm raised, a snarl of anger",
+   "cry": "risen tall on her eight legs, the orb raised in her right hand at head height, the left hand thrown out toward the right, the mouth open in a curse",
+   "kneel": "sunk low on her bent spider legs, the orb held in her lap in both hands, the silver hair falling forward, glaring right",
+   "windup": "standing on her eight legs, the orb drawn in close to her chest in both hands, silk threads from her fingertips, the eyes narrowed",
+   "attack": "a scuttling step to the right on her eight legs, the orb thrust forward at full reach in her right hand, toward the enemy",
+   "corpse": "collapsed dead, the spider legs curled under her, the woman's body slumped across them, the silver hair spread, the eyes blank, the orb rolled beside her",
+   "castWindup": "standing on her eight legs, the orb at her hip in her left hand, the right hand raised beside her face, palm out, threads between the fingers",
+   "cast": "standing on her eight legs, the orb at her hip, the right arm thrust out at full reach to the right, the fingers spread, pulling a thread"
+  },
+  "splash": {
+   "expression": "an imperious, cold stare down at the viewer, the violet eyes narrowed, the dark violet lips set",
+   "pose": "poised still on eight folded legs, the woman's body leaning toward the viewer, the orb held out in its silk cradle, threads strung between the fingers of her left hand"
+  }
+ },
+ {
+  "name": "Arachne venom-blade",
+  "rank": "normal",
+  "archetype": "Frontline Mage",
+  "held": [
+   "chitin sword"
+  ],
+  "poses": {
+   "idle": "standing on eight striped legs, the chitin sword held upright before her in both hands, the blade beside her face, a vicious glare right",
+   "hurt": "rocked back on her spider legs, the silk wrap torn, the chitin sword swept low in her right hand, the left arm raised, snarling",
+   "cry": "risen on her eight legs, the chitin sword raised upright in her right fist to head height, the front legs lifted, a vicious snarl toward the right",
+   "kneel": "sunk low on her bent spider legs, the chitin sword planted point-down beside her, both hands on the hilt, glaring right",
+   "windup": "braced on her eight legs, the chitin sword drawn back upright beside her right shoulder in both hands, the body turned",
+   "attack": "a scuttling lunge to the right on her eight legs, the chitin sword slashed down in a diagonal at full reach, past the end of its swing",
+   "corpse": "collapsed dead, the striped spider legs curled under her, the woman's body slumped over them, the eyes blank, the chitin sword fallen beside her",
+   "castWindup": "braced on her eight legs, the chitin sword held low across her body in both hands, its point by her left side, the eyes narrowed right",
+   "cast": "braced on her eight legs, the chitin sword swept up from low to high at full reach to the right in a rising cut, the front legs raised"
+  }
+ },
+ {
+  "name": "The Emperor Scorpion",
+  "rank": "boss",
+  "archetype": "Frontline Mage",
+  "held": [],
+  "poses": {
+   "idle": "crouched on eight legs, the two enormous pincers held up close before its head, open, the thick tail arched tall over its back, the eyes on the right",
+   "hurt": "rocked back on its legs, the pincers flung apart, the tail jerked aside, a plate cracked, the dented crown swinging",
+   "cry": "risen tall on its eight legs, the enormous pincers spread wide and clacking, the tail arched tall, menacing the right",
+   "kneel": "sagged low on its legs, the belly on the ground, the pincers resting on the ground before it, the tail drooping, still facing right",
+   "windup": "crouched on its eight legs, the right pincer drawn in across its body, open, the tail cocked over its back",
+   "attack": "lunging to the right on its eight legs, the right pincer thrust out at full reach and snapping shut, the tail arched",
+   "corpse": "flipped dead on its back, the eight legs curled limp, the pincers open on the ground, the tail flat, the eyes blank",
+   "castWindup": "braced on its eight legs, both pincers drawn in close before its head, the claws open wide, the tail arched",
+   "cast": "braced on its eight legs, both pincers thrust forward together to the right at full reach, crushing shut, the tail bent over"
+  },
+  "splash": {
+   "expression": "a terrifying, pincers-wide advance on the viewer, the glinting black eyes fixed, the heavy mouthparts working",
+   "pose": "advancing on eight legs, both enormous pincers spread wide open toward the viewer, the thick tail arched high over its back, the stinger poised above its head"
+  }
+ },
+ {
+  "name": "Hive-priest",
+  "rank": "normal",
+  "archetype": "Support Mage",
+  "held": [
+   "bell staff"
+  ],
+  "poses": {
+   "idle": "feet apart, the bell staff held upright in his right hand beside him, the hive bell above his head, the left hand at his chest, a fervent empty stare right",
+   "hurt": "stepping back on his left foot, the tunic torn open on the chest, the bell staff tilted, the left arm raised, the amber eyes squeezed shut",
+   "cry": "feet planted apart, the bell staff raised upright in his right fist, the left arm thrown out toward the right, the mouth open in a droning call",
+   "kneel": "down on his right knee, leaning on the bell staff planted upright beside him, the left hand at his chest, the antennae drooping, eyes on the right",
+   "windup": "feet apart, the bell staff drawn back upright beside his right shoulder in both hands, the antennae flat",
+   "attack": "a step to the right, the bell staff swung down and forward at full reach, the hive bell striking at its end",
+   "corpse": "slumped dead on his knees in a narrow heap, folded forward, the arms limp, the eyes blank, the bell staff fallen across his legs",
+   "castWindup": "feet apart, the bell staff held upright before him in both hands, the head bowed, the antennae raised",
+   "cast": "feet apart, the bell staff shaken upright to the right at full reach, the bell swinging, the antennae quivering"
+  }
+ },
+ {
+  "name": "The Mound Queen",
+  "rank": "boss",
+  "archetype": "Support Mage",
+  "held": [],
+  "poses": {
+   "idle": "standing tall on six long slender legs, the narrow waist arched, the clear wings folded behind her like a mantle, the crowned head high and turned right",
+   "hurt": "rocked back on her slender legs, the wings flung half open, the head jerked aside, the antennae swept back",
+   "cry": "reared up on her four hind legs, the front legs raised, the wings half lifted, the mandibles open toward the right, the antennae up",
+   "kneel": "sunk low on her folded legs, the long abdomen on the ground, the wings drooping, the crowned head still turned right",
+   "windup": "reared on her four hind legs, the two front legs drawn in before her thorax, the crowned head held up",
+   "attack": "risen on her four hind legs, the two slender front legs lashed out to the right at full reach, the crowned head held up",
+   "corpse": "collapsed dead in a narrow heap, the slender legs folded limp, the wings crumpled over her, the crown of chitin on the ground, the eyes blank",
+   "castWindup": "standing still on her slender legs, the crowned head bowed, the antennae drawn together before her face, the wings folded",
+   "cast": "standing tall on her slender legs, the head raised, the antennae swept forward toward the right, the wings half lifted behind"
+  },
+  "splash": {
+   "expression": "a regal, cold stillness above the viewer, the large dark eyes fixed, the crown of chitin raised",
+   "pose": "standing tall and still on six slender legs, the long iridescent wings unfolded wide behind her like a royal mantle, the crowned head bowed toward the viewer, the antennae lowered"
+  }
+ },
+ {
+  "name": "Spindle witch",
+  "rank": "normal",
+  "archetype": "Witch",
+  "held": [
+   "spindle",
+   "shears"
+  ],
+  "poses": {
+   "idle": "standing on eight thin legs, the spindle held up in her left hand, the shears in her right at her hip, a slow cruel smile right",
+   "hurt": "rocked back on her spider legs, the sheer sleeves torn, the spindle clutched to her chest, the shears held out wide, hissing",
+   "cry": "risen on her eight legs, the shears raised open in her right hand to head height, the spindle in her left, a cruel laugh toward the right",
+   "kneel": "sunk low on her bent spider legs, the spindle in her lap, the shears in her right hand on the ground, glaring right",
+   "windup": "standing on her eight legs, the spindle in her left hand, the shears drawn back beside her right ear, open, the eyes narrowed",
+   "attack": "a scuttling lunge to the right, the shears stabbed forward at full reach in her right hand, the spindle held back in her left",
+   "corpse": "collapsed dead, the thin spider legs curled under her, the body slumped, the eyes blank, the spindle unwound beside her, the shears fallen open",
+   "castWindup": "standing on her eight legs, the spindle held up before her face, a grey thread drawn out, the shears open on it, a cruel smile",
+   "cast": "standing on her eight legs, the spindle held out to the right at full reach, its thread taut, the shears snipping it in her right hand"
+  }
+ },
+ {
+  "name": "The Widow Below",
+  "rank": "boss",
+  "archetype": "Witch",
+  "held": [],
+  "poses": {
+   "idle": "standing on eight long thin legs drawn in close, the huge round abdomen behind, the front legs raised at head height, the fangs toward the right",
+   "hurt": "rocked back on her thin legs, the front legs flung up, the abdomen swung aside, the fangs splayed",
+   "cry": "reared up on her hind legs, the four front legs raised and spread, the curved fangs wide open toward the right",
+   "kneel": "sagged low on her bent legs, the round abdomen on the ground, the front legs folded, the fangs still turned right",
+   "windup": "reared back on her hind legs, the front legs drawn up close before her head, the curved fangs open",
+   "attack": "lunging right on her long legs, the front legs reaching out at full reach, the curved fangs stabbing down",
+   "corpse": "curled dead on her back in a heap, the eight long legs folded up limp over the body, the hourglass showing, the eyes blank",
+   "castWindup": "crouched on her thin legs, the round abdomen raised behind her, the head lowered, the fangs dripping, still",
+   "cast": "crouched on her thin legs, the head thrust forward to the right, the curved fangs wide open toward the enemy, the front legs spread"
+  },
+  "splash": {
+   "expression": "a terrifying, poised stillness over the viewer, the cluster of dark eyes shining, the curved fangs open",
+   "pose": "rising over the viewer on long jointed legs, the front legs reaching forward on both sides, the blood-red hourglass on the huge abdomen showing, the curved black fangs open"
+  }
+ },
+ {
+  "name": "Infested knight",
+  "rank": "normal",
+  "archetype": "Paladin",
+  "held": [
+   "wing-case shield",
+   "war hammer"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the wing-case shield held upright before him on his left arm, the war hammer low in his right hand, the tail low, a hollow glare right",
+   "hurt": "rocked back on his left foot, the breastplate split open on the chest, the wing-case shield jolted aside, the war hammer held out wide, the snout grimacing",
+   "cry": "feet planted apart, the wing-case shield braced, the war hammer raised in his right fist to head height, the jaws open in a hollow roar",
+   "kneel": "down on his right knee, the wing-case shield planted upright before him, the war hammer on his thigh, the tail curled, glaring right",
+   "windup": "feet planted apart, the wing-case shield held before him, the war hammer drawn back upright beside his right shoulder",
+   "attack": "a step to the right, the wing-case shield held to his chest, the war hammer swung level at full reach in a backhand blow, the tail swung out",
+   "corpse": "slumped dead on his knees in a heap, folded forward over the wing-case shield, the tail limp, the faceted eyes blank, the war hammer at his side",
+   "castWindup": "feet planted apart, the wing-case shield raised close before his chest, the war hammer pressed to the breastplate over the egg, the head bowed",
+   "cast": "a firm step to the right, the wing-case shield thrust forward at full reach on his left arm, his weight behind it, the war hammer low"
+  }
+ },
+ {
+  "name": "The Golden Scarab",
+  "rank": "boss",
+  "archetype": "Paladin",
+  "held": [],
+  "poses": {
+   "idle": "standing on six legs gathered under the domed gold shell, the toothed head plate lowered toward the right, the spiked forelegs planted",
+   "hurt": "rocked back on its hind legs, the spiked forelegs lifted, the domed shell tipped, a coin knocked loose from its seams",
+   "cry": "reared up on its four hind legs, the spiked forelegs raised, the toothed head plate tossed up, the horn pointed toward the right",
+   "kneel": "sunk low on its folded legs, the gold shell resting on the ground, the head plate lowered, the amber eyes on the right",
+   "windup": "braced low on six legs, the toothed head plate lowered to the ground, the forward horn dug in, ready to scoop",
+   "attack": "a charging scoop to the right on six legs, the forward horn and toothed head plate hooked up at full reach, the spiked forelegs striking",
+   "corpse": "flipped dead on its back in a low heap, the six legs curled up limp, the gold shell in the dirt, the eyes blank",
+   "castWindup": "braced on six legs, the domed shell tipped forward like a shield before its head, the legs dug in",
+   "cast": "a slow push to the right on six legs, the domed gold shell driven forward at full reach like a shield, the head plate tucked behind"
+  },
+  "splash": {
+   "expression": "a majestic, unshakable advance on the viewer, the small amber eyes cold under the crowned head shield",
+   "pose": "planted wide on six spiked legs, the mirror-bright domed shell turned three-quarters to the viewer, the crowned head shield lowered, the forward horn aimed at the viewer"
+  }
+ },
+ {
+  "name": "Brood-tender",
+  "rank": "normal",
+  "archetype": "Animal Master",
+  "held": [
+   "tether",
+   "wasp"
+  ],
+  "poses": {
+   "idle": "standing on eight banded legs, the silk tether in her right hand, the hawk-sized wasp hovering on it at her side, the left hand on her hip, glaring right",
+   "hurt": "rocked back on her spider legs, the silk arm wraps torn, the tether jerked in her right hand, the wasp buzzing close at her side, wincing",
+   "cry": "risen on her eight legs, the tether raised in her right fist to head height, the wasp hovering at her fist, the left arm thrown out toward the right",
+   "kneel": "sunk low on her bent spider legs, the tether wound round her right hand, the wasp settled on the ground beside her, glaring right",
+   "windup": "standing on her eight legs, the tether loosened in her right hand, the wasp hovering before her chest, her left hand pointing right",
+   "attack": "a step to the right on her eight legs, the left arm pointing, the wasp darting right at full reach on its long tether, stinger first",
+   "corpse": "collapsed dead, the banded spider legs curled under her, the body slumped, the eyes blank, the tether slack in her hand, the wasp fallen beside her",
+   "castWindup": "standing on her eight legs, the wasp landed on her raised right forearm, the tether looped, her left hand stroking its back",
+   "cast": "standing on her eight legs, the right arm flung out to the right at full reach, the wasp launched from her forearm, the tether paying out"
+  }
+ },
+ {
+  "name": "The Brood Matriarch",
+  "rank": "boss",
+  "archetype": "Animal Master",
+  "held": [
+   "goad",
+   "hunting spider"
+  ],
+  "poses": {
+   "idle": "standing on eight emerald-banded legs, the goad held upright in her right hand, the waist-high hunting spider crouched close at her side, both facing right, a triumphant glare",
+   "hurt": "rocked back on her spider legs, the silk tassels torn, the goad swung wide, the hunting spider rearing beside her, a snarl of anger",
+   "cry": "risen tall on her eight legs, the goad raised upright in her right fist, the hunting spider reared beside her, its front legs up toward the right",
+   "kneel": "sunk low on her bent spider legs, leaning on the goad planted upright, the hunting spider crouched over her side, glaring right",
+   "windup": "standing on her eight legs, the goad drawn back upright beside her right shoulder, the hunting spider crouched low at her side, ready to spring",
+   "attack": "a step to the right on her eight legs, the goad pointed at the enemy, the hunting spider leaping right beside her at full reach, its fangs out",
+   "corpse": "collapsed dead, her spider legs curled under her, the body slumped, the eyes blank, the goad fallen, the hunting spider curled dead against her",
+   "castWindup": "standing on her eight legs, the goad touched to the back of the hunting spider beside her, the spider's legs gathered, her eyes on the right",
+   "cast": "standing on her eight legs, the goad swept forward to the right at full reach, the hunting spider rearing beside her, its front legs spread toward the enemy"
+  },
+  "splash": {
+   "expression": "a triumphant, imperious glare down at the viewer, the heavy-lidded emerald eyes narrowed, the full dark lips curled",
+   "pose": "reared up on her hind spider legs beside the hunting spider, the goad pointed down at the viewer, the giant hunting spider rearing with her, its front legs spread wide"
+  }
+ }
+]

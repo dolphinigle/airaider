@@ -1,0 +1,1252 @@
+[
+ {
+  "slug": "beasts",
+  "index": 0,
+  "name": "Dire badger",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "a dire badger as broad as a cart, low to the ground, a thick grey-black pelt over hide hard as boiled leather, heavy shoulders and short digging forelegs ending in long black claws",
+  "after": "a dire badger as big as a boar, short-bodied and thick-set, its humped back no longer than it stands tall, a thick grey-black pelt over hide hard as boiled leather, heavy shoulders and short digging forelegs ending in long black claws"
+ },
+ {
+  "slug": "beasts",
+  "index": 1,
+  "name": "The Barrow Sow",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "a colossal dire badger standing high on all fours, a pelt gone iron-grey with age, the hide of its back grown into thick ridged plates, a broken spear-wall of old spearheads and shafts set in it like a hedge",
+  "after": "a colossal dire badger standing high on all fours, short-bodied and high at the hump, a pelt gone iron-grey with age, the hide of its back grown into thick ridged plates, a broken spear-wall of old spearheads and shafts set in it like a hedge"
+ },
+ {
+  "slug": "beasts",
+  "index": 3,
+  "name": "The Trap-Breaker",
+  "file": "poses",
+  "field": "poses.castWindup",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Cave bear's two-handed ground slam and its wind-up near word for word; the trap now lashes out on its chain)",
+  "before": "upright on its hind legs, feet planted wide, the bear trap held before its chest, the left forepaw gripping its chain, about to slam it down",
+  "after": "upright on its hind legs, feet planted wide, the chain unwound from its forearm, the bear trap swinging low beside its right leg, the left forepaw gripping the chain"
+ },
+ {
+  "slug": "beasts",
+  "index": 3,
+  "name": "The Trap-Breaker",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Cave bear's two-handed ground slam and its wind-up near word for word; the trap now lashes out on its chain)",
+  "before": "crouched low on its hind legs, the bear trap slammed into the ground before it to the right at arm's length, the left forepaw braced, roaring",
+  "after": "upright on its hind legs, the bear trap flung out to the right at full reach on its unwound chain, snapping shut, the left forepaw hauling the chain"
+ },
+ {
+  "slug": "beasts",
+  "index": 4,
+  "name": "Dire wolf",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Grey Alpha's full-stretch lunge near word for word; a Rogue's quick low slash)",
+  "before": "lunging right at full stretch off its hind legs, the forepaws reaching, the long muzzle thrust forward, the jaws snapping in a quick double bite",
+  "after": "a quick low dart to the right off all four paws, the head twisted sideways, the fangs slashing at full reach in a double bite, the body turning away"
+ },
+ {
+  "slug": "beasts",
+  "index": 4,
+  "name": "Dire wolf",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Black Widow-Cat's pounce off all four paws near word for word)",
+  "before": "springing right off all four paws, the lean body stretched long, both forepaws thrown forward at full reach, the dark claws spread, the jaws open",
+  "after": "a low rush to the right on all four paws, the shoulder dropped, the flank slammed into the enemy's legs at full reach, the jaws open"
+ },
+ {
+  "slug": "beasts",
+  "index": 5,
+  "name": "The Black Widow-Cat",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "a huge black panther, long and low, a flawless glossy black coat with faint rosettes showing in the light, rippling muscle, a lashing tail, heavy shoulders and long curved claws",
+  "after": "a huge black panther, compact and high-shouldered, a flawless glossy black coat with faint rosettes showing in the light, rippling muscle, a lashing tail, heavy shoulders and long curved claws"
+ },
+ {
+  "slug": "beasts",
+  "index": 7,
+  "name": "The Grey Alpha",
+  "file": "table",
+  "field": "body",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon upright at most ~1.3x the figure); the boss keeps grandeur by height",
+  "before": "a dire wolf as big as a horse, a silver-grey coat white at the muzzle and chest, a mane-like ruff, a massively muscled neck and forelegs",
+  "after": "a huge dire wolf, deep-chested and high at the shoulder, a silver-grey coat white at the muzzle and chest, a mane-like ruff, a massively muscled neck and forelegs"
+ },
+ {
+  "slug": "beasts",
+  "index": 13,
+  "name": "The Ice-Breaker",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Bear-man stone-hurler's overarm throw, 'the paws just opened as the ice slab leaves them')",
+  "before": "a huge stride to the right, the body thrown forward, both arms at full reach, the paws just opened as the ice slab leaves them",
+  "after": "a huge stride to the right, the ice slab shoved out from his chest in both paws at full reach, its far edge tipping away toward the enemy"
+ },
+ {
+  "slug": "beasts",
+  "index": 14,
+  "name": "Catkin musk-pot trapper",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
+  "before": "a hide breast wrap, a short fur-trimmed hide skirt, a crossed belt of clay pots, wrapped calves, bare feet",
+  "after": "a hide breast wrap, a short fur-trimmed hide skirt over fitted shorts reaching to mid-thigh in the same colour, a crossed belt of clay pots, wrapped calves, bare feet"
+ },
+ {
+  "slug": "beasts",
+  "index": 14,
+  "name": "Catkin musk-pot trapper",
+  "file": "poses",
+  "field": "poses.windup",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Bear-man stone-hurler's overarm throw word for word, 'the hand just opened as the clay pot leaves it'; now an underarm toss, the wind-up matched)",
+  "before": "feet apart, the left foot forward, the clay pot drawn back beside her ear in her right hand, the left arm pointing right, the slit eyes narrowed",
+  "after": "feet apart, the left foot forward, the clay pot held low before her right hip, the left arm pointing right, the slit eyes narrowed"
+ },
+ {
+  "slug": "beasts",
+  "index": 14,
+  "name": "Catkin musk-pot trapper",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Bear-man stone-hurler's overarm throw word for word, 'the hand just opened as the clay pot leaves it'; now an underarm toss, the wind-up matched)",
+  "before": "a springing hop to the right, the right arm thrown forward at full reach, the hand just opened as the clay pot leaves it, the tail flung out",
+  "after": "a springing hop to the right, a low underarm toss, the right arm swung up at full reach, the clay pot just leaving the fingers, the tail flung out"
+ },
+ {
+  "slug": "beasts",
+  "index": 19,
+  "name": "The Herd-Lord",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: antlers and horns no wider than the shoulders; the boss keeps grandeur by height",
+  "before": "a colossal black aurochs bull, a mountain of shoulder and neck muscle, a short glossy black coat with a pale stripe down the spine, legs like oak trunks",
+  "after": "a colossal black aurochs bull, short-bodied and high at the shoulder, a mountain of shoulder and neck muscle, long horns curving up and forward no wider than its shoulders, a short glossy black coat with a pale stripe down the spine, legs like oak trunks"
+ },
+ {
+  "slug": "beasts",
+  "index": 19,
+  "name": "The Herd-Lord",
+  "file": "poses",
+  "field": "splash.expression",
+  "why": "size: the poses follow the table fix",
+  "before": "a majestic, wrathful bellow at the viewer, the small red eyes burning, the cart-wide horns lowered at the viewer",
+  "after": "a majestic, wrathful bellow at the viewer, the small red eyes burning, the long curved horns lowered at the viewer"
+ },
+ {
+  "slug": "beasts",
+  "index": 19,
+  "name": "The Herd-Lord",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "size: the poses follow the table fix; it stood broadside across the panel",
+  "before": "planted broadside across the panel on legs like oak trunks, the great head swung round and lowered at the viewer, the horns spanning the panel, one forehoof raised to stamp",
+  "after": "planted square to the viewer on legs like oak trunks, the great head lowered at the viewer, the long horns curving up and forward, one forehoof raised to stamp"
+ },
+ {
+  "slug": "beasts",
+  "index": 21,
+  "name": "The Ember Tiger",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "a colossal tiger, longer than a wagon, a gleaming deep orange coat with crisp black stripes and a white belly, massive rippling shoulders, a heavy tail",
+  "after": "a colossal tiger, compact and high at the shoulder, a gleaming deep orange coat with crisp black stripes and a white belly, massive rippling shoulders, a heavy tail"
+ },
+ {
+  "slug": "beasts",
+  "index": 23,
+  "name": "The Burning Tusk",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "a colossal wild boar, a towering bristled hump, coarse black bristles grizzled red at the ridge, a deep chest and short powerful legs",
+  "after": "a colossal wild boar, short-bodied, a towering bristled hump as high as it is long, coarse black bristles grizzled red at the ridge, a deep chest and short powerful legs"
+ },
+ {
+  "slug": "beasts",
+  "index": 24,
+  "name": "Bugling elk",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: antlers and horns no wider than the shoulders; the boss keeps grandeur by height",
+  "before": "a bull elk standing tall, a dark brown neck mane, a tan body, long powerful legs, a wide many-tined antler rack",
+  "after": "a bull elk standing tall, a dark brown neck mane, a tan body, long powerful legs, a tall many-tined antler rack rising over its head, no wider than its shoulders"
+ },
+ {
+  "slug": "beasts",
+  "index": 24,
+  "name": "Bugling elk",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "size: the poses follow the table fix",
+  "before": "standing tall with the long legs gathered close, the neck upright, the head raised and turned right, the wide antler rack spread, the dark eyes cold",
+  "after": "standing tall with the long legs gathered close, the neck upright, the head raised and turned right, the tall antler rack raised, the dark eyes cold"
+ },
+ {
+  "slug": "beasts",
+  "index": 25,
+  "name": "The Antler King",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: antlers and horns no wider than the shoulders; the boss keeps grandeur by height",
+  "before": "a colossal bull elk, taller than a barn door, a deep chocolate mane down the neck and chest, a pale grey-tan body, a vast antler rack hung with moss and old banners",
+  "after": "a colossal bull elk, taller than a barn door, a deep chocolate mane down the neck and chest, a pale grey-tan body, a tall antler rack rising high over its head, no wider than its shoulders, hung with moss and old banners"
+ },
+ {
+  "slug": "beasts",
+  "index": 25,
+  "name": "The Antler King",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "size: the poses follow the table fix",
+  "before": "standing tall on its long legs gathered close, the vast antler rack hung with torn banners, the head turned right, the deep dark eyes cold",
+  "after": "standing tall on its long legs gathered close, the tall antler rack hung with torn banners, the head turned right, the deep dark eyes cold"
+ },
+ {
+  "slug": "beasts",
+  "index": 25,
+  "name": "The Antler King",
+  "file": "poses",
+  "field": "poses.windup",
+  "why": "size: the poses follow the table fix",
+  "before": "standing on its long legs, the head lowered and turned to the left, the vast antler rack turned, the banners hanging",
+  "after": "standing on its long legs, the head lowered and turned to the left, the tall antler rack turned, the banners hanging"
+ },
+ {
+  "slug": "beasts",
+  "index": 25,
+  "name": "The Antler King",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "size: the poses follow the table fix",
+  "before": "a heaving sweep of the head to the right on braced legs, the vast antler rack swung level at full reach, the banners flying",
+  "after": "a heaving sweep of the head to the right on braced legs, the tall antler rack swung level at full reach, the banners flying"
+ },
+ {
+  "slug": "beasts",
+  "index": 25,
+  "name": "The Antler King",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "size: the poses follow the table fix",
+  "before": "rearing tall on its hind legs, the forehooves raised, the vast antler rack spread wide across the panel with the torn banners streaming, the head turned down to the viewer",
+  "after": "rearing tall on its hind legs, the forehooves raised, the tall antler rack spread wide across the panel with the torn banners streaming, the head turned down to the viewer"
+ },
+ {
+  "slug": "beasts",
+  "index": 25,
+  "name": "The Antler King",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "size: the poses follow the table fix",
+  "before": "rearing tall on its hind legs, the forehooves raised, the tall antler rack spread wide across the panel with the torn banners streaming, the head turned down to the viewer",
+  "after": "rearing tall on its hind legs, the forehooves raised, the tall antler rack raised high over its head with the torn banners streaming, the head turned down to the viewer"
+ },
+ {
+  "slug": "beasts",
+  "index": 29,
+  "name": "The White Hart",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: antlers and horns no wider than the shoulders; the boss keeps grandeur by height",
+  "before": "a colossal pure white stag with a glossy coat, a long muscled neck and a deep chest, slender powerful legs, a vast palmate antler rack broad as a tower shield",
+  "after": "a colossal pure white stag with a glossy coat, a long muscled neck and a deep chest, slender powerful legs, a tall palmate antler rack rising over its head, no wider than its shoulders, its flat palms broad as shields"
+ },
+ {
+  "slug": "beasts",
+  "index": 29,
+  "name": "The White Hart",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "size: the poses follow the table fix",
+  "before": "standing tall and still, the body turned three-quarters to the viewer, one forehoof raised, the vast palmate antlers spread across the panel, the dead king's gold collar hanging from them",
+  "after": "standing tall and still, the body turned three-quarters to the viewer, one forehoof raised, the tall palmate antlers raised over its head, the dead king's gold collar hanging from them"
+ },
+ {
+  "slug": "beasts",
+  "index": 29,
+  "name": "The White Hart",
+  "file": "poses",
+  "field": "poses.castWindup",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Crownhorn ram's horns-forward shield-wall push near word for word; now a commanding call)",
+  "before": "braced on its slender legs, the head lowered, the broad palmate antlers turned forward like a tower shield, the eyes behind them",
+  "after": "braced on its slender legs, the head bowed low, the palmate antlers lowered before its face, the pale gold eyes closed"
+ },
+ {
+  "slug": "beasts",
+  "index": 29,
+  "name": "The White Hart",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Crownhorn ram's horns-forward shield-wall push near word for word; now a commanding call)",
+  "before": "a slow step to the right on its slender legs, the broad palmate antlers thrust forward at full reach like a shield wall, the head low",
+  "after": "planted on its slender legs, the head flung up and turned right, the palmate antlers raised high toward the enemy, a commanding bellow"
+ },
+ {
+  "slug": "beasts",
+  "index": 27,
+  "name": "The Crow-Queen",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: the sail wings were half spread in the body line, folded at her sides; the broken cart wheel was named in three boxes only (it comes and goes) and widens the base, dropped",
+  "before": "a colossal raven standing taller than a man, wings like black sails half spread, a shaggy ruff of throat feathers, taloned feet gripping a broken cart wheel",
+  "after": "a colossal raven standing taller than a man, wings like black sails folded at her sides, a shaggy ruff of throat feathers, taloned feet gripping a broken cart wheel"
+ },
+ {
+  "slug": "beasts",
+  "index": 27,
+  "name": "The Crow-Queen",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: the sail wings were half spread in the body line, folded at her sides; the broken cart wheel was named in three boxes only (it comes and goes) and widens the base, dropped",
+  "before": "a colossal raven standing taller than a man, wings like black sails folded at her sides, a shaggy ruff of throat feathers, taloned feet gripping a broken cart wheel",
+  "after": "a colossal raven standing taller than a man, wings like black sails folded at her sides, a shaggy ruff of throat feathers, taloned feet gripping the ground"
+ },
+ {
+  "slug": "beasts",
+  "index": 27,
+  "name": "The Crow-Queen",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "too wide for a narrow box: the sail wings were half spread in the body line, folded at her sides; the broken cart wheel was named in three boxes only (it comes and goes) and widens the base, dropped",
+  "before": "standing tall on the broken cart wheel, the talons gripping its rim, the sail wings half folded, the crest of rings raised, the white eyes on the right",
+  "after": "standing tall on her talons, the sail wings half folded at her sides, the crest of rings raised, the white eyes on the right"
+ },
+ {
+  "slug": "beasts",
+  "index": 27,
+  "name": "The Crow-Queen",
+  "file": "poses",
+  "field": "poses.kneel",
+  "why": "too wide for a narrow box: the sail wings were half spread in the body line, folded at her sides; the broken cart wheel was named in three boxes only (it comes and goes) and widens the base, dropped",
+  "before": "sunk low on her folded legs, the talons gripping the cart wheel, the wings drooping to the ground, the crown askew, glaring right",
+  "after": "sunk low on her folded legs, the talons gripping the ground, the wings drooping to the ground, the crown askew, glaring right"
+ },
+ {
+  "slug": "beasts",
+  "index": 27,
+  "name": "The Crow-Queen",
+  "file": "poses",
+  "field": "poses.corpse",
+  "why": "too wide for a narrow box: the sail wings were half spread in the body line, folded at her sides; the broken cart wheel was named in three boxes only (it comes and goes) and widens the base, dropped",
+  "before": "collapsed dead in a heap of black feathers beside the cart wheel, the wings crumpled round her, the talons curled, the crown fallen, the eyes blank",
+  "after": "collapsed dead in a heap of black feathers, the wings crumpled round her, the talons curled, the crown fallen, the eyes blank"
+ },
+ {
+  "slug": "insects",
+  "index": 0,
+  "name": "Shieldback beetle",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "a giant beetle as wide as a cart, a domed glossy black carapace flared at the front into a broad shield-plate, six thick jointed legs dug into the ground",
+  "after": "a giant beetle as big as a boar, short-bodied and high-domed, a glossy black carapace flared at the front into a broad shield-plate, six thick jointed legs dug into the ground"
+ },
+ {
+  "slug": "insects",
+  "index": 1,
+  "name": "The Door of the Mound",
+  "file": "table",
+  "field": "body",
+  "why": "too big for a narrow box: a door-sized head is the whole figure's height; the head made plug-shaped and the body short, the poses follow",
+  "before": "a colossal termite soldier, a pale amber body with a heavy segmented abdomen, six thick legs, and a huge head armoured in dark chitin shaped like a round plug",
+  "after": "a colossal termite soldier, short-bodied, a pale amber body with a heavy segmented abdomen tucked close behind, six thick legs, and a huge head armoured in dark chitin shaped like a round plug"
+ },
+ {
+  "slug": "insects",
+  "index": 1,
+  "name": "The Door of the Mound",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: a door-sized head is the whole figure's height; the head made plug-shaped and the body short, the poses follow",
+  "before": "its door-sized armoured head and crossed mandibles",
+  "after": "its huge plug-shaped armoured head and crossed mandibles"
+ },
+ {
+  "slug": "insects",
+  "index": 1,
+  "name": "The Door of the Mound",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "too big for a narrow box: a door-sized head is the whole figure's height; the head made plug-shaped and the body short, the poses follow",
+  "before": "standing on six thick legs, the heavy abdomen low behind, the door-sized armoured head lowered toward the right, the crossed mandibles closed",
+  "after": "standing on six thick legs, the heavy abdomen low behind, the plug-shaped armoured head lowered toward the right, the crossed mandibles closed"
+ },
+ {
+  "slug": "insects",
+  "index": 1,
+  "name": "The Door of the Mound",
+  "file": "poses",
+  "field": "poses.cry",
+  "why": "too big for a narrow box: a door-sized head is the whole figure's height; the head made plug-shaped and the body short, the poses follow",
+  "before": "reared up on its four hind legs, the front legs lifted, the door-sized head thrown up, the crossed scythe mandibles spread wide toward the right",
+  "after": "reared up on its four hind legs, the front legs lifted, the plug-shaped head thrown up, the crossed scythe mandibles spread wide toward the right"
+ },
+ {
+  "slug": "insects",
+  "index": 1,
+  "name": "The Door of the Mound",
+  "file": "poses",
+  "field": "poses.windup",
+  "why": "too big for a narrow box: a door-sized head is the whole figure's height; the head made plug-shaped and the body short, the poses follow",
+  "before": "reared up on its four hind legs, the front legs lifted, the door-sized head raised before it, the scythe mandibles crossed",
+  "after": "reared up on its four hind legs, the front legs lifted, the plug-shaped head raised before it, the scythe mandibles crossed"
+ },
+ {
+  "slug": "insects",
+  "index": 1,
+  "name": "The Door of the Mound",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "too big for a narrow box: a door-sized head is the whole figure's height; the head made plug-shaped and the body short, the poses follow",
+  "before": "slamming down to the right off its hind legs, the door-sized head brought down at full reach, the crossed scythe mandibles cutting down",
+  "after": "slamming down to the right off its hind legs, the plug-shaped head brought down at full reach, the crossed scythe mandibles cutting down"
+ },
+ {
+  "slug": "insects",
+  "index": 1,
+  "name": "The Door of the Mound",
+  "file": "poses",
+  "field": "poses.castWindup",
+  "why": "too big for a narrow box: a door-sized head is the whole figure's height; the head made plug-shaped and the body short, the poses follow",
+  "before": "braced on six legs, the door-sized head lowered flat before it like a ram, the mandibles crossed, the abdomen raised behind",
+  "after": "braced on six legs, the plug-shaped head lowered flat before it like a ram, the mandibles crossed, the abdomen raised behind"
+ },
+ {
+  "slug": "insects",
+  "index": 1,
+  "name": "The Door of the Mound",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "too big for a narrow box: a door-sized head is the whole figure's height; the head made plug-shaped and the body short, the poses follow",
+  "before": "a ramming charge to the right on six legs, the door-sized head driven forward at full reach like a battering ram, the mandibles crossed",
+  "after": "a ramming charge to the right on six legs, the plug-shaped head driven forward at full reach like a battering ram, the mandibles crossed"
+ },
+ {
+  "slug": "insects",
+  "index": 1,
+  "name": "The Door of the Mound",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "too big for a narrow box: a door-sized head is the whole figure's height; the head made plug-shaped and the body short, the poses follow",
+  "before": "advancing on six thick legs, the door-sized armoured head lowered and filling the panel toward the viewer, the crossed scythe mandibles opened wide",
+  "after": "advancing on six thick legs, the plug-shaped armoured head lowered and filling the panel toward the viewer, the crossed scythe mandibles opened wide"
+ },
+ {
+  "slug": "insects",
+  "index": 7,
+  "name": "The Silk Marshal",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: a spider body's legs drawn in close under it so it fits one cell",
+  "before": "an arachne: a strong athletic woman's body from the hips up, toned arms and shoulders, pale skin with a faint violet tint, joined at the hips to the body of a huge glossy black spider on eight long legs, no fur",
+  "after": "an arachne: a strong athletic woman's body from the hips up, toned arms and shoulders, pale skin with a faint violet tint, joined at the hips to the body of a compact glossy black spider, its eight long legs drawn in close under it, no fur"
+ },
+ {
+  "slug": "insects",
+  "index": 8,
+  "name": "Spine-tail scorpion",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "a giant scorpion as big as a cart, a sand-amber armoured body, heavy pincers held low, a long jointed tail arched high, its stinger a long barbed spine",
+  "after": "a giant scorpion as big as a boar, a short sand-amber armoured body, heavy pincers held close before it, a long jointed tail arched high, its stinger a long barbed spine"
+ },
+ {
+  "slug": "insects",
+  "index": 9,
+  "name": "The Spitting Widow",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: a spider body's legs drawn in close under it so it fits one cell",
+  "before": "a colossal spitting spider, a tall domed amber head-shell spotted black, a short rounded black abdomen, long slender banded legs braced wide",
+  "after": "a colossal spitting spider, a tall domed amber head-shell spotted black, a short rounded black abdomen, long slender banded legs drawn in close under it"
+ },
+ {
+  "slug": "insects",
+  "index": 10,
+  "name": "Needle wasp",
+  "file": "table",
+  "field": "body",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon upright at most ~1.3x the figure); the boss keeps grandeur by height",
+  "before": "a giant wasp the length of a man, hovering, a glossy black and venom-yellow banded body, a narrow waist, four amber wings, a long curved stinger",
+  "after": "a giant wasp as big as a goat, hovering, a glossy black and venom-yellow banded body, a narrow waist, four amber wings, a long curved stinger"
+ },
+ {
+  "slug": "insects",
+  "index": 17,
+  "name": "The Death's-Head",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: the body line spread the wings in every box; folded or half raised close, as the poses already have them",
+  "before": "a colossal hawk moth, a thick furred dark thorax marked with a pale skull-shaped pattern, a banded amber and black abdomen, two vast dark wings spread, each marked with a pale eyespot",
+  "after": "a colossal hawk moth, a thick furred dark thorax marked with a pale skull-shaped pattern, a banded amber and black abdomen, two vast dark wings held half raised close behind it, each marked with a pale eyespot"
+ },
+ {
+  "slug": "insects",
+  "index": 19,
+  "name": "The Locust King",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: the body line spread the wings in every box; folded or half raised close, as the poses already have them",
+  "before": "a colossal desert locust reared up on its great hind legs, a sand-yellow and black-banded body, armoured thorax plates like a breastplate, long brown wings spread",
+  "after": "a colossal desert locust reared up on its great hind legs, a sand-yellow and black-banded body, armoured thorax plates like a breastplate, long brown wings folded along its back"
+ },
+ {
+  "slug": "insects",
+  "index": 21,
+  "name": "The Silk Seer",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: a spider body's legs drawn in close under it so it fits one cell",
+  "before": "an arachne: a slender woman's body from the hips up, long arms, pale grey-white skin, joined at the hips to the body of a huge pale grey spider with violet-banded legs, no fur",
+  "after": "an arachne: a slender woman's body from the hips up, long arms, pale grey-white skin, joined at the hips to the body of a compact pale grey spider, its violet-banded legs drawn in close under it, no fur"
+ },
+ {
+  "slug": "insects",
+  "index": 22,
+  "name": "Arachne venom-blade",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: a spider body's legs drawn in close under it so it fits one cell",
+  "before": "an arachne: a slender woman's body from the hips up, a narrow waist and fine arms, olive skin, joined at the hips to the body of a black spider striped venom-yellow, no fur",
+  "after": "an arachne: a slender woman's body from the hips up, a narrow waist and fine arms, olive skin, joined at the hips to the body of a compact black spider striped venom-yellow, its legs drawn in close under it, no fur"
+ },
+ {
+  "slug": "insects",
+  "index": 22,
+  "name": "Arachne venom-blade",
+  "file": "poses",
+  "field": "poses.castWindup",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Silk Marshal's glaive thrust word for word, now a rising cut; the wind-up matched to it, which drops the type's one tongue-out: licking a venom blade edge is not needed for her and reads close to self-harm)",
+  "before": "standing on her eight legs, the chitin sword held upright before her face, the tip of her tongue touched to the flat of the blade",
+  "after": "braced on her eight legs, the chitin sword held low across her body in both hands, its point by her left side, the eyes narrowed right"
+ },
+ {
+  "slug": "insects",
+  "index": 22,
+  "name": "Arachne venom-blade",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Silk Marshal's glaive thrust word for word, now a rising cut; the wind-up matched to it, which drops the type's one tongue-out: licking a venom blade edge is not needed for her and reads close to self-harm)",
+  "before": "lunging on her eight legs, the chitin sword thrust straight out to the right at full reach, the front spider legs raised",
+  "after": "braced on her eight legs, the chitin sword swept up from low to high at full reach to the right in a rising cut, the front legs raised"
+ },
+ {
+  "slug": "insects",
+  "index": 23,
+  "name": "The Emperor Scorpion",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "a colossal black scorpion, a glossy blue-black armoured body, two enormous crushing pincers held forward, a thick segmented tail arched over its back",
+  "after": "a colossal black scorpion, short-bodied, a glossy blue-black armoured body, two enormous crushing pincers held up close before its head, a thick segmented tail arched over its back"
+ },
+ {
+  "slug": "insects",
+  "index": 23,
+  "name": "The Emperor Scorpion",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "size: the poses follow the table fix",
+  "before": "crouched on eight legs, the two enormous pincers held forward and open, the thick tail arched tall over its back, the eyes on the right",
+  "after": "crouched on eight legs, the two enormous pincers held up close before its head, open, the thick tail arched tall over its back, the eyes on the right"
+ },
+ {
+  "slug": "insects",
+  "index": 16,
+  "name": "Moth-winged seer",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Hive-priest's staff swung down at full reach, its head striking, near word for word)",
+  "before": "a step to the right, the reed staff swung down at full reach, the cocoon striking at its end, the moth wings flicked open behind",
+  "after": "a step to the right, the reed staff jabbed straight out at full reach in his right hand, the cocoon end driving at the enemy, the moth wings flicked open"
+ },
+ {
+  "slug": "insects",
+  "index": 26,
+  "name": "Spindle witch",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: a spider body's legs drawn in close under it so it fits one cell",
+  "before": "an arachne: a curvy woman's body from the hips up, a full bust and narrow waist, pale olive skin, joined at the hips to the body of a dark emerald spider on long thin legs, no fur",
+  "after": "an arachne: a curvy woman's body from the hips up, a full bust and narrow waist, pale olive skin, joined at the hips to the body of a compact dark emerald spider, its long thin legs drawn in close under it, no fur"
+ },
+ {
+  "slug": "insects",
+  "index": 27,
+  "name": "The Widow Below",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: a spider body's legs drawn in close under it so it fits one cell",
+  "before": "a colossal black widow spider, a huge glossy black round abdomen marked with a blood-red hourglass, eight long thin jointed legs raised high",
+  "after": "a colossal black widow spider, a huge glossy black round abdomen marked with a blood-red hourglass, eight long thin jointed legs drawn in close, the knees raised high"
+ },
+ {
+  "slug": "insects",
+  "index": 29,
+  "name": "The Golden Scarab",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "a colossal scarab beetle, a flawless domed shell of mirror-bright gold-green chitin like a jewel, a broad toothed head plate, powerful spiked forelegs",
+  "after": "a colossal scarab beetle, short-bodied and high-domed, a flawless shell of mirror-bright gold-green chitin like a jewel, a broad toothed head plate, powerful spiked forelegs"
+ },
+ {
+  "slug": "insects",
+  "index": 30,
+  "name": "Brood-tender",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: a spider body's legs drawn in close under it so it fits one cell",
+  "before": "an arachne: a slender woman's body from the hips up, long arms, light tan skin, joined at the hips to the body of a banded brown and amber spider, no fur",
+  "after": "an arachne: a slender woman's body from the hips up, long arms, light tan skin, joined at the hips to the body of a compact banded brown and amber spider, its legs drawn in close under it, no fur"
+ },
+ {
+  "slug": "insects",
+  "index": 31,
+  "name": "The Brood Matriarch",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: a spider body's legs drawn in close under it so it fits one cell",
+  "before": "an arachne: a voluptuous woman's body from the hips up, a full bust and wide hips, deep tan skin, joined at the hips to the body of a huge black spider with emerald-banded legs, no fur",
+  "after": "an arachne: a voluptuous woman's body from the hips up, a full bust and wide hips, deep tan skin, joined at the hips to the body of a compact black spider, its emerald-banded legs drawn in close under it, no fur"
+ },
+ {
+  "slug": "insects",
+  "index": 31,
+  "name": "The Brood Matriarch",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon upright at most ~1.3x the figure); the boss keeps grandeur by height",
+  "before": "a long silver goad in her right hand; at her side a giant emerald-banded hunting spider as big as a bull",
+  "after": "a long silver goad in her right hand; at her side a giant emerald-banded hunting spider as tall as her waist, crouched close"
+ },
+ {
+  "slug": "insects",
+  "index": 31,
+  "name": "The Brood Matriarch",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "size: the poses follow the table fix",
+  "before": "standing on eight emerald-banded legs, the goad held upright in her right hand, the bull-sized hunting spider crouched close at her side, both facing right, a triumphant glare",
+  "after": "standing on eight emerald-banded legs, the goad held upright in her right hand, the waist-high hunting spider crouched close at her side, both facing right, a triumphant glare"
+ },
+ {
+  "slug": "plants",
+  "index": 0,
+  "name": "Briar wall",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "a walking wall of woven thorn branches as wide as a gate, dark bark-brown stems thick as arms, long crimson thorns, a heavy root-mass that drags it forward",
+  "after": "a tall walking wall of woven thorn branches, taller than it is wide, dark bark-brown stems thick as arms, long crimson thorns, a heavy root-mass that drags it forward"
+ },
+ {
+  "slug": "plants",
+  "index": 1,
+  "name": "The Elder Oak",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "a colossal treant, an ancient oak walking on great split roots, a trunk as wide as a tower, bark grey-brown and deep-furrowed, two massive bough-arms, a crown of dark leaves",
+  "after": "a colossal treant, an ancient oak walking on great split roots, a thick trunk, taller than it is wide, bark grey-brown and deep-furrowed, two massive bough-arms, a crown of dark leaves"
+ },
+ {
+  "slug": "plants",
+  "index": 2,
+  "name": "Rootbound mauler",
+  "file": "poses",
+  "field": "poses.castWindup",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Heartwood King's crouched ground slam and its wind-up near word for word; now a rising uppercut swing)",
+  "before": "root-feet planted wide, the root-ball club held upright before his chest in both hands, its head at chin height, about to slam it down",
+  "after": "root-feet planted wide, the root-ball club held low across his body in both hands, its head down by his left foot, the body crouched"
+ },
+ {
+  "slug": "plants",
+  "index": 2,
+  "name": "Rootbound mauler",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Heartwood King's crouched ground slam and its wind-up near word for word; now a rising uppercut swing)",
+  "before": "crouched low on bent knees, the root-ball club slammed into the ground before him to the right at arm's length, roots spreading from his feet",
+  "after": "root-feet planted wide, the root-ball club swung up from the ground to head height at full reach to the right in both hands, the body twisted after it"
+ },
+ {
+  "slug": "plants",
+  "index": 3,
+  "name": "The Heartwood King",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon upright at most ~1.3x the figure); the boss keeps grandeur by height",
+  "before": "a colossal two-handed hammer of a whole oak log banded with roots",
+  "after": "a great two-handed hammer, its head a short thick oak log banded with roots, its haft as tall as his chest"
+ },
+ {
+  "slug": "plants",
+  "index": 5,
+  "name": "The Rose Duchess",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip or thigh with nothing named under it draws a bare front panel when she kneels; the slit lowered to mid-thigh",
+  "before": "a bodice of overlapping crimson rose petals that fully covers the bust, a long split skirt of petals over bare legs, thorn vines as garters, bare feet",
+  "after": "a bodice of overlapping crimson rose petals that fully covers the bust, a long petal skirt split to mid-thigh over bare legs, thorn vines as garters, bare feet"
+ },
+ {
+  "slug": "plants",
+  "index": 7,
+  "name": "The Hawthorn Queen",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip or thigh with nothing named under it draws a bare front panel when she kneels; the slit lowered to mid-thigh",
+  "before": "a breastplate of overlapping dark hawthorn bark that fully covers the bust, shoulder guards of thorn, a long skirt of white blossom split at the front over bark greaves",
+  "after": "a breastplate of overlapping dark hawthorn bark that fully covers the bust, shoulder guards of thorn, a long skirt of white blossom split at the front to mid-thigh over bark greaves"
+ },
+ {
+  "slug": "plants",
+  "index": 11,
+  "name": "The Bramble Archeress",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
+  "before": "a wrap of bramble leaves round the bust and hips, thorn-vine bracers, bare legs and feet",
+  "after": "a wrap of bramble leaves round the bust and hips over fitted shorts reaching to mid-thigh in the same colour, thorn-vine bracers, bare legs and feet"
+ },
+ {
+  "slug": "plants",
+  "index": 13,
+  "name": "The Stump-Hurler",
+  "file": "table",
+  "field": "body",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon upright at most ~1.3x the figure); the boss keeps grandeur by height",
+  "before": "a hulking treant of gnarled black pine, a squat thick trunk, long powerful bough-arms dragging on the ground, root-feet as wide as wagons, holding up an uprooted stump",
+  "after": "a hulking treant of gnarled black pine, a squat thick trunk, long powerful bough-arms dragging on the ground, broad root-feet, holding up an uprooted stump"
+ },
+ {
+  "slug": "plants",
+  "index": 13,
+  "name": "The Stump-Hurler",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "size: the poses follow the table fix",
+  "before": "standing on its wagon-wide root-feet, the uprooted stump held against its trunk in both bough-arms, the narrow eye hollows glaring right",
+  "after": "standing on its broad root-feet, the uprooted stump held against its trunk in both bough-arms, the narrow eye hollows glaring right"
+ },
+ {
+  "slug": "plants",
+  "index": 13,
+  "name": "The Stump-Hurler",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "size: the poses follow the table fix",
+  "before": "standing wide on its wagon-sized root-feet, the uprooted stump heaved up above its crown in both bough-arms, about to hurl it at the viewer, the trunk leaning back",
+  "after": "standing wide on its broad root-feet, the uprooted stump heaved up above its crown in both bough-arms, about to hurl it at the viewer, the trunk leaning back"
+ },
+ {
+  "slug": "plants",
+  "index": 18,
+  "name": "Spore bloom",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Corpse Flower's cup clamped down like a maw; now a stem-whip blow)",
+  "before": "lunging on its root-legs, the stem whipped forward to the right, the bloom snapping shut at full reach like a jaw",
+  "after": "lunging on its root-legs, the stem whipped down and forward to the right, the heavy bloom swung at full reach like a club, petals flying"
+ },
+ {
+  "slug": "plants",
+  "index": 19,
+  "name": "The Corpse Flower",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "a colossal walking titan flower, a great ruffled cup of dark crimson petals as wide as a cart, a tall pale spadix rising from its heart, the whole bloom carried on a mass of thick creeping roots",
+  "after": "a colossal walking titan flower, a tall ruffled cup of dark crimson petals, taller than it is wide, a tall pale spadix rising from its heart, the whole bloom carried on a mass of thick creeping roots"
+ },
+ {
+  "slug": "plants",
+  "index": 21,
+  "name": "The Thorn Archdruid",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip or thigh with nothing named under it draws a bare front panel when she kneels; the slit lowered to mid-thigh",
+  "before": "a low-cut gown of dark green wool laced up the front, the bust fully covered, split to the thigh, a mantle of black feathers, bare feet",
+  "after": "a low-cut gown of dark green wool laced up the front, the bust fully covered, split to mid-thigh, a mantle of black feathers, bare feet"
+ },
+ {
+  "slug": "plants",
+  "index": 24,
+  "name": "Chinese blossom druid",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a qipao's hip slits dropped the cover in E-0354, and she kneels on one knee; the slits kept to mid-thigh",
+  "before": "a fitted pale pink qipao embroidered with plum branches, a short green shawl, soft cloth shoes",
+  "after": "a fitted knee-length pale pink qipao embroidered with plum branches, its side slits only to mid-thigh, a short green shawl, soft cloth shoes"
+ },
+ {
+  "slug": "plants",
+  "index": 26,
+  "name": "Nightshade dryad",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: an open vine skirt split to the hip with nothing under it, and she kneels on both knees; slit to mid-thigh over leggings",
+  "before": "a wrap of dark leaves round the bust, a long skirt of hanging nightshade vines split to the hip",
+  "after": "a wrap of dark leaves round the bust, a long skirt of hanging nightshade vines split to mid-thigh over knee-length leggings of the same colour"
+ },
+ {
+  "slug": "plants",
+  "index": 31,
+  "name": "The Briar-Stag Druidess",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon upright at most ~1.3x the figure); the boss keeps grandeur by height",
+  "before": "a long staff of living ash in her right hand; at her side a great stag of woven thorn and bramble, taller than a horse, crimson roses at its antlers",
+  "after": "a long staff of living ash in her right hand; at her side a stag of woven thorn and bramble as tall as her shoulder close at her side, its antlers no wider than its shoulders, crimson roses at its antlers"
+ },
+ {
+  "slug": "plants",
+  "index": 31,
+  "name": "The Briar-Stag Druidess",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
+  "before": "a hide breast wrap, a short kilt of leaves and hide, a cloak of moss, vine wraps on the shins, bare feet",
+  "after": "a hide breast wrap, a short kilt of leaves and hide over fitted shorts reaching to mid-thigh in the same colour, a cloak of moss, vine wraps on the shins, bare feet"
+ },
+ {
+  "slug": "plants",
+  "index": 31,
+  "name": "The Briar-Stag Druidess",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "gear behind the body: the stag stood or fell at her back, on the hidden side; now close at her side",
+  "before": "feet apart, the ash staff held upright in her right hand, the briar stag standing close at her back, its antlered head lowered beside hers, both glaring right",
+  "after": "feet apart, the ash staff held upright in her right hand, the briar stag standing close at her side, its antlered head lowered beside hers, both glaring right"
+ },
+ {
+  "slug": "plants",
+  "index": 31,
+  "name": "The Briar-Stag Druidess",
+  "file": "poses",
+  "field": "poses.hurt",
+  "why": "gear behind the body: the stag stood or fell at her back, on the hidden side; now close at her side",
+  "before": "stumbling back on her left foot, the moss cloak torn, the vine wraps torn on the shins, the ash staff tilted, the briar stag rearing behind her",
+  "after": "stumbling back on her left foot, the moss cloak torn, the vine wraps torn on the shins, the ash staff tilted, the briar stag rearing at her side"
+ },
+ {
+  "slug": "plants",
+  "index": 31,
+  "name": "The Briar-Stag Druidess",
+  "file": "poses",
+  "field": "poses.corpse",
+  "why": "gear behind the body: the stag stood or fell at her back, on the hidden side; now close at her side",
+  "before": "crumpled dead on her side in a narrow heap, the knees drawn up, the eyes blank, the ash staff across her, the briar stag collapsed in a heap behind her",
+  "after": "crumpled dead on her side in a narrow heap, the knees drawn up, the eyes blank, the ash staff across her, the briar stag collapsed in a heap beside her"
+ },
+ {
+  "slug": "slimes",
+  "index": 0,
+  "name": "Wall jelly",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "a broad, heaving wall of dense cloudy lime-green jelly as wide as a cart, a darker green core, a bright glossy rim, old dented shields suspended inside it",
+  "after": "a tall, heaving wall of dense cloudy lime-green jelly, taller than it is wide, a darker green core, a bright glossy rim, old dented shields suspended inside it"
+ },
+ {
+  "slug": "slimes",
+  "index": 1,
+  "name": "The Engulfing Mound",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "a hill of dense glossy teal jelly with a dark blue-green core, a bright rim of light along its edges, a whole armoured knight trapped and floating upright inside it, swords and helmets drifting round him",
+  "after": "a tall dome-shaped mound of dense glossy teal jelly, taller than it is wide, with a dark blue-green core, a bright rim of light along its edges, a whole armoured knight trapped and floating upright inside it, swords and helmets drifting round him"
+ },
+ {
+  "slug": "slimes",
+  "index": 2,
+  "name": "Lead-slime brute",
+  "file": "poses",
+  "field": "poses.castWindup",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Crushing Mother's two-fisted ground pound and its wind-up near word for word; now a long stretching punch)",
+  "before": "on his jelly base, both anvil fists raised before his face, the body swelling, about to slam them down",
+  "after": "on his jelly base, the right anvil fist drawn back across his chest to his left shoulder, the arm jelly bunched thick, the body twisted"
+ },
+ {
+  "slug": "slimes",
+  "index": 2,
+  "name": "Lead-slime brute",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Crushing Mother's two-fisted ground pound and its wind-up near word for word; now a long stretching punch)",
+  "before": "slumped forward on his jelly base, both anvil fists slammed into the ground before him to the right at arm's length, the jelly splayed",
+  "after": "on his jelly base, the right anvil fist shot out to the right at full reach in a long stretching punch, the arm thinned to a rope of jelly"
+ },
+ {
+  "slug": "slimes",
+  "index": 22,
+  "name": "Acid-blade slime",
+  "file": "table",
+  "field": "body",
+  "why": "a slime has a jelly base: the row named no base, so the writer gave it feet; the table gives the legs a jelly base and the poses follow",
+  "before": "a tall hunk man made of glossy translucent lime slime, broad shoulders and a narrow waist, a darker core at the chest, a bright rim along his muscles, his right forearm hardened into a long dripping blade",
+  "after": "a tall hunk man made of glossy translucent lime slime, broad shoulders and a narrow waist, a darker core at the chest, a bright rim along his muscles, his legs flowing below the knees into a broad jelly base, his right forearm hardened into a long dripping blade"
+ },
+ {
+  "slug": "slimes",
+  "index": 22,
+  "name": "Acid-blade slime",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "a slime has a jelly base: the row named no base, so the writer gave it feet; the table gives the legs a jelly base and the poses follow",
+  "before": "feet apart, the right forearm blade held low at his side, dripping, the left fist raised before his chest, a cold cutting glare right",
+  "after": "risen on his jelly base, the right forearm blade held low at his side, dripping, the left fist raised before his chest, a cold cutting glare right"
+ },
+ {
+  "slug": "slimes",
+  "index": 22,
+  "name": "Acid-blade slime",
+  "file": "poses",
+  "field": "poses.hurt",
+  "why": "a slime has a jelly base: the row named no base, so the writer gave it feet; the table gives the legs a jelly base and the poses follow",
+  "before": "stepping back on his left foot, the jelly of the chest dented, the gorget knocked crooked, the arm blade swept wide, grimacing",
+  "after": "rocked back on his jelly base, the jelly of the chest dented, the gorget knocked crooked, the arm blade swept wide, grimacing"
+ },
+ {
+  "slug": "slimes",
+  "index": 22,
+  "name": "Acid-blade slime",
+  "file": "poses",
+  "field": "poses.cry",
+  "why": "a slime has a jelly base: the row named no base, so the writer gave it feet; the table gives the legs a jelly base and the poses follow",
+  "before": "feet planted apart, the arm blade raised upright at head height, the left fist clenched, the mouth open in a cold shout toward the right",
+  "after": "risen tall on his jelly base, the arm blade raised upright at head height, the left fist clenched, the mouth open in a cold shout toward the right"
+ },
+ {
+  "slug": "slimes",
+  "index": 22,
+  "name": "Acid-blade slime",
+  "file": "poses",
+  "field": "poses.kneel",
+  "why": "a slime has a jelly base: the row named no base, so the writer gave it feet; the table gives the legs a jelly base and the poses follow",
+  "before": "down on his right knee, the arm blade planted point-down beside him, the left hand on his thigh, glaring right",
+  "after": "slumped low into his jelly base, the arm blade planted point-down beside him, the left hand braced on the base, glaring right"
+ },
+ {
+  "slug": "slimes",
+  "index": 22,
+  "name": "Acid-blade slime",
+  "file": "poses",
+  "field": "poses.windup",
+  "why": "a slime has a jelly base: the row named no base, so the writer gave it feet; the table gives the legs a jelly base and the poses follow",
+  "before": "feet apart, the arm blade held low across his body, its point by his left knee, the body coiled",
+  "after": "on his jelly base, the arm blade held low across his body, its point by his left hip, the body coiled"
+ },
+ {
+  "slug": "slimes",
+  "index": 22,
+  "name": "Acid-blade slime",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "a slime has a jelly base: the row named no base, so the writer gave it feet; the table gives the legs a jelly base and the poses follow",
+  "before": "a lunge to the right, the arm blade swept up in a rising cut at full reach, the jelly of the arm stretching long",
+  "after": "surging to the right on his jelly base, the arm blade swept up in a rising cut at full reach, the jelly of the arm stretching long"
+ },
+ {
+  "slug": "slimes",
+  "index": 22,
+  "name": "Acid-blade slime",
+  "file": "poses",
+  "field": "poses.castWindup",
+  "why": "a slime has a jelly base: the row named no base, so the writer gave it feet; the table gives the legs a jelly base and the poses follow",
+  "before": "feet apart, the arm blade held upright before his face, the left hand pressed to its flat, the eyes narrowed",
+  "after": "on his jelly base, the arm blade held upright before his face, the left hand pressed to its flat, the eyes narrowed"
+ },
+ {
+  "slug": "slimes",
+  "index": 22,
+  "name": "Acid-blade slime",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "a slime has a jelly base: the row named no base, so the writer gave it feet; the table gives the legs a jelly base and the poses follow; and the same move twice in a type: the weaker of the pair rewritten (the Slime Knight's straight arm-stretched thrust near word for word; now a whip-lash cut)",
+  "before": "a step to the right, the arm blade thrust straight out at full reach, stretching long, pointing at the enemy",
+  "after": "on his jelly base, the arm blade lashed out to the right at full reach like a whip, the jelly arm stretched thin, cutting level"
+ },
+ {
+  "slug": "slimes",
+  "index": 23,
+  "name": "The Corrosion",
+  "file": "table",
+  "field": "body",
+  "why": "a slime has a jelly base: the row named no base, so the writer gave it feet; the table gives the legs a jelly base and the poses follow",
+  "before": "a towering bara man of glossy translucent acid-green slime, a massive chest and huge arms, a dark core at the heart, a bright rim along the muscles, both forearms hardened into long acid blades",
+  "after": "a towering bara man of glossy translucent acid-green slime, a massive chest and huge arms, a dark core at the heart, a bright rim along the muscles, his legs flowing below the knees into a broad jelly base, both forearms hardened into long acid blades"
+ },
+ {
+  "slug": "slimes",
+  "index": 23,
+  "name": "The Corrosion",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "a slime has a jelly base: the row named no base, so the writer gave it feet; the table gives the legs a jelly base and the poses follow",
+  "before": "feet planted wide, both forearm blades held low and crossed before his thighs, the spur belt at his hips, a wrathful glare right",
+  "after": "risen on his broad jelly base, both forearm blades held low and crossed before his thighs, the spur belt at his hips, a wrathful glare right"
+ },
+ {
+  "slug": "slimes",
+  "index": 23,
+  "name": "The Corrosion",
+  "file": "poses",
+  "field": "poses.hurt",
+  "why": "a slime has a jelly base: the row named no base, so the writer gave it feet; the table gives the legs a jelly base and the poses follow",
+  "before": "rocked back on his left foot, a pauldron knocked off, the jelly torn open on the chest, both arm blades flung wide, roaring",
+  "after": "rocked back on his jelly base, a pauldron knocked off, the jelly torn open on the chest, both arm blades flung wide, roaring"
+ },
+ {
+  "slug": "slimes",
+  "index": 23,
+  "name": "The Corrosion",
+  "file": "poses",
+  "field": "poses.cry",
+  "why": "a slime has a jelly base: the row named no base, so the writer gave it feet; the table gives the legs a jelly base and the poses follow",
+  "before": "feet planted wide, both arm blades raised at head height and crossed, the chest thrust out, the mouth wide in a roar toward the right",
+  "after": "risen tall on his jelly base, both arm blades raised at head height and crossed, the chest thrust out, the mouth wide in a roar toward the right"
+ },
+ {
+  "slug": "slimes",
+  "index": 23,
+  "name": "The Corrosion",
+  "file": "poses",
+  "field": "poses.kneel",
+  "why": "a slime has a jelly base: the row named no base, so the writer gave it feet; the table gives the legs a jelly base and the poses follow",
+  "before": "down on his left knee, both arm blades planted point-down before him, the head bowed, glaring right",
+  "after": "slumped low into his jelly base, both arm blades planted point-down before him, the head bowed, glaring right"
+ },
+ {
+  "slug": "slimes",
+  "index": 23,
+  "name": "The Corrosion",
+  "file": "poses",
+  "field": "poses.windup",
+  "why": "a slime has a jelly base: the row named no base, so the writer gave it feet; the table gives the legs a jelly base and the poses follow",
+  "before": "feet planted wide, both arm blades drawn back across his chest to the left side, the body coiled",
+  "after": "on his jelly base, both arm blades drawn back across his chest to the left side, the body coiled"
+ },
+ {
+  "slug": "slimes",
+  "index": 23,
+  "name": "The Corrosion",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "a slime has a jelly base: the row named no base, so the writer gave it feet; the table gives the legs a jelly base and the poses follow",
+  "before": "a heavy lunge to the right, both arm blades scissoring forward at full reach, one high, one low",
+  "after": "a heavy surge to the right on his jelly base, both arm blades scissoring forward at full reach, one high, one low"
+ },
+ {
+  "slug": "slimes",
+  "index": 23,
+  "name": "The Corrosion",
+  "file": "poses",
+  "field": "poses.castWindup",
+  "why": "a slime has a jelly base: the row named no base, so the writer gave it feet; the table gives the legs a jelly base and the poses follow; and the same move twice in a type: the weaker of the pair rewritten (the Slime Knight's straight arm-stretched thrust near word for word; now an overhead double chop, the wind-up raised to match)",
+  "before": "feet planted wide, both arm blades held upright before his chest side by side, the edges touching, the eyes narrowed",
+  "after": "on his jelly base, both arm blades raised upright beside his head side by side, the edges touching, the eyes narrowed"
+ },
+ {
+  "slug": "slimes",
+  "index": 23,
+  "name": "The Corrosion",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "a slime has a jelly base: the row named no base, so the writer gave it feet; the table gives the legs a jelly base and the poses follow; and the same move twice in a type: the weaker of the pair rewritten (the Slime Knight's straight arm-stretched thrust near word for word; now an overhead double chop, the wind-up raised to match)",
+  "before": "feet planted wide, both arm blades thrust straight out to the right at full reach together, the arms stretching long",
+  "after": "on his jelly base, the body reared tall, both arm blades chopped down together at full reach to the right, the arms stretching long"
+ },
+ {
+  "slug": "slimes",
+  "index": 23,
+  "name": "The Corrosion",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "a slime has a jelly base: the row named no base, so the writer gave it feet; the table gives the legs a jelly base and the poses follow",
+  "before": "a deep crouch spread wide, both acid arm blades swept out at either side and angled toward the viewer, the massive chest forward, the spur belt swinging",
+  "after": "sunk low and spread wide on his jelly base, both acid arm blades swept out at either side and angled toward the viewer, the massive chest forward, the spur belt swinging"
+ },
+ {
+  "slug": "mermen",
+  "index": 0,
+  "name": "Shield-claw crab",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "a giant crab as wide as a cart, a thick barnacled coral-red shell, one claw grown huge and flat like a tower shield held before it, the other small and sharp, eight armoured legs",
+  "after": "a giant crab as big as a boar, short and high-shelled, a thick barnacled coral-red shell, one claw grown huge and flat like a tower shield held before it, the other small and sharp, eight armoured legs"
+ },
+ {
+  "slug": "mermen",
+  "index": 2,
+  "name": "Hammerhead anchor-swinger",
+  "file": "poses",
+  "field": "poses.castWindup",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Great White's crouched anchor slam into the ground and its wind-up near word for word; now the anchor cast out on its chain and hauled back)",
+  "before": "webbed feet planted wide, the anchor lifted upright before his chest by its shank in both hands, about to slam it down",
+  "after": "webbed feet planted wide, the anchor swinging in a low loop beside his right leg on its short chain, both fists on the chain, eyes right"
+ },
+ {
+  "slug": "mermen",
+  "index": 2,
+  "name": "Hammerhead anchor-swinger",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Great White's crouched anchor slam into the ground and its wind-up near word for word; now the anchor cast out on its chain and hauled back)",
+  "before": "crouched low on bent knees, the anchor slammed flukes-first into the ground before him to the right at arm's length, the chain taut",
+  "after": "webbed feet braced wide, the body leaned back, the anchor cast out to the right at full reach on its taut chain, the flukes hooked, hauling back"
+ },
+ {
+  "slug": "mermen",
+  "index": 3,
+  "name": "The Great White",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon upright at most ~1.3x the figure); the boss keeps grandeur by height",
+  "before": "a colossal anchor from a sunken warship, encrusted with coral, swung in both hands",
+  "after": "a great anchor from a sunken warship, as tall as his chest, encrusted with coral, swung in both hands"
+ },
+ {
+  "slug": "mermen",
+  "index": 5,
+  "name": "The Red Tide",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
+  "before": "a top of crimson scale plates on coral cords that fully covers the bust, a short wrap of red sea silk at the hips, coral cuffs",
+  "after": "a top of crimson scale plates on coral cords that fully covers the bust, a short wrap of red sea silk at the hips over fitted shorts reaching to mid-thigh in the same colour, coral cuffs"
+ },
+ {
+  "slug": "mermen",
+  "index": 9,
+  "name": "The Thunderclaw",
+  "file": "table",
+  "field": "body",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon upright at most ~1.3x the figure); the boss keeps grandeur by height",
+  "before": "a colossal pistol shrimp standing high on armoured legs, a coral-red and pearl-banded shell, a long fanned tail, one claw grown enormous, as big as its whole body, held cocked",
+  "after": "a colossal pistol shrimp standing high on armoured legs, a coral-red and pearl-banded shell, a fanned tail curled under, one claw grown enormous, nearly as big as its body, held cocked close before its chest"
+ },
+ {
+  "slug": "mermen",
+  "index": 11,
+  "name": "The Lionfish",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
+  "before": "a bodice of maroon scale plates that fully covers the bust, a short skirt of hanging fin-strips, coral bracelets",
+  "after": "a bodice of maroon scale plates that fully covers the bust, a short skirt of hanging fin-strips over knee-length leggings of the same colour, coral bracelets"
+ },
+ {
+  "slug": "mermen",
+  "index": 13,
+  "name": "The Wreck-Thrower",
+  "file": "table",
+  "field": "body",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon upright at most ~1.3x the figure); the boss keeps grandeur by height",
+  "before": "a kraken spawn as big as a house, a domed mantle of deep red-purple skin, eight thick sucker-lined tentacles, four of them raised high gripping barrels, spars and a ship's figurehead to hurl",
+  "after": "a kraken spawn taller than a man, a tall domed mantle of deep red-purple skin, eight thick sucker-lined tentacles coiled close under and beside it, a few gripping barrels, spars and a ship's figurehead to hurl"
+ },
+ {
+  "slug": "mermen",
+  "index": 15,
+  "name": "The Poison Pearl",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip or thigh with nothing named under it draws a bare front panel when she kneels; the slit lowered to mid-thigh",
+  "before": "a fitted gown of sea-green silk that fully covers the bust, split to the thigh, a belt of glass pearl-flasks, gold anklets",
+  "after": "a fitted gown of sea-green silk that fully covers the bust, split to mid-thigh, a belt of glass pearl-flasks, gold anklets"
+ },
+ {
+  "slug": "mermen",
+  "index": 17,
+  "name": "The Siren of the Rocks",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt and cover: a sheer skirt split to the hip with nothing under it, and she kneels; the sheer silk over an opaque underskirt, the slit to mid-thigh",
+  "before": "a bodice of pearl strands and silver scale that fully covers the bust, a long skirt of sheer sea silk split to the hip, a pearl circlet",
+  "after": "a bodice of pearl strands and silver scale that fully covers the bust, a long skirt of sheer sea silk over an opaque pearl-grey underskirt, split to mid-thigh, a pearl circlet"
+ },
+ {
+  "slug": "mermen",
+  "index": 19,
+  "name": "The Kraken",
+  "file": "table",
+  "field": "body",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon upright at most ~1.3x the figure); the boss keeps grandeur by height",
+  "before": "a colossal kraken risen from the sea, a vast domed mantle of deep red-brown skin streaked with darker veins, a forest of huge sucker-lined tentacles thrashing around it, one wrapped round a broken mast",
+  "after": "a colossal kraken risen from the sea, a vast domed mantle of deep red-brown skin streaked with darker veins, huge sucker-lined tentacles coiled close round it, one wrapped round a short broken length of mast"
+ },
+ {
+  "slug": "mermen",
+  "index": 20,
+  "name": "Coral-wand mermaid",
+  "file": "table",
+  "field": "clothes",
+  "why": "cover: a fitted bodysuit gets full-length legs (E-0206 art rules); the hurt box already tears it below the knee",
+  "before": "a high-necked fitted bodysuit of sea-green scale-patterned silk, a short cape of white sea silk, gold arm rings",
+  "after": "a high-necked fitted bodysuit of sea-green scale-patterned silk with full-length legs, a short cape of white sea silk, gold arm rings"
+ },
+ {
+  "slug": "mermen",
+  "index": 22,
+  "name": "Sawfin sharkman",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Tiger of the Reef's straight thrust at full reach, pointing at the enemy, near word for word; now a sawing pull)",
+  "before": "a step to the right, the sawfish bill thrust straight out at full reach, the saw teeth toward the enemy",
+  "after": "a step to the right, the sawfish bill laid level at full reach and drawn back across the enemy in a sawing pull, the body leaning back"
+ },
+ {
+  "slug": "mermen",
+  "index": 29,
+  "name": "The Dragon Turtle",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "a colossal dragon turtle standing high on four thick scaled legs, a domed shell of deep green ridged with coral spikes, a long scaled neck, a thick spiked tail",
+  "after": "a colossal dragon turtle standing high on four thick scaled legs, short-bodied, a high domed shell of deep green ridged with coral spikes, a long scaled neck, a thick spiked tail"
+ },
+ {
+  "slug": "mermen",
+  "index": 29,
+  "name": "The Dragon Turtle",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "a colossal dragon turtle standing high on four thick scaled legs, short-bodied, a high domed shell of deep green ridged with coral spikes, a long scaled neck, a thick spiked tail",
+  "after": "a colossal dragon turtle standing high on four thick scaled legs, short-bodied, a high domed shell of deep green ridged with coral spikes, a long scaled neck carried upright, a short spiked tail curled close"
+ },
+ {
+  "slug": "mermen",
+  "index": 31,
+  "name": "The Kraken's Bride",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon upright at most ~1.3x the figure); the boss keeps grandeur by height",
+  "before": "a long whalebone goad in her right hand; at her side a young kraken as big as a horse, its tentacles coiled round her feet",
+  "after": "a long whalebone goad in her right hand; at her side a young kraken whose mantle reaches her hip, its tentacles coiled round her feet"
+ },
+ {
+  "slug": "mermen",
+  "index": 31,
+  "name": "The Kraken's Bride",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
+  "before": "a bodice of dark scale plates that fully covers the bust, a short skirt of hanging gold chains over sea-silk, gold arm rings",
+  "after": "a bodice of dark scale plates that fully covers the bust, a short skirt of hanging gold chains over sea-silk, over fitted shorts reaching to mid-thigh in the same colour, gold arm rings"
+ }
+]

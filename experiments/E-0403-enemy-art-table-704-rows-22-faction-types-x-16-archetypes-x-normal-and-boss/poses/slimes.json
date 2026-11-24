@@ -1,0 +1,634 @@
+[
+ {
+  "name": "Wall jelly",
+  "rank": "normal",
+  "archetype": "Guardian",
+  "held": [],
+  "poses": {
+   "idle": "squatting on its broad jelly base, the dense wall drawn up tall, the dented shields hanging inside it, the two slit eyes high and turned right",
+   "hurt": "rocked back on its jelly base, the wall dented in on the right side, wobbling, droplets flying, the slit eyes squeezed shut",
+   "cry": "risen to its full height on its jelly base, the top of the wall rearing forward toward the right, the slit eyes narrowed, the jelly heaving",
+   "kneel": "sagged low on its jelly base, the wall slumped and lopsided, the shields sunk, the slit eyes half shut, still facing right",
+   "windup": "on its jelly base, the wall leaned back to the left, the top curled back, heaving up its weight",
+   "attack": "on its jelly base, the whole wall toppling forward to the right, the top slamming down at full reach, the shields inside it leading",
+   "corpse": "a spilled, deflated green puddle pooled where it stood, the dented shields and spear tips lying in it, the slit eyes blank",
+   "castWindup": "on its jelly base, the wall drawn in thick and dense, the base spreading wide and gripping the ground, the eyes narrowed",
+   "cast": "on its jelly base, the wall shoved forward to the right at full reach in a heaving surge, the shields inside pressed to its front"
+  }
+ },
+ {
+  "name": "The Engulfing Mound",
+  "rank": "boss",
+  "archetype": "Guardian",
+  "held": [],
+  "poses": {
+   "idle": "settled on its wide jelly base, the dense teal mound swelling tall, the trapped knight upright in its core, the slit eyes near its crown turned right",
+   "hurt": "rocked back on its jelly base, the mound dented on the right side, quivering, droplets flying, the slit eyes squeezed narrow",
+   "cry": "swelled up tall on its jelly base, the crown of the mound leaning over to the right, the slit eyes glaring, the trapped knight's sword raised inside",
+   "kneel": "sagged low on its jelly base, the mound slumped and spreading, the trapped knight sunk in its core, the eyes dim, still on the right",
+   "windup": "on its jelly base, the mound drawn back and up to the left, the crown curling over, gathering its weight",
+   "attack": "on its jelly base, the mound surging forward to the right, its crown crashing down at full reach to engulf, the knight inside leaning with it",
+   "corpse": "a spilled, deflated teal pool left where it stood, the knight in plate lying in it with the swords and helmets, the slit eyes blank",
+   "castWindup": "on its jelly base, the mound swelling wider and denser, the knight inside raising his sword before him, the slit eyes narrowed",
+   "cast": "on its jelly base, the mound pushed out to the right at full reach in a wall of jelly, the trapped knight's sword thrust forward inside it"
+  },
+  "splash": {
+   "expression": "a terrible, looming stillness over the viewer, the long slit eyes narrowed near its crown",
+   "pose": "swelling up over the viewer from its broad jelly base, the crown of the mound curling forward, the trapped knight upright in its core with his sword raised toward the viewer"
+  }
+ },
+ {
+  "name": "Lead-slime brute",
+  "rank": "normal",
+  "archetype": "Heavyweight",
+  "held": [],
+  "poses": {
+   "idle": "risen on his broad jelly base, the anvil fists hanging at his sides, the chest thrust out, the dark core showing, a slow menacing glare right",
+   "hurt": "rocked back on his jelly base, the chest dented in on the right, the iron pauldron knocked crooked, the fists raised to guard, grimacing",
+   "cry": "risen tall on his jelly base, both anvil fists raised at head height, the chest swelling, the mouth wide in a gurgling roar toward the right",
+   "kneel": "slumped low into his jelly base, the body bowed, one anvil fist planted on the ground, the other on the base, glaring right",
+   "windup": "rising tall on his stretched jelly base, both anvil fists locked together before his chest, the body leaned back",
+   "attack": "crashing forward to the right off his jelly base, both anvil fists hammered down together at full reach, the body stretched after them",
+   "corpse": "a spilled, deflated grey-violet puddle pooled where it stood, the iron pauldron, belt and lead shot lying in it, a limp fist at its edge",
+   "castWindup": "on his jelly base, the right anvil fist drawn back across his chest to his left shoulder, the arm jelly bunched thick, the body twisted",
+   "cast": "on his jelly base, the right anvil fist shot out to the right at full reach in a long stretching punch, the arm thinned to a rope of jelly"
+  }
+ },
+ {
+  "name": "The Crushing Mother",
+  "rank": "boss",
+  "archetype": "Heavyweight",
+  "held": [],
+  "poses": {
+   "idle": "risen from her broad jelly base, the dark purple mass upright, the two barrel fists held low at her sides, the violet slit eyes on the right",
+   "hurt": "rocked back on her jelly base, the mass dented on the right side, the barrel fists flung out wide, droplets flying, the eyes squeezed narrow",
+   "cry": "stretched tall on her jelly base, both barrel fists raised to head height and pounded together, the slit eyes fierce on the right",
+   "kneel": "slumped low on her jelly base, the mass sagging, both barrel fists resting on the ground before her, the slit eyes on the right",
+   "windup": "risen on her jelly base, the right barrel fist drawn across her mass to the left side, the left fist braced on the ground",
+   "attack": "lurching to the right on her jelly base, the right barrel fist swung level at full reach, the crushed armour inside it leading",
+   "corpse": "a spilled, deflated dark purple puddle pooled where it stood, the crushed armour plates and broken spears lying in it, the eyes blank",
+   "castWindup": "stretched tall on her jelly base, both barrel fists lifted together before her mass at head height, about to come down",
+   "cast": "slumped forward on her base, both barrel fists pounded into the ground before her to the right at arm's length, the mass flattened"
+  },
+  "splash": {
+   "expression": "a terrifying rise over the viewer, the violet slit eyes narrowed deep in the mass",
+   "pose": "risen to her full towering height on her broad jelly base, both barrel fists lifted high above, about to come down on the viewer, the mass leaning forward"
+  }
+ },
+ {
+  "name": "Slime-ridden wolf",
+  "rank": "normal",
+  "archetype": "Rogue",
+  "held": [],
+  "poses": {
+   "idle": "crouched on its haunches, the forelegs braced, the two blade tendrils curled close beside the forepaws, the head low and turned right, slime dripping from the fangs",
+   "hurt": "twisted back on its haunches, a forepaw lifted, the tendrils flung wide, the head jerked aside, twitching",
+   "cry": "planted on all four paws, the head thrust toward the right, the jaws wide in a gurgling snarl, the two tendrils raised and quivering",
+   "kneel": "sunk on its belly, the legs folded under, the tendrils limp on the ground, the lime eyes still fixed right, twitching",
+   "windup": "crouched low on its haunches, the two blade tendrils drawn back upright beside its head, the body coiled, the eyes on the right",
+   "attack": "lunging right off its hind legs, the two blade tendrils whipped forward at full reach one after the other, the jaws open",
+   "corpse": "slumped dead on its side in a heap, the legs limp, the tendrils melted into a lime puddle beneath, the eyes blank",
+   "castWindup": "flattened low on all four paws, the hackles twitching, the tendrils wrapped round its forelegs, the head turned right",
+   "cast": "springing right off all four paws, the body stretched long, the jaws gaping at full reach, the slime tendrils streaming behind"
+  }
+ },
+ {
+  "name": "The Silk Ooze",
+  "rank": "boss",
+  "archetype": "Rogue",
+  "held": [],
+  "poses": {
+   "idle": "risen from her wide glossy puddle, the knife tendrils held crossed before her waist, the hips swaying, a hungry predatory smile right",
+   "hurt": "leaning back from a blow in her puddle, the jelly dented on the right side, one forearm tendril torn short, the other flung wide, hissing",
+   "cry": "risen tall from her puddle, both knife tendrils raised at head height, the crimson eyes narrowed, the full lips curled in a cruel snarl toward the right",
+   "kneel": "slumped low into her puddle, the body bowed, one knife tendril braced on the ground, the other across her waist, glaring right",
+   "windup": "risen from her puddle, both knife tendrils crossed before her chest, the body twisted to the left",
+   "attack": "surging to the right from her puddle, both knife tendrils slashing out at full reach in a quick flurry, one high, one low",
+   "corpse": "a spilled, deflated rose puddle pooled where it stood, the silk sash, rings and small knives lying in it, a limp hand at its edge",
+   "castWindup": "risen tall from her puddle, one knife tendril raised beside her face, the other low at her hip, a cruel smile",
+   "cast": "a gliding spin to the right on her puddle, both knife tendrils whipped round in a long cut at full reach"
+  },
+  "splash": {
+   "expression": "a hungry, predatory smile at the viewer, the crimson eyes narrowed, the full lips parted",
+   "pose": "rising from her glossy puddle in a sinuous twist, the hips turned away and the shoulders toward the viewer, both knife tendrils fanned out wide on either side"
+  }
+ },
+ {
+  "name": "Slime-filled soldier",
+  "rank": "normal",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "sword"
+  ],
+  "poses": {
+   "idle": "greaved legs planted apart, the sword held low in its slime hand at its side, the helm turned right, the cold slit eyes inside it",
+   "hurt": "rocked back on its left leg, slime bulging from a dented joint, the breastplate knocked crooked, the sword swung out wide",
+   "cry": "greaved legs planted apart, the sword raised in its slime fist to head height, the helm tipped back, slime gurgling from the gaps",
+   "kneel": "down on one greaved knee, the sword planted point-down beside it, the slime hand on the hilt, the helm bowed, still glaring right",
+   "windup": "greaved legs apart, the sword drawn back upright beside its right shoulder, the slime arm stretched long, the helm turned right",
+   "attack": "a stiff stride to the right, the sword chopped down in a diagonal at full reach, the slime arm stretching past a man's reach",
+   "corpse": "collapsed dead in a heap of empty armour, the helm rolled off, slime spilled flat from the joints, the sword fallen beside it, the eyes blank",
+   "castWindup": "greaved legs apart, the sword held level before the breastplate, the slime arm drawn in close, the point aimed right",
+   "cast": "a stiff lunge to the right, the sword thrust straight out at full reach, the slime arm stretching long out of the vambrace"
+  }
+ },
+ {
+  "name": "The Slime Knight",
+  "rank": "boss",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "greatsword"
+  ],
+  "poses": {
+   "idle": "risen on his jelly base, the greatsword held upright in his right hand, half sunk in the arm, the crown on his head, a cold arrogant glare right",
+   "hurt": "rocked back on his jelly base, the breastplate torn open on the chest, the jelly dented, the greatsword swung wide, grimacing",
+   "cry": "risen tall on his jelly base, the greatsword raised upright in his right fist to head height, the left fist on the breastplate, a cold shout",
+   "kneel": "slumped low into his jelly base, the greatsword planted point-down before him, both gauntlets on the hilt, the crown slipping, glaring right",
+   "windup": "on his jelly base, the greatsword drawn back upright beside his right shoulder in both hands, the body turned",
+   "attack": "surging to the right on his jelly base, the greatsword swept level in both hands at full reach, past the end of its swing",
+   "corpse": "a spilled, deflated teal puddle pooled where it stood, the breastplate, pauldrons and crown lying in it, the greatsword across it",
+   "castWindup": "on his jelly base, the greatsword held upright before his face in both hands, the crossguard at his chin, the eyes cold",
+   "cast": "on his jelly base, the greatsword thrust straight out to the right at full reach, the arm stretching long, pointing at the enemy"
+  },
+  "splash": {
+   "expression": "an arrogant, cold contempt down at the viewer, the pale eyes narrowed under the stolen crown",
+   "pose": "a duellist's lunge toward the viewer on his stretched jelly base, the greatsword thrust diagonally across the panel at the viewer, the left gauntlet raised behind"
+  }
+ },
+ {
+  "name": "Amber spitter",
+  "rank": "normal",
+  "archetype": "Sniper",
+  "held": [],
+  "poses": {
+   "idle": "sitting on its flat jelly base, the dome squashed a little, the toothed maw pursed shut, a mean narrow-eyed glare right",
+   "hurt": "on its base, the jelly dented in on the right side, wobbling, droplets flying, the slit eyes squeezed shut, the maw clenched",
+   "cry": "on its base, stretched up tall, the toothed maw wide open in a gurgling snarl toward the right, the slit eyes narrowed",
+   "kneel": "sagged low on its flat base, the dome slumped and lopsided, the core dim, the slit eyes half shut, still glaring right",
+   "windup": "on its base, the dome stretched tall and leaned back to the left, the cheeks puffed full, the maw pursed",
+   "attack": "on its base, the dome thrust forward to the right, the toothed maw wide open toward the enemy at full reach, the cheeks flattened as it spits",
+   "corpse": "a spilled, deflated amber puddle flat on the ground, the coins and bone lying in it, the slit eyes blank and flat",
+   "castWindup": "on its base, the dome swollen huge and round, leaned back, the toothed maw pointed up, the eyes squeezed narrow",
+   "cast": "on its base, the dome thrust up and forward, the maw wide open and pointed up to the right, the body squashed from the effort"
+  }
+ },
+ {
+  "name": "The Long Spitter",
+  "rank": "boss",
+  "archetype": "Sniper",
+  "held": [],
+  "poses": {
+   "idle": "resting on its coils, the body raised in an S like a cobra, the hood half spread, the head facing right, the fanged maw shut",
+   "hurt": "the coils jolted back to the left, a dent in its right side, droplets flying, the head thrown back, the slit eyes squeezed shut",
+   "cry": "reared up tall on its coils, the hood flared wide, the fanged maw gaping open in a hiss toward the right",
+   "kneel": "slumped low over its coils, the hood folded, the head drooping to the right, the maw half open, still glaring right",
+   "windup": "low on its coils, the neck drawn back to the left like a spring, the hood flared, the maw shut, the throat swollen",
+   "attack": "braced on its coils, the head drawn level and thrust to the right at full reach, the fanged maw wide open as it spits, the hood flared",
+   "corpse": "the coils collapsed dead in a low heap in a spilled green puddle, the head lying across them, the hood folded, the old bones in it, the eyes blank",
+   "castWindup": "reared up on its coils, the hood flared wide, the head tilted back, the throat swollen full",
+   "cast": "leaned forward over its coils, the fanged maw wide open and aimed up to the upper right, the hood flared, the throat squeezing"
+  },
+  "splash": {
+   "expression": "a cold, terrifying predator's stare at the viewer, the hood flared, the slit-pupilled eyes narrowed",
+   "pose": "reared high like a striking cobra over its coiled body, the hood flared wide, the head lowered toward the viewer, the fanged maw opening, ready to spit"
+  }
+ },
+ {
+  "name": "Spout ooze",
+  "rank": "normal",
+  "archetype": "Shooter",
+  "held": [],
+  "poses": {
+   "idle": "sitting on its round jelly base, the ring of spouts on top tilted toward the right, a spiteful little scowl, the slit eyes narrowed",
+   "hurt": "on its base, the jelly dented in on the right side, the spouts knocked crooked, wobbling, the slit eyes squeezed shut",
+   "cry": "on its base, puffed up tall, the spouts standing straight up, the sharp-cornered mouth open in a squeaky snarl toward the right",
+   "kneel": "sagged low on its round base, the spouts drooping, the jelly slumped, the slit eyes half shut, still glaring right",
+   "windup": "on its base, squashed low and swelling, the ring of spouts tipped back, the cheeks puffed",
+   "attack": "on its base, the body tipped forward to the right, the ring of spouts aimed level at the enemy at full reach, the jelly squeezed as it sprays",
+   "corpse": "a spilled, deflated lime puddle flat on the ground, the hardened spouts lying broken in it, the slit eyes blank",
+   "castWindup": "on its base, swollen round and tall, every spout puffed out, the slit eyes squeezed tight with effort",
+   "cast": "on its base, squashed flat and tipped to the right, the whole ring of spouts aimed up over the right, the jelly pumping"
+  }
+ },
+ {
+  "name": "The Acid Archeress",
+  "rank": "boss",
+  "archetype": "Shooter",
+  "held": [],
+  "poses": {
+   "idle": "standing on her jelly base, the right hand raised at chest height with the fingertips curled, the left hand on her hip, a cold mocking sneer right",
+   "hurt": "leaning back on her jelly base, the archer's bracer knocked loose, the jelly of the arm dented, the right hand raised to guard, sneering in pain",
+   "cry": "planted on her jelly base, the right arm thrust out toward the right with the fingers spread, the left fist on her hip, a mocking laugh",
+   "kneel": "sunk low into her jelly base, the body bowed, the left hand braced on the ground, the right fingers still pointed right, sneering",
+   "windup": "on her jelly base, side on, the right hand drawn back beside her ear, the fingertips pinched together, the left arm pointing right",
+   "attack": "on her jelly base, the right arm flicked forward at full reach to the right, the fingers just flung open, the jelly of the arm stretched",
+   "corpse": "a spilled, deflated green puddle pooled where it stood, the bracer, green silk and arrowheads lying in it, a limp hand at its edge",
+   "castWindup": "on her jelly base, both hands raised before her chest, the fingertips curled and dripping, the ponytail swinging",
+   "cast": "on her jelly base, both arms flung out to the right at full reach in turn, the fingers flicking open, the body twisting with them"
+  },
+  "splash": {
+   "expression": "a cold, mocking sneer at the viewer, the lime eyes narrowed, one brow raised",
+   "pose": "a twisting stance on her jelly base, the weight on the back foot, the right arm stretched straight at the viewer with two fingers aimed, the slime ponytail swinging behind"
+  }
+ },
+ {
+  "name": "Glob lobber",
+  "rank": "normal",
+  "archetype": "Thrower",
+  "held": [
+   "glob"
+  ],
+  "poses": {
+   "idle": "rearing on its jelly base, one thick pseudopod raised to head height holding a torn-off glob, the slit eyes cold on the right",
+   "hurt": "rocked back on its base, the jelly dented on the right side, the glob clutched in close, droplets flying, the slit eyes shut",
+   "cry": "stretched tall on its base, the pseudopod shaking the glob at head height toward the right, the slit eyes narrowed, the jelly heaving",
+   "kneel": "sagged low on its base, the mass slumped, the glob resting on the ground under the pseudopod, the slit eyes on the right",
+   "windup": "rearing on its base, the pseudopod drawn back beside its upper mass holding the glob, the body leaned to the left",
+   "attack": "leaning forward to the right on its base, the pseudopod flung out at full reach, the glob just leaving its tip",
+   "corpse": "a spilled, deflated violet puddle flat on the ground, the stones and teeth lying in it, the glob melted at its edge, the slit eyes blank",
+   "castWindup": "on its base, a second glob torn loose from its side, both globs held up on two pseudopods, the slit eyes narrowed",
+   "cast": "lunging on its base, two pseudopods flung forward to the right at full reach, both globs just leaving them"
+  }
+ },
+ {
+  "name": "The Hoarder",
+  "rank": "boss",
+  "archetype": "Thrower",
+  "held": [
+   "crown"
+  ],
+  "poses": {
+   "idle": "squatting on its broad jelly base, a gold crown held up in one thick pseudopod at its side, coins and swords drifting inside, the slit eyes greedy on the right",
+   "hurt": "rocked back on its base, the jelly dented on the right side, coins shaken loose, the crown clutched to its mass, the eyes squeezed narrow",
+   "cry": "swelled tall on its base, both pseudopods raised, one shaking the crown at head height toward the right, the slit eyes wide",
+   "kneel": "sagged low on its base, the mass slumped, the crown held close, the pseudopods drooping to the ground, the eyes on the right",
+   "windup": "on its base, the pseudopod drawn back beside its mass with the crown, the body twisted to the left, ready to fling",
+   "attack": "lurching to the right on its base, the pseudopod flung forward at full reach, the crown just leaving its tip",
+   "corpse": "a spilled, deflated gold puddle pooled where it stood, the coins, crowns, cups and swords lying in it, the slit eyes blank",
+   "castWindup": "on its base, the crown held in one pseudopod, the other dragging a sword up out of its own jelly, the eyes greedy",
+   "cast": "on its base, both pseudopods flung forward to the right at full reach, the crown and a sword just leaving them, coins spilling"
+  },
+  "splash": {
+   "expression": "a greedy, terrifying swell over the viewer, the gold slit eyes glinting high in its mass",
+   "pose": "heaving up tall on its broad base, a gold crown held out toward the viewer on one pseudopod, the other raised high clutching a sword, the hoard glittering inside"
+  }
+ },
+ {
+  "name": "Jelly brewer",
+  "rank": "normal",
+  "archetype": "Alchemist",
+  "held": [
+   "flask"
+  ],
+  "poses": {
+   "idle": "standing on her jelly base, the flask raised in her right hand at chest height, the left hand on the belt of flasks at her hip, a cruel knowing smile",
+   "hurt": "leaning back on her jelly base, the jelly dented on the right side, the flask clutched to her chest, a sunk flask knocked loose from her belt, wincing",
+   "cry": "planted on her jelly base, the flask raised in her right fist to head height, the left fist on her hip, a cruel laugh toward the right",
+   "kneel": "sunk low into her jelly base, the flask held in her lap in both hands, the head tilted, a cruel smile, the eyes on the right",
+   "windup": "on her jelly base, side on, the flask drawn back beside her ear in her right hand, the left arm pointing right",
+   "attack": "on her jelly base, the right arm thrown forward to the right at full reach, the hand just opened as the flask leaves it",
+   "corpse": "a spilled, deflated amber puddle flat on the ground, the apron-dress, flasks and corks lying in it, a limp hand at its edge, the eyes blank",
+   "castWindup": "on her jelly base, the flask held up before her face, a fingertip dipped in the flask's mouth, the heavy-lidded eyes narrowed",
+   "cast": "on her jelly base, the flask tipped out to the right at full reach, its open mouth toward the enemy, the left hand on her hip"
+  }
+ },
+ {
+  "name": "The Rot Vat",
+  "rank": "boss",
+  "archetype": "Alchemist",
+  "held": [],
+  "poses": {
+   "idle": "squatting on its broad jelly base, the copper vat in its chest, a pseudopod dipped into the vat, the slit eyes above it turned right",
+   "hurt": "rocked back on its base, the jelly dented on the right side, the copper vat knocked crooked inside, droplets flying, the eyes squeezed shut",
+   "cry": "swelled tall on its base, two pseudopods raised to head height, the copper vat thrust forward in its chest, the eyes glaring right",
+   "kneel": "sagged low on its base, the mass slumped round the copper vat, the pseudopods limp on the ground, the eyes dim, still facing right",
+   "windup": "on its base, a pseudopod scooping a glob of brew from the copper vat, drawn across its mass to the left",
+   "attack": "heaved to the right on its base, the pseudopod lobbed up and over at full reach, a glob of brew arcing from its tip, the copper vat inside",
+   "corpse": "a spilled, deflated yellow-green puddle pooled where it stood, the copper vat tipped over in it with the pipes and goggles, the eyes blank",
+   "castWindup": "on its base, two pseudopods gripping the rim of the copper vat inside it, the mass swelling, the slit eyes narrowed",
+   "cast": "on its base, the whole mass leaned forward to the right, the copper vat tipped toward the enemy at full reach, its mouth emptying"
+  },
+  "splash": {
+   "expression": "a looming, bubbling menace over the viewer, the slit eyes narrowed above the copper vat",
+   "pose": "squatting wide and heavy on its base, the copper vat in its chest tipped toward the viewer, one pseudopod raised with a dripping scoop of brew, about to fling it"
+  }
+ },
+ {
+  "name": "Hooded jelly",
+  "rank": "normal",
+  "archetype": "Hexer",
+  "held": [],
+  "poses": {
+   "idle": "standing tall on the pooled base of its jelly cloak, the hooded shape upright and narrow, swaying, the slit eyes deep in the hood, turned right",
+   "hurt": "rocked back on its pooled base, the jelly cloak dented on the right side, the hood tipped back, droplets flying, the eyes squeezed narrow",
+   "cry": "risen tall on its pooled base, the hood thrust forward toward the right, two arm-folds of jelly raised wide at head height like a cloak",
+   "kneel": "sagged low on its pooled base, the hooded shape bowed, the cloak folds slumped, the slit eyes still fixed right",
+   "windup": "standing on its pooled base, both cloak folds spread open wide at its sides, the hood leaned back",
+   "attack": "gliding to the right on its pooled base, the hood thrust forward at full reach, the cloak folds closing round the enemy like arms",
+   "corpse": "a spilled, deflated crimson-violet puddle flat on the ground, the monk's cord lying in it, the empty hood flattened, the eyes blank",
+   "castWindup": "standing still on its pooled base, the hood bowed low, the cloak folds drawn tight round it, the slit eyes narrowed",
+   "cast": "standing on its pooled base, the hood lifted and turned to the right, the cloak folds parted, the slit eyes wide and staring at the enemy"
+  }
+ },
+ {
+  "name": "The Dreaming Ooze",
+  "rank": "boss",
+  "archetype": "Hexer",
+  "held": [],
+  "poses": {
+   "idle": "settled on its broad jelly base, the vast violet mass looming, the sleeping faces drifting inside, the long slit eyes at its crown turned right",
+   "hurt": "rocked back on its base, the mass dented on the right side, the drifting faces shaken, droplets flying, the slit eyes squeezed shut",
+   "cry": "swelled up tall on its base, the crown leaning toward the right, the slit eyes wide, the sleeping faces inside pressed forward",
+   "kneel": "sagged low on its base, the mass slumped and spreading, the faces sunk deep, the slit eyes half closed, still on the right",
+   "windup": "on its base, the crown drawn back to the left, a thick pseudopod raised beside it, the faces drifting",
+   "attack": "lurching to the right on its base, a thick pseudopod swung down at full reach, the mass leaning after it",
+   "corpse": "a spilled, deflated violet pool left where it stood, the pale sleeping faces lying still in it, the slit eyes blank",
+   "castWindup": "on its base, the mass drawn in and still, the slit eyes closed, the sleeping faces inside turning toward the right",
+   "cast": "on its base, the mass leaned forward to the right, the slit eyes opened wide, the dreaming faces pressed to its front toward the enemy"
+  },
+  "splash": {
+   "expression": "a terrifying, dreaming calm over the viewer, the long violet slit eyes half lidded",
+   "pose": "rising vast over the viewer from its broad base, the mass leaning in, the sleeping faces drifting toward the viewer in its depths, the slit eyes at its crown"
+  }
+ },
+ {
+  "name": "Acid geyser",
+  "rank": "normal",
+  "archetype": "Area Damage Wizard",
+  "held": [],
+  "poses": {
+   "idle": "squatting on its broad jelly base, the hardened chimney spout upright on top, the slit eyes at its base turned right, the jelly heaving",
+   "hurt": "rocked back on its base, the jelly dented on the right side, the spout tipped crooked, wobbling, the slit eyes squeezed shut",
+   "cry": "stretched up tall on its base, the chimney spout jutting straight up, the jelly shuddering, the slit eyes glaring right",
+   "kneel": "sagged low on its base, the jelly slumped, the spout leaning over, the slit eyes half shut, still on the right",
+   "windup": "on its base, the body squashed and leaned back to the left, the spout tipped toward the right",
+   "attack": "on its base, the body lunging to the right, the hardened chimney spout jabbed forward at full reach like a horn",
+   "corpse": "a spilled, deflated lime puddle flat on the ground, the broken chimney spout lying in it, the slit eyes blank",
+   "castWindup": "on its base, the jelly swelled round and shuddering, the chimney spout straight up, the slit eyes squeezed tight",
+   "cast": "on its base, the jelly squashed flat, the chimney spout tipped up toward the upper right, jolted by the spurt over the enemy line"
+  }
+ },
+ {
+  "name": "The Flood",
+  "rank": "boss",
+  "archetype": "Area Damage Wizard",
+  "held": [],
+  "poses": {
+   "idle": "rising on its spreading jelly base, the wave-shaped mass curled over at its crest, the anchor drifting inside, the slit eyes in the curl turned right",
+   "hurt": "rocked back on its base, the wave dented on the right side, the crest flattened, planks shaken loose inside, the eyes squeezed narrow",
+   "cry": "rearing up tall on its base, the crest curling forward over the right, the slit eyes wide in the curl, the anchor swinging inside",
+   "kneel": "sagged low on its base, the wave slumped and spreading, the crest drooping, the slit eyes dim, still on the right",
+   "windup": "on its base, the wave drawn back to the left, the crest curled tight, gathering, the anchor sinking inside",
+   "attack": "on its base, the crest lashed forward to the right at full reach like the lip of a breaking wave, the anchor swinging inside",
+   "corpse": "a spilled, deflated sea-teal pool left where it stood, the anchor, oars and planks lying in it, the slit eyes blank",
+   "castWindup": "rearing tall on its base, the crest lifted and curling over its own top, the whole mass leaned back",
+   "cast": "on its base, the whole wave breaking forward over the right, the crest thrown down at full reach, the base surging after it"
+  },
+  "splash": {
+   "expression": "a terrifying rise over the viewer, the pale slit eyes glaring from inside the curling crest",
+   "pose": "rearing up into a towering wave over the viewer, the crest curling forward above, the ship's anchor and planks drifting inside, about to break on the viewer"
+  }
+ },
+ {
+  "name": "Glow jelly",
+  "rank": "normal",
+  "archetype": "Single Target Wizard",
+  "held": [],
+  "poses": {
+   "idle": "floating a hand above the ground, the clear bell upright, the ribbon tendrils hanging below to the ground, the bright core inside watching right",
+   "hurt": "knocked aside in the air, the bell dented on the right side, the ribbon tendrils flung back, the core dimmed",
+   "cry": "floating up tall, the bell flared wide, the ribbon tendrils lifted and spread at its sides, the core turned toward the right",
+   "kneel": "sunk to the ground, the bell slumped low, the ribbon tendrils pooled round it, the core dim, still turned right",
+   "windup": "hovering low, the bell squeezed narrow and tall, the ribbon tendrils drawn up close, the core bright",
+   "attack": "drifting to the right, hovering low, two ribbon tendrils lashed out at full reach, stinging",
+   "corpse": "a spilled, deflated rose-violet puddle flat on the ground, the ribbon tendrils lying limp across it, the core blank and dark",
+   "castWindup": "hovering low, the bell pulsed wide open, the ribbon tendrils gathered under it, the core swelling inside",
+   "cast": "hovering low, the bell tipped forward to the right, the core thrust toward the front of the bell, the tendrils swept back"
+  }
+ },
+ {
+  "name": "The Eye in the Ooze",
+  "rank": "boss",
+  "archetype": "Single Target Wizard",
+  "held": [],
+  "poses": {
+   "idle": "settled on its trailing tendrils, the round dark mass upright, the great gold eye in its centre turned right, the cracked crown drifting near it",
+   "hurt": "rocked back on its tendrils, the mass dented on the right side, the great eye squeezed shut, droplets flying",
+   "cry": "risen tall on its tendrils, the mass swelled round, the great eye wide open and glaring right, the tendrils lashing",
+   "kneel": "sagged low on its tendrils, the mass slumped, the great eye half lidded, still turned right",
+   "windup": "on its tendrils, the mass drawn back to the left, two tendrils raised beside it, the great eye narrowed",
+   "attack": "surging to the right on its tendrils, two long tendrils whipped forward at full reach, the great eye following them",
+   "corpse": "a spilled, deflated dark teal puddle pooled where it stood, the great eye lying blank and dull in it, the cracked crown beside it",
+   "castWindup": "on its tendrils, the mass drawn tight round the great eye, the slit pupil narrowing, the tendrils braced on the ground",
+   "cast": "on its tendrils, the mass leaned forward to the right, the great eye opened wide toward the enemy, the slit pupil fixed"
+  },
+  "splash": {
+   "expression": "a cold, terrifying stare into the viewer, the great gold eye wide, the slit pupil narrowed",
+   "pose": "drifting low with the tendrils curled beneath it, the great eye turned full on the viewer, the cracked crown and old coins circling the eye"
+  }
+ },
+ {
+  "name": "Acid-blade slime",
+  "rank": "normal",
+  "archetype": "Frontline Mage",
+  "held": [],
+  "poses": {
+   "idle": "risen on his jelly base, the right forearm blade held low at his side, dripping, the left fist raised before his chest, a cold cutting glare right",
+   "hurt": "rocked back on his jelly base, the jelly of the chest dented, the gorget knocked crooked, the arm blade swept wide, grimacing",
+   "cry": "risen tall on his jelly base, the arm blade raised upright at head height, the left fist clenched, the mouth open in a cold shout toward the right",
+   "kneel": "slumped low into his jelly base, the arm blade planted point-down beside him, the left hand braced on the base, glaring right",
+   "windup": "on his jelly base, the arm blade held low across his body, its point by his left hip, the body coiled",
+   "attack": "surging to the right on his jelly base, the arm blade swept up in a rising cut at full reach, the jelly of the arm stretching long",
+   "corpse": "a spilled, deflated lime puddle flat on the ground, the gorget and belt lying in it, the arm blade lying hardened at its edge, the eyes blank",
+   "castWindup": "on his jelly base, the arm blade held upright before his face, the left hand pressed to its flat, the eyes narrowed",
+   "cast": "on his jelly base, the arm blade lashed out to the right at full reach like a whip, the jelly arm stretched thin, cutting level"
+  }
+ },
+ {
+  "name": "The Corrosion",
+  "rank": "boss",
+  "archetype": "Frontline Mage",
+  "held": [],
+  "poses": {
+   "idle": "risen on his broad jelly base, both forearm blades held low and crossed before his thighs, the spur belt at his hips, a wrathful glare right",
+   "hurt": "rocked back on his jelly base, a pauldron knocked off, the jelly torn open on the chest, both arm blades flung wide, roaring",
+   "cry": "risen tall on his jelly base, both arm blades raised at head height and crossed, the chest thrust out, the mouth wide in a roar toward the right",
+   "kneel": "slumped low into his jelly base, both arm blades planted point-down before him, the head bowed, glaring right",
+   "windup": "on his jelly base, both arm blades drawn back across his chest to the left side, the body coiled",
+   "attack": "a heavy surge to the right on his jelly base, both arm blades scissoring forward at full reach, one high, one low",
+   "corpse": "a spilled, deflated green puddle pooled where it stood, the pitted pauldrons and spurs lying in it, both arm blades lying hardened beside it",
+   "castWindup": "on his jelly base, both arm blades raised upright beside his head side by side, the edges touching, the eyes narrowed",
+   "cast": "on his jelly base, the body reared tall, both arm blades chopped down together at full reach to the right, the arms stretching long"
+  },
+  "splash": {
+   "expression": "a wrathful, terrifying glare at the viewer, the yellow eyes burning, the jaw set hard",
+   "pose": "sunk low and spread wide on his jelly base, both acid arm blades swept out at either side and angled toward the viewer, the massive chest forward, the spur belt swinging"
+  }
+ },
+ {
+  "name": "Rose bud slime",
+  "rank": "normal",
+  "archetype": "Support Mage",
+  "held": [],
+  "poses": {
+   "idle": "sitting on its flat jelly base, the buds on top swaying, a smug little scowl, the slit eyes on the right",
+   "hurt": "on its base, the jelly dented in on the right side, wobbling, the buds bent, the slit eyes squeezed shut",
+   "cry": "on its base, stretched up tall, the buds standing up straight, the sharp-cornered mouth open in a squeaky battle cry",
+   "kneel": "sagged low on its flat base, the buds drooping, the slit eyes half shut, still glaring right",
+   "windup": "on its base, squashed low and leaned back, a short jelly tendril drawn back beside it",
+   "attack": "on its base, a short jelly tendril lashed out to the right at full reach, slapping, the mouth bared in a snarl",
+   "corpse": "a spilled, deflated pink puddle flat on the ground, the buds wilted, the petal lying in it, the eyes blank",
+   "castWindup": "on its base, puffed up round and tall, the buds standing up, the slit eyes closed",
+   "cast": "on its base, stretched up tall and leaned to the right, the buds open wide like a flower, the mouth open in a hum"
+  }
+ },
+ {
+  "name": "The Slime Queen",
+  "rank": "boss",
+  "archetype": "Support Mage",
+  "held": [
+   "sceptre"
+  ],
+  "poses": {
+   "idle": "upright from her jelly mound, the sceptre held upright in her right hand beside her, the left hand on her hip, a cold regal smile right",
+   "hurt": "leaning back from a blow in her jelly mound, the jelly dented on the right side, the bracelets knocked loose, the sceptre clutched to her chest, wincing",
+   "cry": "risen upright from her jelly mound, the sceptre raised in her right hand to head height, the left arm thrown out, sneering in triumph",
+   "kneel": "slumped low into her jelly mound, the body bowed, the sceptre held across her lap, the eyes on the right",
+   "windup": "upright from her jelly mound, the sceptre drawn back upright beside her right shoulder, the eyes cold",
+   "attack": "leaning forward to the right from her jelly mound, the sceptre swung forward at full reach in her right hand",
+   "corpse": "a spilled, deflated violet puddle pooled where it stood, the crown, sceptre, gold breastplate and bracelets lying in it, a limp hand of jelly at its edge",
+   "castWindup": "upright from her jelly mound, both hands cupped before her chest around the sceptre, the eyes closed",
+   "cast": "leaning forward to the right from her jelly mound, the sceptre thrust out at full reach toward the enemy, the left arm spread wide behind"
+  },
+  "splash": {
+   "expression": "a cold, regal smile down at the viewer, the big pink eyes heavy-lidded and pitiless",
+   "pose": "rising tall from her jelly mound and leaning forward toward the viewer, the sceptre held out toward the viewer in her right hand, the left hand reaching with the fingers curled to seize, the slime hair flowing"
+  }
+ },
+ {
+  "name": "Rot-stump slime",
+  "rank": "normal",
+  "archetype": "Witch",
+  "held": [],
+  "poses": {
+   "idle": "standing on its gnarled roots, the hollow willow stump upright, black slime brimming over its rim in long strands, the slit eyes in the hollow turned right",
+   "hurt": "rocked back on its roots, bark split on the right side, slime slopping over the rim, the slit eyes squeezed shut",
+   "cry": "risen tall on its roots, slime heaving up out of the hollow, the strands flung wide, the slit eyes glaring right, creaking",
+   "kneel": "sagged low on its bent roots, the stump leaning, the slime sunk in the hollow, the strands hanging limp, the eyes still on the right",
+   "windup": "standing on its roots, a long strand of slime drawn up out of the hollow and curled back over the rim",
+   "attack": "lurching to the right on its roots, the long dripping strands whipped forward from the hollow at full reach like wet hair, snaring",
+   "corpse": "toppled dead on its side on its limp roots, the black slime spilled from the hollow in a puddle, the toadstools crushed, the eyes blank",
+   "castWindup": "standing still on its roots, the slime sunk low in the hollow, only the slit eyes showing over the rim, the strands drawn in",
+   "cast": "standing on its roots, the stump tipped forward to the right, the slime surging up over the rim toward the enemy, the strands reaching"
+  }
+ },
+ {
+  "name": "The Black Bile",
+  "rank": "boss",
+  "archetype": "Witch",
+  "held": [
+   "staff"
+  ],
+  "poses": {
+   "idle": "risen from her black pool, the staff held upright in her right hand beside her, the left hand at her waist, the strand veil hanging, a cold wicked stare",
+   "hurt": "leaning back from a blow in her black pool, the jelly dented on the right side, the veil strands torn, the staff tilted, wincing",
+   "cry": "risen tall from her black pool, the staff raised upright in her right fist, the left hand clawed toward the right, the mouth open in a curse",
+   "kneel": "sunk low into her black pool, the body bowed, leaning on the staff planted upright beside her, glaring right through the veil",
+   "windup": "risen from her pool, the staff drawn in upright close to her body in both hands, the veil swaying",
+   "attack": "leaning forward to the right from her pool, the staff swung down at full reach in both hands, its twisted head striking",
+   "corpse": "a spilled, deflated black puddle pooled where it stood, the lace bodice, silver rings and staff lying in it, a limp hand at its edge",
+   "castWindup": "risen from her pool, the staff upright in her right hand, the left hand raised beside her face, palm out, the violet eyes narrowed",
+   "cast": "risen from her pool, the staff upright in her right hand, the left arm thrust out to the right at full reach, the black fingers spread"
+  },
+  "splash": {
+   "expression": "a cold, wicked stare at the viewer through the veil of dripping strands, the violet eyes narrowed",
+   "pose": "rising tall from her black pool in a slow turn, the staff held out to one side, the left hand reaching toward the viewer through the dripping veil, the long body arched"
+  }
+ },
+ {
+  "name": "Amber-filled knight",
+  "rank": "normal",
+  "archetype": "Paladin",
+  "held": [
+   "round shield",
+   "mace"
+  ],
+  "poses": {
+   "idle": "armoured feet planted apart, the round shield held before it on the left arm, the mace low in its slime hand, the visor slit turned right",
+   "hurt": "rocked back on its left foot, a joint split and slime bulging out, the round shield jolted aside, the mace swung wide",
+   "cry": "armoured feet planted apart, the round shield braced, the mace raised in its slime fist to head height, slime oozing from the visor slit",
+   "kneel": "down on one armoured knee, the round shield planted upright before it, the mace on its thigh, the helm bowed, the slit still on the right",
+   "windup": "armoured feet planted apart, the round shield held before it, the mace drawn back upright beside its right pauldron",
+   "attack": "a steady step to the right, the round shield held to its chest, the mace swung down past its rim at full reach",
+   "corpse": "collapsed dead in a heap of empty plate, the great helm rolled off, amber slime spilled flat from the joints, the round shield and mace beside it",
+   "castWindup": "armoured feet planted apart, the round shield drawn close, slime seeping into a crack on the breastplate and sealing it, the mace low",
+   "cast": "a firm step to the right, the round shield thrust forward at full reach on its left arm, the mace low, slime bulging behind it"
+  }
+ },
+ {
+  "name": "The Gilded Slime",
+  "rank": "boss",
+  "archetype": "Paladin",
+  "held": [
+   "gilded shield",
+   "gold mace"
+  ],
+  "poses": {
+   "idle": "risen on his jelly base, the gilded shield on his left arm before him, the gold mace low in his right hand, the cape hanging, a triumphant glare right",
+   "hurt": "rocked back on his jelly base, the gilded plate torn open on the chest, the gilded shield jolted aside, the gold mace swung wide",
+   "cry": "risen tall on his jelly base, the gilded shield braced, the gold mace raised in his right fist to head height, the mouth wide in a booming sermon",
+   "kneel": "slumped low into his jelly base, the gilded shield planted upright before him, the gold mace across his belly, glaring right",
+   "windup": "on his jelly base, the gilded shield before his belly, the gold mace drawn back upright beside his right shoulder",
+   "attack": "surging to the right on his jelly base, the gilded shield to his chest, the gold mace swung level at full reach in a backhand blow",
+   "corpse": "a spilled, deflated gold puddle pooled where it stood, the gilded plate, white cape, gilded shield and gold mace lying in it, the medallion dull",
+   "castWindup": "on his jelly base, the gilded shield set upright before him, the gold mace pressed to the medallion in his chest, the head bowed",
+   "cast": "on his jelly base, the gilded shield driven forward to the right at full reach, his belly behind it, the gold mace raised beside it"
+  },
+  "splash": {
+   "expression": "a triumphant, imperious glare down at the viewer, the white-gold eyes shining, the heavy jaw raised",
+   "pose": "a wide planted stance on his broad jelly base, the gilded shield set before him and the gold mace raised beside his head, the white cape spread, preaching at the viewer"
+  }
+ },
+ {
+  "name": "Spawn-flinger",
+  "rank": "normal",
+  "archetype": "Animal Master",
+  "held": [
+   "spawn"
+  ],
+  "poses": {
+   "idle": "sitting on its round jelly base, the fist-sized spawn clinging to its side, a small scowl, the slit eyes glaring right",
+   "hurt": "on its base, the jelly dented on the right side, wobbling, the spawn clutched tight to its side, the slit eyes squeezed shut",
+   "cry": "on its base, stretched up tall, the spawn held up on a tendril at head height, both scowling toward the right",
+   "kneel": "sagged low on its round base, the spawn huddled against it, the slit eyes half shut, still glaring right",
+   "windup": "on its base, leaned back to the left, the spawn gripped in a short tendril drawn back beside it",
+   "attack": "on its base, a short tendril flung forward to the right at full reach, the spawn just leaving it toward the enemy",
+   "corpse": "a spilled, deflated teal puddle flat on the ground, the teeth lying in it, the little spawn melted at its edge, the eyes blank",
+   "castWindup": "on its base, the spawn held close on a tendril, a second little spawn budding on its other side, the eyes narrowed",
+   "cast": "on its base, leaned to the right, the spawn creeping out at full reach on the ground before it, a tendril pointing it on"
+  }
+ },
+ {
+  "name": "The Hive Mother",
+  "rank": "boss",
+  "archetype": "Animal Master",
+  "held": [
+   "brood"
+  ],
+  "poses": {
+   "idle": "towering on her broad jelly base, a few small slimes of her brood crawling round the base, the slit eyes at her crown turned right",
+   "hurt": "rocked back on her base, the mass dented on the right side, her brood scattered round the base, the slit eyes squeezed shut",
+   "cry": "swelled tall on her base, the crown leaning toward the right, her brood rearing up round the base, the eyes wide",
+   "kneel": "sagged low on her base, the mass slumped, her brood huddled against it, the slit eyes dim, still on the right",
+   "windup": "on her base, the mass leaned back, her brood bunched at the base and crouched to leap",
+   "attack": "on her base, the mass leaning to the right, three slimes of her brood leaping at the enemy at full reach, the rest crawling at her base",
+   "corpse": "a spilled, deflated rose-violet pool left where it stood, her brood lying still in it, the half-formed slimes melted, the slit eyes blank",
+   "castWindup": "on her base, the flanks swelling, new little slimes of her brood budding from them, the slit eyes narrowed",
+   "cast": "on her base, the flanks heaved, a wave of her brood spilling out across the ground to the right at full reach"
+  },
+  "splash": {
+   "expression": "a terrifying, brooding swell over the viewer, the long slit eyes narrowed at her crown",
+   "pose": "spread wide and low across the panel, her brood of many-coloured slimes pouring down her front toward the viewer, the slit eyes peering over them"
+  }
+ }
+]

@@ -1,0 +1,660 @@
+[
+ {
+  "name": "Briar wall",
+  "rank": "normal",
+  "archetype": "Guardian",
+  "held": [],
+  "poses": {
+   "idle": "standing on its heavy root-mass, the woven thorn wall drawn up tall, every crimson thorn turned outward, the seed-eyes glinting in the hollow, facing right",
+   "hurt": "rocked back on its root-mass, the weave split on the right side, branches snapped, thorns knocked loose, the seed-eyes squeezed dim",
+   "cry": "risen tall on its root-mass, the thorned branches flung out wide at head height, creaking, the seed-eyes flaring in the hollow toward the right",
+   "kneel": "sagged low on its root-mass, the woven wall slumped and leaning, branches drooping, the seed-eyes dim, still turned right",
+   "windup": "drawn back on its root-mass, the top of the woven wall leaned back to the left, the thorned branches bristling",
+   "attack": "toppling forward to the right off its root-mass, the woven thorn wall slammed down at full reach, the crimson thorns raking",
+   "corpse": "collapsed dead in a heap of broken thorn branches on its limp root-mass, the weave torn apart, the seed-eyes blank, the rusted helmet in the tangle",
+   "castWindup": "dug in on its root-mass, the roots spread and gripping, the woven wall braced, the thorns drawn in tight",
+   "cast": "a creaking shove to the right on its root-mass, the woven thorn wall pushed forward at full reach, every thorn turned out"
+  }
+ },
+ {
+  "name": "The Elder Oak",
+  "rank": "boss",
+  "archetype": "Guardian",
+  "held": [],
+  "poses": {
+   "idle": "standing on its great split roots, the trunk upright, the bough-arms hanging at its sides, the crown of dark leaves above, the stern face turned right",
+   "hurt": "rocked back on its roots, bark split on the right side, leaves shaken loose, a bough-arm raised to guard, the face grimacing",
+   "cry": "planted on its split roots, both bough-arms spread at head height, the mouth split wide in a creaking roar toward the right",
+   "kneel": "sunk low on its bent roots, the trunk leaning, one bough-arm braced on the ground, the crown drooping, the face glaring right",
+   "windup": "planted on its split roots, both bough-arms raised before its crown, the knotted ends together, about to come down",
+   "attack": "a heavy step to the right on its roots, both bough-arms brought down together at full reach like falling trunks",
+   "corpse": "toppled dead into a heap of split bark and broken boughs on its roots, the crown crushed, the face in the bark lifeless, the hollows dark",
+   "castWindup": "planted on its split roots, both bough-arms crossed before its trunk, the roots spreading and digging into the ground",
+   "cast": "planted on its spread roots, both bough-arms swept out to the right at full reach, a wall of boughs across the way"
+  },
+  "splash": {
+   "expression": "a majestic, terrible wrath bearing down on the viewer, the hollow eyes burning pink-gold under the knotted brow",
+   "pose": "looming over the viewer on its great split roots, both massive bough-arms spread wide to bar the way, the crown of leaves filling the top of the panel, the face leaning down"
+  }
+ },
+ {
+  "name": "Rootbound mauler",
+  "rank": "normal",
+  "archetype": "Heavyweight",
+  "held": [
+   "root-ball club"
+  ],
+  "poses": {
+   "idle": "root-feet planted wide, the root-ball club held upright in his right hand beside him, its head at shoulder height, the left fist at his belt, a grim scowl right",
+   "hurt": "staggering back on his left root-foot, bark cracked open on his chest, the breeches torn at the knee, the root-ball club dropped low",
+   "cry": "root-feet planted wide, the root-ball club held upright in his right fist, the left fist pounding his chest, the mossy beard parted in a roar",
+   "kneel": "down on his right knee, the left root-foot planted, both hands on the root-ball club planted upright before him, glaring right",
+   "windup": "root-feet planted wide, the root-ball club drawn back across his chest in both hands, its head beside his left shoulder, the body coiled",
+   "attack": "a heavy step to the right, the root-ball club swung level in both hands at full reach, past the end of its swing",
+   "corpse": "slumped dead on his knees in a heavy heap, folded forward, the arms limp, the mossy beard on his chest, the eyes blank, the root-ball club beside him",
+   "castWindup": "root-feet planted wide, the root-ball club held low across his body in both hands, its head down by his left foot, the body crouched",
+   "cast": "root-feet planted wide, the root-ball club swung up from the ground to head height at full reach to the right in both hands, the body twisted after it"
+  }
+ },
+ {
+  "name": "The Heartwood King",
+  "rank": "boss",
+  "archetype": "Heavyweight",
+  "held": [
+   "log hammer"
+  ],
+  "poses": {
+   "idle": "root-feet planted wide, the log hammer stood head-down beside him under his right hand, the left fist on his belt of axe-heads, an imperious glare right",
+   "hurt": "rocked back on his left root-foot, the bark breastplate cracked open on the chest, the log hammer swung out wide, blossoms shaken loose, snarling",
+   "cry": "root-feet planted wide, the log hammer raised upright in his right fist to shoulder height, the left fist on his chest, roaring right",
+   "kneel": "down on his left knee, the right root-foot planted, both hands gripping the log hammer planted upright before him, the crown bowed, glaring right",
+   "windup": "root-feet planted wide, the log hammer drawn back across his chest in both hands, its head beside his left shoulder, the teeth bared",
+   "attack": "a heavy stride to the right, the log hammer swung down in both hands at full reach, its head crashing to the ground at the end",
+   "corpse": "crumpled dead on his side in a heap, the knees drawn up, the crown of boughs snapped, the amber eyes blank, the log hammer fallen beside him",
+   "castWindup": "root-feet planted wide, the log hammer held upright before him in both hands, roots creeping from his feet into the ground, the eyes narrowed",
+   "cast": "crouched low on bent knees, the log hammer driven head-first into the ground before him to the right, both hands on the haft, roaring"
+  },
+  "splash": {
+   "expression": "an imperious, wrathful glare down at the viewer, the amber eyes burning under the crown of blossoming boughs",
+   "pose": "a wide power stance on spread root-feet, the log hammer planted head-down before him with both hands stacked on the haft's end, the chest squared to the viewer, chin raised"
+  }
+ },
+ {
+  "name": "Briar stalker",
+  "rank": "normal",
+  "archetype": "Rogue",
+  "held": [],
+  "poses": {
+   "idle": "crouched low on its four long braided limbs gathered close, the sickle-hooked forelimbs tucked before its chest, the rose crest raised, the pink seed-eyes on the right",
+   "hurt": "twisted back on its braided hind limbs, a sickle hook lifted, stems snapped on its flank, the rose crest flattened",
+   "cry": "risen on its braided hind limbs, both sickle hooks spread at head height, the thorn crest bristling, the split of thorn teeth open toward the right",
+   "kneel": "sunk on its belly, the braided limbs folded under, the sickle hooks braced on the ground, the crest drooping, still staring right",
+   "windup": "reared on its braided hind limbs, both sickle hooks drawn up beside its head, the body coiled",
+   "attack": "leaping right off its braided hind limbs, both sickle hooks raking forward at full reach, one after the other",
+   "corpse": "collapsed dead in a narrow tangle of braided stems on its folded limbs, the hooks limp, the roses crushed, the seed-eyes blank",
+   "castWindup": "flattened low to the ground on all four braided limbs, the hindquarters raised, the head turned right, about to spring",
+   "cast": "springing right off all four braided limbs, the long body stretched, both sickle hooks thrown forward at full reach to pin"
+  }
+ },
+ {
+  "name": "The Rose Duchess",
+  "rank": "boss",
+  "archetype": "Rogue",
+  "held": [
+   "thorn blade"
+  ],
+  "poses": {
+   "idle": "feet together, a thorn blade held point-down in each hand at her sides, the chin raised, a cold disdainful sneer right",
+   "hurt": "stepping back on her left foot, the petal skirt torn below the knee, both thorn blades flung wide, petals shaken from her hair, sneering in pain",
+   "cry": "feet apart, both thorn blades crossed before her chest at head height, the chin up, a cold command toward the right",
+   "kneel": "down on her right knee, one thorn blade planted point-down beside her, the other held across her thigh, glaring right",
+   "windup": "feet apart, the left foot forward, both thorn blades crossed low before her body, the body turned, the eyes right",
+   "attack": "a dancing lunge to the right, both thorn blades thrust out at full reach one after the other, the petal skirt swirling",
+   "corpse": "crumpled dead on her side in a scatter of crimson petals, the hair spread, the eyes blank, both thorn blades fallen beside her open hands",
+   "castWindup": "feet apart, one thorn blade held upright before her face, the other point-down at her hip, a thin cruel smile",
+   "cast": "a spinning step to the right, both thorn blades slashing out to the right at full reach in a wide cross cut, petals flying"
+  },
+  "splash": {
+   "expression": "a cold, disdainful sneer down at the viewer, the crimson eyes narrowed, the crimson lips curled",
+   "pose": "a slow twisting turn toward the viewer, the petal skirt swirling round her legs, one thorn blade pointed at the viewer, the other held back and low, the chin lifted"
+  }
+ },
+ {
+  "name": "Ironwood warden",
+  "rank": "normal",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "ironwood sword"
+  ],
+  "poses": {
+   "idle": "root-feet apart, the ironwood sword held low in his right hand at his side, the left hand at his belt, a hard contemptuous glare right",
+   "hurt": "stepping back on his left root-foot, the ivy coat torn open on the chest, the ironwood sword swept wide, the left arm raised, grimacing",
+   "cry": "root-feet planted apart, the ironwood sword raised upright in his right fist to head height, the left fist clenched, shouting right",
+   "kneel": "down on his right knee, the ironwood sword planted point-down beside him, both hands on the hilt, glaring right",
+   "windup": "root-feet apart, the ironwood sword drawn back upright beside his right shoulder, the left hand forward, the eyes right",
+   "attack": "a lunge to the right, the ironwood sword cut down in a diagonal at full reach, past the end of its swing, the left arm thrown back",
+   "corpse": "crumpled dead on his side in a narrow heap, the knees drawn up, the arms limp, the eyes blank, the ironwood sword fallen beside his open hand",
+   "castWindup": "root-feet apart, the ironwood sword held level before his chest, drawn in close, the point aimed right",
+   "cast": "a long lunge to the right, the ironwood sword thrust straight out at full reach, point first, the back root-foot braced"
+  }
+ },
+ {
+  "name": "The Hawthorn Queen",
+  "rank": "boss",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "hawthorn sword"
+  ],
+  "poses": {
+   "idle": "feet apart, the hawthorn sword held upright before her in both hands, the blade beside her face, the crown of thorns high, a cold contempt right",
+   "hurt": "stepping back on her left foot, the thorn shoulder guards torn away, the blossom skirt torn below the knee, the hawthorn sword swept low, a snarl of anger",
+   "cry": "feet planted apart, the hawthorn sword raised upright in her right fist to head height, the left hand thrown out to the right, commanding",
+   "kneel": "down on her right knee, the hawthorn sword planted point-down before her, both hands on the hilt, the crown bowed, glaring right",
+   "windup": "feet apart, the hawthorn sword drawn back upright beside her right shoulder in both hands, the body turned, the eyes cold",
+   "attack": "a step to the right, the hawthorn sword cut down in a two-handed diagonal at full reach, past the end of its swing, the skirt swirling",
+   "corpse": "slumped dead on her knees in a narrow heap, folded forward, the crown fallen, the eyes blank, the hawthorn sword fallen beside her open hand",
+   "castWindup": "feet apart, the hawthorn sword planted point-down before her, both hands stacked on the pommel, the chin raised, the eyes closed",
+   "cast": "a step to the right, the hawthorn sword thrust out at full reach in her right hand, pointing at the enemy, the left hand open behind"
+  },
+  "splash": {
+   "expression": "an imperious, cold contempt down at the viewer, the pale green eyes hard under the crown of white thorns",
+   "pose": "a lunge toward the viewer, the back foot braced, the hawthorn sword thrust diagonally across the panel at the viewer, the blossom hair and skirt swept behind"
+  }
+ },
+ {
+  "name": "Seed-cannon pod",
+  "rank": "normal",
+  "archetype": "Sniper",
+  "held": [],
+  "poses": {
+   "idle": "standing on its mass of roots, the thick stalk upright, the cannon-pod tilted toward the right, the broad leaves spread low at its base",
+   "hurt": "rocked back on its roots, the stalk bent to the left, the cannon-pod knocked aside, a broad leaf torn",
+   "cry": "stretched tall on its roots, the cannon-pod swung up with its mouth gaping, the broad leaves flung out, rustling",
+   "kneel": "sagged low on its roots, the stalk drooping, the cannon-pod hanging toward the ground, the leaves wilted, the eyespots still aimed right",
+   "windup": "standing on its roots, the stalk drawn back and bent to the left like a drawn bow, the cannon-pod swelling",
+   "attack": "braced on its roots, the stalk snapped forward, the cannon-pod levelled to the right, its mouth jolted by the shot, a seed just leaving it",
+   "corpse": "collapsed dead on its withered roots, the stalk broken and folded over, the cannon-pod split on the ground, the eyespots blank",
+   "castWindup": "braced on its roots, the stalk bent back, the cannon-pod tilted up toward the sky, the leaves gripping the ground",
+   "cast": "braced on its roots, the cannon-pod aimed high to the upper right, the stalk jolted back, a seed just leaving its mouth"
+  }
+ },
+ {
+  "name": "The Siege Gourd",
+  "rank": "boss",
+  "archetype": "Sniper",
+  "held": [],
+  "poses": {
+   "idle": "standing on its spread of thick roots, the twisted vine trunk upright, the striped siege gourd tilted toward the right, the shield-sized leaves held close",
+   "hurt": "rocked back on its roots, the vine trunk bent to the left, the siege gourd knocked askew, a shield leaf torn",
+   "cry": "stretched tall on its roots, the siege gourd swung up with its mouth gaping, the thorned leaves flung wide, creaking",
+   "kneel": "sagged low on its roots, the vine trunk slumped, the siege gourd resting on the ground, the leaves drooping, the eyespots on the right",
+   "windup": "planted on its roots, the vine trunk coiled back, the siege gourd lowered and drawn in, the leaves braced",
+   "attack": "braced on its spread roots, the siege gourd swung down level to the right, the vine trunk jolted back by the shot, a seed just leaving its mouth",
+   "corpse": "collapsed dead in a heap of withered vines on its roots, the siege gourd split open on the ground, the eyespots blank",
+   "castWindup": "planted on its roots, the siege gourd tilted back toward the sky, the vine trunk twisted tight, the leaves gripping the ground",
+   "cast": "planted on its roots, the siege gourd aimed high to the upper right, the whole vine trunk jolted back by the shot, a seed leaving its mouth"
+  },
+  "splash": {
+   "expression": "a terrifying, creaking aim at the viewer, the ring of crimson eyespots fixed round the gourd's open mouth",
+   "pose": "towering on its spread of thick roots, the twisted vine trunk bent forward, the huge siege gourd lowered so its open mouth stares straight at the viewer, the shield leaves spread"
+  }
+ },
+ {
+  "name": "Whip-vine",
+  "rank": "normal",
+  "archetype": "Shooter",
+  "held": [],
+  "poses": {
+   "idle": "standing on its mass of roots, the knot of vines upright, a dozen whip vines raised and swaying close above it, the crimson bud open toward the right",
+   "hurt": "rocked back on its roots, the vines flung back to the left, a few snapped, the crimson bud clenched shut",
+   "cry": "risen tall on its roots, every whip vine lashing at head height, the crimson bud gaping open toward the right",
+   "kneel": "sagged low on its roots, the knot slumped, the whip vines drooping to the ground, the crimson bud half shut, still turned right",
+   "windup": "standing on its roots, the whip vines drawn back upright and curled over the knot, the thorn tips cocked",
+   "attack": "braced on its roots, three whip vines cracked forward to the right at full reach, the black thorns just flicked from their tips",
+   "corpse": "collapsed dead in a limp tangle of vines on its withered roots, the whips sprawled flat, the crimson bud closed and blank",
+   "castWindup": "standing on its roots, every whip vine wound back in a tight coil above the knot, the crimson bud narrowed",
+   "cast": "braced on its roots, every whip vine lashed forward to the right at once at full reach, a fan of black thorns flicked from the tips"
+  }
+ },
+ {
+  "name": "The Bramble Archeress",
+  "rank": "boss",
+  "archetype": "Shooter",
+  "held": [
+   "bramble bow"
+  ],
+  "poses": {
+   "idle": "feet apart, the bramble bow held low in her left hand, a thorn arrow loose in her right, the quiver at her hip, a hungry predatory focus right",
+   "hurt": "stepping back on her left foot, the thorn-vine bracers torn, the bramble bow jerked aside, the right arm raised, snarling",
+   "cry": "feet planted apart, the bramble bow raised in her left fist to head height, a thorn arrow pointed right in her other hand, a hungry shout",
+   "kneel": "down on her right knee, the bramble bow held across her thigh, the right hand on the quiver at her hip, glaring right",
+   "windup": "feet apart, the bramble bow raised level before her, a thorn arrow nocked and the vine string drawn to her cheek",
+   "attack": "a quick step to the right, the bramble bow at full reach toward the right, the vine string just loosed, the thorn arrow leaving it",
+   "corpse": "crumpled dead on her side, the leaf hair spread, the eyes blank, the bramble bow fallen beside her open hand, thorn arrows scattered",
+   "castWindup": "feet apart, the bramble bow held level, three thorn arrows nocked at once, the string drawn to her chin",
+   "cast": "a spinning step to the right, the bramble bow aimed level at full reach, three thorn arrows just loosed together in a fan"
+  },
+  "splash": {
+   "expression": "a hungry, predatory focus at the viewer down the thorn arrow, the golden eyes narrowed",
+   "pose": "a twisting stance with the weight on the back foot, the bramble bow drawn and turned toward the viewer, the thorn arrow aimed at the viewer, the hip quiver showing"
+  }
+ },
+ {
+  "name": "Burr-hurler",
+  "rank": "normal",
+  "archetype": "Thrower",
+  "held": [
+   "burr"
+  ],
+  "poses": {
+   "idle": "root-feet planted apart, a spiked burr raised in his right hand at chest height, the left hand on the net of burrs at his hip, a mocking sneer right",
+   "hurt": "stumbling back on his left root-foot, the grass sash snapped, the breeches torn at the knee, the burr clutched to his chest",
+   "cry": "root-feet planted wide, the burr raised in his right fist to head height, the left fist on his chest, a mocking roar toward the right",
+   "kneel": "down on his right knee, the burr held on his thigh, the left hand on the net at his hip, panting, sneering right",
+   "windup": "root-feet apart, the left foot forward, the burr drawn back beside his right ear, the left arm pointing right",
+   "attack": "a big stride to the right, the right arm thrown overhand at full reach, the hand just opened as the burr leaves it",
+   "corpse": "crumpled dead on his side in a heap, the knees drawn up, the eyes blank, the burr rolled from his open hand, the net of burrs spilled",
+   "castWindup": "root-feet planted apart, a burr held in each hand at chest height, the net at his hip, the shoulders hunched",
+   "cast": "a step to the right, both arms flung forward at full reach, the hands just opened as two burrs leave them"
+  }
+ },
+ {
+  "name": "The Stump-Hurler",
+  "rank": "boss",
+  "archetype": "Thrower",
+  "held": [
+   "stump"
+  ],
+  "poses": {
+   "idle": "standing on its broad root-feet, the uprooted stump held against its trunk in both bough-arms, the narrow eye hollows glaring right",
+   "hurt": "rocked back on its root-feet, the stump clutched to its trunk, bark split on the right side, the cracked mouth gaping",
+   "cry": "planted on its root-feet, the stump hoisted to head height in both bough-arms, the cracked mouth wide in a wrathful roar toward the right",
+   "kneel": "sunk on its bent roots, the stump set on the ground before it under both bough-arms, the trunk leaning, glaring right",
+   "windup": "planted on its root-feet, the stump lifted to chest height in both bough-arms, the trunk twisted to the left, ready to heave",
+   "attack": "a heavy lurch to the right on its root-feet, both bough-arms thrown forward at full reach, the stump just leaving them",
+   "corpse": "toppled dead in a heap of black pine on its root-feet, the bough-arms limp, the hollows dark, the stump rolled beside it, the axe still in its side",
+   "castWindup": "planted on its root-feet, the stump hugged to its trunk in one bough-arm, the other dragging on the ground, about to scoop",
+   "cast": "planted on its root-feet, the stump held in one bough-arm, the other swept forward to the right, a scoop of stones just leaving its twig fingers"
+  },
+  "splash": {
+   "expression": "a wrathful roar at the viewer from the wide cracked mouth, the narrow hollows burning pink",
+   "pose": "standing wide on its broad root-feet, the uprooted stump heaved up above its crown in both bough-arms, about to hurl it at the viewer, the trunk leaning back"
+  }
+ },
+ {
+  "name": "Spore puffball",
+  "rank": "normal",
+  "archetype": "Alchemist",
+  "held": [
+   "puffball"
+  ],
+  "poses": {
+   "idle": "squat on its tuft of root-threads, the big cap tilted low, the slit eyes glaring right, a puffball budding on its stalk, a root-thread curled round it",
+   "hurt": "knocked back on its root-threads, the cap tipped askew, a puffball crushed on its stalk, the slit eyes squeezed shut",
+   "cry": "stretched tall on its root-threads, the cap thrown back, the slit eyes narrowed, the puffballs on its stalk puffed out, shaking at the right",
+   "kneel": "slumped low on its root-threads, the cap sagging over its eyes, the puffballs drooping, the slit eyes half shut, still on the right",
+   "windup": "leaned back on its root-threads, the cap tipped back, one long root-thread drawn back holding a plucked puffball",
+   "attack": "leaning forward to the right on its root-threads, one long root-thread flung out at full reach, the puffball just leaving it",
+   "corpse": "collapsed dead in a small heap on its limp root-threads, the cap caved in and split, the puffballs flat, the slit eyes blank",
+   "castWindup": "squat on its root-threads, the cap pulled down over its stalk, every puffball swollen fat, the slit eyes squeezed narrow",
+   "cast": "jolted up on its root-threads, the cap flung open toward the right, every puffball on its stalk split open at once"
+  }
+ },
+ {
+  "name": "The Nectar Queen",
+  "rank": "boss",
+  "archetype": "Alchemist",
+  "held": [
+   "nectar cup"
+  ],
+  "poses": {
+   "idle": "rising from her pitcher plant on its walking roots, a nectar cup raised in her right hand at chest height, the left on the pitcher's lip, a venomous smile",
+   "hurt": "rocked back in her pitcher on its roots, the pitcher's lip torn, the gold vine bracelets snapped, the nectar cup clutched to her chest, wincing",
+   "cry": "risen tall from her pitcher on its roots, the nectar cup raised in her right fist to head height, the left arm thrown out, a venomous laugh right",
+   "kneel": "sunk low into her pitcher, the roots sagging under it, the nectar cup held in both hands, the hair falling forward, glaring right",
+   "windup": "upright in her pitcher on its roots, the nectar cup drawn back beside her ear in her right hand, the left arm pointing right",
+   "attack": "leaning forward to the right from her pitcher on its roots, the right arm thrown out at full reach, the nectar cup just leaving her fingers",
+   "corpse": "slumped dead over the lip of her pitcher on its limp roots, the arms hanging, the golden hair spilled, the eyes blank, the nectar cup fallen",
+   "castWindup": "upright in her pitcher on its roots, a nectar cup raised to her lips in her right hand, the eyes half closed",
+   "cast": "upright in her pitcher on its roots, the empty nectar cup tossed aside, both arms spread wide toward the right, the head thrown back"
+  },
+  "splash": {
+   "expression": "a honeyed, venomous smile at the viewer that never reaches the honey-amber eyes",
+   "pose": "leaning out of her pitcher toward the viewer on its walking roots, a nectar cup held out to the viewer on her open palm, the other hand trailing over the pitcher's lip"
+  }
+ },
+ {
+  "name": "Elf rootbinder druid",
+  "rank": "normal",
+  "archetype": "Hexer",
+  "held": [
+   "root staff"
+  ],
+  "poses": {
+   "idle": "bare feet apart, the root staff held upright in his right hand beside him, its sprig above his head, the left hand at his chest, a cold hateful stare right",
+   "hurt": "stepping back on his left foot, the robe torn open on the chest, the root staff tilted, the left arm raised, the eyes squeezed shut",
+   "cry": "feet planted apart, the root staff raised upright in his right fist, the left hand thrust out to the right, the mouth open in a curse",
+   "kneel": "down on his right knee, leaning on the root staff planted upright beside him, the left hand flat on the ground, glaring right",
+   "windup": "feet apart, the root staff drawn back upright beside his right shoulder in both hands, the eyes narrowed",
+   "attack": "a step to the right, the root staff swung down and forward at full reach in both hands, its twisted head striking",
+   "corpse": "crumpled dead on his side in a narrow heap, the knees drawn up, the hood fallen, the eyes blank, the root staff fallen across his open hand",
+   "castWindup": "feet apart, the root staff planted upright before him, both hands on it, the eyes closed, roots winding up his forearms",
+   "cast": "feet apart, the root staff planted upright in his left hand, the right arm thrust down and forward to the right, the fingers clawed toward the ground"
+  }
+ },
+ {
+  "name": "The Mandrake Queen",
+  "rank": "boss",
+  "archetype": "Hexer",
+  "held": [
+   "sceptre"
+  ],
+  "poses": {
+   "idle": "standing on her split root-feet, the sceptre held upright in her right hand beside her, the leaf mantle at her shoulders, the wide black eyes on the right",
+   "hurt": "stepping back on her root-feet, the leaf mantle torn, the train of roots ripped, the sceptre clutched to her chest, the mouth twisted",
+   "cry": "root-feet planted apart, the sceptre raised in her right fist to head height, the left hand clawed toward the right, the mouth open in a shriek",
+   "kneel": "sunk on one knee, the root-feet spread on the ground, leaning on the sceptre planted upright, the leaf mantle drooping, glaring right",
+   "windup": "standing on her root-feet, the sceptre clutched to her chest in both hands, the head tipped back, the throat swelling",
+   "attack": "a step to the right on her root-feet, the sceptre lashed out level at full reach, its twisted black head striking",
+   "corpse": "crumpled dead on her root-feet in a narrow heap of dark leaves, the mouth slack, the eyes blank, the sceptre fallen beside her",
+   "castWindup": "standing on her root-feet, the sceptre upright in her right hand, the left hand at her throat, the head bowed, the lips pressed shut",
+   "cast": "root-feet planted wide, the head thrust forward to the right, the mouth wide open in a terrible shriek, the sceptre held back, the arms spread"
+  },
+  "splash": {
+   "expression": "a terrifying, open-mouthed shriek at the viewer, the wide black eyes staring, the purple flowers trembling at her temples",
+   "pose": "rising on her root-feet with the leaf mantle flared wide behind her shoulders, the head thrust toward the viewer in a shriek, the sceptre held out to one side"
+  }
+ },
+ {
+  "name": "Spore bloom",
+  "rank": "normal",
+  "archetype": "Area Damage Wizard",
+  "held": [],
+  "poses": {
+   "idle": "standing on its bundle of slender root-legs, the dark stem upright, the huge pink trumpet bloom nodding toward the right, the broad leaves curled close",
+   "hurt": "rocked back on its root-legs, the stem bent, the bloom knocked aside, petals torn loose, the leaves flung up",
+   "cry": "stretched tall on its root-legs, the trumpet bloom flared wide open toward the right, the leaves spread at its sides, swaying",
+   "kneel": "sagged low on its folded root-legs, the stem drooping, the bloom hanging toward the ground, the petals curling in, still turned right",
+   "windup": "standing on its root-legs, the stem drawn back and arched to the left, the bloom closing tight",
+   "attack": "lunging on its root-legs, the stem whipped down and forward to the right, the heavy bloom swung at full reach like a club, petals flying",
+   "corpse": "collapsed dead in a narrow heap on its limp root-legs, the stem folded over, the bloom wilted on the ground among its fallen petals",
+   "castWindup": "standing tall on its root-legs, the stem upright, the bloom tipped back and swelling, the petals curled in tight",
+   "cast": "standing on its root-legs, the stem leaned to the right, the huge bloom flared wide open toward the enemy, the petals curled back"
+  }
+ },
+ {
+  "name": "The Corpse Flower",
+  "rank": "boss",
+  "archetype": "Area Damage Wizard",
+  "held": [],
+  "poses": {
+   "idle": "carried on its mass of creeping roots, the ruffled crimson cup half closed round the tall spadix, the thorned rim turned toward the right",
+   "hurt": "rocked back on its roots, the crimson cup torn on its right side, petals folding, the spadix bent",
+   "cry": "risen on its creeping roots, the crimson cup flung open, the thorned rim raised, the spadix standing tall, the whole bloom turned toward the right",
+   "kneel": "sagged low on its roots, the crimson cup drooping half shut, the spadix leaning, the rim still turned right",
+   "windup": "drawn up on its roots, the crimson cup closed tight round the spadix, leaned back to the left",
+   "attack": "lunging to the right on its creeping roots, the crimson cup thrown open and clamped down at full reach like a maw, the thorned rim biting",
+   "corpse": "collapsed dead in a heap of wilted crimson petals on its limp roots, the spadix toppled across it, withered",
+   "castWindup": "swelling on its roots, the crimson cup half closed, the spadix upright and trembling, the rim quivering",
+   "cast": "planted on its roots, the crimson cup tipped forward to the right and spread wide open toward the enemy line, the spadix leaning out"
+  },
+  "splash": {
+   "expression": "a terrifying bloom spreading over the viewer, the dark crimson cup open like a vast maw ridged with thorns",
+   "pose": "rising over the viewer on its creeping roots, the vast crimson cup spread wide open and tipped down toward the viewer, the pale spadix towering from its heart"
+  }
+ },
+ {
+  "name": "Thornwand dryad",
+  "rank": "normal",
+  "archetype": "Single Target Wizard",
+  "held": [
+   "wand"
+  ],
+  "poses": {
+   "idle": "bare feet together, the wand held low in her right hand, its thorn tip down, the left hand at her waist, a disdainful narrowed stare right",
+   "hurt": "stepping back on her left foot, the leaf sleeves torn, the wand jerked aside, the left arm raised, the eyes squeezed shut",
+   "cry": "feet apart, the wand raised in her right hand to head height, pointed at the right, the left fist clenched, the mouth open in a sneer",
+   "kneel": "down on her right knee, the left foot planted, the wand held across her thigh, the left hand on the ground, glaring right",
+   "windup": "feet apart, side on, the wand drawn back upright beside her right ear, the left hand forward, the eyes right",
+   "attack": "a step to the right, the wand flicked forward at full reach in her right hand, the thorn tip lashing toward the enemy",
+   "corpse": "crumpled dead on her side, the birch-leaf hair spread, the eyes blank, the wand fallen from her open hand",
+   "castWindup": "feet apart, the wand held upright before her face in her right hand, the thorn tip at eye level, sighting along it",
+   "cast": "feet apart, the wand thrust straight out to the right at full reach, the thorn tip pointed at one enemy, the left hand on her hip"
+  }
+ },
+ {
+  "name": "The Thorn Archdruid",
+  "rank": "boss",
+  "archetype": "Single Target Wizard",
+  "held": [
+   "thorn staff"
+  ],
+  "poses": {
+   "idle": "bare feet apart, the thorn staff held upright in her left hand beside her, the seed cage above her head, the right hand on her hip, a wrathful glare right",
+   "hurt": "stepping back on her left foot, the feather mantle torn, the thorn staff tilted, the right arm raised, a snarl of anger",
+   "cry": "feet planted apart, the thorn staff raised upright in her left fist, the right hand thrown out to the right, pointing, the mouth open in a curse",
+   "kneel": "down on her right knee, leaning on the thorn staff planted upright beside her, the feather mantle spread on the ground, glaring right",
+   "windup": "feet apart, the thorn staff drawn upright close to her body in both hands, the seed cage beside her face",
+   "attack": "a step to the right, the thorn staff thrust forward at full reach in both hands, the seed cage pointed at the enemy",
+   "corpse": "crumpled dead on her side in a narrow heap on the feather mantle, the knees drawn up, the auburn hair spread, the eyes blank, the thorn staff beside her",
+   "castWindup": "feet apart, the thorn staff upright in her left hand, the right hand raised beside it, palm out, the eyes narrowed",
+   "cast": "feet apart, the thorn staff upright in her left hand, the right arm thrust forward at full reach to the right, the palm open toward the enemy"
+  },
+  "splash": {
+   "expression": "a wrathful, imperious glare down at the viewer, the hazel eyes hard under the circlet of thorns",
+   "pose": "striding forward with the feather mantle flung wide behind her, the thorn staff swung out at arm's length toward the viewer, the seed cage leading, the left hand clawed"
+  }
+ },
+ {
+  "name": "Thorn-spear dryad",
+  "rank": "normal",
+  "archetype": "Frontline Mage",
+  "held": [
+   "thorn spear"
+  ],
+  "poses": {
+   "idle": "root-feet apart, the thorn spear held upright in his right hand beside him, its black head above his head, the left fist raised, a fierce eager glare right",
+   "hurt": "stumbling back on his left root-foot, bark cracked on the chest, the breeches torn at the knee, the thorn spear tilted, the left arm raised, grimacing",
+   "cry": "root-feet planted apart, the thorn spear raised upright in his right fist, the left fist clenched at head height, shouting toward the right",
+   "kneel": "down on his right knee, leaning on the thorn spear planted upright beside him, the left hand on his thigh, panting, glaring right",
+   "windup": "root-feet apart, the left foot forward, the thorn spear held level at his right hip in both hands, drawn in close, its black head aimed right",
+   "attack": "a long lunge to the right, the thorn spear thrust straight out in both hands at full reach, the black thorn head driving in",
+   "corpse": "slumped dead on his knees in a narrow heap, folded forward, the arms limp, the eyes blank, the thorn spear fallen across his legs",
+   "castWindup": "root-feet planted apart, the thorn spear held upright before him in both hands, the black thorn head at his brow, the eyes closed",
+   "cast": "a sweeping step to the right, the thorn spear swung level at full reach, the black thorn head slashing in a wide arc"
+  }
+ },
+ {
+  "name": "The Briar Knight",
+  "rank": "boss",
+  "archetype": "Frontline Mage",
+  "held": [
+   "greatsword"
+  ],
+  "poses": {
+   "idle": "feet planted apart on braided stem legs, the greatsword held upright before it in both hands, the blade beside its visor slit, the pink lights fixed right",
+   "hurt": "rocked back on its braided legs, a briar pauldron torn loose, stems snapped on the chest, the greatsword swept low in one hand",
+   "cry": "feet planted apart, the greatsword raised upright in its right fist to head height, the left fist clenched, the thorn helm tipped back",
+   "kneel": "down on its right knee, the greatsword planted point-down before it, both hands on the hilt, the helm bowed, the lights on the right",
+   "windup": "feet planted apart, the greatsword held low across its body in both hands, the point down by its left foot, the body turned",
+   "attack": "a heavy lunge to the right, the greatsword swept up in a rising cut in both hands at full reach, the briars creaking",
+   "corpse": "collapsed dead in a tangled heap of black thorn stems, the knight's shape come apart, the visor dark, the greatsword fallen across it",
+   "castWindup": "feet planted apart, the greatsword held upright before its helm in both hands, the crossguard at the visor slit, still",
+   "cast": "a step to the right, the greatsword thrust straight out in both hands at full reach, pointing at the enemy, briars twisting up the blade"
+  },
+  "splash": {
+   "expression": "a cold, unstoppable advance on the viewer, the two pink lights staring through the dark visor slit",
+   "pose": "stepping forward with the greatsword raised beside its helm in both hands, the point toward the viewer in a high guard, the briar pauldrons squared, roses at the joints"
+  }
+ },
+ {
+  "name": "Chinese blossom druid",
+  "rank": "normal",
+  "archetype": "Support Mage",
+  "held": [
+   "plum staff"
+  ],
+  "poses": {
+   "idle": "feet together, the plum staff held upright in her right hand beside her, the blossoms above her head, the left hand at her waist, a cold serene contempt",
+   "hurt": "stepping back on her left foot, the green shawl torn, the plum staff tilted, the left arm raised, the eyes squeezed shut",
+   "cry": "feet apart, the plum staff raised upright in her right hand, the left hand thrown out to the right, singing out in a cold voice",
+   "kneel": "down on her right knee, leaning on the plum staff planted upright beside her, the left hand at her chest, the eyes on the right",
+   "windup": "feet apart, the plum staff held low across her body in both hands, the blossoms down by her left foot",
+   "attack": "a turning step to the right, the plum staff swept low at full reach in both hands, the blossoming branch sweeping at the enemy's legs",
+   "corpse": "crumpled dead on her side, the hair come loose, the eyes blank, the plum staff fallen beside her open hand, blossoms scattered",
+   "castWindup": "feet apart, the plum staff held upright before her in both hands, the eyes closed, the lips parted to sing",
+   "cast": "feet apart, the plum staff raised and leaned forward to the right at full reach, the blossoming branch swung out, singing"
+  }
+ },
+ {
+  "name": "The Bloom Mother",
+  "rank": "boss",
+  "archetype": "Support Mage",
+  "held": [
+   "sceptre"
+  ],
+  "poses": {
+   "idle": "rising waist-deep from her peony bloom on its walking roots, the sceptre held upright in her right hand, the left hand on a petal, a gloating stare right",
+   "hurt": "rocked back in her peony on its roots, petals torn from the bloom, the vine sleeves ripped, the sceptre clutched to her chest, snarling",
+   "cry": "risen tall from her peony on its roots, the sceptre raised in her right fist to head height, the left vine arm flung out toward the right",
+   "kneel": "sunk low into her peony, the roots sagging, the petals drooping round her, the sceptre across her lap, glaring right",
+   "windup": "upright in her peony on its roots, both vine sleeves drawn in coiled before her chest, the sceptre held upright",
+   "attack": "leaning forward to the right from her peony on its roots, both long vine sleeves flung out at full reach, wrapping round the enemy, the sceptre held back",
+   "corpse": "slumped dead over the petals of her peony on its limp roots, the arms hanging, the petal mane spilled, the eyes blank, the sceptre fallen",
+   "castWindup": "upright in her peony on its roots, the sceptre held before her chest in both hands, the eyes closed, the petals closing round her",
+   "cast": "leaning to the right from her peony on its roots, the sceptre held out at full reach, the buds on it opening, the peony spread wide"
+  },
+  "splash": {
+   "expression": "a gloating, possessive stare down at the viewer, the deep crimson eyes heavy-lidded, the full lips curled",
+   "pose": "rising from her vast peony bloom as from a throne on its walking roots, leaning back, the sceptre held out at the viewer, the vines trailing from her arms"
+  }
+ },
+ {
+  "name": "Nightshade dryad",
+  "rank": "normal",
+  "archetype": "Witch",
+  "held": [
+   "sprig"
+  ],
+  "poses": {
+   "idle": "feet together, the sprig held up in her right hand at chest height, the left hand on her hip, a heavy-lidded malicious stare right",
+   "hurt": "stepping back on her left foot, the hanging vines of the skirt torn below the knee, the sprig clutched to her chest, hissing",
+   "cry": "feet apart, the sprig raised in her right fist to head height, the left hand clawed toward the right, a malicious laugh",
+   "kneel": "sunk down on both knees, the vine skirt fallen over them, the sprig held in her lap, the black eyes on the right",
+   "windup": "feet apart, the sprig drawn back beside her ear in her right hand, the left hand forward, the eyes narrowed",
+   "attack": "a step to the right, the right arm flung forward at full reach, the sprig shaken at the enemy, the berries swinging",
+   "corpse": "crumpled dead on her side, the dark hair spread, the eyes blank, the sprig fallen from her open hand, berries scattered",
+   "castWindup": "feet apart, the sprig held to her dark lips in her right hand, whispering over the berries, the eyes on the right",
+   "cast": "feet apart, the sprig held out to the right at full reach, the berries shaken toward the enemy, the left hand at her throat"
+  }
+ },
+ {
+  "name": "The Hanging Willow",
+  "rank": "boss",
+  "archetype": "Witch",
+  "held": [],
+  "poses": {
+   "idle": "standing on its long roots, the pale twisted trunk upright, the fronds hanging to the ground around it, the twig fingers curled, the sorrowful face turned right",
+   "hurt": "rocked back on its roots, the fronds flung aside, bark split on the right side, a bough-arm raised, the crack of a mouth twisted",
+   "cry": "planted on its long roots, the thin bough-arms spread at head height, the fronds swaying, the mouth opened in a mournful wail toward the right",
+   "kneel": "sunk low on its bent roots, the trunk bowed, the fronds pooled on the ground, the twig fingers trailing, the hollows on the right",
+   "windup": "standing on its roots, the right bough-arm drawn across the trunk, the long twig fingers curled, the fronds swaying",
+   "attack": "a lurch to the right on its roots, the right bough-arm lashed out at full reach, the twig fingers raking, the fronds flying",
+   "corpse": "collapsed dead in a heap of pale bark and grey fronds on its roots, the trunk split, the hollows dark and lifeless, the old nooses slack",
+   "castWindup": "standing on its roots, both bough-arms raised before its face, the twig fingers spread, the fronds drawn close",
+   "cast": "standing on its roots, the twig fingers pointed out to the right at full reach, the fronds swept forward toward the enemy, the face weeping"
+  },
+  "splash": {
+   "expression": "an eerie, mournful menace over the viewer, the cold pink hollows staring through the fronds, the thin mouth parted",
+   "pose": "bending low over the viewer on its long roots, the curtain of fronds parted by the twig fingers of both bough-arms, the long sorrowful face leaning out between them"
+  }
+ },
+ {
+  "name": "Barkshield warden",
+  "rank": "normal",
+  "archetype": "Paladin",
+  "held": [
+   "elm shield",
+   "club"
+  ],
+  "poses": {
+   "idle": "root-feet planted apart, the elm shield held upright before him on his left arm, the club low in his right hand, a grim unyielding glare right",
+   "hurt": "rocked back on his left root-foot, the bark plates cracked open on the chest, the elm shield jolted aside, the club swung out wide",
+   "cry": "root-feet planted apart, the elm shield braced before him, the club raised in his right fist to head height, the mossy beard parted in a roar",
+   "kneel": "down on his right knee, the elm shield planted upright before him, the club across his thigh, glaring right over the rim",
+   "windup": "root-feet planted apart, the elm shield held before his chest, the club drawn back upright beside his right shoulder",
+   "attack": "a heavy step to the right, the elm shield held to his chest, the club swung down past its rim at full reach",
+   "corpse": "slumped dead on his side in a heap, the elm shield fallen across his legs, the arms limp, the eyes blank, the club beside his open hand",
+   "castWindup": "root-feet sunk into the ground, roots spreading from them, the elm shield drawn tight before his body, the club low, the head bowed",
+   "cast": "root-feet rooted in place, the elm shield thrust forward to the right at full reach on his left arm, his weight behind it, the club low"
+  }
+ },
+ {
+  "name": "The Green Warden",
+  "rank": "boss",
+  "archetype": "Paladin",
+  "held": [
+   "oak shield",
+   "axe"
+  ],
+  "poses": {
+   "idle": "root-feet planted apart, the oak shield held upright before him on his left arm, the axe upright in his right hand beside him, a cold righteous glare right",
+   "hurt": "rocked back on his left root-foot, the bark armour split open on the chest, the oak shield jolted aside, the axe swung wide, grimacing",
+   "cry": "root-feet planted apart, the oak shield braced, the axe raised upright in his right fist, the mouth open in a cold command toward the right",
+   "kneel": "down on his right knee, the oak shield planted upright before him, leaning on the axe planted beside it, glaring right over the rim",
+   "windup": "root-feet planted apart, the oak shield before him, the axe drawn back upright beside his right shoulder in his right hand",
+   "attack": "a measured step to the right, the oak shield held to his chest, the axe cut down and forward at full reach, past the end of its swing",
+   "corpse": "slumped dead on his knees in a heap, the root-feet limp, the leaf mantle over him, the oak shield fallen against him, the eyes blank, the axe beside him",
+   "castWindup": "root-feet planted apart, the oak shield set down upright on its edge before him, the left hand on its rim, the axe held upright in his right",
+   "cast": "root-feet planted apart, the oak shield driven down into the ground at the right, roots gripping it, the axe raised upright beside it"
+  },
+  "splash": {
+   "expression": "a cold, righteous wrath down at the viewer, the golden eyes hard under the crown of antler branches",
+   "pose": "standing in judgement behind the oak shield set before him on its rim, the axe held upright at his side, the leaf mantle spread, the chin raised, looking down at the viewer"
+  }
+ },
+ {
+  "name": "Tribal flytrap keeper",
+  "rank": "normal",
+  "archetype": "Animal Master",
+  "held": [
+   "spear",
+   "flytrap"
+  ],
+  "poses": {
+   "idle": "feet apart, the spear held upright in his right hand, the vine leash in his left, the flytrap at his feet, its toothed jaws open toward the right, glaring",
+   "hurt": "stumbling back on his left foot, the vine cords snapped on his arms, the spear tilted, the flytrap snapping at his feet, grimacing",
+   "cry": "feet planted apart, the spear raised upright in his right fist, the flytrap rearing on its leash at his feet, its jaws gaping toward the right",
+   "kneel": "down on his right knee, leaning on the spear planted upright, the flytrap crouched close at his side, jaws half open, glaring right",
+   "windup": "feet apart, the spear upright in his right hand, the left hand slipping the vine leash, the flytrap crouched low at his feet, jaws open",
+   "attack": "a step to the right, the left arm pointing, the flytrap lunging right off its leash at full reach, the toothed jaws snapping, the spear upright",
+   "corpse": "crumpled dead on his side in a narrow heap, the knees drawn up, the eyes blank, the spear fallen beside him, the flytrap wilted shut at his feet",
+   "castWindup": "feet apart, the spear upright, the left hand stroking a leaf of the flytrap crouched at his knee, its jaws open, his eyes on the right",
+   "cast": "a lunge to the right, the spear thrust straight out at full reach, the flytrap scuttling beside his knee on its roots, jaws wide"
+  }
+ },
+ {
+  "name": "The Briar-Stag Druidess",
+  "rank": "boss",
+  "archetype": "Animal Master",
+  "held": [
+   "ash staff",
+   "briar stag"
+  ],
+  "poses": {
+   "idle": "feet apart, the ash staff held upright in her right hand, the briar stag standing close at her side, its antlered head lowered beside hers, both glaring right",
+   "hurt": "stumbling back on her left foot, the moss cloak torn, the vine wraps torn on the shins, the ash staff tilted, the briar stag rearing at her side",
+   "cry": "feet planted apart, the ash staff raised upright in her right fist, the briar stag bellowing beside her, its antlers tossed, a war cry toward the right",
+   "kneel": "down on her right knee, leaning on the ash staff planted upright, the briar stag standing over her, its head bowed beside hers, glaring right",
+   "windup": "feet apart, the ash staff drawn back upright beside her right shoulder, the briar stag lowering its thorn antlers beside her",
+   "attack": "a stride to the right, the ash staff pointed at the enemy, the briar stag charging beside her to the right at full reach, its thorn antlers lowered",
+   "corpse": "crumpled dead on her side in a narrow heap, the knees drawn up, the eyes blank, the ash staff across her, the briar stag collapsed in a heap beside her",
+   "castWindup": "feet apart, the ash staff upright, her left hand laid on the neck of the briar stag beside her, the eyes closed, the stag's head bowed",
+   "cast": "feet apart, the ash staff swept forward to the right at full reach, the briar stag rearing beside her, its forehooves raised toward the enemy"
+  },
+  "splash": {
+   "expression": "a wrathful, commanding glare at the viewer, the narrow amber eyes hard, the small tusks bared",
+   "pose": "planted wide beside the rearing briar stag, the left hand gripping its thorn antler, the ash staff planted upright in her right, the moss cloak flung back, glaring down at the viewer"
+  }
+ }
+]
