@@ -251,9 +251,10 @@
     const m = gA.getContext('2d'), g = gB.getContext('2d');
     for (const q of [m, g]) { q.setTransform(1, 0, 0, 1, 0, 0); q.globalCompositeOperation = 'source-over'; q.globalAlpha = 1; q.filter = 'none'; q.clearRect(0, 0, gA.width, gA.height); }
     // the glowing part: the sprite's own pixels inside the circles, filled with the colour
-    m.translate(pad, pad); m.fillStyle = '#ffffff'; m.beginPath();
-    for (const [x, y, r] of circles) { m.moveTo(x + r, y); m.arc(x, y, r, 0, 7); }
-    m.fill();
+    // each circle soft-edged (full to 70% of its radius, fading out by 125%), so the glow fades toward the hilt or the handle instead
+    // of stopping in a hard line where a circle ends across the blade (the designer: "the circle somehow has a wierd cut on the base")
+    m.translate(pad, pad);
+    for (const [x, y, r] of circles) { const gr = m.createRadialGradient(x, y, 0, x, y, r * 1.25); gr.addColorStop(0, '#ffffff'); gr.addColorStop(0.56, '#ffffff'); gr.addColorStop(1, 'rgba(255,255,255,0)'); m.fillStyle = gr; m.fillRect(x - r * 1.25, y - r * 1.25, r * 2.5, r * 2.5); }
     // a row of dots is one line: neighbouring circles are joined (only the sprite's own pixels between them light up)
     m.strokeStyle = '#ffffff'; m.lineCap = 'round';
     for (let i = 1; i < circles.length; i++) { const [xa, ya, ra] = circles[i - 1], [xb, yb, rb] = circles[i]; if (Math.hypot(xb - xa, yb - ya) > 4 * Math.max(ra, rb)) continue; m.lineWidth = 2 * Math.min(ra, rb); m.beginPath(); m.moveTo(xa, ya); m.lineTo(xb, yb); m.stroke(); } m.globalCompositeOperation = 'destination-in'; m.drawImage(img, 0, 0, W, H);

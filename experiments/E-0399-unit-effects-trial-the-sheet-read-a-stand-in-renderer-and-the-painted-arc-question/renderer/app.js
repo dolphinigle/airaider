@@ -71,20 +71,27 @@
     return pts;
   }
 
-  // the sweep band (D-1103 point 260: "say sword is ! then move to _, then the arc should be a semi circle full, with the outer one white
-  // and it dimmens to mid"): the tip's path (the read arc) and the inner edge's path. The blade is rigid: at each step the inner edge
-  // lies on the line from the (moving) grip to the tip, at the base's distance from the grip (a blade's base, where it leaves the hilt;
-  // a haft's inner edge halfway down to where its head starts, so a hammer's or pick's band is big enough). Null without the read's
-  // grip and base at both ends (natural strikers, fists, whips keep the old ribbon).
+  // the sweep band (D-1103 points 260, 262): the item turns as ONE RIGID PIECE from its wind-up pose (grip, base, tip) to its attack
+  // pose: the grip moves straight, the item's angle turns, its length and base distance blend. Of the two ways round, it takes the one
+  // that passes in front of the body (its halfway tip farther forward; the sprite faces right in data px), so a chop goes over the
+  // top and an uppercut comes up from below. (The first band ran through the AI's guessed halfway point, which for the soldier sat on
+  // the wrong side: "shouldnt the logic be simple? you trace where the tip before and new tip is, then where base before new base is".)
+  // A haft's inner edge is halfway down to where its head starts, so a hammer's or pick's band is big enough. Null without the read's
+  // grip and base at both ends (claws, fists and whips keep the ribbon through their read arc).
   function sweepBand(arc, shape, n = 28) {
     if (!arc.gripFrom || !arc.baseFrom || !['blade', 'haft', 'point'].includes(shape)) return null;
-    const tip = arcPoints(arc, shape, n), base = [], k = shape === 'haft' ? 0.5 : 1;
-    const r0 = Math.hypot(arc.baseFrom[0] - arc.gripFrom[0], arc.baseFrom[1] - arc.gripFrom[1]) * k, r2 = Math.hypot(arc.baseTo[0] - arc.gripTo[0], arc.baseTo[1] - arc.gripTo[1]) * k;
-    tip.forEach((q, i) => {
-      const t = i / n, g = [lerp(arc.gripFrom[0], arc.gripTo[0], t), lerp(arc.gripFrom[1], arc.gripTo[1], t)];
-      const dx = q[0] - g[0], dy = q[1] - g[1], L = Math.hypot(dx, dy) || 1, r = Math.min(lerp(r0, r2, t), 0.85 * L);
-      base.push([g[0] + dx / L * r, g[1] + dy / L * r]);
-    });
+    const g0 = arc.gripFrom, g1 = arc.gripTo, ang = (g, q) => Math.atan2(q[1] - g[1], q[0] - g[0]), len = (g, q) => Math.hypot(q[0] - g[0], q[1] - g[1]);
+    const a0 = ang(g0, arc.from), a1 = ang(g1, arc.to), L0 = len(g0, arc.from), L1 = len(g1, arc.to), k = shape === 'haft' ? 0.5 : 1;
+    const B0 = len(g0, arc.baseFrom) * k, B1 = len(g1, arc.baseTo) * k;
+    let d = a1 - a0; while (d <= -Math.PI) d += 2 * Math.PI; while (d > Math.PI) d -= 2 * Math.PI;
+    const other = d > 0 ? d - 2 * Math.PI : d + 2 * Math.PI;
+    const midX = (dd) => lerp(g0[0], g1[0], 0.5) + lerp(L0, L1, 0.5) * Math.cos(a0 + dd / 2);
+    if (shape !== 'point' && midX(other) > midX(d) + 1) d = other; // the way round that passes in front of the body
+    const tip = [], base = [];
+    for (let i = 0; i <= n; i++) {
+      const t = i / n, g = [lerp(g0[0], g1[0], t), lerp(g0[1], g1[1], t)], a = a0 + d * t, L = lerp(L0, L1, t), B = Math.min(lerp(B0, B1, t), 0.85 * L);
+      tip.push([g[0] + L * Math.cos(a), g[1] + L * Math.sin(a)]); base.push([g[0] + B * Math.cos(a), g[1] + B * Math.sin(a)]);
+    }
     return { tip, base };
   }
 
@@ -403,9 +410,9 @@
   // a swing ribbon through the read arc (part 6): sweeps in `sweep` s, wide at the leading edge, tapering behind; fades in the linger
   function drawRibbon(ctx, r) {
     const N = r.pts.length - 1, u = clamp(r.age / r.sweep, 0, 1), head = u * N;
-    const fadeT = clamp((r.age - r.sweep - r.hold) / r.fade, 0, 1), a = r.alpha * (1 - fadeT) * (r.age > r.sweep ? 1 - 0.25 * clamp((r.age - r.sweep) / Math.max(0.01, r.hold), 0, 1) : 1);
+    const fadeT = clamp((r.age - r.sweep - r.hold) / r.fade, 0, 1), a = r.alpha * Math.pow(1 - fadeT, 1.6);
     if (a <= 0.01 || head < 1) return;
-    const tail = r.age < r.sweep ? Math.max(0, head - 0.75 * N) : lerp(0, head, fadeT * 0.8);
+    const tail = r.age < r.sweep ? 0 : lerp(0, head, fadeT * 0.35); // the whole path stays as an afterimage, shrinking a little as it fades
     const L = [], R = [];
     for (let i = Math.floor(tail); i <= Math.ceil(head); i++) {
       const j = clamp(i, 0, N), p = r.pts[j], q = r.pts[clamp(j + 1, 0, N)], o = r.pts[clamp(j - 1, 0, N)];
@@ -426,7 +433,7 @@
   // colour to white at the tip's edge; the leading part brightest; it sweeps in with the release, holds, and fades
   function drawBand(ctx, r) {
     const N = r.tip.length - 1, u = clamp(r.age / r.sweep, 0, 1), head = Math.max(1, Math.round(u * N));
-    const fadeT = clamp((r.age - r.sweep - r.hold) / r.fade, 0, 1), a = r.alpha * (1 - fadeT);
+    const fadeT = clamp((r.age - r.sweep - r.hold) / r.fade, 0, 1), a = r.alpha * Math.pow(1 - fadeT, 1.6); // the afterimage lingers, then goes
     if (a <= 0.01) return;
     ctx.save(); ctx.globalCompositeOperation = 'lighter';
     for (let j = 0; j < head; j++) {
@@ -452,11 +459,11 @@
     constructor(fx, kind, el, from, to, dur, o = {}) { Object.assign(this, { fx, kind, el, from, to, dur, age: 0, done: false, arcH: o.arcH || 0, converted: el !== 'Physical', hist: [] }); }
     pos(u) { const x = lerp(this.from[0], this.to[0], u), y = lerp(this.from[1], this.to[1], u) - 4 * this.arcH * u * (1 - u); const wob = this.kind === 'bolt' ? (this.el === 'Spirit' ? Math.sin(u * Math.PI) * 30 : Math.sin(u * 20) * 3) : 0; return [x, y + wob]; }
     step(dt) {
-      this.age += dt; const u = clamp(this.age / this.dur, 0, 1), p = this.pos(u); this.hist.push(p); if (this.hist.length > 10) this.hist.shift();
+      this.age += dt; const u = clamp(this.age / this.dur, 0, 1), p = this.pos(u); this.hist.push(p); if (this.hist.length > 18) this.hist.shift();
       if (u >= 1) { this.done = true; if (this.kind === 'arrow') this.fx.stuck = { x: p[0], y: p[1], ang: this.ang, age: 0 }; return; }
       const fx = this.fx, c = EL[this.el];
       if (this.kind === 'arrow' && this.converted) fx.p({ kind: this.el === 'Dark' || this.el === 'Frost' ? 'smoke' : 'dot', add: this.el !== 'Dark' && this.el !== 'Frost', x: p[0], y: p[1], vx: rnd(-20, 20), vy: rnd(-30, 10), life: 0.35, color: c, size: this.el === 'Dark' || this.el === 'Frost' ? 4 : 1.6, a: 0.6 });
-      if (this.kind === 'bomb' && Math.random() < 0.7) fx.p({ kind: 'spark', x: p[0], y: p[1] - 7, vx: rnd(-80, 80), vy: rnd(-120, -20), g: 300, life: 0.2, color: '#ffd27a', size: 1.5 });
+      if (this.kind === 'bomb') { if (Math.random() < 0.9) fx.p({ kind: 'spark', x: p[0], y: p[1] - 11, vx: rnd(-90, 90), vy: rnd(-140, -20), g: 300, life: 0.25, color: '#ffd27a', size: 1.8 }); fx.p({ kind: 'smoke', add: false, x: p[0], y: p[1], vx: rnd(-10, 10), vy: rnd(-20, 0), life: 0.6, color: '#8a8278', size: 5, a: 0.3, grow: 1.6 }); }
       if (this.kind === 'bolt') {
         if (this.el === 'Fire') fx.p({ kind: 'glowp', x: p[0] + rnd(-3, 3), y: p[1] + rnd(-3, 3), vx: rnd(-20, 20), vy: rnd(-50, -10), life: 0.3, color: c, size: rnd(6, 10) });
         else if (this.el === 'Frost') fx.p({ kind: 'smoke', add: false, x: p[0], y: p[1], vx: rnd(-15, 15), vy: rnd(-15, 15), life: 0.5, color: '#d8f4ff', size: 5, a: 0.3, grow: 1.5 });
@@ -468,16 +475,22 @@
     draw(ctx) {
       const u = clamp(this.age / this.dur, 0, 1), p = this.pos(u), q = this.pos(Math.max(0, u - 0.03)), ang = Math.atan2(p[1] - q[1], p[0] - q[0]); this.ang = ang;
       const c = EL[this.el]; ctx.save();
-      if (this.kind === 'arrow') {
-        ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = 0.35; ctx.strokeStyle = this.converted ? c : '#e8ecf2'; ctx.lineWidth = 2; ctx.beginPath(); this.hist.forEach((h, i) => (i ? ctx.lineTo(h[0], h[1]) : ctx.moveTo(h[0], h[1]))); ctx.stroke();
+      if (this.kind === 'arrow') { // a solid arrow with a long tapered streak behind it (point 262: the old one looked flimsy)
+        const sc2 = this.converted ? c : '#e8ecf2', H2 = this.hist;
+        ctx.globalCompositeOperation = 'lighter'; ctx.lineCap = 'round';
+        for (let i = 1; i < H2.length; i++) { const f = i / H2.length; ctx.globalAlpha = 0.55 * f; ctx.strokeStyle = sc2; ctx.lineWidth = 1 + 5 * f; ctx.beginPath(); ctx.moveTo(H2[i - 1][0], H2[i - 1][1]); ctx.lineTo(H2[i][0], H2[i][1]); ctx.stroke(); }
         ctx.globalCompositeOperation = 'source-over'; ctx.globalAlpha = 1; ctx.translate(p[0], p[1]); ctx.rotate(ang);
-        ctx.strokeStyle = '#d8c8a8'; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.moveTo(-34, 0); ctx.lineTo(0, 0); ctx.stroke();
-        ctx.fillStyle = '#e8ecf2'; ctx.beginPath(); ctx.moveTo(4, 0); ctx.lineTo(-5, -4); ctx.lineTo(-5, 4); ctx.fill();
-        ctx.fillStyle = '#b84a3a'; ctx.beginPath(); ctx.moveTo(-34, 0); ctx.lineTo(-40, -5); ctx.lineTo(-28, 0); ctx.lineTo(-40, 5); ctx.fill();
-        if (this.converted) { ctx.globalCompositeOperation = 'lighter'; glowAt(ctx, 0, 0, 14, c, 0.6); }
+        ctx.strokeStyle = '#3a2a1c'; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(-44, 0); ctx.lineTo(0, 0); ctx.stroke();
+        ctx.strokeStyle = '#d8b888'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(-44, 0); ctx.lineTo(0, 0); ctx.stroke();
+        ctx.fillStyle = '#1e2228'; ctx.beginPath(); ctx.moveTo(9, 0); ctx.lineTo(-6, -6.5); ctx.lineTo(-3, 0); ctx.lineTo(-6, 6.5); ctx.closePath(); ctx.fill();
+        ctx.fillStyle = '#eef2f8'; ctx.beginPath(); ctx.moveTo(7, 0); ctx.lineTo(-4, -4.5); ctx.lineTo(-2, 0); ctx.lineTo(-4, 4.5); ctx.closePath(); ctx.fill();
+        ctx.fillStyle = '#c4473a'; ctx.beginPath(); ctx.moveTo(-36, 0); ctx.lineTo(-48, -8); ctx.lineTo(-44, 0); ctx.lineTo(-48, 8); ctx.closePath(); ctx.fill();
+        if (this.converted) { ctx.globalCompositeOperation = 'lighter'; glowAt(ctx, 0, 0, 22, c, 0.9); glowAt(ctx, 0, 0, 8, RIM[this.el], 0.9); }
       } else if (this.kind === 'bomb') {
-        ctx.translate(p[0], p[1]); ctx.rotate(this.age * 9); ctx.fillStyle = '#3a3430'; ctx.beginPath(); ctx.arc(0, 0, 8, 0, 7); ctx.fill(); ctx.fillStyle = '#6a625a'; ctx.beginPath(); ctx.arc(-2.5, -2.5, 3, 0, 7); ctx.fill();
-        ctx.globalCompositeOperation = 'lighter'; glowAt(ctx, 0, -9, 9, '#ffb35c', 0.9);
+        ctx.translate(p[0], p[1]); ctx.rotate(this.age * 9);
+        ctx.fillStyle = '#14100e'; ctx.beginPath(); ctx.arc(0, 0, 12.5, 0, 7); ctx.fill(); ctx.fillStyle = '#4a423c'; ctx.beginPath(); ctx.arc(0, 0, 11, 0, 7); ctx.fill();
+        ctx.fillStyle = '#8a8076'; ctx.beginPath(); ctx.arc(-3.5, -3.5, 4, 0, 7); ctx.fill(); ctx.fillStyle = '#2a2420'; ctx.fillRect(-3, -15, 6, 5);
+        ctx.globalCompositeOperation = 'lighter'; glowAt(ctx, 0, -16, 16, '#ffb35c', 1); glowAt(ctx, 0, -16, 6, '#fff2c0', 1);
       } else if (this.kind === 'bolt') {
         ctx.globalCompositeOperation = 'lighter'; ctx.translate(p[0], p[1]);
         if (this.el === 'Fire') { glowAt(ctx, 0, 0, 30, c, 0.9); glowAt(ctx, 0, 0, 13, RIM.Fire, 1); }
@@ -489,6 +502,66 @@
       ctx.restore();
     }
   }
+  // a beam (D-1103 point 262: "i think you probably want EFFECTS instead of projectiles? eg laser beam, fire straem"): a cast shoots
+  // a beam or stream from the hand, focus or item end to the target, holds through the hit, then fades as an afterimage. One body per
+  // element: Fire a flame jet widening toward the target, Frost a crisp ice beam with crystals, Dark a dark core in a purple rim with
+  // twisting strands and smoke, Spirit a gold beam with motes, Physical a steel force beam with pulses running along it (Storm keeps its
+  // lightning). v5 stand-ins; the real game rebuilds them (point 236).
+  class Beam {
+    constructor(fx, el, getFrom, to, dur, w) { Object.assign(this, { fx, el, getFrom, to, dur, w, age: 0, done: false, grow: 0.09, fade: 0.6, seed: Math.random() * 10 }); }
+    k() { // 0..1 how far out the front is; the body's alpha and width
+      const a = this.age, fadeT = clamp((a - this.grow - this.dur) / this.fade, 0, 1);
+      return { front: clamp(a / this.grow, 0, 1), alpha: Math.pow(1 - fadeT, 1.5), wk: 1 - 0.5 * fadeT, live: a < this.grow + this.dur };
+    }
+    step(dt) {
+      this.age += dt; if (this.age > this.grow + this.dur + this.fade) { this.done = true; return; }
+      const K = this.k(); if (!K.live) return;
+      const f = this.getFrom(), t = this.to, c = EL[this.el], n = Math.round(dt * 120), W = this.w;
+      for (let i = 0; i < n; i++) { // particles along the reached part of the beam
+        const q = Math.random() * K.front, x = lerp(f[0], t[0], q), y = lerp(f[1], t[1], q);
+        if (this.el === 'Fire') this.fx.p({ kind: 'glowp', x, y, vx: rnd(-30, 30) + (t[0] - f[0]) * 0.8, vy: rnd(-60, -10), life: rnd(0.15, 0.3), color: Math.random() < 0.3 ? RIM.Fire : c, size: rnd(8, 14) * (0.5 + q) * W / 12 });
+        else if (this.el === 'Frost') { if (Math.random() < 0.5) this.fx.p({ kind: 'spark', x: x + rnd(-W, W), y: y + rnd(-W, W), vx: rnd(-20, 20), vy: rnd(-20, 20), life: rnd(0.2, 0.4), color: '#e6fbff', size: 1.6 }); else this.fx.p({ kind: 'smoke', add: false, x, y, vx: rnd(-15, 15), vy: rnd(-25, 5), life: 0.6, color: '#d8f4ff', size: W * 0.5, a: 0.18, grow: 1.6 }); }
+        else if (this.el === 'Dark') this.fx.p({ kind: 'smoke', add: false, x: x + rnd(-W, W) * 0.6, y: y + rnd(-W, W) * 0.6, vx: rnd(-20, 20), vy: rnd(-30, 0), life: 0.7, color: EL.Dark, size: W * 0.6, a: 0.35, grow: 1.5 });
+        else if (this.el === 'Spirit') this.fx.p({ kind: 'dot', x, y, vx: rnd(-40, 40), vy: rnd(-50, 10), life: rnd(0.4, 0.8), color: Math.random() < 0.5 ? c : '#ffffff', size: 1.6 });
+        else if (Math.random() < 0.4) this.fx.p({ kind: 'dot', x, y, vx: rnd(-30, 30), vy: rnd(-30, 30), life: 0.25, color: '#e8ecf2', size: 1.2, a: 0.6 });
+      }
+      if (K.front >= 1 && Math.random() < dt * 30) { const a = rnd(0, 6.283), v = rnd(80, 220); this.fx.p({ kind: 'spark', x: t[0], y: t[1], vx: Math.cos(a) * v, vy: Math.sin(a) * v, g: 300, life: rnd(0.15, 0.3), color: RIM[this.el], size: 1.8 }); } // the impact spray
+    }
+    draw(ctx) {
+      const K = this.k(); if (K.alpha <= 0.01) return;
+      const f = this.getFrom(), T = this.to, t = [lerp(f[0], T[0], K.front), lerp(f[1], T[1], K.front)], c = EL[this.el], W = this.w * K.wk, now = this.age + this.seed;
+      const dx = t[0] - f[0], dy = t[1] - f[1], L = Math.hypot(dx, dy) || 1, nx = -dy / L, ny = dx / L, N = 24;
+      // a polyline from source to front, with an offset (wobble) and a width profile per element
+      const strip = (wf, off = () => 0) => { const Lp = [], Rp = []; for (let i = 0; i <= N; i++) { const q = i / N, x = f[0] + dx * q, y = f[1] + dy * q, o = off(q), w = wf(q) / 2; Lp.push([x + nx * (o + w), y + ny * (o + w)]); Rp.push([x + nx * (o - w), y + ny * (o - w)]); } ctx.beginPath(); Lp.forEach((p, i) => (i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]))); for (let i = Rp.length - 1; i >= 0; i--) ctx.lineTo(Rp[i][0], Rp[i][1]); ctx.closePath(); };
+      const line = (off, lw, col, a) => { ctx.globalAlpha = a * K.alpha; ctx.strokeStyle = col; ctx.lineWidth = lw; ctx.beginPath(); for (let i = 0; i <= N; i++) { const q = i / N, o = off(q), x = f[0] + dx * q + nx * o, y = f[1] + dy * q + ny * o; i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); } ctx.stroke(); };
+      ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+      const flick = 0.85 + 0.15 * Math.sin(now * 40);
+      if (this.el === 'Fire') { // a flame jet: narrow at the hand, wide at the target, licking edges
+        const wob = (q) => Math.sin(q * 11 - now * 30) * W * 0.5 * q;
+        ctx.globalAlpha = 0.45 * K.alpha; ctx.fillStyle = c; ctx.shadowColor = c; ctx.shadowBlur = W * 2; strip((q) => W * (1 + 3.2 * q) * flick, wob); ctx.fill(); ctx.shadowBlur = 0;
+        ctx.globalAlpha = 0.7 * K.alpha; ctx.fillStyle = '#ffb347'; strip((q) => W * (0.6 + 1.9 * q) * flick, wob); ctx.fill();
+        ctx.globalAlpha = 0.9 * K.alpha; ctx.fillStyle = RIM.Fire; strip((q) => W * (0.25 + 0.8 * q), wob); ctx.fill();
+      } else if (this.el === 'Frost') { // a crisp ice beam
+        line(() => 0, W * 2.2, c, 0.3); line(() => 0, W * 1.1, c, 0.6); line(() => 0, W * 0.4, '#ffffff', 1);
+        for (let j = 0; j < 6; j++) { const q = ((now * 0.9 + j / 6) % 1) * K.front, x = f[0] + dx * q, y = f[1] + dy * q, r = W * 0.7; ctx.globalAlpha = 0.9 * K.alpha; ctx.fillStyle = '#e6fbff'; ctx.save(); ctx.translate(x, y); ctx.rotate(now * 3 + j); ctx.fillRect(-r, -r * 0.15, r * 2, r * 0.3); ctx.fillRect(-r * 0.15, -r, r * 0.3, r * 2); ctx.restore(); }
+      } else if (this.el === 'Dark') { // a dark core in a purple rim, two strands twisting round it
+        line(() => 0, W * 2.4, '#8a3ab0', 0.35);
+        ctx.globalCompositeOperation = 'source-over'; line(() => 0, W * 0.9, '#1a0626', 0.9); ctx.globalCompositeOperation = 'lighter';
+        line((q) => Math.sin(q * 12 - now * 12) * W * 0.7, W * 0.22, RIM.Dark, 0.9); line((q) => -Math.sin(q * 12 - now * 12) * W * 0.7, W * 0.22, '#b070e0', 0.8);
+      } else if (this.el === 'Spirit') { // a gold beam with a white core and soft rings along it
+        line(() => 0, W * 2.6, c, 0.3); line(() => 0, W * 1.2, c, 0.7); line(() => 0, W * 0.45, '#ffffff', 1);
+        for (let j = 0; j < 4; j++) { const q = ((now * 1.2 + j / 4) % 1) * K.front, x = f[0] + dx * q, y = f[1] + dy * q; ctx.globalAlpha = 0.6 * K.alpha; ctx.strokeStyle = '#fff2b0'; ctx.lineWidth = 2; ctx.beginPath(); ctx.ellipse(x, y, W * 0.5, W * 1.3, Math.atan2(dy, dx), 0, 7); ctx.stroke(); }
+      } else { // Physical: a steel force beam with pulses running along it
+        line(() => 0, W * 1.8, '#9fb0c8', 0.3); line(() => 0, W * 0.7, '#e8ecf2', 0.75); line(() => 0, W * 0.25, '#ffffff', 1);
+        for (let j = 0; j < 3; j++) { const q = ((now * 2.2 + j / 3) % 1) * K.front, x = f[0] + dx * q, y = f[1] + dy * q; ctx.globalAlpha = 0.8 * K.alpha; glowAt(ctx, x, y, W * 1.4, '#e8ecf2', 0.8 * K.alpha); }
+      }
+      // the flare at the source and the impact at the front
+      glowAt(ctx, f[0], f[1], W * 2.4 * flick, c, 0.8 * K.alpha); glowAt(ctx, f[0], f[1], W * 1.1, '#ffffff', 0.7 * K.alpha);
+      if (K.front >= 1) { glowAt(ctx, T[0], T[1], W * 3.2 * flick, c, 0.85 * K.alpha); glowAt(ctx, T[0], T[1], W * 1.4, RIM[this.el], 0.9 * K.alpha); }
+      ctx.restore();
+    }
+  }
+
   // a stream (part 7): a jet from the mouth or emit point to the hit point, or a cone over several, held for the release
   class Stream {
     constructor(fx, el, getFrom, tos, dur) { Object.assign(this, { fx, el, getFrom, tos, dur, age: 0, done: false }); }
@@ -578,13 +651,13 @@
     let del;
     // a cast with no focus and no open hand leaves from the held item's end (an enchanted mace's head, a holy mirror's face; point 257)
     const fromItem = cast && ['blade', 'haft', 'point', 'flexible', 'shield'].includes(shape);
-    if (fromItem) del = storm ? 'instant' : 'bolt';
-    else if (CONTACT.has(shape) || shape === 'shield') del = cast && shape === 'natural' ? 'stream' : cast && shape === 'unarmed' ? (storm ? 'instant' : 'bolt') : 'contact';
+    if (fromItem) del = storm ? 'instant' : 'beam';
+    else if (CONTACT.has(shape) || shape === 'shield') del = cast && shape === 'natural' ? 'stream' : cast && shape === 'unarmed' ? (storm ? 'instant' : 'beam') : 'contact';
     else if (shape === 'launcher') del = storm ? 'instant' : 'arrow';
     else if (shape === 'thrown') del = 'bomb';
-    else del = storm ? 'instant' : 'bolt'; // focus
+    else del = storm ? 'instant' : 'beam'; // focus
     let shown = del;
-    if (n > 1) shown = { contact: 'wave', bolt: 'wave', arrow: 'volley', instant: 'chain', stream: 'cone', bomb: 'bomb' }[del];
+    if (n > 1) shown = { contact: 'wave', bolt: 'wave', beam: 'wave', arrow: 'volley', instant: 'chain', stream: 'cone', bomb: 'bomb' }[del];
     const end = itemEnd(item);
     const reach = end || [FA.box[2], FA.points.chest[1]];
     const emit = (del === 'stream' ? FA.points.mouth || end : end) || FA.points.handF || FA.points.chest;
@@ -609,7 +682,7 @@
     if (shown === 'contact') tc = [T + R];
     else if (shown === 'instant') tc = [T + 30];
     else if (shown === 'chain') tc = Ts.map((_, i) => T + 30 + i * 50);
-    else if (shown === 'stream' || shown === 'cone') { rel = STREAM[cfg.weight]; tc = Ts.map((_, i) => T + 90 + i * 50); }
+    else if (shown === 'stream' || shown === 'cone' || shown === 'beam') { rel = STREAM[cfg.weight]; tc = Ts.map((_, i) => T + 90 + i * 50); }
     else if (shown === 'wave') { const x0 = A.P(reach, rA, 0)[0]; tc = Ts.map((u) => T + R * 0.5 + (Math.abs(u.x - u.f * 0.25 * widthT - x0) / SPEED.wave) * 1000); }
     else { kind = shown === 'volley' ? 'arrow' : del === 'bomb' ? 'bomb' : del; const sp = SPEED[kind];
       const tgt = del === 'bomb' && n > 1 ? [center] : hits;
@@ -632,11 +705,12 @@
         if (p.trailOn || (p.shown === 'wave' && p.arc && p.arc.trail && p.item.ok)) {
           const pts = arcPoints(p.arc, p.shape).map((q) => A.P(q, p.rA, p.shown === 'contact' ? p.L : 0));
           const phys = p.el === 'Physical', band = sweepBand(p.arc, p.shape), toStage = (q) => A.P(q, p.rA, p.shown === 'contact' ? p.L : 0);
-          if (band) fx.ribbons.push({ tip: band.tip.map(toStage), base: band.base.map(toStage), age: 0, sweep: p.R / 1000, hold: (p.endHold - p.T - p.R) / 1000, fade: 0.35, color: phys ? '#9fb0c8' : c, edge: phys ? '#ffffff' : RIM[p.el], edgeW: 2.5 * ws * (A.figH() / 170), alpha: phys ? 0.85 : 1 });
-          else fx.ribbons.push({ pts, age: 0, sweep: p.R / 1000, hold: (p.endHold - p.T - p.R) / 1000, fade: 0.4, width: 16 * ws * (A.figH() / 170), color: phys ? '#e8ecf2' : c, core: phys ? null : RIM[p.el], alpha: phys ? 0.55 : 0.95, flex: p.shape === 'flexible' ? 0.08 * A.figH() : 0 });
+          if (band) fx.ribbons.push({ tip: band.tip.map(toStage), base: band.base.map(toStage), age: 0, sweep: p.R / 1000, hold: (p.endHold - p.T - p.R) / 1000, fade: 0.9, color: phys ? '#9fb0c8' : c, edge: phys ? '#ffffff' : RIM[p.el], edgeW: 2.5 * ws * (A.figH() / 170), alpha: phys ? 0.85 : 1 });
+          else fx.ribbons.push({ pts, age: 0, sweep: p.R / 1000, hold: (p.endHold - p.T - p.R) / 1000, fade: 0.9, width: 26 * ws * (A.figH() / 170), color: phys ? '#e8ecf2' : c, core: phys ? null : RIM[p.el], alpha: phys ? 0.55 : 0.95, flex: p.shape === 'flexible' ? 0.08 * A.figH() : 0 });
         }
         if (p.shown === 'instant' || p.shown === 'chain') p.Ts.forEach((u, i) => at(p.tc[i] - 30, () => this.lightning(A.P(p.emit, p.rA), p.hits[i])));
         if (p.shown === 'stream' || p.shown === 'cone') fx.streams.push(new Stream(fx, p.el, () => A.P(p.emit, p.rA), p.hits, p.rel / 1000));
+        if (p.shown === 'beam') fx.streams.push(new Beam(fx, p.el, () => A.P(p.emit, p.rA), p.hits[0], p.rel / 1000, 11 * ws * (A.figH() / 170)));
         if (p.shown === 'wave') { const x0 = A.P(p.reach, p.rA, 0)[0]; const far = Math.max(...p.Ts.map((u) => Math.abs(u.x - x0))) + 60; fx.waves.push(waveFx(x0, sc.gy, A.f, far, SPEED.wave, p.el, ws, p.R / 2000)); }
       });
       if (p.kind) { // projectiles leave mid-release and land at contact
@@ -785,7 +859,7 @@
     const describe = (p) => {
       const arcTxt = p.arc ? `${p.rA}:${p.shape} (${p.arc.via ? 'through the swing point' : 'fallback round the grip'}, travel ${p.arc.travel}, trail ${p.arc.trail ? 'on' : 'off'})` : 'none';
       $('b-desc').innerHTML = `<b>${p.shown}</b> from ${p.item ? `${p.item.slot} ${p.item.shape}${p.item.ok ? '' : ' (failed check)'}` : 'no item (unarmed fallback)'} on <code>${p.rW}</code> → <code>${p.rA}</code>${p.cast && !p.hasCast ? ' (no cast frames: the attack pair)' : ''} · arc ${arcTxt} · swing trail ${p.trailOn || (p.shown === 'wave' && p.arc && p.arc.trail) ? 'yes' : 'no'} · ${p.lungeNote}<br>`
-        + `telegraph ${p.T} · release ${Math.round(p.rel)} · travel ${Math.round(Math.max(0, Math.max(...p.tc) - p.T - (p.shown === 'stream' || p.shown === 'cone' ? 90 : p.shown.startsWith('inst') || p.shown === 'chain' ? 30 : p.R)))} · hold ${p.H} (${p.tier}) · linger 1000 ms · material ${p.Ts[0].S.material}`;
+        + `telegraph ${p.T} · release ${Math.round(p.rel)} · travel ${Math.round(Math.max(0, Math.max(...p.tc) - p.T - (p.shown === 'stream' || p.shown === 'cone' || p.shown === 'beam' ? 90 : p.shown.startsWith('inst') || p.shown === 'chain' ? 30 : p.R)))} · hold ${p.H} (${p.tier}) · linger 1000 ms · material ${p.Ts[0].S.material}`;
     };
     sc.onStep = (dt) => { if (sc.beat && sc.beat.done) { if ($('b-auto').checked) { gap += dt; if (gap > 0.4) play(); } } };
     for (const id of ['b-att', 'b-tgt', 'b-area']) $(id).addEventListener('change', rebuild);
@@ -830,7 +904,7 @@
         if (role !== 'work-b') return;
         const F = u.fr('work-b'), it = u.mainItem(F), e = itemEnd(it) || F.points.handF || F.points.chest, a = it && u.S.arcs['work-b:' + it.shape];
         const band = a && a.trail && it.ok && sweepBand(a, a.shape), toW = (q) => u.P(q, 'work-b');
-        if (band) sc.fx.ribbons.push({ tip: band.tip.map(toW), base: band.base.map(toW), age: 0, sweep: 0.1, hold: 0.1, fade: 0.3, color: '#9fb0c8', edge: '#ffffff', edgeW: 1.8 * (u.figH() / 170), alpha: 0.5 });
+        if (band) sc.fx.ribbons.push({ tip: band.tip.map(toW), base: band.base.map(toW), age: 0, sweep: 0.1, hold: 0.1, fade: 0.6, color: '#9fb0c8', edge: '#ffffff', edgeW: 1.8 * (u.figH() / 170), alpha: 0.5 });
         else if (a && a.trail && it.ok) sc.fx.ribbons.push({ pts: arcPoints(a, a.shape).map((q) => u.P(q, 'work-b')), age: 0, sweep: 0.1, hold: 0.1, fade: 0.3, width: 9 * (u.figH() / 170), color: '#e8ecf2', core: null, alpha: 0.35, flex: 0 });
         const q = u.P(e, 'work-b'); sc.fx.work($('w-mat').value, q[0], q[1], u.f);
       };
