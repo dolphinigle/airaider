@@ -420,6 +420,8 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 
 308. **The homecoming spreads the squad.** On the homecoming, the designer, verbatim: "(1) for the winning one where they walk and return should pose them spread apart instea dof lumped up at the left". So the squad walks into the yard to spots spread over its width (the front merc rightmost, the rest evenly to about a fifth from the left; one merc in the middle), not the fight line's slots on the left (`ActorSpec.at`; `present/Homecoming.tsx`).
 
+309. **The rightmost merc turns to the others.** Then, verbatim: "(the quest complete -- the rightmost merc should face left)". So at the homecoming the front (rightmost) merc faces left, toward the rest of the squad, once in place (`ActorSpec.facing`); with one merc nobody turns.
+
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
 Problem now: a foe is a name on its family's one sprite, every foe in a fight alike, the battle mods quest-wide and invisible; an attack has up to 5 mods, most +10% and unfelt, emoji icons; a normal fight about 14 s of fight time, about 21 s watched at 1x (a held beat on every hit).

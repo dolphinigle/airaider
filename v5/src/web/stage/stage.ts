@@ -19,7 +19,7 @@ import { ambOf, wxOf, stepSound, type SoundCue, type SoundHook, type SoundName }
 const PXCM = 0.85, Z = UNIT_H / (180 * PXCM), WW = W / Z, GY = FOOT / Z;
 const SQUAD_X = (i: number): number => WW * (0.37 - i * 0.11), FOE_X = (i: number): number => WW * (0.62 + i * 0.13);
 
-export interface ActorSpec { id: string; side: 'squad' | 'foe'; sheet: SheetRef; slot?: number; at?: number; hp?: number; max?: number; boss?: boolean; status?: Partial<Status> }
+export interface ActorSpec { id: string; side: 'squad' | 'foe'; sheet: SheetRef; slot?: number; at?: number; facing?: 1 | -1; hp?: number; max?: number; boss?: boolean; status?: Partial<Status> }
 /** A timeline beat. The quest player builds a list of these from the sim's events and hands it to `play`. */
 export type StageBeat =
   | { t: 'room'; room: string }                                         // cut to a room (the first one)
@@ -188,7 +188,7 @@ export class Stage implements BeatHost {
   private walkTo(a: Actor, to: number, ms: number): (dt: number) => boolean { // returns a stepper: true when arrived
     const from = a.x; let t = 0; a.loop = a.has('walk') ? { roles: ['walk', 'walk-b'], ms: 190 } : { roles: ['idle', 'idle-b'], ms: 260 };
     a.f = to >= from ? (a.side === 'squad' ? 1 : 1) : -1;
-    return (dt) => { t += dt * 1000; const k = clamp(t / ms, 0, 1); a.x = lerp(from, to, k); if (k >= 1) { a.loop = { roles: ['idle', 'idle-b'], ms: 520 }; a.f = a.side === 'squad' ? 1 : -1; return true; } return false; };
+    return (dt) => { t += dt * 1000; const k = clamp(t / ms, 0, 1); a.x = lerp(from, to, k); if (k >= 1) { a.loop = { roles: ['idle', 'idle-b'], ms: 520 }; a.f = a.facing ?? (a.side === 'squad' ? 1 : -1); return true; } return false; };
   }
   private stepHook = (u: Actor, role: string): void => { // footsteps with dust and sound by ground (point 232)
     if (!role.startsWith('walk')) return;
@@ -220,7 +220,7 @@ export class Stage implements BeatHost {
       made = [];
       specs.forEach((s, i) => { const sh = loaded[i]; if (!sh) return;
         const a = new Actor(this, s.id, sh, 0, s.side === 'squad' ? 1 : -1, PXCM, s.side, !!s.boss);
-        a.slot = s.slot; a.at = s.at; a.onFrame = this.stepHook;
+        a.slot = s.slot; a.at = s.at; a.facing = s.facing; a.onFrame = this.stepHook;
         if (s.hp !== undefined || s.max !== undefined) a.bars = { hp: s.hp ?? s.max ?? 1, max: s.max ?? s.hp ?? 1 };
         if (s.status) { Object.assign(a.st, s.status); if (s.status.glow) a.st.glow = elementOf(s.status.glow); if (s.status.dot) a.st.dot = elementOf(s.status.dot); }
         this.actors.set(s.id, a); made.push(a); });
@@ -234,7 +234,7 @@ export class Stage implements BeatHost {
         if (!started) { started = true; make(loaded); if (enter === 'walk') steppers = made.map((a) => { const to = a.x; a.x = a.side === 'squad' ? -90 : WW + 90; return this.walkTo(a, to, 1000); }); }
         if (!steppers.length || steppers.map((s) => s(dt)).every(Boolean)) r.done = true;
       },
-      finish: () => { if (!started) { started = true; if (loaded.length) make(loaded); else void ready.then(() => make(loaded)); } for (const a of made) { a.x = this.slotX(a); a.loop = { roles: ['idle', 'idle-b'], ms: 520 }; a.f = a.side === 'squad' ? 1 : -1; } r.done = true; } };
+      finish: () => { if (!started) { started = true; if (loaded.length) make(loaded); else void ready.then(() => make(loaded)); } for (const a of made) { a.x = this.slotX(a); a.loop = { roles: ['idle', 'idle-b'], ms: 520 }; a.f = a.facing ?? (a.side === 'squad' ? 1 : -1); } r.done = true; } };
     return r;
   }
   private checkRunner(b: Extract<StageBeat, { t: 'check' }>): Runner {

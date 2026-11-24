@@ -3,7 +3,7 @@ export { Stage, type ActorSpec, type StageBeat, type StageOptions, type StageSta
 export { StageView, type StageViewProps } from './StageView';
 export { QUALITY, type Quality, type QualitySpec } from './quality';
 export { ambOf, wxOf, HIT_SOUND, stepSound, type SoundCue, type SoundHook, type SoundName } from './sound';
-export { curioSrc, foeSheet, foeSlugOf, hasFoeSheet, mercSheet, roomSrc, FOE_MATERIAL } from './assets';
+export { curioSrc, foeSheet, foeArchSheet, foeArchKey, foeSlugOf, hasFoeSheet, mercSheet, roomSrc, FOE_MATERIAL } from './assets';
 export { elementOf, type Element, type WorkMaterial } from './fx';
 export type { AttackSpec, Hit, Outcome, Tier, Weight } from './beat';
 export type { SheetRef, Status } from './actor';

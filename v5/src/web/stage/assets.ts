@@ -3,6 +3,7 @@
 import type { Location } from '../../engine';
 import UNIT_ART from '../unit-art.json';
 import FOE_ART from '../foe-art.json';
+import FOE_ARCH from '../foe-arch.json';
 import type { SheetRef } from './actor';
 
 export const roomSrc = (loc: Pick<Location, 'dir'>, slug: string, base = ''): string => `${base}loc/${loc.dir}/cut/room-${slug}.png`;
@@ -24,3 +25,13 @@ export const foeSheet = (typeOrSlug: string, base = ''): SheetRef => {
   return { base: `${base}img/units/foes/type/${slug}`, kind: 'foe', cm: FOES[slug]?.cm ?? 185, material: FOE_MATERIAL[slug] ?? 'flesh' };
 };
 export const hasFoeSheet = (typeOrSlug: string): boolean => foeSlugOf(typeOrSlug) in FOES;
+/** E-0403 (D-1103 point 307): a foe's own sheet by its type and archetype (`img/units/foes/arch/<type>--<archetype>-<pose>.webp`, its
+ *  `.fx.json` beside it; foe-arch.json from the cut). A boss uses its archetype's normal sheet until boss art is drawn; a pair with no
+ *  sheet yet falls back to the type's sheet. */
+const ARCH = FOE_ARCH as Record<string, { type: string; cm: number; scale?: number }>;
+export const foeArchKey = (type: string, arch: string): string => `${foeSlugOf(type)}--${foeSlugOf(arch)}`;
+export const foeArchSheet = (type: string, arch: string | undefined, base = ''): SheetRef => {
+  const key = arch ? foeArchKey(type, arch) : '', a = key ? ARCH[key] : undefined;
+  if (!a) return foeSheet(type, base);
+  return { base: `${base}img/units/foes/arch/${key}`, kind: 'foe', cm: a.cm, material: FOE_MATERIAL[foeSlugOf(type)] ?? 'flesh' };
+};

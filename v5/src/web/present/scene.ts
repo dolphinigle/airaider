@@ -2,7 +2,8 @@
 // Quest.place, the nodes' rooms and curios). Pure: no canvas, so the tests read it.
 import type { Merc, Quest } from '../../engine/types';
 import { artKey, locationOf, questLocation, type Location } from '../../engine/index';
-import { foeSheet, hasFoeSheet, mercSheet } from '../stage/assets';
+import { foeArchSheet, hasFoeSheet, mercSheet } from '../stage/assets';
+import { ARCHETYPES } from '../../engine/data/foes';
 import type { ActorSpec } from '../stage/stage';
 
 export interface Scene { location: Location; room: string; hour: number; weather: string; foes: ActorSpec[]; prize: string | null }
@@ -15,11 +16,13 @@ const leadFight = (q: Quest): number => { const b = q.nodes.findIndex(n => n.kin
  * the quest starts in its one weather; the lead fight's line (at most three of the enemy type's sheet, the boss last with its aura, an
  * easy quest's elite first with the elite aura); the reward check's curio behind them as the prize (none when the card has no reward check).
  */
+/** The poster's foes are not dealt yet: each slot shows one of the type's archetypes, picked by the quest's id (the same every time). */
+const posterArch = (q: Quest, i: number): string => { let h = 0; for (const c of `${q.id}:${i}`) h = (h * 31 + c.charCodeAt(0)) >>> 0; return ARCHETYPES[h % ARCHETYPES.length]!.name; };
 export function questScene(q: Quest): Scene {
   const location = questLocation(q), first = q.nodes[0]?.room, room = first && location.rooms.some(r => r.slug === first) ? first : location.rooms[0]!.slug;
   const lead = q.nodes[leadFight(q)], n = lead?.kind === 'fight' ? Math.max(1, Math.min(3, lead.foes)) : 1, boss = lead?.kind === 'fight' && lead.boss;
   const foes: ActorSpec[] = !hasFoeSheet(q.foeType) ? [] : Array.from({ length: n }, (_, i) => ({
-    id: `foe${i}`, side: 'foe' as const, sheet: foeSheet(q.foeType), slot: i,
+    id: `foe${i}`, side: 'foe' as const, sheet: foeArchSheet(q.foeType, posterArch(q, i)), slot: i,
     ...(boss && i === n - 1 ? { boss: true } : !boss && i === 0 ? { status: { aura: 'elite' as const } } : {}),
   }));
   const pc = q.nodes.find(x => x.kind === 'check' && x.prize), prize = pc?.kind === 'check' && pc.curio && location.curios.some(c => c.slug === pc.curio) ? pc.curio : null;
