@@ -69,6 +69,8 @@ Running. Submitted 2026-11-24 as run `s1`: the 8 boss splashes (batch `splash-s1
 
 **The dragon boss (D-1103 point 283):** the designer asked for a dragon boss with splash art; the slice had only the red drake as a normal foe. `specs.json` dr-elder, the elder flame dragon (Dragons, Area Damage Wizard, boss, 420 cm; a majestic, terrifying look), the drake's boss: its splash (`demo-splash.mjs`, now drawn on the API's real transparency, $0.013; the spread wings reach the image edge) and its sheet from the splash (transparent, $0.042), and the drake's sheet drawn again ($0.030) because E-0401's jelly-body test (`blob`: every non-person) had given it the slime lines ("head to base", "a splash of jelly"); `blob` is now a slime's alone. Both cut cleanly (`raw/clear`, `sample/frames-clear`; the attack and cast reach the frame edge). Gallery version 8.
 
+**Square splashes (D-1103 point 284):** "splash image edges, wtf is this? why dont you just make it a square 1024 x 1024????" and "DIDNT WE DISCARD TALL FRAME BEFORE?" Yes: point 280's "yes its fine for enemy splash to be bigger" answered Claude's offer of 1024 x 1024 (a square with no faces column is already bigger than a merc's 768 x 1024 panel), and Claude misread it as keeping 1024 x 1536. `demo-splash.mjs` now draws 1024 x 1024 and checks in code that no figure touches the image edge (more than 6 px of alpha over 40 on an edge: set aside and redrawn once). The elder dragon redrawn square ($0.016, clear of the edges; the tall one kept as `dr-elder-tall`), its sheet redrawn from it ($0.038; the cast reaches the frame edge). The other bosses' tall demo splashes are redrawn square with the slice. Gallery version 9.
+
 ## Verdict
 
 ## Next

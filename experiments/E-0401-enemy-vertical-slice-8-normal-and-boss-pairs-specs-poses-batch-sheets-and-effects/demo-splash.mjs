@@ -1,10 +1,11 @@
 // E-0401 demo (D-1103 point 275): a boss splash alone (no faces column), with the enemy focus: a threat aimed at the viewer, who is
 // the squad. Five bosses, synchronous API (the designer's ask: "demo first with like 4-5 splashes. just use synchronous api").
 //   node demo-splash.mjs prompts   -> writes demo/<id>-prompt.txt only
-//   node demo-splash.mjs run       -> draws demo/<id>.png (gpt-image-2.5-sunburst medium, 1024x1536), logs cost.json
+//   node demo-splash.mjs run       -> draws demo/<id>.png (gpt-image-2.5-sunburst medium, 1024x1024 since point 284), logs cost.json
 // The Subject, Writing, Style and Rendering lines are the mercs' (E-0206 via prompt.mjs splashPrompt); the Use, Mood, Splash, Light
 // and Background lines are the enemy's. The background is the API's real transparency (point 283).
 import fs from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { splashPrompt } from './prompt.mjs';
@@ -94,16 +95,20 @@ if (mode === 'run') {
   const KEY = env.match(/^OPENAI_API_KEY=(.*)$/m)?.[1].trim().replace(/^["']|["']$/g, '');
   const price = u => { const imgIn = u?.input_tokens_details?.image_tokens || 0; return u ? ((u.input_tokens - imgIn) * 5 + imgIn * 8 + u.output_tokens * 30) / 1e6 : 0; };
   const costFile = path.join(here, 'cost.json');
-  await Promise.all(ids.map(async id => {
+  const draw = async id => {
     if (fs.existsSync(path.join(out, `${id}.png`))) return console.log('done already', id);
     const r = await fetch('https://api.openai.com/v1/images/generations', { method: 'POST', headers: { Authorization: 'Bearer ' + KEY, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ model: 'gpt-image-2.5-sunburst', prompt: bossSplashPrompt(specOf(id), DEMO[id]), size: '1024x1536', quality: 'medium', n: 1, background: 'transparent', output_format: 'png' }) }); // point 283: real transparency
+      body: JSON.stringify({ model: 'gpt-image-2.5-sunburst', prompt: bossSplashPrompt(specOf(id), DEMO[id]), size: '1024x1024', quality: 'medium', n: 1, background: 'transparent', output_format: 'png' }) }); // points 283-284: real transparency, square
     const j = await r.json();
     if (!j.data) return console.log('failed', id, JSON.stringify(j.error ?? j).slice(0, 300));
     fs.writeFileSync(path.join(out, `${id}.png`), Buffer.from(j.data[0].b64_json, 'base64'));
+    // Point 284: a figure touching the image edge (alpha over 40 on an edge row or column, more than 6 px of it) is flagged; run again to redraw.
+    const edge = execFileSync('python3', ['-c', `from PIL import Image; import numpy as np; a = np.asarray(Image.open('${path.join(out, id + '.png')}').convert('RGBA'))[..., 3] > 40; print(int(a[0].sum() + a[-1].sum() + a[:, 0].sum() + a[:, -1].sum()))`], { encoding: 'utf8' }).trim();
+    if (+edge > 6) { fs.renameSync(path.join(out, `${id}.png`), path.join(out, `${id}-edge${Date.now() % 100000}.png`)); console.log('touches the edge (' + edge + ' px), set aside; redrawing once', id); return 'edge'; }
     const log = JSON.parse(fs.existsSync(costFile) ? fs.readFileSync(costFile, 'utf8') : '[]');
     log.push({ at: new Date().toISOString(), run: 'demo', tag: id, quality: 'medium', usage: j.usage ?? null, cost: +price(j.usage).toFixed(5) });
     fs.writeFileSync(costFile, JSON.stringify(log, null, 1));
     console.log('saved', id, '$' + price(j.usage).toFixed(4));
-  }));
+  };
+  await Promise.all(ids.map(async id => { if (await draw(id) === 'edge') await draw(id); }));
 }

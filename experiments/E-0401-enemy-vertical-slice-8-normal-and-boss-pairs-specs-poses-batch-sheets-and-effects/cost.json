@@ -1264,5 +1264,45 @@
    "total_tokens": 5039
   },
   "cost": 0.04328
+ },
+ {
+  "at": "2026-11-24T14:12:50.912Z",
+  "run": "demo",
+  "tag": "dr-elder",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 530,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 530
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 969
+  },
+  "cost": 0.01582
+ },
+ {
+  "at": "2026-11-24T14:13:37.115Z",
+  "run": "sample",
+  "tag": "dr-elder",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 3903,
+   "input_tokens_details": {
+    "image_tokens": 2368,
+    "text_tokens": 1535
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4281
+  },
+  "cost": 0.03796
  }
 ]
