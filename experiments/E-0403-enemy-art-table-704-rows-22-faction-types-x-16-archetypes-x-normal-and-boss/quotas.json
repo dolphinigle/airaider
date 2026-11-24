@@ -1,5 +1,5 @@
 {
- "note": "E-0403 (D-1103 points 287-289): the enemy table's faction data. 22 drawn types x 16 archetypes x normal and boss = 704 rows, 32 a type. members: [name, role, what]; no shares (point 289): a row's member is the one that fits its archetype within the type; a 'main' member carries the type, a 'minor' one is about a tenth (3-5 rows; 'minor20' about a fifth, the infested); every member is used. palette: the faction's swatches (every row's scheme carries at least one, within 45; a scheme may be shared, under 35, by at most 3 units, point 288). cast: the type's cast colour, never its Weakness's (point 272). body: how the faction's people lean, the mercs' spread an inspiration only (point 288).",
+ "note": "E-0403 (D-1103 points 287-289): the enemy table's faction data. 22 drawn types x 16 archetypes x normal and boss = 704 rows, 32 a type. members: [name, role, what]; no shares (point 289): a row's member is the one that fits its archetype within the type; a 'main' member carries the type, a 'minor' one is about a tenth (3-5 rows); a 'bossonly' one appears on bosses only (the Dragons' true dragons, point 290); every member is used. palette: the faction's swatches (every row's scheme carries at least one, within 45; a scheme may be shared, under 35, by at most 3 units, point 288). cast: the type's cast colour, never its Weakness's (point 272). body: how the faction's people lean, the mercs' spread an inspiration only (point 288).",
  "mercBodySpread": {
   "man": {
    "hunk": 35,
@@ -107,9 +107,9 @@
      "pale, old money; fangs and red eyes"
     ],
     [
-     "blood thralls",
-     "minor",
-     "the nobles' fed-upon servants of every people"
+     "thralls",
+     "main",
+     "the nobles' servants and guards of every people, bitten, charmed or bought"
     ],
     [
      "werewolves",
@@ -482,7 +482,7 @@
     ],
     [
      "imps and fiends",
-     "minor",
+     "main",
      "small spiteful fiends"
     ],
     [
@@ -632,19 +632,14 @@
    "resist": "Dark",
    "members": [
     [
-     "spellbound fighters",
+     "spellbound thralls",
      "main",
-     "fighters of every people with empty, glowing eyes, driven by an unseen will"
+     "men and women of every people enslaved by the enchanters' spell: empty glowing eyes; some dressed up by their masters to look hot. THE THEME IS BONDAGE (points 290-291): the captives' gear (D-0861, D-0913) pushed a step further, borderline but SFW (no genitals): harnesses of chain, rawhide or leather, collars, shoulder-loop chains, cuffs and wrist stocks, leashes, blindfolds; no brands"
     ],
     [
-     "enchanters",
-     "minor",
-     "the mesmerists, sirens and puppet-masters who hold them"
-    ],
-    [
-     "charmed beasts",
-     "minor",
-     "beasts and monsters under the same spell"
+     "masters and mistresses",
+     "main",
+     "the enchanters who hold them: mesmerists, sirens and puppet-masters, men and women, who dress their favourites up; bondage-themed too (a leather mistress, point 291)"
     ]
    ],
    "palette": [
@@ -692,6 +687,11 @@
      "knights",
      "main",
      "armoured knights on foot, their captains and champions"
+    ],
+    [
+     "siege engines",
+     "minor",
+     "a ballista, a mortar, a rolling ram-tower crewed or not, standing on its own wheels or legs"
     ]
    ],
    "palette": [
@@ -856,7 +856,7 @@
     ],
     [
      "the infested",
-     "minor20",
+     "minor",
      "people of every people infected and mind-controlled by insects: chitin through the skin, wings from the back, a parasite at the nape, insect eyes"
     ]
    ],
@@ -907,9 +907,9 @@
      "plant women and men of bark, petal and vine"
     ],
     [
-     "gardeners",
+     "druids",
      "minor",
-     "wild druids and herbalists who tend them"
+     "wild druids who tend and command them"
     ]
    ],
    "palette": [
@@ -949,9 +949,9 @@
    "resist": "Frost",
    "members": [
     [
-     "humanoid mermen and sharkfolk",
+     "humanoid merfolk and sharkfolk",
      "main",
-     "hot anthros of the sea, legged on land: mermaids for the women, sharkmen for the men; fins, scales, gills; trident fighters, net throwers, tide callers"
+     "hot anthros of the sea, legged on land: mermaids and mermen, sharkmen; fins, scales, gills; trident fighters, net throwers, tide callers"
     ],
     [
      "krakens and sea beasts",
@@ -1048,9 +1048,14 @@
    "resist": "Storm",
    "members": [
     [
-     "dragons",
+     "drakes and wyverns",
      "main",
-     "drakes, wyverns and great dragons: fearsome, cool, may be striking (a muscular dragon, point 286)"
+     "the normal dragon-kind: drakes, wyverns, wyrmlings grown to war size, salamanders, fire lizards; fearsome, cool"
+    ],
+    [
+     "kobolds",
+     "main",
+     "small scaled dragon-servants, grown-ups, sharp and cunning"
     ],
     [
      "dragonkin",
@@ -1058,9 +1063,9 @@
      "the dragon's servants, priests and champions (men scaled anthro, women horns and tail)"
     ],
     [
-     "kobolds",
-     "minor",
-     "small scaled dragon-servants, grown-ups, sharp and cunning"
+     "dragons",
+     "bossonly",
+     "true dragons, bosses only (point 290): great, ancient, may be striking (a muscular dragon, point 286)"
     ]
    ],
    "palette": [
@@ -1105,6 +1110,11 @@
      "cutthroats, archers, thugs, deserters, smugglers of every people"
     ],
     [
+     "hedge knights",
+     "minor",
+     "knights in black, fallen and for hire"
+    ],
+    [
      "hedge wizards",
      "minor",
      "the gang's charm-sellers, poisoners and fire-tricksters"
@@ -1112,7 +1122,7 @@
     [
      "outcasts",
      "minor",
-     "the branded, the exiled and the hermit-mad who run with them"
+     "the exiled and the hermit-mad who run with them"
     ]
    ],
    "palette": [
@@ -1158,7 +1168,7 @@
     ],
     [
      "warrior thralls",
-     "minor",
+     "main",
      "collared fighters they drive into battle"
     ]
    ],

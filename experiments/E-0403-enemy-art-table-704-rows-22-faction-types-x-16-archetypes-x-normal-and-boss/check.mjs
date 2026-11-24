@@ -75,6 +75,8 @@ for (const slug of (only.length ? only : present)) {
     if (/\bslaves?\b/i.test([r.name, r.body, r.face, r.clothes, r.details, r.gear, r.look].join(' '))) p.push(`${id}: the word "slave" in a look field (point 245)`);
     if (WORN.test(r.clothes ?? '') && r.clothing_family !== 'ragged') p.push(`${id}: clothes read worn ("${r.clothes.match(WORN)[0]}"); only clothing_family "ragged" wears worn clothes`);
     if (RIDER.test([r.name, r.body, r.clothes, r.gear, r.signature, r.look].join(' '))) p.push(`${id}: a rider or mount ("${[r.name, r.body, r.clothes, r.gear, r.signature, r.look].join(' ').match(RIDER)[0]}"); none anywhere (point 289)`);
+    if (slug === 'slavers' && /leather/i.test(text)) p.push(`${id}: "leather" near restraints; say hide (D-0861; leather is allowed only on Ensorcelled thralls, point 291)`);
+    if (/\bbrand(ed|s)?\b/i.test([r.body, r.details, r.clothes].join(' ')) && ['ensorcelled-thralls', 'slavers'].includes(slug)) p.push(`${id}: a brand on a thrall (D-0913: brands are out)`);
     if (slug !== 'beasts' && /\b(dogs?|hounds?|mastiffs?|wolfhounds?|puppy|pups?)\b/i.test(text)) p.push(`${id}: a dog or hound outside the Beasts (point 288)`);
     if (r.rank === 'boss' && !r.signature) p.push(`${id}: a boss needs its signature (what no common has)`);
   }
@@ -83,12 +85,13 @@ for (const slug of (only.length ? only : present)) {
     const n = rows.find(r => r.archetype === a && r.rank === 'normal'), b = rows.find(r => r.archetype === a && r.rank === 'boss');
     if (n && b && b.height_cm < n.height_cm * 1.15) p.push(`${a}: boss ${b.height_cm} cm under 1.15 x the normal's ${n.height_cm}`);
   }
-  // faction mix (point 289): no shares; a minor member about a tenth (at most 5 rows; minor20 at most 8), every member used, mains on most bosses
+  // faction mix (point 289): no shares; a minor member about a tenth (at most 5 rows), a bossonly member on bosses only, every member used, mains on most bosses
   for (const [m, role] of q.members) {
-    const n = rows.filter(r => r.member === m).length, cap = role === 'minor' ? 5 : role === 'minor20' ? 8 : 32;
+    const n = rows.filter(r => r.member === m).length, cap = role === 'minor' ? 5 : 32;
+    if (role === 'bossonly' && rows.some(r => r.member === m && r.rank !== 'boss')) p.push(`member "${m}" is for bosses only (point 290)`);
     if (!n) p.push(`member "${m}" unused`); else if (n > cap) p.push(`minor member "${m}" on ${n} rows, at most ${cap}`);
   }
-  const mains = q.members.filter(m => m[1] === 'main').map(m => m[0]), bMain = rows.filter(r => r.rank === 'boss' && mains.includes(r.member)).length;
+  const mains = q.members.filter(m => m[1] === 'main' || m[1] === 'bossonly').map(m => m[0]), bMain = rows.filter(r => r.rank === 'boss' && mains.includes(r.member)).length;
   if (bMain < 10) p.push(`main members on ${bMain} of 16 bosses, want 10 or more`);
   const ppl = rows.filter(r => r.people);
   for (const g of ['man', 'woman']) { const gs = ppl.filter(r => r.gender === g); const kinds = new Set(gs.map(r => r.build)); if (gs.length >= 6 && kinds.size < 3) p.push(`${g}: only ${kinds.size} body types over ${gs.length} rows`); }

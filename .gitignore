@@ -58,4 +58,7 @@ experiments/E-0398-*/slice/raw*/
 experiments/E-0398-*/slice-*.log
 experiments/E-0398-*/slice/*/raw/
 experiments/E-0398-*/slice/*/cut/
-experiments/E-0398-*/bulk/
+experiments/E-0398-*/bulk
+
+# D-1103 point 289: the quest LOCATION art (E-0398 cuts and reads), served from /home/irvan/airaider-assets/locations
+v5/public/loc

@@ -24,4 +24,12 @@ The designer (D-1103 point 286): "create the full (enemy type x archetype x [nor
 
 ## Result
 
-(running)
+(running) The faction members went through four rounds with the designer (points 288-291) and are approved (point 292); `quotas.json`, `brief.md` and `check.mjs` carry every ruling.
+
+## Next
+
+After the /compact (point 292), in order (Opus agents, at most two at a time):
+1. **Writers**, one per group of related types (so near types are written apart by one hand), each from `brief.md`, each passing `node experiments/E-0403-*/check.mjs <slugs>`: W1 bandits, soldiers, slavers, inquisitors; W2 tribesmen, cultists, ensorcelled-thralls, vampires; W3 skeletons, ghosts, demons, eldritch, spirits; W4 beasts, insects, plants, slimes, mermen; W5 greenskins, dragons, constructs, gargoyles. Then `check.mjs` with no arguments (the cross-type rules).
+2. **Fresh critics** (a critic brief modelled on E-0354 `critic-brief.md`): four, each over four archetypes, reading that archetype's 44 rows (22 types x normal and boss) side by side for one idea in new colours, recoloured outfits, the same hook in new words, faction fit, the expression rules (notes.md section 4: evil, smiles rare), never goofy; and each type's 32 rows. They fix in place and log `critic-<n>.json`; `check.mjs` stays ok.
+3. **The page:** an Enemies tab on the Unit Art Roster (E-0359 `roster.py`, https://claude.ai/artifact/5QZxedoXwV5zCT3rWi5xei): a type picker, rows by archetype with normal and boss side by side, the faction members and palette on top; republish to the same URL; the designer reviews.
+4. Then poses (E-0206 rules) only when the designer asks; no image run until the designer allows it (point 289).
