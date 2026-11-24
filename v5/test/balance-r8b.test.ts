@@ -5,8 +5,7 @@ import type { BaseCommand, GameEvent, GameState } from '../src/engine/types';
 import { applyBaseCommand } from '../src/engine/base';
 import { checkChance } from '../src/engine/quest/run';
 import { WORK_SKILLS, type SkillName } from '../src/engine/data';
-import { prizeKind, prizePlaces } from '../src/engine/data/checks';
-import { questDrops } from '../src/engine/quest/board';
+import { questDrops, questLocation } from '../src/engine/quest/board';
 
 // D-0760 (E-0340): these tests read rules from before a Morale building's worker place moved to tier 2 and its standing work
 // (they put a worker in a tier-1 Mess Hall or Infirmary); D-0760's own rules are tested in need-places.test.ts
@@ -49,11 +48,12 @@ describe('E-0043 r8b: checks', () => {
       for (const q of s.quest.board) {
         const anyone = (k: SkillName): number => Math.max(0, ...s.roster.mercs.map(m => checkChance(m, k, q.level)));
         if (WORK_SKILLS.filter(k => anyone(k) >= P.quest.checkSquadMin).length < 2) continue;
-        // D-1103 points 155-156 (the lean as built): a hazard always (the hazards hold every skill); the reward check whenever one of its
-        // prize's nodes holds a skill the roster answers (else any of the node's)
+        // D-1103 points 155-156, 217 (D-1114, the lean as built): the skill is one of the check's curio's own; whenever that curio holds a
+        // skill the roster answers, the check asks one
         for (const n of q.nodes) if (n.kind === 'check') {
-          const kind = !n.prize || n.prize.kind === 'gold' ? 'gold' : prizeKind(n.prize.drop), good = n.prize?.kind === 'drop' && n.prize.drop.kind === 'goods' ? n.prize.drop.good : undefined;
-          if (n.prize && !prizePlaces(kind, good).some(x => x.skills.some(k => anyone(k) >= P.quest.checkSquadMin))) continue;
+          const c = questLocation(q).curios.find(x => x.slug === n.curio)!;
+          expect(c.skills).toContain(n.skill);
+          if (!c.skills.some(k => anyone(k) >= P.quest.checkSquadMin)) continue;
           tested++; expect(anyone(n.skill)).toBeGreaterThanOrEqual(P.quest.checkSquadMin);
         }
       }
@@ -63,9 +63,10 @@ describe('E-0043 r8b: checks', () => {
   it('D-1103 points 153-154 (R101, replaces the old checkStake): the first check guards the quest\'s most valuable loot piece (none: 30% of the budget in gold); the rest are hazards', () => {
     for (let seed = 1; seed <= 10; seed++) for (const q of newGame({ seed }).quest.board) {
       const cs = q.nodes.flatMap(n => (n.kind === 'check' ? [n] : [])), rest = questDrops(q).slice(1);
-      const prize = cs[0]!.prize!;
-      if (prize.kind === 'drop') for (const d of rest) expect(d.value).toBeLessThanOrEqual(prize.drop.value);
-      else { expect(rest).toEqual([]); expect(prize.amount).toBe(Math.round(q.budget * P.quest.prizeGold)); }
+      const prize = cs[0]!.prize!, cap = q.budget * P.quest.prizeCap; // D-1103 point 212: a piece over 40% of the budget is never the prize
+      const under = (prize.kind === 'drop' ? rest : questDrops(q)).filter(d => d.value <= cap);
+      if (prize.kind === 'drop') { expect(prize.drop.value).toBeLessThanOrEqual(cap); for (const d of under) expect(d.value).toBeLessThanOrEqual(prize.drop.value); }
+      else { expect(under).toEqual([]); expect(prize.amount).toBeLessThanOrEqual(Math.round(q.budget * P.quest.prizeGold)); }
       for (const n of cs.slice(1)) expect(n.prize).toBeNull();
     }
   });

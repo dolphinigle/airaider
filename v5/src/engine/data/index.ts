@@ -9,6 +9,7 @@ export * from './content';
 export * from './icons';
 export * from './battleItems';
 export * from './foes';
+export * from './locations';
 
 // ------------------------------------------------------------ ledger.json (docs/production-chains.html)
 

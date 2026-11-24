@@ -3,17 +3,17 @@
 // numbers: balance.md "Quests".
 
 import { P, levelValue } from '../params';
-import { chance, float, int, pick, shuffle } from '../rng';
-import { BATTLE_MODS, DAMAGE_TYPES, ELITE_MODS, ENEMY_TYPES, STARRED_MODS, WORK_SKILLS, elementType, type BattleMod, type DamageType, type SkillName, type StarredMod } from '../data';
-import type { CheckPrize, Difficulty, Drop, GameState, Merc, Quest, QuestNode, Run, TargetKind } from '../types';
-import { HAZARD_PLACES, prizeKind, prizePlaces, type CheckPlace } from '../data/checks';
-import { newId } from '../util';
+import { chance, float, int, pick, shuffle, weighted } from '../rng';
+import { BATTLE_MODS, DAMAGE_TYPES, ELITE_MODS, ENEMY_TYPES, LOCATIONS, LOCATION_TYPES, LOCATION_TYPE_NAMES, STARRED_MODS, WEATHER_LABEL, elementType, locationOf, type BattleMod, type Curio, type DamageType, type HazardKind, type HoldKind, type Location, type SkillName, type StarredMod } from '../data';
+import type { CheckPrize, Difficulty, Drop, GameState, Merc, Quest, QuestNode, QuestPlace, Run, TargetKind } from '../types';
+import { HAZARD_WORD, prizeKind } from '../data/checks';
+import { hash, hashPick, newId } from '../util';
 import { questDeal, questFoes, questRequest, questText } from '../text';
-import { power } from '../fight';
+import { edgeState, power } from '../fight';
 import { dealLine, fightSlots } from '../fight/foes';
 import { abilityLevel } from '../roster';
 import { activeNodes, buildingEff, rungsPaid, treeOf } from '../base';
-import { questStamp } from '../events/read';
+import { questSky, questStamp } from '../events/read';
 import { difficultyOdds, dropWords, loot } from '../loot';
 import { goldChance, goldShare, levelTier } from '../loot/table';
 import { checkChance } from './run';
@@ -118,7 +118,7 @@ export const boardSquad = (s: GameState, size: number): Merc[] =>
  * a specialist, E-0043 r8b); else any of them. Within a step a skill the quest's other checks took goes last (Claude's: no repeats while
  * another fits). `best` is that squad's odds per skill.
  */
-function checkLean(s: GameState, squad: Merc[], level: number): { best: (k: SkillName) => number; skill: (options: readonly SkillName[]) => SkillName; place: <T extends CheckPlace>(places: readonly T[]) => T } {
+function checkLean(s: GameState, squad: Merc[], level: number): { best: (k: SkillName) => number; skill: (options: readonly SkillName[]) => SkillName; place: <T extends { skills: readonly SkillName[] }>(places: readonly T[]) => T } {
   const q = P.quest, used = new Set<SkillName>();
   const oddsOf = (ms: Merc[]) => (k: SkillName): number => Math.max(0, ...ms.map(m => checkChance(m, k, level)));
   const best = oddsOf(squad), anyone = oddsOf(s.roster.mercs);
@@ -131,37 +131,128 @@ function checkLean(s: GameState, squad: Merc[], level: number): { best: (k: Skil
   };
   // the coordinator's audit (E-0043 r8b, "never a skill nobody holds"): of a prize's nodes, one at random among those holding a skill at
   // the lean's best step (a skill the squad answers, else one the roster answers), else any of them
-  const place = <T extends CheckPlace>(places: readonly T[]): T => {
+  const place = <T extends { skills: readonly SkillName[] }>(places: readonly T[]): T => {
     const of = (x: T): number => Math.min(...x.skills.map(step)), top = Math.min(...places.map(of));
     return pick(s.rng, places.filter(x => of(x) === top));
   };
   return { best, skill, place };
 }
 
+/** The quest's LOCATION (D-1114): its place's pair; a hand-built quest without one falls back to its enemy type's first, then the first. */
+export const questLocation = (q: Pick<Quest, 'place' | 'foeType'>): Location =>
+  (q.place && locationOf(q.place.locationType, q.foeType)) || LOCATIONS.find(l => l.enemy === q.foeType) || LOCATIONS[0]!;
+
 /**
- * D-1103 points 153-158 (R101; Quest Play "Skill checks"): the quest's checks once its reward is pulled. The first is the reward check:
- * its prize picks the node (where the kind has several, one at random among those the lean answers best: checkLean's place), the lean its
- * skill among the node's. The rest are deterrents: the
- * lean picks the skill among every hazard's, then a hazard that holds it (one the quest has not used first); on hard and nightmare one
- * ends the quest on a fail at P.quest.checkFailChance (as built, only on a skill the board's squad passes at least gateMinChance).
+ * D-1103 points 155, 247-249, 289 (D-1114): where a quest plays, dealt with the card. The location type by the enemy type's leanings (1-3,
+ * weighted, the card's rng), then that pair's LOCATION; ONE weather, evenly over the type's kinds with clear among them, and the starting
+ * hour (0-23), both hashed from the card (presentation only, no rng). A quest event's weather wins (makeBoard, events questSky).
+ */
+function dealPlace(s: GameState, id: string, enemy: string): QuestPlace {
+  const lean = (t: string): number => LOCATION_TYPES[t]?.lean[enemy] ?? 0;
+  const locationType = LOCATION_TYPE_NAMES.some(t => lean(t) > 0) ? weighted(s.rng, LOCATION_TYPE_NAMES, lean) : LOCATION_TYPE_NAMES[0]!;
+  const location = locationOf(locationType, enemy)?.name ?? '';
+  const kinds = LOCATION_TYPES[locationType]?.weather ?? ['clear'];
+  return { locationType, location, weather: hashPick(`${s.seed}:${id}:weather`, kinds), hour: hash(`${s.seed}:${id}:hour`) % 24 };
+}
+
+/** D-1103 point 216 (R101, D-1114): a hazard's kind, dealt before its curio: a Gate on hard and nightmare at P.quest.checkFailChance, a Wound
+ *  at P.quest.woundShare, else evenly over Healing, Injure, Strengthen and Weaken (Healing only with a fight before it to heal from). */
+function dealHazard(s: GameState, d: Difficulty, healable: boolean, gate: boolean): HazardKind {
+  const Q = P.quest, x = float(s.rng), g = gate && longQuest(d) ? Q.checkFailChance : 0;
+  if (x < g) return 'gate';
+  if (x < g + Q.woundShare) return 'wound';
+  return pick(s.rng, (['healing', 'injure', 'strengthen', 'weaken'] as HazardKind[]).filter(k => k !== 'healing' || healable));
+}
+
+/**
+ * E-0398 page section 3 (D-1114): a share h of a normal fight converted to the boss fight's at equal cost, by the edge's closed form (R100
+ * step 5, linear in the squad's state). At the plain line's state entering the boss (fight/edge.ts state), the squad's holding sum is
+ * S = Σ (n − j + 1) × h_j; losing h × s of every merc's max HP (what h costs in a normal fight) takes it to S′; the boss fight whose budget is
+ * × (1 + h′), or whose squad deals ÷ (1 + h′), asks the same of the squad when 1 + h′ = S ÷ S′. About × 0.2 at medium (h 0.5 → 0.10).
+ */
+export function bossShare(q: Pick<Quest, 'size' | 'nodes'>, h: number): number {
+  const N = q.size, fights = q.nodes.filter(n => n.kind === 'fight').length, s = P.foes.fightShare;
+  const sum = (xs: number[]): number => xs.reduce((a, x, j) => a + (xs.length - j) * x, 0);
+  const st = edgeState(N, fights, s, P.fight.healAfterFight), S = sum(st), S2 = sum(st.map(x => x - h * s).filter(x => x > 1e-9));
+  return S2 > 1e-9 ? S / S2 - 1 : h;
+}
+
+/**
+ * D-1103 points 153-158, 206-217, 221 (R101; D-1114): the quest's checks once its reward is pulled, every one a curio of its LOCATION. The
+ * first is the reward check: its prize's kind picks a curio holding it (several: one at random among those the lean answers best, checkLean's
+ * place), the lean its skill from that curio's own. Each other check is a hazard: its kind dealt (dealHazard), a curio holding it (one the
+ * quest has not used first), then the skill by the lean; a Gate the board's squad passes under P.quest.gateMinChance is dealt again as another
+ * kind (the built guard, Claude's). Its h is the difficulty's, rolled ±P.quest.hazardRoll; a Strengthen or Weaken whose next fight is the
+ * boss's is converted (bossShare). A boon puts its h on its fight's budget (Healing the fight before, Strengthen the next; QuestNode `extra`).
  */
 function dealChecks(s: GameState, q: Quest, squad: Merc[], prize: CheckPrize): void {
-  const r = s.rng, P_ = P.quest, lean = checkLean(s, squad, q.level), hazards = new Set<string>();
-  const all = [...new Set(HAZARD_PLACES.flatMap(h => h.skills))];
-  q.nodes.filter((n): n is Extract<QuestNode, { kind: 'check' }> => n.kind === 'check').forEach((n, i) => {
-    if (i === 0) {
-      const place = lean.place(prizePlaces(prize.kind === 'gold' ? 'gold' : prizeKind(prize.drop), prize.kind === 'drop' && prize.drop.kind === 'goods' ? prize.drop.good : undefined));
-      Object.assign(n, { prize, place: place.name, skill: lean.skill(place.skills), ends: false });
+  const r = s.rng, Q = P.quest, lean = checkLean(s, squad, q.level), loc = questLocation(q), used = new Set<string>();
+  const curio = (kind: HoldKind): Curio => {
+    const all = loc.curios.filter(c => c.holds.includes(kind)), fresh = all.filter(c => !used.has(c.slug));
+    const c = lean.place(fresh.length ? fresh : all.length ? all : loc.curios);
+    used.add(c.slug);
+    return c;
+  };
+  const before = (i: number): number[] => q.nodes.flatMap((n, k) => (n.kind === 'fight' && k < i ? [k] : [])); // the fights before node i
+  const after = (i: number): number => q.nodes.findIndex((n, k) => k > i && n.kind === 'fight');
+  let first = true;
+  q.nodes.forEach((n, idx) => {
+    if (n.kind !== 'check') return;
+    if (first) {
+      first = false;
+      const c = curio(prize.kind === 'gold' ? 'gold' : prizeKind(prize.drop));
+      Object.assign(n, { prize, place: c.name, curio: c.slug, skill: lean.skill(c.skills), ends: false });
       return;
     }
-    const skill = lean.skill(all), holds = HAZARD_PLACES.filter(h => (h.skills as readonly SkillName[]).includes(skill)), fresh = holds.filter(h => !hazards.has(h.name));
-    const place = pick(r, fresh.length ? fresh : holds);
-    hazards.add(place.name);
-    const ends = longQuest(q.difficulty) && chance(r, P_.checkFailChance) && lean.best(skill) >= P_.gateMinChance;
-    Object.assign(n, { prize: null, place: place.name, skill, ends });
+    const healable = before(idx).length > 0;
+    let kind = dealHazard(s, q.difficulty, healable, true), c = curio(kind), skill = lean.skill(c.skills);
+    if (kind === 'gate' && lean.best(skill) < Q.gateMinChance) { used.delete(c.slug); kind = dealHazard(s, q.difficulty, healable, false); c = curio(kind); skill = lean.skill(c.skills); }
+    const base = Q.hazardH[q.difficulty] ?? 0, roll = base ? base + Q.hazardRoll * (2 * float(r) - 1) : 0, next = after(idx), nf = next >= 0 ? q.nodes[next] : undefined;
+    const toBoss = (kind === 'strengthen' || kind === 'weaken') && nf?.kind === 'fight' && nf.boss;
+    const h = kind === 'gate' || kind === 'wound' ? undefined : Math.round((toBoss ? bossShare(q, roll) : roll) * 1000) / 1000;
+    Object.assign(n, { prize: null, place: c.name, curio: c.slug, skill, ends: kind === 'gate', hazard: kind, ...(h != null ? { h } : {}) });
+    // a boon's extra budget on its fight (E-0398 page section 2): Healing the fight before it, Strengthen the next
+    const at = kind === 'healing' ? before(idx).at(-1) : kind === 'strengthen' ? next : undefined, f = at != null && at >= 0 ? q.nodes[at] : undefined;
+    if (f?.kind === 'fight' && h) f.extra = Math.round(((1 + (f.extra ?? 0)) * (1 + h) - 1) * 1000) / 1000;
   });
   if (q.deal) q.deal.skills = q.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : []));
 }
+
+/**
+ * D-1103 points 221, 289 (D-1114): each node's room in the LOCATION, hashed from the card (presentation only, no rng), each room used once
+ * while another fits: the boss room first (a room hosting the boss fight) for the last fight and the treasure after it; each check a room
+ * hosting a curio of its curio's type; each other fight a room hosting fights.
+ */
+function dealRooms(s: GameState, q: Quest): void {
+  const loc = questLocation(q), used = new Set<string>(), last = q.nodes.map(n => n.kind).lastIndexOf('fight');
+  const room = (key: string, fits: (x: Location['rooms'][number]) => boolean): string => {
+    const all = loc.rooms.filter(fits), fresh = all.filter(x => !used.has(x.slug)), pool = fresh.length ? fresh : all.length ? all : loc.rooms;
+    const x = hashPick(`${s.seed}:${q.id}:room:${key}`, pool);
+    used.add(x.slug);
+    return x.slug;
+  };
+  const boss = room('boss', x => x.hosts.includes('boss'));
+  q.nodes.forEach((n, i) => {
+    if (n.kind !== 'check') return;
+    const type = loc.curios.find(c => c.slug === n.curio)?.type;
+    n.room = room(`${i}`, x => x.hosts.includes('curio') && (!type || x.curioTypes.includes(type)));
+  });
+  q.nodes.forEach((n, i) => {
+    if (n.kind === 'treasure' || (n.kind === 'fight' && i === last)) n.room = boss;
+    else if (n.kind === 'fight') n.room = room(`${i}`, x => x.hosts.includes('fight'));
+  });
+}
+
+/** D-1114: the quest's place in words, both UIs and the AI's lines: "The robbers' woods (Wilderness), rain, from 14:00". */
+export const placeText = (q: Pick<Quest, 'place'>): string =>
+  `${q.place.location || q.place.locationType} (${q.place.locationType}), ${weatherWord(q.place.weather)}, from ${String(q.place.hour).padStart(2, '0')}:00`;
+/** D-1114: a weather kind in words, lower case ("cold snap"). */
+export const weatherWord = (w: string): string => (WEATHER_LABEL[w] ?? w).toLowerCase();
+/** D-1114: a node's room by name ('' when it has none). */
+export const roomName = (q: Pick<Quest, 'place' | 'foeType'>, slug: string | undefined): string => (slug ? questLocation(q).rooms.find(x => x.slug === slug)?.name ?? '' : '');
+/** D-1114: a hand-built check node's hazard: its own, else a Gate when it ends the quest, else an Injure at h 1 (today's 15% of max HP). */
+export const hazardOf = (n: Extract<QuestNode, { kind: 'check' }>): { kind: HazardKind; h: number } =>
+  ({ kind: n.hazard ?? (n.ends ? 'gate' : 'injure'), h: n.h ?? 1 });
 
 /** A merc's fighting strength at a (decimal) level: HP × damage a second from the level table (D-0297), so strength means map back to a level. */
 const strengthAt = (level: number): number => levelValue(level, 'mercHp') * levelValue(level, 'mercDps');
@@ -269,7 +360,7 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
   const starList = q.modStar[difficulty] ?? [1], stars: Partial<Record<StarredMod, number>> = {};
   for (const m of STARRED_MODS) stars[m] = pick(r, starList);
   const quest: Quest = {
-    id, difficulty, level, size, foeType: type.name, foeRoll, weak, resist, immune, mods, stars, nodes, wp, budget,
+    id, difficulty, level, size, place: dealPlace(s, id, type.name), foeType: type.name, foeRoll, weak, resist, immune, mods, stars, nodes, wp, budget,
     title: '', hook: '', foeNames: [], bossName: '', targeted: false,
   };
   if (difficulty === 'nightmare') quest.elite = pick(r, ELITE_MODS); // D-0981, D-0982: one elite mod, the nightmare's only
@@ -295,11 +386,13 @@ function fillRewards(s: GameState, q: Quest, tilt: readonly string[], squad: Mer
   const drops = [...pull.drops];
   let left = Math.max(0, half + pull.gold), prize: CheckPrize | null = null;
   if (q.nodes.some(n => n.kind === 'check')) {
-    const top = drops.reduce<Drop | null>((a, d) => (!a || d.value > a.value ? d : a), null);
+    // the prize: the most valuable piece worth at most P.quest.prizeCap of the budget (D-1103 point 212), else gold (point 154)
+    const top = drops.filter(d => d.value <= q.budget * P.quest.prizeCap).reduce<Drop | null>((a, d) => (!a || d.value > a.value ? d : a), null);
     if (top) { drops.splice(drops.indexOf(top), 1); prize = { kind: 'drop', drop: top }; }
     else { const amount = Math.min(left, Math.round(q.budget * P.quest.prizeGold)); left -= amount; prize = { kind: 'gold', amount }; }
     dealChecks(s, q, squad, prize);
   }
+  dealRooms(s, q);
   const fights = q.nodes.filter(n => n.kind === 'fight');
   const each = Math.floor(left / fights.length), last = left - each * (fights.length - 1);
   fights.forEach((n, i) => { if (n.kind === 'fight') n.gold = i === fights.length - 1 ? 0 : each; });
@@ -339,6 +432,8 @@ export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
   for (const q of made) fillRewards(s, q, tilt, q.difficulty === 'easy' ? two : squad);
   const stamp = questStamp(s); // D-0406: Quest Danger / Boon, stamped on each card so the odds, the foes and the gold all read the same
   for (const q of made) Object.assign(q, stamp);
+  const sky = questSky(s); // D-1103 point 248 (D-1114): a quest event's weather wins over the deal (Foul Weather a storm, Dread Fog fog, Blood Moon night)
+  for (const q of made) Object.assign(q.place, sky);
   for (const q of made) questRequest(s, q); // ui-ai.md: one quest card call per new board quest (a standing nightmare keeps its card)
   return standing ? [...weekly, standing] : made;
 }
@@ -375,7 +470,18 @@ export const questValue = (q: Quest): number => questDrops(q).reduce((a, d) => a
 export { dropWords } from '../loot';
 export const rewardText = (q: Quest): string => [`${questGold(q)} gold`, ...questDrops(q).map(dropWords)].join(' + ');
 export const questGold = (q: Quest): number => Math.round(lineGold(q) * (q.goldMult ?? 1)); // D-0406: Favourable Omens
-/** A check's stake in words, both UIs (D-1103 point 154): the reward check's prize ("prize: a 2★ lootbox"), a hazard's fail. */
+/** A check's stake in words, both UIs (D-1103 point 154): the reward check's prize ("prize: a 2★ lootbox"), a hazard's kind and effect. */
 export const checkStakeText = (n: Extract<QuestNode, { kind: 'check' }>): string =>
-  n.prize ? `prize: ${n.prize.kind === 'gold' ? `${n.prize.amount} gold` : dropWords(n.prize.drop)} (a fail loses it)`
-    : `hazard: a fail ${n.ends ? 'ends the quest' : `costs each merc ${Math.round(P.foes.fightShare * 100)}% HP`}`;
+  n.prize ? `prize: ${n.prize.kind === 'gold' ? `${n.prize.amount} gold` : dropWords(n.prize.drop)} (a fail loses it)` : `hazard: ${hazardText(n)}`;
+/** D-1114: a hazard's effect in words (points 210-217; h as applied): "Weaken: a fail leaves the squad −33% damage in the next fight". */
+export function hazardText(n: Extract<QuestNode, { kind: 'check' }>): string {
+  const { kind, h } = hazardOf(n), pc = (x: number): number => Math.round(x * 100), hp = pc(h * P.foes.fightShare), w = HAZARD_WORD[kind];
+  switch (kind) {
+    case 'gate': return `${w}: a fail ends the quest`;
+    case 'wound': return `${w}: a fail injures the merc who tries`;
+    case 'injure': return `${w}: a fail costs each merc ${hp}% of max HP`;
+    case 'healing': return `${w}: a pass heals the squad ${hp}% of its max HP, the most hurt first (the fight before it has ${pc(h)}% more foe HP)`;
+    case 'strengthen': return `${w}: a pass gives the squad +${pc(h)}% damage in the next fight (its foes have ${pc(h)}% more HP)`;
+    case 'weaken': return `${w}: a fail leaves the squad −${pc(1 - 1 / (1 + h))}% damage in the next fight`;
+  }
+}

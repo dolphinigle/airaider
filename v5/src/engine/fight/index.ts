@@ -93,6 +93,10 @@ export function fightLine(s: GameState, ms: Merc[], hp: Record<string, number>, 
   });
 }
 
+/** D-1114 (D-1103 points 210, 214): a merc's fight entry under the squad's damage factor for this fight (a Strengthen passed × (1 + h), a
+ *  Weaken failed ÷ (1 + h)), its hit and damage a second as the Whetstone's are (R93: the fight rests on HP × damage). */
+export const buffed = (f: FightMerc, b: number): FightMerc => (b === 1 ? f : { ...f, hit: Math.max(1, Math.round(f.hit * b)), dps: f.dps * b });
+
 /** The fight's input for a quest's node (the run, the shown odds and the quick estimate build it alike). */
 export function fightInput(q: Quest, mercs: FightMerc[], foes: Foe[], items?: Record<string, string>, soft?: boolean): FightInput {
   return {
@@ -163,10 +167,12 @@ export function makeFoes(q: Quest, node: number, _rng?: RngState): Foe[] {
   });
   const extra = q.foeExtra ?? 0, plain = named.find(f => f.ver !== 'boss' && f.ver !== 'elite') ?? named[0];
   const all = [...named, ...Array.from({ length: plain ? extra : 0 }, (_, i) => ({ ...plain!, id: `f${node}-x${i}` }))];
-  const k = q.foeMult ?? 1;
+  // D-1114 (E-0398 page section 2): a boon hazard's extra budget on this fight is its foes' HP × (1 + extra): the same damage a second, so
+  // the fight lasts and deals (1 + extra) × as much (R100 step 4)
+  const k = q.foeMult ?? 1, kh = k * (1 + (n.extra ?? 0));
   return all.map(f => {
     const same = all.filter(x => x.name === f.name).length, nth = all.filter(x => x.name === f.name).indexOf(f) + 1;
-    const hp = k === 1 ? f.hp : Math.max(1, Math.round(f.hp * k));
+    const hp = kh === 1 ? f.hp : Math.max(1, Math.round(f.hp * kh));
     return { ...f, name: same > 1 ? `${f.name} ${nth}` : f.name, hp, maxHp: hp, hit: k === 1 ? f.hit : Math.max(1, Math.round(f.hit * k)) };
   });
 }
@@ -367,13 +373,35 @@ const ODDS = new Map<string, QuestEstimate>();
  * the gate odds beside these). The rng is local, seeded from the quest and node, never s.rng; the same seeds for every squad,
  * so squads compare on the same luck. Memoized on everything it reads, so a UI may call it every render.
  */
-function playOut(s: GameState, q: Quest, ms: Merc[], hp0: Record<string, number>, from: number, runs: number, items?: Record<string, string>, spent0?: Record<string, boolean>): QuestEstimate {
+/**
+ * D-1114: a Healing pass's heal (E-0398 page section 2): `pool` HP given to the squad, the most hurt first (the lowest share of max HP
+ * filled to full, then the next). Changes `hp` in place; returns the HP given.
+ */
+export function healMostHurt(hp: Record<string, number>, max: Record<string, number>, pool: number): number {
+  let left = Math.round(pool);
+  for (const id of Object.keys(max).sort((a, b) => (hp[a] ?? 0) / Math.max(1, max[a]!) - (hp[b] ?? 0) / Math.max(1, max[b]!))) {
+    const take = Math.max(0, Math.min(left, max[id]! - (hp[id] ?? 0)));
+    hp[id] = (hp[id] ?? 0) + take; left -= take;
+  }
+  return Math.round(pool) - left;
+}
+/** D-1114: the hazards between node a and node b (both exclusive) as the shown odds read them: every check passed (a pass is the balanced
+ *  quest, E-0398 page section 2), so only a Strengthen's buff and a Healing's heal act. A hand-built node: a Gate when it ends, else Injure. */
+const passed = (q: Quest, a: number, b: number): { buff: number; heal: number } => q.nodes.slice(a + 1, b).reduce((o, n) => {
+  if (n.kind !== 'check' || n.prize) return o;
+  const kind = n.hazard ?? (n.ends ? 'gate' : 'injure'), h = n.h ?? 1;
+  return { buff: o.buff * (kind === 'strengthen' ? 1 + h : 1), heal: o.heal + (kind === 'healing' ? h * P.foes.fightShare : 0) };
+}, { buff: 1, heal: 0 });
+
+function playOut(s: GameState, q: Quest, ms: Merc[], hp0: Record<string, number>, from: number, runs: number, items?: Record<string, string>, spent0?: Record<string, boolean>, buff0 = 1): QuestEstimate {
   const nodes = q.nodes.map((n, i) => (i >= from && n.kind === 'fight' ? i : -1)).filter(i => i >= 0);
+  // D-1114: each fight's squad damage factor and the heal share after it, every check passed (the run's own buff on the first, buff0)
+  const pass = nodes.map((i, j) => ({ buff: (j === 0 ? buff0 : 1) * passed(q, j === 0 ? from - 1 : nodes[j - 1]!, i).buff, heal: passed(q, i, nodes[j + 1] ?? q.nodes.length).heal }));
   // D-0977: each merc's line entry with its item counted (R99: fightInput passes the whole pack); `spent` its once-a-quest item used already
   const line0 = fightLine(s, ms, Object.fromEntries(ms.map(m => [m.id, 1])), items, spent0), base = Object.fromEntries(line0.map(f => [f.id, f]));
   const soft = softens(q, items), fightsN = q.nodes.filter(n => n.kind === 'fight').length;
   const key = JSON.stringify([q.id, q.level, q.size, q.difficulty, q.mods, q.stars, q.weak, q.resist, q.elite, soft, items ?? null, q.nodes, q.bossName, q.foeMult, q.foeExtra, from, runs, ms.map(m => [base[m.id], hp0[m.id]]),
-    q.foeType, q.foeNames, P.fight, P.foes, P.items, P.roster.injuryFee, P.roster.injuryCapShare, q.budget]);
+    q.foeType, q.foeNames, P.fight, P.foes, P.items, P.roster.injuryFee, P.roster.injuryCapShare, q.budget, buff0]);
   const hit = ODDS.get(key);
   if (hit) return hit;
   const F = P.fight, foes = nodes.map(i => makeFoes(q, i));
@@ -389,8 +417,8 @@ function playOut(s: GameState, q: Quest, ms: Merc[], hp0: Record<string, number>
       const pj = per[j]!;
       pj.reached++;
       // the living line (R99: a fallen carrier's counter stays, fightInput passes the whole pack)
-      const lineNow = line.length === ms.length ? line.map(m => base[m.id]!) : fightLine(s, line, hp, items, spent);
-      const input = fightInput(q, lineNow.map(f => ({ ...f, hp: hp[f.id]!, ...(spent[f.id] ? { spent: true } : {}) })), foes[j]!, items, soft);
+      const lineNow = line.length === ms.length ? line.map(m => base[m.id]!) : fightLine(s, line, hp, items, spent), b = pass[j]!.buff;
+      const input = fightInput(q, lineNow.map(f => ({ ...buffed(f, b), hp: hp[f.id]!, ...(spent[f.id] ? { spent: true } : {}) })), foes[j]!, items, soft);
       pj.quick ??= estimateFight(input);
       const r = runFight(input, rng, { quiet: true });
       pj.seconds += r.seconds;
@@ -403,6 +431,7 @@ function playOut(s: GameState, q: Quest, ms: Merc[], hp0: Record<string, number>
       if (!r.won) { cleared = false; if (r.outcome === 'stall') pj.stalls++; break; }
       pj.won++;
       for (const m of line) { const mx = questMaxHp(m, items?.[m.id]); hp[m.id] = Math.min(mx, hp[m.id]! + Math.round(healShare(items?.[m.id], fightsN, j < nodes.length - 1) * mx)); } // D-0324; D-0983: the Bandages, the Padded jack
+      if (pass[j]!.heal > 0) { const mx = Object.fromEntries(line.map(m => [m.id, questMaxHp(m, items?.[m.id])])); healMostHurt(hp, mx, pass[j]!.heal * Object.values(mx).reduce((a, x) => a + x, 0)); } // D-1114: a Healing passed
     }
     done++; wins += cleared ? 1 : 0; downs += d; hurt += d ? 1 : 0;
   }
@@ -454,5 +483,5 @@ export function restOfRun(s: GameState): QuestEstimate | null {
   const run = s.quest.run, q = run?.quest;
   if (!run || !q || run.result || !q.nodes.some((n, i) => i >= run.at && n.kind === 'fight')) return null;
   const ms = run.squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m);
-  return playOut(s, q, ms, Object.fromEntries(ms.map(m => [m.id, run.hp[m.id] ?? 1])), run.at, P.fight.oddsRuns, run.items, run.spent);
+  return playOut(s, q, ms, Object.fromEntries(ms.map(m => [m.id, run.hp[m.id] ?? 1])), run.at, P.fight.oddsRuns, run.items, run.spent, run.buff ?? 1);
 }

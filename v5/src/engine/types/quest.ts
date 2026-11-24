@@ -6,6 +6,7 @@ import type { EliteMod } from '../data/battleItems';
 import type { Item } from './inventory';
 import type { Ticket } from './roster';
 import type { Foe } from './fight';
+import type { HazardKind } from '../data/locations';
 
 export type Difficulty = 'easy' | 'medium' | 'hard' | 'nightmare'; // D-0804: nightmare, the War Room's standing quest
 
@@ -37,10 +38,23 @@ export type CheckPrize = { kind: 'drop'; drop: Drop } | { kind: 'gold'; amount: 
  */
 export type QuestNode =
   // gold banked when the fight is won (D-1103 point 154: gold only); E-0387: `line` its foes as dealt with the card (fight/foes.ts dealLine;
-  // names from the card's, makeFoes), `elite` an elite leads it (easy's one fight; hard and nightmare every normal fight; medium's first at P.foes.mediumElite)
-  | { kind: 'fight'; foes: number; boss: boolean; gold: number; elite?: boolean; line?: Foe[] }
-  | { kind: 'check'; skill: SkillName; place: string; prize: CheckPrize | null; ends: boolean }
-  | { kind: 'treasure'; gold: number; drops: Drop[] };
+  // names from the card's, makeFoes), `elite` an elite leads it (easy's one fight; hard and nightmare every normal fight; medium's first at P.foes.mediumElite).
+  // D-1114: `room` the room slug it plays in (the quest's LOCATION, Quest.place); `extra` the boon hazards' extra budget on it (point 210:
+  // a Healing check after it, a Strengthen before it): its foes' HP × (1 + extra), makeFoes
+  | { kind: 'fight'; foes: number; boss: boolean; gold: number; elite?: boolean; line?: Foe[]; room?: string; extra?: number }
+  // D-1114: `place` the curio's name, `curio` its slug, `room` the room it stands in; a hazard (prize null) has its `hazard` kind and `h`,
+  // the effect's fraction as applied (Injure, Healing: h × P.foes.fightShare of max HP; Strengthen, Weaken: the squad's damage × or ÷
+  // (1 + h) in the next fight, converted next to the boss). `ends`: a Gate (its fail ends the quest). A hand-built node with no `hazard`
+  // reads as a Gate when `ends`, else an Injure at h 1 (hazardOf)
+  | { kind: 'check'; skill: SkillName; place: string; prize: CheckPrize | null; ends: boolean; room?: string; curio?: string; hazard?: HazardKind; h?: number }
+  | { kind: 'treasure'; gold: number; drops: Drop[]; room?: string }; // room: the boss room (D-1114)
+
+/**
+ * D-1103 points 155, 248, 287-289 (D-1114): where a quest plays, dealt with the card by the engine (the AI only narrates): its location type
+ * (weighted by the enemy type's leaning, data/locations.ts), its LOCATION (that pair's name), ONE weather for the whole quest (evenly over the
+ * type's kinds, clear among them; a quest event's weather wins), and the hour it starts (0-23; the UI shifts the light gently room to room).
+ */
+export interface QuestPlace { locationType: string; location: string; weather: string; hour: number }
 
 /** One quest card (quests.md "The quest card"). */
 export interface Quest {
@@ -48,6 +62,7 @@ export interface Quest {
   difficulty: Difficulty;
   level: number;
   size: 1 | 2 | 3;         // squad size, set on the card (D-0293)
+  place: QuestPlace;       // D-1114: the location type, LOCATION, weather and starting hour (dealt with the card)
   foeType: string;         // E-0387 (D-1103 points 144-152): the enemy type (data/foes.ts ENEMY_TYPES); its Weak / Resist are the card's
   foeRoll?: number;        // R96: the quest's ±5% roll on its foes' budget (P.foes.questRoll)
   weak: DamageType | null;
@@ -108,6 +123,7 @@ export interface NodeFacts {
   top?: { unit: string; share: number }; tank?: string; close?: { unit: string; share: number };
   flawless?: boolean; slow?: boolean; killer?: string;
   skill?: string; actor?: string; passed?: boolean; ends?: boolean;
+  hazard?: HazardKind; injury?: string; // D-1114: a hazard check's kind; a failed Wound's injury on the actor
   items?: { unit: string; item: string }[];
 }
 /** D-0599: the run foreseen at departure (the whole quest played on a copy): each node's facts and how it ends. */
@@ -131,7 +147,13 @@ export type RunResult = 'win' | 'retreat' | 'wipe' | 'failed'; // 'retreat': a f
  * One check as it resolved (the Reward screen's checks summary): the node's index, its skill, the merc who tried it, the odds,
  * the outcome, and whether that outcome ended the quest (a failed check whose fail is "the quest fails"). Display only.
  */
-export interface CheckResult { node: number; skill: string; unit: string; chance: number; pass: boolean; ends: boolean; place?: string; prize?: string; hurt?: number } // place: the node's name; prize: the reward check's prize in words; hurt: a failed hazard's HP off each merc (D-1103 point 154)
+export interface CheckResult {
+  node: number; skill: string; unit: string; chance: number; pass: boolean; ends: boolean;
+  place?: string; prize?: string; hurt?: number; // place: the curio's name; prize: the reward check's prize in words; hurt: an Injure's fail, the share of max HP off each merc
+  // D-1114: a hazard's kind and h as applied, and what it did in words ("the squad heals 84 HP", "−9% damage next fight"); `healed` a
+  // Healing pass's HP given back (the squad's total), `buff` the squad's damage factor set for the next fight, `injury` a Wound's injury
+  curio?: string; room?: string; hazard?: HazardKind; h?: number; effect?: string; healed?: number; buff?: number; injury?: string;
+}
 
 /** A quest in progress (and, once ended, the Reward screen's record). */
 export interface Run {
@@ -160,6 +182,7 @@ export interface Run {
   spent?: Record<string, boolean>; // a once-a-quest item (Healing draught, Smelling salts) used up, by merc
   soft?: boolean;          // D-0990: the squad packed the elite mod's softener: it is softened for the whole squad all quest
   right?: number;          // how many packed items answer a trait of the card at departure (the bench's with/without right items)
+  buff?: number;           // D-1114: the squad's damage factor for the next fight (a Strengthen passed × (1 + h), a Weaken failed ÷ (1 + h)); cleared by that fight
 }
 
 /** D-0599: a merc's Reward-screen comment (flavor only, D-0467): `end` for the ending foreseen. */

@@ -681,9 +681,16 @@ export const P = {
     // length's checks and the old check gold (a pass +10% of the budget, a fail −5%: checkReward, checkStake, gone)
     checkCount: { easy: [1, 1], medium: [1, 2], hard: [2, 3], nightmare: [2, 3] } as Record<string, [number, number]>,
     prizeGold: 0.3,          // D-1103 point 154 (R101): a reward with no loot piece puts 30% of the quest's budget in gold on its reward check
-    // D-1103 point 154 (R101; Claude's, a normal fight's damage share): a failed deterrent costs each merc of the squad P.foes.fightShare of its
-    // max HP (R100's s; never below 1 HP: Claude's, flagged)
-    checkFailChance: 0.15,   // sketch: the fail outcome is "the quest fails" this often; D-1103 point 154 (R101): a deterrent only, on hard and nightmare only
+    prizeCap: 0.4,           // D-1103 point 212 (R101): the reward check's prize is worth at most 40% of the budget; a dearer piece stays in the treasure
+    // D-1103 points 212, 216-217 (R101, D-1114): a hazard check's kind is dealt first: a Gate (its fail ends the quest, binary) on hard and
+    // nightmare at checkFailChance of the hazards, a Wound (a fail injures the merc who tried) at woundShare, the rest evenly over Healing,
+    // Injure, Strengthen and Weaken. Their fraction h of a normal fight's budget (point 217, accepted): hazardH by difficulty, rolled ±hazardRoll
+    // (easy has no hazard check: its one check is the reward check). A fail costs h × P.foes.fightShare of each merc's max HP (Injure; a
+    // Healing's missed heal), or the squad's damage ÷ (1 + h) for the next fight (Weaken; a Strengthen's missed buff), converted next to the boss
+    checkFailChance: 0.15,   // the Gate's share of hazard checks on hard and nightmare (point 217: "the 15% is how often a hazard check is dealt as a Gate")
+    woundShare: 0.15,        // the Wound's share of hazard checks (point 216)
+    hazardH: { easy: 0, medium: 0.5, hard: 0.75, nightmare: 1 } as Record<string, number>, // point 216-217: h 0.5 / 0.75 / 1.0
+    hazardRoll: 0.1,         // h rolled evenly within ± this (point 216)
     chaGold: 0.01,           // D-0298: +1% quest gold per CHA point from 10, summed over the squad
     traitGold: { Temperate: -0.05, Greedy: 0.05 } as Record<string, number>, // D-0298
     modDeal: 4,              // D-0310: the T3 counter mod is picked (by the card call) from an even deal of about 4

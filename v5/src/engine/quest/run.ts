@@ -6,8 +6,9 @@ import { chance } from '../rng';
 import { isBattleSkill, type SkillName } from '../data';
 import type { Drop, FightResult, GameEvent, GameState, Merc, NodeFacts, Quest, Run, Ticket } from '../types';
 import { clamp, clone, findMerc, tally } from '../util';
-import { fightInput, fightLine, healShare, makeFoes, questMaxHp, runFight, softens, startHp } from '../fight';
-import { checkStakeText, questDrops } from './board';
+import { buffed, fightInput, fightLine, healMostHurt, healShare, makeFoes, questMaxHp, runFight, softens, startHp } from '../fight';
+import { checkStakeText, hazardOf, placeText, questDrops, roomName } from './board';
+import { HAZARD_WORD } from '../data/checks';
 import { BATTLE_ITEM } from '../data';
 import { giveItem, itemLabel } from '../inventory';
 import { boxText, dropLabel, noteBox } from '../loot';
@@ -56,7 +57,7 @@ export function startRun(s: GameState, ev: GameEvent[]): GameState {
     banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, skillUse: {}, log: [], result: null, paid: null, checks: [],
     ...(Object.keys(items).length ? { items, upkeep, spent: {}, soft: softens(quest, items), right: Object.entries(items).filter(([u, i]) => answers(s, quest, BATTLE_ITEM[i]!, u).counters.length).length } : {}),
   };
-  const text = `The squad sets out: ${quest.title}.${Object.keys(items).length ? ` Packed: ${Object.entries(items).map(([u, i]) => `${findMerc(s, u)?.name ?? u} ${BATTLE_ITEM[i]?.name ?? i}`).join(', ')}.` : ''}`;
+  const text = `The squad sets out: ${quest.title}, to ${placeText(quest)}.${Object.keys(items).length ? ` Packed: ${Object.entries(items).map(([u, i]) => `${findMerc(s, u)?.name ?? u} ${BATTLE_ITEM[i]?.name ?? i}`).join(', ')}.` : ''}`;
   s.quest.run.log.push(text);
   ev.push({ t: 'depart', quest: quest.id, text });
   runRequest(s, s.quest.run); // ui-ai.md: the run call at departure (its before lines; precomputed at plan time)
@@ -101,7 +102,9 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   if (node.kind !== 'fight') return;
   const alive = living(s, run);
   if (!alive.length) { run.result = 'wipe'; return; }
-  const mercs = fightLine(s, alive, run.hp, run.items, run.spent), foes = makeFoes(q, idx, s.rng); // D-0977: each merc's item counted
+  // D-0977: each merc's item counted; D-1114: a Strengthen's buff or a Weaken's debuff on the squad's damage for this whole fight, then gone
+  const mercs = fightLine(s, alive, run.hp, run.items, run.spent).map(f => buffed(f, run.buff ?? 1)), foes = makeFoes(q, idx, s.rng);
+  delete run.buff;
   const res = runFight(fightInput(q, mercs, foes, run.items, !!run.soft), s.rng);
   ev.push(...res.events);
   const facts = fightFacts(idx, res, Object.fromEntries(mercs.map(m => [m.id, m.maxHp])), foes.find(f => f.boss)?.id);
@@ -179,36 +182,67 @@ function itemsFired(res: FightResult, items: Record<string, string> | undefined)
 
 /**
  * A check node (D-0305, D-0308): the best merc in its skill tries. D-1103 points 153-154 (R101): the reward check's pass banks its prize,
- * a fail loses it; a hazard's fail costs each living merc P.foes.fightShare of its max HP (never below 1 HP: Claude's), or ends the quest
- * when it `ends`. Nothing else changes on a pass or a fail.
+ * a fail loses it. D-1103 points 210-217, 220 (D-1114): a hazard by its kind, at its h (hazardOf): Gate, a fail ends the quest; Wound, a
+ * fail gives the merc who tried a plain injury; Injure, a fail costs each living merc h × P.foes.fightShare of its max HP (never below 1
+ * HP: Claude's); Healing, a pass heals the squad h × fightShare of its total max HP, the most hurt first; Strengthen, a pass sets the squad's
+ * damage × (1 + h) for the next fight; Weaken, a fail ÷ (1 + h) (Run.buff). Nothing else changes on a pass or a fail.
  */
 function playCheck(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
-  const node = run.quest.nodes[idx]!;
+  const node = run.quest.nodes[idx]!, q = run.quest;
   if (node.kind !== 'check') return;
   const alive = living(s, run), m = checker(alive, node.skill);
   if (!m) { run.result = 'wipe'; return; }
-  const p = checkChance(m, node.skill, run.quest.level, run.items?.[m.id]), passed = chance(s.rng, p);
+  const p = checkChance(m, node.skill, q.level, run.items?.[m.id]), passed = chance(s.rng, p);
   (run.skillUse[m.id] ??= []).push(node.skill); // D-0298: the check's skill gains XP
   const prize = node.prize ? (node.prize.kind === 'gold' ? `${node.prize.amount} gold` : dropText(node.prize.drop)) : undefined;
-  let what: string, hurt: number | undefined;
+  const hz = node.prize ? null : hazardOf(node), pc = (x: number): number => Math.round(x * 100);
+  const mxs = Object.fromEntries(alive.map(x => [x.id, questMaxHp(x, run.items?.[x.id])]));
+  let what: string, hurt: number | undefined, healed: number | undefined, buff: number | undefined, injury: string | undefined;
   if (node.prize) what = passed ? `the prize is theirs: ${prize}` : `the prize is lost: ${prize}`;
-  else if (passed) what = 'the squad gets through';
-  else if (node.ends) { run.result = 'failed'; what = 'the quest fails'; }
-  else {
-    const lost: string[] = [];
-    for (const x of alive) {
-      const mx = questMaxHp(x, run.items?.[x.id]), was = run.hp[x.id] ?? 1, hp = Math.max(1, was - Math.round(P.foes.fightShare * mx));
-      run.hp[x.id] = hp;
-      lost.push(`${x.name} −${was - hp} HP (${hp}/${mx})`);
+  else if (hz!.kind === 'gate') { if (passed) what = 'the way is open'; else { run.result = 'failed'; what = 'the quest fails'; } }
+  else if (hz!.kind === 'wound') {
+    if (passed) what = 'nobody is hurt';
+    else {
+      injury = injure(s, m.id, dealtStar(q), ev);
+      if (injury) (run.injuries[m.id] ??= []).push(injury);
+      what = `${m.name} is injured: ${injury || 'hurt'}`;
     }
-    hurt = P.foes.fightShare;
-    what = `the squad is hurt: ${lost.join(', ')}`;
-  }
+  } else if (hz!.kind === 'injure') {
+    if (passed) what = 'nobody is hurt';
+    else {
+      const lost: string[] = [];
+      for (const x of alive) {
+        const mx = mxs[x.id]!, was = run.hp[x.id] ?? 1, hp = Math.max(1, was - Math.round(hz!.h * P.foes.fightShare * mx));
+        run.hp[x.id] = hp;
+        lost.push(`${x.name} −${was - hp} HP (${hp}/${mx})`);
+      }
+      hurt = hz!.h * P.foes.fightShare;
+      what = `the squad is hurt: ${lost.join(', ')}`;
+    }
+  } else if (hz!.kind === 'healing') {
+    if (!passed) what = 'no healing here';
+    else {
+      const was = { ...run.hp };
+      healed = healMostHurt(run.hp, mxs, hz!.h * P.foes.fightShare * Object.values(mxs).reduce((a, x) => a + x, 0));
+      const got = alive.filter(x => (run.hp[x.id] ?? 0) > (was[x.id] ?? 0)).map(x => `${x.name} +${run.hp[x.id]! - (was[x.id] ?? 0)} HP (${run.hp[x.id]}/${mxs[x.id]})`);
+      what = got.length ? `the squad heals: ${got.join(', ')}` : 'the squad heals (nobody was hurt)';
+    }
+  } else if (hz!.kind === 'strengthen') {
+    if (passed) { buff = (run.buff ?? 1) * (1 + hz!.h); run.buff = buff; what = `the squad deals +${pc(hz!.h)}% damage in the next fight`; }
+    else what = 'no edge for the next fight';
+  } else if (passed) what = 'the squad gets through unharmed';
+  else { buff = (run.buff ?? 1) / (1 + hz!.h); run.buff = buff; what = `the squad deals −${pc(1 - 1 / (1 + hz!.h))}% damage in the next fight`; }
   // the Reward screen's checks summary, from the values above (no rule reads it, no rng draw)
-  (run.checks ??= []).push({ node: idx, skill: node.skill, unit: m.id, chance: p, pass: passed, ends: run.result === 'failed', place: node.place, ...(prize ? { prize } : {}), ...(hurt ? { hurt } : {}) });
+  const room = roomName(q, node.room);
+  (run.checks ??= []).push({
+    node: idx, skill: node.skill, unit: m.id, chance: p, pass: passed, ends: run.result === 'failed', place: node.place, ...(prize ? { prize } : {}), ...(hurt ? { hurt } : {}),
+    ...(node.curio ? { curio: node.curio } : {}), ...(node.room ? { room: node.room } : {}),
+    ...(hz ? { hazard: hz.kind, ...(hz.kind !== 'gate' && hz.kind !== 'wound' ? { h: hz.h } : {}), effect: what } : {}),
+    ...(healed != null ? { healed } : {}), ...(buff != null ? { buff } : {}), ...(injury ? { injury } : {}),
+  });
   const map = run.items?.[m.id] && BATTLE_ITEM[run.items[m.id]!]?.effect === 'map' ? [{ unit: m.id, item: run.items[m.id]! }] : []; // the Map, on its carrier's check
-  (run.facts ??= []).push({ index: idx, kind: 'check', ...(node.prize ? { prize: true } : {}), skill: node.skill, actor: m.id, passed, ends: run.result === 'failed', ...(map.length ? { items: map } : {}) }); // D-0599
-  const text = `${node.place}: ${m.name} ${passed ? 'passes' : 'fails'} the ${node.skill} check (${Math.round(p * 100)}%): ${what}.`;
+  (run.facts ??= []).push({ index: idx, kind: 'check', ...(node.prize ? { prize: true } : {}), ...(hz ? { hazard: hz.kind } : {}), ...(injury ? { injury } : {}), skill: node.skill, actor: m.id, passed, ends: run.result === 'failed', ...(map.length ? { items: map } : {}) }); // D-0599
+  const text = `${room ? `${room}, ` : ''}${node.place}${hz ? ` (${HAZARD_WORD[hz.kind]})` : ''}: ${m.name} ${passed ? 'passes' : 'fails'} the ${node.skill} check (${Math.round(p * 100)}%): ${what}.`;
   run.log.push(text);
   ev.push({ t: 'check', skill: node.skill, unit: m.id, chance: p, passed, text });
   speakAfter(s, run, idx, ev);
@@ -228,8 +262,8 @@ function playTreasure(s: GameState, run: Run, idx: number, ev: GameEvent[]): voi
 
 /** The node in words, both UIs' run line and the node event: "Strongbox: Roguery check", "boss fight (Gravemaw)", "treasure". */
 export const nodeWords = (q: Quest, i: number): string => {
-  const n = q.nodes[i]!;
-  return n.kind === 'check' ? `${n.place}: ${n.skill} check (${checkStakeText(n)})` : n.kind === 'treasure' ? 'treasure' : n.boss ? `boss fight (${q.bossName})` : `fight (${n.foes} foes)`;
+  const n = q.nodes[i]!, room = roomName(q, n.room); // D-1114: the room it plays in first (D-1103 point 179: one line a beat)
+  return `${room ? `${room}: ` : ''}${n.kind === 'check' ? `${n.place}, ${n.skill} check (${checkStakeText(n)})` : n.kind === 'treasure' ? 'treasure' : n.boss ? `boss fight (${q.bossName})` : `fight (${n.foes} foes)`}`;
 };
 
 /**

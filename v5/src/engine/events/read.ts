@@ -36,6 +36,15 @@ export function questStamp(s: GameState): Pick<Quest, 'foeMult' | 'foeExtra' | '
   }
   return out;
 }
+/** D-1103 point 248 (D-1114, Claude's mapping): a quest event's weather, which wins over the place's dealt weather: Foul Weather a storm,
+ *  Dread Fog fog, Blood Moon a clear night (the moon shows: the quest starts at 22:00). Empty with none. */
+export function questSky(s: GameState): Partial<Pick<Quest['place'], 'weather' | 'hour'>> {
+  const out: Partial<Pick<Quest['place'], 'weather' | 'hour'>> = {};
+  if (has(s, 'bloodMoon')) Object.assign(out, { weather: 'clear', hour: 22 });
+  if (has(s, 'dreadFog')) out.weather = 'fog';
+  if (has(s, 'foulWeather')) out.weather = 'storm';
+  return out;
+}
 /** D-0406 Dread Fog: the share of its HP a squad starts a quest with. */
 export const startHpShare = (s: GameState): number => (has(s, 'dreadFog') ? P.events.dreadFogHp : 1);
 /** D-0406 Quiet Road: the Inn's Strangers do not come this week. */

@@ -1,0 +1,36 @@
+// Typed access to locations.json (ported by `node scripts/port-locations.mjs` from E-0398's curios/out and input.json and the weather of
+// docs/design/particles.js; never hand-edit the JSON). D-1103 points 221-249 (the LOCATIONs, rooms and curios), 287-289 (built into v5).
+// A LOCATION is one (location type, enemy type) pair: its rooms (each hosting curios of some curio types, fights and/or the boss fight,
+// outdoor, sheltered or indoor) and its curios (each holding some prizes and hazards, with 1-4 skills). Images, gitignored, at
+// experiments/E-0398-*/bulk/<dir>/cut/room-<slug>.png and curio-<slug>-closed|open.png.
+
+import locJson from './locations.json';
+import type { SkillName } from './content';
+
+/** The seven prizes (D-1103 point 215) and six hazards (points 210-217) a curio can hold. */
+export type PrizeHold = 'gold' | 'lootbox' | 'recruit' | 'captive' | 'material' | 'goods' | 'item';
+export type HazardKind = 'healing' | 'injure' | 'strengthen' | 'weaken' | 'gate' | 'wound';
+export type HoldKind = PrizeHold | HazardKind;
+export type RoomHost = 'curio' | 'fight' | 'boss';
+export type RoomCover = 'outdoor' | 'sheltered' | 'indoor';
+
+/** A room of a LOCATION (point 221): `hosts` which nodes it can stage, `curioTypes` the curio types that can stand in it, `cover` point 249. */
+export interface Room { name: string; slug: string; hosts: RoomHost[]; curioTypes: string[]; cover: RoomCover }
+/** A curio of a LOCATION (points 221-226, 242): its curio type (a label), what it can hold, its skills (the check lean picks one). */
+export interface Curio { name: string; slug: string; type: string; holds: HoldKind[]; skills: SkillName[]; size: 'small' | 'medium' | 'large'; form: 'object' | 'person' }
+/** A LOCATION: `dir` its image folder (`<type slug>/<enemy slug>`). */
+export interface Location { type: string; enemy: string; name: string; dir: string; rooms: Room[]; curios: Curio[] }
+/** A location type: the weather kinds it allows (clear among them, point 248) and each enemy type's leaning to it (1-3). */
+export interface LocationType { weather: string[]; lean: Record<string, number> }
+
+const L = locJson as unknown as { weather: Record<string, string>; types: Record<string, LocationType>; locations: Location[] };
+export const LOCATION_TYPES: Record<string, LocationType> = L.types;
+export const LOCATION_TYPE_NAMES: string[] = Object.keys(L.types);
+export const LOCATIONS: Location[] = L.locations;
+/** The weather kinds in words ("Cold snap"), docs/design/particles.js WEATHER's labels. */
+export const WEATHER_LABEL: Record<string, string> = L.weather;
+const BY = new Map(L.locations.map(l => [`${l.type}|${l.enemy}`, l]));
+/** The LOCATION of a (location type, enemy type) pair. */
+export const locationOf = (type: string, enemy: string): Location | undefined => BY.get(`${type}|${enemy}`);
+export const PRIZE_HOLDS: PrizeHold[] = ['gold', 'lootbox', 'recruit', 'captive', 'material', 'goods', 'item'];
+export const HAZARD_KINDS: HazardKind[] = ['healing', 'injure', 'strengthen', 'weaken', 'gate', 'wound'];
