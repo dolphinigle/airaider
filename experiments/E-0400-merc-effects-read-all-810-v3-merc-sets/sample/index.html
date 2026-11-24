@@ -1,0 +1,149 @@
+<title>Merc Effects Sample</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* E-0399 step 2: the Unit Effects System's stand-in renderer, drawn from the real sheet reads. Same look as the Particle System page.
+   Source: the E-0399 renderer folder (build.py writes data.json and frames/; app.js draws; particles.js is docs/design/particles.js). */
+:root {
+  --bg: #f3f4f6; --panel: #ffffff; --ink: #1b2230; --muted: #5b6474; --line: #d9dde4;
+  --gold: #a8740d; --gold-soft: #f6ead0; --safe: #1f7a5a; --safe-soft: #dcefe6; --info: #3c5a99; --info-soft: #e1e8f6;
+  --stage: #0b0e14;
+  --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12161d; --panel: #1a2029; --ink: #e6e9ef; --muted: #98a1b1; --line: #2c3441;
+  --gold: #e5b14a; --gold-soft: #3a2f17; --safe: #5cc79c; --safe-soft: #173329; --info: #8eaaf0; --info-soft: #1e2a45; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #12161d; --panel: #1a2029; --ink: #e6e9ef; --muted: #98a1b1; --line: #2c3441;
+  --gold: #e5b14a; --gold-soft: #3a2f17; --safe: #5cc79c; --safe-soft: #173329; --info: #8eaaf0; --info-soft: #1e2a45; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.55; margin: 0; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-block: 40px 72px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 40px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.1; margin: 0; text-wrap: balance; }
+h1 { font-size: 44px; } h2 { font-size: 30px; } h3 { font-size: 21px; }
+p { margin: 0; max-width: 78ch; }
+header, section { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.lede { color: var(--muted); font-size: 16px; }
+.sec-head { display: flex; flex-direction: column; gap: 6px; border-bottom: 2px solid var(--ink); padding-bottom: 8px; }
+.note { font-size: 13px; color: var(--muted); }
+code { font-family: var(--mono); font-size: 12.5px; }
+.tools { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; font-size: 14px; }
+.tools label { display: inline-flex; gap: 6px; align-items: center; max-width: 100%; min-width: 0; }
+.tools select { font: inherit; font-size: 13.5px; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 4px 6px; max-width: 100%; min-width: 0; flex: 0 1 auto; }
+.tools input[type=range] { width: 220px; max-width: 60vw; }
+.btn { font: 600 14px var(--body); color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 5px 12px; cursor: pointer; }
+.btn.primary { background: var(--gold); color: #fff; border-color: var(--gold); }
+.btn[aria-pressed="true"] { background: var(--info-soft); border-color: var(--info); color: var(--info); }
+.seg { display: inline-flex; gap: 4px; align-items: center; }
+canvas.stage, .tile canvas, .pa canvas { width: 100%; height: auto; display: block; background: var(--stage); border: 1px solid var(--line); border-radius: 6px; }
+.desc { font-size: 13px; color: var(--muted); font-family: var(--mono); overflow-wrap: anywhere; min-height: 3.2em; }
+.desc b { color: var(--ink); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+.grid.work { grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+.tile { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.tile b { font-family: var(--mono); font-size: 13px; }
+.rules { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.rules li { padding: 2px 0 2px 14px; border-left: 2px solid var(--safe); max-width: 90ch; overflow-wrap: anywhere; font-size: 14px; }
+.pa-row { display: flex; flex-direction: column; gap: 8px; }
+.pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; }
+@media (max-width: 760px) { .pair { grid-template-columns: minmax(0, 1fr); } .grid.work { grid-template-columns: minmax(0, 1fr); } }
+.pa { margin: 0; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.pa figcaption b { font-family: var(--mono); font-size: 13px; }
+.plain { background: var(--stage); border: 1px solid var(--line); border-radius: 6px; padding: 6px; }
+.plain img { width: 100%; height: auto; display: block; }
+#loading { font-family: var(--mono); font-size: 13px; color: var(--muted); }
+.toggle { display: inline-flex; gap: 6px; align-items: center; font-size: 14px; }
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">E-0400 · the whole-roster merc read · sixteen sets in the E-0399 stand-in renderer</div>
+  <h1>Merc Effects Sample</h1>
+  <p class="lede">Sixteen merc sets from the run that read all 810, none of them in the trial: every fight style, a few work skills, nine races. Each set's effects come from its own automatic read alone, with no hand fixes. Pick a merc as the attacker and a foe as the target; the work section shows the work and walk loops. The looks are the v5 stand-ins.</p>
+  <div class="tools"><label class="toggle"><input type="checkbox" id="points"> show the read points, items and arcs</label><span id="loading">loading the reads and frames…</span></div>
+</header>
+
+<section id="beat">
+  <div class="sec-head"><h2>1. A fight beat</h2></div>
+  <div class="tools">
+    <label>Attacker <select id="b-att"></select></label>
+    <label>Target <select id="b-tgt"></select></label>
+    <label>Element <select id="b-el"></select></label>
+    <label>Outcome <select id="b-out"></select></label>
+    <label>Applies <select id="b-ap"></select></label>
+    <label>Area <select id="b-area"></select></label>
+    <label>Weight <select id="b-w"></select></label>
+    <label>Ability <select id="b-kind"></select></label>
+    <label>Projectile <select id="b-form"></select></label>
+    <label>Effect on enemy <select id="b-fx"></select></label>
+  </div>
+  <div class="tools">
+    <button class="btn primary" id="b-play">Play</button>
+    <label class="toggle"><input type="checkbox" id="b-auto"> repeat</label>
+    <span class="seg">Speed <button class="btn" data-speed="0.25" aria-pressed="false">0.25×</button><button class="btn" data-speed="1" aria-pressed="true">1×</button></span>
+  </div>
+  <canvas class="stage" id="beat-cv" width="1100" height="440"></canvas>
+  <div class="desc" id="b-desc"></div>
+  <ul class="rules">
+    <li><b>Three parts</b> (point 269): how the unit animates (its pose pair, a lunge, the swing trail), the projectile (the travel, or none) and the effect on the enemy (the impact's look) are chosen separately and combine freely. The Projectile and Effect on enemy pickers set a cast's two parts; left at "by element", each element's default is used.</li>
+    <li><b>Delivery</b> comes from the attacking item's shape: a swing or strike lunges and hits at its reach; a bow shoots an arrow; a thrown item lobs a bomb; a magic focus or an open hand casts a bolt; any Storm shot or cast is an instant zigzag; a mouth cast is a stream. A cast uses the cast frames where the set has them, else its wind-up and attack.</li>
+    <li><b>Area</b> (3 targets) plays one big burst over the group, and each target gets only its flash, hurt frame and number, 50 ms apart. An area move does not lunge: a swing or a cast sends a wave along the ground, a bow a volley, Storm a chain, a mouth a cone, a bomb one burst.</li>
+    <li><b>Placement</b>: each frame's ground point sits on the walking line. A contact move lunges until its reach (tip, head or strike point on the attack frame) meets the target's front edge with 4% overlap. The swing ribbon runs through the read arc's points and plays only where the read marks the arc as a trail.</li>
+  </ul>
+</section>
+
+<section id="attach">
+  <div class="sec-head"><h2>2. Attachments</h2></div>
+  <div class="tools">
+    <label>Pose <select id="a-pose"></select></label>
+    <label>Item glow <select id="a-glow"></select></label>
+    <label>Glow look <select id="a-gmode"></select></label>
+    <label>Aura <select id="a-aura"></select></label>
+    <label>DoT <select id="a-dot"></select></label>
+    <label class="toggle"><input type="checkbox" id="a-stun"> stun</label>
+    <label class="toggle"><input type="checkbox" id="a-weak"> weak</label>
+    <label class="toggle"><input type="checkbox" id="a-mark"> mark</label>
+    <label class="toggle"><input type="checkbox" id="a-ring"> ground ring</label>
+    <label class="toggle"><input type="checkbox" id="a-src" checked> the sprite's own sources</label>
+    <span class="seg">Speed <button class="btn" data-aspeed="0.25" aria-pressed="false">0.25×</button><button class="btn" data-aspeed="1" aria-pressed="true">1×</button></span>
+  </div>
+  <p class="note"><b>The item glow</b> (points 257-259) lights only the glowing part the read gave as circles (an axe's head, a sword's blade, a trident's prongs; never the handle), drawn by the central particle system. Pick the look: an aura around the part, the part itself lit with a shimmer, or both; the old grip-to-end line is there to compare. Turn on "show the read points" to see the circles. The glow follows each new frame at once. Its emitter does not snap: on every frame change except the strike, it eases from the old frame's point to the new one over about 80 ms, leaving a faint smear, and what it already emitted keeps drifting where it was. Set the pose to step into the wind-up and the speed to 0.25× to see it. A failed item read gets a body aura instead of the glow. Weak tints the figure and uses the kneel frame where the set has one.</p>
+  <div class="grid" id="att-grid"></div>
+</section>
+
+<section id="work">
+  <div class="sec-head"><h2>3. Work and walking</h2></div>
+  <div class="tools"><label>Material <select id="w-mat"></select></label></div>
+  <p class="note">Left: the work loop (work ↔ work-b). On each down-stroke into work-b, the faint neutral trail plays if the read marks that arc as a trail, then an impact plays at the item's end in the chosen material. Right: the walk loop (walk ↔ walk-b), with a dust puff at the ground point on each step.</p>
+  <div class="grid work" id="work-grid"></div>
+</section>
+
+<section id="shadows" hidden>
+  <div class="sec-head"><h2>4. Shadows</h2></div>
+  <div class="tools">
+    <label>Hour <input type="range" id="sh-hour" min="5" max="21" step="0.25" value="15"></label> <span id="sh-v" class="note"></span>
+    <label class="toggle"><input type="checkbox" id="sh-in"> indoors</label>
+  </div>
+  <canvas class="stage" id="sh-cv" width="1000" height="380"></canvas>
+  <p class="note">The contact shadow is always on: a soft ellipse at the ground point, as wide as the figure's lowest band. The cast shadow is the sprite's own silhouette flipped down onto the ground in front of it, toward the viewer: the sun is behind the scene. It is short at noon and longer toward dusk, leans a little with the sun's side, and fades out indoors and at night.</p>
+</section>
+
+<section id="painted" hidden>
+  <div class="sec-head"><h2>5. The painted-arc question</h2></div>
+  <div class="tools">
+    <label>Target <select id="p-tgt"></select></label>
+    <label>Element <select id="p-el"></select></label>
+    <button class="btn primary" id="p-play">Play</button>
+    <label class="toggle"><input type="checkbox" id="p-auto"> repeat</label>
+  </div>
+  <p class="note">Each type was drawn twice: once with a slight painted motion arc in its attack frame, once with none. Both play the same attack beat against the same target, with the code trail and the impact drawn on top. Under each one is its plain attack frame as drawn.</p>
+  <div id="pa-rows" style="display:flex;flex-direction:column;gap:24px"></div>
+</section>
+</div>
+
+<script src="particles.js"></script>
+<script src="app.js"></script>

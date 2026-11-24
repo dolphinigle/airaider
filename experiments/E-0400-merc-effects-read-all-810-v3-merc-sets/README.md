@@ -31,6 +31,8 @@ Done 2026-11-24: all 810 v3 merc sets read (18 race-gender groups × 45 skills; 
 
 Every merc set now has its effects read, the system approved for v5 (D-1103 point 271) runs on all mercs. Not inspected image by image (point 197); the overlays are here for the designer's spot check if a set looks wrong in play.
 
+**The sample (the designer, D-1103 point 276: "for the merc sprite can you give a sample as well"):** `sample/` is the E-0399 stand-in renderer on sixteen sets this run read and the trial did not use (every fight style, three work skills, nine races), with E-0399's five sheet foes as targets; `python3 sample/build.py`. Published as one bundled page: https://claude.ai/artifact/HDWiDLajAib8p6U81xQmp6. Loads with no errors (headless check).
+
 ## Next
 
 - The game reads the `.fx.json` beside each set when the effects system is wired into v5 (not yet; no game integration until the designer says).

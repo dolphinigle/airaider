@@ -33,6 +33,21 @@ const DEMO = {
   'sl-longspitter': {
     expression: 'all three mouths gaping wide and hungry toward the viewer, both eyes fixed on the viewer',
     pose: 'the stalk reared up and curved like a cobra over its wide base, the top bent down toward the viewer so both eyes and the topmost mouth face the viewer, all three mouths open, drips falling' },
+  // Point 276: the long spitter's stalk with three mouth-holes drew a goofy cartoon; two new directions, each naming its look.
+  'sl-longspitter-a': {
+    base: 'sl-longspitter',
+    spec: { name: 'acid serpent', details: 'a few old bones deep inside the body', body: 'a towering serpent of dense, deep-toned acid-green jelly: a long, thick, muscular serpent body coiled on a spreading pool of acid, rising like a cobra with a wide flared hood, one great maw lined with rows of glassy fangs, six small glowing yellow eyes in two rows above the maw, a bright acid core glowing deep inside the body',
+      face: 'the head a broad wedge under the flared hood, the six eyes burning yellow', gear: 'nothing held: it spits acid from its maw' },
+    look: 'A monstrous, terrifying creature design: a lethal predator with a strong clear silhouette, convincing weight and anatomy, deep dark shadows and real menace, drawn as seriously as a raid boss; no gore.',
+    expression: 'the great maw gaping wide at the viewer, hissing, acid dripping from the fangs, all six eyes fixed on the viewer',
+    pose: 'reared high like a striking cobra over its coiled body, the hood flared wide, the head lowered toward the viewer, ready to spit' },
+  'sl-longspitter-b': {
+    base: 'sl-longspitter',
+    spec: { name: 'jelly wyrm', details: 'gold flecks drifting deep in the jelly', colors: ['emerald green', 'gold', 'deep teal'], body: 'a towering wyrm of dense, deep-toned emerald jelly: a sleek serpent body rising from a pool of its own jelly, a tall crest of jelly spines along the back like a fin, a long elegant head with a fanged jaw, an inner light glowing within the jelly like stained glass, a bright gold-green core glowing at the heart',
+      face: 'the head long and elegant, two large glowing gold eyes with slit pupils', gear: 'nothing held: it spits acid from its jaws' },
+    look: 'A cool, stunning creature design: majestic and dangerous, sleek, elegant shapes with a strong clear silhouette, drawn as seriously as a raid boss; no gore.',
+    expression: 'the fanged jaw open toward the viewer, the gold eyes narrowed and fixed on the viewer',
+    pose: 'rising tall in an S-curve over its pool, the crest raised, the head lowered toward the viewer, acid gathering in the open jaw' },
   'sl-queen': {
     traits: 'regal, cruel, possessive',
     expression: 'a cold, cruel stare, the lips curled back in contempt, the eyes fixed on the viewer as on prey',
@@ -44,35 +59,39 @@ const line = (text, head) => text.split('\n').find(l => l.startsWith(head + ':')
 // out), and its rendering names jelly, not muscle, cloth and fur.
 const blob = sp => !sp.people || sp.jelly;
 export function bossSplashPrompt(sp, d) {
-  const merc = splashPrompt({ ...sp, face: d.face ? sp.face.replace(...d.face) : sp.face, expression: d.expression, personality: d.traits ?? sp.personality.split(';')[0] });
+  let merc = splashPrompt({ ...sp, face: Array.isArray(d.face) ? sp.face.replace(...d.face) : sp.face, expression: d.expression, personality: d.traits ?? sp.personality.split(';')[0] });
+  if (d.look) merc = merc.replace('A cool, fearsome monster drawn with clean, appealing shapes, never grotesque: no gore.', d.look);
   const beast = !sp.people; // no face or chest: the eyes and mouths are its face
   const ends = blob(sp) ? 'the top of the head to the bottom of its base' : 'head to feet';
   return [
     'Use: a boss enemy\'s splash art for a Japanese anime mobile gacha game: one full-body illustration of the boss facing the viewer, who is the player\'s squad it is about to fight.',
     line(merc, 'Subject'),
-    'Mood: a villain meeting the heroes: dangerous, hostile and in command, the threat aimed straight at the viewer; still attractive and appealing, never ugly or grotesque; no friendly smile and no flirting.',
-    `Splash: the whole figure from ${ends} inside the image, large, seen from a full-body distance with the camera a little below ${beast ? 'the middle of the figure' : 'chest height'} so the boss looms over the viewer, a clear band of empty background above the head and below the ${blob(sp) ? 'base' : 'feet'}, ${beast ? 'the eyes and mouths fully visible and turned' : 'the face fully visible and turned'} toward the viewer; ${d.pose}.`,
+    sp.people ? 'Mood: a villain meeting the heroes: dangerous, hostile and in command, the threat aimed straight at the viewer; still attractive and appealing, never ugly or grotesque; no friendly smile and no flirting.'
+      : 'Mood: a monster meeting the heroes: dangerous, hostile and in command, the threat aimed straight at the viewer.',
+    `Splash: the whole figure from ${ends} inside the image, large, seen from a full-body distance with the camera a little below ${beast ? 'the middle of the figure' : 'chest height'} so the boss looms over the viewer, a clear band of empty background above the head and below the ${blob(sp) ? 'base' : 'feet'}, ${beast ? 'the head, eyes and jaws fully visible and turned' : 'the face fully visible and turned'} toward the viewer; ${d.pose}.`,
     `Light: a strong rim light in ${RIM[sp.type]} outlines the whole figure.`,
-    ...(blob(sp) ? ['The jelly is glossy with depth and shading inside itself, and opaque: no background colour shows through it.'] : []),
+    ...(blob(sp) ? ['The jelly is dense and deep-toned, glossy, lit from inside by its own glow, and solid against the background: the background never shows through it.'] : []),
     ...(sp.people && !sp.jelly ? ['The clothes are whole and undamaged.', 'Every layer the outfit names is drawn in full and opaque.'] : []),
     line(merc, 'Writing'),
     line(merc, 'Style').replace(' and a strong rim light on the splash', ''),
     blob(sp) ? line(merc, 'Rendering').replace('muscles, cloth and leather, textured strokes on hair and fur', 'the jelly\'s folds and curves, glossy highlights on the jelly').replace('dense ink hatching', 'ink hatching') : line(merc, 'Rendering'),
-    `Background: plain flat solid magenta (#FF00FF) behind the figure, edge to edge, with no frame, border or card; the image holds only the boss${beast ? ', what it holds and the drips from its mouths' : ' and what it holds'}.`,
+    `Background: plain flat solid magenta (#FF00FF) behind the figure, edge to edge, with no frame, border or card; the image holds only the boss${beast ? ' (its body and the pool it rises from) and the acid dripping from its jaws' : ' and what it holds'}.`,
   ].join('\n');
 }
 
 const mode = process.argv[2];
-for (const id of Object.keys(DEMO)) fs.writeFileSync(path.join(out, `${id}-prompt.txt`), bossSplashPrompt(SPECS[id], DEMO[id]));
+const specOf = id => ({ ...SPECS[DEMO[id].base ?? id], ...(DEMO[id].spec ?? {}) });
+const only = process.argv.slice(3), ids = only.length ? only : Object.keys(DEMO);
+for (const id of ids) fs.writeFileSync(path.join(out, `${id}-prompt.txt`), bossSplashPrompt(specOf(id), DEMO[id]));
 if (mode === 'run') {
   const env = fs.readFileSync('/home/irvan/airaider/.env', 'utf8');
   const KEY = env.match(/^OPENAI_API_KEY=(.*)$/m)?.[1].trim().replace(/^["']|["']$/g, '');
   const price = u => { const imgIn = u?.input_tokens_details?.image_tokens || 0; return u ? ((u.input_tokens - imgIn) * 5 + imgIn * 8 + u.output_tokens * 30) / 1e6 : 0; };
   const costFile = path.join(here, 'cost.json');
-  await Promise.all(Object.keys(DEMO).map(async id => {
+  await Promise.all(ids.map(async id => {
     if (fs.existsSync(path.join(out, `${id}.png`))) return console.log('done already', id);
     const r = await fetch('https://api.openai.com/v1/images/generations', { method: 'POST', headers: { Authorization: 'Bearer ' + KEY, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ model: 'gpt-image-2.5-sunburst', prompt: bossSplashPrompt(SPECS[id], DEMO[id]), size: '1024x1536', quality: 'medium', n: 1 }) });
+      body: JSON.stringify({ model: 'gpt-image-2.5-sunburst', prompt: bossSplashPrompt(specOf(id), DEMO[id]), size: '1024x1536', quality: 'medium', n: 1 }) });
     const j = await r.json();
     if (!j.data) return console.log('failed', id, JSON.stringify(j.error ?? j).slice(0, 300));
     fs.writeFileSync(path.join(out, `${id}.png`), Buffer.from(j.data[0].b64_json, 'base64'));
