@@ -96,6 +96,9 @@ export interface QuestEstimate { win: number; fights: FightEstimate[]; downs: nu
 export interface FightUnit {
   id: string; name: string; side: 'merc' | 'foe'; hp: number; maxHp: number; cooldown: number; first: number;
   cls?: BattleSkill | null; ability?: string; moveName?: string; type?: DamageType | null; boss?: boolean;
+  /** D-1119: a merc's packed battle item that works all fight on its own (Whetstone, Padded jack, a counter, a ward scroll or a T4 item
+   *  answering this quest's mod); display only (the stage flashes it, the text UI names it), no rule reads it. */
+  passive?: string;
 }
 /**
  * One target of an action: the damage after everything, its HP after, and the reason tags of every rule that fired on it
@@ -118,8 +121,10 @@ export type FightEvent =
   // one action: `unit` used its ability, named `move` (a merc's own name, a foe's generic); `next` its attack bar's new ready time; `tags` the
   // action's own rules ('all', 'two', 'weakest', 'rage', a mod); text: the one log line (D-0556 item 8: a reason tag when a rule fired)
   | { t: 'act'; at: number; unit: string; side: 'merc' | 'foe'; kind: 'attack' | 'counter' | 'item'; move: string; cls?: BattleSkill | null; type?: DamageType | null; hits: FightHit[]; help: FightHelp[]; next: number; tags: string[]; text: string }
-  // a heal outside an action: a Regenerating foe's (once a second), a Vampiric drink, or D-0324's patch-up after a won fight (quest/run.ts)
-  | { t: 'heal'; at: number; unit: string; amount: number; hp: number; text: string }
+  // a heal outside an action: a Regenerating foe's (once a second), a Vampiric drink, a Healing draught, Smelling salts, or D-0324's patch-up
+  // after a won fight (quest/run.ts). D-1119, display only (no rule reads them): `cause` the battle item that did it (draught, salts, the
+  // Bandages on a patch-up), `boost` the Bandages' part of a patch-up's amount
+  | { t: 'heal'; at: number; unit: string; amount: number; hp: number; text: string; cause?: string; boost?: number }
   // damage outside an action: a DoT tick, on a merc or a foe (cause: what did it)
   | { t: 'hurt'; at: number; unit: string; side: 'merc' | 'foe'; amount: number; hp: number; cause: string; downBy?: string; text: string } // downBy: the merc whose DoT tick felled this foe (D-1117)
   | { t: 'down'; at: number; unit: string; side: 'merc' | 'foe'; text: string }

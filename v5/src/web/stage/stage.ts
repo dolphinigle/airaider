@@ -34,6 +34,7 @@ export type StageBeat =
   | ({ t: 'attack' } & AttackSpec)                                      // one fight action (beat.ts)
   | { t: 'status'; actor: string; set: Partial<Status>; hp?: number; dead?: boolean } // dead false: stands again (a downed merc at the next node, D-1116)
   | { t: 'say'; actor: string; text: string; ms?: number; wait?: boolean }
+  | { t: 'item'; actor: string; look: 'heal' | 'rise' | 'buff' | 'ward' | 'bomb'; el?: string } // D-1119: a battle item takes effect on its carrier
   | { t: 'hour'; hour: number; ms?: number }                            // the light shifts (gently, room to room: point 289)
   | { t: 'weather'; weather: string }
   | { t: 'wait'; ms: number };
@@ -155,6 +156,7 @@ export class Stage implements BeatHost {
       case 'say': { const a = this.actors.get(b.actor), ms = b.ms ?? 1800; if (a) a.say = { text: b.text, age: 0, life: ms / 1000 };
         if (!b.wait) return done(() => {});
         let t = 0; const r: Runner = { done: false, step: (dt) => { t += dt * 1000; if (t >= ms) r.done = true; }, finish: () => { if (a) a.say = null; r.done = true; } }; return r; }
+      case 'item': return done(() => { const a = this.actors.get(b.actor); if (!a) return; const F = a.fr(), c = a.P(F.points.chest), g = a.P(F.points.ground); this.fx.boon(b.look, c[0], c[1], g[1], a.figH(), elementOf(b.el)); });
       case 'hour': return done(() => this.setHour(b.hour, b.ms ?? 1500));
       case 'weather': return done(() => this.setWeather(b.weather));
       case 'wait': { let t = 0; const r: Runner = { done: false, step: (dt) => { t += dt * 1000; if (t >= b.ms) r.done = true; }, finish: () => { r.done = true; } }; return r; }

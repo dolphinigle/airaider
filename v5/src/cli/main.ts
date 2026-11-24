@@ -11,7 +11,7 @@ import { applySets, bench } from './bench';
 import { baselineBench } from './bench-cache';
 import { availableParallelism } from 'node:os';
 import { calib, curve } from './calib';
-import { eventLine, openByName, renderScreen, textChoices } from './screen';
+import { eventLine, itemLines, openByName, renderScreen, textChoices } from './screen';
 import { endWeekText } from './screens/contracts';
 import { aiOptions, printAiLog, renderPrompts, settleAi } from './ai';
 import type { AiOptions } from '../ai/index';
@@ -61,7 +61,12 @@ const find = (cs: Choice[], key: string): Choice | undefined => cs.find(c => c.i
 let FULL_FIGHTS = false;
 const BLOW = new Set(['act', 'heal']); // D-0561 item 14: one line an action, with its reason tags (`--fights full`)
 const QUIET = new Set(['skillXp']); // D-1020: each gain is summed on the quest-finished and report screens' SKILL XP block
-const printEvent = (e: GameEvent): void => { if ((!FULL_FIGHTS && BLOW.has(e.t)) || QUIET.has(e.t)) return; const l = eventLine(e); if (l) console.log(l); };
+const printEvent = (e: GameEvent): void => {
+  if (QUIET.has(e.t)) return;
+  // D-1119: a battle item taking effect prints even when the fight's blow-by-blow is off (its own line only)
+  if (!FULL_FIGHTS && BLOW.has(e.t)) { for (const l of itemLines(e)) console.log(l.trimStart()); return; }
+  const l = eventLine(e); if (l) console.log(l);
+};
 /**
  * One choice, then the AI's answers (--ai). X2 review: a reveal's result prints after the AI has settled, from the settled state,
  * as the GUI reads its cards live by ref, so a renamed Stranger or a repicked skill shows as it landed.

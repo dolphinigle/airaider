@@ -9,6 +9,7 @@ import { makeBoard } from '../src/engine/quest/board';
 import { questLocation } from '../src/engine/quest/board';
 import { CUTIN_EVERY, foeSlot, hoardOf, newMemo, nodeRoom, outcomeOf, planNode, questAssets, tierOf, type QItem, type UiStep } from '../src/web/quest/beats';
 import type { StageBeat } from '../src/web/stage';
+import { itemLines } from '../src/cli/screen';
 
 /** A run on seed `seed`'s board, the War Room open to hard quests (so boss fights, hazards and the reward check deal), on card `card`
  *  (0 easy, 1 medium, 2 hard) at quest level 1, its squad the first mercs. */
@@ -197,5 +198,121 @@ describe('the quest player translator (D-1116)', () => {
         expect(p.before.quest.run!.squad).toContain(next!.stage.actor);
       }
     }
+  });
+});
+
+// D-1119: battle items show when they act. Runs that pack items, the run's pack set by hand after departure (the board's packing and its
+// upkeep are battle-items.test.ts's), so every item kind plays on the same seeds.
+describe('the quest player shows battle items as they act (D-1119)', () => {
+  /** A run on `seed`'s card with the squad's items (merc index -> item id), its quest's mods set when given, HP set per merc when given. */
+  function packed(seed: number, card: number, items: string[], o: { mods?: string[]; hp?: (number | null)[] } = {}): Played[] {
+    const s = startOn(seed, card), run = s.quest.run!;
+    run.items = Object.fromEntries(run.squad.flatMap((id, i) => (items[i] ? [[id, items[i]!]] : [])));
+    run.spent = {};
+    if (o.mods) run.quest.mods = o.mods as typeof run.quest.mods;
+    if (o.hp) run.squad.forEach((id, i) => { const h = o.hp![i]; if (h != null) run.hp[id] = h; });
+    return playAll(s);
+  }
+  const itemSteps = (items: QItem[]): Extract<UiStep, { t: 'item' }>[] => uis(items).filter((x): x is Extract<UiStep, { t: 'item' }> => x.t === 'item');
+  const looks = (items: QItem[]): Extract<StageBeat, { t: 'item' }>[] => flat(items).filter((x): x is Extract<StageBeat, { t: 'item' }> => x.t === 'item');
+  const kindOf = (p: Played): string => p.before.quest.run!.quest.nodes[p.before.quest.run!.at]!.kind;
+  const SEEDS = [3, 5, 7, 11, 17];
+  const NAME: Record<string, string> = { bandages: 'Bandages', draught: 'Healing draught', salts: 'Smelling salts' };
+  const ICON: Record<string, string> = { bandages: '🩹', draught: '🧪', salts: '🧂' };
+
+  it('the Bandages, the Healing draught and Smelling salts pop on their carrier with the stage\'s look, their sound and a log line naming them', () => {
+    const seen: Record<string, number> = { bandages: 0, draught: 0, salts: 0 };
+    for (const seed of SEEDS) for (const p of packed(seed, 2, ['bandages', 'draught', 'salts'], { hp: [null, 12, 1] })) {
+      const heals = p.events.filter((e): e is Extract<GameEvent, { t: 'heal' }> => e.t === 'heal' && !!e.cause);
+      const steps = itemSteps(p.items), stage = looks(p.items), u = uis(p.items);
+      for (const e of heals) {
+        const name = NAME[e.cause!]!;
+        seen[e.cause!]!++;
+        const step = steps.find(x => x.actor === e.unit && x.name === name);
+        expect(step).toBeDefined();
+        expect(step!.icon).toBe(ICON[e.cause!]);
+        expect(stage.some(x => x.actor === e.unit && x.look === (e.cause === 'salts' ? 'rise' : 'heal'))).toBe(true);
+        expect(u.some(x => x.t === 'sound' && x.name === (e.cause === 'salts' ? 'buff' : 'heal'))).toBe(true);
+        expect(u.some(x => x.t === 'log' && x.text.includes(name))).toBe(true);
+        if (e.cause === 'bandages') { expect(e.boost).toBeGreaterThan(0); expect(step!.note).toBe(`+${e.boost} HP`); }
+      }
+      // only a heal its item caused gets an item pop (no pop for a plain patch-up)
+      expect(steps.filter(x => Object.values(NAME).includes(x.name)).length).toBe(heals.length);
+    }
+    expect(seen.bandages).toBeGreaterThan(0); expect(seen.draught).toBeGreaterThan(0); expect(seen.salts).toBeGreaterThan(0);
+  });
+
+  it('the Bandages\' part of a patch-up is at most the heal; the draught and salts fire once a quest', () => {
+    for (const seed of SEEDS) {
+      const all = packed(seed, 2, ['bandages', 'draught', 'salts'], { hp: [null, 12, 1] }).flatMap(p => p.events);
+      for (const c of ['draught', 'salts']) expect(all.filter(e => e.t === 'heal' && e.cause === c).length).toBeLessThanOrEqual(1);
+      for (const e of all) if (e.t === 'heal' && e.cause === 'bandages') expect(e.boost!).toBeLessThanOrEqual(e.amount);
+    }
+  });
+
+  it('each item that works all fight flashes once over its carrier at the quest\'s first fight, never at a later one', () => {
+    let flashed = 0;
+    for (const seed of SEEDS) {
+      const ps = packed(seed, 2, ['whetstone', 'jack']), run = ps[0]!.before.quest.run!;
+      const fights = ps.filter(p => kindOf(p) === 'fight');
+      const start = fights[0]!.events.find((e): e is Extract<GameEvent, { t: 'fightStart' }> => e.t === 'fightStart')!;
+      const first = itemSteps(fights[0]!.items);
+      for (const [i, name] of [[0, 'Whetstone'], [1, 'Padded jack']] as const) {
+        if (start.units.some(x => x.id === run.squad[i] && x.hp > 0)) { expect(first.find(x => x.name === name)).toMatchObject({ actor: run.squad[i] }); flashed++; }
+      }
+      expect(looks(fights[0]!.items).filter(x => x.look === 'buff').length).toBe(first.length);
+      for (const p of fights.slice(1)) expect(itemSteps(p.items)).toEqual([]);
+      const u = uis(fights[0]!.items); // the fight opens before the flash
+      expect(u.findIndex(x => x.t === 'fight' && x.on)).toBeLessThan(u.findIndex(x => x.t === 'item'));
+    }
+    expect(flashed).toBeGreaterThan(0);
+  });
+
+  it('the Map shows on the check panel (its level counted) and pops when it adds its level', () => {
+    let maps = 0;
+    for (const seed of SEEDS) for (const p of packed(seed, 2, ['map', 'map', 'map'])) {
+      const ev = p.events.find((e): e is Extract<GameEvent, { t: 'check' }> => e.t === 'check');
+      if (!ev || kindOf(p) !== 'check') continue;
+      expect(ev.item).toBe('map');
+      const view = uis(p.items).find((x): x is Extract<UiStep, { t: 'check' }> => x.t === 'check' && !!x.view)!.view!;
+      expect(view.map).toMatchObject({ name: 'Map', icon: '🗺️', pct: 10 });
+      expect(itemSteps(p.items).find(x => x.name === 'Map')).toMatchObject({ actor: ev.unit, note: '+10% level' });
+      maps++;
+    }
+    expect(maps).toBeGreaterThan(0);
+  });
+
+  it('a bomb\'s opening throw and a ward scroll\'s first cut hit are named as the item on the stage', () => {
+    let bombs = 0, wards = 0;
+    for (const seed of SEEDS) {
+      for (const p of packed(seed, 2, ['bomb-physical'], { mods: ['Iron-skinned'] })) {
+        const opens = p.events.filter(e => e.t === 'act' && e.kind === 'item' && !e.hits.length);
+        expect(itemSteps(p.items).filter(x => x.name === 'Shrapnel Bomb').length).toBe(opens.length);
+        if (opens.length) { bombs++; expect(looks(p.items).some(x => x.look === 'bomb')).toBe(true); expect(uis(p.items).some(x => x.t === 'sound' && x.name === 'bomb')).toBe(true); }
+      }
+      for (const p of packed(seed, 2, ['ward-fire'], { mods: ['Fire-touched'] })) {
+        const steps = itemSteps(p.items).filter(x => x.name === 'Fire ward scroll');
+        if (!p.events.some(e => e.t === 'fightStart')) { expect(steps).toEqual([]); continue; }
+        expect(steps.length).toBeGreaterThan(0);
+        expect(steps.length).toBeLessThanOrEqual(2); // the first fight's flash, then one cut hit a fight
+        wards++;
+      }
+    }
+    expect(bombs).toBeGreaterThan(0); expect(wards).toBeGreaterThan(0);
+  });
+
+  it('the text UI prints a line for each item moment too (text-UI parity)', () => {
+    const lines: string[] = [];
+    for (const seed of SEEDS) for (const p of packed(seed, 2, ['bandages', 'draught', 'salts'], { hp: [null, 12, 1] })) for (const e of p.events) lines.push(...itemLines(e));
+    expect(lines.some(l => l.includes('🩹 Bandages') && /\+\d+ HP more/.test(l))).toBe(true);
+    expect(lines.some(l => l.includes('🧪 Healing draught'))).toBe(true);
+    expect(lines.some(l => l.includes('🧂 Smelling salts') && l.includes('stands back up'))).toBe(true);
+    const passive: string[] = [];
+    for (const p of packed(3, 2, ['whetstone'])) for (const e of p.events) passive.push(...itemLines(e));
+    expect(passive.some(l => l.includes('🪨 Whetstone') && l.includes('+10% damage'))).toBe(true);
+  });
+
+  it('a run with nothing packed shows no item', () => {
+    for (const [seed, card] of RUNS.slice(0, 3)) for (const p of playAll(startOn(seed, card))) { expect(itemSteps(p.items)).toEqual([]); expect(looks(p.items)).toEqual([]); }
   });
 });

@@ -114,6 +114,32 @@ export class FX {
       for (let i = 0; i < n(16); i++) { const a = rnd(0, 6.283), v = rnd(40, 200) * sc; this.p({ kind: 'dot', x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 30, drag: 2.2, g: -20, life: rnd(0.7, 1.3), color: c, size: rnd(1.5, 2.6) }); }
     }
   }
+  /**
+   * D-1119: a battle item taking effect on its carrier (chest at x, y; the ground at gy; fh the figure's height): heal, green motes rising
+   * with a soft glow; rise, a gold ring at the feet and a column of motes (stands back up); buff, a gold flash and ring; ward, a pale blue
+   * shell ring; bomb, a spark puff in the element's colour.
+   */
+  boon(look: 'heal' | 'rise' | 'buff' | 'ward' | 'bomb', x: number, y: number, gy: number, fh: number, el: Element = 'Physical'): void {
+    const n = (k: number): number => this.n(k, 1);
+    if (look === 'heal') {
+      this.glow(x, y, fh * 0.45, COL.heal, 0.9, 0.7);
+      for (let i = 0; i < n(22); i++) this.p({ kind: 'dot', x: x + rnd(-0.22, 0.22) * fh, y: y + rnd(-0.1, 0.35) * fh, vx: rnd(-12, 12), vy: rnd(-120, -50), drag: 0.6, life: rnd(0.8, 1.4), color: i % 3 ? COL.heal : '#d8ffe0', size: rnd(2.5, 4.5) });
+      this.ring(x, gy, 6, fh * 0.32, 0.6, COL.heal, 3, 0.3);
+    } else if (look === 'rise') {
+      this.ring(x, gy, 6, fh * 0.45, 0.7, COL.buff, 4, 0.3); this.ring(x, gy, 4, fh * 0.3, 0.5, '#ffffff', 2, 0.3);
+      this.glow(x, y, fh * 0.55, COL.buff, 1, 0.8);
+      for (let i = 0; i < n(26); i++) this.p({ kind: 'dot', x: x + rnd(-0.18, 0.18) * fh, y: gy - rnd(0, 0.1) * fh, vx: rnd(-10, 10), vy: rnd(-320, -140), drag: 1.2, life: rnd(0.7, 1.2), color: i % 2 ? COL.buff : '#fff3c0', size: rnd(2.5, 4.5) });
+    } else if (look === 'buff') {
+      this.glow(x, y, fh * 0.5, COL.buff, 0.7, 0.8); this.ring(x, y, 8, fh * 0.42, 0.45, COL.buff, 3);
+      for (let i = 0; i < n(14); i++) { const a = rnd(0, 6.283), v = rnd(60, 180); this.p({ kind: 'dot', x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 40, drag: 2, life: rnd(0.5, 0.9), color: COL.buff, size: rnd(2, 3.5) }); }
+    } else if (look === 'ward') {
+      this.ring(x, y, fh * 0.15, fh * 0.5, 0.6, COL.shield, 4); this.glow(x, y, fh * 0.5, COL.shield, 0.6, 0.6);
+    } else {
+      const c = EL[el];
+      this.glow(x, y, fh * 0.35, c, 0.4, 0.9); this.ring(x, y, 6, fh * 0.3, 0.3, RIM[el], 3);
+      for (let i = 0; i < n(14); i++) { const a = rnd(Math.PI, 2 * Math.PI), v = rnd(150, 380); this.p({ kind: 'spark', x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, g: 500, drag: 1, life: rnd(0.25, 0.45), color: i % 2 ? c : '#ffd27a', size: 2 }); }
+    }
+  }
   // the element's linger: a decal, rime, a crackle, a wisp, settling motes
   linger(el: Element, x: number, y: number, gy: number, u: { rime: number } | null, sc = 1): void {
     if (el === 'Fire') { this.decal(x, gy, 34 * sc, '#1a0d06', 0.55); for (let i = 0; i < 4; i++) this.p({ kind: 'smoke', add: false, x: x + rnd(-12, 12), y, vx: rnd(-8, 8), vy: rnd(-40, -25), life: rnd(1.2, 1.8), color: '#6a6460', size: rnd(8, 12), a: 0.25, grow: 1.5 }); }

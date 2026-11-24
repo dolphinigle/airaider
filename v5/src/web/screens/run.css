@@ -29,6 +29,10 @@
   width: 230px; padding: 6px 8px; border-radius: var(--r); background: rgba(42,34,26,.85); border: 1px solid #5b4a33; }
 .qp-merc:focus-visible { outline: 2px solid var(--focus); }
 .qp-merc .face { grid-row: 1 / 4; width: 56px; height: 56px; border-radius: 8px; }
+/* D-1119: the merc's packed battle item, its icon and name in words under the card's rows (dimmed once a once-a-quest item is used) */
+.qp-mitem { grid-column: 1 / 3; display: flex; align-items: center; gap: 5px; font: 600 var(--t-xs)/1.1 var(--body); color: #ffe8a3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.qp-mitem span { font-size: 15px; }
+.qp-mitem.used { color: var(--dark-muted); text-decoration: line-through; }
 .qp-merc.down { filter: grayscale(.8) brightness(.7); }
 .qp-mname { font: 700 var(--t-sm)/1.1 var(--display); display: flex; gap: 6px; align-items: center; }
 .qp-inj { font: 600 var(--t-xs)/1 var(--body); color: var(--hp-foe-l); }
@@ -105,6 +109,14 @@
 .qp-pop { position: fixed; transform: translate(-50%, 0); font: 800 20px/1 var(--display); color: #fff; text-shadow: 0 0 3px #000, 0 2px 3px #000; white-space: nowrap; }
 .qp-pop.heal { color: var(--hp-l); } .qp-pop.bad { color: var(--hp-foe-l); font-size: 17px; } .qp-pop.ward { color: #9fd0ff; }
 .qp-pop.word { font: 800 15px/1 var(--mono); letter-spacing: .06em; color: #ffe8a3; background: rgba(10,12,18,.82); border: 1px solid #ffe8a3; border-radius: var(--r-pill); padding: 3px 9px; }
+/* D-1119: a battle item taking effect: icon and name over the carrier, bigger than a number */
+.qp-ipop { position: fixed; display: flex; align-items: center; gap: 8px; padding: 6px 14px 6px 8px; border-radius: var(--r-pill); white-space: nowrap;
+  background: rgba(14,20,14,.88); border: 2px solid #ffe08a; box-shadow: 0 0 18px rgba(255,224,138,.55), 0 3px 8px rgba(0,0,0,.6); color: #fff; }
+.qp-ipop .qp-iic { font: 34px/1 var(--body); filter: drop-shadow(0 0 6px rgba(255,236,170,.8)); }
+.qp-ipop .qp-itx { display: grid; line-height: 1.05; }
+.qp-ipop b { font: 800 20px/1.05 var(--display); color: #ffe8a3; text-shadow: 0 1px 2px #000; }
+.qp-ipop small { font: 700 15px/1.1 var(--body); color: #c9f5d0; }
+.qp-cmap { display: inline-flex; align-items: center; gap: 5px; font-weight: 700; color: #ffe8a3; }
 .qp-fly { position: fixed; display: grid; place-items: center; font: 28px/1 var(--body); }
 .qp-fly.kill { font-size: 26px; filter: drop-shadow(0 0 6px #f07a6a); }
 .qp-lootshow { position: fixed; transform: translateX(-50%); display: flex; gap: 18px; }

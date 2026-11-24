@@ -5,7 +5,7 @@
 // cover cannot be picked. Pure reads plus the packItem command; the fight effects are fight/sim.ts and quest/run.ts.
 
 import { P } from '../params';
-import { BATTLE_ITEM, BATTLE_ITEMS, ELITE_TEXT, MOD_ANSWERS, type BattleItemDef } from '../data';
+import { BATTLE_ITEM, BATTLE_ITEMS, ELITE_TEXT, MOD_ANSWERS, itemGlyph, type BattleItemDef } from '../data';
 import type { Choice, GameEvent, GameState, Merc, Quest } from '../types';
 import { err, findMerc } from '../util';
 import { attackOf } from '../roster';
@@ -171,4 +171,24 @@ export function trimPack(s: GameState): void {
 /** For the text UI and bench lines: "Kael: Fire Bomb (11 bombs)". */
 export function packLines(s: GameState, q: Quest, items: Record<string, string> | undefined): string[] {
   return Object.entries(items ?? {}).map(([u, i]) => `${findMerc(s, u)?.name ?? u}: ${BATTLE_ITEM[i]?.name ?? i} (${packText(itemCost(s, q, BATTLE_ITEM[i]!))})`);
+}
+
+/**
+ * D-1119: a battle item taking effect, in words, for both UIs (the quest player's log and item pop, the text UI's line): its glyph and
+ * name, and what it did now. Display only. Read off a heal event's `cause` (draught, salts, the Bandages' `boost` on a patch-up), a
+ * check event's `item` (the Map), a fight start's `passive` items, a bomb's opening throw.
+ */
+export const itemTag = (id: string): string => `${itemGlyph(id)} ${BATTLE_ITEM[id]?.name ?? id}`;
+export function itemMoment(id: string, who = '', o: { amount?: number; boost?: number } = {}): string {
+  const d = BATTLE_ITEM[id];
+  if (!d) return '';
+  const w = who ? `${who} ` : '';
+  switch (d.effect) {
+    case 'bandages': return `${itemTag(id)}: ${w}+${o.boost ?? 0} HP more on the patch-up`;
+    case 'draught': return `${itemTag(id)}: ${w}+${o.amount ?? 0} HP`;
+    case 'salts': return `${itemTag(id)}: ${w}stands back up, no injury`;
+    case 'map': return `${itemTag(id)}: ${who ? `${who}'s level` : 'level'} +${Math.round(P.items.map * 100)}% on this check`;
+    case 'bomb': return `${itemTag(id)}: ${w}throws it, every foe's skin breaks`;
+    default: return `${itemTag(id)}${who ? ` (${who})` : ''}: ${d.text}`;
+  }
 }

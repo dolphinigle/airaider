@@ -130,7 +130,9 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
     for (const m of living(s, run)) {
       const it = run.items?.[m.id], mx = questMaxHp(m, it), was = run.hp[m.id] ?? 1, hp = Math.min(mx, was + Math.round(healShare(it, q.nodes.filter(x => x.kind === 'fight').length, q.nodes.slice(idx + 1).some(x => x.kind === 'fight')) * mx)); // D-0983, R93: the Bandages, the Padded jack
       run.hp[m.id] = hp;
-      if (hp > was) { ev.push({ t: 'heal', at: end, unit: m.id, amount: hp - was, hp, text: `${m.name} patches up: +${hp - was} HP (${hp}/${mx}).` }); healed.push(`${m.name} +${hp - was} HP`); }
+      // D-1119, display only: the Bandages' part of it (the heal without them, the same cap)
+      const plain = Math.min(mx, was + Math.round(healShare(undefined, 0, false) * mx)), boost = it && BATTLE_ITEM[it]?.effect === 'bandages' ? hp - Math.max(was, plain) : 0;
+      if (hp > was) { ev.push({ t: 'heal', at: end, unit: m.id, amount: hp - was, hp, text: `${m.name} patches up: +${hp - was} HP (${hp}/${mx}).`, ...(boost > 0 ? { cause: it!, boost } : {}) }); healed.push(`${m.name} +${hp - was} HP`); }
     }
     run.fightsWon++;
     run.banked.gold += node.gold; // quests.md Open details: the fight's share of the gold, banked as it is won (D-1103 point 154: gold only)
@@ -256,7 +258,7 @@ function playCheck(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   (run.facts ??= []).push({ index: idx, kind: 'check', ...(node.prize ? { prize: true } : {}), ...(hz ? { hazard: hz.kind } : {}), ...(injury ? { injury } : {}), skill: node.skill, actor: m.id, passed, ends: run.result === 'failed', ...(map.length ? { items: map } : {}) }); // D-0599
   const text = `${room ? `${room}, ` : ''}${node.place}${hz ? ` (${HAZARD_WORD[hz.kind]})` : ''}: ${m.name} ${passed ? 'passes' : 'fails'} the ${node.skill} check (${Math.round(p * 100)}%): ${what}.`;
   run.log.push(text);
-  ev.push({ t: 'check', skill: node.skill, unit: m.id, chance: p, passed, text });
+  ev.push({ t: 'check', skill: node.skill, unit: m.id, chance: p, passed, text, ...(map.length ? { item: map[0]!.item } : {}) });
   speakAfter(s, run, idx, ev);
   if (node.prize && passed) { if (node.prize.kind === 'gold') run.banked.gold += node.prize.amount; else bankDrop(s, run, node.prize.drop, ev); }
 }

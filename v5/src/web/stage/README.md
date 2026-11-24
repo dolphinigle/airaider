@@ -55,6 +55,7 @@ await stage.play(beats);    // resolves when the last beat has played (or Skip)
 | `{ t: 'check', actor, pass, impact?, word? }` | the checker walks up and works the curio (impact `wood` `rock` `anvil` `steam` `paper` `none`); pass: the curio opens; fail: it shakes, and `word` floats |
 | `{ t: 'attack', actor, hits: [{ target, dmg?, hp?, kill?, outcome? }], el?, kind?, weight?, outcome?, tier?, applies?, form?, effect?, ability?, key? }` | one fight action (`key`: handed back on its hit and kill cues). `el` takes the engine's damage types (Lightning is Storm, Chaos is Dark). `kind: 'cast'` uses the cast frames. Several hits make an area move. `outcome`: `normal` `crit` `weak` `resist` `immune` `blocked` `ethereal` `miss`. `applies`: `dot` `stun` `weaken` `mark`. `tier` (`small` `medium` `big`) defaults from the outcome, and `big` when anything dies |
 | `{ t: 'status', actor, set: Partial<Status>, hp?, dead? }` | set states: `dot` `stun` `weak` `mark` `glow` (item glow by element) `look` `aura` (`elite` `boss` `str`) `ring`; HP; downed (`dead: false` stands it again) |
+| `{ t: 'item', actor, look, el? }` | a battle item takes effect on its carrier (D-1119): `heal` green motes rising, `rise` a gold ring at the feet and a column of motes (stands back up), `buff` a gold flash, `ward` a pale blue shell ring, `bomb` sparks in `el`'s colour; instant |
 | `{ t: 'say', actor, text, ms?, wait? }` | a speech bubble (only mercs speak, 3-8 words) |
 | `{ t: 'hour', hour, ms? }` | the light shifts gently |
 | `{ t: 'weather', weather }` | change the weather |

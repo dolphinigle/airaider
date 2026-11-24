@@ -7,9 +7,10 @@
 //   - a check: the curio with its gold aura, the check panel (face, skill, level against the quest's, the odds, the stake before the roll),
 //     the work beat, the outcome on the prop (point 14), the prize popping from the curio into the bag or struck out (E-0394);
 //   - the treasure: the fallen fade, the hoard comes forward and opens (point 178), its loot into the bag.
+//   - battle items (D-1119): each one's moment on its carrier as it acts: the stage's look, its icon and name popped big, its sound, a log line.
 import type { Drop, FightHit, Foe, GameEvent, GameState, Merc, Quest, QuestNode } from '../../engine/types';
-import { ENEMY_TYPES, ELITE_TEXT, type Location } from '../../engine/data';
-import { P, artKey, attackOf, dropWords, effLevel, hazardOf, hazardText, itemLabel, modChips, questLocation, questMaxHp, ruleOf } from '../../engine/index';
+import { BATTLE_ITEM, BATTLE_ITEMS, ENEMY_TYPES, ELITE_TEXT, itemGlyph, typeLabel, type BattleItemDef, type Location } from '../../engine/data';
+import { P, artKey, attackOf, dropWords, effLevel, hazardOf, hazardText, itemLabel, itemMoment, modChips, questLocation, questMaxHp, ruleOf } from '../../engine/index';
 import { abilityOf } from '../../engine/fight';
 import { RARITY_COLOR, wordOf } from '../../engine/loot/table';
 import { foeArchSheet, mercSheet } from '../stage/assets';
@@ -25,6 +26,8 @@ export interface LootPiece { label: string; icon: string; rc: string; tier: numb
 export interface CheckView {
   unit: string; name: string; skill: string; level: number; vs: number; chance: number; pass: boolean;
   place: string; stake: string; prize: LootPiece | null; hazard: string | null; land: number;
+  /** D-1119: the Map the checker carries (its level above already counts it): its glyph, name and the level it adds. */
+  map?: { icon: string; name: string; pct: number };
 }
 /** The boss's full-screen intro (point 184): its picture (its archetype's normal sheet's idle frame until boss splash art lands, point 307), name, ability and every mod with its effect. */
 export interface BossView { id: string; name: string; type: string; img: string; ability: string; rule: string; mods: { name: string; text: string }[] }
@@ -41,6 +44,7 @@ export type UiStep =
   | { t: 'loot'; from: LootFrom; pieces: LootPiece[] }               // pops from its source, flies into the bag (point 177)
   | { t: 'lose'; piece: LootPiece }                                  // a lost prize, struck out in the bag and on the path (E-0394)
   | { t: 'pop'; actor: string; text: string; tone: 'heal' | 'bad' | 'ward' | 'word' } // a number or a word over a unit
+  | { t: 'item'; actor: string; icon: string; name: string; note: string } // D-1119: a battle item takes effect: its icon, name and what it did, big over its carrier
   | { t: 'cutin'; actor: string; move: string; el: string }          // a big moment's fast cut-in (point 183)
   | { t: 'sound'; name: SoundName; volume?: number }
   | { t: 'fight'; on: boolean }                                      // a fight opens or closes
@@ -181,6 +185,27 @@ function squadSpecs(s: GameState, ids: string[]): ActorSpec[] {
 /** Foe slots, squeezed so a long line stays inside the stage (the stage's slots run 0.13 of the width apart from 0.62). */
 export const foeSlot = (j: number, n: number): number => (n <= 3 ? j : (j * 2.3) / (n - 1));
 
+// ------------------------------------------------------------------ battle items (D-1119)
+
+/** How an item's moment looks on the stage and sounds: a heal sparkle, a rise, a buff flash, a ward ring, a bomb's sparks. */
+export type ItemLook = 'heal' | 'rise' | 'buff' | 'ward' | 'bomb';
+const ITEM_SOUND: Record<ItemLook, SoundName> = { heal: 'heal', rise: 'buff', buff: 'buff', ward: 'ward', bomb: 'bomb' };
+const pc = (x: number): number => Math.round(x * 100);
+/** A passive item's few words on its pop (what it does all fight), from its rule's numbers (P.items). */
+export function passiveNote(d: BattleItemDef): string {
+  const I = P.items;
+  switch (d.effect) {
+    case 'whetstone': return `+${pc(I.whetstone)}% damage`;
+    case 'jack': return `+${pc(I.jack)}% max HP`;
+    case 'counter': return `no ${d.mod}, +${pc(I.t3Gain)}% damage`;
+    case 'ward': return `−${pc(1 - I.ward)}% ${typeLabel(d.type!)} damage`;
+    case 'soften': return `${d.elite} softened, +${pc(I.t4Gain)}% damage`;
+    default: return d.name;
+  }
+}
+/** A ward scroll's hit tag on a merc (sim.ts hurtMerc: the touched element's factor, "Fire ×0.8"). */
+const wardTag = (d: BattleItemDef): string => `${typeLabel(d.type!)} ×`;
+
 // ------------------------------------------------------------------ one node
 
 export interface NodeCtx {
@@ -200,6 +225,18 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
   const squadIds = new Set(run.squad), isMerc = (id: string): boolean => squadIds.has(id);
   if (!node) { for (const e of events) if ('text' in e) log(e.text); return { items, words }; }
   U({ t: 'at', node: idx });
+  // D-1119: a battle item taking effect shows on its carrier: the stage's look, its icon and name popped big, its sound, a log line
+  const pack = run.items ?? {}, nameOf = (id: string): string => mercOf(before, id)?.name ?? id;
+  const showItem = (actor: string, id: string, look: ItemLook, note: string, line: string, el?: string): void => {
+    const d = BATTLE_ITEM[id]; if (!d) return;
+    S({ t: 'item', actor, look, ...(el ? { el } : {}) });
+    log(line, 'good');
+    U({ t: 'sound', name: ITEM_SOUND[look] });
+    U({ t: 'item', actor, icon: itemGlyph(id), name: d.name, note });
+  };
+  const firstFight = node.kind === 'fight' && !(run.facts ?? []).some(f => f.kind === 'fight');
+  const ward = Object.values(pack).map(i => BATTLE_ITEM[i]).find((d): d is BattleItemDef => d?.effect === 'ward' && q.mods.includes(d.mod!));
+  let wardShown = false;
 
   // ---- the setting: the room, the squad, the curio or the foes
   const room = nodeRoom(q, idx);
@@ -280,9 +317,23 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
         if (!gated) { U({ t: 'gate', label: node.kind === 'fight' && node.boss ? 'Face the boss ▸' : 'Fight ▸' }); gated = true; }
         U({ t: 'fight', on: true });
         log(e.text);
+        // D-1119: at the quest's first fight each item that works all fight on its own flashes once over its carrier
+        if (firstFight) for (const u of e.units) {
+          const d = u.passive ? BATTLE_ITEM[u.passive] : undefined;
+          if (!d || u.hp <= 0) continue;
+          showItem(u.id, d.id, d.effect === 'ward' ? 'ward' : 'buff', passiveNote(d), itemMoment(d.id, u.name));
+          S({ t: 'wait', ms: 450 });
+        }
         break;
       }
       case 'act': {
+        // D-1119: a bomb's opening throw (no hits: every skin breaks) is the item's moment on its carrier, downed or not
+        if (e.kind === 'item' && !e.hits.length) {
+          const d = BATTLE_ITEM[pack[e.unit] ?? '']?.effect === 'bomb' ? BATTLE_ITEM[pack[e.unit]!]! : BATTLE_ITEMS.find(x => x.name === e.move);
+          if (d) showItem(e.unit, d.id, 'bomb', 'every skin breaks', itemMoment(d.id, nameOf(e.unit)), e.type ?? undefined);
+          log(e.text);
+          break;
+        }
         if (fight.dead.has(e.unit)) break;
         const counter = e.kind === 'counter', merc = e.side === 'merc';
         const hits = e.hits.filter(h => h.to !== e.unit && !h.tags.includes('thorns') && !fight.dead.has(h.to));
@@ -311,6 +362,11 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
           }
           for (const h of hits) if (h.down) { fight.dead.add(h.to); if (isMerc(h.to)) memo.down.add(h.to); else fallen.push(h.to); }
         }
+        // D-1119: the ward scroll's answer, named on the first foe hit it cuts in each fight
+        if (ward && !merc && !wardShown) {
+          const h = hits.find(x => isMerc(x.to) && x.tags.some(t => t.startsWith(wardTag(ward))));
+          if (h) { wardShown = true; const by = Object.keys(pack).find(u => pack[u] === ward.id); showItem(h.to, ward.id, 'ward', passiveNote(ward), itemMoment(ward.id, by ? nameOf(by) : '')); }
+        }
         for (const h of thorns) { if (shown(h.amount)) { S({ t: 'status', actor: e.unit, set: {}, hp: round(h.hp) }); U({ t: 'pop', actor: e.unit, text: `−${shown(h.amount)} Thorns`, tone: 'bad' }); } }
         for (const x of e.help) {
           if (x.kind === 'heal') { S({ t: 'status', actor: x.to, set: {}, hp: round(x.hp) }); if (shown(x.amount)) U({ t: 'pop', actor: x.to, text: `+${shown(x.amount)}`, tone: 'heal' }); }
@@ -324,8 +380,13 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
       case 'heal': {
         if (fight.dead.has(e.unit) && e.hp > 0) { fight.dead.delete(e.unit); memo.down.delete(e.unit); S({ t: 'status', actor: e.unit, set: {}, hp: round(e.hp), dead: false }); }
         else S({ t: 'status', actor: e.unit, set: {}, hp: round(e.hp) });
-        if (shown(e.amount)) U({ t: 'pop', actor: e.unit, text: `+${shown(e.amount)}`, tone: 'heal' });
+        const by = e.cause ? BATTLE_ITEM[e.cause] : undefined, boost = by?.effect === 'bandages' ? e.boost ?? 0 : 0;
+        // D-1119: the item's own pop carries a draught's heal; a patch-up shows its plain part and the Bandages' part apart
+        if (by?.effect !== 'draught' && by?.effect !== 'salts' && shown(e.amount - boost)) U({ t: 'pop', actor: e.unit, text: `+${shown(e.amount - boost)}`, tone: 'heal' });
         log(e.text, 'good');
+        if (by?.effect === 'draught') showItem(e.unit, by.id, 'heal', `+${round(e.amount)} HP`, itemMoment(by.id, nameOf(e.unit), { amount: round(e.amount) }));
+        else if (by?.effect === 'salts') showItem(e.unit, by.id, 'rise', 'back up, no injury', itemMoment(by.id, nameOf(e.unit)));
+        else if (by && boost > 0) showItem(e.unit, by.id, 'heal', `+${boost} HP`, itemMoment(by.id, nameOf(e.unit), { boost }));
         break;
       }
       case 'hurt': S({ t: 'status', actor: e.unit, set: {}, hp: round(e.hp) }); if (shown(e.amount)) U({ t: 'pop', actor: e.unit, text: `−${shown(e.amount)}`, tone: 'bad' }); log(e.text); break;
@@ -355,13 +416,16 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
         const m = mercOf(before, e.unit), hz = node.prize ? null : hazardOf(node);
         const prize = node.prize ? (node.prize.kind === 'gold' ? goldPiece(node.prize.amount) : pieceOf(node.prize.drop)) : null;
         const f = (hash(`${q.id}:${idx}:needle`) % 1000) / 1000, a = 0.12 + 0.76 * f;
+        const map = e.item && BATTLE_ITEM[e.item]?.effect === 'map' ? BATTLE_ITEM[e.item]! : undefined, mapK = map ? 1 + P.items.map : 1;
         const view: CheckView = {
-          unit: e.unit, name: m?.name ?? e.unit, skill: e.skill, level: m ? Math.round(effLevel(m, node.skill) * 10) / 10 : 0, vs: q.level, chance: e.chance, pass: e.passed,
+          unit: e.unit, name: m?.name ?? e.unit, skill: e.skill, level: m ? Math.round(effLevel(m, node.skill) * mapK * 10) / 10 : 0, vs: q.level, chance: e.chance, pass: e.passed,
           place: node.place, stake: prize ? `${prize.label} (a fail loses it)` : hazardText(node), prize, hazard: hz?.kind ?? null,
           land: e.passed ? e.chance * a : e.chance + (1 - e.chance) * a,
+          ...(map ? { map: { icon: itemGlyph(map.id), name: map.name, pct: pc(P.items.map) } } : {}),
         };
         const person = questLocation(q).curios.find(c => c.slug === nodeCurio(q, idx))?.form === 'person';
         U({ t: 'check', view });
+        if (map) showItem(e.unit, map.id, 'buff', `+${pc(P.items.map)}% level`, itemMoment(map.id, m?.name ?? e.unit)); // D-1119: the Map adds its level
         S({ t: 'wait', ms: 900 }); // the stake shows before the roll (point 13)
         S({ t: 'check', actor: e.unit, pass: e.passed, impact: impactOf(node.skill, person), ...(e.passed ? {} : { word: person ? 'not today' : 'it holds' }) });
         S({ t: 'wait', ms: 500 });

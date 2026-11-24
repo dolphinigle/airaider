@@ -3,6 +3,7 @@
 // and the CLI read the same table: the GUI draws each as an icon tile (the group's border shape, the name on hover), the CLI prints
 // the glyph beside the NAME and the strength word (text-UI parity: words in the text UI, icons in the GUI). Display only: no rule reads it.
 
+import { BATTLE_ITEM } from './battleItems';
 import { ATTRS, BATTLE_SKILLS, BODY_AXES, ELEMENTS, GENDERS, MARKS, MOODS, PERSONALITY_PAIRS, RACES, RELIC_TYPES, STYLES, WORK_SKILLS } from './content';
 
 /** The work skills (the common three first) and the relic Skill umbrellas Combat and Magic (a Material's Skill lean, D-0299). */
@@ -66,6 +67,16 @@ export const NEED_GLYPH: Record<string, string> = { Food: '🍲', Drink: '🍺',
 /** The resources (ui-language.md "Resource hues"), a building's work, housing's rooms and cells, and the Prestige ladder's prizes. */
 export const RESOURCE_GLYPH = { gold: '🪙', prestige: '◆', morale: '🙂', terror: '⛓', xp: '✦', work: '⚒️', room: '🛏️', cell: '⛓️', materials: '🧱' } as const;
 export const RUNG_GLYPH: Record<string, string> = { recruit: '🧑', captive: '⛓️', relic: '🏺', material: '💎', gold: '🪙', item: '🧪', box: '🎁' }; // D-0976: a consumable rung
+/**
+ * D-1119: a battle item's glyph (data/battleItems ids): the quest player's item pop and squad strip, the text UI's item lines. The T1 and
+ * T2 items and the T4 ones their own; a T3 family its good's (coatings poison, charms, ward scrolls magic scrolls, bombs).
+ */
+const ITEM_OWN: Record<string, string> = {
+  bandages: '🩹', whetstone: '🪨', jack: '🦺', map: '🗺️', draught: '🧪', salts: '🧂',
+  'turn-undead': '☀️', melting: '🔥', incense: '🕯️', smoke: '💨',
+};
+const ITEM_FAMILY: Record<string, string> = { poison: '☠️', charms: '🧿', 'magic scrolls': '📜', bombs: '💣' };
+export const itemGlyph = (id: string): string => ITEM_OWN[id] ?? ITEM_FAMILY[BATTLE_ITEM[id]?.goods[0] ?? ''] ?? '🎒';
 
 /** The icon tile's group (its border colour and shape in the GUI): skill (blue circle), battle (red circle), trait (rose rounded square), found quality (teal square), Material Type (brass dashed square), base star (gold double ring). */
 export type IconShape = 'skill' | 'battle' | 'trait' | 'quality' | 'type' | 'base' | 'who' | 'none';
