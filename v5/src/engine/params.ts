@@ -277,7 +277,8 @@ export const P = {
     buildTier: {
       Smithy: 3, Shrine: 3, Laboratory: 3, Forge: 2, // D-1099 point 19 (the designer): the Forge moves to tier 2, where the relic slots open
       // D-0992: the Laboratory comes at tier 3 (was 4); D-1009: the Shrine too (was 4), charms its base good
-      Warehouse: 2, // D-0968 (the artifact): the Warehouse builds with the tier-2 price; // D-0802, D-0803: the Forge builds with the tier-3 price (the balancer sets when it is first reached) // D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
+      // D-1103 point 311: the Warehouse is tier 1 (was 2, D-0968), so the items a quest brings home can be used from the start
+      // D-0802, D-0803: the Forge builds with the tier-3 price (the balancer sets when it is first reached) // D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
       Prison: 2, 'Captive Yard': 2, 'Captive Market': 2, // D-1068: the Captive Market builds at the tier-2 price
       'Torture Chamber': 2, 'Thrall Mess': 2, 'Discipline Yard': 2, 'Training Ground': 2, 'Training Pit': 2, Colosseum: 2, // D-0409: builds with goods and gold only (the research holds the Prestige)
       // D-0644: the Contracts Office builds at tier 1 (was 2: 3 wood + 120 g; now 2 wood + 25 g): it opens small and its tier steps carry the cost

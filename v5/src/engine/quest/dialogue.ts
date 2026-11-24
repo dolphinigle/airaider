@@ -5,6 +5,7 @@ import { findMerc, hash, hashPick, voiceExamples } from '../util';
 import { BATTLE_ITEM, type SkillName } from '../data';
 import { answers } from './items';
 import { bestSkill } from '../roster';
+import { injuryWords } from './foresee';
 
 /** The nodes that may speak: the line before its treasure node (D-1103 point 153: the treasure has no roll and no bubble). */
 export const speakingLength = (q: { nodes: readonly { kind: string }[] }): number => q.nodes.filter(n => n.kind !== 'treasure').length;
@@ -151,7 +152,7 @@ export function endTalk(s: GameState, run: Run): Record<string, EndTalk> {
   const top = most(fights.flatMap(n => (n.top ? [n.top.unit] : []))), tank = most(fights.flatMap(n => (n.tank ? [n.tank] : [])));
   const close = fights.flatMap(n => (n.close ? [n.close.unit] : []))[0] ?? '';
   const hurt = [...new Set(downs.map(d => d.unit))];
-  const injury = (u: string): string => downs.filter(d => d.unit === u).map(d => d.injury.toLowerCase()).find(Boolean) ?? 'a wound';
+  const injury = (u: string): string => downs.filter(d => d.unit === u).map(d => injuryWords(d.injury)).find(Boolean) ?? 'a wound'; // no star: the model never sees a number
   const checks = nodes.filter(n => n.kind === 'check' && n.actor), gold = f?.gold ?? (run.banked.gold > 0 ? 'part' : 'none'), finds = f?.finds ?? [];
   const item = (u: string): { name: string; good: boolean } | null => {
     const id = run.items?.[u], d = id ? BATTLE_ITEM[id] : undefined;

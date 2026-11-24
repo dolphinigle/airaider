@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { hardGame } from './unlock-helpers';
 import { aiRequests, newGame, rewardComment, step, type GameEvent, type GameState, type NodeFacts, type RunReq } from '../src/engine';
 import { advanceRun } from '../src/engine/quest';
-import { factWords, foresee, foreseeCopy } from '../src/engine/quest/foresee';
+import { factWords, foresee, foreseeCopy, injuryWords } from '../src/engine/quest/foresee';
 import { callName, endTalk, speaksAfter, stockAfter, stockIntro } from '../src/engine/quest/dialogue';
 import { applyAiText } from '../src/engine/text';
 import { promptFor } from '../src/ai';
@@ -190,7 +190,7 @@ describe('D-0599 the two run calls', () => {
     expect(JSON.stringify(pb.schema)).not.toMatch(/"(win|pass|fail|after|end|retreat|reward)"/);
     const downed = run.foreseen!.nodes.flatMap(n => n.down ?? [])[0]!;
     const name = callName(s, run.squad, downed.unit);
-    expect(pa.user).toContain(`${name} went down (injury: ${downed.injury.toLowerCase()})`);
+    expect(pa.user).toContain(`${name} went down (injury: ${injuryWords(downed.injury)})`);
     expect(pa.user).toMatch(/^End: /m);
     expect(JSON.stringify(pa.schema)).not.toMatch(/"(before|win|pass|fail)"/);
     for (const i of after.speaking) expect(pa.user).toContain(`n${i + 1} (`);

@@ -78,7 +78,7 @@ export function factWords(s: GameState, f: NodeFacts, boss: string): string {
 }
 
 /** An injury's name for the model, without its star ("Bruised ribs 1★" is "bruised ribs"): the model never sees a number (ui-ai.md). */
-const injuryWords = (x: string): string => x.replace(/\s*\d*½?★/g, '').trim().toLowerCase();
+export const injuryWords = (x: string): string => x.replace(/\s*\d*½?★/g, '').trim().toLowerCase();
 
 /** The end in words: how the run ended, who died and who came home hurt, the gold and the finds. */
 export function endWords(s: GameState, run: Run): string {
