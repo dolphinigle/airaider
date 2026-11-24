@@ -1,0 +1,682 @@
+[
+ {
+  "name": "Battlefield shade",
+  "rank": "normal",
+  "archetype": "Guardian",
+  "held": [
+   "pavise",
+   "arming sword"
+  ],
+  "poses": {
+   "idle": "hovering low, the legs fading below the knees, the pavise held upright before him on his left arm, the arming sword low at his side, a dead-eyed glare right",
+   "hurt": "rocked back hovering, the faded legs swept left, the pavise jolted aside, the arming sword held out wide, the arming coat torn open on the chest, grimacing",
+   "cry": "hovering low, the faded legs below the knees, the pavise braced before him, the arming sword raised in his right fist to head height, roaring",
+   "kneel": "sunk low to the ground, the faded legs folded under him, the pavise planted upright before him, the arming sword resting on its top edge, glaring right",
+   "windup": "hovering low, the faded legs below the knees, the pavise held before him, the arming sword drawn back level at his right hip, the point aimed right",
+   "attack": "surging a step to the right, the faded legs streaming behind, the pavise held to his chest, the arming sword thrust out past its edge at full reach",
+   "corpse": "sunk dead in a low crumpled heap on the ground, the faded legs curled under, the eyes blank, the arming sword fallen across the arrow-stuck pavise",
+   "castWindup": "hovering low, the faded legs drawn under him, the pavise set upright on the ground before him, the left hand on its top edge, the arming sword in his right",
+   "cast": "driving forward to the right, the faded legs swept back, the pavise shoved out at full reach on his left arm, his shoulder behind it, the arming sword low"
+  }
+ },
+ {
+  "name": "The Grey Castellan",
+  "rank": "boss",
+  "archetype": "Guardian",
+  "held": [
+   "portcullis",
+   "iron mace"
+  ],
+  "poses": {
+   "idle": "hovering low, the legs fading below the knees, the portcullis held upright before him on his chained left arm, the iron mace low in his right hand, glaring right",
+   "hurt": "rocked back hovering, the faded legs swept left, the portcullis jolted aside, the iron mace held out wide, the surcoat torn and the plate split open on his chest",
+   "cry": "hovering low, the faded legs below the knees, the portcullis braced before him, the iron mace raised in his right fist to head height, roaring",
+   "kneel": "sunk to the ground on his faded knees, the portcullis planted upright before him like a gate, the iron mace resting on his thigh, glaring right",
+   "windup": "hovering low, the faded legs below the knees, the portcullis held before him, the iron mace drawn back upright beside his right shoulder",
+   "attack": "surging to the right, the faded legs streaming behind, the portcullis held to his chest, the iron mace swung down over its top bar at full reach",
+   "corpse": "sunk dead in a heap on the ground, the faded legs curled under, the eyes blank, the portcullis fallen flat beside him, the iron mace dropped from his open hand",
+   "castWindup": "hovering low, the faded legs below the knees, the portcullis lifted upright a hand above the ground, the iron mace hanging from his wrist, about to drop it",
+   "cast": "hovering low, the portcullis slammed down into the ground before him at the right, his weight leaned on its bars, the iron mace raised beside it"
+  },
+  "splash": {
+   "expression": "an imperious, immovable glare down at the viewer from behind the portcullis bars, the jaw set",
+   "pose": "hovering low before the viewer, the portcullis set down before him like a closed gate, the iron mace resting on its top bar, his chest squared to the viewer, the legs fading into mist"
+  }
+ },
+ {
+  "name": "Gallows wraith",
+  "rank": "normal",
+  "archetype": "Heavyweight",
+  "held": [
+   "crossbeam"
+  ],
+  "poses": {
+   "idle": "hovering low on its long trailing tail, the gallows crossbeam held upright in both hands beside it, the noose hanging at its side, the shadowed face turned right",
+   "hurt": "jolted back hovering on its trailing tail, the crossbeam dropped low in one hand, the other arm raised, the shroud torn, the sack hood knocked loose",
+   "cry": "hovering low on its trailing tail, the crossbeam held upright in its right fist, the left fist raised to shoulder height, the shadowed head thrown back in a howl",
+   "kneel": "sagged low to the ground, the trailing tail coiled under it, leaning on the crossbeam planted upright beside it, the eyes still turned right",
+   "windup": "hovering low on its trailing tail, the crossbeam drawn back across its chest in both hands, the noose swinging beside its left shoulder, the body coiled",
+   "attack": "surging to the right on its trailing tail, the crossbeam brought down in both hands at full reach, the noose whipping at its end",
+   "corpse": "sunk dead to the ground in a limp heap of grey shroud, the trailing tail spread flat, the eyes blank, the crossbeam fallen across it, the noose slack",
+   "castWindup": "hovering low on its trailing tail, the crossbeam hauled upright before its chest in both hands, its end at head height, about to slam it down",
+   "cast": "plunged low on its trailing tail, the crossbeam slammed end-first into the ground at the right at arm's length, both hands on the crossbeam"
+  }
+ },
+ {
+  "name": "The Headless Knight",
+  "rank": "boss",
+  "archetype": "Heavyweight",
+  "held": [
+   "morningstar"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the morningstar held upright in its right hand beside it, the spiked ball at shoulder height, the empty gorget turned right, the shoulders squared",
+   "hurt": "rocked back on its left foot, the morningstar dropped low, the left gauntlet raised, the surcoat torn, a pauldron knocked loose, the shoulders hunched",
+   "cry": "feet planted wide, the morningstar raised upright in its right fist, the left fist pounding its breastplate, the empty gorget tipped back, the shoulders flung wide",
+   "kneel": "down on its left knee, the right foot planted, both hands on the morningstar planted upright before it, the empty gorget bowed toward the right",
+   "windup": "feet planted wide, the morningstar drawn back across its chest in both hands, the spiked ball beside its left pauldron, the shoulders coiled",
+   "attack": "a slow heavy stride to the right, the morningstar brought down in both hands at full reach, the spiked ball smashing at the end of the swing",
+   "corpse": "toppled dead in a heap of black plate, the empty gorget dark and lifeless, the cloak spread under it, the morningstar fallen from its open gauntlet",
+   "castWindup": "feet planted wide, the morningstar held upright before its chest in both hands, the spiked ball at gorget height, about to slam it down",
+   "cast": "crouched low with knees bent, the morningstar slammed into the ground to its right at arm's length, both gauntlets on the haft, the cloak flung forward"
+  },
+  "splash": {
+   "expression": "a silent, terrible menace in the squared shoulders, the empty gorget turned on the viewer",
+   "pose": "striding toward the viewer without hurry, the morningstar raised high in both hands for the one blow, the cloak and surcoat swept behind, the empty gorget leaning in"
+  }
+ },
+ {
+  "name": "Hooded flicker-shade",
+  "rank": "normal",
+  "archetype": "Rogue",
+  "held": [
+   "bodkin daggers"
+  ],
+  "poses": {
+   "idle": "hovering low on its long trailing point, both bodkin daggers held low and reversed, one in each hand, the hooded mask turned right",
+   "hurt": "flung back hovering on its trailing point, both bodkin daggers spread wide, the cloak torn, the hood knocked half back, the mask tipped up",
+   "cry": "hovering low on its trailing point, both bodkin daggers crossed before its mask at head height, the narrow eyes fixed right, a soundless hiss",
+   "kneel": "sunk low, hovering just over the ground, the trailing point curled under it, both bodkin daggers crossed before its chest, the hooded mask still turned right",
+   "windup": "hovering low on its trailing point, coiled small, both bodkin daggers drawn in close across its chest, the hood lowered",
+   "attack": "flickering across to the right, hovering on its trailing point, both bodkin daggers stabbing forward at full reach, one high, one low",
+   "corpse": "sunk dead to the ground in a small crumpled heap of grey cloak, the trailing point limp, the mask blank, both bodkin daggers fallen beside it",
+   "castWindup": "hovering low, its trailing point flicked up, both bodkin daggers held point-down at its hips, the body turned half away, the mask looking back",
+   "cast": "reappearing low at the right, hovering on its trailing point, the body twisted round, both bodkin daggers slashed out across to the right at full reach"
+  }
+ },
+ {
+  "name": "The Red-Ribbon Lady",
+  "rank": "boss",
+  "archetype": "Rogue",
+  "held": [
+   "pearl knives"
+  ],
+  "poses": {
+   "idle": "hovering low, the legs fading below the knees, both pearl knives held low, one in each hand, the points angled right, a cruel thin smile",
+   "hurt": "swept back hovering, both pearl knives flung wide, a sleeve torn, the pinned hair half fallen, the red ribbon tight at her throat, a hiss of anger",
+   "cry": "hovering low, the faded legs below the knees, both pearl knives raised to head height and crossed, a cruel laugh at the right",
+   "kneel": "sunk low to the ground on her faded knees, one hand at the red ribbon, the other holding the pearl knives across her lap, glaring right",
+   "windup": "hovering low, the faded legs swept back, both pearl knives drawn across her chest, crossed at the left shoulder, a cruel thin smile",
+   "attack": "a dancing glide to the right, the faded legs swept behind, both pearl knives slashing out at full reach in a cross cut",
+   "corpse": "sunk dead in a crumpled heap of grey silk, the head lolled limp to one side, the eyes blank, both pearl knives fallen beside her",
+   "castWindup": "hovering low, the faded legs below the knees, one of the pearl knives pinched by its blade beside her ear, the other held low, a cruel thin smile",
+   "cast": "a twisting turn to the right, hovering, the right arm flung out at full reach, one of the pearl knives just leaving her fingers"
+  },
+  "splash": {
+   "expression": "a cruel, thin smile at the viewer, the chin tipped down, the cold eyes fixed on the viewer",
+   "pose": "a dancer's twisting turn, gliding toward the viewer, the grey silk skirt swirling, both pearl knives held wide at arm's length, one fingertip at the red ribbon on her throat"
+  }
+ },
+ {
+  "name": "Drowned boarder",
+  "rank": "normal",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "cutlass"
+  ],
+  "poses": {
+   "idle": "hovering low, the legs fading below the knees, the cutlass held low in his right hand, the left hand open at his sash, a feral snarl right",
+   "hurt": "rocked back hovering, the cutlass swept out wide, the striped shirt torn off one shoulder, the wet hair flung across his face, snarling",
+   "cry": "hovering low, the faded legs below the knees, the cutlass raised in his right fist to head height, the left fist shaken, howling",
+   "kneel": "sunk low to the ground on his faded knees, leaning on the cutlass planted point-down beside him, the left hand on the ground, snarling right",
+   "windup": "hovering low, the faded legs below the knees, the cutlass drawn back upright beside his right shoulder, the left arm out toward the right",
+   "attack": "lurching to the right, the faded legs streaming behind, the cutlass hacked down in a wide diagonal at full reach, past the end of its swing",
+   "corpse": "sunk dead in a sodden heap on the ground, the faded legs curled under, the wet hair spread, the eyes blank, the cutlass fallen from his open hand",
+   "castWindup": "hovering low, the faded legs below the knees, the cutlass held level before his chest, drawn in close, the point aimed right, teeth bared",
+   "cast": "lunging to the right, the faded legs swept back, the cutlass thrust straight out at full reach in his right hand, point first"
+  }
+ },
+ {
+  "name": "The Dawn Duellist",
+  "rank": "boss",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "smallsword"
+  ],
+  "poses": {
+   "idle": "hovering low, the legs fading below the knees, sideways on, the smallsword held up in a salute before his face, the left hand behind his back, mocking",
+   "hurt": "rocked back hovering, the smallsword swept low, the duelling shirt torn open across the chest, the wound over his heart bare, sneering",
+   "cry": "hovering low, the faded legs below the knees, the smallsword raised in a salute to head height, the left hand on his hip, a cold mocking smirk",
+   "kneel": "sunk low to the ground on his faded knees, the smallsword planted point-down beside him, the left hand pressed to the wound over his heart, sneering right",
+   "windup": "hovering low, sideways on, the faded legs below the knees, the smallsword held level at shoulder height, drawn in close, the point aimed right",
+   "attack": "a fencer's lunge to the right, the faded legs stretched behind, the smallsword thrust straight out at full reach, the left arm raised behind him",
+   "corpse": "sunk dead in a crumpled heap on the ground, the faded legs curled under, a hand over the open wound, the eyes blank, the smallsword fallen beside him",
+   "castWindup": "hovering low, the faded legs below the knees, the smallsword's point lowered toward the ground before him, the left hand on his hip, a cold mocking smirk",
+   "cast": "a gliding pass to the right, the faded legs swept back, the smallsword whipped across in a flick at full reach, the left hand on his hip"
+  },
+  "splash": {
+   "expression": "a mocking, cold disdain, one brow raised at the viewer over the saluting blade",
+   "pose": "a fencer's salute toward the viewer, sideways on, the smallsword raised before his face, the point up along the panel's height, the left hand on his hip, the legs fading below the knees"
+  }
+ },
+ {
+  "name": "Tower arbalester's ghost",
+  "rank": "normal",
+  "archetype": "Sniper",
+  "held": [
+   "arbalest"
+  ],
+  "poses": {
+   "idle": "hovering low, the legs fading below the knees, the arbalest held upright in both hands before her, its stirrup by her knees, a cold unblinking stare right",
+   "hurt": "rocked back hovering, the arbalest clutched to her chest, the tabard torn at one side, a gauntlet knocked off, the steel cap crooked, a cold grimace",
+   "cry": "hovering low, the faded legs below the knees, the arbalest raised upright in her right fist to head height, the left fist clenched, a cold shout",
+   "kneel": "sunk low to the ground on her faded knees, the arbalest resting upright on its stirrup before her, both hands on it, the eyes turned right",
+   "windup": "hovering low, the faded legs below the knees, the arbalest upright before her, the windlass cranking the string back, the eyes on the right",
+   "attack": "hovering low, the faded legs below the knees, the arbalest raised level to the right at full reach, the stock to her cheek, the bolt just loosed",
+   "corpse": "sunk dead in a crumpled heap on the ground, the faded legs curled under, the steel cap rolled off, the eyes blank, the arbalest fallen beside her",
+   "castWindup": "sunk to the ground on her faded knees, the arbalest braced upright on its stirrup, the windlass wound tight, the eyes narrowed on the right",
+   "cast": "kneeling low on her faded knees, the arbalest braced level to the right at full reach, the stock to her cheek, aimed down, the bolt just loosed"
+  }
+ },
+ {
+  "name": "The Long Shadow",
+  "rank": "boss",
+  "archetype": "Sniper",
+  "held": [
+   "gallows bow",
+   "quiver"
+  ],
+  "poses": {
+   "idle": "hovering tall on its long trailing train, utterly still, the gallows bow held upright in its left hand, the right hand on the quiver at its hip",
+   "hurt": "jolted back hovering on its trailing train, the gallows bow clutched upright to its chest, the mantle torn, the hood swept half back, the quiver swinging at its hip",
+   "cry": "hovering on its trailing train, the gallows bow raised upright in its left fist to head height, the right hand on the quiver, the hooded void gaping",
+   "kneel": "sagged low to the ground, the trailing train coiled under it, the gallows bow planted upright beside it, the right hand on the quiver, the hood turned right",
+   "windup": "hovering on its trailing train, sideways on, the gallows bow held upright before it, the right hand drawing the rope string back to its hood, the quiver at its hip",
+   "attack": "hovering on its trailing train, the left arm at full reach to the right with the gallows bow upright, the string just loosed, the quiver at its hip",
+   "corpse": "sunk dead to the ground in a limp heap of grey mantle, the trailing train spread flat, the hood empty, the gallows bow and quiver fallen beside it",
+   "castWindup": "hovering low on its trailing train, the gallows bow tipped toward the upper right, the rope string drawn back to its hood, the quiver at its hip",
+   "cast": "hovering tall on its trailing train, the gallows bow aimed high to the upper right at full reach, the rope string just loosed, the quiver at its hip"
+  },
+  "splash": {
+   "expression": "a patient, cold menace, the two eye-lights deep in the hood fixed on the viewer",
+   "pose": "standing utterly still on its trailing train, the gallows bow drawn full and aimed down at the viewer, the hood bent low over the arrow, the mantle hanging, the quiver at its hip"
+  }
+ },
+ {
+  "name": "Drowned deck-gunner",
+  "rank": "normal",
+  "archetype": "Shooter",
+  "held": [
+   "blunderbuss"
+  ],
+  "poses": {
+   "idle": "hovering low, the legs fading below the knees, the blunderbuss held upright in his right hand, the muzzle by his ear, the left hand on his bandolier, sneering right",
+   "hurt": "rocked back hovering, the blunderbuss clutched to his chest, the canvas waistcoat torn open, the headscarf knocked loose, snarling",
+   "cry": "hovering low, the faded legs below the knees, the blunderbuss raised upright in his right fist to head height, the left fist shaken, a vicious sneer",
+   "kneel": "sunk to the ground on his faded knees, the blunderbuss across his lap, one hand tearing a powder charge from the bandolier, glaring right",
+   "windup": "hovering low, the faded legs below the knees, the blunderbuss brought up to his hip in both hands, the flared muzzle tipped right, teeth bared",
+   "attack": "hovering low, the faded legs braced, the blunderbuss levelled from the hip at full reach to the right, firing, the body jolted by the kick",
+   "corpse": "sunk dead in a heap on the ground, the faded legs curled under, the headscarf slipped, the eyes blank, the blunderbuss fallen across his chest",
+   "castWindup": "hovering low, the faded legs below the knees, the blunderbuss held upright before him, a powder charge from the bandolier rammed down its muzzle",
+   "cast": "hovering low, the faded legs below the knees, the blunderbuss raised to his cheek and aimed to the right at full reach, firing a second time"
+  }
+ },
+ {
+  "name": "The Powder Ghost",
+  "rank": "boss",
+  "archetype": "Shooter",
+  "held": [
+   "blunderbusses"
+  ],
+  "poses": {
+   "idle": "hovering low, the legs fading below the knees, the two blunderbusses held upright in his fists at his sides, the bell muzzles at shoulder height, a grim glare right",
+   "hurt": "rocked back hovering, the two blunderbusses flung out wide, the navy coat torn open on the chest, a brass button gone, grimacing",
+   "cry": "hovering low, the faded legs below the knees, both blunderbusses raised upright to head height, the bell muzzles up, roaring an order",
+   "kneel": "sunk to the ground on his faded knees, the two blunderbusses planted muzzle-up beside him, both hands on them, glaring right",
+   "windup": "hovering low, the faded legs below the knees, both blunderbusses crossed before his chest, the bell muzzles by his shoulders, teeth set",
+   "attack": "hovering low, the faded legs braced, both blunderbusses levelled to the right at full reach, fired together, the coat flung back by the kick",
+   "corpse": "sunk dead in a heavy heap on the ground, the navy coat spread, the faded legs curled under, the eyes blank, both blunderbusses fallen beside him",
+   "castWindup": "hovering low, the faded legs below the knees, both blunderbusses tipped up, bell muzzles high, the body leaned back, about to shoot skyward",
+   "cast": "hovering low, the faded legs braced, both blunderbusses aimed up to the right at full reach, the bell muzzles tipped high toward the enemy line, fired together"
+  },
+  "splash": {
+   "expression": "a grim glare down both barrels at the viewer, the side-whiskers bristling",
+   "pose": "a wide planted stance in the air, the faded legs below the knees, both blunderbusses levelled at the viewer, the bell muzzles crossed before his chest, the navy coat flaring"
+  }
+ },
+ {
+  "name": "Poltergeist",
+  "rank": "normal",
+  "archetype": "Thrower",
+  "held": [
+   "cleaver",
+   "pot"
+  ],
+  "poses": {
+   "idle": "hovering low on its curled trailing point, the iron pot hugged in one long arm, the cleaver raised beside its mask in the other, glaring right",
+   "hurt": "flung back hovering on its curled trailing point, the pot clutched to its middle, the cleaver held out wide, the sheet of mist rumpled, the eyes squeezed narrow",
+   "cry": "hovering on its curled trailing point, puffed up tall, the cleaver and the pot raised to head height and clanged together, the eyes narrowed spitefully",
+   "kneel": "sunk low, hovering just off the ground on its squashed trailing point, the pot set before it, the cleaver resting on its rim, glaring right",
+   "windup": "hovering low on its curled trailing point, the pot tucked under one arm, the cleaver drawn back beside its mask, the eyes narrowed",
+   "attack": "darting right, hovering on its curled trailing point, one long arm flung out at full reach, the cleaver just leaving the fingers, the pot under the other arm",
+   "corpse": "sunk dead to the ground in a limp crumpled sheet of mist, the round mask blank, the cleaver, pot and candlestick scattered beside it",
+   "castWindup": "hovering low on its curled trailing point, the pot held up beside its mask in one long hand, the cleaver in the other, about to hurl",
+   "cast": "spinning, hovering on its curled point, one long arm flung out to the right at full reach, the pot just leaving the fingers, the other arm holding up the cleaver"
+  }
+ },
+ {
+  "name": "The Lady of Glass",
+  "rank": "boss",
+  "archetype": "Thrower",
+  "held": [
+   "mirror shards",
+   "mirror frame"
+  ],
+  "poses": {
+   "idle": "hovering low, the legs fading below the knees, mirror shards fanned in each hand at her hips, the mirror frame on her back, a mocking sneer right",
+   "hurt": "swept back hovering, the mirror shards clutched to her chest, a glove torn, the long hair flung loose, the mirror frame knocked askew on her back",
+   "cry": "hovering low, the faded legs below the knees, both fans of mirror shards raised to head height, the mirror frame on her back, a mocking cold laugh",
+   "kneel": "sunk low to the ground on her faded knees, the mirror shards fanned in her right hand on her thigh, the mirror frame on her back, glaring right",
+   "windup": "hovering low, the faded legs below the knees, the right hand's mirror shards drawn across her chest to her left shoulder, the mirror frame on her back",
+   "attack": "a twisting glide right on her faded legs, the right arm flicked out at full reach, three mirror shards just leaving the fingers, the mirror frame on her back",
+   "corpse": "sunk dead in a crumpled heap of grey-blue silk, the silver hair spread, the eyes blank, the mirror shards scattered beside her, the mirror frame fallen at her side",
+   "castWindup": "hovering low, the faded legs below the knees, both hands' mirror shards crossed before her chest, the mirror frame on her back, a cold mocking smile",
+   "cast": "hovering low, both arms flung out to the right at full reach, the fingers just opened as two fans of mirror shards leave them, the mirror frame on her back"
+  },
+  "splash": {
+   "expression": "a mocking, cold sneer at the viewer, the chin raised, the cracked cheek turned toward the viewer",
+   "pose": "a flick mid-throw, the right arm swept across her body, a fan of mirror shards about to fly at the viewer, the left hand on her hip, the empty mirror frame on her back, the legs fading below the knees"
+  }
+ },
+ {
+  "name": "Dragonkin grave medium",
+  "rank": "normal",
+  "archetype": "Alchemist",
+  "held": [
+   "glass bottle"
+  ],
+  "poses": {
+   "idle": "feet apart, a glass bottle held up in her right hand at chest height, the left hand on her belt of bottles, the tail curled, a fevered stare right",
+   "hurt": "stumbling back on her left foot, the glass bottle clutched to her chest, the skirt torn below the knee, the braid flung loose, a hostile wince",
+   "cry": "feet planted apart, a glass bottle raised in her right fist to head height, the tail lashing, the half-white eyes wide, muttering in another's voice",
+   "kneel": "down on her right knee, the left foot planted, a glass bottle in her lap in both hands, the tail curled round her, glaring right",
+   "windup": "feet apart, the left foot forward, the right hand drawing the glass bottle back beside her ear, the left arm pointing right, the tail raised",
+   "attack": "a step to the right, the right arm thrown up and forward at full reach, the hand just opened as the glass bottle leaves it, the tail swung out",
+   "corpse": "sprawled dead on her side, the tail limp, one arm flung out, the eyes blank and half white, a glass bottle rolled from her open hand",
+   "castWindup": "feet apart, swaying, a glass bottle unstoppered under her nose in her right hand, the eyes rolled white, the tail curled tight",
+   "cast": "feet apart, the head thrown forward to the right, the glass bottle held out at full reach, its open mouth tipped toward the enemy, muttering"
+  }
+ },
+ {
+  "name": "The Poisoner of Grey Hall",
+  "rank": "boss",
+  "archetype": "Alchemist",
+  "held": [
+   "great flask",
+   "phial"
+  ],
+  "poses": {
+   "idle": "hovering low, the legs fading below the knees, the great flask hung on its brass chain from his left hand, a phial raised in his right, a knowing look right",
+   "hurt": "rocked back hovering, the great flask clutched to his chest, the velvet coat torn open on the chest, the cap knocked crooked, a phial gripped tight",
+   "cry": "hovering low, the faded legs below the knees, a phial raised in his right fist to head height, the great flask swinging on its chain, a cold contemptuous call",
+   "kneel": "sunk to the ground on his faded knees, the great flask set down beside him on its chain, a phial held up in his right hand, glaring right",
+   "windup": "hovering low, the faded legs below the knees, a phial drawn back beside his ear in his right hand, the great flask on its chain in his left",
+   "attack": "gliding to the right, the faded legs swept back, the right arm flicked forward at full reach, the phial just leaving his fingers, the great flask on its chain",
+   "corpse": "sunk dead in a heap of slate-blue velvet on the ground, the faded legs curled under, the eyes blank, the great flask and a phial fallen beside him",
+   "castWindup": "hovering low, the faded legs below the knees, the great flask lifted before his chest in both hands, the stopper drawn, a phial held between two fingers",
+   "cast": "hovering low, the great flask swung out to the right on its brass chain at full reach, its open neck toward the enemy, a phial in his other hand"
+  },
+  "splash": {
+   "expression": "a cold, knowing contempt, the head tilted, studying the viewer down his nose",
+   "pose": "leaning in toward the viewer, the legs fading below the knees, the great flask held up beside his face on its chain, a phial offered toward the viewer between two fingers"
+  }
+ },
+ {
+  "name": "Chain-rattler wraith",
+  "rank": "normal",
+  "archetype": "Hexer",
+  "held": [
+   "key ring"
+  ],
+  "poses": {
+   "idle": "hovering low on its long trailing train, wound in chains, the key ring held up in its right hand at chest height, the hooded shadow turned right",
+   "hurt": "jolted back hovering on its trailing train, the key ring clutched in its fist, chains and padlocks swinging loose, the shroud torn, the hood knocked back",
+   "cry": "hovering on its trailing train, the key ring shaken at head height in its right fist, the chains rattling, the shadowed face thrust forward",
+   "kneel": "sagged low, hovering over its coiled trailing train, the chains heaped on it, the key ring held out in its right hand, the eyes turned right",
+   "windup": "hovering low on its trailing train, the key ring drawn in close to its chest, the left hand gripping the chains, the hood bowed over the keys",
+   "attack": "drifting to the right on its trailing train, the right arm thrust out at full reach, the key ring shaken toward the enemy, the chains swinging",
+   "corpse": "sunk dead to the ground in a limp heap of shroud and iron chains, the trailing train spread flat, the hood empty, the key ring fallen beside it",
+   "castWindup": "hovering low on its trailing train, the key ring hooked on one finger, both long hands gripping a loop of chain before its chest",
+   "cast": "hovering low on its trailing train, a loop of chain flung out to the right at full reach, the key ring swinging from the hand at its end"
+  }
+ },
+ {
+  "name": "The Grey Spinner",
+  "rank": "boss",
+  "archetype": "Hexer",
+  "held": [
+   "distaff",
+   "spindle"
+  ],
+  "poses": {
+   "idle": "hovering low, the legs fading below the knees, the distaff held upright in her left hand, the drop spindle turning on its thread from her right, a cold stare right",
+   "hurt": "swept back hovering, the distaff tilted, the spindle swinging loose on its thread, a long sleeve torn, the coif knocked crooked, a cold hiss",
+   "cry": "hovering low, the faded legs below the knees, the distaff raised upright in her left hand, the spindle held up to head height in her right, a cold malicious stare",
+   "kneel": "sunk low to the ground on her faded knees, the distaff planted upright beside her, the spindle turning on its thread in her lap, glaring right",
+   "windup": "hovering low, the faded legs below the knees, the distaff upright in her left hand, the spindle drawn in close beside her face, its thread pulled taut",
+   "attack": "drifting to the right, the faded legs swept back, the right arm flung out at full reach, the spindle cast toward the enemy on its thread, the distaff upright",
+   "corpse": "sunk dead in a crumpled heap of grey wool on the ground, the coif fallen, the eyes blank, the distaff fallen across her, the spindle unwound beside it",
+   "castWindup": "hovering low, the faded legs below the knees, the distaff held upright before her in both hands, the spindle hanging from it, the eyes narrowed",
+   "cast": "hovering low, the distaff thrust out to the right at full reach in her left hand, the spindle turning below it, the thread pulled taut in her right"
+  },
+  "splash": {
+   "expression": "a cold, patient malice, the long face bowed over the spindle, the eyes raised to the viewer",
+   "pose": "floating upright and still, the legs fading below the knees, the tall distaff held upright beside her, the spindle dropped toward the viewer on its thread, the long sleeves hanging"
+  }
+ },
+ {
+  "name": "Wailing shade",
+  "rank": "normal",
+  "archetype": "Area Damage Wizard",
+  "held": [],
+  "poses": {
+   "idle": "hovering low on its long trailing train, the long arms hanging, the gaunt mask turned right, the stretched mouth half open",
+   "hurt": "jolted back hovering on its trailing train, the long arms flung up, the shroud torn, the mask twisted aside, the mouth snapped shut",
+   "cry": "hovering on its trailing train, the long arms spread at shoulder height, the mask thrust forward, the mouth stretched wide in a wail",
+   "kneel": "sagged low, hovering over its coiled trailing train, the long arms hanging limp, the mouth open, still facing right",
+   "windup": "hovering low on its trailing train, the long arms drawn in and crossed over its chest, the head tipped back, the mouth closing",
+   "attack": "lunging right on its trailing train, the long fingers raking forward at full reach, the mask thrust after them, the mouth wide",
+   "corpse": "sunk dead to the ground in a limp heap of grey shroud, the trailing train spread flat, the mask blank, the long arms limp across it",
+   "castWindup": "hovering on its trailing train, the long arms drawn back upright beside its head, the chest swelling, the mouth shut",
+   "cast": "hovering tall on its trailing train, the long arms flung wide, the mask thrust forward to the right, the mouth stretched open toward the enemy line"
+  }
+ },
+ {
+  "name": "The Banshee Queen",
+  "rank": "boss",
+  "archetype": "Area Damage Wizard",
+  "held": [
+   "silver comb"
+  ],
+  "poses": {
+   "idle": "hovering low, the legs fading below the knees, the silver comb held up in her right hand at shoulder height, the left hand at her girdle, a blazing glare right",
+   "hurt": "swept back hovering, the silver comb clutched to her chest, the girdle chain snapped and hanging, the white mane flung wild, a wrathful grimace",
+   "cry": "hovering low, the faded legs below the knees, the silver comb raised to head height in her right fist, the mouth wide in a wrathful scream",
+   "kneel": "sunk low to the ground on her faded knees, the silver comb held in her lap, the white mane fallen forward, the blazing eyes turned right",
+   "windup": "hovering low, the faded legs below the knees, the silver comb drawn back beside her ear, the left arm across her chest, the mouth shut tight",
+   "attack": "lunging to the right, the faded legs swept back, the silver comb raked forward at full reach in her right hand, the mouth wide in a shriek",
+   "corpse": "sunk dead in a crumpled heap of grey-white gown on the ground, the white mane spread, the eyes blank, the silver comb fallen from her open hand",
+   "castWindup": "hovering low, the faded legs below the knees, the silver comb held to her breast, the head thrown back, the chest swelling for the scream",
+   "cast": "risen tall, the faded legs below the knees, thrown forward to the right, the arms spread wide, the silver comb in one hand, screaming toward the enemy"
+  },
+  "splash": {
+   "expression": "a wrathful, keening scream at the viewer, the blazing eyes wide, the white mane streaming",
+   "pose": "rising tall toward the viewer, the arms flung wide, the silver comb in her right hand, the white mane and the burial gown streaming upward, the legs fading below the knees"
+  }
+ },
+ {
+  "name": "Chinese crystal-ball medium",
+  "rank": "normal",
+  "archetype": "Single Target Wizard",
+  "held": [
+   "crystal ball"
+  ],
+  "poses": {
+   "idle": "feet together, the crystal ball on its black stand held before his chest in both hands, the eyes rolled up white, the face turned right",
+   "hurt": "stumbling back on his left foot, the crystal ball clutched to his chest, the scholar's robe torn open on the chest, the cap knocked off, snarling",
+   "cry": "feet apart, the crystal ball raised in both hands to head height, the head thrown back, the mouth open in a voice not his own",
+   "kneel": "down on his right knee, the crystal ball set on its stand on the ground before him, both hands round it, the white eyes turned right",
+   "windup": "feet together, the crystal ball drawn in close to his face in both hands, the white eyes staring into it, the lips moving",
+   "attack": "a step to the right, the crystal ball thrust out at full reach in both hands, held toward the enemy, the white eyes fixed on it",
+   "corpse": "sprawled dead on his back, the robe spread, the arms limp, the eyes blank white, the crystal ball rolled from its stand beside his open hand",
+   "castWindup": "feet apart, the crystal ball held in his left hand at his hip, the right hand raised beside his face, palm out, the white eyes staring",
+   "cast": "feet apart, the crystal ball at his hip in his left hand, the right arm thrust forward at full reach to the right, the palm open toward the enemy"
+  }
+ },
+ {
+  "name": "The Cold Hand",
+  "rank": "boss",
+  "archetype": "Single Target Wizard",
+  "held": [],
+  "poses": {
+   "idle": "hovering tall on its long trailing train, the long right arm hanging, the pale clawed hand open, the iron ring on its forefinger, the hood turned right",
+   "hurt": "jolted back hovering on its trailing train, the clawed hand snatched in to its chest, the mantle torn, the hood swept half back from the void",
+   "cry": "hovering on its trailing train, the clawed hand raised to head height, the fingers splayed, the hooded void thrust forward toward the right",
+   "kneel": "sagged low to the ground, the trailing train coiled under it, the clawed hand braced on the ground, the hood still turned right",
+   "windup": "hovering on its trailing train, the clawed hand drawn back beside its hood, the fingers curled, the other arm across its body",
+   "attack": "surging to the right, hovering on its trailing train, the long arm reaching out at full reach, the clawed fingers closing on the enemy",
+   "corpse": "sunk dead to the ground in a limp heap of grey mantle, the trailing train spread flat, the hood empty, the clawed hand lying open, the iron ring dull",
+   "castWindup": "hovering on its trailing train, the clawed hand held before its chest, palm up, the fingers slowly opening, the hood bowed over it",
+   "cast": "hovering on its trailing train, the long arm thrust straight out to the right at full reach, the pale palm open toward the enemy, the iron ring forward"
+  },
+  "splash": {
+   "expression": "a cold, reaching menace, the two eye-lights in the hood fixed on the viewer",
+   "pose": "leaning in over the viewer on its trailing train, the long pale arm reaching straight at the viewer, the clawed fingers spread wide, the iron ring on the forefinger, the mantle billowing behind"
+  }
+ },
+ {
+  "name": "Ice-drowned revenant",
+  "rank": "normal",
+  "archetype": "Frontline Mage",
+  "held": [
+   "gaff"
+  ],
+  "poses": {
+   "idle": "hovering low, the legs fading below the knees, the gaff held upright in her right hand beside her, the barbed head above her head, a cold empty stare right",
+   "hurt": "swept back hovering, the gaff tilted, the fur-trimmed cape torn, a sleeve ripped, frost flaking from her hair, a cold grimace",
+   "cry": "hovering low, the faded legs below the knees, the gaff raised upright in her right fist, the left hand clawed toward the right, a cold hiss of hatred",
+   "kneel": "sunk low to the ground on her faded knees, leaning on the gaff planted upright beside her, the left hand on the ground, glaring right",
+   "windup": "hovering low, the faded legs below the knees, the gaff drawn back upright beside her right shoulder in both hands, the barbed head up",
+   "attack": "lunging to the right, the faded legs swept back, the gaff swung down and forward at full reach in both hands, the barbed hook biting in",
+   "corpse": "sunk dead in a crumpled heap of grey-blue wool on the ground, the frozen hair spread, the eyes blank, the gaff fallen across her",
+   "castWindup": "hovering low, the faded legs below the knees, the gaff held upright before her in both hands, the barbed head at head height, the eyes cold",
+   "cast": "hovering low, the gaff thrust straight out to the right at full reach, the barbed hook turned in, about to drag the enemy close"
+  }
+ },
+ {
+  "name": "The Revenant Jarl",
+  "rank": "boss",
+  "archetype": "Frontline Mage",
+  "held": [
+   "bearded axe"
+  ],
+  "poses": {
+   "idle": "hovering low, the legs fading below the knees, the bearded axe held upright in his right hand beside him, the bear pelt on his back, a roaring glare right",
+   "hurt": "rocked back hovering, the bearded axe dropped low, the mail shirt and tunic torn open on his chest, an arm ring snapped, roaring",
+   "cry": "hovering low, the faded legs below the knees, the bearded axe raised upright in his right fist, the left fist pounding his chest, roaring a forgotten name",
+   "kneel": "sunk to the ground on his faded knees, both hands on the bearded axe planted upright before him, the braided beard on his chest, glaring right",
+   "windup": "hovering low, the faded legs below the knees, the bearded axe drawn back across his chest in both hands, the head beside his left shoulder",
+   "attack": "charging to the right, the faded legs streaming behind, the bearded axe swung level in both hands at full reach, past the end of its swing, roaring",
+   "corpse": "sunk dead in a heavy heap on the ground, the bear pelt spread, the faded legs curled under, the eyes blank, the bearded axe fallen from his open hand",
+   "castWindup": "hovering low, the faded legs below the knees, the bearded axe held upright before his face in both hands, the runes to his lips",
+   "cast": "hovering low, the bearded axe thrust straight out to the right at full reach in both hands, the runed blade pointed at the enemy, roaring"
+  },
+  "splash": {
+   "expression": "a wrathful, roaring glare at the viewer, the braided beard flung back, the teeth bared",
+   "pose": "charging at the viewer mid-roar, the bearded axe swung up behind his head in both hands, the bear pelt flying, the legs streaming into mist below the knees"
+  }
+ },
+ {
+  "name": "Corpse-light bearer",
+  "rank": "normal",
+  "archetype": "Support Mage",
+  "held": [
+   "lantern pole"
+  ],
+  "poses": {
+   "idle": "hovering low, the legs fading below the knees, the lantern pole held upright in her right hand, the three lanterns above her hood, a hollow stare right",
+   "hurt": "swept back hovering, the lantern pole tilted, the three lanterns swinging, the grey cloak torn, the hood thrown back, a hollow wince",
+   "cry": "hovering low, the faded legs below the knees, the lantern pole thrust upright in her right hand, the left hand thrown out to the right, calling",
+   "kneel": "sunk low to the ground on her faded knees, leaning on the lantern pole planted upright beside her, the hood bowed, the eyes turned right",
+   "windup": "hovering low, the faded legs below the knees, the lantern pole drawn upright in close in both hands, the lanterns beside her face",
+   "attack": "drifting to the right, the faded legs swept back, the lantern pole swept across in a low level arc at full reach, the three iron lanterns swinging into the enemy",
+   "corpse": "sunk dead in a crumpled heap of grey cloak on the ground, the eyes blank, the lantern pole fallen across her, the three lanterns tipped over",
+   "castWindup": "hovering low, the faded legs below the knees, the lantern pole held upright before her in both hands, the head bowed, the eyes closed",
+   "cast": "hovering low, the lantern pole raised and leaned forward to the right at full reach, the three lanterns swinging out over the right"
+  }
+ },
+ {
+  "name": "The Tolling Wraith",
+  "rank": "boss",
+  "archetype": "Support Mage",
+  "held": [
+   "bronze bell",
+   "hammer"
+  ],
+  "poses": {
+   "idle": "hovering low on its long trailing train, the great bronze bell hung from its yoke beside it, the iron hammer held low in its right hand, the hood turned right",
+   "hurt": "jolted back hovering on its trailing train, the bronze bell swinging on its yoke, the iron hammer flung wide, the mantle torn, the hood knocked back",
+   "cry": "hovering on its trailing train, the iron hammer raised to head height, the bronze bell hanging from its yoke, the hooded head thrown back in a dreadful moan",
+   "kneel": "sagged low, hovering over its coiled trailing train, the bronze bell resting on the ground, the iron hammer on its rim, the hood turned right",
+   "windup": "hovering low on its trailing train, the iron hammer drawn back upright beside its hood, the bronze bell hanging still from its yoke",
+   "attack": "surging right, hovering on its trailing train, the iron hammer swung down and forward at full reach, the bronze bell swinging on its yoke",
+   "corpse": "sunk dead to the ground in a limp heap of grey mantle, the trailing train spread flat, the hood empty, the bronze bell toppled beside it, the hammer fallen",
+   "castWindup": "hovering low on its trailing train, the iron hammer held back beside the bronze bell, about to strike it, the hood bowed",
+   "cast": "hovering low on its trailing train, the iron hammer struck against the bronze bell, the bell's mouth swung out toward the right, the hood thrown back"
+  },
+  "splash": {
+   "expression": "a solemn, dreadful presence, the two eye-lights staring down at the viewer from the hood",
+   "pose": "looming over the viewer on its trailing train, the iron hammer drawn back to strike the great bronze bell hung from its yoke, the hood bowed toward the viewer"
+  }
+ },
+ {
+  "name": "Gallows witch",
+  "rank": "normal",
+  "archetype": "Witch",
+  "held": [
+   "knotted rope"
+  ],
+  "poses": {
+   "idle": "hovering low, the legs fading below the knees, the knotted rope held taut between both hands at her waist, a venomous glare right",
+   "hurt": "swept back hovering, the knotted rope clutched to her chest, the chemise sleeve torn, the wild red hair flung across her face, a venomous snarl",
+   "cry": "hovering low, the faded legs below the knees, the knotted rope raised in both fists to head height, stretched taut, a venomous shriek",
+   "kneel": "sunk low to the ground on her faded knees, the knotted rope in her lap, one knot pinched between her fingers, glaring right",
+   "windup": "hovering low, the faded legs below the knees, the knotted rope drawn up before her face in both hands, her teeth at a knot",
+   "attack": "drifting to the right, the faded legs swept back, the knotted rope whipped out at full reach in her right hand, its end snapping toward the enemy",
+   "corpse": "sunk dead in a crumpled heap of dark skirt on the ground, the red hair spread, the eyes blank, the knotted rope slack in her open hand",
+   "castWindup": "hovering low, the faded legs below the knees, the knotted rope held up in her left hand, the right fingers picking at a knot, the eyes narrowed",
+   "cast": "hovering low, the knotted rope held out to the right at full reach in her left hand, the right hand yanking a knot tight, a venomous glare"
+  }
+ },
+ {
+  "name": "The Locket Widow",
+  "rank": "boss",
+  "archetype": "Witch",
+  "held": [
+   "locket"
+  ],
+  "poses": {
+   "idle": "hovering low, the legs fading below the knees, the locket held out on its long chain in her right hand, the left hand on her hip, a bitter stare right",
+   "hurt": "swept back hovering, the locket clutched to her breast, a lace glove torn, the long train ripped, the curls tumbled, a bitter snarl",
+   "cry": "hovering low, the faded legs below the knees, the locket raised on its chain to head height, the left hand pointing right, a bitter cry of contempt",
+   "kneel": "sunk low to the ground on her faded knees, the black train spread, the open locket in her cupped hands, glaring right",
+   "windup": "hovering low, the faded legs below the knees, the locket drawn in close to her lips on its chain, her thumb on the open lid",
+   "attack": "a sweeping turn to the right, the faded legs swept back, the gloved left hand raking out in a backhand slap at full reach, the locket clutched at her breast",
+   "corpse": "sunk dead in a crumpled heap of black mourning gown, the curls spread, the eyes blank, the open locket lying on its chain by her limp hand",
+   "castWindup": "hovering low, the faded legs below the knees, the locket held at her breast in her right hand, the left hand raised beside her face, palm out",
+   "cast": "hovering low, the locket at her breast in her right hand, the left arm thrust out to the right at full reach, one gloved finger pointed at the enemy"
+  },
+  "splash": {
+   "expression": "a bitter, imperious contempt, the painted lips curled, looking down at the viewer",
+   "pose": "drifting forward with a slow sweep of the long black train, the open locket held out toward the viewer on its chain, the other gloved hand at her breast, the legs fading below the knees"
+  }
+ },
+ {
+  "name": "Nordic possessed knight",
+  "rank": "normal",
+  "archetype": "Paladin",
+  "held": [
+   "heater shield",
+   "longsword"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the heater shield held upright before him on his left arm, the longsword low in his right hand, the milky eyes fixed right",
+   "hurt": "pushed back on his left foot, the heater shield jolted aside, the longsword held out wide, the surcoat torn open over the mail on his chest, a blank grimace",
+   "cry": "feet planted apart, the heater shield braced before him, the longsword raised upright in his right fist to head height, the mouth wide in a hollow shout",
+   "kneel": "down on his right knee, the heater shield planted upright before him, the longsword point-down beside him, the milky eyes turned right",
+   "windup": "feet planted apart, the heater shield held before him, the longsword drawn back upright beside his right shoulder, the head tilted at a wrong angle",
+   "attack": "a stiff step to the right, the heater shield held to his chest, the longsword cut down in a hard diagonal at full reach, past the end of its stroke",
+   "corpse": "sprawled dead on his back, the heater shield fallen flat beside him, the arms flung out, the milky eyes blank, the longsword fallen from his open hand",
+   "castWindup": "feet planted apart, the longsword held upright before his face, the heater shield drawn close, the head jerked back as the spirit speaks through him",
+   "cast": "feet planted apart, the heater shield raised to the right at full reach, the faded violet tower turned toward the enemy, the longsword held low"
+  }
+ },
+ {
+  "name": "The Oathbound Queen",
+  "rank": "boss",
+  "archetype": "Paladin",
+  "held": [
+   "round shield",
+   "straight sword"
+  ],
+  "poses": {
+   "idle": "hovering low, the legs fading below the knees, the round shield upright on her left arm, the straight sword low in her right hand, a regal glare right",
+   "hurt": "swept back hovering, the round shield jolted aside, the straight sword held out wide, the white cloak torn, the slim crown knocked crooked",
+   "cry": "hovering low, the faded legs below the knees, the round shield braced before her, the straight sword raised upright in her right fist, a cold regal cry",
+   "kneel": "sunk low to the ground on her faded knees, the round shield planted upright before her, the straight sword point-down beside her, glaring right",
+   "windup": "hovering low, the faded legs below the knees, the round shield held before her, the straight sword drawn back upright beside her right shoulder",
+   "attack": "gliding to the right, the faded legs swept back, the round shield held to her chest, the straight sword thrust straight out past its rim at full reach",
+   "corpse": "sunk dead in a crumpled heap of silver plate and white cloak, the crown fallen, the eyes blank, the round shield and straight sword fallen beside her",
+   "castWindup": "hovering low, the faded legs below the knees, the straight sword held upright before her face, the round shield drawn close, the eyes closed",
+   "cast": "hovering low, the round shield lifted to the right at full reach, its crowned tower turned toward the enemy, the straight sword upright behind its rim"
+  },
+  "splash": {
+   "expression": "a cold, regal wrath, the chin raised, the pale eyes looking down on the viewer from under the slim crown",
+   "pose": "a queen's guard toward the viewer, the round shield thrust forward on her left arm, the straight sword raised upright behind its rim, the white cloak spread wide, the legs fading below the knees"
+  }
+ },
+ {
+  "name": "Elf possessed falconer",
+  "rank": "normal",
+  "archetype": "Animal Master",
+  "held": [
+   "hawk",
+   "hunting spear"
+  ],
+  "poses": {
+   "idle": "feet apart, the hawk perched on her gloved left arm, the hunting spear held upright in her right hand beside her, a blank hostile stare right",
+   "hurt": "stumbling back on her left foot, the hawk flapping on her glove, the hunting spear clutched upright, a coat sleeve torn, a blank wince",
+   "cry": "feet planted apart, the hawk on her raised glove with its wings half up, screaming, the hunting spear upright in her right fist, the milky eyes wide",
+   "kneel": "down on her right knee, leaning on the hunting spear planted upright beside her, the hawk perched on her gloved left arm, staring right",
+   "windup": "feet apart, the left foot forward, the gloved arm drawn across her chest with the hawk crouched on it, the hunting spear upright in her right hand",
+   "attack": "feet planted, the gloved arm flicked out to the right, the hawk launched off it and stooping at full reach, talons out, the hunting spear upright in her right hand",
+   "corpse": "sprawled dead on her side, the arms limp, the milky eyes blank, the hunting spear fallen beside her, the hawk lifeless on the ground by her glove",
+   "castWindup": "feet apart, the hawk perched on her left glove, the hunting spear drawn back upright beside her right shoulder, the point up",
+   "cast": "a lunge to the right, the hunting spear thrust out at full reach, pointing at the enemy, the hawk on her gloved left arm, its wings spread"
+  }
+ },
+ {
+  "name": "The Marsh Warden",
+  "rank": "boss",
+  "archetype": "Animal Master",
+  "held": [
+   "fish-spear",
+   "heron"
+  ],
+  "poses": {
+   "idle": "hovering low, the legs fading below the knees, the fish-spear held upright in his right hand, the ghost heron standing tall at his side, a cruel watching look right",
+   "hurt": "rocked back hovering, the fish-spear clutched upright, the oilcloth coat torn open on the chest, the hat knocked off, the heron's wings half raised beside him",
+   "cry": "hovering low, the faded legs below the knees, the fish-spear raised upright in his right fist, the heron beside him with its beak raised in a harsh cry",
+   "kneel": "sunk to the ground on his faded knees, leaning on the fish-spear planted upright, the heron standing over him at his side, both turned right",
+   "windup": "hovering low, the faded legs below the knees, the fish-spear drawn back upright, the heron beside him with its neck coiled back in an S, ready to stab",
+   "attack": "the heron stabbing its long beak straight out to the right at full reach on its long legs, the warden hovering beside it, the fish-spear pointed right",
+   "corpse": "sunk dead in a heap of oilcloth coat on the ground, the faded legs curled under, the eyes blank, the fish-spear fallen beside him, the heron crumpled at his side",
+   "castWindup": "hovering low, the faded legs below the knees, the fish-spear held upright before him in both hands, the heron standing still at his side",
+   "cast": "a long lunge to the right, the faded legs swept back, the fish-spear thrust straight out at full reach, pointing at the enemy, the heron striding beside him"
+  },
+  "splash": {
+   "expression": "a cruel, watching patience, the head tilted, the pale eyes fixed on the viewer under the hat brim",
+   "pose": "hovering beside the tall heron, the fish-spear planted upright, one hand on the heron's neck, the heron's spear-beak lowered at the viewer, the legs fading below the knees"
+  }
+ }
+]

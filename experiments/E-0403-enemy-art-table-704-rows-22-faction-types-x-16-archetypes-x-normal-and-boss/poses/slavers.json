@@ -1,0 +1,680 @@
+[
+ {
+  "name": "Pen-guard",
+  "rank": "normal",
+  "archetype": "Guardian",
+  "held": [
+   "cage-bar shield",
+   "cudgel"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the cage-bar shield held upright before him on his left arm, the open manacles hanging, the cudgel low in his right hand, a contemptuous scowl",
+   "hurt": "knocked back on his left heel, the cage-bar shield jolted aside, the manacles rattling, the cudgel swung out wide, the tusks bared",
+   "cry": "feet planted wide, the cage-bar shield braced before him, the cudgel raised in his right fist to head height, a heavy bellowed threat",
+   "kneel": "down on his right knee, the cage-bar shield planted upright before him, the cudgel across his thigh, a heavy scowl through the bars",
+   "windup": "feet planted wide, the cage-bar shield held to his chest, the cudgel drawn back upright beside his right ear, the shoulders hunched",
+   "attack": "a heavy step to the right, the cage-bar shield held to his chest, the cudgel clubbed down and forward at full reach, past the end of its swing",
+   "corpse": "crumpled dead on his side, knees drawn up, the cage-bar shield fallen across him, the eyes blank, the cudgel dropped from his open hand",
+   "castWindup": "feet braced wide, the cage-bar shield drawn tight before his body, the shoulder set into it, the cudgel low, the head down",
+   "cast": "a hard step to the right, the cage-bar shield slammed forward at full reach on his left arm, the manacles swinging, the cudgel low at his side"
+  }
+ },
+ {
+  "name": "The Unbroken Wall",
+  "rank": "boss",
+  "archetype": "Guardian",
+  "held": [
+   "wall-shield",
+   "iron bar"
+  ],
+  "poses": {
+   "idle": "bare feet planted wide, the wall-shield standing upright before him, chained to his left wrist cuff, the iron bar low in his right hand, a hollow stare",
+   "hurt": "rocked back on his heels, the wall-shield jolted aside on its chain, the iron bar held out wide, the empty eyes unchanged",
+   "cry": "bare feet planted wide, the wall-shield braced before him, the iron bar raised in his right fist to head height, a wordless roar",
+   "kneel": "down on his right knee, the wall-shield planted upright before him, the iron bar across his thigh, the hollow eyes on the right",
+   "windup": "bare feet planted wide, the wall-shield held before his chest, the iron bar drawn back upright beside his right shoulder, unblinking",
+   "attack": "a heavy step to the right, the wall-shield held to his chest, the iron bar swung down and forward at full reach, past the end of its swing",
+   "corpse": "slumped dead on his knees behind the wall-shield standing upright, the head bowed against it, the arms limp, the eyes blank, the iron bar at his feet",
+   "castWindup": "bare feet braced wide, the wall-shield drawn in tight before him on its chain, the shoulder set behind it, the iron bar low",
+   "cast": "a crushing stride to the right, the wall-shield driven forward at full reach on his left arm, its chain taut, the iron bar low at his side"
+  },
+  "splash": {
+   "expression": "a hollow, unblinking stare straight through the viewer, the pale eyes empty, the jaw slack and heavy",
+   "pose": "standing immovable behind the wall-shield planted upright on the ground before him, both arms spread along its top edge, the iron bar in his right hand, the hollow eyes fixed on the viewer"
+  }
+ },
+ {
+  "name": "Ball-and-chain thrall",
+  "rank": "normal",
+  "archetype": "Heavyweight",
+  "held": [
+   "iron ball"
+  ],
+  "poses": {
+   "idle": "bare clawed feet planted wide, the iron ball resting at his right foot, its chain wound short round both fists, the tail low, a foaming snarl",
+   "hurt": "rocked back on his heels, the iron ball swinging loose on its chain, the left arm up to guard, the ears flat, the fangs bared",
+   "cry": "bare clawed feet planted wide, the iron ball at his feet, the chain gripped in his right fist, the muzzle thrown up in a howl",
+   "kneel": "down on his left knee, both hands on the chain, the iron ball on the ground before him, the head low, a foaming snarl right",
+   "windup": "bare clawed feet planted wide, the iron ball hauled up against his chest by its chain, the body twisted to the left, ready to swing",
+   "attack": "a huge stride to the right, the body turned with the swing, the iron ball flung out level on its chain at full reach, the chain taut",
+   "corpse": "crumpled dead on his side, knees drawn up, the tail limp, the eyes rolled blank, the iron ball lying by his open hand on its slack chain",
+   "castWindup": "bare clawed feet planted wide, the iron ball hoisted to chest height on its short chain in both fists, about to slam it down",
+   "cast": "crouched low on bent knees, the iron ball slammed down into the ground at arm's length to the right, both fists on the chain, howling"
+  }
+ },
+ {
+  "name": "The Oarsman",
+  "rank": "boss",
+  "archetype": "Heavyweight",
+  "held": [
+   "oar"
+  ],
+  "poses": {
+   "idle": "bare clawed feet planted wide, the oar held upright beside him in his right hand, its iron-shod blade at his feet, the tail curled, a murderous glare",
+   "hurt": "rocked back on his heels, the oar tilting in his right hand, the left arm raised, the snout grimacing, the gold eyes burning",
+   "cry": "bare clawed feet planted wide, the oar stood upright beside him, the left fist pounding his chest, the jaws wide in a roar",
+   "kneel": "down on his left knee, both hands on the oar planted upright beside him, the tail heaped round him, a murderous glare right",
+   "windup": "bare clawed feet planted wide, the oar held upright before him in both hands, the body twisted back to the left, ready to sweep",
+   "attack": "a long pulling stroke to the right, the front foot planted, the oar swept level in both hands at full reach, the iron-shod blade leading",
+   "corpse": "slumped dead on his knees against the oar stuck upright beside him, the snout hung, the tail limp, the eyes blank",
+   "castWindup": "bare clawed feet planted wide, the oar held upright before his chest in both hands, its blade at chin height, about to bring it down",
+   "cast": "crouched low on bent knees, the oar slammed blade-first into the ground at arm's length to the right, both hands on the loom"
+  },
+  "splash": {
+   "expression": "a burning, murderous glare at the viewer, the gold eyes smouldering, the jaws shut in silent rage",
+   "pose": "a slow pulling stroke toward the viewer, the oar swept low across the panel from corner to corner in both hands, the chains taut on his shoulders, the clawed feet planted wide"
+  }
+ },
+ {
+  "name": "Sickle snatcher",
+  "rank": "normal",
+  "archetype": "Rogue",
+  "held": [
+   "sickles"
+  ],
+  "poses": {
+   "idle": "a low crouch, feet apart, the sickles held in both hands before her chest, the blades hooked forward, a cold relishing stare right",
+   "hurt": "skidding back on her left foot, the sickles flung out wide in both hands, the body twisted away, the lips pulled tight",
+   "cry": "feet apart in a crouch, the sickles crossed before her face at head height, the eyes cold above them, a low hiss",
+   "kneel": "down on her right knee, the sickles held low, one hooked into the ground, the other ready at her hip, cold eyes on the right",
+   "windup": "a deep crouch, the left foot forward, the sickles drawn in across her chest in both hands, the shoulders coiled",
+   "attack": "a low hooking lunge to the right, the front knee bent, both sickles reaped forward at full reach at ankle height, the points hooked in",
+   "corpse": "crumpled dead on her side, knees drawn up, the knot of hair undone, the eyes blank, the sickles fallen beside her",
+   "castWindup": "feet apart in a low crouch, the sickles held reversed and crossed at her chest, the elbows tucked, the weight on the back foot",
+   "cast": "a darting dash to the right, the front foot planted, both arms swept out at full reach, the sickles hooking inward in a crossing cut"
+  }
+ },
+ {
+  "name": "The Leashed Blade",
+  "rank": "boss",
+  "archetype": "Rogue",
+  "held": [
+   "hook-blades"
+  ],
+  "poses": {
+   "idle": "bare feet apart in a crouch, the hook-blades held low in both hands, their chain slack between them, the tail lashing, a bared-fang snarl",
+   "hurt": "spun back on her left foot, the hook-blades flung out wide, the chain snapping taut, the ears flat, a hateful hiss",
+   "cry": "bare feet apart, the hook-blades raised in both fists to head height, the chain pulled taut between them, a hateful snarl right",
+   "kneel": "down on her right knee, the hook-blades crossed low before her, the chain on the ground, the tail lashing, a snarl right",
+   "windup": "up on the balls of her bare feet, the hook-blades crossed before her chest, the chain coiled round one wrist, ready to spring",
+   "attack": "a leaping slash to the right, the front foot landing, one of the hook-blades flung out at full reach on its chain, the other in her fist",
+   "corpse": "crumpled dead on her side, knees drawn up, the tail limp, the eyes blank, the hook-blades fallen beside her in a tangle of chain",
+   "castWindup": "a low crouch, bare feet wide, the hook-blades held at her hips, the chain swung in a short loop before her, the eyes fixed right",
+   "cast": "a spinning step to the right, the body turned, both hook-blades slashing out at full reach in turn, the chain swept level between them"
+  },
+  "splash": {
+   "expression": "a bared-fang, hateful snarl at the viewer, the green eyes slitted, the ears flat back",
+   "pose": "a low feral crouch on all fours toward the viewer, the hook-blades in both fists, the chain stretched between them, the long broken leash chain trailing from her collar, the tail high"
+  }
+ },
+ {
+  "name": "Collared cleaver",
+  "rank": "normal",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "cleaver-sword"
+  ],
+  "poses": {
+   "idle": "bare feet apart, the cleaver-sword held low in his right hand at his side, the left hand open and empty, a grim joyless glare right",
+   "hurt": "knocked back on his left foot, the cleaver-sword swung out wide, the left arm up to guard, the jaw clenched",
+   "cry": "bare feet apart, the cleaver-sword raised in his right fist to head height, the left fist clenched, a dull flat shout",
+   "kneel": "down on his right knee, the cleaver-sword planted point-down beside him, both hands on the hilt, a grim glare right",
+   "windup": "bare feet apart, the left foot forward, the cleaver-sword drawn back upright beside his right shoulder, the eyes dull",
+   "attack": "a heavy step to the right, the cleaver-sword chopped down and forward at full reach in his right hand, past the end of its swing",
+   "corpse": "fallen dead to his knees and folded forward, the forehead on the ground, the arms limp, the eyes blank, the cleaver-sword beside him",
+   "castWindup": "bare feet planted apart, the cleaver-sword held low across his body in both hands, the edge turned up, the eyes dull",
+   "cast": "a step to the right, the cleaver-sword hacked level at full reach in both hands, then held past the end of its swing, the face empty"
+  }
+ },
+ {
+  "name": "The Overseer",
+  "rank": "boss",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "falchion"
+  ],
+  "poses": {
+   "idle": "feet together, the falchion held low in her right hand, the hooked point at her boot, the left hand on her hip, the tail still, a cold satisfied smile",
+   "hurt": "rocked back on her left heel, the falchion swept aside, the coat swinging, the black ears flat, the red lips curled",
+   "cry": "feet apart, the falchion raised in her right hand to head height, the left hand on her hip, a cold quiet order",
+   "kneel": "down on her right knee, the falchion planted point-down beside her, both hands on the guard, the eyes heavy-lidded and cold",
+   "windup": "feet apart, the left foot forward, the falchion drawn back upright beside her right shoulder, the left hand reaching right",
+   "attack": "a measured step to the right, the falchion swept level at full reach in a hooking draw-cut, the hooked point leading",
+   "corpse": "crumpled dead on her side, the legs folded together, the tail limp, the eyes blank, the falchion fallen from her open hand",
+   "castWindup": "feet apart, the falchion held low before her, the hooked point turned up, the left hand reaching out to grab",
+   "cast": "a step to the right, the left hand thrust out at full reach to grab, the falchion hooked forward beside it to drag the enemy in"
+  },
+  "splash": {
+   "expression": "a cold, satisfied smile at the viewer, the heavy-lidded eyes pitiless, the dark red lips barely parted",
+   "pose": "a poised walk toward the viewer, the falchion drawn back low at her right hip, the left hand reaching out toward the viewer with the fingers curled to grab, the tail curving"
+  }
+ },
+ {
+  "name": "Harpoon-bow taker",
+  "rank": "normal",
+  "archetype": "Sniper",
+  "held": [
+   "crossbow"
+  ],
+  "poses": {
+   "idle": "feet apart, the crossbow held upright in his right hand beside him, the barbed bolt in place, the coil of line at his hip, an emotionless stare",
+   "hurt": "stepping back on his left foot, the crossbow tilted in both hands, the line loose, the left arm raised, wincing",
+   "cry": "feet planted apart, the crossbow raised upright in his right fist to head height, the left hand pointing right, a cold shout",
+   "kneel": "down on his right knee, the crossbow resting across his thigh, the line coiled at his hip, a patient stare right",
+   "windup": "feet apart side-on, the crossbow pulled up to his shoulder in both hands, the barbed bolt aimed right, the line on its reel",
+   "attack": "feet set side-on, the crossbow levelled at his shoulder at full reach to the right, the barbed bolt just loosed, the line running out",
+   "corpse": "crumpled dead on his side, knees drawn up, the eyes blank, the crossbow fallen beside him, the coil of line tangled round his legs",
+   "castWindup": "down on one knee, the crossbow braced on his raised knee, the barbed bolt tilted up toward the right, the eyes narrowed",
+   "cast": "down on one knee, the crossbow aimed high up to the right, the barbed bolt just loosed toward the sky, the line paying out"
+  }
+ },
+ {
+  "name": "The Long Reel",
+  "rank": "boss",
+  "archetype": "Sniper",
+  "held": [
+   "harpoon arbalest"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the harpoon arbalest stood upright beside her, its stock on the ground, her right hand on the winch, a cold hungry stare",
+   "hurt": "rocked back on her heels, the harpoon arbalest tilting in her right hand, the cape flaring, the tusks bared",
+   "cry": "feet planted apart, the harpoon arbalest stood upright in her right hand, the left fist raised to shoulder height, a hungry shout",
+   "kneel": "down on her right knee, leaning on the harpoon arbalest stood upright beside her, the cape pooled round her, a cold stare right",
+   "windup": "feet braced side-on, the harpoon arbalest hefted at her hip in both hands, tilted steeply up, the harpoon laid, the eyes on the right",
+   "attack": "feet braced wide, the harpoon arbalest levelled at her shoulder at full reach to the right, the harpoon just loosed, the line uncoiling",
+   "corpse": "slumped dead sitting against the harpoon arbalest stood upright, the legs folded, the head hung, the braid over her shoulder, the eyes blank",
+   "castWindup": "feet planted wide, the harpoon arbalest braced at her hip, both hands on the brass winch, cranking it round, the jaw set",
+   "cast": "feet planted wide and leaning back, the harpoon arbalest braced at her hip, both hands hauling the winch, the line taut out to the right"
+  },
+  "splash": {
+   "expression": "a cold, hungry stare down the line at the viewer, the narrow yellow eyes fixed, the tusks bared in a greedy smile",
+   "pose": "leaning back against the pull, the harpoon arbalest braced on her hip and aimed at the viewer, one hand cranking the brass winch reel, the feet set wide, the cape swinging"
+  }
+ },
+ {
+  "name": "Sleep-bolt taker",
+  "rank": "normal",
+  "archetype": "Shooter",
+  "held": [
+   "repeating crossbow"
+  ],
+  "poses": {
+   "idle": "feet apart, the repeating crossbow held across her body at the ready, the bolt box on top, the left hand on the lever, a slow sadistic stare",
+   "hurt": "rocked back on her left heel, the repeating crossbow swung aside, the braid flying, the teeth gritted",
+   "cry": "feet planted apart, the repeating crossbow raised upright in her right fist, the left hand on her hip, a cruel mocking laugh",
+   "kneel": "sunk low with her legs folded to one side, the skirt drawn round them, the repeating crossbow across her lap, a sadistic stare right",
+   "windup": "feet apart side-on, the repeating crossbow pulled up to her shoulder, the left hand working the lever, the eyes narrowed right",
+   "attack": "feet set side-on, the repeating crossbow levelled at full reach to the right, a drugged bolt just loosed, the left hand on the lever",
+   "corpse": "crumpled dead on her side, the legs folded together, the braid across her face, the eyes blank, the repeating crossbow fallen beside her",
+   "castWindup": "feet apart, the repeating crossbow at her hip, the left hand pumping the lever, the bolt box tipped forward, a cruel smile",
+   "cast": "feet apart, the repeating crossbow swept level from the hip at full reach to the right, the lever pumping, bolts loosed one after another"
+  }
+ },
+ {
+  "name": "The Sleep Merchant",
+  "rank": "boss",
+  "archetype": "Shooter",
+  "held": [
+   "crossbow"
+  ],
+  "poses": {
+   "idle": "feet apart, the double crossbow held across his body at the ready, both bolt boxes on top, the long braid hanging, a greedy calculating glare",
+   "hurt": "rocked back on his heels, the double crossbow swung aside, the silk coat flaring, the lip curled in anger",
+   "cry": "feet planted apart, the double crossbow raised upright in his right fist, the left hand smoothing his mustache, a cold sneer",
+   "kneel": "down on his right knee, the double crossbow across his thigh, the coat spread round him, a greedy glare right",
+   "windup": "feet apart side-on, the double crossbow pulled up to his shoulder in both hands, both bolt boxes aimed right",
+   "attack": "feet set side-on, the double crossbow levelled at full reach to the right, both bolts just loosed, the body unmoved",
+   "corpse": "slumped dead on his knees and folded forward, the arms limp, the braid fallen over his face, the double crossbow before him",
+   "castWindup": "feet apart, the double crossbow at his hip, the left hand working both levers, the bolt boxes tipped forward, eyes narrowed",
+   "cast": "feet apart, the double crossbow swept level from the hip at full reach to the right, both levers pumping, a cold greedy sneer"
+  },
+  "splash": {
+   "expression": "a greedy, calculating glare at the viewer, the thin mustache lifted by a cold sneer, the black eyes appraising",
+   "pose": "an unhurried sidelong stance, the feet apart, the double crossbow held one-handed and aimed at the viewer, the left hand at his coat of brass coins, the long braid hanging"
+  }
+ },
+ {
+  "name": "Net-thrower",
+  "rank": "normal",
+  "archetype": "Thrower",
+  "held": [
+   "net"
+  ],
+  "poses": {
+   "idle": "feet apart in a crouch, the weighted net gathered in both hands before him, the bolas hanging at his belt, the tail swishing, a sly predatory stare",
+   "hurt": "stepping back on his left foot, the net clutched to his chest, the ears flat, the whiskers back, wincing",
+   "cry": "feet planted apart, the net raised in both fists to head height, the weights swinging, a sly yowl right",
+   "kneel": "down on his right knee, the net gathered in his lap, the bolas at his belt, the tail curled round, a sly stare right",
+   "windup": "feet apart, the left foot forward, the net gathered in a loop beside his right shoulder, the left hand holding its edge",
+   "attack": "a hard step to the right, the right arm flung forward at full reach, the net just opening as it leaves the hand, the weights spreading",
+   "corpse": "crumpled dead on his side, knees drawn up, the tail limp, the eyes blank, the net tangled round his legs",
+   "castWindup": "a low crouch, feet wide, the net hung over his left arm, the bolas pulled from his belt and swung in his right hand beside his head",
+   "cast": "a hard lunge to the right, the right arm thrown forward at full reach, the bolas just leaving the hand, the net over his left arm"
+  }
+ },
+ {
+  "name": "The Net Queen",
+  "rank": "boss",
+  "archetype": "Thrower",
+  "held": [
+   "net"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the hooked net gathered in both hands before her, the bolas at her belt, the tail curling, a hungry sadistic stare",
+   "hurt": "rocked back on her left foot, the net clutched to her chest, the long hair flying, the tail lashing, a snarl",
+   "cry": "feet planted apart, the net held up in both fists at head height, the iron hooks dangling, a cruel hungry laugh",
+   "kneel": "sunk low with her legs folded to one side, the skirt drawn round them, the net in her lap, a sadistic stare right",
+   "windup": "feet planted apart, the net gathered up in a wide loop beside her right shoulder, the left hand holding its hooked edge",
+   "attack": "a sweeping stride to the right, both arms flung forward at full reach, the net just spreading open as it leaves her hands, the hooks wide",
+   "corpse": "crumpled dead on her side, the legs folded together, the tail limp, the eyes blank, the net heaped over her",
+   "castWindup": "feet planted apart, the net over her left arm, two bolas pulled from her belt and swung together in her right hand beside her head",
+   "cast": "a hard step to the right, the right arm thrown forward at full reach, two bolas just leaving the hand together, the net on her left arm"
+  },
+  "splash": {
+   "expression": "a hungry, sadistic stare at the viewer, the gold slit eyes gleaming, the lips curled in a cruel smile",
+   "pose": "mid-throw, both arms swept up and out, the hooked net spreading wide above her toward the viewer, the body arched forward, the tail curled behind, the feet apart"
+  }
+ },
+ {
+  "name": "Stupor brewer",
+  "rank": "normal",
+  "archetype": "Alchemist",
+  "held": [
+   "powder egg"
+  ],
+  "poses": {
+   "idle": "feet together, the powder egg held up in her right hand at chest height, the left hand on the basket at her hip, a languid venomous stare",
+   "hurt": "stepping back on her left foot, the powder egg cupped to her chest, the left arm raised, the silver pins slipping, wincing",
+   "cry": "feet apart, the powder egg raised in her right fist to head height, the left hand on the basket, a soft cold laugh",
+   "kneel": "down on one knee, the gown drawn round her legs, the powder egg held in both hands, a languid stare right",
+   "windup": "feet apart, the left foot forward, the right hand drawing the powder egg back beside her ear, the left arm pointing right",
+   "attack": "feet apart, the body turned, the right arm swept low and level at full reach in a sidearm toss, the powder egg just leaving the fingers",
+   "corpse": "crumpled dead on her side, the legs folded together, the eyes blank, the basket tipped, a powder egg rolled from her open hand",
+   "castWindup": "feet together, a second powder egg from the basket, the two held up together in her right hand at head height",
+   "cast": "feet apart, the right arm swung up and forward at full reach, the powder egg lobbed high toward the right, the left hand on the basket"
+  }
+ },
+ {
+  "name": "The Poppy Baron",
+  "rank": "boss",
+  "archetype": "Alchemist",
+  "held": [
+   "caged pot"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the caged pot held up in his right hand at chest height, the bandolier of clay pots across his chest, a gloating greedy leer",
+   "hurt": "rocked back on his heels, the caged pot hugged to his belly, the fur hat knocked askew, the moustache bristling",
+   "cry": "feet planted wide, the caged pot raised in his right fist to head height, the left hand slapping his belly, a booming laugh",
+   "kneel": "down on his left knee, the caged pot held in his lap, the bandolier hanging, the belly heaving, a greedy leer right",
+   "windup": "feet planted wide, the left foot forward, the right hand drawing the caged pot back beside his ear, the left arm pointing right",
+   "attack": "a heavy stride to the right, the right arm thrown forward at full reach, the hand just opened as the caged pot leaves it",
+   "corpse": "slumped dead sitting with his legs folded, the belly sagging, the head lolled, the eyes blank, the caged pot rolled from his open hand",
+   "castWindup": "feet planted wide, a small clay pot from the bandolier raised to his lips in his left hand, the caged pot in his right",
+   "cast": "feet planted wide, the empty clay pot tossed aside, the chest puffed out, the caged pot thrust out at full reach to the right, roaring"
+  },
+  "splash": {
+   "expression": "a gloating, greedy leer at the viewer, the pale eyes small and hungry, the moustache curled over a cruel smile",
+   "pose": "leaning back with the belly thrust out toward the viewer, the caged pot held out at arm's length to the viewer, the left thumb hooked in the bandolier, the feet planted wide"
+  }
+ },
+ {
+  "name": "Chain binder",
+  "rank": "normal",
+  "archetype": "Hexer",
+  "held": [
+   "rod"
+  ],
+  "poses": {
+   "idle": "feet apart, the rod held up in her right hand at chest height, the iron ring pointed right, the left hand on her sash, a narrow sadistic glare",
+   "hurt": "stepping back on her left foot, the rod swept aside, the chain rattling, the wolf ears flat, the teeth bared",
+   "cry": "feet apart, the rod raised in her right fist to head height, the chain swinging, the left fist clenched, a cruel laugh",
+   "kneel": "down on her right knee, the rod held across her thigh, the tail curled round, a sadistic glare right",
+   "windup": "feet apart, the left foot forward, the rod drawn back upright beside her right cheek, the left hand on her sash",
+   "attack": "a quick step to the right, the rod lashed forward at full reach in her right hand, the iron ring at its tip leading",
+   "corpse": "crumpled dead on her side, knees drawn up, the tail limp, the eyes blank, the rod fallen from her open hand",
+   "castWindup": "feet apart, the rod held upright before her face, the left hand pulling a loop of its chain taut, the eyes narrowed",
+   "cast": "feet apart, the rod thrust out at full reach to the right, the iron ring aimed at the enemy, the left hand clenched as if pulling a chain"
+  }
+ },
+ {
+  "name": "The Chainweaver",
+  "rank": "boss",
+  "archetype": "Hexer",
+  "held": [
+   "sceptre"
+  ],
+  "poses": {
+   "idle": "feet together, the sceptre held upright in her right hand beside her, the tiny manacles hanging at head height, the left hand at her collar, an imperious stare",
+   "hurt": "rocked back on her left heel, the sceptre tilted, the manacles clinking, the gloved left hand raised, the red mouth hard",
+   "cry": "feet apart, the sceptre raised upright in her right hand, the left hand pointing right, a cold regal command",
+   "kneel": "down on her right knee, the gown drawn round her legs, leaning on the sceptre planted upright, a contemptuous stare right",
+   "windup": "feet apart, the sceptre drawn upright in close to her body in both hands, the manacles beside her face",
+   "attack": "a regal step to the right, the sceptre swung forward at full reach in her right hand, the hanging manacles flung toward the enemy",
+   "corpse": "crumpled dead on her side, the legs folded together, the gown spread, the eyes blank, the sceptre fallen beside her",
+   "castWindup": "feet together, the sceptre held upright before her, the gloved left hand raised beside it, palm out, the eyes heavy-lidded",
+   "cast": "feet apart, the sceptre held upright in her right hand, the gloved left arm thrust out at full reach to the right, the fingers closing like a fist"
+  },
+  "splash": {
+   "expression": "an imperious, contemptuous stare down at the viewer, the dark heavy-lidded eyes weighing the viewer as stock",
+   "pose": "a slow regal turn toward the viewer, the sceptre held out across the panel, its tiny manacles swinging toward the viewer, the gloved left hand raised to her collar of iron links"
+  }
+ },
+ {
+  "name": "Collared war-mage",
+  "rank": "normal",
+  "archetype": "Area Damage Wizard",
+  "held": [
+   "staff"
+  ],
+  "poses": {
+   "idle": "rope-wrapped feet together, the staff held upright in his right hand, chained to his left wrist, the caged crystal above his head, a hollow empty stare",
+   "hurt": "stepping back on his left foot, the staff tilted on its chain, the long hair flung over his face, the eyes empty",
+   "cry": "feet apart, the staff raised upright in his right fist, the chain pulled taut from his left wrist, the mouth open in a hollow cry",
+   "kneel": "down on his right knee, leaning on the staff planted upright, the chain hanging from his wrist, the hollow eyes on the right",
+   "windup": "feet apart, the staff drawn upright across his body in both hands, the chain looped between, the caged crystal beside his left shoulder",
+   "attack": "a stiff step to the right, the staff swung forward in a wide arc at full reach, the chain trailing from his wrist, the caged crystal leading",
+   "corpse": "crumpled dead on his side, knees drawn up, the hair over his face, the eyes blank, the staff fallen beside him still chained to his wrist",
+   "castWindup": "feet apart, the staff held upright before him, the chained left hand raised beside the caged crystal, palm out, the eyes empty",
+   "cast": "feet apart, the staff thrust forward at full reach to the right, the caged crystal pointed at the enemy, the chain taut from his wrist"
+  }
+ },
+ {
+  "name": "The Auctioneer",
+  "rank": "boss",
+  "archetype": "Area Damage Wizard",
+  "held": [
+   "staff"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the staff held upright in his right hand beside him, the bell and gavel above his head, the left hand on his belly, a broad gloating grin",
+   "hurt": "rocked back on his heels, the staff tilted, the bell swinging, the coat flaring, the beard bristling, a snarl",
+   "cry": "feet planted wide, the staff raised upright in his right fist, the left arm flung out to the right, the mouth wide calling a sale",
+   "kneel": "down on his left knee, leaning on the staff planted upright beside him, the coat pooled round him, a gloating glare right",
+   "windup": "feet planted wide, the staff drawn upright across his chest in both hands, the gavel head beside his left shoulder",
+   "attack": "a heavy step to the right, the staff swung down and forward at full reach, the gavel head leading, past the end of its swing",
+   "corpse": "slumped dead on his knees and folded forward, the turban tipped off, the arms limp, the eyes blank, the staff fallen beside him",
+   "castWindup": "feet planted wide, the staff held upright before him, the left hand ringing the bell at its top, a broad gloating grin",
+   "cast": "feet planted wide, the staff swung forward and up to the right at full reach, the bell at its top shaken at the enemy, booming"
+  },
+  "splash": {
+   "expression": "a broad, gloating grin at the viewer, the dark eyes greedy, the oiled beard thrust out, pricing the viewer",
+   "pose": "a booming step toward the viewer with the left arm flung wide, the staff held up beside him with the bell ringing, the right hand pointing a gavel finger at the viewer"
+  }
+ },
+ {
+  "name": "Collar-caster",
+  "rank": "normal",
+  "archetype": "Single Target Wizard",
+  "held": [
+   "manacle"
+  ],
+  "poses": {
+   "idle": "feet together, the open manacle held out in her right hand at chest height, the left hand on her sash, the tail still, a cold narrowed stare",
+   "hurt": "stepping back on her left foot, the manacle clutched to her chest, the cat ears flat, the eyes squeezed shut",
+   "cry": "feet apart, the open manacle raised in her right hand to head height, the left hand pointing right, a cold hiss",
+   "kneel": "down on her right knee, the open manacle held out to the right, the left hand braced on her thigh, a cold stare",
+   "windup": "feet apart side-on, the manacle drawn back beside her right cheek, its jaws open, the left arm out level toward the right",
+   "attack": "a step to the right, the right arm thrust out at full reach, the open manacle snapped forward at the enemy, the jaws wide",
+   "corpse": "crumpled dead on her side, knees drawn up, the tail limp, the eyes blank, the manacle fallen from her open hand",
+   "castWindup": "feet apart, the manacle held at her chest, the left hand raised beside it, palm out, the slit pupils narrowed",
+   "cast": "feet apart, the manacle held at her hip, the left arm thrust out at full reach to the right, the palm open toward the enemy"
+  }
+ },
+ {
+  "name": "The Buyer",
+  "rank": "boss",
+  "archetype": "Single Target Wizard",
+  "held": [
+   "cane"
+  ],
+  "poses": {
+   "idle": "feet together, both hands resting on the cane planted before him, the amber knob under his palms, the tail curled, a bored contemptuous stare",
+   "hurt": "stepping back on his heels, the cane swept aside, the coat flaring, the snout wrinkled in distaste",
+   "cry": "feet apart, the cane raised in his right hand to head height, the left hand at his waistcoat, a cold bored drawl",
+   "kneel": "down on his right knee, leaning on the cane planted upright beside him, the coat spread, a contemptuous stare right",
+   "windup": "feet apart, the cane drawn back upright beside his right cheek, the amber knob beside his face, the eyes half-lidded",
+   "attack": "an idle step to the right, the cane thrust out at full reach in his right hand, the amber knob pointed at the enemy",
+   "corpse": "crumpled dead on his side, knees drawn up, the tail limp, the eyes blank, the cane fallen from his open hand",
+   "castWindup": "feet together, the cane held upright in his right hand, the left claw raised beside it, palm out, a bored stare",
+   "cast": "feet together, the cane planted beside him, the left arm thrust out at full reach to the right, the palm open toward the enemy, unhurried"
+  },
+  "splash": {
+   "expression": "a bored, contemptuous stare down the glossy snout at the viewer, the green eyes half-lidded and cold",
+   "pose": "standing perfectly still with both hands stacked on the amber knob of the cane planted before him, the head tilted, looking down at the viewer, the long tail curled round his feet"
+  }
+ },
+ {
+  "name": "Pit-brawler thrall",
+  "rank": "normal",
+  "archetype": "Frontline Mage",
+  "held": [
+   "cestus"
+  ],
+  "poses": {
+   "idle": "bare feet apart in a boxer's stance, the cestus gauntlets raised before her face, the left fist forward, a fierce hate-filled glare",
+   "hurt": "rocked back on her left foot, the cestus gauntlets thrown up to guard her face, the teeth gritted",
+   "cry": "bare feet planted apart, both cestus gauntlets raised at head height, the knuckles knocked together, a fierce shout",
+   "kneel": "down on her right knee, one cestus gauntlet braced on the ground, the other raised to guard, a hateful glare right",
+   "windup": "bare feet apart, the right cestus gauntlet drawn back beside her chin, the left fist forward, the shoulders coiled",
+   "attack": "a driving lunge to the right, the front foot planted, the right cestus gauntlet punched out at full reach, the left fist at her chin",
+   "corpse": "crumpled dead on her side, knees drawn up, the arms limp, the cestus gauntlets heavy on the ground, the eyes blank",
+   "castWindup": "bare feet planted wide, both cestus gauntlets pulled in close before her chest, the fists clenched, the head down",
+   "cast": "a low step to the right, both cestus gauntlets thrust out together at full reach, the knuckles leading, the body behind them"
+  }
+ },
+ {
+  "name": "The Shackled Titan",
+  "rank": "boss",
+  "archetype": "Frontline Mage",
+  "held": [
+   "stock halves"
+  ],
+  "poses": {
+   "idle": "bare feet planted wide, the stock halves locked on both forearms, the fists raised before his chest, a wrathful bellowing glare",
+   "hurt": "rocked back on his heels, the stock halves thrown up before his face, the tusks bared, the red eyes burning",
+   "cry": "bare feet planted wide, the stock halves smashed together before his chest at head height, the jaws wide in a roar",
+   "kneel": "down on his right knee, one of the stock halves braced on the ground, the other raised, the head low, glaring right",
+   "windup": "bare feet planted wide, the right arm drawn back across his chest, one of the stock halves beside his left shoulder",
+   "attack": "a crushing stride to the right, the right arm swung level at full reach, the stock halves clubbing through, past the end of the swing",
+   "corpse": "slumped dead on his knees and folded forward, the stock halves heavy on the ground before him, the arms limp, the eyes blank",
+   "castWindup": "bare feet planted wide, both arms raised before his chest, the stock halves pressed together, about to slam them down",
+   "cast": "crouched low on bent knees, both arms slammed down into the ground at arm's length to the right, the stock halves striking together"
+  },
+  "splash": {
+   "expression": "a wrathful, bellowing roar at the viewer, the broken tusks bared, the red eyes burning with rage",
+   "pose": "straining forward toward the viewer with both arms flung wide, the stock halves on his forearms, the broken chains swinging, the chest heaving, the feet planted wide"
+  }
+ },
+ {
+  "name": "Pace drummer",
+  "rank": "normal",
+  "archetype": "Support Mage",
+  "held": [
+   "drum"
+  ],
+  "poses": {
+   "idle": "bare feet planted wide, the drum at his left hip on its strap, a stick in each hand poised over the drumhead, the tail low, a pitiless glare",
+   "hurt": "rocked back on his heels, the drum jolted on its strap, the sticks flung out wide, the snout grimacing",
+   "cry": "bare feet planted wide, the drum at his hip, both sticks raised to head height, the jaws wide in a roar",
+   "kneel": "down on his left knee, the drum resting on the ground beside him, a stick held in each fist, a pitiless glare right",
+   "windup": "bare feet planted wide, the drum at his hip, both sticks drawn back across his chest, the shoulders turned",
+   "attack": "a heavy step to the right, the right stick swung at full reach like a club, the drum held at his hip, the left stick raised",
+   "corpse": "slumped dead sitting with his legs folded, the drum in his lap, the sticks dropped, the head hung, the eyes blank",
+   "castWindup": "bare feet planted wide, the drum swung forward on its strap, both sticks raised over the drumhead at chest height",
+   "cast": "bare feet planted wide, the drum thrust forward to the right at full reach of its strap, both sticks beating the drumhead, the jaws open"
+  }
+ },
+ {
+  "name": "The Drum-Master of the Pens",
+  "rank": "boss",
+  "archetype": "Support Mage",
+  "held": [
+   "war drum"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the war drum carried at his front on its harness, a heavy stick in each fist resting on the drumhead, a grim domineering glower",
+   "hurt": "rocked back on his heels, the war drum jolted on its harness, the sticks flung out wide, the ears flat, the fangs bared",
+   "cry": "feet planted wide, the war drum at his front, both sticks raised to head height, the muzzle thrown up in a howl",
+   "kneel": "down on his left knee, the war drum resting on the ground before him, the sticks in his fists on its rim, glaring right",
+   "windup": "feet planted wide, the war drum at his front, both sticks drawn back upright beside his shoulders, the chest swelling",
+   "attack": "a heavy step to the right, the war drum at his front, the right stick swung out at full reach like a club, the left on the rim",
+   "corpse": "slumped dead on his knees, the war drum on the ground before him, the arms limp over its rim, the head hung, the eyes blank",
+   "castWindup": "feet planted wide, the war drum at his front, both sticks raised at chest height over the drumhead, the eyes narrowed",
+   "cast": "feet planted wide, leaning to the right over the war drum, both sticks pounding the drumhead at full swing, the muzzle open toward the enemy"
+  },
+  "splash": {
+   "expression": "a grim, domineering glower at the viewer, the scarred muzzle wrinkled, the yellow eyes cold and merciless",
+   "pose": "pounding the war drum at his front with both sticks raised, the body leaning toward the viewer, the scarred muzzle open in a howl, the feet planted wide"
+  }
+ },
+ {
+  "name": "Whip-witch",
+  "rank": "normal",
+  "archetype": "Witch",
+  "held": [
+   "whip"
+  ],
+  "poses": {
+   "idle": "feet apart, the whip coiled in her right hand at her hip, the left hand on her waist, the half-cape hanging, a cruel eager smile",
+   "hurt": "rocked back on her left heel, the whip uncoiling in her hand, the half-cape flaring, the green eyes narrowed, a snarl",
+   "cry": "feet apart, the whip raised in her right hand to head height, the lash hanging, the left hand on her hip, a cruel laugh",
+   "kneel": "down on her right knee, the whip coiled in her lap, the left hand braced on the ground, a cruel smile right",
+   "windup": "feet apart side-on, the whip drawn back beside her right shoulder, the lash hanging behind her arm, the eyes eager",
+   "attack": "a step to the right, the right arm snapped forward, the whip lashed out level at full reach, the tip curling at the end of its reach",
+   "corpse": "crumpled dead on her side, the legs folded together, the eyes blank, the whip lying loose beside her open hand",
+   "castWindup": "feet apart, the whip held up before her face in both hands, stretched taut between them, the lips moving, a cruel smile",
+   "cast": "feet apart, the whip cracked down and forward to the right at full reach, the lash coiling at its end, the left hand at her hip"
+  }
+ },
+ {
+  "name": "The Mistress of Collars",
+  "rank": "boss",
+  "archetype": "Witch",
+  "held": [
+   "whip"
+  ],
+  "poses": {
+   "idle": "feet together, the whip coiled in her right hand at her hip, the keys hanging from its handle, the gloved left hand at her collar, a cold condemning stare",
+   "hurt": "rocked back on her left heel, the whip uncoiling, the keys jangling, the gown flaring, the plum lips curled",
+   "cry": "feet apart, the whip raised in her right hand to head height, the keys swinging, the left hand pointing right, a cold command",
+   "kneel": "down on her right knee, the gown drawn round her legs, the whip coiled in her lap, a condemning stare right",
+   "windup": "feet apart side-on, the whip drawn back beside her right shoulder, the keys at its handle, the lash hanging down her arm",
+   "attack": "a regal step to the right, the whip lashed out level at full reach, the tip curling at the end of its reach, the keys swinging",
+   "corpse": "crumpled dead on her side, the legs folded together, the long hair spread, the eyes blank, the whip lying beside her open hand",
+   "castWindup": "feet together, the whip coiled and held up before her face, the gloved left hand on the keys, the eyes half shut",
+   "cast": "feet apart, the whip's key-hung handle thrust out at full reach to the right, the lash hanging, the keys shaken at the enemy"
+  },
+  "splash": {
+   "expression": "a cold, condemning stare down at the viewer, the pale violet eyes unhurried and pitiless, the plum lips still",
+   "pose": "the whip uncoiled in a long curve across the panel from her raised right hand, the keys swinging at its handle, the gloved left hand held out toward the viewer, the gown sweeping"
+  }
+ },
+ {
+  "name": "Shield-thrall",
+  "rank": "normal",
+  "archetype": "Paladin",
+  "held": [
+   "shield",
+   "war-pick"
+  ],
+  "poses": {
+   "idle": "sandalled feet planted apart, the round shield held before him on his left arm, the war-pick low in his right hand, a fixed empty glare",
+   "hurt": "rocked back on his left foot, the shield jolted aside, the war-pick held out wide, the silver hair flying, the teeth gritted",
+   "cry": "sandalled feet planted apart, the shield braced, the war-pick raised in his right fist to head height, a hollow shout",
+   "kneel": "down on his right knee, the shield planted upright before him, the war-pick on his thigh, the dead grey eyes on the right",
+   "windup": "sandalled feet apart, the shield held before him, the war-pick drawn back upright beside his right shoulder",
+   "attack": "a step to the right, the shield held to his chest, the war-pick hooked level at full reach in a side blow, the point leading",
+   "corpse": "crumpled dead on his side, knees drawn up, the shield fallen over him, the eyes blank, the war-pick dropped from his open hand",
+   "castWindup": "sandalled feet planted wide, the shield raised before his chest, the war-pick held upright behind its rim, the head bowed in obedience",
+   "cast": "feet planted, the war-pick raised high at full reach up and to the right, the shield braced low before him, the face empty"
+  }
+ },
+ {
+  "name": "The Favoured One",
+  "rank": "boss",
+  "archetype": "Paladin",
+  "held": [
+   "tower shield",
+   "mace"
+  ],
+  "poses": {
+   "idle": "bare feet planted apart, the tower shield held before him on his left arm, the mace low in his right hand, the gilded chains on his chest, a fanatical glare",
+   "hurt": "rocked back on his heels, the tower shield jolted aside, the mace held out wide, the brass band slipping, a snarl of rage",
+   "cry": "bare feet planted apart, the tower shield braced, the mace raised in his right fist to head height, a wrathful cry of devotion",
+   "kneel": "down on his right knee, the tower shield planted upright before him, the mace on his thigh, a fanatical glare right",
+   "windup": "bare feet planted apart, the tower shield before him, the mace drawn low across his body to the left hip",
+   "attack": "a step to the right, the tower shield held to his chest, the mace swung up from below in a rising blow at full reach",
+   "corpse": "slumped dead on his knees behind the tower shield planted upright, the curly head bowed against it, the eyes blank, the mace at his feet",
+   "castWindup": "bare feet planted apart, the mace held upright before his face, kissed in devotion, the tower shield at his side",
+   "cast": "a firm step to the right, the mace raised up and forward at full reach to the right, the tower shield braced, the eyes blazing with devotion"
+  },
+  "splash": {
+   "expression": "a fanatical, wrathful glare at the viewer, the dark eyes hard with devotion, the jaw clenched",
+   "pose": "a deep forward lunge, the tower shield thrust toward the viewer on his left arm, the mace raised high in his right hand, the gilded chains catching the light, the bare feet braced"
+  }
+ },
+ {
+  "name": "Lizard-keeper",
+  "rank": "normal",
+  "archetype": "Animal Master",
+  "held": [
+   "goad",
+   "lizard"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the goad held upright in her right hand, the lizard crouched low at her feet on its chain, a cold hungry stare",
+   "hurt": "rocked back on her left foot, the goad flung out wide, the lizard hissing at her feet, the braids flying",
+   "cry": "feet planted apart, the goad raised in her right fist to head height, the lizard rearing at her feet with its jaws wide",
+   "kneel": "down on her right knee, leaning on the goad planted upright, the lizard pressed against her side, a hungry stare right",
+   "windup": "feet planted apart, the goad drawn back upright beside her right shoulder, the lizard coiled low at her feet, ready to lunge",
+   "attack": "a step to the right, the goad jabbed forward at full reach, the lizard lunging out beside her at the enemy, jaws open",
+   "corpse": "crumpled dead on her side, knees drawn up, the eyes blank, the goad fallen, the lizard lying limp beside her on its chain",
+   "castWindup": "feet planted apart, the goad held upright, the gauntleted left hand dragging the lizard's chain short at her feet",
+   "cast": "feet planted apart, the goad upright, the left arm flung out pointing right, the lizard beside her reared on its hind legs, its claws raking toward the right"
+  }
+ },
+ {
+  "name": "The Beastmonger",
+  "rank": "boss",
+  "archetype": "Animal Master",
+  "held": [
+   "whip",
+   "war-ape"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the whip coiled in his right hand, the war-ape hunched on its knuckles at his side, its head at his shoulder, a savage gloating leer",
+   "hurt": "rocked back on his heels, the whip flung out wide, the war-ape rearing in pain at his side, the tusks bared",
+   "cry": "feet planted wide, the whip raised in his right fist to head height, the war-ape beating its chest beside him, both roaring",
+   "kneel": "down on his left knee, the whip coiled on his thigh, the war-ape crouched at his side, both glaring right",
+   "windup": "feet planted wide, the whip drawn back beside his right shoulder, the war-ape crouched on its knuckles at his side, ready to charge",
+   "attack": "a heavy step to the right, the whip lashed out at full reach, the war-ape charging out beside him, its fists swinging at the enemy",
+   "corpse": "slumped dead sitting against the war-ape lying dead beside him, the legs folded, the head hung, the eyes blank, the whip fallen",
+   "castWindup": "feet planted wide, the whip coiled, the left hand yanking the war-ape's chain, the war-ape rising beside him, a gloating leer",
+   "cast": "feet planted wide, the whip pointed right at full reach, the war-ape reared up beside him, its iron-cuffed fists raised at the enemy"
+  },
+  "splash": {
+   "expression": "a savage, gloating leer at the viewer, the great tusks bared, the small red eyes greedy and cruel",
+   "pose": "the war-ape looming at his side on its knuckles, the whip cracking out across the panel toward the viewer from his right hand, the chain in his left fist, the belly thrust out"
+  }
+ }
+]
