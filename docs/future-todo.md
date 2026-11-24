@@ -311,3 +311,9 @@ So in production every enemy concept (each type × archetype × rank, Enemy Conc
 - **Genderless** (a spider, a blob, a chest): two clearly different versions.
 
 Each image carries a label: male, female, or the genderless set's version letter. A settings toggle can then turn either gender off, and the game draws only from what is left. v5 keeps one version a concept.
+
+## FT-035 — A more common item that raises a merc's highest skill star
+
+**Status:** todo, not designed · **Reported:** 2026-11-25
+
+The designer, verbatim: "pls put a todo: add a more common item that raises a merc's HIGHEST skill star rating." A cheaper, more common sibling of FT-010's very rare endgame star item: it works only on the merc's best skill (their highest-starred one), so it deepens a specialist instead of patching a weak skill. Design it inside FT-010's family (with FT-012's orbs): its rarity and what that rarity caps (the star it can raise to), half a star or a whole one a use, the tie when two skills share the top star, where it drops, and how it moves the spine's rising worker star (D-0937, D-0950's assumed items a run).
