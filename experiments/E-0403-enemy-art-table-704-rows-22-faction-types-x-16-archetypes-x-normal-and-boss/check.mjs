@@ -111,9 +111,11 @@ for (const slug of (only.length ? only : present)) {
   out.push(`${slug}: ${p.length ? p.length + ' problem(s)' : 'ok'}  (${ppl.length} people)`); for (const x of p) out.push('  ' + x);
   if (p.length) bad++;
 }
-// cross-type: twists unique everywhere (point 288: families are few, so no cross-type family cap; the critics judge each type's own take)
+// cross-type: twists unique everywhere; one archetype-and-rank's persona family in at most 4 types (brief rule 3: no one idea per archetype across types)
 const all = Object.entries(T).flatMap(([s, rows]) => rows.map(r => [s, r])), cp = [];
 const tw = {}; for (const [s, r] of all) { const k = norm(r.twist); if (tw[k] && tw[k][0] !== s) cp.push(`twist repeated across types: ${tw[k].join('/')} and ${s}/${r.archetype}/${r.rank}`); tw[k] = [s, r.archetype, r.rank]; }
+const af = {}; for (const [s, r] of all) { const k = `${r.archetype}/${r.rank}/${norm(r.archetype_family)}`; (af[k] ??= []).push(s); }
+for (const [k, ss] of Object.entries(af)) if (ss.length > 4) cp.push(`${k}: family in ${ss.length} types (${ss.join(', ')}), at most 4`);
 out.push(`across ${present.length} types: ${cp.length ? cp.length + ' problem(s)' : 'ok'}`); for (const x of cp) out.push('  ' + x);
 if (cp.length) bad++;
 // info: the set-wide spread against the mercs'
