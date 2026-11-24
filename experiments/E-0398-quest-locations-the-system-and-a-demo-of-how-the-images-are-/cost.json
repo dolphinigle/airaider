@@ -89449,5 +89449,65 @@
    "total_tokens": 1163
   },
   "cost": 0.01076
+ },
+ {
+  "at": "2026-11-24T07:31:32.090Z",
+  "round": "bulk",
+  "tag": "waterside/insects/sheet-swimmer-at-a-burrow-mound",
+  "batch": "batch_6b0539bdf1ac8190afbbbadbfcd2116d",
+  "usage": {
+   "input_tokens": 1140,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 628
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1768
+  },
+  "cost": 0.01304
+ },
+ {
+  "at": "2026-11-24T07:31:32.103Z",
+  "round": "bulk",
+  "tag": "waterside/mermen/sheet-fisherman-in-a-coral-cage",
+  "batch": "batch_6b0539bdf1ac8190afbbbadbfcd2116d",
+  "usage": {
+   "input_tokens": 1146,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 634
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1774
+  },
+  "cost": 0.01305
+ },
+ {
+  "at": "2026-11-24T07:31:32.119Z",
+  "round": "bulk",
+  "tag": "waterside/dragons/sheet-sailor-tied-to-a-mast-stump",
+  "batch": "batch_6b0539bdf1ac8190afbbbadbfcd2116d",
+  "usage": {
+   "input_tokens": 1126,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 614
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1754
+  },
+  "cost": 0.013
  }
 ]

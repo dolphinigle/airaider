@@ -231,7 +231,7 @@ The designer's verdict on round 1: B and C look best, A is out, B is the pick, a
   - `bulk/` is git-ignored: the images and their reads.
   - No game integration yet. The enemy presentation comes next, and Claude stops and asks.
   - **The result (2026-11-24 ~07:40 UTC).**
-    - **Drawn:** all 230 LOCATIONs (22 enemy types and Slavers, × 10 location types): 4357 images on Batch, $35.34 (half the sync price; the slice's 72 trial images make it $36.67 in all). 2,778 rooms and 3,042 curios cut and read; the 3 last refusals (Waterside: a swimmer, a caged fisherman, a tied sailor) rewritten plainly and resubmitted.
+    - **Drawn:** all 230 LOCATIONs (22 enemy types and Slavers, × 10 location types): 4357 images on Batch, $35.34 (half the sync price; the slice's 72 trial images make it $36.67 in all). 2,778 rooms and 3,042 curios cut and read; the 3 last refusals (Waterside: a swimmer, a caged fisherman, a tied sailor) rewritten plainly, redrawn, cut and read: nothing is missing.
     - **Read:** every room and curio has its particle read (Haiku, about $0.0013 a read; the 39 types, glint and the new ones re-read where the looks name them); 0 reads failed in the final pass.
     - **Rooms marked** outdoor, sheltered or indoor (point 249): 1,377 / 634 / 793, none at odds with the drawn sky.
     - **The code checks** (never viewing images), for the designer's re-roll pick, none re-rolled: 1 room whose walking band keyed out (otherworld/eldritch "Plain of staring sky", 3.5%); 30 curios touching the sheet edge in one state (9 closed, 26 open; listed in `flags.txt`); 3 opened states drawn empty (stronghold/ensorcelled-thralls "Smiling footman", stronghold/ghosts "Headless armour", waterside/ghosts "Woman in a wet shawl"; a vanishing ghost may be meant).
