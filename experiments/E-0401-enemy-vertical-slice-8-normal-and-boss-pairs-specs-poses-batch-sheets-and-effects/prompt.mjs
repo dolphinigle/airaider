@@ -34,6 +34,13 @@ const DEAD_BLOB = 'clearly dead, never asleep or resting: collapsed flat and sti
 const MONSTER_HURT = 'a mark only where the blow lands (a crack, a dent, scuffed fur or scales, a few chips or drops flying), the body whole';
 const blob = sp => !sp.people || sp.jelly;
 const SPLASH_REF = 'The second input image is this enemy\'s splash art (the large panel) and four face portraits (the column on the right): draw the sprites as exactly this character, with the same face, hair, skin, outfit, colors and gear. The third input image shows four of the game\'s hero sprites, a style reference only';
+// Point 275: a boss splash is now one image (no faces column); its sheet takes it as the second input image.
+const SPLASH_SOLO_REF = sp => `The second input image is this enemy's splash art: draw the sprites as exactly this ${sp.people ? 'character, with the same face, hair, skin, outfit, colors and gear' : 'creature, with the same shape, features, colors and markings'}. The third input image shows four of the game's hero sprites, a style reference only`;
+// Point 275: the faces are an enemy's, aimed at the heroes on the right.
+const ENEMY_FACE = 'Every face is an enemy\'s, turned on the heroes to the right; where a box names no expression: a hard glare in the idle and wind-up boxes, a snarl when damaged, a roar or threat in the battle cry, beaten but defiant when injured; never a friendly smile.';
+// Point 276: a monster's line names the look it aims for (`look`, from the designer's list: cute, appealing, sexy, cool, stunning,
+// monstrous, terrifying), in place of E-0393's "a cool, fearsome monster drawn with clean, appealing shapes" (which drew a cartoon).
+const MONSTER93 = 'A cool, fearsome monster drawn with clean, appealing shapes, never grotesque: no gore.';
 export function sheetPrompt(sp, { splash = false } = {}) {
   const s = { ...sp, clothes: sp.clothes ? E206.noBulge(sp.clothes) : sp.clothes };
   let t = E93.sheetPrompt(s)
@@ -45,6 +52,12 @@ export function sheetPrompt(sp, { splash = false } = {}) {
     .replace(/sexy but safe for work: a few rips on the sleeves[^;]*; the top stays whole[^.]*?from the waist to the knee/, `${MONSTER_HURT}, the gold breastplate whole and in place over the bust`)
     .replace('the chest heaved up, the shoulders raised, the body and gear shifted with the breath', 'the body swelled up with the breath');
   if (!sp.people) t = t.replace('the same head-to-body proportions, line weight,', 'the same line weight,');
-  if (splash) t = t.replace('The second input image shows four of the game\'s hero sprites, a style reference only', SPLASH_REF);
-  return [t, ...CLEAN].join('\n');
+  if (splash) t = t.replace('The second input image shows four of the game\'s hero sprites, a style reference only', splash === 'solo' ? SPLASH_SOLO_REF(sp) : SPLASH_REF);
+  if (sp.look) { if (!t.includes(MONSTER93)) throw new Error('no monster line to replace: ' + sp.name); t = t.replace(MONSTER93, sp.look); }
+  if (sp.look?.startsWith('A cute')) t = t.replace(/\ba fearsome /, 'a ');
+  // A body with no feet (a slime) and a jelly body in metal pieces: the box, hurt, style and outfit lines name what it has.
+  if (blob(sp)) t = t.replaceAll('head to feet', 'head to base').replace('scuffed fur or scales', 'a splash of jelly')
+    .replace('big hands and feet', 'big hands').replace('neatly tailored, every hem and cloth edge a clean, smooth, unbroken line', 'whole, every edge clean and unbroken');
+  if (!sp.people) t = t.replace('compact, chunky proportions: a big head, a bold body, big claws, paws or limbs, the same shape and build as described;', sp.spriteShape ?? 'compact, chunky proportions: a bold body, the same shape and build as described;');
+  return [t, ...CLEAN, ...(splash === 'solo' || sp.enemyFace ? [ENEMY_FACE] : [])].join('\n');
 }

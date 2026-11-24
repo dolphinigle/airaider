@@ -60,7 +60,7 @@
    "kneel": "down on his left knee, the right foot planted, both hands gripping the great axe planted upright before him, head lowered, glaring right",
    "windup": "feet planted wide, the great axe drawn back across his chest in both hands, its blades beside his left shoulder, the belly turned left, teeth bared",
    "attack": "a heavy step to the right, front foot stamped down, the great axe swung level in both hands at full reach, past the end of its swing",
-   "corpse": "sprawled dead on his back, the belly up, arms flung out wide, the eyes rolled blank and the jaw slack, the great axe fallen from his open hand, a helmet rolled off the rack",
+   "corpse": "sprawled dead on his side, the belly slumped, arms flung out wide, the eyes rolled blank and the jaw slack, the great axe fallen from his open hand, a helmet rolled off the rack",
    "castWindup": "feet planted wide, the great axe held upright before his chest in both hands, its blades at chin height, about to slam it down",
    "cast": "crouched low with knees bent, the great axe slammed blades-first into the ground in front of him at arm's length, both hands on the haft, roaring"
   }
@@ -150,11 +150,11 @@
    "clay orange"
   ],
   "poses": {
-   "idle": "feet apart in a crouch, a clay bomb held up in her right hand at chest height, the left hand on the satchel at her hip, grinning",
+   "idle": "feet apart in a crouch, a clay bomb held up in her right hand at chest height, the left hand on the satchel at her hip, sneering",
    "hurt": "hopping back on one foot, the bomb clutched to her chest in both hands, the ears flattened, eyes squeezed shut",
    "cry": "feet apart, a clay bomb raised in her right fist to head height, the left fist shaken, cackling with her mouth wide",
    "kneel": "down on one knee, the other foot planted, a clay bomb held in her lap in both hands, the ears drooping, glaring right",
-   "windup": "feet apart, the left foot forward, the right hand drawing a clay bomb back beside her ear, the left arm pointing right, the tongue poking out",
+   "windup": "feet apart, the left foot forward, the right hand drawing a clay bomb back beside her ear, the left arm pointing right, teeth bared",
    "attack": "a hop to the right, the right arm thrown forward at full reach, the hand just opened as the clay bomb leaves it, the bomb a hand-width past the fingers",
    "corpse": "sprawled dead on her back, arms and legs splayed, the goggles knocked crooked, the eyes blank and the mouth slack, a clay bomb rolled from her open hand",
    "castWindup": "feet apart, a corked clay pot from her belt held up at head height in her right hand, the left hand on the satchel",
@@ -223,7 +223,7 @@
    "windup": "feet planted apart, the shield held before him, the mace drawn back upright beside his right shoulder",
    "attack": "a step to the right, the shield held to the chest, the mace swung down and forward at full reach, past the end of its swing",
    "corpse": "sprawled dead on his back, the shield fallen flat beside him, arms flung out, the eyes rolled blank, the mace dropped from his open hand",
-   "castWindup": "feet planted apart, the shield drawn in close to the chest, the mace tucked behind it, the shoulders hunched, bracing",
+   "castWindup": "feet planted apart, the shield drawn in close to the chest, the mace held low at his right side, the shoulders hunched, bracing",
    "cast": "a firm step to the right, the shield thrust forward at full reach on the left arm, the body leaning in behind it, the mace held low"
   }
  },
@@ -385,9 +385,9 @@
    "splash": "a twisting turn, the robe and skirt swirling, the sunburst staff raised high in her left hand, the right hand pointing straight at the viewer in judgement",
    "idle": "feet apart, the sunburst staff held upright in her left hand beside her, its top above her head, the right hand resting on her hip",
    "hurt": "stepping back on her left foot, the staff tilted, the right arm raised, a snarl of anger",
-   "cry": "feet apart, the staff raised upright in her left hand, the right hand thrown out to the right, pointing, crying out a sentence",
+   "cry": "feet apart, the staff raised upright in her left hand, the right hand thrown out to the right, pointing, the mouth open in a shout",
    "kneel": "down on her right knee, leaning on the staff planted upright beside her, the right hand at her chest, glaring right",
-   "windup": "feet apart, the staff drawn upright in close to her body in both hands, the sunburst beside her face",
+   "windup": "feet apart, the staff drawn back over her right shoulder in both hands, the sunburst behind her head, ready to thrust",
    "attack": "a step to the right, the staff thrust forward at full reach in both hands, the sunburst eye pointed at the enemy",
    "corpse": "sprawled dead on her back, the robe spread out, arms flung out, the eyes blank, the staff fallen from her open hand",
    "castWindup": "feet apart, the staff held upright before her in her left hand, the right hand raised beside it, palm out, the eyes narrowed",
@@ -516,7 +516,7 @@
    "splash": "rising from her jelly mound as from a throne, leaning back on one hand, the sceptre held out in the other toward the viewer, the slime hair flowing",
    "idle": "upright from her jelly mound, the sceptre held upright in her right hand beside her, the left hand on her hip",
    "hurt": "leaning back from a blow, the jelly dented on the right side, the sceptre clutched to her chest, wincing",
-   "cry": "upright, the sceptre raised in her right hand to head height, the left arm thrown out, laughing",
+   "cry": "upright, the sceptre raised in her right hand to head height, the left arm thrown out, sneering in triumph",
    "kneel": "slumped low into her jelly mound, the body bowed, the sceptre held across her lap, eyes on the right",
    "windup": "upright, the sceptre drawn back upright beside her right shoulder",
    "attack": "leaning forward to the right, the sceptre swung forward at full reach in her right hand",

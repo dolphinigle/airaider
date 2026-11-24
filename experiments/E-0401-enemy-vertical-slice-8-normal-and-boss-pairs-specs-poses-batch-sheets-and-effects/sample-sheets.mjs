@@ -1,0 +1,71 @@
+// E-0401 sample sheets (D-1103 point 277: "next pls give me sample of the sprites for 8, 4 boss 4 non boss."): four bosses drawn from
+// their demo splashes (a splash alone, point 275; the long spitter's A redesign, point 276) and four normal foes, all with the enemy
+// face line; direct calls like the demo.   node sample-sheets.mjs prompts | run [ids...]   -> sample/<id>-sheet.png, sample/<id>-prompt.txt
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
+import { sheetPrompt, lineCm } from './prompt.mjs';
+import { DEMO, specOf } from './demo-splash.mjs';
+const here = path.dirname(fileURLToPath(import.meta.url)), EXP = path.join(here, '..');
+const E93 = path.join(EXP, fs.readdirSync(EXP).find(d => d.startsWith('E-0393-')));
+const SPECS = JSON.parse(fs.readFileSync(path.join(here, 'specs.json'), 'utf8'));
+const out = path.join(here, 'sample'); fs.mkdirSync(out, { recursive: true });
+
+// The long spitter's A redesign (an acid serpent) needs its own sheet poses: the spec's were written for the stalk with three mouths.
+const SERPENT_POSES = {
+  idle: 'coiled on its acid pool, the body raised in an S like a cobra, the hood half spread, the head facing right, the maw shut',
+  hurt: 'the coils jolted back to the left, a dent in its right side, droplets flying, the head thrown back, the eyes squeezed shut',
+  cry: 'reared up tall on its coils, the hood flared wide, the maw gaping open in a hiss toward the right',
+  kneel: 'slumped low over its coils, the hood folded, the head drooping to the right, the maw half open, still glaring right',
+  windup: 'coiled low, the neck drawn back to the left like a spring, the hood flared, the maw shut, the throat swollen',
+  attack: 'the head and neck struck forward to the right at full reach, the maw wide open, the coils stretched out behind',
+  corpse: 'the coils collapsed in a low heap in a spilled green puddle, the head lying across them, the hood folded, the bones in the puddle, the eyes blank',
+  castWindup: 'reared up on its coils, the hood flared wide, the head tilted back, the throat swollen full of acid',
+  cast: 'leaned forward to the right over its coils, the maw wide open toward the enemy, the hood flared wide',
+};
+// The rose bud stays a cute creature (point 276 allows cute) but an enemy: spiteful, not cheerful.
+const BUD = { look: 'A cute, appealing creature design: small and round with a clear silhouette, and a spiteful little temper; no gore.',
+  personality: 'mischievous, clingy, spiteful', face: 'two big round glossy eyes and a small mouth',
+  body: SPECS['sl-bud'].body + ', able to stretch out a short jelly tendril',
+  poses: { ...SPECS['sl-bud'].poses, windup: 'on its base, squashed low and leaned back, a short jelly tendril drawn back', attack: 'on its base, a short jelly tendril lashed out to the right at full reach, slapping', idle: 'sitting on its flat jelly base, the buds on top swaying, a smug little scowl, the eyes on the right', cry: 'on its base, stretched up tall, the buds standing up straight, the mouth open in a squeaky battle cry' } };
+
+const SAMPLE = {
+  'gs-warchief': { splash: 'gs-warchief' },
+  'iq-grandinquisitor': { splash: 'iq-grandinquisitor' },
+  'sl-longspitter-a': { splash: 'sl-longspitter-a', spec: { look: DEMO['sl-longspitter-a'].look, spriteShape: 'the creature\'s own long, sleek proportions, the same shape and build as described, with a strong, dangerous silhouette;', poses: { ...SPECS['sl-longspitter'].poses, ...SERPENT_POSES } } },
+  'sl-queen': { splash: 'sl-queen' },
+  'gs-bruiser': {}, 'gs-bomber': {}, 'iq-shield': {}, 'sl-bud': { spec: BUD },
+};
+const spec = id => { const sp = { ...(DEMO[id] ? specOf(id) : SPECS[id]), enemyFace: true, ...(SAMPLE[id].spec ?? {}) }; return { ...sp, personality: sp.personality.split(';')[0] }; };
+const prompt = id => sheetPrompt(spec(id), { splash: SAMPLE[id].splash ? 'solo' : false });
+
+const mode = process.argv[2], only = process.argv.slice(3), ids = only.length ? only : Object.keys(SAMPLE);
+for (const id of ids) fs.writeFileSync(path.join(out, `${id}-prompt.txt`), prompt(id));
+if (mode === 'run') {
+  const env = fs.readFileSync('/home/irvan/airaider/.env', 'utf8');
+  const KEY = env.match(/^OPENAI_API_KEY=(.*)$/m)?.[1].trim().replace(/^["']|["']$/g, '');
+  const price = u => { const imgIn = u?.input_tokens_details?.image_tokens || 0; return u ? ((u.input_tokens - imgIn) * 5 + imgIn * 8 + u.output_tokens * 30) / 1e6 : 0; };
+  const costFile = path.join(here, 'cost.json');
+  const template = sp => {
+    const cm = lineCm(sp), f = path.join(here, 'templates', `t-${cm}.png`);
+    if (!fs.existsSync(f)) execFileSync('python3', [path.join(E93, 'make-template.py'), String(cm), f]);
+    return f;
+  };
+  await Promise.all(ids.map(async id => {
+    const dest = path.join(out, `${id}-sheet.png`);
+    if (fs.existsSync(dest)) return console.log('done already', id);
+    const fd = new FormData();
+    fd.append('model', 'gpt-image-2.5-sunburst'); fd.append('prompt', prompt(id)); fd.append('size', '1280x1024'); fd.append('quality', 'medium'); fd.append('n', '1');
+    const files = [template(spec(id)), ...(SAMPLE[id].splash ? [path.join(here, 'demo', `${SAMPLE[id].splash}.png`)] : []), path.join(E93, 'style-ref.png')];
+    for (const f of files) fd.append('image[]', new Blob([fs.readFileSync(f)], { type: 'image/png' }), path.basename(f));
+    const r = await fetch('https://api.openai.com/v1/images/edits', { method: 'POST', headers: { Authorization: 'Bearer ' + KEY }, body: fd });
+    const j = await r.json();
+    if (!j.data) return console.log('failed', id, JSON.stringify(j.error ?? j).slice(0, 300));
+    fs.writeFileSync(dest, Buffer.from(j.data[0].b64_json, 'base64'));
+    const log = JSON.parse(fs.existsSync(costFile) ? fs.readFileSync(costFile, 'utf8') : '[]');
+    log.push({ at: new Date().toISOString(), run: 'sample', tag: id, quality: 'medium', usage: j.usage ?? null, cost: +price(j.usage).toFixed(5) });
+    fs.writeFileSync(costFile, JSON.stringify(log, null, 1));
+    console.log('saved', id, '$' + price(j.usage).toFixed(4));
+  }));
+}

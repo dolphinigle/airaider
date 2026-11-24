@@ -314,5 +314,165 @@
    "total_tokens": 959
   },
   "cost": 0.01337
+ },
+ {
+  "at": "2026-11-24T13:28:00.844Z",
+  "run": "sample",
+  "tag": "iq-shield",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 3019,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1675
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3397
+  },
+  "cost": 0.03047
+ },
+ {
+  "at": "2026-11-24T13:28:00.857Z",
+  "run": "sample",
+  "tag": "sl-longspitter-a",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 4425,
+   "input_tokens_details": {
+    "image_tokens": 2880,
+    "text_tokens": 1545
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4803
+  },
+  "cost": 0.0421
+ },
+ {
+  "at": "2026-11-24T13:28:03.541Z",
+  "run": "sample",
+  "tag": "gs-warchief",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 4665,
+   "input_tokens_details": {
+    "image_tokens": 2880,
+    "text_tokens": 1785
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 5043
+  },
+  "cost": 0.04331
+ },
+ {
+  "at": "2026-11-24T13:28:03.717Z",
+  "run": "sample",
+  "tag": "iq-grandinquisitor",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 4607,
+   "input_tokens_details": {
+    "image_tokens": 2880,
+    "text_tokens": 1727
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4985
+  },
+  "cost": 0.04301
+ },
+ {
+  "at": "2026-11-24T13:28:03.811Z",
+  "run": "sample",
+  "tag": "gs-bomber",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 3047,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1703
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3425
+  },
+  "cost": 0.03061
+ },
+ {
+  "at": "2026-11-24T13:28:04.097Z",
+  "run": "sample",
+  "tag": "sl-bud",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2731,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1387
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3109
+  },
+  "cost": 0.02903
+ },
+ {
+  "at": "2026-11-24T13:28:05.106Z",
+  "run": "sample",
+  "tag": "gs-bruiser",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 3071,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1727
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3449
+  },
+  "cost": 0.03073
+ },
+ {
+  "at": "2026-11-24T13:28:05.208Z",
+  "run": "sample",
+  "tag": "sl-queen",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 4501,
+   "input_tokens_details": {
+    "image_tokens": 2880,
+    "text_tokens": 1621
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4879
+  },
+  "cost": 0.04249
  }
 ]

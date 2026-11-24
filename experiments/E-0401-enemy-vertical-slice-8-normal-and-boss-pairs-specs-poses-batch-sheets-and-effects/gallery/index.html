@@ -30,9 +30,18 @@ h2{font:700 21px/1.2 Cinzel,Georgia,serif;margin:30px 0 8px}
 .wash{aspect-ratio:2/3;display:flex;align-items:flex-end;justify-content:center;padding:10px;background:radial-gradient(ellipse at 50% 40%,color-mix(in srgb,var(--w) 38%,#15120d),#0f0d09 75%)}
 .card .wash img{max-width:100%;max-height:100%;width:auto;object-fit:contain;aspect-ratio:auto;background:none}
 .box{background:rgba(10,9,7,.94)}
+.srow{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 14px;overflow:hidden}
+.srow .meta{padding:10px 14px}
+.strip{overflow-x:auto;background:#14120e;padding:12px}
+.strip img{display:block;height:200px;max-width:none;width:auto;cursor:zoom-in}
 </style>
 <div class="wrap">
-  <h1>Enemy slice: boss splashes</h1>
+  <h1>Enemy slice</h1>
+  <section class="sheets">
+    <h2>Sample sprites: 4 bosses, 4 normal foes</h2>
+    <p class="lede">Ten battle frames each, drawn directly for $0.29 and cut with the foe cutter (D-1103 point 277). Each boss sheet is drawn from its splash below, and the long spitter is the A serpent. Every sheet now carries the enemy face line (a glare at the heroes, a snarl when hurt), and the monsters carry the look they aim for (point 276). The rose bud is the one cute monster, small, round and spiteful. Frames, left to right: idle, idle B, hurt, battle cry, injured, wind-up, attack, defeated, cast wind-up, cast. Scroll each strip sideways. <b>Known fault:</b> on the warchief, the grand inquisitor and the rose bud, the model painted a colour gradient in the boxes in place of flat magenta, so those frames keep a coloured background and the template's dashed head line. This is a drawing fault, not a design one, and a re-roll would fix it.</p>
+    <div id="sheets"></div>
+  </section>
   <section class="demo">
     <h2>Demo: the enemy focus, splash only</h2>
     <p class="lede">Five bosses redrawn with the suggested enemy splash (D-1103 point 275). Each is one portrait image (1024 × 1536) with no faces column. Each boss aims a hostile look at the viewer, who is your squad, in its type's flavour. The camera sits a little low so the boss looms, and a rim light shows the type's cast colour. These were drawn directly, not on Batch, for $0.07. The magenta is keyed out with the mercs' keyer, and each boss sits on a dark wash of its type's colour, the way a boss intro might show it. Click an image to see it full size.</p>
@@ -64,6 +73,11 @@ function draw(){grid.innerHTML="";for(const[id,n,t,a,h,who,nm]of B){if(cur!=="Al
  for(const b of tabs.children)b.setAttribute("aria-pressed",b.textContent===cur)}
 const W={Greenskins:"#d8e04a",Inquisitors:"#f0c24a",Slimes:"#a8f03c"};
 const D=[["gs-warchief","Orc tusk warchief","Greenskins","Heavyweight","Roars a challenge, reaching to grab."],["gs-bombking","Goblin bomb-king","Greenskins","Alchemist","A wild-eyed snarl, the bomb drawn back to throw."],["iq-grandinquisitor","Grand inquisitor","Inquisitors","Single Target Wizard","Cold contempt, pointing at you in judgement."],["sl-longspitter-a","Long spitter, A: terrifying","Slimes","Sniper","Redesigned (point 276): an acid serpent, hood flared, one fanged maw, six eyes."],["sl-longspitter-b","Long spitter, B: stunning","Slimes","Sniper","Redesigned (point 276): an emerald jelly wyrm, a crest of spines, gold eyes."],["sl-queen","Slime queen","Slimes","Support Mage","A cold stare, reaching to seize."]];
+const SH=[["gs-warchief","Orc tusk warchief","Greenskins","Heavyweight","boss","280 cm, orc man, musclegut"],["iq-grandinquisitor","Grand inquisitor","Inquisitors","Single Target Wizard","boss","230 cm, westerner woman, voluptuous"],["sl-longspitter-a","Long spitter (A, acid serpent)","Slimes","Sniper","boss","280 cm, monster, terrifying"],["sl-queen","Slime queen","Slimes","Support Mage","boss","240 cm, slime woman, voluptuous"],["gs-bruiser","Orc bruiser","Greenskins","Heavyweight","normal","205 cm, orc man, bara"],["gs-bomber","Goblin bomber","Greenskins","Alchemist","normal","135 cm, goblin woman, slender"],["iq-shield","Inquisitor shield brother","Inquisitors","Guardian","normal","190 cm, northerner man, hunk"],["sl-bud","Rose bud slime","Slimes","Support Mage","normal","90 cm, monster, cute"]];
+const sg=document.getElementById("sheets");
+for(const[id,n,t,a,rk,who]of SH){const c=document.createElement("article");c.className="srow";c.style.setProperty("--c",C[t]);
+ c.innerHTML=`<div class="meta"><div class="name">${n}</div><div class="row"><span class="chip t">${t}</span><span class="chip">${a}</span><span class="chip">${rk}</span><span class="chip">${who}</span></div></div><div class="strip"><img loading="lazy" src="sheets/${id}.webp" alt="${n} frames"></div>`;
+ c.querySelector("img").onclick=()=>{box.querySelector("img").src=`sheets/${id}.webp`;box.hidden=false};sg.append(c)}
 const dg=document.getElementById("demo");
 for(const[id,n,t,a,look]of D){const c=document.createElement("article");c.className="card";c.style.setProperty("--c",C[t]);
  c.innerHTML=`<div class="wash" style="--w:${W[t]}"><img loading="lazy" src="demo/${id}-cut.png" alt="${n} demo splash"></div><div class="meta"><div class="name">${n}</div><div class="row"><span class="chip t">${t}</span><span class="chip">${a}</span></div><div class="pair">${look}</div></div>`;

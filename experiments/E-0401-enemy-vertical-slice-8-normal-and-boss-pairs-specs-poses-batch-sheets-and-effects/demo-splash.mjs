@@ -18,7 +18,7 @@ const RIM = { Greenskins: 'storm yellow-green (#d8e04a)', Inquisitors: 'holy gol
 // contempt, Slimes predatory hunger).
 // The personality is its traits only (as the sprite call), so a habit ("strokes her small slimes like pets") adds no friendly beat or
 // extra creature; `traits` gives a boss a hostile set where its spec's reads warm.
-const DEMO = {
+export const DEMO = {
   'gs-warchief': {
     expression: 'roaring a challenge at the viewer, the tusks bared, the brows down, the red eyes locked on the viewer',
     pose: 'striding forward toward the viewer, the great axe swung up onto his right shoulder, the left hand reaching out toward the viewer with the fingers curled to grab, the head and shoulders leaning in' },
@@ -79,10 +79,11 @@ export function bossSplashPrompt(sp, d) {
   ].join('\n');
 }
 
-const mode = process.argv[2];
-const specOf = id => ({ ...SPECS[DEMO[id].base ?? id], ...(DEMO[id].spec ?? {}) });
+const main = import.meta.url === new URL(`file://${process.argv[1]}`).href; // imported by sample-sheets.mjs: no prompts written, nothing drawn
+const mode = main ? process.argv[2] : null;
+export const specOf = id => ({ ...SPECS[DEMO[id].base ?? id], ...(DEMO[id].spec ?? {}) });
 const only = process.argv.slice(3), ids = only.length ? only : Object.keys(DEMO);
-for (const id of ids) fs.writeFileSync(path.join(out, `${id}-prompt.txt`), bossSplashPrompt(specOf(id), DEMO[id]));
+if (main) for (const id of ids) fs.writeFileSync(path.join(out, `${id}-prompt.txt`), bossSplashPrompt(specOf(id), DEMO[id]));
 if (mode === 'run') {
   const env = fs.readFileSync('/home/irvan/airaider/.env', 'utf8');
   const KEY = env.match(/^OPENAI_API_KEY=(.*)$/m)?.[1].trim().replace(/^["']|["']$/g, '');
