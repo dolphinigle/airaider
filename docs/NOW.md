@@ -18,8 +18,8 @@
   - **Now, step 1 (quest locations, with the skill checks folded in):** the Quest Locations page (E-0398, https://claude.ai/artifact/KDdizXRfpkNVwTi889waX1; D-1103 points 199-214).
     - **Done (points 199-249), awaiting the re-roll pick:** E-0398 v34, all 230 LOCATIONs drawn and read; samples https://claude.ai/artifact/St2DH29J34cKsr4B2bmDkW; flags in its `flags.txt`.
     - **Done (points 250-271): unit effects, approved for v5.** System https://claude.ai/artifact/TNVFvjzDNunAumXZtJTQWR, goals https://claude.ai/artifact/FaG48FXj9XuNG9ZTHj7ajj, trial E-0399 https://claude.ai/artifact/7iJN9y8dsnLMtoyLLDE2gM.
-    - **Now (point 272): enemy concepts,** one per (type, archetype, rank); a sample of three types on Enemy Concepts (https://claude.ai/artifact/BoHo26HZus33A5KR8j7aUK), awaiting the designer before the other 19.
-    - **Running: E-0400,** Haiku reads all 810 v3 merc sets (`run.py` there, resumes; `.fx.json` beside each set's frames). **E-0398 v35** brightness re-read (`restrength.mjs`, resumes; `bulk/restrength.log`); when done, put the strength counts in E-0398's v35 result.
+    - **Now (points 272-273): enemy concepts,** one per (type, archetype) for normal and boss (no elite art; 704 sheets); a sample of three types on Enemy Concepts (https://claude.ai/artifact/BoHo26HZus33A5KR8j7aUK), revised on the designer's notes, awaiting the go for the other 19. Production draws two versions of each (FT-034).
+    - **Running: E-0400,** Haiku reads all 810 v3 merc sets (`run.py` there, resumes; `.fx.json` beside each set's frames). E-0398 v35 (brightness) is done.
   - **Sound:** the Kenney packs are in `/home/irvan/airaider-assets/sound/` (point 198); Sonniss GDC 2026 is unpacked beside them (347 WAVs, a sampler).
 - **Enemy sheets:** E-0388's set is in the game (21 of 22); E-0393's third layout stands; the death cue is in the effects system (point 250). Next after the effects trial: sprites per type, archetype and rank, a boss's splash first (point 244).
 

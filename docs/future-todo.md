@@ -299,3 +299,15 @@ The designer, verbatim: "ALSO later when we add quest mods, it can affect the "w
 The designer, verbatim: "crowded moments is overcoding. do it later when needed." Claude's cut idea, for when a crowded fight actually slows or clutters: a per-scene particle budget by the quality setting (lingering and ambient effects thin first, the current hit's impact never), and units that overlap drawn back rank first with a beat's actors lifted to the front.
 
 Also later, the designer, verbatim: "colour blind support is overcoding, later". The cut idea: each element differs in motion and shape as well as colour (fire rises and flickers, frost falls and spreads, storm jumps in jagged lines, dark draws inward, spirit drifts), so the elements read without colour.
+
+## FT-034 — Two versions of every sprite and curio, labelled for a settings toggle
+
+**Status:** production, not v5 (D-1103 point 273) · **Reported:** 2026-11-24
+
+The designer, verbatim: "i think for real version we want male/female versions for EVERYTHING that has gender (including curios, monsters, etc). for v5 its fine to just have one", then: "pls write: for production we want TWO versions of each. if its genderless (eg spiders) then just two versions distinct. if its gendered (eg bandit) then one male one female. for v5 no need though. and this is the same for curios too, eg captive curios. and should be labeled so it can be toggled on/off in settings too."
+
+So in production every enemy concept (each type × archetype × rank, Enemy Concepts page) and every curio is drawn twice:
+- **Gendered** (a bandit, an orc, a slime woman, a captive curio): one male version and one female version.
+- **Genderless** (a spider, a blob, a chest): two clearly different versions.
+
+Each image carries a label: male, female, or the genderless set's version letter. A settings toggle can then turn either gender off, and the game draws only from what is left. v5 keeps one version a concept.
