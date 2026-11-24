@@ -1,0 +1,84 @@
+// E-0401 demo (D-1103 point 275): a boss splash alone (no faces column), with the enemy focus: a threat aimed at the viewer, who is
+// the squad. Five bosses, synchronous API (the designer's ask: "demo first with like 4-5 splashes. just use synchronous api").
+//   node demo-splash.mjs prompts   -> writes demo/<id>-prompt.txt only
+//   node demo-splash.mjs run       -> draws demo/<id>.png (gpt-image-2.5-sunburst medium, 1024x1536), logs cost.json
+// The Subject, Writing, Style and Rendering lines are the mercs' (E-0206 via prompt.mjs splashPrompt); the Use, Mood, Splash, Light
+// and Background lines are the enemy's. The background stays magenta so the splash keys out like a merc's.
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { splashPrompt } from './prompt.mjs';
+const here = path.dirname(fileURLToPath(import.meta.url));
+const SPECS = JSON.parse(fs.readFileSync(path.join(here, 'specs.json'), 'utf8'));
+const out = path.join(here, 'demo'); fs.mkdirSync(out, { recursive: true });
+
+// The type's cast colour (Enemy Concepts) rims the boss, its sign.
+const RIM = { Greenskins: 'storm yellow-green (#d8e04a)', Inquisitors: 'holy gold (#f0c24a)', Slimes: 'acid green (#a8f03c)' };
+// Each boss's hostile look and its splash pose toward the viewer, by its type's menace (Greenskins brutal joy, Inquisitors cold
+// contempt, Slimes predatory hunger).
+// The personality is its traits only (as the sprite call), so a habit ("strokes her small slimes like pets") adds no friendly beat or
+// extra creature; `traits` gives a boss a hostile set where its spec's reads warm.
+const DEMO = {
+  'gs-warchief': {
+    expression: 'roaring a challenge at the viewer, the tusks bared, the brows down, the red eyes locked on the viewer',
+    pose: 'striding forward toward the viewer, the great axe swung up onto his right shoulder, the left hand reaching out toward the viewer with the fingers curled to grab, the head and shoulders leaning in' },
+  'gs-bombking': {
+    traits: 'mad, cruel, reckless',
+    face: ['a wide toothy grin', 'a wide mouth of sharp teeth'],
+    expression: 'a wild-eyed snarl of malice, the teeth bared, the eyes fixed on the viewer',
+    pose: 'landing in a wide crouch toward the viewer, the big bomb drawn back in his right hand ready to throw at the viewer, the lit fuse-staff held upright in his left, the cape flying' },
+  'iq-grandinquisitor': {
+    expression: 'cold contempt: looking down her nose at the viewer, the eyes narrowed, the lips pressed in a hard, cruel line',
+    pose: 'standing tall, the body and face square to the viewer, the robe and skirt swirling, the sunburst staff raised high in her left hand, the right hand pointing straight at the viewer in judgement' },
+  'sl-longspitter': {
+    expression: 'all three mouths gaping wide and hungry toward the viewer, both eyes fixed on the viewer',
+    pose: 'the stalk reared up and curved like a cobra over its wide base, the top bent down toward the viewer so both eyes and the topmost mouth face the viewer, all three mouths open, drips falling' },
+  'sl-queen': {
+    traits: 'regal, cruel, possessive',
+    expression: 'a cold, cruel stare, the lips curled back in contempt, the eyes fixed on the viewer as on prey',
+    pose: 'rising tall from her jelly mound and leaning forward toward the viewer, the sceptre held out toward the viewer in her right hand, the left hand reaching toward the viewer with the fingers curled to seize, the slime hair flowing' },
+};
+
+const line = (text, head) => text.split('\n').find(l => l.startsWith(head + ':'));
+// A body with no feet (a slime, or the queen's jelly mound) is framed to its base; a jelly body is opaque to the background (it keys
+// out), and its rendering names jelly, not muscle, cloth and fur.
+const blob = sp => !sp.people || sp.jelly;
+export function bossSplashPrompt(sp, d) {
+  const merc = splashPrompt({ ...sp, face: d.face ? sp.face.replace(...d.face) : sp.face, expression: d.expression, personality: d.traits ?? sp.personality.split(';')[0] });
+  const beast = !sp.people; // no face or chest: the eyes and mouths are its face
+  const ends = blob(sp) ? 'the top of the head to the bottom of its base' : 'head to feet';
+  return [
+    'Use: a boss enemy\'s splash art for a Japanese anime mobile gacha game: one full-body illustration of the boss facing the viewer, who is the player\'s squad it is about to fight.',
+    line(merc, 'Subject'),
+    'Mood: a villain meeting the heroes: dangerous, hostile and in command, the threat aimed straight at the viewer; still attractive and appealing, never ugly or grotesque; no friendly smile and no flirting.',
+    `Splash: the whole figure from ${ends} inside the image, large, seen from a full-body distance with the camera a little below ${beast ? 'the middle of the figure' : 'chest height'} so the boss looms over the viewer, a clear band of empty background above the head and below the ${blob(sp) ? 'base' : 'feet'}, ${beast ? 'the eyes and mouths fully visible and turned' : 'the face fully visible and turned'} toward the viewer; ${d.pose}.`,
+    `Light: a strong rim light in ${RIM[sp.type]} outlines the whole figure.`,
+    ...(blob(sp) ? ['The jelly is glossy with depth and shading inside itself, and opaque: no background colour shows through it.'] : []),
+    ...(sp.people && !sp.jelly ? ['The clothes are whole and undamaged.', 'Every layer the outfit names is drawn in full and opaque.'] : []),
+    line(merc, 'Writing'),
+    line(merc, 'Style').replace(' and a strong rim light on the splash', ''),
+    blob(sp) ? line(merc, 'Rendering').replace('muscles, cloth and leather, textured strokes on hair and fur', 'the jelly\'s folds and curves, glossy highlights on the jelly').replace('dense ink hatching', 'ink hatching') : line(merc, 'Rendering'),
+    `Background: plain flat solid magenta (#FF00FF) behind the figure, edge to edge, with no frame, border or card; the image holds only the boss${beast ? ', what it holds and the drips from its mouths' : ' and what it holds'}.`,
+  ].join('\n');
+}
+
+const mode = process.argv[2];
+for (const id of Object.keys(DEMO)) fs.writeFileSync(path.join(out, `${id}-prompt.txt`), bossSplashPrompt(SPECS[id], DEMO[id]));
+if (mode === 'run') {
+  const env = fs.readFileSync('/home/irvan/airaider/.env', 'utf8');
+  const KEY = env.match(/^OPENAI_API_KEY=(.*)$/m)?.[1].trim().replace(/^["']|["']$/g, '');
+  const price = u => { const imgIn = u?.input_tokens_details?.image_tokens || 0; return u ? ((u.input_tokens - imgIn) * 5 + imgIn * 8 + u.output_tokens * 30) / 1e6 : 0; };
+  const costFile = path.join(here, 'cost.json');
+  await Promise.all(Object.keys(DEMO).map(async id => {
+    if (fs.existsSync(path.join(out, `${id}.png`))) return console.log('done already', id);
+    const r = await fetch('https://api.openai.com/v1/images/generations', { method: 'POST', headers: { Authorization: 'Bearer ' + KEY, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ model: 'gpt-image-2.5-sunburst', prompt: bossSplashPrompt(SPECS[id], DEMO[id]), size: '1024x1536', quality: 'medium', n: 1 }) });
+    const j = await r.json();
+    if (!j.data) return console.log('failed', id, JSON.stringify(j.error ?? j).slice(0, 300));
+    fs.writeFileSync(path.join(out, `${id}.png`), Buffer.from(j.data[0].b64_json, 'base64'));
+    const log = JSON.parse(fs.existsSync(costFile) ? fs.readFileSync(costFile, 'utf8') : '[]');
+    log.push({ at: new Date().toISOString(), run: 'demo', tag: id, quality: 'medium', usage: j.usage ?? null, cost: +price(j.usage).toFixed(5) });
+    fs.writeFileSync(costFile, JSON.stringify(log, null, 1));
+    console.log('saved', id, '$' + price(j.usage).toFixed(4));
+  }));
+}

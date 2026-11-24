@@ -1,0 +1,278 @@
+[
+ {
+  "at": "2026-11-24T12:34:23.081Z",
+  "run": "s1",
+  "tag": "gs-warchief-splash",
+  "quality": "medium",
+  "batch": "batch_6b0576e3f65c8190a878a8f61ca79450",
+  "usage": {
+   "input_tokens": 900,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 900
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1339
+  },
+  "syncPrice": 0.01767,
+  "cost": 0.00884
+ },
+ {
+  "at": "2026-11-24T12:34:23.087Z",
+  "run": "s1",
+  "tag": "gs-rockthrower-splash",
+  "quality": "medium",
+  "batch": "batch_6b0576e3f65c8190a878a8f61ca79450",
+  "usage": {
+   "input_tokens": 904,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 904
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1343
+  },
+  "syncPrice": 0.01769,
+  "cost": 0.00885
+ },
+ {
+  "at": "2026-11-24T12:34:23.093Z",
+  "run": "s1",
+  "tag": "gs-bombking-splash",
+  "quality": "medium",
+  "batch": "batch_6b0576e3f65c8190a878a8f61ca79450",
+  "usage": {
+   "input_tokens": 876,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 876
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1315
+  },
+  "syncPrice": 0.01755,
+  "cost": 0.00877
+ },
+ {
+  "at": "2026-11-24T12:34:23.101Z",
+  "run": "s1",
+  "tag": "iq-wallofsaints-splash",
+  "quality": "medium",
+  "batch": "batch_6b0576e3f65c8190a878a8f61ca79450",
+  "usage": {
+   "input_tokens": 939,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 939
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1378
+  },
+  "syncPrice": 0.01786,
+  "cost": 0.00893
+ },
+ {
+  "at": "2026-11-24T12:34:23.105Z",
+  "run": "s1",
+  "tag": "iq-pyreknight-splash",
+  "quality": "medium",
+  "batch": "batch_6b0576e3f65c8190a878a8f61ca79450",
+  "usage": {
+   "input_tokens": 838,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 838
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1277
+  },
+  "syncPrice": 0.01736,
+  "cost": 0.00868
+ },
+ {
+  "at": "2026-11-24T12:34:23.110Z",
+  "run": "s1",
+  "tag": "iq-grandinquisitor-splash",
+  "quality": "medium",
+  "batch": "batch_6b0576e3f65c8190a878a8f61ca79450",
+  "usage": {
+   "input_tokens": 858,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 858
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1297
+  },
+  "syncPrice": 0.01746,
+  "cost": 0.00873
+ },
+ {
+  "at": "2026-11-24T12:34:23.114Z",
+  "run": "s1",
+  "tag": "sl-longspitter-splash",
+  "quality": "medium",
+  "batch": "batch_6b0576e3f65c8190a878a8f61ca79450",
+  "usage": {
+   "input_tokens": 722,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 722
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1161
+  },
+  "syncPrice": 0.01678,
+  "cost": 0.00839
+ },
+ {
+  "at": "2026-11-24T12:34:23.119Z",
+  "run": "s1",
+  "tag": "sl-queen-splash",
+  "quality": "medium",
+  "batch": "batch_6b0576e3f65c8190a878a8f61ca79450",
+  "usage": {
+   "input_tokens": 860,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 860
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1299
+  },
+  "syncPrice": 0.01747,
+  "cost": 0.00873
+ },
+ {
+  "at": "2026-11-24T13:08:15.760Z",
+  "run": "demo",
+  "tag": "sl-longspitter",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 567,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 567
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 910
+  },
+  "cost": 0.01312
+ },
+ {
+  "at": "2026-11-24T13:08:17.329Z",
+  "run": "demo",
+  "tag": "iq-grandinquisitor",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 619,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 619
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 962
+  },
+  "cost": 0.01338
+ },
+ {
+  "at": "2026-11-24T13:08:19.821Z",
+  "run": "demo",
+  "tag": "gs-warchief",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 666,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 666
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1009
+  },
+  "cost": 0.01362
+ },
+ {
+  "at": "2026-11-24T13:08:21.023Z",
+  "run": "demo",
+  "tag": "gs-bombking",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 641,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 641
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 984
+  },
+  "cost": 0.0135
+ },
+ {
+  "at": "2026-11-24T13:08:21.042Z",
+  "run": "demo",
+  "tag": "sl-queen",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 614,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 614
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 957
+  },
+  "cost": 0.01336
+ }
+]

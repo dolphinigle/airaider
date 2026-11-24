@@ -24,9 +24,21 @@ h1{font:700 30px/1.15 Cinzel,Georgia,serif;margin:0 0 6px;text-wrap:balance}
 .pair{color:var(--muted);font-size:13px}
 .box{position:fixed;inset:0;background:rgba(0,0,0,.88);display:flex;align-items:center;justify-content:center;padding:env(safe-area-inset-top,0px) 12px env(safe-area-inset-bottom,0px);z-index:20;cursor:zoom-out}
 .box img{max-width:100%;max-height:100%;object-fit:contain}
+h2{font:700 21px/1.2 Cinzel,Georgia,serif;margin:30px 0 8px}
+.demo h2{margin-top:6px}
+.demo-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));margin-bottom:12px}
+.wash{aspect-ratio:2/3;display:flex;align-items:flex-end;justify-content:center;padding:10px;background:radial-gradient(ellipse at 50% 40%,color-mix(in srgb,var(--w) 38%,#15120d),#0f0d09 75%)}
+.card .wash img{max-width:100%;max-height:100%;width:auto;object-fit:contain;aspect-ratio:auto;background:none}
+.box{background:rgba(10,9,7,.94)}
 </style>
 <div class="wrap">
   <h1>Enemy slice: boss splashes</h1>
+  <section class="demo">
+    <h2>Demo: the enemy focus, splash only</h2>
+    <p class="lede">Five bosses redrawn with the suggested enemy splash (D-1103 point 275). Each is one portrait image (1024 × 1536) with no faces column. Each boss aims a hostile look at the viewer, who is your squad, in its type's flavour. The camera sits a little low so the boss looms, and a rim light shows the type's cast colour. These were drawn directly, not on Batch, for $0.07. The magenta is keyed out with the mercs' keyer, and each boss sits on a dark wash of its type's colour, the way a boss intro might show it. Click an image to see it full size.</p>
+    <div class="grid demo-grid" id="demo"></div>
+  </section>
+  <h2>Run s1: splash and faces (the merc call)</h2>
   <p class="lede">The 8 boss splashes from E-0401 run s1, drawn first so each boss's sheet can be drawn from its splash. Each image is one 1024 × 1024 generation: the splash panel plus 4 face portraits, made with the mercs' splash-and-faces prompt. No re-rolls. Click an image to see it full size. The boss sheets and the 8 normal sheets will be added to this page when their batches finish.</p>
   <div class="tabs" id="tabs"></div>
   <div class="grid" id="grid"></div>
@@ -50,6 +62,12 @@ function draw(){grid.innerHTML="";for(const[id,n,t,a,h,who,nm]of B){if(cur!=="Al
  c.innerHTML=`<img loading="lazy" src="img/${id}-splash.png" alt="${n} splash"><div class="meta"><div class="name">${n}</div><div class="row"><span class="chip t">${t}</span><span class="chip">${a}</span><span class="chip">${h} cm</span><span class="chip">${who}</span></div><div class="pair">Boss of the pair; its normal foe is the ${nm}.</div></div>`;
  c.querySelector("img").onclick=()=>{box.querySelector("img").src=`img/${id}-splash.png`;box.hidden=false};grid.append(c)}
  for(const b of tabs.children)b.setAttribute("aria-pressed",b.textContent===cur)}
+const W={Greenskins:"#d8e04a",Inquisitors:"#f0c24a",Slimes:"#a8f03c"};
+const D=[["gs-warchief","Orc tusk warchief","Greenskins","Heavyweight","Roars a challenge, reaching to grab."],["gs-bombking","Goblin bomb-king","Greenskins","Alchemist","A wild-eyed snarl, the bomb drawn back to throw."],["iq-grandinquisitor","Grand inquisitor","Inquisitors","Single Target Wizard","Cold contempt, pointing at you in judgement."],["sl-longspitter","Long spitter slime","Slimes","Sniper","All three mouths gaping, bent down at you."],["sl-queen","Slime queen","Slimes","Support Mage","A cold stare, reaching to seize."]];
+const dg=document.getElementById("demo");
+for(const[id,n,t,a,look]of D){const c=document.createElement("article");c.className="card";c.style.setProperty("--c",C[t]);
+ c.innerHTML=`<div class="wash" style="--w:${W[t]}"><img loading="lazy" src="demo/${id}-cut.png" alt="${n} demo splash"></div><div class="meta"><div class="name">${n}</div><div class="row"><span class="chip t">${t}</span><span class="chip">${a}</span></div><div class="pair">${look}</div></div>`;
+ c.querySelector("img").onclick=()=>{box.querySelector("img").src=`demo/${id}-cut.png`;box.hidden=false};dg.append(c)}
 for(const t of["All","Greenskins","Inquisitors","Slimes"]){const b=document.createElement("button");b.textContent=t;b.onclick=()=>{cur=t;draw()};tabs.append(b)}
 box.onclick=()=>box.hidden=true;draw();
 </script>
