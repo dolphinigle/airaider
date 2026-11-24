@@ -274,5 +274,45 @@
    "total_tokens": 957
   },
   "cost": 0.01336
+ },
+ {
+  "at": "2026-11-24T13:18:46.190Z",
+  "run": "demo",
+  "tag": "sl-longspitter-b",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 594,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 594
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 937
+  },
+  "cost": 0.01326
+ },
+ {
+  "at": "2026-11-24T13:18:46.597Z",
+  "run": "demo",
+  "tag": "sl-longspitter-a",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 616,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 616
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 959
+  },
+  "cost": 0.01337
  }
 ]
