@@ -1,0 +1,1197 @@
+{
+ "note": "E-0403 (D-1103 points 287-289): the enemy table's faction data. 22 drawn types x 16 archetypes x normal and boss = 704 rows, 32 a type. members: [name, role, what]; no shares (point 289): a row's member is the one that fits its archetype within the type; a 'main' member carries the type, a 'minor' one is about a tenth (3-5 rows; 'minor20' about a fifth, the infested); every member is used. palette: the faction's swatches (every row's scheme carries at least one, within 45; a scheme may be shared, under 35, by at most 3 units, point 288). cast: the type's cast colour, never its Weakness's (point 272). body: how the faction's people lean, the mercs' spread an inspiration only (point 288).",
+ "mercBodySpread": {
+  "man": {
+   "hunk": 35,
+   "bara": 31,
+   "musclegut": 13,
+   "bear": 8,
+   "lean": 5,
+   "mature": 4,
+   "slender": 3
+  },
+  "woman": {
+   "curvy": 37,
+   "slender": 27,
+   "voluptuous": 23,
+   "athletic": 10,
+   "thick": 2
+  }
+ },
+ "archetypes": [
+  "Guardian",
+  "Heavyweight",
+  "Rogue",
+  "Balanced Fighter",
+  "Sniper",
+  "Shooter",
+  "Thrower",
+  "Alchemist",
+  "Hexer",
+  "Area Damage Wizard",
+  "Single Target Wizard",
+  "Frontline Mage",
+  "Support Mage",
+  "Witch",
+  "Paladin",
+  "Animal Master"
+ ],
+ "weakColor": {
+  "Fire": "#ff8a2a",
+  "Frost": "#8fdcff",
+  "Storm": "#ffe31a",
+  "Dark": "#9a3cff",
+  "Physical": "#d9c7a4"
+ },
+ "types": {
+  "greenskins": {
+   "name": "Greenskins",
+   "weak": "Fire",
+   "resist": "Frost",
+   "members": [
+    [
+     "orcs",
+     "main",
+     "big, broad, brutal"
+    ],
+    [
+     "goblins",
+     "main",
+     "small, wiry, sharp-featured grown-ups: skirmishers, casters, a goblin boss or two"
+    ],
+    [
+     "ogres",
+     "minor",
+     "huge and heavy walls and throwers"
+    ]
+   ],
+   "palette": [
+    [
+     "olive skin",
+     "#6f7f3a"
+    ],
+    [
+     "rust leather",
+     "#8a4b2a"
+    ],
+    [
+     "iron",
+     "#5d6066"
+    ],
+    [
+     "bone",
+     "#d9cfb4"
+    ],
+    [
+     "red war paint",
+     "#a8302a"
+    ]
+   ],
+   "cast": [
+    "storm yellow-green crackle from copper-wound totems and bone wands",
+    "#d8e04a"
+   ],
+   "body": {
+    "man": "bara, musclegut and bear for orcs and ogres; lean or slender for goblins",
+    "woman": "athletic, thick and voluptuous orcs; slender goblins"
+   }
+  },
+  "vampires": {
+   "name": "Vampires",
+   "weak": "Fire",
+   "resist": "Dark",
+   "members": [
+    [
+     "vampire nobles",
+     "main",
+     "pale, old money; fangs and red eyes"
+    ],
+    [
+     "blood thralls",
+     "minor",
+     "the nobles' fed-upon servants of every people"
+    ],
+    [
+     "werewolves",
+     "minor",
+     "hulking wolf-men (men only)"
+    ],
+    [
+     "giant bats",
+     "minor",
+     "winged night beasts"
+    ]
+   ],
+   "palette": [
+    [
+     "black velvet",
+     "#1c1418"
+    ],
+    [
+     "blood crimson",
+     "#8e1b2c"
+    ],
+    [
+     "ivory",
+     "#ece3d2"
+    ],
+    [
+     "tarnished silver",
+     "#9ea3a8"
+    ],
+    [
+     "deep plum",
+     "#4a2040"
+    ]
+   ],
+   "cast": [
+    "blood red mist and sanguine orbs",
+    "#d8203c"
+   ],
+   "body": {
+    "man": "hunk, slender and lean nobles, bara werewolves",
+    "woman": "slender, curvy and voluptuous"
+   }
+  },
+  "skeletons": {
+   "name": "Skeletons",
+   "weak": "Physical",
+   "resist": "Frost",
+   "members": [
+    [
+     "skeletons",
+     "main",
+     "raised dead soldiers and beasts in old armour, bone and grave-dirt"
+    ],
+    [
+     "necromancers",
+     "minor",
+     "living people who raise them, pale, grave-robed"
+    ],
+    [
+     "bone constructs",
+     "minor",
+     "bone golems, a bone serpent, a skeletal wyrm"
+    ]
+   ],
+   "palette": [
+    [
+     "bone",
+     "#e3d8bd"
+    ],
+    [
+     "rust",
+     "#8a4f2c"
+    ],
+    [
+     "grave blue",
+     "#2e3f5c"
+    ],
+    [
+     "verdigris",
+     "#4f8a7a"
+    ],
+    [
+     "old iron",
+     "#55585e"
+    ]
+   ],
+   "cast": [
+    "ghost-fire green from eye sockets, staves and bone foci",
+    "#6cf0a0"
+   ],
+   "body": {
+    "man": "the necromancers slender, lean or mature; a bara bone-priest",
+    "woman": "slender and curvy necromancers"
+   }
+  },
+  "ghosts": {
+   "name": "Ghosts",
+   "weak": "Storm",
+   "resist": "Physical",
+   "members": [
+    [
+     "the restless dead",
+     "main",
+     "ghosts, wraiths, banshees and shades: translucent, trailing, drowned or hanged or lost in battle"
+    ],
+    [
+     "mediums and the possessed",
+     "minor",
+     "the living bound to them"
+    ]
+   ],
+   "palette": [
+    [
+     "mist grey-blue",
+     "#8ea4b8"
+    ],
+    [
+     "pale cyan",
+     "#bfeef0"
+    ],
+    [
+     "shroud white",
+     "#e8eef0"
+    ],
+    [
+     "deep slate",
+     "#2b3440"
+    ],
+    [
+     "faded violet",
+     "#7d6f9a"
+    ]
+   ],
+   "cast": [
+    "spectral cyan wisps and cold light",
+    "#7ff0ff"
+   ],
+   "body": {
+    "man": "lean, hunk and mature, a bara knight",
+    "woman": "slender and curvy, a voluptuous banshee"
+   }
+  },
+  "constructs": {
+   "name": "Constructs",
+   "weak": "Storm",
+   "resist": "Fire",
+   "members": [
+    [
+     "clockwork machines",
+     "main",
+     "brass and iron automatons: plated walls, turrets, flamers, spider-walkers"
+    ],
+    [
+     "animated armours and golems",
+     "main",
+     "suits, stone and iron golems run by runes"
+    ],
+    [
+     "artificers",
+     "minor",
+     "the tinkers and engineers who build and drive them"
+    ]
+   ],
+   "palette": [
+    [
+     "brass",
+     "#b58a3a"
+    ],
+    [
+     "iron",
+     "#5a5e63"
+    ],
+    [
+     "copper",
+     "#b0623a"
+    ],
+    [
+     "soot black",
+     "#22201e"
+    ],
+    [
+     "furnace orange",
+     "#ff7a1c"
+    ]
+   ],
+   "cast": [
+    "furnace orange heat from vents, boilers and lenses",
+    "#ff7a1c"
+   ],
+   "body": {
+    "man": "hunk, bara and musclegut artificers, a lean engineer",
+    "woman": "athletic, curvy and thick artificers"
+   }
+  },
+  "gargoyles": {
+   "name": "Gargoyles",
+   "weak": "Physical",
+   "resist": "Storm",
+   "members": [
+    [
+     "gargoyles",
+     "main",
+     "many kinds of gargoyle: winged and horned stone beasts, roof-crouchers, serpent spouts, stone-skinned men and women, a cathedral giant"
+    ],
+    [
+     "living statues",
+     "main",
+     "temple saints, knights, idols, caryatids and colossi come alive"
+    ]
+   ],
+   "palette": [
+    [
+     "granite",
+     "#6e6c6a"
+    ],
+    [
+     "slate",
+     "#3f4448"
+    ],
+    [
+     "moss",
+     "#5f7a3a"
+    ],
+    [
+     "weathered bronze",
+     "#8a6f3a"
+    ],
+    [
+     "pale lichen",
+     "#c9c8a8"
+    ]
+   ],
+   "cast": [
+    "rune green glow carved into stone",
+    "#5af08a"
+   ],
+   "body": {
+    "man": "stone men: bara, hunk, a towering colossus",
+    "woman": "stone women: athletic, voluptuous caryatids"
+   }
+  },
+  "spirits": {
+   "name": "Spirits",
+   "weak": "Dark",
+   "resist": "Physical",
+   "members": [
+    [
+     "nature spirits",
+     "main",
+     "wisps, antlered forest spirits, totems, spirit animals of leaf, bark and light"
+    ],
+    [
+     "ancestor spirits",
+     "main",
+     "the honoured dead as glowing warriors and elders"
+    ],
+    [
+     "shamans and druids",
+     "minor",
+     "the living who call them"
+    ]
+   ],
+   "palette": [
+    [
+     "moss",
+     "#4f7a3a"
+    ],
+    [
+     "bark",
+     "#6a4a2e"
+    ],
+    [
+     "jade",
+     "#3fbf8f"
+    ],
+    [
+     "birch white",
+     "#e6e2d0"
+    ],
+    [
+     "amber",
+     "#e0a23a"
+    ]
+   ],
+   "cast": [
+    "jade spirit glow",
+    "#6effc8"
+   ],
+   "body": {
+    "man": "hunk, bear and mature shamans, a bara ancestor",
+    "woman": "slender, curvy and athletic"
+   }
+  },
+  "slimes": {
+   "name": "Slimes",
+   "weak": "Frost",
+   "resist": "Physical",
+   "members": [
+    [
+     "slimes and oozes",
+     "main",
+     "blobs, jellies, acid spitters: glossy jelly, a darker core and a bright rim"
+    ],
+    [
+     "slime-bodied people",
+     "main",
+     "humanoid jelly men and women (point 273), glossy"
+    ],
+    [
+     "slime-ridden hosts",
+     "minor",
+     "armours, beasts or plants a slime fills"
+    ]
+   ],
+   "palette": [
+    [
+     "lime slime",
+     "#9ed64a"
+    ],
+    [
+     "teal slime",
+     "#3fb8a6"
+    ],
+    [
+     "violet slime",
+     "#8a5ad1"
+    ],
+    [
+     "amber slime",
+     "#e2a73a"
+    ],
+    [
+     "rose slime",
+     "#e889b4"
+    ]
+   ],
+   "cast": [
+    "acid green orbs and sprays from the mouth or the core",
+    "#a8f03c"
+   ],
+   "body": {
+    "man": "bara and hunk jelly men",
+    "woman": "voluptuous and curvy jelly women"
+   }
+  },
+  "demons": {
+   "name": "Demons",
+   "weak": "Frost",
+   "resist": "Fire",
+   "members": [
+    [
+     "demon brutes",
+     "main",
+     "muscular horned bruisers"
+    ],
+    [
+     "winged demons",
+     "main",
+     "bat- or flame-winged hunters of the sky"
+    ],
+    [
+     "noble demons",
+     "main",
+     "demon lords and ladies of the courts below: horns, finery, contempt"
+    ],
+    [
+     "succubi and incubi",
+     "main",
+     "seductive horned and winged demons"
+    ],
+    [
+     "imps and fiends",
+     "minor",
+     "small spiteful fiends"
+    ],
+    [
+     "warlocks",
+     "minor",
+     "mortals who sold themselves for power"
+    ]
+   ],
+   "palette": [
+    [
+     "crimson",
+     "#9a1c1c"
+    ],
+    [
+     "obsidian",
+     "#1e1a1c"
+    ],
+    [
+     "brass",
+     "#b08a3c"
+    ],
+    [
+     "ember",
+     "#ff5a1a"
+    ],
+    [
+     "ash grey",
+     "#6a6460"
+    ]
+   ],
+   "cast": [
+    "hellfire red-orange",
+    "#ff4a1a"
+   ],
+   "body": {
+    "man": "bara, musclegut and hunk brutes, hunk and lean incubi",
+    "woman": "voluptuous and curvy succubi, athletic brutes"
+   }
+  },
+  "cultists": {
+   "name": "Cultists",
+   "weak": "Physical",
+   "resist": "Fire",
+   "members": [
+    [
+     "cultists",
+     "main",
+     "robed fanatics of every people: hexes, fire rites, sacrificial knives"
+    ],
+    [
+     "summoned things",
+     "minor",
+     "what the rites call up: a horned shade, a bound fire-beast, a winged horror"
+    ],
+    [
+     "anointed champions",
+     "minor",
+     "a branded brute, a masked executioner"
+    ]
+   ],
+   "palette": [
+    [
+     "blood red",
+     "#7e1820"
+    ],
+    [
+     "black",
+     "#1a1618"
+    ],
+    [
+     "bone",
+     "#d8ccb0"
+    ],
+    [
+     "violet",
+     "#5a2a7a"
+    ],
+    [
+     "tarnished gold",
+     "#a8883a"
+    ]
+   ],
+   "cast": [
+    "sickly violet ritual light",
+    "#b05aff"
+   ],
+   "body": {
+    "man": "the merc spread: hunk, bara, musclegut, a lean and a mature",
+    "woman": "curvy, slender, voluptuous, athletic"
+   }
+  },
+  "eldritch": {
+   "name": "Eldritch",
+   "weak": "Physical",
+   "resist": "Dark",
+   "members": [
+    [
+     "horrors",
+     "main",
+     "tentacled things from beyond: watching eyes, mind blasts; cool and uncanny"
+    ],
+    [
+     "deep ones",
+     "main",
+     "fish-and-tentacle people from the deep"
+    ],
+    [
+     "mad prophets",
+     "minor",
+     "the touched: seers and scholars with too many visions"
+    ]
+   ],
+   "palette": [
+    [
+     "deep purple",
+     "#3a1f4f"
+    ],
+    [
+     "abyss teal",
+     "#1f5a5f"
+    ],
+    [
+     "pallid flesh",
+     "#c9b8c0"
+    ],
+    [
+     "bruise magenta",
+     "#8a2a6a"
+    ],
+    [
+     "star gold",
+     "#d8b03a"
+    ]
+   ],
+   "cast": [
+    "eldritch magenta",
+    "#e040ff"
+   ],
+   "body": {
+    "man": "hunk and bara deep ones, lean and mature prophets",
+    "woman": "voluptuous and slender"
+   }
+  },
+  "ensorcelled-thralls": {
+   "name": "Ensorcelled thralls",
+   "weak": "Storm",
+   "resist": "Dark",
+   "members": [
+    [
+     "spellbound fighters",
+     "main",
+     "fighters of every people with empty, glowing eyes, driven by an unseen will"
+    ],
+    [
+     "enchanters",
+     "minor",
+     "the mesmerists, sirens and puppet-masters who hold them"
+    ],
+    [
+     "charmed beasts",
+     "minor",
+     "beasts and monsters under the same spell"
+    ]
+   ],
+   "palette": [
+    [
+     "dark grey",
+     "#3a3a40"
+    ],
+    [
+     "violet",
+     "#6a3a9a"
+    ],
+    [
+     "steel",
+     "#9aa0a8"
+    ],
+    [
+     "faded cream",
+     "#d8d0bc"
+    ],
+    [
+     "wine",
+     "#6a2030"
+    ]
+   ],
+   "cast": [
+    "violet-pink charm light, and the glowing eyes",
+    "#d070ff"
+   ],
+   "body": {
+    "man": "the merc spread",
+    "woman": "the merc spread"
+   }
+  },
+  "soldiers": {
+   "name": "Soldiers",
+   "weak": "Dark",
+   "resist": "Fire",
+   "members": [
+    [
+     "soldiers",
+     "main",
+     "a drilled company of every people: shield line, crossbows, sergeants, officers, gunners, a chaplain"
+    ],
+    [
+     "knights",
+     "main",
+     "armoured knights on foot, their captains and champions"
+    ]
+   ],
+   "palette": [
+    [
+     "royal blue",
+     "#2a4a9a"
+    ],
+    [
+     "steel",
+     "#a0a6ae"
+    ],
+    [
+     "white",
+     "#ecece6"
+    ],
+    [
+     "brass",
+     "#b8963a"
+    ],
+    [
+     "oxblood",
+     "#6e2420"
+    ]
+   ],
+   "cast": [
+    "pale silver-blue battle blessing",
+    "#cfe2ff"
+   ],
+   "body": {
+    "man": "hunk and bara, a musclegut sergeant, a mature officer",
+    "woman": "athletic and curvy, a thick sergeant"
+   }
+  },
+  "tribesmen": {
+   "name": "Tribesmen",
+   "weak": "Dark",
+   "resist": "Storm",
+   "members": [
+    [
+     "tribal warriors",
+     "main",
+     "spears, javelins, clubs, war paint, of every people"
+    ],
+    [
+     "shamans",
+     "minor",
+     "spirit-callers with masks, drums and bones"
+    ],
+    [
+     "war beasts",
+     "minor",
+     "a tamed great cat, a war boar, a war bird, a giant lizard"
+    ]
+   ],
+   "palette": [
+    [
+     "earth brown",
+     "#6a4a2e"
+    ],
+    [
+     "bone white",
+     "#e6dcc4"
+    ],
+    [
+     "ochre red",
+     "#b04a2a"
+    ],
+    [
+     "turquoise",
+     "#2fa0a0"
+    ],
+    [
+     "charcoal",
+     "#2a2624"
+    ]
+   ],
+   "cast": [
+    "spirit turquoise",
+    "#40e0d0"
+   ],
+   "body": {
+    "man": "hunk, bara and bear, a lean hunter",
+    "woman": "athletic, curvy and thick"
+   }
+  },
+  "inquisitors": {
+   "name": "Inquisitors",
+   "weak": "Frost",
+   "resist": "Dark",
+   "members": [
+    [
+     "inquisitors",
+     "main",
+     "zealous witch hunters of every people"
+    ],
+    [
+     "knights",
+     "main",
+     "the order's holy knights"
+    ],
+    [
+     "priests",
+     "minor",
+     "confessors and pyre-priests"
+    ],
+    [
+     "penitents",
+     "minor",
+     "the hooded faithful who serve in silence"
+    ],
+    [
+     "flagellants",
+     "minor",
+     "the bare-backed scourged faithful"
+    ]
+   ],
+   "palette": [
+    [
+     "white surcoat",
+     "#f2efe6"
+    ],
+    [
+     "crimson hood",
+     "#9e1f2a"
+    ],
+    [
+     "gold trim",
+     "#c9a13b"
+    ],
+    [
+     "blackened steel",
+     "#2b2d33"
+    ],
+    [
+     "wax-seal brown",
+     "#7a6248"
+    ]
+   ],
+   "cast": [
+    "holy gold, with pyre fire on burning blades and censers",
+    "#f0c24a"
+   ],
+   "body": {
+    "man": "the merc spread",
+    "woman": "the merc spread"
+   }
+  },
+  "insects": {
+   "name": "Insects",
+   "weak": "Fire",
+   "resist": "Physical",
+   "members": [
+    [
+     "giant insects",
+     "main",
+     "mantises, beetles, wasps, scorpions, ants: carapace walls, stingers"
+    ],
+    [
+     "spiders",
+     "main",
+     "giant spiders and arachne (a woman's body on a spider's, no fur)"
+    ],
+    [
+     "the infested",
+     "minor20",
+     "people of every people infected and mind-controlled by insects: chitin through the skin, wings from the back, a parasite at the nape, insect eyes"
+    ]
+   ],
+   "palette": [
+    [
+     "emerald",
+     "#2f8a4a"
+    ],
+    [
+     "chitin black",
+     "#1a1c1a"
+    ],
+    [
+     "venom yellow",
+     "#e0c82a"
+    ],
+    [
+     "amber",
+     "#c8782a"
+    ],
+    [
+     "iridescent violet",
+     "#5a4a9a"
+    ]
+   ],
+   "cast": [
+    "venom yellow-green spray and glow",
+    "#d8f040"
+   ],
+   "body": {
+    "man": "hunk and lean hive-kin, a bara beetle-man",
+    "woman": "slender and curvy arachne and hive-kin"
+   }
+  },
+  "plants": {
+   "name": "Plants",
+   "weak": "Fire",
+   "resist": "Storm",
+   "members": [
+    [
+     "walking plants",
+     "main",
+     "walking thorns, carnivorous blooms, vine walls, spore pods, treants"
+    ],
+    [
+     "dryads and alraune",
+     "main",
+     "plant women and men of bark, petal and vine"
+    ],
+    [
+     "gardeners",
+     "minor",
+     "wild druids and herbalists who tend them"
+    ]
+   ],
+   "palette": [
+    [
+     "leaf green",
+     "#3f7a2f"
+    ],
+    [
+     "crimson bloom",
+     "#a8203a"
+    ],
+    [
+     "pollen yellow",
+     "#e8c83a"
+    ],
+    [
+     "bark",
+     "#5a3e2a"
+    ],
+    [
+     "petal pink",
+     "#e890b0"
+    ]
+   ],
+   "cast": [
+    "spore pink drifting clouds",
+    "#ff8ad0"
+   ],
+   "body": {
+    "man": "hunk and bear treant-men, a lean druid",
+    "woman": "curvy, voluptuous and slender"
+   }
+  },
+  "mermen": {
+   "name": "Mermen",
+   "weak": "Storm",
+   "resist": "Frost",
+   "members": [
+    [
+     "humanoid mermen and sharkfolk",
+     "main",
+     "hot anthros of the sea, legged on land: mermaids for the women, sharkmen for the men; fins, scales, gills; trident fighters, net throwers, tide callers"
+    ],
+    [
+     "krakens and sea beasts",
+     "main",
+     "krakens and their spawn, giant crabs, sea serpents, an anglerfish horror"
+    ]
+   ],
+   "palette": [
+    [
+     "sea green",
+     "#2f8a7a"
+    ],
+    [
+     "deep teal",
+     "#1f5a6a"
+    ],
+    [
+     "pearl",
+     "#e8e4d8"
+    ],
+    [
+     "coral",
+     "#e0705a"
+    ],
+    [
+     "sunken gold",
+     "#c8a03a"
+    ]
+   ],
+   "cast": [
+    "tide aqua",
+    "#4ad8ff"
+   ],
+   "body": {
+    "man": "hunk and bara, a musclegut shark",
+    "woman": "curvy, voluptuous and athletic"
+   }
+  },
+  "beasts": {
+   "name": "Beasts",
+   "weak": "Dark",
+   "resist": "Frost",
+   "members": [
+    [
+     "wild beasts",
+     "main",
+     "wolves, bears, boars, great cats, stags, rams, a dire badger: the pack and its leaders"
+    ],
+    [
+     "beastmasters and hunters",
+     "minor",
+     "the wild people who run with them"
+    ],
+    [
+     "beast-men",
+     "minor",
+     "bear-men and boar-men (men only)"
+    ]
+   ],
+   "palette": [
+    [
+     "brown",
+     "#6a4a30"
+    ],
+    [
+     "dark umber",
+     "#3a2a20"
+    ],
+    [
+     "tan",
+     "#c8a878"
+    ],
+    [
+     "slate",
+     "#5a5e62"
+    ],
+    [
+     "blood red",
+     "#8a2a20"
+    ]
+   ],
+   "cast": [
+    "wild amber",
+    "#ffb040"
+   ],
+   "body": {
+    "man": "bara, bear and hunk",
+    "woman": "athletic and curvy huntresses"
+   }
+  },
+  "dragons": {
+   "name": "Dragons",
+   "weak": "Frost",
+   "resist": "Storm",
+   "members": [
+    [
+     "dragons",
+     "main",
+     "drakes, wyverns and great dragons: fearsome, cool, may be striking (a muscular dragon, point 286)"
+    ],
+    [
+     "dragonkin",
+     "main",
+     "the dragon's servants, priests and champions (men scaled anthro, women horns and tail)"
+    ],
+    [
+     "kobolds",
+     "minor",
+     "small scaled dragon-servants, grown-ups, sharp and cunning"
+    ]
+   ],
+   "palette": [
+    [
+     "crimson",
+     "#a8201c"
+    ],
+    [
+     "cream",
+     "#ecdcb8"
+    ],
+    [
+     "gold",
+     "#d8a83a"
+    ],
+    [
+     "obsidian",
+     "#221c1c"
+    ],
+    [
+     "ember orange",
+     "#ff7a2a"
+    ]
+   ],
+   "cast": [
+    "dragonfire orange",
+    "#ff8a3c"
+   ],
+   "body": {
+    "man": "bara and hunk dragonkin, a musclegut dragon-priest",
+    "woman": "voluptuous and athletic dragonkin"
+   }
+  },
+  "bandits": {
+   "name": "Bandits",
+   "weak": null,
+   "resist": null,
+   "members": [
+    [
+     "outlaws",
+     "main",
+     "cutthroats, archers, thugs, deserters, smugglers of every people"
+    ],
+    [
+     "hedge wizards",
+     "minor",
+     "the gang's charm-sellers, poisoners and fire-tricksters"
+    ],
+    [
+     "outcasts",
+     "minor",
+     "the branded, the exiled and the hermit-mad who run with them"
+    ]
+   ],
+   "palette": [
+    [
+     "brown leather",
+     "#6a4a30"
+    ],
+    [
+     "cream",
+     "#e0d4b8"
+    ],
+    [
+     "dark red",
+     "#7a2420"
+    ],
+    [
+     "forest green",
+     "#3a5a3a"
+    ],
+    [
+     "iron",
+     "#5a5c60"
+    ]
+   ],
+   "cast": [
+    "smoky amber",
+    "#ffa040"
+   ],
+   "body": {
+    "man": "the merc spread",
+    "woman": "the merc spread"
+   }
+  },
+  "slavers": {
+   "name": "Slavers",
+   "weak": null,
+   "resist": null,
+   "members": [
+    [
+     "takers",
+     "main",
+     "slave-takers of every people with nets, clubs, chains and whips (never the word 'slave' in a look, point 245)"
+    ],
+    [
+     "warrior thralls",
+     "minor",
+     "collared fighters they drive into battle"
+    ]
+   ],
+   "palette": [
+    [
+     "iron",
+     "#4a4c50"
+    ],
+    [
+     "rope tan",
+     "#b89a6a"
+    ],
+    [
+     "oxblood",
+     "#6a2020"
+    ],
+    [
+     "black",
+     "#1c1a1a"
+    ],
+    [
+     "brass",
+     "#b08a3a"
+    ]
+   ],
+   "cast": [
+    "sickly amber binding light",
+    "#e0a030"
+   ],
+   "body": {
+    "man": "bara, hunk and musclegut takers; hunk and bara thralls",
+    "woman": "curvy, athletic and voluptuous"
+   }
+  }
+ }
+}

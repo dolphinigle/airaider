@@ -282,4 +282,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0400](E-0400-merc-effects-read-all-810-v3-merc-sets/) | Merc effects read, all 810 v3 merc sets | lab | done | "Every merc set has its effects read ($6.27); a quarter (ranged and casting) have no attack arc, their effect is the projectile" | 2026-11-24 |
 | [E-0401](E-0401-enemy-vertical-slice-8-normal-and-boss-pairs-specs-poses-batch-sheets-and-effects/) | Enemy vertical slice, 8 normal and boss pairs (specs, poses, Batch sheets, effects) | lab | running |  | 2026-11-24 |
 | [E-0402](E-0402-transparent-background-in-place-of-magenta-across-art-types-one-test-each/) | Transparent background in place of magenta, across art types (one test each) | lab | done | "Yes: a location room's sky, goods icons, a merc splash with faces and a merc sheet all came back transparent with no magenta; a global rule (D-1103 point 282)" | 2026-11-24 |
+| [E-0403](E-0403-enemy-art-table-704-rows-22-faction-types-x-16-archetypes-x-normal-and-boss/) | Enemy art table, 704 rows (22 faction types x 16 archetypes x normal and boss) | lab | running |  | 2026-11-24 |
 <!-- index:end -->

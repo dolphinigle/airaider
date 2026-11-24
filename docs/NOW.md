@@ -2,7 +2,7 @@
 
 > The status board: live state only, in these four sections, under 10 KB (`rec.mjs check` enforces both). **Rewrite it, never append:** what is done leaves (its record is the decision, the experiment or the commit), deferred ideas go to [future-todo.md](future-todo.md), balance feedback to [balancer-todo.md](balancer-todo.md), working rules to `AGENTS.md`. The board before the 2026-11-18 rewrite: `git show e02a51e4e:docs/NOW.md`.
 
-**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1114, E-0403 (D-1076 reserved: the manpower limit and Prestige held, awaiting the designer) (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
+**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1114, E-0404 (D-1076 reserved: the manpower limit and Prestige held, awaiting the designer) (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
 
 ## In flight
 
@@ -18,7 +18,7 @@
   - **Now, step 1 (quest locations, with the skill checks folded in):** the Quest Locations page (E-0398, https://claude.ai/artifact/KDdizXRfpkNVwTi889waX1; D-1103 points 199-214).
     - **Done (points 199-249), awaiting the re-roll pick:** E-0398 v34, all 230 LOCATIONs drawn and read; samples https://claude.ai/artifact/St2DH29J34cKsr4B2bmDkW; flags in its `flags.txt`.
     - **Done (points 250-271): unit effects, approved for v5** (E-0399; system https://claude.ai/artifact/TNVFvjzDNunAumXZtJTQWR).
-    - **Now (point 274): the enemy vertical slice, E-0401** (8 normal/boss pairs of the three sample types; Enemy Concepts https://claude.ai/artifact/BoHo26HZus33A5KR8j7aUK, normal and boss only, FT-034 for production's two versions). Points 275-286: sample sheets and 4 dragon versions (gallery https://claude.ai/artifact/Akdb9cazbsSJVXS9Pdd1Y3); real transparency (E-0402). **Next (point 286): the full enemy table** (type x archetype x normal/boss, as the mercs' table), per E-0401 README "Next". Batches running (run `s1`); the steps to finish are E-0401's README "Next" (poll, boss sheets from their splashes, `read.sh`, gallery + renderer artifact, show the designer). The other 19 types wait on the slice.
+    - **Now (points 287-289): the presentation is being BUILT into v5** per [design/presentation-plan.md](design/presentation-plan.md) "The build" (checks as ruled, the LOCATIONs as drawn, the quest player full screen, effects, sound with UI sounds, the board, homecoming). No enemy art run until the designer allows it (point 289); today's foe sprites stand in. **The enemy table, E-0403** (22 faction types x 16 x normal/boss), awaiting the designer's OK of the faction members, then writers and critics. The slice E-0401 (gallery https://claude.ai/artifact/Akdb9cazbsSJVXS9Pdd1Y3) waits with the dragon pick (dr-v1 to v4).
   - **Sound:** the Kenney packs are in `/home/irvan/airaider-assets/sound/` (point 198); Sonniss GDC 2026 is unpacked beside them (347 WAVs, a sampler).
 - **Enemy sheets:** E-0388's set is in the game (21 of 22); E-0393's third layout stands; per type, archetype and rank next, after the slice.
 

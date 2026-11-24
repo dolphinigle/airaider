@@ -1,0 +1,869 @@
+[
+ {
+  "id": "greenskins",
+  "name": "Greenskins",
+  "who": "A mix, never all orcs: orcs, big and broad (men hunks, women strong and sexy); goblins, small adult skirmishers and casters, two of them bosses; ogres, huge and heavy, as walls, throwers, drummers and a goblin king's mount. Wolf riders.",
+  "palette": [
+   "#6f7f3a",
+   "#8a4b2a",
+   "#5d6066",
+   "#d9cfb4",
+   "#a8302a"
+  ],
+  "paletteName": "olive and moss skin, rust leather, iron, bone, red war paint",
+  "cast": "storm yellow-green: crackle from copper-wound totems and bone wands",
+  "castTone": "#d8e04a",
+  "concepts": [
+   {
+    "archetype": "Guardian",
+    "normal": {
+     "name": "Ogre Plankwall",
+     "height_cm": 270,
+     "who": "ogre man",
+     "look": "A thick-necked, heavy-bellied ogre crouched behind a door-sized shield of nailed planks and iron bands, a tree-limb club in the other fist.",
+     "item": "shield + haft"
+    },
+    "boss": {
+     "name": "The Gate Warden",
+     "height_cm": 310,
+     "who": "ogre man",
+     "look": "A hulking, pot-bellied ogre carrying a torn-off fortress gate as his shield, chains wrapped round both forearms, a crown of hammered helmets.",
+     "item": "shield + unarmed (the gate slams)"
+    }
+   },
+   {
+    "archetype": "Heavyweight",
+    "normal": {
+     "name": "Orc Bruiser",
+     "height_cm": 205,
+     "who": "orc man",
+     "look": "Huge bare-chested orc, a spiked pauldron and a strap harness, a two-handed iron cleaver-axe (today's E-0393 sheet).",
+     "item": "haft: the axe head glows"
+    },
+    "boss": {
+     "name": "The Tusk Warchief",
+     "height_cm": 280,
+     "who": "orc man",
+     "look": "A towering orc in a mantle of wolf pelts, the helmets of beaten foes hung on a rack on his back, a double-bladed great axe taller than a goblin.",
+     "item": "haft"
+    }
+   },
+   {
+    "archetype": "Rogue",
+    "normal": {
+     "name": "Goblin Cutter",
+     "height_cm": 135,
+     "who": "goblin man",
+     "look": "Wiry goblin with long ears, a leather vest and bandaged hands, two notched knives held low.",
+     "item": "blade ×2"
+    },
+    "boss": {
+     "name": "The Red Fang",
+     "height_cm": 200,
+     "who": "orc woman",
+     "look": "A lean, tall orc assassin, red paint across her eyes, a long coat sewn with stolen knives, a curved fang-blade in each hand.",
+     "item": "blade ×2"
+    }
+   },
+   {
+    "archetype": "Balanced Fighter",
+    "normal": {
+     "name": "Orc Raider",
+     "height_cm": 200,
+     "who": "orc man",
+     "look": "Orc in a studded jerkin, a heavy chopping sword in one hand, a wooden buckler slung on his back.",
+     "item": "blade"
+    },
+    "boss": {
+     "name": "The Pit Champion",
+     "height_cm": 260,
+     "who": "orc man",
+     "look": "An oiled pit fighter with chain wraps on his arms and a champion's belt of iron plates, a slab greatsword.",
+     "item": "blade"
+    }
+   },
+   {
+    "archetype": "Sniper",
+    "normal": {
+     "name": "Goblin Longshot",
+     "height_cm": 135,
+     "who": "goblin man",
+     "look": "A goblin with a bow twice his height, a quiver of long black arrows, a feathered cap.",
+     "item": "launcher (bow)"
+    },
+    "boss": {
+     "name": "Old One-Eye",
+     "height_cm": 240,
+     "who": "orc man",
+     "look": "A grey-tusked orc with an eyepatch, a siege crossbow braced on his shoulder, a bandolier of iron bolts as long as spears.",
+     "item": "launcher (crossbow)"
+    }
+   },
+   {
+    "archetype": "Shooter",
+    "normal": {
+     "name": "Goblin Archer",
+     "height_cm": 130,
+     "who": "goblin woman",
+     "look": "Goblin in a patched hood, a short horn bow, arrows stuck in the ground at her feet.",
+     "item": "launcher (bow)"
+    },
+    "boss": {
+     "name": "The Boomstick Boss",
+     "height_cm": 230,
+     "who": "orc woman",
+     "look": "A strapping orc woman with a hand cannon of six scrap barrels bound with wire, a powder horn and fuse cord across her chest.",
+     "item": "launcher (gun)"
+    }
+   },
+   {
+    "archetype": "Thrower",
+    "normal": {
+     "name": "Orc Spearchucker",
+     "height_cm": 200,
+     "who": "orc man",
+     "look": "Orc with a bundle of crude javelins on his back and one cocked to throw, a hide skirt and shin wraps.",
+     "item": "thrown (javelin)"
+    },
+    "boss": {
+     "name": "The Rock-Thrower",
+     "height_cm": 320,
+     "who": "ogre man",
+     "look": "A towering ogre with a boulder held over his head, a net bag of rocks at his hip, goblin handprints painted all over his bare torso.",
+     "item": "thrown (boulder)"
+    }
+   },
+   {
+    "archetype": "Alchemist",
+    "normal": {
+     "name": "Goblin Bomber",
+     "height_cm": 130,
+     "who": "goblin man",
+     "look": "Goblin in a soot-stained apron with a satchel of clay pots, one held up with its fuse lit.",
+     "item": "thrown (bomb)"
+    },
+    "boss": {
+     "name": "The Bomb-King",
+     "height_cm": 230,
+     "who": "goblin man on a wagon",
+     "look": "A goblin in a crown of fuses riding atop a rolling powder wagon stacked with kegs, a lit fuse-staff in one hand and a bomb in the other.",
+     "item": "thrown (bomb)"
+    }
+   },
+   {
+    "archetype": "Hexer",
+    "normal": {
+     "name": "Goblin Hexer",
+     "height_cm": 130,
+     "who": "goblin man",
+     "look": "Goblin under a carved wooden mask, a rattle staff hung with teeth and little bones.",
+     "item": "focus · casts from the rattle"
+    },
+    "boss": {
+     "name": "The Great Mask",
+     "height_cm": 235,
+     "who": "orc man",
+     "look": "An old orc shaman under a mask as tall as his torso with eyes painted all over it, a staff of tied skulls.",
+     "item": "focus · casts from the mask's mouth"
+    }
+   },
+   {
+    "archetype": "Area Damage Wizard",
+    "normal": {
+     "name": "Goblin Storm-Caller",
+     "height_cm": 135,
+     "who": "goblin woman",
+     "look": "Goblin woman with a totem staff topped by a copper rod and a bird skull, her hair standing up on end.",
+     "item": "focus · casts from the rod"
+    },
+    "boss": {
+     "name": "The Storm Mother",
+     "height_cm": 245,
+     "who": "orc woman",
+     "look": "An orc shamaness in a cloak of storm-crow feathers, a whole totem pole carried on her shoulder, copper rings at its top.",
+     "item": "focus · casts from the pole's top"
+    }
+   },
+   {
+    "archetype": "Single Target Wizard",
+    "normal": {
+     "name": "Goblin Sparker",
+     "height_cm": 130,
+     "who": "goblin man",
+     "look": "Goblin with a bone wand tipped with a copper nail, a satchel of lodestones, singed eyebrows.",
+     "item": "focus (wand) · casts from the tip"
+    },
+    "boss": {
+     "name": "The Lightning-Eye",
+     "height_cm": 240,
+     "who": "orc man",
+     "look": "A one-eyed orc shaman with a lodestone set in the empty socket, a long copper-wound spear-staff.",
+     "item": "focus · casts from the eye and the staff"
+    }
+   },
+   {
+    "archetype": "Frontline Mage",
+    "normal": {
+     "name": "Orc Thunderfist",
+     "height_cm": 205,
+     "who": "orc man",
+     "look": "Bare-chested orc with copper knuckle bands and wire-wrapped forearms, fists up.",
+     "item": "unarmed: the fists glow"
+    },
+    "boss": {
+     "name": "The Storm-Blade",
+     "height_cm": 265,
+     "who": "orc man",
+     "look": "A huge orc warlord-shaman in a totem headdress with a copper-wound greatsword.",
+     "item": "blade"
+    }
+   },
+   {
+    "archetype": "Support Mage",
+    "normal": {
+     "name": "Goblin Drummer",
+     "height_cm": 135,
+     "who": "goblin man",
+     "look": "Goblin with a hide war drum on a strap and two bone drumsticks.",
+     "item": "focus (drum) · casts from the drum"
+    },
+    "boss": {
+     "name": "The Big Drum",
+     "height_cm": 300,
+     "who": "ogre woman",
+     "look": "A huge, curvy ogre woman with a drum as big as a cart wheel slung at her hip, beating it with a thighbone club.",
+     "item": "focus (drum)"
+    }
+   },
+   {
+    "archetype": "Witch",
+    "normal": {
+     "name": "Goblin Bone-Witch",
+     "height_cm": 130,
+     "who": "goblin woman",
+     "look": "Goblin woman in a tattered shawl and bone jewellery, a rat-skull staff.",
+     "item": "focus · casts from the skull"
+    },
+    "boss": {
+     "name": "The Swamp Mother",
+     "height_cm": 235,
+     "who": "orc woman",
+     "look": "A voluptuous orc witch in a gown of moss and reeds, a staff grown from a dead tree with crows perched on it.",
+     "item": "focus · casts from the staff"
+    }
+   },
+   {
+    "archetype": "Paladin",
+    "normal": {
+     "name": "Orc Totem-Guard",
+     "height_cm": 210,
+     "who": "orc man",
+     "look": "Orc with a round shield painted with a clan eye and a short totem mace.",
+     "item": "shield + haft"
+    },
+    "boss": {
+     "name": "The Clan Father",
+     "height_cm": 270,
+     "who": "orc man",
+     "look": "A huge grey orc in hide and iron, an ancestor-skull shield, a war banner of clan trophies on his back.",
+     "item": "shield + haft"
+    }
+   },
+   {
+    "archetype": "Animal Master",
+    "normal": {
+     "name": "Goblin Wolf Rider",
+     "height_cm": 180,
+     "who": "goblin man on a wolf",
+     "look": "Goblin riding a lean grey wolf, a short spear in hand; the wolf bites.",
+     "item": "companion (wolf) + point"
+    },
+    "boss": {
+     "name": "The Goblin King",
+     "height_cm": 320,
+     "who": "goblin man on an ogre",
+     "look": "A goblin king in a too-big crown riding in a basket on a chained ogre's shoulders, steering it with a goad; the ogre does the smashing.",
+     "item": "companion (ogre) + point (goad)"
+    }
+   }
+  ]
+ },
+ {
+  "id": "inquisitors",
+  "name": "Inquisitors",
+  "who": "Zealous witch hunters of all nine peoples, men and women: knights, crossbows, priests. Men hunks, women sexy, all in their order's white and crimson.",
+  "palette": [
+   "#f2efe6",
+   "#9e1f2a",
+   "#c9a13b",
+   "#2b2d33",
+   "#7a6248"
+  ],
+  "paletteName": "white surcoats, crimson hoods, gold trim, blackened steel, wax seals",
+  "cast": "holy gold, with pyre fire on the burning blades and censers",
+  "castTone": "#f0c24a",
+  "concepts": [
+   {
+    "archetype": "Guardian",
+    "normal": {
+     "name": "Shield Brother",
+     "height_cm": 190,
+     "who": "northerner man",
+     "look": "Square-jawed man in a white surcoat over mail, a tall shield painted with a gold sun, a flanged mace.",
+     "item": "shield + haft"
+    },
+    "boss": {
+     "name": "The Wall of Saints",
+     "height_cm": 250,
+     "who": "dragonkin man",
+     "look": "A towering dragonkin knight in gold-chased plate, a shield like a cathedral door with relic boxes set into it.",
+     "item": "shield + haft"
+    }
+   },
+   {
+    "archetype": "Heavyweight",
+    "normal": {
+     "name": "Headsman Acolyte",
+     "height_cm": 195,
+     "who": "westerner man",
+     "look": "Bare-chested man in a crimson hood and leather apron, a headsman's axe over his shoulder.",
+     "item": "haft"
+    },
+    "boss": {
+     "name": "The Lord Executioner",
+     "height_cm": 255,
+     "who": "orc man",
+     "look": "A colossal orc in a crimson mantle and a gilt half-mask, a great axe with a blade the size of a door.",
+     "item": "haft"
+    }
+   },
+   {
+    "archetype": "Rogue",
+    "normal": {
+     "name": "Witch-Finder",
+     "height_cm": 175,
+     "who": "elf woman",
+     "look": "Elf woman in a long black coat and a wide-brimmed hat, twin silver stilettos.",
+     "item": "blade ×2"
+    },
+    "boss": {
+     "name": "The Mother Confessor",
+     "height_cm": 205,
+     "who": "southerner woman",
+     "look": "A tall, striking woman in a crimson habit with a gold collar, two long thin knives, a ring of iron keys at her belt.",
+     "item": "blade ×2"
+    }
+   },
+   {
+    "archetype": "Balanced Fighter",
+    "normal": {
+     "name": "Inquisition Blade",
+     "height_cm": 185,
+     "who": "easterner man",
+     "look": "Man in a white tabard with a red seal on the chest over a gambeson, an arming sword.",
+     "item": "blade"
+    },
+    "boss": {
+     "name": "The High Templar",
+     "height_cm": 235,
+     "who": "westerner man",
+     "look": "A heroic knight in white-and-gold plate and a crimson cape, a bastard sword with a gold sun for a pommel.",
+     "item": "blade"
+    }
+   },
+   {
+    "archetype": "Sniper",
+    "normal": {
+     "name": "Bolt Warden",
+     "height_cm": 180,
+     "who": "westerner woman",
+     "look": "Woman in a leather coat and wide hat with a heavy crossbow and its windlass.",
+     "item": "launcher (crossbow)"
+    },
+    "boss": {
+     "name": "The Eye of Judgement",
+     "height_cm": 225,
+     "who": "dragonkin woman",
+     "look": "A dragonkin woman in gilded scale with a crossbow as long as she is tall, its sight a gold ring shaped like a halo.",
+     "item": "launcher (crossbow)"
+    }
+   },
+   {
+    "archetype": "Shooter",
+    "normal": {
+     "name": "Crossbow Sister",
+     "height_cm": 175,
+     "who": "easterner woman",
+     "look": "Woman in a white habit and leather bracers, a light crossbow, a bolt case at her hip.",
+     "item": "launcher (crossbow)"
+    },
+    "boss": {
+     "name": "The Twin Judges",
+     "height_cm": 215,
+     "who": "catkin man",
+     "look": "A catkin priest-gunslinger in a long white coat hung with gold seals, a hand crossbow in each hand.",
+     "item": "launcher ×2"
+    }
+   },
+   {
+    "archetype": "Thrower",
+    "normal": {
+     "name": "Javelin Brother",
+     "height_cm": 190,
+     "who": "orc man",
+     "look": "Orc in a white tabard with blessed javelins tied with prayer ribbons on his back.",
+     "item": "thrown (javelin)"
+    },
+    "boss": {
+     "name": "The Hammer of Heretics",
+     "height_cm": 240,
+     "who": "northerner woman",
+     "look": "A tall, muscular woman in a gold-trimmed hauberk who throws a warhammer that comes back to her hand, a second on her belt.",
+     "item": "thrown (hammer)"
+    }
+   },
+   {
+    "archetype": "Alchemist",
+    "normal": {
+     "name": "Holy Water Bearer",
+     "height_cm": 180,
+     "who": "elf man",
+     "look": "Elf in a grey habit with a bandolier of glass flasks of holy water.",
+     "item": "thrown (flask)"
+    },
+    "boss": {
+     "name": "The Purifier",
+     "height_cm": 230,
+     "who": "orc woman",
+     "look": "A broad orc woman with a brass tank of holy oil on her back and a long censer-nozzle on a hose.",
+     "item": "focus (nozzle) · a stream from the nozzle"
+    }
+   },
+   {
+    "archetype": "Hexer",
+    "normal": {
+     "name": "Penitent Chanter",
+     "height_cm": 180,
+     "who": "westerner man",
+     "look": "Man in sackcloth with his hood up, a prayer book held open, a censer at his belt.",
+     "item": "focus (book) · casts from the book"
+    },
+    "boss": {
+     "name": "The Censor",
+     "height_cm": 235,
+     "who": "elf man",
+     "look": "An elf high cleric in a tall mitre with a lectern-sized tome on a chain harness across his chest.",
+     "item": "focus (tome)"
+    }
+   },
+   {
+    "archetype": "Area Damage Wizard",
+    "normal": {
+     "name": "Pyre Priest",
+     "height_cm": 185,
+     "who": "southerner man",
+     "look": "Man in a red robe swinging a brass censer on a long chain.",
+     "item": "focus (censer) · casts from the censer"
+    },
+    "boss": {
+     "name": "The Burning Saint",
+     "height_cm": 240,
+     "who": "dragonkin man",
+     "look": "A dragonkin saint in white robes, a sunburst halo of gold on a frame behind his head, a brazier staff.",
+     "item": "focus · casts from the halo and staff"
+    }
+   },
+   {
+    "archetype": "Single Target Wizard",
+    "normal": {
+     "name": "Lightbearer",
+     "height_cm": 180,
+     "who": "elf woman",
+     "look": "Elf woman in a white habit holding a brass lantern on a pole.",
+     "item": "focus (lantern) · casts from the lantern"
+    },
+    "boss": {
+     "name": "The Grand Inquisitor",
+     "height_cm": 230,
+     "who": "westerner woman",
+     "look": "A commanding woman in crimson and gold robes, a tall gold staff topped by an eye in a sunburst, a seal ring.",
+     "item": "focus · casts from the eye"
+    }
+   },
+   {
+    "archetype": "Frontline Mage",
+    "normal": {
+     "name": "Burning Blade",
+     "height_cm": 185,
+     "who": "orc woman",
+     "look": "Orc woman in a mail shirt and white tabard, a broad sword with a blackened, oil-soaked blade.",
+     "item": "blade: the blade glows fire"
+    },
+    "boss": {
+     "name": "The Pyre Knight",
+     "height_cm": 245,
+     "who": "northerner man",
+     "look": "A huge knight in fire-blackened plate with gold edges and a burnt crimson cape, a great flamberge.",
+     "item": "blade"
+    }
+   },
+   {
+    "archetype": "Support Mage",
+    "normal": {
+     "name": "Choir Sister",
+     "height_cm": 175,
+     "who": "catkin woman",
+     "look": "Catkin woman in a white habit with a hymnal and a handbell.",
+     "item": "focus (bell) · casts from the bell"
+    },
+    "boss": {
+     "name": "The Voice of Dawn",
+     "height_cm": 220,
+     "who": "elf woman",
+     "look": "A radiant elf matriarch in layered white silks, a tall staff hung with bells, a gold halo frame.",
+     "item": "focus (staff)"
+    }
+   },
+   {
+    "archetype": "Witch",
+    "normal": {
+     "name": "Brand-Bearer",
+     "height_cm": 185,
+     "who": "wolfkin man",
+     "look": "Wolfkin in a leather apron holding a long branding iron with a sun seal at its end.",
+     "item": "focus (iron) · casts from the seal"
+    },
+    "boss": {
+     "name": "The Anathema",
+     "height_cm": 235,
+     "who": "orc man",
+     "look": "A hulking orc prelate in black vestments with a heavy chain censer and a long scroll of the damned.",
+     "item": "focus (censer)"
+    }
+   },
+   {
+    "archetype": "Paladin",
+    "normal": {
+     "name": "Oathsworn",
+     "height_cm": 190,
+     "who": "northerner woman",
+     "look": "Woman knight in white plate with a sun-painted shield and a mace.",
+     "item": "shield + haft"
+    },
+    "boss": {
+     "name": "The Lord Paladin",
+     "height_cm": 245,
+     "who": "easterner man",
+     "look": "A towering knight in white-and-gold full plate with gold metal wings on the helm, a great shield and a long sword.",
+     "item": "shield + blade"
+    }
+   },
+   {
+    "archetype": "Animal Master",
+    "normal": {
+     "name": "Hound Warden",
+     "height_cm": 185,
+     "who": "westerner man + mastiff",
+     "look": "Man with a short spear and a war mastiff in a spiked collar at his side.",
+     "item": "companion (mastiff) + point"
+    },
+    "boss": {
+     "name": "The Lion Knight",
+     "height_cm": 245,
+     "who": "northerner man + lion",
+     "look": "A knight in white plate beside a white-maned lion in gold barding, a sword raised.",
+     "item": "companion (lion) + blade"
+    }
+   }
+  ]
+ },
+ {
+  "id": "slimes",
+  "name": "Slimes",
+  "who": "Oozes and jellies, see-through, with what they have swallowed floating inside: bones, coins, swords. Commons are blobs; some elites and bosses take a body shape: slime women and slime men, glossy and hot.",
+  "palette": [
+   "#9ed64a",
+   "#3fb8a6",
+   "#8a5ad1",
+   "#e2a73a",
+   "#e889b4"
+  ],
+  "paletteName": "lime, teal, violet, amber and rose slime, each with a darker core and a bright rim",
+  "cast": "acid green: bubbling orbs and sprays from the mouth or the core",
+  "castTone": "#a8f03c",
+  "concepts": [
+   {
+    "archetype": "Guardian",
+    "normal": {
+     "name": "Wall Jelly",
+     "height_cm": 150,
+     "who": "ooze",
+     "look": "A broad, wobbly wall of cloudy green jelly with old shields stuck inside it; it slams with its whole body.",
+     "item": "natural (whole body)"
+    },
+    "boss": {
+     "name": "The Engulfing Mound",
+     "height_cm": 260,
+     "who": "ooze",
+     "look": "A hill of jelly with a whole knight trapped and floating inside, swords and helmets drifting through it.",
+     "item": "natural (whole body)"
+    }
+   },
+   {
+    "archetype": "Heavyweight",
+    "normal": {
+     "name": "Lead Blob",
+     "height_cm": 140,
+     "who": "ooze",
+     "look": "A heavy, low grey-violet blob that rises tall and crashes down.",
+     "item": "natural (whole body)"
+    },
+    "boss": {
+     "name": "The Crushing Mother",
+     "height_cm": 270,
+     "who": "ooze",
+     "look": "A towering mass of dark purple slime with two huge pseudopod fists.",
+     "item": "natural (fists)"
+    }
+   },
+   {
+    "archetype": "Rogue",
+    "normal": {
+     "name": "Quickling Slime",
+     "height_cm": 80,
+     "who": "ooze",
+     "look": "A small bright lime droplet that darts in with a thin, blade-shaped tendril.",
+     "item": "flexible (tendril)"
+    },
+    "boss": {
+     "name": "The Silk Ooze",
+     "height_cm": 190,
+     "who": "slime woman",
+     "look": "A curvy woman of glossy rose slime from the hips up, melting into a puddle below, her forearms ending in long knife-thin tendrils.",
+     "item": "flexible ×2"
+    }
+   },
+   {
+    "archetype": "Balanced Fighter",
+    "normal": {
+     "name": "Mimic Ooze",
+     "height_cm": 170,
+     "who": "ooze in a soldier's shape",
+     "look": "A teal slime that copied a soldier's outline, holding a swallowed sword in a dripping hand.",
+     "item": "blade"
+    },
+    "boss": {
+     "name": "The Slime Knight",
+     "height_cm": 230,
+     "who": "slime man",
+     "look": "A muscular man of glossy blue slime in a captured breastplate and crown, a greatsword held half inside his arm.",
+     "item": "blade"
+    }
+   },
+   {
+    "archetype": "Sniper",
+    "normal": {
+     "name": "Spitter",
+     "height_cm": 120,
+     "who": "ooze",
+     "look": "A squat amber slime with a wide mouth-hole that lobs acid gobs.",
+     "item": "natural (mouth) · casts from the mouth"
+    },
+    "boss": {
+     "name": "The Long Spitter",
+     "height_cm": 280,
+     "who": "ooze",
+     "look": "A towering stalk of acid-green slime with three mouths up its neck.",
+     "item": "natural (mouths)"
+    }
+   },
+   {
+    "archetype": "Shooter",
+    "normal": {
+     "name": "Bubbler",
+     "height_cm": 110,
+     "who": "ooze",
+     "look": "A round slime that puffs volleys of small acid bubbles from its pores.",
+     "item": "natural (body) · casts from the pores"
+    },
+    "boss": {
+     "name": "The Boiling Pool",
+     "height_cm": 220,
+     "who": "ooze",
+     "look": "A wide, steaming pool of slime that rears up at its centre, spraying from a dozen mouths.",
+     "item": "natural (mouths)"
+    }
+   },
+   {
+    "archetype": "Thrower",
+    "normal": {
+     "name": "Glob Lobber",
+     "height_cm": 130,
+     "who": "ooze",
+     "look": "A slime that tears off chunks of itself and flings them.",
+     "item": "thrown (glob)"
+    },
+    "boss": {
+     "name": "The Hoarder",
+     "height_cm": 250,
+     "who": "ooze",
+     "look": "A gold-tinted ooze stuffed with coins, crowns and swords, which it throws (its treasure glints).",
+     "item": "thrown (treasure)"
+    }
+   },
+   {
+    "archetype": "Alchemist",
+    "normal": {
+     "name": "Bile Pod",
+     "height_cm": 100,
+     "who": "ooze",
+     "look": "A bulging yellow pod-slime with sacs on its back that it bursts at the foe.",
+     "item": "thrown (sac)"
+    },
+    "boss": {
+     "name": "The Rot Vat",
+     "height_cm": 240,
+     "who": "ooze",
+     "look": "A huge slime that swallowed a whole alchemist's vat and still brews through it, flinging the brews.",
+     "item": "thrown (brew)"
+    }
+   },
+   {
+    "archetype": "Hexer",
+    "normal": {
+     "name": "Leech Jelly",
+     "height_cm": 110,
+     "who": "ooze",
+     "look": "A red-black jelly with leech mouths along its rim.",
+     "item": "natural (mouths) · casts from the rim"
+    },
+    "boss": {
+     "name": "The Dreaming Ooze",
+     "height_cm": 240,
+     "who": "ooze",
+     "look": "A violet ooze with the sleeping faces of its victims pressed against its skin.",
+     "item": "focus (core)"
+    }
+   },
+   {
+    "archetype": "Area Damage Wizard",
+    "normal": {
+     "name": "Acid Geyser",
+     "height_cm": 130,
+     "who": "ooze",
+     "look": "A slime that spurts acid straight up to rain down on the line.",
+     "item": "natural (top) · on target"
+    },
+    "boss": {
+     "name": "The Flood",
+     "height_cm": 260,
+     "who": "ooze",
+     "look": "A wave-shaped mass of sea-green slime that rears up to crash over the whole line.",
+     "item": "natural (the wave)"
+    }
+   },
+   {
+    "archetype": "Single Target Wizard",
+    "normal": {
+     "name": "Glow Jelly",
+     "height_cm": 110,
+     "who": "ooze",
+     "look": "A jellyfish-like slime floating a hand above the ground with a glowing core (a light source).",
+     "item": "focus (core) · casts from the core"
+    },
+    "boss": {
+     "name": "The Eye in the Ooze",
+     "height_cm": 240,
+     "who": "ooze",
+     "look": "A huge jelly around a single giant eye.",
+     "item": "focus (eye)"
+    }
+   },
+   {
+    "archetype": "Frontline Mage",
+    "normal": {
+     "name": "Acid Blade Ooze",
+     "height_cm": 160,
+     "who": "ooze, standing",
+     "look": "A standing slime whose arm hardens into a dripping acid blade.",
+     "item": "blade (its arm)"
+    },
+    "boss": {
+     "name": "The Corrosion",
+     "height_cm": 235,
+     "who": "slime man",
+     "look": "A towering, muscular man of green slime with an acid blade for each forearm.",
+     "item": "blade ×2 (his arms)"
+    }
+   },
+   {
+    "archetype": "Support Mage",
+    "normal": {
+     "name": "Bud Slime",
+     "height_cm": 90,
+     "who": "ooze",
+     "look": "A small rose slime that buds off tiny droplets that heal its kin.",
+     "item": "focus (body)"
+    },
+    "boss": {
+     "name": "The Slime Queen",
+     "height_cm": 240,
+     "who": "slime woman",
+     "look": "A glossy violet slime woman rising from a throne of her own jelly, a gold crown floating inside her head, a sceptre in hand.",
+     "item": "focus (sceptre)"
+    }
+   },
+   {
+    "archetype": "Witch",
+    "normal": {
+     "name": "Rot Jelly",
+     "height_cm": 110,
+     "who": "ooze",
+     "look": "A dark green slime with pale toadstools growing out of it.",
+     "item": "focus (body)"
+    },
+    "boss": {
+     "name": "The Black Bile",
+     "height_cm": 240,
+     "who": "slime woman",
+     "look": "A tall woman of black, tar-glossy slime, a veil of dripping strands, a swallowed witch's staff in her hand.",
+     "item": "focus (staff)"
+    }
+   },
+   {
+    "archetype": "Paladin",
+    "normal": {
+     "name": "Amber Ooze",
+     "height_cm": 150,
+     "who": "ooze",
+     "look": "A resin-gold slime holding a swallowed round shield on its front.",
+     "item": "shield"
+    },
+    "boss": {
+     "name": "The Gilded Slime",
+     "height_cm": 240,
+     "who": "slime man",
+     "look": "A slime knight of gold slime in an engulfed paladin's armour, a shield and a mace.",
+     "item": "shield + haft"
+    }
+   },
+   {
+    "archetype": "Animal Master",
+    "normal": {
+     "name": "Slime Herder",
+     "height_cm": 120,
+     "who": "ooze + pup",
+     "look": "A slime with a smaller slime pup it flings at the foe.",
+     "item": "companion (pup)"
+    },
+    "boss": {
+     "name": "The Hive Mother",
+     "height_cm": 230,
+     "who": "ooze + brood",
+     "look": "A huge slime trailing a swarm of little slimes that strike for her.",
+     "item": "companion (brood)"
+    }
+   }
+  ]
+ }
+]
