@@ -184,6 +184,7 @@ Rules:
 - **Textured GPU particles under bloom with ribbon trails make code effects read as shipped quality on flat AI sprites** (E-0397)
 - **Props come cut out with the API's transparent background.** Curio sheets in four quadrants (unopened and opened) came back transparent with matching states, where a magenta background was ignored (drawn on black). (E-0398)
 - **Haiku reads particle sources off a gridded image, with a code check.** It found torches, embers, mist and water on 40 images; a bright-warm-pixel check drops its false flames on sunlit leaves. (E-0398)
+- **Pick sounds by measuring the audio, not by file name.** Name-only picks from the Sonniss and Kenney packs gave the designer 'weird' takes twice (an electric arc that read as an error sound, a wood creek that was all foreground). For one-shots, measure the trimmed length, attack, spectral flatness, centroid and a narrow-band buzz index. For ambience beds, measure the short-term loudness range, crest factor, onsets a minute and foreground prominence; a bed passes at range <= 6 dB, crest <= 24 dB, <= 6 onsets/min and foreground <= 7 dB. (E-0405)
 
 ## Doesn't work
 

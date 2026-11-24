@@ -291,6 +291,32 @@ BEDS = {
     'i_walla_sa': 'disk:TheWorkRoom - South African Walla/SAW002',
 }
 
+# ---- round 5 (D-1103 point 302): extra steady background beds, fetched to replace eventful ones
+BEDS.update({
+    'f_hz_treeline': 'Wind,Ext,Breeze,Treeline,Whoosh,Noise,Constant',
+    'f_ivo_pines': '58 Wind in pines_mid field_MS stereo',
+    'w_sheltered': 'EFX SD Sheltered from the Wind 02',
+    'm_crickets_gusts': 'Crickets 2015 Kiger Lookout Night Crickets Gusts Gentle',
+    'm_crickets_lime': 'Crickets quiet lime hill 1',
+    'f_cattails': 'Wind_Trees_Cattails_Fienup_004',
+    'f_wind_forest': 'Wind_Forest_Fienup_001',
+    'c_airy_cavern': 'RDGSFX001 - Drones/Drone Airy Cavern',
+    'i_boilerroom': 'AMBRoom_Quiet Room House A Basement Boilerroom',
+    'd_space03': 'Space_Ambiences_03',
+    'd_space24': 'Space_Ambiences_24',
+    'd_pulsating_metal': 'Drone, Pulsating, Metallic_01',
+    'd_dark_pulse': '1117 - Dark Pulse Ambience - Loop',
+    's_beach_calm_close': 'AMB COAST Beach Surf Calm Close',
+    'x_fire_loop': 'disk:FIREBurn_Loop Elements Fire Crackling Crunchy Flame Burn 03',
+    'w_highlands': 'disk:AMBSwmp_Meadow Pipits calling many Insects',
+    's_soft_cliffs': 'disk:WATRWave_Soft Waves Cliffs',
+    'r_tennessee': 'disk:Summer Tennessee Lake Dock Water Ripples',
+    'r_alpine': 'river_alpine_03_60',
+    's_shoreline_wide': 'Ocean_Shoreline_Wide_General_Perspective_Distant_01',
+    'f_seaside_forest': 'SNW_06_Nature_Forest_Birds_Wind_Early Morning_Spring_Distant Sea',
+    'f_crickets_owls': '05 Crickets_owls_summer night',
+})
+
 # start (s) into the file, where the default (5 s) would land in a known quiet or loud part
 START = {'w_eye_storm': 30, 'w_highlands': 30, 'd_evil_spell': 20, 'd_vampire_prison': 20, 'd_spellbound': 6, 'd_astral': 6,
          'd_dark_industrial': 3, 'i_pub_walla': 15, 'i_church_far': 5, 'i_church_near': 2, 'x_campfire_ivo': 40}
