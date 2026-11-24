@@ -126,8 +126,16 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
   const shown = (u: Unit, x: number): number => (u.side === 'merc' ? tm(x) : x);
 
   if (!quiet) {
+    // D-1119, display only: a carrier's item that works all fight on its own (the T1 buffs; a counter, a ward scroll or a T4 item answering this quest)
+    const atWork = (id: string | undefined): boolean => {
+      const d = id ? BATTLE_ITEM[id] : undefined;
+      if (!d) return false;
+      if (d.effect === 'whetstone' || d.effect === 'jack') return true;
+      if (d.effect === 'counter' || d.effect === 'ward') return input.mods.includes(d.mod!);
+      return d.effect === 'soften' && !!input.elite && !!input.soft && d.elite === input.elite;
+    };
     const units: FightUnit[] = [
-      ...mercs.map((u): FightUnit => ({ id: u.id, name: u.name, side: 'merc', hp: Math.round(u.hp), maxHp: u.maxHp, cooldown: r1(u.cd), first: r1(tm(u.next)), cls: u.m.cls, ability: u.m.ability, moveName: u.m.moveName, type: u.m.type })),
+      ...mercs.map((u): FightUnit => ({ id: u.id, name: u.name, side: 'merc', hp: Math.round(u.hp), maxHp: u.maxHp, cooldown: r1(u.cd), first: r1(tm(u.next)), cls: u.m.cls, ability: u.m.ability, moveName: u.m.moveName, type: u.m.type, ...(atWork(u.m.item) ? { passive: u.m.item } : {}) })),
       ...foes.map((x): FightUnit => ({ id: x.id, name: x.name, side: 'foe', hp: Math.round(x.hp), maxHp: x.maxHp, cooldown: x.cd, first: r1(x.next), boss: x.f.boss })),
     ];
     events.push({ t: 'fightStart', at: 0, units, clockAt, text: `The fight starts: ${mercs.map(u => u.name).join(', ')} against ${foes.map(x => x.name).join(', ')}. The clock starts at ${clockAt}s.` });
@@ -156,7 +164,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
     // the artifact (Smelling salts): once a quest, it stands up at its share of max HP and takes no injury
     if (u.it?.effect === 'salts' && !u.spent) {
       u.spent = true; u.usedNow = true; u.hp = u.maxHp * P.items.saltsHp;
-      quiet || downs.push({ t: 'heal', at: r1(t), unit: u.id, amount: Math.round(u.hp), hp: Math.round(u.hp), text: `${ts(t)} ${u.name} gets up (Smelling salts): ${hpText(u.hp, u.maxHp)}.` });
+      quiet || downs.push({ t: 'heal', at: r1(t), unit: u.id, amount: Math.round(u.hp), hp: Math.round(u.hp), text: `${ts(t)} ${u.name} gets up (Smelling salts): ${hpText(u.hp, u.maxHp)}.`, cause: u.it.id });
       return;
     }
     u.hp = 0; u.out = true; u.downed = true;
@@ -167,7 +175,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
     if (u.it?.effect !== 'draught' || u.spent || u.out || u.hp >= u.maxHp * P.items.draughtBelow) return;
     const h = Math.min(u.maxHp - u.hp, u.maxHp * P.items.draughtHeal);
     u.spent = true; u.usedNow = true; u.hp += h;
-    quiet || downs.push({ t: 'heal', at: r1(t), unit: u.id, amount: Math.round(h), hp: Math.round(u.hp), text: `${ts(t)} ${u.name} drinks a Healing draught: +${num(h)} (${hpText(u.hp, u.maxHp)}).` });
+    quiet || downs.push({ t: 'heal', at: r1(t), unit: u.id, amount: Math.round(h), hp: Math.round(u.hp), text: `${ts(t)} ${u.name} drinks a Healing draught: +${num(h)} (${hpText(u.hp, u.maxHp)}).`, cause: u.it.id });
   }
   /** a hit's aftermath on a unit: down, or (a merc) its draught */
   const after = (t: number, x: Unit, h: FightHit): void => { if (h.down) { if (x.side === 'merc') downMerc(t, x as MercRt); else downFoe(t, x as FoeRt); } else if (x.side === 'merc') draught(t, x as MercRt); };

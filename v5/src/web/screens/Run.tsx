@@ -8,13 +8,14 @@
 //   - the check panel (checker face, skill, level against the quest's, the odds bar, the stake before the roll, the needle on check-roll);
 //   - the boss's full-screen intro, the big moments' cut-ins, rule words and heals over the units, kills flying to the killer, loot popping
 //     from its source and flying into the bag (the bag bumps, a chime by rarity);
+//   - a battle item taking effect: its icon and name popped big over its carrier (D-1119); each merc's packed item on its card in the strip;
 //   - speed tabs (2× by default, remembered), Pause (or the space bar), Skip (plays none, jumps to the result), Auto or a click before
 //     fights and claims (point 182), Low/Medium/High graphics (point 195), the log (the text UI's lines).
 // No result card after each fight (point 186): the full stats show once, on the reward screen.
 
 import { memo, useEffect, useRef, useState, type CSSProperties } from 'react';
 import type { GameState, Merc, Run as RunT } from '../../engine/types';
-import { typeLabel } from '../../engine/data';
+import { BATTLE_ITEM, itemGlyph, typeLabel } from '../../engine/data';
 import { checkPreview, checkStakeText, choices, downCostText, dropWords, nextFight, placeText, restClear } from '../../engine/index';
 import { SKILL_ICON, byId, cap, mercImg, pct } from '../look';
 import { Face } from '../ui';
@@ -96,6 +97,7 @@ function CheckPanel({ v, roll, merc }: { v: CheckView; roll: 'wait' | 'go' | 'do
       <div className="qp-cwho">
         <b>{v.name.split(' ')[0]} tries the {v.place}</b>
         <span className="qp-cskill"><SkillIcon skill={v.skill} />{v.skill} {v.level} against a Lv {v.vs} quest</span>
+        {v.map && <span className="qp-cmap" data-testid="run-check-map"><span aria-hidden="true">{v.map.icon}</span>{v.map.name} +{v.map.pct}% level</span>}
       </div>
       <div className="qp-meter" style={{ ['--land' as string]: `${(v.land * 100).toFixed(1)}%` }}>
         <i className="qp-pass" style={{ width: `${v.chance * 100}%` }} />
@@ -145,6 +147,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting }: ScreenProp
   const [gate, setGate] = useState<string | null>(null);
   const [banner, setBanner] = useState('');
   const [fighting, setFighting] = useState(false);
+  const [used, setUsed] = useState<Record<string, boolean>>({}); // D-1119: a once-a-quest item used up as it shows
   const [quality, setQuality] = useState<Quality>(loadGfx);
   const auto = prefs.auto ?? true;
   const stageRef = useRef<Stage | null>(null);
@@ -209,6 +212,20 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting }: ScreenProp
     const a = el.animate([{ transform: 'translate(0, 0) scale(1)', opacity: 1 }, { transform: `translate(${dx * 0.5}px, ${dy * 0.5 - 60}px) scale(.9)`, opacity: 1, offset: 0.5 }, { transform: `translate(${dx}px, ${dy}px) scale(.45)`, opacity: 0.2 }], { duration: real(ms), easing: 'cubic-bezier(.5,0,.6,1)' });
     a.onfinish = () => { el.remove(); ok(); };
   });
+  /** D-1119: a battle item taking effect: its icon and name, big over its carrier, and what it did (the item pop, bigger than a number) */
+  const itemAt = (id: string, icon: string, name: string, note: string): void => {
+    const p = onPage(stageRef.current?.screenPos(id, 'head') ?? null), fx = fxRef.current;
+    if (!p || !fx || ctl.current.all) return;
+    const el = document.createElement('span');
+    el.className = 'qp-ipop'; el.dataset.testid = 'run-item-pop';
+    el.innerHTML = '<span class="qp-iic"></span><span class="qp-itx"><b></b><small></small></span>';
+    el.querySelector('.qp-iic')!.textContent = icon; el.querySelector('b')!.textContent = name; el.querySelector('small')!.textContent = note;
+    el.style.left = `${p.x}px`; el.style.top = `${p.y - 140}px`; // above the HP bar and its status pills
+    fx.appendChild(el);
+    const a = el.animate([{ transform: 'translate(-50%, 10px) scale(.4)', opacity: 0 }, { transform: 'translate(-50%, 0) scale(1.12)', opacity: 1, offset: 0.12 }, { transform: 'translate(-50%, -6px) scale(1)', opacity: 1, offset: 0.2 },
+      { transform: 'translate(-50%, -26px) scale(1)', opacity: 1, offset: 0.82 }, { transform: 'translate(-50%, -36px) scale(.96)', opacity: 0 }], { duration: real(2600), easing: 'ease-out' });
+    a.onfinish = () => el.remove();
+  };
   const credit = (target: string, killer: string): void => { // a kill flies to its killer's card (point 165's credit)
     const p = onPage(stageRef.current?.screenPos(target, 'chest') ?? null), to = rootRef.current?.querySelector(`[data-merc="${CSS.escape(killer)}"] .qp-kills`) ?? null;
     if (!p) return;
@@ -293,6 +310,13 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting }: ScreenProp
         case 'loot': await lootShow(u.from, u.pieces); break;
         case 'lose': setBag(b => ({ ...b, lost: [...b.lost, u.piece] })); break;
         case 'pop': popAt(u.actor, u.text, u.tone); break;
+        case 'item': {
+          itemAt(u.actor, u.icon, u.name, u.note);
+          const own = first.current.quest.run?.items?.[u.actor], eff = own ? BATTLE_ITEM[own]?.effect : undefined;
+          if (eff === 'draught' || eff === 'salts') setUsed(x => ({ ...x, [u.actor]: true }));
+          await sleep(350); // a beat to read it before the fight goes on
+          break;
+        }
         case 'cutin': { const key = seq.current++; setCut({ actor: u.actor, move: u.move, el: u.el, key }); stageSound({ name: 'cutin', kind: 'once' }); await sleep(CUTIN_MS); setCut(x => (x?.key === key ? null : x)); break; }
         case 'sound': stageSound({ name: u.name, kind: 'once', ...(u.volume != null ? { volume: u.volume } : {}) }); break;
         case 'fight': setFighting(u.on); break;
@@ -391,6 +415,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting }: ScreenProp
         <div className="qp-strip" data-testid="run-party">
           {mercs.map(m => {
             const h = hp[m.id], inj = run.injuries[m.id]?.length ?? 0, dealt = meter[m.id] ?? 0;
+            const it = run.items?.[m.id], def = it ? BATTLE_ITEM[it] : undefined, spent = !!(run.spent?.[m.id] || used[m.id]);
             return (
               <button type="button" key={m.id} className={`qp-merc${h?.down ? ' down' : ''}`} data-merc={m.id} data-testid="run-party-merc" onClick={() => card.openUnit(m.id)} {...tip([m.name, 'Open the card'])}>
                 <Face m={m} name={m.name} />
@@ -398,6 +423,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting }: ScreenProp
                 <Gauge size="sm" tone="hp" value={h?.hp ?? run.hp[m.id] ?? 0} max={h?.max ?? 1} label={Math.round(h?.hp ?? run.hp[m.id] ?? 0)} onDark tip={['HP', h ? `${h.hp} of ${h.max}` : '']} />
                 <span className="qp-dealt" data-testid="run-meter" {...tip(['Damage dealt this quest', String(Math.round(dealt))])}><i style={{ width: `${(100 * dealt) / top}%` }} /><b>{Math.round(dealt)}</b></span>
                 <span className="qp-kills" {...tip(['Kills this quest'])}>💀 {kills[m.id] ?? 0}</span>
+                {def && <span className={`qp-mitem${spent ? ' used' : ''}`} data-testid="run-merc-item" {...tip([def.name, def.text])}><span aria-hidden="true">{itemGlyph(def.id)}</span>{def.name}{spent ? ' · used' : ''}</span>}
               </button>
             );
           })}

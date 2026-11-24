@@ -237,7 +237,7 @@ export type QuestEvent =
   | { t: 'sendOff'; quest: string; unit: string; line: string; text: string } // D-1117 (point 182): the squad is sent from the board: the front merc's shout, SENT
 
   | { t: 'node'; index: number; kind: 'fight' | 'check' | 'treasure'; text: string }
-  | { t: 'check'; skill: string; unit: string; chance: number; passed: boolean; text: string }
+  | { t: 'check'; skill: string; unit: string; chance: number; passed: boolean; text: string; item?: string } // D-1119: item, the Map on its carrier's check (display only)
   | { t: 'drop'; drop: Drop; text: string }
   | { t: 'box'; box: Lootbox; text: string }   // D-1099: a lootbox opened (both UIs' reveal)
   | { t: 'questEnd'; result: RunResult; gold: number; text: string }

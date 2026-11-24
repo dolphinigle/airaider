@@ -3,8 +3,8 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, decayText, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, injuryLabel, worstInjury, isHalt, isPlaceNode, levelNote, levelSummary, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, rationView, reportTalk, topBar } from '../engine/index';
-import { BUILDINGS, JOBS } from '../engine/data';
+import { NEED_OF, P, decayText, itemMoment, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, injuryLabel, worstInjury, isHalt, isPlaceNode, levelNote, levelSummary, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, rationView, reportTalk, topBar } from '../engine/index';
+import { BATTLE_ITEMS, BUILDINGS, JOBS } from '../engine/data';
 import { r1, skillXpLines, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
 import { RESEARCH_INLINE } from './screens/research';
@@ -175,4 +175,26 @@ export async function openByName(s: GameState, name: string, go: (s: GameState, 
 }
 
 /** One event as a line (empty to skip). */
-export const eventLine = (e: GameEvent): string => (e.t === 'error' ? `! ${e.text}` : e.t === 'speech' || e.t === 'bark' ? `💬 ${e.text}` : e.text);
+export const eventLine = (e: GameEvent): string => {
+  if (e.t === 'error') return `! ${e.text}`;
+  if (e.t === 'speech' || e.t === 'bark') return `💬 ${e.text}`;
+  return [e.text, ...itemLines(e)].join('\n');
+};
+/** The units' names by id, from each fight's start (an item line names its carrier). */
+const fightNames = new Map<string, string>();
+/**
+ * D-1119 (text-UI parity with the quest player's item pops): a battle item taking effect gets its own line under the event: a fight
+ * start's items at work (every fight), a draught, salts or the Bandages' part of a patch-up, the Map on a check, a bomb's opening throw.
+ */
+export function itemLines(e: GameEvent): string[] {
+  const pre = '  ';
+  if (e.t === 'fightStart') {
+    for (const u of e.units) fightNames.set(u.id, u.name);
+    return e.units.flatMap(u => (u.passive ? [pre + itemMoment(u.passive, u.name)] : []));
+  }
+  const who = (id: string): string => fightNames.get(id) ?? '';
+  if (e.t === 'heal' && e.cause) return [pre + itemMoment(e.cause, who(e.unit), { amount: e.amount, ...(e.boost != null ? { boost: e.boost } : {}) })];
+  if (e.t === 'check' && e.item) return [pre + itemMoment(e.item)]; // the check's own line names who tried
+  if (e.t === 'act' && e.kind === 'item' && !e.hits.length) { const d = BATTLE_ITEMS.find(x => x.name === e.move); return d ? [pre + itemMoment(d.id, who(e.unit))] : []; }
+  return [];
+}
