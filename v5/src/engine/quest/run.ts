@@ -116,6 +116,7 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
     if (inj) { (run.injuries[m.id] ??= []).push(inj); run.log.push(`${name} goes down: ${inj}.`); }
     facts.down!.push({ unit: m.id, injury: inj });
   }
+  addTally(run, res);
   const fired = itemsFired(res, run.items);
   if (fired.length) facts.items = fired;
   (run.facts ??= []).push(facts);
@@ -139,6 +140,17 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   } else {
     run.result = 'retreat'; // D-0561 item 6: the hard stop, a lost fight: the squad pulls back with what it banked
     run.log.push(`Fight ${idx + 1} runs past ${P.fight.hardStop}s: the squad pulls back.`);
+  }
+}
+
+/** D-1117: a fight's numbers into the run's tally (display only): each merc's dealt, taken and HP given (its FightStat), and a kill for
+ *  each foe its own action's hit or its DoT's tick struck down. */
+function addTally(run: Run, res: FightResult): void {
+  const t = (run.tally ??= {});
+  for (const m of res.mercs) { const x = (t[m.id] ??= { dealt: 0, taken: 0, healed: 0, kills: 0 }); x.dealt += m.dealt; x.taken += m.taken; x.healed += m.healed; }
+  for (const e of res.events) {
+    if (e.t === 'act' && e.side === 'merc' && t[e.unit]) t[e.unit]!.kills += e.hits.filter(h => h.down && h.to !== e.unit).length;
+    if (e.t === 'hurt' && e.downBy && t[e.downBy]) t[e.downBy]!.kills++; // its DoT's last tick
   }
 }
 

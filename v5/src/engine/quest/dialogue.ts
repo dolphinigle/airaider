@@ -420,6 +420,14 @@ export function stockIntro(s: GameState, run: Run): SpeechLine[] {
   }
   return out;
 }
+/** D-1117 (D-1103 point 182): the send-off's shout as the squad is sent from the board: the front merc's, a stock line hashed per quest
+ *  and squad (no rng). Flavor only; both UIs show it (the board's send-off, the text UI's sendOff event). */
+const SHOUTS = ['Move out!', 'Packs on. We move!', "Let's go!", 'On me!', 'Forward, all of you!', "Let's earn our pay!", 'Time to work!', 'Stay together. March!'];
+export function sendOffLine(s: GameState, questId: string, squad: readonly string[]): { unit: string; line: string } | null {
+  const front = squad.find(id => findMerc(s, id));
+  return front ? { unit: front, line: hashPick(`${s.seed}:${s.week}:${questId}:${squad.join(',')}:shout`, SHOUTS) } : null;
+}
+
 /** D-1075: the intro bubbles, said once as the first node starts. */
 export function speakIntro(s: GameState, run: Run, ev: GameEvent[]): void {
   say(s, run, 0, 'intro', run.intro?.length ? run.intro : stockIntro(s, run), ev);

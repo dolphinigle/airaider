@@ -18,7 +18,7 @@ import { eventMarket, merchantStall, quietRoad } from '../events/read';
 import { isLoaned } from '../contracts/read';
 import { TARGET_KINDS, checkStakeText, makeBoard, questGold, rewardText, targetingOpen } from './board';
 import { advanceRun, checkChance, checker, goldMult, nodeWords } from './run';
-import { bark } from './dialogue';
+import { bark, sendOffLine } from './dialogue';
 import { applyPack, itemChoices, trimPack } from './items';
 import type { Quest, QuestEstimate } from '../types';
 
@@ -177,7 +177,12 @@ export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent
       return;
     }
     case 'packItem': applyPack(s, cmd.unit, cmd.item, ev); return;
-    case 'confirmPlan': s.screen = { name: 'base' }; return;
+    case 'confirmPlan': { // D-1117: the send-off (point 182): the front merc's shout and SENT, in words for the text UI
+      s.screen = { name: 'base' };
+      const sel = q.board.find(x => x.id === plan.quest), sh = sel ? sendOffLine(s, sel.id, plan.squad) : null;
+      if (sel && sh) ev.push({ t: 'sendOff', quest: sel.id, unit: sh.unit, line: sh.line, text: `SENT: ${sel.title}. ${findMerc(s, sh.unit)!.name}: “${sh.line}” The squad gives its battle cry and marches out (it departs at End week).` });
+      return;
+    }
     case 'skipQuest': q.plan = { quest: null, squad: [] }; s.screen = { name: 'base' }; return; // D-0305: nobody away (no pack)
     case 'go': advanceRun(s, ev); return;
     case 'goAll': while (q.run && !q.run.result) advanceRun(s, ev); return;

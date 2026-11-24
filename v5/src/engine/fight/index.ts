@@ -13,7 +13,7 @@ import type { FightEstimate, FightInput, FightMerc, Foe, GameState, Merc, Quest,
 import { abilityLevel, attackOf, bestSkill, dealtStar, hasTrait, injuryFee, injuryStarText, maxHp, styleOf, workingLevel } from '../roster';
 import { startHpShare } from '../events/read';
 import { abilityCd, abilityOf, MERC_USER, partsOf, ruleOf } from './abilities';
-import { dealLine, defaultFoeName, effectiveness } from './foes';
+import { balancedMerc, dealLine, defaultFoeName, effectiveness } from './foes';
 export { balancedMerc, dealLine, defaultFoeName, effectiveness, fightSlots, foeAbility, foeParts, foeRule, foeText, starF, FOE_RULES } from './foes';
 export { last as edgeLast, state as edgeState } from './edge';
 import { modValue } from './mods';
@@ -147,6 +147,18 @@ export function power(s: GameState, m: Merc): number {
   const dps = (P.fight.nominalPct / 100) * fm.dps * (1 + P.fight.modPower * fm.mods.length);
   return Math.round(dps * (fm.maxHp / (P.fight.wpHp * workW(workingLevel(m))))); // × its max HP relative to a bare merc of its level (R91)
 }
+
+/**
+ * D-1103 point 24, D-1117: a quest's target Power: the Power of the squad the card is dealt for, its size × R93's balanced merc read the
+ * way power() reads a merc (its damage a second at the plain-fight worth, its HP a bare merc's, so × 1). The balanced pack (P.foes.pack)
+ * is left out, as Power leaves a merc's packed item out. Display only (the board's briefing, both UIs).
+ */
+export function targetPower(q: Pick<Quest, 'difficulty' | 'level' | 'size'>): number {
+  const pack = P.foes.pack[q.difficulty] ?? 1, y = balancedMerc(q.difficulty, q.level).Y / pack;
+  return Math.round(q.size * (P.fight.nominalPct / 100) * y);
+}
+/** The Power a squad sends: its mercs' Power summed (the briefing's meter). */
+export const squadPower = (s: GameState, ids: readonly string[]): number => ids.reduce((a, id) => { const m = s.roster.mercs.find(x => x.id === id); return a + (m ? power(s, m) : 0); }, 0);
 
 /**
  * The foes of one fight node (E-0387, R100): its line as dealt with the card (fight/foes.ts dealLine, kept on the node), named: each non-boss

@@ -121,7 +121,7 @@ export type FightEvent =
   // a heal outside an action: a Regenerating foe's (once a second), a Vampiric drink, or D-0324's patch-up after a won fight (quest/run.ts)
   | { t: 'heal'; at: number; unit: string; amount: number; hp: number; text: string }
   // damage outside an action: a DoT tick, on a merc or a foe (cause: what did it)
-  | { t: 'hurt'; at: number; unit: string; side: 'merc' | 'foe'; amount: number; hp: number; cause: string; text: string }
+  | { t: 'hurt'; at: number; unit: string; side: 'merc' | 'foe'; amount: number; hp: number; cause: string; downBy?: string; text: string } // downBy: the merc whose DoT tick felled this foe (D-1117)
   | { t: 'down'; at: number; unit: string; side: 'merc' | 'foe'; text: string }
   // the clock starts: from now every foe hit grows (D-0561 item 6)
   | { t: 'clock'; at: number; rate: number; text: string }

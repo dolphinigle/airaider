@@ -23,6 +23,7 @@ The goal is a watched quest that is fun because it is **a show** and because **e
 - **A poster is a window onto its place:** the place's own layers at the hour the quest starts, the foe line with the boss glowing, and the prize in the background.
 - **The briefing is the stage:** the picked mercs walk into their slots, Power fills toward the target (point 24), and each merc's matchup line shows.
 - **The send-off:** the squad shouts, gives a battle cry and marches out, and the poster is stamped SENT. "adds a LOT to the soul of the game" (point 182).
+- **The target Power** (point 24) is the Power of the squad the card is dealt for: its size × the balanced merc's Power at the card (D-1117).
 
 ## Places (points 182, 190, 192)
 

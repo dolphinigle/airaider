@@ -2,7 +2,7 @@
 
 import type { Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { typeLabel } from '../../engine/data';
-import { P, checkPreview, downCostText, skillGlyph, goldMult, nextSquadStep, questGold, rewardText, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, marketTicketText, placeTier, merchantStall, isHalt, projectDims, placeBonus, slotName, unplacePreview, rewardComment, levelNote, traitWants, worldView, lockedPlaces, weeksLeft, eliteLine, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM, modChips, modStar, modText, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
+import { P, checkPreview, downCostText, skillGlyph, goldMult, nextSquadStep, questGold, rewardText, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, marketTicketText, placeTier, merchantStall, isHalt, projectDims, placeBonus, slotName, unplacePreview, traitWants, homecoming, homeCardText, recapText, squadPower, targetPower, worldView, lockedPlaces, weeksLeft, eliteLine, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM, modChips, modStar, modText, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
 import { mercLine, skillXpLines, unitName, type Render } from './common';
 import { foeText, makeFoes, HAZARD_WORD, hazardText, placeText, roomName } from '../../engine/index';
 import { metLines } from './roster';
@@ -36,7 +36,7 @@ function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[]
   const rs = q.resist ? modStar(q, 'Resist') : 0;
   const type = q.weak || q.resist ? ` · ${q.weak ? `weak ${typeLabel(q.weak)} (x${P.fight.typeWeak})` : ''}${q.weak && q.resist ? ', ' : ''}${q.resist ? `resists ${typeLabel(q.resist)} ${starWord(rs)} (${modText('Resist', rs)})` : ''}` : ' · no weak/resist';
   const out = [
-    `${picked ? '▶' : ' '}Q${i + 1} ${q.difficulty.toUpperCase()} · ${q.title} · Lv ${q.level} · squad ${q.size} · ${q.foeType}${type}${q.targeted ? ' · TARGETED' : ''}`,
+    `${picked ? '▶' : ' '}Q${i + 1} ${q.difficulty.toUpperCase()} · ${q.title} · Lv ${q.level} · squad ${q.size} · target Power ${targetPower(q)} · ${q.foeType}${type}${q.targeted ? ' · TARGETED' : ''}`,
     ...(q.stands != null ? [`     STAYS on the board: ${standsText(s, q)}`] : []), // D-0804
     `     ${q.hook}`,
     // E-0387: each fight's foes as dealt: name, version and archetype, ability, mods, HP and hit
@@ -107,7 +107,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     const out = [...(wv ? [`🛡 ${wv.line} (the land's threat grows with your Prestige; quests are set to it)`] : []), ...s.quest.board.flatMap((q, i) => questCard(s, q, i, q.id === plan.quest))];
     for (const l of lockedPlaces(s)) out.push(`  ${l.next ? 'NEXT WEEK' : 'LOCKED'} ${l.title}: ${l.line}`); // D-0804: the places the War Room's upgrades open
     const ms = plan.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean);
-    out.push(sel ? `Plan: ${sel.title} · squad ${ms.map((m, i) => `${m.name}${placeMark(m, i === 0)}`).join(', ') || '(empty)'} (${ms.length}/${sel.size}${ms.length > 1 ? ', the first holds the front and takes the hits' : ''}) · gold ×${goldMult(ms).toFixed(2)} (CHA, traits): ${Math.round(questGold(sel) * goldMult(ms))} gold on a win` : 'Plan: none yet (pick a quest or skip)');
+    out.push(sel ? `Plan: ${sel.title} · squad ${ms.map((m, i) => `${m.name}${placeMark(m, i === 0)}`).join(', ') || '(empty)'} (${ms.length}/${sel.size}${ms.length > 1 ? ', the first holds the front and takes the hits' : ''}) · gold ×${goldMult(ms).toFixed(2)} (CHA, traits): ${Math.round(questGold(sel) * goldMult(ms))} gold on a win · Power sent ${squadPower(s, plan.squad)} of target ${targetPower(sel)}` : 'Plan: none yet (pick a quest or skip)');
     if (sel && itemSlots(sel) && ms.length) out.push(...packView(s, sel)); // D-0993: the pack, merc by merc, with each item's odds
     const step = nextSquadStep(s);
     if (step) out.push(`Next squad size: ${step.size} ${step.line}`); // the easy squad's step (D-1105: medium and harder cards always take 3)
@@ -142,7 +142,9 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
       ...(run.banked.boxes ?? []).map(b => `  ${boxText(b)}`), // D-1099: each lootbox opened on the way, its stars and contents
       ...run.banked.tickets.map(t => `  Unknown: ${ticketShown(t)}`),
       ...rareDrops(run.banked.tickets).map(x => `  *** ${x.headline.toUpperCase()} *** ${ticketShown(x.ticket)} (Lv ${x.ticket.level})`), // D-0426 item 4: the rare find's moment
-      ...run.squad.map(id => `  ${unitName(s, id)}${run.injuries[id]?.length ? ` · injured: ${run.injuries[id]!.join(', ')}` : ''}${(() => { const m = s.roster.mercs.find(x => x.id === id), n = m ? levelNote(s, m) : null; return n?.state ? ` · ${n.state === 'ready' ? 'LEVEL UP READY' : n.line.toUpperCase()}` : ''; })()}${rewardComment(s, run, id) ? ` · “${rewardComment(s, run, id)}”` : ''}`),
+      // D-1117 (points 182, 186): the homecoming, one card per merc (part, badges, XP, level-up, line), then the quest's full stats once
+      ...homecoming(s, run).map(c => `  ${homeCardText(c)}`),
+      `RECAP: ${homecoming(s, run).map(recapText).join(' | ')}`,
       ...run.log.map(l => '  · ' + l),
       ...metLines(s),
     ];
