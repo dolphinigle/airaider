@@ -115,7 +115,7 @@ def face(idle, cm):
     return sq.resize((256, 256), Image.LANCZOS)
 
 def cut(slug, sheet, cm, out_dir):
-    rgb = np.asarray(Image.open(sheet).convert('RGB')); bx, layout = boxes(rgb)
+    rgb = old.load_rgb(sheet); bx, layout = boxes(rgb)
     if layout not in LAYOUTS: raise SystemExit(f'{slug}: {layout} in {sheet}')
     L = LAYOUTS[layout]; names, wide = L['names'], L['wide']
     if len(bx) != len(names): raise SystemExit(f'{slug}: {len(bx)} of {len(names)} boxes in {sheet}')

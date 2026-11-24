@@ -74,7 +74,7 @@ if (mode === 'splash') {
     if (boss && !fs.existsSync(sp_png)) { console.log('waiting for the splash:', id); continue; }
     const images = [{ file_id: await fileId(template(sp), `t-${lineCm(sp)}.png`) }, ...(boss ? [{ file_id: await fileId(sp_png, `${id}-splash.png`) }] : []), { file_id: await fileId(STYLE_PNG, 'style-ref.png') }];
     keepInputs(id, sp);
-    lines.push({ custom_id: `${id}-sheet`, method: 'POST', url: '/v1/images/edits', body: { model: MODEL, prompt: sheetPrompt(sp, { splash: boss }), size: '1280x1024', quality: Q, images } });
+    lines.push({ custom_id: `${id}-sheet`, method: 'POST', url: '/v1/images/edits', body: { model: MODEL, prompt: sheetPrompt(sp, { splash: boss ? 'solo' : false }), size: '1280x1024', quality: Q, background: 'transparent', output_format: 'png', images } }); // point 281
   }
   if (lines.length) await submit('/v1/images/edits', lines, `sheets-${run}-${Date.now()}`);
 } else {

@@ -54,9 +54,10 @@ export function curioSheetPrompt(a, b, type = 'Wilderness', ref = sheetHasCharac
   const row = (c, which) => `${which} row, ${c.name.toLowerCase()} (${SIZE_WORD[c.size]}): the left cell shows ${c.look}; the right cell shows ${c.opened}.`;
   return [
     CURIO_STYLE + (ref ? CURIO_REF : ''), palette(type).replace('the whole place', 'these props'),
-    'This picture is a sheet of four separate cut-out game props in a 2 × 2 grid: each cell is one quarter of the picture, and wide empty gaps lie between the cells. The background is fully transparent: no floor, no ground band, no scenery, no sky, no glow or vignette, only a small soft shadow right under each prop.',
+    'This picture is a sheet of four separate cut-out game props in a 2 × 2 grid: each cell is one quarter of the picture, and wide empty gaps lie between the cells.',
     row(a, 'The top'), b ? row(b, 'The bottom') : 'The bottom row is left empty.',
     'Each prop is seen side-on at standing height, as it will stand on the ground of a side-on game stage: whole, centred in its cell, its base on the lower part of the cell, never touching the cell\'s edges. The two cells of a row are the same prop at the same size, position and view; only its state changes. Each prop\'s front faces the left side of the picture, where the heroes walk in from (point 234). No text, no labels, no frames or grid lines. Lit by plain, even daylight. Any person shown is an adult, kept unspecific (no named or famous look; the face shows only as much as the scene needs) and attractive in the game\'s way: a man is a hunk or a bara (broad and muscular), a woman sexy (curvy and fit); tasteful and non-explicit.',
+    'The background is fully transparent: no floor, no ground band, no scenery, no sky, no glow or vignette, only a small soft shadow right under each prop.', // last (D-1103 point 279)
   ].join(' ');
 }
 

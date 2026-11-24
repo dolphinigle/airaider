@@ -26,6 +26,7 @@ h1{font:700 30px/1.15 Cinzel,Georgia,serif;margin:0 0 6px;text-wrap:balance}
 .box img{max-width:100%;max-height:100%;object-fit:contain}
 h2{font:700 21px/1.2 Cinzel,Georgia,serif;margin:30px 0 8px}
 .demo h2{margin-top:6px}
+.note-old{color:var(--muted);font-size:13px;margin:8px 0 0}
 .demo-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));margin-bottom:12px}
 .wash{aspect-ratio:2/3;display:flex;align-items:flex-end;justify-content:center;padding:10px;background:radial-gradient(ellipse at 50% 40%,color-mix(in srgb,var(--w) 38%,#15120d),#0f0d09 75%)}
 .card .wash img{max-width:100%;max-height:100%;width:auto;object-fit:contain;aspect-ratio:auto;background:none}
@@ -39,7 +40,7 @@ h2{font:700 21px/1.2 Cinzel,Georgia,serif;margin:30px 0 8px}
   <h1>Enemy slice</h1>
   <section class="sheets">
     <h2>Sample sprites: 4 bosses, 4 normal foes</h2>
-    <p class="lede">Ten battle frames each, drawn directly for $0.29 and cut with the foe cutter (D-1103 point 277). Each boss sheet is drawn from its splash below, and the long spitter is the A serpent. Every sheet now carries the enemy face line (a glare at the heroes, a snarl when hurt), and the monsters carry the look they aim for (point 276). The rose bud is the one cute monster, small, round and spiteful. Frames, left to right: idle, idle B, hurt, battle cry, injured, wind-up, attack, defeated, cast wind-up, cast. Scroll each strip sideways. <b>Backgrounds fixed (point 278):</b> on the first try the warchief, the grand inquisitor and the rose bud came out on a painted cyan gradient in place of flat magenta. Redraws, checked by code, found the cause. For the two people bosses it was their large painted splash used as an input image: it failed 3 times out of 3 under every wording, and was clean when drawn from the text alone. The old splash-and-faces images never caused it (5 of 5 clean). For the bud it was the background line sitting mid-prompt, and moving it to the end fixed it. The warchief and the inquisitor shown here are drawn from text, and the serpent is redrawn with two eyes.</p>
+    <p class="lede">Ten battle frames each, drawn directly for $0.29 and cut with the foe cutter (D-1103 point 277). Each boss sheet is drawn from its splash below, and the long spitter is the A serpent. Every sheet now carries the enemy face line (a glare at the heroes, a snarl when hurt), and the monsters carry the look they aim for (point 276). The rose bud is the one cute monster, small, round and spiteful. Frames, left to right: idle, idle B, hurt, battle cry, injured, wind-up, attack, defeated, cast wind-up, cast. Scroll each strip sideways. <b>Backgrounds, the root fix (points 278, 279, 281):</b> asked to keep a flat magenta key colour, the model sometimes repaints it as a backdrop, a cyan gradient with soft shadows. Over about 20 test draws this hit the person bosses drawn from their splash in every variant tried, whatever the wording or the image sizes. The fix is to ask the API itself for a transparent background, so there is no key colour left to repaint: 4 of 4 clean, including the warchief, which had failed 7 of 7 times on magenta. The cutters now read a transparent sheet. The warchief and the grand inquisitor shown here are drawn from their full splashes that way, and the serpent with two eyes.</p>
     <div id="sheets"></div>
   </section>
   <section class="demo">
@@ -47,10 +48,8 @@ h2{font:700 21px/1.2 Cinzel,Georgia,serif;margin:30px 0 8px}
     <p class="lede">Five bosses redrawn with the suggested enemy splash (D-1103 point 275). Each is one portrait image (1024 × 1536) with no faces column. Each boss aims a hostile look at the viewer, who is your squad, in its type's flavour. The camera sits a little low so the boss looms, and a rim light shows the type's cast colour. These were drawn directly, not on Batch, for $0.07. The magenta is keyed out with the mercs' keyer, and each boss sits on a dark wash of its type's colour, the way a boss intro might show it. Click an image to see it full size.</p>
     <div class="grid demo-grid" id="demo"></div>
   </section>
-  <h2>Run s1: splash and faces (the merc call)</h2>
-  <p class="lede">The 8 boss splashes from E-0401 run s1, drawn first so each boss's sheet can be drawn from its splash. Each image is one 1024 × 1024 generation: the splash panel plus 4 face portraits, made with the mercs' splash-and-faces prompt. No re-rolls. Click an image to see it full size. The boss sheets and the 8 normal sheets will be added to this page when their batches finish.</p>
-  <div class="tabs" id="tabs"></div>
-  <div class="grid" id="grid"></div>
+  <p class="note-old">The first 8 boss splashes (run s1, the mercs' splash-and-faces layout, whose panel and face boxes are outlined in cyan for the cutter) are removed from this page: point 275 dropped the faces. They stay in the experiment folder.</p>
+  <div id="tabs" hidden></div><div id="grid" hidden></div>
 </div>
 <div class="box" id="box" hidden><img alt=""></div>
 <script>
@@ -63,7 +62,7 @@ const B=[
  ["iq-grandinquisitor","Grand inquisitor","Inquisitors","Single Target Wizard",230,"westerner woman, voluptuous","Elf lightbearer"],
  ["sl-longspitter","Long spitter slime","Slimes","Sniper",280,"monster","Amber spitter slime"],
  ["sl-queen","Slime queen","Slimes","Support Mage",240,"slime woman, voluptuous","Rose bud slime"]];
-const C={Greenskins:"var(--gs)",Inquisitors:"var(--iq)",Slimes:"var(--sl)"};
+const C={Greenskins:"var(--gs)",Inquisitors:"var(--iq)",Slimes:"var(--sl)",Dragons:"#d0583a"};
 const grid=document.getElementById("grid"),tabs=document.getElementById("tabs"),box=document.getElementById("box");
 let cur="All";
 function draw(){grid.innerHTML="";for(const[id,n,t,a,h,who,nm]of B){if(cur!=="All"&&t!==cur)continue;
@@ -73,7 +72,7 @@ function draw(){grid.innerHTML="";for(const[id,n,t,a,h,who,nm]of B){if(cur!=="Al
  for(const b of tabs.children)b.setAttribute("aria-pressed",b.textContent===cur)}
 const W={Greenskins:"#d8e04a",Inquisitors:"#f0c24a",Slimes:"#a8f03c"};
 const D=[["gs-warchief","Orc tusk warchief","Greenskins","Heavyweight","Roars a challenge, reaching to grab."],["gs-bombking","Goblin bomb-king","Greenskins","Alchemist","A wild-eyed snarl, the bomb drawn back to throw."],["iq-grandinquisitor","Grand inquisitor","Inquisitors","Single Target Wizard","Cold contempt, pointing at you in judgement."],["sl-longspitter-a","Long spitter, A: terrifying","Slimes","Sniper","Redesigned (points 276, 278): an acid serpent, hood flared, one fanged maw, two eyes."],["sl-longspitter-b","Long spitter, B: stunning","Slimes","Sniper","Redesigned (point 276): an emerald jelly wyrm, a crest of spines, gold eyes."],["sl-queen","Slime queen","Slimes","Support Mage","A cold stare, reaching to seize."]];
-const SH=[["gs-warchief","Orc tusk warchief","Greenskins","Heavyweight","boss","280 cm, orc man, musclegut"],["iq-grandinquisitor","Grand inquisitor","Inquisitors","Single Target Wizard","boss","230 cm, westerner woman, voluptuous"],["sl-longspitter-a","Long spitter (A, acid serpent)","Slimes","Sniper","boss","280 cm, monster, terrifying"],["sl-queen","Slime queen","Slimes","Support Mage","boss","240 cm, slime woman, voluptuous"],["gs-bruiser","Orc bruiser","Greenskins","Heavyweight","normal","205 cm, orc man, bara"],["gs-bomber","Goblin bomber","Greenskins","Alchemist","normal","135 cm, goblin woman, slender"],["iq-shield","Inquisitor shield brother","Inquisitors","Guardian","normal","190 cm, northerner man, hunk"],["sl-bud","Rose bud slime","Slimes","Support Mage","normal","90 cm, monster, cute"]];
+const SH=[["gs-warchief","Orc tusk warchief","Greenskins","Heavyweight","boss","280 cm, orc man, musclegut"],["iq-grandinquisitor","Grand inquisitor","Inquisitors","Single Target Wizard","boss","230 cm, westerner woman, voluptuous"],["sl-longspitter-a","Long spitter (A, acid serpent)","Slimes","Sniper","boss","280 cm, monster, terrifying"],["sl-queen","Slime queen","Slimes","Support Mage","boss","240 cm, slime woman, voluptuous"],["gs-bruiser","Orc bruiser","Greenskins","Heavyweight","normal","205 cm, orc man, bara"],["gs-bomber","Goblin bomber","Greenskins","Alchemist","normal","135 cm, goblin woman, slender"],["iq-shield","Inquisitor shield brother","Inquisitors","Guardian","normal","190 cm, northerner man, hunk"],["dr-drake","Red drake (in place of a slime, point 281)","Dragons","Area Damage Wizard","normal","270 cm, monster, cool and majestic"]];
 const sg=document.getElementById("sheets");
 for(const[id,n,t,a,rk,who]of SH){const c=document.createElement("article");c.className="srow";c.style.setProperty("--c",C[t]);
  c.innerHTML=`<div class="meta"><div class="name">${n}</div><div class="row"><span class="chip t">${t}</span><span class="chip">${a}</span><span class="chip">${rk}</span><span class="chip">${who}</span></div></div><div class="strip"><img loading="lazy" src="sheets/${id}.webp" alt="${n} frames"></div>`;

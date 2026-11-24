@@ -1,225 +1,228 @@
 {
- "sl-longspitter": {
-  "type": "Slimes",
-  "cm": 280,
+ "dr-drake": {
+  "type": "Dragons",
+  "cm": 270,
   "layout": "E-0393",
   "rows": 3,
   "boxes": 10,
   "line_cm": 200,
-  "scale": 1.4,
+  "scale": 1.35,
   "frames": {
    "idle": {
     "box": [
-     3,
+     2,
      2,
      318,
-     336
+     339
     ],
-    "top": 40,
-    "feet": 327,
-    "line_template": 26.3,
-    "line_drawn": 25,
-    "rim_keyed": 0.782,
+    "top": 31,
+    "feet": 330,
+    "line_template": 26.6,
+    "line_drawn": 29,
+    "rim_keyed": 0.84,
     "canvas_edge_px": 0,
-    "head_vs_line": 15.0,
+    "head_vs_line": 2.0,
     "size": [
-     288,
-     288
+     276,
+     300
     ],
-    "feet_x": 157.0,
-    "mid_x": 162.0
+    "feet_x": 120.0,
+    "mid_x": 147.0
    },
    "idle-b": {
     "box": [
      322,
      2,
      638,
-     336
+     339
     ],
-    "top": 34,
-    "feet": 327,
-    "line_template": 26.3,
-    "line_drawn": 25,
-    "rim_keyed": 0.776,
+    "top": 31,
+    "feet": 330,
+    "line_template": 26.6,
+    "line_drawn": 28,
+    "rim_keyed": 0.83,
     "canvas_edge_px": 0,
-    "head_vs_line": 9.0,
+    "head_vs_line": 3.0,
     "size": [
-     293,
-     294
+     276,
+     300
     ],
-    "feet_x": 161.0,
-    "mid_x": 155.0
+    "feet_x": 120.0,
+    "mid_x": 149.0
    },
    "hurt": {
     "box": [
      642,
      2,
      958,
-     336
+     339
     ],
-    "top": 46,
-    "feet": 327,
-    "line_template": 26.3,
-    "line_drawn": 25,
-    "rim_keyed": 0.749,
+    "top": 52,
+    "feet": 330,
+    "line_template": 26.6,
+    "line_drawn": 28,
+    "rim_keyed": 0.787,
     "canvas_edge_px": 0,
     "size": [
      297,
-     282
+     279
     ],
-    "feet_x": 145.0,
-    "mid_x": 166.0
+    "feet_x": 126.0,
+    "mid_x": 148.0
    },
    "cry": {
     "box": [
      962,
      2,
      1277,
-     336
+     339
     ],
-    "top": 9,
-    "feet": 327,
-    "line_template": 26.3,
-    "line_drawn": 25,
-    "rim_keyed": 0.766,
+    "top": 17,
+    "feet": 330,
+    "line_template": 26.6,
+    "line_drawn": 29,
+    "rim_keyed": 0.759,
     "canvas_edge_px": 0,
-    "head_vs_line": -16.0,
+    "head_vs_line": -12.0,
     "size": [
-     291,
-     319
+     283,
+     314
     ],
-    "feet_x": 156.0,
-    "mid_x": 158.0
+    "feet_x": 115.0,
+    "mid_x": 137.0
    },
    "kneel": {
     "box": [
-     3,
-     340,
+     2,
+     343,
      318,
-     655
+     673
     ],
-    "top": 106,
-    "feet": 308,
-    "line_template": 24.5,
-    "line_drawn": 26,
-    "rim_keyed": 0.728,
+    "top": 131,
+    "feet": 320,
+    "line_template": 25.9,
+    "line_drawn": 27,
+    "rim_keyed": 0.858,
     "canvas_edge_px": 0,
     "size": [
-     306,
-     203
+     299,
+     189
     ],
-    "feet_x": 143.0,
-    "mid_x": 163.0,
+    "feet_x": 171.0,
+    "mid_x": 148.0,
     "vs_idle": {
-     "top": 66,
-     "feet_x": -14.0,
+     "top": 100,
+     "feet_x": 51.0,
      "mid_x": 1.0,
-     "height_share": 0.7
+     "height_share": 0.63
     }
    },
    "windup": {
     "box": [
      322,
-     340,
+     343,
      638,
-     655
+     673
     ],
-    "top": 44,
-    "feet": 308,
-    "line_template": 24.5,
-    "line_drawn": 26,
-    "rim_keyed": 0.755,
+    "top": 29,
+    "feet": 323,
+    "line_template": 25.9,
+    "line_drawn": 27,
+    "rim_keyed": 0.859,
     "canvas_edge_px": 0,
-    "head_vs_line": 18.0,
+    "head_vs_line": 2.0,
     "size": [
-     303,
-     265
+     267,
+     295
     ],
-    "feet_x": 165.0,
+    "feet_x": 117.0,
     "mid_x": 143.0
    },
    "attack": {
     "box": [
      642,
-     340,
+     343,
      1277,
-     655
+     673
     ],
     "top": 29,
-    "feet": 308,
-    "line_template": 24.5,
+    "feet": 323,
+    "line_template": 25.9,
     "line_drawn": null,
-    "rim_keyed": 0.792,
-    "canvas_edge_px": 0,
+    "rim_keyed": 0.882,
+    "canvas_edge_px": 246,
     "size": [
-     629,
-     280
+     597,
+     295
     ],
-    "feet_x": 181.0,
-    "mid_x": 277.0
+    "feet_x": 192.5,
+    "mid_x": 300.0
    },
    "corpse": {
     "box": [
-     3,
-     660,
+     2,
+     678,
      318,
      1021
     ],
-    "top": 184,
-    "feet": 338,
-    "line_template": 28.9,
-    "line_drawn": 24,
-    "rim_keyed": 0.916,
+    "top": 153,
+    "feet": 319,
+    "line_template": 27.2,
+    "line_drawn": 27,
+    "rim_keyed": 0.927,
     "canvas_edge_px": 0,
     "size": [
-     309,
-     154
+     307,
+     166
     ],
     "feet_x": 168.0,
-    "mid_x": 152.0
+    "mid_x": 149.0
    },
    "cast-windup": {
     "box": [
      322,
-     660,
+     678,
      638,
      1021
     ],
-    "top": 7,
-    "feet": 344,
-    "line_template": 28.9,
-    "line_drawn": 24,
-    "rim_keyed": 0.906,
+    "top": 14,
+    "feet": 322,
+    "line_template": 27.2,
+    "line_drawn": 27,
+    "rim_keyed": 0.98,
     "canvas_edge_px": 0,
-    "head_vs_line": -17.0,
+    "head_vs_line": -13.0,
     "size": [
-     306,
-     337
+     277,
+     309
     ],
-    "feet_x": 153.0,
-    "mid_x": 152.0
+    "feet_x": 127.0,
+    "mid_x": 153.0
    },
    "cast": {
     "box": [
      642,
-     660,
+     678,
      1277,
      1021
     ],
-    "top": 30,
-    "feet": 342,
-    "line_template": 28.9,
+    "top": 31,
+    "feet": 322,
+    "line_template": 27.2,
     "line_drawn": null,
-    "rim_keyed": 0.961,
-    "canvas_edge_px": 0,
+    "rim_keyed": 0.975,
+    "canvas_edge_px": 193,
     "size": [
-     604,
-     313
+     592,
+     292
     ],
     "feet_x": 204.0,
-    "mid_x": 289.0
+    "mid_x": 301.0
    }
   },
-  "notes": []
+  "notes": [
+   "attack touches the canvas edge (246 px)",
+   "cast touches the canvas edge (193 px)"
+  ]
  }
 }

@@ -109,7 +109,7 @@ def specks(rgba):
 
 def cut(key, splash, sheet):
     dest = os.path.join(OUT, key)
-    img = np.asarray(Image.open(splash).convert('RGB'))
+    img = old.load_rgb(splash)
     (sy0, sy1, sx0, sx1), faces = splash_layout(img)
     sp = old.clean(old.key(img[sy0:sy1, sx0:sx1]))
     x0, y0, x1, y1 = old.bbox(sp[..., 3]); p = 6
@@ -123,7 +123,7 @@ def cut(key, splash, sheet):
             if cf[:, k].mean() > 0.25: line[:, k] = cf[:, k]
         f[line, 3] = 0
         Image.fromarray(f, 'RGBA').resize((256, 256), Image.LANCZOS).save(dest + f'-{n}.webp', 'WEBP', quality=90, method=4)
-    rgb = np.asarray(Image.open(sheet).convert('RGB')); bx = boxes(rgb)
+    rgb = old.load_rgb(sheet); bx = boxes(rgb)
     if len(bx) != 14: raise SystemExit(f'{key}: {len(bx)} boxes in {sheet}')
     report = []
     for i, ((x0, y0, x1, y1), n) in enumerate(zip(bx, NAMES)):

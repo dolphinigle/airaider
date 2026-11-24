@@ -525,5 +525,37 @@
    "cast": "leaning forward to the right from her mound, the sceptre thrust out at full reach toward the enemy in her right hand, the left arm spread wide behind"
   },
   "jelly": true
+ },
+ "dr-drake": {
+  "type": "Dragons",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Red drake",
+  "people": false,
+  "height_cm": 270,
+  "body": "a rearing red drake standing upright on its strong hind legs, a muscular scaled body, a long tail curling on the ground, wings folded tight against its back, clawed forelegs",
+  "face": "a horned dragon head with a long snout, glowing orange eyes and a row of small spikes down the neck",
+  "expression": "a smoldering snarl, smoke curling from the nostrils",
+  "personality": "proud, greedy, fierce",
+  "details": "a cream-colored scaled belly, an ember glow between its teeth",
+  "gear": "its own claws, jaws and fire breath",
+  "colors": [
+   "crimson red",
+   "cream",
+   "gold"
+  ],
+  "poses": {
+   "idle": "standing upright on its hind legs, feet apart, the tail curled on the ground, wings folded tight, clawed forelegs before its chest, smoke from its nostrils",
+   "hurt": "on its hind legs, recoiling, wings half open, the head jerked back, a few scales flying, the tail on the ground",
+   "cry": "upright on its hind legs, feet planted, chest out, wings half raised close to its back, the head thrown back in a roar, the jaws wide",
+   "kneel": "sagged down on its haunches, hind legs bent, one clawed foreleg braced on the ground, wings drooping, the head low and facing right, smoke from its nostrils",
+   "windup": "on its hind legs, feet planted, wings folded, the right clawed foreleg drawn back beside its head, jaws open",
+   "attack": "lunging right on its hind legs, wings folded, the right clawed foreleg swiping out at full reach, jaws snapping",
+   "corpse": "collapsed dead in a low twisted heap, the neck limp over its body, the head on the ground with the eyes blank, the wings crumpled, the tail slack",
+   "castWindup": "on its hind legs, wings folded tight, the head and neck drawn back upright, the chest swelling, the jaws shut",
+   "cast": "on its hind legs, the neck thrust forward to the right, the jaws wide open toward the enemy, breathing out"
+  },
+  "look": "A cool, stunning creature design: a majestic, dangerous dragon with a strong clear silhouette and convincing weight and anatomy, drawn as seriously as a raid boss; no gore.",
+  "spriteShape": "the creature's own powerful proportions, the same shape and build as described, with a strong, dangerous silhouette;"
  }
 }

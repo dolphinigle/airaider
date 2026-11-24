@@ -22,6 +22,17 @@ BG = np.array([250.0, 6.0, 247.0])  # the sheets' magenta drifts around (245–2
 
 def slug(s): return '-'.join(w for w in ''.join(c if c.isalnum() else ' ' for c in s.lower()).split())
 
+def load_rgb(path):
+    """A sheet as RGB for the cutters. A sheet drawn with the API's transparent background (D-1103 point 281: asked a key colour,
+    the model sometimes repaints it as a backdrop) is flattened onto pure magenta, so the box finding and the keying below hold."""
+    im = Image.open(path)
+    if im.mode in ('RGBA', 'LA', 'P'):
+        im = im.convert('RGBA')
+        if (np.asarray(im.getchannel('A')) < 10).mean() > 0.2:
+            flat = Image.new('RGBA', im.size, (255, 0, 255, 255)); flat.alpha_composite(im); return np.asarray(flat.convert('RGB'))
+    return np.asarray(im.convert('RGB'))
+
+
 def key(rgb):
     """RGBA from RGB: alpha falls as a pixel nears the magenta; edge pixels are unmixed from it (despill). The backdrop is measured
     per sheet (its border's median), and a paler one (e.g. 240, 30, 194) lowers the thresholds with it, so it keys out too."""
@@ -142,7 +153,7 @@ FACE_CROPS = {
 POSTURE_SCALE = {'kneeling': 2 / 3, 'crouching': 2 / 3, 'sitting': 1 / 2}
 
 def unit(path, dest, posture, face=None):
-    rgba = key(np.asarray(Image.open(path).convert('RGB')))
+    rgba = key(load_rgb(path))
     H, W = rgba.shape[:2]
     third = W // 3
     # splash: trimmed to the figure, padded a little
@@ -162,7 +173,7 @@ def unit(path, dest, posture, face=None):
             save(cell, dest + f'-{pose}.webp', 1)
 
 def foe(path, dest):
-    rgba = key(np.asarray(Image.open(path).convert('RGB')))
+    rgba = key(load_rgb(path))
     H, W = rgba.shape[:2]
     for i, pose in enumerate(['idle', 'walk', 'attack', 'hurt']):
         r, c = divmod(i, 2)
