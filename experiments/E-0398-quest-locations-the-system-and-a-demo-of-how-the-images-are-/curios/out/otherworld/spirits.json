@@ -239,7 +239,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Wisp glade",
@@ -253,7 +253,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Totem path",
@@ -267,7 +267,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Antler grove",
@@ -281,7 +281,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Leaf-litter hollow",
@@ -295,7 +295,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Root bridge",
@@ -309,7 +309,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Offering clearing",
@@ -323,7 +323,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Hanging-moss hall",
@@ -337,7 +337,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Seed field",
@@ -351,7 +351,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Mirror pool shore",
@@ -365,7 +365,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Sacred grove shrine",
@@ -375,7 +375,7 @@
         "fight",
         "boss"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Foot of the spirit tree",
@@ -385,7 +385,7 @@
         "fight",
         "boss"
       ],
-      "indoor": false
+      "cover": "indoor"
     }
   ],
   "newTypes": {}

@@ -216,7 +216,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Pilgrim road",
@@ -230,7 +230,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Temple gate",
@@ -244,7 +244,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Gilders' workshop",
@@ -258,7 +258,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Hall of claws",
@@ -272,7 +272,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Scorched terrace",
@@ -286,7 +286,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Forge of tribute",
@@ -300,7 +300,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Bathhouse of pilgrims",
@@ -314,7 +314,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Treasure gallery",
@@ -328,7 +328,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Kobold tunnels",
@@ -342,7 +342,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Roost on the gold",
@@ -352,7 +352,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Idol sanctuary",
@@ -362,7 +362,7 @@
         "fight",
         "boss"
       ],
-      "indoor": false
+      "cover": "sheltered"
     }
   ]
 }

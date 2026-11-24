@@ -217,7 +217,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Gallery of hunts",
@@ -231,7 +231,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Handprint passage",
@@ -245,7 +245,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Pigment grotto",
@@ -259,7 +259,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Bone hollow",
@@ -273,7 +273,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "outdoor"
     },
     {
       "name": "Drum cave",
@@ -288,7 +288,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Hunters' lodge",
@@ -302,7 +302,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Tanning cave",
@@ -317,7 +317,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Spirit chamber",
@@ -331,7 +331,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Thorn gate",
@@ -345,7 +345,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Chieftain's longhall",
@@ -355,7 +355,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Great painted dome",
@@ -365,7 +365,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "indoor"
     }
   ]
 }

@@ -225,7 +225,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Palm grove path",
@@ -239,7 +239,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Reed bank",
@@ -253,7 +253,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Pool shore",
@@ -268,7 +268,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Fruit thicket",
@@ -282,7 +282,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Ruined caravan stop",
@@ -297,7 +297,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Bloom terrace",
@@ -312,7 +312,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Old aqueduct",
@@ -326,7 +326,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Spore hollow",
@@ -340,7 +340,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Root-buckled courtyard",
@@ -355,7 +355,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Overgrown garden",
@@ -365,7 +365,7 @@
         "fight",
         "boss"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Under the heart-tree",
@@ -381,7 +381,7 @@
         "fight",
         "boss"
       ],
-      "indoor": false
+      "cover": "outdoor"
     }
   ],
   "newTypes": {}

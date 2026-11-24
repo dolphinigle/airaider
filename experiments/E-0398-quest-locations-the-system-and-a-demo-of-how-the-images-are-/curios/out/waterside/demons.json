@@ -221,7 +221,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Chain landing",
@@ -235,7 +235,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Horned arch",
@@ -249,7 +249,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Geyser field",
@@ -263,7 +263,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Pact pavilion",
@@ -277,7 +277,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Sinner pens",
@@ -291,7 +291,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Basalt columns",
@@ -305,7 +305,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Scalding terraces",
@@ -319,7 +319,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Forge of chains",
@@ -333,7 +333,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Ash dunes",
@@ -347,7 +347,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "outdoor"
     },
     {
       "name": "Black rock causeway",
@@ -357,7 +357,7 @@
         "fight",
         "boss"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "The burning rift",
@@ -367,7 +367,7 @@
         "fight",
         "boss"
       ],
-      "indoor": false
+      "cover": "outdoor"
     }
   ],
   "newTypes": {

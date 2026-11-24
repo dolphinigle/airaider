@@ -205,7 +205,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Driftwood fire",
@@ -219,7 +219,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Tent row",
@@ -233,7 +233,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Totem dune",
@@ -247,7 +247,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Tarring yard",
@@ -261,7 +261,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Tideline rocks",
@@ -275,7 +275,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Butchering strand",
@@ -289,7 +289,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Oar shed",
@@ -303,7 +303,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Sea cave mouth",
@@ -317,7 +317,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Cliff top",
@@ -331,7 +331,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "War camp gate",
@@ -341,7 +341,7 @@
         "fight",
         "boss"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Inside the war camp",
@@ -351,7 +351,7 @@
         "fight",
         "boss"
       ],
-      "indoor": false
+      "cover": "indoor"
     }
   ],
   "newTypes": {}

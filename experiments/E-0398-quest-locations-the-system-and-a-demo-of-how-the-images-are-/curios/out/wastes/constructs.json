@@ -242,7 +242,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Diggers' camp",
@@ -257,7 +257,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Shoulder plate",
@@ -271,7 +271,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Giant's hand",
@@ -286,7 +286,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Hull hatch",
@@ -301,7 +301,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Pipe gallery",
@@ -316,7 +316,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Gear chamber",
@@ -330,7 +330,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Scrap field",
@@ -345,7 +345,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Steam fissure",
@@ -359,7 +359,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Excavation trench",
@@ -374,7 +374,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Clockwork foundry",
@@ -384,7 +384,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "The colossus's heart",
@@ -399,7 +399,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "indoor"
     }
   ],
   "newTypes": {

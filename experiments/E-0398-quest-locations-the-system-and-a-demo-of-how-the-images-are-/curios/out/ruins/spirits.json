@@ -238,7 +238,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Lantern path",
@@ -253,7 +253,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Gate of the gods",
@@ -267,7 +267,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Offering hall",
@@ -282,7 +282,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Bell pavilion",
@@ -296,7 +296,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Sacred pool",
@@ -310,7 +310,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Hall of faces",
@@ -325,7 +325,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Cedar grove",
@@ -340,7 +340,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Cloister of wisps",
@@ -355,7 +355,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Priests' houses",
@@ -369,7 +369,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Sacred grove",
@@ -379,7 +379,7 @@
         "fight",
         "boss"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Inner sanctum",
@@ -389,7 +389,7 @@
         "fight",
         "boss"
       ],
-      "indoor": false
+      "cover": "sheltered"
     }
   ],
   "newTypes": {

@@ -217,7 +217,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Net galleries",
@@ -231,7 +231,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Wreck chamber",
@@ -245,7 +245,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Tide-pool terraces",
@@ -259,7 +259,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Pearl beds",
@@ -273,7 +273,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Shell market",
@@ -287,7 +287,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Drowned crossroads",
@@ -301,7 +301,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Kelp hall",
@@ -315,7 +315,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Coral garden",
@@ -329,7 +329,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Blowhole ledge",
@@ -343,7 +343,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Coral shrine",
@@ -353,7 +353,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Tide throne",
@@ -363,7 +363,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "sheltered"
     }
   ],
   "newTypes": {

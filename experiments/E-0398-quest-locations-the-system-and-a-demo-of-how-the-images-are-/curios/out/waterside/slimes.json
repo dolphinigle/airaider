@@ -206,7 +206,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Pool terraces",
@@ -220,7 +220,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Weed rocks",
@@ -234,7 +234,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Wrecked jetty",
@@ -248,7 +248,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Gatherers' hut",
@@ -262,7 +262,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Bone beach",
@@ -276,7 +276,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Sea arch",
@@ -290,7 +290,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Mussel reef",
@@ -304,7 +304,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Cliff foot",
@@ -318,7 +318,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Smugglers' landing",
@@ -332,7 +332,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Sinkhole rim",
@@ -342,7 +342,7 @@
         "fight",
         "boss"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Sinkhole floor",
@@ -352,7 +352,7 @@
         "fight",
         "boss"
       ],
-      "indoor": false
+      "cover": "sheltered"
     }
   ],
   "newTypes": {

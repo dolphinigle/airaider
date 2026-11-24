@@ -230,7 +230,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Bandstand square",
@@ -245,7 +245,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Barber shop",
@@ -259,7 +259,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Bank hall",
@@ -273,7 +273,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Bakery",
@@ -287,7 +287,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Tailor's workroom",
@@ -301,7 +301,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Toy shop",
@@ -315,7 +315,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Deserted guard post",
@@ -329,7 +329,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Clinic",
@@ -343,7 +343,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Music hall",
@@ -357,7 +357,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Park walk",
@@ -366,7 +366,7 @@
       "hosts": [
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Puppet theatre",
@@ -376,7 +376,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Puppet-master's hall",
@@ -386,7 +386,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "indoor"
     }
   ]
 }

@@ -220,7 +220,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Kobold huts",
@@ -234,7 +234,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Scorched beach",
@@ -248,7 +248,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Inside a broken hull",
@@ -262,7 +262,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Salvage yard",
@@ -276,7 +276,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Tide cave",
@@ -290,7 +290,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Sea stack top",
@@ -304,7 +304,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Kobold shrine",
@@ -318,7 +318,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Kobold slipway",
@@ -332,7 +332,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Gold-glint gully",
@@ -346,7 +346,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Cliff roost",
@@ -356,7 +356,7 @@
         "fight",
         "boss"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Gold heap roost",
@@ -366,7 +366,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "indoor"
     }
   ],
   "newTypes": {}

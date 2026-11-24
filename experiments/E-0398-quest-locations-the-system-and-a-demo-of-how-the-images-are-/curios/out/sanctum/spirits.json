@@ -217,7 +217,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Bell court",
@@ -231,7 +231,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Incense hall",
@@ -245,7 +245,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Totem garden",
@@ -259,7 +259,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Wish-tree yard",
@@ -273,7 +273,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Monks' quarters",
@@ -287,7 +287,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Purification fountain",
@@ -301,7 +301,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Antler shrine",
@@ -315,7 +315,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Bell foundry yard",
@@ -329,7 +329,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Sacred grove",
@@ -339,7 +339,7 @@
         "fight",
         "boss"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Main shrine",
@@ -349,7 +349,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Mountain bell tower",
@@ -363,7 +363,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     }
   ],
   "newTypes": {

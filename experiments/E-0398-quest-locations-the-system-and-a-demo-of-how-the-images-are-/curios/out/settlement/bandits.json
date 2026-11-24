@@ -231,7 +231,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Lean-to court",
@@ -245,7 +245,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Fence's shop",
@@ -259,7 +259,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Guild house hall",
@@ -273,7 +273,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Gambling den",
@@ -287,7 +287,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Tavern",
@@ -301,7 +301,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Pie market",
@@ -315,7 +315,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Ratcatcher's yard",
@@ -329,7 +329,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Gin cellar",
@@ -343,7 +343,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Tailor's back room",
@@ -357,7 +357,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Rooftop crossing",
@@ -371,7 +371,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Canal steps",
@@ -380,7 +380,7 @@
       "hosts": [
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Guild strongroom",
@@ -390,7 +390,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Smugglers' den",
@@ -400,7 +400,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "indoor"
     }
   ],
   "newTypes": {

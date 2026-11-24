@@ -216,7 +216,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Clockwork foundry",
@@ -226,7 +226,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Sunken colossus",
@@ -236,7 +236,7 @@
         "fight",
         "boss"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Pump house",
@@ -251,7 +251,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Rail siding",
@@ -266,7 +266,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Scrap heaps",
@@ -281,7 +281,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Steam vents",
@@ -295,7 +295,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Workshop shed",
@@ -311,7 +311,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Gear bridge",
@@ -324,7 +324,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Bog pools",
@@ -339,7 +339,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Boiler yard",
@@ -354,7 +354,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Inventor's camp",
@@ -370,7 +370,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     }
   ],
   "newTypes": {}

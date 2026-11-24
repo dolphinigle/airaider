@@ -200,7 +200,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Tide grotto",
@@ -210,7 +210,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Wreck lagoon",
@@ -220,7 +220,7 @@
         "fight",
         "boss"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Net racks",
@@ -235,7 +235,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Oyster flats",
@@ -249,7 +249,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Drowned village",
@@ -263,7 +263,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Shell mound",
@@ -277,7 +277,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Fisher camp",
@@ -291,7 +291,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Reef ledge",
@@ -305,7 +305,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Tide pools",
@@ -320,7 +320,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Mud channel",
@@ -335,7 +335,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Lookout mangrove",
@@ -351,7 +351,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     }
   ],
   "newTypes": {

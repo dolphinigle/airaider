@@ -222,7 +222,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Snow bridge",
@@ -235,7 +235,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Crevasse floor",
@@ -249,7 +249,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "indoor"
     },
     {
       "name": "Blue ice cave",
@@ -264,7 +264,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Serac maze",
@@ -278,7 +278,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "indoor"
     },
     {
       "name": "Meltwater shaft",
@@ -292,7 +292,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Rope ledge",
@@ -306,7 +306,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "indoor"
     },
     {
       "name": "Survey camp",
@@ -320,7 +320,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Bone shelf",
@@ -334,7 +334,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Glistening grotto",
@@ -348,7 +348,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "The sinkhole",
@@ -358,7 +358,7 @@
         "fight",
         "boss"
       ],
-      "indoor": false
+      "cover": "indoor"
     },
     {
       "name": "Ice cathedral",
@@ -368,7 +368,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "indoor"
     }
   ],
   "newTypes": {}

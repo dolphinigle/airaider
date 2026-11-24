@@ -240,7 +240,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Courtyard",
@@ -255,7 +255,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Stables",
@@ -270,7 +270,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Gallery of sealed rooms",
@@ -285,7 +285,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Kitchen yard",
@@ -299,7 +299,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Tea room",
@@ -314,7 +314,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Bathhouse",
@@ -328,7 +328,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Rooftop",
@@ -343,7 +343,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Cellar of coffins",
@@ -358,7 +358,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Moneychanger's hall",
@@ -373,7 +373,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Moon garden",
@@ -388,7 +388,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Great gate",
@@ -398,7 +398,7 @@
         "fight",
         "boss"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Master's hall",
@@ -408,7 +408,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "sheltered"
     }
   ],
   "newTypes": {

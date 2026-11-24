@@ -232,7 +232,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "outdoor"
     },
     {
       "name": "Great hall floor",
@@ -246,7 +246,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Under the giants' table",
@@ -261,7 +261,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Giants' hearth",
@@ -275,7 +275,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Hide-hut village",
@@ -290,7 +290,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "outdoor"
     },
     {
       "name": "Fallen column bridge",
@@ -304,7 +304,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Giants' kitchen",
@@ -318,7 +318,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Painted pole court",
@@ -333,7 +333,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "outdoor"
     },
     {
       "name": "Drum pit",
@@ -347,7 +347,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "outdoor"
     },
     {
       "name": "Giant's bedchamber",
@@ -362,7 +362,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Chieftain's longhall",
@@ -372,7 +372,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Giant king's throne steps",
@@ -382,7 +382,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "outdoor"
     }
   ],
   "newTypes": {}

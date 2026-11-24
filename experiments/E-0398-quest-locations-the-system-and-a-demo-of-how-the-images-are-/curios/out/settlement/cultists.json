@@ -231,7 +231,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "indoor"
     },
     {
       "name": "Town square",
@@ -245,7 +245,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Church",
@@ -259,7 +259,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Mask-maker's shop",
@@ -273,7 +273,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Butchers' row",
@@ -287,7 +287,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Chandlery",
@@ -301,7 +301,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Mayor's dining room",
@@ -315,7 +315,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Masked ballroom",
@@ -329,7 +329,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Hay barn",
@@ -343,7 +343,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Town green",
@@ -357,7 +357,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Cellar stair",
@@ -366,7 +366,7 @@
       "hosts": [
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Council chamber",
@@ -376,7 +376,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Hidden temple",
@@ -386,7 +386,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "indoor"
     }
   ]
 }

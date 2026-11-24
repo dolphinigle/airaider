@@ -238,7 +238,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Ash slope",
@@ -252,7 +252,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Lava tube",
@@ -266,7 +266,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Obsidian field",
@@ -280,7 +280,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Fire river bank",
@@ -294,7 +294,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Brimstone pits",
@@ -308,7 +308,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Chain bridge",
@@ -321,7 +321,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Slave pens",
@@ -335,7 +335,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Summoning terrace",
@@ -349,7 +349,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Hot spring hollow",
@@ -363,7 +363,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Forge cave",
@@ -378,7 +378,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "The rift",
@@ -388,7 +388,7 @@
         "fight",
         "boss"
       ],
-      "indoor": false
+      "cover": "indoor"
     },
     {
       "name": "Throne of ash",
@@ -398,7 +398,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "outdoor"
     }
   ],
   "newTypes": {}

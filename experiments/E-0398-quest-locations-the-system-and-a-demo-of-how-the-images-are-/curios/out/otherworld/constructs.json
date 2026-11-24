@@ -238,7 +238,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "outdoor"
     },
     {
       "name": "Pendulum gallery",
@@ -252,7 +252,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Escapement bridge",
@@ -266,7 +266,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Spring chamber",
@@ -280,7 +280,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Bell loft",
@@ -294,7 +294,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Dial walk",
@@ -308,7 +308,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Steam pipe corridor",
@@ -322,7 +322,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Automaton graveyard",
@@ -336,7 +336,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "sheltered"
     },
     {
       "name": "Watchmakers' row",
@@ -350,7 +350,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Winding room",
@@ -364,7 +364,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Clockwork foundry",
@@ -374,7 +374,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Heart of the clock",
@@ -384,7 +384,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "sheltered"
     }
   ],
   "newTypes": {

@@ -218,7 +218,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Cracked colonnade",
@@ -232,7 +232,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Gallery of empty plinths",
@@ -247,7 +247,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "indoor"
     },
     {
       "name": "Sculptor's workshop",
@@ -261,7 +261,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Ward chamber",
@@ -275,7 +275,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Collapsed stair",
@@ -289,7 +289,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "sheltered"
     },
     {
       "name": "Fountain court",
@@ -303,7 +303,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Rubble choke",
@@ -317,7 +317,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Hall of crests",
@@ -331,7 +331,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Wardens' shrine",
@@ -345,7 +345,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Foot of the statue tower",
@@ -355,7 +355,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "Throne of the guardians",
@@ -365,7 +365,7 @@
         "fight",
         "boss"
       ],
-      "indoor": true
+      "cover": "indoor"
     }
   ]
 }

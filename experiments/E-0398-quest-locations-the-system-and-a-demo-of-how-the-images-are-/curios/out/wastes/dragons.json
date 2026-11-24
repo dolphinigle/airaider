@@ -225,7 +225,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Molten dune ridge",
@@ -239,7 +239,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Claw-marked cliff",
@@ -253,7 +253,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Kobold huts",
@@ -268,7 +268,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Scorched caravan",
@@ -282,7 +282,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Glass spires",
@@ -296,7 +296,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Smoking vents",
@@ -310,7 +310,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Knights' last stand",
@@ -324,7 +324,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "outdoor"
     },
     {
       "name": "Gold-glint gully",
@@ -339,7 +339,7 @@
         "curio",
         "fight"
       ],
-      "indoor": false
+      "cover": "indoor"
     },
     {
       "name": "Kobold mine",
@@ -354,7 +354,7 @@
         "curio",
         "fight"
       ],
-      "indoor": true
+      "cover": "indoor"
     },
     {
       "name": "The roost",
@@ -364,7 +364,7 @@
         "fight",
         "boss"
       ],
-      "indoor": false
+      "cover": "indoor"
     },
     {
       "name": "Scorched plateau",
@@ -380,7 +380,7 @@
         "fight",
         "boss"
       ],
-      "indoor": false
+      "cover": "sheltered"
     }
   ],
   "newTypes": {}

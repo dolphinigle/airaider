@@ -16,8 +16,8 @@
  * DRAW ORDER (D-1103 point 241): an image's particles draw right above that image's own layer, under anything in front of it:
  *   a room's particles behind the units and curios, a curio's on the curio, a sprite's on the sprite.
  * TWO KINDS (D-1103 point 247): TYPES are SOURCES IN AN IMAGE, found by the cheap vision model and saved with that image (a torch,
- *   snow blown off a ledge, a gold hoard); WEATHER is the quest's weather (point 192), ONE a quest, drawn by the stage's code (each kind with an outdoor and
- *   an indoor effect, point 248), chosen per quest, never read by the model and never in READ_PROMPT. A kind that is weather goes in WEATHER, not TYPES.
+ *   snow blown off a ledge, a gold hoard); WEATHER is the quest's weather (point 192), ONE a quest, drawn by the stage's code (each kind with an effect for
+ *   outdoor, sheltered and indoor rooms, points 248-249), chosen per quest, never read by the model and never in READ_PROMPT. A kind that is weather goes in WEATHER, not TYPES.
  * Works in a page (window.Particles) and in Node (require).
  */
 (function (root) {
@@ -210,35 +210,40 @@
     };
   }
 
-  // the quest's weather (points 192, 247, 248): code-drawn by the stage, never read by the vision model. Today's stand-ins live in the
+  // the quest's weather (points 192, 247-249): code-drawn by the stage, never read by the vision model. Today's stand-ins live in the
   // slice page's stage (rain, fog). A QUEST HAS ONE WEATHER (point 248: "a quest should get ONE weather. a weather can have
-  // indoor/outdoor effects. clear is one weather"): each kind says what it does in an outdoor room (over the whole scene) and in an
-  // indoor one (rooms[].indoor in the LOCATION file), where the outdoor part shows only through the windows and openings (the sky
-  // layer) and the indoor part hangs in the room's air. Each kind lists the location types it comes on (point 247: "some weather
-  // (eg snow, sandstorm) only on certain locations"); clear is a kind like the others, on every type.
+  // indoor/outdoor effects. clear is one weather"), the one weather over the whole location (point 249: for quest mods "we probably
+  // want to make a \"global weather\" on taht location"). Every room is outdoor, sheltered or indoor (rooms[].cover in the LOCATION
+  // file; point 249: "classify locations to outdoors, indoors, and sheltered. the drips etc is for sheltered. indoors should not have
+  // the rain, just the outdoors (magenta thing)"), and each kind says what it does under each cover: outdoor over the whole scene;
+  // sheltered (a roof or rock that lets the weather in: a holed roof, a cave mouth, a porch) the drips and what blows in; indoor the
+  // weather only through the windows and openings (the keyed sky layer), plus what hangs in a room's own air (gloom, dust, smoke).
+  // Each kind lists the location types it comes on (point 247); clear is a kind like the others, on every type.
   const ALL = ['Wilderness', 'Mountains / Frozen North', 'Caves / Undercity', 'Waterside', 'Wastes', 'Ruins', 'Settlement', 'Stronghold', 'Sanctum', 'Otherworld'];
+  const SKY = 'only through the windows (the sky layer)';
   const WEATHER = {
-    clear:     { label: 'Clear',     outdoor: 'nothing added', indoor: 'nothing added', where: ALL },
-    rain:      { label: 'Rain',      outdoor: 'slanted streaks over the scene, a darker grade', indoor: 'drips from the roof, rain streaking past the windows, a cool grade', where: ['Wilderness', 'Waterside', 'Ruins', 'Settlement', 'Stronghold', 'Sanctum', 'Caves / Undercity'] },
-    storm:     { label: 'Storm',     outdoor: 'heavy rain with lightning flashes on the sky layer', indoor: 'lightning flashing through the windows, drips from the roof, a darker grade', where: ['Wilderness', 'Mountains / Frozen North', 'Waterside', 'Ruins', 'Settlement', 'Stronghold'] },
-    snowfall:  { label: 'Snowfall',  outdoor: 'flakes drifting down over the scene, a cold grade', indoor: 'a cold grade, every breath showing, a few flakes blowing in at the openings', where: ['Mountains / Frozen North', 'Wilderness', 'Settlement', 'Stronghold', 'Ruins'] },
-    fog:       { label: 'Fog',       outdoor: 'a pale veil, thicker toward the back', indoor: 'a thin haze softening the light', where: ['Wilderness', 'Waterside', 'Ruins', 'Settlement', 'Stronghold', 'Sanctum', 'Mountains / Frozen North', 'Otherworld'] },
-    sandstorm: { label: 'Sandstorm', outdoor: 'blown sand streaming sideways, an ochre grade', indoor: 'sand hissing in through the cracks, dust in the air, an ochre grade', where: ['Wastes'] },
-    ashfall:   { label: 'Ashfall',   outdoor: 'grey ash drifting down, a smoky grade', indoor: 'ash sifting down, a smoky haze under the ceiling', where: ['Wastes', 'Otherworld'] },
-    gloom:     { label: 'Gloom',     outdoor: 'a dark mist creeping low over the ground, a darker grade', indoor: 'ominous dark smoke creeping low along the floor, a darker grade', where: ['Caves / Undercity', 'Ruins', 'Stronghold', 'Sanctum', 'Otherworld', 'Settlement'] }, // point 248: "ominous smokes"
-    dusty:     { label: 'Dust',      outdoor: 'dust blowing low across the ground, a dry grade', indoor: 'dust hanging in the air, catching any light, a dry grade', where: ['Ruins', 'Wastes', 'Settlement', 'Stronghold', 'Sanctum', 'Caves / Undercity', 'Mountains / Frozen North'] },
-    smoky:     { label: 'Smoke',     outdoor: 'smoke from fires nearby drifting across the sky, a warm grade', indoor: 'hearth or torch smoke hanging under the ceiling, a warm grade', where: ['Settlement', 'Stronghold', 'Wilderness', 'Mountains / Frozen North', 'Wastes', 'Waterside', 'Caves / Undercity'] },
-    cold:      { label: 'Cold snap', outdoor: 'rime glinting on everything, every breath showing, a cold grade', indoor: 'frost creeping on the edges, every breath showing, a cold grade', where: ['Mountains / Frozen North', 'Wilderness', 'Ruins', 'Settlement', 'Stronghold', 'Otherworld'] },
+    clear:     { label: 'Clear',     outdoor: 'nothing added', sheltered: 'nothing added', indoor: 'nothing added', where: ALL },
+    rain:      { label: 'Rain',      outdoor: 'slanted streaks over the scene, a darker grade', sheltered: 'drips from the roof, rain falling past the openings, a cool grade', indoor: SKY, where: ['Wilderness', 'Waterside', 'Ruins', 'Settlement', 'Stronghold', 'Sanctum', 'Caves / Undercity'] },
+    storm:     { label: 'Storm',     outdoor: 'heavy rain with lightning flashes on the sky layer', sheltered: 'drips from the roof, lightning flashes lighting the room, a darker grade', indoor: SKY + ', lightning flashing in', where: ['Wilderness', 'Mountains / Frozen North', 'Waterside', 'Ruins', 'Settlement', 'Stronghold'] },
+    snowfall:  { label: 'Snowfall',  outdoor: 'flakes drifting down over the scene, a cold grade', sheltered: 'flakes blowing in at the openings, every breath showing, a cold grade', indoor: SKY + ', a cold grade', where: ['Mountains / Frozen North', 'Wilderness', 'Settlement', 'Stronghold', 'Ruins'] },
+    fog:       { label: 'Fog',       outdoor: 'a pale veil, thicker toward the back', sheltered: 'mist drifting in low along the ground', indoor: SKY, where: ['Wilderness', 'Waterside', 'Ruins', 'Settlement', 'Stronghold', 'Sanctum', 'Mountains / Frozen North', 'Otherworld'] },
+    sandstorm: { label: 'Sandstorm', outdoor: 'blown sand streaming sideways, an ochre grade', sheltered: 'sand blowing in, dust in the air, an ochre grade', indoor: SKY + ', an ochre grade', where: ['Wastes'] },
+    ashfall:   { label: 'Ashfall',   outdoor: 'grey ash drifting down, a smoky grade', sheltered: 'ash sifting in from above, a smoky grade', indoor: SKY + ', a smoky grade', where: ['Wastes', 'Otherworld'] },
+    gloom:     { label: 'Gloom',     outdoor: 'a dark mist creeping low over the ground, a darker grade', sheltered: 'ominous dark smoke creeping along the floor, a darker grade', indoor: 'ominous dark smoke creeping along the floor, a darker grade', where: ['Caves / Undercity', 'Ruins', 'Stronghold', 'Sanctum', 'Otherworld', 'Settlement'] }, // point 248: "ominous smokes"
+    dusty:     { label: 'Dust',      outdoor: 'dust blowing low across the ground, a dry grade', sheltered: 'dust drifting in, catching the light, a dry grade', indoor: 'dust hanging in the air, catching any light, a dry grade', where: ['Ruins', 'Wastes', 'Settlement', 'Stronghold', 'Sanctum', 'Caves / Undercity', 'Mountains / Frozen North'] },
+    smoky:     { label: 'Smoke',     outdoor: 'smoke from fires nearby drifting across the sky, a warm grade', sheltered: 'smoke hanging under the roof, a warm grade', indoor: 'hearth or torch smoke hanging under the ceiling, a warm grade', where: ['Settlement', 'Stronghold', 'Wilderness', 'Mountains / Frozen North', 'Wastes', 'Waterside', 'Caves / Undercity'] },
+    cold:      { label: 'Cold snap', outdoor: 'rime glinting on everything, every breath showing, a cold grade', sheltered: 'frost creeping on the edges, every breath showing, a cold grade', indoor: 'every breath showing, a cold grade', where: ['Mountains / Frozen North', 'Wilderness', 'Ruins', 'Settlement', 'Stronghold', 'Otherworld'] },
   };
+  const COVERS = ['outdoor', 'sheltered', 'indoor'];
   for (const w of Object.values(WEATHER)) w.where = w.where.filter((t) => ALL.includes(t));
   // the weather a location type allows
   const weatherFor = (locationType) => Object.keys(WEATHER).filter((k) => WEATHER[k].where.includes(locationType));
   // ONE weather a quest, dealt AT RANDOM (point 247: "weather should be random yea? to make the same place varies"; point 192): one of
-  // the location type's kinds, evenly, clear among them. rand: the quest's seeded 0..1. Each room then shows its indoor or outdoor part.
+  // the location type's kinds, evenly, clear among them. rand: the quest's seeded 0..1. Each room then shows the part for its cover.
   // A quest mod can set the weather (point 248: "when we add quest mods, it can affect the \"weather\". for example, an AMBUSH mod can
   // guarntee smoky"): its kind, when given, wins over the deal.
   const dealWeather = (locationType, rand, modWeather = null) => { if (modWeather && WEATHER[modWeather]) return modWeather; const k = weatherFor(locationType); return k[Math.min(k.length - 1, Math.floor(rand * k.length))]; };
-  const Particles = { TYPES, WEATHER, weatherFor, dealWeather, READ_PROMPT, emitters };
+  const Particles = { TYPES, WEATHER, COVERS, weatherFor, dealWeather, READ_PROMPT, emitters };
   if (typeof module !== 'undefined' && module.exports) module.exports = Particles;
   root.Particles = Particles;
 })(typeof window !== 'undefined' ? window : globalThis);

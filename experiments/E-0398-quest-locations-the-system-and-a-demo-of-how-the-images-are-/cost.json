@@ -83729,5 +83729,365 @@
    "total_tokens": 1762
   },
   "cost": 0.01302
+ },
+ {
+  "at": "2026-11-24T04:59:24.489Z",
+  "round": "bulk",
+  "tag": "sanctum/slavers/room-temple-forecourt",
+  "batch": "batch_6b050f5397fc8190ae37035d89bf31b8",
+  "usage": {
+   "input_tokens": 426,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 426
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 728
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T04:59:24.495Z",
+  "round": "bulk",
+  "tag": "sanctum/slavers/room-nave",
+  "batch": "batch_6b050f5397fc8190ae37035d89bf31b8",
+  "usage": {
+   "input_tokens": 424,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 424
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 726
+  },
+  "cost": 0.00559
+ },
+ {
+  "at": "2026-11-24T04:59:24.502Z",
+  "round": "bulk",
+  "tag": "sanctum/slavers/room-cloister-walk",
+  "batch": "batch_6b050f5397fc8190ae37035d89bf31b8",
+  "usage": {
+   "input_tokens": 421,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 421
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 723
+  },
+  "cost": 0.00558
+ },
+ {
+  "at": "2026-11-24T04:59:24.508Z",
+  "round": "bulk",
+  "tag": "sanctum/slavers/room-scriptorium",
+  "batch": "batch_6b050f5397fc8190ae37035d89bf31b8",
+  "usage": {
+   "input_tokens": 417,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 417
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 719
+  },
+  "cost": 0.00557
+ },
+ {
+  "at": "2026-11-24T04:59:24.515Z",
+  "round": "bulk",
+  "tag": "sanctum/slavers/room-undercroft",
+  "batch": "batch_6b050f5397fc8190ae37035d89bf31b8",
+  "usage": {
+   "input_tokens": 419,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 419
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 721
+  },
+  "cost": 0.00558
+ },
+ {
+  "at": "2026-11-24T04:59:24.522Z",
+  "round": "bulk",
+  "tag": "sanctum/slavers/room-bell-tower-base",
+  "batch": "batch_6b050f5397fc8190ae37035d89bf31b8",
+  "usage": {
+   "input_tokens": 422,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 422
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 724
+  },
+  "cost": 0.00558
+ },
+ {
+  "at": "2026-11-24T04:59:24.529Z",
+  "round": "bulk",
+  "tag": "sanctum/slavers/room-statue-gallery",
+  "batch": "batch_6b050f5397fc8190ae37035d89bf31b8",
+  "usage": {
+   "input_tokens": 421,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 421
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 723
+  },
+  "cost": 0.00558
+ },
+ {
+  "at": "2026-11-24T04:59:24.536Z",
+  "round": "bulk",
+  "tag": "sanctum/slavers/room-relic-chapel",
+  "batch": "batch_6b050f5397fc8190ae37035d89bf31b8",
+  "usage": {
+   "input_tokens": 429,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 429
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 731
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T04:59:24.543Z",
+  "round": "bulk",
+  "tag": "sanctum/slavers/room-crypt-stair",
+  "batch": "batch_6b050f5397fc8190ae37035d89bf31b8",
+  "usage": {
+   "input_tokens": 422,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 422
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 724
+  },
+  "cost": 0.00558
+ },
+ {
+  "at": "2026-11-24T04:59:24.556Z",
+  "round": "bulk",
+  "tag": "sanctum/slavers/room-kitchen-garden",
+  "batch": "batch_6b050f5397fc8190ae37035d89bf31b8",
+  "usage": {
+   "input_tokens": 418,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 418
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 720
+  },
+  "cost": 0.00558
+ },
+ {
+  "at": "2026-11-24T04:59:24.563Z",
+  "round": "bulk",
+  "tag": "sanctum/slavers/room-holding-cloister",
+  "batch": "batch_6b050f5397fc8190ae37035d89bf31b8",
+  "usage": {
+   "input_tokens": 469,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 469
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 771
+  },
+  "cost": 0.0057
+ },
+ {
+  "at": "2026-11-24T04:59:24.570Z",
+  "round": "bulk",
+  "tag": "sanctum/slavers/room-inner-sanctuary",
+  "batch": "batch_6b050f5397fc8190ae37035d89bf31b8",
+  "usage": {
+   "input_tokens": 464,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 464
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 766
+  },
+  "cost": 0.00569
+ },
+ {
+  "at": "2026-11-24T04:59:24.578Z",
+  "round": "bulk",
+  "tag": "sanctum/slavers/sheet-re-locked-offering-box",
+  "batch": "batch_6b050f5397fc8190ae37035d89bf31b8",
+  "usage": {
+   "input_tokens": 528,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 528
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1156
+  },
+  "cost": 0.01074
+ },
+ {
+  "at": "2026-11-24T04:59:24.584Z",
+  "round": "bulk",
+  "tag": "sanctum/slavers/sheet-lamp-oil-and-candle-stock",
+  "batch": "batch_6b050f5397fc8190ae37035d89bf31b8",
+  "usage": {
+   "input_tokens": 508,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 508
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1136
+  },
+  "cost": 0.01069
+ },
+ {
+  "at": "2026-11-24T04:59:24.591Z",
+  "round": "bulk",
+  "tag": "sanctum/slavers/sheet-copying-desk-with-a-silver-box",
+  "batch": "batch_6b050f5397fc8190ae37035d89bf31b8",
+  "usage": {
+   "input_tokens": 512,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 512
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1140
+  },
+  "cost": 0.0107
+ },
+ {
+  "at": "2026-11-24T04:59:24.598Z",
+  "round": "bulk",
+  "tag": "sanctum/slavers/sheet-tilted-guardian-statue",
+  "batch": "batch_6b050f5397fc8190ae37035d89bf31b8",
+  "usage": {
+   "input_tokens": 534,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 534
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1162
+  },
+  "cost": 0.01076
+ },
+ {
+  "at": "2026-11-24T04:59:24.605Z",
+  "round": "bulk",
+  "tag": "sanctum/slavers/sheet-sleep-incense-censer",
+  "batch": "batch_6b050f5397fc8190ae37035d89bf31b8",
+  "usage": {
+   "input_tokens": 511,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 511
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1139
+  },
+  "cost": 0.0107
+ },
+ {
+  "at": "2026-11-24T04:59:24.609Z",
+  "round": "bulk",
+  "tag": "sanctum/slavers/sheet-tipping-crypt-slab",
+  "batch": "batch_6b050f5397fc8190ae37035d89bf31b8",
+  "usage": {
+   "input_tokens": 453,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 453
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1081
+  },
+  "cost": 0.01055
  }
 ]
