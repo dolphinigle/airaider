@@ -46,8 +46,9 @@ import { SpeechBubble } from './ui';
 
 export const SAVE = 'airaider.v5.save';
 const PREFS = 'airaider.v5.prefs';
-export interface Prefs { seed: number; speed: 1 | 2 | 4 }
-const DEFAULT_PREFS: Prefs = { seed: 7, speed: 1 };
+// speed: the quest player's, 2× by default (D-1116); auto: the quest plays on its own, else a click before each fight and claim (D-1103 point 182)
+export interface Prefs { seed: number; speed: 1 | 2 | 4; auto?: boolean }
+const DEFAULT_PREFS: Prefs = { seed: 7, speed: 2, auto: true };
 /** End week waits at most this long for the planned run's AI call; then the stock lines stand (ui-ai.md: AI text is flavor) */
 const END_WAIT_MS = 20000;
 /** D-0721: leaving the report waits at most this long for the prepared week's quest cards; then the board opens with what landed, its facts frozen */

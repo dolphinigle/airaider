@@ -186,7 +186,9 @@ export class FX {
       const u = t.age / t.life, y = t.y - 40 * easeOut(Math.min(1, u * 2)), a = u < 0.7 ? 1 : 1 - (u - 0.7) / 0.3, pop = 1 + 0.4 * Math.max(0, 1 - t.age * 8);
       ctx.globalAlpha = a; ctx.font = `700 ${Math.round(t.size * pop)}px "Barlow Condensed", "Arial Narrow", sans-serif`; ctx.lineWidth = 4; ctx.strokeStyle = 'rgba(0,0,0,.85)';
       if (t.s) { ctx.strokeText(t.s, t.x, y); ctx.fillStyle = t.color; ctx.fillText(t.s, t.x, y); }
-      if (t.tag) { ctx.font = '700 15px "JetBrains Mono", monospace'; const w = ctx.measureText(t.tag).width + 14, ty = y - (t.s ? t.size * 0.95 : 0) - 4; ctx.fillStyle = 'rgba(10,12,18,.8)'; ctx.beginPath(); ctx.roundRect(t.x - w / 2, ty - 15, w, 21, 10); ctx.fill(); ctx.fillStyle = t.tagCol; ctx.fillText(t.tag, t.x, ty + 1); }
+      // the tag is stamped (D-1103 point 183, D-1116): it lands big and slams down to size in its first 0.14 s
+      if (t.tag) { ctx.font = '700 15px "JetBrains Mono", monospace'; const w = ctx.measureText(t.tag).width + 14, ty = y - (t.s ? t.size * 0.95 : 0) - 4, st = 1 + 0.9 * Math.max(0, 1 - t.age / 0.14);
+        ctx.save(); ctx.translate(t.x, ty - 4); ctx.scale(st, st); ctx.fillStyle = 'rgba(10,12,18,.8)'; ctx.beginPath(); ctx.roundRect(-w / 2, -11, w, 21, 10); ctx.fill(); ctx.fillStyle = t.tagCol; ctx.fillText(t.tag, 0, 5); ctx.restore(); }
     }
     ctx.restore();
   }

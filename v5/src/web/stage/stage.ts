@@ -25,11 +25,13 @@ export type StageBeat =
   | { t: 'room'; room: string }                                         // cut to a room (the first one)
   | { t: 'walk'; room: string }                                         // the squad walks off the right, the next room, in from the left (point 201)
   | { t: 'spawn'; actors: ActorSpec[]; enter?: 'stand' | 'walk' }       // units appear (foes walk in from the right with enter 'walk')
-  | { t: 'remove'; ids?: string[] }                                     // units leave (default: every foe)
-  | { t: 'curio'; curio: string | null; state?: 'closed' | 'open'; x?: number; scale?: number } // the room's curio (slug of the LOCATION's curio), or none
+  | { t: 'remove'; ids?: string[]; fade?: number }                     // units leave (default: every foe); fade: over that many ms (D-1116)
+  // the room's curio (slug of the LOCATION's curio), or none; naming the curio already on stage moves it to x / scale over `move` ms and
+  // opens it with state 'open' (D-1116: the boss's hoard comes forward and opens)
+  | { t: 'curio'; curio: string | null; state?: 'closed' | 'open'; x?: number; scale?: number; move?: number }
   | { t: 'check'; actor: string; pass: boolean; impact?: WorkMaterial | 'none'; word?: string } // the checker steps up, works, the curio opens or holds
   | ({ t: 'attack' } & AttackSpec)                                      // one fight action (beat.ts)
-  | { t: 'status'; actor: string; set: Partial<Status>; hp?: number; dead?: boolean }
+  | { t: 'status'; actor: string; set: Partial<Status>; hp?: number; dead?: boolean } // dead false: stands again (a downed merc at the next node, D-1116)
   | { t: 'say'; actor: string; text: string; ms?: number; wait?: boolean }
   | { t: 'hour'; hour: number; ms?: number }                            // the light shifts (gently, room to room: point 289)
   | { t: 'weather'; weather: string }
@@ -139,13 +141,14 @@ export class Stage implements BeatHost {
         return done(() => { if (art) this.setRoom(art, false); else void p.then((a) => this.setRoom(a, false)); }, p); }
       case 'walk': return this.walkRunner(b.room);
       case 'spawn': return this.spawnRunner(b.actors, b.enter ?? 'stand');
-      case 'remove': return done(() => { for (const [id, a] of this.actors) if (b.ids ? b.ids.includes(id) : a.side === 'foe') this.actors.delete(id); });
+      case 'remove': return this.removeRunner(b.ids, b.fade ?? 0);
       case 'curio': { if (!b.curio) return done(() => { this.curio = null; });
+        if (this.curio && this.curio.art.slug === b.curio) return this.curioRunner(this.curio, b);
         const p = this.loadCurio(b.curio); let art: CurioArt | null = null; p.then((a) => { art = a; }, () => {});
         return done(() => { const set = (a: CurioArt): void => { this.curio = new CurioOnStage(a, W * (b.x ?? 0.78), b.scale ?? 1); if (b.state === 'open') { this.curio.state = 'open'; this.curio.aura = false; } }; if (art) set(art); else void p.then(set); }, p); }
       case 'check': return this.checkRunner(b);
       case 'attack': return this.attackRunner(b);
-      case 'status': return done(() => { const a = this.actors.get(b.actor); if (!a) return; Object.assign(a.st, b.set); if (b.set.dot !== undefined && b.set.dot) a.st.dot = elementOf(b.set.dot); if (b.set.glow) a.st.glow = elementOf(b.set.glow); if (b.hp !== undefined && a.bars) a.bars.hp = b.hp; if (b.dead) { a.dead = true; a.force = a.has('corpse') ? 'corpse' : 'hurt'; } });
+      case 'status': return done(() => { const a = this.actors.get(b.actor); if (!a) return; Object.assign(a.st, b.set); if (b.set.dot !== undefined && b.set.dot) a.st.dot = elementOf(b.set.dot); if (b.set.glow) a.st.glow = elementOf(b.set.glow); if (b.hp !== undefined && a.bars) a.bars.hp = b.hp; if (b.dead) { a.dead = true; a.force = a.has('corpse') ? 'corpse' : 'hurt'; } else if (b.dead === false && a.dead) { a.dead = false; a.force = null; a.alpha = 1; } });
       case 'say': { const a = this.actors.get(b.actor), ms = b.ms ?? 1800; if (a) a.say = { text: b.text, age: 0, life: ms / 1000 };
         if (!b.wait) return done(() => {});
         let t = 0; const r: Runner = { done: false, step: (dt) => { t += dt * 1000; if (t >= ms) r.done = true; }, finish: () => { if (a) a.say = null; r.done = true; } }; return r; }
@@ -153,6 +156,24 @@ export class Stage implements BeatHost {
       case 'weather': return done(() => this.setWeather(b.weather));
       case 'wait': { let t = 0; const r: Runner = { done: false, step: (dt) => { t += dt * 1000; if (t >= b.ms) r.done = true; }, finish: () => { r.done = true; } }; return r; }
     }
+  }
+  private removeRunner(ids: string[] | undefined, fade: number): Runner {
+    const list = (): string[] => [...this.actors].filter(([id, a]) => (ids ? ids.includes(id) : a.side === 'foe')).map(([id]) => id);
+    const gone = list(), drop = (): void => { for (const id of gone) this.actors.delete(id); };
+    let t = 0;
+    const r: Runner = { done: false,
+      step: (dt) => { t += dt * 1000; const k = fade > 0 ? clamp(1 - t / fade, 0, 1) : 0; for (const id of gone) { const a = this.actors.get(id); if (a) a.alpha = k; } if (k <= 0) { drop(); r.done = true; } },
+      finish: () => { drop(); r.done = true; } };
+    return r;
+  }
+  private curioRunner(cu: CurioOnStage, b: Extract<StageBeat, { t: 'curio' }>): Runner {
+    const x0 = cu.cx, s0 = cu.scale, x1 = b.x !== undefined ? W * b.x : x0, s1 = b.scale ?? s0, ms = b.move ?? 0;
+    let t = 0;
+    const end = (): void => { cu.cx = x1; cu.scale = s1; if (b.state === 'open' && cu.state !== 'open') cu.open(); else if (b.state === 'closed' && cu.state === 'open') { cu.state = 'closed'; cu.aura = true; } };
+    const r: Runner = { done: false,
+      step: (dt) => { t += dt * 1000; const k = ms > 0 ? easeIO(clamp(t / ms, 0, 1)) : 1; cu.cx = lerp(x0, x1, k); cu.scale = lerp(s0, s1, k); if (k >= 1) { end(); r.done = true; } },
+      finish: () => { end(); cu.openT = 1; cu.flashT = 0; r.done = true; } };
+    return r;
   }
   private setRoom(art: RoomArt, fade: boolean): void {
     if (fade && this.room?.img) this.roomOld = { art: this.room, land: this.land, a: 1 };
@@ -270,6 +291,13 @@ export class Stage implements BeatHost {
     return { x: (this.ox + p[0] * Z * this.scale) * k, y: (this.oy + p[1] * Z * this.scale) * k };
   }
 
+  /** Where the room's curio stands, its box's centre and size in CSS px from the canvas's top left (loot pops from it, D-1116). */
+  curioPos(): { x: number; y: number; w: number; h: number } | null {
+    const bx = this.curio?.box(); if (!bx) return null;
+    const r = this.cv.getBoundingClientRect(), k = r.width / Math.max(1, this.cv.width), s = this.scale;
+    return { x: (this.ox + (bx.x + bx.w / 2) * s) * k, y: (this.oy + (bx.y + bx.h / 2) * s) * k, w: bx.w * s * k, h: bx.h * s * k };
+  }
+
   // ------------------------------------------------------------------ the loop
   private resize(): void {
     const r = this.cv.getBoundingClientRect(), dpr = typeof devicePixelRatio === 'number' ? devicePixelRatio : 1;
@@ -289,7 +317,9 @@ export class Stage implements BeatHost {
   };
   /** Advances the stage by dt seconds of real time (the loop calls it; tests may too). */
   step(dtReal: number): void {
-    const dt = dtReal * this.speed * (this.slow > 0 ? 0.35 : 1); this.t += dt;
+    // the telegraph never under 90 ms of real time, whatever the speed (D-1103 point 254, D-1116)
+    const tele = this.beat && !this.beat.done && this.beat.t < this.beat.p.T ? Math.max(1, this.beat.p.T / 90) : Infinity;
+    const dt = dtReal * Math.min(this.speed, tele) * (this.slow > 0 ? 0.35 : 1); this.t += dt;
     if (this.slow > 0) this.slow = Math.max(0, this.slow - dtReal);
     this.shakeA = Math.max(0, this.shakeA - dtReal * this.shakeA * 6); this.whiteA = Math.max(0, this.whiteA - dtReal * 10);
     if (this.hourTo) { const h = this.hourTo; h.t += dt * 1000; const k = easeIO(clamp(h.t / h.ms, 0, 1)); this.hour = lerp(h.from, h.to, k); if (k >= 1) this.hourTo = null; }

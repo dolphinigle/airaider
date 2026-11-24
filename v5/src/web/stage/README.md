@@ -49,11 +49,11 @@ await stage.play(beats);    // resolves when the last beat has played (or Skip)
 | `{ t: 'room', room }` | cut to a room (a slug of the LOCATION's rooms), no walk |
 | `{ t: 'walk', room }` | the squad walks off the right, the room crossfades, the squad walks in from the left; foes and pools are cleared |
 | `{ t: 'spawn', actors: ActorSpec[], enter?: 'stand' \| 'walk' }` | units appear in their slots (`walk`: from the side) |
-| `{ t: 'remove', ids? }` | units leave (default: every foe) |
-| `{ t: 'curio', curio: slug \| null, state?, x?, scale? }` | the room's one curio, closed with its gold aura (or opened) |
+| `{ t: 'remove', ids?, fade? }` | units leave (default: every foe); `fade`: over that many ms (D-1116) |
+| `{ t: 'curio', curio: slug \| null, state?, x?, scale?, move? }` | the room's one curio, closed with its gold aura (or opened); naming the curio already on stage moves it to `x`/`scale` over `move` ms and opens it with `state: 'open'` (D-1116: the hoard comes forward) |
 | `{ t: 'check', actor, pass, impact?, word? }` | the checker walks up and works the curio (impact `wood` `rock` `anvil` `steam` `paper` `none`); pass: the curio opens; fail: it shakes, and `word` floats |
-| `{ t: 'attack', actor, hits: [{ target, dmg?, hp?, kill?, outcome? }], el?, kind?, weight?, outcome?, tier?, applies?, form?, effect?, ability? }` | one fight action. `el` takes the engine's damage types (Lightning is Storm, Chaos is Dark). `kind: 'cast'` uses the cast frames. Several hits make an area move. `outcome`: `normal` `crit` `weak` `resist` `immune` `blocked` `ethereal` `miss`. `applies`: `dot` `stun` `weaken` `mark`. `tier` (`small` `medium` `big`) defaults from the outcome, and `big` when anything dies |
-| `{ t: 'status', actor, set: Partial<Status>, hp?, dead? }` | set states: `dot` `stun` `weak` `mark` `glow` (item glow by element) `look` `aura` (`elite` `boss` `str`) `ring`; HP; downed |
+| `{ t: 'attack', actor, hits: [{ target, dmg?, hp?, kill?, outcome? }], el?, kind?, weight?, outcome?, tier?, applies?, form?, effect?, ability?, key? }` | one fight action (`key`: handed back on its hit and kill cues). `el` takes the engine's damage types (Lightning is Storm, Chaos is Dark). `kind: 'cast'` uses the cast frames. Several hits make an area move. `outcome`: `normal` `crit` `weak` `resist` `immune` `blocked` `ethereal` `miss`. `applies`: `dot` `stun` `weaken` `mark`. `tier` (`small` `medium` `big`) defaults from the outcome, and `big` when anything dies |
+| `{ t: 'status', actor, set: Partial<Status>, hp?, dead? }` | set states: `dot` `stun` `weak` `mark` `glow` (item glow by element) `look` `aura` (`elite` `boss` `str`) `ring`; HP; downed (`dead: false` stands it again) |
 | `{ t: 'say', actor, text, ms?, wait? }` | a speech bubble (only mercs speak, 3-8 words) |
 | `{ t: 'hour', hour, ms? }` | the light shifts gently |
 | `{ t: 'weather', weather }` | change the weather |
@@ -67,15 +67,16 @@ await stage.play(beats);    // resolves when the last beat has played (or Skip)
 - `stage.setQuality('low' | 'medium' | 'high')`, `setHour(h, ms?)`, `setWeather(kind)`, `stage.hud = false` (hides the HP bars, the pills and the bubbles).
 - `onSound(cue)`: `{ name, kind: 'once' | 'loop-start' | 'loop-stop', volume?, muffled? }`. The names are E-0405's sounds.json events (`hit-flesh`, `step-stone`, `cast-fire`, `amb-wilderness`, `wx-rain` and the rest; see `sound.ts`). The stage plays nothing itself.
 - `onCue(name, data)` fires on these:
-  - `hit`: `{ target, index, outcome, kill, dmg }`
-  - `kill`: `{ target }`
+  - `hit`: `{ target, actor, key, index, outcome, kill, dmg }` (`key`: the attack's own `key`, D-1116)
+  - `kill`: `{ target, actor, key }`
   - `check-roll`: `{ actor, pass }`, when the work starts (lay the odds bar and the needle now)
   - `check-result`: `{ actor, pass }`
-- `stage.screenPos(id, 'head' | 'chest' | 'ground')` gives CSS px from the canvas's top left, for DOM overlays.
+- `stage.screenPos(id, 'head' | 'chest' | 'ground')` gives CSS px from the canvas's top left, for DOM overlays; `stage.curioPos()` the curio's box centre and size.
+- The telegraph never runs under 90 ms of real time, whatever `speed` (D-1103 point 254); a hit's tag is stamped (it lands big and slams down).
 - `stage.stats()` gives `{ fps, frameMs, drawMs, parts }`.
 
 ## Not here (the quest player's or later)
 
-- The odds bar and needle, cut-ins, the boss's full-screen intro, the hoard opening, loot flying to the bag, speed tabs and the result screens. Build these as DOM overlays on the cues.
+- The odds bar and needle, cut-ins, the boss's full-screen intro, the hoard opening, loot flying to the bag, speed tabs: built as DOM overlays on the cues by the quest player (`screens/Run.tsx`, `quest/beats.ts`; D-1116).
 - The posters, the briefing and the homecoming.
 - Wiring the sounds.
