@@ -3,12 +3,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
-/* Unit Effects System: the design of the system that serves the Unit Effects goals (D-1103 point 252). Same look as the
-   Particle System and Unit Effects pages. Layout: one reading column, thirteen numbered parts in build order, three diagrams. */
+/* Unit Effects System, rewritten after the trial (E-0399) around its components (D-1103 points 250-270; the rewrite: point 270).
+   Same look as the Particle System and Unit Effects pages. One reading column; the components in the order an action plays. */
 :root {
   --bg: #f3f4f6; --panel: #ffffff; --ink: #1b2230; --muted: #5b6474; --line: #d9dde4;
   --gold: #a8740d; --gold-soft: #f6ead0; --safe: #1f7a5a; --safe-soft: #dcefe6; --info: #3c5a99; --info-soft: #e1e8f6;
-  --fig: #c9ced8; --fig-ink: #1b2230; --fire: #e0641f;
+  --fig: #c9ced8; --fig-ink: #1b2230; --fire: #e0641f; --fire-soft: #fbe3d4;
   --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
   --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
@@ -16,31 +16,33 @@
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
   --bg: #12161d; --panel: #1a2029; --ink: #e6e9ef; --muted: #98a1b1; --line: #2c3441;
   --gold: #e5b14a; --gold-soft: #3a2f17; --safe: #5cc79c; --safe-soft: #173329; --info: #8eaaf0; --info-soft: #1e2a45;
-  --fig: #3a4352; --fig-ink: #e6e9ef; --fire: #ff8a4a; color-scheme: dark; } }
+  --fig: #3a4352; --fig-ink: #e6e9ef; --fire: #ff8a4a; --fire-soft: #3d2316; color-scheme: dark; } }
 :root[data-theme="dark"] {
   --bg: #12161d; --panel: #1a2029; --ink: #e6e9ef; --muted: #98a1b1; --line: #2c3441;
   --gold: #e5b14a; --gold-soft: #3a2f17; --safe: #5cc79c; --safe-soft: #173329; --info: #8eaaf0; --info-soft: #1e2a45;
-  --fig: #3a4352; --fig-ink: #e6e9ef; --fire: #ff8a4a; color-scheme: dark; }
+  --fig: #3a4352; --fig-ink: #e6e9ef; --fire: #ff8a4a; --fire-soft: #3d2316; color-scheme: dark; }
 * { box-sizing: border-box; }
 body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.55; margin: 0; }
 .wrap { max-width: 1080px; margin: 0 auto; padding-block: 40px 72px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 44px; }
 h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.1; margin: 0; text-wrap: balance; }
 h1 { font-size: 44px; } h2 { font-size: 30px; } h3 { font-size: 21px; }
 p { margin: 0; max-width: 78ch; }
-header, section { display: flex; flex-direction: column; gap: 14px; }
+header, section { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
 .eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .lede { color: var(--muted); font-size: 16px; }
 .sec-head { display: flex; flex-direction: column; gap: 6px; border-bottom: 2px solid var(--ink); padding-bottom: 8px; }
+.sec-head p { color: var(--muted); }
 .rules { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
 .rules li { padding: 2px 0 2px 14px; border-left: 2px solid var(--safe); max-width: 84ch; overflow-wrap: anywhere; }
 .rules li.pro { border-left-color: var(--gold); }
-.tag { display: inline-flex; font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; white-space: nowrap; vertical-align: middle; color: var(--gold); background: var(--gold-soft); }
+.tag { display: inline-flex; font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; white-space: nowrap; vertical-align: middle; color: var(--safe); background: var(--safe-soft); }
+.tag.pro { color: var(--gold); background: var(--gold-soft); }
 .note { font-size: 13px; color: var(--muted); }
 .scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); }
 table { border-collapse: collapse; width: 100%; font-size: 14px; }
 th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
 th { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 500; white-space: nowrap; }
-td:first-child { font-family: var(--mono); font-size: 12.5px; white-space: nowrap; color: var(--muted); }
+td:first-child { font-family: var(--mono); font-size: 12.5px; color: var(--ink); font-weight: 500; }
 tr:last-child td { border-bottom: 0; }
 code, pre { font-family: var(--mono); font-size: 12.5px; }
 pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywhere; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
@@ -48,6 +50,11 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
 .fig svg { width: 100%; height: auto; display: block; }
 .cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: start; }
 @media (max-width: 760px) { .cols { grid-template-columns: minmax(0, 1fr); } }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.card h3 { font-size: 19px; }
+.card .k { font-family: var(--mono); font-size: 11.5px; color: var(--muted); letter-spacing: .03em; }
+.card p { font-size: 14px; }
 .toc { display: flex; flex-wrap: wrap; gap: 6px 16px; font-family: var(--mono); font-size: 12.5px; }
 .toc a { color: var(--info); text-decoration: none; }
 .toc a:hover, .toc a:focus-visible { text-decoration: underline; }
@@ -56,86 +63,141 @@ a { color: var(--info); }
 
 <div class="wrap">
 <header>
-  <div class="eyebrow">Design · D-1103 point 252 · serves the Unit Effects goals</div>
+  <div class="eyebrow">Design · D-1103 points 250-270 · rewritten after the trial (E-0399)</div>
   <h1>Unit Effects System</h1>
-  <p class="lede">The machinery behind the <a href="https://claude.ai/artifact/FaG48FXj9XuNG9ZTHj7ajj">Unit Effects</a> goals. It covers what is read from each sprite sheet once, how a fight action becomes a timed beat, how trails, projectiles and impacts are made, how persistent glows follow a unit, and how work uses the same parts. It is built once, for mercs and foes alike, on the existing particle system.</p>
+  <p class="lede">How a merc's or foe's sprite gets its effects: what is read from each sheet once, how a fight action becomes a timed beat, and the components that draw it. These are trails, projectiles, impacts, attachments and the ambient layer, all drawn by the one <a href="https://claude.ai/artifact/LihtHssQDyXZNB1XMSwJkL">Particle System</a>. It serves the <a href="https://claude.ai/artifact/FaG48FXj9XuNG9ZTHj7ajj">Unit Effects</a> goals, above all that a fight feels satisfying to watch. It is built once, for mercs and foes alike, and the same parts play work and everyday poses.</p>
+  <p class="note">Everything here is decided unless tagged proposed. The looks in the trial are v5 stand-ins; the real game rebuilds them at full quality and keeps the system (part 10). See it working on the <a href="https://claude.ai/artifact/7iJN9y8dsnLMtoyLLDE2gM">Unit Effects Trial</a>.</p>
   <nav class="toc" aria-label="Parts">
-    <a href="#overview">1 overview</a><a href="#import">2 import</a><a href="#staging">3 staging</a><a href="#moves">4 moves</a><a href="#beat">5 the beat</a><a href="#trails">6 trails</a><a href="#projectiles">7 projectiles</a><a href="#impacts">8 impacts</a><a href="#attach">9 attachments</a><a href="#shadows">9b shadows</a><a href="#recipes">10 recipes</a><a href="#work">11 work</a><a href="#api">12 interfaces</a><a href="#rest">12b the rest</a><a href="#trial">13 the trial</a>
+    <a href="#overview">1 the components</a><a href="#read">2 the read</a><a href="#action">3 an action and its beat</a><a href="#motion">4 motion</a><a href="#trails">5 trails</a><a href="#projectiles">6 projectiles</a><a href="#impacts">7 impacts</a><a href="#attach">8 attachments</a><a href="#ambient">9 ambient</a><a href="#data">10 data and interfaces</a><a href="#trial">11 the trial</a>
   </nav>
 </header>
 
 <section id="overview">
-  <div class="sec-head"><h2>1. Overview <span class="tag">proposed</span></h2></div>
-  <p>Four stages, each with one job. Only the first one looks at an image, and only once per sheet:</p>
+  <div class="sec-head"><h2>1. The components</h2></div>
+  <p>Two inputs feed a director, which places effects through five components. One file draws them all:</p>
   <div class="fig">
-    <svg viewBox="0 0 1000 190" role="img">
-      <title>Four stages: import reads each sheet once; facts come from the fight and the week; the director turns facts into beats and attachments; the renderer draws them</title>
-      <g font-family="JetBrains Mono, monospace" font-size="13" fill="var(--ink)">
-        <rect x="10" y="40" width="215" height="110" rx="8" fill="var(--panel)" stroke="var(--line)"/>
-        <text x="24" y="66" font-weight="600">IMPORT (once a sheet)</text>
-        <text x="24" y="92" fill="var(--muted)">cheap read: points,</text><text x="24" y="110" fill="var(--muted)">items, sources; code</text><text x="24" y="128" fill="var(--muted)">derives arcs, edges</text>
-        <rect x="262" y="40" width="215" height="110" rx="8" fill="var(--panel)" stroke="var(--line)"/>
-        <text x="276" y="66" font-weight="600">FACTS</text>
-        <text x="276" y="92" fill="var(--muted)">fight: setup, timeline,</text><text x="276" y="110" fill="var(--muted)">log; week: jobs and</text><text x="276" y="128" fill="var(--muted)">report scenes</text>
-        <rect x="514" y="40" width="215" height="110" rx="8" fill="var(--panel)" stroke="var(--gold)" stroke-width="2"/>
-        <text x="528" y="66" font-weight="600">DIRECTOR</text>
-        <text x="528" y="92" fill="var(--muted)">facts → beats (timed)</text><text x="528" y="110" fill="var(--muted)">and attachments, by</text><text x="528" y="128" fill="var(--muted)">the recipe tables</text>
-        <rect x="766" y="40" width="224" height="110" rx="8" fill="var(--panel)" stroke="var(--line)"/>
-        <text x="780" y="66" font-weight="600">RENDERER</text>
-        <text x="780" y="92" fill="var(--muted)">shader, particles,</text><text x="780" y="110" fill="var(--muted)">ribbons, projectiles,</text><text x="780" y="128" fill="var(--muted)">decals, camera</text>
+    <svg viewBox="0 0 1000 300" role="img">
+      <title>The read and the facts feed the director, which drives five components: trails, projectiles, impacts, attachments and the ambient layer, all drawn by the particle system</title>
+      <g font-family="JetBrains Mono, monospace" font-size="13">
+        <rect x="10" y="30" width="200" height="96" rx="8" fill="var(--panel)" stroke="var(--line)"/>
+        <text x="24" y="56" font-weight="600" fill="var(--ink)">THE READ</text>
+        <text x="24" y="80" fill="var(--muted)">once a sheet: points,</text><text x="24" y="98" fill="var(--muted)">items, glow, sources</text>
+        <rect x="10" y="150" width="200" height="96" rx="8" fill="var(--panel)" stroke="var(--line)"/>
+        <text x="24" y="176" font-weight="600" fill="var(--ink)">THE FACTS</text>
+        <text x="24" y="200" fill="var(--muted)">the fight log, the</text><text x="24" y="218" fill="var(--muted)">unit's mods, the week</text>
+        <rect x="262" y="90" width="190" height="96" rx="8" fill="var(--panel)" stroke="var(--gold)" stroke-width="2"/>
+        <text x="276" y="116" font-weight="600" fill="var(--ink)">THE DIRECTOR</text>
+        <text x="276" y="140" fill="var(--muted)">an action → a beat;</text><text x="276" y="158" fill="var(--muted)">a fact → an attachment</text>
+        <g fill="var(--panel)" stroke="var(--line)">
+          <rect x="510" y="10" width="220" height="44" rx="6"/><rect x="510" y="62" width="220" height="44" rx="6"/><rect x="510" y="114" width="220" height="44" rx="6"/><rect x="510" y="166" width="220" height="44" rx="6"/><rect x="510" y="218" width="220" height="44" rx="6"/>
+        </g>
+        <g fill="var(--ink)" font-weight="600"><text x="524" y="37">TRAILS</text><text x="524" y="89">PROJECTILES</text><text x="524" y="141">IMPACTS</text><text x="524" y="193">ATTACHMENTS</text><text x="524" y="245">AMBIENT</text></g>
+        <g fill="var(--muted)" font-size="11.5"><text x="620" y="37">the swing</text><text x="644" y="89">the travel</text><text x="610" y="141">on the enemy</text><text x="654" y="193">stays</text><text x="612" y="245">shadows, work</text></g>
+        <rect x="786" y="90" width="204" height="96" rx="8" fill="var(--panel)" stroke="var(--line)"/>
+        <text x="800" y="116" font-weight="600" fill="var(--ink)">PARTICLE SYSTEM</text>
+        <text x="800" y="140" fill="var(--muted)">particles.js: types,</text><text x="800" y="158" fill="var(--muted)">strength, item glow</text>
       </g>
-      <g stroke="var(--muted)" stroke-width="2" fill="none"><path d="M226 95 H258"/><path d="M478 95 H510"/><path d="M730 95 H762"/></g>
-      <g fill="var(--muted)"><path d="M258 90 l8 5 l-8 5z"/><path d="M510 90 l8 5 l-8 5z"/><path d="M762 90 l8 5 l-8 5z"/></g>
-      <text x="10" y="180" font-family="Inter, sans-serif" font-size="13" fill="var(--muted)">Content adds rows to the director's tables (part 10). The renderer's look is rebuilt at E-0397's quality for the real game; the stages and tables stay.</text>
+      <g stroke="var(--muted)" stroke-width="2" fill="none">
+        <path d="M210 78 C236 78 236 120 258 120"/><path d="M210 198 C236 198 236 158 258 158"/>
+        <path d="M452 138 C480 138 480 32 506 32"/><path d="M452 138 C480 138 480 84 506 84"/><path d="M452 138 H506"/><path d="M452 138 C480 138 480 188 506 188"/><path d="M452 138 C480 138 480 240 506 240"/>
+        <path d="M730 32 C760 32 760 120 782 120"/><path d="M730 84 C756 84 756 128 782 128"/><path d="M730 136 H782"/><path d="M730 188 C756 188 756 146 782 146"/><path d="M730 240 C760 240 760 156 782 156"/>
+      </g>
+      <text x="10" y="290" font-family="Inter, sans-serif" font-size="13" fill="var(--muted)">Content adds rows to the director's tables (part 10). The look is rebuilt for the real game; the components and tables stay.</text>
     </svg>
   </div>
+  <div class="cards">
+    <div class="card"><h3>Trails</h3><div class="k">the swing · on the attacker · ~1 s</div><p>The band a weapon sweeps between its two poses, white at the outer edge, lingering as an afterimage.</p></div>
+    <div class="card"><h3>Projectiles</h3><div class="k">the travel · attacker → enemy · until contact</div><p>What crosses the gap, or nothing: arrow, bomb, orb, shards, beam, stream, lightning, or none.</p></div>
+    <div class="card"><h3>Impacts</h3><div class="k">the effect on the enemy · one-shot at the hit</div><p>A hit flash, the element's burst, a pillar from above, an eruption, plus outcome and material. It can start an attachment.</p></div>
+    <div class="card"><h3>Attachments</h3><div class="k">stays on a unit · every frame, every view</div><p>An item glow, an aura, a burn, a mark, a tint, the sprite's own fire. Each is re-anchored on every frame.</p></div>
+    <div class="card"><h3>Ambient</h3><div class="k">the world around the unit</div><p>Shadows, the walk's dust, the work impact by material, rest and the week report.</p></div>
+  </div>
   <ul class="rules">
-    <li><b>Presentation only.</b> The director reads facts the game has already decided and never changes them. The fight's outcome is the same with effects on or off.</li>
-    <li><b>One system, every pose.</b> The same import, director and renderer serve the fight, work, walking, rest and the week report, for mercs and foes.</li>
-    <li><b>Code derives what it can.</b> The read gives points. Code works out the figure's outline and front edge, each item's reach, the swing arcs between frames, the hit points and the placement.</li>
+    <li><b>An action is three independent parts</b> (point 269): <b>how the unit animates</b> (its pose pair, a lunge, the trail), <b>the projectile</b>, and <b>the effect on the enemy</b> (the impact). Each is picked by data and coloured by the element, and they combine freely. A cast pose, no projectile and a pillar on the enemy is one combination; a cast pose, an orb and a fire blast is another.</li>
+    <li><b>Impact or attachment.</b> An impact fires once at the hit and fades (the pillar is one; point 270). An attachment stays on a unit over time and follows it. An impact can start an attachment: a fire blast that applies Burning plays its impact, and the burn stays on as an attachment.</li>
+    <li><b>Presentation only.</b> The director reads facts the game has already decided and never changes them. The fight's outcome is the same with effects on or off. Every effect also has its log line, pill or tip.</li>
+    <li><b>One particle system.</b> Every particle, glow and strength comes from <code>docs/design/particles.js</code>: the same types, read and renderer as the rooms and curios (point 259).</li>
+    <li><b>Colours by element</b> (point 251): Physical steel and white, Fire orange, Frost ice blue, Storm deep blue, Dark purple, Spirit gold. Each element has three tones (outer, middle, hot core) that every component uses, so a fire trail, a fireball and a fire burst match.</li>
   </ul>
 </section>
 
-<section id="import">
-  <div class="sec-head"><h2>2. Import: read once, saved with the sheet <span class="tag">proposed</span></h2></div>
-  <p>When a sheet is cut into frames (<code>cut-foe-sheets.py</code> for foes, <code>cut-unit-v3.py</code> for mercs), the importer writes <code>&lt;sheet&gt;.fx.json</code> beside the frames. Three sources fill it:</p>
+<section id="read">
+  <div class="sec-head"><h2>2. The read: once a sheet, saved with it</h2></div>
+  <p>When a sheet is cut into frames, one cheap Haiku call per montage reads it (<code>tools/fx-read.py</code>, the same lean call as the rooms' particle read), code checks and completes the answer, and <code>&lt;sheet&gt;.fx.json</code> is saved beside the frames. It costs about $0.0066 a set (measured on 31 sets). The game passes what it already knows of the set as a hint (its archetype or fight style), which fixed the weak reads of claws, vines and companions.</p>
   <div class="scroll"><table><thead><tr><th>Field</th><th>From</th><th>What</th></tr></thead><tbody>
-    <tr><td>role</td><td>the sheet layout</td><td>Each frame's role: idle, idle-b, windup, attack, cast-windup, cast, hurt, kneel, battle-cry, victory, corpse, work, work-b, walk, walk-b, rest, rest-b, leisure, serious, splash. The layout is fixed, so no read is needed.</td></tr>
-    <tr><td>outline</td><td>code, from the alpha</td><td>The figure's box, its mask, its front edge at chest height, and its lowest opaque row (to check the ground point).</td></tr>
-    <tr><td>points</td><td>the cheap read</td><td>head, mouth, neck, chest, hand (each), belt, and <b>ground</b>: where the unit meets the ground, or for a flying unit the spot on the ground under it (point 253).</td></tr>
-    <tr><td>items</td><td>the cheap read</td><td>Up to two held items, each with a slot (main or off), a shape (blade, haft, point, flexible, launcher, magic focus, shield, thrown, unarmed, natural, companion) and that shape's points (grip, tip, head, emit, face, rim, strike). On an attack or work-b frame it also gives the <b>swing point</b>: where the tip passed halfway through the swing. Every item also gives its <b>glowing part as circles</b> (point 257-258): an axe, hammer or mace one big circle on the head, a sword a row of dots along the blade, a trident one on each prong; never the handle, the shaft, the hilt or the hand.</td></tr>
-    <tr><td>sources</td><td>the cheap read</td><td>The sprite's own particle sources, from the one TYPES list (a demon's flames, glowing eyes, a thrall's collar).</td></tr>
-    <tr><td>derived</td><td>code</td><td>Each item's reach on its attack frame, the swing arc between each wind-up and attack pair and each work pair (part 6), and the companion's box.</td></tr>
+    <tr><td>role</td><td>the layout</td><td>Each frame's role (idle, idle-b, windup, attack, cast-windup, cast, hurt, kneel, corpse, work, work-b, walk, walk-b, rest, leisure, celebrate). Fixed by the layout, never read.</td></tr>
+    <tr><td>outline</td><td>code, the alpha</td><td>The figure's box and mask, its front edge, its lowest opaque row.</td></tr>
+    <tr><td>points</td><td>the read</td><td>head, mouth, neck, chest, the front and back hands, belt, and <b>ground</b> (where it meets the ground; for a flyer, the spot under it; point 253).</td></tr>
+    <tr><td>items</td><td>the read</td><td>Up to two held items, each a slot and a shape (blade, haft, point, flexible, launcher, focus, shield, thrown, unarmed, natural, companion) with that shape's points. Blades, hafts and spears give a <b>grip</b>, a <b>base</b> (where the blade or head begins) and an <b>end</b> (tip or head), used by the trail (point 260). Claws, fists and whips add a <b>swing point</b> on the strike frame.</td></tr>
+    <tr><td>glow</td><td>the read, completed by code</td><td>Each item's glowing part as circles <code>[x, y, r]</code> (points 257-258, 270): an axe's or hammer's head, a sword's blade, a spearhead, a trident's prongs, an orb. Never the handle, the shaft, the hilt or a hand.</td></tr>
+    <tr><td>sources</td><td>the read</td><td>The sprite's own particle sources from the one TYPES list, each with a size and a <b>strength</b>: faint, normal or bright (point 259).</td></tr>
+    <tr><td>arcs</td><td>code</td><td>For each move pair (wind-up → attack, cast-windup → cast, work → work-b): the item's grip, base and end in both poses, the trail's travel, and whether a trail plays.</td></tr>
   </tbody></table></div>
-  <pre>{ "v": 1, "sheet": "greenskins-heavyweight-elite",
-  "frames": {
-    "attack": { "role": "attack", "box": [0.18, 0.06, 0.94, 0.98], "front": 0.94, "low": 0.98,
-      "points": { "head": [0.42, 0.14], "mouth": [0.45, 0.2], "neck": [0.43, 0.27], "chest": [0.44, 0.38],
-                  "handR": [0.7, 0.44], "belt": [0.44, 0.55], "ground": [0.46, 0.98] },
-      "items": [ { "slot": "main", "shape": "haft", "grip": [0.7, 0.44], "head": [0.9, 0.62], "glow": [[0.9, 0.6, 0.07]], "swing": [0.86, 0.2] } ],
-      "sources": [ { "type": "breath", "x": 0.46, "y": 0.2, "w": 0.02, "h": 0.02, "color": "#ffffff" } ] } },
-  "arcs": { "attack": { "from": [0.38, 0.08], "via": [0.86, 0.2], "to": [0.9, 0.62], "item": "main" } },
-  "checks": { "ok": true, "flags": [] } }</pre>
   <ul class="rules">
-    <li><b>The read.</b> One cheap call per sheet: the whole sheet with a labelled grid and every cell's role named in the prompt. It answers JSON for every cell. It costs about $0.0016 a sheet (a curio sheet's read now). It is the same lean call as <code>tools/particles-read.mjs</code>.</li>
-    <li><b>The checks</b>, in code: every point lies on the figure's mask or within 2% of it; an item keeps its length across frames (±25%); a grip sits near a hand; the slot's shape is the same in every frame; the ground point is at or below the lowest opaque row (more than 5% below it marks a flying unit); the tip on the attack frame lies beyond the chest in the facing direction.</li>
-    <li><b>Fallbacks.</b> A point that fails is taken from the outline (head at the top tenth, chest at 38%, ground at the lowest opaque row). An item that fails loses its glow and its trail; the move still lands with its impact, and the unit gets a body aura in place of the weapon glow (point 196). A failed sheet is listed for you to pick re-rolls; nothing re-rolls by itself.</li>
-    <li><b>Any image.</b> The import step runs on every sheet, user-made and in-game ones included (point 196).</li>
+    <li><b>Point checks.</b> Every point lies on the figure or within 2% of it. The ground point is at the figure's foot. A grip sits near a hand. An item keeps its length across upright poses (±35%). An end read just past the drawn tip is pulled back along the grip line onto it; more than a quarter off fails the item.</li>
+    <li><b>Base checks.</b> The base lies between the grip and the end; a missing or stray base is placed at a fixed share of the way (a blade 22%, a haft 70%, a spear 75%).</li>
+    <li><b>Glow checks and completion.</b>
+      <ul>
+        <li>A read circle off the figure or on the handle is dropped.</li>
+        <li>Each blade dot is snapped to the blade's centre line and sized to its full width.</li>
+        <li>Code adds a row of dots from the blade's base to its tip, and a circle spanning an axe's or hammer's head, so the glow covers the whole part (point 270).</li>
+        <li>No circle reaches a hand, its soft edge included.</li>
+      </ul>
+    </li>
+    <li><b>Sources.</b> Sources over 12% of the frame (a painted swoosh misread as fire) and colours that are not hex are dropped; a missing strength is normal.</li>
+    <li><b>Fallbacks.</b> A failed point comes from the outline (head at the top tenth, chest at 38%, ground at the lowest row). A failed item loses its glow and trail and the unit gets a body aura instead (point 196). The move still lands. A failed sheet is listed for the designer's re-roll pick; nothing re-rolls by itself.</li>
+    <li><b>No painted effects</b> (point 261). The sheets are drawn with no motion arcs, fire, glows, rings, waves, bursts, projectiles or breath; the code draws all of them. A weapon painted already burning (the inquisitor's sword) keeps its paint, and the read marks it as a source.</li>
+  </ul>
+  <pre>{ "v": 1, "set": "greenskins", "layout": "foe3",
+  "frames": { "attack": { "size": [512, 384], "box": [...], "points": { "head": [...], "chest": [...], "handF": [...], "ground": [...] },
+      "items": [ { "slot": "main", "shape": "haft", "ok": true, "grip": [...], "base": [...], "head": [...], "glow": [[x, y, r]] } ],
+      "sources": [ { "type": "breath", "x": 0.46, "y": 0.2, "w": 0.02, "h": 0.02, "color": "#ffffff", "strength": 1 } ] } },
+  "arcs": { "attack:haft": { "from": [...], "to": [...], "gripFrom": [...], "gripTo": [...], "baseFrom": [...], "baseTo": [...], "travel": 0.9, "trail": true } },
+  "checks": { "ok": false, "flags": ["windup: haft head pulled onto the figure"] } }</pre>
+</section>
+
+<section id="action">
+  <div class="sec-head"><h2>3. An action and its beat</h2></div>
+  <p>The director turns each action in the fight log into a beat: the three parts, each picked by data, played on one timeline of six phases. The stage holds the frames on the play clock (D-0592), so the phases use the same clock and the existing holds stay.</p>
+  <div class="scroll"><table><thead><tr><th>Part</th><th>Picked by</th><th>Choices</th><th>Default</th></tr></thead><tbody>
+    <tr><td>animation</td><td>the ability and the item's shape</td><td>swing, thrust, cast, throw, shoot, breathe, stomp; a lunge or not; a trail or not</td><td>an attack swings its main item; a cast uses its cast frames</td></tr>
+    <tr><td>projectile</td><td>the ability, else the caster</td><td>none, arrow, bullet, thrown, bomb, orb, shards, beam, stream, lightning</td><td>by the item: a bow an arrow, a bomb a bomb; a cast by element (Fire orb, Frost shards, Storm lightning, Dark beam, Spirit none, Physical beam)</td></tr>
+    <tr><td>impact</td><td>the ability, else the element</td><td>the element's burst, a slash, a pillar from above, an eruption, an implosion; looks are content (point 268)</td><td>the element's burst (Spirit: a pillar from above)</td></tr>
+  </tbody></table></div>
+  <div class="scroll"><table><thead><tr><th>Phase</th><th>Length</th><th>What plays</th></tr></thead><tbody>
+    <tr><td>telegraph</td><td>by weight: 180 / 260 / 380 ms</td><td>The wind-up frame. The item charges in the element's colour, a cast circle glows under a caster, a melee lunge eases in.</td></tr>
+    <tr><td>release</td><td>80-120 ms</td><td>The attack frame. The trail sweeps in (part 5). A projectile launches with a flare at the emit point. A beam or stream shoots out.</td></tr>
+    <tr><td>travel</td><td>distance ÷ speed; 0 when it lands on the target</td><td>The projectile flies with its own trail; a beam holds (part 6).</td></tr>
+    <tr><td>contact</td><td>the hit</td><td>The impact (part 7), the target's flash and knock-back, its hurt frame, the bar. Several targets are hit in order: 45-60 ms apart, or as the cleave, sweep or wave reaches each one.</td></tr>
+    <tr><td>hold</td><td>D-0592's holds: 120 / 320 / 600 ms</td><td>The number and its tag, hit-stop and the camera by the beat's tier (E-0395).</td></tr>
+    <tr><td>linger</td><td>about 1 s, overlapping the next beat</td><td>The trail's afterimage fades, embers settle, a decal stays (a scorch, a frost patch), a new state's attachment starts.</td></tr>
+  </tbody></table></div>
+  <ul class="rules">
+    <li><b>Area moves</b> (point 266) take their parts' area forms:
+      <ul>
+        <li>A swing is a <b>cleave</b>: a lunge into the group and one big band through it.</li>
+        <li>Projectiles: an orb is one blast over the group; shards and arrows fan out one to each target; a beam sweeps across the group; a stream becomes a cone; lightning chains.</li>
+        <li>An impact that lands on the target plays on each target.</li>
+        <li>A stomp (fists, feet) sends a wave along the ground.</li>
+        <li>An area hit plays one big burst over the group, and each target gets its own flash, hurt frame and number.</li>
+      </ul>
+    </li>
+    <li><b>Game speed.</b> At 2× and 4× the phases shrink, but the telegraph never drops below 90 ms and the impact always plays. Skip plays nothing.</li>
   </ul>
 </section>
 
-<section id="staging">
-  <div class="sec-head"><h2>3. Staging: where each unit stands and moves <span class="tag">proposed</span></h2></div>
+<section id="motion">
+  <div class="sec-head"><h2>4. Motion: how the unit animates and where it stands</h2></div>
   <div class="cols">
     <div style="display:flex;flex-direction:column;gap:12px;min-width:0">
       <ul class="rules">
-        <li><b>The ground.</b> Every unit's ground point sits on the room's walking line, at one scale (look.ts's V3 scale; a boss ×1.3). It comes from each frame, so a crouching wind-up or a kneel stays on the ground. A flying unit's ground point is the spot under it, so it hovers at its drawn height and its shadow lands in the right place (point 253).</li>
-        <li><b>Facing.</b> Mercs face right and foes face left. A flipped sprite mirrors its points.</li>
-        <li><b>Melee reach.</b> A contact move lunges the attacker until its reach (the tip, head or strike point on the attack frame) meets the target's front edge, overlapping it by 4% of the target's width. The lunge eases in on the wind-up and snaps on the release, then returns. A long weapon lunges less than a fist.</li>
-        <li><b>Ranged and casters</b> stay in place. The shot leaves from the emit point on the release frame and aims at the target's chest.</li>
-        <li><b>The hit point</b> is the target's chest on its current frame, jittered within the chest band so repeated hits don't stack on one pixel. Ground waves and clouds use the walking line.</li>
-        <li><b>Several targets.</b> A cleave lunges to the front target; its arc reaches the second. An area move does not lunge.</li>
-        <li><b>Companions.</b> An Animal Master's beast is part of the sprite. The whole sprite lunges by the companion's strike point.</li>
+        <li><b>The ground.</b> Every frame's ground point sits on the room's walking line, at one scale (a boss ×1.3), so a crouching wind-up or a kneel stays grounded and a flyer hovers at its drawn height.</li>
+        <li><b>Facing.</b> Mercs face right, foes left; a flipped sprite mirrors its points.</li>
+        <li><b>The pose pair.</b> A move plays two frames, the wind-up and the release (attack, cast, work-b), held for the beat's phases. A merc with no cast frames casts with its wind-up and attack.</li>
+        <li><b>The lunge.</b> A contact move or a cleave lunges until its reach (the end on the attack frame) meets the front target's edge, overlapping it by 4% of its width. It eases in on the wind-up, snaps on the release and returns. Ranged and casting units stay in place.</li>
+        <li><b>The cast's source</b> (point 257). A cast leaves from the magic focus, else the open hand, else the held item's end (an enchanted mace's head, a holy mirror's face). A staff swung in melee is a haft.</li>
+        <li><b>The hit point</b> is the target's chest on its hurt frame, jittered a little so hits don't stack; a contact hit lands where the reach meets it.</li>
+        <li><b>Companions.</b> An Animal Master's beast is part of the sprite; the whole sprite lunges by the beast's strike point.</li>
       </ul>
     </div>
     <div class="fig">
@@ -160,147 +222,90 @@ a { color: var(--info); }
   </div>
 </section>
 
-<section id="moves">
-  <div class="sec-head"><h2>4. Moves: how an action is delivered <span class="tag">proposed</span></h2></div>
-  <p>Every action becomes a move with five properties: <b>delivery</b>, <b>item</b> (which held item does it), <b>element</b> (the hit's damage type), <b>weight</b> (light, normal or heavy, from the ability: Quick Attack light, Heavy Attack heavy) and <b>targets</b>. The delivery comes from the item's shape and the ability's pattern:</p>
-  <div class="scroll"><table><thead><tr><th>Delivery</th><th>What happens</th><th>Shapes</th><th>Abilities</th></tr></thead><tbody>
-    <tr><td>contact</td><td>A lunge, a trail along the swing, the impact at the reach</td><td>blade, haft, point, flexible, unarmed, natural, companion</td><td>Attack, Heavy, Quick, Execute, Berserk, Cleave, Double Attack, Stun</td></tr>
-    <tr><td>projectile</td><td>Launched from the emit point, flies, lands with the impact</td><td>launcher, thrown, magic focus (bolt)</td><td>the same, for a ranged user or a caster</td></tr>
-    <tr><td>instant</td><td>A jagged line from emit to target in one frame, the impact at once</td><td>magic focus, launcher with Storm</td><td>any single-target hit in Storm (lightning has no flight)</td></tr>
-    <tr><td>wave</td><td>A front sweeping along the ground from the caster, each target hit as it passes</td><td>magic focus, unarmed (a stomp), natural</td><td>Area Attack, Slow Area Attack, Area Stun, Area Weaken</td></tr>
-    <tr><td>cloud</td><td>A lingering patch over the targets' feet</td><td>magic focus, thrown (a flask)</td><td>Area DoT</td></tr>
-    <tr><td>stream</td><td>A continuous jet from the emit point or mouth to the target, or a cone over several, for the whole release: a stream of flame, a frost breath, an acid spray, a beam of holy light</td><td>magic focus, natural (mouth), launcher (a flamethrower or a spray)</td><td>a single or area hit by a breather, or a caster's channelled spell</td></tr>
-    <tr><td>thread</td><td>A ribbon of motes from caster to each ally</td><td>magic focus, unarmed (open hand), any</td><td>Heal, Ward, Inspire, Empower, Rally</td></tr>
-    <tr><td>self</td><td>A pulse ring at the user's ground point and an aura flare</td><td>any</td><td>Self Heal, Guard, Shield Wall, Brace, Spikes</td></tr>
-    <tr><td>curse</td><td>A slow dark orb or thread to the target, the state starting on arrival</td><td>magic focus, unarmed</td><td>Weaken, Mark (single)</td></tr>
-  </tbody></table></div>
-  <ul class="rules">
-    <li><b>Which item.</b> If the unit plays its cast frames, or the ability is a heal, buff, debuff or area spell (look.ts's cast list), the move uses the magic focus or the open hand; with neither, it leaves from the held item's end (an enchanted mace's head, a holy mirror's face; point 257). Otherwise it uses the main item, or the off item on a Double Attack's second hit. A staff is a haft when it swings and a magic focus when it casts.</li>
-    <li><b>Mercs and foes alike.</b> A merc with no cast frames plays its wind-up and attack frames for a cast; the item and delivery still come from this table.</li>
-  </ul>
-</section>
-
-<section id="beat">
-  <div class="sec-head"><h2>5. The beat: one action on a timeline <span class="tag">proposed</span></h2></div>
-  <p>The director turns each action into a beat of six phases. The stage already holds the frames on the play clock (D-0592), so the phases are timed to the same clock and the existing holds stay:</p>
-  <div class="fig">
-    <svg viewBox="0 0 1000 240" role="img">
-      <title>The six phases of a beat on a timeline, with what each lane draws</title>
-      <g font-family="JetBrains Mono, monospace" font-size="12">
-        <g fill="var(--muted)"><text x="10" y="58">pose</text><text x="10" y="98">attacker FX</text><text x="10" y="138">travel</text><text x="10" y="178">target FX</text><text x="10" y="218">camera</text></g>
-        <g fill="var(--ink)" font-weight="600"><text x="150" y="24">telegraph</text><text x="330" y="24">release</text><text x="430" y="24">travel</text><text x="560" y="24">contact</text><text x="700" y="24">hold</text><text x="860" y="24">linger</text></g>
-        <g stroke="var(--line)"><line x1="140" y1="32" x2="140" y2="230"/><line x1="320" y1="32" x2="320" y2="230"/><line x1="420" y1="32" x2="420" y2="230"/><line x1="550" y1="32" x2="550" y2="230"/><line x1="690" y1="32" x2="690" y2="230"/><line x1="850" y1="32" x2="850" y2="230"/></g>
-        <rect x="142" y="44" width="176" height="20" rx="4" fill="var(--info-soft)"/><text x="150" y="58" fill="var(--ink)">wind-up frame</text>
-        <rect x="322" y="44" width="526" height="20" rx="4" fill="var(--info-soft)"/><text x="330" y="58" fill="var(--ink)">attack frame (target: hurt frame from contact)</text>
-        <rect x="142" y="84" width="176" height="20" rx="4" fill="var(--gold-soft)"/><text x="150" y="98" fill="var(--ink)">charge at item</text>
-        <rect x="322" y="84" width="96" height="20" rx="4" fill="var(--gold-soft)"/><text x="328" y="98" fill="var(--ink)">trail/flash</text>
-        <rect x="852" y="84" width="140" height="20" rx="4" fill="var(--gold-soft)"/><text x="858" y="98" fill="var(--ink)">trail fades</text>
-        <rect x="422" y="124" width="126" height="20" rx="4" fill="var(--gold-soft)"/><text x="428" y="138" fill="var(--ink)">projectile</text>
-        <rect x="552" y="164" width="136" height="20" rx="4" fill="var(--gold-soft)"/><text x="558" y="178" fill="var(--ink)">impact, flash</text>
-        <rect x="692" y="164" width="156" height="20" rx="4" fill="var(--gold-soft)"/><text x="698" y="178" fill="var(--ink)">number, tag</text>
-        <rect x="852" y="164" width="140" height="20" rx="4" fill="var(--gold-soft)"/><text x="858" y="178" fill="var(--ink)">embers, decal</text>
-        <rect x="552" y="204" width="296" height="20" rx="4" fill="var(--safe-soft)"/><text x="558" y="218" fill="var(--ink)">hit-stop, shake, push-in by tier</text>
-      </g>
-    </svg>
-  </div>
-  <div class="scroll"><table><thead><tr><th>Phase</th><th>Length</th><th>What plays</th></tr></thead><tbody>
-    <tr><td>telegraph</td><td>by weight: 180 / 260 / 380 ms</td><td>The wind-up frame. The item charges (a glow growing at its head or emit point in the element's colour), a cast circle under a caster, a breath drawn in. A melee lunge eases in.</td></tr>
-    <tr><td>release</td><td>80-120 ms</td><td>The attack frame. A contact move sweeps its trail along the arc. A projectile, instant or wave launches with a flash at the emit point. A thread or curse leaves the hand.</td></tr>
-    <tr><td>travel</td><td>distance ÷ speed (0 for contact and instant)</td><td>The projectile flies on its path with its own trail (part 7). A wave sweeps the ground.</td></tr>
-    <tr><td>contact</td><td>the moment of the hit</td><td>The impact at the hit point (part 8), the target's flash and knock-back, its hurt frame, the damage applied to the bar. Several targets get theirs in order, 50 ms apart, or as the wave passes.</td></tr>
-    <tr><td>hold</td><td>D-0592's holds: 120 / 320 / 600 ms</td><td>The number and its tag, hit-stop and camera by the beat's tier (E-0395).</td></tr>
-    <tr><td>linger</td><td>up to 1 s, overlapping the next beat</td><td>The trail fades, embers settle, a decal stays (a scorch, a frost patch), a new state's attachment starts.</td></tr>
-  </tbody></table></div>
-  <p class="note">The beat's total length is what the stage already waits for; the director only adds the travel phase, which is short (a projectile crosses the stage in 150-300 ms). The fight clock stands still in the hold, as it does now.</p>
-</section>
-
 <section id="trails">
-  <div class="sec-head"><h2>6. Trails: on attacks, casts and work, where it makes sense <span class="tag">proposed</span></h2></div>
+  <div class="sec-head"><h2>5. Trails: the swing</h2></div>
   <div class="cols">
     <div style="display:flex;flex-direction:column;gap:12px;min-width:0">
-      <p><b>The trail comes from the AI's points; code only joins them.</b> Games usually get a trail one of two ways: the animator paints a smear into the frames, or the engine records the weapon tip's position on every frame of a skeletal or many-frame animation and draws a ribbon through those positions. Our sheets have two frames per move (wind-up, then attack; work, then work-b), so there are not enough frames to record. The read gives three points per swing instead: the tip on the wind-up frame, the swing point (where the tip passed halfway, read on the attack frame), and the tip on the attack frame. Code draws the ribbon through them:</p>
       <ul class="rules">
-        <li><b>The arc</b> is the curve through the three read points, so an overhead chop, a side sweep and an upward slash each get their own path. The swing point is checked to lie between the two tips; if it fails, code falls back to an arc around the grip hand. A point shape (a thrust) gets a straight line between the two tips instead.</li>
-        <li><b>The sweep band</b> (points 260-261). A blade, haft or spear fills the whole band it sweeps: the read also gives the item's <b>base</b> (where the blade leaves the hilt, where an axe's or hammer's head starts, where a spearhead starts), and the band runs from the base's path to the tip's path, from the wind-up pose to the attack pose. The item turns as one rigid piece between the two poses (point 262): the grip moves straight, the angle turns, and of the two ways round it takes the one that passes in front of the body, so a chop goes over the top and an uppercut comes up from below; no guessed halfway point. The trail lingers as an afterimage for about 0.9 s. A sword going from upright to level leaves a full quarter-to-half disc. The tip's edge is white and the band dims toward the base. A haft's band starts halfway down to its head, so a hammer's or pick's stroke is big enough. On release it sweeps in over 80-120 ms, holds, then fades in the linger. Its colour is the move's element; a plain Physical move is steel and white. Work strokes use the same band, fainter.</li>
-        <li><b>No painted arc</b> (point 261). The sprites carry no painted arc or other effect; the code's band is the trail.</li>
-        <li><b>Other shapes.</b> Claws, fists and jaws keep a ribbon along the strike point's path, wide at the leading edge.</li>
-        <li><b>Elemental trails shed particles</b> (point 264): embers, ice glints and mist, blue sparks, dark smoke, gold motes, from the outer edge while the trail sweeps.</li>
-        <li><b>An area swing is a cleave</b> (point 266): the attacker lunges into the group and the band, scaled out from the grip until its tip passes the farthest target, sweeps through them all, each hit as it reaches them.</li>
-        <li><b>Flexible shapes</b> (whip, chain, tentacle) bend the ribbon to a curve that lags behind the tip.</li>
+        <li><b>The item turns as one rigid piece</b> (points 260, 262). The sheets have two frames per move, so the trail is built from the item's two poses: grip, base and end on the wind-up, and the same on the release. Between them, the grip moves in a straight line while the item's angle turns and its length blends. Of the two ways round, it takes the one that passes in front of the body, so a chop goes over the top and an uppercut comes up from below. No AI guess is used. (The first trail used the AI's halfway point, which put the soldier's swing on the wrong side.)</li>
+        <li><b>The band</b> fills what the item sweeps, between the base's path and the end's path. A sword going from upright to level leaves a full quarter-to-half disc. It is drawn as one shape: clear at the inner edge, through the element's colour, to the hot core at the outer edge (white for Physical). The older part of the sweep is dimmer and the leading edge brightest. A haft's band starts halfway down to its head, so a hammer's or pick's stroke is big enough.</li>
+        <li><b>The afterimage</b> (point 262). The band sweeps in with the release (80-120 ms), holds through the hit, then lingers about 0.9 s, fading slowly at first.</li>
+        <li><b>Particles</b> (point 264). An elemental trail sheds a few particles from its outer edge while it sweeps: embers, ice glints and mist, blue sparks with tiny arcs, dark smoke, gold motes. A Physical trail sheds none.</li>
+        <li><b>A cleave</b> (point 266) scales the band out from the grip until its edge passes the farthest target, and hits each one as it reaches them.</li>
+        <li><b>Claws, fists, jaws and whips</b> have no rigid blade. They keep a ribbon along the strike point's path through the read swing point; a whip's ribbon lags behind its tip. Their ribbon keeps its whole length as it fades.</li>
       </ul>
     </div>
     <div class="fig">
-      <svg viewBox="0 0 360 250" role="img">
-        <title>A swing arc: the ribbon is drawn through the wind-up tip, the swing point and the attack tip, all three read by the AI</title>
-        <circle cx="120" cy="140" r="5" fill="var(--muted)"/>
-        <line x1="120" y1="140" x2="70" y2="40" stroke="var(--muted)" stroke-width="4" stroke-dasharray="6 4" stroke-linecap="round"/>
-        <line x1="120" y1="140" x2="230" y2="190" stroke="var(--fig-ink)" stroke-width="5" stroke-linecap="round"/>
-        <path d="M70 40 A112 112 0 0 1 230 190" fill="none" stroke="var(--fire)" stroke-width="10" stroke-linecap="round" opacity=".75"/>
-        <circle cx="70" cy="40" r="6" fill="var(--gold)"/><circle cx="230" cy="190" r="6" fill="var(--gold)"/><circle cx="208" cy="83" r="6" fill="var(--gold)"/>
+      <svg viewBox="0 0 360 260" role="img">
+        <title>The sweep band: the item turns as one rigid piece from its wind-up pose to its attack pose; the band fills the space between the base's path and the tip's path, white at the outer edge</title>
+        <defs><radialGradient id="bandg" cx="120" cy="150" r="150" gradientUnits="userSpaceOnUse"><stop offset="0.32" stop-color="var(--fire)" stop-opacity="0"/><stop offset="0.7" stop-color="var(--fire)" stop-opacity=".45"/><stop offset="0.92" stop-color="var(--fire)" stop-opacity=".85"/><stop offset="1" stop-color="#fff2c0"/></radialGradient></defs>
+        <path d="M120 150 m-25 -40 A47 47 0 0 1 160 128 L 250 170 A140 140 0 0 0 62 18 Z" fill="url(#bandg)"/>
+        <path d="M62 18 A140 140 0 0 1 250 170" fill="none" stroke="#fff2c0" stroke-width="3"/>
+        <line x1="120" y1="150" x2="62" y2="18" stroke="var(--muted)" stroke-width="5" stroke-dasharray="7 5" stroke-linecap="round"/>
+        <line x1="120" y1="150" x2="250" y2="170" stroke="var(--fig-ink)" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="120" cy="150" r="6" fill="var(--info)"/><circle cx="95" cy="110" r="5" fill="var(--safe)"/><circle cx="160" cy="157" r="5" fill="var(--safe)"/><circle cx="62" cy="18" r="6" fill="var(--gold)"/><circle cx="250" cy="170" r="6" fill="var(--gold)"/>
         <g font-family="JetBrains Mono, monospace" font-size="12" fill="var(--ink)">
-          <text x="8" y="34">wind-up tip</text><text x="238" y="196">attack tip</text><text x="60" y="160">grip</text><text x="214" y="96">swing point</text>
-          <text x="130" y="58" fill="var(--fire)">the ribbon</text>
+          <text x="8" y="40">wind-up tip</text><text x="236" y="194">attack tip</text><text x="84" y="176">grip</text><text x="40" y="118">base</text><text x="190" y="62" fill="var(--fire)">the band</text>
         </g>
       </svg>
     </div>
   </div>
-  <p><b>When a trail plays.</b> The rule is in data. A trail plays when the item's tip travels more than 15% of the figure's height between the two frames:</p>
-  <div class="scroll"><table><thead><tr><th>Move</th><th>Trail?</th><th>Why</th></tr></thead><tbody>
-    <tr><td>blade, haft, flexible swing</td><td>yes</td><td>The arc is the move.</td></tr>
-    <tr><td>point thrust</td><td>a short straight streak</td><td>A thrust travels in a line.</td></tr>
-    <tr><td>unarmed, natural</td><td>a short arc (punch, claw swipe, tail sweep); no trail on a bite</td><td>A bite has no swing; its impact carries it.</td></tr>
-    <tr><td>cast</td><td>no swing trail; the charge and a release flare</td><td>A cast is an aim, not a swing. A staff swung in melee is a haft and trails.</td></tr>
-    <tr><td>projectile</td><td>the projectile's own trail (part 7)</td><td>The trail belongs to what flies.</td></tr>
-    <tr><td>work: axe, pick, hammer, scythe, saw</td><td>yes, faint and neutral, on the down-stroke only (work → work-b)</td><td>A swing that reads as effort; the impact carries the material.</td></tr>
-    <tr><td>work: stirring, needle, quill, small tools</td><td>no (tip travel under 15%)</td><td>Too small to read; the frame's own sources and the work's particles carry it.</td></tr>
+  <div class="scroll"><table><thead><tr><th>Move</th><th>Trail</th></tr></thead><tbody>
+    <tr><td>blade, haft swing</td><td>the band, when the end travels more than 15% of the figure's height</td></tr>
+    <tr><td>spear thrust</td><td>the band, a short straight streak</td></tr>
+    <tr><td>claws, fist, tail, whip</td><td>the ribbon; none on a bite</td></tr>
+    <tr><td>cast, shot, throw</td><td>no swing trail; the projectile carries its own (part 6)</td></tr>
+    <tr><td>work: axe, pick, hammer, saw</td><td>the same band, fainter and neutral steel, on the down-stroke</td></tr>
+    <tr><td>work: needle, quill, ladle</td><td>none (too small to read); the work impact carries it</td></tr>
   </tbody></table></div>
 </section>
 
 <section id="projectiles">
-  <div class="sec-head"><h2>7. Projectiles <span class="tag">proposed</span></h2></div>
-  <p>The sheets draw no projectiles: code draws each one, so its look follows the element and the item, and nothing painted clashes. Each kind is one row of data:</p>
-  <p><b>Three independent parts</b> (point 269). An action combines how the unit animates (its pose pair: swing, thrust, cast, throw, shoot, breathe; any lunge; the swing trail), the projectile (the travel from attacker to target: none, arrow, bomb, orb, shards, beam, stream, lightning) and the effect on the enemy (the impact's look: a hit flash, a slash, a burst, a pillar from above, an eruption; plus any applied state). Each is picked by data and coloured by the element, and they combine freely: a cast pose, no projectile and a pillar on the enemy; a cast pose, an orb and a fire blast.</p>
-  <div class="scroll"><table><thead><tr><th>Kind</th><th>From</th><th>Path</th><th>Speed</th><th>Body</th><th>Trail</th></tr></thead><tbody>
-    <tr><td>arrow, bolt</td><td>bow, crossbow</td><td>a shallow arc</td><td>fast</td><td>a thin shaft with fletching</td><td>a faint streak; element wisps if converted</td></tr>
-    <tr><td>bullet, stone</td><td>gun, sling</td><td>straight</td><td>fastest</td><td>a bright streak</td><td>a muzzle flash and smoke at the emit point</td></tr>
-    <tr><td>thrown blade</td><td>thrown knife, axe, boomerang</td><td>an arc, spinning</td><td>medium</td><td>a spinning glyph of the shape</td><td>a short spin blur</td></tr>
-    <tr><td>bomb, flask</td><td>thrown bomb or flask</td><td>a high arc</td><td>slow</td><td>a round bomb or a bottle</td><td>a fuse spark or a few drops</td></tr>
-    <tr><td>cast forms (point 265)</td><td>any cast; the ability or caster picks the form, else the element's default (Fire orb, Frost shards, Storm lightning, Dark beam, Spirit pillar, Physical beam)</td><td>how it reaches the target: travels (orb, shards), connects (beam, stream), lands on the target with no travel (point 268), chains (lightning); what it looks like is a row of a looks table picked by data (a pillar from above, a fire blast, an eruption, an implosion: content, made at full quality later), each in the element's three tones</td><td>by form</td><td>an area cast (point 266): an orb is one big blast over the group, shards a fan one to each, a pillar one on each, a beam sweeps across them, a stream a cone, lightning a chain</td><td>every path sheds its element's particles</td></tr>
-    <tr><td>beam (point 262)</td><td>magic focus, open hand, or a held item's end</td><td>shoots out to the target in about 90 ms, holds through the hit, fades as an afterimage</td><td>instant</td><td>by element: a flame stream widening toward the target, a crisp ice beam with crystals, a dark core in a purple rim with twisting strands, a gold beam with rings, a steel force beam with pulses</td><td>by element: flames, ice glints and frost mist, dark smoke, motes, sparks; a flare at the hand and a spray at the target</td></tr>
-    <tr><td>lightning</td><td>any Storm move at range</td><td>instant, jagged</td><td>—</td><td>a deep-blue zigzag that flickers twice</td><td>an after-glow on the line</td></tr>
-    <tr><td>spirit wisp</td><td>a Spirit unit's attack</td><td>a gentle homing curve</td><td>medium</td><td>a pale gold wisp</td><td>gold motes</td></tr>
-    <tr><td>stream</td><td>mouth, magic focus, a sprayer</td><td>a line, or a cone for several targets, re-aimed each frame at the hit point</td><td>a jet, held for the release (250-500 ms by weight)</td><td>dense particles of the element: flame, frost mist, acid, deep-blue crackle, hex smoke, gold light</td><td>the jet's tail thins as it stops; a scorch or frost patch where it played</td></tr>
+  <div class="sec-head"><h2>6. Projectiles: the travel</h2></div>
+  <p>What crosses from the attacker to the enemy, or nothing. The sheets draw none; code draws each one in the element's three tones, so its look follows the element and nothing painted clashes (points 262, 265). Every path sheds its element's particles (point 264).</p>
+  <div class="scroll"><table><thead><tr><th>Kind</th><th>From</th><th>How it reaches</th><th>Body</th><th>Area form</th></tr></thead><tbody>
+    <tr><td>none</td><td>any cast</td><td>no travel: the impact lands on the target after a short beat (point 268)</td><td>—</td><td>on each target</td></tr>
+    <tr><td>arrow, bolt</td><td>bow, crossbow</td><td>a shallow arc, fast</td><td>a solid shaft with fletching and a long tapered streak; a converted arrow glows in its element</td><td>a volley, one to each</td></tr>
+    <tr><td>bullet, stone</td><td>gun, sling</td><td>straight, fastest</td><td>a bright streak; a muzzle flash and smoke <span class="tag pro">proposed</span></td><td>a volley</td></tr>
+    <tr><td>thrown</td><td>knife, axe, boomerang</td><td>an arc, spinning</td><td>the shape, spinning, with a spin blur <span class="tag pro">proposed</span></td><td>a volley</td></tr>
+    <tr><td>bomb, flask</td><td>a thrown bomb or flask</td><td>a high arc, slow</td><td>a round bomb with a fuse glow and a smoke trail</td><td>one blast over the group</td></tr>
+    <tr><td>orb</td><td>a cast</td><td>straight, medium</td><td>a fireball, an ice orb, a dark orb, a sun orb, ball lightning or a force orb, with a glowing tail</td><td>one big orb, one blast over the group</td></tr>
+    <tr><td>shards</td><td>a cast</td><td>four in a small fan, fast, 40 ms apart</td><td>pointed shards with a streak each</td><td>a fan, one to each target</td></tr>
+    <tr><td>beam</td><td>a cast</td><td>shoots out in about 90 ms, holds through the hit, fades as an afterimage</td><td>by element: a fire rope, a crisp ice beam with crystals, a crackling storm beam, a dark core with twisting strands, a gold beam with rings, a steel force beam with pulses; a flare at the source, a spray at the target</td><td>a beam sweeping across the group</td></tr>
+    <tr><td>stream</td><td>a cast, a mouth, a sprayer</td><td>like a beam, held for the release (250-500 ms by weight)</td><td>a wavy jet widening toward the target, in the element's tones</td><td>a cone</td></tr>
+    <tr><td>lightning</td><td>Storm at range</td><td>instant, jagged</td><td>a deep-blue zigzag that flickers</td><td>a chain, target to target</td></tr>
+    <tr><td>thread <span class="tag pro">proposed</span></td><td>a heal or buff (Heal, Ward, Inspire, Empower, Rally)</td><td>a ribbon of motes from the caster to each ally</td><td>motes in the effect's colour</td><td>one thread to each ally</td></tr>
+    <tr><td>self <span class="tag pro">proposed</span></td><td>Self Heal, Guard, Shield Wall, Brace, Spikes</td><td>no travel: a pulse ring at the user's ground point and an aura flare</td><td>a ring and a flare</td><td>—</td></tr>
+    <tr><td>curse <span class="tag pro">proposed</span></td><td>Weaken, Mark</td><td>a slow dark orb or thread; the state starts on arrival</td><td>a slow orb in the state's colour</td><td>one to each</td></tr>
+    <tr><td>cloud <span class="tag pro">proposed</span></td><td>Area DoT, a thrown flask</td><td>a lingering patch over the targets' feet</td><td>a low cloud in the DoT's colour</td><td>one patch over the group</td></tr>
   </tbody></table></div>
   <ul class="rules">
-    <li><b>Launch.</b> A flash at the emit point on the release frame, sized by weight; a bow's string snaps, a gun's muzzle flashes, a focus flares.</li>
-    <li><b>Aim.</b> From the emit point to the target's hit point. An arc's height scales with distance. A miss doesn't exist in the rules, so every projectile lands.</li>
-    <li><b>Arrival.</b> The projectile ends at the hit point and the impact plays there, oriented along its last velocity. Arrows stick for a moment, then fade.</li>
-    <li><b>Converted shots.</b> A converted arrow keeps its shaft and takes the element's trail and impact, so a fire arrow reads as an arrow that burns.</li>
+    <li><b>Launch and arrival.</b> A flare at the emit point on the release frame, sized by weight. The projectile aims at the hit point, lands there, and the impact plays oriented along its last motion. An arrow sticks a moment, then fades. Every projectile lands, since misses don't exist in the rules.</li>
+    <li><b>Converted shots</b> keep their body and take the element's trail and impact, so a fire arrow reads as an arrow that burns.</li>
   </ul>
 </section>
 
 <section id="impacts">
-  <div class="sec-head"><h2>8. Impacts: the effect on hitting <span class="tag">proposed</span></h2></div>
-  <p>An impact is built from three keys: the hit's <b>element</b>, the <b>outcome</b> the log reports, and the target's <b>material</b>. Each adds layers:</p>
+  <div class="sec-head"><h2>7. Impacts: the effect on the enemy</h2></div>
+  <p>A one-shot effect at the hit, built from four keys: its <b>look</b> (from data: the element's burst by default, or a slash, a pillar from above, an eruption from the ground, an implosion; looks are content, made at full quality later, point 268), the hit's <b>element</b>, the <b>outcome</b> the log reports, and the target's <b>material</b>. Each key adds layers.</p>
   <div class="scroll"><table><thead><tr><th>Element</th><th>Burst</th><th>Linger</th></tr></thead><tbody>
     <tr><td>Physical</td><td>white sparks and a shock ring</td><td>the material's debris</td></tr>
-    <tr><td>Fire</td><td>a flare and embers</td><td>a scorch on the ground, a heat haze</td></tr>
-    <tr><td>Frost</td><td>ice shards and a cold puff</td><td>a frost patch, rime on the target for a moment</td></tr>
+    <tr><td>Fire</td><td>a flare and embers</td><td>a scorch, a heat haze</td></tr>
+    <tr><td>Frost</td><td>ice shards and a cold puff</td><td>a frost patch, rime on the target a moment</td></tr>
     <tr><td>Storm</td><td>deep-blue arcs crawling over the target</td><td>a crackle that fades</td></tr>
-    <tr><td>Dark</td><td>a burst of hex smoke drawn inward</td><td>a dark wisp rising</td></tr>
+    <tr><td>Dark</td><td>hex smoke drawn inward</td><td>a dark wisp rising</td></tr>
     <tr><td>Spirit</td><td>a gold flash and motes</td><td>motes settling</td></tr>
   </tbody></table></div>
   <div class="scroll"><table><thead><tr><th>Outcome</th><th>Changes</th><th>Camera tier</th></tr></thead><tbody>
-    <tr><td>normal</td><td>the element's burst at size 1</td><td>small</td></tr>
-    <tr><td>crit</td><td>burst ×1.6, a white flash frame, a bigger number</td><td>medium</td></tr>
-    <tr><td>weak</td><td>burst ×1.8 with a second ring, the WEAK tag (point 191)</td><td>medium; big if it kills</td></tr>
-    <tr><td>resist</td><td>burst ×0.5, greyed, a fizzle; the RESISTS tag</td><td>small</td></tr>
-    <tr><td>immune</td><td>no burst; the hit glances off with a dull ping</td><td>small</td></tr>
-    <tr><td>blocked, warded</td><td>the shield bubble flashes and cracks; the burst stops at its surface</td><td>small</td></tr>
+    <tr><td>normal</td><td>the burst at size 1</td><td>small</td></tr>
+    <tr><td>crit</td><td>×1.6, a white flash frame, a bigger number</td><td>medium</td></tr>
+    <tr><td>weak</td><td>×1.8 with a second ring, the WEAK tag (point 191)</td><td>medium; big if it kills</td></tr>
+    <tr><td>resist</td><td>×0.5, greyed, a fizzle; RESISTS</td><td>small</td></tr>
+    <tr><td>immune</td><td>no burst; a dull ping</td><td>small</td></tr>
+    <tr><td>blocked, warded</td><td>the shield bubble flashes and cracks</td><td>small</td></tr>
     <tr><td>ethereal</td><td>a ripple; the burst passes through at half size</td><td>small</td></tr>
-    <tr><td>skin</td><td>a metal, violet or gold clang flash at the surface</td><td>small</td></tr>
-    <tr><td>skin breaks</td><td>the skin shatters in shards of its colour</td><td>medium</td></tr>
-    <tr><td>kill</td><td>the outcome's burst, then the death cue: a burst by material, then the corpse with a pool or scorch</td><td>big for a boss or the last foe</td></tr>
+    <tr><td>skin, skin breaks</td><td>a metal, violet or gold clang; the skin shatters in shards of its colour</td><td>small; medium</td></tr>
+    <tr><td>kill</td><td>the outcome's burst, then the death cue by material and the corpse with a pool or scorch</td><td>big for a boss or the last foe</td></tr>
   </tbody></table></div>
   <div class="scroll"><table><thead><tr><th>Material</th><th>Debris</th><th>Who</th></tr></thead><tbody>
     <tr><td>flesh</td><td>blood drops (small, never a spray)</td><td>mercs, the people types, Beasts, Demons, Dragons, Mermen, Vampires (dark blood)</td></tr>
@@ -309,118 +314,107 @@ a { color: var(--info); }
     <tr><td>shell</td><td>chitin shards and ichor</td><td>Insects</td></tr>
     <tr><td>plant</td><td>leaves and sap</td><td>Plants</td></tr>
     <tr><td>slime</td><td>a splat of the body's colour</td><td>Slimes, Eldritch</td></tr>
-    <tr><td>spirit</td><td>wisps tearing off</td><td>Ghosts, Spirits</td></tr>
+    <tr><td>spirit</td><td>pale wisps tearing off, no blood</td><td>Ghosts, Spirits</td></tr>
   </tbody></table></div>
-  <p><b>Area hits land as one.</b> A move that hits several targets at once (Area Attack, an area stream, a wave, a cloud, Area Stun, a bomb) plays one big burst centred on the group and sized to span it, not a burst on each. Each target gets only its own flash, hurt frame and number, staggered as the wave passes. A Cleave or Double Attack hits each target separately, so each gets its own impact.</p>
-  <p><b>What the hit applies.</b> When a hit also starts a state, the impact adds that state's arrival, and its attachment begins in the linger:</p>
-  <div class="scroll"><table><thead><tr><th>Applies</th><th>On arrival</th><th>Then (attachment)</th></tr></thead><tbody>
-    <tr><td>damage over time</td><td>A spurt of the DoT's look: blood for Physical, catching flames for Fire, creeping rime for Frost, a crackle for Storm, hex smoke for Dark, gold motes for Spirit. Poisonous and every other DoT source use the same six.</td><td>the DoT emitter at the chest; a small pop on each tick</td></tr>
-    <tr><td>stun</td><td>A white ring knocking outward, the attack bar jolting back</td><td>sparks circling the head</td></tr>
-    <tr><td>weaken</td><td>A grey wash rolling down the figure</td><td>the tint and the kneel (foes)</td></tr>
-    <tr><td>mark</td><td>A brand stamped above the head</td><td>the brand glowing</td></tr>
-    <tr><td>drain</td><td>Red motes torn out toward the drainer</td><td>—</td></tr>
-    <tr><td>skin breaks</td><td>The shatter (outcome table)</td><td>cracks, the skin's sheen gone</td></tr>
+  <p><b>What the hit applies.</b> When a hit starts a state, the impact adds the state's arrival, and its attachment begins in the linger (part 8):</p>
+  <div class="scroll"><table><thead><tr><th>Applies</th><th>On arrival (impact)</th><th>Then (attachment)</th></tr></thead><tbody>
+    <tr><td>damage over time</td><td>a spurt of its look: blood for Physical, catching flames, creeping rime, a crackle, hex smoke, gold motes</td><td>the DoT emitter at the chest, a small pop each tick</td></tr>
+    <tr><td>stun</td><td>a white ring knocking outward, the bar jolting back</td><td>sparks circling the head</td></tr>
+    <tr><td>weaken</td><td>a grey wash rolling down the figure</td><td>the tint, and the kneel for foes</td></tr>
+    <tr><td>mark</td><td>a brand stamped above the head</td><td>the brand glowing</td></tr>
+    <tr><td>drain</td><td>red motes torn toward the drainer</td><td>—</td></tr>
   </tbody></table></div>
-  <p class="note">Material is one column on the enemy type's row (mercs are flesh). The death cue and the work impacts use the same debris table. Damage-over-time ticks use the element's burst at a quarter size.</p>
 </section>
 
 <section id="attach">
-  <div class="sec-head"><h2>9. Attachments: what stays on a unit <span class="tag">proposed</span></h2></div>
-  <p>Persistent effects (G1 identity, G2 states, G5's sprite sources) are attachments. Each is fixed to a named anchor and re-placed every frame from that frame's points, so they follow the unit through every pose. A frame without the anchor (the item hidden behind the body) fades the attachment out for that frame.</p>
+  <div class="sec-head"><h2>8. Attachments: what stays on a unit</h2></div>
+  <p>Persistent effects: what a unit is (its element, rank, mods, gear), the states on it, and what its sprite shows. Each is fixed to a named anchor and placed again on every frame from that frame's points, so it follows the unit through every pose. A frame without the anchor fades it out for that frame.</p>
   <div class="scroll"><table><thead><tr><th>Attachment</th><th>Anchor</th><th>Drawn as</th></tr></thead><tbody>
-    <tr><td>item glow</td><td>the item's glowing part, read as circles (points 257-259): the blade, the axe head, the spearhead or the trident's prongs, never the handle</td><td>Drawn by the central particle system (<code>Particles.itemGlow</code>, on the <a href="https://claude.ai/artifact/LihtHssQDyXZNB1XMSwJkL">Particle System</a> page): the sprite's own pixels inside the circles, either as an aura around the part only or as the part itself lit with a shimmer running along it (the designer picks the look); the element's particles rise from inside the circles. Its strength (faint, normal, bright) scales it like any particle source.</td></tr>
-    <tr><td>aura</td><td>the outline</td><td>A glow outside the mask's edge, pulsing by its recipe (a buff pulses upward, a boss breathes, Enraged grows).</td></tr>
+    <tr><td>item glow</td><td>the item's glow circles (part 2)</td><td><b>The aura</b> (picked, point 263), drawn by <code>Particles.itemGlow</code>. The sprite's own pixels inside the soft-edged circles are thickened, blurred and cut out of themselves, so the light falls around the part and never brightens it. A blade painted in flames keeps its paint; a sword across the body shows its light over the body. The element's particles rise from anywhere in the circles (<code>pointInCircles</code>), with no halo of their own. The strength (faint, normal, bright) scales it.</td></tr>
+    <tr><td>aura</td><td>the outline</td><td>A glow outside the figure's edge, pulsing by its recipe (a buff pulses upward, a boss breathes, Enraged grows).</td></tr>
+    <tr><td>state emitter</td><td>chest, head, neck, hand, belt</td><td>A DoT's drips or flames at the chest, a stun's sparks circling the head, a ward glowing at the neck.</td></tr>
     <tr><td>ground mark</td><td>the ground point</td><td>A ring or mark on the walking line under the unit.</td></tr>
-    <tr><td>body emitter</td><td>head, mouth, neck, chest, hand, belt, ground</td><td>Particles from the TYPES list and the effect types: drips from the chest, sparks circling the head, a ward glowing at the neck.</td></tr>
-    <tr><td>tint</td><td>the whole figure</td><td>A colour matrix on the sprite: desaturate (Weak), see-through (Ethereal), a sheen (skins), a red cast (Enraged).</td></tr>
+    <tr><td>tint</td><td>the whole figure</td><td>Desaturated (Weak), see-through (Ethereal), a sheen (skins), a red cast (Enraged).</td></tr>
+    <tr><td>own sources</td><td>the read's sources</td><td>What the sprite itself shows burning, glowing or dripping, by the particle types with their strength; a source's light hugs its shape (point 270).</td></tr>
   </tbody></table></div>
   <ul class="rules">
-    <li><b>Moving between frames</b> (point 256). Particles an attachment gives off live in the world: once emitted they drift and fade where they were and do not follow the sprite. On every frame change that is not a strike (idle A and B, idle to wind-up, attack back to idle, walking and work steps), the emitter does not jump: it eases from the old frame's point to the new one in about 80 ms, giving off particles on the way, so a burning blade leaves a faint smear of fire and a wisp where it just was. A glow on the item itself follows the new frame at once. Only the strike and the work down-stroke get a ribbon.</li>
-    <li><b>Every view.</b> G1 attachments (an element glow, a coating, a charm) show wherever the sprite is drawn: the fight, town, the merc's page, the splash. Fight-only states (G2) show only in the fight.</li>
-    <li><b>Limits and priority</b> as decided on the goals page: 1 item glow, 1 aura, 1 ground mark, 2 timed state emitters, 1 tint; the sprite's own sources always play; the rest become pills.</li>
+    <li><b>Moving between frames</b> (point 256). Particles an attachment gives off stay where they were emitted and drift and fade there. On a frame change that is not a strike, an emitter does not jump: it eases to the new frame's point in about 80 ms, leaving a faint smear. A glow on the item follows the new frame at once.</li>
+    <li><b>Every view.</b> What a unit is (an element glow, a coating, a charm) shows wherever the sprite is drawn: the fight, town, the merc's page, the splash. Fight states show in the fight only.</li>
+    <li><b>Limits and priority</b> (the goals page): 1 item glow, 1 aura, 1 ground mark, 2 state emitters, 1 tint; the sprite's own sources always play; the rest become pills.</li>
   </ul>
 </section>
 
-<section id="shadows">
-  <div class="sec-head"><h2>9b. Shadows <span class="tag">proposed</span></h2></div>
-  <p>No sprite has a shadow today. Every unit, companion and curio gets one, drawn by code under it (point 253):</p>
+<section id="ambient">
+  <div class="sec-head"><h2>9. Ambient: shadows, work and everyday poses</h2></div>
   <ul class="rules">
-    <li><b>The contact shadow</b>, always on: a soft dark ellipse at the ground point, as wide as the figure's lowest band, darkest at its centre. A flying unit's shadow is smaller and fainter the higher it hovers, so its height reads.</li>
-    <li><b>The cast shadow</b>, outdoors by day: the sprite's own silhouette flipped down onto the ground in front of it, toward the viewer, since the sun is behind the scene (point 267); short at noon, longer toward dusk, leaning a little with the sun's side. It fades out indoors, under shelter and at night, and in fog or a storm.</li>
-    <li><b>Firelight.</b> At night the strongest nearby light source from the room's read (a torch, a brazier) throws a faint cast shadow away from it.</li>
-    <li><b>With the moves.</b> Shadows follow the frame (a lunge's shadow lunges), and a bright impact or a cast flare darkens the shadows around it for a moment.</li>
+    <li><b>The contact shadow</b>, always: a soft ellipse at the ground point, as wide as the figure's lowest band. A flyer's is smaller and fainter the higher it hovers.</li>
+    <li><b>The cast shadow</b>, outdoors by day (point 267): the sun is behind the scene, so the silhouette is flipped down onto the ground in front, toward the viewer. It is short at noon, longer toward dusk, and leans a little with the sun's side. It fades indoors, under shelter, at night and in fog. At night the strongest nearby light from the room's read throws a faint shadow away from it <span class="tag pro">proposed</span>.</li>
+    <li><b>Work</b> loops its two frames. On each down-stroke, the faint neutral band plays (part 5), then an impact at the tool's end in the building's material: wood chips, rock chips, anvil sparks, steam, sawdust, and for paperwork a few fluttering sheets, ink flecks and paper dust (point 267). The material is one column of the work table.</li>
+    <li><b>Walking</b> puts a small puff at the ground point on each step (none for a flyer): dust, a splash in rain, snow in the cold.</li>
+    <li><b>Rest and leisure</b> play the frame's own sources (sleep marks, a pipe's smoke).</li>
+    <li><b>The week report</b> plays one-off bursts: a made good pops from the work, a level-up sparkles upward, a heal rises, an injury pops.</li>
+    <li><b>Every pose, everywhere it plays</b> (point 255). A pose's effects belong to the pose, not to a screen: the work frames play their trail and impact in the base's regular play as much as at a curio's skill check.</li>
   </ul>
 </section>
 
-<section id="recipes">
-  <div class="sec-head"><h2>10. Recipes: everything as data <span class="tag">proposed</span></h2></div>
-  <p>The director reads five tables. A recipe is a list of layers from the fixed vocabulary (glow, aura, ring, emitter, tint, pose, ribbon, projectile, burst, wave, cloud, thread, decal, pill, camera), each taking a colour, a size and an anchor. Content adds rows only:</p>
-  <div class="scroll"><table><thead><tr><th>Table</th><th>Key</th><th>Gives</th><th>Rows</th></tr></thead><tbody>
-    <tr><td>moves</td><td>delivery × element × weight</td><td>telegraph, release, trail, projectile kind, sound cues</td><td>9 deliveries × 6 elements, mostly shared (stream replaces breath)</td></tr>
-    <tr><td>projectiles</td><td>kind × element</td><td>path, speed, body, trail</td><td>8 kinds</td></tr>
-    <tr><td>impacts</td><td>element × outcome × material</td><td>burst, linger, debris, tier</td><td>6 + 10 + 7, combined as layers</td></tr>
-    <tr><td>facts</td><td>a setup, timeline or week fact</td><td>attachment or beat layer, priority</td><td>one per mod, state, item, rank</td></tr>
-    <tr><td>work</td><td>building</td><td>material, trail on or off</td><td>one per building</td></tr>
+<section id="data">
+  <div class="sec-head"><h2>10. Data and interfaces</h2></div>
+  <p>The director reads six tables; content adds rows only. Every row can name a sound cue, so the same tables drive sound: a whoosh on the release, a launch twang or blast, the impact by element and material, a crit sting, a stream's roar, a state's arrival. Each play varies volume and pitch slightly.</p>
+  <div class="scroll"><table><thead><tr><th>Table</th><th>Key</th><th>Gives</th></tr></thead><tbody>
+    <tr><td>actions</td><td>ability × item shape</td><td>the animation (pose pair, lunge, trail on or off), the projectile kind, the impact look, the weight</td></tr>
+    <tr><td>projectiles</td><td>kind × element</td><td>path, speed, body, trail, area form</td></tr>
+    <tr><td>impacts</td><td>look × element; outcome; material</td><td>burst, linger, debris, camera tier; layered</td></tr>
+    <tr><td>facts</td><td>a mod, state, item or rank</td><td>an attachment (kind, anchor, colour, strength), its priority</td></tr>
+    <tr><td>work</td><td>building</td><td>material, trail on or off</td></tr>
+    <tr><td>tones</td><td>element</td><td>the three tones (outer, middle, core) every component draws with</td></tr>
   </tbody></table></div>
-  <pre>// facts table rows (examples)
-{ fact: "element:Fire",       attach: { kind: "glow", anchor: "item.main.head", color: "Fire" }, prio: 3 }
-{ fact: "rank:boss",          attach: { kind: "aura", recipe: "boss", color: "unit.element|gold" }, prio: 1 }
+  <pre>// actions (examples)
+{ ability: "Attack",      shape: "blade", pose: "swing", lunge: true, trail: "band", projectile: "none",   impact: "burst" }
+{ ability: "Fireball",    shape: "focus", pose: "cast",  lunge: false, trail: null,  projectile: "orb",    impact: "burst" }
+{ ability: "Holy Smite",  shape: "focus", pose: "cast",  lunge: false, trail: null,  projectile: "none",   impact: "pillar" }
+// facts → attachments
+{ fact: "element:Fire",       attach: { kind: "glow", anchor: "item.main.glow", color: "Fire", strength: 2 }, prio: 3 }
+{ fact: "rank:boss",          attach: { kind: "aura", recipe: "boss" }, prio: 1 }
 { fact: "state:dot",          attach: { kind: "emitter", anchor: "chest", type: "dot.{element}" }, prio: 5 }
-{ fact: "item:Venom coating", attach: { kind: "glow", anchor: "item.main", color: "#8fd14f" }, prio: 4 }
-// impacts: layers add up
-{ element: "Fire", burst: [{ kind: "burst", type: "flare" }, { kind: "emitter", type: "embers", life: 0.8 }], linger: [{ kind: "decal", type: "scorch" }] }
-{ outcome: "weak", scale: 1.8, add: [{ kind: "ring" }, { kind: "pill", text: "WEAK" }], tier: "medium" }</pre>
-</section>
 
-<section id="work">
-  <div class="sec-head"><h2>11. Work and everyday poses <span class="tag">proposed</span></h2></div>
-  <ul class="rules">
-    <li><b>Work</b> loops its two frames (work, work-b) as now. On each change to the down-stroke frame the director plays a small beat with no telegraph or hold: the faint trail if the tip moves enough (part 6), then an impact at the item's head or tip with the material of the building's work: wood chips where wood is cut, rock chips where ore is mined, anvil sparks at the Forge, sawdust in a workshop, steam where food is cooked, sparkles over alchemy. The material comes from the work table, one row per building.</li>
-    <li><b>Walking</b> puts a small puff at the ground point on each frame change (none for a flying unit): dust on dry ground, a splash in rain, snow in a cold weather.</li>
-    <li><b>Rest and leisure</b> use the frame's own sources (sleep marks, a pipe's smoke) from the read.</li>
-    <li><b>The week report</b>'s scenes play a one-off burst: a made good pops from the work, a level-up sparkles upward, a heal rises green, an injury pops.</li>
-  </ul>
-</section>
-
-<section id="api">
-  <div class="sec-head"><h2>12. Interfaces <span class="tag">proposed</span></h2></div>
-  <p>The particle system's current interface stays. The new parts sit beside it in the same file family:</p>
-  <pre>// import (a tool, run when a sheet is cut)
-node tools/fx-read.mjs &lt;sheet.png&gt; --layout foe3|merc3      → &lt;sheet&gt;.fx.json (points, items, sources, arcs, checks)
-
+// import (when a sheet is cut)
+python3 tools/fx-read.py &lt;out&gt; '&lt;set&gt;=&lt;frames&gt;/&lt;prefix&gt;:&lt;layout&gt;|&lt;hint&gt;'   → &lt;set&gt;.fx.json
+python3 tools/fx-read.py --resnap &lt;out&gt; &lt;specs&gt;                       re-run the code checks, no AI call
 // runtime
-const fx = Fx.unit(sheetFx, { facing, scale })    // one per unit on screen
-fx.setFrame(role)                                  // every frame change; re-anchors attachments
-fx.setFacts(facts)                                 // setup, timeline or week facts → attachments (limits, priority)
-const beat = Fx.director.beat(event, actors)       // a log event → { phases: [{ name, ms }], layers }
-fx.step(dt); fx.draw(ctx, box, { dark })           // as Particles.emitters
-
-// the stage keeps its own clock: it holds frames for the beat's phases and applies the hit at "contact"</pre>
+const fx = Fx.unit(sheetFx, { facing, scale });   fx.setFrame(role);   fx.setFacts(facts);
+const beat = Fx.director.beat(event, actors);      // { phases, layers }: the trail, projectile and impact of one action
+fx.step(dt); fx.draw(ctx, box, { dark });          // as Particles.emitters; the item glow is Particles.itemGlow</pre>
   <ul class="rules">
-    <li><b>Draw order</b> (point 241): the room, then the room's particles, then each unit's shadow and ground mark, the unit with its tint, its aura and item glow, its body emitters, then the beat's ribbons, projectiles and impacts, then numbers and pills, then the camera.</li>
-    <li><b>Quality</b> (FT-031): Low, Medium and High scale particle counts, ribbon segments, bloom and decals. They never change which facts show or the beat's timing.</li>
-    <li><b>Text parity.</b> Every beat already writes its log line; every attachment has its pill and tip. Nothing is told only by an effect.</li>
-  </ul>
-</section>
-
-<section id="rest">
-  <div class="sec-head"><h2>12b. The rest <span class="tag">proposed</span></h2></div>
-  <ul class="rules">
-    <li><b>Sound.</b> Every recipe layer can name a sound cue, so the same five tables drive sound: a swing whoosh on the release, a launch twang or blast, the impact by element and material (a fire whump, a metal clang, a wet hit), a crit or weak sting, a stream's roar for its length, a status's arrival. The cues come from the free packs (point 192). Volume and pitch vary a little on each play so repeated hits don't sound identical.</li>
-    <li><b>Game speed and skipping.</b> At 2× and 4× the beat's phases shrink with the clock, but the telegraph never drops below 90 ms and the impact always plays, so a fast fight still reads. Skip jumps to the result and plays no effects.</li>
-    <li><b>Every pose, everywhere it plays.</b> A pose's effects belong to the pose, not to a screen: the work frames play their trail and impact in the base's regular play (a merc at their job in town, the week report) as much as anywhere else, and the idle, walk and rest frames carry their effects on every screen that shows them (point 255).</li>
-    <li><b>Skill checks at curios</b> reuse that: a merc's skill check at a curio plays its work frames as a work beat: the trail if its tool swings, the impact at the curio with the curio's material (a lock clicks, a crate splinters, a vein throws rock chips), then the curio's opened state with its own particles.</li>
+    <li><b>Draw order</b> (point 241): the room and its particles; each unit's shadow and ground mark; the unit with its tint and aura; the sprite; its item glow and emitters; then the beat's trails, projectiles and impacts; then numbers and pills; then the camera.</li>
+    <li><b>Quality</b> (FT-031): Low, Medium and High scale particle counts, trail detail, bloom and decals, never which facts show or the timing.</li>
+    <li><b>The real game</b> (points 236, 262, 267). The looks on the trial page are v5 stand-ins in plain canvas 2D. The real renderer keeps this system (the read, the rigid sweep, the band's shape, the beat's timing, the tables, the tones) and rebuilds the looks with standard techniques: a trail as a textured mesh along the band with a scrolling slash texture, bloom, a heat distortion for Fire, GPU particles, painted projectile and impact sprites. The looks are iterated with the designer the same way as the trial.</li>
   </ul>
 </section>
 
 <section id="trial">
-  <div class="sec-head"><h2>13. The trial <span class="tag">proposed</span></h2></div>
-  <p>The trial follows point 199: enemies first, a small set, and you judge a gallery. I never look at the images myself.</p>
+  <div class="sec-head"><h2>11. The trial (E-0399)</h2></div>
   <ul class="rules">
-    <li><b>Step 1, the read.</b> Run <code>fx-read</code> on about 8 existing foe sheets (E-0393's third layout, chosen to cover blade, haft, launcher, magic focus, natural and companion) and 4 merc sheets. The code checks report the hit rate. About $0.02.</li>
-    <li><b>Step 2, the stand-in renderer.</b> A page in the Particle System's style: each unit idling with its attachments; a fight beat of every delivery with its trail, projectile and impact for each outcome; a work loop. It is drawn with plain canvas 2D stand-ins.</li>
-    <li><b>Step 3, the painted-arc question.</b> Two or three sheets drawn twice, with a slight painted arc and with none, both with code effects on top, side by side. <b>Settled (point 261): no painted arc, and the code arc bigger.</b></li>
-    <li><b>Then</b>: the enemy sprite run (sprites per type, archetype and rank, a boss's splash first) uses the sprite-prompt lines, and every sheet is imported with <code>fx-read</code> as it is cut.</li>
+    <li><b>The read</b> runs on 31 sets: 13 foes, 12 mercs and 6 painted-arc sets. Held weapons read reliably; claws, vines and companions needed the archetype hint. Re-reads for the glow, base and checks cost about $0.5 in all.</li>
+    <li><b>The stand-in renderer</b> is on the <a href="https://claude.ai/artifact/7iJN9y8dsnLMtoyLLDE2gM">Unit Effects Trial</a> page. It plays every delivery, the three parts with their pickers, cleaves and area forms, the item glow, attachments, work, walking and shadows.</li>
+    <li><b>Settled on it</b> (points 257-270):
+      <ul>
+        <li>the glow as circles on the part only, in the aura look;</li>
+        <li>the rigid sweep band with a long afterimage;</li>
+        <li>no painted arc;</li>
+        <li>casts as beams, orbs, shards and streams;</li>
+        <li>an action as three parts, and cleaves for area swings;</li>
+        <li>source brightness;</li>
+        <li>shadows to the front.</li>
+      </ul>
+    </li>
+    <li><b>Still open:</b>
+      <ul>
+        <li>the enemy sprite run (type × archetype × rank, a boss's splash first), drawn with no painted effects and read as each sheet is cut;</li>
+        <li>bullets and thrown weapons drawn by kind;</li>
+        <li>the thread, self and curse deliveries;</li>
+        <li>firelight shadows.</li>
+      </ul>
+    </li>
   </ul>
 </section>
 </div>
