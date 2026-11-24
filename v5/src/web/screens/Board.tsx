@@ -5,7 +5,7 @@
 // (squad add / remove / up), ↑ (squad up), Auto-pick (fill), Skip, Send (ok); anything else stays in Rest. Odds, check
 // goers and costs are the engine's (estimateQuest, checkPreview, the ok choice's preview, awayCost); the GUI only shows them.
 
-import { useState, type ReactNode } from 'react';
+import { useRef, useState, type ReactNode, type Ref } from 'react';
 import type { Choice, Difficulty, Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import {
@@ -25,6 +25,8 @@ import type { ScreenProps } from './props';
 import { useTrayDrag } from '../tray/drag';
 import './board.css';
 import { SkillIcon } from '../SkillIcon';
+import { PosterWindow } from '../present/PosterWindow';
+import { Briefing, type BriefingHandle } from '../present/Briefing';
 
 type Send = ScreenProps['send'];
 const SKULLS: Record<string, number> = { easy: 1, medium: 2, hard: 3, nightmare: 4 };
@@ -118,7 +120,7 @@ function FoeArt({ q }: { q: Quest }) {
 }
 
 /** A contract poster: the difficulty band, the foe art with Weak / Resist and the mods, the title and hook, the path, the payout. */
-function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picked: boolean; c?: Choice; send: Send; wide?: boolean }) {
+function Poster({ s, q, picked, c, send, wide, brief }: { s: GameState; q: Quest; picked: boolean; c?: Choice; send: Send; wide?: boolean; brief?: Ref<BriefingHandle> }) {
   const sq = squadFor(s, q), est = estimateQuest(s, q, sq, undefined, packOf(s, q)), drops = questDrops(q);
   const el = eliteLine(q);
   const sims = est.sims?.of ? `from ${est.sims.of} test fights` : null, who = first(s, sq), gate = gateChance(s, q, sq);
@@ -127,15 +129,20 @@ function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picke
       <Skulls d={q.difficulty} level={q.level} />
       <span className="qb-size" {...tip([`Squad of ${q.size}`])}><span aria-hidden="true">👤</span><b>{q.size}</b></span>
     </span>
-    <span className="qb-art">
-      <FoeArt key={q.foeType} q={q} />
-      <span className="qb-fam" {...tip([q.foeType, q.difficulty === 'easy' ? null : `boss ${q.bossName}`].filter((x): x is string => !!x))}>{foeIcon(q.foeType)}</span>
-      <span className="qb-types">
-        <TypeChips q={q} />
-      </span>
-      {q.mods.length > 0 && <span className="qb-mods"><ModChips q={q} /></span>}
-      {q.targeted && <span className="qb-ribbon" data-testid="target-ribbon" {...tip(['War Room target', 'its loot leans to the kinds ticked at the War Room'])}>🎯</span>}
-    </span>
+    {/* D-1117: the window onto the place (a cached still); the picked poster's window is the live briefing stage */}
+    {(() => {
+      const chips = <>
+        <span className="qb-fam" {...tip([q.foeType, q.difficulty === 'easy' ? null : `boss ${q.bossName}`].filter((x): x is string => !!x))}>{foeIcon(q.foeType)}</span>
+        <span className="qb-types">
+          <TypeChips q={q} />
+        </span>
+        {q.mods.length > 0 && <span className="qb-mods"><ModChips q={q} /></span>}
+        {q.targeted && <span className="qb-ribbon" data-testid="target-ribbon" {...tip(['War Room target', 'its loot leans to the kinds ticked at the War Room'])}>🎯</span>}
+      </>;
+      return brief
+        ? <Briefing ref={brief} s={s} q={q} squad={s.quest.plan.squad}>{chips}</Briefing>
+        : <span className="qb-art"><PosterWindow q={q} fallback={<FoeArt key={q.foeType} q={q} />} />{chips}</span>;
+    })()}
     <span className="qb-text">
       <span className="qb-title">{q.title}</span>
       <span className="qb-hook" {...tip([q.hook])}>{q.hook}</span>
@@ -160,7 +167,7 @@ function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picke
       </span>
     </span>
   </>;
-  const cls = `qb-poster${picked ? ' sel' : ''}${wide ? ' wide' : ''}${q.targeted ? ' targeted' : ''}${q.difficulty === 'nightmare' ? ' nightmare' : ''}`;
+  const cls = `qb-poster${picked ? ' sel' : ''}${wide ? ' wide' : ''}${brief ? ' brief' : ''}${q.targeted ? ' targeted' : ''}${q.difficulty === 'nightmare' ? ' nightmare' : ''}`;
   return c && !picked
     ? <button type="button" className={cls} data-testid="poster" data-diff={q.difficulty} onClick={() => send(c)} aria-label={`${q.title}: ${c.label}`}>{body}</button>
     : <div className={cls} data-testid="poster" data-diff={q.difficulty} aria-current={picked || undefined}>{body}</div>;
@@ -286,7 +293,7 @@ function SquadSlot({ s, q, i, cs, send, goes }: { s: GameState; q: Quest; i: num
 }
 
 /** The squad panel under the picked poster: the slots front to back, the win Ring, the gold, the warnings, then the three verbs. */
-function SquadPanel({ s, q, cs, send }: { s: GameState; q: Quest; cs: Choice[]; send: Send }) {
+function SquadPanel({ s, q, cs, send, onSend }: { s: GameState; q: Quest; cs: Choice[]; send: Send; onSend?: (go: () => void) => void }) {
   const plan = s.quest.plan, ok = byId(cs, 'ok'), fill = byId(cs, 'fill'), skip = byId(cs, 'skip');
   const est = plan.squad.length ? estimateQuest(s, q, plan.squad, undefined, packOf(s, q)) : null;
   const pv = ok?.preview as { goldMult?: number; gold?: number; away?: ReturnType<typeof awayCost> } | undefined;
@@ -318,7 +325,8 @@ function SquadPanel({ s, q, cs, send }: { s: GameState; q: Quest; cs: Choice[]; 
       <span className="qb-verbs">
         {fill && <Act c={fill} send={send} kind="small" testid="squad-fill">Auto-pick</Act>}
         <Act c={skip} send={send} kind="small" testid="skip" tipLines={skip ? [skip.label] : undefined}>Skip</Act>
-        <Act c={ok} send={send} kind="go" testid="squad-send" why={`Pick ${q.size - plan.squad.length} more`}>Send ▸</Act>
+        {/* D-1117: Send plays the send-off on the briefing stage (the shout, the battle cry, the march out, SENT), then sends the listed choice */}
+        <Act c={ok} send={c => (onSend ? onSend(() => send(c)) : send(c))} kind="go" testid="squad-send" why={`Pick ${q.size - plan.squad.length} more`}>Send ▸</Act>
       </span>
     </section>
   );
@@ -329,6 +337,7 @@ function SquadPanel({ s, q, cs, send }: { s: GameState; q: Quest; cs: Choice[]; 
 export function Board({ s, cs, send }: ScreenProps) {
   const plan = s.quest.plan, sel = s.quest.board.find(q => q.id === plan.quest);
   const skip = byId(cs, 'skip'), wp = byId(cs, 'weekplan'), pick = (q: Quest) => findChoice(cs, 'selectQuest', x => x.quest === q.id);
+  const brief = useRef<BriefingHandle>(null);
   const t = s.quest.target, targetOn = targetingOpen(s) && t.kinds.length > 0, wv = worldView(s), locked = lockedPlaces(s);
   // what the screen shows itself (the tray holds the unit card); the rest of the list stays reachable in Rest
   const shown = new Set(['weekplan', 'skip', 'ok', 'fill']);
@@ -348,11 +357,11 @@ export function Board({ s, cs, send }: ScreenProps) {
       {sel ? (
         <>
           <div className="qb-top">
-            <Poster s={s} q={sel} picked wide send={send} />
+            <Poster key={sel.id} s={s} q={sel} picked wide send={send} brief={brief} />
             <span className="qb-tabs">{s.quest.board.filter(q => q.id !== sel.id).map(q => <QuestTab key={q.id} s={s} q={q} c={pick(q)} send={send} />)}
               {locked.map(l => <LockedCard key={l.difficulty} l={l} small />)}</span>
           </div>
-          <SquadPanel s={s} q={sel} cs={cs} send={send} />
+          <SquadPanel s={s} q={sel} cs={cs} send={send} onSend={go => (brief.current ? brief.current.sendOff(go) : go())} />
           <Rest cs={cs} send={send} handled={HANDLED} skip={[...shown]} />
         </>
       ) : (

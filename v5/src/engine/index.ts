@@ -73,7 +73,7 @@ export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, resea
 export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './base';
 export { dropWords, questTier, rewardText } from './quest';
 export { checkChance, checkPreview, gateChance, packOf, restClear, shownSquad, goldMult, nextSquadStep, questBudget, questWp, packWp, questGold, questValue, questDrops, lineGold, checkStakeText, hazardText, hazardOf, placeText, roomName, questLocation, weatherWord, bossShare, nodeWords, squadSize, worldSquad, cardSize, targetingOpen, worldView, hardOpen, nightmareOpen, lockedPlaces, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SUPER_LEAN_NODE, leanMult, MEDIUM_NODE, mediumOpen, weeklyDiffs, answers, type ItemAnswers, arsenalE, arsenalOpen, canCarry, canPack, carryClass, packText, eliteLine, itemCost, itemOptions, itemSlots, packCost, packLines, planUpkeep, unlockedItems, type ItemOption, type LockedPlace, type SquadStep } from './quest';
-export { attackType, estimateFight, estimateQuest, fightLine, healShare, questMaxHp, softens, fightMerc, fighterView, improvisedText, makeFoes, matchups, nextFight, oddsText, placeBonus, placeRule, power, quickQuest, restOfRun, ruleOf, partsOf, abilityCd, modFits, traitWants, answerOf, fightInput, modChips, modStar, modText, modValue, starValue, foeText, balancedMerc, effectiveness } from './fight';
+export { attackType, estimateFight, estimateQuest, fightLine, healShare, questMaxHp, softens, fightMerc, fighterView, improvisedText, makeFoes, matchups, nextFight, oddsText, placeBonus, placeRule, power, squadPower, targetPower, quickQuest, restOfRun, ruleOf, partsOf, abilityCd, modFits, traitWants, answerOf, fightInput, modChips, modStar, modText, modValue, starValue, foeText, balancedMerc, effectiveness } from './fight';
 export type { FighterView, Matchup, ModChip } from './fight';
 export { goodsView, hungerPreview, idleUnits, mainScreen, mercRing, needNotes, prepPending, prestigeBreakdown, reportPending, prestigeFormula, previewWeek, rationView, stockView, topBar, weekPlan } from './week';
 export type { GoodLine, GoodsGroupView, HungerLine, RationView, StockGroupView, PlanFix, PlanKind, PlanRow, PlanWarnKind, PlanWarning, WeekPlan, WeekPreview } from './week';
@@ -81,6 +81,7 @@ export type { GoodLine, GoodsGroupView, HungerLine, RationView, StockGroupView, 
 export { buildingWp, weekTiles, figText, raisesOf, raisesText, autoPaint, keysCheapFirst, lastGood, planTiles, recipeCost, recipesAt, tileGood, tileKey, tileKeys, tileLabel, tilePrice, tileRecipe, tileTotals, tileYield } from './base';
 export { innResult, XP_WHY, QUEST_XP_RULE, skillXpGroups, skillXpText, skillXpView } from './week/views';
 export type { SkillXpGroup, SkillXpView } from './week/views';
+export { homecoming, homeCardText, recapText, type HomeBadge, type HomeBadgeKind, type HomeCard } from './week/homecoming'; // D-1117
 export { assignAdd, assignEffect, buildingKey, tileView, workNote, workText, costView, levelGate, levelNote, levelGain, levelSummary, moraleBreakdown, moraleParts, moraleSources, needScore, pitXp, prestigeBar, ladderView, LADDER_AHEAD, MANPOWER_AHEAD, previewMorale, unmetMercs, workDoes, goodsBreakdown, goodsCardText, flowFig } from './week/views';
 export type { AssignEffect, TileCell, TileGood, TilePick, TileView, BuildingKey, BuildingKind, CostItem, LevelGate, LevelSummary, LevelUpPreview, MoraleBreakdown, MoraleBreakdownRow, MoraleParts, MoraleRow, MoraleSources, NeedScore, PrestigeBar, PrestigeRung, LadderRow, LadderView, GoodsBreakdown, GoodsCard } from './week/views';
 // research-screen.md (week/research.ts): the Research screen's view models (building trees, the map, Ready now, the needs bar, buy previews, upkeep)
@@ -100,7 +101,7 @@ export { BROKER, BROKER_HARD, BROKER_MEDIUM, BROKER_NIGHTMARE, BROKER_TARGET, br
 export { EVENTS, KEY_EVENTS, bannerLines, drainMult, eventBanner, merchantStall, needFree, outputMult } from './events';
 export type { EventBanner, EventChip, EventDef } from './events';
 export { aiRequests, auditAi, checkReply, modLabel, planRunRequest, starText } from './text';
-export { mercCardLine, greetingOf, rewardComment, reportComment, reportTalk, type ReportTalk } from './quest/dialogue';
+export { mercCardLine, greetingOf, rewardComment, sendOffLine, reportComment, reportTalk, type ReportTalk } from './quest/dialogue';
 export { weekNotes } from './week/notes';
 // D-0628 (week/summary.ts): the End week confirmation's content, both UIs
 export { PLAN_LANES, endWeekSummary } from './week/summary';
