@@ -140,6 +140,32 @@ def snap_dot(x, y, r, inside, H):
     return float(x0 + xx), float(y0 + yy), max(r, min(1.6 * m, 0.035 * H))
 
 
+def full_part(it, inside, H, hands=()):
+    """The glowing part made whole from the item's own points (E-0399: the read's dots stopped partway down a sword, so its glow ended
+    above the crossguard, "clipping"): a blade or spearhead gets a row of dots from its base to its tip, each snapped to the centre line
+    and sized to the width; an axe's or hammer's head a circle spanning it from its base to its far end. The read's circles stay
+    beside them (a trident's prongs); a read dot already covered by the row is dropped."""
+    sh, b = it['shape'], it.get('base'); e = it.get('tip') or it.get('head')
+    if not b or not e or sh not in ('blade', 'point', 'haft') or float(np.hypot(e[0] - b[0], e[1] - b[1])) < 2: return it.get('glow', [])
+    L = float(np.hypot(e[0] - b[0], e[1] - b[1]))
+    if sh == 'haft':
+        c0 = [(b[0] + e[0]) / 2, (b[1] + e[1]) / 2]; r0 = min(L * 0.62, 0.16 * H)
+        g = it.get('grip')
+        if g: r0 = min(r0, 0.8 * float(np.hypot(c0[0] - g[0], c0[1] - g[1])))  # never reaching the hand on the handle
+        made = [[c0[0], c0[1], r0]]
+    else:
+        step = max(3.0, 0.02 * H); n = max(3, int(np.ceil(L / step)) + 1)
+        made = [list(snap_dot(b[0] + (e[0] - b[0]) * t, b[1] + (e[1] - b[1]) * t, 0.012 * H, inside, H)) for t in np.linspace(0.03, 0.97, n)]
+    keep = [c for c in it.get('glow', []) if not any(np.hypot(c[0] - m[0], c[1] - m[1]) < m[2] for m in made)]
+    # no circle (with its soft edge, 1.25 r) reaches a hand: the hand on the handle never lights (the orc's fist under its axe head)
+    out = []
+    for c in made + keep:
+        r = c[2]
+        for hp in hands: r = min(r, 0.75 * float(np.hypot(c[0] - hp[0], c[1] - hp[1])) / 1.25)
+        if r >= 0.006 * H: out.append([c[0], c[1], r])
+    return [[round(float(v), 1) for v in c] for c in out]
+
+
 def resnap(outdir, spec):
     """Re-run the dot snap on a set's saved read (no new AI call)."""
     name, layout, groups, hint = frame_paths(spec)
@@ -150,7 +176,8 @@ def resnap(outdir, spec):
             if not f: continue
             a = np.asarray(Image.open(path).convert('RGBA').getchannel('A')) > 40; inside = ndimage.distance_transform_edt(a); H = a.shape[0]
             for it in f['items']:
-                if it['shape'] in ('blade', 'point', 'flexible') and it.get('glow'):
+                it['glow'] = full_part(it, inside, H, [f['points'][k] for k in ('handF', 'handB') if k in f['points']])
+                if it['shape'] in ('flexible',) and it.get('glow'):
                     gp = it.get('grip')
                     new = []
                     for x, y, r in it['glow']:
@@ -257,6 +284,8 @@ def check(role, path, cell):
     srcs = [s for s in (cell.get('sources') or []) if s.get('type') in TYPES and float(s.get('w', 1)) * float(s.get('h', 1)) <= 0.12
             and re.fullmatch(r'#[0-9a-fA-F]{6}', str(s.get('color', '')))]
     for s in srcs: s['strength'] = int(s['strength']) if str(s.get('strength')) in ('1', '2', '3') else 2  # point 259
+    inside_all = ndimage.distance_transform_edt(a)
+    for q in items: q['glow'] = full_part(q, inside_all, H, [pts[k] for k in ('handF', 'handB') if k in pts])
     return {'role': role, 'size': [W, H], 'box': box, 'low': box[3], 'front': box[2], 'points': pts, 'items': items, 'sources': srcs}, flags
 
 
