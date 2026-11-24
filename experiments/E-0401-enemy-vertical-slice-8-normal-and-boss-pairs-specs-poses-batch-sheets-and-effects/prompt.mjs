@@ -59,5 +59,7 @@ export function sheetPrompt(sp, { splash = false } = {}) {
   if (blob(sp)) t = t.replaceAll('head to feet', 'head to base').replace('scuffed fur or scales', 'a splash of jelly')
     .replace('big hands and feet', 'big hands').replace('neatly tailored, every hem and cloth edge a clean, smooth, unbroken line', 'whole, every edge clean and unbroken');
   if (!sp.people) t = t.replace('compact, chunky proportions: a big head, a bold body, big claws, paws or limbs, the same shape and build as described;', sp.spriteShape ?? 'compact, chunky proportions: a bold body, the same shape and build as described;');
-  return [t, ...CLEAN, ...(splash === 'solo' || sp.enemyFace ? [ENEMY_FACE] : [])].join('\n');
+  // Point 278: a monster's face is its look's (terrifying, majestic, cold), not the people's hostile glare.
+  const face = sp.people ? ENEMY_FACE : 'Every face is turned on the heroes to the right with the creature\'s own menace, as its look says; where a box names no expression, it stays fierce and never friendly.';
+  return [t, ...CLEAN, ...(splash === 'solo' || sp.enemyFace ? [face] : [])].join('\n');
 }

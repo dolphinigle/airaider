@@ -474,5 +474,395 @@
    "total_tokens": 4879
   },
   "cost": 0.04249
+ },
+ {
+  "at": "2026-11-24T13:33:45.598Z",
+  "run": "sample",
+  "tag": "diag-B-sl-bud",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2756,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1412
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3134
+  },
+  "cost": 0.02915
+ },
+ {
+  "at": "2026-11-24T13:33:47.394Z",
+  "run": "sample",
+  "tag": "diag-B-gs-warchief",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 4690,
+   "input_tokens_details": {
+    "image_tokens": 2880,
+    "text_tokens": 1810
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 5068
+  },
+  "cost": 0.04343
+ },
+ {
+  "at": "2026-11-24T13:33:48.297Z",
+  "run": "sample",
+  "tag": "diag-B-iq-grandinquisitor",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 4632,
+   "input_tokens_details": {
+    "image_tokens": 2880,
+    "text_tokens": 1752
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 5010
+  },
+  "cost": 0.04314
+ },
+ {
+  "at": "2026-11-24T13:34:22.122Z",
+  "run": "sample",
+  "tag": "diag-A-sl-bud",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2731,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1387
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3109
+  },
+  "cost": 0.02903
+ },
+ {
+  "at": "2026-11-24T13:34:23.060Z",
+  "run": "sample",
+  "tag": "diag-A-gs-warchief",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 4665,
+   "input_tokens_details": {
+    "image_tokens": 2880,
+    "text_tokens": 1785
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 5043
+  },
+  "cost": 0.04331
+ },
+ {
+  "at": "2026-11-24T13:34:23.575Z",
+  "run": "sample",
+  "tag": "diag-A-iq-grandinquisitor",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 4607,
+   "input_tokens_details": {
+    "image_tokens": 2880,
+    "text_tokens": 1727
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4985
+  },
+  "cost": 0.04301
+ },
+ {
+  "at": "2026-11-24T13:35:16.281Z",
+  "run": "sample",
+  "tag": "diag-C-gs-warchief",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 4706,
+   "input_tokens_details": {
+    "image_tokens": 2880,
+    "text_tokens": 1826
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 5084
+  },
+  "cost": 0.04351
+ },
+ {
+  "at": "2026-11-24T13:35:17.554Z",
+  "run": "sample",
+  "tag": "diag-C-iq-grandinquisitor",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 4648,
+   "input_tokens_details": {
+    "image_tokens": 2880,
+    "text_tokens": 1768
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 5026
+  },
+  "cost": 0.04322
+ },
+ {
+  "at": "2026-11-24T13:36:15.615Z",
+  "run": "sample",
+  "tag": "diag-E-gs-warchief",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 3874,
+   "input_tokens_details": {
+    "image_tokens": 2048,
+    "text_tokens": 1826
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4252
+  },
+  "cost": 0.03685
+ },
+ {
+  "at": "2026-11-24T13:36:17.021Z",
+  "run": "sample",
+  "tag": "diag-D-gs-warchief",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 3110,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1766
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3488
+  },
+  "cost": 0.03092
+ },
+ {
+  "at": "2026-11-24T13:36:17.221Z",
+  "run": "sample",
+  "tag": "diag-E-iq-grandinquisitor",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 3816,
+   "input_tokens_details": {
+    "image_tokens": 2048,
+    "text_tokens": 1768
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4194
+  },
+  "cost": 0.03656
+ },
+ {
+  "at": "2026-11-24T13:36:17.908Z",
+  "run": "sample",
+  "tag": "diag-D-iq-grandinquisitor",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 3052,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1708
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3430
+  },
+  "cost": 0.03063
+ },
+ {
+  "at": "2026-11-24T13:36:58.355Z",
+  "run": "s1",
+  "tag": "gs-warchief-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05848373bc8190991c5e3b82ccbc8c",
+  "usage": {
+   "input_tokens": 4114,
+   "input_tokens_details": {
+    "image_tokens": 2368,
+    "text_tokens": 1746
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4492
+  },
+  "syncPrice": 0.03901,
+  "cost": 0.01951
+ },
+ {
+  "at": "2026-11-24T13:36:58.362Z",
+  "run": "s1",
+  "tag": "gs-rockthrower-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05848373bc8190991c5e3b82ccbc8c",
+  "usage": {
+   "input_tokens": 4146,
+   "input_tokens_details": {
+    "image_tokens": 2368,
+    "text_tokens": 1778
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4524
+  },
+  "syncPrice": 0.03917,
+  "cost": 0.01959
+ },
+ {
+  "at": "2026-11-24T13:36:58.368Z",
+  "run": "s1",
+  "tag": "gs-bombking-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05848373bc8190991c5e3b82ccbc8c",
+  "usage": {
+   "input_tokens": 4109,
+   "input_tokens_details": {
+    "image_tokens": 2368,
+    "text_tokens": 1741
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4487
+  },
+  "syncPrice": 0.03899,
+  "cost": 0.01949
+ },
+ {
+  "at": "2026-11-24T13:36:58.374Z",
+  "run": "s1",
+  "tag": "iq-wallofsaints-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05848373bc8190991c5e3b82ccbc8c",
+  "usage": {
+   "input_tokens": 4083,
+   "input_tokens_details": {
+    "image_tokens": 2368,
+    "text_tokens": 1715
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4461
+  },
+  "syncPrice": 0.03886,
+  "cost": 0.01943
+ },
+ {
+  "at": "2026-11-24T13:36:58.381Z",
+  "run": "s1",
+  "tag": "iq-pyreknight-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05848373bc8190991c5e3b82ccbc8c",
+  "usage": {
+   "input_tokens": 4045,
+   "input_tokens_details": {
+    "image_tokens": 2368,
+    "text_tokens": 1677
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4423
+  },
+  "syncPrice": 0.03867,
+  "cost": 0.01933
+ },
+ {
+  "at": "2026-11-24T13:37:01.130Z",
+  "run": "demo",
+  "tag": "sl-longspitter-a",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 616,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 616
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 959
+  },
+  "cost": 0.01337
+ },
+ {
+  "at": "2026-11-24T13:40:20.266Z",
+  "run": "sample",
+  "tag": "diag-B-sl-longspitter-a",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 4426,
+   "input_tokens_details": {
+    "image_tokens": 2880,
+    "text_tokens": 1546
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4804
+  },
+  "cost": 0.04211
  }
 ]

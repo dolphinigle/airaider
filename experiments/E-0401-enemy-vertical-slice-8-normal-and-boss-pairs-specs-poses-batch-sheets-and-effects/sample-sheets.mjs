@@ -38,10 +38,23 @@ const SAMPLE = {
   'gs-bruiser': {}, 'gs-bomber': {}, 'iq-shield': {}, 'sl-bud': { spec: BUD },
 };
 const spec = id => { const sp = { ...(DEMO[id] ? specOf(id) : SPECS[id]), enemyFace: true, ...(SAMPLE[id].spec ?? {}) }; return { ...sp, personality: sp.personality.split(';')[0] }; };
-const prompt = id => sheetPrompt(spec(id), { splash: SAMPLE[id].splash ? 'solo' : false });
+const prompt0 = id => sheetPrompt(spec(id), { splash: SAMPLE[id].splash ? 'solo' : false });
+// The background diagnosis (point 278): variant B moves the Background line to the end and states it firmly.
+const BG_LAST = 'Background: inside every box the template\'s plain flat solid magenta (#FF00FF) is kept exactly, one even colour edge to edge, with no gradient, glow, light, scenery or shading; the image holds only the boxes, the figures and their gear.';
+const bgLast = t => [...t.split('\n').filter(l => !l.startsWith('Background:')), BG_LAST].join('\n');
+const VARIANT = process.env.VARIANT ?? '';
+// Variant C: B, and the splash reference takes the character from the splash but not its light or background.
+const refOnly = t => t.replace("with the same face, hair, skin, outfit, colors and gear.", "with the same face, hair, skin, outfit, colors and gear; take only the character from it, not its lighting, rim light or background.");
+// Variant D: B with no splash image (text only, like a normal foe); E: C with the splash shrunk to 384 x 576 (a small reference).
+const noSplash = id => VARIANT === 'D';
+const prompt = id => VARIANT === 'B' ? bgLast(prompt0(id)) : VARIANT === 'C' || VARIANT === 'E' ? refOnly(bgLast(prompt0(id)))
+  : VARIANT === 'D' ? bgLast(sheetPrompt(spec(id), { splash: false })) : prompt0(id);
+const splashFile = id => { const f = path.join(here, 'demo', `${SAMPLE[id].splash}.png`); if (VARIANT !== 'E') return f;
+  const g = path.join(out, `small-${SAMPLE[id].splash}.png`); if (!fs.existsSync(g)) execFileSync('python3', ['-c', `from PIL import Image; Image.open('${f}').resize((384, 576), Image.LANCZOS).save('${g}')`]); return g; };
 
 const mode = process.argv[2], only = process.argv.slice(3), ids = only.length ? only : Object.keys(SAMPLE);
-for (const id of ids) fs.writeFileSync(path.join(out, `${id}-prompt.txt`), prompt(id));
+const tag = id => VARIANT ? `diag-${VARIANT}-${id}` : id;
+for (const id of ids) fs.writeFileSync(path.join(out, `${tag(id)}-prompt.txt`), prompt(id));
 if (mode === 'run') {
   const env = fs.readFileSync('/home/irvan/airaider/.env', 'utf8');
   const KEY = env.match(/^OPENAI_API_KEY=(.*)$/m)?.[1].trim().replace(/^["']|["']$/g, '');
@@ -53,18 +66,18 @@ if (mode === 'run') {
     return f;
   };
   await Promise.all(ids.map(async id => {
-    const dest = path.join(out, `${id}-sheet.png`);
+    const dest = path.join(out, `${tag(id)}-sheet.png`);
     if (fs.existsSync(dest)) return console.log('done already', id);
     const fd = new FormData();
     fd.append('model', 'gpt-image-2.5-sunburst'); fd.append('prompt', prompt(id)); fd.append('size', '1280x1024'); fd.append('quality', 'medium'); fd.append('n', '1');
-    const files = [template(spec(id)), ...(SAMPLE[id].splash ? [path.join(here, 'demo', `${SAMPLE[id].splash}.png`)] : []), path.join(E93, 'style-ref.png')];
+    const files = [template(spec(id)), ...(SAMPLE[id].splash && !noSplash(id) ? [splashFile(id)] : []), path.join(E93, 'style-ref.png')];
     for (const f of files) fd.append('image[]', new Blob([fs.readFileSync(f)], { type: 'image/png' }), path.basename(f));
     const r = await fetch('https://api.openai.com/v1/images/edits', { method: 'POST', headers: { Authorization: 'Bearer ' + KEY }, body: fd });
     const j = await r.json();
     if (!j.data) return console.log('failed', id, JSON.stringify(j.error ?? j).slice(0, 300));
     fs.writeFileSync(dest, Buffer.from(j.data[0].b64_json, 'base64'));
     const log = JSON.parse(fs.existsSync(costFile) ? fs.readFileSync(costFile, 'utf8') : '[]');
-    log.push({ at: new Date().toISOString(), run: 'sample', tag: id, quality: 'medium', usage: j.usage ?? null, cost: +price(j.usage).toFixed(5) });
+    log.push({ at: new Date().toISOString(), run: 'sample', tag: tag(id), quality: 'medium', usage: j.usage ?? null, cost: +price(j.usage).toFixed(5) });
     fs.writeFileSync(costFile, JSON.stringify(log, null, 1));
     console.log('saved', id, '$' + price(j.usage).toFixed(4));
   }));

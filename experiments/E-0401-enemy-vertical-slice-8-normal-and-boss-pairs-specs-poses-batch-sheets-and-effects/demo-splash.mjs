@@ -36,10 +36,10 @@ export const DEMO = {
   // Point 276: the long spitter's stalk with three mouth-holes drew a goofy cartoon; two new directions, each naming its look.
   'sl-longspitter-a': {
     base: 'sl-longspitter',
-    spec: { name: 'acid serpent', details: 'a few old bones deep inside the body', body: 'a towering serpent of dense, deep-toned acid-green jelly: a long, thick, muscular serpent body coiled on a spreading pool of acid, rising like a cobra with a wide flared hood, one great maw lined with rows of glassy fangs, six small glowing yellow eyes in two rows above the maw, a bright acid core glowing deep inside the body',
-      face: 'the head a broad wedge under the flared hood, the six eyes burning yellow', gear: 'nothing held: it spits acid from its maw' },
+    spec: { name: 'acid serpent', details: 'a few old bones deep inside the body', body: 'a towering serpent of dense, deep-toned acid-green jelly: a long, thick, muscular serpent body coiled on a spreading pool of acid, rising like a cobra with a wide flared hood, one great maw lined with rows of glassy fangs, two narrow glowing yellow eyes above the maw, a bright acid core glowing deep inside the body',
+      face: 'the head a broad wedge under the flared hood, two narrow eyes burning yellow with slit pupils', gear: 'nothing held: it spits acid from its maw' },
     look: 'A monstrous, terrifying creature design: a lethal predator with a strong clear silhouette, convincing weight and anatomy, deep dark shadows and real menace, drawn as seriously as a raid boss; no gore.',
-    expression: 'the great maw gaping wide at the viewer, hissing, acid dripping from the fangs, all six eyes fixed on the viewer',
+    expression: 'a cold, terrifying predator\'s stare, the great maw gaping wide at the viewer, hissing, acid dripping from the fangs',
     pose: 'reared high like a striking cobra over its coiled body, the hood flared wide, the head lowered toward the viewer, ready to spit' },
   'sl-longspitter-b': {
     base: 'sl-longspitter',
