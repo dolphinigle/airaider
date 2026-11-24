@@ -82,8 +82,8 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
 
 <section>
   <div class="sec-head"><h2>The weather <span class="tag">decided</span></h2></div>
-  <div class="scroll"><table><thead><tr><th>Weather</th><th>Rooms</th><th>The effect</th><th>Comes on</th></tr></thead><tbody id="weather"></tbody></table></div>
-  <p class="note">Clear is always allowed. Indoor rooms have weather too (point 248), such as gloom, an ominous smoke along the floor. A quest is dealt one outdoor and one indoor weather at random, each clear half the time, else one of the location type's kinds evenly (<code>Particles.dealWeather(type, rand, indoor)</code>). The outdoor weather still shows through an indoor room's windows. Drawn by the stage's code; today's stand-ins (rain, fog) are on the Quest Slice page.</p>
+  <div class="scroll"><table><thead><tr><th>Weather</th><th>Outdoors</th><th>Indoors</th><th>Comes on</th></tr></thead><tbody id="weather"></tbody></table></div>
+  <p class="note">A quest has one weather, dealt at random from its location type's kinds, evenly, with clear as one of them (<code>Particles.dealWeather</code>). Each kind has an outdoor effect and an indoor one (point 248): gloom, for example, is a dark mist over the ground outside and an ominous smoke along the floor inside. An indoor room shows the outdoor part only through its windows. Drawn by the stage's code; today's stand-ins (rain, fog) are on the Quest Slice page.</p>
 </section>
 
 <section>
@@ -128,7 +128,7 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
   const T = Particles.TYPES;
   document.getElementById('types').innerHTML = Object.entries(T).map(([k, t]) =>
     `<tr><td><span class="sw" style="background:${t.color}"></span> <b>${k}</b></td><td>${t.glow ? 'yes' : 'no'}</td><td>${t.area ? 'area' : 'point'}</td><td>${t.sources}</td><td>${t.effect}</td></tr>`).join('');
-  document.getElementById('weather').innerHTML = Object.entries(Particles.WEATHER).map(([k, w]) => `<tr><td><b>${w.label}</b></td><td>${w.inside ? 'indoor' : 'outdoor'}</td><td>${w.effect}</td><td>${w.where.join(', ')}</td></tr>`).join('');
+  document.getElementById('weather').innerHTML = Object.entries(Particles.WEATHER).map(([k, w]) => `<tr><td><b>${w.label}</b></td><td>${w.outdoor}</td><td>${w.indoor}</td><td>${w.where.join(', ')}</td></tr>`).join('');
   document.getElementById('prompt').textContent = Particles.READ_PROMPT('room background');
   // a little scene per type: a dark painted ground, the source drawn as a simple shape, the effect on top
   const SRC = {

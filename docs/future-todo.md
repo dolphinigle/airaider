@@ -285,3 +285,9 @@ E-0389's comparison: Godot 4 is the best all-round fit, and PixiJS in Electron i
 ## Source and priority
 
 Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-0376 now retained in consolidated **D-0389**. Read D-0389 for final confirmed request/training/progression rules and explicit remaining details; older drafts/rolled-Docile recommendations are superseded history. Research E-0082–0085 supplies inspiration, not evidence of airaider balance. Request/event/refactor gameplay still unimplemented. Remaining design/events separately, main UI mock, agreed implementation, focused checks/fast balance, playtest.
+
+## FT-032 — Quest mods that set the weather
+
+**Status:** for when quest mods are designed (D-1103 point 248) · **Reported:** 2026-11-24
+
+The designer, verbatim: "ALSO later when we add quest mods, it can affect the "weather". for example, an AMBUSH mod can guarntee smoky". The hook is in place: `Particles.dealWeather(type, rand, modWeather)` returns the mod's weather when one is given (docs/design/particles.js). Each mod that sets one names a WEATHER kind; the location type's allowed list does not limit it.
