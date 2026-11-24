@@ -326,11 +326,11 @@
   "people": false,
   "race": "ooze",
   "gender": "none",
-  "height_cm": 120,
-  "build": "squat",
-  "body": "a squat dome of dense glossy amber slime with a darker orange core and a bright rim, a wide round maw at the front ringed with hardened amber teeth",
-  "face": "two narrow cold slit eyes above the maw",
-  "expression": "a still, patient aim, the maw pursed to spit",
+  "height_cm": 95,
+  "build": "small",
+  "body": "a small round dome of glossy amber slime with a darker orange core and a bright rim, a little round maw at the front ringed with hardened amber teeth",
+  "face": "two narrow mean slit eyes above the maw",
+  "expression": "a mean, narrow-eyed glare, the maw pursed to spit",
   "archetype_family": "devourer",
   "twist": "sits in the sun on a hilltop looking like resin until it spits",
   "personality": "greedy, patient, accurate",
@@ -353,9 +353,9 @@
     "#d8c060"
    ]
   ],
-  "look": "A fearsome, solid dome of glossy jelly with a squat, strong silhouette, drawn as seriously as a raid enemy; no gore.",
-  "tone": "fearsome",
-  "change": "the two big glossy eyes (cute) became two narrow slit eyes; the mouth-hole a maw ringed with hardened teeth"
+  "look": "A cute but spiteful round amber jelly with a mean glare, small enough to underestimate, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cute",
+  "change": "the two big glossy eyes (cute) became two narrow slit eyes; the mouth-hole a maw ringed with hardened teeth; retune: fearsome to cute: a small round amber jelly with a mean glare, 120 to 95 cm"
  },
  {
   "type": "Slimes",
@@ -368,8 +368,8 @@
   "gender": "none",
   "height_cm": 280,
   "build": "serpentine",
-  "body": "a towering serpent of dense glossy acid-green jelly rising from a coiled base, a flared cobra hood, a darker core running down its length and a bright rim along its edges",
-  "face": "a cobra's head of jelly, two narrow slit-pupilled eyes, one wide maw lined with long hardened fangs",
+  "body": "a towering, sleek serpent of flawless clear acid-green jelly rising from smooth coils, a flared cobra hood, a darker core running down its length and a bright gleaming rim along its edges",
+  "face": "a fine cobra's head of jelly, two narrow slit-pupilled eyes, a maw lined with long hardened fangs",
   "expression": "a cold, terrifying predator's stare, the hood flared",
   "archetype_family": "apex predator",
   "twist": "rears up over the treeline and spits from further than an arrow flies",
@@ -393,10 +393,10 @@
     "#1a3a3a"
    ]
   ],
-  "look": "A terrifying acid serpent of dense glossy jelly with a tall, hooded silhouette, drawn as seriously as a raid boss; no gore.",
-  "tone": "fearsome",
+  "look": "A gleaming, sleek acid serpent of clear glossy jelly with a tall, hooded silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "attractive",
   "signature": "a flared cobra hood of jelly and a serpent's body taller than a tower door",
-  "change": "the stalk with three mouths became the slice's acid serpent (point 276) with two slit eyes, not six (point 278)"
+  "change": "the stalk with three mouths became the slice's acid serpent (point 276) with two slit eyes, not six (point 278); retune: fearsome to attractive: a sleek serpent of clear gleaming jelly"
  },
  {
   "type": "Slimes",
@@ -407,11 +407,11 @@
   "people": false,
   "race": "ooze",
   "gender": "none",
-  "height_cm": 110,
+  "height_cm": 90,
   "build": "crowned",
-  "body": "a round dense ooze of glossy lime-green jelly with a darker core and a bright rim, a ring of short hardened spouts round its crown like a crown of horns",
-  "face": "two narrow slit eyes under the ring of spouts",
-  "expression": "a tense, swelling threat, the spouts aimed",
+  "body": "a small round ooze of glossy lime-green jelly with a darker core and a bright rim, a ring of short hardened spouts round its top like a little crown of horns",
+  "face": "two narrow slit eyes under the ring of spouts, a small sharp-cornered mouth",
+  "expression": "a spiteful, swelling glare, the spouts aimed",
   "archetype_family": "territorial brute",
   "twist": "sprays quick volleys of acid from its crown at anything that comes near its pool",
   "personality": "irritable, quick, relentless",
@@ -434,9 +434,9 @@
     "#1a2018"
    ]
   ],
-  "look": "A fearsome glossy ooze with a crowned, spiked silhouette, drawn as seriously as a raid enemy; no gore.",
-  "tone": "fearsome",
-  "change": "the pores (an ugly read) became a crown of hardened spouts"
+  "look": "A cute but spiteful small lime jelly wearing a crown of spouts, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cute",
+  "change": "the pores (an ugly read) became a crown of hardened spouts; retune: fearsome to cute: a small round jelly wearing a crown of spouts, 110 to 90 cm"
  },
  {
   "type": "Slimes",
@@ -448,8 +448,8 @@
   "race": "slime",
   "gender": "woman",
   "height_cm": 220,
-  "build": "athletic",
-  "body": "a tall athletic woman made of glossy translucent acid-green slime, toned arms and long legs, a darker core at the heart, a bright rim along her shape, her feet flowing into a jelly base",
+  "build": "curvy",
+  "body": "a tall curvy woman made of glossy translucent acid-green slime, a full bust, a narrow waist and rounded hips, long legs, a darker core at the heart, a bright rim along her shape, her feet flowing into a jelly base",
   "face": "a striking, cold face of glossy green jelly, narrow glowing lime eyes, sharp cheekbones, a long sleek ponytail of slime",
   "expression": "a cold, mocking sneer",
   "archetype_family": "sadist",
@@ -475,7 +475,7 @@
    ]
   ],
   "signature": "a woman's body of slime that fires acid from its fingertips",
-  "change": "the boiling pool with a dozen mouths (an ugly read) became a slime woman firing quick acid volleys"
+  "change": "the boiling pool with a dozen mouths (an ugly read) became a slime woman firing quick acid volleys; retune: athletic to curvy"
  },
  {
   "type": "Slimes",
@@ -810,9 +810,9 @@
   "gender": "none",
   "height_cm": 110,
   "build": "floating",
-  "body": "a jellyfish-shaped slime floating a hand above the ground, a dense glossy rose-violet bell, a bright glowing core inside it like a lantern, long trailing jelly tendrils",
+  "body": "a jellyfish-shaped slime floating a hand above the ground, a flawless glossy rose-violet bell clear as glass, a bright glowing core inside it like a lantern, long trailing ribbon tendrils",
   "face": "no face: the glowing core watches like an eye",
-  "expression": "an eerie, drifting calm",
+  "expression": "a cold, drifting poise",
   "archetype_family": "apex predator",
   "twist": "drifts toward the brightest light in a camp at night and stops it",
   "personality": "drifting, curious, deadly",
@@ -835,9 +835,9 @@
     "#f8e8f0"
    ]
   ],
-  "look": "A cool, eerie floating jelly with an elegant, bell-shaped silhouette and a glowing core, drawn as seriously as a raid enemy; no gore.",
-  "tone": "cool",
-  "change": "kept"
+  "look": "A beautiful, gleaming floating jelly with an elegant, bell-shaped silhouette and a glowing core, drawn as seriously as a raid enemy; no gore.",
+  "tone": "attractive",
+  "change": "kept; retune: cool to attractive: a flawless glass-clear bell and ribbon tendrils"
  },
  {
   "type": "Slimes",
@@ -1203,11 +1203,11 @@
   "people": false,
   "race": "ooze",
   "gender": "none",
-  "height_cm": 125,
+  "height_cm": 100,
   "build": "squat",
-  "body": "a squat ooze of dense glossy teal jelly with a dark core and a bright rim, a smaller slime it budded off clinging to its side, ready to be flung",
-  "face": "two narrow cold slit eyes",
-  "expression": "a cold, menacing poise, the spawn raised",
+  "body": "a small round ooze of glossy teal jelly with a dark core and a bright rim, a fist-sized slime it budded off clinging to its side, ready to be flung",
+  "face": "two narrow cold slit eyes, a small scowling mouth",
+  "expression": "a spiteful, protective glare, the spawn raised",
   "archetype_family": "hive mind",
   "twist": "buds off a little slime of its own and flings it at a face, then calls it back",
   "personality": "protective of its spawn, vicious to all else",
@@ -1230,9 +1230,9 @@
     "#14302a"
    ]
   ],
-  "look": "A fearsome, solid ooze with a strong, squat silhouette and a spawn at its side, drawn as seriously as a raid enemy; no gore.",
-  "tone": "fearsome",
-  "change": "the slime pup became its spawn (no dogs or pups outside the Beasts); slit eyes for menace"
+  "look": "A cute but spiteful round teal jelly with its spawn at its side, small enough to underestimate, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cute",
+  "change": "the slime pup became its spawn (no dogs or pups outside the Beasts); slit eyes for menace; retune: fearsome to cute: a small round teal jelly guarding its spawn, 125 to 100 cm"
  },
  {
   "type": "Slimes",

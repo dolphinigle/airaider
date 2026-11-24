@@ -212,8 +212,8 @@
   "gender": "none",
   "height_cm": 170,
   "build": "sleek",
-  "body": "a huge black panther, long and low, a glossy black coat with faint rosettes showing in the light, a lashing tail, heavy shoulders and long curved claws",
-  "face": "a narrow black head, green-gold eyes that catch the light, long white fangs, a scar across the nose",
+  "body": "a huge black panther, long and low, a flawless glossy black coat with faint rosettes showing in the light, rippling muscle, a lashing tail, heavy shoulders and long curved claws",
+  "face": "a fine, narrow black head, green-gold eyes that catch the light, long white fangs, a thin scar across the nose",
   "expression": "a cold, predatory stare, crouched to spring",
   "archetype_family": "apex predator",
   "twist": "took the mate of the huntsman who shot her and has followed his family ever since",
@@ -237,8 +237,8 @@
     "#a8b040"
    ]
   ],
-  "look": "A sleek, deadly great cat with a long, elegant striking silhouette, drawn as seriously as a raid boss; no gore.",
-  "tone": "cool",
+  "look": "A beautiful, deadly black panther with a long, elegant striking silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "attractive",
   "signature": "a gold ring from the huntsman's hand caught on one claw",
   "change": ""
  },
@@ -409,11 +409,11 @@
   "people": false,
   "race": "dire porcupine",
   "gender": "none",
-  "height_cm": 120,
+  "height_cm": 95,
   "build": "bristling",
-  "body": "a dire porcupine the size of a boar, a back of long black-and-white banded quills raised in a fan, a thick dark underfur, strong digging claws",
-  "face": "a blunt dark muzzle, small glinting black eyes, big orange gnawing teeth",
-  "expression": "a rattling, bristling threat, the quills flared",
+  "body": "a round porcupine the size of a barrel, a back of long black-and-white banded quills raised in a fan, thick fluffy dark underfur, short digging claws",
+  "face": "a blunt round dark muzzle, small glinting black eyes, big orange gnawing teeth",
+  "expression": "a spiteful, bristling glare, the quills flared",
   "archetype_family": "territorial brute",
   "twist": "rattles its quills once as a warning and never twice",
   "personality": "irritable, fearless, quick to loose",
@@ -436,8 +436,8 @@
     "#d0702a"
    ]
   ],
-  "look": "A fearsome, bristling beast with a sharp, spiked silhouette, drawn as seriously as a raid enemy; no gore.",
-  "tone": "fearsome",
+  "look": "A cute but spiteful fluffy porcupine with a fan of needle quills, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cute",
   "change": ""
  },
  {
@@ -523,7 +523,7 @@
   "type": "Beasts",
   "archetype": "Thrower",
   "rank": "boss",
-  "name": "The Hill-Breaker",
+  "name": "The Ice-Breaker",
   "member": "beast-men",
   "people": true,
   "race": "bear-man",
@@ -534,13 +534,13 @@
   "face": "a broad grizzled bear face, a heavy muzzle with one broken fang, amber eyes, torn round ears",
   "expression": "a booming, wrathful roar",
   "archetype_family": "tyrant",
-  "twist": "rules the hill clans of bear-men because no one else can lift the stones he throws",
+  "twist": "breaks the frozen river each spring and throws its ice at whoever tries to cross",
   "personality": "loud, wrathful, demands tribute from every valley",
   "clothing_family": "revealing",
-  "clothes": "a cloak of a great elk's hide on the shoulders, a bare chest and belly, a thick rawhide belt, a fur loincloth over fitted hide shorts, wrapped shins",
-  "details": "a crown of elk antler tines on his head, iron rings in both ears",
-  "gear": "a boulder as big as a barrel held up in both paws",
-  "item": "thrown (boulder)",
+  "clothes": "a mantle of shaggy white bison hide with the horned skull worn as a helm, a bare chest and belly, a belt of iron rings, fur wraps to the knee",
+  "details": "frost in his fur, iron rings in both ears",
+  "gear": "a slab of river ice as big as a door held up in both paws",
+  "item": "thrown (ice slab)",
   "colors": [
    [
     "grizzle",
@@ -555,7 +555,7 @@
     "#e8dcc0"
    ]
   ],
-  "signature": "a crown of elk antler tines and a barrel-sized boulder no common could lift",
+  "signature": "a horned bison-skull helm and a slab of river ice as big as a door",
   "change": ""
  },
  {
@@ -808,8 +808,8 @@
   "gender": "none",
   "height_cm": 105,
   "build": "sleek",
-  "body": "a big northern lynx, a thick tawny-grey coat spotted dark, long legs and huge furred paws, a short black-tipped tail",
-  "face": "a broad face with a ruff of side whiskers, tall black ear tufts, piercing glowing amber eyes",
+  "body": "a big northern lynx, long-legged and lean, a thick glossy tawny-grey coat spotted dark, huge furred paws, a short black-tipped tail",
+  "face": "a fine, broad face with a ruff of side whiskers, tall black ear tufts, piercing glowing amber eyes",
   "expression": "a cold, fixed stare locked on one target",
   "archetype_family": "cunning stalker",
   "twist": "picks one man out of a crowd with its stare and he falls before it moves",
@@ -833,8 +833,8 @@
     "#c88a2a"
    ]
   ],
-  "look": "A sleek, deadly hunter with a crisp, elegant silhouette, drawn as seriously as a raid enemy; no gore.",
-  "tone": "cool",
+  "look": "An attractive, sleek lynx with a crisp, elegant silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "attractive",
   "change": ""
  },
  {
@@ -848,7 +848,7 @@
   "gender": "none",
   "height_cm": 160,
   "build": "powerful",
-  "body": "a colossal tiger, longer than a wagon, a deep orange coat with black stripes and a white belly, massive shoulders, a heavy tail",
+  "body": "a colossal tiger, longer than a wagon, a gleaming deep orange coat with crisp black stripes and a white belly, massive rippling shoulders, a heavy tail",
   "face": "a broad striped head, a white ruff, glowing amber eyes, long white fangs",
   "expression": "a majestic, predatory snarl, the eyes fixed on one man",
   "archetype_family": "apex predator",
@@ -873,8 +873,8 @@
     "#f0ece4"
    ]
   ],
-  "look": "A majestic, deadly great cat with a long, powerful silhouette and real anatomy, drawn as seriously as a raid boss; no gore.",
-  "tone": "cool",
+  "look": "A regal, beautiful great tiger with a long, powerful silhouette and real anatomy, drawn as seriously as a raid boss; no gore.",
+  "tone": "attractive",
   "signature": "a tiger longer than a wagon, the size no wild cat reaches",
   "change": ""
  },
@@ -1047,11 +1047,11 @@
   "people": false,
   "race": "raven",
   "gender": "none",
-  "height_cm": 110,
-  "build": "spindly",
-  "body": "a raven as big as a man's chest, glossy blue-black feathers, ragged wing edges half spread, grey taloned feet",
-  "face": "a heavy black beak, a shaggy throat ruff, glinting pale grey eyes",
-  "expression": "a harsh, croaking threat, the wings half open",
+  "height_cm": 90,
+  "build": "round",
+  "body": "a round, fluffed-up raven as big as a barrel, glossy blue-black feathers puffed out, ragged wing edges half spread, grey taloned feet",
+  "face": "a heavy black beak, a shaggy throat ruff, small glinting pale grey eyes narrowed",
+  "expression": "a spiteful, croaking glare, the wings half open",
   "archetype_family": "devourer",
   "twist": "perches on the dying and croaks the name of the next to fall",
   "personality": "patient, mocking, always overhead",
@@ -1074,8 +1074,8 @@
     "#c8a040"
    ]
   ],
-  "look": "An eerie, sleek bird with a sharp, ragged-winged silhouette, drawn as seriously as a raid enemy; no gore.",
-  "tone": "cool",
+  "look": "A cute but spiteful fluffed-up raven with a beady glare, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cute",
   "change": ""
  },
  {
@@ -1170,8 +1170,8 @@
   "gender": "none",
   "height_cm": 290,
   "build": "towering",
-  "body": "a colossal pure white stag, a long muscled neck and a deep chest, slender powerful legs, a vast palmate antler rack broad as a tower shield",
-  "face": "a long white head, glowing pale gold eyes, a dark nose, a white mane on the throat",
+  "body": "a colossal pure white stag with a glossy coat, a long muscled neck and a deep chest, slender powerful legs, a vast palmate antler rack broad as a tower shield",
+  "face": "a long, noble white head, glowing pale gold eyes, a dark nose, a white mane on the throat",
   "expression": "a majestic, cold disdain, the antlers lowered like a shield wall",
   "archetype_family": "ancient sovereign",
   "twist": "is the beast every king has sworn to hunt, and every king who tried lies under its oak",
@@ -1195,8 +1195,8 @@
     "#d8c070"
    ]
   ],
-  "look": "A majestic, stunning creature of legend with a tall, crowned silhouette and real anatomy, drawn as seriously as a raid boss; no gore.",
-  "tone": "cool",
+  "look": "A regal, beautiful white stag of legend with a tall, crowned silhouette and real anatomy, drawn as seriously as a raid boss; no gore.",
+  "tone": "attractive",
   "signature": "a pure white hide and antlers broad as a tower shield, a dead king's gold collar hanging from them",
   "change": ""
  },
@@ -1212,8 +1212,8 @@
   "skin": "fair",
   "gender": "woman",
   "height_cm": 176,
-  "build": "athletic",
-  "body": "an athletic build, strong shoulders and legs, a narrow waist, fair freckled skin",
+  "build": "curvy",
+  "body": "a curvy build, a full bust, a narrow waist and rounded hips, strong legs, fair freckled skin",
   "face": "A Nordic face, fair freckled skin, broad high cheekbones, pale blue eyes, a strong jaw, long platinum hair in two thick braids",
   "expression": "a cold, hunting glare",
   "archetype_family": "cold killer",

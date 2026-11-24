@@ -14,12 +14,12 @@
   "face": "a broad ogre face: mottled grey-green skin, a heavy shelf of a brow, small deep-set yellow eyes, two stubby lower tusks, a shaved scalp with a black topknot",
   "expression": "a slow, heavy-lidded glare over the shield rim",
   "archetype_family": "butcher",
-  "twist": "nails the shields of the men he has flattened onto his planks, one more after every fight",
+  "twist": "pins men under his planks and leans his weight on them until they stop moving",
   "personality": "slow, patient, crushing; leans his whole weight into the wall and waits for the line to break",
   "clothing_family": "revealing",
   "clothes": "bare chest and belly, a wide iron-studded belt, a hide loincloth over fitted hide breeches, iron-banded forearm guards, wrapped feet",
   "details": "blue woad handprints on his belly, a row of iron nails through one ear",
-  "gear": "a door-sized shield of nailed oak planks and iron bands on his left arm, studded with smaller captured shields, and a tree-limb club in his right hand",
+  "gear": "a door-sized shield of nailed oak planks and iron bands on his left arm, its planks stained black with old blood, and a tree-limb club in his right hand",
   "item": "shield + haft",
   "colors": [
    [
@@ -55,7 +55,7 @@
   "twist": "tore the gate off the last fort that shut it on him and has carried it ever since",
   "personality": "immovable and spiteful; stands in the gap and roars at anything that comes near",
   "clothing_family": "armored",
-  "clothes": "a mail shirt split at the sides over his gut, iron plates hammered from captured helmets laced across his shoulders, hide breeches, iron-shod boots",
+  "clothes": "a mail shirt split at the sides over his gut, iron plates hammered from the fort's gate bands laced across his shoulders, hide breeches, iron-shod boots",
   "details": "chains wrapped round both forearms, a crown of hammered helmets on his head",
   "gear": "a torn-off fortress gate of oak and iron held as a shield in both arms, its broken hinges and chains hanging",
   "item": "shield + unarmed (the gate slams)",
@@ -201,8 +201,8 @@
   "race": "orc",
   "gender": "woman",
   "height_cm": 200,
-  "build": "athletic",
-  "body": "a tall athletic orc woman: long legs, a strong narrow waist, toned arms and shoulders, sage-olive skin",
+  "build": "voluptuous",
+  "body": "a tall voluptuous orc woman: a full bust, a narrow waist, wide hips and thick strong thighs, long legs, sage-olive skin",
   "face": "a striking orc face: sage-olive skin, two small sharp tusks, a slash of red paint across both eyes, a long black braid, pale gold eyes, high cheekbones",
   "expression": "a cold, hungry stare over the blades",
   "archetype_family": "butcher",
@@ -228,7 +228,7 @@
    ]
   ],
   "signature": "the long coat sewn with a hundred stolen knives",
-  "change": "kept; the coat of stolen knives as her signature"
+  "change": "kept; the coat of stolen knives as her signature; retune: athletic to voluptuous"
  },
  {
   "type": "Greenskins",
@@ -304,7 +304,7 @@
     "#c8a878"
    ]
   ],
-  "signature": "the champion's belt of iron plates, one plate for every champion he beat in the pit",
+  "signature": "the pit's champion belt of riveted iron plates, torn off the last champion's body",
   "change": "kept; a sadist who drags out every fight"
  },
  {

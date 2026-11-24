@@ -80,24 +80,24 @@
   "type": "Ghosts",
   "archetype": "Heavyweight",
   "rank": "normal",
-  "name": "Drowned anchor-wraith",
+  "name": "Gallows wraith",
   "member": "the restless dead",
   "people": false,
   "race": "wraith",
   "gender": "none",
   "height_cm": 220,
   "build": "hulking",
-  "body": "a hulking wraith with a broad chest and long heavy arms, grey-blue see-through flesh slick from the sea, the lower body tapering into a long trailing tail",
-  "face": "a heavy hooded head, a face of shadow with two pale cyan eyes, strands of black weed hanging from the hood",
-  "expression": "a slow, drowning menace",
+  "body": "a hulking wraith with a broad chest and long heavy arms, grey-blue see-through flesh, the lower body tapering into a long trailing tail",
+  "face": "a heavy hooded head, a face of shadow with two pale cyan eyes, the noose's knot still under its jaw",
+  "expression": "a slow, strangling menace",
   "archetype_family": "territorial brute",
-  "twist": "was chained to the anchor when the ship went down and never let go of it",
-  "personality": "hauls the anchor up and brings it down on whoever stands nearest",
+  "twist": "was hanged from the crossroads gallows and tore the beam down to carry it",
+  "personality": "hauls the beam up and brings it down on whoever stands nearest",
   "clothing_family": "worn",
-  "clothes": "a sodden grey sailor's hood and the iron collar of its chain",
-  "details": "barnacles on the chain links, a ship's bell clapper hanging from the collar",
-  "gear": "a huge barnacled iron ship's anchor on a heavy chain, swung in both hands",
-  "item": "haft: the anchor",
+  "clothes": "a grey executioner's sack hood thrown back and a coarse grey shroud belted with rope",
+  "details": "the noose's frayed rope hanging from its neck, iron nails still standing out of the beam",
+  "gear": "a huge black oak gallows crossbeam with the noose still hanging from it, swung in both hands",
+  "item": "haft: the gallows beam",
   "colors": [
    [
     "deep slate",
@@ -112,7 +112,7 @@
     "#8a4a2a"
    ]
   ],
-  "look": "A terrifying drowned wraith hauling a barnacled iron anchor on its chain",
+  "look": "A terrifying hanged wraith swinging the gallows beam it was hanged from",
   "tone": "fearsome",
   "change": ""
  },
@@ -168,9 +168,9 @@
   "gender": "none",
   "height_cm": 180,
   "build": "lithe",
-  "body": "a lean hooded shade with long thin arms, a body of grey-blue see-through flesh, the lower body tapering into a long trailing point",
-  "face": "a deep hood over a face of shadow, two narrow pale cyan eyes",
-  "expression": "a cold, flickering menace",
+  "body": "a tall, slender shade with a graceful build, long elegant arms, a body of pale silver-blue see-through mist smooth as glass, the lower body tapering into a long trailing point",
+  "face": "a deep hood framing a smooth, finely carved pale mask of a face, two narrow pale cyan eyes",
+  "expression": "a cold, poised menace",
   "archetype_family": "cunning stalker",
   "twist": "is only ever seen between two blinks",
   "personality": "vanishes, appears behind the line, cuts and is gone",
@@ -193,8 +193,8 @@
     "#c8ccd0"
    ]
   ],
-  "look": "A sleek, deadly hooded shade with two long thin daggers, its body trailing to a point",
-  "tone": "cool",
+  "look": "A sleek, beautiful hooded shade of silver mist with two long thin daggers, its body trailing to a point",
+  "tone": "attractive",
   "change": ""
  },
  {
@@ -328,8 +328,8 @@
   "face": "a stern handsome face, a strong jaw, pale cyan eyes, short cropped silver-grey hair, a scar through one brow",
   "expression": "a cold, unblinking aim",
   "archetype_family": "sadist",
-  "twist": "shoots only at those who run, and has never once missed one",
-  "personality": "waits for the squad to turn its back",
+  "twist": "died on the tower stair with a bolt still in the groove, and shoots whoever sets foot on it",
+  "personality": "waits at the arrow slit and fires down the stair",
   "clothing_family": "uniform, plain",
   "clothes": "a padded grey gambeson buttoned to the throat, the slate-blue tabard of the old garrison, a steel cap, gauntlets",
   "details": "tally marks cut all along the arbalest stock",
@@ -369,10 +369,10 @@
   "twist": "froze on a marsh waiting for a shot that never came, and has been taking shots ever since",
   "personality": "stands utterly still for long breaths, then fires",
   "clothing_family": "worn",
-  "clothes": "a long grey hooded mantle that trails into its body, a belt strung with iron bolts",
+  "clothes": "a long grey hooded mantle that trails into its body, an old hangman's noose still round its neck under the hood",
   "details": "frost on the rim of the hood",
-  "gear": "a huge siege arbalest as long as a man, its windlass of black iron",
-  "item": "launcher (crossbow)",
+  "gear": "a great longbow cut from a gallows beam, strung with the hangman's rope, and a quiver of black ash arrows at its hip",
+  "item": "launcher (bow)",
   "colors": [
    [
     "frost white",
@@ -387,9 +387,9 @@
     "#4a3020"
    ]
   ],
-  "look": "A terrifying towering wraith carrying a siege arbalest as long as a man",
+  "look": "A terrifying towering wraith drawing a great bow cut from a gallows beam",
   "tone": "fearsome",
-  "signature": "a siege arbalest as long as a man, carried in its arms like a bow",
+  "signature": "a war bow cut from a gallows beam, strung with the hangman's rope",
   "change": ""
  },
  {
@@ -446,12 +446,12 @@
   "expression": "a grim, burning glare",
   "archetype_family": "brute",
   "twist": "blew up his own powder store rather than surrender it, and carries the blast inside him",
-  "personality": "lights all seven barrels at once and lets the squad have them",
+  "personality": "fires both at once, and the squad feels the deck shake",
   "clothing_family": "military",
   "clothes": "a long navy master-gunner's coat with brass buttons and faded gold cuffs, a black stock, breeches and boots",
   "details": "the master-gunner's brass match case at his belt",
-  "gear": "a seven-barrelled brass volley gun held at the hip in both hands",
-  "item": "launcher (volley gun)",
+  "gear": "a great brass blunderbuss in each hand, their bell muzzles as wide as a helm",
+  "item": "launcher ×2 (blunderbusses)",
   "colors": [
    [
     "navy slate",
@@ -466,7 +466,7 @@
     "#bfeef0"
    ]
   ],
-  "signature": "a seven-barrelled volley gun, every barrel fired at once",
+  "signature": "two great bell-mouthed blunderbusses, fired together",
   "change": ""
  },
  {
@@ -478,19 +478,19 @@
   "people": false,
   "race": "poltergeist",
   "gender": "none",
-  "height_cm": 175,
-  "build": "lithe",
-  "body": "a hunched lithe shade, long wiry arms with long fingers, see-through grey-blue flesh, the lower body tapering into a trailing point",
-  "face": "a long narrow face like a pale mask, two pale cyan eyes and no mouth",
-  "expression": "a spiteful, eerie glare",
+  "height_cm": 105,
+  "build": "small",
+  "body": "a small round shade like a floating sheet of grey-blue mist, two wiry arms with long fingers, the lower body tapering into a curled trailing point",
+  "face": "a round pale mask of a face, two narrow pale cyan eyes and no mouth",
+  "expression": "a spiteful, narrow-eyed glare",
   "archetype_family": "territorial brute",
-  "twist": "stripped every slate off the roof of the house it haunts, and now throws them at the living",
-  "personality": "hurls slate after slate without pause, closer than any archer would stand",
+  "twist": "has thrown every pot and blade in the house it haunts at the family, and the family is gone",
+  "personality": "hurls whatever is nearest without pause, closer than any archer would stand",
   "clothing_family": "none",
   "clothes": "none",
   "details": "plaster dust on its arms, an old iron latch-key on a cord round its neck",
-  "gear": "a stack of heavy grey roof slates held against its chest, one raised to throw",
-  "item": "thrown (slate)",
+  "gear": "the house's iron held in its long arms: a pot, a candlestick and a cleaver, the cleaver raised to throw",
+  "item": "thrown (household iron)",
   "colors": [
    [
     "slate",
@@ -505,8 +505,8 @@
     "#7d6f9a"
    ]
   ],
-  "look": "An eerie, spiteful poltergeist with a pale mask of a face, a roof slate raised to throw",
-  "tone": "fearsome",
+  "look": "A cute but spiteful small poltergeist with a round pale mask of a face, a cleaver raised to throw",
+  "tone": "cute",
   "change": ""
  },
  {

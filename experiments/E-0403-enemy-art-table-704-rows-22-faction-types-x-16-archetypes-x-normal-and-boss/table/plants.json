@@ -168,8 +168,8 @@
   "gender": "none",
   "height_cm": 160,
   "build": "lithe",
-  "body": "a lithe four-legged creature of woven thorn stems, long thin limbs, a crest of long crimson thorns down its back, two forelimbs ending in thorn hooks like sickles",
-  "face": "a narrow head of knotted briar with two glinting pink seed-eyes and a split of thorn teeth",
+  "body": "a lithe, panther-sleek four-legged beast of smooth braided thorn stems, long elegant limbs, a crest of long crimson thorns and open crimson roses down its back, two forelimbs ending in thorn hooks like sickles",
+  "face": "a fine, narrow head of smooth woven briar with two glinting pink seed-eyes and a split of thorn teeth",
   "expression": "a low, predatory crouch",
   "archetype_family": "devourer",
   "twist": "lies in the hedgerows like any other bramble until the cart stops beside it",
@@ -193,8 +193,8 @@
     "#d05a3a"
    ]
   ],
-  "look": "A sleek, deadly thorn creature with a lean, spiked silhouette, drawn as seriously as a raid enemy; no gore.",
-  "tone": "cool",
+  "look": "A sleek, striking briar beast with a lean, rose-crested silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "attractive",
   "change": ""
  },
  {
@@ -444,8 +444,8 @@
   "race": "dryad",
   "gender": "woman",
   "height_cm": 210,
-  "build": "athletic",
-  "body": "a tall athletic build, strong shoulders and long legs, skin of smooth light green bark, bramble vines wound round her arms, a few leaves growing at the hips",
+  "build": "curvy",
+  "body": "a tall curvy build, a full bust, a narrow waist and rounded hips, long legs, skin of smooth light green bark, bramble vines wound round her arms, a few leaves growing at the hips",
   "face": "a sharp, striking face, light green skin, narrow golden eyes, a pointed chin, short spiky hair of bramble leaves",
   "expression": "a hungry, predatory focus",
   "archetype_family": "savage",
@@ -561,14 +561,14 @@
   "people": false,
   "race": "fungus",
   "gender": "none",
-  "height_cm": 130,
+  "height_cm": 95,
   "build": "bulbous",
-  "body": "a walking fungus on a mass of pale root-threads, a tall stalk under a broad round cap the colour of old ivory, the cap's underside lined with dark gills, smaller round puffballs budding along its stalk",
-  "face": "no face: two dark slits under the rim of the cap",
-  "expression": "a swelling, trembling menace, the puffballs ready to burst",
+  "body": "a small round walking mushroom on a tuft of pale root-threads, a short stalk under a big round cap the colour of old ivory, the cap's underside lined with dark gills, tiny round puffballs budding along its stalk",
+  "face": "two narrow dark slits under the rim of the cap, glaring",
+  "expression": "a mean, narrow-eyed glare, the puffballs ready to burst",
   "archetype_family": "hive mind",
   "twist": "bursts its puffballs over the line, and the men who breathe them start to hear its voice",
-  "personality": "slow, silent, spreads wherever it is hit",
+  "personality": "slow, silent, spiteful, spreads wherever it is hit",
   "clothing_family": "none",
   "clothes": "none",
   "details": "pink-dusted gills",
@@ -588,8 +588,8 @@
     "#4a3a30"
    ]
   ],
-  "look": "An eerie, menacing fungus with a strong, capped silhouette, drawn as seriously as a raid enemy; no gore.",
-  "tone": "fearsome",
+  "look": "A cute but spiteful round mushroom with a mean glare and a stalk of puffballs, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cute",
   "change": ""
  },
  {
@@ -719,9 +719,9 @@
   "gender": "none",
   "height_cm": 160,
   "build": "tall-stemmed",
-  "body": "a walking flower on a bundle of root-legs, a thick dark stem with broad serrated leaves, topped by a huge pink trumpet bloom with petals curling outward, its throat dark",
+  "body": "a tall walking flower on a bundle of slender root-legs, a smooth dark stem with broad glossy serrated leaves, topped by a huge flawless pink trumpet bloom with petals curling outward, its throat dark",
   "face": "no face: a deep dark throat at the bloom's heart, ringed with pollen-yellow stamens",
-  "expression": "a swelling, trembling menace, the bloom opening wide",
+  "expression": "a swaying, poised menace, the bloom opening wide",
   "archetype_family": "hive mind",
   "twist": "opens over the line and fills the air with spores that make the squad cough as one",
   "personality": "silent, swaying, everywhere at once",
@@ -744,8 +744,8 @@
     "#e8c83a"
    ]
   ],
-  "look": "An eerie, beautiful and menacing flower with a tall, trumpet-crowned silhouette, drawn as seriously as a raid enemy; no gore.",
-  "tone": "cool",
+  "look": "A beautiful, deadly flower with a tall, elegant, trumpet-crowned silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "attractive",
   "change": ""
  },
  {

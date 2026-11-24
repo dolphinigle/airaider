@@ -100,8 +100,8 @@
   "clothing_family": "worn",
   "clothes": "the black plate of a knight gone rust-red at every edge, a long grave-blue surcoat hanging from the belt",
   "details": "barrow dirt in the joints of the plate, the broken chain of a lord's order round its gorget",
-  "gear": "a rust-dark two-handed greatsword as tall as itself, held in both hands",
-  "item": "blade (two-handed)",
+  "gear": "a long rust-dark bardiche, its crescent axe blade as long as its forearm, held in both hands",
+  "item": "haft: the axe blade",
   "colors": [
    [
     "rust",
@@ -116,7 +116,7 @@
     "#2e3f5c"
    ]
   ],
-  "look": "A terrifying dreadknight skeleton in black rust-edged plate, a greatsword as tall as itself",
+  "look": "A terrifying dreadknight skeleton in black rust-edged plate, a long bardiche held in both hands",
   "tone": "fearsome",
   "change": ""
  },
@@ -135,12 +135,12 @@
   "face": "a huge heavy-browed giant's skull with a jutting jaw, two great ghost-fire green eyes, a crown of iron spikes hammered into the skull",
   "expression": "a slow, terrible bellow without breath",
   "archetype_family": "territorial brute",
-  "twist": "wears the shields of the army that killed it nailed along its ribs",
+  "twist": "was raised from the last hill giant to break the walls its kin died under",
   "personality": "stamps through the line swinging wide, scattering whatever stands near",
   "clothing_family": "worn",
   "clothes": "a mail skirt sized for a giant, iron bands round the forearms and shins",
-  "details": "dozens of battered painted shields of a fallen army nailed along its ribcage",
-  "gear": "an enormous club of a whole oak trunk banded with iron at the head, swung in both hands",
+  "details": "an iron band riveted round its jaw, old spearheads rusted fast in its ribs",
+  "gear": "an enormous club of another giant's thighbone banded with iron at the knee end, swung in both hands",
   "item": "haft: the club head",
   "colors": [
    [
@@ -152,13 +152,13 @@
     "#5a3e24"
    ],
    [
-    "shield red",
+    "old blood red",
     "#a8302a"
    ]
   ],
-  "look": "A terrifying giant's skeleton crowned with iron spikes, an oak-trunk club in both hands",
+  "look": "A terrifying giant's skeleton crowned with iron spikes, a giant's thighbone club in both hands",
   "tone": "fearsome",
-  "signature": "a giant's whole skeleton with the shields of an army nailed to its ribs",
+  "signature": "a giant's whole skeleton swinging the thighbone of another giant",
   "change": ""
  },
  {
@@ -257,7 +257,7 @@
   "face": "a skull in a black-lacquered iron helmet with a flared neck guard and a fierce iron half-mask over the jaw, ghost-fire green eyes",
   "expression": "a stern, cold glare over the iron mask",
   "archetype_family": "relentless sentinel",
-  "twist": "still bows to each enemy before it cuts them down",
+  "twist": "died on its own blade when its lord fell, and has hunted the killer's line ever since",
   "personality": "measured and exact; one clean cut, then the next",
   "clothing_family": "worn",
   "clothes": "lamellar armour of small black-lacquered plates laced with crimson cord, wide shoulder guards, plated thigh guards",
@@ -297,7 +297,7 @@
   "face": "a skull under an open gilded helmet with a tall plume of black horsehair, a gold death mask over the face with the eyes cut out, ghost-fire green behind them",
   "expression": "an imperious, cold command",
   "archetype_family": "ancient sovereign",
-  "twist": "commands an army it lost in a single afternoon, and means to win the battle this time",
+  "twist": "hanged a hundred of its own officers for retreating, and they march in its army still",
   "personality": "points the blade and the dead move; steps in only to finish",
   "clothing_family": "worn",
   "clothes": "gilded fluted plate over a long grave-blue war coat, a marshal's sash of faded gold across the breastplate",
@@ -777,15 +777,15 @@
   "gender": "none",
   "height_cm": 420,
   "build": "serpentine",
-  "body": "the reassembled skeleton of a dragon: a long serpentine spine, great ribbed wings of bare bone with no membrane, four clawed legs, a long whip of a tail",
-  "face": "a long horned dragon skull, a jaw lined with fangs, a frill of bone spikes, two ghost-fire green eyes",
-  "expression": "a terrifying, silent roar",
+  "body": "the reassembled skeleton of a great dragon, every bone polished to ivory: a long graceful spine, ribbed wings of bare bone spread wide like vaulted arches, four clawed legs capped in gold, a long whip of a tail",
+  "face": "a long, noble horned dragon skull, gold-capped horns swept back, a jaw lined with fangs, a crown-like frill of bone spikes, two ghost-fire green eyes",
+  "expression": "a majestic, silent roar",
   "archetype_family": "apex predator",
   "twist": "was a dragon its killers boasted of, raised to hunt their grandsons",
   "personality": "spreads its bare wings and breathes over the whole squad",
   "clothing_family": "none",
   "clothes": "none",
-  "details": "the iron chains of its raising riveted round its neck, old arrowheads lodged in its ribs",
+  "details": "gold caps on its horns and claws, the iron chains of its raising riveted round its neck, old arrowheads lodged in its ribs",
   "gear": "its own jaws",
   "item": "natural (maw) · casts from the maw",
   "colors": [
@@ -802,8 +802,8 @@
     "#6cf0a0"
    ]
   ],
-  "look": "A majestic, terrifying skeletal dragon, wings of bare bone spread wide",
-  "tone": "fearsome",
+  "look": "A beautiful, dreadful skeletal dragon of polished ivory and gold, wings of bare bone spread wide",
+  "tone": "attractive",
   "signature": "a whole dragon's skeleton, ghost-fire burning in its ribcage",
   "change": ""
  },
@@ -818,15 +818,15 @@
   "gender": "none",
   "height_cm": 190,
   "build": "serpentine",
-  "body": "a great serpent built of hundreds of linked vertebrae and curved ribs, reared up tall on its coils",
-  "face": "a long narrow serpent skull with two curved fangs and a hood of fanned rib bones, two ghost-fire green eyes",
-  "expression": "a cold, swaying menace",
+  "body": "a long, elegant serpent of polished ivory vertebrae and curved ribs linked with fine gold wire, reared tall on smooth coils, every bone clean and gleaming",
+  "face": "a long, finely shaped serpent skull with two curved fangs and a hood of fanned ribs spread like an ivory fan, two ghost-fire green eyes",
+  "expression": "a cold, swaying menace, the hood flared",
   "archetype_family": "cunning stalker",
   "twist": "was made from the backbones of a hundred hanged thieves joined end to end",
   "personality": "sways, fixes one target and spits",
   "clothing_family": "none",
   "clothes": "none",
-  "details": "brass wire binding each joint, an old iron ring fused round its neck",
+  "details": "gold wire binding each joint, an old iron ring fused round its neck",
   "gear": "its own fanged jaws",
   "item": "natural (maw) · casts from the maw",
   "colors": [
@@ -843,8 +843,8 @@
     "#c8c040"
    ]
   ],
-  "look": "A sleek, deadly bone serpent reared on its coils under a hood of fanned ribs",
-  "tone": "cool",
+  "look": "A gleaming, elegant ivory bone serpent reared on its coils under a fan of polished ribs",
+  "tone": "attractive",
   "change": ""
  },
  {
@@ -1059,11 +1059,11 @@
   "people": false,
   "race": "skeleton",
   "gender": "none",
-  "height_cm": 160,
-  "build": "spindly",
-  "body": "a thin skeleton of grey bone with long finger bones",
-  "face": "a skull under a long black mourning veil held by a band of tarnished silver, ghost-fire green eyes",
-  "expression": "an eerie, hateful stare through the veil",
+  "height_cm": 110,
+  "build": "small",
+  "body": "a small skeleton of grey bone with a round oversized skull, thin arms and long finger bones",
+  "face": "a round skull under a long black mourning veil held by a band of tarnished silver, two small ghost-fire green eyes narrowed in the sockets",
+  "expression": "a spiteful, hateful stare through the veil",
   "archetype_family": "cunning stalker",
   "twist": "was buried with a curse unspoken and speaks it now at every warm face",
   "personality": "lifts the lantern and names each merc in turn",
@@ -1086,8 +1086,8 @@
     "#5a3a6a"
    ]
   ],
-  "look": "An eerie, terrifying skeleton witch in a black mourning veil, a skull lantern raised",
-  "tone": "fearsome",
+  "look": "A cute but spiteful small skeleton witch in a black mourning veil, a skull lantern raised",
+  "tone": "cute",
   "change": ""
  },
  {

@@ -1,0 +1,458 @@
+[
+  {
+    "type": "Vampires",
+    "archetype": "Rogue",
+    "rank": "normal",
+    "change": "retune: cool to attractive: a panther-sleek bat with velvet fur and satin wings"
+  },
+  {
+    "type": "Skeletons",
+    "archetype": "Single Target Wizard",
+    "rank": "normal",
+    "change": "retune: cool to attractive: polished ivory vertebrae bound in gold, a fan of ribs"
+  },
+  {
+    "type": "Skeletons",
+    "archetype": "Area Damage Wizard",
+    "rank": "boss",
+    "change": "retune: fearsome to attractive: a dragon skeleton of polished ivory and gold, vaulted wings"
+  },
+  {
+    "type": "Ghosts",
+    "archetype": "Rogue",
+    "rank": "normal",
+    "change": "retune: cool to attractive: a slender, graceful shade of silver mist with a finely carved mask"
+  },
+  {
+    "type": "Constructs",
+    "archetype": "Rogue",
+    "rank": "boss",
+    "change": "retune: cool to attractive: a mirror-polished blade-dancer with an engraved mask"
+  },
+  {
+    "type": "Constructs",
+    "archetype": "Balanced Fighter",
+    "rank": "boss",
+    "change": "retune: cool to attractive: a heroically proportioned gilded armour polished to a mirror"
+  },
+  {
+    "type": "Constructs",
+    "archetype": "Single Target Wizard",
+    "rank": "boss",
+    "change": "retune: cool to attractive: a bronze golem shaped like a temple statue"
+  },
+  {
+    "type": "Gargoyles",
+    "archetype": "Rogue",
+    "rank": "normal",
+    "change": "retune: cool to attractive: polished black slate, panther-lean limbs, a fine horned head"
+  },
+  {
+    "type": "Gargoyles",
+    "archetype": "Shooter",
+    "rank": "boss",
+    "change": "retune: fearsome to attractive: a graceful serpent-dragon of polished black marble"
+  },
+  {
+    "type": "Spirits",
+    "archetype": "Rogue",
+    "rank": "normal",
+    "change": "retune: cool to attractive: a long, panther-lean lynx with glossy dappled fur"
+  },
+  {
+    "type": "Spirits",
+    "archetype": "Support Mage",
+    "rank": "boss",
+    "change": "retune: cool to attractive: a regal, graceful white stag, fine-boned head"
+  },
+  {
+    "type": "Slimes",
+    "archetype": "Single Target Wizard",
+    "rank": "normal",
+    "change": "retune: cool to attractive: a flawless glass-clear bell and ribbon tendrils"
+  },
+  {
+    "type": "Slimes",
+    "archetype": "Sniper",
+    "rank": "boss",
+    "change": "retune: fearsome to attractive: a sleek serpent of clear gleaming jelly"
+  },
+  {
+    "type": "Demons",
+    "archetype": "Rogue",
+    "rank": "normal",
+    "change": "retune: cool to attractive: a panther-sleek fiend, smooth hide over defined muscle"
+  },
+  {
+    "type": "Eldritch",
+    "archetype": "Sniper",
+    "rank": "normal",
+    "change": "retune: cool to attractive: a gleaming eel-sleek body with fins and shining flank lines"
+  },
+  {
+    "type": "Eldritch",
+    "archetype": "Frontline Mage",
+    "rank": "boss",
+    "change": "retune: cool to attractive: an elegant, mantis-like horror on slender legs"
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Rogue",
+    "rank": "normal",
+    "change": "retune: cool to attractive: a panther-sleek sabre-cat with a handsome head"
+  },
+  {
+    "type": "Insects",
+    "archetype": "Paladin",
+    "rank": "boss",
+    "change": "retune: cool to attractive: a flawless mirror-bright jewel scarab"
+  },
+  {
+    "type": "Insects",
+    "archetype": "Support Mage",
+    "rank": "boss",
+    "change": "retune: cool to attractive: a slender, glossy queen with iridescent wings"
+  },
+  {
+    "type": "Plants",
+    "archetype": "Rogue",
+    "rank": "normal",
+    "change": "retune: cool to attractive: a panther-sleek briar beast with crimson roses on its back"
+  },
+  {
+    "type": "Plants",
+    "archetype": "Area Damage Wizard",
+    "rank": "normal",
+    "change": "retune: cool to attractive: a tall, flawless trumpet bloom on slender roots"
+  },
+  {
+    "type": "Mermen",
+    "archetype": "Rogue",
+    "rank": "normal",
+    "change": "retune: cool to attractive: a sleek moray of glossy jade and gold"
+  },
+  {
+    "type": "Mermen",
+    "archetype": "Single Target Wizard",
+    "rank": "boss",
+    "change": "retune: cool to attractive: a graceful, gleaming serpent with a gold-edged sail crest"
+  },
+  {
+    "type": "Dragons",
+    "archetype": "Single Target Wizard",
+    "rank": "boss",
+    "change": "retune: cool to attractive: a lean, muscled white dragon with a handsome head"
+  },
+  {
+    "type": "Dragons",
+    "archetype": "Sniper",
+    "rank": "boss",
+    "change": "retune: cool to attractive: a lean, muscled wyvern of gleaming bronze-gold"
+  },
+  {
+    "type": "Dragons",
+    "archetype": "Area Damage Wizard",
+    "rank": "normal",
+    "change": "retune: cool to attractive: a lean, powerful drake with glossy scales and a handsome head"
+  },
+  {
+    "type": "Beasts",
+    "archetype": "Rogue",
+    "rank": "boss",
+    "change": "retune: cool to attractive: a flawless glossy black panther, a fine head"
+  },
+  {
+    "type": "Beasts",
+    "archetype": "Single Target Wizard",
+    "rank": "boss",
+    "change": "retune: cool to attractive: a regal tiger with a gleaming coat"
+  },
+  {
+    "type": "Beasts",
+    "archetype": "Paladin",
+    "rank": "boss",
+    "change": "retune: cool to attractive: a regal white stag with a glossy coat and a noble head"
+  },
+  {
+    "type": "Beasts",
+    "archetype": "Single Target Wizard",
+    "rank": "normal",
+    "change": "retune: cool to attractive: a lean, long-legged lynx with a glossy coat"
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Hexer",
+    "rank": "normal",
+    "change": "retune: fearsome to cute: a small round fluffy white bat with vast ears and needle fangs, 150 to 95 cm"
+  },
+  {
+    "type": "Skeletons",
+    "archetype": "Witch",
+    "rank": "normal",
+    "change": "retune: fearsome to cute: a small skeleton with a round oversized skull under the veil, 160 to 110 cm"
+  },
+  {
+    "type": "Ghosts",
+    "archetype": "Thrower",
+    "rank": "normal",
+    "change": "retune: fearsome to cute: a small round sheet of mist with a round mask face, 175 to 105 cm"
+  },
+  {
+    "type": "Constructs",
+    "archetype": "Shooter",
+    "rank": "normal",
+    "change": "retune: cool to cute: a small round brass automaton with a head too big for it, 140 to 100 cm"
+  },
+  {
+    "type": "Constructs",
+    "archetype": "Area Damage Wizard",
+    "rank": "normal",
+    "change": "retune: fearsome to cute: a small brass flamer round as a kettle, 200 to 120 cm"
+  },
+  {
+    "type": "Gargoyles",
+    "archetype": "Alchemist",
+    "rank": "normal",
+    "change": "retune: fearsome to cute: a small round-bellied imp gargoyle on the eaves, 150 to 95 cm"
+  },
+  {
+    "type": "Spirits",
+    "archetype": "Shooter",
+    "rank": "normal",
+    "change": "retune: cool to cute: a small round thorn sprite, 172 to 100 cm"
+  },
+  {
+    "type": "Spirits",
+    "archetype": "Hexer",
+    "rank": "normal",
+    "change": "retune: cool to cute: a small fluffy moth spirit with a mean glare, 170 to 110 cm"
+  },
+  {
+    "type": "Slimes",
+    "archetype": "Sniper",
+    "rank": "normal",
+    "change": "retune: fearsome to cute: a small round amber jelly with a mean glare, 120 to 95 cm"
+  },
+  {
+    "type": "Slimes",
+    "archetype": "Shooter",
+    "rank": "normal",
+    "change": "retune: fearsome to cute: a small round jelly wearing a crown of spouts, 110 to 90 cm"
+  },
+  {
+    "type": "Slimes",
+    "archetype": "Animal Master",
+    "rank": "normal",
+    "change": "retune: fearsome to cute: a small round teal jelly guarding its spawn, 125 to 100 cm"
+  },
+  {
+    "type": "Demons",
+    "archetype": "Shooter",
+    "rank": "normal",
+    "change": "retune: cool to cute: a small sly fiend with a spined tail, 160 to 110 cm"
+  },
+  {
+    "type": "Insects",
+    "archetype": "Single Target Wizard",
+    "rank": "normal",
+    "change": "retune: cool to cute: a fluffy jumping spider with huge glossy eyes, 100 to 90 cm"
+  },
+  {
+    "type": "Insects",
+    "archetype": "Alchemist",
+    "rank": "normal",
+    "change": "retune: fearsome to cute: a small round beetle like a polished bead, 110 to 90 cm"
+  },
+  {
+    "type": "Plants",
+    "archetype": "Alchemist",
+    "rank": "normal",
+    "change": "retune: fearsome to cute: a small round mushroom with a mean glare, 130 to 95 cm"
+  },
+  {
+    "type": "Mermen",
+    "archetype": "Alchemist",
+    "rank": "normal",
+    "change": "retune: cool to cute: a small round squid with big mean eyes, 160 to 100 cm"
+  },
+  {
+    "type": "Dragons",
+    "archetype": "Shooter",
+    "rank": "normal",
+    "change": "retune: fearsome to cute: a small plump salamander with a frill of ember gills, 110 to 90 cm"
+  },
+  {
+    "type": "Beasts",
+    "archetype": "Shooter",
+    "rank": "normal",
+    "change": "retune: fearsome to cute: a round fluffy porcupine with a fan of needle quills, 120 to 95 cm"
+  },
+  {
+    "type": "Beasts",
+    "archetype": "Witch",
+    "rank": "normal",
+    "change": "retune: cool to cute: a round fluffed-up raven with a beady glare, 110 to 90 cm"
+  },
+  {
+    "type": "Greenskins",
+    "archetype": "Rogue",
+    "rank": "boss",
+    "change": "retune: athletic to voluptuous"
+  },
+  {
+    "type": "Demons",
+    "archetype": "Sniper",
+    "rank": "normal",
+    "change": "retune: athletic to curvy"
+  },
+  {
+    "type": "Soldiers",
+    "archetype": "Shooter",
+    "rank": "normal",
+    "change": "retune: athletic to curvy"
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Rogue",
+    "rank": "boss",
+    "change": "retune: athletic to curvy"
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Sniper",
+    "rank": "normal",
+    "change": "retune: athletic to slender"
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Area Damage Wizard",
+    "rank": "normal",
+    "change": "retune: athletic to curvy"
+  },
+  {
+    "type": "Slavers",
+    "archetype": "Rogue",
+    "rank": "normal",
+    "change": "retune: athletic to slender"
+  },
+  {
+    "type": "Slavers",
+    "archetype": "Sniper",
+    "rank": "boss",
+    "change": "retune: athletic to voluptuous"
+  },
+  {
+    "type": "Slavers",
+    "archetype": "Hexer",
+    "rank": "normal",
+    "change": "retune: athletic to curvy"
+  },
+  {
+    "type": "Inquisitors",
+    "archetype": "Sniper",
+    "rank": "normal",
+    "change": "retune: athletic to curvy"
+  },
+  {
+    "type": "Inquisitors",
+    "archetype": "Paladin",
+    "rank": "normal",
+    "change": "retune: athletic to curvy"
+  },
+  {
+    "type": "Ensorcelled thralls",
+    "archetype": "Sniper",
+    "rank": "normal",
+    "change": "retune: athletic to slender"
+  },
+  {
+    "type": "Ensorcelled thralls",
+    "archetype": "Shooter",
+    "rank": "boss",
+    "change": "retune: athletic to voluptuous"
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Shooter",
+    "rank": "normal",
+    "change": "retune: athletic to curvy"
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Frontline Mage",
+    "rank": "normal",
+    "change": "retune: athletic to slender"
+  },
+  {
+    "type": "Spirits",
+    "archetype": "Thrower",
+    "rank": "normal",
+    "change": "retune: athletic to curvy"
+  },
+  {
+    "type": "Spirits",
+    "archetype": "Animal Master",
+    "rank": "boss",
+    "change": "retune: athletic to voluptuous"
+  },
+  {
+    "type": "Gargoyles",
+    "archetype": "Rogue",
+    "rank": "boss",
+    "change": "retune: athletic to slender"
+  },
+  {
+    "type": "Bandits",
+    "archetype": "Thrower",
+    "rank": "normal",
+    "change": "retune: athletic to curvy"
+  },
+  {
+    "type": "Bandits",
+    "archetype": "Area Damage Wizard",
+    "rank": "normal",
+    "change": "retune: athletic to voluptuous"
+  },
+  {
+    "type": "Dragons",
+    "archetype": "Thrower",
+    "rank": "normal",
+    "change": "retune: athletic to curvy"
+  },
+  {
+    "type": "Mermen",
+    "archetype": "Rogue",
+    "rank": "boss",
+    "change": "retune: athletic to curvy"
+  },
+  {
+    "type": "Mermen",
+    "archetype": "Animal Master",
+    "rank": "boss",
+    "change": "retune: athletic to voluptuous"
+  },
+  {
+    "type": "Insects",
+    "archetype": "Frontline Mage",
+    "rank": "normal",
+    "change": "retune: athletic to slender"
+  },
+  {
+    "type": "Plants",
+    "archetype": "Shooter",
+    "rank": "boss",
+    "change": "retune: athletic to curvy"
+  },
+  {
+    "type": "Beasts",
+    "archetype": "Animal Master",
+    "rank": "normal",
+    "change": "retune: athletic to curvy"
+  },
+  {
+    "type": "Slimes",
+    "archetype": "Shooter",
+    "rank": "boss",
+    "change": "retune: athletic to curvy"
+  }
+]

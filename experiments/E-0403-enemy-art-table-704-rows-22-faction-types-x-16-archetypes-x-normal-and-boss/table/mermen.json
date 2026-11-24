@@ -166,8 +166,8 @@
   "gender": "none",
   "height_cm": 130,
   "build": "serpentine",
-  "body": "a giant moray eel rising from coils on the sand, a long thick body of mottled sea-green and gold, a dark ridge fin along its back",
-  "face": "a long head, narrow cold eyes, a gaping jaw full of long hooked fangs",
+  "body": "a giant moray eel rising from smooth coils on the sand, a long, sleek body of glossy sea-green and gold mottled like polished jade, a dark ridge fin along its back",
+  "face": "a long, finely shaped head, narrow cold gold eyes, a jaw full of long hooked fangs",
   "expression": "a cold, hungry strike-pose, the jaw agape",
   "archetype_family": "territorial brute",
   "twist": "waits in the wreck's hatch for whoever comes to loot it, and strikes twice",
@@ -191,8 +191,8 @@
     "#2a3a2a"
    ]
   ],
-  "look": "A sleek, deadly sea serpent with a long, coiled striking silhouette, drawn as seriously as a raid enemy; no gore.",
-  "tone": "cool",
+  "look": "A gleaming, sleek sea serpent of jade and gold with a long, coiled striking silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "attractive",
   "change": ""
  },
  {
@@ -205,8 +205,8 @@
   "race": "merfolk",
   "gender": "woman",
   "height_cm": 200,
-  "build": "athletic",
-  "body": "an athletic mermaid, toned arms and stomach, long strong legs, coral-pink skin with crimson scales at the hips and along the spine, gill slits on the neck, fins along the forearms and calves",
+  "build": "curvy",
+  "body": "a curvy mermaid, a full bust, a narrow waist and rounded hips, long legs, coral-pink skin with crimson scales at the hips and along the spine, gill slits on the neck, fins along the forearms and calves",
   "face": "a striking mermaid face, coral-pink skin, frilled crimson fin-ears, narrow golden eyes, sharp cheekbones, long crimson hair",
   "expression": "a vicious, bloodthirsty snarl",
   "archetype_family": "butcher",
@@ -394,36 +394,36 @@
   "type": "Mermen",
   "archetype": "Shooter",
   "rank": "normal",
-  "name": "Whalebone archeress",
+  "name": "Scorpionfish spiner",
   "member": "humanoid merfolk and sharkfolk",
   "people": true,
   "race": "merfolk",
-  "gender": "woman",
-  "height_cm": 175,
-  "build": "curvy",
-  "body": "a curvy mermaid, a full bust and hips, light aqua skin with pearly scales on the hips and shoulders, gill slits on the neck, small fins on the forearms and calves",
-  "face": "a pretty, sharp mermaid face, light aqua skin, frilled pale fin-ears, large sea-green eyes, a pointed chin, long wavy teal hair",
-  "expression": "a cold, narrow-eyed aim",
+  "gender": "man",
+  "height_cm": 180,
+  "build": "hunk",
+  "body": "a muscular hunk merman, a broad chest and heavy arms, mottled red-and-ochre skin like a scorpionfish, gill slits on the neck, long venomous spine-fins standing up along his forearms and shoulders",
+  "face": "a rugged frilled merman face, mottled red skin, ragged fin-ears, small cold amber eyes, a heavy jaw, short weed-dark hair",
+  "expression": "a cold, flat stare, the spines raised",
   "archetype_family": "cold killer",
-  "twist": "shoots from the surf at whoever walks the beach, and the sea takes the bodies",
-  "personality": "aloof, quick, unbothered",
+  "twist": "lies still as a rock in the shallows until the first wader takes a spine in the leg",
+  "personality": "patient, silent, looses spine after spine without moving",
   "clothing_family": "revealing",
-  "clothes": "a top of woven kelp and pearls that fully covers the bust, a low-slung wrap of sea silk at the hips, pearl anklets",
-  "details": "pearls woven into her hair",
-  "gear": "a short recurve bow of whalebone and a quiver of arrows tipped with fish spines",
-  "item": "launcher (bow)",
+  "clothes": "a bare chest, a short wrap of sharkskin at the hips on a rope belt, coral arm rings",
+  "details": "spare spines regrowing along his forearms",
+  "gear": "his own venomous forearm spines, loosed in quick volleys",
+  "item": "natural (spine-fins) · loosed from the forearms",
   "colors": [
    [
-    "sea green",
-    "#2f8a7a"
+    "coral",
+    "#e0705a"
    ],
    [
-    "pearl",
-    "#e8e4d8"
+    "rust ochre",
+    "#b0602a"
    ],
    [
-    "aqua",
-    "#7ad0d0"
+    "deep teal",
+    "#1f5a6a"
    ]
   ],
   "change": ""
@@ -553,13 +553,13 @@
   "name": "Ink squid",
   "member": "krakens and sea beasts",
   "people": false,
-  "race": "giant squid",
+  "race": "squid",
   "gender": "none",
-  "height_cm": 160,
+  "height_cm": 100,
   "build": "tentacled",
-  "body": "a giant squid as long as a boat, standing on its arms, a long pearl-white mantle with deep teal speckles, eight arms and two long tentacles, one curled round a black ink sac it tore from itself",
-  "face": "two big dark eyes with pearl rims on the sides of its head",
-  "expression": "a cold, alien stare, the ink sac raised",
+  "body": "a small squid as big as a barrel standing on its arms, a round pearl-white mantle with deep teal speckles, eight short arms and two long tentacles, one curled round a black ink sac it tore from itself",
+  "face": "two big dark eyes with pearl rims, narrowed in a mean glare",
+  "expression": "a spiteful, narrow-eyed glare, the ink sac raised",
   "archetype_family": "cunning stalker",
   "twist": "hurls its own ink in black clouds that burn the eyes, then takes whoever stumbles",
   "personality": "clever, cold, opportunistic",
@@ -582,8 +582,8 @@
     "#101014"
    ]
   ],
-  "look": "A cool, eerie giant squid with a long, tentacled silhouette, drawn as seriously as a raid enemy; no gore.",
-  "tone": "cool",
+  "look": "A cute but spiteful small squid with big mean eyes, an ink sac raised to throw, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cute",
   "change": ""
  },
  {
@@ -834,7 +834,7 @@
   "gender": "none",
   "height_cm": 380,
   "build": "serpentine",
-  "body": "a colossal sea serpent rearing from its coils, a long body of sea-green scales with a pale pearl belly, a tall frilled dorsal crest from head to tail, two long fins near the head",
+  "body": "a colossal sea serpent rearing from its coils, a long, graceful body of gleaming sea-green scales with a pale pearl belly, a tall frilled dorsal crest from head to tail like a gold-edged sail, two long fins near the head",
   "face": "a long, sleek dragon-like head, two narrow pale gold eyes with slit pupils, a crest of fins swept back like horns, a jaw of long fangs",
   "expression": "a majestic, cold stare, the jaw opening",
   "archetype_family": "apex predator",
@@ -859,8 +859,8 @@
     "#d0a840"
    ]
   ],
-  "look": "A majestic, stunning sea serpent with a tall, coiled, crested silhouette, drawn as seriously as a raid boss; no gore.",
-  "tone": "cool",
+  "look": "A regal, beautiful sea serpent with a tall, coiled, crested silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "attractive",
   "signature": "a crest of fins from head to tail on a serpent taller than a mast",
   "change": ""
  },
@@ -1222,8 +1222,8 @@
   "race": "merfolk",
   "gender": "woman",
   "height_cm": 240,
-  "build": "athletic",
-  "body": "a tall athletic mermaid, toned arms and stomach, long legs, deep sea-blue skin with dark teal scales at the hips and along the spine, gill slits, long fins on the forearms",
+  "build": "voluptuous",
+  "body": "a tall voluptuous mermaid, a full heavy bust, a narrow waist, wide hips and long full legs, deep sea-blue skin with dark teal scales at the hips and along the spine, gill slits, long fins on the forearms",
   "face": "a fierce, beautiful mermaid face, sea-blue skin, long dark fin-ears, narrow glowing gold eyes, high cheekbones, long black hair braided with gold chain",
   "expression": "a triumphant, commanding glare",
   "archetype_family": "fanatic",

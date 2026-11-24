@@ -212,9 +212,9 @@
   "gender": "none",
   "height_cm": 260,
   "build": "sleek",
-  "body": "a tall, slim automaton of polished brass and copper balanced on a single iron wheel, its torso spinning on a pivot at the waist, two long jointed arms ending in curved steel blades",
-  "face": "a narrow brass head with a mask of fine slats, two furnace-orange eye-points behind them",
-  "expression": "a still, predatory tilt of the head before it spins",
+  "body": "a tall, slender automaton of mirror-polished brass and rose copper, built with a dancer's grace, a narrow waist on a spinning pivot, balanced on a single iron wheel, two long jointed arms ending in curved steel blades",
+  "face": "a smooth, finely engraved brass mask of a face, two furnace-orange eye-points behind narrow slits",
+  "expression": "a still, predatory poise before it spins",
   "archetype_family": "cunning stalker",
   "twist": "spins up in the workshop doorway when the clock strikes and cuts anything in reach",
   "personality": "still as a statue, then a whirl of blades",
@@ -237,8 +237,8 @@
     "#3a7a4a"
    ]
   ],
-  "look": "A sleek, deadly brass blade-dancer automaton with a tall, sharp, spinning silhouette, drawn as seriously as a raid boss; no gore.",
-  "tone": "cool",
+  "look": "A sleek, beautiful brass blade-dancer automaton, mirror-polished, with a tall, slender, spinning silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "attractive",
   "signature": "a spinning torso and blades as long as a man",
   "change": ""
  },
@@ -293,8 +293,8 @@
   "gender": "none",
   "height_cm": 240,
   "build": "armoured",
-  "body": "a tall gilded tournament armour of a dead king's champion moving with no one inside, fluted plates chased in brass, a dark gap at the neck lit by runes",
-  "face": "a great frog-mouthed jousting helm with a narrow sight, two furnace-orange points of light inside, a crest of brass plumes",
+  "body": "a tall gilded tournament armour of a dead king's champion moving with no one inside, heroically proportioned with broad shoulders and a narrow waist, fluted plates chased in brass and polished to a mirror, a dark gap at the neck lit by runes",
+  "face": "a great frog-mouthed jousting helm with a narrow sight, two furnace-orange points of light inside, a tall crest of brass plumes",
   "expression": "a cold, haughty stillness",
   "archetype_family": "relentless sentinel",
   "twist": "still fights the last tourney it ever lost and will yield to no one",
@@ -318,8 +318,8 @@
     "#c0c4ca"
    ]
   ],
-  "look": "A cool, stunning gilded champion's armour with a tall, proud silhouette, drawn as seriously as a raid boss; no gore.",
-  "tone": "cool",
+  "look": "An attractive, gleaming gilded champion's armour with a tall, proud, heroic silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "attractive",
   "signature": "the gilded plate of a king's champion and a breastplate covered in prize medals",
   "change": ""
  },
@@ -413,11 +413,11 @@
   "people": false,
   "race": "automaton",
   "gender": "none",
-  "height_cm": 140,
-  "build": "compact",
-  "body": "a compact brass automaton on two bent legs, a hopper of iron rivets on its back feeding a short tube that is its right forearm, a crank-wound spring in its chest",
-  "face": "a round brass head with a visor of narrow slats, furnace-orange light behind them",
-  "expression": "a rapid, twitching stare",
+  "height_cm": 100,
+  "build": "small",
+  "body": "a small round brass automaton on two short bent legs, a hopper of iron rivets on its back feeding a short tube that is its right forearm, a crank-wound spring in its chest",
+  "face": "a round brass head too big for its body, a visor of narrow slats with two small furnace-orange eye-points behind them",
+  "expression": "a spiteful, twitching glare",
   "archetype_family": "territorial brute",
   "twist": "guards the workshop door and empties its hopper at anything that is not its maker",
   "personality": "jittery, tireless, fires until the hopper is empty",
@@ -440,8 +440,8 @@
     "#3a7a70"
    ]
   ],
-  "look": "A cool, compact brass automaton with a quick, sharp silhouette, drawn as seriously as a raid enemy; no gore.",
-  "tone": "cool",
+  "look": "A cute but spiteful small round brass automaton with a quick, sharp silhouette, small enough to underestimate, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cute",
   "change": ""
  },
  {
@@ -737,11 +737,11 @@
   "people": false,
   "race": "automaton",
   "gender": "none",
-  "height_cm": 200,
+  "height_cm": 120,
   "build": "squat",
-  "body": "a squat brass automaton on short thick legs, a round copper fuel tank on its back piped to a long brass nozzle that is its right arm, a pressure gauge on its chest",
-  "face": "a round domed head with a dark glass visor lit furnace-orange from inside",
-  "expression": "a hissing, blank-visored menace",
+  "body": "a small squat brass automaton round as a kettle on short thick legs, a round copper fuel tank on its back piped to a long brass nozzle that is its right arm, a pressure gauge on its chest",
+  "face": "a round domed head with a dark glass visor lit furnace-orange from inside in two narrow slits",
+  "expression": "a hissing, spiteful glare",
   "archetype_family": "relentless sentinel",
   "twist": "walks the burnt field after every fight, relighting anything that still smoulders",
   "personality": "tireless, indiscriminate, hissing",
@@ -764,8 +764,8 @@
     "#d8b050"
    ]
   ],
-  "look": "A fearsome, squat brass flamer automaton with a heavy, piped silhouette, drawn as seriously as a raid enemy; no gore.",
-  "tone": "fearsome",
+  "look": "A cute but spiteful small brass flamer automaton, round as a kettle, with a stubby, piped silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cute",
   "change": ""
  },
  {
@@ -860,8 +860,8 @@
   "gender": "none",
   "height_cm": 320,
   "build": "towering",
-  "body": "a towering golem of riveted bronze plates, its whole chest a great concave mirror of polished bronze as wide as a door, long jointed arms built to tilt it",
-  "face": "a small sloped bronze head with a visor of smoked glass, furnace-orange light behind it",
+  "body": "a tall, elegant golem of polished bronze plates shaped like a temple statue, its whole chest a great concave mirror of gleaming bronze as wide as a door, long graceful jointed arms built to tilt it",
+  "face": "a small, finely sculpted bronze head like a statue's, a visor of smoked glass, furnace-orange light behind it",
   "expression": "a cold, aimed stillness",
   "archetype_family": "relentless sentinel",
   "twist": "stood on a harbour wall for two hundred years and burned every ship that came in range",
@@ -885,8 +885,8 @@
     "#e0e8ec"
    ]
   ],
-  "look": "A cool, stunning bronze golem with a mirror-chested, towering silhouette, drawn as seriously as a raid boss; no gore.",
-  "tone": "cool",
+  "look": "A gleaming, elegant bronze golem like a temple statue, with a mirror-chested, towering silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "attractive",
   "signature": "a mirror as wide as a door that gathers the light into one beam",
   "change": ""
  },

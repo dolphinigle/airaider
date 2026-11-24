@@ -366,8 +366,8 @@
   "gender": "none",
   "height_cm": 320,
   "build": "rangy",
-  "body": "a great rangy wyvern standing tall on taloned legs, wings folded high, a long neck with a swollen venom sac at the throat, bronze-gold scales with a cream throat",
-  "face": "a long narrow wyvern head with a pointed snout, a crown of thin swept horns, unblinking pale gold eyes, a jaw that opens very wide",
+  "body": "a great rangy wyvern standing tall on taloned legs, a lean muscled body, wings folded high, a long graceful neck with a venom sac at the throat, gleaming bronze-gold scales with a cream throat",
+  "face": "a long, fine wyvern head with a pointed snout, a crown of thin swept horns, unblinking pale gold eyes, a jaw that opens very wide",
   "expression": "a cold, unblinking fix on its target",
   "archetype_family": "relentless sentinel",
   "twist": "watches one pass from one cliff for days and spits at anything that crosses",
@@ -391,8 +391,8 @@
     "#6a8a3a"
    ]
   ],
-  "look": "A cool, stunning wyvern with a tall, poised silhouette and a long striking neck, drawn as seriously as a raid boss; no gore.",
-  "tone": "cool",
+  "look": "A sleek, striking wyvern of gleaming bronze-gold with a tall, poised silhouette and a long striking neck, drawn as seriously as a raid boss; no gore.",
+  "tone": "attractive",
   "signature": "a venom sac that spits farther than any bow, and wings that span the cliff",
   "change": ""
  },
@@ -405,11 +405,11 @@
   "people": false,
   "race": "salamander",
   "gender": "none",
-  "height_cm": 110,
-  "build": "sinuous",
-  "body": "a long, low fire salamander as long as two men, a sinuous body on four splayed clawed legs, glossy black skin blotched with ember orange, a thick tail",
-  "face": "a broad flat head with a wide lipless mouth, small hard black eyes, a frill of ember-orange gills behind the jaw",
-  "expression": "a cold, flat stare, the mouth open to spit",
+  "height_cm": 90,
+  "build": "small",
+  "body": "a small fire salamander as long as a man, a plump sinuous body on four short splayed legs, glossy black skin blotched with ember orange, a thick tail",
+  "face": "a broad round flat head with a wide lipless mouth, small hard black eyes, a frill of ember-orange gills behind the jaw like a ruff",
+  "expression": "a mean, flat glare, the mouth open to spit",
   "archetype_family": "devourer",
   "twist": "eats the coal from the dragon's forges and spits it back as burning tar",
   "personality": "sluggish until fed, then spits without stopping",
@@ -432,8 +432,8 @@
     "#7a7470"
    ]
   ],
-  "look": "A fearsome, sinuous fire salamander with a low, wide silhouette, drawn as seriously as a raid enemy; no gore.",
-  "tone": "fearsome",
+  "look": "A cute but spiteful small fire salamander with a frill of ember gills, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cute",
   "change": ""
  },
  {
@@ -487,8 +487,8 @@
   "race": "dragonkin",
   "gender": "woman",
   "height_cm": 185,
-  "build": "athletic",
-  "body": "an athletic dragonkin woman: toned arms and shoulders, a strong waist and long legs, warm tan skin, a long crimson-scaled tail, crimson scales on her shoulders and hips",
+  "build": "curvy",
+  "body": "a curvy dragonkin woman: a full bust, a narrow waist, rounded hips and long legs, warm tan skin, a long crimson-scaled tail, crimson scales on her shoulders and hips",
   "face": "a dragonkin woman's face: warm tan skin, two swept-back crimson horns, sharp golden slit-pupilled eyes, a dusting of small red scales on her cheekbones, long black hair in a high tail",
   "expression": "a hard, narrow-eyed glare",
   "archetype_family": "zealot",
@@ -721,8 +721,8 @@
   "gender": "none",
   "height_cm": 270,
   "build": "rearing",
-  "body": "a rearing red drake standing upright on its strong hind legs, a muscular scaled body, a long tail curling on the ground, wings folded tight against its back, clawed forelegs",
-  "face": "a horned dragon head with a long snout, glowing orange eyes and a row of small spikes down the neck",
+  "body": "a rearing red drake standing upright on strong hind legs, a lean, powerful body under glossy crimson scales, a deep chest and a narrow waist, a long tail curling on the ground, wings folded tight against its back, clawed forelegs",
+  "face": "a handsome horned dragon head with a long snout, glowing orange eyes and a row of small spikes down the neck",
   "expression": "a smouldering snarl, the jaws parted",
   "archetype_family": "apex predator",
   "twist": "burns the field before the brood marches, so nothing stands to meet them",
@@ -746,8 +746,8 @@
     "#d8a83a"
    ]
   ],
-  "look": "A cool, stunning drake with a strong clear silhouette and convincing weight and anatomy, drawn as seriously as a raid enemy; no gore.",
-  "tone": "cool",
+  "look": "An attractive, sleek red drake rearing tall, lean and powerful, drawn as seriously as a raid enemy; no gore.",
+  "tone": "attractive",
   "change": ""
  },
  {
@@ -840,8 +840,8 @@
   "gender": "none",
   "height_cm": 400,
   "build": "sleek",
-  "body": "a long, lean upright dragon on powerful hind legs, a narrow armoured chest, bone-white scales edged in ash grey, long narrow wings swept back, a long straight tail",
-  "face": "a narrow, sharp-snouted dragon head with two long straight horns like lances, pale gold slit-pupilled eyes, a throat ridged with white plates",
+  "body": "a long, lean upright dragon on powerful hind legs, a deep muscled chest and a narrow armoured waist, flawless bone-white scales edged in ash grey, long narrow wings swept back, a long straight tail",
+  "face": "a narrow, handsome sharp-snouted dragon head, two long straight horns like lances, pale gold slit-pupilled eyes, a throat ridged with white plates",
   "expression": "a cold, aimed glare down the snout",
   "archetype_family": "ancient sovereign",
   "twist": "breathes not a cloud but one white-hot lance, and has never needed a second",
@@ -865,8 +865,8 @@
     "#ff7a2a"
    ]
   ],
-  "look": "A cool, stunning white dragon with a lean, lance-straight silhouette, drawn as seriously as a raid boss; no gore.",
-  "tone": "cool",
+  "look": "An attractive, sleek white dragon, lean and muscled, with a lance-straight silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "attractive",
   "signature": "white scales and lance-straight horns no drake has, a breath like one spear of fire",
   "change": ""
  },

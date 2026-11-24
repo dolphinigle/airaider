@@ -168,15 +168,15 @@
   "gender": "none",
   "height_cm": 160,
   "build": "sleek",
-  "body": "a sleek, lean winged gargoyle of dark slate, long limbs built to leap from roof to roof, bat-like stone wings, long hooked stone talons on hands and feet, a whip-thin tail",
-  "face": "a narrow, fanged gargoyle head with swept-back horns, sharp ears, eyes lit rune-green",
+  "body": "a sleek, panther-lean winged gargoyle of polished black slate, long elegant limbs built to leap from roof to roof, smooth bat-like stone wings, long hooked stone talons on hands and feet, a whip-thin tail",
+  "face": "a fine, narrow gargoyle head with swept-back horns, high pointed ears, a fanged mouth, eyes lit rune-green",
   "expression": "a cold, crouching predator's stare",
   "archetype_family": "hive mind",
   "twist": "hunts in threes from the rooftops and all three strike at once",
   "personality": "quick, silent, hunts from above",
   "clothing_family": "none",
   "clothes": "none",
-  "details": "moss in the creases of its wings, chipped talon tips",
+  "details": "a polished sheen on its slate, moss only in the creases of its wings",
   "gear": "its long hooked stone talons",
   "item": "natural (talons ×2) · the talons strike",
   "colors": [
@@ -193,8 +193,8 @@
     "#1e2a44"
    ]
   ],
-  "look": "A sleek, deadly winged gargoyle with a lean, fast silhouette, drawn as seriously as a raid enemy; no gore.",
-  "tone": "cool",
+  "look": "An elegant, sleek winged gargoyle of polished slate with a lean, fast silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "attractive",
   "change": ""
  },
  {
@@ -207,8 +207,8 @@
   "race": "gargoyle",
   "gender": "woman",
   "height_cm": 205,
-  "build": "athletic",
-  "body": "a tall athletic gargoyle woman: long strong legs, a hard narrow waist, toned arms, smooth dark grey stone skin veined with pale lichen, great bat-like stone wings, long stone talons",
+  "build": "slender",
+  "body": "a tall slender gargoyle woman: long legs, a narrow waist, fine long arms, smooth dark grey stone skin veined with pale lichen, great bat-like stone wings, long stone talons",
   "face": "a striking gargoyle woman's face: smooth dark grey stone skin, two swept-back stone horns, sharp cheekbones, eyes lit rune-green, black stone hair carved in a long braid",
   "expression": "a cold, hungry stare",
   "archetype_family": "glutton for power",
@@ -441,9 +441,9 @@
   "gender": "none",
   "height_cm": 200,
   "build": "serpentine",
-  "body": "a huge dragon-headed spout gargoyle of black slate, its long body wound round a broken chunk of gutter and buttress, four clawed legs, a long horned neck carrying a lead-lined spout throat",
-  "face": "a great horned gargoyle head, jaws wide as a gutter mouth, eyes lit rune-green, a fringe of carved stone frills",
-  "expression": "a cold, roaring glare",
+  "body": "a long, graceful dragon-headed spout gargoyle carved from polished black marble, its serpentine body wound round a broken buttress, four clawed legs, a long arched horned neck carrying a lead-lined spout throat",
+  "face": "a fine, horned dragon head of carved marble, jaws wide as a gutter mouth, eyes lit rune-green, a fringe of carved frills swept back like a mane",
+  "expression": "a cold, imperious roar",
   "archetype_family": "devourer",
   "twist": "drinks the storm off the whole temple roof and spits it back as a hail of stone",
   "personality": "vast, cold, a torrent once it starts",
@@ -466,8 +466,8 @@
     "#d0d0c8"
    ]
   ],
-  "look": "A terrifying dragon-headed spout gargoyle with a long, coiled, horned silhouette, drawn as seriously as a raid boss; no gore.",
-  "tone": "fearsome",
+  "look": "A gleaming, elegant serpent-dragon gargoyle of polished marble with a long, coiled, horned silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "attractive",
   "signature": "the temple's great storm-drain spout grown into a beast, wound round its own broken buttress",
   "change": ""
  },
@@ -561,10 +561,10 @@
   "people": false,
   "race": "gargoyle",
   "gender": "none",
-  "height_cm": 150,
+  "height_cm": 95,
   "build": "crouching",
-  "body": "a crouching roof gargoyle of pale limestone, long arms, a net of clay pots slung round its body, short bat wings, clawed feet that grip like a bird's",
-  "face": "a goat-horned head with a long chin, a lipless fanged mouth, eyes lit rune-green, a carved stone beard",
+  "body": "a small crouching imp gargoyle of pale limestone, round-bellied with short bat wings, long arms, a net of clay pots slung round its body, clawed feet that grip like a bird's",
+  "face": "a round goat-horned head, big pointed ears, a lipless fanged mouth, narrow eyes lit rune-green",
   "expression": "a sly, malicious glare",
   "archetype_family": "cunning stalker",
   "twist": "waits on the eaves for a crowd to gather below before it drops a pot",
@@ -588,8 +588,8 @@
     "#3f4448"
    ]
   ],
-  "look": "A fearsome, crouching goat-horned gargoyle with a sharp, eave-perched silhouette, drawn as seriously as a raid enemy; no gore.",
-  "tone": "fearsome",
+  "look": "A cute but spiteful small imp gargoyle crouched on the eaves, a pot raised to drop, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cute",
   "change": ""
  },
  {
