@@ -100,7 +100,7 @@ for (const slug of (only.length ? only : present)) {
   const smiles = rows.filter(r => SMILE.test(r.expression ?? '')).length; if (smiles > 3) p.push(`${smiles} smiles or grins, at most 3 (point 288: smiles are rare)`);
   const tw = {}; for (const r of rows) { const k = norm(r.twist); if (tw[k]) p.push(`twist repeated: ${tw[k]} and ${r.archetype}/${r.rank}`); tw[k] = `${r.archetype}/${r.rank}`; }
   if (rows.filter(r => /tongue/i.test(r.expression ?? '')).length > 1) p.push('tongue-out on more than one row');
-  if (rows.filter(r => r.tone === 'cute').length > 2) p.push('more than 2 cute monsters');
+  if (rows.filter(r => r.tone === 'cute').length > 4) p.push('more than 4 cute monsters (point 298)');
   if (rows.filter(r => r.clothing_family === 'ragged').length > 2) p.push('more than 2 ragged outfits');
   // colours (point 288): a scheme may be shared within the faction (two schemes under 35 apart are one shared scheme) by at most 3 units
   const ok3 = r => r.colors?.length === 3 && r.colors.every(c => /^#[0-9a-f]{6}$/i.test(c?.[1] ?? ''));
@@ -126,6 +126,6 @@ for (const g of ['man', 'woman']) {
 }
 out.push(`info people: ${ppl.filter(r => r.gender === 'man').length} men, ${ppl.filter(r => r.gender === 'woman').length} women`);
 const mons = all.map(([, r]) => r).filter(r => !r.people), tc = {}; for (const r of mons) tc[r.tone] = (tc[r.tone] ?? 0) + 1;
-out.push(`info monsters (${mons.length}): ${JSON.stringify(tc)}; people ${ppl.length}`);
+out.push(`info monsters (${mons.length}): ${JSON.stringify(tc)}; people ${ppl.length} (point 298 targets: attractive ~15%, cute ~10%; women athletic ~10%)`);
 console.log(out.join('\n'));
 process.exit(bad ? 1 : 0);

@@ -24,12 +24,11 @@ The designer (D-1103 point 286): "create the full (enemy type x archetype x [nor
 
 ## Result
 
-(running) The faction members went through four rounds with the designer (points 288-291) and are approved (point 292); `quotas.json`, `brief.md` and `check.mjs` carry every ruling.
+(running) The faction members went through four rounds with the designer (points 288-291) and are approved (point 292). Five writers wrote the 704 rows (W1-W5, each type group passing `check.mjs`); `check.mjs` gained the cross-type cap (one archetype-and-rank persona family in at most 4 types). Two critics made a quick pass (point 297: "dont spend too much time ... we're going to redo them when we get the male/female later"), 56 rows changed (`critic-1.json`, `critic-2.json`), all checks ok; critics 3-4 dropped. First statistics (`stats.md`): 492 people (272 men, 220 women), 212 monsters (fearsome 124, cool 84, attractive 2, cute 2); the designer (point 298): too few attractive and cute monsters, women athletic too high.
 
 ## Next
 
-After the /compact (point 292), in order (Opus agents, at most two at a time):
-1. **Writers**, one per group of related types (so near types are written apart by one hand), each from `brief.md`, each passing `node experiments/E-0403-*/check.mjs <slugs>`: W1 bandits, soldiers, slavers, inquisitors; W2 tribesmen, cultists, ensorcelled-thralls, vampires; W3 skeletons, ghosts, demons, eldritch, spirits; W4 beasts, insects, plants, slimes, mermen; W5 greenskins, dragons, constructs, gargoyles. Then `check.mjs` with no arguments (the cross-type rules).
-2. **Fresh critics** (a critic brief modelled on E-0354 `critic-brief.md`): four, each over four archetypes, reading that archetype's 44 rows (22 types x normal and boss) side by side for one idea in new colours, recoloured outfits, the same hook in new words, faction fit, the expression rules (notes.md section 4: evil, smiles rare), never goofy; and each type's 32 rows. They fix in place and log `critic-<n>.json`; `check.mjs` stays ok.
-3. **The page:** an Enemies tab on the Unit Art Roster (E-0359 `roster.py`, https://claude.ai/artifact/5QZxedoXwV5zCT3rWi5xei): a type picker, rows by archetype with normal and boss side by side, the faction members and palette on top; republish to the same URL; the designer reviews.
-4. Then poses (E-0206 rules) only when the designer asks; no image run until the designer allows it (point 289).
+1. **The retune** (point 298, agent running): monsters about 15% attractive and 10% cute (at most 4 cute a type, spiteful, never a person), women athletic about 10%; log `retune.json`; `check.mjs` ok.
+2. Commit; run `node stats.mjs`; give the designer statistics and a few sample rows, never the whole table (point 293).
+3. Then, only if the designer wants it: the Enemies tab on the Unit Art Roster (E-0359 `roster.py`, https://claude.ai/artifact/5QZxedoXwV5zCT3rWi5xei).
+4. No image run until the designer allows it (point 289). Cost on Batch: about $20 a version (352 normal sheets, 352 boss splashes and sheets, effects reads, edge redraws), about $40 for male and female (FT-034).

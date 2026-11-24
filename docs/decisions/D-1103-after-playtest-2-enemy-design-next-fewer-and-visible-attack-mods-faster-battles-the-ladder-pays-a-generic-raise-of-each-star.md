@@ -396,6 +396,10 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 
 296. **The candidates wait for the full library.** On round 2's candidates, the designer, verbatim: "for the A/B/C wait until sonnis done so we have more options, the ones you pick are still kinda weird. same with hit-big". So the re-picks (bomb, cast-storm, fail, the four loot tiers, the men's and women's cries) and hit-big are chosen again once the one-shot library is on disk, from more options, measured on the files themselves (length, attack, tone) and not by name alone.
 
+297. **A light critic pass on the enemy table.** On the critics starting, the designer, verbatim: "its fine for the critics, dont spend too much time. just have it varied enough because we're going to redo them when we get the male/female later". So the table needs only to be varied enough: two critics make a quick pass (the cross-type persona clashes and blatant sameness), critics 3 and 4 are dropped, and the table is redone when the male and female versions come (FT-034).
+
+298. **More attractive and cute monsters; fewer athletic women.** On the first statistics (monster tones fearsome 124, cool 84, attractive 2, cute 2; women's builds athletic 22% against the mercs' 10%), the designer, verbatim: "monster tones is problematic though. and women athletic too high." then "too few attractive/cute i mean". So the monsters' tones lean less on fearsome: Claude's targets, about 15% attractive (a sleek panther, a muscular dragon) and about 10% cute (always spiteful, never a person), the rest fearsome and cool; and the women's builds come back near the mercs' spread (athletic about 10%, the rest to curvy, voluptuous and slender). The cute cap per type goes from 2 to 4.
+
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
 Problem now: a foe is a name on its family's one sprite, every foe in a fight alike, the battle mods quest-wide and invisible; an attack has up to 5 mods, most +10% and unfelt, emoji icons; a normal fight about 14 s of fight time, about 21 s watched at 1x (a held beat on every hit).

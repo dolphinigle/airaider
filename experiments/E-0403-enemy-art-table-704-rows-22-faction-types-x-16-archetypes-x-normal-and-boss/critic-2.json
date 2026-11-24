@@ -1,0 +1,177 @@
+[
+ {
+  "type": "Cultists",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "problem": "cold killer in 5 Sniper normals (check fail); a hooded black-bow huntress, the same as the Bandits poacher and the Spirits huntress",
+  "fix": "a zealot with a hand-gonne (a bronze cannon tube on a pole) lit from the altar candle"
+ },
+ {
+  "type": "Cultists",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "problem": "one more horn longbow (six Sniper bosses were bows); cold killer like three other bosses",
+  "fix": "the hand-gonne at boss size, a zealot"
+ },
+ {
+  "type": "Cultists",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "problem": "schemer in 5 Hexer normals (check fail)",
+  "fix": "a sadist who enjoys the cracking reflection"
+ },
+ {
+  "type": "Cultists",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "problem": "the third cultist in a short black hooded cape over a bare chest (Heavyweight, Thrower), and an open-chested catkin like the Bandits boss",
+  "fix": "a buttoned sleeveless jerkin and blood-red arms: the Red Hand"
+ },
+ {
+  "type": "Cultists",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "problem": "the short black hooded cape over a bare chest worn by two other cultists",
+  "fix": "a laced hide jerkin"
+ },
+ {
+  "type": "Cultists",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "problem": "a black gown cut to the navel and split high, the same as the Single Target Wizard boss",
+  "fix": "a high-necked silk shirt under a corset"
+ },
+ {
+  "type": "Tribesmen",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "problem": "glutton for power in 5 ADW bosses (check fail)",
+  "fix": "tyrant: wants every spirit of the sea to answer to him alone"
+ },
+ {
+  "type": "Tribesmen",
+  "archetype": "Witch",
+  "rank": "normal",
+  "problem": "sadist in 5 Witch normals (check fail)",
+  "fix": "a schemer who sells curses"
+ },
+ {
+  "type": "Tribesmen",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "problem": "templated: \"circles, darts in, rakes and is gone\"",
+  "fix": "its own way to fight"
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "problem": "the same wolfkin huntress as the Beasts Sniper boss: athletic, a mantle over a hide bodice baring the midriff, a split skirt, a great bow",
+  "fix": "an orc in a studded brigandine under a crow-feather cloak"
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "problem": "a slender forest huntress in a hooded green tunic with a yew bow, the same as the Bandits poacher",
+  "fix": "a staff-sling and a cloak of oak leaves"
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "problem": "one of six bow Sniper bosses",
+  "fix": "the staff-sling at boss size"
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "problem": "templated: \"rakes twice and is gone\"",
+  "fix": "its own way to fight"
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "problem": "shoots those who run: the Inquisitors Bolt warden's hook",
+  "fix": "guards the stair she died on"
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "problem": "a siege arbalest as long as a man: the fifth boss with a crossbow as long as its bearer",
+  "fix": "a gallows-beam bow strung with the hangman's rope"
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "problem": "a many-barrelled gun held at the hip, the third with the Greenskins and Constructs bosses",
+  "fix": "two great blunderbusses"
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "problem": "a stack of slabs held against the chest, one raised: the Gargoyles masonry-hurler",
+  "fix": "the haunted house's pots and cleaver"
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "problem": "picks off the officers first and keeps a trophy: the Greenskins Sniper's hook",
+  "fix": "shoots her own flinchers"
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "problem": "a sea woman with a short whalebone bow and fish-tooth arrows, the same as the Eldritch Shooter normal; and a bow under a boss who fires her own fins",
+  "fix": "a scorpionfish merman who looses his own spines, like the Lionfish boss"
+ },
+ {
+  "type": "Demons",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "problem": "an ox-sized four-legged beast with a crest of quills: the Beasts porcupine boss",
+  "fix": "an upright winged fiend with three spined whip-tails"
+ },
+ {
+  "type": "Demons",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "problem": "templated: \"leaps, rakes and is gone before the blade turns\", as the Vampires bat",
+  "fix": "its own way to fight"
+ },
+ {
+  "type": "Demons",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "problem": "an open silk shirt to the waist, a sash, fitted breeches and tall boots: the Bandits Rogue boss's outfit",
+  "fix": "a slit sleeveless silk tunic and a gold-link belt"
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "problem": "a musclegut giant with a barrel-sized boulder over a loincloth and hide shorts: the Greenskins ogre Rock-Thrower",
+  "fix": "slabs of river ice and a bison-skull helm"
+ },
+ {
+  "type": "Vampires",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "problem": "templated: \"swoops, rakes and is gone before the blade turns\", as the Demons fiend",
+  "fix": "its own way to fight"
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "problem": "two hooked knives, as the Bandits cutthroat",
+  "fix": "stingray-spine daggers"
+ }
+]
