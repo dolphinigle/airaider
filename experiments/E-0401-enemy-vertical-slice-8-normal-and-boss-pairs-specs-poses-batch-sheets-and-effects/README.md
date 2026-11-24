@@ -1,0 +1,44 @@
+---
+id: E-0401
+title: Enemy vertical slice, 8 normal and boss pairs (specs, poses, Batch sheets, effects)
+date: 2026-11-24
+status: running
+type: lab
+question: Do eight Enemy Concepts pairs, written as specs and poses by the mercs' rules and drawn on Batch (a boss's splash first, its sheet from the splash), give a vertical slice of enemies that look right beside the mercs and carry the effects system?
+verdict:
+decisions: [D-1103]
+commit:
+---
+
+## Question
+
+The designer (D-1103 point 274), verbatim: "ok lets aim for vertical slice first. Pls choose several (eg 8 pairs of normal/boss = 16). design their concepts and poses, pls look at how we design the concepts/poses for mercs. Then, design their poses, again simialr to how we design for mercs. Pls follow their rules, if any, including variety rules. remember splash is ONLY for bosses. then use BATCH API to generate the samples, put particles as needed, then put in artifact and show me."
+
+What would change our minds: bosses that drift from their splash on the sheet, corpses that still read as asleep, painted effects creeping back, or figures that look out of place beside the mercs.
+
+## Setup
+
+- **The 8 pairs** (Enemy Concepts, https://claude.ai/artifact/BoHo26HZus33A5KR8j7aUK): three types, every class, the main item shapes (haft, thrown, shield, blade, focus, natural):
+  - Greenskins Heavyweight: Orc bruiser / Orc tusk warchief (haft); Thrower: Orc spearchucker / Ogre rock-thrower (thrown); Alchemist: Goblin bomber / Goblin bomb-king (thrown).
+  - Inquisitors Guardian: Shield brother / Dragonkin wall of saints (shield + haft); Frontline Mage: Orc burning blade / Pyre knight (blade); Single Target Wizard: Elf lightbearer / Grand inquisitor (focus).
+  - Slimes Sniper: Amber spitter / Long spitter (natural, mouth); Support Mage: Rose bud slime / Slime queen (natural / focus).
+  - 7 men, 6 women, 3 monsters; body types from the mercs' quotas (point 273); one bulge (the warchief, a third of the heavy bosses); splash poses all different (power stance with the axe planted, overhead twist, crouched leap, striding guard over the shield, diagonal lunge, twisting point at the viewer, cobra rear, throne lean).
+- **specs.json:** E-0393's foe spec fields plus rank, archetype and the splash fields. Poses by E-0206 `pose-writer-rules.md` (15-30 words, feet named, the weapon placed in every box, narrow boxes upright, raised things at head height or below, wind-ups inside the figure's width, the attack to the right in the wide box). The cast pair is the archetype's second move (a ground slam, a double throw, a brew, a braced shield push, a sword point, an open palm, a lob, a bloom).
+- **prompt.mjs:** a boss's splash is the mercs' splash-and-faces call (E-0206 `splashFacesPrompt`; a monster's adult line swapped for E-0393's monster line); every sheet is E-0393's third layout with E-0399's "clean" lines (no painted effects, point 261), a dead-not-asleep corpse line (E-0393's open point), the bulge phrase stripped (splash only); a boss's sheet takes its splash as the second input image, the style strip third.
+- **run.mjs:** Batch API, gpt-image-2.5-sunburst medium: `splash` (8 generations), `sheets` (8 normal edits; the 8 boss edits after their splashes), `poll`. No re-rolls, no per-image review (point 170); a context-free Opus read of six rendered prompts before the run (`prompts/`).
+- **After:** cut with `v5/scripts/cut-foe-sheets.py --exp E-0401`, read with `tools/fx-read.py` (foe3 layout, the archetype as the hint), shown in the E-0399 stand-in renderer with effects, and a gallery artifact.
+
+## Result
+
+Running. Submitted 2026-11-24 as run `s1`: the 8 boss splashes (batch `splash-s1-…`, generations) and the 8 normal sheets (batch `sheets-s1-…`, edits). At 29 min the splashes were 2 of 8 done (slower than E-0393's 6 min). The context-free read of six prompts found real faults, fixed before the run in prompt.mjs and specs.json: the "bombs at the belt" line added gear (now: only what the subject names); "no flying projectiles" clashed with a thrown item (now: a thrown weapon only just leaving the hand); human-only lines on slimes (hero proportions, chest and shoulders, garment tears, chest-up portraits, the outfit layers line; a `jelly` flag gives the slime queen the monster lines); big weapons and the boulder raised to head height in narrow boxes (now held at the side or across the chest); gear on the hidden far side (moved to the near side).
+
+## Verdict
+
+## Next
+
+The steps to finish, in order (each resumes):
+1. `node run.mjs poll s1` until both batches are saved (wait by the status word: `grep -E "^splash-s1-[0-9]+ (saved|completed|failed|expired)"`; the counts JSON contains the word "failed"). Saves `raw/s1/<id>-splash.png` and `<id>-sheet.png`.
+2. `node run.mjs sheets s1 all`: sends the 8 boss sheets (a boss's sheet takes its splash as the second input image; the normal ones are skipped as done). Poll again until saved.
+3. `./read.sh`: cuts every sheet (`cut-foe-sheets.py --exp E-0401` into `samples/frames`), reads all 16 with `tools/fx-read.py` (foe3, the archetype and gear as the hint) into `reads/`, builds `renderer/` (E-0399's stand-in renderer on these sets plus six E-0399 mercs as targets).
+4. A gallery page (each pair: the boss splash, both sheets' frames) plus the renderer, published as one artifact; Claude does not inspect the images one by one, a few at most.
+5. Costs from `cost.json` here; the result and verdict; the designer's read.
