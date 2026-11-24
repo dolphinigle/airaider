@@ -1,0 +1,287 @@
+"""The Unit Effects System's import read (docs/design/unit-effects-system.artifact.html part 2; D-1103 points 250-255; E-0399).
+
+One sprite set (a merc's or a foe's frames, each a transparent canvas facing right, the wide attack canvases sharing the normal
+canvas's left origin) is laid out as labelled cells, a 0-10 grid over each frame; ONE lean Haiku call per montage (the
+particles-read call: stream-json, no tools, no settings, no MCP) answers the body points, the held items (shape and its points, the
+swing point on attack, cast and work-b frames) and the sprite's own particle sources for every cell. Code checks every point against
+the frame's alpha mask and the rules of part 2, falls back where a point fails, derives the swing arcs, and writes <out>/<set>.fx.json
+and an overlay contact sheet <out>/<set>-overlay.jpg for the designer's gallery. Never run on many sets without the code checks; Claude
+does not inspect the overlays one by one (AGENTS.md: never read many images).
+
+  python3 tools/fx-read.py <out-dir> '<set-name>=<frames-dir>/<prefix>:<layout>[|<hint>]' ...     layout: merc | foe1 | foe3
+  hint: what the game knows of the set (its archetype or fight style), e.g. "a dragon: claws and jaws (natural), breath from the mouth"
+"""
+import json, os, re, subprocess, sys, tempfile, threading
+from concurrent.futures import ThreadPoolExecutor
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+from scipy import ndimage
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+TYPES = json.loads(subprocess.check_output(['node', '-e', "const P=require(process.argv[1]);console.log(JSON.stringify(Object.fromEntries(Object.entries(P.TYPES).map(([k,t])=>[k,t.sources.split(/[,(]/).slice(0,3).join(',').trim()]))))", os.path.join(HERE, '../docs/design/particles.js')], text=True))
+
+# the frames each layout reads, in montage groups (one Haiku call a group; each montage kept near 1.15 MP, the model's own input size)
+LAYOUTS = {
+    'merc': [['idle', 'idle-b', 'windup', 'attack', 'hurt', 'celebrate'], ['walk', 'walk-b', 'work', 'work-b', 'rest', 'leisure']],
+    'foe1': [['idle', 'idle-b', 'windup', 'attack', 'hurt', 'corpse', 'cast-windup', 'cast']],
+    'foe3': [['idle', 'idle-b', 'windup', 'attack', 'hurt', 'cry'], ['kneel', 'corpse', 'cast-windup', 'cast']],
+}
+PAIRS = [('windup', 'attack'), ('cast-windup', 'cast'), ('work', 'work-b')]  # the swing into the second frame starts at the first
+SWINGERS = {'blade', 'haft', 'point', 'flexible', 'unarmed', 'natural', 'companion'}
+END = {'blade': 'tip', 'point': 'tip', 'flexible': 'tip', 'haft': 'head', 'launcher': 'emit', 'focus': 'emit', 'shield': 'face', 'thrown': 'emit', 'unarmed': 'strike', 'natural': 'strike', 'companion': 'strike'}
+BODY = ['head', 'mouth', 'neck', 'chest', 'handF', 'handB', 'belt', 'ground']
+
+PROMPT = """This image shows {n} frames of ONE character sprite from a 2D side-view fantasy game, each frame in its own cell, labelled with its name above it ({names}). The character faces RIGHT in every frame. Each frame has its own thin grid: lines every tenth of that frame's width and height, numbered 0-10 from the frame's left edge and top edge. Give every point as [x, y] fractions of THAT frame (0 to 1; 5 on its grid is 0.5).
+
+For every cell give:
+- "points": head (centre of the head), mouth, neck, chest (centre of the chest), handF (the front hand, nearer the right), handB (the back hand), belt (the waist), ground (where the character stands on the ground, between the feet; for a flying or floating character, the spot on the ground directly under it). Leave out a point you cannot see, except ground.
+- "items": up to two things the character holds or strikes with, each {{"slot": "main" or "off", "shape": ..., and that shape's points}}. Shapes and their points:
+  blade (sword, dagger, saw, scythe): grip, tip | haft (axe, hammer, mace, club, pick, a staff swung): grip, head (the heavy end) | point (spear, rapier, needle, quill): grip, tip | flexible (whip, chain, flail, vine, tentacle): grip, tip | launcher (bow, crossbow, gun, sling): grip, emit (where the shot leaves) | focus (staff, wand, orb, tome, holy symbol used for magic): grip, emit (where the magic leaves) | shield: face (its centre), rim (its front edge) | thrown (bomb, flask, throwing knife): emit (the hand holding it) | unarmed (fist, kick, an open casting hand): strike | natural (claw, jaws, horn, stinger, tail; a breath's mouth; a slime's whole body): strike | companion (an animal fighting beside the character): strike.
+  A character with nothing in its hands that fights barehanded gets one unarmed item. A creature with no held weapon (a beast, a dragon, a slime, a plant) gives its natural or flexible striker as an item in EVERY cell, even at rest. A tool used for work (a pick, hammer, saw, ladle, needle) is an item too.
+- On the cells named attack, cast and work-b, every blade, haft, point, flexible, unarmed, natural or companion item also gets "swing": where its tip (or head or strike point) was HALFWAY through the motion that ends in this frame. The motion starts from the pose in the windup, cast-windup or work cell.
+- "sources": only what the drawing itself shows burning, glowing, dripping or smoking (a flaming weapon, glowing eyes, a lantern, a glowing collar, a pipe's smoke, a sleeper's head), each {{"type", "x", "y", "w", "h", "color"}} with x/y its centre and w/h its size as fractions of the frame, and a type from: {types}. Most cells have none. Plain metal, cloth and skin are not sources.
+
+{hint}Answer with only JSON: {{"cells": [{{"cell": "attack", "points": {{"head": [0.5, 0.2], "ground": [0.45, 0.98]}}, "items": [{{"slot": "main", "shape": "haft", "grip": [0.55, 0.45], "head": [0.8, 0.6], "swing": [0.75, 0.2]}}], "sources": []}}]}}"""
+
+
+def frame_paths(spec):
+    name, rest = spec.split('=', 1)
+    hint = ''
+    if '|' in rest: rest, hint = rest.split('|', 1)
+    base, layout = rest.rsplit(':', 1)
+    d, prefix = os.path.split(base)
+    groups = []
+    for g in LAYOUTS[layout]:
+        roles = [r for r in g if os.path.exists(os.path.join(d, f'{prefix}-{r}.webp'))]
+        if roles: groups.append([(r, os.path.join(d, f'{prefix}-{r}.webp')) for r in roles])
+    return name, layout, groups, hint
+
+
+def montage(group, out):
+    ims = [(r, Image.open(p).convert('RGBA')) for r, p in group]
+    H0 = max(im.height for _, im in ims)
+    # rows of cells, each frame at one scale; pick the scale so the montage is about 1.15 MP
+    for s in [x / 100 for x in range(90, 15, -2)]:
+        W = 1500; rows, row, x = [], [], 0
+        for r, im in ims:
+            w = int(im.width * s) + 12
+            if row and x + w > W: rows.append(row); row, x = [], 0
+            row.append((r, im)); x += w
+        rows.append(row)
+        Ht = len(rows) * (int(H0 * s) + 34)
+        Wt = max(sum(int(im.width * s) + 12 for _, im in rw) for rw in rows)
+        if Wt * Ht <= 1_150_000: break
+    canvas = Image.new('RGB', (Wt, Ht), (128, 128, 128)); d = ImageDraw.Draw(canvas)
+    try:
+        f = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 20); g = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 11)
+    except Exception:
+        f = g = ImageFont.load_default()
+    y = 0
+    for rw in rows:
+        x = 0
+        for r, im in rw:
+            w, h = int(im.width * s), int(im.height * s)
+            d.text((x + 6, y + 4), r, fill=(255, 255, 0), font=f, stroke_width=3, stroke_fill=(0, 0, 0))
+            top = y + 30
+            canvas.paste(im.resize((w, h)), (x + 6, top), im.resize((w, h)))
+            for i in range(11):
+                gx, gy = x + 6 + round(i * (w - 1) / 10), top + round(i * (h - 1) / 10)
+                d.line([(gx, top), (gx, top + h)], fill=(0, 230, 230), width=1); d.line([(x + 6, gy), (x + 6 + w, gy)], fill=(0, 230, 230), width=1)
+                if i % 5 == 0:
+                    d.text((gx + 2, top + 2), str(i), fill=(0, 255, 255), font=g, stroke_width=2, stroke_fill=(0, 0, 0))
+                    d.text((x + 8, gy + 1), str(i), fill=(0, 255, 255), font=g, stroke_width=2, stroke_fill=(0, 0, 0))
+            x += w + 12
+        y += int(H0 * s) + 34
+    canvas.save(out, quality=88)
+
+
+def ask(img, roles, hint=''):
+    import base64
+    # the hint is what the game already knows of the set at import (its archetype or fight style, E-0399): it steers the shapes
+    prompt = PROMPT.format(n=len(roles), names=', '.join(roles), types=', '.join(f'{k} ({v})' for k, v in TYPES.items()), hint=f'What this character is: {hint}\n\n' if hint else '')
+    msg = {'type': 'user', 'message': {'role': 'user', 'content': [
+        {'type': 'image', 'source': {'type': 'base64', 'media_type': 'image/jpeg', 'data': base64.b64encode(open(img, 'rb').read()).decode()}},
+        {'type': 'text', 'text': prompt}]}}
+    work = tempfile.mkdtemp(prefix='fx-read-')
+    for attempt in range(2):
+        try:
+            out = subprocess.run(['claude', '-p', '--model', 'haiku', '--input-format', 'stream-json', '--output-format', 'stream-json', '--verbose', '--tools', '',
+                                  '--strict-mcp-config', '--disable-slash-commands', '--no-session-persistence', '--system-prompt',
+                                  'You locate points on game character sprites and answer with JSON only.'],
+                                 input=json.dumps(msg) + '\n', capture_output=True, text=True, cwd=work, timeout=240).stdout
+            res = [json.loads(l) for l in out.strip().split('\n') if l.strip()]
+            res = [o for o in res if o.get('type') == 'result'][-1]
+            m = re.search(r'\{[\s\S]*\}', str(res['result']))
+            return json.loads(m.group(0)), res.get('total_cost_usd', 0)
+        except Exception as e:
+            err = str(e)[:200]
+    return {'error': err}, 0
+
+
+def check(role, path, cell):
+    """Code checks (part 2): points on the mask, ground at the figure's foot, fallbacks from the outline. Pixels of this frame."""
+    im = Image.open(path).convert('RGBA'); W, H = im.size
+    a = np.asarray(im.getchannel('A')) > 40
+    ys, xs = np.nonzero(a)
+    box = [int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())] if len(xs) else [0, 0, W, H]
+    dist = ndimage.distance_transform_edt(~a)
+    tol = 0.02 * max(box[2] - box[0], box[3] - box[1])
+    P = lambda v: [v[0] * W, v[1] * H]
+    on = lambda p, k=1: 0 <= p[0] < W and 0 <= p[1] < H and dist[int(p[1]), int(p[0])] <= tol * k
+    flags, pts = [], {}
+    for k, v in (cell.get('points') or {}).items():
+        if k not in BODY or not (isinstance(v, list) and len(v) == 2): continue
+        p = P(v)
+        if k == 'ground':
+            ok = p[1] >= box[3] - 0.04 * (box[3] - box[1]) and box[0] - tol <= p[0] <= box[2] + tol
+        else:
+            ok = on(p)
+        if ok: pts[k] = p
+        else: flags.append(f'{role}: {k} off the figure')
+    hgt = box[3] - box[1]; cx = (box[0] + box[2]) / 2
+    for k, fb in [('head', [cx, box[1] + 0.1 * hgt]), ('chest', [cx, box[1] + 0.38 * hgt]), ('ground', [cx, box[3]])]:
+        if k not in pts: pts[k] = fb; pts.setdefault('_fallback', []).append(k)
+    items = []
+    for it in (cell.get('items') or [])[:2]:
+        sh = it.get('shape')
+        if sh not in END: flags.append(f'{role}: unknown shape {sh}'); continue
+        q = {'slot': it.get('slot', 'main'), 'shape': sh, 'ok': True}
+        for k in ['grip', 'tip', 'head', 'emit', 'face', 'rim', 'strike', 'swing']:
+            v = it.get(k)
+            if isinstance(v, list) and len(v) == 2: q[k] = P(v)
+        e = END[sh]
+        if e not in q: q['ok'] = False; flags.append(f'{role}: {sh} has no {e}')
+        for k in ['grip', 'tip', 'head', 'face', 'rim', 'strike']:
+            if k in q and not on(q[k]): q['ok'] = False; flags.append(f'{role}: {sh} {k} off the figure')
+        if 'emit' in q and not on(q['emit'], 2): q['ok'] = False; flags.append(f'{role}: {sh} emit off the figure')
+        if 'grip' in q and any(h in pts for h in ['handF', 'handB']):
+            dh = min(np.hypot(q['grip'][0] - pts[h][0], q['grip'][1] - pts[h][1]) for h in ['handF', 'handB'] if h in pts)
+            if dh > 0.1 * hgt: flags.append(f'{role}: {sh} grip far from a hand')
+        items.append(q)
+    srcs = [s for s in (cell.get('sources') or []) if s.get('type') in TYPES]
+    return {'role': role, 'size': [W, H], 'box': box, 'low': box[3], 'front': box[2], 'points': pts, 'items': items, 'sources': srcs}, flags
+
+
+def derive(frames, flags):
+    """Item lengths across frames, shape per slot, facing, and the swing arcs through the read points (part 6)."""
+    # an item is known by its shape across frames (a frame may hold a second thing, a bomb to throw, in either hand); its length is
+    # checked only on upright poses, where it isn't foreshortened (E-0399: corpse, kneel and hurt tripped the check falsely)
+    by_shape = {}
+    for f in frames.values():
+        for it in f['items']:
+            by_shape.setdefault(it['shape'], []).append((f['role'], it))
+    UPRIGHT = {'idle', 'idle-b', 'windup', 'walk', 'walk-b', 'celebrate', 'cast-windup'}
+    for shape, lst in by_shape.items():
+        L = [(r, np.hypot(it[END[shape]][0] - it['grip'][0], it[END[shape]][1] - it['grip'][1])) for r, it in lst if r in UPRIGHT and 'grip' in it and END[shape] in it and shape in {'blade', 'haft', 'point', 'launcher', 'focus'}]
+        if len(L) >= 3:
+            med = float(np.median([l for _, l in L]))
+            for r, l in L:
+                if med and abs(l - med) > 0.35 * med: flags.append(f'{r}: {shape} length {l / med:.2f}x its median')
+    arcs = {}
+    for a, b in PAIRS:
+        if a not in frames or b not in frames: continue
+        fa, fb = frames[a], frames[b]
+        for it in fb['items']:
+            if it['shape'] not in SWINGERS or not it['ok']: continue
+            e = END[it['shape']]
+            prev = next((j for j in fa['items'] if j['shape'] == it['shape'] and END[j['shape']] in j), None)
+            if not prev or e not in it: continue
+            p0, p2 = prev[END[prev['shape']]], it[e]
+            hgt = fb['box'][3] - fb['box'][1]
+            travel = float(np.hypot(p2[0] - p0[0], p2[1] - p0[1]))
+            arc = {'item': it['slot'], 'shape': it['shape'], 'from': p0, 'to': p2, 'travel': round(travel / hgt, 3), 'trail': travel > 0.15 * hgt}
+            if it.get('swing'):
+                v = it['swing']; d0, d2 = np.hypot(v[0] - p0[0], v[1] - p0[1]), np.hypot(v[0] - p2[0], v[1] - p2[1])
+                if travel and d0 < 1.3 * travel and d2 < 1.3 * travel and min(d0, d2) > 0.1 * travel: arc['via'] = v
+                else: flags.append(f'{b}: swing point not between the tips')
+            if 'via' not in arc:  # the fallback: an arc round the grip hand
+                g = it.get('grip') or fb['points'].get('handF') or fb['points']['chest']
+                arc['pivot'] = g
+            if b in ('attack', 'cast') and p2[0] < fb['points']['chest'][0] - 0.05 * hgt: flags.append(f'{b}: {it["shape"]} ends behind the chest')
+            arcs[b + ':' + it['shape']] = arc
+    return arcs
+
+
+def overlay(frames, arcs, flags, out, name):
+    cells = []
+    for f in frames.values():
+        im = Image.open(f['_path']).convert('RGBA'); bg = Image.new('RGBA', im.size, (110, 112, 118, 255)); bg.alpha_composite(im); d = ImageDraw.Draw(bg)
+        R = max(4, im.height // 90)
+        for k, p in f['points'].items():
+            if k.startswith('_'): continue
+            col = (255, 80, 80) if k in f['points'].get('_fallback', []) else (255, 210, 40)
+            d.ellipse([p[0] - R, p[1] - R, p[0] + R, p[1] + R], fill=col, outline=(0, 0, 0))
+            d.text((p[0] + R + 2, p[1] - R), k, fill=(255, 255, 255), stroke_width=2, stroke_fill=(0, 0, 0))
+        for it in f['items']:
+            col = (60, 220, 255) if it['ok'] else (255, 60, 60)
+            e = END[it['shape']]
+            if 'grip' in it and e in it: d.line([tuple(it['grip']), tuple(it[e])], fill=col, width=R)
+            for k in ['grip', e, 'rim']:
+                if k in it: d.ellipse([it[k][0] - R, it[k][1] - R, it[k][0] + R, it[k][1] + R], fill=col, outline=(0, 0, 0))
+            if e in it: d.text((it[e][0] + R + 2, it[e][1]), f"{it['slot']} {it['shape']}", fill=col, stroke_width=2, stroke_fill=(0, 0, 0))
+        for key, arc in arcs.items():
+            if key.split(':')[0] != f['role']: continue
+            p0, p2 = arc['from'], arc['to']
+            if 'via' in arc:
+                v = arc['via']; c = [2 * v[0] - (p0[0] + p2[0]) / 2, 2 * v[1] - (p0[1] + p2[1]) / 2]  # the quadratic through the three points
+                pts = [((1 - t) ** 2 * p0[0] + 2 * (1 - t) * t * c[0] + t * t * p2[0], (1 - t) ** 2 * p0[1] + 2 * (1 - t) * t * c[1] + t * t * p2[1]) for t in np.linspace(0, 1, 30)]
+            else:
+                g = arc['pivot']; r0, r2 = np.hypot(p0[0] - g[0], p0[1] - g[1]), np.hypot(p2[0] - g[0], p2[1] - g[1])
+                a0, a2 = np.arctan2(p0[1] - g[1], p0[0] - g[0]), np.arctan2(p2[1] - g[1], p2[0] - g[0])
+                if a2 - a0 > np.pi: a2 -= 2 * np.pi
+                if a0 - a2 > np.pi: a2 += 2 * np.pi
+                pts = [(g[0] + (r0 + (r2 - r0) * t) * np.cos(a0 + (a2 - a0) * t), g[1] + (r0 + (r2 - r0) * t) * np.sin(a0 + (a2 - a0) * t)) for t in np.linspace(0, 1, 30)]
+            d.line(pts, fill=(255, 120, 30) if arc['trail'] else (180, 180, 180), width=R)
+        bg = bg.convert('RGB'); s = 300 / bg.height
+        cells.append((f['role'], bg.resize((int(bg.width * s), 300))))
+    W = sum(c.width for _, c in cells) + 8 * len(cells)
+    rows, row, x = [], [], 0
+    for r, c in cells:
+        if row and x + c.width > 1600: rows.append(row); row, x = [], 0
+        row.append((r, c)); x += c.width + 8
+    rows.append(row)
+    sheet = Image.new('RGB', (min(1600, W), len(rows) * 330 + 30 + 16 * min(len(flags), 12)), (30, 32, 38)); d = ImageDraw.Draw(sheet)
+    d.text((8, 6), f'{name}: {len(flags)} flags', fill=(255, 255, 255))
+    y = 26
+    for rw in rows:
+        x = 0
+        for r, c in rw:
+            sheet.paste(c, (x, y + 18)); d.text((x + 4, y + 2), r, fill=(255, 230, 120)); x += c.width + 8
+        y += 330
+    for i, fl in enumerate(flags[:12]): d.text((8, y + 4 + 16 * i), fl, fill=(255, 140, 140))
+    sheet.save(out, quality=85)
+
+
+def run(spec, outdir):
+    name, layout, groups, hint = frame_paths(spec)
+    frames, flags, cost, fails = {}, [], 0.0, 0
+    for g in groups:
+        tmp = os.path.join(tempfile.mkdtemp(prefix='fx-m-'), 'm.jpg'); montage(g, tmp)
+        ans, c = ask(tmp, [r for r, _ in g], hint); cost += c or 0
+        if 'error' in ans: fails += 1; flags.append(f'read failed: {ans["error"]}'); continue
+        cells = {c.get('cell'): c for c in ans.get('cells', [])}
+        for r, p in g:
+            if r not in cells: flags.append(f'{r}: not answered'); continue
+            f, fl = check(r, p, cells[r]); f['_path'] = p; frames[r] = f; flags += fl
+    arcs = derive(frames, flags)
+    overlay(frames, arcs, flags, os.path.join(outdir, f'{name}-overlay.jpg'), name)
+    for f in frames.values(): f.pop('_path', None)
+    rnd = lambda o: [round(v, 1) for v in o] if isinstance(o, list) and o and isinstance(o[0], float) else o
+    for f in frames.values():
+        f['points'] = {k: rnd(v) for k, v in f['points'].items()}
+        for it in f['items']:
+            for k in list(it): it[k] = rnd(it[k])
+    json.dump({'v': 1, 'set': name, 'layout': layout, 'frames': frames, 'arcs': arcs, 'checks': {'ok': not flags, 'flags': flags}, 'cost': round(cost, 4)},
+              open(os.path.join(outdir, f'{name}.fx.json'), 'w'), indent=1, default=float)
+    n_pts = sum(len([k for k in f['points'] if not k.startswith('_')]) for f in frames.values())
+    n_fb = sum(len(f['points'].get('_fallback', [])) for f in frames.values())
+    print(f'{name}: {len(frames)} frames, {n_pts} points ({n_fb} fallback), {sum(len(f["items"]) for f in frames.values())} items, {len(arcs)} arcs ({sum(a["trail"] for a in arcs.values())} trails), {len(flags)} flags, ${cost:.4f}', flush=True)
+    return cost
+
+
+if __name__ == '__main__':
+    outdir, specs = sys.argv[1], sys.argv[2:]
+    os.makedirs(outdir, exist_ok=True)
+    with ThreadPoolExecutor(int(os.environ.get('READS', 3))) as ex:
+        total = sum(ex.map(lambda s: run(s, outdir), specs))
+    print(f'total ${total:.4f}')

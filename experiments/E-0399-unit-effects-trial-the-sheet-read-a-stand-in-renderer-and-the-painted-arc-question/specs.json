@@ -1,0 +1,194 @@
+{
+ "greenskins-slight": {
+  "type": "Greenskins",
+  "name": "Orc bruiser",
+  "people": true,
+  "gender": "man",
+  "height_cm": 205,
+  "body": "a huge muscular build, broad shoulders and thick arms, olive-green skin",
+  "face": "a handsome orc face: olive-green skin, two short ivory tusks from the lower jaw, a black topknot with shaved sides, amber eyes, a strong brow",
+  "expression": "a cocky tusked grin",
+  "personality": "brash, loud, loves a brawl",
+  "details": "a bone ring in one ear, a white war-paint stripe across the nose",
+  "clothes": "a spiked iron pauldron on the left shoulder, a crossed leather strap harness over his bare chest, a wide leather belt with nothing hanging from it, baggy brown trousers, wrapped shins, heavy hide boots",
+  "gear": "a huge iron cleaver-axe",
+  "colors": [
+   "olive green",
+   "rust brown",
+   "iron grey"
+  ],
+  "poses": {
+   "splash": "a wide power stance, feet planted apart, the cleaver-axe swung up diagonally across the panel in both hands, grinning at the viewer",
+   "idle": "feet planted wide, knees bent, the cleaver-axe held upright in his right hand beside him, its head at shoulder height, the left fist at his hip",
+   "hurt": "staggering back on his left foot, the cleaver-axe dropped low in his right hand, the left arm raised to guard, wincing",
+   "cry": "feet planted wide, chest thrust out, the cleaver-axe raised in his right fist to head height, the left fist clenched at his side, mouth wide in a roaring war cry",
+   "kneel": "down on his right knee, the left foot planted, leaning on the cleaver-axe planted upright beside him, the left hand on his thigh, panting, glaring right",
+   "windup": "feet planted wide, both hands gripping the cleaver-axe upright behind his right shoulder, the blade pointing up, his body coiled, teeth bared",
+   "attack": "a lunge to the right, front foot stamped forward, the cleaver-axe swung level in both hands at full reach, past the end of its swing, one thin faint white motion arc behind the cleaver-axe",
+   "corpse": "slumped dead in a twisted heap, legs folded under him, one arm flung out limp, the head lolled to one side, eyes shut tight, the cleaver-axe dropped beside him",
+   "castWindup": "feet planted apart, a round clay fire bomb held up at head height in his left hand, its fuse sparking, the cleaver-axe upright in his right hand",
+   "cast": "feet planted apart, the left arm thrown forward at full reach, the hand just opened as the clay bomb leaves it, the bomb a hand-width past the fingers, the cleaver-axe in his right hand"
+  },
+  "_variant": "slight",
+  "_arc": "behind the cleaver-axe"
+ },
+ "greenskins-clean": {
+  "type": "Greenskins",
+  "name": "Orc bruiser",
+  "people": true,
+  "gender": "man",
+  "height_cm": 205,
+  "body": "a huge muscular build, broad shoulders and thick arms, olive-green skin",
+  "face": "a handsome orc face: olive-green skin, two short ivory tusks from the lower jaw, a black topknot with shaved sides, amber eyes, a strong brow",
+  "expression": "a cocky tusked grin",
+  "personality": "brash, loud, loves a brawl",
+  "details": "a bone ring in one ear, a white war-paint stripe across the nose",
+  "clothes": "a spiked iron pauldron on the left shoulder, a crossed leather strap harness over his bare chest, a wide leather belt with nothing hanging from it, baggy brown trousers, wrapped shins, heavy hide boots",
+  "gear": "a huge iron cleaver-axe",
+  "colors": [
+   "olive green",
+   "rust brown",
+   "iron grey"
+  ],
+  "poses": {
+   "splash": "a wide power stance, feet planted apart, the cleaver-axe swung up diagonally across the panel in both hands, grinning at the viewer",
+   "idle": "feet planted wide, knees bent, the cleaver-axe held upright in his right hand beside him, its head at shoulder height, the left fist at his hip",
+   "hurt": "staggering back on his left foot, the cleaver-axe dropped low in his right hand, the left arm raised to guard, wincing",
+   "cry": "feet planted wide, chest thrust out, the cleaver-axe raised in his right fist to head height, the left fist clenched at his side, mouth wide in a roaring war cry",
+   "kneel": "down on his right knee, the left foot planted, leaning on the cleaver-axe planted upright beside him, the left hand on his thigh, panting, glaring right",
+   "windup": "feet planted wide, both hands gripping the cleaver-axe upright behind his right shoulder, the blade pointing up, his body coiled, teeth bared",
+   "attack": "a lunge to the right, front foot stamped forward, the cleaver-axe swung level in both hands at full reach, past the end of its swing",
+   "corpse": "slumped dead in a twisted heap, legs folded under him, one arm flung out limp, the head lolled to one side, eyes shut tight, the cleaver-axe dropped beside him",
+   "castWindup": "feet planted apart, a round clay fire bomb held up at head height in his left hand, its fuse sparking, the cleaver-axe upright in his right hand",
+   "cast": "feet planted apart, the left arm thrown forward at full reach, the hand just opened as the clay bomb leaves it, the bomb a hand-width past the fingers, the cleaver-axe in his right hand"
+  },
+  "_variant": "clean",
+  "_arc": "behind the cleaver-axe"
+ },
+ "skeletons-slight": {
+  "type": "Skeletons",
+  "name": "Skeleton warrior",
+  "people": false,
+  "height_cm": 180,
+  "body": "a lean skeleton of clean ivory bones, a grinning skull, cold blue lights in the eye sockets",
+  "face": "a clean ivory skull with a grinning jaw and two cold blue glowing eye lights",
+  "expression": "a rattling grin",
+  "personality": "relentless, silent, dutiful",
+  "details": "a dented rusted iron helmet with a short red plume",
+  "clothes": "a rusted iron breastplate strapped over the ribcage, a torn dark-blue tabard hanging from it, a short mail skirt at the hips",
+  "gear": "a notched iron short sword and a round wooden shield with an iron rim",
+  "colors": [
+   "ivory",
+   "rust brown",
+   "dark blue"
+  ],
+  "poses": {
+   "splash": "a guard stance braced wide, the round shield raised before the chest, the sword drawn back above the helmet, the skull turned to the viewer",
+   "idle": "standing braced, bony feet apart, the round shield held in front on the left arm, the short sword in the right hand pointing up beside the shoulder",
+   "hurt": "knocked back onto one foot, the shield arm flung wide, the skull tilted back, a few bone chips flying",
+   "cry": "feet planted apart, the short sword raised to head height, the round shield thrust forward on the left arm, the jaw wide open in a rattling shriek, eye lights blazing",
+   "kneel": "down on one bony knee, the other foot planted, the round shield braced in front on the left arm, the short sword low in the right hand, eye lights flickering",
+   "windup": "feet apart, the shield forward on the left arm, the sword drawn back upright beside the helmet in the right hand, the body twisted to strike",
+   "attack": "a lunge to the right, front foot forward, the shield tucked to the chest, the short sword thrust straight out right at full reach, one thin faint white motion arc behind the sword",
+   "corpse": "a collapsed pile of loose ivory bones, the dented helmet on top, the skull tipped on its side with dark empty eye sockets, the sword and round shield dropped beside it",
+   "castWindup": "feet apart, the shield held low on the left arm, the sword raised upright before the face in the right hand",
+   "cast": "feet apart, the sword swept forward to the right at full reach, pointing at the enemy, the shield on the left arm"
+  },
+  "_variant": "slight",
+  "_arc": "behind the sword"
+ },
+ "skeletons-clean": {
+  "type": "Skeletons",
+  "name": "Skeleton warrior",
+  "people": false,
+  "height_cm": 180,
+  "body": "a lean skeleton of clean ivory bones, a grinning skull, cold blue lights in the eye sockets",
+  "face": "a clean ivory skull with a grinning jaw and two cold blue glowing eye lights",
+  "expression": "a rattling grin",
+  "personality": "relentless, silent, dutiful",
+  "details": "a dented rusted iron helmet with a short red plume",
+  "clothes": "a rusted iron breastplate strapped over the ribcage, a torn dark-blue tabard hanging from it, a short mail skirt at the hips",
+  "gear": "a notched iron short sword and a round wooden shield with an iron rim",
+  "colors": [
+   "ivory",
+   "rust brown",
+   "dark blue"
+  ],
+  "poses": {
+   "splash": "a guard stance braced wide, the round shield raised before the chest, the sword drawn back above the helmet, the skull turned to the viewer",
+   "idle": "standing braced, bony feet apart, the round shield held in front on the left arm, the short sword in the right hand pointing up beside the shoulder",
+   "hurt": "knocked back onto one foot, the shield arm flung wide, the skull tilted back, a few bone chips flying",
+   "cry": "feet planted apart, the short sword raised to head height, the round shield thrust forward on the left arm, the jaw wide open in a rattling shriek, eye lights blazing",
+   "kneel": "down on one bony knee, the other foot planted, the round shield braced in front on the left arm, the short sword low in the right hand, eye lights flickering",
+   "windup": "feet apart, the shield forward on the left arm, the sword drawn back upright beside the helmet in the right hand, the body twisted to strike",
+   "attack": "a lunge to the right, front foot forward, the shield tucked to the chest, the short sword thrust straight out right at full reach",
+   "corpse": "a collapsed pile of loose ivory bones, the dented helmet on top, the skull tipped on its side with dark empty eye sockets, the sword and round shield dropped beside it",
+   "castWindup": "feet apart, the shield held low on the left arm, the sword raised upright before the face in the right hand",
+   "cast": "feet apart, the sword swept forward to the right at full reach, pointing at the enemy, the shield on the left arm"
+  },
+  "_variant": "clean",
+  "_arc": "behind the sword"
+ },
+ "dragons-slight": {
+  "type": "Dragons",
+  "name": "Red drake",
+  "people": false,
+  "height_cm": 270,
+  "body": "a rearing red drake standing upright on its strong hind legs, a muscular scaled body, a long tail curling on the ground, wings folded tight against its back, clawed forelegs",
+  "face": "a horned dragon head with a long snout, glowing orange eyes and a row of small spikes down the neck",
+  "expression": "a smoldering snarl, smoke curling from the nostrils",
+  "personality": "proud, greedy, fierce",
+  "details": "a cream-colored scaled belly, an ember glow between its teeth",
+  "gear": "its own claws, jaws and fire breath",
+  "colors": [
+   "crimson red",
+   "cream",
+   "gold"
+  ],
+  "poses": {
+   "splash": "rearing high on its hind legs, the wings spread wide across the panel, the tail curling around, the head turned to the viewer, fire curling from the jaws",
+   "idle": "standing upright on its hind legs, feet apart, the tail curled on the ground, wings folded tight, clawed forelegs before its chest, smoke from its nostrils",
+   "hurt": "on its hind legs, recoiling, wings half open, the head jerked back, a few scales flying, the tail on the ground",
+   "cry": "upright on its hind legs, feet planted, chest out, wings half raised close to its back, the head thrown back in a roar, a burst of flame from the jaws",
+   "kneel": "sagged down on its haunches, hind legs bent, one clawed foreleg braced on the ground, wings drooping, the head low and facing right, smoke from its nostrils",
+   "windup": "on its hind legs, feet planted, wings folded, the right clawed foreleg drawn back beside its head, jaws open",
+   "attack": "lunging right on its hind legs, wings folded, the right clawed foreleg swiped out at full reach, jaws snapping, one thin faint white motion arc behind the swiping claws",
+   "corpse": "collapsed dead in a twisted heap, the neck bent limp over its body, the head lolled on the ground with eyes shut tight, the wings crumpled, the tail slack",
+   "castWindup": "on its hind legs, wings folded tight, the head and neck drawn back upright, chest swelling, jaws parted",
+   "cast": "on its hind legs, neck thrust forward to the right, jaws open wide as if roaring, the throat stretched"
+  },
+  "_variant": "slight",
+  "_arc": "behind the swiping claws"
+ },
+ "dragons-clean": {
+  "type": "Dragons",
+  "name": "Red drake",
+  "people": false,
+  "height_cm": 270,
+  "body": "a rearing red drake standing upright on its strong hind legs, a muscular scaled body, a long tail curling on the ground, wings folded tight against its back, clawed forelegs",
+  "face": "a horned dragon head with a long snout, glowing orange eyes and a row of small spikes down the neck",
+  "expression": "a smoldering snarl, smoke curling from the nostrils",
+  "personality": "proud, greedy, fierce",
+  "details": "a cream-colored scaled belly, an ember glow between its teeth",
+  "gear": "its own claws, jaws and fire breath",
+  "colors": [
+   "crimson red",
+   "cream",
+   "gold"
+  ],
+  "poses": {
+   "splash": "rearing high on its hind legs, the wings spread wide across the panel, the tail curling around, the head turned to the viewer, fire curling from the jaws",
+   "idle": "standing upright on its hind legs, feet apart, the tail curled on the ground, wings folded tight, clawed forelegs before its chest, smoke from its nostrils",
+   "hurt": "on its hind legs, recoiling, wings half open, the head jerked back, a few scales flying, the tail on the ground",
+   "cry": "upright on its hind legs, feet planted, chest out, wings half raised close to its back, the head thrown back in a roar, a burst of flame from the jaws",
+   "kneel": "sagged down on its haunches, hind legs bent, one clawed foreleg braced on the ground, wings drooping, the head low and facing right, smoke from its nostrils",
+   "windup": "on its hind legs, feet planted, wings folded, the right clawed foreleg drawn back beside its head, jaws open",
+   "attack": "lunging right on its hind legs, wings folded, the right clawed foreleg swiped out at full reach, jaws snapping",
+   "corpse": "collapsed dead in a twisted heap, the neck bent limp over its body, the head lolled on the ground with eyes shut tight, the wings crumpled, the tail slack",
+   "castWindup": "on its hind legs, wings folded tight, the head and neck drawn back upright, chest swelling, jaws parted",
+   "cast": "on its hind legs, neck thrust forward to the right, jaws open wide as if roaring, the throat stretched"
+  },
+  "_variant": "clean",
+  "_arc": "behind the swiping claws"
+ }
+}

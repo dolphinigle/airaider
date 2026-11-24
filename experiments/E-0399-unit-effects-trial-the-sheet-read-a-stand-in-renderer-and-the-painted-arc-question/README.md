@@ -1,0 +1,38 @@
+---
+id: E-0399
+title: Unit effects trial: the sheet read, a stand-in renderer, and the painted-arc question
+date: 2026-11-24
+status: running
+type: lab
+question: Does one cheap read per sprite sheet give the points the Unit Effects System needs (body points, held items with shapes, swing points, the ground point), well enough for code checks to pass, and do the effects drawn from them look right to the designer?
+verdict:
+decisions: [D-1103]
+commit:
+---
+
+## Question
+
+The designer, verbatim (D-1103 point 255): "ok go ahead and trial." The trial is part 13 of the Unit Effects System (docs/design/unit-effects-system.artifact.html, https://claude.ai/artifact/TNVFvjzDNunAumXZtJTQWR; D-1103 points 250-255).
+
+## Method
+
+1. **The read** (`tools/fx-read.mjs`): each frame set is laid out as one montage, every cell labelled with its role and a 0-10 grid; one lean Haiku call (the particles-read call) answers JSON for every cell: the body points, up to two held items (shape and its points, the swing point on attack and work-b), and the sprite's own particle sources. Code checks every point against the frame's alpha mask and the rules of part 2, with fallbacks; the result is `<set>.fx.json`.
+   - Foes, third layout (E-0393 samples): greenskins (haft), dragons (natural, breath), slimes (the whole body), beasts (natural), skeletons.
+   - Foes, first layout (v5 per-type frames): cultists (magic focus), mermen, constructs, plants (flexible), soldiers.
+   - Mercs (v5 v3 frames): weapon-and-shield, bow, fire-magic, animal-companion, mining, two-handed-heavy.
+2. **The overlays**: the points drawn on the frames in a contact sheet, for the designer (Claude never inspects the set image by image; a few while building the tool).
+3. **The stand-in renderer**: a page with every delivery, trail, projectile, impact and a work loop, drawn from the reads.
+4. **The painted-arc question**: a few sheets drawn with a slight painted arc and with none, side by side.
+
+## Result
+
+**Step 1, the read** (`tools/fx-read.py`, 2026-11-24): 16 sets (10 foes, 6 mercs) and the 6 painted-arc sets, 22 in all, $0.149 (about $0.0066 a set: two montage calls of about $0.003, four times the estimate; 1,104 foe sheets would cost about $7).
+- **Held weapons read reliably.** Axes (haft), swords with shields, spears (point), bows and the construct's cannon (launcher) are found in nearly every frame, and every attack swing of a held weapon got the three-point arc (wind-up tip, the read swing point, attack tip). Greenskins checked on its overlay (one image, while building the tool): the body points, the axe's grip-to-head line in every frame and the swing arc are where they belong; the cast frames are a bomb throw, read as a thrown item and then the throwing hand.
+- **Natural attackers are weak.** Slimes got no arc, the dragons' claws are named in only 3 of 10 frames in one painted set, and the plants' vines in 4 of 8: the striking part is named in some frames only.
+- **Some merc sets were confused.** The animal companion was read as a magic focus in 12 frames and a companion in 1; the fire mage's hand flame as a thrown item.
+- **Checks.** The first version's flags were mostly false (a bomb in the other hand counted as a different slot; foreshortened poses tripped the length check); items are now known by shape across frames and lengths are checked on upright poses only.
+- **The fix, tried: the archetype hint.** The game knows each set's archetype or fight style at import, so `fx-read.py` takes it as a hint (`name=frames:layout|hint`), and the prompt asks a creature for its natural striker in every frame. The six weak sets re-read ($0.037; the first reads kept in `reads-v1/`): dragons' claws in 10 of 10 frames (was 8) with both arcs; the clean dragon sheet 10 of 10 (was 3); slimes 10 of 10 with arcs (was none); plants' vines in 6 frames (was 2); the animal companion in 8 frames with an arc (was 1); the fire mage's open hand in 8 frames with an arc (was read as thrown). The shipped read takes the hint from the foe's archetype and type, and the merc's fight style.
+
+**Step 3, the painted-arc sheets** (`painted.mjs`, direct, $0.179): Greenskins, Skeletons and Dragons, each drawn "slight" (one faint plain arc on the attack) and "clean" (no painted effect), with the four sprite-prompt lines and E-0393's effect clauses reworded; cut with `v5/scripts/cut-foe-sheets.py painted --exp E-0399 --out frames` (the dragons' attack and cast touch the canvas edge).
+
+**Step 2, the stand-in renderer:** being built.

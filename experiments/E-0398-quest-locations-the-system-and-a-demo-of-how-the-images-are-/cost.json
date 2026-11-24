@@ -88769,5 +88769,685 @@
    "total_tokens": 1744
   },
   "cost": 0.01298
+ },
+ {
+  "at": "2026-11-24T06:43:01.665Z",
+  "round": "bulk",
+  "tag": "mountains-frozen-north/slavers/room-quarry-road",
+  "batch": "batch_6b050f4a9f3c81909c455453ff095679",
+  "usage": {
+   "input_tokens": 428,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 428
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 730
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T06:43:01.674Z",
+  "round": "bulk",
+  "tag": "mountains-frozen-north/slavers/room-cutting-face",
+  "batch": "batch_6b050f4a9f3c81909c455453ff095679",
+  "usage": {
+   "input_tokens": 433,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 433
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 735
+  },
+  "cost": 0.00561
+ },
+ {
+  "at": "2026-11-24T06:43:01.683Z",
+  "round": "bulk",
+  "tag": "mountains-frozen-north/slavers/room-hoist-yard",
+  "batch": "batch_6b050f4a9f3c81909c455453ff095679",
+  "usage": {
+   "input_tokens": 427,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 427
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 729
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T06:43:01.692Z",
+  "round": "bulk",
+  "tag": "mountains-frozen-north/slavers/room-overseers-windbreak",
+  "batch": "batch_6b050f4a9f3c81909c455453ff095679",
+  "usage": {
+   "input_tokens": 431,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 431
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 733
+  },
+  "cost": 0.00561
+ },
+ {
+  "at": "2026-11-24T06:43:01.702Z",
+  "round": "bulk",
+  "tag": "mountains-frozen-north/slavers/room-thrall-sheds",
+  "batch": "batch_6b050f4a9f3c81909c455453ff095679",
+  "usage": {
+   "input_tokens": 426,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 426
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 728
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T06:43:01.712Z",
+  "round": "bulk",
+  "tag": "mountains-frozen-north/slavers/room-spoil-heaps",
+  "batch": "batch_6b050f4a9f3c81909c455453ff095679",
+  "usage": {
+   "input_tokens": 422,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 422
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 724
+  },
+  "cost": 0.00558
+ },
+ {
+  "at": "2026-11-24T06:43:01.724Z",
+  "round": "bulk",
+  "tag": "mountains-frozen-north/slavers/room-fire-setting-cut",
+  "batch": "batch_6b050f4a9f3c81909c455453ff095679",
+  "usage": {
+   "input_tokens": 435,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 435
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 737
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T06:43:01.734Z",
+  "round": "bulk",
+  "tag": "mountains-frozen-north/slavers/room-storehouse-ledge",
+  "batch": "batch_6b050f4a9f3c81909c455453ff095679",
+  "usage": {
+   "input_tokens": 431,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 431
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 733
+  },
+  "cost": 0.00561
+ },
+ {
+  "at": "2026-11-24T06:43:01.744Z",
+  "round": "bulk",
+  "tag": "mountains-frozen-north/slavers/room-frozen-tarn",
+  "batch": "batch_6b050f4a9f3c81909c455453ff095679",
+  "usage": {
+   "input_tokens": 426,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 426
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 728
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T06:43:01.758Z",
+  "round": "bulk",
+  "tag": "mountains-frozen-north/slavers/room-ledge-path",
+  "batch": "batch_6b050f4a9f3c81909c455453ff095679",
+  "usage": {
+   "input_tokens": 440,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 440
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 742
+  },
+  "cost": 0.00563
+ },
+ {
+  "at": "2026-11-24T06:43:01.772Z",
+  "round": "bulk",
+  "tag": "mountains-frozen-north/slavers/room-quarry-holding-yard",
+  "batch": "batch_6b050f4a9f3c81909c455453ff095679",
+  "usage": {
+   "input_tokens": 474,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 474
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 776
+  },
+  "cost": 0.00571
+ },
+ {
+  "at": "2026-11-24T06:43:01.782Z",
+  "round": "bulk",
+  "tag": "mountains-frozen-north/slavers/room-the-great-pit",
+  "batch": "batch_6b050f4a9f3c81909c455453ff095679",
+  "usage": {
+   "input_tokens": 467,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 467
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 769
+  },
+  "cost": 0.0057
+ },
+ {
+  "at": "2026-11-24T06:43:01.795Z",
+  "round": "bulk",
+  "tag": "mountains-frozen-north/slavers/sheet-coin-hollow-in-a-cut-block",
+  "batch": "batch_6b050f4a9f3c81909c455453ff095679",
+  "usage": {
+   "input_tokens": 551,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 551
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1179
+  },
+  "cost": 0.0108
+ },
+ {
+  "at": "2026-11-24T06:43:01.804Z",
+  "round": "bulk",
+  "tag": "mountains-frozen-north/slavers/sheet-supply-sled",
+  "batch": "batch_6b050f4a9f3c81909c455453ff095679",
+  "usage": {
+   "input_tokens": 549,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 549
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1177
+  },
+  "cost": 0.01079
+ },
+ {
+  "at": "2026-11-24T06:43:01.813Z",
+  "round": "bulk",
+  "tag": "mountains-frozen-north/slavers/sheet-warm-cistern",
+  "batch": "batch_6b050f4a9f3c81909c455453ff095679",
+  "usage": {
+   "input_tokens": 540,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 540
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1168
+  },
+  "cost": 0.01077
+ },
+ {
+  "at": "2026-11-24T06:43:01.824Z",
+  "round": "bulk",
+  "tag": "mountains-frozen-north/slavers/sheet-shift-gong",
+  "batch": "batch_6b050f4a9f3c81909c455453ff095679",
+  "usage": {
+   "input_tokens": 537,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 537
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1165
+  },
+  "cost": 0.01076
+ },
+ {
+  "at": "2026-11-24T06:43:01.832Z",
+  "round": "bulk",
+  "tag": "mountains-frozen-north/slavers/sheet-toppled-hoist-crane",
+  "batch": "batch_6b050f4a9f3c81909c455453ff095679",
+  "usage": {
+   "input_tokens": 550,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 550
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1178
+  },
+  "cost": 0.0108
+ },
+ {
+  "at": "2026-11-24T06:49:41.649Z",
+  "round": "bulk",
+  "tag": "waterside/slavers/room-galley-quay",
+  "batch": "batch_6b050f5e5664819093857c8c1d8a964c",
+  "usage": {
+   "input_tokens": 447,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 447
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 749
+  },
+  "cost": 0.00565
+ },
+ {
+  "at": "2026-11-24T06:49:41.659Z",
+  "round": "bulk",
+  "tag": "waterside/slavers/room-oar-sheds",
+  "batch": "batch_6b050f5e5664819093857c8c1d8a964c",
+  "usage": {
+   "input_tokens": 443,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 443
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 745
+  },
+  "cost": 0.00564
+ },
+ {
+  "at": "2026-11-24T06:49:41.669Z",
+  "round": "bulk",
+  "tag": "waterside/slavers/room-fish-market",
+  "batch": "batch_6b050f5e5664819093857c8c1d8a964c",
+  "usage": {
+   "input_tokens": 440,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 440
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 742
+  },
+  "cost": 0.00563
+ },
+ {
+  "at": "2026-11-24T06:49:41.679Z",
+  "round": "bulk",
+  "tag": "waterside/slavers/room-harbour-steps",
+  "batch": "batch_6b050f5e5664819093857c8c1d8a964c",
+  "usage": {
+   "input_tokens": 438,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 438
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 740
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T06:49:41.689Z",
+  "round": "bulk",
+  "tag": "waterside/slavers/room-galley-deck",
+  "batch": "batch_6b050f5e5664819093857c8c1d8a964c",
+  "usage": {
+   "input_tokens": 454,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 454
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 756
+  },
+  "cost": 0.00566
+ },
+ {
+  "at": "2026-11-24T06:49:41.698Z",
+  "round": "bulk",
+  "tag": "waterside/slavers/room-rowers-barracks",
+  "batch": "batch_6b050f5e5664819093857c8c1d8a964c",
+  "usage": {
+   "input_tokens": 442,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 442
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 744
+  },
+  "cost": 0.00564
+ },
+ {
+  "at": "2026-11-24T06:49:41.706Z",
+  "round": "bulk",
+  "tag": "waterside/slavers/room-harbour-office",
+  "batch": "batch_6b050f5e5664819093857c8c1d8a964c",
+  "usage": {
+   "input_tokens": 435,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 435
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 737
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T06:49:41.714Z",
+  "round": "bulk",
+  "tag": "waterside/slavers/room-warehouse",
+  "batch": "batch_6b050f5e5664819093857c8c1d8a964c",
+  "usage": {
+   "input_tokens": 439,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 439
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 741
+  },
+  "cost": 0.00563
+ },
+ {
+  "at": "2026-11-24T06:49:41.725Z",
+  "round": "bulk",
+  "tag": "waterside/slavers/room-breakwater",
+  "batch": "batch_6b050f5e5664819093857c8c1d8a964c",
+  "usage": {
+   "input_tokens": 444,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 444
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 746
+  },
+  "cost": 0.00564
+ },
+ {
+  "at": "2026-11-24T06:49:41.734Z",
+  "round": "bulk",
+  "tag": "waterside/slavers/room-careening-beach",
+  "batch": "batch_6b050f5e5664819093857c8c1d8a964c",
+  "usage": {
+   "input_tokens": 441,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 441
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 743
+  },
+  "cost": 0.00563
+ },
+ {
+  "at": "2026-11-24T06:49:41.743Z",
+  "round": "bulk",
+  "tag": "waterside/slavers/room-dockside-holding-yard",
+  "batch": "batch_6b050f5e5664819093857c8c1d8a964c",
+  "usage": {
+   "input_tokens": 491,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 491
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 793
+  },
+  "cost": 0.00576
+ },
+ {
+  "at": "2026-11-24T06:49:41.752Z",
+  "round": "bulk",
+  "tag": "waterside/slavers/room-flag-galley-deck",
+  "batch": "batch_6b050f5e5664819093857c8c1d8a964c",
+  "usage": {
+   "input_tokens": 485,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 485
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 787
+  },
+  "cost": 0.00574
+ },
+ {
+  "at": "2026-11-24T06:49:41.763Z",
+  "round": "bulk",
+  "tag": "waterside/slavers/sheet-rower-price-strongbox",
+  "batch": "batch_6b050f5e5664819093857c8c1d8a964c",
+  "usage": {
+   "input_tokens": 566,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 566
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1194
+  },
+  "cost": 0.01083
+ },
+ {
+  "at": "2026-11-24T06:49:41.776Z",
+  "round": "bulk",
+  "tag": "waterside/slavers/sheet-galley-provisions-pallet",
+  "batch": "batch_6b050f5e5664819093857c8c1d8a964c",
+  "usage": {
+   "input_tokens": 538,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 538
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1166
+  },
+  "cost": 0.01077
+ },
+ {
+  "at": "2026-11-24T06:49:41.784Z",
+  "round": "bulk",
+  "tag": "waterside/slavers/sheet-sailcloth-shelter",
+  "batch": "batch_6b050f5e5664819093857c8c1d8a964c",
+  "usage": {
+   "input_tokens": 542,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 542
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1170
+  },
+  "cost": 0.01077
+ },
+ {
+  "at": "2026-11-24T06:49:41.794Z",
+  "round": "bulk",
+  "tag": "waterside/slavers/sheet-boarding-net-locker",
+  "batch": "batch_6b050f5e5664819093857c8c1d8a964c",
+  "usage": {
+   "input_tokens": 539,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 539
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1167
+  },
+  "cost": 0.01077
+ },
+ {
+  "at": "2026-11-24T06:49:41.801Z",
+  "round": "bulk",
+  "tag": "waterside/slavers/sheet-pulled-up-gangway",
+  "batch": "batch_6b050f5e5664819093857c8c1d8a964c",
+  "usage": {
+   "input_tokens": 535,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 535
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1163
+  },
+  "cost": 0.01076
  }
 ]

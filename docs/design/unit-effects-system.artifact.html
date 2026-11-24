@@ -329,6 +329,7 @@ a { color: var(--info); }
     <tr><td>tint</td><td>the whole figure</td><td>A colour matrix on the sprite: desaturate (Weak), see-through (Ethereal), a sheen (skins), a red cast (Enraged).</td></tr>
   </tbody></table></div>
   <ul class="rules">
+    <li><b>Moving between frames</b> (point 256). Particles an attachment gives off live in the world: once emitted they drift and fade where they were and do not follow the sprite. On every frame change that is not a strike (idle A and B, idle to wind-up, attack back to idle, walking and work steps), the emitter does not jump: it eases from the old frame's point to the new one in about 80 ms, giving off particles on the way, so a burning blade leaves a faint smear of fire and a wisp where it just was. A glow on the item itself follows the new frame at once. Only the strike and the work down-stroke get a ribbon.</li>
     <li><b>Every view.</b> G1 attachments (an element glow, a coating, a charm) show wherever the sprite is drawn: the fight, town, the merc's page, the splash. Fight-only states (G2) show only in the fight.</li>
     <li><b>Limits and priority</b> as decided on the goals page: 1 item glow, 1 aura, 1 ground mark, 2 timed state emitters, 1 tint; the sprite's own sources always play; the rest become pills.</li>
   </ul>
