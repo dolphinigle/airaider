@@ -2,7 +2,7 @@
 // One direct gpt-image-2.5-sunburst call per sheet (D-0570), quality low, 1024x1024, PNG.
 //   node gen.mjs building <slug>   one building's four tiers; the prompt is v5/scripts/gen-building-sheets.mjs promptOf, verbatim
 //   node gen.mjs tiles <1..3>      four production-tile pictures (E-0205 / E-0210 top-view recipe, 2x2 instead of 3x3)
-//   node gen.mjs icons <1..2>      four goods icons on a pure magenta key (E-0198 / E-0212 recipe, 2x2 instead of 3x3)
+//   node gen.mjs icons <1..2>      four goods icons on real transparency (E-0198 / E-0212 recipe, 2x2 instead of 3x3; magenta until D-1103 point 283)
 // Writes raw/<kind>-<id>.png and prompts/<kind>-<id>.txt; cost appended to cost.json. Cutting is cut.py's job.
 // Key: OPENAI_API_KEY from the environment of the one command; never printed or stored.
 import fs from 'node:fs';
@@ -78,7 +78,7 @@ const ICONS = [
 ];
 const iconPrompt = sheet => `Use: four separate game icons of trade goods for a fantasy colony-management game. They are shown small (about 32 to 48 px) beside numbers, so each must read at a glance.
 Layout: exactly four separate icons arranged in an even 2x2 grid, each centred in its own equal quarter of the image, with clear empty space between them so none touch. Reading order: top left, top right, bottom left, bottom right.
-Every icon: one flat solid pure magenta (#FF00FF) background, the same everywhere, with no shadow on it; one bold object (or a tight group of at most three) centred and filling about 70% of its quarter, thick dark outline, simple chunky shapes, strong silhouette, no ground, no tiny details, no text.
+Every icon: a fully transparent background, with no shadow on it; one bold object (or a tight group of at most three) centred and filling about 70% of its quarter, thick dark outline, simple chunky shapes, strong silhouette, no ground, no tiny details, no text.
 ${sheet.map(([, d], i) => `Icon ${i + 1}: ${d}.`).join('\n')}
 Style: clean modern game icon illustration with crisp lineart, flat color blocks, soft cel shading, bright warm lighting and vivid saturated colors, cheerful like a modern anime mobile game. No text or numbers.`;
 
@@ -104,7 +104,7 @@ const t0 = Date.now();
 let r, j;
 try {
   r = await fetch('https://api.openai.com/v1/images/generations', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + KEY },
-    body: JSON.stringify({ model: MODEL, prompt, size: SIZE, quality: QUALITY, n: 1, output_format: 'png' }) });
+    body: JSON.stringify({ model: MODEL, prompt, size: SIZE, quality: QUALITY, n: 1, output_format: 'png', ...(kind === 'icons' ? { background: 'transparent' } : {}) }) }); // point 283
   j = await r.json();
 } catch (e) { j = { error: { message: e.message } }; }
 const u = j?.usage, cost = u ? (u.input_tokens * 5 + u.output_tokens * 30) / 1e6 : 0;

@@ -22,15 +22,19 @@ BG = np.array([250.0, 6.0, 247.0])  # the sheets' magenta drifts around (245–2
 
 def slug(s): return '-'.join(w for w in ''.join(c if c.isalnum() else ' ' for c in s.lower()).split())
 
-def load_rgb(path):
-    """A sheet as RGB for the cutters. A sheet drawn with the API's transparent background (D-1103 point 281: asked a key colour,
-    the model sometimes repaints it as a backdrop) is flattened onto pure magenta, so the box finding and the keying below hold."""
+def load_sheet(path):
+    """A sheet as (RGB, alpha). A sheet drawn on the API's real transparency (D-1103 points 281-283) brings its own alpha, which the cut
+    uses as it is; an older sheet drawn on the magenta key has none (alpha None) and is keyed by key() below."""
     im = Image.open(path)
     if im.mode in ('RGBA', 'LA', 'P'):
-        im = im.convert('RGBA')
-        if (np.asarray(im.getchannel('A')) < 10).mean() > 0.2:
-            flat = Image.new('RGBA', im.size, (255, 0, 255, 255)); flat.alpha_composite(im); return np.asarray(flat.convert('RGB'))
-    return np.asarray(im.convert('RGB'))
+        rgba = np.asarray(im.convert('RGBA'))
+        if (rgba[..., 3] < 10).mean() > 0.2: return rgba[..., :3], rgba[..., 3]
+    return np.asarray(im.convert('RGB')), None
+
+
+def to_rgba(rgb, alpha):
+    """A crop of load_sheet()'s sheet as RGBA: its own alpha when it has one, else keyed from the magenta."""
+    return np.dstack([rgb, alpha]).astype(np.uint8) if alpha is not None else key(rgb)
 
 
 def key(rgb):
@@ -153,7 +157,7 @@ FACE_CROPS = {
 POSTURE_SCALE = {'kneeling': 2 / 3, 'crouching': 2 / 3, 'sitting': 1 / 2}
 
 def unit(path, dest, posture, face=None):
-    rgba = key(load_rgb(path))
+    rgba = to_rgba(*load_sheet(path))
     H, W = rgba.shape[:2]
     third = W // 3
     # splash: trimmed to the figure, padded a little
@@ -173,7 +177,7 @@ def unit(path, dest, posture, face=None):
             save(cell, dest + f'-{pose}.webp', 1)
 
 def foe(path, dest):
-    rgba = key(load_rgb(path))
+    rgba = to_rgba(*load_sheet(path))
     H, W = rgba.shape[:2]
     for i, pose in enumerate(['idle', 'walk', 'attack', 'hurt']):
         r, c = divmod(i, 2)

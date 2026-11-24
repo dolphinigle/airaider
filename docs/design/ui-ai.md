@@ -132,9 +132,9 @@ E-0077 is the accepted authored target. E-0079 implements typed speech events, n
 ### Characters: the fixed set
 
 - **One call per character:** `gpt-image-2` (now `gpt-image-2.5-sunburst`, D-0570), `low`, 2048x1024, about $0.006 (D-0319).
-- **Layout:** the splash fills the left third at full height; the right two thirds hold six poses in a 3x2 grid, one scale, feet on each cell's bottom edge, on flat magenta. Poses: idle, walk, attack (top row); hurt, celebrate, working (bottom row). Working shows the merc at their strongest non-battle skill, with its tool (D-0319).
+- **Layout:** the splash fills the left third at full height; the right two thirds hold six poses in a 3x2 grid, one scale, feet on each cell's bottom edge, on real transparency (the API's transparent background; flat magenta until D-1103 point 283). Poses: idle, walk, attack (top row); hurt, celebrate, working (bottom row). Working shows the merc at their strongest non-battle skill, with its tool (D-0319).
 - **Unit art is a fixed set** (D-0327, superseding D-0316): one sheet per race × gender × top skill (372) plus 12 foe sheets, made once from E-0041's reviewed specs and shipped. A merc or captive shows the sheet of its race, gender and highest-star skill, in every AI mode; a game never generates unit images.
-- **A cutter** keys the magenta (each sheet's own shade), gives each part to the splash or its cell, and moves every pose onto one ground line and centre line so the UI scales and swaps them together (D-0319).
+- **A cutter** reads each sheet's alpha (real transparency, D-1103 point 283; older sheets keyed from magenta), gives each part to the splash or its cell, and moves every pose onto one ground line and centre line so the UI scales and swaps them together (D-0319).
 
 ### Characters: the FINAL design (D-0565, accepted 2026-11-13; recipe D-0569; the set is not yet regenerated)
 

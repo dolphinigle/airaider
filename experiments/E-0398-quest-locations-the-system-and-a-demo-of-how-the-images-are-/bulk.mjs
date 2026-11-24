@@ -49,7 +49,7 @@ function requests(t, refId) {
       out.push({ custom_id: `${e}|${id}`, endpoint, body, png: path.join(raw, id + '.png') });
     };
     loc.rooms.forEach((r, i) => add('room-' + slug(r.name), '/v1/images/generations',
-      { model: MODEL, prompt: roomPrompt(loc, r, i === 0, inp.signs, inp.line, i), size: '1824x1024', quality: Q, n: 1 }));
+      { model: MODEL, prompt: roomPrompt(loc, r, i === 0, inp.signs, inp.line, i), size: '1824x1024', quality: Q, n: 1, background: 'transparent', output_format: 'png' })); // point 283
     const pairs = [];
     for (let i = 0; i < loc.curios.length; i += 2) pairs.push([loc.curios[i], loc.curios[i + 1] || null]);
     fs.writeFileSync(path.join(raw, 'sheets.json'), JSON.stringify(pairs.map(([a, b]) => ({ id: 'sheet-' + slug(a.name), top: a.name, bottom: b ? b.name : null })), null, 1));

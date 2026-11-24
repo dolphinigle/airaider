@@ -1,5 +1,5 @@
 # E-0398 version 34 (D-1103 point 242): the bulk run's code steps, the slice's process.py per LOCATION.
-#   python3 bulk.py cut <type-slug>   -> bulk/<type>/<enemy>/cut/: rooms with the magenta keyed out; curios cut from their sheets,
+#   python3 bulk.py cut <type-slug>   -> bulk/<type>/<enemy>/cut/: rooms with their sky cut out (real transparency, or the magenta keyed on older rooms); curios cut from their sheets,
 #                                        both states of a curio cropped to one shared box; cut/report.json (boxes, sky share, flags)
 #   python3 bulk.py map <type-slug>   -> each sheet's particle read (raw/sheet-*.particles.json, sheet fractions) mapped onto its
 #                                        four cuts: cut/curio-<slug>-closed|open.particles.json (fractions of the cut)
@@ -83,7 +83,8 @@ def cut(t):
                 report['curios'][name] = out
         for f in sorted(os.listdir(raw)):
             if f.startswith('room-') and f.endswith('.png') and f not in report['rooms']:
-                k, al = key(Image.open(os.path.join(raw, f)))
+                im = Image.open(os.path.join(raw, f)).convert('RGBA'); al = np.asarray(im)[..., 3] / 255.0
+                k, al = (im, al) if al.min() < 0.08 else key(im)  # drawn on real transparency (D-1103 point 283) keeps its alpha; an older one keys the magenta
                 k.save(os.path.join(C, f))
                 a = al < 0.5; h = a.shape[0]
                 # the sky share, and how much of the walking band (the bottom quarter) keyed out: it must be ~0

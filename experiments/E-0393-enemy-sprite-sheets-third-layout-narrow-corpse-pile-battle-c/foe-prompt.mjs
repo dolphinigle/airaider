@@ -30,10 +30,10 @@ const pct = sp => Math.round((lineCm(sp) / BOX_CM) * 100);
 const heightText = sp => sp.height_cm > LINE_MAX
   ? `this figure is drawn as if it were ${LINE_MAX / 100} m tall (the game enlarges it later)`
   : `this figure is ${sp.height_cm} cm tall`;
-const TEMPLATE = sp => `The first input image is the empty sprite sheet: draw the sprites into it, keeping its cyan boxes and magenta background exactly where they are. In every narrow box a thin yellow dashed line marks the top of the head WHEN STANDING: ${heightText(sp)} in a box that stands for ${BOX_CM / 100} m, the line at about ${pct(sp)}% of the box height, so every standing figure's head top (not counting horns or ears) touches that yellow line, never above it; crouching, slumped and fallen poses sit lower at the same scale, and the wide boxes use the same scale.`;
+const TEMPLATE = sp => `The first input image is the empty sprite sheet: draw the sprites into it, keeping its cyan boxes exactly where they are, the inside of every box transparent. In every narrow box a thin yellow dashed line marks the top of the head WHEN STANDING: ${heightText(sp)} in a box that stands for ${BOX_CM / 100} m, the line at about ${pct(sp)}% of the box height, so every standing figure's head top (not counting horns or ears) touches that yellow line, never above it; crouching, slumped and fallen poses sit lower at the same scale, and the wide boxes use the same scale.`;
 // E-0388 trial 2: the style strip (four cut merc idle frames on grey) as the last input image keeps the mercs' proportions and finish.
 const STYLE_REF = 'The second input image shows four of the game\'s hero sprites, a style reference only (not this enemy, and not part of the sheet): draw every sprite in exactly their style: the same head-to-body proportions, line weight, cel shading, colouring and finish.';
-const LAYOUT = `Layout: the image (1280 by 1024 pixels) is divided into boxes that fill it edge to edge, each outlined with a thin solid cyan (#00FFFF) line, plain magenta inside, separated by thin magenta gaps, in 3 rows of equal height (${ROW} pixels each). Top row: four narrow boxes (320 pixels wide each). Middle row and bottom row: two narrow boxes, then one wide box as wide as two narrow ones.`;
+const LAYOUT = `Layout: the image (1280 by 1024 pixels) is divided into boxes that fill it edge to edge, each outlined with a thin solid cyan (#00FFFF) line, transparent inside, separated by thin empty gaps, in 3 rows of equal height (${ROW} pixels each). Top row: four narrow boxes (320 pixels wide each). Middle row and bottom row: two narrow boxes, then one wide box as wide as two narrow ones.`;
 const IDLE_A = 'full body in three-quarter view facing right';
 const IDLE_B = 'the same stance as idle A breathing in: the chest heaved up, the shoulders raised, the body and gear shifted with the breath, a clearly visible change from idle A, like a classic tactics-RPG battle sprite';
 // Hurt (pose-writer-rules "Hurt"): the people foes keep the mercs' sexy-but-safe tears; a monster takes a mark where it is struck.
@@ -57,7 +57,8 @@ const MINI_MONSTER = MINI.replace('compact heroic proportions about 3.5 heads ta
 // E-0388 trial 1: with the words alone the orc drew about 5.5 heads tall against the mercs' 4, so the head's share is said in numbers.
 const BIGHEAD = m => m.replace('big head, broad body', 'a big head about a quarter of the standing height, broad body');
 const miniFor = sp => isPeople(sp) ? BIGHEAD(MINI.replace(' as the splash', ' as described')) : MINI_MONSTER;
-const BG = 'Background: plain flat solid magenta (#FF00FF) inside every box; the image holds only the boxes, the figures, their gear and small effects.';
+// D-1103 point 283: real transparency (the API's transparent background), never a key colour; the Background line is last (point 279).
+const BG = 'Background: transparent inside every box, nothing behind the figures; the image holds only the boxes, the figures, their gear and small effects.';
 
 export function sheetPrompt(sp) {
   const p = sp.poses;

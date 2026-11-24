@@ -38,6 +38,14 @@ Cost $0.073 (`cost.json`). Claude looked at one checkerboard contact sheet of th
 
 Every type works: the transparent background is the global rule (AGENTS.md, D-1103 point 282; findings.md). The cutters flatten a transparent sheet onto magenta on load (`v5/scripts/cut-unit-sheets.py` `load_rgb`, used by the merc and foe cutters); E-0379's `cut.py` and E-0398's sky fill take the alpha when those types are next drawn.
 
+**Every magenta removed (the designer, D-1103 point 283: "pls remove ALL MAGENTA THING and replace with real transprency"):**
+- **Prompts:** E-0206 `prompt-final.mjs` (mercs, thralls, human races: the layouts "transparent inside", the reference lines, the Background lines), E-0393 `foe-prompt.mjs`, E-0398 `prompts3.mjs` (the room sky "left fully transparent"; curios already so), E-0379 and E-0384 icon prompts, E-0401's builders.
+- **Calls:** every run script that draws again asks `background: 'transparent'`, PNG: E-0213, E-0354, E-0359 (splash and sheet, direct and Batch), E-0398 `bulk.mjs` rooms, E-0379 icons, E-0401 `run.mjs`, `sample-sheets.mjs`, `demo-splash.mjs`.
+- **Templates:** E-0393 `make-template.py` and E-0211 `make-pose-template2.py` draw on transparency (cyan box lines, yellow head lines, the grey stand-ins); the merc runs cache them as `t-<cm>-clear.png` so the old magenta files are not reused. A foe sheet on the transparent template, drawn from a splash and without (E-0401 `TAG=z`): 49% and 55% transparent, no magenta, both cut cleanly.
+- **Cutters read the alpha:** `cut-unit-sheets.py` `load_sheet` / `to_rgba` (the foe and merc cutters use them; the magenta keyer only for art drawn before); E-0384 `cut-alpha.py` takes a grid (E-0379's 2 x 2 goods icons: four clean 256 px icons from this experiment's sheet); E-0398 `bulk.py` keeps a room's own alpha.
+- **Docs and tools:** AGENTS.md, `docs/design/presentation-plan.md`, `docs/design/ui-ai.md`, `tools/particles-read.mjs`.
+- **Left as they are:** finished experiments' run scripts that nothing calls (E-0206's rounds, E-0211's trial makers, E-0398's rounds 1-2, E-0198, E-0212, E-0214 and older), the record of what ran; and the magenta keyer for the art already shipped.
+
 ## Next
 
 - Each builder switches when its type is next drawn (no redraw of finished sets for this alone).

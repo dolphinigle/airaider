@@ -7,7 +7,7 @@
 // no thinking; the type lines stay, they are what tells a torch from a lit window (D-1103 point 240).
 // The lean call (E-0398 v34): the gridded image goes inline to `claude -p --model haiku` as a stream-json message, with no tools,
 // no settings, no MCP and a one-line system prompt: ~3.6k tokens, ~$0.0013 and ~8 s a read (was ~49k tokens through the Read tool).
-//   node tools/particles-read.mjs <kind> <image.png>... | --list <file of paths>     kind: "room background" | "prop on a magenta background"
+//   node tools/particles-read.mjs <kind> <image.png>... | --list <file of paths>     kind: "room background" | "prop on a transparent background" (D-1103 point 283; older props were on magenta)
 //     | "character sprite" | "prop sheet: ..." (a curio sheet, read once for its four cells; the cutter maps the sources to each cut)
 // An image that already has its .particles.json is skipped. READS=n sets how many run at once (default 4: they wait on the network).
 import fs from 'node:fs';
@@ -84,7 +84,7 @@ function check(img, sources) {
   ok0.forEach((s, i) => {
     const [lum, mag, warm, sat] = st[i], T = Particles.TYPES[s.type];
     const fiery = ['flame', 'embers', 'window', 'lava'].includes(s.type), cool = ['magic', 'fungi'].includes(s.type);
-    const why = mag > 0.9 && !T.area ? 'on the empty magenta background'
+    const why = mag > 0.9 && !T.area ? 'on the empty background'
       : fiery && (warm < 0.45 || lum < 0.55) ? 'no bright warm pixel there'
       : cool && (sat < 0.4 || lum < 0.45) ? 'no bright coloured pixel there'
       : s.type === 'glint' && lum < 0.6 ? 'no bright shine there' : '';

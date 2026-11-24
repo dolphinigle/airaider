@@ -50,7 +50,7 @@ const upload = async (buf, name, type, purpose) => {
 };
 // The stand-in height template for a height (E-0211 make-pose-template2.py, half size); one per cm, built once.
 const template = cm => {
-  const f = path.join(here, 'templates', `t-${cm}.png`);
+  const f = path.join(here, 'templates', `t-${cm}-clear.png`);
   if (!fs.existsSync(f)) { fs.mkdirSync(path.dirname(f), { recursive: true }); execFileSync('python3', [path.join(here, 'make-template.py'), String(cm), f]); }
   return f;
 };
@@ -66,14 +66,14 @@ const keepInputs = (id, sp, sPng) => { // designer: "put the images you send to 
 const direct = async id => {
   const sp = SPECS[id], sPng = path.join(dir, `${file(id)}-splash.png`);
   if (!fs.existsSync(sPng)) {
-    const r = JSON.parse(await api('images/generations', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ model: MODEL, prompt: splashFacesPrompt(sp), size: '1024x1024', quality: Q, n: 1 }) }));
+    const r = JSON.parse(await api('images/generations', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ model: MODEL, prompt: splashFacesPrompt(sp), size: '1024x1024', quality: Q, n: 1, background: 'transparent', output_format: 'png' }) }));
     fs.writeFileSync(sPng, Buffer.from(r.data[0].b64_json, 'base64'));
     logCost({ at: new Date().toISOString(), run, tag: 'splash-' + id, quality: Q, direct: true, usage: r.usage ?? null, cost: +price(r.usage).toFixed(5) });
     console.log('splash', id, '$' + price(r.usage).toFixed(4));
   }
   if (process.env.SPLASH_ONLY) return;
   const fd = new FormData();
-  fd.append('model', MODEL); fd.append('prompt', sheetPrompt(sp)); fd.append('size', '1280x1024'); fd.append('quality', Q);
+  fd.append('model', MODEL); fd.append('prompt', sheetPrompt(sp)); fd.append('size', '1280x1024'); fd.append('quality', Q); fd.append('background', 'transparent'); fd.append('output_format', 'png');
   fd.append('image[]', new Blob([fs.readFileSync(template(sp.height_cm))], { type: 'image/png' }), 'template.png');
   fd.append('image[]', new Blob([fs.readFileSync(sPng)], { type: 'image/png' }), 'splash.png');
   keepInputs(id, sp, sPng);
@@ -97,7 +97,7 @@ if (mode === 'direct') {
   const todo = ids.filter(id => !fs.existsSync(path.join(dir, `${file(id)}-splash.png`)));
   for (let i = 0; i < todo.length; i += CHUNK) {
     const part = todo.slice(i, i + CHUNK);
-    await submit('/v1/images/generations', part.map(id => ({ custom_id: `${file(id)}-splash`, method: 'POST', url: '/v1/images/generations', body: { model: MODEL, prompt: splashFacesPrompt(SPECS[id]), size: '1024x1024', quality: Q, n: 1 } })), `splash-${run}-${i / CHUNK}-${Date.now()}`);
+    await submit('/v1/images/generations', part.map(id => ({ custom_id: `${file(id)}-splash`, method: 'POST', url: '/v1/images/generations', body: { model: MODEL, prompt: splashFacesPrompt(SPECS[id]), size: '1024x1024', quality: Q, n: 1, background: 'transparent', output_format: 'png' } })), `splash-${run}-${i / CHUNK}-${Date.now()}`);
   }
 } else if (mode === 'sheets') {
   const todo = ids.filter(id => !fs.existsSync(path.join(dir, `${file(id)}-sheet.png`)));
@@ -110,7 +110,7 @@ if (mode === 'direct') {
       if (!fs.existsSync(sPng)) { console.error('no splash yet for', id); continue; }
       const t = await fileId(template(sp.height_cm), `t-${sp.height_cm}.png`), s = await fileId(sPng, path.basename(sPng));
       keepInputs(id, sp, sPng);
-      lines.push({ custom_id: `${file(id)}-sheet`, method: 'POST', url: '/v1/images/edits', body: { model: MODEL, prompt: sheetPrompt(sp), size: '1280x1024', quality: Q, images: [{ file_id: t }, { file_id: s }] } });
+      lines.push({ custom_id: `${file(id)}-sheet`, method: 'POST', url: '/v1/images/edits', body: { model: MODEL, prompt: sheetPrompt(sp), size: '1280x1024', quality: Q, background: 'transparent', output_format: 'png', images: [{ file_id: t }, { file_id: s }] } });
     }
     if (lines.length) await submit('/v1/images/edits', lines, `sheets-${run}-${i / CHUNK}-${Date.now()}`);
   }

@@ -17,7 +17,7 @@ const RAW = path.join(here, 'raw'), OUT = path.join(RAW, 'icons');
 fs.mkdirSync(OUT, { recursive: true });
 const MODEL = 'gpt-image-2.5-sunburst', SIZE = '1024x1024', QUALITY = 'low';
 // The model drew a dark vignette instead of the magenta key on three test sheets; the API's own transparent background works, so the
-// sheet comes back with real alpha and cut-alpha.py cuts it. The prompt keeps E-0212's magenta lines as tested (they do no harm).
+// sheet comes back with real alpha and cut-alpha.py cuts it. The prompt's background lines say transparent too (D-1103 point 283; they said magenta until then).
 const BG = 'transparent';
 
 // sheet -> nine [file name (kind-name, spaces as hyphens), what to draw]; a "-2" name is a second take (a different picture) of a hard one.
@@ -172,10 +172,10 @@ export const SHEETS = {
 
 export const promptFor = icons => `Use: nine separate game icons for a fantasy colony-management game: the traits a mercenary can have (people, background, body, personality and fighting style). They are shown small (about 20 to 40 px) beside numbers, so each must read at a glance.
 Layout: exactly nine separate icons arranged in an even 3x3 grid, each centred in its own equal third of the image, with clear empty space between them so none touch. Reading order, left to right, top to bottom.
-Every icon: one flat solid pure magenta (#FF00FF) background, the same everywhere, with no shadow on it; one bold object (or a tight group of at most three) centred and filling about 70% of its third, thick dark outline, simple chunky shapes, strong silhouette, no ground, no tiny details, no text.
+Every icon: a fully transparent background, with no shadow on it; one bold object (or a tight group of at most three) centred and filling about 70% of its third, thick dark outline, simple chunky shapes, strong silhouette, no ground, no tiny details, no text.
 ${icons.map(([, d], i) => `Icon ${i + 1}: ${d}.`).join('\n')}
 Style: clean modern game icon illustration with crisp lineart, flat color blocks, soft cel shading, bright warm lighting and vivid saturated colors, cheerful like a modern anime mobile game. No text or numbers.
-Background: one even flat pure magenta (#FF00FF) everywhere behind and between the icons, edge to edge, so each icon can be cut out cleanly.`;
+Background: fully transparent everywhere behind and between the icons, so each icon can be cut out cleanly.`;
 
 const envFile = '/home/irvan/airaider/.env';
 const env = fs.existsSync(envFile) ? fs.readFileSync(envFile, 'utf8') : '';

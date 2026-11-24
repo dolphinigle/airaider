@@ -1224,5 +1224,45 @@
    "total_tokens": 4794
   },
   "cost": 0.04206
+ },
+ {
+  "at": "2026-11-24T14:07:23.747Z",
+  "run": "sample",
+  "tag": "z-gs-bruiser",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 3067,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1723
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3445
+  },
+  "cost": 0.03071
+ },
+ {
+  "at": "2026-11-24T14:07:24.280Z",
+  "run": "sample",
+  "tag": "z-gs-warchief",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 4661,
+   "input_tokens_details": {
+    "image_tokens": 2880,
+    "text_tokens": 1781
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 5039
+  },
+  "cost": 0.04328
  }
 ]

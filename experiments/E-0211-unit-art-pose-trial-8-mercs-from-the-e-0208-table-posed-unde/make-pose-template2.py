@@ -80,7 +80,7 @@ STAND = {0, 1, 2, 5, 7, 8, 9, 10, 11}  # sheet A's standing figures: idle, leisu
 sf, sbh = A[5]  # the straight-standing serious figure sets the scale of the non-standing poses
 W, H, BOX_CM = 1280, 1024, 220; NARROW = W / 5; LW = max(1, round(1 / SC))
 CYAN, MAG, YEL = (0, 255, 255), (255, 0, 255), (255, 255, 0)
-im = Image.new('RGB', (W, H), MAG); d = ImageDraw.Draw(im); rh = H / 3; k = 0
+im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im); rh = H / 3; k = 0  # D-1103 point 283: transparent, no magenta
 for row in range(3):
     y0, y1 = round(row * rh), round((row + 1) * rh) - 1; ground = y1 - 8; top = y0 + 2; ppc = (ground - top) / BOX_CM
     unit = cm * ppc / (ref.height / ref_bh)  # target px per "box height" unit of the library sheets

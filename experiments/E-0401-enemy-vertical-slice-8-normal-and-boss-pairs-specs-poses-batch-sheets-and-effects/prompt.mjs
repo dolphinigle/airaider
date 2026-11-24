@@ -41,7 +41,6 @@ const SPLASH_SOLO_REF = sp => `The second input image is this enemy's splash art
 const ENEMY_FACE = 'Every face is an enemy\'s, turned on the heroes to the right; where a box names no expression: a hard glare in the idle and wind-up boxes, a snarl when damaged, a roar or threat in the battle cry, beaten but defiant when injured; never a friendly smile.';
 // Point 276: a monster's line names the look it aims for (`look`, from the designer's list: cute, appealing, sexy, cool, stunning,
 // monstrous, terrifying), in place of E-0393's "a cool, fearsome monster drawn with clean, appealing shapes" (which drew a cartoon).
-export const CLEAR_BG = 'Background: transparent inside every box, nothing behind the figures; the image holds only the box lines, the figures and their gear.';
 const MONSTER93 = 'A cool, fearsome monster drawn with clean, appealing shapes, never grotesque: no gore.';
 export function sheetPrompt(sp, { splash = false } = {}) {
   const s = { ...sp, clothes: sp.clothes ? E206.noBulge(sp.clothes) : sp.clothes };
@@ -63,8 +62,6 @@ export function sheetPrompt(sp, { splash = false } = {}) {
   if (!sp.people) t = t.replace('compact, chunky proportions: a big head, a bold body, big claws, paws or limbs, the same shape and build as described;', sp.spriteShape ?? 'compact, chunky proportions: a bold body, the same shape and build as described;');
   // Point 278: a monster's face is its look's (terrifying, majestic, cold), not the people's hostile glare.
   const face = sp.people ? ENEMY_FACE : 'Every face is turned on the heroes to the right with the creature\'s own menace, as its look says; where a box names no expression, it stays fierce and never friendly.';
-  // Point 281, the root fix: the sheet is asked with the API's transparent background, and its Background line says so (no key colour
-  // for the model to repaint as a backdrop); the line goes last (point 279).
-  t = t.replace(/^Background: plain flat solid magenta \(#FF00FF\) inside every box;[^\n]*/m, CLEAR_BG);
+  // Point 281/283: the sheet is asked with the API's transparent background (E-0393's lines say transparent); the Background line goes last (point 279).
   return bgLast([t, ...CLEAN, ...(splash === 'solo' || sp.enemyFace ? [face] : [])].join('\n'));
 }

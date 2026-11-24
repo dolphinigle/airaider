@@ -1,5 +1,5 @@
 // E-0398 version 24: the room prompt for the vertical slice, built from a LOCATION file (curios/out/<type>/<enemy>.json).
-// Carries the settled parts: the anime film painting style, text only (point 202); the sky left magenta for code (method B, point 201);
+// Carries the settled parts: the anime film painting style, text only (point 202); the sky left transparent for code (method B, point 201; magenta until point 283);
 // nothing on or in front of the walking ground (point 202); rooms after the first take the first as a style reference (round 2).
 // New: the look staged (the walking ground first, the rest behind it); a boss room keeps the hoard's patch clear. Particles are not prompted:
 // the central particle system reads them off the finished image (point 229).
@@ -25,7 +25,7 @@ const palette = (type) => `The palette for the whole place: ${PALETTES[type] || 
 // a sign that is a creature (bats, crows) would break "no creatures": skip it here; the particle read adds flocks where the image has a roost
 const CREATURE = /^(bats|crows|ravens|rats|spiders|flies|gulls)$/i;
 const ROOMLINE = 'This picture is one room of a walk through a single place, seen side-on like a theatre stage from the stalls, at standing height. The walking ground is open and level across the full width, its top edge three quarters of the way down from the top, so the ground fills the bottom quarter, and it runs out through the left edge and the right edge at that same height, so characters can walk in from the left and out to the right. Nothing stands on the walking ground or in front of it: the scene\'s detail stands behind the ground and at the sides. The place shows no people or creatures (statues and carvings are part of the place): it waits for the units the game places on it. Scale: an adult standing on the walking ground would be about two fifths of the picture\'s height, so draw doors, furniture, crates and trees to that scale. Lit by plain, even daylight.';
-const SKY = 'Every part of the picture where sky would show, the open sky and each gap of sky between trees or through windows, is filled with one flat, pure magenta colour (#FF00FF), exactly the same colour everywhere, with crisp edges and no haze, mist or soft fading into it; the land and buildings themselves hold no magenta.';
+const SKY = 'Every part of the picture where sky would show, the open sky and each gap of sky between trees or through windows, is left fully transparent, with crisp edges and no haze, mist or soft fading into it; the land and buildings themselves are fully opaque.'; // D-1103 point 283: real transparency, never magenta
 const SAME = 'The input image is an earlier room of this same place: keep its art style, palette, materials and light exactly; this is a different spot further along the same walk.';
 // a boss room keeps the back centre clear: the game places the hoard's curios there behind the boss (points 176-178)
 const HOARD = 'Behind the walking ground at the centre, leave an open, empty patch of floor: the game places a treasure pile there.';
@@ -41,7 +41,7 @@ export function roomPrompt(loc, room, first, signs, line, i = 0) {
   ].filter(Boolean).join(' ');
 }
 
-// a curio sheet (point 231): four quadrants, a row a curio, unopened then opened; cut out on magenta; placed by the game on a room's walking ground
+// a curio sheet (point 231): four quadrants, a row a curio, unopened then opened; cut out on real transparency; placed by the game on a room's walking ground
 // the curios take the sprites' art style (point 233), the mercs' style strip (E-0393 style-ref.png) as the input image, not the rooms' painting
 // D-1103 point 243: no image is sent with a curio request any more (text only); the style is said in words
 const CURIO_STYLE = 'Art style: 2D game props in the style of a Japanese anime mobile gacha game, matching its cel-shaded character sprites: clean anime illustration with crisp, even, dark-brown outlines round every shape; flat cel shading, each colour area with one base tone and one hard-edged shadow tone, a few small sharp highlights; bright, clear, saturated colours; adult anime proportions for any person (never chibi); no painterly brushwork, no texture noise, no soft airbrushed gradients, no realistic or 3D rendering.';

@@ -41,53 +41,32 @@ const SAMPLE = {
   'dr-elder': { splash: 'dr-elder' }, // point 283: the dragon boss, its sheet from its splash
 };
 const spec = id => { const sp = { ...(DEMO[id] ? specOf(id) : SPECS[id]), enemyFace: true, ...(SAMPLE[id].spec ?? {}) }; return { ...sp, personality: sp.personality.split(';')[0] }; };
-const prompt0 = id => sheetPrompt(spec(id), { splash: SAMPLE[id].splash ? 'solo' : false });
-// The background diagnosis (point 278): variant B moves the Background line to the end and states it firmly.
-const BG_LAST = 'Background: inside every box the template\'s plain flat solid magenta (#FF00FF) is kept exactly, one even colour edge to edge, with no gradient, glow, light, scenery or shading; the image holds only the boxes, the figures and their gear.';
-const bgLast = t => [...t.split('\n').filter(l => !l.startsWith('Background:')), BG_LAST].join('\n');
-const VARIANT = process.env.VARIANT ?? '';
-// Variant C: B, and the splash reference takes the character from the splash but not its light or background.
-const refOnly = t => t.replace("with the same face, hair, skin, outfit, colors and gear.", "with the same face, hair, skin, outfit, colors and gear; take only the character from it, not its lighting, rim light or background.");
-// Variant D: B with no splash image (text only, like a normal foe); E: C with the splash shrunk to 384 x 576 (a small reference).
-const noSplash = id => VARIANT === 'D';
-// Variant Y: X with the Background line asking for transparency, not magenta (the API returns the alpha).
-const BG_CLEAR = 'Background: transparent inside every box, nothing behind the figures; the image holds only the box lines, the figures and their gear.';
-const clearBg = t => [...t.split('\n').filter(l => !l.startsWith('Background:')), BG_CLEAR].join('\n');
-const prompt = id => VARIANT.startsWith('Y') ? clearBg(prompt0(id)) : VARIANT === 'B' || VARIANT === 'T' || VARIANT.startsWith('S') || VARIANT.startsWith('K') || VARIANT.startsWith('X') ? bgLast(prompt0(id)) : VARIANT === 'C' || VARIANT === 'E' ? refOnly(bgLast(prompt0(id)))
-  : VARIANT === 'D' ? bgLast(sheetPrompt(spec(id), { splash: false })) : prompt0(id);
-// Variant S (point 281): T and the splash scaled to the template's height (683 x 1024), so neither input outweighs the other.
-const splashFile = id => { const f = path.join(here, 'demo', `${SAMPLE[id].splash}.png`);
-  if (VARIANT.startsWith('S')) { const g = path.join(out, `h1024-${SAMPLE[id].splash}.png`); if (!fs.existsSync(g)) execFileSync('python3', ['-c', `from PIL import Image; Image.open('${f}').resize((683, 1024), Image.LANCZOS).save('${g}')`]); return g; }
-  // Variant K: T with the splash keyed out (the character alone on transparency, demo/<id>-cut.png), no painted backdrop to copy.
-  if (VARIANT.startsWith('K')) return path.join(here, 'demo', `${SAMPLE[id].splash}-cut.png`);
-  if (VARIANT !== 'E') return f;
-  const g = path.join(out, `small-${SAMPLE[id].splash}.png`); if (!fs.existsSync(g)) execFileSync('python3', ['-c', `from PIL import Image; Image.open('${f}').resize((384, 576), Image.LANCZOS).save('${g}')`]); return g; };
+// Real transparency (D-1103 points 281-283): the template is transparent inside its boxes, the prompt says transparent, and the call asks
+// the API for a transparent background. The background diagnosis's variants (B-Y) are recorded in the README, their outputs in sample/diag-*.
+const prompt = id => sheetPrompt(spec(id), { splash: SAMPLE[id].splash ? 'solo' : false });
+const splashFile = id => path.join(here, 'demo', `${SAMPLE[id].splash}.png`);
+const TAG = process.env.TAG ?? '';
 
 const mode = process.argv[2], only = process.argv.slice(3), ids = only.length ? only : Object.keys(SAMPLE);
-const tag = id => VARIANT ? `diag-${VARIANT}-${id}` : id;
+const tag = id => TAG ? `${TAG}-${id}` : id;
 for (const id of ids) fs.writeFileSync(path.join(out, `${tag(id)}-prompt.txt`), prompt(id));
 if (mode === 'run') {
   const env = fs.readFileSync('/home/irvan/airaider/.env', 'utf8');
   const KEY = env.match(/^OPENAI_API_KEY=(.*)$/m)?.[1].trim().replace(/^["']|["']$/g, '');
   const price = u => { const imgIn = u?.input_tokens_details?.image_tokens || 0; return u ? ((u.input_tokens - imgIn) * 5 + imgIn * 8 + u.output_tokens * 30) / 1e6 : 0; };
   const costFile = path.join(here, 'cost.json');
-  // Variant T (point 279, the root cause): B with the template sent at the output size (1280 x 1024, nearest-neighbour), not 640 x 512.
   const template = sp => {
     const cm = lineCm(sp), f = path.join(here, 'templates', `t-${cm}.png`);
     if (!fs.existsSync(f)) execFileSync('python3', [path.join(E93, 'make-template.py'), String(cm), f]);
-    if (VARIANT !== 'T' && !VARIANT.startsWith('S') && !VARIANT.startsWith('K')) return f;
-    const g = path.join(here, 'templates', `t-${cm}-full.png`);
-    if (!fs.existsSync(g)) execFileSync('python3', ['-c', `from PIL import Image; Image.open('${f}').resize((1280, 1024), Image.NEAREST).save('${g}')`]);
-    return g;
+    return f;
   };
   await Promise.all(ids.map(async id => {
     const dest = path.join(out, `${tag(id)}-sheet.png`);
     if (fs.existsSync(dest)) return console.log('done already', id);
     const fd = new FormData();
     fd.append('model', 'gpt-image-2.5-sunburst'); fd.append('prompt', prompt(id)); fd.append('size', '1280x1024'); fd.append('quality', 'medium'); fd.append('n', '1');
-    // Variant X (point 281): the API's transparent background, so no key colour is asked of the model at all.
-    if (!VARIANT || VARIANT.startsWith('X') || VARIANT.startsWith('Y')) { fd.append('background', 'transparent'); fd.append('output_format', 'png'); }
-    const files = [template(spec(id)), ...(SAMPLE[id].splash && !noSplash(id) ? [splashFile(id)] : []), path.join(E93, 'style-ref.png')];
+    fd.append('background', 'transparent'); fd.append('output_format', 'png');
+    const files = [template(spec(id)), ...(SAMPLE[id].splash ? [splashFile(id)] : []), path.join(E93, 'style-ref.png')];
     for (const f of files) fd.append('image[]', new Blob([fs.readFileSync(f)], { type: 'image/png' }), path.basename(f));
     const r = await fetch('https://api.openai.com/v1/images/edits', { method: 'POST', headers: { Authorization: 'Bearer ' + KEY }, body: fd });
     const j = await r.json();

@@ -41,7 +41,7 @@ Design, with the designer:
 - **The archetype list:** the 8 place words today, all outdoors. Indoor archetypes for weather through windows (point 192), for example a crypt, a mine, a keep hall or a cave? Claude to propose the list.
 - **How a quest gets its place:** the hash it uses today, or leaning by enemy type (the undead toward the chapel and the crypt)?
 - **The layer spec for each archetype × enemy type** (point 182):
-  - far, mid with the camp, and ground strips, painted in plain daylight on magenta, tiling sideways;
+  - far, mid with the camp, and ground strips, painted in plain daylight on real transparency (the API's transparent background, D-1103 point 283), tiling sideways;
   - per archetype: the sky in 5 states and a foreground frame;
   - indoor: room layers with window openings onto the sky.
 - **Weather, once per quest** (point 192): which states each archetype allows (no snow in the ash woods), the code grade for each, and the snow-on-ground strips.
@@ -54,7 +54,7 @@ Design, with the designer:
 - **The 24 check places** (data/checks.ts: 15 reward places such as the Strongbox, Stranger in need and Old shrine; 9 hazards such as the Rope bridge and Rockslide). For each:
   - is it a prop or a person (NPCs drawn on the unit template)?
   - its states (shut and open, intact and broken, wary and won over).
-- **Where it stands:** on the location's ground, drawn on magenta so it fits any place.
+- **Where it stands:** on the location's ground, drawn on real transparency so it fits any place (D-1103 point 283).
 - **The reward on screen:**
   - the stake before the roll and the needle;
   - the pass or fail animation and sound on the prop;

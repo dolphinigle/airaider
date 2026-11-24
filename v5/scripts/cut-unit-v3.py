@@ -109,26 +109,26 @@ def specks(rgba):
 
 def cut(key, splash, sheet):
     dest = os.path.join(OUT, key)
-    img = old.load_rgb(splash)
+    img, img_a = old.load_sheet(splash)
     (sy0, sy1, sx0, sx1), faces = splash_layout(img)
-    sp = old.clean(old.key(img[sy0:sy1, sx0:sx1]))
+    sp = old.clean(old.to_rgba(img[sy0:sy1, sx0:sx1], None if img_a is None else img_a[sy0:sy1, sx0:sx1]))
     x0, y0, x1, y1 = old.bbox(sp[..., 3]); p = 6
     old.save(sp[max(0, y0 - p):y1 + p, max(0, x0 - p):x1 + p], dest + '-splash.webp', 1, quality=90)
     for i, n in enumerate(FACES):
         fy0, fy1, fx0, fx1 = faces[i]
-        f = old.key(img[fy0:fy1, fx0:fx1])
+        f = old.to_rgba(img[fy0:fy1, fx0:fx1], None if img_a is None else img_a[fy0:fy1, fx0:fx1])
         cf = cyan(img[fy0:fy1, fx0:fx1]); line = np.zeros_like(cf)  # a slanted or thick box line's last pixels at the crop edge:
         for k in list(range(6)) + list(range(-6, 0)):                 # an edge row or column that is mostly line (blue art stays)
             if cf[k].mean() > 0.25: line[k] = cf[k]
             if cf[:, k].mean() > 0.25: line[:, k] = cf[:, k]
         f[line, 3] = 0
         Image.fromarray(f, 'RGBA').resize((256, 256), Image.LANCZOS).save(dest + f'-{n}.webp', 'WEBP', quality=90, method=4)
-    rgb = old.load_rgb(sheet); bx = boxes(rgb)
+    rgb, alpha = old.load_sheet(sheet); bx = boxes(rgb)
     if len(bx) != 14: raise SystemExit(f'{key}: {len(bx)} boxes in {sheet}')
     report = []
     for i, ((x0, y0, x1, y1), n) in enumerate(zip(bx, NAMES)):
         rh = y1 - y0; s = GROUND / (rh * 331 / 341)  # the template's 220 cm run from 2 px under the box top to 8 px over its bottom (of a 341 px row)
-        c = old.key(rgb[y0 + 3:y1 - 3, x0 + 3:x1 - 3])
+        c = old.to_rgba(rgb[y0 + 3:y1 - 3, x0 + 3:x1 - 3], None if alpha is None else alpha[y0 + 3:y1 - 3, x0 + 3:x1 - 3])
         band = np.zeros(c.shape[:2], bool); band[:6] = band[-6:] = True; band[:, :6] = band[:, -6:] = True
         c[cyan(rgb[y0 + 3:y1 - 3, x0 + 3:x1 - 3]) & band, 3] = 0  # only the line's fringe at the box edge: blue and teal art inside stays
         c = old.clean(unline(c)); a = c[..., 3] > 128  # specks, and a neighbour box's weapon tip that reached in at the side (a blob on the edge under 15% of the figure)

@@ -115,13 +115,20 @@ def cut_sheet(png, outs, size, overlay):
 
 
 def cut_icons(png, names):
+    # D-1103 point 283: a sheet drawn on real transparency is cut by its alpha (E-0384 cut-alpha.py, a 2 x 2 grid); an older magenta one
+    # by E-0212's keyer below.
+    if Image.open(png).mode == 'RGBA':
+        e84 = [d for d in os.listdir(os.path.join(HERE, '..')) if d.startswith('E-0384-')][0]
+        subprocess.run([sys.executable, os.path.join(HERE, '..', e84, 'cut-alpha.py'), png, os.path.join(IMG, 'goods'), ','.join(n.replace(' ', '-') for n in names), '2'], check=True)
+        src = None
     sub = os.path.join(HERE, 'cut_icons_tmp.py')
-    src = open(os.path.join(HERE, '..', [d for d in os.listdir(os.path.join(HERE, '..')) if d.startswith('E-0212-')][0], 'cut.py')).read()
-    open(sub, 'w').write(src.replace('cw = W / 3', 'cw = W / 2').replace('(i % 3)', '(i % 2)').replace('(i // 3)', '(i // 2)'))
-    try:
-        subprocess.run([sys.executable, sub, png, os.path.join(IMG, 'goods'), ','.join(names)], check=True)
-    finally:
-        os.remove(sub)
+    src = '' if src is None else open(os.path.join(HERE, '..', [d for d in os.listdir(os.path.join(HERE, '..')) if d.startswith('E-0212-')][0], 'cut.py')).read()
+    if src:
+        open(sub, 'w').write(src.replace('cw = W / 3', 'cw = W / 2').replace('(i % 3)', '(i % 2)').replace('(i // 3)', '(i // 2)'))
+        try:
+            subprocess.run([sys.executable, sub, png, os.path.join(IMG, 'goods'), ','.join(names)], check=True)
+        finally:
+            os.remove(sub)
     res = []
     for n in names:
         a = np.asarray(Image.open(os.path.join(IMG, 'goods', n.replace(' ', '-') + '.png')))

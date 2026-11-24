@@ -115,7 +115,7 @@ def face(idle, cm):
     return sq.resize((256, 256), Image.LANCZOS)
 
 def cut(slug, sheet, cm, out_dir):
-    rgb = old.load_rgb(sheet); bx, layout = boxes(rgb)
+    rgb, alpha = old.load_sheet(sheet); bx, layout = boxes(rgb)
     if layout not in LAYOUTS: raise SystemExit(f'{slug}: {layout} in {sheet}')
     L = LAYOUTS[layout]; names, wide = L['names'], L['wide']
     if len(bx) != len(names): raise SystemExit(f'{slug}: {len(bx)} of {len(names)} boxes in {sheet}')
@@ -127,7 +127,7 @@ def cut(slug, sheet, cm, out_dir):
         rh = y1 - y0; px_cm = rh * frac / L['box_cm']    # sheet px a cm
         s = PPC / px_cm                                  # the 2 m figure stays 2 m here; `up` goes to foe-art.json
         inner = rgb[y0 + 3:y1 - 3, x0 + 3:x1 - 3]
-        c = old.key(inner)
+        c = old.to_rgba(inner, None if alpha is None else alpha[y0 + 3:y1 - 3, x0 + 3:x1 - 3])
         band = np.zeros(c.shape[:2], bool); band[:6] = band[-6:] = True; band[:, :6] = band[:, -6:] = True
         c[v3.cyan(inner) & band, 3] = 0
         # the background check: the box's inner rim (6 to 16 px in) keys out mostly (80-100% on good sheets; E-0388's teal Spirits 2-3%)
@@ -155,7 +155,7 @@ def cut(slug, sheet, cm, out_dir):
         cv.paste(im, (round(cx0 - ax * s), round(GROUND - g * s)), im)
         clip = np.asarray(cv)[..., 3]; edge = int((clip[:, :2] > 128).sum() + (clip[:, -2:] > 128).sum() + (clip[:2] > 128).sum())
         if edge: report.append(f'{n} touches the canvas edge ({edge} px)')
-        if rim_clear < 0.5: report.append(f'{n}: background not magenta ({rim_clear:.0%} of the rim keyed)')
+        if rim_clear < 0.5: report.append(f'{n}: background not clear ({rim_clear:.0%} of the rim clear)')
         # the head line the template asked for, in this box's px from its inner top: the ground less line_cm
         want = box_ground - line_cm * px_cm
         meas[n] = {'box': [int(x0), int(y0), int(x1), int(y1)], 'top': int(top), 'feet': int(feet), 'line_template': round(float(want), 1),
