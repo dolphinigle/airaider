@@ -106,7 +106,7 @@ def main():
                              'cm': cm_of(name), 'material': 'flesh' if kind == 'merc' else MATERIAL.get(base, 'flesh'), 'body': body or '#7fd16a',
                              'frames': frames, 'arcs': arcs, 'flags': rd['checks']['flags']}
     json.dump(out, open(os.path.join(HERE, 'data.json'), 'w'), separators=(',', ':'))
-    shutil.copy(os.path.join(REPO, 'docs', 'design', 'particles.js'), os.path.join(HERE, 'particles.js'))
+    shutil.copy(os.path.join(REPO, 'v5', 'src', 'web', 'stage', 'particles.js'), os.path.join(HERE, 'particles.js'))
     tot = sum(os.path.getsize(os.path.join(dp, f)) for dp, _, fs in os.walk(HERE) for f in fs)
     print(f'{len(out["sets"])} sets, missing {out["missing"]}, folder {tot / 1e6:.2f} MB')
 

@@ -1,7 +1,7 @@
 // Port the quest LOCATIONs (D-1103 points 221-249, 287-289; E-0398) into the engine: node scripts/port-locations.mjs
 // Reads experiments/E-0398-*/curios/input.json (the location types, their LOCATIONs and each enemy type's leaning 1-3) and every
 // curios/out/<locationType>/<enemy>.json (the rooms and curios as designed and drawn), and the quest weather kinds each location type
-// allows from docs/design/particles.js (WEATHER, points 247-249). Writes src/engine/data/locations.json (compact; never hand-edit it).
+// allows from v5/src/web/stage/particles.js (WEATHER, points 247-249). Writes src/engine/data/locations.json (compact; never hand-edit it).
 // The slugs mirror E-0398 bulk.mjs / bulk.py: lower case, every run of non [a-z0-9] a dash, the dashes at the ends dropped. The images
 // (outside git, /home/irvan/airaider-assets/locations; the GUI serves them at /loc/, v5/public/loc) are <type slug>/<enemy slug>/cut/room-<room slug>.png and curio-<curio slug>-closed|open.png, so `dir` + slug finds them.
 // Slavers are in the data (point 245) but not in foes.json, so the deal never reaches their LOCATIONs until they get sprites.
@@ -16,7 +16,7 @@ const exp = readdirSync(join(REPO, 'experiments')).find(d => d.startsWith('E-039
 if (!exp) throw new Error('E-0398 not found');
 const E = join(REPO, 'experiments', exp);
 const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const Particles = createRequire(import.meta.url)(join(REPO, 'docs', 'design', 'particles.js'));
+const Particles = createRequire(import.meta.url)(join(REPO, 'v5', 'src', 'web', 'stage', 'particles.js'));
 
 const input = JSON.parse(readFileSync(join(E, 'curios', 'input.json'), 'utf8'));
 const HOLDS = ['gold', 'lootbox', 'recruit', 'captive', 'material', 'goods', 'item', 'healing', 'injure', 'strengthen', 'weaken', 'gate', 'wound'];

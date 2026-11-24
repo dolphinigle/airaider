@@ -18,7 +18,7 @@ from PIL import Image, ImageDraw, ImageFont
 from scipy import ndimage
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-TYPES = json.loads(subprocess.check_output(['node', '-e', "const P=require(process.argv[1]);console.log(JSON.stringify(Object.fromEntries(Object.entries(P.TYPES).map(([k,t])=>[k,t.sources.split(/[,(]/).slice(0,3).join(',').trim()]))))", os.path.join(HERE, '../docs/design/particles.js')], text=True))
+TYPES = json.loads(subprocess.check_output(['node', '-e', "const P=require(process.argv[1]);console.log(JSON.stringify(Object.fromEntries(Object.entries(P.TYPES).map(([k,t])=>[k,t.sources.split(/[,(]/).slice(0,3).join(',').trim()]))))", os.path.join(HERE, '../v5/src/web/stage/particles.js')], text=True))
 
 # the frames each layout reads, in montage groups (one Haiku call a group; each montage kept near 1.15 MP, the model's own input size)
 LAYOUTS = {

@@ -1,4 +1,4 @@
-// The central particle system's vision read (D-1103 points 228-229, 231; docs/design/particles.js):
+// The central particle system's vision read (D-1103 points 228-229, 231; v5/src/web/stage/particles.js):
 // once per image, a cheap vision model (Haiku, through the Claude CLI on the subscription) lists the image's particle sources;
 // code checks them, and the answer is saved beside the image as <image>.particles.json. No AI runs while the game plays.
 // Always a CHEAP model (D-1103 point 233): Haiku here; in the shipped game the provider's cheapest vision model, never the quest-text model.
@@ -16,7 +16,7 @@ import path from 'node:path';
 import { execFileSync, execFile } from 'node:child_process';
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
-const Particles = require('../docs/design/particles.js');
+const Particles = require('../v5/src/web/stage/particles.js');
 
 const [kind, ...rest] = process.argv.slice(2);
 const imgs = (rest[0] === '--list' ? fs.readFileSync(rest[1], 'utf8').split('\n').filter(Boolean) : rest).map((f) => path.resolve(f));

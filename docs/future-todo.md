@@ -290,7 +290,7 @@ Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-037
 
 **Status:** for when quest mods are designed (D-1103 point 248) · **Reported:** 2026-11-24
 
-The designer, verbatim: "ALSO later when we add quest mods, it can affect the "weather". for example, an AMBUSH mod can guarntee smoky". The hook is in place: `Particles.dealWeather(type, rand, modWeather)` returns the mod's weather when one is given (docs/design/particles.js). Each mod that sets one names a WEATHER kind; the location type's allowed list does not limit it.
+The designer, verbatim: "ALSO later when we add quest mods, it can affect the "weather". for example, an AMBUSH mod can guarntee smoky". The hook is in place: `Particles.dealWeather(type, rand, modWeather)` returns the mod's weather when one is given (v5/src/web/stage/particles.js). Each mod that sets one names a WEATHER kind; the location type's allowed list does not limit it.
 
 ## FT-033 — Effects later: a particle budget for crowded moments, colour-blind support
 

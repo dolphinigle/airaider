@@ -1,5 +1,5 @@
 // Typed access to locations.json (ported by `node scripts/port-locations.mjs` from E-0398's curios/out and input.json and the weather of
-// docs/design/particles.js; never hand-edit the JSON). D-1103 points 221-249 (the LOCATIONs, rooms and curios), 287-289 (built into v5).
+// v5/src/web/stage/particles.js; never hand-edit the JSON). D-1103 points 221-249 (the LOCATIONs, rooms and curios), 287-289 (built into v5).
 // A LOCATION is one (location type, enemy type) pair: its rooms (each hosting curios of some curio types, fights and/or the boss fight,
 // outdoor, sheltered or indoor) and its curios (each holding some prizes and hazards, with 1-4 skills). Images, gitignored, at
 // /home/irvan/airaider-assets/locations, served by the GUI at /loc/<dir>/cut/room-<slug>.png and curio-<slug>-closed|open.png (v5/public/loc).
@@ -27,7 +27,7 @@ const L = locJson as unknown as { weather: Record<string, string>; types: Record
 export const LOCATION_TYPES: Record<string, LocationType> = L.types;
 export const LOCATION_TYPE_NAMES: string[] = Object.keys(L.types);
 export const LOCATIONS: Location[] = L.locations;
-/** The weather kinds in words ("Cold snap"), docs/design/particles.js WEATHER's labels. */
+/** The weather kinds in words ("Cold snap"), v5/src/web/stage/particles.js WEATHER's labels. */
 export const WEATHER_LABEL: Record<string, string> = L.weather;
 const BY = new Map(L.locations.map(l => [`${l.type}|${l.enemy}`, l]));
 /** The LOCATION of a (location type, enemy type) pair. */

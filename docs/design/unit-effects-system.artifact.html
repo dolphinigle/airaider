@@ -116,7 +116,7 @@ a { color: var(--info); }
     <li><b>An action is three independent parts</b> (point 269): <b>how the unit animates</b> (its pose pair, a lunge, the trail), <b>the projectile</b>, and <b>the effect on the enemy</b> (the impact). Each is picked by data and coloured by the element, and they combine freely. A cast pose, no projectile and a pillar on the enemy is one combination; a cast pose, an orb and a fire blast is another.</li>
     <li><b>Impact or attachment.</b> An impact fires once at the hit and fades (the pillar is one; point 270). An attachment stays on a unit over time and follows it. An impact can start an attachment: a fire blast that applies Burning plays its impact, and the burn stays on as an attachment.</li>
     <li><b>Presentation only.</b> The director reads facts the game has already decided and never changes them. The fight's outcome is the same with effects on or off. Every effect also has its log line, pill or tip.</li>
-    <li><b>One particle system.</b> Every particle, glow and strength comes from <code>docs/design/particles.js</code>: the same types, read and renderer as the rooms and curios (point 259).</li>
+    <li><b>One particle system.</b> Every particle, glow and strength comes from <code>v5/src/web/stage/particles.js</code>: the same types, read and renderer as the rooms and curios (point 259).</li>
     <li><b>Colours by element</b> (point 251): Physical steel and white, Fire orange, Frost ice blue, Storm deep blue, Dark purple, Spirit gold. Each element has three tones (outer, middle, hot core) that every component uses, so a fire trail, a fireball and a fire burst match.</li>
   </ul>
 </section>

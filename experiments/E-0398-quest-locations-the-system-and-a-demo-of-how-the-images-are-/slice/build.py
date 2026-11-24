@@ -60,6 +60,6 @@ data = {'locs': locs, 'units': A, 'cost': cost}
 s = open(os.path.join(S, 'slice.src.html')).read()
 if os.environ.get('SAMPLES'):  # v34: its own name, so the samples page is told apart from the slice in the gallery
     s = s.replace('<title>Quest Slice</title>', '<title>Quest Location Samples</title>').replace('<h1>Quest Slice</h1>', '<h1>Quest Location Samples</h1>')
-s = s.replace('/*PARTICLES*/', open(os.path.join(E, '..', '..', 'docs', 'design', 'particles.js')).read()).replace('/*DATA*/', 'const DATA = ' + json.dumps(data) + ';')
+s = s.replace('/*PARTICLES*/', open(os.path.join(E, '..', '..', 'v5', 'src', 'web', 'stage', 'particles.js')).read()).replace('/*DATA*/', 'const DATA = ' + json.dumps(data) + ';')
 open(os.path.join(S, OUT), 'w').write(s)
 print('ok', OUT, round(len(s) / 1e6, 2), 'MB;', cost)

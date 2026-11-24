@@ -6,7 +6,10 @@
  *      quest texts or any premium one; its answer is saved with the image
  *      (`<image>.particles.json`: { sources: [{ type, x, y, w, h, color }] }, x/y the centre and w/h the size, all as
  *      fractions of the image) and checked by code (tools/particles-read.mjs);
- *   3. the renderer: Particles.emitters(sources) -> { step(dt, env), draw(ctx, box, env) }, env.dark 0 (noon) .. 1 (night).
+ *   3. the renderer: Particles.emitters(sources, { rate, max }) -> { step(dt, env), draw(ctx, box, env) }, env.dark 0 (noon) .. 1 (night).
+ * THE ONE SOURCE (D-1115): this file lives in the game's stage module (v5/src/web/stage/, whose package.json keeps it CommonJS so the
+ * tools can require it); the Particle System page (tools/build-particles-page.py), tools/particles-read.mjs, tools/fx-read.py and
+ * v5/scripts/port-locations.mjs all read it here. Never copy it into a second list.
  * THE TYPE LIST IS THE GAME'S WHOLE LIST (D-1103 point 236): every kind of source any room, curio, sprite or building will show.
  * When an image needs a kind that is not here, add a type here (one row and one effect); never fork a second list.
  * THE EFFECTS HERE ARE STAND-INS: plain canvas 2D with additive glow, to judge placement and timing. When the real game is built,
@@ -98,14 +101,17 @@
   // a non-glowing particle takes the hour's light like the painting under it: dimmed and cooled toward night
   const lit = (hex, dark) => { const n = parseInt(hex.slice(1), 16), k = 1 - 0.72 * dark; return '#' + [n >> 16 & 255, n >> 8 & 255, n & 255].map((v, i) => Math.round(v * k * (i === 2 ? 1 + 0.25 * dark : 1)) | 0).map((v) => Math.min(255, v).toString(16).padStart(2, '0')).join(''); };
 
-  function emitters(sources) {
+  // o.rate scales every source's particle count (the stage's graphics setting, D-1115: Low 0.35, Medium 0.7, High 1); o.max caps the live
+  // particles (default 900)
+  function emitters(sources, o = {}) {
+    const RATE_K = o.rate ?? 1, MAX = o.max ?? 900;
     const live = []; // { s, kind, x, y, vx, vy, age, life, size, seed }
     let t = 0, n = 0;
     const src = (sources || []).filter((s) => TYPES[s.type]).map((s, i) => ({ ...s, color: s.color || TYPES[s.type].color, i, acc: 0 }));
     // area types keep a fixed population of members; point types spawn
     for (const s of src) {
       const pop = { swarm: 14, haze: 5, fireflies: 16, wisps: 4, water: 22, mist: 5, motes: 18, fungi: 7, frost: 18, rays: 3, flock: 6, lava: 6, glint: 9, flow: 14 }[s.type] || 0;
-      const popN = Math.round(pop * Math.min(1.5, strengthOf(s).rate));
+      const popN = Math.round(pop * Math.min(1.5, strengthOf(s).rate) * RATE_K);
       for (let k = 0; k < popN; k++) live.push({ s, x: s.x + (hash(k + s.i * 31) - 0.5) * s.w, y: s.y + (hash(k * 7 + s.i) - 0.5) * s.h, seed: hash(k * 13 + s.i * 3) * 100, age: 0, life: Infinity, fixed: true });
     }
     const RATE = { fumes: 2.2, swarm: 0, blood: 0.6, debris: 0.5, flame: 10, embers: 7, smoke: 2.5, leaves: 0.5, ash: 2, magic: 2, fungi: 0.6, sparks: 6, steam: 4, petals: 0.6, spores: 1.2, dust: 8, drips: 2, spray: 14, bubbles: 2, snow: 3, shadow: 2.5, hex: 5, arcs: 3, rime: 3, lava: 1, sleep: 0.7, breath: 0.45 };
@@ -146,7 +152,7 @@
       sources: src,
       step(dt) {
         t += dt;
-        for (const s of src) { const r = RATE[s.type]; if (!r) continue; s.acc += dt * r * strengthOf(s).rate * (s.type === 'flame' ? 1 : Math.max(1, Math.sqrt((s.w * s.h) / 0.004))); while (s.acc > 1) { s.acc--; spawn(s); } }
+        for (const s of src) { const r = RATE[s.type]; if (!r) continue; s.acc += dt * r * RATE_K * strengthOf(s).rate * (s.type === 'flame' ? 1 : Math.max(1, Math.sqrt((s.w * s.h) / 0.004))); while (s.acc > 1) { s.acc--; spawn(s); } }
         for (let i = live.length - 1; i >= 0; i--) {
           const p = live[i]; p.age += dt;
           if (p.fixed) continue;
@@ -155,7 +161,7 @@
           p.x += (p.vx || 0) * dt; p.y += (p.vy || 0) * dt;
           if (p.age > p.life) live.splice(i, 1);
         }
-        if (live.length > 900) live.splice(0, live.length - 900);
+        if (live.length > MAX) live.splice(0, live.length - MAX);
       },
       // box: where the image is drawn on ctx { x, y, w, h } in canvas pixels; env.dark 0..1
       draw(ctx, box, env = {}) {

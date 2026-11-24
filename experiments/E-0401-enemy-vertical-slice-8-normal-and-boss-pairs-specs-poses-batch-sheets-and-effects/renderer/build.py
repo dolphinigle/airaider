@@ -86,7 +86,7 @@ def main():
         for f in v['frames'].values(): shutil.copy(os.path.join(e99, f['src']), os.path.join(fdir, os.path.basename(f['src'])))
         out['sets'][k] = v
     json.dump(out, open(os.path.join(HERE, 'data.json'), 'w'), separators=(',', ':'))
-    shutil.copy(os.path.join(REPO, 'docs', 'design', 'particles.js'), os.path.join(HERE, 'particles.js'))
+    shutil.copy(os.path.join(REPO, 'v5', 'src', 'web', 'stage', 'particles.js'), os.path.join(HERE, 'particles.js'))
     tot = sum(os.path.getsize(os.path.join(dp, f)) for dp, _, fs in os.walk(HERE) for f in fs)
     print(f'{len(out["sets"])} sets, missing {out["missing"]}, folder {tot / 1e6:.2f} MB')
 

@@ -57,7 +57,7 @@ Written by `node tools/balance-apply.mjs` from the balance derivation (`tools/ba
 
 ## locations.json ← experiments/E-0398-*/curios (D-1114; `node scripts/port-locations.mjs`, not part of port-data)
 
-- `weather`: `{kind: label}`, the quest weather kinds of docs/design/particles.js WEATHER (point 248: ONE a quest).
+- `weather`: `{kind: label}`, the quest weather kinds of v5/src/web/stage/particles.js WEATHER (point 248: ONE a quest).
 - `types`: `{locationType: {weather, lean}}`: the kinds that location type allows (clear among them) and each enemy type's leaning 1-3 (input.json).
 - `locations[]`: `{type, enemy, name, dir, rooms, curios}`, one a (location type, enemy type) pair; `dir` the image folder `<type slug>/<enemy slug>` in /home/irvan/airaider-assets/locations, served at `/loc/<dir>/cut/` (v5/public/loc, gitignored).
 - `rooms[]`: `{name, slug, hosts, curioTypes, cover}`: `hosts` of curio / fight / boss; `cover` outdoor / sheltered / indoor (point 249); images `cut/room-<slug>.png`.
