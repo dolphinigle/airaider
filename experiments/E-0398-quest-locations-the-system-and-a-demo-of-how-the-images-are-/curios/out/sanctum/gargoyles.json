@@ -1,0 +1,389 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Gargoyles",
+  "location": "The cathedral spires",
+  "curios": [
+    {
+      "name": "Coins in a rain spout",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a broken-off stone rain spout carved as a grinning beast head lying on its side on a chunk of roof stone, gold coins packed in its open mouth",
+      "opened": "the same stone spout head on its chunk of roof stone, its open mouth empty",
+      "skills": [
+        "Roguery",
+        "Mining",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Box in a fallen weathervane",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a big gilt weathercock broken off its spire lying on a stone block, a small sealed box jammed in its hollow belly",
+      "opened": "the same gilt weathercock on its block, its hollow belly empty",
+      "skills": [
+        "Crafting",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Mason in a gargoyle's grip",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a crouching stone gargoyle statue with its stone arms folded round a broad bare-chested muscular man sitting on the floor in front of it, holding him fast, his face turned away",
+      "opened": "the same crouching stone gargoyle with its arms broken off at the elbows, nobody in front of it",
+      "skills": [
+        "Magic",
+        "Mining",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Steeplejack on her rope",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a cropped shirt and a rope climbing harness sitting on a big coil of rope, a chalk bag at her hip, her face turned away into the wind",
+      "opened": "the same big coil of rope with an empty climbing harness lying on top of it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Leadership",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Statue-keeper scrubbing moss",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a dusty leather bodice kneeling beside a small stone gargoyle statue, scrubbing moss off its wings with a brush, her hair over her face",
+      "opened": "the same woman kneeling beside the small gargoyle statue with her hands tied behind her back, the brush on the floor",
+      "skills": [
+        "Intimidation",
+        "Animal Handling",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Split gargoyle with a heartstone",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a crouching stone gargoyle on a plinth split open down its chest, a fist-sized red stone glowing inside the crack",
+      "opened": "the same split stone gargoyle on its plinth, the crack in its chest dark and empty",
+      "skills": [
+        "Mining",
+        "Magic",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Crane basket of roofing",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a big wicker hoisting basket on the floor full of rolled lead sheet, grey slates and a tub of mortar, a crane hook and its rope still tied to the handles",
+      "opened": "the same wicker hoisting basket empty, its crane hook lying in it",
+      "skills": [
+        "Crafting",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Warding saint on an empty plinth",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a small stone saint figure set on a tall plinth meant for something larger, its cupped hands holding a little crystal charm on a silver chain",
+      "opened": "the same small stone saint on its tall plinth, its cupped hands empty",
+      "skills": [
+        "Spirit",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Watchman's sentry box",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a narrow wooden sentry box with a pitched roof, a little iron stove glowing inside, a stool and a folded blanket by its door",
+      "opened": "the same sentry box with its stove gone cold, the blanket unfolded and thrown over the stool",
+      "skills": [
+        "Survival",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Loose pinnacle top",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a carved stone pinnacle top two people tall standing loose on a cracked base, tipping to one side, its mortar crumbled",
+      "opened": "the same carved pinnacle top laid down on its side beside the cracked base",
+      "skills": [
+        "Mining",
+        "Crafting",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Carved ward stone",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high standing stone carved all over with interlocking patterns, fresh white chalk rubbed into its grooves",
+      "opened": "the same carved standing stone with its chalk rubbed away, the grooves plain grey",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Dovecote of sick pigeons",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "large",
+      "look": "a small wooden dovecote on a thick post, packed with ragged moulting grey pigeons, droppings caked down the post",
+      "opened": "the same wooden dovecote on its post, empty and scrubbed, its little doors shut",
+      "skills": [
+        "Animal Handling",
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Fallen buttress arch",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a broken flying-buttress arch lying across the way, its carved stone blocks still mortared together, a heap of rubble at each end",
+      "opened": "the same broken arch split in two and levered apart, a gap of clear stone between the pieces",
+      "skills": [
+        "Mining",
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Saint with folded wings",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a stone saint statue on a plinth with stone wings folded tight behind its back, its carved hands ending in long hooked claws",
+      "opened": "the same winged saint statue on its plinth smashed into pieces from the shoulders up",
+      "skills": [
+        "Ranged",
+        "Lore",
+        "Mining"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Roof walk",
+      "look": "the walking ground is the broad lead-covered roof walk, its deck filling the bottom quarter from edge to edge; behind its low stone parapet the city rooftops lie far below in haze, a spire rising at one side",
+      "curioTypes": [
+        "Barrier",
+        "Rest spot",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Buttress gallery",
+      "look": "the walking ground is the flat top of a broad stone gallery, its deck filling the bottom quarter from edge to edge; behind it flying buttresses arch out over a dizzy drop, cracked statues crouched on their pinnacles",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Gutter of beasts",
+      "look": "the walking ground is a wide stone gutter walk; behind it a row of carved gargoyle spouts along the roof edge, some missing, the cathedral's great roof slope rising behind them",
+      "curioTypes": [
+        "Stash",
+        "Lurker",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Belfry",
+      "look": "the walking ground is the timber floor of the belfry; behind it a great bell hanging in its oak frame, louvred openings showing the sky, ropes running down through the floor",
+      "curioTypes": [
+        "Rest spot",
+        "Capture",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Masons' lodge",
+      "look": "the walking ground is the stone floor of the masons' lodge high in the tower; behind it a wooden crane and windlass, half-carved stone blocks, tools on the walls",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Statue terrace",
+      "look": "the walking ground is the paved terrace of a spire base; behind it a row of plinths, half of them empty, the rest holding cracked saints and beasts, a low railing and open sky",
+      "curioTypes": [
+        "Harvest",
+        "Shrine",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Ward chapel",
+      "look": "the walking ground is the floor of a tiny chapel inside a pinnacle; behind it walls carved all over with ward patterns, a narrow lancet window, a stone bench",
+      "curioTypes": [
+        "Blessing",
+        "Shrine",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Clock stage",
+      "look": "the walking ground is the iron-floored room behind a great clock face; behind it the huge glass dial seen from inside with the city beyond, the clockwork and its weights at one side",
+      "curioTypes": [
+        "Rockfall",
+        "Rescue",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Lead roof valley",
+      "look": "the walking ground is the flat lead floor of a valley between two roof slopes; behind it the slopes rising steeply on both sides, pigeons crowding the ridge, a hatch in one slope",
+      "curioTypes": [
+        "Sickness",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Spire stair landing",
+      "look": "the walking ground is a stone landing of the open spire stair; behind it the spire's pierced stonework with the wind blowing through, the stair climbing on into the narrow top",
+      "curioTypes": [
+        "Sickness",
+        "Rockfall",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Statue-crowned tower",
+      "look": "the walking ground is the broad stone top of the great tower; behind it at the left and right sides tall pinnacles crowned with crouching gargoyle statues, the open sky and the city far below between them",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Great rose window",
+      "look": "the walking ground is the stone gallery inside the west front; behind it at one side the huge round rose window glowing with coloured glass, at the other side broken tracery and a gap open to the sky, rubble at the sides",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
+}

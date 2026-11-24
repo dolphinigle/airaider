@@ -1,0 +1,388 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Ensorcelled thralls",
+  "location": "The mesmerist's temple",
+  "curios": [
+    {
+      "name": "Rings on a velvet cushion",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a heap of gold rings, chains and coins on a purple velvet cushion set on a low wooden stool",
+      "opened": "the same purple velvet cushion on its stool, flattened and bare",
+      "skills": [
+        "Roguery",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Box bound in dark thread",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "look": "a small sealed box wound round and round with glowing black thread into a tight cocoon, lying on a velvet footstool",
+      "opened": "the same velvet footstool with a heap of cut black thread on it and no box",
+      "skills": [
+        "Tailoring",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Kneeling worshipper",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a sleeveless linen dress kneeling with her arms at her sides and her head bowed forward, her hair over her face, a few threads of dark light rising from her head and fading",
+      "opened": "the same spot with a dropped linen shawl and a pair of sandals left neatly side by side, nobody there",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Guard shaking off the spell",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bare-chested muscular man in dented steel leg armour sitting on the floor against an empty armour stand, rubbing his eyes with both hands, snapped threads of dark light hanging from his head",
+      "opened": "the same empty armour stand with a dented helmet left at its foot, nobody there",
+      "skills": [
+        "Leadership",
+        "Negotiation",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Acolyte with a pendulum",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a dark velvet gown with a low neckline sitting on a stool, a silver pendulum hanging still from her fingers, her face in shadow under a veil",
+      "opened": "the same woman sitting on the stool with her wrists roped together in her lap, the silver pendulum lying on the floor",
+      "skills": [
+        "Intimidation",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Mesmerist's crystal sphere",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a big clear crystal sphere on a black wooden tripod, a slow violet swirl hanging still inside it",
+      "opened": "the same black wooden tripod with its cradle empty",
+      "skills": [
+        "Magic",
+        "Mining",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Heap of left packs",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of travellers' packs, rolled cloaks, food sacks and water skins left piled by a door post",
+      "opened": "the same spot with only one empty pack and a flat water skin left",
+      "skills": [
+        "Survival",
+        "Cooking",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Dressing table of silver pendants",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a small carved dressing table with a round mirror, a velvet tray of silver pendants and a little locked jewel box on its top",
+      "opened": "the same dressing table with the jewel box standing open and empty, the velvet tray bare",
+      "skills": [
+        "Lore",
+        "Artistry",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Abandoned soup kettle",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a big copper kettle of thick soup on an iron stand over a low fire, a stack of wooden bowls and a ladle beside it",
+      "opened": "the same copper kettle on its stand with the fire out, the kettle scraped empty, the bowls used",
+      "skills": [
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Heap of empty armour",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a heap of empty armour suits piled shoulder high, breastplates and greaves jumbled together, a row of helmets balanced on top and tipping",
+      "opened": "the same armour pulled apart into a low spread of plates, the helmets set in a row on the floor",
+      "skills": [
+        "Smithing",
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Speaking horn on a stand",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "medium",
+      "look": "a big brass speaking horn on a tall carved wooden stand, its wide bell turned outward, a tasselled cord hanging from it",
+      "opened": "the same brass speaking horn on its stand, turned down to face the floor",
+      "skills": [
+        "Leadership",
+        "Artistry",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Violet spiral lamp",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a brass lamp on a tall stand with a shade of cut violet glass, throwing curling violet patterns of light all round it",
+      "opened": "the same brass lamp on its stand with its violet shade lifted off and its flame snuffed",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Doorframe strung with dark thread",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a free-standing carved wooden doorframe with its opening strung across by a dense web of glowing black threads",
+      "opened": "the same carved doorframe with its threads cut and hanging limp from the posts, the opening clear",
+      "skills": [
+        "Tailoring",
+        "Magic",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Puppet on a stool",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a life-size jointed wooden puppet sitting slumped on a stool, threads of dark light rising from its wrists, knees and head",
+      "opened": "the same wooden puppet lying in pieces at the foot of its stool, its threads gone",
+      "skills": [
+        "Melee",
+        "Crafting",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Deserted gate",
+      "look": "the walking ground is the paved approach to the temple gate; behind it the open gate with two empty guard posts, empty armour standing at them, a stranger's banner hung over the arch",
+      "curioTypes": [
+        "Barrier",
+        "Rockfall",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Swaying nave",
+      "look": "the walking ground is the flagstone floor at the back of the nave; behind it rows of thralls standing and swaying in the pews, all facing a pulpit far at the front, threads of dark light rising from them into the vault",
+      "curioTypes": [
+        "Save",
+        "Curse",
+        "War cry"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Empty barracks",
+      "look": "the walking ground is the floorboards of a temple guardroom; behind it empty bunks, armour stands with nothing on them, a table with cards left mid-game",
+      "curioTypes": [
+        "Hire",
+        "Rockfall",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Pilgrims' hall",
+      "look": "the walking ground is the stone floor of a long hall; behind it heaps of packs and bedrolls along the walls, a hearth with a cold kettle, cloaks still on their pegs",
+      "curioTypes": [
+        "Storage",
+        "Rest spot",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Pulpit of the one voice",
+      "look": "the walking ground is the floor before the great pulpit; behind it a tall carved pulpit with a brass horn on it, threads of dark light streaming down from the vault to its rail",
+      "curioTypes": [
+        "War cry",
+        "Capture",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Dressing rooms",
+      "look": "the walking ground is a carpeted floor; behind it a row of mirrors and dressing tables, velvet robes on racks, wigs on stands",
+      "curioTypes": [
+        "Cabinet",
+        "Capture",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Thread loft",
+      "look": "the walking ground is the boarded floor of a loft; behind it great looms and spindles strung with glowing black thread, threads running down through holes in the floor",
+      "curioTypes": [
+        "Harvest",
+        "Lurker",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Cloister of sleepers",
+      "look": "the walking ground is the stone cloister walk; behind it the garth filled with people lying asleep in rows on the grass, arches all round",
+      "curioTypes": [
+        "Save",
+        "Rest spot",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Offering room",
+      "look": "the walking ground is the tiled floor of a small room; behind it tables heaped with rings, purses and keepsakes, a locked iron screen at one side",
+      "curioTypes": [
+        "Stash",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Puppet workshop",
+      "look": "the walking ground is a floor of wood shavings; behind it a carver's bench, life-size wooden puppets hanging on hooks along the wall, jars of paint",
+      "curioTypes": [
+        "Lurker",
+        "Barrier",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Puppet-master's hall",
+      "look": "the walking ground is the black marble floor of a great hall; behind it at the right side a high seat on a dais with threads of dark light running from it to the ceiling, at the left side thralls kneeling in rows",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Sanctuary of the sigil",
+      "look": "the walking ground is the stone floor of the old sanctuary; behind it at the left and right sides tall pillars hung with the stranger's banners, the old altar at one side pushed over",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
+}

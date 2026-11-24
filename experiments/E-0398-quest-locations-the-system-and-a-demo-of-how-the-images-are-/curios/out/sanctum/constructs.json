@@ -1,0 +1,374 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Constructs",
+  "location": "The artificer's tower",
+  "curios": [
+    {
+      "name": "Brass owl coin bank",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a knee-high brass owl automaton with a coin slot in its head and a little locked door in its round belly, gold coins showing through its glass eyes",
+      "opened": "the same brass owl automaton with its belly door hanging open, empty inside",
+      "skills": [
+        "Crafting",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Box in a servant's chest",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a half-built brass servant automaton standing stiff on a wooden base, its chest plate swung open, a small sealed box tucked inside where a heart would be",
+      "opened": "the same half-built brass servant with its chest plate open, the space inside empty",
+      "skills": [
+        "Crafting",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Unpaid journeyman",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a leather work apron over a cropped shirt, brass goggles pushed up into her hair, sitting on a crate turning a jointed brass hand over in her lap, her face bent to it",
+      "opened": "the same crate with the jointed brass hand left lying on it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Crafting",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Clock-winder",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad hairy-chested man in an open waistcoat kneeling at a tall brass-cased clock, turning a big brass winding key in its face, his head bent to the work",
+      "opened": "the same man kneeling by the tall clock with his wrists roped together in front of him, the winding key left in the clock",
+      "skills": [
+        "Intimidation",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Giant mainspring in a cradle",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a huge coiled steel mainspring as tall as a man standing on its edge in a wooden cradle, its blued steel gleaming",
+      "opened": "the same wooden cradle with only a cut-off outer loop of the spring left in it",
+      "skills": [
+        "Smithing",
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Wheeled tool rack",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a tall wooden rack on iron wheels hung full of hammers, tongs, files and saws, coils of rope and leather tool rolls on its bottom shelf",
+      "opened": "the same wheeled rack with its hooks and shelves bare",
+      "skills": [
+        "Smithing",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Orrery on a tripod",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a brass orrery of nested rings and little planet balls on a three-legged stand, a small locked drawer in its round base",
+      "opened": "the same brass orrery on its stand with the little drawer pulled open and empty",
+      "skills": [
+        "Lore",
+        "Magic",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Steam cabinet",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden steam cabinet like a tall box with a seat inside, its door ajar, a small brass boiler hissing at its side, a folded towel over the door",
+      "opened": "the same wooden steam cabinet with its door shut, the brass boiler cold, the towel damp and crumpled",
+      "skills": [
+        "Crafting",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Stack of iron gear wheels",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a tall teetering stack of heavy iron gear wheels lying flat one on another, two people high, held up on one side by a bent iron bar",
+      "opened": "the same iron gear wheels laid out flat side by side in a low row, the bent bar lying beside them",
+      "skills": [
+        "Smithing",
+        "Athletics",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Treadle grindstone",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a big round whetstone on a wooden treadle frame, an oil pot hung on its side and a bundle of axe heads and blades lying in its tray",
+      "opened": "the same treadle grindstone with its tray empty, the oil pot tipped dry",
+      "skills": [
+        "Smithing",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Crackling jar rack",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Live machine",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden rack of tall glass jars wrapped in copper foil, crackling blue sparks jumping between their brass tops",
+      "opened": "the same rack of glass jars with their brass tops unhooked and the sparks gone",
+      "skills": [
+        "Magic",
+        "Crafting",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Toppled iron giant",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a huge broken iron automaton slumped on its side, its great limbs folded under it, scorch marks across its back",
+      "opened": "the same iron automaton dragged round and lying along the far side, a clear way past it",
+      "skills": [
+        "Athletics",
+        "Crafting",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Half-built servant with one live arm",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a half-assembled brass servant on a workbench frame, its one finished arm long and clawed and its single eye lens glowing red",
+      "opened": "the same brass servant on its frame with its clawed arm unbolted and laid on the bench, the eye lens dark",
+      "skills": [
+        "Magic",
+        "Melee",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Tower door",
+      "look": "the walking ground is the paved yard at the tower's foot; behind it the round stone tower rising out of sight with steam pipes running up its side, an iron door with a brass gear lock, scorch marks round the windows",
+      "curioTypes": [
+        "Barrier",
+        "Hire",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Spiral ramp",
+      "look": "the walking ground is the broad stone ramp curling up inside the tower, its deck filling the bottom quarter from edge to edge; behind it the curved wall lined with racks of brass limbs and heads, the ramp's next turn showing above",
+      "curioTypes": [
+        "Rockfall",
+        "Lurker",
+        "Live machine"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Limb workshop",
+      "look": "the walking ground is the stone floor of a workshop; behind it long benches of brass arms and legs laid out in rows, hanging lamps, half-built servants hung on hooks",
+      "curioTypes": [
+        "Lurker",
+        "Lucky find",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Gear room",
+      "look": "the walking ground is an iron grating floor; behind it huge brass gear wheels turning slowly in the wall, chains running up into the dark, steam leaking from pipe joints",
+      "curioTypes": [
+        "Capture",
+        "Rockfall",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Drafting loft",
+      "look": "the walking ground is the boarded floor of a loft; behind it tall windows over the city, drafting tables with pinned plans, a telescope on a stand at one side",
+      "curioTypes": [
+        "Cabinet",
+        "Hire",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Boiler room",
+      "look": "the walking ground is the soot-black flagstones of the boiler room; behind it a great riveted boiler with a glowing firebox, pressure gauges and pipes running everywhere",
+      "curioTypes": [
+        "Spring",
+        "Live machine",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Wire-drawing room",
+      "look": "the walking ground is the stone floor of a long room; behind it a wire-drawing bench with iron dies, coils of copper and silver wire hanging on pegs, a small forge at one side",
+      "curioTypes": [
+        "Harvest",
+        "Storage",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Testing hall",
+      "look": "the walking ground is a scorched flagstone floor; behind it wooden target posts and scorch-blackened walls, broken automatons heaped at one side, a viewing gallery high on the wall",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Artificer's study",
+      "look": "the walking ground is a patterned rug on wooden boards; behind it bookshelves round a curved wall, a brass armchair, a globe and clockwork birds on stands",
+      "curioTypes": [
+        "Cabinet",
+        "Stash",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Lightning loft",
+      "look": "the walking ground is the copper-plated floor at the top of the tower; behind it open arches to the stormy sky, tall copper rods and coils standing at the sides, scorch marks on the floor plates",
+      "curioTypes": [
+        "Live machine",
+        "Harvest",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Clockwork foundry",
+      "look": "the walking ground is the iron-plated floor of the foundry; behind it at the left side a great furnace pouring molten brass into moulds, at the right side a row of half-built iron giants in their cradles, chains and hooks hanging above",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Heart of the tower",
+      "look": "the walking ground is the broad round floor at the tower's centre; behind it at both sides huge brass pistons rising into the dark, a giant clock face turning slowly high above",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {
+    "Live machine": "a machine still running that jolts or drains whoever handles it: a rack of sparking jars (weaken; fits Constructs where no Curse, Foul air or Sickness does)"
+  }
+}

@@ -1,387 +1,400 @@
 {
- "locationType": "Settlement",
- "enemy": "Constructs",
- "location": "The mill town",
- "curios": [
-  {
-   "name": "Purse in a yarn cone",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "small",
-   "look": "a wooden crate of wound cones of cotton yarn, one cone fat and lumpy where a heavy purse is wound inside it, a coin peeking through the threads",
-   "opened": "the same crate of yarn cones, one cone unwound into a loose heap of thread, the purse gone",
-   "skills": [
-    "Tailoring",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Box on a stopped belt",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a short iron-framed conveyor on rollers with a wide leather belt, stopped, a small sealed iron-bound coffer sitting on the belt among cotton bales",
-   "opened": "the same stopped conveyor with the cotton bales left on its belt, the coffer gone",
-   "skills": [
-    "Crafting",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Mill girl under a spinning frame",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "large",
-   "look": "a curvy woman in a sweat-damp cotton shift and apron sitting pinned at the legs under a toppled iron spinning frame, her hair tied up in a kerchief, her face turned away",
-   "opened": "the same toppled spinning frame heaved onto its side, a torn apron lying beneath it, nobody there",
-   "skills": [
-    "Athletics",
-    "Crafting",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Strike leader on a crate",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad muscular man in a sooty open-necked shirt and braces standing on an upturned crate, one fist raised, his face shadowed under a flat cap",
-   "opened": "the same upturned crate with a flat cap left on it, nobody there",
-   "skills": [
-    "Leadership",
-    "Negotiation",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Key-winder at her bench",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit woman in a leather corset over a sooty blouse, brass goggles pushed up in her hair, sitting at a low bench turning a big brass winding key in a clockwork hand",
-   "opened": "the same woman sitting at the bench with her wrists roped in front of her, the brass key and the clockwork hand on the bench",
-   "skills": [
-    "Roguery",
-    "Intimidation",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Mainspring on a drum",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a great coil of blued spring steel wound on a wooden cable drum as tall as a man, its loose end clamped with an iron dog",
-   "opened": "the same wooden drum standing empty, a few cut steel ends on the ground",
-   "skills": [
-    "Smithing",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Trolley of cloth bolts",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "medium",
-   "look": "a two-wheeled iron sack trolley stacked high with rolled bolts of blue and white cloth, a ball of string on top",
-   "opened": "the same trolley standing empty, a loose end of cloth caught on its frame",
-   "skills": [
-    "Tailoring",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Clockwork beetle under glass",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "small",
-   "look": "a tall glass bell dome on a turned wooden base, a jewelled brass clockwork beetle sitting inside on a velvet pad",
-   "opened": "the same glass dome lifted aside, the velvet pad empty on its wooden base",
-   "skills": [
-    "Artistry",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Mill sawbones",
-   "holds": [
-    "healing"
-   ],
-   "type": "Healer",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad bearded muscular man in shirt sleeves and a leather waistcoat sitting on a crate beside an open box of bandage rolls and brown bottles, his face shadowed under a bowler hat",
-   "opened": "the same crate with the box of bandages open and nearly empty, a bowler hat left on top, nobody there",
-   "skills": [
-    "Doctor",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Ladle of molten slag",
-   "holds": [
-    "injure"
-   ],
-   "type": "Exposure",
-   "form": "object",
-   "size": "large",
-   "look": "a big iron ladle on a wheeled stand, glowing orange slag brimming and spitting over its lip, scorch marks on the stand",
-   "opened": "the same ladle tipped and empty, a grey crust of cold slag beside its wheels",
-   "skills": [
-    "Smithing",
-    "Magic",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Boiler-plate shields",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "a stack of curved riveted iron boiler plates with rope handles fixed on, leaning against a wooden trestle",
-   "opened": "the same trestle with two plates left leaning on it, the rest gone",
-   "skills": [
-    "Smithing",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Fuming dye vat",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Foul air",
-   "form": "object",
-   "size": "large",
-   "look": "a big wooden dye vat brimming with bubbling inky blue-black dye, a long stirring paddle across its rim, sour grey fumes rising off it",
-   "opened": "the same dye vat with a lid laid over it, the fumes gone, the paddle hung on its side",
-   "skills": [
-    "Alchemy",
-    "Tailoring",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Seized steam tractor",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a squat black iron steam traction engine with tall spoked wheels, cold and seized, its chimney bent, brass gears showing through a torn side panel",
-   "opened": "the same steam engine rolled off at an angle, its brake lever thrown, a clear way past it",
-   "skills": [
-    "Crafting",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Eye in the scrap heap",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "large",
-   "look": "a heap of broken brass automaton parts, arms and gears and dented heads, one red eye lens glowing among them, a jointed hand curled on top",
-   "opened": "the same scrap heap with its red eye lens smashed dark, the jointed hand lying open",
-   "skills": [
-    "Crafting",
-    "Melee",
-    "Magic"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Mill street",
-   "look": "the walking ground is a sooty cobbled street between brick mills; behind it tall mill fronts with rows of small windows, chimneys smoking above, steam pipes running along the walls",
-   "curioTypes": [
-    "Lucky find",
-    "Barrier",
-    "Exposure"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Weaving shed",
-   "look": "the walking ground is the plank floor of a weaving shed; behind it rows of iron looms under a saw-tooth roof of skylights, leather belts running up to shafts under the roof",
-   "curioTypes": [
-    "Save",
-    "Storage",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Spinning floor",
-   "look": "the walking ground is the oiled boards of a spinning floor; behind it long rows of spinning frames with thousands of bobbins, broken automatons slumped between the rows",
-   "curioTypes": [
-    "Save",
-    "Stash",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Dye works",
-   "look": "the walking ground is the stained stone floor of the dye works; behind it big dye vats on brick plinths, wet cloth hung on poles to drip, steam in the rafters",
-   "curioTypes": [
-    "Foul air",
-    "Storage",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Workers' terrace",
-   "look": "the walking ground is the back alley of a workers' terrace; behind it brick back-to-back houses, washing lines strung between them, privy doors and a pump",
-   "curioTypes": [
-    "Hire",
-    "Healer",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Clockmaker's shop",
-   "look": "the walking ground is the floor of a cluttered clockmaker's shop; behind it shelves of ticking clocks and brass parts, a workbench under a big lens lamp, a bow window onto the street",
-   "curioTypes": [
-    "Cabinet",
-    "Stash",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Canal wharf",
-   "look": "the walking ground is the stone edge of the wharf, filling the whole bottom quarter from edge to edge; behind it the black canal with a moored coal barge, a wooden crane on the far bank",
-   "curioTypes": [
-    "Lucky find",
-    "Storage",
-    "Barrier",
-    "Healer"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Boiler house",
-   "look": "the walking ground is the iron-plated floor of the boiler house; behind it three huge riveted boilers with glowing fire doors, pressure gauges and a tangle of steam pipes",
-   "curioTypes": [
-    "Exposure",
-    "Arms cache",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Engine yard",
-   "look": "the walking ground is the cinder yard behind the mills; behind it rails, a steam crane, heaps of coal and stacked iron parts under a lean-to roof",
-   "curioTypes": [
-    "Harvest",
-    "Barrier",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Scrap yard",
-   "look": "the walking ground is a trodden path through the scrap yard; behind it heaps of broken automatons and gears, a rusted gantry, scorch marks on the brick wall",
-   "curioTypes": [
-    "Harvest",
-    "Lurker",
-    "Foul air"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Mill gates",
-   "look": "the walking ground is the cobbled yard inside the mill gates; behind it tall iron gates, a clock tower on the gatehouse, a row of brass automaton guards standing still along the wall",
-   "curioTypes": [
-    "Hire",
-    "Capture",
-    "Exposure"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Clock tower",
-   "look": "the walking ground is the broad plank floor inside the town clock tower; behind it the back of the great clock's glowing dial high up, brass gears turning at both sides, a ladder up into the dark at one side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Clockwork foundry",
-   "look": "the walking ground is the iron-plated floor of the foundry; behind it a huge brass casting furnace glowing at one side, chains hanging from a gantry, half-built automatons on racks at the other side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ]
+  "locationType": "Settlement",
+  "enemy": "Constructs",
+  "location": "The mill town",
+  "curios": [
+    {
+      "name": "Purse in a yarn cone",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a wooden crate of wound cones of cotton yarn, one cone fat and lumpy where a heavy purse is wound inside it, a coin peeking through the threads",
+      "opened": "the same crate of yarn cones, one cone unwound into a loose heap of thread, the purse gone",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Box on a stopped belt",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a short iron-framed conveyor on rollers with a wide leather belt, stopped, a small sealed iron-bound coffer sitting on the belt among cotton bales",
+      "opened": "the same stopped conveyor with the cotton bales left on its belt, the coffer gone",
+      "skills": [
+        "Crafting",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Mill girl under a spinning frame",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "large",
+      "look": "a curvy woman in a sweat-damp cotton shift and apron sitting pinned at the legs under a toppled iron spinning frame, her hair tied up in a kerchief, her face turned away",
+      "opened": "the same toppled spinning frame heaved onto its side, a torn apron lying beneath it, nobody there",
+      "skills": [
+        "Athletics",
+        "Crafting",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Strike leader on a crate",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad muscular man in a sooty open-necked shirt and braces standing on an upturned crate, one fist raised, his face shadowed under a flat cap",
+      "opened": "the same upturned crate with a flat cap left on it, nobody there",
+      "skills": [
+        "Leadership",
+        "Negotiation",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Key-winder at her bench",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a leather corset over a sooty blouse, brass goggles pushed up in her hair, sitting at a low bench turning a big brass winding key in a clockwork hand",
+      "opened": "the same woman sitting at the bench with her wrists roped in front of her, the brass key and the clockwork hand on the bench",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Mainspring on a drum",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a great coil of blued spring steel wound on a wooden cable drum as tall as a man, its loose end clamped with an iron dog",
+      "opened": "the same wooden drum standing empty, a few cut steel ends on the ground",
+      "skills": [
+        "Smithing",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Trolley of cloth bolts",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a two-wheeled iron sack trolley stacked high with rolled bolts of blue and white cloth, a ball of string on top",
+      "opened": "the same trolley standing empty, a loose end of cloth caught on its frame",
+      "skills": [
+        "Tailoring",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Clockwork beetle under glass",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a tall glass bell dome on a turned wooden base, a jewelled brass clockwork beetle sitting inside on a velvet pad",
+      "opened": "the same glass dome lifted aside, the velvet pad empty on its wooden base",
+      "skills": [
+        "Artistry",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Mill sawbones",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bearded muscular man in shirt sleeves and a leather waistcoat sitting on a crate beside an open box of bandage rolls and brown bottles, his face shadowed under a bowler hat",
+      "opened": "the same crate with the box of bandages open and nearly empty, a bowler hat left on top, nobody there",
+      "skills": [
+        "Doctor",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Ladle of molten slag",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "large",
+      "look": "a big iron ladle on a wheeled stand, glowing orange slag brimming and spitting over its lip, scorch marks on the stand",
+      "opened": "the same ladle tipped and empty, a grey crust of cold slag beside its wheels",
+      "skills": [
+        "Smithing",
+        "Magic",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Boiler-plate shields",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a stack of curved riveted iron boiler plates with rope handles fixed on, leaning against a wooden trestle",
+      "opened": "the same trestle with two plates left leaning on it, the rest gone",
+      "skills": [
+        "Smithing",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Fuming dye vat",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "large",
+      "look": "a big wooden dye vat brimming with bubbling inky blue-black dye, a long stirring paddle across its rim, sour grey fumes rising off it",
+      "opened": "the same dye vat with a lid laid over it, the fumes gone, the paddle hung on its side",
+      "skills": [
+        "Alchemy",
+        "Tailoring",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Seized steam tractor",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a squat black iron steam traction engine with tall spoked wheels, cold and seized, its chimney bent, brass gears showing through a torn side panel",
+      "opened": "the same steam engine rolled off at an angle, its brake lever thrown, a clear way past it",
+      "skills": [
+        "Crafting",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Eye in the scrap heap",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a heap of broken brass automaton parts, arms and gears and dented heads, one red eye lens glowing among them, a jointed hand curled on top",
+      "opened": "the same scrap heap with its red eye lens smashed dark, the jointed hand lying open",
+      "skills": [
+        "Crafting",
+        "Melee",
+        "Magic"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Mill street",
+      "look": "the walking ground is a sooty cobbled street between brick mills; behind it tall mill fronts with rows of small windows, chimneys smoking above, steam pipes running along the walls",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Weaving shed",
+      "look": "the walking ground is the plank floor of a weaving shed; behind it rows of iron looms under a saw-tooth roof of skylights, leather belts running up to shafts under the roof",
+      "curioTypes": [
+        "Save",
+        "Storage",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Spinning floor",
+      "look": "the walking ground is the oiled boards of a spinning floor; behind it long rows of spinning frames with thousands of bobbins, broken automatons slumped between the rows",
+      "curioTypes": [
+        "Save",
+        "Stash",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Dye works",
+      "look": "the walking ground is the stained stone floor of the dye works; behind it big dye vats on brick plinths, wet cloth hung on poles to drip, steam in the rafters",
+      "curioTypes": [
+        "Foul air",
+        "Storage",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Workers' terrace",
+      "look": "the walking ground is the back alley of a workers' terrace; behind it brick back-to-back houses, washing lines strung between them, privy doors and a pump",
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Clockmaker's shop",
+      "look": "the walking ground is the floor of a cluttered clockmaker's shop; behind it shelves of ticking clocks and brass parts, a workbench under a big lens lamp, a bow window onto the street",
+      "curioTypes": [
+        "Cabinet",
+        "Stash",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Canal wharf",
+      "look": "the walking ground is the stone edge of the wharf, filling the whole bottom quarter from edge to edge; behind it the black canal with a moored coal barge, a wooden crane on the far bank",
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Barrier",
+        "Healer"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Boiler house",
+      "look": "the walking ground is the iron-plated floor of the boiler house; behind it three huge riveted boilers with glowing fire doors, pressure gauges and a tangle of steam pipes",
+      "curioTypes": [
+        "Exposure",
+        "Arms cache",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Engine yard",
+      "look": "the walking ground is the cinder yard behind the mills; behind it rails, a steam crane, heaps of coal and stacked iron parts under a lean-to roof",
+      "curioTypes": [
+        "Harvest",
+        "Barrier",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Scrap yard",
+      "look": "the walking ground is a trodden path through the scrap yard; behind it heaps of broken automatons and gears, a rusted gantry, scorch marks on the brick wall",
+      "curioTypes": [
+        "Harvest",
+        "Lurker",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Mill gates",
+      "look": "the walking ground is the cobbled yard inside the mill gates; behind it tall iron gates, a clock tower on the gatehouse, a row of brass automaton guards standing still along the wall",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Clock tower",
+      "look": "the walking ground is the broad plank floor inside the town clock tower; behind it the back of the great clock's glowing dial high up, brass gears turning at both sides, a ladder up into the dark at one side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Clockwork foundry",
+      "look": "the walking ground is the iron-plated floor of the foundry; behind it a huge brass casting furnace glowing at one side, chains hanging from a gantry, half-built automatons on racks at the other side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
 }

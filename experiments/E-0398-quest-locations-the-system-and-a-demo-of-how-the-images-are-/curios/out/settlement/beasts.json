@@ -1,385 +1,398 @@
 {
- "locationType": "Settlement",
- "enemy": "Beasts",
- "location": "The farmstead",
- "curios": [
-  {
-   "name": "Egg-money jar",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "small",
-   "look": "a big stoneware jar on a milking stool, its lid wired down over coins and eggshells, a broody brown hen sitting on the lid",
-   "opened": "the same jar on the milking stool with its wire cut and lid off, empty, the hen pecking at the ground beside it",
-   "skills": [
-    "Animal Handling",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Box in a clawed hay bale",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a big round hay bale torn open by huge claws, a sealed iron-bound coffer showing in the torn hay",
-   "opened": "the same torn hay bale with the coffer gone, loose hay heaped round it",
-   "skills": [
-    "Survival",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Milkmaid on the churn cart",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "large",
-   "look": "a curvy woman in a laced bodice and rolled sleeves standing on top of a farm cart heaped with milk churns, a lantern held high, deep claw gouges along the cart's side",
-   "opened": "the same cart with its churns tipped over and a dropped lantern on top, nobody there",
-   "skills": [
-    "Animal Handling",
-    "Ranged",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Shepherd who lost his flock",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad muscular hairy-chested man in a sheepskin vest sitting on a milking stool, a shepherd's crook resting on his shoulder, a sheepdog lying at his feet, his face hidden under a felt hat",
-   "opened": "the same milking stool with the crook leaning on it, nobody there",
-   "skills": [
-    "Animal Handling",
-    "Negotiation",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Pack-feeder at her bucket",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit curvy woman in a fur-trimmed leather vest with a bare midriff, kneeling beside a bucket of raw offal, a heap of gnawed bones beside her",
-   "opened": "the same woman kneeling by the bucket with her hands tied behind her back, the bones pushed aside",
-   "skills": [
-    "Roguery",
-    "Animal Handling",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Prize bull's horns",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "the skull and huge curved horns of a prize bull lying on a bloodied straw heap, claw gouges on the bone",
-   "opened": "the same straw heap with the skull left on it, its horns sawn off",
-   "skills": [
-    "Crafting",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Wool sack on its frame",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a tall jute wool sack hung in a wooden frame and stuffed with fleeces, rolled fleeces heaped round its foot",
-   "opened": "the same wooden frame with the wool sack hanging empty and slack",
-   "skills": [
-    "Tailoring",
-    "Animal Handling"
-   ]
-  },
-  {
-   "name": "Horse-doctor's saddlebags",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a pair of leather saddlebags slung over a sawhorse, one bag open, brass instruments and blue glass vials inside",
-   "opened": "the same saddlebags on the sawhorse, both open and empty",
-   "skills": [
-    "Doctor",
-    "Animal Handling",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Farmhouse table",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "large",
-   "look": "a scrubbed kitchen table with a bowl of brown eggs, a crock of milk, a round loaf and a lit lamp on it, two chairs pulled up",
-   "opened": "the same table with eggshells and crumbs on it, the milk crock empty, the lamp burned low",
-   "skills": [
-    "Cooking",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Gored bull in the yard",
-   "holds": [
-    "injure"
-   ],
-   "type": "Beast",
-   "form": "object",
-   "size": "large",
-   "look": "a huge black bull with long horns standing hobbled with rope, bloody claw marks on its flanks, its head lowered",
-   "opened": "the same bull lying calm on the ground, its hobbles loose, its wounds packed with mud",
-   "skills": [
-    "Animal Handling",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Wolf-trap rack",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "a wooden rack hung with big iron wolf traps, chains and a boar spear, a pot of grease on the ground",
-   "opened": "the same rack with only one trap left hanging on it",
-   "skills": [
-    "Survival",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Bitten sheep pen",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Sickness",
-   "form": "object",
-   "size": "large",
-   "look": "a small hurdle pen of three ewes with festering bites on their flanks, flies over them, a fouled water bowl",
-   "opened": "the same hurdle pen standing empty, fresh straw on its floor",
-   "skills": [
-    "Doctor",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Barn door torn off",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a big plank barn door torn off its hinges, propped on stacked straw bales, long claw marks across its planks",
-   "opened": "the same barn door pushed down flat onto the straw bales, a way over it",
-   "skills": [
-    "Athletics",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Eyes in the hay cart",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "large",
-   "look": "a farm cart heaped with hay, a pair of yellow eyes and a grey snout showing in the hay",
-   "opened": "the same hay cart with its hay thrown off in a heap, nothing in it",
-   "skills": [
-    "Ranged",
-    "Melee",
-    "Survival"
-   ]
+  "locationType": "Settlement",
+  "enemy": "Beasts",
+  "location": "The farmstead",
+  "curios": [
+    {
+      "name": "Egg-money jar",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a big stoneware jar on a milking stool, its lid wired down over coins and eggshells, a broody brown hen sitting on the lid",
+      "opened": "the same jar on the milking stool with its wire cut and lid off, empty, the hen pecking at the ground beside it",
+      "skills": [
+        "Animal Handling",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Box in a clawed hay bale",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a big round hay bale torn open by huge claws, a sealed iron-bound coffer showing in the torn hay",
+      "opened": "the same torn hay bale with the coffer gone, loose hay heaped round it",
+      "skills": [
+        "Survival",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Milkmaid on the churn cart",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "large",
+      "look": "a curvy woman in a laced bodice and rolled sleeves standing on top of a farm cart heaped with milk churns, a lantern held high, deep claw gouges along the cart's side",
+      "opened": "the same cart with its churns tipped over and a dropped lantern on top, nobody there",
+      "skills": [
+        "Animal Handling",
+        "Ranged",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Shepherd who lost his flock",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad muscular hairy-chested man in a sheepskin vest sitting on a milking stool, a shepherd's crook resting on his shoulder, a sheepdog lying at his feet, his face hidden under a felt hat",
+      "opened": "the same milking stool with the crook leaning on it, nobody there",
+      "skills": [
+        "Animal Handling",
+        "Negotiation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Pack-feeder at her bucket",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit curvy woman in a fur-trimmed leather vest with a bare midriff, kneeling beside a bucket of raw offal, a heap of gnawed bones beside her",
+      "opened": "the same woman kneeling by the bucket with her hands tied behind her back, the bones pushed aside",
+      "skills": [
+        "Roguery",
+        "Animal Handling",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Prize bull's horns",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "the skull and huge curved horns of a prize bull lying on a bloodied straw heap, claw gouges on the bone",
+      "opened": "the same straw heap with the skull left on it, its horns sawn off",
+      "skills": [
+        "Crafting",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Wool sack on its frame",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a tall jute wool sack hung in a wooden frame and stuffed with fleeces, rolled fleeces heaped round its foot",
+      "opened": "the same wooden frame with the wool sack hanging empty and slack",
+      "skills": [
+        "Tailoring",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Horse-doctor's saddlebags",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a pair of leather saddlebags slung over a sawhorse, one bag open, brass instruments and blue glass vials inside",
+      "opened": "the same saddlebags on the sawhorse, both open and empty",
+      "skills": [
+        "Doctor",
+        "Animal Handling",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Farmhouse table",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a scrubbed kitchen table with a bowl of brown eggs, a crock of milk, a round loaf and a lit lamp on it, two chairs pulled up",
+      "opened": "the same table with eggshells and crumbs on it, the milk crock empty, the lamp burned low",
+      "skills": [
+        "Cooking",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Gored bull in the yard",
+      "holds": [
+        "injure"
+      ],
+      "type": "Beast",
+      "form": "object",
+      "size": "large",
+      "look": "a huge black bull with long horns standing hobbled with rope, bloody claw marks on its flanks, its head lowered",
+      "opened": "the same bull lying calm on the ground, its hobbles loose, its wounds packed with mud",
+      "skills": [
+        "Animal Handling",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Wolf-trap rack",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden rack hung with big iron wolf traps, chains and a boar spear, a pot of grease on the ground",
+      "opened": "the same rack with only one trap left hanging on it",
+      "skills": [
+        "Survival",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Bitten sheep pen",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "large",
+      "look": "a small hurdle pen of three ewes with festering bites on their flanks, flies over them, a fouled water bowl",
+      "opened": "the same hurdle pen standing empty, fresh straw on its floor",
+      "skills": [
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Barn door torn off",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a big plank barn door torn off its hinges, propped on stacked straw bales, long claw marks across its planks",
+      "opened": "the same barn door pushed down flat onto the straw bales, a way over it",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Eyes in the hay cart",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a farm cart heaped with hay, a pair of yellow eyes and a grey snout showing in the hay",
+      "opened": "the same hay cart with its hay thrown off in a heap, nothing in it",
+      "skills": [
+        "Ranged",
+        "Melee",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Farm track",
+      "look": "the walking ground is a rutted farm track; behind it a hedge with claw-marked trees, gnawed bones in the ditch, the farmhouse roof beyond",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Farmyard",
+      "look": "the walking ground is the muddy farmyard; behind it the farmhouse with its door hanging, a water trough, big paw tracks across the mud",
+      "curioTypes": [
+        "Beast",
+        "Barrier",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Broken barn",
+      "look": "the walking ground is the threshing floor of the barn; behind it its great doors torn off, hay heaped in the bays, a cart overturned",
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Sheepfold",
+      "look": "the walking ground is the trampled fold; behind it dry-stone pens with broken hurdles, killed sheep in the corners, a shepherd's hut on wheels",
+      "curioTypes": [
+        "Sickness",
+        "Hire",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Dairy",
+      "look": "the walking ground is the flagged dairy floor; behind it slate shelves of milk pans, a butter churn, a cheese press, a small window",
+      "curioTypes": [
+        "Save",
+        "Stash",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Farmhouse kitchen",
+      "look": "the walking ground is the flagged kitchen floor; behind it a great hearth, a dresser of plates, hams hanging from the beams, a door barred with a plank",
+      "curioTypes": [
+        "Rest spot",
+        "Stash",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Stable",
+      "look": "the walking ground is the cobbled stable aisle; behind it horse stalls with their doors smashed, harness on pegs, a hay rack",
+      "curioTypes": [
+        "Cabinet",
+        "Beast",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Shearing shed",
+      "look": "the walking ground is the slatted floor of the shearing shed; behind it pens, fleeces in heaps, shears and a wool press on the wall",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Arms cache",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Bone pasture",
+      "look": "the walking ground is a sheep track across the pasture; behind it a field strewn with gnawed bones, a lone oak with claw marks, a den dug under the hedge",
+      "curioTypes": [
+        "Capture",
+        "Harvest",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hen yard",
+      "look": "the walking ground is the scratched earth of the hen yard; behind it hen houses with their roofs torn, feathers everywhere, a pig sty at one side",
+      "curioTypes": [
+        "Capture",
+        "Stash",
+        "Beast",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Duck pond",
+      "look": "the walking ground is the trodden bank of the duck pond; behind it the pond with reeds, a willow, an orchard behind with claw-marked trunks",
+      "curioTypes": [],
+      "hosts": [
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Wood edge",
+      "look": "the walking ground is bracken at the wood's edge; behind it dark trees with deep claw marks, a hollow under a fallen trunk at one side, carcasses dragged into the shade",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Great den",
+      "look": "the walking ground is the trampled earth before the den; behind it a great hollow dug into a bank under oak roots at one side, bones heaped round its mouth, a carcass at the other side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {
+    "Beast": "an ill-tempered animal in the way that butts, kicks or gores: a spirit-mad ram, a cavalry horse, a hurt bull (injure; neither a trap nor a nest of vermin)"
   }
- ],
- "rooms": [
-  {
-   "name": "Farm track",
-   "look": "the walking ground is a rutted farm track; behind it a hedge with claw-marked trees, gnawed bones in the ditch, the farmhouse roof beyond",
-   "curioTypes": [
-    "Lucky find",
-    "Barrier",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Farmyard",
-   "look": "the walking ground is the muddy farmyard; behind it the farmhouse with its door hanging, a water trough, big paw tracks across the mud",
-   "curioTypes": [
-    "Beast",
-    "Barrier",
-    "Save"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Broken barn",
-   "look": "the walking ground is the threshing floor of the barn; behind it its great doors torn off, hay heaped in the bays, a cart overturned",
-   "curioTypes": [
-    "Lucky find",
-    "Storage",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Sheepfold",
-   "look": "the walking ground is the trampled fold; behind it dry-stone pens with broken hurdles, killed sheep in the corners, a shepherd's hut on wheels",
-   "curioTypes": [
-    "Sickness",
-    "Hire",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Dairy",
-   "look": "the walking ground is the flagged dairy floor; behind it slate shelves of milk pans, a butter churn, a cheese press, a small window",
-   "curioTypes": [
-    "Save",
-    "Stash",
-    "Rest spot"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Farmhouse kitchen",
-   "look": "the walking ground is the flagged kitchen floor; behind it a great hearth, a dresser of plates, hams hanging from the beams, a door barred with a plank",
-   "curioTypes": [
-    "Rest spot",
-    "Stash",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Stable",
-   "look": "the walking ground is the cobbled stable aisle; behind it horse stalls with their doors smashed, harness on pegs, a hay rack",
-   "curioTypes": [
-    "Cabinet",
-    "Beast",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Shearing shed",
-   "look": "the walking ground is the slatted floor of the shearing shed; behind it pens, fleeces in heaps, shears and a wool press on the wall",
-   "curioTypes": [
-    "Storage",
-    "Hire",
-    "Arms cache",
-    "Sickness"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bone pasture",
-   "look": "the walking ground is a sheep track across the pasture; behind it a field strewn with gnawed bones, a lone oak with claw marks, a den dug under the hedge",
-   "curioTypes": [
-    "Capture",
-    "Harvest",
-    "Sickness"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Hen yard",
-   "look": "the walking ground is the scratched earth of the hen yard; behind it hen houses with their roofs torn, feathers everywhere, a pig sty at one side",
-   "curioTypes": [
-    "Capture",
-    "Stash",
-    "Beast",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Duck pond",
-   "look": "the walking ground is the trodden bank of the duck pond; behind it the pond with reeds, a willow, an orchard behind with claw-marked trunks",
-   "curioTypes": [],
-   "hosts": [
-    "fight"
-   ]
-  },
-  {
-   "name": "Wood edge",
-   "look": "the walking ground is bracken at the wood's edge; behind it dark trees with deep claw marks, a hollow under a fallen trunk at one side, carcasses dragged into the shade",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Great den",
-   "look": "the walking ground is the trampled earth before the den; behind it a great hollow dug into a bank under oak roots at one side, bones heaped round its mouth, a carcass at the other side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {
-  "Beast": "an ill-tempered animal in the way that butts, kicks or gores: a spirit-mad ram, a cavalry horse, a hurt bull (injure; neither a trap nor a nest of vermin)"
- }
 }

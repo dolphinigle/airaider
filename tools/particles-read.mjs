@@ -84,7 +84,8 @@ function check(img, sources) {
     const fiery = ['flame', 'embers', 'window', 'lava'].includes(s.type), cool = ['magic', 'fungi'].includes(s.type);
     const why = mag > 0.9 && !T.area ? 'on the empty magenta background'
       : fiery && (warm < 0.45 || lum < 0.55) ? 'no bright warm pixel there'
-      : cool && (sat < 0.4 || lum < 0.45) ? 'no bright coloured pixel there' : '';
+      : cool && (sat < 0.4 || lum < 0.45) ? 'no bright coloured pixel there'
+      : s.type === 'glint' && lum < 0.6 ? 'no bright shine there' : '';
     if (why) dropped.push({ ...s, why }); else kept.push(s);
   });
   return { kept, dropped };

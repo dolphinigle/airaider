@@ -1,393 +1,405 @@
 {
- "locationType": "Wilderness",
- "enemy": "Bandits",
- "location": "The robbers' woods",
- "curios": [
-  {
-   "name": "Toll box",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "look": "a padlocked iron money box nailed to a weathered wooden post, a frayed rope tied to the post",
-   "skills": [
-    "Roguery",
-    "Smithing",
-    "Melee"
-   ],
-   "size": "small",
-   "opened": "the same money box with its lid hanging open and empty, the broken padlock dangling"
-  },
-  {
-   "name": "Buried strongbox",
-   "holds": [
-    "gold",
-    "item"
-   ],
-   "type": "Hidden treasure",
-   "form": "object",
-   "look": "an iron-banded wooden strongbox half dug out of brown leaf litter, a rusted padlock on its hasp",
-   "skills": [
-    "Athletics",
-    "Roguery",
-    "Mining"
-   ],
-   "size": "small",
-   "opened": "the same strongbox in the leaf litter with its lid thrown open, empty inside"
-  },
-  {
-   "name": "Hollow-tree drop",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "look": "a squat hollow oak stump, a small sealed coffer wedged in its dark opening, a red rag tied to a twig",
-   "skills": [
-    "Nature",
-    "Athletics",
-    "Survival"
-   ],
-   "size": "medium",
-   "opened": "the same hollow stump with its opening empty, the coffer gone, the red rag still tied to the twig"
-  },
-  {
-   "name": "Prisoner at the stake",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "look": "a bare-chested figure slumped on their knees, bound with coils of rope to a thick wooden stake driven into the ground, head hung low and face hidden by hair",
-   "skills": [
-    "Roguery",
-    "Ranged",
-    "Doctor"
-   ],
-   "size": "medium",
-   "opened": "the same wooden stake with cut ropes lying slack around its foot, a torn pack beside it, nobody there"
-  },
-  {
-   "name": "Bandit about to quit",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "look": "a hooded figure seen from behind, sitting hunched by a small campfire, a packed knapsack and a rolled bedroll beside them",
-   "skills": [
-    "Negotiation",
-    "Leadership",
-    "Intimidation"
-   ],
-   "size": "medium",
-   "opened": "the same spot with the campfire stamped out to a few grey embers, a trampled bedroll left behind, nobody there"
-  },
-  {
-   "name": "Dozing lookout",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "look": "a muscular guard in a sleeveless leather jerkin asleep sitting against a wooden crate, head tipped back, eyes closed, mouth open in a snore, a brass signal horn in his lap, a spear leaning on the crate",
-   "skills": [
-    "Roguery",
-    "Athletics",
-    "Intimidation"
-   ],
-   "size": "medium",
-   "opened": "the same muscular guard now awake, sitting against the crate tied up hand and foot with rope, a cloth gag in his mouth, glaring, the horn and spear on the ground beside him"
-  },
-  {
-   "name": "Lightning-struck oak",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "look": "a short broken oak trunk split down the middle by lightning, its exposed heartwood charred black",
-   "skills": [
-    "Crafting",
-    "Nature",
-    "Melee"
-   ],
-   "size": "large",
-   "opened": "the same split trunk with a clean-cut notch where the black heartwood was taken, wood chips at its foot"
-  },
-  {
-   "name": "Plunder cart",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "look": "a wooden farm cart piled with cloth bales and casks, one wheel off and leaning against its side",
-   "skills": [
-    "Crafting",
-    "Animal Handling",
-    "Athletics"
-   ],
-   "size": "large",
-   "opened": "the same cart with its wheel back on, emptied of its load, a few loose straws on its bed"
-  },
-  {
-   "name": "Charcoal burner's fire",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "look": "a ring of stones round a low fire, a stew pot on an iron tripod, a log bench and a folded blanket beside it",
-   "skills": [
-    "Negotiation",
-    "Cooking",
-    "Survival"
-   ],
-   "size": "medium",
-   "opened": "the same stone ring with the fire burned down to glowing embers, the stew pot empty and tipped on its side"
-  },
-  {
-   "name": "Hornet nest",
-   "holds": [
-    "injure"
-   ],
-   "type": "Vermin",
-   "form": "object",
-   "look": "a fallen branch lying on the ground, a huge grey papery hornet nest hanging from it, a few hornets about it",
-   "skills": [
-    "Nature",
-    "Survival",
-    "Alchemy"
-   ],
-   "size": "medium",
-   "opened": "the same fallen branch with the hornet nest broken open, hollow and quiet"
-  },
-  {
-   "name": "Robbers' arms cache",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "look": "a patched tarp half pulled off a pile of spare crossbows, bundled bolts and a clay pot of pitch",
-   "skills": [
-    "Smithing",
-    "Ranged",
-    "Crafting"
-   ],
-   "size": "medium",
-   "opened": "the same tarp thrown right back, the pile thinned out, a few bolts scattered beside it"
-  },
-  {
-   "name": "Fouled water trough",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Sickness",
-   "form": "object",
-   "look": "a long wooden water trough full of brown, scummy water, flies over it, animal bones and offal heaped beside it",
-   "skills": [
-    "Nature",
-    "Alchemy",
-    "Doctor"
-   ],
-   "size": "medium",
-   "opened": "the same wooden trough tipped on its side and emptied, the bones and offal cleared away"
-  },
-  {
-   "name": "Felled-tree barricade",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "look": "three great felled tree trunks stacked across the way, sharpened branches jutting out, a horn hung on a stake above",
-   "skills": [
-    "Athletics",
-    "Crafting",
-    "Melee"
-   ],
-   "size": "large",
-   "opened": "the same felled trunks rolled apart, a clear gap through the middle"
-  },
-  {
-   "name": "Jaw-trap",
-   "holds": [
-    "wound"
-   ],
-   "type": "Trap",
-   "form": "object",
-   "look": "a big rusted iron jaw-trap lying open on a small patch of fallen leaves, its jagged teeth up, a short chain staked to the ground",
-   "skills": [
-    "Roguery",
-    "Survival",
-    "Nature"
-   ],
-   "size": "small",
-   "opened": "the same rusted jaw-trap snapped shut on a thick stick, harmless, its chain still staked down"
+  "locationType": "Wilderness",
+  "enemy": "Bandits",
+  "location": "The robbers' woods",
+  "curios": [
+    {
+      "name": "Toll box",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "look": "a padlocked iron money box nailed to a weathered wooden post, a frayed rope tied to the post",
+      "skills": [
+        "Roguery",
+        "Smithing",
+        "Melee"
+      ],
+      "size": "small",
+      "opened": "the same money box with its lid hanging open and empty, the broken padlock dangling"
+    },
+    {
+      "name": "Buried strongbox",
+      "holds": [
+        "gold",
+        "item"
+      ],
+      "type": "Hidden treasure",
+      "form": "object",
+      "look": "an iron-banded wooden strongbox half dug out of brown leaf litter, a rusted padlock on its hasp",
+      "skills": [
+        "Athletics",
+        "Roguery",
+        "Mining"
+      ],
+      "size": "small",
+      "opened": "the same strongbox in the leaf litter with its lid thrown open, empty inside"
+    },
+    {
+      "name": "Hollow-tree drop",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "look": "a squat hollow oak stump, a small sealed coffer wedged in its dark opening, a red rag tied to a twig",
+      "skills": [
+        "Nature",
+        "Athletics",
+        "Survival"
+      ],
+      "size": "medium",
+      "opened": "the same hollow stump with its opening empty, the coffer gone, the red rag still tied to the twig"
+    },
+    {
+      "name": "Prisoner at the stake",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "look": "a bare-chested figure slumped on their knees, bound with coils of rope to a thick wooden stake driven into the ground, head hung low and face hidden by hair",
+      "skills": [
+        "Roguery",
+        "Ranged",
+        "Doctor"
+      ],
+      "size": "medium",
+      "opened": "the same wooden stake with cut ropes lying slack around its foot, a torn pack beside it, nobody there"
+    },
+    {
+      "name": "Bandit about to quit",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "look": "a hooded figure seen from behind, sitting hunched by a small campfire, a packed knapsack and a rolled bedroll beside them",
+      "skills": [
+        "Negotiation",
+        "Leadership",
+        "Intimidation"
+      ],
+      "size": "medium",
+      "opened": "the same spot with the campfire stamped out to a few grey embers, a trampled bedroll left behind, nobody there"
+    },
+    {
+      "name": "Dozing lookout",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "look": "a muscular guard in a sleeveless leather jerkin asleep sitting against a wooden crate, head tipped back, eyes closed, mouth open in a snore, a brass signal horn in his lap, a spear leaning on the crate",
+      "skills": [
+        "Roguery",
+        "Athletics",
+        "Intimidation"
+      ],
+      "size": "medium",
+      "opened": "the same muscular guard now awake, sitting against the crate tied up hand and foot with rope, a cloth gag in his mouth, glaring, the horn and spear on the ground beside him"
+    },
+    {
+      "name": "Lightning-struck oak",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "look": "a short broken oak trunk split down the middle by lightning, its exposed heartwood charred black",
+      "skills": [
+        "Crafting",
+        "Nature",
+        "Melee"
+      ],
+      "size": "large",
+      "opened": "the same split trunk with a clean-cut notch where the black heartwood was taken, wood chips at its foot"
+    },
+    {
+      "name": "Plunder cart",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "look": "a wooden farm cart piled with cloth bales and casks, one wheel off and leaning against its side",
+      "skills": [
+        "Crafting",
+        "Animal Handling",
+        "Athletics"
+      ],
+      "size": "large",
+      "opened": "the same cart with its wheel back on, emptied of its load, a few loose straws on its bed"
+    },
+    {
+      "name": "Charcoal burner's fire",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "look": "a ring of stones round a low fire, a stew pot on an iron tripod, a log bench and a folded blanket beside it",
+      "skills": [
+        "Negotiation",
+        "Cooking",
+        "Survival"
+      ],
+      "size": "medium",
+      "opened": "the same stone ring with the fire burned down to glowing embers, the stew pot empty and tipped on its side"
+    },
+    {
+      "name": "Hornet nest",
+      "holds": [
+        "injure"
+      ],
+      "type": "Vermin",
+      "form": "object",
+      "look": "a fallen branch lying on the ground, a huge grey papery hornet nest hanging from it, a few hornets about it",
+      "skills": [
+        "Nature",
+        "Survival",
+        "Alchemy"
+      ],
+      "size": "medium",
+      "opened": "the same fallen branch with the hornet nest broken open, hollow and quiet"
+    },
+    {
+      "name": "Robbers' arms cache",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "look": "a patched tarp half pulled off a pile of spare crossbows, bundled bolts and a clay pot of pitch",
+      "skills": [
+        "Smithing",
+        "Ranged",
+        "Crafting"
+      ],
+      "size": "medium",
+      "opened": "the same tarp thrown right back, the pile thinned out, a few bolts scattered beside it"
+    },
+    {
+      "name": "Fouled water trough",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "look": "a long wooden water trough full of brown, scummy water, flies over it, animal bones and offal heaped beside it",
+      "skills": [
+        "Nature",
+        "Alchemy",
+        "Doctor"
+      ],
+      "size": "medium",
+      "opened": "the same wooden trough tipped on its side and emptied, the bones and offal cleared away"
+    },
+    {
+      "name": "Felled-tree barricade",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "look": "three great felled tree trunks stacked across the way, sharpened branches jutting out, a horn hung on a stake above",
+      "skills": [
+        "Athletics",
+        "Crafting",
+        "Melee"
+      ],
+      "size": "large",
+      "opened": "the same felled trunks rolled apart, a clear gap through the middle"
+    },
+    {
+      "name": "Jaw-trap",
+      "holds": [
+        "wound"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "look": "a big rusted iron jaw-trap lying open on a small patch of fallen leaves, its jagged teeth up, a short chain staked to the ground",
+      "skills": [
+        "Roguery",
+        "Survival",
+        "Nature"
+      ],
+      "size": "small",
+      "opened": "the same rusted jaw-trap snapped shut on a thick stick, harmless, its chain still staked down"
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Forest track",
+      "look": "the walking ground is a rutted dirt cart road; behind it tall oaks, and at the roadside behind the road a post with a wanted poster nailed to it",
+      "curioTypes": [
+        "Lucky find",
+        "Rescue",
+        "Storage",
+        "Vermin",
+        "Barrier",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Toll crossing",
+      "look": "the walking ground is the broad plank deck of a long wooden bridge, filling the whole bottom quarter from edge to edge; behind the bridge's far rail the misty gully drops away, and two toll posts with a rope slung between them stand at that far rail",
+      "curioTypes": [
+        "Stash",
+        "Capture",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Lookout tree",
+      "look": "the walking ground is packed earth among roots; behind it the foot of a huge oak, a ladder up its trunk to a plank platform in its crown",
+      "curioTypes": [
+        "Capture",
+        "Arms cache",
+        "Vermin",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bramble hollow",
+      "look": "the walking ground is a damp path through a dip; behind it brambles choke the slope round a trickle of water, a dry rock overhang at one side",
+      "curioTypes": [
+        "Harvest",
+        "Rest spot",
+        "Sickness",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Charcoal clearing",
+      "look": "the walking ground is grey, ash-trodden earth; behind it smouldering charcoal mounds with glowing vents in their sides, a turf hut and stacked wood",
+      "curioTypes": [
+        "Rest spot",
+        "Storage",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "The old oak glade",
+      "look": "the walking ground is soft grass and ferns; behind it one ancient oak, a shaft of light falling through the canopy, fallen branches at the sides",
+      "curioTypes": [
+        "Harvest",
+        "Hidden treasure",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Robbers' camp",
+      "look": "the walking ground is trampled earth; behind it lean-tos round a cookfire with a stewpot on a tripod, lanterns hung from the lean-to poles, loot piled under tarps",
+      "curioTypes": [
+        "Stash",
+        "Rescue",
+        "Hire",
+        "Storage",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Stream ford",
+      "look": "the walking ground is a gravel bar along the stream; behind it a shallow ford over stepping stones, reeds and a muddy far bank",
+      "curioTypes": [
+        "Hidden treasure",
+        "Capture",
+        "Sickness",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Thorn thicket",
+      "look": "the walking ground is a narrow dirt path; behind it and at the sides dense thorny scrub, low branches arching overhead",
+      "curioTypes": [
+        "Vermin",
+        "Trap",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hilltop clearing",
+      "look": "the walking ground is wind-bent grass on a bare rise; behind it at one side a beacon fire smouldering on a pile of logs, the treetops falling away below",
+      "curioTypes": [
+        "Capture",
+        "Stash",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sunken road",
+      "look": "the walking ground is the rutted floor of a deep cutting; root-hung banks rise behind it, an overturned coach lies against the back bank",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "The hideout",
+      "look": "the walking ground is trampled earth before the hideout; behind it a log wall with torches on it, a lantern-lit cave mouth in the hillside behind the wall",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {
+    "Vermin": "a nest of stinging or biting creatures: hornets, ants, rats (the image model refuses rigged weapons, E-0398 v25)"
   }
- ],
- "rooms": [
-  {
-   "name": "Forest track",
-   "look": "the walking ground is a rutted dirt cart road; behind it tall oaks, and at the roadside behind the road a post with a wanted poster nailed to it",
-   "curioTypes": [
-    "Lucky find",
-    "Rescue",
-    "Storage",
-    "Vermin",
-    "Barrier",
-    "Trap"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Toll crossing",
-   "look": "the walking ground is the broad plank deck of a long wooden bridge, filling the whole bottom quarter from edge to edge; behind the bridge's far rail the misty gully drops away, and two toll posts with a rope slung between them stand at that far rail",
-   "curioTypes": [
-    "Stash",
-    "Capture",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Lookout tree",
-   "look": "the walking ground is packed earth among roots; behind it the foot of a huge oak, a ladder up its trunk to a plank platform in its crown",
-   "curioTypes": [
-    "Capture",
-    "Arms cache",
-    "Vermin",
-    "Trap"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bramble hollow",
-   "look": "the walking ground is a damp path through a dip; behind it brambles choke the slope round a trickle of water, a dry rock overhang at one side",
-   "curioTypes": [
-    "Harvest",
-    "Rest spot",
-    "Sickness",
-    "Vermin"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Charcoal clearing",
-   "look": "the walking ground is grey, ash-trodden earth; behind it smouldering charcoal mounds with glowing vents in their sides, a turf hut and stacked wood",
-   "curioTypes": [
-    "Rest spot",
-    "Storage",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "The old oak glade",
-   "look": "the walking ground is soft grass and ferns; behind it one ancient oak, a shaft of light falling through the canopy, fallen branches at the sides",
-   "curioTypes": [
-    "Harvest",
-    "Hidden treasure",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Robbers' camp",
-   "look": "the walking ground is trampled earth; behind it lean-tos round a cookfire with a stewpot on a tripod, lanterns hung from the lean-to poles, loot piled under tarps",
-   "curioTypes": [
-    "Stash",
-    "Rescue",
-    "Hire",
-    "Storage",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Stream ford",
-   "look": "the walking ground is a gravel bar along the stream; behind it a shallow ford over stepping stones, reeds and a muddy far bank",
-   "curioTypes": [
-    "Hidden treasure",
-    "Capture",
-    "Sickness",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Thorn thicket",
-   "look": "the walking ground is a narrow dirt path; behind it and at the sides dense thorny scrub, low branches arching overhead",
-   "curioTypes": [
-    "Vermin",
-    "Trap",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Hilltop clearing",
-   "look": "the walking ground is wind-bent grass on a bare rise; behind it at one side a beacon fire smouldering on a pile of logs, the treetops falling away below",
-   "curioTypes": [
-    "Capture",
-    "Stash",
-    "Rest spot"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Sunken road",
-   "look": "the walking ground is the rutted floor of a deep cutting; root-hung banks rise behind it, an overturned coach lies against the back bank",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "The hideout",
-   "look": "the walking ground is trampled earth before the hideout; behind it a log wall with torches on it, a lantern-lit cave mouth in the hillside behind the wall",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {
-  "Vermin": "a nest of stinging or biting creatures: hornets, ants, rats (the image model refuses rigged weapons, E-0398 v25)"
- }
 }

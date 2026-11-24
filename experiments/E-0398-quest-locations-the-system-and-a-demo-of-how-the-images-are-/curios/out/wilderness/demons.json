@@ -1,33 +1,375 @@
 {
- "locationType": "Wilderness", "enemy": "Demons", "location": "The burning forest",
- "curios": [
-  {"name": "Tithe brazier", "holds": ["gold"], "type": "Stash", "form": "object", "size": "medium", "look": "a squat black iron brazier on clawed legs, its cold bowl heaped with gold coins half melted together", "opened": "the same black brazier with its bowl empty, scorch marks inside", "skills": ["Smithing", "Roguery"]},
-  {"name": "Burned handcart", "holds": ["lootbox"], "type": "Lucky find", "form": "object", "size": "large", "look": "a burned-out handcart, its wheels charred black, a small sealed iron box sitting untouched in its blackened bed", "opened": "the same burned handcart with its blackened bed empty", "skills": ["Survival", "Smithing"]},
-  {"name": "Woman chained to a pillar", "holds": ["recruit"], "type": "Rescue", "form": "person", "size": "medium", "look": "a curvy woman in a scorched, torn dress sitting with her back to a short black stone pillar, heavy chains round her waist and wrists bolted to it, head bowed, hair over her face", "opened": "the same black stone pillar with broken chains hanging from it, nobody there", "skills": ["Smithing", "Magic", "Roguery"]},
-  {"name": "Burned warlock", "holds": ["captive"], "type": "Tend", "form": "person", "size": "medium", "look": "a broad, muscular bare-chested man in tattered dark robes slumped on his side against a charred log, burns along one arm, face hidden by his hood", "opened": "the same man kneeling by the charred log, his arm bandaged, wrists roped behind him and ankles bound, a cloth gag in his mouth", "skills": ["Doctor", "Alchemy", "Intimidation"]},
-  {"name": "Ember-crystal rock", "holds": ["material"], "type": "Harvest", "form": "object", "size": "medium", "look": "a jagged black rock split open, glowing orange crystals inside it, heat shimmer above it", "opened": "the same split black rock dark and hollow, its crystals chipped out", "skills": ["Mining", "Smithing", "Magic"]},
-  {"name": "Charred log pile", "holds": ["goods"], "type": "Forage", "form": "object", "size": "large", "look": "a stack of felled logs charred black outside, sound red wood showing at their sawn ends", "opened": "the same spot with two charred logs left and a scatter of black bark", "skills": ["Crafting", "Animal Handling"]},
-  {"name": "Summoner's lectern", "holds": ["item"], "type": "Cabinet", "form": "object", "size": "medium", "look": "a black iron lectern on a tripod, a thick red leather book chained shut on it, a smoking censer hanging from its arm", "opened": "the same black lectern with its chain hanging loose and the book gone", "skills": ["Lore", "Magic"]},
-  {"name": "Rain barrel", "holds": ["healing"], "type": "Spring", "form": "object", "size": "medium", "look": "a big wooden rain barrel, wet and unburned, full to the brim with cool clear water, a tin cup hanging on its rim", "opened": "the same rain barrel with its water down near the bottom, the tin cup inside", "skills": ["Survival", "Nature"]},
-  {"name": "Burning stump", "holds": ["injure"], "type": "Exposure", "form": "object", "size": "large", "look": "a tall split tree stump blazing, flames licking up its trunk, red embers heaped at its foot", "opened": "the same split stump burned out to black charcoal, thin smoke rising", "skills": ["Survival", "Magic"]},
-  {"name": "Crusader's kit", "holds": ["strengthen"], "type": "Arms cache", "form": "object", "size": "medium", "look": "a white banner pole stuck upright in charred earth, a round shield and a sheathed sword leaning on it, a jar of holy oil at its foot", "opened": "the same white banner pole standing alone, the shield, sword and oil gone", "skills": ["Spirit", "Melee", "Leadership"]},
-  {"name": "Sulphur basin", "holds": ["weaken"], "type": "Foul air", "form": "object", "size": "medium", "look": "a cracked black stone basin crusted yellow with sulphur at its rim, thick choking yellow smoke rising from it", "opened": "the same black basin filled with wet earth, the smoke gone", "skills": ["Alchemy", "Nature"]},
-  {"name": "Glowing chain posts", "holds": ["gate"], "type": "Barrier", "form": "object", "size": "large", "look": "two charred wooden posts with heavy black chains strung back and forth across the gap between them, glowing red where the links meet", "opened": "the same two charred posts with the black chains broken and hanging, cold and dark", "skills": ["Smithing", "Magic", "Spirit"]},
-  {"name": "Ember mound", "holds": ["wound"], "type": "Lurker", "form": "object", "size": "medium", "look": "a squat mound of glowing embers and black ash with a dark hollow in it, a pair of glowing eyes and two small horns showing in the hollow", "opened": "the same ember mound gone cold and grey, its hollow empty", "skills": ["Melee", "Ranged"]}
- ],
- "rooms": [
-  {"name": "Smoke trail", "look": "the walking ground is a charred dirt trail; behind it burning trees in thick smoke, ash drifting down", "curioTypes": ["Lucky find", "Exposure", "Lurker", "Forage"], "hosts": ["curio", "fight"]},
-  {"name": "Burning rift", "look": "the walking ground is cracked scorched rock; behind it a great glowing rift torn in the forest floor, fire pouring up out of it, chained braziers at its edges", "curioTypes": [], "hosts": ["fight", "boss"]},
-  {"name": "Ash altar", "look": "the walking ground is a ring of black flagstones; behind it a stepped black stone altar at the right side, ringed with braziers and hanging chains", "curioTypes": [], "hosts": ["fight", "boss"]},
-  {"name": "Charred clearing", "look": "the walking ground is black ash; behind it burned stumps and standing dead trunks, a few still glowing", "curioTypes": ["Forage", "Harvest", "Stash", "Tend"], "hosts": ["curio", "fight"]},
-  {"name": "Woodcutters' ruin", "look": "the walking ground is a scorched yard; behind it a burned cottage, its stone chimney still standing, a broken well at one side", "curioTypes": ["Spring", "Tend", "Lucky find", "Cabinet"], "hosts": ["curio", "fight"]},
-  {"name": "Steaming stream", "look": "the walking ground is a gravel bank; behind it a stream steaming over glowing stones, ash floating on the water", "curioTypes": ["Spring", "Exposure", "Foul air"], "hosts": ["curio", "fight"]},
-  {"name": "Chained grove", "look": "the walking ground is scorched roots; behind it blackened trees bound round with black chains, iron hooks hanging from them", "curioTypes": ["Rescue", "Barrier", "Stash"], "hosts": ["curio", "fight"]},
-  {"name": "Firebreak", "look": "the walking ground is a wide dug strip of bare earth; behind it green trees at the left and flames at the right, a shovel stuck in a spoil heap", "curioTypes": ["Arms cache", "Forage", "Barrier"], "hosts": ["curio", "fight"]},
-  {"name": "Summoners' camp", "look": "the walking ground is trampled ash; behind it burned tents and a ring of stones with braziers round it", "curioTypes": ["Cabinet", "Rescue", "Tend", "Stash"], "hosts": ["curio", "fight"]},
-  {"name": "Sulphur hollow", "look": "the walking ground is crusted yellow earth; behind it vents puffing yellow smoke, a dead pond with a crust on it", "curioTypes": ["Foul air", "Harvest", "Lurker"], "hosts": ["curio", "fight"]},
-  {"name": "Smoking gorge bridge", "look": "the walking ground is the wide stone deck of an old bridge, filling the whole bottom quarter from edge to edge; behind its far parapet the gorge below is full of smoke, burning trees on the far side", "curioTypes": ["Barrier", "Exposure", "Arms cache"], "hosts": ["curio", "fight"]},
-  {"name": "Last green glade", "look": "the walking ground is green grass; behind it unburned trees, a small wooden chapel with a bell, smoke rising beyond the treetops", "curioTypes": ["Spring", "Arms cache", "Rescue", "Lucky find"], "hosts": ["curio", "fight"]}
- ],
- "newTypes": {}
+  "locationType": "Wilderness",
+  "enemy": "Demons",
+  "location": "The burning forest",
+  "curios": [
+    {
+      "name": "Tithe brazier",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a squat black iron brazier on clawed legs, its cold bowl heaped with gold coins half melted together",
+      "opened": "the same black brazier with its bowl empty, scorch marks inside",
+      "skills": [
+        "Smithing",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Burned handcart",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a burned-out handcart, its wheels charred black, a small sealed iron box sitting untouched in its blackened bed",
+      "opened": "the same burned handcart with its blackened bed empty",
+      "skills": [
+        "Survival",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Woman chained to a pillar",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a scorched, torn dress sitting with her back to a short black stone pillar, heavy chains round her waist and wrists bolted to it, head bowed, hair over her face",
+      "opened": "the same black stone pillar with broken chains hanging from it, nobody there",
+      "skills": [
+        "Smithing",
+        "Magic",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Burned warlock",
+      "holds": [
+        "captive"
+      ],
+      "type": "Tend",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad, muscular bare-chested man in tattered dark robes slumped on his side against a charred log, burns along one arm, face hidden by his hood",
+      "opened": "the same man kneeling by the charred log, his arm bandaged, wrists roped behind him and ankles bound, a cloth gag in his mouth",
+      "skills": [
+        "Doctor",
+        "Alchemy",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Ember-crystal rock",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a jagged black rock split open, glowing orange crystals inside it, heat shimmer above it",
+      "opened": "the same split black rock dark and hollow, its crystals chipped out",
+      "skills": [
+        "Mining",
+        "Smithing",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Charred log pile",
+      "holds": [
+        "goods"
+      ],
+      "type": "Forage",
+      "form": "object",
+      "size": "large",
+      "look": "a stack of felled logs charred black outside, sound red wood showing at their sawn ends",
+      "opened": "the same spot with two charred logs left and a scatter of black bark",
+      "skills": [
+        "Crafting",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Summoner's lectern",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a black iron lectern on a tripod, a thick red leather book chained shut on it, a smoking censer hanging from its arm",
+      "opened": "the same black lectern with its chain hanging loose and the book gone",
+      "skills": [
+        "Lore",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Rain barrel",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a big wooden rain barrel, wet and unburned, full to the brim with cool clear water, a tin cup hanging on its rim",
+      "opened": "the same rain barrel with its water down near the bottom, the tin cup inside",
+      "skills": [
+        "Survival",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Burning stump",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "large",
+      "look": "a tall split tree stump blazing, flames licking up its trunk, red embers heaped at its foot",
+      "opened": "the same split stump burned out to black charcoal, thin smoke rising",
+      "skills": [
+        "Survival",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Crusader's kit",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a white banner pole stuck upright in charred earth, a round shield and a sheathed sword leaning on it, a jar of holy oil at its foot",
+      "opened": "the same white banner pole standing alone, the shield, sword and oil gone",
+      "skills": [
+        "Spirit",
+        "Melee",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Sulphur basin",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a cracked black stone basin crusted yellow with sulphur at its rim, thick choking yellow smoke rising from it",
+      "opened": "the same black basin filled with wet earth, the smoke gone",
+      "skills": [
+        "Alchemy",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Glowing chain posts",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "two charred wooden posts with heavy black chains strung back and forth across the gap between them, glowing red where the links meet",
+      "opened": "the same two charred posts with the black chains broken and hanging, cold and dark",
+      "skills": [
+        "Smithing",
+        "Magic",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Ember mound",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a squat mound of glowing embers and black ash with a dark hollow in it, a pair of glowing eyes and two small horns showing in the hollow",
+      "opened": "the same ember mound gone cold and grey, its hollow empty",
+      "skills": [
+        "Melee",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Smoke trail",
+      "look": "the walking ground is a charred dirt trail; behind it burning trees in thick smoke, ash drifting down",
+      "curioTypes": [
+        "Lucky find",
+        "Exposure",
+        "Lurker",
+        "Forage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Burning rift",
+      "look": "the walking ground is cracked scorched rock; behind it a great glowing rift torn in the forest floor, fire pouring up out of it, chained braziers at its edges",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Ash altar",
+      "look": "the walking ground is a ring of black flagstones; behind it a stepped black stone altar at the right side, ringed with braziers and hanging chains",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Charred clearing",
+      "look": "the walking ground is black ash; behind it burned stumps and standing dead trunks, a few still glowing",
+      "curioTypes": [
+        "Forage",
+        "Harvest",
+        "Stash",
+        "Tend"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Woodcutters' ruin",
+      "look": "the walking ground is a scorched yard; behind it a burned cottage, its stone chimney still standing, a broken well at one side",
+      "curioTypes": [
+        "Spring",
+        "Tend",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Steaming stream",
+      "look": "the walking ground is a gravel bank; behind it a stream steaming over glowing stones, ash floating on the water",
+      "curioTypes": [
+        "Spring",
+        "Exposure",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Chained grove",
+      "look": "the walking ground is scorched roots; behind it blackened trees bound round with black chains, iron hooks hanging from them",
+      "curioTypes": [
+        "Rescue",
+        "Barrier",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Firebreak",
+      "look": "the walking ground is a wide dug strip of bare earth; behind it green trees at the left and flames at the right, a shovel stuck in a spoil heap",
+      "curioTypes": [
+        "Arms cache",
+        "Forage",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Summoners' camp",
+      "look": "the walking ground is trampled ash; behind it burned tents and a ring of stones with braziers round it",
+      "curioTypes": [
+        "Cabinet",
+        "Rescue",
+        "Tend",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sulphur hollow",
+      "look": "the walking ground is crusted yellow earth; behind it vents puffing yellow smoke, a dead pond with a crust on it",
+      "curioTypes": [
+        "Foul air",
+        "Harvest",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Smoking gorge bridge",
+      "look": "the walking ground is the wide stone deck of an old bridge, filling the whole bottom quarter from edge to edge; behind its far parapet the gorge below is full of smoke, burning trees on the far side",
+      "curioTypes": [
+        "Barrier",
+        "Exposure",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Last green glade",
+      "look": "the walking ground is green grass; behind it unburned trees, a small wooden chapel with a bell, smoke rising beyond the treetops",
+      "curioTypes": [
+        "Spring",
+        "Arms cache",
+        "Rescue",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

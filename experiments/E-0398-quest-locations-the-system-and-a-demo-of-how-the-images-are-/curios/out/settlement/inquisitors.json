@@ -1,376 +1,389 @@
 {
- "locationType": "Settlement",
- "enemy": "Inquisitors",
- "location": "The town on trial",
- "curios": [
-  {
-   "name": "Judge's bench with a bribe jar",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "large",
-   "look": "a tall carved wooden judge's desk on a low step, a clay jar of coins tucked into its kneehole behind a velvet drape",
-   "opened": "the same judge's desk with its velvet drape pulled aside, the kneehole empty",
-   "skills": [
-    "Roguery",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Box in a beggar's bundle",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a heap of rags and a patched beggar's blanket on a crate, the corner of a sealed iron-bound coffer sticking out of the bundle",
-   "opened": "the same crate with the rags pulled open and the coffer gone",
-   "skills": [
-    "Survival",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Accused in the dock",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "large",
-   "look": "a wooden prisoner's dock with low railings, a broad muscular bare-chested man standing inside with iron manacles on his wrists, his head bowed so his hair hides his face",
-   "opened": "the same wooden dock with its little gate open and the manacles hanging empty on the rail",
-   "skills": [
-    "Negotiation",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Court clerk who's had enough",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a black clerk's dress with a white collar sitting at a small writing desk, her quill laid down, her face hidden by loose hair",
-   "opened": "the same writing desk with the quill on the blotter and a white collar left on the chair, nobody there",
-   "skills": [
-    "Negotiation",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Herald folding the banner",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit woman in a white tabard over mail kneeling beside a wooden chest, folding a big holy banner into it, her hair in a tight braid",
-   "opened": "the same woman kneeling by the chest with her hands tied behind her back, the banner half folded over the chest's rim",
-   "skills": [
-    "Intimidation",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Book that would not burn",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a thick iron-clasped book lying open on a heap of grey ash, its pages whole and untouched, a faint glow off them",
-   "opened": "the same heap of grey ash with the book's shape pressed into it, the book gone",
-   "skills": [
-    "Lore",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Ropewalk coils",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a hand-cranked rope-maker's wheel on a frame, big coils of new hemp rope stacked beside it",
-   "opened": "the same rope-maker's wheel standing alone, a few loose strands of hemp at its foot",
-   "skills": [
-    "Crafting",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Sealed healer's chest",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a painted wooden medicine chest on legs with many little drawers, a red wax seal and a cord tied across its doors",
-   "opened": "the same medicine chest with the seal broken and its drawers pulled open, empty",
-   "skills": [
-    "Alchemy",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Sanctuary pew",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "large",
-   "look": "a long carved church pew with cushions, a folded blanket and a jug of water on it, a lit oil lamp on a stand at its end",
-   "opened": "the same pew with the blanket unfolded, the jug empty, the lamp burned low",
-   "skills": [
-    "Spirit",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Ordeal brazier",
-   "holds": [
-    "injure"
-   ],
-   "type": "Exposure",
-   "form": "object",
-   "size": "medium",
-   "look": "an iron brazier of glowing coals on three legs, iron rods heating in it, a bar of red-hot iron resting across its rim",
-   "opened": "the same brazier with its coals raked out and grey, the iron bar cold on the ground",
-   "skills": [
-    "Smithing",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Crier's podium",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "War cry",
-   "form": "object",
-   "size": "medium",
-   "look": "a wooden speaker's podium with steps, a big brass hand bell standing on its top",
-   "opened": "the same podium with the brass bell lying on its side on top",
-   "skills": [
-    "Leadership",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Denunciation box",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "medium",
-   "look": "a wooden box on a post with a slot in its front, stuffed so full of folded papers they bulge out, black candles burning round its foot",
-   "opened": "the same box on its post broken open and empty, the black candles snuffed",
-   "skills": [
-    "Spirit",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Line of pyre stakes",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a row of four tall charred pyre stakes chained together, kindling heaped at their feet",
-   "opened": "the same stakes with the chain cut and two pulled down, a gap through the row",
-   "skills": [
-    "Mining",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Flagellant on his knees",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad-shouldered man in a grey hooded robe pulled down to his waist kneeling with his head bowed, his muscular bare back striped with red welts, his face hidden in the hood",
-   "opened": "the same spot with the grey robe dropped in a heap, nobody there",
-   "skills": [
-    "Spirit",
-    "Melee",
-    "Intimidation"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Gibbet square",
-   "look": "the walking ground is the cobbled market square; behind it a row of gibbets with iron cages swinging empty, holy banners on poles, townsfolk's shuttered houses round the square",
-   "curioTypes": [
-    "Barrier",
-    "Lurker",
-    "War cry"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Courtroom",
-   "look": "the walking ground is the floorboards of the courtroom; behind it rows of benches, a high window, a holy banner hung behind the empty seats of the judges",
-   "curioTypes": [
-    "Rescue",
-    "Stash",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Burned archive",
-   "look": "the walking ground is the ash-strewn floor of the town library; behind it empty shelves, heaps of burned books, a ladder against the shelves at one side",
-   "curioTypes": [
-    "Harvest",
-    "Cabinet",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Pyre field",
-   "look": "the walking ground is trampled earth outside the walls; behind it tall stakes with kindling heaped at their feet, one smoking pyre, holy banners on the town wall",
-   "curioTypes": [
-    "Exposure",
-    "Barrier",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Parish church",
-   "look": "the walking ground is the stone aisle of the parish church; behind it pews where townsfolk huddle, a pulpit hung with a holy banner, candles at the altar",
-   "curioTypes": [
-    "Rest spot",
-    "Curse",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Market lane",
-   "look": "the walking ground is a narrow cobbled lane of shops; behind it shutters nailed closed, a scorched door, a denunciation box on a post at the corner",
-   "curioTypes": [
-    "Lucky find",
-    "Storage",
-    "Curse"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Ropewalk",
-   "look": "the walking ground is the long dirt floor of the ropewalk shed; behind it posts with hooks running into the distance, coils of rope, a cart of hemp",
-   "curioTypes": [
-    "Storage",
-    "Capture",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Healer's house",
-   "look": "the walking ground is the floor of an accused healer's front room; behind it shelves of jars knocked down, bundles of herbs hanging, a red wax seal on the inner door",
-   "curioTypes": [
-    "Cabinet",
-    "Rest spot",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Banner camp",
-   "look": "the walking ground is the trodden green where the inquisition camps; behind it white tents under holy banners, a field altar, a cart of firewood for the pyres",
-   "curioTypes": [
-    "Capture",
-    "War cry",
-    "Exposure"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Town gate",
-   "look": "the walking ground is the cobbled road through the town gate; behind it the gate arch with its doors open, a gibbet beside it, a guard's brazier at one side",
-   "curioTypes": [
-    "Rescue",
-    "Lucky find",
-    "Curse"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Penitents' road",
-   "look": "the walking ground is a dusty road outside town; behind it a long line of wayside crosses, a hill with a burned windmill, carts of the accused waiting",
-   "curioTypes": [],
-   "hosts": [
-    "fight"
-   ]
-  },
-  {
-   "name": "Chapter house gate",
-   "look": "the walking ground is the flagged forecourt of the chapter house; behind it a fortified stone gatehouse at one side, holy banners on its towers, pyres stacked against the wall at the other side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Chapter house yard",
-   "look": "the walking ground is the flagstones of the inner yard; behind it stone cloisters, three pyres built high at one side, a raised judgement seat under a holy banner at the other side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ]
+  "locationType": "Settlement",
+  "enemy": "Inquisitors",
+  "location": "The town on trial",
+  "curios": [
+    {
+      "name": "Judge's bench with a bribe jar",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "large",
+      "look": "a tall carved wooden judge's desk on a low step, a clay jar of coins tucked into its kneehole behind a velvet drape",
+      "opened": "the same judge's desk with its velvet drape pulled aside, the kneehole empty",
+      "skills": [
+        "Roguery",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Box in a beggar's bundle",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of rags and a patched beggar's blanket on a crate, the corner of a sealed iron-bound coffer sticking out of the bundle",
+      "opened": "the same crate with the rags pulled open and the coffer gone",
+      "skills": [
+        "Survival",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Accused in the dock",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a wooden prisoner's dock with low railings, a broad muscular bare-chested man standing inside with iron manacles on his wrists, his head bowed so his hair hides his face",
+      "opened": "the same wooden dock with its little gate open and the manacles hanging empty on the rail",
+      "skills": [
+        "Negotiation",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Court clerk who's had enough",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a black clerk's dress with a white collar sitting at a small writing desk, her quill laid down, her face hidden by loose hair",
+      "opened": "the same writing desk with the quill on the blotter and a white collar left on the chair, nobody there",
+      "skills": [
+        "Negotiation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Herald folding the banner",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a white tabard over mail kneeling beside a wooden chest, folding a big holy banner into it, her hair in a tight braid",
+      "opened": "the same woman kneeling by the chest with her hands tied behind her back, the banner half folded over the chest's rim",
+      "skills": [
+        "Intimidation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Book that would not burn",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a thick iron-clasped book lying open on a heap of grey ash, its pages whole and untouched, a faint glow off them",
+      "opened": "the same heap of grey ash with the book's shape pressed into it, the book gone",
+      "skills": [
+        "Lore",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Ropewalk coils",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a hand-cranked rope-maker's wheel on a frame, big coils of new hemp rope stacked beside it",
+      "opened": "the same rope-maker's wheel standing alone, a few loose strands of hemp at its foot",
+      "skills": [
+        "Crafting",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Sealed healer's chest",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a painted wooden medicine chest on legs with many little drawers, a red wax seal and a cord tied across its doors",
+      "opened": "the same medicine chest with the seal broken and its drawers pulled open, empty",
+      "skills": [
+        "Alchemy",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Sanctuary pew",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a long carved church pew with cushions, a folded blanket and a jug of water on it, a lit oil lamp on a stand at its end",
+      "opened": "the same pew with the blanket unfolded, the jug empty, the lamp burned low",
+      "skills": [
+        "Spirit",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Ordeal brazier",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "medium",
+      "look": "an iron brazier of glowing coals on three legs, iron rods heating in it, a bar of red-hot iron resting across its rim",
+      "opened": "the same brazier with its coals raked out and grey, the iron bar cold on the ground",
+      "skills": [
+        "Smithing",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Crier's podium",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden speaker's podium with steps, a big brass hand bell standing on its top",
+      "opened": "the same podium with the brass bell lying on its side on top",
+      "skills": [
+        "Leadership",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Denunciation box",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden box on a post with a slot in its front, stuffed so full of folded papers they bulge out, black candles burning round its foot",
+      "opened": "the same box on its post broken open and empty, the black candles snuffed",
+      "skills": [
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Line of pyre stakes",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a row of four tall charred pyre stakes chained together, kindling heaped at their feet",
+      "opened": "the same stakes with the chain cut and two pulled down, a gap through the row",
+      "skills": [
+        "Mining",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Flagellant on his knees",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad-shouldered man in a grey hooded robe pulled down to his waist kneeling with his head bowed, his muscular bare back striped with red welts, his face hidden in the hood",
+      "opened": "the same spot with the grey robe dropped in a heap, nobody there",
+      "skills": [
+        "Spirit",
+        "Melee",
+        "Intimidation"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Gibbet square",
+      "look": "the walking ground is the cobbled market square; behind it a row of gibbets with iron cages swinging empty, holy banners on poles, townsfolk's shuttered houses round the square",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "War cry"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Courtroom",
+      "look": "the walking ground is the floorboards of the courtroom; behind it rows of benches, a high window, a holy banner hung behind the empty seats of the judges",
+      "curioTypes": [
+        "Rescue",
+        "Stash",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Burned archive",
+      "look": "the walking ground is the ash-strewn floor of the town library; behind it empty shelves, heaps of burned books, a ladder against the shelves at one side",
+      "curioTypes": [
+        "Harvest",
+        "Cabinet",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Pyre field",
+      "look": "the walking ground is trampled earth outside the walls; behind it tall stakes with kindling heaped at their feet, one smoking pyre, holy banners on the town wall",
+      "curioTypes": [
+        "Exposure",
+        "Barrier",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Parish church",
+      "look": "the walking ground is the stone aisle of the parish church; behind it pews where townsfolk huddle, a pulpit hung with a holy banner, candles at the altar",
+      "curioTypes": [
+        "Rest spot",
+        "Curse",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Market lane",
+      "look": "the walking ground is a narrow cobbled lane of shops; behind it shutters nailed closed, a scorched door, a denunciation box on a post at the corner",
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Ropewalk",
+      "look": "the walking ground is the long dirt floor of the ropewalk shed; behind it posts with hooks running into the distance, coils of rope, a cart of hemp",
+      "curioTypes": [
+        "Storage",
+        "Capture",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Healer's house",
+      "look": "the walking ground is the floor of an accused healer's front room; behind it shelves of jars knocked down, bundles of herbs hanging, a red wax seal on the inner door",
+      "curioTypes": [
+        "Cabinet",
+        "Rest spot",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Banner camp",
+      "look": "the walking ground is the trodden green where the inquisition camps; behind it white tents under holy banners, a field altar, a cart of firewood for the pyres",
+      "curioTypes": [
+        "Capture",
+        "War cry",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Town gate",
+      "look": "the walking ground is the cobbled road through the town gate; behind it the gate arch with its doors open, a gibbet beside it, a guard's brazier at one side",
+      "curioTypes": [
+        "Rescue",
+        "Lucky find",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Penitents' road",
+      "look": "the walking ground is a dusty road outside town; behind it a long line of wayside crosses, a hill with a burned windmill, carts of the accused waiting",
+      "curioTypes": [],
+      "hosts": [
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Chapter house gate",
+      "look": "the walking ground is the flagged forecourt of the chapter house; behind it a fortified stone gatehouse at one side, holy banners on its towers, pyres stacked against the wall at the other side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Chapter house yard",
+      "look": "the walking ground is the flagstones of the inner yard; behind it stone cloisters, three pyres built high at one side, a raised judgement seat under a holy banner at the other side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ]
 }

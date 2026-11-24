@@ -1,385 +1,398 @@
 {
- "locationType": "Settlement",
- "enemy": "Unknown",
- "location": "The empty village",
- "curios": [
-  {
-   "name": "Shop counter with the takings",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "large",
-   "look": "a village shop counter with brass scales on it, neat columns of coins stacked beside the scales, a bell on the counter",
-   "opened": "the same shop counter with the brass scales and no coins",
-   "skills": [
-    "Lore",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Box on a turned-down bed",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a neatly made wooden bed with its patchwork quilt turned down, a sealed iron-bound coffer resting on the pillow",
-   "opened": "the same bed with its quilt turned down and a dent in the pillow where the coffer lay",
-   "skills": [
-    "Survival",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Woman hiding in the cupboard",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "large",
-   "look": "a curvy woman in a homespun dress crouched inside a tall open kitchen cupboard, knees drawn up, her face hidden in her arms",
-   "opened": "the same tall cupboard standing empty with a dropped shawl inside",
-   "skills": [
-    "Negotiation",
-    "Doctor",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Man who came home to nobody",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad muscular man in a travel-stained open shirt sitting on a bench at a table set for supper, his face in his hands",
-   "opened": "the same bench and set table with a travel pack left under it, nobody there",
-   "skills": [
-    "Leadership",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Looter eating the left supper",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit curvy woman in a hooded travel cloak and a leather bodice sitting at a set table eating from a village plate, a stuffed sack of candlesticks beside her",
-   "opened": "the same woman sitting at the table with her wrists roped in front of her, the sack beside her",
-   "skills": [
-    "Intimidation",
-    "Roguery",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Black stone that wasn't there",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high lump of smooth black glassy stone, cold and wet, long claw marks scored down its side",
-   "opened": "the same black stone with a chunk split off its top",
-   "skills": [
-    "Mining",
-    "Magic",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Draper's table left mid-cut",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a draper's long table with bolts of cloth unrolled across it, shears laid down mid-cut, more bolts stacked beneath",
-   "opened": "the same table with only cut scraps and the shears on it",
-   "skills": [
-    "Tailoring",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Packed trunk never taken",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a travel trunk packed and strapped but with its lid open, folded gowns and a velvet jewel roll on top",
-   "opened": "the same trunk with its lid open and the jewel roll gone, the gowns pulled out",
-   "skills": [
-    "Roguery",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Supper still steaming",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "large",
-   "look": "a round table laid for four with steaming bowls of soup, bread and a jug of cider, chairs pulled out ready",
-   "opened": "the same round table with empty bowls and crumbs, the chairs pushed back",
-   "skills": [
-    "Cooking",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Crow-covered feast table",
-   "holds": [
-    "injure"
-   ],
-   "type": "Vermin",
-   "form": "object",
-   "size": "large",
-   "look": "a long trestle table laid for a feast, crowded with big black crows pecking at the food",
-   "opened": "the same feast table with the food picked to bones, the crows gone, a few black feathers",
-   "skills": [
-    "Animal Handling",
-    "Ranged",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Untouched militia rack",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "a wooden rack of spears and round painted shields, every one in its place, a muster drum beside it",
-   "opened": "the same rack with half its spears and shields gone",
-   "skills": [
-    "Melee",
-    "Leadership",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Faceless family portrait",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "medium",
-   "look": "a family portrait in a gilt frame on an easel, a father, a mother and three children, the painted faces rubbed out to bare canvas",
-   "opened": "the same portrait on its easel turned to face away",
-   "skills": [
-    "Spirit",
-    "Artistry",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Abandoned laden cart",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a farm cart piled high with household goods left standing, its horse gone, the traces lying on the ground, claw marks on its shafts",
-   "opened": "the same cart rolled aside, a clear way past it",
-   "skills": [
-    "Athletics",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Scarecrow that faces you",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "large",
-   "look": "a scarecrow in a farmer's coat on a pole, its sackcloth head turned toward the viewer, long dark fingers poking from its sleeves",
-   "opened": "the same pole with the farmer's coat and sackcloth head lying at its foot, nothing in them",
-   "skills": [
-    "Spirit",
-    "Melee",
-    "Ranged"
-   ]
+  "locationType": "Settlement",
+  "enemy": "Unknown",
+  "location": "The empty village",
+  "curios": [
+    {
+      "name": "Shop counter with the takings",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "large",
+      "look": "a village shop counter with brass scales on it, neat columns of coins stacked beside the scales, a bell on the counter",
+      "opened": "the same shop counter with the brass scales and no coins",
+      "skills": [
+        "Lore",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Box on a turned-down bed",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a neatly made wooden bed with its patchwork quilt turned down, a sealed iron-bound coffer resting on the pillow",
+      "opened": "the same bed with its quilt turned down and a dent in the pillow where the coffer lay",
+      "skills": [
+        "Survival",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Woman hiding in the cupboard",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "large",
+      "look": "a curvy woman in a homespun dress crouched inside a tall open kitchen cupboard, knees drawn up, her face hidden in her arms",
+      "opened": "the same tall cupboard standing empty with a dropped shawl inside",
+      "skills": [
+        "Negotiation",
+        "Doctor",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Man who came home to nobody",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad muscular man in a travel-stained open shirt sitting on a bench at a table set for supper, his face in his hands",
+      "opened": "the same bench and set table with a travel pack left under it, nobody there",
+      "skills": [
+        "Leadership",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Looter eating the left supper",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit curvy woman in a hooded travel cloak and a leather bodice sitting at a set table eating from a village plate, a stuffed sack of candlesticks beside her",
+      "opened": "the same woman sitting at the table with her wrists roped in front of her, the sack beside her",
+      "skills": [
+        "Intimidation",
+        "Roguery",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Black stone that wasn't there",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high lump of smooth black glassy stone, cold and wet, long claw marks scored down its side",
+      "opened": "the same black stone with a chunk split off its top",
+      "skills": [
+        "Mining",
+        "Magic",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Draper's table left mid-cut",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a draper's long table with bolts of cloth unrolled across it, shears laid down mid-cut, more bolts stacked beneath",
+      "opened": "the same table with only cut scraps and the shears on it",
+      "skills": [
+        "Tailoring",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Packed trunk never taken",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a travel trunk packed and strapped but with its lid open, folded gowns and a velvet jewel roll on top",
+      "opened": "the same trunk with its lid open and the jewel roll gone, the gowns pulled out",
+      "skills": [
+        "Roguery",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Supper still steaming",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a round table laid for four with steaming bowls of soup, bread and a jug of cider, chairs pulled out ready",
+      "opened": "the same round table with empty bowls and crumbs, the chairs pushed back",
+      "skills": [
+        "Cooking",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Crow-covered feast table",
+      "holds": [
+        "injure"
+      ],
+      "type": "Vermin",
+      "form": "object",
+      "size": "large",
+      "look": "a long trestle table laid for a feast, crowded with big black crows pecking at the food",
+      "opened": "the same feast table with the food picked to bones, the crows gone, a few black feathers",
+      "skills": [
+        "Animal Handling",
+        "Ranged",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Untouched militia rack",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden rack of spears and round painted shields, every one in its place, a muster drum beside it",
+      "opened": "the same rack with half its spears and shields gone",
+      "skills": [
+        "Melee",
+        "Leadership",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Faceless family portrait",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a family portrait in a gilt frame on an easel, a father, a mother and three children, the painted faces rubbed out to bare canvas",
+      "opened": "the same portrait on its easel turned to face away",
+      "skills": [
+        "Spirit",
+        "Artistry",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Abandoned laden cart",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a farm cart piled high with household goods left standing, its horse gone, the traces lying on the ground, claw marks on its shafts",
+      "opened": "the same cart rolled aside, a clear way past it",
+      "skills": [
+        "Athletics",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Scarecrow that faces you",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a scarecrow in a farmer's coat on a pole, its sackcloth head turned toward the viewer, long dark fingers poking from its sleeves",
+      "opened": "the same pole with the farmer's coat and sackcloth head lying at its foot, nothing in them",
+      "skills": [
+        "Spirit",
+        "Melee",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Empty lane",
+      "look": "the walking ground is a quiet lane between cottages; behind it every door standing open, washing still on the lines, smoke rising from the chimneys, nobody in sight",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Village square",
+      "look": "the walking ground is the cobbled square; behind it trestle tables laid for a feast under bunting, a well, chairs pushed back as if everyone just stood up",
+      "curioTypes": [
+        "Vermin",
+        "Hire",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Village inn",
+      "look": "the walking ground is the floorboards of the inn; behind it full tankards on the tables, a fire burning in the hearth, coats on the pegs",
+      "curioTypes": [
+        "Rest spot",
+        "Hire",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Cottage kitchen",
+      "look": "the walking ground is the flagged floor of a cottage kitchen; behind it a pot on the fire, bread rising on the table, a cupboard with its door ajar",
+      "curioTypes": [
+        "Save",
+        "Rest spot",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Draper's shop",
+      "look": "the walking ground is the boards of the draper's shop; behind it shelves of cloth bolts, a measuring rod on the counter, the door open onto the empty street",
+      "curioTypes": [
+        "Storage",
+        "Stash",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Church",
+      "look": "the walking ground is the aisle of the little church; behind it pews with hymn books left open on them, candles still burning, the bell rope swaying",
+      "curioTypes": [
+        "Curse",
+        "Save",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Militia hall",
+      "look": "the walking ground is the floor of the village hall; behind it a muster drum on the stage, a rack of spears, a long table with a roll of names",
+      "curioTypes": [
+        "Arms cache",
+        "Capture",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Smithy",
+      "look": "the walking ground is the cinder floor of the smithy; behind it the forge still glowing, a horseshoe on the anvil half shaped, tools laid down",
+      "curioTypes": [
+        "Arms cache",
+        "Harvest",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Farmyard",
+      "look": "the walking ground is the muddy farmyard; behind it a barn with its doors open, a milk pail by a stool, cows standing still in the field and staring",
+      "curioTypes": [
+        "Harvest",
+        "Vermin",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bedroom upstairs",
+      "look": "the walking ground is the floorboards of an upstairs bedroom; behind it a bed turned down, a nightgown laid out, a window with the curtain lifting",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Field edge",
+      "look": "the walking ground is a path along the hedge; behind it fields with tools left lying in the furrows, mist coming in over the far hedge",
+      "curioTypes": [],
+      "hosts": [
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Misty mill",
+      "look": "the walking ground is the bank path at the mill; behind it the watermill at one side turning with no miller, sacks half filled at the other side, thick mist over the millpond",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "The waiting place",
+      "look": "the walking ground is bare trampled earth past the last house; behind it a wide ring where the grass is flattened, long claw marks in the earth at the sides, mist hanging over the middle",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {
+    "Vermin": "a nest or swarm of stinging or biting creatures: bats, wasps, rats, crows, gulls, snakes (injure; the image model refuses rigged weapons, E-0398 v25)"
   }
- ],
- "rooms": [
-  {
-   "name": "Empty lane",
-   "look": "the walking ground is a quiet lane between cottages; behind it every door standing open, washing still on the lines, smoke rising from the chimneys, nobody in sight",
-   "curioTypes": [
-    "Lucky find",
-    "Barrier",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Village square",
-   "look": "the walking ground is the cobbled square; behind it trestle tables laid for a feast under bunting, a well, chairs pushed back as if everyone just stood up",
-   "curioTypes": [
-    "Vermin",
-    "Hire",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Village inn",
-   "look": "the walking ground is the floorboards of the inn; behind it full tankards on the tables, a fire burning in the hearth, coats on the pegs",
-   "curioTypes": [
-    "Rest spot",
-    "Hire",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Cottage kitchen",
-   "look": "the walking ground is the flagged floor of a cottage kitchen; behind it a pot on the fire, bread rising on the table, a cupboard with its door ajar",
-   "curioTypes": [
-    "Save",
-    "Rest spot",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Draper's shop",
-   "look": "the walking ground is the boards of the draper's shop; behind it shelves of cloth bolts, a measuring rod on the counter, the door open onto the empty street",
-   "curioTypes": [
-    "Storage",
-    "Stash",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Church",
-   "look": "the walking ground is the aisle of the little church; behind it pews with hymn books left open on them, candles still burning, the bell rope swaying",
-   "curioTypes": [
-    "Curse",
-    "Save",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Militia hall",
-   "look": "the walking ground is the floor of the village hall; behind it a muster drum on the stage, a rack of spears, a long table with a roll of names",
-   "curioTypes": [
-    "Arms cache",
-    "Capture",
-    "Curse"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Smithy",
-   "look": "the walking ground is the cinder floor of the smithy; behind it the forge still glowing, a horseshoe on the anvil half shaped, tools laid down",
-   "curioTypes": [
-    "Arms cache",
-    "Harvest",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Farmyard",
-   "look": "the walking ground is the muddy farmyard; behind it a barn with its doors open, a milk pail by a stool, cows standing still in the field and staring",
-   "curioTypes": [
-    "Harvest",
-    "Vermin",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bedroom upstairs",
-   "look": "the walking ground is the floorboards of an upstairs bedroom; behind it a bed turned down, a nightgown laid out, a window with the curtain lifting",
-   "curioTypes": [
-    "Lucky find",
-    "Cabinet",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Field edge",
-   "look": "the walking ground is a path along the hedge; behind it fields with tools left lying in the furrows, mist coming in over the far hedge",
-   "curioTypes": [],
-   "hosts": [
-    "fight"
-   ]
-  },
-  {
-   "name": "Misty mill",
-   "look": "the walking ground is the bank path at the mill; behind it the watermill at one side turning with no miller, sacks half filled at the other side, thick mist over the millpond",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "The waiting place",
-   "look": "the walking ground is bare trampled earth past the last house; behind it a wide ring where the grass is flattened, long claw marks in the earth at the sides, mist hanging over the middle",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {
-  "Vermin": "a nest or swarm of stinging or biting creatures: bats, wasps, rats, crows, gulls, snakes (injure; the image model refuses rigged weapons, E-0398 v25)"
- }
 }

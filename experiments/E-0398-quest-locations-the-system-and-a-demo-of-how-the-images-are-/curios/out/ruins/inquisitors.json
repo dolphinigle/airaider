@@ -1,376 +1,388 @@
 {
- "locationType": "Ruins",
- "enemy": "Inquisitors",
- "location": "The burned city",
- "curios": [
-  {
-   "name": "Pulpit cart with an alms drawer",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "large",
-   "look": "a wheeled wooden preaching pulpit with a holy banner on a pole, a locked alms drawer in its base, soot on its panels",
-   "opened": "the same pulpit cart with its alms drawer pulled out and empty, the banner hanging",
-   "skills": [
-    "Roguery",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Box under a toppled printing press",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a heavy wooden printing press lying on its side, charred down one edge, a small sealed box half pinned under its iron plate",
-   "opened": "the same printing press levered up on a block, the space under it empty",
-   "skills": [
-    "Athletics",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Trapped under charred rafters",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "large",
-   "look": "a broad bare-chested man lying pinned on his back under a heap of charred roof beams, one arm free, his face turned away and smudged with soot",
-   "opened": "the same heap of charred beams levered apart, a hollow underneath, nobody there",
-   "skills": [
-    "Athletics",
-    "Doctor",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Fire-watch woman on a bucket",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit woman in a soot-streaked sleeveless shirt sitting on an upturned leather fire bucket, a coil of rope beside her, her face smudged and turned away",
-   "opened": "the same upturned leather fire bucket with the coil of rope left beside it, nobody there",
-   "skills": [
-    "Negotiation",
-    "Leadership",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Templar sister at her kneeler",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a woman in a long white surcoat over mail kneeling at a wooden prayer kneeler, hands clasped, her back turned and her hair under a white veil",
-   "opened": "the same woman kneeling by the prayer kneeler with her hands tied behind her back with rope",
-   "skills": [
-    "Roguery",
-    "Intimidation",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Fused stained glass",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a knee-high lump of fused coloured glass from the cathedral windows, red, blue and gold swirled together, on a scorched stone block",
-   "opened": "the same scorched stone block with only a few small glass chips left on it",
-   "skills": [
-    "Crafting",
-    "Artistry",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Smoke-blackened cheese rack",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a wooden rack of big wheels of cheese, their rinds blackened by smoke but whole, a cheese iron hung on its end",
-   "opened": "the same wooden rack bare, a ring of crumbs on each shelf",
-   "skills": [
-    "Cooking",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Heretic apothecary's cabinet",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "large",
-   "look": "a tall painted apothecary cabinet with many small drawers, charred down one side, one drawer locked with a brass hasp",
-   "opened": "the same apothecary cabinet with its locked drawer forced open and empty",
-   "skills": [
-    "Alchemy",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Street pump",
-   "holds": [
-    "healing"
-   ],
-   "type": "Spring",
-   "form": "object",
-   "size": "medium",
-   "look": "a cast-iron street pump on a stone base, its spout dripping clear water into a stone trough, a tin cup chained to it",
-   "opened": "the same street pump with its trough drained, the tin cup hanging",
-   "skills": [
-    "Survival",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Glowing hay wagon frame",
-   "holds": [
-    "injure"
-   ],
-   "type": "Exposure",
-   "form": "object",
-   "size": "large",
-   "look": "a farm wagon burned down to a frame of glowing red timbers on its iron wheels, heat shimmering above it",
-   "opened": "the same wagon frame doused black and cold, steam rising from it",
-   "skills": [
-    "Survival",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Crate of blessed blade oil",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "an open wooden crate of small clay jars of blessed oil stoppered with wax, a whetstone and clean rags on top",
-   "opened": "the same wooden crate with most of its jars gone, the rags oily",
-   "skills": [
-    "Smithing",
-    "Spirit",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Pyre-ash heap",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Foul air",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high heap of fine grey ash from the great pyre, charred bones in it, ash lifting off it in a fine cloud",
-   "opened": "the same ash heap soaked down and dark, no ash in the air",
-   "skills": [
-    "Doctor",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Barricade of charred carts",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "three charred carts tipped on their sides and roped together into a wall, holy banners nailed across them",
-   "opened": "the same charred carts dragged apart, a gap open through the middle",
-   "skills": [
-    "Athletics",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Beam hanging by one nail",
-   "holds": [
-    "wound"
-   ],
-   "type": "Deadfall",
-   "form": "object",
-   "size": "large",
-   "look": "a charred standing door frame with a heavy roof beam hanging loose from its top by one bent nail",
-   "opened": "the same charred door frame with the beam pulled down and lying on the ground beside it",
-   "skills": [
-    "Ranged",
-    "Athletics"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Burned high street",
-   "look": "the walking ground is soot-black cobbles; behind it the gutted shells of tall houses with empty windows, holy banners hung from the few beams still standing",
-   "curioTypes": [
-    "Save",
-    "Deadfall",
-    "Barrier",
-    "Exposure"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Cathedral square",
-   "look": "the walking ground is a cracked paved square; behind it a row of cold pyre stakes before the burned cathedral front, its great window empty",
-   "curioTypes": [
-    "Stash",
-    "Harvest",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Gibbet hill",
-   "look": "the walking ground is a stony path over a rise; behind it a row of gibbets against a grey sky, the burned city spread below",
-   "curioTypes": [
-    "Barrier",
-    "Foul air",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Charred library",
-   "look": "the walking ground is the floor of a roofless library; behind it burned shelves, heaps of half-burned books and a reading lectern still standing",
-   "curioTypes": [
-    "Lucky find",
-    "Cabinet",
-    "Foul air"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Market of ashes",
-   "look": "the walking ground is ash-strewn paving; behind it burnt stall frames, toppled awnings and charred barrels",
-   "curioTypes": [
-    "Storage",
-    "Exposure",
-    "Stash",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Fire-watch tower",
-   "look": "the walking ground is the yard of a fire-watch tower; behind it the stone tower with its bell, leather buckets hung on pegs along its wall",
-   "curioTypes": [
-    "Spring",
-    "Arms cache",
-    "Save"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Burned quay",
-   "look": "the walking ground is a stone quay; behind it black water with burned boats sunk at their moorings, warehouse shells along the waterfront",
-   "curioTypes": [
-    "Storage",
-    "Lucky find",
-    "Deadfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Guildhall ruin",
-   "look": "the walking ground is the scorched marble floor of a guildhall; behind it blackened columns, guild banners burned to rags, a collapsed gallery",
-   "curioTypes": [
-    "Cabinet",
-    "Capture",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bakers' row",
-   "look": "the walking ground is a narrow lane; behind it burned bakeries with their brick ovens still standing, soot over every doorway",
-   "curioTypes": [
-    "Spring",
-    "Exposure",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "City wall walk",
-   "look": "the walking ground is the broad stone wall-walk, its deck filling the whole bottom quarter from edge to edge; behind it the parapet and the burned city spreading below, smoke still rising",
-   "curioTypes": [
-    "Arms cache",
-    "Barrier",
-    "Deadfall",
-    "Foul air"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Chapter house gate",
-   "look": "the walking ground is a paved approach; behind it a fortified chapter house with a gatehouse and holy banners, pyres stacked at both sides of its gate",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Pyre yard",
-   "look": "the walking ground is the flagstone yard inside the chapter house; behind it tall pyres at both sides, gibbets along the walls, the chapter house doors at one side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Ruins",
+  "enemy": "Inquisitors",
+  "location": "The burned city",
+  "curios": [
+    {
+      "name": "Pulpit cart with an alms drawer",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "large",
+      "look": "a wheeled wooden preaching pulpit with a holy banner on a pole, a locked alms drawer in its base, soot on its panels",
+      "opened": "the same pulpit cart with its alms drawer pulled out and empty, the banner hanging",
+      "skills": [
+        "Roguery",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Box under a toppled printing press",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a heavy wooden printing press lying on its side, charred down one edge, a small sealed box half pinned under its iron plate",
+      "opened": "the same printing press levered up on a block, the space under it empty",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Trapped under charred rafters",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "large",
+      "look": "a broad bare-chested man lying pinned on his back under a heap of charred roof beams, one arm free, his face turned away and smudged with soot",
+      "opened": "the same heap of charred beams levered apart, a hollow underneath, nobody there",
+      "skills": [
+        "Athletics",
+        "Doctor",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Fire-watch woman on a bucket",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a soot-streaked sleeveless shirt sitting on an upturned leather fire bucket, a coil of rope beside her, her face smudged and turned away",
+      "opened": "the same upturned leather fire bucket with the coil of rope left beside it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Leadership",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Templar sister at her kneeler",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a woman in a long white surcoat over mail kneeling at a wooden prayer kneeler, hands clasped, her back turned and her hair under a white veil",
+      "opened": "the same woman kneeling by the prayer kneeler with her hands tied behind her back with rope",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Fused stained glass",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a knee-high lump of fused coloured glass from the cathedral windows, red, blue and gold swirled together, on a scorched stone block",
+      "opened": "the same scorched stone block with only a few small glass chips left on it",
+      "skills": [
+        "Crafting",
+        "Artistry",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Smoke-blackened cheese rack",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden rack of big wheels of cheese, their rinds blackened by smoke but whole, a cheese iron hung on its end",
+      "opened": "the same wooden rack bare, a ring of crumbs on each shelf",
+      "skills": [
+        "Cooking",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Heretic apothecary's cabinet",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "large",
+      "look": "a tall painted apothecary cabinet with many small drawers, charred down one side, one drawer locked with a brass hasp",
+      "opened": "the same apothecary cabinet with its locked drawer forced open and empty",
+      "skills": [
+        "Alchemy",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Street pump",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a cast-iron street pump on a stone base, its spout dripping clear water into a stone trough, a tin cup chained to it",
+      "opened": "the same street pump with its trough drained, the tin cup hanging",
+      "skills": [
+        "Survival",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Glowing hay wagon frame",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "large",
+      "look": "a farm wagon burned down to a frame of glowing red timbers on its iron wheels, heat shimmering above it",
+      "opened": "the same wagon frame doused black and cold, steam rising from it",
+      "skills": [
+        "Survival",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Crate of blessed blade oil",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "an open wooden crate of small clay jars of blessed oil stoppered with wax, a whetstone and clean rags on top",
+      "opened": "the same wooden crate with most of its jars gone, the rags oily",
+      "skills": [
+        "Smithing",
+        "Spirit",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Pyre-ash heap",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high heap of fine grey ash from the great pyre, charred bones in it, ash lifting off it in a fine cloud",
+      "opened": "the same ash heap soaked down and dark, no ash in the air",
+      "skills": [
+        "Doctor",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Barricade of charred carts",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "three charred carts tipped on their sides and roped together into a wall, holy banners nailed across them",
+      "opened": "the same charred carts dragged apart, a gap open through the middle",
+      "skills": [
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Beam hanging by one nail",
+      "holds": [
+        "wound"
+      ],
+      "type": "Deadfall",
+      "form": "object",
+      "size": "large",
+      "look": "a charred standing door frame with a heavy roof beam hanging loose from its top by one bent nail",
+      "opened": "the same charred door frame with the beam pulled down and lying on the ground beside it",
+      "skills": [
+        "Ranged",
+        "Athletics"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Burned high street",
+      "look": "the walking ground is soot-black cobbles; behind it the gutted shells of tall houses with empty windows, holy banners hung from the few beams still standing",
+      "curioTypes": [
+        "Save",
+        "Deadfall",
+        "Barrier",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Cathedral square",
+      "look": "the walking ground is a cracked paved square; behind it a row of cold pyre stakes before the burned cathedral front, its great window empty",
+      "curioTypes": [
+        "Stash",
+        "Harvest",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Gibbet hill",
+      "look": "the walking ground is a stony path over a rise; behind it a row of gibbets against a grey sky, the burned city spread below",
+      "curioTypes": [
+        "Barrier",
+        "Foul air",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Charred library",
+      "look": "the walking ground is the floor of a roofless library; behind it burned shelves, heaps of half-burned books and a reading lectern still standing",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Market of ashes",
+      "look": "the walking ground is ash-strewn paving; behind it burnt stall frames, toppled awnings and charred barrels",
+      "curioTypes": [
+        "Storage",
+        "Exposure",
+        "Stash",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fire-watch tower",
+      "look": "the walking ground is the yard of a fire-watch tower; behind it the stone tower with its bell, leather buckets hung on pegs along its wall",
+      "curioTypes": [
+        "Spring",
+        "Arms cache",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Burned quay",
+      "look": "the walking ground is a stone quay; behind it black water with burned boats sunk at their moorings, warehouse shells along the waterfront",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Deadfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Guildhall ruin",
+      "look": "the walking ground is the scorched marble floor of a guildhall; behind it blackened columns, guild banners burned to rags, a collapsed gallery",
+      "curioTypes": [
+        "Cabinet",
+        "Capture",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Bakers' row",
+      "look": "the walking ground is a narrow lane; behind it burned bakeries with their brick ovens still standing, soot over every doorway",
+      "curioTypes": [
+        "Spring",
+        "Exposure",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "City wall walk",
+      "look": "the walking ground is the broad stone wall-walk, its deck filling the whole bottom quarter from edge to edge; behind it the parapet and the burned city spreading below, smoke still rising",
+      "curioTypes": [
+        "Arms cache",
+        "Barrier",
+        "Deadfall",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Chapter house gate",
+      "look": "the walking ground is a paved approach; behind it a fortified chapter house with a gatehouse and holy banners, pyres stacked at both sides of its gate",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Pyre yard",
+      "look": "the walking ground is the flagstone yard inside the chapter house; behind it tall pyres at both sides, gibbets along the walls, the chapter house doors at one side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

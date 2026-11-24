@@ -1,367 +1,379 @@
 {
- "locationType": "Mountains / Frozen North",
- "enemy": "Spirits",
- "location": "The peak shrine",
- "curios": [
-  {
-   "name": "Coin-studded prayer wheel",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high painted wooden prayer drum on an upright post, copper and gold coins pressed into its red and blue painted spirals, a rope handle hanging from it",
-   "opened": "the same prayer drum on its post with every coin pried out, small round holes left in its paint",
-   "skills": [
-    "Spirit",
-    "Roguery",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Box in an antler cairn",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high cairn of shed antlers piled in a tangle on the snow, the corner of a small sealed box showing deep inside it",
-   "opened": "the same antler cairn pulled apart at one side, a hollow in its middle, the box gone",
-   "skills": [
-    "Nature",
-    "Animal Handling",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Pilgrim freezing at prayer",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "medium",
-   "look": "a muscular man in a monk's robe fallen open to the waist kneeling in the snow, his broad bare chest white with frost, eyes closed, prayer beads in his hands",
-   "opened": "the same patch of trodden snow with a frozen string of prayer beads left in it, nobody there",
-   "skills": [
-    "Doctor",
-    "Spirit",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Shrine-keeper burning juniper",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a fur-trimmed robe that bares her midriff, kneeling by a stone bowl of smouldering juniper, her back half turned and her long braid over one shoulder",
-   "opened": "the same curvy woman kneeling by the stone bowl with her wrists roped behind her and her ankles tied, a cloth gag in her mouth, the juniper gone cold",
-   "skills": [
-    "Roguery",
-    "Intimidation",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Glowing elk antler",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a huge shed elk antler resting on a flat stone, glowing faintly blue along its tines, frost on its base",
-   "opened": "the same flat stone with only a sawn-off stub of antler left on it, dark now, bone dust round it",
-   "skills": [
-    "Nature",
-    "Magic",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Rack of yak-hair cloth",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a wooden drying rack hung with woven yak-hair blankets in stripes of red and black and coils of bright prayer-flag cloth",
-   "opened": "the same wooden drying rack bare but for one frayed blanket and loose threads",
-   "skills": [
-    "Tailoring",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Offering table of the peak",
-   "holds": [
-    "item"
-   ],
-   "type": "Shrine",
-   "form": "object",
-   "size": "medium",
-   "look": "a low stone table set with brass butter lamps, a small bronze bell and a green jade charm on a red cord",
-   "opened": "the same stone table with the lamps burned out and the jade charm gone, the little bell left",
-   "skills": [
-    "Spirit",
-    "Lore",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Hermit at his tea fire",
-   "holds": [
-    "healing"
-   ],
-   "type": "Healer",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad hairy-chested hermit with long grey-streaked hair sitting cross-legged by a small fire, brewing tea in a blackened kettle, his face hidden by his hair",
-   "opened": "the same hermit asleep by a burned-down fire, the blackened kettle empty beside him",
-   "skills": [
-    "Doctor",
-    "Negotiation",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Iced flag pole",
-   "holds": [
-    "injure"
-   ],
-   "type": "Exposure",
-   "form": "object",
-   "size": "large",
-   "look": "a tall pole with a crossbar hung with frozen prayer flags, the whole pole rimed thick with ice, long icicles hanging from the flags",
-   "opened": "the same tall pole with the ice knocked off and lying in shards round its foot, the flags hanging limp",
-   "skills": [
-    "Survival",
-    "Tailoring",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Painted totem pole",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Blessing",
-   "form": "object",
-   "size": "large",
-   "look": "a carved and painted totem pole of stacked animal faces, a bear, an eagle and a goat, a pair of antlers fixed at its top",
-   "opened": "the same totem pole with fresh red paint on the bear's face and a juniper sprig tied round it",
-   "skills": [
-    "Spirit",
-    "Lore",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Cracked spirit bell",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "medium",
-   "look": "a big bronze bell lying cracked on a flat stone, thin wisps of dark mist curling out of the crack",
-   "opened": "the same cracked bronze bell lying on its stone with a juniper wreath tied round it, no mist",
-   "skills": [
-    "Spirit",
-    "Magic",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Prayer-flag gateway",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "two tall poles with dense lines of prayer flags strung between them like a curtain, glowing wisps caught in the cloth",
-   "opened": "the same two poles with the flag lines parted and tied back to the poles, a clear gap between them",
-   "skills": [
-    "Spirit",
-    "Negotiation",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Spirit ram on a rock",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "large",
-   "look": "a pale see-through mountain ram with huge curled horns standing still on a boulder, its eyes glowing white",
-   "opened": "the same boulder bare, only a few hoof marks in the frost on its top",
-   "skills": [
-    "Animal Handling",
-    "Spirit",
-    "Ranged"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Pilgrim stair",
-   "look": "the walking ground is a broad landing of a stone stair up the mountain; behind it the stair climbing steeply between prayer flags, small offering stones stacked on its edges",
-   "curioTypes": [
-    "Save",
-    "Exposure",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Flag ridge",
-   "look": "the walking ground is a narrow snowy ridge; behind it lines of faded prayer flags strung from pole to pole along the ridge, the clouds below, peaks all round",
-   "curioTypes": [
-    "Exposure",
-    "Barrier",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Summit cairn",
-   "look": "the walking ground is the bare rock of the summit; behind it a great cairn of stones hung with flags and antlers, offerings in its niches, the sky open beyond",
-   "curioTypes": [
-    "Blessing",
-    "Shrine",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Sky burial rock",
-   "look": "the walking ground is a flat slab of rock; behind it a wide stone platform with vultures sitting on its rim, prayer flags and bones, the drop to the valley beyond it",
-   "curioTypes": [
-    "Curse",
-    "Harvest",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Prayer cave",
-   "look": "the walking ground is the smooth floor of a shallow cave; behind it painted walls of spirit animals, butter lamps burning in a niche, a curtain of flags at the mouth",
-   "curioTypes": [
-    "Shrine",
-    "Healer",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Wisp hollow",
-   "look": "the walking ground is soft snow in a bowl; behind it twisted juniper bushes with antlers wedged in their branches, glowing wisps drifting among them",
-   "curioTypes": [
-    "Curse",
-    "Lucky find",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Butter-lamp hall",
-   "look": "the walking ground is the wooden floor of a small temple; behind it rows of brass butter lamps on long shelves, painted pillars, a carved spirit mask on the back wall",
-   "curioTypes": [
-    "Shrine",
-    "Capture",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Icefall terrace",
-   "look": "the walking ground is a shelf of hard snow; behind it a frozen waterfall hanging down the cliff in blue columns, prayer flags strung across its foot",
-   "curioTypes": [
-    "Exposure",
-    "Save",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Hermit's ledge",
-   "look": "the walking ground is a stone ledge before a hut; behind it a small stone hermit hut with a smoking chimney, a stack of firewood, flags on a pole",
-   "curioTypes": [
-    "Healer",
-    "Storage",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Cloud saddle",
-   "look": "the walking ground is grassy turf in a saddle between peaks; behind it clouds pouring over the saddle, a lone totem pole and a ring of standing stones",
-   "curioTypes": [
-    "Barrier",
-    "Blessing",
-    "Save",
-    "Capture",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Sacred grove",
-   "look": "the walking ground is moss and pine needles under old trees; behind it a grove of stunted twisted pines hung with antlers and offerings, a small wooden shrine in their middle, glowing wisps between the trunks",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Shrine courtyard",
-   "look": "the walking ground is the flagstones of a temple courtyard; behind it the painted gate and roofs of a peak temple, a great prayer drum, totem poles at its corners",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Mountains / Frozen North",
+  "enemy": "Spirits",
+  "location": "The peak shrine",
+  "curios": [
+    {
+      "name": "Coin-studded prayer wheel",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high painted wooden prayer drum on an upright post, copper and gold coins pressed into its red and blue painted spirals, a rope handle hanging from it",
+      "opened": "the same prayer drum on its post with every coin pried out, small round holes left in its paint",
+      "skills": [
+        "Spirit",
+        "Roguery",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Box in an antler cairn",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high cairn of shed antlers piled in a tangle on the snow, the corner of a small sealed box showing deep inside it",
+      "opened": "the same antler cairn pulled apart at one side, a hollow in its middle, the box gone",
+      "skills": [
+        "Nature",
+        "Animal Handling",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Pilgrim freezing at prayer",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a muscular man in a monk's robe fallen open to the waist kneeling in the snow, his broad bare chest white with frost, eyes closed, prayer beads in his hands",
+      "opened": "the same patch of trodden snow with a frozen string of prayer beads left in it, nobody there",
+      "skills": [
+        "Doctor",
+        "Spirit",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Shrine-keeper burning juniper",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a fur-trimmed robe that bares her midriff, kneeling by a stone bowl of smouldering juniper, her back half turned and her long braid over one shoulder",
+      "opened": "the same curvy woman kneeling by the stone bowl with her wrists roped behind her and her ankles tied, a cloth gag in her mouth, the juniper gone cold",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Glowing elk antler",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge shed elk antler resting on a flat stone, glowing faintly blue along its tines, frost on its base",
+      "opened": "the same flat stone with only a sawn-off stub of antler left on it, dark now, bone dust round it",
+      "skills": [
+        "Nature",
+        "Magic",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Rack of yak-hair cloth",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden drying rack hung with woven yak-hair blankets in stripes of red and black and coils of bright prayer-flag cloth",
+      "opened": "the same wooden drying rack bare but for one frayed blanket and loose threads",
+      "skills": [
+        "Tailoring",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Offering table of the peak",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a low stone table set with brass butter lamps, a small bronze bell and a green jade charm on a red cord",
+      "opened": "the same stone table with the lamps burned out and the jade charm gone, the little bell left",
+      "skills": [
+        "Spirit",
+        "Lore",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Hermit at his tea fire",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad hairy-chested hermit with long grey-streaked hair sitting cross-legged by a small fire, brewing tea in a blackened kettle, his face hidden by his hair",
+      "opened": "the same hermit asleep by a burned-down fire, the blackened kettle empty beside him",
+      "skills": [
+        "Doctor",
+        "Negotiation",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Iced flag pole",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "large",
+      "look": "a tall pole with a crossbar hung with frozen prayer flags, the whole pole rimed thick with ice, long icicles hanging from the flags",
+      "opened": "the same tall pole with the ice knocked off and lying in shards round its foot, the flags hanging limp",
+      "skills": [
+        "Survival",
+        "Tailoring",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Painted totem pole",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "large",
+      "look": "a carved and painted totem pole of stacked animal faces, a bear, an eagle and a goat, a pair of antlers fixed at its top",
+      "opened": "the same totem pole with fresh red paint on the bear's face and a juniper sprig tied round it",
+      "skills": [
+        "Spirit",
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Cracked spirit bell",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a big bronze bell lying cracked on a flat stone, thin wisps of dark mist curling out of the crack",
+      "opened": "the same cracked bronze bell lying on its stone with a juniper wreath tied round it, no mist",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Prayer-flag gateway",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "two tall poles with dense lines of prayer flags strung between them like a curtain, glowing wisps caught in the cloth",
+      "opened": "the same two poles with the flag lines parted and tied back to the poles, a clear gap between them",
+      "skills": [
+        "Spirit",
+        "Negotiation",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Spirit ram on a rock",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a pale see-through mountain ram with huge curled horns standing still on a boulder, its eyes glowing white",
+      "opened": "the same boulder bare, only a few hoof marks in the frost on its top",
+      "skills": [
+        "Animal Handling",
+        "Spirit",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Pilgrim stair",
+      "look": "the walking ground is a broad landing of a stone stair up the mountain; behind it the stair climbing steeply between prayer flags, small offering stones stacked on its edges",
+      "curioTypes": [
+        "Save",
+        "Exposure",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Flag ridge",
+      "look": "the walking ground is a narrow snowy ridge; behind it lines of faded prayer flags strung from pole to pole along the ridge, the clouds below, peaks all round",
+      "curioTypes": [
+        "Exposure",
+        "Barrier",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Summit cairn",
+      "look": "the walking ground is the bare rock of the summit; behind it a great cairn of stones hung with flags and antlers, offerings in its niches, the sky open beyond",
+      "curioTypes": [
+        "Blessing",
+        "Shrine",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sky burial rock",
+      "look": "the walking ground is a flat slab of rock; behind it a wide stone platform with vultures sitting on its rim, prayer flags and bones, the drop to the valley beyond it",
+      "curioTypes": [
+        "Curse",
+        "Harvest",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Prayer cave",
+      "look": "the walking ground is the smooth floor of a shallow cave; behind it painted walls of spirit animals, butter lamps burning in a niche, a curtain of flags at the mouth",
+      "curioTypes": [
+        "Shrine",
+        "Healer",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Wisp hollow",
+      "look": "the walking ground is soft snow in a bowl; behind it twisted juniper bushes with antlers wedged in their branches, glowing wisps drifting among them",
+      "curioTypes": [
+        "Curse",
+        "Lucky find",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Butter-lamp hall",
+      "look": "the walking ground is the wooden floor of a small temple; behind it rows of brass butter lamps on long shelves, painted pillars, a carved spirit mask on the back wall",
+      "curioTypes": [
+        "Shrine",
+        "Capture",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Icefall terrace",
+      "look": "the walking ground is a shelf of hard snow; behind it a frozen waterfall hanging down the cliff in blue columns, prayer flags strung across its foot",
+      "curioTypes": [
+        "Exposure",
+        "Save",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hermit's ledge",
+      "look": "the walking ground is a stone ledge before a hut; behind it a small stone hermit hut with a smoking chimney, a stack of firewood, flags on a pole",
+      "curioTypes": [
+        "Healer",
+        "Storage",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Cloud saddle",
+      "look": "the walking ground is grassy turf in a saddle between peaks; behind it clouds pouring over the saddle, a lone totem pole and a ring of standing stones",
+      "curioTypes": [
+        "Barrier",
+        "Blessing",
+        "Save",
+        "Capture",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sacred grove",
+      "look": "the walking ground is moss and pine needles under old trees; behind it a grove of stunted twisted pines hung with antlers and offerings, a small wooden shrine in their middle, glowing wisps between the trunks",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Shrine courtyard",
+      "look": "the walking ground is the flagstones of a temple courtyard; behind it the painted gate and roofs of a peak temple, a great prayer drum, totem poles at its corners",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

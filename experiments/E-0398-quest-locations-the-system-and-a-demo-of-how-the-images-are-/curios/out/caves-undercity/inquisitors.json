@@ -1,356 +1,368 @@
 {
- "locationType": "Caves / Undercity",
- "enemy": "Inquisitors",
- "location": "The dungeons",
- "curios": [
-  {
-   "name": "Basket of seized purses",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "small",
-   "look": "a big wicker basket heaped with leather purses and loose coin, an iron lid strapped down over it with a padlock",
-   "opened": "the same wicker basket with its iron lid thrown off, empty",
-   "skills": [
-    "Roguery",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Evidence locker",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Treasure room",
-   "form": "object",
-   "size": "large",
-   "look": "a tall iron cage-locker with shelves, a small sealed coffer on its top shelf behind the locked grille",
-   "opened": "the same iron cage-locker with its grille open and its top shelf bare",
-   "skills": [
-    "Roguery",
-    "Smithing",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Prisoner in the stocks",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit woman bent over in wooden stocks, her head and wrists locked through the holes, her torn shirt slipping off one shoulder, hair hanging over her face",
-   "opened": "the same wooden stocks with their top board lifted open, empty",
-   "skills": [
-    "Crafting",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Scribe of confessions",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a black habit open at the throat, sitting at a small writing desk scratching notes by a candle, her hood shadowing her face",
-   "opened": "the same woman sitting at the small desk with her wrists tied to the chair arms and her ankles bound, a cloth gag in her mouth, the candle out",
-   "skills": [
-    "Intimidation",
-    "Melee",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Pyre-glass heap",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a heap of grey ash round a charred stake stump, lumps of glassy green pyre-glass glinting in the ashes",
-   "opened": "the same heap of grey ash round the stake stump, raked over, the glass gone",
-   "skills": [
-    "Alchemy",
-    "Magic",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Seized cloth bales",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a stack of confiscated cloth bales tied with cord, a broken loom leaning against them",
-   "opened": "the same broken loom leaning against nothing, a cut cord on the floor",
-   "skills": [
-    "Tailoring",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Forbidden book chest",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "an iron-bound chest of confiscated books, half the books charred, a jewelled tome lying on top under a chain",
-   "opened": "the same iron-bound chest with its chain cut and the jewelled tome gone, the charred books left",
-   "skills": [
-    "Lore",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Holy water barrel",
-   "holds": [
-    "healing"
-   ],
-   "type": "Spring",
-   "form": "object",
-   "size": "medium",
-   "look": "a wooden barrel of blessed water on a stand, a ladle hanging on its rim and a sun carved on its side",
-   "opened": "the same barrel on its stand, empty, the ladle inside",
-   "skills": [
-    "Spirit",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Rusted oubliette grate",
-   "holds": [
-    "injure"
-   ],
-   "type": "Trap",
-   "form": "object",
-   "size": "large",
-   "look": "a round iron grate on a knee-high stone collar, its bars rusted thin and sagging, a deep black drop under it",
-   "opened": "the same stone collar with a heavy plank lid laid over the grate and weighted with stones",
-   "skills": [
-    "Smithing",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Holy banner stand",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Blessing",
-   "form": "object",
-   "size": "large",
-   "look": "a tall white holy banner on a pole set in an iron stand, candles burning round its base",
-   "opened": "the same banner on its stand with the candles burned down to stubs",
-   "skills": [
-    "Spirit",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Brazier of burning books",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Foul air",
-   "form": "object",
-   "size": "medium",
-   "look": "an iron brazier piled with smouldering books, thick choking grey smoke rising from it",
-   "opened": "the same iron brazier tipped over and stamped out, the smoke gone, a few saved books stacked beside it",
-   "skills": [
-    "Lore",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Cell-block gate",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a barred iron gate in a standing stone arch frame, a heavy lock and a chain wound through its bars",
-   "opened": "the same barred gate standing open in its stone arch, the chain hanging loose",
-   "skills": [
-    "Smithing",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Hooded jailer",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "person",
-   "size": "medium",
-   "look": "a hulking bare-chested man in a black hood standing in shadow beside a stone pillar, his thick arms folded over his hairy chest",
-   "opened": "the same stone pillar with nobody beside it, a black hood dropped at its foot",
-   "skills": [
-    "Melee",
-    "Intimidation",
-    "Survival"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Dungeon stair",
-   "look": "the walking ground is a stone landing; behind it a stair spiralling up into the chapter house, a holy banner on the wall and a torch in a bracket",
-   "curioTypes": [
-    "Barrier",
-    "Lurker",
-    "Spring"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Cell corridor",
-   "look": "the walking ground is damp flagstones; behind it a row of cells with barred iron doors, hands reaching through the bars",
-   "curioTypes": [
-    "Rescue",
-    "Barrier",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Stocks yard",
-   "look": "the walking ground is cobbles; behind it a small walled yard open to a slit of sky, rows of wooden stocks and a gibbet against the wall",
-   "curioTypes": [
-    "Rescue",
-    "Trap",
-    "Blessing"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Question room",
-   "look": "the walking ground is a stone floor; behind it a rack and chains along the wall, a brazier and a desk for the scribe",
-   "curioTypes": [
-    "Capture",
-    "Lurker",
-    "Foul air"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Evidence vault",
-   "look": "the walking ground is flagstones; behind it shelves of seized goods, chests and labelled boxes, iron cage-lockers along the wall",
-   "curioTypes": [
-    "Treasure room",
-    "Stash",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Book-burning pit",
-   "look": "the walking ground is ash-dusted stone; behind it a sunken stone pit full of burned books and ash, a pile of more books waiting",
-   "curioTypes": [
-    "Foul air",
-    "Harvest",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Pyre chamber",
-   "look": "the walking ground is soot-black stone; behind it a high chamber with a smoke shaft, the blackened stakes of old pyres along the back",
-   "curioTypes": [
-    "Harvest",
-    "Blessing",
-    "Foul air"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Jailers' room",
-   "look": "the walking ground is boards; behind it a table with dice and mugs, keys on hooks, a rack of truncheons and a cot",
-   "curioTypes": [
-    "Stash",
-    "Lurker",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Prison chapel",
-   "look": "the walking ground is a stone aisle; behind it a bare chapel with a holy banner over the altar, benches and a font",
-   "curioTypes": [
-    "Spring",
-    "Blessing",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Oubliette hall",
-   "look": "the walking ground is stone; behind it round iron grates set in the back of the floor over deep holes, chains from the ceiling",
-   "curioTypes": [
-    "Barrier",
-    "Treasure room",
-    "Trap"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Chapter house yard",
-   "look": "the walking ground is the cobbled yard of the chapter house; behind it a fortified stone hall with holy banners, pyres stacked in the yard and gibbets at the gate",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Hall of judgement",
-   "look": "the walking ground is a black-and-white tiled floor; behind it a high judges' bench at the right side under a great holy banner, pyres burning in iron cages at the left side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ]
+  "locationType": "Caves / Undercity",
+  "enemy": "Inquisitors",
+  "location": "The dungeons",
+  "curios": [
+    {
+      "name": "Basket of seized purses",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a big wicker basket heaped with leather purses and loose coin, an iron lid strapped down over it with a padlock",
+      "opened": "the same wicker basket with its iron lid thrown off, empty",
+      "skills": [
+        "Roguery",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Evidence locker",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Treasure room",
+      "form": "object",
+      "size": "large",
+      "look": "a tall iron cage-locker with shelves, a small sealed coffer on its top shelf behind the locked grille",
+      "opened": "the same iron cage-locker with its grille open and its top shelf bare",
+      "skills": [
+        "Roguery",
+        "Smithing",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Prisoner at the stocks",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit man in a torn shirt sitting on a stool beside a set of wooden stocks, his wrists locked in a pair of iron cuffs on his knees, hair hanging over his face",
+      "opened": "the same wooden stocks and stool with open iron cuffs on the stool, nobody there",
+      "skills": [
+        "Crafting",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Scribe of confessions",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a woman in a black habit sitting at a small writing desk scratching notes by a candle, her hood shadowing her face",
+      "opened": "the same woman sitting at the small desk with her wrists roped together in front of her, the candle out",
+      "skills": [
+        "Intimidation",
+        "Melee",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Pyre-glass heap",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of grey ash round a charred stake stump, lumps of glassy green pyre-glass glinting in the ashes",
+      "opened": "the same heap of grey ash round the stake stump, raked over, the glass gone",
+      "skills": [
+        "Alchemy",
+        "Magic",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Seized cloth bales",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a stack of confiscated cloth bales tied with cord, a broken loom leaning against them",
+      "opened": "the same broken loom leaning against nothing, a cut cord on the floor",
+      "skills": [
+        "Tailoring",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Forbidden book chest",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "an iron-bound chest of confiscated books, half the books charred, a jewelled tome lying on top under a chain",
+      "opened": "the same iron-bound chest with its chain cut and the jewelled tome gone, the charred books left",
+      "skills": [
+        "Lore",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Holy water barrel",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden barrel of blessed water on a stand, a ladle hanging on its rim and a sun carved on its side",
+      "opened": "the same barrel on its stand, empty, the ladle inside",
+      "skills": [
+        "Spirit",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Rusted oubliette grate",
+      "holds": [
+        "injure"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "large",
+      "look": "a round iron grate on a knee-high stone collar, its bars rusted thin and sagging, a deep black drop under it",
+      "opened": "the same stone collar with a heavy plank lid laid over the grate and weighted with stones",
+      "skills": [
+        "Smithing",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Holy banner stand",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "large",
+      "look": "a tall white holy banner on a pole set in an iron stand, candles burning round its base",
+      "opened": "the same banner on its stand with the candles burned down to stubs",
+      "skills": [
+        "Spirit",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Brazier of burning books",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "an iron brazier piled with smouldering books, thick choking grey smoke rising from it",
+      "opened": "the same iron brazier tipped over and stamped out, the smoke gone, a few saved books stacked beside it",
+      "skills": [
+        "Lore",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Cell-block gate",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a barred iron gate in a standing stone arch frame, a heavy lock and a chain wound through its bars",
+      "opened": "the same barred gate standing open in its stone arch, the chain hanging loose",
+      "skills": [
+        "Smithing",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Hooded jailer",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "person",
+      "size": "medium",
+      "look": "a hulking bare-chested man in a black hood standing in shadow beside a stone pillar, his thick arms folded over his hairy chest",
+      "opened": "the same stone pillar with nobody beside it, a black hood dropped at its foot",
+      "skills": [
+        "Melee",
+        "Intimidation",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Dungeon stair",
+      "look": "the walking ground is a stone landing; behind it a stair spiralling up into the chapter house, a holy banner on the wall and a torch in a bracket",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Cell corridor",
+      "look": "the walking ground is damp flagstones; behind it a row of cells with barred iron doors, hands reaching through the bars",
+      "curioTypes": [
+        "Rescue",
+        "Barrier",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Stocks yard",
+      "look": "the walking ground is cobbles; behind it a small walled yard open to a slit of sky, rows of wooden stocks and a gibbet against the wall",
+      "curioTypes": [
+        "Rescue",
+        "Trap",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Question room",
+      "look": "the walking ground is a stone floor; behind it a rack and chains along the wall, a brazier and a desk for the scribe",
+      "curioTypes": [
+        "Capture",
+        "Lurker",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Evidence vault",
+      "look": "the walking ground is flagstones; behind it shelves of seized goods, chests and labelled boxes, iron cage-lockers along the wall",
+      "curioTypes": [
+        "Treasure room",
+        "Stash",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Book-burning pit",
+      "look": "the walking ground is ash-dusted stone; behind it a sunken stone pit full of burned books and ash, a pile of more books waiting",
+      "curioTypes": [
+        "Foul air",
+        "Harvest",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Pyre chamber",
+      "look": "the walking ground is soot-black stone; behind it a high chamber with a smoke shaft, the blackened stakes of old pyres along the back",
+      "curioTypes": [
+        "Harvest",
+        "Blessing",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Jailers' room",
+      "look": "the walking ground is boards; behind it a table with dice and mugs, keys on hooks, a rack of truncheons and a cot",
+      "curioTypes": [
+        "Stash",
+        "Lurker",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Prison chapel",
+      "look": "the walking ground is a stone aisle; behind it a bare chapel with a holy banner over the altar, benches and a font",
+      "curioTypes": [
+        "Spring",
+        "Blessing",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Oubliette hall",
+      "look": "the walking ground is stone; behind it round iron grates set in the back of the floor over deep holes, chains from the ceiling",
+      "curioTypes": [
+        "Barrier",
+        "Treasure room",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Chapter house yard",
+      "look": "the walking ground is the cobbled yard of the chapter house; behind it a fortified stone hall with holy banners, pyres stacked in the yard and gibbets at the gate",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hall of judgement",
+      "look": "the walking ground is a black-and-white tiled floor; behind it a high judges' bench at the right side under a great holy banner, pyres burning in iron cages at the left side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
 }

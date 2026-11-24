@@ -1,379 +1,392 @@
 {
- "locationType": "Settlement",
- "enemy": "Ensorcelled thralls",
- "location": "The smiling town",
- "curios": [
-  {
-   "name": "Teller's cage",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "large",
-   "look": "a bank teller's wooden counter with a cage of brass bars on top, stacked columns of coins behind the grille, a little locked brass gate in its front",
-   "opened": "the same teller's counter with its brass gate swung open, the coin columns gone",
-   "skills": [
-    "Roguery",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Box left on a fruit stall",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a market fruit stall with a striped awning, its fruit gone soft, a small sealed coffer left among the crates on its counter",
-   "opened": "the same fruit stall with its crates pushed aside, the coffer gone",
-   "skills": [
-    "Roguery",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Man in the barber's chair",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad hairy-chested muscular man slumped in a red leather barber's chair, threads of dark light pinning his wrists to the armrests, a towel round his neck, his eyes half shut",
-   "opened": "the same barber's chair with the dark threads cut and fading, the towel left on its seat, nobody there",
-   "skills": [
-    "Magic",
-    "Spirit",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Guard who woke up",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit curvy woman in a guard's tabard over a leather corset sitting on a sentry stool, an empty helmet at her feet, her head in her hands and her face hidden by her hair",
-   "opened": "the same sentry stool with the empty helmet on it, nobody there",
-   "skills": [
-    "Leadership",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Tailor stitching dark thread",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a lean muscular man in a waistcoat with bare arms sitting at a sewing table, stitching a thread of dark light into a smart coat",
-   "opened": "the same man sitting at the sewing table with his hands tied behind him, the coat and needle lying on the table",
-   "skills": [
-    "Roguery",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Giant puppet control bar",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a huge wooden puppet control cross on a stand, as tall as a person, threads of dark light hanging from it into nothing",
-   "opened": "the same wooden control cross on its stand, its threads cut, a few dark strands lying on the ground",
-   "skills": [
-    "Magic",
-    "Crafting",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Rack of identical loaves",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a tall wheeled bakery rack of trays, every tray holding rows of exactly the same round loaf",
-   "opened": "the same bakery rack with its trays empty, crumbs on the bottom tray",
-   "skills": [
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Shelf of smiling dolls",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "large",
-   "look": "a tall toy-shop shelf of wooden dolls all with the same painted smile, a small silver key-wound charm sitting among them",
-   "opened": "the same shelf of smiling dolls, a gap where the silver charm sat",
-   "skills": [
-    "Artistry",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Doctor fighting the spell",
-   "holds": [
-    "healing"
-   ],
-   "type": "Healer",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a doctor's waistcoat over a loose blouse sitting on a bench with an open leather bag, pinching the bridge of her nose, her eyes shut",
-   "opened": "the same bench with the open leather bag left on it, nobody there",
-   "skills": [
-    "Doctor",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Overwound long-case clock",
-   "holds": [
-    "injure"
-   ],
-   "type": "Trap",
-   "form": "object",
-   "size": "large",
-   "look": "a tall long-case clock with its door open, its overwound mainspring bulging out, brass gears straining and cracked",
-   "opened": "the same long-case clock with its door shut, its pendulum still",
-   "skills": [
-    "Crafting",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Town band drum",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "War cry",
-   "form": "object",
-   "size": "medium",
-   "look": "a big bass drum on a wooden stand, its padded beaters on top, a brass cymbal on a pole beside it",
-   "opened": "the same bass drum on its stand, its skin slack, the beaters gone",
-   "skills": [
-    "Leadership",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Barrel organ playing the tune",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "medium",
-   "look": "a wheeled barrel organ with a crank and painted panels, threads of dark light curling out of its pipes",
-   "opened": "the same barrel organ with its crank snapped off, the pipes silent and dark",
-   "skills": [
-    "Magic",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Linked smiling townsfolk",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "person",
-   "size": "large",
-   "look": "three townsfolk, a stout man and two women in aprons, standing shoulder to shoulder with linked arms and fixed smiles, threads of dark light rising from their heads",
-   "opened": "the same three townsfolk asleep sitting on the ground back to back, the threads gone",
-   "skills": [
-    "Magic",
-    "Spirit",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Conductor on a podium",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "person",
-   "size": "medium",
-   "look": "a tall thin figure in a black tailcoat standing still on a little wooden podium with its back half turned, a conductor's baton raised, threads of dark light trailing from its fingers",
-   "opened": "the same little podium with the baton and the tailcoat dropped on it, nobody there",
-   "skills": [
-    "Spirit",
-    "Ranged",
-    "Magic"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Waving street",
-   "look": "the walking ground is a clean cobbled street; behind it bright painted houses with townsfolk at every window all waving the same way, threads of dark light from the windows to the rooftops",
-   "curioTypes": [
-    "Lucky find",
-    "Barrier",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bandstand square",
-   "look": "the walking ground is the flagstones of the square; behind it a round bandstand with music stands and no band, a stone fountain, bunting strung across",
-   "curioTypes": [
-    "Barrier",
-    "War cry",
-    "Lurker",
-    "Healer"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Barber shop",
-   "look": "the walking ground is the black and white tiled floor of a barber shop; behind it big mirrors, a row of barber's chairs, a striped pole by the window",
-   "curioTypes": [
-    "Rescue",
-    "Healer",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bank hall",
-   "look": "the walking ground is the marble floor of the bank hall; behind it a long counter of brass-barred windows, a great vault door at one side, a stranger's sigil over the clock",
-   "curioTypes": [
-    "Stash",
-    "Capture",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bakery",
-   "look": "the walking ground is the flour-dusted floor of a bakery; behind it brick ovens, long tables of dough cut into identical rounds, aprons hung on pegs",
-   "curioTypes": [
-    "Storage",
-    "Trap",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Tailor's workroom",
-   "look": "the walking ground is the boards of a tailor's workroom; behind it bolts of cloth on shelves, dress forms in matching coats, threads of dark light strung across the ceiling",
-   "curioTypes": [
-    "Capture",
-    "Harvest",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Toy shop",
-   "look": "the walking ground is the boards of a toy shop; behind it shelves of dolls and puppets all smiling the same smile, a rocking horse, a counter with a till",
-   "curioTypes": [
-    "Cabinet",
-    "Curse",
-    "Trap"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Deserted guard post",
-   "look": "the walking ground is the cobbled yard of the town gate; behind it an empty guardhouse, sentry boxes with nobody in them, suits of empty armour standing in a row",
-   "curioTypes": [
-    "Hire",
-    "War cry",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Clinic",
-   "look": "the walking ground is the scrubbed floor of the town clinic; behind it white beds with patients lying smiling at the ceiling, a medicine cabinet, a tall window",
-   "curioTypes": [
-    "Healer",
-    "Rescue",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Music hall",
-   "look": "the walking ground is the boards before the stage; behind it rows of velvet seats at the sides, a stage with its curtain open, an orchestra pit of abandoned instruments",
-   "curioTypes": [
-    "Curse",
-    "Lurker",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Park walk",
-   "look": "the walking ground is a gravel path through the town park; behind it trimmed hedges, benches with smiling townsfolk sitting still, a stone statue of a stranger in a cloak",
-   "curioTypes": [],
-   "hosts": [
-    "fight"
-   ]
-  },
-  {
-   "name": "Puppet theatre",
-   "look": "the walking ground is the boards before a great puppet theatre; behind it a stage as tall as a house at one side, life-size puppets hung from threads of dark light, empty seats at the other side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Puppet-master's hall",
-   "look": "the walking ground is the polished floor of a grand hall; behind it a gallery high above at one side where threads of dark light gather, banners with a stranger's sigil, smiling servants frozen at the walls",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ]
+  "locationType": "Settlement",
+  "enemy": "Ensorcelled thralls",
+  "location": "The smiling town",
+  "curios": [
+    {
+      "name": "Teller's cage",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "large",
+      "look": "a bank teller's wooden counter with a cage of brass bars on top, stacked columns of coins behind the grille, a little locked brass gate in its front",
+      "opened": "the same teller's counter with its brass gate swung open, the coin columns gone",
+      "skills": [
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Box left on a fruit stall",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a market fruit stall with a striped awning, its fruit gone soft, a small sealed coffer left among the crates on its counter",
+      "opened": "the same fruit stall with its crates pushed aside, the coffer gone",
+      "skills": [
+        "Roguery",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Man in the barber's chair",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad hairy-chested muscular man slumped in a red leather barber's chair, threads of dark light pinning his wrists to the armrests, a towel round his neck, his eyes half shut",
+      "opened": "the same barber's chair with the dark threads cut and fading, the towel left on its seat, nobody there",
+      "skills": [
+        "Magic",
+        "Spirit",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Guard who woke up",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit curvy woman in a guard's tabard over a leather corset sitting on a sentry stool, an empty helmet at her feet, her head in her hands and her face hidden by her hair",
+      "opened": "the same sentry stool with the empty helmet on it, nobody there",
+      "skills": [
+        "Leadership",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Tailor stitching dark thread",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a lean muscular man in a waistcoat with bare arms sitting at a sewing table, stitching a thread of dark light into a smart coat",
+      "opened": "the same man sitting at the sewing table with his hands tied behind him, the coat and needle lying on the table",
+      "skills": [
+        "Roguery",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Giant puppet control bar",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a huge wooden puppet control cross on a stand, as tall as a person, threads of dark light hanging from it into nothing",
+      "opened": "the same wooden control cross on its stand, its threads cut, a few dark strands lying on the ground",
+      "skills": [
+        "Magic",
+        "Crafting",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Rack of identical loaves",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a tall wheeled bakery rack of trays, every tray holding rows of exactly the same round loaf",
+      "opened": "the same bakery rack with its trays empty, crumbs on the bottom tray",
+      "skills": [
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Shelf of smiling dolls",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "large",
+      "look": "a tall toy-shop shelf of wooden dolls all with the same painted smile, a small silver key-wound charm sitting among them",
+      "opened": "the same shelf of smiling dolls, a gap where the silver charm sat",
+      "skills": [
+        "Artistry",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Doctor fighting the spell",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a doctor's waistcoat over a loose blouse sitting on a bench with an open leather bag, pinching the bridge of her nose, her eyes shut",
+      "opened": "the same bench with the open leather bag left on it, nobody there",
+      "skills": [
+        "Doctor",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Overwound long-case clock",
+      "holds": [
+        "injure"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "large",
+      "look": "a tall long-case clock with its door open, its overwound mainspring bulging out, brass gears straining and cracked",
+      "opened": "the same long-case clock with its door shut, its pendulum still",
+      "skills": [
+        "Crafting",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Town band drum",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "medium",
+      "look": "a big bass drum on a wooden stand, its padded beaters on top, a brass cymbal on a pole beside it",
+      "opened": "the same bass drum on its stand, its skin slack, the beaters gone",
+      "skills": [
+        "Leadership",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Barrel organ playing the tune",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a wheeled barrel organ with a crank and painted panels, threads of dark light curling out of its pipes",
+      "opened": "the same barrel organ with its crank snapped off, the pipes silent and dark",
+      "skills": [
+        "Magic",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Linked smiling townsfolk",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "person",
+      "size": "large",
+      "look": "three townsfolk, a stout man and two women in aprons, standing shoulder to shoulder with linked arms and fixed smiles, threads of dark light rising from their heads",
+      "opened": "the same three townsfolk asleep sitting on the ground back to back, the threads gone",
+      "skills": [
+        "Magic",
+        "Spirit",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Conductor on a podium",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "person",
+      "size": "medium",
+      "look": "a tall thin figure in a black tailcoat standing still on a little wooden podium with its back half turned, a conductor's baton raised, threads of dark light trailing from its fingers",
+      "opened": "the same little podium with the baton and the tailcoat dropped on it, nobody there",
+      "skills": [
+        "Spirit",
+        "Ranged",
+        "Magic"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Waving street",
+      "look": "the walking ground is a clean cobbled street; behind it bright painted houses with townsfolk at every window all waving the same way, threads of dark light from the windows to the rooftops",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bandstand square",
+      "look": "the walking ground is the flagstones of the square; behind it a round bandstand with music stands and no band, a stone fountain, bunting strung across",
+      "curioTypes": [
+        "Barrier",
+        "War cry",
+        "Lurker",
+        "Healer"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Barber shop",
+      "look": "the walking ground is the black and white tiled floor of a barber shop; behind it big mirrors, a row of barber's chairs, a striped pole by the window",
+      "curioTypes": [
+        "Rescue",
+        "Healer",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Bank hall",
+      "look": "the walking ground is the marble floor of the bank hall; behind it a long counter of brass-barred windows, a great vault door at one side, a stranger's sigil over the clock",
+      "curioTypes": [
+        "Stash",
+        "Capture",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Bakery",
+      "look": "the walking ground is the flour-dusted floor of a bakery; behind it brick ovens, long tables of dough cut into identical rounds, aprons hung on pegs",
+      "curioTypes": [
+        "Storage",
+        "Trap",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Tailor's workroom",
+      "look": "the walking ground is the boards of a tailor's workroom; behind it bolts of cloth on shelves, dress forms in matching coats, threads of dark light strung across the ceiling",
+      "curioTypes": [
+        "Capture",
+        "Harvest",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Toy shop",
+      "look": "the walking ground is the boards of a toy shop; behind it shelves of dolls and puppets all smiling the same smile, a rocking horse, a counter with a till",
+      "curioTypes": [
+        "Cabinet",
+        "Curse",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Deserted guard post",
+      "look": "the walking ground is the cobbled yard of the town gate; behind it an empty guardhouse, sentry boxes with nobody in them, suits of empty armour standing in a row",
+      "curioTypes": [
+        "Hire",
+        "War cry",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Clinic",
+      "look": "the walking ground is the scrubbed floor of the town clinic; behind it white beds with patients lying smiling at the ceiling, a medicine cabinet, a tall window",
+      "curioTypes": [
+        "Healer",
+        "Rescue",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Music hall",
+      "look": "the walking ground is the boards before the stage; behind it rows of velvet seats at the sides, a stage with its curtain open, an orchestra pit of abandoned instruments",
+      "curioTypes": [
+        "Curse",
+        "Lurker",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Park walk",
+      "look": "the walking ground is a gravel path through the town park; behind it trimmed hedges, benches with smiling townsfolk sitting still, a stone statue of a stranger in a cloak",
+      "curioTypes": [],
+      "hosts": [
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Puppet theatre",
+      "look": "the walking ground is the boards before a great puppet theatre; behind it a stage as tall as a house at one side, life-size puppets hung from threads of dark light, empty seats at the other side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Puppet-master's hall",
+      "look": "the walking ground is the polished floor of a grand hall; behind it a gallery high above at one side where threads of dark light gather, banners with a stranger's sigil, smiling servants frozen at the walls",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
 }

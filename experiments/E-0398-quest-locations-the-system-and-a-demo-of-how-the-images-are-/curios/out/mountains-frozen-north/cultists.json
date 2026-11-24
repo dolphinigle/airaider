@@ -1,379 +1,391 @@
 {
- "locationType": "Mountains / Frozen North",
- "enemy": "Cultists",
- "location": "The summit cairn",
- "curios": [
-  {
-   "name": "Offering cauldron of coins",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a big bronze cauldron frozen into a lump of snow, half full of gold and copper coins, burned-out candle stubs round its rim",
-   "opened": "the same bronze cauldron chipped free of the snow and tipped over, empty",
-   "skills": [
-    "Roguery",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Box under the altar fur",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Treasure room",
-   "form": "object",
-   "size": "medium",
-   "look": "a low stone altar with a white fur thrown over it, the corner of a small sealed box showing under the fur, candle stubs on its top",
-   "opened": "the same low stone altar with its white fur pulled back, the hollow under it empty",
-   "skills": [
-    "Lore",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Offering left to freeze",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad muscular man stripped to the waist kneeling in the snow, his wrists roped to an iron ring on a cairn stone, head down, frost on his broad back",
-   "opened": "the same cairn stone with cut ropes hanging from its iron ring, a dropped fur cloak in the snow, nobody there",
-   "skills": [
-    "Doctor",
-    "Melee",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Shivering initiate",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a thin white robe slipping off one shoulder, sitting on a stone hugging herself, her hood up over her face",
-   "opened": "the same stone with the thin white robe left folded on it, nobody there",
-   "skills": [
-    "Negotiation",
-    "Tailoring",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Fire-keeper asleep by the brazier",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a burly hairy-chested man in an open hooded robe asleep sitting on a stone by an iron brazier, head tipped back, eyes closed, mouth open in a snore",
-   "opened": "the same burly man now awake, sitting on the stone tied hand and foot with rope, a gag in his mouth, glaring, the brazier gone cold",
-   "skills": [
-    "Intimidation",
-    "Athletics",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Sky-stone on the cairn",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a lumpy black meteor stone set on top of a small pile of cairn rocks, frost on it, glints of metal in its pitted skin",
-   "opened": "the same small pile of cairn rocks with the black stone gone, a scorched hollow on its top",
-   "skills": [
-    "Mining",
-    "Lore",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Cult stores under a hide",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "medium",
-   "look": "sacks of barley, wheels of cheese and blocks of candle wax stacked under a stiff frozen hide",
-   "opened": "the same stiff hide thrown aside with only a single torn barley sack under it",
-   "skills": [
-    "Cooking",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Gifts at a snow effigy",
-   "holds": [
-    "item"
-   ],
-   "type": "Shrine",
-   "form": "object",
-   "size": "large",
-   "look": "a tall robed effigy of stacked snow and stone with a carved horned wooden mask, small offerings at its feet, a silver chalice among them",
-   "opened": "the same snow effigy with its offerings gone and the silver chalice taken, the horned mask knocked askew",
-   "skills": [
-    "Spirit",
-    "Lore",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Wind shelter ring",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "large",
-   "look": "a half-ring of stacked stones as a windbreak, a fur pallet and a tin kettle over a small fire inside it",
-   "opened": "the same stone windbreak with the fire out, the fur pallet rolled up and the kettle empty",
-   "skills": [
-    "Survival",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Snow-capped cairn",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "large",
-   "look": "a tall wobbling cairn of rocks capped with a heavy lump of snow and ice, a long crack through the lump",
-   "opened": "the same cairn knocked down to a low heap of rocks, the snow cap broken in the snow beside it",
-   "skills": [
-    "Ranged",
-    "Mining",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Paint bowl and handprints",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Blessing",
-   "form": "object",
-   "size": "medium",
-   "look": "a stone bowl of red war paint with a stiff brush in it, on a flat rock covered with red painted handprints",
-   "opened": "the same flat rock with the stone bowl wiped empty and the brush laid across it",
-   "skills": [
-    "Artistry",
-    "Spirit",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Black candle slab",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "medium",
-   "look": "a round flat stone slab with a ring of black candles burning on it, a small robed straw doll in the middle",
-   "opened": "the same round slab with the black candles knocked over and cold, the straw doll burned to ash",
-   "skills": [
-    "Magic",
-    "Lore",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Rolling stone door",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a huge round stone disc standing upright in a slot of a stone frame, carved with spirals, closing the way",
-   "opened": "the same round stone disc rolled aside in its slot, the stone frame open",
-   "skills": [
-    "Athletics",
-    "Lore",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Acolyte face down in the drift",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "person",
-   "size": "medium",
-   "look": "a hooded figure in a white robe lying half buried face down in a snowdrift, one pale hand open on the snow, a long braid of hair showing",
-   "opened": "the same snowdrift with a hollow where the figure lay, the white robe left crumpled in it",
-   "skills": [
-    "Ranged",
-    "Melee",
-    "Spirit"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Pilgrim switchbacks",
-   "look": "the walking ground is a trodden zigzag path in the snow; behind it the steep snowfield climbing to the summit, small candle rings and offering stones along the path",
-   "curioTypes": [
-    "Rockfall",
-    "Lurker",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Cairn field",
-   "look": "the walking ground is wind-packed snow among stones; behind it dozens of stone cairns of every size, offerings and candle stubs on their tops, the summit beyond",
-   "curioTypes": [
-    "Rockfall",
-    "Harvest",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Offering terrace",
-   "look": "the walking ground is a flat terrace of laid stone; behind it low altars heaped with offerings, coins and bones, a robed effigy at each end",
-   "curioTypes": [
-    "Shrine",
-    "Stash",
-    "Treasure room",
-    "Blessing"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Candle ring plateau",
-   "look": "the walking ground is packed snow on a flat summit shelf; behind it a great ritual circle of candles sunk into the snow, robed effigies standing round it",
-   "curioTypes": [
-    "Curse",
-    "Blessing",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Effigy row",
-   "look": "the walking ground is a trodden path in the snow; behind it a long row of robed effigies of stacked snow and stone, masks on their heads, facing the summit",
-   "curioTypes": [
-    "Shrine",
-    "Lurker",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Cornice ridge",
-   "look": "the walking ground is a snowy ridge path; behind it the ridge's overhanging snow lip and a sheer drop to clouds, a line of candle cairns along the crest",
-   "curioTypes": [
-    "Rockfall",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Wind shelter rocks",
-   "look": "the walking ground is gravel in the lee of rocks; behind it big rocks sheltering a camp of the faithful, hide tents, a cooking fire and stacked stores",
-   "curioTypes": [
-    "Rest spot",
-    "Hire",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Hidden cleft",
-   "look": "the walking ground is a narrow snow path in a cleft; behind it two walls of dark rock close together, carved spirals and candles in niches, a stone door at the back",
-   "curioTypes": [
-    "Barrier",
-    "Curse",
-    "Rescue",
-    "Rest spot"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Snowed altar",
-   "look": "the walking ground is a hard snow crust; behind it a long stone altar under a drift, candle stubs and frozen offerings on it, flags on poles",
-   "curioTypes": [
-    "Treasure room",
-    "Capture",
-    "Blessing"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Prayer camp",
-   "look": "the walking ground is trampled snow among tents; behind it white robed figures' tents round a smoking fire, frozen offerings piled on a stone table",
-   "curioTypes": [
-    "Rest spot",
-    "Storage",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Temple hall",
-   "look": "the walking ground is the stone floor of a cave temple; behind it a vast cavern carved with spirals, a stepped altar at the right side lit by hundreds of candles, robed effigies along the walls",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Summit altar",
-   "look": "the walking ground is the windswept summit rock; behind it the great summit cairn hung with offerings, a stone altar at its foot, the sky and lesser peaks all round",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Mountains / Frozen North",
+  "enemy": "Cultists",
+  "location": "The summit cairn",
+  "curios": [
+    {
+      "name": "Offering cauldron of coins",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a big bronze cauldron frozen into a lump of snow, half full of gold and copper coins, burned-out candle stubs round its rim",
+      "opened": "the same bronze cauldron chipped free of the snow and tipped over, empty",
+      "skills": [
+        "Roguery",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Box under the altar fur",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Treasure room",
+      "form": "object",
+      "size": "medium",
+      "look": "a low stone altar with a white fur thrown over it, the corner of a small sealed box showing under the fur, candle stubs on its top",
+      "opened": "the same low stone altar with its white fur pulled back, the hollow under it empty",
+      "skills": [
+        "Lore",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Offering left to freeze",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad muscular man stripped to the waist kneeling in the snow, his wrists roped to an iron ring on a cairn stone, head down, frost on his broad back",
+      "opened": "the same cairn stone with cut ropes hanging from its iron ring, a dropped fur cloak in the snow, nobody there",
+      "skills": [
+        "Doctor",
+        "Melee",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Shivering initiate",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a thin white robe slipping off one shoulder, sitting on a stone hugging herself, her hood up over her face",
+      "opened": "the same stone with the thin white robe left folded on it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Tailoring",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Fire-keeper asleep by the brazier",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a burly hairy-chested man in an open hooded robe asleep sitting on a stone by an iron brazier, head tipped back, eyes closed, mouth open in a snore",
+      "opened": "the same burly man now awake, sitting on the stone tied hand and foot with rope, a gag in his mouth, glaring, the brazier gone cold",
+      "skills": [
+        "Intimidation",
+        "Athletics",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Sky-stone on the cairn",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a lumpy black meteor stone set on top of a small pile of cairn rocks, frost on it, glints of metal in its pitted skin",
+      "opened": "the same small pile of cairn rocks with the black stone gone, a scorched hollow on its top",
+      "skills": [
+        "Mining",
+        "Lore",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Cult stores under a hide",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "sacks of barley, wheels of cheese and blocks of candle wax stacked under a stiff frozen hide",
+      "opened": "the same stiff hide thrown aside with only a single torn barley sack under it",
+      "skills": [
+        "Cooking",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Gifts at a snow effigy",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "large",
+      "look": "a tall robed effigy of stacked snow and stone with a carved horned wooden mask, small offerings at its feet, a silver chalice among them",
+      "opened": "the same snow effigy with its offerings gone and the silver chalice taken, the horned mask knocked askew",
+      "skills": [
+        "Spirit",
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Wind shelter ring",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a half-ring of stacked stones as a windbreak, a fur pallet and a tin kettle over a small fire inside it",
+      "opened": "the same stone windbreak with the fire out, the fur pallet rolled up and the kettle empty",
+      "skills": [
+        "Survival",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Snow-capped cairn",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a tall wobbling cairn of rocks capped with a heavy lump of snow and ice, a long crack through the lump",
+      "opened": "the same cairn knocked down to a low heap of rocks, the snow cap broken in the snow beside it",
+      "skills": [
+        "Ranged",
+        "Mining",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Paint bowl and handprints",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "medium",
+      "look": "a stone bowl of red war paint with a stiff brush in it, on a flat rock covered with red painted handprints",
+      "opened": "the same flat rock with the stone bowl wiped empty and the brush laid across it",
+      "skills": [
+        "Artistry",
+        "Spirit",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Black candle slab",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a round flat stone slab with a ring of black candles burning on it, a small robed straw doll in the middle",
+      "opened": "the same round slab with the black candles knocked over and cold, the straw doll burned to ash",
+      "skills": [
+        "Magic",
+        "Lore",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Rolling stone door",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a huge round stone disc standing upright in a slot of a stone frame, carved with spirals, closing the way",
+      "opened": "the same round stone disc rolled aside in its slot, the stone frame open",
+      "skills": [
+        "Athletics",
+        "Lore",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Acolyte face down in the drift",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "person",
+      "size": "medium",
+      "look": "a hooded figure in a white robe lying half buried face down in a snowdrift, one pale hand open on the snow, a long braid of hair showing",
+      "opened": "the same snowdrift with a hollow where the figure lay, the white robe left crumpled in it",
+      "skills": [
+        "Ranged",
+        "Melee",
+        "Spirit"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Pilgrim switchbacks",
+      "look": "the walking ground is a trodden zigzag path in the snow; behind it the steep snowfield climbing to the summit, small candle rings and offering stones along the path",
+      "curioTypes": [
+        "Rockfall",
+        "Lurker",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Cairn field",
+      "look": "the walking ground is wind-packed snow among stones; behind it dozens of stone cairns of every size, offerings and candle stubs on their tops, the summit beyond",
+      "curioTypes": [
+        "Rockfall",
+        "Harvest",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Offering terrace",
+      "look": "the walking ground is a flat terrace of laid stone; behind it low altars heaped with offerings, coins and bones, a robed effigy at each end",
+      "curioTypes": [
+        "Shrine",
+        "Stash",
+        "Treasure room",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Candle ring plateau",
+      "look": "the walking ground is packed snow on a flat summit shelf; behind it a great ritual circle of candles sunk into the snow, robed effigies standing round it",
+      "curioTypes": [
+        "Curse",
+        "Blessing",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Effigy row",
+      "look": "the walking ground is a trodden path in the snow; behind it a long row of robed effigies of stacked snow and stone, masks on their heads, facing the summit",
+      "curioTypes": [
+        "Shrine",
+        "Lurker",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Cornice ridge",
+      "look": "the walking ground is a snowy ridge path; behind it the ridge's overhanging snow lip and a sheer drop to clouds, a line of candle cairns along the crest",
+      "curioTypes": [
+        "Rockfall",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Wind shelter rocks",
+      "look": "the walking ground is gravel in the lee of rocks; behind it big rocks sheltering a camp of the faithful, hide tents, a cooking fire and stacked stores",
+      "curioTypes": [
+        "Rest spot",
+        "Hire",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hidden cleft",
+      "look": "the walking ground is a narrow snow path in a cleft; behind it two walls of dark rock close together, carved spirals and candles in niches, a stone door at the back",
+      "curioTypes": [
+        "Barrier",
+        "Curse",
+        "Rescue",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Snowed altar",
+      "look": "the walking ground is a hard snow crust; behind it a long stone altar under a drift, candle stubs and frozen offerings on it, flags on poles",
+      "curioTypes": [
+        "Treasure room",
+        "Capture",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Prayer camp",
+      "look": "the walking ground is trampled snow among tents; behind it white robed figures' tents round a smoking fire, frozen offerings piled on a stone table",
+      "curioTypes": [
+        "Rest spot",
+        "Storage",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Temple hall",
+      "look": "the walking ground is the stone floor of a cave temple; behind it a vast cavern carved with spirals, a stepped altar at the right side lit by hundreds of candles, robed effigies along the walls",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Summit altar",
+      "look": "the walking ground is the windswept summit rock; behind it the great summit cairn hung with offerings, a stone altar at its foot, the sky and lesser peaks all round",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

@@ -1,371 +1,383 @@
 {
- "locationType": "Caves / Undercity",
- "enemy": "Ensorcelled thralls",
- "location": "The thrall mines",
- "curios": [
-  {
-   "name": "Deserted pay table",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a trestle table at a deserted post, a pay ledger, a set of brass scales and a heavy locked cash box on top, a lamp burned out beside them",
-   "opened": "the same trestle table with the cash box open and empty, the ledger and scales still on it",
-   "skills": [
-    "Roguery",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Empty armour with a coffer",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a full suit of plate armour standing empty, its gauntlets holding a small sealed coffer against its breastplate",
-   "opened": "the same empty suit of plate armour standing with its gauntlets open, holding nothing",
-   "skills": [
-    "Smithing",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Miner on dark threads",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit woman in a torn miner's vest with a bare midriff kneeling with her hands in the dirt, threads of dark light trailing from her wrists and neck down into the ground, her head hung and face hidden",
-   "opened": "the same patch of dug dirt with the dark threads cut and fading, nobody there",
-   "skills": [
-    "Magic",
-    "Spirit",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Miner who woke up",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad bare-chested man sitting on an upturned wicker basket, rubbing his temples with his face in his hands, a miner's lamp at his feet",
-   "opened": "the same upturned basket with the miner's lamp left beside it, nobody there",
-   "skills": [
-    "Negotiation",
-    "Leadership",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Sigil painter",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a dark wrap top, sitting cross-legged and painting a glowing sigil on a flat stone with a brush, her hood drawn over her face",
-   "opened": "the same woman sitting by the flat stone with her wrists bound behind her and her ankles roped, a cloth gag in her mouth, the brush dropped",
-   "skills": [
-    "Roguery",
-    "Magic",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "What they dug up",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a waist-high lump of black glassy stone wrapped in threads of dark light, abandoned picks stuck in the rubble round it",
-   "opened": "the same black glassy stone cut down to half its size, the dark threads gone, the picks pulled out",
-   "skills": [
-    "Mining",
-    "Magic",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Miners' larder barrels",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "three barrels of salt pork and hard bread standing together, a sack of onions leaning on them",
-   "opened": "the same three barrels with their lids off, empty, the onion sack gone",
-   "skills": [
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Surveyor's chest",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "small",
-   "look": "a sturdy wooden chest with brass corners, rolled maps tied on its lid and an ornate brass lantern on top",
-   "opened": "the same brass-cornered chest with its lid open and empty, the maps untied",
-   "skills": [
-    "Lore",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Wash trough",
-   "holds": [
-    "healing"
-   ],
-   "type": "Spring",
-   "form": "object",
-   "size": "large",
-   "look": "a long stone trough brimming with clean cold water, washcloths hung on its edge",
-   "opened": "the same long stone trough with its water low and grey, the washcloths gone",
-   "skills": [
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Bulging spoil crib",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "large",
-   "look": "a tall heap of rubble and broken rock in a wooden crib of planks, its slats bulging and splitting",
-   "opened": "the same wooden crib with its rubble shovelled out into a low heap beside it, the slats loose",
-   "skills": [
-    "Mining",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Rack of empty armour",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "large",
-   "look": "a row of three armour stands with helmets and breastplates on them, nobody inside, a sword belt hanging from one",
-   "opened": "the same three armour stands stripped bare",
-   "skills": [
-    "Smithing",
-    "Tailoring",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Thread-wound post",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "large",
-   "look": "a wooden post wound round and round with threads of dark light, knotted tight, a sigil carved at its top",
-   "opened": "the same wooden post with the dark threads cut and hanging limp, the sigil scratched out",
-   "skills": [
-    "Magic",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Sigil-locked shaft grate",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a heavy iron grate in a standing timber frame over a shaft head, locked with a big iron lock with a glowing sigil on it",
-   "opened": "the same iron grate swung open in its timber frame, the lock dark and hanging",
-   "skills": [
-    "Smithing",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Thrall with his back turned",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "person",
-   "size": "medium",
-   "look": "a hulking bare-chested man standing with his back turned, his head lowered and his arms hanging, threads of dark light trailing from his back up into the dark",
-   "opened": "the same spot with the dark threads cut and fading on the ground, nobody there",
-   "skills": [
-    "Melee",
-    "Leadership",
-    "Spirit"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Deserted gate post",
-   "look": "the walking ground is a muddy track; behind it a guard post with an empty sentry box, a lowered barrier pole and a suit of armour standing by the door",
-   "curioTypes": [
-    "Stash",
-    "Lucky find",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Main shaft head",
-   "look": "the walking ground is plank decking round the shaft; behind it the timber headframe and winch, cables running down into the dark",
-   "curioTypes": [
-    "Barrier",
-    "Lurker",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Working face",
-   "look": "the walking ground is broken rock; behind it a rock face where pale miners dig in silence, threads of dark light running from their backs into the dark",
-   "curioTypes": [
-    "Rescue",
-    "Harvest",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Spoil gallery",
-   "look": "the walking ground is a cleared rock floor; behind it heaps of spoil in timber cribs, baskets and abandoned wheelbarrows",
-   "curioTypes": [
-    "Rockfall",
-    "Storage",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Miners' barracks",
-   "look": "the walking ground is plank flooring; behind it rows of bunks, a cold stove and coats still hung on pegs",
-   "curioTypes": [
-    "Hire",
-    "Spring",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Armoury cave",
-   "look": "the walking ground is stone; behind it a cave hung with empty armour on racks, helmets on pegs, a stranger's sigil painted on the back wall",
-   "curioTypes": [
-    "Arms cache",
-    "Lucky find",
-    "Curse"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Sigil gallery",
-   "look": "the walking ground is smooth rock; behind it walls painted with a repeating stranger's sigil, threads of dark light strung between them",
-   "curioTypes": [
-    "Curse",
-    "Capture",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Surveyor's office",
-   "look": "the walking ground is boards; behind it a small hewn room with a map table, shelves of rolled maps and a lamp on a chain",
-   "curioTypes": [
-    "Cabinet",
-    "Stash",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Wash house",
-   "look": "the walking ground is wet flagstones; behind it stone troughs and buckets, coats and boots hung on pegs along the wall",
-   "curioTypes": [
-    "Spring",
-    "Arms cache",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "The deep dig",
-   "look": "the walking ground is a ledge round a fresh pit; behind it a great pit dug down into black glassy stone, ladders and ropes hanging into it",
-   "curioTypes": [
-    "Harvest",
-    "Rockfall",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Puppet-master's hall",
-   "look": "the walking ground is the polished stone floor of a carved hall; behind it a high-backed chair on a dais at the right side, threads of dark light running from it out into every tunnel",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Hall of the waiting",
-   "look": "the walking ground is a broad cavern floor; behind it rows of motionless miners standing in silence, their heads bowed, threads rising from them into the dark",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ]
+  "locationType": "Caves / Undercity",
+  "enemy": "Ensorcelled thralls",
+  "location": "The thrall mines",
+  "curios": [
+    {
+      "name": "Deserted pay table",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a trestle table at a deserted post, a pay ledger, a set of brass scales and a heavy locked cash box on top, a lamp burned out beside them",
+      "opened": "the same trestle table with the cash box open and empty, the ledger and scales still on it",
+      "skills": [
+        "Roguery",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Empty armour with a coffer",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a full suit of plate armour standing empty, its gauntlets holding a small sealed coffer against its breastplate",
+      "opened": "the same empty suit of plate armour standing with its gauntlets open, holding nothing",
+      "skills": [
+        "Smithing",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Miner on dark threads",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a torn miner's vest with a bare midriff kneeling with her hands in the dirt, threads of dark light trailing from her wrists and neck down into the ground, her head hung and face hidden",
+      "opened": "the same patch of dug dirt with the dark threads cut and fading, nobody there",
+      "skills": [
+        "Magic",
+        "Spirit",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Miner who woke up",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bare-chested man sitting on an upturned wicker basket, rubbing his temples with his face in his hands, a miner's lamp at his feet",
+      "opened": "the same upturned basket with the miner's lamp left beside it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Leadership",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Sigil painter",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a dark wrap top, sitting cross-legged and painting a glowing sigil on a flat stone with a brush, her hood drawn over her face",
+      "opened": "the same woman sitting by the flat stone with her wrists bound behind her and her ankles roped, a cloth gag in her mouth, the brush dropped",
+      "skills": [
+        "Roguery",
+        "Magic",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "What they dug up",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a waist-high lump of black glassy stone wrapped in threads of dark light, abandoned picks stuck in the rubble round it",
+      "opened": "the same black glassy stone cut down to half its size, the dark threads gone, the picks pulled out",
+      "skills": [
+        "Mining",
+        "Magic",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Miners' larder barrels",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "three barrels of salt pork and hard bread standing together, a sack of onions leaning on them",
+      "opened": "the same three barrels with their lids off, empty, the onion sack gone",
+      "skills": [
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Surveyor's chest",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a sturdy wooden chest with brass corners, rolled maps tied on its lid and an ornate brass lantern on top",
+      "opened": "the same brass-cornered chest with its lid open and empty, the maps untied",
+      "skills": [
+        "Lore",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Wash trough",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "large",
+      "look": "a long stone trough brimming with clean cold water, washcloths hung on its edge",
+      "opened": "the same long stone trough with its water low and grey, the washcloths gone",
+      "skills": [
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Bulging spoil crib",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a tall heap of rubble and broken rock in a wooden crib of planks, its slats bulging and splitting",
+      "opened": "the same wooden crib with its rubble shovelled out into a low heap beside it, the slats loose",
+      "skills": [
+        "Mining",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Rack of empty armour",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "large",
+      "look": "a row of three armour stands with helmets and breastplates on them, nobody inside, a sword belt hanging from one",
+      "opened": "the same three armour stands stripped bare",
+      "skills": [
+        "Smithing",
+        "Tailoring",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Thread-wound post",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden post wound round and round with threads of dark light, knotted tight, a sigil carved at its top",
+      "opened": "the same wooden post with the dark threads cut and hanging limp, the sigil scratched out",
+      "skills": [
+        "Magic",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Sigil-locked shaft grate",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a heavy iron grate in a standing timber frame over a shaft head, locked with a big iron lock with a glowing sigil on it",
+      "opened": "the same iron grate swung open in its timber frame, the lock dark and hanging",
+      "skills": [
+        "Smithing",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Thrall with his back turned",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "person",
+      "size": "medium",
+      "look": "a hulking bare-chested man standing with his back turned, his head lowered and his arms hanging, threads of dark light trailing from his back up into the dark",
+      "opened": "the same spot with the dark threads cut and fading on the ground, nobody there",
+      "skills": [
+        "Melee",
+        "Leadership",
+        "Spirit"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Deserted gate post",
+      "look": "the walking ground is a muddy track; behind it a guard post with an empty sentry box, a lowered barrier pole and a suit of armour standing by the door",
+      "curioTypes": [
+        "Stash",
+        "Lucky find",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Main shaft head",
+      "look": "the walking ground is plank decking round the shaft; behind it the timber headframe and winch, cables running down into the dark",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Working face",
+      "look": "the walking ground is broken rock; behind it a rock face where pale miners dig in silence, threads of dark light running from their backs into the dark",
+      "curioTypes": [
+        "Rescue",
+        "Harvest",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Spoil gallery",
+      "look": "the walking ground is a cleared rock floor; behind it heaps of spoil in timber cribs, baskets and abandoned wheelbarrows",
+      "curioTypes": [
+        "Rockfall",
+        "Storage",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Miners' barracks",
+      "look": "the walking ground is plank flooring; behind it rows of bunks, a cold stove and coats still hung on pegs",
+      "curioTypes": [
+        "Hire",
+        "Spring",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Armoury cave",
+      "look": "the walking ground is stone; behind it a cave hung with empty armour on racks, helmets on pegs, a stranger's sigil painted on the back wall",
+      "curioTypes": [
+        "Arms cache",
+        "Lucky find",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Sigil gallery",
+      "look": "the walking ground is smooth rock; behind it walls painted with a repeating stranger's sigil, threads of dark light strung between them",
+      "curioTypes": [
+        "Curse",
+        "Capture",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Surveyor's office",
+      "look": "the walking ground is boards; behind it a small hewn room with a map table, shelves of rolled maps and a lamp on a chain",
+      "curioTypes": [
+        "Cabinet",
+        "Stash",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Wash house",
+      "look": "the walking ground is wet flagstones; behind it stone troughs and buckets, coats and boots hung on pegs along the wall",
+      "curioTypes": [
+        "Spring",
+        "Arms cache",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "The deep dig",
+      "look": "the walking ground is a ledge round a fresh pit; behind it a great pit dug down into black glassy stone, ladders and ropes hanging into it",
+      "curioTypes": [
+        "Harvest",
+        "Rockfall",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Puppet-master's hall",
+      "look": "the walking ground is the polished stone floor of a carved hall; behind it a high-backed chair on a dais at the right side, threads of dark light running from it out into every tunnel",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Hall of the waiting",
+      "look": "the walking ground is a broad cavern floor; behind it rows of motionless miners standing in silence, their heads bowed, threads rising from them into the dark",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
 }

@@ -9,7 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { roomPrompt, curioSheetPrompt } from './prompts3.mjs';
+import { roomPrompt, curioSheetPrompt, sheetHasCharacter } from './prompts3.mjs';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const MODEL = 'gpt-image-2.5-sunburst', Q = 'medium', CHUNK = 50;
 const KEY = fs.readFileSync('/home/irvan/airaider/.env', 'utf8').match(/^OPENAI_API_KEY=(.*)$/m)?.[1].trim().replace(/^["']|["']$/g, '');
@@ -53,8 +53,10 @@ function requests(t, refId) {
     const pairs = [];
     for (let i = 0; i < loc.curios.length; i += 2) pairs.push([loc.curios[i], loc.curios[i + 1] || null]);
     fs.writeFileSync(path.join(raw, 'sheets.json'), JSON.stringify(pairs.map(([a, b]) => ({ id: 'sheet-' + slug(a.name), top: a.name, bottom: b ? b.name : null })), null, 1));
-    for (const [a, b] of pairs) add('sheet-' + slug(a.name), '/v1/images/edits',
-      { model: MODEL, prompt: curioSheetPrompt(a, b, loc.locationType), size: '1536x1536', quality: Q, background: 'transparent', output_format: 'png', images: [{ file_id: refId }] });
+    // D-1103 point 243: the style strip goes only with a sheet that has a character (edits); a sheet of objects is text only (generations)
+    for (const [a, b] of pairs) add('sheet-' + slug(a.name), sheetHasCharacter(a, b) ? '/v1/images/edits' : '/v1/images/generations',
+      { model: MODEL, prompt: curioSheetPrompt(a, b, loc.locationType), size: '1536x1536', quality: Q, background: 'transparent', output_format: 'png',
+        ...(sheetHasCharacter(a, b) ? { images: [{ file_id: refId }] } : {}) });
   }
   return out;
 }

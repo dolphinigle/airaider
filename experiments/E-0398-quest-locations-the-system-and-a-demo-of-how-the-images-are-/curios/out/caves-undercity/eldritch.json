@@ -1,359 +1,371 @@
 {
- "locationType": "Caves / Undercity",
- "enemy": "Eldritch",
- "location": "The breathing deep",
- "curios": [
-  {
-   "name": "Swallowed strongbox",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a small iron strongbox half sunk into a lump of soft, fleshy grey warped stone, its lid and padlock still showing",
-   "opened": "the same lump of warped stone with a box-shaped hollow torn out of it, the strongbox gone",
-   "skills": [
-    "Mining",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Coffer on the breathing stone",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a smooth grey boulder that bulges like a sleeping chest, a small sealed coffer resting in a hollow on its top",
-   "opened": "the same smooth grey boulder with the hollow on its top empty",
-   "skills": [
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Held by the tentacles",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "large",
-   "look": "a muscular bare-chested man sitting slumped against a cracked grey boulder, pale tentacles from the crack coiled round his chest and arms, his head hung and face hidden by his hair",
-   "opened": "the same cracked boulder with cut tentacle ends hanging limp from the crack, nobody there",
-   "skills": [
-    "Melee",
-    "Magic",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Sleepwalking scholar",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in an open-necked scholar's coat over a corset, sitting cross-legged and staring at a violet-lit shard in her cupped hands, her hair hiding her face",
-   "opened": "the same woman sitting cross-legged with her wrists roped together in her lap and her ankles bound, a cloth gag in her mouth, the shard on the ground in front of her, dark",
-   "skills": [
-    "Lore",
-    "Spirit",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Pearl in the stone clam",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a waist-high mound of fleshy grey stone split open like a clam, a big glowing violet pearl sitting inside the split",
-   "opened": "the same split mound of grey stone with its two halves gaping, the pearl gone",
-   "skills": [
-    "Magic",
-    "Alchemy",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Abandoned expedition sledge",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a wooden sledge stacked with crates, rope coils, rolled tent canvas and jars of lamp oil, its runners half sunk in the stone",
-   "opened": "the same wooden sledge stripped bare, its runners still half sunk in the stone",
-   "skills": [
-    "Tailoring",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Barnacled reliquary",
-   "holds": [
-    "item"
-   ],
-   "type": "Shrine",
-   "form": "object",
-   "size": "medium",
-   "look": "a small bronze reliquary box crusted with violet barnacles, sitting on top of a twisted stalk of stone",
-   "opened": "the same twisted stone stalk with the reliquary box open on its top and empty",
-   "skills": [
-    "Lore",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Explorers' last camp",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "large",
-   "look": "a small canvas tent pitched beside a little iron stove, two bedrolls and a wooden medicine box laid out by the stove",
-   "opened": "the same tent and stove, the stove cold, the bedrolls rolled up and the medicine box open and empty",
-   "skills": [
-    "Doctor",
-    "Cooking",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Heaving slab",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "large",
-   "look": "a flat slab of stone tilted up on a bulging mound of rock, cracks round its edge leaking violet light, loose stones sliding off its top",
-   "opened": "the same slab settled flat on the mound, still, its cracks dark",
-   "skills": [
-    "Mining",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Expedition arms chest",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "an open wooden chest packed with hunting crossbows, harpoons and flasks of oil in straw",
-   "opened": "the same open wooden chest emptied, only loose straw left inside",
-   "skills": [
-    "Ranged",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Staring eye-cluster",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "large",
-   "look": "a lump of grey stone as tall as a man covered in dozens of staring eyes of different sizes",
-   "opened": "the same lump of grey stone with all its eyes shut tight",
-   "skills": [
-    "Spirit",
-    "Lore",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Closed stone mouth",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a tall ring of warped stone shaped like a puckered closed mouth, its lips of rock pressed shut",
-   "opened": "the same tall ring of warped stone with its rock lips gaping open, a dark way through it",
-   "skills": [
-    "Magic",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Toothed boulder",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a smooth grey boulder with a lipless round mouth half open in its side, rings of thin needle teeth inside",
-   "opened": "the same grey boulder with its round mouth clamped shut, a stone wedged in it",
-   "skills": [
-    "Melee",
-    "Ranged"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Descent",
-   "look": "the walking ground is a sloping ledge of normal grey rock; behind it the cave opening wider ahead, the stone beginning to twist into strange shapes at the far side",
-   "curioTypes": [
-    "Lucky find",
-    "Storage",
-    "Rest spot"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Breathing chamber",
-   "look": "the walking ground is a floor of smooth grey stone; behind it the cavern walls bulging in and out as if breathing, violet light pulsing in the cracks",
-   "curioTypes": [
-    "Rockfall",
-    "Lucky find",
-    "Save"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Gallery of eyes",
-   "look": "the walking ground is warped stone; behind it the walls covered in staring eyes of all sizes",
-   "curioTypes": [
-    "Curse",
-    "Lurker",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Tentacle crevasse",
-   "look": "the walking ground is a ledge along a crevasse; behind it a long crack in the cave floor with pale tentacles curling up out of it",
-   "curioTypes": [
-    "Lurker",
-    "Barrier",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Crystal grotto",
-   "look": "the walking ground is a floor of crushed violet crystal; behind it great violet crystals growing out of the walls and roof",
-   "curioTypes": [
-    "Harvest",
-    "Shrine",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Explorers' camp",
-   "look": "the walking ground is level rock; behind it the remains of an expedition camp, crates, a fallen tent and a dead lantern on a pole",
-   "curioTypes": [
-    "Rest spot",
-    "Storage",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Twisted passage",
-   "look": "the walking ground is a smooth floor; behind it a passage where the stone bends and spirals like melted wax, openings leading nowhere",
-   "curioTypes": [
-    "Barrier",
-    "Stash",
-    "Save",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Pulsing vein",
-   "look": "the walking ground is a ridged rock floor; behind it a thick vein of glowing violet running across the back wall, the stone round it swollen",
-   "curioTypes": [
-    "Harvest",
-    "Curse",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Mouth hall",
-   "look": "the walking ground is wet stone; behind it the walls shaped like great closed lips and folds of rock, drool-like water running down them",
-   "curioTypes": [
-    "Barrier",
-    "Curse",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Scholar's alcove",
-   "look": "the walking ground is a flat ledge; behind it a nook with a writing desk, papers pinned to the stone, a lamp and stacked notebooks",
-   "curioTypes": [
-    "Capture",
-    "Shrine",
-    "Arms cache",
-    "Stash",
-    "Rest spot"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Drowned altar",
-   "look": "the walking ground is a shore of black stone; behind it a still black lake with a broken altar rising out of the water at the right side, violet light shining up from beneath it",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "The thin place",
-   "look": "the walking ground is a flat plain of grey stone; behind it the cavern opening into a vast space where the rock floats in broken pieces, a violet sky glowing through the gaps",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ]
+  "locationType": "Caves / Undercity",
+  "enemy": "Eldritch",
+  "location": "The breathing deep",
+  "curios": [
+    {
+      "name": "Swallowed strongbox",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a small iron strongbox half sunk into a lump of soft, fleshy grey warped stone, its lid and padlock still showing",
+      "opened": "the same lump of warped stone with a box-shaped hollow torn out of it, the strongbox gone",
+      "skills": [
+        "Mining",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Coffer on the breathing stone",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a smooth grey boulder that bulges like a sleeping chest, a small sealed coffer resting in a hollow on its top",
+      "opened": "the same smooth grey boulder with the hollow on its top empty",
+      "skills": [
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Held by the tentacles",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "large",
+      "look": "a muscular bare-chested man sitting slumped against a cracked grey boulder, pale tentacles from the crack coiled round his chest and arms, his head hung and face hidden by his hair",
+      "opened": "the same cracked boulder with cut tentacle ends hanging limp from the crack, nobody there",
+      "skills": [
+        "Melee",
+        "Magic",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Sleepwalking scholar",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in an open-necked scholar's coat over a corset, sitting cross-legged and staring at a violet-lit shard in her cupped hands, her hair hiding her face",
+      "opened": "the same woman sitting cross-legged with her wrists roped together in her lap and her ankles bound, a cloth gag in her mouth, the shard on the ground in front of her, dark",
+      "skills": [
+        "Lore",
+        "Spirit",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Pearl in the stone clam",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a waist-high mound of fleshy grey stone split open like a clam, a big glowing violet pearl sitting inside the split",
+      "opened": "the same split mound of grey stone with its two halves gaping, the pearl gone",
+      "skills": [
+        "Magic",
+        "Alchemy",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Abandoned expedition sledge",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden sledge stacked with crates, rope coils, rolled tent canvas and jars of lamp oil, its runners half sunk in the stone",
+      "opened": "the same wooden sledge stripped bare, its runners still half sunk in the stone",
+      "skills": [
+        "Tailoring",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Barnacled reliquary",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a small bronze reliquary box crusted with violet barnacles, sitting on top of a twisted stalk of stone",
+      "opened": "the same twisted stone stalk with the reliquary box open on its top and empty",
+      "skills": [
+        "Lore",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Explorers' last camp",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a small canvas tent pitched beside a little iron stove, two bedrolls and a wooden medicine box laid out by the stove",
+      "opened": "the same tent and stove, the stove cold, the bedrolls rolled up and the medicine box open and empty",
+      "skills": [
+        "Doctor",
+        "Cooking",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Heaving slab",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a flat slab of stone tilted up on a bulging mound of rock, cracks round its edge leaking violet light, loose stones sliding off its top",
+      "opened": "the same slab settled flat on the mound, still, its cracks dark",
+      "skills": [
+        "Mining",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Expedition arms chest",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "an open wooden chest packed with hunting crossbows, harpoons and flasks of oil in straw",
+      "opened": "the same open wooden chest emptied, only loose straw left inside",
+      "skills": [
+        "Ranged",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Staring eye-cluster",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "large",
+      "look": "a lump of grey stone as tall as a man covered in dozens of staring eyes of different sizes",
+      "opened": "the same lump of grey stone with all its eyes shut tight",
+      "skills": [
+        "Spirit",
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Closed stone mouth",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a tall ring of warped stone shaped like a puckered closed mouth, its lips of rock pressed shut",
+      "opened": "the same tall ring of warped stone with its rock lips gaping open, a dark way through it",
+      "skills": [
+        "Magic",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Toothed boulder",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a smooth grey boulder with a lipless round mouth half open in its side, rings of thin needle teeth inside",
+      "opened": "the same grey boulder with its round mouth clamped shut, a stone wedged in it",
+      "skills": [
+        "Melee",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Descent",
+      "look": "the walking ground is a sloping ledge of normal grey rock; behind it the cave opening wider ahead, the stone beginning to twist into strange shapes at the far side",
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Breathing chamber",
+      "look": "the walking ground is a floor of smooth grey stone; behind it the cavern walls bulging in and out as if breathing, violet light pulsing in the cracks",
+      "curioTypes": [
+        "Rockfall",
+        "Lucky find",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Gallery of eyes",
+      "look": "the walking ground is warped stone; behind it the walls covered in staring eyes of all sizes",
+      "curioTypes": [
+        "Curse",
+        "Lurker",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Tentacle crevasse",
+      "look": "the walking ground is a ledge along a crevasse; behind it a long crack in the cave floor with pale tentacles curling up out of it",
+      "curioTypes": [
+        "Lurker",
+        "Barrier",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Crystal grotto",
+      "look": "the walking ground is a floor of crushed violet crystal; behind it great violet crystals growing out of the walls and roof",
+      "curioTypes": [
+        "Harvest",
+        "Shrine",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Explorers' camp",
+      "look": "the walking ground is level rock; behind it the remains of an expedition camp, crates, a fallen tent and a dead lantern on a pole",
+      "curioTypes": [
+        "Rest spot",
+        "Storage",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Twisted passage",
+      "look": "the walking ground is a smooth floor; behind it a passage where the stone bends and spirals like melted wax, openings leading nowhere",
+      "curioTypes": [
+        "Barrier",
+        "Stash",
+        "Save",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Pulsing vein",
+      "look": "the walking ground is a ridged rock floor; behind it a thick vein of glowing violet running across the back wall, the stone round it swollen",
+      "curioTypes": [
+        "Harvest",
+        "Curse",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Mouth hall",
+      "look": "the walking ground is wet stone; behind it the walls shaped like great closed lips and folds of rock, drool-like water running down them",
+      "curioTypes": [
+        "Barrier",
+        "Curse",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Scholar's alcove",
+      "look": "the walking ground is a flat ledge; behind it a nook with a writing desk, papers pinned to the stone, a lamp and stacked notebooks",
+      "curioTypes": [
+        "Capture",
+        "Shrine",
+        "Arms cache",
+        "Stash",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Drowned altar",
+      "look": "the walking ground is a shore of black stone; behind it a still black lake with a broken altar rising out of the water at the right side, violet light shining up from beneath it",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "The thin place",
+      "look": "the walking ground is a flat plain of grey stone; behind it the cavern opening into a vast space where the rock floats in broken pieces, a violet sky glowing through the gaps",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ]
 }

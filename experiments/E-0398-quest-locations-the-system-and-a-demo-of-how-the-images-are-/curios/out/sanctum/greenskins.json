@@ -1,0 +1,390 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Greenskins",
+  "location": "The looted temple",
+  "curios": [
+    {
+      "name": "Gold scrapings in a helmet",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a dented iron orc helmet set upside down on a cracked floor tile, heaped with curls of scraped gold leaf and bent gold coins, a crude tusk charm tied to its strap",
+      "opened": "the same upturned iron helmet on its floor tile, empty but for a few gold flakes stuck inside",
+      "skills": [
+        "Roguery",
+        "Artistry",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Loot heap under a skull pole",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Treasure room",
+      "form": "object",
+      "size": "large",
+      "look": "a waist-high heap of plundered temple things, bent candlesticks, a dented censer and a broken stone saint's arm, a small sealed bronze-bound casket on its top, a short pole topped with a beast skull stuck into the heap",
+      "opened": "the same heap of plundered temple things and the skull-topped pole, the hollow on top where the casket sat now empty",
+      "skills": [
+        "Athletics",
+        "Lore",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Keeper in a cage of altar rails",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a crude cage built from bent gilt altar railings lashed together with hide, a broad bare-chested man inside sitting on the floor, grey temple robes torn down to his waist, head bowed, face hidden by long hair",
+      "opened": "the same crude cage of bent railings with its hide lashings cut and one side pulled open, a torn grey robe on its floor, nobody there",
+      "skills": [
+        "Crafting",
+        "Athletics",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Sellsword owed her pay",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a sleeveless leather jerkin and a bare midriff sitting on an overturned offering chest, a few brass coins in her open palm, her face hidden under a wide hood, a packed bedroll at her feet",
+      "opened": "the same overturned offering chest with the bedroll gone, a few brass coins left on its lid, nobody there",
+      "skills": [
+        "Negotiation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "War painter at his pots",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a huge muscular green-skinned orc man with tusks and a hairy bare chest kneeling among clay pots of red and white paint, a fat brush in his hand, his head turned aside",
+      "opened": "the same orc man kneeling among his paint pots with his hands tied behind his back with rope, the brush dropped in a pot",
+      "skills": [
+        "Intimidation",
+        "Artistry",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Skull totem with a moonstone eye",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a pole of stacked beast skulls lashed together with hide, taller than a man, a big milky moonstone wedged into one eye socket of the top skull",
+      "opened": "the same pole of stacked skulls, the top skull's eye socket now empty and dark",
+      "skills": [
+        "Ranged",
+        "Lore",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Pews stacked for the fire",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "broken dark wooden temple pews stacked crosswise as firewood, folded embroidered altar cloths and a roll of red banner cloth heaped on top, tied down with hide cord",
+      "opened": "the same stack of broken pews with the cloths and the roll gone, the cut hide cord hanging loose",
+      "skills": [
+        "Tailoring",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Saint in war paint",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high stone saint figure on a square pedestal, its face daubed with crude red and white war paint, a small silver amulet on a chain still hanging round its neck, dry flowers at its feet",
+      "opened": "the same painted saint figure on its pedestal, the silver amulet gone from its neck",
+      "skills": [
+        "Artistry",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Haunch on a temple brazier",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a great bronze temple brazier on three lion feet, a low fire in its bowl and a fat haunch of meat on an iron spit across its rim, a hide blanket thrown over a broken bench beside it",
+      "opened": "the same bronze brazier with its fire down to red embers, the spit bare, the hide blanket rumpled on the bench",
+      "skills": [
+        "Cooking",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Leaning painted column",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a broken temple column two people tall leaning hard on a heap of rubble, crude green war stripes daubed round it, a deep crack up its middle",
+      "opened": "the same broken column toppled and lying along its rubble heap in three pieces",
+      "skills": [
+        "Mining",
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Gong in a spiked frame",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "large",
+      "look": "a huge round temple gong of hammered bronze hung in a frame of lashed spiked logs, red hand prints daubed on its face, two big bone beaters leaning on the frame",
+      "opened": "the same bronze gong in its spiked log frame, the two bone beaters laid crossed at its foot",
+      "skills": [
+        "Leadership",
+        "Artistry",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Grog in the holy-water font",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "a carved stone holy-water font on a fluted pedestal brimming with sour green grog, flies over it, a gnawed bone and a rusty ladle on its rim",
+      "opened": "the same stone font on its pedestal drained dry, the rusty ladle lying in its empty bowl",
+      "skills": [
+        "Alchemy",
+        "Doctor",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Torn-off temple doors",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "the temple's two great carved wooden doors torn off their hinges and propped together in a wedge, sharpened stakes lashed across them, a torn red banner on a pole at the top",
+      "opened": "the same two carved doors dragged apart and lying flat, a clear gap between them",
+      "skills": [
+        "Crafting",
+        "Athletics",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Eyes in the alms chest",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a big iron-bound oak alms chest standing on the floor, its heavy lid propped open a crack, two small yellow eyes glinting in the dark gap",
+      "opened": "the same iron-bound alms chest with its lid thrown wide open, empty inside but for a gnawed bone",
+      "skills": [
+        "Melee",
+        "Survival",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Temple steps",
+      "look": "the walking ground is the broad cracked lowest step of the temple; behind it wide steps rising to a porch of columns hung with torn red banners, skull totems planted on the steps, war paint smeared over the empty doorway",
+      "curioTypes": [
+        "Barrier",
+        "Hire",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Stripped sanctuary",
+      "look": "the walking ground is the flagstone floor before the high altar; behind it the bare stone altar block with gouges where its gold plates were prised off, crude red war paint across the wall above it, a toppled candle stand at one side",
+      "curioTypes": [
+        "Shrine",
+        "Treasure room",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Painted nave",
+      "look": "the walking ground is the long flagstone nave; behind it pillars daubed with green and red stripes and crude hand prints, broken pews heaped at the far side, high windows with their glass smashed out",
+      "curioTypes": [
+        "Capture",
+        "Rockfall",
+        "War cry"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Tent aisle",
+      "look": "the walking ground is the trampled side aisle strewn with straw; behind it hide tents pitched between the pillars, a cookfire smoking at one side, gnawed bones heaped by the tent flaps",
+      "curioTypes": [
+        "Rest spot",
+        "Storage",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Dug-up cloister",
+      "look": "the walking ground is a trampled grass path round the cloister garden; behind it the cloister arcade with skulls hung in its arches, the garden dug up into heaps of earth, a stone well at one side",
+      "curioTypes": [
+        "Harvest",
+        "Sickness",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bell tower foot",
+      "look": "the walking ground is the stone floor at the foot of the bell tower; behind it the empty bell frame high up with its bell gone, a cut rope hanging down, a ladder against the wall at one side",
+      "curioTypes": [
+        "War cry",
+        "Rockfall",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Smashed vestry",
+      "look": "the walking ground is the worn floorboards of the vestry; behind it cupboards with their doors torn off, slashed robes thrown about, a narrow window",
+      "curioTypes": [
+        "Stash",
+        "Lurker",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Undercroft",
+      "look": "the walking ground is the packed-earth floor of a low vaulted undercroft; behind it squat pillars, prised-up stone tomb lids leaned against them, a slop pit at one side",
+      "curioTypes": [
+        "Treasure room",
+        "Lurker",
+        "Sickness",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Slave pens",
+      "look": "the walking ground is the stone floor of the old chapter room; behind it pens of sharpened stakes along the back wall, chains on iron rings, a torch in a bracket",
+      "curioTypes": [
+        "Rescue",
+        "Capture",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Temple yard",
+      "look": "the walking ground is the muddy temple yard; behind it the low precinct wall with spiked logs set along its top, a headless statue on its plinth, hide tents beyond the wall",
+      "curioTypes": [
+        "Shrine",
+        "Rest spot",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "War camp",
+      "look": "the walking ground is the trampled mud before the war camp; behind it at the left side a tall palisade of spiked logs with skulls on its posts, at the right side its gate of lashed logs standing open, hide tents and cookfire smoke showing over the wall",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Warboss's apse",
+      "look": "the walking ground is the stone floor of the apse; behind it at the right side a stepped dais with a throne built of temple doors and spiked logs, torn red banners hanging down the curved apse wall, skull totems at the left side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
+}

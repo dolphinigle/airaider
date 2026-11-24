@@ -1,378 +1,390 @@
 {
- "locationType": "Mountains / Frozen North",
- "enemy": "Ensorcelled thralls",
- "location": "The pilgrim road",
- "curios": [
-  {
-   "name": "Alms bowl on a stool",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "small",
-   "look": "a big wooden begging bowl heaped with coins on a three-legged stool, a thread of dark light wound round the bowl",
-   "opened": "the same three-legged stool with the bowl tipped over and empty on it, the dark thread broken",
-   "skills": [
-    "Magic",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Pack frame left standing",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a wooden pack frame standing upright in the snow on its own legs, a small sealed box tied onto it, a walking staff leaning on it",
-   "opened": "the same pack frame standing in the snow with its ties undone, the box gone, the staff fallen over",
-   "skills": [
-    "Survival",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Pilgrim on dark strings",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "medium",
-   "look": "a muscular bare-chested man kneeling in the snow with his arms raised stiffly, threads of dark light pulling up from his wrists and fading into the air",
-   "opened": "the same patch of snow with the cut threads of dark light lying dead and grey, nobody there",
-   "skills": [
-    "Magic",
-    "Spirit",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Lost road warden",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit woman in a dented breastplate over a fur-lined shirt sitting on a stone milestone, her helm in her lap, looking at her empty hands, her hair hiding her face",
-   "opened": "the same stone milestone with the dented helm left on its top, nobody there",
-   "skills": [
-    "Leadership",
-    "Negotiation",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Spinner of dark thread",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a low-cut dark hooded robe sitting at a small spinning wheel, spinning a thread of dark light from nothing",
-   "opened": "the same curvy woman on her stool by the spinning wheel tied hand and foot with rope, a gag in her mouth, the dark thread snapped",
-   "skills": [
-    "Magic",
-    "Intimidation",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Sigil-burned waystone",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high grey waystone with a strange glowing sigil burned into its face, the stone turned glassy round the mark",
-   "opened": "the same waystone with the glassy marked face chiselled off, raw grey stone showing",
-   "skills": [
-    "Mining",
-    "Magic",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Pilgrims' bundles in a row",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a neat row of pilgrims' bedrolls, food bundles and wool shawls laid side by side in the snow as if their owners will come back",
-   "opened": "the same spot with only one bedroll left, the rest gone, shallow dents in the snow",
-   "skills": [
-    "Tailoring",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Roadside shrine box",
-   "holds": [
-    "item"
-   ],
-   "type": "Shrine",
-   "form": "object",
-   "size": "medium",
-   "look": "a small wooden roadside shrine box on a post, its little doors open, a carved saint figure and a silver charm inside",
-   "opened": "the same roadside shrine box on its post with its little doors shut, the silver charm gone",
-   "skills": [
-    "Spirit",
-    "Lore",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Waystation broth fire",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "medium",
-   "look": "an iron brazier on legs with a pot of broth on it, a bench of rough logs with folded blankets beside it",
-   "opened": "the same brazier cold under the empty pot, the blankets unfolded and dropped",
-   "skills": [
-    "Cooking",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Thread snare posts",
-   "holds": [
-    "injure"
-   ],
-   "type": "Trap",
-   "form": "object",
-   "size": "small",
-   "look": "two short iron posts in the snow with a taut thread of dark light strung between them at ankle height",
-   "opened": "the same two short iron posts with the dark thread cut and dangling grey from one of them",
-   "skills": [
-    "Magic",
-    "Roguery",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Unbound saint statue",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Blessing",
-   "form": "object",
-   "size": "large",
-   "look": "a weathered stone saint statue with its hands joined in prayer, cut threads of dark light lying dead at its feet",
-   "opened": "the same stone saint with a fresh wool shawl laid over its shoulders",
-   "skills": [
-    "Spirit",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Banner of the stranger",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "large",
-   "look": "a tall pole flying a black banner with a single strange sigil on it, threads of dark light trailing from its edge",
-   "opened": "the same tall pole with the black banner torn down and lying in the snow at its foot",
-   "skills": [
-    "Magic",
-    "Spirit",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Thread-bound barrier pole",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a wooden road barrier pole across two posts, a cold empty sentry box beside it, threads of dark light wound round the pole",
-   "opened": "the same barrier pole lifted and tied up, the dark threads cut and grey",
-   "skills": [
-    "Athletics",
-    "Magic",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Kneeling armour",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a full suit of dented plate armour kneeling in the snow, its helm bowed, a thread of dark light rising out of its neck",
-   "opened": "the same suit of armour fallen apart on the snow, its pieces scattered, no thread",
-   "skills": [
-    "Melee",
-    "Magic",
-    "Smithing"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Road foot",
-   "look": "the walking ground is a stone-paved road in the snow; behind it the pilgrim road climbing away up the valley in a long line, empty posts along it",
-   "curioTypes": [
-    "Lucky find",
-    "Trap",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Long switchback",
-   "look": "the walking ground is the paved bend of a switchback; behind it the road zigzagging up the mountain, a long line of figures climbing it far above",
-   "curioTypes": [
-    "Trap",
-    "Lurker",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Deserted post",
-   "look": "the walking ground is a paved road; behind it a small stone guard post with its door open and cold, empty armour standing at its door",
-   "curioTypes": [
-    "Barrier",
-    "Lurker",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Milestone bend",
-   "look": "the walking ground is a snowy road; behind it a carved milestone at the bend, a cliff and a stunted pine, the line of the road above",
-   "curioTypes": [
-    "Hire",
-    "Harvest",
-    "Lucky find",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Pilgrims' hut",
-   "look": "the walking ground is the swept stone yard of a hut; behind it a stone pilgrims' hut with a cold chimney, bedrolls laid out under its eaves, a bell on a post",
-   "curioTypes": [
-    "Rest spot",
-    "Storage",
-    "Shrine",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Gorge bridge",
-   "look": "the walking ground is the stone deck of an arched bridge, filling the whole bottom quarter from edge to edge; behind its parapet a deep gorge drops away, the road going on up the far side",
-   "curioTypes": [
-    "Barrier",
-    "Curse"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Saint's niche",
-   "look": "the walking ground is the road by a rock face; behind it a niche in the rock with a weathered stone saint, candles in the niche, dark threads strung across it",
-   "curioTypes": [
-    "Shrine",
-    "Blessing",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Thread-hung gully",
-   "look": "the walking ground is a stony path up a gully; behind it threads of dark light strung between the rocks overhead like a web, the stones scorched where they touch",
-   "curioTypes": [
-    "Trap",
-    "Curse",
-    "Save"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Snow tunnel",
-   "look": "the walking ground is the trodden floor of a snow tunnel; behind it walls of packed snow, a cut through a great drift, the light blue",
-   "curioTypes": [
-    "Save",
-    "Rest spot",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Line on the ridge",
-   "look": "the walking ground is a narrow paved road along a ridge; behind it a line of silent pilgrims standing still along the ridge road, the clouds below",
-   "curioTypes": [
-    "Curse",
-    "Blessing",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Hall gate",
-   "look": "the walking ground is the paved forecourt of a hall; behind it a tall carved gate of dark wood with a strange sigil above it, empty suits of armour standing on both sides",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Puppet-master's hall",
-   "look": "the walking ground is the polished floor of a long hall; behind it threads of dark light running up from the floor to a dark gallery, rows of still figures standing along the walls, a high chair at the right side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Mountains / Frozen North",
+  "enemy": "Ensorcelled thralls",
+  "location": "The pilgrim road",
+  "curios": [
+    {
+      "name": "Alms bowl on a stool",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a big wooden begging bowl heaped with coins on a three-legged stool, a thread of dark light wound round the bowl",
+      "opened": "the same three-legged stool with the bowl tipped over and empty on it, the dark thread broken",
+      "skills": [
+        "Magic",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Pack frame left standing",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden pack frame standing upright in the snow on its own legs, a small sealed box tied onto it, a walking staff leaning on it",
+      "opened": "the same pack frame standing in the snow with its ties undone, the box gone, the staff fallen over",
+      "skills": [
+        "Survival",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Pilgrim on dark strings",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a muscular bare-chested man kneeling in the snow with his arms raised stiffly, threads of dark light pulling up from his wrists and fading into the air",
+      "opened": "the same patch of snow with the cut threads of dark light lying dead and grey, nobody there",
+      "skills": [
+        "Magic",
+        "Spirit",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Lost road warden",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a dented breastplate over a fur-lined shirt sitting on a stone milestone, her helm in her lap, looking at her empty hands, her hair hiding her face",
+      "opened": "the same stone milestone with the dented helm left on its top, nobody there",
+      "skills": [
+        "Leadership",
+        "Negotiation",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Spinner of dark thread",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a low-cut dark hooded robe sitting at a small spinning wheel, spinning a thread of dark light from nothing",
+      "opened": "the same curvy woman on her stool by the spinning wheel tied hand and foot with rope, a gag in her mouth, the dark thread snapped",
+      "skills": [
+        "Magic",
+        "Intimidation",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Sigil-burned waystone",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high grey waystone with a strange glowing sigil burned into its face, the stone turned glassy round the mark",
+      "opened": "the same waystone with the glassy marked face chiselled off, raw grey stone showing",
+      "skills": [
+        "Mining",
+        "Magic",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Pilgrims' bundles in a row",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a neat row of pilgrims' bedrolls, food bundles and wool shawls laid side by side in the snow as if their owners will come back",
+      "opened": "the same spot with only one bedroll left, the rest gone, shallow dents in the snow",
+      "skills": [
+        "Tailoring",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Roadside shrine box",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a small wooden roadside shrine box on a post, its little doors open, a carved saint figure and a silver charm inside",
+      "opened": "the same roadside shrine box on its post with its little doors shut, the silver charm gone",
+      "skills": [
+        "Spirit",
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Waystation broth fire",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "an iron brazier on legs with a pot of broth on it, a bench of rough logs with folded blankets beside it",
+      "opened": "the same brazier cold under the empty pot, the blankets unfolded and dropped",
+      "skills": [
+        "Cooking",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Thread snare posts",
+      "holds": [
+        "injure"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "small",
+      "look": "two short iron posts in the snow with a taut thread of dark light strung between them at ankle height",
+      "opened": "the same two short iron posts with the dark thread cut and dangling grey from one of them",
+      "skills": [
+        "Magic",
+        "Roguery",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Unbound saint statue",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "large",
+      "look": "a weathered stone saint statue with its hands joined in prayer, cut threads of dark light lying dead at its feet",
+      "opened": "the same stone saint with a fresh wool shawl laid over its shoulders",
+      "skills": [
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Banner of the stranger",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "large",
+      "look": "a tall pole flying a black banner with a single strange sigil on it, threads of dark light trailing from its edge",
+      "opened": "the same tall pole with the black banner torn down and lying in the snow at its foot",
+      "skills": [
+        "Magic",
+        "Spirit",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Thread-bound barrier pole",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden road barrier pole across two posts, a cold empty sentry box beside it, threads of dark light wound round the pole",
+      "opened": "the same barrier pole lifted and tied up, the dark threads cut and grey",
+      "skills": [
+        "Athletics",
+        "Magic",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Kneeling armour",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a full suit of dented plate armour kneeling in the snow, its helm bowed, a thread of dark light rising out of its neck",
+      "opened": "the same suit of armour fallen apart on the snow, its pieces scattered, no thread",
+      "skills": [
+        "Melee",
+        "Magic",
+        "Smithing"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Road foot",
+      "look": "the walking ground is a stone-paved road in the snow; behind it the pilgrim road climbing away up the valley in a long line, empty posts along it",
+      "curioTypes": [
+        "Lucky find",
+        "Trap",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Long switchback",
+      "look": "the walking ground is the paved bend of a switchback; behind it the road zigzagging up the mountain, a long line of figures climbing it far above",
+      "curioTypes": [
+        "Trap",
+        "Lurker",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Deserted post",
+      "look": "the walking ground is a paved road; behind it a small stone guard post with its door open and cold, empty armour standing at its door",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Milestone bend",
+      "look": "the walking ground is a snowy road; behind it a carved milestone at the bend, a cliff and a stunted pine, the line of the road above",
+      "curioTypes": [
+        "Hire",
+        "Harvest",
+        "Lucky find",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Pilgrims' hut",
+      "look": "the walking ground is the swept stone yard of a hut; behind it a stone pilgrims' hut with a cold chimney, bedrolls laid out under its eaves, a bell on a post",
+      "curioTypes": [
+        "Rest spot",
+        "Storage",
+        "Shrine",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Gorge bridge",
+      "look": "the walking ground is the stone deck of an arched bridge, filling the whole bottom quarter from edge to edge; behind its parapet a deep gorge drops away, the road going on up the far side",
+      "curioTypes": [
+        "Barrier",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Saint's niche",
+      "look": "the walking ground is the road by a rock face; behind it a niche in the rock with a weathered stone saint, candles in the niche, dark threads strung across it",
+      "curioTypes": [
+        "Shrine",
+        "Blessing",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Thread-hung gully",
+      "look": "the walking ground is a stony path up a gully; behind it threads of dark light strung between the rocks overhead like a web, the stones scorched where they touch",
+      "curioTypes": [
+        "Trap",
+        "Curse",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Snow tunnel",
+      "look": "the walking ground is the trodden floor of a snow tunnel; behind it walls of packed snow, a cut through a great drift, the light blue",
+      "curioTypes": [
+        "Save",
+        "Rest spot",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Line on the ridge",
+      "look": "the walking ground is a narrow paved road along a ridge; behind it a line of silent pilgrims standing still along the ridge road, the clouds below",
+      "curioTypes": [
+        "Curse",
+        "Blessing",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hall gate",
+      "look": "the walking ground is the paved forecourt of a hall; behind it a tall carved gate of dark wood with a strange sigil above it, empty suits of armour standing on both sides",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Puppet-master's hall",
+      "look": "the walking ground is the polished floor of a long hall; behind it threads of dark light running up from the floor to a dark gallery, rows of still figures standing along the walls, a high chair at the right side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {}
 }

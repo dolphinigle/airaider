@@ -28,7 +28,7 @@ The test that gates the full enemy run (point 180). Claude's proposed order:
 
 ### 3b. After the test: the full enemy set and the effects system
 
-- **All enemy sheets** on the settled prompt, then the anchor reader over all of them. Boss splash art for the bosses only (point 184).
+- **All enemy sheets** on the settled prompt, then the anchor reader over all of them. Boss splash art for the bosses only (point 184), **drawn first: a boss's splash art, then its sprite sheet drawn from it** (point 244; the mercs' order, splash then sheet, E-0206).
 - **The effect recipes as data:**
   - by element × move kind (slash, thrust, shot, cast, beam, burst, status);
   - the foe abilities and mods mapped to them;

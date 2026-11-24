@@ -1,0 +1,396 @@
+{
+  "locationType": "Waterside",
+  "enemy": "Slavers",
+  "location": "The galley docks",
+  "curios": [
+    {
+      "name": "Rower-price strongbox",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "an iron strongbox with a heavy hasp sitting on an upturned tarred cask, a set of brass weighing scales on the cask beside it and a blank slate price board leaning against it",
+      "opened": "the same tarred cask with the strongbox open and empty on it, the scales tipped over, the slate board fallen flat",
+      "skills": [
+        "Roguery",
+        "Negotiation",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Coffer in a coiled hawser",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge coil of thick tarred mooring rope lying on the stones, a small sealed brass-cornered coffer nestled in the hollow at its middle",
+      "opened": "the same coil of tarred rope with an empty hollow at its middle, the coffer gone",
+      "skills": [
+        "Survival",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Rower on a galley bench",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a section of heavy galley rowing bench standing on the stones with a long oar laid across it, a muscular bare-chested man in canvas trousers and a plain iron collar sitting on it, head bowed, sweat on his broad shoulders, his face hidden by wet hair",
+      "opened": "the same rowing bench with the oar laid across it and an opened iron collar left on the seat, nobody there",
+      "skills": [
+        "Roguery",
+        "Smithing",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Stroke-drummer on his stool",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bald man in a leather vest open over a hairy chest, sitting on a stool behind a big stroke drum on a stand, two padded drumsticks resting on its head, his face turned down to the drum",
+      "opened": "the same broad man sitting on his stool by the drum with his wrists roped together in front of him, the drumsticks on the ground",
+      "skills": [
+        "Intimidation",
+        "Roguery",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Taker pulled from the harbour",
+      "holds": [
+        "captive"
+      ],
+      "type": "Tend",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a soaked shirt and breeches lying half-drowned against a stack of wooden crates, eyes closed, wet hair across her face, seaweed tangled round her boots",
+      "opened": "the same woman sitting up against the crates, a blanket round her shoulders, her wrists roped together in front of her",
+      "skills": [
+        "Doctor",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Bronze galley ram",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a big pointed bronze galley ram green with sea-age, lying on two wooden blocks, barnacles crusted on its flanks",
+      "opened": "the same two wooden blocks with the bronze ram sawn in half, one half gone, bronze filings on the stones",
+      "skills": [
+        "Smithing",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Galley provisions pallet",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a stack of hard-biscuit sacks, small water casks and a crate of onions on a wooden pallet, a cargo net spread under it",
+      "opened": "the same wooden pallet bare, the cargo net lying flat and empty on it",
+      "skills": [
+        "Cooking",
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Galley master's sea chest",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a brass-bound sea chest with a padlock, a brass spyglass and a rolled chart case strapped to its lid",
+      "opened": "the same sea chest with its lid thrown back, empty, the straps cut",
+      "skills": [
+        "Lore",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Sailcloth shelter",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a lean-to of patched old sailcloth propped on two upright oars, a small iron brazier, a pot of fish soup and a pile of dry blankets under it",
+      "opened": "the same sailcloth lean-to with the brazier gone to grey ash, the soup pot empty and the blankets used",
+      "skills": [
+        "Cooking",
+        "Survival",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Eel barrel",
+      "holds": [
+        "injure"
+      ],
+      "type": "Vermin",
+      "form": "object",
+      "size": "medium",
+      "look": "a big open barrel brimming with dark seawater, thick black eels knotted over its rim, their mouths gaping",
+      "opened": "the same barrel tipped on its side, drained and empty",
+      "skills": [
+        "Animal Handling",
+        "Nature",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Boarding-net locker",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "an open wooden deck locker spilling weighted boarding nets, grappling hooks and wooden belaying pins",
+      "opened": "the same deck locker with its lid up, nearly empty, one net left in it",
+      "skills": [
+        "Tailoring",
+        "Ranged",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Drugged-wine casks",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "large",
+      "look": "three small wine casks on a wooden rack, dark wine dripping from one tap into a pail, an emptied brown bottle of sleeping draught standing on top of them",
+      "opened": "the same wooden rack with its three casks stove in and drained, the brown bottle smashed",
+      "skills": [
+        "Alchemy",
+        "Doctor",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Pulled-up gangway",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a heavy wooden gangway hauled up steep against a squat timber trestle, ropes lashing it upright, its cleats facing the way",
+      "opened": "the same gangway lowered flat across the trestle, the ropes cut and hanging",
+      "skills": [
+        "Athletics",
+        "Crafting",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Rotten cargo hatch",
+      "holds": [
+        "wound"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "look": "a square wooden cargo hatch on a low timber frame, its boards rotten and split, a dark drop showing between them",
+      "opened": "the same hatch with a sound plank laid across its split boards, safe to step past",
+      "skills": [
+        "Survival",
+        "Crafting",
+        "Nature"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Galley quay",
+      "look": "the walking ground is the broad stone quay, filling the whole bottom quarter from edge to edge; behind it a long low galley moored alongside, its oars shipped upright, rowing benches showing over its rail",
+      "curioTypes": [
+        "Rescue",
+        "Storage",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Oar sheds",
+      "look": "the walking ground is a plank boardwalk; behind it long tarred sheds with spare oars racked along their walls, oarlocks and coiled ropes on pegs",
+      "curioTypes": [
+        "Harvest",
+        "Arms cache",
+        "Trap",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fish market",
+      "look": "the walking ground is wet cobbles; behind it striped awnings over fish stalls, baskets of fish on ice, hanging scales and gulls on the roofs",
+      "curioTypes": [
+        "Storage",
+        "Vermin",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Harbour steps",
+      "look": "the walking ground is a wide stone landing; behind it stone steps going down into green water, rowboats tied at iron rings in the quay wall",
+      "curioTypes": [
+        "Tend",
+        "Lucky find",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Galley deck",
+      "look": "the walking ground is the broad plank deck of a moored galley, filling the whole bottom quarter from edge to edge; behind its far rail the harbour water and other masts, a deck grating at one side over the rowing benches below",
+      "curioTypes": [
+        "Rescue",
+        "Capture",
+        "Cabinet",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Rowers' barracks",
+      "look": "the walking ground is straw-strewn flagstones; behind it a long stone shed of bare plank bunks, a water trough and iron rings set along its back wall",
+      "curioTypes": [
+        "Rest spot",
+        "Sickness",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Harbour office",
+      "look": "the walking ground is flagstones; behind it a stone harbour office with a columned porch, a big scale beam and stacked barrels",
+      "curioTypes": [
+        "Stash",
+        "Cabinet",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Warehouse",
+      "look": "the walking ground is a plank floor; behind it a dim warehouse with crates and bales stacked to the beams, a loading door open to the water",
+      "curioTypes": [
+        "Storage",
+        "Harvest",
+        "Lucky find",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Breakwater",
+      "look": "the walking ground is the broad stone top of a breakwater, filling the whole bottom quarter from edge to edge; behind it the grey sea breaking on black rocks, a beacon post at one side",
+      "curioTypes": [
+        "Rest spot",
+        "Tend",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Careening beach",
+      "look": "the walking ground is wet shingle; behind it a galley hauled over on its side for scraping, propped on timbers, pitch pots beside a low fire",
+      "curioTypes": [
+        "Sickness",
+        "Trap",
+        "Harvest",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Dockside holding yard",
+      "look": "the walking ground is the flagstones of a walled holding yard on the waterfront; behind it pens of iron bars along the harbour wall, a raised stone auction block with steps at the left side, a canvas canopy over the buyers' benches, galley masts showing over the wall",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Flag galley deck",
+      "look": "the walking ground is the broad deck of the great flag galley, filling the whole bottom quarter from edge to edge; behind its rail the harbour, a tall mast with a furled red sail, a raised stern deck with a big lantern at one side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {
+    "Vermin": "a nest of stinging or biting creatures: hornets, ants, rats, scorpions, eels (the image model refuses rigged weapons, E-0398 v25)"
+  }
+}

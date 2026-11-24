@@ -1,0 +1,368 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Eldritch",
+  "location": "The forbidden library",
+  "curios": [
+    {
+      "name": "Hollow book of coins",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge leather-bound book lying open on a short wooden stand, its pages cut out into a deep hollow filled with gold coins",
+      "opened": "the same huge book open on its stand, the hollow in its pages empty",
+      "skills": [
+        "Roguery",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Overturned book cart",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden library cart tipped on its side, a spill of heavy books round it, a small sealed brass-cornered box lying among them",
+      "opened": "the same tipped library cart and its spill of books, a gap among them where the box lay",
+      "skills": [
+        "Lore",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Reader lost in a book",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a loose scholar's robe open at the neck sitting on the floor, a huge open book in her lap, violet light shining up from its pages into her blank staring eyes",
+      "opened": "the same huge book lying shut on the floor, a scholar's robe left crumpled beside it, nobody there",
+      "skills": [
+        "Magic",
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Cataloguer at his desk",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad muscular man in an open librarian's waistcoat over a bare hairy chest sitting at a small desk copying a page, thick round spectacles of many lenses hiding his eyes",
+      "opened": "the same man sitting at the small desk with his wrists roped together in front of him, the quill dropped on the page",
+      "skills": [
+        "Intimidation",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Violet crystal in warped stone",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a pillar stump of grey stone twisted and sagging like melted wax, a long violet crystal grown out of a crack in its side",
+      "opened": "the same twisted stone stump, the crack in its side empty and dark",
+      "skills": [
+        "Mining",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Crate of parchment and ink",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden crate full of rolled parchment, a row of stoppered ink bottles and bundles of grey quills on top",
+      "opened": "the same wooden crate empty but for a few loose quills",
+      "skills": [
+        "Artistry",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Chained book with an eye",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a short oak lectern with a fat black book chained to it, a real eye set in its cover, open and staring",
+      "opened": "the same oak lectern with its chain hanging loose and the book gone",
+      "skills": [
+        "Lore",
+        "Magic",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Reading-nook armchair",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a deep worn leather armchair with a footstool and a knitted blanket, a little table beside it with a teapot and a cup",
+      "opened": "the same armchair with the blanket thrown back, the teapot and the cup empty",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Leaning book tower",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a tottering tower of huge leather-bound books stacked two people high, leaning far to one side",
+      "opened": "the same books laid down in three low neat stacks side by side",
+      "skills": [
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Case of spell scrolls",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a glass-topped wooden display case on legs, rolled scrolls tied with coloured ribbons lying in rows inside it",
+      "opened": "the same display case with its glass lid lifted and only two scrolls left inside",
+      "skills": [
+        "Magic",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Slab of staring eyes",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "large",
+      "look": "a warped stone slab standing on end, its face grown over with dozens of wet staring eyes of every size",
+      "opened": "the same warped stone slab with all its eyes shut tight",
+      "skills": [
+        "Spirit",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Tentacle wall",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a cracked stone block with a mass of thick purple tentacles grown out of it, coiled and knotted into a wall taller than a man",
+      "opened": "the same cracked stone block with its tentacles cut back to limp stumps, a way clear beside it",
+      "skills": [
+        "Melee",
+        "Magic",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Book with teeth on a stool",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "small",
+      "look": "a fat leather book lying on a wooden stool, its covers parted a crack to show rows of tiny sharp teeth along the page edges",
+      "opened": "the same fat book on its stool, its covers strapped shut with a belt",
+      "skills": [
+        "Lore",
+        "Survival",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Library gate",
+      "look": "the walking ground is the marble floor of the entrance hall; behind it a tall iron grille with its gate ajar, endless shelves beyond it fading into the dark, a librarian's desk at one side",
+      "curioTypes": [
+        "Barrier",
+        "Lucky find",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Endless stacks",
+      "look": "the walking ground is a narrow aisle of worn boards; behind it towering bookshelves that rise out of sight, rolling ladders on rails, a crack in the shelves with a tentacle curled out of it",
+      "curioTypes": [
+        "Rockfall",
+        "Lurker",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Reading room",
+      "look": "the walking ground is a long carpet on oak boards; behind it long reading tables with green-shaded lamps, books left open on them, tall windows showing only violet dark",
+      "curioTypes": [
+        "Rest spot",
+        "Cabinet",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Copyists' gallery",
+      "look": "the walking ground is the boarded floor of a gallery, its deck filling the bottom quarter from edge to edge; behind its railing a deep well of shelves drops away, copying desks along the wall at one side",
+      "curioTypes": [
+        "Capture",
+        "Storage",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Warped wing",
+      "look": "the walking ground is a floor of stone tiles bent into gentle waves; behind it shelves twisted like melted wax, violet glow seeping from cracks, staring eyes in the wood",
+      "curioTypes": [
+        "Harvest",
+        "Curse",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Map room",
+      "look": "the walking ground is the inlaid floor of a round room; behind it a great globe on a stand at one side, map cases with wide drawers, charts on the walls showing coasts that never were",
+      "curioTypes": [
+        "Stash",
+        "Arms cache",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Chained books",
+      "look": "the walking ground is the stone floor of a locked room; behind it shelves where every book is chained to its place, iron bars over the window, a reading desk at one side",
+      "curioTypes": [
+        "Cabinet",
+        "Lurker",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Scroll vault",
+      "look": "the walking ground is the stone floor of a vault; behind it honeycomb racks of rolled scrolls from floor to ceiling, a brass ladder, a single lamp hanging",
+      "curioTypes": [
+        "Arms cache",
+        "Storage",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Collapsed reading hall",
+      "look": "the walking ground is a floor of broken tiles; behind it a fallen gallery and heaps of books, a crack across the far wall pouring violet light",
+      "curioTypes": [
+        "Save",
+        "Harvest",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Flooded lower stacks",
+      "look": "the walking ground is a raised boardwalk along the lower stacks, its deck filling the bottom quarter from edge to edge; behind it dark still water lapping at the bottom shelves, books floating",
+      "curioTypes": [
+        "Lurker",
+        "Curse",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Drowned altar",
+      "look": "the walking ground is a wet stone floor; behind it at the right side a black stone altar half sunk in dark water, at the left side warped pillars wrapped in tentacles, violet glow rising from the water",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Heart of the stacks",
+      "look": "the walking ground is a round floor of black marble; behind it at the left and right sides great curved walls of shelves spiralling up out of sight, a huge eye half open in the dark above",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
+}

@@ -1,379 +1,392 @@
 {
- "locationType": "Settlement",
- "enemy": "Dragons",
- "location": "The burned town",
- "curios": [
-  {
-   "name": "Gold-filled rain barrel",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a charred wooden rain barrel with scorched hoops, a lump of melted gold set hard in its bottom and dribbled down its staves",
-   "opened": "the same charred rain barrel knocked apart into loose staves, the gold lump gone",
-   "skills": [
-    "Mining",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Box in a burned piano",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a burned upright piano with its lid open, a sealed iron-bound coffer resting on its scorched strings",
-   "opened": "the same burned piano with its lid open, its strings empty",
-   "skills": [
-    "Artistry",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Man in a kobold cage",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad muscular bare-chested man sitting cramped in a cage of lashed sticks far too small for him, knees drawn up, his face hidden in his arms",
-   "opened": "the same stick cage broken open at the front, nobody there",
-   "skills": [
-    "Intimidation",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Gold-panner in the ash",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit curvy woman in a leather vest with a bare midriff kneeling over a tin washing pan of ash and gold beads, a pouch at her hip, her face turned away",
-   "opened": "the same tin pan left on the ground with a little ash in it, nobody there",
-   "skills": [
-    "Negotiation",
-    "Mining",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Ingot-caster at her brazier",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit curvy woman in a leather smith's apron over a wrap round her chest, sitting at a clay crucible on a brazier, pouring melted gold into an ingot mould",
-   "opened": "the same woman sitting by the brazier with her wrists roped in front of her, the crucible cooling, the ingot mould on the ground",
-   "skills": [
-    "Intimidation",
-    "Smithing",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Scale on a fallen weathervane",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a fallen iron weathervane on a broken stub of post, a huge red dragon scale speared on its pointer",
-   "opened": "the same weathervane on its post stub, the scale worked off its pointer",
-   "skills": [
-    "Smithing",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Ironmonger's barrow",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a scorched ironmonger's handcart heaped with pots, pans, kettles and tools, blackened but whole",
-   "opened": "the same scorched handcart with one dented kettle left in it",
-   "skills": [
-    "Smithing",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Jeweller's blistered safe",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a squat iron safe blackened and blistered by fire, its door warped open a crack, a jewelled ring and a gold locket glinting inside",
-   "opened": "the same blistered safe with its door wrenched wide, empty inside",
-   "skills": [
-    "Roguery",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Barber with burn salve",
-   "holds": [
-    "healing"
-   ],
-   "type": "Healer",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad bearded muscular man with soot on his bare forearms sitting on a barrel, a bucket of cold water and a jar of burn salve beside him, his face shadowed under a cap",
-   "opened": "the same barrel with the bucket empty and the salve jar scraped out, nobody there",
-   "skills": [
-    "Doctor",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Teetering fallen bell",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "large",
-   "look": "a great bronze church bell fallen from its tower, balanced on its rim on a heap of scorched rubble and tilting",
-   "opened": "the same bronze bell lying on its side at the foot of the rubble",
-   "skills": [
-    "Mining",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Scorched slayer statue",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Blessing",
-   "form": "object",
-   "size": "large",
-   "look": "a bronze statue of an armoured knight on a stone plinth, scorched black, raising a sword, a cracked dragon skull carved at its feet",
-   "opened": "the same scorched statue with fresh wreaths of green leaves laid on its plinth",
-   "skills": [
-    "Spirit",
-    "Leadership",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Smouldering feather beds",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Foul air",
-   "form": "object",
-   "size": "large",
-   "look": "a heap of burned feather beds and quilts, still smouldering, thick choking smoke and loose feathers hanging over it",
-   "opened": "the same heap of quilts doused and black, the smoke gone",
-   "skills": [
-    "Survival",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Melted iron railings",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a length of wrought-iron railings melted and twisted into a tangled heap, drips of gold set on the bars",
-   "opened": "the same railings bent apart, a gap through them",
-   "skills": [
-    "Smithing",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Drake in a burned carriage",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "large",
-   "look": "a burned-out carriage shell on charred wheels, a coiled red drake asleep inside it, a thread of smoke from its nostrils",
-   "opened": "the same burned carriage shell, empty, a few red scales on its floor",
-   "skills": [
-    "Melee",
-    "Ranged",
-    "Animal Handling"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Burned street",
-   "look": "the walking ground is the scorched cobbles of the high street; behind it gutted house fronts, roofs fallen in, huge claw marks raked down a wall",
-   "curioTypes": [
-    "Lucky find",
-    "Barrier",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Gold gutters",
-   "look": "the walking ground is a cobbled lane; behind it houses with melted gold dripped down their walls and set in the gutters, kobolds' sacks left by the drains",
-   "curioTypes": [
-    "Stash",
-    "Hire",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bell tower square",
-   "look": "the walking ground is the scorched square; behind it the bell tower with its top broken where the dragon roosts, rubble heaped at its foot, a burned market cross",
-   "curioTypes": [
-    "Rockfall",
-    "Blessing",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Kobold huts",
-   "look": "the walking ground is ash-trodden earth; behind it kobold huts of scorched planks and scavenged doors built in a burned house's shell, cookfires, piles of shiny junk",
-   "curioTypes": [
-    "Rescue",
-    "Capture",
-    "Foul air"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Ironmongers' row",
-   "look": "the walking ground is a cobbled lane of shops; behind it burned shopfronts with pots and tools spilled out, a forge chimney still standing",
-   "curioTypes": [
-    "Storage",
-    "Cabinet",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Music hall ruin",
-   "look": "the walking ground is the scorched boards of a music hall; behind it the stage under a fallen roof, burned seats, sky showing through the rafters",
-   "curioTypes": [
-    "Lucky find",
-    "Healer",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Jewellers' lane",
-   "look": "the walking ground is a narrow lane of fine shops; behind it smashed bow windows, scorched signs, glints of gold in the rubble",
-   "curioTypes": [
-    "Cabinet",
-    "Stash",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Well house",
-   "look": "the walking ground is the flagged yard round the town well; behind it the roofed well still standing, buckets in a line, people's bedding saved and heaped by the wall",
-   "curioTypes": [
-    "Healer",
-    "Foul air",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Coaching inn yard",
-   "look": "the walking ground is the cobbled inn yard; behind it the inn burned to its stone walls, stables with charred doors, a burned coach against the wall",
-   "curioTypes": [
-    "Lurker",
-    "Storage",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Town hall steps",
-   "look": "the walking ground is the broad stone steps before the town hall; behind it its scorched columns, a fallen statue beside the door, black banners of smoke on the walls",
-   "curioTypes": [
-    "Blessing",
-    "Capture",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Smouldering bridge",
-   "look": "the walking ground is the stone deck of the town bridge, filling the whole bottom quarter from edge to edge; behind its parapet the river below steaming where burning timber fell",
-   "curioTypes": [],
-   "hosts": [
-    "fight"
-   ]
-  },
-  {
-   "name": "Cathedral nave",
-   "look": "the walking ground is the scorched aisle of the cathedral; behind it the roof burned open to the sky, melted lead set on the pews, a heap of gold and plate dragged in at one side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Bell tower roost",
-   "look": "the walking ground is the broad top of the broken bell tower, filling the whole bottom quarter; behind it the burned town far below, gold heaped at both sides among cracked bells and bones",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ]
+  "locationType": "Settlement",
+  "enemy": "Dragons",
+  "location": "The burned town",
+  "curios": [
+    {
+      "name": "Gold-filled rain barrel",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a charred wooden rain barrel with scorched hoops, a lump of melted gold set hard in its bottom and dribbled down its staves",
+      "opened": "the same charred rain barrel knocked apart into loose staves, the gold lump gone",
+      "skills": [
+        "Mining",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Box in a burned piano",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a burned upright piano with its lid open, a sealed iron-bound coffer resting on its scorched strings",
+      "opened": "the same burned piano with its lid open, its strings empty",
+      "skills": [
+        "Artistry",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Man in a kobold cage",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad muscular bare-chested man sitting cramped in a cage of lashed sticks far too small for him, knees drawn up, his face hidden in his arms",
+      "opened": "the same stick cage broken open at the front, nobody there",
+      "skills": [
+        "Intimidation",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Gold-panner in the ash",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit curvy woman in a leather vest with a bare midriff kneeling over a tin washing pan of ash and gold beads, a pouch at her hip, her face turned away",
+      "opened": "the same tin pan left on the ground with a little ash in it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Mining",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Ingot-caster at her brazier",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit curvy woman in a leather smith's apron over a wrap round her chest, sitting at a clay crucible on a brazier, pouring melted gold into an ingot mould",
+      "opened": "the same woman sitting by the brazier with her wrists roped in front of her, the crucible cooling, the ingot mould on the ground",
+      "skills": [
+        "Intimidation",
+        "Smithing",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Scale on a fallen weathervane",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a fallen iron weathervane on a broken stub of post, a huge red dragon scale speared on its pointer",
+      "opened": "the same weathervane on its post stub, the scale worked off its pointer",
+      "skills": [
+        "Smithing",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Ironmonger's barrow",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a scorched ironmonger's handcart heaped with pots, pans, kettles and tools, blackened but whole",
+      "opened": "the same scorched handcart with one dented kettle left in it",
+      "skills": [
+        "Smithing",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Jeweller's blistered safe",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a squat iron safe blackened and blistered by fire, its door warped open a crack, a jewelled ring and a gold locket glinting inside",
+      "opened": "the same blistered safe with its door wrenched wide, empty inside",
+      "skills": [
+        "Roguery",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Barber with burn salve",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bearded muscular man with soot on his bare forearms sitting on a barrel, a bucket of cold water and a jar of burn salve beside him, his face shadowed under a cap",
+      "opened": "the same barrel with the bucket empty and the salve jar scraped out, nobody there",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Teetering fallen bell",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a great bronze church bell fallen from its tower, balanced on its rim on a heap of scorched rubble and tilting",
+      "opened": "the same bronze bell lying on its side at the foot of the rubble",
+      "skills": [
+        "Mining",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Scorched slayer statue",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "large",
+      "look": "a bronze statue of an armoured knight on a stone plinth, scorched black, raising a sword, a cracked dragon skull carved at its feet",
+      "opened": "the same scorched statue with fresh wreaths of green leaves laid on its plinth",
+      "skills": [
+        "Spirit",
+        "Leadership",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Smouldering feather beds",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "large",
+      "look": "a heap of burned feather beds and quilts, still smouldering, thick choking smoke and loose feathers hanging over it",
+      "opened": "the same heap of quilts doused and black, the smoke gone",
+      "skills": [
+        "Survival",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Melted iron railings",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a length of wrought-iron railings melted and twisted into a tangled heap, drips of gold set on the bars",
+      "opened": "the same railings bent apart, a gap through them",
+      "skills": [
+        "Smithing",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Drake in a burned carriage",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a burned-out carriage shell on charred wheels, a coiled red drake asleep inside it, a thread of smoke from its nostrils",
+      "opened": "the same burned carriage shell, empty, a few red scales on its floor",
+      "skills": [
+        "Melee",
+        "Ranged",
+        "Animal Handling"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Burned street",
+      "look": "the walking ground is the scorched cobbles of the high street; behind it gutted house fronts, roofs fallen in, huge claw marks raked down a wall",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Gold gutters",
+      "look": "the walking ground is a cobbled lane; behind it houses with melted gold dripped down their walls and set in the gutters, kobolds' sacks left by the drains",
+      "curioTypes": [
+        "Stash",
+        "Hire",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bell tower square",
+      "look": "the walking ground is the scorched square; behind it the bell tower with its top broken where the dragon roosts, rubble heaped at its foot, a burned market cross",
+      "curioTypes": [
+        "Rockfall",
+        "Blessing",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Kobold huts",
+      "look": "the walking ground is ash-trodden earth; behind it kobold huts of scorched planks and scavenged doors built in a burned house's shell, cookfires, piles of shiny junk",
+      "curioTypes": [
+        "Rescue",
+        "Capture",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Ironmongers' row",
+      "look": "the walking ground is a cobbled lane of shops; behind it burned shopfronts with pots and tools spilled out, a forge chimney still standing",
+      "curioTypes": [
+        "Storage",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Music hall ruin",
+      "look": "the walking ground is the scorched boards of a music hall; behind it the stage under a fallen roof, burned seats, sky showing through the rafters",
+      "curioTypes": [
+        "Lucky find",
+        "Healer",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Jewellers' lane",
+      "look": "the walking ground is a narrow lane of fine shops; behind it smashed bow windows, scorched signs, glints of gold in the rubble",
+      "curioTypes": [
+        "Cabinet",
+        "Stash",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Well house",
+      "look": "the walking ground is the flagged yard round the town well; behind it the roofed well still standing, buckets in a line, people's bedding saved and heaped by the wall",
+      "curioTypes": [
+        "Healer",
+        "Foul air",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Coaching inn yard",
+      "look": "the walking ground is the cobbled inn yard; behind it the inn burned to its stone walls, stables with charred doors, a burned coach against the wall",
+      "curioTypes": [
+        "Lurker",
+        "Storage",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Town hall steps",
+      "look": "the walking ground is the broad stone steps before the town hall; behind it its scorched columns, a fallen statue beside the door, black banners of smoke on the walls",
+      "curioTypes": [
+        "Blessing",
+        "Capture",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Smouldering bridge",
+      "look": "the walking ground is the stone deck of the town bridge, filling the whole bottom quarter from edge to edge; behind its parapet the river below steaming where burning timber fell",
+      "curioTypes": [],
+      "hosts": [
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Cathedral nave",
+      "look": "the walking ground is the scorched aisle of the cathedral; behind it the roof burned open to the sky, melted lead set on the pews, a heap of gold and plate dragged in at one side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bell tower roost",
+      "look": "the walking ground is the broad top of the broken bell tower, filling the whole bottom quarter; behind it the burned town far below, gold heaped at both sides among cracked bells and bones",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ]
 }

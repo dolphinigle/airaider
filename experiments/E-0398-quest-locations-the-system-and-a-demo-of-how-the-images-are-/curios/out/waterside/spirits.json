@@ -1,363 +1,375 @@
 {
- "locationType": "Waterside",
- "enemy": "Spirits",
- "location": "The holy lake",
- "curios": [
-  {
-   "name": "Wishing basin of coins",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a round carved stone basin on a short pedestal, brimming with clear water, its bottom heaped with thrown silver and gold coins, a wreath of white flowers on its rim",
-   "opened": "the same stone basin of clear water with its bottom bare, the flower wreath still on the rim",
-   "skills": [
-    "Spirit",
-    "Roguery",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Box on a reed raft",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a small raft of bound green reeds pulled up onto pebbles, a sealed carved wooden box on it under a ring of wilted flowers and a paper lantern",
-   "opened": "the same reed raft on the pebbles with the flowers and the paper lantern left, the box gone",
-   "skills": [
-    "Nature",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Bather in a ring of antlers",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit, curvy woman in a wet clinging linen shift sitting cross-legged inside a ring of antlers stuck upright in the ground, the antler tips glowing pale, eyes closed, wet hair over her face",
-   "opened": "the same ring of antlers with their glow gone, a few pulled out and laid flat, nobody inside",
-   "skills": [
-    "Spirit",
-    "Magic",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Offering thief at the sack",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad bare-chested man in muddy breeches crouched beside a heap of offerings, stuffing carved charms and coins into a sack, hood pulled low over his face",
-   "opened": "the same man sitting by the offering heap with his wrists roped behind him and his ankles tied, a cloth gag in his mouth, the sack beside him",
-   "skills": [
-    "Roguery",
-    "Intimidation",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Wisp in a glass jar",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "small",
-   "look": "a big round glass jar on a carved wooden stand, a pale glowing wisp of light curled inside it, the jar lid bound with a red cord",
-   "opened": "the same glass jar on its stand with the lid off, clear and empty, the red cord hanging",
-   "skills": [
-    "Magic",
-    "Spirit",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Eel basket",
-   "holds": [
-    "goods"
-   ],
-   "type": "Forage",
-   "form": "object",
-   "size": "medium",
-   "look": "a long woven wicker eel trap set on its side on the pebbles, packed with fat silver eels, a coil of reed rope tied to its mouth",
-   "opened": "the same wicker eel trap tipped open and empty, the reed rope coiled beside it",
-   "skills": [
-    "Survival",
-    "Cooking",
-    "Animal Handling"
-   ]
-  },
-  {
-   "name": "Lantern altar",
-   "holds": [
-    "item"
-   ],
-   "type": "Shrine",
-   "form": "object",
-   "size": "large",
-   "look": "a low painted wooden altar table laid with folded paper lanterns, carved bone charms and a small silver bowl holding a jade pendant",
-   "opened": "the same altar table with its lanterns and charms in place, the silver bowl empty",
-   "skills": [
-    "Spirit",
-    "Artistry",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Hermit with a healing gourd",
-   "holds": [
-    "healing"
-   ],
-   "type": "Healer",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad, bearded bare-chested man with a hairy chest sitting cross-legged on a reed mat, a big carved gourd of herb water in his hands, bundles of dried herbs beside him",
-   "opened": "the same reed mat with the gourd left on it empty, the herb bundles gone, nobody there",
-   "skills": [
-    "Spirit",
-    "Doctor",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Thorned spirit fence",
-   "holds": [
-    "injure"
-   ],
-   "type": "Trap",
-   "form": "object",
-   "size": "large",
-   "look": "a short ring of tall sharpened stakes woven through with thorny branches and hung with rattling bone chimes, the thorns long as fingers",
-   "opened": "the same ring of stakes with the thorny branches cut out and heaped beside it, the bone chimes taken down",
-   "skills": [
-    "Nature",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Lake totem",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Blessing",
-   "form": "object",
-   "size": "large",
-   "look": "a painted totem pole about two people tall with a carved fish head, a heron and a stag with real antlers on top, offerings of fish and flowers at its foot",
-   "opened": "the same painted totem pole with fresh offerings laid at its foot, its paint brushed bright",
-   "skills": [
-    "Spirit",
-    "Lore",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Broken lantern heap",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "medium",
-   "look": "a heap of smashed paper lanterns and snuffed candles round a cracked stone offering bowl, the paper torn and stained dark",
-   "opened": "the same cracked offering bowl with the torn lanterns cleared away and one new paper lantern standing lit in it",
-   "skills": [
-    "Spirit",
-    "Artistry",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Veil of hanging reeds",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "two carved posts with a thick curtain of hanging dried reeds and shells strung between them, the reed strands glowing faintly",
-   "opened": "the same two carved posts with the reed curtain parted and tied back to each post, the glow gone",
-   "skills": [
-    "Spirit",
-    "Magic",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Mossy stone that is a turtle",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a huge snapping turtle lying still, its domed shell grown over with green moss and weed so it looks like a stone, its hooked beak just showing",
-   "opened": "the same mossy-shelled turtle drawn fully into its shell and lying quiet, a stick wedged in front of its beak",
-   "skills": [
-    "Animal Handling",
-    "Nature"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Lantern shore",
-   "look": "the walking ground is a smooth pebble shore; behind it the still lake covered with floating paper lanterns, wooded hills on the far side",
-   "curioTypes": [
-    "Stash",
-    "Lucky find",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Totem walk",
-   "look": "the walking ground is a mossy path; behind it a line of carved totem poles with fish and stag heads, offerings heaped at their feet",
-   "curioTypes": [
-    "Blessing",
-    "Barrier",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Reed boardwalk",
-   "look": "the walking ground is a boardwalk through the reeds, its planks filling the bottom quarter from edge to edge; behind it tall reeds and still water",
-   "curioTypes": [
-    "Forage",
-    "Lurker",
-    "Trap"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Antler grove",
-   "look": "the walking ground is soft moss among roots; behind it old birches with antlers grown into their bark, offerings tied to the low branches",
-   "curioTypes": [
-    "Harvest",
-    "Curse",
-    "Trap"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bathing steps",
-   "look": "the walking ground is the broad top step of stone steps down into the lake, filling the bottom quarter from edge to edge; behind it clear still water, a stone lantern on a post at one side",
-   "curioTypes": [
-    "Healer",
-    "Rescue",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Offering pier",
-   "look": "the walking ground is the plank deck of a long pier, filling the bottom quarter from edge to edge; behind it the still lake, a small roofed shrine at the pier's far end hung with lanterns",
-   "curioTypes": [
-    "Shrine",
-    "Lucky find",
-    "Curse"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Pilgrim camp",
-   "look": "the walking ground is trodden grass; behind it pilgrims' tents and a cold fire ring, prayer ribbons on lines between birches",
-   "curioTypes": [
-    "Healer",
-    "Capture",
-    "Forage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Island causeway",
-   "look": "the walking ground is a stone causeway, filling the bottom quarter from edge to edge; behind it the lake on both sides and a small island with one great pine",
-   "curioTypes": [
-    "Barrier",
-    "Harvest",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Lantern makers' shed",
-   "look": "the walking ground is the board floor of an open shed; behind it racks of paper lanterns drying, pots of paste and bundles of split bamboo",
-   "curioTypes": [
-    "Shrine",
-    "Harvest",
-    "Blessing"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Mist cove",
-   "look": "the walking ground is dark wet sand; behind it a small cove filled with mist, half-sunk standing stones in the shallows",
-   "curioTypes": [
-    "Trap",
-    "Curse",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Sacred grove",
-   "look": "the walking ground is a mossy clearing; behind it a ring of enormous ancient trees, their roots hung with offerings and antlers at the sides, soft light falling through",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Lake shrine",
-   "look": "the walking ground is the polished plank floor of a shrine on stilts, filling the bottom quarter from edge to edge; behind it carved spirit screens at the sides, the open lake beyond, offering tables piled at the left and right",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Waterside",
+  "enemy": "Spirits",
+  "location": "The holy lake",
+  "curios": [
+    {
+      "name": "Wishing basin of coins",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a round carved stone basin on a short pedestal, brimming with clear water, its bottom heaped with thrown silver and gold coins, a wreath of white flowers on its rim",
+      "opened": "the same stone basin of clear water with its bottom bare, the flower wreath still on the rim",
+      "skills": [
+        "Spirit",
+        "Roguery",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Box on a reed raft",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a small raft of bound green reeds pulled up onto pebbles, a sealed carved wooden box on it under a ring of wilted flowers and a paper lantern",
+      "opened": "the same reed raft on the pebbles with the flowers and the paper lantern left, the box gone",
+      "skills": [
+        "Nature",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Bather in a ring of antlers",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit, curvy woman in a wet clinging linen shift sitting cross-legged inside a ring of antlers stuck upright in the ground, the antler tips glowing pale, eyes closed, wet hair over her face",
+      "opened": "the same ring of antlers with their glow gone, a few pulled out and laid flat, nobody inside",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Offering thief at the sack",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bare-chested man in muddy breeches crouched beside a heap of offerings, stuffing carved charms and coins into a sack, hood pulled low over his face",
+      "opened": "the same man sitting by the offering heap with his wrists roped behind him and his ankles tied, a cloth gag in his mouth, the sack beside him",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Wisp in a glass jar",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "small",
+      "look": "a big round glass jar on a carved wooden stand, a pale glowing wisp of light curled inside it, the jar lid bound with a red cord",
+      "opened": "the same glass jar on its stand with the lid off, clear and empty, the red cord hanging",
+      "skills": [
+        "Magic",
+        "Spirit",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Eel basket",
+      "holds": [
+        "goods"
+      ],
+      "type": "Forage",
+      "form": "object",
+      "size": "medium",
+      "look": "a long woven wicker eel trap set on its side on the pebbles, packed with fat silver eels, a coil of reed rope tied to its mouth",
+      "opened": "the same wicker eel trap tipped open and empty, the reed rope coiled beside it",
+      "skills": [
+        "Survival",
+        "Cooking",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Lantern altar",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "large",
+      "look": "a low painted wooden altar table laid with folded paper lanterns, carved bone charms and a small silver bowl holding a jade pendant",
+      "opened": "the same altar table with its lanterns and charms in place, the silver bowl empty",
+      "skills": [
+        "Spirit",
+        "Artistry",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Hermit with a healing gourd",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad, bearded bare-chested man with a hairy chest sitting cross-legged on a reed mat, a big carved gourd of herb water in his hands, bundles of dried herbs beside him",
+      "opened": "the same reed mat with the gourd left on it empty, the herb bundles gone, nobody there",
+      "skills": [
+        "Spirit",
+        "Doctor",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Thorned spirit fence",
+      "holds": [
+        "injure"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "large",
+      "look": "a short ring of tall sharpened stakes woven through with thorny branches and hung with rattling bone chimes, the thorns long as fingers",
+      "opened": "the same ring of stakes with the thorny branches cut out and heaped beside it, the bone chimes taken down",
+      "skills": [
+        "Nature",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Lake totem",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "large",
+      "look": "a painted totem pole about two people tall with a carved fish head, a heron and a stag with real antlers on top, offerings of fish and flowers at its foot",
+      "opened": "the same painted totem pole with fresh offerings laid at its foot, its paint brushed bright",
+      "skills": [
+        "Spirit",
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Broken lantern heap",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of smashed paper lanterns and snuffed candles round a cracked stone offering bowl, the paper torn and stained dark",
+      "opened": "the same cracked offering bowl with the torn lanterns cleared away and one new paper lantern standing lit in it",
+      "skills": [
+        "Spirit",
+        "Artistry",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Veil of hanging reeds",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "two carved posts with a thick curtain of hanging dried reeds and shells strung between them, the reed strands glowing faintly",
+      "opened": "the same two carved posts with the reed curtain parted and tied back to each post, the glow gone",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Mossy stone that is a turtle",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge snapping turtle lying still, its domed shell grown over with green moss and weed so it looks like a stone, its hooked beak just showing",
+      "opened": "the same mossy-shelled turtle drawn fully into its shell and lying quiet, a stick wedged in front of its beak",
+      "skills": [
+        "Animal Handling",
+        "Nature"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Lantern shore",
+      "look": "the walking ground is a smooth pebble shore; behind it the still lake covered with floating paper lanterns, wooded hills on the far side",
+      "curioTypes": [
+        "Stash",
+        "Lucky find",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Totem walk",
+      "look": "the walking ground is a mossy path; behind it a line of carved totem poles with fish and stag heads, offerings heaped at their feet",
+      "curioTypes": [
+        "Blessing",
+        "Barrier",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Reed boardwalk",
+      "look": "the walking ground is a boardwalk through the reeds, its planks filling the bottom quarter from edge to edge; behind it tall reeds and still water",
+      "curioTypes": [
+        "Forage",
+        "Lurker",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Antler grove",
+      "look": "the walking ground is soft moss among roots; behind it old birches with antlers grown into their bark, offerings tied to the low branches",
+      "curioTypes": [
+        "Harvest",
+        "Curse",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bathing steps",
+      "look": "the walking ground is the broad top step of stone steps down into the lake, filling the bottom quarter from edge to edge; behind it clear still water, a stone lantern on a post at one side",
+      "curioTypes": [
+        "Healer",
+        "Rescue",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Offering pier",
+      "look": "the walking ground is the plank deck of a long pier, filling the bottom quarter from edge to edge; behind it the still lake, a small roofed shrine at the pier's far end hung with lanterns",
+      "curioTypes": [
+        "Shrine",
+        "Lucky find",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Pilgrim camp",
+      "look": "the walking ground is trodden grass; behind it pilgrims' tents and a cold fire ring, prayer ribbons on lines between birches",
+      "curioTypes": [
+        "Healer",
+        "Capture",
+        "Forage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Island causeway",
+      "look": "the walking ground is a stone causeway, filling the bottom quarter from edge to edge; behind it the lake on both sides and a small island with one great pine",
+      "curioTypes": [
+        "Barrier",
+        "Harvest",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Lantern makers' shed",
+      "look": "the walking ground is the board floor of an open shed; behind it racks of paper lanterns drying, pots of paste and bundles of split bamboo",
+      "curioTypes": [
+        "Shrine",
+        "Harvest",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Mist cove",
+      "look": "the walking ground is dark wet sand; behind it a small cove filled with mist, half-sunk standing stones in the shallows",
+      "curioTypes": [
+        "Trap",
+        "Curse",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sacred grove",
+      "look": "the walking ground is a mossy clearing; behind it a ring of enormous ancient trees, their roots hung with offerings and antlers at the sides, soft light falling through",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Lake shrine",
+      "look": "the walking ground is the polished plank floor of a shrine on stilts, filling the bottom quarter from edge to edge; behind it carved spirit screens at the sides, the open lake beyond, offering tables piled at the left and right",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {}
 }

@@ -1,348 +1,360 @@
 {
- "locationType": "Waterside",
- "enemy": "Bandits",
- "location": "The pirate cove",
- "curios": [
-  {
-   "name": "Half-dug sea chest",
-   "holds": [
-    "gold",
-    "item"
-   ],
-   "type": "Hidden treasure",
-   "form": "object",
-   "size": "medium",
-   "look": "a brass-cornered sea chest half dug out of white sand, a spade stuck upright beside it, a heavy padlock on its hasp and a gold chain showing under the lid",
-   "opened": "the same sea chest in its dug hole with its lid thrown open, empty, the spade beside it",
-   "skills": [
-    "Mining",
-    "Roguery",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Box in a seaweed heap",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a heap of washed-up brown seaweed with a cracked cork float in it, a small sealed tar-coated box half buried in the weed",
-   "opened": "the same seaweed heap pulled apart, the cork float left, the box gone",
-   "skills": [
-    "Nature",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Pirate fed up with the captain",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit, curvy woman pirate in a loose open-necked shirt and a sash sitting on a rum barrel, a packed sea bag at her feet, a bandana pulled low over her eyes",
-   "opened": "the same rum barrel with a dropped bandana on its lid, the sea bag gone, nobody there",
-   "skills": [
-    "Negotiation",
-    "Leadership",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Quartermaster asleep on the barrels",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a hairy-chested hunk in an open waistcoat asleep slumped against a row of rum barrels, head tipped back, eyes closed, mouth open in a snore, a ring of keys on his belt",
-   "opened": "the same man now awake, sitting against the barrels tied hand and foot with rope, a cloth gag in his mouth, glaring, the keys gone from his belt",
-   "skills": [
-    "Roguery",
-    "Alchemy",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Stack of ebony logs",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a stack of short black ebony logs bound with rope on two wooden chocks, the cut ends gleaming dark",
-   "opened": "the same two wooden chocks with only one split ebony log left on them, rope cut",
-   "skills": [
-    "Crafting",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Smuggled tea chests",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a stack of painted wooden tea chests with brass corners and tall cones of sugar wrapped in blue paper, tied under a fishing net",
-   "opened": "the same spot with one tea chest left, its lid off and empty, the net pulled aside",
-   "skills": [
-    "Negotiation",
-    "Cooking",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Turtle soup fire",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "medium",
-   "look": "a driftwood fire in a ring of stones, a big turtle shell full of steaming soup set on the coals, a jug of rum and coconut cups beside it",
-   "opened": "the same stone ring with the fire burned to embers, the turtle shell empty, the rum jug on its side",
-   "skills": [
-    "Cooking",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Rat-gnawed sail heap",
-   "holds": [
-    "injure"
-   ],
-   "type": "Vermin",
-   "form": "object",
-   "size": "medium",
-   "look": "a heap of old grey sails gnawed full of holes, alive with brown ship rats with bright eyes, droppings round it",
-   "opened": "the same heap of old sails, quiet, a dead rat or two at its edge and a terrier's rope collar beside it",
-   "skills": [
-    "Animal Handling",
-    "Nature",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Cutlass barrel",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "a barrel bristling with cutlasses, boarding axes and a few short bows standing hilt up, a bucket of whetstones beside it",
-   "opened": "the same barrel with only two rusty cutlasses left standing in it",
-   "skills": [
-    "Melee",
-    "Smithing",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Weevilled hardtack crate",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Sickness",
-   "form": "object",
-   "size": "medium",
-   "look": "an open crate of hard ship's biscuit crawling with black weevils, a tin mug of green water on its lid",
-   "opened": "the same crate nailed shut, the mug tipped out on the sand",
-   "skills": [
-    "Cooking",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Palisade gate with a ship's bell",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a short palisade of sharpened logs with a locked plank gate in it, torn red rags and gull skulls nailed on the gate, a brass ship's bell on its post",
-   "opened": "the same short palisade with its plank gate standing open, the lock hanging",
-   "skills": [
-    "Roguery",
-    "Intimidation",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Shark-jaw trap",
-   "holds": [
-    "wound"
-   ],
-   "type": "Trap",
-   "form": "object",
-   "size": "small",
-   "look": "a huge dried shark jaw set open flat on the sand, rows of jagged white teeth pointing up, its jaws propped open on a bent whalebone spring",
-   "opened": "the same shark jaw snapped shut on a piece of driftwood, harmless",
-   "skills": [
-    "Crafting",
-    "Ranged"
-   ]
+  "locationType": "Waterside",
+  "enemy": "Bandits",
+  "location": "The pirate cove",
+  "curios": [
+    {
+      "name": "Half-dug sea chest",
+      "holds": [
+        "gold",
+        "item"
+      ],
+      "type": "Hidden treasure",
+      "form": "object",
+      "size": "medium",
+      "look": "a brass-cornered sea chest half dug out of white sand, a spade stuck upright beside it, a heavy padlock on its hasp and a gold chain showing under the lid",
+      "opened": "the same sea chest in its dug hole with its lid thrown open, empty, the spade beside it",
+      "skills": [
+        "Mining",
+        "Roguery",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Box in a seaweed heap",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of washed-up brown seaweed with a cracked cork float in it, a small sealed tar-coated box half buried in the weed",
+      "opened": "the same seaweed heap pulled apart, the cork float left, the box gone",
+      "skills": [
+        "Nature",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Pirate fed up with the captain",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit, curvy woman pirate in a loose open-necked shirt and a sash sitting on a rum barrel, a packed sea bag at her feet, a bandana pulled low over her eyes",
+      "opened": "the same rum barrel with a dropped bandana on its lid, the sea bag gone, nobody there",
+      "skills": [
+        "Negotiation",
+        "Leadership",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Quartermaster asleep on the barrels",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a hairy-chested hunk in an open waistcoat asleep slumped against a row of rum barrels, head tipped back, eyes closed, mouth open in a snore, a ring of keys on his belt",
+      "opened": "the same man now awake, sitting against the barrels tied hand and foot with rope, a cloth gag in his mouth, glaring, the keys gone from his belt",
+      "skills": [
+        "Roguery",
+        "Alchemy",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Stack of ebony logs",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a stack of short black ebony logs bound with rope on two wooden chocks, the cut ends gleaming dark",
+      "opened": "the same two wooden chocks with only one split ebony log left on them, rope cut",
+      "skills": [
+        "Crafting",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Smuggled tea chests",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a stack of painted wooden tea chests with brass corners and tall cones of sugar wrapped in blue paper, tied under a fishing net",
+      "opened": "the same spot with one tea chest left, its lid off and empty, the net pulled aside",
+      "skills": [
+        "Negotiation",
+        "Cooking",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Turtle soup fire",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a driftwood fire in a ring of stones, a big turtle shell full of steaming soup set on the coals, a jug of rum and coconut cups beside it",
+      "opened": "the same stone ring with the fire burned to embers, the turtle shell empty, the rum jug on its side",
+      "skills": [
+        "Cooking",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Rat-gnawed sail heap",
+      "holds": [
+        "injure"
+      ],
+      "type": "Vermin",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of old grey sails gnawed full of holes, alive with brown ship rats with bright eyes, droppings round it",
+      "opened": "the same heap of old sails, quiet, a dead rat or two at its edge and a terrier's rope collar beside it",
+      "skills": [
+        "Animal Handling",
+        "Nature",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Cutlass barrel",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a barrel bristling with cutlasses, boarding axes and a few short bows standing hilt up, a bucket of whetstones beside it",
+      "opened": "the same barrel with only two rusty cutlasses left standing in it",
+      "skills": [
+        "Melee",
+        "Smithing",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Weevilled hardtack crate",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "an open crate of hard ship's biscuit crawling with black weevils, a tin mug of green water on its lid",
+      "opened": "the same crate nailed shut, the mug tipped out on the sand",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Palisade gate with a ship's bell",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a short palisade of sharpened logs with a locked plank gate in it, torn red rags and gull skulls nailed on the gate, a brass ship's bell on its post",
+      "opened": "the same short palisade with its plank gate standing open, the lock hanging",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Shark-jaw trap",
+      "holds": [
+        "wound"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "small",
+      "look": "a huge dried shark jaw set open flat on the sand, rows of jagged white teeth pointing up, its jaws propped open on a bent whalebone spring",
+      "opened": "the same shark jaw snapped shut on a piece of driftwood, harmless",
+      "skills": [
+        "Crafting",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Harbour mouth",
+      "look": "the walking ground is a sandy beach at the harbour mouth; behind it a narrow entrance between cliffs, a sloop at anchor in the calm water",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Pirate jetty",
+      "look": "the walking ground is a plank jetty, filling the bottom quarter from edge to edge; behind it a sloop moored at the jetty's far edge, crates and rope coils along it",
+      "curioTypes": [
+        "Storage",
+        "Capture",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Lean-to camp",
+      "look": "the walking ground is trampled sand; behind it lean-tos of sailcloth and driftwood, hammocks between palms, a cookfire",
+      "curioTypes": [
+        "Rest spot",
+        "Hire",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Careening beach",
+      "look": "the walking ground is wet sand; behind it a ship hauled over on its side for scraping, its hull green with weed, tar pots smoking",
+      "curioTypes": [
+        "Harvest",
+        "Sickness",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Palm grove",
+      "look": "the walking ground is a sandy path; behind it leaning palms, a rope swing on one, parrots in the fronds",
+      "curioTypes": [
+        "Hidden treasure",
+        "Lucky find",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Loot cave",
+      "look": "the walking ground is the sandy floor of a cave; behind it loot piled in heaps, chests, bolts of silk and a candle on a barrel",
+      "curioTypes": [
+        "Storage",
+        "Hidden treasure",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Shack tavern",
+      "look": "the walking ground is a plank boardwalk, filling the bottom quarter from edge to edge; behind it a shack tavern with wanted posters by its door, rum barrels on the porch",
+      "curioTypes": [
+        "Hire",
+        "Barrier",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Lookout rock",
+      "look": "the walking ground is a flat rock top, filling the bottom quarter from edge to edge; behind it the open sea, a spyglass on a tripod and a flag pole at one side",
+      "curioTypes": [
+        "Arms cache",
+        "Trap",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Ships' graveyard",
+      "look": "the walking ground is shingle; behind it the rotting hulls of captured ships stripped bare, their masts sawn off",
+      "curioTypes": [
+        "Harvest",
+        "Vermin",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Smugglers' stair",
+      "look": "the walking ground is a broad landing on rock-cut steps; behind it the steps climbing to a hidden door in the cliff, lanterns on hooks",
+      "curioTypes": [
+        "Barrier",
+        "Storage",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Smugglers' den",
+      "look": "the walking ground is the stone floor of a cave den; behind it a long table with rum and cards at the left side, hammocks and chests at the right side, lanterns on the rock",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Captain's cabin",
+      "look": "the walking ground is the plank deck of a beached galleon's great cabin, filling the bottom quarter from edge to edge; behind it stern windows onto the cove, a captain's chair at the left side, maps and loot at the right side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {
+    "Vermin": "a nest or heap of stinging, biting or draining creatures: leeches, sand-fleas, jellyfish, urchins, rats (the image model refuses rigged weapons, E-0398 v25)"
   }
- ],
- "rooms": [
-  {
-   "name": "Harbour mouth",
-   "look": "the walking ground is a sandy beach at the harbour mouth; behind it a narrow entrance between cliffs, a sloop at anchor in the calm water",
-   "curioTypes": [
-    "Lucky find",
-    "Barrier",
-    "Trap"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Pirate jetty",
-   "look": "the walking ground is a plank jetty, filling the bottom quarter from edge to edge; behind it a sloop moored at the jetty's far edge, crates and rope coils along it",
-   "curioTypes": [
-    "Storage",
-    "Capture",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Lean-to camp",
-   "look": "the walking ground is trampled sand; behind it lean-tos of sailcloth and driftwood, hammocks between palms, a cookfire",
-   "curioTypes": [
-    "Rest spot",
-    "Hire",
-    "Vermin"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Careening beach",
-   "look": "the walking ground is wet sand; behind it a ship hauled over on its side for scraping, its hull green with weed, tar pots smoking",
-   "curioTypes": [
-    "Harvest",
-    "Sickness",
-    "Trap"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Palm grove",
-   "look": "the walking ground is a sandy path; behind it leaning palms, a rope swing on one, parrots in the fronds",
-   "curioTypes": [
-    "Hidden treasure",
-    "Lucky find",
-    "Rest spot"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Loot cave",
-   "look": "the walking ground is the sandy floor of a cave; behind it loot piled in heaps, chests, bolts of silk and a candle on a barrel",
-   "curioTypes": [
-    "Storage",
-    "Hidden treasure",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Shack tavern",
-   "look": "the walking ground is a plank boardwalk, filling the bottom quarter from edge to edge; behind it a shack tavern with wanted posters by its door, rum barrels on the porch",
-   "curioTypes": [
-    "Hire",
-    "Barrier",
-    "Sickness"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Lookout rock",
-   "look": "the walking ground is a flat rock top, filling the bottom quarter from edge to edge; behind it the open sea, a spyglass on a tripod and a flag pole at one side",
-   "curioTypes": [
-    "Arms cache",
-    "Trap",
-    "Vermin"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Ships' graveyard",
-   "look": "the walking ground is shingle; behind it the rotting hulls of captured ships stripped bare, their masts sawn off",
-   "curioTypes": [
-    "Harvest",
-    "Vermin",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Smugglers' stair",
-   "look": "the walking ground is a broad landing on rock-cut steps; behind it the steps climbing to a hidden door in the cliff, lanterns on hooks",
-   "curioTypes": [
-    "Barrier",
-    "Storage",
-    "Rest spot"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Smugglers' den",
-   "look": "the walking ground is the stone floor of a cave den; behind it a long table with rum and cards at the left side, hammocks and chests at the right side, lanterns on the rock",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Captain's cabin",
-   "look": "the walking ground is the plank deck of a beached galleon's great cabin, filling the bottom quarter from edge to edge; behind it stern windows onto the cove, a captain's chair at the left side, maps and loot at the right side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {
-  "Vermin": "a nest or heap of stinging, biting or draining creatures: leeches, sand-fleas, jellyfish, urchins, rats (the image model refuses rigged weapons, E-0398 v25)"
- }
 }

@@ -1,400 +1,414 @@
 {
- "locationType": "Settlement",
- "enemy": "Vampires",
- "location": "The shuttered town",
- "curios": [
-  {
-   "name": "Garlic-hung strongbox",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "small",
-   "look": "a squat iron strongbox on short feet, braids of garlic and a string of little silver bells looped round it, a heavy padlock on its front",
-   "opened": "the same strongbox with its lid thrown open and empty, the garlic braids cut and lying beside it",
-   "skills": [
-    "Roguery",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Box on a charm-seller's barrow",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a peddler's two-wheeled barrow hung all over with garlic braids, little round mirrors and hawthorn twigs, a small sealed coffer tied under the charms in its bed",
-   "opened": "the same barrow with its charms hanging tangled, the cord cut and the coffer gone from its bed",
-   "skills": [
-    "Roguery",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Woman in a salt circle",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a laced corset vest and long dark skirt kneeling inside a ring of poured white salt, a lit lantern held close, black bats circling just over her head, her face turned away under loose dark hair",
-   "opened": "the same ring of poured salt with the lantern standing in it, nobody there",
-   "skills": [
-    "Spirit",
-    "Ranged",
-    "Animal Handling"
-   ]
-  },
-  {
-   "name": "Hunter out of silver",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad-shouldered muscular man in a long black leather coat open over a bare chest, sitting on a travelling chest, his wide hat tipped low over his face, a string of garlic and an empty silver flask beside him",
-   "opened": "the same travelling chest with the string of garlic left on its lid, nobody there",
-   "skills": [
-    "Negotiation",
-    "Lore",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Coffin-maker for the night folk",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit curvy woman in a leather apron over a low-cut shirt, sleeves rolled, sitting on a trestle with a half-made coffin lid across her knees, a wood plane in her hands, sawdust round her boots",
-   "opened": "the same woman sitting on the trestle with her wrists roped in front of her, the coffin lid and the plane on the ground beside her",
-   "skills": [
-    "Intimidation",
-    "Roguery",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Ash in a sun-struck coffin",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a scorched open coffin on two trestles, a heap of fine grey ash in the shape of a lying body inside it, a blackened silver ring in the ash",
-   "opened": "the same scorched coffin on its trestles, swept clean of ash",
-   "skills": [
-    "Alchemy",
-    "Magic",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Garlic and candle cart",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a wooden handcart heaped with braided garlic, sacks of salt and bundles of tallow candles tied with string",
-   "opened": "the same handcart nearly empty, a few garlic cloves and one candle stub in its bed",
-   "skills": [
-    "Cooking",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Left-behind hunter's case",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "small",
-   "look": "a long black leather case lying open on a wooden stool, silver clasps, a velvet-lined tray of glass vials and a silver hand mirror inside",
-   "opened": "the same leather case on the stool, its velvet tray empty",
-   "skills": [
-    "Lore",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Warded sickbed",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "large",
-   "look": "a narrow wooden cot ringed by tall white candles and garlic braids, a warm wool blanket on it and a steaming bowl of broth on a stool beside it",
-   "opened": "the same cot with the blanket thrown back, the candles burned down to stubs, the bowl empty",
-   "skills": [
-    "Doctor",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Bat-filled hearse",
-   "holds": [
-    "injure"
-   ],
-   "type": "Vermin",
-   "form": "object",
-   "size": "large",
-   "look": "a black hearse carriage with glass sides and black plumes, its glass box crowded inside with hanging black bats, a few bats clinging to its roof",
-   "opened": "the same black hearse with its glass door open, empty and quiet, droppings on its floor",
-   "skills": [
-    "Animal Handling",
-    "Nature",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Bundle of hawthorn stakes",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "a chopping stump with a big bundle of fresh-cut sharpened hawthorn stakes tied with twine, a wooden mallet and a pail of holy water beside it",
-   "opened": "the same stump with the twine cut, only a few stakes left lying by the mallet",
-   "skills": [
-    "Crafting",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Mourning bier with red candles",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "large",
-   "look": "a funeral bier draped in black cloth, ringed by burning blood-red candles, a black banner on a pole at its head",
-   "opened": "the same black bier with the candles snuffed to cold black wicks, the banner pole laid down across it",
-   "skills": [
-    "Spirit",
-    "Lore",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Charm-hung hurdles",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "three tall woven wicker hurdles lashed together in a row, hung thick with garlic braids, little silver charms and hawthorn twigs",
-   "opened": "the same three hurdles cut apart, one dragged aside to leave a gap, the charms scattered",
-   "skills": [
-    "Athletics",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Curtained sedan chair",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "large",
-   "look": "a black lacquered sedan chair with its velvet curtains drawn, a pale long-nailed hand resting on its window ledge",
-   "opened": "the same sedan chair with its curtains torn open, empty, a stake driven through its seat",
-   "skills": [
-    "Spirit",
-    "Melee",
-    "Ranged"
-   ]
+  "locationType": "Settlement",
+  "enemy": "Vampires",
+  "location": "The shuttered town",
+  "curios": [
+    {
+      "name": "Garlic-hung strongbox",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a squat iron strongbox on short feet, braids of garlic and a string of little silver bells looped round it, a heavy padlock on its front",
+      "opened": "the same strongbox with its lid thrown open and empty, the garlic braids cut and lying beside it",
+      "skills": [
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Box on a charm-seller's barrow",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a peddler's two-wheeled barrow hung all over with garlic braids, little round mirrors and hawthorn twigs, a small sealed coffer tied under the charms in its bed",
+      "opened": "the same barrow with its charms hanging tangled, the cord cut and the coffer gone from its bed",
+      "skills": [
+        "Roguery",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Woman in a salt circle",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a laced corset vest and long dark skirt kneeling inside a ring of poured white salt, a lit lantern held close, black bats circling just over her head, her face turned away under loose dark hair",
+      "opened": "the same ring of poured salt with the lantern standing in it, nobody there",
+      "skills": [
+        "Spirit",
+        "Ranged",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Hunter out of silver",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad-shouldered muscular man in a long black leather coat open over a bare chest, sitting on a travelling chest, his wide hat tipped low over his face, a string of garlic and an empty silver flask beside him",
+      "opened": "the same travelling chest with the string of garlic left on its lid, nobody there",
+      "skills": [
+        "Negotiation",
+        "Lore",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Coffin-maker for the night folk",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit curvy woman in a leather apron over a low-cut shirt, sleeves rolled, sitting on a trestle with a half-made coffin lid across her knees, a wood plane in her hands, sawdust round her boots",
+      "opened": "the same woman sitting on the trestle with her wrists roped in front of her, the coffin lid and the plane on the ground beside her",
+      "skills": [
+        "Intimidation",
+        "Roguery",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Ash in a sun-struck coffin",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a scorched open coffin on two trestles, a heap of fine grey ash in the shape of a lying body inside it, a blackened silver ring in the ash",
+      "opened": "the same scorched coffin on its trestles, swept clean of ash",
+      "skills": [
+        "Alchemy",
+        "Magic",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Garlic and candle cart",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden handcart heaped with braided garlic, sacks of salt and bundles of tallow candles tied with string",
+      "opened": "the same handcart nearly empty, a few garlic cloves and one candle stub in its bed",
+      "skills": [
+        "Cooking",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Left-behind hunter's case",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a long black leather case lying open on a wooden stool, silver clasps, a velvet-lined tray of glass vials and a silver hand mirror inside",
+      "opened": "the same leather case on the stool, its velvet tray empty",
+      "skills": [
+        "Lore",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Warded sickbed",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a narrow wooden cot ringed by tall white candles and garlic braids, a warm wool blanket on it and a steaming bowl of broth on a stool beside it",
+      "opened": "the same cot with the blanket thrown back, the candles burned down to stubs, the bowl empty",
+      "skills": [
+        "Doctor",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Bat-filled hearse",
+      "holds": [
+        "injure"
+      ],
+      "type": "Vermin",
+      "form": "object",
+      "size": "large",
+      "look": "a black hearse carriage with glass sides and black plumes, its glass box crowded inside with hanging black bats, a few bats clinging to its roof",
+      "opened": "the same black hearse with its glass door open, empty and quiet, droppings on its floor",
+      "skills": [
+        "Animal Handling",
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Bundle of hawthorn stakes",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a chopping stump with a big bundle of fresh-cut sharpened hawthorn stakes tied with twine, a wooden mallet and a pail of holy water beside it",
+      "opened": "the same stump with the twine cut, only a few stakes left lying by the mallet",
+      "skills": [
+        "Crafting",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Mourning bier with red candles",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "large",
+      "look": "a funeral bier draped in black cloth, ringed by burning blood-red candles, a black banner on a pole at its head",
+      "opened": "the same black bier with the candles snuffed to cold black wicks, the banner pole laid down across it",
+      "skills": [
+        "Spirit",
+        "Lore",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Charm-hung hurdles",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "three tall woven wicker hurdles lashed together in a row, hung thick with garlic braids, little silver charms and hawthorn twigs",
+      "opened": "the same three hurdles cut apart, one dragged aside to leave a gap, the charms scattered",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Curtained sedan chair",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a black lacquered sedan chair with its velvet curtains drawn, a pale long-nailed hand resting on its window ledge",
+      "opened": "the same sedan chair with its curtains torn open, empty, a stake driven through its seat",
+      "skills": [
+        "Spirit",
+        "Melee",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Dusk street",
+      "look": "the walking ground is a cobbled street at dusk; behind it tall narrow houses with every shutter barred, garlic braids and little charms nailed over each door",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Empty market",
+      "look": "the walking ground is the cobbles of an empty market square; behind it covered stalls with their awnings rolled down, a stone well-house at one side, black banners hung from upper windows",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Undertaker's yard",
+      "look": "the walking ground is a sawdust-strewn yard; behind it the undertaker's open workshop, coffins stacked on end against its wall, planks on trestles",
+      "curioTypes": [
+        "Capture",
+        "Harvest",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Church square",
+      "look": "the walking ground is the flagstones before the church; behind it the church front with its doors chained, the belfry empty, bats hanging under the eaves",
+      "curioTypes": [
+        "Vermin",
+        "Arms cache",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Apothecary steps",
+      "look": "the walking ground is a broad lane of shallow steps; behind it the apothecary's bow window full of bottles, a hanging pestle sign, shuttered doors on either side",
+      "curioTypes": [
+        "Cabinet",
+        "Stash",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sickhouse ward",
+      "look": "the walking ground is the scrubbed floor of a long sickhouse ward; behind it rows of empty cots under small barred windows, garlic strung along the rafters",
+      "curioTypes": [
+        "Rest spot",
+        "Save",
+        "Cabinet",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Watch house",
+      "look": "the walking ground is the yard of the night watch house; behind it a squat stone watch house with a lantern over the door, a bell on a post, spare hurdles stacked by the wall",
+      "curioTypes": [
+        "Arms cache",
+        "Hire",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Inn taproom",
+      "look": "the walking ground is the plank floor of an inn taproom; behind it the bar counter and kegs, shutters nailed over the windows, benches upturned on tables",
+      "curioTypes": [
+        "Hire",
+        "Stash",
+        "Capture",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Town graveyard",
+      "look": "the walking ground is a gravel path through the graveyard; behind it leaning headstones, fresh-dug graves with their earth heaped, a black yew, the church wall",
+      "curioTypes": [
+        "Harvest",
+        "Vermin",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Town bridge",
+      "look": "the walking ground is the broad stone deck of the town bridge, filling the whole bottom quarter from edge to edge; behind its low parapet the dark river far below and the town's roofs beyond",
+      "curioTypes": [
+        "Barrier",
+        "Lucky find",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Mansion garden",
+      "look": "the walking ground is a weedy gravel path; behind it a tall iron fence and a shuttered town mansion, black banners hanging from its balcony, dead roses on the fence",
+      "curioTypes": [
+        "Curse",
+        "Lurker",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Castle road",
+      "look": "the walking ground is the cobbled switchback road up the castle hill; behind it the town's roofs falling away below, the castle black against the sky above",
+      "curioTypes": [],
+      "hosts": [
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Castle gate",
+      "look": "the walking ground is the cobbled road before the castle; behind it the gatehouse's dark arch with its portcullis raised, black banners on the towers, blood-red candles in the arrow slits",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Great hall",
+      "look": "the walking ground is the long flagstone floor of the castle's great hall; behind it tall arched windows, coffins on biers along the side walls, iron chandeliers of blood-red candles, a high-backed black throne at one side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {
+    "Vermin": "a nest or swarm of stinging or biting creatures: bats, wasps, rats, crows, gulls, snakes (injure; the image model refuses rigged weapons, E-0398 v25)"
   }
- ],
- "rooms": [
-  {
-   "name": "Dusk street",
-   "look": "the walking ground is a cobbled street at dusk; behind it tall narrow houses with every shutter barred, garlic braids and little charms nailed over each door",
-   "curioTypes": [
-    "Lucky find",
-    "Barrier",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Empty market",
-   "look": "the walking ground is the cobbles of an empty market square; behind it covered stalls with their awnings rolled down, a stone well-house at one side, black banners hung from upper windows",
-   "curioTypes": [
-    "Storage",
-    "Lucky find",
-    "Vermin"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Undertaker's yard",
-   "look": "the walking ground is a sawdust-strewn yard; behind it the undertaker's open workshop, coffins stacked on end against its wall, planks on trestles",
-   "curioTypes": [
-    "Capture",
-    "Harvest",
-    "Curse"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Church square",
-   "look": "the walking ground is the flagstones before the church; behind it the church front with its doors chained, the belfry empty, bats hanging under the eaves",
-   "curioTypes": [
-    "Vermin",
-    "Arms cache",
-    "Rest spot"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Apothecary steps",
-   "look": "the walking ground is a broad lane of shallow steps; behind it the apothecary's bow window full of bottles, a hanging pestle sign, shuttered doors on either side",
-   "curioTypes": [
-    "Cabinet",
-    "Stash",
-    "Save"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Sickhouse ward",
-   "look": "the walking ground is the scrubbed floor of a long sickhouse ward; behind it rows of empty cots under small barred windows, garlic strung along the rafters",
-   "curioTypes": [
-    "Rest spot",
-    "Save",
-    "Cabinet",
-    "Curse"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Watch house",
-   "look": "the walking ground is the yard of the night watch house; behind it a squat stone watch house with a lantern over the door, a bell on a post, spare hurdles stacked by the wall",
-   "curioTypes": [
-    "Arms cache",
-    "Hire",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Inn taproom",
-   "look": "the walking ground is the plank floor of an inn taproom; behind it the bar counter and kegs, shutters nailed over the windows, benches upturned on tables",
-   "curioTypes": [
-    "Hire",
-    "Stash",
-    "Capture",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Town graveyard",
-   "look": "the walking ground is a gravel path through the graveyard; behind it leaning headstones, fresh-dug graves with their earth heaped, a black yew, the church wall",
-   "curioTypes": [
-    "Harvest",
-    "Vermin",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Town bridge",
-   "look": "the walking ground is the broad stone deck of the town bridge, filling the whole bottom quarter from edge to edge; behind its low parapet the dark river far below and the town's roofs beyond",
-   "curioTypes": [
-    "Barrier",
-    "Lucky find",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Mansion garden",
-   "look": "the walking ground is a weedy gravel path; behind it a tall iron fence and a shuttered town mansion, black banners hanging from its balcony, dead roses on the fence",
-   "curioTypes": [
-    "Curse",
-    "Lurker",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Castle road",
-   "look": "the walking ground is the cobbled switchback road up the castle hill; behind it the town's roofs falling away below, the castle black against the sky above",
-   "curioTypes": [],
-   "hosts": [
-    "fight"
-   ]
-  },
-  {
-   "name": "Castle gate",
-   "look": "the walking ground is the cobbled road before the castle; behind it the gatehouse's dark arch with its portcullis raised, black banners on the towers, blood-red candles in the arrow slits",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Great hall",
-   "look": "the walking ground is the long flagstone floor of the castle's great hall; behind it tall arched windows, coffins on biers along the side walls, iron chandeliers of blood-red candles, a high-backed black throne at one side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {
-  "Vermin": "a nest or swarm of stinging or biting creatures: bats, wasps, rats, crows, gulls, snakes (injure; the image model refuses rigged weapons, E-0398 v25)"
- }
 }

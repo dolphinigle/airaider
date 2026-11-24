@@ -1,236 +1,424 @@
 {
- "locationType": "Stronghold",
- "enemy": "Vampires",
- "location": "The dark castle",
- "curios": [
-  {
-   "name": "Noble's sarcophagus",
-   "holds": ["gold", "item"],
-   "type": "Hidden treasure",
-   "form": "object",
-   "size": "large",
-   "look": "a long carved grey stone sarcophagus on a low plinth, a robed figure with folded hands carved lying on its heavy dusty lid, a thin crack along the lid's seam with a glint of gold inside",
-   "opened": "the same stone sarcophagus with its heavy lid slid half aside, the inside empty but for dust",
-   "skills": ["Athletics", "Lore", "Artistry", "Mining"]
-  },
-  {
-   "name": "Chained coffer on a plinth",
-   "holds": ["lootbox"],
-   "type": "Treasure room",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high black marble plinth, a small sealed gilded coffer on a red velvet cloth on its top, chained to the plinth with heavy iron links",
-   "opened": "the same black marble plinth with the red velvet cloth on top, the iron chain cut and hanging, the coffer gone",
-   "skills": ["Smithing", "Magic", "Roguery"]
-  },
-  {
-   "name": "Bled prisoner in a cage",
-   "holds": ["recruit"],
-   "type": "Rescue",
-   "form": "person",
-   "size": "large",
-   "look": "a tall iron cage standing on the floor, a pale, broad-shouldered bare-chested figure slumped sitting inside with knees drawn up, head hung low and face hidden by dark hair, bandages round both wrists, a padlock on the cage door",
-   "opened": "the same iron cage with its door hanging open, a cut bandage and an empty tin bowl on its floor, nobody there",
-   "skills": ["Roguery", "Smithing", "Doctor"]
-  },
-  {
-   "name": "Charmed guard",
-   "holds": ["recruit"],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad-shouldered muscular guard in a black tabard over chain mail standing stiffly at attention, a halberd upright in one hand, his face shadowed under an open iron helm, two small bite marks on his bare neck",
-   "opened": "the same spot with the halberd laid on the floor and the black tabard dropped beside it, nobody there",
-   "skills": ["Spirit", "Negotiation", "Leadership"]
-  },
-  {
-   "name": "Dozing steward",
-   "holds": ["captive"],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad-shouldered muscular man in an open-necked black velvet coat asleep slumped in a high-backed wooden chair, head tipped back, eyes closed, mouth open in a snore, a ring of iron keys in his lap, a lit candlestick on the floor beside the chair",
-   "opened": "the same man now awake, sitting in the high-backed chair tied hand and foot to it with rope, a cloth gag in his mouth, glaring, the ring of keys on the floor beside the candlestick",
-   "skills": ["Roguery", "Intimidation", "Alchemy"]
-  },
-  {
-   "name": "Black rose urn",
-   "holds": ["material"],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a big carved stone urn on a short pedestal, a thorny rosebush spilling out of it with dark blood-red roses and black leaves",
-   "opened": "the same stone urn with its rosebush cut back to bare thorny stems, the blooms gone, a few red petals on the floor at its foot",
-   "skills": ["Nature", "Alchemy"]
-  },
-  {
-   "name": "Blood-wine casks",
-   "holds": ["goods"],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "three big dark oak casks with iron hoops lying side by side on a wooden cradle, a brass tap in each, dark red stains running down under the taps",
-   "opened": "the same wooden cradle with two casks gone, one cask left lying on it empty, its tap open",
-   "skills": ["Cooking", "Crafting", "Athletics"]
-  },
-  {
-   "name": "Blood alchemist's bench",
-   "holds": ["item"],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "large",
-   "look": "a long dark wooden workbench with glass alembics and coiled copper tubes, flasks of dark red liquid, a closed leather-bound book and a small locked silver case of vials",
-   "opened": "the same workbench with the small silver case standing open and empty, the glassware pushed aside",
-   "skills": ["Alchemy", "Lore", "Magic"]
-  },
-  {
-   "name": "Chapel font",
-   "holds": ["healing"],
-   "type": "Spring",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high carved stone font on a fluted pedestal, brimming with clear water, a small silver dipper resting on its rim",
-   "opened": "the same stone font with its water down to the bottom of the bowl, the silver dipper lying inside",
-   "skills": ["Spirit", "Doctor"]
-  },
-  {
-   "name": "Bat-filled coffin",
-   "holds": ["injure"],
-   "type": "Vermin",
-   "form": "object",
-   "size": "medium",
-   "look": "an old wooden coffin lying open on two trestles, packed with black bats hanging and huddled inside, a few bats clinging to its rim",
-   "opened": "the same open coffin on its trestles, empty and quiet, a few droppings in its bottom",
-   "skills": ["Animal Handling", "Nature", "Alchemy"]
-  },
-  {
-   "name": "Rack of silver blades",
-   "holds": ["strengthen"],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "a wooden weapon rack holding silver-bladed swords, sharpened wooden stakes and a quiver of silver-tipped crossbow bolts, a string of garlic bulbs hung on its end post",
-   "opened": "the same wooden rack with half its weapons gone, empty pegs showing, a few stakes left leaning in it",
-   "skills": ["Smithing", "Melee", "Ranged"]
-  },
-  {
-   "name": "Blood candle altar",
-   "holds": ["weaken"],
-   "type": "Curse",
-   "form": "object",
-   "size": "medium",
-   "look": "a low black stone altar, a silver bowl of dark blood on its top, ringed with burning blood-red candles, red wax dripped down its sides",
-   "opened": "the same black stone altar with the candles snuffed out to cold black wicks, the silver bowl tipped over and empty",
-   "skills": ["Spirit", "Magic", "Lore"]
-  },
-  {
-   "name": "Chained iron gate",
-   "holds": ["gate"],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "two short square stone pillars with a tall wrought-iron gate between them, its two leaves bound together with a heavy padlocked chain, a carved stone bat on each pillar top",
-   "opened": "the same stone pillars with the wrought-iron gate swung open, the broken chain hanging from one bar",
-   "skills": ["Smithing", "Magic", "Athletics"]
-  },
-  {
-   "name": "Upright coffin",
-   "holds": ["wound"],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a tall black lacquered coffin standing upright, its lid open a finger's width, a pale clawed hand curled round the edge of the lid",
-   "opened": "the same tall black coffin standing upright with its lid shut, a wooden stake hammered through the lid",
-   "skills": ["Spirit", "Melee", "Survival"]
+  "locationType": "Stronghold",
+  "enemy": "Vampires",
+  "location": "The dark castle",
+  "curios": [
+    {
+      "name": "Noble's sarcophagus",
+      "holds": [
+        "gold",
+        "item"
+      ],
+      "type": "Hidden treasure",
+      "form": "object",
+      "size": "large",
+      "look": "a long carved grey stone sarcophagus on a low plinth, a robed figure with folded hands carved lying on its heavy dusty lid, a thin crack along the lid's seam with a glint of gold inside",
+      "opened": "the same stone sarcophagus with its heavy lid slid half aside, the inside empty but for dust",
+      "skills": [
+        "Athletics",
+        "Lore",
+        "Artistry",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Chained coffer on a plinth",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Treasure room",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high black marble plinth, a small sealed gilded coffer on a red velvet cloth on its top, chained to the plinth with heavy iron links",
+      "opened": "the same black marble plinth with the red velvet cloth on top, the iron chain cut and hanging, the coffer gone",
+      "skills": [
+        "Smithing",
+        "Magic",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Bled prisoner in a cage",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a tall iron cage standing on the floor, a pale, broad-shouldered bare-chested figure slumped sitting inside with knees drawn up, head hung low and face hidden by dark hair, bandages round both wrists, a padlock on the cage door",
+      "opened": "the same iron cage with its door hanging open, a cut bandage and an empty tin bowl on its floor, nobody there",
+      "skills": [
+        "Roguery",
+        "Smithing",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Charmed guard",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad-shouldered muscular guard in a black tabard over chain mail standing stiffly at attention, a halberd upright in one hand, his face shadowed under an open iron helm, two small bite marks on his bare neck",
+      "opened": "the same spot with the halberd laid on the floor and the black tabard dropped beside it, nobody there",
+      "skills": [
+        "Spirit",
+        "Negotiation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Dozing steward",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad-shouldered muscular man in an open-necked black velvet coat asleep slumped in a high-backed wooden chair, head tipped back, eyes closed, mouth open in a snore, a ring of iron keys in his lap, a lit candlestick on the floor beside the chair",
+      "opened": "the same man now awake, sitting in the high-backed chair tied hand and foot to it with rope, a cloth gag in his mouth, glaring, the ring of keys on the floor beside the candlestick",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Black rose urn",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a big carved stone urn on a short pedestal, a thorny rosebush spilling out of it with dark blood-red roses and black leaves",
+      "opened": "the same stone urn with its rosebush cut back to bare thorny stems, the blooms gone, a few red petals on the floor at its foot",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Blood-wine casks",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "three big dark oak casks with iron hoops lying side by side on a wooden cradle, a brass tap in each, dark red stains running down under the taps",
+      "opened": "the same wooden cradle with two casks gone, one cask left lying on it empty, its tap open",
+      "skills": [
+        "Cooking",
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Blood alchemist's bench",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "large",
+      "look": "a long dark wooden workbench with glass alembics and coiled copper tubes, flasks of dark red liquid, a closed leather-bound book and a small locked silver case of vials",
+      "opened": "the same workbench with the small silver case standing open and empty, the glassware pushed aside",
+      "skills": [
+        "Alchemy",
+        "Lore",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Chapel font",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high carved stone font on a fluted pedestal, brimming with clear water, a small silver dipper resting on its rim",
+      "opened": "the same stone font with its water down to the bottom of the bowl, the silver dipper lying inside",
+      "skills": [
+        "Spirit",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Bat-filled coffin",
+      "holds": [
+        "injure"
+      ],
+      "type": "Vermin",
+      "form": "object",
+      "size": "medium",
+      "look": "an old wooden coffin lying open on two trestles, packed with black bats hanging and huddled inside, a few bats clinging to its rim",
+      "opened": "the same open coffin on its trestles, empty and quiet, a few droppings in its bottom",
+      "skills": [
+        "Animal Handling",
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Rack of silver blades",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden weapon rack holding silver-bladed swords, sharpened wooden stakes and a quiver of silver-tipped crossbow bolts, a string of garlic bulbs hung on its end post",
+      "opened": "the same wooden rack with half its weapons gone, empty pegs showing, a few stakes left leaning in it",
+      "skills": [
+        "Smithing",
+        "Melee",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Blood candle altar",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a low black stone altar, a silver bowl of dark blood on its top, ringed with burning blood-red candles, red wax dripped down its sides",
+      "opened": "the same black stone altar with the candles snuffed out to cold black wicks, the silver bowl tipped over and empty",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Chained iron gate",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "two short square stone pillars with a tall wrought-iron gate between them, its two leaves bound together with a heavy padlocked chain, a carved stone bat on each pillar top",
+      "opened": "the same stone pillars with the wrought-iron gate swung open, the broken chain hanging from one bar",
+      "skills": [
+        "Smithing",
+        "Magic",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Upright coffin",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall black lacquered coffin standing upright, its lid open a finger's width, a pale clawed hand curled round the edge of the lid",
+      "opened": "the same tall black coffin standing upright with its lid shut, a wooden stake hammered through the lid",
+      "skills": [
+        "Spirit",
+        "Melee",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Castle gate",
+      "look": "the walking ground is the cobbled road before the castle; behind it the gatehouse's dark stone arch with its portcullis raised, an iron brazier burning on either side of the arch, battlemented walls stretching away to both sides",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Outer courtyard",
+      "look": "the walking ground is the worn flagstones of the courtyard; behind it the keep's grey wall with tall shuttered windows glowing with candlelight, a dry stone fountain at the back, a stable door at one side and iron lanterns on posts",
+      "curioTypes": [
+        "Rescue",
+        "Harvest",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Rose garden",
+      "look": "the walking ground is a raked gravel path; behind it beds of dark red roses and clipped black yews, a low stone wall with a weathered statue and iron lanterns on it, the castle's towers rising beyond",
+      "curioTypes": [
+        "Harvest",
+        "Spring",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Great hall",
+      "look": "the walking ground is the long flagstone floor of the hall; behind it tall arched windows high in the back wall, a great stone hearth with a fire at the left side, a long feast table laid with silver at the right side, iron chandeliers of candles hanging from the dark beams",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Throne room",
+      "look": "the walking ground is a red carpet running along a black marble floor; behind it tall narrow arched windows in the back wall, a stepped dais at the right side with a high-backed black throne on it, tall iron candelabra with lit candles at both sides",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Chapel",
+      "look": "the walking ground is the flagstone aisle of a chapel; behind it rows of toppled wooden pews, a bare stone altar under a tall pointed window, candles burning on iron stands beside it",
+      "curioTypes": [
+        "Spring",
+        "Curse",
+        "Hidden treasure",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Crypt",
+      "look": "the walking ground is the stone floor of a low vaulted crypt; behind it stone tombs on low plinths and walls of burial niches with candles set in them, a narrow stair climbing out at one side",
+      "curioTypes": [
+        "Hidden treasure",
+        "Vermin",
+        "Barrier",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Wine cellar",
+      "look": "the walking ground is the packed-earth floor of a brick-vaulted cellar; behind it racks of great oak casks along the walls, a lantern hanging from a hook in the vault, a small barred window high in the back wall",
+      "curioTypes": [
+        "Storage",
+        "Capture",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Dungeon",
+      "look": "the walking ground is the damp stone floor of a dungeon corridor; behind it a row of cells with iron-barred doors, chains hanging on the walls, torches burning in iron brackets between the cells",
+      "curioTypes": [
+        "Rescue",
+        "Capture",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Portrait gallery",
+      "look": "the walking ground is a long runner carpet on a polished wooden floor; behind it gilt-framed portraits along the back wall between tall arched windows with drawn-back velvet curtains, candle sconces between the frames",
+      "curioTypes": [
+        "Treasure room",
+        "Hire",
+        "Curse",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Blood laboratory",
+      "look": "the walking ground is the stone floor of a round tower workroom; behind it shelves of glass jars and bottles on the curved wall, a brick furnace with a glowing mouth at one side, a round window, a brass lamp hanging on a chain",
+      "curioTypes": [
+        "Cabinet",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Armoury",
+      "look": "the walking ground is the flagstone floor of the armoury; behind it rows of armour stands and wall racks of halberds and shields, a forge with glowing coals at one side, a narrow arrow-slit window in the back wall",
+      "curioTypes": [
+        "Arms cache",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Battlements",
+      "look": "the walking ground is the broad stone wall-walk of the castle wall, its deck filling the whole bottom quarter from edge to edge; behind it the crenellated parapet with a brazier set in one gap, beyond the parapet the land falling away to a dark forested valley far below, a round tower with a lit doorway at one side",
+      "curioTypes": [
+        "Arms cache",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Treasury",
+      "look": "the walking ground is the flagstone floor of a stone vault; behind it a heavy iron-banded door and stone shelves of locked chests and silver plate, a thick candle burning on an iron stand at each side, a small barred window high in the back wall",
+      "curioTypes": [
+        "Treasure room",
+        "Hidden treasure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {
+    "Vermin": "a nest of stinging or biting creatures: hornets, ants, rats, bats (the image model refuses rigged weapons, E-0398 v25)"
   }
- ],
- "rooms": [
-  {
-   "name": "Castle gate",
-   "look": "the walking ground is the cobbled road before the castle; behind it the gatehouse's dark stone arch with its portcullis raised, an iron brazier burning on either side of the arch, battlemented walls stretching away to both sides",
-   "curioTypes": ["Hire", "Capture", "Arms cache"],
-   "hosts": ["curio", "fight"]
-  },
-  {
-   "name": "Outer courtyard",
-   "look": "the walking ground is the worn flagstones of the courtyard; behind it the keep's grey wall with tall shuttered windows glowing with candlelight, a dry stone fountain at the back, a stable door at one side and iron lanterns on posts",
-   "curioTypes": ["Rescue", "Harvest", "Storage"],
-   "hosts": ["curio", "fight"]
-  },
-  {
-   "name": "Rose garden",
-   "look": "the walking ground is a raked gravel path; behind it beds of dark red roses and clipped black yews, a low stone wall with a weathered statue and iron lanterns on it, the castle's towers rising beyond",
-   "curioTypes": ["Harvest", "Spring", "Barrier"],
-   "hosts": ["curio", "fight"]
-  },
-  {
-   "name": "Great hall",
-   "look": "the walking ground is the long flagstone floor of the hall; behind it tall arched windows high in the back wall, a great stone hearth with a fire at the left side, a long feast table laid with silver at the right side, iron chandeliers of candles hanging from the dark beams",
-   "curioTypes": [],
-   "hosts": ["fight", "boss"]
-  },
-  {
-   "name": "Throne room",
-   "look": "the walking ground is a red carpet running along a black marble floor; behind it tall narrow arched windows in the back wall, a stepped dais at the right side with a high-backed black throne on it, tall iron candelabra with lit candles at both sides",
-   "curioTypes": [],
-   "hosts": ["fight", "boss"]
-  },
-  {
-   "name": "Chapel",
-   "look": "the walking ground is the flagstone aisle of a chapel; behind it rows of toppled wooden pews, a bare stone altar under a tall pointed window, candles burning on iron stands beside it",
-   "curioTypes": ["Spring", "Curse", "Hidden treasure", "Lurker"],
-   "hosts": ["curio", "fight"]
-  },
-  {
-   "name": "Crypt",
-   "look": "the walking ground is the stone floor of a low vaulted crypt; behind it stone tombs on low plinths and walls of burial niches with candles set in them, a narrow stair climbing out at one side",
-   "curioTypes": ["Hidden treasure", "Vermin", "Barrier", "Lurker"],
-   "hosts": ["curio", "fight"]
-  },
-  {
-   "name": "Wine cellar",
-   "look": "the walking ground is the packed-earth floor of a brick-vaulted cellar; behind it racks of great oak casks along the walls, a lantern hanging from a hook in the vault, a small barred window high in the back wall",
-   "curioTypes": ["Storage", "Capture", "Vermin"],
-   "hosts": ["curio", "fight"]
-  },
-  {
-   "name": "Dungeon",
-   "look": "the walking ground is the damp stone floor of a dungeon corridor; behind it a row of cells with iron-barred doors, chains hanging on the walls, torches burning in iron brackets between the cells",
-   "curioTypes": ["Rescue", "Capture", "Cabinet", "Barrier"],
-   "hosts": ["curio", "fight"]
-  },
-  {
-   "name": "Portrait gallery",
-   "look": "the walking ground is a long runner carpet on a polished wooden floor; behind it gilt-framed portraits along the back wall between tall arched windows with drawn-back velvet curtains, candle sconces between the frames",
-   "curioTypes": ["Treasure room", "Hire", "Curse", "Lurker"],
-   "hosts": ["curio", "fight"]
-  },
-  {
-   "name": "Blood laboratory",
-   "look": "the walking ground is the stone floor of a round tower workroom; behind it shelves of glass jars and bottles on the curved wall, a brick furnace with a glowing mouth at one side, a round window, a brass lamp hanging on a chain",
-   "curioTypes": ["Cabinet", "Curse"],
-   "hosts": ["curio", "fight"]
-  },
-  {
-   "name": "Armoury",
-   "look": "the walking ground is the flagstone floor of the armoury; behind it rows of armour stands and wall racks of halberds and shields, a forge with glowing coals at one side, a narrow arrow-slit window in the back wall",
-   "curioTypes": ["Arms cache", "Hire"],
-   "hosts": ["curio", "fight"]
-  },
-  {
-   "name": "Battlements",
-   "look": "the walking ground is the broad stone wall-walk of the castle wall, its deck filling the whole bottom quarter from edge to edge; behind it the crenellated parapet with a brazier set in one gap, beyond the parapet the land falling away to a dark forested valley far below, a round tower with a lit doorway at one side",
-   "curioTypes": ["Arms cache", "Vermin"],
-   "hosts": ["curio", "fight"]
-  },
-  {
-   "name": "Treasury",
-   "look": "the walking ground is the flagstone floor of a stone vault; behind it a heavy iron-banded door and stone shelves of locked chests and silver plate, a thick candle burning on an iron stand at each side, a small barred window high in the back wall",
-   "curioTypes": ["Treasure room", "Hidden treasure"],
-   "hosts": ["curio", "fight"]
-  }
- ],
- "newTypes": {
-  "Vermin": "a nest of stinging or biting creatures: hornets, ants, rats, bats (the image model refuses rigged weapons, E-0398 v25)"
- }
 }

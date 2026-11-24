@@ -1,377 +1,389 @@
 {
- "locationType": "Wastes",
- "enemy": "Spirits",
- "location": "The cairn wastes",
- "curios": [
-  {
-   "name": "Coin wind-chime",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a frame of bleached driftwood planted in the sand, hung with long strings of holed gold coins and little bones",
-   "opened": "the same driftwood frame with its strings cut and hanging bare",
-   "skills": [
-    "Roguery",
-    "Artistry",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Coffer on a pilgrim's staff",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a tall pilgrim's staff stuck upright in a little mound of sand, a small sealed coffer tied to it with faded prayer ribbons",
-   "opened": "the same pilgrim's staff in its mound of sand, cut ribbons fluttering where the coffer hung",
-   "skills": [
-    "Spirit",
-    "Survival",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Lost wind-guide",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit, curvy woman in a dusty desert coat open at the neck sitting on a flat stone binding her sandal, her face hidden under a wide head-wrap",
-   "opened": "the same flat stone with nobody on it, a cut length of sandal strap left on it",
-   "skills": [
-    "Negotiation",
-    "Leadership",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Cairn robber",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a muscular man in a sand-coloured wrap, bare to the waist, kneeling at a half-pulled-down cairn and digging into it, a sack beside him, his back half turned",
-   "opened": "the same muscular man sitting by the cairn, tied hand and foot with rope, a cloth gag in his mouth, the sack on the sand",
-   "skills": [
-    "Roguery",
-    "Ranged",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Wind-carved spirit stone",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a man-high pale stone carved by the wind into holes and little arches, a faint blue glow deep in its hollows",
-   "opened": "the same wind-carved stone with a piece chipped out of its heart, the hollows dark",
-   "skills": [
-    "Mining",
-    "Magic",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Desert sage clump",
-   "holds": [
-    "goods"
-   ],
-   "type": "Forage",
-   "form": "object",
-   "size": "medium",
-   "look": "a big clump of silver-grey desert sage and saltbush growing from a crack in a rock, a few bundles already cut and tied beside it",
-   "opened": "the same rock with the sage clump cut down to short stems",
-   "skills": [
-    "Nature",
-    "Cooking",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Antler-topped offering cairn",
-   "holds": [
-    "item"
-   ],
-   "type": "Shrine",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high cairn topped with a pair of antlers, a carved bone flute and a turquoise necklace left in a gap among its stones",
-   "opened": "the same antler-topped cairn with the gap among its stones empty",
-   "skills": [
-    "Spirit",
-    "Artistry",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Cairn hermit",
-   "holds": [
-    "healing"
-   ],
-   "type": "Healer",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad, hairy-chested man in a loose robe open to the waist sitting cross-legged beside a smoking bowl of herbs, eyes closed, a gourd of water beside him",
-   "opened": "the same spot with the herb bowl burned out and the water gourd empty, nobody there",
-   "skills": [
-    "Spirit",
-    "Doctor",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Howling hole-stones",
-   "holds": [
-    "injure"
-   ],
-   "type": "Exposure",
-   "form": "object",
-   "size": "large",
-   "look": "a cluster of upright hollow stones bored through with holes, sand streaming hard out of the holes on one side",
-   "opened": "the same cluster of hollow stones, still, sand heaped quietly at their feet",
-   "skills": [
-    "Survival",
-    "Athletics",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Wisp-lit prayer pole",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Blessing",
-   "form": "object",
-   "size": "large",
-   "look": "a tall pole hung with faded prayer ribbons and bone charms, three glowing wisps circling its top",
-   "opened": "the same tall pole with its ribbons hanging still, the wisps gone",
-   "skills": [
-    "Spirit",
-    "Leadership",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Robbed cairn",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "medium",
-   "look": "a cairn knocked half down, its stones scattered and offerings strewn round it, a pale red wisp hanging over it",
-   "opened": "the same cairn stacked back up and its offerings laid round it, no wisp",
-   "skills": [
-    "Spirit",
-    "Lore",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Wall of cairns",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a row of five man-high cairns standing shoulder to shoulder, ribbons tied between them and wisps drifting through the gaps",
-   "opened": "the same row of cairns with the middle one taken down stone by stone, a gap through the row",
-   "skills": [
-    "Spirit",
-    "Mining",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Pale jackal on a cairn",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a pale, faintly glowing jackal crouched flat on a low cairn, ears back and lips drawn",
-   "opened": "the same low cairn with nothing on it, a few pale hairs on its top stone",
-   "skills": [
-    "Animal Handling",
-    "Spirit",
-    "Ranged"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Cairn trail",
-   "look": "the walking ground is a stony desert trail; behind it cairns standing along the way as far as can be seen, sand whirling between them",
-   "curioTypes": [
-    "Lucky find",
-    "Barrier",
-    "Lurker",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Wind gap",
-   "look": "the walking ground is a gravel saddle between two rock ridges; behind it the gap opening onto the wastes, sand streaming through on the wind",
-   "curioTypes": [
-    "Exposure",
-    "Barrier",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Salt crossing",
-   "look": "the walking ground is white salt crust; behind it a flat salt lake shimmering, a few lonely cairns on its edge",
-   "curioTypes": [
-    "Exposure",
-    "Stash",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Pilgrims' rest",
-   "look": "the walking ground is trodden sand inside a low stone circle; behind it worn sitting stones, a cold fire pit and a totem pole with offerings tied to it",
-   "curioTypes": [
-    "Healer",
-    "Hire",
-    "Shrine",
-    "Forage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Totem field",
-   "look": "the walking ground is hard earth; behind it a field of tall painted totem poles, antlers fixed on some, wisps drifting among them",
-   "curioTypes": [
-    "Blessing",
-    "Curse",
-    "Stash",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Hollow-stone ridge",
-   "look": "the walking ground is a wind-scoured rock path; behind it wind-carved stones full of holes, sand pouring from them",
-   "curioTypes": [
-    "Harvest",
-    "Exposure",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Dry lake",
-   "look": "the walking ground is cracked clay; behind it the dry bed of a lake with bleached reeds round its edge and a lone cairn on an island of rock",
-   "curioTypes": [
-    "Forage",
-    "Capture",
-    "Healer",
-    "Curse"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Offering stones",
-   "look": "the walking ground is packed sand; behind it flat-topped boulders heaped with offerings, bowls, beads and antlers, ribbons on sticks",
-   "curioTypes": [
-    "Shrine",
-    "Curse",
-    "Blessing"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Dune foot",
-   "look": "the walking ground is firm sand at the foot of a great dune; behind it the dune climbing high, half-buried cairns along its slope",
-   "curioTypes": [
-    "Lucky find",
-    "Harvest",
-    "Capture",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Edge of the sandstorm",
-   "look": "the walking ground is cracked earth; behind it a towering brown wall of blowing sand, a few cairns dark against it",
-   "curioTypes": [
-    "Barrier",
-    "Healer",
-    "Stash",
-    "Forage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Sacred grove",
-   "look": "the walking ground is soft pale earth among roots; behind it a grove of pale twisted desert trees hung with antlers and ribbons, a small stone shrine glowing among them, an open space at the back centre",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Great cairn",
-   "look": "the walking ground is a flat stone platform; behind it one towering cairn as tall as a house, wisps circling its top, smaller cairns ringing it, an open space at its foot",
-   "curioTypes": [
-    "Shrine",
-    "Harvest",
-    "Blessing"
-   ],
-   "hosts": [
-    "curio",
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Wastes",
+  "enemy": "Spirits",
+  "location": "The cairn wastes",
+  "curios": [
+    {
+      "name": "Coin wind-chime",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a frame of bleached driftwood planted in the sand, hung with long strings of holed gold coins and little bones",
+      "opened": "the same driftwood frame with its strings cut and hanging bare",
+      "skills": [
+        "Roguery",
+        "Artistry",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Coffer on a pilgrim's staff",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall pilgrim's staff stuck upright in a little mound of sand, a small sealed coffer tied to it with faded prayer ribbons",
+      "opened": "the same pilgrim's staff in its mound of sand, cut ribbons fluttering where the coffer hung",
+      "skills": [
+        "Spirit",
+        "Survival",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Lost wind-guide",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit, curvy woman in a dusty desert coat open at the neck sitting on a flat stone binding her sandal, her face hidden under a wide head-wrap",
+      "opened": "the same flat stone with nobody on it, a cut length of sandal strap left on it",
+      "skills": [
+        "Negotiation",
+        "Leadership",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Cairn robber",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a muscular man in a sand-coloured wrap, bare to the waist, kneeling at a half-pulled-down cairn and digging into it, a sack beside him, his back half turned",
+      "opened": "the same muscular man sitting by the cairn, tied hand and foot with rope, a cloth gag in his mouth, the sack on the sand",
+      "skills": [
+        "Roguery",
+        "Ranged",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Wind-carved spirit stone",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high pale stone carved by the wind into holes and little arches, a faint blue glow deep in its hollows",
+      "opened": "the same wind-carved stone with a piece chipped out of its heart, the hollows dark",
+      "skills": [
+        "Mining",
+        "Magic",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Desert sage clump",
+      "holds": [
+        "goods"
+      ],
+      "type": "Forage",
+      "form": "object",
+      "size": "medium",
+      "look": "a big clump of silver-grey desert sage and saltbush growing from a crack in a rock, a few bundles already cut and tied beside it",
+      "opened": "the same rock with the sage clump cut down to short stems",
+      "skills": [
+        "Nature",
+        "Cooking",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Antler-topped offering cairn",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high cairn topped with a pair of antlers, a carved bone flute and a turquoise necklace left in a gap among its stones",
+      "opened": "the same antler-topped cairn with the gap among its stones empty",
+      "skills": [
+        "Spirit",
+        "Artistry",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Cairn hermit",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad, hairy-chested man in a loose robe open to the waist sitting cross-legged beside a smoking bowl of herbs, eyes closed, a gourd of water beside him",
+      "opened": "the same spot with the herb bowl burned out and the water gourd empty, nobody there",
+      "skills": [
+        "Spirit",
+        "Doctor",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Howling hole-stones",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "large",
+      "look": "a cluster of upright hollow stones bored through with holes, sand streaming hard out of the holes on one side",
+      "opened": "the same cluster of hollow stones, still, sand heaped quietly at their feet",
+      "skills": [
+        "Survival",
+        "Athletics",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Wisp-lit prayer pole",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "large",
+      "look": "a tall pole hung with faded prayer ribbons and bone charms, three glowing wisps circling its top",
+      "opened": "the same tall pole with its ribbons hanging still, the wisps gone",
+      "skills": [
+        "Spirit",
+        "Leadership",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Robbed cairn",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a cairn knocked half down, its stones scattered and offerings strewn round it, a pale red wisp hanging over it",
+      "opened": "the same cairn stacked back up and its offerings laid round it, no wisp",
+      "skills": [
+        "Spirit",
+        "Lore",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Wall of cairns",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a row of five man-high cairns standing shoulder to shoulder, ribbons tied between them and wisps drifting through the gaps",
+      "opened": "the same row of cairns with the middle one taken down stone by stone, a gap through the row",
+      "skills": [
+        "Spirit",
+        "Mining",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Pale jackal on a cairn",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a pale, faintly glowing jackal crouched flat on a low cairn, ears back and lips drawn",
+      "opened": "the same low cairn with nothing on it, a few pale hairs on its top stone",
+      "skills": [
+        "Animal Handling",
+        "Spirit",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Cairn trail",
+      "look": "the walking ground is a stony desert trail; behind it cairns standing along the way as far as can be seen, sand whirling between them",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Lurker",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Wind gap",
+      "look": "the walking ground is a gravel saddle between two rock ridges; behind it the gap opening onto the wastes, sand streaming through on the wind",
+      "curioTypes": [
+        "Exposure",
+        "Barrier",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Salt crossing",
+      "look": "the walking ground is white salt crust; behind it a flat salt lake shimmering, a few lonely cairns on its edge",
+      "curioTypes": [
+        "Exposure",
+        "Stash",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Pilgrims' rest",
+      "look": "the walking ground is trodden sand inside a low stone circle; behind it worn sitting stones, a cold fire pit and a totem pole with offerings tied to it",
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Shrine",
+        "Forage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Totem field",
+      "look": "the walking ground is hard earth; behind it a field of tall painted totem poles, antlers fixed on some, wisps drifting among them",
+      "curioTypes": [
+        "Blessing",
+        "Curse",
+        "Stash",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hollow-stone ridge",
+      "look": "the walking ground is a wind-scoured rock path; behind it wind-carved stones full of holes, sand pouring from them",
+      "curioTypes": [
+        "Harvest",
+        "Exposure",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Dry lake",
+      "look": "the walking ground is cracked clay; behind it the dry bed of a lake with bleached reeds round its edge and a lone cairn on an island of rock",
+      "curioTypes": [
+        "Forage",
+        "Capture",
+        "Healer",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Offering stones",
+      "look": "the walking ground is packed sand; behind it flat-topped boulders heaped with offerings, bowls, beads and antlers, ribbons on sticks",
+      "curioTypes": [
+        "Shrine",
+        "Curse",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Dune foot",
+      "look": "the walking ground is firm sand at the foot of a great dune; behind it the dune climbing high, half-buried cairns along its slope",
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Capture",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Edge of the sandstorm",
+      "look": "the walking ground is cracked earth; behind it a towering brown wall of blowing sand, a few cairns dark against it",
+      "curioTypes": [
+        "Barrier",
+        "Healer",
+        "Stash",
+        "Forage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sacred grove",
+      "look": "the walking ground is soft pale earth among roots; behind it a grove of pale twisted desert trees hung with antlers and ribbons, a small stone shrine glowing among them, an open space at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Great cairn",
+      "look": "the walking ground is a flat stone platform; behind it one towering cairn as tall as a house, wisps circling its top, smaller cairns ringing it, an open space at its foot",
+      "curioTypes": [
+        "Shrine",
+        "Harvest",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

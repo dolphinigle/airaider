@@ -1,358 +1,370 @@
 {
- "locationType": "Ruins",
- "enemy": "Mermen",
- "location": "The sunken city",
- "curios": [
-  {
-   "name": "Magistrate's chair with a coin seat",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "large",
-   "look": "a high-backed marble magistrate's chair crusted with barnacles and limpets, its seat a lift-up lid with gold coins showing in the gap",
-   "opened": "the same barnacled marble chair with its seat lid lifted and the hollow under it empty",
-   "skills": [
-    "Mining",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Box in a sea-turtle shell",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a huge empty sea-turtle shell lying upside down, as wide as a cart, a small sealed box resting in its hollow among seaweed",
-   "opened": "the same upturned sea-turtle shell with only seaweed left in its hollow",
-   "skills": [
-    "Nature",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Woman chained to an anchor",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "large",
-   "look": "a huge rusted ship's anchor standing on its crown, a fit woman in a fisher's smock sitting against its shank with one wrist chained to its ring, wet hair hiding her face",
-   "opened": "the same rusted anchor with a cut chain hanging from its ring, nobody there",
-   "skills": [
-    "Smithing",
-    "Negotiation",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Coral-shrine keeper asleep",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "large",
-   "look": "a broad bara man in a shell necklace and a sea-wrap round his hips, asleep sitting against a stack of lobster traps, head tipped back, eyes closed, mouth open in a snore",
-   "opened": "the same broad man sitting against the lobster traps with his wrists roped together in front of him",
-   "skills": [
-    "Intimidation",
-    "Roguery",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Blue coral on a column drum",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a fallen marble column drum lying on its side, grown over with branches of bright blue coral, still wet",
-   "opened": "the same column drum with its blue coral broken off to stubs",
-   "skills": [
-    "Nature",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Seaweed-heaped fish stall",
-   "holds": [
-    "goods"
-   ],
-   "type": "Forage",
-   "form": "object",
-   "size": "large",
-   "look": "a stone fish-market stall heaped with fresh seaweed, sea urchins and silver fish left by the mermen, live crabs crawling among them",
-   "opened": "the same stone stall with only a few strands of seaweed left on it",
-   "skills": [
-    "Cooking",
-    "Nature",
-    "Animal Handling"
-   ]
-  },
-  {
-   "name": "Offering net on a coral frame",
-   "holds": [
-    "item"
-   ],
-   "type": "Shrine",
-   "form": "object",
-   "size": "medium",
-   "look": "a frame of white coral branches hung with shells and fishbones, a pearl necklace draped across its middle",
-   "opened": "the same white coral frame hung with shells, the pearl necklace gone",
-   "skills": [
-    "Spirit",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Freshwater cistern head",
-   "holds": [
-    "healing"
-   ],
-   "type": "Spring",
-   "form": "object",
-   "size": "medium",
-   "look": "a round stone cistern head with a heavy bronze lid pushed half aside, clean rainwater shining inside, a dipper hooked on its rim",
-   "opened": "the same cistern head with its bronze lid off and the water drawn down low",
-   "skills": [
-    "Survival",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Barnacled column drums",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "large",
-   "look": "three barnacled column drums stacked one on another and leaning hard, the top one slick with weed and hanging over the edge",
-   "opened": "the same column drums rolled down and lying side by side",
-   "skills": [
-    "Athletics",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Shark-tooth club rack",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "a driftwood rack of heavy wooden clubs edged with rows of shark teeth, a bundle of bone-tipped spears tied at its end",
-   "opened": "the same driftwood rack with most of its clubs gone, empty pegs showing",
-   "skills": [
-    "Melee",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Hex frame of fishbones",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "medium",
-   "look": "a frame of driftwood poles strung with whole fish skeletons and bones, dripping wet, a dark shell charm in its middle",
-   "opened": "the same driftwood frame torn down and lying flat, its strings cut",
-   "skills": [
-    "Spirit",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Fallen harbour crane",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a toppled wooden harbour crane lying across the way, its long jib and pulley block on the ground, ropes and weed tangled round it",
-   "opened": "the same toppled crane with its jib sawn through and dragged aside, a gap open",
-   "skills": [
-    "Athletics",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Eyes in a drowned carriage",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "large",
-   "look": "a sunken city carriage lying on its side full of seaweed, a scaly webbed hand resting on the rim of its broken window",
-   "opened": "the same carriage on its side with the seaweed pulled out and nothing inside",
-   "skills": [
-    "Ranged",
-    "Melee"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Tide-swept street",
-   "look": "the walking ground is wet cobbles at the tide line; behind it house fronts half under the sea, waves lapping at their windows, nets hung from the balconies",
-   "curioTypes": [
-    "Barrier",
-    "Lurker",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Drowned market",
-   "look": "the walking ground is the wet stones of a market square above the tide; behind it stalls standing in the sea, shell totems on their posts, tide pools in the broken paving",
-   "curioTypes": [
-    "Forage",
-    "Stash",
-    "Curse"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Harbour wall top",
-   "look": "the walking ground is the broad stone top of the harbour wall, its top filling the whole bottom quarter from edge to edge; behind it the open sea and the masts of wrecked boats sticking up from the water",
-   "curioTypes": [
-    "Barrier",
-    "Arms cache",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Sunken bathhouse",
-   "look": "the walking ground is a tiled walk; behind it bath halls flooded by the sea, columns standing in green water, crabs on the mosaics",
-   "curioTypes": [
-    "Spring",
-    "Harvest",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Half-drowned cathedral",
-   "look": "the walking ground is the upper end of the nave above the water; behind it pillars standing in the sea, the far end of the nave flooded, shell totems hung where the saints stood",
-   "curioTypes": [
-    "Shrine",
-    "Curse",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Rooftop path",
-   "look": "the walking ground is a row of flat stone roofs joined by planks, filling the whole bottom quarter from edge to edge; behind them the sea between chimneys and towers rising out of the water",
-   "curioTypes": [
-    "Rockfall",
-    "Rescue",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Net-hung alley",
-   "look": "the walking ground is a narrow wet lane; behind it walls draped with drying nets and strings of shells, fish hung to dry over the doorways",
-   "curioTypes": [
-    "Forage",
-    "Arms cache",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Boat graveyard",
-   "look": "the walking ground is a shingle bank; behind it wrecked boats heaped on each other with their ribs showing, gulls on the masts",
-   "curioTypes": [
-    "Rockfall",
-    "Lurker",
-    "Harvest",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bell tower steps",
-   "look": "the walking ground is the top of a stair at a bell tower's door; behind it the tower standing in the sea, its bell green with weed, tide pools on its lower steps",
-   "curioTypes": [
-    "Shrine",
-    "Spring",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Tide pool plaza",
-   "look": "the walking ground is a weed-slick plaza above the tide; behind it broad tide pools in the paving with anemones, a fountain standing in the sea at one side",
-   "curioTypes": [
-    "Curse",
-    "Rockfall",
-    "Spring",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Tide grotto",
-   "look": "the walking ground is a wet rock shelf in a sea cave; behind it a grotto lit green through the water, a coral shrine hung with shells at one side, tide pools along the back",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Drowned palace steps",
-   "look": "the walking ground is the top step of a palace stair rising out of the sea; behind it the palace front half under water, its columns crusted with shells, nets hung from its balconies at both sides",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Ruins",
+  "enemy": "Mermen",
+  "location": "The sunken city",
+  "curios": [
+    {
+      "name": "Magistrate's chair with a coin seat",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "large",
+      "look": "a high-backed marble magistrate's chair crusted with barnacles and limpets, its seat a lift-up lid with gold coins showing in the gap",
+      "opened": "the same barnacled marble chair with its seat lid lifted and the hollow under it empty",
+      "skills": [
+        "Mining",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Box in a sea-turtle shell",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge empty sea-turtle shell lying upside down, as wide as a cart, a small sealed box resting in its hollow among seaweed",
+      "opened": "the same upturned sea-turtle shell with only seaweed left in its hollow",
+      "skills": [
+        "Nature",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Woman chained to an anchor",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a huge rusted ship's anchor standing on its crown, a fit woman in a fisher's smock sitting against its shank with one wrist chained to its ring, wet hair hiding her face",
+      "opened": "the same rusted anchor with a cut chain hanging from its ring, nobody there",
+      "skills": [
+        "Smithing",
+        "Negotiation",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Coral-shrine keeper asleep",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "large",
+      "look": "a broad bara man in a shell necklace and a sea-wrap round his hips, asleep sitting against a stack of lobster traps, head tipped back, eyes closed, mouth open in a snore",
+      "opened": "the same broad man sitting against the lobster traps with his wrists roped together in front of him",
+      "skills": [
+        "Intimidation",
+        "Roguery",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Blue coral on a column drum",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a fallen marble column drum lying on its side, grown over with branches of bright blue coral, still wet",
+      "opened": "the same column drum with its blue coral broken off to stubs",
+      "skills": [
+        "Nature",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Seaweed-heaped fish stall",
+      "holds": [
+        "goods"
+      ],
+      "type": "Forage",
+      "form": "object",
+      "size": "large",
+      "look": "a stone fish-market stall heaped with fresh seaweed, sea urchins and silver fish left by the mermen, live crabs crawling among them",
+      "opened": "the same stone stall with only a few strands of seaweed left on it",
+      "skills": [
+        "Cooking",
+        "Nature",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Offering net on a coral frame",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a frame of white coral branches hung with shells and fishbones, a pearl necklace draped across its middle",
+      "opened": "the same white coral frame hung with shells, the pearl necklace gone",
+      "skills": [
+        "Spirit",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Freshwater cistern head",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a round stone cistern head with a heavy bronze lid pushed half aside, clean rainwater shining inside, a dipper hooked on its rim",
+      "opened": "the same cistern head with its bronze lid off and the water drawn down low",
+      "skills": [
+        "Survival",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Barnacled column drums",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "three barnacled column drums stacked one on another and leaning hard, the top one slick with weed and hanging over the edge",
+      "opened": "the same column drums rolled down and lying side by side",
+      "skills": [
+        "Athletics",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Shark-tooth club rack",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a driftwood rack of heavy wooden clubs edged with rows of shark teeth, a bundle of bone-tipped spears tied at its end",
+      "opened": "the same driftwood rack with most of its clubs gone, empty pegs showing",
+      "skills": [
+        "Melee",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Hex frame of fishbones",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a frame of driftwood poles strung with whole fish skeletons and bones, dripping wet, a dark shell charm in its middle",
+      "opened": "the same driftwood frame torn down and lying flat, its strings cut",
+      "skills": [
+        "Spirit",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Fallen harbour crane",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a toppled wooden harbour crane lying across the way, its long jib and pulley block on the ground, ropes and weed tangled round it",
+      "opened": "the same toppled crane with its jib sawn through and dragged aside, a gap open",
+      "skills": [
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Eyes in a drowned carriage",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a sunken city carriage lying on its side full of seaweed, a scaly webbed hand resting on the rim of its broken window",
+      "opened": "the same carriage on its side with the seaweed pulled out and nothing inside",
+      "skills": [
+        "Ranged",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Tide-swept street",
+      "look": "the walking ground is wet cobbles at the tide line; behind it house fronts half under the sea, waves lapping at their windows, nets hung from the balconies",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Drowned market",
+      "look": "the walking ground is the wet stones of a market square above the tide; behind it stalls standing in the sea, shell totems on their posts, tide pools in the broken paving",
+      "curioTypes": [
+        "Forage",
+        "Stash",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Harbour wall top",
+      "look": "the walking ground is the broad stone top of the harbour wall, its top filling the whole bottom quarter from edge to edge; behind it the open sea and the masts of wrecked boats sticking up from the water",
+      "curioTypes": [
+        "Barrier",
+        "Arms cache",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sunken bathhouse",
+      "look": "the walking ground is a tiled walk; behind it bath halls flooded by the sea, columns standing in green water, crabs on the mosaics",
+      "curioTypes": [
+        "Spring",
+        "Harvest",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Half-drowned cathedral",
+      "look": "the walking ground is the upper end of the nave above the water; behind it pillars standing in the sea, the far end of the nave flooded, shell totems hung where the saints stood",
+      "curioTypes": [
+        "Shrine",
+        "Curse",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Rooftop path",
+      "look": "the walking ground is a row of flat stone roofs joined by planks, filling the whole bottom quarter from edge to edge; behind them the sea between chimneys and towers rising out of the water",
+      "curioTypes": [
+        "Rockfall",
+        "Rescue",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Net-hung alley",
+      "look": "the walking ground is a narrow wet lane; behind it walls draped with drying nets and strings of shells, fish hung to dry over the doorways",
+      "curioTypes": [
+        "Forage",
+        "Arms cache",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Boat graveyard",
+      "look": "the walking ground is a shingle bank; behind it wrecked boats heaped on each other with their ribs showing, gulls on the masts",
+      "curioTypes": [
+        "Rockfall",
+        "Lurker",
+        "Harvest",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bell tower steps",
+      "look": "the walking ground is the top of a stair at a bell tower's door; behind it the tower standing in the sea, its bell green with weed, tide pools on its lower steps",
+      "curioTypes": [
+        "Shrine",
+        "Spring",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Tide pool plaza",
+      "look": "the walking ground is a weed-slick plaza above the tide; behind it broad tide pools in the paving with anemones, a fountain standing in the sea at one side",
+      "curioTypes": [
+        "Curse",
+        "Rockfall",
+        "Spring",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Tide grotto",
+      "look": "the walking ground is a wet rock shelf in a sea cave; behind it a grotto lit green through the water, a coral shrine hung with shells at one side, tide pools along the back",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Drowned palace steps",
+      "look": "the walking ground is the top step of a palace stair rising out of the sea; behind it the palace front half under water, its columns crusted with shells, nets hung from its balconies at both sides",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

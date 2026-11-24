@@ -1,359 +1,371 @@
 {
- "locationType": "Waterside",
- "enemy": "Constructs",
- "location": "The waterworks",
- "curios": [
-  {
-   "name": "Mill-wage drum",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "small",
-   "look": "a squat brass drum on iron feet with a crank handle and a coin slot, a dial of little numbered wheels on its face, rivets round its locked door",
-   "opened": "the same brass drum with its little door hanging open, empty inside, the crank handle off",
-   "skills": [
-    "Roguery",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Box in the trash rack",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a sloping iron trash-rack grille on a timber stand, choked with weed, branches and a dead eel, a small sealed iron box caught among the bars",
-   "opened": "the same weed-choked trash-rack grille with a box-shaped gap where the box was pulled free",
-   "skills": [
-    "Crafting",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Diver in a jammed helmet",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a canvas diving suit unbuttoned to the waist over a damp vest, sitting slumped against a hand air-pump, a heavy brass diving helmet jammed on her head, its air hose torn",
-   "opened": "the same hand air-pump with the brass helmet lying beside it unscrewed, the canvas suit dropped in a heap, nobody there",
-   "skills": [
-    "Smithing",
-    "Crafting",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Lock-keeper at the levers",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a burly bearded man in a leather apron over a bare hairy chest, standing at an iron stand of brass levers and gauges, one hand on a lever, his back half turned",
-   "opened": "the same man sitting on the floor against the lever stand, tied hand and foot with rope, a cloth gag in his mouth, glaring",
-   "skills": [
-    "Intimidation",
-    "Roguery",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Quicksilver gauge",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a tall glass column in a brass frame on a stone foot, full of shining quicksilver, brass taps and a valve wheel at its base",
-   "opened": "the same brass-framed glass column empty and clear, its bottom tap open",
-   "skills": [
-    "Alchemy",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Milled flour sacks",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a pallet piled high with fat white flour sacks tied at the neck, flour dust over them, a brass weighing scale on top",
-   "opened": "the same pallet with two flour sacks left on it, the weighing scale tipped over",
-   "skills": [
-    "Athletics",
-    "Cooking",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Water-clock cabinet",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "large",
-   "look": "a tall wooden case with a glass front, a brass water clock of cups and floats inside, a locked drawer below of fine brass tools and a charm-like gear",
-   "opened": "the same tall case with its glass door open and the drawer pulled out empty, the clock stopped",
-   "skills": [
-    "Crafting",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Filter-tank tap",
-   "holds": [
-    "healing"
-   ],
-   "type": "Spring",
-   "form": "object",
-   "size": "large",
-   "look": "a big riveted copper filter tank on four iron legs, a brass tap at its bottom dripping clear water into a tin cup",
-   "opened": "the same copper tank with its tap open and dry, the tin cup tipped on its side",
-   "skills": [
-    "Doctor",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Burst water main",
-   "holds": [
-    "injure"
-   ],
-   "type": "Exposure",
-   "form": "object",
-   "size": "large",
-   "look": "a huge section of cast-iron pipe resting on two stone cradles, its split seam spraying a hard fan of scalding water and steam, scorch marks on the pipe",
-   "opened": "the same iron pipe on its cradles with an iron clamp bolted round the split, dripping, the spray stopped",
-   "skills": [
-    "Smithing",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Lightning jar bench",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "large",
-   "look": "a long workbench of big glass jars wound with copper coil, small blue sparks crackling between them, sword clamps and copper leads on the bench",
-   "opened": "the same workbench with the glass jars dark and empty of sparks, the copper leads coiled up",
-   "skills": [
-    "Magic",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Rust-red settling vat",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Sickness",
-   "form": "object",
-   "size": "large",
-   "look": "a big riveted iron vat of rust-red water with brown scum floating on top, a dipper hanging on its rim, dead fish floating in it",
-   "opened": "the same iron vat drained to a ring of red rust at the bottom, the dipper hung up",
-   "skills": [
-    "Alchemy",
-    "Doctor",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Locked lock-gate wheel",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a big iron handwheel on a waist-high stone pedestal, a toothed gear housing behind it, its spokes chained to the pedestal with a heavy padlocked chain",
-   "opened": "the same handwheel on its pedestal with the chain broken off and the wheel turned, the gear housing open",
-   "skills": [
-    "Smithing",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Crab automaton in a tank",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "large",
-   "look": "a riveted glass-fronted water tank on iron legs, a brass crab-shaped automaton hunched inside it, one big claw open and a red glass eye lit",
-   "opened": "the same water tank with its glass front cracked and drained, the brass crab slumped dark at the bottom",
-   "skills": [
-    "Crafting",
-    "Melee",
-    "Ranged"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Dam crest",
-   "look": "the walking ground is the broad stone road along the dam's crest, filling the bottom quarter from edge to edge; behind it an iron railing and the reservoir's wide grey water, a sluice tower with brass gear housings at one side",
-   "curioTypes": [
-    "Barrier",
-    "Exposure",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Wheel house",
-   "look": "the walking ground is an iron grating floor; behind it a great mill wheel in its stone channel, brass gears and drive shafts along the back wall, steam pipes overhead",
-   "curioTypes": [
-    "Exposure",
-    "Lurker",
-    "Save"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Spillway ledge",
-   "look": "the walking ground is a stone ledge beside the spillway, its paving filling the bottom quarter from edge to edge; behind it white water pouring down a stepped stone slope, spray over scorch-marked pipes",
-   "curioTypes": [
-    "Lucky find",
-    "Harvest",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Pump hall",
-   "look": "the walking ground is the tiled floor of a pump hall; behind it a row of tall green-painted beam engines, brass gauges on their sides, steam rising round them",
-   "curioTypes": [
-    "Spring",
-    "Exposure",
-    "Capture",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Filter beds",
-   "look": "the walking ground is a brick walkway; behind it square stone filter tanks of still water in a row, iron pipes running between them, a broken automaton slumped against one",
-   "curioTypes": [
-    "Sickness",
-    "Spring",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Mill floor",
-   "look": "the walking ground is the floury plank floor of a mill; behind it two great millstones under wooden hoppers, sacks stacked against the wall, a brass gear train along the beams",
-   "curioTypes": [
-    "Storage",
-    "Stash",
-    "Save"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Gear gallery",
-   "look": "the walking ground is an iron catwalk, its grating filling the bottom quarter from edge to edge; behind it a wall of huge meshing brass gears, a chain hoist at one side",
-   "curioTypes": [
-    "Harvest",
-    "Arms cache",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Sluice yard",
-   "look": "the walking ground is the cobbled yard at the foot of the dam; behind it the dam's tall stone face with iron sluice doors, a rail track and coal trucks at one side",
-   "curioTypes": [
-    "Lucky find",
-    "Storage",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Engineer's office",
-   "look": "the walking ground is the wooden floor of an office; behind it drawing boards with plans pinned up, a brass speaking tube and a big round window onto the turning wheels",
-   "curioTypes": [
-    "Cabinet",
-    "Stash",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Scrap heap",
-   "look": "the walking ground is cinder-strewn earth; behind it heaps of broken automatons and rusted pipe, a crane with a dangling hook, scorch marks on a brick wall",
-   "curioTypes": [
-    "Harvest",
-    "Sickness",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Turbine chamber",
-   "look": "the walking ground is the iron floor of a vast turbine chamber; behind it a great turbine housing of riveted brass at the left side, pipes as thick as trees climbing the walls, a control dais at the right side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Clockwork foundry",
-   "look": "the walking ground is the scorched stone floor of a foundry; behind it glowing crucibles at the left side, a row of half-built automatons on hooks at the right side, steam pipes and chains overhead",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Waterside",
+  "enemy": "Constructs",
+  "location": "The waterworks",
+  "curios": [
+    {
+      "name": "Mill-wage drum",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a squat brass drum on iron feet with a crank handle and a coin slot, a dial of little numbered wheels on its face, rivets round its locked door",
+      "opened": "the same brass drum with its little door hanging open, empty inside, the crank handle off",
+      "skills": [
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Box in the trash rack",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a sloping iron trash-rack grille on a timber stand, choked with weed, branches and a dead eel, a small sealed iron box caught among the bars",
+      "opened": "the same weed-choked trash-rack grille with a box-shaped gap where the box was pulled free",
+      "skills": [
+        "Crafting",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Diver in a jammed helmet",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a canvas diving suit unbuttoned to the waist over a damp vest, sitting slumped against a hand air-pump, a heavy brass diving helmet jammed on her head, its air hose torn",
+      "opened": "the same hand air-pump with the brass helmet lying beside it unscrewed, the canvas suit dropped in a heap, nobody there",
+      "skills": [
+        "Smithing",
+        "Crafting",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Lock-keeper at the levers",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a burly bearded man in a leather apron over a bare hairy chest, standing at an iron stand of brass levers and gauges, one hand on a lever, his back half turned",
+      "opened": "the same man sitting on the floor against the lever stand, tied hand and foot with rope, a cloth gag in his mouth, glaring",
+      "skills": [
+        "Intimidation",
+        "Roguery",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Quicksilver gauge",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a tall glass column in a brass frame on a stone foot, full of shining quicksilver, brass taps and a valve wheel at its base",
+      "opened": "the same brass-framed glass column empty and clear, its bottom tap open",
+      "skills": [
+        "Alchemy",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Milled flour sacks",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a pallet piled high with fat white flour sacks tied at the neck, flour dust over them, a brass weighing scale on top",
+      "opened": "the same pallet with two flour sacks left on it, the weighing scale tipped over",
+      "skills": [
+        "Athletics",
+        "Cooking",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Water-clock cabinet",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "large",
+      "look": "a tall wooden case with a glass front, a brass water clock of cups and floats inside, a locked drawer below of fine brass tools and a charm-like gear",
+      "opened": "the same tall case with its glass door open and the drawer pulled out empty, the clock stopped",
+      "skills": [
+        "Crafting",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Filter-tank tap",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "large",
+      "look": "a big riveted copper filter tank on four iron legs, a brass tap at its bottom dripping clear water into a tin cup",
+      "opened": "the same copper tank with its tap open and dry, the tin cup tipped on its side",
+      "skills": [
+        "Doctor",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Burst water main",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "large",
+      "look": "a huge section of cast-iron pipe resting on two stone cradles, its split seam spraying a hard fan of scalding water and steam, scorch marks on the pipe",
+      "opened": "the same iron pipe on its cradles with an iron clamp bolted round the split, dripping, the spray stopped",
+      "skills": [
+        "Smithing",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Lightning jar bench",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "large",
+      "look": "a long workbench of big glass jars wound with copper coil, small blue sparks crackling between them, sword clamps and copper leads on the bench",
+      "opened": "the same workbench with the glass jars dark and empty of sparks, the copper leads coiled up",
+      "skills": [
+        "Magic",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Rust-red settling vat",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "large",
+      "look": "a big riveted iron vat of rust-red water with brown scum floating on top, a dipper hanging on its rim, dead fish floating in it",
+      "opened": "the same iron vat drained to a ring of red rust at the bottom, the dipper hung up",
+      "skills": [
+        "Alchemy",
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Locked lock-gate wheel",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a big iron handwheel on a waist-high stone pedestal, a toothed gear housing behind it, its spokes chained to the pedestal with a heavy padlocked chain",
+      "opened": "the same handwheel on its pedestal with the chain broken off and the wheel turned, the gear housing open",
+      "skills": [
+        "Smithing",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Crab automaton in a tank",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a riveted glass-fronted water tank on iron legs, a brass crab-shaped automaton hunched inside it, one big claw open and a red glass eye lit",
+      "opened": "the same water tank with its glass front cracked and drained, the brass crab slumped dark at the bottom",
+      "skills": [
+        "Crafting",
+        "Melee",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Dam crest",
+      "look": "the walking ground is the broad stone road along the dam's crest, filling the bottom quarter from edge to edge; behind it an iron railing and the reservoir's wide grey water, a sluice tower with brass gear housings at one side",
+      "curioTypes": [
+        "Barrier",
+        "Exposure",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Wheel house",
+      "look": "the walking ground is an iron grating floor; behind it a great mill wheel in its stone channel, brass gears and drive shafts along the back wall, steam pipes overhead",
+      "curioTypes": [
+        "Exposure",
+        "Lurker",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Spillway ledge",
+      "look": "the walking ground is a stone ledge beside the spillway, its paving filling the bottom quarter from edge to edge; behind it white water pouring down a stepped stone slope, spray over scorch-marked pipes",
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Pump hall",
+      "look": "the walking ground is the tiled floor of a pump hall; behind it a row of tall green-painted beam engines, brass gauges on their sides, steam rising round them",
+      "curioTypes": [
+        "Spring",
+        "Exposure",
+        "Capture",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Filter beds",
+      "look": "the walking ground is a brick walkway; behind it square stone filter tanks of still water in a row, iron pipes running between them, a broken automaton slumped against one",
+      "curioTypes": [
+        "Sickness",
+        "Spring",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Mill floor",
+      "look": "the walking ground is the floury plank floor of a mill; behind it two great millstones under wooden hoppers, sacks stacked against the wall, a brass gear train along the beams",
+      "curioTypes": [
+        "Storage",
+        "Stash",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Gear gallery",
+      "look": "the walking ground is an iron catwalk, its grating filling the bottom quarter from edge to edge; behind it a wall of huge meshing brass gears, a chain hoist at one side",
+      "curioTypes": [
+        "Harvest",
+        "Arms cache",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Sluice yard",
+      "look": "the walking ground is the cobbled yard at the foot of the dam; behind it the dam's tall stone face with iron sluice doors, a rail track and coal trucks at one side",
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Engineer's office",
+      "look": "the walking ground is the wooden floor of an office; behind it drawing boards with plans pinned up, a brass speaking tube and a big round window onto the turning wheels",
+      "curioTypes": [
+        "Cabinet",
+        "Stash",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Scrap heap",
+      "look": "the walking ground is cinder-strewn earth; behind it heaps of broken automatons and rusted pipe, a crane with a dangling hook, scorch marks on a brick wall",
+      "curioTypes": [
+        "Harvest",
+        "Sickness",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Turbine chamber",
+      "look": "the walking ground is the iron floor of a vast turbine chamber; behind it a great turbine housing of riveted brass at the left side, pipes as thick as trees climbing the walls, a control dais at the right side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Clockwork foundry",
+      "look": "the walking ground is the scorched stone floor of a foundry; behind it glowing crucibles at the left side, a row of half-built automatons on hooks at the right side, steam pipes and chains overhead",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {}
 }

@@ -1,0 +1,408 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Slavers",
+  "location": "The taken temple",
+  "curios": [
+    {
+      "name": "Re-locked offering box",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a heavy carved stone offering box with a coin slot in its lid, a big new iron padlock fixed on its old bronze hasp",
+      "opened": "the same stone offering box with its lid lifted off and set beside it, empty inside",
+      "skills": [
+        "Roguery",
+        "Mining",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Coffer in a pew stack",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "three carved temple pews piled crosswise in a stack, a small sealed coffer jammed in among them",
+      "opened": "the same pew stack with an empty gap where the coffer was",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Captive in the relic cage",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a tall wrought-iron relic cage with a domed top on a stone base, a broad bare-chested man in plain work trousers and an iron collar sitting inside, his head bowed and face hidden by his hair",
+      "opened": "the same wrought-iron relic cage with its little door open, empty inside",
+      "skills": [
+        "Roguery",
+        "Smithing",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Lay sister who wants out",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a plain grey temple work robe with the sleeves rolled up and a plain iron collar, kneeling with a scrub brush by a pail on a stone step, her hair hiding her face",
+      "opened": "the same stone step with the pail and brush left by it and an opened iron collar beside them, nobody there",
+      "skills": [
+        "Negotiation",
+        "Leadership",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Taker sacking the temple plate",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad muscular man in a leather vest with bare hairy arms sitting on a crate, sorting gold candlesticks and plates into a sack, his face turned away",
+      "opened": "the same broad man sitting on the crate with his wrists roped together in front of him, the sack at his feet",
+      "skills": [
+        "Intimidation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Crate of window glass",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden crate holding tall panes of coloured glass in lead, packed upright in straw",
+      "opened": "the same crate with only straw and a few coloured shards left",
+      "skills": [
+        "Artistry",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Lamp oil and candle stock",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a row of tall clay oil jars and bundles of wax candles stacked on a wooden pallet",
+      "opened": "the same pallet bare but for one cracked jar",
+      "skills": [
+        "Crafting",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Saint with a hidden cup",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a knee-high stone statue of a robed saint on a small plinth, a jewelled silver cup tucked behind its feet",
+      "opened": "the same saint statue with nothing behind its feet",
+      "skills": [
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Copying desk with a silver box",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a slanted wooden copying desk with a stool, a gilt-edged book and a small locked silver box of pens on it",
+      "opened": "the same copying desk with the silver box standing open and empty",
+      "skills": [
+        "Lore",
+        "Artistry",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Fish-mouth fountain",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high carved stone fountain bowl on a pedestal, a stone fish's mouth above it pouring clear water into the bowl",
+      "opened": "the same fountain bowl gone still, its water low",
+      "skills": [
+        "Spirit",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Tilted guardian statue",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high stone statue of a winged guardian with its base cracked, tilted forward on its plinth",
+      "opened": "the same statue lowered onto its back on the floor beside its plinth",
+      "skills": [
+        "Athletics",
+        "Crafting",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Shrouded sun idol",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high bronze idol of a sun goddess with a dusty sack thrown over her head, a dry offering bowl at her feet",
+      "opened": "the same bronze idol with the sack pulled off, her face shining, oil burning in the bowl at her feet",
+      "skills": [
+        "Spirit",
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Sleep-incense censer",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a big bronze censer on three legs, thick sweet grey smoke rolling from the holes in its lid",
+      "opened": "the same bronze censer with its lid off and its coals doused, cold",
+      "skills": [
+        "Alchemy",
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Grille in the cloister arch",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a squat stone arch standing alone, a new iron grille bolted shut inside it",
+      "opened": "the same stone arch with its grille swung open",
+      "skills": [
+        "Smithing",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Tipping crypt slab",
+      "holds": [
+        "wound"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "look": "a cracked stone floor slab tilted on a pivot over a dark crypt hole, one edge raised",
+      "opened": "the same slab tipped flat and wedged with a stone, safe",
+      "skills": [
+        "Survival",
+        "Lore",
+        "Crafting"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Temple forecourt",
+      "look": "the walking ground is the paved forecourt; behind it the temple's columned front and a broad stair up to bronze doors, a cage wagon drawn up at one side",
+      "curioTypes": [
+        "Barrier",
+        "Rockfall",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Nave",
+      "look": "the walking ground is the long marble floor of the nave; behind it rows of tall columns with pews stacked against them, a bare apse",
+      "curioTypes": [
+        "Lucky find",
+        "Blessing",
+        "Rescue",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Cloister walk",
+      "look": "the walking ground is the flagstones of a cloister walk; behind it an arcade of slender arches round an overgrown garden",
+      "curioTypes": [
+        "Spring",
+        "Hire",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Scriptorium",
+      "look": "the walking ground is a plank floor; behind it tall windows, copying desks in rows and shelves of books",
+      "curioTypes": [
+        "Cabinet",
+        "Capture",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Undercroft",
+      "look": "the walking ground is the packed-earth floor of a low vaulted undercroft; behind it stacked jars, crates and wine racks between squat pillars",
+      "curioTypes": [
+        "Storage",
+        "Cabinet",
+        "Foul air",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Bell tower base",
+      "look": "the walking ground is flagstones; behind it the bell tower's ladder stair and a hanging bell rope, a fallen bell at one side",
+      "curioTypes": [
+        "Rockfall",
+        "Blessing",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Statue gallery",
+      "look": "the walking ground is flagstones; behind it a row of saint statues in alcoves, several of them draped in sacks",
+      "curioTypes": [
+        "Shrine",
+        "Rockfall",
+        "Stash",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Relic chapel",
+      "look": "the walking ground is a mosaic floor; behind it a small domed chapel with smoke stains up its walls, empty relic niches and iron cages where the relics stood",
+      "curioTypes": [
+        "Foul air",
+        "Shrine",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Crypt stair",
+      "look": "the walking ground is a stone floor; behind it a stair going down into the crypt, tomb slabs set in the floor and carved niches in the walls",
+      "curioTypes": [
+        "Trap",
+        "Shrine",
+        "Lucky find",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Kitchen garden",
+      "look": "the walking ground is a gravel path; behind it vegetable beds, a well, beehives and a sundial",
+      "curioTypes": [
+        "Spring",
+        "Hire",
+        "Storage",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Holding cloister",
+      "look": "the walking ground is the flagstones of the great cloister turned holding yard; behind it the cloister arches fenced into pens with wooden rails, a raised auction block built from the old pulpit at the left side, temple lamps on chains",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Inner sanctuary",
+      "look": "the walking ground is the gold-inlaid floor of the inner sanctuary; behind it a tall domed chamber with painted ceilings, a great bronze sun disc on the right wall, empty plinths where the treasures stood",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {}
+}

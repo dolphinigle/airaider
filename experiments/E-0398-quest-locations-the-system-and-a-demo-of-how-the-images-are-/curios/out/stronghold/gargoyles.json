@@ -1,386 +1,398 @@
 {
- "locationType": "Stronghold",
- "enemy": "Gargoyles",
- "location": "The watchtower",
- "curios": [
-  {
-   "name": "Cracked knight statue",
-   "holds": [
-    "gold",
-    "item"
-   ],
-   "type": "Hidden treasure",
-   "form": "object",
-   "size": "large",
-   "look": "a weathered stone statue of a knight on a square plinth, a wide crack down its chest opening on a dark hollow with a glint of gold coins and a cloth-wrapped bundle inside",
-   "opened": "the same stone knight on its plinth with its chest crack chiselled wide open, the hollow inside empty",
-   "skills": [
-    "Mining",
-    "Artistry",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Box on an empty plinth",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a tall empty statue plinth of grey stone with deep claw scratches down its sides, a small sealed iron-bound box sitting on its top where the statue stood",
-   "opened": "the same clawed stone plinth with its top bare",
-   "skills": [
-    "Ranged",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Half-stone watchman",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad muscular man in a torn watch tabard standing stiffly, grey stone creeping up from his feet to his thighs and over one arm, head bowed, face hidden by dark hair",
-   "opened": "the same spot with an empty cracked shell of grey stone shaped like legs, stone dust round it, nobody there",
-   "skills": [
-    "Magic",
-    "Mining",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Lone tower warden",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a hooded grey watch cloak over a fitted mail shirt, sitting on a block of rubble, an unloaded crossbow across her knees, face shadowed under the hood",
-   "opened": "the same block of rubble with nobody on it, a spent candle stub and an empty water skin left on top",
-   "skills": [
-    "Negotiation",
-    "Leadership",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Mason at the ward-stone",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a hairy bare-chested muscular man kneeling with his back turned, chiselling patterns into a waist-high block of pale stone, a mallet in his hand",
-   "opened": "the same man kneeling by the stone block, wrists roped behind his back and ankles tied, a cloth gag in his mouth, his mallet and chisel dropped beside him",
-   "skills": [
-    "Intimidation",
-    "Roguery",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Living-stone rubble",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a heap of broken grey statue pieces, a stone wing and a clawed foot among them, one shard veined with glowing silver crystal",
-   "opened": "the same heap of broken statue pieces with the glowing shard gone, a fresh chisel scar where it was",
-   "skills": [
-    "Mining",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Signal-fire woodpile",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "medium",
-   "look": "a neat stack of split logs under a small lean-to roof of planks, a bundle of tarred torches and a coil of rope on top",
-   "opened": "the same plank lean-to with only a few split logs left under it",
-   "skills": [
-    "Crafting",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Scribe's chained lectern",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a tall standing oak lectern with a heavy iron-clasped book chained to it, a star chart pinned over its edge, a small locked drawer below",
-   "opened": "the same oak lectern with its chain cut and the book gone, its small drawer hanging open and empty",
-   "skills": [
-    "Lore",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Watchman's cot",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "medium",
-   "look": "a canvas camp cot with a rolled wool blanket beside a small iron brazier with a warm fire, a tin cup on the floor",
-   "opened": "the same camp cot with its blanket rumpled, the brazier burned down to grey ash",
-   "skills": [
-    "Survival",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Loose parapet section",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "large",
-   "look": "a short broken section of crenellated battlement wall standing alone, its top stones cracked loose and tilting outward",
-   "opened": "the same short battlement section with its loose top stones knocked down into a heap at its foot",
-   "skills": [
-    "Mining",
-    "Crafting",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Tower alarm bell",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "War cry",
-   "form": "object",
-   "size": "medium",
-   "look": "a big bronze bell hung from a short sturdy wooden frame, a rope on its clapper, green patina on its rim",
-   "opened": "the same bronze bell in its frame, its rope looped up, still swaying a little",
-   "skills": [
-    "Leadership",
-    "Artistry",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Staring stone head",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "medium",
-   "look": "a huge broken stone head of a gargoyle lying on its side on the ground, horned, its eyes glowing faint grey",
-   "opened": "the same broken stone head with its eyes cracked and dark, chunks knocked off its brow",
-   "skills": [
-    "Spirit",
-    "Magic",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Rubble-choked arch",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a short free-standing stone archway choked to its top with fallen blocks and broken statue parts",
-   "opened": "the same stone archway with the blocks dragged aside, a clear way through it",
-   "skills": [
-    "Mining",
-    "Athletics",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Gargoyle on a plinth",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a crouching winged stone gargoyle on a low plinth, one clawed hand raised to its chin, a fresh crack running down its back",
-   "opened": "the same low plinth with the gargoyle smashed into broken stone pieces on top of it",
-   "skills": [
-    "Melee",
-    "Magic",
-    "Survival"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Crag path",
-   "look": "the walking ground is a stony hill path; behind it the watchtower rising on its crag at one side, cracked statues standing along the path, a valley far behind",
-   "curioTypes": [
-    "Rescue",
-    "Harvest",
-    "Rockfall",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Gate court",
-   "look": "the walking ground is the cobbles of the gate court; behind it the tower's wall with statue niches, empty plinths, a small iron door",
-   "curioTypes": [
-    "Lurker",
-    "Lucky find",
-    "Hire",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Statue walk",
-   "look": "the walking ground is a long flagged walk; behind it a row of plinths, some empty, some with cracked statues, a low wall and open sky",
-   "curioTypes": [
-    "Lucky find",
-    "Lurker",
-    "Curse",
-    "Hidden treasure"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Curtain wall-walk",
-   "look": "the walking ground is the broad stone wall-walk of the curtain wall, its deck filling the whole bottom quarter from edge to edge; behind it crenellations with gargoyle spouts, the crag dropping away far below",
-   "curioTypes": [
-    "Rockfall",
-    "War cry",
-    "Lurker",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Guardroom",
-   "look": "the walking ground is the flagstone floor of the guardroom; behind it a table with stools, weapon pegs, a small hearth and arrow slits",
-   "curioTypes": [
-    "Rest spot",
-    "Hire",
-    "Storage",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Stair landing",
-   "look": "the walking ground is a wide stone landing; behind it a spiral stair curling up out of sight, a tall window, carved wards round a doorway",
-   "curioTypes": [
-    "Curse",
-    "Cabinet",
-    "Rescue",
-    "Rest spot"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Carvers' yard",
-   "look": "the walking ground is stone-chip dust; behind it rough blocks, half-carved statues and a wooden crane, a lean-to workshop at one side",
-   "curioTypes": [
-    "Capture",
-    "Harvest",
-    "Storage",
-    "Hidden treasure"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bell chamber",
-   "look": "the walking ground is a heavy plank floor; behind it a great bell hung in a beam frame, louvred openings showing sky, ropes hanging",
-   "curioTypes": [
-    "War cry",
-    "Rest spot",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Star room",
-   "look": "the walking ground is boards in a round chamber; behind it star charts on the curved wall, a brass telescope on a stand at a window, shelves of scrolls",
-   "curioTypes": [
-    "Cabinet",
-    "Hidden treasure",
-    "Capture",
-    "Curse"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Sky bridge",
-   "look": "the walking ground is the broad stone deck of a bridge between two towers, filling the whole bottom quarter from edge to edge; behind its low parapet the drop to the crag far below, the second tower at one side",
-   "curioTypes": [
-    "Rockfall",
-    "Barrier",
-    "War cry"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Tower crown",
-   "look": "the walking ground is the flat stone roof of the tower; behind it a ring of crouching statues on the parapet, open sky and far mountains",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Rubble hall",
-   "look": "the walking ground is the floor of a collapsed great hall cleared down the middle; behind it rubble heaped high at the sides, broken statues, sky through a hole in the roof",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Stronghold",
+  "enemy": "Gargoyles",
+  "location": "The watchtower",
+  "curios": [
+    {
+      "name": "Cracked knight statue",
+      "holds": [
+        "gold",
+        "item"
+      ],
+      "type": "Hidden treasure",
+      "form": "object",
+      "size": "large",
+      "look": "a weathered stone statue of a knight on a square plinth, a wide crack down its chest opening on a dark hollow with a glint of gold coins and a cloth-wrapped bundle inside",
+      "opened": "the same stone knight on its plinth with its chest crack chiselled wide open, the hollow inside empty",
+      "skills": [
+        "Mining",
+        "Artistry",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Box on an empty plinth",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall empty statue plinth of grey stone with deep claw scratches down its sides, a small sealed iron-bound box sitting on its top where the statue stood",
+      "opened": "the same clawed stone plinth with its top bare",
+      "skills": [
+        "Ranged",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Half-stone watchman",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad muscular man in a torn watch tabard standing stiffly, grey stone creeping up from his feet to his thighs and over one arm, head bowed, face hidden by dark hair",
+      "opened": "the same spot with an empty cracked shell of grey stone shaped like legs, stone dust round it, nobody there",
+      "skills": [
+        "Magic",
+        "Mining",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Lone tower warden",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a hooded grey watch cloak over a fitted mail shirt, sitting on a block of rubble, an unloaded crossbow across her knees, face shadowed under the hood",
+      "opened": "the same block of rubble with nobody on it, a spent candle stub and an empty water skin left on top",
+      "skills": [
+        "Negotiation",
+        "Leadership",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Mason at the ward-stone",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a hairy bare-chested muscular man kneeling with his back turned, chiselling patterns into a waist-high block of pale stone, a mallet in his hand",
+      "opened": "the same man kneeling by the stone block, wrists roped behind his back and ankles tied, a cloth gag in his mouth, his mallet and chisel dropped beside him",
+      "skills": [
+        "Intimidation",
+        "Roguery",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Living-stone rubble",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of broken grey statue pieces, a stone wing and a clawed foot among them, one shard veined with glowing silver crystal",
+      "opened": "the same heap of broken statue pieces with the glowing shard gone, a fresh chisel scar where it was",
+      "skills": [
+        "Mining",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Signal-fire woodpile",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a neat stack of split logs under a small lean-to roof of planks, a bundle of tarred torches and a coil of rope on top",
+      "opened": "the same plank lean-to with only a few split logs left under it",
+      "skills": [
+        "Crafting",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Scribe's chained lectern",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall standing oak lectern with a heavy iron-clasped book chained to it, a star chart pinned over its edge, a small locked drawer below",
+      "opened": "the same oak lectern with its chain cut and the book gone, its small drawer hanging open and empty",
+      "skills": [
+        "Lore",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Watchman's cot",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a canvas camp cot with a rolled wool blanket beside a small iron brazier with a warm fire, a tin cup on the floor",
+      "opened": "the same camp cot with its blanket rumpled, the brazier burned down to grey ash",
+      "skills": [
+        "Survival",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Loose parapet section",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a short broken section of crenellated battlement wall standing alone, its top stones cracked loose and tilting outward",
+      "opened": "the same short battlement section with its loose top stones knocked down into a heap at its foot",
+      "skills": [
+        "Mining",
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Tower alarm bell",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "medium",
+      "look": "a big bronze bell hung from a short sturdy wooden frame, a rope on its clapper, green patina on its rim",
+      "opened": "the same bronze bell in its frame, its rope looped up, still swaying a little",
+      "skills": [
+        "Leadership",
+        "Artistry",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Staring stone head",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge broken stone head of a gargoyle lying on its side on the ground, horned, its eyes glowing faint grey",
+      "opened": "the same broken stone head with its eyes cracked and dark, chunks knocked off its brow",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Rubble-choked arch",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a short free-standing stone archway choked to its top with fallen blocks and broken statue parts",
+      "opened": "the same stone archway with the blocks dragged aside, a clear way through it",
+      "skills": [
+        "Mining",
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Gargoyle on a plinth",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a crouching winged stone gargoyle on a low plinth, one clawed hand raised to its chin, a fresh crack running down its back",
+      "opened": "the same low plinth with the gargoyle smashed into broken stone pieces on top of it",
+      "skills": [
+        "Melee",
+        "Magic",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Crag path",
+      "look": "the walking ground is a stony hill path; behind it the watchtower rising on its crag at one side, cracked statues standing along the path, a valley far behind",
+      "curioTypes": [
+        "Rescue",
+        "Harvest",
+        "Rockfall",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Gate court",
+      "look": "the walking ground is the cobbles of the gate court; behind it the tower's wall with statue niches, empty plinths, a small iron door",
+      "curioTypes": [
+        "Lurker",
+        "Lucky find",
+        "Hire",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Statue walk",
+      "look": "the walking ground is a long flagged walk; behind it a row of plinths, some empty, some with cracked statues, a low wall and open sky",
+      "curioTypes": [
+        "Lucky find",
+        "Lurker",
+        "Curse",
+        "Hidden treasure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Curtain wall-walk",
+      "look": "the walking ground is the broad stone wall-walk of the curtain wall, its deck filling the whole bottom quarter from edge to edge; behind it crenellations with gargoyle spouts, the crag dropping away far below",
+      "curioTypes": [
+        "Rockfall",
+        "War cry",
+        "Lurker",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Guardroom",
+      "look": "the walking ground is the flagstone floor of the guardroom; behind it a table with stools, weapon pegs, a small hearth and arrow slits",
+      "curioTypes": [
+        "Rest spot",
+        "Hire",
+        "Storage",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Stair landing",
+      "look": "the walking ground is a wide stone landing; behind it a spiral stair curling up out of sight, a tall window, carved wards round a doorway",
+      "curioTypes": [
+        "Curse",
+        "Cabinet",
+        "Rescue",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Carvers' yard",
+      "look": "the walking ground is stone-chip dust; behind it rough blocks, half-carved statues and a wooden crane, a lean-to workshop at one side",
+      "curioTypes": [
+        "Capture",
+        "Harvest",
+        "Storage",
+        "Hidden treasure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bell chamber",
+      "look": "the walking ground is a heavy plank floor; behind it a great bell hung in a beam frame, louvred openings showing sky, ropes hanging",
+      "curioTypes": [
+        "War cry",
+        "Rest spot",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Star room",
+      "look": "the walking ground is boards in a round chamber; behind it star charts on the curved wall, a brass telescope on a stand at a window, shelves of scrolls",
+      "curioTypes": [
+        "Cabinet",
+        "Hidden treasure",
+        "Capture",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Sky bridge",
+      "look": "the walking ground is the broad stone deck of a bridge between two towers, filling the whole bottom quarter from edge to edge; behind its low parapet the drop to the crag far below, the second tower at one side",
+      "curioTypes": [
+        "Rockfall",
+        "Barrier",
+        "War cry"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Tower crown",
+      "look": "the walking ground is the flat stone roof of the tower; behind it a ring of crouching statues on the parapet, open sky and far mountains",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Rubble hall",
+      "look": "the walking ground is the floor of a collapsed great hall cleared down the middle; behind it rubble heaped high at the sides, broken statues, sky through a hole in the roof",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

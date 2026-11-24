@@ -1,0 +1,372 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Slimes",
+  "location": "The broken laboratory",
+  "curios": [
+    {
+      "name": "Coins in a jar of jelly",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a big round glass specimen jar standing on the floor, full of clear green jelly, gold coins and a small skull hanging still inside it, its cork stopper pushed half out",
+      "opened": "the same glass specimen jar emptied, a little green jelly left in its bottom, the cork beside it",
+      "skills": [
+        "Alchemy",
+        "Magic",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Box on a half-eaten bookcase",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a short wooden bookcase eaten half away by acid, its shelves sagging and its sides pitted, a small sealed iron box sitting on the lowest shelf",
+      "opened": "the same acid-eaten bookcase with its lowest shelf empty",
+      "skills": [
+        "Crafting",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Assistant stuck in slime",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "large",
+      "look": "a fit woman in a torn lab smock knotted at the waist standing stuck to her thighs in a big glistening heap of green slime, her arms held up out of it, her face turned away",
+      "opened": "the same glistening heap of green slime with two empty boots sunk in its top, nobody there",
+      "skills": [
+        "Alchemy",
+        "Athletics",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Slime-feeder at the tank",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad hairy-chested man in a long leather apron and elbow-length gloves kneeling at a big glass tank of slime, tipping in a scoop of bone meal from a sack, his face turned to the glass",
+      "opened": "the same man sitting against the glass tank with his wrists roped together in front of him, the sack of bone meal spilled",
+      "skills": [
+        "Intimidation",
+        "Roguery",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Retort crusted with crystals",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a big cracked glass retort on an iron stand, its belly crusted inside with bright blue crystals where old slime dried",
+      "opened": "the same cracked glass retort on its stand, broken open and scraped clean of crystals",
+      "skills": [
+        "Alchemy",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Straw-packed bottle crate",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a big wooden crate packed with straw, rows of stoppered glass bottles of oils, salts and spirits standing in it unbroken",
+      "opened": "the same wooden crate with only loose straw left in it",
+      "skills": [
+        "Crafting",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Potion cabinet with smashed panes",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "large",
+      "look": "a tall glass-fronted cabinet with half its panes smashed, a row of corked potion vials on its one surviving shelf, green ooze dripping from its top",
+      "opened": "the same tall cabinet with its door hanging open and its surviving shelf bare",
+      "skills": [
+        "Alchemy",
+        "Roguery",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Copper bathtub",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "large",
+      "look": "a copper bathtub on clawed iron feet, full of clean warm water with a faint steam over it, a sponge and a folded towel on its rim",
+      "opened": "the same copper bathtub with only a little grey water left in its bottom, the towel used and dropped on its rim",
+      "skills": [
+        "Doctor",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Cracked acid carboy",
+      "holds": [
+        "injure"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "large",
+      "look": "a huge glass carboy in a wicker cage, a long crack down its side, green acid seeping out and smoking where it stains its own wooden stand",
+      "opened": "the same carboy in its wicker cage lying on its side, empty and dry",
+      "skills": [
+        "Alchemy",
+        "Crafting",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Rack of fire flasks",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden rack of round glass flasks of orange fire oil and green acid, each in a leather sling with a carrying strap",
+      "opened": "the same wooden rack with most of its leather slings hanging empty",
+      "skills": [
+        "Alchemy",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Fuming still",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "large",
+      "look": "a tall copper still of coils and a glass column on an iron stove, thick yellow fumes leaking from a cracked joint",
+      "opened": "the same copper still on its stove with the fire out and the cracked joint bound with rag, the fumes gone",
+      "skills": [
+        "Alchemy",
+        "Crafting",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Slime blocking a doorframe",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a broken wooden doorframe standing on its own, a wobbling mass of green slime two people tall filling it from post to post",
+      "opened": "the same broken wooden doorframe, empty, a thin green smear on its posts",
+      "skills": [
+        "Magic",
+        "Alchemy",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Cauldron that seems empty",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a big black iron cauldron on three legs that seems empty, a half-dissolved skull at its bottom, a faint glisten over its rim",
+      "opened": "the same iron cauldron tipped on its side, empty and dry, the half-dissolved skull beside it",
+      "skills": [
+        "Survival",
+        "Melee",
+        "Nature"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Laboratory door",
+      "look": "the walking ground is the flagstone landing outside the laboratory; behind it a heavy oak door hanging off one hinge, its wood pitted by acid, green ooze dripping from the lintel",
+      "curioTypes": [
+        "Barrier",
+        "Lucky find",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Specimen hall",
+      "look": "the walking ground is the stone floor of a long hall; behind it shelves of shattered specimen jars, glistening pools of slime among the glass, dissolved bones on the shelves",
+      "curioTypes": [
+        "Stash",
+        "Lurker",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Alchemy bench room",
+      "look": "the walking ground is a stained tiled floor; behind it long workbenches crowded with broken glassware and copper coils, a furnace at one side with its door open",
+      "curioTypes": [
+        "Cabinet",
+        "Foul air",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Wizard's bath",
+      "look": "the walking ground is the tiled floor of a bathing room; behind it a big tiled tub sunk in a raised dais at one side, cracked mirrors, a dripping pipe in the wall",
+      "curioTypes": [
+        "Spring",
+        "Save",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Tank room",
+      "look": "the walking ground is an iron grating floor; behind it huge glass tanks along the back wall, some smashed, slimes pressed against the glass of the others",
+      "curioTypes": [
+        "Capture",
+        "Harvest",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Storeroom",
+      "look": "the walking ground is the bare boards of a storeroom; behind it tall shelves of crates and sacks, some eaten through by acid, a ladder on a rail",
+      "curioTypes": [
+        "Storage",
+        "Arms cache",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Distillery",
+      "look": "the walking ground is the stone floor of a vaulted room; behind it great copper stills and tall glass columns along the walls, a haze in the air",
+      "curioTypes": [
+        "Foul air",
+        "Trap",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Collapsed library",
+      "look": "the walking ground is a floor of fallen books; behind it tall bookcases leaning against each other, acid-eaten holes through them, ooze hanging in strings from the shelves",
+      "curioTypes": [
+        "Lucky find",
+        "Save",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Furnace cellar",
+      "look": "the walking ground is a soot-black brick floor; behind it a cold brick furnace and a coal heap, hardened slime crusted over the walls in amber lumps",
+      "curioTypes": [
+        "Harvest",
+        "Lurker",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Wizard's study",
+      "look": "the walking ground is a stained rug on boards; behind it a desk under a round window, a stuffed owl, star charts on the walls and a dripping crack in the ceiling",
+      "curioTypes": [
+        "Stash",
+        "Cabinet",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Dripping sinkhole",
+      "look": "the walking ground is the broken floor at the lip of a great sinkhole, its deck filling the bottom quarter from edge to edge; behind it the sinkhole drops away, slime dripping from its broken edges in long strands, dissolved bones at both sides",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Great experiment chamber",
+      "look": "the walking ground is the scorched stone floor of a round chamber; behind it at the left and right sides tall smashed glass vats with ooze pouring over their lips, copper pipes and chains hanging from the domed roof",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
+}

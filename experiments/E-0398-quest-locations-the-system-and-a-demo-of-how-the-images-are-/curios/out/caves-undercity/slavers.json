@@ -1,0 +1,398 @@
+{
+  "locationType": "Caves / Undercity",
+  "enemy": "Slavers",
+  "location": "The thrall mines",
+  "curios": [
+    {
+      "name": "Overseer's pay chest",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a squat iron-strapped chest on a short timber stand, coal dust on its lid, a heavy padlock on its hasp and a brass lamp on top",
+      "opened": "the same iron-strapped chest on its stand with its lid hanging open and empty, the padlock broken, the lamp tipped on the ground",
+      "skills": [
+        "Roguery",
+        "Smithing",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Box in the ore cart",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a small iron ore cart on a short stretch of rail, heaped with dark ore, the corner of a small sealed coffer sticking out of the rubble",
+      "opened": "the same ore cart tipped on its side, the ore spilled out round it, the coffer gone",
+      "skills": [
+        "Athletics",
+        "Mining",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Collared miner who wants out",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad muscular bare-chested man streaked with rock dust, a plain iron collar on his neck, sitting on an upturned ore basket with his elbows on his knees, his face in shadow",
+      "opened": "the same upturned ore basket with an opened iron collar dropped on it, nobody there",
+      "skills": [
+        "Leadership",
+        "Negotiation",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Thrall under a fallen prop",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "large",
+      "look": "a fit woman in a dusty sleeveless work tunic and a plain iron collar sitting on the rubble, her legs pinned under a fallen timber pit-prop, her face hidden by her hair",
+      "opened": "the same fallen pit-prop rolled aside on the rubble, an opened iron collar left beside it, nobody there",
+      "skills": [
+        "Doctor",
+        "Crafting",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Overseer's chair over the pit",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "large",
+      "look": "a broad man in a leather apron over a bare chest sitting in a tall wooden chair raised on a little timber platform, a ledger on his knee and a brass bell on the chair arm, his face in the shadow of his hood",
+      "opened": "the same broad man sitting in the tall chair with his wrists roped together in front of him, the ledger and bell on the platform floor",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Silver-vein face",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high jut of dark rock with a bright seam of raw silver through it, a pick-marked groove along the seam",
+      "opened": "the same dark rock with its silver seam hacked out, a deep empty groove and chips on the ground",
+      "skills": [
+        "Mining",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Lamp-oil and bread stack",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a stack of crates and a row of clay lamp-oil jars against a squat cask, a sack of black bread loaves on top",
+      "opened": "the same squat cask alone, the crates and jars gone, crumbs on the ground",
+      "skills": [
+        "Cooking",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Tally of names",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a slanted wooden clerk's desk on four legs, a huge thick ledger lying open on it, a small locked silver box of seals and a candle stub beside it",
+      "opened": "the same slanted desk with the ledger shut and the silver box standing open and empty",
+      "skills": [
+        "Lore",
+        "Roguery",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Drip-water cistern",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a round stone cistern as high as a knee under a short lead pipe on a post, clear water dripping from the pipe into it, a tin cup on its rim",
+      "opened": "the same stone cistern drunk down to its bottom, the tin cup lying inside it",
+      "skills": [
+        "Survival",
+        "Nature",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Rat-swarmed slop tub",
+      "holds": [
+        "injure"
+      ],
+      "type": "Vermin",
+      "form": "object",
+      "size": "medium",
+      "look": "a big wooden slop tub of thrall gruel, fat brown rats packed on its rim and swarming inside it",
+      "opened": "the same wooden slop tub turned upside down, quiet, no rats",
+      "skills": [
+        "Animal Handling",
+        "Nature",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Club-and-net barrel",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a big iron-hooped barrel stuffed with short oak clubs, two weighted nets hung over its rim",
+      "opened": "the same barrel nearly empty, one net left over its rim",
+      "skills": [
+        "Melee",
+        "Tailoring",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Damp-gas pocket",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a cracked boulder seeping a faint yellow haze from its split, a dead canary in a little brass cage on top of it",
+      "opened": "the same cracked boulder with its split packed shut with wet clay, no haze, the little cage open",
+      "skills": [
+        "Alchemy",
+        "Survival",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Locked shaft grille",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a tall square iron grille set in a heavy timber frame standing across the tunnel, a big padlock and hasp at its middle",
+      "opened": "the same timber frame with its iron grille swung open",
+      "skills": [
+        "Smithing",
+        "Roguery",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Hound behind the ore heap",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high heap of dark ore rubble, a big black mastiff in a spiked iron collar crouched low behind it, only its eyes and bared teeth showing",
+      "opened": "the same ore heap with a cut leash and an empty bowl beside it, the hound gone",
+      "skills": [
+        "Animal Handling",
+        "Melee",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Mine mouth",
+      "look": "the walking ground is cart-rutted rock at the mine mouth; behind it the timbered entrance of a mine tunnel going dark, rails running into it, ore carts waiting outside",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Rail tunnel",
+      "look": "the walking ground is the rail bed of a low mine tunnel; behind it rough rock walls shored with timber props, rails curving away into the dark, lamps on hooks",
+      "curioTypes": [
+        "Lucky find",
+        "Save",
+        "Lurker",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Overseers' post",
+      "look": "the walking ground is a plank floor in a cut niche; behind it a rough table, stools, a rack of keys and lanterns, a bell on a bracket and a raised lookout seat",
+      "curioTypes": [
+        "Capture",
+        "Stash",
+        "Arms cache",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Working face",
+      "look": "the walking ground is broken rock at the end of a drift; behind it the bare rock face scarred with pick marks, ore baskets stacked and a lamp in a wall niche",
+      "curioTypes": [
+        "Harvest",
+        "Hire",
+        "Save",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Pit gallery",
+      "look": "the walking ground is a broad rock ledge running edge to edge; behind it a deep open pit falling away into darkness, ladders and rope lines going down it, a timber hoist at its rim",
+      "curioTypes": [
+        "Capture",
+        "Barrier",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Thrall pens",
+      "look": "the walking ground is straw-strewn rock; behind it a row of low pens cut into the rock wall behind iron grilles, thin blankets inside",
+      "curioTypes": [
+        "Hire",
+        "Vermin",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Gruel hall",
+      "look": "the walking ground is a packed-earth floor; behind it a low cave with long plank tables, a big iron gruel pot on a fire, stacked wooden bowls",
+      "curioTypes": [
+        "Vermin",
+        "Storage",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Store cave",
+      "look": "the walking ground is packed earth; behind it a low cave stacked with crates, sacks and oil jars, a ladder up to a hatch",
+      "curioTypes": [
+        "Storage",
+        "Arms cache",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Flooded sump",
+      "look": "the walking ground is a stone ledge above a sump; behind it black still water filling the low end of the tunnel, a pump with a crank handle at one side",
+      "curioTypes": [
+        "Spring",
+        "Foul air",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Ore chute",
+      "look": "the walking ground is a gravelly floor under an ore chute; behind it a sloping timber chute coming down the rock, heaps of ore and a sorting sieve",
+      "curioTypes": [
+        "Harvest",
+        "Lurker",
+        "Cabinet",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Pit holding yard",
+      "look": "the walking ground is the flat rock floor of a great cavern holding yard; behind it pens cut along the far rock wall behind iron grilles, a stone auction block with steps at the right side, a rough gallery of benches above for the buyers, lanterns on chains",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Great winding hall",
+      "look": "the walking ground is the iron-plated floor of a vast winding hall; behind it a huge timber headframe over the main shaft, its great rope drum and wheels, ore carts lined up at one side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {
+    "Vermin": "a nest of stinging or biting creatures: hornets, ants, rats, scorpions, eels (the image model refuses rigged weapons, E-0398 v25)"
+  }
+}

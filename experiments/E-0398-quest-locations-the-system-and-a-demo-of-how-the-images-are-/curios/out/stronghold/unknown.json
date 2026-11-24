@@ -1,375 +1,388 @@
 {
- "locationType": "Stronghold",
- "enemy": "Unknown",
- "location": "The abandoned fort",
- "curios": [
-  {
-   "name": "Pay purse on a cot",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a camp cot with its blankets thrown back, a fat leather coin purse lying on the pillow",
-   "opened": "the same camp cot with its blankets thrown back, the pillow empty",
-   "skills": [
-    "Roguery",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Box by the garrison dog",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a big shaggy grey dog lying curled beside a dropped grey cloak, a small sealed box under its paw, ears back",
-   "opened": "the same shaggy grey dog sitting up wagging, chewing a strip of meat, the cloak beside it, the box gone",
-   "skills": [
-    "Animal Handling",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Survivor in a barrel",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "medium",
-   "look": "a big empty barrel standing on end, a hunky soldier sitting hunched inside it, only his broad bare shoulders and the top of his dark head showing",
-   "opened": "the same empty barrel standing on end, a dropped helmet beside it, nobody inside",
-   "skills": [
-    "Negotiation",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Scavenger at the empty tents",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a hooded cloak and a laced bodice, kneeling with her back turned, stuffing a sack with abandoned boots and belts",
-   "opened": "the same woman kneeling by her sack, wrists roped behind her back and ankles tied, a cloth gag in her mouth, hood fallen back, face down",
-   "skills": [
-    "Intimidation",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Claw in a post",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a thick splintered wooden post with a huge curved black claw stuck deep in it",
-   "opened": "the same splintered post with an empty gouge where the claw was",
-   "skills": [
-    "Crafting",
-    "Athletics",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Handcart of tents",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "medium",
-   "look": "a wooden handcart loaded with folded canvas tents, bundled poles and coils of rope",
-   "opened": "the same wooden handcart empty, a single tent peg in its bed",
-   "skills": [
-    "Tailoring",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Officer's map chest",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a campaign chest open on its folding stand, rolled maps, a brass spyglass and a small locked case inside",
-   "opened": "the same campaign chest on its stand with the small case gone, the maps left",
-   "skills": [
-    "Lore",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Stew still warm",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "medium",
-   "look": "a big iron cookpot of stew still steaming on a field stove, a ladle in it, a stack of tin bowls beside it",
-   "opened": "the same iron cookpot on its cold stove, scraped empty, the tin bowls used",
-   "skills": [
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Mist-spilling well",
-   "holds": [
-    "injure"
-   ],
-   "type": "Exposure",
-   "form": "object",
-   "size": "medium",
-   "look": "a round stone well-head pouring thick cold white mist over its rim, frost on its stones",
-   "opened": "the same stone well-head with a heavy wooden lid on it, the frost melting",
-   "skills": [
-    "Survival",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Ring of grounded spears",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "a ring of spears stood upright with their butts in the ground, round shields leaning against them, a quiver hung from one",
-   "opened": "the same spot with only a few spears left standing, the shields gone",
-   "skills": [
-    "Melee",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Untouched place-setting",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "medium",
-   "look": "a single small table laid for a meal with a plate, cup and candle, a chair pulled out facing it, everything grey with dust and frost",
-   "opened": "the same small table with its chair pushed in, the plate turned face down and the candle laid flat",
-   "skills": [
-    "Spirit",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Jammed gate",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a heavy timber gate in a free-standing frame, one leaf hanging off its hinges and jammed against the other, deep claw gouges in the wood",
-   "opened": "the same timber gate frame with the hanging leaf dragged aside, the way open",
-   "skills": [
-    "Smithing",
-    "Mining",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Too-tall cloaked shape",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "person",
-   "size": "medium",
-   "look": "a dark cloaked shape sitting on a stool with its back turned, much too tall and thin, a long grey hand on its knee",
-   "opened": "the same stool with an empty dark cloak draped over it",
-   "skills": [
-    "Ranged",
-    "Melee"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Open gate",
-   "look": "the walking ground is a dirt road through the open gate; behind it the gate standing wide, no guards on the towers, mist over the walls",
-   "curioTypes": [
-    "Barrier",
-    "Lurker",
-    "Exposure"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Empty camp",
-   "look": "the walking ground is trampled grass among tents; behind it rows of tents with their flaps open, a cold fire ring, gear left lying",
-   "curioTypes": [
-    "Capture",
-    "Storage",
-    "Rest spot",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Mess hall",
-   "look": "the walking ground is the floor of the mess; behind it long tables with plates and cups left half full, benches pushed back",
-   "curioTypes": [
-    "Curse",
-    "Rest spot",
-    "Stash",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Unmade barracks",
-   "look": "the walking ground is floorboards; behind it bunks with blankets thrown back, boots by the beds, a coat on a peg",
-   "curioTypes": [
-    "Stash",
-    "Save",
-    "Lucky find",
-    "Curse"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Clawed courtyard",
-   "look": "the walking ground is the courtyard's flagstones; behind it walls with long claw marks, a cart left with its shafts down, mist pooling",
-   "curioTypes": [
-    "Harvest",
-    "Barrier",
-    "Lurker",
-    "Save"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Wall-walk",
-   "look": "the walking ground is the broad stone wall-walk, its deck filling the whole bottom quarter from edge to edge; behind it empty battlements, a horn left on a merlon, mist over the land far below",
-   "curioTypes": [
-    "Arms cache",
-    "Exposure",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Chapel",
-   "look": "the walking ground is the flagstone aisle; behind it pews with prayer books left open, candles burned down, the door at the back ajar",
-   "curioTypes": [
-    "Curse",
-    "Cabinet",
-    "Save",
-    "Rest spot"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Well yard",
-   "look": "the walking ground is cobbles; behind it a stone trough, washing on a line, a bucket left on its side",
-   "curioTypes": [
-    "Exposure",
-    "Storage",
-    "Harvest",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Empty stables",
-   "look": "the walking ground is straw on cobbles; behind it stalls with their doors open and no horses, saddles on the rails, broken halters",
-   "curioTypes": [
-    "Lucky find",
-    "Storage",
-    "Capture",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Armoury",
-   "look": "the walking ground is flagstones; behind it racks with half the weapons gone, a grindstone, armour on stands",
-   "curioTypes": [
-    "Arms cache",
-    "Cabinet",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Officers' mess",
-   "look": "the walking ground is a rug over boards; behind it a table with maps and a spilt wine jug, a cold fireplace, a portrait of the fort's lord",
-   "curioTypes": [
-    "Cabinet",
-    "Stash",
-    "Arms cache",
-    "Save"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "The waiting hall",
-   "look": "the walking ground is the great hall's flagstones; behind it the hall bare and empty, every bench pushed to the walls, deep claw marks round a cleared space at the back",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Misty parade ground",
-   "look": "the walking ground is the packed earth of the parade ground; behind it a flagpole with no flag, ranks of empty weapon racks, the keep half hidden in thick mist",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Stronghold",
+  "enemy": "Unknown",
+  "location": "The abandoned fort",
+  "curios": [
+    {
+      "name": "Pay purse on a cot",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a camp cot with its blankets thrown back, a fat leather coin purse lying on the pillow",
+      "opened": "the same camp cot with its blankets thrown back, the pillow empty",
+      "skills": [
+        "Roguery",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Box by the garrison dog",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a big shaggy grey dog lying curled beside a dropped grey cloak, a small sealed box under its paw, ears back",
+      "opened": "the same shaggy grey dog sitting up wagging, chewing a strip of meat, the cloak beside it, the box gone",
+      "skills": [
+        "Animal Handling",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Survivor in a barrel",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a big empty barrel standing on end, a hunky soldier sitting hunched inside it, only his broad bare shoulders and the top of his dark head showing",
+      "opened": "the same empty barrel standing on end, a dropped helmet beside it, nobody inside",
+      "skills": [
+        "Negotiation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Scavenger at the empty tents",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a hooded cloak and a laced bodice, kneeling with her back turned, stuffing a sack with abandoned boots and belts",
+      "opened": "the same woman kneeling by her sack, wrists roped behind her back and ankles tied, a cloth gag in her mouth, hood fallen back, face down",
+      "skills": [
+        "Intimidation",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Claw in a post",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a thick splintered wooden post with a huge curved black claw stuck deep in it",
+      "opened": "the same splintered post with an empty gouge where the claw was",
+      "skills": [
+        "Crafting",
+        "Athletics",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Handcart of tents",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden handcart loaded with folded canvas tents, bundled poles and coils of rope",
+      "opened": "the same wooden handcart empty, a single tent peg in its bed",
+      "skills": [
+        "Tailoring",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Officer's map chest",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a campaign chest open on its folding stand, rolled maps, a brass spyglass and a small locked case inside",
+      "opened": "the same campaign chest on its stand with the small case gone, the maps left",
+      "skills": [
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Stew still warm",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a big iron cookpot of stew still steaming on a field stove, a ladle in it, a stack of tin bowls beside it",
+      "opened": "the same iron cookpot on its cold stove, scraped empty, the tin bowls used",
+      "skills": [
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Mist-spilling well",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "medium",
+      "look": "a round stone well-head pouring thick cold white mist over its rim, frost on its stones",
+      "opened": "the same stone well-head with a heavy wooden lid on it, the frost melting",
+      "skills": [
+        "Survival",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Ring of grounded spears",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a ring of spears stood upright with their butts in the ground, round shields leaning against them, a quiver hung from one",
+      "opened": "the same spot with only a few spears left standing, the shields gone",
+      "skills": [
+        "Melee",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Untouched place-setting",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a single small table laid for a meal with a plate, cup and candle, a chair pulled out facing it, everything grey with dust and frost",
+      "opened": "the same small table with its chair pushed in, the plate turned face down and the candle laid flat",
+      "skills": [
+        "Spirit",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Jammed gate",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a heavy timber gate in a free-standing frame, one leaf hanging off its hinges and jammed against the other, deep claw gouges in the wood",
+      "opened": "the same timber gate frame with the hanging leaf dragged aside, the way open",
+      "skills": [
+        "Smithing",
+        "Mining",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Too-tall cloaked shape",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "person",
+      "size": "medium",
+      "look": "a dark cloaked shape sitting on a stool with its back turned, much too tall and thin, a long grey hand on its knee",
+      "opened": "the same stool with an empty dark cloak draped over it",
+      "skills": [
+        "Ranged",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Open gate",
+      "look": "the walking ground is a dirt road through the open gate; behind it the gate standing wide, no guards on the towers, mist over the walls",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Empty camp",
+      "look": "the walking ground is trampled grass among tents; behind it rows of tents with their flaps open, a cold fire ring, gear left lying",
+      "curioTypes": [
+        "Capture",
+        "Storage",
+        "Rest spot",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Mess hall",
+      "look": "the walking ground is the floor of the mess; behind it long tables with plates and cups left half full, benches pushed back",
+      "curioTypes": [
+        "Curse",
+        "Rest spot",
+        "Stash",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Unmade barracks",
+      "look": "the walking ground is floorboards; behind it bunks with blankets thrown back, boots by the beds, a coat on a peg",
+      "curioTypes": [
+        "Stash",
+        "Save",
+        "Lucky find",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Clawed courtyard",
+      "look": "the walking ground is the courtyard's flagstones; behind it walls with long claw marks, a cart left with its shafts down, mist pooling",
+      "curioTypes": [
+        "Harvest",
+        "Barrier",
+        "Lurker",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Wall-walk",
+      "look": "the walking ground is the broad stone wall-walk, its deck filling the whole bottom quarter from edge to edge; behind it empty battlements, a horn left on a merlon, mist over the land far below",
+      "curioTypes": [
+        "Arms cache",
+        "Exposure",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Chapel",
+      "look": "the walking ground is the flagstone aisle; behind it pews with prayer books left open, candles burned down, the door at the back ajar",
+      "curioTypes": [
+        "Curse",
+        "Cabinet",
+        "Save",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Well yard",
+      "look": "the walking ground is cobbles; behind it a stone trough, washing on a line, a bucket left on its side",
+      "curioTypes": [
+        "Exposure",
+        "Storage",
+        "Harvest",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Empty stables",
+      "look": "the walking ground is straw on cobbles; behind it stalls with their doors open and no horses, saddles on the rails, broken halters",
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Capture",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Armoury",
+      "look": "the walking ground is flagstones; behind it racks with half the weapons gone, a grindstone, armour on stands",
+      "curioTypes": [
+        "Arms cache",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Officers' mess",
+      "look": "the walking ground is a rug over boards; behind it a table with maps and a spilt wine jug, a cold fireplace, a portrait of the fort's lord",
+      "curioTypes": [
+        "Cabinet",
+        "Stash",
+        "Arms cache",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "The waiting hall",
+      "look": "the walking ground is the great hall's flagstones; behind it the hall bare and empty, every bench pushed to the walls, deep claw marks round a cleared space at the back",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Misty parade ground",
+      "look": "the walking ground is the packed earth of the parade ground; behind it a flagpole with no flag, ranks of empty weapon racks, the keep half hidden in thick mist",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

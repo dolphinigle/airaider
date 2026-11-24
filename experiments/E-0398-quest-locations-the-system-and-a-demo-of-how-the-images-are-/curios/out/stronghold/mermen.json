@@ -1,364 +1,376 @@
 {
- "locationType": "Stronghold",
- "enemy": "Mermen",
- "location": "The sea fort",
- "curios": [
-  {
-   "name": "Giant clam",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a giant ridged clam shell sitting half open on a rock, gold coins and a black pearl glinting inside",
-   "opened": "the same giant clam shell propped wide open on its rock, empty inside",
-   "skills": [
-    "Athletics",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Kelp-tangled box",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a heap of brown kelp and grey driftwood, a small sealed box tangled in it",
-   "opened": "the same heap of kelp and driftwood pulled apart, the box gone",
-   "skills": [
-    "Survival"
-   ]
-  },
-  {
-   "name": "Net-bound sailor",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a hunky bare-chested sailor sitting tangled in a heavy fishing net weighted with stones, head bowed, wet hair over his face",
-   "opened": "the same heavy fishing net cut open and lying slack with its stones, nobody there",
-   "skills": [
-    "Tailoring",
-    "Melee",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Wrecker at her nets",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in an oilskin coat open over a bare midriff, sitting on a barrel mending a net with her back turned, a lantern on the barrel beside her",
-   "opened": "the same woman sitting on the barrel tied hand and foot with rope, a cloth gag in her mouth, the net dropped round her feet",
-   "skills": [
-    "Negotiation",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Red coral branch",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a big branching tree of red coral growing on a wet black rock",
-   "opened": "the same black rock with the coral broken off at its base, a few red chips left",
-   "skills": [
-    "Mining",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Cargo net of salt fish",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "medium",
-   "look": "a heap of small casks and crates of salt fish lashed in a heavy cargo net",
-   "opened": "the same cargo net lying open and empty, a single cask left in it",
-   "skills": [
-    "Cooking",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Shell totem offerings",
-   "holds": [
-    "item"
-   ],
-   "type": "Shrine",
-   "form": "object",
-   "size": "medium",
-   "look": "a pole of stacked shells and fish bones on a rock base, a pearl-handled dagger and a stoppered blue bottle laid at its foot",
-   "opened": "the same shell pole on its rock, the ground at its foot bare but for a single shell",
-   "skills": [
-    "Lore",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Warm tide basin",
-   "holds": [
-    "healing"
-   ],
-   "type": "Spring",
-   "form": "object",
-   "size": "medium",
-   "look": "a round rock basin brimming with clear warm sea water, red anemones and starfish on its rim",
-   "opened": "the same rock basin drained low, the anemones closed",
-   "skills": [
-    "Nature",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Crab heap",
-   "holds": [
-    "injure"
-   ],
-   "type": "Vermin",
-   "form": "object",
-   "size": "medium",
-   "look": "a heap of big blue-shelled crabs on a barnacled rock, claws raised",
-   "opened": "the same barnacled rock bare, a few empty crab shells on it",
-   "skills": [
-    "Animal Handling",
-    "Cooking",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Conch horn on a stand",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "War cry",
-   "form": "object",
-   "size": "medium",
-   "look": "a huge pink conch shell horn on a carved driftwood stand",
-   "opened": "the same conch horn on its stand, turned to face the other way",
-   "skills": [
-    "Artistry",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Bell of the drowned",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "medium",
-   "look": "a barnacled ship's bell lying on its side on a rock, green with weed, water dripping from its mouth",
-   "opened": "the same ship's bell on its rock stuffed full with kelp, quiet",
-   "skills": [
-    "Spirit",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Barnacled sea gate",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "an iron gate in a free-standing stone arch, rusted shut and thick with barnacles and weed",
-   "opened": "the same iron gate in its stone arch hanging open, barnacles knocked off its hinges",
-   "skills": [
-    "Smithing",
-    "Mining",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Overturned hull",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "large",
-   "look": "an overturned rowboat hull lying on the rocks, a webbed green hand gripping its edge from beneath",
-   "opened": "the same overturned rowboat hull, its edge bare, a puddle beside it",
-   "skills": [
-    "Ranged",
-    "Survival"
-   ]
+  "locationType": "Stronghold",
+  "enemy": "Mermen",
+  "location": "The sea fort",
+  "curios": [
+    {
+      "name": "Giant clam",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a giant ridged clam shell sitting half open on a rock, gold coins and a black pearl glinting inside",
+      "opened": "the same giant clam shell propped wide open on its rock, empty inside",
+      "skills": [
+        "Athletics",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Kelp-tangled box",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of brown kelp and grey driftwood, a small sealed box tangled in it",
+      "opened": "the same heap of kelp and driftwood pulled apart, the box gone",
+      "skills": [
+        "Survival"
+      ]
+    },
+    {
+      "name": "Net-bound sailor",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a hunky bare-chested sailor sitting tangled in a heavy fishing net weighted with stones, head bowed, wet hair over his face",
+      "opened": "the same heavy fishing net cut open and lying slack with its stones, nobody there",
+      "skills": [
+        "Tailoring",
+        "Melee",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Wrecker at her nets",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in an oilskin coat open over a bare midriff, sitting on a barrel mending a net with her back turned, a lantern on the barrel beside her",
+      "opened": "the same woman sitting on the barrel tied hand and foot with rope, a cloth gag in her mouth, the net dropped round her feet",
+      "skills": [
+        "Negotiation",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Red coral branch",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a big branching tree of red coral growing on a wet black rock",
+      "opened": "the same black rock with the coral broken off at its base, a few red chips left",
+      "skills": [
+        "Mining",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Cargo net of salt fish",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of small casks and crates of salt fish lashed in a heavy cargo net",
+      "opened": "the same cargo net lying open and empty, a single cask left in it",
+      "skills": [
+        "Cooking",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Shell totem offerings",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a pole of stacked shells and fish bones on a rock base, a pearl-handled dagger and a stoppered blue bottle laid at its foot",
+      "opened": "the same shell pole on its rock, the ground at its foot bare but for a single shell",
+      "skills": [
+        "Lore",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Warm tide basin",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a round rock basin brimming with clear warm sea water, red anemones and starfish on its rim",
+      "opened": "the same rock basin drained low, the anemones closed",
+      "skills": [
+        "Nature",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Crab heap",
+      "holds": [
+        "injure"
+      ],
+      "type": "Vermin",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of big blue-shelled crabs on a barnacled rock, claws raised",
+      "opened": "the same barnacled rock bare, a few empty crab shells on it",
+      "skills": [
+        "Animal Handling",
+        "Cooking",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Conch horn on a stand",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge pink conch shell horn on a carved driftwood stand",
+      "opened": "the same conch horn on its stand, turned to face the other way",
+      "skills": [
+        "Artistry",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Bell of the drowned",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a barnacled ship's bell lying on its side on a rock, green with weed, water dripping from its mouth",
+      "opened": "the same ship's bell on its rock stuffed full with kelp, quiet",
+      "skills": [
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Barnacled sea gate",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "an iron gate in a free-standing stone arch, rusted shut and thick with barnacles and weed",
+      "opened": "the same iron gate in its stone arch hanging open, barnacles knocked off its hinges",
+      "skills": [
+        "Smithing",
+        "Mining",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Overturned hull",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "an overturned rowboat hull lying on the rocks, a webbed green hand gripping its edge from beneath",
+      "opened": "the same overturned rowboat hull, its edge bare, a puddle beside it",
+      "skills": [
+        "Ranged",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Causeway",
+      "look": "the walking ground is a wet stone causeway; behind it grey sea on both sides, the fort on its rock at one side, wrecked boats in the shallows",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sea gate",
+      "look": "the walking ground is the wet flagstones under the gate arch; behind it the gate standing open to the tide, seaweed hanging from the portcullis",
+      "curioTypes": [
+        "Barrier",
+        "Vermin",
+        "Curse",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Tide-washed bailey",
+      "look": "the walking ground is wet flagstones; behind it tide pools in the cracked yard, nets drying on poles, shell totems",
+      "curioTypes": [
+        "Spring",
+        "Rescue",
+        "Capture",
+        "Shrine"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Quay",
+      "look": "the walking ground is a stone quay; behind it a harbour of wrecked boats, mooring posts and the open sea",
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Lurker",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Lighthouse foot",
+      "look": "the walking ground is the stone floor at the foot of a lighthouse; behind it a spiral stair, coils of rope, a great lantern far above",
+      "curioTypes": [
+        "War cry",
+        "Curse",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Net loft",
+      "look": "the walking ground is a plank floor; behind it nets and glass floats hung from the beams, a hatch open on the sea",
+      "curioTypes": [
+        "Storage",
+        "Capture",
+        "Rescue",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Gun battery",
+      "look": "the walking ground is the broad stone deck of a battery on the rock, filling the whole bottom quarter from edge to edge; behind it rusted cannons in their embrasures and the open sea far below",
+      "curioTypes": [
+        "War cry",
+        "Vermin",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Flooded hall",
+      "look": "the walking ground is a raised stone walk; behind it the old hall flooded knee deep, tables floating, shell totems on the walls",
+      "curioTypes": [
+        "Curse",
+        "Shrine",
+        "Stash",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Rock pools",
+      "look": "the walking ground is a flat rock shelf; behind it tide pools, barnacled boulders and the surf",
+      "curioTypes": [
+        "Spring",
+        "Harvest",
+        "Vermin",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Drowned barracks",
+      "look": "the walking ground is wet floorboards; behind it bunks hung with weed, shells on the pillows, a shell totem in the corner",
+      "curioTypes": [
+        "Shrine",
+        "Storage",
+        "War cry",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Tide grotto",
+      "look": "the walking ground is the wet rock floor of a sea cave; behind it a coral shrine at the back of the cave, sea water washing in at one side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Keep roof",
+      "look": "the walking ground is the flat stone roof of the keep; behind it its battlements, gulls, the sea spread wide far below",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {
+    "Vermin": "a heap of stinging or biting creatures: hornets, ants, rats, crabs (the image model refuses rigged weapons, E-0398 v25)"
   }
- ],
- "rooms": [
-  {
-   "name": "Causeway",
-   "look": "the walking ground is a wet stone causeway; behind it grey sea on both sides, the fort on its rock at one side, wrecked boats in the shallows",
-   "curioTypes": [
-    "Barrier",
-    "Lurker",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Sea gate",
-   "look": "the walking ground is the wet flagstones under the gate arch; behind it the gate standing open to the tide, seaweed hanging from the portcullis",
-   "curioTypes": [
-    "Barrier",
-    "Vermin",
-    "Curse",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Tide-washed bailey",
-   "look": "the walking ground is wet flagstones; behind it tide pools in the cracked yard, nets drying on poles, shell totems",
-   "curioTypes": [
-    "Spring",
-    "Rescue",
-    "Capture",
-    "Shrine"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Quay",
-   "look": "the walking ground is a stone quay; behind it a harbour of wrecked boats, mooring posts and the open sea",
-   "curioTypes": [
-    "Lucky find",
-    "Storage",
-    "Lurker",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Lighthouse foot",
-   "look": "the walking ground is the stone floor at the foot of a lighthouse; behind it a spiral stair, coils of rope, a great lantern far above",
-   "curioTypes": [
-    "War cry",
-    "Curse",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Net loft",
-   "look": "the walking ground is a plank floor; behind it nets and glass floats hung from the beams, a hatch open on the sea",
-   "curioTypes": [
-    "Storage",
-    "Capture",
-    "Rescue",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Gun battery",
-   "look": "the walking ground is the broad stone deck of a battery on the rock, filling the whole bottom quarter from edge to edge; behind it rusted cannons in their embrasures and the open sea far below",
-   "curioTypes": [
-    "War cry",
-    "Vermin",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Flooded hall",
-   "look": "the walking ground is a raised stone walk; behind it the old hall flooded knee deep, tables floating, shell totems on the walls",
-   "curioTypes": [
-    "Curse",
-    "Shrine",
-    "Stash",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Rock pools",
-   "look": "the walking ground is a flat rock shelf; behind it tide pools, barnacled boulders and the surf",
-   "curioTypes": [
-    "Spring",
-    "Harvest",
-    "Vermin",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Drowned barracks",
-   "look": "the walking ground is wet floorboards; behind it bunks hung with weed, shells on the pillows, a shell totem in the corner",
-   "curioTypes": [
-    "Shrine",
-    "Storage",
-    "War cry",
-    "Spring"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Tide grotto",
-   "look": "the walking ground is the wet rock floor of a sea cave; behind it a coral shrine at the back of the cave, sea water washing in at one side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Keep roof",
-   "look": "the walking ground is the flat stone roof of the keep; behind it its battlements, gulls, the sea spread wide far below",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {
-  "Vermin": "a heap of stinging or biting creatures: hornets, ants, rats, crabs (the image model refuses rigged weapons, E-0398 v25)"
- }
 }

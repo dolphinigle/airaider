@@ -17,6 +17,11 @@ LOCS = [
     {'file': 'curios/out/wilderness/bandits.json', 'rooms': 'slice/raw-b', 'cut': 'slice/cut'},
     {'file': 'curios/out/stronghold/vampires.json', 'rooms': 'slice/stronghold-vampires/raw', 'cut': 'slice/stronghold-vampires/cut'},
 ]
+# v34: a samples page from the bulk run (D-1103 point 242: a few samples, never the whole set): SAMPLES="type/enemy,type/enemy"
+OUT = 'slice.html'
+if os.environ.get('SAMPLES'):
+    LOCS = [{'file': f'curios/out/{k}.json', 'rooms': f'bulk/{k}/cut', 'cut': f'bulk/{k}/cut'} for k in os.environ['SAMPLES'].split(',')]
+    OUT = 'samples.html'
 locs = []
 for L in LOCS:
     if not os.path.exists(os.path.join(E, L['file'])) or not os.path.exists(os.path.join(E, L['cut'])): continue
@@ -29,8 +34,10 @@ for L in LOCS:
         for k in ('closed', 'open'):
             # point 234: the curios were drawn facing right; mirrored so they face the squad coming from the left (image and particle x)
             f = os.path.join(C, f"curio-{slug(c['name'])}-{k}.png")
+            if not os.path.exists(f): break  # not drawn (refused, awaiting its retry)
             bb = io.BytesIO(); shrink(Image.open(f).transpose(Image.FLIP_LEFT_RIGHT), 640).save(bb, 'WEBP', quality=82, method=4)
             st[k] = {'src': 'data:image/webp;base64,' + base64.b64encode(bb.getvalue()).decode(), 'particles': [dict(q, x=round(1 - q['x'], 4)) for q in reads(f)]}
+        if len(st) < 2: continue
         w, h = Image.open(f).size; st['w'], st['h'] = w, h; curios[c['name']] = st
     locs.append({'loc': loc, 'rooms': rooms, 'curios': curios})
 A = json.loads(subprocess.run(['node', '-e', 'const fs=require("fs");const A=new Function(fs.readFileSync(process.argv[1],"utf8")+";return A")();'
@@ -38,6 +45,9 @@ A = json.loads(subprocess.run(['node', '-e', 'const fs=require("fs");const A=new
     os.path.join(E, 'assets.js')], capture_output=True, text=True, check=True).stdout)
 log = json.load(open(os.path.join(E, 'cost.json')))
 sl = [e for e in log if e.get('round') == 'slice']
+if os.environ.get('SAMPLES'):
+    bk = [e for e in log if e.get('round') == 'bulk']
+    sl = sl + bk
 cost = f"{len(sl)} images drawn for the slice (rounds A to C, the trials and the retries), ${sum(e['cost'] for e in sl):.2f} in all, direct (a trial)."
 # the designer (E-0398 v26): the wolfkin two-hander replaces the demo's Brann; his game frames, halved to the demo's 320 x 256 cell
 WK = os.path.join(E, '..', '..', 'v5', 'public', 'img', 'units', 'wolfkin-man')
@@ -47,5 +57,5 @@ for fr in ('idle', 'walk', 'walk-b', 'attack', 'celebrate'):
 data = {'locs': locs, 'units': A, 'cost': cost}
 s = open(os.path.join(S, 'slice.src.html')).read()
 s = s.replace('/*PARTICLES*/', open(os.path.join(E, '..', '..', 'docs', 'design', 'particles.js')).read()).replace('/*DATA*/', 'const DATA = ' + json.dumps(data) + ';')
-open(os.path.join(S, 'slice.html'), 'w').write(s)
-print('ok slice.html', round(len(s) / 1e6, 2), 'MB;', cost)
+open(os.path.join(S, OUT), 'w').write(s)
+print('ok', OUT, round(len(s) / 1e6, 2), 'MB;', cost)

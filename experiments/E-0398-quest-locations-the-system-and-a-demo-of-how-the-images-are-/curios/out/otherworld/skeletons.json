@@ -1,0 +1,377 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Skeletons",
+  "location": "The grey shore",
+  "curios": [
+    {
+      "name": "Fare-coin cairn",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a knee-high cairn of smooth grey beach stones, its gaps stuffed with old green-tarnished coins left as fares",
+      "opened": "the same grey stone cairn half taken apart, its gaps empty",
+      "skills": [
+        "Lore",
+        "Spirit",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Beached funeral boat",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a small black-tarred funeral boat lying tipped on its side on grey sand, faded wreaths in its hull and a sealed iron-bound box among them",
+      "opened": "the same black funeral boat on its side, only the faded wreaths left in its hull",
+      "skills": [
+        "Survival",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Living man in the sand",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bare-chested man slumped half conscious against a bleached driftwood log on grey sand, wet dark hair over his face, a skeletal hand risen from the sand gripping his ankle",
+      "opened": "the same driftwood log with a broken bony hand lying on the sand before it, nobody there",
+      "skills": [
+        "Melee",
+        "Doctor",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Apprentice at the bone ring",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a hooded grey robe slit to the thigh, kneeling with her back turned, laying out a ring of bones on the grey sand, a leather satchel beside her",
+      "opened": "the same curvy woman in the grey robe kneeling by the bone ring with her hands tied behind her back with rope",
+      "skills": [
+        "Magic",
+        "Intimidation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Leviathan vertebra",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a single huge bleached vertebra bigger than a man lying on the grey sand, crusted with pale green lichen",
+      "opened": "the same huge vertebra with a wedge cut cleanly out of it, bone chips on the sand",
+      "skills": [
+        "Mining",
+        "Crafting",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Grave-goods baskets",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a row of three woven funeral baskets packed with jars of honey, loaves of dry bread, folded linen and little clay oil lamps",
+      "opened": "the same three woven baskets standing empty in a row",
+      "skills": [
+        "Cooking",
+        "Tailoring",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Offerings at a broken marker",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a cracked grey grave marker with a rusted round shield propped against it, before it a small ring of offerings: a silver locket, a clay flask and a folded letter",
+      "opened": "the same cracked marker and rusted shield, the offerings gone but for one old coin",
+      "skills": [
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Sweet-water amphora",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall clay amphora half sunk in grey sand, brimming with clear fresh water, a tin cup hung on a string from its handle",
+      "opened": "the same clay amphora with its water drunk low, the tin cup lying on the sand",
+      "skills": [
+        "Spirit",
+        "Doctor",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Teetering bone pile",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high heap of skulls and long bones mixed with rusted shields, leaning badly to one side, a few bones sliding off its top",
+      "opened": "the same bones and shields spread low and flat on the sand, harmless",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Rib rack of drowned arms",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "large",
+      "look": "a rack made of two whale ribs lashed with rope, holding rusted round shields and notched swords cleaned up and freshly oiled",
+      "opened": "the same whale-rib rack with half its shields and swords gone",
+      "skills": [
+        "Smithing",
+        "Melee",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Kelp-smoke brazier",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a squat iron brazier heaped with wet black kelp, smouldering and pouring out a heavy grey fog that sinks round its feet",
+      "opened": "the same iron brazier with its kelp burned out to cold ash, no fog",
+      "skills": [
+        "Alchemy",
+        "Nature",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Gate of lashed oars",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "two tall driftwood posts with a lattice of old oars and ribs lashed between them, a green-glowing lantern hung on top",
+      "opened": "the same driftwood posts with the oar lattice cut and pulled aside, the lantern dark",
+      "skills": [
+        "Crafting",
+        "Melee",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Helm in a sand mound",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a low mound of grey sand with a rusted helm and a skeletal arm half showing, green light in the helm's eye slits",
+      "opened": "the same sand mound scattered flat, the rusted helm cracked in two",
+      "skills": [
+        "Spirit",
+        "Melee",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Grey beach",
+      "look": "the walking ground is flat grey sand; behind it a black sea with slow white breakers under a colourless sky, broken grave markers stuck in the sand at the sides",
+      "curioTypes": [
+        "Save",
+        "Stash",
+        "Lucky find",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Tideline of bones",
+      "look": "the walking ground is wet grey sand; behind it a long line of washed-up bones and rusted shields along the waterline, the black sea beyond",
+      "curioTypes": [
+        "Rockfall",
+        "Lurker",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Wreck of ferries",
+      "look": "the walking ground is grey shingle; behind it rotted black ferry boats lying on their sides and a broken mast against the dark sea",
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Grave-marker dunes",
+      "look": "the walking ground is a path of packed sand between dunes; behind it grey dunes studded with leaning broken grave markers and dry grass",
+      "curioTypes": [
+        "Shrine",
+        "Lurker",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Black jetty",
+      "look": "the walking ground is the broad plank deck of a long jetty, filling the bottom quarter from edge to edge; behind it black water stretches away to a grey horizon, mooring posts with green lanterns along the far edge",
+      "curioTypes": [
+        "Barrier",
+        "Capture",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Salt marsh path",
+      "look": "the walking ground is a raised causeway of packed clay; behind it grey salt marsh with pools and pale reeds, a skeletal heron standing far off",
+      "curioTypes": [
+        "Foul air",
+        "Spring",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bone cliffs",
+      "look": "the walking ground is a shelf of grey rock at the cliff foot; behind it chalk-white cliffs with bones set in the strata, a cave mouth dark at one side",
+      "curioTypes": [
+        "Harvest",
+        "Arms cache",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Lantern road",
+      "look": "the walking ground is a road of grey flagstones; behind it a line of iron posts with green lanterns leading off along the shore, shields leaning at their feet",
+      "curioTypes": [
+        "Shrine",
+        "Arms cache",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Mourners' camp",
+      "look": "the walking ground is trodden grey sand by a fire; behind it empty lean-tos of sailcloth and a pile of funeral baskets, the black sea beyond",
+      "curioTypes": [
+        "Storage",
+        "Capture",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Drowned field",
+      "look": "the walking ground is a dry ridge of grey earth; behind it a sunken field of grave markers half under black water, mist on its surface",
+      "curioTypes": [
+        "Capture",
+        "Foul air",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Necromancer's barrow",
+      "look": "the walking ground is trodden grey earth before the barrow; behind it a grassless mound with a stone doorway lit green from inside, bone piles stacked at either side, open ground at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "The beached death-ship",
+      "look": "the walking ground is the broad black deck of a great beached ship, filling the bottom quarter from edge to edge; behind it a rotted mast with torn grey sails and a stern cabin at the right side, open deck at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
+}

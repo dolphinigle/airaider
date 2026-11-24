@@ -1,0 +1,372 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Spirits",
+  "location": "The bell temple",
+  "curios": [
+    {
+      "name": "Slatted offering box",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a big slatted wooden offering box on short legs, gold and copper coins showing between its slats, a thick plaited straw rope with white paper streamers tied round it",
+      "opened": "the same slatted offering box on its legs with its top lifted off and the inside empty",
+      "skills": [
+        "Roguery",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Box in an antler frame",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a frame of stacked and bound stag antlers on a stone base, a small sealed red lacquer box nested among its tines",
+      "opened": "the same antler frame on its stone base, the nest among its tines empty",
+      "skills": [
+        "Nature",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Wandering bell-monk",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bare-chested muscular monk in loose grey trousers sitting cross-legged, a wide straw hat tipped down over his face, a wooden begging bowl and a small hand bell before him",
+      "opened": "the same spot with the straw hat left upturned on the floor, the begging bowl inside it, nobody there",
+      "skills": [
+        "Spirit",
+        "Negotiation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Shrine maiden at the offering table",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a loose white-and-red shrine robe slipping off one shoulder kneeling at a low offering table, setting out white rice cakes, her face turned down",
+      "opened": "the same woman kneeling at the low offering table with her hands tied behind her back, the rice cakes knocked aside",
+      "skills": [
+        "Intimidation",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Totem with glowing heartwood",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a toppled carved totem pole lying across two stones, split down its middle to show pale heartwood glowing a soft green",
+      "opened": "the same toppled totem pole on its stones, a long clean-cut groove where the glowing heartwood was",
+      "skills": [
+        "Crafting",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Incense drying rack",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a tall wooden drying rack hung with bundles of incense sticks and dried herbs, woven baskets of resin lumps stacked below",
+      "opened": "the same wooden drying rack with its rails bare and the baskets empty",
+      "skills": [
+        "Alchemy",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Jade charm on a stone lantern",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high carved stone lantern with a little roof, a small jade charm on a red cord left on its sill among dried flowers",
+      "opened": "the same stone lantern with only the dried flowers on its sill",
+      "skills": [
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Purification basin",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a long stone water basin brimming with clear water, a bamboo spout trickling into it, wooden dippers laid across its rim",
+      "opened": "the same stone basin with its water low, the wooden dippers dropped in it",
+      "skills": [
+        "Spirit",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Wasp nest in a totem",
+      "holds": [
+        "injure"
+      ],
+      "type": "Vermin",
+      "form": "object",
+      "size": "large",
+      "look": "a short carved totem pole of animal faces, a big grey papery wasp nest grown inside the open beak of its top face, a few wasps about it",
+      "opened": "the same carved totem pole, the open beak empty and the wasp nest lying broken at its foot",
+      "skills": [
+        "Nature",
+        "Alchemy",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Great bell in a frame",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "large",
+      "look": "a huge bronze temple bell hung low in a heavy wooden frame with a little roof, a log striker hanging on ropes beside it",
+      "opened": "the same bronze bell in its wooden frame, the log striker tied back to the post",
+      "skills": [
+        "Leadership",
+        "Athletics",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Tray of a hundred incense sticks",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a wide bronze tray of sand on short legs bristling with hundreds of burning incense sticks, a choking grey-blue haze hanging over it",
+      "opened": "the same bronze tray with every incense stick snuffed to a black stub",
+      "skills": [
+        "Alchemy",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Roped spirit gate",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a free-standing gateway of two red-lacquered posts and a curved crossbeam, a thick plaited straw rope with paper streamers tied across between the posts, pale light pooled in the space below it",
+      "opened": "the same red gateway with its rope untied and coiled at the foot of one post, the space between the posts clear",
+      "skills": [
+        "Spirit",
+        "Lore",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Empty straw rain cape",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a straw rain cape and a wide straw hat standing upright with no one inside them, two small pale lights glowing where a face would be",
+      "opened": "the same straw rain cape and hat fallen in a heap on the floor, the lights gone",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Lantern approach",
+      "look": "the walking ground is a stone-paved path; behind it rows of moss-grown stone lanterns, tall cedars and a red gateway at the far end, glowing wisps drifting among the trunks",
+      "curioTypes": [
+        "Barrier",
+        "Stash",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bell court",
+      "look": "the walking ground is the swept gravel court; behind it a bell tower of dark timber with a roof of curved tiles, rows of small bronze bells hung along the eaves",
+      "curioTypes": [
+        "War cry",
+        "Capture",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Incense hall",
+      "look": "the walking ground is the polished wooden floor of the hall; behind it a great hanging coil of incense, smoke thick under the roof beams, offering shelves along the back wall",
+      "curioTypes": [
+        "Foul air",
+        "Storage",
+        "Shrine"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Totem garden",
+      "look": "the walking ground is a mossy path; behind it carved totem poles among ferns and maples, antlers hung in the branches, a small stream far at the back",
+      "curioTypes": [
+        "Vermin",
+        "Harvest",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Wish-tree yard",
+      "look": "the walking ground is the packed earth of a temple yard; behind it a great old tree tied all over with paper wishes and ribbons, a low stone wall round its roots",
+      "curioTypes": [
+        "Stash",
+        "Hire",
+        "Shrine"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Monks' quarters",
+      "look": "the walking ground is a raised wooden veranda, its deck filling the bottom quarter from edge to edge; behind it sliding paper screens, sleeping mats rolled up, a little garden of raked sand beyond",
+      "curioTypes": [
+        "Hire",
+        "Storage",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Purification fountain",
+      "look": "the walking ground is a flagstone yard; behind it a roofed pavilion over a water basin, bamboo pipes and stone frogs, cedar trees behind",
+      "curioTypes": [
+        "Spring",
+        "Barrier",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Antler shrine",
+      "look": "the walking ground is a forest floor of pine needles; behind it a small shrine of bark and antlers among the trees, offerings of fruit and cloth piled on its step",
+      "curioTypes": [
+        "Harvest",
+        "Lurker",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bell foundry yard",
+      "look": "the walking ground is the trodden earth of a work yard; behind it a clay bell mould half buried in a pit, a charcoal kiln and stacked wood at one side",
+      "curioTypes": [
+        "War cry",
+        "Capture",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sacred grove",
+      "look": "the walking ground is soft moss among roots; behind it a ring of giant ancient cedars with straw ropes round their trunks, at the left side a small shrine of weathered wood, glowing wisps among the branches",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Main shrine",
+      "look": "the walking ground is the broad wooden platform before the main shrine, its deck filling the bottom quarter from edge to edge; behind it at the left and right sides the shrine's great pillars and hanging bell ropes, incense smoke curling under the deep eaves",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Mountain bell tower",
+      "look": "the walking ground is a rock ledge at the top of the temple stairs; behind it a tall bell tower against misty mountains, prayer flags on ropes, the stair falling away behind the ledge",
+      "curioTypes": [
+        "War cry",
+        "Foul air",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {
+    "Vermin": "a nest or swarm of stinging or biting creatures in a thing that holds them: wasps in a totem, fire ants in a hollow statue, bees in a log drum, rats in a fallen stone head (injure; the image model refuses rigged weapons, E-0398 v25)"
+  }
+}

@@ -255,6 +255,18 @@ const LOCS = {
     'The robbed crypt: diggers in a royal crypt',
     'The stolen market: a fey market on a road that moves',
   ],
+  'Slavers': [
+    'The netting woods: takers\' snares and cage wagons along a forest road',
+    'The frozen quarry: thralls cutting stone in a snowbound quarry',
+    'The thrall mines: deep mine tunnels worked by collared thralls, ore carts and overseers\' posts',
+    'The galley docks: oared galleys rowed by chained thralls, moored at a stone quay',
+    'The slavers\' camp: a camp of tents and thrall pens round a desert well',
+    'The dig of the bound: thralls digging out a buried city for their masters',
+    'The emptied village: what is left of a village after the slavers\' raid: empty homes, broken doors, cage carts in the square',
+    'The thrall prison: a grim prison keep, cell blocks round a walled yard',
+    'The taken temple: an old temple the slavers turned into their holding house',
+    'The demon bazaar: a demon peddler\'s market of caged mortals under a strange sky',
+  ],
   'Unknown': [
     'The silent woods: an empty camp, the fire still warm',
     'The empty pass: tracks in the snow that end',

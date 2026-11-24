@@ -1,0 +1,383 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Mermen",
+  "location": "The deep",
+  "curios": [
+    {
+      "name": "Coral-grown sea chest",
+      "holds": [
+        "gold",
+        "item"
+      ],
+      "type": "Hidden treasure",
+      "form": "object",
+      "size": "medium",
+      "look": "an old sea chest on the seabed overgrown with pink and orange coral, gold coins and a jewelled hilt glinting through a gap under its lid",
+      "opened": "the same coral-grown sea chest with its lid broken open, empty inside",
+      "skills": [
+        "Mining",
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Box under a giant starfish",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high rock on the seabed with a huge orange starfish clamped over a small sealed box on its top",
+      "opened": "the same rock bare, the huge starfish curled on the sand beside it",
+      "skills": [
+        "Animal Handling",
+        "Athletics",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Sailor in an air-pocket cage",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a barnacled iron cage standing on the seabed, a broad bare-chested man sitting hunched inside with his face lifted into a big silvery air bubble trapped under its roof",
+      "opened": "the same barnacled cage with its door twisted open, the air bubble gone, nobody inside",
+      "skills": [
+        "Smithing",
+        "Roguery",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Pearl-diver for the mermen",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a shell bodice and a weighted belt kneeling on the sand with her back turned, sorting pearls into a woven basket, her long hair floating up",
+      "opened": "the same curvy woman kneeling on the sand by the basket with her hands tied behind her back with rope",
+      "skills": [
+        "Intimidation",
+        "Athletics",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Glass sponge tower",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high white lattice sponge of fine glassy threads standing on a rock, faintly glowing at its tips",
+      "opened": "the same rock with only the snapped base of the glass sponge left",
+      "skills": [
+        "Nature",
+        "Alchemy",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Kelp-wrapped cargo bales",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a heap of big cloth bales from a wreck bound in rope and wrapped round with brown kelp, a crab sitting on top",
+      "opened": "the same spot with a few kelp strands and a cut rope left",
+      "skills": [
+        "Tailoring",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Seat in an air bell",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a huge upturned bronze bell resting on the seabed on three stones, a pocket of air inside with a plank bench and a lit oil lamp",
+      "opened": "the same bronze bell on its stones with its lamp out and its air gone",
+      "skills": [
+        "Survival",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Shell totem with gifts",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "large",
+      "look": "a tall totem of stacked giant shells on the sand, a gold bracelet and a carved bone charm hung on it with sea-grass cord",
+      "opened": "the same shell totem with its sea-grass cords hanging empty",
+      "skills": [
+        "Spirit",
+        "Negotiation",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Stinging anemone mound",
+      "holds": [
+        "injure"
+      ],
+      "type": "Vermin",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high rock mound covered in fat red anemones, their long stinging tentacles stretched out wide",
+      "opened": "the same rock mound with its anemones shut into tight red knobs",
+      "skills": [
+        "Nature",
+        "Alchemy",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Rack of coral tridents",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a stand of driftwood holding tridents tipped with sharp red coral and round shields of turtle shell",
+      "opened": "the same driftwood stand with most tridents and shields gone",
+      "skills": [
+        "Melee",
+        "Ranged",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Drowned sailors' bell",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "large",
+      "look": "a ship's brass bell green with age hung in a frame of ship timbers, pale hands carved round its rim",
+      "opened": "the same ship's bell in its timber frame with its clapper cut out",
+      "skills": [
+        "Spirit",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Giant clam gate",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "two huge ribbed clamshell halves standing on edge and closed tight together, taller than a man, weed growing in the seam",
+      "opened": "the same two clamshell halves standing pried apart, a gap between them",
+      "skills": [
+        "Athletics",
+        "Nature",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Eel in a whale skull",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a huge whale skull lying on the seabed, a big eel head with needle teeth poking out of its eye socket",
+      "opened": "the same whale skull lying on the seabed, its eye socket dark and empty",
+      "skills": [
+        "Survival",
+        "Ranged",
+        "Animal Handling"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Seabed plain",
+      "look": "the walking ground is flat pale sand on the ocean floor; behind it dark open water, a ship's anchor half sunk at one side",
+      "curioTypes": [
+        "Lucky find",
+        "Rescue",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Kelp forest",
+      "look": "the walking ground is a sandy path between holdfasts; behind it towering brown kelp rising into the dark",
+      "curioTypes": [
+        "Storage",
+        "Lurker",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Glowing fish shoal",
+      "look": "the walking ground is smooth rock; behind it a great shoal of lantern fish wheeling in the dark water over a ridge",
+      "curioTypes": [
+        "Vermin",
+        "Curse",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Wreck field",
+      "look": "the walking ground is sand strewn with timber; behind it broken ships lying on their sides with nets hanging off their masts",
+      "curioTypes": [
+        "Lucky find",
+        "Hidden treasure",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Coral reef",
+      "look": "the walking ground is a shelf of dead white coral; behind it a reef of pink, orange and blue coral with sea fans and hiding fish",
+      "curioTypes": [
+        "Harvest",
+        "Vermin",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Trench lip",
+      "look": "the walking ground is a broad ledge of black rock, filling the bottom quarter from edge to edge; behind it the trench drops into total dark, a few lights far below",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Tide pool grotto",
+      "look": "the walking ground is wet rock; behind it a low cave of pools and shell heaps, a crack of light from above",
+      "curioTypes": [
+        "Rest spot",
+        "Hidden treasure",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Shell totem ring",
+      "look": "the walking ground is raked sand; behind it a ring of tall shell totems round a stone with offerings, nets hung between them",
+      "curioTypes": [
+        "Shrine",
+        "Capture",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sunken pier",
+      "look": "the walking ground is the broad plank deck of a sunken pier, filling the bottom quarter from edge to edge; behind it barnacled pilings and the wreck of a harbour town in the dark",
+      "curioTypes": [
+        "Storage",
+        "Shrine",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Black sand dunes",
+      "look": "the walking ground is firm black sand; behind it rolling dunes of black sand with ribs of old whales sticking out, an angler fish light far off",
+      "curioTypes": [
+        "Lurker",
+        "Hidden treasure",
+        "Vermin",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Tide grotto shrine",
+      "look": "the walking ground is smooth stone before the shrine; behind it a coral shrine in a great grotto, shell totems and nets round it, open stone at the back centre",
+      "curioTypes": [
+        "Shrine",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Leviathan's ribcage",
+      "look": "the walking ground is pale sand inside the ribs; behind it the arching ribs of a vast dead leviathan, nets and shell charms hung from them, open sand at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {
+    "Vermin": "a nest of stinging or biting creatures: gnats, anemones (the image model refuses rigged weapons, E-0398 v25)"
+  }
+}

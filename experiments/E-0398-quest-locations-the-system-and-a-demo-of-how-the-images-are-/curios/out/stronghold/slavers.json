@@ -1,0 +1,407 @@
+{
+  "locationType": "Stronghold",
+  "enemy": "Slavers",
+  "location": "The thrall prison",
+  "curios": [
+    {
+      "name": "Ransom chest",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a long black iron-bound chest on a low stone step, two padlocks on its hasps, a stack of sealed letters and a coil of rope on its lid",
+      "opened": "the same chest with its lid thrown back, empty inside, the sealed letters scattered on the step",
+      "skills": [
+        "Smithing",
+        "Roguery",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Property cage",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Treasure room",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high iron mesh cupboard on four legs, crammed with the prisoners' taken belongings, boots, cloaks and purses, a small sealed coffer on its top shelf behind the locked mesh door",
+      "opened": "the same mesh cupboard with its door hanging open, the top shelf bare",
+      "skills": [
+        "Roguery",
+        "Smithing",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Caged pit fighter",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a tall iron cage on the flagstones, a fit woman with toned arms in a sleeveless padded tunic, breeches and a plain iron collar sitting on a straw bale inside, her face turned away under a dark braid",
+      "opened": "the same iron cage with its door swung open and the straw bale inside, nobody there",
+      "skills": [
+        "Roguery",
+        "Smithing",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Turnkey with a conscience",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad muscular man in a gaoler's sleeveless leather jerkin sitting on a plank bench, a big ring of iron keys on the bench beside him, his head in his hands, face hidden",
+      "opened": "the same plank bench with the ring of keys left on it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Spirit",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Clerk of the tally of names",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a high-collared black coat sitting at a narrow standing desk on a tall stool, writing in a long roll of names, her face bent to it under pinned-up hair",
+      "opened": "the same woman sitting on the tall stool by her desk with her wrists roped together in front of her, the roll fallen to the floor",
+      "skills": [
+        "Intimidation",
+        "Roguery",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Lodestone block",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a waist-high block of black lodestone on a low wooden sledge, old iron collars, nails and keys stuck fast to its sides",
+      "opened": "the same sledge with the lodestone block split and half of it taken, a few nails lying on the planks",
+      "skills": [
+        "Mining",
+        "Magic",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Gruel sacks and pork barrels",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a stack of grain sacks and salt-pork barrels on a pallet under a canvas sheet, a wooden scoop on top",
+      "opened": "the same pallet bare under its folded canvas",
+      "skills": [
+        "Cooking",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Prison surgeon's case",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a black leather case standing open on a stool, rows of stoppered glass vials, rolled bandages and a small silver flask inside",
+      "opened": "the same black case open and empty on its stool",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Guardroom hearth",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a waist-high stone hearth with a low fire, a kettle hung over it, a straw pallet and a bench beside it",
+      "opened": "the same hearth with its fire burned low to embers, the kettle emptied and the pallet slept on",
+      "skills": [
+        "Cooking",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Mastiff by its kennel barrel",
+      "holds": [
+        "injure"
+      ],
+      "type": "Kennel",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge black mastiff in a spiked iron collar lying beside a big barrel kennel turned on its side, lips curled off its teeth",
+      "opened": "the same mastiff asleep by its barrel kennel, a gnawed bone between its paws",
+      "skills": [
+        "Animal Handling",
+        "Cooking",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Rack of clubs and shields",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden rack of round iron-rimmed shields and padded jacks, a barrel of short weighted clubs standing beside it",
+      "opened": "the same rack half bare, empty pegs showing, a few clubs left in the barrel",
+      "skills": [
+        "Smithing",
+        "Melee",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Cowing collar on a cushion",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a heavy black iron collar on a red velvet cushion on a stool, a faint dark-red glow along its inner edge",
+      "opened": "the same collar on its cushion, cold and dull, broken open at its hinge",
+      "skills": [
+        "Magic",
+        "Spirit",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Barred cell-block door",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "two heavy oak door leaves in a squat stone frame standing alone, a thick timber bar across them in iron brackets",
+      "opened": "the same oak doors standing open, the bar lifted out and leaning on the frame",
+      "skills": [
+        "Athletics",
+        "Melee",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Half-dropped portcullis",
+      "holds": [
+        "wound"
+      ],
+      "type": "Deadfall",
+      "form": "object",
+      "size": "large",
+      "look": "a short stone arch standing alone, an iron portcullis hanging half-raised in it with its spiked bottom edge pointing down, its winch rope frayed",
+      "opened": "the same short arch with the portcullis let down to the ground and wedged with a timber",
+      "skills": [
+        "Survival",
+        "Crafting",
+        "Roguery"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Prison causeway",
+      "look": "the walking ground is a cobbled causeway; behind it the prison's sheer curtain wall with slit windows, a gatehouse with its doors shut, a dry ditch below the wall",
+      "curioTypes": [
+        "Barrier",
+        "Kennel",
+        "Deadfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Gate passage",
+      "look": "the walking ground is the cobbled floor of a vaulted gate passage; behind it bare stone walls with holes in the vault, a raised portcullis at one end",
+      "curioTypes": [
+        "Barrier",
+        "Capture",
+        "Deadfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Walled yard",
+      "look": "the walking ground is the beaten earth of the walled yard; behind it high bare walls with a guard walk along the top, a dry trough and iron rings in the wall",
+      "curioTypes": [
+        "Rescue",
+        "Kennel",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Cell block",
+      "look": "the walking ground is the flagstone corridor of a cell block; behind it a row of iron-barred cell doors in the stone wall, oil lamps in brackets between them",
+      "curioTypes": [
+        "Rescue",
+        "Hire",
+        "Curse",
+        "Deadfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Warden's office",
+      "look": "the walking ground is a plank floor; behind it a heavy desk, shelves of thick ledgers, a key board with rows of hooks and a barred window",
+      "curioTypes": [
+        "Capture",
+        "Stash",
+        "Cabinet",
+        "Treasure room"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Guardroom",
+      "look": "the walking ground is a flagstone floor; behind it a vaulted guardroom with bunks, a table of dice and tankards, keys on hooks",
+      "curioTypes": [
+        "Rest spot",
+        "Arms cache",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Kennel block",
+      "look": "the walking ground is straw-strewn flagstones; behind it a low kennel block of barred runs, water bowls and leashes on pegs",
+      "curioTypes": [
+        "Kennel",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Prison kitchen",
+      "look": "the walking ground is a stone floor; behind it a huge iron gruel cauldron on a hearth, sacks and barrels, a long chopping table",
+      "curioTypes": [
+        "Storage",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Collar smithy",
+      "look": "the walking ground is cinder-strewn earth; behind it a forge under a lean-to roof against the wall, an anvil, a quench tub and a rack of new iron collars",
+      "curioTypes": [
+        "Harvest",
+        "Arms cache",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Infirmary",
+      "look": "the walking ground is a plank floor; behind it a whitewashed room with straw pallets in a row, a herb shelf and a basin",
+      "curioTypes": [
+        "Cabinet",
+        "Rest spot",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Property room",
+      "look": "the walking ground is flagstones; behind it a low vault of iron-banded chests on shelves, hooks hung with taken cloaks, a heavy barred door",
+      "curioTypes": [
+        "Treasure room",
+        "Stash",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Prison holding yard",
+      "look": "the walking ground is the packed earth of the inner holding yard; behind it iron-barred pens built into the high wall, a raised stone auction block with steps at the right side, a wooden gallery for buyers against the cell block",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Keep roof",
+      "look": "the walking ground is the leaded roof of the prison keep, filling the whole bottom quarter from edge to edge; behind it a low parapet, the walled yard and cell blocks far below, a beacon brazier at one side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {
+    "Kennel": "the takers' hounds penned or leashed: a bite for whoever comes near (natural, not a rigged weapon)"
+  }
+}

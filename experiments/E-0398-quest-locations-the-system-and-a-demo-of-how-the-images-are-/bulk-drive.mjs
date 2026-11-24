@@ -20,6 +20,7 @@ for (const t of Object.keys(types).map(slug)) {
   const d = path.join(here, 'bulk', t), has = (f) => fs.existsSync(path.join(d, f));
   if (!has('approved') || has('done')) continue;
   busy = true;
+  try { // one type's failure never stops the others (v34: an empty read list threw and stalled every type after it)
   if (!has('batches.json')) { log(`${t}: submit\n` + run('node', ['bulk.mjs', 'submit', t])); continue; }
   const out = run('node', ['bulk.mjs', 'poll', t]);
   log(`${t}: poll ${out.trim().split('\n').at(-1)}`);
@@ -27,12 +28,15 @@ for (const t of Object.keys(types).map(slug)) {
   log(`${t}: cut\n` + run('python3', ['bulk.py', 'cut', t]));
   for (const [what, kind] of [['rooms', 'room background'], ['sheets', SHEET]]) {
     const list = path.join(d, `todo-${what}.txt`);
-    fs.writeFileSync(list, run('python3', ['bulk.py', 'list', t, what]));
+    const todo = run('python3', ['bulk.py', 'list', t, what]);
+    fs.writeFileSync(list, todo);
+    if (!todo.trim()) { log(`${t}: read ${what}: nothing to read`); continue; }
     const r = run('node', [read, kind, '--list', list]);
     log(`${t}: read ${what}: ${r.split('\n').filter((l) => l.startsWith('ok')).length} ok, ${r.split('\n').filter((l) => l.startsWith('fail')).length} failed; ${r.trim().split('\n').at(-1).slice(0, 80)}`);
   }
   log(`${t}: map\n` + run('python3', ['bulk.py', 'map', t]));
   fs.writeFileSync(path.join(d, 'done'), new Date().toISOString());
   log(`${t}: done`);
+  } catch (e) { log(`${t}: ERROR ${String(e.message || e).split('\n')[0].slice(0, 200)}`); }
 }
 process.exit(busy ? 0 : 3); // 3: nothing left to drive

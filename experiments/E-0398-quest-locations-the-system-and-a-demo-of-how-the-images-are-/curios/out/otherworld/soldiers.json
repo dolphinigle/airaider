@@ -1,0 +1,395 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Soldiers",
+  "location": "The endless war",
+  "curios": [
+    {
+      "name": "Dice blanket on a drum",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "an upturned regimental drum with a grey army blanket spread on it, a heap of mixed coins and bone dice in the middle",
+      "opened": "the same upturned drum and blanket with the coins swept off, two dice left",
+      "skills": [
+        "Negotiation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Box strapped to a broken cannon",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a bronze cannon lying on a shattered wooden carriage with one wheel gone, a small sealed iron box strapped to its barrel with leather belts",
+      "opened": "the same broken cannon on its carriage, the leather belts cut and hanging, the box gone",
+      "skills": [
+        "Smithing",
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Soldier writing a letter home",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in an unbuttoned uniform jacket over a sleeveless vest sitting on an ammunition crate, back half turned, writing on a paper on her knee",
+      "opened": "the same ammunition crate with a folded letter left on it, nobody there",
+      "skills": [
+        "Leadership",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Deserter in a stake pen",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a small pen of lashed sharpened stakes, a broad bare-chested man sitting inside it with his wrists chained to a ring on one stake, his head down",
+      "opened": "the same stake pen with two stakes pulled out and the chain hanging open, nobody inside",
+      "skills": [
+        "Roguery",
+        "Smithing",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Officer on a stretcher",
+      "holds": [
+        "captive"
+      ],
+      "type": "Tend",
+      "form": "person",
+      "size": "large",
+      "look": "a fit woman officer in an open uniform jacket lying on a canvas stretcher set on two trestles, a bloodied bandage round her thigh, eyes closed",
+      "opened": "the same woman officer sitting up on the stretcher with a clean bandage on her thigh and her wrists roped together in front",
+      "skills": [
+        "Doctor",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Fused cannonball lump",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high heap of iron cannonballs fused together by some old fire into a single dark lump, a few still bright where the iron ran",
+      "opened": "the same fused lump with its bright pieces cut out, rough scars left",
+      "skills": [
+        "Smithing",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Mess tent stores",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "stacked biscuit tins, salt pork barrels and bundled grey blankets under a canvas fly on two short poles",
+      "opened": "the same canvas fly on its poles sheltering bare trodden ground and one empty barrel",
+      "skills": [
+        "Cooking",
+        "Negotiation",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Officer's campaign chest",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a brass-cornered wooden campaign chest opened out as a desk, rolled maps, a brass spyglass and a small locked drawer",
+      "opened": "the same campaign chest with its drawer hanging open and empty, the maps gone",
+      "skills": [
+        "Lore",
+        "Roguery",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Water bowser",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "large",
+      "look": "a big wooden water barrel on two cart wheels with a brass tap, tin mugs hung on hooks along its side",
+      "opened": "the same wooden bowser with its tap open and dry, the mugs hanging empty",
+      "skills": [
+        "Survival",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Bulging gabion wall",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high wall of earth-filled wicker baskets bulging outward, one basket split and spilling stones",
+      "opened": "the same gabion baskets pulled down and spread low and safe",
+      "skills": [
+        "Crafting",
+        "Athletics",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Regimental drum stack",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "medium",
+      "look": "a stack of three painted regimental drums with crossed sticks on top and a faded company banner tied to them",
+      "opened": "the same three drums, the banner untied, the sticks laid on the ground",
+      "skills": [
+        "Leadership",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Lousy greatcoat heap",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high heap of grey army greatcoats and blankets crawling with lice and fleas, a fly-covered tin bowl on top",
+      "opened": "the same greatcoats boiled and hung over a rope frame to dry, the heap gone",
+      "skills": [
+        "Doctor",
+        "Tailoring",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Chained wagon laager",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "two heavy war wagons side by side chained wheel to wheel, sacks stacked under their beds",
+      "opened": "the same two war wagons rolled apart, the chain hanging loose, a gap between them",
+      "skills": [
+        "Smithing",
+        "Athletics",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Grey sentry in a greatcoat",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "person",
+      "size": "medium",
+      "look": "a tall soldier in a long grey greatcoat and a dented helmet standing at attention, face grey as ash, eyes empty and pale",
+      "opened": "the same spot with the grey greatcoat and helmet lying in a heap, nobody there",
+      "skills": [
+        "Spirit",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Tent rows",
+      "look": "the walking ground is a muddy lane between tents; behind it long rows of grey canvas tents under a sky of rolling smoke, company banners on poles",
+      "curioTypes": [
+        "Hire",
+        "Storage",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "No man's land",
+      "look": "the walking ground is a line of duckboards over mud, filling the bottom quarter from edge to edge; behind it shell craters, tangled stakes and burned stumps under a grey sky",
+      "curioTypes": [
+        "Lucky find",
+        "Lurker",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Trench line",
+      "look": "the walking ground is the plank floor of a deep trench; behind it a wall of sandbags and timber with firing steps, a dugout door at one side",
+      "curioTypes": [
+        "Rockfall",
+        "Lurker",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Artillery park",
+      "look": "the walking ground is churned mud; behind it lines of cannon on carriages and pyramids of shot, ammunition carts at the sides",
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Field hospital",
+      "look": "the walking ground is trodden straw; behind it a long tent with its sides rolled up, rows of cots and a surgeon's table",
+      "curioTypes": [
+        "Tend",
+        "Spring",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Mess lines",
+      "look": "the walking ground is muddy ground by the cook tents; behind them field kitchens, kettles and stacked crates",
+      "curioTypes": [
+        "Storage",
+        "Sickness",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Parade ground",
+      "look": "the walking ground is beaten earth; behind it a flagpole and a reviewing stand hung with banners, weapon racks at the sides",
+      "curioTypes": [
+        "War cry",
+        "Hire",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Burned village edge",
+      "look": "the walking ground is a rutted road; behind it the black shells of cottages, a church tower without a roof",
+      "curioTypes": [
+        "Rescue",
+        "Harvest",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Palisade road",
+      "look": "the walking ground is a corduroy road of logs; behind it a tall palisade with a closed gate and a watchtower",
+      "curioTypes": [
+        "Barrier",
+        "War cry",
+        "Tend"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Field of graves",
+      "look": "the walking ground is wet grass; behind it endless rows of wooden grave markers with helmets on them, mist low over them",
+      "curioTypes": [
+        "Lurker",
+        "Spring",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "The fort",
+      "look": "the walking ground is packed earth before the fort; behind it log walls with a gatehouse and banners, cannon at the embrasures, open ground at the back centre",
+      "curioTypes": [
+        "Barrier",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Command tent",
+      "look": "the walking ground is trampled boards before the tent; behind it a great striped command tent with its flaps tied open, a map table inside and banners at the sides, open boards at the back centre",
+      "curioTypes": [
+        "Cabinet",
+        "Tend"
+      ],
+      "hosts": [
+        "curio",
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
+}

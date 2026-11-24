@@ -1,33 +1,377 @@
 {
- "locationType": "Wilderness", "enemy": "Ghosts", "location": "The fog woods",
- "curios": [
-  {"name": "Empty rocking chair", "holds": ["gold"], "type": "Stash", "form": "object", "size": "medium", "look": "an old wooden rocking chair standing alone, a black lace shawl over its back, a fat leather purse tucked under its faded cushion", "opened": "the same rocking chair with its cushion pulled off and the shawl fallen on the ground, nothing under it", "skills": ["Spirit", "Roguery"]},
-  {"name": "Mired travelling trunk", "holds": ["lootbox"], "type": "Lucky find", "form": "object", "size": "small", "look": "a travelling trunk with brass corners half sunk in a wet bramble patch, a lady's white glove on its lid, a small sealed box strapped on top", "opened": "the same brass-cornered trunk in the brambles with its straps undone and the box gone, the glove fallen beside it", "skills": ["Survival", "Nature"]},
-  {"name": "Traveller lost in the fog", "holds": ["recruit"], "type": "Save", "form": "person", "size": "medium", "look": "a broad-shouldered muscular man in a soaked open shirt sitting on a milestone, arms wrapped round himself, frost on his hair and shoulders, face hidden in his hands, a dead lantern at his feet", "opened": "the same milestone with the dead lantern left on it, nobody there", "skills": ["Doctor", "Leadership", "Cooking"]},
-  {"name": "Medium in a trance", "holds": ["captive"], "type": "Capture", "form": "person", "size": "medium", "look": "a curvy woman in a low-cut grey silk dress kneeling inside a ring of melted candles, eyes closed, hands raised palm up, her long dark hair falling over her face", "opened": "the same woman kneeling in the ring of snuffed candles, wrists roped together in front of her and ankles bound, a cloth gag in her mouth", "skills": ["Magic", "Roguery"]},
-  {"name": "Frosted headstone", "holds": ["material"], "type": "Harvest", "form": "object", "size": "medium", "look": "a mossy broken headstone furred with white frost crystals, pale ghost-white lilies growing at its foot", "opened": "the same broken headstone with its frost scraped off and the lilies cut to stubs", "skills": ["Nature", "Magic"]},
-  {"name": "Laundry handcart", "holds": ["goods"], "type": "Storage", "form": "object", "size": "large", "look": "a two-wheeled wooden handcart heaped with folded linens, lace and bundles of candles, a grey sheet half over it", "opened": "the same handcart with its load gone, only the grey sheet draped over its side", "skills": ["Tailoring", "Athletics"]},
-  {"name": "Seance table", "holds": ["item"], "type": "Cabinet", "form": "object", "size": "medium", "look": "a small round wooden table on a carved claw foot, a crystal ball on a lace cloth, a silver hand mirror and a deck of cards lying face down beside it", "opened": "the same round table with the lace cloth pulled half off, the crystal ball and the mirror gone", "skills": ["Magic", "Lore", "Spirit"]},
-  {"name": "Warm iron stove", "holds": ["healing"], "type": "Rest spot", "form": "object", "size": "medium", "look": "a small round iron stove on short legs glowing warm, a kettle on top, a folded patchwork quilt on a stool beside it", "opened": "the same iron stove gone cold, the kettle off it, the quilt unfolded and left over the stool", "skills": ["Cooking", "Crafting"]},
-  {"name": "Frozen well", "holds": ["injure"], "type": "Exposure", "form": "object", "size": "medium", "look": "a round stone well thick with white frost, freezing white mist welling over its rim and down its sides, icicles on its rope", "opened": "the same round stone well with the frost melted off it, dripping, the mist gone", "skills": ["Survival", "Spirit"]},
-  {"name": "Lantern for the dead", "holds": ["strengthen"], "type": "Blessing", "form": "object", "size": "medium", "look": "a squat stone lantern post with a small lamp burning inside, little offerings of bread and white flowers at its foot", "opened": "the same stone lantern post with its lamp burning bright and fresh flowers laid at its foot", "skills": ["Spirit", "Lore"]},
-  {"name": "Frosted music box", "holds": ["weaken"], "type": "Curse", "form": "object", "size": "medium", "look": "a tall dark wooden music box on a carved stand, its lid open, a small porcelain dancer figure on top, white frost on its brass works", "opened": "the same music box with its lid shut, the porcelain dancer broken off and lying beside it", "skills": ["Artistry", "Spirit", "Magic"]},
-  {"name": "Tipped hearse", "holds": ["gate"], "type": "Barrier", "form": "object", "size": "large", "look": "a black hearse carriage tipped on its side across the way, its glass panels cracked, a white shroud trailing out of its door", "opened": "the same black hearse heaved back onto its wheels, its door hanging open", "skills": ["Athletics", "Crafting"]},
-  {"name": "Bride's gown", "holds": ["wound"], "type": "Lurker", "form": "object", "size": "medium", "look": "a tattered white wedding gown on a wooden dress form, its long veil hanging, a dark stain spreading down its bodice", "opened": "the same dress form toppled on the ground, the gown torn down to rags round it", "skills": ["Magic", "Melee", "Tailoring"]}
- ],
- "rooms": [
-  {"name": "Fog path", "look": "the walking ground is a damp leaf path; behind it grey trunks fading into thick fog, a lantern on a post far back among them", "curioTypes": ["Lucky find", "Save", "Exposure", "Lurker"], "hosts": ["curio", "fight"]},
-  {"name": "Haunted manor", "look": "the walking ground is the weed-grown gravel drive; behind it the tall decayed front of a manor house with broken windows, its doors open, fog round its steps", "curioTypes": [], "hosts": ["fight", "boss"]},
-  {"name": "Ballroom", "look": "the walking ground is a dusty parquet floor; behind it tall cracked mirrors along the wall, sheet-draped chandeliers, a grand stair at the left side", "curioTypes": [], "hosts": ["fight", "boss"]},
-  {"name": "Wild garden", "look": "the walking ground is a mossy gravel walk; behind it overgrown topiary, a dry fountain with a stone angel, a broken glasshouse at one side", "curioTypes": ["Harvest", "Blessing", "Barrier", "Stash"], "hosts": ["curio", "fight"]},
-  {"name": "Family graveyard", "look": "the walking ground is a sunken grass path; behind it leaning headstones and a small mausoleum behind an iron railing, frost on the stones", "curioTypes": ["Harvest", "Exposure", "Curse", "Capture"], "hosts": ["curio", "fight"]},
-  {"name": "Servants' yard", "look": "the walking ground is wet cobbles; behind it a line of grey sheets, a washhouse with its door open, an iron pump", "curioTypes": ["Storage", "Rest spot", "Capture", "Save"], "hosts": ["curio", "fight"]},
-  {"name": "Lake shore", "look": "the walking ground is a shingle shore; behind it a still grey lake in fog, a half-sunk rowing boat, a rotting jetty at one side", "curioTypes": ["Exposure", "Save", "Lucky find"], "hosts": ["curio", "fight"]},
-  {"name": "Woodcutter's ruin", "look": "the walking ground is a mossy clearing floor; behind it a roofless cottage, its chimney still standing, a woodpile under a sagging shelter", "curioTypes": ["Rest spot", "Storage", "Stash", "Cabinet"], "hosts": ["curio", "fight"]},
-  {"name": "Manor library", "look": "the walking ground is a worn wooden floor; behind it tall bookcases with toppled books, a cold fireplace, a rolling ladder", "curioTypes": ["Cabinet", "Curse", "Stash", "Lurker"], "hosts": ["curio", "fight"]},
-  {"name": "Lych gate", "look": "the walking ground is a stone-flagged lane; behind it a roofed wooden lych gate in a dry-stone wall, dark yews beyond", "curioTypes": ["Barrier", "Blessing", "Lurker"], "hosts": ["curio", "fight"]},
-  {"name": "Drowned causeway", "look": "the walking ground is a raised causeway of old flagstones, filling the whole bottom quarter from edge to edge; behind it bog water and fog-hidden trees, a milestone at the far side", "curioTypes": ["Barrier", "Save", "Exposure"], "hosts": ["curio", "fight"]},
-  {"name": "Chapel ruin", "look": "the walking ground is the broken flagstones of a nave; behind it a roofless chapel's arches hung with ivy, a toppled pulpit", "curioTypes": ["Blessing", "Curse", "Rest spot", "Capture", "Cabinet"], "hosts": ["curio", "fight"]}
- ],
- "newTypes": {}
+  "locationType": "Wilderness",
+  "enemy": "Ghosts",
+  "location": "The fog woods",
+  "curios": [
+    {
+      "name": "Empty rocking chair",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "an old wooden rocking chair standing alone, a black lace shawl over its back, a fat leather purse tucked under its faded cushion",
+      "opened": "the same rocking chair with its cushion pulled off and the shawl fallen on the ground, nothing under it",
+      "skills": [
+        "Spirit",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Mired travelling trunk",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "look": "a travelling trunk with brass corners half sunk in a wet bramble patch, a lady's white glove on its lid, a small sealed box strapped on top",
+      "opened": "the same brass-cornered trunk in the brambles with its straps undone and the box gone, the glove fallen beside it",
+      "skills": [
+        "Survival",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Traveller lost in the fog",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad-shouldered muscular man in a soaked open shirt sitting on a milestone, arms wrapped round himself, frost on his hair and shoulders, face hidden in his hands, a dead lantern at his feet",
+      "opened": "the same milestone with the dead lantern left on it, nobody there",
+      "skills": [
+        "Doctor",
+        "Leadership",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Medium in a trance",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a low-cut grey silk dress kneeling inside a ring of melted candles, eyes closed, hands raised palm up, her long dark hair falling over her face",
+      "opened": "the same woman kneeling in the ring of snuffed candles, wrists roped together in front of her and ankles bound, a cloth gag in her mouth",
+      "skills": [
+        "Magic",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Frosted headstone",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a mossy broken headstone furred with white frost crystals, pale ghost-white lilies growing at its foot",
+      "opened": "the same broken headstone with its frost scraped off and the lilies cut to stubs",
+      "skills": [
+        "Nature",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Laundry handcart",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a two-wheeled wooden handcart heaped with folded linens, lace and bundles of candles, a grey sheet half over it",
+      "opened": "the same handcart with its load gone, only the grey sheet draped over its side",
+      "skills": [
+        "Tailoring",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Seance table",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a small round wooden table on a carved claw foot, a crystal ball on a lace cloth, a silver hand mirror and a deck of cards lying face down beside it",
+      "opened": "the same round table with the lace cloth pulled half off, the crystal ball and the mirror gone",
+      "skills": [
+        "Magic",
+        "Lore",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Warm iron stove",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a small round iron stove on short legs glowing warm, a kettle on top, a folded patchwork quilt on a stool beside it",
+      "opened": "the same iron stove gone cold, the kettle off it, the quilt unfolded and left over the stool",
+      "skills": [
+        "Cooking",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Frozen well",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "medium",
+      "look": "a round stone well thick with white frost, freezing white mist welling over its rim and down its sides, icicles on its rope",
+      "opened": "the same round stone well with the frost melted off it, dripping, the mist gone",
+      "skills": [
+        "Survival",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Lantern for the dead",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "medium",
+      "look": "a squat stone lantern post with a small lamp burning inside, little offerings of bread and white flowers at its foot",
+      "opened": "the same stone lantern post with its lamp burning bright and fresh flowers laid at its foot",
+      "skills": [
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Frosted music box",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall dark wooden music box on a carved stand, its lid open, a small porcelain dancer figure on top, white frost on its brass works",
+      "opened": "the same music box with its lid shut, the porcelain dancer broken off and lying beside it",
+      "skills": [
+        "Artistry",
+        "Spirit",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Tipped hearse",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a black hearse carriage tipped on its side across the way, its glass panels cracked, a white shroud trailing out of its door",
+      "opened": "the same black hearse heaved back onto its wheels, its door hanging open",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Bride's gown",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a tattered white wedding gown on a wooden dress form, its long veil hanging, a dark stain spreading down its bodice",
+      "opened": "the same dress form toppled on the ground, the gown torn down to rags round it",
+      "skills": [
+        "Magic",
+        "Melee",
+        "Tailoring"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Fog path",
+      "look": "the walking ground is a damp leaf path; behind it grey trunks fading into thick fog, a lantern on a post far back among them",
+      "curioTypes": [
+        "Lucky find",
+        "Save",
+        "Exposure",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Haunted manor",
+      "look": "the walking ground is the weed-grown gravel drive; behind it the tall decayed front of a manor house with broken windows, its doors open, fog round its steps",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Ballroom",
+      "look": "the walking ground is a dusty parquet floor; behind it tall cracked mirrors along the wall, sheet-draped chandeliers, a grand stair at the left side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Wild garden",
+      "look": "the walking ground is a mossy gravel walk; behind it overgrown topiary, a dry fountain with a stone angel, a broken glasshouse at one side",
+      "curioTypes": [
+        "Harvest",
+        "Blessing",
+        "Barrier",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Family graveyard",
+      "look": "the walking ground is a sunken grass path; behind it leaning headstones and a small mausoleum behind an iron railing, frost on the stones",
+      "curioTypes": [
+        "Harvest",
+        "Exposure",
+        "Curse",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Servants' yard",
+      "look": "the walking ground is wet cobbles; behind it a line of grey sheets, a washhouse with its door open, an iron pump",
+      "curioTypes": [
+        "Storage",
+        "Rest spot",
+        "Capture",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Lake shore",
+      "look": "the walking ground is a shingle shore; behind it a still grey lake in fog, a half-sunk rowing boat, a rotting jetty at one side",
+      "curioTypes": [
+        "Exposure",
+        "Save",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Woodcutter's ruin",
+      "look": "the walking ground is a mossy clearing floor; behind it a roofless cottage, its chimney still standing, a woodpile under a sagging shelter",
+      "curioTypes": [
+        "Rest spot",
+        "Storage",
+        "Stash",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Manor library",
+      "look": "the walking ground is a worn wooden floor; behind it tall bookcases with toppled books, a cold fireplace, a rolling ladder",
+      "curioTypes": [
+        "Cabinet",
+        "Curse",
+        "Stash",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Lych gate",
+      "look": "the walking ground is a stone-flagged lane; behind it a roofed wooden lych gate in a dry-stone wall, dark yews beyond",
+      "curioTypes": [
+        "Barrier",
+        "Blessing",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Drowned causeway",
+      "look": "the walking ground is a raised causeway of old flagstones, filling the whole bottom quarter from edge to edge; behind it bog water and fog-hidden trees, a milestone at the far side",
+      "curioTypes": [
+        "Barrier",
+        "Save",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Chapel ruin",
+      "look": "the walking ground is the broken flagstones of a nave; behind it a roofless chapel's arches hung with ivy, a toppled pulpit",
+      "curioTypes": [
+        "Blessing",
+        "Curse",
+        "Rest spot",
+        "Capture",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

@@ -1,0 +1,379 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Slimes",
+  "location": "The primordial sea",
+  "curios": [
+    {
+      "name": "Coin-crusted bone mound",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a knee-high mound of half dissolved bones glazed in hard green slime, coins and buckles fused all over its crust",
+      "opened": "the same bone mound with its crust chipped away, bare grey bones left",
+      "skills": [
+        "Mining",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Box in a dried slime skin",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a dried deflated grey slime skin lying like a big empty sack, a sealed box bulging inside it through the thin skin",
+      "opened": "the same dried slime skin slit open along one side and lying flat, empty",
+      "skills": [
+        "Survival",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Man in a slime bubble",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "large",
+      "look": "a big clear green bubble of slime standing on the ground, a broad bare-chested man curled up inside it, his hands pressed against its wall and his head bowed",
+      "opened": "the same spot with the burst bubble lying flat as a wet skin, nobody there",
+      "skills": [
+        "Melee",
+        "Alchemy",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Goo-farmer asleep in a skiff",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "large",
+      "look": "a curvy woman in a waxed apron over a cropped top asleep in a small acid-eaten wooden skiff beached on two blocks, head back on the stern, eyes closed, mouth open",
+      "opened": "the same curvy woman sitting in the beached skiff with her wrists roped together in front and her ankles tied",
+      "skills": [
+        "Intimidation",
+        "Roguery",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Fossil in green glass",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high lump of clear green glass-hard slime, a big ancient spiral shell fossil sealed inside it",
+      "opened": "the same green lump split in half, the fossil taken out of its hollow",
+      "skills": [
+        "Mining",
+        "Lore",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Stranded supply raft",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a raft of acid-eaten logs stranded on two stones, heaped with sealed clay jars, coils of rope and canvas bundles",
+      "opened": "the same log raft on its stones, emptied of its load",
+      "skills": [
+        "Crafting",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Naturalist's specimen case",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden case on folding legs with rows of corked glass jars of coloured slime, a brass microscope and a closed leather notebook",
+      "opened": "the same case on its legs with the microscope and notebook gone and half the jars missing",
+      "skills": [
+        "Alchemy",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Blue jelly in a shell",
+      "holds": [
+        "healing"
+      ],
+      "type": "Remedy",
+      "form": "object",
+      "size": "medium",
+      "look": "a giant spiral shell lying on its side, its wide mouth full of cool clear blue jelly that soothes burns",
+      "opened": "the same giant shell with its blue jelly scooped out, only a thin film left",
+      "skills": [
+        "Alchemy",
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Blistered acid mound",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high mound of bright green goo with swollen blisters on its top, fizzing drops beaded on its sides",
+      "opened": "the same goo mound with its blisters burst and sunk, gone flat and dull",
+      "skills": [
+        "Alchemy",
+        "Survival",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Acid-proof gear rack",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden frame hung with waxed leather capes and gloves, glass-tipped spears and corked flasks of salt on its shelf",
+      "opened": "the same wooden frame with most capes, spears and flasks taken",
+      "skills": [
+        "Tailoring",
+        "Alchemy",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Burping ooze mound",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a knee-high green ooze mound with a fat bubble swelling on top, a heavy yellow gas rolling off it",
+      "opened": "the same ooze mound sunk flat and crusted, no gas",
+      "skills": [
+        "Alchemy",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Wall of living jelly",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a tall thick wall of quivering clear jelly, old bones and a rusted helm hanging inside it",
+      "opened": "the same jelly wall split down the middle into two slumped halves, a gap between them",
+      "skills": [
+        "Magic",
+        "Alchemy",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Clear slime on a boulder",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a grey boulder with a nearly see-through slime draped over it, a dissolving skull showing inside the slime",
+      "opened": "the same grey boulder bare and wet, the slime gone, the skull left on the ground",
+      "skills": [
+        "Survival",
+        "Ranged",
+        "Magic"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Shingle shore",
+      "look": "the walking ground is firm grey shingle; behind it a sea of thick green goo rolling in slow heavy waves under a green sky",
+      "curioTypes": [
+        "Lucky find",
+        "Lurker",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bone flats",
+      "look": "the walking ground is hard pale mud; behind it flats scattered with half dissolved bones and glistening pools, a ribcage standing up far off",
+      "curioTypes": [
+        "Stash",
+        "Exposure",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Acid-eaten jetty",
+      "look": "the walking ground is the broad plank deck of a pitted old jetty, filling the bottom quarter from edge to edge; behind it the green goo sea lapping at its posts, a sunk boat beyond",
+      "curioTypes": [
+        "Storage",
+        "Barrier",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Glistening pools",
+      "look": "the walking ground is a ridge of dry rock; behind it terraced pools of bright slime in every colour, steam over them",
+      "curioTypes": [
+        "Remedy",
+        "Foul air",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Jelly reef",
+      "look": "the walking ground is a path of crusted stone; behind it a reef of hardened jelly towers in green and blue, clear blobs stuck to them",
+      "curioTypes": [
+        "Harvest",
+        "Lurker",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Wrecked raft beach",
+      "look": "the walking ground is grey sand; behind it stranded rafts and smashed crates, a lean-to of canvas at one side",
+      "curioTypes": [
+        "Storage",
+        "Capture",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fossil beds",
+      "look": "the walking ground is flat grey rock; behind it a cliff of layered stone full of spiral shell fossils, slime oozing from its cracks",
+      "curioTypes": [
+        "Harvest",
+        "Cabinet",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Membrane caves",
+      "look": "the walking ground is damp rock; behind it a cave wall of thin glistening membranes like curtains, dim green light through them",
+      "curioTypes": [
+        "Lurker",
+        "Foul air",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Steaming mudflat",
+      "look": "the walking ground is a crust of dried mud; behind it bubbling green flats and steam vents, acid-eaten stakes standing in rows",
+      "curioTypes": [
+        "Exposure",
+        "Lucky find",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Abandoned research camp",
+      "look": "the walking ground is trodden sand; behind it a canvas tent, a table of glass jars and a waxed tarp on poles, slime creeping round its edges",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Remedy"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Dripping sinkhole",
+      "look": "the walking ground is a rim of crusted rock round the sinkhole; behind it a great pit with slime dripping from its lip into green deeps, dissolved bones round it, open rock at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Mother-slime basin",
+      "look": "the walking ground is a ledge of hard grey stone; behind it a vast basin of quivering green slime with bones and shapes suspended in it, open ledge at the back centre",
+      "curioTypes": [
+        "Foul air",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {
+    "Remedy": "a natural cure to take where it grows or is kept: a shell of soothing jelly, honey weeping from wax (healing that is neither water, a rest nor a person)"
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Cultists",
+  "location": "The dreaming god",
+  "curios": [
+    {
+      "name": "Stack of brass offering plates",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high iron stand holding a stack of wide brass offering plates, each heaped with gold coins and rings",
+      "opened": "the same iron stand with its brass plates stacked bare and empty",
+      "skills": [
+        "Roguery",
+        "Spirit",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Box in an effigy's lap",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a robed straw effigy sitting cross-legged, its face a painted sack with closed eyes, a small sealed box in its straw lap",
+      "opened": "the same robed straw effigy sitting cross-legged with its lap empty",
+      "skills": [
+        "Lore",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Dreamer who can't wake",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bare-chested man asleep sitting cross-legged inside a ring of tall black candles, head bowed, eyes closed, black wax dripped on his shoulders",
+      "opened": "the same ring of black candles burned out to stubs, nobody inside it",
+      "skills": [
+        "Spirit",
+        "Doctor",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Lapsed choir singer",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a sexy woman in a dark hooded choir robe open to her cleavage, hood thrown back, sitting on a stone step with her face turned away, a closed hymn book beside her",
+      "opened": "the same stone step with the closed hymn book left on it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Artistry",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Dream-priest on his cushions",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a muscular man in a loose open purple robe asleep on a heap of cushions, head back, eyes closed, mouth open, a little brass incense burner smoking beside him",
+      "opened": "the same muscular man sitting on the cushions with his wrists roped together in front and his ankles tied, the incense burner cold",
+      "skills": [
+        "Roguery",
+        "Alchemy",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Eye-pearl cluster",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a knee-high black stone with a cluster of glassy pearls grown on it, each pearl with a dark iris like a little eye",
+      "opened": "the same black stone with the pearls picked off, small pale pits left",
+      "skills": [
+        "Magic",
+        "Mining",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Candle-maker's crates",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a stack of open wooden crates packed with fresh white candles, blocks of tallow and bundled wicks",
+      "opened": "the same wooden crates stacked open and empty",
+      "skills": [
+        "Crafting",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Oneiromancer's chest",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a small chest on carved legs with its lid up, woven dream-catchers hung inside the lid, vials of black ink and a locked book in its tray",
+      "opened": "the same open chest with its tray empty, the dream-catchers torn",
+      "skills": [
+        "Lore",
+        "Magic",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Pilgrims' sleeping mats",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a row of three woven sleeping mats with pillows and folded blankets, a clay water jug and cups set by an iron candle stand",
+      "opened": "the same three mats rumpled and slept on, the water jug empty",
+      "skills": [
+        "Survival",
+        "Spirit",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Tower of molten candles",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high tower of hundreds of melted candles fused together, all lit, thick streams of hot wax dripping down its sides",
+      "opened": "the same candle tower snuffed out, its wax set hard and cold",
+      "skills": [
+        "Survival",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Shrine of the waking star",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "medium",
+      "look": "a small rough stone shrine with a carved open hand on its front and a single white candle on its top, the one plain thing among the eyes",
+      "opened": "the same small stone shrine with its white candle burned low",
+      "skills": [
+        "Spirit",
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Lidless eye effigy",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "large",
+      "look": "a tall robed effigy on a pole, a single huge painted eye with no lid where its face should be",
+      "opened": "the same robed effigy with a sack pulled down over the painted eye",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Wax-sealed veil frame",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a tall freestanding wooden frame filled with a solid curtain of white candle wax dripped down and hardened, sealing it shut",
+      "opened": "the same wooden frame with its wax curtain cracked out and broken on the ground",
+      "skills": [
+        "Magic",
+        "Lore",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Kneeling robed shape",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "person",
+      "size": "medium",
+      "look": "a tall figure in a dark robe kneeling with its hooded head bowed to the floor, its hands spread on the ground with fingers far too long",
+      "opened": "the same spot with the dark robe lying empty and flat on the ground",
+      "skills": [
+        "Spirit",
+        "Melee",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Candle stair",
+      "look": "the walking ground is a broad landing of white stone; behind it endless stairs rising and falling in every direction, candles burning on every step, a sky of huge eyes overhead",
+      "curioTypes": [
+        "Lucky find",
+        "Exposure",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Terrace of eyes",
+      "look": "the walking ground is smooth black tiles, filling the bottom quarter from edge to edge; behind its low parapet a night sky crowded with vast slowly blinking eyes and floating candles",
+      "curioTypes": [
+        "Curse",
+        "Blessing",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Effigy rows",
+      "look": "the walking ground is trampled straw; behind it rows of robed straw effigies sitting cross-legged facing away, candles in their laps",
+      "curioTypes": [
+        "Lucky find",
+        "Lurker",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Dream bridge",
+      "look": "the walking ground is the broad stone deck of a bridge with no ends, filling the bottom quarter from edge to edge; behind it clouds and floating candles drifting through a violet void",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Incense hall",
+      "look": "the walking ground is a stone floor strewn with cushions; behind it pillars wrapped in smoke from big bronze censers, curtains of dark cloth",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Floating altar steps",
+      "look": "the walking ground is broad white steps; behind them altars hanging in the air at different heights, candles dripping from them, ritual circles carved round their bases",
+      "curioTypes": [
+        "Stash",
+        "Blessing",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Library of dreams",
+      "look": "the walking ground is a worn carpet; behind it tall shelves of books that open and close by themselves, a reading stand and candles in wall niches",
+      "curioTypes": [
+        "Cabinet",
+        "Hire",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Cloud field",
+      "look": "the walking ground is soft white cloud firm as turf; behind it more cloud hills under the sky of eyes, a few lonely candles on them",
+      "curioTypes": [
+        "Harvest",
+        "Save",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Choir loft",
+      "look": "the walking ground is the broad oak floor of a loft, filling the bottom quarter from edge to edge; behind its rail a dark nave falls away below, empty choir stalls at the sides",
+      "curioTypes": [
+        "Hire",
+        "Stash",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Sleepers' dormitory",
+      "look": "the walking ground is bare boards; behind it rows of narrow beds with sleeping robed shapes, candles on stools between them",
+      "curioTypes": [
+        "Rest spot",
+        "Cabinet",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Hidden ritual temple",
+      "look": "the walking ground is a black stone floor; behind it a hidden temple of pillars round a great ritual circle carved in the back wall, candle rings and robed effigies at the sides, open floor at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "The dreaming god's face",
+      "look": "the walking ground is a broad ledge of pale stone, filling the bottom quarter from edge to edge; behind it a colossal sleeping stone face fills the back, candles on its brow, open ledge at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
+}

@@ -1,359 +1,371 @@
 {
- "locationType": "Caves / Undercity",
- "enemy": "Vampires",
- "location": "The blood cellars",
- "curios": [
-  {
-   "name": "False-stave wine barrel",
-   "holds": [
-    "gold",
-    "item"
-   ],
-   "type": "Hidden treasure",
-   "form": "object",
-   "size": "large",
-   "look": "a big oak wine barrel standing on end, one stave pried a little loose, a glint of gold coins and a red velvet bundle in the dark gap behind it",
-   "opened": "the same oak barrel with the loose stave pulled out and leaning against it, the hidden hollow behind it empty",
-   "skills": [
-    "Crafting",
-    "Roguery",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Iron wine-safe",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Treasure room",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high black iron wine-safe on short clawed feet, its grille door padlocked, dusty bottles lying inside and a small sealed gilded coffer on the middle shelf",
-   "opened": "the same black iron wine-safe with its grille door hanging open, the bottles still inside, the coffer gone from the middle shelf",
-   "skills": [
-    "Smithing",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Victim in the feeding chair",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a torn red evening gown slumped in a tall carved wooden chair, her wrists roped to its arms, head lolling to one side, dark hair over her face, a bandage on her bare neck, an empty wine glass on the floor",
-   "opened": "the same tall carved chair with cut ropes hanging from its arms, a dropped bandage on the seat, the empty glass on the floor, nobody there",
-   "skills": [
-    "Doctor",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Blood-bottler",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad hairy-chested man in a leather apron over his bare torso sitting on a low stool, corking dark red bottles from an open crate beside him, his face turned down to his work",
-   "opened": "the same man sitting on the low stool bound hand and foot with rope, a cloth gag in his mouth, the crate of corked bottles beside him",
-   "skills": [
-    "Intimidation",
-    "Negotiation",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Crusted amphora",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a tall clay amphora standing in an iron ring stand, crusted thick with glittering dark red wine crystals from neck to foot",
-   "opened": "the same clay amphora in its iron ring stand scraped bare to the clay, red crystal flakes on the floor round its stand",
-   "skills": [
-    "Alchemy",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Rack of old vintages",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a tall free-standing wooden bottle rack on its own feet, filled with dusty dark bottles lying in rows, cobwebs in its corners",
-   "opened": "the same wooden bottle rack with its rows emptied, only a few dusty bottles left on the bottom shelf",
-   "skills": [
-    "Cooking",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Tribute stand",
-   "holds": [
-    "item"
-   ],
-   "type": "Shrine",
-   "form": "object",
-   "size": "medium",
-   "look": "a small round stand draped in black velvet, a silver chalice and a jewelled pendant resting on a red cushion on top, short blood-red candles burning round them",
-   "opened": "the same black-draped stand with the red cushion bare, the candles snuffed to stubs, the chalice tipped on its side",
-   "skills": [
-    "Spirit",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Hiding physician",
-   "holds": [
-    "healing"
-   ],
-   "type": "Healer",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad-shouldered man in rolled shirtsleeves and an open collar showing a hairy chest, sitting on a crate with a doctor's leather bag open on his knees, his face shadowed under a wide hat",
-   "opened": "the same crate with the doctor's bag closed on top and a roll of used bandages beside it, nobody there",
-   "skills": [
-    "Doctor",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Leaning cask pyramid",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "large",
-   "look": "a tall pyramid of stacked oak wine casks leaning badly to one side, the wedges under its bottom row slipping out",
-   "opened": "the same casks rolled down off the pyramid into a low safe row on the floor, the wedges kicked aside",
-   "skills": [
-    "Athletics",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Garlic and holy water crate",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "an open wooden crate packed with garlic braids, small stoppered glass flasks of holy water in straw and a bundle of sharpened ash stakes",
-   "opened": "the same open crate with most of the flasks and stakes taken, a few garlic braids and loose straw left inside",
-   "skills": [
-    "Spirit",
-    "Alchemy",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Veiled black mirror",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "large",
-   "look": "a tall standing mirror in a black carved frame on clawed feet, a black cloth half slipped off it, the glass dark and smoky",
-   "opened": "the same tall mirror with the black cloth thrown fully over it and tied round the frame with a cord",
-   "skills": [
-    "Magic",
-    "Spirit",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Chained coffin stack",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a head-high stack of black coffins lying on their sides, chained to each other with heavy iron links, a big padlock hanging at the front",
-   "opened": "the same black coffins dragged apart into two low stacks, the cut chain lying on the floor between them",
-   "skills": [
-    "Athletics",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Starved fledgling",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "person",
-   "size": "medium",
-   "look": "a pale curvy woman in a torn black silk slip crouched low behind a single upright wine cask, only her bare shoulders, tangled black hair over her face and one clawed hand on the cask rim showing",
-   "opened": "the same upright wine cask with nobody behind it, a torn strip of black silk caught on its rim",
-   "skills": [
-    "Spirit",
-    "Ranged",
-    "Melee"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Cellar stair foot",
-   "look": "the walking ground is worn brick paving at the foot of a stair; behind it a narrow stone stair climbing up out of sight, a black banner hung on the wall, an iron lantern on a hook",
-   "curioTypes": [
-    "Barrier",
-    "Healer",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Cask vault",
-   "look": "the walking ground is the packed-earth floor of a long brick vault; behind it great oak casks lying in rows on cradles along the curving walls",
-   "curioTypes": [
-    "Hidden treasure",
-    "Storage",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Coffin racks",
-   "look": "the walking ground is cold flagstones; behind it tall wooden racks along the back wall holding black coffins stacked like wine barrels, blood-red candles burning in niches between them",
-   "curioTypes": [
-    "Barrier",
-    "Lurker",
-    "Shrine"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bottling room",
-   "look": "the walking ground is wet flagstones; behind it long tables of empty bottles and funnels, an old wooden wine press, dark red stains running to a drain at the back wall",
-   "curioTypes": [
-    "Capture",
-    "Storage",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Feeding parlour",
-   "look": "the walking ground is a worn rug over stone; behind it velvet couches and tall chairs against a red-draped wall, blood-red candles in iron stands",
-   "curioTypes": [
-    "Rescue",
-    "Curse",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Vintner's office",
-   "look": "the walking ground is old wooden boards; behind it a heavy desk under shelves of ledgers, a ladder to a high shelf, a lamp hanging from the low beams",
-   "curioTypes": [
-    "Treasure room",
-    "Hidden treasure",
-    "Healer"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Flooded undercellar",
-   "look": "the walking ground is a raised plank walk running along the wall; behind it an old cellar flooded with black water, half-sunk casks floating among brick arches",
-   "curioTypes": [
-    "Harvest",
-    "Lurker",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bat vault",
-   "look": "the walking ground is a stone floor dusted with droppings; behind it a high domed vault with thick clusters of black bats hanging under its ceiling, broken bottles heaped along the walls",
-   "curioTypes": [
-    "Curse",
-    "Lurker",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Smugglers' passage",
-   "look": "the walking ground is the floor of a narrow brick tunnel; behind it the curved wall with a rusted iron grate in it, cobwebbed crates stacked against it",
-   "curioTypes": [
-    "Arms cache",
-    "Treasure room",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Tasting cellar",
-   "look": "the walking ground is polished flagstone; behind it a long oak tasting table laid with silver cups and candelabra, black banners hanging on the brick wall",
-   "curioTypes": [
-    "Shrine",
-    "Arms cache",
-    "Rescue",
-    "Healer"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Undercroft throne hall",
-   "look": "the walking ground is black marble; behind it a vaulted hall under the castle, a long feasting table at the left side and a high-backed black throne on a dais at the right side, chandeliers of red candles hanging from the vault",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "The great cask",
-   "look": "the walking ground is the stone floor of the deepest vault; behind it a giant cask as big as a house lying along the left side, its round end carved, coffins stacked along the back wall",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ]
+  "locationType": "Caves / Undercity",
+  "enemy": "Vampires",
+  "location": "The blood cellars",
+  "curios": [
+    {
+      "name": "False-stave wine barrel",
+      "holds": [
+        "gold",
+        "item"
+      ],
+      "type": "Hidden treasure",
+      "form": "object",
+      "size": "large",
+      "look": "a big oak wine barrel standing on end, one stave pried a little loose, a glint of gold coins and a red velvet bundle in the dark gap behind it",
+      "opened": "the same oak barrel with the loose stave pulled out and leaning against it, the hidden hollow behind it empty",
+      "skills": [
+        "Crafting",
+        "Roguery",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Iron wine-safe",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Treasure room",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high black iron wine-safe on short clawed feet, its grille door padlocked, dusty bottles lying inside and a small sealed gilded coffer on the middle shelf",
+      "opened": "the same black iron wine-safe with its grille door hanging open, the bottles still inside, the coffer gone from the middle shelf",
+      "skills": [
+        "Smithing",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Victim in the feeding chair",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a torn red evening gown slumped in a tall carved wooden chair, her wrists roped to its arms, head lolling to one side, dark hair over her face, a bandage on her bare neck, an empty wine glass on the floor",
+      "opened": "the same tall carved chair with cut ropes hanging from its arms, a dropped bandage on the seat, the empty glass on the floor, nobody there",
+      "skills": [
+        "Doctor",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Blood-bottler",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad hairy-chested man in a leather apron over his bare torso sitting on a low stool, corking dark red bottles from an open crate beside him, his face turned down to his work",
+      "opened": "the same man sitting on the low stool bound hand and foot with rope, a cloth gag in his mouth, the crate of corked bottles beside him",
+      "skills": [
+        "Intimidation",
+        "Negotiation",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Crusted amphora",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall clay amphora standing in an iron ring stand, crusted thick with glittering dark red wine crystals from neck to foot",
+      "opened": "the same clay amphora in its iron ring stand scraped bare to the clay, red crystal flakes on the floor round its stand",
+      "skills": [
+        "Alchemy",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Rack of old vintages",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a tall free-standing wooden bottle rack on its own feet, filled with dusty dark bottles lying in rows, cobwebs in its corners",
+      "opened": "the same wooden bottle rack with its rows emptied, only a few dusty bottles left on the bottom shelf",
+      "skills": [
+        "Cooking",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Tribute stand",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a small round stand draped in black velvet, a silver chalice and a jewelled pendant resting on a red cushion on top, short blood-red candles burning round them",
+      "opened": "the same black-draped stand with the red cushion bare, the candles snuffed to stubs, the chalice tipped on its side",
+      "skills": [
+        "Spirit",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Hiding physician",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad-shouldered man in rolled shirtsleeves and an open collar showing a hairy chest, sitting on a crate with a doctor's leather bag open on his knees, his face shadowed under a wide hat",
+      "opened": "the same crate with the doctor's bag closed on top and a roll of used bandages beside it, nobody there",
+      "skills": [
+        "Doctor",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Leaning cask pyramid",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a tall pyramid of stacked oak wine casks leaning badly to one side, the wedges under its bottom row slipping out",
+      "opened": "the same casks rolled down off the pyramid into a low safe row on the floor, the wedges kicked aside",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Garlic and holy water crate",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "an open wooden crate packed with garlic braids, small stoppered glass flasks of holy water in straw and a bundle of sharpened ash stakes",
+      "opened": "the same open crate with most of the flasks and stakes taken, a few garlic braids and loose straw left inside",
+      "skills": [
+        "Spirit",
+        "Alchemy",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Veiled black mirror",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "large",
+      "look": "a tall standing mirror in a black carved frame on clawed feet, a black cloth half slipped off it, the glass dark and smoky",
+      "opened": "the same tall mirror with the black cloth thrown fully over it and tied round the frame with a cord",
+      "skills": [
+        "Magic",
+        "Spirit",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Chained coffin stack",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a head-high stack of black coffins lying on their sides, chained to each other with heavy iron links, a big padlock hanging at the front",
+      "opened": "the same black coffins dragged apart into two low stacks, the cut chain lying on the floor between them",
+      "skills": [
+        "Athletics",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Starved fledgling",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "person",
+      "size": "medium",
+      "look": "a pale curvy woman in a torn black silk slip crouched low behind a single upright wine cask, only her bare shoulders, tangled black hair over her face and one clawed hand on the cask rim showing",
+      "opened": "the same upright wine cask with nobody behind it, a torn strip of black silk caught on its rim",
+      "skills": [
+        "Spirit",
+        "Ranged",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Cellar stair foot",
+      "look": "the walking ground is worn brick paving at the foot of a stair; behind it a narrow stone stair climbing up out of sight, a black banner hung on the wall, an iron lantern on a hook",
+      "curioTypes": [
+        "Barrier",
+        "Healer",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Cask vault",
+      "look": "the walking ground is the packed-earth floor of a long brick vault; behind it great oak casks lying in rows on cradles along the curving walls",
+      "curioTypes": [
+        "Hidden treasure",
+        "Storage",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Coffin racks",
+      "look": "the walking ground is cold flagstones; behind it tall wooden racks along the back wall holding black coffins stacked like wine barrels, blood-red candles burning in niches between them",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Shrine"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Bottling room",
+      "look": "the walking ground is wet flagstones; behind it long tables of empty bottles and funnels, an old wooden wine press, dark red stains running to a drain at the back wall",
+      "curioTypes": [
+        "Capture",
+        "Storage",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Feeding parlour",
+      "look": "the walking ground is a worn rug over stone; behind it velvet couches and tall chairs against a red-draped wall, blood-red candles in iron stands",
+      "curioTypes": [
+        "Rescue",
+        "Curse",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Vintner's office",
+      "look": "the walking ground is old wooden boards; behind it a heavy desk under shelves of ledgers, a ladder to a high shelf, a lamp hanging from the low beams",
+      "curioTypes": [
+        "Treasure room",
+        "Hidden treasure",
+        "Healer"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Flooded undercellar",
+      "look": "the walking ground is a raised plank walk running along the wall; behind it an old cellar flooded with black water, half-sunk casks floating among brick arches",
+      "curioTypes": [
+        "Harvest",
+        "Lurker",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Bat vault",
+      "look": "the walking ground is a stone floor dusted with droppings; behind it a high domed vault with thick clusters of black bats hanging under its ceiling, broken bottles heaped along the walls",
+      "curioTypes": [
+        "Curse",
+        "Lurker",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Smugglers' passage",
+      "look": "the walking ground is the floor of a narrow brick tunnel; behind it the curved wall with a rusted iron grate in it, cobwebbed crates stacked against it",
+      "curioTypes": [
+        "Arms cache",
+        "Treasure room",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Tasting cellar",
+      "look": "the walking ground is polished flagstone; behind it a long oak tasting table laid with silver cups and candelabra, black banners hanging on the brick wall",
+      "curioTypes": [
+        "Shrine",
+        "Arms cache",
+        "Rescue",
+        "Healer"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Undercroft throne hall",
+      "look": "the walking ground is black marble; behind it a vaulted hall under the castle, a long feasting table at the left side and a high-backed black throne on a dais at the right side, chandeliers of red candles hanging from the vault",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "The great cask",
+      "look": "the walking ground is the stone floor of the deepest vault; behind it a giant cask as big as a house lying along the left side, its round end carved, coffins stacked along the back wall",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
 }

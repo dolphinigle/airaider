@@ -1,378 +1,390 @@
 {
- "locationType": "Ruins",
- "enemy": "Cultists",
- "location": "The reclaimed temple",
- "curios": [
-  {
-   "name": "Coins in an organ pipe",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "large",
-   "look": "a bundle of long tin organ pipes lying in a broken wooden frame, coins jammed into the mouth of the biggest pipe",
-   "opened": "the same bundle of organ pipes with the big pipe's mouth empty, a few coins scattered below it",
-   "skills": [
-    "Artistry",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Choir stall with a hinged seat",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a carved oak choir stall with a high back and armrests, its hinged seat lifted a crack, a small sealed box showing in the hollow under it",
-   "opened": "the same carved choir stall with its seat lifted right up, the hollow under it empty",
-   "skills": [
-    "Lore",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Initiate in the baptism tank",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "large",
-   "look": "a broad bare-chested man standing waist-deep in a big square stone baptism tank, his wrists roped to its iron rail, wet hair hanging over his bowed face",
-   "opened": "the same stone baptism tank with cut ropes hanging from its rail, the water still, nobody there",
-   "skills": [
-    "Roguery",
-    "Doctor",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Unpaid temple restorer",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit woman in a dusty work shirt knotted above a bare midriff, sitting on an upturned paint bucket, brushes in a pail beside her, her face turned away under a headscarf",
-   "opened": "the same upturned paint bucket with the pail of brushes beside it, nobody there",
-   "skills": [
-    "Negotiation",
-    "Artistry",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Cult tailor at the robe rack",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad muscular man in shirtsleeves sitting on a stool sewing a red robe in his lap, a rack of finished red robes beside him, his face bent to his work",
-   "opened": "the same muscular man sitting on the stool with his wrists roped together in front of him, the red robe dropped on the floor",
-   "skills": [
-    "Intimidation",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Gilded face on a mason's bench",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "the old god's gilded stone face laid on a long stone mason's bench, half its gold leaf chiselled off, chisels and stone chips beside it",
-   "opened": "the same mason's bench with the gilded face gone, only gold flakes and chips left on it",
-   "skills": [
-    "Mining",
-    "Crafting",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Restorers' supply pallet",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a wooden pallet stacked with sacks of lime, buckets of whitewash, jars of lamp oil and coils of new rope",
-   "opened": "the same wooden pallet with only an empty bucket and a split sack left on it",
-   "skills": [
-    "Negotiation",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Ritual mask workbench",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "large",
-   "look": "a workbench of half-carved wooden masks with painted faces, pots of paint and a small lacquered box of charms with its lid shut",
-   "opened": "the same mask workbench with the lacquered charm box standing open and empty",
-   "skills": [
-    "Artistry",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Ablution bowl on a tripod",
-   "holds": [
-    "healing"
-   ],
-   "type": "Spring",
-   "form": "object",
-   "size": "medium",
-   "look": "a wide bronze bowl on a tall tripod, full of clear water, a ladle and a stack of folded white linen on a stool beside it",
-   "opened": "the same bronze bowl on its tripod drained to the bottom, the linen used and heaped on the stool",
-   "skills": [
-    "Spirit",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Wobbly scaffold tower",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "large",
-   "look": "a tall wooden scaffold tower of poles and planks lashed with rope, two people high, leaning, a basket of loose stones and tools on its top",
-   "opened": "the same scaffold tower taken down into a stack of poles and planks, the stone basket set on the ground",
-   "skills": [
-    "Crafting",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Old god's altar under a cult cloth",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Blessing",
-   "form": "object",
-   "size": "medium",
-   "look": "a stone altar block draped with a new red cloth, the old god's worn carving showing under its edge, cult candles on top",
-   "opened": "the same stone altar with the red cloth pulled off and the cult candles knocked aside, the old god's carving bare",
-   "skills": [
-    "Spirit",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Poppy-smoke brazier",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Foul air",
-   "form": "object",
-   "size": "medium",
-   "look": "a brass brazier on a stand heaped with smouldering dried poppy heads, sticky purple smoke rolling over its rim",
-   "opened": "the same brass brazier tipped out and cold, the poppy heads stamped into ash",
-   "skills": [
-    "Alchemy",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Candle-lit rood screen",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a tall carved wooden screen with a locked lattice gate in its middle, rows of lit red candles along its top",
-   "opened": "the same carved screen with its lattice gate standing open and its candles snuffed",
-   "skills": [
-    "Roguery",
-    "Crafting",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Bell on a frayed rope",
-   "holds": [
-    "wound"
-   ],
-   "type": "Deadfall",
-   "form": "object",
-   "size": "large",
-   "look": "a tall timber A-frame with a heavy bronze bell hung from its top by a single frayed rope",
-   "opened": "the same timber frame with the bell let down to sit on the ground beneath it",
-   "skills": [
-    "Crafting",
-    "Ranged"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Temple steps",
-   "look": "the walking ground is the broad lowest step of an old temple; behind it steps rising to a columned porch, new red banners hung between the columns, candle rings burning on every step",
-   "curioTypes": [
-    "Barrier",
-    "Hire",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Colonnade",
-   "look": "the walking ground is the paved walk of a colonnade; behind it old columns with fresh whitewash halfway up, robed effigies standing between them",
-   "curioTypes": [
-    "Capture",
-    "Foul air",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Restored nave",
-   "look": "the walking ground is the long flagstone nave; behind it rows of new benches, old pillars and new candles in iron stands, a red-draped altar at one side",
-   "curioTypes": [
-    "Lucky find",
-    "Blessing",
-    "Barrier",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Scaffolded transept",
-   "look": "the walking ground is a flagstone floor scattered with rubble; behind it wooden scaffolding up a cracked wall, half-repainted frescoes, buckets and ladders",
-   "curioTypes": [
-    "Rockfall",
-    "Harvest",
-    "Hire",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Candle-makers' cloister",
-   "look": "the walking ground is the stone walk of a cloister; behind it a courtyard of drying racks of new candles, wax vats over fires, arches round it",
-   "curioTypes": [
-    "Storage",
-    "Foul air",
-    "Capture",
-    "Deadfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Baptistry",
-   "look": "the walking ground is the tiled floor of a round baptistry; behind it a sunken stone pool, an old mosaic dome above, candle rings round the walls",
-   "curioTypes": [
-    "Rescue",
-    "Spring",
-    "Blessing"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Choir",
-   "look": "the walking ground is the stone floor of the choir; behind it two rows of carved oak stalls facing each other, organ pipes rising behind them, a bell rope hanging",
-   "curioTypes": [
-    "Lucky find",
-    "Stash",
-    "Deadfall",
-    "Spring"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Crypt stair",
-   "look": "the walking ground is the landing at the head of a stair down to the crypt; behind it the stair going down, old tomb lids leaned against the walls, candles set on each step",
-   "curioTypes": [
-    "Rescue",
-    "Barrier",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bell tower base",
-   "look": "the walking ground is the flagstone room at the foot of a bell tower; behind it bell ropes hanging, a ladder climbing into the dark, old bells on the floor at one side",
-   "curioTypes": [
-    "Deadfall",
-    "Stash",
-    "Harvest",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Robing room",
-   "look": "the walking ground is the worn floorboards of a vestry; behind it racks of red robes, a long mirror, tall cupboards and a table of masks",
-   "curioTypes": [
-    "Capture",
-    "Cabinet",
-    "Storage",
-    "Spring"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Hidden ritual temple",
-   "look": "the walking ground is the black stone floor of a hidden temple under the old one; behind it a great ritual circle ringed with candles at the left side, robed effigies standing in a half ring, an altar at the right side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "High altar",
-   "look": "the walking ground is the stone floor before the high altar; behind it a stepped altar under a great round window of broken glass at one side, the old god's statue with a red hood thrown over it at the other side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Ruins",
+  "enemy": "Cultists",
+  "location": "The reclaimed temple",
+  "curios": [
+    {
+      "name": "Coins in an organ pipe",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "large",
+      "look": "a bundle of long tin organ pipes lying in a broken wooden frame, coins jammed into the mouth of the biggest pipe",
+      "opened": "the same bundle of organ pipes with the big pipe's mouth empty, a few coins scattered below it",
+      "skills": [
+        "Artistry",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Choir stall with a hinged seat",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a carved oak choir stall with a high back and armrests, its hinged seat lifted a crack, a small sealed box showing in the hollow under it",
+      "opened": "the same carved choir stall with its seat lifted right up, the hollow under it empty",
+      "skills": [
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Initiate in the baptism tank",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a broad bare-chested man standing waist-deep in a big square stone baptism tank, his wrists roped to its iron rail, wet hair hanging over his bowed face",
+      "opened": "the same stone baptism tank with cut ropes hanging from its rail, the water still, nobody there",
+      "skills": [
+        "Roguery",
+        "Doctor",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Unpaid temple restorer",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a dusty work shirt knotted above a bare midriff, sitting on an upturned paint bucket, brushes in a pail beside her, her face turned away under a headscarf",
+      "opened": "the same upturned paint bucket with the pail of brushes beside it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Artistry",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Cult tailor at the robe rack",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad muscular man in shirtsleeves sitting on a stool sewing a red robe in his lap, a rack of finished red robes beside him, his face bent to his work",
+      "opened": "the same muscular man sitting on the stool with his wrists roped together in front of him, the red robe dropped on the floor",
+      "skills": [
+        "Intimidation",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Gilded face on a mason's bench",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "the old god's gilded stone face laid on a long stone mason's bench, half its gold leaf chiselled off, chisels and stone chips beside it",
+      "opened": "the same mason's bench with the gilded face gone, only gold flakes and chips left on it",
+      "skills": [
+        "Mining",
+        "Crafting",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Restorers' supply pallet",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden pallet stacked with sacks of lime, buckets of whitewash, jars of lamp oil and coils of new rope",
+      "opened": "the same wooden pallet with only an empty bucket and a split sack left on it",
+      "skills": [
+        "Negotiation",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Ritual mask workbench",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "large",
+      "look": "a workbench of half-carved wooden masks with painted faces, pots of paint and a small lacquered box of charms with its lid shut",
+      "opened": "the same mask workbench with the lacquered charm box standing open and empty",
+      "skills": [
+        "Artistry",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Ablution bowl on a tripod",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a wide bronze bowl on a tall tripod, full of clear water, a ladle and a stack of folded white linen on a stool beside it",
+      "opened": "the same bronze bowl on its tripod drained to the bottom, the linen used and heaped on the stool",
+      "skills": [
+        "Spirit",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Wobbly scaffold tower",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a tall wooden scaffold tower of poles and planks lashed with rope, two people high, leaning, a basket of loose stones and tools on its top",
+      "opened": "the same scaffold tower taken down into a stack of poles and planks, the stone basket set on the ground",
+      "skills": [
+        "Crafting",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Old god's altar under a cult cloth",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "medium",
+      "look": "a stone altar block draped with a new red cloth, the old god's worn carving showing under its edge, cult candles on top",
+      "opened": "the same stone altar with the red cloth pulled off and the cult candles knocked aside, the old god's carving bare",
+      "skills": [
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Poppy-smoke brazier",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a brass brazier on a stand heaped with smouldering dried poppy heads, sticky purple smoke rolling over its rim",
+      "opened": "the same brass brazier tipped out and cold, the poppy heads stamped into ash",
+      "skills": [
+        "Alchemy",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Candle-lit rood screen",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a tall carved wooden screen with a locked lattice gate in its middle, rows of lit red candles along its top",
+      "opened": "the same carved screen with its lattice gate standing open and its candles snuffed",
+      "skills": [
+        "Roguery",
+        "Crafting",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Bell on a frayed rope",
+      "holds": [
+        "wound"
+      ],
+      "type": "Deadfall",
+      "form": "object",
+      "size": "large",
+      "look": "a tall timber A-frame with a heavy bronze bell hung from its top by a single frayed rope",
+      "opened": "the same timber frame with the bell let down to sit on the ground beneath it",
+      "skills": [
+        "Crafting",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Temple steps",
+      "look": "the walking ground is the broad lowest step of an old temple; behind it steps rising to a columned porch, new red banners hung between the columns, candle rings burning on every step",
+      "curioTypes": [
+        "Barrier",
+        "Hire",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Colonnade",
+      "look": "the walking ground is the paved walk of a colonnade; behind it old columns with fresh whitewash halfway up, robed effigies standing between them",
+      "curioTypes": [
+        "Capture",
+        "Foul air",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Restored nave",
+      "look": "the walking ground is the long flagstone nave; behind it rows of new benches, old pillars and new candles in iron stands, a red-draped altar at one side",
+      "curioTypes": [
+        "Lucky find",
+        "Blessing",
+        "Barrier",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Scaffolded transept",
+      "look": "the walking ground is a flagstone floor scattered with rubble; behind it wooden scaffolding up a cracked wall, half-repainted frescoes, buckets and ladders",
+      "curioTypes": [
+        "Rockfall",
+        "Harvest",
+        "Hire",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Candle-makers' cloister",
+      "look": "the walking ground is the stone walk of a cloister; behind it a courtyard of drying racks of new candles, wax vats over fires, arches round it",
+      "curioTypes": [
+        "Storage",
+        "Foul air",
+        "Capture",
+        "Deadfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Baptistry",
+      "look": "the walking ground is the tiled floor of a round baptistry; behind it a sunken stone pool, an old mosaic dome above, candle rings round the walls",
+      "curioTypes": [
+        "Rescue",
+        "Spring",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Choir",
+      "look": "the walking ground is the stone floor of the choir; behind it two rows of carved oak stalls facing each other, organ pipes rising behind them, a bell rope hanging",
+      "curioTypes": [
+        "Lucky find",
+        "Stash",
+        "Deadfall",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Crypt stair",
+      "look": "the walking ground is the landing at the head of a stair down to the crypt; behind it the stair going down, old tomb lids leaned against the walls, candles set on each step",
+      "curioTypes": [
+        "Rescue",
+        "Barrier",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Bell tower base",
+      "look": "the walking ground is the flagstone room at the foot of a bell tower; behind it bell ropes hanging, a ladder climbing into the dark, old bells on the floor at one side",
+      "curioTypes": [
+        "Deadfall",
+        "Stash",
+        "Harvest",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Robing room",
+      "look": "the walking ground is the worn floorboards of a vestry; behind it racks of red robes, a long mirror, tall cupboards and a table of masks",
+      "curioTypes": [
+        "Capture",
+        "Cabinet",
+        "Storage",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Hidden ritual temple",
+      "look": "the walking ground is the black stone floor of a hidden temple under the old one; behind it a great ritual circle ringed with candles at the left side, robed effigies standing in a half ring, an altar at the right side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "High altar",
+      "look": "the walking ground is the stone floor before the high altar; behind it a stepped altar under a great round window of broken glass at one side, the old god's statue with a red hood thrown over it at the other side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {}
 }

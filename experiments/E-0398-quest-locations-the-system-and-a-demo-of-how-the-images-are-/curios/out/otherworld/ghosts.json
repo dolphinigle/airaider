@@ -1,0 +1,383 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Ghosts",
+  "location": "The Veil",
+  "curios": [
+    {
+      "name": "Fading dowry chest",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a painted wooden dowry chest with faded flowers on its lid, half see-through as if fading, the gold coins inside showing through its sides",
+      "opened": "the same fading dowry chest with its lid open, empty inside",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Box in a drift of memories",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high drift of pale grey ash-like flakes, a small sealed box resting on its top, frost on the box's lid",
+      "opened": "the same drift of grey flakes with a box-shaped dent on its top, empty",
+      "skills": [
+        "Survival",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Woman in a frosted mirror",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a tall freestanding mirror frame on clawed feet, its glass frosted white, a curvy woman in a thin slip pressed inside the glass with both palms against it, face hidden by her hair",
+      "opened": "the same tall mirror frame with its glass shattered out, empty",
+      "skills": [
+        "Magic",
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Sleeping veil-walker",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bearded man in a loose open shirt asleep sitting against a frosted milestone, his hairy chest bare, head tipped back, eyes closed, mouth open, a shuttered lantern at his side",
+      "opened": "the same broad bearded man sitting against the milestone with his wrists roped together in front and his ankles tied, the lantern on its side",
+      "skills": [
+        "Spirit",
+        "Intimidation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Tear crystals on a stone",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a knee-high frosted stone with a cluster of clear ice crystals grown on it, each crystal holding a faint pale face",
+      "opened": "the same frosted stone with the crystals broken off to stubs",
+      "skills": [
+        "Magic",
+        "Mining",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Remembered dresser",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a tall country kitchen dresser, half faded at its edges, its shelves solid with jars of preserves, loaves, cheeses and folded linen",
+      "opened": "the same faded dresser with its shelves bare",
+      "skills": [
+        "Cooking",
+        "Tailoring",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Widow's writing desk",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a small slant-topped writing desk on thin legs, frost on its lid, a quill and folded letters on top and a locked drawer under them",
+      "opened": "the same writing desk with its drawer pulled out and empty, the letters scattered",
+      "skills": [
+        "Lore",
+        "Roguery",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Remembered hearth",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a freestanding stone hearth with a real crackling fire, a rocking chair and a knitted blanket before it, frost all round its edges",
+      "opened": "the same stone hearth with its fire burned down to embers, the knitted blanket folded on the chair",
+      "skills": [
+        "Spirit",
+        "Cooking",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Window of hanging shards",
+      "holds": [
+        "injure"
+      ],
+      "type": "Haunting",
+      "form": "object",
+      "size": "large",
+      "look": "a tall window frame standing on its own wooden feet, its broken panes hanging still in the air round it as jagged frosted shards",
+      "opened": "the same window frame with its shards lying broken in a heap at its feet",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Soldier's memorial plinth",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high stone plinth with an old dented soldier's helm and a laurel wreath on top, one small candle lit before it",
+      "opened": "the same stone plinth with its candle burned out, the laurel wreath taken",
+      "skills": [
+        "Spirit",
+        "Leadership",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Frosted music box on a stand",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a small rosewood music box open on a tall thin stand, a tiny frosted dancer turning on its lid, a slow sad tune hanging round it, frost spreading over the stand",
+      "opened": "the same music box on its stand with its lid shut, the tiny dancer snapped off and lying beside it",
+      "skills": [
+        "Spirit",
+        "Artistry",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Door standing in nothing",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a lone oak door in its frame standing by itself, frosted shut, ice in its keyhole, a toppled candle at its foot",
+      "opened": "the same lone oak door standing open in its frame, the frost on it melted",
+      "skills": [
+        "Magic",
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Mourner on a pew",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "person",
+      "size": "medium",
+      "look": "a single wooden pew with a tall grey shrouded figure seated on it, back turned and head bowed, frost spreading over the pew from it",
+      "opened": "the same wooden pew empty, a grey shroud left crumpled on its seat",
+      "skills": [
+        "Spirit",
+        "Melee",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Frost road",
+      "look": "the walking ground is a road of frosted cobbles; behind it nothing but grey mist, a broken lamp post at one side",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Grey causeway",
+      "look": "the walking ground is a pale stone causeway, its slabs filling the bottom quarter from edge to edge; behind it grey nothing in every direction, broken pieces of other places adrift in the mist",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Haunting"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Drifting parlour",
+      "look": "the walking ground is a worn rug on floorboards that end in mist; behind it half a parlour with a sofa, a clock and wallpaper fading into grey at the edges",
+      "curioTypes": [
+        "Rest spot",
+        "Cabinet",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Toppled candle hall",
+      "look": "the walking ground is a long stone floor; behind it rows of iron candle stands knocked over, cold wax and frost on the flagstones, high windows full of grey",
+      "curioTypes": [
+        "Capture",
+        "Curse",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Frozen garden",
+      "look": "the walking ground is a frosted gravel path; behind it white-rimed hedges, a dry fountain and a bench in drifting mist",
+      "curioTypes": [
+        "Harvest",
+        "Blessing",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Remembered street",
+      "look": "the walking ground is wet cobbles; behind it a short row of house fronts with no houses behind them, their windows lit, mist pouring between them",
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Haunting"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Ghost wedding chapel",
+      "look": "the walking ground is a stone aisle; behind it pews of faded grey figures facing a bare altar, a tall window with frost flowers",
+      "curioTypes": [
+        "Lurker",
+        "Curse",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Fog bridge",
+      "look": "the walking ground is the broad stone deck of an old bridge, filling the bottom quarter from edge to edge; behind its low parapet grey nothing falls away into mist",
+      "curioTypes": [
+        "Haunting",
+        "Lucky find",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Station of lost things",
+      "look": "the walking ground is a long wooden platform; behind it heaps of lost trunks, umbrellas and hats under a frosted glass canopy, a stopped clock high on a post",
+      "curioTypes": [
+        "Storage",
+        "Cabinet",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Frosted mirror hall",
+      "look": "the walking ground is a frosted parquet floor; behind it tall mirrors along the back wall, each showing a different grey room",
+      "curioTypes": [
+        "Rescue",
+        "Curse",
+        "Haunting"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "The haunted manor",
+      "look": "the walking ground is a weed-grown gravel drive before the manor; behind it a tall dark manor house with one lit window and an open door, cold mist round its steps, open gravel at the back centre",
+      "curioTypes": [
+        "Rescue",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Manor stair hall",
+      "look": "the walking ground is a frosted chequered floor; behind it a grand staircase rising into grey mist, toppled candles and a dust-sheeted chandelier at the sides, open floor at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {
+    "Haunting": "a thing a ghost moves or chills that hurts whoever comes near: window shards hanging in the air (injure; neither a trap nor weather)"
+  }
+}

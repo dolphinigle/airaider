@@ -1,0 +1,383 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Insects",
+  "location": "The hive world",
+  "curios": [
+    {
+      "name": "Coins in a dung ball",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high ball of rolled dark dung and straw, coins, rings and buckles pressed all through its surface",
+      "opened": "the same dung ball broken open in two halves, picked clean",
+      "skills": [
+        "Survival",
+        "Roguery",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Box in a capped brood cell",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a big six-sided wax brood cell lying on its side, its wax cap half clear so a small sealed box shows inside",
+      "opened": "the same wax brood cell with its cap cut off, empty inside",
+      "skills": [
+        "Crafting",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Sleeper in a wax pod",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a tall translucent yellow wax pod standing on end, the dim shape of a sleeping woman curled inside it",
+      "opened": "the same tall wax pod split open down its front, hollow and empty",
+      "skills": [
+        "Melee",
+        "Alchemy",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Hive-tender asleep on a honeypot",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bare-chested man in a wide beekeeper's hat with its veil thrown back asleep sitting against a giant clay honeypot, head back, eyes closed, mouth open in a snore",
+      "opened": "the same broad man sitting against the honeypot with his wrists roped together in front and his ankles tied, the veil hat fallen off",
+      "skills": [
+        "Roguery",
+        "Animal Handling",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Shed dragonfly wing",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high shed dragonfly wing standing propped in a wax crack, clear and rainbow-veined, its edges stiff as glass",
+      "opened": "the same wax crack with only a broken stub of the wing left in it",
+      "skills": [
+        "Crafting",
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Raw silk bales",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a heap of big bales of raw white spider silk wound like rope, tied with grass cord",
+      "opened": "the same spot with one loose half-wound bale left",
+      "skills": [
+        "Tailoring",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Entomologist's trunk",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "an explorer's trunk standing open, glass-topped cases of pinned giant insects in its lid and a locked tin of potions in its tray",
+      "opened": "the same open trunk with its tray empty and a pinned case cracked",
+      "skills": [
+        "Lore",
+        "Alchemy",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Healing honey drip",
+      "holds": [
+        "healing"
+      ],
+      "type": "Remedy",
+      "form": "object",
+      "size": "medium",
+      "look": "a broken stub of wax tower weeping thick golden healing honey into a big clay bowl at its foot",
+      "opened": "the same wax stub dry, the clay bowl scraped empty",
+      "skills": [
+        "Cooking",
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Gnat-swarmed wax jar",
+      "holds": [
+        "injure"
+      ],
+      "type": "Vermin",
+      "form": "object",
+      "size": "medium",
+      "look": "a cracked giant wax jar with a thick dark cloud of biting gnats over its mouth",
+      "opened": "the same cracked wax jar sealed over with mud, no gnats",
+      "skills": [
+        "Alchemy",
+        "Nature",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Rack of chitin blades",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a frame of lashed poles holding blades and round shields cut from glossy black beetle shell",
+      "opened": "the same pole frame with most blades and shields gone",
+      "skills": [
+        "Smithing",
+        "Crafting",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Bloated egg sacs",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a knee-high cluster of pale wet bloated egg sacs, a sour yellow fog clinging round them",
+      "opened": "the same cluster of egg sacs burst and shrivelled dry, no fog",
+      "skills": [
+        "Alchemy",
+        "Magic",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Fallen wax tower chunk",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a huge fallen chunk of yellow wax tower lying on its side, its honeycomb face blocking the way",
+      "opened": "the same wax chunk split and pushed aside, a gap cut through",
+      "skills": [
+        "Crafting",
+        "Athletics",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Legs under a silk tent",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a low tent of white silk spun on the ground, long hairy dark legs folded at its edge",
+      "opened": "the same silk tent torn open and empty",
+      "skills": [
+        "Survival",
+        "Ranged",
+        "Animal Handling"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Wax tower foot",
+      "look": "the walking ground is packed yellow clay; behind it towering yellow wax towers with honeycomb faces, the air thick with the hum of wings",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Remedy"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Comb gallery",
+      "look": "the walking ground is a broad shelf of hardened wax, filling the bottom quarter from edge to edge; behind it a wall of giant honeycomb cells, some glowing with honey, a drop to more comb below",
+      "curioTypes": [
+        "Lucky find",
+        "Remedy",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Giant flower meadow",
+      "look": "the walking ground is trodden grass; behind it flowers taller than houses with heavy pollen heads, huge bees resting on them",
+      "curioTypes": [
+        "Harvest",
+        "Stash",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Web field",
+      "look": "the walking ground is dry earth; behind it great sheets of web strung between dead stalks, husks wrapped in silk hanging in them",
+      "curioTypes": [
+        "Storage",
+        "Lurker",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Husk graveyard",
+      "look": "the walking ground is a crust of broken shell; behind it heaps of giant empty insect husks, a beetle shell as big as a hut",
+      "curioTypes": [
+        "Arms cache",
+        "Lurker",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Burrow slope",
+      "look": "the walking ground is a slope of loose sand; behind it a bank riddled with burrow holes, mandibles showing in one",
+      "curioTypes": [
+        "Lurker",
+        "Vermin",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Brood chamber",
+      "look": "the walking ground is a wax floor; behind it rows of capped brood cells and egg sacs in a domed hall of wax",
+      "curioTypes": [
+        "Rescue",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Honey flats",
+      "look": "the walking ground is a crust of sugar crystal; behind it shallow pools of honey and wax domes, giant ants carrying loads",
+      "curioTypes": [
+        "Capture",
+        "Remedy",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Silk bridge",
+      "look": "the walking ground is the broad deck of a woven silk span, filling the bottom quarter from edge to edge; behind it a chasm of web and comb falling away below",
+      "curioTypes": [
+        "Barrier",
+        "Foul air",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Collector's camp",
+      "look": "the walking ground is trodden grass; behind it a canvas tent with nets and jars, pinned specimens on a board",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hive mound",
+      "look": "the walking ground is packed earth before the mound; behind it a vast clay hive mound with a great dark entrance, workers crawling on its sides, open ground at the back centre",
+      "curioTypes": [
+        "Cabinet",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Queen's chamber",
+      "look": "the walking ground is a broad wax floor; behind it a domed hall of comb with a vast bloated shape of the queen at the right side, egg sacs heaped round her, open floor at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {
+    "Remedy": "a natural cure to take where it grows or is kept: a shell of soothing jelly, honey weeping from wax (healing that is neither water, a rest nor a person)",
+    "Vermin": "a nest of stinging or biting creatures: gnats, anemones (the image model refuses rigged weapons, E-0398 v25)"
+  }
+}

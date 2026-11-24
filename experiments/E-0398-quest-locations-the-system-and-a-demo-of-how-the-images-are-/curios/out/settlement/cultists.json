@@ -1,379 +1,392 @@
 {
- "locationType": "Settlement",
- "enemy": "Cultists",
- "location": "The masked town",
- "curios": [
-  {
-   "name": "Mask rack with a purse",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a tall wooden rack of white porcelain masks on pegs, a fat coin purse hanging hidden behind one of the masks",
-   "opened": "the same mask rack with one mask lifted off its peg, the purse gone",
-   "skills": [
-    "Roguery",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Box in the confessional",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a dark wooden confessional booth with its curtain pulled back, a small sealed coffer sitting on its kneeling bench",
-   "opened": "the same confessional booth with its kneeling bench bare",
-   "skills": [
-    "Roguery",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Drugged guest at supper",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad muscular man in a loose open shirt slumped asleep at a small round table laid for supper, his face resting on his folded arms, a wine cup tipped over beside him",
-   "opened": "the same small table and empty chair, the wine cup set upright, nobody there",
-   "skills": [
-    "Doctor",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Masked guest who wants out",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a sleek dark gown with bare shoulders, sitting on a carved bench with a white porcelain mask in her lap, her face turned away",
-   "opened": "the same carved bench with the white mask left on it, nobody there",
-   "skills": [
-    "Negotiation",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Butcher plucking a black hen",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad hairy muscular butcher in a stained apron and rolled sleeves sitting on a chopping block, plucking a black hen into a wicker basket, black feathers round his boots",
-   "opened": "the same butcher sitting on the chopping block with his wrists roped in front of him, the basket and black feathers on the ground beside him",
-   "skills": [
-    "Intimidation",
-    "Roguery",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Carved ritual millstone",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a round flat millstone propped on edge in a wooden cradle, carved all over with a ritual circle of rings and spokes, its grooves glowing faintly red",
-   "opened": "the same millstone in its cradle with a wedge split off its rim, the glow gone",
-   "skills": [
-    "Mining",
-    "Lore",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Dress forms in red robes",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "medium",
-   "look": "three wooden dress forms in half-sewn red hooded robes, bolts of red cloth stacked at their feet",
-   "opened": "the same three dress forms standing bare, one bolt of cloth left on the ground",
-   "skills": [
-    "Tailoring",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Wardrobe hiding an altar",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "large",
-   "look": "a tall wardrobe with its doors open on a hidden altar inside: red candles, a bowl, a silver mask on a cushion",
-   "opened": "the same wardrobe with its altar inside, the cushion bare where the silver mask lay",
-   "skills": [
-    "Lore",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Tea table on the green",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "medium",
-   "look": "a small round table with a lace cloth, a steaming teapot, cups and a plate of honey cakes, two cushioned chairs beside it",
-   "opened": "the same table with the teapot empty, crumbs on the plate, the chairs pushed back",
-   "skills": [
-    "Cooking",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Boiling tallow vat",
-   "holds": [
-    "injure"
-   ],
-   "type": "Exposure",
-   "form": "object",
-   "size": "large",
-   "look": "a big iron vat of boiling tallow on a fire, rows of candle wicks hanging on rods above it, spatters of hot fat round it",
-   "opened": "the same iron vat with its fire out, the tallow set white and hard",
-   "skills": [
-    "Crafting",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Weapons in a hay bale",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "a big hay bale with its twine cut, a bundle of swords and round wooden shields hidden inside the hay",
-   "opened": "the same hay bale pulled open, the hollow inside empty",
-   "skills": [
-    "Melee",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Sweet-smoke burner",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Foul air",
-   "form": "object",
-   "size": "medium",
-   "look": "a tall brass incense burner shaped as a hooded figure, thick sweet purple smoke pouring from its eyes",
-   "opened": "the same brass burner gone cold, its lid off, a heap of grey ash inside",
-   "skills": [
-    "Alchemy",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Procession float",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a big wheeled wooden float carrying a tall robed effigy ringed by candles, its wheels chocked with blocks",
-   "opened": "the same float rolled aside at an angle, its candles out, the way clear past it",
-   "skills": [
-    "Athletics",
-    "Crafting",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Pigeon-feeder on the bench",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit woman in a neat dark coat sitting on a park bench scattering crumbs to pigeons at her feet, her face hidden under a wide-brimmed hat, one hand inside her coat",
-   "opened": "the same bench with her wide-brimmed hat left on it and pigeons pecking crumbs, nobody there",
-   "skills": [
-    "Ranged",
-    "Intimidation",
-    "Survival"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Quiet street",
-   "look": "the walking ground is a swept cobbled street; behind it neat tall houses with flower boxes, every shutter closed, a robed effigy standing in one doorway",
-   "curioTypes": [
-    "Lucky find",
-    "Barrier",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Town square",
-   "look": "the walking ground is the clean flagstones of the square; behind it a stone fountain, a bandstand, robed effigies set round the square like statues",
-   "curioTypes": [
-    "Barrier",
-    "Lurker",
-    "Rest spot"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Church",
-   "look": "the walking ground is the polished aisle of the church; behind it pews in neat rows, candle rings on the altar steps, a carved screen hiding the chancel",
-   "curioTypes": [
-    "Lucky find",
-    "Harvest",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Mask-maker's shop",
-   "look": "the walking ground is the floorboards of the mask-maker's shop; behind it walls of white porcelain masks staring out, a worktable of paints and moulds, a bow window",
-   "curioTypes": [
-    "Stash",
-    "Storage",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Butchers' row",
-   "look": "the walking ground is the sluiced flagstones of butchers' row; behind it open shopfronts with hooks and marble slabs, cages of black hens stacked by one door",
-   "curioTypes": [
-    "Capture",
-    "Exposure",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Chandlery",
-   "look": "the walking ground is the waxy floor of the chandler's works; behind it racks of hanging candles in every colour, moulds on benches, a back door ajar on a stair down",
-   "curioTypes": [
-    "Exposure",
-    "Foul air",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Mayor's dining room",
-   "look": "the walking ground is a red carpet on the dining room floor; behind it a long table laid for a feast, high-backed chairs, a candle ring at its centre, heavy drapes",
-   "curioTypes": [
-    "Save",
-    "Cabinet",
-    "Foul air"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Masked ballroom",
-   "look": "the walking ground is the polished floor of the assembly rooms; behind it tall mirrors between the windows, gilt chairs, dropped masks and fans on the floor at the edges",
-   "curioTypes": [
-    "Hire",
-    "Save",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Hay barn",
-   "look": "the walking ground is the straw floor of a barn; behind it hay bales stacked high, a loft ladder, a lantern on a hook, a ritual circle scratched into the planks of the back wall",
-   "curioTypes": [
-    "Arms cache",
-    "Capture",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Town green",
-   "look": "the walking ground is the mown grass of the green; behind it a duck pond, a neat row of cottages, a maypole without ribbons, a robed effigy at the pond's edge",
-   "curioTypes": [
-    "Rest spot",
-    "Arms cache",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Cellar stair",
-   "look": "the walking ground is the landing at the foot of a long cellar stair; behind it brick vaults running back, candle rings on the floor at the sides, the stair climbing up out of the picture",
-   "curioTypes": [],
-   "hosts": [
-    "fight"
-   ]
-  },
-  {
-   "name": "Council chamber",
-   "look": "the walking ground is the floorboards of the council chamber; behind it a long table with robed effigies seated at it, tall windows, a ritual circle painted on the wall above the mayor's chair at one side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Hidden temple",
-   "look": "the walking ground is the stone floor of the hidden temple under the town; behind it stone pillars ringed with candles, a great ritual circle on the far wall, an altar at one side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ]
+  "locationType": "Settlement",
+  "enemy": "Cultists",
+  "location": "The masked town",
+  "curios": [
+    {
+      "name": "Mask rack with a purse",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall wooden rack of white porcelain masks on pegs, a fat coin purse hanging hidden behind one of the masks",
+      "opened": "the same mask rack with one mask lifted off its peg, the purse gone",
+      "skills": [
+        "Roguery",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Box in the confessional",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a dark wooden confessional booth with its curtain pulled back, a small sealed coffer sitting on its kneeling bench",
+      "opened": "the same confessional booth with its kneeling bench bare",
+      "skills": [
+        "Roguery",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Drugged guest at supper",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad muscular man in a loose open shirt slumped asleep at a small round table laid for supper, his face resting on his folded arms, a wine cup tipped over beside him",
+      "opened": "the same small table and empty chair, the wine cup set upright, nobody there",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Masked guest who wants out",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a sleek dark gown with bare shoulders, sitting on a carved bench with a white porcelain mask in her lap, her face turned away",
+      "opened": "the same carved bench with the white mask left on it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Butcher plucking a black hen",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad hairy muscular butcher in a stained apron and rolled sleeves sitting on a chopping block, plucking a black hen into a wicker basket, black feathers round his boots",
+      "opened": "the same butcher sitting on the chopping block with his wrists roped in front of him, the basket and black feathers on the ground beside him",
+      "skills": [
+        "Intimidation",
+        "Roguery",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Carved ritual millstone",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a round flat millstone propped on edge in a wooden cradle, carved all over with a ritual circle of rings and spokes, its grooves glowing faintly red",
+      "opened": "the same millstone in its cradle with a wedge split off its rim, the glow gone",
+      "skills": [
+        "Mining",
+        "Lore",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Dress forms in red robes",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "three wooden dress forms in half-sewn red hooded robes, bolts of red cloth stacked at their feet",
+      "opened": "the same three dress forms standing bare, one bolt of cloth left on the ground",
+      "skills": [
+        "Tailoring",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Wardrobe hiding an altar",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "large",
+      "look": "a tall wardrobe with its doors open on a hidden altar inside: red candles, a bowl, a silver mask on a cushion",
+      "opened": "the same wardrobe with its altar inside, the cushion bare where the silver mask lay",
+      "skills": [
+        "Lore",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Tea table on the green",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a small round table with a lace cloth, a steaming teapot, cups and a plate of honey cakes, two cushioned chairs beside it",
+      "opened": "the same table with the teapot empty, crumbs on the plate, the chairs pushed back",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Boiling tallow vat",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "large",
+      "look": "a big iron vat of boiling tallow on a fire, rows of candle wicks hanging on rods above it, spatters of hot fat round it",
+      "opened": "the same iron vat with its fire out, the tallow set white and hard",
+      "skills": [
+        "Crafting",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Weapons in a hay bale",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a big hay bale with its twine cut, a bundle of swords and round wooden shields hidden inside the hay",
+      "opened": "the same hay bale pulled open, the hollow inside empty",
+      "skills": [
+        "Melee",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Sweet-smoke burner",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall brass incense burner shaped as a hooded figure, thick sweet purple smoke pouring from its eyes",
+      "opened": "the same brass burner gone cold, its lid off, a heap of grey ash inside",
+      "skills": [
+        "Alchemy",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Procession float",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a big wheeled wooden float carrying a tall robed effigy ringed by candles, its wheels chocked with blocks",
+      "opened": "the same float rolled aside at an angle, its candles out, the way clear past it",
+      "skills": [
+        "Athletics",
+        "Crafting",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Pigeon-feeder on the bench",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a neat dark coat sitting on a park bench scattering crumbs to pigeons at her feet, her face hidden under a wide-brimmed hat, one hand inside her coat",
+      "opened": "the same bench with her wide-brimmed hat left on it and pigeons pecking crumbs, nobody there",
+      "skills": [
+        "Ranged",
+        "Intimidation",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Quiet street",
+      "look": "the walking ground is a swept cobbled street; behind it neat tall houses with flower boxes, every shutter closed, a robed effigy standing in one doorway",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Town square",
+      "look": "the walking ground is the clean flagstones of the square; behind it a stone fountain, a bandstand, robed effigies set round the square like statues",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Church",
+      "look": "the walking ground is the polished aisle of the church; behind it pews in neat rows, candle rings on the altar steps, a carved screen hiding the chancel",
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Mask-maker's shop",
+      "look": "the walking ground is the floorboards of the mask-maker's shop; behind it walls of white porcelain masks staring out, a worktable of paints and moulds, a bow window",
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Butchers' row",
+      "look": "the walking ground is the sluiced flagstones of butchers' row; behind it open shopfronts with hooks and marble slabs, cages of black hens stacked by one door",
+      "curioTypes": [
+        "Capture",
+        "Exposure",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Chandlery",
+      "look": "the walking ground is the waxy floor of the chandler's works; behind it racks of hanging candles in every colour, moulds on benches, a back door ajar on a stair down",
+      "curioTypes": [
+        "Exposure",
+        "Foul air",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Mayor's dining room",
+      "look": "the walking ground is a red carpet on the dining room floor; behind it a long table laid for a feast, high-backed chairs, a candle ring at its centre, heavy drapes",
+      "curioTypes": [
+        "Save",
+        "Cabinet",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Masked ballroom",
+      "look": "the walking ground is the polished floor of the assembly rooms; behind it tall mirrors between the windows, gilt chairs, dropped masks and fans on the floor at the edges",
+      "curioTypes": [
+        "Hire",
+        "Save",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Hay barn",
+      "look": "the walking ground is the straw floor of a barn; behind it hay bales stacked high, a loft ladder, a lantern on a hook, a ritual circle scratched into the planks of the back wall",
+      "curioTypes": [
+        "Arms cache",
+        "Capture",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Town green",
+      "look": "the walking ground is the mown grass of the green; behind it a duck pond, a neat row of cottages, a maypole without ribbons, a robed effigy at the pond's edge",
+      "curioTypes": [
+        "Rest spot",
+        "Arms cache",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Cellar stair",
+      "look": "the walking ground is the landing at the foot of a long cellar stair; behind it brick vaults running back, candle rings on the floor at the sides, the stair climbing up out of the picture",
+      "curioTypes": [],
+      "hosts": [
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Council chamber",
+      "look": "the walking ground is the floorboards of the council chamber; behind it a long table with robed effigies seated at it, tall windows, a ritual circle painted on the wall above the mayor's chair at one side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Hidden temple",
+      "look": "the walking ground is the stone floor of the hidden temple under the town; behind it stone pillars ringed with candles, a great ritual circle on the far wall, an altar at one side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
 }

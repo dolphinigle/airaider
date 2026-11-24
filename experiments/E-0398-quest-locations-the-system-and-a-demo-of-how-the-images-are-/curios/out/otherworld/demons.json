@@ -1,0 +1,393 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Demons",
+  "location": "The Abyss",
+  "curios": [
+    {
+      "name": "Coin-filled iron skull",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a knee-high black iron skull with its crown cut off like a pot, filled to the brim with gold coins, red sigils etched round its brow",
+      "opened": "the same iron skull pot standing empty",
+      "skills": [
+        "Roguery",
+        "Spirit",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Box in a half-melted cage",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a small black iron cage half melted and slumped on charred ground, a sealed box inside behind its bent bars",
+      "opened": "the same half-melted cage with its bars bent wide apart, empty",
+      "skills": [
+        "Smithing",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Woman in a rib cage",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a cage made of huge blackened ribs set in the ground, a curvy woman in torn clothes sitting inside hugging her knees, face hidden by her hair",
+      "opened": "the same rib cage with two ribs snapped off, nobody inside",
+      "skills": [
+        "Melee",
+        "Spirit",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Fallen paladin on the brink",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bare-chested man with a charred breastplate set down beside him, sitting on a rock with his back turned and his head down, a burned white cloak round his hips",
+      "opened": "the same rock with the charred breastplate left on it, nobody there",
+      "skills": [
+        "Spirit",
+        "Leadership",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Pact scribe at her stone",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a red robe open at the midriff kneeling at a low basalt stone with a long scroll unrolled on it, her back half turned, an inkpot beside her",
+      "opened": "the same fit woman in the red robe kneeling by the basalt stone with her hands tied behind her back with rope",
+      "skills": [
+        "Intimidation",
+        "Roguery",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Ruby lava bloom",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a knee-high mound of cooled black lava, big blood-red crystals breaking out of its cracks",
+      "opened": "the same lava mound with its red crystals broken out, raw holes left",
+      "skills": [
+        "Mining",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Baggage of the damned",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a heap of travel trunks, sacks and cloth bundles scorched at the edges, tied with chain",
+      "opened": "the same chain lying slack on the charred ground, only one burst sack left",
+      "skills": [
+        "Tailoring",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Reliquary of a fallen halo",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a black glass case on iron legs, a pale glowing ring like a halo resting on a cushion inside",
+      "opened": "the same black glass case on its legs with its lid open and the cushion empty",
+      "skills": [
+        "Spirit",
+        "Lore",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Healer of the burned",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad hairy-chested man in a burned monk's robe tied at the waist, sitting on a rock with his back half turned, a pot of salve and rolled bandages beside him",
+      "opened": "the same rock with an empty salve pot left on it, nobody there",
+      "skills": [
+        "Doctor",
+        "Negotiation",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Boiling pitch cauldron",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "medium",
+      "look": "a big black iron cauldron over a ring of coals, boiling black pitch spitting and overflowing its rim",
+      "opened": "the same cauldron tipped on its side on cold ashes, its pitch set hard",
+      "skills": [
+        "Survival",
+        "Athletics",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Rack of hell-forged blades",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a black iron rack holding jagged dark blades whose edges glow red, a pot of red quenching oil at its foot",
+      "opened": "the same black rack with most blades gone and the oil pot empty",
+      "skills": [
+        "Smithing",
+        "Melee",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Wailing soul lantern",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "large",
+      "look": "a tall black iron lantern on a pole, a trapped red flame inside it shaped like a screaming face",
+      "opened": "the same iron lantern with its glass broken and its flame snuffed out",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Sealed brass gate",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a tall brass gate in a frame of curled black horns, shut, a red-hot iron lock glowing at its middle",
+      "opened": "the same brass gate swung open in its horn frame, the lock cold and broken",
+      "skills": [
+        "Smithing",
+        "Magic",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Tail in the cinder heap",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high heap of grey cinders, a long red barbed tail curled out of it and two red eyes in the ash",
+      "opened": "the same cinder heap scattered flat, nothing in it",
+      "skills": [
+        "Survival",
+        "Melee",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Ledge road",
+      "look": "the walking ground is a broad ledge of black rock, filling the bottom quarter from edge to edge; behind its edge an endless red drop full of fire and smoke, chains strung from rock to rock",
+      "curioTypes": [
+        "Lucky find",
+        "Lurker",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Chain landing",
+      "look": "the walking ground is iron plates bolted to the rock; behind it huge chains rising out of the drop to an anchor ring, a hellfire brazier at each side",
+      "curioTypes": [
+        "Barrier",
+        "Rescue",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Brazier row",
+      "look": "the walking ground is charred stone; behind it a row of tall hellfire braziers along the drop's edge, red sigils carved between them",
+      "curioTypes": [
+        "Exposure",
+        "Curse",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Charred plain",
+      "look": "the walking ground is black cracked ground; behind it a plain of ash and cinders under a red sky, burned stumps and bones at the sides",
+      "curioTypes": [
+        "Lurker",
+        "Harvest",
+        "Hire",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sigil terrace",
+      "look": "the walking ground is red-veined black flags; behind it great red sigils cut into the cliff, glowing in their grooves, a broken stair at one side",
+      "curioTypes": [
+        "Curse",
+        "Cabinet",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bone-cage gallery",
+      "look": "the walking ground is a rock shelf; behind it cages of blackened ribs hanging from chains over the drop, some empty, some holding shapes",
+      "curioTypes": [
+        "Rescue",
+        "Storage",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Pitch pits",
+      "look": "the walking ground is slick black rock; behind it bubbling pits of black pitch and iron cauldrons on fires, a cart of coal at one side",
+      "curioTypes": [
+        "Exposure",
+        "Storage",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fallen angel ledge",
+      "look": "the walking ground is a narrow shelf of white stone, filling the bottom quarter from edge to edge; behind it a huge broken stone wing lying across the cliff, the fire glowing below",
+      "curioTypes": [
+        "Healer",
+        "Cabinet",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Smoke crevasse",
+      "look": "the walking ground is a rock floor between cliffs; behind it walls of black rock lost in yellow smoke, red light from cracks",
+      "curioTypes": [
+        "Lurker",
+        "Exposure",
+        "Healer",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Demon forge",
+      "look": "the walking ground is cinder-strewn stone; behind it an anvil and a furnace glowing in a rock face, chains and hooks hanging",
+      "curioTypes": [
+        "Arms cache",
+        "Capture",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "The burning rift",
+      "look": "the walking ground is a cracked black rim before the rift; behind it a great glowing crack in the rock pouring fire up into the sky, chains and braziers round it, open rock at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Throne ledge",
+      "look": "the walking ground is a broad platform of black rock, filling the bottom quarter from edge to edge; behind it a throne carved from the cliff at the right side, chains and red sigils round it, the burning drop beyond, open rock at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
+}

@@ -1,32 +1,364 @@
 {
- "locationType": "Wilderness", "enemy": "Greenskins", "location": "The war camp in the woods",
- "curios": [
-  {"name": "Tribute pot", "holds": ["gold"], "type": "Stash", "form": "object", "size": "medium", "look": "a big squat clay pot daubed with red handprints, packed to the brim with tarnished coins, its hide lid lashed down with sinew cord", "opened": "the same clay pot with its hide lid cut off and lying beside it, empty inside, a few coins spilled at its foot", "skills": ["Roguery", "Intimidation"]},
-  {"name": "Trophy heap", "holds": ["lootbox"], "type": "Treasure room", "form": "object", "size": "large", "look": "a heap of dented looted helmets, cracked shields and broken spear shafts topped by a horned skull, a small sealed iron-bound box wedged in the middle of the heap", "opened": "the same heap of helmets and shields pulled open in the middle, a box-shaped gap where the box was, the horned skull knocked aside", "skills": ["Athletics", "Lore", "Smithing"]},
-  {"name": "Stake pen", "holds": ["recruit"], "type": "Rescue", "form": "person", "size": "large", "look": "a low square pen of sharpened stakes lashed with rope, a fit, curvy woman in a torn tunic sitting inside hugging her bare knees, an iron collar on her neck, her face hidden by tangled hair", "opened": "the same stake pen with its lashings cut and one side pulled open, an iron collar lying broken on the dirt inside, nobody there", "skills": ["Crafting", "Smithing", "Roguery"]},
-  {"name": "Beaten pit fighter", "holds": ["captive"], "type": "Tend", "form": "person", "size": "medium", "look": "a huge bare-chested hairy man slumped sitting against a short wooden post, a bloody rag tied round his ribs, fists wrapped in leather, head hung low, long hair over his face", "opened": "the same huge bare-chested man kneeling by the post, a clean bandage round his ribs, wrists roped behind him and ankles bound, a cloth gag in his mouth", "skills": ["Doctor", "Intimidation", "Negotiation"]},
-  {"name": "Tusk frame", "holds": ["material"], "type": "Harvest", "form": "object", "size": "large", "look": "a crooked frame of lashed poles hung with great curved boar tusks and two stretched bristly boar hides, a few loose tusks at its foot", "opened": "the same pole frame stripped bare, cut cords dangling, one torn hide left hanging", "skills": ["Tailoring", "Crafting"]},
-  {"name": "Plunder sledge", "holds": ["goods"], "type": "Storage", "form": "object", "size": "large", "look": "a heavy wooden sledge on log runners, piled with looted grain sacks, round cheeses and a bundle of iron cooking pots, lashed down under a hide", "opened": "the same log sledge with its hide thrown back and its load gone, cut ropes trailing off its sides", "skills": ["Animal Handling", "Cooking"]},
-  {"name": "Shaman's fetish stand", "holds": ["item"], "type": "Cabinet", "form": "object", "size": "medium", "look": "a crooked wooden stand hung with bone charms and feather bundles, small clay pots of green paste on its shelf, a carved horn flask stoppered with wax on top", "opened": "the same crooked stand with its shelf bare and the horn flask gone, a few bone charms still hanging", "skills": ["Spirit", "Alchemy", "Lore"]},
-  {"name": "Stew cauldron", "holds": ["healing"], "type": "Rest spot", "form": "object", "size": "medium", "look": "a huge black iron cauldron of thick meat stew bubbling over a log fire, a long wooden ladle propped in it, a pile of firewood beside it", "opened": "the same black cauldron scraped empty and cooling over grey ashes, the ladle lying across its rim", "skills": ["Cooking"]},
-  {"name": "Warpaint stone", "holds": ["strengthen"], "type": "War cry", "form": "object", "size": "medium", "look": "a low flat stone laid with clay pots of red and black warpaint, a pile of bone combs and a hide bag of crushed red berries", "opened": "the same flat stone with its pots scraped empty and red handprints smeared across it", "skills": ["Artistry", "Leadership", "Spirit"]},
-  {"name": "Boar-skull scarecrow", "holds": ["weaken"], "type": "Curse", "form": "object", "size": "large", "look": "a crude man-high scarecrow of lashed sticks and hide stuck in the ground, a boar skull for its head, black feathers and red rags tied on it", "opened": "the same scarecrow knocked flat on the ground, its boar skull rolled away", "skills": ["Spirit", "Magic", "Melee"]},
-  {"name": "Spiked log wall", "holds": ["gate", "injure"], "type": "Barrier", "form": "object", "size": "large", "look": "a short wall of sharpened logs driven into the earth and lashed together, iron spikes hammered in all over it, a skull on the tallest point", "opened": "the same log wall with three logs pulled out, a wide gap in the middle, the logs lying flat beside it", "skills": ["Athletics", "Crafting", "Mining"]},
-  {"name": "Chained warg", "holds": ["wound"], "type": "Lurker", "form": "object", "size": "medium", "look": "a huge shaggy grey wolf lying low beside an iron stake, a thick chain from its spiked collar to the stake, teeth bared, ears flat", "opened": "the same huge grey wolf asleep curled by the stake, a gnawed bone between its paws", "skills": ["Animal Handling", "Cooking", "Melee"]}
- ],
- "rooms": [
-  {"name": "Skull-marked trail", "look": "the walking ground is a muddy forest trail churned by boots; behind it dark pines, a skull on a stake at the back edge of the trail, torn rags tied in the branches", "curioTypes": ["Harvest", "Lurker", "Barrier", "Storage"], "hosts": ["curio", "fight"]},
-  {"name": "Spiked palisade", "look": "the walking ground is trampled mud before the war camp; behind it a tall palisade of spiked logs between the trunks, a heavy log gate in it hung with skulls, watch platforms at each side", "curioTypes": [], "hosts": ["fight", "boss"]},
-  {"name": "Fighting pit", "look": "the walking ground is the trampled sand floor of a fighting ring; behind it a ring of tall sharpened stakes, hide tents beyond them, a raised log seat at the right side", "curioTypes": [], "hosts": ["fight", "boss"]},
-  {"name": "Hide tent rows", "look": "the walking ground is a beaten mud lane; behind it rows of patched hide tents on crooked poles, spears stuck in the ground at the tent mouths, smoke rising between them", "curioTypes": ["Stash", "Tend", "Cabinet", "Rest spot"], "hosts": ["curio", "fight"]},
-  {"name": "Slave pens", "look": "the walking ground is churned mud along a ditch; behind it a long row of stake pens, a watch post with a gong at one side", "curioTypes": ["Rescue", "Tend", "Storage", "Curse"], "hosts": ["curio", "fight"]},
-  {"name": "Spit fires", "look": "the walking ground is trodden earth scattered with bones; behind it spit fires roasting whole boars, smoke hanging under the branches, piles of firewood", "curioTypes": ["Rest spot", "Storage", "Stash", "Harvest"], "hosts": ["curio", "fight"]},
-  {"name": "Boar wallow", "look": "the walking ground is a dry mud bank; behind it a churned wallow among roots, tusk-gouged trunks round it, a lean shelter of hides at one side", "curioTypes": ["Harvest", "Lurker", "Rest spot"], "hosts": ["curio", "fight"]},
-  {"name": "Drum hill", "look": "the walking ground is bare packed earth on a low hilltop; behind it a ring of totem poles against the sky, the treetops falling away below", "curioTypes": ["War cry", "Curse", "Treasure room"], "hosts": ["curio", "fight"]},
-  {"name": "Trophy oak", "look": "the walking ground is root-ridged earth; behind it a huge old oak hung with helmets, shields and bones on ropes, looted gear heaped round its roots", "curioTypes": ["Treasure room", "Stash", "Curse", "War cry"], "hosts": ["curio", "fight"]},
-  {"name": "Felling clearing", "look": "the walking ground is a strip of trodden sawdust; behind it rows of hacked stumps, felled trunks stacked for the palisade, axes left stuck in them", "curioTypes": ["Barrier", "Storage", "Cabinet", "War cry"], "hosts": ["curio", "fight"]},
-  {"name": "Log bridge", "look": "the walking ground is the wide deck of a bridge of lashed logs, filling the whole bottom quarter from edge to edge; behind its far edge a gully drops away to a rushing stream, pines on the far side", "curioTypes": ["Barrier", "Lurker"], "hosts": ["curio", "fight"]},
-  {"name": "Shaman's hollow", "look": "the walking ground is soft moss in a sunken hollow; behind it a hide tent painted with handprints, bundles of herbs drying on a line, a ring of bones on a flat rock", "curioTypes": ["Cabinet", "Rest spot", "Curse", "Rescue"], "hosts": ["curio", "fight"]}
- ],
- "newTypes": {}
+  "locationType": "Wilderness",
+  "enemy": "Greenskins",
+  "location": "The war camp in the woods",
+  "curios": [
+    {
+      "name": "Tribute pot",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a big squat clay pot daubed with red handprints, packed to the brim with tarnished coins, its hide lid lashed down with sinew cord",
+      "opened": "the same clay pot with its hide lid cut off and lying beside it, empty inside, a few coins spilled at its foot",
+      "skills": [
+        "Roguery",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Trophy heap",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Treasure room",
+      "form": "object",
+      "size": "large",
+      "look": "a heap of dented looted helmets, cracked shields and broken spear shafts topped by a horned skull, a small sealed iron-bound box wedged in the middle of the heap",
+      "opened": "the same heap of helmets and shields pulled open in the middle, a box-shaped gap where the box was, the horned skull knocked aside",
+      "skills": [
+        "Athletics",
+        "Lore",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Stake pen",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a low square pen of sharpened stakes lashed with rope, a fit, curvy woman in a torn tunic sitting inside hugging her bare knees, an iron collar on her neck, her face hidden by tangled hair",
+      "opened": "the same stake pen with its lashings cut and one side pulled open, an iron collar lying broken on the dirt inside, nobody there",
+      "skills": [
+        "Crafting",
+        "Smithing",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Beaten pit fighter",
+      "holds": [
+        "captive"
+      ],
+      "type": "Tend",
+      "form": "person",
+      "size": "medium",
+      "look": "a huge bare-chested hairy man slumped sitting against a short wooden post, a bloody rag tied round his ribs, fists wrapped in leather, head hung low, long hair over his face",
+      "opened": "the same huge bare-chested man kneeling by the post, a clean bandage round his ribs, wrists roped behind him and ankles bound, a cloth gag in his mouth",
+      "skills": [
+        "Doctor",
+        "Intimidation",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Tusk frame",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a crooked frame of lashed poles hung with great curved boar tusks and two stretched bristly boar hides, a few loose tusks at its foot",
+      "opened": "the same pole frame stripped bare, cut cords dangling, one torn hide left hanging",
+      "skills": [
+        "Tailoring",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Plunder sledge",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a heavy wooden sledge on log runners, piled with looted grain sacks, round cheeses and a bundle of iron cooking pots, lashed down under a hide",
+      "opened": "the same log sledge with its hide thrown back and its load gone, cut ropes trailing off its sides",
+      "skills": [
+        "Animal Handling",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Shaman's fetish stand",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a crooked wooden stand hung with bone charms and feather bundles, small clay pots of green paste on its shelf, a carved horn flask stoppered with wax on top",
+      "opened": "the same crooked stand with its shelf bare and the horn flask gone, a few bone charms still hanging",
+      "skills": [
+        "Spirit",
+        "Alchemy",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Stew cauldron",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge black iron cauldron of thick meat stew bubbling over a log fire, a long wooden ladle propped in it, a pile of firewood beside it",
+      "opened": "the same black cauldron scraped empty and cooling over grey ashes, the ladle lying across its rim",
+      "skills": [
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Warpaint stone",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "medium",
+      "look": "a low flat stone laid with clay pots of red and black warpaint, a pile of bone combs and a hide bag of crushed red berries",
+      "opened": "the same flat stone with its pots scraped empty and red handprints smeared across it",
+      "skills": [
+        "Artistry",
+        "Leadership",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Boar-skull scarecrow",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "large",
+      "look": "a crude man-high scarecrow of lashed sticks and hide stuck in the ground, a boar skull for its head, black feathers and red rags tied on it",
+      "opened": "the same scarecrow knocked flat on the ground, its boar skull rolled away",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Spiked log wall",
+      "holds": [
+        "gate",
+        "injure"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a short wall of sharpened logs driven into the earth and lashed together, iron spikes hammered in all over it, a skull on the tallest point",
+      "opened": "the same log wall with three logs pulled out, a wide gap in the middle, the logs lying flat beside it",
+      "skills": [
+        "Athletics",
+        "Crafting",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Chained warg",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge shaggy grey wolf lying low beside an iron stake, a thick chain from its spiked collar to the stake, teeth bared, ears flat",
+      "opened": "the same huge grey wolf asleep curled by the stake, a gnawed bone between its paws",
+      "skills": [
+        "Animal Handling",
+        "Cooking",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Skull-marked trail",
+      "look": "the walking ground is a muddy forest trail churned by boots; behind it dark pines, a skull on a stake at the back edge of the trail, torn rags tied in the branches",
+      "curioTypes": [
+        "Harvest",
+        "Lurker",
+        "Barrier",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Spiked palisade",
+      "look": "the walking ground is trampled mud before the war camp; behind it a tall palisade of spiked logs between the trunks, a heavy log gate in it hung with skulls, watch platforms at each side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fighting pit",
+      "look": "the walking ground is the trampled sand floor of a fighting ring; behind it a ring of tall sharpened stakes, hide tents beyond them, a raised log seat at the right side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hide tent rows",
+      "look": "the walking ground is a beaten mud lane; behind it rows of patched hide tents on crooked poles, spears stuck in the ground at the tent mouths, smoke rising between them",
+      "curioTypes": [
+        "Stash",
+        "Tend",
+        "Cabinet",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Slave pens",
+      "look": "the walking ground is churned mud along a ditch; behind it a long row of stake pens, a watch post with a gong at one side",
+      "curioTypes": [
+        "Rescue",
+        "Tend",
+        "Storage",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Spit fires",
+      "look": "the walking ground is trodden earth scattered with bones; behind it spit fires roasting whole boars, smoke hanging under the branches, piles of firewood",
+      "curioTypes": [
+        "Rest spot",
+        "Storage",
+        "Stash",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Boar wallow",
+      "look": "the walking ground is a dry mud bank; behind it a churned wallow among roots, tusk-gouged trunks round it, a lean shelter of hides at one side",
+      "curioTypes": [
+        "Harvest",
+        "Lurker",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Drum hill",
+      "look": "the walking ground is bare packed earth on a low hilltop; behind it a ring of totem poles against the sky, the treetops falling away below",
+      "curioTypes": [
+        "War cry",
+        "Curse",
+        "Treasure room"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Trophy oak",
+      "look": "the walking ground is root-ridged earth; behind it a huge old oak hung with helmets, shields and bones on ropes, looted gear heaped round its roots",
+      "curioTypes": [
+        "Treasure room",
+        "Stash",
+        "Curse",
+        "War cry"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Felling clearing",
+      "look": "the walking ground is a strip of trodden sawdust; behind it rows of hacked stumps, felled trunks stacked for the palisade, axes left stuck in them",
+      "curioTypes": [
+        "Barrier",
+        "Storage",
+        "Cabinet",
+        "War cry"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Log bridge",
+      "look": "the walking ground is the wide deck of a bridge of lashed logs, filling the whole bottom quarter from edge to edge; behind its far edge a gully drops away to a rushing stream, pines on the far side",
+      "curioTypes": [
+        "Barrier",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Shaman's hollow",
+      "look": "the walking ground is soft moss in a sunken hollow; behind it a hide tent painted with handprints, bundles of herbs drying on a line, a ring of bones on a flat rock",
+      "curioTypes": [
+        "Cabinet",
+        "Rest spot",
+        "Curse",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

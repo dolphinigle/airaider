@@ -1,384 +1,396 @@
 {
- "locationType": "Ruins",
- "enemy": "Eldritch",
- "location": "The elder ruins",
- "curios": [
-  {
-   "name": "Coins in a wrong-angled cube",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high grey stone cube whose edges meet at wrong angles, one face hollowed out, a heap of ancient coins inside the hollow",
-   "opened": "the same wrong-angled stone cube with its hollow empty",
-   "skills": [
-    "Lore",
-    "Magic",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Box on an impossible stair",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a short flight of grey stone steps that turns back on itself in a loop that cannot be, a small sealed box resting on its top step",
-   "opened": "the same looping stone stair with its top step bare",
-   "skills": [
-    "Lore",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Man sealed in violet crystal",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "large",
-   "look": "a tall slab of clear violet crystal standing upright, a broad bare-chested man sealed inside it standing with eyes closed and head bowed",
-   "opened": "the same violet crystal slab cracked open down the middle, its hollow inside empty",
-   "skills": [
-    "Magic",
-    "Mining",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Cartographer redrawing the ruins",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit woman in a sweat-damp shirt knotted at her midriff sitting cross-legged on a fallen block, a drawing board on her knees, her back half turned",
-   "opened": "the same fallen block with a drawing board of crossed-out maps left on it, nobody there",
-   "skills": [
-    "Negotiation",
-    "Lore",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Kneeling prophet",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad bearded man, bare-chested with violet paint smeared down his back, kneeling with his forehead pressed to a warped stone",
-   "opened": "the same broad man kneeling by the warped stone with his hands tied behind his back with rope",
-   "skills": [
-    "Intimidation",
-    "Spirit",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Tentacled fossil slab",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a tall slab of dark rock standing on end with a huge coiled fossil of a many-armed creature in its face",
-   "opened": "the same dark rock slab with the fossil chiselled out, a hollow coiled shape left in it",
-   "skills": [
-    "Mining",
-    "Lore",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Violet mushrooms on a column",
-   "holds": [
-    "goods"
-   ],
-   "type": "Forage",
-   "form": "object",
-   "size": "large",
-   "look": "a fallen column drum lying on its side, thick with clusters of pale mushrooms whose caps glow a soft violet",
-   "opened": "the same fallen column drum picked bare, only cut stubs left",
-   "skills": [
-    "Nature",
-    "Cooking",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Offerings before the monolith",
-   "holds": [
-    "item"
-   ],
-   "type": "Shrine",
-   "form": "object",
-   "size": "large",
-   "look": "a short black stone monolith with smooth faces, a little heap of old explorers' offerings at its foot: a brass locket, a compass and a leather-bound book",
-   "opened": "the same black monolith with nothing at its foot",
-   "skills": [
-    "Lore",
-    "Spirit",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Hollow of a giant shell",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "large",
-   "look": "a giant curled stone shell lying on its side, taller than a man, its dry hollow mouth lined with old blankets and a cold lamp",
-   "opened": "the same giant stone shell with the blankets in its hollow rumpled and the lamp burned out",
-   "skills": [
-    "Survival",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Floating boulders",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "large",
-   "look": "three grey boulders hanging still in the air in a cluster over a cracked stone base, small stones hanging among them",
-   "opened": "the same three boulders lying on the ground round the cracked base",
-   "skills": [
-    "Magic",
-    "Athletics",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Pulsing stone heart",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Blessing",
-   "form": "object",
-   "size": "medium",
-   "look": "a huge heart-shaped lump of warped stone on a low base, bright violet veins pulsing through it",
-   "opened": "the same heart-shaped stone with its violet veins dimmed to a faint glow",
-   "skills": [
-    "Magic",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Statue of many faces",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "medium",
-   "look": "a cracked grey statue of a cloaked figure with a cluster of faces where its head should be, each looking a different way",
-   "opened": "the same statue with its faces hidden under a sack tied on with rope",
-   "skills": [
-    "Spirit",
-    "Lore",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Knot of tentacles",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a towering knot of grey tentacles grown together out of a split rock into a living wall, suckers along their undersides",
-   "opened": "the same tentacles withered and slumped apart, a gap open through them",
-   "skills": [
-    "Melee",
-    "Magic",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Explorer's coat with something in it",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a long explorer's coat draped over a waist-high stone, the coat bulging, a grey tentacle tip curling out of one sleeve",
-   "opened": "the same long coat lying flat and empty over the stone, slit open",
-   "skills": [
-    "Melee",
-    "Ranged",
-    "Magic"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "The stair that turns wrong",
-   "look": "the walking ground is a broad stone landing, its deck filling the whole bottom quarter from edge to edge; behind it stairs climbing up and down at impossible angles, some upside down, violet glow at their far ends",
-   "curioTypes": [
-    "Lucky find",
-    "Rockfall",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Hall of leaning pillars",
-   "look": "the walking ground is a vast cracked floor of grey stone; behind it pillars far too tall leaning in different directions, tentacles reaching from cracks at their feet",
-   "curioTypes": [
-    "Lurker",
-    "Stash",
-    "Curse"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Plaza of eyes",
-   "look": "the walking ground is warped paving; behind it walls carved with huge staring eyes, some of them wet and real, half of them open",
-   "curioTypes": [
-    "Curse",
-    "Capture",
-    "Shrine",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Monolith field",
-   "look": "the walking ground is flat grey stone; behind it black monoliths standing at odd angles across a plain under a violet sky",
-   "curioTypes": [
-    "Shrine",
-    "Rockfall",
-    "Hire",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Gallery of warped carvings",
-   "look": "the walking ground is a long stone walk; behind it a wall of reliefs of shapes no people made, the stone bulging as if something pressed from behind",
-   "curioTypes": [
-    "Harvest",
-    "Lurker",
-    "Blessing"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Chasm bridge",
-   "look": "the walking ground is the broad stone deck of a bridge, its deck filling the whole bottom quarter from edge to edge; behind its far edge a deep chasm with violet light far below and ruins clinging to its far wall",
-   "curioTypes": [
-    "Barrier",
-    "Rescue",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Fossil terrace",
-   "look": "the walking ground is a terrace of cut stone; behind it a cliff of dark rock full of huge coiled fossils, broken steps climbing it",
-   "curioTypes": [
-    "Harvest",
-    "Forage",
-    "Rest spot"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Violet-lit vault",
-   "look": "the walking ground is the floor of a low vault; behind it crystal growths glowing violet in the walls and a ring of carved seats too big for people",
-   "curioTypes": [
-    "Rescue",
-    "Blessing",
-    "Forage",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Dead explorers' camp",
-   "look": "the walking ground is flattened grit; behind it two collapsed canvas tents, a cold fire ring, open crates and a tripod with a broken telescope",
-   "curioTypes": [
-    "Rest spot",
-    "Hire",
-    "Lucky find",
-    "Forage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Tidal steps",
-   "look": "the walking ground is a wet stone step; behind it steps going down into still dark water, tentacles curled on the lower steps, warped pillars rising from the water",
-   "curioTypes": [
-    "Lurker",
-    "Curse",
-    "Capture",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Drowned altar",
-   "look": "the walking ground is a wet stone causeway; behind it dark still water with a great altar of warped stone rising from it at one side, violet light from beneath, tentacles curling up the altar",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Great wrong hall",
-   "look": "the walking ground is a floor of huge grey blocks; behind it walls that meet at the wrong angles, a ceiling lost in the dark, staring eyes carved round a doorway at one side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Ruins",
+  "enemy": "Eldritch",
+  "location": "The elder ruins",
+  "curios": [
+    {
+      "name": "Coins in a wrong-angled cube",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high grey stone cube whose edges meet at wrong angles, one face hollowed out, a heap of ancient coins inside the hollow",
+      "opened": "the same wrong-angled stone cube with its hollow empty",
+      "skills": [
+        "Lore",
+        "Magic",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Box on an impossible stair",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a short flight of grey stone steps that turns back on itself in a loop that cannot be, a small sealed box resting on its top step",
+      "opened": "the same looping stone stair with its top step bare",
+      "skills": [
+        "Lore",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Man sealed in violet crystal",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a tall slab of clear violet crystal standing upright, a broad bare-chested man sealed inside it standing with eyes closed and head bowed",
+      "opened": "the same violet crystal slab cracked open down the middle, its hollow inside empty",
+      "skills": [
+        "Magic",
+        "Mining",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Cartographer redrawing the ruins",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a sweat-damp shirt knotted at her midriff sitting cross-legged on a fallen block, a drawing board on her knees, her back half turned",
+      "opened": "the same fallen block with a drawing board of crossed-out maps left on it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Lore",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Kneeling prophet",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bearded man, bare-chested with violet paint smeared down his back, kneeling with his forehead pressed to a warped stone",
+      "opened": "the same broad man kneeling by the warped stone with his hands tied behind his back with rope",
+      "skills": [
+        "Intimidation",
+        "Spirit",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Tentacled fossil slab",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a tall slab of dark rock standing on end with a huge coiled fossil of a many-armed creature in its face",
+      "opened": "the same dark rock slab with the fossil chiselled out, a hollow coiled shape left in it",
+      "skills": [
+        "Mining",
+        "Lore",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Violet mushrooms on a column",
+      "holds": [
+        "goods"
+      ],
+      "type": "Forage",
+      "form": "object",
+      "size": "large",
+      "look": "a fallen column drum lying on its side, thick with clusters of pale mushrooms whose caps glow a soft violet",
+      "opened": "the same fallen column drum picked bare, only cut stubs left",
+      "skills": [
+        "Nature",
+        "Cooking",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Offerings before the monolith",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "large",
+      "look": "a short black stone monolith with smooth faces, a little heap of old explorers' offerings at its foot: a brass locket, a compass and a leather-bound book",
+      "opened": "the same black monolith with nothing at its foot",
+      "skills": [
+        "Lore",
+        "Spirit",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Hollow of a giant shell",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a giant curled stone shell lying on its side, taller than a man, its dry hollow mouth lined with old blankets and a cold lamp",
+      "opened": "the same giant stone shell with the blankets in its hollow rumpled and the lamp burned out",
+      "skills": [
+        "Survival",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Floating boulders",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "three grey boulders hanging still in the air in a cluster over a cracked stone base, small stones hanging among them",
+      "opened": "the same three boulders lying on the ground round the cracked base",
+      "skills": [
+        "Magic",
+        "Athletics",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Pulsing stone heart",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge heart-shaped lump of warped stone on a low base, bright violet veins pulsing through it",
+      "opened": "the same heart-shaped stone with its violet veins dimmed to a faint glow",
+      "skills": [
+        "Magic",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Statue of many faces",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a cracked grey statue of a cloaked figure with a cluster of faces where its head should be, each looking a different way",
+      "opened": "the same statue with its faces hidden under a sack tied on with rope",
+      "skills": [
+        "Spirit",
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Knot of tentacles",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a towering knot of grey tentacles grown together out of a split rock into a living wall, suckers along their undersides",
+      "opened": "the same tentacles withered and slumped apart, a gap open through them",
+      "skills": [
+        "Melee",
+        "Magic",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Explorer's coat with something in it",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a long explorer's coat draped over a waist-high stone, the coat bulging, a grey tentacle tip curling out of one sleeve",
+      "opened": "the same long coat lying flat and empty over the stone, slit open",
+      "skills": [
+        "Melee",
+        "Ranged",
+        "Magic"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "The stair that turns wrong",
+      "look": "the walking ground is a broad stone landing, its deck filling the whole bottom quarter from edge to edge; behind it stairs climbing up and down at impossible angles, some upside down, violet glow at their far ends",
+      "curioTypes": [
+        "Lucky find",
+        "Rockfall",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hall of leaning pillars",
+      "look": "the walking ground is a vast cracked floor of grey stone; behind it pillars far too tall leaning in different directions, tentacles reaching from cracks at their feet",
+      "curioTypes": [
+        "Lurker",
+        "Stash",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Plaza of eyes",
+      "look": "the walking ground is warped paving; behind it walls carved with huge staring eyes, some of them wet and real, half of them open",
+      "curioTypes": [
+        "Curse",
+        "Capture",
+        "Shrine",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Monolith field",
+      "look": "the walking ground is flat grey stone; behind it black monoliths standing at odd angles across a plain under a violet sky",
+      "curioTypes": [
+        "Shrine",
+        "Rockfall",
+        "Hire",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Gallery of warped carvings",
+      "look": "the walking ground is a long stone walk; behind it a wall of reliefs of shapes no people made, the stone bulging as if something pressed from behind",
+      "curioTypes": [
+        "Harvest",
+        "Lurker",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Chasm bridge",
+      "look": "the walking ground is the broad stone deck of a bridge, its deck filling the whole bottom quarter from edge to edge; behind its far edge a deep chasm with violet light far below and ruins clinging to its far wall",
+      "curioTypes": [
+        "Barrier",
+        "Rescue",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fossil terrace",
+      "look": "the walking ground is a terrace of cut stone; behind it a cliff of dark rock full of huge coiled fossils, broken steps climbing it",
+      "curioTypes": [
+        "Harvest",
+        "Forage",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Violet-lit vault",
+      "look": "the walking ground is the floor of a low vault; behind it crystal growths glowing violet in the walls and a ring of carved seats too big for people",
+      "curioTypes": [
+        "Rescue",
+        "Blessing",
+        "Forage",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Dead explorers' camp",
+      "look": "the walking ground is flattened grit; behind it two collapsed canvas tents, a cold fire ring, open crates and a tripod with a broken telescope",
+      "curioTypes": [
+        "Rest spot",
+        "Hire",
+        "Lucky find",
+        "Forage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Tidal steps",
+      "look": "the walking ground is a wet stone step; behind it steps going down into still dark water, tentacles curled on the lower steps, warped pillars rising from the water",
+      "curioTypes": [
+        "Lurker",
+        "Curse",
+        "Capture",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Drowned altar",
+      "look": "the walking ground is a wet stone causeway; behind it dark still water with a great altar of warped stone rising from it at one side, violet light from beneath, tentacles curling up the altar",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Great wrong hall",
+      "look": "the walking ground is a floor of huge grey blocks; behind it walls that meet at the wrong angles, a ceiling lost in the dark, staring eyes carved round a doorway at one side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {}
 }

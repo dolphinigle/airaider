@@ -1,384 +1,397 @@
 {
- "locationType": "Settlement",
- "enemy": "Tribesmen",
- "location": "The frontier post",
- "curios": [
-  {
-   "name": "Coin bag in a pelt bundle",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a tied bundle of glossy beaver pelts on a trade table, a heavy coin bag tucked inside the fur",
-   "opened": "the same bundle of pelts untied and spread on the table, the coin bag gone",
-   "skills": [
-    "Negotiation",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Box on a dog travois",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a dog travois of two long poles lashed with hide, a sealed iron-bound coffer strapped among bundles on it, a shaggy grey dog lying in its harness",
-   "opened": "the same travois with its straps undone and the coffer gone, the dog still lying in its harness",
-   "skills": [
-    "Animal Handling",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Trapper bound to a painted pole",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad bare-chested hairy man sitting bound to a short painted pole beside a big hide war drum, his head hung so his long hair hides his face",
-   "opened": "the same painted pole with cut rawhide cords at its foot beside the drum, nobody there",
-   "skills": [
-    "Negotiation",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Scout between masters",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad muscular bare-chested man in buckskin leggings with painted arms, sitting cross-legged on a spread hide, beads in his long hair, his face turned away",
-   "opened": "the same spread hide with a string of beads left on it, nobody there",
-   "skills": [
-    "Negotiation",
-    "Survival",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Pole-painter at work",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit curvy woman in a fringed buckskin top with a bare midriff, kneeling at a short wooden pole and painting red bands on it with her fingers, a bowl of red paint beside her",
-   "opened": "the same woman kneeling by the painted pole with her hands tied behind her back, the bowl of red paint on the ground",
-   "skills": [
-    "Roguery",
-    "Intimidation",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Bundle of great feathers",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a tall tied bundle of huge black-and-white eagle feathers standing upright in a painted clay pot",
-   "opened": "the same painted pot with only two feathers left standing in it",
-   "skills": [
-    "Nature",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Trade-goods stack",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "medium",
-   "look": "a stack of trade barrels and twists of dried tobacco leaf, a bolt of red trade cloth and a sack of glass beads on top",
-   "opened": "the same spot with one empty barrel and a few spilled beads",
-   "skills": [
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Chief's pipe on a stand",
-   "holds": [
-    "item"
-   ],
-   "type": "Shrine",
-   "form": "object",
-   "size": "medium",
-   "look": "a long carved pipe hung with feathers laid across a forked wooden stand, a small beaded pouch tied to the stand",
-   "opened": "the same forked stand with the pipe laid across it, the beaded pouch gone",
-   "skills": [
-    "Spirit",
-    "Negotiation",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Herb-woman of the post",
-   "holds": [
-    "healing"
-   ],
-   "type": "Healer",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a beaded buckskin dress with a low neck sitting on a hide beside a stone bowl of smouldering sage and pots of salve, her face hidden by long black hair",
-   "opened": "the same hide with the sage bowl burned out and the salve pots empty, nobody there",
-   "skills": [
-    "Doctor",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Rattlesnakes in the woodpile",
-   "holds": [
-    "injure"
-   ],
-   "type": "Vermin",
-   "form": "object",
-   "size": "medium",
-   "look": "a stacked cord of split firewood, three rattlesnakes coiled among the logs with their tails raised",
-   "opened": "the same woodpile with its logs pulled down into a scattered heap, the snakes gone",
-   "skills": [
-    "Animal Handling",
-    "Nature",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Trade tomahawk rack",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "a wooden rack hung with new iron tomahawks, hunting knives on cords and a coil of bowstrings",
-   "opened": "the same rack with half its hooks empty",
-   "skills": [
-    "Smithing",
-    "Negotiation",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Flea-ridden trade blankets",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Sickness",
-   "form": "object",
-   "size": "medium",
-   "look": "a tall stack of grey trade blankets on a crate, stained and crawling with fleas",
-   "opened": "the same crate with the blankets gone, a scorch ring where they were burned beside it",
-   "skills": [
-    "Tailoring",
-    "Doctor",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Wall of fur bales",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a chest-high wall of stacked fur bales lashed together with rawhide, a painted pole stuck in the top",
-   "opened": "the same fur bales pulled apart, a gap through the middle",
-   "skills": [
-    "Athletics",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Wolf hide on a hoop",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a grey wolf pelt laced into a big wooden hoop frame, its head still on, yellow eyes open and its ribs swelled as if it still breathes",
-   "opened": "the same hoop frame with its lacing cut, the pelt fallen in a heap below it",
-   "skills": [
-    "Animal Handling",
-    "Melee",
-    "Survival"
-   ]
+  "locationType": "Settlement",
+  "enemy": "Tribesmen",
+  "location": "The frontier post",
+  "curios": [
+    {
+      "name": "Coin bag in a pelt bundle",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a tied bundle of glossy beaver pelts on a trade table, a heavy coin bag tucked inside the fur",
+      "opened": "the same bundle of pelts untied and spread on the table, the coin bag gone",
+      "skills": [
+        "Negotiation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Box on a dog travois",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a dog travois of two long poles lashed with hide, a sealed iron-bound coffer strapped among bundles on it, a shaggy grey dog lying in its harness",
+      "opened": "the same travois with its straps undone and the coffer gone, the dog still lying in its harness",
+      "skills": [
+        "Animal Handling",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Trapper bound to a painted pole",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bare-chested hairy man sitting bound to a short painted pole beside a big hide war drum, his head hung so his long hair hides his face",
+      "opened": "the same painted pole with cut rawhide cords at its foot beside the drum, nobody there",
+      "skills": [
+        "Negotiation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Scout between masters",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad muscular bare-chested man in buckskin leggings with painted arms, sitting cross-legged on a spread hide, beads in his long hair, his face turned away",
+      "opened": "the same spread hide with a string of beads left on it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Survival",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Pole-painter at work",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit curvy woman in a fringed buckskin top with a bare midriff, kneeling at a short wooden pole and painting red bands on it with her fingers, a bowl of red paint beside her",
+      "opened": "the same woman kneeling by the painted pole with her hands tied behind her back, the bowl of red paint on the ground",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Bundle of great feathers",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall tied bundle of huge black-and-white eagle feathers standing upright in a painted clay pot",
+      "opened": "the same painted pot with only two feathers left standing in it",
+      "skills": [
+        "Nature",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Trade-goods stack",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a stack of trade barrels and twists of dried tobacco leaf, a bolt of red trade cloth and a sack of glass beads on top",
+      "opened": "the same spot with one empty barrel and a few spilled beads",
+      "skills": [
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Chief's pipe on a stand",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a long carved pipe hung with feathers laid across a forked wooden stand, a small beaded pouch tied to the stand",
+      "opened": "the same forked stand with the pipe laid across it, the beaded pouch gone",
+      "skills": [
+        "Spirit",
+        "Negotiation",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Herb-woman of the post",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a beaded buckskin dress with a low neck sitting on a hide beside a stone bowl of smouldering sage and pots of salve, her face hidden by long black hair",
+      "opened": "the same hide with the sage bowl burned out and the salve pots empty, nobody there",
+      "skills": [
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Rattlesnakes in the woodpile",
+      "holds": [
+        "injure"
+      ],
+      "type": "Vermin",
+      "form": "object",
+      "size": "medium",
+      "look": "a stacked cord of split firewood, three rattlesnakes coiled among the logs with their tails raised",
+      "opened": "the same woodpile with its logs pulled down into a scattered heap, the snakes gone",
+      "skills": [
+        "Animal Handling",
+        "Nature",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Trade tomahawk rack",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden rack hung with new iron tomahawks, hunting knives on cords and a coil of bowstrings",
+      "opened": "the same rack with half its hooks empty",
+      "skills": [
+        "Smithing",
+        "Negotiation",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Flea-ridden trade blankets",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall stack of grey trade blankets on a crate, stained and crawling with fleas",
+      "opened": "the same crate with the blankets gone, a scorch ring where they were burned beside it",
+      "skills": [
+        "Tailoring",
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Wall of fur bales",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a chest-high wall of stacked fur bales lashed together with rawhide, a painted pole stuck in the top",
+      "opened": "the same fur bales pulled apart, a gap through the middle",
+      "skills": [
+        "Athletics",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Wolf hide on a hoop",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a grey wolf pelt laced into a big wooden hoop frame, its head still on, yellow eyes open and its ribs swelled as if it still breathes",
+      "opened": "the same hoop frame with its lacing cut, the pelt fallen in a heap below it",
+      "skills": [
+        "Animal Handling",
+        "Melee",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Trading post porch",
+      "look": "the walking ground is the plank boardwalk before the trading post; behind it the log store with pelts nailed to its walls, barrels and a scale by the door, a painted pole at the corner",
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Main street",
+      "look": "the walking ground is the rutted mud of the main street; behind it log stores and hide huts side by side, a hitching rail, bone fetishes hung from the eaves",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hide hut camp",
+      "look": "the walking ground is trodden grass among hide huts; behind it painted hide huts with smoke from their tops, drying racks of meat, a dog asleep in a doorway",
+      "curioTypes": [
+        "Capture",
+        "Healer",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Painted pole ring",
+      "look": "the walking ground is bare packed earth; behind it a ring of tall painted poles hung with feathers and bone fetishes, a fire pit at one side",
+      "curioTypes": [
+        "Rescue",
+        "Capture",
+        "Shrine"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Corrals",
+      "look": "the walking ground is a dusty lane between pole corrals; behind it painted ponies in the corrals, a water trough, saddles on the top rail",
+      "curioTypes": [
+        "Lucky find",
+        "Vermin",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fur press yard",
+      "look": "the walking ground is the trodden yard of the fur press; behind it a big timber fur press, bales stacked for the boats, stretched hides on frames",
+      "curioTypes": [
+        "Storage",
+        "Barrier",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Smithy",
+      "look": "the walking ground is the cinder floor of the post smithy; behind it a forge, trade axes and traps hanging from the beams, a woodpile against the back wall",
+      "curioTypes": [
+        "Arms cache",
+        "Stash",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "River landing",
+      "look": "the walking ground is the plank landing by the river, filling the whole bottom quarter from edge to edge; behind it canoes drawn up, a moored keelboat, the far bank's forest",
+      "curioTypes": [
+        "Healer",
+        "Harvest",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Medicine lodge",
+      "look": "the walking ground is the swept earth floor of a large lodge; behind it hanging herbs and bundles, painted hides on the walls, a smoke hole with light falling through",
+      "curioTypes": [
+        "Healer",
+        "Shrine",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Saloon",
+      "look": "the walking ground is the sawdust floor of the saloon; behind it the bar with bottles, a mirror, a war drum someone traded in the corner, trophy antlers on the wall",
+      "curioTypes": [
+        "Hire",
+        "Arms cache",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Stockade wall walk",
+      "look": "the walking ground is the plank wall walk inside the stockade, filling the whole bottom quarter from edge to edge; behind the sharpened log points the plains far below, smoke from a far camp",
+      "curioTypes": [],
+      "hosts": [
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "War drum circle",
+      "look": "the walking ground is trampled earth in the gathering ground; behind it great hide war drums in a ring at both sides, painted poles, a bonfire laid at one side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Chieftain's longhall",
+      "look": "the walking ground is the swept earth floor of the longhall; behind it carved posts holding the roof, painted hides and shields on the walls, a raised seat of furs at one side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {
+    "Vermin": "a nest or swarm of stinging or biting creatures: bats, wasps, rats, crows, gulls, snakes (injure; the image model refuses rigged weapons, E-0398 v25)"
   }
- ],
- "rooms": [
-  {
-   "name": "Trading post porch",
-   "look": "the walking ground is the plank boardwalk before the trading post; behind it the log store with pelts nailed to its walls, barrels and a scale by the door, a painted pole at the corner",
-   "curioTypes": [
-    "Stash",
-    "Storage",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Main street",
-   "look": "the walking ground is the rutted mud of the main street; behind it log stores and hide huts side by side, a hitching rail, bone fetishes hung from the eaves",
-   "curioTypes": [
-    "Lucky find",
-    "Barrier",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Hide hut camp",
-   "look": "the walking ground is trodden grass among hide huts; behind it painted hide huts with smoke from their tops, drying racks of meat, a dog asleep in a doorway",
-   "curioTypes": [
-    "Capture",
-    "Healer",
-    "Sickness"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Painted pole ring",
-   "look": "the walking ground is bare packed earth; behind it a ring of tall painted poles hung with feathers and bone fetishes, a fire pit at one side",
-   "curioTypes": [
-    "Rescue",
-    "Capture",
-    "Shrine"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Corrals",
-   "look": "the walking ground is a dusty lane between pole corrals; behind it painted ponies in the corrals, a water trough, saddles on the top rail",
-   "curioTypes": [
-    "Lucky find",
-    "Vermin",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Fur press yard",
-   "look": "the walking ground is the trodden yard of the fur press; behind it a big timber fur press, bales stacked for the boats, stretched hides on frames",
-   "curioTypes": [
-    "Storage",
-    "Barrier",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Smithy",
-   "look": "the walking ground is the cinder floor of the post smithy; behind it a forge, trade axes and traps hanging from the beams, a woodpile against the back wall",
-   "curioTypes": [
-    "Arms cache",
-    "Stash",
-    "Vermin"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "River landing",
-   "look": "the walking ground is the plank landing by the river, filling the whole bottom quarter from edge to edge; behind it canoes drawn up, a moored keelboat, the far bank's forest",
-   "curioTypes": [
-    "Healer",
-    "Harvest",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Medicine lodge",
-   "look": "the walking ground is the swept earth floor of a large lodge; behind it hanging herbs and bundles, painted hides on the walls, a smoke hole with light falling through",
-   "curioTypes": [
-    "Healer",
-    "Shrine",
-    "Sickness"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Saloon",
-   "look": "the walking ground is the sawdust floor of the saloon; behind it the bar with bottles, a mirror, a war drum someone traded in the corner, trophy antlers on the wall",
-   "curioTypes": [
-    "Hire",
-    "Arms cache",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Stockade wall walk",
-   "look": "the walking ground is the plank wall walk inside the stockade, filling the whole bottom quarter from edge to edge; behind the sharpened log points the plains far below, smoke from a far camp",
-   "curioTypes": [],
-   "hosts": [
-    "fight"
-   ]
-  },
-  {
-   "name": "War drum circle",
-   "look": "the walking ground is trampled earth in the gathering ground; behind it great hide war drums in a ring at both sides, painted poles, a bonfire laid at one side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Chieftain's longhall",
-   "look": "the walking ground is the swept earth floor of the longhall; behind it carved posts holding the roof, painted hides and shields on the walls, a raised seat of furs at one side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {
-  "Vermin": "a nest or swarm of stinging or biting creatures: bats, wasps, rats, crows, gulls, snakes (injure; the image model refuses rigged weapons, E-0398 v25)"
- }
 }

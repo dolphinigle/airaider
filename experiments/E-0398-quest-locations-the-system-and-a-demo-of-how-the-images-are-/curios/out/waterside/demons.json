@@ -1,364 +1,376 @@
 {
- "locationType": "Waterside",
- "enemy": "Demons",
- "location": "The boiling lake",
- "curios": [
-  {
-   "name": "Toll brazier of coins",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high horned iron brazier on three clawed feet, its bowl of cold black coals heaped with gold and silver coins, a red sigil glowing on its side",
-   "opened": "the same horned brazier with only cold black coals in its bowl, the sigil dark",
-   "skills": [
-    "Roguery",
-    "Spirit",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Box in a cracked sulphur egg",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high hollow egg-shaped crust of bright yellow sulphur cracked open down one side, a small sealed iron box sitting inside it, steam wisping from the crack",
-   "opened": "the same cracked sulphur egg with its hollow inside empty, yellow crumbs at its foot",
-   "skills": [
-    "Mining",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Bather chained in the scalding tub",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "large",
-   "look": "a muscular, hairy-chested man sitting in a big iron tub of steaming water up to his chest, chained by both wrists to its rim, red-flushed skin, head bowed and face hidden",
-   "opened": "the same iron tub of steaming water with the chains broken and hanging over its rim, nobody in it",
-   "skills": [
-    "Smithing",
-    "Magic",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Pact-broker at her ledger",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a low-cut red velvet bodice sitting at a small iron table, a thick ledger open before her, a quill in her hand and a red candle burning, small horns in her dark hair",
-   "opened": "the same woman sitting in her chair at the iron table, tied to it with rope round her wrists and ankles, a cloth gag in her mouth, the ledger shut",
-   "skills": [
-    "Negotiation",
-    "Intimidation",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Red sulphur pillar",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a man-high pillar of jagged red and orange sulphur crystals growing out of a crusted grey mound, wisps of steam rising off it",
-   "opened": "the same crusted mound with the crystal pillar broken off to a stump, red crystal chips round it",
-   "skills": [
-    "Mining",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Sinners' baggage heap",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a heap of travel trunks, bundled clothes, rolled carpets and wine jars taken from the damned, scorched at the edges, chains coiled over it",
-   "opened": "the same spot with a single scorched trunk left lying open and empty, the chains on the ground",
-   "skills": [
-    "Negotiation",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Imp in a bell jar",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a tall glass bell jar on a black iron stand, a tiny red imp curled asleep inside it on a velvet cushion, a brass key in the stand's lock",
-   "opened": "the same glass bell jar on its stand, lifted off and set beside it, the velvet cushion empty",
-   "skills": [
-    "Magic",
-    "Lore",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Fire-lily pot",
-   "holds": [
-    "healing"
-   ],
-   "type": "Remedy",
-   "form": "object",
-   "size": "medium",
-   "look": "a cracked black basalt pot holding a clump of tall red fire-lilies, their cups brimming with a golden nectar, cool dew beaded on their leaves",
-   "opened": "the same basalt pot with the fire-lilies drooping, their cups drunk dry",
-   "skills": [
-    "Nature",
-    "Doctor",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Scalding geyser cone",
-   "holds": [
-    "injure"
-   ],
-   "type": "Exposure",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high cone of crusted white and orange mineral, boiling water bubbling up out of its mouth, a jet of steam above it",
-   "opened": "the same mineral cone with a flat stone wedged over its mouth, only a wisp of steam leaking",
-   "skills": [
-    "Nature",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Red-hot blade rack",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "large",
-   "look": "a black iron rack of jagged swords and axes glowing red-hot along their edges, standing over a trough of embers, chains hung from its frame",
-   "opened": "the same iron rack with half its blades gone, the embers under it dimmed",
-   "skills": [
-    "Smithing",
-    "Melee",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Sigil chain post",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "medium",
-   "look": "a charred wooden post wound round and round with heavy chains, red sigils glowing on every link, a horned skull nailed on top",
-   "opened": "the same charred post with its chains broken and heaped at its foot, the sigils gone dark",
-   "skills": [
-    "Spirit",
-    "Smithing",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Brazier gate",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "two huge horned iron braziers standing a little apart, a sheet of roaring red fire stretched between them, chains linking their feet",
-   "opened": "the same two horned braziers with their fires out and smoking, the chain between them broken",
-   "skills": [
-    "Magic",
-    "Alchemy",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Horns above the cauldron rim",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "large",
-   "look": "a huge iron cauldron of steaming red water, a pair of curling black horns and two glowing eyes just above the rim, a clawed hand gripping the edge",
-   "opened": "the same iron cauldron with its steaming water still, the clawed hand and horns gone, a broken horn tip on the rim",
-   "skills": [
-    "Melee",
-    "Ranged",
-    "Intimidation"
-   ]
+  "locationType": "Waterside",
+  "enemy": "Demons",
+  "location": "The boiling lake",
+  "curios": [
+    {
+      "name": "Toll brazier of coins",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high horned iron brazier on three clawed feet, its bowl of cold black coals heaped with gold and silver coins, a red sigil glowing on its side",
+      "opened": "the same horned brazier with only cold black coals in its bowl, the sigil dark",
+      "skills": [
+        "Roguery",
+        "Spirit",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Box in a cracked sulphur egg",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high hollow egg-shaped crust of bright yellow sulphur cracked open down one side, a small sealed iron box sitting inside it, steam wisping from the crack",
+      "opened": "the same cracked sulphur egg with its hollow inside empty, yellow crumbs at its foot",
+      "skills": [
+        "Mining",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Prisoner by the scalding tub",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a muscular man in a wet shirt sitting on the rim of a big iron tub of steaming water, iron cuffs on his wrists, head bowed and face hidden",
+      "opened": "the same big iron tub of steaming water with open iron cuffs on its rim, nobody there",
+      "skills": [
+        "Smithing",
+        "Magic",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Pact-broker at her ledger",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a woman in a red velvet coat sitting at a small iron table, a thick ledger open before her, a quill in her hand and a red candle burning, small horns in her dark hair",
+      "opened": "the same woman sitting at the iron table with her wrists roped together in front of her, the ledger shut",
+      "skills": [
+        "Negotiation",
+        "Intimidation",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Red sulphur pillar",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high pillar of jagged red and orange sulphur crystals growing out of a crusted grey mound, wisps of steam rising off it",
+      "opened": "the same crusted mound with the crystal pillar broken off to a stump, red crystal chips round it",
+      "skills": [
+        "Mining",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Sinners' baggage heap",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a heap of travel trunks, bundled clothes, rolled carpets and wine jars taken from the damned, scorched at the edges, chains coiled over it",
+      "opened": "the same spot with a single scorched trunk left lying open and empty, the chains on the ground",
+      "skills": [
+        "Negotiation",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Imp in a bell jar",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall glass bell jar on a black iron stand, a tiny red imp curled asleep inside it on a velvet cushion, a brass key in the stand's lock",
+      "opened": "the same glass bell jar on its stand, lifted off and set beside it, the velvet cushion empty",
+      "skills": [
+        "Magic",
+        "Lore",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Fire-lily pot",
+      "holds": [
+        "healing"
+      ],
+      "type": "Remedy",
+      "form": "object",
+      "size": "medium",
+      "look": "a cracked black basalt pot holding a clump of tall red fire-lilies, their cups brimming with a golden nectar, cool dew beaded on their leaves",
+      "opened": "the same basalt pot with the fire-lilies drooping, their cups drunk dry",
+      "skills": [
+        "Nature",
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Scalding geyser cone",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high cone of crusted white and orange mineral, boiling water bubbling up out of its mouth, a jet of steam above it",
+      "opened": "the same mineral cone with a flat stone wedged over its mouth, only a wisp of steam leaking",
+      "skills": [
+        "Nature",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Red-hot blade rack",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "large",
+      "look": "a black iron rack of jagged swords and axes glowing red-hot along their edges, standing over a trough of embers, chains hung from its frame",
+      "opened": "the same iron rack with half its blades gone, the embers under it dimmed",
+      "skills": [
+        "Smithing",
+        "Melee",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Sigil chain post",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a charred wooden post wound round and round with heavy chains, red sigils glowing on every link, a horned skull nailed on top",
+      "opened": "the same charred post with its chains broken and heaped at its foot, the sigils gone dark",
+      "skills": [
+        "Spirit",
+        "Smithing",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Brazier gate",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "two huge horned iron braziers standing a little apart, a sheet of roaring red fire stretched between them, chains linking their feet",
+      "opened": "the same two horned braziers with their fires out and smoking, the chain between them broken",
+      "skills": [
+        "Magic",
+        "Alchemy",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Horns above the cauldron rim",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a huge iron cauldron of steaming red water, a pair of curling black horns and two glowing eyes just above the rim, a clawed hand gripping the edge",
+      "opened": "the same iron cauldron with its steaming water still, the clawed hand and horns gone, a broken horn tip on the rim",
+      "skills": [
+        "Melee",
+        "Ranged",
+        "Intimidation"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Sulphur shore",
+      "look": "the walking ground is cracked yellow-crusted rock; behind it the boiling lake steaming under a red sky, bubbles bursting on its surface",
+      "curioTypes": [
+        "Lucky find",
+        "Exposure",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Chain landing",
+      "look": "the walking ground is the charred plank deck of a landing stage, filling the bottom quarter from edge to edge; behind it chains hanging from iron posts into the boiling water, a hellfire brazier at each end",
+      "curioTypes": [
+        "Rescue",
+        "Barrier",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Horned arch",
+      "look": "the walking ground is charred black ground; behind it a horned iron arch with red sigils at one side, braziers either side, the steaming lake beyond",
+      "curioTypes": [
+        "Stash",
+        "Barrier",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Geyser field",
+      "look": "the walking ground is a crust of grey mineral; behind it hissing vents and spouting geysers, steam rising against the red sky",
+      "curioTypes": [
+        "Exposure",
+        "Harvest",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Pact pavilion",
+      "look": "the walking ground is a red rug laid over black stone; behind it a pavilion of red silk on iron poles, a long table with candles and ledgers",
+      "curioTypes": [
+        "Capture",
+        "Cabinet",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sinner pens",
+      "look": "the walking ground is charred earth; behind it iron cages and chained posts in rows, cauldrons steaming at the sides",
+      "curioTypes": [
+        "Rescue",
+        "Storage",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Basalt columns",
+      "look": "the walking ground is the flat tops of black basalt columns, filling the bottom quarter from edge to edge; behind it taller columns rising in steps, steam drifting between them",
+      "curioTypes": [
+        "Remedy",
+        "Lurker",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Scalding terraces",
+      "look": "the walking ground is a ledge of stained stone; behind it terraced pools of steaming red and orange water, dead trees white with crust",
+      "curioTypes": [
+        "Remedy",
+        "Exposure",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Forge of chains",
+      "look": "the walking ground is iron-plated stone; behind it a great forge glowing red, anvils and heaps of chain, hooks hanging from a beam",
+      "curioTypes": [
+        "Arms cache",
+        "Cabinet",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Ash dunes",
+      "look": "the walking ground is a track over grey ash; behind it dunes of ash and cinder, charred bones half buried, the red sky low over them",
+      "curioTypes": [
+        "Storage",
+        "Barrier",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Black rock causeway",
+      "look": "the walking ground is a causeway of cooled black rock, filling the bottom quarter from edge to edge; behind it the boiling lake glowing red under the steam, horned braziers at the sides",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "The burning rift",
+      "look": "the walking ground is scorched rock before the rift; behind it a great crack splitting the ground, red fire roaring up from below at the left side, chains anchored in the rock at the right side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {
+    "Remedy": "a natural cure to take where it grows or is kept: a seaweed poultice tub, fire-lilies, aloe (healing that is neither water, a rest nor a person)"
   }
- ],
- "rooms": [
-  {
-   "name": "Sulphur shore",
-   "look": "the walking ground is cracked yellow-crusted rock; behind it the boiling lake steaming under a red sky, bubbles bursting on its surface",
-   "curioTypes": [
-    "Lucky find",
-    "Exposure",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Chain landing",
-   "look": "the walking ground is the charred plank deck of a landing stage, filling the bottom quarter from edge to edge; behind it chains hanging from iron posts into the boiling water, a hellfire brazier at each end",
-   "curioTypes": [
-    "Rescue",
-    "Barrier",
-    "Curse"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Horned arch",
-   "look": "the walking ground is charred black ground; behind it a horned iron arch with red sigils at one side, braziers either side, the steaming lake beyond",
-   "curioTypes": [
-    "Stash",
-    "Barrier",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Geyser field",
-   "look": "the walking ground is a crust of grey mineral; behind it hissing vents and spouting geysers, steam rising against the red sky",
-   "curioTypes": [
-    "Exposure",
-    "Harvest",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Pact pavilion",
-   "look": "the walking ground is a red rug laid over black stone; behind it a pavilion of red silk on iron poles, a long table with candles and ledgers",
-   "curioTypes": [
-    "Capture",
-    "Cabinet",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Sinner pens",
-   "look": "the walking ground is charred earth; behind it iron cages and chained posts in rows, cauldrons steaming at the sides",
-   "curioTypes": [
-    "Rescue",
-    "Storage",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Basalt columns",
-   "look": "the walking ground is the flat tops of black basalt columns, filling the bottom quarter from edge to edge; behind it taller columns rising in steps, steam drifting between them",
-   "curioTypes": [
-    "Remedy",
-    "Lurker",
-    "Curse"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Scalding terraces",
-   "look": "the walking ground is a ledge of stained stone; behind it terraced pools of steaming red and orange water, dead trees white with crust",
-   "curioTypes": [
-    "Remedy",
-    "Exposure",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Forge of chains",
-   "look": "the walking ground is iron-plated stone; behind it a great forge glowing red, anvils and heaps of chain, hooks hanging from a beam",
-   "curioTypes": [
-    "Arms cache",
-    "Cabinet",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Ash dunes",
-   "look": "the walking ground is a track over grey ash; behind it dunes of ash and cinder, charred bones half buried, the red sky low over them",
-   "curioTypes": [
-    "Storage",
-    "Barrier",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Black rock causeway",
-   "look": "the walking ground is a causeway of cooled black rock, filling the bottom quarter from edge to edge; behind it the boiling lake glowing red under the steam, horned braziers at the sides",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "The burning rift",
-   "look": "the walking ground is scorched rock before the rift; behind it a great crack splitting the ground, red fire roaring up from below at the left side, chains anchored in the rock at the right side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {
-  "Remedy": "a natural cure to take where it grows or is kept: a seaweed poultice tub, fire-lilies, aloe (healing that is neither water, a rest nor a person)"
- }
 }

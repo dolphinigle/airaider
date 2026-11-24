@@ -1,33 +1,376 @@
 {
- "locationType": "Wilderness", "enemy": "Dragons", "location": "The scorched forest",
- "curios": [
-  {"name": "Kobold gold basket", "holds": ["gold"], "type": "Stash", "form": "object", "size": "small", "look": "a big round woven basket brimming with gold coins and golden cups, a small wooden rake leaning in it", "opened": "the same woven basket empty, the rake lying across its rim", "skills": ["Roguery", "Negotiation"]},
-  {"name": "Melted knight's armour", "holds": ["lootbox"], "type": "Lucky find", "form": "object", "size": "medium", "look": "a melted, blackened suit of armour slumped sitting on the ground, a small sealed box clutched in its gauntlets", "opened": "the same melted armour with its gauntlets prised open and empty", "skills": ["Smithing", "Athletics"]},
-  {"name": "Chained dragon-slayer", "holds": ["recruit"], "type": "Rescue", "form": "person", "size": "medium", "look": "a huge bare-chested muscular knight, soot on his skin, sitting chained by one ankle to a scorched boulder, his helm on the ground, head bowed and hair over his face", "opened": "the same scorched boulder with a broken chain hanging from it and the helm left behind, nobody there", "skills": ["Smithing", "Roguery", "Leadership"]},
-  {"name": "Hoard keeper asleep on the coins", "holds": ["captive"], "type": "Capture", "form": "person", "size": "medium", "look": "a curvy woman in a red bodice trimmed with dragon scales asleep curled on a small heap of gold coins, her head on her arm, eyes closed, lips parted", "opened": "the same woman sitting on the coin heap, wrists roped behind her and ankles tied, a cloth gag in her mouth, glaring", "skills": ["Roguery", "Alchemy"]},
-  {"name": "Shed claw", "holds": ["material"], "type": "Harvest", "form": "object", "size": "medium", "look": "a huge curved black claw sheath shed by a dragon, as long as a man, lying on a slab of scorched rock", "opened": "the same slab of scorched rock with the claw sawn in half, one half gone", "skills": ["Crafting", "Lore", "Smithing"]},
-  {"name": "Kobold pack frame", "holds": ["goods"], "type": "Storage", "form": "object", "size": "medium", "look": "a small wooden pack frame stacked with charcoal sacks, strings of dried meat and copper pots", "opened": "the same pack frame stripped bare, its cords hanging", "skills": ["Negotiation", "Cooking"]},
-  {"name": "Kobold trinket shelf", "holds": ["item"], "type": "Cabinet", "form": "object", "size": "medium", "look": "a crooked shelf of scorched planks set on stones, glass jars, a polished dragon-tooth charm and a small jewelled flask on it", "opened": "the same crooked shelf with the charm and the flask gone, the jars pushed aside", "skills": ["Lore", "Artistry"]},
-  {"name": "Hot spring ring", "holds": ["healing"], "type": "Spring", "form": "object", "size": "medium", "look": "a ring of black rocks holding a steaming pool of clear hot water", "opened": "the same ring of black rocks, its water low and still", "skills": ["Doctor", "Nature"]},
-  {"name": "Smouldering charcoal mound", "holds": ["injure"], "type": "Exposure", "form": "object", "size": "large", "look": "a dome-shaped mound of smouldering charcoal, glowing orange cracks in it, smoke rising", "opened": "the same mound raked flat and dark, steam rising", "skills": ["Survival", "Athletics"]},
-  {"name": "Kobold dragon idol", "holds": ["strengthen"], "type": "Blessing", "form": "object", "size": "medium", "look": "a kobold-carved wooden dragon idol daubed red, a bowl of glowing coals before it", "opened": "the same wooden dragon idol with a fresh offering of meat laid in the bowl", "skills": ["Spirit", "Negotiation"]},
-  {"name": "Dragon dung heap", "holds": ["weaken"], "type": "Foul air", "form": "object", "size": "medium", "look": "a heap of cracked, crusted dragon dung steaming yellow fumes", "opened": "the same dung heap buried under a mound of ash", "skills": ["Alchemy", "Nature"]},
-  {"name": "Kobold scrap barricade", "holds": ["gate"], "type": "Barrier", "form": "object", "size": "large", "look": "a barricade of scrap shields, pots and sharpened stakes lashed together across the way", "opened": "the same barricade pulled apart, a gap through its middle", "skills": ["Negotiation", "Melee", "Leadership"]},
-  {"name": "Wyrmling's nest", "holds": ["wound"], "type": "Lurker", "form": "object", "size": "medium", "look": "a young red wyrmling curled in a nest of charred branches, eyes open", "opened": "the same nest of charred branches with the wyrmling asleep in it, its eyes shut", "skills": ["Animal Handling", "Melee", "Ranged"]}
- ],
- "rooms": [
-  {"name": "Ash road", "look": "the walking ground is a grey ash track; behind it burned black trunks, huge claw marks on a rock", "curioTypes": ["Lucky find", "Exposure", "Barrier", "Foul air"], "hosts": ["curio", "fight"]},
-  {"name": "Gold roost", "look": "the walking ground is scorched rock; behind it a great heap of gold in a hollow ringed by charred trees, bones and armour among the coins", "curioTypes": [], "hosts": ["fight", "boss"]},
-  {"name": "Lightning oak", "look": "the walking ground is root-ridged ash; behind it a vast split oak struck by lightning, a huge nest of charred trunks in its crown", "curioTypes": [], "hosts": ["fight", "boss"]},
-  {"name": "Kobold huts", "look": "the walking ground is trampled earth; behind it a cluster of small domed huts of mud and bone, drying racks", "curioTypes": ["Stash", "Storage", "Capture", "Cabinet"], "hosts": ["curio", "fight"]},
-  {"name": "Scale field", "look": "the walking ground is cracked black rock; behind it scattered shed scales glinting among scorched boulders", "curioTypes": ["Harvest", "Lucky find", "Lurker"], "hosts": ["curio", "fight"]},
-  {"name": "Hot springs", "look": "the walking ground is warm wet rock; behind it steaming pools among charred trees", "curioTypes": ["Spring", "Foul air", "Harvest"], "hosts": ["curio", "fight"]},
-  {"name": "Burned village", "look": "the walking ground is a cobbled lane; behind it burned-out cottages and a scorched well", "curioTypes": ["Rescue", "Storage", "Exposure"], "hosts": ["curio", "fight"]},
-  {"name": "Kobold shrine", "look": "the walking ground is ash-swept stone; behind it a crude dragon statue of mud and bones, candles at its feet", "curioTypes": ["Blessing", "Cabinet", "Stash"], "hosts": ["curio", "fight"]},
-  {"name": "Charcoal grove", "look": "the walking ground is soft ash; behind it charred stumps and smouldering mounds", "curioTypes": ["Exposure", "Lurker", "Barrier"], "hosts": ["curio", "fight"]},
-  {"name": "Knights' last stand", "look": "the walking ground is scorched grass; behind it melted armour and broken lances, a burned banner on a pole", "curioTypes": ["Lucky find", "Rescue", "Blessing"], "hosts": ["curio", "fight"]},
-  {"name": "Gold-fleck stream", "look": "the walking ground is a gravel bank; behind it a stream glittering with gold flecks, burned trees on its banks", "curioTypes": ["Spring", "Capture", "Harvest"], "hosts": ["curio", "fight"]},
-  {"name": "Cliff ledge", "look": "the walking ground is a rocky ledge, filling the whole bottom quarter from edge to edge; behind it the cliff drops to the scorched forest far below", "curioTypes": ["Barrier", "Foul air", "Lurker", "Rescue", "Capture", "Blessing", "Storage", "Stash"], "hosts": ["curio", "fight"]}
- ],
- "newTypes": {}
+  "locationType": "Wilderness",
+  "enemy": "Dragons",
+  "location": "The scorched forest",
+  "curios": [
+    {
+      "name": "Kobold gold basket",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a big round woven basket brimming with gold coins and golden cups, a small wooden rake leaning in it",
+      "opened": "the same woven basket empty, the rake lying across its rim",
+      "skills": [
+        "Roguery",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Melted knight's armour",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a melted, blackened suit of armour slumped sitting on the ground, a small sealed box clutched in its gauntlets",
+      "opened": "the same melted armour with its gauntlets prised open and empty",
+      "skills": [
+        "Smithing",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Chained dragon-slayer",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a huge bare-chested muscular knight, soot on his skin, sitting chained by one ankle to a scorched boulder, his helm on the ground, head bowed and hair over his face",
+      "opened": "the same scorched boulder with a broken chain hanging from it and the helm left behind, nobody there",
+      "skills": [
+        "Smithing",
+        "Roguery",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Hoard keeper asleep on the coins",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a red bodice trimmed with dragon scales asleep curled on a small heap of gold coins, her head on her arm, eyes closed, lips parted",
+      "opened": "the same woman sitting on the coin heap, wrists roped behind her and ankles tied, a cloth gag in her mouth, glaring",
+      "skills": [
+        "Roguery",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Shed claw",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge curved black claw sheath shed by a dragon, as long as a man, lying on a slab of scorched rock",
+      "opened": "the same slab of scorched rock with the claw sawn in half, one half gone",
+      "skills": [
+        "Crafting",
+        "Lore",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Kobold pack frame",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a small wooden pack frame stacked with charcoal sacks, strings of dried meat and copper pots",
+      "opened": "the same pack frame stripped bare, its cords hanging",
+      "skills": [
+        "Negotiation",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Kobold trinket shelf",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a crooked shelf of scorched planks set on stones, glass jars, a polished dragon-tooth charm and a small jewelled flask on it",
+      "opened": "the same crooked shelf with the charm and the flask gone, the jars pushed aside",
+      "skills": [
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Hot spring ring",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a ring of black rocks holding a steaming pool of clear hot water",
+      "opened": "the same ring of black rocks, its water low and still",
+      "skills": [
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Smouldering charcoal mound",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "large",
+      "look": "a dome-shaped mound of smouldering charcoal, glowing orange cracks in it, smoke rising",
+      "opened": "the same mound raked flat and dark, steam rising",
+      "skills": [
+        "Survival",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Kobold dragon idol",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "medium",
+      "look": "a kobold-carved wooden dragon idol daubed red, a bowl of glowing coals before it",
+      "opened": "the same wooden dragon idol with a fresh offering of meat laid in the bowl",
+      "skills": [
+        "Spirit",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Dragon dung heap",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of cracked, crusted dragon dung steaming yellow fumes",
+      "opened": "the same dung heap buried under a mound of ash",
+      "skills": [
+        "Alchemy",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Kobold scrap barricade",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a barricade of scrap shields, pots and sharpened stakes lashed together across the way",
+      "opened": "the same barricade pulled apart, a gap through its middle",
+      "skills": [
+        "Negotiation",
+        "Melee",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Wyrmling's nest",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a young red wyrmling curled in a nest of charred branches, eyes open",
+      "opened": "the same nest of charred branches with the wyrmling asleep in it, its eyes shut",
+      "skills": [
+        "Animal Handling",
+        "Melee",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Ash road",
+      "look": "the walking ground is a grey ash track; behind it burned black trunks, huge claw marks on a rock",
+      "curioTypes": [
+        "Lucky find",
+        "Exposure",
+        "Barrier",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Gold roost",
+      "look": "the walking ground is scorched rock; behind it a great heap of gold in a hollow ringed by charred trees, bones and armour among the coins",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Lightning oak",
+      "look": "the walking ground is root-ridged ash; behind it a vast split oak struck by lightning, a huge nest of charred trunks in its crown",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Kobold huts",
+      "look": "the walking ground is trampled earth; behind it a cluster of small domed huts of mud and bone, drying racks",
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Capture",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Scale field",
+      "look": "the walking ground is cracked black rock; behind it scattered shed scales glinting among scorched boulders",
+      "curioTypes": [
+        "Harvest",
+        "Lucky find",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hot springs",
+      "look": "the walking ground is warm wet rock; behind it steaming pools among charred trees",
+      "curioTypes": [
+        "Spring",
+        "Foul air",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Burned village",
+      "look": "the walking ground is a cobbled lane; behind it burned-out cottages and a scorched well",
+      "curioTypes": [
+        "Rescue",
+        "Storage",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Kobold shrine",
+      "look": "the walking ground is ash-swept stone; behind it a crude dragon statue of mud and bones, candles at its feet",
+      "curioTypes": [
+        "Blessing",
+        "Cabinet",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Charcoal grove",
+      "look": "the walking ground is soft ash; behind it charred stumps and smouldering mounds",
+      "curioTypes": [
+        "Exposure",
+        "Lurker",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Knights' last stand",
+      "look": "the walking ground is scorched grass; behind it melted armour and broken lances, a burned banner on a pole",
+      "curioTypes": [
+        "Lucky find",
+        "Rescue",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Gold-fleck stream",
+      "look": "the walking ground is a gravel bank; behind it a stream glittering with gold flecks, burned trees on its banks",
+      "curioTypes": [
+        "Spring",
+        "Capture",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Cliff ledge",
+      "look": "the walking ground is a rocky ledge, filling the whole bottom quarter from edge to edge; behind it the cliff drops to the scorched forest far below",
+      "curioTypes": [
+        "Barrier",
+        "Foul air",
+        "Lurker",
+        "Rescue",
+        "Capture",
+        "Blessing",
+        "Storage",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

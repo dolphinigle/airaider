@@ -1,370 +1,382 @@
 {
- "locationType": "Ruins",
- "enemy": "Bandits",
- "location": "The outlaw ruins",
- "curios": [
-  {
-   "name": "Rocking horse with a stuffed belly",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a big painted wooden rocking horse with a cracked mane, its belly cut open and sewn shut again with coarse thread, a coin peeking from the seam",
-   "opened": "the same rocking horse with its belly seam slit open and the hollow inside empty",
-   "skills": [
-    "Tailoring",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Box under a wanted-poster board",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a wooden notice board on two posts plastered with torn faded posters, a small iron-bound box hidden in the weeds under it",
-   "opened": "the same notice board with nothing in the weeds under it",
-   "skills": [
-    "Survival"
-   ]
-  },
-  {
-   "name": "Kidnapped noble tied to a chair",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad-shouldered man in a fine torn velvet doublet tied to a gilded chair with rope, a sack pulled over his head",
-   "opened": "the same gilded chair with cut ropes on the floor round it and the sack dropped, nobody there",
-   "skills": [
-    "Roguery",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Safecracker between jobs",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in an open waistcoat over a low-cut shirt sitting on a toppled column, a leather roll of lock picks open across her knee, her face shaded by a cap",
-   "opened": "the same toppled column with the leather roll of picks left on it, nobody there",
-   "skills": [
-    "Negotiation",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Bandit in a barber's chair",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "large",
-   "look": "a broad muscular man reclining asleep in an old leather barber's chair, a hot towel draped over his face, his hairy chest bare under an open shirt",
-   "opened": "the same man sitting up in the barber's chair with the towel off and his wrists roped together in front of him",
-   "skills": [
-    "Intimidation",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Stripped rosewood panelling",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a stack of carved rosewood wall panels stripped from a guildhall, leaning against a sawhorse, gilt still in their grooves",
-   "opened": "the same sawhorse with only a broken panel left leaning on it",
-   "skills": [
-    "Crafting",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Smuggled wine in a coffin",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a plain coffin on two trestles with its lid pushed aside, packed with wine bottles nested in straw",
-   "opened": "the same coffin on its trestles with only loose straw left inside",
-   "skills": [
-    "Cooking",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Fence's glass display case",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a glass-topped shop display case on turned legs, cracked, rings, charms and a silver amulet laid on velvet inside",
-   "opened": "the same display case with its glass lid lifted and its velvet bare",
-   "skills": [
-    "Artistry",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Stolen feather bed",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "large",
-   "look": "a big feather bed with a carved headboard set out among the rubble, heaped with quilts and pillows, a lantern on the floor beside it",
-   "opened": "the same feather bed with its quilts thrown back and its pillows flattened, the lantern out",
-   "skills": [
-    "Survival",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Pen of guard geese",
-   "holds": [
-    "injure"
-   ],
-   "type": "Vermin",
-   "form": "object",
-   "size": "medium",
-   "look": "a low wicker pen holding a flock of big angry grey geese, necks stretched out, hissing",
-   "opened": "the same wicker pen standing empty, feathers on the ground round it",
-   "skills": [
-    "Animal Handling",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Thieves' saint shrine",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Blessing",
-   "form": "object",
-   "size": "medium",
-   "look": "a small roofed wooden shrine on a post holding a carved hooded saint, dice, coins and a burned-down candle left as offerings",
-   "opened": "the same wooden shrine with a fresh candle burning before the hooded saint",
-   "skills": [
-    "Spirit",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Spoiled oyster crate",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Sickness",
-   "form": "object",
-   "size": "medium",
-   "look": "an open crate of stolen oysters gone bad in their shells, slimy and grey, flies over them",
-   "opened": "the same crate tipped out and empty, the shells kicked into a heap",
-   "skills": [
-    "Cooking",
-    "Doctor",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Grille in a lone arch",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "an old city arch standing on its own, an iron grille locked across its opening with a heavy padlock",
-   "opened": "the same stone arch with its iron grille swung open and the padlock hanging",
-   "skills": [
-    "Smithing",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Eyes behind a tapestry",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "large",
-   "look": "a big faded tapestry hung on a free-standing wooden frame, two holes cut where a woven face's eyes were, real eyes glinting behind them",
-   "opened": "the same tapestry on its frame torn down at one corner, nobody behind it",
-   "skills": [
-    "Ranged",
-    "Melee"
-   ]
+  "locationType": "Ruins",
+  "enemy": "Bandits",
+  "location": "The outlaw ruins",
+  "curios": [
+    {
+      "name": "Rocking horse with a stuffed belly",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a big painted wooden rocking horse with a cracked mane, its belly cut open and sewn shut again with coarse thread, a coin peeking from the seam",
+      "opened": "the same rocking horse with its belly seam slit open and the hollow inside empty",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Box under a wanted-poster board",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden notice board on two posts plastered with torn faded posters, a small iron-bound box hidden in the weeds under it",
+      "opened": "the same notice board with nothing in the weeds under it",
+      "skills": [
+        "Survival"
+      ]
+    },
+    {
+      "name": "Kidnapped noble tied to a chair",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad-shouldered man in a fine torn velvet doublet tied to a gilded chair with rope, a sack pulled over his head",
+      "opened": "the same gilded chair with cut ropes on the floor round it and the sack dropped, nobody there",
+      "skills": [
+        "Roguery",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Safecracker between jobs",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in an open waistcoat over a low-cut shirt sitting on a toppled column, a leather roll of lock picks open across her knee, her face shaded by a cap",
+      "opened": "the same toppled column with the leather roll of picks left on it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Bandit in a barber's chair",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "large",
+      "look": "a broad muscular man reclining asleep in an old leather barber's chair, a hot towel draped over his face, his hairy chest bare under an open shirt",
+      "opened": "the same man sitting up in the barber's chair with the towel off and his wrists roped together in front of him",
+      "skills": [
+        "Intimidation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Stripped rosewood panelling",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a stack of carved rosewood wall panels stripped from a guildhall, leaning against a sawhorse, gilt still in their grooves",
+      "opened": "the same sawhorse with only a broken panel left leaning on it",
+      "skills": [
+        "Crafting",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Smuggled wine in a coffin",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a plain coffin on two trestles with its lid pushed aside, packed with wine bottles nested in straw",
+      "opened": "the same coffin on its trestles with only loose straw left inside",
+      "skills": [
+        "Cooking",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Fence's glass display case",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a glass-topped shop display case on turned legs, cracked, rings, charms and a silver amulet laid on velvet inside",
+      "opened": "the same display case with its glass lid lifted and its velvet bare",
+      "skills": [
+        "Artistry",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Stolen feather bed",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a big feather bed with a carved headboard set out among the rubble, heaped with quilts and pillows, a lantern on the floor beside it",
+      "opened": "the same feather bed with its quilts thrown back and its pillows flattened, the lantern out",
+      "skills": [
+        "Survival",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Pen of guard geese",
+      "holds": [
+        "injure"
+      ],
+      "type": "Vermin",
+      "form": "object",
+      "size": "medium",
+      "look": "a low wicker pen holding a flock of big angry grey geese, necks stretched out, hissing",
+      "opened": "the same wicker pen standing empty, feathers on the ground round it",
+      "skills": [
+        "Animal Handling",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Thieves' saint shrine",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "medium",
+      "look": "a small roofed wooden shrine on a post holding a carved hooded saint, dice, coins and a burned-down candle left as offerings",
+      "opened": "the same wooden shrine with a fresh candle burning before the hooded saint",
+      "skills": [
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Spoiled oyster crate",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "an open crate of stolen oysters gone bad in their shells, slimy and grey, flies over them",
+      "opened": "the same crate tipped out and empty, the shells kicked into a heap",
+      "skills": [
+        "Cooking",
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Grille in a lone arch",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "an old city arch standing on its own, an iron grille locked across its opening with a heavy padlock",
+      "opened": "the same stone arch with its iron grille swung open and the padlock hanging",
+      "skills": [
+        "Smithing",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Eyes behind a tapestry",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a big faded tapestry hung on a free-standing wooden frame, two holes cut where a woven face's eyes were, real eyes glinting behind them",
+      "opened": "the same tapestry on its frame torn down at one corner, nobody behind it",
+      "skills": [
+        "Ranged",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Wanted-board crossroads",
+      "look": "the walking ground is a cracked crossroads of paving; behind it ruined house corners plastered with torn wanted posters, a broken fountain at one side",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Lean-to market",
+      "look": "the walking ground is a trodden market square; behind it lean-tos built against the old arcades, loot piled under tarps, a cookfire with a pot at one side",
+      "curioTypes": [
+        "Storage",
+        "Rest spot",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bathhouse gambling den",
+      "look": "the walking ground is the tiled walk of a drained bathhouse; behind it the empty pool with tables and dice in its bottom, lanterns strung between the columns",
+      "curioTypes": [
+        "Stash",
+        "Capture",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Fence's pawnshop",
+      "look": "the walking ground is the plank floor of a gutted shop; behind it shelves of stolen goods, a counter with scales, a back door hung with a curtain",
+      "curioTypes": [
+        "Cabinet",
+        "Stash",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Rooftop lookout",
+      "look": "the walking ground is a flat stone roof, filling the whole bottom quarter from edge to edge; behind it a low parapet with the ruined city spread beyond, a rope ladder over the edge",
+      "curioTypes": [
+        "Vermin",
+        "Hire",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sewer tunnel mouth",
+      "look": "the walking ground is a stone ledge; behind it a big brick sewer arch with a dark tunnel, a rowing boat tied up, crates stacked inside",
+      "curioTypes": [
+        "Storage",
+        "Barrier",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Stripped guildhall",
+      "look": "the walking ground is the scuffed wooden floor of a hall; behind it walls stripped to bare battens, a sagging gallery, loot piled under the windows",
+      "curioTypes": [
+        "Harvest",
+        "Cabinet",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Bell tower yard",
+      "look": "the walking ground is the flagstone yard of a bell tower; behind it the tower with its bell gone, a pulley and ropes hanging from the belfry, crates stacked at its door",
+      "curioTypes": [
+        "Blessing",
+        "Sickness",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Stolen goods yard",
+      "look": "the walking ground is a cobbled yard; behind it carts and wagons piled with loot, a stable of stolen horses at one side",
+      "curioTypes": [
+        "Rest spot",
+        "Harvest",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Smugglers' quay",
+      "look": "the walking ground is a stone quay; behind it barges tied up with tarps over their cargo, a crane at one side, warehouses with broken doors",
+      "curioTypes": [
+        "Capture",
+        "Lucky find",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Smugglers' den",
+      "look": "the walking ground is the flagstone floor of a vaulted cellar; behind it barrels and crates stacked high at both sides, lanterns on the pillars, a tunnel mouth at one side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Ruined theatre",
+      "look": "the walking ground is the broad wooden stage of a roofless theatre; behind it tattered curtains at both sides, painted scenery leaning, rows of broken seats beyond the stage's edge",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {
+    "Vermin": "a nest or pen of stinging or biting creatures: hornets, rats, bats, geese (the image model refuses rigged weapons, E-0398 v25)"
   }
- ],
- "rooms": [
-  {
-   "name": "Wanted-board crossroads",
-   "look": "the walking ground is a cracked crossroads of paving; behind it ruined house corners plastered with torn wanted posters, a broken fountain at one side",
-   "curioTypes": [
-    "Lucky find",
-    "Barrier",
-    "Vermin"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Lean-to market",
-   "look": "the walking ground is a trodden market square; behind it lean-tos built against the old arcades, loot piled under tarps, a cookfire with a pot at one side",
-   "curioTypes": [
-    "Storage",
-    "Rest spot",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bathhouse gambling den",
-   "look": "the walking ground is the tiled walk of a drained bathhouse; behind it the empty pool with tables and dice in its bottom, lanterns strung between the columns",
-   "curioTypes": [
-    "Stash",
-    "Capture",
-    "Sickness"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Fence's pawnshop",
-   "look": "the walking ground is the plank floor of a gutted shop; behind it shelves of stolen goods, a counter with scales, a back door hung with a curtain",
-   "curioTypes": [
-    "Cabinet",
-    "Stash",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Rooftop lookout",
-   "look": "the walking ground is a flat stone roof, filling the whole bottom quarter from edge to edge; behind it a low parapet with the ruined city spread beyond, a rope ladder over the edge",
-   "curioTypes": [
-    "Vermin",
-    "Hire",
-    "Blessing"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Sewer tunnel mouth",
-   "look": "the walking ground is a stone ledge; behind it a big brick sewer arch with a dark tunnel, a rowing boat tied up, crates stacked inside",
-   "curioTypes": [
-    "Storage",
-    "Barrier",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Stripped guildhall",
-   "look": "the walking ground is the scuffed wooden floor of a hall; behind it walls stripped to bare battens, a sagging gallery, loot piled under the windows",
-   "curioTypes": [
-    "Harvest",
-    "Cabinet",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bell tower yard",
-   "look": "the walking ground is the flagstone yard of a bell tower; behind it the tower with its bell gone, a pulley and ropes hanging from the belfry, crates stacked at its door",
-   "curioTypes": [
-    "Blessing",
-    "Sickness",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Stolen goods yard",
-   "look": "the walking ground is a cobbled yard; behind it carts and wagons piled with loot, a stable of stolen horses at one side",
-   "curioTypes": [
-    "Rest spot",
-    "Harvest",
-    "Vermin"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Smugglers' quay",
-   "look": "the walking ground is a stone quay; behind it barges tied up with tarps over their cargo, a crane at one side, warehouses with broken doors",
-   "curioTypes": [
-    "Capture",
-    "Lucky find",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Smugglers' den",
-   "look": "the walking ground is the flagstone floor of a vaulted cellar; behind it barrels and crates stacked high at both sides, lanterns on the pillars, a tunnel mouth at one side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Ruined theatre",
-   "look": "the walking ground is the broad wooden stage of a roofless theatre; behind it tattered curtains at both sides, painted scenery leaning, rows of broken seats beyond the stage's edge",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {
-  "Vermin": "a nest or pen of stinging or biting creatures: hornets, rats, bats, geese (the image model refuses rigged weapons, E-0398 v25)"
- }
 }

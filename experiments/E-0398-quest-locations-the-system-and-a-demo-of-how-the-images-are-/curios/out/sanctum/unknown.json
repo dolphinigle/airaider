@@ -1,0 +1,370 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Unknown",
+  "location": "The empty chapel",
+  "curios": [
+    {
+      "name": "Untouched offering plate",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a brass offering plate heaped with coins on a little round table, a single candle burning beside it",
+      "opened": "the same little round table with the brass plate empty and the candle burned down to a stub",
+      "skills": [
+        "Roguery",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Box on a lone chair",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a lone wooden chapel chair, a small sealed box sitting on its seat, deep claw marks scored down its back",
+      "opened": "the same clawed wooden chair with its seat empty",
+      "skills": [
+        "Survival",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Shaking traveller under a blanket",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman sitting on a wooden chest hugging her knees, a blanket slipping off one bare shoulder, her face hidden against her knees",
+      "opened": "the same wooden chest with the blanket left folded on its lid, nobody there",
+      "skills": [
+        "Doctor",
+        "Negotiation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "The man who stayed",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad hairy-chested man in an open torn shirt sitting on a crate, a lantern at his feet, staring off to the side into the dark, his face half in shadow",
+      "opened": "the same man sitting on the crate with his wrists roped together in front of him, the lantern on the ground",
+      "skills": [
+        "Intimidation",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Shed hide on a broken pew",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a huge grey shed hide of some long creature draped and snagged over a broken pew, thin and papery, a row of spines along it",
+      "opened": "the same broken pew with a few torn scraps of grey hide left on it",
+      "skills": [
+        "Tailoring",
+        "Nature",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Abandoned handcart",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden handcart heaped with sacks of flour and bundles of firewood, its handles snapped, claw marks along its side",
+      "opened": "the same broken handcart standing empty",
+      "skills": [
+        "Crafting",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Silver censer on a stool",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a silver censer with its chains coiled round it resting on a three-legged stool, still faintly smoking, a small jewelled box of incense beside it",
+      "opened": "the same three-legged stool with the censer cold and the jewelled box gone",
+      "skills": [
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Untouched supper table",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a small wooden table laid for supper, a round loaf, a pot of stew still steaming, a jug of wine and two chairs pushed back from it",
+      "opened": "the same small table with the pot scraped empty, the loaf broken and the jug drained",
+      "skills": [
+        "Cooking",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Tomb welling with mist",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "large",
+      "look": "a cracked stone tomb chest with thick white mist welling out of its cracks, frost on its lid",
+      "opened": "the same cracked stone tomb chest with its cracks packed with mortar, the mist gone",
+      "skills": [
+        "Survival",
+        "Magic",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Candle stand burning for no one",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "large",
+      "look": "a tall black iron stand of many candles all lit, the wax still soft and dripping",
+      "opened": "the same tall iron stand with every candle burned out to a cold stub",
+      "skills": [
+        "Spirit",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Claw-scored saint",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "large",
+      "look": "a stone saint statue on a plinth with deep claw gouges torn across its face and chest",
+      "opened": "the same clawed saint statue with a white cloth draped over its head and shoulders",
+      "skills": [
+        "Spirit",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Screen gate bent outward",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a tall wrought-iron screen gate in its frame, its bars bent and twisted outward as if from the far side, jammed shut",
+      "opened": "the same iron screen gate forced open, its bent bars pulled wider",
+      "skills": [
+        "Smithing",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Heap of left coats",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of travellers' cloaks, coats and a hat left on the floor in a mound, two pale eyes open in the dark gap at its middle",
+      "opened": "the same cloaks and coats kicked flat across the floor, nothing in them",
+      "skills": [
+        "Melee",
+        "Ranged",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Chapel path",
+      "look": "the walking ground is a gravel path through long grass; behind it the small stone chapel with its door ajar, candlelight in its windows, mist lying in the hollow beyond",
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Empty camp",
+      "look": "the walking ground is the trampled grass of a camp; behind it tents left standing with their flaps open, packs and pots left as they were, the chapel wall behind",
+      "curioTypes": [
+        "Rest spot",
+        "Save",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Candlelit nave",
+      "look": "the walking ground is the stone aisle of the nave; behind it rows of empty pews, candles burning on every ledge and sill, the altar at the far end bare",
+      "curioTypes": [
+        "Blessing",
+        "Stash",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Clawed chancel",
+      "look": "the walking ground is the stone floor of the chancel; behind it the walls scored with deep claw marks, candles burning in their niches, a curtain hanging torn",
+      "curioTypes": [
+        "Curse",
+        "Lurker",
+        "Shrine"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Vestry",
+      "look": "the walking ground is the floorboards of the vestry; behind it robes still hanging on pegs, a cupboard with its doors open, a candle on the table",
+      "curioTypes": [
+        "Shrine",
+        "Save",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Graveyard",
+      "look": "the walking ground is a path between graves; behind it leaning headstones in long grass, mist lying low among them, a dark yew at one side",
+      "curioTypes": [
+        "Exposure",
+        "Harvest",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Crypt stair",
+      "look": "the walking ground is the landing at the head of the crypt stair; behind it the stair going down into mist at one side, an iron screen across it, candles on the steps",
+      "curioTypes": [
+        "Exposure",
+        "Lurker",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Bell tower",
+      "look": "the walking ground is the floor at the foot of the tower; behind it a bell rope hanging still, a ladder going up into the dark, claw marks round the doorway",
+      "curioTypes": [
+        "Capture",
+        "Blessing",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Lych gate",
+      "look": "the walking ground is a flagged path under a roofed lych gate; behind it the churchyard wall, a lantern lit on the gate post, mist over the fields beyond",
+      "curioTypes": [
+        "Stash",
+        "Harvest",
+        "Save",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Priest's house",
+      "look": "the walking ground is the flagstone kitchen floor; behind it a table laid for supper with the food untouched, a fire in the hearth, the back door hanging open",
+      "curioTypes": [
+        "Lucky find",
+        "Curse",
+        "Exposure",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Where it waited",
+      "look": "the walking ground is the bare earth floor of a ruined barn behind the chapel; behind it at the left side a great hollow in the straw, at the right side deep claw marks in the timbers, mist drifting through gaps in the walls",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "The empty altar",
+      "look": "the walking ground is the stone floor before the altar; behind it at the left and right sides tall stands of burning candles, the altar steps between them bare, things half-seen in the shadows of the side chapels",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
+}

@@ -1,396 +1,408 @@
 {
- "locationType": "Wastes",
- "enemy": "Constructs",
- "location": "The buried colossus",
- "curios": [
-  {
-   "name": "Riveted pay canister",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "small",
-   "look": "a squat riveted brass canister on four stubby legs, a coin slot in its top and a hand crank on its side, sand drifted against it",
-   "opened": "the same brass canister with its side plate pried off and its inside empty, the crank snapped",
-   "skills": [
-    "Roguery",
-    "Crafting",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Coffer in a pipe mouth",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a broken length of wide brass pipe lying on the sand, a small sealed coffer jammed inside its open mouth",
-   "opened": "the same broken brass pipe lying on the sand, its mouth empty",
-   "skills": [
-    "Athletics",
-    "Crafting",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Engineer under the sand",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "medium",
-   "look": "a muscular, bare-chested man buried to the chest in a heap of sand pouring from a brass hatch, his goggles pushed up, arms braced on the heap",
-   "opened": "the same heap of sand by the brass hatch, dug open, a pair of goggles lying on top, nobody there",
-   "skills": [
-    "Athletics",
-    "Mining",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Dig-crew boss",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit, curvy woman in a sweat-darkened sleeveless vest and work trousers sitting on an upturned bucket, brass goggles pushed up into her hair, a coiled rope at her feet, her face turned down",
-   "opened": "the same upturned bucket with nobody on it, the coiled rope gone",
-   "skills": [
-    "Negotiation",
-    "Leadership",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Oiler at the gear",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a hulking, bald, bare-chested man streaked with oil kneeling to grease a big brass gear wheel on a stand, an oil can beside him, his back half turned",
-   "opened": "the same hulking man sitting against the gear stand, tied hand and foot with rope, a cloth gag in his mouth, the oil can tipped over",
-   "skills": [
-    "Roguery",
-    "Intimidation",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Gold-wire cable drum",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a big wooden cable drum on its side, wound thick with bright gold-coloured wire, scorch marks on its rim",
-   "opened": "the same wooden cable drum with only a few loose turns of wire left, cut ends sticking out",
-   "skills": [
-    "Smithing",
-    "Crafting",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Lamp-oil jars in nets",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "medium",
-   "look": "a heap of clay lamp-oil jars in rope nets and coils of new rope, a camel pack saddle lying on top",
-   "opened": "the same spot with one broken jar and a cut rope net left, the pack saddle empty",
-   "skills": [
-    "Animal Handling",
-    "Negotiation",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Automaton head with a key",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a huge broken brass automaton head lying on a crate, its face plate hinged open, a bundle of punched brass cards and a small brass key inside",
-   "opened": "the same brass head on its crate with its face plate open and its inside empty",
-   "skills": [
-    "Lore",
-    "Crafting",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Condenser still",
-   "holds": [
-    "healing"
-   ],
-   "type": "Spring",
-   "form": "object",
-   "size": "medium",
-   "look": "a copper still on an iron tripod, its coils dripping clear water into a glass tank, a tin cup hanging from a hook",
-   "opened": "the same copper still with its glass tank drained to the bottom, the tin cup lying inside",
-   "skills": [
-    "Alchemy",
-    "Crafting",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Leaning gear stack",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "large",
-   "look": "three huge brass gears standing on edge and leaning against each other, the top one tipping, sand drifted round their teeth",
-   "opened": "the same three brass gears lying flat in the sand, toppled, harmless",
-   "skills": [
-    "Crafting",
-    "Smithing",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Wrecker's tool chest",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "a wheeled steel chest with its lid up, packed with heavy wrenches, pry bars and riveting hammers",
-   "opened": "the same wheeled steel chest with its lid up and its trays half empty",
-   "skills": [
-    "Smithing",
-    "Melee",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Sparking coil",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Live machine",
-   "form": "object",
-   "size": "medium",
-   "look": "a man-high copper coil on a white ceramic base, blue sparks crackling between its top turns, scorch marks on the sand round it",
-   "opened": "the same copper coil on its ceramic base, dark and quiet, a cut cable hanging from it",
-   "skills": [
-    "Magic",
-    "Crafting",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Colossus finger",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a giant brass finger as long as a cart lying in the sand, its three jointed sections jammed bent, rivets and scorch marks along it",
-   "opened": "the same giant brass finger levered straight and rolled aside, a trough in the sand where it lay",
-   "skills": [
-    "Athletics",
-    "Smithing",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Gear-jaw",
-   "holds": [
-    "wound"
-   ],
-   "type": "Trap",
-   "form": "object",
-   "size": "medium",
-   "look": "two big brass gears meshed together on an iron frame, their sharp teeth gleaming and oiled, sand caught between them",
-   "opened": "the same two brass gears on their frame, stopped, a thick iron bar jammed between their teeth",
-   "skills": [
-    "Crafting",
-    "Roguery",
-    "Smithing"
-   ]
+  "locationType": "Wastes",
+  "enemy": "Constructs",
+  "location": "The buried colossus",
+  "curios": [
+    {
+      "name": "Riveted pay canister",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a squat riveted brass canister on four stubby legs, a coin slot in its top and a hand crank on its side, sand drifted against it",
+      "opened": "the same brass canister with its side plate pried off and its inside empty, the crank snapped",
+      "skills": [
+        "Roguery",
+        "Crafting",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Coffer in a pipe mouth",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a broken length of wide brass pipe lying on the sand, a small sealed coffer jammed inside its open mouth",
+      "opened": "the same broken brass pipe lying on the sand, its mouth empty",
+      "skills": [
+        "Athletics",
+        "Crafting",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Engineer under the sand",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a muscular, bare-chested man buried to the chest in a heap of sand pouring from a brass hatch, his goggles pushed up, arms braced on the heap",
+      "opened": "the same heap of sand by the brass hatch, dug open, a pair of goggles lying on top, nobody there",
+      "skills": [
+        "Athletics",
+        "Mining",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Dig-crew boss",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit, curvy woman in a sweat-darkened sleeveless vest and work trousers sitting on an upturned bucket, brass goggles pushed up into her hair, a coiled rope at her feet, her face turned down",
+      "opened": "the same upturned bucket with nobody on it, the coiled rope gone",
+      "skills": [
+        "Negotiation",
+        "Leadership",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Oiler at the gear",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a hulking, bald, bare-chested man streaked with oil kneeling to grease a big brass gear wheel on a stand, an oil can beside him, his back half turned",
+      "opened": "the same hulking man sitting against the gear stand, tied hand and foot with rope, a cloth gag in his mouth, the oil can tipped over",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Gold-wire cable drum",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a big wooden cable drum on its side, wound thick with bright gold-coloured wire, scorch marks on its rim",
+      "opened": "the same wooden cable drum with only a few loose turns of wire left, cut ends sticking out",
+      "skills": [
+        "Smithing",
+        "Crafting",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Lamp-oil jars in nets",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of clay lamp-oil jars in rope nets and coils of new rope, a camel pack saddle lying on top",
+      "opened": "the same spot with one broken jar and a cut rope net left, the pack saddle empty",
+      "skills": [
+        "Animal Handling",
+        "Negotiation",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Automaton head with a key",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge broken brass automaton head lying on a crate, its face plate hinged open, a bundle of punched brass cards and a small brass key inside",
+      "opened": "the same brass head on its crate with its face plate open and its inside empty",
+      "skills": [
+        "Lore",
+        "Crafting",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Condenser still",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a copper still on an iron tripod, its coils dripping clear water into a glass tank, a tin cup hanging from a hook",
+      "opened": "the same copper still with its glass tank drained to the bottom, the tin cup lying inside",
+      "skills": [
+        "Alchemy",
+        "Crafting",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Leaning gear stack",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "three huge brass gears standing on edge and leaning against each other, the top one tipping, sand drifted round their teeth",
+      "opened": "the same three brass gears lying flat in the sand, toppled, harmless",
+      "skills": [
+        "Crafting",
+        "Smithing",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Wrecker's tool chest",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a wheeled steel chest with its lid up, packed with heavy wrenches, pry bars and riveting hammers",
+      "opened": "the same wheeled steel chest with its lid up and its trays half empty",
+      "skills": [
+        "Smithing",
+        "Melee",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Sparking coil",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Live machine",
+      "form": "object",
+      "size": "medium",
+      "look": "a man-high copper coil on a white ceramic base, blue sparks crackling between its top turns, scorch marks on the sand round it",
+      "opened": "the same copper coil on its ceramic base, dark and quiet, a cut cable hanging from it",
+      "skills": [
+        "Magic",
+        "Crafting",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Colossus finger",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a giant brass finger as long as a cart lying in the sand, its three jointed sections jammed bent, rivets and scorch marks along it",
+      "opened": "the same giant brass finger levered straight and rolled aside, a trough in the sand where it lay",
+      "skills": [
+        "Athletics",
+        "Smithing",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Gear-jaw",
+      "holds": [
+        "wound"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "look": "two big brass gears meshed together on an iron frame, their sharp teeth gleaming and oiled, sand caught between them",
+      "opened": "the same two brass gears on their frame, stopped, a thick iron bar jammed between their teeth",
+      "skills": [
+        "Crafting",
+        "Roguery",
+        "Smithing"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Dune approach",
+      "look": "the walking ground is wind-rippled firm sand; behind it the colossus's giant brass head rising out of a dune, one dark eye socket and its cheek scorched",
+      "curioTypes": [
+        "Lucky find",
+        "Save",
+        "Barrier",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Diggers' camp",
+      "look": "the walking ground is trodden sand; behind it canvas tents, sieves and shovels, a timber winch over a dig hole and water barrels",
+      "curioTypes": [
+        "Hire",
+        "Storage",
+        "Spring",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Shoulder plate",
+      "look": "the walking ground is the broad flat brass shoulder plate of the colossus, its deck filling the whole bottom quarter from edge to edge; behind it the dunes far below and the giant's head at one side",
+      "curioTypes": [
+        "Rockfall",
+        "Arms cache",
+        "Live machine"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Giant's hand",
+      "look": "the walking ground is firm sand; behind it a huge brass hand rising from the sand with its fingers half curled, broken automatons at its wrist",
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Capture",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hull hatch",
+      "look": "the walking ground is the riveted brass deck of the hull, filling the whole bottom quarter from edge to edge; behind it an open round hatch into the machine and iron ladders going down",
+      "curioTypes": [
+        "Save",
+        "Stash",
+        "Cabinet",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Pipe gallery",
+      "look": "the walking ground is an iron grated walkway inside the machine; behind it a wall of steam pipes, valves and brass gauges, sand drifted on the pipes",
+      "curioTypes": [
+        "Spring",
+        "Live machine",
+        "Trap",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Gear chamber",
+      "look": "the walking ground is a plank walkway; behind it a vast chamber of huge brass gears, some still turning slowly, light falling through a cracked plate",
+      "curioTypes": [
+        "Trap",
+        "Capture",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Scrap field",
+      "look": "the walking ground is gravel; behind it heaps of broken automatons, limbs and heads half buried in the sand, scorch marks on them",
+      "curioTypes": [
+        "Harvest",
+        "Arms cache",
+        "Hire",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Steam fissure",
+      "look": "the walking ground is cracked clay; behind it broken pipes jutting from the sand and venting white steam, brass gears scattered round them",
+      "curioTypes": [
+        "Live machine",
+        "Spring",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Excavation trench",
+      "look": "the walking ground is the floor of a dig trench; behind it plank-shored sand walls, a brass plate of the colossus showing through, a ladder and a winch",
+      "curioTypes": [
+        "Storage",
+        "Cabinet",
+        "Stash",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Clockwork foundry",
+      "look": "the walking ground is soot-black flagstones; behind it brick furnaces with glowing mouths, a casting pit at one side and half-built automatons hanging on chains, an open space at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "The colossus's heart",
+      "look": "the walking ground is an iron grated deck; behind it a vast cracked glowing core in a cage of brass ribs, steam pipes coiling round it, an open space at the back centre",
+      "curioTypes": [
+        "Harvest",
+        "Cabinet",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {
+    "Live machine": "a machine still running that jolts or drains whoever handles it: a sparking coil (weaken; fits Constructs where no Curse, Foul air or Sickness does)"
   }
- ],
- "rooms": [
-  {
-   "name": "Dune approach",
-   "look": "the walking ground is wind-rippled firm sand; behind it the colossus's giant brass head rising out of a dune, one dark eye socket and its cheek scorched",
-   "curioTypes": [
-    "Lucky find",
-    "Save",
-    "Barrier",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Diggers' camp",
-   "look": "the walking ground is trodden sand; behind it canvas tents, sieves and shovels, a timber winch over a dig hole and water barrels",
-   "curioTypes": [
-    "Hire",
-    "Storage",
-    "Spring",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Shoulder plate",
-   "look": "the walking ground is the broad flat brass shoulder plate of the colossus, its deck filling the whole bottom quarter from edge to edge; behind it the dunes far below and the giant's head at one side",
-   "curioTypes": [
-    "Rockfall",
-    "Arms cache",
-    "Live machine"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Giant's hand",
-   "look": "the walking ground is firm sand; behind it a huge brass hand rising from the sand with its fingers half curled, broken automatons at its wrist",
-   "curioTypes": [
-    "Lucky find",
-    "Harvest",
-    "Capture",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Hull hatch",
-   "look": "the walking ground is the riveted brass deck of the hull, filling the whole bottom quarter from edge to edge; behind it an open round hatch into the machine and iron ladders going down",
-   "curioTypes": [
-    "Save",
-    "Stash",
-    "Cabinet",
-    "Trap"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Pipe gallery",
-   "look": "the walking ground is an iron grated walkway inside the machine; behind it a wall of steam pipes, valves and brass gauges, sand drifted on the pipes",
-   "curioTypes": [
-    "Spring",
-    "Live machine",
-    "Trap",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Gear chamber",
-   "look": "the walking ground is a plank walkway; behind it a vast chamber of huge brass gears, some still turning slowly, light falling through a cracked plate",
-   "curioTypes": [
-    "Trap",
-    "Capture",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Scrap field",
-   "look": "the walking ground is gravel; behind it heaps of broken automatons, limbs and heads half buried in the sand, scorch marks on them",
-   "curioTypes": [
-    "Harvest",
-    "Arms cache",
-    "Hire",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Steam fissure",
-   "look": "the walking ground is cracked clay; behind it broken pipes jutting from the sand and venting white steam, brass gears scattered round them",
-   "curioTypes": [
-    "Live machine",
-    "Spring",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Excavation trench",
-   "look": "the walking ground is the floor of a dig trench; behind it plank-shored sand walls, a brass plate of the colossus showing through, a ladder and a winch",
-   "curioTypes": [
-    "Storage",
-    "Cabinet",
-    "Stash",
-    "Save"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Clockwork foundry",
-   "look": "the walking ground is soot-black flagstones; behind it brick furnaces with glowing mouths, a casting pit at one side and half-built automatons hanging on chains, an open space at the back centre",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "The colossus's heart",
-   "look": "the walking ground is an iron grated deck; behind it a vast cracked glowing core in a cage of brass ribs, steam pipes coiling round it, an open space at the back centre",
-   "curioTypes": [
-    "Harvest",
-    "Cabinet",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {
-  "Live machine": "a machine still running that jolts or drains whoever handles it: a sparking coil (weaken; fits Constructs where no Curse, Foul air or Sickness does)"
- }
 }

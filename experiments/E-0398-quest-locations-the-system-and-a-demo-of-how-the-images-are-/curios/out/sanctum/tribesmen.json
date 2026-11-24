@@ -1,0 +1,376 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Tribesmen",
+  "location": "The ancestor mound",
+  "curios": [
+    {
+      "name": "Half-dug burial pot",
+      "holds": [
+        "gold",
+        "item"
+      ],
+      "type": "Hidden treasure",
+      "form": "object",
+      "size": "medium",
+      "look": "a big round clay burial pot painted with red bands, half dug out of a heap of brown earth, its mouth stopped with a tied hide cover, gold armbands showing at its rim",
+      "opened": "the same clay pot in its dug heap of earth, the hide cover cut off and the pot empty",
+      "skills": [
+        "Mining",
+        "Lore",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Box among offering bundles",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of woven grass offering bundles and dried flower garlands round the stump of a painted pole, a small sealed box tucked among them",
+      "opened": "the same heap of offering bundles round the painted stump, a gap among them where the box was",
+      "skills": [
+        "Nature",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Trader tied in a canoe",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a dugout canoe resting on two logs, a broad bare-chested man sitting inside it with his wrists roped to its sides, his head bowed and long hair over his face",
+      "opened": "the same dugout canoe on its two logs with cut ropes lying in it, nobody there",
+      "skills": [
+        "Roguery",
+        "Negotiation",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Fetish-binder",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad muscular man with painted stripes on his arms and a bare hairy chest sitting cross-legged on a hide mat, binding little bone fetishes with sinew, a basket of bones beside him, his face down",
+      "opened": "the same man sitting on the hide mat with his wrists roped together in front of him, the bone fetishes spilled from the basket",
+      "skills": [
+        "Intimidation",
+        "Tailoring",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Carved mammoth tusk",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a huge curved mammoth tusk carved with bands of lines resting on two forked sticks driven into the ground",
+      "opened": "the same two forked sticks standing bare, a few ivory shavings at their feet",
+      "skills": [
+        "Crafting",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Tanning frame of hides",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a pole frame with a deer hide stretched and laced in it, a stack of folded furs and soft hides on the ground beside it",
+      "opened": "the same pole frame standing bare, its lacing cut and the furs gone",
+      "skills": [
+        "Tailoring",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Ancestor skull on a pole",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a skull painted with red and white bands set on a short carved pole, a necklace of big amber beads draped over it",
+      "opened": "the same painted skull on its pole, the amber necklace gone",
+      "skills": [
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Herb-woman by her fire",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a fringed hide dress that leaves her shoulders bare sitting by a small smoking fire of herbs, a wooden bowl of green paste in her lap, her hair braided over her face",
+      "opened": "the same woman by her little fire burned down to ash, the wooden bowl in her lap scraped empty",
+      "skills": [
+        "Nature",
+        "Doctor",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Bees in a log drum",
+      "holds": [
+        "injure"
+      ],
+      "type": "Vermin",
+      "form": "object",
+      "size": "large",
+      "look": "a big hollowed log drum lying on two stones, wild bees swarming thick in and out of its open end, wax showing inside",
+      "opened": "the same log drum on its stones, quiet, its open end stuffed with smoking grass",
+      "skills": [
+        "Nature",
+        "Animal Handling",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Medicine bundle on a tripod",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "medium",
+      "look": "a big medicine bundle of painted hide, feathers and beadwork hung from a tripod of three tall poles",
+      "opened": "the same tripod of poles with the hide bundle untied and laid open below it",
+      "skills": [
+        "Spirit",
+        "Nature",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Rattling fetish tree",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "large",
+      "look": "a forked dead branch set upright in a heap of stones, hung all over with little bone fetishes, feathers and dried beast paws",
+      "opened": "the same forked branch in its stone heap, its fetishes cut down and lying in a pile",
+      "skills": [
+        "Spirit",
+        "Lore",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Fence of painted poles",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a row of tall poles painted in red and black bands lashed together into a wall, a bison skull fixed on the tallest",
+      "opened": "the same painted poles with two of them pulled out of the row, a gap through the middle",
+      "skills": [
+        "Negotiation",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "War dog under a hide lean-to",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a low lean-to of hides on poles, a scarred grey war dog lying low inside with only its eyes and bared teeth showing",
+      "opened": "the same hide lean-to empty, a gnawed bone left inside",
+      "skills": [
+        "Animal Handling",
+        "Cooking",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Mound foot",
+      "look": "the walking ground is a trodden earth path at the foot of the mound; behind it the great grass mound rising in steps, painted poles planted all along its terraces",
+      "curioTypes": [
+        "Barrier",
+        "Hidden treasure",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hide-hut village",
+      "look": "the walking ground is the packed earth between huts; behind it round hide huts with smoke rising from their tops, drying racks of fish and meat, dogs lying in the shade",
+      "curioTypes": [
+        "Storage",
+        "Healer",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Pole avenue",
+      "look": "the walking ground is a path of beaten earth; behind it a double row of tall painted poles with carved faces and bone fetishes, a cleared slope behind them",
+      "curioTypes": [
+        "Rescue",
+        "Curse",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Drum terrace",
+      "look": "the walking ground is the flat earth of a terrace on the mound, its deck filling the bottom quarter from edge to edge; behind it great hide war drums on frames, the land falling away beyond the terrace edge",
+      "curioTypes": [
+        "Blessing",
+        "Capture",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Ancestor graves",
+      "look": "the walking ground is a grassy path; behind it low burial mounds each marked with a painted pole and a skull, offerings of food and beads at their feet",
+      "curioTypes": [
+        "Shrine",
+        "Hidden treasure",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sweat lodge ground",
+      "look": "the walking ground is trampled grass by a creek; behind it dome lodges of hides and bent poles, a stone fire pit heating rocks, bathing pools at the water's edge",
+      "curioTypes": [
+        "Vermin",
+        "Healer",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Tanning ground",
+      "look": "the walking ground is bare earth stained dark; behind it frames of stretched hides, scraping logs and bark tubs, a heap of antlers and bones",
+      "curioTypes": [
+        "Storage",
+        "Harvest",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Carvers' camp",
+      "look": "the walking ground is a floor of wood chips; behind it half-carved poles lying on trestles, paint pots and adzes on a log, a great tusk stood against a lean-to",
+      "curioTypes": [
+        "Harvest",
+        "Blessing",
+        "Shrine"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hunting trail",
+      "look": "the walking ground is a narrow game trail through long grass; behind it a thicket at the foot of the mound, painted marker stones, a hunting blind of brush",
+      "curioTypes": [
+        "Lurker",
+        "Lucky find",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Spirit platform",
+      "look": "the walking ground is a log-paved floor high on the mound; behind it a raised platform of poles with long bundles wrapped in hides on top, feathers tied to every post",
+      "curioTypes": [
+        "Curse",
+        "Shrine",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Chieftain's longhall",
+      "look": "the walking ground is the earthen floor of a great longhall; behind it at the left and right sides carved roof posts and benches heaped with furs, a long fire pit glowing at one side, shields on the walls",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Mound summit",
+      "look": "the walking ground is the flat grassy top of the mound; behind it at the left side a ring of the tallest painted poles, at the right side war drums on frames, the sky wide and the plains far below",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {
+    "Vermin": "a nest or swarm of stinging or biting creatures in a thing that holds them: wasps in a totem, fire ants in a hollow statue, bees in a log drum, rats in a fallen stone head (injure; the image model refuses rigged weapons, E-0398 v25)"
+  }
+}

@@ -1,359 +1,371 @@
 {
- "locationType": "Caves / Undercity",
- "enemy": "Ghosts",
- "location": "The flooded mine",
- "curios": [
-  {
-   "name": "Miners' wage tin",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "small",
-   "look": "a dented tin pay box white with frost, standing on an upturned wooden bucket, its lid frozen shut and a small padlock on its hasp",
-   "opened": "the same tin pay box on the upturned bucket with its lid bent open and empty, the frost melted off it",
-   "skills": [
-    "Roguery",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Coffer in the ice",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high block of cloudy blue-white ice standing by itself, a small sealed iron-bound coffer frozen deep inside it",
-   "opened": "the same block of ice split down the middle into two halves, a coffer-shaped hollow inside, the coffer gone",
-   "skills": [
-    "Mining",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Trapped under a pit prop",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "large",
-   "look": "a fit woman in a soaked torn sleeveless shirt sitting wedged under a fallen timber pit prop, hugging her knees, wet hair hanging over her face, frost on her bare shoulders",
-   "opened": "the same fallen timber pit prop levered up and propped on a stone, a wet patch on the ground beneath it, nobody there",
-   "skills": [
-    "Athletics",
-    "Doctor",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Salvage diver",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad bare-chested bearded man sitting on a crate wringing out a wet shirt, a brass diving lamp, a coil of rope and a sack of salvaged candlesticks beside him",
-   "opened": "the same bearded man sitting on the crate bound hand and foot with rope, a cloth gag in his mouth, the lamp and the sack on the ground beside him",
-   "skills": [
-    "Negotiation",
-    "Intimidation",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Ghost-ore boulder",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high boulder of dark rock streaked with veins of pale blue ore, rimed with frost",
-   "opened": "the same dark boulder with a deep chisel-cut groove where the blue vein was taken out, rock chips round its foot",
-   "skills": [
-    "Mining",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Miners' tool rack",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a free-standing wooden rack of picks, shovels and coiled ropes, brass lanterns hanging from its pegs, frost on the iron heads",
-   "opened": "the same wooden rack with its pegs bare, a single broken shovel left leaning in it",
-   "skills": [
-    "Crafting",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Memorial shrine box",
-   "holds": [
-    "item"
-   ],
-   "type": "Shrine",
-   "form": "object",
-   "size": "medium",
-   "look": "a small wooden shrine box on a short post, toppled candles inside it, an old brass miner's lamp and a silver locket hung on a nail at its back",
-   "opened": "the same shrine box on its post with the candles stood up again, the lamp and the locket gone from the nail",
-   "skills": [
-    "Spirit",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Lamp-room stove",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "medium",
-   "look": "a squat black iron stove glowing red at its grate, a dented kettle on top, a bench beside it with a stack of dry grey blankets and a row of miners' lamps",
-   "opened": "the same iron stove gone cold, the kettle empty, the blankets unfolded and dropped on the bench",
-   "skills": [
-    "Cooking",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Frost-split props",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "large",
-   "look": "two upright timber pit props holding up a short sagging beam heaped with loose stones, both props split and white with frost",
-   "opened": "the same two props with a fresh third prop wedged between them, the beam held level and the stones lying safe on top",
-   "skills": [
-    "Mining",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Lamp of the drowned",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Blessing",
-   "form": "object",
-   "size": "large",
-   "look": "a tall iron lamp-post with a brass miner's lamp glowing pale blue at its top, small offerings of coins and boots set round its foot",
-   "opened": "the same iron lamp-post with its brass lamp gone dark and cold, the offerings still round its foot",
-   "skills": [
-    "Spirit",
-    "Negotiation",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Drowned man's helmet",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "small",
-   "look": "a dented rusted miner's helmet lying on a flat stone, a ring of toppled candles round it, frost spreading out across the stone from beneath it",
-   "opened": "the same rusted helmet on the flat stone with the candles stood upright and burned out, the frost gone",
-   "skills": [
-    "Spirit",
-    "Lore",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Jammed lift cage",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a wooden mine lift cage standing in its tall timber frame, its iron grille door rusted shut, a chain wound tight and jammed on the winch drum",
-   "opened": "the same lift cage in its timber frame with the grille door forced open and the chain hanging loose off the winch",
-   "skills": [
-    "Smithing",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Hand from the ore cart",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "an old iron ore cart brimming with black still water, a pale drowned hand gripping its rim from inside, a lamp glowing faintly under the surface",
-   "opened": "the same iron ore cart tipped on its side and drained, empty, the lamp lying dark beside it",
-   "skills": [
-    "Spirit",
-    "Ranged",
-    "Melee"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Pithead",
-   "look": "the walking ground is frozen mud at the shaft head; behind it the timber headframe with its winch wheel, a row of frosted miners' huts and a grey night sky beyond",
-   "curioTypes": [
-    "Stash",
-    "Barrier",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Shaft bottom",
-   "look": "the walking ground is wet planking at the shaft foot; behind it the dark shaft rising up out of sight, chains hanging down, water dripping from above",
-   "curioTypes": [
-    "Barrier",
-    "Rockfall",
-    "Save"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Flooded gallery",
-   "look": "the walking ground is a narrow rock ledge along the wall; behind it a long gallery flooded with black water, pit props standing up out of it, a faint lamp moving deep under the surface",
-   "curioTypes": [
-    "Lurker",
-    "Lucky find",
-    "Blessing"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Collapsed gallery",
-   "look": "the walking ground is a cleared way through rubble; behind it a gallery caved in to the roof, broken props and twisted rails sticking out of the fallen rock",
-   "curioTypes": [
-    "Save",
-    "Rockfall",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Pump room",
-   "look": "the walking ground is iron-plated floor; behind it a great rusted beam pump standing silent, pipes running down into flooded darkness, frost on the iron",
-   "curioTypes": [
-    "Storage",
-    "Capture",
-    "Lurker",
-    "Rest spot"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Ore chamber",
-   "look": "the walking ground is broken rock on the chamber floor; behind it a high chamber with rich veins in its walls, abandoned ladders and baskets of ore",
-   "curioTypes": [
-    "Harvest",
-    "Rockfall",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Miners' chapel",
-   "look": "the walking ground is a rough-cut rock floor; behind it a small chapel carved into the rock, a plain altar with toppled candles, names scratched over the walls",
-   "curioTypes": [
-    "Shrine",
-    "Curse",
-    "Blessing"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Frozen drift",
-   "look": "the walking ground is ice-rimed rock; behind it a tunnel sheathed in frost, icicles hanging from the props, cold mist lying low along the walls",
-   "curioTypes": [
-    "Curse",
-    "Rest spot",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Miners' bunkroom",
-   "look": "the walking ground is plank flooring; behind it rows of empty wooden bunks with frozen blankets, a cold iron stove at one side, boots lined along the wall",
-   "curioTypes": [
-    "Capture",
-    "Stash",
-    "Rest spot",
-    "Shrine"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Flooded stope",
-   "look": "the walking ground is a plank walkway on trestles over the water, its deck filling the bottom quarter from edge to edge; behind it a wide flooded cavity, half-sunk ore carts and floating timbers",
-   "curioTypes": [
-    "Lurker",
-    "Blessing",
-    "Curse"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Owner's drowned manor",
-   "look": "the walking ground is cracked marble tiles; behind it the hall of a grand house sunk into the mine, a wide stair, portraits on the walls, black water lapping at the far end",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Lake of lamps",
-   "look": "the walking ground is a stone shore; behind it a vast flooded cavern of still black water, many pale lamps drifting deep under its surface",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ]
+  "locationType": "Caves / Undercity",
+  "enemy": "Ghosts",
+  "location": "The flooded mine",
+  "curios": [
+    {
+      "name": "Miners' wage tin",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a dented tin pay box white with frost, standing on an upturned wooden bucket, its lid frozen shut and a small padlock on its hasp",
+      "opened": "the same tin pay box on the upturned bucket with its lid bent open and empty, the frost melted off it",
+      "skills": [
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Coffer in the ice",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high block of cloudy blue-white ice standing by itself, a small sealed iron-bound coffer frozen deep inside it",
+      "opened": "the same block of ice split down the middle into two halves, a coffer-shaped hollow inside, the coffer gone",
+      "skills": [
+        "Mining",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Trapped under a pit prop",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "large",
+      "look": "a fit woman in a soaked torn sleeveless shirt sitting wedged under a fallen timber pit prop, hugging her knees, wet hair hanging over her face, frost on her bare shoulders",
+      "opened": "the same fallen timber pit prop levered up and propped on a stone, a wet patch on the ground beneath it, nobody there",
+      "skills": [
+        "Athletics",
+        "Doctor",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Salvage diver",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bare-chested bearded man sitting on a crate wringing out a wet shirt, a brass diving lamp, a coil of rope and a sack of salvaged candlesticks beside him",
+      "opened": "the same bearded man sitting on the crate bound hand and foot with rope, a cloth gag in his mouth, the lamp and the sack on the ground beside him",
+      "skills": [
+        "Negotiation",
+        "Intimidation",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Ghost-ore boulder",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high boulder of dark rock streaked with veins of pale blue ore, rimed with frost",
+      "opened": "the same dark boulder with a deep chisel-cut groove where the blue vein was taken out, rock chips round its foot",
+      "skills": [
+        "Mining",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Miners' tool rack",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a free-standing wooden rack of picks, shovels and coiled ropes, brass lanterns hanging from its pegs, frost on the iron heads",
+      "opened": "the same wooden rack with its pegs bare, a single broken shovel left leaning in it",
+      "skills": [
+        "Crafting",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Memorial shrine box",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a small wooden shrine box on a short post, toppled candles inside it, an old brass miner's lamp and a silver locket hung on a nail at its back",
+      "opened": "the same shrine box on its post with the candles stood up again, the lamp and the locket gone from the nail",
+      "skills": [
+        "Spirit",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Lamp-room stove",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a squat black iron stove glowing red at its grate, a dented kettle on top, a bench beside it with a stack of dry grey blankets and a row of miners' lamps",
+      "opened": "the same iron stove gone cold, the kettle empty, the blankets unfolded and dropped on the bench",
+      "skills": [
+        "Cooking",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Frost-split props",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "two upright timber pit props holding up a short sagging beam heaped with loose stones, both props split and white with frost",
+      "opened": "the same two props with a fresh third prop wedged between them, the beam held level and the stones lying safe on top",
+      "skills": [
+        "Mining",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Lamp of the drowned",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "large",
+      "look": "a tall iron lamp-post with a brass miner's lamp glowing pale blue at its top, small offerings of coins and boots set round its foot",
+      "opened": "the same iron lamp-post with its brass lamp gone dark and cold, the offerings still round its foot",
+      "skills": [
+        "Spirit",
+        "Negotiation",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Drowned man's helmet",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "small",
+      "look": "a dented rusted miner's helmet lying on a flat stone, a ring of toppled candles round it, frost spreading out across the stone from beneath it",
+      "opened": "the same rusted helmet on the flat stone with the candles stood upright and burned out, the frost gone",
+      "skills": [
+        "Spirit",
+        "Lore",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Jammed lift cage",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden mine lift cage standing in its tall timber frame, its iron grille door rusted shut, a chain wound tight and jammed on the winch drum",
+      "opened": "the same lift cage in its timber frame with the grille door forced open and the chain hanging loose off the winch",
+      "skills": [
+        "Smithing",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Hand from the ore cart",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "an old iron ore cart brimming with black still water, a pale drowned hand gripping its rim from inside, a lamp glowing faintly under the surface",
+      "opened": "the same iron ore cart tipped on its side and drained, empty, the lamp lying dark beside it",
+      "skills": [
+        "Spirit",
+        "Ranged",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Pithead",
+      "look": "the walking ground is frozen mud at the shaft head; behind it the timber headframe with its winch wheel, a row of frosted miners' huts and a grey night sky beyond",
+      "curioTypes": [
+        "Stash",
+        "Barrier",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Shaft bottom",
+      "look": "the walking ground is wet planking at the shaft foot; behind it the dark shaft rising up out of sight, chains hanging down, water dripping from above",
+      "curioTypes": [
+        "Barrier",
+        "Rockfall",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Flooded gallery",
+      "look": "the walking ground is a narrow rock ledge along the wall; behind it a long gallery flooded with black water, pit props standing up out of it, a faint lamp moving deep under the surface",
+      "curioTypes": [
+        "Lurker",
+        "Lucky find",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Collapsed gallery",
+      "look": "the walking ground is a cleared way through rubble; behind it a gallery caved in to the roof, broken props and twisted rails sticking out of the fallen rock",
+      "curioTypes": [
+        "Save",
+        "Rockfall",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Pump room",
+      "look": "the walking ground is iron-plated floor; behind it a great rusted beam pump standing silent, pipes running down into flooded darkness, frost on the iron",
+      "curioTypes": [
+        "Storage",
+        "Capture",
+        "Lurker",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Ore chamber",
+      "look": "the walking ground is broken rock on the chamber floor; behind it a high chamber with rich veins in its walls, abandoned ladders and baskets of ore",
+      "curioTypes": [
+        "Harvest",
+        "Rockfall",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Miners' chapel",
+      "look": "the walking ground is a rough-cut rock floor; behind it a small chapel carved into the rock, a plain altar with toppled candles, names scratched over the walls",
+      "curioTypes": [
+        "Shrine",
+        "Curse",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Frozen drift",
+      "look": "the walking ground is ice-rimed rock; behind it a tunnel sheathed in frost, icicles hanging from the props, cold mist lying low along the walls",
+      "curioTypes": [
+        "Curse",
+        "Rest spot",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Miners' bunkroom",
+      "look": "the walking ground is plank flooring; behind it rows of empty wooden bunks with frozen blankets, a cold iron stove at one side, boots lined along the wall",
+      "curioTypes": [
+        "Capture",
+        "Stash",
+        "Rest spot",
+        "Shrine"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Flooded stope",
+      "look": "the walking ground is a plank walkway on trestles over the water, its deck filling the bottom quarter from edge to edge; behind it a wide flooded cavity, half-sunk ore carts and floating timbers",
+      "curioTypes": [
+        "Lurker",
+        "Blessing",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Owner's drowned manor",
+      "look": "the walking ground is cracked marble tiles; behind it the hall of a grand house sunk into the mine, a wide stair, portraits on the walls, black water lapping at the far end",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Lake of lamps",
+      "look": "the walking ground is a stone shore; behind it a vast flooded cavern of still black water, many pale lamps drifting deep under its surface",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
 }

@@ -1,362 +1,374 @@
 {
- "locationType": "Caves / Undercity",
- "enemy": "Plants",
- "location": "The fungal caverns",
- "curios": [
-  {
-   "name": "Root-gripped chest",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a small iron-bound wooden chest held up off the ground in a knot of thick pale roots, the roots wound tight round its lid and hasp, gold coins showing at a split corner",
-   "opened": "the same knot of pale roots hacked open and sagging, the chest sitting in it with its lid thrown open, empty",
-   "skills": [
-    "Nature",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Coffer under a toppled cap",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a toppled giant mushroom cap as wide as a cart lying tilted on its broken stalk, pale pink gills underneath, a small sealed coffer tucked in under its rim",
-   "opened": "the same toppled mushroom cap on its broken stalk with nothing under its rim, a few torn gills on the ground",
-   "skills": [
-    "Nature",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "In the pitcher plant",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "large",
-   "look": "a fit woman with a bare midriff sunk to the waist in the mouth of a giant green-and-red pitcher plant, her arms resting on its rim, her head drooping and long hair over her face",
-   "opened": "the same giant pitcher plant with its mouth slit open down one side, a little clear liquid run out at its foot, nobody in it",
-   "skills": [
-    "Nature",
-    "Alchemy",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Spore farmer",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad hairy-chested man in a rough sackcloth apron over his bare torso, kneeling to fill a sack with pale mushroom caps from a basket, seen from behind",
-   "opened": "the same broad man kneeling by the sack and basket bound hand and foot with rope, a cloth gag in his mouth",
-   "skills": [
-    "Roguery",
-    "Intimidation",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Giant bloom",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a giant pale violet bloom on a thick ribbed stalk, taller than a man, its petals curled open round a heart of heavy golden pollen",
-   "opened": "the same thick ribbed stalk with its bloom cut off clean at the top, a few violet petals lying at its foot",
-   "skills": [
-    "Nature",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Cut mushroom stalk",
-   "holds": [
-    "goods"
-   ],
-   "type": "Forage",
-   "form": "object",
-   "size": "large",
-   "look": "a thick felled length of giant mushroom stalk lying on its side, its spongy white wood showing at the cut ends, a bow saw resting on top",
-   "opened": "the same mushroom stalk sawn short, only one round left lying beside the stump end, white sawdust round it",
-   "skills": [
-    "Crafting",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Mycologist's handcart",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "large",
-   "look": "a small two-wheeled handcart with racks of glass jars of pale glowing spores, a little brass press and a locked tin box strapped to its bed",
-   "opened": "the same handcart with its tin box sprung open and empty, the spore jars still in their racks",
-   "skills": [
-    "Alchemy",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Healing moss mound",
-   "holds": [
-    "healing"
-   ],
-   "type": "Remedy",
-   "form": "object",
-   "size": "medium",
-   "look": "a soft knee-high mound of bright green cushion moss dotted with tiny white star-shaped flowers, beads of clear dew on it",
-   "opened": "the same moss mound cropped short and bare in patches, the white flowers picked",
-   "skills": [
-    "Nature",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Bursting pod plant",
-   "holds": [
-    "injure"
-   ],
-   "type": "Trap",
-   "form": "object",
-   "size": "medium",
-   "look": "a squat waist-high plant of thick leathery leaves, swollen spiked seed pods as big as fists hanging heavy from it, ready to burst",
-   "opened": "the same squat plant with its pods burst and hanging empty, the spiked husks lying harmless round its foot",
-   "skills": [
-    "Nature",
-    "Melee",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Bleeding sap stump",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Blessing",
-   "form": "object",
-   "size": "medium",
-   "look": "the cut stump of a fungus tree as high as a waist, thick red sap oozing from its rings down into a wooden bowl set at its foot",
-   "opened": "the same stump with its sap dried to a dark crust, the wooden bowl wiped empty",
-   "skills": [
-    "Alchemy",
-    "Nature",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Split puffball",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Foul air",
-   "form": "object",
-   "size": "medium",
-   "look": "a giant grey puffball as high as a waist, split open across its top and leaking a thick cloud of brown spores",
-   "opened": "the same puffball sagged flat and wrinkled, emptied, no spores rising",
-   "skills": [
-    "Alchemy",
-    "Survival",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Thorn-vine wall",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a head-high wall of black thorn vines thick as wrists, woven tight round a frame of dead grey mushroom stalks",
-   "opened": "the same frame of dead stalks with a man-wide gap hacked through the thorn vines, the cut vines heaped at its sides",
-   "skills": [
-    "Melee",
-    "Nature",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Tendril-hung mushroom",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "large",
-   "look": "a giant purple mushroom as tall as a man, a curtain of sticky barbed tendrils hanging from under its cap all round, a few small bones caught in them",
-   "opened": "the same purple mushroom with its tendrils cut off and lying in a limp heap at its foot",
-   "skills": [
-    "Ranged",
-    "Nature",
-    "Melee"
-   ]
+  "locationType": "Caves / Undercity",
+  "enemy": "Plants",
+  "location": "The fungal caverns",
+  "curios": [
+    {
+      "name": "Root-gripped chest",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a small iron-bound wooden chest held up off the ground in a knot of thick pale roots, the roots wound tight round its lid and hasp, gold coins showing at a split corner",
+      "opened": "the same knot of pale roots hacked open and sagging, the chest sitting in it with its lid thrown open, empty",
+      "skills": [
+        "Nature",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Coffer under a toppled cap",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a toppled giant mushroom cap as wide as a cart lying tilted on its broken stalk, pale pink gills underneath, a small sealed coffer tucked in under its rim",
+      "opened": "the same toppled mushroom cap on its broken stalk with nothing under its rim, a few torn gills on the ground",
+      "skills": [
+        "Nature",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "In the pitcher plant",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "large",
+      "look": "a fit woman with a bare midriff sunk to the waist in the mouth of a giant green-and-red pitcher plant, her arms resting on its rim, her head drooping and long hair over her face",
+      "opened": "the same giant pitcher plant with its mouth slit open down one side, a little clear liquid run out at its foot, nobody in it",
+      "skills": [
+        "Nature",
+        "Alchemy",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Spore farmer",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad hairy-chested man in a rough sackcloth apron over his bare torso, kneeling to fill a sack with pale mushroom caps from a basket, seen from behind",
+      "opened": "the same broad man kneeling by the sack and basket bound hand and foot with rope, a cloth gag in his mouth",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Giant bloom",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a giant pale violet bloom on a thick ribbed stalk, taller than a man, its petals curled open round a heart of heavy golden pollen",
+      "opened": "the same thick ribbed stalk with its bloom cut off clean at the top, a few violet petals lying at its foot",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Cut mushroom stalk",
+      "holds": [
+        "goods"
+      ],
+      "type": "Forage",
+      "form": "object",
+      "size": "large",
+      "look": "a thick felled length of giant mushroom stalk lying on its side, its spongy white wood showing at the cut ends, a bow saw resting on top",
+      "opened": "the same mushroom stalk sawn short, only one round left lying beside the stump end, white sawdust round it",
+      "skills": [
+        "Crafting",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Mycologist's handcart",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "large",
+      "look": "a small two-wheeled handcart with racks of glass jars of pale glowing spores, a little brass press and a locked tin box strapped to its bed",
+      "opened": "the same handcart with its tin box sprung open and empty, the spore jars still in their racks",
+      "skills": [
+        "Alchemy",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Healing moss mound",
+      "holds": [
+        "healing"
+      ],
+      "type": "Remedy",
+      "form": "object",
+      "size": "medium",
+      "look": "a soft knee-high mound of bright green cushion moss dotted with tiny white star-shaped flowers, beads of clear dew on it",
+      "opened": "the same moss mound cropped short and bare in patches, the white flowers picked",
+      "skills": [
+        "Nature",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Bursting pod plant",
+      "holds": [
+        "injure"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "look": "a squat waist-high plant of thick leathery leaves, swollen spiked seed pods as big as fists hanging heavy from it, ready to burst",
+      "opened": "the same squat plant with its pods burst and hanging empty, the spiked husks lying harmless round its foot",
+      "skills": [
+        "Nature",
+        "Melee",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Bleeding sap stump",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "medium",
+      "look": "the cut stump of a fungus tree as high as a waist, thick red sap oozing from its rings down into a wooden bowl set at its foot",
+      "opened": "the same stump with its sap dried to a dark crust, the wooden bowl wiped empty",
+      "skills": [
+        "Alchemy",
+        "Nature",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Split puffball",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a giant grey puffball as high as a waist, split open across its top and leaking a thick cloud of brown spores",
+      "opened": "the same puffball sagged flat and wrinkled, emptied, no spores rising",
+      "skills": [
+        "Alchemy",
+        "Survival",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Thorn-vine wall",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a head-high wall of black thorn vines thick as wrists, woven tight round a frame of dead grey mushroom stalks",
+      "opened": "the same frame of dead stalks with a man-wide gap hacked through the thorn vines, the cut vines heaped at its sides",
+      "skills": [
+        "Melee",
+        "Nature",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Tendril-hung mushroom",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a giant purple mushroom as tall as a man, a curtain of sticky barbed tendrils hanging from under its cap all round, a few small bones caught in them",
+      "opened": "the same purple mushroom with its tendrils cut off and lying in a limp heap at its foot",
+      "skills": [
+        "Ranged",
+        "Nature",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Mushroom forest",
+      "look": "the walking ground is soft dark earth; behind it giant mushrooms as tall as trees, their broad caps glowing pale blue overhead",
+      "curioTypes": [
+        "Lucky find",
+        "Forage",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Vine tunnel",
+      "look": "the walking ground is a tunnel floor of trodden moss; behind it walls thick with hanging green vines, giant leaves curling out of them",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Bloom chamber",
+      "look": "the walking ground is a carpet of fallen violet petals; behind it a cave of giant blooms on thick stalks, golden pollen drifting under the roof",
+      "curioTypes": [
+        "Harvest",
+        "Save",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Spore hollow",
+      "look": "the walking ground is a crust of dry brown spores; behind it a low cave crowded with puffballs and shelf fungus, a brown spore haze hanging in the air",
+      "curioTypes": [
+        "Foul air",
+        "Trap",
+        "Remedy"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Root cave",
+      "look": "the walking ground is a floor of flattened roots; behind it great pale roots twisting down from the cave roof and burrowing into the walls",
+      "curioTypes": [
+        "Stash",
+        "Lurker",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Pitcher marsh",
+      "look": "the walking ground is a raised strip of firm moss; behind it giant pitcher plants standing in a dark bog, mist lying on the water",
+      "curioTypes": [
+        "Save",
+        "Lurker",
+        "Remedy"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Spore farm",
+      "look": "the walking ground is raked soil between the beds; behind it rows of cultivated mushroom beds, stacked sacks and baskets, a small turf hut at one side",
+      "curioTypes": [
+        "Capture",
+        "Cabinet",
+        "Forage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Thorn passage",
+      "look": "the walking ground is a path of black earth; behind it and at both sides walls of black thorn vines, a narrow gap through them at the far end",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Moss gallery",
+      "look": "the walking ground is soft green moss; behind it walls draped in thick moss and small shelf fungus, water dripping from the roof",
+      "curioTypes": [
+        "Remedy",
+        "Blessing",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Felled mushroom grove",
+      "look": "the walking ground is a floor of white sawdust; behind it the cut stumps of giant mushrooms, felled stalks stacked against the wall",
+      "curioTypes": [
+        "Forage",
+        "Cabinet",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Heart-tree garden",
+      "look": "the walking ground is the grassy floor of an overgrown garden; behind it a great heart-tree at the left side with a glowing red knot in its trunk, its roots wrapped round broken statues and old stone walls across the back",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Cathedral of caps",
+      "look": "the walking ground is a wide clearing of moss; behind it the tallest mushrooms of the caverns rising like pillars to a roof of interlocking caps",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {
+    "Remedy": "a natural cure to eat or take where it grows: a honey cell, a healing moss (healing that is neither water, a rest nor a person)"
   }
- ],
- "rooms": [
-  {
-   "name": "Mushroom forest",
-   "look": "the walking ground is soft dark earth; behind it giant mushrooms as tall as trees, their broad caps glowing pale blue overhead",
-   "curioTypes": [
-    "Lucky find",
-    "Forage",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Vine tunnel",
-   "look": "the walking ground is a tunnel floor of trodden moss; behind it walls thick with hanging green vines, giant leaves curling out of them",
-   "curioTypes": [
-    "Barrier",
-    "Lurker",
-    "Trap"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bloom chamber",
-   "look": "the walking ground is a carpet of fallen violet petals; behind it a cave of giant blooms on thick stalks, golden pollen drifting under the roof",
-   "curioTypes": [
-    "Harvest",
-    "Save",
-    "Foul air"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Spore hollow",
-   "look": "the walking ground is a crust of dry brown spores; behind it a low cave crowded with puffballs and shelf fungus, a brown spore haze hanging in the air",
-   "curioTypes": [
-    "Foul air",
-    "Trap",
-    "Remedy"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Root cave",
-   "look": "the walking ground is a floor of flattened roots; behind it great pale roots twisting down from the cave roof and burrowing into the walls",
-   "curioTypes": [
-    "Stash",
-    "Lurker",
-    "Blessing"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Pitcher marsh",
-   "look": "the walking ground is a raised strip of firm moss; behind it giant pitcher plants standing in a dark bog, mist lying on the water",
-   "curioTypes": [
-    "Save",
-    "Lurker",
-    "Remedy"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Spore farm",
-   "look": "the walking ground is raked soil between the beds; behind it rows of cultivated mushroom beds, stacked sacks and baskets, a small turf hut at one side",
-   "curioTypes": [
-    "Capture",
-    "Cabinet",
-    "Forage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Thorn passage",
-   "look": "the walking ground is a path of black earth; behind it and at both sides walls of black thorn vines, a narrow gap through them at the far end",
-   "curioTypes": [
-    "Barrier",
-    "Trap",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Moss gallery",
-   "look": "the walking ground is soft green moss; behind it walls draped in thick moss and small shelf fungus, water dripping from the roof",
-   "curioTypes": [
-    "Remedy",
-    "Blessing",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Felled mushroom grove",
-   "look": "the walking ground is a floor of white sawdust; behind it the cut stumps of giant mushrooms, felled stalks stacked against the wall",
-   "curioTypes": [
-    "Forage",
-    "Cabinet",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Heart-tree garden",
-   "look": "the walking ground is the grassy floor of an overgrown garden; behind it a great heart-tree at the left side with a glowing red knot in its trunk, its roots wrapped round broken statues and old stone walls across the back",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Cathedral of caps",
-   "look": "the walking ground is a wide clearing of moss; behind it the tallest mushrooms of the caverns rising like pillars to a roof of interlocking caps",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {
-  "Remedy": "a natural cure to eat or take where it grows: a honey cell, a healing moss (healing that is neither water, a rest nor a person)"
- }
 }

@@ -1,0 +1,396 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Slavers",
+  "location": "The demon bazaar",
+  "curios": [
+    {
+      "name": "Brimstone till",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a squat black iron till box on clawed feet, a heap of gold coins glowing faintly inside behind a little grille door",
+      "opened": "the same black till box with its grille door torn open, empty inside",
+      "skills": [
+        "Roguery",
+        "Magic",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Box under a glass bell",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Treasure room",
+      "form": "object",
+      "size": "medium",
+      "look": "a little round table on curly legs, a tall glass bell jar on it, a small sealed silver box sitting inside the jar",
+      "opened": "the same little table with the glass bell jar lifted off and set beside it, empty",
+      "skills": [
+        "Magic",
+        "Roguery",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Mortal in a gilded birdcage",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a man-high gilded birdcage with curly bars on a carved foot, a fit woman in a plain linen travelling dress sitting on its floor with her knees drawn up, her face hidden by her hair",
+      "opened": "the same gilded birdcage with its little door open, a ribbon on its floor, nobody inside",
+      "skills": [
+        "Magic",
+        "Roguery",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Hunter sold for a wish",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bare-chested man with a hairy chest in leather trousers, a plain iron collar on his neck, sitting on a black stone block with his arms crossed, his face in shadow under shaggy hair",
+      "opened": "the same black stone block with an opened iron collar left on it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Spirit",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Mortal broker at the scales",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad-shouldered man in a patched velvet coat open over a bare chest, sitting at a small stall table weighing a glowing marble on brass scales, his face hidden under a wide-brimmed hat",
+      "opened": "the same man sitting by the little table with his wrists roped together in front of him, the brass scales tipped over",
+      "skills": [
+        "Negotiation",
+        "Roguery",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Shed demon horn on a cushion",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a big curled black demon horn as long as an arm, lying on a red velvet cushion on top of a lacquered crate",
+      "opened": "the same red velvet cushion on the lacquered crate, empty",
+      "skills": [
+        "Alchemy",
+        "Crafting",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Cart of red silk and spice",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a little black lacquered cart heaped with bolts of red silk and stoppered jars of strange glowing spices under a fringed canopy",
+      "opened": "the same lacquered cart with its canopy folded and its bed empty",
+      "skills": [
+        "Tailoring",
+        "Negotiation",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Demon's contract stall",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "large",
+      "look": "a small crooked wooden stall with a red awning, a stack of blank parchment contracts, a black quill and a sealed red glass inkpot on its counter",
+      "opened": "the same crooked stall with its counter bare, the inkpot and contracts gone",
+      "skills": [
+        "Lore",
+        "Magic",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Mortal healer on a stool",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a low-necked green dress and a shawl, sitting on a stool with a basket of glowing herbs in her lap, her face shaded by her hood",
+      "opened": "the same woman on her stool, her basket of herbs empty",
+      "skills": [
+        "Doctor",
+        "Nature",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Jar of biting imps",
+      "holds": [
+        "injure"
+      ],
+      "type": "Vermin",
+      "form": "object",
+      "size": "medium",
+      "look": "a big glass jar on a three-legged stool, crammed with tiny red winged imps pressed to the glass, its cork loose",
+      "opened": "the same glass jar on the stool with its cork pushed in tight, the imps dozing",
+      "skills": [
+        "Animal Handling",
+        "Magic",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Grinning luck idol",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "medium",
+      "look": "a knee-high black stone idol of a grinning horned imp on a little plinth, a bowl of glowing coals at its feet",
+      "opened": "the same idol with its coals burned down to red embers, a coin left in the bowl",
+      "skills": [
+        "Spirit",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Forgetting-wine bowl",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a wide silver bowl on a tall stand, brimming with dark purple wine, red poppy petals floating on it",
+      "opened": "the same silver bowl tipped empty on its stand",
+      "skills": [
+        "Spirit",
+        "Alchemy",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Spiked iron turnstile",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a tall black iron turnstile with spiked arms standing in a short fence of the same black iron",
+      "opened": "the same turnstile with one spiked arm snapped off, the way open",
+      "skills": [
+        "Smithing",
+        "Magic",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Biting ring box",
+      "holds": [
+        "wound"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "small",
+      "look": "a small open red lacquered box on a stool, a gold ring set inside on velvet, rows of sharp little teeth along its lid's rim",
+      "opened": "the same red lacquered box shut and tied with string, harmless",
+      "skills": [
+        "Roguery",
+        "Lore",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Bazaar gate",
+      "look": "the walking ground is cracked black flagstones; behind it a tall gate of black iron spikes under a purple sky with two red moons, green-flamed lanterns on its posts",
+      "curioTypes": [
+        "Barrier",
+        "Vermin",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Cage row",
+      "look": "the walking ground is ash-grey paving; behind it rows of gilded and iron cages stacked on carts, cloths over some, under a swirling violet sky",
+      "curioTypes": [
+        "Rescue",
+        "Capture",
+        "Treasure room"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Contract alley",
+      "look": "the walking ground is a narrow lane of red brick; behind it crooked stalls with red awnings, parchments hung on strings, a horned demon statue at the corner",
+      "curioTypes": [
+        "Cabinet",
+        "Capture",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Brimstone pits",
+      "look": "the walking ground is crusted yellow rock; behind it steaming pits of yellow brimstone among black rocks under a sickly green sky",
+      "curioTypes": [
+        "Harvest",
+        "Vermin",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Spice stalls",
+      "look": "the walking ground is a rug-laid lane; behind it stalls heaped with strange spices and red silks under striped canopies, brass lamps hanging",
+      "curioTypes": [
+        "Storage",
+        "Stash",
+        "Healer"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Feast pavilion",
+      "look": "the walking ground is a long woven rug; behind it low tables heaped with dark fruit and wine under a black silk canopy, cushions on the ground",
+      "curioTypes": [
+        "Curse",
+        "Storage",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Idol plaza",
+      "look": "the walking ground is black marble; behind it a ring of tall horned statues round a dry fountain, a floating island of rock hanging in the sky",
+      "curioTypes": [
+        "Blessing",
+        "Curse",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Rib bridge",
+      "look": "the walking ground is the broad plank deck of a bridge laid on great bone ribs, filling the whole bottom quarter from edge to edge; behind its rail a chasm glowing red far below",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Curio tent",
+      "look": "the walking ground is trodden purple moss; behind it a dim tent of hanging trinkets, jars and horned skulls on shelves",
+      "curioTypes": [
+        "Treasure room",
+        "Stash",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Mortals' corner",
+      "look": "the walking ground is muddy straw; behind it a fenced corner of patched awnings where mortal traders sit, cage carts parked against the fence",
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Rescue",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bazaar holding yard",
+      "look": "the walking ground is smooth black stone in a holding yard; behind it a fence of black iron thorns with pens of gilded bars, a raised auction block of red stone with steps at the right side, a strange violet sky above",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "The peddler's great tent",
+      "look": "the walking ground is a vast red carpet; behind it the inside of a huge silk pavilion, brass pillars at each side, the demon peddler's high cushioned seat on a dais at the left side, hanging lamps",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {
+    "Vermin": "a nest of stinging or biting creatures: hornets, ants, rats, scorpions, eels, imps (the image model refuses rigged weapons, E-0398 v25)"
+  }
+}

@@ -1,378 +1,391 @@
 {
- "locationType": "Stronghold",
- "enemy": "Ensorcelled thralls",
- "location": "The puppet castle",
- "curios": [
-  {
-   "name": "Paymaster's counting table",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a trestle table with neat stacks of gold coins and a brass scale, a ledger shut on it, a stool pushed back",
-   "opened": "the same trestle table with the brass scale and the shut ledger, the coin stacks gone",
-   "skills": [
-    "Roguery",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Empty armour with a box",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "an empty suit of plate armour sitting upright on a bench, visor shut, a small sealed box held in its lap by its gauntlets",
-   "opened": "the same empty armour sitting on the bench, its gauntlets open in its lap, nothing in them",
-   "skills": [
-    "Smithing",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Guard who never blinks",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a muscular man in a guard's surcoat standing stiff at attention, a halberd upright in his hand, eyes wide and unblinking in a shadowed face, thin dark threads rising from his shoulders",
-   "opened": "the same spot with the halberd and surcoat lying on the floor, the snapped dark threads, nobody there",
-   "skills": [
-    "Spirit",
-    "Leadership",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Handler at her strings",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a hooded dark gown with bare shoulders, sitting with her back turned at a small table, winding dark thread onto wooden puppet crosses",
-   "opened": "the same woman sitting at the small table tied to her chair with rope, wrists bound, a cloth gag in her mouth, her puppet crosses scattered",
-   "skills": [
-    "Roguery",
-    "Intimidation",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Spool of dark thread",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a big wooden spool on an iron stand wound thick with glimmering dark thread",
-   "opened": "the same wooden spool on its stand stripped down to a few turns of thread",
-   "skills": [
-    "Tailoring",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Cold kitchen table",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a big scrubbed kitchen table laden with half-chopped vegetables, round loaves, sacks of flour and a ham, the knives laid down neatly",
-   "opened": "the same scrubbed kitchen table cleared bare, a few crumbs and a knife left",
-   "skills": [
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Puppet-maker's bench",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a workbench with half-carved wooden puppet heads, carving tools, pots of paint and a small locked case of polished wood",
-   "opened": "the same workbench with the small case standing open and empty, the puppet heads pushed aside",
-   "skills": [
-    "Artistry",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Steaming bathtub",
-   "holds": [
-    "healing"
-   ],
-   "type": "Spring",
-   "form": "object",
-   "size": "medium",
-   "look": "a big round wooden bathtub of steaming water on a low step, towels folded on a stool beside it",
-   "opened": "the same wooden bathtub with its water gone cool and low, the towels used and dropped on the stool",
-   "skills": [
-    "Doctor",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Tottering armour heap",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "large",
-   "look": "a tall heap of empty helmets, breastplates and shields stacked high and leaning hard over",
-   "opened": "the same armour pushed down into a low wide heap on the floor",
-   "skills": [
-    "Athletics",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Fallen house banner",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "War cry",
-   "form": "object",
-   "size": "large",
-   "look": "a tall banner pole on an iron stand, the castle's blue and silver banner torn and hanging, a dark cloth patch with a spiral stitched over its middle",
-   "opened": "the same tall banner pole with the blue and silver banner mended and flying straight, the dark patch torn off and lying at its foot",
-   "skills": [
-    "Tailoring",
-    "Leadership",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Stranger's sigil stone",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high black stone pillar carved with a deep spiral, thin threads of dark light rising from it",
-   "opened": "the same black stone pillar with its spiral carving chiselled away, no threads",
-   "skills": [
-    "Magic",
-    "Spirit",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Thread-strung doorway",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a free-standing stone door frame strung across with a tight web of dark glimmering threads",
-   "opened": "the same stone door frame with the threads cut and hanging loose at its sides",
-   "skills": [
-    "Magic",
-    "Tailoring",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Smiling footman",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "person",
-   "size": "medium",
-   "look": "a tall broad footman in blue livery standing very still holding a silver tray, a carving knife lying on the tray, his face shadowed but for a fixed smile",
-   "opened": "the same silver tray lying on the floor, the carving knife beside it, nobody there",
-   "skills": [
-    "Melee",
-    "Ranged"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Silent gate",
-   "look": "the walking ground is a cobbled road before the gate; behind it the gatehouse with its gate open, helmets set on the merlons where guards should be",
-   "curioTypes": [
-    "Barrier",
-    "Lurker",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Deserted guard post",
-   "look": "the walking ground is flagstones; behind it an empty sentry box, a brazier gone cold, empty armour sitting on a stool",
-   "curioTypes": [
-    "Lucky find",
-    "Rescue",
-    "Rockfall",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Courtyard",
-   "look": "the walking ground is the courtyard's flagstones; behind it a stone fountain, washing left on a line, a cart with its horse gone",
-   "curioTypes": [
-    "War cry",
-    "Storage",
-    "Curse",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Barracks",
-   "look": "the walking ground is floorboards; behind it rows of neatly made bunks, armour on stands at the end of each",
-   "curioTypes": [
-    "Lucky find",
-    "Rescue",
-    "Rockfall",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Kitchens",
-   "look": "the walking ground is the flagstone kitchen floor; behind it cold ovens, pots on hooks, a spit over a dead fire",
-   "curioTypes": [
-    "Storage",
-    "Lurker",
-    "Spring",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Banquet hall",
-   "look": "the walking ground is the hall's long floor; behind it long tables laid with plates for a feast nobody eats, banners above",
-   "curioTypes": [
-    "Stash",
-    "War cry",
-    "Lurker",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Chapel",
-   "look": "the walking ground is the flagstone aisle; behind it an altar draped with a dark banner, pews in neat rows, a tall window",
-   "curioTypes": [
-    "Curse",
-    "War cry",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Puppet workshop",
-   "look": "the walking ground is floorboards; behind it wooden puppets hung in rows from the beams, workbenches with paint pots, a window",
-   "curioTypes": [
-    "Cabinet",
-    "Harvest",
-    "Capture",
-    "Curse"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bathhouse",
-   "look": "the walking ground is a tiled floor; behind it a tiled pool with steam over it, wooden tubs, towels on pegs",
-   "curioTypes": [
-    "Spring",
-    "Harvest",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Wall-walk",
-   "look": "the walking ground is the broad stone wall-walk, its deck filling the whole bottom quarter from edge to edge; behind it the battlements with empty helmets on posts in each gap, the castle's town far below",
-   "curioTypes": [
-    "War cry",
-    "Barrier",
-    "Spring",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Gallery of armour",
-   "look": "the walking ground is polished floorboards; behind it two long rows of empty armour on stands, tall windows between",
-   "curioTypes": [
-    "Lurker",
-    "Rockfall",
-    "Harvest",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Puppet-master's hall",
-   "look": "the walking ground is a black marble floor; behind it a dais with a tall chair at one side, threads hanging from the dark vault high above",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Throne room",
-   "look": "the walking ground is a red carpet over flagstones; behind it the old lord's empty throne on a dais at one side, his crown left on its seat, banners and tall windows",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Stronghold",
+  "enemy": "Ensorcelled thralls",
+  "location": "The puppet castle",
+  "curios": [
+    {
+      "name": "Paymaster's counting table",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a trestle table with neat stacks of gold coins and a brass scale, a ledger shut on it, a stool pushed back",
+      "opened": "the same trestle table with the brass scale and the shut ledger, the coin stacks gone",
+      "skills": [
+        "Roguery",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Empty armour with a box",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "an empty suit of plate armour sitting upright on a bench, visor shut, a small sealed box held in its lap by its gauntlets",
+      "opened": "the same empty armour sitting on the bench, its gauntlets open in its lap, nothing in them",
+      "skills": [
+        "Smithing",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Guard who never blinks",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a muscular man in a guard's surcoat standing stiff at attention, a halberd upright in his hand, eyes wide and unblinking in a shadowed face, thin dark threads rising from his shoulders",
+      "opened": "the same spot with the halberd and surcoat lying on the floor, the snapped dark threads, nobody there",
+      "skills": [
+        "Spirit",
+        "Leadership",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Handler at her strings",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a hooded dark gown with bare shoulders, sitting with her back turned at a small table, winding dark thread onto wooden puppet crosses",
+      "opened": "the same woman sitting at the small table tied to her chair with rope, wrists bound, a cloth gag in her mouth, her puppet crosses scattered",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Spool of dark thread",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a big wooden spool on an iron stand wound thick with glimmering dark thread",
+      "opened": "the same wooden spool on its stand stripped down to a few turns of thread",
+      "skills": [
+        "Tailoring",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Cold kitchen table",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a big scrubbed kitchen table laden with half-chopped vegetables, round loaves, sacks of flour and a ham, the knives laid down neatly",
+      "opened": "the same scrubbed kitchen table cleared bare, a few crumbs and a knife left",
+      "skills": [
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Puppet-maker's bench",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a workbench with half-carved wooden puppet heads, carving tools, pots of paint and a small locked case of polished wood",
+      "opened": "the same workbench with the small case standing open and empty, the puppet heads pushed aside",
+      "skills": [
+        "Artistry",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Steaming bathtub",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a big round wooden bathtub of steaming water on a low step, towels folded on a stool beside it",
+      "opened": "the same wooden bathtub with its water gone cool and low, the towels used and dropped on the stool",
+      "skills": [
+        "Doctor",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Tottering armour heap",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a tall heap of empty helmets, breastplates and shields stacked high and leaning hard over",
+      "opened": "the same armour pushed down into a low wide heap on the floor",
+      "skills": [
+        "Athletics",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Fallen house banner",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "large",
+      "look": "a tall banner pole on an iron stand, the castle's blue and silver banner torn and hanging, a dark cloth patch with a spiral stitched over its middle",
+      "opened": "the same tall banner pole with the blue and silver banner mended and flying straight, the dark patch torn off and lying at its foot",
+      "skills": [
+        "Tailoring",
+        "Leadership",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Stranger's sigil stone",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high black stone pillar carved with a deep spiral, thin threads of dark light rising from it",
+      "opened": "the same black stone pillar with its spiral carving chiselled away, no threads",
+      "skills": [
+        "Magic",
+        "Spirit",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Thread-strung doorway",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a free-standing stone door frame strung across with a tight web of dark glimmering threads",
+      "opened": "the same stone door frame with the threads cut and hanging loose at its sides",
+      "skills": [
+        "Magic",
+        "Tailoring",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Smiling footman",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "person",
+      "size": "medium",
+      "look": "a tall broad footman in blue livery standing very still holding a silver tray, a carving knife lying on the tray, his face shadowed but for a fixed smile",
+      "opened": "the same silver tray lying on the floor, the carving knife beside it, nobody there",
+      "skills": [
+        "Melee",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Silent gate",
+      "look": "the walking ground is a cobbled road before the gate; behind it the gatehouse with its gate open, helmets set on the merlons where guards should be",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Deserted guard post",
+      "look": "the walking ground is flagstones; behind it an empty sentry box, a brazier gone cold, empty armour sitting on a stool",
+      "curioTypes": [
+        "Lucky find",
+        "Rescue",
+        "Rockfall",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Courtyard",
+      "look": "the walking ground is the courtyard's flagstones; behind it a stone fountain, washing left on a line, a cart with its horse gone",
+      "curioTypes": [
+        "War cry",
+        "Storage",
+        "Curse",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Barracks",
+      "look": "the walking ground is floorboards; behind it rows of neatly made bunks, armour on stands at the end of each",
+      "curioTypes": [
+        "Lucky find",
+        "Rescue",
+        "Rockfall",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Kitchens",
+      "look": "the walking ground is the flagstone kitchen floor; behind it cold ovens, pots on hooks, a spit over a dead fire",
+      "curioTypes": [
+        "Storage",
+        "Lurker",
+        "Spring",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Banquet hall",
+      "look": "the walking ground is the hall's long floor; behind it long tables laid with plates for a feast nobody eats, banners above",
+      "curioTypes": [
+        "Stash",
+        "War cry",
+        "Lurker",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Chapel",
+      "look": "the walking ground is the flagstone aisle; behind it an altar draped with a dark banner, pews in neat rows, a tall window",
+      "curioTypes": [
+        "Curse",
+        "War cry",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Puppet workshop",
+      "look": "the walking ground is floorboards; behind it wooden puppets hung in rows from the beams, workbenches with paint pots, a window",
+      "curioTypes": [
+        "Cabinet",
+        "Harvest",
+        "Capture",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Bathhouse",
+      "look": "the walking ground is a tiled floor; behind it a tiled pool with steam over it, wooden tubs, towels on pegs",
+      "curioTypes": [
+        "Spring",
+        "Harvest",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Wall-walk",
+      "look": "the walking ground is the broad stone wall-walk, its deck filling the whole bottom quarter from edge to edge; behind it the battlements with empty helmets on posts in each gap, the castle's town far below",
+      "curioTypes": [
+        "War cry",
+        "Barrier",
+        "Spring",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Gallery of armour",
+      "look": "the walking ground is polished floorboards; behind it two long rows of empty armour on stands, tall windows between",
+      "curioTypes": [
+        "Lurker",
+        "Rockfall",
+        "Harvest",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Puppet-master's hall",
+      "look": "the walking ground is a black marble floor; behind it a dais with a tall chair at one side, threads hanging from the dark vault high above",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Throne room",
+      "look": "the walking ground is a red carpet over flagstones; behind it the old lord's empty throne on a dais at one side, his crown left on its seat, banners and tall windows",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {}
 }

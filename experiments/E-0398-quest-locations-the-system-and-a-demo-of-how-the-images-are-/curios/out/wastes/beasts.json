@@ -1,374 +1,386 @@
 {
- "locationType": "Wastes",
- "enemy": "Beasts",
- "location": "The canyon lands",
- "curios": [
-  {
-   "name": "Bounty purse on a pelt stretcher",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a wooden pelt-stretching frame with a coyote pelt laced in it, a fat leather purse hung from its corner",
-   "opened": "the same pelt-stretching frame with the pelt cut out and the purse gone",
-   "skills": [
-    "Roguery",
-    "Negotiation",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Coffer under a clawed stump",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a twisted dead juniper stump with deep claw marks, a small sealed coffer wedged between its roots",
-   "opened": "the same clawed juniper stump, the gap between its roots empty",
-   "skills": [
-    "Nature",
-    "Melee",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Cornered huntress",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit, curvy woman in sleeveless hunting leathers crouched behind a pale boulder, holding a torn sleeve to her arm, her face turned away",
-   "opened": "the same pale boulder with a bloodied sleeve lying behind it, nobody there",
-   "skills": [
-    "Ranged",
-    "Animal Handling",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Poacher on his pelts",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad, bare-chested, hairy-chested man sitting on a sack of pelts, binding a cut on his forearm with cloth, his face down",
-   "opened": "the same broad man sitting on the pelt sack, his wrists and ankles roped, a cloth gag in his mouth",
-   "skills": [
-    "Intimidation",
-    "Roguery",
-    "Animal Handling"
-   ]
-  },
-  {
-   "name": "Fang in the rock",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a huge curved fang broken off and stuck in a block of red sandstone",
-   "opened": "the same block of red sandstone with a deep empty socket where the fang was",
-   "skills": [
-    "Mining",
-    "Crafting",
-    "Animal Handling"
-   ]
-  },
-  {
-   "name": "Prickly pear clump",
-   "holds": [
-    "goods"
-   ],
-   "type": "Forage",
-   "form": "object",
-   "size": "medium",
-   "look": "a big clump of flat-padded prickly pear cactus growing from red gravel, heavy with ripe purple fruit",
-   "opened": "the same prickly pear clump picked bare of its fruit",
-   "skills": [
-    "Nature",
-    "Cooking",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Taxidermist's case",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "small",
-   "look": "a wooden case open on a rock, glass eyes in rows, skinning tools and a carved bone amulet",
-   "opened": "the same wooden case on its rock, its fitted rows empty",
-   "skills": [
-    "Artistry",
-    "Crafting",
-    "Animal Handling"
-   ]
-  },
-  {
-   "name": "Rain-filled boulder",
-   "holds": [
-    "healing"
-   ],
-   "type": "Spring",
-   "form": "object",
-   "size": "medium",
-   "look": "a big hollowed boulder holding a deep pool of clear rainwater in its top",
-   "opened": "the same hollowed boulder, its top pool dry",
-   "skills": [
-    "Survival",
-    "Nature",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Hoodoo with a heavy cap",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "large",
-   "look": "a tall sandstone hoodoo pillar with a heavy flat cap stone on top, its neck worn thin",
-   "opened": "the same sandstone hoodoo with its cap stone fallen off and lying broken at its foot",
-   "skills": [
-    "Athletics",
-    "Mining",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Trapper's net rack",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "a wooden rack hung with weighted throwing nets, bolas and coils of rawhide rope",
-   "opened": "the same wooden rack with its pegs nearly bare, one bola left",
-   "skills": [
-    "Ranged",
-    "Tailoring",
-    "Animal Handling"
-   ]
-  },
-  {
-   "name": "Tick-crawling bedding",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Sickness",
-   "form": "object",
-   "size": "medium",
-   "look": "a heap of den bedding of matted fur and grass crawling with ticks",
-   "opened": "the same heap of den bedding burned to a black smudge",
-   "skills": [
-    "Doctor",
-    "Nature",
-    "Animal Handling"
-   ]
-  },
-  {
-   "name": "Mesquite thorn pile",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a man-high heap of cut mesquite thorn branches piled as a pen wall",
-   "opened": "the same thorn heap dragged apart, a gap through it",
-   "skills": [
-    "Nature",
-    "Crafting",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Scout behind the boulder",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a lean grey coyote-wolf crouched behind a pale boulder, only its eyes and ears showing over the top",
-   "opened": "the same pale boulder with nothing behind it",
-   "skills": [
-    "Ranged",
-    "Animal Handling",
-    "Melee"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Canyon floor",
-   "look": "the walking ground is the sandy floor of a canyon; behind it red canyon walls rising high, paw tracks in the sand",
-   "curioTypes": [
-    "Lucky find",
-    "Barrier",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "The narrows",
-   "look": "the walking ground is a narrow sandy path; behind it the slot canyon's walls close together and carved smooth by floods",
-   "curioTypes": [
-    "Lurker",
-    "Rockfall",
-    "Save"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Ledge trail",
-   "look": "the walking ground is a broad rock ledge along the canyon wall, filling the whole bottom quarter from edge to edge; behind its edge the canyon drops far below",
-   "curioTypes": [
-    "Rockfall",
-    "Save",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Dry falls",
-   "look": "the walking ground is smooth stone below a dry waterfall; behind it the dry fall's lip high above and pools of old water",
-   "curioTypes": [
-    "Spring",
-    "Harvest",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Stone arch",
-   "look": "the walking ground is red sand; behind it a great natural stone arch with the sky through it",
-   "curioTypes": [
-    "Rockfall",
-    "Forage",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Hoodoo field",
-   "look": "the walking ground is packed gravel; behind it a field of tall capped hoodoo pillars",
-   "curioTypes": [
-    "Rockfall",
-    "Lurker",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Watering tank",
-   "look": "the walking ground is damp sand; behind it a rock tank of water and tracks of many beasts round it",
-   "curioTypes": [
-    "Spring",
-    "Sickness",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bone gully",
-   "look": "the walking ground is a gully floor; behind it gnawed bones heaped against the walls, dens in the banks",
-   "curioTypes": [
-    "Sickness",
-    "Stash",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Juniper flat",
-   "look": "the walking ground is a stony flat; behind it twisted junipers with claw marks on their trunks",
-   "curioTypes": [
-    "Lucky find",
-    "Forage",
-    "Capture",
-    "Sickness"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Hunters' camp",
-   "look": "the walking ground is trodden earth; behind it a hunters' camp of hide tents and pelt frames, a cold fire",
-   "curioTypes": [
-    "Arms cache",
-    "Cabinet",
-    "Stash",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Great den",
-   "look": "the walking ground is gnawed-bone-strewn earth before the den; behind it a vast dark den mouth in the canyon wall, claw marks on its rim, an open patch at the back centre",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Pack rock",
-   "look": "the walking ground is the broad flat top of a rock shelf, filling the whole bottom quarter from edge to edge; behind it the canyons spreading out below, an open space at the back centre",
-   "curioTypes": [
-    "Forage",
-    "Spring",
-    "Harvest",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Wastes",
+  "enemy": "Beasts",
+  "location": "The canyon lands",
+  "curios": [
+    {
+      "name": "Bounty purse on a pelt stretcher",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden pelt-stretching frame with a coyote pelt laced in it, a fat leather purse hung from its corner",
+      "opened": "the same pelt-stretching frame with the pelt cut out and the purse gone",
+      "skills": [
+        "Roguery",
+        "Negotiation",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Coffer under a clawed stump",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a twisted dead juniper stump with deep claw marks, a small sealed coffer wedged between its roots",
+      "opened": "the same clawed juniper stump, the gap between its roots empty",
+      "skills": [
+        "Nature",
+        "Melee",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Cornered huntress",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit, curvy woman in sleeveless hunting leathers crouched behind a pale boulder, holding a torn sleeve to her arm, her face turned away",
+      "opened": "the same pale boulder with a bloodied sleeve lying behind it, nobody there",
+      "skills": [
+        "Ranged",
+        "Animal Handling",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Poacher on his pelts",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad, bare-chested, hairy-chested man sitting on a sack of pelts, binding a cut on his forearm with cloth, his face down",
+      "opened": "the same broad man sitting on the pelt sack, his wrists and ankles roped, a cloth gag in his mouth",
+      "skills": [
+        "Intimidation",
+        "Roguery",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Fang in the rock",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge curved fang broken off and stuck in a block of red sandstone",
+      "opened": "the same block of red sandstone with a deep empty socket where the fang was",
+      "skills": [
+        "Mining",
+        "Crafting",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Prickly pear clump",
+      "holds": [
+        "goods"
+      ],
+      "type": "Forage",
+      "form": "object",
+      "size": "medium",
+      "look": "a big clump of flat-padded prickly pear cactus growing from red gravel, heavy with ripe purple fruit",
+      "opened": "the same prickly pear clump picked bare of its fruit",
+      "skills": [
+        "Nature",
+        "Cooking",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Taxidermist's case",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a wooden case open on a rock, glass eyes in rows, skinning tools and a carved bone amulet",
+      "opened": "the same wooden case on its rock, its fitted rows empty",
+      "skills": [
+        "Artistry",
+        "Crafting",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Rain-filled boulder",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a big hollowed boulder holding a deep pool of clear rainwater in its top",
+      "opened": "the same hollowed boulder, its top pool dry",
+      "skills": [
+        "Survival",
+        "Nature",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Hoodoo with a heavy cap",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a tall sandstone hoodoo pillar with a heavy flat cap stone on top, its neck worn thin",
+      "opened": "the same sandstone hoodoo with its cap stone fallen off and lying broken at its foot",
+      "skills": [
+        "Athletics",
+        "Mining",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Trapper's net rack",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden rack hung with weighted throwing nets, bolas and coils of rawhide rope",
+      "opened": "the same wooden rack with its pegs nearly bare, one bola left",
+      "skills": [
+        "Ranged",
+        "Tailoring",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Tick-crawling bedding",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of den bedding of matted fur and grass crawling with ticks",
+      "opened": "the same heap of den bedding burned to a black smudge",
+      "skills": [
+        "Doctor",
+        "Nature",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Mesquite thorn pile",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high heap of cut mesquite thorn branches piled as a pen wall",
+      "opened": "the same thorn heap dragged apart, a gap through it",
+      "skills": [
+        "Nature",
+        "Crafting",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Scout behind the boulder",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a lean grey coyote-wolf crouched behind a pale boulder, only its eyes and ears showing over the top",
+      "opened": "the same pale boulder with nothing behind it",
+      "skills": [
+        "Ranged",
+        "Animal Handling",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Canyon floor",
+      "look": "the walking ground is the sandy floor of a canyon; behind it red canyon walls rising high, paw tracks in the sand",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "The narrows",
+      "look": "the walking ground is a narrow sandy path; behind it the slot canyon's walls close together and carved smooth by floods",
+      "curioTypes": [
+        "Lurker",
+        "Rockfall",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Ledge trail",
+      "look": "the walking ground is a broad rock ledge along the canyon wall, filling the whole bottom quarter from edge to edge; behind its edge the canyon drops far below",
+      "curioTypes": [
+        "Rockfall",
+        "Save",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Dry falls",
+      "look": "the walking ground is smooth stone below a dry waterfall; behind it the dry fall's lip high above and pools of old water",
+      "curioTypes": [
+        "Spring",
+        "Harvest",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Stone arch",
+      "look": "the walking ground is red sand; behind it a great natural stone arch with the sky through it",
+      "curioTypes": [
+        "Rockfall",
+        "Forage",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hoodoo field",
+      "look": "the walking ground is packed gravel; behind it a field of tall capped hoodoo pillars",
+      "curioTypes": [
+        "Rockfall",
+        "Lurker",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Watering tank",
+      "look": "the walking ground is damp sand; behind it a rock tank of water and tracks of many beasts round it",
+      "curioTypes": [
+        "Spring",
+        "Sickness",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bone gully",
+      "look": "the walking ground is a gully floor; behind it gnawed bones heaped against the walls, dens in the banks",
+      "curioTypes": [
+        "Sickness",
+        "Stash",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Juniper flat",
+      "look": "the walking ground is a stony flat; behind it twisted junipers with claw marks on their trunks",
+      "curioTypes": [
+        "Lucky find",
+        "Forage",
+        "Capture",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hunters' camp",
+      "look": "the walking ground is trodden earth; behind it a hunters' camp of hide tents and pelt frames, a cold fire",
+      "curioTypes": [
+        "Arms cache",
+        "Cabinet",
+        "Stash",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Great den",
+      "look": "the walking ground is gnawed-bone-strewn earth before the den; behind it a vast dark den mouth in the canyon wall, claw marks on its rim, an open patch at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Pack rock",
+      "look": "the walking ground is the broad flat top of a rock shelf, filling the whole bottom quarter from edge to edge; behind it the canyons spreading out below, an open space at the back centre",
+      "curioTypes": [
+        "Forage",
+        "Spring",
+        "Harvest",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

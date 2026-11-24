@@ -1,0 +1,372 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Skeletons",
+  "location": "The crypt",
+  "curios": [
+    {
+      "name": "Coins on the eyes",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "large",
+      "look": "a skeleton laid out in rotted burial cloth on a low stone bench, a gold coin resting in each eye socket and more gold coins in its folded hands",
+      "opened": "the same skeleton on its stone bench with empty eye sockets and empty hands",
+      "skills": [
+        "Roguery",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Box in a bone pile",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high heap of skulls and long bones, a small sealed iron-bound box showing among them near the bottom",
+      "opened": "the same heap of skulls and bones dug open at the bottom, the hollow where the box lay now empty",
+      "skills": [
+        "Athletics",
+        "Lore",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Mourner shut in a tomb house",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a small stone tomb house with a barred iron door, a broad bare-chested man sitting inside behind the bars with his head in his hands",
+      "opened": "the same small stone tomb house with its iron door hanging open, empty inside",
+      "skills": [
+        "Roguery",
+        "Smithing",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Apprentice chalking a stone",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a black hooded robe open low at the neck kneeling over a round flat stone, drawing a chalk ring on it, her face hidden deep in her hood",
+      "opened": "the same woman kneeling by the round stone with her wrists roped together in front of her, the chalk lying on the stone",
+      "skills": [
+        "Ranged",
+        "Magic",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Grave-light crystal on a bone stand",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a fist-sized pale green crystal glowing on top of a waist-high stand of stacked thigh bones bound with wire",
+      "opened": "the same stand of stacked thigh bones, its top bare where the crystal sat",
+      "skills": [
+        "Magic",
+        "Mining",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Crates of grave candles",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "three wooden crates of thick tallow candles and coils of lamp wick stacked beside a small barrel of lamp oil",
+      "opened": "the same three crates standing open and empty beside the small barrel, its bung pulled",
+      "skills": [
+        "Crafting",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Embalmer's table",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "large",
+      "look": "a narrow wooden table with linen rolls, clay jars of oils and a row of hooks, a small locked bone box of charms at one end",
+      "opened": "the same narrow table with the bone box standing open and empty, the jars pushed aside",
+      "skills": [
+        "Doctor",
+        "Alchemy",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Saint-mouth drip basin",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high stone pillar topped by a carved saint's head, clean water dripping from its open mouth into a round stone basin below it, a tin cup on the basin rim",
+      "opened": "the same pillar and basin with the basin drunk down nearly dry, the tin cup lying in it",
+      "skills": [
+        "Spirit",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Toppling skull stack",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a stack of skulls and long bones piled two people high, leaning hard to one side, loose skulls perched on its top",
+      "opened": "the same bones knocked down into a low spread heap, a few skulls rolled to its edges",
+      "skills": [
+        "Mining",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Knight's grave arms",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall stone grave marker of a knight, an old greatsword, a round shield and a whetstone leaned against its foot, all still bright",
+      "opened": "the same stone grave marker with only the whetstone left at its foot",
+      "skills": [
+        "Smithing",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Bone chime stand",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "large",
+      "look": "a tall stand of lashed bones hung all over with little bone chimes, green-glowing candle stubs set along its arms",
+      "opened": "the same tall stand of bones with its chimes cut down into a heap and the green candles snuffed",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Wall of mortared bones",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a wall of skulls and long bones set in grey mortar, a little taller than a man, a rusted shield set in its middle",
+      "opened": "the same wall of skulls and bones with a ragged hole broken through its middle",
+      "skills": [
+        "Mining",
+        "Melee",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Shrouded body on a bier",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a body wrapped head to foot in yellowed burial linen lying on a low wooden bier, one bony hand poking out of the wrapping and gripping the bier's edge",
+      "opened": "the same low wooden bier with the burial linen torn open and a heap of loose bones in it",
+      "skills": [
+        "Spirit",
+        "Melee",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Crypt stair foot",
+      "look": "the walking ground is the worn stone floor at the foot of the crypt stair; behind it the stair climbing to a barred grate of daylight at one side, burial niches in the walls with candles guttering in them",
+      "curioTypes": [
+        "Barrier",
+        "Lucky find",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Long gallery of niches",
+      "look": "the walking ground is a narrow flagstone passage; behind it walls of burial niches from floor to vault, skulls staring out of them, green grave-light in a few",
+      "curioTypes": [
+        "Stash",
+        "Lurker",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Circle chamber",
+      "look": "the walking ground is the stone floor at the edge of a round chamber; behind it a great chalk circle on the far floor ringed with candles, bone piles round its rim",
+      "curioTypes": [
+        "Curse",
+        "Capture",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Ossuary",
+      "look": "the walking ground is a flagged floor between bone heaps; behind it walls built of stacked skulls and long bones in patterns, arches of femurs over the doorways",
+      "curioTypes": [
+        "Lucky find",
+        "Rockfall",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Knights' tombs",
+      "look": "the walking ground is the stone floor of a vaulted tomb hall; behind it stone tomb chests with carved knights on their lids, rusted shields hung on the pillars",
+      "curioTypes": [
+        "Arms cache",
+        "Lurker",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Embalming room",
+      "look": "the walking ground is the tiled floor of a low workroom; behind it stone slabs along the wall, shelves of jars and linen, a drain in the corner and a small hearth",
+      "curioTypes": [
+        "Cabinet",
+        "Storage",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Well chamber",
+      "look": "the walking ground is a damp flagstone floor; behind it a low round chamber with water stains down its walls, broken grave markers stacked at one side",
+      "curioTypes": [
+        "Spring",
+        "Storage",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Collapsed vault",
+      "look": "the walking ground is a floor of fallen rubble trodden flat; behind it a broken vault with roots hanging through the gap, tumbled tomb lids, a grey light from above",
+      "curioTypes": [
+        "Rescue",
+        "Barrier",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Charnel pit edge",
+      "look": "the walking ground is the stone lip of a charnel pit, its deck filling the bottom quarter from edge to edge; behind it the pit drops away full of bones, green grave-light rising from its depths",
+      "curioTypes": [
+        "Curse",
+        "Spring",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Royal vault",
+      "look": "the walking ground is the polished stone floor of a royal vault; behind it tall painted tomb chests on plinths, faded banners and rusted crowns hung above them",
+      "curioTypes": [
+        "Stash",
+        "Cabinet",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Necromancer's barrow",
+      "look": "the walking ground is the earthen floor inside a great barrow; behind it walls of piled stones and roots, at the left side a throne of bones, at the right side a ring of standing stones lit green",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Grave-light sanctum",
+      "look": "the walking ground is the black stone floor of the deepest vault; behind it at the left side a tall carved bier with green candles, at the right side rows of standing skeletons in rusted armour, bone piles at the sides",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
+}

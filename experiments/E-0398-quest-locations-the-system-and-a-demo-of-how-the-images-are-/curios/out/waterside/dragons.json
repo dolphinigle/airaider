@@ -1,361 +1,373 @@
 {
- "locationType": "Waterside",
- "enemy": "Dragons",
- "location": "The serpent cove",
- "curios": [
-  {
-   "name": "Kobold coin barrel",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a squat barrel brimming with gold coins under a little lean-to of scorched sailcloth, kobold claw prints in the soot round it and a tin cup hung on a nail",
-   "opened": "the same squat barrel under its sailcloth lean-to, tipped over and empty",
-   "skills": [
-    "Roguery",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Box in a figurehead's arms",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a scorched ship's figurehead of a crowned woman lying on her back on the rocks, her carved wooden arms holding a small sealed box to her chest",
-   "opened": "the same scorched figurehead lying on the rocks, her carved arms prised open, empty",
-   "skills": [
-    "Athletics",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Sailor tied to a mast stump",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman sailor in a torn shirt knotted at the midriff bound with rope to a broken mast stump standing in the rocks, soot on her skin, hair over her face",
-   "opened": "the same broken mast stump with cut ropes lying at its foot, nobody there",
-   "skills": [
-    "Ranged",
-    "Athletics",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Salvage-boss on a sea chest",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad, bearded hunk in an open captain's coat over a bare chest sitting on a sea chest, a ledger open on his knee and an abacus beside him, his hat brim low",
-   "opened": "the same man sitting on the sea chest, tied hand and foot with rope, a cloth gag in his mouth, the ledger on the ground",
-   "skills": [
-    "Intimidation",
-    "Negotiation",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Dragon tooth in a hull plank",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a huge curved dragon tooth as long as an arm stuck deep in a broken section of thick hull planking that leans on a rock",
-   "opened": "the same broken hull planking with a jagged hole where the tooth was pulled out",
-   "skills": [
-    "Mining",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Salvaged spice crates",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a stack of scorched wooden crates of spices and rolled bolts of silk, a broken crate spilling red peppercorns",
-   "opened": "the same spot with one scorched broken crate left, red peppercorns scattered round it",
-   "skills": [
-    "Negotiation",
-    "Cooking",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Merchant's jewel case",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "small",
-   "look": "a small velvet-lined jewel case lying open on a sodden cargo bale, rings, a gold brooch and a carved crystal pendant in its tray",
-   "opened": "the same jewel case on the cargo bale with its tray empty",
-   "skills": [
-    "Roguery",
-    "Lore",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Castaway herbalist",
-   "holds": [
-    "healing"
-   ],
-   "type": "Healer",
-   "form": "person",
-   "size": "medium",
-   "look": "a sunburned, curvy woman in a torn shirt knotted at the midriff sitting by a small driftwood fire, a pot of seaweed broth on the coals and rolled bandages in her lap",
-   "opened": "the same driftwood fire burned to embers, the broth pot empty, nobody there",
-   "skills": [
-    "Negotiation",
-    "Doctor",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Smouldering wreck timbers",
-   "holds": [
-    "injure"
-   ],
-   "type": "Exposure",
-   "form": "object",
-   "size": "large",
-   "look": "a heap of burnt black ship timbers still smoking, glowing orange cracks deep in them, heat shimmer over them",
-   "opened": "the same timbers soaked dark and cold, the smoke gone, a bucket on its side beside them",
-   "skills": [
-    "Survival",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Fireproof oilcloth bundle",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "rolls of thick oiled sailcloth cloaks and hoods stacked on a sea chest, three wooden buckets of sea water beside them",
-   "opened": "the same sea chest with one oilcloth roll left on it, the buckets empty",
-   "skills": [
-    "Tailoring",
-    "Crafting",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Kobold stew pot",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Sickness",
-   "form": "object",
-   "size": "medium",
-   "look": "a dented iron cookpot of grey fish stew with heads and tails floating in it, over a ring of stones, a tiny wooden ladle on its rim",
-   "opened": "the same iron cookpot tipped over and emptied, the stones round it cold",
-   "skills": [
-    "Cooking",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Fallen mast and rigging heap",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a broken mast and its yard lying across two rocks in a man-high tangle of scorched rigging, torn sails and blocks",
-   "opened": "the same mast and yard with the rigging cut through and dragged aside, a gap under the mast",
-   "skills": [
-    "Athletics",
-    "Tailoring",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Kobold net-drop frame",
-   "holds": [
-    "wound"
-   ],
-   "type": "Trap",
-   "form": "object",
-   "size": "large",
-   "look": "a tall frame of lashed driftwood poles with a weighted net of rocks rigged on top, a trip cord tied from it to a peg",
-   "opened": "the same driftwood frame with its rock net let down to rest on the ground, the trip cord cut",
-   "skills": [
-    "Roguery",
-    "Crafting",
-    "Ranged"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Wreck rocks",
-   "look": "the walking ground is flat black rock; behind it wrecked ships impaled on the rocks, scorched and broken, the grey sea beyond",
-   "curioTypes": [
-    "Lucky find",
-    "Exposure",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Kobold huts",
-   "look": "the walking ground is trodden sand; behind it little huts of driftwood and sailcloth, cookfires and drying fish",
-   "curioTypes": [
-    "Storage",
-    "Sickness",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Scorched beach",
-   "look": "the walking ground is black glassy sand; behind it rocks scorched black and huge claw marks scored in the cliff",
-   "curioTypes": [
-    "Exposure",
-    "Harvest",
-    "Trap"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Inside a broken hull",
-   "look": "the walking ground is the slanting deck inside a broken hull, filling the bottom quarter from edge to edge; behind it ribs and torn planks, sky through the holes",
-   "curioTypes": [
-    "Rescue",
-    "Lucky find",
-    "Healer"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Salvage yard",
-   "look": "the walking ground is packed sand; behind it heaps of salvaged spars, crates and sails sorted into piles, a lifting tripod",
-   "curioTypes": [
-    "Storage",
-    "Cabinet",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Tide cave",
-   "look": "the walking ground is wet shingle in a cave; behind it the cave wall streaked with soot, glints of gold in the rock",
-   "curioTypes": [
-    "Healer",
-    "Trap",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Sea stack top",
-   "look": "the walking ground is the flat top of a sea stack, filling the bottom quarter from edge to edge; behind it the cove and its wrecks far below, kobold flags on poles at the sides",
-   "curioTypes": [
-    "Arms cache",
-    "Barrier",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Kobold shrine",
-   "look": "the walking ground is a smoothed rock floor; behind it a crude dragon idol of driftwood and gold scraps, candles, piles of shiny trinkets",
-   "curioTypes": [
-    "Stash",
-    "Cabinet",
-    "Sickness"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Kobold slipway",
-   "look": "the walking ground is a timber slipway; behind it a half-built kobold raft on a cradle of logs, tar pots",
-   "curioTypes": [
-    "Arms cache",
-    "Rescue",
-    "Trap"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Gold-glint gully",
-   "look": "the walking ground is a gully floor of fallen scree; behind it steep scorched walls with coins glinting in the cracks",
-   "curioTypes": [
-    "Harvest",
-    "Storage",
-    "Exposure"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Cliff roost",
-   "look": "the walking ground is a wide scorched ledge, filling the bottom quarter from edge to edge; behind it the cliff gouged by huge claws, a great nest of ship timbers at one side, the sea far below",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Gold heap roost",
-   "look": "the walking ground is the coin-strewn floor of a great sea cave; behind it ship figureheads and broken masts at the sides, the cave mouth bright with sea light",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Waterside",
+  "enemy": "Dragons",
+  "location": "The serpent cove",
+  "curios": [
+    {
+      "name": "Kobold coin barrel",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a squat barrel brimming with gold coins under a little lean-to of scorched sailcloth, kobold claw prints in the soot round it and a tin cup hung on a nail",
+      "opened": "the same squat barrel under its sailcloth lean-to, tipped over and empty",
+      "skills": [
+        "Roguery",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Box in a figurehead's arms",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a scorched ship's figurehead of a crowned woman lying on her back on the rocks, her carved wooden arms holding a small sealed box to her chest",
+      "opened": "the same scorched figurehead lying on the rocks, her carved arms prised open, empty",
+      "skills": [
+        "Athletics",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Sailor tied to a mast stump",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman sailor in a torn shirt knotted at the midriff bound with rope to a broken mast stump standing in the rocks, soot on her skin, hair over her face",
+      "opened": "the same broken mast stump with cut ropes lying at its foot, nobody there",
+      "skills": [
+        "Ranged",
+        "Athletics",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Salvage-boss on a sea chest",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad, bearded hunk in an open captain's coat over a bare chest sitting on a sea chest, a ledger open on his knee and an abacus beside him, his hat brim low",
+      "opened": "the same man sitting on the sea chest, tied hand and foot with rope, a cloth gag in his mouth, the ledger on the ground",
+      "skills": [
+        "Intimidation",
+        "Negotiation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Dragon tooth in a hull plank",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a huge curved dragon tooth as long as an arm stuck deep in a broken section of thick hull planking that leans on a rock",
+      "opened": "the same broken hull planking with a jagged hole where the tooth was pulled out",
+      "skills": [
+        "Mining",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Salvaged spice crates",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a stack of scorched wooden crates of spices and rolled bolts of silk, a broken crate spilling red peppercorns",
+      "opened": "the same spot with one scorched broken crate left, red peppercorns scattered round it",
+      "skills": [
+        "Negotiation",
+        "Cooking",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Merchant's jewel case",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a small velvet-lined jewel case lying open on a sodden cargo bale, rings, a gold brooch and a carved crystal pendant in its tray",
+      "opened": "the same jewel case on the cargo bale with its tray empty",
+      "skills": [
+        "Roguery",
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Castaway herbalist",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a sunburned, curvy woman in a torn shirt knotted at the midriff sitting by a small driftwood fire, a pot of seaweed broth on the coals and rolled bandages in her lap",
+      "opened": "the same driftwood fire burned to embers, the broth pot empty, nobody there",
+      "skills": [
+        "Negotiation",
+        "Doctor",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Smouldering wreck timbers",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "large",
+      "look": "a heap of burnt black ship timbers still smoking, glowing orange cracks deep in them, heat shimmer over them",
+      "opened": "the same timbers soaked dark and cold, the smoke gone, a bucket on its side beside them",
+      "skills": [
+        "Survival",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Fireproof oilcloth bundle",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "rolls of thick oiled sailcloth cloaks and hoods stacked on a sea chest, three wooden buckets of sea water beside them",
+      "opened": "the same sea chest with one oilcloth roll left on it, the buckets empty",
+      "skills": [
+        "Tailoring",
+        "Crafting",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Kobold stew pot",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "a dented iron cookpot of grey fish stew with heads and tails floating in it, over a ring of stones, a tiny wooden ladle on its rim",
+      "opened": "the same iron cookpot tipped over and emptied, the stones round it cold",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Fallen mast and rigging heap",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a broken mast and its yard lying across two rocks in a man-high tangle of scorched rigging, torn sails and blocks",
+      "opened": "the same mast and yard with the rigging cut through and dragged aside, a gap under the mast",
+      "skills": [
+        "Athletics",
+        "Tailoring",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Kobold net-drop frame",
+      "holds": [
+        "wound"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "large",
+      "look": "a tall frame of lashed driftwood poles with a weighted net of rocks rigged on top, a trip cord tied from it to a peg",
+      "opened": "the same driftwood frame with its rock net let down to rest on the ground, the trip cord cut",
+      "skills": [
+        "Roguery",
+        "Crafting",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Wreck rocks",
+      "look": "the walking ground is flat black rock; behind it wrecked ships impaled on the rocks, scorched and broken, the grey sea beyond",
+      "curioTypes": [
+        "Lucky find",
+        "Exposure",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Kobold huts",
+      "look": "the walking ground is trodden sand; behind it little huts of driftwood and sailcloth, cookfires and drying fish",
+      "curioTypes": [
+        "Storage",
+        "Sickness",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Scorched beach",
+      "look": "the walking ground is black glassy sand; behind it rocks scorched black and huge claw marks scored in the cliff",
+      "curioTypes": [
+        "Exposure",
+        "Harvest",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Inside a broken hull",
+      "look": "the walking ground is the slanting deck inside a broken hull, filling the bottom quarter from edge to edge; behind it ribs and torn planks, sky through the holes",
+      "curioTypes": [
+        "Rescue",
+        "Lucky find",
+        "Healer"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Salvage yard",
+      "look": "the walking ground is packed sand; behind it heaps of salvaged spars, crates and sails sorted into piles, a lifting tripod",
+      "curioTypes": [
+        "Storage",
+        "Cabinet",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Tide cave",
+      "look": "the walking ground is wet shingle in a cave; behind it the cave wall streaked with soot, glints of gold in the rock",
+      "curioTypes": [
+        "Healer",
+        "Trap",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Sea stack top",
+      "look": "the walking ground is the flat top of a sea stack, filling the bottom quarter from edge to edge; behind it the cove and its wrecks far below, kobold flags on poles at the sides",
+      "curioTypes": [
+        "Arms cache",
+        "Barrier",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Kobold shrine",
+      "look": "the walking ground is a smoothed rock floor; behind it a crude dragon idol of driftwood and gold scraps, candles, piles of shiny trinkets",
+      "curioTypes": [
+        "Stash",
+        "Cabinet",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Kobold slipway",
+      "look": "the walking ground is a timber slipway; behind it a half-built kobold raft on a cradle of logs, tar pots",
+      "curioTypes": [
+        "Arms cache",
+        "Rescue",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Gold-glint gully",
+      "look": "the walking ground is a gully floor of fallen scree; behind it steep scorched walls with coins glinting in the cracks",
+      "curioTypes": [
+        "Harvest",
+        "Storage",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Cliff roost",
+      "look": "the walking ground is a wide scorched ledge, filling the bottom quarter from edge to edge; behind it the cliff gouged by huge claws, a great nest of ship timbers at one side, the sea far below",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Gold heap roost",
+      "look": "the walking ground is the coin-strewn floor of a great sea cave; behind it ship figureheads and broken masts at the sides, the cave mouth bright with sea light",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {}
 }

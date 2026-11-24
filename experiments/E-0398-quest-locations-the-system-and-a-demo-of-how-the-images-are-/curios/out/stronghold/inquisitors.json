@@ -1,393 +1,406 @@
 {
- "locationType": "Stronghold",
- "enemy": "Inquisitors",
- "location": "The chapter house",
- "curios": [
-  {
-   "name": "Chained tithe barrel",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a sealed oak barrel with iron bands and a coin slot in its lid, chained to a short iron post, a heavy padlock on the chain",
-   "opened": "the same oak barrel with its lid prised off and lying beside it, empty, the chain hanging loose from the post",
-   "skills": [
-    "Smithing",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Half-burned book cart",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a wooden handcart heaped with scorched and half-burned books, a small sealed box showing among them",
-   "opened": "the same handcart of scorched books dug through, the box gone",
-   "skills": [
-    "Lore",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Witch on the pyre",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a torn white shift standing tied to a tall stake on top of a pile of bundled firewood, head bowed, long hair over her face",
-   "opened": "the same stake on its pile of unlit firewood with cut ropes hanging from it, nobody there",
-   "skills": [
-    "Melee",
-    "Negotiation",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Disillusioned templar",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad bearded hunk in a white tabard over chain mail, sitting on a stone step with his helmet off beside him, a sword across his knees, head bowed",
-   "opened": "the same stone step with a folded white tabard left on it, nobody there",
-   "skills": [
-    "Leadership",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Inquisitor at prayer",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad-shouldered muscular man in a hooded red and white tabard kneeling at a small wooden prayer stand, head bowed, his back turned",
-   "opened": "the same man kneeling at the prayer stand, wrists roped behind his back and ankles tied, a cloth gag in his mouth, hood pushed back",
-   "skills": [
-    "Roguery",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Toppled bronze bell",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a big cracked bronze bell lying on its side on the ground, green patina on its rim, a broken beam still through its crown",
-   "opened": "the same bronze bell with a big wedge cut out of its rim, bronze shavings beside it",
-   "skills": [
-    "Smithing",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Pyre-wood sledge",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a wooden sledge stacked high with split logs and bundled faggots, a big brown ox standing in its harness at the front",
-   "opened": "the same wooden sledge emptied, the ox standing unharnessed beside it, chewing",
-   "skills": [
-    "Animal Handling",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Banned books trunk",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a heavy iron-bound trunk wrapped with a chain and padlock, a red wax seal on the lock, old book spines showing through a split in its lid",
-   "opened": "the same iron-bound trunk with its chain cut and the lid thrown open, the books inside pulled about",
-   "skills": [
-    "Lore",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Infirmary lay sister",
-   "holds": [
-    "healing"
-   ],
-   "type": "Healer",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy lay sister in a fitted grey habit with the sleeves rolled up, sitting on a bench with a basket of bandages and a jar of salve, her face shadowed by her hood",
-   "opened": "the same bench with the empty salve jar and the basket left on it, nobody there",
-   "skills": [
-    "Negotiation",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Smouldering pyre",
-   "holds": [
-    "injure"
-   ],
-   "type": "Exposure",
-   "form": "object",
-   "size": "medium",
-   "look": "a low heap of charred logs and ash from an old pyre, still smouldering red at its heart, thick smoke and heat rising",
-   "opened": "the same heap of charred logs raked flat and cold, wet ash round it",
-   "skills": [
-    "Athletics",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Saint's reliquary",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Blessing",
-   "form": "object",
-   "size": "medium",
-   "look": "a small gilded reliquary box with tiny glass windows on a carved wooden stand, a holy banner draped behind it",
-   "opened": "the same gilded reliquary on its stand with a ring of fresh candles burning round it",
-   "skills": [
-    "Spirit",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Penitents' gruel pot",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Sickness",
-   "form": "object",
-   "size": "medium",
-   "look": "a big black iron pot of lumpy grey gruel on a tripod, flies crawling on its rim, a ladle stuck in it",
-   "opened": "the same iron pot tipped over and emptied, the ladle on the ground",
-   "skills": [
-    "Cooking",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Chained lych-gate",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a small roofed wooden lych-gate standing alone, its two doors shut and chained, a holy banner nailed over it",
-   "opened": "the same roofed lych-gate with its doors standing open, the chain hanging from one",
-   "skills": [
-    "Negotiation",
-    "Smithing",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Leaning gibbet",
-   "holds": [
-    "wound"
-   ],
-   "type": "Deadfall",
-   "form": "object",
-   "size": "large",
-   "look": "a tall wooden gibbet post leaning badly, cracked at its foot, an empty iron gibbet cage hanging from its arm",
-   "opened": "the same gibbet post lying flat on the ground, its iron cage crushed under it",
-   "skills": [
-    "Crafting",
-    "Athletics"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Gibbet road",
-   "look": "the walking ground is a cobbled road; behind it a row of gibbets along the roadside, the chapter house's walls and holy banners beyond",
-   "curioTypes": [
-    "Deadfall",
-    "Barrier",
-    "Exposure"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Gatehouse",
-   "look": "the walking ground is the flagstone passage under the gate; behind it an iron-studded gate standing open, holy banners on the arch, a gibbet at one side",
-   "curioTypes": [
-    "Barrier",
-    "Hire",
-    "Deadfall",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Pyre yard",
-   "look": "the walking ground is trampled ash on cobbles; behind it a row of pyres with stakes, gibbets between them, the chapter house wall",
-   "curioTypes": [
-    "Rescue",
-    "Exposure",
-    "Storage",
-    "Deadfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Cloister",
-   "look": "the walking ground is the flagged cloister walk; behind it stone arches round a garden of dead roses, a fountain",
-   "curioTypes": [
-    "Capture",
-    "Blessing",
-    "Healer",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Scriptorium",
-   "look": "the walking ground is floorboards; behind it writing desks, shelves half emptied, ash on the floor",
-   "curioTypes": [
-    "Cabinet",
-    "Lucky find",
-    "Stash",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Book-burning court",
-   "look": "the walking ground is grey ash over flagstones; behind it heaps of burned books, a cart of more books, scorched walls",
-   "curioTypes": [
-    "Lucky find",
-    "Exposure",
-    "Cabinet",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Infirmary",
-   "look": "the walking ground is the flagstone floor of the infirmary; behind it cots in a row, herbs hung from the beams, a basin",
-   "curioTypes": [
-    "Healer",
-    "Sickness",
-    "Rescue",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Refectory",
-   "look": "the walking ground is the long flagstone floor; behind it bare tables with wooden bowls, a reading pulpit, a holy banner",
-   "curioTypes": [
-    "Sickness",
-    "Storage",
-    "Stash",
-    "Blessing"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Cells of the condemned",
-   "look": "the walking ground is a stone corridor; behind it heavy cell doors with grilles, a torch bracket, a bench for the guard",
-   "curioTypes": [
-    "Rescue",
-    "Capture",
-    "Sickness",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Chapel",
-   "look": "the walking ground is the flagstone nave; behind it holy banners on the pillars, a gilded altar, a bell rope",
-   "curioTypes": [
-    "Blessing",
-    "Harvest",
-    "Hire",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bell tower foot",
-   "look": "the walking ground is the stone floor at the foot of the bell tower; behind it the tower's stair, broken beams overhead, rubble from a fallen bell frame",
-   "curioTypes": [
-    "Harvest",
-    "Storage",
-    "Barrier",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Chapter hall",
-   "look": "the walking ground is the floor of the fortified chapter hall; behind it a ring of stone seats round a high judge's chair at one side, holy banners, the yard's pyres seen through tall windows",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Great pyre square",
-   "look": "the walking ground is ash-black cobbles; behind it a huge pyre platform heaped with wood at one side, gibbets round the square, holy banners on the walls",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Stronghold",
+  "enemy": "Inquisitors",
+  "location": "The chapter house",
+  "curios": [
+    {
+      "name": "Chained tithe barrel",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a sealed oak barrel with iron bands and a coin slot in its lid, chained to a short iron post, a heavy padlock on the chain",
+      "opened": "the same oak barrel with its lid prised off and lying beside it, empty, the chain hanging loose from the post",
+      "skills": [
+        "Smithing",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Half-burned book cart",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden handcart heaped with scorched and half-burned books, a small sealed box showing among them",
+      "opened": "the same handcart of scorched books dug through, the box gone",
+      "skills": [
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Witch on the pyre",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a torn white shift standing tied to a tall stake on top of a pile of bundled firewood, head bowed, long hair over her face",
+      "opened": "the same stake on its pile of unlit firewood with cut ropes hanging from it, nobody there",
+      "skills": [
+        "Melee",
+        "Negotiation",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Disillusioned templar",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bearded hunk in a white tabard over chain mail, sitting on a stone step with his helmet off beside him, a sword across his knees, head bowed",
+      "opened": "the same stone step with a folded white tabard left on it, nobody there",
+      "skills": [
+        "Leadership",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Inquisitor at prayer",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad-shouldered muscular man in a hooded red and white tabard kneeling at a small wooden prayer stand, head bowed, his back turned",
+      "opened": "the same man kneeling at the prayer stand, wrists roped behind his back and ankles tied, a cloth gag in his mouth, hood pushed back",
+      "skills": [
+        "Roguery",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Toppled bronze bell",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a big cracked bronze bell lying on its side on the ground, green patina on its rim, a broken beam still through its crown",
+      "opened": "the same bronze bell with a big wedge cut out of its rim, bronze shavings beside it",
+      "skills": [
+        "Smithing",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Pyre-wood sledge",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden sledge stacked high with split logs and bundled faggots, a big brown ox standing in its harness at the front",
+      "opened": "the same wooden sledge emptied, the ox standing unharnessed beside it, chewing",
+      "skills": [
+        "Animal Handling",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Banned books trunk",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a heavy iron-bound trunk wrapped with a chain and padlock, a red wax seal on the lock, old book spines showing through a split in its lid",
+      "opened": "the same iron-bound trunk with its chain cut and the lid thrown open, the books inside pulled about",
+      "skills": [
+        "Lore",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Infirmary lay sister",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy lay sister in a fitted grey habit with the sleeves rolled up, sitting on a bench with a basket of bandages and a jar of salve, her face shadowed by her hood",
+      "opened": "the same bench with the empty salve jar and the basket left on it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Smouldering pyre",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "medium",
+      "look": "a low heap of charred logs and ash from an old pyre, still smouldering red at its heart, thick smoke and heat rising",
+      "opened": "the same heap of charred logs raked flat and cold, wet ash round it",
+      "skills": [
+        "Athletics",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Saint's reliquary",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "medium",
+      "look": "a small gilded reliquary box with tiny glass windows on a carved wooden stand, a holy banner draped behind it",
+      "opened": "the same gilded reliquary on its stand with a ring of fresh candles burning round it",
+      "skills": [
+        "Spirit",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Penitents' gruel pot",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "a big black iron pot of lumpy grey gruel on a tripod, flies crawling on its rim, a ladle stuck in it",
+      "opened": "the same iron pot tipped over and emptied, the ladle on the ground",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Chained lych-gate",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a small roofed wooden lych-gate standing alone, its two doors shut and chained, a holy banner nailed over it",
+      "opened": "the same roofed lych-gate with its doors standing open, the chain hanging from one",
+      "skills": [
+        "Negotiation",
+        "Smithing",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Leaning gibbet",
+      "holds": [
+        "wound"
+      ],
+      "type": "Deadfall",
+      "form": "object",
+      "size": "large",
+      "look": "a tall wooden gibbet post leaning badly, cracked at its foot, an empty iron gibbet cage hanging from its arm",
+      "opened": "the same gibbet post lying flat on the ground, its iron cage crushed under it",
+      "skills": [
+        "Crafting",
+        "Athletics"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Gibbet road",
+      "look": "the walking ground is a cobbled road; behind it a row of gibbets along the roadside, the chapter house's walls and holy banners beyond",
+      "curioTypes": [
+        "Deadfall",
+        "Barrier",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Gatehouse",
+      "look": "the walking ground is the flagstone passage under the gate; behind it an iron-studded gate standing open, holy banners on the arch, a gibbet at one side",
+      "curioTypes": [
+        "Barrier",
+        "Hire",
+        "Deadfall",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Pyre yard",
+      "look": "the walking ground is trampled ash on cobbles; behind it a row of pyres with stakes, gibbets between them, the chapter house wall",
+      "curioTypes": [
+        "Rescue",
+        "Exposure",
+        "Storage",
+        "Deadfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Cloister",
+      "look": "the walking ground is the flagged cloister walk; behind it stone arches round a garden of dead roses, a fountain",
+      "curioTypes": [
+        "Capture",
+        "Blessing",
+        "Healer",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Scriptorium",
+      "look": "the walking ground is floorboards; behind it writing desks, shelves half emptied, ash on the floor",
+      "curioTypes": [
+        "Cabinet",
+        "Lucky find",
+        "Stash",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Book-burning court",
+      "look": "the walking ground is grey ash over flagstones; behind it heaps of burned books, a cart of more books, scorched walls",
+      "curioTypes": [
+        "Lucky find",
+        "Exposure",
+        "Cabinet",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Infirmary",
+      "look": "the walking ground is the flagstone floor of the infirmary; behind it cots in a row, herbs hung from the beams, a basin",
+      "curioTypes": [
+        "Healer",
+        "Sickness",
+        "Rescue",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Refectory",
+      "look": "the walking ground is the long flagstone floor; behind it bare tables with wooden bowls, a reading pulpit, a holy banner",
+      "curioTypes": [
+        "Sickness",
+        "Storage",
+        "Stash",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Cells of the condemned",
+      "look": "the walking ground is a stone corridor; behind it heavy cell doors with grilles, a torch bracket, a bench for the guard",
+      "curioTypes": [
+        "Rescue",
+        "Capture",
+        "Sickness",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Chapel",
+      "look": "the walking ground is the flagstone nave; behind it holy banners on the pillars, a gilded altar, a bell rope",
+      "curioTypes": [
+        "Blessing",
+        "Harvest",
+        "Hire",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Bell tower foot",
+      "look": "the walking ground is the stone floor at the foot of the bell tower; behind it the tower's stair, broken beams overhead, rubble from a fallen bell frame",
+      "curioTypes": [
+        "Harvest",
+        "Storage",
+        "Barrier",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Chapter hall",
+      "look": "the walking ground is the floor of the fortified chapter hall; behind it a ring of stone seats round a high judge's chair at one side, holy banners, the yard's pyres seen through tall windows",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Great pyre square",
+      "look": "the walking ground is ash-black cobbles; behind it a huge pyre platform heaped with wood at one side, gibbets round the square, holy banners on the walls",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

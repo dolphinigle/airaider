@@ -1,0 +1,374 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Gargoyles",
+  "location": "The petrified realm",
+  "curios": [
+    {
+      "name": "Petrified merchant's scale",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a grey stone market scale on a post, both its stone pans heaped with coins turned half to stone, the top coins still bright gold",
+      "opened": "the same stone scale with both pans chipped clean and empty",
+      "skills": [
+        "Mining",
+        "Smithing",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Box in stone ivy",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a knee-high boulder wrapped in petrified grey ivy, a small sealed box caught fast among its stone stems",
+      "opened": "the same ivy-wrapped boulder with a few stone stems snapped, the box gone",
+      "skills": [
+        "Mining",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Woman turning to stone",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a torn short tunic sitting on a cut stone block, head bowed, her legs grey stone to the knee and cracks creeping up her bare thighs",
+      "opened": "the same stone block with flakes of grey stone crust scattered round it, nobody there",
+      "skills": [
+        "Magic",
+        "Alchemy",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Stonecutter dozing on his block",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a muscular bare-chested man with grey dust in his chest hair asleep sitting on a squared stone block, chin on chest, mouth open in a snore, a mallet and chisels laid on the ground",
+      "opened": "the same muscular man sitting on the stone block with his wrists roped together in front and his ankles tied, the tools out of reach",
+      "skills": [
+        "Intimidation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Petrified heartwood stump",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a broad tree stump turned to grey stone, its stone rings showing on top, a vein of glowing red amber through its core",
+      "opened": "the same stone stump with the red amber vein chipped out, a dark split down its middle",
+      "skills": [
+        "Mining",
+        "Crafting",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Living vine on a stone trellis",
+      "holds": [
+        "goods"
+      ],
+      "type": "Forage",
+      "form": "object",
+      "size": "large",
+      "look": "a grey stone trellis with one living green grapevine climbing it, heavy with ripe purple grapes, fallen leaves at its foot",
+      "opened": "the same stone trellis with the vine picked bare of grapes, only leaves left",
+      "skills": [
+        "Nature",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Stone bookcase with one real book",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "large",
+      "look": "a short bookcase of grey stone books fused together, one leather-bound book still soft and brown on its middle shelf",
+      "opened": "the same stone bookcase with an empty gap on its middle shelf",
+      "skills": [
+        "Lore",
+        "Magic",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Salve-maker on the rubble",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a grey wool wrap tied low on her chest sitting on a rubble block with her back half turned, grinding herbs in a stone mortar, pots of salve and rolled bandages round her",
+      "opened": "the same rubble block with an empty mortar and one pot of salve left on it, nobody there",
+      "skills": [
+        "Doctor",
+        "Negotiation",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Hedge of stone thorns",
+      "holds": [
+        "injure"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "large",
+      "look": "a waist-high hedge of thorn bushes turned to grey stone, its stone thorns as sharp and thin as glass",
+      "opened": "the same stone hedge with a gap broken through its middle, snapped thorns on the ground",
+      "skills": [
+        "Survival",
+        "Mining",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Petrified war horn",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "large",
+      "look": "a huge curled grey stone horn on a carved stone stand, its mouthpiece still brass and bright",
+      "opened": "the same stone horn on its stand with a long crack down its curve",
+      "skills": [
+        "Leadership",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Petrifying basin",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "a round stone basin on a short pillar, brimming with thick grey water, a stone bird half sunk in it and stone flecks crusting its rim",
+      "opened": "the same stone basin tipped and drained, its inside crusted dry grey",
+      "skills": [
+        "Alchemy",
+        "Doctor",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Row of stone soldiers",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a tight row of four petrified soldiers standing shoulder to shoulder, their stone shields locked edge to edge, a carved ward on each shield",
+      "opened": "the same stone soldiers pushed apart, two toppled flat, a wide gap between them",
+      "skills": [
+        "Mining",
+        "Magic",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Cracked stone egg",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high grey stone egg split down one side, a clawed grey hand curled round the edge of the split from inside",
+      "opened": "the same stone egg broken wide open, hollow and empty, shards round its foot",
+      "skills": [
+        "Melee",
+        "Ranged",
+        "Spirit"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Stone forest",
+      "look": "the walking ground is cracked grey flagstones of fallen leaves turned to stone; behind it grey stone trees with stone birds on their branches, a carved ward stone at one side",
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Petrified village square",
+      "look": "the walking ground is grey cobbles; behind it stone houses with stone washing on stone lines, a market of frozen stone figures, an empty plinth at one side",
+      "curioTypes": [
+        "Stash",
+        "Save",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Stone orchard",
+      "look": "the walking ground is a grey grass path, every blade stone; behind it rows of stone apple trees in neat lines, a stone ladder against one",
+      "curioTypes": [
+        "Forage",
+        "Trap",
+        "Healer"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Plinth road",
+      "look": "the walking ground is a paved road; behind it a long line of empty plinths, a few still holding cracked statues, rubble piled at their feet",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Statue battlefield",
+      "look": "the walking ground is stone-hard earth; behind it whole ranks of petrified soldiers and horses frozen in battle, broken stone banners overhead",
+      "curioTypes": [
+        "Barrier",
+        "War cry",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Rubble valley",
+      "look": "the walking ground is a track through stone rubble; behind it fallen statue heads and hands as big as houses on the slopes, dust in the air",
+      "curioTypes": [
+        "Healer",
+        "Lurker",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Stone river",
+      "look": "the walking ground is the flat grey top of a river turned to stone, its frozen ripples filling the bottom quarter from edge to edge; behind it a stone mill wheel and reeds of stone on the far bank",
+      "curioTypes": [
+        "Sickness",
+        "Forage",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sculptors' quarry",
+      "look": "the walking ground is cut stone ledges; behind it a quarry face with half-carved giant figures, scaffolds and a crane of grey timber",
+      "curioTypes": [
+        "Capture",
+        "Harvest",
+        "War cry"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Stone feast hall",
+      "look": "the walking ground is grey flagstones; behind it a long table of stone feasters frozen mid-meal, stone candles and tapestries of stone",
+      "curioTypes": [
+        "Cabinet",
+        "Sickness",
+        "Healer"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Library of stone",
+      "look": "the walking ground is grey floor tiles; behind it tall stone bookshelves and a reading lamp of stone, a ward carved over the doorway",
+      "curioTypes": [
+        "Cabinet",
+        "Sickness",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Statue-crowned tower",
+      "look": "the walking ground is flagstones before the tower; behind it a tall grey tower crowned with a ring of crouching statues, its door open, rubble at its foot, open flags at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Tower roof",
+      "look": "the walking ground is the broad flat stone roof of the tower, filling the bottom quarter from edge to edge; behind its low parapet crouching statues and the grey stone land far below, open roof at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
+}

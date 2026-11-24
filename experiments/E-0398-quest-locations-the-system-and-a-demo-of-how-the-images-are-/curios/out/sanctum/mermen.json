@@ -1,0 +1,373 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Mermen",
+  "location": "The drowned temple",
+  "curios": [
+    {
+      "name": "Gold in a barnacled offering dish",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a big bronze offering dish green with age on a coral-crusted stand, gold coins heaped in it under a film of sand and small shells",
+      "opened": "the same green bronze dish on its coral stand, holding only sand and shells",
+      "skills": [
+        "Nature",
+        "Roguery",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Box under a wrecked rowboat",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a small wrecked rowboat lying on its side, barnacled and broken, a small sealed box jammed under its middle bench",
+      "opened": "the same wrecked rowboat on its side, the space under its bench empty",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Diver caught in a net",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bare-chested muscular man sitting tangled in a heap of fishing net, the mesh wrapped round his arms and shoulders, wet hair hanging over his face",
+      "opened": "the same heap of fishing net cut open in the middle, nobody there",
+      "skills": [
+        "Tailoring",
+        "Athletics",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Shell-stringer on a rock",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a wet shell-trimmed wrap sitting on a flat rock, stringing small shells onto a cord, her wet hair over her face",
+      "opened": "the same woman sitting on the flat rock with her wrists roped together in her lap, the shells spilled",
+      "skills": [
+        "Intimidation",
+        "Tailoring",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Pearl-crusted column drum",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a fallen stone column drum standing on end, crusted all over with oysters and pink coral, pearls showing in the open shells",
+      "opened": "the same stone column drum scraped bare on one side, broken oyster shells at its foot",
+      "skills": [
+        "Mining",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Cargo net of amphorae",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a heap of barnacled clay amphorae of oil and wine lashed together in a torn cargo net, a ship's pulley block on top",
+      "opened": "the same torn cargo net lying flat and empty, the pulley block on it",
+      "skills": [
+        "Cooking",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Barnacled offering urn",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a barnacled bronze urn on a square stone, a silver conch-shell charm set in its mouth on a bed of kelp",
+      "opened": "the same barnacled urn on its stone, only the kelp left in its mouth",
+      "skills": [
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Rainwater amphora",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a big clay amphora set upright in a ring of rocks, full of clean rainwater, a scallop shell cup on its rim",
+      "opened": "the same clay amphora in its ring of rocks, drunk nearly empty, the shell cup inside it",
+      "skills": [
+        "Survival",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Spilled urchin basket",
+      "holds": [
+        "injure"
+      ],
+      "type": "Vermin",
+      "form": "object",
+      "size": "medium",
+      "look": "a big wicker fish basket tipped on its side, black spiny sea urchins spilled from it in a heap",
+      "opened": "the same wicker fish basket set upright, its urchins scooped back inside and a net tied over it",
+      "skills": [
+        "Nature",
+        "Survival",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Sharkskin drum on a whale bone",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "medium",
+      "look": "a drum made of a great hollowed whale vertebra with a grey sharkskin head laced over it, two driftwood beaters lying on top",
+      "opened": "the same whale-bone drum with its sharkskin head slack, the beaters laid beside it",
+      "skills": [
+        "Leadership",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Idol weeping brine",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "large",
+      "look": "a barnacled stone idol with a fish head on a man's body, wet streaks of brine under its eyes, kelp hanging round its neck",
+      "opened": "the same stone idol with its eyes dry and its kelp torn away",
+      "skills": [
+        "Spirit",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Kelp-wrapped column",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a great fallen stone column lying across the way, wrapped in thick brown kelp and old torn net",
+      "opened": "the same fallen column with its kelp cut away and its middle broken through, a gap between the halves",
+      "skills": [
+        "Athletics",
+        "Crafting",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Eel in a broken amphora",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a big broken clay amphora lying on its side, a long grey eel's head with needle teeth showing in its dark mouth",
+      "opened": "the same broken amphora on its side, its dark mouth empty",
+      "skills": [
+        "Nature",
+        "Melee",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Tide steps",
+      "look": "the walking ground is the wet lowest step of the temple, bared by the tide; behind it barnacled steps rising to a porch of sea-green columns, waves breaking at both sides",
+      "curioTypes": [
+        "Barrier",
+        "Lucky find",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Flooded portico",
+      "look": "the walking ground is a paved walk above the water; behind it a row of columns standing in shallow tide pools, nets hung between them, shell totems on the column bases",
+      "curioTypes": [
+        "Vermin",
+        "Rescue",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Wreck-strewn court",
+      "look": "the walking ground is the sand-drifted paving of the temple court; behind it broken boats washed against the walls, a fallen statue of the sea god, kelp everywhere",
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Shell nave",
+      "look": "the walking ground is the long nave floor of wet stone; behind it walls set with shells in patterns, green light coming through the water above the broken roof",
+      "curioTypes": [
+        "Curse",
+        "War cry",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Net-makers' hall",
+      "look": "the walking ground is a floor strewn with rope; behind it nets hanging from the beams to dry, fish racks along the walls, shell totems on posts",
+      "curioTypes": [
+        "Storage",
+        "Rescue",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Coral chapel",
+      "look": "the walking ground is a coral-crusted floor; behind it a little chapel grown over with pink and orange coral, an altar of shells at one side",
+      "curioTypes": [
+        "Harvest",
+        "Shrine",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Tide-pool garth",
+      "look": "the walking ground is the stone rim of the old garden, its deck filling the bottom quarter from edge to edge; behind it the garden flooded into tide pools full of anemones, broken arches round them",
+      "curioTypes": [
+        "Vermin",
+        "Spring",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sunken library",
+      "look": "the walking ground is the stone floor of a hall half out of the water; behind it shelves of clay tablets gone green, fish swimming among the lower shelves",
+      "curioTypes": [
+        "Shrine",
+        "Harvest",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Priests' quarters",
+      "look": "the walking ground is the damp stone floor; behind it carved stone beds, shell lamps in niches, a chest of rotten robes, a window looking into deep water",
+      "curioTypes": [
+        "Spring",
+        "Stash",
+        "War cry"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Broken roof walk",
+      "look": "the walking ground is the flat stone top of the temple wall, its deck filling the bottom quarter from edge to edge; behind it the open sea stretching to the horizon, waves breaking against the wall below",
+      "curioTypes": [
+        "War cry",
+        "Lucky find",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Tide grotto",
+      "look": "the walking ground is a wet rock shelf; behind it a sea cave with water surging in at the left side, at the right side a coral shrine grown with shells and pearls",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sea god's sanctuary",
+      "look": "the walking ground is the shell-paved floor of the sanctuary; behind it at the left and right sides huge statues of the fish-headed sea god, nets and wrecked boat timbers hung between the pillars",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {
+    "Vermin": "a nest or swarm of stinging or biting creatures in a thing that holds them: wasps in a totem, fire ants in a hollow statue, bees in a log drum, rats in a fallen stone head (injure; the image model refuses rigged weapons, E-0398 v25)"
+  }
+}

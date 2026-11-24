@@ -1,0 +1,377 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Insects",
+  "location": "The swarmed temple",
+  "curios": [
+    {
+      "name": "Coins in a split husk",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "large",
+      "look": "a huge empty beetle husk as big as a cart lying split open down its back, glossy black, gold coins spilled in the hollow of its belly",
+      "opened": "the same huge split beetle husk, the hollow of its belly empty",
+      "skills": [
+        "Nature",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Box on a webbed statue",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a stone saint statue wrapped in thick grey web from head to foot, a small sealed box webbed against its feet",
+      "opened": "the same webbed stone statue with the web cut away from its feet, the space there empty",
+      "skills": [
+        "Survival",
+        "Nature",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Monk sealed in a wax cell",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a man-sized six-sided cell of yellow wax standing upright, a broad bare-chested man inside seen through its thin wall, eyes closed",
+      "opened": "the same six-sided wax cell broken open down its front, empty inside",
+      "skills": [
+        "Melee",
+        "Doctor",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Husk-gatherer with her basket",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a cropped leather top and loose trousers kneeling to pack shiny beetle husks into a big wicker basket, a scarf tied over her face",
+      "opened": "the same woman kneeling by her basket with her hands tied behind her back, the husks spilled",
+      "skills": [
+        "Intimidation",
+        "Roguery",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Chitin plates and a mandible",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a stack of glossy black chitin plates as big as shields, a huge curved insect mandible lying on top",
+      "opened": "the same spot with only two cracked chitin plates left lying flat",
+      "skills": [
+        "Crafting",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Honeycomb in a broken pulpit",
+      "holds": [
+        "goods"
+      ],
+      "type": "Forage",
+      "form": "object",
+      "size": "large",
+      "look": "a carved wooden pulpit split open down one side, its inside filled with dripping golden honeycomb, a few big bees crawling on it",
+      "opened": "the same split pulpit scraped out, a few empty wax cells left inside",
+      "skills": [
+        "Cooking",
+        "Nature",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Icon in a silk nest",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a small gilded icon panel of a saint lying in a nest of grey silk on a beetle-gnawed wooden stand",
+      "opened": "the same beetle-gnawed stand with the grey silk nest torn open and empty",
+      "skills": [
+        "Lore",
+        "Tailoring",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Netted box pew",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a box pew of dark wood with a fine white net draped over it on poles, a straw mattress, a blanket and a water jug inside",
+      "opened": "the same netted box pew with the blanket thrown back and the water jug empty",
+      "skills": [
+        "Survival",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Fire ants in a hollow saint",
+      "holds": [
+        "injure"
+      ],
+      "type": "Vermin",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden saint statue on a plinth, its back eaten open into a hollow, red fire ants pouring out of the hole and over its robes",
+      "opened": "the same hollow wooden saint on its plinth, its hole stuffed with wet ash, quiet",
+      "skills": [
+        "Nature",
+        "Alchemy",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Crate of pitch torches",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden crate of unlit pitch-headed torches and stoppered jars of lamp oil, a flint and steel tied to its side",
+      "opened": "the same wooden crate with only two torches left in it",
+      "skills": [
+        "Crafting",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Rotting offering table",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "large",
+      "look": "a long wooden offering table heaped with rotting fruit and spilled grain, fat white maggots and flies all over it",
+      "opened": "the same long table scraped bare and scrubbed",
+      "skills": [
+        "Doctor",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Wall of paper comb",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "two short broken stone pillars with a wall of grey papery hive comb built up between them, dark cells across its face",
+      "opened": "the same two broken pillars with the paper comb torn down between them in a heap",
+      "skills": [
+        "Melee",
+        "Alchemy",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Trapdoor spider's lid",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "small",
+      "look": "a small mound of earth and silk with a round hinged lid on its top, a hairy black leg showing under the lid's edge",
+      "opened": "the same small mound with its round lid torn off and the hole under it empty",
+      "skills": [
+        "Nature",
+        "Survival",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Blackened steps",
+      "look": "the walking ground is the lowest temple step, black with crawling dust; behind it steps rising to a porch thick with webs, burrow holes in the cracks of the stone",
+      "curioTypes": [
+        "Barrier",
+        "Vermin",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Swarmed nave",
+      "look": "the walking ground is the nave floor strewn with husks; behind it pillars blackened by swarms, egg sacs clustered under the arches, sunlight through holes in the roof",
+      "curioTypes": [
+        "Lurker",
+        "Sickness",
+        "Capture",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Web-hung chapel",
+      "look": "the walking ground is the stone floor of a side chapel; behind it sheets of web hung from the vault to the floor, saint statues wrapped in silk",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Honey choir",
+      "look": "the walking ground is the floor between the choir stalls, sticky with honey; behind it the stalls swollen with honeycomb, wax dripping from the organ pipes",
+      "curioTypes": [
+        "Forage",
+        "Vermin",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Cocoon gallery",
+      "look": "the walking ground is the floor of a long arcade; behind it rows of grey cocoons hung in the arches, some split open, husks below",
+      "curioTypes": [
+        "Rescue",
+        "Lurker",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Burrowed crypt",
+      "look": "the walking ground is the broken floor of the crypt; behind it walls riddled with burrows, tombs dug open from beneath, chitin plates scattered",
+      "curioTypes": [
+        "Lurker",
+        "Harvest",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Refuge cell",
+      "look": "the walking ground is the stone floor of a small cell; behind it a barricaded window, smoke pots along the wall, a pallet bed and supplies",
+      "curioTypes": [
+        "Rest spot",
+        "Arms cache",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Offering hall",
+      "look": "the walking ground is the tiled floor of the offering hall; behind it long tables of rotten offerings under clouds of flies, a bronze idol at one side",
+      "curioTypes": [
+        "Sickness",
+        "Cabinet",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Husk yard",
+      "look": "the walking ground is the paved temple yard; behind it heaps of shed beetle husks against the wall, a gatherer's cart, egg sacs hanging under the eaves",
+      "curioTypes": [
+        "Capture",
+        "Stash",
+        "Arms cache",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Collapsed cloister",
+      "look": "the walking ground is a trodden path through rubble; behind it fallen arches and an overgrown garth full of anthills and burrows",
+      "curioTypes": [
+        "Vermin",
+        "Forage",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hive mound",
+      "look": "the walking ground is the trampled earth before the hive; behind it at the left side a huge hive mound of chewed paper and earth with dark openings, at the right side the temple wall broken through by it",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Queen's sanctuary",
+      "look": "the walking ground is the sanctuary floor crusted with wax; behind it at the left and right sides walls of hexagonal comb and egg sacs, the altar at one side buried in web",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {
+    "Vermin": "a nest or swarm of stinging or biting creatures in a thing that holds them: wasps in a totem, fire ants in a hollow statue, bees in a log drum, rats in a fallen stone head (injure; the image model refuses rigged weapons, E-0398 v25)"
+  }
+}

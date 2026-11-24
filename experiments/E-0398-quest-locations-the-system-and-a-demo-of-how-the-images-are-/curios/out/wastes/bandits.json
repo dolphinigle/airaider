@@ -1,394 +1,406 @@
 {
- "locationType": "Wastes",
- "enemy": "Bandits",
- "location": "The raiders' oasis",
- "curios": [
-  {
-   "name": "Coins in a hollow palm log",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a cut palm log lying on the sand, its hollow end stuffed with bulging coin bags",
-   "opened": "the same palm log lying on the sand, its hollow end empty",
-   "skills": [
-    "Roguery",
-    "Crafting",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Loot under a camel blanket",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Treasure room",
-   "form": "object",
-   "size": "medium",
-   "look": "a heap of stolen loot under a striped camel blanket, a sealed coffer on top",
-   "opened": "the same striped camel blanket thrown back off a bare patch of sand",
-   "skills": [
-    "Roguery",
-    "Negotiation",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Hostage in a rolled carpet",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a long rolled carpet tied with rope, lying on the sand, a woman's bare feet showing from one end and her long hair from the other",
-   "opened": "the same carpet unrolled flat on the sand, cut ropes beside it, nobody there",
-   "skills": [
-    "Roguery",
-    "Tailoring",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Raider tired of thieving",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad, bare-chested man in loose desert trousers sitting on a saddle on the ground, his head-wrap pulled over his face, a packed saddlebag beside him",
-   "opened": "the same saddle on the ground with nobody on it, the saddlebag gone",
-   "skills": [
-    "Negotiation",
-    "Leadership",
-    "Animal Handling"
-   ]
-  },
-  {
-   "name": "Fence sorting jewellery",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a low-cut silk vest sitting cross-legged on a rug, sorting jewellery into little bags, her face hidden under a veil",
-   "opened": "the same woman sitting on the rug, her wrists and ankles roped, a cloth gag in her mouth, the little bags spilled",
-   "skills": [
-    "Roguery",
-    "Intimidation",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Lapis boulder",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high grey boulder split by a vein of deep blue lapis flecked with gold, fresh chisel marks along the vein",
-   "opened": "the same boulder with its blue vein chipped out, a groove left",
-   "skills": [
-    "Mining",
-    "Artistry",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Looted caravan bales",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a heap of looted bales of indigo cloth and salt and spice sacks, cut ropes hanging from them",
-   "opened": "the same spot with only a few cut ropes and a spilled sack left",
-   "skills": [
-    "Negotiation",
-    "Tailoring",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Raider chief's perfume chest",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "small",
-   "look": "a small inlaid chest open on a cushion, perfume bottles and a jewelled compass inside",
-   "opened": "the same inlaid chest on its cushion, empty",
-   "skills": [
-    "Alchemy",
-    "Roguery",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Flatbread fire",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "medium",
-   "look": "a fire pit with a dome of flatbread baking on a curved iron sheet and a blackened kettle",
-   "opened": "the same fire pit burned down, the iron sheet bare, the kettle tipped",
-   "skills": [
-    "Cooking",
-    "Negotiation",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Cobra jar",
-   "holds": [
-    "injure"
-   ],
-   "type": "Vermin",
-   "form": "object",
-   "size": "medium",
-   "look": "a big clay jar lying on its side, a cobra coiled at its mouth with its hood up",
-   "opened": "the same clay jar lying on its side, empty, a shed skin at its mouth",
-   "skills": [
-    "Animal Handling",
-    "Alchemy",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Scimitar rack",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "a palm-wood rack of curved scimitars in worn leather scabbards and round brass-bossed shields hung on its pegs",
-   "opened": "the same palm-wood rack with most of its scimitars and shields gone",
-   "skills": [
-    "Smithing",
-    "Melee",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Water-pipe tent",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Foul air",
-   "form": "object",
-   "size": "large",
-   "look": "a squat striped tent with thick sweet smoke pouring out of its flap and a water pipe at its door",
-   "opened": "the same striped tent with its flap tied open, the smoke cleared and the water pipe tipped over",
-   "skills": [
-    "Alchemy",
-    "Doctor",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Palm-log barricade",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a barricade of cut palm trunks stacked between two posts, a wanted poster nailed to one post",
-   "opened": "the same two posts with the palm trunks rolled apart",
-   "skills": [
-    "Crafting",
-    "Melee",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Shape under a sand cloak",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "person",
-   "size": "medium",
-   "look": "a lean man lying flat under a sand-coloured cloak, only one hand and the glint of his eyes showing",
-   "opened": "the same sand-coloured cloak lying flat and empty on the sand",
-   "skills": [
-    "Ranged",
-    "Roguery",
-    "Melee"
-   ]
+  "locationType": "Wastes",
+  "enemy": "Bandits",
+  "location": "The raiders' oasis",
+  "curios": [
+    {
+      "name": "Coins in a hollow palm log",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a cut palm log lying on the sand, its hollow end stuffed with bulging coin bags",
+      "opened": "the same palm log lying on the sand, its hollow end empty",
+      "skills": [
+        "Roguery",
+        "Crafting",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Loot under a camel blanket",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Treasure room",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of stolen loot under a striped camel blanket, a sealed coffer on top",
+      "opened": "the same striped camel blanket thrown back off a bare patch of sand",
+      "skills": [
+        "Roguery",
+        "Negotiation",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Hostage in a rolled carpet",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a long rolled carpet tied with rope, lying on the sand, a woman's bare feet showing from one end and her long hair from the other",
+      "opened": "the same carpet unrolled flat on the sand, cut ropes beside it, nobody there",
+      "skills": [
+        "Roguery",
+        "Tailoring",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Raider tired of thieving",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad, bare-chested man in loose desert trousers sitting on a saddle on the ground, his head-wrap pulled over his face, a packed saddlebag beside him",
+      "opened": "the same saddle on the ground with nobody on it, the saddlebag gone",
+      "skills": [
+        "Negotiation",
+        "Leadership",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Fence sorting jewellery",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a low-cut silk vest sitting cross-legged on a rug, sorting jewellery into little bags, her face hidden under a veil",
+      "opened": "the same woman sitting on the rug, her wrists and ankles roped, a cloth gag in her mouth, the little bags spilled",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Lapis boulder",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high grey boulder split by a vein of deep blue lapis flecked with gold, fresh chisel marks along the vein",
+      "opened": "the same boulder with its blue vein chipped out, a groove left",
+      "skills": [
+        "Mining",
+        "Artistry",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Looted caravan bales",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a heap of looted bales of indigo cloth and salt and spice sacks, cut ropes hanging from them",
+      "opened": "the same spot with only a few cut ropes and a spilled sack left",
+      "skills": [
+        "Negotiation",
+        "Tailoring",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Raider chief's perfume chest",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a small inlaid chest open on a cushion, perfume bottles and a jewelled compass inside",
+      "opened": "the same inlaid chest on its cushion, empty",
+      "skills": [
+        "Alchemy",
+        "Roguery",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Flatbread fire",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a fire pit with a dome of flatbread baking on a curved iron sheet and a blackened kettle",
+      "opened": "the same fire pit burned down, the iron sheet bare, the kettle tipped",
+      "skills": [
+        "Cooking",
+        "Negotiation",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Cobra jar",
+      "holds": [
+        "injure"
+      ],
+      "type": "Vermin",
+      "form": "object",
+      "size": "medium",
+      "look": "a big clay jar lying on its side, a cobra coiled at its mouth with its hood up",
+      "opened": "the same clay jar lying on its side, empty, a shed skin at its mouth",
+      "skills": [
+        "Animal Handling",
+        "Alchemy",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Scimitar rack",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a palm-wood rack of curved scimitars in worn leather scabbards and round brass-bossed shields hung on its pegs",
+      "opened": "the same palm-wood rack with most of its scimitars and shields gone",
+      "skills": [
+        "Smithing",
+        "Melee",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Water-pipe tent",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "large",
+      "look": "a squat striped tent with thick sweet smoke pouring out of its flap and a water pipe at its door",
+      "opened": "the same striped tent with its flap tied open, the smoke cleared and the water pipe tipped over",
+      "skills": [
+        "Alchemy",
+        "Doctor",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Palm-log barricade",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a barricade of cut palm trunks stacked between two posts, a wanted poster nailed to one post",
+      "opened": "the same two posts with the palm trunks rolled apart",
+      "skills": [
+        "Crafting",
+        "Melee",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Shape under a sand cloak",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "person",
+      "size": "medium",
+      "look": "a lean man lying flat under a sand-coloured cloak, only one hand and the glint of his eyes showing",
+      "opened": "the same sand-coloured cloak lying flat and empty on the sand",
+      "skills": [
+        "Ranged",
+        "Roguery",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Palm approach",
+      "look": "the walking ground is a sandy track; behind it date palms round a waterhole and the smoke of a camp among them",
+      "curioTypes": [
+        "Treasure room",
+        "Barrier",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Waterhole shore",
+      "look": "the walking ground is damp sand; behind it the waterhole, dark and still, palms leaning over it",
+      "curioTypes": [
+        "Lurker",
+        "Rest spot",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Lean-to camp",
+      "look": "the walking ground is trodden sand; behind it lean-tos of palm fronds and rugs, saddles and sleeping mats",
+      "curioTypes": [
+        "Hire",
+        "Rescue",
+        "Foul air",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Cookfire",
+      "look": "the walking ground is ash-scattered sand; behind it the camp's cookfire with a spit, pots and water jars",
+      "curioTypes": [
+        "Rest spot",
+        "Capture",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Loot piles",
+      "look": "the walking ground is trodden sand; behind it heaps of stolen loot under tarps, chests and rolled carpets",
+      "curioTypes": [
+        "Treasure room",
+        "Storage",
+        "Cabinet",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Camel lines",
+      "look": "the walking ground is trampled sand; behind it camels couched in a row and saddles on a rail",
+      "curioTypes": [
+        "Hire",
+        "Vermin",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Wanted-post road",
+      "look": "the walking ground is a caravan road; behind it a post covered in wanted posters and a broken caravan wagon",
+      "curioTypes": [
+        "Barrier",
+        "Treasure room",
+        "Arms cache",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Rock spring",
+      "look": "the walking ground is wet rock; behind it a spring trickling from a rock face, ferns round it",
+      "curioTypes": [
+        "Harvest",
+        "Vermin",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Lookout rock",
+      "look": "the walking ground is the flat top of a lookout rock, filling the whole bottom quarter from edge to edge; behind it the desert spread out below",
+      "curioTypes": [
+        "Arms cache",
+        "Foul air",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Palm grove",
+      "look": "the walking ground is a path of fallen fronds; behind it date palms in rows, some with ladders against them",
+      "curioTypes": [
+        "Stash",
+        "Cabinet",
+        "Treasure room",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Smugglers' den",
+      "look": "the walking ground is the stone floor at a cave mouth; behind it a cave in a rock outcrop with lanterns, crates and loot piled inside, an open space at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Ruined caravanserai",
+      "look": "the walking ground is the cracked flagstones of a ruined courtyard; behind it broken arcades used as a hideout, rugs and lanterns in them, an open space at the back centre",
+      "curioTypes": [
+        "Rescue",
+        "Arms cache",
+        "Storage",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {
+    "Vermin": "a nest or swarm of stinging or biting creatures: bats, scorpions, flies, leeches, a cobra (the image model refuses rigged weapons, E-0398 v25)"
   }
- ],
- "rooms": [
-  {
-   "name": "Palm approach",
-   "look": "the walking ground is a sandy track; behind it date palms round a waterhole and the smoke of a camp among them",
-   "curioTypes": [
-    "Treasure room",
-    "Barrier",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Waterhole shore",
-   "look": "the walking ground is damp sand; behind it the waterhole, dark and still, palms leaning over it",
-   "curioTypes": [
-    "Lurker",
-    "Rest spot",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Lean-to camp",
-   "look": "the walking ground is trodden sand; behind it lean-tos of palm fronds and rugs, saddles and sleeping mats",
-   "curioTypes": [
-    "Hire",
-    "Rescue",
-    "Foul air",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Cookfire",
-   "look": "the walking ground is ash-scattered sand; behind it the camp's cookfire with a spit, pots and water jars",
-   "curioTypes": [
-    "Rest spot",
-    "Capture",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Loot piles",
-   "look": "the walking ground is trodden sand; behind it heaps of stolen loot under tarps, chests and rolled carpets",
-   "curioTypes": [
-    "Treasure room",
-    "Storage",
-    "Cabinet",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Camel lines",
-   "look": "the walking ground is trampled sand; behind it camels couched in a row and saddles on a rail",
-   "curioTypes": [
-    "Hire",
-    "Vermin",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Wanted-post road",
-   "look": "the walking ground is a caravan road; behind it a post covered in wanted posters and a broken caravan wagon",
-   "curioTypes": [
-    "Barrier",
-    "Treasure room",
-    "Arms cache",
-    "Vermin"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Rock spring",
-   "look": "the walking ground is wet rock; behind it a spring trickling from a rock face, ferns round it",
-   "curioTypes": [
-    "Harvest",
-    "Vermin",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Lookout rock",
-   "look": "the walking ground is the flat top of a lookout rock, filling the whole bottom quarter from edge to edge; behind it the desert spread out below",
-   "curioTypes": [
-    "Arms cache",
-    "Foul air",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Palm grove",
-   "look": "the walking ground is a path of fallen fronds; behind it date palms in rows, some with ladders against them",
-   "curioTypes": [
-    "Stash",
-    "Cabinet",
-    "Treasure room",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Smugglers' den",
-   "look": "the walking ground is the stone floor at a cave mouth; behind it a cave in a rock outcrop with lanterns, crates and loot piled inside, an open space at the back centre",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Ruined caravanserai",
-   "look": "the walking ground is the cracked flagstones of a ruined courtyard; behind it broken arcades used as a hideout, rugs and lanterns in them, an open space at the back centre",
-   "curioTypes": [
-    "Rescue",
-    "Arms cache",
-    "Storage",
-    "Foul air"
-   ],
-   "hosts": [
-    "curio",
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {
-  "Vermin": "a nest or swarm of stinging or biting creatures: bats, scorpions, flies, leeches, a cobra (the image model refuses rigged weapons, E-0398 v25)"
- }
 }

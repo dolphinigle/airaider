@@ -1,375 +1,388 @@
 {
- "locationType": "Stronghold",
- "enemy": "Bandits",
- "location": "The outlaw fort",
- "curios": [
-  {
-   "name": "Dice table with the pot",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a barrel top used as a dice table, a heap of coins, bone dice and a jug on it, two stools kicked back",
-   "opened": "the same barrel table with the bone dice and the jug, the coins gone, the stools set straight",
-   "skills": [
-    "Negotiation",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Smugglers' loot pile",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Treasure room",
-   "form": "object",
-   "size": "medium",
-   "look": "a heap of stolen goods, silver candlesticks, rolled rugs, a gilt mirror and a painted vase, a small sealed box on its top",
-   "opened": "the same heap of stolen goods pulled over, the box gone from its top",
-   "skills": [
-    "Artistry",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Hooded ransom hostage",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a hunky man in a torn silk shirt open to the waist, sitting on a stool with his wrists tied in his lap, a sack hood over his head",
-   "opened": "the same stool with a cut rope and the sack hood lying on it, nobody there",
-   "skills": [
-    "Negotiation",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Fence at the jewel scale",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad-shouldered man in an open waistcoat over a bare muscular chest, sitting at a small table with his back turned, weighing jewels on a brass scale",
-   "opened": "the same man sitting at the small table tied to his chair with rope, a cloth gag in his mouth, the jewels scattered on the table",
-   "skills": [
-    "Intimidation",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Silver crucible",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a small clay crucible on a brick stove, half-melted silver candlesticks slumped in it, a pair of tongs on the bricks",
-   "opened": "the same brick stove gone cold, the crucible empty, the tongs laid across it",
-   "skills": [
-    "Smithing",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Contraband kegs",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "medium",
-   "look": "a stack of small brandy kegs and tea chests under a loose fishing net",
-   "opened": "the same fishing net lying flat on the ground, only one tea chest left under it",
-   "skills": [
-    "Cooking",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Forger's desk",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a writing desk with ink pots, a row of brass seals, sticks of red wax and a small locked drawer",
-   "opened": "the same writing desk with its small drawer pulled out and empty, the seals knocked over",
-   "skills": [
-    "Artistry",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Outlaw sawbones",
-   "holds": [
-    "healing"
-   ],
-   "type": "Healer",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a man's open-necked shirt knotted at her bare midriff, sitting on a barrel with a bottle of spirits, a needle and thread and a roll of bandages, her face turned down",
-   "opened": "the same barrel with the spirits bottle empty and the bandages used up, nobody there",
-   "skills": [
-    "Negotiation",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Cannonball pyramid",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "medium",
-   "look": "a tall pyramid of iron cannonballs stacked on a cracked plank stand that is sagging to one side",
-   "opened": "the same cannonballs rolled down into a low flat heap on the ground, the plank stand empty",
-   "skills": [
-    "Athletics",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Crate of new swords",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "an open wooden crate packed with straw and bright new swords, a pot of oil and a rag on its lid",
-   "opened": "the same wooden crate with only straw left inside, the oil pot half used",
-   "skills": [
-    "Melee",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Rotgut still",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Sickness",
-   "form": "object",
-   "size": "medium",
-   "look": "a dented copper still on a brick base dripping cloudy liquor into a clay jug, a stack of empty bottles beside it",
-   "opened": "the same copper still with its pipe pulled off and the jug poured out on the ground",
-   "skills": [
-    "Alchemy",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Bricked-up postern",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a small free-standing arched stone doorway bricked up with fresh red bricks and wet mortar",
-   "opened": "the same arched stone doorway with its bricks knocked out and heaped at its foot",
-   "skills": [
-    "Mining",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Cutthroat behind the sacks",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "person",
-   "size": "medium",
-   "look": "a heap of grain sacks, a dark hooded shape crouched low behind it, the glint of a knife at the edge of the sacks",
-   "opened": "the same heap of grain sacks with nobody behind it, a dropped knife on the ground",
-   "skills": [
-    "Melee",
-    "Intimidation"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Fort gate",
-   "look": "the walking ground is the rutted road into the fort; behind it the old fort gate patched with planks, wanted posters nailed to it, a lookout on the tower",
-   "curioTypes": [
-    "Barrier",
-    "Lurker",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Lean-to court",
-   "look": "the walking ground is trampled earth in the court; behind it lean-tos built against the old walls, washing lines and a cookfire",
-   "curioTypes": [
-    "Rescue",
-    "Healer",
-    "Stash",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Cookfire yard",
-   "look": "the walking ground is ash-trodden earth; behind it a big cookfire with a spit, logs for benches, a stack of barrels",
-   "curioTypes": [
-    "Storage",
-    "Sickness",
-    "Healer",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Loot hall",
-   "look": "the walking ground is the old hall's flagstones; behind it loot piled in heaps against the walls, a chandelier made of cartwheels",
-   "curioTypes": [
-    "Treasure room",
-    "Capture",
-    "Arms cache",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Gambling den",
-   "look": "the walking ground is the floorboards of the old barracks; behind it card tables, bunks pushed to the walls, bottles and wanted posters",
-   "curioTypes": [
-    "Stash",
-    "Capture",
-    "Sickness",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Stables",
-   "look": "the walking ground is straw on cobbles; behind it stolen horses in stalls, saddles over a rail, a hay loft",
-   "curioTypes": [
-    "Storage",
-    "Rescue",
-    "Lurker",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Rampart",
-   "look": "the walking ground is the broad wall-walk of the fort, its deck filling the whole bottom quarter from edge to edge; behind it the crumbling battlements with a wanted poster flapping, the road and woods far below",
-   "curioTypes": [
-    "Rockfall",
-    "Arms cache",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Cellar",
-   "look": "the walking ground is packed earth in a vault; behind it kegs and crates of contraband, a lamp on a hook, a tunnel mouth at one side",
-   "curioTypes": [
-    "Storage",
-    "Treasure room",
-    "Sickness",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Old forge",
-   "look": "the walking ground is the cinder floor of the fort forge; behind it a glowing forge, an anvil, horseshoes and stolen silver on a bench",
-   "curioTypes": [
-    "Harvest",
-    "Arms cache",
-    "Cabinet",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Well court",
-   "look": "the walking ground is cobbles round a well; behind it the well with its winch, a gibbet with a wanted poster nailed to it, a broken cart",
-   "curioTypes": [
-    "Rescue",
-    "Healer",
-    "Harvest",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Forger's garret",
-   "look": "the walking ground is the bare boards of an attic room; behind it a sloping roof with a skylight, a press, papers pegged on strings",
-   "curioTypes": [
-    "Cabinet",
-    "Treasure room",
-    "Rescue",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Smugglers' den",
-   "look": "the walking ground is the rock floor of a cave under the fort; behind it boats pulled up on a dark underground water, loot under tarps, lanterns on hooks",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Commander's hall",
-   "look": "the walking ground is the flagstones of the old commander's hall; behind it a big chair on a dais at one side, stolen banners on the walls, a long table of loot",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Stronghold",
+  "enemy": "Bandits",
+  "location": "The outlaw fort",
+  "curios": [
+    {
+      "name": "Dice table with the pot",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a barrel top used as a dice table, a heap of coins, bone dice and a jug on it, two stools kicked back",
+      "opened": "the same barrel table with the bone dice and the jug, the coins gone, the stools set straight",
+      "skills": [
+        "Negotiation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Smugglers' loot pile",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Treasure room",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of stolen goods, silver candlesticks, rolled rugs, a gilt mirror and a painted vase, a small sealed box on its top",
+      "opened": "the same heap of stolen goods pulled over, the box gone from its top",
+      "skills": [
+        "Artistry",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Hooded ransom hostage",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a hunky man in a torn silk shirt open to the waist, sitting on a stool with his wrists tied in his lap, a sack hood over his head",
+      "opened": "the same stool with a cut rope and the sack hood lying on it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Fence at the jewel scale",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad-shouldered man in an open waistcoat over a bare muscular chest, sitting at a small table with his back turned, weighing jewels on a brass scale",
+      "opened": "the same man sitting at the small table tied to his chair with rope, a cloth gag in his mouth, the jewels scattered on the table",
+      "skills": [
+        "Intimidation",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Silver crucible",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a small clay crucible on a brick stove, half-melted silver candlesticks slumped in it, a pair of tongs on the bricks",
+      "opened": "the same brick stove gone cold, the crucible empty, the tongs laid across it",
+      "skills": [
+        "Smithing",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Contraband kegs",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a stack of small brandy kegs and tea chests under a loose fishing net",
+      "opened": "the same fishing net lying flat on the ground, only one tea chest left under it",
+      "skills": [
+        "Cooking",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Forger's desk",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a writing desk with ink pots, a row of brass seals, sticks of red wax and a small locked drawer",
+      "opened": "the same writing desk with its small drawer pulled out and empty, the seals knocked over",
+      "skills": [
+        "Artistry",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Outlaw sawbones",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a man's open-necked shirt knotted at her bare midriff, sitting on a barrel with a bottle of spirits, a needle and thread and a roll of bandages, her face turned down",
+      "opened": "the same barrel with the spirits bottle empty and the bandages used up, nobody there",
+      "skills": [
+        "Negotiation",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Cannonball pyramid",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall pyramid of iron cannonballs stacked on a cracked plank stand that is sagging to one side",
+      "opened": "the same cannonballs rolled down into a low flat heap on the ground, the plank stand empty",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Crate of new swords",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "an open wooden crate packed with straw and bright new swords, a pot of oil and a rag on its lid",
+      "opened": "the same wooden crate with only straw left inside, the oil pot half used",
+      "skills": [
+        "Melee",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Rotgut still",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "a dented copper still on a brick base dripping cloudy liquor into a clay jug, a stack of empty bottles beside it",
+      "opened": "the same copper still with its pipe pulled off and the jug poured out on the ground",
+      "skills": [
+        "Alchemy",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Bricked-up postern",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a small free-standing arched stone doorway bricked up with fresh red bricks and wet mortar",
+      "opened": "the same arched stone doorway with its bricks knocked out and heaped at its foot",
+      "skills": [
+        "Mining",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Cutthroat behind the sacks",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "person",
+      "size": "medium",
+      "look": "a heap of grain sacks, a dark hooded shape crouched low behind it, the glint of a knife at the edge of the sacks",
+      "opened": "the same heap of grain sacks with nobody behind it, a dropped knife on the ground",
+      "skills": [
+        "Melee",
+        "Intimidation"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Fort gate",
+      "look": "the walking ground is the rutted road into the fort; behind it the old fort gate patched with planks, wanted posters nailed to it, a lookout on the tower",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Lean-to court",
+      "look": "the walking ground is trampled earth in the court; behind it lean-tos built against the old walls, washing lines and a cookfire",
+      "curioTypes": [
+        "Rescue",
+        "Healer",
+        "Stash",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Cookfire yard",
+      "look": "the walking ground is ash-trodden earth; behind it a big cookfire with a spit, logs for benches, a stack of barrels",
+      "curioTypes": [
+        "Storage",
+        "Sickness",
+        "Healer",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Loot hall",
+      "look": "the walking ground is the old hall's flagstones; behind it loot piled in heaps against the walls, a chandelier made of cartwheels",
+      "curioTypes": [
+        "Treasure room",
+        "Capture",
+        "Arms cache",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Gambling den",
+      "look": "the walking ground is the floorboards of the old barracks; behind it card tables, bunks pushed to the walls, bottles and wanted posters",
+      "curioTypes": [
+        "Stash",
+        "Capture",
+        "Sickness",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Stables",
+      "look": "the walking ground is straw on cobbles; behind it stolen horses in stalls, saddles over a rail, a hay loft",
+      "curioTypes": [
+        "Storage",
+        "Rescue",
+        "Lurker",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Rampart",
+      "look": "the walking ground is the broad wall-walk of the fort, its deck filling the whole bottom quarter from edge to edge; behind it the crumbling battlements with a wanted poster flapping, the road and woods far below",
+      "curioTypes": [
+        "Rockfall",
+        "Arms cache",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Cellar",
+      "look": "the walking ground is packed earth in a vault; behind it kegs and crates of contraband, a lamp on a hook, a tunnel mouth at one side",
+      "curioTypes": [
+        "Storage",
+        "Treasure room",
+        "Sickness",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Old forge",
+      "look": "the walking ground is the cinder floor of the fort forge; behind it a glowing forge, an anvil, horseshoes and stolen silver on a bench",
+      "curioTypes": [
+        "Harvest",
+        "Arms cache",
+        "Cabinet",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Well court",
+      "look": "the walking ground is cobbles round a well; behind it the well with its winch, a gibbet with a wanted poster nailed to it, a broken cart",
+      "curioTypes": [
+        "Rescue",
+        "Healer",
+        "Harvest",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Forger's garret",
+      "look": "the walking ground is the bare boards of an attic room; behind it a sloping roof with a skylight, a press, papers pegged on strings",
+      "curioTypes": [
+        "Cabinet",
+        "Treasure room",
+        "Rescue",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Smugglers' den",
+      "look": "the walking ground is the rock floor of a cave under the fort; behind it boats pulled up on a dark underground water, loot under tarps, lanterns on hooks",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Commander's hall",
+      "look": "the walking ground is the flagstones of the old commander's hall; behind it a big chair on a dais at one side, stolen banners on the walls, a long table of loot",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {}
 }

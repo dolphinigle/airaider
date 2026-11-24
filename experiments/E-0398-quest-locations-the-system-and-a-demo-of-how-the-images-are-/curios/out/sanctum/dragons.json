@@ -1,0 +1,368 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Dragons",
+  "location": "The dragon idol",
+  "curios": [
+    {
+      "name": "Dragon-mouth urn of gold",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall bronze urn shaped as a dragon's head with its jaws open upward, gold coins filling its throat",
+      "opened": "the same bronze dragon-head urn with its open jaws empty",
+      "skills": [
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Kobold treasure hut",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Treasure room",
+      "form": "object",
+      "size": "large",
+      "look": "a small round kobold hut of scorched mud and sticks, a small sealed box showing in its low doorway",
+      "opened": "the same small kobold hut, its low doorway empty",
+      "skills": [
+        "Negotiation",
+        "Athletics",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Knight fused in scorched armour",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad muscular man sitting propped against a rock in blackened plate armour fused at the joints by fire, his helmet off beside him, his head bowed",
+      "opened": "the same rock with a heap of cut-open blackened armour plates and the helmet at its foot, nobody there",
+      "skills": [
+        "Smithing",
+        "Doctor",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Gilder at the claw",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a short leather apron over a wrap top kneeling beside a huge stone dragon claw, brushing gold leaf onto it, her hair tied up and her face turned to her work",
+      "opened": "the same woman kneeling by the stone claw with her hands tied behind her back, the gold-leaf brush on the ground",
+      "skills": [
+        "Intimidation",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Shed golden scale",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge shed golden dragon scale as big as a shield, propped upright against a scorched rock",
+      "opened": "the same scorched rock with a bright scrape where the scale leaned",
+      "skills": [
+        "Smithing",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Kobold supply baskets",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of woven baskets of dried fish, goat cheeses and bundles of tallow candles, tied with rope",
+      "opened": "the same spot with the baskets stacked empty and the rope coiled",
+      "skills": [
+        "Cooking",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Ring in a stone claw",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a big carved stone dragon claw on a plinth, its palm turned up, a jewelled gold ring lying in it",
+      "opened": "the same stone dragon claw on its plinth, its upturned palm empty",
+      "skills": [
+        "Spirit",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Hot-stone bench",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a long stone bench beside a heap of heated rocks, a bucket of water with a ladle and a folded cloth on the bench",
+      "opened": "the same stone bench with its rocks gone cool and grey, the bucket empty",
+      "skills": [
+        "Survival",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Crucible of molten gold",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "large",
+      "look": "a huge clay crucible on a stone hearth bubbling with molten gold, a shimmer of heat over it and splashes cooled on its rim",
+      "opened": "the same clay crucible on its hearth with its gold set cold and dull",
+      "skills": [
+        "Survival",
+        "Magic",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Golden dragon idol",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "large",
+      "look": "a gilded statue of a coiled dragon on a stone block, its wings folded, its eyes of red glass",
+      "opened": "the same gilded dragon idol with its red glass eyes gone dull",
+      "skills": [
+        "Spirit",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Heap of green-sheened gold",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a small heap of gold coins, cups and chains with a sickly green sheen over them",
+      "opened": "the same small heap of gold with a grey cloth thrown over it",
+      "skills": [
+        "Magic",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Fallen dragon-head arch",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a huge carved stone dragon head with open jaws lying fallen across the way, rubble round it",
+      "opened": "the same carved dragon head split and levered apart, a gap through its middle",
+      "skills": [
+        "Mining",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Kobold boulder drop",
+      "holds": [
+        "wound"
+      ],
+      "type": "Deadfall",
+      "form": "object",
+      "size": "large",
+      "look": "a rickety wooden frame of poles holding a big boulder up in a rope sling, the rope tied off to a peg",
+      "opened": "the same rickety frame with its boulder sitting on the ground, the rope cut",
+      "skills": [
+        "Crafting",
+        "Survival",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Kobold village",
+      "look": "the walking ground is the scorched earth among kobold huts; behind it round huts of mud and sticks, drying racks and small fires, the temple's golden roof rising beyond",
+      "curioTypes": [
+        "Treasure room",
+        "Storage",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Pilgrim road",
+      "look": "the walking ground is a paved road worn by pilgrims; behind it stone dragon statues lining the road, scorched rock on the hillside, claw marks on the boulders",
+      "curioTypes": [
+        "Barrier",
+        "Deadfall",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Temple gate",
+      "look": "the walking ground is the paved forecourt; behind it a great gate shaped as a dragon's open mouth, gold glinting in its stone teeth",
+      "curioTypes": [
+        "Barrier",
+        "Stash",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Gilders' workshop",
+      "look": "the walking ground is the stone floor of a workshop; behind it benches of gold leaf and brushes, a half-gilded stone wing, a furnace at one side",
+      "curioTypes": [
+        "Capture",
+        "Harvest",
+        "Shrine"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Hall of claws",
+      "look": "the walking ground is the long floor of the hall; behind it huge claw marks gouged across the walls, stone dragon claws on plinths, glints of gold in the cracks",
+      "curioTypes": [
+        "Shrine",
+        "Blessing",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Scorched terrace",
+      "look": "the walking ground is the black stone terrace, its deck filling the bottom quarter from edge to edge; behind it scorched rock falling away to a valley, a gold-roofed shrine at one side",
+      "curioTypes": [
+        "Exposure",
+        "Harvest",
+        "Deadfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Forge of tribute",
+      "look": "the walking ground is the soot-black floor of a forge; behind it anvils and crucibles, gold ingots stacked on shelves, a great chimney",
+      "curioTypes": [
+        "Save",
+        "Storage",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Bathhouse of pilgrims",
+      "look": "the walking ground is the stone floor of a bathhouse; behind it steaming pools in the rock, benches round the walls, a little dragon statue spouting water",
+      "curioTypes": [
+        "Rest spot",
+        "Stash",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Treasure gallery",
+      "look": "the walking ground is the polished floor of a gallery; behind it alcoves of gold offerings behind bars, gold dust on the floor, red glass lamps",
+      "curioTypes": [
+        "Curse",
+        "Treasure room",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Kobold tunnels",
+      "look": "the walking ground is the floor of a low tunnel dug under the temple; behind it rough earth walls propped with poles, kobold carvings, a glint of gold in the soil",
+      "curioTypes": [
+        "Deadfall",
+        "Storage",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Roost on the gold",
+      "look": "the walking ground is a shelf of rock at the edge of the hoard; behind it at the left side a mountain of gold coins and treasures, at the right side huge claw marks in the cave wall, scorched rock above",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Idol sanctuary",
+      "look": "the walking ground is the gold-flecked stone floor of the sanctuary; behind it at the left and right sides two towering gilded dragon statues, the temple roof open to the sky between them",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ]
+}

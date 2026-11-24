@@ -1,395 +1,407 @@
 {
- "locationType": "Wastes",
- "enemy": "Gargoyles",
- "location": "The valley of statues",
- "curios": [
-  {
-   "name": "Begging-bowl statue",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a kneeling sandstone statue of a beggar holding out a wide stone bowl heaped with gold coins, its face worn smooth",
-   "opened": "the same kneeling stone beggar holding out its bowl, empty",
-   "skills": [
-    "Roguery",
-    "Artistry",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Coffer in a fallen helm",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a giant carved stone head in a helmet lying on its side in the sand, a small sealed coffer tucked inside its open visor",
-   "opened": "the same giant stone helmeted head lying on its side, its visor empty",
-   "skills": [
-    "Athletics",
-    "Mining",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Mason chained to a plinth",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a strong, bare-chested man sitting on an empty stone plinth with his wrists chained to iron rings set in it, dust on his shoulders, head bowed and face hidden by hair",
-   "opened": "the same empty stone plinth with its chains broken off the iron rings, nobody there",
-   "skills": [
-    "Smithing",
-    "Roguery",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Statue-hunter for hire",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a sun-tanned, curvy woman in a sleeveless shirt knotted above her midriff sitting on a fallen stone head, a rope coil over her shoulder and a sketchbook on her knee, her face under a wide hat",
-   "opened": "the same fallen stone head with nobody on it, a torn sketch page left on top",
-   "skills": [
-    "Negotiation",
-    "Leadership",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Ward-chipper",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a muscular man with his shirt tied round his waist kneeling at a carved ward-stone with a mason's chisel and mallet, his back half turned, stone chips round his knees",
-   "opened": "the same man sitting against the ward-stone tied hand and foot with rope, a cloth gag in his mouth, glaring, the chisel and mallet on the sand",
-   "skills": [
-    "Roguery",
-    "Intimidation",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Gargoyle's broken wing",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a great carved stone wing broken off at the shoulder lying on the sand, a seam of glittering grey crystal showing in its break",
-   "opened": "the same broken stone wing with the crystal seam cut out of its break, a raw hollow left",
-   "skills": [
-    "Mining",
-    "Artistry",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Fig tree in a planter",
-   "holds": [
-    "goods"
-   ],
-   "type": "Forage",
-   "form": "object",
-   "size": "medium",
-   "look": "a gnarled little fig tree growing out of a cracked square stone planter, heavy with ripe purple figs",
-   "opened": "the same fig tree in its cracked planter, picked bare, a few fig leaves on the ground",
-   "skills": [
-    "Nature",
-    "Cooking",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Offering at the faceless idol",
-   "holds": [
-    "item"
-   ],
-   "type": "Shrine",
-   "form": "object",
-   "size": "medium",
-   "look": "a faceless sandstone idol on a low base, an oil lamp, dried flowers and a jewelled hand mirror left at its feet",
-   "opened": "the same faceless idol on its base with only the dried flowers left at its feet",
-   "skills": [
-    "Spirit",
-    "Artistry",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Rain-cup in a stone palm",
-   "holds": [
-    "healing"
-   ],
-   "type": "Spring",
-   "form": "object",
-   "size": "large",
-   "look": "a giant stone hand lying on its back on the sand, its cupped palm full of clear rainwater",
-   "opened": "the same giant stone hand with its cupped palm dry, a damp stain in the hollow",
-   "skills": [
-    "Survival",
-    "Doctor",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Stacked stone heads",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "large",
-   "look": "three huge carved stone heads stacked on each other in a crooked pile, the top one tipping",
-   "opened": "the same three stone heads, the top one toppled off and lying on its side at the foot of the pile",
-   "skills": [
-    "Athletics",
-    "Mining",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Ward-carved sun disc",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Blessing",
-   "form": "object",
-   "size": "medium",
-   "look": "a round stone disc on a short pedestal, carved with rings of wards and rays, a bowl of oil set before it",
-   "opened": "the same stone sun disc on its pedestal, the oil bowl burned out and its carvings dull",
-   "skills": [
-    "Spirit",
-    "Magic",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Veiled statue",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "medium",
-   "look": "a stone statue of a woman under a sun-bleached cloth veil, a thin crack of grey light where its eyes are, a few small stone birds round its feet",
-   "opened": "the same stone statue with its veil pulled tight and tied, no light, the stone birds still at its feet",
-   "skills": [
-    "Spirit",
-    "Magic",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Fallen colossus leg",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a colossal sandstone leg broken at the knee lying on its side, a huge sandalled foot at its end",
-   "opened": "the same colossal stone leg broken in two, its halves rolled apart",
-   "skills": [
-    "Mining",
-    "Magic",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Crouching thing on a plinth",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a squat horned stone figure crouched on a low plinth, wings folded, its claws scratched fresh and pale",
-   "opened": "the same low plinth, empty, deep fresh claw marks on its top",
-   "skills": [
-    "Ranged",
-    "Magic",
-    "Melee"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Valley road",
-   "look": "the walking ground is a paved road half under sand; behind it a long row of tall cracked statues on plinths running away down the valley, red cliffs on both sides",
-   "curioTypes": [
-    "Lucky find",
-    "Barrier",
-    "Rockfall",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Empty plinths",
-   "look": "the walking ground is cracked flagstones; behind it a row of empty plinths, the statues that stood on them gone, only feet left on some",
-   "curioTypes": [
-    "Rescue",
-    "Lurker",
-    "Stash",
-    "Curse"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Sculptors' quarry",
-   "look": "the walking ground is chipped stone; behind it half-carved figures still part of the cliff face, wooden scaffolds and a stone block on rollers",
-   "curioTypes": [
-    "Harvest",
-    "Capture",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Fallen giant",
-   "look": "the walking ground is firm sand; behind it a colossal statue lying on its side, its face in the sand and its arm reaching along the valley",
-   "curioTypes": [
-    "Lucky find",
-    "Spring",
-    "Harvest",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Fig garden",
-   "look": "the walking ground is a gravel path; behind it cracked stone planters with fig trees, stone benches and a dry fountain with a carved bird",
-   "curioTypes": [
-    "Forage",
-    "Spring",
-    "Shrine",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Ward pillars",
-   "look": "the walking ground is flagstones; behind it two great pillars carved all over with wards, a cracked statue between them",
-   "curioTypes": [
-    "Capture",
-    "Blessing",
-    "Curse",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Field of heads",
-   "look": "the walking ground is packed sand; behind it giant stone heads half sunk in the sand at angles, one looking up at the sky",
-   "curioTypes": [
-    "Rockfall",
-    "Forage",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Cliff stair landing",
-   "look": "the walking ground is the broad stone landing of a cliff stair, its deck filling the whole bottom quarter from edge to edge; behind its far edge the valley of statues far below",
-   "curioTypes": [
-    "Blessing",
-    "Rescue",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Rubble slope",
-   "look": "the walking ground is a path through rubble; behind it heaps of broken statue pieces, arms, wings and heads, up a slope",
-   "curioTypes": [
-    "Barrier",
-    "Lurker",
-    "Harvest",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Temple steps",
-   "look": "the walking ground is the lowest broad step of a temple; behind it rising steps, a row of columns and two stone lions with broken faces",
-   "curioTypes": [
-    "Shrine",
-    "Stash",
-    "Rescue",
-    "Forage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Statue-crowned tower",
-   "look": "the walking ground is the flagstone yard before the tower; behind it a tall stone tower crowned with gargoyle statues, its door shut, rubble round its foot, an open patch of flagstones before the door",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Statue court",
-   "look": "the walking ground is a mosaic floor; behind it a ring of statues on plinths round a round court, two of them turned to watch, an open space at the back centre",
-   "curioTypes": [
-    "Spring",
-    "Curse",
-    "Blessing",
-    "Shrine"
-   ],
-   "hosts": [
-    "curio",
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Wastes",
+  "enemy": "Gargoyles",
+  "location": "The valley of statues",
+  "curios": [
+    {
+      "name": "Begging-bowl statue",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a kneeling sandstone statue of a beggar holding out a wide stone bowl heaped with gold coins, its face worn smooth",
+      "opened": "the same kneeling stone beggar holding out its bowl, empty",
+      "skills": [
+        "Roguery",
+        "Artistry",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Coffer in a fallen helm",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a giant carved stone head in a helmet lying on its side in the sand, a small sealed coffer tucked inside its open visor",
+      "opened": "the same giant stone helmeted head lying on its side, its visor empty",
+      "skills": [
+        "Athletics",
+        "Mining",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Mason chained to a plinth",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a strong, bare-chested man sitting on an empty stone plinth with his wrists chained to iron rings set in it, dust on his shoulders, head bowed and face hidden by hair",
+      "opened": "the same empty stone plinth with its chains broken off the iron rings, nobody there",
+      "skills": [
+        "Smithing",
+        "Roguery",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Statue-hunter for hire",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a sun-tanned, curvy woman in a sleeveless shirt knotted above her midriff sitting on a fallen stone head, a rope coil over her shoulder and a sketchbook on her knee, her face under a wide hat",
+      "opened": "the same fallen stone head with nobody on it, a torn sketch page left on top",
+      "skills": [
+        "Negotiation",
+        "Leadership",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Ward-chipper",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a muscular man with his shirt tied round his waist kneeling at a carved ward-stone with a mason's chisel and mallet, his back half turned, stone chips round his knees",
+      "opened": "the same man sitting against the ward-stone tied hand and foot with rope, a cloth gag in his mouth, glaring, the chisel and mallet on the sand",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Gargoyle's broken wing",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a great carved stone wing broken off at the shoulder lying on the sand, a seam of glittering grey crystal showing in its break",
+      "opened": "the same broken stone wing with the crystal seam cut out of its break, a raw hollow left",
+      "skills": [
+        "Mining",
+        "Artistry",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Fig tree in a planter",
+      "holds": [
+        "goods"
+      ],
+      "type": "Forage",
+      "form": "object",
+      "size": "medium",
+      "look": "a gnarled little fig tree growing out of a cracked square stone planter, heavy with ripe purple figs",
+      "opened": "the same fig tree in its cracked planter, picked bare, a few fig leaves on the ground",
+      "skills": [
+        "Nature",
+        "Cooking",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Offering at the faceless idol",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a faceless sandstone idol on a low base, an oil lamp, dried flowers and a jewelled hand mirror left at its feet",
+      "opened": "the same faceless idol on its base with only the dried flowers left at its feet",
+      "skills": [
+        "Spirit",
+        "Artistry",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Rain-cup in a stone palm",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "large",
+      "look": "a giant stone hand lying on its back on the sand, its cupped palm full of clear rainwater",
+      "opened": "the same giant stone hand with its cupped palm dry, a damp stain in the hollow",
+      "skills": [
+        "Survival",
+        "Doctor",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Stacked stone heads",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "three huge carved stone heads stacked on each other in a crooked pile, the top one tipping",
+      "opened": "the same three stone heads, the top one toppled off and lying on its side at the foot of the pile",
+      "skills": [
+        "Athletics",
+        "Mining",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Ward-carved sun disc",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "medium",
+      "look": "a round stone disc on a short pedestal, carved with rings of wards and rays, a bowl of oil set before it",
+      "opened": "the same stone sun disc on its pedestal, the oil bowl burned out and its carvings dull",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Veiled statue",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a stone statue of a woman under a sun-bleached cloth veil, a thin crack of grey light where its eyes are, a few small stone birds round its feet",
+      "opened": "the same stone statue with its veil pulled tight and tied, no light, the stone birds still at its feet",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Fallen colossus leg",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a colossal sandstone leg broken at the knee lying on its side, a huge sandalled foot at its end",
+      "opened": "the same colossal stone leg broken in two, its halves rolled apart",
+      "skills": [
+        "Mining",
+        "Magic",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Crouching thing on a plinth",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a squat horned stone figure crouched on a low plinth, wings folded, its claws scratched fresh and pale",
+      "opened": "the same low plinth, empty, deep fresh claw marks on its top",
+      "skills": [
+        "Ranged",
+        "Magic",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Valley road",
+      "look": "the walking ground is a paved road half under sand; behind it a long row of tall cracked statues on plinths running away down the valley, red cliffs on both sides",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Rockfall",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Empty plinths",
+      "look": "the walking ground is cracked flagstones; behind it a row of empty plinths, the statues that stood on them gone, only feet left on some",
+      "curioTypes": [
+        "Rescue",
+        "Lurker",
+        "Stash",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sculptors' quarry",
+      "look": "the walking ground is chipped stone; behind it half-carved figures still part of the cliff face, wooden scaffolds and a stone block on rollers",
+      "curioTypes": [
+        "Harvest",
+        "Capture",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fallen giant",
+      "look": "the walking ground is firm sand; behind it a colossal statue lying on its side, its face in the sand and its arm reaching along the valley",
+      "curioTypes": [
+        "Lucky find",
+        "Spring",
+        "Harvest",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fig garden",
+      "look": "the walking ground is a gravel path; behind it cracked stone planters with fig trees, stone benches and a dry fountain with a carved bird",
+      "curioTypes": [
+        "Forage",
+        "Spring",
+        "Shrine",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Ward pillars",
+      "look": "the walking ground is flagstones; behind it two great pillars carved all over with wards, a cracked statue between them",
+      "curioTypes": [
+        "Capture",
+        "Blessing",
+        "Curse",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Field of heads",
+      "look": "the walking ground is packed sand; behind it giant stone heads half sunk in the sand at angles, one looking up at the sky",
+      "curioTypes": [
+        "Rockfall",
+        "Forage",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Cliff stair landing",
+      "look": "the walking ground is the broad stone landing of a cliff stair, its deck filling the whole bottom quarter from edge to edge; behind its far edge the valley of statues far below",
+      "curioTypes": [
+        "Blessing",
+        "Rescue",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Rubble slope",
+      "look": "the walking ground is a path through rubble; behind it heaps of broken statue pieces, arms, wings and heads, up a slope",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Harvest",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Temple steps",
+      "look": "the walking ground is the lowest broad step of a temple; behind it rising steps, a row of columns and two stone lions with broken faces",
+      "curioTypes": [
+        "Shrine",
+        "Stash",
+        "Rescue",
+        "Forage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Statue-crowned tower",
+      "look": "the walking ground is the flagstone yard before the tower; behind it a tall stone tower crowned with gargoyle statues, its door shut, rubble round its foot, an open patch of flagstones before the door",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Statue court",
+      "look": "the walking ground is a mosaic floor; behind it a ring of statues on plinths round a round court, two of them turned to watch, an open space at the back centre",
+      "curioTypes": [
+        "Spring",
+        "Curse",
+        "Blessing",
+        "Shrine"
+      ],
+      "hosts": [
+        "curio",
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

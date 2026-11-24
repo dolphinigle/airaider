@@ -1,0 +1,374 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Unknown",
+  "location": "The blank",
+  "curios": [
+    {
+      "name": "Coins in an unfinished chest",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a wooden chest only half made: one half real wood and iron bands, the other half a faint pale outline, gold coins visible in the real half",
+      "opened": "the same half-made chest with its real half empty",
+      "skills": [
+        "Magic",
+        "Roguery",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Box on a blank pedestal",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a smooth plain white pedestal with no detail at all, a small sealed box on its top",
+      "opened": "the same blank white pedestal with nothing on its top",
+      "skills": [
+        "Lore",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Woman fading at the edges",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a traveller's coat open over a fitted vest sitting on a rock, her legs fading into pale mist below the knee, head bowed",
+      "opened": "the same rock with a coat left draped on it, nobody there",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Mapmaker asleep on blank maps",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bare-chested man asleep sitting against a stack of rolled blank maps, head back, eyes closed, mouth open",
+      "opened": "the same broad man sitting against the maps with his wrists roped together in front and his ankles tied",
+      "skills": [
+        "Roguery",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Lump of unmade stuff",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a knee-high lump of shifting grey clay-like matter, half shaped into a stone and half into a root",
+      "opened": "the same spot with only a few grey crumbs left",
+      "skills": [
+        "Magic",
+        "Alchemy",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Clawed supply stack",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a waist-high stack of grain sacks and rope coils under a tarp torn by long claw marks",
+      "opened": "the same tarp lying flat and empty on the ground",
+      "skills": [
+        "Survival",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Offering to whatever waits",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a flat stone with a lantern, a ring and a bowl of food set carefully in a row on it",
+      "opened": "the same flat stone with only the lantern left on it",
+      "skills": [
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Made-up camp cot",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a canvas camp cot with a folded blanket and a pillow, a lantern and a water flask on a stool beside it",
+      "opened": "the same cot with its blanket rumpled, the flask empty",
+      "skills": [
+        "Survival",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Rocks not finished yet",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a heap of boulders, some solid and some only pale outlines, leaning against each other",
+      "opened": "the same boulders settled low and solid",
+      "skills": [
+        "Magic",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Bell on a pole in the mist",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "large",
+      "look": "a tall wooden pole with a brass hand bell hung from a crossbar, a rope tied to its clapper",
+      "opened": "the same pole with its bell lying on the ground",
+      "skills": [
+        "Leadership",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Jar pouring out mist",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a big clay jar on its side spilling a thick white mist that pools heavily round it",
+      "opened": "the same jar stoppered with a rag, no mist",
+      "skills": [
+        "Alchemy",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Half-built wall",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high wall of stacked grey stones, its top half only a pale outline of stones yet to be made",
+      "opened": "the same wall with a gap pulled through it",
+      "skills": [
+        "Crafting",
+        "Magic",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Shape at the edge of sight",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a tall thin shape of grey mist standing still, only its long black claws solid",
+      "opened": "the same spot with only a wisp of mist and claw marks on the ground",
+      "skills": [
+        "Survival",
+        "Spirit",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "The empty camp",
+      "look": "the walking ground is trodden earth; behind it tents still pitched, a cold fire pit and packs laid out, nobody there",
+      "curioTypes": [
+        "Rest spot",
+        "Storage",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Claw-marked rocks",
+      "look": "the walking ground is grey gravel; behind it boulders scored with long claw marks, mist low round them",
+      "curioTypes": [
+        "Lurker",
+        "Rockfall",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Mist field",
+      "look": "the walking ground is short grey grass; behind it thick mist with shapes half seen moving in it",
+      "curioTypes": [
+        "Lurker",
+        "Foul air",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Unfinished forest",
+      "look": "the walking ground is a dirt path; behind it trees with trunks but no branches, some only pale outlines",
+      "curioTypes": [
+        "Harvest",
+        "Lucky find",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Road that stops",
+      "look": "the walking ground is a gravel road; behind it the road running off and fading into blank white, a signpost with no arms",
+      "curioTypes": [
+        "Barrier",
+        "Stash",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Blank plain",
+      "look": "the walking ground is flat pale ground; behind it nothing but a smooth white horizon, a few pedestals standing alone",
+      "curioTypes": [
+        "Lucky find",
+        "Stash",
+        "War cry"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Abandoned outpost",
+      "look": "the walking ground is packed earth; behind it a wooden watchtower and a fence, its gate open and nobody there",
+      "curioTypes": [
+        "War cry",
+        "Capture",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Outline village",
+      "look": "the walking ground is a cobbled lane; behind it house fronts only half made, pale lines where the rest should be",
+      "curioTypes": [
+        "Shrine",
+        "Rockfall",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fog lake shore",
+      "look": "the walking ground is a pebble beach; behind it a flat lake of fog with no far shore, a rowboat pulled up",
+      "curioTypes": [
+        "Shrine",
+        "Foul air",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Half-seen ruins",
+      "look": "the walking ground is broken paving; behind it ruins that shift between stone and mist, columns half there",
+      "curioTypes": [
+        "Harvest",
+        "Rockfall",
+        "War cry"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Where something waited",
+      "look": "the walking ground is trampled grass; behind it a ring of flattened ground round a deep empty hollow, claw marks round its edge, open grass at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "The white gap",
+      "look": "the walking ground is a broad slab of pale stone, filling the bottom quarter from edge to edge; behind it a vast gap of blank white light where the world has not been made, open stone at the back centre",
+      "curioTypes": [
+        "Shrine",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
+}

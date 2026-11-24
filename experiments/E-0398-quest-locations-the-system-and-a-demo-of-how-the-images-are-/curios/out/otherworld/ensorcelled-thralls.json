@@ -1,0 +1,389 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Ensorcelled thralls",
+  "location": "The puppet stage",
+  "curios": [
+    {
+      "name": "Basket of thrown coins",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a wide wicker basket heaped with thrown flowers and gold coins, a ribbon tied on its handle",
+      "opened": "the same wicker basket holding only a few crushed flowers",
+      "skills": [
+        "Artistry",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Box on a prop throne",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a gilded wooden prop throne with flaking paint, a small sealed box on its red cushion",
+      "opened": "the same gilded prop throne with its red cushion empty",
+      "skills": [
+        "Artistry",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Actress on dark strings",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a stage costume with a low laced bodice standing stiffly with her head bowed, threads of dark light rising from her wrists and shoulders and fading out above her",
+      "opened": "the same spot with cut threads of dark light lying dim on the floor, nobody there",
+      "skills": [
+        "Magic",
+        "Spirit",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Stagehand waiting in the wings",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad muscular man in an open stagehand's shirt sitting on a big coil of rope, back turned, his sleeves rolled up over thick forearms",
+      "opened": "the same coil of rope with a dropped cap on it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Artistry",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Costume mistress at her pins",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a sexy woman in a fitted corset and a long skirt sitting on a stool at a dress dummy with her back turned, a pincushion strapped to her wrist",
+      "opened": "the same woman sitting on her stool by the dress dummy with her wrists roped together in front and her ankles tied",
+      "skills": [
+        "Intimidation",
+        "Roguery",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Heap of dream silk",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of shimmering black dream silk cut from a curtain, pale stars moving in its folds",
+      "opened": "the same spot with only a few torn black silk scraps left",
+      "skills": [
+        "Tailoring",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Rack of scenery flats",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden rack of painted scenery flats of forests and castles, with coils of rope and pots of paint at its foot",
+      "opened": "the same wooden rack emptied, a single paint pot left",
+      "skills": [
+        "Crafting",
+        "Artistry",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Conjuror's star cabinet",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "large",
+      "look": "a tall black cabinet on castors with silver stars painted on its doors, a small locked drawer under the doors",
+      "opened": "the same star cabinet with its doors and drawer open, empty inside",
+      "skills": [
+        "Roguery",
+        "Magic",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Green-room sofa",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a worn green velvet sofa with cushions and a shawl, a tea tray with a pot and cups on a low stool beside it",
+      "opened": "the same sofa with its cushions flattened, the teapot empty on its tray",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Leaning scenery tower",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a tall tower of stacked painted scenery boxes and prop columns leaning badly to one side, ropes trailing off it",
+      "opened": "the same scenery boxes toppled and lying low and safe on the floor",
+      "skills": [
+        "Crafting",
+        "Athletics",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Thunder sheet frame",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "large",
+      "look": "a tall wooden frame hung with a big rippled sheet of iron for stage thunder, a padded beater hung beside it",
+      "opened": "the same wooden frame, the iron sheet dented, the beater laid at its foot",
+      "skills": [
+        "Artistry",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Sigil-burned mask stand",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden stand holding a blank white mask with a stranger's sigil burned glowing into its brow, threads of dark light trailing from it",
+      "opened": "the same wooden stand with the white mask cracked down the middle, its sigil dark",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Lowered fire curtain",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a heavy iron safety curtain in its own tall timber frame, lowered shut to the floor, riveted plates and a winch wheel at one side",
+      "opened": "the same timber frame with the iron curtain wound up, a clear way under it",
+      "skills": [
+        "Smithing",
+        "Crafting",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Slumped life-size marionette",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a life-size wooden marionette slumped on a stool, its painted face bland, its strings slack, one jointed hand with long sharp wooden fingers on its knee",
+      "opened": "the same wooden marionette in pieces on the floor round the stool",
+      "skills": [
+        "Melee",
+        "Magic",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Stage apron",
+      "look": "the walking ground is the broad wooden boards of the stage front, filling the bottom quarter from edge to edge; behind it painted backcloth of a forest, the dark stalls beyond the footlights",
+      "curioTypes": [
+        "Stash",
+        "Rescue",
+        "War cry"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Backstage rope wall",
+      "look": "the walking ground is scuffed boards; behind it a wall of ropes tied off on pins, sandbags hanging, a ladder up into the dark",
+      "curioTypes": [
+        "Rockfall",
+        "Hire",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "The wings",
+      "look": "the walking ground is dusty boards between curtains; behind it tall black side curtains, a prompter's stool and stacked props",
+      "curioTypes": [
+        "Hire",
+        "Lurker",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Fly gallery",
+      "look": "the walking ground is the broad plank floor of the gallery high above the stage, filling the bottom quarter from edge to edge; behind its rail the stage glows far below, threads of dark light running up past it",
+      "curioTypes": [
+        "Rockfall",
+        "Curse",
+        "War cry"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Painted forest scene",
+      "look": "the walking ground is stage boards painted as a forest path; behind it cut-out painted trees on stands and a painted moon on a wire",
+      "curioTypes": [
+        "Lucky find",
+        "Rest spot",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Painted castle scene",
+      "look": "the walking ground is boards painted as flagstones; behind it a canvas castle wall with a painted gate, prop banners and empty armour on stands",
+      "curioTypes": [
+        "Barrier",
+        "Capture",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Dressing rooms",
+      "look": "the walking ground is worn floorboards; behind it mirrors ringed with dead bulbs, rails of costumes and wig stands",
+      "curioTypes": [
+        "Capture",
+        "Harvest",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Prop store",
+      "look": "the walking ground is a dusty floor; behind it shelves of crowns, goblets, wooden swords and masks, a stuffed bear in the corner",
+      "curioTypes": [
+        "Cabinet",
+        "Storage",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Audience stalls",
+      "look": "the walking ground is the aisle carpet between the seats; behind it rows of red seats filled with still, staring thralls in their best clothes, empty armour among them",
+      "curioTypes": [
+        "Curse",
+        "Lurker",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Under the stage",
+      "look": "the walking ground is packed earth; behind it beams and trapdoor machinery, ropes and lift platforms, a dim lamp hanging",
+      "curioTypes": [
+        "Harvest",
+        "Cabinet",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Puppet-master's hall",
+      "look": "the walking ground is a polished floor; behind it a high hall hung with puppets of every size on strings of dark light, a carved control bar over the back wall, open floor at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Grand stage under the strings",
+      "look": "the walking ground is the vast main stage, its boards filling the bottom quarter from edge to edge; behind it a towering proscenium arch with red curtains open, threads of dark light from the flies to empty armour on stands, open stage at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {}
+}

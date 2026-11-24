@@ -1,359 +1,371 @@
 {
- "locationType": "Caves / Undercity",
- "enemy": "Constructs",
- "location": "The deep mine",
- "curios": [
-  {
-   "name": "Paymaster automaton",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a squat brass automaton the size of a barrel on stubby legs, a coin slot in its domed head, a locked brass door in its round belly with gold coins glinting behind the grille",
-   "opened": "the same squat brass automaton with its belly door swung open, the space inside empty",
-   "skills": [
-    "Crafting",
-    "Roguery",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Automaton's chest",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a broken brass automaton sitting slumped on the ground, its ribbed chest plate hinged shut, a small sealed coffer showing between the ribs",
-   "opened": "the same slumped brass automaton with its chest plate swung open, the cavity inside empty",
-   "skills": [
-    "Smithing",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Caught in the gears",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "large",
-   "look": "a muscular bare-chested man sitting against a stalled machine of big brass cogs, one arm caught to the elbow between two of the cogs, his head hung and face hidden",
-   "opened": "the same stalled brass machine with an iron bar wedged between its pried-apart cogs, nobody there",
-   "skills": [
-    "Crafting",
-    "Smithing",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Tinker at the console",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a leather corset vest over a shirt with rolled sleeves, brass goggles pushed up into her hair, sitting on a stool and working the levers of a brass control console, seen from behind",
-   "opened": "the same woman sitting on the stool by the console, bound hand and foot with rope, a cloth gag in her mouth, her goggles askew",
-   "skills": [
-    "Negotiation",
-    "Intimidation",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Crystal in the drill head",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a huge stalled drill head of brass and steel resting on a low wheeled trolley, a fist-sized glowing blue crystal lodged in its bit",
-   "opened": "the same stalled drill head on its trolley with an empty socket in its bit where the crystal was",
-   "skills": [
-    "Mining",
-    "Magic",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Spare-parts crates",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a stack of three wooden crates spilling brass gears, coiled springs and copper wire, a box of wrenches on top",
-   "opened": "the same three wooden crates pulled open and emptied, a few loose springs on the ground",
-   "skills": [
-    "Crafting",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Drafting desk",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a slanted drafting desk on iron legs covered with rolled plans and brass instruments, a small locked brass box set on its corner",
-   "opened": "the same drafting desk with the brass box sprung open and empty, the plans pushed aside",
-   "skills": [
-    "Lore",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Boiler tub",
-   "holds": [
-    "healing"
-   ],
-   "type": "Spring",
-   "form": "object",
-   "size": "large",
-   "look": "a riveted copper boiler on squat legs with a big round wooden tub of steaming clean water beside it, a brass tap on the boiler over the tub",
-   "opened": "the same copper boiler gone cold beside the wooden tub, the tub drained to a wet bottom",
-   "skills": [
-    "Crafting",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Hissing steam junction",
-   "holds": [
-    "injure"
-   ],
-   "type": "Exposure",
-   "form": "object",
-   "size": "large",
-   "look": "a tall junction of iron pipes standing on its own iron frame, a cracked valve wheel hissing scalding steam, scorch marks blackening the pipes",
-   "opened": "the same iron pipe junction with its valve wheel turned shut and a rag bound round the crack, quiet",
-   "skills": [
-    "Smithing",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Plate press",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "large",
-   "look": "a squat iron press with a heavy hammer head, a stack of freshly shaped steel shoulder plates and coils of leather straps and buckles beside it",
-   "opened": "the same iron press standing idle, the stack of steel plates gone, a few loose buckles on the ground",
-   "skills": [
-    "Smithing",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Smoking furnace",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Foul air",
-   "form": "object",
-   "size": "large",
-   "look": "a squat brick furnace with its iron door hanging open, thick black coal smoke pouring out of the door and its short chimney",
-   "opened": "the same brick furnace with its iron door clamped shut, cold, no smoke",
-   "skills": [
-    "Alchemy",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Round blast door",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a huge round iron blast door in a riveted standing frame, a great wheel lock at its centre and frozen brass gears round its rim",
-   "opened": "the same round blast door swung open on its hinges in its frame, the wheel lock spun loose",
-   "skills": [
-    "Lore",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Dormant guardian",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "large",
-   "look": "a man-sized iron automaton slumped on its knees, one red eye lens glowing dimly, a drill for one arm resting on the ground",
-   "opened": "the same iron automaton toppled on its side, its eye lens dark and cracked",
-   "skills": [
-    "Magic",
-    "Ranged",
-    "Melee"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Rail junction",
-   "look": "the walking ground is a gravel bed between rails; behind it rails splitting off into three dark tunnels, ore carts waiting on the sidings, a signal lamp on a post",
-   "curioTypes": [
-    "Lucky find",
-    "Storage",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Drill face",
-   "look": "the walking ground is crushed rock; behind it a huge drill still turning slowly against the rock face, its steam pipes running back along the wall",
-   "curioTypes": [
-    "Harvest",
-    "Save",
-    "Exposure"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Pump house",
-   "look": "the walking ground is iron grating; behind it great brass pumps thumping in a row, steam pipes climbing the walls, gauges on their sides",
-   "curioTypes": [
-    "Exposure",
-    "Spring",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Ore chute",
-   "look": "the walking ground is a plank landing; behind it a long wooden chute slanting down from above into a heap of ore, a cart on rails below it at one side",
-   "curioTypes": [
-    "Harvest",
-    "Stash",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Lift shaft bottom",
-   "look": "the walking ground is iron-plated floor; behind it a tall iron lift cage hanging in its shaft, chains and counterweights running up into darkness",
-   "curioTypes": [
-    "Barrier",
-    "Save",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Engineers' workshop",
-   "look": "the walking ground is oil-stained stone; behind it workbenches cluttered with gears and tools, half-built brass limbs hanging from hooks, a lamp on a chain",
-   "curioTypes": [
-    "Cabinet",
-    "Capture",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Steam hall",
-   "look": "the walking ground is a riveted iron floor; behind it a hall full of hissing boilers and pipes, gauges glowing on a brass control wall, steam hanging under the roof",
-   "curioTypes": [
-    "Capture",
-    "Exposure",
-    "Foul air",
-    "Spring"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Scorched gallery",
-   "look": "the walking ground is soot-blackened rock; behind it a gallery scorched black, melted brass dripped down the walls, a burst boiler lying at one side",
-   "curioTypes": [
-    "Foul air",
-    "Lurker",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Automaton scrapyard",
-   "look": "the walking ground is a cleared floor between the heaps; behind it heaps of broken automatons, loose limbs and gears piled against the cave walls",
-   "curioTypes": [
-    "Lurker",
-    "Lucky find",
-    "Harvest",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Surveyors' office",
-   "look": "the walking ground is plank flooring; behind it a small cut-rock room with map tables, shelves of rolled plans and brass instruments, a lamp on a hook",
-   "curioTypes": [
-    "Cabinet",
-    "Stash",
-    "Foul air"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Clockwork foundry",
-   "look": "the walking ground is the iron floor of the foundry; behind it towering gear-driven hammers and a great furnace with glowing mouths, molten brass running in channels along the back wall",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Great drill hall",
-   "look": "the walking ground is a broad cleared rock floor; behind it a colossal drill machine as big as a house standing idle at the left side, its boilers and gears rising up to the cavern roof",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ]
+  "locationType": "Caves / Undercity",
+  "enemy": "Constructs",
+  "location": "The deep mine",
+  "curios": [
+    {
+      "name": "Paymaster automaton",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a squat brass automaton the size of a barrel on stubby legs, a coin slot in its domed head, a locked brass door in its round belly with gold coins glinting behind the grille",
+      "opened": "the same squat brass automaton with its belly door swung open, the space inside empty",
+      "skills": [
+        "Crafting",
+        "Roguery",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Automaton's chest",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a broken brass automaton sitting slumped on the ground, its ribbed chest plate hinged shut, a small sealed coffer showing between the ribs",
+      "opened": "the same slumped brass automaton with its chest plate swung open, the cavity inside empty",
+      "skills": [
+        "Smithing",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Caught in the gears",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "large",
+      "look": "a muscular bare-chested man sitting against a stalled machine of big brass cogs, one arm caught to the elbow between two of the cogs, his head hung and face hidden",
+      "opened": "the same stalled brass machine with an iron bar wedged between its pried-apart cogs, nobody there",
+      "skills": [
+        "Crafting",
+        "Smithing",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Tinker at the console",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a leather corset vest over a shirt with rolled sleeves, brass goggles pushed up into her hair, sitting on a stool and working the levers of a brass control console, seen from behind",
+      "opened": "the same woman sitting on the stool by the console, bound hand and foot with rope, a cloth gag in her mouth, her goggles askew",
+      "skills": [
+        "Negotiation",
+        "Intimidation",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Crystal in the drill head",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a huge stalled drill head of brass and steel resting on a low wheeled trolley, a fist-sized glowing blue crystal lodged in its bit",
+      "opened": "the same stalled drill head on its trolley with an empty socket in its bit where the crystal was",
+      "skills": [
+        "Mining",
+        "Magic",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Spare-parts crates",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a stack of three wooden crates spilling brass gears, coiled springs and copper wire, a box of wrenches on top",
+      "opened": "the same three wooden crates pulled open and emptied, a few loose springs on the ground",
+      "skills": [
+        "Crafting",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Drafting desk",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a slanted drafting desk on iron legs covered with rolled plans and brass instruments, a small locked brass box set on its corner",
+      "opened": "the same drafting desk with the brass box sprung open and empty, the plans pushed aside",
+      "skills": [
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Boiler tub",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "large",
+      "look": "a riveted copper boiler on squat legs with a big round wooden tub of steaming clean water beside it, a brass tap on the boiler over the tub",
+      "opened": "the same copper boiler gone cold beside the wooden tub, the tub drained to a wet bottom",
+      "skills": [
+        "Crafting",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Hissing steam junction",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "large",
+      "look": "a tall junction of iron pipes standing on its own iron frame, a cracked valve wheel hissing scalding steam, scorch marks blackening the pipes",
+      "opened": "the same iron pipe junction with its valve wheel turned shut and a rag bound round the crack, quiet",
+      "skills": [
+        "Smithing",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Plate press",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "large",
+      "look": "a squat iron press with a heavy hammer head, a stack of freshly shaped steel shoulder plates and coils of leather straps and buckles beside it",
+      "opened": "the same iron press standing idle, the stack of steel plates gone, a few loose buckles on the ground",
+      "skills": [
+        "Smithing",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Smoking furnace",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "large",
+      "look": "a squat brick furnace with its iron door hanging open, thick black coal smoke pouring out of the door and its short chimney",
+      "opened": "the same brick furnace with its iron door clamped shut, cold, no smoke",
+      "skills": [
+        "Alchemy",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Round blast door",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a huge round iron blast door in a riveted standing frame, a great wheel lock at its centre and frozen brass gears round its rim",
+      "opened": "the same round blast door swung open on its hinges in its frame, the wheel lock spun loose",
+      "skills": [
+        "Lore",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Dormant guardian",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a man-sized iron automaton slumped on its knees, one red eye lens glowing dimly, a drill for one arm resting on the ground",
+      "opened": "the same iron automaton toppled on its side, its eye lens dark and cracked",
+      "skills": [
+        "Magic",
+        "Ranged",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Rail junction",
+      "look": "the walking ground is a gravel bed between rails; behind it rails splitting off into three dark tunnels, ore carts waiting on the sidings, a signal lamp on a post",
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Drill face",
+      "look": "the walking ground is crushed rock; behind it a huge drill still turning slowly against the rock face, its steam pipes running back along the wall",
+      "curioTypes": [
+        "Harvest",
+        "Save",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Pump house",
+      "look": "the walking ground is iron grating; behind it great brass pumps thumping in a row, steam pipes climbing the walls, gauges on their sides",
+      "curioTypes": [
+        "Exposure",
+        "Spring",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Ore chute",
+      "look": "the walking ground is a plank landing; behind it a long wooden chute slanting down from above into a heap of ore, a cart on rails below it at one side",
+      "curioTypes": [
+        "Harvest",
+        "Stash",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Lift shaft bottom",
+      "look": "the walking ground is iron-plated floor; behind it a tall iron lift cage hanging in its shaft, chains and counterweights running up into darkness",
+      "curioTypes": [
+        "Barrier",
+        "Save",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Engineers' workshop",
+      "look": "the walking ground is oil-stained stone; behind it workbenches cluttered with gears and tools, half-built brass limbs hanging from hooks, a lamp on a chain",
+      "curioTypes": [
+        "Cabinet",
+        "Capture",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Steam hall",
+      "look": "the walking ground is a riveted iron floor; behind it a hall full of hissing boilers and pipes, gauges glowing on a brass control wall, steam hanging under the roof",
+      "curioTypes": [
+        "Capture",
+        "Exposure",
+        "Foul air",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Scorched gallery",
+      "look": "the walking ground is soot-blackened rock; behind it a gallery scorched black, melted brass dripped down the walls, a burst boiler lying at one side",
+      "curioTypes": [
+        "Foul air",
+        "Lurker",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Automaton scrapyard",
+      "look": "the walking ground is a cleared floor between the heaps; behind it heaps of broken automatons, loose limbs and gears piled against the cave walls",
+      "curioTypes": [
+        "Lurker",
+        "Lucky find",
+        "Harvest",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Surveyors' office",
+      "look": "the walking ground is plank flooring; behind it a small cut-rock room with map tables, shelves of rolled plans and brass instruments, a lamp on a hook",
+      "curioTypes": [
+        "Cabinet",
+        "Stash",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Clockwork foundry",
+      "look": "the walking ground is the iron floor of the foundry; behind it towering gear-driven hammers and a great furnace with glowing mouths, molten brass running in channels along the back wall",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Great drill hall",
+      "look": "the walking ground is a broad cleared rock floor; behind it a colossal drill machine as big as a house standing idle at the left side, its boilers and gears rising up to the cavern roof",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
 }

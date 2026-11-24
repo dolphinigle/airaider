@@ -1,387 +1,399 @@
 {
- "locationType": "Ruins",
- "enemy": "Skeletons",
- "location": "The necropolis",
- "curios": [
-  {
-   "name": "Obol bowl at a tomb door",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "small",
-   "look": "a knee-high stone offering table with a green bronze bowl heaped with old coins, a cracked skull and a burned-out candle stub beside the bowl",
-   "opened": "the same stone offering table with the bronze bowl empty, the skull and candle stub still beside it",
-   "skills": [
-    "Lore",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Soldered lead coffin",
-   "holds": [
-    "gold",
-    "item"
-   ],
-   "type": "Hidden treasure",
-   "form": "object",
-   "size": "large",
-   "look": "a heavy dull grey lead coffin soldered shut along its seams, resting on two squat stone trestles, green lichen on its lid",
-   "opened": "the same lead coffin on its trestles with its lid peeled back like a tin, empty inside but for dust",
-   "skills": [
-    "Smithing",
-    "Mining",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Reliquary under a glass case",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Treasure room",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high carved stone cenotaph topped by a cloudy glass case, a small sealed bronze box resting on a mouldering cushion inside",
-   "opened": "the same stone cenotaph with its glass case cracked open, the cushion inside empty",
-   "skills": [
-    "Roguery",
-    "Lore",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Knocking in a pine coffin",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "medium",
-   "look": "a plain pine coffin lying on a patch of fresh earth, its lid nailed down and pushed up a crack at one end, a woman's hand gripping its edge from inside",
-   "opened": "the same pine coffin with its lid pried off and lying beside it, empty inside, bent nails on the earth",
-   "skills": [
-    "Athletics",
-    "Crafting",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Last grave-guard",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad-shouldered bearded man in a rusted breastplate over a bare chest, sitting on a broken grave marker with his helmet on the ground beside him, head bowed, face in shadow",
-   "opened": "the same broken grave marker with the rusted helmet left on the ground beside it, nobody there",
-   "skills": [
-    "Leadership",
-    "Negotiation",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Necromancer's acolyte reading",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a woman in a dark hooded robe sitting on a low stone tomb step, a heavy book open on her knees, her back half turned and her face hidden in the hood",
-   "opened": "the same woman sitting on the tomb step with her hood back and her wrists roped together in front of her, the heavy book shut on the ground beside her",
-   "skills": [
-    "Roguery",
-    "Intimidation",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Black marble mourner",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a kneeling veiled mourner statue carved in black marble, pale green glowing lichen grown thick in the folds of its veil",
-   "opened": "the same black marble mourner with the glowing lichen scraped out of its folds, one stone hand chipped off",
-   "skills": [
-    "Nature",
-    "Mining",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Shroud-weaver's loom",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a big wooden floor loom with a half-woven grey linen shroud on it, baskets of rolled linen and spindles of thread stacked beside it",
-   "opened": "the same wooden loom with its shroud cut off the frame, the baskets beside it empty",
-   "skills": [
-    "Tailoring",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Mourners' washing basin",
-   "holds": [
-    "healing"
-   ],
-   "type": "Spring",
-   "form": "object",
-   "size": "medium",
-   "look": "a carved stone basin on a stand with lion feet, full of clear water, a folded linen towel and a tin cup on its rim",
-   "opened": "the same stone basin drained to the bottom, the linen towel wet and crumpled on its rim",
-   "skills": [
-    "Doctor",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Cracked obelisk on a chock",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "large",
-   "look": "a tall stone obelisk cracked across its middle, leaning hard on its broken base, held up only by a wedge of rubble",
-   "opened": "the same obelisk let down to lie on the ground in two pieces beside its base",
-   "skills": [
-    "Athletics",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Grave-goods armour stand",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "a stone armour stand dressed in a well-kept old bronze cuirass, greaves and a crested helm, a round bronze shield propped against its foot",
-   "opened": "the same stone armour stand stripped bare, only a tuft of the helm's horsehair crest left on the ground",
-   "skills": [
-    "Smithing",
-    "Lore",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Embalming fume pot",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Foul air",
-   "form": "object",
-   "size": "medium",
-   "look": "a huge clay pot of dark embalming oil bubbling over a bed of coals, cold grey vapour spilling over its lip, linen strips draped on its rim",
-   "opened": "the same clay pot tipped over and empty, its coals kicked out and dead, no vapour",
-   "skills": [
-    "Alchemy",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Bone-and-shield barricade",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a wall of rusted round shields lashed onto a frame of thigh bones, skulls wedged in the gaps, green grave-light glowing in their eye sockets",
-   "opened": "the same bone-and-shield wall torn open in the middle, the skulls dark, shields lying in a heap",
-   "skills": [
-    "Athletics",
-    "Smithing",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Rusted knight on a bench",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a skeleton in rusted mail sitting slumped on a stone bench, chin on its chest, bony hands on its knees, a faint green light in one eye socket",
-   "opened": "the same skeleton in rusted mail lying in pieces on and beside the stone bench, its skull on the ground, no light",
-   "skills": [
-    "Melee",
-    "Spirit",
-    "Ranged"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Tomb street",
-   "look": "the walking ground is a cracked paved street; behind it a row of stone tombs with their doors standing open on darkness, broken grave markers leaning before them",
-   "curioTypes": [
-    "Stash",
-    "Lurker",
-    "Barrier",
-    "Save"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Mausoleum row",
-   "look": "the walking ground is a weedy gravel walk; behind it domed mausoleums with bronze doors green with age, rusted shields heaped on their steps",
-   "curioTypes": [
-    "Hidden treasure",
-    "Arms cache",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Ossuary arcade",
-   "look": "the walking ground is the flagstone floor of an arcade; behind it open arches packed with stacked skulls and long bones, green grave-light glowing deep in the stacks",
-   "curioTypes": [
-    "Treasure room",
-    "Foul air",
-    "Lurker",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Mourners' plaza",
-   "look": "the walking ground is a cracked flagstone plaza; behind it a dry fountain with a weeping stone figure, stone benches round it, tomb roofs beyond",
-   "curioTypes": [
-    "Spring",
-    "Hire",
-    "Harvest",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Embalmers' house",
-   "look": "the walking ground is the tiled floor of a roofless workshop; behind it long stone slabs, shelves of clay jars and a cold hearth under a hook and chain",
-   "curioTypes": [
-    "Foul air",
-    "Storage",
-    "Capture",
-    "Spring"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Catacomb stair",
-   "look": "the walking ground is the broad stone landing at the head of a catacomb stair; behind it the stair going down into the dark between walls of burial niches, a broken iron gate leaning open",
-   "curioTypes": [
-    "Barrier",
-    "Lurker",
-    "Treasure room",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Yew grove of graves",
-   "look": "the walking ground is a mossy path; behind it dark yew trees between crooked headstones, a low stone wall and a roofed lych-gate at one side",
-   "curioTypes": [
-    "Save",
-    "Harvest",
-    "Spring",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bone-pile lane",
-   "look": "the walking ground is a narrow lane of packed earth; behind it heaps of bones against crumbling tomb walls, a rusted helmet on top of one heap",
-   "curioTypes": [
-    "Arms cache",
-    "Rockfall",
-    "Stash",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Collapsed chapel",
-   "look": "the walking ground is the flagstone aisle of a roofless chapel; behind it fallen roof beams, a toppled altar and broken grave slabs set into the walls",
-   "curioTypes": [
-    "Hidden treasure",
-    "Capture",
-    "Harvest",
-    "Save"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Paupers' field",
-   "look": "the walking ground is a trampled path across a burial field; behind it rows of half-sunk wooden grave markers, a gravedigger's shed at one side",
-   "curioTypes": [
-    "Storage",
-    "Hire",
-    "Foul air",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Necromancer's barrow",
-   "look": "the walking ground is beaten earth before a barrow; behind it a long grassy mound with a stone doorway at one side, green grave-light inside, bone piles heaped at the door and standing stones round the mound",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Great mausoleum",
-   "look": "the walking ground is the polished stone floor of a vast mausoleum hall; behind it tall pillars and stone tombs on plinths at both sides, a dome with a broken round window, green grave-light in bronze bowls",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Ruins",
+  "enemy": "Skeletons",
+  "location": "The necropolis",
+  "curios": [
+    {
+      "name": "Obol bowl at a tomb door",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a knee-high stone offering table with a green bronze bowl heaped with old coins, a cracked skull and a burned-out candle stub beside the bowl",
+      "opened": "the same stone offering table with the bronze bowl empty, the skull and candle stub still beside it",
+      "skills": [
+        "Lore",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Soldered lead coffin",
+      "holds": [
+        "gold",
+        "item"
+      ],
+      "type": "Hidden treasure",
+      "form": "object",
+      "size": "large",
+      "look": "a heavy dull grey lead coffin soldered shut along its seams, resting on two squat stone trestles, green lichen on its lid",
+      "opened": "the same lead coffin on its trestles with its lid peeled back like a tin, empty inside but for dust",
+      "skills": [
+        "Smithing",
+        "Mining",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Reliquary under a glass case",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Treasure room",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high carved stone cenotaph topped by a cloudy glass case, a small sealed bronze box resting on a mouldering cushion inside",
+      "opened": "the same stone cenotaph with its glass case cracked open, the cushion inside empty",
+      "skills": [
+        "Roguery",
+        "Lore",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Knocking in a pine coffin",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a plain pine coffin lying on a patch of fresh earth, its lid nailed down and pushed up a crack at one end, a woman's hand gripping its edge from inside",
+      "opened": "the same pine coffin with its lid pried off and lying beside it, empty inside, bent nails on the earth",
+      "skills": [
+        "Athletics",
+        "Crafting",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Last grave-guard",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad-shouldered bearded man in a rusted breastplate over a bare chest, sitting on a broken grave marker with his helmet on the ground beside him, head bowed, face in shadow",
+      "opened": "the same broken grave marker with the rusted helmet left on the ground beside it, nobody there",
+      "skills": [
+        "Leadership",
+        "Negotiation",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Necromancer's acolyte reading",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a woman in a dark hooded robe sitting on a low stone tomb step, a heavy book open on her knees, her back half turned and her face hidden in the hood",
+      "opened": "the same woman sitting on the tomb step with her hood back and her wrists roped together in front of her, the heavy book shut on the ground beside her",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Black marble mourner",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a kneeling veiled mourner statue carved in black marble, pale green glowing lichen grown thick in the folds of its veil",
+      "opened": "the same black marble mourner with the glowing lichen scraped out of its folds, one stone hand chipped off",
+      "skills": [
+        "Nature",
+        "Mining",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Shroud-weaver's loom",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a big wooden floor loom with a half-woven grey linen shroud on it, baskets of rolled linen and spindles of thread stacked beside it",
+      "opened": "the same wooden loom with its shroud cut off the frame, the baskets beside it empty",
+      "skills": [
+        "Tailoring",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Mourners' washing basin",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a carved stone basin on a stand with lion feet, full of clear water, a folded linen towel and a tin cup on its rim",
+      "opened": "the same stone basin drained to the bottom, the linen towel wet and crumpled on its rim",
+      "skills": [
+        "Doctor",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Cracked obelisk on a chock",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a tall stone obelisk cracked across its middle, leaning hard on its broken base, held up only by a wedge of rubble",
+      "opened": "the same obelisk let down to lie on the ground in two pieces beside its base",
+      "skills": [
+        "Athletics",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Grave-goods armour stand",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a stone armour stand dressed in a well-kept old bronze cuirass, greaves and a crested helm, a round bronze shield propped against its foot",
+      "opened": "the same stone armour stand stripped bare, only a tuft of the helm's horsehair crest left on the ground",
+      "skills": [
+        "Smithing",
+        "Lore",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Embalming fume pot",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge clay pot of dark embalming oil bubbling over a bed of coals, cold grey vapour spilling over its lip, linen strips draped on its rim",
+      "opened": "the same clay pot tipped over and empty, its coals kicked out and dead, no vapour",
+      "skills": [
+        "Alchemy",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Bone-and-shield barricade",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a wall of rusted round shields lashed onto a frame of thigh bones, skulls wedged in the gaps, green grave-light glowing in their eye sockets",
+      "opened": "the same bone-and-shield wall torn open in the middle, the skulls dark, shields lying in a heap",
+      "skills": [
+        "Athletics",
+        "Smithing",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Rusted knight on a bench",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a skeleton in rusted mail sitting slumped on a stone bench, chin on its chest, bony hands on its knees, a faint green light in one eye socket",
+      "opened": "the same skeleton in rusted mail lying in pieces on and beside the stone bench, its skull on the ground, no light",
+      "skills": [
+        "Melee",
+        "Spirit",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Tomb street",
+      "look": "the walking ground is a cracked paved street; behind it a row of stone tombs with their doors standing open on darkness, broken grave markers leaning before them",
+      "curioTypes": [
+        "Stash",
+        "Lurker",
+        "Barrier",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Mausoleum row",
+      "look": "the walking ground is a weedy gravel walk; behind it domed mausoleums with bronze doors green with age, rusted shields heaped on their steps",
+      "curioTypes": [
+        "Hidden treasure",
+        "Arms cache",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Ossuary arcade",
+      "look": "the walking ground is the flagstone floor of an arcade; behind it open arches packed with stacked skulls and long bones, green grave-light glowing deep in the stacks",
+      "curioTypes": [
+        "Treasure room",
+        "Foul air",
+        "Lurker",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Mourners' plaza",
+      "look": "the walking ground is a cracked flagstone plaza; behind it a dry fountain with a weeping stone figure, stone benches round it, tomb roofs beyond",
+      "curioTypes": [
+        "Spring",
+        "Hire",
+        "Harvest",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Embalmers' house",
+      "look": "the walking ground is the tiled floor of a roofless workshop; behind it long stone slabs, shelves of clay jars and a cold hearth under a hook and chain",
+      "curioTypes": [
+        "Foul air",
+        "Storage",
+        "Capture",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Catacomb stair",
+      "look": "the walking ground is the broad stone landing at the head of a catacomb stair; behind it the stair going down into the dark between walls of burial niches, a broken iron gate leaning open",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Treasure room",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Yew grove of graves",
+      "look": "the walking ground is a mossy path; behind it dark yew trees between crooked headstones, a low stone wall and a roofed lych-gate at one side",
+      "curioTypes": [
+        "Save",
+        "Harvest",
+        "Spring",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bone-pile lane",
+      "look": "the walking ground is a narrow lane of packed earth; behind it heaps of bones against crumbling tomb walls, a rusted helmet on top of one heap",
+      "curioTypes": [
+        "Arms cache",
+        "Rockfall",
+        "Stash",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Collapsed chapel",
+      "look": "the walking ground is the flagstone aisle of a roofless chapel; behind it fallen roof beams, a toppled altar and broken grave slabs set into the walls",
+      "curioTypes": [
+        "Hidden treasure",
+        "Capture",
+        "Harvest",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Paupers' field",
+      "look": "the walking ground is a trampled path across a burial field; behind it rows of half-sunk wooden grave markers, a gravedigger's shed at one side",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Foul air",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Necromancer's barrow",
+      "look": "the walking ground is beaten earth before a barrow; behind it a long grassy mound with a stone doorway at one side, green grave-light inside, bone piles heaped at the door and standing stones round the mound",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Great mausoleum",
+      "look": "the walking ground is the polished stone floor of a vast mausoleum hall; behind it tall pillars and stone tombs on plinths at both sides, a dome with a broken round window, green grave-light in bronze bowls",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {}
 }

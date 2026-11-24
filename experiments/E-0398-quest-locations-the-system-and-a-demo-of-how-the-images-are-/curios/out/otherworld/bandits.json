@@ -1,0 +1,391 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Bandits",
+  "location": "The stolen market",
+  "curios": [
+    {
+      "name": "Money-changer's till",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a small wooden counter-chest of many little drawers, one pulled open full of coins and a few acorns mixed in",
+      "opened": "the same counter-chest with every drawer pulled out and empty",
+      "skills": [
+        "Roguery",
+        "Negotiation",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Box on the auction block",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Treasure room",
+      "form": "object",
+      "size": "medium",
+      "look": "a small stone auction block with a velvet cushion on top, a sealed box on the cushion and a little brass bell",
+      "opened": "the same stone auction block with only the bell and the cushion left",
+      "skills": [
+        "Negotiation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Fortune-teller between buyers",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a sexy woman in a scarf-wrapped top and many bangles sitting at a little round table with a spread of cards, back half turned",
+      "opened": "the same little table with the cards left in a heap, nobody there",
+      "skills": [
+        "Negotiation",
+        "Magic",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Man for sale in a birdcage",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a tall gilded birdcage standing on the ground, a broad bare-chested man sitting cramped inside with his head down, a price ribbon tied on the bars",
+      "opened": "the same tall birdcage with its door bent open, nobody inside",
+      "skills": [
+        "Roguery",
+        "Negotiation",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Fence asleep on stolen sacks",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in an open-necked blouse and a red sash asleep on a pile of stolen sacks, head back, eyes closed, mouth open",
+      "opened": "the same curvy woman sitting on the sacks with her wrists roped together in front and her ankles tied",
+      "skills": [
+        "Roguery",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Jar of bottled starlight",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a big glass jar on a wooden stand, filled with swirling bright starlight, its cork wired shut",
+      "opened": "the same glass jar with its cork out, empty and clear",
+      "skills": [
+        "Magic",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Stall of stolen spices",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden market stall with sacks of bright yellow, red and brown spices, bundles of herbs hanging from its awning",
+      "opened": "the same stall with its sacks empty and folded",
+      "skills": [
+        "Cooking",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Peddler's frame pack",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall wooden frame pack standing on its legs, hung with pots, charms, ribbons and a small locked tin box",
+      "opened": "the same frame pack with the tin box gone",
+      "skills": [
+        "Roguery",
+        "Lore",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Tea-seller's brazier",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a little brass brazier with a copper kettle steaming on it, cushions and small glass cups round it",
+      "opened": "the same brazier gone cold, the cups empty",
+      "skills": [
+        "Cooking",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Teetering stack of stolen pots",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a tall stack of copper pots, crates and brass lamps leaning badly over to one side",
+      "opened": "the same pots and crates toppled and lying low on the ground",
+      "skills": [
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Blade stall under a tarp",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden stall under a patched tarp, swords and bows hung on hooks and a whetstone on its counter",
+      "opened": "the same stall with its hooks mostly bare",
+      "skills": [
+        "Smithing",
+        "Negotiation",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Shelf of bottled bad luck",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a narrow freestanding wooden shelf of corked bottles full of swirling grey smoke, one bottle cracked and leaking",
+      "opened": "the same shelf with its bottles emptied, the corks out",
+      "skills": [
+        "Magic",
+        "Alchemy",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Belled market gate",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden market gate hung with little bells, chained shut with a heavy padlock",
+      "opened": "the same gate standing open with its chain hanging loose",
+      "skills": [
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Fingers in a wicker basket",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a big lidded wicker basket, long thin grey fingers curled out under its lid",
+      "opened": "the same wicker basket with its lid off, empty",
+      "skills": [
+        "Survival",
+        "Animal Handling",
+        "Magic"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "The moving road",
+      "look": "the walking ground is a cobbled road; behind it the road winding off through a twilight forest, stalls on carts drawn up along it",
+      "curioTypes": [
+        "Stash",
+        "Rockfall",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Stall row",
+      "look": "the walking ground is trodden earth between stalls; behind it a long row of striped stalls with lanterns, goods piled on their counters",
+      "curioTypes": [
+        "Storage",
+        "Stash",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Lantern lane",
+      "look": "the walking ground is a narrow path; behind it lanterns hung from strings between crooked poles, small dark stalls under them",
+      "curioTypes": [
+        "Lurker",
+        "Curse",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Auction ring",
+      "look": "the walking ground is a ring of sawdust; behind it benches round an auction block, cages and crates of lots stacked behind",
+      "curioTypes": [
+        "Treasure room",
+        "Rescue",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Cookfire square",
+      "look": "the walking ground is trodden earth; behind it a big cookfire with a whole beast turning on a spit, tables and benches round it",
+      "curioTypes": [
+        "Rest spot",
+        "Storage",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Wanted-poster wall",
+      "look": "the walking ground is a cobbled lane; behind it a crooked wall covered in wanted posters, a lean-to at one side",
+      "curioTypes": [
+        "Stash",
+        "Rockfall",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fey food stalls",
+      "look": "the walking ground is a boardwalk; behind it stalls of glowing fruit and strange sweets, a fey cook at one",
+      "curioTypes": [
+        "Rest spot",
+        "Curse",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Carpet sellers",
+      "look": "the walking ground is woven rugs laid on earth; behind it stacked carpets, hanging rugs and lamps",
+      "curioTypes": [
+        "Cabinet",
+        "Treasure room",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Animal pens",
+      "look": "the walking ground is straw-strewn earth; behind it pens of strange fey creatures, a goat with three horns",
+      "curioTypes": [
+        "Rescue",
+        "Barrier",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fortune tents",
+      "look": "the walking ground is trodden grass; behind it small tents with beaded curtains, charms hanging at the door",
+      "curioTypes": [
+        "Hire",
+        "Harvest",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Smugglers' den",
+      "look": "the walking ground is a floor of packed earth before the den; behind it a cave behind tarps, loot piles and lanterns, open ground at the back centre",
+      "curioTypes": [
+        "Arms cache",
+        "Treasure room"
+      ],
+      "hosts": [
+        "curio",
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hideout under the bridge",
+      "look": "the walking ground is a stony bank; behind it a stone arch bridge with a hideout built under it, loot piles and a cookfire, open bank at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
+}

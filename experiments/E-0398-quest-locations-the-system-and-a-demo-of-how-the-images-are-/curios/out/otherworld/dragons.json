@@ -1,0 +1,394 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Dragons",
+  "location": "The sky isles",
+  "curios": [
+    {
+      "name": "Kobold tax barrel",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a squat iron-hooped barrel with a slotted lid and a tiny padlock, gold coins spilling from a split in its side",
+      "opened": "the same barrel with its lid off, empty",
+      "skills": [
+        "Roguery",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Box on a crashed kite",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a big kobold box kite of red cloth and bamboo crashed on the ground, a small sealed box tied to its frame",
+      "opened": "the same crashed kite with its cord cut and the box gone",
+      "skills": [
+        "Crafting",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Glider pilot in the wreck",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "large",
+      "look": "a broad bare-chested man sitting tangled in the broken wooden struts and torn canvas of a crashed wing glider, one arm in a sling, head bowed",
+      "opened": "the same crashed glider with its struts cut away, nobody in it",
+      "skills": [
+        "Doctor",
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Wyvern rider without a wyvern",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a leather flying jacket open over a halter top sitting on a riding saddle laid on the ground, back half turned, goggles in her hand",
+      "opened": "the same riding saddle on the ground with the goggles left on it, nobody there",
+      "skills": [
+        "Animal Handling",
+        "Negotiation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Hoard-polisher asleep on coins",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a gauzy wrap asleep curled on a small heap of gold coins, a polishing cloth in her hand, eyes closed",
+      "opened": "the same curvy woman sitting on the coin heap with her wrists roped together in front and her ankles tied",
+      "skills": [
+        "Roguery",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Tethered sky-stone",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a knee-high pale blue stone hovering a hand above the ground, tied down by a rope to an iron peg",
+      "opened": "the same iron peg with its rope cut, the stone gone",
+      "skills": [
+        "Mining",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Cloud-wool bales",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a stack of soft white wool bales as light as cloud, tied with blue cord",
+      "opened": "the same spot with one torn bale left",
+      "skills": [
+        "Tailoring",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Isle-compass on a stand",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a brass stand with a jewelled ring compass on top whose needle points at the floating isles, a small locked drawer in its base",
+      "opened": "the same brass stand with the compass gone and its drawer hanging open",
+      "skills": [
+        "Lore",
+        "Crafting",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Rain-catcher barrel",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "large",
+      "look": "a big funnel of stretched hide on poles over a wooden barrel brimming with clear rainwater",
+      "opened": "the same funnel and barrel with the barrel drunk empty",
+      "skills": [
+        "Survival",
+        "Crafting",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Storm rod on a stone",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "large",
+      "look": "a tall iron rod set in a scorched boulder, crackling with blue lightning at its tip",
+      "opened": "the same iron rod on its boulder, bent and cold",
+      "skills": [
+        "Magic",
+        "Survival",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Scale shields and fire cloaks",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a stack of round shields faced with red dragon scale and a rack of thick fireproof cloaks",
+      "opened": "the same rack with only one cloak hanging, the shields gone",
+      "skills": [
+        "Smithing",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Basket of rotten wyvern eggs",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "a big woven basket of speckled wyvern eggs, several cracked open and oozing green, a stinking yellow haze over them",
+      "opened": "the same woven basket emptied, a few broken shells in its bottom",
+      "skills": [
+        "Cooking",
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Cut bridge posts",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "two stout wooden posts at the edge with frayed cut bridge ropes hanging from them, a coil of new rope beside",
+      "opened": "the same two posts with fresh ropes tied on and stretched tight",
+      "skills": [
+        "Crafting",
+        "Athletics",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Wyrmling on a coal heap",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a small red dragon curled asleep on a heap of glowing coal, smoke curling from its nose",
+      "opened": "the same coal heap gone cold, nothing on it",
+      "skills": [
+        "Animal Handling",
+        "Melee",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Isle edge",
+      "look": "the walking ground is a grassy brink, filling the bottom quarter from edge to edge; behind it the island ends in a sheer drop to clouds, other floating isles far off",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Kobold huts",
+      "look": "the walking ground is trodden earth; behind it crooked kobold huts of stone and hide, washing lines and a scorched well",
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Scorched rock field",
+      "look": "the walking ground is black scorched rock; behind it boulders melted and charred, huge claw marks gouged into them",
+      "curioTypes": [
+        "Exposure",
+        "Lurker",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Chain bridge",
+      "look": "the walking ground is the broad plank deck of a chain bridge between isles, filling the bottom quarter from edge to edge; behind it clouds far below and the next island ahead",
+      "curioTypes": [
+        "Barrier",
+        "Exposure",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Cloud meadow",
+      "look": "the walking ground is soft grass; behind it a meadow of white flowers with cloud sheep grazing, the sky all round",
+      "curioTypes": [
+        "Storage",
+        "Spring",
+        "Hire",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Gold-glint scree",
+      "look": "the walking ground is a path through rubble; behind it a slope of scree with glints of gold, a broken cart at the side",
+      "curioTypes": [
+        "Stash",
+        "Harvest",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Claw-marked cliff",
+      "look": "the walking ground is a rock shelf at the cliff foot; behind it a cliff gouged by huge claws, a cave high up",
+      "curioTypes": [
+        "Lucky find",
+        "Lurker",
+        "Arms cache",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Floating steps",
+      "look": "the walking ground is a row of flat floating rocks edge to edge, filling the bottom quarter; behind them a ladder of stones climbing up between the isles",
+      "curioTypes": [
+        "Harvest",
+        "Exposure",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Kobold workshop",
+      "look": "the walking ground is packed earth; behind it a kobold workshop under a hide roof, kites, gliders and tools hanging",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Storm spire",
+      "look": "the walking ground is a ledge of rock round the spire; behind it a needle of rock with lightning crackling at its tip",
+      "curioTypes": [
+        "Spring",
+        "Capture",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Dragon's roost",
+      "look": "the walking ground is scorched rock before the roost; behind it a vast nest of rock and broken trees on a heap of gold, claw marks all round, open rock at the back centre",
+      "curioTypes": [
+        "Capture",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sky temple",
+      "look": "the walking ground is old paving; behind it a ruined temple on the highest isle, pillars and a dragon statue, open paving at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
+}

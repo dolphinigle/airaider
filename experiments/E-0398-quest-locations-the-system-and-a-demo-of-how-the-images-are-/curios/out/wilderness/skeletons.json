@@ -1,32 +1,361 @@
 {
- "locationType": "Wilderness", "enemy": "Skeletons", "location": "The barrow woods",
- "curios": [
-  {"name": "Grave-goods urn", "holds": ["gold", "item"], "type": "Hidden treasure", "form": "object", "size": "medium", "look": "a tall cracked clay burial urn half sunk in root-tangled earth, green with moss, a gold neck ring and old coins glinting at its broken lip", "opened": "the same clay urn pulled out of the earth and lying on its side, broken open and empty, shards round it", "skills": ["Mining", "Lore", "Artistry"]},
-  {"name": "Burial boat", "holds": ["lootbox"], "type": "Treasure room", "form": "object", "size": "large", "look": "a small rotted wooden boat lying on leaf litter, its ribs showing, a rusted round shield laid over a small sealed chest in its middle", "opened": "the same rotted boat with the rusted shield shoved aside and its middle empty", "skills": ["Lore", "Spirit"]},
-  {"name": "Pinned grave robber", "holds": ["recruit"], "type": "Save", "form": "person", "size": "large", "look": "a curvy woman in a dirt-smeared shirt open at the neck, lying propped on her elbows with one leg pinned under a toppled stone grave slab, her face hidden by loose hair, a lantern beside her", "opened": "the same toppled grave slab heaved aside, a dropped shovel and a lantern beside it, nobody there", "skills": ["Athletics", "Doctor", "Mining"]},
-  {"name": "Bone sorter", "holds": ["captive"], "type": "Capture", "form": "person", "size": "medium", "look": "a broad, hairy-chested muscular man in a sleeveless hooded smock kneeling over a wicker basket of bones, sorting skulls into it, his face in the shadow of his hood", "opened": "the same man kneeling by the bone basket, wrists roped behind him and ankles bound, a cloth gag in his mouth, his hood thrown back", "skills": ["Intimidation", "Roguery"]},
-  {"name": "Glowing bone cairn", "holds": ["material"], "type": "Harvest", "form": "object", "size": "medium", "look": "a waist-high cairn of old grey bones and skulls, a sickly green light glowing in the gaps between them", "opened": "the same bone cairn pulled half apart and dark, the glow gone from its gaps", "skills": ["Magic", "Alchemy"]},
-  {"name": "Yew log stack", "holds": ["goods"], "type": "Forage", "form": "object", "size": "large", "look": "a stack of cut yew logs, their ends showing deep red-orange wood, a woodsman's axe bitten into the top log", "opened": "the same spot with only two yew logs left and a heap of bark chips, the axe gone", "skills": ["Crafting", "Nature"]},
-  {"name": "Rag well", "holds": ["healing"], "type": "Spring", "form": "object", "size": "medium", "look": "a round mossy stone wellhead, a wooden bucket of clear water on its rim, strips of coloured rag tied to a stick beside it", "opened": "the same mossy wellhead with the bucket standing empty on its rim", "skills": ["Spirit", "Nature"]},
-  {"name": "Leaning standing stone", "holds": ["injure"], "type": "Rockfall", "form": "object", "size": "large", "look": "a tall cracked grey standing stone leaning hard over on a crumbling base, loose rocks heaped at its foot", "opened": "the same standing stone fallen flat on its side, the loose rocks settled round it", "skills": ["Mining", "Crafting"]},
-  {"name": "Spilled grave chest", "holds": ["strengthen"], "type": "Arms cache", "form": "object", "size": "medium", "look": "a toppled stone burial chest spilling green bronze swords, leaf-shaped spearheads and round bronze-studded shields onto the ground", "opened": "the same toppled stone chest with only a few broken blades left beside it", "skills": ["Smithing", "Melee"]},
-  {"name": "Grave-light lantern", "holds": ["weaken"], "type": "Curse", "form": "object", "size": "medium", "look": "a black iron lantern on a short iron pole, a sick green flame burning inside it, finger bones wired round the foot of the pole", "opened": "the same black iron lantern on its pole with its glass smashed and its flame out", "skills": ["Magic", "Spirit", "Lore"]},
-  {"name": "Sealed barrow door", "holds": ["gate"], "type": "Barrier", "form": "object", "size": "large", "look": "a squat doorway of three great grey stone slabs, its opening blocked by a round stone, carved spirals on its lintel", "opened": "the same stone doorway with the round stone rolled aside, a dark opening behind it", "skills": ["Mining", "Athletics", "Lore"]},
-  {"name": "Arm from the mound", "holds": ["wound"], "type": "Lurker", "form": "object", "size": "medium", "look": "a heap of dark earth and roots, a skeletal arm in rusted mail and a notched sword sticking out of it", "opened": "the same heap of earth with the skeletal arm lying broken and still across it, the sword snapped", "skills": ["Spirit", "Melee"]}
- ],
- "rooms": [
-  {"name": "Barrow path", "look": "the walking ground is a sunken path between mounds; behind it grassy burial mounds rising under oak roots, broken grave markers leaning", "curioTypes": ["Hidden treasure", "Lurker", "Rockfall", "Save"], "hosts": ["curio", "fight"]},
-  {"name": "Necromancer's barrow", "look": "the walking ground is the trampled forecourt of a great barrow; behind it the long mound's stone-framed entrance, an open dark passage, bone piles at its sides", "curioTypes": [], "hosts": ["fight", "boss"]},
-  {"name": "Stone ring", "look": "the walking ground is short turf inside a ring of stones; behind it tall grey standing stones under ancient oaks", "curioTypes": [], "hosts": ["fight", "boss"]},
-  {"name": "Diggers' camp", "look": "the walking ground is churned clay; behind it open dug graves with earth heaps, ladders and baskets, a canvas lean-to at one side", "curioTypes": ["Capture", "Forage", "Arms cache", "Save"], "hosts": ["curio", "fight"]},
-  {"name": "Root hollow", "look": "the walking ground is dry earth between giant roots; behind it an ancient oak's roots arching over an exposed old coffin, pale roots grown through skulls", "curioTypes": ["Hidden treasure", "Harvest", "Lurker", "Curse"], "hosts": ["curio", "fight"]},
-  {"name": "Holy well glade", "look": "the walking ground is soft moss; behind it a sunny glade of hazel bushes tied with rags, a ruined chapel wall at one side", "curioTypes": ["Spring", "Curse", "Forage"], "hosts": ["curio", "fight"]},
-  {"name": "Yew grove", "look": "the walking ground is a needle-carpeted path; behind it dark ancient yews with twisted red trunks, old grave markers among them", "curioTypes": ["Forage", "Harvest", "Spring", "Rockfall"], "hosts": ["curio", "fight"]},
-  {"name": "Ossuary pit", "look": "the walking ground is a stone-edged path; behind it a sunken pit heaped with bones, a rickety wooden crane leaning over it", "curioTypes": ["Harvest", "Capture", "Curse"], "hosts": ["curio", "fight"]},
-  {"name": "Ship mound", "look": "the walking ground is the gravel top of a long mound, filling the whole bottom quarter from edge to edge; behind it the rotted ribs of a ship's timbers stick out of the mound's far end, the woods below", "curioTypes": ["Treasure room", "Arms cache", "Lurker"], "hosts": ["curio", "fight"]},
-  {"name": "Old battlefield", "look": "the walking ground is tall dry grass; behind it rusted shields and spear shafts among white birches, a broken banner pole", "curioTypes": ["Arms cache", "Treasure room", "Rockfall", "Barrier"], "hosts": ["curio", "fight"]},
-  {"name": "Tomb row", "look": "the walking ground is a mossy flagstone path; behind it a row of stone tomb doors set into a hillside", "curioTypes": ["Barrier", "Hidden treasure", "Curse", "Save"], "hosts": ["curio", "fight"]},
-  {"name": "Misty stream", "look": "the walking ground is a stony bank; behind it a stream under mist, stepping stones, a bone-white birch fallen across the water", "curioTypes": ["Spring", "Barrier", "Capture"], "hosts": ["curio", "fight"]}
- ],
- "newTypes": {}
+  "locationType": "Wilderness",
+  "enemy": "Skeletons",
+  "location": "The barrow woods",
+  "curios": [
+    {
+      "name": "Grave-goods urn",
+      "holds": [
+        "gold",
+        "item"
+      ],
+      "type": "Hidden treasure",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall cracked clay burial urn half sunk in root-tangled earth, green with moss, a gold neck ring and old coins glinting at its broken lip",
+      "opened": "the same clay urn pulled out of the earth and lying on its side, broken open and empty, shards round it",
+      "skills": [
+        "Mining",
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Burial boat",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Treasure room",
+      "form": "object",
+      "size": "large",
+      "look": "a small rotted wooden boat lying on leaf litter, its ribs showing, a rusted round shield laid over a small sealed chest in its middle",
+      "opened": "the same rotted boat with the rusted shield shoved aside and its middle empty",
+      "skills": [
+        "Lore",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Pinned grave robber",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "large",
+      "look": "a curvy woman in a dirt-smeared shirt open at the neck, lying propped on her elbows with one leg pinned under a toppled stone grave slab, her face hidden by loose hair, a lantern beside her",
+      "opened": "the same toppled grave slab heaved aside, a dropped shovel and a lantern beside it, nobody there",
+      "skills": [
+        "Athletics",
+        "Doctor",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Bone sorter",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad, hairy-chested muscular man in a sleeveless hooded smock kneeling over a wicker basket of bones, sorting skulls into it, his face in the shadow of his hood",
+      "opened": "the same man kneeling by the bone basket, wrists roped behind him and ankles bound, a cloth gag in his mouth, his hood thrown back",
+      "skills": [
+        "Intimidation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Glowing bone cairn",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high cairn of old grey bones and skulls, a sickly green light glowing in the gaps between them",
+      "opened": "the same bone cairn pulled half apart and dark, the glow gone from its gaps",
+      "skills": [
+        "Magic",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Yew log stack",
+      "holds": [
+        "goods"
+      ],
+      "type": "Forage",
+      "form": "object",
+      "size": "large",
+      "look": "a stack of cut yew logs, their ends showing deep red-orange wood, a woodsman's axe bitten into the top log",
+      "opened": "the same spot with only two yew logs left and a heap of bark chips, the axe gone",
+      "skills": [
+        "Crafting",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Rag well",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a round mossy stone wellhead, a wooden bucket of clear water on its rim, strips of coloured rag tied to a stick beside it",
+      "opened": "the same mossy wellhead with the bucket standing empty on its rim",
+      "skills": [
+        "Spirit",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Leaning standing stone",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a tall cracked grey standing stone leaning hard over on a crumbling base, loose rocks heaped at its foot",
+      "opened": "the same standing stone fallen flat on its side, the loose rocks settled round it",
+      "skills": [
+        "Mining",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Spilled grave chest",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a toppled stone burial chest spilling green bronze swords, leaf-shaped spearheads and round bronze-studded shields onto the ground",
+      "opened": "the same toppled stone chest with only a few broken blades left beside it",
+      "skills": [
+        "Smithing",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Grave-light lantern",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a black iron lantern on a short iron pole, a sick green flame burning inside it, finger bones wired round the foot of the pole",
+      "opened": "the same black iron lantern on its pole with its glass smashed and its flame out",
+      "skills": [
+        "Magic",
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Sealed barrow door",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a squat doorway of three great grey stone slabs, its opening blocked by a round stone, carved spirals on its lintel",
+      "opened": "the same stone doorway with the round stone rolled aside, a dark opening behind it",
+      "skills": [
+        "Mining",
+        "Athletics",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Arm from the mound",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of dark earth and roots, a skeletal arm in rusted mail and a notched sword sticking out of it",
+      "opened": "the same heap of earth with the skeletal arm lying broken and still across it, the sword snapped",
+      "skills": [
+        "Spirit",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Barrow path",
+      "look": "the walking ground is a sunken path between mounds; behind it grassy burial mounds rising under oak roots, broken grave markers leaning",
+      "curioTypes": [
+        "Hidden treasure",
+        "Lurker",
+        "Rockfall",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Necromancer's barrow",
+      "look": "the walking ground is the trampled forecourt of a great barrow; behind it the long mound's stone-framed entrance, an open dark passage, bone piles at its sides",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Stone ring",
+      "look": "the walking ground is short turf inside a ring of stones; behind it tall grey standing stones under ancient oaks",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Diggers' camp",
+      "look": "the walking ground is churned clay; behind it open dug graves with earth heaps, ladders and baskets, a canvas lean-to at one side",
+      "curioTypes": [
+        "Capture",
+        "Forage",
+        "Arms cache",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Root hollow",
+      "look": "the walking ground is dry earth between giant roots; behind it an ancient oak's roots arching over an exposed old coffin, pale roots grown through skulls",
+      "curioTypes": [
+        "Hidden treasure",
+        "Harvest",
+        "Lurker",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Holy well glade",
+      "look": "the walking ground is soft moss; behind it a sunny glade of hazel bushes tied with rags, a ruined chapel wall at one side",
+      "curioTypes": [
+        "Spring",
+        "Curse",
+        "Forage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Yew grove",
+      "look": "the walking ground is a needle-carpeted path; behind it dark ancient yews with twisted red trunks, old grave markers among them",
+      "curioTypes": [
+        "Forage",
+        "Harvest",
+        "Spring",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Ossuary pit",
+      "look": "the walking ground is a stone-edged path; behind it a sunken pit heaped with bones, a rickety wooden crane leaning over it",
+      "curioTypes": [
+        "Harvest",
+        "Capture",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Ship mound",
+      "look": "the walking ground is the gravel top of a long mound, filling the whole bottom quarter from edge to edge; behind it the rotted ribs of a ship's timbers stick out of the mound's far end, the woods below",
+      "curioTypes": [
+        "Treasure room",
+        "Arms cache",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Old battlefield",
+      "look": "the walking ground is tall dry grass; behind it rusted shields and spear shafts among white birches, a broken banner pole",
+      "curioTypes": [
+        "Arms cache",
+        "Treasure room",
+        "Rockfall",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Tomb row",
+      "look": "the walking ground is a mossy flagstone path; behind it a row of stone tomb doors set into a hillside",
+      "curioTypes": [
+        "Barrier",
+        "Hidden treasure",
+        "Curse",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Misty stream",
+      "look": "the walking ground is a stony bank; behind it a stream under mist, stepping stones, a bone-white birch fallen across the water",
+      "curioTypes": [
+        "Spring",
+        "Barrier",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

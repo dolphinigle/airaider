@@ -1,356 +1,368 @@
 {
- "locationType": "Caves / Undercity",
- "enemy": "Dragons",
- "location": "The hoard cavern",
- "curios": [
-  {
-   "name": "Kobold coin cauldron",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "small",
-   "look": "a squat scorched copper cauldron heaped with gold coins, its lid tied down over them with twisted wire, tiny kobold handprints in soot on its side",
-   "opened": "the same scorched cauldron with the wire cut and its lid off, empty to the bottom",
-   "skills": [
-    "Roguery",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Coffer on a golden heap",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Treasure room",
-   "form": "object",
-   "size": "medium",
-   "look": "a knee-high heap of gold coins, golden cups and jewelled plates, a small sealed coffer set on its very top",
-   "opened": "the same heap of coins and cups with a dent in its top where the coffer was",
-   "skills": [
-    "Athletics",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Buried in gold",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "large",
-   "look": "a muscular bare-chested man sunk to his chest in a heap of gold coins, his arms thrown out over the coins, his head hung and face hidden by his hair",
-   "opened": "the same heap of gold coins with a deep hollow in it where someone was, nobody there",
-   "skills": [
-    "Athletics",
-    "Mining",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Hoard-keeper",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a scorched red silk wrap that bares her shoulders, kneeling on a cloth and counting gold coins into neat stacks, her face turned down to them",
-   "opened": "the same woman kneeling on the cloth with her wrists roped behind her back and her ankles bound, a cloth gag in her mouth, the coin stacks knocked over",
-   "skills": [
-    "Roguery",
-    "Negotiation",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Dragonglass lump",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high lump of rock melted into green glass by dragonfire, swirled through with veins of gold",
-   "opened": "the same lump of green glass with its gold-veined side chipped away, glass chips round its foot",
-   "skills": [
-    "Smithing",
-    "Alchemy",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Kobold sacks",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "medium",
-   "look": "a heap of small patched sacks of dried mushrooms and roots, coils of rope and stacked baskets, all kobold-sized",
-   "opened": "the same spot with the sacks and baskets gone, a few spilled mushrooms left",
-   "skills": [
-    "Cooking",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Melted armour with a jewel",
-   "holds": [
-    "item"
-   ],
-   "type": "Hidden treasure",
-   "form": "object",
-   "size": "medium",
-   "look": "a half-melted suit of plate armour fused into a slumped lump, a glowing blue jewel set in its breastplate",
-   "opened": "the same slumped lump of melted armour with an empty socket in its breastplate",
-   "skills": [
-    "Smithing",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Kobold fire pit",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "medium",
-   "look": "a small ring of scorched stones with a fire, a spit of roasting mushrooms over it, three tiny kobold stools round it",
-   "opened": "the same ring of scorched stones with the fire out and the spit bare, the stools tipped over",
-   "skills": [
-    "Cooking",
-    "Animal Handling"
-   ]
-  },
-  {
-   "name": "Glowing scorched rock",
-   "holds": [
-    "injure"
-   ],
-   "type": "Exposure",
-   "form": "object",
-   "size": "large",
-   "look": "a waist-high lump of scorched black rock still glowing red-hot inside its cracks, heat shimmering over it",
-   "opened": "the same black rock gone cold and dark, its cracks grey",
-   "skills": [
-    "Survival",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Fallen heroes' arms",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "a heap of fine swords, shields and spears from dead heroes, some scorched and some still bright",
-   "opened": "the same spot with only a few scorched broken blades left",
-   "skills": [
-    "Smithing",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Cursed golden idol",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "medium",
-   "look": "a golden idol of a coiled dragon sitting on a heap of coins, its eyes two red jewels",
-   "opened": "the same golden idol on its coin heap with its red jewel eyes prised out and a cloth tied over its head",
-   "skills": [
-    "Lore",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Kobold barricade",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a low wall of scorched shields and chest lids lashed together with chains, kobold-sized spikes on top",
-   "opened": "the same barricade pulled apart, the shields and lids lying in two heaps, a gap between",
-   "skills": [
-    "Athletics",
-    "Smithing",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Kobold deadfall",
-   "holds": [
-    "wound"
-   ],
-   "type": "Deadfall",
-   "form": "object",
-   "size": "medium",
-   "look": "a crude deadfall of a big flat rock propped up on a stick, a shiny gold cup under it as bait",
-   "opened": "the same flat rock lying flat on the ground, the stick kicked away, the cup gone",
-   "skills": [
-    "Survival",
-    "Crafting"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Scorched approach",
-   "look": "the walking ground is fire-blackened rock; behind it a wide tunnel scorched black, huge claw marks gouged into its walls",
-   "curioTypes": [
-    "Exposure",
-    "Barrier",
-    "Deadfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Kobold village",
-   "look": "the walking ground is packed earth between the huts; behind it a cluster of small kobold huts of scrap and hide against the cave wall, cooking smoke rising",
-   "curioTypes": [
-    "Storage",
-    "Rest spot",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Glittering gallery",
-   "look": "the walking ground is rock dusted with gold; behind it walls where coins and gems lie in every crack, glints all along the back",
-   "curioTypes": [
-    "Treasure room",
-    "Hidden treasure",
-    "Deadfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Shed chamber",
-   "look": "the walking ground is a floor of crushed scale flakes; behind it a cave where a dragon sheds, huge scales lying in heaps against the walls",
-   "curioTypes": [
-    "Harvest",
-    "Curse",
-    "Save"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Heroes' end",
-   "look": "the walking ground is cracked rock; behind it melted shields and scorched armour fused into the walls, broken weapons in heaps",
-   "curioTypes": [
-    "Arms cache",
-    "Hidden treasure",
-    "Exposure"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Kobold workshop",
-   "look": "the walking ground is scattered with metal scraps; behind it small benches and anvils, scrap armour and chains hung on hooks",
-   "curioTypes": [
-    "Barrier",
-    "Storage",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Counting room",
-   "look": "the walking ground is smooth stone; behind it shelves cut into the rock stacked with sorted coins and cups, a lantern hung on a peg",
-   "curioTypes": [
-    "Capture",
-    "Stash",
-    "Treasure room"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Idol shrine",
-   "look": "the walking ground is gold-dusted stone; behind it a niche with a golden dragon idol, offerings and kobold candles round it",
-   "curioTypes": [
-    "Curse",
-    "Rest spot",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Lava crack",
-   "look": "the walking ground is a black rock ledge; behind it a glowing crack in the cave floor running along the back wall, heat rising",
-   "curioTypes": [
-    "Exposure",
-    "Harvest",
-    "Deadfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Gold slide",
-   "look": "the walking ground is a ledge of rock below a spill of coins; behind it a slope of gold coins tumbling down from a higher cave",
-   "curioTypes": [
-    "Save",
-    "Treasure room",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Roost on the hoard",
-   "look": "the walking ground is gold coins packed flat; behind it a great cavern with a mountain of gold rising at the left side, a dragon-sized hollow in its top, scorched rock walls behind",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Throat of the mountain",
-   "look": "the walking ground is a broad scorched ledge; behind it a huge vertical shaft rising up to a far patch of sky, the wall scored with claw marks",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ]
+  "locationType": "Caves / Undercity",
+  "enemy": "Dragons",
+  "location": "The hoard cavern",
+  "curios": [
+    {
+      "name": "Kobold coin cauldron",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a squat scorched copper cauldron heaped with gold coins, its lid tied down over them with twisted wire, tiny kobold handprints in soot on its side",
+      "opened": "the same scorched cauldron with the wire cut and its lid off, empty to the bottom",
+      "skills": [
+        "Roguery",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Coffer on a golden heap",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Treasure room",
+      "form": "object",
+      "size": "medium",
+      "look": "a knee-high heap of gold coins, golden cups and jewelled plates, a small sealed coffer set on its very top",
+      "opened": "the same heap of coins and cups with a dent in its top where the coffer was",
+      "skills": [
+        "Athletics",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Buried in gold",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "large",
+      "look": "a muscular bare-chested man sunk to his chest in a heap of gold coins, his arms thrown out over the coins, his head hung and face hidden by his hair",
+      "opened": "the same heap of gold coins with a deep hollow in it where someone was, nobody there",
+      "skills": [
+        "Athletics",
+        "Mining",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Hoard-keeper",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a scorched red silk wrap that bares her shoulders, kneeling on a cloth and counting gold coins into neat stacks, her face turned down to them",
+      "opened": "the same woman kneeling on the cloth with her wrists roped behind her back and her ankles bound, a cloth gag in her mouth, the coin stacks knocked over",
+      "skills": [
+        "Roguery",
+        "Negotiation",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Dragonglass lump",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high lump of rock melted into green glass by dragonfire, swirled through with veins of gold",
+      "opened": "the same lump of green glass with its gold-veined side chipped away, glass chips round its foot",
+      "skills": [
+        "Smithing",
+        "Alchemy",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Kobold sacks",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of small patched sacks of dried mushrooms and roots, coils of rope and stacked baskets, all kobold-sized",
+      "opened": "the same spot with the sacks and baskets gone, a few spilled mushrooms left",
+      "skills": [
+        "Cooking",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Melted armour with a jewel",
+      "holds": [
+        "item"
+      ],
+      "type": "Hidden treasure",
+      "form": "object",
+      "size": "medium",
+      "look": "a half-melted suit of plate armour fused into a slumped lump, a glowing blue jewel set in its breastplate",
+      "opened": "the same slumped lump of melted armour with an empty socket in its breastplate",
+      "skills": [
+        "Smithing",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Kobold fire pit",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a small ring of scorched stones with a fire, a spit of roasting mushrooms over it, three tiny kobold stools round it",
+      "opened": "the same ring of scorched stones with the fire out and the spit bare, the stools tipped over",
+      "skills": [
+        "Cooking",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Glowing scorched rock",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "large",
+      "look": "a waist-high lump of scorched black rock still glowing red-hot inside its cracks, heat shimmering over it",
+      "opened": "the same black rock gone cold and dark, its cracks grey",
+      "skills": [
+        "Survival",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Fallen heroes' arms",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of fine swords, shields and spears from dead heroes, some scorched and some still bright",
+      "opened": "the same spot with only a few scorched broken blades left",
+      "skills": [
+        "Smithing",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Cursed golden idol",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a golden idol of a coiled dragon sitting on a heap of coins, its eyes two red jewels",
+      "opened": "the same golden idol on its coin heap with its red jewel eyes prised out and a cloth tied over its head",
+      "skills": [
+        "Lore",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Kobold barricade",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a low wall of scorched shields and chest lids lashed together with chains, kobold-sized spikes on top",
+      "opened": "the same barricade pulled apart, the shields and lids lying in two heaps, a gap between",
+      "skills": [
+        "Athletics",
+        "Smithing",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Kobold deadfall",
+      "holds": [
+        "wound"
+      ],
+      "type": "Deadfall",
+      "form": "object",
+      "size": "medium",
+      "look": "a crude deadfall of a big flat rock propped up on a stick, a shiny gold cup under it as bait",
+      "opened": "the same flat rock lying flat on the ground, the stick kicked away, the cup gone",
+      "skills": [
+        "Survival",
+        "Crafting"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Scorched approach",
+      "look": "the walking ground is fire-blackened rock; behind it a wide tunnel scorched black, huge claw marks gouged into its walls",
+      "curioTypes": [
+        "Exposure",
+        "Barrier",
+        "Deadfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Kobold village",
+      "look": "the walking ground is packed earth between the huts; behind it a cluster of small kobold huts of scrap and hide against the cave wall, cooking smoke rising",
+      "curioTypes": [
+        "Storage",
+        "Rest spot",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Glittering gallery",
+      "look": "the walking ground is rock dusted with gold; behind it walls where coins and gems lie in every crack, glints all along the back",
+      "curioTypes": [
+        "Treasure room",
+        "Hidden treasure",
+        "Deadfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Shed chamber",
+      "look": "the walking ground is a floor of crushed scale flakes; behind it a cave where a dragon sheds, huge scales lying in heaps against the walls",
+      "curioTypes": [
+        "Harvest",
+        "Curse",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Heroes' end",
+      "look": "the walking ground is cracked rock; behind it melted shields and scorched armour fused into the walls, broken weapons in heaps",
+      "curioTypes": [
+        "Arms cache",
+        "Hidden treasure",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Kobold workshop",
+      "look": "the walking ground is scattered with metal scraps; behind it small benches and anvils, scrap armour and chains hung on hooks",
+      "curioTypes": [
+        "Barrier",
+        "Storage",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Counting room",
+      "look": "the walking ground is smooth stone; behind it shelves cut into the rock stacked with sorted coins and cups, a lantern hung on a peg",
+      "curioTypes": [
+        "Capture",
+        "Stash",
+        "Treasure room"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Idol shrine",
+      "look": "the walking ground is gold-dusted stone; behind it a niche with a golden dragon idol, offerings and kobold candles round it",
+      "curioTypes": [
+        "Curse",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Lava crack",
+      "look": "the walking ground is a black rock ledge; behind it a glowing crack in the cave floor running along the back wall, heat rising",
+      "curioTypes": [
+        "Exposure",
+        "Harvest",
+        "Deadfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Gold slide",
+      "look": "the walking ground is a ledge of rock below a spill of coins; behind it a slope of gold coins tumbling down from a higher cave",
+      "curioTypes": [
+        "Save",
+        "Treasure room",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Roost on the hoard",
+      "look": "the walking ground is gold coins packed flat; behind it a great cavern with a mountain of gold rising at the left side, a dragon-sized hollow in its top, scorched rock walls behind",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Throat of the mountain",
+      "look": "the walking ground is a broad scorched ledge; behind it a huge vertical shaft rising up to a far patch of sky, the wall scored with claw marks",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ]
 }

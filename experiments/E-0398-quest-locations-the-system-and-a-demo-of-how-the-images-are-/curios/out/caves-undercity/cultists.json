@@ -1,361 +1,373 @@
 {
- "locationType": "Caves / Undercity",
- "enemy": "Cultists",
- "location": "The temple under the town",
- "curios": [
-  {
-   "name": "Bronze collection urn",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a tall bronze collection urn on a tripod stand, its domed lid sealed with a slot in it, a few coins spilled at its foot",
-   "opened": "the same bronze urn with its domed lid pried off and lying beside it, empty",
-   "skills": [
-    "Roguery",
-    "Smithing",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Coffer in the turnips",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a broken cellar crate heaped with old turnips, a small sealed coffer half hidden among them",
-   "opened": "the same broken crate of turnips with a hollow among them where the coffer was",
-   "skills": [
-    "Survival",
-    "Animal Handling"
-   ]
-  },
-  {
-   "name": "Chosen in the candle ring",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit woman in a thin white shift kneeling inside a ring of tall candles, her wrists bound in front of her, her long hair hanging over her face",
-   "opened": "the same ring of tall candles snuffed out, a cut rope lying in the middle, nobody there",
-   "skills": [
-    "Spirit",
-    "Magic",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Hidden among the effigies",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad muscular man in a dark hooded robe open at the chest, standing very still between two straw effigies in matching robes, his hood low over his face",
-   "opened": "the same hooded man kneeling between the two straw effigies, his wrists tied behind him and his ankles roped, a cloth gag in his mouth",
-   "skills": [
-    "Lore",
-    "Roguery",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Candle wax mound",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high mound of melted candle wax in many colours, layers dripped over layers, a jewel of dark red glass sunk in its top",
-   "opened": "the same wax mound with a hollow dug out of its top where the red jewel was",
-   "skills": [
-    "Alchemy",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Stolen market cart",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a wooden handcart heaped with bolts of cloth, sacks of flour and baskets of onions",
-   "opened": "the same wooden handcart standing empty, a torn flour sack left on its bed",
-   "skills": [
-    "Tailoring",
-    "Negotiation",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Vestry wardrobe",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "large",
-   "look": "a tall dark wooden wardrobe with carved doors shut, a silver-bound book and a fold of red robe showing in the gap",
-   "opened": "the same tall wardrobe with its carved doors open, only empty hangers inside",
-   "skills": [
-    "Tailoring",
-    "Lore",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Kindly hedge-priest",
-   "holds": [
-    "healing"
-   ],
-   "type": "Healer",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad-chested bearded man in a plain grey robe open at the chest, sitting on a bench with a basket of herbs and bandage rolls in his lap",
-   "opened": "the same bench with the basket of herbs left on it, half empty, nobody there",
-   "skills": [
-    "Negotiation",
-    "Doctor",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Green-fire brazier",
-   "holds": [
-    "injure"
-   ],
-   "type": "Exposure",
-   "form": "object",
-   "size": "large",
-   "look": "a tall bronze brazier roaring with green flame, its bowl cracked, hot coals spilled round its foot",
-   "opened": "the same tall brazier with its fire smothered under sand, cold",
-   "skills": [
-    "Alchemy",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Hymnal lectern",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "War cry",
-   "form": "object",
-   "size": "large",
-   "look": "a tall carved wooden lectern holding a huge hymnal open to a page of painted chants, a lit candle on a spike at each side",
-   "opened": "the same wooden lectern with the hymnal closed, the candles burned down to stubs",
-   "skills": [
-    "Leadership",
-    "Artistry",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Pinned effigy",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "large",
-   "look": "a straw effigy in a red robe tied on a pole, long iron pins stuck into it, candles burning round its foot",
-   "opened": "the same straw effigy with its pins pulled out and its seams cut open, straw spilling, the candles out",
-   "skills": [
-    "Spirit",
-    "Magic",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Secret bookcase",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a tall free-standing bookcase of dark wood full of old books, one book on the middle shelf tilted out a little",
-   "opened": "the same bookcase swung aside on a hidden hinge, a gap behind it",
-   "skills": [
-    "Lore",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Booth with a boot",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "large",
-   "look": "a narrow wooden confessional booth with its curtain drawn, the toe of a boot and a gloved hand showing below the curtain",
-   "opened": "the same confessional booth with its curtain pulled back, empty inside",
-   "skills": [
-    "Melee",
-    "Intimidation",
-    "Survival"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Tavern cellar",
-   "look": "the walking ground is a packed-earth cellar floor; behind it racks of barrels and a ladder up to a trapdoor, a hidden door open in the back wall",
-   "curioTypes": [
-    "Lucky find",
-    "Storage",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Root cellar passage",
-   "look": "the walking ground is a damp dirt passage; behind it shelves of turnips and jars dug into the earth wall, a candle ring scratched on a door",
-   "curioTypes": [
-    "Lucky find",
-    "Exposure",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Hidden stair",
-   "look": "the walking ground is the stone landing of a stair; behind it a stair spiralling down out of sight, candles set on every step",
-   "curioTypes": [
-    "Barrier",
-    "Lurker",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Robing room",
-   "look": "the walking ground is a tiled floor; behind it rows of hooks with dark robes and masks, benches along the walls",
-   "curioTypes": [
-    "Cabinet",
-    "Capture",
-    "Healer"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Effigy gallery",
-   "look": "the walking ground is a long flagstone floor; behind it rows of robed straw effigies standing along the wall, candles at their feet",
-   "curioTypes": [
-    "Capture",
-    "Curse",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Candle crypt",
-   "look": "the walking ground is worn stone; behind it a low crypt crowded with candles on every ledge, wax dripped down the walls",
-   "curioTypes": [
-    "Harvest",
-    "Exposure",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Confession chapel",
-   "look": "the walking ground is a stone aisle; behind it a small chapel with wooden confessional booths, a carved altar at one end",
-   "curioTypes": [
-    "Lurker",
-    "Healer",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Ritual circle hall",
-   "look": "the walking ground is the edge of a tiled floor; behind it a great ritual circle laid in the tiles, candle rings and robed figures painted on the walls",
-   "curioTypes": [
-    "Rescue",
-    "Curse",
-    "War cry"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Library of the faith",
-   "look": "the walking ground is a polished wooden floor; behind it tall shelves of old books, a reading table with a lamp, a ladder on rails",
-   "curioTypes": [
-    "Cabinet",
-    "Barrier",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Gong court",
-   "look": "the walking ground is the flagstones of an inner court; behind it a pillared court under a low dome, bronze gongs and incense stands",
-   "curioTypes": [
-    "War cry",
-    "Exposure",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Hidden ritual temple",
-   "look": "the walking ground is the black stone floor of the temple; behind it a great altar on a stepped dais at the right side, tall robed statues along the back wall and hundreds of candles on the steps",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Sanctum of the idol",
-   "look": "the walking ground is a red-tiled floor; behind it a huge many-armed stone idol rising to the ceiling at the left side, offerings piled in its lap, incense stands along the back wall",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ]
+  "locationType": "Caves / Undercity",
+  "enemy": "Cultists",
+  "location": "The temple under the town",
+  "curios": [
+    {
+      "name": "Bronze collection urn",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall bronze collection urn on a tripod stand, its domed lid sealed with a slot in it, a few coins spilled at its foot",
+      "opened": "the same bronze urn with its domed lid pried off and lying beside it, empty",
+      "skills": [
+        "Roguery",
+        "Smithing",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Coffer in the turnips",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a broken cellar crate heaped with old turnips, a small sealed coffer half hidden among them",
+      "opened": "the same broken crate of turnips with a hollow among them where the coffer was",
+      "skills": [
+        "Survival",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Chosen in the candle ring",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a thin white shift kneeling inside a ring of tall candles, her wrists bound in front of her, her long hair hanging over her face",
+      "opened": "the same ring of tall candles snuffed out, a cut rope lying in the middle, nobody there",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Hidden among the effigies",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad muscular man in a dark hooded robe open at the chest, standing very still between two straw effigies in matching robes, his hood low over his face",
+      "opened": "the same hooded man kneeling between the two straw effigies, his wrists tied behind him and his ankles roped, a cloth gag in his mouth",
+      "skills": [
+        "Lore",
+        "Roguery",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Candle wax mound",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high mound of melted candle wax in many colours, layers dripped over layers, a jewel of dark red glass sunk in its top",
+      "opened": "the same wax mound with a hollow dug out of its top where the red jewel was",
+      "skills": [
+        "Alchemy",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Stolen market cart",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden handcart heaped with bolts of cloth, sacks of flour and baskets of onions",
+      "opened": "the same wooden handcart standing empty, a torn flour sack left on its bed",
+      "skills": [
+        "Tailoring",
+        "Negotiation",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Vestry wardrobe",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "large",
+      "look": "a tall dark wooden wardrobe with carved doors shut, a silver-bound book and a fold of red robe showing in the gap",
+      "opened": "the same tall wardrobe with its carved doors open, only empty hangers inside",
+      "skills": [
+        "Tailoring",
+        "Lore",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Kindly hedge-priest",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad-chested bearded man in a plain grey robe open at the chest, sitting on a bench with a basket of herbs and bandage rolls in his lap",
+      "opened": "the same bench with the basket of herbs left on it, half empty, nobody there",
+      "skills": [
+        "Negotiation",
+        "Doctor",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Green-fire brazier",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "large",
+      "look": "a tall bronze brazier roaring with green flame, its bowl cracked, hot coals spilled round its foot",
+      "opened": "the same tall brazier with its fire smothered under sand, cold",
+      "skills": [
+        "Alchemy",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Hymnal lectern",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "large",
+      "look": "a tall carved wooden lectern holding a huge hymnal open to a page of painted chants, a lit candle on a spike at each side",
+      "opened": "the same wooden lectern with the hymnal closed, the candles burned down to stubs",
+      "skills": [
+        "Leadership",
+        "Artistry",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Pinned effigy",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "large",
+      "look": "a straw effigy in a red robe tied on a pole, long iron pins stuck into it, candles burning round its foot",
+      "opened": "the same straw effigy with its pins pulled out and its seams cut open, straw spilling, the candles out",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Secret bookcase",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a tall free-standing bookcase of dark wood full of old books, one book on the middle shelf tilted out a little",
+      "opened": "the same bookcase swung aside on a hidden hinge, a gap behind it",
+      "skills": [
+        "Lore",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Booth with a boot",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a narrow wooden confessional booth with its curtain drawn, the toe of a boot and a gloved hand showing below the curtain",
+      "opened": "the same confessional booth with its curtain pulled back, empty inside",
+      "skills": [
+        "Melee",
+        "Intimidation",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Tavern cellar",
+      "look": "the walking ground is a packed-earth cellar floor; behind it racks of barrels and a ladder up to a trapdoor, a hidden door open in the back wall",
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Root cellar passage",
+      "look": "the walking ground is a damp dirt passage; behind it shelves of turnips and jars dug into the earth wall, a candle ring scratched on a door",
+      "curioTypes": [
+        "Lucky find",
+        "Exposure",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Hidden stair",
+      "look": "the walking ground is the stone landing of a stair; behind it a stair spiralling down out of sight, candles set on every step",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Robing room",
+      "look": "the walking ground is a tiled floor; behind it rows of hooks with dark robes and masks, benches along the walls",
+      "curioTypes": [
+        "Cabinet",
+        "Capture",
+        "Healer"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Effigy gallery",
+      "look": "the walking ground is a long flagstone floor; behind it rows of robed straw effigies standing along the wall, candles at their feet",
+      "curioTypes": [
+        "Capture",
+        "Curse",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Candle crypt",
+      "look": "the walking ground is worn stone; behind it a low crypt crowded with candles on every ledge, wax dripped down the walls",
+      "curioTypes": [
+        "Harvest",
+        "Exposure",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Confession chapel",
+      "look": "the walking ground is a stone aisle; behind it a small chapel with wooden confessional booths, a carved altar at one end",
+      "curioTypes": [
+        "Lurker",
+        "Healer",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Ritual circle hall",
+      "look": "the walking ground is the edge of a tiled floor; behind it a great ritual circle laid in the tiles, candle rings and robed figures painted on the walls",
+      "curioTypes": [
+        "Rescue",
+        "Curse",
+        "War cry"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Library of the faith",
+      "look": "the walking ground is a polished wooden floor; behind it tall shelves of old books, a reading table with a lamp, a ladder on rails",
+      "curioTypes": [
+        "Cabinet",
+        "Barrier",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Gong court",
+      "look": "the walking ground is the flagstones of an inner court; behind it a pillared court under a low dome, bronze gongs and incense stands",
+      "curioTypes": [
+        "War cry",
+        "Exposure",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Hidden ritual temple",
+      "look": "the walking ground is the black stone floor of the temple; behind it a great altar on a stepped dais at the right side, tall robed statues along the back wall and hundreds of candles on the steps",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Sanctum of the idol",
+      "look": "the walking ground is a red-tiled floor; behind it a huge many-armed stone idol rising to the ceiling at the left side, offerings piled in its lap, incense stands along the back wall",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
 }

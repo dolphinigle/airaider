@@ -1,0 +1,390 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Plants",
+  "location": "The glasshouse",
+  "curios": [
+    {
+      "name": "Coins in a pitcher plant",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a giant pitcher plant in a big glazed pot, its tall green pitcher half full of clear fluid, gold coins lying at the bottom",
+      "opened": "the same giant pitcher plant in its pot, its pitcher tipped and emptied",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Box under the potting bench",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden potting bench grown over with ivy, clay pots and a trowel on top, a small sealed box sitting on the shelf under it",
+      "opened": "the same ivy-grown potting bench with the shelf under it empty",
+      "skills": [
+        "Nature",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Botanist caught in vines",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "large",
+      "look": "a fit woman in a gardener's shirt tied up at the midriff standing with a thick tangle of green vines wound round her legs to the knees, both hands gripping the vines, her hair over her face",
+      "opened": "the same tangle of vines hacked open at the front, a torn gardening glove caught in it, nobody there",
+      "skills": [
+        "Nature",
+        "Melee",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Head gardener out of work",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad hairy-chested man in braces and no shirt sitting on an upturned clay pot, a pair of pruning shears laid on the ground beside him, a straw hat tipped down over his face",
+      "opened": "the same upturned clay pot with the pruning shears and the straw hat left on it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Nature",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Spore-tender with her jars",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a green apron over a short wrap top kneeling beside a giant puffball, filling glass jars with glowing yellow spores, a cloth mask over her nose and mouth",
+      "opened": "the same woman kneeling by the giant puffball with her wrists roped together in front of her, the jars set down in a row",
+      "skills": [
+        "Intimidation",
+        "Alchemy",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Amber sap on a glass column",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a cast-iron glasshouse column with thick golden amber sap oozed and hardened in big lumps down one side, a cut vine wrapped round it",
+      "opened": "the same iron column scraped clean of its amber lumps",
+      "skills": [
+        "Alchemy",
+        "Crafting",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Orange tree in a tub",
+      "holds": [
+        "goods"
+      ],
+      "type": "Forage",
+      "form": "object",
+      "size": "large",
+      "look": "a small orange tree in a big wooden tub with iron hoops, its branches heavy with ripe oranges",
+      "opened": "the same small orange tree in its tub, its branches picked bare of fruit",
+      "skills": [
+        "Nature",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Specimen drawers",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden cabinet of many narrow drawers, one drawer pulled out showing pressed leaves and a small stoppered glass vial",
+      "opened": "the same cabinet of narrow drawers with all of them pulled out and empty",
+      "skills": [
+        "Lore",
+        "Alchemy",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Basin of healing moss",
+      "holds": [
+        "healing"
+      ],
+      "type": "Remedy",
+      "form": "object",
+      "size": "medium",
+      "look": "a wide stone basin on a pedestal filled with soft pale-green moss that glows faintly, a little trowel resting on its rim",
+      "opened": "the same stone basin with half its moss dug out and the trowel lying in it",
+      "skills": [
+        "Nature",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Bursting seed pods",
+      "holds": [
+        "injure"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "large",
+      "look": "a big thick-stalked plant in a tub hung with heavy spiky seed pods swollen and splitting at their seams",
+      "opened": "the same plant in its tub with its pods burst open and empty, spiky husks on the floor",
+      "skills": [
+        "Nature",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Barrow of pruning tools",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden wheelbarrow full of sickles, billhooks, axes and long pruning hooks, a whetstone on top",
+      "opened": "the same wooden wheelbarrow with only the whetstone left in it",
+      "skills": [
+        "Smithing",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Sweet-rot orchid",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "large",
+      "look": "a giant purple orchid in a big stone pot, its fleshy blooms breathing out a sticky purple haze",
+      "opened": "the same stone pot with the orchid cut down to its stalk, the haze gone",
+      "skills": [
+        "Alchemy",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Thorns through a trellis",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a tall iron garden trellis grown through with a dense wall of black thorny stems",
+      "opened": "the same iron trellis with its thorny stems cut back to stumps, the gap open",
+      "skills": [
+        "Melee",
+        "Nature",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Cracked bell jar",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a big glass bell jar on a stone pedestal, a pale knotted root creature pressed flat against the inside of the glass, a crack open along the jar's rim",
+      "opened": "the same glass bell jar on its pedestal smashed open, a withered grey root lying in the shards",
+      "skills": [
+        "Nature",
+        "Ranged",
+        "Animal Handling"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Glass door",
+      "look": "the walking ground is the tiled porch of the glasshouse; behind it a tall iron-framed glass door standing open, the panes fogged and cracked, vines pushing out through the gaps",
+      "curioTypes": [
+        "Barrier",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Palm house",
+      "look": "the walking ground is an iron grating walkway; behind it giant palms rising to the glass roof, hanging lianas, steam drifting between the trunks",
+      "curioTypes": [
+        "Forage",
+        "Lurker",
+        "Remedy",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Potting room",
+      "look": "the walking ground is the brick floor of the potting room; behind it long benches of pots and seed trays, tools hung on the wall, sacks of earth",
+      "curioTypes": [
+        "Lucky find",
+        "Arms cache",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Orangery",
+      "look": "the walking ground is a gravel path; behind it rows of fruit trees in tubs under tall arched glass windows, a fountain dry at one side",
+      "curioTypes": [
+        "Forage",
+        "Hire",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Fern gully",
+      "look": "the walking ground is a stone path along a planted gully, its deck filling the bottom quarter from edge to edge; behind it giant ferns and mosses dropping down the far bank, a dripping water pipe",
+      "curioTypes": [
+        "Save",
+        "Trap",
+        "Remedy"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Spore room",
+      "look": "the walking ground is a damp earth floor; behind it giant mushrooms and puffballs growing on rotting logs, yellow spore haze in the air, glass misted over",
+      "curioTypes": [
+        "Foul air",
+        "Capture",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Thorn walk",
+      "look": "the walking ground is a narrow brick path; behind it walls of black thorn grown through iron trellises, giant blooms opening above them",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Botanist's study",
+      "look": "the walking ground is the boards of a little office inside the glasshouse; behind it a desk of pressed plants, specimen cabinets, a microscope on a stand",
+      "curioTypes": [
+        "Cabinet",
+        "Stash",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Bloom gallery",
+      "look": "the walking ground is the iron floor of an upper gallery, its deck filling the bottom quarter from edge to edge; behind its railing the glasshouse drops away full of green, giant blooms nodding at the gallery's level",
+      "curioTypes": [
+        "Harvest",
+        "Lurker",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Seed vault",
+      "look": "the walking ground is the stone floor of a cool cellar; behind it shelves of seed jars, sacks of bulbs, roots breaking through the vault",
+      "curioTypes": [
+        "Cabinet",
+        "Trap",
+        "Remedy"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Heart-tree garden",
+      "look": "the walking ground is soft earth among roots; behind it at the left side a huge twisted tree with a glowing heart in its trunk, its roots cracking the floor tiles, at the right side broken glass panes and wild growth",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Glass dome",
+      "look": "the walking ground is the mosaic floor under the great dome; behind it at the left and right sides tall plant beds bursting with vines that climb the iron ribs, the dome's broken panes high above",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {
+    "Remedy": "a natural cure to take where it grows or is kept: a basin of healing moss (healing that is neither water, a rest nor a person)"
+  }
+}

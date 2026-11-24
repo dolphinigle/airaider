@@ -1,381 +1,393 @@
 {
- "locationType": "Mountains / Frozen North",
- "enemy": "Soldiers",
- "location": "The border wall",
- "curios": [
-  {
-   "name": "Customs scale and chest",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "large",
-   "look": "a brass merchant's scale on a trestle table under a canvas awning, a locked iron-bound chest under the table, a stack of copper weights by the pans",
-   "opened": "the same trestle table with the iron-bound chest pulled out from under it, its lid open and empty",
-   "skills": [
-    "Negotiation",
-    "Roguery",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Seized-goods cage crate",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Treasure room",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high crate of iron bars with a padlocked door, a small sealed coffer sitting inside on straw",
-   "opened": "the same iron-barred crate with its door hanging open, only straw left inside",
-   "skills": [
-    "Smithing",
-    "Roguery",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Smuggler in the stocks",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman sitting on a stool held in wooden stocks by her wrists and neck, a bare midriff under a torn shirt, her hair hanging over her face",
-   "opened": "the same wooden stocks standing open on their post, the stool kicked over, nobody there",
-   "skills": [
-    "Crafting",
-    "Negotiation",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Veteran warming his hands",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad hairy-chested veteran in an open quilted coat sitting on an upturned bucket by an iron brazier, warming his hands, his back half turned",
-   "opened": "the same upturned bucket by a cold brazier, a quilted coat left folded on it, nobody there",
-   "skills": [
-    "Leadership",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Signaller with her flags",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit woman soldier in a fur-collared coat open over a tight undershirt, sitting on a box with a bundle of signal flags in her lap",
-   "opened": "the same fit woman sitting on the box with her wrists bound together and her ankles roped, a gag in her mouth, the signal flags on the ground",
-   "skills": [
-    "Intimidation",
-    "Leadership",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Ore cart from the pass mine",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a small four-wheeled mine cart heaped with dark blue glittering ore, a shovel stuck in the heap",
-   "opened": "the same mine cart with only a few blue lumps of ore left in its bottom, the shovel leaning on it",
-   "skills": [
-    "Mining",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Quartermaster's lean-to",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a lean-to of poles and canvas over stacked crates, coiled ropes and bundled tent canvas, a company banner on its front pole",
-   "opened": "the same lean-to standing nearly empty, a single crate left under it, the banner still on its pole",
-   "skills": [
-    "Tailoring",
-    "Athletics",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Signal-mirror case",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a brass-bound wooden case on a tripod, opened to show a polished signal mirror, spare lenses and a brass spyglass in velvet slots",
-   "opened": "the same case on its tripod standing open with its velvet slots empty",
-   "skills": [
-    "Crafting",
-    "Lore",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Cots by the brazier",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "large",
-   "look": "two camp cots with grey wool blankets beside a glowing iron brazier, a pot of tea warming on its rim",
-   "opened": "the same two cots with rumpled blankets beside a cold brazier, the tea pot empty",
-   "skills": [
-    "Cooking",
-    "Doctor",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Pallet of wall stones",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high heap of big rounded throwing stones stacked on a wooden pallet, frost on top, the top stones wobbling",
-   "opened": "the same wooden pallet with its stones toppled and lying spread round it, still",
-   "skills": [
-    "Athletics",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Halberd rack and grindstone",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "large",
-   "look": "a wooden rack of polished halberds and round shields beside a foot-treadle grindstone wheel",
-   "opened": "the same wooden rack with half its halberds gone, the grindstone wheel wet",
-   "skills": [
-    "Smithing",
-    "Melee",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Cloudy water butt",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Sickness",
-   "form": "object",
-   "size": "medium",
-   "look": "a cracked wooden water butt full of cloudy grey water, a tin cup hanging on its rim and scum round the crack",
-   "opened": "the same water butt tipped over and drained, the tin cup lying in the snow",
-   "skills": [
-    "Doctor",
-    "Alchemy",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Spiked wagon barricade",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a heavy wagon tipped on its side, its bed bristling with sharpened stakes, chained down to an iron stake",
-   "opened": "the same tipped wagon dragged aside on its chain, a wide gap beside it",
-   "skills": [
-    "Athletics",
-    "Negotiation",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Mastiff at the kennel",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a wooden kennel with a huge war mastiff lying in its mouth, a spiked collar on its neck chained to the kennel, eyes open",
-   "opened": "the same wooden kennel with the chain lying slack across its mouth, the mastiff asleep inside on a meaty bone",
-   "skills": [
-    "Animal Handling",
-    "Cooking",
-    "Roguery"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Road below the wall",
-   "look": "the walking ground is the muddy cart road up the pass; behind it the great stone wall across the pass with a gatehouse and towers, company banners on its battlements",
-   "curioTypes": [
-    "Barrier",
-    "Rockfall",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Wall gate",
-   "look": "the walking ground is the cobbled road under the gate arch; behind it the open gate in the thick wall, a raised portcullis, a guard post and a customs table at one side",
-   "curioTypes": [
-    "Barrier",
-    "Stash",
-    "Lurker",
-    "Treasure room"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Wall-walk",
-   "look": "the walking ground is the broad stone wall-walk, its deck filling the whole bottom quarter from edge to edge; behind its crenellated parapet the pass falls away to the far side's snowy valley, a tower at one side",
-   "curioTypes": [
-    "Rockfall",
-    "Arms cache",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Tent rows",
-   "look": "the walking ground is a trodden lane of frozen mud; behind it straight rows of canvas tents with company banners on poles, cookfires smoking between them",
-   "curioTypes": [
-    "Hire",
-    "Storage",
-    "Rest spot"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Drill yard",
-   "look": "the walking ground is the hard frozen earth of a yard; behind it weapon racks and straw dummies, a wooden palisade with a watchtower at the corner",
-   "curioTypes": [
-    "Arms cache",
-    "Hire",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Horse lines",
-   "look": "the walking ground is straw-strewn trodden snow; behind it a long row of horses under blankets tied to a rail, hay stacks and saddles on a fence",
-   "curioTypes": [
-    "Storage",
-    "Lurker",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Mess fire",
-   "look": "the walking ground is muddy snow round a fire; behind it a long cookfire with kettles on chains, a mess tent and benches, a stack of firewood",
-   "curioTypes": [
-    "Rest spot",
-    "Sickness",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Quarry by the wall",
-   "look": "the walking ground is gravel in a quarry; behind it a cut rock face with scaffolds and cranes, stone blocks waiting to be hauled up to the wall",
-   "curioTypes": [
-    "Harvest",
-    "Rockfall",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Watchtower foot",
-   "look": "the walking ground is the flagstones at a tower door; behind it a tall stone watchtower with a beacon basket at its top, a ladder and a signal horn by the door",
-   "curioTypes": [
-    "Capture",
-    "Cabinet",
-    "Sickness"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Customs post",
-   "look": "the walking ground is the paved road through a checkpoint; behind it a stone customs house with a barred window, wagons waiting in a line, seized bales by the wall",
-   "curioTypes": [
-    "Stash",
-    "Treasure room",
-    "Rescue",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Fort gate",
-   "look": "the walking ground is the trampled road before a fort; behind it the palisade fort built against the wall, its log gate open, banners over it, a cannon on each tower",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Command tent",
-   "look": "the walking ground is a carpeted floor inside a big tent; behind it a map table and a camp desk, company banners on poles, a stand of armour, the tent's canvas walls glowing with lantern light",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Mountains / Frozen North",
+  "enemy": "Soldiers",
+  "location": "The border wall",
+  "curios": [
+    {
+      "name": "Customs scale and chest",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "large",
+      "look": "a brass merchant's scale on a trestle table under a canvas awning, a locked iron-bound chest under the table, a stack of copper weights by the pans",
+      "opened": "the same trestle table with the iron-bound chest pulled out from under it, its lid open and empty",
+      "skills": [
+        "Negotiation",
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Seized-goods cage crate",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Treasure room",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high crate of iron bars with a padlocked door, a small sealed coffer sitting inside on straw",
+      "opened": "the same iron-barred crate with its door hanging open, only straw left inside",
+      "skills": [
+        "Smithing",
+        "Roguery",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Smuggler in the stocks",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman sitting on a stool held in wooden stocks by her wrists and neck, a bare midriff under a torn shirt, her hair hanging over her face",
+      "opened": "the same wooden stocks standing open on their post, the stool kicked over, nobody there",
+      "skills": [
+        "Crafting",
+        "Negotiation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Veteran warming his hands",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad hairy-chested veteran in an open quilted coat sitting on an upturned bucket by an iron brazier, warming his hands, his back half turned",
+      "opened": "the same upturned bucket by a cold brazier, a quilted coat left folded on it, nobody there",
+      "skills": [
+        "Leadership",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Signaller with her flags",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman soldier in a fur-collared coat open over a tight undershirt, sitting on a box with a bundle of signal flags in her lap",
+      "opened": "the same fit woman sitting on the box with her wrists bound together and her ankles roped, a gag in her mouth, the signal flags on the ground",
+      "skills": [
+        "Intimidation",
+        "Leadership",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Ore cart from the pass mine",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a small four-wheeled mine cart heaped with dark blue glittering ore, a shovel stuck in the heap",
+      "opened": "the same mine cart with only a few blue lumps of ore left in its bottom, the shovel leaning on it",
+      "skills": [
+        "Mining",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Quartermaster's lean-to",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a lean-to of poles and canvas over stacked crates, coiled ropes and bundled tent canvas, a company banner on its front pole",
+      "opened": "the same lean-to standing nearly empty, a single crate left under it, the banner still on its pole",
+      "skills": [
+        "Tailoring",
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Signal-mirror case",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a brass-bound wooden case on a tripod, opened to show a polished signal mirror, spare lenses and a brass spyglass in velvet slots",
+      "opened": "the same case on its tripod standing open with its velvet slots empty",
+      "skills": [
+        "Crafting",
+        "Lore",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Cots by the brazier",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "two camp cots with grey wool blankets beside a glowing iron brazier, a pot of tea warming on its rim",
+      "opened": "the same two cots with rumpled blankets beside a cold brazier, the tea pot empty",
+      "skills": [
+        "Cooking",
+        "Doctor",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Pallet of wall stones",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high heap of big rounded throwing stones stacked on a wooden pallet, frost on top, the top stones wobbling",
+      "opened": "the same wooden pallet with its stones toppled and lying spread round it, still",
+      "skills": [
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Halberd rack and grindstone",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden rack of polished halberds and round shields beside a foot-treadle grindstone wheel",
+      "opened": "the same wooden rack with half its halberds gone, the grindstone wheel wet",
+      "skills": [
+        "Smithing",
+        "Melee",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Cloudy water butt",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "a cracked wooden water butt full of cloudy grey water, a tin cup hanging on its rim and scum round the crack",
+      "opened": "the same water butt tipped over and drained, the tin cup lying in the snow",
+      "skills": [
+        "Doctor",
+        "Alchemy",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Spiked wagon barricade",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a heavy wagon tipped on its side, its bed bristling with sharpened stakes, chained down to an iron stake",
+      "opened": "the same tipped wagon dragged aside on its chain, a wide gap beside it",
+      "skills": [
+        "Athletics",
+        "Negotiation",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Mastiff at the kennel",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden kennel with a huge war mastiff lying in its mouth, a spiked collar on its neck chained to the kennel, eyes open",
+      "opened": "the same wooden kennel with the chain lying slack across its mouth, the mastiff asleep inside on a meaty bone",
+      "skills": [
+        "Animal Handling",
+        "Cooking",
+        "Roguery"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Road below the wall",
+      "look": "the walking ground is the muddy cart road up the pass; behind it the great stone wall across the pass with a gatehouse and towers, company banners on its battlements",
+      "curioTypes": [
+        "Barrier",
+        "Rockfall",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Wall gate",
+      "look": "the walking ground is the cobbled road under the gate arch; behind it the open gate in the thick wall, a raised portcullis, a guard post and a customs table at one side",
+      "curioTypes": [
+        "Barrier",
+        "Stash",
+        "Lurker",
+        "Treasure room"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Wall-walk",
+      "look": "the walking ground is the broad stone wall-walk, its deck filling the whole bottom quarter from edge to edge; behind its crenellated parapet the pass falls away to the far side's snowy valley, a tower at one side",
+      "curioTypes": [
+        "Rockfall",
+        "Arms cache",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Tent rows",
+      "look": "the walking ground is a trodden lane of frozen mud; behind it straight rows of canvas tents with company banners on poles, cookfires smoking between them",
+      "curioTypes": [
+        "Hire",
+        "Storage",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Drill yard",
+      "look": "the walking ground is the hard frozen earth of a yard; behind it weapon racks and straw dummies, a wooden palisade with a watchtower at the corner",
+      "curioTypes": [
+        "Arms cache",
+        "Hire",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Horse lines",
+      "look": "the walking ground is straw-strewn trodden snow; behind it a long row of horses under blankets tied to a rail, hay stacks and saddles on a fence",
+      "curioTypes": [
+        "Storage",
+        "Lurker",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Mess fire",
+      "look": "the walking ground is muddy snow round a fire; behind it a long cookfire with kettles on chains, a mess tent and benches, a stack of firewood",
+      "curioTypes": [
+        "Rest spot",
+        "Sickness",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Quarry by the wall",
+      "look": "the walking ground is gravel in a quarry; behind it a cut rock face with scaffolds and cranes, stone blocks waiting to be hauled up to the wall",
+      "curioTypes": [
+        "Harvest",
+        "Rockfall",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Watchtower foot",
+      "look": "the walking ground is the flagstones at a tower door; behind it a tall stone watchtower with a beacon basket at its top, a ladder and a signal horn by the door",
+      "curioTypes": [
+        "Capture",
+        "Cabinet",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Customs post",
+      "look": "the walking ground is the paved road through a checkpoint; behind it a stone customs house with a barred window, wagons waiting in a line, seized bales by the wall",
+      "curioTypes": [
+        "Stash",
+        "Treasure room",
+        "Rescue",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fort gate",
+      "look": "the walking ground is the trampled road before a fort; behind it the palisade fort built against the wall, its log gate open, banners over it, a cannon on each tower",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Command tent",
+      "look": "the walking ground is a carpeted floor inside a big tent; behind it a map table and a camp desk, company banners on poles, a stand of armour, the tent's canvas walls glowing with lantern light",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {}
 }

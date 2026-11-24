@@ -1,363 +1,375 @@
 {
- "locationType": "Mountains / Frozen North",
- "enemy": "Slimes",
- "location": "The ice crevasse",
- "curios": [
-  {
-   "name": "Acid-pitted strongbox",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "small",
-   "look": "a small iron strongbox eaten full of holes by acid, sitting on a lump of frozen green slime, gold coins showing through the holes",
-   "opened": "the same holed strongbox on its lump of slime with its lid torn off, empty inside",
-   "skills": [
-    "Alchemy",
-    "Smithing",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Box frozen in a drip pillar",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a tall drip pillar of green-tinged ice built up from the floor, a small sealed box frozen in its middle",
-   "opened": "the same drip pillar with a deep hole chipped out of its middle, the box gone",
-   "skills": [
-    "Mining",
-    "Magic",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Mountaineer sunk in ooze",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "large",
-   "look": "a broad bare-chested man sunk to the waist in a glistening lump of green ooze, both arms up and pushing, his face hidden by his fur hood",
-   "opened": "the same lump of green ooze with a deep empty hollow in it, a fur hood floating on top, nobody there",
-   "skills": [
-    "Athletics",
-    "Alchemy",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Ooze-gatherer with her jars",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a leather bodice and fur leggings kneeling by a row of stoppered glass jars of green slime, a long-handled ladle in her hand",
-   "opened": "the same curvy woman sitting by her jars tied hand and foot with rope, a cloth gag in her mouth, the ladle on the ice",
-   "skills": [
-    "Roguery",
-    "Intimidation",
-    "Animal Handling"
-   ]
-  },
-  {
-   "name": "Acid crystal bloom",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a knee-high cluster of glassy green crystals grown out of a half-dissolved skull",
-   "opened": "the same half-dissolved skull with the green crystals snapped off, glassy stumps left on it",
-   "skills": [
-    "Alchemy",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Climbers' cache frame",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a frame of acid-pitted timbers holding coiled ropes, bundled ice tools, frozen ration sacks and folded canvas",
-   "opened": "the same timber frame stripped bare, one coil of rope left on its peg",
-   "skills": [
-    "Crafting",
-    "Survival",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Alchemist's sample case",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "small",
-   "look": "a brass-cornered leather case standing open on a folding stool, glass vials of coloured ooze in a rack and a brass magnifying lens",
-   "opened": "the same leather case on its stool with the vial rack empty and the lens gone",
-   "skills": [
-    "Alchemy",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Meltwater ice basin",
-   "holds": [
-    "healing"
-   ],
-   "type": "Spring",
-   "form": "object",
-   "size": "medium",
-   "look": "a hollow in a block of clear blue ice brimming with clean meltwater, a dented tin cup on its rim",
-   "opened": "the same ice block with its hollow nearly drained, the tin cup lying inside",
-   "skills": [
-    "Survival",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Leaning serac",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "large",
-   "look": "a tall leaning pillar of cracked blue glacier ice, green slime dripping down one side, ice chips at its foot",
-   "opened": "the same serac broken off short, its top lying in big blue chunks beside it",
-   "skills": [
-    "Survival",
-    "Mining",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Ice-axe roll",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "a canvas roll laid open on a block of ice, steel ice-axes, crampons, pitons and a coil of new rope on it",
-   "opened": "the same canvas roll on its ice block with only a single rusty piton left on it",
-   "skills": [
-    "Smithing",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Steaming acid basin",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Foul air",
-   "form": "object",
-   "size": "medium",
-   "look": "a cracked stone basin full of steaming green slime, dissolved bones round its rim, yellow fumes rising",
-   "opened": "the same cracked stone basin scraped empty, its rim bare and dry",
-   "skills": [
-    "Alchemy",
-    "Doctor",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Acid-eaten ladder bridge",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a long wooden ladder bridge lying broken in two, its rungs eaten through by acid and dripping green",
-   "opened": "the same ladder bridge mended with lashed poles and fresh rungs, whole again",
-   "skills": [
-    "Crafting",
-    "Athletics",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Pack oozing green",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a bulging leather pack frozen into the snow, green ooze seeping from its seams, a bone poking out of its flap",
-   "opened": "the same leather pack slit open and flat, a smear of dead grey slime on the snow beside it",
-   "skills": [
-    "Ranged",
-    "Alchemy",
-    "Melee"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Crevasse lip",
-   "look": "the walking ground is hard snow on the glacier's surface; behind it the dark mouth of a great crack in the ice, its blue walls dropping away, a rope stake at its edge",
-   "curioTypes": [
-    "Rockfall",
-    "Save",
-    "Lucky find",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Snow bridge",
-   "look": "the walking ground is the broad deck of a snow bridge across a crevasse, filling the whole bottom quarter from edge to edge; behind its edge the crevasse drops away blue and dark, the far wall dripping with ooze",
-   "curioTypes": [
-    "Barrier",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Crevasse floor",
-   "look": "the walking ground is rubble and old snow at the bottom of a crack; behind it the blue ice walls rising sheer on both sides, ooze running down them into glistening pools",
-   "curioTypes": [
-    "Lurker",
-    "Foul air",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Blue ice cave",
-   "look": "the walking ground is the rippled ice floor of a cave; behind it clear blue ice walls with stones and bones frozen inside, icicles hanging in ranks",
-   "curioTypes": [
-    "Spring",
-    "Lucky find",
-    "Harvest",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Serac maze",
-   "look": "the walking ground is a narrow snow lane between ice towers; behind it leaning towers of cracked blue ice, slime trailing down their faces",
-   "curioTypes": [
-    "Rockfall",
-    "Barrier",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Meltwater shaft",
-   "look": "the walking ground is a ledge of wet ice; behind it a round shaft in the glacier with meltwater pouring down it, green slime in the spray",
-   "curioTypes": [
-    "Spring",
-    "Foul air",
-    "Save"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Rope ledge",
-   "look": "the walking ground is a narrow ledge cut in the crevasse wall; behind it the blue ice face with old ropes and pitons hanging down it, the crack dropping away at the side",
-   "curioTypes": [
-    "Rockfall",
-    "Arms cache",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Survey camp",
-   "look": "the walking ground is packed snow by a camp; behind it two snow-heavy tents and a cooking tripod, a sled of tools, crevasse marker flags",
-   "curioTypes": [
-    "Storage",
-    "Arms cache",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bone shelf",
-   "look": "the walking ground is a shelf of frozen grit; behind it piles of half-dissolved bones and acid-eaten wood, glistening green pools in hollows of the ice",
-   "curioTypes": [
-    "Harvest",
-    "Lurker",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Glistening grotto",
-   "look": "the walking ground is a floor of ice crusted with dried slime; behind it a wide grotto with pools of green ooze glowing faintly, drips falling from the roof",
-   "curioTypes": [
-    "Foul air",
-    "Cabinet",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "The sinkhole",
-   "look": "the walking ground is a broad rim of slimy ice; behind it a great round sinkhole in the glacier, ooze dripping from every edge into a dark green pit below the back rim",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Ice cathedral",
-   "look": "the walking ground is the smooth floor of a huge ice cavern; behind it soaring columns of blue ice and a vaulted roof, slime hanging from it in long strands",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Mountains / Frozen North",
+  "enemy": "Slimes",
+  "location": "The ice crevasse",
+  "curios": [
+    {
+      "name": "Acid-pitted strongbox",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a small iron strongbox eaten full of holes by acid, sitting on a lump of frozen green slime, gold coins showing through the holes",
+      "opened": "the same holed strongbox on its lump of slime with its lid torn off, empty inside",
+      "skills": [
+        "Alchemy",
+        "Smithing",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Box frozen in a drip pillar",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a tall drip pillar of green-tinged ice built up from the floor, a small sealed box frozen in its middle",
+      "opened": "the same drip pillar with a deep hole chipped out of its middle, the box gone",
+      "skills": [
+        "Mining",
+        "Magic",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Mountaineer by the ooze",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "large",
+      "look": "a broad bare-chested man in fur trousers sitting slumped against a glistening waist-high lump of green ooze, his face hidden by his fur hood",
+      "opened": "the same glistening lump of green ooze with a fur hood left on the ground beside it, nobody there",
+      "skills": [
+        "Athletics",
+        "Alchemy",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Ooze-gatherer with her jars",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a leather jerkin and fur leggings kneeling by a row of stoppered glass jars of green slime, a long-handled ladle in her hand",
+      "opened": "the same woman sitting by her jars with her wrists roped together in front of her, the ladle on the ice",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Acid crystal bloom",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a knee-high cluster of glassy green crystals grown out of a half-dissolved skull",
+      "opened": "the same half-dissolved skull with the green crystals snapped off, glassy stumps left on it",
+      "skills": [
+        "Alchemy",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Climbers' cache frame",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a frame of acid-pitted timbers holding coiled ropes, bundled ice tools, frozen ration sacks and folded canvas",
+      "opened": "the same timber frame stripped bare, one coil of rope left on its peg",
+      "skills": [
+        "Crafting",
+        "Survival",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Alchemist's sample case",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a brass-cornered leather case standing open on a folding stool, glass vials of coloured ooze in a rack and a brass magnifying lens",
+      "opened": "the same leather case on its stool with the vial rack empty and the lens gone",
+      "skills": [
+        "Alchemy",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Meltwater ice basin",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a hollow in a block of clear blue ice brimming with clean meltwater, a dented tin cup on its rim",
+      "opened": "the same ice block with its hollow nearly drained, the tin cup lying inside",
+      "skills": [
+        "Survival",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Leaning serac",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a tall leaning pillar of cracked blue glacier ice, green slime dripping down one side, ice chips at its foot",
+      "opened": "the same serac broken off short, its top lying in big blue chunks beside it",
+      "skills": [
+        "Survival",
+        "Mining",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Ice-axe roll",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a canvas roll laid open on a block of ice, steel ice-axes, crampons, pitons and a coil of new rope on it",
+      "opened": "the same canvas roll on its ice block with only a single rusty piton left on it",
+      "skills": [
+        "Smithing",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Steaming acid basin",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a cracked stone basin full of steaming green slime, dissolved bones round its rim, yellow fumes rising",
+      "opened": "the same cracked stone basin scraped empty, its rim bare and dry",
+      "skills": [
+        "Alchemy",
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Acid-eaten ladder bridge",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a long wooden ladder bridge lying broken in two, its rungs eaten through by acid and dripping green",
+      "opened": "the same ladder bridge mended with lashed poles and fresh rungs, whole again",
+      "skills": [
+        "Crafting",
+        "Athletics",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Pack oozing green",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a bulging leather pack frozen into the snow, green ooze seeping from its seams, a bone poking out of its flap",
+      "opened": "the same leather pack slit open and flat, a smear of dead grey slime on the snow beside it",
+      "skills": [
+        "Ranged",
+        "Alchemy",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Crevasse lip",
+      "look": "the walking ground is hard snow on the glacier's surface; behind it the dark mouth of a great crack in the ice, its blue walls dropping away, a rope stake at its edge",
+      "curioTypes": [
+        "Rockfall",
+        "Save",
+        "Lucky find",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Snow bridge",
+      "look": "the walking ground is the broad deck of a snow bridge across a crevasse, filling the whole bottom quarter from edge to edge; behind its edge the crevasse drops away blue and dark, the far wall dripping with ooze",
+      "curioTypes": [
+        "Barrier",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Crevasse floor",
+      "look": "the walking ground is rubble and old snow at the bottom of a crack; behind it the blue ice walls rising sheer on both sides, ooze running down them into glistening pools",
+      "curioTypes": [
+        "Lurker",
+        "Foul air",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Blue ice cave",
+      "look": "the walking ground is the rippled ice floor of a cave; behind it clear blue ice walls with stones and bones frozen inside, icicles hanging in ranks",
+      "curioTypes": [
+        "Spring",
+        "Lucky find",
+        "Harvest",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Serac maze",
+      "look": "the walking ground is a narrow snow lane between ice towers; behind it leaning towers of cracked blue ice, slime trailing down their faces",
+      "curioTypes": [
+        "Rockfall",
+        "Barrier",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Meltwater shaft",
+      "look": "the walking ground is a ledge of wet ice; behind it a round shaft in the glacier with meltwater pouring down it, green slime in the spray",
+      "curioTypes": [
+        "Spring",
+        "Foul air",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Rope ledge",
+      "look": "the walking ground is a narrow ledge cut in the crevasse wall; behind it the blue ice face with old ropes and pitons hanging down it, the crack dropping away at the side",
+      "curioTypes": [
+        "Rockfall",
+        "Arms cache",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Survey camp",
+      "look": "the walking ground is packed snow by a camp; behind it two snow-heavy tents and a cooking tripod, a sled of tools, crevasse marker flags",
+      "curioTypes": [
+        "Storage",
+        "Arms cache",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bone shelf",
+      "look": "the walking ground is a shelf of frozen grit; behind it piles of half-dissolved bones and acid-eaten wood, glistening green pools in hollows of the ice",
+      "curioTypes": [
+        "Harvest",
+        "Lurker",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Glistening grotto",
+      "look": "the walking ground is a floor of ice crusted with dried slime; behind it a wide grotto with pools of green ooze glowing faintly, drips falling from the roof",
+      "curioTypes": [
+        "Foul air",
+        "Cabinet",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "The sinkhole",
+      "look": "the walking ground is a broad rim of slimy ice; behind it a great round sinkhole in the glacier, ooze dripping from every edge into a dark green pit below the back rim",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Ice cathedral",
+      "look": "the walking ground is the smooth floor of a huge ice cavern; behind it soaring columns of blue ice and a vaulted roof, slime hanging from it in long strands",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {}
 }

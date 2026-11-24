@@ -1,360 +1,372 @@
 {
- "locationType": "Waterside",
- "enemy": "Skeletons",
- "location": "The wreck shore",
- "curios": [
-  {
-   "name": "Barnacled pay chest",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "small",
-   "look": "a squat oak pay chest with iron corners, crusted all over with barnacles and dried weed, a rusted lock on its front, sitting on a broken grave marker",
-   "opened": "the same barnacled chest on the broken marker with its lid prised open, empty inside",
-   "skills": [
-    "Roguery",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Skeleton hugging a box",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a sailor's skeleton in a rotted blue naval coat slumped against a rusted round shield, a small sealed box clutched in its bony arms",
-   "opened": "the same skeleton slumped against the shield, its bony arms now empty and fallen open",
-   "skills": [
-    "Spirit",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Survivor under a fallen yard",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "large",
-   "look": "a broad, muscular bare-chested man lying pinned on his back under a heavy broken ship's yard-arm and its tangled rigging, one arm free, face turned away under salt-stiff hair",
-   "opened": "the same broken yard-arm levered aside on a block, the rigging cut, nobody beneath it",
-   "skills": [
-    "Athletics",
-    "Crafting",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Necromancer's apprentice",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a hooded grey robe open at the neckline, kneeling in a small ring of stones that glow green, both hands on a skull in her lap, hood shading her face",
-   "opened": "the same woman kneeling in the stone ring, the green glow gone, her wrists roped behind her and her ankles tied, a cloth gag in her mouth, the skull rolled away",
-   "skills": [
-    "Magic",
-    "Roguery",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Green bronze cannon",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "an old ship's cannon of bronze gone green with verdigris lying tipped on its side off a broken wooden carriage, shells and weed stuck in its mouth",
-   "opened": "the same broken wooden carriage with the cannon gone, only a few green flakes and shells on it",
-   "skills": [
-    "Smithing",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Spar and rope heap",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a heap of broken ship's spars, big coils of tarred rope and folded torn sailcloth piled against a barrel",
-   "opened": "the same barrel with only a few broken spar ends and a frayed rope end left beside it",
-   "skills": [
-    "Crafting",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Captain's chart table",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a short-legged ship's chart table with a brass rim, rolled sea charts, a brass sextant in an open case and a closed spyglass on its top",
-   "opened": "the same chart table with the sextant case empty and the charts scattered, the spyglass gone",
-   "skills": [
-    "Lore",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Sailcloth awning on oars",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "large",
-   "look": "a patched sailcloth awning rigged over four oars stuck in the sand, a bedroll and a small fire of ship timbers under it, a tin kettle on the coals",
-   "opened": "the same sailcloth awning on its oars, the fire burned out to ash, the bedroll rolled up",
-   "skills": [
-    "Survival",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Shield-pile cairn",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "large",
-   "look": "a man-high cairn of rusted round shields and dented helmets stacked loosely, leaning badly to one side, bones jammed between them",
-   "opened": "the same shields and helmets pulled down and spread flat on the sand, nothing left standing",
-   "skills": [
-    "Athletics",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Admiral's grave marker",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Blessing",
-   "form": "object",
-   "size": "large",
-   "look": "a tall carved grey stone grave marker with a stone anchor and a laurel wreath on its face, a rusted officer's helm hung on its top, shells laid at its foot",
-   "opened": "the same grave marker with fresh green leaves laid at its foot beside the shells, the helm set straight",
-   "skills": [
-    "Spirit",
-    "Lore",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Bone-chime frame",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "medium",
-   "look": "a crooked driftwood frame hung with dozens of finger bones and teeth on strings, each glowing faint green, a cracked ship's bell hanging in the middle",
-   "opened": "the same driftwood frame with its strings cut, the bones heaped dull and dark on the sand below",
-   "skills": [
-    "Spirit",
-    "Magic",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Hull-rib barricade",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a row of great curved ship's ribs set upright in the sand and lashed together with rusted chain, skulls wedged where they cross",
-   "opened": "the same row of ship's ribs with two of them pulled down flat, the chain hanging loose, a gap through the middle",
-   "skills": [
-    "Athletics",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Shape under a torn sail",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a lumpy shape under a torn grey sail on the sand, bony feet in rotted boots sticking out from one end, a faint green glow under the cloth",
-   "opened": "the same torn sail pulled back over a heap of scattered bones, the glow gone",
-   "skills": [
-    "Spirit",
-    "Melee",
-    "Ranged"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Grey strand",
-   "look": "the walking ground is grey sand strewn with shells; behind it the black hull of a beached warship lying on its side, its broken masts against a grey sky",
-   "curioTypes": [
-    "Lucky find",
-    "Lurker",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Under the hull",
-   "look": "the walking ground is wet sand in the shadow of a hull; behind it the curving barnacled side of a great warship towering up, a hole torn in its planks showing dark decks inside",
-   "curioTypes": [
-    "Save",
-    "Storage",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Inside the hold",
-   "look": "the walking ground is the tilted plank floor of a ship's hold; behind it curved ribs, rotten barrels and grey light falling through holes in the deck above",
-   "curioTypes": [
-    "Storage",
-    "Stash",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bone dunes",
-   "look": "the walking ground is a sandy track; behind it dunes heaped with bone piles and rusted shields, broken grave markers leaning in the marram grass",
-   "curioTypes": [
-    "Rockfall",
-    "Curse",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Sailors' graveyard",
-   "look": "the walking ground is a sandy path between graves; behind it rows of broken wooden grave markers and old anchors set upright, a green glow low among them",
-   "curioTypes": [
-    "Blessing",
-    "Curse",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Reef shelf",
-   "look": "the walking ground is flat black rock at low tide; behind it a jagged reef with the shattered bow of a warship stuck fast on it, grey waves breaking",
-   "curioTypes": [
-    "Lucky find",
-    "Harvest",
-    "Save"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Quarterdeck",
-   "look": "the walking ground is the slanting quarterdeck of a beached warship, filling the bottom quarter from edge to edge; behind it the broken stern rail, a toppled ship's wheel and the grey coast beyond",
-   "curioTypes": [
-    "Cabinet",
-    "Stash",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Shipwrights' slip",
-   "look": "the walking ground is a timber slipway; behind it the bare ribs of a half-built warship on blocks, rusted tools and rope coils left among them",
-   "curioTypes": [
-    "Rest spot",
-    "Storage",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Mast forest",
-   "look": "the walking ground is a sand track; behind it a row of wrecked ships' masts standing at angles out of the shore, tattered sails hanging from their yards",
-   "curioTypes": [
-    "Barrier",
-    "Rockfall",
-    "Lurker",
-    "Blessing"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Beacon rise",
-   "look": "the walking ground is a shingle rise; behind it a squat stone beacon tower with a cold iron fire basket on top, a fisher's hut with a caved-in roof at one side",
-   "curioTypes": [
-    "Rest spot",
-    "Cabinet",
-    "Capture",
-    "Blessing"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Barrow mouth",
-   "look": "the walking ground is a sunken path of grey stone; behind it a grassy burial mound with a stone doorway lit green from inside at one side, grave markers either side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Necromancer's barrow",
-   "look": "the walking ground is the stone floor of a burial chamber; behind it walls of stacked skulls, burial niches at the sides, green fire burning in iron bowls left and right",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Waterside",
+  "enemy": "Skeletons",
+  "location": "The wreck shore",
+  "curios": [
+    {
+      "name": "Barnacled pay chest",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a squat oak pay chest with iron corners, crusted all over with barnacles and dried weed, a rusted lock on its front, sitting on a broken grave marker",
+      "opened": "the same barnacled chest on the broken marker with its lid prised open, empty inside",
+      "skills": [
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Skeleton hugging a box",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a sailor's skeleton in a rotted blue naval coat slumped against a rusted round shield, a small sealed box clutched in its bony arms",
+      "opened": "the same skeleton slumped against the shield, its bony arms now empty and fallen open",
+      "skills": [
+        "Spirit",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Survivor under a fallen yard",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "large",
+      "look": "a broad, muscular bare-chested man lying pinned on his back under a heavy broken ship's yard-arm and its tangled rigging, one arm free, face turned away under salt-stiff hair",
+      "opened": "the same broken yard-arm levered aside on a block, the rigging cut, nobody beneath it",
+      "skills": [
+        "Athletics",
+        "Crafting",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Necromancer's apprentice",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a hooded grey robe open at the neckline, kneeling in a small ring of stones that glow green, both hands on a skull in her lap, hood shading her face",
+      "opened": "the same woman kneeling in the stone ring, the green glow gone, her wrists roped behind her and her ankles tied, a cloth gag in her mouth, the skull rolled away",
+      "skills": [
+        "Magic",
+        "Roguery",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Green bronze cannon",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "an old ship's cannon of bronze gone green with verdigris lying tipped on its side off a broken wooden carriage, shells and weed stuck in its mouth",
+      "opened": "the same broken wooden carriage with the cannon gone, only a few green flakes and shells on it",
+      "skills": [
+        "Smithing",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Spar and rope heap",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a heap of broken ship's spars, big coils of tarred rope and folded torn sailcloth piled against a barrel",
+      "opened": "the same barrel with only a few broken spar ends and a frayed rope end left beside it",
+      "skills": [
+        "Crafting",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Captain's chart table",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a short-legged ship's chart table with a brass rim, rolled sea charts, a brass sextant in an open case and a closed spyglass on its top",
+      "opened": "the same chart table with the sextant case empty and the charts scattered, the spyglass gone",
+      "skills": [
+        "Lore",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Sailcloth awning on oars",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a patched sailcloth awning rigged over four oars stuck in the sand, a bedroll and a small fire of ship timbers under it, a tin kettle on the coals",
+      "opened": "the same sailcloth awning on its oars, the fire burned out to ash, the bedroll rolled up",
+      "skills": [
+        "Survival",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Shield-pile cairn",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high cairn of rusted round shields and dented helmets stacked loosely, leaning badly to one side, bones jammed between them",
+      "opened": "the same shields and helmets pulled down and spread flat on the sand, nothing left standing",
+      "skills": [
+        "Athletics",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Admiral's grave marker",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "large",
+      "look": "a tall carved grey stone grave marker with a stone anchor and a laurel wreath on its face, a rusted officer's helm hung on its top, shells laid at its foot",
+      "opened": "the same grave marker with fresh green leaves laid at its foot beside the shells, the helm set straight",
+      "skills": [
+        "Spirit",
+        "Lore",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Bone-chime frame",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a crooked driftwood frame hung with dozens of finger bones and teeth on strings, each glowing faint green, a cracked ship's bell hanging in the middle",
+      "opened": "the same driftwood frame with its strings cut, the bones heaped dull and dark on the sand below",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Hull-rib barricade",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a row of great curved ship's ribs set upright in the sand and lashed together with rusted chain, skulls wedged where they cross",
+      "opened": "the same row of ship's ribs with two of them pulled down flat, the chain hanging loose, a gap through the middle",
+      "skills": [
+        "Athletics",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Shape under a torn sail",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a lumpy shape under a torn grey sail on the sand, bony feet in rotted boots sticking out from one end, a faint green glow under the cloth",
+      "opened": "the same torn sail pulled back over a heap of scattered bones, the glow gone",
+      "skills": [
+        "Spirit",
+        "Melee",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Grey strand",
+      "look": "the walking ground is grey sand strewn with shells; behind it the black hull of a beached warship lying on its side, its broken masts against a grey sky",
+      "curioTypes": [
+        "Lucky find",
+        "Lurker",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Under the hull",
+      "look": "the walking ground is wet sand in the shadow of a hull; behind it the curving barnacled side of a great warship towering up, a hole torn in its planks showing dark decks inside",
+      "curioTypes": [
+        "Save",
+        "Storage",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Inside the hold",
+      "look": "the walking ground is the tilted plank floor of a ship's hold; behind it curved ribs, rotten barrels and grey light falling through holes in the deck above",
+      "curioTypes": [
+        "Storage",
+        "Stash",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Bone dunes",
+      "look": "the walking ground is a sandy track; behind it dunes heaped with bone piles and rusted shields, broken grave markers leaning in the marram grass",
+      "curioTypes": [
+        "Rockfall",
+        "Curse",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sailors' graveyard",
+      "look": "the walking ground is a sandy path between graves; behind it rows of broken wooden grave markers and old anchors set upright, a green glow low among them",
+      "curioTypes": [
+        "Blessing",
+        "Curse",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Reef shelf",
+      "look": "the walking ground is flat black rock at low tide; behind it a jagged reef with the shattered bow of a warship stuck fast on it, grey waves breaking",
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Quarterdeck",
+      "look": "the walking ground is the slanting quarterdeck of a beached warship, filling the bottom quarter from edge to edge; behind it the broken stern rail, a toppled ship's wheel and the grey coast beyond",
+      "curioTypes": [
+        "Cabinet",
+        "Stash",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Shipwrights' slip",
+      "look": "the walking ground is a timber slipway; behind it the bare ribs of a half-built warship on blocks, rusted tools and rope coils left among them",
+      "curioTypes": [
+        "Rest spot",
+        "Storage",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Mast forest",
+      "look": "the walking ground is a sand track; behind it a row of wrecked ships' masts standing at angles out of the shore, tattered sails hanging from their yards",
+      "curioTypes": [
+        "Barrier",
+        "Rockfall",
+        "Lurker",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Beacon rise",
+      "look": "the walking ground is a shingle rise; behind it a squat stone beacon tower with a cold iron fire basket on top, a fisher's hut with a caved-in roof at one side",
+      "curioTypes": [
+        "Rest spot",
+        "Cabinet",
+        "Capture",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Barrow mouth",
+      "look": "the walking ground is a sunken path of grey stone; behind it a grassy burial mound with a stone doorway lit green from inside at one side, grave markers either side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Necromancer's barrow",
+      "look": "the walking ground is the stone floor of a burial chamber; behind it walls of stacked skulls, burial niches at the sides, green fire burning in iron bowls left and right",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {}
 }

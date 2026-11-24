@@ -1,0 +1,374 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Tribesmen",
+  "location": "The ancestors' hunting grounds",
+  "curios": [
+    {
+      "name": "Coins in a hollow tusk",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a hollow mammoth tusk lying on its side, its open end stuffed with coins, shell beads and copper rings",
+      "opened": "the same hollow tusk lying on its side, its open end empty",
+      "skills": [
+        "Crafting",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Box in a woven fish trap",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a big woven willow fish trap like a cone lying on moss, a small sealed box caught inside it",
+      "opened": "the same woven fish trap lying on the moss with its end untied, empty",
+      "skills": [
+        "Nature",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Hunter waiting for the hunt",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad hairy-chested man with painted arms sitting on a log with his back half turned, a hide pack and a coil of rope beside him",
+      "opened": "the same log with the coil of rope left on it, nobody there",
+      "skills": [
+        "Survival",
+        "Leadership",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Huntress asleep on a fur",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a short hide wrap asleep on a spread bear fur beside a burned-out fire, one arm under her head, eyes closed, mouth open",
+      "opened": "the same fit woman sitting on the bear fur with her wrists roped together in front and her ankles tied",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Spirit bison skull",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a huge bison skull lying on the grass, its great curved horns glowing a cold pale blue",
+      "opened": "the same bison skull with both glowing horns sawn off, bone dust on the grass",
+      "skills": [
+        "Crafting",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Elk on a carry-pole",
+      "holds": [
+        "goods"
+      ],
+      "type": "Forage",
+      "form": "object",
+      "size": "large",
+      "look": "a big fresh-killed elk lashed by its legs to a long carry-pole resting on two forked sticks",
+      "opened": "the same carry-pole on its forked sticks, bare, the cut lashings hanging",
+      "skills": [
+        "Cooking",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Carved ancestor log",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a short upright log carved with a calm ancestor face, gifts at its foot: a carved amulet, a beaded pouch and a bowl of berries",
+      "opened": "the same ancestor log with only the bowl of berries at its foot",
+      "skills": [
+        "Spirit",
+        "Artistry",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Sweat lodge frame",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a small dome of bent poles covered with hides, steam leaking from its door flap, hot stones heating in a fire pit before it",
+      "opened": "the same hide dome with its door flap open, the fire pit cold",
+      "skills": [
+        "Spirit",
+        "Doctor",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Wolf-dogs on a chain stake",
+      "holds": [
+        "injure"
+      ],
+      "type": "Beast",
+      "form": "object",
+      "size": "medium",
+      "look": "two big grey wolf-dogs with glowing eyes chained to a single thick iron stake, hackles up and teeth bared",
+      "opened": "the same iron stake with its chain slack, the two wolf-dogs lying asleep beside it",
+      "skills": [
+        "Animal Handling",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Pole of the great hunts",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "large",
+      "look": "a tall pole painted in red and black bands, hung with eagle feathers, knotted tally cords and small animal skulls",
+      "opened": "the same painted pole with its tally cords cut and its feathers taken",
+      "skills": [
+        "Spirit",
+        "Leadership",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Rotting meat rack",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "large",
+      "look": "a pole drying rack hung with strips of rotten green meat, thick with flies, a dark stain on the ground under it",
+      "opened": "the same pole rack stripped bare, the rotten meat burned in a heap of ash",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Mammoth-rib gate",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "two huge mammoth ribs crossed and lashed together with sinew, bone fetishes hung from the join, a gate tied shut between them",
+      "opened": "the same mammoth ribs untied and leaned apart, a way open between them",
+      "skills": [
+        "Crafting",
+        "Spirit",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Figure-four deadfall",
+      "holds": [
+        "wound"
+      ],
+      "type": "Deadfall",
+      "form": "object",
+      "size": "large",
+      "look": "a heavy log propped up at one end on a carved figure-four trigger stick, a patch of bait grass under it",
+      "opened": "the same heavy log dropped flat on the ground, the trigger sticks scattered",
+      "skills": [
+        "Survival",
+        "Nature",
+        "Crafting"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Hunt trail",
+      "look": "the walking ground is a trodden earth trail; behind it tall spirit pines with antlers caught in their branches, huge hoof tracks in the earth at the sides",
+      "curioTypes": [
+        "Lucky find",
+        "Deadfall",
+        "Forage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Spirit plains",
+      "look": "the walking ground is short grass; behind it rolling plains of tall silver grass under a vast starry daytime sky, a herd of ghostly bison far off",
+      "curioTypes": [
+        "Harvest",
+        "Beast",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Painted pole circle",
+      "look": "the walking ground is beaten earth; behind it a ring of tall painted poles with feathers and skulls, a fire pit at its centre",
+      "curioTypes": [
+        "Blessing",
+        "Shrine",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hide hut village",
+      "look": "the walking ground is trodden earth between huts; behind it round hide huts on poles with smoke holes, drying racks and dogs",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Drum ground",
+      "look": "the walking ground is flattened grass; behind it great war drums on stands under a wooden roof, painted hides hung at the sides",
+      "curioTypes": [
+        "Blessing",
+        "Hire",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Hunters' camp",
+      "look": "the walking ground is a fireside clearing; behind it lean-tos of hide and pole, carcasses hung to drain, spears stacked",
+      "curioTypes": [
+        "Forage",
+        "Capture",
+        "Beast"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Ford of the elk",
+      "look": "the walking ground is a gravel bar along the river; behind it a wide shallow ford with ghostly elk drinking, birches on the far bank",
+      "curioTypes": [
+        "Lucky find",
+        "Rest spot",
+        "Deadfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bone fields",
+      "look": "the walking ground is dry ground strewn with bones; behind it great heaps of old hunt bones, rib arches and horned skulls",
+      "curioTypes": [
+        "Harvest",
+        "Sickness",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Ancestor cliffs",
+      "look": "the walking ground is a stony path under the cliffs; behind it cliffs painted with hunt pictures in red ochre, burial ledges high up",
+      "curioTypes": [
+        "Shrine",
+        "Stash",
+        "Deadfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Thunder herd valley",
+      "look": "the walking ground is churned earth; behind it a valley flattened by a passing herd, broken trees and tracks as big as wagons",
+      "curioTypes": [
+        "Beast",
+        "Forage",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Chieftain's longhall",
+      "look": "the walking ground is trodden earth before the hall; behind it a long timber hall roofed with hides, its doors carved with animals, painted poles flanking it, open ground at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "The great kill",
+      "look": "the walking ground is flattened grass round a fallen beast; behind it the huge body of a slain spirit mammoth lying against the hill, spears in its side, open ground at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {
+    "Beast": "an ill-tempered tame animal in the way: chained wolf-dogs (injure; neither a trap nor a nest of vermin)"
+  }
+}

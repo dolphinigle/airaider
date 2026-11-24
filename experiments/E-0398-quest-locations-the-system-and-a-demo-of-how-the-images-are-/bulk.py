@@ -23,6 +23,25 @@ def key(im):
     out[..., 0] = np.where(edge, r - spill * 0.8, r); out[..., 2] = np.where(edge, b - spill * 0.8, b)
     return Image.fromarray(np.dstack([np.clip(out, 0, 255), alpha * 255]).astype(np.uint8), 'RGBA'), alpha
 
+def cellmasks(al):
+    """Each cell's pixels: the sheet's shapes (8-connected, alpha > 0.08), each given to the cell holding most of its mass,
+    so a prop that crosses its quadrant's line stays whole and never takes a slice of its neighbour (v34: ~40% crossed).
+    A shape spread over two cells (two props touching) is split on the quadrant lines."""
+    from scipy import ndimage
+    H, W = al.shape
+    lab, n = ndimage.label(al > 0.08, structure=np.ones((3, 3)))
+    qid = (np.arange(H)[:, None] >= H // 2).astype(int) * 2 + (np.arange(W)[None, :] >= W // 2).astype(int)
+    owner = np.full(n + 1, -1)
+    if n:
+        counts = np.zeros((n + 1, 4))
+        for q in range(4): counts[:, q] = np.bincount(lab[qid == q].ravel(), minlength=n + 1)
+        tot = counts.sum(1); best = counts.argmax(1)
+        ok = counts[np.arange(n + 1), best] >= 0.7 * np.maximum(tot, 1)
+        owner = np.where(ok, best, -1); owner[0] = -1
+    cell = np.where(lab > 0, owner[lab], -1)
+    cell = np.where((lab > 0) & (cell < 0), qid, cell)  # split shapes: by quadrant
+    return {(r, c): cell == r * 2 + c for r in (0, 1) for c in (0, 1)}
+
 def enemies(t):
     base = os.path.join(HERE, 'bulk', t)
     return [(e, os.path.join(base, e)) for e in sorted(os.listdir(base)) if os.path.isdir(os.path.join(base, e, 'raw'))]
@@ -32,28 +51,34 @@ def cut(t):
         raw, C = os.path.join(d, 'raw'), os.path.join(d, 'cut'); os.makedirs(C, exist_ok=True)
         loc = json.load(open(os.path.join(HERE, 'curios/out', t, e + '.json'))); by = {c['name']: c for c in loc['curios']}
         rp = os.path.join(C, 'report.json'); report = json.load(open(rp)) if os.path.exists(rp) else {'curios': {}, 'rooms': {}}
+        if report.get('cutv') != 2: report['curios'] = {}; report['cutv'] = 2  # v2: cut by shapes, not by fixed quadrants
         for sh in json.load(open(os.path.join(raw, 'sheets.json'))):
             f = os.path.join(raw, sh['id'] + '.png')
             if not os.path.exists(f) or (sh['top'] in report['curios']): continue
             im = Image.open(f).convert('RGBA'); W, H = im.size
+            al = np.asarray(im)[..., 3] / 255.0
+            if al.min() > 0.08: im, al = key(im)  # not drawn transparent: key the magenta
+            cells = cellmasks(al)
             for row, name in [(0, sh['top']), (1, sh['bottom'])]:
                 if not name: continue
-                cells = []
-                for col in (0, 1):
-                    q = im.crop((col * W // 2, row * H // 2, (col + 1) * W // 2, (row + 1) * H // 2))
-                    al = np.asarray(q)[..., 3] / 255.0
-                    if al.min() > 0.08: q, al = key(q)  # not drawn transparent: key the magenta
-                    ys, xs = np.where(al > 0.5)
-                    touch = bool(len(xs)) and bool(xs.min() < 3 or ys.min() < 3 or xs.max() > q.size[0] - 4 or ys.max() > q.size[1] - 4)
-                    cells.append((q, (int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())) if len(xs) else None, touch))
-                boxes = [c[1] for c in cells if c[1]]
-                if not boxes: report['curios'][name] = {'empty': True, 'sheet': sh['id'], 'row': row}; continue
-                x0, y0 = max(0, min(b[0] for b in boxes) - 6), max(0, min(b[1] for b in boxes) - 6)
-                x1, y1 = max(b[2] for b in boxes) + 6, max(b[3] for b in boxes) + 6
-                out = {'sheet': sh['id'], 'row': row, 'crop': [x0, y0, x1, y1], 'sheetSize': [W, H], 'size': by[name]['size'], 'box': [x1 - x0, y1 - y0]}
-                for (q, b, touch), st in zip(cells, ['closed', 'open']):
+                ms = [cells[(row, 0)], cells[(row, 1)]]
+                boxes = []
+                for m in ms:
+                    ys, xs = np.where(m & (al > 0.5))
+                    boxes.append((int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())) if len(xs) else None)
+                # one shared box for both states, x measured from each cell's column (the open cell is offset by W/2)
+                bs = [(b[0] - k * (W // 2), b[1], b[2] - k * (W // 2), b[3]) for k, b in enumerate(boxes) if b]
+                if not bs: report['curios'][name] = {'empty': True, 'sheet': sh['id'], 'row': row}; continue
+                x0, y0 = min(b[0] for b in bs) - 6, max(0, min(b[1] for b in bs) - 6)
+                x1, y1 = max(b[2] for b in bs) + 7, min(H, max(b[3] for b in bs) + 7)
+                out = {'sheet': sh['id'], 'row': row, 'crop': [x0, y0, x1, y1], 'abs': True, 'sheetSize': [W, H], 'size': by[name]['size'], 'box': [x1 - x0, y1 - y0]}
+                arr = np.asarray(im).copy()
+                for k, (m, b, st) in enumerate(zip(ms, boxes, ['closed', 'open'])):
+                    a2 = arr.copy(); a2[..., 3] = np.where(m, a2[..., 3], 0)
                     fn = f'curio-{slug(name)}-{st}.png'
-                    q.crop((x0, y0, x1, y1)).save(os.path.join(C, fn))
+                    o = k * (W // 2)
+                    Image.fromarray(a2, 'RGBA').crop((x0 + o, y0, x1 + o, y1)).save(os.path.join(C, fn))  # PIL pads outside the sheet
+                    touch = bool(b) and (b[0] < 3 or b[1] < 3 or b[2] > W - 4 or b[3] > H - 4)  # only the sheet's outer edge cuts a prop now
                     out[st] = {'file': fn, 'empty': b is None, 'touches_edge': touch}
                 report['curios'][name] = out
         for f in sorted(os.listdir(raw)):
@@ -82,8 +107,13 @@ def mapread(t):
             for s in json.load(open(pf))['sources']:
                 X, Y = s['x'] * W, s['y'] * H
                 row, col = int(Y >= H / 2), int(X >= W / 2)
-                if row != c['row']: continue
-                lx, ly = X - col * W / 2 - x0, Y - row * H / 2 - y0
+                # v2 crops are in sheet pixels; a source just over the line belongs to the cell whose crop holds it
+                if not c.get('abs'):
+                    if row != c['row']: continue
+                    lx, ly = X - col * W / 2 - x0, Y - row * H / 2 - y0
+                else:  # v2: x from the cell's column, y from the sheet's top; the source must lie in this curio's box
+                    lx, ly = X - col * W / 2 - x0, Y - y0
+                    if not (0 <= lx <= cw and 0 <= ly <= ch): continue
                 n = {**s, 'x': round(lx / cw, 4), 'y': round(ly / ch, 4), 'w': round(s['w'] * W / cw, 4), 'h': round(s['h'] * H / ch, 4)}
                 if -0.05 <= n['x'] <= 1.05 and -0.05 <= n['y'] <= 1.05: got['closed' if col == 0 else 'open'].append(n)
             for st in ('closed', 'open'):

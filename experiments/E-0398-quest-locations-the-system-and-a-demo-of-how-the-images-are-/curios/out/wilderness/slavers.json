@@ -1,0 +1,397 @@
+{
+  "locationType": "Wilderness",
+  "enemy": "Slavers",
+  "location": "The netting woods",
+  "curios": [
+    {
+      "name": "Price board and takings box",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a blank wooden price board on two legs at a forest roadside, a row of empty iron collars hung on pegs along its top edge, a small iron-bound cash box padlocked to its foot",
+      "opened": "the same price board on its two legs, the collars still on their pegs, the cash box at its foot hanging open and empty, its padlock broken",
+      "skills": [
+        "Roguery",
+        "Negotiation",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Coffer in a dropped saddlebag",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "look": "a fat leather saddlebag lying in a clump of tall bracken, its flap half open on a small sealed iron-cornered coffer",
+      "opened": "the same clump of bracken flattened, the saddlebag lying open and empty, the coffer gone",
+      "skills": [
+        "Survival",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Cage wagon of the sold",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a wooden cage wagon on four spoked wheels with thick oak bars and a padlocked door at its left end, a fit woman in a plain work shirt and breeches and a plain iron collar sitting inside with her arms round her knees, her face hidden by her hair",
+      "opened": "the same cage wagon with its barred door swung open and the padlock hanging broken, a little straw on its floor, nobody inside",
+      "skills": [
+        "Roguery",
+        "Smithing",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Thrall at the water bucket",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad muscular bare-chested man in rough work trousers and a plain iron collar kneeling by a wooden water bucket, a carrying yoke laid on the ground beside him, his face turned away under shaggy hair",
+      "opened": "the same wooden bucket and carrying yoke on the ground, an opened iron collar left beside them, nobody there",
+      "skills": [
+        "Negotiation",
+        "Leadership",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Dozing hound-keeper",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a muscular man in a sleeveless hide jerkin asleep sitting on an upturned crate, head tipped back, eyes closed, mouth open in a snore, a coiled leash and a bone whistle on a cord in his lap",
+      "opened": "the same muscular man now awake, sitting on the crate with his wrists roped together in front of him, the leash and whistle on the ground",
+      "skills": [
+        "Roguery",
+        "Animal Handling",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Half-sawn ironwood bole",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a thick bole of dark ironwood on two trestles, half sawn into square cage bars, curls of reddish shavings heaped beneath it",
+      "opened": "the same trestles with the bole sawn through and its dark heartwood taken, only shavings left beneath",
+      "skills": [
+        "Crafting",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Captives' bundles",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of travellers' packs, bedrolls, cloaks and cloth bundles taken off the netted, piled against a wooden crate under a patched tarp",
+      "opened": "the same crate with the tarp folded on it, the packs gone, one empty sack left",
+      "skills": [
+        "Tailoring",
+        "Survival",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Net-master's chest",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a squat leather-covered camp chest with brass corners and a padlock, a folded hunting map and a silver hip flask on its lid, a coil of fine silk net cord beside it",
+      "opened": "the same camp chest with its lid thrown back, empty inside, the flask and map gone",
+      "skills": [
+        "Lore",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Takers' stew fire",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a low fire in a ring of stones, a big dented iron kettle of stew hung on a tripod, a stack of wooden bowls and a log seat beside it",
+      "opened": "the same stone ring with the fire down to embers, the kettle scraped empty, the bowls used and stacked",
+      "skills": [
+        "Cooking",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Hound pens",
+      "holds": [
+        "injure"
+      ],
+      "type": "Kennel",
+      "form": "object",
+      "size": "large",
+      "look": "a row of three low plank kennels with wire-mesh fronts, big lean hounds in spiked leather collars snarling behind the mesh, gnawed bones in front",
+      "opened": "the same three kennels with their mesh fronts latched shut, the hounds lying quiet inside, a few meat scraps on the ground",
+      "skills": [
+        "Animal Handling",
+        "Cooking",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Rack of weighted nets",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "large",
+      "look": "a tall wooden rack hung with weighted throwing nets and coils of rope, a barrel of short oak cudgels standing at its foot",
+      "opened": "the same rack half bare, two nets left on it and only a few cudgels in the barrel",
+      "skills": [
+        "Tailoring",
+        "Ranged",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Rotting bait box",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "a big open wooden box of rotting meat scraps and offal used to bait the hounds, flies thick over it, a dented pail beside it",
+      "opened": "the same wooden box emptied and scraped out, its lid nailed shut, the pail upturned",
+      "skills": [
+        "Doctor",
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Overturned wagon bed",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a heavy wooden wagon bed lying on its side, its loose wheels propped against it and sharpened stakes driven into the ground in front",
+      "opened": "the same wagon bed dragged round end-on, the stakes pulled out and lying in a heap, a clear gap beside it",
+      "skills": [
+        "Athletics",
+        "Crafting",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Spring net snare",
+      "holds": [
+        "wound"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "look": "a springy bent pole lashed down to a stout stake, a weighted rope net spread flat over a patch of leaf litter at its foot, a trip cord pegged across the leaves",
+      "opened": "the same stake with its pole sprung upright and harmless, the rope net hanging empty from its tip",
+      "skills": [
+        "Survival",
+        "Nature",
+        "Roguery"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Forest road",
+      "look": "the walking ground is a rutted forest road; behind it tall oaks and beeches, a cage wagon with its shafts down drawn up against the trees at one side",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Trap",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Snare line",
+      "look": "the walking ground is a narrow deer path; behind it birch trunks strung with snare cords and bent saplings, an empty net hanging at one side",
+      "curioTypes": [
+        "Trap",
+        "Arms cache",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Netting glade",
+      "look": "the walking ground is trampled ferns; behind it a sunlit glade under tall oaks, drying nets hung between the trunks, a pile of cut stakes",
+      "curioTypes": [
+        "Arms cache",
+        "Harvest",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Kennel run",
+      "look": "the walking ground is muddy earth scattered with straw; behind it a fenced dog run of split rails, plank kennels along its back fence, gnawed bones in the mud",
+      "curioTypes": [
+        "Kennel",
+        "Capture",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Wagon halt",
+      "look": "the walking ground is a wide muddy layby off the road; behind it cage wagons drawn up nose to tail, tarps over some of the cages, draught horses tethered under the trees",
+      "curioTypes": [
+        "Rescue",
+        "Storage",
+        "Kennel",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Stew camp",
+      "look": "the walking ground is packed earth; behind it a ring of log benches round a cookfire with kettles on tripods, canvas lean-tos among the trees",
+      "curioTypes": [
+        "Rest spot",
+        "Capture",
+        "Storage",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sawpit",
+      "look": "the walking ground is sawdust-strewn earth; behind it a timber sawpit with a log across it, stacked ironwood logs and a half-built cage of bars",
+      "curioTypes": [
+        "Harvest",
+        "Rescue",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Watering stream",
+      "look": "the walking ground is a gravel bank; behind it a shallow stream between mossy boulders, buckets and a yoke left on the far bank",
+      "curioTypes": [
+        "Hire",
+        "Sickness",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bracken hollow",
+      "look": "the walking ground is a damp path through a dip; behind it chest-high bracken and fallen birches, a broken cartwheel half sunk in the ferns",
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Sickness",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Thralls' lean-tos",
+      "look": "the walking ground is bare packed earth; behind it rough lean-tos of branches and sacking with thin bedrolls under them, a split-rail pen at one side",
+      "curioTypes": [
+        "Hire",
+        "Sickness",
+        "Rescue",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Roadside holding yard",
+      "look": "the walking ground is the trodden earth of a holding yard beside the road; behind it a tall log stockade with pens of split rails along it, a raised plank auction block with steps at the right side, oak trunks rising behind the stockade",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hunt lodge porch",
+      "look": "the walking ground is the broad plank porch of a log hunting lodge, running edge to edge; behind it the lodge's log wall with antlers above a wide door, lit windows, coiled nets and hound leashes hung on pegs",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {
+    "Kennel": "the takers' hounds penned or leashed: a bite for whoever comes near (natural, not a rigged weapon)"
+  }
+}

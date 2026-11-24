@@ -1,0 +1,393 @@
+{
+  "locationType": "Wastes",
+  "enemy": "Slavers",
+  "location": "The slavers' camp",
+  "curios": [
+    {
+      "name": "Saddlebags of coin",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a pair of heavy tooled-leather saddlebags slung over a camel saddle on the sand, gold coins glinting at one loose buckle",
+      "opened": "the same camel saddle with the saddlebags hanging open and empty",
+      "skills": [
+        "Roguery",
+        "Negotiation",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Coffer by a buried wheel",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "the top of a wooden wagon wheel sticking up out of a sand ripple, a small sealed coffer half uncovered in the sand beside it",
+      "opened": "the same half-buried wheel with a dug hollow in the sand beside it, the coffer gone",
+      "skills": [
+        "Survival",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Shade cage",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a low cage of lashed bamboo poles under a ragged sun-cloth, a fit woman in a sand-coloured head wrap, a loose work tunic and trousers and a plain iron collar sitting inside with her knees drawn up, her face shaded",
+      "opened": "the same bamboo cage under its sun-cloth with its door cut open, a water gourd on its floor, nobody there",
+      "skills": [
+        "Roguery",
+        "Crafting",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Camp guard sick of the trade",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad muscular dark-skinned man in a loose open vest and desert trousers sitting on a rolled carpet beside a camel saddle, his forearms on his knees, his face shaded by his head cloth",
+      "opened": "the same rolled carpet and camel saddle with a head cloth left on the carpet, nobody there",
+      "skills": [
+        "Negotiation",
+        "Leadership",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Pen-master asleep on a litter",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "large",
+      "look": "a fit woman in a loose silk desert robe asleep on a cushioned camel litter set on the sand, head tipped back, eyes closed, mouth open, a big ring of keys on her belt",
+      "opened": "the same woman sitting up on the litter, awake, her wrists roped together in front of her, the key ring on the cushions",
+      "skills": [
+        "Roguery",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Lightning glass in the sand",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "small",
+      "look": "a knee-high twisted tube of glassy green fused sand sticking up out of a little sand mound where lightning struck",
+      "opened": "the same sand mound with the glass tube broken off at its base, a few green shards left",
+      "skills": [
+        "Mining",
+        "Nature",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Kneeling pack camel",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a kneeling camel laden with bulging sacks of salt and dates on a wooden pack frame, its lead rope pegged in the sand",
+      "opened": "the same kneeling camel unloaded, its pack frame empty, chewing",
+      "skills": [
+        "Animal Handling",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Thralls' hidden prayer cairn",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "small",
+      "look": "a knee-high stack of flat stones, a little clay sun idol on its top, a silver bracelet tucked among offering pebbles at its foot",
+      "opened": "the same stone stack with the clay idol on top, the silver bracelet gone from the pebbles",
+      "skills": [
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Camp well",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "large",
+      "look": "a round stone well-head with a wooden winch frame over it, a leather bucket of clear water on its rim, damp sand round its foot",
+      "opened": "the same well-head with the bucket drawn up empty and the winch rope slack",
+      "skills": [
+        "Survival",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Scorpion saddle",
+      "holds": [
+        "injure"
+      ],
+      "type": "Vermin",
+      "form": "object",
+      "size": "small",
+      "look": "an old cracked leather camel saddle lying on the sand, black scorpions crawling out from under its edge",
+      "opened": "the same cracked saddle flipped over, nothing under it but sand",
+      "skills": [
+        "Nature",
+        "Alchemy",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Caravan drum",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "medium",
+      "look": "a big round drum with a goatskin head on a carved wooden stand, two padded sticks crossed on its top, red tassels on its rim",
+      "opened": "the same drum on its stand, its sticks laid on the sand at its foot",
+      "skills": [
+        "Artistry",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Brackish trough",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "large",
+      "look": "a long stone trough of green brackish water, flies over it, a dead lizard floating on its scum",
+      "opened": "the same stone trough drained and scrubbed dry",
+      "skills": [
+        "Doctor",
+        "Alchemy",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Thorn-and-tailboard wall",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "two wagon tailboards roped together into a low wall, dry thorn brush heaped high against them",
+      "opened": "the same tailboards untied and swung apart, the thorn brush dragged aside",
+      "skills": [
+        "Crafting",
+        "Athletics",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Reed-mat pit",
+      "holds": [
+        "wound"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "look": "a dark pit under a thin mat of woven reeds dusted with sand, the mat's middle sagging",
+      "opened": "the same pit with its reed mat pulled back to one side, the pit plain to see",
+      "skills": [
+        "Survival",
+        "Roguery"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Dune track",
+      "look": "the walking ground is a hard-packed caravan track; behind it tall wind-rippled dunes under a white sky, a stone cairn marking the way",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Trap",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "The camp well",
+      "look": "the walking ground is trodden sand round the well; behind it date palms, a mud-brick water trough and a tattered awning on poles",
+      "curioTypes": [
+        "Spring",
+        "Sickness",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Camel lines",
+      "look": "the walking ground is dung-strewn sand; behind it kneeling camels in a row tethered to a long rope, saddles stacked at one side",
+      "curioTypes": [
+        "Storage",
+        "Stash",
+        "Vermin",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Takers' tents",
+      "look": "the walking ground is sand laid with rugs; behind it striped tents with their flaps tied back, cushions inside, brass coffee pots on a brazier",
+      "curioTypes": [
+        "Capture",
+        "Hire",
+        "Stash",
+        "War cry"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Thrall pens",
+      "look": "the walking ground is bare sand; behind it pens of lashed poles under sun-cloths along a low mud wall, clay water bowls on the ground inside",
+      "curioTypes": [
+        "Rescue",
+        "Sickness",
+        "Shrine"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Salt crust",
+      "look": "the walking ground is cracked white salt crust; behind it a glaring salt flat to the horizon, a broken wagon half sunk in it",
+      "curioTypes": [
+        "Harvest",
+        "Lucky find",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Rock arch",
+      "look": "the walking ground is rocky sand; behind it a wind-carved red rock arch, boulders and a few dry thorn bushes",
+      "curioTypes": [
+        "Harvest",
+        "Shrine",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Collar-smith's tent",
+      "look": "the walking ground is sand strewn with iron scale; behind it an open-fronted tent with an anvil, a charcoal forge and racks of new iron collars",
+      "curioTypes": [
+        "Harvest",
+        "Storage",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Dune crest",
+      "look": "the walking ground is the hard lee side of a dune; behind it a tall sand-rippled crest, a row of hobbled horses at one side",
+      "curioTypes": [
+        "Trap",
+        "Vermin",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Palm pool",
+      "look": "the walking ground is reed-fringed mud; behind it a small blue pool ringed by palms, water jars left at its edge",
+      "curioTypes": [
+        "Spring",
+        "War cry",
+        "Hire",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Pen yard",
+      "look": "the walking ground is trampled sand in a holding yard; behind it a ring of mud-brick walls with shaded pens, a raised wooden auction block with steps at the right side under a striped canopy, brass lamps on poles",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Camp master's pavilion",
+      "look": "the walking ground is rugs laid over the sand; behind it a huge silk pavilion with its front tied back, lanterns and cushions inside, two tall palms at the sides",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {
+    "Vermin": "a nest of stinging or biting creatures: hornets, ants, rats, scorpions, eels (the image model refuses rigged weapons, E-0398 v25)"
+  }
+}

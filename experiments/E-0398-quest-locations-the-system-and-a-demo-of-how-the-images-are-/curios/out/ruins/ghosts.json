@@ -1,383 +1,395 @@
 {
- "locationType": "Ruins",
- "enemy": "Ghosts",
- "location": "The plague city",
- "curios": [
-  {
-   "name": "Vinegar bowl of coins",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a frosted stone bowl on a short pillar, filled with dark vinegar, a heap of old coins lying at its bottom",
-   "opened": "the same stone bowl on its pillar with the vinegar poured out and no coins left",
-   "skills": [
-    "Alchemy",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Frosted dead-cart",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a two-wheeled wooden handcart rimed with frost, piled with shrouded bundles, a small iron-bound box wedged among them",
-   "opened": "the same frosted dead-cart with the shrouded bundles laid out neatly beside it, the box gone",
-   "skills": [
-    "Athletics",
-    "Survival",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Woman on a sickbed",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "medium",
-   "look": "an iron sickbed with a frost-crusted blanket, a woman lying on it in a plain linen nightshirt, her face turned aside and hidden by damp hair, a cracked water jug on the floor beside it",
-   "opened": "the same iron sickbed with the blanket thrown back and the bed empty, the water jug refilled on the floor",
-   "skills": [
-    "Doctor",
-    "Alchemy",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Corpse-collector at rest",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad, hairy-chested man with his shirt open sitting on the shafts of an empty handcart, a beaked plague mask pushed up on his head, his face in shadow, heavy gloves in his lap",
-   "opened": "the same handcart with the beaked plague mask and the gloves left on its shafts, nobody there",
-   "skills": [
-    "Negotiation",
-    "Leadership",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Frostbitten looter",
-   "holds": [
-    "captive"
-   ],
-   "type": "Tend",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit woman in a stolen fur cloak slumped sitting against a sack of silver candlesticks, lips blue with cold, eyes closed, frost on her hair and shoulders",
-   "opened": "the same woman sitting against the sack, wrapped in a blanket, her wrists roped together in front of her",
-   "skills": [
-    "Doctor",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Rimed plague bell",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a cracked bronze bell lying on its side, its inside crusted thick with pale blue frost that glows faintly",
-   "opened": "the same cracked bronze bell on its side, its inside scraped clean of the blue frost",
-   "skills": [
-    "Alchemy",
-    "Magic",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Herb-seller's shuttered stall",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a wooden market stall with its shutters half down, bunches of dried lavender and rosemary hanging from its eaves, sacks of herbs and rolls of linen on its counter",
-   "opened": "the same market stall with its shutters up and its counter bare, a few dry sprigs left hanging",
-   "skills": [
-    "Nature",
-    "Alchemy",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Beaked mask on a coat stand",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a tall wooden coat stand draped with a long waxed black coat, a beaked plague mask hung on its top, a leather satchel of stoppered vials hung below",
-   "opened": "the same coat stand with the black coat and the mask still on it, the satchel gone",
-   "skills": [
-    "Doctor",
-    "Alchemy",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Juniper smoke brazier",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "medium",
-   "look": "an iron fire basket on legs burning juniper boughs with sweet grey smoke, two wooden benches drawn up beside it, a kettle on a hook",
-   "opened": "the same iron fire basket burned down to warm grey ash, the benches pushed back, the kettle empty",
-   "skills": [
-    "Cooking",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Frost-split chimney stack",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "large",
-   "look": "a tall broken brick chimney stack standing alone on its base, split by frost and leaning out over its footing, bricks hanging loose",
-   "opened": "the same chimney stack knocked down into a low heap of bricks on its base",
-   "skills": [
-    "Athletics",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Votive candle stand",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Blessing",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high iron votive stand with rows of cold unlit white candles, many of them toppled, a wooden box of new candles under it",
-   "opened": "the same iron votive stand with every candle set upright and burning, the candle box empty",
-   "skills": [
-    "Spirit",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Heap of plague bedding",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Sickness",
-   "form": "object",
-   "size": "medium",
-   "look": "a heap of stained straw mattresses and grey blankets piled up, flies frozen still in the frost on it",
-   "opened": "the same heap burned down to a flat ring of grey ash",
-   "skills": [
-    "Doctor",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Boarded quarantine barricade",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "old doors and planks nailed onto trestles into a tall wall, washed white with lime, frost on the boards, a hand bell hanging from a nail",
-   "opened": "the same boarded barricade with two doors pried off and leaning aside, a gap open through it",
-   "skills": [
-    "Crafting",
-    "Athletics",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Shape behind the sickroom screen",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "large",
-   "look": "a tall folding cloth screen on a wooden frame, frost along its top, the shadow of a long thin figure standing behind the cloth",
-   "opened": "the same folding screen pushed over flat, nothing behind it, the frost melting off its frame",
-   "skills": [
-    "Spirit",
-    "Magic",
-    "Melee"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Bell street",
-   "look": "the walking ground is frosted cobbles; behind it tall narrow houses with their doors nailed shut and washed white, dark windows, a plague bell on an iron bracket at one corner, cold mist low along the walls",
-   "curioTypes": [
-    "Barrier",
-    "Lurker",
-    "Rockfall",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Quarantine gate",
-   "look": "the walking ground is a paved road; behind it the city's inner gate with its doors chained, a guard hut beside it, lime-washed carts left against the wall",
-   "curioTypes": [
-    "Barrier",
-    "Hire",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Frosted market",
-   "look": "the walking ground is a cracked market square; behind it empty stalls under frost-stiff awnings, toppled baskets and a stone market cross",
-   "curioTypes": [
-    "Storage",
-    "Stash",
-    "Sickness"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Hospice ward",
-   "look": "the walking ground is the long stone floor of a hospice; behind it rows of empty iron beds under tall frosted windows, curtains on rails between them",
-   "curioTypes": [
-    "Save",
-    "Lurker",
-    "Cabinet",
-    "Rest spot"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Plague doctor's house",
-   "look": "the walking ground is the tiled floor of a ground-floor surgery; behind it shelves of jars, a cold hearth, a long table with brass instruments, a stair climbing at the left side",
-   "curioTypes": [
-    "Cabinet",
-    "Tend",
-    "Storage",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Lime pits",
-   "look": "the walking ground is a rubble path along the pits' edge; behind it long trenches white with lime, a rough wooden post at their head, carts tipped at one side",
-   "curioTypes": [
-    "Sickness",
-    "Harvest",
-    "Hire",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Chapel of the sick",
-   "look": "the walking ground is the flagstone aisle of a small chapel; behind it toppled candles before a plain altar, pews pushed against the walls, frost on the stone saints",
-   "curioTypes": [
-    "Blessing",
-    "Save",
-    "Rest spot",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Canal quay",
-   "look": "the walking ground is the stone edge of a canal quay; behind it frozen black water, a hump-backed bridge and empty barges iced in",
-   "curioTypes": [
-    "Tend",
-    "Lucky find",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bell tower foot",
-   "look": "the walking ground is the flagstone yard at a bell tower's foot; behind it the tall tower with its door open and the bell rope hanging out, drifting pale lights high in its windows",
-   "curioTypes": [
-    "Harvest",
-    "Blessing",
-    "Lurker",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Overflowing graveyard",
-   "look": "the walking ground is a frosted path through a graveyard; behind it fresh mounds packed between old headstones, a crooked yew and a lantern on a post",
-   "curioTypes": [
-    "Sickness",
-    "Rest spot",
-    "Tend",
-    "Save"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Haunted manor",
-   "look": "the walking ground is the marble floor of a manor's great hall; behind it a sweeping staircase at the right side, a cold fireplace at the left side, frost spreading over the portraits, drifting lights under the ceiling",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Council hall",
-   "look": "the walking ground is the cracked floor of the city's council hall; behind it tall frosted windows, the council's long table at one side with its chairs overturned, a dais at the other side, cold mist hanging low",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Ruins",
+  "enemy": "Ghosts",
+  "location": "The plague city",
+  "curios": [
+    {
+      "name": "Vinegar bowl of coins",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a frosted stone bowl on a short pillar, filled with dark vinegar, a heap of old coins lying at its bottom",
+      "opened": "the same stone bowl on its pillar with the vinegar poured out and no coins left",
+      "skills": [
+        "Alchemy",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Frosted dead-cart",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a two-wheeled wooden handcart rimed with frost, piled with shrouded bundles, a small iron-bound box wedged among them",
+      "opened": "the same frosted dead-cart with the shrouded bundles laid out neatly beside it, the box gone",
+      "skills": [
+        "Athletics",
+        "Survival",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Woman on a sickbed",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "an iron sickbed with a frost-crusted blanket, a woman lying on it in a plain linen nightshirt, her face turned aside and hidden by damp hair, a cracked water jug on the floor beside it",
+      "opened": "the same iron sickbed with the blanket thrown back and the bed empty, the water jug refilled on the floor",
+      "skills": [
+        "Doctor",
+        "Alchemy",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Corpse-collector at rest",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad, hairy-chested man with his shirt open sitting on the shafts of an empty handcart, a beaked plague mask pushed up on his head, his face in shadow, heavy gloves in his lap",
+      "opened": "the same handcart with the beaked plague mask and the gloves left on its shafts, nobody there",
+      "skills": [
+        "Negotiation",
+        "Leadership",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Frostbitten looter",
+      "holds": [
+        "captive"
+      ],
+      "type": "Tend",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a stolen fur cloak slumped sitting against a sack of silver candlesticks, lips blue with cold, eyes closed, frost on her hair and shoulders",
+      "opened": "the same woman sitting against the sack, wrapped in a blanket, her wrists roped together in front of her",
+      "skills": [
+        "Doctor",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Rimed plague bell",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a cracked bronze bell lying on its side, its inside crusted thick with pale blue frost that glows faintly",
+      "opened": "the same cracked bronze bell on its side, its inside scraped clean of the blue frost",
+      "skills": [
+        "Alchemy",
+        "Magic",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Herb-seller's shuttered stall",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden market stall with its shutters half down, bunches of dried lavender and rosemary hanging from its eaves, sacks of herbs and rolls of linen on its counter",
+      "opened": "the same market stall with its shutters up and its counter bare, a few dry sprigs left hanging",
+      "skills": [
+        "Nature",
+        "Alchemy",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Beaked mask on a coat stand",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall wooden coat stand draped with a long waxed black coat, a beaked plague mask hung on its top, a leather satchel of stoppered vials hung below",
+      "opened": "the same coat stand with the black coat and the mask still on it, the satchel gone",
+      "skills": [
+        "Doctor",
+        "Alchemy",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Juniper smoke brazier",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "an iron fire basket on legs burning juniper boughs with sweet grey smoke, two wooden benches drawn up beside it, a kettle on a hook",
+      "opened": "the same iron fire basket burned down to warm grey ash, the benches pushed back, the kettle empty",
+      "skills": [
+        "Cooking",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Frost-split chimney stack",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a tall broken brick chimney stack standing alone on its base, split by frost and leaning out over its footing, bricks hanging loose",
+      "opened": "the same chimney stack knocked down into a low heap of bricks on its base",
+      "skills": [
+        "Athletics",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Votive candle stand",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high iron votive stand with rows of cold unlit white candles, many of them toppled, a wooden box of new candles under it",
+      "opened": "the same iron votive stand with every candle set upright and burning, the candle box empty",
+      "skills": [
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Heap of plague bedding",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of stained straw mattresses and grey blankets piled up, flies frozen still in the frost on it",
+      "opened": "the same heap burned down to a flat ring of grey ash",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Boarded quarantine barricade",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "old doors and planks nailed onto trestles into a tall wall, washed white with lime, frost on the boards, a hand bell hanging from a nail",
+      "opened": "the same boarded barricade with two doors pried off and leaning aside, a gap open through it",
+      "skills": [
+        "Crafting",
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Shape behind the sickroom screen",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a tall folding cloth screen on a wooden frame, frost along its top, the shadow of a long thin figure standing behind the cloth",
+      "opened": "the same folding screen pushed over flat, nothing behind it, the frost melting off its frame",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Bell street",
+      "look": "the walking ground is frosted cobbles; behind it tall narrow houses with their doors nailed shut and washed white, dark windows, a plague bell on an iron bracket at one corner, cold mist low along the walls",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Rockfall",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Quarantine gate",
+      "look": "the walking ground is a paved road; behind it the city's inner gate with its doors chained, a guard hut beside it, lime-washed carts left against the wall",
+      "curioTypes": [
+        "Barrier",
+        "Hire",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Frosted market",
+      "look": "the walking ground is a cracked market square; behind it empty stalls under frost-stiff awnings, toppled baskets and a stone market cross",
+      "curioTypes": [
+        "Storage",
+        "Stash",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hospice ward",
+      "look": "the walking ground is the long stone floor of a hospice; behind it rows of empty iron beds under tall frosted windows, curtains on rails between them",
+      "curioTypes": [
+        "Save",
+        "Lurker",
+        "Cabinet",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Plague doctor's house",
+      "look": "the walking ground is the tiled floor of a ground-floor surgery; behind it shelves of jars, a cold hearth, a long table with brass instruments, a stair climbing at the left side",
+      "curioTypes": [
+        "Cabinet",
+        "Tend",
+        "Storage",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Lime pits",
+      "look": "the walking ground is a rubble path along the pits' edge; behind it long trenches white with lime, a rough wooden post at their head, carts tipped at one side",
+      "curioTypes": [
+        "Sickness",
+        "Harvest",
+        "Hire",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Chapel of the sick",
+      "look": "the walking ground is the flagstone aisle of a small chapel; behind it toppled candles before a plain altar, pews pushed against the walls, frost on the stone saints",
+      "curioTypes": [
+        "Blessing",
+        "Save",
+        "Rest spot",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Canal quay",
+      "look": "the walking ground is the stone edge of a canal quay; behind it frozen black water, a hump-backed bridge and empty barges iced in",
+      "curioTypes": [
+        "Tend",
+        "Lucky find",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bell tower foot",
+      "look": "the walking ground is the flagstone yard at a bell tower's foot; behind it the tall tower with its door open and the bell rope hanging out, drifting pale lights high in its windows",
+      "curioTypes": [
+        "Harvest",
+        "Blessing",
+        "Lurker",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Overflowing graveyard",
+      "look": "the walking ground is a frosted path through a graveyard; behind it fresh mounds packed between old headstones, a crooked yew and a lantern on a post",
+      "curioTypes": [
+        "Sickness",
+        "Rest spot",
+        "Tend",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Haunted manor",
+      "look": "the walking ground is the marble floor of a manor's great hall; behind it a sweeping staircase at the right side, a cold fireplace at the left side, frost spreading over the portraits, drifting lights under the ceiling",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Council hall",
+      "look": "the walking ground is the cracked floor of the city's council hall; behind it tall frosted windows, the council's long table at one side with its chairs overturned, a dais at the other side, cold mist hanging low",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {}
 }

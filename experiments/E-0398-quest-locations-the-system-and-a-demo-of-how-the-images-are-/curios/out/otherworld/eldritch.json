@@ -1,0 +1,378 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Eldritch",
+  "location": "Beyond the stars",
+  "curios": [
+    {
+      "name": "Coins on a lodestone",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a knee-high black lodestone, its whole surface bristling with gold and silver coins stuck fast to it",
+      "opened": "the same black lodestone bare, a few iron filings left on it",
+      "skills": [
+        "Mining",
+        "Magic",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Box in a split meteorite",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high charred meteorite split open down the middle, its inside sparkling with crystals and a small sealed box wedged in the split",
+      "opened": "the same split meteorite with its crystal hollow empty",
+      "skills": [
+        "Mining",
+        "Lore",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Voyager in star-frost",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a man-high shell of violet frost standing on the ground, a curvy woman in a fur-trimmed coat open over a corset sitting frozen inside it, head bowed, face hidden by her hair",
+      "opened": "the same violet frost shell cracked open, hollow and empty",
+      "skills": [
+        "Magic",
+        "Alchemy",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Void-chanter on a hovering stone",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bare-chested man with violet paint on his chest sitting cross-legged on a flat stone that hovers a hand's width above the ground, eyes closed",
+      "opened": "the same broad man sitting on the hovering stone with his wrists roped together in front and his ankles tied",
+      "skills": [
+        "Intimidation",
+        "Magic",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Star-metal spike",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high spike of silver-blue star metal standing in a cracked boulder, its surface patterned like frost",
+      "opened": "the same cracked boulder with the spike cut off at its base, a bright stump left",
+      "skills": [
+        "Mining",
+        "Smithing",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Hovering cargo net",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a rope net bundle of wooden crates and sacks hovering a little above the ground, tied down by a short rope to an iron stake",
+      "opened": "the same iron stake with a slack empty net lying on the ground beside it",
+      "skills": [
+        "Crafting",
+        "Tailoring",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Void-glass specimen cabinet",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "large",
+      "look": "a tall black cabinet with glass doors, inside shelves of sealed jars holding small drifting lights and one jewelled star-chart case",
+      "opened": "the same black cabinet with its glass doors open and its shelves bare",
+      "skills": [
+        "Lore",
+        "Alchemy",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Tent in a bubble of air",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a small canvas tent with a camp cot and a lit lamp inside, the whole tent sealed in a clear shimmering bubble of breathable air",
+      "opened": "the same canvas tent with its bubble gone, its lamp out and the cot rumpled",
+      "skills": [
+        "Survival",
+        "Magic",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Gravity-well stone",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high round black stone with pebbles, bones and a bent helmet all pulled tight against it, the ground round it dented inward",
+      "opened": "the same black stone lying still, the pebbles and bones fallen away loose round it",
+      "skills": [
+        "Magic",
+        "Athletics",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Starlight lens stand",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "large",
+      "look": "a tall brass stand holding a big clear lens that gathers starlight into a steady beam of pale light",
+      "opened": "the same brass stand with its lens turned down and dark",
+      "skills": [
+        "Magic",
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Humming crystal choir",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high cluster of tall violet crystals of different heights, each humming, their tips glowing in turn",
+      "opened": "the same crystal cluster with its tallest crystals snapped off, dull and silent",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Folded-space ring",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a tall ring of warped grey stone standing on edge, its middle a flat blank black where the far side should be",
+      "opened": "the same warped stone ring with its middle clear, the far side showing through",
+      "skills": [
+        "Magic",
+        "Lore",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Many-eyed star thing",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a grey boulder with a big flat star-shaped creature clinging to it, its five arms dotted with a hundred tiny eyes",
+      "opened": "the same grey boulder bare, the star-shaped creature dead and curled on the ground",
+      "skills": [
+        "Animal Handling",
+        "Ranged",
+        "Nature"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Floating isle top",
+      "look": "the walking ground is the broad flat top of a floating stone island, filling the bottom quarter from edge to edge; behind it other stones drift in a black void full of strange stars",
+      "curioTypes": [
+        "Lucky find",
+        "Exposure",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Stepping stones",
+      "look": "the walking ground is a row of big flat floating stones set edge to edge, filling the bottom quarter; behind them a violet void and a distant broken moon",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Meteor field",
+      "look": "the walking ground is cracked grey rock; behind it charred meteorites half buried in a stony plain, faint violet light from their cracks",
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Tentacle cracks",
+      "look": "the walking ground is a warped stone floor; behind it long cracks in a cliff with pale tentacles curled out of them, eyes in the dark between",
+      "curioTypes": [
+        "Curse",
+        "Lurker",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Crystal spires",
+      "look": "the walking ground is a glassy plain; behind it tall violet crystal spires rising at odd angles, stars showing through them",
+      "curioTypes": [
+        "Curse",
+        "Harvest",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Wrong-way stair",
+      "look": "the walking ground is a broad landing of grey stone; behind it stairs that climb up into the void and down into it at once, warped arches at the sides",
+      "curioTypes": [
+        "Barrier",
+        "Rescue",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Drifting ruin",
+      "look": "the walking ground is old cracked paving; behind it a ruined temple hanging in pieces in the void, columns floating apart",
+      "curioTypes": [
+        "Cabinet",
+        "Capture",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Lost expedition camp",
+      "look": "the walking ground is scuffed grey dust; behind it a canvas tent, a broken telescope on a tripod and crates under a tarp, a hovering stone tied down at one side",
+      "curioTypes": [
+        "Storage",
+        "Rest spot",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Star-metal ridge",
+      "look": "the walking ground is a ridge of dark rock; behind it silver veins of star metal running down a cliff, a pick left in one",
+      "curioTypes": [
+        "Harvest",
+        "Storage",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Plain of staring sky",
+      "look": "the walking ground is a flat plain of warped stone; behind it a sky filled with one enormous slowly turning eye, stones adrift round it",
+      "curioTypes": [
+        "Rest spot",
+        "Curse",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Drowned altar",
+      "look": "the walking ground is a ledge of wet black stone; behind it an altar half sunk in still black water where the world is thin, tentacles curled round its pillars and violet light under the water, open ledge at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Edge of the world",
+      "look": "the walking ground is the broad end of a stone road, filling the bottom quarter from edge to edge; behind it the road simply ends in a sheer drop into stars, warped stones floating up from the edge, open road at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
+}

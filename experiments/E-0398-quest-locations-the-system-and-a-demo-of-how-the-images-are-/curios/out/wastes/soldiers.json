@@ -1,391 +1,403 @@
 {
- "locationType": "Wastes",
- "enemy": "Soldiers",
- "location": "The desert fort",
- "curios": [
-  {
-   "name": "Strongbox in a sandbag ring",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a riveted iron strongbox with a heavy padlock, walled in by a knee-high ring of stacked sandbags",
-   "opened": "the same ring of sandbags pulled open, the iron strongbox inside with its lid up and empty",
-   "skills": [
-    "Roguery",
-    "Smithing",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Coffer on a dead camel's saddle",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a camel saddle frame half buried in sand, bleached camel ribs beside it, a small sealed coffer tied under the saddle",
-   "opened": "the same saddle frame half buried in the sand, its cut straps hanging, the coffer gone",
-   "skills": [
-    "Survival",
-    "Animal Handling",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Soldier on the sun frame",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "large",
-   "look": "a broad, sunburnt, bare-chested man tied spread-eagled by the wrists and ankles to a wooden frame tilted upright, head hung and face hidden",
-   "opened": "the same wooden frame with cut ropes hanging from its corners, nobody there",
-   "skills": [
-    "Roguery",
-    "Doctor",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Camel-corps scout",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit, curvy woman in a loose sand-coloured uniform shirt open at the collar sitting on a camel saddle on the ground, a canteen beside her, her face hidden by her head-wrap",
-   "opened": "the same camel saddle on the ground with nobody on it, the canteen gone",
-   "skills": [
-    "Negotiation",
-    "Animal Handling",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Quartermaster at his tally",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a burly, hairy-chested quartermaster in an open uniform coat sitting on a flour sack, counting on a wooden tally board in his lap, his face turned down to it",
-   "opened": "the same burly quartermaster sitting on the flour sack with his wrists and ankles roped, a cloth gag in his mouth, the tally board on the ground",
-   "skills": [
-    "Intimidation",
-    "Roguery",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Elephant head-armour",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a heavy bronze-and-leather war-elephant head plate with tusk sleeves, set on a wooden stand",
-   "opened": "the same wooden stand with only the stripped leather backing of the head plate left on it",
-   "skills": [
-    "Smithing",
-    "Tailoring",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Dates and flour under canvas",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a heap of date baskets and flour sacks under a stiff canvas sheet roped down to pegs",
-   "opened": "the same canvas sheet thrown back off a bare patch of sand, a split sack left",
-   "skills": [
-    "Cooking",
-    "Negotiation",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Heliograph case",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a wooden tripod with a brass signal mirror, a fitted wooden case of lenses and a brass spyglass open beside it",
-   "opened": "the same tripod with its mirror, the wooden case beside it open and empty",
-   "skills": [
-    "Lore",
-    "Crafting",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Cistern pump",
-   "holds": [
-    "healing"
-   ],
-   "type": "Spring",
-   "form": "object",
-   "size": "medium",
-   "look": "a cast-iron hand pump on a round stone cistern cap, a tin cup on a chain and a wet trough under its spout",
-   "opened": "the same iron pump on its cistern cap, the trough under its spout dry",
-   "skills": [
-    "Survival",
-    "Smithing",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Leaning water tower",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "large",
-   "look": "a tall timber water tower on spindly legs, leaning, a barrel tank on top and one leg cracked through",
-   "opened": "the same timber water tower toppled on its side, its barrel tank broken open",
-   "skills": [
-    "Athletics",
-    "Crafting",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Lance rack with pennons",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "large",
-   "look": "a timber rack of tall cavalry lances with faded pennons, round hide shields leaning against it",
-   "opened": "the same timber rack with half its lances gone, the shields taken",
-   "skills": [
-    "Melee",
-    "Animal Handling",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Bad mess cauldron",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Sickness",
-   "form": "object",
-   "size": "medium",
-   "look": "a big iron mess cauldron of grey stew gone bad, flies over it, on a cold ring of stones",
-   "opened": "the same iron cauldron tipped over and emptied, scoured clean",
-   "skills": [
-    "Cooking",
-    "Doctor",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Sand-basket wall",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a chest-high wall of wicker baskets filled with sand, a sharpened timber laid along its top",
-   "opened": "the same wicker basket wall with a gap pulled through its middle, sand spilled out",
-   "skills": [
-    "Crafting",
-    "Mining",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Viper in the sandbags",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a stack of sandbags with a horned desert viper coiled in a gap between them, its head raised",
-   "opened": "the same stack of sandbags, the gap between them empty, a shed snakeskin in it",
-   "skills": [
-    "Animal Handling",
-    "Nature",
-    "Doctor"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Approach track",
-   "look": "the walking ground is a hard desert track; behind it the mud-brick fort with square towers and company banners, its palisade of stakes in front",
-   "curioTypes": [
-    "Lucky find",
-    "Barrier",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Outer palisade",
-   "look": "the walking ground is packed sand before the palisade; behind it sharpened stakes and a dry ditch, sandbag nests at the corners",
-   "curioTypes": [
-    "Barrier",
-    "Stash",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Tent rows",
-   "look": "the walking ground is a sandy lane; behind it rows of canvas tents with guy ropes, weapon racks between them",
-   "curioTypes": [
-    "Hire",
-    "Storage",
-    "Sickness",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Drill yard",
-   "look": "the walking ground is a beaten earth yard; behind it straw targets, a whipping post and a flagpole with the company banner",
-   "curioTypes": [
-    "Arms cache",
-    "Rescue",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Camel lines",
-   "look": "the walking ground is trampled earth; behind it camels couched in a row, saddles on a long rail and water troughs",
-   "curioTypes": [
-    "Lucky find",
-    "Hire",
-    "Arms cache",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Well yard",
-   "look": "the walking ground is wet flagstones; behind it the fort's well with a wooden wheel, a water tower on timber legs and stacked jars",
-   "curioTypes": [
-    "Spring",
-    "Sickness",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Wall walk",
-   "look": "the walking ground is the broad mud-brick wall-walk, its deck filling the whole bottom quarter from edge to edge; behind its parapet the dunes stretching away, a tower at one side",
-   "curioTypes": [
-    "Lurker",
-    "Cabinet",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Quartermaster's store",
-   "look": "the walking ground is the brick floor of a long store; behind it shelves of sacks, crates, barrels and coils of rope",
-   "curioTypes": [
-    "Storage",
-    "Capture",
-    "Stash",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Punishment yard",
-   "look": "the walking ground is sun-baked earth; behind it stocks, a cage and an upright frame against a blank mud-brick wall",
-   "curioTypes": [
-    "Rescue",
-    "Spring",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Signal tower foot",
-   "look": "the walking ground is gravel; behind it a tall signal tower of timber and brick with a mirror on top, ladders up its side",
-   "curioTypes": [
-    "Cabinet",
-    "Rockfall",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Fort gate",
-   "look": "the walking ground is the trampled sand before the gate; behind it the fort's tall timber gate standing open in a mud-brick gatehouse, banners on its towers, an open space just inside the gate",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Command tent",
-   "look": "the walking ground is a rug-strewn floor; behind it a big striped command tent with a map table, campaign chests and a standard, an open space at the back centre",
-   "curioTypes": [
-    "Cabinet",
-    "Harvest",
-    "Stash",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Wastes",
+  "enemy": "Soldiers",
+  "location": "The desert fort",
+  "curios": [
+    {
+      "name": "Strongbox in a sandbag ring",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a riveted iron strongbox with a heavy padlock, walled in by a knee-high ring of stacked sandbags",
+      "opened": "the same ring of sandbags pulled open, the iron strongbox inside with its lid up and empty",
+      "skills": [
+        "Roguery",
+        "Smithing",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Coffer on a dead camel's saddle",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a camel saddle frame half buried in sand, bleached camel ribs beside it, a small sealed coffer tied under the saddle",
+      "opened": "the same saddle frame half buried in the sand, its cut straps hanging, the coffer gone",
+      "skills": [
+        "Survival",
+        "Animal Handling",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Soldier on the sun frame",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a broad, sunburnt, bare-chested man tied spread-eagled by the wrists and ankles to a wooden frame tilted upright, head hung and face hidden",
+      "opened": "the same wooden frame with cut ropes hanging from its corners, nobody there",
+      "skills": [
+        "Roguery",
+        "Doctor",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Camel-corps scout",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit, curvy woman in a loose sand-coloured uniform shirt open at the collar sitting on a camel saddle on the ground, a canteen beside her, her face hidden by her head-wrap",
+      "opened": "the same camel saddle on the ground with nobody on it, the canteen gone",
+      "skills": [
+        "Negotiation",
+        "Animal Handling",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Quartermaster at his tally",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a burly, hairy-chested quartermaster in an open uniform coat sitting on a flour sack, counting on a wooden tally board in his lap, his face turned down to it",
+      "opened": "the same burly quartermaster sitting on the flour sack with his wrists and ankles roped, a cloth gag in his mouth, the tally board on the ground",
+      "skills": [
+        "Intimidation",
+        "Roguery",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Elephant head-armour",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a heavy bronze-and-leather war-elephant head plate with tusk sleeves, set on a wooden stand",
+      "opened": "the same wooden stand with only the stripped leather backing of the head plate left on it",
+      "skills": [
+        "Smithing",
+        "Tailoring",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Dates and flour under canvas",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a heap of date baskets and flour sacks under a stiff canvas sheet roped down to pegs",
+      "opened": "the same canvas sheet thrown back off a bare patch of sand, a split sack left",
+      "skills": [
+        "Cooking",
+        "Negotiation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Heliograph case",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden tripod with a brass signal mirror, a fitted wooden case of lenses and a brass spyglass open beside it",
+      "opened": "the same tripod with its mirror, the wooden case beside it open and empty",
+      "skills": [
+        "Lore",
+        "Crafting",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Cistern pump",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a cast-iron hand pump on a round stone cistern cap, a tin cup on a chain and a wet trough under its spout",
+      "opened": "the same iron pump on its cistern cap, the trough under its spout dry",
+      "skills": [
+        "Survival",
+        "Smithing",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Leaning water tower",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a tall timber water tower on spindly legs, leaning, a barrel tank on top and one leg cracked through",
+      "opened": "the same timber water tower toppled on its side, its barrel tank broken open",
+      "skills": [
+        "Athletics",
+        "Crafting",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Lance rack with pennons",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "large",
+      "look": "a timber rack of tall cavalry lances with faded pennons, round hide shields leaning against it",
+      "opened": "the same timber rack with half its lances gone, the shields taken",
+      "skills": [
+        "Melee",
+        "Animal Handling",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Bad mess cauldron",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "a big iron mess cauldron of grey stew gone bad, flies over it, on a cold ring of stones",
+      "opened": "the same iron cauldron tipped over and emptied, scoured clean",
+      "skills": [
+        "Cooking",
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Sand-basket wall",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a chest-high wall of wicker baskets filled with sand, a sharpened timber laid along its top",
+      "opened": "the same wicker basket wall with a gap pulled through its middle, sand spilled out",
+      "skills": [
+        "Crafting",
+        "Mining",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Viper in the sandbags",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a stack of sandbags with a horned desert viper coiled in a gap between them, its head raised",
+      "opened": "the same stack of sandbags, the gap between them empty, a shed snakeskin in it",
+      "skills": [
+        "Animal Handling",
+        "Nature",
+        "Doctor"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Approach track",
+      "look": "the walking ground is a hard desert track; behind it the mud-brick fort with square towers and company banners, its palisade of stakes in front",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Outer palisade",
+      "look": "the walking ground is packed sand before the palisade; behind it sharpened stakes and a dry ditch, sandbag nests at the corners",
+      "curioTypes": [
+        "Barrier",
+        "Stash",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Tent rows",
+      "look": "the walking ground is a sandy lane; behind it rows of canvas tents with guy ropes, weapon racks between them",
+      "curioTypes": [
+        "Hire",
+        "Storage",
+        "Sickness",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Drill yard",
+      "look": "the walking ground is a beaten earth yard; behind it straw targets, a whipping post and a flagpole with the company banner",
+      "curioTypes": [
+        "Arms cache",
+        "Rescue",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Camel lines",
+      "look": "the walking ground is trampled earth; behind it camels couched in a row, saddles on a long rail and water troughs",
+      "curioTypes": [
+        "Lucky find",
+        "Hire",
+        "Arms cache",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Well yard",
+      "look": "the walking ground is wet flagstones; behind it the fort's well with a wooden wheel, a water tower on timber legs and stacked jars",
+      "curioTypes": [
+        "Spring",
+        "Sickness",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Wall walk",
+      "look": "the walking ground is the broad mud-brick wall-walk, its deck filling the whole bottom quarter from edge to edge; behind its parapet the dunes stretching away, a tower at one side",
+      "curioTypes": [
+        "Lurker",
+        "Cabinet",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Quartermaster's store",
+      "look": "the walking ground is the brick floor of a long store; behind it shelves of sacks, crates, barrels and coils of rope",
+      "curioTypes": [
+        "Storage",
+        "Capture",
+        "Stash",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Punishment yard",
+      "look": "the walking ground is sun-baked earth; behind it stocks, a cage and an upright frame against a blank mud-brick wall",
+      "curioTypes": [
+        "Rescue",
+        "Spring",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Signal tower foot",
+      "look": "the walking ground is gravel; behind it a tall signal tower of timber and brick with a mirror on top, ladders up its side",
+      "curioTypes": [
+        "Cabinet",
+        "Rockfall",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fort gate",
+      "look": "the walking ground is the trampled sand before the gate; behind it the fort's tall timber gate standing open in a mud-brick gatehouse, banners on its towers, an open space just inside the gate",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Command tent",
+      "look": "the walking ground is a rug-strewn floor; behind it a big striped command tent with a map table, campaign chests and a standard, an open space at the back centre",
+      "curioTypes": [
+        "Cabinet",
+        "Harvest",
+        "Stash",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {}
 }

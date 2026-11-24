@@ -1,0 +1,394 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Inquisitors",
+  "location": "The white heaven",
+  "curios": [
+    {
+      "name": "Scales of the tithe",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall white marble scale with two golden pans, both heaped with gold coins, a golden sun on its top",
+      "opened": "the same white marble scale with both golden pans empty and level",
+      "skills": [
+        "Negotiation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Box under a white shroud",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "look": "a white linen shroud thrown over a knee-high shape on the ground, one corner of a sealed gilt box showing from under it",
+      "opened": "the same white shroud lying flat and empty on the ground",
+      "skills": [
+        "Roguery",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Penitent in a cage of light",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a broad bare-chested man kneeling with his head bowed inside a tall cage whose bars are made of straight beams of white light",
+      "opened": "the same spot with the light bars gone dim, a few ash flakes on the ground, nobody there",
+      "skills": [
+        "Magic",
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Inquisitor with doubts",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in white-and-gold armour plates over a fitted tunic sitting on a marble step with her back half turned, her helmet resting beside her",
+      "opened": "the same marble step with the white helmet left on it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Spirit",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Tribunal scribe asleep at his desk",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a muscular man in a white tabard over a bare chest asleep slumped at a tall white writing desk, head on his folded arms, a quill and a long ledger beside him",
+      "opened": "the same muscular man sitting at the white desk with his wrists roped together in front and his ankles tied to the stool",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Fallen halo shard",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high curved arc of glowing white-gold metal standing upright where it fell, its broken ends sharp",
+      "opened": "the same arc of metal with a length cut off its top, dimmer now",
+      "skills": [
+        "Smithing",
+        "Magic",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Pilgrim bread baskets",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "tall wicker baskets of round white loaves, jars of pale honey and folded white linen",
+      "opened": "the same wicker baskets standing empty",
+      "skills": [
+        "Cooking",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Reliquary of a saint's hand",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a golden reliquary box with a crystal window on a white stone stand, a ring of white lilies laid round it",
+      "opened": "the same white stone stand with only the lilies left on it",
+      "skills": [
+        "Spirit",
+        "Lore",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Lay sister with a basin",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a white wimple and a fitted white robe belted at the waist, kneeling beside a basin of water and rolled bandages, her face turned aside",
+      "opened": "the same basin and a single folded bandage on the ground, nobody there",
+      "skills": [
+        "Doctor",
+        "Spirit",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Blinding mirror stand",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "large",
+      "look": "a tall polished silver mirror on a gold stand throwing a burning white glare, the ground before it scorched pale",
+      "opened": "the same silver mirror on its stand turned to face the ground, dim",
+      "skills": [
+        "Survival",
+        "Magic",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Angel with an open hand",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "large",
+      "look": "a white marble angel statue with folded wings, standing with one hand held out palm up, a gold ring of light behind its head",
+      "opened": "the same marble angel with its hand lowered and its ring of light gone",
+      "skills": [
+        "Spirit",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Censer of stinging incense",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "large",
+      "look": "a tall golden censer on a chain stand, pouring a thick white smoke that hangs heavy round its base",
+      "opened": "the same golden censer with its lid off and its coals cold, no smoke",
+      "skills": [
+        "Alchemy",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Gate of judgement",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a tall gilded gate between two short white pillars, shut with a golden padlock shaped like a pair of scales",
+      "opened": "the same gilded gate standing open between its pillars, the padlock hanging unlocked",
+      "skills": [
+        "Lore",
+        "Magic",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Faceless choir angel",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a tall white statue of a winged figure with a smooth blank face, one hand lowered with long thin white fingers",
+      "opened": "the same white statue broken at the waist, its upper half lying on the ground",
+      "skills": [
+        "Spirit",
+        "Melee",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Cloud causeway",
+      "look": "the walking ground is a white marble causeway, its slabs filling the bottom quarter from edge to edge; behind it banks of blinding white cloud and a golden light with no sun",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Pearl gate approach",
+      "look": "the walking ground is white flags; behind it a long avenue of white pillars topped with gold flames, holy banners hanging between them",
+      "curioTypes": [
+        "Barrier",
+        "Hire",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Pyre square",
+      "look": "the walking ground is pale ash on white stone; behind it a ring of cold pyres on raised platforms, holy banners on tall poles",
+      "curioTypes": [
+        "Foul air",
+        "Stash",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Gibbet walk",
+      "look": "the walking ground is white gravel; behind it a line of tall empty gibbets against the white sky, a chained book on each",
+      "curioTypes": [
+        "Lurker",
+        "Exposure",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Choir of light",
+      "look": "the walking ground is a white marble floor; behind it tiers of white statues of singers with blank faces, light pouring down on them from above",
+      "curioTypes": [
+        "Lurker",
+        "Blessing",
+        "Healer"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Book-burning court",
+      "look": "the walking ground is a courtyard of white stone; behind it a great heap of charred books, a cart of more books and white-robed figures far off",
+      "curioTypes": [
+        "Capture",
+        "Shrine",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hall of saints",
+      "look": "the walking ground is a long white runner carpet; behind it niches of golden saints along a white wall under high windows of light",
+      "curioTypes": [
+        "Shrine",
+        "Stash",
+        "Healer",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Penitents' steps",
+      "look": "the walking ground is a broad white stair landing; behind it a long white stair climbing into blinding light, kneeling white figures on its steps",
+      "curioTypes": [
+        "Rescue",
+        "Hire",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Cloister garden",
+      "look": "the walking ground is a white gravel path; behind it a cloister arcade round a garden of white lilies and a dry white fountain",
+      "curioTypes": [
+        "Healer",
+        "Storage",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bell tower top",
+      "look": "the walking ground is the broad stone floor of the bell platform, filling the bottom quarter from edge to edge; behind it a great golden bell hanging in white arches, the clouds far below",
+      "curioTypes": [
+        "Blessing",
+        "Harvest",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fortified chapter house",
+      "look": "the walking ground is white flagstones before the chapter house; behind it a white fortress chapel with gold doors, a pyre at each side of the doors, holy banners on its walls, open flags at the back centre",
+      "curioTypes": [
+        "Harvest",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Throne of judgement",
+      "look": "the walking ground is a white marble floor; behind it a high white throne on stepped dais at the right side, golden scales above it and a row of pyres at the left, open floor at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {}
+}

@@ -1,33 +1,373 @@
 {
- "locationType": "Wilderness", "enemy": "Unknown", "location": "The silent woods",
- "curios": [
-  {"name": "Empty boots with a purse", "holds": ["gold"], "type": "Stash", "form": "object", "size": "small", "look": "a pair of tall leather boots standing upright side by side, laces still tied, a fat coin purse stuffed into one", "opened": "the same pair of boots, one tipped over, the purse gone", "skills": ["Roguery", "Spirit"]},
-  {"name": "Pack saddle on a log", "holds": ["lootbox"], "type": "Lucky find", "form": "object", "size": "medium", "look": "a wooden pack saddle set on a log, its straps buckled over a small sealed box, a cut rope lead hanging from it", "opened": "the same pack saddle on the log with its straps undone, empty", "skills": ["Survival", "Lore"]},
-  {"name": "Survivor in the barrel", "holds": ["recruit"], "type": "Save", "form": "person", "size": "medium", "look": "a fit woman crouched inside a big open barrel, only her bare shoulders, tangled hair and wide eyes above the rim, her hands gripping it", "opened": "the same barrel standing empty", "skills": ["Negotiation", "Leadership", "Doctor"]},
-  {"name": "Notch-carving scout", "holds": ["captive"], "type": "Capture", "form": "person", "size": "medium", "look": "a broad, hairy-chested man in a torn open shirt sitting by a stump, carving notches into a stick, head down and hair hiding his face, a long knife at his belt", "opened": "the same man sitting by the stump, wrists roped behind him and ankles tied, a cloth gag in his mouth, the stick dropped", "skills": ["Intimidation", "Ranged"]},
-  {"name": "Claw-split boulder", "holds": ["material"], "type": "Harvest", "form": "object", "size": "medium", "look": "a waist-high grey boulder split by deep claw gouges, a black glassy vein showing in the cuts", "opened": "the same boulder with the glassy black vein chipped out of its gouges", "skills": ["Mining", "Lore"]},
-  {"name": "Slit supply tent", "holds": ["goods"], "type": "Storage", "form": "object", "size": "large", "look": "a canvas supply tent with one side slit open in long tears, crates and sacks showing inside", "opened": "the same slit tent standing empty inside", "skills": ["Tailoring", "Athletics"]},
-  {"name": "Abandoned field desk", "holds": ["item"], "type": "Cabinet", "form": "object", "size": "medium", "look": "a folding field desk with an open box of brass instruments on it, a compass and a closed journal pinned to the desk by a knife", "opened": "the same field desk bare, the knife left stuck in the wood", "skills": ["Lore", "Artistry"]},
-  {"name": "Warm stew bench", "holds": ["healing"], "type": "Rest spot", "form": "object", "size": "medium", "look": "a log bench beside a pot of warm stew on a small fire, bowls with spoons still in them laid along the bench", "opened": "the same log bench with the bowls scraped empty and stacked, the fire out", "skills": ["Cooking", "Leadership"]},
-  {"name": "Leaning lookout", "holds": ["injure"], "type": "Deadfall", "form": "object", "size": "large", "look": "a short wooden lookout tower leaning badly on two broken legs, its platform tipped", "opened": "the same lookout tower fallen on its side, lying still", "skills": ["Athletics", "Crafting"]},
-  {"name": "Dropped weapons", "holds": ["strengthen"], "type": "Arms cache", "form": "object", "size": "medium", "look": "a heap of dropped swords, shields and a signal horn lying where their owners stood", "opened": "the same spot with only a broken shield left", "skills": ["Smithing", "Leadership"]},
-  {"name": "Pole of empty boots", "holds": ["weaken"], "type": "Curse", "form": "object", "size": "large", "look": "a tall bare pole hung with dozens of empty boots tied by their laces", "opened": "the same tall pole bare, the boots cut down into a heap at its foot", "skills": ["Spirit", "Leadership"]},
-  {"name": "Shredded wagon", "holds": ["gate"], "type": "Barrier", "form": "object", "size": "large", "look": "a big covered wagon tipped across the way, its canvas shredded by claws", "opened": "the same wagon dragged round end-on, a way open beside it", "skills": ["Crafting", "Leadership"]},
-  {"name": "Shape in the brush", "holds": ["wound"], "type": "Lurker", "form": "object", "size": "medium", "look": "a thick clump of dark brush, two pale eyes and the hunched outline of something big inside it", "opened": "the same clump of brush, trampled flat and empty", "skills": ["Ranged", "Spirit", "Survival"]}
- ],
- "rooms": [
-  {"name": "Quiet track", "look": "the walking ground is a leaf-strewn track; behind it still trees in mist, a dropped lantern at the back edge of the track", "curioTypes": ["Lucky find", "Lurker", "Barrier", "Deadfall"], "hosts": ["curio", "fight"]},
-  {"name": "Where it waited", "look": "the walking ground is bare flattened earth; behind it a wide empty clearing, the trees round it bent outward", "curioTypes": [], "hosts": ["fight", "boss"]},
-  {"name": "Empty camp", "look": "the walking ground is trampled grass; behind it tents with their flaps open, a fire still smoking, plates laid out", "curioTypes": [], "hosts": ["fight", "boss"]},
-  {"name": "Camp's edge", "look": "the walking ground is soft grass; behind it tents with slit sides, gear strewn on the ground", "curioTypes": ["Storage", "Save", "Stash", "Rest spot"], "hosts": ["curio", "fight"]},
-  {"name": "Claw-marked glade", "look": "the walking ground is a mossy glade floor; behind it trees scored with huge claw marks", "curioTypes": ["Harvest", "Lurker", "Curse"], "hosts": ["curio", "fight"]},
-  {"name": "Mist hollow", "look": "the walking ground is a damp path; behind it thick mist, dark shapes half seen in it", "curioTypes": ["Lurker", "Curse", "Deadfall", "Capture"], "hosts": ["curio", "fight"]},
-  {"name": "Abandoned lookout", "look": "the walking ground is root-ridged earth; behind it a tall lookout tower in the trees, its ladder broken", "curioTypes": ["Deadfall", "Arms cache", "Capture"], "hosts": ["curio", "fight"]},
-  {"name": "Cook tent", "look": "the walking ground is duckboards; behind it a cook tent, pots and hanging game", "curioTypes": ["Rest spot", "Storage", "Cabinet"], "hosts": ["curio", "fight"]},
-  {"name": "Stream crossing", "look": "the walking ground is a gravel bar; behind it a stream with a plank footbridge, a pair of boots on the far bank", "curioTypes": ["Barrier", "Harvest", "Save"], "hosts": ["curio", "fight"]},
-  {"name": "Surveyors' camp", "look": "the walking ground is flattened ferns; behind it a tent, instruments on tripods and a map table", "curioTypes": ["Cabinet", "Stash", "Arms cache"], "hosts": ["curio", "fight"]},
-  {"name": "Ring of stones", "look": "the walking ground is short grass; behind it a ring of standing stones in mist", "curioTypes": ["Curse", "Harvest", "Lucky find"], "hosts": ["curio", "fight"]},
-  {"name": "Hunter's cabin", "look": "the walking ground is a dirt yard; behind it a log cabin with its door torn off, a woodpile", "curioTypes": ["Save", "Capture", "Rest spot", "Arms cache", "Barrier", "Lucky find"], "hosts": ["curio", "fight"]}
- ],
- "newTypes": {}
+  "locationType": "Wilderness",
+  "enemy": "Unknown",
+  "location": "The silent woods",
+  "curios": [
+    {
+      "name": "Empty boots with a purse",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a pair of tall leather boots standing upright side by side, laces still tied, a fat coin purse stuffed into one",
+      "opened": "the same pair of boots, one tipped over, the purse gone",
+      "skills": [
+        "Roguery",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Pack saddle on a log",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden pack saddle set on a log, its straps buckled over a small sealed box, a cut rope lead hanging from it",
+      "opened": "the same pack saddle on the log with its straps undone, empty",
+      "skills": [
+        "Survival",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Survivor in the barrel",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman crouched inside a big open barrel, only her bare shoulders, tangled hair and wide eyes above the rim, her hands gripping it",
+      "opened": "the same barrel standing empty",
+      "skills": [
+        "Negotiation",
+        "Leadership",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Notch-carving scout",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad, hairy-chested man in a torn open shirt sitting by a stump, carving notches into a stick, head down and hair hiding his face, a long knife at his belt",
+      "opened": "the same man sitting by the stump, wrists roped behind him and ankles tied, a cloth gag in his mouth, the stick dropped",
+      "skills": [
+        "Intimidation",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Claw-split boulder",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high grey boulder split by deep claw gouges, a black glassy vein showing in the cuts",
+      "opened": "the same boulder with the glassy black vein chipped out of its gouges",
+      "skills": [
+        "Mining",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Slit supply tent",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a canvas supply tent with one side slit open in long tears, crates and sacks showing inside",
+      "opened": "the same slit tent standing empty inside",
+      "skills": [
+        "Tailoring",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Abandoned field desk",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a folding field desk with an open box of brass instruments on it, a compass and a closed journal pinned to the desk by a knife",
+      "opened": "the same field desk bare, the knife left stuck in the wood",
+      "skills": [
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Warm stew bench",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a log bench beside a pot of warm stew on a small fire, bowls with spoons still in them laid along the bench",
+      "opened": "the same log bench with the bowls scraped empty and stacked, the fire out",
+      "skills": [
+        "Cooking",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Leaning lookout",
+      "holds": [
+        "injure"
+      ],
+      "type": "Deadfall",
+      "form": "object",
+      "size": "large",
+      "look": "a short wooden lookout tower leaning badly on two broken legs, its platform tipped",
+      "opened": "the same lookout tower fallen on its side, lying still",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Dropped weapons",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of dropped swords, shields and a signal horn lying where their owners stood",
+      "opened": "the same spot with only a broken shield left",
+      "skills": [
+        "Smithing",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Pole of empty boots",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "large",
+      "look": "a tall bare pole hung with dozens of empty boots tied by their laces",
+      "opened": "the same tall pole bare, the boots cut down into a heap at its foot",
+      "skills": [
+        "Spirit",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Shredded wagon",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a big covered wagon tipped across the way, its canvas shredded by claws",
+      "opened": "the same wagon dragged round end-on, a way open beside it",
+      "skills": [
+        "Crafting",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Shape in the brush",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a thick clump of dark brush, two pale eyes and the hunched outline of something big inside it",
+      "opened": "the same clump of brush, trampled flat and empty",
+      "skills": [
+        "Ranged",
+        "Spirit",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Quiet track",
+      "look": "the walking ground is a leaf-strewn track; behind it still trees in mist, a dropped lantern at the back edge of the track",
+      "curioTypes": [
+        "Lucky find",
+        "Lurker",
+        "Barrier",
+        "Deadfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Where it waited",
+      "look": "the walking ground is bare flattened earth; behind it a wide empty clearing, the trees round it bent outward",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Empty camp",
+      "look": "the walking ground is trampled grass; behind it tents with their flaps open, a fire still smoking, plates laid out",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Camp's edge",
+      "look": "the walking ground is soft grass; behind it tents with slit sides, gear strewn on the ground",
+      "curioTypes": [
+        "Storage",
+        "Save",
+        "Stash",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Claw-marked glade",
+      "look": "the walking ground is a mossy glade floor; behind it trees scored with huge claw marks",
+      "curioTypes": [
+        "Harvest",
+        "Lurker",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Mist hollow",
+      "look": "the walking ground is a damp path; behind it thick mist, dark shapes half seen in it",
+      "curioTypes": [
+        "Lurker",
+        "Curse",
+        "Deadfall",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Abandoned lookout",
+      "look": "the walking ground is root-ridged earth; behind it a tall lookout tower in the trees, its ladder broken",
+      "curioTypes": [
+        "Deadfall",
+        "Arms cache",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Cook tent",
+      "look": "the walking ground is duckboards; behind it a cook tent, pots and hanging game",
+      "curioTypes": [
+        "Rest spot",
+        "Storage",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Stream crossing",
+      "look": "the walking ground is a gravel bar; behind it a stream with a plank footbridge, a pair of boots on the far bank",
+      "curioTypes": [
+        "Barrier",
+        "Harvest",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Surveyors' camp",
+      "look": "the walking ground is flattened ferns; behind it a tent, instruments on tripods and a map table",
+      "curioTypes": [
+        "Cabinet",
+        "Stash",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Ring of stones",
+      "look": "the walking ground is short grass; behind it a ring of standing stones in mist",
+      "curioTypes": [
+        "Curse",
+        "Harvest",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hunter's cabin",
+      "look": "the walking ground is a dirt yard; behind it a log cabin with its door torn off, a woodpile",
+      "curioTypes": [
+        "Save",
+        "Capture",
+        "Rest spot",
+        "Arms cache",
+        "Barrier",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

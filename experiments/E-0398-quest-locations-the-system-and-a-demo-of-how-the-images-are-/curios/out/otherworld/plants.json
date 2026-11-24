@@ -1,0 +1,388 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Plants",
+  "location": "The fey garden",
+  "curios": [
+    {
+      "name": "Coin-fruit bush",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high glossy-leaved bush in a stone tub, heavy with round fruits that are shining gold coins on short stems",
+      "opened": "the same bush in its stone tub, picked bare of its coin fruits",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Box in a vine ball",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a knee-high ball of tangled green vines and white flowers, a small sealed box caught inside it",
+      "opened": "the same vine ball cut open at the front, its hollow empty",
+      "skills": [
+        "Nature",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Man growing from a pod",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a big split green seed pod standing on its stalk, a broad bare-chested man half grown out of it from the waist, eyes closed, leaves and vines round his thighs",
+      "opened": "the same seed pod split wide and empty, its stalk wilted",
+      "skills": [
+        "Nature",
+        "Doctor",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Flower-crowned wanderer",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a sexy woman in a top and short skirt woven of green leaves sitting on a garden bench with her back half turned, a crown of flowers in her hair",
+      "opened": "the same garden bench with the flower crown left on it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Artistry",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Pod-tender kneeling at his row",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a muscular man in a leaf apron over his bare chest kneeling with his back turned, watering a row of small green pods with a copper can",
+      "opened": "the same muscular man kneeling by the pods with his hands tied behind his back with rope, the copper can on its side",
+      "skills": [
+        "Roguery",
+        "Nature",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Glass dandelion head",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a stalk taller than a man topped by a round seedhead of fine glass filaments that chime faintly",
+      "opened": "the same tall stalk with its glass seedhead plucked bare",
+      "skills": [
+        "Nature",
+        "Alchemy",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Overgrown vegetable bed",
+      "holds": [
+        "goods"
+      ],
+      "type": "Forage",
+      "form": "object",
+      "size": "large",
+      "look": "a raised wooden planting bed bursting with huge cabbages, pumpkins and runner beans spilling over its sides",
+      "opened": "the same raised bed picked over, only stalks and a few leaves left",
+      "skills": [
+        "Cooking",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Fey potting bench",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden potting bench with trays of strange sprouting seeds, clay pots, twine and a small locked tin",
+      "opened": "the same potting bench with the locked tin gone and the seed trays scattered",
+      "skills": [
+        "Nature",
+        "Alchemy",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Lily water barrel",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden barrel brimming with clear water, lily pads and white flowers floating on it",
+      "opened": "the same wooden barrel with its water drunk low, the lily pads lying on the bottom",
+      "skills": [
+        "Nature",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Glass-rose bush",
+      "holds": [
+        "injure"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high rose bush in a stone urn, its roses made of thin sharp red glass and its stems bristling with glass thorns",
+      "opened": "the same rose bush in its urn with its glass roses snapped off and swept into a glittering heap at its foot",
+      "skills": [
+        "Nature",
+        "Survival",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Horned garden god",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "large",
+      "look": "a mossy stone statue of a laughing horned garden god holding a basket of fruit, fresh flowers laid at its feet",
+      "opened": "the same mossy statue with its flowers withered and its basket empty",
+      "skills": [
+        "Spirit",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Pollen-puffing bloom",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "large",
+      "look": "a bloom taller than a man with drooping pink petals, a heavy pink pollen cloud sinking round its stem",
+      "opened": "the same tall bloom with its petals closed tight, no pollen",
+      "skills": [
+        "Alchemy",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Hedge arch grown shut",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a clipped green hedge arch with its iron gate grown over and sealed by thick rose stems and thorns",
+      "opened": "the same hedge arch with the roses cut back and the iron gate open",
+      "skills": [
+        "Nature",
+        "Melee",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Figure-shaped hedge",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a clipped hedge in the shape of a tall thin figure with long arms, two red berries for eyes, thorns along its fingers",
+      "opened": "the same hedge cut down to a low stump of twigs",
+      "skills": [
+        "Survival",
+        "Nature",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Garden path",
+      "look": "the walking ground is a mossy brick path; behind it beds of giant blooms and clipped hedges, a white gazebo at one side",
+      "curioTypes": [
+        "Lucky find",
+        "Stash",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Glasshouse",
+      "look": "the walking ground is a tiled floor between benches; behind it a domed glasshouse of iron and glass crowded with hanging vines, panes cracked",
+      "curioTypes": [
+        "Cabinet",
+        "Harvest",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Pod nursery",
+      "look": "the walking ground is raked soil between rows; behind it rows of man-sized green seed pods on stalks, some swelling with shapes",
+      "curioTypes": [
+        "Rescue",
+        "Capture",
+        "Forage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Rose maze",
+      "look": "the walking ground is a gravel path; behind it tall walls of red and black rose hedge, a turn of the maze at each side",
+      "curioTypes": [
+        "Lurker",
+        "Barrier",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Spore lawn",
+      "look": "the walking ground is short green lawn; behind it giant drooping blooms puffing pink clouds over the grass, a sundial among them",
+      "curioTypes": [
+        "Foul air",
+        "Trap",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Pergola walk",
+      "look": "the walking ground is a flagstone walk; behind it a long pergola smothered in wisteria and vines, benches under it",
+      "curioTypes": [
+        "Hire",
+        "Spring",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fountain court",
+      "look": "the walking ground is smooth flags round a fountain; behind it a stone fountain wrapped in ivy, statues covered in moss round it",
+      "curioTypes": [
+        "Blessing",
+        "Stash",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Kitchen garden",
+      "look": "the walking ground is a dirt path between beds; behind it giant vegetables, a scarecrow wound in vines and a tool shed",
+      "curioTypes": [
+        "Forage",
+        "Capture",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Thorn wall gate",
+      "look": "the walking ground is a trodden path; behind it a wall of thorn bramble taller than a house, an old iron gate half swallowed in it",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Willow pond",
+      "look": "the walking ground is a bank of short grass; behind it a lily pond under weeping willows, a little bridge at one side",
+      "curioTypes": [
+        "Spring",
+        "Rescue",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "The heart-tree",
+      "look": "the walking ground is soft moss before the tree; behind it a great heart-tree wrapped in vines and blooms, its trunk pulsing like a heart, people-shaped pods hanging from its boughs, open moss at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Overgrown folly",
+      "look": "the walking ground is cracked marble steps; behind it a ruined garden temple swallowed by vines and giant flowers, columns wrapped in roses, open steps at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
+}

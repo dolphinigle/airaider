@@ -1,0 +1,386 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Bandits",
+  "location": "The robbed crypt",
+  "curios": [
+    {
+      "name": "Wheelbarrow of earth and coins",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden wheelbarrow heaped with dug brown earth, old gold coins mixed in it and glinting",
+      "opened": "the same wooden wheelbarrow tipped up and emptied, a little earth left in it",
+      "skills": [
+        "Mining",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Box in the loot pile",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Treasure room",
+      "form": "object",
+      "size": "large",
+      "look": "a pile of tomb loot under a patched tarp half pulled back, gilded urns, a crown and a small sealed box showing",
+      "opened": "the same pile under its patched tarp, thinned out, the place where the box sat empty",
+      "skills": [
+        "Athletics",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Lookout who wants out",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a hooded leather jerkin over a bare midriff sitting on the lid of a stone coffin, a shuttered lantern beside her, looking back over her shoulder with her face under the hood",
+      "opened": "the same stone coffin lid with the shuttered lantern left on it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Tomb-keeper tied to a pillar",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bare-chested man in torn grey keeper's robes tied sitting with his back to a broken pillar stump, rope round his chest, head hung low",
+      "opened": "the same broken pillar stump with cut ropes lying round its foot, nobody there",
+      "skills": [
+        "Roguery",
+        "Doctor",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Bandit washing at a bucket",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a sleeveless shirt kneeling with her back turned, washing her face at a wooden bucket, her hair tied up",
+      "opened": "the same woman kneeling by the bucket with her hands tied behind her back",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Effigy lid with its crown prised",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a stone effigy lid of a crowned king propped on end against a crate, its gold crown inlay half prised out with a pry bar still stuck in it",
+      "opened": "the same stone effigy lid propped against the crate, its crown inlay gouged out",
+      "skills": [
+        "Mining",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Diggers' tool heap",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a heap of picks, shovels, buckets and coils of rope beside a stack of lamp oil jars",
+      "opened": "the same spot with a broken shovel and one bucket left",
+      "skills": [
+        "Mining",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Sealed canopic jar",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a carved white alabaster jar with a lid shaped as a jackal's head, sealed round its rim with old wax",
+      "opened": "the same alabaster jar with its jackal-head lid off beside it, empty",
+      "skills": [
+        "Lore",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Bed in an open sarcophagus",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a big open stone sarcophagus padded with blankets and straw as a bed, a lantern and a water jug on its rim",
+      "opened": "the same open sarcophagus with its blankets thrown about, the lantern out and the jug empty",
+      "skills": [
+        "Survival",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Sagging tunnel prop",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a short frame of rough timbers holding up a sagging heap of earth and stones, one timber bent and cracked",
+      "opened": "the same timber frame collapsed into a low heap of earth and stones",
+      "skills": [
+        "Mining",
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Robbed ceremonial arms",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a rotten wooden rack of ancient bronze swords and a gilded round shield, a whetstone and a pot of oil beside it",
+      "opened": "the same rotten rack with only one bent bronze sword left in it",
+      "skills": [
+        "Smithing",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Urn of the tomb curse",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "a sealed black urn on a short pedestal, ringed with little bone charms on strings, a crack down its side leaking grey dust",
+      "opened": "the same black urn on its pedestal with its crack packed with clay and its charms gone",
+      "skills": [
+        "Spirit",
+        "Lore",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Cave-in of timbers",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a heap of fallen stone blocks and broken timber props taller than a man filling the way",
+      "opened": "the same heap of stone blocks and timbers dug through, a crawl-gap open in its middle",
+      "skills": [
+        "Mining",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Cobra in a burial urn",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall cracked burial urn standing on the floor, a cobra's hooded head rising from its mouth",
+      "opened": "the same tall burial urn with a flat stone set over its mouth",
+      "skills": [
+        "Animal Handling",
+        "Nature",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Diggers' camp",
+      "look": "the walking ground is the trampled earth at the crypt entrance; behind it lean-tos of tarp and coffin wood, a cookfire smoking, wanted posters nailed to a post",
+      "curioTypes": [
+        "Rest spot",
+        "Hire",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Broken entrance",
+      "look": "the walking ground is the rubble-strewn floor inside the crypt door; behind it the royal seal on the door smashed, a rope ladder down a dug hole at one side, lanterns hung on nails",
+      "curioTypes": [
+        "Barrier",
+        "Rockfall",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Dug passage",
+      "look": "the walking ground is a floor of dug earth; behind it a rough tunnel shored with timbers, broken tomb walls showing through the dirt",
+      "curioTypes": [
+        "Rockfall",
+        "Lurker",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Hall of kings",
+      "look": "the walking ground is the flagstone floor of the royal hall; behind it stone effigies of kings on their tombs, crowns pried from their heads, lanterns on the lids",
+      "curioTypes": [
+        "Harvest",
+        "Capture",
+        "Treasure room"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Loot sorting room",
+      "look": "the walking ground is the floor of a side chamber strewn with straw; behind it loot sorted into piles under tarps, crates and sacks, scales on a crate",
+      "curioTypes": [
+        "Treasure room",
+        "Stash",
+        "Storage",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Queen's tomb",
+      "look": "the walking ground is a painted tile floor; behind it a painted burial chamber, a gilded coffin split open, tall urns along the walls",
+      "curioTypes": [
+        "Cabinet",
+        "Curse",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Guard's post",
+      "look": "the walking ground is the floor of an old guard room; behind it rotten armour stands, rusted spears in racks, a bandit's bedroll in the corner",
+      "curioTypes": [
+        "Rescue",
+        "Arms cache",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Water room",
+      "look": "the walking ground is the stone floor by an old cistern; behind it a deep cistern with buckets on ropes, washing hung on a line, a lantern",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Rescue",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Treasury of the dead",
+      "look": "the walking ground is the polished stone floor of the treasury; behind it empty alcoves where grave goods stood, a few gilded chests left, dig marks round them",
+      "curioTypes": [
+        "Arms cache",
+        "Harvest",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Snake gallery",
+      "look": "the walking ground is a sandy floor; behind it a long gallery of tall burial urns, some cracked, painted serpents on the walls",
+      "curioTypes": [
+        "Lurker",
+        "Curse",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Smugglers' den",
+      "look": "the walking ground is the boarded floor of an old burial chamber turned den; behind it at the left side bunks and a table of cards, at the right side a cart and crates under lanterns",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Royal burial chamber",
+      "look": "the walking ground is the floor of the great burial chamber; behind it at the left side the king's great stone sarcophagus with its lid shoved aside, at the right side painted walls and a broken statue",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
+}

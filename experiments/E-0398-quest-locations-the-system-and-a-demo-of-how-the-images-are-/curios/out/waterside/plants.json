@@ -1,347 +1,359 @@
 {
- "locationType": "Waterside",
- "enemy": "Plants",
- "location": "The lily lake",
- "curios": [
-  {
-   "name": "Closed lily bud with gold",
-   "holds": [
-    "gold",
-    "item"
-   ],
-   "type": "Hidden treasure",
-   "form": "object",
-   "size": "large",
-   "look": "a giant closed pink lily bud as tall as a man on a thick stalk rising from a mossy stone urn of water, a glint of gold coins and a jewelled hairpin showing between its petals",
-   "opened": "the same giant lily bud opened wide on its stalk in the stone urn, empty inside, petals hanging loose",
-   "skills": [
-    "Nature",
-    "Melee",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Box in a weed-draped punt",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a flat wooden punt beached on moss, draped all over in long green lake weed, a small sealed box half hidden in the weed on its deck",
-   "opened": "the same weed-draped punt with the weed pulled back from a bare patch of deck",
-   "skills": [
-    "Survival",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Sleeper in a closing lily",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "large",
-   "look": "a huge white lily flower on a thick mossy stump, its petals curling shut over a muscular bare-chested man asleep inside it, only his broad shoulders and one arm showing",
-   "opened": "the same huge white lily on its stump with its petals torn open, empty inside, nobody there",
-   "skills": [
-    "Nature",
-    "Melee",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Seed-sower in waders",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in rubber waders with braces over a rolled-up shirt kneeling by a tray of glowing seeds, pressing one into a pot, hair tied up, face turned down",
-   "opened": "the same woman sitting by the seed tray with her wrists roped behind her and her ankles tied over her waders, a cloth gag in her mouth",
-   "skills": [
-    "Roguery",
-    "Intimidation",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Giant lotus seed head",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a big dried lotus seed head as wide as a shield on a thick stalk in a clay pot, its seeds glinting like green glass",
-   "opened": "the same lotus seed head in its clay pot with every seed hole empty",
-   "skills": [
-    "Nature",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Lily-root basket",
-   "holds": [
-    "goods"
-   ],
-   "type": "Forage",
-   "form": "object",
-   "size": "medium",
-   "look": "a big wicker basket heaped with pale lily roots, lotus stems and bundled reeds, a short sickle laid across the top",
-   "opened": "the same wicker basket empty, the sickle left inside",
-   "skills": [
-    "Cooking",
-    "Nature",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Petal bath barrel",
-   "holds": [
-    "healing"
-   ],
-   "type": "Spring",
-   "form": "object",
-   "size": "medium",
-   "look": "a mossy half-barrel of clear warm water with pink lily petals floating on top, a folded linen towel on its rim",
-   "opened": "the same half-barrel with its water low and murky, the towel used and dropped on the rim",
-   "skills": [
-    "Doctor",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Thorn-whip vine on a stake",
-   "holds": [
-    "injure"
-   ],
-   "type": "Trap",
-   "form": "object",
-   "size": "large",
-   "look": "a thick thorny green vine coiled up a tall stake, its long whips hanging in loops studded with hooked thorns like fish hooks",
-   "opened": "the same stake with the thorny vine cut back to a short stump at its foot, the whips lying dead",
-   "skills": [
-    "Nature",
-    "Melee",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Barrow of scythes and billhooks",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "a green-painted garden wheelbarrow heaped with long scythes and hooked billhooks freshly ground, a whetstone and a pot of oil wedged among them",
-   "opened": "the same garden wheelbarrow with only one blunt billhook left in it, the oil pot empty",
-   "skills": [
-    "Smithing",
-    "Melee",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Sleep-lily trough",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Foul air",
-   "form": "object",
-   "size": "large",
-   "look": "a long stone trough of water crowded with drooping purple lilies, a sweet golden haze of pollen drifting up from them",
-   "opened": "the same stone trough with the purple lilies cut and heaped beside it, the haze gone",
-   "skills": [
-    "Alchemy",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Lily-stem screen",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a dense screen of giant lily stems as thick as arms and twisted vines grown between two mossy stone garden posts",
-   "opened": "the same two stone garden posts with the lily stems cut and dragged aside, a gap between them",
-   "skills": [
-    "Melee",
-    "Nature",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Weed heap that breathes",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high heap of wet green lake weed with an old straw hat on top, its middle swollen like a held breath, one barbed tendril peeking out of its side",
-   "opened": "the same heap of lake weed slumped flat and still, the barbed tendril cut off, the hat beside it",
-   "skills": [
-    "Nature",
-    "Animal Handling",
-    "Ranged"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Lily shore",
-   "look": "the walking ground is a mossy shore path; behind it the still lake covered with giant lily pads as wide as carts, huge pink blooms standing up among them",
-   "curioTypes": [
-    "Lucky find",
-    "Forage",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Lily-pad walk",
-   "look": "the walking ground is the broad green leaf of a giant lily pad, filling the bottom quarter from edge to edge; behind it more pads and towering blooms across the still water",
-   "curioTypes": [
-    "Save",
-    "Trap",
-    "Hidden treasure"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Spore reeds",
-   "look": "the walking ground is a boardwalk through reeds, filling the bottom quarter from edge to edge; behind it reeds hung with swollen spore pods",
-   "curioTypes": [
-    "Foul air",
-    "Lurker",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Gardeners' landing",
-   "look": "the walking ground is a stone landing; behind it a moored flat-bottomed boat full of cut stems, potting sheds overgrown with vines",
-   "curioTypes": [
-    "Capture",
-    "Arms cache",
-    "Forage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Thorn hedge",
-   "look": "the walking ground is a grass path; behind it a tall hedge of thorny vines, giant blooms opening along its top",
-   "curioTypes": [
-    "Barrier",
-    "Trap",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bathing pavilion",
-   "look": "the walking ground is the mosaic floor of a lakeside pavilion; behind it slim columns wrapped in vines, the lake framed between them",
-   "curioTypes": [
-    "Spring",
-    "Hidden treasure",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Overgrown orangery",
-   "look": "the walking ground is the cracked tile floor of a glasshouse; behind it broken glass walls with vines bursting through, giant flowers in old pots",
-   "curioTypes": [
-    "Harvest",
-    "Spring",
-    "Foul air"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Lotus marsh",
-   "look": "the walking ground is a ridge of firm peat; behind it a marsh of lotus and tall stems, blooms bigger than a man",
-   "curioTypes": [
-    "Forage",
-    "Save",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Weed island",
-   "look": "the walking ground is a mat of thick roots; behind it a floating island of tangled weed and vines, a sunken boat's mast sticking out",
-   "curioTypes": [
-    "Lucky find",
-    "Barrier",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Sunken garden",
-   "look": "the walking ground is a mossy brick path; behind it drowned flower beds and statues standing knee-deep in water, vines over everything",
-   "curioTypes": [
-    "Trap",
-    "Foul air",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Garden gate",
-   "look": "the walking ground is a flagstone path; behind it an iron garden gate rusted open at one side, in a wall smothered with thorn vines and giant blooms",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Heart-tree",
-   "look": "the walking ground is soft moss over roots; behind it an enormous tree at the left side with a red heart grown into its trunk, roots spreading into the lake at the right side, blooms hanging from its boughs",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Waterside",
+  "enemy": "Plants",
+  "location": "The lily lake",
+  "curios": [
+    {
+      "name": "Closed lily bud with gold",
+      "holds": [
+        "gold",
+        "item"
+      ],
+      "type": "Hidden treasure",
+      "form": "object",
+      "size": "large",
+      "look": "a giant closed pink lily bud as tall as a man on a thick stalk rising from a mossy stone urn of water, a glint of gold coins and a jewelled hairpin showing between its petals",
+      "opened": "the same giant lily bud opened wide on its stalk in the stone urn, empty inside, petals hanging loose",
+      "skills": [
+        "Nature",
+        "Melee",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Box in a weed-draped punt",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a flat wooden punt beached on moss, draped all over in long green lake weed, a small sealed box half hidden in the weed on its deck",
+      "opened": "the same weed-draped punt with the weed pulled back from a bare patch of deck",
+      "skills": [
+        "Survival",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Sleeper in a closing lily",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "large",
+      "look": "a huge white lily flower on a thick mossy stump, its petals curling shut over a muscular bare-chested man asleep inside it, only his broad shoulders and one arm showing",
+      "opened": "the same huge white lily on its stump with its petals torn open, empty inside, nobody there",
+      "skills": [
+        "Nature",
+        "Melee",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Seed-sower in waders",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in rubber waders with braces over a rolled-up shirt kneeling by a tray of glowing seeds, pressing one into a pot, hair tied up, face turned down",
+      "opened": "the same woman sitting by the seed tray with her wrists roped behind her and her ankles tied over her waders, a cloth gag in her mouth",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Giant lotus seed head",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a big dried lotus seed head as wide as a shield on a thick stalk in a clay pot, its seeds glinting like green glass",
+      "opened": "the same lotus seed head in its clay pot with every seed hole empty",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Lily-root basket",
+      "holds": [
+        "goods"
+      ],
+      "type": "Forage",
+      "form": "object",
+      "size": "medium",
+      "look": "a big wicker basket heaped with pale lily roots, lotus stems and bundled reeds, a short sickle laid across the top",
+      "opened": "the same wicker basket empty, the sickle left inside",
+      "skills": [
+        "Cooking",
+        "Nature",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Petal bath barrel",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a mossy half-barrel of clear warm water with pink lily petals floating on top, a folded linen towel on its rim",
+      "opened": "the same half-barrel with its water low and murky, the towel used and dropped on the rim",
+      "skills": [
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Thorn-whip vine on a stake",
+      "holds": [
+        "injure"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "large",
+      "look": "a thick thorny green vine coiled up a tall stake, its long whips hanging in loops studded with hooked thorns like fish hooks",
+      "opened": "the same stake with the thorny vine cut back to a short stump at its foot, the whips lying dead",
+      "skills": [
+        "Nature",
+        "Melee",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Barrow of scythes and billhooks",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a green-painted garden wheelbarrow heaped with long scythes and hooked billhooks freshly ground, a whetstone and a pot of oil wedged among them",
+      "opened": "the same garden wheelbarrow with only one blunt billhook left in it, the oil pot empty",
+      "skills": [
+        "Smithing",
+        "Melee",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Sleep-lily trough",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "large",
+      "look": "a long stone trough of water crowded with drooping purple lilies, a sweet golden haze of pollen drifting up from them",
+      "opened": "the same stone trough with the purple lilies cut and heaped beside it, the haze gone",
+      "skills": [
+        "Alchemy",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Lily-stem screen",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a dense screen of giant lily stems as thick as arms and twisted vines grown between two mossy stone garden posts",
+      "opened": "the same two stone garden posts with the lily stems cut and dragged aside, a gap between them",
+      "skills": [
+        "Melee",
+        "Nature",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Weed heap that breathes",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high heap of wet green lake weed with an old straw hat on top, its middle swollen like a held breath, one barbed tendril peeking out of its side",
+      "opened": "the same heap of lake weed slumped flat and still, the barbed tendril cut off, the hat beside it",
+      "skills": [
+        "Nature",
+        "Animal Handling",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Lily shore",
+      "look": "the walking ground is a mossy shore path; behind it the still lake covered with giant lily pads as wide as carts, huge pink blooms standing up among them",
+      "curioTypes": [
+        "Lucky find",
+        "Forage",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Lily-pad walk",
+      "look": "the walking ground is the broad green leaf of a giant lily pad, filling the bottom quarter from edge to edge; behind it more pads and towering blooms across the still water",
+      "curioTypes": [
+        "Save",
+        "Trap",
+        "Hidden treasure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Spore reeds",
+      "look": "the walking ground is a boardwalk through reeds, filling the bottom quarter from edge to edge; behind it reeds hung with swollen spore pods",
+      "curioTypes": [
+        "Foul air",
+        "Lurker",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Gardeners' landing",
+      "look": "the walking ground is a stone landing; behind it a moored flat-bottomed boat full of cut stems, potting sheds overgrown with vines",
+      "curioTypes": [
+        "Capture",
+        "Arms cache",
+        "Forage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Thorn hedge",
+      "look": "the walking ground is a grass path; behind it a tall hedge of thorny vines, giant blooms opening along its top",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bathing pavilion",
+      "look": "the walking ground is the mosaic floor of a lakeside pavilion; behind it slim columns wrapped in vines, the lake framed between them",
+      "curioTypes": [
+        "Spring",
+        "Hidden treasure",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Overgrown orangery",
+      "look": "the walking ground is the cracked tile floor of a glasshouse; behind it broken glass walls with vines bursting through, giant flowers in old pots",
+      "curioTypes": [
+        "Harvest",
+        "Spring",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Lotus marsh",
+      "look": "the walking ground is a ridge of firm peat; behind it a marsh of lotus and tall stems, blooms bigger than a man",
+      "curioTypes": [
+        "Forage",
+        "Save",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Weed island",
+      "look": "the walking ground is a mat of thick roots; behind it a floating island of tangled weed and vines, a sunken boat's mast sticking out",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sunken garden",
+      "look": "the walking ground is a mossy brick path; behind it drowned flower beds and statues standing knee-deep in water, vines over everything",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Garden gate",
+      "look": "the walking ground is a flagstone path; behind it an iron garden gate rusted open at one side, in a wall smothered with thorn vines and giant blooms",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Heart-tree",
+      "look": "the walking ground is soft moss over roots; behind it an enormous tree at the left side with a red heart grown into its trunk, roots spreading into the lake at the right side, blooms hanging from its boughs",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

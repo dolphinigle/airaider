@@ -1,415 +1,429 @@
 {
- "locationType": "Stronghold",
- "enemy": "Soldiers",
- "location": "The fort",
- "curios": [
-  {
-   "name": "Payroll cart",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "large",
-   "look": "a small two-wheeled hand cart with an iron-banded pay chest chained to its bed, a padlock on the chest",
-   "opened": "the same two-wheeled hand cart with the pay chest's lid open and empty, the cut chain hanging",
-   "skills": [
-    "Roguery",
-    "Smithing",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Captain's camp table",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Treasure room",
-   "form": "object",
-   "size": "medium",
-   "look": "a folding camp table with spread maps, a lantern and a small sealed iron box held down with a dagger, a folding stool beside it",
-   "opened": "the same folding camp table with its maps and lantern, the box gone, the dagger stuck in the table",
-   "skills": [
-    "Leadership",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Deserter in irons",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a hunky bare-chested man with a hairy chest sitting on a log, iron shackles on his wrists and ankles chained to a heavy iron ball, head bowed, face hidden by hair",
-   "opened": "the same log with open shackles and the iron ball lying beside it, nobody there",
-   "skills": [
-    "Smithing",
-    "Roguery",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Fed-up veteran",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy fit woman in an unbuttoned soldier's coat over a bare midriff, sitting on an upturned bucket, sharpening a sword on her knee, face turned away",
-   "opened": "the same upturned bucket with a whetstone left on it, nobody there",
-   "skills": [
-    "Negotiation",
-    "Leadership",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Courier resting her feet",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman courier in a short jacket and tight breeches sitting on a camp stool, one boot off, a leather dispatch satchel beside her, face turned away",
-   "opened": "the same woman sitting on the camp stool tied hand and foot with rope, a cloth gag in her mouth, her satchel and boot on the ground",
-   "skills": [
-    "Ranged",
-    "Intimidation",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Burst bronze cannon",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a burst bronze cannon barrel split open at its mouth, lying on a smashed wooden carriage",
-   "opened": "the same smashed carriage with the bronze barrel sawn short, its split mouth cut away",
-   "skills": [
-    "Smithing",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Laden pack mule",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "medium",
-   "look": "a brown mule standing under a wooden pack saddle loaded with sacks of hard biscuit and salt meat, its lead rope dangling",
-   "opened": "the same brown mule standing with its pack saddle empty, munching from a nosebag",
-   "skills": [
-    "Animal Handling",
-    "Cooking",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Surgeon's field chest",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "an open wooden medicine chest on short legs with rows of bottles, bone saws, rolled bandages and a small locked drawer",
-   "opened": "the same wooden medicine chest with its small drawer pulled out and empty",
-   "skills": [
-    "Doctor",
-    "Alchemy",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Camp barber-surgeon",
-   "holds": [
-    "healing"
-   ],
-   "type": "Healer",
-   "form": "person",
-   "size": "medium",
-   "look": "a big bearded man in a rolled-sleeve shirt open over a broad hairy chest, sitting on a stool beside a bucket of water and a roll of bandages, a razor in his hand",
-   "opened": "the same stool beside the bucket, the bandages used up, the razor left on the stool, nobody there",
-   "skills": [
-    "Negotiation",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Leaking powder kegs",
-   "holds": [
-    "injure"
-   ],
-   "type": "Trap",
-   "form": "object",
-   "size": "medium",
-   "look": "a stack of small black powder kegs, one cracked and spilling a heap of black powder, a lit lantern standing beside them",
-   "opened": "the same stack of powder kegs with the spilled powder swept away and the lantern put out",
-   "skills": [
-    "Survival",
-    "Crafting",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Fletcher's bench",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "a low workbench with bundles of fresh arrows, a pot of glue, grey goose feathers and a spare bowstring",
-   "opened": "the same workbench with the arrow bundles gone, loose feathers and the glue pot left",
-   "skills": [
-    "Ranged",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Spoiled ration crate",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Sickness",
-   "form": "object",
-   "size": "medium",
-   "look": "an open wooden crate of mouldy hard biscuit and green salt pork, flies over it",
-   "opened": "the same wooden crate nailed shut, a heap of lime powder on its lid",
-   "skills": [
-    "Cooking",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Stake barrier",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a long log frame bristling with crossed sharpened stakes, set across the way, a company banner tied to one end",
-   "opened": "the same stake frame dragged back at an angle, a gap open beside it",
-   "skills": [
-    "Negotiation",
-    "Athletics",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Sentry box",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a tall wooden sentry box painted in red and white stripes, a dark shadowed figure inside, the tip of a spear showing",
-   "opened": "the same striped sentry box empty, a spear leaning inside it",
-   "skills": [
-    "Ranged",
-    "Melee",
-    "Survival"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Palisade road",
-   "look": "the walking ground is a rutted dirt road; behind it the fort's log palisade with two gate towers, company banners flying from them",
-   "curioTypes": [
-    "Barrier",
-    "Lurker",
-    "Rescue",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Main gate",
-   "look": "the walking ground is trampled earth inside the gate; behind it the open timber gates, weapon racks along the palisade, a guard hut",
-   "curioTypes": [
-    "Barrier",
-    "Lurker",
-    "Hire",
-    "Trap"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Tent rows",
-   "look": "the walking ground is a muddy lane; behind it rows of canvas tents with company banners, washing lines, a cookfire at one side",
-   "curioTypes": [
-    "Hire",
-    "Capture",
-    "Storage",
-    "Healer",
-    "Treasure room"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Parade ground",
-   "look": "the walking ground is packed earth; behind it a tall flagpole, drums stacked, ranks of weapon racks along the palisade",
-   "curioTypes": [
-    "Arms cache",
-    "Hire",
-    "Barrier",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Barracks block",
-   "look": "the walking ground is the floorboards of a long hut; behind it two-tier bunks, kit hung on pegs, a stove in the middle",
-   "curioTypes": [
-    "Capture",
-    "Sickness",
-    "Stash",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Mess tent",
-   "look": "the walking ground is trodden grass under canvas; behind it trestle tables and benches, a field kitchen with great pots at one side",
-   "curioTypes": [
-    "Sickness",
-    "Storage",
-    "Healer",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Quartermaster's yard",
-   "look": "the walking ground is cobbles; behind it wagons, stacked crates and barrels, a store shed with its doors open",
-   "curioTypes": [
-    "Storage",
-    "Trap",
-    "Stash",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Horse lines",
-   "look": "the walking ground is straw-strewn earth; behind it horses tied at a long picket line, saddles on a rail, hay heaped",
-   "curioTypes": [
-    "Capture",
-    "Storage",
-    "Rescue",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Palisade walk",
-   "look": "the walking ground is the plank firing step along the palisade, its deck filling the whole bottom quarter from edge to edge; behind it the sharpened tops of the logs and the open plain far beyond",
-   "curioTypes": [
-    "Lurker",
-    "Arms cache",
-    "Trap"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Infirmary tent",
-   "look": "the walking ground is boards laid over grass inside a big tent; behind it cots in rows, a lantern on the tent pole, a surgeon's table",
-   "curioTypes": [
-    "Healer",
-    "Cabinet",
-    "Sickness",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Training yard",
-   "look": "the walking ground is sand; behind it straw dummies on posts, archery butts at the back, a rack of wooden practice swords",
-   "curioTypes": [
-    "Arms cache",
-    "Harvest",
-    "Hire",
-    "Trap"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Powder store",
-   "look": "the walking ground is the stone floor of a low vault; behind it kegs stacked on racks, cannonballs in pyramids, a single shuttered lamp",
-   "curioTypes": [
-    "Harvest",
-    "Treasure room",
-    "Trap",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Command tent",
-   "look": "the walking ground is rugs laid inside a great tent; behind it a long map table at one side, company banners hung from the tent poles, the commander's chair",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Keep yard",
-   "look": "the walking ground is the cobbled yard before the stone keep; behind it the keep's door at the top of a stair, cannons on the walls, the company flag high",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Stronghold",
+  "enemy": "Soldiers",
+  "location": "The fort",
+  "curios": [
+    {
+      "name": "Payroll cart",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "large",
+      "look": "a small two-wheeled hand cart with an iron-banded pay chest chained to its bed, a padlock on the chest",
+      "opened": "the same two-wheeled hand cart with the pay chest's lid open and empty, the cut chain hanging",
+      "skills": [
+        "Roguery",
+        "Smithing",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Captain's camp table",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Treasure room",
+      "form": "object",
+      "size": "medium",
+      "look": "a folding camp table with spread maps, a lantern and a small sealed iron box held down with a dagger, a folding stool beside it",
+      "opened": "the same folding camp table with its maps and lantern, the box gone, the dagger stuck in the table",
+      "skills": [
+        "Leadership",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Deserter in irons",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a hunky bare-chested man with a hairy chest sitting on a log, iron shackles on his wrists and ankles chained to a heavy iron ball, head bowed, face hidden by hair",
+      "opened": "the same log with open shackles and the iron ball lying beside it, nobody there",
+      "skills": [
+        "Smithing",
+        "Roguery",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Fed-up veteran",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy fit woman in an unbuttoned soldier's coat over a bare midriff, sitting on an upturned bucket, sharpening a sword on her knee, face turned away",
+      "opened": "the same upturned bucket with a whetstone left on it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Leadership",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Courier resting her feet",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman courier in a short jacket and tight breeches sitting on a camp stool, one boot off, a leather dispatch satchel beside her, face turned away",
+      "opened": "the same woman sitting on the camp stool tied hand and foot with rope, a cloth gag in her mouth, her satchel and boot on the ground",
+      "skills": [
+        "Ranged",
+        "Intimidation",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Burst bronze cannon",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a burst bronze cannon barrel split open at its mouth, lying on a smashed wooden carriage",
+      "opened": "the same smashed carriage with the bronze barrel sawn short, its split mouth cut away",
+      "skills": [
+        "Smithing",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Laden pack mule",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a brown mule standing under a wooden pack saddle loaded with sacks of hard biscuit and salt meat, its lead rope dangling",
+      "opened": "the same brown mule standing with its pack saddle empty, munching from a nosebag",
+      "skills": [
+        "Animal Handling",
+        "Cooking",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Surgeon's field chest",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "an open wooden medicine chest on short legs with rows of bottles, bone saws, rolled bandages and a small locked drawer",
+      "opened": "the same wooden medicine chest with its small drawer pulled out and empty",
+      "skills": [
+        "Doctor",
+        "Alchemy",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Camp barber-surgeon",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a big bearded man in a rolled-sleeve shirt open over a broad hairy chest, sitting on a stool beside a bucket of water and a roll of bandages, a razor in his hand",
+      "opened": "the same stool beside the bucket, the bandages used up, the razor left on the stool, nobody there",
+      "skills": [
+        "Negotiation",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Leaking powder kegs",
+      "holds": [
+        "injure"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "look": "a stack of small black powder kegs, one cracked and spilling a heap of black powder, a lit lantern standing beside them",
+      "opened": "the same stack of powder kegs with the spilled powder swept away and the lantern put out",
+      "skills": [
+        "Survival",
+        "Crafting",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Fletcher's bench",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a low workbench with bundles of fresh arrows, a pot of glue, grey goose feathers and a spare bowstring",
+      "opened": "the same workbench with the arrow bundles gone, loose feathers and the glue pot left",
+      "skills": [
+        "Ranged",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Spoiled ration crate",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "an open wooden crate of mouldy hard biscuit and green salt pork, flies over it",
+      "opened": "the same wooden crate nailed shut, a heap of lime powder on its lid",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Stake barrier",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a long log frame bristling with crossed sharpened stakes, set across the way, a company banner tied to one end",
+      "opened": "the same stake frame dragged back at an angle, a gap open beside it",
+      "skills": [
+        "Negotiation",
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Sentry box",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall wooden sentry box painted in red and white stripes, a dark shadowed figure inside, the tip of a spear showing",
+      "opened": "the same striped sentry box empty, a spear leaning inside it",
+      "skills": [
+        "Ranged",
+        "Melee",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Palisade road",
+      "look": "the walking ground is a rutted dirt road; behind it the fort's log palisade with two gate towers, company banners flying from them",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Rescue",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Main gate",
+      "look": "the walking ground is trampled earth inside the gate; behind it the open timber gates, weapon racks along the palisade, a guard hut",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Hire",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Tent rows",
+      "look": "the walking ground is a muddy lane; behind it rows of canvas tents with company banners, washing lines, a cookfire at one side",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Storage",
+        "Healer",
+        "Treasure room"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Parade ground",
+      "look": "the walking ground is packed earth; behind it a tall flagpole, drums stacked, ranks of weapon racks along the palisade",
+      "curioTypes": [
+        "Arms cache",
+        "Hire",
+        "Barrier",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Barracks block",
+      "look": "the walking ground is the floorboards of a long hut; behind it two-tier bunks, kit hung on pegs, a stove in the middle",
+      "curioTypes": [
+        "Capture",
+        "Sickness",
+        "Stash",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Mess tent",
+      "look": "the walking ground is trodden grass under canvas; behind it trestle tables and benches, a field kitchen with great pots at one side",
+      "curioTypes": [
+        "Sickness",
+        "Storage",
+        "Healer",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Quartermaster's yard",
+      "look": "the walking ground is cobbles; behind it wagons, stacked crates and barrels, a store shed with its doors open",
+      "curioTypes": [
+        "Storage",
+        "Trap",
+        "Stash",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Horse lines",
+      "look": "the walking ground is straw-strewn earth; behind it horses tied at a long picket line, saddles on a rail, hay heaped",
+      "curioTypes": [
+        "Capture",
+        "Storage",
+        "Rescue",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Palisade walk",
+      "look": "the walking ground is the plank firing step along the palisade, its deck filling the whole bottom quarter from edge to edge; behind it the sharpened tops of the logs and the open plain far beyond",
+      "curioTypes": [
+        "Lurker",
+        "Arms cache",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Infirmary tent",
+      "look": "the walking ground is boards laid over grass inside a big tent; behind it cots in rows, a lantern on the tent pole, a surgeon's table",
+      "curioTypes": [
+        "Healer",
+        "Cabinet",
+        "Sickness",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Training yard",
+      "look": "the walking ground is sand; behind it straw dummies on posts, archery butts at the back, a rack of wooden practice swords",
+      "curioTypes": [
+        "Arms cache",
+        "Harvest",
+        "Hire",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Powder store",
+      "look": "the walking ground is the stone floor of a low vault; behind it kegs stacked on racks, cannonballs in pyramids, a single shuttered lamp",
+      "curioTypes": [
+        "Harvest",
+        "Treasure room",
+        "Trap",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Command tent",
+      "look": "the walking ground is rugs laid inside a great tent; behind it a long map table at one side, company banners hung from the tent poles, the commander's chair",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Keep yard",
+      "look": "the walking ground is the cobbled yard before the stone keep; behind it the keep's door at the top of a stair, cannons on the walls, the company flag high",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

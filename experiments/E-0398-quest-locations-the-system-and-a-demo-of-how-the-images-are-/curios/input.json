@@ -175,6 +175,14 @@
    "signs": "an empty camp, claw marks, mist, things half-seen",
    "lair": "an empty place where something waited",
    "lean": 1
+  },
+  {
+   "enemy": "Slavers",
+   "location": "The netting woods",
+   "line": "takers' snares and cage wagons along a forest road",
+   "signs": "cage wagons, iron collars on a peg rack, a chained line of empty manacles, a ledger table with a price board",
+   "lair": "a holding yard round an auction block",
+   "lean": 2
   }
  ],
  "Mountains / Frozen North": [
@@ -352,6 +360,14 @@
    "line": "tracks in the snow that end",
    "signs": "an empty camp, claw marks, mist, things half-seen",
    "lair": "an empty place where something waited",
+   "lean": 1
+  },
+  {
+   "enemy": "Slavers",
+   "location": "The frozen quarry",
+   "line": "thralls cutting stone in a snowbound quarry",
+   "signs": "cage wagons, iron collars on a peg rack, a chained line of empty manacles, a ledger table with a price board",
+   "lair": "a holding yard round an auction block",
    "lean": 1
   }
  ],
@@ -531,6 +547,14 @@
    "signs": "an empty camp, claw marks, mist, things half-seen",
    "lair": "an empty place where something waited",
    "lean": 1
+  },
+  {
+   "enemy": "Slavers",
+   "location": "The thrall mines",
+   "line": "deep mine tunnels worked by collared thralls, ore carts and overseers' posts",
+   "signs": "cage wagons, iron collars on a peg rack, a chained line of empty manacles, a ledger table with a price board",
+   "lair": "a holding yard round an auction block",
+   "lean": 2
   }
  ],
  "Waterside": [
@@ -709,6 +733,14 @@
    "signs": "an empty camp, claw marks, mist, things half-seen",
    "lair": "an empty place where something waited",
    "lean": 1
+  },
+  {
+   "enemy": "Slavers",
+   "location": "The galley docks",
+   "line": "oared galleys rowed by chained thralls, moored at a stone quay",
+   "signs": "cage wagons, iron collars on a peg rack, a chained line of empty manacles, a ledger table with a price board",
+   "lair": "a holding yard round an auction block",
+   "lean": 3
   }
  ],
  "Wastes": [
@@ -887,6 +919,14 @@
    "signs": "an empty camp, claw marks, mist, things half-seen",
    "lair": "an empty place where something waited",
    "lean": 1
+  },
+  {
+   "enemy": "Slavers",
+   "location": "The slavers' camp",
+   "line": "a camp of tents and thrall pens round a desert well",
+   "signs": "cage wagons, iron collars on a peg rack, a chained line of empty manacles, a ledger table with a price board",
+   "lair": "a holding yard round an auction block",
+   "lean": 3
   }
  ],
  "Ruins": [
@@ -1065,6 +1105,14 @@
    "signs": "an empty camp, claw marks, mist, things half-seen",
    "lair": "an empty place where something waited",
    "lean": 1
+  },
+  {
+   "enemy": "Slavers",
+   "location": "The dig of the bound",
+   "line": "thralls digging out a buried city for their masters",
+   "signs": "cage wagons, iron collars on a peg rack, a chained line of empty manacles, a ledger table with a price board",
+   "lair": "a holding yard round an auction block",
+   "lean": 2
   }
  ],
  "Settlement": [
@@ -1243,6 +1291,14 @@
    "signs": "an empty camp, claw marks, mist, things half-seen",
    "lair": "an empty place where something waited",
    "lean": 1
+  },
+  {
+   "enemy": "Slavers",
+   "location": "The emptied village",
+   "line": "what is left of a village after the slavers' raid: empty homes, broken doors, cage carts in the square",
+   "signs": "cage wagons, iron collars on a peg rack, a chained line of empty manacles, a ledger table with a price board",
+   "lair": "a holding yard round an auction block",
+   "lean": 2
   }
  ],
  "Stronghold": [
@@ -1421,6 +1477,14 @@
    "signs": "an empty camp, claw marks, mist, things half-seen",
    "lair": "an empty place where something waited",
    "lean": 1
+  },
+  {
+   "enemy": "Slavers",
+   "location": "The thrall prison",
+   "line": "a grim prison keep, cell blocks round a walled yard",
+   "signs": "cage wagons, iron collars on a peg rack, a chained line of empty manacles, a ledger table with a price board",
+   "lair": "a holding yard round an auction block",
+   "lean": 3
   }
  ],
  "Sanctum": [
@@ -1599,6 +1663,14 @@
    "signs": "an empty camp, claw marks, mist, things half-seen",
    "lair": "an empty place where something waited",
    "lean": 1
+  },
+  {
+   "enemy": "Slavers",
+   "location": "The taken temple",
+   "line": "an old temple the slavers turned into their holding house",
+   "signs": "cage wagons, iron collars on a peg rack, a chained line of empty manacles, a ledger table with a price board",
+   "lair": "a holding yard round an auction block",
+   "lean": 1
   }
  ],
  "Otherworld": [
@@ -1776,6 +1848,14 @@
    "line": "a place that has not decided what it is yet",
    "signs": "an empty camp, claw marks, mist, things half-seen",
    "lair": "an empty place where something waited",
+   "lean": 1
+  },
+  {
+   "enemy": "Slavers",
+   "location": "The demon bazaar",
+   "line": "a demon peddler's market of caged mortals under a strange sky",
+   "signs": "cage wagons, iron collars on a peg rack, a chained line of empty manacles, a ledger table with a price board",
+   "lair": "a holding yard round an auction block",
    "lean": 1
   }
  ]

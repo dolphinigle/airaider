@@ -1,358 +1,370 @@
 {
- "locationType": "Caves / Undercity",
- "enemy": "Skeletons",
- "location": "The catacombs",
- "curios": [
-  {
-   "name": "Ferryman's urn",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "small",
-   "look": "a squat grey stone funerary urn on a low square base, its lid sealed with cracked old wax, old gold coins piled on the lid as grave offerings",
-   "opened": "the same stone urn with its lid lifted off and set beside it, the wax seal broken, empty inside and nothing on the base",
-   "skills": [
-    "Lore",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Dead delver's pack",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "an old skeleton in rotted leathers slumped sitting against a heap of bones, a frame pack still strapped to its back with a small sealed coffer tied on top",
-   "opened": "the same skeleton slumped against the bone heap, its pack cut open and the coffer gone",
-   "skills": [
-    "Survival",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Pinned grave-robber",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "large",
-   "look": "a broad bare-chested man lying on his side with his legs pinned under a fallen carved stone slab, propped up on one elbow, his face turned away and hidden by his hair",
-   "opened": "the same carved stone slab tipped up on its edge, a scuffed patch on the dusty floor where someone lay, nobody there",
-   "skills": [
-    "Athletics",
-    "Mining",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Grave-light keeper",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a hooded dark green robe open low at the cleavage, kneeling to trim the wick of a squat green glass lamp on a low stone block, her face hidden in her hood",
-   "opened": "the same woman kneeling by the stone block with her wrists roped behind her back and her ankles bound, a cloth gag in her mouth, the green lamp gone out",
-   "skills": [
-    "Magic",
-    "Intimidation",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Giant's bones",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a heap of huge yellowed ancient bones, each thigh bone as long as a man, a great skull with one curving horn resting on top",
-   "opened": "the same heap of huge bones with the great horned skull gone from its top and one thigh bone sawn through",
-   "skills": [
-    "Lore",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Embalmers' shelf",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a free-standing wooden shelf of sealed clay jars of embalming oil, fat rolls of linen wrapping and bundles of dried herbs",
-   "opened": "the same wooden shelf stripped bare, a single cracked jar left on its bottom board",
-   "skills": [
-    "Tailoring",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Skull altar offering",
-   "holds": [
-    "item"
-   ],
-   "type": "Shrine",
-   "form": "object",
-   "size": "medium",
-   "look": "a small altar built of stacked skulls and long bones, a bronze bowl on its top holding a jewelled ring and a small green glass vial",
-   "opened": "the same skull-and-bone altar with the bronze bowl empty on its top",
-   "skills": [
-    "Spirit",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Sexton's brazier",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "medium",
-   "look": "a small iron brazier of glowing coals on three legs, a straw pallet with a grey blanket and a clay water jug beside it",
-   "opened": "the same iron brazier burned down to grey ash, the straw pallet flattened and the water jug tipped over and empty",
-   "skills": [
-    "Cooking",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Bulging bone wall",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "large",
-   "look": "a head-high wall of long bones and skulls stacked like firewood, its middle bulging out and slipping, a few skulls already tumbled at its foot",
-   "opened": "the same bones tumbled down into a low spread heap, the wall gone, nothing left to fall",
-   "skills": [
-    "Athletics",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Knight's bier",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Blessing",
-   "form": "object",
-   "size": "large",
-   "look": "a long stone bier with a rusted mail coat, a dented round shield and a long sword laid out on it in order, a carved stone helm at its head",
-   "opened": "the same stone bier with the sword and shield taken, only the rusted mail coat left lying on it",
-   "skills": [
-    "Spirit",
-    "Smithing",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Cracked plague jar",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Sickness",
-   "form": "object",
-   "size": "medium",
-   "look": "a tall cracked clay burial jar, a thin haze of grey-green dust seeping from the crack, small bones heaped round its foot",
-   "opened": "the same clay jar with its crack plastered over with clay and a cloth tied round it, the haze gone",
-   "skills": [
-    "Doctor",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Bone-framed grille",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a rusted iron grille gate set in a standing frame built of stacked skulls and thigh bones, a heavy iron lock shaped like a skull on its bars",
-   "opened": "the same skull-and-bone frame with the iron grille swung open, the skull lock hanging broken",
-   "skills": [
-    "Smithing",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Tilted grave slab",
-   "holds": [
-    "wound"
-   ],
-   "type": "Trap",
-   "form": "object",
-   "size": "medium",
-   "look": "a broken grave slab tilted crooked over a dark hole in a low rim of stones, a few bones scattered on its surface",
-   "opened": "the same grave slab pushed fully over the hole and wedged flat with stones, safe to step on",
-   "skills": [
-    "Survival",
-    "Roguery",
-    "Mining"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Catacomb stair",
-   "look": "the walking ground is worn stone at the foot of the stair; behind it steep steps climbing up into darkness, broken grave markers propped against the wall",
-   "curioTypes": [
-    "Barrier",
-    "Trap",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Skull gallery",
-   "look": "the walking ground is a dusty stone passage floor; behind it the curving wall cut with rows of small niches, a skull in every niche",
-   "curioTypes": [
-    "Rockfall",
-    "Trap",
-    "Shrine",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Ossuary",
-   "look": "the walking ground is a stone floor between bone walls; behind it walls built entirely of stacked long bones and skulls in patterns, a low arch of skulls at the back",
-   "curioTypes": [
-    "Rockfall",
-    "Harvest",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Burial niches",
-   "look": "the walking ground is a narrow flagstone corridor; behind it tiers of deep burial shelves holding wrapped bodies, rusted shields hung between them",
-   "curioTypes": [
-    "Lucky find",
-    "Save",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Embalmers' room",
-   "look": "the walking ground is stained stone; behind it stone tables and shelves of oil jars and linen rolls, a dark doorway at one side",
-   "curioTypes": [
-    "Storage",
-    "Sickness",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Chapel of bones",
-   "look": "the walking ground is the flagstone aisle; behind it a small chapel with an altar of skulls, chandeliers built of bones hanging from the low vault",
-   "curioTypes": [
-    "Shrine",
-    "Blessing",
-    "Rest spot"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Collapsed passage",
-   "look": "the walking ground is a cleared path through fallen rubble; behind it a caved-in passage, broken burial shelves and spilled bones half buried in stone",
-   "curioTypes": [
-    "Save",
-    "Rockfall",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Knights' tombs",
-   "look": "the walking ground is cracked marble; behind it a row of carved tomb chests with stone knights lying on their lids, faded banners hanging above them",
-   "curioTypes": [
-    "Blessing",
-    "Harvest",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Plague crypt",
-   "look": "the walking ground is the damp floor of a low crypt; behind it a wall of bricked-up burial arches, one arch broken open on a dark heap of bones",
-   "curioTypes": [
-    "Sickness",
-    "Trap",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Sexton's lodge",
-   "look": "the walking ground is swept stone; behind it a small cave room with a cot, shovels and lanterns leaning against the wall, a ledger on a shelf",
-   "curioTypes": [
-    "Rest spot",
-    "Capture",
-    "Storage",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Necromancer's barrow",
-   "look": "the walking ground is packed earth inside the barrow; behind it a long earthen chamber with standing stones along its walls, a stone throne on a low mound at the right side, green grave-light in the cracks of the walls",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "The great ossuary dome",
-   "look": "the walking ground is a ring of worn flagstones; behind it a huge round dome built of skulls rising high overhead, tiers of bones climbing its walls",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ]
+  "locationType": "Caves / Undercity",
+  "enemy": "Skeletons",
+  "location": "The catacombs",
+  "curios": [
+    {
+      "name": "Ferryman's urn",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a squat grey stone funerary urn on a low square base, its lid sealed with cracked old wax, old gold coins piled on the lid as grave offerings",
+      "opened": "the same stone urn with its lid lifted off and set beside it, the wax seal broken, empty inside and nothing on the base",
+      "skills": [
+        "Lore",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Dead delver's pack",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "an old skeleton in rotted leathers slumped sitting against a heap of bones, a frame pack still strapped to its back with a small sealed coffer tied on top",
+      "opened": "the same skeleton slumped against the bone heap, its pack cut open and the coffer gone",
+      "skills": [
+        "Survival",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Pinned grave-robber",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "large",
+      "look": "a broad bare-chested man lying on his side with his legs pinned under a fallen carved stone slab, propped up on one elbow, his face turned away and hidden by his hair",
+      "opened": "the same carved stone slab tipped up on its edge, a scuffed patch on the dusty floor where someone lay, nobody there",
+      "skills": [
+        "Athletics",
+        "Mining",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Grave-light keeper",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a hooded dark green robe open low at the cleavage, kneeling to trim the wick of a squat green glass lamp on a low stone block, her face hidden in her hood",
+      "opened": "the same woman kneeling by the stone block with her wrists roped behind her back and her ankles bound, a cloth gag in her mouth, the green lamp gone out",
+      "skills": [
+        "Magic",
+        "Intimidation",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Giant's bones",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a heap of huge yellowed ancient bones, each thigh bone as long as a man, a great skull with one curving horn resting on top",
+      "opened": "the same heap of huge bones with the great horned skull gone from its top and one thigh bone sawn through",
+      "skills": [
+        "Lore",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Embalmers' shelf",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a free-standing wooden shelf of sealed clay jars of embalming oil, fat rolls of linen wrapping and bundles of dried herbs",
+      "opened": "the same wooden shelf stripped bare, a single cracked jar left on its bottom board",
+      "skills": [
+        "Tailoring",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Skull altar offering",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a small altar built of stacked skulls and long bones, a bronze bowl on its top holding a jewelled ring and a small green glass vial",
+      "opened": "the same skull-and-bone altar with the bronze bowl empty on its top",
+      "skills": [
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Sexton's brazier",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a small iron brazier of glowing coals on three legs, a straw pallet with a grey blanket and a clay water jug beside it",
+      "opened": "the same iron brazier burned down to grey ash, the straw pallet flattened and the water jug tipped over and empty",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Bulging bone wall",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a head-high wall of long bones and skulls stacked like firewood, its middle bulging out and slipping, a few skulls already tumbled at its foot",
+      "opened": "the same bones tumbled down into a low spread heap, the wall gone, nothing left to fall",
+      "skills": [
+        "Athletics",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Knight's bier",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "large",
+      "look": "a long stone bier with a rusted mail coat, a dented round shield and a long sword laid out on it in order, a carved stone helm at its head",
+      "opened": "the same stone bier with the sword and shield taken, only the rusted mail coat left lying on it",
+      "skills": [
+        "Spirit",
+        "Smithing",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Cracked plague jar",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall cracked clay burial jar, a thin haze of grey-green dust seeping from the crack, small bones heaped round its foot",
+      "opened": "the same clay jar with its crack plastered over with clay and a cloth tied round it, the haze gone",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Bone-framed grille",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a rusted iron grille gate set in a standing frame built of stacked skulls and thigh bones, a heavy iron lock shaped like a skull on its bars",
+      "opened": "the same skull-and-bone frame with the iron grille swung open, the skull lock hanging broken",
+      "skills": [
+        "Smithing",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Tilted grave slab",
+      "holds": [
+        "wound"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "look": "a broken grave slab tilted crooked over a dark hole in a low rim of stones, a few bones scattered on its surface",
+      "opened": "the same grave slab pushed fully over the hole and wedged flat with stones, safe to step on",
+      "skills": [
+        "Survival",
+        "Roguery",
+        "Mining"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Catacomb stair",
+      "look": "the walking ground is worn stone at the foot of the stair; behind it steep steps climbing up into darkness, broken grave markers propped against the wall",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Skull gallery",
+      "look": "the walking ground is a dusty stone passage floor; behind it the curving wall cut with rows of small niches, a skull in every niche",
+      "curioTypes": [
+        "Rockfall",
+        "Trap",
+        "Shrine",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Ossuary",
+      "look": "the walking ground is a stone floor between bone walls; behind it walls built entirely of stacked long bones and skulls in patterns, a low arch of skulls at the back",
+      "curioTypes": [
+        "Rockfall",
+        "Harvest",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Burial niches",
+      "look": "the walking ground is a narrow flagstone corridor; behind it tiers of deep burial shelves holding wrapped bodies, rusted shields hung between them",
+      "curioTypes": [
+        "Lucky find",
+        "Save",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Embalmers' room",
+      "look": "the walking ground is stained stone; behind it stone tables and shelves of oil jars and linen rolls, a dark doorway at one side",
+      "curioTypes": [
+        "Storage",
+        "Sickness",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Chapel of bones",
+      "look": "the walking ground is the flagstone aisle; behind it a small chapel with an altar of skulls, chandeliers built of bones hanging from the low vault",
+      "curioTypes": [
+        "Shrine",
+        "Blessing",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Collapsed passage",
+      "look": "the walking ground is a cleared path through fallen rubble; behind it a caved-in passage, broken burial shelves and spilled bones half buried in stone",
+      "curioTypes": [
+        "Save",
+        "Rockfall",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Knights' tombs",
+      "look": "the walking ground is cracked marble; behind it a row of carved tomb chests with stone knights lying on their lids, faded banners hanging above them",
+      "curioTypes": [
+        "Blessing",
+        "Harvest",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Plague crypt",
+      "look": "the walking ground is the damp floor of a low crypt; behind it a wall of bricked-up burial arches, one arch broken open on a dark heap of bones",
+      "curioTypes": [
+        "Sickness",
+        "Trap",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Sexton's lodge",
+      "look": "the walking ground is swept stone; behind it a small cave room with a cot, shovels and lanterns leaning against the wall, a ledger on a shelf",
+      "curioTypes": [
+        "Rest spot",
+        "Capture",
+        "Storage",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Necromancer's barrow",
+      "look": "the walking ground is packed earth inside the barrow; behind it a long earthen chamber with standing stones along its walls, a stone throne on a low mound at the right side, green grave-light in the cracks of the walls",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "The great ossuary dome",
+      "look": "the walking ground is a ring of worn flagstones; behind it a huge round dome built of skulls rising high overhead, tiers of bones climbing its walls",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
 }

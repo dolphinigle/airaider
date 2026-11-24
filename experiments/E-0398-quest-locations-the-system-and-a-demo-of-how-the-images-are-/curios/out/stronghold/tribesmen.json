@@ -1,385 +1,397 @@
 {
- "locationType": "Stronghold",
- "enemy": "Tribesmen",
- "location": "The hillfort",
- "curios": [
-  {
-   "name": "Painted gift basket",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a big lidded woven basket painted with red stripes and strung with shell beads, gold and silver coins spilling from under its lid",
-   "opened": "the same woven basket with its lid off, empty, a few shell beads on the ground",
-   "skills": [
-    "Negotiation",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Box in a dugout canoe",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a short dugout canoe lying on two log rollers, a paddle across it and a small sealed wooden box in its belly",
-   "opened": "the same dugout canoe on its rollers with the paddle across it, its belly empty",
-   "skills": [
-    "Survival",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Prisoner in a wicker cage",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit woman in torn hide wraps sitting with her knees up inside a tall cage of woven wicker lashed shut with rawhide, head bowed, hair over her face",
-   "opened": "the same wicker cage with its front unwoven and pulled open, nobody there",
-   "skills": [
-    "Tailoring",
-    "Melee",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Outcast champion",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a huge muscular tribesman with warpaint across a broad hairy chest, sitting on a log, a long spear across his knees, face turned away",
-   "opened": "the same log with a smear of warpaint on it, nobody there",
-   "skills": [
-    "Melee",
-    "Intimidation",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Hide-scraper at work",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy tribeswoman in a hide skirt and a beaded top, kneeling with her back turned, scraping a deer hide stretched on a pole frame",
-   "opened": "the same woman kneeling by the hide frame, wrists roped behind her back and ankles tied, a cloth gag in her mouth, her scraper dropped",
-   "skills": [
-    "Ranged",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Great tusk on posts",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a huge curved yellowed ivory tusk resting on two carved and painted wooden posts",
-   "opened": "the same two carved posts standing bare, the tusk gone",
-   "skills": [
-    "Artistry",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Smoking rack",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a rack of lashed poles over a smoky low fire, hung with strips of smoked meat and split fish",
-   "opened": "the same pole rack over a dead fire, only a few strips of meat left",
-   "skills": [
-    "Cooking",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Medicine bundle on a mat",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "small",
-   "look": "a hide bundle laid open on a woven mat, dried herbs, bone needles, small clay pots and a carved stone charm on a thong",
-   "opened": "the same woven mat with the hide bundle rolled shut, the stone charm gone",
-   "skills": [
-    "Nature",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Sweat lodge",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "large",
-   "look": "a low dome of bent saplings covered with hides, steam leaking from its door flap, hot stones in a pit by the door",
-   "opened": "the same hide dome with its door flap tied open, the stones by the door cold",
-   "skills": [
-    "Survival",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Bee-gourd hives",
-   "holds": [
-    "injure"
-   ],
-   "type": "Vermin",
-   "form": "object",
-   "size": "medium",
-   "look": "a pole rack hung with big clay-sealed gourd hives, bees crawling over them",
-   "opened": "the same pole rack with its gourds taken down and set on the ground, quiet",
-   "skills": [
-    "Nature",
-    "Animal Handling"
-   ]
-  },
-  {
-   "name": "Painted war pole",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Blessing",
-   "form": "object",
-   "size": "large",
-   "look": "a tall pole painted with red and black bands, eagle feathers tied at its top, a clay bowl of red warpaint at its foot",
-   "opened": "the same painted pole, the clay bowl at its foot scraped empty",
-   "skills": [
-    "Artistry",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Fly-blown hide heap",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Sickness",
-   "form": "object",
-   "size": "medium",
-   "look": "a heap of rotting untanned hides, greasy and swarming with flies",
-   "opened": "the same heap of hides burned to a black smoking ring, no flies",
-   "skills": [
-    "Nature",
-    "Tailoring",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Totem gate",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "two tall carved and painted totem posts with a gate of lashed poles between them, bone fetishes hanging from the crossbar",
-   "opened": "the same totem posts with the pole gate swung open",
-   "skills": [
-    "Athletics",
-    "Negotiation",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Log deadfall",
-   "holds": [
-    "wound"
-   ],
-   "type": "Deadfall",
-   "form": "object",
-   "size": "medium",
-   "look": "a heavy log propped up at one end on a notched trigger stick, a bundle of bait under it",
-   "opened": "the same heavy log lying flat on the ground, the trigger stick snapped beside it",
-   "skills": [
-    "Survival",
-    "Nature",
-    "Crafting"
-   ]
+  "locationType": "Stronghold",
+  "enemy": "Tribesmen",
+  "location": "The hillfort",
+  "curios": [
+    {
+      "name": "Painted gift basket",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a big lidded woven basket painted with red stripes and strung with shell beads, gold and silver coins spilling from under its lid",
+      "opened": "the same woven basket with its lid off, empty, a few shell beads on the ground",
+      "skills": [
+        "Negotiation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Box in a dugout canoe",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a short dugout canoe lying on two log rollers, a paddle across it and a small sealed wooden box in its belly",
+      "opened": "the same dugout canoe on its rollers with the paddle across it, its belly empty",
+      "skills": [
+        "Survival",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Prisoner in a wicker cage",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in torn hide wraps sitting with her knees up inside a tall cage of woven wicker lashed shut with rawhide, head bowed, hair over her face",
+      "opened": "the same wicker cage with its front unwoven and pulled open, nobody there",
+      "skills": [
+        "Tailoring",
+        "Melee",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Outcast champion",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a huge muscular tribesman with warpaint across a broad hairy chest, sitting on a log, a long spear across his knees, face turned away",
+      "opened": "the same log with a smear of warpaint on it, nobody there",
+      "skills": [
+        "Melee",
+        "Intimidation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Hide-scraper at work",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy tribeswoman in a hide skirt and a beaded top, kneeling with her back turned, scraping a deer hide stretched on a pole frame",
+      "opened": "the same woman kneeling by the hide frame, wrists roped behind her back and ankles tied, a cloth gag in her mouth, her scraper dropped",
+      "skills": [
+        "Ranged",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Great tusk on posts",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a huge curved yellowed ivory tusk resting on two carved and painted wooden posts",
+      "opened": "the same two carved posts standing bare, the tusk gone",
+      "skills": [
+        "Artistry",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Smoking rack",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a rack of lashed poles over a smoky low fire, hung with strips of smoked meat and split fish",
+      "opened": "the same pole rack over a dead fire, only a few strips of meat left",
+      "skills": [
+        "Cooking",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Medicine bundle on a mat",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a hide bundle laid open on a woven mat, dried herbs, bone needles, small clay pots and a carved stone charm on a thong",
+      "opened": "the same woven mat with the hide bundle rolled shut, the stone charm gone",
+      "skills": [
+        "Nature",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Sweat lodge",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a low dome of bent saplings covered with hides, steam leaking from its door flap, hot stones in a pit by the door",
+      "opened": "the same hide dome with its door flap tied open, the stones by the door cold",
+      "skills": [
+        "Survival",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Bee-gourd hives",
+      "holds": [
+        "injure"
+      ],
+      "type": "Vermin",
+      "form": "object",
+      "size": "medium",
+      "look": "a pole rack hung with big clay-sealed gourd hives, bees crawling over them",
+      "opened": "the same pole rack with its gourds taken down and set on the ground, quiet",
+      "skills": [
+        "Nature",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Painted war pole",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "large",
+      "look": "a tall pole painted with red and black bands, eagle feathers tied at its top, a clay bowl of red warpaint at its foot",
+      "opened": "the same painted pole, the clay bowl at its foot scraped empty",
+      "skills": [
+        "Artistry",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Fly-blown hide heap",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of rotting untanned hides, greasy and swarming with flies",
+      "opened": "the same heap of hides burned to a black smoking ring, no flies",
+      "skills": [
+        "Nature",
+        "Tailoring",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Totem gate",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "two tall carved and painted totem posts with a gate of lashed poles between them, bone fetishes hanging from the crossbar",
+      "opened": "the same totem posts with the pole gate swung open",
+      "skills": [
+        "Athletics",
+        "Negotiation",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Log deadfall",
+      "holds": [
+        "wound"
+      ],
+      "type": "Deadfall",
+      "form": "object",
+      "size": "medium",
+      "look": "a heavy log propped up at one end on a notched trigger stick, a bundle of bait under it",
+      "opened": "the same heavy log lying flat on the ground, the trigger stick snapped beside it",
+      "skills": [
+        "Survival",
+        "Nature",
+        "Crafting"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Hill track",
+      "look": "the walking ground is a dirt track up the hill; behind it the palisade on the hilltop above, painted poles along the track",
+      "curioTypes": [
+        "Deadfall",
+        "Vermin",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Before the totem gate",
+      "look": "the walking ground is trampled earth before the palisade; behind it the great carved totem gateway in the palisade, bone fetishes swinging from it",
+      "curioTypes": [
+        "Barrier",
+        "Blessing",
+        "Hire",
+        "Deadfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hut circle",
+      "look": "the walking ground is beaten earth; behind it hide huts round a fire pit, drying racks and baskets",
+      "curioTypes": [
+        "Storage",
+        "Capture",
+        "Stash",
+        "Rescue",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Drum ground",
+      "look": "the walking ground is packed earth; behind it a ring of big war drums, painted poles, a fire pit at one side",
+      "curioTypes": [
+        "Blessing",
+        "Hire",
+        "Rescue",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Palisade walk",
+      "look": "the walking ground is the plank walk along the inside of the palisade, its deck filling the whole bottom quarter from edge to edge; behind it the sharpened tops of the logs and the wooded hills far below",
+      "curioTypes": [
+        "Vermin",
+        "Hire",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Tanning yard",
+      "look": "the walking ground is trodden earth; behind it hides stretched on frames, bark vats, a reeking pit at one side",
+      "curioTypes": [
+        "Capture",
+        "Sickness",
+        "Harvest",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Pig pens",
+      "look": "the walking ground is muddy ground; behind it wattle pens with pigs, a midden heap, a woodpile",
+      "curioTypes": [
+        "Sickness",
+        "Storage",
+        "Rescue",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Stream bank",
+      "look": "the walking ground is a gravel bank by the stream at the foot of the fort; behind it the shallow stream, canoes pulled up, reeds",
+      "curioTypes": [
+        "Lucky find",
+        "Rest spot",
+        "Deadfall",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Lodge clearing",
+      "look": "the walking ground is short grass; behind it domed sweat lodges, a pile of stones, a medicine pole hung with charms",
+      "curioTypes": [
+        "Rest spot",
+        "Cabinet",
+        "Sickness",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Carvers' shelter",
+      "look": "the walking ground is earth under an open-sided thatched shelter; behind it half-carved posts and masks, bone tools on a bench",
+      "curioTypes": [
+        "Harvest",
+        "Cabinet",
+        "Storage",
+        "Stash",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Chieftain's longhall",
+      "look": "the walking ground is the rush-strewn earth floor of a longhall; behind it carved roof posts, a long hearth, the chieftain's seat on piled hides at one side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Ancestor stones",
+      "look": "the walking ground is turf on the hilltop; behind it a ring of standing stones and painted poles, war drums between them, wide sky",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {
+    "Vermin": "a nest of stinging or biting creatures: hornets, ants, rats, bees (the image model refuses rigged weapons, E-0398 v25)"
   }
- ],
- "rooms": [
-  {
-   "name": "Hill track",
-   "look": "the walking ground is a dirt track up the hill; behind it the palisade on the hilltop above, painted poles along the track",
-   "curioTypes": [
-    "Deadfall",
-    "Vermin",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Before the totem gate",
-   "look": "the walking ground is trampled earth before the palisade; behind it the great carved totem gateway in the palisade, bone fetishes swinging from it",
-   "curioTypes": [
-    "Barrier",
-    "Blessing",
-    "Hire",
-    "Deadfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Hut circle",
-   "look": "the walking ground is beaten earth; behind it hide huts round a fire pit, drying racks and baskets",
-   "curioTypes": [
-    "Storage",
-    "Capture",
-    "Stash",
-    "Rescue",
-    "Rest spot"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Drum ground",
-   "look": "the walking ground is packed earth; behind it a ring of big war drums, painted poles, a fire pit at one side",
-   "curioTypes": [
-    "Blessing",
-    "Hire",
-    "Rescue",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Palisade walk",
-   "look": "the walking ground is the plank walk along the inside of the palisade, its deck filling the whole bottom quarter from edge to edge; behind it the sharpened tops of the logs and the wooded hills far below",
-   "curioTypes": [
-    "Vermin",
-    "Hire",
-    "Blessing"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Tanning yard",
-   "look": "the walking ground is trodden earth; behind it hides stretched on frames, bark vats, a reeking pit at one side",
-   "curioTypes": [
-    "Capture",
-    "Sickness",
-    "Harvest",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Pig pens",
-   "look": "the walking ground is muddy ground; behind it wattle pens with pigs, a midden heap, a woodpile",
-   "curioTypes": [
-    "Sickness",
-    "Storage",
-    "Rescue",
-    "Vermin"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Stream bank",
-   "look": "the walking ground is a gravel bank by the stream at the foot of the fort; behind it the shallow stream, canoes pulled up, reeds",
-   "curioTypes": [
-    "Lucky find",
-    "Rest spot",
-    "Deadfall",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Lodge clearing",
-   "look": "the walking ground is short grass; behind it domed sweat lodges, a pile of stones, a medicine pole hung with charms",
-   "curioTypes": [
-    "Rest spot",
-    "Cabinet",
-    "Sickness",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Carvers' shelter",
-   "look": "the walking ground is earth under an open-sided thatched shelter; behind it half-carved posts and masks, bone tools on a bench",
-   "curioTypes": [
-    "Harvest",
-    "Cabinet",
-    "Storage",
-    "Stash",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Chieftain's longhall",
-   "look": "the walking ground is the rush-strewn earth floor of a longhall; behind it carved roof posts, a long hearth, the chieftain's seat on piled hides at one side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Ancestor stones",
-   "look": "the walking ground is turf on the hilltop; behind it a ring of standing stones and painted poles, war drums between them, wide sky",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {
-  "Vermin": "a nest of stinging or biting creatures: hornets, ants, rats, bees (the image model refuses rigged weapons, E-0398 v25)"
- }
 }

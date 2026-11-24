@@ -1,0 +1,378 @@
+{
+  "locationType": "Ruins",
+  "enemy": "Slavers",
+  "location": "The dig of the bound",
+  "curios": [
+    {
+      "name": "Hollow column stump",
+      "holds": [
+        "gold",
+        "item"
+      ],
+      "type": "Hidden treasure",
+      "form": "object",
+      "size": "medium",
+      "look": "a fluted marble column stump half dug out of brown earth, a dark bronze lid green with age set into its top",
+      "opened": "the same column stump with its bronze lid prised off and leaning on it, the hollow inside empty",
+      "skills": [
+        "Mining",
+        "Lore",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Dig-boss's finds crate",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a big slatted wooden crate packed with straw, a small sealed bronze box nestled on top of the straw among broken pots",
+      "opened": "the same crate with its straw pulled out, the bronze box gone",
+      "skills": [
+        "Roguery",
+        "Lore",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Digger who wants out",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a muscular bare-chested man in dusty work trousers and a plain iron collar sitting on the lip of a dirt trench, a shovel stuck in the dirt beside him, sweat and dust on his chest, his face turned away",
+      "opened": "the same trench lip with the shovel stuck in the dirt and an opened iron collar hung on its handle, nobody there",
+      "skills": [
+        "Leadership",
+        "Negotiation",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Antiquarian at the sorting table",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a dusty shirt with rolled sleeves and a long skirt sitting at a trestle table, brushing dirt off a clay pot, round spectacles on her nose, her face bent to the pot",
+      "opened": "the same woman sitting by the trestle table with her wrists roped together in front of her, the clay pot set down",
+      "skills": [
+        "Roguery",
+        "Lore",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Heap of blue glazed tiles",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "small",
+      "look": "a knee-high heap of glossy blue glazed tiles prised from an old mosaic, stacked on an opened sack",
+      "opened": "the same sack with only a few cracked tiles left on it",
+      "skills": [
+        "Artistry",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Tool and ration cart",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a two-wheeled handcart piled with shovels, wicker baskets, coils of rope, water jars and a sack of flatbread",
+      "opened": "the same handcart with its bed bare but for one empty basket",
+      "skills": [
+        "Crafting",
+        "Survival",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Case of clay tablets",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a padded wooden case with its lid open, rows of small clay tablets and a gold-leafed scroll tube nestled in cloth inside",
+      "opened": "the same padded case open and empty, its cloth lining bare",
+      "skills": [
+        "Lore",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Shade tarp and water jar",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a canvas tarp stretched over four poles, a big clay water jar and a reed sleeping mat beneath it",
+      "opened": "the same tarp over the reed mat, the water jar tipped and empty",
+      "skills": [
+        "Survival",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Undercut wall stub",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high stub of old brick wall, its foot dug away by the diggers, leaning forward over a rubble heap",
+      "opened": "the same wall stub pulled down into a low safe heap of bricks",
+      "skills": [
+        "Mining",
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Buried war-god",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high weathered stone statue of a helmed warrior with a round shield, dug out of the earth only to its knees",
+      "opened": "the same statue dug free to its plinth, a little oil lamp lit at its feet",
+      "skills": [
+        "Spirit",
+        "Lore",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Opened tomb jar",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall cracked burial jar lying on its side, grey-green spore dust spilling from its mouth in a little heap",
+      "opened": "the same burial jar stoppered with a rag, the dust wetted down to mud",
+      "skills": [
+        "Alchemy",
+        "Doctor",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Caved-in shoring",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a jumble of broken timber shoring and caved-in earth heaped high across a narrow cutting",
+      "opened": "the same broken timbers dragged aside into a pile, a gap cleared through the earth",
+      "skills": [
+        "Crafting",
+        "Mining",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Propped lintel stone",
+      "holds": [
+        "wound"
+      ],
+      "type": "Deadfall",
+      "form": "object",
+      "size": "large",
+      "look": "a heavy carved stone lintel balanced on two cracked wooden props over a half-dug doorway frame",
+      "opened": "the same lintel stone lowered to the ground beside the doorway frame, the props knocked flat",
+      "skills": [
+        "Crafting",
+        "Lore",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Dig trench",
+      "look": "the walking ground is a plank path along the floor of a deep dig trench; behind it the trench's earthen wall cut in layers with old brick walls showing in it, ladders and baskets against it",
+      "curioTypes": [
+        "Hire",
+        "Rockfall",
+        "Barrier",
+        "Deadfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Spoil heaps",
+      "look": "the walking ground is loose dug earth; behind it great heaps of spoil with a line of wheelbarrows on planks running up them",
+      "curioTypes": [
+        "Hidden treasure",
+        "Harvest",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Colonnade",
+      "look": "the walking ground is cracked marble paving; behind it a row of broken columns half buried in earth, a toppled capital at one side",
+      "curioTypes": [
+        "Hidden treasure",
+        "Blessing",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sorting tent",
+      "look": "the walking ground is a plank floor under a canvas awning; behind it trestle tables of pots and bones, shelves of baskets and a weighing scale",
+      "curioTypes": [
+        "Capture",
+        "Cabinet",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Diggers' camp",
+      "look": "the walking ground is trodden dirt; behind it rows of low tents of patched canvas, a cook fire and a water cart",
+      "curioTypes": [
+        "Rest spot",
+        "Hire",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Buried street",
+      "look": "the walking ground is old cobbles cleared of earth; behind it the fronts of buried houses dug out to their lintels, earth still heaped over the roofs",
+      "curioTypes": [
+        "Deadfall",
+        "Foul air",
+        "Hidden treasure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Temple steps",
+      "look": "the walking ground is worn stone steps dug free; behind it the broken portico of an old temple with a headless statue at one side",
+      "curioTypes": [
+        "Blessing",
+        "Cabinet",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Tomb cut",
+      "look": "the walking ground is a stone floor at the bottom of a cutting; behind it a row of opened tomb doors in a rock face, burial jars set out in a line",
+      "curioTypes": [
+        "Foul air",
+        "Deadfall",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Supply yard",
+      "look": "the walking ground is hard dirt; behind it stacked crates, coils of rope and a hand-cranked hoist over a square shaft",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Mosaic floor",
+      "look": "the walking ground is a dusty old mosaic floor; behind it low broken walls round it and a fallen roof beam",
+      "curioTypes": [
+        "Harvest",
+        "Rest spot",
+        "Barrier",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Dig holding yard",
+      "look": "the walking ground is trampled dirt in a holding yard; behind it a fence of stakes with pens built against a ruined wall, a raised auction block made of stacked carved column drums with steps at the left side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Buried palace hall",
+      "look": "the walking ground is a cleared marble floor; behind it the dug-out hall of an old palace, its tall columns still standing, earth banked to the roof at the back",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {}
+}

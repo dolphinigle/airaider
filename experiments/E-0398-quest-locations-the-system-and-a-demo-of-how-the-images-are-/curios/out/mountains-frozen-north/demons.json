@@ -1,392 +1,405 @@
 {
- "locationType": "Mountains / Frozen North",
- "enemy": "Demons",
- "location": "The volcano",
- "curios": [
-  {
-   "name": "Coins in obsidian",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a knee-high lump of black glassy obsidian with gold coins set deep in it, glinting where the light hits",
-   "opened": "the same obsidian lump split in half, the coins chipped out of it, black glass chips round it",
-   "skills": [
-    "Mining",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Box in a lava bubble",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a hollow dome of black cooled lava split open at the top, a small sealed iron box sitting inside it",
-   "opened": "the same split lava dome with its inside empty, a few flakes of black rock round it",
-   "skills": [
-    "Mining",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Prisoner at the collar post",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in scorched rags that bare her midriff kneeling by a black iron post, an iron collar round her neck chained to it, head bowed and hair hiding her face",
-   "opened": "the same black iron post with the chain snapped and the open iron collar lying at its foot, nobody there",
-   "skills": [
-    "Smithing",
-    "Magic",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Miner at the end of his rope",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a big muscular bare-chested man sitting on an overturned ore cart, soot on his hairy chest, his head in his hands",
-   "opened": "the same overturned ore cart left on the rock, a soot-black rag on it, nobody there",
-   "skills": [
-    "Negotiation",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Mark-painter at the rock",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad muscular man in a hooded red robe open to the waist kneeling by a black rock, painting red marks on it with a brush, his face in the hood's shadow",
-   "opened": "the same broad man kneeling by the black rock with his wrists roped behind him and his ankles tied, a gag in his mouth, his brush and paint pot on the ground",
-   "skills": [
-    "Intimidation",
-    "Roguery",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Fire-glass spike",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a jagged spike of glowing red volcanic glass as tall as a man rising from a charred rock",
-   "opened": "the same charred rock with the red glass spike broken off at the root, its stump dark",
-   "skills": [
-    "Mining",
-    "Magic",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Chained loot crates",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "crates and sacks of looted cloth and grain stacked and bound with heavy black chains, scorched at their edges",
-   "opened": "the same pile with the chains broken off and lying loose, only two empty crates left",
-   "skills": [
-    "Athletics",
-    "Smithing",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Jewel anvil",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a small black anvil on a charred stump, a jewelled ring and a red glowing amulet lying on it beside a pair of tiny tongs",
-   "opened": "the same black anvil on its stump with only the tiny tongs left on it",
-   "skills": [
-    "Smithing",
-    "Magic",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Mineral spring basin",
-   "holds": [
-    "healing"
-   ],
-   "type": "Spring",
-   "form": "object",
-   "size": "medium",
-   "look": "a round natural stone basin of steaming milky-blue water, a yellow mineral crust round its rim",
-   "opened": "the same stone basin with its milky water down to the bottom, the crust round its rim cracked",
-   "skills": [
-    "Doctor",
-    "Alchemy",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Spitting fire vent",
-   "holds": [
-    "injure"
-   ],
-   "type": "Exposure",
-   "form": "object",
-   "size": "medium",
-   "look": "a knee-high cone of black rock with glowing red lava bubbling in its mouth, scorch marks round its foot",
-   "opened": "the same black rock cone with its mouth crusted over and dark, cooling",
-   "skills": [
-    "Survival",
-    "Leadership",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Chained war gong",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "War cry",
-   "form": "object",
-   "size": "large",
-   "look": "a huge bronze gong hung in a tall frame of black iron chains, a heavy beater leaning against the frame",
-   "opened": "the same bronze gong in its chain frame, the beater lying on the ground before it",
-   "skills": [
-    "Artistry",
-    "Leadership",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Fuming brimstone pot",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Foul air",
-   "form": "object",
-   "size": "medium",
-   "look": "a cracked iron cauldron of bubbling yellow brimstone on three short legs, thick yellow fumes pouring over its rim",
-   "opened": "the same iron cauldron tipped on its side, empty, yellow crust round its mouth",
-   "skills": [
-    "Alchemy",
-    "Doctor",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Brazier chain fence",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a row of four tall iron braziers roaring with red fire, linked to each other by glowing chains",
-   "opened": "the same four iron braziers dark and smoking, the chains between them broken and hanging",
-   "skills": [
-    "Magic",
-    "Spirit",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Chained hellhound",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "large",
-   "look": "a big black hound with cracked glowing skin lying on charred rock, chained to an iron ring, its eyes half open",
-   "opened": "the same iron ring on the charred rock with the broken chain lying loose, the hound gone",
-   "skills": [
-    "Animal Handling",
-    "Melee",
-    "Ranged"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Caldera rim",
-   "look": "the walking ground is the black rock rim of the crater; behind it the caldera falling away, rivers of fire winding across its floor far below, red smoke in the air",
-   "curioTypes": [
-    "Exposure",
-    "Barrier",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Ash slope",
-   "look": "the walking ground is a path of grey ash; behind it a long grey slope of ash and cinders, charred tree stumps, a glow over the ridge",
-   "curioTypes": [
-    "Lucky find",
-    "Exposure",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Lava tube",
-   "look": "the walking ground is the smooth black floor of a lava tunnel; behind it the tube's round ribbed walls, a red glow at the far end, chains bolted into the rock",
-   "curioTypes": [
-    "Stash",
-    "Lucky find",
-    "Foul air"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Obsidian field",
-   "look": "the walking ground is a path through black glass; behind it a field of jagged obsidian ridges and spikes, red sigils painted on the biggest",
-   "curioTypes": [
-    "Stash",
-    "Harvest",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Fire river bank",
-   "look": "the walking ground is a crust of black rock by the lava; behind it a river of fire flowing past, steam rising where it meets rock, hellfire braziers on its far side",
-   "curioTypes": [
-    "Exposure",
-    "Spring",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Brimstone pits",
-   "look": "the walking ground is yellow-crusted rock; behind it steaming pits of brimstone, crude mine carts and chains, yellow smoke drifting",
-   "curioTypes": [
-    "Foul air",
-    "Harvest",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Chain bridge",
-   "look": "the walking ground is the broad iron-plank deck of a chain bridge, filling the whole bottom quarter from edge to edge; behind its chain rail a river of fire runs deep below, the far cliff glowing red",
-   "curioTypes": [
-    "Barrier",
-    "War cry"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Slave pens",
-   "look": "the walking ground is charred earth; behind it iron cages and chained posts in a row, a hellfire brazier at each end, smoke in the air",
-   "curioTypes": [
-    "Rescue",
-    "Storage",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Summoning terrace",
-   "look": "the walking ground is a terrace of cut black stone; behind it a great red sigil painted on the rock face, braziers round it, chains hanging from iron rings",
-   "curioTypes": [
-    "War cry",
-    "Cabinet",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Hot spring hollow",
-   "look": "the walking ground is wet grey rock; behind it a hollow of steaming milky pools ringed with yellow crust, a few hardy shrubs",
-   "curioTypes": [
-    "Spring",
-    "Rescue",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Forge cave",
-   "look": "the walking ground is the scorched floor of a cave; behind it a forge in the rock fed by a channel of lava, anvils and chains, racks of black blades",
-   "curioTypes": [
-    "Cabinet",
-    "Storage",
-    "War cry",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "The rift",
-   "look": "the walking ground is a ledge of cracked black rock; behind it a great burning crack in the mountain, red fire pouring up out of it, chains anchored round its edge",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Throne of ash",
-   "look": "the walking ground is a floor of fused black stone; behind it a huge throne carved from black rock on a dais at the right side, hellfire braziers burning, red sigils on the walls",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Mountains / Frozen North",
+  "enemy": "Demons",
+  "location": "The volcano",
+  "curios": [
+    {
+      "name": "Coins in obsidian",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a knee-high lump of black glassy obsidian with gold coins set deep in it, glinting where the light hits",
+      "opened": "the same obsidian lump split in half, the coins chipped out of it, black glass chips round it",
+      "skills": [
+        "Mining",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Box in a lava bubble",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a hollow dome of black cooled lava split open at the top, a small sealed iron box sitting inside it",
+      "opened": "the same split lava dome with its inside empty, a few flakes of black rock round it",
+      "skills": [
+        "Mining",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Prisoner at the collar post",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in scorched rags that bare her midriff kneeling by a black iron post, an iron collar round her neck chained to it, head bowed and hair hiding her face",
+      "opened": "the same black iron post with the chain snapped and the open iron collar lying at its foot, nobody there",
+      "skills": [
+        "Smithing",
+        "Magic",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Miner at the end of his rope",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a big muscular bare-chested man sitting on an overturned ore cart, soot on his hairy chest, his head in his hands",
+      "opened": "the same overturned ore cart left on the rock, a soot-black rag on it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Mark-painter at the rock",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad muscular man in a hooded red robe open to the waist kneeling by a black rock, painting red marks on it with a brush, his face in the hood's shadow",
+      "opened": "the same broad man kneeling by the black rock with his wrists roped behind him and his ankles tied, a gag in his mouth, his brush and paint pot on the ground",
+      "skills": [
+        "Intimidation",
+        "Roguery",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Fire-glass spike",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a jagged spike of glowing red volcanic glass as tall as a man rising from a charred rock",
+      "opened": "the same charred rock with the red glass spike broken off at the root, its stump dark",
+      "skills": [
+        "Mining",
+        "Magic",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Chained loot crates",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "crates and sacks of looted cloth and grain stacked and bound with heavy black chains, scorched at their edges",
+      "opened": "the same pile with the chains broken off and lying loose, only two empty crates left",
+      "skills": [
+        "Athletics",
+        "Smithing",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Jewel anvil",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a small black anvil on a charred stump, a jewelled ring and a red glowing amulet lying on it beside a pair of tiny tongs",
+      "opened": "the same black anvil on its stump with only the tiny tongs left on it",
+      "skills": [
+        "Smithing",
+        "Magic",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Mineral spring basin",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a round natural stone basin of steaming milky-blue water, a yellow mineral crust round its rim",
+      "opened": "the same stone basin with its milky water down to the bottom, the crust round its rim cracked",
+      "skills": [
+        "Doctor",
+        "Alchemy",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Spitting fire vent",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "medium",
+      "look": "a knee-high cone of black rock with glowing red lava bubbling in its mouth, scorch marks round its foot",
+      "opened": "the same black rock cone with its mouth crusted over and dark, cooling",
+      "skills": [
+        "Survival",
+        "Leadership",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Chained war gong",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "large",
+      "look": "a huge bronze gong hung in a tall frame of black iron chains, a heavy beater leaning against the frame",
+      "opened": "the same bronze gong in its chain frame, the beater lying on the ground before it",
+      "skills": [
+        "Artistry",
+        "Leadership",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Fuming brimstone pot",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a cracked iron cauldron of bubbling yellow brimstone on three short legs, thick yellow fumes pouring over its rim",
+      "opened": "the same iron cauldron tipped on its side, empty, yellow crust round its mouth",
+      "skills": [
+        "Alchemy",
+        "Doctor",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Brazier chain fence",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a row of four tall iron braziers roaring with red fire, linked to each other by glowing chains",
+      "opened": "the same four iron braziers dark and smoking, the chains between them broken and hanging",
+      "skills": [
+        "Magic",
+        "Spirit",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Chained hellhound",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a big black hound with cracked glowing skin lying on charred rock, chained to an iron ring, its eyes half open",
+      "opened": "the same iron ring on the charred rock with the broken chain lying loose, the hound gone",
+      "skills": [
+        "Animal Handling",
+        "Melee",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Caldera rim",
+      "look": "the walking ground is the black rock rim of the crater; behind it the caldera falling away, rivers of fire winding across its floor far below, red smoke in the air",
+      "curioTypes": [
+        "Exposure",
+        "Barrier",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Ash slope",
+      "look": "the walking ground is a path of grey ash; behind it a long grey slope of ash and cinders, charred tree stumps, a glow over the ridge",
+      "curioTypes": [
+        "Lucky find",
+        "Exposure",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Lava tube",
+      "look": "the walking ground is the smooth black floor of a lava tunnel; behind it the tube's round ribbed walls, a red glow at the far end, chains bolted into the rock",
+      "curioTypes": [
+        "Stash",
+        "Lucky find",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Obsidian field",
+      "look": "the walking ground is a path through black glass; behind it a field of jagged obsidian ridges and spikes, red sigils painted on the biggest",
+      "curioTypes": [
+        "Stash",
+        "Harvest",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fire river bank",
+      "look": "the walking ground is a crust of black rock by the lava; behind it a river of fire flowing past, steam rising where it meets rock, hellfire braziers on its far side",
+      "curioTypes": [
+        "Exposure",
+        "Spring",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Brimstone pits",
+      "look": "the walking ground is yellow-crusted rock; behind it steaming pits of brimstone, crude mine carts and chains, yellow smoke drifting",
+      "curioTypes": [
+        "Foul air",
+        "Harvest",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Chain bridge",
+      "look": "the walking ground is the broad iron-plank deck of a chain bridge, filling the whole bottom quarter from edge to edge; behind its chain rail a river of fire runs deep below, the far cliff glowing red",
+      "curioTypes": [
+        "Barrier",
+        "War cry"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Slave pens",
+      "look": "the walking ground is charred earth; behind it iron cages and chained posts in a row, a hellfire brazier at each end, smoke in the air",
+      "curioTypes": [
+        "Rescue",
+        "Storage",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Summoning terrace",
+      "look": "the walking ground is a terrace of cut black stone; behind it a great red sigil painted on the rock face, braziers round it, chains hanging from iron rings",
+      "curioTypes": [
+        "War cry",
+        "Cabinet",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hot spring hollow",
+      "look": "the walking ground is wet grey rock; behind it a hollow of steaming milky pools ringed with yellow crust, a few hardy shrubs",
+      "curioTypes": [
+        "Spring",
+        "Rescue",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Forge cave",
+      "look": "the walking ground is the scorched floor of a cave; behind it a forge in the rock fed by a channel of lava, anvils and chains, racks of black blades",
+      "curioTypes": [
+        "Cabinet",
+        "Storage",
+        "War cry",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "The rift",
+      "look": "the walking ground is a ledge of cracked black rock; behind it a great burning crack in the mountain, red fire pouring up out of it, chains anchored round its edge",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Throne of ash",
+      "look": "the walking ground is a floor of fused black stone; behind it a huge throne carved from black rock on a dais at the right side, hellfire braziers burning, red sigils on the walls",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {}
 }

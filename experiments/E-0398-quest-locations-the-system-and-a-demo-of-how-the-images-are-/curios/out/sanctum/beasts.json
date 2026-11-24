@@ -1,0 +1,374 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Beasts",
+  "location": "The beast idol",
+  "curios": [
+    {
+      "name": "Clawed collection jar",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a big clay jar carved round its neck with animal heads, deep claw marks scored across its belly, gold coins heaped to its mouth",
+      "opened": "the same clawed clay jar knocked on its side, empty",
+      "skills": [
+        "Animal Handling",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Box under a bull-head capital",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a huge fallen stone column top carved as a bull's head lying on its side, a small sealed box wedged under one stone horn",
+      "opened": "the same fallen bull-head capital, the gap under its horn empty",
+      "skills": [
+        "Athletics",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Wild woman of the idol",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a wolf-pelt wrap that bares her midriff sitting back on her heels beside a gnawed bone, her wild hair hanging over her face",
+      "opened": "the same spot with a wolf-pelt wrap left lying by the gnawed bone, nobody there",
+      "skills": [
+        "Animal Handling",
+        "Negotiation",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Mauled beast-priest",
+      "holds": [
+        "captive"
+      ],
+      "type": "Tend",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad hairy-chested man in a bearskin cloak sitting slumped against a carved stone block, a torn bloody bandage round his forearm, his face hidden in the bear's snout hood",
+      "opened": "the same man sitting against the stone block with a clean bandage on his forearm, his wrists roped together in front of him, the bear hood pushed back",
+      "skills": [
+        "Doctor",
+        "Intimidation",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Giant fang on a stand",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge yellowed fang as long as a man's arm lying on a carved stone stand, its root wrapped in red cloth",
+      "opened": "the same carved stone stand bare, the red cloth left lying on it",
+      "skills": [
+        "Crafting",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Kill cached under branches",
+      "holds": [
+        "goods"
+      ],
+      "type": "Forage",
+      "form": "object",
+      "size": "large",
+      "look": "a stag carcass laid on the ground half hidden under a heap of torn branches and leaves, its antlers sticking out",
+      "opened": "the same heap of torn branches pulled aside, only bones and a hide left under it",
+      "skills": [
+        "Cooking",
+        "Survival",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Offering stone with a bone amulet",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a flat-topped stone heaped with old offerings of antlers, feathers and teeth, a carved bone amulet on a leather thong lying on top",
+      "opened": "the same offering stone with its antlers and feathers, the bone amulet gone",
+      "skills": [
+        "Spirit",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Animal-head trough",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "large",
+      "look": "a long stone trough carved at both ends with animal heads, full of clean fresh water, paw prints in the mud round its foot",
+      "opened": "the same stone trough drunk down to a low puddle in its bottom",
+      "skills": [
+        "Animal Handling",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Rats in a fallen boar's head",
+      "holds": [
+        "injure"
+      ],
+      "type": "Vermin",
+      "form": "object",
+      "size": "large",
+      "look": "a huge fallen stone boar's head lying on its side, grey rats crowding out of its hollow eye and snout",
+      "opened": "the same fallen stone boar's head, quiet and empty, its hollow eye dark",
+      "skills": [
+        "Animal Handling",
+        "Nature",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Bear-headed idol",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "large",
+      "look": "a stone idol with a bear's head and a man's broad body on a low block, raw meat offerings at its feet",
+      "opened": "the same bear-headed idol on its block, the meat offerings gone",
+      "skills": [
+        "Spirit",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Heap of mangy pelts",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of mangy, flea-ridden pelts with bald patches, flies over it",
+      "opened": "the same spot with the pelts burned to a low black heap",
+      "skills": [
+        "Doctor",
+        "Alchemy",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Gnawed log tangle",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a tangle of claw-marked fallen logs and branches heaped higher than a man across the way, tufts of fur caught in it",
+      "opened": "the same tangle of logs dragged apart into two heaps, a clear gap between them",
+      "skills": [
+        "Crafting",
+        "Athletics",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Panther on a plinth",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a big black panther lying still along the top of a stone plinth, its eyes open and its tail hanging down",
+      "opened": "the same stone plinth with deep claw marks on its top, nothing on it",
+      "skills": [
+        "Ranged",
+        "Animal Handling",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Idol gate",
+      "look": "the walking ground is the cracked paving before the temple gate; behind it a gateway flanked by two huge animal-headed statues, claw marks gouged up their legs",
+      "curioTypes": [
+        "Barrier",
+        "Hire",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Overgrown stair",
+      "look": "the walking ground is a broken stair landing; behind it a flight of mossy steps climbing between claw-marked trees, gnawed bones on every step",
+      "curioTypes": [
+        "Lucky find",
+        "Forage",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hall of beast heads",
+      "look": "the walking ground is the flagstone floor of the great hall; behind it pillars carved with stacked animal heads, a stone wolf idol at the far end, tracks in the dust",
+      "curioTypes": [
+        "Blessing",
+        "Stash",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Den aisle",
+      "look": "the walking ground is a straw-strewn side aisle; behind it dens dug under the toppled benches, heaps of straw and fur, gnawed bones everywhere",
+      "curioTypes": [
+        "Tend",
+        "Sickness",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Watering court",
+      "look": "the walking ground is the paved court; behind it a long stone trough and a dry fountain, tracks in the mud, the temple walls round it",
+      "curioTypes": [
+        "Spring",
+        "Hire",
+        "Shrine"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fallen colonnade",
+      "look": "the walking ground is a trodden path through rubble; behind it fallen columns with animal-head capitals, claw marks down the standing ones",
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Offering terrace",
+      "look": "the walking ground is the stone terrace of the idol, its deck filling the bottom quarter from edge to edge; behind it offering stones heaped with antlers and bones, the jungle falling away below",
+      "curioTypes": [
+        "Shrine",
+        "Blessing",
+        "Tend"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Gnawing ground",
+      "look": "the walking ground is bare earth scattered with bones; behind it carcasses half eaten under the trees, claw-marked trunks, a heap of old pelts",
+      "curioTypes": [
+        "Forage",
+        "Sickness",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Priest's cell",
+      "look": "the walking ground is the earthen floor of a stone cell; behind it a bed of pelts, bone tools hanging on pegs, animal skulls on the window sill",
+      "curioTypes": [
+        "Tend",
+        "Stash",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Temple roof",
+      "look": "the walking ground is the broad flat stone roof, its deck filling the bottom quarter from edge to edge; behind it carved beast heads along the roof edge, treetops all round",
+      "curioTypes": [
+        "Lurker",
+        "Vermin",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Pack leader's den",
+      "look": "the walking ground is the trampled earth floor of a great den; behind it at the left side a cave mouth dug under the temple foundations, at the right side a bed of furs and huge gnawed bones",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Idol chamber",
+      "look": "the walking ground is the stone floor before the great idol; behind it at the left side the giant seated idol with a wolf's head, at the right side pillars clawed to splinters, tracks circling the floor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {
+    "Vermin": "a nest or swarm of stinging or biting creatures in a thing that holds them: wasps in a totem, fire ants in a hollow statue, bees in a log drum, rats in a fallen stone head (injure; the image model refuses rigged weapons, E-0398 v25)"
+  }
+}

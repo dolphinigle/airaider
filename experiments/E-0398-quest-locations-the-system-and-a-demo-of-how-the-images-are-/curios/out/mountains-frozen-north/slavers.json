@@ -1,0 +1,396 @@
+{
+  "locationType": "Mountains / Frozen North",
+  "enemy": "Slavers",
+  "location": "The frozen quarry",
+  "curios": [
+    {
+      "name": "Coin hollow in a cut block",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high block of cut grey granite rimed with frost, a square stone lid set into its top with a heavy iron ring in it, a few coins frozen to its edge",
+      "opened": "the same granite block with its stone lid levered off and leaning on it, the square hollow inside empty",
+      "skills": [
+        "Mining",
+        "Athletics",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Drifted-over sled",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "the curved front of a wooden sled jutting from a snowdrift, a small sealed coffer lashed to its rails with frozen rope",
+      "opened": "the same sled front in the snowdrift, the cut lashings hanging loose, the coffer gone",
+      "skills": [
+        "Survival",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Stone-cutter who wants out",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad muscular man in a sleeveless padded wool tunic and a plain iron collar, kneeling at a half-cut granite block, a mallet and chisel laid on the block beside him, his breath steaming, his face turned to the stone",
+      "opened": "the same half-cut granite block with the mallet and chisel left on it and an opened iron collar beside them, nobody there",
+      "skills": [
+        "Leadership",
+        "Negotiation",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Overseer at the brazier",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a fur-trimmed coat and gloves standing warming her hands over an iron brazier of coals, a tally board tucked under her arm, her face hidden in her fur hood",
+      "opened": "the same woman sitting by the brazier with her wrists roped together in front of her, the tally board on the snow",
+      "skills": [
+        "Intimidation",
+        "Roguery",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Taker pinned by a block",
+      "holds": [
+        "captive"
+      ],
+      "type": "Tend",
+      "form": "person",
+      "size": "large",
+      "look": "a burly man in a fur coat lying propped against a slipped granite block, one leg pinned under its edge, his face turned away, a dropped fur hat in the snow",
+      "opened": "the same burly man sitting against the granite block, his leg splinted with two staves, his wrists roped together in front of him",
+      "skills": [
+        "Doctor",
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Frost-crystal boulder",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high grey granite boulder split open, a thick seam of pale blue frost crystal glittering inside it",
+      "opened": "the same split boulder with its blue seam chipped out, crystal chips on the snow at its foot",
+      "skills": [
+        "Mining",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Supply sled",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a long wooden hauling sled piled with rolled furs, lamp-oil jars and sacks of oats under a frosted canvas, lashed down with rope",
+      "opened": "the same hauling sled with its canvas thrown back and its bed empty",
+      "skills": [
+        "Survival",
+        "Animal Handling",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Chest of fire-draughts",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a small iron-bound wooden chest standing open on a flat rock, rows of stoppered vials of glowing amber liquid packed in straw inside, a fur blanket draped over one end",
+      "opened": "the same small chest on its rock with the straw empty, the vials gone",
+      "skills": [
+        "Alchemy",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Warm cistern",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a round stone cistern cut from the rock, steam lifting off its warm clear water, a wooden dipper on its rim, snow banked round its foot",
+      "opened": "the same stone cistern with its water drained low and no steam, the dipper lying inside",
+      "skills": [
+        "Survival",
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Teetering block stack",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a tall stack of rough-cut granite blocks, the top ones leaning out over the base, icicles hanging off their edges",
+      "opened": "the same blocks pulled down into a low steady heap, the icicles knocked off",
+      "skills": [
+        "Mining",
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Shift gong",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "large",
+      "look": "a big bronze gong hung in a heavy timber frame standing on the snow, a padded mallet hooked on one post, frost on its rim",
+      "opened": "the same bronze gong in its frame, the frost shaken off its face, the mallet laid at its foot",
+      "skills": [
+        "Leadership",
+        "Artistry",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Fire-setting smoke heap",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a smouldering heap of charred logs on black wet stone, thick acrid grey smoke curling off it",
+      "opened": "the same heap of charred logs doused with snow, cold and black, no smoke",
+      "skills": [
+        "Survival",
+        "Alchemy",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Toppled hoist crane",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a timber hoisting crane toppled across the way, its long boom lying on its splayed legs, ropes and a pulley block frozen stiff",
+      "opened": "the same timber crane with its boom levered aside onto its legs, a clear way beside it",
+      "skills": [
+        "Crafting",
+        "Athletics",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Hound in a snow den",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a low hollow dug in a snowbank, the glinting eyes and bared teeth of a big grey hound crouched inside it, a thick leash staked at its mouth",
+      "opened": "the same low snow den empty, the cut leash lying on its lip",
+      "skills": [
+        "Animal Handling",
+        "Survival",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Quarry road",
+      "look": "the walking ground is a packed-snow road; behind it a snowy slope dotted with firs, sled ruts curving away, a cage wagon on runners against a drift",
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Barrier",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Cutting face",
+      "look": "the walking ground is a snow-dusted floor of cut stone; behind it the tall stepped grey wall of the quarry face with half-cut blocks still in it, ladders leaning against it",
+      "curioTypes": [
+        "Hire",
+        "Rockfall",
+        "Harvest",
+        "Tend"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hoist yard",
+      "look": "the walking ground is trodden snow; behind it a timber crane over the quarry pit with ropes on its boom, cut blocks waiting on sledges",
+      "curioTypes": [
+        "Barrier",
+        "Tend",
+        "Rockfall",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Overseers' windbreak",
+      "look": "the walking ground is frozen earth; behind it a canvas windbreak on poles, a bench, a rack of fur coats and a raised wooden seat looking out over the pit",
+      "curioTypes": [
+        "Capture",
+        "Cabinet",
+        "War cry"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Thrall sheds",
+      "look": "the walking ground is beaten snow; behind it a long row of low turf-roofed sheds, a frost-crusted water trough and stiff frozen washing on a line",
+      "curioTypes": [
+        "Hire",
+        "Spring",
+        "Foul air",
+        "War cry"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Spoil heaps",
+      "look": "the walking ground is loose grey gravel; behind it great heaps of broken rubble and stone chips, a wheelbarrow tipped on one",
+      "curioTypes": [
+        "Rockfall",
+        "Harvest",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fire-setting cut",
+      "look": "the walking ground is black, soot-streaked rock; behind it a rock face blackened by fire-setting, charred log ends heaped at its foot, water buckets in a row",
+      "curioTypes": [
+        "Foul air",
+        "Harvest",
+        "Tend"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Storehouse ledge",
+      "look": "the walking ground is plank boards laid over the snow; behind it a log storehouse with barrels and sleds outside it, snowshoes on pegs by the door",
+      "curioTypes": [
+        "Storage",
+        "Stash",
+        "Cabinet",
+        "War cry"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Frozen tarn",
+      "look": "the walking ground is the frozen shore of a meltwater tarn; behind it grey ice stretching to dark cliffs, a hole cut in the ice with a bucket beside it",
+      "curioTypes": [
+        "Spring",
+        "Lurker",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Ledge path",
+      "look": "the walking ground is a broad snow-crusted ledge path, its deck filling the whole bottom quarter from edge to edge; behind it the valley drops away to pines far below, a stone cairn at one side",
+      "curioTypes": [
+        "Lurker",
+        "Barrier",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Quarry holding yard",
+      "look": "the walking ground is trampled snow in a holding yard; behind it a palisade of frosted logs with stone-walled pens along it, a raised block of cut granite with steps at the left side for the auction, iron braziers on posts",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "The great pit",
+      "look": "the walking ground is the broad stone floor at the bottom of the quarry pit; behind it sheer cut walls rising on three sides with zigzag ladders and ramps up them, a huge half-freed granite block at one side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
+}

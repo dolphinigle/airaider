@@ -1,0 +1,408 @@
+{
+  "locationType": "Settlement",
+  "enemy": "Slavers",
+  "location": "The emptied village",
+  "curios": [
+    {
+      "name": "Crock under the hearthstone",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a squat clay crock of coins half dug out from under a cracked stone hearth slab, cold ash and broken pottery round it",
+      "opened": "the same cracked hearth slab levered up, the clay crock beside it open and empty",
+      "skills": [
+        "Mining",
+        "Roguery",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Coffer in a dropped bundle",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "look": "a dropped bundle of linen lying on the ground beside a lost wooden clog, a small sealed coffer tied up inside it",
+      "opened": "the same linen bundle lying open and empty beside the wooden clog",
+      "skills": [
+        "Survival",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Survivor in the root cellar",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a low wooden root-cellar hatch in a little mound of earth, its lid propped up a hand's width, a fit woman crouched in the dark beneath it, only her watchful eyes and loose hair showing",
+      "opened": "the same root-cellar hatch thrown wide open, an empty blanket on its top step, nobody there",
+      "skills": [
+        "Negotiation",
+        "Leadership",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Last man in the cage cart",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a two-wheeled cart with an iron-barred cage on its bed, a broad muscular man in a homespun shirt and a plain iron collar sitting inside, his big hands on his knees, his face hidden under shaggy hair",
+      "opened": "the same cage cart with its barred door hanging open, nobody inside",
+      "skills": [
+        "Roguery",
+        "Smithing",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Taker left with the carts",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad man in a quilted jerkin asleep sitting on the tailboard of a cart, chin on his chest, eyes closed, a half-eaten loaf and a looted ham beside him",
+      "opened": "the same broad man awake, sitting on the tailboard with his wrists roped together in front of him, the loaf on the ground",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Cracked chapel bell",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a cracked bronze bell lying on its side on wooden blocks, its rope cut, its iron clapper beside it",
+      "opened": "the same wooden blocks bare, bronze filings and the clapper on the ground",
+      "skills": [
+        "Smithing",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Takers' loot cart",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a farm cart heaped with the village's grain sacks, copper pots, round cheeses and wool bales",
+      "opened": "the same farm cart emptied, a few spilled grains on its bed",
+      "skills": [
+        "Cooking",
+        "Crafting",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Ransacked healer's cupboard",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "large",
+      "look": "a tall wooden cupboard of little drawers knocked askew, most of its drawers pulled out and dangling, one small locked drawer still shut",
+      "opened": "the same cupboard with its last drawer pulled out and empty",
+      "skills": [
+        "Alchemy",
+        "Doctor",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Village well",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "large",
+      "look": "a stone village well with a little shingled roof on two posts, a wooden bucket of clear water on its rim",
+      "opened": "the same well with the bucket drawn up empty, the rope slack",
+      "skills": [
+        "Survival",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Hounds in the pigsty",
+      "holds": [
+        "injure"
+      ],
+      "type": "Kennel",
+      "form": "object",
+      "size": "large",
+      "look": "a low stone pigsty with a wooden half-door, three big hounds in spiked collars snarling over its wall",
+      "opened": "the same pigsty with its half-door latched, the hounds lying asleep inside",
+      "skills": [
+        "Animal Handling",
+        "Cooking",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Heap of seized farm tools",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of pitchforks, flails and threshing poles taken off the villagers, dumped against a broken fence rail",
+      "opened": "the same broken fence rail with only one cracked flail left at its foot",
+      "skills": [
+        "Crafting",
+        "Leadership",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Spoiled larder barrel",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "a broken-open pickle barrel of rotting cabbage and meat, flies swarming over it, a tipped milk churn beside it",
+      "opened": "the same barrel stoved in and emptied, the churn set upright",
+      "skills": [
+        "Cooking",
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Pile of broken doors",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a heap of torn-off cottage doors, smashed chairs and a table piled high across the lane",
+      "opened": "the same heap dragged apart into two piles, a gap through the middle",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Charred doorframe",
+      "holds": [
+        "wound"
+      ],
+      "type": "Deadfall",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high charred cottage doorframe standing alone, its scorched lintel beam hanging loose at one end",
+      "opened": "the same charred doorframe with its lintel pulled down and laid at its foot",
+      "skills": [
+        "Survival",
+        "Crafting",
+        "Athletics"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Village lane",
+      "look": "the walking ground is a muddy cart lane; behind it thatched cottages with their doors kicked in, a dropped basket and scattered washing at one side",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Deadfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Village square",
+      "look": "the walking ground is trampled cobbles; behind it cage carts left standing round the square, a toppled maypole and a stone cross",
+      "curioTypes": [
+        "Rescue",
+        "Capture",
+        "Storage",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Broken cottage",
+      "look": "the walking ground is the flagstone floor of a cottage with its front wall broken in; behind it a cold hearth, an overturned table and an empty dresser",
+      "curioTypes": [
+        "Stash",
+        "Save",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Chapel yard",
+      "look": "the walking ground is grass between old graves; behind it a small stone chapel with its door hanging off and the bell frame on its roof empty",
+      "curioTypes": [
+        "Harvest",
+        "Save",
+        "Deadfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Smithy",
+      "look": "the walking ground is beaten earth; behind it an open-fronted smithy with a cold forge and an anvil, the tool racks stripped bare",
+      "curioTypes": [
+        "Harvest",
+        "Arms cache",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Well green",
+      "look": "the walking ground is short grass; behind it a duck pond, an apple tree and a bench, the cottages beyond with their shutters hanging",
+      "curioTypes": [
+        "Spring",
+        "Lucky find",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Farmyard",
+      "look": "the walking ground is dung and straw; behind it a barn with its doors torn open, an empty hen run and a stone pigsty",
+      "curioTypes": [
+        "Kennel",
+        "Storage",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Burned row",
+      "look": "the walking ground is ash and charred straw; behind it a row of burned-out cottages with black roof beams standing up",
+      "curioTypes": [
+        "Deadfall",
+        "Barrier",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Healer's house",
+      "look": "the walking ground is a plank floor; behind it toppled shelves, bunches of dried herbs still hanging from the beams, a trapdoor left open",
+      "curioTypes": [
+        "Cabinet",
+        "Sickness",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Village edge",
+      "look": "the walking ground is a rutted road at the village edge; behind it a broken wooden gate in a wattle fence, cart tracks leading off into the fields",
+      "curioTypes": [
+        "Rescue",
+        "Capture",
+        "Kennel"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Mill yard",
+      "look": "the walking ground is a plank yard; behind it a watermill with its wheel stopped, spilled flour sacks at its door",
+      "curioTypes": [
+        "Storage",
+        "Arms cache",
+        "Lucky find",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Square holding yard",
+      "look": "the walking ground is the trampled cobbles of the square fenced off as a holding yard; behind it pens of hurdle fences round the square, a farm wagon made into an auction block with steps at the right side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "The taken inn",
+      "look": "the walking ground is the flagstone floor of the village inn; behind it a long bar with tapped barrels, a big hearth with a fire at one side, the takers' coats and nets slung over the benches",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {
+    "Kennel": "the takers' hounds penned or leashed: a bite for whoever comes near (natural, not a rigged weapon)"
+  }
+}

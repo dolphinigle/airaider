@@ -1,0 +1,388 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Cultists",
+  "location": "The hijacked cathedral",
+  "curios": [
+    {
+      "name": "Pulpit with a coin drawer",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "large",
+      "look": "a tall carved oak pulpit draped with a new red cloth, a little drawer in its base pulled open a finger's width with gold coins showing inside",
+      "opened": "the same carved oak pulpit with its little drawer pulled out and empty",
+      "skills": [
+        "Roguery",
+        "Negotiation",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Box among the kneeling cushions",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "look": "a stack of red velvet kneeling cushions on the floor, a small sealed box tucked between two of them",
+      "opened": "the same stack of red velvet cushions pushed apart, the gap between them empty",
+      "skills": [
+        "Roguery",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Dean in the stocks",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a set of wooden stocks on a low platform, a broad bare-chested man with a grey-flecked beard sitting locked in them by the ankles and wrists, his head hanging",
+      "opened": "the same wooden stocks on their platform with the top board lifted open and empty",
+      "skills": [
+        "Crafting",
+        "Roguery",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Doubting initiate",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a red initiate's robe slipping off one shoulder sitting on a stone step block, a plain red mask in her lap, her face turned away",
+      "opened": "the same stone step block with the red robe and the plain mask left on it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Preacher at his reading stand",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad muscular man in an open red robe over a bare chest standing at a low wooden reading stand with a scroll spread on it, his face shadowed in his hood",
+      "opened": "the same man kneeling beside the low reading stand with his hands tied behind his back, the scroll rolled up on the floor",
+      "skills": [
+        "Intimidation",
+        "Ranged",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Saint half recarved",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a life-size white marble saint statue half recarved into a hooded figure, its old face still showing on one side, marble chips and chisels at its foot",
+      "opened": "the same half-recarved marble statue with a big block cut away from its side, the marble chips swept up",
+      "skills": [
+        "Artistry",
+        "Mining",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Bread and wine handcart",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden handcart stacked with clay wine jugs and round loaves of bread under a red cloth, a basket of figs on top",
+      "opened": "the same wooden handcart standing empty, the red cloth folded in its bottom",
+      "skills": [
+        "Cooking",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Sacristy plate cupboard",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "large",
+      "look": "a tall carved oak cupboard with its doors ajar, gold chalices and a small jewelled book standing on its shelves",
+      "opened": "the same tall carved cupboard with its doors flung open and its shelves bare",
+      "skills": [
+        "Lore",
+        "Artistry",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Lay sister with bandages",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a plain grey kirtle with a laced bodice sitting on a stool, a basket of herbs and rolled bandages on her knees, her hood up and her face hidden",
+      "opened": "the same woman on her stool with the basket on her knees emptied of bandages, a few herb stalks left",
+      "skills": [
+        "Doctor",
+        "Nature",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Overfull candle tree",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a tall iron candle tree crowded with dozens of lit red candles, tipped far over on a cracked stone base, hot wax dripping down its arms",
+      "opened": "the same iron candle tree laid down flat on the floor, its candles snuffed and broken",
+      "skills": [
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Processional banner pole",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "large",
+      "look": "a tall carved processional pole in a stand of stones, a long red banner and a ring of little brass bells hanging from its crossbar",
+      "opened": "the same processional pole in its stand of stones with the red banner rolled tight round it",
+      "skills": [
+        "Leadership",
+        "Artistry",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Great chalice of drugged wine",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high gilded chalice on its own stem and foot brimming with dark wine, a sweet purple haze hanging over it",
+      "opened": "the same gilded chalice tipped over on its side, empty, a dark stain under its lip",
+      "skills": [
+        "Alchemy",
+        "Doctor",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Chained effigies",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a row of tall robed straw effigies on poles set in a wooden sill, chained together arm to arm into a wall",
+      "opened": "the same row of robed straw effigies with the chain cut and the middle two pulled over, a gap through them",
+      "skills": [
+        "Smithing",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Hooded figure in a tomb canopy",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "person",
+      "size": "large",
+      "look": "a canopied stone tomb with a carved bishop lying on top, its side panel slid open, a hooded figure crouched in the dark inside it",
+      "opened": "the same canopied stone tomb with its side panel slid wide open, the dark inside empty",
+      "skills": [
+        "Survival",
+        "Melee",
+        "Intimidation"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Cathedral steps",
+      "look": "the walking ground is the broad lowest step of the cathedral; behind it the great west doors standing open, red robes draped over the old saint statues, candle rings burning on every step",
+      "curioTypes": [
+        "Barrier",
+        "Hire",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Robed nave",
+      "look": "the walking ground is the long flagstone nave; behind it great pillars wrapped in red cloth, the old pews turned to face a new altar, robed effigies standing between the pillars",
+      "curioTypes": [
+        "Capture",
+        "Rockfall",
+        "War cry"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Pulpit and lectern",
+      "look": "the walking ground is the stone floor of the crossing; behind it a tall carved pulpit with a red cloth over it, rows of kneeling cushions, a candle ring at its foot",
+      "curioTypes": [
+        "Stash",
+        "Capture",
+        "Healer"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Recarving chapel",
+      "look": "the walking ground is a floor of marble chips and dust; behind it the old saints half recut into hooded figures, scaffolding and chisels at the side",
+      "curioTypes": [
+        "Harvest",
+        "Rockfall",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Sacristy",
+      "look": "the walking ground is the polished boards of the sacristy; behind it tall cupboards of plate and robes, a washing basin, a narrow window with red glass newly fitted",
+      "curioTypes": [
+        "Cabinet",
+        "Lucky find",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Initiates' cloister",
+      "look": "the walking ground is the stone cloister walk; behind it the garth filled with rows of bedrolls, new red robes drying on lines between the arches",
+      "curioTypes": [
+        "Healer",
+        "Storage",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Bishop's tombs",
+      "look": "the walking ground is the stone floor of an aisle of tombs; behind it canopied tombs of old bishops, red cloths thrown over their faces, candles on their lids",
+      "curioTypes": [
+        "Lurker",
+        "Rescue",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Penance yard",
+      "look": "the walking ground is the trodden earth of the close behind the cathedral; behind it a row of wooden stocks and whipping posts, the cathedral wall rising behind them",
+      "curioTypes": [
+        "Rescue",
+        "Barrier",
+        "War cry"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Choir of effigies",
+      "look": "the walking ground is the floor between the choir stalls; behind it every stall filled with a robed straw effigy, a great organ at the back hung with red cloth",
+      "curioTypes": [
+        "Sickness",
+        "Lurker",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Crypt stair",
+      "look": "the walking ground is the landing at the head of the crypt stair; behind it the dark stair going down at one side, a sealed old door with new chains, red candles set along the wall",
+      "curioTypes": [
+        "Sickness",
+        "Rockfall",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Hidden ritual temple",
+      "look": "the walking ground is the rough stone floor of a hidden temple under the crypt; behind it at the left side a ritual circle ringed with candles, at the right side a row of robed effigies, a low black altar set against the right wall",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "High altar under red",
+      "look": "the walking ground is the stone floor before the high altar; behind it at one side the great altar draped in red with a new carved idol on it, at the other side the rose window with its glass painted over red",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
+}

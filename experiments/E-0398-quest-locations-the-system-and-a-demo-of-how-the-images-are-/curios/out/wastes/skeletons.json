@@ -1,370 +1,383 @@
 {
- "locationType": "Wastes",
- "enemy": "Skeletons",
- "location": "The bone flats",
- "curios": [
-  {
-   "name": "Coin-sewn shroud",
-   "holds": [
-    "gold",
-    "item"
-   ],
-   "type": "Hidden treasure",
-   "form": "object",
-   "size": "large",
-   "look": "a long linen-wrapped burial bundle on a low bier of bleached bones, rows of gold coins sewn into its dusty wrappings and a jewelled amulet on its chest",
-   "opened": "the same burial bundle on its bier of bones, its wrappings slit and unpicked, the coins and the amulet gone",
-   "skills": [
-    "Tailoring",
-    "Lore",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Coffer under rusted shields",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a heap of rusted round shields leaning against each other on the sand, a small sealed coffer showing under their rims",
-   "opened": "the same heap of rusted shields knocked apart, the sand under them empty",
-   "skills": [
-    "Athletics",
-    "Smithing",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Prisoner in a ribcage",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "large",
-   "look": "a giant beast's bleached ribcage lying on its side, a broad, bare-chested, hairy-chested man sitting curled inside it, his wrists chained to one rib with a rusted chain, head down and face hidden",
-   "opened": "the same bleached ribcage with the rusted chain snapped and hanging from its rib, nobody inside",
-   "skills": [
-    "Melee",
-    "Smithing",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Bone digger",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit, curvy woman in a black linen wrap with a bare midriff kneeling in a shallow dug hollow of sand, lifting a skull out with both hands, her back half turned and her face hidden by her hood",
-   "opened": "the same woman kneeling in the dug hollow with her wrists and ankles roped, a cloth gag in her mouth, glaring, the skull on the sand beside her",
-   "skills": [
-    "Roguery",
-    "Intimidation",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Petrified spine",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a man-high column of huge stacked vertebrae turned to grey stone, streaked with faint green, standing up out of a little mound of sand",
-   "opened": "the same little mound of sand with a short broken stump of stone vertebrae left, chips of grey stone round it",
-   "skills": [
-    "Mining",
-    "Lore",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Salt slabs on a sledge",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "medium",
-   "look": "a wooden sledge stacked with grey salt slabs tied with rope, a camel's bleached skull lying beside it",
-   "opened": "the same wooden sledge, empty, its ropes cut and loose, the camel skull beside it",
-   "skills": [
-    "Mining",
-    "Negotiation",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Bone-setter in the shade",
-   "holds": [
-    "healing"
-   ],
-   "type": "Healer",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad, hairy-chested bare-chested man sitting cross-legged on a reed mat under a faded parasol, splints and rolls of linen laid out before him, his face shaded by a head-wrap",
-   "opened": "the same reed mat under the faded parasol, the linen rolls used up and the splints gone, nobody there",
-   "skills": [
-    "Doctor",
-    "Spirit",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Scorpion-nest skull",
-   "holds": [
-    "injure"
-   ],
-   "type": "Vermin",
-   "form": "object",
-   "size": "medium",
-   "look": "a huge horned beast skull lying on the sand, black scorpions swarming in and out of its eye sockets",
-   "opened": "the same huge horned skull, its eye sockets dark and empty, a few dead scorpions on the sand",
-   "skills": [
-    "Nature",
-    "Animal Handling",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Silver-tipped arrow jar",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "small",
-   "look": "a tall clay jar of white salt with a sheaf of arrows standing in it, their heads silvered and bright",
-   "opened": "the same clay jar of salt with only two bent arrows left in it",
-   "skills": [
-    "Ranged",
-    "Smithing",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Mummy-dust urn",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Foul air",
-   "form": "object",
-   "size": "medium",
-   "look": "a tall cracked clay urn on the sand, fine grey dust sifting from its cracks and hanging round it in a haze",
-   "opened": "the same cracked urn stoppered with a wad of cloth, the dust settled at its foot",
-   "skills": [
-    "Alchemy",
-    "Doctor",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Toppled war chariot",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a rusted war chariot tipped on its side, its two horse skeletons still in rotted harness beside it",
-   "opened": "the same rusted chariot hauled upright and pushed aside, the horse skeletons broken apart",
-   "skills": [
-    "Athletics",
-    "Smithing",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Propped tomb lintel",
-   "holds": [
-    "wound"
-   ],
-   "type": "Deadfall",
-   "form": "object",
-   "size": "large",
-   "look": "two carved sandstone posts with a heavy carved lintel balanced loosely across their tops, one post cracked and leaning",
-   "opened": "the same carved lintel fallen flat between the two posts, harmless, sand puffed round it",
-   "skills": [
-    "Roguery",
-    "Mining",
-    "Lore"
-   ]
+  "locationType": "Wastes",
+  "enemy": "Skeletons",
+  "location": "The bone flats",
+  "curios": [
+    {
+      "name": "Coin-sewn shroud",
+      "holds": [
+        "gold",
+        "item"
+      ],
+      "type": "Hidden treasure",
+      "form": "object",
+      "size": "large",
+      "look": "a long linen-wrapped burial bundle on a low bier of bleached bones, rows of gold coins sewn into its dusty wrappings and a jewelled amulet on its chest",
+      "opened": "the same burial bundle on its bier of bones, its wrappings slit and unpicked, the coins and the amulet gone",
+      "skills": [
+        "Tailoring",
+        "Lore",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Coffer under rusted shields",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of rusted round shields leaning against each other on the sand, a small sealed coffer showing under their rims",
+      "opened": "the same heap of rusted shields knocked apart, the sand under them empty",
+      "skills": [
+        "Athletics",
+        "Smithing",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Prisoner in a ribcage",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a giant beast's bleached ribcage lying on its side, a broad, bare-chested, hairy-chested man sitting curled inside it, his wrists chained to one rib with a rusted chain, head down and face hidden",
+      "opened": "the same bleached ribcage with the rusted chain snapped and hanging from its rib, nobody inside",
+      "skills": [
+        "Melee",
+        "Smithing",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Bone digger",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit, curvy woman in a black linen wrap with a bare midriff kneeling in a shallow dug hollow of sand, lifting a skull out with both hands, her back half turned and her face hidden by her hood",
+      "opened": "the same woman kneeling in the dug hollow with her wrists and ankles roped, a cloth gag in her mouth, glaring, the skull on the sand beside her",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Petrified spine",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a man-high column of huge stacked vertebrae turned to grey stone, streaked with faint green, standing up out of a little mound of sand",
+      "opened": "the same little mound of sand with a short broken stump of stone vertebrae left, chips of grey stone round it",
+      "skills": [
+        "Mining",
+        "Lore",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Salt slabs on a sledge",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden sledge stacked with grey salt slabs tied with rope, a camel's bleached skull lying beside it",
+      "opened": "the same wooden sledge, empty, its ropes cut and loose, the camel skull beside it",
+      "skills": [
+        "Mining",
+        "Negotiation",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Bone-setter in the shade",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad, hairy-chested bare-chested man sitting cross-legged on a reed mat under a faded parasol, splints and rolls of linen laid out before him, his face shaded by a head-wrap",
+      "opened": "the same reed mat under the faded parasol, the linen rolls used up and the splints gone, nobody there",
+      "skills": [
+        "Doctor",
+        "Spirit",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Scorpion-nest skull",
+      "holds": [
+        "injure"
+      ],
+      "type": "Vermin",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge horned beast skull lying on the sand, black scorpions swarming in and out of its eye sockets",
+      "opened": "the same huge horned skull, its eye sockets dark and empty, a few dead scorpions on the sand",
+      "skills": [
+        "Nature",
+        "Animal Handling",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Silver-tipped arrow jar",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "small",
+      "look": "a tall clay jar of white salt with a sheaf of arrows standing in it, their heads silvered and bright",
+      "opened": "the same clay jar of salt with only two bent arrows left in it",
+      "skills": [
+        "Ranged",
+        "Smithing",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Mummy-dust urn",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall cracked clay urn on the sand, fine grey dust sifting from its cracks and hanging round it in a haze",
+      "opened": "the same cracked urn stoppered with a wad of cloth, the dust settled at its foot",
+      "skills": [
+        "Alchemy",
+        "Doctor",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Toppled war chariot",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a rusted war chariot tipped on its side, its two horse skeletons still in rotted harness beside it",
+      "opened": "the same rusted chariot hauled upright and pushed aside, the horse skeletons broken apart",
+      "skills": [
+        "Athletics",
+        "Smithing",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Propped tomb lintel",
+      "holds": [
+        "wound"
+      ],
+      "type": "Deadfall",
+      "form": "object",
+      "size": "large",
+      "look": "two carved sandstone posts with a heavy carved lintel balanced loosely across their tops, one post cracked and leaning",
+      "opened": "the same carved lintel fallen flat between the two posts, harmless, sand puffed round it",
+      "skills": [
+        "Roguery",
+        "Mining",
+        "Lore"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Bone road",
+      "look": "the walking ground is a hard white salt-crust road; behind it heaps of bleached bones and rows of broken grave markers running away over the flats",
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Barrier",
+        "Deadfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Rib arches",
+      "look": "the walking ground is firm sand; behind it a vast beast's ribcage rising from the sand like a row of white arches, its skull half buried at one side",
+      "curioTypes": [
+        "Rescue",
+        "Harvest",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Shield field",
+      "look": "the walking ground is packed gravel; behind it rusted shields and broken spears stuck in the sand in long crooked rows, green grave-light flickering among them",
+      "curioTypes": [
+        "Lucky find",
+        "Arms cache",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Salt pan",
+      "look": "the walking ground is cracked white salt flats; behind it heat shimmer, small salt cairns and a far line of mesas",
+      "curioTypes": [
+        "Storage",
+        "Healer",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Lost caravan",
+      "look": "the walking ground is a sandy track; behind it a ring of camel skeletons still in their packs and a broken litter, wind-torn cloth on poles",
+      "curioTypes": [
+        "Storage",
+        "Hidden treasure",
+        "Healer",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Grave-marker hill",
+      "look": "the walking ground is a sandy path along a slope; behind it a hillside of broken wooden and stone grave markers, some glowing faint green",
+      "curioTypes": [
+        "Hidden treasure",
+        "Capture",
+        "Deadfall",
+        "Vermin"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Embalmers' ruin",
+      "look": "the walking ground is a sand-drifted stone floor; behind it broken sandstone walls, stone embalming tables and torn linen strips hanging from pegs",
+      "curioTypes": [
+        "Hidden treasure",
+        "Foul air",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Dune hollow",
+      "look": "the walking ground is firm sand in a hollow; behind it pale dunes with bones and skulls poking out of their slopes",
+      "curioTypes": [
+        "Rescue",
+        "Capture",
+        "Vermin",
+        "Healer"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Dry riverbed",
+      "look": "the walking ground is the cracked mud floor of a dry riverbed; behind it low banks with bones jutting from the clay and a dead tamarisk",
+      "curioTypes": [
+        "Harvest",
+        "Lucky find",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fallen colonnade",
+      "look": "the walking ground is flagstones half covered by sand; behind it a row of toppled and standing sandstone columns, a headless statue among them",
+      "curioTypes": [
+        "Deadfall",
+        "Rescue",
+        "Harvest",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Necromancer's barrow",
+      "look": "the walking ground is cracked flagstones before the barrow; behind it a great earthen mound ringed with standing bones, its stone doorway glowing green, the flagstones before the door clear",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Field of the fallen kings",
+      "look": "the walking ground is packed sand; behind it a heap of skeleton warriors among rusted chariots, rotted banners on leaning poles, green grave-light in their eye sockets",
+      "curioTypes": [
+        "Arms cache",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Throne of bones",
+      "look": "the walking ground is a paved stone causeway; behind it a broad stepped platform of bones and a throne built of skulls at one side, broken grave markers round it, an open space at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {
+    "Vermin": "a nest or swarm of stinging or biting creatures: bats, scorpions, flies (the image model refuses rigged weapons, E-0398 v25)"
   }
- ],
- "rooms": [
-  {
-   "name": "Bone road",
-   "look": "the walking ground is a hard white salt-crust road; behind it heaps of bleached bones and rows of broken grave markers running away over the flats",
-   "curioTypes": [
-    "Lucky find",
-    "Storage",
-    "Barrier",
-    "Deadfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Rib arches",
-   "look": "the walking ground is firm sand; behind it a vast beast's ribcage rising from the sand like a row of white arches, its skull half buried at one side",
-   "curioTypes": [
-    "Rescue",
-    "Harvest",
-    "Vermin"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Shield field",
-   "look": "the walking ground is packed gravel; behind it rusted shields and broken spears stuck in the sand in long crooked rows, green grave-light flickering among them",
-   "curioTypes": [
-    "Lucky find",
-    "Arms cache",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Salt pan",
-   "look": "the walking ground is cracked white salt flats; behind it heat shimmer, small salt cairns and a far line of mesas",
-   "curioTypes": [
-    "Storage",
-    "Healer",
-    "Foul air"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Lost caravan",
-   "look": "the walking ground is a sandy track; behind it a ring of camel skeletons still in their packs and a broken litter, wind-torn cloth on poles",
-   "curioTypes": [
-    "Storage",
-    "Hidden treasure",
-    "Healer",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Grave-marker hill",
-   "look": "the walking ground is a sandy path along a slope; behind it a hillside of broken wooden and stone grave markers, some glowing faint green",
-   "curioTypes": [
-    "Hidden treasure",
-    "Capture",
-    "Deadfall",
-    "Vermin"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Embalmers' ruin",
-   "look": "the walking ground is a sand-drifted stone floor; behind it broken sandstone walls, stone embalming tables and torn linen strips hanging from pegs",
-   "curioTypes": [
-    "Hidden treasure",
-    "Foul air",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Dune hollow",
-   "look": "the walking ground is firm sand in a hollow; behind it pale dunes with bones and skulls poking out of their slopes",
-   "curioTypes": [
-    "Rescue",
-    "Capture",
-    "Vermin",
-    "Healer"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Dry riverbed",
-   "look": "the walking ground is the cracked mud floor of a dry riverbed; behind it low banks with bones jutting from the clay and a dead tamarisk",
-   "curioTypes": [
-    "Harvest",
-    "Lucky find",
-    "Foul air"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Fallen colonnade",
-   "look": "the walking ground is flagstones half covered by sand; behind it a row of toppled and standing sandstone columns, a headless statue among them",
-   "curioTypes": [
-    "Deadfall",
-    "Rescue",
-    "Harvest",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Necromancer's barrow",
-   "look": "the walking ground is cracked flagstones before the barrow; behind it a great earthen mound ringed with standing bones, its stone doorway glowing green, the flagstones before the door clear",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Field of the fallen kings",
-   "look": "the walking ground is packed sand; behind it a heap of skeleton warriors among rusted chariots, rotted banners on leaning poles, green grave-light in their eye sockets",
-   "curioTypes": [
-    "Arms cache",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Throne of bones",
-   "look": "the walking ground is a paved stone causeway; behind it a broad stepped platform of bones and a throne built of skulls at one side, broken grave markers round it, an open space at the back centre",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {
-  "Vermin": "a nest or swarm of stinging or biting creatures: bats, scorpions, flies (the image model refuses rigged weapons, E-0398 v25)"
- }
 }

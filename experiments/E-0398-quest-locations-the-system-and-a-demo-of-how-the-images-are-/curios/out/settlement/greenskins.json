@@ -1,388 +1,401 @@
 {
- "locationType": "Settlement",
- "enemy": "Greenskins",
- "location": "The raided village",
- "curios": [
-  {
-   "name": "Coins in a butter churn",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "small",
-   "look": "a tall wooden butter churn bound with iron hoops, its plunger handle standing out of the lid, a few silver coins stuck in the dried cream on its rim",
-   "opened": "the same butter churn tipped on its side with its lid off, empty, a smear of spilled cream beside it",
-   "skills": [
-    "Roguery",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Coffer in a goat cart",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a small two-wheeled wooden goat cart tipped on its side, a sealed iron-bound coffer still strapped in its bed, a brown nanny goat tethered to its shaft",
-   "opened": "the same tipped goat cart with the straps cut and its bed empty, the goat still tethered to the shaft",
-   "skills": [
-    "Animal Handling",
-    "Athletics",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Villager roped to a spiked log",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad-shouldered bare-chested man with a hairy chest sitting with his back against a sharpened upright log, wrists roped behind it, head hung low and face hidden by sweaty hair, a torn red rag tied round the log",
-   "opened": "the same sharpened log with cut ropes lying at its foot, the torn red rag still on it, nobody there",
-   "skills": [
-    "Roguery",
-    "Melee",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Farm wife wanting revenge",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a soot-streaked laced bodice and rolled sleeves sitting on an upturned milk pail, seen from behind, her long braid down her back, a bundled shawl pack at her feet",
-   "opened": "the same upturned milk pail with a dropped headscarf on it, nobody there",
-   "skills": [
-    "Leadership",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Raider gorging on a ham",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a huge muscular green-skinned orc man with tusks and a hairy chest sitting on a cider barrel, gnawing a whole roast ham held in both hands, a heap of stolen silver cups at his feet",
-   "opened": "the same orc man sitting on the cider barrel with his wrists roped in front of him and his ankles tied, glaring, the half-eaten ham and silver cups on the ground beside him",
-   "skills": [
-    "Roguery",
-    "Intimidation",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Orc bloomery",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a squat crude clay furnace on a stone base, cracked open down one side, a glowing lump of dark iron bloom showing in the crack, a bellows of patched hide beside it",
-   "opened": "the same cracked clay furnace cold and grey, the crack empty where the iron bloom was taken out",
-   "skills": [
-    "Smithing",
-    "Mining",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Cheese press and wheels",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "medium",
-   "look": "a heavy wooden cheese press with an iron screw on top, big round cheeses in cloth stacked on its bed and on the ground beside it",
-   "opened": "the same cheese press with its bed bare, one cracked cheese left on the ground",
-   "skills": [
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Wise-woman's cupboard",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a short painted wooden cupboard with its doors torn off, stoppered clay jars and herb bundles on its shelves, a small corked blue glass bottle on the top shelf",
-   "opened": "the same cupboard with its shelves swept bare, the blue bottle gone, a few dried herbs on the ground",
-   "skills": [
-    "Alchemy",
-    "Doctor",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Bread oven still warm",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "medium",
-   "look": "a domed clay bread oven on a stone base, a low glow in its arched mouth, round brown loaves cooling on a plank beside it",
-   "opened": "the same clay oven gone cold, the plank beside it bare but for crumbs",
-   "skills": [
-    "Cooking",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Burning haystack",
-   "holds": [
-    "injure"
-   ],
-   "type": "Exposure",
-   "form": "object",
-   "size": "large",
-   "look": "a tall round haystack on fire, orange flames and thick black smoke pouring from its top",
-   "opened": "the same haystack burned down to a low black smouldering heap",
-   "skills": [
-    "Survival",
-    "Magic",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Woodcutters' axe block",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "a broad oak chopping block, three long woodcutting axes sunk in its top, split logs stacked against it",
-   "opened": "the same chopping block with one axe left sunk in it, the other two gone",
-   "skills": [
-    "Melee",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Smouldering hide tent",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Foul air",
-   "form": "object",
-   "size": "large",
-   "look": "a crude cone tent of stitched raw hides on poles, a horned skull hung on its peak, thick greasy grey smoke leaking from its seams",
-   "opened": "the same hide tent slit open down one side and cold, the smoke gone",
-   "skills": [
-    "Survival",
-    "Alchemy",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Furniture barricade",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a chest-high jumble of tables, benches, a painted dresser and a cartwheel piled together, a torn red banner stuck in the top",
-   "opened": "the same jumble dragged apart, a clear gap through the middle",
-   "skills": [
-    "Athletics",
-    "Crafting",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Goblin in the chicken coop",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a wooden chicken coop on short legs, a pair of yellow eyes and a long-clawed green hand showing in its small dark door, feathers scattered round it",
-   "opened": "the same chicken coop with its door hanging open, empty, a few feathers on the ground",
-   "skills": [
-    "Melee",
-    "Ranged",
-    "Survival"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Village lane",
-   "look": "the walking ground is a muddy lane between cottages; behind it thatched cottages with smashed shutters and kicked-in doors, a torn red banner tied to a fence post",
-   "curioTypes": [
-    "Lucky find",
-    "Barrier",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Burning barns",
-   "look": "the walking ground is a trampled farmyard; behind it two big timber barns on fire, flames out of their roofs, a broken hay wain against the fence",
-   "curioTypes": [
-    "Exposure",
-    "Storage",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Harvest field",
-   "look": "the walking ground is a cart track along a field edge; behind it a wheat field half cut, sheaves standing in rows, a farmhouse burning far off",
-   "curioTypes": [
-    "Exposure",
-    "Capture",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Smithy yard",
-   "look": "the walking ground is cinder-black earth outside the smithy; behind it the smithy's open front with a cold forge and hanging tongs, horseshoes nailed round the door",
-   "curioTypes": [
-    "Harvest",
-    "Arms cache",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bakehouse yard",
-   "look": "the walking ground is a flagged yard behind the bakehouse; behind it a low stone bakehouse with flour sacks by the door and a woodpile under the eaves",
-   "curioTypes": [
-    "Rest spot",
-    "Stash",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Village green",
-   "look": "the walking ground is the trampled village green; behind it a duck pond with reeds, a great old willow, orc hide tents pitched along the far side",
-   "curioTypes": [
-    "Rest spot",
-    "Hire",
-    "Foul air"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Watermill",
-   "look": "the walking ground is the bank path by the mill; behind it the timber watermill with its wheel stopped, the millpond still and grey, sacks spilled from the loading door",
-   "curioTypes": [
-    "Storage",
-    "Cabinet",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Orc tents",
-   "look": "the walking ground is churned mud among the raiders' tents; behind it hide tents on poles, skull totems, cookfires, stolen chairs and chests heaped by the tent flaps",
-   "curioTypes": [
-    "Foul air",
-    "Rescue",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Wise woman's garden",
-   "look": "the walking ground is a stepping-stone path; behind it a herb garden trampled flat, a crooked cottage with herb bundles hanging from its eaves, beehives knocked over",
-   "curioTypes": [
-    "Cabinet",
-    "Stash",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Pig sties",
-   "look": "the walking ground is a straw-strewn yard; behind it low stone pig sties with broken gates, a muck heap at one side, gnawed bones on the wall top",
-   "curioTypes": [
-    "Lurker",
-    "Harvest",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Chapel steps",
-   "look": "the walking ground is the flagged path before the village chapel; behind it a small stone chapel with its door broken in, a skull totem planted by the steps, a yew at one side",
-   "curioTypes": [
-    "Rescue",
-    "Hire",
-    "Exposure"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Market square",
-   "look": "the walking ground is the cobbled market square; behind it half-timbered houses, a stone market cross hung with torn red banners at one side, smashed stalls at the other",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "War camp gate",
-   "look": "the walking ground is churned mud before the war camp; behind it a palisade of spiked logs with skull totems and torn red banners on its gate posts, hide tent peaks and smoke above it",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ]
+  "locationType": "Settlement",
+  "enemy": "Greenskins",
+  "location": "The raided village",
+  "curios": [
+    {
+      "name": "Coins in a butter churn",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a tall wooden butter churn bound with iron hoops, its plunger handle standing out of the lid, a few silver coins stuck in the dried cream on its rim",
+      "opened": "the same butter churn tipped on its side with its lid off, empty, a smear of spilled cream beside it",
+      "skills": [
+        "Roguery",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Coffer in a goat cart",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a small two-wheeled wooden goat cart tipped on its side, a sealed iron-bound coffer still strapped in its bed, a brown nanny goat tethered to its shaft",
+      "opened": "the same tipped goat cart with the straps cut and its bed empty, the goat still tethered to the shaft",
+      "skills": [
+        "Animal Handling",
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Villager roped to a spiked log",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad-shouldered bare-chested man with a hairy chest sitting with his back against a sharpened upright log, wrists roped behind it, head hung low and face hidden by sweaty hair, a torn red rag tied round the log",
+      "opened": "the same sharpened log with cut ropes lying at its foot, the torn red rag still on it, nobody there",
+      "skills": [
+        "Roguery",
+        "Melee",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Farm wife wanting revenge",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a soot-streaked laced bodice and rolled sleeves sitting on an upturned milk pail, seen from behind, her long braid down her back, a bundled shawl pack at her feet",
+      "opened": "the same upturned milk pail with a dropped headscarf on it, nobody there",
+      "skills": [
+        "Leadership",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Raider gorging on a ham",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a huge muscular green-skinned orc man with tusks and a hairy chest sitting on a cider barrel, gnawing a whole roast ham held in both hands, a heap of stolen silver cups at his feet",
+      "opened": "the same orc man sitting on the cider barrel with his wrists roped in front of him and his ankles tied, glaring, the half-eaten ham and silver cups on the ground beside him",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Orc bloomery",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a squat crude clay furnace on a stone base, cracked open down one side, a glowing lump of dark iron bloom showing in the crack, a bellows of patched hide beside it",
+      "opened": "the same cracked clay furnace cold and grey, the crack empty where the iron bloom was taken out",
+      "skills": [
+        "Smithing",
+        "Mining",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Cheese press and wheels",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a heavy wooden cheese press with an iron screw on top, big round cheeses in cloth stacked on its bed and on the ground beside it",
+      "opened": "the same cheese press with its bed bare, one cracked cheese left on the ground",
+      "skills": [
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Wise-woman's cupboard",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a short painted wooden cupboard with its doors torn off, stoppered clay jars and herb bundles on its shelves, a small corked blue glass bottle on the top shelf",
+      "opened": "the same cupboard with its shelves swept bare, the blue bottle gone, a few dried herbs on the ground",
+      "skills": [
+        "Alchemy",
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Bread oven still warm",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a domed clay bread oven on a stone base, a low glow in its arched mouth, round brown loaves cooling on a plank beside it",
+      "opened": "the same clay oven gone cold, the plank beside it bare but for crumbs",
+      "skills": [
+        "Cooking",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Burning haystack",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "large",
+      "look": "a tall round haystack on fire, orange flames and thick black smoke pouring from its top",
+      "opened": "the same haystack burned down to a low black smouldering heap",
+      "skills": [
+        "Survival",
+        "Magic",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Woodcutters' axe block",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a broad oak chopping block, three long woodcutting axes sunk in its top, split logs stacked against it",
+      "opened": "the same chopping block with one axe left sunk in it, the other two gone",
+      "skills": [
+        "Melee",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Smouldering hide tent",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "large",
+      "look": "a crude cone tent of stitched raw hides on poles, a horned skull hung on its peak, thick greasy grey smoke leaking from its seams",
+      "opened": "the same hide tent slit open down one side and cold, the smoke gone",
+      "skills": [
+        "Survival",
+        "Alchemy",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Furniture barricade",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a chest-high jumble of tables, benches, a painted dresser and a cartwheel piled together, a torn red banner stuck in the top",
+      "opened": "the same jumble dragged apart, a clear gap through the middle",
+      "skills": [
+        "Athletics",
+        "Crafting",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Goblin in the chicken coop",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden chicken coop on short legs, a pair of yellow eyes and a long-clawed green hand showing in its small dark door, feathers scattered round it",
+      "opened": "the same chicken coop with its door hanging open, empty, a few feathers on the ground",
+      "skills": [
+        "Melee",
+        "Ranged",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Village lane",
+      "look": "the walking ground is a muddy lane between cottages; behind it thatched cottages with smashed shutters and kicked-in doors, a torn red banner tied to a fence post",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Burning barns",
+      "look": "the walking ground is a trampled farmyard; behind it two big timber barns on fire, flames out of their roofs, a broken hay wain against the fence",
+      "curioTypes": [
+        "Exposure",
+        "Storage",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Harvest field",
+      "look": "the walking ground is a cart track along a field edge; behind it a wheat field half cut, sheaves standing in rows, a farmhouse burning far off",
+      "curioTypes": [
+        "Exposure",
+        "Capture",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Smithy yard",
+      "look": "the walking ground is cinder-black earth outside the smithy; behind it the smithy's open front with a cold forge and hanging tongs, horseshoes nailed round the door",
+      "curioTypes": [
+        "Harvest",
+        "Arms cache",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bakehouse yard",
+      "look": "the walking ground is a flagged yard behind the bakehouse; behind it a low stone bakehouse with flour sacks by the door and a woodpile under the eaves",
+      "curioTypes": [
+        "Rest spot",
+        "Stash",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Village green",
+      "look": "the walking ground is the trampled village green; behind it a duck pond with reeds, a great old willow, orc hide tents pitched along the far side",
+      "curioTypes": [
+        "Rest spot",
+        "Hire",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Watermill",
+      "look": "the walking ground is the bank path by the mill; behind it the timber watermill with its wheel stopped, the millpond still and grey, sacks spilled from the loading door",
+      "curioTypes": [
+        "Storage",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Orc tents",
+      "look": "the walking ground is churned mud among the raiders' tents; behind it hide tents on poles, skull totems, cookfires, stolen chairs and chests heaped by the tent flaps",
+      "curioTypes": [
+        "Foul air",
+        "Rescue",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Wise woman's garden",
+      "look": "the walking ground is a stepping-stone path; behind it a herb garden trampled flat, a crooked cottage with herb bundles hanging from its eaves, beehives knocked over",
+      "curioTypes": [
+        "Cabinet",
+        "Stash",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Pig sties",
+      "look": "the walking ground is a straw-strewn yard; behind it low stone pig sties with broken gates, a muck heap at one side, gnawed bones on the wall top",
+      "curioTypes": [
+        "Lurker",
+        "Harvest",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Chapel steps",
+      "look": "the walking ground is the flagged path before the village chapel; behind it a small stone chapel with its door broken in, a skull totem planted by the steps, a yew at one side",
+      "curioTypes": [
+        "Rescue",
+        "Hire",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Market square",
+      "look": "the walking ground is the cobbled market square; behind it half-timbered houses, a stone market cross hung with torn red banners at one side, smashed stalls at the other",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "War camp gate",
+      "look": "the walking ground is churned mud before the war camp; behind it a palisade of spiked logs with skull totems and torn red banners on its gate posts, hide tent peaks and smoke above it",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ]
 }

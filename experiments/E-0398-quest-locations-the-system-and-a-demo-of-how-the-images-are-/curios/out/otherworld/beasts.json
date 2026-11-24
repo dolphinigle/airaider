@@ -1,0 +1,375 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Beasts",
+  "location": "The primal wilds",
+  "curios": [
+    {
+      "name": "Ground nest of shiny things",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge bowl-shaped ground nest of sticks and grass, lined with coins, buckles and bits of shiny metal",
+      "opened": "the same stick nest with its lining pulled out, bare grass inside",
+      "skills": [
+        "Nature",
+        "Survival",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Box under a tortoise shell",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a huge empty tortoise shell lying upside down, a small sealed box sitting in its hollow",
+      "opened": "the same huge tortoise shell upside down with its hollow empty",
+      "skills": [
+        "Athletics",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Gored huntress against a rock",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a hide halter top and short skirt sitting slumped against a rock, a bloody wrap round her thigh, head back, eyes closed",
+      "opened": "the same rock with a bloodied cloth left at its foot, nobody there",
+      "skills": [
+        "Doctor",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Rider asleep against his saddle",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a muscular bare-chested man with a hairy chest asleep sitting against a huge beast saddle set on the ground, head back, eyes closed, mouth open in a snore",
+      "opened": "the same muscular man sitting against the saddle with his wrists roped together in front and his ankles tied",
+      "skills": [
+        "Roguery",
+        "Animal Handling",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Giant shed claw",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a curved black claw as tall as a man standing tip-up in the earth, its root still ragged where it broke away",
+      "opened": "the same spot with only a split stub of claw left in the earth",
+      "skills": [
+        "Crafting",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Windfall of giant fruit",
+      "holds": [
+        "goods"
+      ],
+      "type": "Forage",
+      "form": "object",
+      "size": "large",
+      "look": "a pile of fallen yellow fruits each the size of a barrel, one split open to show red flesh",
+      "opened": "the same spot with one bruised half fruit left",
+      "skills": [
+        "Cooking",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Naturalist's easel",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "an artist's easel with a sketch of a giant beast on it, a box of paints and a locked case of specimen vials at its feet",
+      "opened": "the same easel with its sketch torn and the case of vials gone",
+      "skills": [
+        "Artistry",
+        "Lore",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Rainwater in a giant skull",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge upturned beast skull resting on its crown, its bowl brimming with clear rainwater",
+      "opened": "the same upturned skull with its bowl drained",
+      "skills": [
+        "Survival",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Sun-baked rock heap",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high heap of dark rocks baked in the huge sun, heat haze rippling off them",
+      "opened": "the same rock heap in shade, cooled",
+      "skills": [
+        "Survival",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Claw-marked standing stone",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "large",
+      "look": "a tall standing stone with deep claw gouges down its face, smeared with red ochre handprints",
+      "opened": "the same standing stone with its ochre handprints rubbed off",
+      "skills": [
+        "Spirit",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Rotting giant haunch",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "large",
+      "look": "a huge rotting haunch of a giant beast lying on the ground, green and swollen, flies swarming it",
+      "opened": "the same haunch burned black and dry",
+      "skills": [
+        "Doctor",
+        "Alchemy",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Fence of giant ribs",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a fence of huge curved ribs stuck in the earth side by side, thorny vines grown through them",
+      "opened": "the same rib fence with two ribs dug out and laid down, a gap between them",
+      "skills": [
+        "Athletics",
+        "Mining",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Crocodile on a log",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a huge crocodile lying flat and still along a fallen log, eyes half closed, jaws a crack open",
+      "opened": "the same fallen log bare, a long drag mark beside it",
+      "skills": [
+        "Survival",
+        "Animal Handling",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Sun-baked plain",
+      "look": "the walking ground is dry cracked earth; behind it a flat plain under a huge low sun, giant beasts grazing far off",
+      "curioTypes": [
+        "Exposure",
+        "Stash",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Tall grass",
+      "look": "the walking ground is a trampled path; behind it grass taller than a man waving in the wind, a beast's back rising out of it far off",
+      "curioTypes": [
+        "Lucky find",
+        "Lurker",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Watering hole",
+      "look": "the walking ground is a dry mud bank; behind it a wide brown watering hole with giant beasts drinking, reeds at the edges",
+      "curioTypes": [
+        "Lurker",
+        "Spring",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Claw-marked forest",
+      "look": "the walking ground is leaf litter; behind it huge trees gouged with deep claw marks, broken branches at the sides",
+      "curioTypes": [
+        "Harvest",
+        "Barrier",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bone field",
+      "look": "the walking ground is dry ground strewn with bones; behind it gnawed giant skeletons and ribs, vultures on them",
+      "curioTypes": [
+        "Harvest",
+        "Sickness",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Track flats",
+      "look": "the walking ground is baked mud with huge footprints; behind it a wide flat of dried mud crossed by tracks as big as tubs",
+      "curioTypes": [
+        "Lucky find",
+        "Exposure",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Giant fern valley",
+      "look": "the walking ground is a mossy path; behind it ferns as tall as trees and steaming pools, a giant insect resting on a frond",
+      "curioTypes": [
+        "Forage",
+        "Spring",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Boulder ridge",
+      "look": "the walking ground is a stony ridge top; behind it great boulders and a view over the plains far below",
+      "curioTypes": [
+        "Blessing",
+        "Barrier",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fruit grove",
+      "look": "the walking ground is fallen leaves; behind it trees heavy with giant yellow fruits, a beast stripping a branch",
+      "curioTypes": [
+        "Forage",
+        "Capture",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Beast-rider camp",
+      "look": "the walking ground is trodden earth; behind it hide lean-tos, a great saddle on a frame and a fire pit with bones",
+      "curioTypes": [
+        "Capture",
+        "Cabinet",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Pack leader's den",
+      "look": "the walking ground is trodden earth before the den; behind it a great cave mouth in a hill ringed with gnawed bones and claw-marked trees, open ground at the back centre",
+      "curioTypes": [
+        "Sickness",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sun rock",
+      "look": "the walking ground is the broad flat top of a great rock, filling the bottom quarter from edge to edge; behind it the plains below and the huge sun on the horizon, open rock at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
+}

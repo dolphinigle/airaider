@@ -1,383 +1,395 @@
 {
- "locationType": "Ruins",
- "enemy": "Slimes",
- "location": "The flooded ruins",
- "curios": [
-  {
-   "name": "Diving bell on its side",
-   "holds": [
-    "gold",
-    "item"
-   ],
-   "type": "Hidden treasure",
-   "form": "object",
-   "size": "large",
-   "look": "a rusted iron diving bell lying on its side on wooden chocks, its round glass porthole cracked, green slime dripping from its rim",
-   "opened": "the same diving bell rolled upright on its chocks, its inside empty and scraped clean",
-   "skills": [
-    "Athletics",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Gondola stranded on blocks",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a long black gondola tipped on its side across stone blocks, its wood eaten in pale pits by acid, a small sealed box wedged under its seat",
-   "opened": "the same stranded gondola with the space under its seat empty",
-   "skills": [
-    "Survival",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Clinging to a lamp post",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit woman in a soaked shirt and breeches clinging to the base of an iron lamp post, her legs sunk to the hips in a mound of clear green jelly, head bowed and face hidden by wet hair",
-   "opened": "the same iron lamp post with the jelly mound split and shrivelled at its base, nobody there",
-   "skills": [
-    "Alchemy",
-    "Athletics",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Salvage diver for hire",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad bare-chested man in wet leather breeches sitting on a stone bollard, a diving mask pushed up on his head, wringing out a coil of rope",
-   "opened": "the same stone bollard with the coil of rope left on it, nobody there",
-   "skills": [
-    "Negotiation",
-    "Leadership",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Acid-burned scavenger",
-   "holds": [
-    "captive"
-   ],
-   "type": "Tend",
-   "form": "person",
-   "size": "medium",
-   "look": "a muscular man in torn breeches lying propped against a crate, red acid burns on his bare legs, eyes shut, a bulging scavenging sack beside him",
-   "opened": "the same muscular man sitting against the crate with his legs bandaged and his wrists roped together in front of him",
-   "skills": [
-    "Doctor",
-    "Alchemy",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Acid-etched chandelier",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a fallen crystal chandelier lying in a heap on its bent brass frame, its crystals etched milky by acid, slime glistening on them",
-   "opened": "the same bent brass frame with its crystals stripped off, a few chipped beads left",
-   "skills": [
-    "Crafting",
-    "Alchemy",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Sealed amphora rack",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a wooden rack of tall clay amphorae, wax-sealed and whole, the wood of the rack pitted by acid but standing",
-   "opened": "the same wooden rack standing empty, a broken wax seal on the ground",
-   "skills": [
-    "Cooking",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Drowned library's scroll rack",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "large",
-   "look": "a tall rack of wax-sealed bronze scroll tubes, dripping, their bronze stained green, one tube capped in silver",
-   "opened": "the same rack of scroll tubes with the silver-capped tube gone, an empty slot in the rack",
-   "skills": [
-    "Lore",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Hammock frame with dry blankets",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "large",
-   "look": "a wooden A-frame hammock stand on a few dry stones, a canvas hammock slung in it with folded dry blankets, a hooded lantern hung on the frame",
-   "opened": "the same hammock stand with the hammock sagging and the blankets rumpled, the lantern out",
-   "skills": [
-    "Survival",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Dripping acid awning",
-   "holds": [
-    "injure"
-   ],
-   "type": "Trap",
-   "form": "object",
-   "size": "large",
-   "look": "a sagging market awning of rotten canvas on four iron poles, thick green slime pooled in its middle and dripping through holes in the cloth",
-   "opened": "the same awning frame with the rotten canvas pulled down and folded away, the slime washed off its poles",
-   "skills": [
-    "Alchemy",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Dredgers' hook rack",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "a wooden rack of long iron dredging hooks and barbed harpoons, a coil of tarred rope and a bucket of salt at its foot",
-   "opened": "the same wooden rack with half its hooks and harpoons gone, the salt bucket empty",
-   "skills": [
-    "Smithing",
-    "Ranged",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Fouled drinking fountain",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Sickness",
-   "form": "object",
-   "size": "medium",
-   "look": "a carved stone drinking fountain on a pillar, yellow-green slime oozing from its spout and filling its little basin",
-   "opened": "the same stone fountain scrubbed out and dry, its spout plugged with a rag",
-   "skills": [
-    "Doctor",
-    "Nature",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Fallen aqueduct arch",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a broken stone aqueduct arch segment lying on its side, its water channel dripping green slime, rubble heaped round it",
-   "opened": "the same broken arch segment levered round on its side, a clear gap opened beside it",
-   "skills": [
-    "Athletics",
-    "Mining",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Clear slime in a bathtub",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a marble bathtub on clawed feet full to the brim with what looks like clear still water, a half-dissolved boot sunk in it",
-   "opened": "the same marble bathtub empty and dry, the dissolved boot lying in its bottom",
-   "skills": [
-    "Alchemy",
-    "Magic",
-    "Melee"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Sunken avenue",
-   "look": "the walking ground is a raised causeway of paving stones above the flood; behind it the green water of the flooded street, the upper floors of houses rising from it, ooze dripping down their fronts",
-   "curioTypes": [
-    "Hire",
-    "Barrier",
-    "Trap"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Canal bridge",
-   "look": "the walking ground is the broad stone deck of a canal bridge, its deck filling the whole bottom quarter from edge to edge; behind its far parapet the flooded city spreading away, acid-eaten boats sunk in the canal",
-   "curioTypes": [
-    "Barrier",
-    "Lucky find",
-    "Save"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bathhouse",
-   "look": "the walking ground is the tiled walk round a great bath; behind it the bath full of glistening green water, broken columns and a cracked dome above",
-   "curioTypes": [
-    "Lurker",
-    "Rest spot",
-    "Sickness",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Drowned market",
-   "look": "the walking ground is a slick market square just above the water; behind it stalls sunk to their counters, awnings sagging, dissolved bones on the steps",
-   "curioTypes": [
-    "Trap",
-    "Storage",
-    "Tend",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Library steps",
-   "look": "the walking ground is the broad top step of a library; behind it columns streaked with slime, great doors half open on dark flooded halls, swollen books on the steps",
-   "curioTypes": [
-    "Cabinet",
-    "Hidden treasure",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Water mill",
-   "look": "the walking ground is a stone millrace walk; behind it a great wooden water wheel stopped and furred with slime, the mill house leaning behind it",
-   "curioTypes": [
-    "Harvest",
-    "Arms cache",
-    "Save",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Gondola moorings",
-   "look": "the walking ground is a stone quay; behind it striped mooring posts leaning out of glistening water, sunken gondolas between them",
-   "curioTypes": [
-    "Lucky find",
-    "Arms cache",
-    "Tend",
-    "Trap"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Ooze plaza",
-   "look": "the walking ground is a paved plaza crusted with dried slime; behind it glistening pools in the broken paving, a toppled statue half dissolved",
-   "curioTypes": [
-    "Sickness",
-    "Hidden treasure",
-    "Rest spot",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Aqueduct foot",
-   "look": "the walking ground is a rubble path under an aqueduct; behind it a line of tall arches with slime dripping from the broken channel above, pools glistening between the piers",
-   "curioTypes": [
-    "Arms cache",
-    "Lurker",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Temple steps",
-   "look": "the walking ground is the top step of a temple standing out of the flood; behind it a portico of columns, the temple floor under green water inside, acid-eaten wooden doors",
-   "curioTypes": [
-    "Cabinet",
-    "Rest spot",
-    "Sickness",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Dripping sinkhole",
-   "look": "the walking ground is the broken paving at the lip of a sinkhole; behind it the street collapsed into a great round hole, ooze dripping from its edges into the dark, house fronts sagging round it",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Drowned forum",
-   "look": "the walking ground is a long raised walkway of fallen columns laid side by side; behind it a flooded forum, the tops of statues and arches rising out of glistening green water",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Ruins",
+  "enemy": "Slimes",
+  "location": "The flooded ruins",
+  "curios": [
+    {
+      "name": "Diving bell on its side",
+      "holds": [
+        "gold",
+        "item"
+      ],
+      "type": "Hidden treasure",
+      "form": "object",
+      "size": "large",
+      "look": "a rusted iron diving bell lying on its side on wooden chocks, its round glass porthole cracked, green slime dripping from its rim",
+      "opened": "the same diving bell rolled upright on its chocks, its inside empty and scraped clean",
+      "skills": [
+        "Athletics",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Gondola stranded on blocks",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a long black gondola tipped on its side across stone blocks, its wood eaten in pale pits by acid, a small sealed box wedged under its seat",
+      "opened": "the same stranded gondola with the space under its seat empty",
+      "skills": [
+        "Survival",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Clinging to a lamp post",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a soaked shirt and breeches clinging to the base of an iron lamp post, her legs sunk to the hips in a mound of clear green jelly, head bowed and face hidden by wet hair",
+      "opened": "the same iron lamp post with the jelly mound split and shrivelled at its base, nobody there",
+      "skills": [
+        "Alchemy",
+        "Athletics",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Salvage diver for hire",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bare-chested man in wet leather breeches sitting on a stone bollard, a diving mask pushed up on his head, wringing out a coil of rope",
+      "opened": "the same stone bollard with the coil of rope left on it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Leadership",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Acid-burned scavenger",
+      "holds": [
+        "captive"
+      ],
+      "type": "Tend",
+      "form": "person",
+      "size": "medium",
+      "look": "a muscular man in torn breeches lying propped against a crate, red acid burns on his bare legs, eyes shut, a bulging scavenging sack beside him",
+      "opened": "the same muscular man sitting against the crate with his legs bandaged and his wrists roped together in front of him",
+      "skills": [
+        "Doctor",
+        "Alchemy",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Acid-etched chandelier",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a fallen crystal chandelier lying in a heap on its bent brass frame, its crystals etched milky by acid, slime glistening on them",
+      "opened": "the same bent brass frame with its crystals stripped off, a few chipped beads left",
+      "skills": [
+        "Crafting",
+        "Alchemy",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Sealed amphora rack",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden rack of tall clay amphorae, wax-sealed and whole, the wood of the rack pitted by acid but standing",
+      "opened": "the same wooden rack standing empty, a broken wax seal on the ground",
+      "skills": [
+        "Cooking",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Drowned library's scroll rack",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "large",
+      "look": "a tall rack of wax-sealed bronze scroll tubes, dripping, their bronze stained green, one tube capped in silver",
+      "opened": "the same rack of scroll tubes with the silver-capped tube gone, an empty slot in the rack",
+      "skills": [
+        "Lore",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Hammock frame with dry blankets",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden A-frame hammock stand on a few dry stones, a canvas hammock slung in it with folded dry blankets, a hooded lantern hung on the frame",
+      "opened": "the same hammock stand with the hammock sagging and the blankets rumpled, the lantern out",
+      "skills": [
+        "Survival",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Dripping acid awning",
+      "holds": [
+        "injure"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "large",
+      "look": "a sagging market awning of rotten canvas on four iron poles, thick green slime pooled in its middle and dripping through holes in the cloth",
+      "opened": "the same awning frame with the rotten canvas pulled down and folded away, the slime washed off its poles",
+      "skills": [
+        "Alchemy",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Dredgers' hook rack",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden rack of long iron dredging hooks and barbed harpoons, a coil of tarred rope and a bucket of salt at its foot",
+      "opened": "the same wooden rack with half its hooks and harpoons gone, the salt bucket empty",
+      "skills": [
+        "Smithing",
+        "Ranged",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Fouled drinking fountain",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "a carved stone drinking fountain on a pillar, yellow-green slime oozing from its spout and filling its little basin",
+      "opened": "the same stone fountain scrubbed out and dry, its spout plugged with a rag",
+      "skills": [
+        "Doctor",
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Fallen aqueduct arch",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a broken stone aqueduct arch segment lying on its side, its water channel dripping green slime, rubble heaped round it",
+      "opened": "the same broken arch segment levered round on its side, a clear gap opened beside it",
+      "skills": [
+        "Athletics",
+        "Mining",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Clear slime in a bathtub",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a marble bathtub on clawed feet full to the brim with what looks like clear still water, a half-dissolved boot sunk in it",
+      "opened": "the same marble bathtub empty and dry, the dissolved boot lying in its bottom",
+      "skills": [
+        "Alchemy",
+        "Magic",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Sunken avenue",
+      "look": "the walking ground is a raised causeway of paving stones above the flood; behind it the green water of the flooded street, the upper floors of houses rising from it, ooze dripping down their fronts",
+      "curioTypes": [
+        "Hire",
+        "Barrier",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Canal bridge",
+      "look": "the walking ground is the broad stone deck of a canal bridge, its deck filling the whole bottom quarter from edge to edge; behind its far parapet the flooded city spreading away, acid-eaten boats sunk in the canal",
+      "curioTypes": [
+        "Barrier",
+        "Lucky find",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bathhouse",
+      "look": "the walking ground is the tiled walk round a great bath; behind it the bath full of glistening green water, broken columns and a cracked dome above",
+      "curioTypes": [
+        "Lurker",
+        "Rest spot",
+        "Sickness",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Drowned market",
+      "look": "the walking ground is a slick market square just above the water; behind it stalls sunk to their counters, awnings sagging, dissolved bones on the steps",
+      "curioTypes": [
+        "Trap",
+        "Storage",
+        "Tend",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Library steps",
+      "look": "the walking ground is the broad top step of a library; behind it columns streaked with slime, great doors half open on dark flooded halls, swollen books on the steps",
+      "curioTypes": [
+        "Cabinet",
+        "Hidden treasure",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Water mill",
+      "look": "the walking ground is a stone millrace walk; behind it a great wooden water wheel stopped and furred with slime, the mill house leaning behind it",
+      "curioTypes": [
+        "Harvest",
+        "Arms cache",
+        "Save",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Gondola moorings",
+      "look": "the walking ground is a stone quay; behind it striped mooring posts leaning out of glistening water, sunken gondolas between them",
+      "curioTypes": [
+        "Lucky find",
+        "Arms cache",
+        "Tend",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Ooze plaza",
+      "look": "the walking ground is a paved plaza crusted with dried slime; behind it glistening pools in the broken paving, a toppled statue half dissolved",
+      "curioTypes": [
+        "Sickness",
+        "Hidden treasure",
+        "Rest spot",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Aqueduct foot",
+      "look": "the walking ground is a rubble path under an aqueduct; behind it a line of tall arches with slime dripping from the broken channel above, pools glistening between the piers",
+      "curioTypes": [
+        "Arms cache",
+        "Lurker",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Temple steps",
+      "look": "the walking ground is the top step of a temple standing out of the flood; behind it a portico of columns, the temple floor under green water inside, acid-eaten wooden doors",
+      "curioTypes": [
+        "Cabinet",
+        "Rest spot",
+        "Sickness",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Dripping sinkhole",
+      "look": "the walking ground is the broken paving at the lip of a sinkhole; behind it the street collapsed into a great round hole, ooze dripping from its edges into the dark, house fronts sagging round it",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Drowned forum",
+      "look": "the walking ground is a long raised walkway of fallen columns laid side by side; behind it a flooded forum, the tops of statues and arches rising out of glistening green water",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

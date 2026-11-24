@@ -1,376 +1,388 @@
 {
- "locationType": "Ruins",
- "enemy": "Plants",
- "location": "The overgrown city",
- "curios": [
-  {
-   "name": "Root-grown bank counter",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "large",
-   "look": "a carved wooden bank counter with roots grown up through it, its brass cash drawer swollen shut by the wood",
-   "opened": "the same root-grown counter with its cash drawer cut free and pulled out, empty",
-   "skills": [
-    "Nature",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Box on a moss-covered bench",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a park bench furred thick with green moss and ferns, a small sealed box half hidden in the moss on its seat",
-   "opened": "the same mossy park bench with a box-shaped hollow in the moss on its seat",
-   "skills": [
-    "Nature",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Gardener in a topiary cage",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "large",
-   "look": "a tall hedge clipped into a dome-shaped cage, a broad bare-chested man sitting inside it with his knees drawn up, seen through the leafy bars, his face hidden by his hair",
-   "opened": "the same topiary cage with its bars of hedge hacked open, nobody inside",
-   "skills": [
-    "Nature",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Thorn-cutter resting",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit woman in a sleeveless leather jerkin and torn breeches sitting on a stump, bandages round her scratched arms, a coil of rope and thick gloves beside her",
-   "opened": "the same stump with the thick gloves left on it, nobody there",
-   "skills": [
-    "Negotiation",
-    "Leadership",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Vine-tender at a giant bloom",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "large",
-   "look": "a broad man in a gardener's apron over a bare chest kneeling beside a giant red bloom, watering its roots from a tin can, his back half turned",
-   "opened": "the same broad man kneeling beside the giant bloom with his hands tied behind his back with rope, the watering can tipped over",
-   "skills": [
-    "Roguery",
-    "Intimidation",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Ironwood thorn stem",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a cut stub of a giant thorny stem as thick as a man, thorns as long as arms jutting from it, its wood dark and hard as iron",
-   "opened": "the same stem stub with its thorns sawn off, clean pale cuts showing",
-   "skills": [
-    "Crafting",
-    "Nature",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Pear tree in a stone planter",
-   "holds": [
-    "goods"
-   ],
-   "type": "Forage",
-   "form": "object",
-   "size": "large",
-   "look": "a small gnarled pear tree in a big square stone planter, its branches bowed with golden pears",
-   "opened": "the same pear tree in its planter picked bare, a few leaves on the ground",
-   "skills": [
-    "Nature",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Glass terrarium on a stand",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a glass case on curly iron legs, a tiny rare orchid glowing pale blue inside it, the glass misted",
-   "opened": "the same glass case on its iron legs with its lid open and the orchid gone",
-   "skills": [
-    "Nature",
-    "Alchemy",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Mint-filled horse trough",
-   "holds": [
-    "healing"
-   ],
-   "type": "Spring",
-   "form": "object",
-   "size": "medium",
-   "look": "a stone horse trough brimming with clear water, wild mint and watercress grown thick round its rim",
-   "opened": "the same stone trough with its water drunk down low and the mint picked",
-   "skills": [
-    "Nature",
-    "Doctor",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Nettle-packed planter",
-   "holds": [
-    "injure"
-   ],
-   "type": "Trap",
-   "form": "object",
-   "size": "medium",
-   "look": "a long stone planter overflowing with giant stinging nettles as tall as a man, their leaves bristling with white hairs",
-   "opened": "the same stone planter with the giant nettles cut down to stubble",
-   "skills": [
-    "Nature",
-    "Survival",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Barrel of thorn-axes",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "a rain barrel full of axes and billhooks with their handles up, ivy grown over it, a whetstone on its lid",
-   "opened": "the same ivy-grown barrel with only two billhooks left in it",
-   "skills": [
-    "Smithing",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Spore-furred carriage",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Foul air",
-   "form": "object",
-   "size": "large",
-   "look": "an old city carriage furred all over with grey mould, puffs of spores drifting from its windows",
-   "opened": "the same carriage scorched black and cold, no spores",
-   "skills": [
-    "Alchemy",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Rose-smothered wagon",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a big wagon smothered in a thick thorny rose bush grown into a wall, red roses as big as heads among the thorns",
-   "opened": "the same wagon with the roses hacked away, a gap cut through the thorns beside it",
-   "skills": [
-    "Melee",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Topiary lion",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "large",
-   "look": "a hedge clipped into the shape of a crouching lion, its leaves rustling, long thorns showing among them",
-   "opened": "the same hedge lion hacked open and limp, its thorny branches cut through",
-   "skills": [
-    "Melee",
-    "Nature",
-    "Magic"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Thorn-arched avenue",
-   "look": "the walking ground is a cleared path of old paving; behind it giant thorny stems arching over the street from both sides, house fronts buried in vines",
-   "curioTypes": [
-    "Barrier",
-    "Trap",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Ivy-grown plaza",
-   "look": "the walking ground is cracked paving pushed up by roots; behind it a plaza drowned in ivy, a statue's arm rising from the leaves, giant blooms at the edges",
-   "curioTypes": [
-    "Stash",
-    "Capture",
-    "Spring"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Glasshouse ruins",
-   "look": "the walking ground is a tiled path; behind it the iron ribs of a great glasshouse with its panes broken, giant ferns and blooms bursting through",
-   "curioTypes": [
-    "Cabinet",
-    "Harvest",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Rose-choked cathedral",
-   "look": "the walking ground is the old nave floor; behind it pillars wound in red-flowered thorns, petals heaped, the round window grown over",
-   "curioTypes": [
-    "Barrier",
-    "Rescue",
-    "Foul air"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Moss market",
-   "look": "the walking ground is a soft moss-covered square; behind it market stalls under green moss, fruit trees grown up through the awnings",
-   "curioTypes": [
-    "Forage",
-    "Stash",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Spore cellar",
-   "look": "the walking ground is the brick floor of a wine cellar; behind it barrels furred grey, spore clouds hanging under the vault",
-   "curioTypes": [
-    "Foul air",
-    "Trap",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Clock tower garden",
-   "look": "the walking ground is a gravel path; behind it a clock tower wrapped in vines to its top, its face stopped and cracked, beds of giant blooms at its foot",
-   "curioTypes": [
-    "Lucky find",
-    "Spring",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Topiary park",
-   "look": "the walking ground is a mossy path; behind it overgrown topiary beasts and clipped hedges gone wild, a broken pavilion at one side",
-   "curioTypes": [
-    "Lurker",
-    "Rescue",
-    "Forage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Vine-strangled bridge",
-   "look": "the walking ground is the broad stone deck of a bridge, its deck filling the whole bottom quarter from edge to edge; behind its far parapet a gully choked with vines and blooms",
-   "curioTypes": [
-    "Barrier",
-    "Arms cache",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Hedge maze corner",
-   "look": "the walking ground is a grassy path; behind it tall hedge walls gone wild with thorns, a stone bench and a sundial at one side",
-   "curioTypes": [
-    "Cabinet",
-    "Hire",
-    "Trap",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Heart-tree garden",
-   "look": "the walking ground is a garden path of mossy flagstones; behind it a vast heart-tree with pulsing red veins in its bark at one side, overgrown garden walls and giant blooms round it",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Bloom court",
-   "look": "the walking ground is a courtyard floor cracked by roots; behind it giant blooms taller than houses at both sides, thorn walls round the court, a choked fountain at one side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Ruins",
+  "enemy": "Plants",
+  "location": "The overgrown city",
+  "curios": [
+    {
+      "name": "Root-grown bank counter",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "large",
+      "look": "a carved wooden bank counter with roots grown up through it, its brass cash drawer swollen shut by the wood",
+      "opened": "the same root-grown counter with its cash drawer cut free and pulled out, empty",
+      "skills": [
+        "Nature",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Box on a moss-covered bench",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a park bench furred thick with green moss and ferns, a small sealed box half hidden in the moss on its seat",
+      "opened": "the same mossy park bench with a box-shaped hollow in the moss on its seat",
+      "skills": [
+        "Nature",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Gardener in a topiary cage",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a tall hedge clipped into a dome-shaped cage, a broad bare-chested man sitting inside it with his knees drawn up, seen through the leafy bars, his face hidden by his hair",
+      "opened": "the same topiary cage with its bars of hedge hacked open, nobody inside",
+      "skills": [
+        "Nature",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Thorn-cutter resting",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a sleeveless leather jerkin and torn breeches sitting on a stump, bandages round her scratched arms, a coil of rope and thick gloves beside her",
+      "opened": "the same stump with the thick gloves left on it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Leadership",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Vine-tender at a giant bloom",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "large",
+      "look": "a broad man in a gardener's apron over a bare chest kneeling beside a giant red bloom, watering its roots from a tin can, his back half turned",
+      "opened": "the same broad man kneeling beside the giant bloom with his hands tied behind his back with rope, the watering can tipped over",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Ironwood thorn stem",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a cut stub of a giant thorny stem as thick as a man, thorns as long as arms jutting from it, its wood dark and hard as iron",
+      "opened": "the same stem stub with its thorns sawn off, clean pale cuts showing",
+      "skills": [
+        "Crafting",
+        "Nature",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Pear tree in a stone planter",
+      "holds": [
+        "goods"
+      ],
+      "type": "Forage",
+      "form": "object",
+      "size": "large",
+      "look": "a small gnarled pear tree in a big square stone planter, its branches bowed with golden pears",
+      "opened": "the same pear tree in its planter picked bare, a few leaves on the ground",
+      "skills": [
+        "Nature",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Glass terrarium on a stand",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a glass case on curly iron legs, a tiny rare orchid glowing pale blue inside it, the glass misted",
+      "opened": "the same glass case on its iron legs with its lid open and the orchid gone",
+      "skills": [
+        "Nature",
+        "Alchemy",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Mint-filled horse trough",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a stone horse trough brimming with clear water, wild mint and watercress grown thick round its rim",
+      "opened": "the same stone trough with its water drunk down low and the mint picked",
+      "skills": [
+        "Nature",
+        "Doctor",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Nettle-packed planter",
+      "holds": [
+        "injure"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "look": "a long stone planter overflowing with giant stinging nettles as tall as a man, their leaves bristling with white hairs",
+      "opened": "the same stone planter with the giant nettles cut down to stubble",
+      "skills": [
+        "Nature",
+        "Survival",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Barrel of thorn-axes",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a rain barrel full of axes and billhooks with their handles up, ivy grown over it, a whetstone on its lid",
+      "opened": "the same ivy-grown barrel with only two billhooks left in it",
+      "skills": [
+        "Smithing",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Spore-furred carriage",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "large",
+      "look": "an old city carriage furred all over with grey mould, puffs of spores drifting from its windows",
+      "opened": "the same carriage scorched black and cold, no spores",
+      "skills": [
+        "Alchemy",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Rose-smothered wagon",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a big wagon smothered in a thick thorny rose bush grown into a wall, red roses as big as heads among the thorns",
+      "opened": "the same wagon with the roses hacked away, a gap cut through the thorns beside it",
+      "skills": [
+        "Melee",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Topiary lion",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a hedge clipped into the shape of a crouching lion, its leaves rustling, long thorns showing among them",
+      "opened": "the same hedge lion hacked open and limp, its thorny branches cut through",
+      "skills": [
+        "Melee",
+        "Nature",
+        "Magic"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Thorn-arched avenue",
+      "look": "the walking ground is a cleared path of old paving; behind it giant thorny stems arching over the street from both sides, house fronts buried in vines",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Ivy-grown plaza",
+      "look": "the walking ground is cracked paving pushed up by roots; behind it a plaza drowned in ivy, a statue's arm rising from the leaves, giant blooms at the edges",
+      "curioTypes": [
+        "Stash",
+        "Capture",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Glasshouse ruins",
+      "look": "the walking ground is a tiled path; behind it the iron ribs of a great glasshouse with its panes broken, giant ferns and blooms bursting through",
+      "curioTypes": [
+        "Cabinet",
+        "Harvest",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Rose-choked cathedral",
+      "look": "the walking ground is the old nave floor; behind it pillars wound in red-flowered thorns, petals heaped, the round window grown over",
+      "curioTypes": [
+        "Barrier",
+        "Rescue",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Moss market",
+      "look": "the walking ground is a soft moss-covered square; behind it market stalls under green moss, fruit trees grown up through the awnings",
+      "curioTypes": [
+        "Forage",
+        "Stash",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Spore cellar",
+      "look": "the walking ground is the brick floor of a wine cellar; behind it barrels furred grey, spore clouds hanging under the vault",
+      "curioTypes": [
+        "Foul air",
+        "Trap",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Clock tower garden",
+      "look": "the walking ground is a gravel path; behind it a clock tower wrapped in vines to its top, its face stopped and cracked, beds of giant blooms at its foot",
+      "curioTypes": [
+        "Lucky find",
+        "Spring",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Topiary park",
+      "look": "the walking ground is a mossy path; behind it overgrown topiary beasts and clipped hedges gone wild, a broken pavilion at one side",
+      "curioTypes": [
+        "Lurker",
+        "Rescue",
+        "Forage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Vine-strangled bridge",
+      "look": "the walking ground is the broad stone deck of a bridge, its deck filling the whole bottom quarter from edge to edge; behind its far parapet a gully choked with vines and blooms",
+      "curioTypes": [
+        "Barrier",
+        "Arms cache",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hedge maze corner",
+      "look": "the walking ground is a grassy path; behind it tall hedge walls gone wild with thorns, a stone bench and a sundial at one side",
+      "curioTypes": [
+        "Cabinet",
+        "Hire",
+        "Trap",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Heart-tree garden",
+      "look": "the walking ground is a garden path of mossy flagstones; behind it a vast heart-tree with pulsing red veins in its bark at one side, overgrown garden walls and giant blooms round it",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Bloom court",
+      "look": "the walking ground is a courtyard floor cracked by roots; behind it giant blooms taller than houses at both sides, thorn walls round the court, a choked fountain at one side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

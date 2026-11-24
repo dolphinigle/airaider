@@ -1,0 +1,392 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Spirits",
+  "location": "The spirit tree",
+  "curios": [
+    {
+      "name": "Root cup of gold leaves",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a knee-high cup grown from twisted pale roots, filled to the brim with gold coins shaped like little leaves",
+      "opened": "the same root cup with its gold leaves gone, a few brown real leaves in its bottom",
+      "skills": [
+        "Nature",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Box in a split seed pod",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a huge brown seed pod as long as a man lying split open on moss, a small sealed box nestled inside it like a seed",
+      "opened": "the same split seed pod lying on the moss, its hollow empty",
+      "skills": [
+        "Nature",
+        "Survival",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Sleeper in a root cradle",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a broad bare-chested man lying asleep in a cradle of grown pale roots, eyes closed, thin roots woven over his chest, arms and thighs",
+      "opened": "the same root cradle with its roots torn open, a man-shaped hollow left inside, nobody there",
+      "skills": [
+        "Nature",
+        "Spirit",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Spirit-walker at rest",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman with antler-bone beads in her long braids and a short fringed hide top sitting on a thick root with her back turned, a pack and a bundle of feathers beside her",
+      "opened": "the same thick root with one feather left on it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Spirit",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Carver at the totem log",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a fringed hide wrap kneeling with her back turned at a half-carved totem log lying on the ground, curls of wood shavings round her knees",
+      "opened": "the same curvy woman sitting by the totem log with her wrists roped together in front and her ankles tied",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Amber sap burl",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high knotted root burl weeping thick glowing golden sap, the drips hardened into amber beads down its sides",
+      "opened": "the same root burl with its amber beads chipped away, pale wounds where the sap ran",
+      "skills": [
+        "Nature",
+        "Alchemy",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Pilgrims' offering heap",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a heap of grain sacks, honey jars, woven blankets and bundles of dried fish laid before a small carved spirit post",
+      "opened": "the same small spirit post standing alone, a few spilled grains at its foot",
+      "skills": [
+        "Spirit",
+        "Negotiation",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Antler crown on a stump",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "medium",
+      "look": "a mossy stump with a crown of pale antlers resting on it, a small carved bone charm hung from one tine on a red thread",
+      "opened": "the same mossy stump with the antler crown on it, the red thread hanging empty",
+      "skills": [
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Dew-filled giant leaf",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge cupped green leaf on a short thick stalk, its bowl brimming with clear dew that shines faintly",
+      "opened": "the same giant leaf on its stalk, its bowl drained and drooping",
+      "skills": [
+        "Nature",
+        "Doctor",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Root snare coil",
+      "holds": [
+        "injure"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "small",
+      "look": "a loose coil of living pale roots lying on a patch of moss, the roots twitching tight at their tips",
+      "opened": "the same roots lying limp and slack on the moss, a few ends cut",
+      "skills": [
+        "Nature",
+        "Survival",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Glowing heart-seed",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "medium",
+      "look": "a big round seed half sunk in a mound of dark earth, a single green shoot rising from it with a bright glowing bud at its tip",
+      "opened": "the same seed in its mound, the shoot's bud opened and dim",
+      "skills": [
+        "Spirit",
+        "Nature",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Rotting fallen bough",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "large",
+      "look": "a short section of a fallen bough black with rot, a sour cold mist creeping out of the cracks in its bark and settling round it",
+      "opened": "the same black bough split open and dry, no mist left",
+      "skills": [
+        "Nature",
+        "Alchemy",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Root arch knotted shut",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "two thick pale roots rising from the ground and twisting together into a closed arch, its middle knotted shut with smaller roots",
+      "opened": "the same root arch with its knotted middle cut and pulled open into a passage",
+      "skills": [
+        "Nature",
+        "Spirit",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Coil in the shed antlers",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high heap of pale shed antlers with a long thin dark shape coiled through it, two small green eyes in the gaps",
+      "opened": "the same heap of shed antlers scattered and still, nothing in it",
+      "skills": [
+        "Animal Handling",
+        "Spirit",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Root road",
+      "look": "the walking ground is a path of packed earth between great pale roots; behind it roots as thick as walls arch away, the glowing branches of the vast tree high above",
+      "curioTypes": [
+        "Lucky find",
+        "Trap",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Wisp glade",
+      "look": "the walking ground is soft moss; behind it a ring of ferns and slender trees round a clearing, the vast glowing trunk far behind them",
+      "curioTypes": [
+        "Spring",
+        "Hire",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Totem path",
+      "look": "the walking ground is trodden earth; behind it a line of tall painted totem poles with carved animal faces, offerings of feathers at their feet",
+      "curioTypes": [
+        "Shrine",
+        "Capture",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Antler grove",
+      "look": "the walking ground is leaf litter; behind it trees whose branches are hung with shed antlers, bundles of herbs tied among them",
+      "curioTypes": [
+        "Lurker",
+        "Harvest",
+        "Shrine"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Leaf-litter hollow",
+      "look": "the walking ground is a dip of golden fallen leaves; behind it a bank of huge fallen leaves and fern, a dark hollow under a root",
+      "curioTypes": [
+        "Foul air",
+        "Lurker",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Root bridge",
+      "look": "the walking ground is the broad flat top of a giant root arching over a gully, filling the bottom quarter from edge to edge; behind it the gully drops away to a misty forest far below",
+      "curioTypes": [
+        "Barrier",
+        "Rescue",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Offering clearing",
+      "look": "the walking ground is flat grass; behind it heaps of offerings, carved spirit posts and hanging charms round a fire pit",
+      "curioTypes": [
+        "Storage",
+        "Shrine",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hanging-moss hall",
+      "look": "the walking ground is damp moss between roots; behind it long curtains of grey moss hanging from the tree's low boughs, soft shapes in the shadows",
+      "curioTypes": [
+        "Rescue",
+        "Foul air",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Seed field",
+      "look": "the walking ground is a field path; behind it big split seed pods and young sprouting saplings among tall grass",
+      "curioTypes": [
+        "Lucky find",
+        "Blessing",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Mirror pool shore",
+      "look": "the walking ground is a shore of flat stones; behind it a still black pool reflecting the glowing tree, reeds at its edge",
+      "curioTypes": [
+        "Spring",
+        "Capture",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Sacred grove shrine",
+      "look": "the walking ground is mossy flagstones before the shrine; behind it a ring of ancient trees round a small wooden shrine hung with antlers and charms, open ground at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Foot of the spirit tree",
+      "look": "the walking ground is a carpet of pale roots at the trunk's foot; behind it the vast glowing trunk fills the back, a hollow in it like a door, totem poles at the sides, open ground at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
+}

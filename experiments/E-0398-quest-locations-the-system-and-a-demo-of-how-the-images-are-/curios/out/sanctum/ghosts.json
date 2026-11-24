@@ -1,0 +1,370 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Ghosts",
+  "location": "The empty abbey",
+  "curios": [
+    {
+      "name": "Abbess's frosted money box",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a small iron-bound money box on a three-legged stool, white frost furred over its lid and lock, gold coins showing through a split in its side",
+      "opened": "the same money box on its stool with its lid open and empty, the frost melted to drops",
+      "skills": [
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Box on a frosted reading desk",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a slant-topped wooden reading desk on a pedestal, frost across its top, a small sealed box resting on its ledge beside a snuffed candle",
+      "opened": "the same slant-topped reading desk with its ledge empty beside the snuffed candle",
+      "skills": [
+        "Lore",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Novice frozen at prayer",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a pale novice's habit kneeling stiffly with her hands clasped, white rime on her shoulders and hair, her face hidden as she bows her head, cold mist round her knees",
+      "opened": "the same spot with a folded pale habit and a little frost left on the floor, nobody there",
+      "skills": [
+        "Doctor",
+        "Survival",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Medium at his seance table",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad hairy-chested man in a loose black shirt open to the waist sitting cross-legged before a low round table, both hands flat on it, a ring of toppled candles round it, his head bowed",
+      "opened": "the same man sitting cross-legged by the low round table with his wrists roped together in front of him, the candles cold",
+      "skills": [
+        "Spirit",
+        "Intimidation",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Angel weeping ice",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a stone angel statue on a plinth with folded wings, long icicles of pale blue ghost-ice hanging from its eyes down its cheeks",
+      "opened": "the same stone angel on its plinth, its cheeks bare where the ghost-ice was broken off",
+      "skills": [
+        "Magic",
+        "Mining",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Bee skeps on a bench",
+      "holds": [
+        "goods"
+      ],
+      "type": "Forage",
+      "form": "object",
+      "size": "medium",
+      "look": "a low wooden bench holding three domed straw bee skeps, frost on their tops, one tipped to show golden honeycomb inside",
+      "opened": "the same bench with the three straw skeps tipped over and empty of comb",
+      "skills": [
+        "Nature",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Embroidery frame",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a standing wooden embroidery frame with a half-finished altar cloth of silver thread, the needle still in it, a small sewing box with a silver thimble on its foot",
+      "opened": "the same embroidery frame with its sewing box standing open and empty on its foot",
+      "skills": [
+        "Tailoring",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Ghostly infirmarian",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a translucent pale-blue ghost of a woman in a nursing nun's habit sitting beside a narrow infirmary cot, a basin and folded linen on its blanket",
+      "opened": "the same narrow cot with the basin and linen used and rumpled, the ghost gone, a faint frost on the blanket",
+      "skills": [
+        "Spirit",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Organ breathing frost",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "large",
+      "look": "a small wooden pipe organ, frost spreading out from its pipes and keys, thick cold mist pouring from its pipe mouths",
+      "opened": "the same small pipe organ with its lid shut over the keys, the frost melting off its pipes",
+      "skills": [
+        "Artistry",
+        "Spirit",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Brass eagle lectern",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall brass eagle lectern, a huge open hymn book on its spread wings, frost on its pages",
+      "opened": "the same brass eagle lectern with the hymn book closed on its wings, the frost gone",
+      "skills": [
+        "Artistry",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Rocking chair with a shawl",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "look": "an old wooden rocking chair with a frosted grey shawl draped over its back, cold mist pooled on its seat",
+      "opened": "the same rocking chair still and bare, the grey shawl folded on its seat, the mist gone",
+      "skills": [
+        "Spirit",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Ice-sealed screen",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a carved wooden screen taller than a man with a small gate in its middle frozen shut under thick blue ice, icicles hanging from its top",
+      "opened": "the same carved screen with its little gate standing open, broken ice heaped at its foot",
+      "skills": [
+        "Magic",
+        "Melee",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Cowled figure at a prie-dieu",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "person",
+      "size": "medium",
+      "look": "a cowled figure kneeling at a wooden prie-dieu, the inside of its hood empty and dark, frost spreading from the hem of its robe",
+      "opened": "the same wooden prie-dieu with an empty grey robe crumpled before it",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Abbey gatehouse",
+      "look": "the walking ground is the cobbled way under the gatehouse arch; behind it the empty porter's lodge with its shutter hanging, frost on the stone, cold mist rolling through the arch from the court beyond",
+      "curioTypes": [
+        "Barrier",
+        "Lucky find",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Empty chapel",
+      "look": "the walking ground is the flagstone aisle of the chapel; behind it empty choir stalls and toppled candles, frost spread over the altar steps, pale drifting lights high in the vault",
+      "curioTypes": [
+        "War cry",
+        "Curse",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Cloister",
+      "look": "the walking ground is the stone cloister walk; behind it a frosted garth with a dead fountain, arches all round with mist hanging in them",
+      "curioTypes": [
+        "Harvest",
+        "Save",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Refectory",
+      "look": "the walking ground is the long flagstone floor of the refectory; behind it a long table still laid with bowls and cups, benches pulled out as if just left, a reading pulpit on the wall",
+      "curioTypes": [
+        "Forage",
+        "Stash",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Infirmary",
+      "look": "the walking ground is the worn floorboards of the infirmary hall; behind it a row of narrow beds with neat white sheets, a herb cupboard at one side, frost on the windows",
+      "curioTypes": [
+        "Healer",
+        "Save",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Scriptorium",
+      "look": "the walking ground is the boarded floor of the scriptorium; behind it slanted writing desks under tall windows, ink pots frozen solid, loose pages lying everywhere",
+      "curioTypes": [
+        "Cabinet",
+        "Lucky find",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Abbey garden",
+      "look": "the walking ground is a frosted gravel path; behind it walled herb beds gone to seed, a row of bee skeps along the wall, an apple tree white with frost",
+      "curioTypes": [
+        "Forage",
+        "Harvest",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Dormitory",
+      "look": "the walking ground is the bare floorboards of the dormitory; behind it rows of narrow wooden beds under a timber roof, a candle burning by one bed, mist low on the floor at the sides",
+      "curioTypes": [
+        "Capture",
+        "Exposure",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Chapter house",
+      "look": "the walking ground is the stone floor of the chapter house; behind it stone benches round the walls, the abbess's chair at the far end, frost thick on every seat",
+      "curioTypes": [
+        "Healer",
+        "War cry",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Bakehouse",
+      "look": "the walking ground is a floury stone floor; behind it a great domed bread oven with its door open and cold, long wooden troughs and paddles at one side",
+      "curioTypes": [
+        "Forage",
+        "Lurker",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Haunted manor hall",
+      "look": "the walking ground is the polished boards of the abbot's manor hall; behind it at the left side a grand staircase, at the right side a great hearth with a cold fire, portraits on the walls and frost on the glass of the tall windows",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Singing choir",
+      "look": "the walking ground is the stone floor before the choir; behind it at both sides the carved choir stalls rising in rows, cold drifting lights over the empty seats, the organ pipes high at the right side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
+}

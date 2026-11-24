@@ -1,394 +1,406 @@
 {
- "locationType": "Wastes",
- "enemy": "Tribesmen",
- "location": "The nomad tents",
- "curios": [
-  {
-   "name": "Coin headdress on a stand",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "small",
-   "look": "a carved wooden head stand wearing a heavy bridal headdress of hanging gold coins and red beads",
-   "opened": "the same carved head stand, bare",
-   "skills": [
-    "Roguery",
-    "Artistry",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Coffer in a rolled carpet",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a rolled woven carpet lying on the sand, red and indigo, a small sealed coffer showing at one end",
-   "opened": "the same woven carpet unrolled flat on the sand, nothing on it",
-   "skills": [
-    "Athletics",
-    "Tailoring",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Hostage at the tether peg",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a torn indigo wrap kneeling on the sand, her wrists roped to a thick wooden tether peg, her face veiled",
-   "opened": "the same wooden tether peg with a cut rope lying beside it, nobody there",
-   "skills": [
-    "Roguery",
-    "Negotiation",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Camel-racer between races",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad, muscular, bare-chested man sitting on a racing camel saddle on the ground, wrapping cloth round his hands, his face under a head-wrap",
-   "opened": "the same racing saddle on the ground with nobody on it, a cloth wrap dropped beside it",
-   "skills": [
-    "Animal Handling",
-    "Negotiation",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Indigo dyer at her vat",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit woman with indigo-stained arms and a bare midriff kneeling over a clay vat of deep blue dye, wringing a cloth, her back half turned",
-   "opened": "the same woman sitting by the indigo vat tied hand and foot with rope, a cloth gag in her mouth, glaring, the wrung cloth on the vat's rim",
-   "skills": [
-    "Roguery",
-    "Intimidation",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Desert-rose crystals",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a knee-high cluster of sandy, rose-shaped crystal petals growing from a lump of gypsum",
-   "opened": "the same lump of gypsum with its crystal petals broken off",
-   "skills": [
-    "Mining",
-    "Nature",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Goat-hair tent bundles",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "medium",
-   "look": "a heap of folded striped goat-hair tent cloth and bundled tent poles roped together",
-   "opened": "the same spot with only a few loose poles and a cut rope left",
-   "skills": [
-    "Tailoring",
-    "Crafting",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Silversmith's tray",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a low wooden tray table with silver nomad jewellery laid out on a cloth, a small anvil and a charcoal brazier beside it",
-   "opened": "the same low tray table with its cloth bare, the anvil and brazier cold",
-   "skills": [
-    "Smithing",
-    "Artistry",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Tea fire and cushions",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "medium",
-   "look": "a brass teapot on a bed of coals, small glasses on a brass tray and cushions round a sheepskin",
-   "opened": "the same brass tray and empty glasses, the coals gone grey, the cushions dented",
-   "skills": [
-    "Cooking",
-    "Negotiation",
-    "Survival"
-   ]
-  },
-  {
-   "name": "Ornery bull camel",
-   "holds": [
-    "injure"
-   ],
-   "type": "Beast",
-   "form": "object",
-   "size": "large",
-   "look": "a big bull camel couched on the sand, lip curled back, foam at its mouth, its front leg hobbled",
-   "opened": "the same spot with only the hobble rope lying on the sand",
-   "skills": [
-    "Animal Handling",
-    "Athletics",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Horsetail war standard",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "War cry",
-   "form": "object",
-   "size": "large",
-   "look": "a tall pole topped with a spearhead, hung with black horsetails and bone fetishes, a war drum leaning at its foot",
-   "opened": "the same tall pole with its horsetails hanging still, the drum at its foot split",
-   "skills": [
-    "Leadership",
-    "Intimidation",
-    "Spirit"
-   ]
-  },
-  {
-   "name": "Soured milk skin",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Sickness",
-   "form": "object",
-   "size": "medium",
-   "look": "a bulging hide bag of curdled camel milk hanging from a wooden tripod, flies round it and sour drips under it",
-   "opened": "the same wooden tripod with the hide bag slit and drained flat",
-   "skills": [
-    "Cooking",
-    "Doctor",
-    "Animal Handling"
-   ]
-  },
-  {
-   "name": "Saddle-and-pack barricade",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a chest-high barricade of camel saddles, packs and water jars heaped between two painted poles",
-   "opened": "the same two painted poles with the saddles and packs dragged aside, a gap between them",
-   "skills": [
-    "Athletics",
-    "Leadership",
-    "Animal Handling"
-   ]
-  },
-  {
-   "name": "Watcher in the tent flap",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "person",
-   "size": "large",
-   "look": "a small striped tent with its flap half open, a broad man crouched still inside it, only his eyes and one bare shoulder showing in the dark",
-   "opened": "the same striped tent with its flap tied back, empty inside",
-   "skills": [
-    "Ranged",
-    "Intimidation",
-    "Melee"
-   ]
+  "locationType": "Wastes",
+  "enemy": "Tribesmen",
+  "location": "The nomad tents",
+  "curios": [
+    {
+      "name": "Coin headdress on a stand",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a carved wooden head stand wearing a heavy bridal headdress of hanging gold coins and red beads",
+      "opened": "the same carved head stand, bare",
+      "skills": [
+        "Roguery",
+        "Artistry",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Coffer in a rolled carpet",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a rolled woven carpet lying on the sand, red and indigo, a small sealed coffer showing at one end",
+      "opened": "the same woven carpet unrolled flat on the sand, nothing on it",
+      "skills": [
+        "Athletics",
+        "Tailoring",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Hostage at the tether peg",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a torn indigo wrap kneeling on the sand, her wrists roped to a thick wooden tether peg, her face veiled",
+      "opened": "the same wooden tether peg with a cut rope lying beside it, nobody there",
+      "skills": [
+        "Roguery",
+        "Negotiation",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Camel-racer between races",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad, muscular, bare-chested man sitting on a racing camel saddle on the ground, wrapping cloth round his hands, his face under a head-wrap",
+      "opened": "the same racing saddle on the ground with nobody on it, a cloth wrap dropped beside it",
+      "skills": [
+        "Animal Handling",
+        "Negotiation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Indigo dyer at her vat",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman with indigo-stained arms and a bare midriff kneeling over a clay vat of deep blue dye, wringing a cloth, her back half turned",
+      "opened": "the same woman sitting by the indigo vat tied hand and foot with rope, a cloth gag in her mouth, glaring, the wrung cloth on the vat's rim",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Desert-rose crystals",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a knee-high cluster of sandy, rose-shaped crystal petals growing from a lump of gypsum",
+      "opened": "the same lump of gypsum with its crystal petals broken off",
+      "skills": [
+        "Mining",
+        "Nature",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Goat-hair tent bundles",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of folded striped goat-hair tent cloth and bundled tent poles roped together",
+      "opened": "the same spot with only a few loose poles and a cut rope left",
+      "skills": [
+        "Tailoring",
+        "Crafting",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Silversmith's tray",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a low wooden tray table with silver nomad jewellery laid out on a cloth, a small anvil and a charcoal brazier beside it",
+      "opened": "the same low tray table with its cloth bare, the anvil and brazier cold",
+      "skills": [
+        "Smithing",
+        "Artistry",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Tea fire and cushions",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a brass teapot on a bed of coals, small glasses on a brass tray and cushions round a sheepskin",
+      "opened": "the same brass tray and empty glasses, the coals gone grey, the cushions dented",
+      "skills": [
+        "Cooking",
+        "Negotiation",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Ornery bull camel",
+      "holds": [
+        "injure"
+      ],
+      "type": "Beast",
+      "form": "object",
+      "size": "large",
+      "look": "a big bull camel couched on the sand, lip curled back, foam at its mouth, its front leg hobbled",
+      "opened": "the same spot with only the hobble rope lying on the sand",
+      "skills": [
+        "Animal Handling",
+        "Athletics",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Horsetail war standard",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "large",
+      "look": "a tall pole topped with a spearhead, hung with black horsetails and bone fetishes, a war drum leaning at its foot",
+      "opened": "the same tall pole with its horsetails hanging still, the drum at its foot split",
+      "skills": [
+        "Leadership",
+        "Intimidation",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Soured milk skin",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "a bulging hide bag of curdled camel milk hanging from a wooden tripod, flies round it and sour drips under it",
+      "opened": "the same wooden tripod with the hide bag slit and drained flat",
+      "skills": [
+        "Cooking",
+        "Doctor",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Saddle-and-pack barricade",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a chest-high barricade of camel saddles, packs and water jars heaped between two painted poles",
+      "opened": "the same two painted poles with the saddles and packs dragged aside, a gap between them",
+      "skills": [
+        "Athletics",
+        "Leadership",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Watcher in the tent flap",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "person",
+      "size": "large",
+      "look": "a small striped tent with its flap half open, a broad man crouched still inside it, only his eyes and one bare shoulder showing in the dark",
+      "opened": "the same striped tent with its flap tied back, empty inside",
+      "skills": [
+        "Ranged",
+        "Intimidation",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Dune trail",
+      "look": "the walking ground is a trodden trail along a dune's foot; behind it the striped tents of the camp spread over the dunes, painted poles among them",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Beast"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Tent row",
+      "look": "the walking ground is a sandy lane; behind it big striped tents with their walls rolled up, rugs and cushions inside",
+      "curioTypes": [
+        "Lurker",
+        "Storage",
+        "Rest spot",
+        "Hire"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Camel lines",
+      "look": "the walking ground is trampled sand; behind it camels couched in a long row, saddles on the sand and fodder sacks",
+      "curioTypes": [
+        "Beast",
+        "Hire",
+        "Lucky find",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Well and troughs",
+      "look": "the walking ground is wet stones round the well; behind it a stone well-head with a wooden sweep and goatskin troughs on posts",
+      "curioTypes": [
+        "Rest spot",
+        "Sickness",
+        "Beast"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Dyers' shade",
+      "look": "the walking ground is a sandy yard; behind it cloth drying on lines in indigo and red, dye vats under a palm-frond shade",
+      "curioTypes": [
+        "Capture",
+        "Storage",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Drum circle",
+      "look": "the walking ground is beaten sand; behind it a ring of big painted war drums round a fire pit, bone fetishes hung on stakes",
+      "curioTypes": [
+        "War cry",
+        "Rescue",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Painted pole ring",
+      "look": "the walking ground is packed sand; behind it a ring of tall painted poles with skulls and horns on their tops",
+      "curioTypes": [
+        "War cry",
+        "Lurker",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Goat pens",
+      "look": "the walking ground is trampled earth; behind it pens of thorn brush full of goats, hide huts beside them",
+      "curioTypes": [
+        "Sickness",
+        "Rescue",
+        "Storage",
+        "Beast"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Market rugs",
+      "look": "the walking ground is a sandy square; behind it rugs laid out with goods, brass lamps, baskets and saddles",
+      "curioTypes": [
+        "Cabinet",
+        "Stash",
+        "Capture",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Dune crest lookout",
+      "look": "the walking ground is the firm crest of a dune, filling the whole bottom quarter from edge to edge; behind it the camp far below and the dune sea beyond",
+      "curioTypes": [
+        "Lucky find",
+        "War cry",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Chieftain's longhall",
+      "look": "the walking ground is rugs over sand inside a great long tent; behind it a raised seat of cushions and hides, war drums and painted poles, an open space at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Racing ground",
+      "look": "the walking ground is a hard flat racing track; behind it low dunes where the tribe watches, painted poles marking the course, an open space at the back centre",
+      "curioTypes": [
+        "Harvest",
+        "Rest spot",
+        "Rescue",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {
+    "Beast": "an ill-tempered tame animal in the way: a bull camel that bites and kicks (injure; neither a trap nor a nest of vermin)"
   }
- ],
- "rooms": [
-  {
-   "name": "Dune trail",
-   "look": "the walking ground is a trodden trail along a dune's foot; behind it the striped tents of the camp spread over the dunes, painted poles among them",
-   "curioTypes": [
-    "Lucky find",
-    "Barrier",
-    "Beast"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Tent row",
-   "look": "the walking ground is a sandy lane; behind it big striped tents with their walls rolled up, rugs and cushions inside",
-   "curioTypes": [
-    "Lurker",
-    "Storage",
-    "Rest spot",
-    "Hire"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Camel lines",
-   "look": "the walking ground is trampled sand; behind it camels couched in a long row, saddles on the sand and fodder sacks",
-   "curioTypes": [
-    "Beast",
-    "Hire",
-    "Lucky find",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Well and troughs",
-   "look": "the walking ground is wet stones round the well; behind it a stone well-head with a wooden sweep and goatskin troughs on posts",
-   "curioTypes": [
-    "Rest spot",
-    "Sickness",
-    "Beast"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Dyers' shade",
-   "look": "the walking ground is a sandy yard; behind it cloth drying on lines in indigo and red, dye vats under a palm-frond shade",
-   "curioTypes": [
-    "Capture",
-    "Storage",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Drum circle",
-   "look": "the walking ground is beaten sand; behind it a ring of big painted war drums round a fire pit, bone fetishes hung on stakes",
-   "curioTypes": [
-    "War cry",
-    "Rescue",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Painted pole ring",
-   "look": "the walking ground is packed sand; behind it a ring of tall painted poles with skulls and horns on their tops",
-   "curioTypes": [
-    "War cry",
-    "Lurker",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Goat pens",
-   "look": "the walking ground is trampled earth; behind it pens of thorn brush full of goats, hide huts beside them",
-   "curioTypes": [
-    "Sickness",
-    "Rescue",
-    "Storage",
-    "Beast"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Market rugs",
-   "look": "the walking ground is a sandy square; behind it rugs laid out with goods, brass lamps, baskets and saddles",
-   "curioTypes": [
-    "Cabinet",
-    "Stash",
-    "Capture",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Dune crest lookout",
-   "look": "the walking ground is the firm crest of a dune, filling the whole bottom quarter from edge to edge; behind it the camp far below and the dune sea beyond",
-   "curioTypes": [
-    "Lucky find",
-    "War cry",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Chieftain's longhall",
-   "look": "the walking ground is rugs over sand inside a great long tent; behind it a raised seat of cushions and hides, war drums and painted poles, an open space at the back centre",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Racing ground",
-   "look": "the walking ground is a hard flat racing track; behind it low dunes where the tribe watches, painted poles marking the course, an open space at the back centre",
-   "curioTypes": [
-    "Harvest",
-    "Rest spot",
-    "Rescue",
-    "Sickness"
-   ],
-   "hosts": [
-    "curio",
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {
-  "Beast": "an ill-tempered tame animal in the way: a bull camel that bites and kicks (injure; neither a trap nor a nest of vermin)"
- }
 }

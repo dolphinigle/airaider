@@ -1,359 +1,371 @@
 {
- "locationType": "Caves / Undercity",
- "enemy": "Tribesmen",
- "location": "The painted caves",
- "curios": [
-  {
-   "name": "Painted coin gourd",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "small",
-   "look": "a huge dried gourd painted with red ochre handprints, hung on a forked wooden stand, its neck stoppered with wax, gold coins showing through a crack",
-   "opened": "the same painted gourd on its forked stand with its neck broken open, empty",
-   "skills": [
-    "Negotiation",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Coffer under the drying hide",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a wooden frame with a hide stretched on it to dry, a small sealed coffer half hidden on the ground underneath",
-   "opened": "the same drying frame with its hide, nothing underneath",
-   "skills": [
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Tied to the painted pole",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit woman in a torn hide top baring her midriff, tied sitting against a painted pole with rope, her head bowed and hair hiding her face",
-   "opened": "the same painted pole with cut ropes lying at its foot, nobody there",
-   "skills": [
-    "Roguery",
-    "Negotiation",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Cave painter at work",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad hairy-chested man in a loincloth with ochre handprints on his back, kneeling to grind red pigment in a stone bowl",
-   "opened": "the same man kneeling by the stone bowl with his wrists roped behind his back and his ankles bound, a cloth gag in his mouth",
-   "skills": [
-    "Roguery",
-    "Artistry",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Flint-knapping boulder",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a waist-high boulder of glossy black flint, flakes knapped off its sides, a ring of sharp chips and a hammer-stone at its foot",
-   "opened": "the same flint boulder with a big fresh block split off its top, chips everywhere round it",
-   "skills": [
-    "Crafting",
-    "Mining",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Hides and pigment pots",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "medium",
-   "look": "a stack of tanned hides beside a row of clay pots of red, white and yellow pigment",
-   "opened": "the same row of clay pots, empty and tipped over, the hides gone",
-   "skills": [
-    "Tailoring",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Bone fetish tripod",
-   "holds": [
-    "item"
-   ],
-   "type": "Shrine",
-   "form": "object",
-   "size": "large",
-   "look": "a tripod of long bones lashed together, hung with bone fetishes, a carved bone flute and a small carved idol resting in its fork",
-   "opened": "the same bone tripod with its fetishes still hanging, the fork bare",
-   "skills": [
-    "Spirit",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Hide hut with a fire",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "large",
-   "look": "a small hide hut on bent poles, its flap open, a fire smouldering in a ring of stones in front of it",
-   "opened": "the same hide hut with its flap closed, the fire burned out to ash",
-   "skills": [
-    "Negotiation",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Covered pitfall",
-   "holds": [
-    "injure"
-   ],
-   "type": "Trap",
-   "form": "object",
-   "size": "medium",
-   "look": "a hide stretched over a hole on four short stakes, sprinkled with dust to look like the floor",
-   "opened": "the same hide pulled off its stakes and rolled up, the shallow hole open and safe to step round",
-   "skills": [
-    "Survival",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Painted bull skull",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Blessing",
-   "form": "object",
-   "size": "large",
-   "look": "a great horned bull skull on a painted pole, daubed with red and white stripes, offerings at its foot",
-   "opened": "the same bull skull on its pole, the offerings gone, a fresh red handprint daubed on its brow",
-   "skills": [
-    "Spirit",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Tanning vat",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Sickness",
-   "form": "object",
-   "size": "large",
-   "look": "a big clay vat of stinking tanning soak, rotting hides floating in it, flies over the top",
-   "opened": "the same clay vat tipped over and emptied, the hides hung to dry on its rim",
-   "skills": [
-    "Tailoring",
-    "Doctor",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Thorn-and-bone fence",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a hedge of lashed thorn branches and big bones woven onto a frame",
-   "opened": "the same frame with a gap cut through its middle, the thorns heaped at its sides",
-   "skills": [
-    "Nature",
-    "Crafting",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Sleeping cave bear",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "large",
-   "look": "a big brown bear asleep curled on a heap of furs, one eye cracked open",
-   "opened": "the same heap of furs, empty, a few brown hairs left on it",
-   "skills": [
-    "Animal Handling",
-    "Ranged",
-    "Melee"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Cave mouth camp",
-   "look": "the walking ground is trampled earth; behind it hide huts at the cave mouth, painted poles and a smoking fire, daylight beyond",
-   "curioTypes": [
-    "Lucky find",
-    "Rest spot",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Gallery of hunts",
-   "look": "the walking ground is smooth rock; behind it the walls painted with red and black hunting scenes of running beasts and hunters",
-   "curioTypes": [
-    "Capture",
-    "Storage",
-    "Shrine"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Handprint passage",
-   "look": "the walking ground is a narrow rock floor; behind it a passage covered in red ochre handprints, low and twisting",
-   "curioTypes": [
-    "Trap",
-    "Lurker",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Pigment grotto",
-   "look": "the walking ground is a floor stained red and yellow; behind it a cave with veins of ochre and chalk in the walls, stone bowls and brushes",
-   "curioTypes": [
-    "Capture",
-    "Storage",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bone hollow",
-   "look": "the walking ground is a floor of crunching bones; behind it piles of mammoth and bear bones, skulls set in the walls",
-   "curioTypes": [
-    "Harvest",
-    "Lurker",
-    "Trap"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Drum cave",
-   "look": "the walking ground is packed earth; behind it a big cave with war drums along the wall, painted poles and torches",
-   "curioTypes": [
-    "Blessing",
-    "Rescue",
-    "Stash",
-    "Rest spot"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Hunters' lodge",
-   "look": "the walking ground is a floor of laid hides; behind it a shelter of mammoth bones and hides built against the cave wall, spears and nets hung on it",
-   "curioTypes": [
-    "Rest spot",
-    "Stash",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Tanning cave",
-   "look": "the walking ground is muddy earth; behind it hides stretched on frames, clay vats and drying racks",
-   "curioTypes": [
-    "Sickness",
-    "Storage",
-    "Trap",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Spirit chamber",
-   "look": "the walking ground is a smooth rock floor; behind it a deep cave painted with great spirit figures, a fire pit and bone fetishes",
-   "curioTypes": [
-    "Shrine",
-    "Blessing",
-    "Sickness"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Thorn gate",
-   "look": "the walking ground is a path; behind it the cave narrowing, thorn fences and bone totems guarding the way at its sides",
-   "curioTypes": [
-    "Barrier",
-    "Lurker",
-    "Sickness"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Chieftain's longhall",
-   "look": "the walking ground is the trodden earth floor of the longhall; behind it a long hall of mammoth bones and hides, a carved seat on a platform at the right side, war drums and painted poles along the back wall",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Great painted dome",
-   "look": "the walking ground is a wide rock floor; behind it a huge domed cave painted all over with beasts and spirits, a ring of painted poles round a fire",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ]
+  "locationType": "Caves / Undercity",
+  "enemy": "Tribesmen",
+  "location": "The painted caves",
+  "curios": [
+    {
+      "name": "Painted coin gourd",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a huge dried gourd painted with red ochre handprints, hung on a forked wooden stand, its neck stoppered with wax, gold coins showing through a crack",
+      "opened": "the same painted gourd on its forked stand with its neck broken open, empty",
+      "skills": [
+        "Negotiation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Coffer under the drying hide",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a wooden frame with a hide stretched on it to dry, a small sealed coffer half hidden on the ground underneath",
+      "opened": "the same drying frame with its hide, nothing underneath",
+      "skills": [
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Tied to the painted pole",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a torn hide top baring her midriff, tied sitting against a painted pole with rope, her head bowed and hair hiding her face",
+      "opened": "the same painted pole with cut ropes lying at its foot, nobody there",
+      "skills": [
+        "Roguery",
+        "Negotiation",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Cave painter at work",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad hairy-chested man in a loincloth with ochre handprints on his back, kneeling to grind red pigment in a stone bowl",
+      "opened": "the same man kneeling by the stone bowl with his wrists roped behind his back and his ankles bound, a cloth gag in his mouth",
+      "skills": [
+        "Roguery",
+        "Artistry",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Flint-knapping boulder",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a waist-high boulder of glossy black flint, flakes knapped off its sides, a ring of sharp chips and a hammer-stone at its foot",
+      "opened": "the same flint boulder with a big fresh block split off its top, chips everywhere round it",
+      "skills": [
+        "Crafting",
+        "Mining",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Hides and pigment pots",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a stack of tanned hides beside a row of clay pots of red, white and yellow pigment",
+      "opened": "the same row of clay pots, empty and tipped over, the hides gone",
+      "skills": [
+        "Tailoring",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Bone fetish tripod",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "large",
+      "look": "a tripod of long bones lashed together, hung with bone fetishes, a carved bone flute and a small carved idol resting in its fork",
+      "opened": "the same bone tripod with its fetishes still hanging, the fork bare",
+      "skills": [
+        "Spirit",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Hide hut with a fire",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a small hide hut on bent poles, its flap open, a fire smouldering in a ring of stones in front of it",
+      "opened": "the same hide hut with its flap closed, the fire burned out to ash",
+      "skills": [
+        "Negotiation",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Covered pitfall",
+      "holds": [
+        "injure"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "look": "a hide stretched over a hole on four short stakes, sprinkled with dust to look like the floor",
+      "opened": "the same hide pulled off its stakes and rolled up, the shallow hole open and safe to step round",
+      "skills": [
+        "Survival",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Painted bull skull",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "large",
+      "look": "a great horned bull skull on a painted pole, daubed with red and white stripes, offerings at its foot",
+      "opened": "the same bull skull on its pole, the offerings gone, a fresh red handprint daubed on its brow",
+      "skills": [
+        "Spirit",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Tanning vat",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "large",
+      "look": "a big clay vat of stinking tanning soak, rotting hides floating in it, flies over the top",
+      "opened": "the same clay vat tipped over and emptied, the hides hung to dry on its rim",
+      "skills": [
+        "Tailoring",
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Thorn-and-bone fence",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a hedge of lashed thorn branches and big bones woven onto a frame",
+      "opened": "the same frame with a gap cut through its middle, the thorns heaped at its sides",
+      "skills": [
+        "Nature",
+        "Crafting",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Sleeping cave bear",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a big brown bear asleep curled on a heap of furs, one eye cracked open",
+      "opened": "the same heap of furs, empty, a few brown hairs left on it",
+      "skills": [
+        "Animal Handling",
+        "Ranged",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Cave mouth camp",
+      "look": "the walking ground is trampled earth; behind it hide huts at the cave mouth, painted poles and a smoking fire, daylight beyond",
+      "curioTypes": [
+        "Lucky find",
+        "Rest spot",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Gallery of hunts",
+      "look": "the walking ground is smooth rock; behind it the walls painted with red and black hunting scenes of running beasts and hunters",
+      "curioTypes": [
+        "Capture",
+        "Storage",
+        "Shrine"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Handprint passage",
+      "look": "the walking ground is a narrow rock floor; behind it a passage covered in red ochre handprints, low and twisting",
+      "curioTypes": [
+        "Trap",
+        "Lurker",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Pigment grotto",
+      "look": "the walking ground is a floor stained red and yellow; behind it a cave with veins of ochre and chalk in the walls, stone bowls and brushes",
+      "curioTypes": [
+        "Capture",
+        "Storage",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Bone hollow",
+      "look": "the walking ground is a floor of crunching bones; behind it piles of mammoth and bear bones, skulls set in the walls",
+      "curioTypes": [
+        "Harvest",
+        "Lurker",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Drum cave",
+      "look": "the walking ground is packed earth; behind it a big cave with war drums along the wall, painted poles and torches",
+      "curioTypes": [
+        "Blessing",
+        "Rescue",
+        "Stash",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Hunters' lodge",
+      "look": "the walking ground is a floor of laid hides; behind it a shelter of mammoth bones and hides built against the cave wall, spears and nets hung on it",
+      "curioTypes": [
+        "Rest spot",
+        "Stash",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Tanning cave",
+      "look": "the walking ground is muddy earth; behind it hides stretched on frames, clay vats and drying racks",
+      "curioTypes": [
+        "Sickness",
+        "Storage",
+        "Trap",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Spirit chamber",
+      "look": "the walking ground is a smooth rock floor; behind it a deep cave painted with great spirit figures, a fire pit and bone fetishes",
+      "curioTypes": [
+        "Shrine",
+        "Blessing",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Thorn gate",
+      "look": "the walking ground is a path; behind it the cave narrowing, thorn fences and bone totems guarding the way at its sides",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Chieftain's longhall",
+      "look": "the walking ground is the trodden earth floor of the longhall; behind it a long hall of mammoth bones and hides, a carved seat on a platform at the right side, war drums and painted poles along the back wall",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Great painted dome",
+      "look": "the walking ground is a wide rock floor; behind it a huge domed cave painted all over with beasts and spirits, a ring of painted poles round a fire",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
 }

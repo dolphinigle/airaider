@@ -1,393 +1,405 @@
 {
- "locationType": "Stronghold",
- "enemy": "Greenskins",
- "location": "The captured fort",
- "curios": [
-  {
-   "name": "War chief's tribute pot",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "small",
-   "look": "a big lumpy brown clay pot daubed with crude red handprints, its mouth covered with a stretched hide lid lashed down with knotted sinew, old silver coins crusted round its rim",
-   "opened": "the same clay pot with its hide lid cut off and lying beside it, tipped a little on its side, empty inside",
-   "skills": [
-    "Roguery",
-    "Tailoring",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Trophy heap with a paybox",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Treasure room",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high heap of dented knights' helmets, cracked shields and looted cooking pots, a small sealed iron-bound box sitting near its top, a short skull-topped pole stuck into the heap",
-   "opened": "the same heap of dented helmets and shields pulled about, a box-shaped gap near its top, the skull-topped pole still standing in it",
-   "skills": [
-    "Smithing",
-    "Lore",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Survivor in the log pen",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a small square pen of sharpened upright logs lashed together with rope, a broad-shouldered bare-chested man sitting inside with wrists tied, head hung low, face hidden by shaggy hair",
-   "opened": "the same log pen with two front logs cut loose and leaning out, cut rope on the dirt inside, nobody there",
-   "skills": [
-    "Crafting",
-    "Melee",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Sulking pit champion",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a tall muscular orc woman with green skin and a fur wrap leaving her midriff bare, sitting on an upturned shield with her arms crossed, face turned away, a chipped cleaver laid at her feet",
-   "opened": "the same upturned shield with nobody on it, the chipped cleaver gone, a torn red armband left on the shield",
-   "skills": [
-    "Melee",
-    "Negotiation",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Drunk grog-boss",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a huge muscular green-skinned orc man with a hairy chest asleep sprawled against a cracked wooden keg, head tipped back, eyes closed, mouth open in a snore showing his tusks, a horn cup tipped in his hand",
-   "opened": "the same orc man now awake, sitting against the keg tied up hand and foot with rope, a cloth gag between his tusks, glaring, the horn cup on the ground",
-   "skills": [
-    "Cooking",
-    "Intimidation",
-    "Roguery"
-   ]
-  },
-  {
-   "name": "Smashed crest stone",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a big carved grey stone shield crest lying broken in three pieces on the ground, old blue and gold enamelled bronze inlay still set in its carving",
-   "opened": "the same broken stone crest with its bronze inlay pried out, empty grooves where it was, bronze flakes at its foot",
-   "skills": [
-    "Mining",
-    "Artistry",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Grain sledge",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a heavy wooden drag sledge heaped with lumpy burlap grain sacks and a crate of turnips, a crude skull totem lashed to its front, hide straps trailing",
-   "opened": "the same wooden sledge stripped bare, one torn sack and a few loose turnips left on its boards",
-   "skills": [
-    "Cooking",
-    "Animal Handling",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Shaman's charm frame",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a crude frame of lashed poles hung with hide pouches, bone charms, dried lizards and bundles of herbs, a small clay pot of red paint at its foot",
-   "opened": "the same pole frame with half its pouches and charms gone, bare cords dangling, the red paint pot tipped over",
-   "skills": [
-    "Spirit",
-    "Alchemy",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Chained herb-woman",
-   "holds": [
-    "healing"
-   ],
-   "type": "Healer",
-   "form": "person",
-   "size": "medium",
-   "look": "a curvy woman in a torn short smock kneeling over a stone mortar and pestle, a heap of green herbs beside her, face hidden by long tangled hair, an iron chain from one ankle to a round iron weight",
-   "opened": "the same stone mortar with crushed green herbs in it, the iron chain lying broken beside the weight, nobody there",
-   "skills": [
-    "Doctor",
-    "Negotiation",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Dung smoke fire",
-   "holds": [
-    "injure"
-   ],
-   "type": "Exposure",
-   "form": "object",
-   "size": "medium",
-   "look": "a heap of smouldering dung and green branches in a ring of painted skulls, thick grey smoke rolling up from it",
-   "opened": "the same ring of skulls round a scattered heap of black, cold dung and charred branches, no smoke",
-   "skills": [
-    "Survival",
-    "Nature",
-    "Magic"
-   ]
-  },
-  {
-   "name": "War drum",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "War cry",
-   "form": "object",
-   "size": "medium",
-   "look": "a huge squat war drum of stretched hide on a frame of lashed logs, painted with red claw stripes, two knobbed bone beaters resting on its top",
-   "opened": "the same war drum with the two bone beaters crossed on its hide, a torn red banner now tied to its frame",
-   "skills": [
-    "Artistry",
-    "Leadership",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Skull totem",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "large",
-   "look": "a tall wooden pole stacked with painted skulls and horns, red rags and crow feathers tied on, its foot set in a pile of rocks",
-   "opened": "the same pile of rocks with the pole snapped off at knee height, the painted skulls rolled and cracked at its foot",
-   "skills": [
-    "Spirit",
-    "Magic",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Chained war wagon",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a heavy wooden war wagon side-on, its sides bristling with lashed sharpened logs, its spoked wheels chained together with thick iron links",
-   "opened": "the same war wagon rolled back at an angle, its wheel chain hacked through and hanging loose",
-   "skills": [
-    "Leadership",
-    "Smithing",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Warg on a chain",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a huge shaggy grey warg lying curled on a scatter of gnawed bones, one yellow eye half open, a thick iron collar chained to an iron stake",
-   "opened": "the same shaggy warg sound asleep on its bones, a meaty bone between its paws, a leather muzzle strapped over its jaws",
-   "skills": [
-    "Animal Handling",
-    "Cooking",
-    "Ranged"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Broken gate",
-   "look": "the walking ground is the cobbled passage of the gateway; behind it the fort's gate torn off its hinges and lying against the wall, the old carved crest above the arch smashed, crude red banners nailed over it",
-   "curioTypes": [
-    "Barrier",
-    "Lurker",
-    "Capture",
-    "Exposure"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Tent bailey",
-   "look": "the walking ground is trampled mud; behind it hide tents crowded against the curtain wall, skull totems before them, cookfires smoking between",
-   "curioTypes": [
-    "Storage",
-    "Hire",
-    "Stash",
-    "Healer",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Gutted chapel",
-   "look": "the walking ground is cracked flagstones strewn with straw; behind it the roofless chapel's broken windows, its altar heaped with bones and pots, the sky showing through the beams",
-   "curioTypes": [
-    "Harvest",
-    "Curse",
-    "Cabinet",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Grog yard",
-   "look": "the walking ground is sticky trampled earth; behind it big leaking barrels, a copper pot bubbling on a fire, stools made from smashed pews",
-   "curioTypes": [
-    "Capture",
-    "Storage",
-    "Hire",
-    "Exposure"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Spiked wall-walk",
-   "look": "the walking ground is the broad stone wall-walk of the curtain wall, its deck filling the whole bottom quarter from edge to edge; behind it the crenellations with sharpened logs jammed into the gaps, torn red banners on poles, the plain far below",
-   "curioTypes": [
-    "War cry",
-    "Exposure",
-    "Lurker",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Fighting ring",
-   "look": "the walking ground is packed sand; behind it a ring of spiked logs with skull totems, crude log benches, a cracked fort wall beyond",
-   "curioTypes": [
-    "Hire",
-    "War cry",
-    "Curse",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Warg kennels",
-   "look": "the walking ground is straw-strewn stone; behind it the old stables turned to kennels, gnawed bones heaped in the stalls, chains hanging from the posts",
-   "curioTypes": [
-    "Lurker",
-    "Rescue",
-    "Exposure",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Looted armoury",
-   "look": "the walking ground is flagstones littered with dented helmets; behind it toppled weapon racks, a cold forge, a torn red banner on the back wall",
-   "curioTypes": [
-    "Treasure room",
-    "Harvest",
-    "War cry",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Store cellar",
-   "look": "the walking ground is the packed-earth floor of a brick-vaulted cellar; behind it smashed crates and split sacks against the walls, a hide curtain over a side arch",
-   "curioTypes": [
-    "Stash",
-    "Storage",
-    "Treasure room",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Shaman's den",
-   "look": "the walking ground is hide rugs over stone in the old gatehouse room; behind it walls painted with red handprints, bone fetishes hung from the beams, a smoking fire bowl at one side",
-   "curioTypes": [
-    "Cabinet",
-    "Curse",
-    "Healer",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "War camp",
-   "look": "the walking ground is churned mud before the palisade; behind it a wall of spiked logs with skull totems along its top, the war chief's great hide tent beyond, torn red banners on tall poles",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Keep hall",
-   "look": "the walking ground is the long flagstone floor of the keep's hall; behind it a crude throne of stacked shields on a dais at one side, the old lord's crest smashed above it, a great fire pit at the other side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Stronghold",
+  "enemy": "Greenskins",
+  "location": "The captured fort",
+  "curios": [
+    {
+      "name": "War chief's tribute pot",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a big lumpy brown clay pot daubed with crude red handprints, its mouth covered with a stretched hide lid lashed down with knotted sinew, old silver coins crusted round its rim",
+      "opened": "the same clay pot with its hide lid cut off and lying beside it, tipped a little on its side, empty inside",
+      "skills": [
+        "Roguery",
+        "Tailoring",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Trophy heap with a paybox",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Treasure room",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high heap of dented knights' helmets, cracked shields and looted cooking pots, a small sealed iron-bound box sitting near its top, a short skull-topped pole stuck into the heap",
+      "opened": "the same heap of dented helmets and shields pulled about, a box-shaped gap near its top, the skull-topped pole still standing in it",
+      "skills": [
+        "Smithing",
+        "Lore",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Survivor in the log pen",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a small square pen of sharpened upright logs lashed together with rope, a broad-shouldered bare-chested man sitting inside with wrists tied, head hung low, face hidden by shaggy hair",
+      "opened": "the same log pen with two front logs cut loose and leaning out, cut rope on the dirt inside, nobody there",
+      "skills": [
+        "Crafting",
+        "Melee",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Sulking pit champion",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a tall muscular orc woman with green skin and a fur wrap leaving her midriff bare, sitting on an upturned shield with her arms crossed, face turned away, a chipped cleaver laid at her feet",
+      "opened": "the same upturned shield with nobody on it, the chipped cleaver gone, a torn red armband left on the shield",
+      "skills": [
+        "Melee",
+        "Negotiation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Drunk grog-boss",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a huge muscular green-skinned orc man with a hairy chest asleep sprawled against a cracked wooden keg, head tipped back, eyes closed, mouth open in a snore showing his tusks, a horn cup tipped in his hand",
+      "opened": "the same orc man now awake, sitting against the keg tied up hand and foot with rope, a cloth gag between his tusks, glaring, the horn cup on the ground",
+      "skills": [
+        "Cooking",
+        "Intimidation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Smashed crest stone",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a big carved grey stone shield crest lying broken in three pieces on the ground, old blue and gold enamelled bronze inlay still set in its carving",
+      "opened": "the same broken stone crest with its bronze inlay pried out, empty grooves where it was, bronze flakes at its foot",
+      "skills": [
+        "Mining",
+        "Artistry",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Grain sledge",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a heavy wooden drag sledge heaped with lumpy burlap grain sacks and a crate of turnips, a crude skull totem lashed to its front, hide straps trailing",
+      "opened": "the same wooden sledge stripped bare, one torn sack and a few loose turnips left on its boards",
+      "skills": [
+        "Cooking",
+        "Animal Handling",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Shaman's charm frame",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a crude frame of lashed poles hung with hide pouches, bone charms, dried lizards and bundles of herbs, a small clay pot of red paint at its foot",
+      "opened": "the same pole frame with half its pouches and charms gone, bare cords dangling, the red paint pot tipped over",
+      "skills": [
+        "Spirit",
+        "Alchemy",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Chained herb-woman",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a torn short smock kneeling over a stone mortar and pestle, a heap of green herbs beside her, face hidden by long tangled hair, an iron chain from one ankle to a round iron weight",
+      "opened": "the same stone mortar with crushed green herbs in it, the iron chain lying broken beside the weight, nobody there",
+      "skills": [
+        "Doctor",
+        "Negotiation",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Dung smoke fire",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of smouldering dung and green branches in a ring of painted skulls, thick grey smoke rolling up from it",
+      "opened": "the same ring of skulls round a scattered heap of black, cold dung and charred branches, no smoke",
+      "skills": [
+        "Survival",
+        "Nature",
+        "Magic"
+      ]
+    },
+    {
+      "name": "War drum",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge squat war drum of stretched hide on a frame of lashed logs, painted with red claw stripes, two knobbed bone beaters resting on its top",
+      "opened": "the same war drum with the two bone beaters crossed on its hide, a torn red banner now tied to its frame",
+      "skills": [
+        "Artistry",
+        "Leadership",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Skull totem",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "large",
+      "look": "a tall wooden pole stacked with painted skulls and horns, red rags and crow feathers tied on, its foot set in a pile of rocks",
+      "opened": "the same pile of rocks with the pole snapped off at knee height, the painted skulls rolled and cracked at its foot",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Chained war wagon",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a heavy wooden war wagon side-on, its sides bristling with lashed sharpened logs, its spoked wheels chained together with thick iron links",
+      "opened": "the same war wagon rolled back at an angle, its wheel chain hacked through and hanging loose",
+      "skills": [
+        "Leadership",
+        "Smithing",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Warg on a chain",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge shaggy grey warg lying curled on a scatter of gnawed bones, one yellow eye half open, a thick iron collar chained to an iron stake",
+      "opened": "the same shaggy warg sound asleep on its bones, a meaty bone between its paws, a leather muzzle strapped over its jaws",
+      "skills": [
+        "Animal Handling",
+        "Cooking",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Broken gate",
+      "look": "the walking ground is the cobbled passage of the gateway; behind it the fort's gate torn off its hinges and lying against the wall, the old carved crest above the arch smashed, crude red banners nailed over it",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Capture",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Tent bailey",
+      "look": "the walking ground is trampled mud; behind it hide tents crowded against the curtain wall, skull totems before them, cookfires smoking between",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Stash",
+        "Healer",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Gutted chapel",
+      "look": "the walking ground is cracked flagstones strewn with straw; behind it the roofless chapel's broken windows, its altar heaped with bones and pots, the sky showing through the beams",
+      "curioTypes": [
+        "Harvest",
+        "Curse",
+        "Cabinet",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Grog yard",
+      "look": "the walking ground is sticky trampled earth; behind it big leaking barrels, a copper pot bubbling on a fire, stools made from smashed pews",
+      "curioTypes": [
+        "Capture",
+        "Storage",
+        "Hire",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Spiked wall-walk",
+      "look": "the walking ground is the broad stone wall-walk of the curtain wall, its deck filling the whole bottom quarter from edge to edge; behind it the crenellations with sharpened logs jammed into the gaps, torn red banners on poles, the plain far below",
+      "curioTypes": [
+        "War cry",
+        "Exposure",
+        "Lurker",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fighting ring",
+      "look": "the walking ground is packed sand; behind it a ring of spiked logs with skull totems, crude log benches, a cracked fort wall beyond",
+      "curioTypes": [
+        "Hire",
+        "War cry",
+        "Curse",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Warg kennels",
+      "look": "the walking ground is straw-strewn stone; behind it the old stables turned to kennels, gnawed bones heaped in the stalls, chains hanging from the posts",
+      "curioTypes": [
+        "Lurker",
+        "Rescue",
+        "Exposure",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Looted armoury",
+      "look": "the walking ground is flagstones littered with dented helmets; behind it toppled weapon racks, a cold forge, a torn red banner on the back wall",
+      "curioTypes": [
+        "Treasure room",
+        "Harvest",
+        "War cry",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Store cellar",
+      "look": "the walking ground is the packed-earth floor of a brick-vaulted cellar; behind it smashed crates and split sacks against the walls, a hide curtain over a side arch",
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Treasure room",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Shaman's den",
+      "look": "the walking ground is hide rugs over stone in the old gatehouse room; behind it walls painted with red handprints, bone fetishes hung from the beams, a smoking fire bowl at one side",
+      "curioTypes": [
+        "Cabinet",
+        "Curse",
+        "Healer",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "War camp",
+      "look": "the walking ground is churned mud before the palisade; behind it a wall of spiked logs with skull totems along its top, the war chief's great hide tent beyond, torn red banners on tall poles",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Keep hall",
+      "look": "the walking ground is the long flagstone floor of the keep's hall; behind it a crude throne of stacked shields on a dais at one side, the old lord's crest smashed above it, a great fire pit at the other side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {}
 }

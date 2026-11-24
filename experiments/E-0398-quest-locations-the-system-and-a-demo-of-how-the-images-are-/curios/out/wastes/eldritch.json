@@ -1,377 +1,389 @@
 {
- "locationType": "Wastes",
- "enemy": "Eldritch",
- "location": "The fallen star",
- "curios": [
-  {
-   "name": "Coins in a glass bubble",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high bubble of thin violet glass blown up out of the sand, gold coins trapped inside it",
-   "opened": "the same violet glass bubble broken open at the top, its inside empty",
-   "skills": [
-    "Magic",
-    "Mining",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Coffer in a cracked star-stone",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a black pitted star-stone split open like a geode, a small sealed coffer sitting in its hollow",
-   "opened": "the same split black star-stone with its hollow empty",
-   "skills": [
-    "Mining",
-    "Lore",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Pilgrim held by glass",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a muscular, bare-chested man sitting with his legs sunk to the knees in a lump of violet glass, head down, face hidden by his hair",
-   "opened": "the same lump of violet glass broken apart, two empty leg holes in it, nobody there",
-   "skills": [
-    "Mining",
-    "Magic",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Crater pilgrim in a trance",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit, curvy woman in a loose linen dress sitting cross-legged on a slab of glass, eyes closed, violet light on her face, copper rings round her wrists",
-   "opened": "the same woman on the glass slab, awake, her wrists and ankles roped, a cloth gag in her mouth",
-   "skills": [
-    "Spirit",
-    "Intimidation",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Fulgurite branch",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a tall branching tube of fused glass shaped like frozen lightning, standing up out of a little mound of sand, violet glow inside it",
-   "opened": "the same little mound of sand with only the broken base of the glass tube left in it",
-   "skills": [
-    "Mining",
-    "Crafting",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Crater glass in straw",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "medium",
-   "look": "a wooden rack of strange violet glass jars and strings of glass beads packed in straw",
-   "opened": "the same wooden rack, empty, loose straw on its shelves",
-   "skills": [
-    "Artistry",
-    "Negotiation",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Offering to the star",
-   "holds": [
-    "item"
-   ],
-   "type": "Shrine",
-   "form": "object",
-   "size": "small",
-   "look": "a ring of pebbles round a violet glass eye-stone, a silver astrolabe laid in front of it",
-   "opened": "the same ring of pebbles round the glass eye-stone, nothing in front of it",
-   "skills": [
-    "Lore",
-    "Spirit",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Shade under a glass arch",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "large",
-   "look": "a man-high arch of smooth violet glass curling over a sand hollow, cool shade under it, a full water skin hanging inside",
-   "opened": "the same glass arch over its hollow, the water skin hanging empty and flat",
-   "skills": [
-    "Survival",
-    "Spirit",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Cracking glass spire",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "large",
-   "look": "a tall spire of cracked violet glass, big splinters hanging loose from its sides",
-   "opened": "the same glass spire snapped off short, its splinters lying in a heap at its foot",
-   "skills": [
-    "Crafting",
-    "Mining",
-    "Ranged"
-   ]
-  },
-  {
-   "name": "Sun idol on a pole",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Blessing",
-   "form": "object",
-   "size": "medium",
-   "look": "a little clay sun idol on a wooden pole, garlands of dried desert flowers round it and a bowl of oil at its foot",
-   "opened": "the same clay sun idol on its pole, its garlands gone and the oil bowl burned dry",
-   "skills": [
-    "Spirit",
-    "Lore",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Slab of the wrong sky",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "large",
-   "look": "a slab of black glass standing on edge, a starry night sky with strange stars showing in it",
-   "opened": "the same black glass slab standing on edge, dull, showing nothing",
-   "skills": [
-    "Magic",
-    "Spirit",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Tentacle arch",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a huge grey tentacle arching out of a crack in a glass slab and back down into it, suckers along its underside",
-   "opened": "the same cracked glass slab with the tentacle gone back into the crack",
-   "skills": [
-    "Magic",
-    "Melee",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Many-legged star-spawn",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a barrel-sized violet shell creature with many thin jointed legs folded under it, crouched still, a row of small eyes along its rim",
-   "opened": "the same spot with only an empty violet shell lying on its back, legs curled",
-   "skills": [
-    "Ranged",
-    "Melee",
-    "Nature"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Crater rim road",
-   "look": "the walking ground is a glassy sand path; behind it the crater falling away in a violet glow, warped stones along its rim",
-   "curioTypes": [
-    "Lucky find",
-    "Barrier",
-    "Lurker",
-    "Blessing"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Glass dunes",
-   "look": "the walking ground is crunching glassy sand; behind it dunes glazed to green and violet glass, ripples frozen in them",
-   "curioTypes": [
-    "Stash",
-    "Harvest",
-    "Rockfall"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Fulgurite field",
-   "look": "the walking ground is fused sand; behind it a forest of branching glass tubes standing up from the sand",
-   "curioTypes": [
-    "Harvest",
-    "Rockfall",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Expedition camp",
-   "look": "the walking ground is trodden sand; behind it torn tents, a brass telescope on a tripod and crates of instruments",
-   "curioTypes": [
-    "Storage",
-    "Rest spot",
-    "Capture",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Pilgrim shrine",
-   "look": "the walking ground is a stone-lined path; behind it little piles of offerings, pilgrims' rugs and strings of glass beads on poles",
-   "curioTypes": [
-    "Shrine",
-    "Blessing",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Melted hamlet",
-   "look": "the walking ground is a street of glazed sand; behind it mud-brick houses melted and slumped like wax",
-   "curioTypes": [
-    "Stash",
-    "Storage",
-    "Rescue",
-    "Curse"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Crater slope",
-   "look": "the walking ground is a terrace of glass on the crater's slope, its deck filling the whole bottom quarter from edge to edge; behind it the slope falling to the violet-lit floor",
-   "curioTypes": [
-    "Rockfall",
-    "Rescue",
-    "Rest spot"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "The star",
-   "look": "the walking ground is cracked glass; behind it a huge black pitted star-stone lying in the crater, violet light leaking from its cracks",
-   "curioTypes": [
-    "Lucky find",
-    "Curse",
-    "Shrine",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Mirror flats",
-   "look": "the walking ground is a flat sheet of black glass; behind it the flats reflecting a sky that is not quite the same",
-   "curioTypes": [
-    "Curse",
-    "Rest spot",
-    "Stash",
-    "Barrier"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Thin place",
-   "look": "the walking ground is warped stone; behind it cracks in the ground with tentacles curling from them and eyes staring from the crack walls",
-   "curioTypes": [
-    "Barrier",
-    "Lurker",
-    "Capture",
-    "Rescue"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Drowned altar",
-   "look": "the walking ground is a stone causeway; behind it a violet pool and an altar half under the water, its stones warped, tentacles stirring the surface, an open space at the back centre of the causeway",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Crater heart",
-   "look": "the walking ground is glass at the bottom of the crater; behind it a pit of shining violet light and twisted glass spires round it, an open space at the back centre",
-   "curioTypes": [
-    "Shrine",
-    "Storage",
-    "Blessing"
-   ],
-   "hosts": [
-    "curio",
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Wastes",
+  "enemy": "Eldritch",
+  "location": "The fallen star",
+  "curios": [
+    {
+      "name": "Coins in a glass bubble",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high bubble of thin violet glass blown up out of the sand, gold coins trapped inside it",
+      "opened": "the same violet glass bubble broken open at the top, its inside empty",
+      "skills": [
+        "Magic",
+        "Mining",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Coffer in a cracked star-stone",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a black pitted star-stone split open like a geode, a small sealed coffer sitting in its hollow",
+      "opened": "the same split black star-stone with its hollow empty",
+      "skills": [
+        "Mining",
+        "Lore",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Pilgrim held by glass",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a muscular, bare-chested man sitting with his legs sunk to the knees in a lump of violet glass, head down, face hidden by his hair",
+      "opened": "the same lump of violet glass broken apart, two empty leg holes in it, nobody there",
+      "skills": [
+        "Mining",
+        "Magic",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Crater pilgrim in a trance",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit, curvy woman in a loose linen dress sitting cross-legged on a slab of glass, eyes closed, violet light on her face, copper rings round her wrists",
+      "opened": "the same woman on the glass slab, awake, her wrists and ankles roped, a cloth gag in her mouth",
+      "skills": [
+        "Spirit",
+        "Intimidation",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Fulgurite branch",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall branching tube of fused glass shaped like frozen lightning, standing up out of a little mound of sand, violet glow inside it",
+      "opened": "the same little mound of sand with only the broken base of the glass tube left in it",
+      "skills": [
+        "Mining",
+        "Crafting",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Crater glass in straw",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden rack of strange violet glass jars and strings of glass beads packed in straw",
+      "opened": "the same wooden rack, empty, loose straw on its shelves",
+      "skills": [
+        "Artistry",
+        "Negotiation",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Offering to the star",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "small",
+      "look": "a ring of pebbles round a violet glass eye-stone, a silver astrolabe laid in front of it",
+      "opened": "the same ring of pebbles round the glass eye-stone, nothing in front of it",
+      "skills": [
+        "Lore",
+        "Spirit",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Shade under a glass arch",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high arch of smooth violet glass curling over a sand hollow, cool shade under it, a full water skin hanging inside",
+      "opened": "the same glass arch over its hollow, the water skin hanging empty and flat",
+      "skills": [
+        "Survival",
+        "Spirit",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Cracking glass spire",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a tall spire of cracked violet glass, big splinters hanging loose from its sides",
+      "opened": "the same glass spire snapped off short, its splinters lying in a heap at its foot",
+      "skills": [
+        "Crafting",
+        "Mining",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Sun idol on a pole",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "medium",
+      "look": "a little clay sun idol on a wooden pole, garlands of dried desert flowers round it and a bowl of oil at its foot",
+      "opened": "the same clay sun idol on its pole, its garlands gone and the oil bowl burned dry",
+      "skills": [
+        "Spirit",
+        "Lore",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Slab of the wrong sky",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "large",
+      "look": "a slab of black glass standing on edge, a starry night sky with strange stars showing in it",
+      "opened": "the same black glass slab standing on edge, dull, showing nothing",
+      "skills": [
+        "Magic",
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Tentacle arch",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a huge grey tentacle arching out of a crack in a glass slab and back down into it, suckers along its underside",
+      "opened": "the same cracked glass slab with the tentacle gone back into the crack",
+      "skills": [
+        "Magic",
+        "Melee",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Many-legged star-spawn",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a barrel-sized violet shell creature with many thin jointed legs folded under it, crouched still, a row of small eyes along its rim",
+      "opened": "the same spot with only an empty violet shell lying on its back, legs curled",
+      "skills": [
+        "Ranged",
+        "Melee",
+        "Nature"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Crater rim road",
+      "look": "the walking ground is a glassy sand path; behind it the crater falling away in a violet glow, warped stones along its rim",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Lurker",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Glass dunes",
+      "look": "the walking ground is crunching glassy sand; behind it dunes glazed to green and violet glass, ripples frozen in them",
+      "curioTypes": [
+        "Stash",
+        "Harvest",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fulgurite field",
+      "look": "the walking ground is fused sand; behind it a forest of branching glass tubes standing up from the sand",
+      "curioTypes": [
+        "Harvest",
+        "Rockfall",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Expedition camp",
+      "look": "the walking ground is trodden sand; behind it torn tents, a brass telescope on a tripod and crates of instruments",
+      "curioTypes": [
+        "Storage",
+        "Rest spot",
+        "Capture",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Pilgrim shrine",
+      "look": "the walking ground is a stone-lined path; behind it little piles of offerings, pilgrims' rugs and strings of glass beads on poles",
+      "curioTypes": [
+        "Shrine",
+        "Blessing",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Melted hamlet",
+      "look": "the walking ground is a street of glazed sand; behind it mud-brick houses melted and slumped like wax",
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Rescue",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Crater slope",
+      "look": "the walking ground is a terrace of glass on the crater's slope, its deck filling the whole bottom quarter from edge to edge; behind it the slope falling to the violet-lit floor",
+      "curioTypes": [
+        "Rockfall",
+        "Rescue",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "The star",
+      "look": "the walking ground is cracked glass; behind it a huge black pitted star-stone lying in the crater, violet light leaking from its cracks",
+      "curioTypes": [
+        "Lucky find",
+        "Curse",
+        "Shrine",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Mirror flats",
+      "look": "the walking ground is a flat sheet of black glass; behind it the flats reflecting a sky that is not quite the same",
+      "curioTypes": [
+        "Curse",
+        "Rest spot",
+        "Stash",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Thin place",
+      "look": "the walking ground is warped stone; behind it cracks in the ground with tentacles curling from them and eyes staring from the crack walls",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Capture",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Drowned altar",
+      "look": "the walking ground is a stone causeway; behind it a violet pool and an altar half under the water, its stones warped, tentacles stirring the surface, an open space at the back centre of the causeway",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Crater heart",
+      "look": "the walking ground is glass at the bottom of the crater; behind it a pit of shining violet light and twisted glass spires round it, an open space at the back centre",
+      "curioTypes": [
+        "Shrine",
+        "Storage",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

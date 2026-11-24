@@ -1,0 +1,381 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Greenskins",
+  "location": "The mushroom wild",
+  "curios": [
+    {
+      "name": "Coins in a hollow toadstool",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a knee-high fat toadstool with a red white-spotted cap, its spongy pale stem hollowed out at the front and stuffed with copper and silver coins, a crude skull daubed on the cap in black",
+      "opened": "the same fat toadstool with its hollow stem scraped out and empty, a few spongy crumbs at its foot",
+      "skills": [
+        "Nature",
+        "Melee",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Box in a giant snail shell",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a huge empty spiral snail shell, pale blue-green and faintly glowing, lying on its side on a bed of moss, a small sealed iron-bound box wedged deep in its mouth",
+      "opened": "the same huge spiral snail shell on its moss bed, its mouth empty",
+      "skills": [
+        "Nature",
+        "Survival",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Forager asleep in a fairy ring",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a torn leather bodice and a short skirt curled asleep on her side inside a ring of small glowing blue toadstools, hair over her face, tiny mushrooms sprouting on her boots, a spilled basket beside her",
+      "opened": "the same ring of small toadstools trampled flat, the spilled basket left on its side, nobody there",
+      "skills": [
+        "Spirit",
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Brewer asleep at the vat",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "large",
+      "look": "a hulking bare-chested green-skinned orc man with small tusks asleep sitting against a big bubbling wooden vat of brown mushroom brew, head lolled forward, eyes closed, mouth open in a snore, a long ladle hooked on the vat rim",
+      "opened": "the same hulking orc man awake, sitting against the wooden vat with his wrists roped together in front and his ankles tied, scowling",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Glowcap cluster on a stump",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a mossy rotten tree stump with a waist-high cluster of tall thin mushrooms growing from its top, their bell-shaped caps glowing bright blue",
+      "opened": "the same mossy stump with the mushroom cluster cut down to short pale stubs",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Meat and mushroom drying frame",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a tall frame of lashed poles hung with strips of dark dried meat and long strings of sliced brown mushrooms, a horned skull tied to the top crossbar, a torn red rag knotted on one pole",
+      "opened": "the same pole frame with its strings and strips taken down, bare but for the horned skull and the red rag",
+      "skills": [
+        "Cooking",
+        "Survival",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Shaman's stump table",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a low tree stump used as a table, a cracked giant skull bowl of red paste on it, painted gourds, bone pipes and a small hide bag tied shut with sinew",
+      "opened": "the same stump table with the gourds tipped over and the bone pipes scattered, the hide bag gone",
+      "skills": [
+        "Alchemy",
+        "Magic",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Dew in a cup-mushroom",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a giant pale cup-shaped mushroom on a thick stem, its wide bowl brimming with clear dew water, a few drops beaded on its rim",
+      "opened": "the same giant cup-mushroom with its bowl drained, only a wet sheen left inside",
+      "skills": [
+        "Nature",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Leaning stack of spiked logs",
+      "holds": [
+        "injure"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high stack of sharpened spiked logs lashed with frayed rope, leaning hard to one side on a single wedge stone, one rope nearly snapped",
+      "opened": "the same spiked logs rolled down and lying flat in a harmless row, the frayed rope cut",
+      "skills": [
+        "Crafting",
+        "Survival",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Skull totem drum",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "large",
+      "look": "a big hide drum on a log stand beside a pole of stacked painted orc skulls, a torn red banner tied to the pole, two heavy bone beaters resting on the drum",
+      "opened": "the same drum and skull pole, the drum hide split from heavy beating, the bone beaters laid on the ground",
+      "skills": [
+        "Leadership",
+        "Intimidation",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Trance-spore toadstool",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "large",
+      "look": "a towering purple toadstool taller than a man, a thick lilac haze puffing out from the gills under its cap and pooling heavily round its foot",
+      "opened": "the same purple toadstool with its gills shrivelled dry and brown, no haze left",
+      "skills": [
+        "Alchemy",
+        "Spirit",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Barred stake gate",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a short section of spiked log palisade with a gate of sharpened stakes lashed together, barred shut with a thick log beam, an orc skull hung from the crossbar",
+      "opened": "the same spiked gate standing open, the log beam lifted off and lying on the ground",
+      "skills": [
+        "Crafting",
+        "Melee",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Goblin in a hollow toadstool",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a fat brown toadstool with a dark round hole in its swollen stem, two small yellow eyes gleaming out of the hole, a long-fingered green hand on its edge",
+      "opened": "the same brown toadstool split open down its stem, hollow and empty",
+      "skills": [
+        "Survival",
+        "Ranged",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Toadstool path",
+      "look": "the walking ground is a mossy track winding between giant toadstools; behind it pale stems as thick as oaks rise to wide spotted caps, a torn red banner on a pole at one side",
+      "curioTypes": [
+        "Lucky find",
+        "Trap",
+        "Lurker",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Glowing gill grove",
+      "look": "the walking ground is soft black loam under huge caps; behind it rows of giant mushrooms whose undersides glow blue, a skull totem leaning at one side",
+      "curioTypes": [
+        "Harvest",
+        "Lurker",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Fairy ring hollow",
+      "look": "the walking ground is a dip of short grass; behind it a wide ring of man-high toadstools round a misty hollow, ferns at the sides",
+      "curioTypes": [
+        "Save",
+        "Spring",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Spore swamp edge",
+      "look": "the walking ground is a boardwalk of split logs along the swamp, its planks filling the bottom quarter from edge to edge; behind it a bog thick with bubbling puffballs and drooping grey fungus",
+      "curioTypes": [
+        "Foul air",
+        "Harvest",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Giant-cap canopy",
+      "look": "the walking ground is leaf-littered earth under one enormous mushroom cap; the cap's pale ribs stretch overhead from behind, its stem a wall of white flesh at the back",
+      "curioTypes": [
+        "Spring",
+        "Stash",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Snail trail slope",
+      "look": "the walking ground is a slope of rock and moss crossed by a dried silvery slime trail; behind it giant empty shells and coiled mushrooms on the hillside",
+      "curioTypes": [
+        "Lucky find",
+        "Lurker",
+        "Harvest",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hide tent camp",
+      "look": "the walking ground is trampled mud between tents; behind it hide tents sagging on poles, cookfire smoke, spiked logs stacked at the sides",
+      "curioTypes": [
+        "Storage",
+        "Capture",
+        "Cabinet",
+        "War cry",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Skull totem circle",
+      "look": "the walking ground is beaten earth; behind it a ring of tall skull totems and painted poles round a fire pit, a torn red banner on the tallest",
+      "curioTypes": [
+        "War cry",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Brew pits",
+      "look": "the walking ground is muddy ground stained purple; behind it clay pits of fermenting mushrooms under hide awnings, heaps of picked caps at the sides",
+      "curioTypes": [
+        "Capture",
+        "Storage",
+        "Trap",
+        "War cry",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fallen stalk bridge",
+      "look": "the walking ground is the broad flat top of a fallen giant mushroom stalk lying across a ravine, filling the bottom quarter from edge to edge; behind it the ravine drops away into glowing fungus far below",
+      "curioTypes": [
+        "Barrier",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "The war camp",
+      "look": "the walking ground is trampled earth before the camp; behind it a spiked log palisade hung with skulls and torn red banners, the gate open on hide tents, an open patch of ground at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Warboss's throne cap",
+      "look": "the walking ground is a ring of flat stones round a great toadstool stump; behind it a throne of lashed bones and hides under a towering red cap, skull totems at the sides, open ground at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
+}

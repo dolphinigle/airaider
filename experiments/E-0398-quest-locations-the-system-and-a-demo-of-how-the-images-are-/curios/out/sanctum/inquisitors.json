@@ -1,0 +1,385 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Inquisitors",
+  "location": "The white cathedral",
+  "curios": [
+    {
+      "name": "Table of seized purses",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "large",
+      "look": "a long white-painted table heaped with confiscated coin purses and pouches, a tally book and a brass scale set at one end",
+      "opened": "the same long white table bare, the empty tally book shut beside the brass scale",
+      "skills": [
+        "Roguery",
+        "Negotiation",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Seized cart under a white cloth",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Treasure room",
+      "form": "object",
+      "size": "large",
+      "look": "a farm cart with a white seizure cloth roped over its load, a small sealed box showing at its tail under the cloth's edge",
+      "opened": "the same farm cart with its white cloth thrown back over a bare bed",
+      "skills": [
+        "Roguery",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Accused herbalist in a holding cage",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a small free-standing iron holding cage, a fit woman in a peasant blouse knotted at the midriff sitting inside on a stool, her hair hanging over her face",
+      "opened": "the same small iron cage with its door hanging open and the stool tipped over inside, nobody there",
+      "skills": [
+        "Roguery",
+        "Negotiation",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Gaoler sick of it",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad muscular man in a leather jerkin open over a hairy chest sitting on a cell stool, a ring of keys at his belt, his head bowed in his hands",
+      "opened": "the same cell stool with the ring of keys left on it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Inquisitor unlacing her boots",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in an open white coat over a laced bodice sitting on a crate unlacing her tall boots, a lantern beside her, her face hidden under a deep white hood",
+      "opened": "the same woman sitting on the crate with her wrists roped together in front of her, her boots beside the lantern",
+      "skills": [
+        "Intimidation",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Barrow of seized idols",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden wheelbarrow heaped with confiscated little idols, charms and carved figures of jade, bone and bronze",
+      "opened": "the same wooden wheelbarrow standing empty, one cracked bone charm left in it",
+      "skills": [
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Stack of pyre wood",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a neat stack of split firewood and bound bundles of kindling taller than a man, a barrel of lamp oil beside it",
+      "opened": "the same spot with only a few split logs and loose kindling left, the oil barrel open and empty",
+      "skills": [
+        "Crafting",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Basket of burned books",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a big iron basket on legs full of charred and blackened books, one unburned book with a jewelled cover lying on top",
+      "opened": "the same iron basket of charred books, the jewelled book gone from its top",
+      "skills": [
+        "Lore",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Holy water barrels",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "large",
+      "look": "three white-painted barrels on a wooden rack, each with a brass tap, a dipper and a stack of tin cups on the rack below",
+      "opened": "the same three white barrels on their rack, their taps dripping, the tin cups used",
+      "skills": [
+        "Spirit",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Smoking book pyre",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "large",
+      "look": "a burning heap of books on a round stone base, thick black smoke and sparks rolling up from it",
+      "opened": "the same round stone base with the pyre burned down to a low heap of grey ash",
+      "skills": [
+        "Survival",
+        "Athletics",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Saint's marble hand",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "medium",
+      "look": "a white marble hand of a saint raised in blessing, set on a red velvet cushion on a tall stand",
+      "opened": "the same white marble hand on its cushion, a white cloth laid over it",
+      "skills": [
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Lime-wash vat",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a big wooden vat of bubbling white quicklime wash, choking pale fumes rising from it, a long-handled brush laid across its rim",
+      "opened": "the same wooden vat with a lid set on it, the fumes gone, the brush leaning on its side",
+      "skills": [
+        "Alchemy",
+        "Survival",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Checkpoint barrier pole",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a long white-painted barrier pole resting across two short posts, chained and padlocked to one, a sentry's stool and a bell beside it",
+      "opened": "the same white barrier pole swung up and pointing at the sky, the chain hanging loose",
+      "skills": [
+        "Negotiation",
+        "Roguery",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "White tracking hound",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a lean white hunting hound lying by an iron post, its ears pricked and its eyes fixed ahead, a white collar on a short chain",
+      "opened": "the same iron post with the chain lying slack and a gnawed bone, no hound",
+      "skills": [
+        "Animal Handling",
+        "Cooking",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Guarded west doors",
+      "look": "the walking ground is the white paved square before the cathedral; behind it the great white west front with every door guarded by a sentry box, holy banners hung between the towers",
+      "curioTypes": [
+        "Barrier",
+        "Hire",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "White nave",
+      "look": "the walking ground is the white marble nave; behind it tall white pillars and white-washed walls, holy banners hanging in rows, the old paintings covered over",
+      "curioTypes": [
+        "Blessing",
+        "Capture",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Burned library",
+      "look": "the walking ground is the soot-stained boards of the library; behind it bookshelves stripped bare and scorched, a heap of ash in the middle of the far floor, burned pages on the window ledges",
+      "curioTypes": [
+        "Exposure",
+        "Cabinet",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Confiscation hall",
+      "look": "the walking ground is the flagstone floor of a long hall; behind it shelves and tables of seized goods with wax-sealed tags, iron lockers along the wall",
+      "curioTypes": [
+        "Stash",
+        "Treasure room",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Holding cells",
+      "look": "the walking ground is the stone floor of a vaulted cellar; behind it a row of iron-barred cells, straw on their floors, a guard's table with a lamp",
+      "curioTypes": [
+        "Rescue",
+        "Lurker",
+        "Treasure room"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Scriptorium of records",
+      "look": "the walking ground is the white tiled floor of a records room; behind it tall cabinets of rolled records, writing desks in rows, white-hooded clerks' stools",
+      "curioTypes": [
+        "Capture",
+        "Cabinet",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Cloister of penitents",
+      "look": "the walking ground is the stone cloister walk; behind it the garth with white-robed penitents kneeling in rows on the gravel, a white statue at its centre",
+      "curioTypes": [
+        "Lurker",
+        "Spring",
+        "Blessing"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Lime-wash yard",
+      "look": "the walking ground is a yard spattered white; behind it vats and ladders against the cathedral wall, half of it washed white, the old carvings showing under the rest",
+      "curioTypes": [
+        "Foul air",
+        "Storage",
+        "Rescue"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Gibbet court",
+      "look": "the walking ground is the cobbled court behind the cathedral; behind it empty gibbets on tall posts against the wall, a holy banner on a pole, a guardhouse at one side",
+      "curioTypes": [
+        "Barrier",
+        "Exposure",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Woodyard",
+      "look": "the walking ground is a yard of trodden bark; behind it stacks of pyre wood under a roof, oil barrels, a cart for carrying",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Chapter house of pyres",
+      "look": "the walking ground is the courtyard of the fortified chapter house; behind it at the left side its high white walls with arrow slits and a gate, at the right side a row of unlit pyres on stone platforms",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Great pulpit",
+      "look": "the walking ground is the white marble floor of the crossing; behind it at the left side a towering white pulpit hung with holy banners, at the right side a stepped white dais and a high-backed chair",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Vampires",
+  "location": "The desecrated cathedral",
+  "curios": [
+    {
+      "name": "Tribute basket",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a wide wicker basket on the floor heaped with gold coins and rings, a black velvet cloth half drawn over it, a tall blood-red candle burning in an iron holder on either side",
+      "opened": "the same wicker basket and its two candle holders, the candles snuffed, the basket empty under the thrown-back velvet cloth",
+      "skills": [
+        "Roguery",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Box in the broken altar",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a heavy stone altar cracked in two, its halves sagging into a V, a small sealed silver box caught in the crack between them",
+      "opened": "the same cracked stone altar sagging into a V, the crack between its halves empty",
+      "skills": [
+        "Athletics",
+        "Mining",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Bled pilgrim in a coffin",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a long black coffin on two trestles with its lid slid half off, a fit woman in a plain white linen dress sitting up inside it, a bandage at her throat, one hand to her brow and her dark hair over her face",
+      "opened": "the same black coffin on its trestles with the lid slid fully off, empty, a stained bandage left inside",
+      "skills": [
+        "Doctor",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Thrall lighting candles",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bare-chested muscular man in black velvet breeches kneeling at a tall iron candle stand, lighting blood-red candles with a long taper, two small bite marks on his neck, his face turned away",
+      "opened": "the same man kneeling by the iron candle stand with his wrists roped behind his back, the taper dropped on the floor",
+      "skills": [
+        "Intimidation",
+        "Spirit",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Torn-out altar rail",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a long length of carved silver-plated altar rail torn from its place and propped on a stone block, black wax dripped over it",
+      "opened": "the same stone block with only a stub of the rail left on it, its silver plating cut away",
+      "skills": [
+        "Smithing",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Mourning-cloth handcart",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a two-wheeled wooden handcart stacked with bolts of black velvet and crimson silk and wooden boxes of red candles",
+      "opened": "the same handcart standing empty, a single loose end of black velvet hanging over its side",
+      "skills": [
+        "Tailoring",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Defiled reliquary",
+      "holds": [
+        "item"
+      ],
+      "type": "Shrine",
+      "form": "object",
+      "size": "small",
+      "look": "a small gilded house-shaped reliquary on a draped stool, its rock-crystal window cracked, its little door sealed with black wax",
+      "opened": "the same gilded reliquary on its stool with its little door standing open and empty, the black wax seal broken",
+      "skills": [
+        "Lore",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Sexton with a garlic basket",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad hairy-chested man in an open grey sexton's smock sitting on a low stool, a basket of garlic bulbs and small salve pots on his knees, his face hidden under his hood",
+      "opened": "the same man on his low stool with the basket empty on his knees, a few loose garlic skins on the floor",
+      "skills": [
+        "Negotiation",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Teetering window frame",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a tall pointed window frame of lead and broken red glass propped upright on a mason's trestle, tipping forward, jagged shards hanging loose in it",
+      "opened": "the same window frame laid flat across its trestle, the loose shards knocked out and swept into a heap",
+      "skills": [
+        "Crafting",
+        "Artistry",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Saint with her face intact",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "large",
+      "look": "a life-size stone saint standing on a low plinth, her carved face whole and calm while the stone round her is gouged and scratched, a ring of white candle stubs at her feet",
+      "opened": "the same stone saint on her plinth, the white candle stubs burned down to puddles of wax",
+      "skills": [
+        "Spirit",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Veiled mirror",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "large",
+      "look": "a tall gilt-framed mirror on a wooden stand draped with a black veil, a crack across its hidden glass showing at one corner",
+      "opened": "the same gilt-framed mirror on its stand with the black veil pulled off and a white cloth hung over its cracked glass",
+      "skills": [
+        "Magic",
+        "Lore",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Wall of chained coffins",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a wall of black coffins stood on end side by side, wrapped round with heavy iron chain and a padlock",
+      "opened": "the same black coffins dragged apart into two stacks, a clear gap between them, the cut chain on the floor",
+      "skills": [
+        "Athletics",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Confessional with red eyes",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "large",
+      "look": "a narrow carved confessional booth of dark wood, its black curtain drawn, two red glints showing in the dark behind its lattice window",
+      "opened": "the same carved confessional booth with its black curtain torn down, empty inside, a wooden stake on its seat",
+      "skills": [
+        "Spirit",
+        "Melee",
+        "Survival"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "West front",
+      "look": "the walking ground is the paved square before the great west doors; behind it the cathedral's carved front with rows of saint statues whose faces are chiselled away, black banners hanging from the arch over the doors, bats about the twin towers",
+      "curioTypes": [
+        "Barrier",
+        "Storage",
+        "Healer"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Defaced nave",
+      "look": "the walking ground is the long nave floor of worn grey slabs; behind it tall pillars with saint statues set on them, every face scratched out, black banners hanging between the pillars, blood-red candles on iron stands",
+      "curioTypes": [
+        "Blessing",
+        "Rockfall",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Broken high altar",
+      "look": "the walking ground is the stone floor of the sanctuary; behind it a gilded altarpiece with its painted faces slashed, the high altar steps at the left side, tall blood-red candles at the right side",
+      "curioTypes": [
+        "Lucky find",
+        "Shrine",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Choir",
+      "look": "the walking ground is the stone floor between the choir stalls; behind it carved dark stalls with black cloth thrown over them, a tall organ case with its pipes bent, bats roosting along its top",
+      "curioTypes": [
+        "Capture",
+        "Stash",
+        "Rockfall"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Lady chapel",
+      "look": "the walking ground is the small tiled floor of a side chapel; behind it a little altar under a painted blue ceiling, a tomb effigy against the wall, the chapel's iron gates pushed open at one side",
+      "curioTypes": [
+        "Blessing",
+        "Healer",
+        "Shrine"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Bishops' crypt",
+      "look": "the walking ground is the low crypt's flagstones; behind it the bishops' stone tombs with their lids pushed aside, black coffins laid on trestles between them, blood-red candles in wall niches",
+      "curioTypes": [
+        "Rescue",
+        "Lurker",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "North aisle",
+      "look": "the walking ground is the narrow north aisle; behind it a row of tall windows of dark red glass, wooden benches pushed against the wall, black drapes hanging from iron rings",
+      "curioTypes": [
+        "Lurker",
+        "Curse",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Cloister walk",
+      "look": "the walking ground is the flagged cloister walk; behind it pointed arches round an overgrown garth with a dead yew, gravestones tilted in the long grass",
+      "curioTypes": [
+        "Harvest",
+        "Rescue",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Belfry stair",
+      "look": "the walking ground is the bare stone landing inside the tower; behind it a spiral stair climbing round the wall, bell ropes hanging, bats thick under the beams",
+      "curioTypes": [
+        "Rockfall",
+        "Barrier",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Chapter house",
+      "look": "the walking ground is the floor of an eight-sided chapter house; behind it stone seats round the walls, a slender pillar fanning into the vault at one side, black banners on the walls",
+      "curioTypes": [
+        "Lucky find",
+        "Capture",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Bishop's hall",
+      "look": "the walking ground is the black-and-white marble floor of the bishop's palace hall; behind it at the left side a great hearth with a cold fire, at the right side a dais with a tall black throne under a black canopy, coffins stood upright along the walls",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Crossing under the tower",
+      "look": "the walking ground is the broad stone crossing beneath the central tower; behind it four great piers rising into the dark lantern of the tower, coffins laid in a ring at the sides, black banners hanging from the gallery",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
+}

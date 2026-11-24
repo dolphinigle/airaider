@@ -1,364 +1,376 @@
 {
- "locationType": "Mountains / Frozen North",
- "enemy": "Plants",
- "location": "The frost-bloom slopes",
- "curios": [
-  {
-   "name": "Coins in a crystal pod",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a big split seed pod of clear crystal lying on the snow, gold coins packed inside it like seeds",
-   "opened": "the same split crystal pod lying open and empty on the snow",
-   "skills": [
-    "Nature",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Box in a giant bloom",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a giant crystal flower as tall as a man on a thick frosted stem, a small sealed box cupped in its petals",
-   "opened": "the same giant crystal flower with its petals spread open and empty",
-   "skills": [
-    "Nature",
-    "Athletics",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Herbalist in frost-vines",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit woman in a fur coat open over a low-cut top sitting wound in pale frosted vines up to her chest, head nodding, eyes closed",
-   "opened": "the same tangle of pale frosted vines cut open and hanging loose, a fur coat left in it, nobody there",
-   "skills": [
-    "Nature",
-    "Melee",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Bloom-picker with his basket",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad hairy-chested man in an open fur vest kneeling by a bed of crystal flowers, snipping blooms into a wicker basket with small shears",
-   "opened": "the same broad man kneeling by the flower bed with his wrists roped behind him and his ankles tied, a gag in his mouth, the basket tipped over",
-   "skills": [
-    "Intimidation",
-    "Roguery",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Crystal flower cluster",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a knee-high cluster of glassy blue crystal flowers growing out of a frosted root",
-   "opened": "the same frosted root with only snapped glassy stems left on it",
-   "skills": [
-    "Nature",
-    "Mining",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Frost-berry bush",
-   "holds": [
-    "goods"
-   ],
-   "type": "Forage",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high bush heavy with frosted red berries, a few fallen berries on the snow round it",
-   "opened": "the same bush stripped of its berries, a few bare twigs snapped",
-   "skills": [
-    "Nature",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Flower-press trunk",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a small trunk on legs open to a wooden flower press, dried crystal petals and a vial of glowing blue dew in a slot",
-   "opened": "the same trunk with its flower press open and empty, the vial slot bare",
-   "skills": [
-    "Alchemy",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Sap-weeping stump",
-   "holds": [
-    "healing"
-   ],
-   "type": "Spring",
-   "form": "object",
-   "size": "medium",
-   "look": "a broken tree stump weeping clear golden sap into a hollow in its top, steam rising from it",
-   "opened": "the same stump with its hollow scraped dry, the sap gone",
-   "skills": [
-    "Doctor",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Ice-thorn bramble",
-   "holds": [
-    "injure"
-   ],
-   "type": "Trap",
-   "form": "object",
-   "size": "medium",
-   "look": "a knot of brambles with long thorns of clear ice, frost on every twig",
-   "opened": "the same brambles hacked back to short stumps, ice thorns broken on the snow",
-   "skills": [
-    "Survival",
-    "Nature",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Giant sun-bloom",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Blessing",
-   "form": "object",
-   "size": "large",
-   "look": "a huge golden flower on a thick stem turned up, warm light in its centre",
-   "opened": "the same huge golden flower closed up tight and dim",
-   "skills": [
-    "Spirit",
-    "Nature",
-    "Magic"
-   ]
-  },
-  {
-   "name": "Spore-puff pods",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Foul air",
-   "form": "object",
-   "size": "medium",
-   "look": "a clump of swollen grey pods on stalks, puffs of blue spores drifting up from them",
-   "opened": "the same clump of pods burst and flat, no spores",
-   "skills": [
-    "Alchemy",
-    "Doctor",
-    "Tailoring"
-   ]
-  },
-  {
-   "name": "Frozen vine curtain",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a wall of thick vines frozen solid in clear ice, built between two boulders",
-   "opened": "the same frozen vine wall with a hole hacked through its middle",
-   "skills": [
-    "Melee",
-    "Magic",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Coiled strangler root",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a mound of snow with a thick coiled pale root showing, one tendril raised like a snake's head",
-   "opened": "the same pale root lying cut into pieces in the snow",
-   "skills": [
-    "Ranged",
-    "Nature",
-    "Melee"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Bloom slope",
-   "look": "the walking ground is a snowy slope path; behind it crystal flowers pushing up through the snow in great drifts, glittering, the peaks above",
-   "curioTypes": [
-    "Lucky find",
-    "Harvest",
-    "Trap"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Crystal meadow",
-   "look": "the walking ground is snow-crusted grass; behind it a wide meadow of crystal flowers of every size, a giant bloom at one side",
-   "curioTypes": [
-    "Harvest",
-    "Blessing",
-    "Stash",
-    "Forage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Spore hollow",
-   "look": "the walking ground is the floor of a snowy dip; behind it swollen spore pods on stalks, blue spore clouds drifting low",
-   "curioTypes": [
-    "Foul air",
-    "Lurker",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Thorn-walled path",
-   "look": "the walking ground is a narrow snowy path; behind it a tall wall of frosted thorns, crystal flowers growing through it",
-   "curioTypes": [
-    "Trap",
-    "Barrier",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Vine gully",
-   "look": "the walking ground is the stony floor of a gully; behind it thick pale vines climbing the rock walls and hanging down in curtains, frosted",
-   "curioTypes": [
-    "Save",
-    "Barrier",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Frozen orchard",
-   "look": "the walking ground is snowy grass among trees; behind it stunted fruit trees with frosted fruit, crystal flowers under them",
-   "curioTypes": [
-    "Forage",
-    "Save",
-    "Stash",
-    "Spring"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Seed-pod scree",
-   "look": "the walking ground is grey scree; behind it a slope of loose rock with crystal seed pods lying among the stones",
-   "curioTypes": [
-    "Stash",
-    "Trap",
-    "Foul air"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Hot-spring terraces",
-   "look": "the walking ground is warm wet rock; behind it steaming pools in stepped terraces, ferns and flowers growing lush round them",
-   "curioTypes": [
-    "Spring",
-    "Forage",
-    "Cabinet"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Snowed garden wall",
-   "look": "the walking ground is a gravel path; behind it a crumbling garden wall with vines over it, a stone gate and crystal flowers in beds",
-   "curioTypes": [
-    "Cabinet",
-    "Capture",
-    "Spring"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Greenhouse ruin",
-   "look": "the walking ground is the cracked tile floor of a ruin; behind it a glass house with broken panes, giant blooms pushing out through them, frost on the glass",
-   "curioTypes": [
-    "Blessing",
-    "Harvest",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Overgrown garden",
-   "look": "the walking ground is a mossy flagstone path; behind it a walled garden overgrown with vines and giant blooms, thorn hedges and frosted statues",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Heart-tree",
-   "look": "the walking ground is moss over roots; behind it a huge gnarled tree with a glowing heart in its trunk, roots spreading over the snow, crystal flowers round it",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Mountains / Frozen North",
+  "enemy": "Plants",
+  "location": "The frost-bloom slopes",
+  "curios": [
+    {
+      "name": "Coins in a crystal pod",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a big split seed pod of clear crystal lying on the snow, gold coins packed inside it like seeds",
+      "opened": "the same split crystal pod lying open and empty on the snow",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Box in a giant bloom",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a giant crystal flower as tall as a man on a thick frosted stem, a small sealed box cupped in its petals",
+      "opened": "the same giant crystal flower with its petals spread open and empty",
+      "skills": [
+        "Nature",
+        "Athletics",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Herbalist in frost-vines",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a fur coat open over a low-cut top sitting wound in pale frosted vines up to her chest, head nodding, eyes closed",
+      "opened": "the same tangle of pale frosted vines cut open and hanging loose, a fur coat left in it, nobody there",
+      "skills": [
+        "Nature",
+        "Melee",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Bloom-picker with his basket",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad hairy-chested man in an open fur vest kneeling by a bed of crystal flowers, snipping blooms into a wicker basket with small shears",
+      "opened": "the same broad man kneeling by the flower bed with his wrists roped behind him and his ankles tied, a gag in his mouth, the basket tipped over",
+      "skills": [
+        "Intimidation",
+        "Roguery",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Crystal flower cluster",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a knee-high cluster of glassy blue crystal flowers growing out of a frosted root",
+      "opened": "the same frosted root with only snapped glassy stems left on it",
+      "skills": [
+        "Nature",
+        "Mining",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Frost-berry bush",
+      "holds": [
+        "goods"
+      ],
+      "type": "Forage",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high bush heavy with frosted red berries, a few fallen berries on the snow round it",
+      "opened": "the same bush stripped of its berries, a few bare twigs snapped",
+      "skills": [
+        "Nature",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Flower-press trunk",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a small trunk on legs open to a wooden flower press, dried crystal petals and a vial of glowing blue dew in a slot",
+      "opened": "the same trunk with its flower press open and empty, the vial slot bare",
+      "skills": [
+        "Alchemy",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Sap-weeping stump",
+      "holds": [
+        "healing"
+      ],
+      "type": "Spring",
+      "form": "object",
+      "size": "medium",
+      "look": "a broken tree stump weeping clear golden sap into a hollow in its top, steam rising from it",
+      "opened": "the same stump with its hollow scraped dry, the sap gone",
+      "skills": [
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Ice-thorn bramble",
+      "holds": [
+        "injure"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "look": "a knot of brambles with long thorns of clear ice, frost on every twig",
+      "opened": "the same brambles hacked back to short stumps, ice thorns broken on the snow",
+      "skills": [
+        "Survival",
+        "Nature",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Giant sun-bloom",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Blessing",
+      "form": "object",
+      "size": "large",
+      "look": "a huge golden flower on a thick stem turned up, warm light in its centre",
+      "opened": "the same huge golden flower closed up tight and dim",
+      "skills": [
+        "Spirit",
+        "Nature",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Spore-puff pods",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a clump of swollen grey pods on stalks, puffs of blue spores drifting up from them",
+      "opened": "the same clump of pods burst and flat, no spores",
+      "skills": [
+        "Alchemy",
+        "Doctor",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Frozen vine curtain",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a wall of thick vines frozen solid in clear ice, built between two boulders",
+      "opened": "the same frozen vine wall with a hole hacked through its middle",
+      "skills": [
+        "Melee",
+        "Magic",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Coiled strangler root",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a mound of snow with a thick coiled pale root showing, one tendril raised like a snake's head",
+      "opened": "the same pale root lying cut into pieces in the snow",
+      "skills": [
+        "Ranged",
+        "Nature",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Bloom slope",
+      "look": "the walking ground is a snowy slope path; behind it crystal flowers pushing up through the snow in great drifts, glittering, the peaks above",
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Crystal meadow",
+      "look": "the walking ground is snow-crusted grass; behind it a wide meadow of crystal flowers of every size, a giant bloom at one side",
+      "curioTypes": [
+        "Harvest",
+        "Blessing",
+        "Stash",
+        "Forage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Spore hollow",
+      "look": "the walking ground is the floor of a snowy dip; behind it swollen spore pods on stalks, blue spore clouds drifting low",
+      "curioTypes": [
+        "Foul air",
+        "Lurker",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Thorn-walled path",
+      "look": "the walking ground is a narrow snowy path; behind it a tall wall of frosted thorns, crystal flowers growing through it",
+      "curioTypes": [
+        "Trap",
+        "Barrier",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Vine gully",
+      "look": "the walking ground is the stony floor of a gully; behind it thick pale vines climbing the rock walls and hanging down in curtains, frosted",
+      "curioTypes": [
+        "Save",
+        "Barrier",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Frozen orchard",
+      "look": "the walking ground is snowy grass among trees; behind it stunted fruit trees with frosted fruit, crystal flowers under them",
+      "curioTypes": [
+        "Forage",
+        "Save",
+        "Stash",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Seed-pod scree",
+      "look": "the walking ground is grey scree; behind it a slope of loose rock with crystal seed pods lying among the stones",
+      "curioTypes": [
+        "Stash",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hot-spring terraces",
+      "look": "the walking ground is warm wet rock; behind it steaming pools in stepped terraces, ferns and flowers growing lush round them",
+      "curioTypes": [
+        "Spring",
+        "Forage",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Snowed garden wall",
+      "look": "the walking ground is a gravel path; behind it a crumbling garden wall with vines over it, a stone gate and crystal flowers in beds",
+      "curioTypes": [
+        "Cabinet",
+        "Capture",
+        "Spring"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Greenhouse ruin",
+      "look": "the walking ground is the cracked tile floor of a ruin; behind it a glass house with broken panes, giant blooms pushing out through them, frost on the glass",
+      "curioTypes": [
+        "Blessing",
+        "Harvest",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Overgrown garden",
+      "look": "the walking ground is a mossy flagstone path; behind it a walled garden overgrown with vines and giant blooms, thorn hedges and frosted statues",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Heart-tree",
+      "look": "the walking ground is moss over roots; behind it a huge gnarled tree with a glowing heart in its trunk, roots spreading over the snow, crystal flowers round it",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

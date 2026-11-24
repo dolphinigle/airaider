@@ -1,0 +1,375 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Vampires",
+  "location": "The red-moon ballroom",
+  "curios": [
+    {
+      "name": "Punch bowl of coins",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high gilded stand holding a wide silver punch bowl heaped with gold coins instead of punch, a silver ladle laid across its rim",
+      "opened": "the same gilded stand and silver punch bowl, empty but for the ladle",
+      "skills": [
+        "Roguery",
+        "Artistry",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Gift under a dropped mask",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "look": "a low red velvet footstool on gilt legs, a small sealed black lacquered box on its cushion, a feathered half-mask dropped on top of the box",
+      "opened": "the same velvet footstool with only the feathered half-mask left on its cushion",
+      "skills": [
+        "Artistry",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Dancer worn to the bone",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "medium",
+      "look": "a curvy woman in a low-cut torn red ball gown collapsed sitting on a gilt chaise, her head turned away, a feathered mask pushed up into her hair, her bare feet bloodied and her dance slippers worn through on the floor",
+      "opened": "the same gilt chaise empty, the worn-through slippers left on the floor in front of it",
+      "skills": [
+        "Doctor",
+        "Spirit",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Footman drunk on the dregs",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a muscular man in a footman's red coat hanging open over his bare chest, asleep slumped on a velvet bench, head tipped back, eyes closed, mouth open in a snore, a tray of empty goblets on the floor",
+      "opened": "the same muscular man awake, sitting on the velvet bench with his wrists roped together in front and his ankles tied, the tray of goblets on the floor",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Candle tree of red prisms",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a man-high gilded candle tree with lit blood-red candles, dripping with long blood-red glass prisms that catch the light",
+      "opened": "the same gilded candle tree stripped of its red prisms, its candles burned low",
+      "skills": [
+        "Crafting",
+        "Magic",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Banquet trolley",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a two-tier gilded serving trolley heaped with silver platters of sugared fruit, wheels of cheese, iced cakes and bottles of dark wine",
+      "opened": "the same gilded trolley cleared off, a few crumbs and one empty bottle on its tiers",
+      "skills": [
+        "Cooking",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Wardrobe trunk of masks",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "large",
+      "look": "a tall travelling wardrobe trunk standing on end and open, rows of feathered masks and folded silk gowns inside, a small locked jewel drawer at its base",
+      "opened": "the same open wardrobe trunk with its jewel drawer pulled out and empty, a gown fallen across it",
+      "skills": [
+        "Tailoring",
+        "Roguery",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Fainting couch",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a deep red velvet fainting couch heaped with cushions, a small side table beside it with a carafe of water and a cut-glass bottle of smelling salts",
+      "opened": "the same velvet couch with its cushions crushed flat, the carafe empty on its side table",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Cracked mirror screen",
+      "holds": [
+        "injure"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "large",
+      "look": "a tall folding screen of three gilt-framed mirror panels, cracked into long jagged shards that lean outward, ready to drop",
+      "opened": "the same gilt folding screen folded flat, its broken shards swept into a heap at its foot",
+      "skills": [
+        "Crafting",
+        "Magic",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Hunter's cane stand",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a mahogany hall-stand full of silver-headed walking canes, two drawn half out to show hidden blades, a crystal decanter of holy water and white gloves on its shelf",
+      "opened": "the same hall-stand with most canes taken, the decanter empty, the gloves gone",
+      "skills": [
+        "Smithing",
+        "Melee",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Fountain of blood wine",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "large",
+      "look": "a three-tiered gilded fountain brimming with dark red wine, silver cups hung on hooks round its lowest bowl",
+      "opened": "the same gilded fountain drained dry, dark red stains in its bowls, the cups knocked off their hooks",
+      "skills": [
+        "Spirit",
+        "Alchemy",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Doors to the masque",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a pair of tall gilded double doors in their own carved freestanding frame, shut, their handles bound with black ribbon and a heavy red wax seal, a carved bat spread on the lintel",
+      "opened": "the same gilded doors standing open in their frame, the black ribbon cut and the wax seal broken on the floor",
+      "skills": [
+        "Magic",
+        "Smithing",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Guest who never dances",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "person",
+      "size": "medium",
+      "look": "a tall thin figure in a long black cloak and a smooth white porcelain mask sitting very still in a high-backed chair, one pale long-clawed hand resting on the armrest",
+      "opened": "the same high-backed chair empty, the white porcelain mask cracked in two on its seat",
+      "skills": [
+        "Spirit",
+        "Melee",
+        "Ranged"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Grand staircase",
+      "look": "the walking ground is the broad marble landing at the foot of the stair; behind it a sweeping double staircase with red carpet rising to a gallery, a great red moon in the tall window above it",
+      "curioTypes": [
+        "Lucky find",
+        "Rest spot",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Ballroom floor",
+      "look": "the walking ground is a polished black and white marble floor; behind it masked dancers in a far crowd under crystal chandeliers, tall windows showing the red moon",
+      "curioTypes": [
+        "Save",
+        "Harvest",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Supper room",
+      "look": "the walking ground is a parquet floor; behind it long tables laid with silver and wilting roses, red candles burning low in tall holders",
+      "curioTypes": [
+        "Storage",
+        "Stash",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Masked gallery",
+      "look": "the walking ground is a long red runner carpet; behind it a row of marble busts all wearing feathered masks, black banners hung between tall windows",
+      "curioTypes": [
+        "Cabinet",
+        "Lurker",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Moonlit terrace",
+      "look": "the walking ground is a stone balustraded terrace, its flagstones filling the bottom quarter from edge to edge; behind the balustrade a dark garden falls away under the huge red moon, bats against it",
+      "curioTypes": [
+        "Rest spot",
+        "Arms cache",
+        "Save"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Card room",
+      "look": "the walking ground is a deep green carpet; behind it card tables under lamps, a fireplace with a black marble mantel, cards left mid-game",
+      "curioTypes": [
+        "Stash",
+        "Capture",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Orchestra balcony",
+      "look": "the walking ground is the broad wooden floor of the musicians' balcony, filling the bottom quarter from edge to edge; behind its gilt rail the ballroom glitters far below, music stands and an abandoned harp at the sides",
+      "curioTypes": [
+        "Harvest",
+        "Trap",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Cloak room",
+      "look": "the walking ground is a worn rug between racks; behind it rows of black cloaks and fur wraps on hooks, hat boxes stacked to the ceiling",
+      "curioTypes": [
+        "Cabinet",
+        "Lucky find",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Servants' passage",
+      "look": "the walking ground is bare stone flags; behind it a narrow plain corridor with a bell board high on the wall, a dumbwaiter hatch and stacked linen",
+      "curioTypes": [
+        "Capture",
+        "Storage",
+        "Barrier"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Coffin crypt",
+      "look": "the walking ground is a dusty stone floor; behind it rows of black coffins on trestles under a low vault, red candles stuck in wax on the coffin lids",
+      "curioTypes": [
+        "Curse",
+        "Lurker",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Castle gate",
+      "look": "the walking ground is the cobbled forecourt before the castle; behind it a black gatehouse arch with its portcullis raised, black banners on the towers, the red moon overhead, open cobbles at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Throne room",
+      "look": "the walking ground is a red carpet on black marble; behind it a stepped dais at the right side with a tall black throne, black banners and red candles on tall stands, open floor at the back centre before the dais",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ],
+  "newTypes": {}
+}

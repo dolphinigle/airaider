@@ -1,375 +1,387 @@
 {
- "locationType": "Wastes",
- "enemy": "Dragons",
- "location": "The glass desert",
- "curios": [
-  {
-   "name": "Gold drip cone",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "small",
-   "look": "a knee-high rough cone of gold that dripped from somewhere and cooled, glinting on a scorched rock",
-   "opened": "the same scorched rock with only a chipped stump of the gold cone left",
-   "skills": [
-    "Mining",
-    "Smithing",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Coffer in a melted wagon",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "large",
-   "look": "a wagon frame melted and sagging, its iron fittings dripped like wax, a sealed coffer still in its bed",
-   "opened": "the same melted wagon frame with its bed empty",
-   "skills": [
-    "Smithing",
-    "Survival",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Slave at the bellows",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "medium",
-   "look": "a fit, curvy woman in a scorched leather halter working a big leather bellows, her ankle chained to a stone, her face hidden by her hair",
-   "opened": "the same leather bellows with the chain broken off the stone, nobody there",
-   "skills": [
-    "Smithing",
-    "Roguery",
-    "Negotiation"
-   ]
-  },
-  {
-   "name": "Glassblower at the melt",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad, sweaty, bare-chested man in a leather apron blowing a glass bubble on a long pipe at a glowing heap of molten glass",
-   "opened": "the same broad man sitting by the glass heap tied hand and foot with rope, a cloth gag in his mouth, the glass pipe on the ground",
-   "skills": [
-    "Intimidation",
-    "Roguery",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Fire-opal geode",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "medium",
-   "look": "a cracked scorched geode boulder with fiery orange opal glowing inside",
-   "opened": "the same geode boulder with its opal chipped out, raw and grey inside",
-   "skills": [
-    "Mining",
-    "Artistry",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Leftover spit-roast",
-   "holds": [
-    "goods"
-   ],
-   "type": "Forage",
-   "form": "object",
-   "size": "large",
-   "look": "a huge ox carcass roasted on a scorched iron spit frame, half eaten, charred",
-   "opened": "the same spit frame with only bare bones left on it",
-   "skills": [
-    "Cooking",
-    "Survival",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Glassed adventurer's pack",
-   "holds": [
-    "item"
-   ],
-   "type": "Hidden treasure",
-   "form": "object",
-   "size": "medium",
-   "look": "a backpack sealed in a lump of clear glass, a jewelled scroll case showing through",
-   "opened": "the same lump of glass broken open, the pack slit and empty",
-   "skills": [
-    "Mining",
-    "Alchemy",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Wing-skin awning",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "large",
-   "look": "a huge shed dragon wing-skin stretched on poles as an awning, a full water skin hanging under it",
-   "opened": "the same wing-skin awning with the water skin flat and empty",
-   "skills": [
-    "Survival",
-    "Tailoring",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Glowing glass blister",
-   "holds": [
-    "injure"
-   ],
-   "type": "Exposure",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high bubble of dark glass glowing orange inside, heat shimmer rising off it",
-   "opened": "the same glass blister cracked and gone dark, cool",
-   "skills": [
-    "Survival",
-    "Magic",
-    "Alchemy"
-   ]
-  },
-  {
-   "name": "Wet fire-cloak rack",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "Arms cache",
-   "form": "object",
-   "size": "medium",
-   "look": "a wooden rack of thick wet felt cloaks and a barrel of soaking water",
-   "opened": "the same wooden rack with its cloaks gone, the barrel dry",
-   "skills": [
-    "Tailoring",
-    "Crafting",
-    "Leadership"
-   ]
-  },
-  {
-   "name": "Scorched gold crown",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Curse",
-   "form": "object",
-   "size": "small",
-   "look": "a gold crown on a rough rock stand, scorched black in places and glowing faintly red",
-   "opened": "the same gold crown, dull and cold, wrapped in a cloth",
-   "skills": [
-    "Spirit",
-    "Magic",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Fallen dragon skull",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a giant horned dragon skull lying on its jaw, wider than a cart",
-   "opened": "the same giant dragon skull levered onto its side, a gap beside it",
-   "skills": [
-    "Athletics",
-    "Mining",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Fire lizard in a glass log",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a dog-sized red fire lizard curled in a hollow log of glass, smoke from its nostrils",
-   "opened": "the same hollow glass log, empty inside",
-   "skills": [
-    "Animal Handling",
-    "Ranged",
-    "Melee"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Glass flats",
-   "look": "the walking ground is crunching glassy sand; behind it flats of sand glazed to green glass, shimmering in the heat",
-   "curioTypes": [
-    "Lucky find",
-    "Barrier",
-    "Exposure"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Molten dune ridge",
-   "look": "the walking ground is the cooled crust of a dune's ridge, filling the whole bottom quarter from edge to edge; behind it molten dunes glowing orange in their hollows",
-   "curioTypes": [
-    "Exposure",
-    "Lurker",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Claw-marked cliff",
-   "look": "the walking ground is scorched gravel; behind it a red cliff scored with huge claw marks",
-   "curioTypes": [
-    "Barrier",
-    "Harvest",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Kobold huts",
-   "look": "the walking ground is trodden earth; behind it a cluster of small domed kobold huts of glass and stone",
-   "curioTypes": [
-    "Capture",
-    "Rescue",
-    "Forage",
-    "Rest spot"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Scorched caravan",
-   "look": "the walking ground is a melted road; behind it a caravan burned and melted, camel bones in the glass",
-   "curioTypes": [
-    "Lucky find",
-    "Hidden treasure",
-    "Forage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Glass spires",
-   "look": "the walking ground is a path of glazed sand; behind it spires of tangled glass standing up from the dunes",
-   "curioTypes": [
-    "Lurker",
-    "Arms cache",
-    "Curse"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Smoking vents",
-   "look": "the walking ground is cracked black rock; behind it vents breathing smoke and heat, scorched rock round them",
-   "curioTypes": [
-    "Exposure",
-    "Rest spot",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Knights' last stand",
-   "look": "the walking ground is scorched earth; behind it melted armour and spears on a low rise, a broken banner",
-   "curioTypes": [
-    "Hidden treasure",
-    "Curse",
-    "Arms cache"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Gold-glint gully",
-   "look": "the walking ground is a gravel gully floor; behind it glints of gold in the scorched walls, drips of melted gold",
-   "curioTypes": [
-    "Stash",
-    "Rescue",
-    "Curse",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Kobold mine",
-   "look": "the walking ground is a plank floor at the mine's mouth; behind it a small mine shaft with a kobold winch and ore carts",
-   "curioTypes": [
-    "Rescue",
-    "Capture",
-    "Rest spot",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "The roost",
-   "look": "the walking ground is scorched rock at the foot of the heap; behind it a vast heap of gold coins, cups and crowns on a rock platform, the dragon's roost, an open space at the back centre",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Scorched plateau",
-   "look": "the walking ground is the flat top of a plateau, filling the whole bottom quarter from edge to edge; behind it the glass desert below, huge claw marks in the rock, an open space at the back centre",
-   "curioTypes": [
-    "Hidden treasure",
-    "Forage",
-    "Capture",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Wastes",
+  "enemy": "Dragons",
+  "location": "The glass desert",
+  "curios": [
+    {
+      "name": "Gold drip cone",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a knee-high rough cone of gold that dripped from somewhere and cooled, glinting on a scorched rock",
+      "opened": "the same scorched rock with only a chipped stump of the gold cone left",
+      "skills": [
+        "Mining",
+        "Smithing",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Coffer in a melted wagon",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a wagon frame melted and sagging, its iron fittings dripped like wax, a sealed coffer still in its bed",
+      "opened": "the same melted wagon frame with its bed empty",
+      "skills": [
+        "Smithing",
+        "Survival",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Worker at the bellows",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in a scorched leather work apron working a big leather bellows by a stone, her face hidden by her hair",
+      "opened": "the same leather bellows by the stone, nobody there",
+      "skills": [
+        "Smithing",
+        "Roguery",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Glassblower at the melt",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad, bare-chested man in a leather apron holding a long glassblowing pipe over a glowing heap of molten glass",
+      "opened": "the same broad man sitting by the glass heap with his wrists roped together in front of him, the glass pipe on the ground",
+      "skills": [
+        "Intimidation",
+        "Roguery",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Fire-opal geode",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a cracked scorched geode boulder with fiery orange opal glowing inside",
+      "opened": "the same geode boulder with its opal chipped out, raw and grey inside",
+      "skills": [
+        "Mining",
+        "Artistry",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Leftover spit-roast",
+      "holds": [
+        "goods"
+      ],
+      "type": "Forage",
+      "form": "object",
+      "size": "large",
+      "look": "a huge ox carcass roasted on a scorched iron spit frame, half eaten, charred",
+      "opened": "the same spit frame with only bare bones left on it",
+      "skills": [
+        "Cooking",
+        "Survival",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Glassed adventurer's pack",
+      "holds": [
+        "item"
+      ],
+      "type": "Hidden treasure",
+      "form": "object",
+      "size": "medium",
+      "look": "a backpack sealed in a lump of clear glass, a jewelled scroll case showing through",
+      "opened": "the same lump of glass broken open, the pack slit and empty",
+      "skills": [
+        "Mining",
+        "Alchemy",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Wing-skin awning",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "large",
+      "look": "a huge shed dragon wing-skin stretched on poles as an awning, a full water skin hanging under it",
+      "opened": "the same wing-skin awning with the water skin flat and empty",
+      "skills": [
+        "Survival",
+        "Tailoring",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Glowing glass blister",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high bubble of dark glass glowing orange inside, heat shimmer rising off it",
+      "opened": "the same glass blister cracked and gone dark, cool",
+      "skills": [
+        "Survival",
+        "Magic",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Wet fire-cloak rack",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden rack of thick wet felt cloaks and a barrel of soaking water",
+      "opened": "the same wooden rack with its cloaks gone, the barrel dry",
+      "skills": [
+        "Tailoring",
+        "Crafting",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Scorched gold crown",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Curse",
+      "form": "object",
+      "size": "small",
+      "look": "a gold crown on a rough rock stand, scorched black in places and glowing faintly red",
+      "opened": "the same gold crown, dull and cold, wrapped in a cloth",
+      "skills": [
+        "Spirit",
+        "Magic",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Fallen dragon skull",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a giant horned dragon skull lying on its jaw, wider than a cart",
+      "opened": "the same giant dragon skull levered onto its side, a gap beside it",
+      "skills": [
+        "Athletics",
+        "Mining",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Fire lizard in a glass log",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a dog-sized red fire lizard curled in a hollow log of glass, smoke from its nostrils",
+      "opened": "the same hollow glass log, empty inside",
+      "skills": [
+        "Animal Handling",
+        "Ranged",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Glass flats",
+      "look": "the walking ground is crunching glassy sand; behind it flats of sand glazed to green glass, shimmering in the heat",
+      "curioTypes": [
+        "Lucky find",
+        "Barrier",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Molten dune ridge",
+      "look": "the walking ground is the cooled crust of a dune's ridge, filling the whole bottom quarter from edge to edge; behind it molten dunes glowing orange in their hollows",
+      "curioTypes": [
+        "Exposure",
+        "Lurker",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Claw-marked cliff",
+      "look": "the walking ground is scorched gravel; behind it a red cliff scored with huge claw marks",
+      "curioTypes": [
+        "Barrier",
+        "Harvest",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Kobold huts",
+      "look": "the walking ground is trodden earth; behind it a cluster of small domed kobold huts of glass and stone",
+      "curioTypes": [
+        "Capture",
+        "Rescue",
+        "Forage",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Scorched caravan",
+      "look": "the walking ground is a melted road; behind it a caravan burned and melted, camel bones in the glass",
+      "curioTypes": [
+        "Lucky find",
+        "Hidden treasure",
+        "Forage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Glass spires",
+      "look": "the walking ground is a path of glazed sand; behind it spires of tangled glass standing up from the dunes",
+      "curioTypes": [
+        "Lurker",
+        "Arms cache",
+        "Curse"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Smoking vents",
+      "look": "the walking ground is cracked black rock; behind it vents breathing smoke and heat, scorched rock round them",
+      "curioTypes": [
+        "Exposure",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Knights' last stand",
+      "look": "the walking ground is scorched earth; behind it melted armour and spears on a low rise, a broken banner",
+      "curioTypes": [
+        "Hidden treasure",
+        "Curse",
+        "Arms cache"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Gold-glint gully",
+      "look": "the walking ground is a gravel gully floor; behind it glints of gold in the scorched walls, drips of melted gold",
+      "curioTypes": [
+        "Stash",
+        "Rescue",
+        "Curse",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Kobold mine",
+      "look": "the walking ground is a plank floor at the mine's mouth; behind it a small mine shaft with a kobold winch and ore carts",
+      "curioTypes": [
+        "Rescue",
+        "Capture",
+        "Rest spot",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "The roost",
+      "look": "the walking ground is scorched rock at the foot of the heap; behind it a vast heap of gold coins, cups and crowns on a rock platform, the dragon's roost, an open space at the back centre",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Scorched plateau",
+      "look": "the walking ground is the flat top of a plateau, filling the whole bottom quarter from edge to edge; behind it the glass desert below, huge claw marks in the rock, an open space at the back centre",
+      "curioTypes": [
+        "Hidden treasure",
+        "Forage",
+        "Capture",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

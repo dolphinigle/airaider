@@ -1,379 +1,391 @@
 {
- "locationType": "Mountains / Frozen North",
- "enemy": "Greenskins",
- "location": "The pass stockade",
- "curios": [
-  {
-   "name": "Giant's boot of coins",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a huge iron-shod hide boot standing upright, its mouth stuffed with gold and copper coins and laced shut with thick rawhide, a small skull tied to the laces",
-   "opened": "the same huge hide boot with its rawhide laces cut and hanging, slumped over and empty inside",
-   "skills": [
-    "Roguery",
-    "Tailoring",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Strongbox in an ice block",
-   "holds": [
-    "gold",
-    "item"
-   ],
-   "type": "Hidden treasure",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high lump of cloudy blue ice with an iron-banded strongbox frozen inside it, a horned iron helm sitting on top of the ice",
-   "opened": "the same lump of blue ice hacked open down one side, the strongbox inside standing open and empty",
-   "skills": [
-    "Mining",
-    "Smithing"
-   ]
-  },
-  {
-   "name": "Goat with a coffer on its back",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a shaggy white mountain goat with curled horns lying down in the snow chewing, a small sealed wooden coffer strapped on its back with red rags",
-   "opened": "the same shaggy goat lying chewing in the snow, the straps hanging loose off its back, the coffer gone",
-   "skills": [
-    "Animal Handling",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Prisoner in the log crib",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Rescue",
-   "form": "person",
-   "size": "large",
-   "look": "a waist-high square crib of spiked logs lashed with rawhide, a curvy woman in torn furs with a bare midriff sitting inside with her knees drawn up and wrists bound, face hidden by long hair",
-   "opened": "the same crib of spiked logs with its front lashings cut and two logs pulled aside, a cut length of rope on its floor, nobody there",
-   "skills": [
-    "Melee",
-    "Crafting",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Horn-keeper asleep on a drum",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a hulking bare-chested muscular man with a hairy chest in a fur kilt asleep sitting against a big hide war drum, head tipped back, eyes closed, mouth open in a snore, a great curled horn in his lap",
-   "opened": "the same hulking man now awake, sitting against the drum tied hand and foot with rope, a rag gag in his mouth, glaring, the curled horn lying in the snow beside him",
-   "skills": [
-    "Roguery",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Giant's thigh bone",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a huge yellowed thigh bone longer than a man, propped on two flat stones, notched and scratched with crude carved rings",
-   "opened": "the same two flat stones with only a sawn-off stump of the great bone left on them, bone dust in the snow",
-   "skills": [
-    "Crafting",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Smoked-meat rack",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "large",
-   "look": "a frame of lashed poles hung with smoked goat haunches and strings of frozen fish, fat hide sacks piled at its foot",
-   "opened": "the same pole frame with only two haunches left hanging, the hide sacks gone from its foot",
-   "skills": [
-    "Cooking",
-    "Athletics"
-   ]
-  },
-  {
-   "name": "Shaman's mixing stump",
-   "holds": [
-    "item"
-   ],
-   "type": "Cabinet",
-   "form": "object",
-   "size": "medium",
-   "look": "a broad tree stump used as a table, clay pots, a grinding stone, bundles of dried herbs and a small carved bone box with a lid on its top",
-   "opened": "the same stump table with the small bone box lying open and empty, the clay pots pushed aside",
-   "skills": [
-    "Alchemy",
-    "Magic",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Fire basket and furs",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "medium",
-   "look": "an iron fire basket on three legs full of glowing coals, a pile of thick fur rugs and a dented pot of meltwater beside it",
-   "opened": "the same iron fire basket burned down to grey ash, the fur rugs flattened and thrown aside, the pot empty",
-   "skills": [
-    "Survival",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Iced boulder heap",
-   "holds": [
-    "injure"
-   ],
-   "type": "Rockfall",
-   "form": "object",
-   "size": "large",
-   "look": "a heap of snow-caked boulders propped up by a single log wedge, a cracked skull set on the top boulder, icicles on their undersides",
-   "opened": "the same boulders settled low and still with the log wedge knocked out and lying beside them, the skull rolled off into the snow",
-   "skills": [
-    "Survival",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Great horn on a tripod",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "War cry",
-   "form": "object",
-   "size": "large",
-   "look": "a huge curled horn as long as a man mounted on a tripod of lashed antlers, torn red rags hanging from its mouth",
-   "opened": "the same great horn on its antler tripod, the red rags torn off and lying in the snow at its feet",
-   "skills": [
-    "Leadership",
-    "Intimidation",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Grog vat",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Sickness",
-   "form": "object",
-   "size": "medium",
-   "look": "a big wooden vat of frothy brown grog with a long ladle in it, frozen grey scum round the rim, gnawed bones heaped against its side",
-   "opened": "the same wooden vat tipped over on its side and empty, a brown stain in the snow by its mouth",
-   "skills": [
-    "Alchemy",
-    "Cooking",
-    "Doctor"
-   ]
-  },
-  {
-   "name": "Spiked log frame",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a heavy frame of crossed logs bristling with sharpened stakes, chained shut to a thick post with a skull on top",
-   "opened": "the same spiked frame dragged half open on its chain, a wide gap beside the post",
-   "skills": [
-    "Athletics",
-    "Melee",
-    "Crafting"
-   ]
-  },
-  {
-   "name": "Shape under a white hide",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "person",
-   "size": "medium",
-   "look": "a white hide lying in a low hump on the snow, a big hairy muscular forearm of a crouched man showing at its edge",
-   "opened": "the same white hide thrown back flat on the snow, the hollow under it empty, a few drops of blood",
-   "skills": [
-    "Survival",
-    "Ranged",
-    "Melee"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Below the stockade",
-   "look": "the walking ground is trampled snow on the pass road; behind it the high log wall across the pass, a horn tower at each end of it, torn red banners on its top, spiked logs leaning out along its foot",
-   "curioTypes": [
-    "Barrier",
-    "Rockfall",
-    "Lurker",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Wall-walk",
-   "look": "the walking ground is the broad plank walk along the top of the log wall, its deck filling the whole bottom quarter from edge to edge; behind it the pointed log tips of the wall, and beyond them the white pass falling away to far peaks, a horn tower at one side",
-   "curioTypes": [
-    "War cry",
-    "Capture"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Horn tower foot",
-   "look": "the walking ground is frozen mud at the foot of a tower; behind it a squat log tower with a ladder up its side and a great horn at its top, a skull totem by the ladder",
-   "curioTypes": [
-    "War cry",
-    "Capture",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Hide-tent row",
-   "look": "the walking ground is a trodden snow lane between tents; behind it a row of patched hide tents smoking from their roof holes, skull totems between them",
-   "curioTypes": [
-    "Rescue",
-    "Storage",
-    "Rest spot",
-    "Sickness"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Shaman's corner",
-   "look": "the walking ground is packed snow strewn with bones; behind it a low hut of bones and hides hung with charms, a smoking fire pit at its door, painted skulls on short posts",
-   "curioTypes": [
-    "Cabinet",
-    "Sickness",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Butchering ground",
-   "look": "the walking ground is blood-stained trodden snow; behind it carcasses hung on a pole frame, a heap of horns and hides, a chopping block at one side",
-   "curioTypes": [
-    "Storage",
-    "Harvest",
-    "Sickness"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Scree switchback",
-   "look": "the walking ground is a narrow switchback of grey scree; behind it a steep slope of loose rock and snow climbing to the stockade, boulders at the sides",
-   "curioTypes": [
-    "Rockfall",
-    "Lucky find",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Frozen tarn shore",
-   "look": "the walking ground is the snowy shore of a small frozen lake; behind it the flat grey ice of the tarn, broken spiked logs frozen into its edge, peaks round it",
-   "curioTypes": [
-    "Hidden treasure",
-    "Lucky find",
-    "Rest spot",
-    "Harvest"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Snowed-in col",
-   "look": "the walking ground is deep packed snow in a saddle between peaks; behind it drifts and a wind-carved snow wall, a torn banner on a leaning pole",
-   "curioTypes": [
-    "Barrier",
-    "Hidden treasure",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Lookout crag",
-   "look": "the walking ground is bare grey rock on top of a crag; behind it a stone fire ring with a cold beacon pile, the pass far below, a skull on a stake at the edge",
-   "curioTypes": [
-    "Stash",
-    "Rescue",
-    "Cabinet",
-    "War cry"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "War camp",
-   "look": "the walking ground is trampled snow inside the palisade; behind it the war camp of hide tents round a big fire pit, skull totems and torn red banners, the spiked palisade rising behind them",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Pit-fight ring",
-   "look": "the walking ground is the packed, scuffed snow of a fighting ring; behind it a ring fence of spiked logs hung with skulls, a raised log seat at one side",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ],
- "newTypes": {}
+  "locationType": "Mountains / Frozen North",
+  "enemy": "Greenskins",
+  "location": "The pass stockade",
+  "curios": [
+    {
+      "name": "Giant's boot of coins",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a huge iron-shod hide boot standing upright, its mouth stuffed with gold and copper coins and laced shut with thick rawhide, a small skull tied to the laces",
+      "opened": "the same huge hide boot with its rawhide laces cut and hanging, slumped over and empty inside",
+      "skills": [
+        "Roguery",
+        "Tailoring",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Strongbox in an ice block",
+      "holds": [
+        "gold",
+        "item"
+      ],
+      "type": "Hidden treasure",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high lump of cloudy blue ice with an iron-banded strongbox frozen inside it, a horned iron helm sitting on top of the ice",
+      "opened": "the same lump of blue ice hacked open down one side, the strongbox inside standing open and empty",
+      "skills": [
+        "Mining",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Goat with a coffer on its back",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a shaggy white mountain goat with curled horns lying down in the snow chewing, a small sealed wooden coffer strapped on its back with red rags",
+      "opened": "the same shaggy goat lying chewing in the snow, the straps hanging loose off its back, the coffer gone",
+      "skills": [
+        "Animal Handling",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Prisoner in the log crib",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Rescue",
+      "form": "person",
+      "size": "large",
+      "look": "a waist-high square crib of spiked logs lashed with rawhide, a curvy woman in torn furs with a bare midriff sitting inside with her knees drawn up and wrists bound, face hidden by long hair",
+      "opened": "the same crib of spiked logs with its front lashings cut and two logs pulled aside, a cut length of rope on its floor, nobody there",
+      "skills": [
+        "Melee",
+        "Crafting",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Horn-keeper asleep on a drum",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a hulking bare-chested muscular man with a hairy chest in a fur kilt asleep sitting against a big hide war drum, head tipped back, eyes closed, mouth open in a snore, a great curled horn in his lap",
+      "opened": "the same hulking man now awake, sitting against the drum tied hand and foot with rope, a rag gag in his mouth, glaring, the curled horn lying in the snow beside him",
+      "skills": [
+        "Roguery",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Giant's thigh bone",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a huge yellowed thigh bone longer than a man, propped on two flat stones, notched and scratched with crude carved rings",
+      "opened": "the same two flat stones with only a sawn-off stump of the great bone left on them, bone dust in the snow",
+      "skills": [
+        "Crafting",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Smoked-meat rack",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a frame of lashed poles hung with smoked goat haunches and strings of frozen fish, fat hide sacks piled at its foot",
+      "opened": "the same pole frame with only two haunches left hanging, the hide sacks gone from its foot",
+      "skills": [
+        "Cooking",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Shaman's mixing stump",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a broad tree stump used as a table, clay pots, a grinding stone, bundles of dried herbs and a small carved bone box with a lid on its top",
+      "opened": "the same stump table with the small bone box lying open and empty, the clay pots pushed aside",
+      "skills": [
+        "Alchemy",
+        "Magic",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Fire basket and furs",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "an iron fire basket on three legs full of glowing coals, a pile of thick fur rugs and a dented pot of meltwater beside it",
+      "opened": "the same iron fire basket burned down to grey ash, the fur rugs flattened and thrown aside, the pot empty",
+      "skills": [
+        "Survival",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Iced boulder heap",
+      "holds": [
+        "injure"
+      ],
+      "type": "Rockfall",
+      "form": "object",
+      "size": "large",
+      "look": "a heap of snow-caked boulders propped up by a single log wedge, a cracked skull set on the top boulder, icicles on their undersides",
+      "opened": "the same boulders settled low and still with the log wedge knocked out and lying beside them, the skull rolled off into the snow",
+      "skills": [
+        "Survival",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Great horn on a tripod",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "large",
+      "look": "a huge curled horn as long as a man mounted on a tripod of lashed antlers, torn red rags hanging from its mouth",
+      "opened": "the same great horn on its antler tripod, the red rags torn off and lying in the snow at its feet",
+      "skills": [
+        "Leadership",
+        "Intimidation",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Grog vat",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "look": "a big wooden vat of frothy brown grog with a long ladle in it, frozen grey scum round the rim, gnawed bones heaped against its side",
+      "opened": "the same wooden vat tipped over on its side and empty, a brown stain in the snow by its mouth",
+      "skills": [
+        "Alchemy",
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Spiked log frame",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a heavy frame of crossed logs bristling with sharpened stakes, chained shut to a thick post with a skull on top",
+      "opened": "the same spiked frame dragged half open on its chain, a wide gap beside the post",
+      "skills": [
+        "Athletics",
+        "Melee",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Shape under a white hide",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "person",
+      "size": "medium",
+      "look": "a white hide lying in a low hump on the snow, a big hairy muscular forearm of a crouched man showing at its edge",
+      "opened": "the same white hide thrown back flat on the snow, the hollow under it empty, a few drops of blood",
+      "skills": [
+        "Survival",
+        "Ranged",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Below the stockade",
+      "look": "the walking ground is trampled snow on the pass road; behind it the high log wall across the pass, a horn tower at each end of it, torn red banners on its top, spiked logs leaning out along its foot",
+      "curioTypes": [
+        "Barrier",
+        "Rockfall",
+        "Lurker",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Wall-walk",
+      "look": "the walking ground is the broad plank walk along the top of the log wall, its deck filling the whole bottom quarter from edge to edge; behind it the pointed log tips of the wall, and beyond them the white pass falling away to far peaks, a horn tower at one side",
+      "curioTypes": [
+        "War cry",
+        "Capture"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Horn tower foot",
+      "look": "the walking ground is frozen mud at the foot of a tower; behind it a squat log tower with a ladder up its side and a great horn at its top, a skull totem by the ladder",
+      "curioTypes": [
+        "War cry",
+        "Capture",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Hide-tent row",
+      "look": "the walking ground is a trodden snow lane between tents; behind it a row of patched hide tents smoking from their roof holes, skull totems between them",
+      "curioTypes": [
+        "Rescue",
+        "Storage",
+        "Rest spot",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Shaman's corner",
+      "look": "the walking ground is packed snow strewn with bones; behind it a low hut of bones and hides hung with charms, a smoking fire pit at its door, painted skulls on short posts",
+      "curioTypes": [
+        "Cabinet",
+        "Sickness",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Butchering ground",
+      "look": "the walking ground is blood-stained trodden snow; behind it carcasses hung on a pole frame, a heap of horns and hides, a chopping block at one side",
+      "curioTypes": [
+        "Storage",
+        "Harvest",
+        "Sickness"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Scree switchback",
+      "look": "the walking ground is a narrow switchback of grey scree; behind it a steep slope of loose rock and snow climbing to the stockade, boulders at the sides",
+      "curioTypes": [
+        "Rockfall",
+        "Lucky find",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Frozen tarn shore",
+      "look": "the walking ground is the snowy shore of a small frozen lake; behind it the flat grey ice of the tarn, broken spiked logs frozen into its edge, peaks round it",
+      "curioTypes": [
+        "Hidden treasure",
+        "Lucky find",
+        "Rest spot",
+        "Harvest"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Snowed-in col",
+      "look": "the walking ground is deep packed snow in a saddle between peaks; behind it drifts and a wind-carved snow wall, a torn banner on a leaning pole",
+      "curioTypes": [
+        "Barrier",
+        "Hidden treasure",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Lookout crag",
+      "look": "the walking ground is bare grey rock on top of a crag; behind it a stone fire ring with a cold beacon pile, the pass far below, a skull on a stake at the edge",
+      "curioTypes": [
+        "Stash",
+        "Rescue",
+        "Cabinet",
+        "War cry"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "War camp",
+      "look": "the walking ground is trampled snow inside the palisade; behind it the war camp of hide tents round a big fire pit, skull totems and torn red banners, the spiked palisade rising behind them",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Pit-fight ring",
+      "look": "the walking ground is the packed, scuffed snow of a fighting ring; behind it a ring fence of spiked logs hung with skulls, a raised log seat at one side",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ],
+  "newTypes": {}
 }

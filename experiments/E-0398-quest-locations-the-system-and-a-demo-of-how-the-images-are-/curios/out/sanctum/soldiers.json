@@ -1,0 +1,369 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Soldiers",
+  "location": "The garrisoned abbey",
+  "curios": [
+    {
+      "name": "Paymaster's cashbox desk",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a sloped clerk's desk with a heavy iron cashbox bolted to its top, gold coins stacked in columns beside an open ledger",
+      "opened": "the same clerk's desk with the cashbox lid open and empty, the coin columns gone",
+      "skills": [
+        "Roguery",
+        "Lore",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Box in a pack saddle",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a wooden mule pack saddle on a trestle with two bulging leather panniers, a small sealed box showing in the open flap of one",
+      "opened": "the same pack saddle on its trestle, its panniers hanging open and flat",
+      "skills": [
+        "Animal Handling",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Deserting sergeant",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a fit woman in an open army jacket over a short shirt that bares her midriff, sitting on a stuffed kit bag with her helmet upside down in her lap, her face turned away",
+      "opened": "the same stuffed kit bag with the helmet left on top of it, nobody there",
+      "skills": [
+        "Negotiation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Cook at the field kettle",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad hairy-chested man in an apron and no shirt standing at a huge iron kettle on a field stove, stirring it with a long wooden paddle, his face in the steam",
+      "opened": "the same man sitting by the field stove with his wrists roped together in front of him, the paddle leaning in the kettle",
+      "skills": [
+        "Intimidation",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Carved roof beam on trestles",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a great dark oak roof beam carved with leaves and saints' heads lying across two trestles, a cross-saw stuck halfway through it",
+      "opened": "the same two trestles with a short sawn-off end of the carved beam left on them",
+      "skills": [
+        "Crafting",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Fodder and harness pile",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a pile of hay bales with mule harness, saddlebags and coils of rope heaped on top",
+      "opened": "the same spot with one broken hay bale left and loose straw",
+      "skills": [
+        "Animal Handling",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Footlocker of abbey plate",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "an army footlocker with its lid up, a gold chalice and an illuminated prayer book inside wrapped in a red cloak",
+      "opened": "the same army footlocker with its lid up, holding only the red cloak",
+      "skills": [
+        "Lore",
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Monk with a medicine chest",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "person",
+      "size": "medium",
+      "look": "a big broad-shouldered man with a hairy chest in a brown monk's habit rolled down to his waist, kneeling to open a wooden medicine chest, his tonsured head bowed",
+      "opened": "the same man kneeling by the medicine chest, its trays emptied of bandages and pots",
+      "skills": [
+        "Doctor",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Bonfire of pews",
+      "holds": [
+        "injure"
+      ],
+      "type": "Exposure",
+      "form": "object",
+      "size": "large",
+      "look": "an iron fire basket heaped with broken pews and choir-stall carvings, roaring with flames, thick smoke and sparks rolling up",
+      "opened": "the same iron fire basket burned down to a heap of grey ash and charred carvings",
+      "skills": [
+        "Survival",
+        "Athletics",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Company drum and colours",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "medium",
+      "look": "a big painted wooden war drum on a stand, a furled company banner on a pole leaning against it, two drumsticks on its head",
+      "opened": "the same war drum on its stand with the company banner unfurled and propped over it",
+      "skills": [
+        "Leadership",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Tun of soured abbey wine",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "large",
+      "look": "a big wooden tun of the monks' wine gone sour, a grey film of mould on it, tin army cups hung on hooks round its side",
+      "opened": "the same wooden tun with its bung pulled and drained, the cups taken down",
+      "skills": [
+        "Cooking",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Chained wagon barricade",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "two heavy army wagons pulled nose to tail across the way and chained together wheel to wheel, sacks heaped under them",
+      "opened": "the same two wagons with the chain cut and one wagon rolled back, a clear gap between them",
+      "skills": [
+        "Animal Handling",
+        "Athletics",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Shape behind the sandbags",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "person",
+      "size": "medium",
+      "look": "a low wall of stacked sandbags, the dark hooded shape of a crouching figure behind it with only a glint of eyes showing",
+      "opened": "the same low wall of sandbags, a few knocked down, nobody behind it",
+      "skills": [
+        "Ranged",
+        "Survival",
+        "Intimidation"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Abbey gate",
+      "look": "the walking ground is the muddy track at the abbey gate; behind it the old gatehouse with a new log palisade built out from it on both sides, company banners on the gate towers",
+      "curioTypes": [
+        "Barrier",
+        "Hire",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Tent rows",
+      "look": "the walking ground is the trampled grass of the abbey close; behind it neat rows of canvas tents, weapon racks between them, the abbey church rising beyond",
+      "curioTypes": [
+        "Stash",
+        "Capture",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Church barracks",
+      "look": "the walking ground is the flagstone nave; behind it the pews pulled out and bunks set in rows between the pillars, kit hung on the old saint statues",
+      "curioTypes": [
+        "Hire",
+        "Lurker",
+        "Healer"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Cloister stables",
+      "look": "the walking ground is the straw-strewn cloister walk; behind it mules and horses tethered in the arches, hay heaped in the garth, a farrier's anvil at one side",
+      "curioTypes": [
+        "Storage",
+        "Exposure",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Field kitchen",
+      "look": "the walking ground is the trodden yard by the old refectory; behind it field stoves and iron kettles steaming under a canvas awning, barrels and sacks against the wall",
+      "curioTypes": [
+        "Capture",
+        "Sickness",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Chapter house command",
+      "look": "the walking ground is the stone floor of the chapter house; behind it a long table of maps, company banners hung over the old carvings, a sentry at each door",
+      "curioTypes": [
+        "Cabinet",
+        "War cry",
+        "Healer"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Infirmary",
+      "look": "the walking ground is the bare floorboards of the abbey infirmary; behind it rows of cots with wounded soldiers, a monk's herb shelf and a wash basin",
+      "curioTypes": [
+        "Healer",
+        "Sickness",
+        "Cabinet"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Carpenters' yard",
+      "look": "the walking ground is a yard of sawdust; behind it timber stacks, sawpits and trestles, the stripped roof of the abbey barn beyond",
+      "curioTypes": [
+        "Harvest",
+        "Barrier",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Drill ground",
+      "look": "the walking ground is the trampled earth of the old abbey orchard; behind it straw targets on posts, stumps of cut fruit trees, a sergeant's stand at one side",
+      "curioTypes": [
+        "War cry",
+        "Lurker",
+        "Exposure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Wagon park",
+      "look": "the walking ground is a rutted track; behind it covered wagons parked in a row against the abbey wall, oxen tethered at one side",
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Fort keep",
+      "look": "the walking ground is the packed earth inside the palisade; behind it at the left side a square timber fort tower with a ladder, at the right side the abbey bell tower with a lookout platform, banners on both",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    },
+    {
+      "name": "Command tent",
+      "look": "the walking ground is the trodden grass before the command tent; behind it at the left side a great striped pavilion with its flaps tied open, at the right side weapon racks and a banner pole, the abbey wall behind",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": false
+    }
+  ]
+}

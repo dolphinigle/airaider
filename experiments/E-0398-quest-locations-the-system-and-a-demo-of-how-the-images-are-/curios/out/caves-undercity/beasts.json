@@ -1,372 +1,384 @@
 {
- "locationType": "Caves / Undercity",
- "enemy": "Beasts",
- "location": "The great den",
- "curios": [
-  {
-   "name": "Trapper's cairn",
-   "holds": [
-    "gold"
-   ],
-   "type": "Stash",
-   "form": "object",
-   "size": "medium",
-   "look": "a waist-high cairn of stacked grey stones, a fat leather coin pouch tucked into a gap near its top, a wolf skull set on the capstone",
-   "opened": "the same cairn of stones with its top stones lifted off and set beside it, the gap empty",
-   "skills": [
-    "Survival",
-    "Mining"
-   ]
-  },
-  {
-   "name": "Coffer in the bone heap",
-   "holds": [
-    "lootbox"
-   ],
-   "type": "Lucky find",
-   "form": "object",
-   "size": "medium",
-   "look": "a heap of gnawed bones and cracked skulls, the corner of a small sealed iron-bound coffer poking out of it",
-   "opened": "the same heap of gnawed bones with a hollow dug in its side where the coffer was",
-   "skills": [
-    "Animal Handling",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Cornered on a boulder",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Save",
-   "form": "person",
-   "size": "large",
-   "look": "a fit woman in a torn fur vest with a bare midriff crouched on top of a big boulder, hugging her knees, hair over her face, deep claw marks scored down the rock below her",
-   "opened": "the same claw-scored boulder with nobody on top, a torn strip of fur caught on its edge",
-   "skills": [
-    "Animal Handling",
-    "Ranged",
-    "Intimidation"
-   ]
-  },
-  {
-   "name": "Wild man of the den",
-   "holds": [
-    "recruit"
-   ],
-   "type": "Hire",
-   "form": "person",
-   "size": "medium",
-   "look": "a huge hairy-chested bearded man in a fur loincloth sitting cross-legged on the ground, feeding scraps of meat to a wolf pup curled in his lap",
-   "opened": "the same patch of ground with a few scraps of meat and a gnawed bone left, nobody there",
-   "skills": [
-    "Animal Handling",
-    "Negotiation",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Beastmaster at the trough",
-   "holds": [
-    "captive"
-   ],
-   "type": "Capture",
-   "form": "person",
-   "size": "medium",
-   "look": "a broad bearded man in an open fur vest standing at a long wooden trough and tipping raw meat into it from a bucket, seen from the side",
-   "opened": "the same broad man sitting against the wooden trough bound hand and foot with rope, a cloth gag in his mouth, the bucket tipped over",
-   "skills": [
-    "Roguery",
-    "Intimidation",
-    "Melee"
-   ]
-  },
-  {
-   "name": "Great beast skull",
-   "holds": [
-    "material"
-   ],
-   "type": "Harvest",
-   "form": "object",
-   "size": "large",
-   "look": "a huge horned skull of some great beast lying among gnawed bones, its teeth as long as knives, its horns curling up higher than a man",
-   "opened": "the same huge skull among the bones with both horns sawn off and its long teeth pulled",
-   "skills": [
-    "Crafting",
-    "Lore"
-   ]
-  },
-  {
-   "name": "Gnawed hides pile",
-   "holds": [
-    "goods"
-   ],
-   "type": "Storage",
-   "form": "object",
-   "size": "medium",
-   "look": "a pile of thick furry hides, chewed at the edges, with dried haunches of meat stacked on top, tied with a hunter's cord",
-   "opened": "the same spot with only a few scraps of hide left and the cut cord",
-   "skills": [
-    "Tailoring",
-    "Cooking"
-   ]
-  },
-  {
-   "name": "Dead knight's remains",
-   "holds": [
-    "item"
-   ],
-   "type": "Hidden treasure",
-   "form": "object",
-   "size": "medium",
-   "look": "a rusted helm and a clawed breastplate lying in a heap of gnawed bones, a jewelled locket on a chain caught on the breastplate",
-   "opened": "the same rusted helm and breastplate in the bones, the locket gone",
-   "skills": [
-    "Lore",
-    "Animal Handling"
-   ]
-  },
-  {
-   "name": "Fern nest",
-   "holds": [
-    "healing"
-   ],
-   "type": "Rest spot",
-   "form": "object",
-   "size": "medium",
-   "look": "a deep nest of soft dry ferns and old furs round a ring of stones with a small fire, a full leather water skin hanging on a forked stick",
-   "opened": "the same nest of ferns flattened, the fire out, the water skin empty and limp on its stick",
-   "skills": [
-    "Nature",
-    "Animal Handling"
-   ]
-  },
-  {
-   "name": "Old pit trap",
-   "holds": [
-    "injure"
-   ],
-   "type": "Trap",
-   "form": "object",
-   "size": "medium",
-   "look": "a hunters' pit covered over with a mat of thin branches and dead leaves, a few bones scattered on top as bait",
-   "opened": "the same pit with its branches pulled aside into a heap, the shallow hole showing",
-   "skills": [
-    "Survival",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Horn on a post",
-   "holds": [
-    "strengthen"
-   ],
-   "type": "War cry",
-   "form": "object",
-   "size": "large",
-   "look": "a huge curved horn of some great beast hung on a carved wooden post, a shaggy fur pelt draped over the post's top",
-   "opened": "the same carved post with the horn taken down and lying at its foot, the pelt slipped off",
-   "skills": [
-    "Leadership",
-    "Artistry"
-   ]
-  },
-  {
-   "name": "Gnawed carcass",
-   "holds": [
-    "weaken"
-   ],
-   "type": "Sickness",
-   "form": "object",
-   "size": "large",
-   "look": "a half-eaten elk carcass gnawed down to its ribs, flies swarming over it, a dark stain on the ground beneath",
-   "opened": "the same carcass covered over with a cairn of piled stones",
-   "skills": [
-    "Doctor",
-    "Nature"
-   ]
-  },
-  {
-   "name": "Den mouth boulder",
-   "holds": [
-    "gate"
-   ],
-   "type": "Barrier",
-   "form": "object",
-   "size": "large",
-   "look": "a huge round boulder taller than a man, deep claw marks raked across it, packed round its foot with earth and bones",
-   "opened": "the same huge boulder rolled to one side, a dug-out hollow beside it",
-   "skills": [
-    "Athletics",
-    "Mining",
-    "Animal Handling"
-   ]
-  },
-  {
-   "name": "Eyes in the burrow",
-   "holds": [
-    "wound"
-   ],
-   "type": "Lurker",
-   "form": "object",
-   "size": "medium",
-   "look": "a low mound of earth and bones with a dark burrow mouth in its side, two yellow eyes glowing deep inside",
-   "opened": "the same mound with its burrow dark and empty, the mouth blocked with a stone",
-   "skills": [
-    "Animal Handling",
-    "Ranged",
-    "Melee"
-   ]
-  }
- ],
- "rooms": [
-  {
-   "name": "Den entrance",
-   "look": "the walking ground is churned earth full of tracks; behind it a great cave mouth with claw marks scored round it, gnawed bones scattered along its foot",
-   "curioTypes": [
-    "Barrier",
-    "Lurker",
-    "Trap"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Bone gallery",
-   "look": "the walking ground is a floor of crunching small bones; behind it heaps of gnawed bones and skulls piled against the cave walls",
-   "curioTypes": [
-    "Lucky find",
-    "Harvest",
-    "Hidden treasure"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Clawed passage",
-   "look": "the walking ground is a narrow rock floor; behind it walls raked with deep claw marks, tufts of fur caught on the rock",
-   "curioTypes": [
-    "Lurker",
-    "Trap",
-    "Stash"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Cubs' hollow",
-   "look": "the walking ground is soft earth; behind it a low hollow lined with old fur and dry grass, small dens dug into the walls",
-   "curioTypes": [
-    "Hire",
-    "Rest spot",
-    "Lurker"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Feeding pit",
-   "look": "the walking ground is a ledge round a pit; behind it a sunken pit full of bones and torn meat, a wooden trough at its edge",
-   "curioTypes": [
-    "Capture",
-    "Sickness",
-    "Storage"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Hunters' last camp",
-   "look": "the walking ground is a flattened earth floor; behind it a torn hide shelter, a broken spear rack and scattered packs",
-   "curioTypes": [
-    "Stash",
-    "Storage",
-    "Rest spot"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Beast pens",
-   "look": "the walking ground is a mud floor; behind it pens of lashed timber with beasts pacing inside, chains on posts",
-   "curioTypes": [
-    "Capture",
-    "Save",
-    "War cry"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Boulder field",
-   "look": "the walking ground is a path between rocks; behind it a cavern strewn with big boulders, all of them scored by claws",
-   "curioTypes": [
-    "Save",
-    "Barrier",
-    "Lucky find"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Carrion cave",
-   "look": "the walking ground is stained rock; behind it carcasses dragged into the cave, flies and dark stains on the walls",
-   "curioTypes": [
-    "Sickness",
-    "Harvest",
-    "Hidden treasure"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Roots and water",
-   "look": "the walking ground is a mossy bank; behind it a little stream running in from a crack, tree roots hanging through the roof above it, tracks along the bank",
-   "curioTypes": [
-    "Rest spot",
-    "Hire",
-    "War cry"
-   ],
-   "hosts": [
-    "curio",
-    "fight"
-   ]
-  },
-  {
-   "name": "Pack leader's great den",
-   "look": "the walking ground is the trampled earth of the great den; behind it a huge cave strewn with bones, a raised bed of furs and hides at the right side under the high roof",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  },
-  {
-   "name": "Hall of skulls",
-   "look": "the walking ground is a wide rock floor; behind it a cavern lined with the skulls of great beasts set in rows along the walls",
-   "curioTypes": [],
-   "hosts": [
-    "fight",
-    "boss"
-   ]
-  }
- ]
+  "locationType": "Caves / Undercity",
+  "enemy": "Beasts",
+  "location": "The great den",
+  "curios": [
+    {
+      "name": "Trapper's cairn",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a waist-high cairn of stacked grey stones, a fat leather coin pouch tucked into a gap near its top, a wolf skull set on the capstone",
+      "opened": "the same cairn of stones with its top stones lifted off and set beside it, the gap empty",
+      "skills": [
+        "Survival",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Coffer in the bone heap",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a heap of gnawed bones and cracked skulls, the corner of a small sealed iron-bound coffer poking out of it",
+      "opened": "the same heap of gnawed bones with a hollow dug in its side where the coffer was",
+      "skills": [
+        "Animal Handling",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Cornered on a boulder",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Save",
+      "form": "person",
+      "size": "large",
+      "look": "a fit woman in a torn fur vest with a bare midriff crouched on top of a big boulder, hugging her knees, hair over her face, deep claw marks scored down the rock below her",
+      "opened": "the same claw-scored boulder with nobody on top, a torn strip of fur caught on its edge",
+      "skills": [
+        "Animal Handling",
+        "Ranged",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Wild man of the den",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a huge hairy-chested bearded man in a fur loincloth sitting cross-legged on the ground, feeding scraps of meat to a wolf pup curled in his lap",
+      "opened": "the same patch of ground with a few scraps of meat and a gnawed bone left, nobody there",
+      "skills": [
+        "Animal Handling",
+        "Negotiation",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Beastmaster at the trough",
+      "holds": [
+        "captive"
+      ],
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad bearded man in an open fur vest standing at a long wooden trough and tipping raw meat into it from a bucket, seen from the side",
+      "opened": "the same broad man sitting against the wooden trough bound hand and foot with rope, a cloth gag in his mouth, the bucket tipped over",
+      "skills": [
+        "Roguery",
+        "Intimidation",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Great beast skull",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "large",
+      "look": "a huge horned skull of some great beast lying among gnawed bones, its teeth as long as knives, its horns curling up higher than a man",
+      "opened": "the same huge skull among the bones with both horns sawn off and its long teeth pulled",
+      "skills": [
+        "Crafting",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Gnawed hides pile",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a pile of thick furry hides, chewed at the edges, with dried haunches of meat stacked on top, tied with a hunter's cord",
+      "opened": "the same spot with only a few scraps of hide left and the cut cord",
+      "skills": [
+        "Tailoring",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Dead knight's remains",
+      "holds": [
+        "item"
+      ],
+      "type": "Hidden treasure",
+      "form": "object",
+      "size": "medium",
+      "look": "a rusted helm and a clawed breastplate lying in a heap of gnawed bones, a jewelled locket on a chain caught on the breastplate",
+      "opened": "the same rusted helm and breastplate in the bones, the locket gone",
+      "skills": [
+        "Lore",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Fern nest",
+      "holds": [
+        "healing"
+      ],
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "look": "a deep nest of soft dry ferns and old furs round a ring of stones with a small fire, a full leather water skin hanging on a forked stick",
+      "opened": "the same nest of ferns flattened, the fire out, the water skin empty and limp on its stick",
+      "skills": [
+        "Nature",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Old pit trap",
+      "holds": [
+        "injure"
+      ],
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "look": "a hunters' pit covered over with a mat of thin branches and dead leaves, a few bones scattered on top as bait",
+      "opened": "the same pit with its branches pulled aside into a heap, the shallow hole showing",
+      "skills": [
+        "Survival",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Horn on a post",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "War cry",
+      "form": "object",
+      "size": "large",
+      "look": "a huge curved horn of some great beast hung on a carved wooden post, a shaggy fur pelt draped over the post's top",
+      "opened": "the same carved post with the horn taken down and lying at its foot, the pelt slipped off",
+      "skills": [
+        "Leadership",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Gnawed carcass",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Sickness",
+      "form": "object",
+      "size": "large",
+      "look": "a half-eaten elk carcass gnawed down to its ribs, flies swarming over it, a dark stain on the ground beneath",
+      "opened": "the same carcass covered over with a cairn of piled stones",
+      "skills": [
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Den mouth boulder",
+      "holds": [
+        "gate"
+      ],
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "look": "a huge round boulder taller than a man, deep claw marks raked across it, packed round its foot with earth and bones",
+      "opened": "the same huge boulder rolled to one side, a dug-out hollow beside it",
+      "skills": [
+        "Athletics",
+        "Mining",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Eyes in the burrow",
+      "holds": [
+        "wound"
+      ],
+      "type": "Lurker",
+      "form": "object",
+      "size": "medium",
+      "look": "a low mound of earth and bones with a dark burrow mouth in its side, two yellow eyes glowing deep inside",
+      "opened": "the same mound with its burrow dark and empty, the mouth blocked with a stone",
+      "skills": [
+        "Animal Handling",
+        "Ranged",
+        "Melee"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Den entrance",
+      "look": "the walking ground is churned earth full of tracks; behind it a great cave mouth with claw marks scored round it, gnawed bones scattered along its foot",
+      "curioTypes": [
+        "Barrier",
+        "Lurker",
+        "Trap"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Bone gallery",
+      "look": "the walking ground is a floor of crunching small bones; behind it heaps of gnawed bones and skulls piled against the cave walls",
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Hidden treasure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Clawed passage",
+      "look": "the walking ground is a narrow rock floor; behind it walls raked with deep claw marks, tufts of fur caught on the rock",
+      "curioTypes": [
+        "Lurker",
+        "Trap",
+        "Stash"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Cubs' hollow",
+      "look": "the walking ground is soft earth; behind it a low hollow lined with old fur and dry grass, small dens dug into the walls",
+      "curioTypes": [
+        "Hire",
+        "Rest spot",
+        "Lurker"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Feeding pit",
+      "look": "the walking ground is a ledge round a pit; behind it a sunken pit full of bones and torn meat, a wooden trough at its edge",
+      "curioTypes": [
+        "Capture",
+        "Sickness",
+        "Storage"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Hunters' last camp",
+      "look": "the walking ground is a flattened earth floor; behind it a torn hide shelter, a broken spear rack and scattered packs",
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Beast pens",
+      "look": "the walking ground is a mud floor; behind it pens of lashed timber with beasts pacing inside, chains on posts",
+      "curioTypes": [
+        "Capture",
+        "Save",
+        "War cry"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Boulder field",
+      "look": "the walking ground is a path between rocks; behind it a cavern strewn with big boulders, all of them scored by claws",
+      "curioTypes": [
+        "Save",
+        "Barrier",
+        "Lucky find"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Carrion cave",
+      "look": "the walking ground is stained rock; behind it carcasses dragged into the cave, flies and dark stains on the walls",
+      "curioTypes": [
+        "Sickness",
+        "Harvest",
+        "Hidden treasure"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Roots and water",
+      "look": "the walking ground is a mossy bank; behind it a little stream running in from a crack, tree roots hanging through the roof above it, tracks along the bank",
+      "curioTypes": [
+        "Rest spot",
+        "Hire",
+        "War cry"
+      ],
+      "hosts": [
+        "curio",
+        "fight"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Pack leader's great den",
+      "look": "the walking ground is the trampled earth of the great den; behind it a huge cave strewn with bones, a raised bed of furs and hides at the right side under the high roof",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    },
+    {
+      "name": "Hall of skulls",
+      "look": "the walking ground is a wide rock floor; behind it a cavern lined with the skulls of great beasts set in rows along the walls",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "indoor": true
+    }
+  ]
 }
