@@ -38,10 +38,11 @@ For every cell give:
 - "items": up to two things the character holds or strikes with, each {{"slot": "main" or "off", "shape": ..., and that shape's points}}. Shapes and their points:
   blade (sword, dagger, saw, scythe): grip, tip | haft (axe, hammer, mace, club, pick, a staff swung): grip, head (the heavy end) | point (spear, rapier, needle, quill): grip, tip | flexible (whip, chain, flail, vine, tentacle): grip, tip | launcher (bow, crossbow, gun, sling): grip, emit (where the shot leaves) | focus (staff, wand, orb, tome, holy symbol used for magic): grip, emit (where the magic leaves) | shield: face (its centre), rim (its front edge) | thrown (bomb, flask, throwing knife): emit (the hand holding it) | unarmed (fist, kick, an open casting hand): strike | natural (claw, jaws, horn, stinger, tail; a breath's mouth; a slime's whole body): strike | companion (an animal fighting beside the character): strike.
   A character with nothing in its hands that fights barehanded gets one unarmed item. A creature with no held weapon (a beast, a dragon, a slime, a plant) gives its natural or flexible striker as an item in EVERY cell, even at rest. A tool used for work (a pick, hammer, saw, ladle, needle) is an item too.
+- Every item also gets "glow": the part of it that would glow if it were enchanted, as circles [[x, y, r], ...] with r the radius as a fraction of the frame's HEIGHT; together the circles cover that part and as little else as they can. A sword, dagger or saw blade: 3 to 6 small circles in a line from where the blade leaves the hilt to the tip, each about as wide as the blade. A spear: one or two circles on the spearhead. A trident or fork: one circle on each prong and one where the prongs meet. An axe, hammer, mace or pick: ONE big circle on the head, as big as the head. A staff or wand: one circle on the crystal or top; an orb, tome or holy symbol: one circle on it. A shield: one circle on its face. Claws, fists, jaws: one circle on the striking part. NEVER on the handle, the shaft, the hilt, the grip or the hand: an axe's handle and a spear's shaft do not glow.
 - On the cells named attack, cast and work-b, every blade, haft, point, flexible, unarmed, natural or companion item also gets "swing": where its tip (or head or strike point) was HALFWAY through the motion that ends in this frame. The motion starts from the pose in the windup, cast-windup or work cell.
-- "sources": only what the drawing itself shows burning, glowing, dripping or smoking (a flaming weapon, glowing eyes, a lantern, a glowing collar, a pipe's smoke, a sleeper's head), each {{"type", "x", "y", "w", "h", "color"}} with x/y its centre and w/h its size as fractions of the frame, color as a hex code like "#ff8a30", and a type from: {types}. Most cells have none. Plain metal, cloth and skin are not sources.
+- "sources": only what the drawing itself shows burning, glowing, dripping or smoking (a flaming weapon, glowing eyes, a lantern, a glowing collar, a pipe's smoke, a sleeper's head), each {{"type", "x", "y", "w", "h", "color"}} with x/y its centre and w/h its size as fractions of the frame, color as a hex code like "#ff8a30", strength 1 faint, 2 normal or 3 bright (how strongly it glows or how thick it is; most are 2), and a type from: {types}. Most cells have none. Plain metal, cloth and skin are not sources.
 
-{hint}Answer with only JSON: {{"cells": [{{"cell": "attack", "points": {{"head": [0.5, 0.2], "ground": [0.45, 0.98]}}, "items": [{{"slot": "main", "shape": "haft", "grip": [0.55, 0.45], "head": [0.8, 0.6], "swing": [0.75, 0.2]}}], "sources": []}}]}}"""
+{hint}Answer with only JSON: {{"cells": [{{"cell": "attack", "points": {{"head": [0.5, 0.2], "ground": [0.45, 0.98]}}, "items": [{{"slot": "main", "shape": "haft", "grip": [0.55, 0.45], "head": [0.8, 0.6], "glow": [[0.8, 0.6, 0.07]], "swing": [0.75, 0.2]}}], "sources": []}}]}}"""
 
 
 def frame_paths(spec):
@@ -118,6 +119,49 @@ def ask(img, roles, hint=''):
     return {'error': err}, 0
 
 
+# the glow (D-1103 points 257-258): the item's glowing part as circles [x, y, r] in px; the handle, shaft, hilt and hand never glow.
+# A read circle must sit on the figure; on a haft or point item it must lie past the middle of the grip-to-end line (an axe's head,
+# a spear's head), on a blade past the hilt; a circle reaching the grip is shrunk clear of it. With none left, code makes them from
+# the grip and the end: one circle at a haft's head, a row of dots along a blade, each sized to the sprite's width there.
+GLOW_FROM = {'blade': 0.12, 'point': 0.55, 'haft': 0.5, 'flexible': 0.3, 'launcher': 0.0, 'focus': 0.5}
+
+
+def glow_circles(role, raw, q, e, a, dist, tol, H, flags):
+    inside = ndimage.distance_transform_edt(a)  # px to the outline, inside the figure: half the width of a blade there
+    g, end = q.get('grip'), q.get(e)
+    def along(c):  # 0 at the grip, 1 at the end
+        if not g or not end: return 1.0
+        dx, dy = end[0] - g[0], end[1] - g[1]; L2 = dx * dx + dy * dy
+        return ((c[0] - g[0]) * dx + (c[1] - g[1]) * dy) / L2 if L2 else 1.0
+    out, lo = [], GLOW_FROM.get(q['shape'], 0.0)
+    for c in (raw if isinstance(raw, list) else [])[:8]:
+        if not (isinstance(c, list) and len(c) == 3 and all(isinstance(v, (int, float)) for v in c)): continue
+        x, y, r = c[0] * q['_W'], c[1] * H, c[2] * H
+        if not (0 <= x < q['_W'] and 0 <= y < H) or dist[int(y), int(x)] > tol: flags.append(f'{role}: {q["shape"]} glow circle off the figure'); continue
+        if along([x, y]) < lo: flags.append(f'{role}: {q["shape"]} glow circle on the handle'); continue
+        r = min(max(r, 0.006 * H), 0.16 * H)
+        # a blade's or a spearhead's dot is at least as wide as the blade there (E-0399: the read's dots covered half a sword's width,
+        # so a thin blade barely lit); capped, so a dot over the body does not swell onto it
+        if q['shape'] in ('blade', 'point', 'flexible') and a[int(y), int(x)]: r = max(r, min(1.5 * float(inside[int(y), int(x)]), 0.03 * H))
+        if g: r = min(r, 0.9 * np.hypot(x - g[0], y - g[1]))
+        out.append([x, y, r])
+    if out: return out, 'read'
+    if not end: return [], 'none'
+    if q['shape'] in ('blade', 'point', 'flexible') and g:
+        n = 5 if q['shape'] == 'blade' else 2
+        pts = [[g[0] + (end[0] - g[0]) * t, g[1] + (end[1] - g[1]) * t] for t in (np.linspace(0.25, 1, n) if q['shape'] == 'blade' else [0.8, 0.95])]
+    else:
+        pts = [end]
+    res = []
+    for x, y in pts:
+        xi, yi = int(min(max(x, 0), q['_W'] - 1)), int(min(max(y, 0), H - 1))
+        w = float(inside[yi, xi]) if a[yi, xi] else 0.0
+        r = max(0.012 * H, min(0.12 * H, (2.2 if q['shape'] == 'haft' else 1.6) * w)) if q['shape'] != 'haft' else max(0.03 * H, min(0.12 * H, 0.3 * np.hypot(end[0] - g[0], end[1] - g[1]) if g else 0.06 * H))
+        if g: r = min(r, 0.9 * np.hypot(x - g[0], y - g[1]))
+        res.append([x, y, r])
+    return res, 'code'
+
+
 def check(role, path, cell):
     """Code checks (part 2): points on the mask, ground at the figure's foot, fallbacks from the outline. Pixels of this frame."""
     im = Image.open(path).convert('RGBA'); W, H = im.size
@@ -145,23 +189,25 @@ def check(role, path, cell):
     for it in (cell.get('items') or [])[:2]:
         sh = it.get('shape')
         if sh not in END: flags.append(f'{role}: unknown shape {sh}'); continue
-        q = {'slot': it.get('slot', 'main'), 'shape': sh, 'ok': True}
+        q = {'slot': it.get('slot', 'main'), 'shape': sh, 'ok': True, '_W': W}
         for k in ['grip', 'tip', 'head', 'emit', 'face', 'rim', 'strike', 'swing']:
             v = it.get(k)
             if isinstance(v, list) and len(v) == 2: q[k] = P(v)
         e = END[sh]
         if e not in q: q['ok'] = False; flags.append(f'{role}: {sh} has no {e}')
+        q['glow'], q['glowFrom'] = glow_circles(role, it.get('glow'), q, e, a, dist, tol, H, flags)
         for k in ['grip', 'tip', 'head', 'face', 'rim', 'strike']:
             if k in q and not on(q[k]): q['ok'] = False; flags.append(f'{role}: {sh} {k} off the figure')
         if 'emit' in q and not on(q['emit'], 2): q['ok'] = False; flags.append(f'{role}: {sh} emit off the figure')
         if 'grip' in q and any(h in pts for h in ['handF', 'handB']):
             dh = min(np.hypot(q['grip'][0] - pts[h][0], q['grip'][1] - pts[h][1]) for h in ['handF', 'handB'] if h in pts)
             if dh > 0.1 * hgt: flags.append(f'{role}: {sh} grip far from a hand')
-        items.append(q)
+        q.pop('_W', None); items.append(q)
     # a sprite's own source is small (a lantern, eyes, a burning blade); a huge one is a painted effect misread (E-0399: a 0.59 x 0.55
     # "flame" on the greenskins' painted swoosh); colours must be hex
     srcs = [s for s in (cell.get('sources') or []) if s.get('type') in TYPES and float(s.get('w', 1)) * float(s.get('h', 1)) <= 0.12
             and re.fullmatch(r'#[0-9a-fA-F]{6}', str(s.get('color', '')))]
+    for s in srcs: s['strength'] = int(s['strength']) if str(s.get('strength')) in ('1', '2', '3') else 2  # point 259
     return {'role': role, 'size': [W, H], 'box': box, 'low': box[3], 'front': box[2], 'points': pts, 'items': items, 'sources': srcs}, flags
 
 
@@ -222,6 +268,8 @@ def overlay(frames, arcs, flags, out, name):
             for k in ['grip', e, 'rim']:
                 if k in it: d.ellipse([it[k][0] - R, it[k][1] - R, it[k][0] + R, it[k][1] + R], fill=col, outline=(0, 0, 0))
             if e in it: d.text((it[e][0] + R + 2, it[e][1]), f"{it['slot']} {it['shape']}", fill=col, stroke_width=2, stroke_fill=(0, 0, 0))
+            for x, y, r in it.get('glow', []):
+                d.ellipse([x - r, y - r, x + r, y + r], outline=(255, 150, 40) if it.get('glowFrom') == 'read' else (255, 80, 200), width=max(2, R // 2))
         for key, arc in arcs.items():
             if key.split(':')[0] != f['role']: continue
             p0, p2 = arc['from'], arc['to']
@@ -273,7 +321,7 @@ def run(spec, outdir):
     for f in frames.values():
         f['points'] = {k: rnd(v) for k, v in f['points'].items()}
         for it in f['items']:
-            for k in list(it): it[k] = rnd(it[k])
+            for k in list(it): it[k] = [[round(v, 1) for v in c] for c in it[k]] if k == 'glow' else rnd(it[k])
     json.dump({'v': 1, 'set': name, 'layout': layout, 'frames': frames, 'arcs': arcs, 'checks': {'ok': not flags, 'flags': flags}, 'cost': round(cost, 4)},
               open(os.path.join(outdir, f'{name}.fx.json'), 'w'), indent=1, default=float)
     n_pts = sum(len([k for k in f['points'] if not k.startswith('_')]) for f in frames.values())

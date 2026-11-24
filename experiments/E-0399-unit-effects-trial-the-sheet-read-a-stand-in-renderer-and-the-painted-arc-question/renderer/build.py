@@ -18,12 +18,16 @@ UNITS = os.path.join(REPO, 'v5', 'public', 'img', 'units')
 TARGET_H = 300
 
 MERCS = {'m-shield': 'northerner-man/weapon-and-shield', 'm-bow': 'elf-woman/bow', 'm-fire': 'southerner-woman/fire-magic',
-         'm-companion': 'wolfkin-man/animal-companion', 'm-mining': 'dragonkin-man/mining', 'm-heavy': 'orc-woman/two-handed-heavy'}
+         'm-companion': 'wolfkin-man/animal-companion', 'm-mining': 'dragonkin-man/mining', 'm-heavy': 'orc-woman/two-handed-heavy',
+         # the ranged casters (D-1103 point 257)
+         'm-frost': 'catkin-woman/frost-magic', 'm-lightning': 'westerner-man/lightning-magic', 'm-dark': 'elf-man/dark-magic',
+         'm-holy': 'easterner-woman/holy', 'm-nature': 'northerner-woman/nature', 'm-elemental': 'dragonkin-woman/elemental-magic'}
 LABEL = {'m-shield': 'Northerner, sword and shield', 'm-bow': 'Elf, bow', 'm-fire': 'Southerner, fire magic', 'm-companion': 'Wolfkin, animal companion',
-         'm-mining': 'Dragonkin, mining', 'm-heavy': 'Orc, two-handed heavy'}
-MATERIAL = {'skeletons': 'bone', 'constructs': 'stone', 'plants': 'plant', 'slimes': 'slime'}  # every other set is flesh
+         'm-mining': 'Dragonkin, mining', 'm-heavy': 'Orc, two-handed heavy', 'm-frost': 'Catkin, frost magic', 'm-lightning': 'Westerner, lightning magic',
+         'm-dark': 'Elf, dark magic', 'm-holy': 'Easterner, holy', 'm-nature': 'Northerner, nature', 'm-elemental': 'Dragonkin, elemental magic'}
+MATERIAL = {'skeletons': 'bone', 'constructs': 'stone', 'plants': 'plant', 'slimes': 'slime', 'ghosts': 'spirit'}  # every other set is flesh
 FOE3 = ['greenskins', 'dragons', 'slimes', 'beasts', 'skeletons']
-FOE1S = ['cultists', 'mermen', 'constructs', 'plants', 'soldiers']
+FOE1S = ['cultists', 'mermen', 'constructs', 'plants', 'soldiers', 'inquisitors', 'demons', 'ghosts']
 PAINTED = [f'p-{t}-{v}' for t in ['greenskins', 'skeletons', 'dragons'] for v in ['slight', 'clean']]
 
 
@@ -88,7 +92,7 @@ def main():
                 px = np.asarray(im)[max(0, int(cy) - r):int(cy) + r, max(0, int(cx) - r):int(cx) + r].reshape(-1, 4)
                 px = px[px[:, 3] > 200][:, :3]
                 if len(px): body = '#%02x%02x%02x' % tuple(int(v) for v in np.median(px, axis=0))
-            items = [{k: scale_pts(v, s) for k, v in it.items()} for it in f['items']]
+            items = [{k: ([[round(c[0] * s, 1), round(c[1] * s, 1), round(c[2] * s, 1)] for c in v] if k == 'glow' else scale_pts(v, s)) for k, v in it.items()} for it in f['items']]
             pts = {k: (v if k.startswith('_') else scale_pts(v, s)) for k, v in f['points'].items()}
             frames[role] = {'src': f'frames/{fn}', 'size': [w, h], 'box': scale_pts(f['box'], s), 'points': pts, 'items': items,
                             'sources': [dict(src, color=hexcolor(src.get('color'))) if hexcolor(src.get('color')) else {k: v for k, v in src.items() if k != 'color'} for src in f['sources']],

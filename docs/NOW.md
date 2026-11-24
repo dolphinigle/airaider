@@ -18,7 +18,7 @@
   - **Now, step 1 (quest locations, with the skill checks folded in):** the Quest Locations page (E-0398, https://claude.ai/artifact/KDdizXRfpkNVwTi889waX1; D-1103 points 199-214).
     - **Settled (points 199-241):** ten location types; LOCATION = (location type, enemy type), rooms walked one by one, a code-filled sky; hazards; the prize list; curios specific to their LOCATION; one particle system. The record: E-0398.
     - **Done, awaiting the designer (points 242-249):** E-0398 v34: all 230 LOCATIONs drawn and read ($35.34 on Batch); samples https://claude.ai/artifact/St2DH29J34cKsr4B2bmDkW; flagged images for a re-roll pick in its `flags.txt`.
-    - **Now (points 250-256): unit effects.** Goals https://claude.ai/artifact/FaG48FXj9XuNG9ZTHj7ajj, system https://claude.ai/artifact/TNVFvjzDNunAumXZtJTQWR; trial E-0399 (the read `tools/fx-read.py` with archetype hints, a stand-in renderer, the painted-arc sheets).
+    - **Now (points 250-259): unit effects.** Goals https://claude.ai/artifact/FaG48FXj9XuNG9ZTHj7ajj, system https://claude.ai/artifact/TNVFvjzDNunAumXZtJTQWR; trial E-0399 https://claude.ai/artifact/7iJN9y8dsnLMtoyLLDE2gM. Item glow as circles, never the handle (aura or lit, the designer picks); source brightness (E-0398 v35 re-read running); awaiting the painted-arc feedback.
   - **Sound:** the Kenney packs are in `/home/irvan/airaider-assets/sound/` (point 198); Sonniss GDC 2026 is unpacked beside them (347 WAVs, a sampler).
 - **Enemy sheets:** E-0388's set is in the game (21 of 22); E-0393's third layout stands; the death cue is in the effects system (point 250). Next after the effects trial: sprites per type, archetype and rank, a boss's splash first (point 244).
 

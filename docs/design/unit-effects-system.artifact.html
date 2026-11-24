@@ -103,7 +103,7 @@ a { color: var(--info); }
     <tr><td>role</td><td>the sheet layout</td><td>Each frame's role: idle, idle-b, windup, attack, cast-windup, cast, hurt, kneel, battle-cry, victory, corpse, work, work-b, walk, walk-b, rest, rest-b, leisure, serious, splash. The layout is fixed, so no read is needed.</td></tr>
     <tr><td>outline</td><td>code, from the alpha</td><td>The figure's box, its mask, its front edge at chest height, and its lowest opaque row (to check the ground point).</td></tr>
     <tr><td>points</td><td>the cheap read</td><td>head, mouth, neck, chest, hand (each), belt, and <b>ground</b>: where the unit meets the ground, or for a flying unit the spot on the ground under it (point 253).</td></tr>
-    <tr><td>items</td><td>the cheap read</td><td>Up to two held items, each with a slot (main or off), a shape (blade, haft, point, flexible, launcher, magic focus, shield, thrown, unarmed, natural, companion) and that shape's points (grip, tip, head, emit, face, rim, strike). On an attack or work-b frame it also gives the <b>swing point</b>: where the tip passed halfway through the swing.</td></tr>
+    <tr><td>items</td><td>the cheap read</td><td>Up to two held items, each with a slot (main or off), a shape (blade, haft, point, flexible, launcher, magic focus, shield, thrown, unarmed, natural, companion) and that shape's points (grip, tip, head, emit, face, rim, strike). On an attack or work-b frame it also gives the <b>swing point</b>: where the tip passed halfway through the swing. Every item also gives its <b>glowing part as circles</b> (point 257-258): an axe, hammer or mace one big circle on the head, a sword a row of dots along the blade, a trident one on each prong; never the handle, the shaft, the hilt or the hand.</td></tr>
     <tr><td>sources</td><td>the cheap read</td><td>The sprite's own particle sources, from the one TYPES list (a demon's flames, glowing eyes, a thrall's collar).</td></tr>
     <tr><td>derived</td><td>code</td><td>Each item's reach on its attack frame, the swing arc between each wind-up and attack pair and each work pair (part 6), and the companion's box.</td></tr>
   </tbody></table></div>
@@ -112,7 +112,7 @@ a { color: var(--info); }
     "attack": { "role": "attack", "box": [0.18, 0.06, 0.94, 0.98], "front": 0.94, "low": 0.98,
       "points": { "head": [0.42, 0.14], "mouth": [0.45, 0.2], "neck": [0.43, 0.27], "chest": [0.44, 0.38],
                   "handR": [0.7, 0.44], "belt": [0.44, 0.55], "ground": [0.46, 0.98] },
-      "items": [ { "slot": "main", "shape": "haft", "grip": [0.7, 0.44], "head": [0.9, 0.62], "swing": [0.86, 0.2] } ],
+      "items": [ { "slot": "main", "shape": "haft", "grip": [0.7, 0.44], "head": [0.9, 0.62], "glow": [[0.9, 0.6, 0.07]], "swing": [0.86, 0.2] } ],
       "sources": [ { "type": "breath", "x": 0.46, "y": 0.2, "w": 0.02, "h": 0.02, "color": "#ffffff" } ] } },
   "arcs": { "attack": { "from": [0.38, 0.08], "via": [0.86, 0.2], "to": [0.9, 0.62], "item": "main" } },
   "checks": { "ok": true, "flags": [] } }</pre>
@@ -175,7 +175,7 @@ a { color: var(--info); }
     <tr><td>curse</td><td>A slow dark orb or thread to the target, the state starting on arrival</td><td>magic focus, unarmed</td><td>Weaken, Mark (single)</td></tr>
   </tbody></table></div>
   <ul class="rules">
-    <li><b>Which item.</b> If the unit plays its cast frames, or the ability is a heal, buff, debuff or area spell (look.ts's cast list), the move uses the magic focus or the open hand. Otherwise it uses the main item, or the off item on a Double Attack's second hit. A staff is a haft when it swings and a magic focus when it casts.</li>
+    <li><b>Which item.</b> If the unit plays its cast frames, or the ability is a heal, buff, debuff or area spell (look.ts's cast list), the move uses the magic focus or the open hand; with neither, it leaves from the held item's end (an enchanted mace's head, a holy mirror's face; point 257). Otherwise it uses the main item, or the off item on a Double Attack's second hit. A staff is a haft when it swings and a magic focus when it casts.</li>
     <li><b>Mercs and foes alike.</b> A merc with no cast frames plays its wind-up and attack frames for a cast; the item and delivery still come from this table.</li>
   </ul>
 </section>
@@ -322,7 +322,7 @@ a { color: var(--info); }
   <div class="sec-head"><h2>9. Attachments: what stays on a unit <span class="tag">proposed</span></h2></div>
   <p>Persistent effects (G1 identity, G2 states, G5's sprite sources) are attachments. Each is fixed to a named anchor and re-placed every frame from that frame's points, so they follow the unit through every pose. A frame without the anchor (the item hidden behind the body) fades the attachment out for that frame.</p>
   <div class="scroll"><table><thead><tr><th>Attachment</th><th>Anchor</th><th>Drawn as</th></tr></thead><tbody>
-    <tr><td>item glow</td><td>an item's grip-to-tip line, or its head alone (a partial glow)</td><td>A soft capsule clipped to the sprite's alpha along that line, plus the item's emitter at the head (embers, drips, arcs).</td></tr>
+    <tr><td>item glow</td><td>the item's glowing part, read as circles (points 257-259): the blade, the axe head, the spearhead or the trident's prongs, never the handle</td><td>Drawn by the central particle system (<code>Particles.itemGlow</code>, on the <a href="https://claude.ai/artifact/LihtHssQDyXZNB1XMSwJkL">Particle System</a> page): the sprite's own pixels inside the circles, either as an aura around the part only or as the part itself lit with a shimmer running along it (the designer picks the look); the element's particles rise from inside the circles. Its strength (faint, normal, bright) scales it like any particle source.</td></tr>
     <tr><td>aura</td><td>the outline</td><td>A glow outside the mask's edge, pulsing by its recipe (a buff pulses upward, a boss breathes, Enraged grows).</td></tr>
     <tr><td>ground mark</td><td>the ground point</td><td>A ring or mark on the walking line under the unit.</td></tr>
     <tr><td>body emitter</td><td>head, mouth, neck, chest, hand, belt, ground</td><td>Particles from the TYPES list and the effect types: drips from the chest, sparks circling the head, a ward glowing at the neck.</td></tr>

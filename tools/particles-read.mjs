@@ -70,6 +70,8 @@ const statsPy = path.join(work, 'stats.py'); fs.writeFileSync(statsPy, STATS);
 
 function check(img, sources) {
   const kept = [], dropped = [];
+  // the strength (D-1103 point 259): 1 faint, 2 normal, 3 bright; anything else is read as normal
+  for (const s of sources) s.strength = [1, 2, 3].includes(Math.round(+s.strength)) ? Math.round(+s.strength) : 2;
   const ok0 = sources.filter((s) => {
     const why = !Particles.TYPES[s.type] ? 'unknown type'
       : /^prop/.test(kind) && ['fireflies', 'leaves', 'motes', 'mist', 'ash', 'snow', 'petals', 'flock', 'rays'].includes(s.type) ? 'an ambient room effect on a prop' : ![s.x, s.y, s.w, s.h].every((v) => typeof v === 'number' && v >= 0 && v <= 1) ? 'out of the image'
@@ -124,7 +126,7 @@ await Promise.all(Array.from({ length: +(process.env.READS || 4) }, async () => 
     if (a.error) { console.log('fail', path.basename(img), a.error); continue; }
     spent += a.cost || 0; done++;
     const { kept, dropped } = check(img, a.sources || []);
-    fs.writeFileSync(out, JSON.stringify({ _doc: `Particle sources read by Haiku (tools/particles-read.mjs, kind "${kind}"), checked by code; x/y centre, w/h size, fractions of the image.`, sources: kept, dropped }, null, 1));
+    fs.writeFileSync(out, JSON.stringify({ _doc: `Particle sources read by Haiku (tools/particles-read.mjs, kind "${kind}"), checked by code; x/y centre, w/h size, fractions of the image; strength 1 faint, 2 normal, 3 bright.`, sources: kept, dropped }, null, 1));
     console.log('ok', done + '/' + total, '$' + spent.toFixed(3), path.basename(img), kept.map((s) => s.type).join(' ') || '(none)', dropped.length ? `dropped ${dropped.length}: ${dropped.map((d) => d.type + ' ' + d.why).join('; ')}` : '');
   }
 }));

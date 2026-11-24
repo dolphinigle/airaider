@@ -98,7 +98,7 @@ canvas.stage, .tile canvas, .pa canvas { width: 100%; height: auto; display: blo
   <div class="tools">
     <label>Pose <select id="a-pose"></select></label>
     <label>Item glow <select id="a-glow"></select></label>
-    <label>Glow <select id="a-gmode"></select></label>
+    <label>Glow look <select id="a-gmode"></select></label>
     <label>Aura <select id="a-aura"></select></label>
     <label>DoT <select id="a-dot"></select></label>
     <label class="toggle"><input type="checkbox" id="a-stun"> stun</label>
@@ -108,7 +108,7 @@ canvas.stage, .tile canvas, .pa canvas { width: 100%; height: auto; display: blo
     <label class="toggle"><input type="checkbox" id="a-src" checked> the sprite's own sources</label>
     <span class="seg">Speed <button class="btn" data-aspeed="0.25" aria-pressed="false">0.25×</button><button class="btn" data-aspeed="1" aria-pressed="true">1×</button></span>
   </div>
-  <p class="note">The glow on the item follows each new frame at once. Its emitter does not snap: on every frame change except the strike, it eases from the old frame's point to the new one over about 80 ms, leaving a faint smear, and what it already emitted keeps drifting where it was. Set the pose to step into the wind-up and the speed to 0.25× to see it. A failed item read gets a body aura instead of the glow. Weak tints the figure and uses the kneel frame where the set has one.</p>
+  <p class="note"><b>The item glow</b> (points 257-259) lights only the glowing part the read gave as circles (an axe's head, a sword's blade, a trident's prongs; never the handle), drawn by the central particle system. Pick the look: an aura around the part, the part itself lit with a shimmer, or both; the old grip-to-end line is there to compare. Turn on "show the read points" to see the circles. The glow follows each new frame at once. Its emitter does not snap: on every frame change except the strike, it eases from the old frame's point to the new one over about 80 ms, leaving a faint smear, and what it already emitted keeps drifting where it was. Set the pose to step into the wind-up and the speed to 0.25× to see it. A failed item read gets a body aura instead of the glow. Weak tints the figure and uses the kneel frame where the set has one.</p>
   <div class="grid" id="att-grid"></div>
 </section>
 

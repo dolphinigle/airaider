@@ -79,7 +79,7 @@
       this.k = (this.S.cm * pxPerCm) / this.fh; this.gx0 = idle.points.ground[0]; this.H = idle.size[1];
       this.force = null; this.loop = opt.loop || { roles: ['idle', 'idle-b'], ms: 520 }; this.lt = Math.random() * 500; this.role = this.loop.roles[0];
       this.lunge = 0; this.kb = 0; this.alpha = 1; this.flash = 0; this.rime = 0; this.wash = -1; this.ghost = false; this.bubble = 0; this.crack = 0;
-      this.st = { dot: null, stun: false, weak: false, mark: false, glow: null, partial: false, aura: null, ring: null, sources: true };
+      this.st = { dot: null, stun: false, weak: false, mark: false, glow: null, look: 'aura', partial: false, aura: null, ring: null, sources: true };
       this.em = {}; this.anc = {}; this.dotEm = null; this.dotEl = null; this.glowEm = null; this.glowEl = null; this.tick = 0; this.t = 0; this.glowA = 0; this.bar = Math.random(); this.barJolt = 0;
       this.onFrame = opt.onFrame || null;
     }
@@ -117,7 +117,13 @@
       if (el && GLOW_EMIT[el]) {
         if (this.glowEl !== el) { const [type, color] = GLOW_EMIT[el]; this.glowEm = Particles.emitters([{ type, x: 0.5, y: 0.5, w: 0.03, h: 0.03, color }]); this.glowEl = el; this.anc.glow = null; }
         const s0 = this.glowEm.sources[0];
-        if (end && it.ok) { if (this.anc.glow && this.anc.glow.off) { this.anc.glow = null; s0.acc = 0; } this.moveEmitter('glow', this.glowEm, this.P(end), changed, strike, dt, EL[el]); }
+        const circ = this.st.look !== 'line' && it && it.glow && it.glow.length ? it.glow : null;
+        const c0 = circ ? [circ.reduce((a, c) => a + c[0] * c[2] * c[2], 0) / circ.reduce((a, c) => a + c[2] * c[2], 0), circ.reduce((a, c) => a + c[1] * c[2] * c[2], 0) / circ.reduce((a, c) => a + c[2] * c[2], 0)] : end;
+        if (end && it.ok) {
+          if (this.anc.glow && this.anc.glow.off) { this.anc.glow = null; s0.acc = 0; }
+          this.moveEmitter('glow', this.glowEm, this.P(c0), changed, strike, dt, EL[el]);
+          if (circ) { const q = Particles.pointInCircles(circ), S = this.H * this.k, a = this.P(q), b = this.P(c0); s0.x += (a[0] - b[0]) / S; s0.y += (a[1] - b[1]) / S; } // the particles rise from anywhere in the circles
+        }
         else { s0.acc = -1; if (this.anc.glow) this.anc.glow.off = true; } // the anchor is hidden on this frame: no new particles
         this.glowEm.step(dt);
       } else this.glowEl = null;
@@ -181,6 +187,11 @@
       if (this.glowA < 0.02 || !this.st.glow) return;
       const it = this.mainItem(F); if (!it) return;
       const end = it[END[it.shape]]; if (!end) return;
+      // the read's circles on the glowing part (points 257-259), drawn by the central particle system; 'line' is the old grip-to-end glow
+      if (this.st.look !== 'line' && it.glow && it.glow.length) {
+        Particles.itemGlow(ctx, img, F.size[0], F.size[1], it.glow, EL[this.st.glow], { look: this.st.look, t: this.t, a: this.glowA, from: it.grip, to: end });
+        return;
+      }
       const col = EL[this.st.glow], W = F.size[0], H = F.size[1], lw = 0.05 * this.fh;
       const g = useScratch(W, H); // a soft capsule along grip -> end (or the end alone), clipped to the sprite's alpha
       g.lineCap = 'round'; g.strokeStyle = col; g.fillStyle = col; g.shadowColor = col; g.shadowBlur = lw;
@@ -250,6 +261,7 @@
         if (it.grip && e) { const a = this.P(it.grip), b = this.P(e); ctx.strokeStyle = col; ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.stroke(); }
         for (const k of ['grip', 'tip', 'head', 'emit', 'face', 'rim', 'strike', 'swing']) if (it[k]) { const p = this.P(it[k]); ctx.fillStyle = k === 'swing' ? '#ffb000' : col; ctx.beginPath(); ctx.arc(p[0], p[1], 4, 0, 7); ctx.fill(); }
         if (e) { const p = this.P(e); ctx.fillStyle = col; ctx.fillText(`${it.slot} ${it.shape}${it.ok ? '' : ' (failed)'}`, p[0] + 6, p[1] - 6); }
+        for (const c of it.glow || []) { const p = this.P(c); ctx.strokeStyle = it.glowFrom === 'read' ? '#ff3fd0' : '#ffd23f'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(p[0], p[1], c[2] * this.k, 0, 7); ctx.stroke(); ctx.lineWidth = 3; } // the glow circles (point 257): magenta read, yellow made by code
       }
       for (const [k, v] of Object.entries(F.points)) {
         if (k.startsWith('_')) continue; const p = this.P(v);
@@ -312,6 +324,7 @@
       if (mat === 'flesh') for (let i = 0; i < n(5); i++) this.p({ kind: 'drop', add: false, x, y, vx: dir * rnd(60, 220) * v0 + rnd(-40, 40), vy: rnd(-200, -40) * v0, g: 900, life: rnd(0.5, 0.8), color: COL.blood, size: rnd(1.8, 3) });
       if (mat === 'bone') { for (let i = 0; i < n(6); i++) this.p({ kind: 'chip', add: false, x, y, vx: dir * rnd(60, 260) * v0 + rnd(-50, 50), vy: rnd(-260, -60) * v0, g: 900, life: rnd(0.5, 0.9), color: '#e8e0c8', size: rnd(3, 5), rot: rnd(0, 6), vr: rnd(-14, 14) }); for (let i = 0; i < n(4); i++) this.p({ kind: 'smoke', add: false, x, y, vx: rnd(-40, 40), vy: rnd(-30, 0), drag: 2, life: rnd(0.6, 1), color: '#cbbfa6', size: rnd(8, 14), a: 0.35, grow: 1.4 }); }
       if (mat === 'stone') { for (let i = 0; i < n(9); i++) { const a = rnd(0, 6.283), v = rnd(200, 500) * v0; this.p({ kind: 'spark', x, y, vx: Math.cos(a) * v + dir * 120, vy: Math.sin(a) * v, g: 500, drag: 2, life: rnd(0.2, 0.4), color: '#ffd9a0', size: 2 }); } for (let i = 0; i < n(6); i++) this.p({ kind: 'chip', add: false, x, y, vx: dir * rnd(40, 200) + rnd(-40, 40), vy: rnd(-220, -40) * v0, g: 900, life: rnd(0.5, 0.9), color: '#8a8278', size: rnd(2, 4), rot: rnd(0, 6), vr: rnd(-10, 10) }); }
+      if (mat === 'spirit') for (let i = 0; i < n(7); i++) this.p({ kind: 'glowp', x, y, vx: dir * rnd(30, 160) + rnd(-50, 50), vy: rnd(-120, -20), drag: 2.5, life: rnd(0.4, 0.8), color: '#bfe6ff', size: rnd(8, 14) }); // a ghost: wisps of pale light, no blood
       if (mat === 'plant') { for (let i = 0; i < n(6); i++) this.p({ kind: 'leaf', add: false, x, y, vx: dir * rnd(40, 180) + rnd(-50, 50), vy: rnd(-200, -60) * v0, g: 260, drag: 2, life: rnd(0.9, 1.4), color: '#6fae4a', size: rnd(4, 6), rot: rnd(0, 6), vr: rnd(-8, 8) }); for (let i = 0; i < n(4); i++) this.p({ kind: 'drop', add: false, x, y, vx: dir * rnd(40, 160), vy: rnd(-160, -40), g: 900, life: rnd(0.5, 0.8), color: '#c8d860', size: 2.2 }); }
       if (mat === 'slime') for (let i = 0; i < n(9); i++) this.p({ kind: 'blob', add: false, x, y, vx: dir * rnd(40, 240) * v0 + rnd(-60, 60), vy: rnd(-260, -60) * v0, g: 900, life: rnd(0.5, 0.9), color: body || '#7fd16a', size: rnd(3, 6) });
     }
@@ -521,7 +534,10 @@
     item = item || FA.items[0] || null;
     const shape = item ? item.shape : 'unarmed', el = cfg.el, storm = el === 'Storm';
     let del;
-    if (CONTACT.has(shape) || shape === 'shield') del = cast && shape === 'natural' ? 'stream' : cast && shape === 'unarmed' ? (storm ? 'instant' : 'bolt') : 'contact';
+    // a cast with no focus and no open hand leaves from the held item's end (an enchanted mace's head, a holy mirror's face; point 257)
+    const fromItem = cast && ['blade', 'haft', 'point', 'flexible', 'shield'].includes(shape);
+    if (fromItem) del = storm ? 'instant' : 'bolt';
+    else if (CONTACT.has(shape) || shape === 'shield') del = cast && shape === 'natural' ? 'stream' : cast && shape === 'unarmed' ? (storm ? 'instant' : 'bolt') : 'contact';
     else if (shape === 'launcher') del = storm ? 'instant' : 'arrow';
     else if (shape === 'thrown') del = 'bomb';
     else del = storm ? 'instant' : 'bolt'; // focus
@@ -631,7 +647,7 @@
           const c = u.P(u.fr('hurt').points.chest, 'hurt'); sc.fx.debris(u.S.material, c[0], c[1], 1, A.f, u.S.body, true);
           if (u.S.material === 'bone' || u.S.material === 'stone') for (let k = 0; k < 8; k++) sc.fx.p({ kind: 'smoke', add: false, x: c[0] + rnd(-30, 30), y: sc.gy - rnd(0, 30), vx: rnd(-40, 40), vy: rnd(-30, -5), drag: 1.5, life: rnd(0.8, 1.3), color: '#b8ada0', size: rnd(10, 16), a: 0.35, grow: 1.4 });
           u.force = u.has('corpse') ? 'corpse' : 'hurt';
-          const pool = p.el === 'Fire' ? '#1a0d06' : { flesh: '#5a0a0e', bone: '#6a6050', stone: '#3a3632', plant: '#8a9a30', slime: u.S.body }[u.S.material];
+          const pool = p.el === 'Fire' ? '#1a0d06' : { flesh: '#5a0a0e', bone: '#6a6050', stone: '#3a3632', plant: '#8a9a30', slime: u.S.body, spirit: '#1c2a36' }[u.S.material];
           sc.fx.decal(u.x, sc.gy, u.figH() * 0.45, pool, 0.75, 6);
           continue;
         }
@@ -740,7 +756,7 @@
   // 2. attachments
   function initAttach() {
     const grid = $('att-grid'), list = Object.values(DATA.sets), tiles = [];
-    sel('a-glow', [['', 'none'], ...Object.keys(EL).map((k) => [k, k])], 'Fire'); sel('a-gmode', [['full', 'grip to end'], ['partial', 'the end only']], 'full');
+    sel('a-glow', [['', 'none'], ...Object.keys(EL).map((k) => [k, k])], 'Fire'); sel('a-gmode', [['aura', 'aura around the glowing part'], ['lit', 'the glowing part lit'], ['both', 'aura and lit'], ['line', 'the old line, grip to end']], 'aura');
     sel('a-aura', [['', 'none'], ['elite', 'elite'], ['boss', 'boss'], ['str', 'Strength buff']], ''); sel('a-dot', [['', 'none'], ...Object.keys(EL).map((k) => [k, k])], '');
     for (const s of list) {
       const d = document.createElement('div'); d.className = 'tile';
@@ -752,7 +768,7 @@
     sel('a-pose', [['idle', 'idle ↔ idle-b'], ['windup', 'idle, into the wind-up and back']], 'windup');
     for (const b of document.querySelectorAll('[data-aspeed]')) b.addEventListener('click', () => { for (const u of tiles) u.sc.speed = +b.dataset.aspeed; document.querySelectorAll('[data-aspeed]').forEach((x) => x.setAttribute('aria-pressed', x === b)); });
     const apply = () => { for (const u of tiles) u.loop = $('a-pose').value === 'windup' ? { roles: ['idle', 'idle-b', 'idle', 'windup'], ms: 520 } : { roles: ['idle', 'idle-b'], ms: 520 };
-      for (const u of tiles) Object.assign(u.st, { glow: $('a-glow').value || null, partial: $('a-gmode').value === 'partial', aura: $('a-aura').value || null, dot: $('a-dot').value || null, stun: $('a-stun').checked, weak: $('a-weak').checked, mark: $('a-mark').checked, ring: $('a-ring').checked ? COL.buff : null, sources: $('a-src').checked }); };
+      for (const u of tiles) Object.assign(u.st, { glow: $('a-glow').value || null, look: $('a-gmode').value, partial: false, aura: $('a-aura').value || null, dot: $('a-dot').value || null, stun: $('a-stun').checked, weak: $('a-weak').checked, mark: $('a-mark').checked, ring: $('a-ring').checked ? COL.buff : null, sources: $('a-src').checked }); };
     for (const id of ['a-pose', 'a-glow', 'a-gmode', 'a-aura', 'a-dot', 'a-stun', 'a-weak', 'a-mark', 'a-ring', 'a-src']) $(id).addEventListener('change', apply);
     apply(); window.__trial.attach = { tiles, apply };
   }

@@ -12,7 +12,8 @@
  * THE EFFECTS HERE ARE STAND-INS: plain canvas 2D with additive glow, to judge placement and timing. When the real game is built,
  * REBUILD THE EFFECTS (how each type looks) at the proper particle system's quality (E-0397's WebGL mock: textured GPU particles,
  * bloom, trails), but KEEP THE SYSTEM: the type list, the read and its prompt, the saved .particles.json sources and the
- * emitters(sources) -> step / draw(box, { dark }) interface.
+ * emitters(sources) -> step / draw(box, { dark }) interface, the strength (faint, normal, bright) and the item glow (itemGlow: circles
+ * on the glowing part of a held item, never its handle; points 257-259).
  * DRAW ORDER (D-1103 point 241): an image's particles draw right above that image's own layer, under anything in front of it:
  *   a room's particles behind the units and curios, a curio's on the curio, a sprite's on the sprite.
  * TWO KINDS (D-1103 point 247): TYPES are SOURCES IN AN IMAGE, found by the cheap vision model and saved with that image (a torch,
@@ -64,14 +65,21 @@
     flock:     { glow: false, area: true,  color: '#1f1f26', label: 'Flock',     sources: 'bats under a roof, crows over a ruin, gulls by the sea',   effect: 'small dark shapes flitting about' },
   };
 
+  // BRIGHTNESS (D-1103 point 259: "yes it should have brightness"): every source has a strength, read with it: 1 faint, 2 normal, 3
+  // bright. The size box already makes a big source glow wider; the strength says how hard it glows or how thick it is, so a small
+  // cursed gem at the centre of a room can blaze while a big brazier smoulders. It scales the glow's opacity and reach and the number of
+  // particles (a missing strength is 2, so older reads still work).
+  const STRENGTH = { 1: { label: 'faint', glow: 0.45, reach: 0.75, rate: 0.5 }, 2: { label: 'normal', glow: 1, reach: 1, rate: 1 }, 3: { label: 'bright', glow: 1.7, reach: 1.35, rate: 1.8 } };
+  const strengthOf = (s) => STRENGTH[s && s.strength] || STRENGTH[2];
+
   const READ_PROMPT = (kind) => [
     `This image is a ${kind} from a 2D side-view fantasy game, drawn in daylight. The game adds animated particle effects on top of it, and needs to know where they come from.`,
     'A labelled grid is drawn over the image: lines every tenth of the width and height, numbered 0 to 10 from the left and from the top. Use it to place things.',
     'List every place in the image that is a clear source of one of these effects (only what is really drawn there; many images have none, and then the list is empty):',
     ...Object.entries(TYPES).map(([k, t]) => `- ${k}: ${t.sources} (${t.effect})`),
     'A living person or creature in the image always gets a slight breath source at the mouth or nose (point 238); one asleep also gets sleep at the head.',
-    'For each source give: type (one of the names above), x and y (its centre) and w and h (its size), all as fractions of the image\'s width and height between 0 and 1 (5 on the grid is 0.5), and color: the colour its light or particles should have, as a hex code. A point source (a torch, a lantern) is small: its box covers only the flame or the lit part. An area source (fireflies over reeds, mist in a gully, leaves under a canopy) covers that area. One source per torch or lantern, at most 12 sources.',
-    'Answer with only JSON, no other text: {"sources":[{"type":"flame","x":0.42,"y":0.31,"w":0.02,"h":0.03,"color":"#ffb35c"}]}',
+    'For each source give: type (one of the names above), x and y (its centre) and w and h (its size), all as fractions of the image\'s width and height between 0 and 1 (5 on the grid is 0.5), color: the colour its light or particles should have, as a hex code, and strength: how strongly it glows or how thick its effect is, 1 faint (a dim ember, a faint rune, a thin wisp of smoke, a few motes), 2 normal (most sources), 3 bright (a roaring bonfire, a blazing relic or crystal that is the centre of the scene, thick billowing smoke). A point source (a torch, a lantern) is small: its box covers only the flame or the lit part. An area source (fireflies over reeds, mist in a gully, leaves under a canopy) covers that area. One source per torch or lantern, at most 12 sources.',
+    'Answer with only JSON, no other text: {"sources":[{"type":"flame","x":0.42,"y":0.31,"w":0.02,"h":0.03,"color":"#ffb35c","strength":2}]}',
   ].join('\n');
 
   // ---------- the renderer ----------
@@ -97,12 +105,14 @@
     // area types keep a fixed population of members; point types spawn
     for (const s of src) {
       const pop = { swarm: 14, haze: 5, fireflies: 16, wisps: 4, water: 22, mist: 5, motes: 18, fungi: 7, frost: 18, rays: 3, flock: 6, lava: 6, glint: 9, flow: 14 }[s.type] || 0;
-      for (let k = 0; k < pop; k++) live.push({ s, x: s.x + (hash(k + s.i * 31) - 0.5) * s.w, y: s.y + (hash(k * 7 + s.i) - 0.5) * s.h, seed: hash(k * 13 + s.i * 3) * 100, age: 0, life: Infinity, fixed: true });
+      const popN = Math.round(pop * Math.min(1.5, strengthOf(s).rate));
+      for (let k = 0; k < popN; k++) live.push({ s, x: s.x + (hash(k + s.i * 31) - 0.5) * s.w, y: s.y + (hash(k * 7 + s.i) - 0.5) * s.h, seed: hash(k * 13 + s.i * 3) * 100, age: 0, life: Infinity, fixed: true });
     }
     const RATE = { fumes: 2.2, swarm: 0, blood: 0.6, debris: 0.5, flame: 10, embers: 7, smoke: 2.5, leaves: 0.5, ash: 2, magic: 2, fungi: 0.6, sparks: 6, steam: 4, petals: 0.6, spores: 1.2, dust: 8, drips: 2, spray: 14, bubbles: 2, snow: 3, shadow: 2.5, hex: 5, arcs: 3, rime: 3, lava: 1, sleep: 0.7, breath: 0.45 };
     function spawn(s) {
       const r = hash(++n), r2 = hash(n * 3.1);
       const p = { s, x: s.x + (r - 0.5) * s.w, y: s.y + (r2 - 0.5) * s.h, age: 0, seed: r * 100 };
+      const sizeK = Math.sqrt(strengthOf(s).reach); // a bright source's particles are a little bigger, a faint one's smaller
       if (s.type === 'flame') Object.assign(p, { y: s.y + s.h * 0.2, vx: (r2 - 0.5) * 0.004, vy: -0.03 - r * 0.02, life: 0.35 + r * 0.25, size: 0.6 + r2 * 0.6 });
       if (s.type === 'embers') Object.assign(p, { vx: (r2 - 0.5) * 0.02, vy: -0.05 - r * 0.05, life: 1.2 + r * 1.2, size: 0.4 + r2 * 0.4 });
       if (s.type === 'smoke') Object.assign(p, { y: s.y - s.h * 0.3, vx: 0.004 + (r2 - 0.5) * 0.006, vy: -0.018 - r * 0.01, life: 4 + r * 2, size: 1 });
@@ -129,13 +139,14 @@
       if (s.type === 'arcs') Object.assign(p, { x: s.x + (r - 0.5) * s.w, y: s.y + (r2 - 0.5) * s.h, x2: s.x + (hash(n * 5.7) - 0.5) * s.w, y2: s.y + (hash(n * 9.3) - 0.5) * s.h, life: 0.12 + r * 0.1, size: 1 });
       if (s.type === 'rime') Object.assign(p, r < 0.5 ? { vx: (r2 - 0.5) * 0.008, vy: -0.008, life: 3 + r * 2, size: 1, vap: true } : { x: s.x, y: s.y, a: r2 * 6.283, rad: 0.6 + r * 0.6, life: 2.5, size: 0.4 });
       if (s.type === 'fungi') Object.assign(p, { vx: (r2 - 0.5) * 0.006, vy: -0.008 - r * 0.006, life: 3 + r * 2, size: 0.4 });
+      if (p.size) p.size *= sizeK;
       live.push(p);
     }
     return {
       sources: src,
       step(dt) {
         t += dt;
-        for (const s of src) { const r = RATE[s.type]; if (!r) continue; s.acc += dt * r * (s.type === 'flame' ? 1 : Math.max(1, Math.sqrt((s.w * s.h) / 0.004))); while (s.acc > 1) { s.acc--; spawn(s); } }
+        for (const s of src) { const r = RATE[s.type]; if (!r) continue; s.acc += dt * r * strengthOf(s).rate * (s.type === 'flame' ? 1 : Math.max(1, Math.sqrt((s.w * s.h) / 0.004))); while (s.acc > 1) { s.acc--; spawn(s); } }
         for (let i = live.length - 1; i >= 0; i--) {
           const p = live[i]; p.age += dt;
           if (p.fixed) continue;
@@ -156,10 +167,12 @@
           const T = TYPES[s.type]; if (!T.glow || s.type === 'fungi') continue;
           const flick = s.type === 'flame' ? 0.85 + 0.15 * Math.sin(t * 17 + s.i) * Math.sin(t * 7.3 + s.i * 2) : s.type === 'magic' || s.type === 'fungi' ? 0.75 + 0.25 * Math.sin(t * 1.6 + s.i) : 1;
           const a = ({ flame: 0.25 + 0.75 * dark, embers: 0.15 + 0.6 * dark, window: 0.9 * dark, magic: 0.3 + 0.6 * dark, fungi: 0.15 + 0.75 * dark, lava: (0.45 + 0.55 * dark) * (0.8 + 0.2 * Math.sin(t * 1.1 + s.i)), sparks: 0.15 + 0.4 * dark, arcs: (0.2 + 0.45 * dark) * (0.6 + 0.4 * Math.abs(Math.sin(t * 9 + s.i))) }[s.type] ?? 0) * flick;
-          if (a <= 0.01) continue;
-          const sp = glowSprite(s.color), R = Math.max(s.w * box.w, s.h * box.h) * (s.type === 'window' ? 1.2 : T.area ? 0.75 : 3.2) + 4 * U * (s.type === 'flame' ? 1 : 0.5);
-          ctx.globalAlpha = Math.min(1, a);
+          const S = strengthOf(s), aS = a * S.glow;
+          if (aS <= 0.01) continue;
+          const sp = glowSprite(s.color), R = (Math.max(s.w * box.w, s.h * box.h) * (s.type === 'window' ? 1.2 : T.area ? 0.75 : 3.2) + 4 * U * (s.type === 'flame' ? 1 : 0.5)) * S.reach;
+          ctx.globalAlpha = Math.min(1, aS);
           if (sp) ctx.drawImage(sp, X(s.x) - R, Y(s.y) - R, R * 2, R * 2);
+          if (aS > 1 && sp) { ctx.globalAlpha = Math.min(1, aS - 1); ctx.drawImage(sp, X(s.x) - R * 0.6, Y(s.y) - R * 0.6, R * 1.2, R * 1.2); } // a bright source's hot core
         }
         // 2. the particles
         for (const p of live) {
@@ -210,6 +223,63 @@
     };
   }
 
+  // THE ITEM GLOW (D-1103 points 257-259): an enchanted or element-converted weapon, tool or focus glows on its glowing part only (the
+  // blade, the axe or hammer head, the spearhead or the trident's prongs, the orb; never the handle, the shaft, the hilt or the hand:
+  // "the axe ones look really weird because the handle also glows"). The sprite read (tools/fx-read.py) gives that part per frame as
+  // circles [x, y, r] in the frame's px (an axe: one big circle on the head; a sword: a row of dots along the blade), and the glow is
+  // the sprite's own pixels inside the circles. Two looks, for the designer to pick (point 258: "they glow either: AROUND the swords
+  // (like aura but only on the sword), or if thats hard just make the blade have effects"):
+  //   aura: those pixels in the colour, blurred out past the blade's edge, so the light hangs around the blade only;
+  //   lit:  those pixels tinted, with a bright shimmer running along the blade from the grip side to the end;
+  //   both: the two together.
+  // The element's particles rise from inside the circles (pointInCircles). The strength (faint, normal, bright) scales it like a source.
+  // ctx is set so that the frame draws at (0, 0, W, H); draw this right after the sprite.
+  const ITEM_GLOW_LOOKS = { aura: 'an aura around the glowing part only', lit: 'the glowing part itself lit, a shimmer running along it', both: 'the aura and the lit part together' };
+  let gA = null, gB = null;
+  function itemGlow(ctx, img, W, H, circles, color, o = {}) {
+    if (!circles || !circles.length || typeof document === 'undefined') return;
+    const look = o.look || 'aura', t = o.t || 0, S = strengthOf(o), A = (o.a ?? 1) * S.glow, pad = Math.ceil(0.2 * H);
+    if (!gA) { gA = document.createElement('canvas'); gB = document.createElement('canvas'); }
+    for (const c of [gA, gB]) { if (c.width < W + 2 * pad) c.width = Math.ceil(W + 2 * pad); if (c.height < H + 2 * pad) c.height = Math.ceil(H + 2 * pad); }
+    const m = gA.getContext('2d'), g = gB.getContext('2d');
+    for (const q of [m, g]) { q.setTransform(1, 0, 0, 1, 0, 0); q.globalCompositeOperation = 'source-over'; q.globalAlpha = 1; q.filter = 'none'; q.clearRect(0, 0, gA.width, gA.height); }
+    // the glowing part: the sprite's own pixels inside the circles, filled with the colour
+    m.translate(pad, pad); m.fillStyle = '#ffffff'; m.beginPath();
+    for (const [x, y, r] of circles) { m.moveTo(x + r, y); m.arc(x, y, r, 0, 7); }
+    m.fill();
+    // a row of dots is one line: neighbouring circles are joined (only the sprite's own pixels between them light up)
+    m.strokeStyle = '#ffffff'; m.lineCap = 'round';
+    for (let i = 1; i < circles.length; i++) { const [xa, ya, ra] = circles[i - 1], [xb, yb, rb] = circles[i]; if (Math.hypot(xb - xa, yb - ya) > 4 * Math.max(ra, rb)) continue; m.lineWidth = 2 * Math.min(ra, rb); m.beginPath(); m.moveTo(xa, ya); m.lineTo(xb, yb); m.stroke(); } m.globalCompositeOperation = 'destination-in'; m.drawImage(img, 0, 0, W, H);
+    m.globalCompositeOperation = 'source-in'; m.fillStyle = color; m.fillRect(-pad, -pad, W + 2 * pad, H + 2 * pad);
+    const pul = 0.85 + 0.15 * Math.sin(t * 2.4);
+    ctx.save(); ctx.globalCompositeOperation = 'lighter';
+    if (look === 'aura' || look === 'both') {
+      // a wide soft halo twice, then a tight one hugging the edge: the light hangs around the part, the part itself stays readable
+      ctx.filter = `blur(${(0.008 * H).toFixed(1)}px)`; ctx.globalAlpha = Math.min(1, 0.8 * A * pul); ctx.drawImage(gA, -pad, -pad); // a hot core, so a thin blade still reads
+      ctx.filter = `blur(${(0.07 * H * S.reach).toFixed(1)}px)`; ctx.globalAlpha = Math.min(1, 0.9 * A * pul); ctx.drawImage(gA, -pad, -pad); ctx.drawImage(gA, -pad, -pad);
+      ctx.filter = `blur(${(0.025 * H * S.reach).toFixed(1)}px)`; ctx.globalAlpha = Math.min(1, 0.7 * A * pul); ctx.drawImage(gA, -pad, -pad);
+      if (A * pul > 1) { ctx.globalAlpha = Math.min(1, A * pul - 1); ctx.drawImage(gA, -pad, -pad); }
+      ctx.filter = 'none';
+    }
+    if (look === 'lit' || look === 'both') {
+      ctx.globalAlpha = Math.min(1, (look === 'both' ? 0.2 : 0.45) * A * pul); ctx.drawImage(gA, -pad, -pad);
+      // the shimmer: a bright band sweeping along the part, from the grip side (o.from) to the end (o.to)
+      const c0 = circles[0], c1 = circles[circles.length - 1];
+      const [x0, y0] = o.from || (circles.length > 1 ? c0 : [c0[0] - c0[2], c0[1]]), [x1, y1] = o.to || (circles.length > 1 ? c1 : [c0[0] + c0[2], c0[1]]);
+      const ph = ((t * 0.6) % 1.4) - 0.2, gr = g.createLinearGradient(x0 + pad, y0 + pad, x1 + pad, y1 + pad), cl = (v) => Math.max(0, Math.min(1, v));
+      gr.addColorStop(0, 'rgba(255,255,255,0)'); gr.addColorStop(cl(ph - 0.18), 'rgba(255,255,255,0)'); gr.addColorStop(cl(ph), 'rgba(255,255,255,0.95)'); gr.addColorStop(cl(ph + 0.18), 'rgba(255,255,255,0)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
+      g.fillStyle = gr; g.fillRect(0, 0, gB.width, gB.height); g.globalCompositeOperation = 'destination-in'; g.drawImage(gA, 0, 0);
+      ctx.globalAlpha = Math.min(1, 0.85 * A); ctx.drawImage(gB, -pad, -pad);
+    }
+    ctx.restore();
+  }
+  // a random point inside the circles, a bigger circle picked more often: where the glow's particles start
+  function pointInCircles(circles, r1 = Math.random(), r2 = Math.random(), r3 = Math.random()) {
+    const tot = circles.reduce((a, c) => a + c[2] * c[2], 0); let u = r1 * tot, c = circles[0];
+    for (const q of circles) { u -= q[2] * q[2]; if (u <= 0) { c = q; break; } }
+    const a = r2 * 6.283, d = Math.sqrt(r3) * c[2] * 0.8; return [c[0] + Math.cos(a) * d, c[1] + Math.sin(a) * d];
+  }
+
   // the quest's weather (points 192, 247-249): code-drawn by the stage, never read by the vision model. Today's stand-ins live in the
   // slice page's stage (rain, fog). A QUEST HAS ONE WEATHER (point 248: "a quest should get ONE weather. a weather can have
   // indoor/outdoor effects. clear is one weather"), the one weather over the whole location (point 249: for quest mods "we probably
@@ -243,7 +313,7 @@
   // A quest mod can set the weather (point 248: "when we add quest mods, it can affect the \"weather\". for example, an AMBUSH mod can
   // guarntee smoky"): its kind, when given, wins over the deal.
   const dealWeather = (locationType, rand, modWeather = null) => { if (modWeather && WEATHER[modWeather]) return modWeather; const k = weatherFor(locationType); return k[Math.min(k.length - 1, Math.floor(rand * k.length))]; };
-  const Particles = { TYPES, WEATHER, COVERS, weatherFor, dealWeather, READ_PROMPT, emitters };
+  const Particles = { TYPES, WEATHER, COVERS, weatherFor, dealWeather, READ_PROMPT, STRENGTH, emitters, ITEM_GLOW_LOOKS, itemGlow, pointInCircles };
   if (typeof module !== 'undefined' && module.exports) module.exports = Particles;
   root.Particles = Particles;
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -250,3 +250,5 @@ Claude's own image spend so far: $0.48 of the $2 cap.
 ## Next
 
 A pilot on the chosen method: 2 location types × 2 enemy types × 10 scenes (under $0.50), on a gallery page. Then step 2, the skill-check places.
+
+**v35, brightness (D-1103 point 259, 2026-11-24):** the read prompt now asks each source's strength (1 faint, 2 normal, 3 bright); `restrength.mjs` reads every room and curio sheet of the 230 LOCATIONs again (2,778 rooms, 1,582 sheets, about $6 on the lean Haiku call, about two hours), keeping the old reads as `<image>.particles-v1.json`, and `bulk.py map` maps the sheets onto the cuts. Log: `bulk/restrength.log`. The slice pages' reads (slice/) keep the old reads (a missing strength draws as normal). Running.
