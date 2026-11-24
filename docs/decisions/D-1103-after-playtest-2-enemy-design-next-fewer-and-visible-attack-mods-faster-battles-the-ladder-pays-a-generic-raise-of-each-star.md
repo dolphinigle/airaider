@@ -426,6 +426,8 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 
 311. **The Warehouse is a tier-1 building.** The designer, verbatim: "warehouse should be a T1 building so you can use the items you get." So its build tier is 1 (was 2, D-0968): it builds at the tier-1 price and its research holds the tier-1 Prestige (2, was 3), so the Inventory and the battle items open from the start.
 
+312. **Every check speaks, with a bit of story.** On the quest player, the designer, verbatim: "missing merc dialogue after completing a skill check. also missing dialogue for attempting a skill check. the dialogue should give the skill check a bit of story or something." Only a hashed half of the nodes spoke (D-0358's `dialogueFraction`), and a passed check spoke after only when picked. Now every check speaks before (the merc stepping up: what they see there and what they will do about it, a small bit of story; the run call's instruction and example) and after (whoever tried it says how it went with that thing); the rest keep the hashed half. With the AI off the stock before line names the curio ("Give me a moment with the jammed winch."). Haiku as the stand-in, five seeds: "Barrel's trapped; I'll slip the catch quietly.", "Strongbox in the ford. I'll haul it up." / "Dug it up. Gold's ours.", "I fumbled that. Won't happen again."
+
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
 Problem now: a foe is a name on its family's one sprite, every foe in a fight alike, the battle mods quest-wide and invisible; an attack has up to 5 mods, most +10% and unfelt, emoji icons; a normal fight about 14 s of fight time, about 21 s watched at 1x (a held beat on every hit).

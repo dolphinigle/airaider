@@ -50,8 +50,8 @@ function beforePrompt(r: RunReq): AiPrompt {
   return { name: 'quest_run', system: [
     `Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad reaches each step listed, about what lies just ahead. ${BUBBLE}`,
     `intro: ${solo ? 'one bubble' : 'one or two bubbles from different mercs'} as the squad sets out, about the quest itself: the place, the foes or the job.`,
-    `${VOICE}${check ? ' For a check, speaker actor is whoever attempts it.' : ''}`,
-    [check ? 'Examples from another quest:' : 'An example from another quest:', 'intro: Lior: Bandits again? Easy money.', 'n1 (room "Forest track": fight with a bandit captain): Lior: Stay close, Isolde.', ...(check ? ['n2 (room "Old mill": Jammed winch, a Crafting check): actor: Give me a moment with this winch.'] : [])].join('\n'),
+    `${VOICE}${check ? ' For a check, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story.' : ''}`,
+    [check ? 'Examples from another quest:' : 'An example from another quest:', 'intro: Lior: Bandits again? Easy money.', 'n1 (room "Forest track": fight with a bandit captain): Lior: Stay close, Isolde.', ...(check ? ['n2 (room "Old mill": Jammed winch, a Crafting check to get past it): actor: Rusted solid. I can free it.'] : [])].join('\n'),
   ].join('\n\n'), user: [...header(r), ...situations].join('\n'), schema: obj(props) };
 }
 
@@ -62,12 +62,13 @@ function afterPrompt(r: RunReq): AiPrompt {
   props.reward = obj(Object.fromEntries(r.party.filter(m => a.alive.includes(m.id)).map(m => [m.id, obj({ end: str })])));
   return { name: 'quest_run', system: [
     `Write speech bubbles for mercenaries on a fantasy quest that has just played out. ${BUBBLE}`,
-    `The lines below say what happened at each step listed. after: ${solo ? 'one bubble' : 'one or two bubbles from different mercs,'} said right after that step, about what just happened there to the speaker or a squadmate.${solo ? '' : ' The second may answer or agree with the first, by first name.'} A merc who went down still talks, hurt; a merc who died says nothing after that.`,
+    `The lines below say what happened at each step listed. after: ${solo ? 'one bubble' : 'one or two bubbles from different mercs,'} said right after that step, about what just happened there to the speaker or a squadmate.${solo ? '' : ' The second may answer or agree with the first, by first name.'} A merc who went down still talks, hurt; a merc who died says nothing after that. After a check, whoever tried it says how it went with that thing.`,
     VOICE,
     'In reward, give each merc alive at the end one end line: what they say on the way home, about the subject the Home talk lines give that merc.',
     ['Examples from another quest:',
       ...(solo ? [] : ["n1 (fight with bandits): won; Isolde went down (injury: cracked rib); Lior dealt the most damage. Lior: Isolde! Stay down, I've got this. / Isolde: Just a rib. I'm fine."]),
       'n2 (room "Old mill": Locked chest, a Roguery check): Umber tried it and failed: the prize is lost, the quest goes on. Umber: Blasted lock. Sorry.',
+      'n3 (room "Cellar": Rotten stair, an Athletics check): Isolde tried it and pulled it off: the way is open. Isolde: Held my weight. Come on.',
       'Home talk, Lior: Isolde taking the most hits. Lior: Thanks for standing in front, Isolde.'].join('\n'),
   ].join('\n\n'), user: [...header(r), ...a.facts, a.end, ...r.party.filter(m => a.talk?.[m.id]).map(m => `Home talk, ${m.id}: ${a.talk![m.id]}.`)].join('\n'), schema: obj(props) };
 }

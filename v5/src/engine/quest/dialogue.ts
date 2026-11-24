@@ -16,20 +16,31 @@ export function dialogueNodes(seed: number, quest: string, count: number): numbe
   return [...earlier.slice(0, Math.max(0, Math.ceil(count * P.quest.dialogueFraction) - 1)), count - 1].sort((a, b) => a - b);
 }
 
+/** D-1103 point 312: every check speaks, before (the merc stepping up) and after (how it went), beside the hashed half of the rest. */
+export function speakingNodes(seed: number, q: { id: string; nodes: readonly { kind: string }[] }): number[] {
+  const n = speakingLength(q), checks = q.nodes.slice(0, n).flatMap((x, i) => (x.kind === 'check' ? [i] : []));
+  return [...new Set([...dialogueNodes(seed, q.id, n), ...checks])].sort((a, b) => a - b);
+}
+/** A check's stock before line when the AI is off: the merc names what they set to (point 312: the check gets a bit of story). */
+const CHECK_BEFORE = ['Let me have a look at {c}.', 'Leave {c} to me.', 'Give me a moment with {c}.', 'I can deal with {c}.', "Cover me. I'll see to {c}."];
+
 /** The before lines' fallbacks (D-0358, D-0599: the plan-time call writes these; the lines after a node are stockAfter's or the
  *  departure call's). Built lazily; a run already holding AI text is never rebuilt. */
 export function ensureDialogue(s: GameState, run: Run): void {
   if (run.dialogue) return;
   const first = run.squad[0] ?? '';
   run.dialogue = {};
-  for (const i of dialogueNodes(s.seed, run.quest.id, speakingLength(run.quest))) {
+  for (const i of speakingNodes(s.seed, run.quest)) {
     const node = run.quest.nodes[i]!, key = `${s.seed}:${run.quest.id}:${i}:voice`;
     const d: EncounterDialogue = node.kind === 'fight'
       ? { before: [{ speaker: first, text: node.boss ? "That's the one we're here for." : hashPick(key, ['Stay close.', 'Here they come.', 'Watch the flank.']) }] }
-      : { before: [{ speaker: 'actor', text: 'Let me try.' }] };
+      : { before: [{ speaker: 'actor', text: checkBefore(key, node.kind === 'check' ? node.place : '') }] };
     run.dialogue[i] = d;
   }
 }
+
+/** "the jammed winch" from a curio's name ("Jammed winch"); with no name, "this". */
+const checkBefore = (key: string, place: string): string => { const c = place ? `the ${place.charAt(0).toLowerCase()}${place.slice(1)}` : 'this'; const t = hashPick(key, CHECK_BEFORE).replace('{c}', c); return t.charAt(0).toUpperCase() + t.slice(1); };
 
 /** D-0599: a merc as the squad calls it: the first name, the full name when a squadmate shares it */
 export function callName(s: GameState, squad: readonly string[], id: string): string {
@@ -41,7 +52,7 @@ const usedUp = (f: NodeFacts): { unit: string; item: string }[] => (f.items ?? [
 /** D-0599: a node speaks after it when it is one of the run's speaking nodes (D-0358), a merc went down there, a check failed or a
  *  once-a-quest item was used up (designer 2026-11-20: items commented on "esp. when they trigger"). */
 export const speaksAfter = (s: GameState, run: Run, f: NodeFacts): boolean =>
-  dialogueNodes(s.seed, run.quest.id, speakingLength(run.quest)).includes(f.index) || !!f.down?.length || (f.kind === 'check' && !f.passed) || !!usedUp(f).length;
+  speakingNodes(s.seed, run.quest).includes(f.index) || !!f.down?.length || f.kind === 'check' || !!usedUp(f).length; // point 312: every check
 /** two facts records alike (the real node played as foreseen) */
 const same = (a: NodeFacts | undefined, b: NodeFacts | undefined): boolean => !!a && !!b && JSON.stringify(a) === JSON.stringify(b);
 
