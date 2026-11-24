@@ -78,7 +78,8 @@ canvas.stage, .tile canvas, .pa canvas { width: 100%; height: auto; display: blo
     <label>Area <select id="b-area"></select></label>
     <label>Weight <select id="b-w"></select></label>
     <label>Ability <select id="b-kind"></select></label>
-    <label>Cast form <select id="b-form"></select></label>
+    <label>Projectile <select id="b-form"></select></label>
+    <label>Effect on enemy <select id="b-fx"></select></label>
   </div>
   <div class="tools">
     <button class="btn primary" id="b-play">Play</button>
@@ -88,6 +89,7 @@ canvas.stage, .tile canvas, .pa canvas { width: 100%; height: auto; display: blo
   <canvas class="stage" id="beat-cv" width="1100" height="440"></canvas>
   <div class="desc" id="b-desc"></div>
   <ul class="rules">
+    <li><b>Three parts</b> (point 269): how the unit animates (its pose pair, a lunge, the swing trail), the projectile (the travel, or none) and the effect on the enemy (the impact's look) are chosen separately and combine freely. The Projectile and Effect on enemy pickers set a cast's two parts; left at "by element", each element's default is used.</li>
     <li><b>Delivery</b> comes from the attacking item's shape: a swing or strike lunges and hits at its reach; a bow shoots an arrow; a thrown item lobs a bomb; a magic focus or an open hand casts a bolt; any Storm shot or cast is an instant zigzag; a mouth cast is a stream. A cast uses the cast frames where the set has them, else its wind-up and attack.</li>
     <li><b>Area</b> (3 targets) plays one big burst over the group, and each target gets only its flash, hurt frame and number, 50 ms apart. An area move does not lunge: a swing or a cast sends a wave along the ground, a bow a volley, Storm a chain, a mouth a cone, a bomb one burst.</li>
     <li><b>Placement</b>: each frame's ground point sits on the walking line. A contact move lunges until its reach (tip, head or strike point on the attack frame) meets the target's front edge with 4% overlap. The swing ribbon runs through the read arc's points and plays only where the read marks the arc as a trail.</li>

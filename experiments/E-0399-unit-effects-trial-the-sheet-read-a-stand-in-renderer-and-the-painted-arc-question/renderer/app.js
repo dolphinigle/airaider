@@ -22,8 +22,11 @@
   };
   // cast forms (D-1103 point 265): each drawn in every element's palette; the form comes from data (the ability or the caster), else the
   // element's default
-  const FORM_DEFAULT = { Fire: 'orb', Frost: 'shards', Storm: 'lightning', Dark: 'beam', Spirit: 'pillar', Physical: 'beam' };
-  const FORM_DEL = { beam: 'beam', orb: 'orb', shards: 'shards', stream: 'jet', pillar: 'pillar', lightning: 'instant' };
+  // an action is three independent parts (point 269): the unit's animation (the pose pair, a lunge, the trail), the projectile (the
+  // travel) and the effect on the enemy (the impact's look); the projectile and the effect each come from data, else the element's default
+  const FORM_DEFAULT = { Fire: 'orb', Frost: 'shards', Storm: 'lightning', Dark: 'beam', Spirit: 'none', Physical: 'beam' };
+  const FORM_DEL = { beam: 'beam', orb: 'orb', shards: 'shards', stream: 'jet', none: 'ontarget', lightning: 'instant' };
+  const EFFECT_DEFAULT = { Spirit: 'pillar' }; // every other element: the element's impact burst
   const SPEED = { arrow: 2400, bolt: 1500, bomb: 1100, wave: 1400, orb: 1150, shards: 2300 }; // stage px a second: a projectile crosses the stage in 150-300 ms
   const DOT_TYPE = { Physical: ['blood', COL.blood], Fire: ['embers', EL.Fire], Frost: ['rime', '#cdeeff'], Storm: ['arcs', '#4a6cf0'], Dark: ['hex', EL.Dark], Spirit: ['magic', EL.Spirit] };
   const GLOW_EMIT = { Fire: ['embers', EL.Fire], Frost: ['rime', '#cdeeff'], Storm: ['arcs', '#4a6cf0'], Dark: ['hex', '#8a3ab0'], Spirit: ['magic', EL.Spirit] };
@@ -767,7 +770,7 @@
     if (castish) del = FORM_DEL[cfg.form || FORM_DEFAULT[el]];
     let shown = del;
     // an area move (point 266): a swing is a cleave (a stomp, a fist or a foot, a ground wave); a cast takes its form
-    if (n > 1) shown = { contact: ['blade', 'haft', 'point', 'flexible', 'natural', 'companion'].includes(shape) ? 'cleave' : 'wave', bolt: 'wave', beam: 'sweep', orb: 'blast', shards: 'shardfan', jet: 'cone', pillar: 'pillar', arrow: 'volley', instant: 'chain', stream: 'cone', bomb: 'bomb' }[del];
+    if (n > 1) shown = { contact: ['blade', 'haft', 'point', 'flexible', 'natural', 'companion'].includes(shape) ? 'cleave' : 'wave', bolt: 'wave', beam: 'sweep', orb: 'blast', shards: 'shardfan', jet: 'cone', ontarget: 'ontarget', arrow: 'volley', instant: 'chain', stream: 'cone', bomb: 'bomb' }[del];
     const end = itemEnd(item);
     const reach = end || [FA.box[2], FA.points.chest[1]];
     const emit = (del === 'stream' ? FA.points.mouth || end : end) || FA.points.handF || FA.points.chest;
@@ -796,14 +799,14 @@
     else if (shown === 'instant') tc = [T + 30];
     else if (shown === 'chain') tc = Ts.map((_, i) => T + 30 + i * 50);
     else if (shown === 'stream' || shown === 'cone' || shown === 'beam' || shown === 'jet') { rel = STREAM[cfg.weight]; tc = Ts.map((_, i) => T + 90 + i * 50); }
-    else if (shown === 'pillar') tc = Ts.map((_, i) => T + 160 + i * 60);
+    else if (shown === 'ontarget') tc = Ts.map((_, i) => T + 160 + i * 60); // no travel: the effect lands on the target
     else if (shown === 'wave') { const x0 = A.P(reach, rA, 0)[0]; tc = Ts.map((u) => T + R * 0.5 + (Math.abs(u.x - u.f * 0.25 * widthT - x0) / SPEED.wave) * 1000); }
     else { kind = shown === 'volley' ? 'arrow' : del === 'bomb' ? 'bomb' : del; const sp = SPEED[kind];
       const tgt = oneShot ? [center] : hits;
       flight = tgt.map((h) => Math.hypot(h[0] - emitS[0], h[1] - emitS[1]) / sp * 1000);
       tc = oneShot ? Ts.map((_, i) => T + R + flight[0] + i * 50) : Ts.map((_, i) => T + R + flight[i] + (fanned ? i * 30 : 0)); }
     const H = HOLD[tier], last = Math.max(...tc), endHold = Math.max(last + H, T + rel), total = endHold + 1000;
-    return { oneShot, fanned, A, Ts, n, rW, rA, item, shape, del, shown, el, cfg, o, tier, T, R, rel, L, lungeNote, hits, emit, emitS, center, tc, H, endHold, total, arc, trailOn, kind, flight, cast, hasCast, reach };
+    return { castish, oneShot, fanned, A, Ts, n, rW, rA, item, shape, del, shown, el, cfg, o, tier, T, R, rel, L, lungeNote, hits, emit, emitS, center, tc, H, endHold, total, arc, trailOn, kind, flight, cast, hasCast, reach };
   }
 
   class Beat {
@@ -830,7 +833,8 @@
         if (p.shown === 'stream' || p.shown === 'cone') fx.streams.push(new Stream(fx, p.el, () => A.P(p.emit, p.rA), p.hits, p.rel / 1000));
         if (p.shown === 'sweep') fx.streams.push(new Beam(fx, p.el, () => A.P(p.emit, p.rA), p.hits, p.rel / 1000, 11 * ws * (A.figH() / 170), 'beam'));
         if (p.shown === 'beam' || p.shown === 'jet') fx.streams.push(new Beam(fx, p.el, () => A.P(p.emit, p.rA), p.hits[0], p.rel / 1000, 11 * ws * (A.figH() / 170), p.shown === 'jet' ? 'stream' : 'beam'));
-        if (p.shown === 'pillar') p.Ts.forEach((u, i) => at(p.tc[i] - 160, () => fx.streams.push(new Pillar(fx, p.el, p.hits[i], sc.gy, 13 * ws * (A.figH() / 170)))));
+        // the effect on the enemy (point 269), independent of the projectile: a pillar from above lands with the hit
+        if ((p.cfg.effect || (p.castish ? EFFECT_DEFAULT[p.el] : null)) === 'pillar') p.Ts.forEach((u, i) => at(Math.max(p.T, p.tc[i] - 160), () => fx.streams.push(new Pillar(fx, p.el, p.hits[i], sc.gy, 13 * ws * (A.figH() / 170)))));
         if (p.shown === 'wave') { const x0 = A.P(p.reach, p.rA, 0)[0]; const far = Math.max(...p.Ts.map((u) => Math.abs(u.x - x0))) + 60; fx.waves.push(waveFx(x0, sc.gy, A.f, far, SPEED.wave, p.el, ws, p.R / 2000)); }
       });
       if (p.kind) { // projectiles leave mid-release and land at contact
@@ -967,10 +971,10 @@
     sel('b-att', setOpts(() => true), 'greenskins'); sel('b-tgt', setOpts((s) => s.kind !== 'painted'), 'm-shield');
     sel('b-el', Object.keys(EL).map((k) => [k, k]), 'Physical'); sel('b-out', Object.keys(OUT).map((k) => [k, k]), 'normal');
     sel('b-ap', [['none', 'none'], ['dot', 'damage over time'], ['stun', 'stun'], ['weaken', 'weaken'], ['mark', 'mark']], 'none');
-    sel('b-area', [['1', '1 target'], ['3', '3 targets (area)']], '1'); sel('b-w', [['light', 'light'], ['normal', 'normal'], ['heavy', 'heavy']], 'normal'); sel('b-kind', [['attack', 'attack'], ['cast', 'cast']], 'attack'); sel('b-form', [['', 'by element (the default)'], ['beam', 'beam'], ['orb', 'orb (fireball)'], ['shards', 'shards'], ['stream', 'stream'], ['pillar', 'pillar from above'], ['lightning', 'lightning']], '');
+    sel('b-area', [['1', '1 target'], ['3', '3 targets (area)']], '1'); sel('b-w', [['light', 'light'], ['normal', 'normal'], ['heavy', 'heavy']], 'normal'); sel('b-kind', [['attack', 'attack'], ['cast', 'cast']], 'attack'); sel('b-form', [['', 'by element (the default)'], ['beam', 'beam'], ['orb', 'orb (fireball)'], ['shards', 'shards'], ['stream', 'stream'], ['none', 'none (lands on the target)'], ['lightning', 'lightning']], ''); sel('b-fx', [['', 'by element (the default)'], ['impact', 'the element\'s impact burst'], ['pillar', 'a pillar from above']], '');
     $('b-auto').checked = !reduceMotion;
     let gap = 0;
-    const cfg = () => ({ el: $('b-el').value, outcome: $('b-out').value, applies: $('b-ap').value, area: +$('b-area').value, weight: $('b-w').value, kind: $('b-kind').value, form: $('b-form').value || null });
+    const cfg = () => ({ el: $('b-el').value, outcome: $('b-out').value, applies: $('b-ap').value, area: +$('b-area').value, weight: $('b-w').value, kind: $('b-kind').value, form: $('b-form').value || null, effect: $('b-fx').value || null });
     const rebuild = () => { buildFight(sc, $('b-att').value, $('b-tgt').value, +$('b-area').value, 0.85, { aL: 250, aR: 860, tR: 700, tL: 400 }); sc.beat = null; sc.fx.clear(); play(); };
     const play = () => {
       for (const u of sc.units) { u.force = null; u.lunge = 0; u.st.dot = null; u.st.stun = false; u.st.weak = false; u.st.mark = false; u.markStamp = undefined; }
@@ -983,7 +987,7 @@
     };
     sc.onStep = (dt) => { if (sc.beat && sc.beat.done) { if ($('b-auto').checked) { gap += dt; if (gap > 0.4) play(); } } };
     for (const id of ['b-att', 'b-tgt', 'b-area']) $(id).addEventListener('change', rebuild);
-    for (const id of ['b-el', 'b-out', 'b-ap', 'b-w', 'b-kind', 'b-form']) $(id).addEventListener('change', play);
+    for (const id of ['b-el', 'b-out', 'b-ap', 'b-w', 'b-kind', 'b-form', 'b-fx']) $(id).addEventListener('change', play);
     $('b-play').addEventListener('click', play);
     for (const b of document.querySelectorAll('[data-speed]')) b.addEventListener('click', () => { for (const s of scenes) if (s.group === 'beat' || s === sc) s.speed = +b.dataset.speed; document.querySelectorAll('[data-speed]').forEach((x) => x.setAttribute('aria-pressed', x === b)); });
     sc.group = 'beat'; rebuild();
