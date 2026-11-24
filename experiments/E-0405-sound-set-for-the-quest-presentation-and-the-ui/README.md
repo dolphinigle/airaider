@@ -29,7 +29,131 @@ What would change our minds: the designer hears that the free packs miss whole f
 - Rerun: `python3 build.py && python3 board.py` (about 35 s).
 - **Round 2 (D-1103 point 294):** `fetch.py <sonniss-all.tsv>` pulls single files out of the Sonniss GDC bundle zips of 2015-2024 by HTTP range requests (the central directory gives each member's local header offset, compressed size and method; stored or raw-deflate), without downloading the bundles. The index of 8,716 audio files across those years is the coordinator's `sonniss-all.tsv` (year, zip URL, size, path), built the same way. 27 candidates were shortlisted by name and size and extracted to `/home/irvan/airaider-assets/sound/sonniss-extra/<year>/<pack>/<file>` (53 MB). `build.py` gained `at_peak` (start just before the loudest 50 ms, for a thunder crack late in a long take) and writes `candidate` and `new_in` on the new rows; `board.py` labels them "candidate A/B/C" and marks their rows "new: pick one".
 
+- **Round 3 (D-1103 point 295), the ambience:** `amb_picks.py` maps 273 named beds to Sonniss recordings (2015-2024 by zip member, 2026 on disk) and gives every LOCATION in `v5/src/engine/data/locations.json` two beds (picked from its name, its rooms and their cover), at most 4 LOCATIONs per bed; and two loops per weather kind. `amb_build.py <sonniss-cd.tsv>` range-fetches only the first ~90 s of each member (a deflated member is inflated as a stream and the download stops once 90 s are out), cuts a 40 s loop from 5 s in (a source-specific start where the opening is known to be off), crossfades the last 2 s into the first 2 s (equal power), normalizes to -24 LUFS with the round-1 limiter, encodes Vorbis q5 stereo 44.1 kHz into `picked/amb/beds/<bed>.ogg` and hard-links it as `picked/amb/<location-dir>/<n>.ogg` and `picked/amb/<weather>/<n>.ogg`; the raw cut is deleted. It writes `ambience.json` (per LOCATION and weather: the takes, their source year, pack and file, loop length, start, loudness, MB fetched; and `shared`, which beds serve several LOCATIONs). `amb_board.py` writes `amb-board.html`, a listening sample (Opus 32 kb/s previews).
+- **Round 4 (D-1103 point 296), measured picks:** `r4_analyze.py` name-shortlists the one-shot library (`/home/irvan/airaider-assets/sound/sonniss-lib/`, 2,206 WAVs), the 2026 bundle, the round-2 extracts and Kenney (725 files across the six events) and measures each from one ffmpeg decode: trimmed length, attack (onset to peak), loudness (max 400 ms RMS, dBFS), spectral flatness (0 tonal, 1 noise), centroid (brightness), low share (energy under 200 Hz), tail share (energy after 0.3 s), centroid and dominant-pitch trends (second half / first half). `r4_peak.py` measures bomb and storm cuts from the loudest moment (the crack's centroid, the body's low share, and a buzz index: max / mean of the first 300 ms spectrum, high for a narrow tonal buzz). The candidates were chosen from the files passing each event's rule, then built through `picks.py` / `build.py` like every take; `r4_final.py` re-measures the files as built (`r4_final.json`).
+
 ## Result
+
+### Round 4: candidates picked by measuring the audio (D-1103 point 296)
+
+The designer, verbatim: "for the A/B/C wait until sonnis done so we have more options, the ones you pick are still kinda weird. same with hit-big". So round 2's candidates are gone. bomb, cast-storm, fail, hit-big and the two cries have 5 candidates each, and the four loot tiers have 4 each. The approved anime cries stay as numbered takes. The set is now **138 files for 89 events (46 candidates)**, and `board.html` is 10.4 MB.
+
+The numbers below come from the built file, the cut the player hears. The current hit-medium (also crit) measures 0.89 s, attack 9 ms, centroid 2,425 Hz, low share 0.08.
+
+| Event | Cand | Source (year, pack / file) | Length | Attack | Flatness | Centroid | Low share | Other |
+|---|---|---|---|---|---|---|---|---|
+| hit-big | **A** | 2015 NoizBoy Hong Kong Action Kit / Seq 2.1 Hit #3 | 0.27 s | 34 ms | 0.001 | 80 Hz | 0.98 | |
+| hit-big | B | 2018 The Chris Alan Hand-to-Hand Combat / Deep Punch 02 | 0.18 s | 26 ms | 0.030 | 383 Hz | 0.92 | |
+| hit-big | C | same pack / Body Slam Floor 08 | 0.44 s | 116 ms | 0.009 | 144 Hz | 0.94 | |
+| hit-big | D | 2020 Shapeforms Hit & Punch / PUNCH_PERCUSSIVE_HEAVY_06 | 0.14 s | 34 ms | 0.003 | 169 Hz | 0.86 | |
+| hit-big | E | 2019 Red Libraries Bodyfall / Dirt M4 Close Hard Impact 10 | 0.55 s | 68 ms | 0.034 | 622 Hz | 0.59 | |
+| bomb | A | 2017 Gamemaster Explosion Sound Pack / explosion_large_08 | 1.19 s | 236 ms | 0.010 | 200 Hz | 0.81 | tail 0.45, buzz 83 |
+| bomb | B | 2024 David Dumais Explosion SFX / Medium Realistic Explosion 15 | 1.18 s | 86 ms | 0.021 | 338 Hz | 0.80 | tail 0.38, buzz 90 |
+| bomb | **C** | 2019 Airborne Sound Battlefield Howitzers / C3 Distant Shot Explode Crack | 1.18 s | 21 ms | 0.001 | 210 Hz | 0.77 | tail 0.31, body low 0.94 |
+| bomb | D | 2017 Gamemaster / explosion_large_no_tail_03 | 1.04 s | 207 ms | 0.006 | 212 Hz | 0.78 | tail 0.24 |
+| bomb | E | 2023 BluezoneCorp Detonation / explosion_mortar_002_01 | 1.15 s | 60 ms | 0.006 | 324 Hz | 0.64 | body low 0.21 (thin) |
+| cast-storm | **A** | 2023 InspectorJ Essentials Thunder / Thunder_Extremely-Close_03 | 1.78 s | 95 ms | 0.001 | 392 Hz | 0.42 | tail 0.64, buzz 92 |
+| cast-storm | B | 2018 Soundrangers Thunder / thunder_mountainous_big_crack_02 | 1.78 s | 61 ms | 0.000 | 388 Hz | 0.35 | loudest crack, buzz 77 |
+| cast-storm | C | 2019 InspectorJ 44.1 General / Thunder_Very-Close_Rain_08 | 1.76 s | 75 ms | 0.000 | 391 Hz | 0.34 | rain under it, buzz 52 |
+| cast-storm | D | 2020 David Dumais Electricity Magic 1 / Magic_Spells_Impact_Electricity25 | 1.79 s | 166 ms | 0.108 | 1,702 Hz | 0.63 | buzz 204: the most tonal, the error-sound risk |
+| cast-storm | E | 2018 Gamemaster Magic and Spell / electric_surge_blast_04 | 1.39 s | 389 ms | 0.201 | 2,342 Hz | 0.39 | a noisy crackle, buzz 75 |
+| fail | A | 2017 Double Trouble Tools and Wood / Old Lock Fiddling | 0.96 s | 368 ms | 0.003 | 910 Hz | 0.19 | a lock rattled that will not turn |
+| fail | B | 2023 InspectorJ RPG Orchestral / Failure_01-10_Ensemble-Small_DRY | 0.95 s | 264 ms | 0.000 | 689 Hz | 0.16 | falls (pitch trend 0.14) |
+| fail | **C** | 2019 3maze Doors / door_big_close_001 | 0.81 s | 128 ms | 0.055 | 695 Hz | 0.81 | dull, falling (centroid trend 0.23) |
+| fail | D | Kenney Impact / impactWood_heavy_000 | 0.31 s | 3 ms | 0.000 | 109 Hz | 1.00 | the dullest thud |
+| fail | E | Kenney RPG / doorClose_4 | 0.58 s | 109 ms | 0.008 | 464 Hz | 0.36 | falls (pitch trend 0.42) |
+| loot-common | **A** | 2019 3maze UI FX / marimba_tone_007 | 0.41 s | 110 ms | 0.000 | 1,682 Hz | 0.00 | one clean tone |
+| loot-common | B | 2026 Cinematic Sound Design UI / Ting Coins | 0.86 s | 51 ms | 0.015 | 1,386 Hz | 0.00 | |
+| loot-common | C | 2023 CB Sound Design Coins / handling_coins_7 | 0.36 s | 114 ms | 0.029 | 11,851 Hz | 0.00 | coins, very bright |
+| loot-common | D | 2019 Shapeforms The Mint / Coins_Drop_Carpet_06 | 0.56 s | 207 ms | 0.028 | 14,465 Hz | 0.00 | coins, very bright |
+| loot-rare | **A** | 2019 The Chris Alan Gliss Bliss / Bell Guitar Gliss Up 01 | 1.53 s | 150 ms | 0.001 | 677 Hz | 0.01 | |
+| loot-rare | B | 2019 InspectorJ Piano Mallet / MetalMallet Gliss Mid Asc (cut 1.6 s) | 1.26 s | 222 ms | 0.013 | 715 Hz | 0.24 | pitch rises (6.0) |
+| loot-rare | C | 2015 Eiravaein Works Start Select / set1 strings ethnic plucked aura | 1.69 s | 455 ms | 0.003 | 954 Hz | 0.01 | pitch rises (1.56) |
+| loot-rare | D | 2026 Sonic Bat Music Boxes / Music Box C 059 | 1.58 s | 74 ms | 0.005 | 1,532 Hz | 0.00 | falls |
+| loot-epic | **A** | 2018 Sounds Visual Flat Design / Ascending Harp Glissando (cut 2.5 s) | 2.40 s | 689 ms | 0.000 | 370 Hz | 0.10 | |
+| loot-epic | B | 2023 CB Sound Design Dreamcatcher / Harp_Glissando_10b (cut 2.5 s) | 2.50 s | 810 ms | 0.000 | 468 Hz | 0.20 | |
+| loot-epic | C | 2026 Sonic Bat Music Boxes / Music Box A 013 | 2.10 s | 36 ms | 0.000 | 1,677 Hz | 0.00 | |
+| loot-epic | D | 2018 CB_Sounddesign Activation UI / Bell_10_b | 1.18 s | 62 ms | 0.000 | 758 Hz | 0.00 | one bell |
+| loot-legendary | **A** | 2023 InspectorJ RPG Orchestral / Discovery_01-03_Organ-A_WET (cut 3.5 s) | 3.49 s | 2,518 ms | 0.000 | 716 Hz | 0.21 | a swell, pitch rises (2.0) |
+| loot-legendary | B | 2019 Airborne Sound Crisis Accents / Hit, Chime, Resonant Hit, Tinkle (cut 3 s) | 2.96 s | 112 ms | 0.001 | 70 Hz | 0.99 | a boom under a chime |
+| loot-legendary | C | 2023 InspectorJ RPG Orchestral / Mystery_01-11_Ensemble-Large_WET (cut 3.5 s) | 3.49 s | 1,868 ms | 0.001 | 533 Hz | 0.50 | falls: reads as mystery |
+| loot-legendary | D | 2024 Mechanical Wave SFX Collection / Metallic Bell 22 (cut 3 s) | 2.76 s | 281 ms | 0.006 | 6,561 Hz | 0.00 | a bright handbell |
+| cry-man | A | 2020 344 Audio Medieval Battle / Male Warrior 2 Scream Shout 3 | 1.12 s | 382 ms | 0.001 | 1,123 Hz | | |
+| cry-man | **B** | 2017 Gamemaster Human Vocalizations / voice_male_b_battle_shout_short_09 | 0.88 s | 132 ms | 0.007 | 1,539 Hz | | short tail (0.27) |
+| cry-man | C | 2016 SoundBits Screams & Shouts 2 / Male_Grunt-Shout_317 | 0.90 s | 605 ms | 0.010 | 1,361 Hz | | |
+| cry-man | D | 2023 344 Audio Screaming / Male Serial Killer Attacking 1 | 0.68 s | 201 ms | 0.006 | 1,324 Hz | | |
+| cry-man | E | 2019 Articulated Sounds Fight Vocalizations / David Grunt Special Power 03 | 1.46 s | 1,210 ms | 0.016 | 1,111 Hz | | a slow build |
+| cry-woman | A | 2020 344 Audio Medieval Battle / Female Warrior 3 Scream Shout 3 | 0.46 s | 285 ms | 0.003 | 1,092 Hz | | |
+| cry-woman | **B** | 2017 Gamemaster Human Vocalizations / voice_female_a_attack_02 | 0.60 s | 121 ms | 0.002 | 1,181 Hz | | |
+| cry-woman | C | 2018 Articulated Sounds Universal Emotes / Ashley Fight Grunt Big 02 | 0.61 s | 343 ms | 0.005 | 1,456 Hz | | |
+| cry-woman | D | 2023 344 Audio Screaming / Female Scream in Pain Wounded 2 (cut 1 s) | 0.98 s | 198 ms | 0.001 | 1,550 Hz | | a pain scream |
+| cry-woman | E | 2019 AudioDesire Voice Pack Emma / Female_Pain_20 | 0.56 s | 257 ms | 0.000 | 1,376 Hz | | a pain cry |
+
+**Claude's picks (bold above), and why:**
+- **hit-big A.** It is the lowest and fullest (centroid 80 Hz against hit-medium's 2,425 Hz; low share 0.98 against 0.08), it is short, and it hits fast.
+- **bomb C.** It has the fastest attack (21 ms), the fullest body (low share 0.94 after the crack) and the shortest tail of the full-bodied takes. B is the realistic runner-up. E is thin.
+- **cast-storm A.** It is a crack followed by a rumble (tail 0.64), with a low buzz index. D is the only narrow-band, tonal one (buzz 204), the profile of the round-1 "error sound".
+- **fail C.** A heavy door shutting (0.81 s, dull, falling, low share 0.81) reads as "the way stays shut". A is the literal "lock will not turn". B is the musical sting.
+- **Loot: common A, rare A, epic A, legendary A.** Length and fullness grow up the tiers: 0.41 s, then 1.5 s, 2.4 s and 3.5 s. All four are tonal (flatness ≤ 0.001). Legendary A is the only one that swells and rises. The brightness rule does not hold: the harp and organ takes are darker (370-716 Hz) than the common marimba (1,682 Hz). Trend measures put only a few takes as clearly rising (rare B and C, legendary A).
+- **Cries: man B, woman B.** One voice each, short (0.88 s and 0.60 s), quick to the peak, adult, not anime. The 344 "Medieval Battle" takes (A) are the most medieval in name but slower to peak.
+
+**Thin spots:**
+- The library has few fantasy reward jingles. The loot tiers lean on harp, marimba, bell and music-box glissandos and two InspectorJ orchestral cues.
+- Women's cries: only three are real battle cries (A to C). D and E are pain cries.
+- Every pick is still unheard; the designer's listen decides.
+
+### Round 3: two ambience loops per LOCATION and per weather (D-1103 point 295)
+
+The designer, verbatim: "ok since its only 17 gb more, lets try 2 per location + 2 per weather. ok go and download all the one shots and those."
+
+**Counts.**
+- **Locations:** 230 LOCATIONs × 2 = 460 location takes, from 264 distinct recordings. 141 recordings serve one LOCATION, 68 serve two, 37 three and 18 four (none more).
+- **Weather:** 10 kinds × 2 = 20 weather takes; `clear` has no layer.
+  - The 5 approved round-1 loops are kept as take 1 and copied as they were: rain, storm, fog, snowfall and cold. Cold takes the approved chimney wind.
+  - 15 weather loops are new: the second takes, plus gloom, sandstorm, ashfall, dusty and smoky.
+- **Loop lengths:** loops are 40 s. 20 beds (38 LOCATION takes) are 17-29 s because their source files are that short; the cave drips, the bridge wind and the steam vent are among them. Four kept weather loops run 18-30 s.
+- **Seams:** all 279 encoded beds were checked. One seam (c_underground_wind) steps slightly above the 99.5th-percentile sample step; it is inaudible on paper (about -38 dBFS).
+- **Loudness:** 27 sparse or peaky loops stay under -24 LUFS, because the limiter takes at most 2 dB. They are cave drips, crackling fires, creaks and a few others.
+- **Fetched:** 14.1 GB in total, against the ~17 GB the designer allowed. About 3.9 GB of that was wasted: one range request (the 2020 zip, near its 4 GB mark) came back as a whole-file 200 and was read in full before the guard existed. The script now refuses any reply that is not a 206 with the right Content-Range. The useful fetch was about 10.2 GB.
+- **Size:** 188 MB in `picked/amb`. The LOCATION and weather files are hard links into `beds/`.
+
+**Reuse (4 LOCATIONs each, the most):**
+- underground wind, hell swarm drone, solemn resonant drone, stone tension drone, tawny owls at night
+- the far and near church bells (2026), the stone entrance-hall room tone, the house wood creaks, the tannery hammer
+- the horse pasture, the bridge wind, the desert canyon, the soft desert day, soft whistling gusts
+- the Ivo campfire (2026), the Stefano Cremona campfire, the Mongolian camp fire
+
+The full map is `ambience.json` → `shared`.
+
+**Licence.** All ambience comes from the Sonniss #GameAudioGDC bundles: 2015 (23 beds), 2016 (17), 2017 (49), 2018 (45), 2019 (30), 2020 (54), 2023 (28), 2024 (16) and 2026 (22). The terms are royalty-free for commercial use, no attribution, no resale as sounds and no AI training.
+
+**Thin spots and weak matches:**
+- **Taverns, markets, festivals:**
+  - There is no medieval crowd. settlement/soldiers and settlement/bandits use a modern English pub crowd, whose words may be heard.
+  - otherworld/bandits (the fey market) uses a Nigerian crowd, and otherworld/slavers (the demon bazaar) a South African one.
+  - settlement/spirits (the festival village) has only birdsong and goats: no music or fair.
+- **Dungeons and castles from modern room tones:**
+  - caves-undercity/vampires and sanctum/greenskins use a neutral basement.
+  - caves-undercity/inquisitors uses a "torture chamber" room tone that includes a light hum.
+  - settlement/cultists, settlement/inquisitors, stronghold/cultists, sanctum/eldritch and sanctum/inquisitors use UK house and flat room tones.
+  - wastes/vampires and stronghold/ensorcelled-thralls use an entrance-hall room tone.
+- **Constructs with modern machines:**
+  - caves-undercity/constructs and stronghold/constructs use a 1945 exciter machine and an air-compressor hall.
+  - waterside/constructs uses a waterworks contact mic.
+- **Volcanoes and fire:** one Ethiopian volcano, the Kilauea lava wind and two designed volcanic drones are spread over mountains/demons, wilderness/demons, wastes/demons, waterside/demons and the dragons.
+- **Desert:** five desert-wind recordings cover the 23 Wastes, most of them three or four times.
+- **Swamps, tar and ooze:** tropical frog choruses, plus a "dry ice bubbling" loop for wilderness/slimes, wastes/slimes and sanctum/slimes.
+- **Off-mood matches:**
+  - wastes/mermen (the dead oasis) uses a lively savanna waterhole.
+  - mountains-frozen-north/plants uses snowy birds plus a geyser.
+  - otherworld/skeletons (the grey shore) uses calm surf plus a death-scene drone.
+- **Otherworld:** it leans on sci-fi-made designed ambiences (Orgallone, Fox Space Ambiences, Galactic Wind), which may read as space.
+- **The Mongolian camp:** it is used 4 times for orc camps and has quiet, distant talk.
+
+**amb-board.html (8.3 MB) is a listening sample, not the whole set.**
+- It holds all 20 weather takes.
+- It holds both takes of 14 LOCATIONs across the 10 types. Seven of them are the thinnest matches above: the volcano, two dungeons, the tar pits, the tavern, the festival and the fey market.
+- The previews are Opus 32 kb/s; the set itself is Vorbis q5. A place and a weather can play together.
 
 ### Round 2: the designer's listen (D-1103 point 294)
 
@@ -103,4 +227,4 @@ Running: the designer's listen on the Quest Sound Board (https://claude.ai/artif
 
 ## Next
 
-The designer picks one of A/B/C in each "new" row (and answers what "hit-big should be hit-medium" means); the unpicked candidates leave `picks.py`, and the final set is recorded before the quest player wires `sounds.json` in.
+The designer picks one of A to E in each "new" row of `board.html` and listens to `amb-board.html`. The unpicked candidates leave `picks.py`; a weak LOCATION bed is swapped in `amb_picks.py` and rebuilt; then the final set is recorded before the quest player wires `sounds.json` and `ambience.json` in.

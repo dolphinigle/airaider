@@ -19,7 +19,7 @@ XF = 2.0  # ambience crossfade, s
 def lic(src):
     if src.startswith('kenney'):
         return 'CC0 1.0 (Kenney, kenney.nl)'
-    if src.startswith('sonniss-extra/'):
+    if src.startswith('sonniss-extra/') or src.startswith('sonniss-lib/'):
         return f'Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle {src.split("/")[1]})'
     return 'Royalty-free, commercial use without attribution (Sonniss #GameAudioGDC bundle 2026)'
 
@@ -143,7 +143,7 @@ def build():
             'section': section, 'event': event, 'file': name, 'source': path, 'license': lic(src), 'seconds': secs,
             'use': use, 'loop': kind == 'amb',
             'vary': {'pitch': [vary[0], vary[1]], 'volume': [vary[2], vary[3]]},
-            **({'candidate': opts['cand'], 'new_in': 'round 2 (D-1103 point 294)'} if 'cand' in opts else {}),
+            **({'candidate': opts['cand'], 'new_in': 'round 4 (D-1103 point 296)' if opts.get('r4') else 'round 2 (D-1103 point 294)'} if 'cand' in opts else {}),
             'lufs_in': round(float(li), 1), 'gain_db': round(float(gain), 1), 'lufs_out': round(float(out_i), 1), **({'held_by_peak': True} if held else {}),
         })
         print(f'{name:28s} {secs:6.2f}s  in {li:6.1f} LUFS  gain {gain:+5.1f} dB  out {out_i:6.1f} {held}')

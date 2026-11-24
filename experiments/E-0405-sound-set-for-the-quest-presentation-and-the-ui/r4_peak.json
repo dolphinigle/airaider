@@ -1,0 +1,896 @@
+{
+ "bomb": [
+  {
+   "label": "2016 Bottle Rocket Fx - Impact Collection / Impact_Boom_Distorted_02.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2016/Bottle Rocket Fx - Impact Collection/Impact_Boom_Distorted_02.wav",
+   "crack_centroid": 260,
+   "crack_flat": 0.036,
+   "body_low": 0.97,
+   "tail_after_0.5": 0.25,
+   "buzz": 89,
+   "attack_ms": 141.0
+  },
+  {
+   "label": "2016 SoundMorph - INTERVENTION / Explosives - Sweetners_07.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2016/SoundMorph - INTERVENTION/Explosives - Sweetners_07.wav",
+   "crack_centroid": 192,
+   "crack_flat": 0.007,
+   "body_low": 0.95,
+   "tail_after_0.5": 0.21,
+   "buzz": 193,
+   "attack_ms": 141.0
+  },
+  {
+   "label": "2017 Bluezone Corporation - War Zone (Designed Explosions) / Bluezone-BC0214-beep-mine-explosion-002.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2017/Bluezone Corporation - War Zone (Designed Explosions)/Bluezone-BC0214-beep-mine-explosion-002.wav",
+   "crack_centroid": 7917,
+   "crack_flat": 0.001,
+   "body_low": 0.81,
+   "tail_after_0.5": 0.81,
+   "buzz": 363,
+   "attack_ms": 1.0
+  },
+  {
+   "label": "2017 Bluezone Corporation - War Zone (Designed Explosions) / Bluezone-BC0214-beep-mine-explosion-007.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2017/Bluezone Corporation - War Zone (Designed Explosions)/Bluezone-BC0214-beep-mine-explosion-007.wav",
+   "crack_centroid": 342,
+   "crack_flat": 0.006,
+   "body_low": 0.96,
+   "tail_after_0.5": 0.54,
+   "buzz": 83,
+   "attack_ms": 282.0
+  },
+  {
+   "label": "2017 Gamemaster Audio -  Explosion Sound Pack / explosion_far_distant_02.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2017/Gamemaster Audio -  Explosion Sound Pack/explosion_far_distant_02.wav",
+   "crack_centroid": 17,
+   "crack_flat": 0.0,
+   "body_low": 1.0,
+   "tail_after_0.5": 0.3,
+   "buzz": 370,
+   "attack_ms": 101.0
+  },
+  {
+   "label": "2017 Gamemaster Audio -  Explosion Sound Pack / explosion_large_08.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2017/Gamemaster Audio -  Explosion Sound Pack/explosion_large_08.wav",
+   "crack_centroid": 337,
+   "crack_flat": 0.02,
+   "body_low": 0.85,
+   "tail_after_0.5": 0.22,
+   "buzz": 84,
+   "attack_ms": 1.0
+  },
+  {
+   "label": "2017 Gamemaster Audio -  Explosion Sound Pack / explosion_large_no_tail_03.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2017/Gamemaster Audio -  Explosion Sound Pack/explosion_large_no_tail_03.wav",
+   "crack_centroid": 348,
+   "crack_flat": 0.015,
+   "body_low": 0.84,
+   "tail_after_0.5": 0.02,
+   "buzz": 203,
+   "attack_ms": 127.0
+  },
+  {
+   "label": "2017 Gamemaster Audio -  Explosion Sound Pack / explosion_med_long_tail_01.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2017/Gamemaster Audio -  Explosion Sound Pack/explosion_med_long_tail_01.wav",
+   "crack_centroid": 251,
+   "crack_flat": 0.006,
+   "body_low": 0.7,
+   "tail_after_0.5": 0.09,
+   "buzz": 267,
+   "attack_ms": 23.0
+  },
+  {
+   "label": "2018 Airborne Sound - Variety 1 Sound Effects / Steam Blast,Tube or Pipe,Distant.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2018/Airborne Sound - Variety 1 Sound Effects/Steam Blast,Tube or Pipe,Distant.wav",
+   "crack_centroid": 4075,
+   "crack_flat": 0.222,
+   "body_low": 0.11,
+   "tail_after_0.5": 0.77,
+   "buzz": 150,
+   "attack_ms": 744.0
+  },
+  {
+   "label": "2018 Gamemaster Audio - Magic and Spell Sounds / electric_surge_blast_04.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2018/Gamemaster Audio - Magic and Spell Sounds/electric_surge_blast_04.wav",
+   "crack_centroid": 5387,
+   "crack_flat": 0.369,
+   "body_low": 0.39,
+   "tail_after_0.5": 0.21,
+   "buzz": 59,
+   "attack_ms": 266.0
+  },
+  {
+   "label": "2018 Gamemaster Audio - Magic and Spell Sounds / water_blast_projectile_spell_03.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2018/Gamemaster Audio - Magic and Spell Sounds/water_blast_projectile_spell_03.wav",
+   "crack_centroid": 947,
+   "crack_flat": 0.066,
+   "body_low": 0.33,
+   "tail_after_0.5": 0.03,
+   "buzz": 99,
+   "attack_ms": 178.0
+  },
+  {
+   "label": "2018 Lukas Tvrdon - Distant Blast / Distant Blast 05.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2018/Lukas Tvrdon - Distant Blast/Distant Blast 05.wav",
+   "crack_centroid": 48,
+   "crack_flat": 0.0,
+   "body_low": 0.82,
+   "tail_after_0.5": 0.23,
+   "buzz": 276,
+   "attack_ms": 24.0
+  },
+  {
+   "label": "2018 Lukas Tvrdon - Distant Blast / Distant Blast 17.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2018/Lukas Tvrdon - Distant Blast/Distant Blast 17.wav",
+   "crack_centroid": 115,
+   "crack_flat": 0.0,
+   "body_low": 0.48,
+   "tail_after_0.5": 0.04,
+   "buzz": 105,
+   "attack_ms": 321.0
+  },
+  {
+   "label": "2018 Lukas Tvrdon - Distant Blast / Distant Blast 26.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2018/Lukas Tvrdon - Distant Blast/Distant Blast 26.wav",
+   "crack_centroid": 86,
+   "crack_flat": 0.0,
+   "body_low": 0.71,
+   "tail_after_0.5": 0.39,
+   "buzz": 155,
+   "attack_ms": 170.0
+  },
+  {
+   "label": "2018 Lukas Tvrdon - Distant Blast / Distant Blast 38.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2018/Lukas Tvrdon - Distant Blast/Distant Blast 38.wav",
+   "crack_centroid": 909,
+   "crack_flat": 0.001,
+   "body_low": 0.39,
+   "tail_after_0.5": 0.46,
+   "buzz": 42,
+   "attack_ms": 151.0
+  },
+  {
+   "label": "2018 Navi Retlav Studio - Impulse Exploration 4 / Black Machine.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2018/Navi Retlav Studio - Impulse Exploration 4/Black Machine.wav",
+   "crack_centroid": 4012,
+   "crack_flat": 0.039,
+   "body_low": 0.07,
+   "tail_after_0.5": 0.47,
+   "buzz": 39,
+   "attack_ms": 5.0
+  },
+  {
+   "label": "2018 Navi Retlav Studio - Impulse Exploration 4 / Duo Sweeper.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2018/Navi Retlav Studio - Impulse Exploration 4/Duo Sweeper.wav",
+   "crack_centroid": 8050,
+   "crack_flat": 0.256,
+   "body_low": 0.03,
+   "tail_after_0.5": 0.5,
+   "buzz": 46,
+   "attack_ms": 1.0
+  },
+  {
+   "label": "2018 Navi Retlav Studio - Impulse Exploration 4 / Paper Dust.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2018/Navi Retlav Studio - Impulse Exploration 4/Paper Dust.wav",
+   "crack_centroid": 3633,
+   "crack_flat": 0.322,
+   "body_low": 0.12,
+   "tail_after_0.5": 0.0,
+   "buzz": 27,
+   "attack_ms": 182.0
+  },
+  {
+   "label": "2018 Navi Retlav Studio - Impulse Exploration 4 / Sweep Phaser.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2018/Navi Retlav Studio - Impulse Exploration 4/Sweep Phaser.wav",
+   "crack_centroid": 6993,
+   "crack_flat": 0.499,
+   "body_low": 0.05,
+   "tail_after_0.5": 0.0,
+   "buzz": 7,
+   "attack_ms": 65.0
+  },
+  {
+   "label": "2018 Sound Spark LLC \u2013 Analog Synth Volume 1 Bleeps, Sweeps and Creeps / Blasts_Synth_Delayed_Oneshot_11.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2018/Sound Spark LLC \u2013 Analog Synth Volume 1 Bleeps, Sweeps and Creeps/Blasts_Synth_Delayed_Oneshot_11.wav",
+   "crack_centroid": 116,
+   "crack_flat": 0.0,
+   "body_low": 0.08,
+   "tail_after_0.5": 0.42,
+   "buzz": 22,
+   "attack_ms": 617.0
+  },
+  {
+   "label": "2018 SoundMorph - Gore / GORE - Head_Explode_6.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2018/SoundMorph - Gore/GORE - Head_Explode_6.wav",
+   "crack_centroid": 1706,
+   "crack_flat": 0.182,
+   "body_low": 0.1,
+   "tail_after_0.5": 0.05,
+   "buzz": 51,
+   "attack_ms": 82.0
+  },
+  {
+   "label": "2018 Soundrangers - Hydrology Underwater / explosion_underwater_blast_04.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2018/Soundrangers - Hydrology Underwater/explosion_underwater_blast_04.wav",
+   "crack_centroid": 80,
+   "crack_flat": 0.0,
+   "body_low": 0.9,
+   "tail_after_0.5": 0.1,
+   "buzz": 481,
+   "attack_ms": 84.0
+  },
+  {
+   "label": "2018 c2caudio \u2013 Sci Fi Audio Samples / Explosion Warped.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2018/c2caudio \u2013 Sci Fi Audio Samples/Explosion Warped.wav",
+   "crack_centroid": 1195,
+   "crack_flat": 0.023,
+   "body_low": 0.52,
+   "tail_after_0.5": 0.35,
+   "buzz": 56,
+   "attack_ms": 177.0
+  },
+  {
+   "label": "2019 344 Audio - Low Frequency Elements / Explosive Hit 10 Filtered, Low End.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2019/344 Audio - Low Frequency Elements/Explosive Hit 10 Filtered, Low End.wav",
+   "crack_centroid": 20,
+   "crack_flat": 0.0,
+   "body_low": 1.0,
+   "tail_after_0.5": 0.12,
+   "buzz": 432,
+   "attack_ms": 29.0
+  },
+  {
+   "label": "2019 Airborne Sound - Battlefield Howitzers / Howitzer,M101,C1,105 mm,Distant,Right Side,Shot,Pound,Thick.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2019/Airborne Sound - Battlefield Howitzers/Howitzer,M101,C1,105 mm,Distant,Right Side,Shot,Pound,Thick.wav",
+   "crack_centroid": 438,
+   "crack_flat": 0.012,
+   "body_low": 0.91,
+   "tail_after_0.5": 0.32,
+   "buzz": 240,
+   "attack_ms": 14.0
+  },
+  {
+   "label": "2019 Airborne Sound - Battlefield Howitzers / Howitzer,M101,C3,105 mm,Distant,Right Side,Shot,Explode,Crack,Sweetener.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2019/Airborne Sound - Battlefield Howitzers/Howitzer,M101,C3,105 mm,Distant,Right Side,Shot,Explode,Crack,Sweetener.wav",
+   "crack_centroid": 436,
+   "crack_flat": 0.005,
+   "body_low": 0.94,
+   "tail_after_0.5": 0.09,
+   "buzz": 209,
+   "attack_ms": 2.0
+  },
+  {
+   "label": "2019 Airborne Sound - Battlefield Howitzers / Howitzer,M101,C3,105 mm,Medium Distant,Right Side,Shot,Firm,Heavy,EQ Version,Soft Attack.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2019/Airborne Sound - Battlefield Howitzers/Howitzer,M101,C3,105 mm,Medium Distant,Right Side,Shot,Firm,Heavy,EQ Version,Soft Attack.wav",
+   "crack_centroid": 258,
+   "crack_flat": 0.005,
+   "body_low": 0.94,
+   "tail_after_0.5": 0.28,
+   "buzz": 200,
+   "attack_ms": 262.0
+  },
+  {
+   "label": "2019 BlueZone - District 10 Mothership Sound Effects / Bluezone_BC0244_explosion_009_01.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2019/BlueZone - District 10 Mothership Sound Effects/Bluezone_BC0244_explosion_009_01.wav",
+   "crack_centroid": 456,
+   "crack_flat": 0.025,
+   "body_low": 0.05,
+   "tail_after_0.5": 0.26,
+   "buzz": 155,
+   "attack_ms": 1.0
+  },
+  {
+   "label": "2019 Federico Soler Fern\ufffdndez - Effective Trailer Booms / Boom 005.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2019/Federico Soler Fern\ufffdndez - Effective Trailer Booms/Boom 005.wav",
+   "crack_centroid": 88,
+   "crack_flat": 0.0,
+   "body_low": 0.95,
+   "tail_after_0.5": 0.15,
+   "buzz": 1359,
+   "attack_ms": 84.0
+  },
+  {
+   "label": "2019 Federico Soler Fern\ufffdndez - Effective Trailer Booms / Boom 036.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2019/Federico Soler Fern\ufffdndez - Effective Trailer Booms/Boom 036.wav",
+   "crack_centroid": 88,
+   "crack_flat": 0.0,
+   "body_low": 0.98,
+   "tail_after_0.5": 0.13,
+   "buzz": 1063,
+   "attack_ms": 126.0
+  },
+  {
+   "label": "2019 Federico Soler Fern\ufffdndez - Effective Trailer Booms / Boom 040.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2019/Federico Soler Fern\ufffdndez - Effective Trailer Booms/Boom 040.wav",
+   "crack_centroid": 78,
+   "crack_flat": 0.0,
+   "body_low": 0.93,
+   "tail_after_0.5": 0.02,
+   "buzz": 542,
+   "attack_ms": 118.0
+  },
+  {
+   "label": "2019 Federico Soler Fern\ufffdndez - Effective Trailer Booms / Boom 091.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2019/Federico Soler Fern\ufffdndez - Effective Trailer Booms/Boom 091.wav",
+   "crack_centroid": 98,
+   "crack_flat": 0.0,
+   "body_low": 0.98,
+   "tail_after_0.5": 0.43,
+   "buzz": 642,
+   "attack_ms": 138.0
+  },
+  {
+   "label": "2020 344 Audio - Conspiracy Theory / Low Boom 3.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2020/344 Audio - Conspiracy Theory/Low Boom 3.wav",
+   "crack_centroid": 76,
+   "crack_flat": 0.0,
+   "body_low": 1.0,
+   "tail_after_0.5": 0.17,
+   "buzz": 1208,
+   "attack_ms": 26.0
+  },
+  {
+   "label": "2020 David Dumais Audio - Magic Sound FX Pack 1 / Magic_Explosion_Short19.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2020/David Dumais Audio - Magic Sound FX Pack 1/Magic_Explosion_Short19.wav",
+   "crack_centroid": 584,
+   "crack_flat": 0.095,
+   "body_low": 0.87,
+   "tail_after_0.5": 0.01,
+   "buzz": 70,
+   "attack_ms": 81.0
+  },
+  {
+   "label": "2020 Matias Vidal Saavedra -Filmmaker Ultimate Sounds / Boom_Hit_01.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2020/Matias Vidal Saavedra -Filmmaker Ultimate Sounds/Boom_Hit_01.wav",
+   "crack_centroid": 117,
+   "crack_flat": 0.0,
+   "body_low": 0.87,
+   "tail_after_0.5": 0.63,
+   "buzz": 718,
+   "attack_ms": 616.0
+  },
+  {
+   "label": "2020 Sound Spark LLC - Electric Arcs and Energy / Electric_Energy_Bit_Erosion_Blast_Powerup_01.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2020/Sound Spark LLC - Electric Arcs and Energy/Electric_Energy_Bit_Erosion_Blast_Powerup_01.wav",
+   "crack_centroid": 809,
+   "crack_flat": 0.083,
+   "body_low": 0.57,
+   "tail_after_0.5": 0.35,
+   "buzz": 439,
+   "attack_ms": 597.0
+  },
+  {
+   "label": "2020 Stefano Cremona - Explosions / BigExplosion02.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2020/Stefano Cremona - Explosions/BigExplosion02.wav",
+   "crack_centroid": 306,
+   "crack_flat": 0.014,
+   "body_low": 0.9,
+   "tail_after_0.5": 0.65,
+   "buzz": 194,
+   "attack_ms": 1118.0
+  },
+  {
+   "label": "2020 Stefano Cremona - Explosions / DeepExplosion02.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2020/Stefano Cremona - Explosions/DeepExplosion02.wav",
+   "crack_centroid": 807,
+   "crack_flat": 0.026,
+   "body_low": 0.95,
+   "tail_after_0.5": 0.37,
+   "buzz": 285,
+   "attack_ms": 75.0
+  },
+  {
+   "label": "2020 Stefano Cremona - Explosions / FarExplosion03.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2020/Stefano Cremona - Explosions/FarExplosion03.wav",
+   "crack_centroid": 19,
+   "crack_flat": 0.0,
+   "body_low": 0.99,
+   "tail_after_0.5": 0.47,
+   "buzz": 232,
+   "attack_ms": 28.0
+  },
+  {
+   "label": "2023 344 Audio - Geophonic Design Vol. 2 / DSGNBoom_Cinematic Hit 2_344 Audio_Geophonic Design Vol 2.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2023/344 Audio - Geophonic Design Vol. 2/DSGNBoom_Cinematic Hit 2_344 Audio_Geophonic Design Vol 2.wav",
+   "crack_centroid": 79,
+   "crack_flat": 0.0,
+   "body_low": 1.0,
+   "tail_after_0.5": 0.54,
+   "buzz": 410,
+   "attack_ms": 82.0
+  },
+  {
+   "label": "2023 344 Audio - Intense Trailer Elements / DSGNBoom_Distorted Hit 07_344 Audio_Intense Trailer Elements.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2023/344 Audio - Intense Trailer Elements/DSGNBoom_Distorted Hit 07_344 Audio_Intense Trailer Elements.wav",
+   "crack_centroid": 617,
+   "crack_flat": 0.056,
+   "body_low": 0.69,
+   "tail_after_0.5": 0.13,
+   "buzz": 47,
+   "attack_ms": 9.0
+  },
+  {
+   "label": "2023 BluezoneCorp - Detonation - Explosion / Bluezone_BC0277_explosion_mortar_002_01.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2023/BluezoneCorp - Detonation - Explosion/Bluezone_BC0277_explosion_mortar_002_01.wav",
+   "crack_centroid": 300,
+   "crack_flat": 0.015,
+   "body_low": 0.21,
+   "tail_after_0.5": 0.07,
+   "buzz": 69,
+   "attack_ms": 67.0
+  },
+  {
+   "label": "2023 BluezoneCorp - Detonation - Explosion / Bluezone_BC0277_weapon_smoke_grenade_launcher_003.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2023/BluezoneCorp - Detonation - Explosion/Bluezone_BC0277_weapon_smoke_grenade_launcher_003.wav",
+   "crack_centroid": 74,
+   "crack_flat": 0.0,
+   "body_low": 0.06,
+   "tail_after_0.5": 0.03,
+   "buzz": 36,
+   "attack_ms": 3.0
+  },
+  {
+   "label": "2023 David Dumais Audio - Magic Sound FX Pack 2 / MagicPack2_WaterExplosions_Explosion2-004.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2023/David Dumais Audio - Magic Sound FX Pack 2/MagicPack2_WaterExplosions_Explosion2-004.wav",
+   "crack_centroid": 464,
+   "crack_flat": 0.027,
+   "body_low": 0.78,
+   "tail_after_0.5": 0.13,
+   "buzz": 132,
+   "attack_ms": 54.0
+  },
+  {
+   "label": "2023 Marek Klemczak - ARTA Cinematic Sound FX Pack / DSGNBoom_Impact Hit_Chef Audio_Cinematic Sound FX_10.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2023/Marek Klemczak - ARTA Cinematic Sound FX Pack/DSGNBoom_Impact Hit_Chef Audio_Cinematic Sound FX_10.wav",
+   "crack_centroid": 1359,
+   "crack_flat": 0.101,
+   "body_low": 0.96,
+   "tail_after_0.5": 0.15,
+   "buzz": 559,
+   "attack_ms": 74.0
+  },
+  {
+   "label": "2024 BluezoneCorp - Modern Cinematic Impact / Bluezone_BC0294_modern_cinematic_impact_boom_003.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2024/BluezoneCorp - Modern Cinematic Impact/Bluezone_BC0294_modern_cinematic_impact_boom_003.wav",
+   "crack_centroid": 93,
+   "crack_flat": 0.0,
+   "body_low": 1.0,
+   "tail_after_0.5": 0.39,
+   "buzz": 232,
+   "attack_ms": 6.0
+  },
+  {
+   "label": "2024 BluezoneCorp - Steampunk Weapon And Textures / Bluezone_BC0296_steampunk_weapon_flare_shot_explosion_003.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2024/BluezoneCorp - Steampunk Weapon And Textures/Bluezone_BC0296_steampunk_weapon_flare_shot_explosion_003.wav",
+   "crack_centroid": 427,
+   "crack_flat": 0.009,
+   "body_low": 0.92,
+   "tail_after_0.5": 0.07,
+   "buzz": 66,
+   "attack_ms": 75.0
+  },
+  {
+   "label": "2024 DavidDumais - Explosion SFX Pack / EXPLReal_Medium Realistic Explosion 15_DDUMAIS_NONE.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2024/DavidDumais - Explosion SFX Pack/EXPLReal_Medium Realistic Explosion 15_DDUMAIS_NONE.wav",
+   "crack_centroid": 933,
+   "crack_flat": 0.064,
+   "body_low": 0.87,
+   "tail_after_0.5": 0.15,
+   "buzz": 85,
+   "attack_ms": 86.0
+  },
+  {
+   "label": "2024 DavidDumais - Explosion SFX Pack / WOODCrsh_Designed Wood Crash And Debris 13_DDUMAIS_NONE.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2024/DavidDumais - Explosion SFX Pack/WOODCrsh_Designed Wood Crash And Debris 13_DDUMAIS_NONE.wav",
+   "crack_centroid": 1550,
+   "crack_flat": 0.114,
+   "body_low": 0.79,
+   "tail_after_0.5": 0.02,
+   "buzz": 61,
+   "attack_ms": 146.0
+  },
+  {
+   "label": "2024 Jake Fielding - Haunted Metal Vol.1 - Cinematic Hits & Impacts / DSGNBoom_Cinematic Metallic Hit, Boom, Trailer, Sub_JF_Haunted Metal Vol 1_02.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2024/Jake Fielding - Haunted Metal Vol.1 - Cinematic Hits & Impacts/DSGNBoom_Cinematic Metallic Hit, Boom, Trailer, Sub_JF_Haunted Metal Vol 1_02.wav",
+   "crack_centroid": 203,
+   "crack_flat": 0.0,
+   "body_low": 0.67,
+   "tail_after_0.5": 0.21,
+   "buzz": 429,
+   "attack_ms": 43.0
+  },
+  {
+   "label": "2024 Jake Fielding - Haunted Metal Vol.1 - Cinematic Hits & Impacts / DSGNBoom_Cinematic Metallic Hit, Boom, Trailer, Sub_JF_Haunted Metal Vol 1_18.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2024/Jake Fielding - Haunted Metal Vol.1 - Cinematic Hits & Impacts/DSGNBoom_Cinematic Metallic Hit, Boom, Trailer, Sub_JF_Haunted Metal Vol 1_18.wav",
+   "crack_centroid": 317,
+   "crack_flat": 0.0,
+   "body_low": 0.37,
+   "tail_after_0.5": 0.35,
+   "buzz": 295,
+   "attack_ms": 96.0
+  },
+  {
+   "label": "2024 Jake Fielding - Haunted Metal Vol.1 - Cinematic Hits & Impacts / DSGNBoom_Cinematic Metallic Hit, Boom, Trailer, Sub_JF_Haunted Metal Vol 1_60.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2024/Jake Fielding - Haunted Metal Vol.1 - Cinematic Hits & Impacts/DSGNBoom_Cinematic Metallic Hit, Boom, Trailer, Sub_JF_Haunted Metal Vol 1_60.wav",
+   "crack_centroid": 275,
+   "crack_flat": 0.0,
+   "body_low": 0.43,
+   "tail_after_0.5": 0.08,
+   "buzz": 128,
+   "attack_ms": 87.0
+  },
+  {
+   "label": "2024 Jake Fielding - Haunted Metal Vol.1 - Cinematic Hits & Impacts / DSGNBoom_Cinematic Metallic Hit, Boom, Trailer, Sub_JF_Haunted Metal Vol 1_78.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2024/Jake Fielding - Haunted Metal Vol.1 - Cinematic Hits & Impacts/DSGNBoom_Cinematic Metallic Hit, Boom, Trailer, Sub_JF_Haunted Metal Vol 1_78.wav",
+   "crack_centroid": 413,
+   "crack_flat": 0.0,
+   "body_low": 0.47,
+   "tail_after_0.5": 0.14,
+   "buzz": 132,
+   "attack_ms": 61.0
+  },
+  {
+   "label": "2024 Mechanical Wave - Cinematic Feel / DSGNBoom_Cinematic Hit_MWSFX_CF 05.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2024/Mechanical Wave - Cinematic Feel/DSGNBoom_Cinematic Hit_MWSFX_CF 05.wav",
+   "crack_centroid": 2313,
+   "crack_flat": 0.156,
+   "body_low": 0.75,
+   "tail_after_0.5": 0.55,
+   "buzz": 176,
+   "attack_ms": 213.0
+  },
+  {
+   "label": "2024 Rogue Waves - Metal Tensions / MUSCStngr_Open String Dive Bomb Down, Whammy bar, Low_RogueWaves_MetalTensions_13.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2024/Rogue Waves - Metal Tensions/MUSCStngr_Open String Dive Bomb Down, Whammy bar, Low_RogueWaves_MetalTensions_13.wav",
+   "crack_centroid": 1051,
+   "crack_flat": 0.003,
+   "body_low": 0.0,
+   "tail_after_0.5": 0.4,
+   "buzz": 384,
+   "attack_ms": 42.0
+  },
+  {
+   "label": "2026 Epic Stock Media - Anime Game/EXPLDsgn_Explosion Small Blast Enemy Death Crunchy Boom Cartoon Noisy Crash Impact Delay 03_ESM_AG.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/Epic Stock Media - Anime Game/EXPLDsgn_Explosion Small Blast Enemy Death Crunchy Boom Cartoon Noisy Crash Impact Delay 03_ESM_AG.wav",
+   "crack_centroid": 1191,
+   "crack_flat": 0.056,
+   "body_low": 0.6,
+   "tail_after_0.5": 0.03,
+   "buzz": 80,
+   "attack_ms": 50.0
+  },
+  {
+   "label": "2026 344 Audio - Air Designed/AEROJet_Blast Off Clean_344 Audio_Air Designed.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/344 Audio - Air Designed/AEROJet_Blast Off Clean_344 Audio_Air Designed.wav",
+   "crack_centroid": 753,
+   "crack_flat": 0.002,
+   "body_low": 0.36,
+   "tail_after_0.5": 0.63,
+   "buzz": 66,
+   "attack_ms": 1077.0
+  },
+  {
+   "label": "2026 Ivo Vicic - Fireworks FX/13 Fireworks_powerful explosions_multiples in a row_near.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/Ivo Vicic - Fireworks FX/13 Fireworks_powerful explosions_multiples in a row_near.wav",
+   "crack_centroid": 432,
+   "crack_flat": 0.001,
+   "body_low": 0.31,
+   "tail_after_0.5": 0.01,
+   "buzz": 180,
+   "attack_ms": 1.0
+  },
+  {
+   "label": "2026 Ivo Vicic - Fireworks FX/02 Fireworks_ explosions_dense_whistles.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/Ivo Vicic - Fireworks FX/02 Fireworks_ explosions_dense_whistles.wav",
+   "crack_centroid": 441,
+   "crack_flat": 0.0,
+   "body_low": 0.35,
+   "tail_after_0.5": 0.06,
+   "buzz": 60,
+   "attack_ms": 2.0
+  },
+  {
+   "label": "2026 Federico Soler - Effective Trailer Booms Vol. 2/EffectiveTrailer_Booms_Vol2_011.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/Federico Soler - Effective Trailer Booms Vol. 2/EffectiveTrailer_Booms_Vol2_011.wav",
+   "crack_centroid": 58,
+   "crack_flat": 0.0,
+   "body_low": 0.99,
+   "tail_after_0.5": 0.6,
+   "buzz": 587,
+   "attack_ms": 8.0
+  },
+  {
+   "label": "2026 Federico Soler - Effective Trailer Booms Vol. 2/EffectiveTrailer_Booms_Vol2_214.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/Federico Soler - Effective Trailer Booms Vol. 2/EffectiveTrailer_Booms_Vol2_214.wav",
+   "crack_centroid": 69,
+   "crack_flat": 0.0,
+   "body_low": 1.0,
+   "tail_after_0.5": 0.38,
+   "buzz": 581,
+   "attack_ms": 10.0
+  },
+  {
+   "label": "2026 Federico Soler - Effective Trailer Booms Vol. 2/EffectiveTrailer_Booms_Vol2_075.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/Federico Soler - Effective Trailer Booms Vol. 2/EffectiveTrailer_Booms_Vol2_075.wav",
+   "crack_centroid": 66,
+   "crack_flat": 0.0,
+   "body_low": 1.0,
+   "tail_after_0.5": 0.09,
+   "buzz": 323,
+   "attack_ms": 35.0
+  }
+ ],
+ "cast-storm": [
+  {
+   "label": "2015 Coll Anderson - Metal Plate / EFX SD Metal plate thunder 01 C.M.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2015/Coll Anderson - Metal Plate/EFX SD Metal plate thunder 01 C.M.wav",
+   "crack_centroid": 81,
+   "crack_flat": 0.0,
+   "body_low": 1.0,
+   "tail_after_0.5": 0.77,
+   "buzz": 645,
+   "attack_ms": 695.0
+  },
+  {
+   "label": "2015 SoundMorph - Bloody Nightmare / Bloody Nightmare - Horror Impacts - LFO Thunder.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2015/SoundMorph - Bloody Nightmare/Bloody Nightmare - Horror Impacts - LFO Thunder.wav",
+   "crack_centroid": 2626,
+   "crack_flat": 0.115,
+   "body_low": 0.98,
+   "tail_after_0.5": 0.45,
+   "buzz": 261,
+   "attack_ms": 160.0
+  },
+  {
+   "label": "2015 Soundopolis - Natures Fury_Thunder / Thunder_Rumble_Mid_Fienup_024.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2015/Soundopolis - Natures Fury_Thunder/Thunder_Rumble_Mid_Fienup_024.wav",
+   "crack_centroid": 131,
+   "crack_flat": 0.0,
+   "body_low": 0.89,
+   "tail_after_0.5": 0.65,
+   "buzz": 464,
+   "attack_ms": 1596.0
+  },
+  {
+   "label": "2016 MatiasMacSD - FEEL TEXTURES VOL 1 / TextureThunderDrum_008.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2016/MatiasMacSD - FEEL TEXTURES VOL 1/TextureThunderDrum_008.wav",
+   "crack_centroid": 2333,
+   "crack_flat": 0.07,
+   "body_low": 0.0,
+   "tail_after_0.5": 0.42,
+   "buzz": 108,
+   "attack_ms": 339.0
+  },
+  {
+   "label": "2018 Gamemaster Audio - Magic and Spell Sounds / electric_surge_blast_04.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2018/Gamemaster Audio - Magic and Spell Sounds/electric_surge_blast_04.wav",
+   "crack_centroid": 5387,
+   "crack_flat": 0.369,
+   "body_low": 0.31,
+   "tail_after_0.5": 0.21,
+   "buzz": 59,
+   "attack_ms": 266.0
+  },
+  {
+   "label": "2018 Soundrangers \u2013 Thunder / thunder_clap_04.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2018/Soundrangers \u2013 Thunder/thunder_clap_04.wav",
+   "crack_centroid": 191,
+   "crack_flat": 0.0,
+   "body_low": 0.71,
+   "tail_after_0.5": 0.43,
+   "buzz": 260,
+   "attack_ms": 160.0
+  },
+  {
+   "label": "2018 Soundrangers \u2013 Thunder / thunder_mountainous_big_crack_02.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2018/Soundrangers \u2013 Thunder/thunder_mountainous_big_crack_02.wav",
+   "crack_centroid": 304,
+   "crack_flat": 0.0,
+   "body_low": 0.16,
+   "tail_after_0.5": 0.26,
+   "buzz": 76,
+   "attack_ms": 52.0
+  },
+  {
+   "label": "2018 Soundrangers \u2013 Thunder / thunder_mountainous_distant_03.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2018/Soundrangers \u2013 Thunder/thunder_mountainous_distant_03.wav",
+   "crack_centroid": 246,
+   "crack_flat": 0.0,
+   "body_low": 0.41,
+   "tail_after_0.5": 0.61,
+   "buzz": 105,
+   "attack_ms": 1048.0
+  },
+  {
+   "label": "2018 Soundrangers \u2013 Thunder / thunder_strike_03.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2018/Soundrangers \u2013 Thunder/thunder_strike_03.wav",
+   "crack_centroid": 495,
+   "crack_flat": 0.0,
+   "body_low": 0.24,
+   "tail_after_0.5": 0.2,
+   "buzz": 65,
+   "attack_ms": 226.0
+  },
+  {
+   "label": "2019 2496SoundEffects - Whoosh Pack 1 / Whoosh Experimental Thunder Roll Off.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2019/2496SoundEffects - Whoosh Pack 1/Whoosh Experimental Thunder Roll Off.wav",
+   "crack_centroid": 217,
+   "crack_flat": 0.0,
+   "body_low": 0.62,
+   "tail_after_0.5": 0.54,
+   "buzz": 115,
+   "attack_ms": 98.0
+  },
+  {
+   "label": "2019 Airborne Sound - Airy Whooshes / Whoosh,Sound Design,Airy,Full,Soft,Shudder,Very Slow,Aftershock.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2019/Airborne Sound - Airy Whooshes/Whoosh,Sound Design,Airy,Full,Soft,Shudder,Very Slow,Aftershock.wav",
+   "crack_centroid": 244,
+   "crack_flat": 0.0,
+   "body_low": 0.9,
+   "tail_after_0.5": 0.07,
+   "buzz": 289,
+   "attack_ms": 282.0
+  },
+  {
+   "label": "2019 InspectorJ - 44.1 General Library / Thunder_Very-Close_Rain_08.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2019/InspectorJ - 44.1 General Library/Thunder_Very-Close_Rain_08.wav",
+   "crack_centroid": 414,
+   "crack_flat": 0.001,
+   "body_low": 0.33,
+   "tail_after_0.5": 0.4,
+   "buzz": 52,
+   "attack_ms": 62.0
+  },
+  {
+   "label": "2019 Invisible - Storm, gale and thunderstorm / rain_shower of rain_steady rain_forest_leaves.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2019/Invisible - Storm, gale and thunderstorm/rain_shower of rain_steady rain_forest_leaves.wav",
+   "crack_centroid": 2354,
+   "crack_flat": 0.183,
+   "body_low": 0.17,
+   "tail_after_0.5": 0.63,
+   "buzz": 10,
+   "attack_ms": 1296.0
+  },
+  {
+   "label": "2019 Invisible - Storm, gale and thunderstorm / thunderstorm_distant_blackbirds_singing_1.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2019/Invisible - Storm, gale and thunderstorm/thunderstorm_distant_blackbirds_singing_1.wav",
+   "crack_centroid": 654,
+   "crack_flat": 0.007,
+   "body_low": 0.85,
+   "tail_after_0.5": 0.19,
+   "buzz": 519,
+   "attack_ms": 129.0
+  },
+  {
+   "label": "2019 Sound Spark LLC \u2013 Metal Hits, Scrapes and Squeaks / Metal_Barrel_Bolt_Lock_Loose_Handling_03.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2019/Sound Spark LLC \u2013 Metal Hits, Scrapes and Squeaks/Metal_Barrel_Bolt_Lock_Loose_Handling_03.wav",
+   "crack_centroid": 5245,
+   "crack_flat": 0.058,
+   "body_low": 0.0,
+   "tail_after_0.5": 0.47,
+   "buzz": 31,
+   "attack_ms": 517.0
+  },
+  {
+   "label": "2019 Sound Spark LLC \u2013 Metal Hits, Scrapes and Squeaks / Metal_Dry_Ice_Spoon_14.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2019/Sound Spark LLC \u2013 Metal Hits, Scrapes and Squeaks/Metal_Dry_Ice_Spoon_14.wav",
+   "crack_centroid": 8322,
+   "crack_flat": 0.072,
+   "body_low": 0.0,
+   "tail_after_0.5": 0.76,
+   "buzz": 47,
+   "attack_ms": 951.0
+  },
+  {
+   "label": "2019 Sound Spark LLC \u2013 Metal Hits, Scrapes and Squeaks / Metal_Large_Sheet_Oscillating_19.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2019/Sound Spark LLC \u2013 Metal Hits, Scrapes and Squeaks/Metal_Large_Sheet_Oscillating_19.wav",
+   "crack_centroid": 365,
+   "crack_flat": 0.0,
+   "body_low": 0.28,
+   "tail_after_0.5": 0.49,
+   "buzz": 110,
+   "attack_ms": 191.0
+  },
+  {
+   "label": "2019 Sound Spark LLC \u2013 Metal Hits, Scrapes and Squeaks / Metal_Sheets_Sledgehammer_Hit_02.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2019/Sound Spark LLC \u2013 Metal Hits, Scrapes and Squeaks/Metal_Sheets_Sledgehammer_Hit_02.wav",
+   "crack_centroid": 1142,
+   "crack_flat": 0.05,
+   "body_low": 0.68,
+   "tail_after_0.5": 0.0,
+   "buzz": 247,
+   "attack_ms": 12.0
+  },
+  {
+   "label": "2020 David Dumais Audio - Electricity Magic 1 / Magic_Spells_Impact_Electricity25.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2020/David Dumais Audio - Electricity Magic 1/Magic_Spells_Impact_Electricity25.wav",
+   "crack_centroid": 2328,
+   "crack_flat": 0.153,
+   "body_low": 0.36,
+   "tail_after_0.5": 0.29,
+   "buzz": 230,
+   "attack_ms": 75.0
+  },
+  {
+   "label": "2020 Sound Spark LLC - Electric Arcs and Energy / Electric_Energy_Bit_Erosion_Blast_Powerup_01.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2020/Sound Spark LLC - Electric Arcs and Energy/Electric_Energy_Bit_Erosion_Blast_Powerup_01.wav",
+   "crack_centroid": 809,
+   "crack_flat": 0.083,
+   "body_low": 0.47,
+   "tail_after_0.5": 0.36,
+   "buzz": 439,
+   "attack_ms": 597.0
+  },
+  {
+   "label": "2023 344 Audio - Screaming / VOXScrm_Male in Shock 4_344 Audio_Screaming.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2023/344 Audio - Screaming/VOXScrm_Male in Shock 4_344 Audio_Screaming.wav",
+   "crack_centroid": 1417,
+   "crack_flat": 0.001,
+   "body_low": 0.0,
+   "tail_after_0.5": 0.0,
+   "buzz": 228,
+   "attack_ms": 169.0
+  },
+  {
+   "label": "2023 InspectorJ - Essentials 01 Thunder / THUN_InsJ_Thunder_Extremely-Close_03.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2023/InspectorJ - Essentials 01 Thunder/THUN_InsJ_Thunder_Extremely-Close_03.wav",
+   "crack_centroid": 256,
+   "crack_flat": 0.002,
+   "body_low": 0.31,
+   "tail_after_0.5": 0.38,
+   "buzz": 110,
+   "attack_ms": 20.0
+  },
+  {
+   "label": "2023 InspectorJ - Essentials 01 Thunder / THUN_InsJ_Thunder_Very-Close_Rain_03.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2023/InspectorJ - Essentials 01 Thunder/THUN_InsJ_Thunder_Very-Close_Rain_03.wav",
+   "crack_centroid": 332,
+   "crack_flat": 0.0,
+   "body_low": 0.34,
+   "tail_after_0.5": 0.52,
+   "buzz": 135,
+   "attack_ms": 294.0
+  },
+  {
+   "label": "2023 Rogue Waves - Druid Magic / ELECZap_Bug zapper zapping, electricity, crackle,_RogueWaves_DruidMagic_37.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-lib/2023/Rogue Waves - Druid Magic/ELECZap_Bug zapper zapping, electricity, crackle,_RogueWaves_DruidMagic_37.wav",
+   "crack_centroid": 10567,
+   "crack_flat": 0.338,
+   "body_low": 0.0,
+   "tail_after_0.5": 0.09,
+   "buzz": 28,
+   "attack_ms": 1.0
+  },
+  {
+   "label": "2026 Epic Stock Media - Public Spaces - Storms Lakes Parks and Rural Nature Exteriors/STORM_Texas Rain Thunder Initial Crash Boom Storm 01 Clap Lightning_ESM_CPS.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/Epic Stock Media - Public Spaces - Storms Lakes Parks and Rural Nature Exteriors/STORM_Texas Rain Thunder Initial Crash Boom Storm 01 Clap Lightning_ESM_CPS.wav",
+   "crack_centroid": 180,
+   "crack_flat": 0.0,
+   "body_low": 0.86,
+   "tail_after_0.5": 0.69,
+   "buzz": 316,
+   "attack_ms": 1147.0
+  },
+  {
+   "label": "2026 Epic Stock Media - AAA Game Character Police Officer/HMNBrth_Police Officer Gasp Vocal Male Shocked Alert 1.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/Epic Stock Media - AAA Game Character Police Officer/HMNBrth_Police Officer Gasp Vocal Male Shocked Alert 1.wav",
+   "crack_centroid": 505,
+   "crack_flat": 0.004,
+   "body_low": 0.48,
+   "tail_after_0.5": 0.0,
+   "buzz": 118,
+   "attack_ms": 51.0
+  },
+  {
+   "label": "2026 Jake Fielding - Interior Wind Rain and Storms/THUN_Interior Thunder Rumble_JF_INT Storm_01.wav",
+   "path": "/home/irvan/airaider-assets/sound/sonniss-gdc2026/Jake Fielding - Interior Wind Rain and Storms/THUN_Interior Thunder Rumble_JF_INT Storm_01.wav",
+   "crack_centroid": 57,
+   "crack_flat": 0.0,
+   "body_low": 1.0,
+   "tail_after_0.5": 0.86,
+   "buzz": 644,
+   "attack_ms": 1034.0
+  }
+ ]
+}
