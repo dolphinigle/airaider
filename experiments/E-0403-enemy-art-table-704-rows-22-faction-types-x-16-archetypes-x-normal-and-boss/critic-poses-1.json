@@ -1,0 +1,1417 @@
+[
+ {
+  "slug": "soldiers",
+  "index": 1,
+  "name": "The Rolling Bastion",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "a rolling wall of oak beams faced with riveted blue-black iron plates, wider than three men, on six iron-shod wheels, rows of iron spikes jutting from its face",
+  "after": "a tall rolling mantlet of oak beams faced with riveted blue-black iron plates, taller than it is wide, a row of narrow eye-slits across its top, on four iron-shod wheels, rows of iron spikes jutting from its face"
+ },
+ {
+  "slug": "soldiers",
+  "index": 1,
+  "name": "The Rolling Bastion",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "its base squat on six iron-shod wheels, the wheels planted, the spiked iron front facing right, the banner across its top timbers, every slit fixed right",
+  "after": "its base squat on four iron-shod wheels, the wheels planted, the spiked iron front facing right, the banner across its top timbers, every slit fixed right"
+ },
+ {
+  "slug": "soldiers",
+  "index": 1,
+  "name": "The Rolling Bastion",
+  "file": "poses",
+  "field": "poses.windup",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "its base braced on six wheels, rolled back a little, the spiked front tipped back, the spikes aimed right, ready to lurch forward",
+  "after": "its base braced on four wheels, rolled back a little, the spiked front tipped back, the spikes aimed right, ready to lurch forward"
+ },
+ {
+  "slug": "soldiers",
+  "index": 1,
+  "name": "The Rolling Bastion",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "a rolling charge to the right on all six wheels, the base low, the whole spiked front lurched forward, the spikes leading, stopping inside the box",
+  "after": "a rolling charge to the right on all four wheels, the base low, the whole spiked front lurched forward, the spikes leading, stopping inside the box"
+ },
+ {
+  "slug": "soldiers",
+  "index": 1,
+  "name": "The Rolling Bastion",
+  "file": "poses",
+  "field": "poses.castWindup",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "its base braced on all six wheels, the spiked front set square to the right, the iron plates locked tight, the slits narrowed",
+  "after": "its base braced on all four wheels, the spiked front set square to the right, the iron plates locked tight, the slits narrowed"
+ },
+ {
+  "slug": "soldiers",
+  "index": 1,
+  "name": "The Rolling Bastion",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "rolling straight at the viewer on its six iron-shod wheels, the spiked front filling the panel, the banner nailed across the top beams, the spikes jutting toward the viewer",
+  "after": "rolling straight at the viewer on its four iron-shod wheels, the spiked front filling the panel, the banner nailed across the top beams, the spikes jutting toward the viewer"
+ },
+ {
+  "slug": "soldiers",
+  "index": 3,
+  "name": "The Iron Ram",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "a roofed timber ram-house on four great iron wheels, its walls hung with wet ox-hides and iron plates, and slung on chains inside it a tree-trunk ram with an iron head shaped like a ram's skull",
+  "after": "a tall, short-bodied roofed timber ram-house, taller than it is long, on four great iron wheels, its walls hung with wet ox-hides and iron plates, and slung on chains inside it a short tree-trunk ram with an iron head shaped like a ram's skull"
+ },
+ {
+  "slug": "soldiers",
+  "index": 8,
+  "name": "Walking scorpion",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell; the boss keeps grandeur by height",
+  "before": "a bolt-thrower of dark oak and blued iron on four long iron-shod timber legs, its bow arms of laminated horn drawn back by a brass winch",
+  "after": "a compact bolt-thrower of dark oak and blued iron perched high on four long iron-shod timber legs, its short stock no longer than it stands tall, its bow arms of laminated horn drawn back by a brass winch"
+ },
+ {
+  "slug": "soldiers",
+  "index": 23,
+  "name": "The Storm Champion",
+  "file": "table",
+  "field": "clothes",
+  "why": "hands: a two-handed weapon (and the Commander's sword and shield) leave no hand for a helm carried under the arm; the helm comes off the gear",
+  "before": "gleaming steel plate with brass edges, a white tabard to the knees, a brass-trimmed half-cape, armoured boots, the helm under one arm",
+  "after": "gleaming steel plate with brass edges, a white tabard to the knees, a brass-trimmed half-cape, armoured boots"
+ },
+ {
+  "slug": "soldiers",
+  "index": 23,
+  "name": "The Storm Champion",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "hands: a two-handed weapon (and the Commander's sword and shield) leave no hand for a helm carried under the arm; the helm comes off the gear",
+  "before": "feet planted apart, the greatsword held upright in his right hand beside him, the helm tucked under his left arm, a towering scornful glare",
+  "after": "feet planted apart, the greatsword held upright in his right hand beside him, the left fist clenched at his side, a towering scornful glare"
+ },
+ {
+  "slug": "soldiers",
+  "index": 23,
+  "name": "The Storm Champion",
+  "file": "poses",
+  "field": "poses.hurt",
+  "why": "hands: a two-handed weapon (and the Commander's sword and shield) leave no hand for a helm carried under the arm; the helm comes off the gear",
+  "before": "rocked back on his left foot, the greatsword swept low in his right hand, the helm clutched under his left arm, the teeth gritted",
+  "after": "rocked back on his left foot, the greatsword swept low in his right hand, the left arm flung out for balance, the teeth gritted"
+ },
+ {
+  "slug": "soldiers",
+  "index": 23,
+  "name": "The Storm Champion",
+  "file": "poses",
+  "field": "poses.cry",
+  "why": "hands: a two-handed weapon (and the Commander's sword and shield) leave no hand for a helm carried under the arm; the helm comes off the gear",
+  "before": "feet planted apart, the greatsword raised upright in his right fist to head height, the helm under his left arm, a scornful shout",
+  "after": "feet planted apart, the greatsword raised upright in his right fist to head height, the left fist clenched, a scornful shout"
+ },
+ {
+  "slug": "soldiers",
+  "index": 23,
+  "name": "The Storm Champion",
+  "file": "poses",
+  "field": "poses.kneel",
+  "why": "hands: a two-handed weapon (and the Commander's sword and shield) leave no hand for a helm carried under the arm; the helm comes off the gear",
+  "before": "down on his right knee, the greatsword planted point-down beside him, the helm under his left arm, a scornful glare right",
+  "after": "down on his right knee, the greatsword planted point-down beside him, the left hand on his knee, a scornful glare right"
+ },
+ {
+  "slug": "soldiers",
+  "index": 23,
+  "name": "The Storm Champion",
+  "file": "poses",
+  "field": "poses.windup",
+  "why": "hands: a two-handed weapon (and the Commander's sword and shield) leave no hand for a helm carried under the arm; the helm comes off the gear",
+  "before": "feet planted apart, the greatsword drawn back upright beside his right shoulder in his right hand, the helm under his left arm",
+  "after": "feet planted apart, the greatsword drawn back upright beside his right shoulder in his right hand, the left fist clenched at his chest"
+ },
+ {
+  "slug": "soldiers",
+  "index": 23,
+  "name": "The Storm Champion",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "hands: a two-handed weapon (and the Commander's sword and shield) leave no hand for a helm carried under the arm; the helm comes off the gear",
+  "before": "a step to the right, the greatsword cut down diagonally one-handed from head height at full reach, the helm under his left arm",
+  "after": "a step to the right, the greatsword cut down diagonally one-handed from head height at full reach, the left arm swung back for balance"
+ },
+ {
+  "slug": "soldiers",
+  "index": 23,
+  "name": "The Storm Champion",
+  "file": "poses",
+  "field": "poses.corpse",
+  "why": "hands: a two-handed weapon (and the Commander's sword and shield) leave no hand for a helm carried under the arm; the helm comes off the gear",
+  "before": "slumped dead on his knees against the greatsword stuck upright, the head bowed, the arms limp, the eyes blank, the helm rolled at his feet",
+  "after": "slumped dead on his knees against the greatsword stuck upright, the head bowed, the arms limp, the eyes blank"
+ },
+ {
+  "slug": "soldiers",
+  "index": 23,
+  "name": "The Storm Champion",
+  "file": "poses",
+  "field": "poses.castWindup",
+  "why": "hands: a two-handed weapon (and the Commander's sword and shield) leave no hand for a helm carried under the arm; the helm comes off the gear",
+  "before": "feet planted apart, the greatsword held upright before his face in his right hand, the helm under his left arm, the eyes closed",
+  "after": "feet planted apart, the greatsword held upright before his face in his right hand, the left hand flat on the blade, the eyes closed"
+ },
+ {
+  "slug": "soldiers",
+  "index": 23,
+  "name": "The Storm Champion",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "hands: a two-handed weapon (and the Commander's sword and shield) leave no hand for a helm carried under the arm; the helm comes off the gear",
+  "before": "a step to the right, the greatsword thrust straight out at full reach in his right hand, pointing at the enemy, the helm under his left arm",
+  "after": "a step to the right, the greatsword thrust straight out at full reach in his right hand, pointing at the enemy, the left fist at his hip"
+ },
+ {
+  "slug": "soldiers",
+  "index": 23,
+  "name": "The Storm Champion",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "hands: a two-handed weapon (and the Commander's sword and shield) leave no hand for a helm carried under the arm; the helm comes off the gear",
+  "before": "a wide power stance, the greatsword planted point-down before him with his right hand on the pommel, the helm under his left arm, the brass chain on his chest, the chin raised at the viewer",
+  "after": "a wide power stance, the greatsword planted point-down before him with his right hand on the pommel, the left fist at his hip, the brass chain on his chest, the chin raised at the viewer"
+ },
+ {
+  "slug": "soldiers",
+  "index": 29,
+  "name": "The Lord Commander",
+  "file": "table",
+  "field": "clothes",
+  "why": "hands: a two-handed weapon (and the Commander's sword and shield) leave no hand for a helm carried under the arm; the helm comes off the gear",
+  "before": "heavy fluted steel plate with brass trim, a long royal-blue cloak, a crowned helm under his arm, armoured boots",
+  "after": "heavy fluted steel plate with brass trim, a long royal-blue cloak, a thin steel circlet on his brow, armoured boots"
+ },
+ {
+  "slug": "soldiers",
+  "index": 29,
+  "name": "The Lord Commander",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "hands: a two-handed weapon (and the Commander's sword and shield) leave no hand for a helm carried under the arm; the helm comes off the gear",
+  "before": "feet planted apart, the tower shield on his left arm before him, the crowned helm under that arm, the sword low in his right hand, a merciless stare",
+  "after": "feet planted apart, the tower shield on his left arm before him, the sword low in his right hand, a merciless stare"
+ },
+ {
+  "slug": "soldiers",
+  "index": 29,
+  "name": "The Lord Commander",
+  "file": "poses",
+  "field": "poses.hurt",
+  "why": "hands: a two-handed weapon (and the Commander's sword and shield) leave no hand for a helm carried under the arm; the helm comes off the gear",
+  "before": "rocked back on his heels, the tower shield jolted aside, the sword swung out wide, the crowned helm clutched under his arm, the jaw tight",
+  "after": "rocked back on his heels, the tower shield jolted aside, the sword swung out wide, the jaw tight"
+ },
+ {
+  "slug": "soldiers",
+  "index": 29,
+  "name": "The Lord Commander",
+  "file": "poses",
+  "field": "poses.cry",
+  "why": "hands: a two-handed weapon (and the Commander's sword and shield) leave no hand for a helm carried under the arm; the helm comes off the gear",
+  "before": "feet planted apart, the tower shield braced, the sword raised upright in his right fist to head height, the crowned helm under his arm, a cold command",
+  "after": "feet planted apart, the tower shield braced, the sword raised upright in his right fist to head height, a cold command"
+ },
+ {
+  "slug": "soldiers",
+  "index": 29,
+  "name": "The Lord Commander",
+  "file": "poses",
+  "field": "poses.kneel",
+  "why": "hands: a two-handed weapon (and the Commander's sword and shield) leave no hand for a helm carried under the arm; the helm comes off the gear",
+  "before": "down on his right knee, the tower shield planted upright before him, the sword across his thigh, the crowned helm under his arm, glaring right",
+  "after": "down on his right knee, the tower shield planted upright before him, the sword across his thigh, glaring right"
+ },
+ {
+  "slug": "soldiers",
+  "index": 29,
+  "name": "The Lord Commander",
+  "file": "poses",
+  "field": "poses.windup",
+  "why": "hands: a two-handed weapon (and the Commander's sword and shield) leave no hand for a helm carried under the arm; the helm comes off the gear",
+  "before": "feet planted apart, the tower shield before him, the sword drawn back upright beside his right shoulder, the crowned helm under his arm",
+  "after": "feet planted apart, the tower shield before him, the sword drawn back upright beside his right shoulder"
+ },
+ {
+  "slug": "soldiers",
+  "index": 29,
+  "name": "The Lord Commander",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "hands: a two-handed weapon (and the Commander's sword and shield) leave no hand for a helm carried under the arm; the helm comes off the gear",
+  "before": "a measured step to the right, the tower shield to his chest, the sword swept level past its edge at full reach, the crowned helm under his arm",
+  "after": "a measured step to the right, the tower shield to his chest, the sword swept level past its edge at full reach"
+ },
+ {
+  "slug": "soldiers",
+  "index": 29,
+  "name": "The Lord Commander",
+  "file": "poses",
+  "field": "poses.castWindup",
+  "why": "hands: a two-handed weapon (and the Commander's sword and shield) leave no hand for a helm carried under the arm; the helm comes off the gear",
+  "before": "feet planted apart, the sword held upright before his face in salute, the tower shield at his side, the crowned helm under his arm",
+  "after": "feet planted apart, the sword held upright before his face in salute, the tower shield at his side"
+ },
+ {
+  "slug": "soldiers",
+  "index": 29,
+  "name": "The Lord Commander",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "hands: a two-handed weapon (and the Commander's sword and shield) leave no hand for a helm carried under the arm; the helm comes off the gear",
+  "before": "feet planted apart, the sword raised up and forward at full reach to the right, the tower shield braced, the crowned helm under his arm",
+  "after": "feet planted apart, the sword raised up and forward at full reach to the right, the tower shield braced"
+ },
+ {
+  "slug": "soldiers",
+  "index": 29,
+  "name": "The Lord Commander",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "hands: a two-handed weapon (and the Commander's sword and shield) leave no hand for a helm carried under the arm; the helm comes off the gear",
+  "before": "a slow step forward behind the tower shield turned at an angle toward the viewer, the long sword held low and level at his right side, the crowned helm under his left arm, the cloak spread",
+  "after": "a slow step forward behind the tower shield turned at an angle toward the viewer, the long sword held low and level at his right side, the circlet under his left arm, the cloak spread"
+ },
+ {
+  "slug": "soldiers",
+  "index": 29,
+  "name": "The Lord Commander",
+  "file": "poses",
+  "field": "poses.corpse",
+  "why": "hands: a two-handed weapon (and the Commander's sword and shield) leave no hand for a helm carried under the arm; the helm comes off the gear",
+  "before": "slumped dead on his knees behind the tower shield planted upright, the head bowed against it, the eyes blank, the sword and crowned helm at his feet",
+  "after": "slumped dead on his knees behind the tower shield planted upright, the head bowed against it, the eyes blank, the sword at his feet"
+ },
+ {
+  "slug": "soldiers",
+  "index": 29,
+  "name": "The Lord Commander",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "hands: a two-handed weapon (and the Commander's sword and shield) leave no hand for a helm carried under the arm; the helm comes off the gear",
+  "before": "a slow step forward behind the tower shield turned at an angle toward the viewer, the long sword held low and level at his right side, the circlet under his left arm, the cloak spread",
+  "after": "a slow step forward behind the tower shield turned at an angle toward the viewer, the long sword held low and level at his right side, the cloak spread"
+ },
+ {
+  "slug": "soldiers",
+  "index": 23,
+  "name": "The Storm Champion",
+  "file": "poses",
+  "field": "held",
+  "why": "hands: the helm comes off the gear",
+  "before": [
+   "greatsword",
+   "helm"
+  ],
+  "after": [
+   "greatsword"
+  ]
+ },
+ {
+  "slug": "inquisitors",
+  "index": 3,
+  "name": "The Lord Executioner",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon upright at most ~1.3x the figure); the boss keeps grandeur by height",
+  "before": "a great executioner's axe with a blade the size of a door, held in both hands",
+  "after": "a great executioner's axe with a broad crescent blade as long as his forearm on a haft as tall as his chest, held in both hands"
+ },
+ {
+  "slug": "inquisitors",
+  "index": 3,
+  "name": "The Lord Executioner",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon upright at most ~1.3x the figure); the boss keeps grandeur by height",
+  "before": "feet planted wide, the executioner's axe stood upright beside him, its door-sized blade at his shoulder, his right hand on the haft, a relishing glare",
+  "after": "feet planted wide, the executioner's axe stood upright beside him, its broad blade at his shoulder, his right hand on the haft, a relishing glare"
+ },
+ {
+  "slug": "inquisitors",
+  "index": 3,
+  "name": "The Lord Executioner",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon upright at most ~1.3x the figure); the boss keeps grandeur by height",
+  "before": "standing over the viewer with the executioner's axe raised high in both hands, the door-sized blade above his head, the belly and chest square to the viewer, the feet wide",
+  "after": "standing over the viewer with the executioner's axe raised high in both hands, the broad blade above his head, the belly and chest square to the viewer, the feet wide"
+ },
+ {
+  "slug": "tribesmen",
+  "index": 1,
+  "name": "The Living Rampart",
+  "file": "table",
+  "field": "body",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon upright at most ~1.3x the figure); the boss keeps grandeur by height",
+  "before": "a massive low-slung lizard as long as a hut, a rough hide of olive and slate scales, thick bony plates along its back and flanks, four pillar legs with hooked claws",
+  "after": "a massive thick-set lizard, short-bodied and high-shouldered, no longer than it stands tall, a rough hide of olive and slate scales, thick bony plates along its back and flanks, four pillar legs with hooked claws"
+ },
+ {
+  "slug": "tribesmen",
+  "index": 31,
+  "name": "The Lord of Talons",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon upright at most ~1.3x the figure); the boss keeps grandeur by height",
+  "before": "a terror bird taller than a man at his side, a hooked beak and taloned feet, and a bone-tipped goad",
+  "after": "a terror bird as tall as his shoulder close at his side, a hooked beak and taloned feet, and a bone-tipped goad"
+ },
+ {
+  "slug": "vampires",
+  "index": 31,
+  "name": "The Lord of the Belfry",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon upright at most ~1.3x the figure); the boss keeps grandeur by height; it also stood behind the body",
+  "before": "a monstrous bat towering behind him with wings wider than a cart, and a long iron crook",
+  "after": "a monstrous bat as tall as he is hunched close beside him with its great wings folded, and a long iron crook"
+ },
+ {
+  "slug": "skeletons",
+  "index": 9,
+  "name": "The Wall-Gunner",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon upright at most ~1.3x the figure); the boss keeps grandeur by height",
+  "before": "a huge wall-gun twice its length, a long iron barrel on a walnut stock",
+  "after": "a heavy wall-gun a little taller than itself, a long iron barrel on a walnut stock"
+ },
+ {
+  "slug": "skeletons",
+  "index": 31,
+  "name": "The Huntmaster of the Dead",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon upright at most ~1.3x the figure); the boss keeps grandeur by height",
+  "before": "a long boar spear in its right hand; at its side a skeletal sabre-toothed cat the size of a horse, ghost-fire in its ribs",
+  "after": "a long boar spear in its right hand; at its side a skeletal sabre-toothed cat whose skull reaches its chest, ghost-fire in its ribs"
+ },
+ {
+  "slug": "demons",
+  "index": 31,
+  "name": "The Dragonkin Summoner",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon upright at most ~1.3x the figure); the boss keeps grandeur by height",
+  "before": "a staff of black iron in his right hand; at his side a winged fiend twice his height, its wings half spread",
+  "after": "a staff of black iron in his right hand; at his side a winged fiend as tall as he is, crouched close, its wings folded"
+ },
+ {
+  "slug": "demons",
+  "index": 31,
+  "name": "The Dragonkin Summoner",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon upright at most ~1.3x the figure); the boss keeps grandeur by height",
+  "before": "feet apart, the iron staff held upright in his right hand beside him, the winged fiend crouched low at his side with its wings folded, its head above his horns",
+  "after": "feet apart, the iron staff held upright in his right hand beside him, the winged fiend crouched low at his side with its wings folded, its head at his shoulder"
+ },
+ {
+  "slug": "eldritch",
+  "index": 31,
+  "name": "The Shepherd of Spawn",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon upright at most ~1.3x the figure); the boss keeps grandeur by height",
+  "before": "a tall crook of whalebone in his right hand; at his side a tentacled horror twice his height with a single great eye",
+  "after": "a tall crook of whalebone in his right hand; at his side a tentacled horror as tall as he is, hunched close, with a single great eye"
+ },
+ {
+  "slug": "spirits",
+  "index": 2,
+  "name": "Mossback aurochs spirit",
+  "file": "table",
+  "field": "body",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close); a four-legged body made short and high so it fits a tall cell",
+  "before": "a colossal wild bull spirit standing on four legs, a hump of moss and bark over its shoulders, a deep chest, hide of dark bark brown with jade light in the cracks",
+  "after": "a stocky wild bull spirit standing on four legs, short-bodied and high at the shoulder, its head carried high, a hump of moss and bark over its shoulders, a deep chest, hide of dark bark brown with jade light in the cracks"
+ },
+ {
+  "slug": "spirits",
+  "index": 4,
+  "name": "Lynx spirit",
+  "file": "table",
+  "field": "body",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close); a four-legged body made short and high so it fits a tall cell",
+  "before": "a big lynx spirit standing on four legs, a long, panther-lean body of rippling muscle, glossy fur of birch-white and leaf-green dapples, long claws of pale wood",
+  "after": "a big lynx spirit standing on four long legs, a short, compact body of rippling muscle high at the shoulder, glossy fur of birch-white and leaf-green dapples, long claws of pale wood"
+ },
+ {
+  "slug": "spirits",
+  "index": 4,
+  "name": "Lynx spirit",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close); a four-legged body made short and high so it fits a tall cell",
+  "before": "crouched low on its four paws, the long body tense, the pale wooden claws out, the tufted ears forward, the eyes fixed right",
+  "after": "crouched low on its four paws, the compact body tense, the pale wooden claws out, the tufted ears forward, the eyes fixed right"
+ },
+ {
+  "slug": "spirits",
+  "index": 25,
+  "name": "The White Stag",
+  "file": "table",
+  "field": "body",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close); a four-legged body made short and high so it fits a tall cell",
+  "before": "a great white stag spirit on four long slender legs, a powerful, graceful body of glossy birch-white fur, a deep chest, a mane of pale moss at the throat",
+  "after": "a great white stag spirit on four long slender legs, a short, powerful, graceful body of glossy birch-white fur, a deep chest, a mane of pale moss at the throat"
+ },
+ {
+  "slug": "spirits",
+  "index": 25,
+  "name": "The White Stag",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close); a four-legged body made short and high so it fits a tall cell",
+  "before": "its great antlers hung with jade bells",
+  "after": "its tall upswept antlers, no wider than its shoulders, hung with jade bells"
+ },
+ {
+  "slug": "spirits",
+  "index": 25,
+  "name": "The White Stag",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close); a four-legged body made short and high so it fits a tall cell",
+  "before": "standing on its four slender legs, the head high, the vast antlers hung with jade bells, the moss mane at the throat, the eyes turned right",
+  "after": "standing on its four slender legs, the head high, the tall antlers hung with jade bells, the moss mane at the throat, the eyes turned right"
+ },
+ {
+  "slug": "spirits",
+  "index": 25,
+  "name": "The White Stag",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close); a four-legged body made short and high so it fits a tall cell",
+  "before": "reared up on its hind legs and lunging to the right, the forehooves lashing out at full reach, the vast antlers swept back",
+  "after": "reared up on its hind legs and lunging to the right, the forehooves lashing out at full reach, the tall antlers swept back"
+ },
+ {
+  "slug": "spirits",
+  "index": 31,
+  "name": "The Bear-Mother",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close); a four-legged body made short and high so it fits a tall cell",
+  "before": "a short stone-headed spear in her right hand; at her side a great spirit bear of moss and bark taller than a man",
+  "after": "a short stone-headed spear in her right hand; at her side a great spirit bear of moss and bark whose head reaches her shoulder when it sits"
+ },
+ {
+  "slug": "spirits",
+  "index": 31,
+  "name": "The Bear-Mother",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close); a four-legged body made short and high so it fits a tall cell",
+  "before": "feet planted apart, the stone spear held upright in her right hand, the spirit bear sitting upright close at her side, its head above hers, a protective glare right",
+  "after": "feet planted apart, the stone spear held upright in her right hand, the spirit bear sitting upright close at her side, its head at her shoulder, a protective glare right"
+ },
+ {
+  "slug": "spirits",
+  "index": 31,
+  "name": "The Bear-Mother",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short strip skirt with nothing under it, and she kneels; leggings under it",
+  "before": "a short hide wrap top over the bust, a bear-pelt hood and mantle, a short skirt of hide strips, wrapped legs",
+  "after": "a short hide wrap top over the bust, a bear-pelt hood and mantle, a short skirt of hide strips over knee-length hide leggings, wrapped shins"
+ },
+ {
+  "slug": "cultists",
+  "index": 31,
+  "name": "The Keeper of the Pit",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close); a four-legged body made short and high so it fits a tall cell",
+  "before": "a winged horror the size of a horse on a long gold chain, and a gold-shod staff",
+  "after": "a winged horror as tall as he is on a long gold chain, and a gold-shod staff"
+ },
+ {
+  "slug": "ghosts",
+  "index": 31,
+  "name": "The Marsh Warden",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close); a four-legged body made short and high so it fits a tall cell",
+  "before": "a long fish-spear in his right hand; standing at his side a ghost heron taller than a man, its beak like a spear",
+  "after": "a long fish-spear in his right hand; standing at his side a ghost heron as tall as he is, its beak like a spear"
+ },
+ {
+  "slug": "ghosts",
+  "index": 6,
+  "name": "Drowned boarder",
+  "file": "table",
+  "field": "clothes",
+  "why": "boots or feet on legs that fade below the knee: the table keeps the fade, the footwear goes",
+  "before": "a torn striped sailor's shirt open to the waist, rolled canvas trousers, a wide sash, bare feet",
+  "after": "a torn striped sailor's shirt open to the waist, rolled canvas trousers, a wide sash"
+ },
+ {
+  "slug": "ghosts",
+  "index": 7,
+  "name": "The Dawn Duellist",
+  "file": "table",
+  "field": "clothes",
+  "why": "boots or feet on legs that fade below the knee: the table keeps the fade, the footwear goes",
+  "before": "an open-necked white duelling shirt fitted to the chest, a fitted grey waistcoat, black breeches, tall boots",
+  "after": "an open-necked white duelling shirt fitted to the chest, a fitted grey waistcoat, black breeches"
+ },
+ {
+  "slug": "ghosts",
+  "index": 10,
+  "name": "Drowned deck-gunner",
+  "file": "table",
+  "field": "clothes",
+  "why": "boots or feet on legs that fade below the knee: the table keeps the fade, the footwear goes",
+  "before": "an open canvas waistcoat over his bare chest, wide sailor's trousers, a powder-stained sash, bare feet",
+  "after": "an open canvas waistcoat over his bare chest, wide sailor's trousers, a powder-stained sash"
+ },
+ {
+  "slug": "ghosts",
+  "index": 11,
+  "name": "The Powder Ghost",
+  "file": "table",
+  "field": "clothes",
+  "why": "boots or feet on legs that fade below the knee: the table keeps the fade, the footwear goes",
+  "before": "a long navy master-gunner's coat with brass buttons and faded gold cuffs, a black stock, breeches and boots",
+  "after": "a long navy master-gunner's coat with brass buttons and faded gold cuffs, a black stock, breeches"
+ },
+ {
+  "slug": "ghosts",
+  "index": 22,
+  "name": "Ice-drowned revenant",
+  "file": "table",
+  "field": "clothes",
+  "why": "boots or feet on legs that fade below the knee: the table keeps the fade, the footwear goes",
+  "before": "a fitted grey-blue wool dress with a laced bodice, a short fur-trimmed cape, high boots",
+  "after": "a fitted grey-blue wool dress with a laced bodice, a short fur-trimmed cape"
+ },
+ {
+  "slug": "ghosts",
+  "index": 31,
+  "name": "The Marsh Warden",
+  "file": "table",
+  "field": "clothes",
+  "why": "boots or feet on legs that fade below the knee: the table keeps the fade, the footwear goes",
+  "before": "a long grey-green oilcloth coat, a wide-brimmed hat, tall marsh boots",
+  "after": "a long grey-green oilcloth coat, a wide-brimmed hat"
+ },
+ {
+  "slug": "bandits",
+  "index": 18,
+  "name": "Hedge fire-trickster",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a short dark red wrap top, a brown hide skirt split to the hip, a belt of oil flasks, bare arms and midriff, wrapped boots",
+  "after": "a short dark red wrap top, a brown hide skirt split to mid-thigh, a belt of oil flasks, bare arms and midriff, wrapped boots"
+ },
+ {
+  "slug": "bandits",
+  "index": 27,
+  "name": "Mother Gallows",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a long black gown open in a deep V to the waist over a dark red bodice cut low, slit to the hip on one side, a shawl of black crow feathers, bare feet",
+  "after": "a long black gown open in a deep V to the waist over a dark red bodice cut low, slit to mid-thigh, a shawl of black crow feathers, bare feet"
+ },
+ {
+  "slug": "slavers",
+  "index": 10,
+  "name": "Sleep-bolt taker",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a cropped oxblood bodice baring the midriff, a long rope-tan skirt split to the hip, a brass belt, hide sandals",
+  "after": "a cropped oxblood bodice baring the midriff, a long rope-tan skirt split to mid-thigh, a brass belt, hide sandals"
+ },
+ {
+  "slug": "slavers",
+  "index": 13,
+  "name": "The Net Queen",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a black hide bodice cut low, bare arms and midriff, a long oxblood skirt split to the hip, a brass-studded belt, tall hide boots",
+  "after": "a black hide bodice cut low, bare arms and midriff, a long oxblood skirt split to mid-thigh, a brass-studded belt, tall hide boots"
+ },
+ {
+  "slug": "tribesmen",
+  "index": 11,
+  "name": "The Hundred Feathers",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a fur-trimmed hide bodice laced low, a long hide skirt split to the hip, fur-topped boots",
+  "after": "a fur-trimmed hide bodice laced low, a long hide skirt split to mid-thigh, fur-topped boots"
+ },
+ {
+  "slug": "tribesmen",
+  "index": 21,
+  "name": "The Skull-Speaker",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a halter of plaited gold cords over the bust, a long split hip wrap of plum-dyed hide, gold anklets",
+  "after": "a halter of plaited gold cords over the bust, a long hip wrap of plum-dyed hide split to mid-thigh, gold anklets"
+ },
+ {
+  "slug": "cultists",
+  "index": 11,
+  "name": "The Stone-Caster",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a low-cut violet gown slit to both hips over black boots, a gold chain belt",
+  "after": "a low-cut violet gown slit to mid-thigh over black boots, a gold chain belt"
+ },
+ {
+  "slug": "cultists",
+  "index": 21,
+  "name": "The Grasping Hand",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a black silk gown with a plunging front and a high slit, a gold chain harness over it",
+  "after": "a black silk gown with a plunging front and a slit to mid-thigh, a gold chain harness over it"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 5,
+  "name": "The Master's Favourite",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a wine-red lace-and-leather corset, a short black skirt split high, long black gloves, thigh-high black boots, a jewelled collar worn low",
+  "after": "a wine-red lace-and-leather corset, a short black skirt split to mid-thigh, long black gloves, thigh-high black boots, a jewelled collar worn low"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 15,
+  "name": "The Perfumer",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a black leather corset over a sheer violet blouse off the shoulders, a long black skirt split to the hip, long black gloves",
+  "after": "a black leather corset over a sheer violet blouse off the shoulders, a long black skirt split to mid-thigh, long black gloves"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 18,
+  "name": "Elf lyre siren",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a sheer violet gown with a plunging neck and a high slit, a black leather bodice over it, silver anklets",
+  "after": "a sheer violet gown with a plunging neck and a slit to mid-thigh, a black leather bodice over it, silver anklets"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 19,
+  "name": "The Siren Queen",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a wine-red silk gown cut to the navel and split to both hips, a gold chain harness over it, gold arm cuffs",
+  "after": "a wine-red silk gown cut to the navel and split to mid-thigh, a gold chain harness over it, gold arm cuffs"
+ },
+ {
+  "slug": "vampires",
+  "index": 10,
+  "name": "Chinese pocket-pistol thrall",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a black silk qipao embroidered with crimson bats, slit to the hip, black heeled boots",
+  "after": "a black silk qipao embroidered with crimson bats, slit to mid-thigh, black heeled boots"
+ },
+ {
+  "slug": "vampires",
+  "index": 26,
+  "name": "Black-rose vampire",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a black velvet gown with a deep neckline and a slit to the hip, a corset bodice, black lace gloves",
+  "after": "a black velvet gown with a deep neckline and a slit to mid-thigh, a corset bodice, black lace gloves"
+ },
+ {
+  "slug": "skeletons",
+  "index": 14,
+  "name": "Desert embalmer",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a low-cut black linen dress slit to the hip, a wide gold-trimmed belt, a gauze shawl of grave blue, gold sandals",
+  "after": "a low-cut black linen dress slit to mid-thigh, a wide gold-trimmed belt, a gauze shawl of grave blue, gold sandals"
+ },
+ {
+  "slug": "ghosts",
+  "index": 13,
+  "name": "The Lady of Glass",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a low-cut gown of grey-blue silk off both shoulders, a high slit up one leg, long silver gloves",
+  "after": "a low-cut gown of grey-blue silk off both shoulders, a slit up one leg to mid-thigh, long silver gloves"
+ },
+ {
+  "slug": "ghosts",
+  "index": 19,
+  "name": "The Banshee Queen",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a long grey-white burial gown off both shoulders with a low neckline, slit high on both legs, a girdle of silver chain",
+  "after": "a long grey-white burial gown off both shoulders with a low neckline, slit to mid-thigh on both legs, a girdle of silver chain"
+ },
+ {
+  "slug": "ghosts",
+  "index": 26,
+  "name": "Gallows witch",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a low-cut black bodice laced over a loose grey chemise, a long dark skirt with a high slit",
+  "after": "a low-cut black bodice laced over a loose grey chemise, a long dark skirt with a slit to mid-thigh"
+ },
+ {
+  "slug": "demons",
+  "index": 17,
+  "name": "The Countess of Ash",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a black velvet gown with a plunging neckline and a slit to the hip, long black gloves, a stole of grey fur",
+  "after": "a black velvet gown with a plunging neckline and a slit to mid-thigh, long black gloves, a stole of grey fur"
+ },
+ {
+  "slug": "demons",
+  "index": 18,
+  "name": "Wolfkin brimstone warlock",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a short crimson wrap top covering the bust, a long black skirt slit to the hip, a brass-studded belt, bare feet with anklets",
+  "after": "a short crimson wrap top covering the bust, a long black skirt slit to mid-thigh, a brass-studded belt, bare feet with anklets"
+ },
+ {
+  "slug": "demons",
+  "index": 27,
+  "name": "The Queen of Desire",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a crimson silk gown with a plunging neckline and slits to both hips, long gold-clawed gloves, a gold girdle",
+  "after": "a crimson silk gown with a plunging neckline and slits to mid-thigh, long gold-clawed gloves, a gold girdle"
+ },
+ {
+  "slug": "eldritch",
+  "index": 4,
+  "name": "Eel-quick deep one",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a wrap of dark teal cloth over the bust, a short wrap skirt slit to the hip, black pearl anklets, bare webbed feet",
+  "after": "a wrap of dark teal cloth over the bust, a short wrap skirt slit to mid-thigh, black pearl anklets, bare webbed feet"
+ },
+ {
+  "slug": "eldritch",
+  "index": 11,
+  "name": "The Reef Archer-Queen",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a black coral bodice covering the bust, a long sheer kelp-green skirt slit to both hips, gold arm bands, bare webbed feet",
+  "after": "a black coral bodice covering the bust, a long sheer kelp-green skirt slit to mid-thigh, gold arm bands, bare webbed feet"
+ },
+ {
+  "slug": "eldritch",
+  "index": 15,
+  "name": "The Venom Pearl",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a sheer pearl-white gown with a deep neckline, slit to the hip, a girdle of black pearls, gold anklets",
+  "after": "a sheer pearl-white gown with a deep neckline, slit to mid-thigh, a girdle of black pearls, gold anklets"
+ },
+ {
+  "slug": "eldritch",
+  "index": 18,
+  "name": "Abyss chantress",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a black sharkskin wrap top over the bust, a long sheer violet skirt slit to the hip, shell anklets",
+  "after": "a black sharkskin wrap top over the bust, a long sheer violet skirt slit to mid-thigh, shell anklets"
+ },
+ {
+  "slug": "eldritch",
+  "index": 25,
+  "name": "The Pearl Herald",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a long pearl-white gown with a plunging neckline, slit to both hips, a gold girdle, a long sheer mantle",
+  "after": "a long pearl-white gown with a plunging neckline, slit to mid-thigh, a gold girdle, a long sheer mantle"
+ },
+ {
+  "slug": "spirits",
+  "index": 13,
+  "name": "The Moon-Blade Mother",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a short wrap top of white hide over the bust, a long skirt of fringed hide slit to the hip, jade and amber bead necklaces, bare feet",
+  "after": "a short wrap top of white hide over the bust, a long skirt of fringed hide slit to mid-thigh, jade and amber bead necklaces, bare feet"
+ },
+ {
+  "slug": "spirits",
+  "index": 24,
+  "name": "Catkin totem shaman",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit to the hip with nothing named under it draws a bare front panel; slit lowered to mid-thigh",
+  "before": "a short hide wrap top over the bust, a long skirt of green-dyed hide slit to the hip, wooden bead necklaces, bare feet",
+  "after": "a short hide wrap top over the bust, a long skirt of green-dyed hide slit to mid-thigh, wooden bead necklaces, bare feet"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 18,
+  "name": "Elf lyre siren",
+  "file": "table",
+  "field": "clothes",
+  "why": "opaque where it counts: a sheer gown or skirt over the bust or crotch draws through; sheer goes on an outer layer or sleeves only",
+  "before": "a sheer violet gown with a plunging neck and a slit to mid-thigh, a black leather bodice over it, silver anklets",
+  "after": "a violet gown with sheer sleeves and a plunging neck, the bust fully covered, and a slit to mid-thigh, a black leather bodice over it, silver anklets"
+ },
+ {
+  "slug": "eldritch",
+  "index": 11,
+  "name": "The Reef Archer-Queen",
+  "file": "table",
+  "field": "clothes",
+  "why": "opaque where it counts: a sheer gown or skirt over the bust or crotch draws through; sheer goes on an outer layer or sleeves only",
+  "before": "a black coral bodice covering the bust, a long sheer kelp-green skirt slit to mid-thigh, gold arm bands, bare webbed feet",
+  "after": "a black coral bodice covering the bust, a long kelp-green skirt, a sheer outer layer over an opaque one, slit to mid-thigh, gold arm bands, bare webbed feet"
+ },
+ {
+  "slug": "eldritch",
+  "index": 15,
+  "name": "The Venom Pearl",
+  "file": "table",
+  "field": "clothes",
+  "why": "opaque where it counts: a sheer gown or skirt over the bust or crotch draws through; sheer goes on an outer layer or sleeves only",
+  "before": "a sheer pearl-white gown with a deep neckline, slit to mid-thigh, a girdle of black pearls, gold anklets",
+  "after": "a pearl-white gown with sheer sleeves and an opaque bodice, a deep neckline with the bust fully covered, slit to mid-thigh, a girdle of black pearls, gold anklets"
+ },
+ {
+  "slug": "eldritch",
+  "index": 18,
+  "name": "Abyss chantress",
+  "file": "table",
+  "field": "clothes",
+  "why": "opaque where it counts: a sheer gown or skirt over the bust or crotch draws through; sheer goes on an outer layer or sleeves only",
+  "before": "a black sharkskin wrap top over the bust, a long sheer violet skirt slit to mid-thigh, shell anklets",
+  "after": "a black sharkskin wrap top over the bust, a long violet skirt, a sheer outer layer over an opaque one, slit to mid-thigh, shell anklets"
+ },
+ {
+  "slug": "slavers",
+  "index": 5,
+  "name": "The Leashed Blade",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
+  "before": "a crossed harness of iron chain over a rawhide breastband, a short hide skirt on a rope belt, rope wraps on the forearms and shins, bare feet",
+  "after": "a crossed harness of iron chain over a rawhide breastband, a short hide skirt on a rope belt over fitted shorts reaching to mid-thigh in the same colour, rope wraps on the forearms and shins, bare feet"
+ },
+ {
+  "slug": "tribesmen",
+  "index": 8,
+  "name": "Elf long-tube hunter",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
+  "before": "a leaf-green bark breast wrap, a short wrap skirt of the same, a woven fibre belt with a dart quiver",
+  "after": "a leaf-green bark breast wrap, a short wrap skirt of the same over knee-length leggings of the same colour, a woven fibre belt with a dart quiver"
+ },
+ {
+  "slug": "tribesmen",
+  "index": 12,
+  "name": "Javelin runner",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
+  "before": "a short hide breast band, a short hide loincloth, bead belt, bound feet",
+  "after": "a short hide breast band, a short hide loincloth over knee-length leggings of the same colour, bead belt, bound feet"
+ },
+ {
+  "slug": "tribesmen",
+  "index": 18,
+  "name": "Dragonkin bullroarer caller",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
+  "before": "a short wrap of coral-dyed fibre at the breast and hips, beaded armbands, bare feet",
+  "after": "a short wrap of coral-dyed fibre at the breast and hips over knee-length leggings of the same colour, beaded armbands, bare feet"
+ },
+ {
+  "slug": "tribesmen",
+  "index": 23,
+  "name": "The Hands of the Ancestors",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
+  "before": "a short coat of overlapping bone plates over a hide breast wrap, a hide kilt, bone greaves",
+  "after": "a short coat of overlapping bone plates over a hide breast wrap, a hide kilt over fitted shorts reaching to mid-thigh in the same colour, bone greaves"
+ },
+ {
+  "slug": "tribesmen",
+  "index": 28,
+  "name": "Catkin hide-shield guard",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
+  "before": "a vest of hardened hide plates, a short hide skirt, hide bracers and greaves",
+  "after": "a vest of hardened hide plates, a short hide skirt over fitted shorts reaching to mid-thigh in the same colour, hide bracers and greaves"
+ },
+ {
+  "slug": "cultists",
+  "index": 10,
+  "name": "Mediterranean sling-zealot",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
+  "before": "a short black linen wrap at the breast and hips, a blood-red cord belt, leather sandals",
+  "after": "a short black linen wrap at the breast and hips over knee-length leggings of the same colour, a blood-red cord belt, leather sandals"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 5,
+  "name": "The Master's Favourite",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
+  "before": "a wine-red lace-and-leather corset, a short black skirt split to mid-thigh, long black gloves, thigh-high black boots, a jewelled collar worn low",
+  "after": "a wine-red lace-and-leather corset, a short black skirt split to mid-thigh over knee-length leggings of the same colour, long black gloves, thigh-high black boots, a jewelled collar worn low"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 8,
+  "name": "Wolfkin cuffed arbalest",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
+  "before": "a rawhide X harness over a short grey breast band, a short grey wrap at the hips, leather thigh straps, a loose iron collar",
+  "after": "a rawhide X harness over a short grey breast band, a short grey wrap at the hips over knee-length leggings of the same colour, leather thigh straps, a loose iron collar"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 11,
+  "name": "The Riveted Arm",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
+  "before": "a black leather corset with a chain harness over the shoulders, a short leather skirt, thigh-high boots, a loose iron collar",
+  "after": "a black leather corset with a chain harness over the shoulders, a short leather skirt over fitted shorts reaching to mid-thigh in the same colour, thigh-high boots, a loose iron collar"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 12,
+  "name": "Desert collar-disc thrall",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
+  "before": "a short wine-red silk wrap at the breast and hips, shoulder-loop chains, a loose iron collar, bare feet",
+  "after": "a short wine-red silk wrap at the breast and hips over knee-length leggings of the same colour, shoulder-loop chains, a loose iron collar, bare feet"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 27,
+  "name": "The Leather Mistress",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
+  "before": "a black leather corset with a plunging front, a leather strap harness over the shoulders, a short leather skirt, thigh-high laced boots, long gloves",
+  "after": "a black leather corset with a plunging front, a leather strap harness over the shoulders, a short leather skirt over fitted shorts reaching to mid-thigh in the same colour, thigh-high laced boots, long gloves"
+ },
+ {
+  "slug": "demons",
+  "index": 26,
+  "name": "Heart-cage succubus",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
+  "before": "a violet lace bustier fully covering the bust, a short violet skirt, black thigh-high stockings, heeled boots",
+  "after": "a violet lace bustier fully covering the bust, a short violet skirt over fitted shorts reaching to mid-thigh in the same colour, black thigh-high stockings, heeled boots"
+ },
+ {
+  "slug": "demons",
+  "index": 30,
+  "name": "Salamander-keeper succubus",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
+  "before": "a black hide corset fully covering the bust, a short black skirt, black thigh-high boots, brass arm cuffs",
+  "after": "a black hide corset fully covering the bust, a short black skirt over fitted shorts reaching to mid-thigh in the same colour, black thigh-high boots, brass arm cuffs"
+ },
+ {
+  "slug": "eldritch",
+  "index": 4,
+  "name": "Eel-quick deep one",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
+  "before": "a wrap of dark teal cloth over the bust, a short wrap skirt slit to mid-thigh, black pearl anklets, bare webbed feet",
+  "after": "a wrap of dark teal cloth over the bust, a short wrap skirt slit to mid-thigh over knee-length leggings of the same colour, black pearl anklets, bare webbed feet"
+ },
+ {
+  "slug": "eldritch",
+  "index": 10,
+  "name": "Tooth-arrow deep one",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
+  "before": "a wrap of black sharkskin over the bust, a short wrap skirt, a coral arm guard, bare webbed feet",
+  "after": "a wrap of black sharkskin over the bust, a short wrap skirt over knee-length leggings of the same colour, a coral arm guard, bare webbed feet"
+ },
+ {
+  "slug": "spirits",
+  "index": 12,
+  "name": "Ancestor boomerang-runner",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
+  "before": "a short hide wrap top over the bust, a short hide skirt with a fringe, jade-beaded anklets, bare feet",
+  "after": "a short hide wrap top over the bust, a short hide skirt with a fringe over knee-length leggings of the same colour, jade-beaded anklets, bare feet"
+ },
+ {
+  "slug": "bandits",
+  "index": 14,
+  "name": "Hedge poisoner",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Hatchet-thrower's overarm throw word for word)",
+  "before": "a gliding step to the right, the right arm thrown forward at full reach, the hand just opened as the flask leaves it, a hand-width past the fingers",
+  "after": "feet apart, a quick sidearm flick to the right from the hip, the right arm swept out level at full reach, the flask just leaving the fingers"
+ },
+ {
+  "slug": "bandits",
+  "index": 15,
+  "name": "Mother Cinder",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (Ten-Axe Haldor's overarm throw word for word)",
+  "before": "a heavy stride to the right, the right arm thrown forward at full reach, the hand just opened as the firepot leaves it, a hand-width past the fingers",
+  "after": "feet planted wide, the body bent forward after an overarm heave, the right arm swung down at full reach, the firepot just leaving the fingers"
+ },
+ {
+  "slug": "bandits",
+  "index": 28,
+  "name": "Hedge knight of the chain",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Wrecker's sword-point cast)",
+  "before": "a firm step to the right, the war hammer thrust forward at full reach, pointed at the enemy, the shield raised high beside it",
+  "after": "feet planted, the war hammer raised high at full reach up and to the right, the shield braced low before her, a cold command shouted right"
+ },
+ {
+  "slug": "bandits",
+  "index": 30,
+  "name": "Outcast boar-keeper",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the attack's spear lunge and boar charge again)",
+  "before": "feet planted apart, the boar spear pointed right at full reach, the wild boar charging out to the right ahead of him, tusks lowered",
+  "after": "feet planted apart, the boar spear upright in his right hand, the left arm pointing right, the wild boar beside him hooking its tusks up at full reach"
+ },
+ {
+  "slug": "soldiers",
+  "index": 14,
+  "name": "Grenadier",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Dart thrower's overarm throw word for word)",
+  "before": "a long stride to the right, the right arm thrown forward at full reach, the hand just opened as the grenade leaves it, a hand-width past the fingers",
+  "after": "feet apart, a low sidearm hurl to the right from the hip, the right arm swept out level at full reach, the grenade just leaving the fingers"
+ },
+ {
+  "slug": "soldiers",
+  "index": 16,
+  "name": "Field battle-magus",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Wand-officer's open-palm cast)",
+  "before": "feet apart, the staff held upright in her right hand, the left arm thrust out at full reach to the right, the fingers spread toward the enemy",
+  "after": "feet apart, the staff raised high at full reach up and to the right in both hands, the astrolabe rings tilted toward the enemy, the eyes narrowed"
+ },
+ {
+  "slug": "soldiers",
+  "index": 23,
+  "name": "The Storm Champion",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "hands: with the helm gone the two-handed greatsword is swung in both hands",
+  "before": "a step to the right, the greatsword cut down diagonally one-handed from head height at full reach, the left arm swung back for balance",
+  "after": "a step to the right, the greatsword cut down diagonally in both hands from head height at full reach, past the end of its swing"
+ },
+ {
+  "slug": "slavers",
+  "index": 14,
+  "name": "Stupor brewer",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the overarm throw of the other throwers word for word)",
+  "before": "a graceful step to the right, the right arm thrown forward at full reach, the hand just opened as the powder egg leaves it, a hand-width past the fingers",
+  "after": "feet apart, the body turned, the right arm swept low and level at full reach in a sidearm toss, the powder egg just leaving the fingers"
+ },
+ {
+  "slug": "slavers",
+  "index": 28,
+  "name": "Shield-thrall",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Pen-guard's shield shove)",
+  "before": "a lunging step to the right, the shield thrust out at full reach to shelter the line, the war-pick upright behind it, the face empty",
+  "after": "feet planted, the war-pick raised high at full reach up and to the right, the shield braced low before him, the face empty"
+ },
+ {
+  "slug": "slavers",
+  "index": 30,
+  "name": "Lizard-keeper",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the attack's goad jab and lizard lunge again)",
+  "before": "feet planted apart, the goad pointed right at full reach, the lizard rushing out to the right ahead of her on its chain, jaws gaping",
+  "after": "feet planted apart, the goad upright, the left arm flung out pointing right, the lizard beside her reared on its hind legs, its claws raking toward the right"
+ },
+ {
+  "slug": "inquisitors",
+  "index": 15,
+  "name": "The Purifier",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Hammer of Heretics' throw word for word)",
+  "before": "a heavy stride to the right, the right arm thrown forward at full reach, the hand just opened as the flask leaves it, a hand-width past the fingers",
+  "after": "a heavy stride to the right, the right arm swung over in a high overarm lob at full reach, the lit flask just leaving the fingers"
+ },
+ {
+  "slug": "inquisitors",
+  "index": 30,
+  "name": "Leopard warden",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the attack's spear lunge and leopard leap again)",
+  "before": "feet planted apart, the spear pointed right at full reach, the snow leopard springing out to the right ahead of him, jaws open",
+  "after": "feet planted apart, the spear upright, the left arm flung out pointing right, the snow leopard pouncing low to the right at full reach, both forepaws raking"
+ },
+ {
+  "slug": "inquisitors",
+  "index": 14,
+  "name": "Holy water penitent",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Javelin flagellant's throw word for word)",
+  "before": "a step to the right, the right arm thrown forward at full reach, the hand just opened as the flask leaves it, a hand-width past the fingers",
+  "after": "bare feet planted, the body bowed forward after the throw, the right arm swung down at full reach to the right, the flask just leaving the fingers"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 28,
+  "name": "European thrall knight",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Orc buckled-shield thrall's shield ram; the sword now rises from its salute wind-up)",
+  "before": "feet planted apart, the shield thrust forward to the right at full reach, the sword raised upright beside it, the face blank",
+  "after": "feet planted apart, the arming sword raised high at full reach up and to the right, the shield braced low before him, the face blank"
+ },
+ {
+  "slug": "vampires",
+  "index": 29,
+  "name": "The Blood Knight",
+  "file": "table",
+  "field": "clothes",
+  "why": "hands: shield and bastard sword fill both hands, so the helm carried at his side comes off the gear (no pose names it)",
+  "before": "full black plate with crimson enamel and gold edges, a winged black helm carried at his side, a long crimson cloak",
+  "after": "full black plate with crimson enamel and gold edges, a long crimson cloak"
+ },
+ {
+  "slug": "vampires",
+  "index": 14,
+  "name": "Mediterranean apothecary thrall",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "the same move twice in a type: the weaker of the pair rewritten (the Orc groundskeeper's two-handed double throw word for word; the open vials of the wind-up now tip out)",
+  "before": "a step to the right, both arms flung forward at full reach, a vial just leaving each hand together, the face blank",
+  "after": "a step to the right, both arms swept out level at full reach, the two unstoppered vials tipped toward the enemy, the face blank"
+ },
+ {
+  "slug": "skeletons",
+  "index": 27,
+  "name": "The Widow of the Ossuary",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "a pose naming a creature the row does not have: the husband's skeleton is only in the twist, not the gear",
+  "before": "standing tall and still, the raven-skull staff planted beside her, the left hand raised toward the viewer with the fingers curled, her husband's skeleton in his wedding coat looming at her shoulder",
+  "after": "standing tall and still, the raven-skull staff planted beside her, the left hand raised toward the viewer with the fingers curled, the long black veil drifting behind her"
+ },
+ {
+  "slug": "ghosts",
+  "index": 31,
+  "name": "The Marsh Warden",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "size: the heron is now as tall as he is (table fix), so it no longer towers",
+  "before": "hovering beside the towering heron, the fish-spear planted upright, one hand on the heron's neck, the heron's spear-beak lowered at the viewer, the legs fading below the knees",
+  "after": "hovering beside the tall heron, the fish-spear planted upright, one hand on the heron's neck, the heron's spear-beak lowered at the viewer, the legs fading below the knees"
+ },
+ {
+  "slug": "eldritch",
+  "index": 31,
+  "name": "The Shepherd of Spawn",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "size: the companion is now about his own height (table fix), so the splash drops towering",
+  "before": "driving the horror at the viewer, the crook swept forward at arm's length toward the viewer, the towering one-eyed horror looming beside him with its tentacles reaching, feet planted wide",
+  "after": "driving the horror at the viewer, the crook swept forward at arm's length toward the viewer, the one-eyed horror looming beside him with its tentacles reaching, feet planted wide"
+ },
+ {
+  "slug": "demons",
+  "index": 31,
+  "name": "The Dragonkin Summoner",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "size: the companion is now about his own height (table fix), so the splash drops towering",
+  "before": "feet apart, the iron staff raised before him toward the viewer, the towering winged fiend rearing behind his shoulder with its wings spread, its claws reaching past him toward the viewer",
+  "after": "feet apart, the iron staff raised before him toward the viewer, the winged fiend rearing behind his shoulder with its wings spread, its claws reaching past him toward the viewer"
+ },
+ {
+  "slug": "vampires",
+  "index": 18,
+  "name": "Belfry bat",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: the body line spread the wings or arms in every box; folded or half raised as the poses already have them",
+  "before": "a heavy bat larger than a man, a deep chest of black-brown fur, huge ragged-edged wings spread wide, thick clawed feet",
+  "after": "a heavy bat larger than a man, a deep chest of black-brown fur, huge ragged-edged wings half folded, thick clawed feet"
+ },
+ {
+  "slug": "skeletons",
+  "index": 19,
+  "name": "The Bone Wyrm",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: the body line spread the wings or arms in every box; folded or half raised as the poses already have them",
+  "before": "the reassembled skeleton of a great dragon, every bone polished to ivory: a long graceful spine, ribbed wings of bare bone spread wide like vaulted arches, four clawed legs capped in gold, a long whip of a tail",
+  "after": "the reassembled skeleton of a great dragon, every bone polished to ivory: a long graceful spine, ribbed wings of bare bone folded like vaulted arches along its back, four clawed legs capped in gold, a long whip of a tail"
+ },
+ {
+  "slug": "ghosts",
+  "index": 18,
+  "name": "Wailing shade",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: the body line spread the wings or arms in every box; folded or half raised as the poses already have them",
+  "before": "a tall thin shade of grey-blue see-through flesh, long arms flung wide, the lower body trailing into a long tapering train",
+  "after": "a tall thin shade of grey-blue see-through flesh, long thin arms, the lower body trailing into a long tapering train"
+ },
+ {
+  "slug": "spirits",
+  "index": 11,
+  "name": "The Thornwood Queen",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: the body line spread the wings or arms in every box; folded or half raised as the poses already have them",
+  "before": "a tall lithe sprite of smooth birch bark and black briar, long arms, a mantle of long thorns down her back, great leaf wings spread behind",
+  "after": "a tall lithe sprite of smooth birch bark and black briar, long arms, a mantle of long thorns down her back, great leaf wings half raised behind"
+ },
+ {
+  "slug": "spirits",
+  "index": 17,
+  "name": "The Owl of the Long Night",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: the body line spread the wings or arms in every box; folded or half raised as the poses already have them",
+  "before": "a great horned owl spirit taller than a man, a broad feathered body of bark-brown and birch-white plumage, vast wings half spread, talons of pale wood",
+  "after": "a great horned owl spirit taller than a man, a broad feathered body of bark-brown and birch-white plumage, great wings folded close at its sides, talons of pale wood"
+ },
+ {
+  "slug": "eldritch",
+  "index": 19,
+  "name": "The Star-Spawn",
+  "file": "table",
+  "field": "gear",
+  "why": "too wide for a narrow box: the body line spread the wings or arms in every box; folded or half raised as the poses already have them",
+  "before": "its own eyes and spread wings",
+  "after": "its own eyes and half-raised wings"
+ },
+ {
+  "slug": "spirits",
+  "index": 25,
+  "name": "The White Stag",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "size: the antlers are now tall and no wider than its shoulders (table fix)",
+  "before": "rearing on its hind legs, the forelegs tucked, the vast belled antlers spread across the top of the panel, the head lowered toward the viewer",
+  "after": "rearing on its hind legs, the forelegs tucked, the tall belled antlers rising to the top of the panel, the head lowered toward the viewer"
+ },
+ {
+  "slug": "skeletons",
+  "index": 19,
+  "name": "The Bone Wyrm",
+  "file": "table",
+  "field": "body",
+  "why": "too long for a narrow box: a dragon skeleton made short and high so it fits a tall cell; the boss keeps grandeur by height",
+  "before": "the reassembled skeleton of a great dragon, every bone polished to ivory: a long graceful spine, ribbed wings of bare bone folded like vaulted arches along its back, four clawed legs capped in gold, a long whip of a tail",
+  "after": "the reassembled skeleton of a great dragon, every bone polished to ivory: a short, high-chested frame with the long neck carried upright, ribbed wings of bare bone folded like vaulted arches along its back, four clawed legs capped in gold, a long whip of a tail"
+ },
+ {
+  "slug": "skeletons",
+  "index": 19,
+  "name": "The Bone Wyrm",
+  "file": "table",
+  "field": "body",
+  "why": "too long for a narrow box: the tail curls close as the idle already has it",
+  "before": "the reassembled skeleton of a great dragon, every bone polished to ivory: a short, high-chested frame with the long neck carried upright, ribbed wings of bare bone folded like vaulted arches along its back, four clawed legs capped in gold, a long whip of a tail",
+  "after": "the reassembled skeleton of a great dragon, every bone polished to ivory: a short, high-chested frame with the long neck carried upright, ribbed wings of bare bone folded like vaulted arches along its back, four clawed legs capped in gold, a whip of a tail curled round its feet"
+ },
+ {
+  "slug": "soldiers",
+  "index": 7,
+  "name": "The Knight-Captain",
+  "file": "table",
+  "field": "details",
+  "why": "hands: a helm carried under the arm while the poses use both hands on the sword; the plume stays, pinned at the shoulder",
+  "before": "a brass captain's gorget, a white plume on the helm tucked under her arm",
+  "after": "a brass captain's gorget, a white plume pinned at her shoulder"
+ },
+ {
+  "slug": "inquisitors",
+  "index": 7,
+  "name": "The High Templar",
+  "file": "table",
+  "field": "details",
+  "why": "hands: a helm carried under the arm while the poses use both hands on the sword; the plume stays, pinned at the shoulder",
+  "before": "a gold sun pommel, a crimson plume on the helm under his arm",
+  "after": "a gold sun pommel, a crimson plume pinned at his shoulder"
+ }
+]

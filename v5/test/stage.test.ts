@@ -5,7 +5,7 @@ import { createRequire } from 'node:module';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { lightAt, sunAt, weatherLook, breathShows, coverLight } from '../src/web/stage/room';
-import { stepSound, AMB, WX } from '../src/web/stage/sound';
+import { stepSound, ambOf, wxOf } from '../src/web/stage/sound';
 import { QUALITY } from '../src/web/stage/quality';
 import { DEMO_LOC, demoBeats, demoPlan } from '../src/web/stage/demo';
 import { Particles } from '../src/web/stage/particle-system';
@@ -40,8 +40,10 @@ describe('the stage', () => {
   });
   it('names its sounds as E-0405 does', () => {
     const events = new Set((JSON.parse(readFileSync(join(ROOT, '..', 'experiments', 'E-0405-sound-set-for-the-quest-presentation-and-the-ui', 'sounds.json'), 'utf8')) as { event: string }[]).map((e) => e.event));
-    for (const t of Object.keys(LOCATION_TYPES)) expect(events.has(AMB[t]!)).toBe(true);
-    for (const n of Object.values(WX)) expect(events.has(n!)).toBe(true);
+    const amb = JSON.parse(readFileSync(join(ROOT, '..', 'experiments', 'E-0405-sound-set-for-the-quest-presentation-and-the-ui', 'ambience.json'), 'utf8')) as { locations: Record<string, unknown>; weather: Record<string, unknown> };
+    for (const l of LOCATIONS) expect(amb.locations[ambOf(l.dir).slice(4)]).toBeTruthy(); // one bed per LOCATION
+    for (const w of Object.keys(Particles.WEATHER)) { const n = wxOf(w); if (n) expect(amb.weather[n.slice(3)]).toBeTruthy(); }
+    expect(events.has('thunder')).toBe(true);
     for (const t of Object.keys(LOCATION_TYPES)) for (const c of ['outdoor', 'sheltered', 'indoor']) for (const w of ['clear', 'rain', 'snowfall']) expect(events.has(stepSound(t, c, w))).toBe(true);
     expect(stepSound('Wilderness', 'outdoor', 'clear')).toBe('step-dirt');
     expect(stepSound('Stronghold', 'indoor', 'rain')).toBe('step-stone');

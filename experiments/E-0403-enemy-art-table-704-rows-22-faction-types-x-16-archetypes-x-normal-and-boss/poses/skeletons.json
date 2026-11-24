@@ -1,0 +1,677 @@
+[
+ {
+  "name": "Legion shield skeleton",
+  "rank": "normal",
+  "archetype": "Guardian",
+  "held": [
+   "bronze shield",
+   "stabbing sword"
+  ],
+  "poses": {
+   "idle": "feet planted apart behind the tall bronze shield held upright on its left arm, the stabbing sword low at its right hip, the sockets fixed right",
+   "hurt": "rocked back on its left foot, the bronze shield jolted aside, the stabbing sword held out wide, the helmet knocked askew, a rib cracked",
+   "cry": "feet planted apart, the bronze shield braced before it, the stabbing sword raised in its right fist to head height, the jaw dropped open in a silent roar",
+   "kneel": "down on its right knee, the bronze shield planted upright on the ground before it, the stabbing sword resting across its thigh, the skull still turned right",
+   "windup": "feet planted apart, the bronze shield held before it, the stabbing sword drawn back level at its right hip, the point aimed right past the shield's edge",
+   "attack": "a short step to the right, the bronze shield held to its chest, the stabbing sword thrust straight out past the shield's edge at full reach",
+   "corpse": "collapsed dead in a low heap of loose bones where it stood, the skull rolled onto the bronze shield, the sockets dark and empty, the stabbing sword fallen beside it",
+   "castWindup": "feet planted apart, the bronze shield drawn in close to the chest, the stabbing sword held low at its right side, the shoulders hunched, bracing",
+   "cast": "a hard step to the right, the bronze shield thrust forward at full reach on the left arm, the bony body leaning in behind it, the stabbing sword held low"
+  }
+ },
+ {
+  "name": "The Ossuary Gate",
+  "rank": "boss",
+  "archetype": "Guardian",
+  "held": [],
+  "poses": {
+   "idle": "feet planted wide, the skull-wall forearm held upright before its body, the bone-mallet right fist hanging at its side, the three-skull head lowered, staring right",
+   "hurt": "rocked back on its heels, the skull-wall jolted aside, a few bones knocked loose from the stacked ribcages, the bone-mallet fist thrown out wide",
+   "cry": "feet planted wide, the skull-wall braced before it, the bone-mallet fist raised to head height, the fused jaws gaping in a breathless roar",
+   "kneel": "down on its right knee, the skull-wall set upright on the ground before it like a gate, the bone-mallet fist braced on its thigh, glaring right",
+   "windup": "feet planted wide, the skull-wall held before it, the bone-mallet fist drawn back upright beside its right shoulder, the three-skull head lowered",
+   "attack": "a heavy step to the right, the skull-wall held to its chest, the bone-mallet fist punched straight out past the wall's edge at full reach",
+   "corpse": "collapsed dead into a low pile of fused bones where it stood, the skull-wall fallen flat across the heap, the three-skull head on top, the eyes dark and empty",
+   "castWindup": "feet planted wide, the skull-wall lifted upright before it, the bone-mallet fist gripping its top edge, its lower edge at knee height, about to slam it down",
+   "cast": "feet planted wide, the skull-wall driven down into the ground before it at the right, its whole weight leaned on it, the bone-mallet fist on its top edge"
+  },
+  "splash": {
+   "expression": "a slow, crushing glare down at the viewer from the central skull, the fused jaws parted",
+   "pose": "plodding one heavy step toward the viewer, the skull-wall forearm swung forward to bar the way, the bone-mallet fist raised beside the head, the caged heart in its ribcage in view"
+  }
+ },
+ {
+  "name": "Rusted dreadknight",
+  "rank": "normal",
+  "archetype": "Heavyweight",
+  "held": [
+   "bardiche"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the bardiche held upright in both hands before its body, the crescent blade beside its helm, the eye slit turned right",
+   "hurt": "staggering back on its left foot, the bardiche dropped low in its right hand, the left arm raised, the surcoat torn, a rusted plate knocked loose",
+   "cry": "feet planted wide, the bardiche held upright in its right fist at its side, the left fist raised to shoulder height, the helm tipped back in a soundless roar",
+   "kneel": "down on its right knee, the left foot planted, leaning on the bardiche planted upright beside it, the left hand on its thigh, the eye slit turned right",
+   "windup": "feet planted wide, the bardiche drawn back across its chest in both hands, the crescent blade beside its left shoulder, the body coiled",
+   "attack": "a long diagonal cleave to the right, the front foot stamped forward, the bardiche brought down from high to low in both hands at full reach",
+   "corpse": "collapsed dead in a heap of black plate and loose bones, the great helm rolled off, the skull's sockets dark, the bardiche fallen across the heap",
+   "castWindup": "feet planted wide, the bardiche held upright before its chest in both hands, the crescent blade at helm height, about to slam it down",
+   "cast": "crouched low with knees bent, the bardiche slammed blade-first into the ground to its right at arm's length, both hands on the haft"
+  }
+ },
+ {
+  "name": "The Giant-Bones",
+  "rank": "boss",
+  "archetype": "Heavyweight",
+  "held": [
+   "thighbone club"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the thighbone club held upright in its right hand beside it, the iron-banded head at shoulder height, the left hand hanging, the skull turned right",
+   "hurt": "rocked back on its left foot, the thighbone club dropped low in its right hand, the left forearm up to block, bones knocked loose from the ribs",
+   "cry": "feet planted wide, the thighbone club held upright in its right fist at its side, the left fist pounding its ribcage, the jaw thrown wide in a breathless bellow",
+   "kneel": "down on its left knee, the right foot planted, both hands gripping the thighbone club planted upright before it, the skull lowered, glaring right",
+   "windup": "feet planted wide, the thighbone club drawn back across its chest in both hands, the iron-banded head beside its left shoulder, the ribcage twisted left",
+   "attack": "a stamping stride to the right, the thighbone club swung in a wide low sweep in both hands at full reach, past the end of its swing",
+   "corpse": "collapsed dead into a tall narrow heap of giant bones, the spiked skull rolled on top with dark empty sockets, the thighbone club fallen across the pile",
+   "castWindup": "feet planted wide, the right foot lifted to stamp, the thighbone club held upright before its chest in both hands, the skull lowered",
+   "cast": "the right foot stamped down, the thighbone club slammed head-first into the ground to its right at arm's length, both hands on the haft"
+  },
+  "splash": {
+   "expression": "a slow, terrible bellow down at the viewer, the jaw hanging wide, the great sockets fixed on the viewer",
+   "pose": "a wide planted stance, feet far apart, the thighbone club hoisted onto its right shoulder in one hand, the left hand reaching down toward the viewer with the bony fingers spread"
+  }
+ },
+ {
+  "name": "Bone gladiator",
+  "rank": "normal",
+  "archetype": "Rogue",
+  "held": [
+   "curved swords"
+  ],
+  "poses": {
+   "idle": "a low crouch, feet wide, both curved swords held low and ready, one in each hand, the points angled right, the visor grate turned right",
+   "hurt": "hopping back on its left foot, both curved swords flung out wide, the helmet knocked crooked, the linen wrap torn, a rib cracked",
+   "cry": "feet apart in a crouch, both curved swords raised to head height and clashed together, the jaw dropped open in a rattling howl",
+   "kneel": "down on its right knee, the left foot planted, both curved swords crossed before its chest, the grate turned right, still poised to strike",
+   "windup": "a coiled crouch, the left foot forward, both curved swords drawn back across its chest, crossed at the left shoulder, ready to scissor",
+   "attack": "a long low dash to the right on bent legs, both curved swords slashing out at full reach in a scissor cut, the arms crossing",
+   "corpse": "collapsed dead in a small heap of loose bones, the bronze helmet rolled beside the skull, the sockets dark, both curved swords fallen across the pile",
+   "castWindup": "feet apart, the right foot back, both curved swords held reversed along its forearms, the body coiled low, about to spin",
+   "cast": "a spinning lunge to the right, the body turned mid-spin, both curved swords swept out level to the right at full reach, one high, one low"
+  }
+ },
+ {
+  "name": "The Four-Handed Reaper",
+  "rank": "boss",
+  "archetype": "Rogue",
+  "held": [
+   "sickle-blades"
+  ],
+  "poses": {
+   "idle": "feet wide on its bent beast-like legs, the four sickle-blades held low and spread, two each side, the horned skull lowered toward the right",
+   "hurt": "reeling back on its bent legs, the four sickle-blades flung out wide, the sash torn, bones knocked loose from the ribcage, the skull jerked back",
+   "cry": "crouched on its bent legs, the four arms spread wide, the sickle-blades raised to head height, the jaw gaping in a silent shriek",
+   "kneel": "sagged down on its haunches, the bent legs folded, two sickle-blades planted point-down beside it, the other two crossed before its chest, glaring right",
+   "windup": "a deep crouch on its bent legs, the ribcage twisted left, all four sickle-blades drawn across its body, crossed in front of the ribs",
+   "attack": "spinning into a leap to the right on its bent legs, all four sickle-blades sweeping out at full reach from four angles, high and low",
+   "corpse": "collapsed dead in a tangled heap of fused bones, the four arms limp across it, the horned skull on top with dark sockets, the sickle-blades fallen around it",
+   "castWindup": "low on its bent legs, the two upper sickle-blades crossed before its skull, the two lower held at its hips, the body coiled",
+   "cast": "a long lunge to the right on its bent legs, all four sickle-blades thrust straight out together at full reach, the points in a tight cluster"
+  },
+  "splash": {
+   "expression": "a cold, predatory stillness, the narrow horned skull tipped toward the viewer, the sockets locked on the viewer",
+   "pose": "a spinning twist mid-leap on its bent beast-like legs, the four arms flung out like a wheel, the four sickle-blades at four angles, the grave-blue sash flying"
+  }
+ },
+ {
+  "name": "Lacquer-armoured skeleton",
+  "rank": "normal",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "curved sword"
+  ],
+  "poses": {
+   "idle": "feet apart in a low stance, the curved sword held upright before it in both hands, the blade beside the masked face, the sockets turned right",
+   "hurt": "stepping back on its left foot, the curved sword swept low in its right hand, the left arm raised, crimson laces snapped, a shoulder guard hanging loose",
+   "cry": "feet planted apart, the curved sword raised upright in both hands to head height, the iron half-mask tipped up in a rattling war cry",
+   "kneel": "down on its right knee, the curved sword planted point-down beside it, both hands on the hilt, the masked skull turned right",
+   "windup": "feet apart, the left foot forward, the curved sword drawn back upright beside its right shoulder in both hands, the point up",
+   "attack": "a sliding step to the right, the curved sword cut down on a clean diagonal in both hands at full reach, past the end of its stroke",
+   "corpse": "collapsed dead in a heap of black-lacquered plates and loose bones, the helmet and half-mask rolled aside, the sockets empty, the curved sword fallen beside it",
+   "castWindup": "feet apart, sideways on, the curved sword held level at eye height in both hands, drawn in close, the point aimed right",
+   "cast": "a long lunge to the right, the front knee bent, the curved sword thrust straight out at full reach in both hands, point first"
+  }
+ },
+ {
+  "name": "The Hollow Marshal",
+  "rank": "boss",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "war sword"
+  ],
+  "poses": {
+   "idle": "feet planted apart, upright and still, the war sword held point-down before it, the right hand on the basket hilt, the left hand at its side, the mask turned right",
+   "hurt": "rocked back on its left foot, the war sword swept out wide, the gold death mask knocked crooked, the war coat torn, bones knocked loose",
+   "cry": "feet planted apart, the war sword raised upright to head height in its right fist, the left arm thrown out toward the right, commanding",
+   "kneel": "down on its right knee, the war sword planted point-down before it, both hands stacked on the basket hilt, the death mask turned right",
+   "windup": "feet apart, the war sword drawn back upright beside its right shoulder, the left hand open before its chest, the mask turned right",
+   "attack": "a measured step to the right, the war sword cut down and across at full reach in the right hand, past the end of its stroke, the war coat swinging",
+   "corpse": "collapsed dead in a heap of gilded plate and loose bones, the gold death mask fallen face-up, the sockets behind it empty, the war sword dropped beside it",
+   "castWindup": "feet planted apart, sideways on, the war sword held level at shoulder height, drawn in close, the point aimed right, the left hand on its hip",
+   "cast": "a long fencer's lunge to the right, the war sword thrust out at full reach in the right hand, pointing at the enemy, the left arm thrown back"
+  },
+  "splash": {
+   "expression": "imperious, cold command: the gold death mask raised toward the viewer, the eye holes dark and fixed on the viewer",
+   "pose": "standing tall in a duellist's stance, sideways on, the war sword aimed straight at the viewer along the diagonal, the left hand on the hip, the black plume and war coat swept back"
+  }
+ },
+ {
+  "name": "Arquebusier skeleton",
+  "rank": "normal",
+  "archetype": "Sniper",
+  "held": [
+   "arquebus",
+   "forked rest"
+  ],
+  "poses": {
+   "idle": "feet apart, the arquebus held upright in its right hand beside it, the butt on the ground, the forked rest upright in its left hand, the morion turned right",
+   "hurt": "stumbling back on its left foot, the arquebus clutched upright to its chest, the forked rest knocked aside, the doublet torn, the morion knocked crooked",
+   "cry": "feet planted apart, the arquebus raised upright in its right fist to head height, the forked rest planted in its left hand, the jaw gaping in a rattling shout",
+   "kneel": "down on its right knee, leaning on the arquebus planted upright beside it, the forked rest laid across its thigh, the sockets turned right",
+   "windup": "feet apart, the forked rest planted upright before it, the arquebus lifted upright in both hands, the barrel tipped toward the fork, the skull lowered to the stock",
+   "attack": "feet planted, the forked rest set in the ground before it, the arquebus laid in the fork and aimed level to the right, the skull pressed to the stock, firing",
+   "corpse": "collapsed dead in a low heap of loose bones and padded doublet, the morion rolled aside, the sockets dark, the arquebus and forked rest fallen across it",
+   "castWindup": "down on its right knee, the forked rest planted upright beside it, the arquebus held upright before it in both hands, the barrel tipped toward the right",
+   "cast": "down on its right knee, the arquebus aimed level to the right at full reach, the forked rest set in the ground under its barrel, the skull to the stock"
+  }
+ },
+ {
+  "name": "The Wall-Gunner",
+  "rank": "boss",
+  "archetype": "Sniper",
+  "held": [
+   "wall-gun"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the wall-gun standing upright close beside it, its butt on the ground, the right hand gripping the barrel, the left on its powder flasks",
+   "hurt": "rocked back on its heels, the wall-gun clutched upright against its chest, the gunner's coat torn open over the breastplate, the lens knocked crooked",
+   "cry": "feet planted wide, the wall-gun upright beside it in its right fist, the left fist raised to head height, the jaw thrown open in a soundless roar",
+   "kneel": "down on its right knee, both hands on the wall-gun planted upright before it, the skull bowed against the barrel, the lens still turned right",
+   "windup": "down on its right knee, the wall-gun tipped forward from upright in both hands, the stock brought to its shoulder, the barrel leaning right",
+   "attack": "kneeling on its right knee, the wall-gun laid level to the right across its left knee, the stock to the shoulder, the lens to the sight, firing at full reach",
+   "corpse": "collapsed dead in a heap of loose bones and rust-red coat, the brimmed helm rolled aside, the sockets dark, the wall-gun fallen upright against the heap",
+   "castWindup": "feet planted wide, the wall-gun standing upright before it, its butt on the ground, the right hand tipping a powder flask into the muzzle, the lens turned right",
+   "cast": "standing, feet braced wide, the wall-gun swung level to the right and braced at the hip in both hands, the muzzle aimed right, firing"
+  },
+  "splash": {
+   "expression": "a cold, unhurried aim straight at the viewer through the brass lens, the jaw set",
+   "pose": "kneeling on one knee, the wall-gun's long barrel aimed toward the viewer along the panel's diagonal, the stock at its shoulder, the lens eye at the sight"
+  }
+ },
+ {
+  "name": "Bone archer",
+  "rank": "normal",
+  "archetype": "Shooter",
+  "held": [
+   "horn bow",
+   "quiver"
+  ],
+  "poses": {
+   "idle": "feet apart, the horn bow held upright in its left hand at its side, an arrow nocked, the right hand at the quiver on its hip, the hood turned right",
+   "hurt": "stumbling back on its left foot, the horn bow clutched upright to its ribs, the hood thrown back, the cloak torn, the quiver swinging at its hip",
+   "cry": "feet planted apart, the horn bow raised upright in its left fist to head height, the right fist clenched by the quiver, the jaw dropped in a rattling cry",
+   "kneel": "down on its right knee, the horn bow held upright before it, an arrow nocked, the right hand at the quiver on its hip, the sockets turned right",
+   "windup": "feet apart, sideways on, the horn bow held upright before it in the left hand, the right hand drawing the string back to its jaw, the quiver at its hip",
+   "attack": "feet planted apart, the left arm at full reach to the right holding the horn bow upright, the string just loosed, the arrow leaving, the quiver at its hip",
+   "corpse": "collapsed dead in a small heap of bones under the cloak, the skull rolled out of the hood, the sockets dark, the horn bow and quiver fallen beside it",
+   "castWindup": "feet apart, three arrows drawn from the quiver at its hip and nocked together on the horn bow, held upright before it, the skull lowered to aim",
+   "cast": "a quick step right, the horn bow held at full reach, the string just loosed, three arrows leaving it together in a fan, the quiver at its hip"
+  }
+ },
+ {
+  "name": "The Khan of Bones",
+  "rank": "boss",
+  "archetype": "Shooter",
+  "held": [
+   "dragon-horn bow",
+   "quiver"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the dragon-horn bow held upright in its left hand at its side, the right hand resting on the great quiver at its hip, staring right",
+   "hurt": "rocked back on its left foot, the dragon-horn bow flung out wide, the fur-trimmed coat torn, lamellar plates knocked loose, the quiver swinging at its hip",
+   "cry": "feet planted apart, the dragon-horn bow raised upright in its left fist to head height, the right hand on the quiver, the jaw thrown open in a war howl",
+   "kneel": "down on its right knee, the dragon-horn bow planted upright beside it, the right hand on the quiver at its hip, the gilded helmet turned right",
+   "windup": "feet apart, sideways on, the dragon-horn bow held upright before it, the right hand drawing the string back to its jaw, the quiver at its hip",
+   "attack": "a twisting step to the right, the dragon-horn bow held at full reach to the right, the string just loosed, the arrow leaving, the right hand back at the quiver",
+   "corpse": "collapsed dead in a heap of gilded lamellar and loose bones, the fur-rimmed helmet rolled aside, the sockets dark, the dragon-horn bow and quiver fallen beside it",
+   "castWindup": "a low crouch, feet wide, the dragon-horn bow tipped up toward the upper right, the right hand drawing the string back to its jaw, the quiver at its hip",
+   "cast": "a low crouch, the dragon-horn bow aimed high to the upper right at full reach, the string just loosed, three arrows leaving high, the quiver at its hip"
+  },
+  "splash": {
+   "expression": "a proud, merciless stare down the arrow at the viewer, the gold brow plate tipped forward",
+   "pose": "a horse-archer's twist, the right foot forward, the body turned at the waist, the dragon-horn bow drawn full and aimed at the viewer, the long coat flaring, the quiver at its hip"
+  }
+ },
+ {
+  "name": "Tomb ring-guard",
+  "rank": "normal",
+  "archetype": "Thrower",
+  "held": [
+   "throwing ring"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the stack of throwing rings on its left forearm, one bronze throwing ring held up in its right hand at chest height, staring right",
+   "hurt": "stumbling back on its left foot, the throwing ring clutched in its right hand, the stacked left forearm thrown up, the headcloth knocked crooked, the kilt torn",
+   "cry": "feet planted apart, a throwing ring raised in its right fist to head height, the stacked left forearm held across its chest, the jaw gaping in a rattling cry",
+   "kneel": "down on its right knee, the left forearm with its stack of throwing rings resting on its thigh, one ring in its right hand, the sockets turned right",
+   "windup": "feet apart, the left foot forward, the right arm curled across its chest, the throwing ring held flat beside its left shoulder, ready to fling",
+   "attack": "a step to the right, the right arm flung out level at full reach, the hand just opened as the throwing ring leaves it spinning, a hand-width past the fingers",
+   "corpse": "collapsed dead in a small heap of loose bones on the pleated kilt, the headcloth slipped off the skull, the sockets dark, the throwing rings scattered beside it",
+   "castWindup": "feet apart, two throwing rings slid off the left forearm, one in each hand, both arms crossed before its chest, the rings held flat",
+   "cast": "a wide stance, both arms flung out to the right at once at full reach, the hands just opened as two throwing rings leave them spinning"
+  }
+ },
+ {
+  "name": "The Discus King",
+  "rank": "boss",
+  "archetype": "Thrower",
+  "held": [
+   "great ring"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the great ring held upright at its right side, the hand through its centre, the left hand on the gold belt, staring right",
+   "hurt": "rocked back on its left foot, the great ring held up before it as a shield, the jewelled collar knocked askew, the kilt torn, the headdress crooked",
+   "cry": "feet planted apart, the great ring raised in its right fist to head height, the left arm thrown out toward the right, the jaw gaping in a regal roar",
+   "kneel": "down on its right knee, the great ring set upright on the ground beside it under its right hand, the left hand on its thigh, the headdress turned right",
+   "windup": "feet apart, sideways on, the great ring drawn across its chest in its right hand, its edge beside the left shoulder, the body coiled to spin",
+   "attack": "a full spinning throw to the right off the planted left foot, the right arm at full reach, the hand just opened as the great ring leaves it, edge first",
+   "corpse": "collapsed dead in a heap of gold-capped bones, the striped headdress fallen beside the skull, the sockets dark, the great ring lying flat beside the heap",
+   "castWindup": "feet planted apart, the great ring held upright before its chest in both hands, the skull peering through its centre toward the right",
+   "cast": "feet planted apart, both arms thrust forward to the right at full reach, the hands just opened as the great ring leaves them, rolling upright along the ground"
+  },
+  "splash": {
+   "expression": "a regal, merciless stare at the viewer, the lapis brow lowered, the jaw set",
+   "pose": "a discus thrower's coiled twist, feet set wide, the great ring held out level at arm's length, the body wound tight, the head turned to the viewer, the kilt swinging"
+  }
+ },
+ {
+  "name": "Desert embalmer",
+  "rank": "normal",
+  "archetype": "Alchemist",
+  "held": [
+   "burial jar"
+  ],
+  "poses": {
+   "idle": "feet apart, a burial jar held up in her right hand at chest height, the left hand on the sash of jars at her hip, a cold contemptuous stare right",
+   "hurt": "stepping back on her left foot, the burial jar clutched to her chest, the gauze shawl torn, the left arm raised, wincing with contempt",
+   "cry": "feet planted apart, a burial jar raised in her right fist to head height, the left hand thrown out toward the right, a cold sneer as she calls out",
+   "kneel": "down on her right knee, the left foot planted, a burial jar held in her right hand on her thigh, the left hand on the sash of jars, glaring right",
+   "windup": "feet apart, the left foot forward, the right hand drawing the burial jar back beside her ear, the left arm pointing right, the lips curled",
+   "attack": "a step to the right, the right arm swung up and forward at full reach, the hand just opened as the burial jar leaves it on a high lob",
+   "corpse": "sprawled dead on her side, legs together, one arm flung out limp, the eyes blank and the mouth slack, a burial jar rolled from her open hand",
+   "castWindup": "feet apart, a burial jar held before her chest in her left hand, the right hand prying off its carved lid, the eyes narrowed in cold contempt",
+   "cast": "feet apart, the open burial jar held out at full reach to the right in both hands, its mouth tipped toward the enemy, a cold stare over its rim"
+  }
+ },
+ {
+  "name": "The Plague Doctor",
+  "rank": "boss",
+  "archetype": "Alchemist",
+  "held": [
+   "clay vessel",
+   "censer-bomb"
+  ],
+  "poses": {
+   "idle": "feet apart, a sealed clay vessel held up in its right hand at chest height, the left hand on the brass censer-bomb at its belt, the beaked mask turned right",
+   "hurt": "stumbling back on one foot, the clay vessel clutched to its chest, the waxed coat torn, the hat knocked crooked, the censer-bomb swinging at its belt",
+   "cry": "feet planted apart, a clay vessel raised in its right fist to head height, the left hand on the censer-bomb, the beak tipped up in a hollow shriek",
+   "kneel": "down on one knee, a clay vessel held in its lap, the left hand on the censer-bomb at its belt, the hat brim low, the lenses turned right",
+   "windup": "feet apart, the left foot forward, the right hand drawing the clay vessel back beside the brim of its hat, the left hand on the censer-bomb",
+   "attack": "a stride to the right, the right arm thrown up and forward at full reach, the hand just opened as the clay vessel leaves it, the censer-bomb at its belt",
+   "corpse": "collapsed dead in a narrow heap of waxed coat and loose bones, the beaked mask fallen beside the skull, the sockets dark, the clay vessel and censer-bomb rolled beside it",
+   "castWindup": "feet apart, the brass censer-bomb unhooked from its belt and hung low on its chain in the right hand, a clay vessel in its left hand",
+   "cast": "a step to the right, the censer-bomb swung forward on its chain at full reach, its lid open toward the enemy, a clay vessel in its left hand"
+  },
+  "splash": {
+   "expression": "a cold, clinical stillness, the round glass lenses of the beaked mask fixed on the viewer",
+   "pose": "a slow lean forward over the viewer, the long coat hanging, the censer-bomb held out toward the viewer on its chain, a clay vessel raised beside the hat brim"
+  }
+ },
+ {
+  "name": "Elf skull-bearer",
+  "rank": "normal",
+  "archetype": "Hexer",
+  "held": [
+   "skull"
+  ],
+  "poses": {
+   "idle": "feet together, the polished skull held out in his left hand at chest height, its sockets turned right, the right hand at his side, a cold superior sneer",
+   "hurt": "stepping back on his left foot, the skull clutched to his chest, the coat torn open across the chest, the right arm raised, sneering through the pain",
+   "cry": "feet apart, the skull raised in his left hand to head height, its sockets aimed right, the right hand pointing, the lips drawn back in a hiss",
+   "kneel": "down on his right knee, the skull held out in his left hand, its sockets still aimed right, the right hand on his thigh, a cold glare",
+   "windup": "feet apart, the skull drawn in close to his chest in both hands, his face bowed over it, the lips moving in a whisper",
+   "attack": "a step to the right, the left arm thrust out at full reach, the skull held out with its sockets aimed at the enemy, the right hand at his chest",
+   "corpse": "sprawled dead on his back, the long black hair spread, arms flung out limp, the eyes blank and staring, the skull rolled from his open hand",
+   "castWindup": "feet together, the skull held at his hip in his left hand, the right hand raised beside his face, palm out, the eyes narrowed",
+   "cast": "feet apart, the skull held at his hip in his left hand, the right arm thrust out to the right at full reach, the fingers clawed and dragged downward"
+  }
+ },
+ {
+  "name": "The Barrow Lich",
+  "rank": "boss",
+  "archetype": "Hexer",
+  "held": [
+   "black staff"
+  ],
+  "poses": {
+   "idle": "feet apart under the long robes, the black staff held upright in its right hand beside it, the caged crystal above its crown, the left hand at its chest",
+   "hurt": "stepping back on its left foot, the black staff tilted, the robes torn at the sleeves, the iron crown knocked crooked, the left arm raised",
+   "cry": "feet apart, the black staff raised upright in its right fist, the left hand thrown out toward the right with the bony fingers spread, the jaw gaping",
+   "kneel": "down on its right knee in its robes, leaning on the black staff planted upright beside it, the left hand at its chest, the crowned skull turned right",
+   "windup": "feet apart, the black staff drawn upright in close to its body in both hands, the caged crystal beside its skull, the head bowed",
+   "attack": "a gliding step to the right, the black staff thrust forward at full reach in both hands, the cage of iron fingers pointed at the enemy",
+   "corpse": "collapsed dead in a heap of violet robes and loose bones, the iron crown rolled beside the skull, the sockets dark, the black staff fallen across the heap",
+   "castWindup": "feet apart, the black staff held upright before it in its left hand, the right hand raised beside it, the bony fingers curled like claws",
+   "cast": "feet apart, the black staff upright in its left hand, the right arm thrust out to the right at full reach, the bony fingers clawed and dragged downward"
+  },
+  "splash": {
+   "expression": "an ancient, cold contempt, the crowned skull tilted down at the viewer, the sockets fixed on the viewer",
+   "pose": "a commanding stance, feet apart, the heavy robes swirling, the black staff thrust toward the viewer in its right hand, the left hand raised with the bony fingers spread over the viewer"
+  }
+ },
+ {
+  "name": "Urn-bearer skeleton",
+  "rank": "normal",
+  "archetype": "Area Damage Wizard",
+  "held": [
+   "funeral urn"
+  ],
+  "poses": {
+   "idle": "bare bone feet apart, the funeral urn held in both hands against its ribs, its wide mouth tipped right, the cowl lowered over the sockets",
+   "hurt": "rocked back on its bare heels, the funeral urn clutched to its ribs, the cowl thrown back, the wide sleeves torn, the skull jerked aside",
+   "cry": "feet planted apart, the funeral urn lifted in both hands to head height, its mouth aimed right, the jaw gaping in a hollow wail",
+   "kneel": "down on its right knee, the funeral urn set on its thigh under both hands, the cowled skull bowed, the sockets still turned right",
+   "windup": "feet apart, the funeral urn drawn in to its chest in both hands, tipped back toward itself, the cowl bowed over its mouth",
+   "attack": "a step to the right, the funeral urn swung forward at full reach in both hands, its wide mouth tipped toward the enemy, emptying",
+   "corpse": "collapsed dead in a heap of grave-blue robe and loose bones, the funeral urn tipped on its side beside it, the skull rolled out of the cowl, the sockets dark",
+   "castWindup": "feet apart, the funeral urn raised before its face in both hands, its mouth tipped up, the skull tipped back beneath it",
+   "cast": "feet planted apart, the funeral urn swept in a wide arc to the right at full reach in both hands, its mouth tipped toward the enemy line"
+  }
+ },
+ {
+  "name": "The Bone Wyrm",
+  "rank": "boss",
+  "archetype": "Area Damage Wizard",
+  "held": [],
+  "poses": {
+   "idle": "standing on its four gold-capped clawed legs, the ribbed bone wings folded close, the long tail curled on the ground, the horned skull high and facing right",
+   "hurt": "recoiling on its four legs, the bone wings half open, the skull jerked back, a few ribs knocked loose, the tail lashing on the ground",
+   "cry": "reared up on its hind legs, the forelegs raised to chest height, the bone wings half raised close to its back, the jaws flung wide in a silent roar",
+   "kneel": "sagged down on its haunches, one foreleg braced on the ground, the bone wings drooping, the skull low and facing right, the jaws parted",
+   "windup": "on its four legs, the bone wings folded, the long neck coiled back upright like a spring, the jaws parted over the fangs",
+   "attack": "lunging right on its four legs, the long neck snaking forward at full reach, the fanged jaws snapping shut on the enemy",
+   "corpse": "collapsed dead in a low tangled heap of ivory bones, the neck limp over the pile, the skull on the ground with dark empty sockets, the wings crumpled",
+   "castWindup": "on its four legs, the bone wings half raised, the neck drawn back upright, the skull tipped back, the jaws shut, the ribcage swelling",
+   "cast": "on its four legs, the bone wings half spread, the neck swept forward to the right in a wide arc, the jaws gaping toward the enemy line"
+  },
+  "splash": {
+   "expression": "a majestic, silent roar down at the viewer, the fanged jaws wide, the sockets fixed on the viewer",
+   "pose": "rearing on its hind legs, the ribbed bone wings spread wide like vaulted arches, the neck arched and the skull lowered toward the viewer, the gold-capped forelegs raised"
+  }
+ },
+ {
+  "name": "Bone serpent",
+  "rank": "normal",
+  "archetype": "Single Target Wizard",
+  "held": [],
+  "poses": {
+   "idle": "reared tall on its smooth coils in an S, the rib hood half fanned, the skull facing right, the fangs shut, swaying",
+   "hurt": "the coils jolted back to the left, a few ribs knocked loose from the hood, the skull thrown back, the jaws snapped open",
+   "cry": "reared up tall on its coils, the rib hood flared wide like an ivory fan, the jaws gaping in a hiss toward the right",
+   "kneel": "slumped low over its coils, the rib hood folded, the skull drooping to the right, the jaws half open, still swaying",
+   "windup": "coiled low on its coils, the neck drawn back to the left like a spring, the rib hood flared, the fangs bared",
+   "attack": "the skull and neck struck forward to the right at full reach from its coils, the jaws wide, the fangs bared, the coils stretched behind",
+   "corpse": "the coils collapsed in a low loose heap of vertebrae, the skull lying lifeless across them, the rib hood fallen flat, the sockets dark",
+   "castWindup": "reared up on its coils, the rib hood flared wide, the skull tilted back, the jaws shut, the throat drawn in",
+   "cast": "leaned forward to the right over its coils, the jaws wide open toward the enemy, the rib hood flared, the neck straight as a spear"
+  }
+ },
+ {
+  "name": "The Pale Archmage",
+  "rank": "boss",
+  "archetype": "Single Target Wizard",
+  "held": [
+   "bone wand"
+  ],
+  "poses": {
+   "idle": "feet apart under the velvet robe, the bone wand held low in its right hand, the left hand tucked in its sleeve, the hooded skull turned right",
+   "hurt": "stepping back on its left foot, the bone wand flung out wide, the stole torn, the hood knocked back, the gold circlet crooked",
+   "cry": "feet planted apart, the bone wand raised in its right hand to head height, the left hand pointing right, the jaw gaping in a dry hiss",
+   "kneel": "down on its right knee in its robe, the bone wand held across its thigh, the left hand on the ground, the hooded skull turned right",
+   "windup": "feet apart, sideways on, the bone wand drawn back upright beside its skull in the right hand, the left hand stretched toward the right",
+   "attack": "a step to the right, the right arm thrust out at full reach, the bone wand pointed straight at the enemy, the green gem at its tip leading",
+   "corpse": "collapsed dead in a heap of green velvet and chalk-white bones, the hood fallen flat, the skull rolled aside, the sockets dark, the bone wand dropped beside it",
+   "castWindup": "feet apart, the bone wand held down at its side, the left hand raised beside its hooded skull, palm out, the sockets narrowed",
+   "cast": "feet apart, the bone wand down at its right side, the left arm thrust forward at full reach to the right, the bony palm open toward the enemy"
+  },
+  "splash": {
+   "expression": "cold, scholarly disdain, the hooded skull tilted as if studying the viewer, the sockets narrowed",
+   "pose": "turned half away and looking back at the viewer, the bone wand aimed back at the viewer at arm's length, the green velvet robe swirling round its legs"
+  }
+ },
+ {
+  "name": "Skull-flail skeleton",
+  "rank": "normal",
+  "archetype": "Frontline Mage",
+  "held": [
+   "flail"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the flail held in its right hand at its side, the caged skull hanging on its chain by its knee, the left fist clenched, staring right",
+   "hurt": "staggering back on its left foot, the flail swinging loose in its right hand, the jerkin torn, the mail shirt split, the visor slammed half shut",
+   "cry": "feet planted apart, the flail raised in its right fist to head height, the caged skull dangling, the left fist shaken, the jaw open in a rattling howl",
+   "kneel": "down on its right knee, the flail's caged skull resting on the ground beside it, the right hand on the haft, the left on its thigh, glaring right",
+   "windup": "feet apart, the flail drawn across its chest in its right hand, the caged skull whirling at its left shoulder on a short chain",
+   "attack": "a wading stride to the right, the flail whipped forward at full reach, the chain straight out, the caged skull at the end of its swing",
+   "corpse": "collapsed dead in a heap of rusted mail and loose bones, the bascinet rolled off the skull, the sockets dark, the flail fallen with its caged skull beside it",
+   "castWindup": "feet planted apart, the flail held up before its chest, the caged skull lifted to face height in its left hand, the sockets staring into it",
+   "cast": "a step to the right, the flail's haft thrust out at full reach to the right, the caged skull held out on a short chain toward the enemy"
+  }
+ },
+ {
+  "name": "The Deathless Champion",
+  "rank": "boss",
+  "archetype": "Frontline Mage",
+  "held": [
+   "three-skull flail"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the three-skull flail held in both hands at its right side, the three caged skulls hanging by its knee, the great helm turned right",
+   "hurt": "rocked back on its left foot, the three-skull flail swinging loose, the tabard torn, a pauldron knocked off, bones showing through the split plate",
+   "cry": "feet planted wide, the three-skull flail raised in its right fist to head height, the caged skulls dangling, the left fist pounding its breastplate",
+   "kneel": "down on its left knee, the right foot planted, the three-skull flail's haft planted upright, the caged skulls on the ground, glaring right",
+   "windup": "feet planted wide, the three-skull flail drawn across its chest in both hands, the caged skulls whirling beside its left shoulder",
+   "attack": "a heavy stride to the right, the three-skull flail swung level in both hands at full reach, the three chains fanned out at the end of the swing",
+   "corpse": "collapsed dead in a heap of black-and-gold plate and dark bones, the spiked helm rolled aside, the sockets dark, the three-skull flail fallen across the heap",
+   "castWindup": "feet planted wide, the three-skull flail raised upright before its chest in both hands, the caged skulls hanging before its helm, about to slam down",
+   "cast": "crouched low, knees bent, the three-skull flail slammed down to the right at arm's length, the three caged skulls striking the ground together"
+  },
+  "splash": {
+   "expression": "a triumphant, deathless glare through the eye slits of the spiked helm, aimed down at the viewer",
+   "pose": "a champion's victory stance, feet planted wide, the three-skull flail whirled up beside its helm, the three chains fanned, the left fist thrust toward the viewer, the tabard swinging"
+  }
+ },
+ {
+  "name": "Barrow horn-blower",
+  "rank": "normal",
+  "archetype": "Support Mage",
+  "held": [
+   "war horn"
+  ],
+  "poses": {
+   "idle": "feet apart, the war horn held upright beside it in its right hand, the curved bell at head height, the left hand on its brooch, staring right",
+   "hurt": "stumbling back on its left foot, the war horn clutched upright to its chest, the wool cloak torn, the boar-crest helmet knocked crooked",
+   "cry": "feet planted apart, the war horn held upright in its right fist, the left fist raised to head height, the jaw thrown open in a hollow roar",
+   "kneel": "down on its right knee, leaning on the war horn planted upright beside it, the left hand on its thigh, the boar-crested skull turned right",
+   "windup": "feet apart, the war horn swung down across its body in both hands, the heavy bell by its left hip, about to swing it like a club",
+   "attack": "a step to the right, the war horn swung up and forward at full reach in both hands like a club, the heavy bell striking last",
+   "corpse": "collapsed dead in a heap of mail and rust-red cloak, the boar-crest helmet rolled beside the skull, the sockets dark, the war horn fallen across the bones",
+   "castWindup": "feet planted apart, the war horn lifted upright in both hands, the mouthpiece brought to its jaw, the skull tipped back, the bell curving up beside its helm",
+   "cast": "feet planted apart, the war horn levelled to the right in both hands at full reach, the mouthpiece at its jaw, the bell aimed toward the enemy, sounding"
+  }
+ },
+ {
+  "name": "The Eagle of the Dead Legion",
+  "rank": "boss",
+  "archetype": "Support Mage",
+  "held": [
+   "eagle standard"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the eagle standard held upright in its right hand beside it, the bronze eagle above its head, the left fist on its hip, staring right",
+   "hurt": "rocked back on its left foot, the eagle standard tilted, the lion pelt torn, scales knocked loose from the cuirass, the left arm raised",
+   "cry": "feet planted apart, the eagle standard thrust upright in its right fist, the bronze discs swinging, the left fist raised to head height, the jaw thrown open",
+   "kneel": "down on its right knee, both hands gripping the eagle standard planted upright before it, the lion-hooded skull bowed, the sockets turned right",
+   "windup": "feet apart, the eagle standard drawn back upright beside its right shoulder in both hands, the body turned, ready to swing",
+   "attack": "a step to the right, the eagle standard swung down and forward at full reach in both hands, the bronze eagle striking, the discs swinging",
+   "corpse": "collapsed dead in a heap of bronze scale and loose bones under the lion pelt, the skull rolled aside, the sockets dark, the eagle standard fallen across the heap",
+   "castWindup": "feet planted apart, the eagle standard lifted upright in both hands, its iron-shod butt held a hand above the ground, about to plant it",
+   "cast": "feet planted wide, the eagle standard driven butt-first into the ground and leaned to the right at full reach, the bronze eagle held out over the right"
+  },
+  "splash": {
+   "expression": "a proud, unbreaking stare at the viewer from under the white lion's head hood",
+   "pose": "feet planted apart, the eagle standard planted beside it with both hands stacked on the pole, the white lion pelt flowing behind, the skull tipped up over the viewer"
+  }
+ },
+ {
+  "name": "Veiled skeleton witch",
+  "rank": "normal",
+  "archetype": "Witch",
+  "held": [
+   "skull lantern"
+  ],
+  "poses": {
+   "idle": "small bony feet together under the long mourning dress, the skull lantern held up on its short chain in the right hand, the veil drawn, a spiteful stare right",
+   "hurt": "hopping back on one foot, the skull lantern swinging wildly on its chain, the veil torn, a dress sleeve ripped, the round skull knocked askew",
+   "cry": "feet planted apart, the skull lantern raised on its chain to head height, the left finger bones pointing right, the jaw open in a shrill hiss",
+   "kneel": "down on one knee in the mourning dress, the skull lantern set on the ground beside it, its chain in the right hand, glaring right through the veil",
+   "windup": "feet together, the skull lantern swung in close to its chest on its short chain, both hands cupped round it, the round skull bowed",
+   "attack": "a step to the right, the right arm held out at full reach, the skull lantern dangling on its chain toward the enemy, its eye holes aimed right",
+   "corpse": "collapsed dead in a small heap of black mourning dress and loose grey bones, the veil spread flat, the round skull lifeless, the skull lantern tipped over beside it",
+   "castWindup": "feet apart, the skull lantern held at its hip, the left hand raised beside the veil with one long finger bone crooked, counting the mercs",
+   "cast": "feet apart, the skull lantern at its hip, the left arm thrust out at full reach to the right, one long finger bone pointing at the enemy, naming it"
+  }
+ },
+ {
+  "name": "The Widow of the Ossuary",
+  "rank": "boss",
+  "archetype": "Witch",
+  "held": [
+   "raven-skull staff"
+  ],
+  "poses": {
+   "idle": "feet together, the raven-skull staff held upright in her right hand beside her, the long veil hanging, the left hand at her lace collar, a cold imperious stare right",
+   "hurt": "stepping back on her left foot, the raven-skull staff tilted, the long veil torn, a sleeve ripped below the elbow, a snarl of cold anger",
+   "cry": "feet apart, the raven-skull staff raised upright in her right hand, the left hand thrown out toward the right, the dark lips parted in a soft, contemptuous curse",
+   "kneel": "down on her right knee, leaning on the raven-skull staff planted upright beside her, the left hand at her collar, the veil fallen forward, glaring right",
+   "windup": "feet apart, the raven-skull staff drawn upright in close to her body in both hands, the caged raven skull beside her face, the eyes narrowed",
+   "attack": "a slow step to the right, the raven-skull staff swung down in a sweeping backhand at full reach, the caged raven skull striking, the veil swaying",
+   "corpse": "sprawled dead on her side, the black gown and veil spread round her, one arm flung out limp, the eyes blank, the raven-skull staff fallen from her open hand",
+   "castWindup": "feet together, the raven-skull staff upright in her left hand, the right hand raised to her dark lips, whispering into the palm, the eyes cold",
+   "cast": "feet apart, the raven-skull staff upright in her left hand, the right arm extended to the right at full reach, one long finger pointed at the enemy, whispering"
+  },
+  "splash": {
+   "expression": "imperious, cold contempt: the chin raised, looking down at the viewer through the sheer veil, the dark lips pressed thin",
+   "pose": "standing tall and still, the raven-skull staff planted beside her, the left hand raised toward the viewer with the fingers curled, the long black veil drifting behind her"
+  }
+ },
+ {
+  "name": "Death-knight skeleton",
+  "rank": "normal",
+  "archetype": "Paladin",
+  "held": [
+   "kite shield",
+   "mace"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the kite shield held upright before it on its left arm, the mace low in its right hand at its side, the T-slit helm turned right",
+   "hurt": "pushed back a step on its left foot, the kite shield jolted aside, the mace held out wide, the surcoat torn, a rib showing through the split plate",
+   "cry": "feet planted apart, the kite shield braced before it, the mace raised in its right fist to head height, the jaw rattling in a hollow oath",
+   "kneel": "down on its right knee, the kite shield planted upright before it, the mace resting on its thigh, the T-slit helm turned right",
+   "windup": "feet planted apart, the kite shield held before it, the mace drawn back upright beside its right shoulder, the skull lowered behind the shield",
+   "attack": "a step to the right, the kite shield held to its chest, the mace hooked round the shield's edge in a sideways blow at full reach",
+   "corpse": "collapsed dead in a heap of black plate and loose bones, the kite shield fallen flat beside it, the helm rolled off, the sockets dark, the mace dropped beside it",
+   "castWindup": "feet planted apart, the kite shield raised upright before its face, the mace held low at its side, the skull bowed behind the white skull device",
+   "cast": "feet planted apart, the kite shield lifted up to the right at full reach on the left arm, the white skull device turned toward the enemy, the mace held low"
+  }
+ },
+ {
+  "name": "The Oathless Commander",
+  "rank": "boss",
+  "archetype": "Paladin",
+  "held": [
+   "bone shield",
+   "morningstar"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the bone shield held upright before it on the left arm, the morningstar low in its right hand, the crowned helm turned right",
+   "hurt": "rocked back on its heels, the bone shield jolted aside, the morningstar held out wide, the cloak torn, iron bands snapped on its arm bones",
+   "cry": "feet planted wide, the bone shield braced before it, the morningstar raised in its right fist to head height, the jaw thrown open in a war cry",
+   "kneel": "down on its right knee, the bone shield planted upright before it, the morningstar resting on its thigh, the crowned helm bowed, the sockets turned right",
+   "windup": "feet planted wide, the bone shield held before it, the morningstar drawn back upright beside its right shoulder, the cloak hanging",
+   "attack": "a crushing step to the right, the bone shield held to its chest, the morningstar swung down and forward at full reach, the spiked head striking",
+   "corpse": "collapsed dead in a heap of black plate and iron-banded bones, the bone shield fallen flat, the crowned helm rolled aside, the sockets dark, the morningstar dropped",
+   "castWindup": "feet planted wide, the bone shield set upright on the ground before it, the morningstar held low, the crowned helm bowed behind the shield's edge",
+   "cast": "feet planted wide, the bone shield raised up to the right at full reach, its face of fused bone plates turned toward the enemy, the morningstar held low"
+  },
+  "splash": {
+   "expression": "cold, sovereign contempt from behind the raised visor, the sockets looking down on the viewer",
+   "pose": "a looming forward lean, feet planted wide, the bone shield thrust toward the viewer on its left arm, the morningstar hanging ready at its right side, the heavy cloak spread behind"
+  }
+ },
+ {
+  "name": "Orc bone-priest",
+  "rank": "normal",
+  "archetype": "Animal Master",
+  "held": [
+   "bone raven",
+   "bone-tipped spear"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the long bone-tipped spear held upright in his right hand beside him, the bone raven perched on his raised left forearm, a hungry glare right",
+   "hurt": "staggering back on his left foot, the bone-tipped spear clutched upright, the bone raven flapping on his left arm, the bone harness torn loose, snarling",
+   "cry": "feet planted wide, the bone-tipped spear raised upright in his right fist, the bone raven on his left arm with its beak gaping, roaring with tusks bared",
+   "kneel": "down on his right knee, leaning on the bone-tipped spear planted upright beside him, the bone raven perched on his left forearm, glaring right",
+   "windup": "feet apart, the left foot forward, the bone raven crouched on his left forearm ready to launch, the bone-tipped spear drawn back upright beside his right shoulder",
+   "attack": "feet planted, the bone-tipped spear pointed right at full reach, the bone raven diving off his left arm to the right, its bone wings swept back, beak first",
+   "corpse": "sprawled dead on his side, the tusked jaw slack, the eyes blank, arms limp, the bone-tipped spear fallen beside him, the bone raven collapsed lifeless on his chest",
+   "castWindup": "feet apart, the bone-tipped spear drawn upright in close, its point at head height, the bone raven perched on his left forearm, its wings half raised",
+   "cast": "a long lunge to the right, the bone-tipped spear thrust out at full reach, pointing at the enemy, the bone raven perched on his left arm, shrieking"
+  }
+ },
+ {
+  "name": "The Huntmaster of the Dead",
+  "rank": "boss",
+  "archetype": "Animal Master",
+  "held": [
+   "boar spear",
+   "sabre-cat"
+  ],
+  "poses": {
+   "idle": "feet apart, the boar spear held upright in its right hand beside it, the bone sabre-cat sitting upright close at its side, its skull at the huntmaster's chest",
+   "hurt": "rocked back on its left foot, the boar spear clutched upright, the hunting coat torn, the plumed hat knocked crooked, the bone sabre-cat crouched snarling at its side",
+   "cry": "feet planted apart, the boar spear raised upright in its right fist, the left arm thrown out toward the right, the bone sabre-cat beside it roaring with fangs bared",
+   "kneel": "down on its right knee, leaning on the boar spear planted upright beside it, the bone sabre-cat crouched low at its side, both skulls turned right",
+   "windup": "feet apart, the boar spear drawn back upright beside its right shoulder, the bone sabre-cat crouched low at its feet, the haunches bunched to spring",
+   "attack": "the bone sabre-cat leaping right at full reach, fangs bared and claws out, the huntmaster a step behind it on the left, the boar spear pointed right",
+   "corpse": "collapsed dead in a heap of hunting coat and bones, the sockets dark, the boar spear beside it, the bone sabre-cat slumped lifeless at its side",
+   "castWindup": "feet apart, the boar spear held upright before it in both hands, the point at head height, the bone sabre-cat sitting upright at its side, watching right",
+   "cast": "a long lunge to the right, the boar spear thrust straight out at full reach in both hands, pointing at the enemy, the bone sabre-cat stalking low beside its legs"
+  },
+  "splash": {
+   "expression": "a cold, patient hunger, the skull tipped forward under the plumed hat, the sockets fixed on the viewer as on quarry",
+   "pose": "crouched low beside the bone sabre-cat, one hand on its skull, the boar spear angled along the diagonal toward the viewer, the sabre-cat snarling at the viewer, ready to be loosed"
+  }
+ }
+]

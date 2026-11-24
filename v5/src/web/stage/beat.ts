@@ -34,6 +34,7 @@ export interface AttackSpec {
   applies?: 'none' | 'dot' | 'stun' | 'weaken' | 'mark';
   form?: 'beam' | 'orb' | 'shards' | 'stream' | 'none' | 'lightning'; effect?: 'impact' | 'pillar';
   ability?: string; // shown over the attacker on use (point 165)
+  key?: string | number; // the caller's id for this action, handed back on its hit and kill cues (D-1116)
 }
 export interface BeatHost extends World { stop: number; shakeA: number; push: { x: number; y: number; a: number; a0: number } | null; whiteA: number; slow: number; sound(n: SoundName, volume?: number): void; cue(name: string, data: any): void }
 
@@ -159,7 +160,7 @@ export class FightBeat {
   }
   hitTarget(u: Actor, i: number, dir: number): void {
     const p = this.p, sc = this.sc, fx: FX = sc.fx, ws = WSCALE[p.cfg.weight as Weight], h = p.hits[i], out = this.outOf(i), o = OUT[out], hit: Hit = p.cfg.hits[i] ?? { target: u.id };
-    sc.cue('hit', { target: u.id, index: i, outcome: out, kill: !!hit.kill, dmg: hit.dmg });
+    sc.cue('hit', { target: u.id, actor: p.A.id, key: p.cfg.key, index: i, outcome: out, kill: !!hit.kill, dmg: hit.dmg });
     if (out === 'miss') { u.kb = -8; fx.text(u.x, u.P(u.fr('idle').points.head, 'idle')[1] - 0.12 * u.figH(), '', '#fff', 24, 'MISS', '#c0c4cc'); sc.sound('miss'); return; }
     u.force = 'hurt'; u.flash = out === 'crit' ? 1.6 : out === 'immune' ? 0.4 : 1; u.kb = { small: 6, medium: 11, big: 16 }[p.tier as Tier] * ws;
     if (p.n === 1) this.impact(h, u, 1, dir, out);
@@ -194,7 +195,7 @@ export class FightBeat {
         sc.fx.decal(u.x, sc.gy, u.figH() * 0.45, pool, 0.75, 600); // the fallen stay where they fell; the walk clears them
         sc.sound(u.side === 'squad' ? 'merc-downed' : u.boss ? 'boss-death' : 'kill');
         if (p.tier === 'big') sc.slow = 0.5; // slow motion on the kill (point 183)
-        sc.cue('kill', { target: u.id });
+        sc.cue('kill', { target: u.id, actor: p.A.id, key: p.cfg.key });
         return;
       }
       const ap = p.cfg.applies; if (out === 'immune' || out === 'blocked' || out === 'miss' || !ap || ap === 'none') return;

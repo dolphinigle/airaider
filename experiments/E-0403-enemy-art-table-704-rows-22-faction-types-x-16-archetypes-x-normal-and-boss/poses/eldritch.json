@@ -1,0 +1,663 @@
+[
+ {
+  "name": "Crab-shell deep one",
+  "rank": "normal",
+  "archetype": "Guardian",
+  "held": [
+   "crab shield",
+   "coral club"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the crab shield held upright before him on his left arm, the coral club low in his right hand, a zealous glare right",
+   "hurt": "shoved back on his left foot, the crab shield jolted aside, the coral club held out wide, the coral harness torn across his chest, grimacing",
+   "cry": "feet planted wide, the crab shield braced before him, the coral club raised in his right fist to head height, the gills flared, roaring",
+   "kneel": "down on his right knee, the crab shield planted upright before him, the coral club resting on his thigh, the fin crest flat, glaring right",
+   "windup": "feet planted wide, the crab shield held before him, the coral club drawn back upright beside his right shoulder, the gills flared",
+   "attack": "a heavy step to the right, the crab shield held to his chest, the coral club swung round its rim in a low hooking blow at full reach",
+   "corpse": "sprawled dead on his back, the crab shield fallen flat beside him, the arms flung out, the eyes blank, the coral club dropped from his webbed hand",
+   "castWindup": "feet planted wide, the crab shield drawn in close to his chest, the coral club low at his side, the shoulders hunched, bracing",
+   "cast": "a driving step to the right, the crab shield rammed forward at full reach, its claw jutting from the rim, the coral club held low"
+  }
+ },
+ {
+  "name": "The Shellwall Horror",
+  "rank": "boss",
+  "archetype": "Guardian",
+  "held": [],
+  "poses": {
+   "idle": "braced on its eight great tentacles, the wall of black chitin plates upright and still, the edge tentacles curling, the eye slit turned right",
+   "hurt": "rocked back on its eight tentacles, the chitin plates knocked askew, a plate cracked, the edge tentacles flinching in",
+   "cry": "rearing up on its eight tentacles, the chitin wall lifted tall, the crown of tentacle tips flared wide, the edge tentacles lashing",
+   "kneel": "sagged low on its curled tentacles, the chitin wall tilted forward, the edge tentacles drooping, the eye slit still turned right",
+   "windup": "braced on its eight tentacles, the chitin wall leaned back, two great tentacles drawn up beside the plates, coiled to strike",
+   "attack": "lunging right on its eight tentacles, two great tentacles whipped out from behind the chitin wall at full reach, lashing",
+   "corpse": "collapsed dead in a low heap, the chitin wall fallen flat over its limp tentacles, the eye slit dark and lifeless",
+   "castWindup": "braced low on its eight tentacles, the chitin wall drawn upright, the tentacles bunched beneath it, about to lurch forward",
+   "cast": "lurching forward to the right on its eight tentacles, the whole chitin wall slammed forward at full reach, the tentacles pushing behind"
+  },
+  "splash": {
+   "expression": "a cold, implacable presence, the eye slit fixed on the viewer, the crown of tentacles flared",
+   "pose": "a towering wall of black chitin filling the way before the viewer, braced wide on its eight tentacles, the crown of tentacle tips curling over the top, the slit aimed at the viewer"
+  }
+ },
+ {
+  "name": "Abyssal maul-horror",
+  "rank": "normal",
+  "archetype": "Heavyweight",
+  "held": [],
+  "poses": {
+   "idle": "hunched on its thick legs, the two clubbed arms hanging to the ground, the eyeless head sunk low, the maw shut, facing right",
+   "hurt": "rocked back on its thick legs, the clubbed arms flung up, the hunched back jolted, the fanged maw gaping",
+   "cry": "planted wide on its thick legs, both clubbed arms raised to head height, the fanged maw wide in a roar",
+   "kneel": "sagged down on its haunches, both clubbed arms braced on the ground, the head drooping, the maw half open, facing right",
+   "windup": "planted on its thick legs, both clubbed arms drawn up and crossed before its chest, the hunched back coiled",
+   "attack": "a lurching step to the right, both clubbed arms swung round together in a level sweep at full reach",
+   "corpse": "collapsed dead in a low hunched heap, the clubbed arms limp on the ground, the maw slack, the head lifeless",
+   "castWindup": "planted wide on its thick legs, both clubbed arms lifted upright before its chest, the knotted clubs at head height, about to slam down",
+   "cast": "crouched low on its thick legs, both clubbed arms slammed together into the ground to its right at arm's length"
+  }
+ },
+ {
+  "name": "The Leviathan's Jaw",
+  "rank": "boss",
+  "archetype": "Heavyweight",
+  "held": [
+   "jawbone"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the jawbone held upright in his right hand beside him, its teeth turned out, the left fist at his belt, a wrathful glare right",
+   "hurt": "rocked back on his left foot, the jawbone dropped low, the tooth harness torn across his chest, the left arm raised, roaring",
+   "cry": "feet planted wide, the jawbone held upright in his right fist, the left fist pounding his chest, the gills flared, roaring",
+   "kneel": "down on his left knee, the right foot planted, both hands on the jawbone planted upright before him, the fin crest lowered, glaring right",
+   "windup": "feet planted wide, the jawbone drawn back across his chest in both hands, its toothed edge beside his left shoulder, the body coiled",
+   "attack": "a slow heavy stride to the right, the jawbone swung in a wide level arc in both hands at full reach, its teeth leading",
+   "corpse": "sprawled dead on his back, the arms flung out, the gills slack, the eyes blank, the jawbone fallen from his open hand",
+   "castWindup": "feet planted wide, the jawbone held upright before his chest in both hands, its tip at head height, about to slam it down",
+   "cast": "crouched low with knees bent, the jawbone slammed teeth-first into the ground to his right at arm's length, both hands on the bone"
+  },
+  "splash": {
+   "expression": "a wrathful, butcher's glare down at the viewer, the gills flared, the teeth bared",
+   "pose": "a wide planted stance, feet far apart, the jawbone hoisted upright beside him in both hands, its teeth along the panel's height, leaning in toward the viewer"
+  }
+ },
+ {
+  "name": "Eel-quick deep one",
+  "rank": "normal",
+  "archetype": "Rogue",
+  "held": [
+   "stingray spines"
+  ],
+  "poses": {
+   "idle": "bare webbed feet apart in a low crouch, both stingray spines held low, one in each hand, the points angled right, a savage hungry stare",
+   "hurt": "hopping back on her left foot, both stingray spines flung wide, an anklet snapped, the tentacle hair flung back, a savage hiss",
+   "cry": "feet apart, both stingray spines raised to head height and crossed, the gills flared, a savage hungry shriek",
+   "kneel": "down on her right knee, the left foot planted, both stingray spines crossed before her chest, the eyes still fixed right",
+   "windup": "feet apart, the left foot forward, both stingray spines drawn across her chest, crossed at the left shoulder, coiled low",
+   "attack": "a low sliding dash to the right on bare feet, both stingray spines slashing out at full reach one after the other, the body stretched long",
+   "corpse": "sprawled dead on her side, one arm flung out limp, the tentacle hair spread, the eyes blank, both stingray spines fallen beside her",
+   "castWindup": "feet apart, sideways on, both stingray spines reversed along her forearms beside the fin ridges, the body coiled low, about to spin",
+   "cast": "a spinning slash to the right off the webbed feet, the body turned through, both stingray spines swept out at full reach, high and low"
+  }
+ },
+ {
+  "name": "The Swordfish Barb",
+  "rank": "boss",
+  "archetype": "Rogue",
+  "held": [
+   "swordfish bills"
+  ],
+  "poses": {
+   "idle": "bare webbed feet apart, both swordfish bills held low and forward, one in each hand, the arm sails folded, a cold focused stare right",
+   "hurt": "stepping back on his left foot, both swordfish bills flung wide, the coral arm guard torn off, a forearm fin split, grimacing",
+   "cry": "feet apart, both swordfish bills raised to head height and clashed together, the arm sails flared, the gills wide, a cold roar",
+   "kneel": "down on his right knee, the left foot planted, both swordfish bills planted point-down beside him, the head lowered, glaring right",
+   "windup": "feet apart, the left foot forward, both swordfish bills drawn back upright beside his shoulders, the points up, the sails flared",
+   "attack": "a darting lunge to the right, both swordfish bills thrust straight out at full reach side by side, the arm sails swept back",
+   "corpse": "sprawled dead on his back, the arm sails folded limp, the gills slack, the eyes blank, both swordfish bills fallen from his open hands",
+   "castWindup": "feet apart, low, both swordfish bills crossed before his chest, the points angled down, the arm sails folded tight",
+   "cast": "a whirling dash to the right on webbed feet, both swordfish bills slashed out at full reach in a cross cut, the arm sails fanned wide"
+  },
+  "splash": {
+   "expression": "a cold, butcher's focus, the gold-ringed eyes fixed on the viewer over the crossed bills",
+   "pose": "a fast lunge toward the viewer, the left foot forward, one of the swordfish bills thrust at the viewer and the other drawn back, the arm sails flared wide"
+  }
+ },
+ {
+  "name": "Coral-glaive deep one",
+  "rank": "normal",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "glaive"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the glaive held upright in her right hand beside her, the coral blade above her head, the left hand at her side, a zealous glare right",
+   "hurt": "stepping back on her left foot, the glaive tilted, a coral pauldron knocked loose, the left arm raised, a cold wince",
+   "cry": "feet planted apart, the glaive thrust upright in her right fist, the left fist raised to head height, the gills flared, a zealous cry",
+   "kneel": "down on her right knee, both hands on the glaive planted upright before her, the head bowed, the eyes turned right",
+   "windup": "feet apart, the glaive drawn back upright beside her right shoulder in both hands, the coral blade up, the body turned",
+   "attack": "a step to the right, the glaive swept low and level across at full reach in both hands, the hooked coral blade hooking in",
+   "corpse": "sprawled dead on her back, the arms flung out, the eyes blank, the tentacle hair spread, the glaive fallen beside her",
+   "castWindup": "feet apart, the glaive held upright before her face in both hands, the eyes closed, the lips moving in a vow",
+   "cast": "a long lunge to the right, the glaive thrust straight out at full reach in both hands, the coral hook leading"
+  }
+ },
+ {
+  "name": "The High Spawn of the Trench",
+  "rank": "boss",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "falchion"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the falchion held point-down before him, both hands on the whalebone grip, the pearl crown in his fins, an imperious glare right",
+   "hurt": "rocked back on his left foot, the falchion swept low, a chitin pauldron torn off, the crab-shell breastplate cracked open, roaring",
+   "cry": "feet planted wide, the falchion raised upright in his right fist to head height, the left arm flung out toward the right, the gills flared",
+   "kneel": "down on his right knee, the falchion planted point-down before him, both hands stacked on the grip, the fin crown bowed, glaring right",
+   "windup": "feet planted wide, the falchion drawn back upright beside his right shoulder in both hands, the black glass edge turned out",
+   "attack": "a heavy step to the right, the falchion cut down in a long diagonal stroke in both hands at full reach, past the end of its swing",
+   "corpse": "sprawled dead on his back, the arms flung out, the gills slack, the eyes blank, the falchion fallen beside his open hand",
+   "castWindup": "feet planted wide, sideways on, the falchion held level at shoulder height in both hands, drawn in close, the point aimed right",
+   "cast": "a lunge to the right, the front foot stamped, the falchion thrust straight out at full reach in both hands, pointing at the enemy"
+  },
+  "splash": {
+   "expression": "an imperious, hungry glare down at the viewer, the fin crown raised, the gills flared",
+   "pose": "stepping forward over the viewer, the falchion raised upright beside his head in his right hand, the left hand reaching down toward the viewer, the war wrap swinging"
+  }
+ },
+ {
+  "name": "Lure-stalker",
+  "rank": "normal",
+  "archetype": "Sniper",
+  "held": [],
+  "poses": {
+   "idle": "reared on its smooth tentacle coils, the eel body in an S, the lure stalk arched forward before its brow, the long jaw shut, the eyes turned right",
+   "hurt": "the tentacle coils jolted back to the left, a fin torn, the lure stalk whipped aside, the jaw snapped open",
+   "cry": "reared tall on its tentacle coils, the fins flared, the lure stalk arched, the needle-toothed jaw gaping toward the right",
+   "kneel": "slumped low over its tentacle coils, the fins folded, the lure stalk drooping, the head sagging to the right, the eyes half shut",
+   "windup": "coiled low on its tentacles, the neck drawn back to the left like a spring, the long jaw aimed right, the throat swollen",
+   "attack": "the head thrust forward to the right at full reach over its coils, the long jaw open, spitting, the neck straight as a spear",
+   "corpse": "the tentacle coils collapsed in a low heap, the long head lying lifeless across them, the lure stalk limp, the eyes blank",
+   "castWindup": "reared up on its tentacle coils, the head tilted back, the long jaw pointed up, the fins flared, the throat swollen",
+   "cast": "reared on its tentacle coils, the long jaw aimed up to the right at full reach, open wide, the fins flared, spitting high toward the enemy"
+  }
+ },
+ {
+  "name": "The Leviathan Hunter",
+  "rank": "boss",
+  "archetype": "Sniper",
+  "held": [
+   "speargun"
+  ],
+  "poses": {
+   "idle": "feet apart, the speargun held upright in his right hand beside him, the narwhal tusk loaded, the left hand on the bandolier, a patient hungry glare right",
+   "hurt": "stepping back on his left foot, the speargun clutched to his chest, the sharkskin bandolier torn loose, tusks spilling, grimacing",
+   "cry": "feet planted apart, the speargun raised upright in his right fist to head height, the left fist clenched, the gills flared, a savage roar",
+   "kneel": "down on his right knee, the speargun held upright before him, a narwhal tusk being slid into its groove, glaring right",
+   "windup": "dropped low on his right knee, the speargun brought up to his shoulder, its barrel tipped toward the right, sighting",
+   "attack": "kneeling on his right knee, the speargun aimed level to the right at full reach, the stock at his shoulder, the narwhal tusk just fired",
+   "corpse": "sprawled dead on his side, the gills slack, the eyes blank, the speargun fallen beside him, tusks spilled from the bandolier",
+   "castWindup": "feet planted apart, the speargun held upright, a second narwhal tusk being pulled from the bandolier, the eyes on the right",
+   "cast": "lying flat on his belly, the speargun aimed level to the right at full reach, the stock to his cheek, the tusk just fired"
+  },
+  "splash": {
+   "expression": "a savage, patient hunger, one teal eye along the speargun at the viewer, the torn fin crest raised",
+   "pose": "crouched low on one knee, the speargun aimed at the viewer along the panel's diagonal, the barbed narwhal tusk pointed out, the bandolier across his chest"
+  }
+ },
+ {
+  "name": "Tooth-arrow deep one",
+  "rank": "normal",
+  "archetype": "Shooter",
+  "held": [
+   "whalebone bow",
+   "quiver"
+  ],
+  "poses": {
+   "idle": "bare webbed feet apart, the whalebone bow held upright in her left hand, an arrow nocked, the right hand at the quiver on her hip, a cold stare right",
+   "hurt": "stumbling back on her left foot, the whalebone bow clutched upright, the coral arm guard knocked loose, the quiver swinging at her hip, a cold wince",
+   "cry": "feet planted apart, the whalebone bow raised upright in her left fist to head height, the right hand on the quiver, the gills flared, a cold cry",
+   "kneel": "down on her right knee, the whalebone bow held upright before her, an arrow nocked, the right hand at the quiver on her hip, aiming right",
+   "windup": "feet apart, sideways on, the whalebone bow held upright before her, the right hand drawing the string back to her jaw, the quiver at her hip",
+   "attack": "feet planted apart, the left arm at full reach to the right with the whalebone bow upright, the string just loosed, the quiver at her hip",
+   "corpse": "sprawled dead on her side, one arm flung out, the eyes blank, the whalebone bow fallen beside her, arrows spilled from the quiver",
+   "castWindup": "feet apart, two arrows from the quiver at her hip nocked together on the whalebone bow, held upright, the head lowered to aim",
+   "cast": "a quick step to the right, the whalebone bow held at full reach, the string just loosed, two arrows leaving together, the quiver at her hip"
+  }
+ },
+ {
+  "name": "The Reef Archer-Queen",
+  "rank": "boss",
+  "archetype": "Shooter",
+  "held": [
+   "coral bow",
+   "quiver"
+  ],
+  "poses": {
+   "idle": "bare webbed feet apart, the coral bow held upright in her left hand at her side, the right hand on the great quiver at her hip, a cold sneer right",
+   "hurt": "stepping back on her left foot, the coral bow flung out wide, a gold arm band snapped, the tentacle hair flung, the quiver swinging at her hip",
+   "cry": "feet planted apart, the coral bow raised upright in her left fist to head height, the right hand on the quiver, a commanding cry",
+   "kneel": "down on her right knee, the coral bow planted upright beside her, the right hand on the quiver at her hip, the coral crown high, glaring right",
+   "windup": "feet apart, sideways on, the coral bow upright before her, three arrows drawn back on the gold string in her right hand, the quiver at her hip",
+   "attack": "feet planted apart, the coral bow at full reach to the right, the gold string just loosed, three arrows leaving in a tight fan, the quiver at her hip",
+   "corpse": "sprawled dead on her side, the long tentacle hair spread, the eyes blank, the coral crown fallen, the coral bow and quiver beside her open hand",
+   "castWindup": "feet apart, the coral bow tipped toward the upper right, the gold string drawn back to her jaw, the quiver at her hip, the eyes narrowed",
+   "cast": "feet planted apart, the coral bow aimed high to the upper right at full reach, the gold string just loosed, the quiver at her hip, the left arm straight"
+  },
+  "splash": {
+   "expression": "a cold, imperious sneer at the viewer, the chin raised under the black coral crown",
+   "pose": "a twisting draw, the hips turned and the shoulders square to the viewer, the coral bow drawn full and aimed at the viewer, the tentacle hair swinging, the quiver at her hip"
+  }
+ },
+ {
+  "name": "Conch-hurling deep one",
+  "rank": "normal",
+  "archetype": "Thrower",
+  "held": [
+   "conch"
+  ],
+  "poses": {
+   "idle": "feet planted wide, a conch shell held up in his right hand at chest height, the left hand on the net bag at his hip, a sullen glare right",
+   "hurt": "rocked back on his heels, the conch clutched to his chest, the net bag's cord snapped across his chest, an arm ring knocked off, grimacing",
+   "cry": "feet planted wide, a conch raised in his right fist to head height, the left fist pounding his chest, the gills flared, a brutal roar",
+   "kneel": "down on his right knee, the net bag of conchs in his lap, one conch in his right hand, glaring right",
+   "windup": "feet planted wide, the left foot forward, the conch drawn back beside his ear in his right hand, the left arm pointing right",
+   "attack": "a heaving step to the right, the right arm hurled forward at full reach, the hand just opened as the conch leaves it, a hand-width past the fingers",
+   "corpse": "sprawled dead on his back, the arms flung out, the gills slack, the eyes blank, conchs spilled from the net bag beside him",
+   "castWindup": "feet planted wide, two conchs held together in both hands before his chest, the body twisted left, ready to heave",
+   "cast": "a big stride to the right, both arms flung forward at full reach, the hands just opened as two conchs leave them together"
+  }
+ },
+ {
+  "name": "The Reef-Breaker",
+  "rank": "boss",
+  "archetype": "Thrower",
+  "held": [
+   "coral boulder"
+  ],
+  "poses": {
+   "idle": "hunched on its thick legs, the coral boulder held in both tentacle hands against its chest, the humped reef back high, the eyeless head turned right",
+   "hurt": "rocked back on its thick legs, the coral boulder clutched to its chest, coral chips knocked off its back, the maw tentacles flinching",
+   "cry": "planted wide on its thick legs, the coral boulder hugged to its chest, the ring of tentacles flared round its gaping maw, roaring",
+   "kneel": "sagged down on its haunches, the coral boulder set on the ground under both tentacle hands, the head drooping, facing right",
+   "windup": "planted on its thick legs, the coral boulder lifted to chest height in both tentacle hands, the body twisted left, ready to heave",
+   "attack": "a lurching stride to the right, both long arms thrown forward at full reach, the tentacle hands just opened as the coral boulder leaves them",
+   "corpse": "collapsed dead in a low hunched heap of reef and hide, the long arms limp, the maw slack, the coral boulder rolled beside it",
+   "castWindup": "hunched on its thick legs, the coral boulder held against its belly in one arm, the other tentacle hand tearing a lump from its own back",
+   "cast": "a stride to the right, the coral boulder held in one arm, the other arm flung forward at full reach, a lump of reef just leaving the tentacle hand"
+  },
+  "splash": {
+   "expression": "a terrifying, rumbling roar at the viewer, the ring of tentacles flared round the gaping maw",
+   "pose": "rearing up to its full height, the coral boulder hoisted high in both tentacle hands over its humped back, the eyeless head lowered toward the viewer, legs planted wide"
+  }
+ },
+ {
+  "name": "Ink-flask seer",
+  "rank": "normal",
+  "archetype": "Alchemist",
+  "held": [
+   "ink flask"
+  ],
+  "poses": {
+   "idle": "feet together in wooden sandals, an ink flask held up in her right hand at chest height, the left hand on her sash of flasks, a zealous unblinking stare right",
+   "hurt": "stepping back on her left foot, the ink flask clutched to her chest, a coat sleeve torn, the loose hair flung across her face, a fixed stare",
+   "cry": "feet apart, an ink flask raised in her right fist to head height, the left hand pointing right, the mouth open, shrieking a prophecy",
+   "kneel": "down on her right knee, an ink flask held in both hands on her thigh, the lips moving, the wide eyes fixed right",
+   "windup": "feet apart, the left foot forward, the right hand drawing the ink flask back beside her ear, the left arm pointing right, murmuring",
+   "attack": "a step to the right, the right arm swung up and forward at full reach, the hand just opened as the ink flask leaves it on a high lob",
+   "corpse": "sprawled dead on her side, the black hair spread, one arm flung out limp, the eyes blank and wide, an ink flask rolled from her open hand",
+   "castWindup": "feet together, an ink flask uncorked and held to her lips, the head tipped back, the eyes wide and unblinking",
+   "cast": "feet apart, the head thrust forward to the right, the empty ink flask held out at full reach, the mouth open toward the enemy, chanting"
+  }
+ },
+ {
+  "name": "The Venom Pearl",
+  "rank": "boss",
+  "archetype": "Alchemist",
+  "held": [
+   "venom globe"
+  ],
+  "poses": {
+   "idle": "bare feet apart, a venom globe held up in her right hand at chest height, the left hand on her girdle of globes, a cold appraising stare right",
+   "hurt": "stepping back on her left foot, the venom globe clutched to her chest, an anklet snapped, the white tentacle hair flung loose, a cold hiss",
+   "cry": "feet apart, a venom globe raised in her right fist to head height, the left hand flicked toward the right, a cold contemptuous call",
+   "kneel": "down on her right knee, a venom globe held in her right hand on her thigh, the left hand on her girdle, glaring right",
+   "windup": "feet apart, the left foot forward, the venom globe drawn back beside her ear in her right hand, the left arm pointing right",
+   "attack": "a step to the right, the right arm tossed up and forward at full reach, the hand just opened as the venom globe leaves it on a lob",
+   "corpse": "sprawled dead on her side, the white tentacle hair spread, the eyes blank, a venom globe rolled from her open hand, the girdle slack",
+   "castWindup": "feet apart, two venom globes rolled in her right palm before her face, the eyes narrowed, choosing one",
+   "cast": "feet apart, the right arm flicked out low to the right at full reach, the fingers just opened as two venom globes roll from them"
+  },
+  "splash": {
+   "expression": "a cold, appraising stare at the viewer, the head tilted, weighing where to throw",
+   "pose": "a slow sideways step toward the viewer, a venom globe held up between two fingers before her face, the other hand on the girdle of globes, the white tentacle hair drifting"
+  }
+ },
+ {
+  "name": "Bell-drifter",
+  "rank": "normal",
+  "archetype": "Hexer",
+  "held": [],
+  "poses": {
+   "idle": "hovering low, the violet bell upright, the ribbon tentacles trailing down to the ground, the single gold eye turned right",
+   "hurt": "jolted back hovering, the bell dented in on the right, the ribbon tentacles tangled, the gold eye squeezed half shut",
+   "cry": "hovering, the bell swollen wide, the ribbon tentacles fanned out below, the rim tentacles flared, the gold eye wide",
+   "kneel": "sunk low to the ground, the bell slumped and lopsided, the ribbon tentacles pooled under it, the gold eye half shut, still turned right",
+   "windup": "hovering low, the bell pulled in tight and narrow, the ribbon tentacles drawn up beneath it, the gold eye narrowed",
+   "attack": "drifting to the right, the bell tipped forward, the ribbon tentacles lashed out to the right at full reach, stinging",
+   "corpse": "collapsed dead in a flat deflated heap on the ground, the bell spread limp over its tangled tentacles, the gold eye blank",
+   "castWindup": "hovering low, the bell pulsing wide, the ribbon tentacles hanging still below, the gold eye opening fully",
+   "cast": "hovering, the bell leaned far toward the right, the single gold eye turned full on the enemy, the ribbon tentacles swaying below"
+  }
+ },
+ {
+  "name": "The Abyssal Matriarch",
+  "rank": "boss",
+  "archetype": "Hexer",
+  "held": [
+   "coral sceptre"
+  ],
+  "poses": {
+   "idle": "feet apart, the coral sceptre held upright in her right hand beside her, its pearl strands hanging, the left hand at her mantle, an imperious glare right",
+   "hurt": "stepping back on her left foot, the coral sceptre tilted, the sharkskin mantle torn, pearl strands snapped, a cold snarl",
+   "cry": "feet apart, the coral sceptre raised upright in her right fist, the left hand thrown out toward the right, the mouth open in a high, cold song",
+   "kneel": "down on her right knee, leaning on the coral sceptre planted upright beside her, the left hand at her chest, the coronet high, glaring right",
+   "windup": "feet apart, the coral sceptre drawn upright in close in both hands, the coral head beside her face, the lips parted in song",
+   "attack": "a step to the right, the coral sceptre thrust forward at full reach in both hands, the coral head aimed at the enemy, the pearl strands swinging",
+   "corpse": "sprawled dead on her back, the mantle spread under her, the eyes blank, the pearls scattered, the coral sceptre fallen from her open hand",
+   "castWindup": "feet apart, the coral sceptre upright in her left hand, the right hand raised beside her face, the webbed fingers spread, singing",
+   "cast": "feet apart, the coral sceptre upright in her left hand, the right arm thrust out to the right at full reach, the webbed fingers clawed and dragged downward, singing"
+  },
+  "splash": {
+   "expression": "a zealous, imperious glare down at the viewer, the lips parted in a cold song",
+   "pose": "standing tall, feet together, the coral sceptre lifted high in her right hand, the left palm turned toward the viewer, the sharkskin mantle and long gown flowing"
+  }
+ },
+ {
+  "name": "Abyss chantress",
+  "rank": "normal",
+  "archetype": "Area Damage Wizard",
+  "held": [
+   "coral staff"
+  ],
+  "poses": {
+   "idle": "bare feet apart, the coral staff held upright in her right hand, the caged jellyfish above her head, the left hand on her hip, a rapt glare right",
+   "hurt": "stepping back on her left foot, the coral staff tilted, a shell anklet snapped, the skirt's outer layer torn below the knee, a hiss",
+   "cry": "feet planted apart, the coral staff thrust upright in her right fist, the left arm flung out toward the right, the head back, chanting",
+   "kneel": "down on her right knee, leaning on the coral staff planted upright beside her, the floating hair fallen forward, glaring right",
+   "windup": "feet apart, the coral staff drawn upright in close in both hands, the caged jellyfish beside her face, the eyes rolled up",
+   "attack": "a step to the right, the coral staff jabbed forward at full reach in both hands, the gold cage driven at the enemy like a spearhead",
+   "corpse": "sprawled dead on her side, the dark tentacle hair spread, the eyes blank, the coral staff fallen from her open hand, the cage tipped beside it",
+   "castWindup": "feet planted apart, the coral staff held upright before her in both hands, the head thrown back, the mouth open in a chant",
+   "cast": "feet planted apart, the coral staff swept forward to the right at full reach in both hands, the caged jellyfish held out over the enemy line"
+  }
+ },
+ {
+  "name": "The Star-Spawn",
+  "rank": "boss",
+  "archetype": "Area Damage Wizard",
+  "held": [],
+  "poses": {
+   "idle": "standing on its clawed feet, the great wings half raised close behind it, the long clawed arms lowered, the tentacle beard hanging, the eyes turned right",
+   "hurt": "rocked back on its clawed feet, the wings jolted open, the tentacle beard flung aside, a clawed arm raised to guard",
+   "cry": "planted on its clawed feet, the wings half raised, the clawed arms spread at shoulder height, the tentacle beard writhing, a soundless roar",
+   "kneel": "sagged down on its haunches, one clawed hand braced on the ground, the wings drooping, the octopus head lowered, the eyes turned right",
+   "windup": "on its clawed feet, the wings folded, the right clawed arm drawn back beside its head, the tentacle beard curling",
+   "attack": "a heavy step to the right on its clawed feet, the right clawed arm raking down at full reach, the tentacle beard lashing forward",
+   "corpse": "collapsed dead in a low heap, the great wings crumpled over its body, the octopus head on the ground, the eyes blank, the beard limp",
+   "castWindup": "on its clawed feet, the wings half raised, both clawed hands lifted beside its head, the eyes wide, the tentacle beard spread",
+   "cast": "on its clawed feet, the wings spread wide, the octopus head thrust forward to the right, the great eyes turned full on the enemy line"
+  },
+  "splash": {
+   "expression": "a majestic, terrifying presence, the two great eyes looking down on the viewer, the tentacle beard writhing",
+   "pose": "towering over the viewer, the great bat-like wings spread wide, the long clawed arms opened as if to take in the whole field, the octopus head bowed toward the viewer"
+  }
+ },
+ {
+  "name": "Westerner star-gazer",
+  "rank": "normal",
+  "archetype": "Single Target Wizard",
+  "held": [
+   "spyglass"
+  ],
+  "poses": {
+   "idle": "sandalled feet apart, the spyglass held in his right hand at his chest, the left hand on the brass instruments at his belt, a fevered stare right",
+   "hurt": "stepping back on his left foot, the spyglass clutched to his chest, the robe torn open on the chest, the instruments swinging, a fanatic's snarl",
+   "cry": "feet planted apart, the spyglass raised in his right fist to head height, the left hand pointing right, the mouth open in a fevered cry",
+   "kneel": "down on his right knee, the spyglass held to one eye and aimed right, the left hand braced on his thigh, unblinking",
+   "windup": "feet apart, the spyglass raised to his right eye in both hands, the head tilted, sighting toward the right",
+   "attack": "a step to the right, the spyglass extended to full length at full reach, its lens aimed at the enemy, his eye to the glass",
+   "corpse": "sprawled dead on his back, the arms flung out, the eyes blank and open, the spyglass rolled from his open hand, the instruments scattered",
+   "castWindup": "feet apart, the spyglass held at his hip in his left hand, the right hand raised beside his face, palm out, unblinking",
+   "cast": "feet apart, the spyglass at his hip in his left hand, the right arm thrust forward at full reach to the right, the palm open toward the enemy"
+  }
+ },
+ {
+  "name": "The Eye Beyond",
+  "rank": "boss",
+  "archetype": "Single Target Wizard",
+  "held": [],
+  "poses": {
+   "idle": "hovering low, the great eye upright in its cloak of membrane, the slender tentacles trailing below to the ground, the magenta iris turned right",
+   "hurt": "jolted back hovering, the membrane lids squeezed shut over the eye, the cloak torn, the tentacles flinching in",
+   "cry": "hovering, the membrane cloak flared wide, the crown of tentacles raised, the great eye opened wide toward the right",
+   "kneel": "sunk low to the ground, the cloak sagging, the trailing tentacles pooled beneath, the eye half lidded, still turned right",
+   "windup": "hovering low, the membrane lids drawn half shut, the crown of tentacles curled in, the trailing tentacles still",
+   "attack": "hovering, lunging right, the crown of tentacles lashed out to the right at full reach, the great eye staring after them",
+   "corpse": "collapsed dead in a limp heap on the ground, the cloak of membrane folded over the great eye, the iris blank, the tentacles slack",
+   "castWindup": "hovering low, the membrane lids peeled slowly back, the trailing tentacles spread below, the iris narrowing",
+   "cast": "hovering, leaned toward the right, the great eye opened fully on the enemy, the membrane cloak flared back, the tentacles trailing behind"
+  },
+  "splash": {
+   "expression": "a cold, all-seeing stare straight at the viewer, the magenta iris ringed in star gold",
+   "pose": "floating high before the viewer, the great eye opened wide, the cloak of membrane spread like wings, the crown of slender tentacles rising above it and trailing below"
+  }
+ },
+ {
+  "name": "Glowfin brawler",
+  "rank": "normal",
+  "archetype": "Frontline Mage",
+  "held": [],
+  "poses": {
+   "idle": "bare webbed feet apart in a fighter's crouch, both forearm fin blades raised before his chest, a sadistic eager grin right",
+   "hurt": "stumbling back on his left foot, the forearms thrown up, a fin blade split, the coral arm rings knocked off, snarling",
+   "cry": "feet planted apart, both forearm fin blades raised to head height and crossed, the gills flared, a sadistic grin",
+   "kneel": "down on his right knee, one forearm fin blade braced on the ground, the other raised before him, glaring right",
+   "windup": "feet apart, the left foot forward, the right forearm fin blade drawn back across his chest to his left shoulder, the body coiled",
+   "attack": "a wading step to the right, the right forearm fin blade slashed across at full reach, the left raised behind, a cruel grin",
+   "corpse": "sprawled dead on his back, the arms flung out, the fin blades limp along them, the gills slack, the eyes blank",
+   "castWindup": "feet planted apart, both forearms held upright before his face, the fin blades side by side, the teeth bared in a cruel grin",
+   "cast": "a step to the right, both forearms swept out together at full reach to the right, the fin blades scissoring across, a sadistic grin"
+  }
+ },
+ {
+  "name": "The Lashing Dark",
+  "rank": "boss",
+  "archetype": "Frontline Mage",
+  "held": [],
+  "poses": {
+   "idle": "standing tall on its four jointed legs, the two tentacle arms folded before its body like a mantis, the bone blades upright, the head turned right",
+   "hurt": "rocked back on its four jointed legs, the tentacle arms flung wide, a bone blade chipped, the narrow head jerked aside",
+   "cry": "reared up on its hind pair of jointed legs, the tentacle arms raised to head height, the bone blades spread, the eyes narrowed right",
+   "kneel": "sagged low on its folded jointed legs, one bone blade planted on the ground, the other held before it, the head turned right",
+   "windup": "poised on its four jointed legs, both tentacle arms drawn back across its body, the bone blades crossed before its chest",
+   "attack": "striding to the right on its four jointed legs, both tentacle arms lashed out at full reach, the hooked bone blades sweeping across",
+   "corpse": "collapsed dead in a tangled heap of jointed legs, the tentacle arms limp, the bone blades fallen across it, the eyes blank",
+   "castWindup": "low on its four jointed legs, both tentacle arms coiled tight against its body, the hooked bone blades pointed forward",
+   "cast": "lunging right on its four jointed legs, both tentacle arms uncoiled at full reach, the hooked bone blades stabbing forward together"
+  },
+  "splash": {
+   "expression": "a cold, predatory poise, the narrow eyes fixed on the viewer over the raised blades",
+   "pose": "reared up on its hind legs like a striking mantis, the two tentacle arms raised with the hooked bone blades poised over the viewer, the front legs lifted"
+  }
+ },
+ {
+  "name": "Island bell-prophetess",
+  "rank": "normal",
+  "archetype": "Support Mage",
+  "held": [
+   "bell staff"
+  ],
+  "poses": {
+   "idle": "bare feet apart, the bell staff held upright in her right hand beside her, the cage of bells above her head, a rapt stare right",
+   "hurt": "stepping back on her left foot, the bell staff tilted and its bells swinging, the purple cloak torn, the wild hair flung across her face",
+   "cry": "feet planted apart, the bell staff shaken upright in her right fist, the left arm flung toward the right, the mouth wide in a wild cry",
+   "kneel": "down on her right knee, leaning on the bell staff planted upright beside her, the hair fallen forward, the wide eyes fixed right",
+   "windup": "feet apart, the bell staff drawn upright in close in both hands, the bells beside her face, the eyes wide",
+   "attack": "a step to the right, the bell staff swung down and forward at full reach in both hands, the iron cage of bells striking at the end",
+   "corpse": "sprawled dead on her side, the hair spread, the eyes blank and wide, the bell staff fallen from her open hand, the bells silent",
+   "castWindup": "feet planted apart, the bell staff held upright before her in both hands, the head thrown back, about to shake it",
+   "cast": "feet planted apart, the bell staff shaken out to the right at full reach, the cage of bells held over the right, the mouth wide in a cry"
+  }
+ },
+ {
+  "name": "The Pearl Herald",
+  "rank": "boss",
+  "archetype": "Support Mage",
+  "held": [
+   "chime staff"
+  ],
+  "poses": {
+   "idle": "bare feet apart, the chime staff held upright in her right hand beside her, the shell chimes hanging, the left hand on her girdle, a gloating glare right",
+   "hurt": "stepping back on her left foot, the chime staff tilted, the sheer mantle torn, shells knocked from her crown, a snarl",
+   "cry": "feet planted apart, the chime staff shaken upright in her right fist, the left hand raised to head height, a gloating commanding call",
+   "kneel": "down on her right knee, both hands on the chime staff planted upright before her, the shell crown high, glaring right",
+   "windup": "feet apart, the chime staff drawn back upright beside her right shoulder in both hands, the chimes swinging, ready to swing",
+   "attack": "a step to the right, the chime staff swept in a low level arc at full reach in both hands, the coral head cracking across, the chimes swinging",
+   "corpse": "sprawled dead on her back, the gown and mantle spread, the eyes blank, the shell crown fallen, the chime staff beside her open hand",
+   "castWindup": "feet planted apart, the chime staff lifted upright before her in both hands, about to shake it, the chin raised",
+   "cast": "feet planted apart, the chime staff thrust up and forward to the right at full reach, the chimes shaken over the right, a gloating call"
+  },
+  "splash": {
+   "expression": "a gloating, imperious glare at the viewer, the chin raised under the crown of shells",
+   "pose": "feet apart, the chime staff planted beside her with both hands stacked on it, the sheer mantle billowing behind, the hips turned, looking down at the viewer over the chimes"
+  }
+ },
+ {
+  "name": "Scrying-bowl prophetess",
+  "rank": "normal",
+  "archetype": "Witch",
+  "held": [
+   "bowl"
+  ],
+  "poses": {
+   "idle": "bare feet apart, the bowl of black water held before her waist in both hands, the hood back, a zealous hollow stare right",
+   "hurt": "stepping back on her left foot, the bowl clutched to her chest, black water slopping, the grey cloak torn, the blond hair flung",
+   "cry": "feet planted apart, the bowl raised in both hands to head height, the head thrown back, the mouth open in a hollow cry",
+   "kneel": "down on her right knee, the bowl set on the ground before her, one finger stirring the water, the pale eyes fixed right",
+   "windup": "feet together, the bowl held close under her face in both hands, staring down into the water, the lips moving",
+   "attack": "a step to the right, the bowl thrust out at full reach in both hands, the black water tipped toward the enemy",
+   "corpse": "sprawled dead on her side, the cloak spread, the eyes blank and staring, the bowl overturned beside her open hand",
+   "castWindup": "feet apart, the bowl held in her left hand at her waist, the right fingers stirring the black water, the eyes on the right",
+   "cast": "feet apart, the bowl in her left hand at her waist, the right arm thrust out to the right at full reach, the wet fingers pointing at the enemy"
+  }
+ },
+ {
+  "name": "The Veiled One",
+  "rank": "boss",
+  "archetype": "Witch",
+  "held": [],
+  "poses": {
+   "idle": "standing tall on the tentacles curling beneath its hem, the pale veil hanging still, the slender sleeve tentacles folded, the gold eye turned right",
+   "hurt": "jolted back on its hem tentacles, the veil torn at one edge, the sleeve tentacles flung up, the gold eye squeezed shut",
+   "cry": "risen tall on its hem tentacles, the veil swept wide, the sleeve tentacles spread to head height, the gold eye wide",
+   "kneel": "sunk low on its curled hem tentacles, the veil pooled round it, the sleeve tentacles drooping, the gold eye still turned right",
+   "windup": "on its hem tentacles, the sleeve tentacles drawn in and crossed before it, the veil drawn close, the gold eye narrowed",
+   "attack": "gliding to the right on its hem tentacles, the sleeve tentacles lashed out at full reach, the veil streaming behind",
+   "corpse": "collapsed dead in a low heap of pale veil on the ground, the tentacles limp beneath its hem, the gold eye blank",
+   "castWindup": "on its hem tentacles, two sleeve tentacles lifting the veil's edge, the gold eye half shown, the body still",
+   "cast": "on its hem tentacles, the veil lifted back by its sleeve tentacles, the gold eye bared toward the right, the body leaned toward the enemy"
+  },
+  "splash": {
+   "expression": "an eerie, patient malice, the single gold eye gazing at the viewer from beneath the veil",
+   "pose": "drifting slowly toward the viewer like a mourner, the pale veil lifted a little by two slender tentacles to bare the gold eye, the hem tentacles curling forward"
+  }
+ },
+ {
+  "name": "Coral-knight deep one",
+  "rank": "normal",
+  "archetype": "Paladin",
+  "held": [
+   "coral shield",
+   "war pick"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the coral shield held upright before him on his left arm, the war pick low in his right hand, a devoted glare right",
+   "hurt": "pushed back on his left foot, the coral shield jolted aside, the war pick held out wide, the coral breastplate cracked open on his chest, grimacing",
+   "cry": "feet planted apart, the coral shield braced before him, the war pick raised in his right fist to head height, the gills flared, roaring",
+   "kneel": "down on his right knee, the coral shield planted upright before him, the war pick resting on his thigh, glaring right",
+   "windup": "feet planted apart, the coral shield held before him, the war pick drawn back upright beside his right shoulder, the barbed point turned out",
+   "attack": "a step to the right, the coral shield held to his chest, the war pick brought down in a hooking chop at full reach, its barbed point leading",
+   "corpse": "sprawled dead on his back, the coral shield fallen flat beside him, the arms flung out, the eyes blank, the war pick dropped from his open hand",
+   "castWindup": "feet planted apart, the coral shield raised upright before his face, the war pick low at his side, the head bowed behind it",
+   "cast": "feet planted apart, the coral shield lifted to the right at full reach, its face toward the enemy, the war pick held low, the gills flared"
+  }
+ },
+ {
+  "name": "The Drowned Champion of the Pact",
+  "rank": "boss",
+  "archetype": "Paladin",
+  "held": [
+   "scale shield",
+   "whalebone sword"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the scale shield held upright before him on his left arm, the whalebone sword low in his right hand, a fanatical glare right",
+   "hurt": "rocked back on his left foot, the scale shield jolted aside, the whalebone sword held out wide, the surcoat torn, a chitin plate broken off his chest",
+   "cry": "feet planted apart, the scale shield braced before him, the whalebone sword raised upright in his right fist, the fin crest raised, a fanatical cry",
+   "kneel": "down on his right knee, the scale shield planted upright before him, the whalebone sword point-down beside him, the head bowed, glaring right",
+   "windup": "feet planted apart, the scale shield held before him, the whalebone sword drawn back upright beside his right shoulder",
+   "attack": "a step to the right, the scale shield held to his chest, the whalebone sword thrust straight out past its rim at full reach",
+   "corpse": "sprawled dead on his back, the scale shield fallen flat beside him, the arms flung out, the eyes blank, the whalebone sword fallen from his open hand",
+   "castWindup": "feet planted wide, the scale shield set upright on the ground before him, the whalebone sword raised upright beside it, the head bowed",
+   "cast": "feet planted wide, the scale shield raised up to the right at full reach, its gleaming face toward the enemy, the whalebone sword upright behind it"
+  },
+  "splash": {
+   "expression": "a fanatical, cold glare at the viewer over the rim of the leviathan scale",
+   "pose": "a pledged knight's stance, feet planted apart, the scale shield thrust forward on his left arm, the whalebone sword raised upright before his face, the kelp-green surcoat swept back"
+  }
+ },
+ {
+  "name": "Eel-caller deep one",
+  "rank": "normal",
+  "archetype": "Animal Master",
+  "held": [
+   "eel-horror",
+   "coral goad"
+  ],
+  "poses": {
+   "idle": "bare webbed feet apart, the eel-horror coiled round his left arm with its head raised, the coral goad low in his right hand, a cold stare right",
+   "hurt": "stepping back on his left foot, the eel-horror writhing on his left arm, the coral goad thrown out wide, the arm cuffs knocked loose, grimacing",
+   "cry": "feet planted apart, the coral goad raised in his right fist to head height, the eel-horror reared up from his left arm with jaws wide",
+   "kneel": "down on his right knee, the eel-horror coiled round his left arm resting on his thigh, the coral goad on the ground, glaring right",
+   "windup": "feet apart, the left arm drawn across his chest, the eel-horror coiled on it and drawn back to strike, the coral goad in his right hand",
+   "attack": "feet planted, the left arm flung out to the right, the eel-horror striking off it at full reach with jaws wide, the coral goad pointed right",
+   "corpse": "sprawled dead on his side, the gills slack, the eyes blank, the coral goad fallen beside him, the eel-horror lying limp across his arm",
+   "castWindup": "feet apart, the coral goad drawn back upright beside his right shoulder, the eel-horror coiled tight round his left arm, its head low",
+   "cast": "a lunge to the right, the coral goad thrust out at full reach, pointing at the enemy, the eel-horror reared on his left arm, hissing"
+  }
+ },
+ {
+  "name": "The Shepherd of Spawn",
+  "rank": "boss",
+  "archetype": "Animal Master",
+  "held": [
+   "crook",
+   "horror"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the crook held upright in his right hand, the tentacled horror hunched low at his side on its tentacles, its great eye at his head height",
+   "hurt": "rocked back on his left foot, the crook tilted, the sharkskin mantle torn off his chest, the horror's tentacles curling round him at his side",
+   "cry": "feet planted apart, the crook raised upright in his right fist, the horror rearing on its tentacles at his side, its great eye wide, both turned right",
+   "kneel": "down on his right knee, leaning on the crook planted upright beside him, the horror sagging over him on its tentacles, glaring right",
+   "windup": "feet apart, the crook drawn back upright beside his right shoulder, the horror bunched low at his side, its tentacles coiled to lash",
+   "attack": "the horror surging right on its tentacles, its long tentacles lashing out at full reach, the shepherd a step behind it, the crook pointed right",
+   "corpse": "sprawled dead on his back, the eyes blank, the crook fallen beside him, the horror collapsed lifeless at his side in a heap of tentacles",
+   "castWindup": "feet apart, the crook held upright before him in both hands, the horror hunched still at his side, its great eye half closed",
+   "cast": "a step to the right, the crook thrust out at full reach, its hook pointed at the enemy, the horror at his side, its great eye opened on the enemy"
+  },
+  "splash": {
+   "expression": "a gloating, hungry glare at the viewer, the gills flared, the fin crest raised",
+   "pose": "driving the horror at the viewer, the crook swept forward at arm's length toward the viewer, the one-eyed horror looming beside him with its tentacles reaching, feet planted wide"
+  }
+ }
+]

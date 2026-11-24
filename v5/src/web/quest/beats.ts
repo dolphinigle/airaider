@@ -1,0 +1,405 @@
+// The quest player's translator (D-1116): one node's sim events into the stage's beats (StageBeat) and the player's own overlay steps,
+// from the engine's facts only (D-0208, D-1103 point 12: no new mechanics). Pure (no DOM, no canvas): tests read it as data.
+//   - the walk: the squad walks room to room (Quest.place's LOCATION, each node's `room`), the light shifting gently (point 289);
+//   - a fight: the foes walk in, their battle cry, the boss's full-screen intro with the hoard behind it, then every action as one beat with
+//     its per-target hits, outcomes and element, three tiers picked from the fight's own facts (point 183; E-0395's rule: the hit's share of
+//     HP, crit, weak, a kill of the last foe or of an elite or the boss), statuses as pills (point 187), coins from the fallen (point 154);
+//   - a check: the curio with its gold aura, the check panel (face, skill, level against the quest's, the odds, the stake before the roll),
+//     the work beat, the outcome on the prop (point 14), the prize popping from the curio into the bag or struck out (E-0394);
+//   - the treasure: the fallen fade, the hoard comes forward and opens (point 178), its loot into the bag.
+import type { Drop, FightHit, Foe, GameEvent, GameState, Merc, Quest, QuestNode } from '../../engine/types';
+import { ENEMY_TYPES, ELITE_TEXT, type Location } from '../../engine/data';
+import { P, artKey, attackOf, dropWords, effLevel, hazardOf, hazardText, itemLabel, modChips, questLocation, questMaxHp, ruleOf } from '../../engine/index';
+import { abilityOf } from '../../engine/fight';
+import { RARITY_COLOR, wordOf } from '../../engine/loot/table';
+import { foeSheet, mercSheet } from '../stage/assets';
+import type { ActorSpec, StageBeat } from '../stage/stage';
+import type { Outcome, Tier } from '../stage/beat';
+import type { WorkMaterial } from '../stage/fx';
+import type { SoundName } from '../stage/sound';
+import { KIND_ICON, foeCasts, goodIcon } from '../look';
+
+/** A piece of loot as the bag and the loot show draw it: its words, its icon, its rarity colour (RARITY_COLOR), its tier. */
+export interface LootPiece { label: string; icon: string; rc: string; tier: number; gold?: number }
+/** The check panel (point 13): who tries, the skill, the level against the quest's (the difficulty), the odds, the stake, the needle's landing. */
+export interface CheckView {
+  unit: string; name: string; skill: string; level: number; vs: number; chance: number; pass: boolean;
+  place: string; stake: string; prize: LootPiece | null; hazard: string | null; land: number;
+}
+/** The boss's full-screen intro (point 184): its picture (the type sheet's frame until boss splash art lands), name, ability and every mod with its effect. */
+export interface BossView { id: string; name: string; type: string; img: string; ability: string; rule: string; mods: { name: string; text: string }[] }
+/** Where loot pops from: the fallen (their chests) or the room's curio. */
+export type LootFrom = { kind: 'actors'; ids: string[] } | { kind: 'curio' };
+
+/** The player's own steps between the stage's beats (DOM overlays, sound, the log). */
+export type UiStep =
+  | { t: 'at'; node: number }                                        // the path bar's current stop
+  | { t: 'log'; text: string; cls?: 'good' | 'bad' | 'ai' }          // one log line (the text UI's line, D-1114)
+  | { t: 'check'; view: CheckView | null }                           // the check panel opens (null: it closes)
+  | { t: 'boss'; view: BossView }                                    // the boss's full-screen intro
+  | { t: 'gate'; label: string }                                     // a click before a fight or a claim, unless Auto (point 182)
+  | { t: 'loot'; from: LootFrom; pieces: LootPiece[] }               // pops from its source, flies into the bag (point 177)
+  | { t: 'lose'; piece: LootPiece }                                  // a lost prize, struck out in the bag and on the path (E-0394)
+  | { t: 'pop'; actor: string; text: string; tone: 'heal' | 'bad' | 'ward' | 'word' } // a number or a word over a unit
+  | { t: 'cutin'; actor: string; move: string; el: string }          // a big moment's fast cut-in (point 183)
+  | { t: 'sound'; name: SoundName; volume?: number }
+  | { t: 'fight'; on: boolean }                                      // a fight opens or closes
+  | { t: 'end'; result: string };                                    // the quest is over
+export type QItem = { stage: StageBeat } | { ui: UiStep };
+
+/** What the stage shows between nodes: the room on stage, the hoard's curio, the downed mercs lying there, a squad buff's look. */
+export interface StageMemo { room: string | null; hoard: string | null; down: Set<string>; buff: boolean; foes: string[] }
+export const newMemo = (): StageMemo => ({ room: null, hoard: null, down: new Set(), buff: false, foes: [] });
+
+export interface NodePlan { items: QItem[]; words: Record<string, string> }
+
+// ------------------------------------------------------------------ small reads
+
+const hash = (s: string): number => { let h = 2166136261; for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619); return h >>> 0; };
+/** The light shifts gently room to room (point 289): half an hour a node from the quest's start hour. */
+export const HOUR_STEP = 0.5;
+export const nodeHour = (q: Pick<Quest, 'place'>, idx: number): number => ((q.place?.hour ?? 12) + idx * HOUR_STEP) % 24;
+
+/** A node's room: its own (D-1114), else the LOCATION's first room that hosts its kind (a hand-built node). */
+export function nodeRoom(q: Quest, i: number): string {
+  const n = q.nodes[i]!, loc = questLocation(q);
+  if (n.room && loc.rooms.some(r => r.slug === n.room)) return n.room;
+  const host = n.kind === 'check' ? 'curio' : n.kind === 'treasure' || (n.kind === 'fight' && n.boss) ? 'boss' : 'fight';
+  return (loc.rooms.find(r => r.hosts.includes(host)) ?? loc.rooms[0]!).slug;
+}
+/** A check node's curio: its own, else a curio of the LOCATION that fits its room. */
+export function nodeCurio(q: Quest, i: number): string {
+  const n = q.nodes[i]!, loc = questLocation(q);
+  if (n.kind === 'check' && n.curio && loc.curios.some(c => c.slug === n.curio)) return n.curio;
+  const room = loc.rooms.find(r => r.slug === nodeRoom(q, i));
+  return (loc.curios.find(c => room?.curioTypes.includes(c.type)) ?? loc.curios[0]!).slug;
+}
+/**
+ * The boss's hoard (point 178): a curio of the LOCATION that holds gold or a lootbox, one that fits the boss room first, picked by the
+ * quest's id (the LOCATIONs have no hoard picture of their own; Claude's, D-1116).
+ */
+export function hoardOf(q: Quest): string {
+  const loc = questLocation(q), bi = q.nodes.findIndex(n => n.kind === 'treasure' || (n.kind === 'fight' && n.boss));
+  const room = bi >= 0 ? loc.rooms.find(r => r.slug === nodeRoom(q, bi)) : undefined;
+  const holds = loc.curios.filter(c => c.holds.includes('gold') || c.holds.includes('lootbox'));
+  const fit = holds.filter(c => room?.curioTypes.includes(c.type));
+  const pool = fit.length ? fit : holds.length ? holds : loc.curios;
+  return pool[hash(`${q.id}:hoard`) % pool.length]!.slug;
+}
+/** Everything a quest's stage loads ahead: its LOCATION, every room and curio of its nodes, the hoard, the squad's and foes' sheets. */
+export function questAssets(s: GameState): { location: Location; rooms: string[]; curios: string[]; hoard: string; mercs: string[]; foe: string } {
+  const run = s.quest.run!, q = run.quest;
+  const rooms = [...new Set(q.nodes.map((_, i) => nodeRoom(q, i)))], hoard = hoardOf(q);
+  const curios = [...new Set([...q.nodes.flatMap((n, i) => (n.kind === 'check' ? [nodeCurio(q, i)] : [])), hoard])];
+  return { location: questLocation(q), rooms, curios, hoard, mercs: run.squad.flatMap(id => { const m = mercOf(s, id), k = m && artKey(m); return k ? [k] : []; }), foe: q.foeType };
+}
+
+const mercOf = (s: GameState, id: string): Merc | undefined => s.roster.mercs.find(m => m.id === id);
+const round = (n: number): number => Math.round(n);
+const shown = (n: number): number | undefined => (Math.round(n) >= 1 ? Math.round(n) : undefined);
+
+/** A loot piece from a drop (its words, icon and rarity) or from gold. */
+export function pieceOf(d: Drop): LootPiece {
+  const rc = RARITY_COLOR[d.tier] ?? 'grey';
+  const icon = d.kind === 'goods' ? goodIcon(d.good) : d.kind === 'ticket' ? KIND_ICON[d.ticket.kind] ?? '❔' : d.kind === 'box' ? '🎁' : '🧪';
+  const label = d.kind === 'item' ? itemLabel(d.item) : dropWords(d);
+  return { label, icon, rc, tier: d.tier };
+}
+export const goldPiece = (n: number): LootPiece => ({ label: `${n} gold`, icon: '🪙', rc: 'gold', tier: 0, gold: n });
+/** The chime a piece lands with (E-0405 loot-*, coins-*): by its rarity word (wordOf), coins by the pile. */
+export const chimeOf = (p: LootPiece): SoundName =>
+  p.gold != null ? (p.gold >= 100 ? 'coins-pile' : 'coins-few') : (['loot-common', 'loot-common', 'loot-rare', 'loot-epic', 'loot-legendary', 'loot-legendary'] as const)[wordOf(p.tier)]!;
+
+/** The work beat's impact by the skill worked (the stage's work materials, E-0399); a person is talked round, no impact. */
+const IMPACT: Record<string, WorkMaterial> = {
+  Melee: 'rock', Athletics: 'rock', Mining: 'rock', Intimidation: 'rock',
+  Smithing: 'anvil', Roguery: 'anvil', Crafting: 'anvil',
+  Alchemy: 'steam', Cooking: 'steam',
+  Lore: 'paper', Magic: 'paper', Spirit: 'paper', Artistry: 'paper', Negotiation: 'paper', Leadership: 'paper', Doctor: 'paper',
+};
+export const impactOf = (skill: string, person: boolean): WorkMaterial | 'none' => (person ? 'none' : IMPACT[skill] ?? 'wood');
+
+/** One hit's outcome on the stage, from its tags (sim.ts): crit first, then the matchup, a block or ward, a resist, Ethereal. */
+export function outcomeOf(h: FightHit): Outcome {
+  const has = (p: string): boolean => h.tags.some(t => t.startsWith(p));
+  if (h.dodged) return 'miss';
+  if (h.crit || h.tags.includes('crit')) return 'crit';
+  if (has('weak to')) return 'weak';
+  if (has('immune')) return 'immune';
+  if (h.amount < 1 && (has('block') || has('ward'))) return 'blocked';
+  if (has('resists')) return 'resist';
+  if (has('ethereal')) return 'ethereal';
+  return 'normal';
+}
+/** The rule a hit's tags name, as one word over the target (the medium tier's word, point 183), when no outcome badge already says it. */
+export function ruleWord(hs: FightHit[], counter: boolean): string | undefined {
+  const any = (p: string): boolean => hs.some(h => h.tags.some(t => t.startsWith(p)));
+  if (any('broken skin')) return 'Broken skin!';
+  if (any('skin')) return 'Skin';
+  if (any('ward') || any('block')) return 'Ward';
+  if (hs.some(h => h.tags.includes('cleave'))) return 'Cleave';
+  if (counter) return 'Counter';
+  if (any('Executioner')) return 'Executioner';
+  if (any('countered')) return 'Countered';
+  if (any('marked')) return 'Marked';
+  return undefined;
+}
+/**
+ * A hit's tier, 1 small, 2 medium, 3 big (E-0395's rule from the fight's own facts, approved with the mock): a kill of the fight's last foe
+ * or of an elite or the boss, a hit of 30% of max HP or more, or a crit on a weakness is big; a crit, a weakness, a kill, a hit of 15%
+ * or more, a boss's blow or a rule firing is medium; the rest small.
+ */
+export function tierOf(h: FightHit, max: number, big: boolean, last: boolean, bossHit: boolean, word: boolean): 1 | 2 | 3 {
+  const share = h.amount / Math.max(1, max), crit = outcomeOf(h) === 'crit', weak = h.tags.some(t => t.startsWith('weak to'));
+  if (h.down && (last || big)) return 3;
+  if (share >= 0.3 || (crit && weak)) return 3;
+  if (crit || weak || h.down || share >= 0.15 || bossHit || word) return 2;
+  return 1;
+}
+const TIER: Record<1 | 2 | 3, Tier> = { 1: 'small', 2: 'medium', 3: 'big' };
+/** A big merc moment's cut-in at most every this many fight seconds (E-0395's spacing). */
+export const CUTIN_EVERY = 2.5;
+
+/** The boss intro's data from its Foe (point 184): name, ability and its rule, every quest mod with its effect, its own mods, the elite mod. */
+export function bossView(q: Quest, f: Foe): BossView {
+  const ab = abilityOf(f.ability);
+  const own = [...(f.mods ?? []).map(m => ({ name: m, text: '' })), ...(f.starred ?? []).map(x => ({ name: `${x.mod} ${'★'.repeat(Math.max(1, Math.floor(x.star)))}`, text: '' }))];
+  const card = modChips(q).map(c => ({ name: c.mod, text: c.text }));
+  const elite = q.elite ? [{ name: q.elite, text: ELITE_TEXT[q.elite] }] : [];
+  return { id: f.id, name: q.bossName || f.name, type: q.foeType, img: `${foeSheet(q.foeType).base}-idle.webp`, ability: ab.name, rule: ab.rule, mods: [...card, ...elite, ...own] };
+}
+
+/** The squad's look on stage: each merc's sheet, HP, an enchanted attack's item glow (its converted element). */
+function squadSpecs(s: GameState, ids: string[]): ActorSpec[] {
+  const run = s.quest.run!;
+  return ids.flatMap((id, i): ActorSpec[] => {
+    const m = mercOf(s, id), k = m && artKey(m); if (!m || !k) return [];
+    const conv = attackOf(m)?.mods.find(x => x.mod === 'to')?.type;
+    return [{ id, side: 'squad', sheet: mercSheet(k), slot: i, hp: round(run.hp[id] ?? 1), max: questMaxHp(m, run.items?.[id]), ...(conv ? { status: { glow: conv as never } } : {}) }];
+  });
+}
+/** Foe slots, squeezed so a long line stays inside the stage (the stage's slots run 0.13 of the width apart from 0.62). */
+export const foeSlot = (j: number, n: number): number => (n <= 3 ? j : (j * 2.3) / (n - 1));
+
+// ------------------------------------------------------------------ one node
+
+export interface NodeCtx {
+  before: GameState;       // the state before the node played (its run.at is the node)
+  after: GameState;        // the state after it
+  events: GameEvent[];     // what the engine said while it played
+  foes: Foe[] | null;      // a fight's line as dealt (nextFight before the step)
+  memo: StageMemo;         // what the stage shows, carried node to node (mutated)
+}
+
+export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePlan {
+  const run = before.quest.run!, q = run.quest, idx = run.at, node: QuestNode | undefined = q.nodes[idx];
+  const items: QItem[] = [], words: Record<string, string> = {};
+  const S = (b: StageBeat): void => { items.push({ stage: b }); };
+  const U = (u: UiStep): void => { items.push({ ui: u }); };
+  const log = (text: string, cls?: 'good' | 'bad' | 'ai'): void => { if (text && !/^Node \d+\/\d+:/.test(text)) U({ t: 'log', text, ...(cls ? { cls } : {}) }); };
+  const squadIds = new Set(run.squad), isMerc = (id: string): boolean => squadIds.has(id);
+  if (!node) { for (const e of events) if ('text' in e) log(e.text); return { items, words }; }
+  U({ t: 'at', node: idx });
+
+  // ---- the setting: the room, the squad, the curio or the foes
+  const room = nodeRoom(q, idx);
+  for (const id of memo.down) S({ t: 'status', actor: id, set: {}, hp: round(run.hp[id] ?? 1), dead: false }); // the downed stand again at 1 HP (D-0305)
+  memo.down.clear();
+  if (memo.room == null) {
+    S({ t: 'room', room });
+    S({ t: 'spawn', actors: squadSpecs(before, run.squad), enter: 'walk' });
+  } else if (memo.room !== room) {
+    S({ t: 'walk', room });
+    memo.foes = [];
+  }
+  if (idx > 0) S({ t: 'hour', hour: nodeHour(q, idx), ms: 2500 });
+  memo.room = room;
+  const speeches = events.filter((e): e is Extract<GameEvent, { t: 'speech' }> => e.t === 'speech');
+  const say = (e: Extract<GameEvent, { t: 'speech' }>): void => { if (isMerc(e.unit)) S({ t: 'say', actor: e.unit, text: e.line, ms: 2400, wait: true }); log(e.text, 'ai'); };
+  for (const e of speeches) if (e.moment === 'intro') say(e); // D-1075: as the squad sets out
+
+  const lineFoes = foes ?? [];
+  const boss = node.kind === 'fight' && node.boss ? lineFoes.find(f => f.boss) : undefined;
+  if (node.kind === 'fight') {
+    if (node.boss) { memo.hoard = hoardOf(q); S({ t: 'curio', curio: memo.hoard, x: 0.9, scale: 0.7 }); } // the hoard behind the boss (point 178)
+    if (lineFoes.length) {
+      S({ t: 'spawn', enter: 'walk', actors: lineFoes.map((f, j): ActorSpec => ({
+        id: f.id, side: 'foe', sheet: foeSheet(q.foeType), slot: foeSlot(j, lineFoes.length), hp: round(f.hp), max: round(f.maxHp), boss: f.boss,
+        ...(f.ver === 'elite' ? { status: { aura: 'elite' as const } } : {}),
+      })) });
+      memo.foes = lineFoes.map(f => f.id);
+      const people = ENEMY_TYPES.find(t => t.name === q.foeType)?.people;
+      U({ t: 'sound', name: people ? 'cry-man' : 'cry-monster' }); // the foes' battle cry as the fight opens (point 187)
+    }
+    if (boss) U({ t: 'boss', view: bossView(q, boss) });
+    const buff = run.buff ?? 1; // D-1114: a Strengthen passed or a Weaken failed rides on this fight
+    if (buff !== 1) { for (const id of run.squad) S({ t: 'status', actor: id, set: buff > 1 ? { aura: 'str' } : { weak: true } }); memo.buff = true; }
+  } else if (node.kind === 'check') {
+    S({ t: 'curio', curio: nodeCurio(q, idx) });
+  } else if (node.kind === 'treasure') {
+    // the fallen fade, the hoard comes forward and opens (point 178)
+    if (memo.foes.length) S({ t: 'remove', ids: memo.foes, fade: 700 });
+    memo.foes = [];
+    memo.hoard ??= hoardOf(q);
+    S({ t: 'curio', curio: memo.hoard, x: 0.9, scale: 0.7 }); // already there after the boss: this is a no-op move
+    S({ t: 'curio', curio: memo.hoard, x: 0.72, scale: 1, move: 1200 });
+  }
+  for (const e of speeches) if (e.moment === 'before') say(e);
+
+  // ---- the node's own events
+  const fight = { max: {} as Record<string, number>, cd: {} as Record<string, number>, ability: {} as Record<string, string | undefined>, dead: new Set<string>(), lastCut: -99, lastFoe: '' };
+  const big = new Set(lineFoes.filter(f => f.boss || f.ver === 'elite').map(f => f.id));
+  const foeById = new Map(lineFoes.map(f => [f.id, f]));
+  const downs = events.filter(e => e.t === 'down' && e.side === 'foe'); fight.lastFoe = downs.length ? (downs.at(-1) as { unit: string }).unit : '';
+  // statuses held for their time on the fight clock: [unit, state] -> the fight second they clear
+  const until = new Map<string, number>();
+  const expire = (at: number): void => {
+    for (const [k, t] of [...until]) {
+      if (t > at) continue;
+      until.delete(k);
+      const [unit, st] = k.split('|') as [string, 'weak' | 'mark' | 'stun' | 'dot'];
+      if (fight.dead.has(unit)) continue;
+      S({ t: 'status', actor: unit, set: st === 'dot' ? { dot: null } : { [st]: false } });
+    }
+  };
+  const hold = (unit: string, st: string, t: number): void => { const k = `${unit}|${st}`; until.set(k, Math.max(until.get(k) ?? 0, t)); };
+  const fallen: string[] = [];
+  let gated = false, opened = false;
+  const claim = (): void => { if (!gated) { U({ t: 'gate', label: 'Claim ▸' }); gated = true; } };
+  const treasure: LootPiece[] = [];
+
+  for (const [i, e] of events.entries()) {
+    if ('at' in e && typeof e.at === 'number' && node.kind === 'fight') expire(e.at);
+    switch (e.t) {
+      case 'node': case 'speech': case 'depart': case 'board': break;
+      case 'fightStart': {
+        for (const u of e.units) { fight.max[u.id] = u.maxHp; fight.cd[u.id] = u.cooldown; fight.ability[u.id] = u.side === 'merc' ? u.ability : foeById.get(u.id)?.ability; if (u.hp <= 0) fight.dead.add(u.id); }
+        if (!gated) { U({ t: 'gate', label: node.kind === 'fight' && node.boss ? 'Face the boss ▸' : 'Fight ▸' }); gated = true; }
+        U({ t: 'fight', on: true });
+        log(e.text);
+        break;
+      }
+      case 'act': {
+        if (fight.dead.has(e.unit)) break;
+        const counter = e.kind === 'counter', merc = e.side === 'merc';
+        const hits = e.hits.filter(h => h.to !== e.unit && !h.tags.includes('thorns') && !fight.dead.has(h.to));
+        const thorns = e.hits.filter(h => h.to === e.unit || h.tags.includes('thorns'));
+        const key = `${idx}:${i}`, word = ruleWord(hits, counter);
+        if (hits.length) {
+          const rule = ruleOf(fight.ability[e.unit]), fmods = foeById.get(e.unit)?.mods ?? [];
+          const dot = hits.some(h => h.tags.includes('DoT'));
+          const applies = dot ? 'dot' : rule.fx === 'weak' || fmods.includes('Weakening') ? 'weaken' : rule.fx === 'mark' ? 'mark' : rule.fx === 'knock' || fmods.includes('Stunning') ? 'stun' : 'none';
+          const bossHit = !merc && big.has(e.unit) && !!foeById.get(e.unit)?.boss;
+          const t = Math.max(...hits.map(h => tierOf(h, fight.max[h.to] ?? 1, big.has(h.to), h.to === fight.lastFoe, bossHit, !!word))) as 1 | 2 | 3;
+          if (word) words[key] = word;
+          if (t === 3 && merc && e.at - fight.lastCut >= CUTIN_EVERY) { fight.lastCut = e.at; U({ t: 'cutin', actor: e.unit, move: e.move, el: e.type ?? 'Physical' }); }
+          const cast = merc ? e.cls === 'Magic' || e.cls === 'Spirit' : foeCasts(foeById.get(e.unit) ?? {});
+          const weight = t === 3 || rule.speed === 'slow' ? 'heavy' : rule.speed === 'quick' ? 'light' : 'normal';
+          S({ t: 'attack', actor: e.unit, key, el: e.type ?? 'Physical', kind: cast ? 'cast' : 'attack', weight, tier: TIER[t], applies, ability: counter ? 'Counter' : e.move,
+            hits: hits.map(h => ({ target: h.to, ...(shown(h.amount) != null ? { dmg: shown(h.amount) } : {}), hp: round(h.hp), kill: !!h.down, outcome: outcomeOf(h) })) });
+          // the states the action leaves, held on the fight clock: a DoT for its seconds, Weak and Mark for the user's cooldown, a knock until the bar's new time
+          const touched = rule.fxAll ? hits : hits.slice(0, 1);
+          for (const h of hits) if (!h.down && applies === 'dot' && h.tags.includes('DoT')) hold(h.to, 'dot', e.at + P.foes.dotSeconds);
+          for (const h of touched) {
+            if (h.down || applies === 'dot' || applies === 'none') continue;
+            const st = applies === 'weaken' ? 'weak' : applies;
+            const push = e.help.find(x => x.kind === 'push' && x.to === h.to) as { next: number } | undefined;
+            hold(h.to, st, st === 'stun' ? push?.next ?? e.at + 1 : e.at + (fight.cd[e.unit] ?? 2));
+          }
+          for (const h of hits) if (h.down) { fight.dead.add(h.to); if (isMerc(h.to)) memo.down.add(h.to); else fallen.push(h.to); }
+        }
+        for (const h of thorns) { if (shown(h.amount)) { S({ t: 'status', actor: e.unit, set: {}, hp: round(h.hp) }); U({ t: 'pop', actor: e.unit, text: `−${shown(h.amount)} Thorns`, tone: 'bad' }); } }
+        for (const x of e.help) {
+          if (x.kind === 'heal') { S({ t: 'status', actor: x.to, set: {}, hp: round(x.hp) }); if (shown(x.amount)) U({ t: 'pop', actor: x.to, text: `+${shown(x.amount)}`, tone: 'heal' }); }
+          else if (x.kind === 'ward' && shown(x.amount)) U({ t: 'pop', actor: x.to, text: `🛡 ${shown(x.amount)}`, tone: 'ward' });
+        }
+        if (!hits.length && e.help.some(x => x.kind === 'heal')) U({ t: 'sound', name: 'heal' });
+        else if (!hits.length && e.help.some(x => x.kind === 'ward')) U({ t: 'sound', name: 'ward' });
+        log(e.text);
+        break;
+      }
+      case 'heal': {
+        if (fight.dead.has(e.unit) && e.hp > 0) { fight.dead.delete(e.unit); memo.down.delete(e.unit); S({ t: 'status', actor: e.unit, set: {}, hp: round(e.hp), dead: false }); }
+        else S({ t: 'status', actor: e.unit, set: {}, hp: round(e.hp) });
+        if (shown(e.amount)) U({ t: 'pop', actor: e.unit, text: `+${shown(e.amount)}`, tone: 'heal' });
+        log(e.text, 'good');
+        break;
+      }
+      case 'hurt': S({ t: 'status', actor: e.unit, set: {}, hp: round(e.hp) }); if (shown(e.amount)) U({ t: 'pop', actor: e.unit, text: `−${shown(e.amount)}`, tone: 'bad' }); log(e.text); break;
+      case 'down': {
+        if (!fight.dead.has(e.unit)) {
+          fight.dead.add(e.unit);
+          S({ t: 'status', actor: e.unit, set: { dot: null, stun: false, weak: false, mark: false }, hp: 0, dead: true });
+          if (e.side === 'merc') { memo.down.add(e.unit); U({ t: 'sound', name: 'merc-downed' }); } else { fallen.push(e.unit); U({ t: 'sound', name: 'kill' }); }
+        }
+        log(e.text, e.side === 'merc' ? 'bad' : undefined);
+        break;
+      }
+      case 'clock': { const f = memo.foes.find(id => !fight.dead.has(id)); if (f) U({ t: 'pop', actor: f, text: 'Enraged', tone: 'word' }); log(e.text, 'bad'); break; }
+      case 'fightEnd': {
+        const won = e.outcome === 'win';
+        for (const [k] of until) { const [unit, st] = k.split('|') as [string, string]; if (!fight.dead.has(unit)) S({ t: 'status', actor: unit, set: st === 'dot' ? { dot: null } : { [st]: false } }); }
+        until.clear();
+        if (memo.buff) { for (const id of run.squad) S({ t: 'status', actor: id, set: { aura: null, weak: false } }); memo.buff = false; }
+        S({ t: 'wait', ms: 450 });
+        U({ t: 'fight', on: false });
+        if (won && node.kind === 'fight' && node.gold > 0) U({ t: 'loot', from: { kind: 'actors', ids: fallen.length ? fallen : memo.foes }, pieces: [goldPiece(node.gold)] }); // coins from the fallen (point 154)
+        log(e.text, won ? 'good' : 'bad');
+        break;
+      }
+      case 'check': {
+        if (node.kind !== 'check') { log(e.text); break; }
+        const m = mercOf(before, e.unit), hz = node.prize ? null : hazardOf(node);
+        const prize = node.prize ? (node.prize.kind === 'gold' ? goldPiece(node.prize.amount) : pieceOf(node.prize.drop)) : null;
+        const f = (hash(`${q.id}:${idx}:needle`) % 1000) / 1000, a = 0.12 + 0.76 * f;
+        const view: CheckView = {
+          unit: e.unit, name: m?.name ?? e.unit, skill: e.skill, level: m ? Math.round(effLevel(m, node.skill) * 10) / 10 : 0, vs: q.level, chance: e.chance, pass: e.passed,
+          place: node.place, stake: prize ? `${prize.label} (a fail loses it)` : hazardText(node), prize, hazard: hz?.kind ?? null,
+          land: e.passed ? e.chance * a : e.chance + (1 - e.chance) * a,
+        };
+        const person = questLocation(q).curios.find(c => c.slug === nodeCurio(q, idx))?.form === 'person';
+        U({ t: 'check', view });
+        S({ t: 'wait', ms: 900 }); // the stake shows before the roll (point 13)
+        S({ t: 'check', actor: e.unit, pass: e.passed, impact: impactOf(node.skill, person), ...(e.passed ? {} : { word: person ? 'not today' : 'it holds' }) });
+        S({ t: 'wait', ms: 500 });
+        U({ t: 'check', view: null });
+        // what it did, read from the run as it stands after (D-1114): HP lost or healed, an injury, the next fight's edge
+        const hpA = after.quest.run?.hp ?? {}, hpB = run.hp;
+        for (const id of run.squad) {
+          const d = round((hpA[id] ?? 0) - (hpB[id] ?? 0));
+          if (!d || fight.dead.has(id)) continue;
+          S({ t: 'status', actor: id, set: {}, hp: round(hpA[id] ?? 0) });
+          U({ t: 'pop', actor: id, text: d > 0 ? `+${d}` : `−${-d}`, tone: d > 0 ? 'heal' : 'bad' });
+        }
+        if (hz?.kind === 'strengthen' && e.passed) { for (const id of run.squad) S({ t: 'status', actor: id, set: { aura: 'str' } }); memo.buff = true; }
+        if (hz?.kind === 'weaken' && !e.passed) { for (const id of run.squad) S({ t: 'status', actor: id, set: { weak: true } }); memo.buff = true; }
+        if (prize && e.passed) { claim(); U({ t: 'loot', from: { kind: 'curio' }, pieces: [prize] }); }
+        if (prize && !e.passed) U({ t: 'lose', piece: prize });
+        log(e.text, e.passed ? 'good' : 'bad');
+        break;
+      }
+      case 'drop': {
+        if (node.kind === 'treasure') treasure.push(pieceOf(e.drop)); // the treasure's pieces fly together below; a check's prize flew above
+        log(e.text, 'good');
+        break;
+      }
+      case 'injury': U({ t: 'pop', actor: e.unit, text: '🩹', tone: 'bad' }); log(e.text, 'bad'); break;
+      case 'info': {
+        if (node.kind === 'treasure' && !opened) { opened = true; claim(); S({ t: 'curio', curio: memo.hoard!, state: 'open' }); U({ t: 'sound', name: 'chest' }); }
+        log(e.text, node.kind === 'treasure' ? 'good' : 'ai');
+        break;
+      }
+      case 'questEnd': U({ t: 'end', result: e.result }); log(e.text, e.result === 'win' ? 'good' : 'bad'); break;
+      default: if ('text' in e) log((e as { text: string }).text);
+    }
+  }
+  // the tail, before the quest's end: the hoard's loot (its gold and every piece, out of the opened hoard), then the words after the node
+  const end = items.findIndex(x => 'ui' in x && x.ui.t === 'end'), tail = end < 0 ? [] : items.splice(end);
+  if (node.kind === 'treasure') {
+    const pieces = [...(node.gold > 0 ? [goldPiece(node.gold)] : []), ...treasure];
+    if (pieces.length) { S({ t: 'wait', ms: 400 }); U({ t: 'loot', from: { kind: 'curio' }, pieces }); }
+  }
+  for (const e of speeches) if (e.moment === 'after') say(e);
+  items.push(...tail);
+  return { items, words };
+}
