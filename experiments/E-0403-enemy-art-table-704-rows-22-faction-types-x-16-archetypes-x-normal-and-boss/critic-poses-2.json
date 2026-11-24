@@ -1,0 +1,802 @@
+[
+ {
+  "slug": "greenskins",
+  "index": 31,
+  "name": "The Goblin King",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon no taller than about 1.3 times the figure)",
+  "before": "a long iron goad in his right hand; at his side a huge chained ogre in an iron collar, twice his height, that does the smashing",
+  "after": "a long iron goad in his right hand; at his side a chained ogre in an iron collar, as tall as he is, hunched close, that does the smashing"
+ },
+ {
+  "slug": "greenskins",
+  "index": 31,
+  "name": "The Goblin King",
+  "file": "poses",
+  "field": "poses.kneel",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon no taller than about 1.3 times the figure)",
+  "before": "down on his right knee, the left foot planted, leaning on the goad planted upright, the chained ogre crouched over him, glaring right",
+  "after": "down on his right knee, the left foot planted, leaning on the goad planted upright, the chained ogre crouched close beside him, glaring right"
+ },
+ {
+  "slug": "greenskins",
+  "index": 31,
+  "name": "The Goblin King",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon no taller than about 1.3 times the figure)",
+  "before": "one boot propped on the chained ogre's bent knee as he leans toward the viewer, the goad pointed at the viewer, the huge ogre beside him with its fists raised and the chain taut",
+  "after": "one boot propped on the chained ogre's bent knee as he leans toward the viewer, the goad pointed at the viewer, the chained ogre close beside him with its fists raised and the chain taut"
+ },
+ {
+  "slug": "greenskins",
+  "index": 8,
+  "name": "Goblin longshot",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon no taller than about 1.3 times the figure)",
+  "before": "a black bow twice his height, and a quiver of long black arrows at his hip",
+  "after": "a black bow a little taller than himself, and a quiver of long black arrows at his hip"
+ },
+ {
+  "slug": "greenskins",
+  "index": 8,
+  "name": "Goblin longshot",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon no taller than about 1.3 times the figure)",
+  "before": "feet apart, the black bow held upright beside him in his left hand, its top far above his head, the quiver at his hip, a cold, unblinking squint",
+  "after": "feet apart, the black bow held upright beside him in his left hand, its top just above his head, the quiver at his hip, a cold, unblinking squint"
+ },
+ {
+  "slug": "greenskins",
+  "index": 1,
+  "name": "The Gate Warden",
+  "file": "table",
+  "field": "gear",
+  "why": "too wide for a narrow box: the gate sized to the figure (brow-high, shoulder-wide) so it fits one cell",
+  "before": "a torn-off fortress gate of oak and iron held as a shield in both arms, its broken hinges and chains hanging",
+  "after": "a torn-off postern gate of oak and iron, as tall as his brow and no wider than his shoulders, held as a shield in both arms, its broken hinges and chains hanging"
+ },
+ {
+  "slug": "greenskins",
+  "index": 15,
+  "name": "The Bomb-King",
+  "file": "poses",
+  "field": "poses.windup",
+  "why": "the Bomb-King's throw was the goblin bomber's word for word (same archetype): his is now an underarm bowl along the ground",
+  "before": "feet apart, the left foot forward, the big bomb drawn back beside his ear in his right hand, the fuse-staff touching its fuse",
+  "after": "feet apart, knees bent, the big bomb held low before his belly in his right hand, the fuse-staff in his left touching its fuse"
+ },
+ {
+  "slug": "greenskins",
+  "index": 15,
+  "name": "The Bomb-King",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "the Bomb-King's throw was the goblin bomber's word for word (same archetype): his is now an underarm bowl along the ground",
+  "before": "a hop to the right off one foot, the right arm thrown forward at full reach, the hand opened as the big bomb leaves it, the fuse-staff in his left",
+  "after": "a stamping step to the right, the big bomb bowled underarm along the ground at full reach from his right hand, the fuse-staff in his left"
+ },
+ {
+  "slug": "greenskins",
+  "index": 13,
+  "name": "The Rock-Thrower",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "same move twice: the normal and the boss of one archetype shared the overarm throw word for word (\"hand just opened as X leaves it\"); the boss's reworded",
+  "before": "a big stride to the right, the body thrown forward, both arms at full reach, the hands just opened as the boulder leaves them, the net bag swinging",
+  "after": "a big stride to the right, the body thrown forward, the boulder heaved two-handed from his chest at full reach, flying free of his fingers, the net bag swinging"
+ },
+ {
+  "slug": "greenskins",
+  "index": 3,
+  "name": "The Tusk Warchief",
+  "file": "poses",
+  "field": "poses.windup",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the Warchief's level swing and ground slam were the orc bruiser's; his attack is now a rising arc, his cast a stamping jump-slam)",
+  "before": "feet planted wide, the great axe drawn back across his chest in both hands, its blades beside his left shoulder, the belly turned left, teeth bared",
+  "after": "feet planted wide, the great axe held low across his body in both hands, its blades down by his left knee, the belly turned left, teeth bared"
+ },
+ {
+  "slug": "greenskins",
+  "index": 3,
+  "name": "The Tusk Warchief",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the Warchief's level swing and ground slam were the orc bruiser's; his attack is now a rising arc, his cast a stamping jump-slam)",
+  "before": "a heavy step to the right, front foot stamped down, the great axe swung in a wide level arc in both hands at full reach, the belly turned into it",
+  "after": "a heavy step to the right, the great axe swung up from low in a rising arc in both hands, ending at full reach high to the right"
+ },
+ {
+  "slug": "greenskins",
+  "index": 3,
+  "name": "The Tusk Warchief",
+  "file": "poses",
+  "field": "poses.castWindup",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the Warchief's level swing and ground slam were the orc bruiser's; his attack is now a rising arc, his cast a stamping jump-slam)",
+  "before": "feet planted wide, the great axe held upright before his chest in both hands, its blades at chin height, about to slam it down",
+  "after": "feet planted wide, the great axe raised upright beside his right shoulder in both hands, its blades at head height, the left foot lifted to stamp, roaring"
+ },
+ {
+  "slug": "greenskins",
+  "index": 3,
+  "name": "The Tusk Warchief",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the Warchief's level swing and ground slam were the orc bruiser's; his attack is now a rising arc, his cast a stamping jump-slam)",
+  "before": "crouched low with knees bent, the great axe slammed blades-first into the ground to the right at arm's length, both hands on the haft, roaring",
+  "after": "a stamping jump to the right, both feet landing, the great axe slammed blades-first into the ground at full reach before him, the helmet rack rattling"
+ },
+ {
+  "slug": "greenskins",
+  "index": 23,
+  "name": "The Storm-Blade",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the third two-handed lunge-thrust in the type, with the raider's cast and the Lightning-Eye's attack; now a still, levelled aim)",
+  "before": "a lunge to the right, the front knee bent, the greatsword thrust point-first at full reach in both hands, the copper-wound blade aimed at the enemy",
+  "after": "feet braced wide, the greatsword held level at shoulder height in both hands, its copper-wound point aimed right at full reach, the body still, the pale eyes sighting along it"
+ },
+ {
+  "slug": "greenskins",
+  "index": 29,
+  "name": "The Clan Father",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the Clan Father's shield thrust was the totem-guard's, same archetype; now the skull shield held up to the enemy in a chant)",
+  "before": "feet planted wide, the skull shield thrust forward toward the right at full reach, its ancestor skulls facing the enemy, the mace raised beside it",
+  "after": "feet planted wide, the skull shield raised at head height toward the right, its ancestor skulls facing the enemy, the mace beside it, chanting"
+ },
+ {
+  "slug": "greenskins",
+  "index": 29,
+  "name": "The Clan Father",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "splash poses alike within the type: rewritten to a different pose (the Clan Father's 'planted wide like a fortress' read as the Gate Warden's 'barring the way like a fortress wall, feet planted wide')",
+  "before": "planted wide like a fortress, the skull shield braced before him, the mace held up beside his head, the trophy banner rising tall at his back, the heavy mantle spread",
+  "after": "a slow, heavy turn toward the viewer, the skull shield swung forward on his arm, the mace resting on his shoulder, the trophy banner rising tall at his back, the heavy mantle swinging"
+ },
+ {
+  "slug": "greenskins",
+  "index": 26,
+  "name": "Goblin bone-witch",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the bone-witch's 'staff thrust out at full reach toward the right' was the storm-caller's cast; now a pointed curse)",
+  "before": "feet braced apart, the staff thrust out at full reach toward the right, the rat skull's jaws aimed at the enemy, the left hand clawed, sneering",
+  "after": "feet braced apart, the staff upright in her left hand, the right arm stabbed out at full reach toward the right, one bony finger pointing at the enemy, sneering"
+ },
+ {
+  "slug": "greenskins",
+  "index": 26,
+  "name": "Goblin bone-witch",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit high (or split with nothing named) and she kneels; the slit lowered to mid-thigh",
+  "before": "a fringed shawl of black hide over a laced bodice that fully covers the bust, a long split hide skirt, bone anklets, bare feet",
+  "after": "a fringed shawl of black hide over a laced bodice that fully covers the bust, a long hide skirt split to mid-thigh, bone anklets, bare feet"
+ },
+ {
+  "slug": "greenskins",
+  "index": 19,
+  "name": "The Storm Mother",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit high (or split with nothing named) and she kneels; the slit lowered to mid-thigh",
+  "before": "a cloak of storm-crow feathers over a hide bodice that fully covers the bust, a long hide skirt split to the thigh, copper arm rings, bare feet with wrapped ankles",
+  "after": "a cloak of storm-crow feathers over a hide bodice that fully covers the bust, a long hide skirt split to mid-thigh, copper arm rings, bare feet with wrapped ankles"
+ },
+ {
+  "slug": "greenskins",
+  "index": 27,
+  "name": "The Swamp Mother",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit high (or split with nothing named) and she kneels; the slit lowered to mid-thigh",
+  "before": "a gown of moss and woven reeds, the bodice fully covering the bust, the skirt split to the thigh, a belt of hanging snail shells, bare feet",
+  "after": "a gown of moss and woven reeds, the bodice fully covering the bust, the skirt split to mid-thigh, a belt of hanging snail shells, bare feet"
+ },
+ {
+  "slug": "greenskins",
+  "index": 18,
+  "name": "Goblin storm-caller",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt or tunic and she kneels; an undergarment named under it",
+  "before": "a short hide dress belted with copper wire, a cape of crow feathers, copper bangles, bare wrapped feet",
+  "after": "a short hide dress belted with copper wire over knee-length hide leggings, a cape of crow feathers, copper bangles, bare wrapped feet"
+ },
+ {
+  "slug": "greenskins",
+  "index": 25,
+  "name": "The Big Drum",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the Big Drum's 'leaning to the right, beating the drum turned toward the right' was the goblin drummer's cast, same archetype)",
+  "before": "feet planted wide, leaning to the right, the thighbone club pounding the drum turned toward the right, the left arm thrown out, a booming chant",
+  "after": "a stamping step to the right, the drum heaved round on its strap to face the enemy, the thighbone club struck down on it at arm's length, booming"
+ },
+ {
+  "slug": "dragons",
+  "index": 0,
+  "name": "Bastion drake",
+  "file": "table",
+  "field": "body",
+  "why": "too long for a narrow box: a long low body made short and high so it fits one cell; the boss keeps grandeur by height",
+  "before": "a low, broad four-legged drake as long as a cart, its back and flanks covered in thick overlapping crimson plates, a great bony frill fanned round its neck like a shield, short thick legs with blunt black claws, a short heavy tail",
+  "after": "a broad, short-bodied four-legged drake, high at the shoulder and no longer than it stands tall, its back and flanks covered in thick overlapping crimson plates, a great bony frill fanned round its neck like a shield, short thick legs with blunt black claws, a short heavy tail"
+ },
+ {
+  "slug": "dragons",
+  "index": 1,
+  "name": "The Hoard-Shell",
+  "file": "table",
+  "field": "body",
+  "why": "too long for a narrow box: a long low body made short and high so it fits one cell; the boss keeps grandeur by height",
+  "before": "a colossal old earth dragon crouched low on four massive legs, its back a dome of thick black plates with a whole hoard of gold coins, crowns and shields fused into them like armour, short folded wings, a long tail ending in a club of plates",
+  "after": "a colossal old earth dragon, short-bodied and high-backed, no longer than it stands tall, crouched on four massive legs, its back a tall dome of thick black plates with a whole hoard of gold coins, crowns and shields fused into them like armour, short folded wings, a long tail ending in a club of plates"
+ },
+ {
+  "slug": "dragons",
+  "index": 1,
+  "name": "The Hoard-Shell",
+  "file": "table",
+  "field": "body",
+  "why": "too long for a narrow box: a long low body made short and high so it fits one cell; the boss keeps grandeur by height",
+  "before": "a colossal old earth dragon, short-bodied and high-backed, no longer than it stands tall, crouched on four massive legs, its back a tall dome of thick black plates with a whole hoard of gold coins, crowns and shields fused into them like armour, short folded wings, a long tail ending in a club of plates",
+  "after": "a colossal old earth dragon, short-bodied and high-backed, no longer than it stands tall, crouched on four massive legs, its back a tall dome of thick black plates with a whole hoard of gold coins, crowns and shields fused into them like armour, short folded wings, a thick tail ending in a club of plates"
+ },
+ {
+  "slug": "dragons",
+  "index": 11,
+  "name": "The Tar Queen",
+  "file": "table",
+  "field": "body",
+  "why": "too long for a narrow box: a long low body made short and high so it fits one cell; the boss keeps grandeur by height",
+  "before": "a giant fire salamander as long as a wagon, raised high on four thick clawed legs, glossy black hide cracked with ember-orange seams, a crest of spines from head to tail, a heavy swinging tail",
+  "after": "a giant fire salamander, short-bodied and no longer than she stands tall, raised high on four thick clawed legs, glossy black hide cracked with ember-orange seams, a crest of spines from head to tail, a heavy swinging tail"
+ },
+ {
+  "slug": "dragons",
+  "index": 11,
+  "name": "The Tar Queen",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "too long for a narrow box: a long low body made short and high so it fits one cell; the boss keeps grandeur by height",
+  "before": "standing tall on her four thick clawed legs, the long body curled short round itself, the tail wrapped about her feet, the crested head raised, the gills flared",
+  "after": "standing tall on her four thick clawed legs, the short body curled round itself, the tail wrapped about her feet, the crested head raised, the gills flared"
+ },
+ {
+  "slug": "dragons",
+  "index": 11,
+  "name": "The Tar Queen",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "too long for a narrow box: a long low body made short and high so it fits one cell; the boss keeps grandeur by height",
+  "before": "raised high on four thick clawed legs and twisting her long body round toward the viewer, the crested head lowered at the viewer, the wide mouth open, the heavy tail curling",
+  "after": "raised high on four thick clawed legs and twisting her body round toward the viewer, the crested head lowered at the viewer, the wide mouth open, the heavy tail curling"
+ },
+ {
+  "slug": "dragons",
+  "index": 11,
+  "name": "The Tar Queen",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the Tar Queen's cast was the tar salamander's word for word, same archetype; now a reared, downward spit)",
+  "before": "planted on her four thick legs, the crested head thrust forward to the right, the wide mouth gaping toward the enemy, spitting in quick volleys",
+  "after": "reared up on her hind legs and heavy tail, the crested head arched over and down toward the right at full reach, the wide mouth gaping, spitting in quick volleys"
+ },
+ {
+  "slug": "dragons",
+  "index": 10,
+  "name": "Tar salamander",
+  "file": "table",
+  "field": "body",
+  "why": "too long for a narrow box: a long low body made short and high so it fits one cell; the boss keeps grandeur by height",
+  "before": "a small fire salamander as long as a man, a plump sinuous body on four short splayed legs, glossy black skin blotched with ember orange, a thick tail",
+  "after": "a small fire salamander, a plump, short body on four short splayed legs, glossy black skin blotched with ember orange, a thick tail"
+ },
+ {
+  "slug": "dragons",
+  "index": 30,
+  "name": "Kobold drake-goad",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon no taller than about 1.3 times the figure)",
+  "before": "a long bronze goad in his right hand; at his side a crimson war-drake the size of a tiger on a heavy chain",
+  "after": "a long bronze goad in his right hand; at his side a crimson war-drake whose head reaches his chest when it crouches, close on a heavy chain"
+ },
+ {
+  "slug": "dragons",
+  "index": 31,
+  "name": "The Drake-Mother",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon no taller than about 1.3 times the figure)",
+  "before": "a long gilded goad in her right hand; at her side a great crimson drake twice her height on a gold chain",
+  "after": "a long gilded goad in her right hand; at her side a great crimson drake as tall as she is, crouched close with its wings folded, on a gold chain"
+ },
+ {
+  "slug": "dragons",
+  "index": 31,
+  "name": "The Drake-Mother",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit high (or split with nothing named) and she kneels; the slit lowered to mid-thigh",
+  "before": "a gold-scale breast band that fully covers the bust, a long crimson loincloth skirt slit at both thighs, gold arm rings, gold anklets",
+  "after": "a gold-scale breast band that fully covers the bust, a long crimson loincloth skirt slit at both sides to mid-thigh, gold arm rings, gold anklets"
+ },
+ {
+  "slug": "dragons",
+  "index": 16,
+  "name": "Dragonkin dread-seer",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit high (or split with nothing named) and she kneels; the slit lowered to mid-thigh",
+  "before": "a black silk gown slit to the hip, the bodice cut low with the bust fully covered, gold chains across the bare back, gold sandals",
+  "after": "a black silk gown slit to mid-thigh, the bodice cut low with the bust fully covered, gold chains across the bare back, gold sandals"
+ },
+ {
+  "slug": "dragons",
+  "index": 27,
+  "name": "The Black Egg Queen",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit high (or split with nothing named) and she kneels; the slit lowered to mid-thigh",
+  "before": "a black silk gown with a high slit, the bodice cut low with the bust fully covered, gold chains across her hips, gold armlets",
+  "after": "a black silk gown slit to mid-thigh, the bodice cut low with the bust fully covered, gold chains across her hips, gold armlets"
+ },
+ {
+  "slug": "dragons",
+  "index": 15,
+  "name": "The Egg-Mother",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit high (or split with nothing named) and she kneels; the slit lowered to mid-thigh",
+  "before": "a wrapped rose silk bodice that fully covers the bust, a long split skirt of rose silk, gold anklets, bare clawed feet",
+  "after": "a wrapped rose silk bodice that fully covers the bust, a long skirt of rose silk split to mid-thigh, gold anklets, bare clawed feet"
+ },
+ {
+  "slug": "dragons",
+  "index": 15,
+  "name": "The Egg-Mother",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "same move twice: the normal and the boss of one archetype shared the overarm throw word for word (\"hand just opened as X leaves it\"); the boss's reworded",
+  "before": "a step to the right, both arms flung forward at full reach, the hands just opened as two eggs leave them together, the sling at her side",
+  "after": "a step to the right, both arms flung forward at full reach, two eggs flying free of her fingers together, the sling at her side"
+ },
+ {
+  "slug": "dragons",
+  "index": 13,
+  "name": "The Shard Lord",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "same move twice: the normal and the boss of one archetype shared the overarm throw word for word (\"hand just opened as X leaves it\"); the boss's reworded",
+  "before": "a heavy stride to the right, the right arm brought down overarm at full reach, the hand just opened as the great scale leaves it edge-first, roaring",
+  "after": "a heavy stride to the right, the right arm brought down overarm at full reach, the great scale flying free edge-first from his fingers, roaring"
+ },
+ {
+  "slug": "dragons",
+  "index": 19,
+  "name": "The Elder Flame Dragon",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the Elder Flame Dragon's breath was the red drake's, same archetype; now low along the ground)",
+  "before": "on its hind legs, braced, the long neck thrust far forward to the right, the jaws gaping wide toward the enemy, breathing out, the wings half folded",
+  "after": "on its hind legs, the long neck stretched out low to the right at full reach, the head near the ground, the jaws gaping wide, breathing out"
+ },
+ {
+  "slug": "dragons",
+  "index": 17,
+  "name": "The Dread Gaze",
+  "file": "poses",
+  "field": "poses.windup",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the Dread Gaze's foreleg rake was the red drake's attack; now a wing buffet)",
+  "before": "on its hind legs, the wings folded, the right clawed foreleg drawn up beside its head, the neck coiled, the eyes narrowed on the right",
+  "after": "on its hind legs, the right wing drawn in tight across its chest, the neck coiled, the eyes narrowed on the right"
+ },
+ {
+  "slug": "dragons",
+  "index": 17,
+  "name": "The Dread Gaze",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the Dread Gaze's foreleg rake was the red drake's attack; now a wing buffet)",
+  "before": "lunging right on its hind legs, the wings folded like a mantle, the right foreleg raking down at full reach, the long claws spread",
+  "after": "planted on its hind legs, the right wing flung open and swept forward to the right at full reach in a buffeting blow, the neck arched, the eyes narrowed"
+ },
+ {
+  "slug": "dragons",
+  "index": 17,
+  "name": "The Dread Gaze",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "splash poses alike within the type: rewritten to a different pose (the Dread Gaze's neck arched down at the viewer read as the Cliff-Spitter's)",
+  "before": "towering upright with the vast wings folded round it like a mantle, the long neck arched down so the head hangs level with the viewer, one claw lifted toward the viewer",
+  "after": "a slow low crouch toward the viewer, the vast wings folded like a mantle, the long neck stretched forward low so the head is level with the viewer, one claw lifted toward the viewer"
+ },
+ {
+  "slug": "dragons",
+  "index": 28,
+  "name": "Dragonkin wing-shield",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the wing-shield's shield thrust was the Brood-Warden's shield ram, same archetype; now the mace pointed in judgement)",
+  "before": "a stride to the right, the wing shield thrust forward at full reach, the mace raised high beside it, the tail braced, a scornful glare",
+  "after": "a stride to the right, the wing shield held before her face, the mace levelled straight out at full reach toward the enemy like a pointing hand"
+ },
+ {
+  "slug": "constructs",
+  "index": 8,
+  "name": "Long-barrel turret",
+  "file": "table",
+  "field": "body",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon no taller than about 1.3 times the figure) (the barrel tilted straight up in the narrow boxes)",
+  "before": "a spindly clockwork turret on three long jointed iron legs, a brass drum body full of turning gears, a long brass barrel as long as a man set on top, a crank on its side",
+  "after": "a spindly clockwork turret on three long jointed iron legs, a brass drum body full of turning gears, a long brass barrel about half its height set on top, a crank on its side"
+ },
+ {
+  "slug": "constructs",
+  "index": 9,
+  "name": "The Long Gun Engine",
+  "file": "table",
+  "field": "body",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon no taller than about 1.3 times the figure) (the barrel tilted straight up in the narrow boxes; the walker made short-bodied)",
+  "before": "a towering six-legged clockwork walker of iron and brass, a long iron barrel longer than its body set along its back on a turning brass ring, a boiler slung between its legs",
+  "after": "a towering, short-bodied six-legged clockwork walker of iron and brass, its legs bunched close under it, a long iron barrel about half its height set along its back on a turning brass ring, a boiler slung between its legs"
+ },
+ {
+  "slug": "constructs",
+  "index": 11,
+  "name": "The Hail Engine",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: shaped taller than wide so it fits one cell",
+  "before": "a broad clockwork engine on four squat legs, four rotating rivet barrels on each arm fed by belts from a great hopper on its back, a big crank-driven flywheel in its chest",
+  "after": "a compact, high-shouldered clockwork engine, no wider than it stands tall, on four squat legs set close under it, four rotating rivet barrels on each arm fed by belts from a great hopper on its back, a big crank-driven flywheel in its chest"
+ },
+ {
+  "slug": "constructs",
+  "index": 11,
+  "name": "The Hail Engine",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "splash poses alike within the type: rewritten to a different pose (the Hail Engine planted wide read as the Vault Warden's planted wide and square)",
+  "before": "planted wide on its four squat legs, both arms of rotating barrels raised and aimed at the viewer, the feed belts swinging, the great hopper towering on its back",
+  "after": "crouched low on its four squat legs, the body tipped forward, both arms of rotating barrels thrust out at the viewer, the feed belts swinging, the great hopper on its back"
+ },
+ {
+  "slug": "constructs",
+  "index": 31,
+  "name": "The Master Artificer",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon no taller than about 1.3 times the figure)",
+  "before": "a heavy brass control rod in his right hand; at his side a great clockwork bull of iron and brass twice his height, its horns tipped with steel",
+  "after": "a heavy brass control rod in his right hand; at his side a short-bodied clockwork bull of iron and brass as tall as his shoulder, close, its horns tipped with steel"
+ },
+ {
+  "slug": "constructs",
+  "index": 31,
+  "name": "The Master Artificer",
+  "file": "poses",
+  "field": "poses.kneel",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon no taller than about 1.3 times the figure)",
+  "before": "down on his left knee, the right foot planted, leaning on the rod, the clockwork bull standing over him, its horns lowered toward the right",
+  "after": "down on his left knee, the right foot planted, leaning on the rod, the clockwork bull standing close beside him, its horns lowered toward the right"
+ },
+ {
+  "slug": "constructs",
+  "index": 31,
+  "name": "The Master Artificer",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon no taller than about 1.3 times the figure)",
+  "before": "standing before the huge clockwork bull, one hand on its steel-tipped horn, the control rod pointed at the viewer, the long soot-black coat swept open",
+  "after": "standing before the clockwork bull, one hand on its steel-tipped horn, the control rod pointed at the viewer, the long soot-black coat swept open"
+ },
+ {
+  "slug": "constructs",
+  "index": 13,
+  "name": "The Flywheel",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "same move twice: the normal and the boss of one archetype shared the overarm throw word for word (\"hand just opened as X leaves it\"); the boss's reworded (with the gear-flinger)",
+  "before": "a heavy stride to the right, the great arm flung out at full reach, the hand just opened as the flywheel leaves it spinning edge-on",
+  "after": "a heavy stride to the right, the great arm swung through overarm at full reach, the flywheel flying free edge-on from its fingers, spinning"
+ },
+ {
+  "slug": "constructs",
+  "index": 12,
+  "name": "Gear-flinger",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the gear-flinger's 'hands just opened as cogs leave them' was the bomb-wright's cast word for word)",
+  "before": "feet planted apart, both long arms flung out to the right at full reach, the hands just opened as cogs leave them one after another",
+  "after": "feet planted apart, the long right arm whipped round at full reach toward the right, cogs spinning off its fingers one after another, the left arm braced"
+ },
+ {
+  "slug": "constructs",
+  "index": 4,
+  "name": "Hollow assassin harness",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the assassin harness's full-turn spin was the Dervish Engine's spin, same archetype; now a scissor cut)",
+  "before": "a spinning step to the right, both forearms flung out wide at full reach, the blades whirling round in a full turn, the hood whipping",
+  "after": "a sudden lunge to the right, both forearms scissored shut across each other at full reach, the blades crossing like shears, the hood whipping"
+ },
+ {
+  "slug": "constructs",
+  "index": 23,
+  "name": "The Red-Iron Knight",
+  "file": "poses",
+  "field": "poses.castWindup",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the Red-Iron Knight's crouched ground slam was the Iron Mountain's; now a flat-blade shove)",
+  "before": "feet planted wide, the cleaver-blade raised upright before its chest in both gauntlets, the T-slit lowered, about to slam it down",
+  "after": "feet planted wide, the cleaver-blade held upright before its chest in both gauntlets, its broad flat turned to the right, the body braced to shove"
+ },
+ {
+  "slug": "constructs",
+  "index": 23,
+  "name": "The Red-Iron Knight",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the Red-Iron Knight's crouched ground slam was the Iron Mountain's; now a flat-blade shove)",
+  "before": "crouched low on bent knees, the cleaver-blade slammed flat into the ground to the right at arm's length, both gauntlets on the grip",
+  "after": "a driving step to the right, the cleaver-blade shoved forward flat at full reach in both gauntlets like a wall of iron, the T-slit behind it"
+ },
+ {
+  "slug": "constructs",
+  "index": 29,
+  "name": "The Steam Paladin",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the Steam Paladin's shield charge was the shieldwall automaton's and the oath-bound armour's; now the shield planted and hammered)",
+  "before": "a piston-driven charge to the right on its thick legs, the tower shield rammed forward at full reach, the whole boiler weight behind it, the warhammer held low",
+  "after": "planted wide on its piston legs, the tower shield planted on the ground at arm's length to the right, the warhammer hammering its rim, the boiler shuddering"
+ },
+ {
+  "slug": "constructs",
+  "index": 29,
+  "name": "The Steam Paladin",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "splash poses alike within the type: rewritten to a different pose (the Steam Paladin planted square read as the Vault Warden's planted wide and square)",
+  "before": "planted square behind the tower shield, the warhammer raised high above the great-helm on its piston arm, the boiler pipes rising at its shoulders, about to smite the viewer",
+  "after": "dropped to one piston knee behind the tower shield planted before it, the warhammer raised high above the great-helm on its piston arm, the boiler pipes rising at its shoulders, about to smite the viewer"
+ },
+ {
+  "slug": "gargoyles",
+  "index": 31,
+  "name": "The Lion-Gate King",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon no taller than about 1.3 times the figure)",
+  "before": "a stone sceptre in his right hand; at his side a great stone gate-lion twice his height, its mane carved in heavy curls",
+  "after": "a stone sceptre in his right hand; at his side a stone gate-lion whose maned head reaches his shoulder when it sits, close, its mane carved in heavy curls"
+ },
+ {
+  "slug": "gargoyles",
+  "index": 31,
+  "name": "The Lion-Gate King",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon no taller than about 1.3 times the figure)",
+  "before": "feet planted apart, the sceptre held upright in his right hand, the stone lion seated beside him on the left, its maned head above his crown, an imperious glare",
+  "after": "feet planted apart, the sceptre held upright in his right hand, the stone lion seated beside him on the left, its maned head at his shoulder, an imperious glare"
+ },
+ {
+  "slug": "gargoyles",
+  "index": 31,
+  "name": "The Lion-Gate King",
+  "file": "poses",
+  "field": "poses.kneel",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon no taller than about 1.3 times the figure)",
+  "before": "down on his left knee, the right foot planted, leaning on the sceptre, the stone lion standing over him, its maned head lowered toward the right",
+  "after": "down on his left knee, the right foot planted, leaning on the sceptre, the stone lion standing close beside him, its maned head lowered toward the right"
+ },
+ {
+  "slug": "gargoyles",
+  "index": 31,
+  "name": "The Lion-Gate King",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon no taller than about 1.3 times the figure)",
+  "before": "standing beside the great stone lion with one hand on its curled mane, the sceptre pointed at the viewer, the lion's forepaw raised and its jaws open toward the viewer",
+  "after": "standing beside the stone lion with one hand on its curled mane, the sceptre pointed at the viewer, the lion's forepaw raised and its jaws open toward the viewer"
+ },
+ {
+  "slug": "gargoyles",
+  "index": 29,
+  "name": "The Colossus of the Gate",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon no taller than about 1.3 times the figure)",
+  "before": "a great round bronze shield as wide as a gate on its left arm and a bronze spear as long as a ship's mast in its right hand",
+  "after": "a great round bronze shield covering it from chin to knee on its left arm and a bronze spear a head taller than itself in its right hand"
+ },
+ {
+  "slug": "gargoyles",
+  "index": 29,
+  "name": "The Colossus of the Gate",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon no taller than about 1.3 times the figure)",
+  "before": "feet planted wide, the shield on his left arm before him, the spear held upright in his right hand, its point far above his crest, a vast, wrathful glare",
+  "after": "feet planted wide, the shield on his left arm before him, the spear held upright in his right hand, its point just above his crest, a vast, wrathful glare"
+ },
+ {
+  "slug": "gargoyles",
+  "index": 29,
+  "name": "The Colossus of the Gate",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon no taller than about 1.3 times the figure)",
+  "before": "barring the way, feet planted wide, the shield as wide as a gate braced before him, the spear thrust upright beside him along the panel's height, the head lowered at the viewer",
+  "after": "barring the way, feet planted wide, the great round shield braced before him, the spear thrust upright beside him along the panel's height, the head lowered at the viewer"
+ },
+ {
+  "slug": "gargoyles",
+  "index": 3,
+  "name": "The Fallen Colossus",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon no taller than about 1.3 times the figure)",
+  "before": "a stone mace the size of a temple column, held in both hands",
+  "after": "a stone mace made from a broken temple column, as tall as his chest, held in both hands"
+ },
+ {
+  "slug": "gargoyles",
+  "index": 3,
+  "name": "The Fallen Colossus",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the Fallen Colossus's crouched ground slam was the millstone-fist's, same archetype)",
+  "before": "crouched low on bent knees, the column mace slammed head-first into the ground to the right at arm's length, both hands on it",
+  "after": "a stamping stride to the right, the column mace swung up and over in both hands and brought down end-first at full reach, crashing onto the ground before the enemy"
+ },
+ {
+  "slug": "gargoyles",
+  "index": 3,
+  "name": "The Fallen Colossus",
+  "file": "poses",
+  "field": "splash.pose",
+  "why": "splash poses alike within the type: rewritten to a different pose (the Fallen Colossus's stride with the weapon raised read as the Rune-Knight's and the Earthshaker's)",
+  "before": "a towering stride toward the viewer, the column mace raised in both hands along the panel's height, about to bring it down, the bronze cloak swinging behind",
+  "after": "a heavy king's stance, feet planted wide, the column mace planted head-down before him with both hands stacked on its haft, the bronze cloak hanging, the head lowered at the viewer"
+ },
+ {
+  "slug": "gargoyles",
+  "index": 19,
+  "name": "The Earthshaker",
+  "file": "table",
+  "field": "gear",
+  "why": "too big for a narrow box: size words cut to what fits beside the figure (companion about its own height and close; long weapon no taller than about 1.3 times the figure)",
+  "before": "a stone sceptre as tall as a pillar, its head carved with runes, held in both hands",
+  "after": "a stone sceptre as tall as himself, its head carved with runes, held in both hands"
+ },
+ {
+  "slug": "gargoyles",
+  "index": 13,
+  "name": "The Spire-Breaker",
+  "file": "table",
+  "field": "body",
+  "why": "too wide for a narrow box: the table spread the wings; the poses hold them half raised close",
+  "before": "a towering winged gargoyle of dark granite, great spread stone wings, thick arms and a deep chest",
+  "after": "a towering winged gargoyle of dark granite, great stone wings, thick arms and a deep chest"
+ },
+ {
+  "slug": "gargoyles",
+  "index": 13,
+  "name": "The Spire-Breaker",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "same move twice: the normal and the boss of one archetype shared the overarm throw word for word (\"hand just opened as X leaves it\"); the boss's reworded (with the masonry-hurler)",
+  "before": "a stride to the right, the right arm thrown forward at full reach, the hand just opened as the spire leaves it point-first, the wings half open",
+  "after": "a stride to the right, the right arm whipped through at full reach, the spire flying free point-first past the fingertips, the wings half open"
+ },
+ {
+  "slug": "gargoyles",
+  "index": 9,
+  "name": "The Harbour Archer",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit high (or split with nothing named) and she kneels; the slit lowered to mid-thigh",
+  "before": "a cast-bronze gown with one shoulder bare, belted high, slit to the thigh, bronze sandals",
+  "after": "a cast-bronze gown with one shoulder bare, belted high, slit to mid-thigh, bronze sandals"
+ },
+ {
+  "slug": "gargoyles",
+  "index": 5,
+  "name": "The Night Spire",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt or tunic and she kneels; an undergarment named under it",
+  "before": "a carved stone breast band that fully covers the bust, a short stone-plated skirt, bronze arm rings",
+  "after": "a carved stone breast band that fully covers the bust, a short stone-plated skirt over knee-length carved stone leggings, bronze arm rings"
+ },
+ {
+  "slug": "gargoyles",
+  "index": 30,
+  "name": "Gargoyle roost-mistress",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt or tunic and she kneels; an undergarment named under it",
+  "before": "a carved stone breast band that fully covers the bust, a short stone-plated skirt, bronze cuffs on her wrists",
+  "after": "a carved stone breast band that fully covers the bust, a short stone-plated skirt over knee-length carved stone leggings, bronze cuffs on her wrists"
+ },
+ {
+  "slug": "gargoyles",
+  "index": 8,
+  "name": "Bronze huntress statue",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a short skirt or tunic and she kneels; an undergarment named under it",
+  "before": "a short cast-bronze hunting tunic belted at the waist, one shoulder bare, bronze sandals laced to the knee",
+  "after": "a short cast-bronze hunting tunic belted at the waist, one shoulder bare, fitted bronze shorts reaching to mid-thigh under it, bronze sandals laced to the knee"
+ },
+ {
+  "slug": "gargoyles",
+  "index": 18,
+  "name": "Gargoyle rune-caller",
+  "file": "table",
+  "field": "clothes",
+  "why": "upskirt: a skirt or gown slit high (or split with nothing named) and she kneels; the slit lowered to mid-thigh",
+  "before": "a carved stone breastplate that fully covers the bust, a long split skirt of stone-grey cloth, bronze armlets",
+  "after": "a carved stone breastplate that fully covers the bust, a long skirt of stone-grey cloth split to mid-thigh, bronze armlets"
+ },
+ {
+  "slug": "gargoyles",
+  "index": 7,
+  "name": "The Marble Champion",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the Marble Champion's lunge-thrust was the granite warrior's cast, same archetype)",
+  "before": "a heroic lunge to the right, the sword thrust point-first at full reach, the left arm flung back, the marble cloak flaring",
+  "after": "a heroic stride to the right, the sword brought down from beside his ear in a diagonal cut at full reach, the left arm flung back, the marble cloak flaring"
+ },
+ {
+  "slug": "gargoyles",
+  "index": 11,
+  "name": "The Storm-Drain",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the Storm-Drain's cast was the spout gargoyle's, same archetype; now a reared, downward spit)",
+  "before": "braced on its four clawed legs, the long neck thrust forward to the right, the jaws wide as a gutter mouth toward the enemy, spitting",
+  "after": "reared high on its coils round the buttress, the long neck arched over and down toward the right at full reach, the gutter jaws spitting down on the enemy"
+ },
+ {
+  "slug": "gargoyles",
+  "index": 25,
+  "name": "The Stone Standard",
+  "file": "poses",
+  "field": "poses.castWindup",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the Stone Standard's 'driven butt-first into the ground, the top tilted toward the right' was the Earthshaker's cast; now the banner waved over the line)",
+  "before": "feet planted wide, the standard raised upright in both hands, its butt lifted off the ground, about to plant it",
+  "after": "feet planted wide, the standard gripped upright in his right fist and drawn in to his shoulder, the left fist clenched, the mouth open in a war-cry"
+ },
+ {
+  "slug": "gargoyles",
+  "index": 25,
+  "name": "The Stone Standard",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the Stone Standard's 'driven butt-first into the ground, the top tilted toward the right' was the Earthshaker's cast; now the banner waved over the line)",
+  "before": "feet planted wide, the standard driven butt-first into the ground beside him, its bronze banner tilted toward the right, the left arm flung out, roaring",
+  "after": "feet planted wide, the standard swung forward in his right fist so its bronze banner leans out toward the right at full reach, the left arm flung out, roaring"
+ },
+ {
+  "slug": "gargoyles",
+  "index": 28,
+  "name": "Tomb effigy knight",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "same move twice in the type: reads as the same move as another row's; the weaker of the pair rewritten (the effigy knight's shield thrust was the Colossus of the Gate's shield ram, same archetype; now a planted oath)",
+  "before": "a step to the right, the shield thrust forward at full reach, the longsword raised beside it, the stone eyes on the enemy",
+  "after": "feet planted, the longsword driven point-down into the ground at arm's length to the right, both hands on its pommel, the shield on his arm, the head bowed"
+ }
+]

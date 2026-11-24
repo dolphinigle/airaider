@@ -1,0 +1,650 @@
+[
+ {
+  "name": "Brass shieldwall automaton",
+  "rank": "normal",
+  "archetype": "Guardian",
+  "held": [],
+  "poses": {
+   "idle": "planted on its two thick piston legs, the shield-plate arm held across its barrel chest, the piston ram drawn in at its side, the eye-ports staring right",
+   "hurt": "rocked back on its piston legs, the shield-plate arm jolted aside on its hinge, rivets popping loose, the domed head knocked askew",
+   "cry": "planted wide on its piston legs, the shield-plate arm slammed down on the ground before it, the piston ram hammering its rim, the grille mouth gaping",
+   "kneel": "sagged down on one bent piston leg, the shield-plate arm propped on the ground before it, the piston ram hanging, the eye-ports still turned right",
+   "windup": "planted on its piston legs, the shield-plate arm held before it, the piston ram drawn fully into its housing beside its chest, the domed head low",
+   "attack": "a stamping step to the right on its piston legs, the piston ram shot straight out past the shield's edge at full reach, the shield held close",
+   "corpse": "collapsed dead in a short heap of riveted brass, the piston legs folded under, the shield-plate arm fallen across it, the eye-ports dark and blank",
+   "castWindup": "planted wide on its piston legs, the shield-plate arm swung square before its whole body, the domed head sunk behind it, braced",
+   "cast": "a lurching charge to the right on its piston legs, the shield-plate arm rammed forward at full reach, its whole squat weight behind it"
+  }
+ },
+ {
+  "name": "The Vault Warden",
+  "rank": "boss",
+  "archetype": "Guardian",
+  "held": [],
+  "poses": {
+   "idle": "planted square on its short pillar legs, the vault-door chest turned to the right like a wall, the long arms hanging, the iron fists at its knees",
+   "hurt": "rocked back on its pillar legs, the vault door's brass dial spun round, two bolts knocked loose, the low head jolted aside",
+   "cry": "planted wide on its pillar legs, both iron fists beating on its own vault-door chest at chest height, the slit staring right",
+   "kneel": "sagged down on one bent pillar leg, an iron fist braced on the ground, the vault door hanging ajar on its chest, the slit still staring right",
+   "windup": "planted on its pillar legs, the right iron fist drawn up beside its head, the left arm across the vault door, the slit narrowed",
+   "attack": "a heavy step to the right on its pillar legs, the right iron fist swung down in a hammering blow at full reach, the vault door held square",
+   "corpse": "collapsed dead in a squat heap where it stood, the pillar legs folded, the vault door swung open on an empty chest, the slit dark and blank",
+   "castWindup": "planted wide on its pillar legs, both long arms drawn in at its sides, the vault-door chest thrust out, the brass bolts sliding home",
+   "cast": "a slow shove to the right on its pillar legs, the vault-door chest driven forward at full reach like a wall, both iron fists braced at its sides"
+  },
+  "splash": {
+   "expression": "a cold, unwavering stare from the narrow slit, aimed at the viewer, the crest of brass spikes bristling",
+   "pose": "planted wide and square, the vault-door chest facing the viewer like a sealed gate, both iron fists raised at its sides, the low head leaning in over the viewer"
+  }
+ },
+ {
+  "name": "Piston-hammer automaton",
+  "rank": "normal",
+  "archetype": "Heavyweight",
+  "held": [],
+  "poses": {
+   "idle": "planted on its short thick legs, the forge-hammer arm hanging heavy at its right side, the hammer head resting on the ground, the clamping claw open, the eye-slit fixed right",
+   "hurt": "rocked back on its short legs, the copper boiler dented, the forge-hammer arm swung wide, the clamping claw jerked open, the head knocked askew",
+   "cry": "planted wide on its short legs, the forge-hammer arm raised at head height, the clamping claw snapping, the riveted jaw-plate dropped open",
+   "kneel": "sagged down on one bent leg, the forge-hammer arm propped on the ground before it, the clamping claw limp, the eye-slit still on the right",
+   "windup": "planted on its short legs, the forge-hammer arm drawn up upright beside its head on the piston, the clamping claw braced forward, the boiler tilted back",
+   "attack": "a heavy step to the right, the forge-hammer arm brought down at full reach on its long piston, the hammer head slamming level, the boiler leaning in",
+   "corpse": "collapsed dead in a heap on its folded legs, the forge-hammer arm fallen across it, the clamping claw limp, the boiler cold, the eye-slit dark and blank",
+   "castWindup": "planted wide on its short legs, the clamping claw reached forward and open at chest height, the forge-hammer arm cocked upright beside it",
+   "cast": "a lunge to the right, the clamping claw shot out at full reach on its arm, snapping shut on the enemy, the forge-hammer arm raised to follow"
+  }
+ },
+ {
+  "name": "The Iron Mountain",
+  "rank": "boss",
+  "archetype": "Heavyweight",
+  "held": [
+   "cannon barrel"
+  ],
+  "poses": {
+   "idle": "planted on its pillar legs, the cannon barrel held upright beside it by the muzzle in its right hand, its breech on the ground, the eyes fixed right",
+   "hurt": "rocked back on its pillar legs, granite chips flying from its chest, an iron band snapped, the cannon barrel swung wide, the head jolted aside",
+   "cry": "planted wide on its pillar legs, the cannon barrel raised upright in its right fist to head height, the left fist pounding its chest, the jaw band open",
+   "kneel": "down on one granite knee, the other foot planted, leaning on the cannon barrel planted upright beside it, the block head bowed, the eyes on the right",
+   "windup": "planted wide on its pillar legs, the cannon barrel drawn up across its body in both hands, its breech beside the left shoulder, the trunk twisted",
+   "attack": "a heavy stride to the right, the cannon barrel swung level by the muzzle in both hands at full reach, the granite body turned into it",
+   "corpse": "collapsed dead in a broken heap of granite blocks and iron bands where it stood, the cannon barrel lying across it, the eyes dark and blank",
+   "castWindup": "planted wide on its pillar legs, the cannon barrel held upright before its chest in both hands, the breech at head height, about to drive it down",
+   "cast": "crouched low on its pillar legs, the cannon barrel driven breech-first into the ground to the right at arm's length, both hands on the muzzle"
+  },
+  "splash": {
+   "expression": "a molten, merciless stare down at the viewer, the granite brow lowered, the iron jaw band set",
+   "pose": "a colossal stride toward the viewer, the cannon barrel swung up high in both hands, about to bring it down on the viewer, the iron bands straining"
+  }
+ },
+ {
+  "name": "Hollow assassin harness",
+  "rank": "normal",
+  "archetype": "Rogue",
+  "held": [
+   "blades"
+  ],
+  "poses": {
+   "idle": "a low crouch on light feet, the forearms crossed before the empty chest, the blades along them pointing back, the hooded mask tilted, eye-slits on the right",
+   "hurt": "jolted back on one foot, the leather torn at the seams, a steel plate knocked loose, the blades flung wide, the hooded head snapped aside",
+   "cry": "feet apart, the forearms raised at head height with the blades crossed before the mask, the head tilted slowly to one side, utterly silent",
+   "kneel": "down on one knee, the other foot planted, the blades crossed low before it, one tip on the ground, the mask tilted toward the right",
+   "windup": "a deep crouch, the left foot forward, the forearms drawn in across the chest, the blades folded flat along them, the masked head low",
+   "attack": "a gliding lunge to the right, low and long, the right forearm swept out at full reach, the blades slicing level, the masked head following",
+   "corpse": "collapsed dead in a narrow empty heap of leather and plates, the blades lying crossed, the mask face-up with its eye-slits dark and blank",
+   "castWindup": "feet together, standing very still, the forearms raised before the mask in an X, the blades upright, the head slowly tilting",
+   "cast": "a sudden lunge to the right, both forearms scissored shut across each other at full reach, the blades crossing like shears, the hood whipping"
+  }
+ },
+ {
+  "name": "The Dervish Engine",
+  "rank": "boss",
+  "archetype": "Rogue",
+  "held": [
+   "arm-blades"
+  ],
+  "poses": {
+   "idle": "balanced upright on the single iron wheel at its base, the arm-blades crossed low before its narrow waist, the engraved mask tilted, a still, predatory poise",
+   "hurt": "tipped back on the single wheel at its base, the waist jolted round on its pivot, the arm-blades flung wide, a brass plate dented, the mask knocked askew",
+   "cry": "upright on the single wheel at its base, the arm-blades raised crossed at head height, the waist turning slowly on its pivot, the mask facing right",
+   "kneel": "sagged low over the single wheel at its base, tilted on its pivot, the arm-blades drooping, one tip on the ground, the mask still facing right",
+   "windup": "upright on the single wheel at its base, the waist wound round to the left on its pivot, the arm-blades folded close across its chest",
+   "attack": "rolling to the right on the single wheel at its base, the waist whipped round on its pivot, both arm-blades swept out level at full reach",
+   "corpse": "collapsed dead in a narrow heap over its stopped wheel, the arm-blades fallen across its body, the mask's eye-points dark and blank",
+   "castWindup": "upright on the single wheel at its base, the arm-blades raised straight up close beside its head, the waist wound tight, poised to spin",
+   "cast": "spinning to the right on the single wheel at its base, the waist turning fast, both arm-blades held out level at full reach like a whirling top"
+  },
+  "splash": {
+   "expression": "a still, predatory poise, the engraved mask tilted at the viewer, the eye-points narrowed behind their slits",
+   "pose": "a dancer's twist toward the viewer on its single wheel, its arm-blades split, one curving up over its head, the other swept low toward the viewer, the narrow waist turned on its pivot"
+  }
+ },
+ {
+  "name": "Hollow man-at-arms",
+  "rank": "normal",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "sword"
+  ],
+  "poses": {
+   "idle": "feet apart in armoured sabatons, the sword held upright before it in its right gauntlet, the left gauntlet at its side, the half-raised visor turned right",
+   "hurt": "rocked back on its left foot, the surcoat torn, a pauldron knocked loose and hanging, the sword swung wide, the helm jolted aside",
+   "cry": "feet planted apart, the sword raised upright at head height, the left gauntlet thrown out, the empty helm tilted back, silent and menacing",
+   "kneel": "down on its right knee, the left foot planted, the sword planted point-down beside it, the empty helm bowed but turned right",
+   "windup": "feet apart, the left foot forward, the sword raised upright beside its right shoulder in both gauntlets, the helm level, steady",
+   "attack": "a measured step to the right, the sword cut down and forward in both gauntlets at full reach, the surcoat swinging",
+   "corpse": "collapsed dead in a narrow heap of empty plate, the helm rolled off beside it, the sword lying across the pile, the neck gap dark and blank",
+   "castWindup": "feet apart, the sword held point-forward in close at its right hip, the left gauntlet guiding the flat, the helm low, the body still",
+   "cast": "a long lunge to the right, the front knee bent, the sword thrust point-first at full reach, the left gauntlet thrown back"
+  }
+ },
+ {
+  "name": "The Undefeated",
+  "rank": "boss",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "bastard sword"
+  ],
+  "poses": {
+   "idle": "feet together in a champion's stance, the bastard sword planted point-down before it, both gauntlets stacked on the brass pommel, the plumed helm high",
+   "hurt": "rocked back on its left foot, the surcoat's tassels torn, a brass medal knocked off, the bastard sword swung wide, the plumes flattened",
+   "cry": "feet planted apart, the bastard sword raised upright at head height in its right gauntlet, the left gauntlet beckoning, the plumed helm tilted back",
+   "kneel": "down on one knee, the other foot planted, leaning on the bastard sword planted point-down beside it, the plumed helm bowed but turned right",
+   "windup": "feet apart in a fencer's stance, the bastard sword drawn in across its chest, its blade upright beside its left shoulder, the helm level",
+   "attack": "a lunging fencer's step to the right, the bastard sword cut in a fast rising arc at full reach, the surcoat flaring",
+   "corpse": "collapsed dead in a narrow heap of gilded plate, the jousting helm rolled off, the bastard sword fallen across it, the neck gap dark and blank",
+   "castWindup": "feet apart, side-on, the bastard sword raised in a guard beside its helm, point toward the right, the left gauntlet lifted in salute",
+   "cast": "a gliding step to the right, the bastard sword whirled in a fast figure-eight at full reach, the left gauntlet on its hip, the plumes swaying"
+  },
+  "splash": {
+   "expression": "a cold, haughty stillness, the frog-mouthed helm's narrow sight turned down at the viewer",
+   "pose": "a champion's salute toward the viewer, the bastard sword raised upright before the helm in its right gauntlet, the left gauntlet on its hip, the crimson surcoat swirling"
+  }
+ },
+ {
+  "name": "Long-barrel turret",
+  "rank": "normal",
+  "archetype": "Sniper",
+  "held": [],
+  "poses": {
+   "idle": "standing on its three long jointed legs, the long brass barrel tilted straight up, the eyepiece turning right, the crank on its side still",
+   "hurt": "rocked back on its jointed legs, one leg buckling, the brass drum dented, gears jolting loose, the long barrel swung wildly aside",
+   "cry": "planted wide on its three legs, the long barrel racked back straight up with a clank, the crank spinning, the eyepiece fixed right",
+   "kneel": "sagged down on two bent legs, the third splayed, the long barrel drooping at an angle, the eyepiece still turned right",
+   "windup": "planted on its three legs, the long barrel tilting down on its mount from straight up, the crank turning, the eyepiece focusing right",
+   "attack": "braced wide on its three legs, the long brass barrel levelled straight out to the right, the drum jolted back by the kick, the eyepiece aligned",
+   "corpse": "collapsed dead on its folded legs in a narrow heap, the long barrel fallen across it, the eyepiece cracked, dark and blank",
+   "castWindup": "crouched low on its three folded legs, the long barrel tilted up at a steep angle toward the right, the crank wound tight",
+   "cast": "braced low on its three legs, the long barrel tipped up steeply toward the right, jolted back by the kick of a high lobbed shot, the crank spinning"
+  }
+ },
+ {
+  "name": "The Long Gun Engine",
+  "rank": "boss",
+  "archetype": "Sniper",
+  "held": [],
+  "poses": {
+   "idle": "standing on its six jointed legs, the long iron barrel swung straight up on its brass ring, the eye stalk turning, the boiler slung low between its legs",
+   "hurt": "rocked back on its six legs, two legs buckling, the boiler dented, the long iron barrel jolted crooked on its ring, the eye stalk recoiling",
+   "cry": "reared up on its four hind legs, the front pair raised, the long iron barrel straight up, the three eyes on their stalk fixed right",
+   "kneel": "sagged down on its folded legs, the boiler on the ground, the long iron barrel drooping on its ring, the three eyes still turned right",
+   "windup": "planted on its six legs, the long iron barrel lowering from straight up on its brass ring, the three eyes aligning under it",
+   "attack": "braced wide on its six legs, the long iron barrel levelled to the right over its back at full reach, the whole body jolted back by the kick",
+   "corpse": "collapsed dead on its folded legs in a heap, the long iron barrel fallen across its back, the eye stalk limp, the three eyes dark and blank",
+   "castWindup": "planted on its six legs, the front legs braced, the long iron barrel swung down on its ring, its muzzle low, the eyes sighting down",
+   "cast": "the six legs braced, the body tilted forward, the long iron barrel aimed steeply down to the right at full reach, the body jolted by the kick"
+  },
+  "splash": {
+   "expression": "a slow, sweeping stare of its three telescopic eyes, all aimed at the viewer",
+   "pose": "rearing on its four hind legs with the front pair raised, the long iron barrel swung round on its ring and aimed down at the viewer along the panel's diagonal"
+  }
+ },
+ {
+  "name": "Rivet-spitter",
+  "rank": "normal",
+  "archetype": "Shooter",
+  "held": [],
+  "poses": {
+   "idle": "standing on its two short bent legs, the rivet tube forearm raised at chest height, the hopper on its back, the oversized head tilted in a spiteful glare",
+   "hurt": "knocked back on its bent legs, the oversized head spun crooked, rivets spilling from the hopper, the tube forearm flung up",
+   "cry": "stamping its short bent legs, the rivet tube forearm shaken at head height, the hopper rattling, the visor slats twitching",
+   "kneel": "plopped down on its short bent legs, the rivet tube forearm propped on the ground, the hopper tilted, the visor still glaring right",
+   "windup": "on its short bent legs, the left hand cranking the spring in its chest, the rivet tube forearm drawn in close, the visor twitching right",
+   "attack": "planted on its short bent legs, the rivet tube forearm thrust out to the right at full reach, the body jolting with each rivet, the hopper shaking",
+   "corpse": "toppled dead in a small heap on its side, the short bent legs curled, the rivet tube limp, spilled rivets round it, the eye-points dark and blank",
+   "castWindup": "squatting low on its short bent legs, the hopper on its back tipped forward beside its head, the rivet tube forearm raised beside it",
+   "cast": "hopping to the right on its short bent legs, the rivet tube forearm swept from side to side at full reach, the hopper emptying, the head ducked"
+  }
+ },
+ {
+  "name": "The Hail Engine",
+  "rank": "boss",
+  "archetype": "Shooter",
+  "held": [],
+  "poses": {
+   "idle": "planted on its four squat legs, both arms of rotating barrels lowered at its sides, the belts slack from the hopper, the row of eye-ports staring right",
+   "hurt": "rocked back on its squat legs, a feed belt torn loose, the flywheel stuttering in its chest, the barrel arms jolted wide",
+   "cry": "planted wide on its four squat legs, both barrel arms raised at head height, the barrels spinning, the flywheel whirring, the eye-ports fixed right",
+   "kneel": "sagged down on its folded front legs, both barrel arms propped on the ground, the belts slack, the eye-ports still turned right",
+   "windup": "planted wide on its four squat legs, both barrel arms swung forward to chest height, the barrels spinning up, the flywheel turning fast",
+   "attack": "braced wide on its four squat legs, both barrel arms levelled at full reach toward the right, the barrels spinning, the body shaking with the volley",
+   "corpse": "collapsed dead on its folded legs in a heavy heap, the barrel arms limp, the belts spilled, the flywheel stopped, the eye-ports dark and blank",
+   "castWindup": "planted on its four squat legs, the left barrel arm raised to head height, the right drawn in, the flywheel winding, the eye-ports fixed right",
+   "cast": "a slow turn to the right on its four squat legs, both barrel arms swept across from high to low at full reach, the barrels spinning"
+  },
+  "splash": {
+   "expression": "a cold, whirring stare across its row of five eye-ports, aimed at the viewer",
+   "pose": "crouched low on its four squat legs, the body tipped forward, both arms of rotating barrels thrust out at the viewer, the feed belts swinging, the great hopper on its back"
+  }
+ },
+ {
+  "name": "Gear-flinger",
+  "rank": "normal",
+  "archetype": "Thrower",
+  "held": [
+   "cog"
+  ],
+  "poses": {
+   "idle": "standing on long jointed legs, a sharpened cog held in its right hand at chest height, the spindle stack of cogs at its hip, the head jerking toward the right",
+   "hurt": "jolted back on its jointed legs, a mismatched plate torn loose, the cog flung wide in its hand, the gears in its cage chest stuttering",
+   "cry": "feet apart, the cog raised in its right hand at head height and spun on a finger, the left arm jerking, the grille mouth open",
+   "kneel": "down on one jointed knee, the other foot planted, a cog held on its knee, the spindle at its hip, the head ticking toward the right",
+   "windup": "feet apart, the long right arm drawing a cog back across its cage chest to its left side, the left arm pointing right, the eye-lens fixed",
+   "attack": "a jerky step to the right, the long right arm flung out backhand at full reach, the hand just opened as the cog leaves it spinning flat",
+   "corpse": "collapsed dead in a narrow heap of mismatched plates, the long limbs folded, the spindle of cog-wheels spilled, the eye-lens dark and blank",
+   "castWindup": "feet apart, three cogs pulled from the spindle stack at its hip, fanned in its right hand at chest height, the head twitching",
+   "cast": "feet planted apart, the long right arm whipped round at full reach toward the right, cogs spinning off its fingers one after another, the left arm braced"
+  }
+ },
+ {
+  "name": "The Flywheel",
+  "rank": "boss",
+  "archetype": "Thrower",
+  "held": [
+   "flywheel"
+  ],
+  "poses": {
+   "idle": "planted on its two massive iron legs, the flywheel held upright at its right side like a shield, the rack of spares on its back, the eye-ports fixed right",
+   "hurt": "rocked back on its iron legs, a spare knocked off the rack, the flywheel in its hand swung wide, the chest wheel stuttering",
+   "cry": "planted wide, the flywheel raised upright in its great arm to head height and spun, the rack rattling on its back, the eye-ports fixed right",
+   "kneel": "down on one iron knee, the other foot planted, the flywheel propped upright on the ground beside it, the eye-ports still turned right",
+   "windup": "planted wide on its iron legs, the great arm drawing the flywheel across its chest to its left side, the body wound up, the rack on its back",
+   "attack": "a heavy stride to the right, the great arm swung through overarm at full reach, the flywheel flying free edge-on from its fingers, spinning",
+   "corpse": "collapsed dead in a heavy heap where it stood, the flywheel fallen against it, spares spilled from the rack, the eye-ports dark and blank",
+   "castWindup": "planted wide, the flywheel set upright on the ground before it, the great arm gripping its rim, ready to bowl it, the body leaned in",
+   "cast": "a lunging stride to the right, the great arm swung low, bowling the flywheel along the ground at full reach toward the enemy, its teeth biting"
+  },
+  "splash": {
+   "expression": "a heavy, merciless stare from both eye-ports down at the viewer",
+   "pose": "wound back in a mighty throw, the flywheel raised high in its great arm behind its head, about to hurl it at the viewer, the massive legs planted wide"
+  }
+ },
+ {
+  "name": "Chinese bomb-wright",
+  "rank": "normal",
+  "archetype": "Alchemist",
+  "held": [
+   "bomb"
+  ],
+  "poses": {
+   "idle": "feet apart in tall boots, the iron bomb held up in her right hand at chest height, the left hand on a harness pouch, a cold, calculating squint",
+   "hurt": "stumbling back on her left foot, the bomb hugged to her chest, the work coat's sleeve torn, the bun pins knocked loose, the teeth gritted",
+   "cry": "feet planted apart, the bomb held up at head height in her right hand, its timer turned right, the left hand on her hip, a cold sneer",
+   "kneel": "down on her right knee, the left foot planted, the bomb held on her thigh, the left hand winding its timer, the cold eyes on the right",
+   "windup": "feet apart, the left foot forward, the bomb drawn back beside her ear in her right hand, the thumb on its timer, the left arm pointing right",
+   "attack": "a smooth step to the right, the right arm swung out low and underhand at full reach, the hand just opened as the bomb rolls from it",
+   "corpse": "crumpled dead on her side in a narrow heap, the knees bent, the bomb rolled from her open glove, the goggles knocked crooked, the eyes blank",
+   "castWindup": "feet apart, a second bomb from a harness pouch in her left hand, both timers wound at chest height, the squint fixed right",
+   "cast": "feet braced apart, both arms flung forward to the right at full reach, the hands just opened as two bombs leave them, the coat swinging"
+  }
+ },
+ {
+  "name": "The Brewing Engine",
+  "rank": "boss",
+  "archetype": "Alchemist",
+  "held": [
+   "pot"
+  ],
+  "poses": {
+   "idle": "standing on its four jointed iron legs, a clay pot cradled in one ladle arm at its side, the other ladle resting on the rack, the portholes fixed right",
+   "hurt": "rocked back on its iron legs, the copper boiler dented, a pipe torn loose, the ladle arms flung wide, a pot rolling off the rack",
+   "cry": "planted wide on its four legs, both ladle arms raised at head height, a pot in each, the gauge needle spinning, the boiler rocking",
+   "kneel": "sagged down on its folded front legs, the boiler tilted, the ladle arms propped on the ground with a pot, the portholes still turned right",
+   "windup": "planted on its four legs, the right ladle arm drawn up beside the boiler with a pot in its bowl, the left ladle bracing",
+   "attack": "planted on its four legs, the right ladle arm whipped forward to the right at full reach like a catapult, the pot just leaving its bowl",
+   "corpse": "collapsed dead on its folded legs in a squat heap, the boiler split, the ladle arms limp, the pots spilled, the portholes dark and blank",
+   "castWindup": "planted on its four legs, both ladle arms dipping pots into a hatch on top of the boiler, the gauge needle shaking",
+   "cast": "braced on its four legs, both ladle arms swung up and over to the right at full reach, a pot leaving each bowl in a high lob"
+  },
+  "splash": {
+   "expression": "a hissing, steady glare of its two portholes on the viewer, the gauge needle quivering like a pupil",
+   "pose": "towering on its four jointed legs and leaning over the viewer, both ladle arms raised with a pot of acid in each, ready to tip them onto the viewer"
+  }
+ },
+ {
+  "name": "Tuning-fork automaton",
+  "rank": "normal",
+  "archetype": "Hexer",
+  "held": [
+   "tuning fork"
+  ],
+  "poses": {
+   "idle": "standing on its long jointed legs, feet together, the tuning fork held upright before it in both hands, its tines at head height, the head unmoving",
+   "hurt": "jolted back on its long legs, the tuning fork tilted wide in its hands, the brass rods of its body bent, the oval head knocked askew",
+   "cry": "feet planted apart, the tuning fork struck on the ground and held upright before it, both hands on the stem, the head tilted, unmoving",
+   "kneel": "down on one jointed knee, the other foot planted, leaning on the tuning fork planted upright beside it, the oval head still turned right",
+   "windup": "feet apart, the tuning fork drawn across its body in both hands, the tines beside its left shoulder, the oval head level",
+   "attack": "a long step to the right, the tuning fork swung down in both hands at full reach, its tines striking the enemy like a hammer",
+   "corpse": "collapsed dead in a narrow heap of brass rods, the long legs folded, the tuning fork fallen across it, the eye-slits dark and blank",
+   "castWindup": "feet together, the tuning fork held upright before it, the right hand striking a tine with its knuckle, the oval head bowed toward it",
+   "cast": "feet planted apart, the tuning fork thrust forward at full reach toward the right in both hands, its tines aimed at the enemy, the head tilted"
+  }
+ },
+ {
+  "name": "The Lodestone Lord",
+  "rank": "boss",
+  "archetype": "Hexer",
+  "held": [],
+  "poses": {
+   "idle": "planted on its iron legs, the arms hung with dragged swords and shields held at its sides, the lodestone chest turned right, the slit staring",
+   "hurt": "rocked back on its iron legs, swords torn loose from its arms and clattering down, the lodestone chest jolted, the head knocked aside",
+   "cry": "planted wide, both arms spread at chest height with the stuck swords bristling, the lodestone chest thrust out, the filings on its brow standing up",
+   "kneel": "sagged down on one iron knee, an arm braced on the ground with its stuck shields, the lodestone chest slumped, the slit still on the right",
+   "windup": "planted wide on its iron legs, the right arm drawn up beside its head, the swords stuck flat along it, the body turned left",
+   "attack": "a heavy step to the right, the right arm swung down at full reach, its stuck swords and shields raking the enemy like a bristling club",
+   "corpse": "collapsed dead in a heap of iron plates and chains where it stood, the dragged swords spilled round it, the lodestone chest cracked, the slit dark and blank",
+   "castWindup": "planted wide on its iron legs, both arms held down at its sides, the lodestone chest thrust forward toward the right, the slit narrowed",
+   "cast": "planted wide on its iron legs, both arms flung out to the right at full reach with the iron palms open, the lodestone chest turned on the enemy"
+  },
+  "splash": {
+   "expression": "a slow, crushing stare at the viewer from its single slit, the iron filings bristling like a crest",
+   "pose": "looming forward with both arms spread wide, their stuck swords and shields bristling, the great horseshoe lodestone of its chest thrust toward the viewer to drag at their weapons"
+  }
+ },
+ {
+  "name": "Flamer automaton",
+  "rank": "normal",
+  "archetype": "Area Damage Wizard",
+  "held": [],
+  "poses": {
+   "idle": "standing on its short thick legs, the nozzle arm held up at chest height, the copper tank on its back, the gauge needle twitching, a spiteful glare",
+   "hurt": "knocked back on its short legs, the kettle body dented, the tank sloshing, the nozzle arm flung up, the visor knocked crooked",
+   "cry": "stamping its short thick legs, the nozzle arm raised at head height and shaken, the gauge needle spinning, the domed head tipped back",
+   "kneel": "sat down hard on its short legs, the nozzle arm drooping on the ground, the tank tilted, the visor slits still glaring right",
+   "windup": "planted on its short legs, the nozzle arm drawn in across its round body, the left hand cranking a valve on the tank, the gauge needle rising",
+   "attack": "waddling to the right on its short legs, the nozzle arm swung down at full reach to bonk the enemy, the tank bouncing on its back",
+   "corpse": "slumped dead on its side in a small heap, the short legs stiff, the copper tank split, the nozzle arm limp, the visor dark and blank",
+   "castWindup": "planted wide on its short legs, the nozzle arm raised and aimed right, the body hunched behind it, the gauge needle in the red",
+   "cast": "braced on its short thick legs, the nozzle arm thrust straight out to the right at full reach, the body rocked back, the tank shaking on its back"
+  }
+ },
+ {
+  "name": "The Kiln Titan",
+  "rank": "boss",
+  "archetype": "Area Damage Wizard",
+  "held": [],
+  "poses": {
+   "idle": "planted on its brick pillar legs, the iron chest door standing half open, the long arms hanging with their vents, the chimney head turned right",
+   "hurt": "rocked back on its brick legs, bricks cracked and falling from its chest, the iron door slammed shut, the chimney head jolted aside",
+   "cry": "planted wide, both brick arms raised at head height, the iron chest door flung wide open, the grille mouth gaping, the vents along its arms open",
+   "kneel": "sagged down on one brick knee, the other leg braced, an arm propped on the ground, the iron chest door hanging ajar, the eye-holes still turned right",
+   "windup": "planted on its brick legs, the right arm drawn up beside its chimney head, the fist of firebrick clenched, the chest door half shut",
+   "attack": "a heavy stride to the right, the right brick fist hammered down at full reach, its iron bands straining, the chest door swinging",
+   "corpse": "collapsed dead in a heap of cracked firebrick and iron bands where it stood, the chest door hanging open on a cold dark hollow, the eye-holes blank",
+   "castWindup": "planted wide on its brick legs, both hands gripping the iron chest door, hauling it open, the chimney head tipped back",
+   "cast": "braced on its brick legs, the body leaned back, the left hand holding the iron chest door wide open, the open kiln turned toward the right"
+  },
+  "splash": {
+   "expression": "a searing, molten glare from both eye-holes down at the viewer, the grille mouth gaping",
+   "pose": "standing tall and square, one brick hand hauling the iron door of its chest open on the white-hot interior, the other fist raised, the chimney head tilted down at the viewer"
+  }
+ },
+ {
+  "name": "Lens-eye walker",
+  "rank": "normal",
+  "archetype": "Single Target Wizard",
+  "held": [],
+  "poses": {
+   "idle": "standing tall on its three long jointed legs, the great lens on top tilted toward the right, the brass focusing rings turning, poised",
+   "hurt": "rocked back on its three legs, one leg folding, the great lens knocked askew in its ring, the brass body jolted",
+   "cry": "reared up on two of its long legs, the third raised at head height, the great lens tilted toward the right, the focusing rings spinning",
+   "kneel": "sagged down on its three folded legs, the small body near the ground, the great lens drooping but still turned right",
+   "windup": "planted on two long legs, the third front leg drawn up and folded beside its body, the great lens tilted toward the right",
+   "attack": "braced on two long legs, the third front leg stabbed straight out to the right at full reach like a spike, the great lens tilted to watch",
+   "corpse": "collapsed dead on its folded legs in a narrow heap, the great lens fallen and cracked across its rim, dark and blank",
+   "castWindup": "planted wide on its three long legs, the great lens tipped toward the right, the focusing rings turning tight, the body lowered and still",
+   "cast": "braced on its three long legs, the body leaned to the right, the great lens tilted forward at full reach toward the enemy, its rings locked"
+  }
+ },
+ {
+  "name": "The Sun-Mirror",
+  "rank": "boss",
+  "archetype": "Single Target Wizard",
+  "held": [],
+  "poses": {
+   "idle": "standing tall on bronze legs, feet together like a temple statue, the great mirror of its chest turned slightly right, the long arms at its sides",
+   "hurt": "rocked back on its bronze legs, the great mirror jolted crooked, a plate cracked, the long arms flung out, the small head turned aside",
+   "cry": "feet planted apart, the long arms raised at head height on either side of the great mirror, the small head lifted, the visor turned right",
+   "kneel": "down on one bronze knee, the other foot planted, the great mirror tilted down, one long arm braced on the ground, the visor still turned right",
+   "windup": "feet apart, the right arm drawn up across the great mirror to its left shoulder, the bronze hand flattened like a blade",
+   "attack": "a graceful step to the right, the right arm swept out in a long backhand at full reach, the bronze hand flattened like a blade",
+   "corpse": "collapsed dead in a tall narrow heap of bronze plates, the great mirror face-down, the small head rolled beside it, the visor dark and blank",
+   "castWindup": "feet planted apart, both long arms gripping the rim of the great mirror, tilting it toward the right, the small head bowed",
+   "cast": "feet planted, the body leaned to the right, the great mirror tilted fully toward the enemy at full reach, both arms holding its rim"
+  },
+  "splash": {
+   "expression": "a cold, aimed stillness, the smoked-glass visor turned down at the viewer",
+   "pose": "standing tall and still, the long arms raised to tilt the great mirror of its chest straight down at the viewer, the small statue head inclined above it"
+  }
+ },
+ {
+  "name": "Forge-blade armour",
+  "rank": "normal",
+  "archetype": "Frontline Mage",
+  "held": [
+   "sword"
+  ],
+  "poses": {
+   "idle": "feet apart in soot-black sabatons, the sword held upright before it in its right gauntlet, the blade dark with quench scale, the empty barbute turned right",
+   "hurt": "rocked back on its left foot, a blued plate knocked loose, the sword swung wide, the barbute jolted aside, the darkness inside it turned away",
+   "cry": "feet planted apart, the sword raised upright at head height in its right gauntlet, the left gauntlet clenched, the empty barbute tilted back, silent",
+   "kneel": "down on its right knee, the left foot planted, the sword planted point-down before it, both gauntlets on the hilt, the barbute still turned right",
+   "windup": "feet apart, the sword held upright beside its right shoulder in both gauntlets, the blued plates set, the barbute lowered",
+   "attack": "a hard step to the right, the sword brought straight down in both gauntlets in a heavy overhand cut at full reach, the plates rattling",
+   "corpse": "collapsed dead in a narrow heap of soot-black plate, the barbute rolled off, the sword lying across the pile, the neck gap dark and blank",
+   "castWindup": "feet planted wide, the sword lowered point-down beside its right foot, scraping the ground, the barbute lowered, the gauntlets tight on the hilt",
+   "cast": "a driving step to the right, the sword ripped up from the ground in a rising slash at full reach, the barbute following the blade"
+  }
+ },
+ {
+  "name": "The Red-Iron Knight",
+  "rank": "boss",
+  "archetype": "Frontline Mage",
+  "held": [
+   "cleaver-blade"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the cleaver-blade planted point-down before it, both gauntlets stacked on the copper-wound grip, the horned helm turned right",
+   "hurt": "rocked back on its heels, a bellows pauldron torn loose, the cleaver-blade swung wide in one gauntlet, the horned helm jolted aside",
+   "cry": "feet planted wide, the cleaver-blade raised upright at head height in both gauntlets, the horned helm thrown back, menacing and silent",
+   "kneel": "down on one knee, the other foot planted, leaning on the cleaver-blade planted upright beside it, the horned helm bowed but turned right",
+   "windup": "feet planted wide, the cleaver-blade drawn across its body in both gauntlets, its broad blade upright beside its left shoulder, the body coiled",
+   "attack": "a spinning stride to the right, the whole armour whirled round, the cleaver-blade carried through a full turn and swept out at full reach in both gauntlets",
+   "corpse": "collapsed dead in a heap of black iron and copper plate where it stood, the horned helm rolled off, the cleaver-blade fallen across it, the neck gap dark",
+   "castWindup": "feet planted wide, the cleaver-blade held upright before its chest in both gauntlets, its broad flat turned to the right, the body braced to shove",
+   "cast": "a driving step to the right, the cleaver-blade shoved forward flat at full reach in both gauntlets like a wall of iron, the T-slit behind it"
+  },
+  "splash": {
+   "expression": "a wrathful, burning stare through the narrow T-slit, fixed on the viewer",
+   "pose": "a heavy forward stride toward the viewer, the cleaver-blade dragged point-down at its side in both gauntlets, the bellows pauldrons hunched, the horned helm lowered at the viewer"
+  }
+ },
+ {
+  "name": "Orc key-winder",
+  "rank": "normal",
+  "archetype": "Support Mage",
+  "held": [
+   "winding key"
+  ],
+  "poses": {
+   "idle": "feet apart in iron-toed boots, the winding key held upright beside him in his right hand, its bow at head height, the left fist on his belly, a scornful glare",
+   "hurt": "rocked back on his heels, the apron straps torn, the spectacles knocked crooked, the winding key swung wide in his right hand, a snarl",
+   "cry": "feet planted wide, the winding key stamped upright beside him, the left fist shaken at head height, the tusks bared in an impatient roar",
+   "kneel": "down on his left knee, the right foot planted, leaning on the winding key planted upright beside him, the spectacles slipping, glaring right",
+   "windup": "feet planted wide, the winding key drawn across his body in both hands, its bow beside his left shoulder, the belly turned, teeth bared",
+   "attack": "a heavy step to the right, the winding key swung in a level arc at full reach in both hands, its bow leading like a club",
+   "corpse": "slumped dead on his side in a heavy heap, the winding key fallen across his legs, the spectacles cracked, the eyes blank",
+   "castWindup": "feet planted wide, the winding key held upright before him in both hands, turning it like a crank, the eyes narrowed behind the spectacles",
+   "cast": "feet planted wide, the winding key thrust out toward the right at full reach in both hands, its bow raised at the line, cranking it round"
+  }
+ },
+ {
+  "name": "The Clock Tower",
+  "rank": "boss",
+  "archetype": "Support Mage",
+  "held": [],
+  "poses": {
+   "idle": "standing on its four iron legs, the clock face's hands ticking, the bronze bell still in its open top, the lamps behind the numerals fixed right",
+   "hurt": "rocked back on its four legs, the clock face's glass cracked, the hands jolted, the bronze bell swinging and clanging, the pendulum knocked askew",
+   "cry": "planted wide on its four legs, the bronze bell in its top swinging hard, the clock hands spun to twelve, the lamps fixed right",
+   "kneel": "sagged down on its folded front legs, the narrow tower leaning, the clock face's hands slowed, the bell hanging still, the lamps turned right",
+   "windup": "planted on its four legs, the tower leaned back, the bell hammer drawn up in its open top, the clock hands turning",
+   "attack": "a heavy step to the right on its front legs, the whole narrow tower tipped forward at full reach, ramming the enemy with its clock face",
+   "corpse": "collapsed dead on its folded legs in a heap, the clock face cracked and stopped, the bell fallen silent, the lamps dark and blank",
+   "castWindup": "planted wide on its four legs, the clock hands swept to the hour, the bell hammer raised in its open top, the pendulum swinging",
+   "cast": "braced on its four legs, the tower leaned to the right, the bronze bell struck full by its hammer, the clock face turned toward the enemy"
+  },
+  "splash": {
+   "expression": "a cold, ticking stare from the two lamps behind its numerals, fixed on the viewer",
+   "pose": "stepping toward the viewer with one iron front leg lifted mid-stride, the clock face's hands swept to the hour, the bronze bell swinging in its open top"
+  }
+ },
+ {
+  "name": "Rust-bringer",
+  "rank": "normal",
+  "archetype": "Witch",
+  "held": [
+   "censer"
+  ],
+  "poses": {
+   "idle": "standing on its long thin legs, the censer hanging on its chain from its right hand, swaying, the ribcage gear turning, the long face-plate turned right",
+   "hurt": "jolted back on its thin legs, rust flaking from its joints, the censer swinging wild on its chain, the hinged jaw dropped open",
+   "cry": "feet planted apart, the censer swung round in a circle at head height on its chain, the hinged jaw gaping, the dim eyes fixed right",
+   "kneel": "down on one rusted knee, the other foot planted, the censer resting on the ground on its slack chain, the face-plate still turned right",
+   "windup": "feet apart, the censer's chain wound short round its right hand, the censer drawn in across its ribcage, the jaw creaking open",
+   "attack": "a long step to the right, the censer swung out on its chain at full reach, cracking into the enemy, the thin body leaning after it",
+   "corpse": "collapsed dead in a narrow heap of rusted iron, the censer lying on its spilled chain, the ribcage gear stopped, the eyes dark and blank",
+   "castWindup": "feet together, the censer swung slowly back and forth before its chest on its chain, the face-plate bowed over it",
+   "cast": "feet planted apart, the censer swung forward to the right at full reach on its chain, its lid rattling open toward the enemy, the jaw open"
+  }
+ },
+ {
+  "name": "The Iron Maiden",
+  "rank": "boss",
+  "archetype": "Witch",
+  "held": [],
+  "poses": {
+   "idle": "planted on its short iron legs, the spiked doors standing half open, the long arms hanging with hooked fingers curled, the cast-iron face serene and turned right",
+   "hurt": "rocked back on its short legs, the doors slammed shut by the blow, a hinge bent, the long arms flung wide, the cast face unmoved",
+   "cry": "planted wide on its short legs, both doors flung wide open on the spikes, the long arms raised at head height with hooked fingers spread, the face serene",
+   "kneel": "sagged down on its bent iron legs, the cabinet tilted, the doors hanging ajar, one hooked hand braced on the ground, the face still turned right",
+   "windup": "planted on its short legs, the long right arm drawn up beside its head, the hooked fingers spread, the doors half open, the face serene",
+   "attack": "a lurching step to the right, the long right arm swept down at full reach, the hooked iron fingers raking, the doors swinging",
+   "corpse": "collapsed dead in a narrow heap where it stood, the doors broken open, the long arms limp across them, the slit eyes dark and blank",
+   "castWindup": "planted wide on its short legs, both hooked hands gripping the edges of its doors, hauling them open, the cast face serene and cold",
+   "cast": "leaning to the right on its braced legs, both spiked doors flung open toward the enemy at full reach, the long arms spread back, the face serene"
+  },
+  "splash": {
+   "expression": "a serene, merciless cast-iron calm, the slit eyes looking down at the viewer",
+   "pose": "standing upright with both spiked doors swung wide open toward the viewer as if to take the viewer in, the long iron arms held out to either side, the hooked fingers beckoning"
+  }
+ },
+ {
+  "name": "Oath-bound armour",
+  "rank": "normal",
+  "archetype": "Paladin",
+  "held": [
+   "shield",
+   "mace"
+  ],
+  "poses": {
+   "idle": "feet apart in armoured sabatons, the shield up on its left arm before its chest, the mace held low in its right gauntlet, the pointed visor turned right",
+   "hurt": "rocked back on its left heel, the white surcoat torn, the shield jolted aside, the mace swung wide, the bascinet knocked crooked",
+   "cry": "feet planted apart, the shield braced before it, the mace raised upright at head height, the pointed visor lifted toward the right, silent",
+   "kneel": "down on its right knee, the left foot planted, the shield set upright on the ground before it, the mace across its thigh, the visor turned right",
+   "windup": "feet apart, the shield before it, the mace drawn up upright beside its right shoulder, the pointed visor steady on the right",
+   "attack": "a measured stride to the right, the shield held tight, the mace swung in a short flat blow round the shield's edge at full reach",
+   "corpse": "collapsed dead in a narrow heap of white plate, the bascinet rolled off, the shield fallen over the pile, the mace beside it, the neck gap dark and blank",
+   "castWindup": "feet planted, the mace and shield held crossed before its chest, the pointed visor bowed, as if taking a vow",
+   "cast": "a step to the right, the shield thrust forward at full reach, its cog-and-key device toward the enemy, the mace raised beside it"
+  }
+ },
+ {
+  "name": "The Steam Paladin",
+  "rank": "boss",
+  "archetype": "Paladin",
+  "held": [
+   "tower shield",
+   "warhammer"
+  ],
+  "poses": {
+   "idle": "planted on its piston legs, the tower shield on its left arm before it, the warhammer held low in its right hand, the boiler pipes rising, the slit turned right",
+   "hurt": "rocked back on its piston legs, a patch plate torn off, a shoulder pipe bent, the tower shield jolted aside, the warhammer swung wide",
+   "cry": "planted wide on its piston legs, the warhammer raised upright at head height, the tower shield braced, the boiler pipes rattling, the slit fixed right",
+   "kneel": "down on one piston knee, the other foot planted, the tower shield planted before it, the warhammer across its thigh, the slit still turned right",
+   "windup": "planted wide, the tower shield before it, the warhammer drawn up upright beside its right shoulder, the pistons in its arm compressed",
+   "attack": "a heavy stride to the right, the warhammer driven down over the tower shield's rim at full reach by its piston arm, the boiler shuddering",
+   "corpse": "collapsed dead in a heap of iron and brass where it stood, the tower shield fallen across it, the warhammer beside it, the boiler split, the slit dark",
+   "castWindup": "planted wide on its piston legs, the tower shield drawn in tight, the pressure gauges' needles climbing, the warhammer held low behind it",
+   "cast": "planted wide on its piston legs, the tower shield planted on the ground at arm's length to the right, the warhammer hammering its rim, the boiler shuddering"
+  },
+  "splash": {
+   "expression": "an implacable, burning stare through the narrow slit visor, fixed on the viewer",
+   "pose": "dropped to one piston knee behind the tower shield planted before it, the warhammer raised high above the great-helm on its piston arm, the boiler pipes rising at its shoulders, about to smite the viewer"
+  }
+ },
+ {
+  "name": "Catkin spider-keeper",
+  "rank": "normal",
+  "archetype": "Animal Master",
+  "held": [
+   "rod",
+   "spider"
+  ],
+  "poses": {
+   "idle": "feet apart in tall laced boots, the control rod held up in her right hand, the clockwork spider crouched at her feet on its brass chain, a sly, contemptuous glare",
+   "hurt": "stumbling back on her left foot, the shirt sleeves torn, the rod flung wide, the clockwork spider rearing up at her feet, the ears flattened",
+   "cry": "feet planted apart, the rod raised at head height, the clockwork spider reared up at her feet with its front legs spread, a contemptuous sneer",
+   "kneel": "down on one knee, the other foot planted, the rod on her thigh, the clockwork spider crouched before her on its chain, the ears back, glaring right",
+   "windup": "feet apart, the rod drawn across her chest, the left hand slipping the spider's chain, the clockwork spider crouched low at her feet, legs bunched",
+   "attack": "feet apart, the rod pointed right, the clockwork spider leaping to the right off the ground at full reach, its front legs spread, the chain taut",
+   "corpse": "crumpled dead on her side in a narrow heap, the rod fallen from her open hand, the clockwork spider still and folded beside her, the eyes blank",
+   "castWindup": "feet apart, the rod held up before her face, its tip turned with a click, the clockwork spider crouched at her feet, its legs twitching",
+   "cast": "feet braced apart, the rod thrust out at full reach toward the right, the clockwork spider beside her rearing up and lunging with its front legs"
+  }
+ },
+ {
+  "name": "The Master Artificer",
+  "rank": "boss",
+  "archetype": "Animal Master",
+  "held": [
+   "rod",
+   "bull"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the control rod upright in his right hand, the clockwork bull standing beside him on the left, its head lowered beside his, an imperious glare",
+   "hurt": "rocked back on his heels, the coat torn open, the rod flung wide, the clockwork bull beside him rearing and stamping, a snarl",
+   "cry": "feet planted wide, the rod raised at head height, the clockwork bull beside him pawing the ground, its steel-tipped horns lowered, an imperious roar",
+   "kneel": "down on his left knee, the right foot planted, leaning on the rod, the clockwork bull standing close beside him, its horns lowered toward the right",
+   "windup": "feet planted wide, the rod drawn across his chest, the clockwork bull beside him lowering its horns and pawing the ground",
+   "attack": "feet planted wide, the rod pointed right, the clockwork bull charging to the right past him at full reach, its steel-tipped horns lowered",
+   "corpse": "crumpled dead in a heap where he stood, the rod fallen from his hand, the clockwork bull standing still beside him, run down, the eyes blank",
+   "castWindup": "feet planted wide, the rod tapped against the clockwork bull's flank, the bull beside him reared back on its hind legs, front hooves raised",
+   "cast": "feet planted wide, the rod thrust toward the right, the clockwork bull stamping down hard with its front hooves before him, the ground struck"
+  },
+  "splash": {
+   "expression": "an imperious, cold glare down at the viewer, the pale grey eyes hard under the heavy brow",
+   "pose": "standing before the clockwork bull, one hand on its steel-tipped horn, the control rod pointed at the viewer, the long soot-black coat swept open"
+  }
+ }
+]
