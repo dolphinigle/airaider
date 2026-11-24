@@ -402,7 +402,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
   function ticks1s(t: number): void {
     for (const x of [...mercs, ...foes] as Unit[]) {
       if (x.out || !x.dots.length) continue;
-      let amt = 0, last: FightHit | null = null;
+      let amt = 0, last: FightHit | null = null, downBy: string | undefined; // D-1117: the merc whose DoT tick felled a foe (the run's tally)
       if (x.side === 'merc') {
         const pay = x.dots.reduce((a, d) => a + Math.min(d.left, d.per), 0);
         for (const d of x.dots) d.left -= Math.min(d.left, d.per);
@@ -412,10 +412,10 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
         d.left -= pay;
         if (x.out) continue;
         last = hurtFoe(d.by, x as FoeRt, pay, ['DoT'], d.type ?? 'Physical', 'tick'); amt += last.amount;
-        if (last.down) { downFoe(t, x as FoeRt); if (x.out) break; last = { ...last, down: false }; } // an Undying foe rises and ticks on
+        if (last.down) { downFoe(t, x as FoeRt); if (x.out) { downBy = d.by?.id; break; } last = { ...last, down: false }; } // an Undying foe rises and ticks on
       }
       x.dots = x.dots.filter(d => d.left > EPS);
-      quiet || events.push({ t: 'hurt', at: r1(t), unit: x.id, side: x.side, amount: r1(amt), hp: Math.round(x.hp), cause: 'DoT', text: `${ts(t)} ${x.name} −${num(amt)} (DoT) (${hpText(x.hp, x.maxHp)}).` });
+      quiet || events.push({ t: 'hurt', at: r1(t), unit: x.id, side: x.side, amount: r1(amt), hp: Math.round(x.hp), cause: 'DoT', ...(downBy ? { downBy } : {}), text: `${ts(t)} ${x.name} −${num(amt)} (DoT) (${hpText(x.hp, x.maxHp)}).` });
       if (x.side === 'merc' && last) after(t, x, last);
       flush();
     }

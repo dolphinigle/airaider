@@ -414,6 +414,8 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 
 305. **One take each; only the sound effects need a page.** Then, verbatim: "pick one each then done." and "no need final listen page. the only ones i need are the sound effect. for ambience i trust u". So every sound event keeps one take (the cries too) and every LOCATION one steady bed (weather one take a kind, point 301); the sound board is rebuilt for the final sound effects, and no ambience page follows.
 
+306. **Foes are already in the room.** On the quest player, the designer, verbatim: "(impl feedbacks: enemies should not walk into the scene, enemies should appear at room and mercs just walk to them)". So a fight's foes (and the boss's hoard, and a check's curio) are placed standing in the next room at the walk's cut, and only the squad walks in (the stage's `walk` beat takes the room's `setup`; `quest/beats.ts`); in the first room they stand there before the squad walks in.
+
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
 Problem now: a foe is a name on its family's one sprite, every foe in a fight alike, the battle mods quest-wide and invisible; an attack has up to 5 mods, most +10% and unfelt, emoji icons; a normal fight about 14 s of fight time, about 21 s watched at 1x (a held beat on every hit).

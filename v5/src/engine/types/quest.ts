@@ -183,7 +183,11 @@ export interface Run {
   soft?: boolean;          // D-0990: the squad packed the elite mod's softener: it is softened for the whole squad all quest
   right?: number;          // how many packed items answer a trait of the card at departure (the bench's with/without right items)
   buff?: number;           // D-1114: the squad's damage factor for the next fight (a Strengthen passed × (1 + h), a Weaken failed ÷ (1 + h)); cleared by that fight
+  tally?: Record<string, MercTally>; // D-1117: each merc's fights summed over the quest (the homecoming's part and the reward screen's recap; display only)
 }
+
+/** D-1117 (D-1103 points 182, 186): one merc's quest in numbers, summed over its fights (FightStat) with the foes it struck down. Display only. */
+export interface MercTally { dealt: number; taken: number; healed: number; kills: number }
 
 /** D-0599: a merc's Reward-screen comment (flavor only, D-0467): `end` for the ending foreseen. */
 export interface RewardComment { end?: string }
@@ -230,6 +234,8 @@ export type QuestEvent =
   | { t: 'speech'; unit: string; line: string; index: number; moment: 'intro' | 'before' | 'after'; text: string } // intro: D-1075, as the squad sets out
   | { t: 'board'; text: string }
   | { t: 'depart'; quest: string; text: string }
+  | { t: 'sendOff'; quest: string; unit: string; line: string; text: string } // D-1117 (point 182): the squad is sent from the board: the front merc's shout, SENT
+
   | { t: 'node'; index: number; kind: 'fight' | 'check' | 'treasure'; text: string }
   | { t: 'check'; skill: string; unit: string; chance: number; passed: boolean; text: string }
   | { t: 'drop'; drop: Drop; text: string }

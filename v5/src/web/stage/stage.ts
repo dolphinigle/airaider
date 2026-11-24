@@ -23,7 +23,8 @@ export interface ActorSpec { id: string; side: 'squad' | 'foe'; sheet: SheetRef;
 /** A timeline beat. The quest player builds a list of these from the sim's events and hands it to `play`. */
 export type StageBeat =
   | { t: 'room'; room: string }                                         // cut to a room (the first one)
-  | { t: 'walk'; room: string }                                         // the squad walks off the right, the next room, in from the left (point 201)
+  | { t: 'walk'; room: string; setup?: StageBeat[] }                    // the squad walks off the right, the next room, in from the left (point 201);
+  // setup: the room's contents (its foes standing, its curio) placed at the cut, so the squad walks in to them (D-1103 point 306)
   | { t: 'spawn'; actors: ActorSpec[]; enter?: 'stand' | 'walk' }       // units appear (foes walk in from the right with enter 'walk')
   | { t: 'remove'; ids?: string[]; fade?: number }                     // units leave (default: every foe); fade: over that many ms (D-1116)
   // the room's curio (slug of the LOCATION's curio), or none; naming the curio already on stage moves it to x / scale over `move` ms and
@@ -139,7 +140,7 @@ export class Stage implements BeatHost {
     switch (b.t) {
       case 'room': { const p = this.loadRoom(b.room); let art: RoomArt | null = null; p.then((a) => { art = a; }, () => {});
         return done(() => { if (art) this.setRoom(art, false); else void p.then((a) => this.setRoom(a, false)); }, p); }
-      case 'walk': return this.walkRunner(b.room);
+      case 'walk': return this.walkRunner(b.room, b.setup ?? []);
       case 'spawn': return this.spawnRunner(b.actors, b.enter ?? 'stand');
       case 'remove': return this.removeRunner(b.ids, b.fade ?? 0);
       case 'curio': { if (!b.curio) return done(() => { this.curio = null; });
@@ -194,20 +195,22 @@ export class Stage implements BeatHost {
     const g = u.P(u.fr().points.ground), loc = this.loc; this.fx.puff(g[0], g[1], u.f);
     if (loc) this.sound(stepSound(loc.type, this.cover, this.weather), 0.5);
   };
-  private walkRunner(slug: string): Runner {
+  private walkRunner(slug: string, setup: StageBeat[]): Runner {
     const p = this.loadRoom(slug); let art: RoomArt | null = null; p.then((a) => { art = a; }, () => {});
+    const subs = setup.map((b) => this.runner(b)); let placed = false; // point 306: foes are already in the room, never walk in
+    const place = (): void => { if (placed) return; placed = true; for (const s of subs) s.finish(); };
     const sq = this.squad(); let phase = 0, steppers: ((dt: number) => boolean)[] = [], t = 0;
     const startOut = (): void => { steppers = sq.map((a, i) => this.walkTo(a, WW + 90 + (sq.length - 1 - i) * 70, 1100)); };
-    const swap = (): void => { if (art) this.setRoom(art, true); sq.forEach((a, i) => { a.x = -90 - i * 70; }); this.sound('rustle', 0.4); };
+    const swap = (): void => { if (art) this.setRoom(art, true); place(); sq.forEach((a, i) => { a.x = -90 - i * 70; }); this.sound('rustle', 0.4); };
     const startIn = (): void => { steppers = sq.map((a) => this.walkTo(a, this.slotX(a), 1300)); };
-    const r: Runner = { done: false, ready: p,
+    const r: Runner = { done: false, ready: Promise.all([p, ...subs.map((s) => s.ready)]),
       step: (dt) => {
         if (phase === 0) { startOut(); phase = 1; }
         if (phase === 1) { if (steppers.map((s) => s(dt)).every(Boolean) || !sq.length) { swap(); phase = 2; t = 0; } return; }
         if (phase === 2) { t += dt; if (t > 0.25) { startIn(); phase = 3; } return; }
         if (phase === 3 && steppers.map((s) => s(dt)).every(Boolean)) r.done = true;
       },
-      finish: () => { if (phase < 2) { if (art) this.setRoom(art, false); else void p.then((a) => this.setRoom(a, false)); } this.roomOld = null; for (const a of sq) { a.x = this.slotX(a); a.loop = { roles: ['idle', 'idle-b'], ms: 520 }; a.f = 1; } r.done = true; } };
+      finish: () => { if (phase < 2) { if (art) { this.setRoom(art, false); place(); } else void p.then((a) => { this.setRoom(a, false); place(); }); } this.roomOld = null; for (const a of sq) { a.x = this.slotX(a); a.loop = { roles: ['idle', 'idle-b'], ms: 520 }; a.f = 1; } r.done = true; } };
     return r;
   }
   private spawnRunner(specs: ActorSpec[], enter: 'stand' | 'walk'): Runner {

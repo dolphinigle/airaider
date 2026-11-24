@@ -205,28 +205,33 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
   const room = nodeRoom(q, idx);
   for (const id of memo.down) S({ t: 'status', actor: id, set: {}, hp: round(run.hp[id] ?? 1), dead: false }); // the downed stand again at 1 HP (D-0305)
   memo.down.clear();
+  // D-1103 point 306: the room's foes and curio are there first, standing; the squad walks in to them (never the foes walking in).
+  const setup: StageBeat[] = [];
+  const lineFoes = foes ?? [];
+  const boss = node.kind === 'fight' && node.boss ? lineFoes.find(f => f.boss) : undefined;
+  if (node.kind === 'fight') {
+    if (node.boss) { memo.hoard = hoardOf(q); setup.push({ t: 'curio', curio: memo.hoard, x: 0.9, scale: 0.7 }); } // the hoard behind the boss (point 178)
+    if (lineFoes.length) setup.push({ t: 'spawn', enter: 'stand', actors: lineFoes.map((f, j): ActorSpec => ({
+      id: f.id, side: 'foe', sheet: foeSheet(q.foeType), slot: foeSlot(j, lineFoes.length), hp: round(f.hp), max: round(f.maxHp), boss: f.boss,
+      ...(f.ver === 'elite' ? { status: { aura: 'elite' as const } } : {}),
+    })) });
+  } else if (node.kind === 'check') setup.push({ t: 'curio', curio: nodeCurio(q, idx) });
   if (memo.room == null) {
     S({ t: 'room', room });
+    for (const b of setup) S(b);
     S({ t: 'spawn', actors: squadSpecs(before, run.squad), enter: 'walk' });
   } else if (memo.room !== room) {
-    S({ t: 'walk', room });
+    S({ t: 'walk', room, setup });
     memo.foes = [];
-  }
+  } else for (const b of setup) S(b);
   if (idx > 0) S({ t: 'hour', hour: nodeHour(q, idx), ms: 2500 });
   memo.room = room;
   const speeches = events.filter((e): e is Extract<GameEvent, { t: 'speech' }> => e.t === 'speech');
   const say = (e: Extract<GameEvent, { t: 'speech' }>): void => { if (isMerc(e.unit)) S({ t: 'say', actor: e.unit, text: e.line, ms: 2400, wait: true }); log(e.text, 'ai'); };
   for (const e of speeches) if (e.moment === 'intro') say(e); // D-1075: as the squad sets out
 
-  const lineFoes = foes ?? [];
-  const boss = node.kind === 'fight' && node.boss ? lineFoes.find(f => f.boss) : undefined;
   if (node.kind === 'fight') {
-    if (node.boss) { memo.hoard = hoardOf(q); S({ t: 'curio', curio: memo.hoard, x: 0.9, scale: 0.7 }); } // the hoard behind the boss (point 178)
     if (lineFoes.length) {
-      S({ t: 'spawn', enter: 'walk', actors: lineFoes.map((f, j): ActorSpec => ({
-        id: f.id, side: 'foe', sheet: foeSheet(q.foeType), slot: foeSlot(j, lineFoes.length), hp: round(f.hp), max: round(f.maxHp), boss: f.boss,
-        ...(f.ver === 'elite' ? { status: { aura: 'elite' as const } } : {}),
-      })) });
       memo.foes = lineFoes.map(f => f.id);
       const people = ENEMY_TYPES.find(t => t.name === q.foeType)?.people;
       U({ t: 'sound', name: people ? 'cry-man' : 'cry-monster' }); // the foes' battle cry as the fight opens (point 187)
@@ -234,8 +239,6 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
     if (boss) U({ t: 'boss', view: bossView(q, boss) });
     const buff = run.buff ?? 1; // D-1114: a Strengthen passed or a Weaken failed rides on this fight
     if (buff !== 1) { for (const id of run.squad) S({ t: 'status', actor: id, set: buff > 1 ? { aura: 'str' } : { weak: true } }); memo.buff = true; }
-  } else if (node.kind === 'check') {
-    S({ t: 'curio', curio: nodeCurio(q, idx) });
   } else if (node.kind === 'treasure') {
     // the fallen fade, the hoard comes forward and opens (point 178)
     if (memo.foes.length) S({ t: 'remove', ids: memo.foes, fade: 700 });

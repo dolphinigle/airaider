@@ -1413,5 +1413,15 @@
   "why": "hands: a helm carried under the arm while the poses use both hands on the sword; the plume stays, pinned at the shoulder",
   "before": "a gold sun pommel, a crimson plume on the helm under his arm",
   "after": "a gold sun pommel, a crimson plume pinned at his shoulder"
+ },
+ {
+  "slug": "demons",
+  "index": 2,
+  "name": "Brute hammerer",
+  "file": "poses",
+  "field": "poses.corpse",
+  "why": "a corpse flat on its back is wider than the figure standing (narrow box); Claude, picking the samples",
+  "before": "sprawled dead on his back, the arms flung wide, the eyes blank and the jaw slack, the tail limp, the hammer fallen from his open hand",
+  "after": "slumped dead on his knees in a narrow heap where he stood, the horned head hung forward, the eyes blank, the tail limp, the hammer fallen beside him"
  }
 ]

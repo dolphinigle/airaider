@@ -1,30 +1,28 @@
 // Reward (D-0320, D-0304; ui-ai.md "The weekly path"; ui-language.md): the result banner, then the loot strip (gold paid counting
 // up, goods, this quest's Unknowns as face-down cards with Open), the checks row (Run.checks: each check's skill, ✓ or ✗ and who
-// tried it), then the squad as splash cards with corner badges (injuries, died, can level), each living merc's short comment in a bubble
-// (rewardComment: the run call's line, else a stock line) and the skills each used with a mini XP
-// gauge (skillBar). The run log stays one collapsed 📜 line. The player may meet a Stranger now (the engine lists reveal / hire /
+// tried it). D-1117: the homecoming first (the squad walks into the yard, one card a merc: part, badges, XP, level-up, line) and the
+// quest's full stats once (Recap) after the checks; the skill XP block (D-1020) stays. The run log stays one collapsed 📜 line. The player may meet a Stranger now (the engine lists reveal / hire /
 // keep / pass here). Every number is the run's or an engine read's; every button sends a listed choice.
 
 import { useEffect, useState } from 'react';
-import { faceKey, useSpeakOnShow } from '../voice';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
-import type { SkillName } from '../../engine/data';
-import { levelNote, freePens, joinBlock, manpowerWarn, penCap, pensFull, rareDrops, rewardComment, skillBar, wage, unitStar, abilityText, attrsText, starColor, QUEST_XP_RULE, itemLabel, itemName, itemText, rarityColor, rarityWord, dropLabel, type Lootbox } from '../../engine/index';
+import { levelNote, freePens, joinBlock, manpowerWarn, penCap, pensFull, rareDrops, wage, unitStar, abilityText, attrsText, starColor, QUEST_XP_RULE, itemLabel, itemName, itemText, rarityColor, rarityWord, dropLabel, type Lootbox } from '../../engine/index';
 import { starNum } from '../icons';
 
 /** A box's contents in words, one line each (its tip; the reveal popup shows them big). */
 const boxLines = (b: Lootbox): string[] => [...b.contents.map(dropLabel), ...(b.gold ? [`${b.gold} gold`] : [])];
 import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon, pct, unitById } from '../look';
 import { GoodIcon } from '../GoodIcon';
-import { ChoiceBtn, Face, Profile, Poses, Splash, Stars } from '../ui';
+import { ChoiceBtn, Profile, Poses, Splash, Stars } from '../ui';
 import { HireBtn, Rest } from './parts';
 import { LeanChips, TicketStar, BaseStar, UnitIcons } from '../icons';
 import { NamedTraits } from './common';
 import type { ScreenProps } from './props';
-import { Badge, Chip, CountUp, Gauge, MoraleArrow, NodeChip, Panel, PortraitCard, num, tip, useUnitCard, type BadgeSpec } from '../kit';
+import { Badge, Chip, CountUp, NodeChip, Panel, PortraitCard, tip } from '../kit';
 import './results.css';
 import { SkillIcon } from '../SkillIcon';
 import { SkillXpBlock } from './SkillXpBlock';
+import { Homecoming, Recap } from '../present/Homecoming';
 
 const TITLE: Record<string, string> = { win: 'Quest complete', retreat: 'The squad retreats', wipe: 'Wiped out', failed: 'Quest failed' };
 const nameOf = (s: GameState, id: string): string => unitById(s, id)?.name ?? s.roster.fallen.find(f => f.id === id)?.name ?? id;
@@ -95,60 +93,6 @@ function Checks({ s }: { s: GameState }) {
   );
 }
 
-/** A skill the merc used on the run: its icon and a mini XP gauge (skillBar: level, the XP held, the next level's). */
-function SkillXp({ m, k }: { m: Merc; k: string }) {
-  const b = skillBar(m, k as SkillName), held = !!m.skills[k as SkillName]; // a check tried in a skill the merc lacks earns no XP
-  const lines = held
-    ? [`${k} ${b.level}`, b.need != null ? `XP ${num(b.xp)} of ${num(b.need)}` : 'top level', b.frozen ? 'XP stops: above what Morale supports' : b.full ? 'bar full: held for the next level' : null]
-    : [k, 'not learned: no XP'];
-  return (
-    <span className={`rw-skill${held ? '' : ' unheld'}`} {...tip(lines)}>
-      <span className="rw-sic" aria-hidden="true"><SkillIcon skill={k} /></span>
-      <Gauge size="sm" tone="xp" value={!held ? 0 : b.need == null ? 1 : b.xp} max={b.need ?? 1} />
-    </span>
-  );
-}
-
-/** Ready to level up (glowing), or held by Morale (the numbers and next week's projection); nothing while the XP bar is still filling. */
-function LevelLine({ s, m }: { s: GameState; m: Merc }) {
-  const n = levelNote(s, m);
-  if (!n.state) return null;
-  const ready = n.state === 'ready';
-  return (
-    <span className={`rw-lvl ${ready ? 'ready' : 'held'}`} data-testid={ready ? 'lvl-ready' : 'lvl-held'}
-      {...tip(ready ? [n.line, 'press Level up on the Merc card'] : [n.line, `${n.stat} comes from the goods the base serves`])}>
-      <span aria-hidden="true">{ready ? '⤒' : '🔒'}</span>
-      {ready ? 'Ready to level up' : <>Needs {n.stat} {num(n.need ?? 0)}<span className="rw-lvl-next"> · has <MoraleArrow now={n.morale} after={n.projected} /></span></>}
-    </span>
-  );
-}
-
-/** A squad member's splash card: corner badges (🩹 injuries, ⤒ can level), their comment in a speech bubble under the art, the name, the skills used with their XP bars. */
-function Victor({ s, id, say }: { s: GameState; id: string; say?: string }) {
-  const run = s.quest.run!, m = s.roster.mercs.find(x => x.id === id), card = useUnitCard(); // D-0545: the splash opens the card popup
-  const name = nameOf(s, id), inj = run.injuries[id] ?? [];
-  useSpeakOnShow(m, say ? faceKey(run.result === 'win' ? 'happy' : 'serious') : null, `${id}:${say}`); // D-0785
-  const badges: BadgeSpec[] = [
-    ...(inj.length ? [{ kind: 'hurt' as const, n: inj.length, tip: ['Injured', ...inj] }] : []),
-  ];
-  const used = [...new Set((run.skillUse[id] ?? []).map(u => u.replace(/^fight:/, '')))]; // a weak ability trains its base skill (D-0331)
-  return (
-    <figure className="rw-card" data-testid="victor" data-card={m ? id : undefined} style={m ? { cursor: 'pointer' } : undefined} onClick={m ? () => card.openUnit(id) : undefined}
-      onContextMenu={m ? e => { e.preventDefault(); card.openUnit(id); } : undefined}>
-      <span className="rw-badges">
-        {badges.map(b => <Badge key={b.kind} kind={b.kind} n={b.n} tip={b.tip} />)}
-      </span>
-      <Splash m={m} name={name} className="rw-splash" pose={run.result === 'win' ? 'celebrate' : 'idle'} />
-      {say && <span className="rw-say" data-testid="reward-say" role="status" aria-label={`${name} says`}><Face m={m} name={name} mood={run.result === 'win' ? 'happy' : 'serious'} />{say}</span>}
-      <figcaption>
-        <b className="rw-name">{name}</b>
-        {m && <LevelLine s={s} m={m} />}
-        {m && used.length > 0 && <span className="rw-skills">{used.map(k => <SkillXp key={k} m={m} k={k} />)}</span>}
-      </figcaption>
-    </figure>
-  );
-}
-
 function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, 'cs' | 'send'>) {
   const hire = findChoice(cs, 'hire', c => c.unit === m.id), keep = findChoice(cs, 'keep', c => c.unit === m.id), pass = findChoice(cs, 'pass', c => c.unit === m.id);
   return (
@@ -184,12 +128,14 @@ export function Reward({ s, cs, send }: ScreenProps) {
         <div className="vtitle">{TITLE[run.result ?? ''] ?? run.result}</div>
         <div className="vsub">{run.quest.title}</div>
       </div>
+      <Homecoming s={s} />{/* D-1117: the squad walks back into the yard, one card a merc (point 182) */}
       <Loot s={s} cs={cs} send={send} />
       {rareDrops(run.banked.tickets).map(x => ( // D-0426 item 4: a rare find's moment (the engine's headline)
         <Panel key={x.ticket.id} className={`find rare-drop rw-rare ${x.ticket.kind}`} testid="rare-drop"
           icon={<span className="find-icon">{KIND_ICON[x.ticket.kind]}<Badge kind="new" tip={['Rare find', `Lv ${x.ticket.level}`]} /></span>} title={x.headline} />
       ))}
       <Checks s={s} />
+      <Recap s={s} />{/* D-1117: the quest's full stats, once (point 186) */}
       <SkillXpBlock s={s} only={run.squad} rule={QUEST_XP_RULE} /> {/* D-1020 */}
       {/* each living merc's short comment (the designer, 2026-11-09): the run call's line, else the stock line */}
       {(() => {
@@ -202,7 +148,6 @@ export function Reward({ s, cs, send }: ScreenProps) {
           </div>
         );
       })()}
-      <div className="rw-squad">{run.squad.map(id => <Victor key={id} s={s} id={id} say={rewardComment(s, run, id) ?? undefined} />)}</div>
       {s.roster.met.length > 0 && (
         <Panel className="rw-met" testid="met">
           {s.roster.met.some(m => !m.captive) && joinBlock(s, 'merc') && <p className="warnline" data-testid="hire-block">{joinBlock(s, 'merc')}</p>}

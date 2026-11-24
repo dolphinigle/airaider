@@ -1,0 +1,653 @@
+[
+ {
+  "name": "Bastion drake",
+  "rank": "normal",
+  "archetype": "Guardian",
+  "held": [],
+  "poses": {
+   "idle": "planted on its four short legs, the body bunched short and turned toward the right, the great frill fanned wide round the lowered head like a wall, hissing",
+   "hurt": "rocked back on its hind legs, the frill jolted and flattened on one side, the head jerked away to the left, the beak-jaw open in a hiss",
+   "cry": "reared up on its hind legs and short tail, the front claws raised at chest height, the frill flared to its widest, the beak-jaw gaping in a roar",
+   "kneel": "sagged down on its belly, the short legs splayed, the frill drooping round its head, the tail limp, the ember eyes still glaring right",
+   "windup": "crouched low on its four legs, the head pulled back behind the raised frill, the beak-jaw shut, the blunt claws dug in, the body coiled short",
+   "attack": "a lunge to the right on its short thick legs, the head shot forward out of the frill at full reach, the beak-jaw snapping shut",
+   "corpse": "collapsed dead on its belly in a short heap, the legs folded under, the frill crumpled round its head, the eyes blank, the tail slack",
+   "castWindup": "planted wide on its four legs, the head tucked low behind the fanned frill, the shoulders set, the body bunched to charge, the eyes on the right",
+   "cast": "a heavy shove to the right on its four short legs, the fanned frill rammed forward at full reach like a shield, the head tucked low behind it"
+  }
+ },
+ {
+  "name": "The Hoard-Shell",
+  "rank": "boss",
+  "archetype": "Guardian",
+  "held": [],
+  "poses": {
+   "idle": "crouched low on its four massive legs, the body bunched compact, the hoard-plated back domed high, the short wings folded, the club tail curled round its feet, glaring right",
+   "hurt": "rocked back on its hind legs, the head jerked aside, coins and shields shaken loose from its plated back, the jaws open in a groan",
+   "cry": "reared up on its hind legs and tail, the forelegs raised at chest height, the short wings half raised, the horned head thrown back in a roar",
+   "kneel": "sagged low on its belly, the four legs splayed, the plated back slumped, the club tail limp round its feet, the head low and glaring right",
+   "windup": "crouched on its four legs, the club tail curled up over its plated back, its club beside the head, the head low, the eyes on the right",
+   "attack": "planted on its four massive legs, the club tail whipped up over its back and slammed down to the right at full reach, the head ducked low",
+   "corpse": "collapsed dead in a low dome-shaped heap, the legs folded under, the head flat on the ground beside its club tail, the eyes blank, coins spilled",
+   "castWindup": "crouched low on its four legs, the head and neck drawn in under the plated shoulder, the hoard-plated back domed up toward the right like a wall",
+   "cast": "a heavy step to the right on its massive legs, the hoard-plated back heaved forward at full reach like a wall, the head tucked in beneath"
+  },
+  "splash": {
+   "expression": "a slow, ancient glare at the viewer over the plated shoulder, the portcullis jaw parted, the molten gold eyes merciless",
+   "pose": "crouched low and turned so the hoard-plated back rises like a fortress wall, the club tail swept round its feet, the huge horned head lowered toward the viewer from under its armour"
+  }
+ },
+ {
+  "name": "Ram-horned war drake",
+  "rank": "normal",
+  "archetype": "Heavyweight",
+  "held": [],
+  "poses": {
+   "idle": "standing upright on its thick hind legs, the tail braced on the ground, wings folded tight, the head lowered behind the curled horns, a snorting glare",
+   "hurt": "rocked back on its hind legs, the wings jolted half open, the head jerked up and away, the tail on the ground, the jaw open in a bellow",
+   "cry": "upright on its hind legs, feet planted, the chest thrown out, the short forelegs raised, the horned head tossed back in a snorting roar",
+   "kneel": "sagged down on its haunches, the hind legs bent, a short foreleg braced on the ground, the horned head hung low and still glaring right",
+   "windup": "crouched on its hind legs, the tail braced, the horned head dropped low before its chest, the shoulders bunched, the wings folded tight",
+   "attack": "a charging stride to the right on its hind legs, the head down, the curled horns rammed forward at full reach, the tail stretched out behind",
+   "corpse": "collapsed dead on its side in a heavy heap, the horned head on the ground, the eyes blank, the wings crumpled, the tail slack",
+   "castWindup": "standing upright on its hind legs, feet stamped wide, the horned head raised and tossed back, the chest swelling, the short forelegs clenched",
+   "cast": "stamping to the right on its hind legs, the horned head swung down and hooked upward at full reach, the curled horns sweeping, the wings folded"
+  }
+ },
+ {
+  "name": "The Red Colossus",
+  "rank": "boss",
+  "archetype": "Heavyweight",
+  "held": [],
+  "poses": {
+   "idle": "standing upright on its digitigrade legs, feet apart, the huge clawed fists raised before its chest like a wrestler, the wings half raised close, the club tail on the ground",
+   "hurt": "rocked back on its hind legs, the head jerked back, a few scales flying, the fists flung up to guard, the wings half open, the tail on the ground",
+   "cry": "upright, feet planted, the chest thrown out, both clawed fists pounded together before it, the wings half raised, the head thrown back in a proud roar",
+   "kneel": "down on one knee, the other foot planted, a clawed fist braced on the ground, the wings drooping, the club tail curled round, glaring right",
+   "windup": "feet planted wide, the body twisted to the left, the spiked club tail curled up beside it at shoulder height, the fists raised, the wings half raised",
+   "attack": "a pivot to the right on its hind legs, the spiked club tail swung round in a level sweep at full reach toward the right, the fists raised",
+   "corpse": "collapsed dead in a heavy heap on its side, the muscled arms limp, the head on the ground with the eyes blank, the wings crumpled, the tail slack",
+   "castWindup": "feet planted wide, the right clawed fist drawn back to its cheek, the left fist raised to guard, the gold arm bands flexed, the jaw set",
+   "cast": "a driving step to the right, the right clawed fist hurled out at full reach in a crushing punch, the left fist at its chest, the wings folded"
+  },
+  "splash": {
+   "expression": "a proud, contemptuous glare down the snout at the viewer, the strong jaw set, the molten amber eyes daring the viewer",
+   "pose": "a wrestler's power stance, feet planted wide, both clawed fists raised and flexed, the wings half spread behind, the spiked club tail curled round the feet, the chest thrown toward the viewer"
+  }
+ },
+ {
+  "name": "Kobold tunnel-knife",
+  "rank": "normal",
+  "archetype": "Rogue",
+  "held": [],
+  "poses": {
+   "idle": "a low crouch on bare clawed feet, the tail low behind him, both bronze-capped claws spread before his chest, the head down, a cold, low-eyed stare",
+   "hurt": "hopping back on his left foot, the vest torn open on the chest, the claws flung up, the frill flattened, the needle teeth bared in a hiss",
+   "cry": "feet apart in a crouch, both bronze-capped claws raised at head height and spread, the snout up, the needle teeth bared in a shrill hiss",
+   "kneel": "down on his right knee, the left foot planted, one claw braced on the ground, the other raised toward the right, the tail limp, glaring",
+   "windup": "a deep crouch, the left foot forward, both clawed hands drawn in crossed before his chest, the tail stiff for balance, eyes on the right",
+   "attack": "a darting lunge to the right, low to the ground, the right claw raking out at full reach, the tail stretched behind for balance",
+   "corpse": "crumpled dead on his side in a small heap, the tail curled limp round him, the bronze-capped claws open, the slit eyes blank, the snout slack",
+   "castWindup": "crouched low on his clawed feet, the snout dipped, both clawed hands pressed to the ground before him, ready to spring, the tail stiff",
+   "cast": "a springing leap to the right, both bronze-capped claws raking down at full reach, the tail whipping behind, the needle teeth bared"
+  }
+ },
+ {
+  "name": "The Knife-Wing",
+  "rank": "boss",
+  "archetype": "Rogue",
+  "held": [],
+  "poses": {
+   "idle": "standing on its two taloned legs, the body leaned forward, the great wings folded close with the sickle claws held before its chest, the tail coiled, a cold stare",
+   "hurt": "rocked back on its taloned legs, the wings jolted half open, the head jerked away, a few scales flying, the jaws parted in a shriek",
+   "cry": "reared up on its taloned legs, the wings half raised close with the sickle claws at head height, the neck arched, the jaws open in a screech",
+   "kneel": "sagged low on its bent legs, one wing claw braced on the ground, the other wing drooping, the tail limp, the head low and glaring right",
+   "windup": "crouched on its taloned legs, the right wing drawn in across its chest, the sickle claw by its left shoulder, the tail coiled, the jaws parted",
+   "attack": "a lunge to the right on its taloned legs, the right wing swept out level at full reach, the sickle claw slashing, the tail stretched behind",
+   "corpse": "collapsed dead in a narrow heap, the wings crumpled over its body, the long neck limp, the head on the ground with the eyes blank, the tail slack",
+   "castWindup": "crouched low on its taloned legs, both wings folded tight, the bone-bladed tail coiled close, the head low, the legs bunched to spring",
+   "cast": "a low pounce to the right off its taloned legs, both sickle wing claws hooked forward at full reach, the jaws open, the tail stretched behind"
+  },
+  "splash": {
+   "expression": "a cold, predatory stare at the viewer, the narrow jaws parted over the fangs, the ember-orange eyes unblinking",
+   "pose": "landing in a crouch toward the viewer, the great wings half spread with the sickle claws hooked forward at the viewer, the whip tail curled high behind, the head low"
+  }
+ },
+ {
+  "name": "Kobold brood-spear",
+  "rank": "normal",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "spear"
+  ],
+  "poses": {
+   "idle": "feet apart on bare clawed feet, the spear held upright before him in both hands, its bronze head above his cap, the tail low, a hissing snarl",
+   "hurt": "stumbling back on his left foot, the spear knocked aside in both hands, the bronze cap tipped crooked, the tunic torn open on the chest, hissing",
+   "cry": "feet planted apart, the spear shaken upright in both fists at head height, the crest of red spines raised, the snout up in a shrill hiss",
+   "kneel": "down on his right knee, the left foot planted, the spear planted upright beside him in both hands, the tail limp, glaring right",
+   "windup": "feet apart, the left foot forward, the spear angled across his body in both hands, its bronze point low toward the right, the snout down",
+   "attack": "a hopping thrust to the right, the spear stabbed forward in both hands at full reach, the tail stretched out behind, the snout aimed down the shaft",
+   "corpse": "crumpled dead on his side in a small heap, the spear fallen across his legs, the bronze cap rolled off, the eyes blank, the tail limp",
+   "castWindup": "feet planted apart, the spear twirled upright before him in both hands, the snout low, the crest raised, the tail lashing",
+   "cast": "a spinning step to the right, the spear swung round in a level sweep at full reach, the butt end leading, the tail flung out"
+  }
+ },
+ {
+  "name": "The Dragon's Right Hand",
+  "rank": "boss",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "sword"
+  ],
+  "poses": {
+   "idle": "feet apart in bronze greaves, the sword held upright before him in his right hand, the claw crossguard at his chest, the tail curled, an imperious glare",
+   "hurt": "rocked back on his left foot, the breastplate's straps torn and hanging open, the sword swung wide, the royal blue hip cloth torn, a snarl",
+   "cry": "feet planted apart, the sword raised upright in his right fist to head height, the left hand thrown out, the snout up in a commanding roar",
+   "kneel": "down on his left knee, the right foot planted, the sword planted point-down beside him under his right hand, the snout high, glaring right",
+   "windup": "feet apart, the left foot forward, the sword drawn up across his body, its blade upright beside his left shoulder in his right hand, the tail braced",
+   "attack": "a long stride to the right, the sword cut down and across in a wide diagonal arc at full reach, the tail swung out for balance",
+   "corpse": "crumpled dead on his side in a narrow heap, the sword fallen beside his open hand, the horned head turned aside, the eyes blank, the tail limp",
+   "castWindup": "feet apart, the sword drawn in close to his chest, its point tipped toward the right, the left hand on the claw crossguard, the eyes narrowed",
+   "cast": "a lunge to the right, the front knee bent, the sword driven point-first at full reach in his right hand, the left hand thrown back"
+  },
+  "splash": {
+   "expression": "an imperious, contemptuous glare down the snout at the viewer, the gold-ringed horns lifted, the burning amber eyes cold",
+   "pose": "stepping forward toward the viewer, the sword levelled at the viewer at arm's length in his right hand, the left hand on his hip, the thick tail swept wide behind"
+  }
+ },
+ {
+  "name": "Kobold dragon-gunner",
+  "rank": "normal",
+  "archetype": "Sniper",
+  "held": [
+   "gun"
+  ],
+  "poses": {
+   "idle": "feet apart, the long gun held upright before him in both hands, its dragon-jaw muzzle above his head, the powder flasks at his belt, a cold squint",
+   "hurt": "stumbling back on his left foot, the gun clutched upright, the coat torn open on the chest, the powder flasks swinging, the one eye squeezed shut",
+   "cry": "feet apart, the gun stood upright beside him, the left fist raised at head height, the snout up in a shrill hiss of challenge",
+   "kneel": "down on his right knee, the left foot planted, the gun propped upright before him in both hands, the hood low, the eye squinting right",
+   "windup": "down on one knee, the left foot planted, the gun brought up to his cheek in both hands, its muzzle tipped up, the eye squinting along it",
+   "attack": "down on one knee, the long gun levelled at his cheek toward the right, its dragon-jaw muzzle at full reach, the body jolted by the kick",
+   "corpse": "crumpled dead on his side in a small heap, the gun fallen across his legs, the powder flasks spilled, the eye blank, the tail limp",
+   "castWindup": "feet apart, the gun held upright, the right hand tipping a powder flask into its dragon-jaw muzzle, the eye on the right",
+   "cast": "standing with feet braced, the long gun swung up at the hip toward the right in both hands, the dragon-jaw muzzle aimed at the enemy, the body rocked back"
+  }
+ },
+ {
+  "name": "The Cliff-Spitter",
+  "rank": "boss",
+  "archetype": "Sniper",
+  "held": [],
+  "poses": {
+   "idle": "standing tall on its taloned legs, the wings folded high, the long neck curled in an S, the head poised and facing right, the tail curled at its feet",
+   "hurt": "rocked back on its taloned legs, the long neck whipped back, the wings jolted half open, a few scales flying, the jaws open in a hiss",
+   "cry": "upright on its taloned legs, the wings half raised close, the long neck stretched up, the jaws gaping wide in a screech toward the right",
+   "kneel": "sagged low on bent legs, the wings drooping, the long neck curled low over its chest, the head still lifted and glaring right",
+   "windup": "on its taloned legs, the long neck drawn back into a tight S, the venom sac swollen at the throat, the jaws shut, the wings folded",
+   "attack": "leaning forward on its taloned legs, the long neck snapped out to the right at full reach, the jaws striking, the wings folded high",
+   "corpse": "collapsed dead in a narrow heap, the long neck limp and folded over its body, the head on the ground with the eyes blank, the wings crumpled",
+   "castWindup": "on its taloned legs, the long neck raised and drawn back upright, the head tilted, the throat swollen full, the jaws shut, the wings folded high",
+   "cast": "braced on its taloned legs, the long neck thrust forward to the right, the jaws opened very wide toward the enemy, spitting, the wings folded high"
+  },
+  "splash": {
+   "expression": "a cold, unblinking fix on the viewer, the pale gold eyes narrowed, the wide jaws parted",
+   "pose": "rising tall on its taloned legs with the long neck arched high and curved down toward the viewer like a striking snake, the wings folded high, the jaws opening to spit"
+  }
+ },
+ {
+  "name": "Tar salamander",
+  "rank": "normal",
+  "archetype": "Shooter",
+  "held": [],
+  "poses": {
+   "idle": "squat on its four short splayed legs, the plump body curled short, the tail wrapped round its feet, the gill frill raised, a mean, flat glare",
+   "hurt": "jolted back on its splayed legs, the body flinching to the left, the gill frill flattened, the eyes squeezed shut, the wide mouth open",
+   "cry": "reared up on its hind legs and tail, the front feet raised, the gill frill puffed out wide, the wide mouth gaping in a squalling hiss",
+   "kneel": "sagged flat on its belly, the short legs splayed out, the gill frill drooping, the tail limp, the small eyes still glaring right",
+   "windup": "crouched low on its four splayed legs, the head pulled back, the plump body bunched, the gill frill raised, the tail curled tight",
+   "attack": "a hop to the right off its short legs, the plump body thrown forward at full reach, the broad flat head butting the enemy, the tail flicked up",
+   "corpse": "flopped dead on its side in a small heap, the four short legs limp, the gill frill wilted, the eyes blank, the mouth slack",
+   "castWindup": "squat on its four splayed legs, the head raised, the throat bulging, the gill frill fanned wide, the eyes narrowed in spite",
+   "cast": "planted on its four splayed legs, the head thrust forward to the right, the wide mouth open toward the enemy, spitting in quick volleys, the frill flared"
+  }
+ },
+ {
+  "name": "The Tar Queen",
+  "rank": "boss",
+  "archetype": "Shooter",
+  "held": [],
+  "poses": {
+   "idle": "standing tall on her four thick clawed legs, the short body curled round itself, the tail wrapped about her feet, the crested head raised, the gills flared",
+   "hurt": "jolted back on her four thick legs, the crested head flung aside, the great gills flattened, the wide mouth open in a hiss of pain",
+   "cry": "reared up on her hind legs and heavy tail, the forelegs raised, the great gills fanned wide, the wide mouth of hooked teeth gaping in a hiss",
+   "kneel": "sagged low on her belly, the four thick legs splayed, the tail limp round her, the gills drooping, the crowned head still glaring right",
+   "windup": "crouched on her four thick legs, the broad head pulled in low between her shoulders, the spines raised, the jaws shut, the eyes on the right",
+   "attack": "a lunge to the right on her thick legs, the broad head shot forward at full reach, the wide mouth of hooked teeth clamping down",
+   "corpse": "collapsed dead on her belly in a low curled heap, the legs folded, the head flat on the ground, the gills wilted, the eyes blank",
+   "castWindup": "raised high on her four thick legs, the head and throat drawn back upright, the throat bulging, the great gills fanned wide, the mouth shut",
+   "cast": "reared up on her hind legs and heavy tail, the crested head arched over and down toward the right at full reach, the wide mouth gaping, spitting in quick volleys"
+  },
+  "splash": {
+   "expression": "a hissing threat at the viewer, the great gills flared wide, the burning ember eyes fixed on the viewer under the sunken crown",
+   "pose": "raised high on four thick clawed legs and twisting her body round toward the viewer, the crested head lowered at the viewer, the wide mouth open, the heavy tail curling"
+  }
+ },
+ {
+  "name": "Dragonkin scale-hurler",
+  "rank": "normal",
+  "archetype": "Thrower",
+  "held": [
+   "scale"
+  ],
+  "poses": {
+   "idle": "feet apart, one shed scale held ready in her right hand at her hip, the left hand on the strap of scales, the tail curled, a hard, narrow-eyed glare",
+   "hurt": "stumbling back on her left foot, the scale clutched in her right hand, a bronze bracer knocked loose, the sandal laces torn below the knee, a hiss",
+   "cry": "feet planted apart, a shed scale raised in her right fist to head height, the left fist clenched, the horns lowered, a fierce shout",
+   "kneel": "down on her right knee, the left foot planted, a scale held in her right hand on her thigh, the left hand on the strap at her hip, glaring right",
+   "windup": "feet apart, the left foot forward, the right hand drawing a scale back across her chest to her left shoulder, the left arm pointing right",
+   "attack": "a spinning step to the right, the right arm flung out backhand at full reach, the hand just opened as the scale leaves it, spinning flat",
+   "corpse": "crumpled dead on her side in a narrow heap, the tail limp across her legs, a scale fallen from her open hand, the eyes blank",
+   "castWindup": "feet planted apart, three scales fanned in her right hand at her chest, the left hand on the strap at her hip, the eyes narrowed",
+   "cast": "a hard step to the right, the right arm swept out at full reach, the hand just opened as three scales fan out from it, the tail lashing"
+  }
+ },
+ {
+  "name": "The Shard Lord",
+  "rank": "boss",
+  "archetype": "Thrower",
+  "held": [
+   "great scale"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the great scale held up beside him in his right hand like a shield, the rack of scales at his hip, the tail braced, a wrathful glare",
+   "hurt": "rocked back on his heels, the harness straps torn loose from his scaled chest, the great scale jolted aside, the war-kilt torn, a roar of pain",
+   "cry": "feet planted wide, the great scale raised in his right fist at head height, the left fist pounding his chest, the snout up in a booming roar",
+   "kneel": "down on his left knee, the right foot planted, the great scale propped upright on the ground beside him, the left hand on the rack at his hip, glaring right",
+   "windup": "feet planted wide, the great scale drawn up upright beside his head in his right hand, the left arm pointing right, the tail braced",
+   "attack": "a heavy stride to the right, the right arm brought down overarm at full reach, the great scale flying free edge-first from his fingers, roaring",
+   "corpse": "slumped dead on his side in a heavy heap, the great scale fallen across his body, the rack spilled at his hip, the eyes blank, the tail limp",
+   "castWindup": "feet planted wide, the great scale held before his chest, the left hand pulling a smaller scale from the rack at his hip, the eyes on the right",
+   "cast": "feet planted wide, the great scale braced before him, the left arm flung out to the right at full reach as a smaller scale leaves the hand"
+  },
+  "splash": {
+   "expression": "a wrathful, booming roar down at the viewer, the four gold-banded horns lowered, the ember-orange eyes wide with fury",
+   "pose": "a wide power stance, the great scale hoisted overhead in his right hand ready to hurl at the viewer, the left hand thrust out toward the viewer, the thick tail braced"
+  }
+ },
+ {
+  "name": "Kobold bile-potter",
+  "rank": "normal",
+  "archetype": "Alchemist",
+  "held": [
+   "horn flask"
+  ],
+  "poses": {
+   "idle": "feet apart in a crouch, a horn flask raised in his right hand at chest height, the bandolier of more across his chest, the tail low, a gloating hiss",
+   "hurt": "hopping back on his left foot, the horn flask clutched to his apron, the vest torn open, the mask swinging at his throat, the eyes squeezed shut",
+   "cry": "feet apart, a horn flask shaken in his right fist at head height, the left claw spread, the snout up in a gloating shriek",
+   "kneel": "down on his right knee, the left foot planted, a horn flask held in his lap in both gloved hands, the tail limp, glaring right",
+   "windup": "feet apart, the left foot forward, the right hand drawing a horn flask back beside his ear, the left arm pointing right, the needle teeth bared",
+   "attack": "a lunge to the right, the right arm swung underarm at full reach, the hand just opened as the horn flask leaves it, tumbling end over end",
+   "corpse": "crumpled dead on his side in a small heap, the horn flask rolled from his open glove, the bandolier spilled, the eyes blank, the tail limp",
+   "castWindup": "feet apart, a horn flask held up at head height in his right hand, its wax stopper pulled with his teeth, the left hand on the bandolier",
+   "cast": "feet braced apart, the open horn flask flung forward at full reach toward the right, its mouth aimed at the enemy, the left hand on the bandolier"
+  }
+ },
+ {
+  "name": "The Egg-Mother",
+  "rank": "boss",
+  "archetype": "Alchemist",
+  "held": [
+   "egg"
+  ],
+  "poses": {
+   "idle": "feet apart, the hide sling of drake eggs across her body, one egg raised in her right hand at chest height, the left hand cradling the sling, a cruel sneer",
+   "hurt": "stumbling back on her left foot, the egg clutched to her chest, the sling swinging, the silk skirt torn below the knee, a hiss of fury",
+   "cry": "feet planted apart, an egg raised in her right fist to head height, the left arm wrapped round the sling of eggs, the chin up in a shrill threat",
+   "kneel": "sagged low with one knee down, the other foot planted, curled over the sling of eggs, an egg in her right hand, the possessive eyes glaring right",
+   "windup": "feet apart, the left foot forward, the egg drawn back beside her ear in her right hand, the sling of eggs hugged to her side, eyes narrowed",
+   "attack": "a step to the right, the right arm swung up in a high lob toward the right at full reach, the egg just leaving the hand, the sling swinging",
+   "corpse": "crumpled dead on her side round the sling of eggs, an egg rolled from her open hand, the tail limp, the eyes blank",
+   "castWindup": "feet apart, two eggs drawn from the sling held up in both hands at chest height, the cruel sneer turned right",
+   "cast": "a step to the right, both arms flung forward at full reach, two eggs flying free of her fingers together, the sling at her side"
+  },
+  "splash": {
+   "expression": "a cruel, possessive sneer at the viewer, the slit-pupilled amber eyes narrowed, the sharp chin raised",
+   "pose": "a protective stance facing the viewer, one arm curled round the sling of drake eggs, the other hand holding up an egg at the viewer as a threat, the tail curled round her feet"
+  }
+ },
+ {
+  "name": "Dragonkin dread-seer",
+  "rank": "normal",
+  "archetype": "Hexer",
+  "held": [
+   "eye-stone"
+  ],
+  "poses": {
+   "idle": "feet together, the eye-stone held up on its gold chain in her right hand at chest height, swinging, the left hand at her hip, a cold, unblinking stare",
+   "hurt": "rocked back on her heels, the eye-stone swinging wild on its chain, the gold back chains snapped, the long hair flying, a hiss",
+   "cry": "feet planted apart, the eye-stone held up at head height on its chain, its slit pupil turned right, the left hand clawed, a cold hiss",
+   "kneel": "down on one knee, the other foot planted, the eye-stone hanging from her right hand on its chain, the tail curled round, glaring right",
+   "windup": "feet apart, the left foot forward, the eye-stone's gold chain wound round her right fist, the stone drawn in against her chest, eyes narrowed",
+   "attack": "a step to the right, the eye-stone swung out on its gold chain at full reach toward the right like a flail, the tail lashing",
+   "corpse": "crumpled dead on her side in a narrow heap, the gown folded round her, the eye-stone lying on its chain by her open hand, the eyes blank",
+   "castWindup": "feet together, the eye-stone held up before her face on its chain, its slit pupil level with her own eyes, the left hand cupped beneath it",
+   "cast": "feet apart, leaning to the right, the right arm thrust out at full reach, the eye-stone hanging from her fist with its slit pupil turned on the enemy"
+  }
+ },
+ {
+  "name": "The Dread Gaze",
+  "rank": "boss",
+  "archetype": "Hexer",
+  "held": [],
+  "poses": {
+   "idle": "upright on its hind legs, the huge wings folded round it like a mantle, the long neck arched, the head lowered and staring right, the tail curled before its feet",
+   "hurt": "rocked back on its hind legs, the wings jolted half open, the head jerked away, the eyes squeezed shut, a few scales flying, the tail on the ground",
+   "cry": "upright on its hind legs, the wings half raised close like a mantle, the neck arched high, the jaws open in a deep roar, the eyes wide",
+   "kneel": "sagged down on its haunches, a clawed foreleg braced on the ground, the folded wings drooping, the head low but the eyes still fixed right",
+   "windup": "on its hind legs, the right wing drawn in tight across its chest, the neck coiled, the eyes narrowed on the right",
+   "attack": "planted on its hind legs, the right wing flung open and swept forward to the right at full reach in a buffeting blow, the neck arched, the eyes narrowed",
+   "corpse": "collapsed dead in a tall folded heap, the wings crumpled round its body like a fallen mantle, the head on the ground, the eyes open and blank",
+   "castWindup": "on its hind legs, the wings drawn close round it, the neck drawn back upright, the head lowered, the great eyes wide and unblinking",
+   "cast": "on its hind legs, the long neck stretched forward to the right, the head held level, the great eyes opened wide on the enemy, the jaws shut"
+  },
+  "splash": {
+   "expression": "a cold, paralysing stare down at the viewer, the great molten gold eyes unblinking, the lipless jaw closed over the fangs",
+   "pose": "a slow low crouch toward the viewer, the vast wings folded like a mantle, the long neck stretched forward low so the head is level with the viewer, one claw lifted toward the viewer"
+  }
+ },
+ {
+  "name": "Red drake",
+  "rank": "normal",
+  "archetype": "Area Damage Wizard",
+  "held": [],
+  "poses": {
+   "idle": "standing upright on its hind legs, feet apart, the tail curled on the ground, wings folded tight, clawed forelegs before its chest, a smouldering snarl",
+   "hurt": "on its hind legs, recoiling, wings half open, the head jerked back, a few scales flying, the tail on the ground",
+   "cry": "upright on its hind legs, feet planted, chest out, wings half raised close to its back, the head thrown back in a roar, the jaws wide",
+   "kneel": "sagged down on its haunches, hind legs bent, one clawed foreleg braced on the ground, wings drooping, the head low and facing right, the jaws parted",
+   "windup": "on its hind legs, feet planted, wings folded, the right clawed foreleg drawn back beside its head, jaws open",
+   "attack": "lunging right on its hind legs, wings folded, the right clawed foreleg swiping out at full reach, jaws snapping",
+   "corpse": "collapsed dead in a low twisted heap, the neck limp over its body, the head on the ground with the eyes blank, the wings crumpled, the tail slack",
+   "castWindup": "on its hind legs, wings folded tight, the head and neck drawn back upright, the chest swelling, the jaws shut",
+   "cast": "on its hind legs, the neck thrust forward to the right, the jaws wide open toward the enemy, breathing out"
+  }
+ },
+ {
+  "name": "The Elder Flame Dragon",
+  "rank": "boss",
+  "archetype": "Area Damage Wizard",
+  "held": [],
+  "poses": {
+   "idle": "standing upright on its hind legs, feet apart, the tail curled on the ground, the wings half folded, the clawed forelegs before its chest, the head high and facing right",
+   "hurt": "on its hind legs, recoiling, the wings jolted half open, the great head jerked back and aside, a few scales flying, the tail lashing on the ground",
+   "cry": "upright on its hind legs, feet planted, the wings half raised close behind it, the head thrown back in a roar, the jaws wide",
+   "kneel": "sagged down on its haunches, one clawed foreleg braced on the ground, the wings drooping, the head low and facing right, glaring",
+   "windup": "on its hind legs, feet planted, wings folded, both clawed forelegs drawn up before its chest, the head reared back, the jaws open",
+   "attack": "a heavy lunge to the right on its hind legs, the wings folded, the great jaws snapping forward at full reach, both forelegs clawing beside them",
+   "corpse": "collapsed dead in a huge low heap, the long neck draped across its forelegs, the head on the ground with the eyes blank, the wings folded over",
+   "castWindup": "on its hind legs, wings half folded, the head and long neck drawn back upright, the chest swelling, the jaws shut over the long fangs",
+   "cast": "on its hind legs, the long neck stretched out low to the right at full reach, the head near the ground, the jaws gaping wide, breathing out"
+  },
+  "splash": {
+   "expression": "a majestic, wrathful roar at the viewer, the jaws wide over the long fangs, the molten gold eyes fixed on the viewer",
+   "pose": "rearing high on its hind legs, the huge wings spread wide, the head lowered toward the viewer, one clawed foreleg reaching toward the viewer"
+  }
+ },
+ {
+  "name": "Kobold fang-caller",
+  "rank": "normal",
+  "archetype": "Single Target Wizard",
+  "held": [
+   "ember cage"
+  ],
+  "poses": {
+   "idle": "feet apart, the ember cage held up on its short rod in her right hand at chest height, the left hand on her hip, a cold, venomous stare",
+   "hurt": "stumbling back on her left foot, the ember cage swinging on its rod, the wrap-tunic torn at the sleeve, the tail lashing, a hiss through her teeth",
+   "cry": "feet planted apart, the ember cage raised on its rod to head height, the left claw spread, the chin up, a shrill, venomous hiss",
+   "kneel": "down on her right knee, the left foot planted, the ember cage held close to her chest, the tail curled round her, glaring right",
+   "windup": "feet apart, the left foot forward, the ember cage drawn in across her chest, its rod tipped back toward her left shoulder, the eyes narrowed",
+   "attack": "a quick step to the right, the ember cage swung out on its rod at full reach to rap the enemy, the tail stretched out behind",
+   "corpse": "crumpled dead on her side in a small heap, the ember cage rolled from her open hand, the tail limp across her legs, the eyes blank",
+   "castWindup": "feet together, the ember cage held up before her face on its rod, the left hand cupped round it, blowing on the coal inside",
+   "cast": "feet braced apart, the right arm thrust straight out to the right at full reach, the ember cage's open front aimed at the enemy, the left arm thrown back"
+  }
+ },
+ {
+  "name": "The Lance of Ash",
+  "rank": "boss",
+  "archetype": "Single Target Wizard",
+  "held": [],
+  "poses": {
+   "idle": "standing upright on its hind legs, feet together, the long narrow wings folded flat along its back, the head high and the lance horns pointed up, a cold glare",
+   "hurt": "rocked back on its hind legs, the long neck jerked back, the narrow wings jolted half open, a few white scales flying, the jaws open",
+   "cry": "upright on its hind legs, feet planted, the narrow wings half raised close, the neck straight up, the jaws open in a high, piercing roar",
+   "kneel": "down on one bent hind leg, a clawed foreleg braced on the ground, the narrow wings drooping, the head still level and glaring right",
+   "windup": "on its hind legs, feet planted, the right foreleg drawn back close beside its chest, the claws pressed together, the wings folded flat",
+   "attack": "a long lunge to the right on its hind legs, the right foreleg thrust straight out at full reach with its claws held together like a lance point",
+   "corpse": "collapsed dead in a narrow heap, the long white neck limp over its body, the lance horns on the ground, the narrow wings crumpled, the eyes blank",
+   "castWindup": "on its hind legs, feet planted, the neck drawn back upright and straight, the head level, the throat plates swelling, the jaws shut",
+   "cast": "on its hind legs, the long neck and head held dead straight toward the right, the narrow jaws parted toward the enemy, breathing out, the wings swept back"
+  },
+  "splash": {
+   "expression": "a cold, aimed glare down the snout at the viewer, the pale gold eyes narrowed, the narrow jaws parted",
+   "pose": "a lean twist toward the viewer, rising on its hind legs with the long wings swept back, the body and neck one straight line aimed down at the viewer like a lance"
+  }
+ },
+ {
+  "name": "Dragonkin fang-blade",
+  "rank": "normal",
+  "archetype": "Frontline Mage",
+  "held": [
+   "fang blade"
+  ],
+  "poses": {
+   "idle": "feet apart, the fang blade held upright before him in his right hand, the left fist at his side, the tail braced, a fierce, fanged snarl",
+   "hurt": "rocked back on his left foot, the gold strap snapped across his scaled chest, the fang blade swung wide, the war-kilt torn, a roar of pain",
+   "cry": "feet planted wide, the fang blade raised in his right fist to head height, the left fist beating his chest, the snout up in a roar",
+   "kneel": "down on his left knee, the right foot planted, the fang blade planted point-down beside him, both hands on its hilt, glaring right",
+   "windup": "feet planted wide, the fang blade held low across his body in his right hand, its point down by his left knee, the tail braced, teeth bared",
+   "attack": "a heavy stride to the right, the fang blade ripped upward in a rising slash at full reach, the tail swung out behind",
+   "corpse": "crumpled dead on his side in a narrow heap, the fang blade fallen across his legs, the tail limp, the eyes blank, the snout slack",
+   "castWindup": "feet planted wide, the fang blade held point-down before him in both hands, its tip at his knees, the head bowed, gathering himself",
+   "cast": "crouched low, the fang blade driven point-first into the ground to the right at arm's length in both hands, the snout up in a roar"
+  }
+ },
+ {
+  "name": "The Wyrm's Tooth",
+  "rank": "boss",
+  "archetype": "Frontline Mage",
+  "held": [
+   "glaive"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the glaive held upright beside him in his right hand, its fang blade above his horns, the left fist on his belly, a wrathful glare",
+   "hurt": "rocked back on his heels, the drake-tooth necklace snapped, the glaive tilted wide in his right hand, the crimson hip cloth torn, a roar of pain",
+   "cry": "feet planted wide, the glaive stamped upright on the ground beside him, the left fist raised to head height, the snout up in a triumphant roar",
+   "kneel": "down on his left knee, the right foot planted, both hands gripping the glaive planted upright before him, the horned head lowered, glaring right",
+   "windup": "feet planted wide, the glaive drawn across his body in both hands, its fang blade upright beside his left shoulder, the spiked tail braced",
+   "attack": "a heavy stride to the right, the glaive swept round in a wide level arc in both hands at full reach, the fang blade leading",
+   "corpse": "slumped dead on his side in a heavy heap, the glaive fallen across his legs, the spiked tail limp, the eyes blank, the jaw slack",
+   "castWindup": "feet planted wide, the glaive held upright before his chest in both hands, its fang blade at head height, about to bring it down",
+   "cast": "a stamping step to the right, the glaive brought straight down in both hands, its fang blade cleaving into the ground at full reach, roaring"
+  },
+  "splash": {
+   "expression": "a triumphant, wrathful roar down at the viewer, the six horns lowered, the molten orange eyes wide with fury",
+   "pose": "a heavy forward stride toward the viewer, the glaive swung up high in both hands along the panel's diagonal, the fang blade over his horns, ready to cleave down on the viewer"
+  }
+ },
+ {
+  "name": "Kobold bell-keeper",
+  "rank": "normal",
+  "archetype": "Support Mage",
+  "held": [
+   "bell staff"
+  ],
+  "poses": {
+   "idle": "feet together under the long robe, the bell staff held upright in his right hand, its drake skull above his head, the left claw raised, a shrill hiss",
+   "hurt": "stumbling back on his left foot, the bell staff swaying, its bells jangling, the robe torn open on the chest, the sash loose, eyes squeezed shut",
+   "cry": "feet apart, the bell staff shaken upright in both fists at head height, the bells swinging, the snout up in a shrill, chanting hiss",
+   "kneel": "down on his right knee, the left foot planted, leaning on the bell staff planted upright beside him, the robe folded round him, glaring right",
+   "windup": "feet apart, the bell staff drawn across his body in both hands, the drake skull beside his left shoulder, the tail stiff, the snout down",
+   "attack": "a hopping step to the right, the bell staff jabbed forward at full reach, the drake skull's jaw snapping at the enemy, the bells swinging",
+   "corpse": "crumpled dead in a small heap of crimson robe, the bell staff fallen across him, the drake skull on the ground, the eyes blank, the tail limp",
+   "castWindup": "feet planted apart, the bell staff held upright before him, both claws gripping it, the snout up, the eyes closed in a chant",
+   "cast": "feet planted apart, the bell staff swung out to the right at full reach and shaken, its bells ringing over the line, the left claw raised"
+  }
+ },
+ {
+  "name": "The High Priest of the Hoard",
+  "rank": "boss",
+  "archetype": "Support Mage",
+  "held": [
+   "gong",
+   "mallet"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the gong's pole held upright in his left hand, the gong hung beside his head, the mallet in his right hand at his belly, a gloating sneer",
+   "hurt": "rocked back on his heels, the vestment torn open wider over his belly, the gong swinging on its pole, the mallet flung wide, a snarl",
+   "cry": "feet planted wide, the gong's pole stamped upright beside him, the mallet raised at head height, the snout up in a booming, gloating chant",
+   "kneel": "down on his left knee, the right foot planted, leaning on the gong's pole planted upright, the mallet across his thigh, glaring right",
+   "windup": "feet planted wide, the gong's pole upright in his left hand, the mallet drawn across his belly to his left hip, the body turned, teeth bared",
+   "attack": "a heavy step to the right, the mallet swung forward in a hooking blow at full reach in his right hand, the gong on its pole held upright",
+   "corpse": "slumped dead on his side in a heavy heap, the gong fallen on its pole beside him, the mallet by his open hand, the eyes blank",
+   "castWindup": "feet planted wide, the gong's pole tilted forward so the gong hangs before his chest, the mallet raised beside it at head height, eyes closed",
+   "cast": "feet planted wide, leaning to the right, the gong on its pole held out toward the right, the mallet striking its face at full reach, chanting"
+  },
+  "splash": {
+   "expression": "a gloating, imperious sneer down at the viewer, the heavy-lidded ember eyes amused, the gold-ringed snout lifted",
+   "pose": "standing broad and planted, belly forward, the gong's pole held upright at his side, the gong framed over his horns, the mallet raised to strike it, a summons aimed at the viewer"
+  }
+ },
+ {
+  "name": "Kobold ash-witch",
+  "rank": "normal",
+  "archetype": "Witch",
+  "held": [
+   "pipe"
+  ],
+  "poses": {
+   "idle": "feet apart, the long pipe held in her right hand with its stem at her lips, the bowl at chest height, the hood up, a cruel, muttering glare",
+   "hurt": "stumbling back on her left foot, the pipe yanked from her lips, the ash-grey shawl torn, the braids flying, a hiss through her teeth",
+   "cry": "feet apart, the pipe raised in her right fist at head height, the left claw spread, spitting a cruel, shrieking curse",
+   "kneel": "down on her right knee, the left foot planted, the pipe cradled in both hands, the tail curled round her, the hood low, glaring right",
+   "windup": "feet apart, the left foot forward, the pipe drawn back across her chest in her right hand, its bowl by her left shoulder, the eyes narrowed",
+   "attack": "a step to the right, the pipe's bowl rapped down at full reach on the enemy like a little club, the tail lashing, the shawl swinging",
+   "corpse": "crumpled dead on her side in a small heap, the pipe fallen from her open hand, its bowl spilled, the tail limp, the eyes blank",
+   "castWindup": "feet together, the pipe's stem at her lips, drawing in deep, the bowl cupped in her left hand at chest height, the eyes half shut",
+   "cast": "feet braced apart, leaning to the right, the pipe held out toward the enemy at full reach, the lips pursed as she blows across its bowl"
+  }
+ },
+ {
+  "name": "The Black Egg Queen",
+  "rank": "boss",
+  "archetype": "Witch",
+  "held": [
+   "egg"
+  ],
+  "poses": {
+   "idle": "feet together, the great black egg cradled in both hands before her belly, its crack turned right, the tail curled round her feet, a cold, venomous smile",
+   "hurt": "rocked back on her heels, the egg hugged to her chest, the gold hip chains snapped, the long hair flying, a hiss",
+   "cry": "feet planted apart, the egg lifted in both hands to head height, the crack turned right, the head tipped back in a cold, venomous laugh",
+   "kneel": "down on one knee, the other foot planted, curled over the egg in her lap, the tail wrapped round it, glaring right over its shell",
+   "windup": "feet apart, the egg tucked in her left arm, the right hand drawn back across her chest, its black claws by her left shoulder, the eyes narrowed",
+   "attack": "a gliding step to the right, the egg in her left arm, the right hand's black-lacquered claws raking out at full reach, the tail lashing",
+   "corpse": "crumpled dead on her side in a narrow heap, curled round the egg, the tail limp across it, the eyes blank, the black lips parted",
+   "castWindup": "feet together, the egg raised before her face in both hands, the crack against her black lips, whispering into it, the eyes half shut",
+   "cast": "feet braced apart, leaning to the right, both arms thrust out at full reach, the egg held before her with its crack turned on the enemy"
+  },
+  "splash": {
+   "expression": "a cold, venomous smile down at the viewer, the violet-red eyes heavy-lidded, the black lips curved",
+   "pose": "a slow sidelong lean toward the viewer, the great black egg raised in both hands beside her face, its crack turned toward the viewer, the black-scaled tail curled round her feet"
+  }
+ },
+ {
+  "name": "Dragonkin wing-shield",
+  "rank": "normal",
+  "archetype": "Paladin",
+  "held": [
+   "shield",
+   "mace"
+  ],
+  "poses": {
+   "idle": "feet apart in bronze sabatons, the wing shield up on her left arm before her chest, the mace held low in her right hand, a scornful glare over the rim",
+   "hurt": "rocked back on her left heel, the wing shield jolted wide, the mace dropped low, the leggings torn below the knee, the short hair flying, a hiss",
+   "cry": "feet planted apart, the wing shield braced before her, the mace raised in her right fist to head height, the chin up in a stern war cry",
+   "kneel": "down on her right knee, the left foot planted, the wing shield set upright on the ground before her, the mace on her thigh, glaring right over the rim",
+   "windup": "feet apart, the wing shield held before her, the mace drawn low beside her right knee, the tail braced, the eyes narrowed over the rim",
+   "attack": "a firm step to the right, the wing shield held tight, the mace swung up from under the shield's point in a rising blow at full reach",
+   "corpse": "crumpled dead on her side in a narrow heap, the wing shield fallen across her body, the mace by her open hand, the tail limp, the eyes blank",
+   "castWindup": "feet planted apart, the wing shield raised before her face, the mace held upright beside its edge, the head bowed, the lips moving in an oath",
+   "cast": "a stride to the right, the wing shield held before her face, the mace levelled straight out at full reach toward the enemy like a pointing hand"
+  }
+ },
+ {
+  "name": "The Brood-Warden",
+  "rank": "boss",
+  "archetype": "Paladin",
+  "held": [
+   "tower shield",
+   "warhammer"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the tower shield set upright on the ground before him on his left arm, the warhammer low in his right hand, an immovable stare over its rim",
+   "hurt": "rocked back on his heels, the tower shield jolted aside, the warhammer swung wide, the tabard torn, the plate straps snapped on his chest, a snarl",
+   "cry": "feet planted wide, the tower shield braced before him, the warhammer raised in his right fist to head height, the snout up in a deep roar",
+   "kneel": "down on his left knee, the right foot planted, leaning into the tower shield planted before him, the warhammer across his thigh, glaring right",
+   "windup": "feet planted wide, the tower shield before him, the warhammer drawn up upright beside his right shoulder, the tail braced, the eyes cold",
+   "attack": "a heavy stride to the right, the tower shield held tight, the warhammer brought round its edge in a crushing level blow at full reach",
+   "corpse": "slumped dead in a heavy heap where he stood, the tower shield fallen over his knees, the warhammer by his open hand, the tail limp, the eyes blank",
+   "castWindup": "feet planted wide, the tower shield drawn in before his chest, the warhammer held low behind it, the head lowered behind its rim, the tail braced",
+   "cast": "a driving charge to the right, feet pounding, the tower shield rammed forward at full reach, his whole weight behind it, the warhammer held low"
+  },
+  "splash": {
+   "expression": "an immovable, contemptuous stare down at the viewer, the bronze-capped horns lowered, the cold amber eyes unmoved",
+   "pose": "planted square behind the tower shield set before him, the warhammer held up at his side over its rim, the thick tail braced, barring the way to the viewer"
+  }
+ },
+ {
+  "name": "Kobold drake-goad",
+  "rank": "normal",
+  "archetype": "Animal Master",
+  "held": [
+   "goad",
+   "drake"
+  ],
+  "poses": {
+   "idle": "feet apart, the goad upright in his right hand, the drake crouched on its chain at his feet in front of him, its head at his chest, a sly glare",
+   "hurt": "stumbling back on his left foot, the goad flung wide, the coat torn open, the drake beside him rearing and hissing on its chain",
+   "cry": "feet apart, the goad raised at head height in his right hand, the drake at his feet rearing on its chain with its jaws open in a roar",
+   "kneel": "down on his right knee, the left foot planted, leaning on the goad, the drake curled at his feet on its chain, glaring right",
+   "windup": "feet apart, the goad held upright, the left hand slipping the drake's chain, the drake crouched low at his feet, coiled to spring",
+   "attack": "the drake lunging to the right at full reach, its jaws snapping, the kobold a step behind it with feet apart, the goad jabbing forward",
+   "corpse": "crumpled dead on his side in a small heap, the goad fallen beside him, the drake slumped by him on its slack chain, its head bowed, the eyes blank",
+   "castWindup": "feet apart, the goad pressed to the drake's flank, the drake crouched beside him, its head drawn back, the throat swelling",
+   "cast": "feet planted apart, the goad pointed at the enemy toward the right, the drake beside him with its neck thrust forward, its jaws gaping wide"
+  }
+ },
+ {
+  "name": "The Drake-Mother",
+  "rank": "boss",
+  "archetype": "Animal Master",
+  "held": [
+   "goad",
+   "drake"
+  ],
+  "poses": {
+   "idle": "feet apart, the goad upright in her right hand, the great drake crouched beside her on its gold chain, wings folded, its neck curled over her, a gloating glare",
+   "hurt": "rocked back on her heels, the goad swung wide, the great drake beside her rearing with wings half raised, the gold chain taut, a hiss",
+   "cry": "feet planted apart, the goad raised at head height, the great drake beside her reared up compact with its wings half raised, both roaring right",
+   "kneel": "down on one knee, the other foot planted, leaning on the goad, the great drake curled round her on its gold chain, its head low over hers, glaring right",
+   "windup": "feet apart, the goad drawn across her chest, the great drake beside her crouched low on its gold chain, its neck coiled back, wings folded",
+   "attack": "feet apart, the goad flung forward toward the right, the great drake lunging past her to the right at full reach, its jaws snapping, the gold chain taut",
+   "corpse": "crumpled dead on her side, the goad fallen from her hand, the great drake slumped beside her on its slack gold chain, its head on her body, the eyes blank",
+   "castWindup": "feet apart, the goad pressed to the great drake's neck, the drake crouched beside her, its head drawn up and back, the chest swelling",
+   "cast": "feet planted apart, the goad aimed toward the right, the great drake beside her with its neck thrust out to the right, the jaws gaping toward the enemy"
+  },
+  "splash": {
+   "expression": "an imperious, gloating glare at the viewer, the slit-pupilled ember eyes narrowed, the chin lifted",
+   "pose": "standing before the great drake as it rears behind her with its wings half spread, the goad pointed at the viewer, her other hand on the drake's gold chain"
+  }
+ }
+]

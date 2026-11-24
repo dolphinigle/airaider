@@ -41,6 +41,8 @@ function playAll(s0: GameState): Played[] {
   return out;
 }
 const beats = (items: QItem[]): StageBeat[] => items.flatMap(x => ('stage' in x ? [x.stage] : []));
+// a walk's setup beats (the next room's foes and curio, placed at the cut: D-1103 point 306) flattened in after it
+const flat = (items: QItem[]): StageBeat[] => beats(items).flatMap(b => (b.t === 'walk' ? [b, ...(b.setup ?? [])] : [b]));
 const uis = (items: QItem[]): UiStep[] => items.flatMap(x => ('ui' in x ? [x.ui] : []));
 const RUNS = [[3, 1], [5, 1], [7, 2], [11, 2], [13, 0], [17, 1]] as const;
 
@@ -52,8 +54,10 @@ describe('the quest player translator (D-1116)', () => {
       const q = s.quest.run!.quest, rooms = new Set(questLocation(q).rooms.map(r => r.slug));
       const b0 = beats(played[0]!.items);
       expect(b0[0]).toMatchObject({ t: 'room', room: nodeRoom(q, 0) });
-      expect(b0[1]).toMatchObject({ t: 'spawn', enter: 'walk' });
-      expect((b0[1] as Extract<StageBeat, { t: 'spawn' }>).actors.map(a => a.id)).toEqual(s.quest.run!.squad);
+      const sq = b0.find((b): b is Extract<StageBeat, { t: 'spawn' }> => b.t === 'spawn' && b.actors.every(a => a.side === 'squad'))!;
+      expect(sq).toMatchObject({ t: 'spawn', enter: 'walk' }); // the squad walks in; the room's foes already stand there (point 306)
+      expect(sq.actors.map(a => a.id)).toEqual(s.quest.run!.squad);
+      expect(b0.slice(0, b0.indexOf(sq)).every(b => b.t !== 'attack')).toBe(true);
       for (const p of played) for (const b of beats(p.items)) if (b.t === 'walk' || b.t === 'room') expect(rooms.has(b.room)).toBe(true);
       for (const [i, p] of played.entries()) { if (i === 0) continue; const walk = beats(p.items).find(b => b.t === 'walk'); if (nodeRoom(q, i) !== nodeRoom(q, i - 1)) expect(walk).toMatchObject({ room: nodeRoom(q, i) }); else expect(walk).toBeUndefined(); }
     }
@@ -64,7 +68,7 @@ describe('the quest player translator (D-1116)', () => {
     for (const { played } of runs) for (const p of played) {
       const node = p.before.quest.run!.quest.nodes[p.before.quest.run!.at]!;
       if (node.kind !== 'fight') continue;
-      const on = new Set(p.before.quest.run!.squad), b = beats(p.items);
+      const on = new Set(p.before.quest.run!.squad), b = flat(p.items);
       for (const x of b) if (x.t === 'spawn') for (const a of x.actors) on.add(a.id);
       const attacks = b.filter((x): x is Extract<StageBeat, { t: 'attack' }> => x.t === 'attack');
       const evActs = p.events.filter((e): e is Extract<GameEvent, { t: 'act' }> => e.t === 'act' && e.hits.some(h => h.to !== e.unit && !h.tags.includes('thorns')));
@@ -84,13 +88,14 @@ describe('the quest player translator (D-1116)', () => {
     expect(acts).toBeGreaterThan(20); expect(kills).toBeGreaterThan(3); expect(crits).toBeGreaterThan(0);
   });
 
-  it('opens a fight with the foes walking in and their battle cry, the boss with its intro and the hoard behind it; a won fight drops coins from the fallen', () => {
+  it('opens a fight with the foes already standing in the room (point 306) and their battle cry, the boss with its intro and the hoard behind it; a won fight drops coins from the fallen', () => {
     let bosses = 0;
     for (const { played } of runs) for (const p of played) {
       const run = p.before.quest.run!, node = run.quest.nodes[run.at]!;
       if (node.kind !== 'fight') continue;
-      const u = uis(p.items), b = beats(p.items);
-      expect(b.some(x => x.t === 'spawn' && x.enter === 'walk' && x.actors.every(a => a.side === 'foe'))).toBe(true);
+      const u = uis(p.items), b = flat(p.items);
+      expect(b.some(x => x.t === 'spawn' && x.enter === 'stand' && x.actors.every(a => a.side === 'foe'))).toBe(true);
+      expect(b.some(x => x.t === 'spawn' && x.enter === 'walk' && x.actors.some(a => a.side === 'foe'))).toBe(false);
       expect(u.some(x => x.t === 'sound' && (x.name === 'cry-man' || x.name === 'cry-monster'))).toBe(true);
       if (node.boss) {
         bosses++;

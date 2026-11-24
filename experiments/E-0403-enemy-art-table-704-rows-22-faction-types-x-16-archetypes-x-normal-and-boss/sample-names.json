@@ -1,0 +1,31 @@
+{
+ "vampires-7": {
+  "name": "vampire duchess duelist",
+  "rim": "blood red (#d8203c)",
+  "fields": {
+   "personality": "elegant, bored, merciless"
+  }
+ },
+ "eldritch-23": {
+  "name": "mantis-like eldritch horror",
+  "rim": "eldritch magenta (#e040ff)",
+  "fields": {
+   "body": "a tall, elegant body on four long slender jointed legs, sleek and gleaming dark, with a narrow waist like a mantis and two great tentacle arms ending in long hooked blades of bone",
+   "personality": "cold, elegant, predatory",
+   "gear": "its own two tentacle arms ending in long hooked bone blades"
+  }
+ },
+ "demons-2": {
+  "name": "demon brute hammerer",
+  "fields": {
+   "personality": "brutal, patient, hungry"
+  }
+ },
+ "spirits-10": {
+  "name": "thorn sprite",
+  "fields": {
+   "personality": "spiteful, quick, prickly",
+   "gear": "its own long sharp thorns held between its fingertips"
+  }
+ }
+}
