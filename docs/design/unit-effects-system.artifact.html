@@ -60,7 +60,7 @@ a { color: var(--info); }
   <h1>Unit Effects System</h1>
   <p class="lede">The machinery behind the <a href="https://claude.ai/artifact/FaG48FXj9XuNG9ZTHj7ajj">Unit Effects</a> goals. It covers what is read from each sprite sheet once, how a fight action becomes a timed beat, how trails, projectiles and impacts are made, how persistent glows follow a unit, and how work uses the same parts. It is built once, for mercs and foes alike, on the existing particle system.</p>
   <nav class="toc" aria-label="Parts">
-    <a href="#overview">1 overview</a><a href="#import">2 import</a><a href="#staging">3 staging</a><a href="#moves">4 moves</a><a href="#beat">5 the beat</a><a href="#trails">6 trails</a><a href="#projectiles">7 projectiles</a><a href="#impacts">8 impacts</a><a href="#attach">9 attachments</a><a href="#shadows">9b shadows</a><a href="#recipes">10 recipes</a><a href="#work">11 work</a><a href="#api">12 interfaces</a><a href="#trial">13 the trial</a>
+    <a href="#overview">1 overview</a><a href="#import">2 import</a><a href="#staging">3 staging</a><a href="#moves">4 moves</a><a href="#beat">5 the beat</a><a href="#trails">6 trails</a><a href="#projectiles">7 projectiles</a><a href="#impacts">8 impacts</a><a href="#attach">9 attachments</a><a href="#shadows">9b shadows</a><a href="#recipes">10 recipes</a><a href="#work">11 work</a><a href="#api">12 interfaces</a><a href="#rest">12b the rest</a><a href="#trial">13 the trial</a>
   </nav>
 </header>
 
@@ -349,7 +349,7 @@ a { color: var(--info); }
   <div class="sec-head"><h2>10. Recipes: everything as data <span class="tag">proposed</span></h2></div>
   <p>The director reads five tables. A recipe is a list of layers from the fixed vocabulary (glow, aura, ring, emitter, tint, pose, ribbon, projectile, burst, wave, cloud, thread, decal, pill, camera), each taking a colour, a size and an anchor. Content adds rows only:</p>
   <div class="scroll"><table><thead><tr><th>Table</th><th>Key</th><th>Gives</th><th>Rows</th></tr></thead><tbody>
-    <tr><td>moves</td><td>delivery × element × weight</td><td>telegraph, release, trail, projectile kind</td><td>9 deliveries × 6 elements, mostly shared (stream replaces breath)</td></tr>
+    <tr><td>moves</td><td>delivery × element × weight</td><td>telegraph, release, trail, projectile kind, sound cues</td><td>9 deliveries × 6 elements, mostly shared (stream replaces breath)</td></tr>
     <tr><td>projectiles</td><td>kind × element</td><td>path, speed, body, trail</td><td>8 kinds</td></tr>
     <tr><td>impacts</td><td>element × outcome × material</td><td>burst, linger, debris, tier</td><td>6 + 10 + 7, combined as layers</td></tr>
     <tr><td>facts</td><td>a setup, timeline or week fact</td><td>attachment or beat layer, priority</td><td>one per mod, state, item, rank</td></tr>
@@ -393,6 +393,17 @@ fx.step(dt); fx.draw(ctx, box, { dark })           // as Particles.emitters
     <li><b>Draw order</b> (point 241): the room, then the room's particles, then each unit's shadow and ground mark, the unit with its tint, its aura and item glow, its body emitters, then the beat's ribbons, projectiles and impacts, then numbers and pills, then the camera.</li>
     <li><b>Quality</b> (FT-031): Low, Medium and High scale particle counts, ribbon segments, bloom and decals. They never change which facts show or the beat's timing.</li>
     <li><b>Text parity.</b> Every beat already writes its log line; every attachment has its pill and tip. Nothing is told only by an effect.</li>
+  </ul>
+</section>
+
+<section id="rest">
+  <div class="sec-head"><h2>12b. The rest <span class="tag">proposed</span></h2></div>
+  <ul class="rules">
+    <li><b>Sound.</b> Every recipe layer can name a sound cue, so the same five tables drive sound: a swing whoosh on the release, a launch twang or blast, the impact by element and material (a fire whump, a metal clang, a wet hit), a crit or weak sting, a stream's roar for its length, a status's arrival. The cues come from the free packs (point 192). Volume and pitch vary a little on each play so repeated hits don't sound identical.</li>
+    <li><b>Game speed and skipping.</b> At 2× and 4× the beat's phases shrink with the clock, but the telegraph never drops below 90 ms and the impact always plays, so a fast fight still reads. Skip jumps to the result and plays no effects.</li>
+    <li><b>Skill checks at curios.</b> A merc's skill check at a curio plays its work frames as a work beat: the trail if its tool swings, the impact at the curio with the curio's material (a lock clicks, a crate splinters, a vein throws rock chips), then the curio's opened state with its own particles.</li>
+    <li><b>Crowded moments.</b> A scene has a particle budget (by the quality setting). When a big beat needs more, the oldest linger effects and the ambient emitters thin first; the current beat's impact never thins. Units that overlap draw by depth, back rank first, and a beat's actors are lifted to the front for the beat.</li>
+    <li><b>Readable without colour.</b> Each element also differs in motion and shape, not only in colour: fire rises and flickers, frost falls and spreads, storm jumps in jagged lines, dark draws inward, spirit drifts, physical is short and sharp. A player who can't tell the colours apart can still tell the elements apart, and the tag and pill name them.</li>
   </ul>
 </section>
 

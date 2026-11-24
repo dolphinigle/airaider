@@ -87809,5 +87809,45 @@
    "total_tokens": 1756
   },
   "cost": 0.01301
+ },
+ {
+  "at": "2026-11-24T06:24:04.963Z",
+  "round": "bulk",
+  "tag": "stronghold/slavers/sheet-caged-pit-fighter",
+  "batch": "batch_6b050f5a75c48190a40a4b4f07c27ef3",
+  "usage": {
+   "input_tokens": 1128,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 616
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1756
+  },
+  "cost": 0.01301
+ },
+ {
+  "at": "2026-11-24T06:24:04.970Z",
+  "round": "bulk",
+  "tag": "stronghold/slavers/sheet-clerk-of-the-tally-of-names",
+  "batch": "batch_6b050f5a75c48190a40a4b4f07c27ef3",
+  "usage": {
+   "input_tokens": 1130,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 618
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1758
+  },
+  "cost": 0.01301
  }
 ]
