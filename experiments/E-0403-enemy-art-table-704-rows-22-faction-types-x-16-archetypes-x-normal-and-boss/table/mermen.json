@@ -1,0 +1,1254 @@
+[
+ {
+  "type": "Mermen",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Shield-claw crab",
+  "member": "krakens and sea beasts",
+  "people": false,
+  "race": "giant crab",
+  "gender": "none",
+  "height_cm": 140,
+  "build": "armoured",
+  "body": "a giant crab as wide as a cart, a thick barnacled coral-red shell, one claw grown huge and flat like a tower shield held before it, the other small and sharp, eight armoured legs",
+  "face": "two black eyes on short stalks above a mouth of working plates",
+  "expression": "a braced, sideways menace, the shield-claw raised",
+  "archetype_family": "territorial brute",
+  "twist": "holds its great claw before the reef's mouth and lets nothing past at low tide",
+  "personality": "stubborn, armoured, unafraid",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "barnacles and a broken harpoon head stuck in the shield-claw",
+  "gear": "its shield-flat great claw",
+  "item": "natural (claw) · the claw slams",
+  "colors": [
+   [
+    "coral",
+    "#e0705a"
+   ],
+   [
+    "shell dark",
+    "#6a2a1a"
+   ],
+   [
+    "barnacle white",
+    "#e0dcd0"
+   ]
+  ],
+  "look": "A fearsome armoured crab with a broad, shielded silhouette and real weight, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Breakwater",
+  "member": "humanoid merfolk and sharkfolk",
+  "people": true,
+  "race": "merfolk",
+  "gender": "man",
+  "height_cm": 260,
+  "build": "bara",
+  "body": "a towering bara merman, a massive chest and shoulders, thick arms, deep sea-green skin with darker teal scales over the shoulders and down the spine, gill slits on the neck, fins along the forearms and calves, webbed hands and feet",
+  "face": "a rugged, handsome merman face, sea-green skin, a heavy jaw, frilled fin-ears, deep gold eyes, a short beard and long hair like dark kelp",
+  "expression": "an immovable, contemptuous glare",
+  "archetype_family": "zealot",
+  "twist": "stands on the harbour wall for the drowned god at every high tide and has never let a ship pass in or out",
+  "personality": "stoic, enormous, unmovable as the sea wall",
+  "clothing_family": "armored",
+  "clothes": "a breastplate of overlapping turtle-scute plates, pauldrons of giant barnacled shell, a wide belt of sunken gold, a short sea-green loin wrap over fitted sharkskin breeches",
+  "details": "barnacles grown on his pauldrons, a ring of sunken gold through one fin-ear",
+  "gear": "a giant clam shell as tall as a man on his left arm and a heavy coral-headed club in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "sea green",
+    "#2f8a7a"
+   ],
+   [
+    "sunken gold",
+    "#c8a03a"
+   ],
+   [
+    "shell grey",
+    "#8a8a80"
+   ]
+  ],
+  "signature": "a whole giant clam shell as tall as a man for a shield",
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Hammerhead anchor-swinger",
+  "member": "humanoid merfolk and sharkfolk",
+  "people": true,
+  "race": "sharkfolk",
+  "gender": "man",
+  "height_cm": 215,
+  "build": "bara",
+  "body": "a huge anthro hammerhead shark man, a bara build, a broad heavy chest and thick arms, smooth grey sharkskin with a pale cream belly and chest, a tall dorsal fin on the back, a shark's tail",
+  "face": "a hammerhead shark's head, the wide flat hammer with a dark eye at each end, a mouth of rows of white teeth",
+  "expression": "a menacing, toothy glare",
+  "archetype_family": "sadist",
+  "twist": "swings a ship's anchor on a chain and drags whatever it hooks into the surf",
+  "personality": "blunt, heavy, slow to tire",
+  "clothing_family": "revealing",
+  "clothes": "a bare chest, a crossed rope harness, a wide belt of tarred rope, fitted dark sealskin breeches, bare webbed feet",
+  "details": "a rope burn scar round one forearm, iron rings through the hammer's edge",
+  "gear": "a heavy iron ship's anchor on a short chain, swung in both hands",
+  "item": "haft: the anchor",
+  "colors": [
+   [
+    "shark grey",
+    "#7a8088"
+   ],
+   [
+    "deep teal",
+    "#1f5a6a"
+   ],
+   [
+    "rope tan",
+    "#b89a6a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Great White",
+  "member": "humanoid merfolk and sharkfolk",
+  "people": true,
+  "race": "sharkfolk",
+  "gender": "man",
+  "height_cm": 285,
+  "build": "musclegut",
+  "body": "a colossal anthro great white shark man, a musclegut build, a thick round belly over a huge muscled frame, slate-grey sharkskin over a white chest and belly, a great dorsal fin, a heavy shark's tail",
+  "face": "a great white shark's head, black eyes, a long snout, a jaw of jagged white teeth, old scars across the snout",
+  "expression": "a triumphant, terrifying jaws-open roar",
+  "archetype_family": "glutton for power",
+  "twist": "ate the old shark-king and swims under every war fleet to see which side pays better",
+  "personality": "greedy, booming, fears nothing in the sea",
+  "clothing_family": "revealing",
+  "clothes": "a bare chest and belly, a mantle of a giant squid's skin on his shoulders, a belt of sunken gold coins, fitted sharkskin breeches",
+  "details": "a crown of jagged shark teeth set in sunken gold, gold rings in the gill slits",
+  "gear": "a colossal anchor from a sunken warship, encrusted with coral, swung in both hands",
+  "item": "haft: the anchor",
+  "colors": [
+   [
+    "slate",
+    "#4a5058"
+   ],
+   [
+    "shark white",
+    "#f0f0ec"
+   ],
+   [
+    "sunken gold",
+    "#c8a03a"
+   ]
+  ],
+  "signature": "a warship's coral-crusted anchor and a crown of shark teeth",
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Reef moray",
+  "member": "krakens and sea beasts",
+  "people": false,
+  "race": "moray eel",
+  "gender": "none",
+  "height_cm": 130,
+  "build": "serpentine",
+  "body": "a giant moray eel rising from coils on the sand, a long thick body of mottled sea-green and gold, a dark ridge fin along its back",
+  "face": "a long head, narrow cold eyes, a gaping jaw full of long hooked fangs",
+  "expression": "a cold, hungry strike-pose, the jaw agape",
+  "archetype_family": "territorial brute",
+  "twist": "waits in the wreck's hatch for whoever comes to loot it, and strikes twice",
+  "personality": "patient, quick, never lets go",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "gold coins from the wreck caught in its coils",
+  "gear": "its hooked fangs, struck in quick double bites",
+  "item": "natural (maw) · the fangs strike",
+  "colors": [
+   [
+    "sea green",
+    "#2f8a7a"
+   ],
+   [
+    "moray gold",
+    "#b8a040"
+   ],
+   [
+    "dark olive",
+    "#2a3a2a"
+   ]
+  ],
+  "look": "A sleek, deadly sea serpent with a long, coiled striking silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Red Tide",
+  "member": "humanoid merfolk and sharkfolk",
+  "people": true,
+  "race": "merfolk",
+  "gender": "woman",
+  "height_cm": 200,
+  "build": "athletic",
+  "body": "an athletic mermaid, toned arms and stomach, long strong legs, coral-pink skin with crimson scales at the hips and along the spine, gill slits on the neck, fins along the forearms and calves",
+  "face": "a striking mermaid face, coral-pink skin, frilled crimson fin-ears, narrow golden eyes, sharp cheekbones, long crimson hair",
+  "expression": "a vicious, bloodthirsty snarl",
+  "archetype_family": "butcher",
+  "twist": "comes in on the tide with the reef's sharks and leaves the beach red behind her",
+  "personality": "wild, bloodthirsty, fast",
+  "clothing_family": "skimpy",
+  "clothes": "a top of crimson scale plates on coral cords that fully covers the bust, a short wrap of red sea silk at the hips, coral cuffs",
+  "details": "crimson streaks of shark-tooth tattoos down her arms",
+  "gear": "two curved blades of serrated shark teeth set in whalebone, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "coral",
+    "#e0705a"
+   ],
+   [
+    "crimson",
+    "#a01a2a"
+   ],
+   [
+    "pearl",
+    "#e8e4d8"
+   ]
+  ],
+  "signature": "blades of a great shark's teeth and a red tide of scale tattoos",
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Trident merman",
+  "member": "humanoid merfolk and sharkfolk",
+  "people": true,
+  "race": "merfolk",
+  "gender": "man",
+  "height_cm": 192,
+  "build": "hunk",
+  "body": "a tall hunk merman, a broad chest and narrow waist, pale blue-green skin with silver scales on the shoulders and hips, gill slits on the neck, small fins on the forearms, webbed hands",
+  "face": "a handsome merman face, pale blue-green skin, frilled silver fin-ears, sea-blue eyes, a straight nose, long silver-blue hair tied back",
+  "expression": "a cold, haughty glare",
+  "archetype_family": "cold killer",
+  "twist": "spears fishermen from under their own boats and keeps their nets as trophies",
+  "personality": "proud, cold, contemptuous of land folk",
+  "clothing_family": "military",
+  "clothes": "a sleeveless sea-green coat with pearl buttons and sunken gold epaulettes, fitted dark sharkskin breeches, bare webbed feet",
+  "details": "a pearl earring, a fishing net knotted at his belt",
+  "gear": "a steel trident with barbed tines",
+  "item": "haft: the trident tines",
+  "colors": [
+   [
+    "deep teal",
+    "#1f5a6a"
+   ],
+   [
+    "pearl",
+    "#e8e4d8"
+   ],
+   [
+    "silver blue",
+    "#8aa8c0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Tide Champion",
+  "member": "humanoid merfolk and sharkfolk",
+  "people": true,
+  "race": "merfolk",
+  "gender": "man",
+  "height_cm": 245,
+  "build": "hunk",
+  "body": "a towering hunk merman, a powerful broad chest and narrow waist, deep blue skin with sunken-gold scales over the shoulders and thighs, gill slits, long sweeping fins on the forearms and calves",
+  "face": "a proud, handsome merman face, deep blue skin, long golden fin-ears, piercing pale gold eyes, a strong jaw, long white hair streaming back",
+  "expression": "an imperious, wrathful glare",
+  "archetype_family": "fanatic",
+  "twist": "won the old sea-king his trident back in a duel and drowns any merman who will not kneel to the king",
+  "personality": "fervent, proud, merciless",
+  "clothing_family": "armored",
+  "clothes": "a breastplate of sunken gold shaped like scales, a short cape of deep blue sea silk, gold greaves, a white loin wrap over fitted breeches",
+  "details": "a crown of white coral, pearls set in his fins",
+  "gear": "a great sunken-gold trident taller than he is",
+  "item": "haft: the trident tines",
+  "colors": [
+   [
+    "sunken gold",
+    "#c8a03a"
+   ],
+   [
+    "deep blue",
+    "#1a3a6a"
+   ],
+   [
+    "coral white",
+    "#f0e8e0"
+   ]
+  ],
+  "signature": "the sea-king's gold trident and a crown of white coral",
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Harpoon-gunner",
+  "member": "humanoid merfolk and sharkfolk",
+  "people": true,
+  "race": "merfolk",
+  "gender": "man",
+  "height_cm": 188,
+  "build": "lean",
+  "body": "a lean, long-limbed merman, a wiry chest, dark teal skin with black-banded scales like a barracuda's along the arms and flanks, gill slits, sharp fins on the forearms",
+  "face": "a sharp merman face, dark teal skin, slicked-back black fin-ears, narrow silver eyes, a hawkish nose, short black hair",
+  "expression": "a patient, predatory stare down the harpoon",
+  "archetype_family": "savage",
+  "twist": "shoots whalers off their own decks from the waves, three hundred paces out",
+  "personality": "silent, patient, ruthless",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted sleeveless sharkskin jerkin, fitted sharkskin breeches, a belt of harpoon heads",
+  "details": "a scar across one gill, a whale-tooth necklace",
+  "gear": "a long harpoon launcher of whalebone and brass, its spring wound tight, a quiver of iron harpoons",
+  "item": "launcher (harpoon gun)",
+  "colors": [
+   [
+    "deep teal",
+    "#1f5a6a"
+   ],
+   [
+    "black band",
+    "#1a1a20"
+   ],
+   [
+    "brass",
+    "#b08a3a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Thunderclaw",
+  "member": "krakens and sea beasts",
+  "people": false,
+  "race": "pistol shrimp",
+  "gender": "none",
+  "height_cm": 230,
+  "build": "armoured",
+  "body": "a colossal pistol shrimp standing high on armoured legs, a coral-red and pearl-banded shell, a long fanned tail, one claw grown enormous, as big as its whole body, held cocked",
+  "face": "a long armoured head with two black eyes under a hooded shell, long whip feelers",
+  "expression": "a dead-still aim, the great claw cocked",
+  "archetype_family": "apex predator",
+  "twist": "snaps its great claw shut and the shock kills a man a hundred paces off",
+  "personality": "patient, territorial, lethal",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "barnacles on its claw, a cracked ship's bell caught on one leg",
+  "gear": "its one enormous snapping claw",
+  "item": "natural (claw) · fires from the claw",
+  "colors": [
+   [
+    "pearl",
+    "#e8e4d8"
+   ],
+   [
+    "shrimp blue",
+    "#3a6aa8"
+   ],
+   [
+    "brass",
+    "#a07a30"
+   ]
+  ],
+  "look": "A cool, terrifying armoured shrimp with a striking, great-clawed silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "cool",
+  "signature": "a claw as big as its whole body, whose snap kills at a hundred paces",
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Whalebone archeress",
+  "member": "humanoid merfolk and sharkfolk",
+  "people": true,
+  "race": "merfolk",
+  "gender": "woman",
+  "height_cm": 175,
+  "build": "curvy",
+  "body": "a curvy mermaid, a full bust and hips, light aqua skin with pearly scales on the hips and shoulders, gill slits on the neck, small fins on the forearms and calves",
+  "face": "a pretty, sharp mermaid face, light aqua skin, frilled pale fin-ears, large sea-green eyes, a pointed chin, long wavy teal hair",
+  "expression": "a cold, narrow-eyed aim",
+  "archetype_family": "cold killer",
+  "twist": "shoots from the surf at whoever walks the beach, and the sea takes the bodies",
+  "personality": "aloof, quick, unbothered",
+  "clothing_family": "revealing",
+  "clothes": "a top of woven kelp and pearls that fully covers the bust, a low-slung wrap of sea silk at the hips, pearl anklets",
+  "details": "pearls woven into her hair",
+  "gear": "a short recurve bow of whalebone and a quiver of arrows tipped with fish spines",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "sea green",
+    "#2f8a7a"
+   ],
+   [
+    "pearl",
+    "#e8e4d8"
+   ],
+   [
+    "aqua",
+    "#7ad0d0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Lionfish",
+  "member": "humanoid merfolk and sharkfolk",
+  "people": true,
+  "race": "merfolk",
+  "gender": "woman",
+  "height_cm": 215,
+  "build": "voluptuous",
+  "body": "a voluptuous mermaid, a full bust, a narrow waist and wide hips, cream skin banded with coral and maroon stripes like a lionfish, long feathered venomous spine-fins fanning from her shoulders, forearms and back",
+  "face": "a beautiful, haughty face, cream skin with maroon stripes, dark red eyes, full lips, a mane of long striped spine-fins for hair",
+  "expression": "a mocking, cruel smile",
+  "archetype_family": "sadist",
+  "twist": "fires the venom spines of her own fins in quick volleys and watches the fever take them",
+  "personality": "vain, venomous, enjoys the dying",
+  "clothing_family": "skimpy",
+  "clothes": "a bodice of maroon scale plates that fully covers the bust, a short skirt of hanging fin-strips, coral bracelets",
+  "details": "long striped spine-fins fanned like a crown",
+  "gear": "her own venomous spine-fins, loosed in quick volleys",
+  "item": "natural (spine-fins) · loosed from the fins",
+  "colors": [
+   [
+    "sunken gold",
+    "#c8a03a"
+   ],
+   [
+    "maroon",
+    "#6a1a2a"
+   ],
+   [
+    "cream",
+    "#f0e4d0"
+   ]
+  ],
+  "signature": "a crown and mantle of venomous lionfish spine-fins",
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Net-and-spear merman",
+  "member": "humanoid merfolk and sharkfolk",
+  "people": true,
+  "race": "merfolk",
+  "gender": "man",
+  "height_cm": 190,
+  "build": "bear",
+  "body": "a heavy bear merman, a thick barrel chest and belly, massive arms, mottled brown-green skin with dark scales across the back, gill slits, broad webbed hands",
+  "face": "a broad, rugged merman face, mottled skin, short dark fin-ears, small amber eyes, a thick beard like dark weed",
+  "expression": "a mocking sneer, the net swinging",
+  "archetype_family": "brute",
+  "twist": "throws his weighted net first and his spear second, and has never needed a third",
+  "personality": "crude, strong, patient as a fisherman",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a sleeveless coat of tarred sailcloth, a wide rope belt, fitted breeches, bare webbed feet",
+  "details": "lead weights strung at his belt, fish-hooks in his beard",
+  "gear": "a weighted net of tarred rope held ready in his left hand and a short barbed throwing spear in his right",
+  "item": "thrown (net + spear)",
+  "colors": [
+   [
+    "weed brown",
+    "#5a5030"
+   ],
+   [
+    "deep teal",
+    "#1f5a6a"
+   ],
+   [
+    "tar black",
+    "#1a1816"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Wreck-Thrower",
+  "member": "krakens and sea beasts",
+  "people": false,
+  "race": "kraken spawn",
+  "gender": "none",
+  "height_cm": 290,
+  "build": "tentacled",
+  "body": "a kraken spawn as big as a house, a domed mantle of deep red-purple skin, eight thick sucker-lined tentacles, four of them raised high gripping barrels, spars and a ship's figurehead to hurl",
+  "face": "two huge gold eyes with dark bar pupils under the mantle, a hidden beak",
+  "expression": "a terrifying rise, the tentacles raised to throw",
+  "archetype_family": "devourer",
+  "twist": "pulls ships apart for the sailors and throws the wreckage at whoever comes to help",
+  "personality": "hungry, strong, patient as the deep",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "barnacles along its tentacles, a snapped mast in its grip",
+  "gear": "barrels, spars and a ship's figurehead held up in its tentacles to throw",
+  "item": "thrown (wreckage)",
+  "colors": [
+   [
+    "kraken purple",
+    "#5a2a4a"
+   ],
+   [
+    "sunken gold",
+    "#c8a03a"
+   ],
+   [
+    "wreck brown",
+    "#6a4a2a"
+   ]
+  ],
+  "look": "A terrifying giant sea beast with a huge, tentacled silhouette and real weight, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a ship's figurehead and wreckage hurled by tentacles thick as trees",
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Ink squid",
+  "member": "krakens and sea beasts",
+  "people": false,
+  "race": "giant squid",
+  "gender": "none",
+  "height_cm": 160,
+  "build": "tentacled",
+  "body": "a giant squid as long as a boat, standing on its arms, a long pearl-white mantle with deep teal speckles, eight arms and two long tentacles, one curled round a black ink sac it tore from itself",
+  "face": "two big dark eyes with pearl rims on the sides of its head",
+  "expression": "a cold, alien stare, the ink sac raised",
+  "archetype_family": "cunning stalker",
+  "twist": "hurls its own ink in black clouds that burn the eyes, then takes whoever stumbles",
+  "personality": "clever, cold, opportunistic",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "scars of sucker rings from a bigger kraken",
+  "gear": "its own black ink sacs, thrown",
+  "item": "thrown (ink sac)",
+  "colors": [
+   [
+    "pearl",
+    "#e8e4d8"
+   ],
+   [
+    "deep teal",
+    "#1f5a6a"
+   ],
+   [
+    "ink black",
+    "#101014"
+   ]
+  ],
+  "look": "A cool, eerie giant squid with a long, tentacled silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Poison Pearl",
+  "member": "humanoid merfolk and sharkfolk",
+  "people": true,
+  "race": "merfolk",
+  "gender": "woman",
+  "height_cm": 215,
+  "build": "curvy",
+  "body": "a curvy mermaid, a full bust and wide hips, pale gold-green skin with spotted yellow scales like a pufferfish on the hips and shoulders, gill slits, small spiny fins on the forearms",
+  "face": "a sly, beautiful mermaid face, pale gold-green skin, spiny fin-ears, heavy-lidded amber eyes, glossy lips, long sea-green hair coiled with pearls",
+  "expression": "a cold, appraising stare",
+  "archetype_family": "cold killer",
+  "twist": "seeds the oyster beds with her venom pearls, and the divers who find them never surface",
+  "personality": "sly, mercenary, cold as the deep",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted gown of sea-green silk that fully covers the bust, split to the thigh, a belt of glass pearl-flasks, gold anklets",
+  "details": "a pufferfish-spine comb in her hair",
+  "gear": "a glass pearl of pufferfish venom held up to throw and a belt of more",
+  "item": "thrown (venom pearl)",
+  "colors": [
+   [
+    "sunken gold",
+    "#c8a03a"
+   ],
+   [
+    "sea green",
+    "#2f8a7a"
+   ],
+   [
+    "venom yellow",
+    "#e0d040"
+   ]
+  ],
+  "signature": "a belt of glass pearls brewed with pufferfish venom",
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Lantern angler",
+  "member": "krakens and sea beasts",
+  "people": false,
+  "race": "anglerfish",
+  "gender": "none",
+  "height_cm": 130,
+  "build": "heavy-jawed",
+  "body": "a deep-sea anglerfish horror heaving itself along on thick fin-limbs, a sleek black body, a long fishing rod of spine arching from its brow with a glowing pale lure at its tip",
+  "face": "a huge wide jaw of long needle fangs, two small cold pale eyes",
+  "expression": "an eerie, motionless lure, the jaw half open",
+  "archetype_family": "devourer",
+  "twist": "dangles its lure in the dark of the sea cave and men walk to it without knowing why",
+  "personality": "patient, silent, hypnotic",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a gloss of deep-sea slime on its black hide",
+  "gear": "its glowing lure",
+  "item": "natural (lure) · casts from the lure",
+  "colors": [
+   [
+    "abyss black",
+    "#101418"
+   ],
+   [
+    "deep teal",
+    "#1f5a6a"
+   ],
+   [
+    "lure white",
+    "#e8f4f0"
+   ]
+  ],
+  "look": "A terrifying, sleek deep-sea predator with a strong silhouette, a long fanged jaw and a glowing lure, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Siren of the Rocks",
+  "member": "humanoid merfolk and sharkfolk",
+  "people": true,
+  "race": "merfolk",
+  "gender": "woman",
+  "height_cm": 220,
+  "build": "slender",
+  "body": "a tall slender mermaid, long legs and a narrow waist, pale pearl skin with iridescent blue-violet scales at the hips and shoulders, gill slits, long translucent fins sweeping from the forearms and calves",
+  "face": "a beautiful, cold mermaid face, pearl skin, long translucent fin-ears, wide sea-grey eyes, dark lips, long silver hair to her knees",
+  "expression": "a cold, merciless gaze, lips parted to sing",
+  "archetype_family": "sadist",
+  "twist": "has drowned a whole fleet with one song and wants the admirals of every fleet next",
+  "personality": "proud, cold, insatiable",
+  "clothing_family": "revealing",
+  "clothes": "a bodice of pearl strands and silver scale that fully covers the bust, a long skirt of sheer sea silk split to the hip, a pearl circlet",
+  "details": "a necklace of drowned sailors' rings",
+  "gear": "her own voice, and a silver comb set with a great black pearl held in her hand",
+  "item": "focus (comb) · casts from her voice and the black pearl",
+  "colors": [
+   [
+    "pearl",
+    "#e8e4d8"
+   ],
+   [
+    "sea violet",
+    "#5a4a8a"
+   ],
+   [
+    "silver",
+    "#b0b8c0"
+   ]
+  ],
+  "signature": "a song that drowned a fleet and a necklace of its sailors' rings",
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Man-o'-war",
+  "member": "krakens and sea beasts",
+  "people": false,
+  "race": "giant jellyfish",
+  "gender": "none",
+  "height_cm": 170,
+  "build": "drifting",
+  "body": "a giant jellyfish drifting upright above the sand, a tall translucent blue-violet float like a crested sail, a curtain of long trailing tentacles beneath it reaching the ground",
+  "face": "no face: a dark knot of organs inside the float watches like an eye",
+  "expression": "an eerie, drifting menace",
+  "archetype_family": "hive mind",
+  "twist": "is not one beast but a colony, and every tentacle stings the whole line at once",
+  "personality": "mindless, drifting, everywhere at once",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "small fish caught dead in its tentacles",
+  "gear": "its curtain of stinging tentacles",
+  "item": "natural (tentacles) · casts from the trailing tentacles",
+  "colors": [
+   [
+    "float violet",
+    "#7a6ab8"
+   ],
+   [
+    "deep teal",
+    "#1f5a6a"
+   ],
+   [
+    "tentacle pink",
+    "#d888b8"
+   ]
+  ],
+  "look": "A cool, eerie, beautiful giant jellyfish with a tall, sail-crested silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Kraken",
+  "member": "krakens and sea beasts",
+  "people": false,
+  "race": "kraken",
+  "gender": "none",
+  "height_cm": 440,
+  "build": "colossal",
+  "body": "a colossal kraken risen from the sea, a vast domed mantle of deep red-brown skin streaked with darker veins, a forest of huge sucker-lined tentacles thrashing around it, one wrapped round a broken mast",
+  "face": "two enormous gold eyes with bar-shaped pupils under the mantle's brow, a great hooked beak",
+  "expression": "a majestic, terrifying rise, every tentacle lifted to crash down",
+  "archetype_family": "apex predator",
+  "twist": "has sunk the fleets of three kings and the merfolk call it their god",
+  "personality": "vast, ancient, utterly merciless",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "barnacles and sunken gold chains wound round its tentacles, a broken mast in its grip",
+  "gear": "its forest of tentacles crashing down on the whole line",
+  "item": "natural (tentacles) · casts from the tentacles",
+  "colors": [
+   [
+    "kraken red",
+    "#6a2a20"
+   ],
+   [
+    "sunken gold",
+    "#c8a03a"
+   ],
+   [
+    "abyss",
+    "#14202a"
+   ]
+  ],
+  "look": "A majestic, terrifying colossus of the deep with a huge, tentacled silhouette and real weight, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a forest of tentacles each thick as a mast, three kings' fleets beneath it",
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Coral-wand mermaid",
+  "member": "humanoid merfolk and sharkfolk",
+  "people": true,
+  "race": "merfolk",
+  "gender": "woman",
+  "height_cm": 172,
+  "build": "slender",
+  "body": "a slender mermaid, long legs and a narrow waist, deep teal skin with gold scales at the hips, gill slits, small fins on the forearms",
+  "face": "a sharp, aloof mermaid face, deep teal skin, frilled gold fin-ears, narrow pale aqua eyes, a small mouth, short white hair",
+  "expression": "a cold, pitiless glare",
+  "archetype_family": "zealot",
+  "twist": "believes the drowned god speaks through her wand and points it only where it tells her",
+  "personality": "devout, cold, unhesitating",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a high-necked fitted bodysuit of sea-green scale-patterned silk, a short cape of white sea silk, gold arm rings",
+  "details": "a white coral circlet, a tattoo of a kraken's eye on her palm",
+  "gear": "a great white pearl held in an open clam shell in her palms",
+  "item": "focus (pearl) · casts from the pearl",
+  "colors": [
+   [
+    "deep teal",
+    "#1f5a6a"
+   ],
+   [
+    "coral red",
+    "#c84a3a"
+   ],
+   [
+    "white",
+    "#f0f0ec"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Tide Serpent",
+  "member": "krakens and sea beasts",
+  "people": false,
+  "race": "sea serpent",
+  "gender": "none",
+  "height_cm": 380,
+  "build": "serpentine",
+  "body": "a colossal sea serpent rearing from its coils, a long body of sea-green scales with a pale pearl belly, a tall frilled dorsal crest from head to tail, two long fins near the head",
+  "face": "a long, sleek dragon-like head, two narrow pale gold eyes with slit pupils, a crest of fins swept back like horns, a jaw of long fangs",
+  "expression": "a majestic, cold stare, the jaw opening",
+  "archetype_family": "apex predator",
+  "twist": "rears over a ship's deck and picks one sailor out of the crew to strike",
+  "personality": "proud, cold, exact",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a broken harpoon healed into its coils",
+  "gear": "its jaw, which looses a single crushing jet of sea water",
+  "item": "natural (maw) · casts from the maw",
+  "colors": [
+   [
+    "sea green",
+    "#2f8a7a"
+   ],
+   [
+    "pearl belly",
+    "#e8e4d8"
+   ],
+   [
+    "fin gold",
+    "#d0a840"
+   ]
+  ],
+  "look": "A majestic, stunning sea serpent with a tall, coiled, crested silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "cool",
+  "signature": "a crest of fins from head to tail on a serpent taller than a mast",
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Sawfin sharkman",
+  "member": "humanoid merfolk and sharkfolk",
+  "people": true,
+  "race": "sharkfolk",
+  "gender": "man",
+  "height_cm": 200,
+  "build": "hunk",
+  "body": "a tall anthro shark man, a hunk build, a broad chest and narrow waist, blue-grey sharkskin with a pale chest, a dorsal fin, a shark's tail",
+  "face": "a sleek blacktip shark's head, black eyes, a long snout tipped dark, a jaw of white serrated teeth",
+  "expression": "a cold, cutting glare",
+  "archetype_family": "mocking duelist",
+  "twist": "tore the bill off a great sawfish and fights with it still dripping",
+  "personality": "cocky, quick, taunts his prey",
+  "clothing_family": "revealing",
+  "clothes": "a bare chest, a single sharkskin shoulder guard, a wide rope belt, fitted dark breeches",
+  "details": "black-tipped fins, a coral bead on his tail",
+  "gear": "a long sawfish bill set in a whalebone hilt, its teeth running down both edges",
+  "item": "blade: the saw glows",
+  "colors": [
+   [
+    "shark blue",
+    "#5a7088"
+   ],
+   [
+    "coral",
+    "#e0705a"
+   ],
+   [
+    "whalebone",
+    "#e8dcc0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Tiger of the Reef",
+  "member": "humanoid merfolk and sharkfolk",
+  "people": true,
+  "race": "sharkfolk",
+  "gender": "man",
+  "height_cm": 265,
+  "build": "bara",
+  "body": "a colossal anthro tiger shark man, a bara build, a massive chest and arms, grey-brown sharkskin banded with dark tiger stripes, a pale chest, a great dorsal fin, a heavy tail",
+  "face": "a broad tiger shark's head, black eyes, a blunt snout, jaws of hooked serrated teeth",
+  "expression": "a wrathful, jaws-open roar",
+  "archetype_family": "glutton for power",
+  "twist": "eats whatever he kills, armour and all, and has never been seen to sleep",
+  "personality": "ravenous, wrathful, wants the whole reef",
+  "clothing_family": "armored",
+  "clothes": "plates of a giant turtle's shell strapped to his chest and shoulders, sunken gold bracers, fitted sharkskin breeches",
+  "details": "tiger stripes across his chest, rusted armour buckles in his teeth",
+  "gear": "a great two-handed blade of a giant sawfish's bill set in sunken gold",
+  "item": "blade: the saw glows",
+  "colors": [
+   [
+    "tiger brown",
+    "#6a5a40"
+   ],
+   [
+    "sunken gold",
+    "#c8a03a"
+   ],
+   [
+    "stripe dark",
+    "#2a2a24"
+   ]
+  ],
+  "signature": "a giant sawfish's bill as a greatsword and turtle-shell armour",
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Sharkskin drummer",
+  "member": "humanoid merfolk and sharkfolk",
+  "people": true,
+  "race": "merfolk",
+  "gender": "man",
+  "height_cm": 190,
+  "build": "musclegut",
+  "body": "a stocky musclegut merman, a thick round belly over a strong frame, olive-green skin with bronze scales on the shoulders, gill slits, broad webbed hands",
+  "face": "a broad merman face, olive-green skin, short frilled fin-ears, deep-set amber eyes, a wide mouth, a shaved head with a crest of fins",
+  "expression": "a fierce, rhythmic snarl",
+  "archetype_family": "savage",
+  "twist": "beats the drowned god's tide-rhythm on his drum and swears the waves come in on it",
+  "personality": "loud, wild, tireless",
+  "clothing_family": "revealing",
+  "clothes": "a bare chest and belly, a sash of sea silk across the chest, a wide belt of shells, fitted sealskin breeches",
+  "details": "shell rattles at his ankles, scale-shaped tattoos on his belly",
+  "gear": "a deep drum of stretched sharkskin on a whalebone frame, beaten with two whale-rib sticks",
+  "item": "focus (drum) · casts from the drum",
+  "colors": [
+   [
+    "olive green",
+    "#5a6a3a"
+   ],
+   [
+    "sunken gold",
+    "#c8a03a"
+   ],
+   [
+    "sharkskin grey",
+    "#9aa0a0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Conch Admiral",
+  "member": "humanoid merfolk and sharkfolk",
+  "people": true,
+  "race": "merfolk",
+  "gender": "man",
+  "height_cm": 240,
+  "build": "hunk",
+  "body": "a towering hunk merman, a broad chest and narrow waist, pearl-grey skin with dark teal scales over the shoulders and down the spine, gill slits, long fins on the forearms and calves",
+  "face": "a hard, handsome merman face, pearl-grey skin, swept-back teal fin-ears, cold sea-blue eyes, a square jaw, a short white beard, long white hair tied back",
+  "expression": "an imperious, cold command",
+  "archetype_family": "schemer",
+  "twist": "sounds his conch once and every merman in the bay fights as if the tide carried him, then counts the dead against the ships taken",
+  "personality": "calculating, proud, spends his own sailors like coins",
+  "clothing_family": "military",
+  "clothes": "a long deep teal admiral's coat with sunken gold epaulettes and pearl buttons worn open over a bare chest, a crimson sash, fitted sharkskin breeches",
+  "details": "a bicorne hat of black sealskin with a pearl cockade, a scar through one fin-ear",
+  "gear": "a great spiral conch shell horn edged in sunken gold, held in both hands",
+  "item": "focus (conch) · casts from the conch's mouth",
+  "colors": [
+   [
+    "pearl",
+    "#e8e4d8"
+   ],
+   [
+    "rose coral",
+    "#e890a0"
+   ],
+   [
+    "deep teal",
+    "#1f5a6a"
+   ]
+  ],
+  "signature": "the gold-edged conch that commands the bay and an admiral's bicorne",
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Drowning witch",
+  "member": "humanoid merfolk and sharkfolk",
+  "people": true,
+  "race": "merfolk",
+  "gender": "woman",
+  "height_cm": 172,
+  "build": "curvy",
+  "body": "a curvy mermaid, a full bust and hips, grey-green skin with dark scales at the hips, gill slits, ragged-edged fins at the forearms",
+  "face": "a sly, striking mermaid face, grey-green skin, dark fin-ears, heavy-lidded black eyes, dark green lips, long black hair tangled with kelp",
+  "expression": "a dead-eyed, hateful stare",
+  "archetype_family": "cold killer",
+  "twist": "ties a knot in her kelp cord for every sailor she curses, and the knot pulls their lungs full of water",
+  "personality": "cold, patient, spiteful",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long hooded dress of dark sea-green wool belted with kelp, bare webbed feet",
+  "details": "a string of drowned men's teeth at her throat",
+  "gear": "a long cord of knotted black kelp and a drowned sailor's skull lantern",
+  "item": "focus (kelp cord) · casts from the knots",
+  "colors": [
+   [
+    "sea green",
+    "#2f8a7a"
+   ],
+   [
+    "kelp black",
+    "#1a2418"
+   ],
+   [
+    "bone",
+    "#d8d0c0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Deep Mother",
+  "member": "humanoid merfolk and sharkfolk",
+  "people": true,
+  "race": "cecaelia",
+  "gender": "woman",
+  "height_cm": 250,
+  "build": "voluptuous",
+  "body": "a cecaelia: a voluptuous woman's body from the waist up, a full bust and narrow waist, deep violet-blue skin, joined at the hips to eight thick octopus tentacles of deep violet with pale suckers, which she stands on",
+  "face": "a beautiful, imperious face, deep violet-blue skin, glowing pale gold eyes, dark lips, a great mass of curling white hair",
+  "expression": "a cold, wicked contempt",
+  "archetype_family": "cold killer",
+  "twist": "grants a sailor's wish for his voice and keeps the voice in a jar, singing",
+  "personality": "cunning, cold, savours a bargain gone bad",
+  "clothing_family": "revealing",
+  "clothes": "a low-cut bodice of black sea silk that fully covers the bust, ropes of black pearls round her shoulders, gold rings on every tentacle",
+  "details": "glass jars of trapped voices hanging from her belt",
+  "gear": "a staff of black coral topped with a nautilus shell",
+  "item": "focus (staff) · casts from the nautilus shell",
+  "colors": [
+   [
+    "deep violet",
+    "#3a2a6a"
+   ],
+   [
+    "pearl",
+    "#e8e4d8"
+   ],
+   [
+    "black pearl",
+    "#1a1a24"
+   ]
+  ],
+  "signature": "eight octopus tentacles and a belt of jars holding stolen voices",
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Coral-shield sharkman",
+  "member": "humanoid merfolk and sharkfolk",
+  "people": true,
+  "race": "sharkfolk",
+  "gender": "man",
+  "height_cm": 205,
+  "build": "hunk",
+  "body": "a tall anthro shark man, a hunk build, a broad chest and narrow waist, steel-grey sharkskin with a white chest, a dorsal fin, a shark's tail",
+  "face": "a sleek mako shark's head, deep blue eyes, a pointed snout, a jaw of long narrow teeth",
+  "expression": "a hard, zealous glare",
+  "archetype_family": "butcher",
+  "twist": "swore his life to the kraken and believes every drowned sailor is an offering to it",
+  "personality": "devout, unbending, fearless",
+  "clothing_family": "armored",
+  "clothes": "a breastplate and pauldrons of red coral plates, sunken gold greaves, fitted sharkskin breeches",
+  "details": "a kraken's eye painted on his breastplate",
+  "gear": "a round shield of red coral on his left arm and a whalebone mace studded with shark teeth in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "steel grey",
+    "#7a8088"
+   ],
+   [
+    "coral red",
+    "#c84a3a"
+   ],
+   [
+    "deep teal",
+    "#1f5a6a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Dragon Turtle",
+  "member": "krakens and sea beasts",
+  "people": false,
+  "race": "dragon turtle",
+  "gender": "none",
+  "height_cm": 290,
+  "build": "armoured",
+  "body": "a colossal dragon turtle standing high on four thick scaled legs, a domed shell of deep green ridged with coral spikes, a long scaled neck, a thick spiked tail",
+  "face": "a dragon-like head with a hooked beak, swept-back horns, narrow gold eyes, a beard of fins",
+  "expression": "a majestic, unshakable calm, the head lowered behind the shell",
+  "archetype_family": "ancient sovereign",
+  "twist": "was an island the merfolk built on for a thousand years until it woke and walked",
+  "personality": "ancient, patient, unbreakable",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "the ruins of a coral temple and a sunken bell grown into its shell",
+  "gear": "its spiked coral-crusted shell as a shield and its hooked beak",
+  "item": "natural (shell) · shield and strike",
+  "colors": [
+   [
+    "shell green",
+    "#2a5a3a"
+   ],
+   [
+    "coral",
+    "#e0705a"
+   ],
+   [
+    "horn gold",
+    "#c8a040"
+   ]
+  ],
+  "look": "A majestic, stunning colossus of the sea with a domed, spiked silhouette and real weight, drawn as seriously as a raid boss; no gore.",
+  "tone": "cool",
+  "signature": "the ruins of a coral temple grown into its shell",
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Crab-keeper sharkman",
+  "member": "humanoid merfolk and sharkfolk",
+  "people": true,
+  "race": "sharkfolk",
+  "gender": "man",
+  "height_cm": 205,
+  "build": "bara",
+  "body": "a heavy anthro shark man, a bara build, a broad heavy chest and thick arms, sandy-brown sharkskin with a pale belly, a dorsal fin, a shark's tail",
+  "face": "a broad nurse shark's head, small dark eyes, a blunt snout with barbels, a jaw of small sharp teeth",
+  "expression": "a sullen, menacing glare",
+  "archetype_family": "brute",
+  "twist": "keeps a giant crab on a chain and lets it take the hands of anyone who comes onto his beach",
+  "personality": "sullen, territorial, fond of his crab",
+  "clothing_family": "revealing",
+  "clothes": "a bare chest, a crossed chain harness, a wide rope belt, fitted sealskin breeches",
+  "details": "crab-claw scars on his forearms",
+  "gear": "a long iron hook in his right hand; at his side a giant spiny crab the size of a great cat on a chain",
+  "item": "companion (crab) + point (hook)",
+  "colors": [
+   [
+    "sand brown",
+    "#a8885a"
+   ],
+   [
+    "coral",
+    "#e0705a"
+   ],
+   [
+    "chain iron",
+    "#4a4c50"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Mermen",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Kraken's Bride",
+  "member": "humanoid merfolk and sharkfolk",
+  "people": true,
+  "race": "merfolk",
+  "gender": "woman",
+  "height_cm": 240,
+  "build": "athletic",
+  "body": "a tall athletic mermaid, toned arms and stomach, long legs, deep sea-blue skin with dark teal scales at the hips and along the spine, gill slits, long fins on the forearms",
+  "face": "a fierce, beautiful mermaid face, sea-blue skin, long dark fin-ears, narrow glowing gold eyes, high cheekbones, long black hair braided with gold chain",
+  "expression": "a triumphant, commanding glare",
+  "archetype_family": "fanatic",
+  "twist": "was given to the kraken as a bride and came back from the deep with one of its spawn at her side",
+  "personality": "fierce, devout to the kraken, merciless",
+  "clothing_family": "revealing",
+  "clothes": "a bodice of dark scale plates that fully covers the bust, a short skirt of hanging gold chains over sea-silk, gold arm rings",
+  "details": "sucker-ring scars on her arms, a gold kraken-eye pendant",
+  "gear": "a long whalebone goad in her right hand; at her side a young kraken as big as a horse, its tentacles coiled round her feet",
+  "item": "companion (kraken spawn) + point (goad)",
+  "colors": [
+   [
+    "deep blue",
+    "#1a3a6a"
+   ],
+   [
+    "sunken gold",
+    "#c8a03a"
+   ],
+   [
+    "kraken red",
+    "#8a2a2a"
+   ]
+  ],
+  "signature": "a kraken spawn as big as a horse at her side, given to her by the deep",
+  "change": ""
+ }
+]

@@ -1,0 +1,1294 @@
+[
+ {
+  "type": "Constructs",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Brass shieldwall automaton",
+  "member": "clockwork machines",
+  "people": false,
+  "race": "automaton",
+  "gender": "none",
+  "height_cm": 210,
+  "build": "armoured",
+  "body": "a broad, squat brass automaton on two thick piston legs, a barrel chest of riveted plates, its whole left arm a door-sized riveted iron shield-plate hinged at the shoulder, a short piston ram for a right arm",
+  "face": "a small domed head sunk between the shoulders, two round glass eye-ports lit furnace-orange, a grille for a mouth",
+  "expression": "a steady, unblinking orange stare",
+  "archetype_family": "hive mind",
+  "twist": "locks its shield-arm to the shields of the automatons beside it, so the line moves as one wall",
+  "personality": "tireless, mindless, steps forward one pace at every beat of its works",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a maker's stamp on its chest plate, oil streaks down the rivets",
+  "gear": "its own riveted shield-arm and the piston ram of its right arm",
+  "item": "shield + unarmed (the piston ram)",
+  "colors": [
+   [
+    "brass",
+    "#b58a3a"
+   ],
+   [
+    "iron",
+    "#5a5e63"
+   ],
+   [
+    "oil black",
+    "#2a2826"
+   ]
+  ],
+  "look": "A fearsome, heavy brass automaton with a broad, wall-like silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Vault Warden",
+  "member": "animated armours and golems",
+  "people": false,
+  "race": "iron golem",
+  "gender": "none",
+  "height_cm": 290,
+  "build": "towering",
+  "body": "a towering iron golem built as a walking strongroom: a squat, broad body of riveted black plate, its whole chest a great round vault door with a brass dial and seven brass bolts, short pillar legs, two long arms ending in iron fists",
+  "face": "a low riveted head set into the shoulders, a narrow slit lit furnace-orange, a crest of brass spikes",
+  "expression": "a cold, unwavering stare from the slit",
+  "archetype_family": "territorial brute",
+  "twist": "was built to guard a treasury emptied a century ago and still lets no one pass",
+  "personality": "silent, immovable, wakes only when someone comes close",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "the arms of a long-gone counting house stamped on the breastplate",
+  "gear": "its own vault-door chest turned to the squad as a wall, and its iron fists",
+  "item": "shield: the vault-door chest · the fists strike",
+  "colors": [
+   [
+    "blackened iron",
+    "#2e3034"
+   ],
+   [
+    "dial brass",
+    "#c09440"
+   ],
+   [
+    "vault green",
+    "#2a5a4a"
+   ]
+  ],
+  "look": "A terrifying towering strongroom golem with a massive, square, wall-like silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a whole vault door for a chest, the bolts still in it",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Piston-hammer automaton",
+  "member": "clockwork machines",
+  "people": false,
+  "race": "automaton",
+  "gender": "none",
+  "height_cm": 230,
+  "build": "hulking",
+  "body": "a hulking iron automaton on short thick legs, a huge copper boiler for a chest, its right arm a heavy steam-driven forge hammer as big as an anvil on a long piston, its left a clamping claw",
+  "face": "a squat iron head with a single wide furnace-orange eye-slit and a riveted jaw-plate",
+  "expression": "a slow, crushing glare",
+  "archetype_family": "relentless sentinel",
+  "twist": "strikes once every eight beats of its works, never faster, never missing a beat",
+  "personality": "slow, steady, crushing; does not stop for anything in its path",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "dents and hammer marks all over its plates, a brass maker's plate on the boiler",
+  "gear": "its own steam-driven forge-hammer arm",
+  "item": "haft (hammer arm) · the hammer head strikes",
+  "colors": [
+   [
+    "iron",
+    "#5a5e63"
+   ],
+   [
+    "boiler copper",
+    "#b0623a"
+   ],
+   [
+    "boiler green",
+    "#3a5a3a"
+   ]
+  ],
+  "look": "A fearsome, hulking iron automaton with one huge hammer arm and real weight, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Iron Mountain",
+  "member": "animated armours and golems",
+  "people": false,
+  "race": "stone and iron golem",
+  "gender": "none",
+  "height_cm": 380,
+  "build": "colossal",
+  "body": "a colossal golem of rough granite blocks bound together with thick iron bands, rune-cut iron plates over its chest and shoulders, legs like foundry pillars, arms as thick as tree trunks",
+  "face": "a heavy blank head of a single granite block with a deep brow, two furnace-orange eyes cut in it, an iron band across the jaw",
+  "expression": "a molten, merciless stare",
+  "archetype_family": "devourer",
+  "twist": "eats the iron of every weapon it breaks and grows a plate heavier each fight",
+  "personality": "ponderous, unstoppable, hungry for iron",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "half-buried swords and shield bosses pressed into its iron bands, a guild seal on its chest plate",
+  "gear": "a whole iron cannon barrel, swung by the muzzle in both hands like a club",
+  "item": "haft: the cannon barrel",
+  "colors": [
+   [
+    "rune orange",
+    "#ff7a1c"
+   ],
+   [
+    "granite",
+    "#7a7672"
+   ],
+   [
+    "iron band",
+    "#3a3e44"
+   ]
+  ],
+  "look": "A terrifying stone-and-iron colossus with a towering, heavy silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a body grown from the iron of the weapons it has broken, and a cannon barrel for a club",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Hollow assassin harness",
+  "member": "animated armours and golems",
+  "people": false,
+  "race": "animated armour",
+  "gender": "none",
+  "height_cm": 180,
+  "build": "lithe",
+  "body": "a lithe suit of black lacquered leather and thin steel plates moving with no one inside, empty at the neck and wrists, rune-stitched seams, long jointed steel fingers",
+  "face": "a smooth steel mask with no features but two narrow eye-slits glowing furnace-orange, a hood of black leather over it",
+  "expression": "a blank, faceless menace, the head tilted",
+  "archetype_family": "relentless sentinel",
+  "twist": "the empty harness of an assassin who died mid-contract, still hunting the same name",
+  "personality": "silent, patient, sudden",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a faded guild mark burned into the leather breastplate",
+  "gear": "two long thin steel blades fixed to the backs of its forearms",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "lacquer black",
+    "#1c1c20"
+   ],
+   [
+    "steel",
+    "#8a9096"
+   ],
+   [
+    "assassin violet",
+    "#6a3a7a"
+   ]
+  ],
+  "look": "A sleek, deadly empty assassin's armour with a thin, fast silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Dervish Engine",
+  "member": "clockwork machines",
+  "people": false,
+  "race": "automaton",
+  "gender": "none",
+  "height_cm": 260,
+  "build": "sleek",
+  "body": "a tall, slim automaton of polished brass and copper balanced on a single iron wheel, its torso spinning on a pivot at the waist, two long jointed arms ending in curved steel blades",
+  "face": "a narrow brass head with a mask of fine slats, two furnace-orange eye-points behind them",
+  "expression": "a still, predatory tilt of the head before it spins",
+  "archetype_family": "cunning stalker",
+  "twist": "spins up in the workshop doorway when the clock strikes and cuts anything in reach",
+  "personality": "still as a statue, then a whirl of blades",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a maker's engraved signature along one blade, a governor of brass balls at its neck",
+  "gear": "its two long curved steel arm-blades",
+  "item": "blade ×2 (arm blades)",
+  "colors": [
+   [
+    "polished brass",
+    "#c8a040"
+   ],
+   [
+    "copper",
+    "#b0623a"
+   ],
+   [
+    "mantis green",
+    "#3a7a4a"
+   ]
+  ],
+  "look": "A sleek, deadly brass blade-dancer automaton with a tall, sharp, spinning silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "cool",
+  "signature": "a spinning torso and blades as long as a man",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Hollow man-at-arms",
+  "member": "animated armours and golems",
+  "people": false,
+  "race": "animated armour",
+  "gender": "none",
+  "height_cm": 195,
+  "build": "armoured",
+  "body": "a full suit of plain grey plate armour moving with no one inside, mail at the joints, a dark empty gap at the neck where a rune burns furnace-orange",
+  "face": "a visored sallet helm, the visor half-raised over darkness and two orange points of light",
+  "expression": "an empty, steady stare",
+  "archetype_family": "hive mind",
+  "twist": "marches in step with every other armour from its armoury, and all of them turn when one is struck",
+  "personality": "drilled, tireless, never breaks formation",
+  "clothing_family": "worn",
+  "clothes": "a faded surcoat of an armoury long closed, dark red with a brass cog",
+  "details": "a number stamped on the breastplate",
+  "gear": "a plain steel arming sword in its right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "armour grey",
+    "#6a6e74"
+   ],
+   [
+    "surcoat red",
+    "#8a2a2a"
+   ],
+   [
+    "rune orange",
+    "#ff7a1c"
+   ]
+  ],
+  "look": "A fearsome, empty suit of plate with a hard, upright soldier's silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Undefeated",
+  "member": "animated armours and golems",
+  "people": false,
+  "race": "animated armour",
+  "gender": "none",
+  "height_cm": 240,
+  "build": "armoured",
+  "body": "a tall gilded tournament armour of a dead king's champion moving with no one inside, fluted plates chased in brass, a dark gap at the neck lit by runes",
+  "face": "a great frog-mouthed jousting helm with a narrow sight, two furnace-orange points of light inside, a crest of brass plumes",
+  "expression": "a cold, haughty stillness",
+  "archetype_family": "relentless sentinel",
+  "twist": "still fights the last tourney it ever lost and will yield to no one",
+  "personality": "proud, formal, unyielding",
+  "clothing_family": "worn",
+  "clothes": "a tourney surcoat of crimson and brass over the plate, tasselled at the hem",
+  "details": "a dozen champion's brass medals riveted to the breastplate",
+  "gear": "a long bastard sword with a brass crossguard in its right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "gilt brass",
+    "#c8a040"
+   ],
+   [
+    "tourney crimson",
+    "#9a1a2a"
+   ],
+   [
+    "bright steel",
+    "#c0c4ca"
+   ]
+  ],
+  "look": "A cool, stunning gilded champion's armour with a tall, proud silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "cool",
+  "signature": "the gilded plate of a king's champion and a breastplate covered in prize medals",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Long-barrel turret",
+  "member": "clockwork machines",
+  "people": false,
+  "race": "automaton",
+  "gender": "none",
+  "height_cm": 170,
+  "build": "spindly",
+  "body": "a spindly clockwork turret on three long jointed iron legs, a brass drum body full of turning gears, a long brass barrel as long as a man set on top, a crank on its side",
+  "face": "a single round telescopic eyepiece of brass and glass beside the barrel, lit furnace-orange",
+  "expression": "a cold, steady fix of the eyepiece",
+  "archetype_family": "apex predator",
+  "twist": "ranges the distance to every face in the squad before it fires once",
+  "personality": "patient, precise, ticks louder before it fires",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "brass range marks engraved along the barrel",
+  "gear": "its own long brass barrel and the iron balls it fires",
+  "item": "launcher (barrel) · fires from the muzzle",
+  "colors": [
+   [
+    "brass",
+    "#b58a3a"
+   ],
+   [
+    "gear bronze",
+    "#7a5a2a"
+   ],
+   [
+    "lens green",
+    "#4a7a6a"
+   ]
+  ],
+  "look": "A cool, spindly clockwork turret with a long, sharp silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Long Gun Engine",
+  "member": "clockwork machines",
+  "people": false,
+  "race": "automaton",
+  "gender": "none",
+  "height_cm": 300,
+  "build": "towering",
+  "body": "a towering six-legged clockwork walker of iron and brass, a long iron barrel longer than its body set along its back on a turning brass ring, a boiler slung between its legs",
+  "face": "a cluster of three brass telescopic eyes on a stalk under the barrel, lit furnace-orange",
+  "expression": "a slow, sweeping stare of its three eyes",
+  "archetype_family": "hive mind",
+  "twist": "sees through the eyepiece of every turret on the field and fires where they look",
+  "personality": "slow, sweeping, utterly calm",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a tally of hits stamped into the barrel ring",
+  "gear": "its own long iron barrel and the iron shot it fires",
+  "item": "launcher (barrel) · fires from the muzzle",
+  "colors": [
+   [
+    "iron",
+    "#5a5e63"
+   ],
+   [
+    "brass",
+    "#c09440"
+   ],
+   [
+    "boiler red",
+    "#8a3020"
+   ]
+  ],
+  "look": "A fearsome six-legged clockwork gun-walker with a long, towering silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a gun barrel longer than its body and six legs to carry it",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Rivet-spitter",
+  "member": "clockwork machines",
+  "people": false,
+  "race": "automaton",
+  "gender": "none",
+  "height_cm": 140,
+  "build": "compact",
+  "body": "a compact brass automaton on two bent legs, a hopper of iron rivets on its back feeding a short tube that is its right forearm, a crank-wound spring in its chest",
+  "face": "a round brass head with a visor of narrow slats, furnace-orange light behind them",
+  "expression": "a rapid, twitching stare",
+  "archetype_family": "territorial brute",
+  "twist": "guards the workshop door and empties its hopper at anything that is not its maker",
+  "personality": "jittery, tireless, fires until the hopper is empty",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "spent rivets rattling in its hopper, a chipped brass number plate",
+  "gear": "its rivet-firing forearm tube and the hopper on its back",
+  "item": "launcher (rivet tube) · fires from the tube",
+  "colors": [
+   [
+    "brass",
+    "#b0883a"
+   ],
+   [
+    "rivet steel",
+    "#9aa0a6"
+   ],
+   [
+    "oxide teal",
+    "#3a7a70"
+   ]
+  ],
+  "look": "A cool, compact brass automaton with a quick, sharp silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Hail Engine",
+  "member": "clockwork machines",
+  "people": false,
+  "race": "automaton",
+  "gender": "none",
+  "height_cm": 220,
+  "build": "hulking",
+  "body": "a broad clockwork engine on four squat legs, four rotating rivet barrels on each arm fed by belts from a great hopper on its back, a big crank-driven flywheel in its chest",
+  "face": "a wide iron head-plate with a row of five small furnace-orange eye-ports",
+  "expression": "a cold, whirring stare across its row of eyes",
+  "archetype_family": "apex predator",
+  "twist": "fires until the hopper is empty, then walks forward to refill it from the field",
+  "personality": "deafening, relentless, empties its belts in one long hail",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "iron dust caked round the barrels, a gunsmith's brass shield on its chest",
+  "gear": "its eight rotating rivet barrels, four on each arm",
+  "item": "launcher (rotating barrels ×2) · fires from the barrels",
+  "colors": [
+   [
+    "soot black",
+    "#22201e"
+   ],
+   [
+    "polished brass",
+    "#d0a848"
+   ],
+   [
+    "gun blue",
+    "#2a3a5a"
+   ]
+  ],
+  "look": "A fearsome clockwork volley engine with a broad, bristling silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "eight rotating barrels and a hopper as big as a barrel",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Gear-flinger",
+  "member": "clockwork machines",
+  "people": false,
+  "race": "automaton",
+  "gender": "none",
+  "height_cm": 190,
+  "build": "spindly",
+  "body": "a tall clockwork automaton with long jointed iron arms, its torso an open cage of turning gears, mismatched plates of brass, iron and copper bolted over its frame",
+  "face": "a narrow brass head with a single round eye-lens lit furnace-orange, a grille mouth",
+  "expression": "a jerky, fixed stare",
+  "archetype_family": "abomination",
+  "twist": "was built from the scrapped parts of a dozen other machines and still runs all their gears at once",
+  "personality": "jerky, tireless, flings without aim and still hits",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a dozen different makers' stamps on its mismatched plates",
+  "gear": "a stack of sharpened brass cog-wheels on a spindle at its hip, one drawn back in its right hand to throw",
+  "item": "thrown (cog)",
+  "colors": [
+   [
+    "brass",
+    "#b58a3a"
+   ],
+   [
+    "scrap iron",
+    "#4a4e54"
+   ],
+   [
+    "paint blue",
+    "#3a5a8a"
+   ]
+  ],
+  "look": "A fearsome, mismatched clockwork with a tall, angular silhouette of gears, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Flywheel",
+  "member": "clockwork machines",
+  "people": false,
+  "race": "automaton",
+  "gender": "none",
+  "height_cm": 290,
+  "build": "towering",
+  "body": "a towering clockwork engine on two massive iron legs, a deep iron chest with a smaller flywheel turning inside it, one great arm built to hurl, a rack of spare flywheels on its back",
+  "face": "a heavy iron head with two round furnace-orange eye-ports under a riveted brow",
+  "expression": "a heavy, merciless stare",
+  "archetype_family": "devourer",
+  "twist": "tears the gears out of broken machines to make its next flywheel",
+  "personality": "ponderous, methodical, deadly at the throw",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "every tooth of every flywheel honed to an edge",
+  "gear": "a toothed iron flywheel as wide as a cart wheel held up in its right hand to throw, spares on the rack on its back",
+  "item": "thrown (flywheel)",
+  "colors": [
+   [
+    "dark iron",
+    "#3a3e44"
+   ],
+   [
+    "brass teeth",
+    "#c8a040"
+   ],
+   [
+    "patina green",
+    "#5a8a6a"
+   ]
+  ],
+  "look": "A fearsome towering clockwork thrower with a heavy, wheeled silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a flywheel as wide as a cart wheel thrown like a discus",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Chinese bomb-wright",
+  "member": "artificers",
+  "people": true,
+  "race": "easterner",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "gender": "woman",
+  "height_cm": 168,
+  "build": "athletic",
+  "body": "an athletic build: toned arms and shoulders, a strong waist, light tan skin",
+  "face": "a Chinese face: light tan skin, almond-shaped dark eyes, a narrow nose, straight black hair in a tight bun pinned with brass pins, a fine burn scar on her chin",
+  "expression": "a cold, calculating squint over her goggles",
+  "archetype_family": "cold killer",
+  "twist": "times every fuse to the half-second and has never once been caught by her own",
+  "personality": "cold, exact, proud of her craft",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted soot-black leather work coat buttoned high, a brass-buckled harness of bomb pouches, fitted trousers tucked into tall boots, thick gloves",
+  "details": "brass goggles on her forehead, fine burn scars on both wrists",
+  "gear": "a round iron bomb with a clockwork timer, held up in her right hand, more in the pouches of her harness",
+  "item": "thrown (bomb)",
+  "colors": [
+   [
+    "soot black",
+    "#22201e"
+   ],
+   [
+    "lacquer red",
+    "#b0302a"
+   ],
+   [
+    "jade green",
+    "#3a8a6a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Brewing Engine",
+  "member": "clockwork machines",
+  "people": false,
+  "race": "automaton",
+  "gender": "none",
+  "height_cm": 240,
+  "build": "hulking",
+  "body": "a walking copper still on four jointed iron legs, a great round copper boiler for a body with pipes coiling round it, two long jointed ladle arms",
+  "face": "no head: a brass gauge dial in the boiler's front with its needle for a pupil, and two round furnace-orange portholes beneath it",
+  "expression": "a hissing, steady glare of its portholes",
+  "archetype_family": "devourer",
+  "twist": "boils down whatever falls into its hopper, iron or bone, into acid",
+  "personality": "bubbling, relentless, never stops brewing",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "acid-etched pits across the copper, a glass sight-tube showing its green brew",
+  "gear": "clay pots of boiling acid filled and lobbed by its two ladle arms, a rack of more pots round its boiler",
+  "item": "thrown (pot) · from the ladle arms",
+  "colors": [
+   [
+    "copper",
+    "#b0623a"
+   ],
+   [
+    "acid green",
+    "#7ab83a"
+   ],
+   [
+    "iron",
+    "#5a5e63"
+   ]
+  ],
+  "look": "A fearsome walking copper still with a broad, many-piped silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a whole walking still that brews its bombs as it fights",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Tuning-fork automaton",
+  "member": "clockwork machines",
+  "people": false,
+  "race": "automaton",
+  "gender": "none",
+  "height_cm": 200,
+  "build": "spindly",
+  "body": "a tall, thin brass automaton on long jointed legs, a narrow ribbed body of brass rods, a fluted brass collar round the neck",
+  "face": "a smooth oval brass head with no mouth and two narrow furnace-orange eye-slits",
+  "expression": "an eerie, unmoving stare",
+  "archetype_family": "hive mind",
+  "twist": "rings a note that every machine nearby answers, and the squad's knees go weak with it",
+  "personality": "still, eerie; rings and waits",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "fine engraved musical staves along the fork's tines",
+  "gear": "a great brass tuning fork as tall as itself, held upright in both hands",
+  "item": "focus (tuning fork) · casts from the tines",
+  "colors": [
+   [
+    "pale brass",
+    "#d0b060"
+   ],
+   [
+    "iron",
+    "#5a5e63"
+   ],
+   [
+    "violet steel",
+    "#5a4a7a"
+   ]
+  ],
+  "look": "A cool, eerie, tall brass automaton with a thin, precise silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Lodestone Lord",
+  "member": "animated armours and golems",
+  "people": false,
+  "race": "iron golem",
+  "gender": "none",
+  "height_cm": 330,
+  "build": "massive",
+  "body": "a massive iron golem whose chest is a great horseshoe lodestone, painted red and black, set between its shoulders, its body of iron plates and chains, its arms hung with the swords and shields it has dragged from soldiers' hands",
+  "face": "a heavy rounded iron head with a single wide slit lit furnace-orange, iron filings bristling along its brow like a crest",
+  "expression": "a slow, crushing stare",
+  "archetype_family": "territorial brute",
+  "twist": "drags every blade within a hundred paces to its chest and keeps them",
+  "personality": "slow, grasping, pulls at everything made of iron",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "old swords stuck flat against its arms and thighs",
+  "gear": "its lodestone chest, which drags weapons and armour toward it",
+  "item": "natural (lodestone chest) · casts from the magnet",
+  "colors": [
+   [
+    "magnet red",
+    "#a8302a"
+   ],
+   [
+    "bright steel",
+    "#aab0b8"
+   ],
+   [
+    "filings black",
+    "#22201e"
+   ]
+  ],
+  "look": "A terrifying iron golem with a lodestone heart and a massive, bristling silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a lodestone heart that pulls the blades from the squad's hands",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Flamer automaton",
+  "member": "clockwork machines",
+  "people": false,
+  "race": "automaton",
+  "gender": "none",
+  "height_cm": 200,
+  "build": "squat",
+  "body": "a squat brass automaton on short thick legs, a round copper fuel tank on its back piped to a long brass nozzle that is its right arm, a pressure gauge on its chest",
+  "face": "a round domed head with a dark glass visor lit furnace-orange from inside",
+  "expression": "a hissing, blank-visored menace",
+  "archetype_family": "relentless sentinel",
+  "twist": "walks the burnt field after every fight, relighting anything that still smoulders",
+  "personality": "tireless, indiscriminate, hissing",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "soot blackening the nozzle and its forearm plates, a stencilled warning sign on the tank",
+  "gear": "its brass flame-nozzle arm, fed from the copper tank on its back",
+  "item": "focus (nozzle) · casts from the nozzle",
+  "colors": [
+   [
+    "copper tank",
+    "#b0623a"
+   ],
+   [
+    "soot black",
+    "#22201e"
+   ],
+   [
+    "pressure brass",
+    "#d8b050"
+   ]
+  ],
+  "look": "A fearsome, squat brass flamer automaton with a heavy, piped silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Kiln Titan",
+  "member": "animated armours and golems",
+  "people": false,
+  "race": "brick golem",
+  "gender": "none",
+  "height_cm": 400,
+  "build": "colossal",
+  "body": "a colossal golem built as a walking brick kiln, a body of firebrick bound in iron bands, an iron door in its chest standing open on a white-hot interior, rows of vents along its arms",
+  "face": "a squat chimney head with two furnace-orange eye-holes and a grille mouth",
+  "expression": "a searing, molten glare",
+  "archetype_family": "abomination",
+  "twist": "was built to fire a city's bricks, and its makers are bricked up inside it",
+  "personality": "slow, searing, burns everything near it",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "the city brickworks' seal stamped on every brick, soot-blackened iron bands",
+  "gear": "the open door of its chest and the vents along its arms",
+  "item": "natural (chest door) · casts from the open kiln door",
+  "colors": [
+   [
+    "firebrick red",
+    "#9a3a24"
+   ],
+   [
+    "furnace orange",
+    "#ff7a1c"
+   ],
+   [
+    "soot black",
+    "#22201e"
+   ]
+  ],
+  "look": "A terrifying colossal kiln golem with a massive, chimneyed silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a whole kiln in its chest with its iron door open",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Lens-eye walker",
+  "member": "clockwork machines",
+  "people": false,
+  "race": "automaton",
+  "gender": "none",
+  "height_cm": 180,
+  "build": "spindly",
+  "body": "a spindly brass walker on three long jointed legs, a small round body of riveted brass, a great polished glass lens as wide as a shield set in a brass ring on top",
+  "face": "the great lens is its face, a furnace-orange point at its centre where the light gathers",
+  "expression": "a cold, focusing stare",
+  "archetype_family": "apex predator",
+  "twist": "turns its lens to the brightest armour on the field and burns it first",
+  "personality": "slow-turning, patient, burns whatever it looks at",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a fine crack in the lens's rim, brass focusing rings round it",
+  "gear": "its great focusing lens",
+  "item": "focus (lens) · casts from the lens's centre",
+  "colors": [
+   [
+    "lens gold",
+    "#d8a838"
+   ],
+   [
+    "copper",
+    "#b0623a"
+   ],
+   [
+    "sky glass",
+    "#8ac0d0"
+   ]
+  ],
+  "look": "A cool, spindly brass lens-walker with a tall, delicate, deadly silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Sun-Mirror",
+  "member": "animated armours and golems",
+  "people": false,
+  "race": "bronze golem",
+  "gender": "none",
+  "height_cm": 320,
+  "build": "towering",
+  "body": "a towering golem of riveted bronze plates, its whole chest a great concave mirror of polished bronze as wide as a door, long jointed arms built to tilt it",
+  "face": "a small sloped bronze head with a visor of smoked glass, furnace-orange light behind it",
+  "expression": "a cold, aimed stillness",
+  "archetype_family": "relentless sentinel",
+  "twist": "stood on a harbour wall for two hundred years and burned every ship that came in range",
+  "personality": "still, patient, deadly at its distance",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "verdigris at the edges of the mirror, the mark of a lighthouse guild on its chest",
+  "gear": "the great concave mirror in its chest",
+  "item": "focus (mirror) · casts from the mirror's centre",
+  "colors": [
+   [
+    "polished bronze",
+    "#c08a3a"
+   ],
+   [
+    "verdigris",
+    "#4a8a7a"
+   ],
+   [
+    "sky white",
+    "#e0e8ec"
+   ]
+  ],
+  "look": "A cool, stunning bronze golem with a mirror-chested, towering silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "cool",
+  "signature": "a mirror as wide as a door that gathers the light into one beam",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Forge-blade armour",
+  "member": "animated armours and golems",
+  "people": false,
+  "race": "animated armour",
+  "gender": "none",
+  "height_cm": 200,
+  "build": "armoured",
+  "body": "a full suit of soot-black plate moving with no one inside, every plate edge blued by heat, a dark gap at the neck lit by runes",
+  "face": "an open-faced barbute helm full of darkness, two furnace-orange eyes inside",
+  "expression": "a silent, burning stare",
+  "archetype_family": "territorial brute",
+  "twist": "was forged around a smith's last blade and attacks anyone who reaches for it",
+  "personality": "silent, jealous, sudden",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "hammer marks on every plate, a smith's stamp on the breastplate",
+  "gear": "a straight sword fresh from the forge, its blade still dark with quench scale, in its right hand",
+  "item": "blade: the forge-hot blade glows",
+  "colors": [
+   [
+    "soot plate",
+    "#22201e"
+   ],
+   [
+    "quench blue",
+    "#3a4a6a"
+   ],
+   [
+    "forge orange",
+    "#ff7a1c"
+   ]
+  ],
+  "look": "A fearsome, soot-black animated armour with a hard, upright silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Red-Iron Knight",
+  "member": "animated armours and golems",
+  "people": false,
+  "race": "animated armour",
+  "gender": "none",
+  "height_cm": 250,
+  "build": "towering",
+  "body": "a towering animated armour of black iron and copper plate with no one inside, rune-cut seams across its chest, a dark gap at the neck, pauldrons shaped like forge bellows",
+  "face": "a great horned helm with a narrow T-slit lit furnace-orange from within",
+  "expression": "a wrathful, burning stare",
+  "archetype_family": "ancient sovereign",
+  "twist": "the last armour of a fallen order of smith-knights, still giving orders no one hears",
+  "personality": "stern, wrathful, commanding",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "copper rune bands on both arms, the order's anvil crest on its breastplate",
+  "gear": "a broad two-handed cleaver-blade of dark iron as long as a man, copper-wound at the grip, held in both hands",
+  "item": "blade: the cleaver blade glows",
+  "colors": [
+   [
+    "black iron",
+    "#26282c"
+   ],
+   [
+    "copper",
+    "#c06a3a"
+   ],
+   [
+    "anvil steel",
+    "#8a9098"
+   ]
+  ],
+  "look": "A terrifying towering black-iron knight with a massive, horned silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a cleaver-blade that is never cold and the anvil crest of a fallen order",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Orc key-winder",
+  "member": "artificers",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 195,
+  "build": "musclegut",
+  "body": "a musclegut build: a thick round belly over a powerful frame, heavy arms, broad shoulders, sage-green skin",
+  "face": "a gruff orc face: sage-green skin, two short tusks capped in brass, a shaved head, a thick black beard braided with copper wire, small sharp grey eyes behind round spectacles",
+  "expression": "a scornful, impatient glare",
+  "archetype_family": "tyrant",
+  "twist": "winds his machines too tight on purpose and works them until they break",
+  "personality": "impatient, domineering, cares for machines more than men",
+  "clothing_family": "revealing",
+  "clothes": "a heavy leather work apron over his bare chest and belly, thick gauntlets, fitted canvas trousers, iron-toed boots, a tool belt",
+  "details": "a ring of brass winding keys on his belt, burn scars on his forearms",
+  "gear": "a brass winding key as tall as himself, held as a staff",
+  "item": "focus (winding key) · casts from the key's bow",
+  "colors": [
+   [
+    "sage green",
+    "#7a9a6a"
+   ],
+   [
+    "apron leather",
+    "#6a4a2a"
+   ],
+   [
+    "brass",
+    "#b58a3a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Clock Tower",
+  "member": "clockwork machines",
+  "people": false,
+  "race": "automaton",
+  "gender": "none",
+  "height_cm": 330,
+  "build": "towering",
+  "body": "a towering clockwork walker built like a narrow clock tower on four iron legs, a great clock face on its chest whose hands move, a bronze bell hung in its open top",
+  "face": "the clock face is its face: two furnace-orange lamps behind the numerals at nine and three",
+  "expression": "a cold, ticking stare",
+  "archetype_family": "hive mind",
+  "twist": "every machine on the field keeps its time and moves faster when it strikes the hour",
+  "personality": "steady, implacable, never late",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "brass numerals, a swinging pendulum behind glass in its body",
+  "gear": "the bronze bell in its top, struck by its own hammer, and the clock face that keeps the line's time",
+  "item": "focus (bell) · casts from the bell",
+  "colors": [
+   [
+    "clock brass",
+    "#b58a3a"
+   ],
+   [
+    "clock-face cream",
+    "#e8e0c8"
+   ],
+   [
+    "slate blue",
+    "#3a4a5a"
+   ]
+  ],
+  "look": "A cool, stunning walking clock tower with a tall, narrow silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "cool",
+  "signature": "a whole clock tower that walks, its bell tolling the line forward",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Rust-bringer",
+  "member": "clockwork machines",
+  "people": false,
+  "race": "automaton",
+  "gender": "none",
+  "height_cm": 190,
+  "build": "gaunt",
+  "body": "a tall, thin iron automaton gone red with rust and green with verdigris in branching patterns, long thin limbs, an open ribcage of iron bands with a slowly turning rusted gear inside",
+  "face": "a long iron face-plate pitted with rust, two dim furnace-orange eyes, a hinged jaw",
+  "expression": "an eerie, rusted stare",
+  "archetype_family": "devourer",
+  "twist": "rusts all the iron it touches and drinks the rust",
+  "personality": "slow, creeping, patient",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "rust flaking at its joints",
+  "gear": "a brass censer on a chain full of red rust dust, swung in its right hand",
+  "item": "focus (censer) · casts from the censer",
+  "colors": [
+   [
+    "rust red",
+    "#8a3a22"
+   ],
+   [
+    "verdigris",
+    "#4a8a70"
+   ],
+   [
+    "old iron",
+    "#4a4e52"
+   ]
+  ],
+  "look": "A fearsome, gaunt rusted automaton with a tall, thin, menacing silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Iron Maiden",
+  "member": "animated armours and golems",
+  "people": false,
+  "race": "iron golem",
+  "gender": "none",
+  "height_cm": 260,
+  "build": "towering",
+  "body": "a towering walking iron maiden: a tall iron cabinet cast in the shape of a robed woman, its double doors studded with spikes on the inside and standing half open, short iron legs, two long iron arms with hooked fingers",
+  "face": "a cast-iron woman's face on the lid, serene and cold, its eyes two slits lit furnace-orange",
+  "expression": "a serene, merciless cast-iron calm",
+  "archetype_family": "abomination",
+  "twist": "walked out of the old lord's dungeon the night he died and curses whoever it looks on",
+  "personality": "silent, slow, closes on whoever it curses",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "rows of iron spikes inside its half-open doors, a lord's crest cast on its brow",
+  "gear": "its half-open spiked doors and its long hooked iron fingers",
+  "item": "natural (doors) · casts from the open doors",
+  "colors": [
+   [
+    "cast iron",
+    "#3a3c40"
+   ],
+   [
+    "rune orange",
+    "#ff7a1c"
+   ],
+   [
+    "tarnished silver",
+    "#a8a8a0"
+   ]
+  ],
+  "look": "A terrifying walking iron maiden with a tall, robed, spiked silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a whole walking iron maiden, its doors open",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Oath-bound armour",
+  "member": "animated armours and golems",
+  "people": false,
+  "race": "animated armour",
+  "gender": "none",
+  "height_cm": 205,
+  "build": "armoured",
+  "body": "a suit of white-enamelled plate trimmed with brass moving with no one inside, a dark gap at the neck where a rune burns furnace-orange",
+  "face": "a closed bascinet helm with a pointed visor, two orange points of light behind the breaths",
+  "expression": "a cold, steadfast stare",
+  "archetype_family": "relentless sentinel",
+  "twist": "keeps the vow of the knight who wore it and hammers out its own dents to keep it",
+  "personality": "steadfast, stern, mends itself and stands again",
+  "clothing_family": "worn",
+  "clothes": "a white surcoat with a brass cog-and-key device",
+  "details": "a vow scroll of brass foil riveted to its breastplate",
+  "gear": "a brass-rimmed heater shield bearing a cog-and-key on its left arm and a steel flanged mace in its right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "white enamel",
+    "#e8e4dc"
+   ],
+   [
+    "brass",
+    "#b58a3a"
+   ],
+   [
+    "rune orange",
+    "#ff7a1c"
+   ]
+  ],
+  "look": "A cool, white-enamelled knight's armour with a clean, upright silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Steam Paladin",
+  "member": "clockwork machines",
+  "people": false,
+  "race": "automaton",
+  "gender": "none",
+  "height_cm": 280,
+  "build": "towering",
+  "body": "a towering clockwork knight of riveted iron and brass, a great boiler on its back with brass pipes rising at the shoulders, thick piston arms and legs",
+  "face": "a brass great-helm with a narrow slit visor lit furnace-orange",
+  "expression": "an implacable, burning stare",
+  "archetype_family": "ancient sovereign",
+  "twist": "the first machine the guild ever built, still sure it commands the rest",
+  "personality": "unstoppable, mends itself mid-fight, never retreats",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "riveted patch plates of old repairs on every limb, pressure gauges on its chest",
+  "gear": "a riveted iron tower shield on its left arm and a piston-driven warhammer in its right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "iron",
+    "#5a5e63"
+   ],
+   [
+    "brass",
+    "#c09440"
+   ],
+   [
+    "boiler white",
+    "#d8d4cc"
+   ]
+  ],
+  "look": "A fearsome towering steam knight with a massive, boilered silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a boiler on its back that keeps it mending itself, and a piston-driven hammer",
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Catkin spider-keeper",
+  "member": "artificers",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 172,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist and full hips, warm golden skin, tall cat ears and a long striped tail",
+  "face": "a catkin woman's face: warm golden skin, tall striped cat ears, slit-pupilled green eyes, a small sharp nose, short auburn hair pinned back with brass pins",
+  "expression": "a sly, contemptuous glare",
+  "archetype_family": "mocking duelist",
+  "twist": "lets her spider take the fight and mocks the squad for losing to a toy",
+  "personality": "sly, scornful, delighted by her own cleverness",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted copper-brown leather corset vest that fully covers the bust over a white shirt with rolled sleeves, fitted trousers, tall laced boots, a tool belt",
+  "details": "brass goggles on her head between her ears, oil on her fingers",
+  "gear": "a brass control rod in her right hand; at her side a clockwork spider the size of a big cat on a thin brass chain",
+  "item": "companion (clockwork spider) + point (rod)",
+  "colors": [
+   [
+    "copper",
+    "#b0623a"
+   ],
+   [
+    "shirt white",
+    "#f0ece0"
+   ],
+   [
+    "teal",
+    "#2a6a6a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Constructs",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Master Artificer",
+  "member": "artificers",
+  "people": true,
+  "race": "northerner",
+  "heritage": "slavic",
+  "skin": "fair",
+  "gender": "man",
+  "height_cm": 205,
+  "build": "bara",
+  "body": "a towering bara build: a broad heavy chest, thick powerful arms, a solid waist, fair ruddy skin streaked with soot",
+  "face": "a Slavic face: fair ruddy skin, broad high cheekbones, deep-set pale grey eyes, a heavy copper-red beard, copper-red hair tied back, a burn scar along the jaw",
+  "expression": "an imperious, cold glare",
+  "archetype_family": "cold killer",
+  "twist": "built his bull to kill the guildmasters who expelled him, and has not stopped at them",
+  "personality": "proud, cold, contemptuous of anyone who cannot build",
+  "clothing_family": "revealing",
+  "clothes": "a long soot-black leather coat with brass buttons open over a bare chest, heavy gauntlets, fitted trousers, iron-toed boots",
+  "details": "a brass-and-glass monocle on a chain, rings of brass keys on his belt",
+  "gear": "a heavy brass control rod in his right hand; at his side a great clockwork bull of iron and brass twice his height, its horns tipped with steel",
+  "item": "companion (clockwork bull) + point (rod)",
+  "colors": [
+   [
+    "soot black",
+    "#22201e"
+   ],
+   [
+    "brass",
+    "#c8983a"
+   ],
+   [
+    "linen white",
+    "#e8eef0"
+   ]
+  ],
+  "signature": "a clockwork bull twice his height, a masterwork no common could build",
+  "change": ""
+ }
+]

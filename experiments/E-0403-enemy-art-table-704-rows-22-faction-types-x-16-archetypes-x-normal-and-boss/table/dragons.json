@@ -1,0 +1,1258 @@
+[
+ {
+  "type": "Dragons",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Bastion drake",
+  "member": "drakes and wyverns",
+  "people": false,
+  "race": "drake",
+  "gender": "none",
+  "height_cm": 180,
+  "build": "armoured",
+  "body": "a low, broad four-legged drake as long as a cart, its back and flanks covered in thick overlapping crimson plates, a great bony frill fanned round its neck like a shield, short thick legs with blunt black claws, a short heavy tail",
+  "face": "a blunt horned head sunk behind the frill, small deep-set ember eyes, a beak-like jaw of thick teeth, two short horns over the brow",
+  "expression": "a low hiss, the frill flared and the head down",
+  "archetype_family": "territorial brute",
+  "twist": "plants itself before the brood's tunnel and lets the spears break on its frill",
+  "personality": "slow, stubborn, quick to bite anything that reaches round the frill",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "old spearheads lodged in the frill, gold coins ground into the plates of its back",
+  "gear": "its own bony neck-frill held as a wall, and its beak-jaw",
+  "item": "shield: the neck-frill · the jaw strikes",
+  "colors": [
+   [
+    "crimson",
+    "#a8201c"
+   ],
+   [
+    "horn cream",
+    "#d8c8a0"
+   ],
+   [
+    "ash brown",
+    "#4a3a30"
+   ]
+  ],
+  "look": "A fearsome armoured drake with a broad, low silhouette and a great shield-like frill, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Hoard-Shell",
+  "member": "dragons",
+  "people": false,
+  "race": "dragon",
+  "gender": "none",
+  "height_cm": 380,
+  "build": "hulking",
+  "body": "a colossal old earth dragon crouched low on four massive legs, its back a dome of thick black plates with a whole hoard of gold coins, crowns and shields fused into them like armour, short folded wings, a long tail ending in a club of plates",
+  "face": "a heavy horned head with a jaw like a portcullis, molten gold eyes with slit pupils, a fringe of thick horns sweeping back over the neck",
+  "expression": "a slow, ancient glare over the plated shoulder",
+  "archetype_family": "devourer",
+  "twist": "has swallowed the treasuries of three kingdoms and wears what it could not eat fused into its back",
+  "personality": "vast, slow and possessive; will not leave the hoard even to chase",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "the dented shields of the knights who came for the hoard fused among the coins on its back",
+  "gear": "its hoard-plated back turned to the squad like a wall, and its club tail",
+  "item": "shield: the hoard-plated back · the tail club strikes",
+  "colors": [
+   [
+    "obsidian",
+    "#221c1c"
+   ],
+   [
+    "hoard gold",
+    "#d8a83a"
+   ],
+   [
+    "old bronze",
+    "#7a5a30"
+   ]
+  ],
+  "look": "A majestic, terrifying ancient dragon armoured in its own hoard, with a huge low silhouette and real weight, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a whole dragon's hoard of coins, crowns and shields fused into its back as armour",
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Ram-horned war drake",
+  "member": "drakes and wyverns",
+  "people": false,
+  "race": "drake",
+  "gender": "none",
+  "height_cm": 230,
+  "build": "hulking",
+  "body": "a heavy upright war drake on thick hind legs, a deep muscled chest and huge shoulders under dark red scales, short clawed forelegs, wings folded tight, a thick tail braced on the ground",
+  "face": "a broad, short-snouted head under two great curled black ram horns, small smouldering orange eyes, a heavy jaw of blunt fangs",
+  "expression": "a snorting, head-down glare, the nostrils flared",
+  "archetype_family": "apex predator",
+  "twist": "charges castle gates for the dragon and has never yet found one that held",
+  "personality": "short-tempered, single-minded, charges the first thing that moves",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "the iron band of a broken gate still wrapped round one horn, old scars across the brow",
+  "gear": "its great curled horns and the weight of its charge",
+  "item": "natural (horns) · the horns strike",
+  "colors": [
+   [
+    "dark red",
+    "#9a2a1e"
+   ],
+   [
+    "black horn",
+    "#2a2222"
+   ],
+   [
+    "sand",
+    "#c8b088"
+   ]
+  ],
+  "look": "A fearsome, heavily built war drake with huge curled horns and real weight, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Red Colossus",
+  "member": "dragons",
+  "people": false,
+  "race": "dragon",
+  "gender": "none",
+  "height_cm": 400,
+  "build": "towering",
+  "body": "a colossal upright dragon built like a champion wrestler: a huge muscled chest and arms under crimson scales, a narrow armoured waist, powerful digitigrade legs, great wings half spread behind, a long tail ending in a heavy spiked club",
+  "face": "a long, handsome horned dragon head with a strong jaw, swept-back gold horns, molten amber eyes with slit pupils, a crest of cream spines down the neck",
+  "expression": "a proud, contemptuous glare down the snout",
+  "archetype_family": "apex predator",
+  "twist": "fights with fists and tail and never fire, to show the squad it does not need to",
+  "personality": "proud, vain of its strength, merciless",
+  "clothing_family": "worn",
+  "clothes": "heavy gold bands round both upper arms",
+  "details": "a cream-scaled chest and belly, gold rings on its horns",
+  "gear": "its huge clawed fists and the spiked club of its tail",
+  "item": "natural (tail club) · the club strikes",
+  "colors": [
+   [
+    "crimson",
+    "#b0241e"
+   ],
+   [
+    "cream",
+    "#ecdcb8"
+   ],
+   [
+    "dark bronze",
+    "#8a5a2a"
+   ]
+  ],
+  "look": "An attractive, heavily muscled dragon with a champion's build and a powerful clear silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "attractive",
+  "signature": "a champion's body no drake has, and gold bands on its arms",
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Kobold tunnel-knife",
+  "member": "kobolds",
+  "people": true,
+  "race": "kobold",
+  "gender": "man",
+  "height_cm": 115,
+  "build": "lean",
+  "body": "a lean, wiry grown kobold: small and hard-muscled, a long scaled tail, rust-red scales with a cream belly, clawed hands",
+  "face": "a sharp kobold face: a narrow scaled snout, two small swept-back horns, slit-pupilled yellow eyes, a row of needle teeth, a frill of small spines down the neck",
+  "expression": "a cold, low-eyed stare, claws spread",
+  "archetype_family": "fanatic",
+  "twist": "leaves one stolen gold coin on every body for the dragon to count",
+  "personality": "patient in the dark, quick in the open, never fights fair",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted vest of dark scale-sewn hide, a wrapped loincloth over fitted short breeches, wrapped forearms and shins, bare clawed feet",
+  "details": "a cord of pierced gold coins at the hip, soot smeared down the snout",
+  "gear": "his own long claws, filed sharp and capped in bronze",
+  "item": "natural (claws ×2) · the claws strike",
+  "colors": [
+   [
+    "rust scale",
+    "#a8401c"
+   ],
+   [
+    "tunnel blue",
+    "#2a3a5a"
+   ],
+   [
+    "cream belly",
+    "#e0d0b0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Knife-Wing",
+  "member": "drakes and wyverns",
+  "people": false,
+  "race": "wyvern",
+  "gender": "none",
+  "height_cm": 300,
+  "build": "sleek",
+  "body": "a sleek black wyvern standing on two taloned legs, its two great wings ending in hooked claws edged like sickles, a lean armoured body, a long whip tail tipped with a blade of bone",
+  "face": "a narrow, fanged wyvern head with a long snout, swept-back black horns, cold ember-orange eyes, a crest of thin spines",
+  "expression": "a cold, predatory stare, the jaws parted",
+  "archetype_family": "cunning stalker",
+  "twist": "drops from the cliff above and is gone again before the squad looks up",
+  "personality": "silent, quick, cruel; strikes twice and is gone",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "old sword-nicks along the edge of each wing claw, a crimson underbelly",
+  "gear": "its sickle-edged wing claws and the bone blade on its tail",
+  "item": "natural (wing claws ×2) · the claws strike",
+  "colors": [
+   [
+    "obsidian",
+    "#221c1c"
+   ],
+   [
+    "ember orange",
+    "#ff7a2a"
+   ],
+   [
+    "blood crimson",
+    "#7a1414"
+   ]
+  ],
+  "look": "A sleek, deadly black wyvern with a sharp, fast silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "cool",
+  "signature": "wing claws edged like sickles and a bladed tail, a wyvern grown to a great size",
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Kobold brood-spear",
+  "member": "kobolds",
+  "people": true,
+  "race": "kobold",
+  "gender": "man",
+  "height_cm": 120,
+  "build": "slender",
+  "body": "a slender grown kobold: narrow and wiry, a long scaled tail, ochre-gold scales with a cream belly",
+  "face": "a sharp kobold face: a short scaled snout, two curled horns, narrow orange eyes, small sharp teeth, a crest of red spines",
+  "expression": "a hissing snarl over the spear",
+  "archetype_family": "hollow puppet",
+  "twist": "the dragon's voice is in his head and he has not slept in a year",
+  "personality": "blank, obedient, never flinches when the one beside him falls",
+  "clothing_family": "uniform, plain",
+  "clothes": "a crimson scale-sewn tunic belted with cord, a small round bronze cap, wrapped shins, bare clawed feet",
+  "details": "the dragon's claw-mark sign painted in gold on his chest",
+  "gear": "a short bronze-headed spear held in both hands",
+  "item": "point (spear)",
+  "colors": [
+   [
+    "brood crimson",
+    "#a8201c"
+   ],
+   [
+    "ochre scale",
+    "#c09030"
+   ],
+   [
+    "sky blue",
+    "#5a8ac0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Dragon's Right Hand",
+  "member": "dragonkin",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 235,
+  "build": "hunk",
+  "body": "a towering hunk dragonkin: broad shoulders, a hard scaled chest and stomach, long powerful arms, crimson scales with a cream throat and belly, a thick dragon tail",
+  "face": "a dragonkin face: a strong scaled snout of crimson scales, a cream jaw and throat, two long swept-back gold horns, burning amber eyes, a short black crest tied back",
+  "expression": "an imperious, contemptuous glare down the snout",
+  "archetype_family": "fanatic",
+  "twist": "wears a scale from the dragon's own breast set in his breastplate and would die before he let it be taken",
+  "personality": "proud, devoted, cold to anything that is not the dragon",
+  "clothing_family": "armored",
+  "clothes": "a gilded bronze breastplate shaped like dragon scales, royal blue cloth at the hips over fitted dark breeches, bronze greaves over scaled clawed feet",
+  "details": "gold rings along both horns, a scar across the snout",
+  "gear": "a long broad sword of bronze-gold with a dragon-claw crossguard in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "gold",
+    "#d8a83a"
+   ],
+   [
+    "royal blue",
+    "#2a4a9a"
+   ],
+   [
+    "ivory",
+    "#f0e8d8"
+   ]
+  ],
+  "signature": "a breastplate set with a scale from the dragon's own breast",
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Kobold dragon-gunner",
+  "member": "kobolds",
+  "people": true,
+  "race": "kobold",
+  "gender": "man",
+  "height_cm": 118,
+  "build": "lean",
+  "body": "a lean grown kobold: small, wiry and hard, a long scaled tail, dusky red scales with a cream belly",
+  "face": "a sharp kobold face: a narrow snout, small back-swept horns, one slit-pupilled eye squinting, a scar across the other, needle teeth",
+  "expression": "a cold, patient squint along the barrel",
+  "archetype_family": "zealot",
+  "twist": "cast the dragon's face on his barrel and fires only when he swears it has spoken",
+  "personality": "patient, sly, cruel; aims for faces",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long hooded coat of crimson-dyed hide, fitted breeches, wrapped shins, a belt of powder flasks",
+  "details": "powder burns on his snout, a string of spent lead balls round his neck",
+  "gear": "a long bronze gun whose barrel is cast as a dragon's neck, its muzzle a dragon's open jaws, held braced in both hands",
+  "item": "launcher (long gun) · fires from the dragon-jaw muzzle",
+  "colors": [
+   [
+    "dusky red",
+    "#8a2a22"
+   ],
+   [
+    "bronze",
+    "#a07a3a"
+   ],
+   [
+    "pale sky",
+    "#a8c8e0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Cliff-Spitter",
+  "member": "drakes and wyverns",
+  "people": false,
+  "race": "wyvern",
+  "gender": "none",
+  "height_cm": 320,
+  "build": "rangy",
+  "body": "a great rangy wyvern standing tall on taloned legs, wings folded high, a long neck with a swollen venom sac at the throat, bronze-gold scales with a cream throat",
+  "face": "a long narrow wyvern head with a pointed snout, a crown of thin swept horns, unblinking pale gold eyes, a jaw that opens very wide",
+  "expression": "a cold, unblinking fix on its target",
+  "archetype_family": "relentless sentinel",
+  "twist": "watches one pass from one cliff for days and spits at anything that crosses",
+  "personality": "patient, territorial, utterly still until it spits",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "pale venom-stained scales round its jaw, rings of darker gold scales down its tail",
+  "gear": "its own long throat and the venom it spits a long way",
+  "item": "natural (maw) · spits from the maw",
+  "colors": [
+   [
+    "bronze gold",
+    "#b8902e"
+   ],
+   [
+    "cream",
+    "#ecdcb8"
+   ],
+   [
+    "venom green",
+    "#6a8a3a"
+   ]
+  ],
+  "look": "A cool, stunning wyvern with a tall, poised silhouette and a long striking neck, drawn as seriously as a raid boss; no gore.",
+  "tone": "cool",
+  "signature": "a venom sac that spits farther than any bow, and wings that span the cliff",
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Tar salamander",
+  "member": "drakes and wyverns",
+  "people": false,
+  "race": "salamander",
+  "gender": "none",
+  "height_cm": 110,
+  "build": "sinuous",
+  "body": "a long, low fire salamander as long as two men, a sinuous body on four splayed clawed legs, glossy black skin blotched with ember orange, a thick tail",
+  "face": "a broad flat head with a wide lipless mouth, small hard black eyes, a frill of ember-orange gills behind the jaw",
+  "expression": "a cold, flat stare, the mouth open to spit",
+  "archetype_family": "devourer",
+  "twist": "eats the coal from the dragon's forges and spits it back as burning tar",
+  "personality": "sluggish until fed, then spits without stopping",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a glossy wet sheen to the skin, ember-orange spots along its flanks",
+  "gear": "the gobs of burning tar it spits in quick volleys",
+  "item": "natural (maw) · spits from the maw",
+  "colors": [
+   [
+    "tar black",
+    "#1e1a1a"
+   ],
+   [
+    "ember orange",
+    "#ff7a2a"
+   ],
+   [
+    "ash grey",
+    "#7a7470"
+   ]
+  ],
+  "look": "A fearsome, sinuous fire salamander with a low, wide silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Tar Queen",
+  "member": "drakes and wyverns",
+  "people": false,
+  "race": "salamander",
+  "gender": "none",
+  "height_cm": 170,
+  "build": "massive",
+  "body": "a giant fire salamander as long as a wagon, raised high on four thick clawed legs, glossy black hide cracked with ember-orange seams, a crest of spines from head to tail, a heavy swinging tail",
+  "face": "a broad flat head crowned with a ridge of black spines, a wide mouth of small hooked teeth, burning ember eyes, great frilled gills fanned behind the jaw",
+  "expression": "a hissing threat, the gills flared",
+  "archetype_family": "hive mind",
+  "twist": "every salamander in the forge-caves is her brood and spits when she does",
+  "personality": "slow, vast, spiteful; spits until nothing stands",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a ring of gold coins and an old crown sunk into the hide of her brow",
+  "gear": "the burning tar she spits from her mouth in quick volleys",
+  "item": "natural (maw) · spits from the maw",
+  "colors": [
+   [
+    "glossy black",
+    "#1a1616"
+   ],
+   [
+    "crown gold",
+    "#d8a83a"
+   ],
+   [
+    "gill violet",
+    "#6a3a7a"
+   ]
+  ],
+  "look": "A fearsome giant salamander queen with a broad, crested silhouette and real weight, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a crown sunk into her brow and gills fanned wider than a shield",
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Dragonkin scale-hurler",
+  "member": "dragonkin",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 185,
+  "build": "athletic",
+  "body": "an athletic dragonkin woman: toned arms and shoulders, a strong waist and long legs, warm tan skin, a long crimson-scaled tail, crimson scales on her shoulders and hips",
+  "face": "a dragonkin woman's face: warm tan skin, two swept-back crimson horns, sharp golden slit-pupilled eyes, a dusting of small red scales on her cheekbones, long black hair in a high tail",
+  "expression": "a hard, narrow-eyed glare",
+  "archetype_family": "zealot",
+  "twist": "throws only scales the dragon has shed, and gathers every one back after the fight",
+  "personality": "proud, precise, scornful of anyone not of the brood",
+  "clothing_family": "revealing",
+  "clothes": "a crimson scale-mail top that fully covers the bust, a bare midriff, a short split skirt of bronze plates over fitted dark shorts, bronze bracers, sandals laced to the knee",
+  "details": "a gold ring at the root of each horn, a gold chain round her tail",
+  "gear": "a stack of shed dragon scales as sharp as axe blades on a strap at her hip, one held ready in her right hand",
+  "item": "thrown (scale)",
+  "colors": [
+   [
+    "crimson",
+    "#a8201c"
+   ],
+   [
+    "sea teal",
+    "#2a6a6a"
+   ],
+   [
+    "cream",
+    "#ecdcb8"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Shard Lord",
+  "member": "dragonkin",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 245,
+  "build": "bara",
+  "body": "a towering bara dragonkin: a huge thick chest and shoulders, massive scaled arms, a heavy waist, obsidian-black scales with a gold-cream throat and belly, a thick dragon tail",
+  "face": "a dragonkin face: a broad heavy snout of black scales, a cream jaw, four swept-back horns banded in gold, ember-orange eyes, a scarred brow ridge",
+  "expression": "a wrathful, booming roar",
+  "archetype_family": "glutton for power",
+  "twist": "throws the shed scales of the elder itself and means to wear the elder's crown one day",
+  "personality": "arrogant, thunderous, wants the squad to see every throw land",
+  "clothing_family": "revealing",
+  "clothes": "a bronze harness of crossed straps over his bare scaled chest, a gold-scaled war-kilt over fitted dark breeches, bronze bracers, scaled clawed feet",
+  "details": "gold bands on his horns, ember-orange war paint in claw stripes on his chest",
+  "gear": "a great shed scale of the elder dragon as big as a shield, held up in his right hand to throw, more scales racked on a harness at his hip",
+  "item": "thrown (scale)",
+  "colors": [
+   [
+    "obsidian",
+    "#221c1c"
+   ],
+   [
+    "gold-cream",
+    "#e0c890"
+   ],
+   [
+    "ember orange",
+    "#ff7a2a"
+   ]
+  ],
+  "signature": "the elder dragon's own shed scales, each as big as a shield",
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Kobold bile-potter",
+  "member": "kobolds",
+  "people": true,
+  "race": "kobold",
+  "gender": "man",
+  "height_cm": 115,
+  "build": "lean",
+  "body": "a lean grown kobold: small and wiry, a long tail, olive-brown scales with a cream belly, long clever claws",
+  "face": "a sharp kobold face: a narrow snout, small curled horns, bright orange eyes, a burn-pocked snout, needle teeth",
+  "expression": "a gloating hiss",
+  "archetype_family": "glutton for power",
+  "twist": "brews the dragon's own bile and dreams of the day he drinks it",
+  "personality": "spiteful, careful, delighted by what the bile does",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a thick yellow-stained hide apron over a fitted vest, short wrapped breeches, thick hide gloves, bare clawed feet",
+  "details": "a hide mask hung at his throat, burn pocks on his forearms",
+  "gear": "hollowed drake horns stoppered with wax and full of dragon bile, one raised in his right hand to throw, more on a bandolier",
+  "item": "thrown (horn flask)",
+  "colors": [
+   [
+    "bile yellow",
+    "#c8b03a"
+   ],
+   [
+    "kiln clay",
+    "#a85a30"
+   ],
+   [
+    "smoke blue",
+    "#5a6a8a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Egg-Mother",
+  "member": "kobolds",
+  "people": true,
+  "race": "kobold",
+  "gender": "woman",
+  "height_cm": 135,
+  "build": "slender",
+  "body": "a slender grown kobold woman: small, wiry and long-limbed, a grown woman's figure, warm brown skin, a long crimson-scaled tail, crimson scales over her shoulders, forearms and hips",
+  "face": "a sharp kobold woman's face: warm brown skin, two swept-back black horns, slit-pupilled amber eyes, small red scales at her temples, a sharp chin, short black hair",
+  "expression": "a cruel, possessive sneer",
+  "archetype_family": "fanatic",
+  "twist": "keeps the clutch the dragon abandoned and throws the eggs that will never hatch",
+  "personality": "possessive, spiteful, grandly cruel",
+  "clothing_family": "costume",
+  "clothes": "a wrapped rose silk bodice that fully covers the bust, a long split skirt of rose silk, gold anklets, bare clawed feet",
+  "details": "gold rings in her horns, a necklace of eggshell shards",
+  "gear": "a padded hide sling of drake eggs across her body, one egg raised in her right hand to throw",
+  "item": "thrown (egg) · bursts on impact",
+  "colors": [
+   [
+    "egg cream",
+    "#ecdcb8"
+   ],
+   [
+    "silk rose",
+    "#c86a8a"
+   ],
+   [
+    "shell green",
+    "#6a8a6a"
+   ]
+  ],
+  "signature": "a sling of real drake eggs, heavy and hot, that no common is trusted to carry",
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Dragonkin dread-seer",
+  "member": "dragonkin",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 182,
+  "build": "voluptuous",
+  "body": "a voluptuous dragonkin woman: a full bust, a narrow waist and full hips, golden-brown skin, a long black-scaled tail, black scales over her shoulders",
+  "face": "a dragonkin woman's face: golden-brown skin, two long curved black horns, slit-pupilled molten gold eyes, black lips, a scatter of black scales at her cheekbones, long dark red hair",
+  "expression": "a cold, unblinking stare that pins",
+  "archetype_family": "tyrant",
+  "twist": "rules the kobold warrens in the dragon's name and makes them kneel to the stone she carries",
+  "personality": "cold, commanding, cruel to the weak",
+  "clothing_family": "revealing",
+  "clothes": "a black silk gown slit to the hip, the bodice cut low with the bust fully covered, gold chains across the bare back, gold sandals",
+  "details": "a gold ring through the tip of her tail, kohl-dark eyes",
+  "gear": "a great amber dragon's eye-stone with a slit pupil, held up on a gold chain in her right hand",
+  "item": "focus (eye-stone) · casts from the stone's pupil",
+  "colors": [
+   [
+    "obsidian",
+    "#221c1c"
+   ],
+   [
+    "molten gold",
+    "#e0a830"
+   ],
+   [
+    "amethyst",
+    "#7a4aa0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Dread Gaze",
+  "member": "dragons",
+  "people": false,
+  "race": "dragon",
+  "gender": "none",
+  "height_cm": 420,
+  "build": "towering",
+  "body": "a vast ancient dragon standing upright on digitigrade hind legs, a long arched neck, dark crimson scales grown thick and black at the edges, huge wings folded like a mantle, a long tail curled before it",
+  "face": "a long, regal horned head with a crown of black horns, two great molten gold eyes with narrow slit pupils that do not blink, a lipless jaw of long fangs",
+  "expression": "a cold, paralysing stare down at the viewer",
+  "archetype_family": "apex predator",
+  "twist": "never needs to chase: its stare stops the heart in the chest and it walks to its prey",
+  "personality": "unhurried, cold, utterly certain",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "old knights' swords stuck in the scales of its chest, gold dust in the creases of its scales",
+  "gear": "its unblinking eyes, and its jaws and claws",
+  "item": "natural (eyes) · casts from the eyes",
+  "colors": [
+   [
+    "dark crimson",
+    "#6a1414"
+   ],
+   [
+    "ash grey",
+    "#8a8480"
+   ],
+   [
+    "eye gold",
+    "#e8b030"
+   ]
+  ],
+  "look": "A majestic, terrifying ancient dragon with a tall, regal silhouette and a stare that pins, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "eyes whose stare stops the squad cold, a dragon older than the kingdom",
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Red drake",
+  "member": "drakes and wyverns",
+  "people": false,
+  "race": "drake",
+  "gender": "none",
+  "height_cm": 270,
+  "build": "rearing",
+  "body": "a rearing red drake standing upright on its strong hind legs, a muscular scaled body, a long tail curling on the ground, wings folded tight against its back, clawed forelegs",
+  "face": "a horned dragon head with a long snout, glowing orange eyes and a row of small spikes down the neck",
+  "expression": "a smouldering snarl, the jaws parted",
+  "archetype_family": "apex predator",
+  "twist": "burns the field before the brood marches, so nothing stands to meet them",
+  "personality": "proud, greedy, fierce",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a cream-coloured scaled belly, an ember glow between its teeth",
+  "gear": "its own claws, jaws and fire breath",
+  "item": "natural (maw) · breathes from the maw",
+  "colors": [
+   [
+    "crimson red",
+    "#a8201c"
+   ],
+   [
+    "cream",
+    "#ecdcb8"
+   ],
+   [
+    "gold",
+    "#d8a83a"
+   ]
+  ],
+  "look": "A cool, stunning drake with a strong clear silhouette and convincing weight and anatomy, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Elder Flame Dragon",
+  "member": "dragons",
+  "people": false,
+  "race": "dragon",
+  "gender": "none",
+  "height_cm": 420,
+  "build": "colossal",
+  "body": "a colossal crimson body standing upright on powerful digitigrade hind legs, a long neck, massive armoured scales, huge wings with ragged edges, a long spiked tail, great clawed forelegs",
+  "face": "a long horned dragon head crowned with swept-back horns, a jaw of long fangs, molten gold eyes with slit pupils",
+  "expression": "a majestic, wrathful roar",
+  "archetype_family": "devourer",
+  "twist": "has burned three kingdoms' harvests to ash and eats the herds that flee the fire",
+  "personality": "ancient, proud, merciless",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "gold coins and broken armour stuck among the scales of its belly, glowing cracks like embers between its chest scales",
+  "gear": "its own claws, jaws and fire breath",
+  "item": "natural (maw) · breathes from the maw",
+  "colors": [
+   [
+    "crimson",
+    "#a8201c"
+   ],
+   [
+    "black",
+    "#1a1414"
+   ],
+   [
+    "molten gold",
+    "#e8a82a"
+   ]
+  ],
+  "look": "A majestic, terrifying ancient dragon of immense power with a strong clear silhouette and convincing weight and anatomy, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a colossal body and the gold and armour of three kingdoms stuck among its belly scales",
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Kobold fang-caller",
+  "member": "kobolds",
+  "people": true,
+  "race": "kobold",
+  "gender": "woman",
+  "height_cm": 112,
+  "build": "slender",
+  "body": "a slender grown kobold woman: small and wiry, a grown woman's figure, light olive skin, a long gold-scaled tail, gold scales on her shoulders and forearms",
+  "face": "a sharp kobold woman's face: light olive skin, two short straight horns, slit-pupilled ember eyes, gold scales at the corners of her eyes, a narrow chin, cropped dark red hair",
+  "expression": "a cold, venomous stare",
+  "archetype_family": "sadist",
+  "twist": "aims for the eyes first, so the dragon can watch her work",
+  "personality": "precise, spiteful, proud of her aim",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted crimson wrap-tunic belted with gold cord, fitted dark leggings, gold bracers, bare clawed feet",
+  "details": "a gold stud in one ear, red paint down her chin",
+  "gear": "a small brass cage on a short rod, a living coal from the dragon's hoard-fire held inside it",
+  "item": "focus (ember cage) · casts from the coal",
+  "colors": [
+   [
+    "crimson",
+    "#a8201c"
+   ],
+   [
+    "gold scale",
+    "#d8a83a"
+   ],
+   [
+    "dusk lilac",
+    "#9a8ab8"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Lance of Ash",
+  "member": "dragons",
+  "people": false,
+  "race": "dragon",
+  "gender": "none",
+  "height_cm": 400,
+  "build": "sleek",
+  "body": "a long, lean upright dragon on powerful hind legs, a narrow armoured chest, bone-white scales edged in ash grey, long narrow wings swept back, a long straight tail",
+  "face": "a narrow, sharp-snouted dragon head with two long straight horns like lances, pale gold slit-pupilled eyes, a throat ridged with white plates",
+  "expression": "a cold, aimed glare down the snout",
+  "archetype_family": "ancient sovereign",
+  "twist": "breathes not a cloud but one white-hot lance, and has never needed a second",
+  "personality": "aloof, precise, contemptuous of lesser fire-breathers",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a cream throat lined with ember-orange seams, burn-blackened scales on its claws",
+  "gear": "its jaws and the single narrow jet of its breath",
+  "item": "natural (maw) · breathes from the maw",
+  "colors": [
+   [
+    "bone white",
+    "#e8e0d0"
+   ],
+   [
+    "ash grey",
+    "#6a6460"
+   ],
+   [
+    "ember orange",
+    "#ff7a2a"
+   ]
+  ],
+  "look": "A cool, stunning white dragon with a lean, lance-straight silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "cool",
+  "signature": "white scales and lance-straight horns no drake has, a breath like one spear of fire",
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Dragonkin fang-blade",
+  "member": "dragonkin",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 205,
+  "build": "bara",
+  "body": "a bara dragonkin: a broad heavy chest, thick scaled arms and thighs, a solid waist, bronze-red scales with a cream throat and belly, a thick tail",
+  "face": "a dragonkin face: a strong scaled snout of bronze-red scales, a cream jaw, two thick curved horns, ember-orange eyes, a short crest of black spines",
+  "expression": "a fierce, fanged snarl",
+  "archetype_family": "mocking duelist",
+  "twist": "challenges the strongest merc by name and spits at the rest",
+  "personality": "cocky, hot-blooded, eager to prove himself to the dragon",
+  "clothing_family": "revealing",
+  "clothes": "a single crimson-lacquered bronze pauldron, a bare scaled chest under a crossed gold strap, a crimson war-kilt over fitted breeches, bronze greaves",
+  "details": "gold rings in his crest, a burn scar shaped like a claw on his chest",
+  "gear": "a heavy curved sword whose blade is a single huge dragon fang set in a bronze hilt",
+  "item": "blade: the fang blade glows",
+  "colors": [
+   [
+    "bronze red",
+    "#9a4a2a"
+   ],
+   [
+    "cream",
+    "#ecdcb8"
+   ],
+   [
+    "jade",
+    "#2a8a6a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Wyrm's Tooth",
+  "member": "dragonkin",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 255,
+  "build": "bear",
+  "body": "a huge bear-built dragonkin: massive and broad, a deep scaled barrel chest and belly, enormous arms, dark crimson scales going black at the edges, a thick spiked tail",
+  "face": "a dragonkin face: a heavy black-and-crimson snout, a scarred cream jaw, a crown of six back-swept horns, molten orange eyes, one fang missing",
+  "expression": "a triumphant, wrathful roar",
+  "archetype_family": "sadist",
+  "twist": "drags every fight out so the brood can watch from the tunnel mouths",
+  "personality": "vast, gloating, cruel",
+  "clothing_family": "armored",
+  "clothes": "heavy black-bronze plate on his chest and shoulders, crimson cloth at the hips, armoured bracers and greaves, scaled clawed feet",
+  "details": "a necklace of drake teeth, gold bands on his horns",
+  "gear": "a long-hafted glaive whose blade is a whole elder dragon's fang, set in a bronze collar",
+  "item": "blade: the fang blade glows",
+  "colors": [
+   [
+    "dark crimson",
+    "#6a1a1a"
+   ],
+   [
+    "blackened bronze",
+    "#3a3024"
+   ],
+   [
+    "fang ivory",
+    "#e8dcc0"
+   ]
+  ],
+  "signature": "a glaive whose blade is an elder dragon's fang",
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Kobold bell-keeper",
+  "member": "kobolds",
+  "people": true,
+  "race": "kobold",
+  "gender": "man",
+  "height_cm": 118,
+  "build": "lean",
+  "body": "a lean grown kobold: small and wiry, a long tail, ochre scales with a cream belly",
+  "face": "a sharp kobold face: a short snout, small spiralled horns, narrow amber eyes, needle teeth, gold rings in his frills",
+  "expression": "a shrill, chanting hiss",
+  "archetype_family": "schemer",
+  "twist": "rings the brood forward and slips to the back himself",
+  "personality": "shrill, sly, cowardly behind the line",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long crimson robe with a cream sash, gold bracelets, bare clawed feet",
+  "details": "the dragon's claw sign painted in gold on his brow",
+  "gear": "a tall staff topped by a gilded drake skull, its jaw hung with small bronze bells",
+  "item": "focus (bell staff) · casts from the bells",
+  "colors": [
+   [
+    "gold",
+    "#d8a83a"
+   ],
+   [
+    "deep violet",
+    "#4a2a5a"
+   ],
+   [
+    "cream",
+    "#ecdcb8"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The High Priest of the Hoard",
+  "member": "dragonkin",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 235,
+  "build": "musclegut",
+  "body": "a huge musclegut dragonkin: a heavy round belly over a powerful muscled frame, thick scaled arms, gold-bronze scales with a cream belly, a thick tail",
+  "face": "a dragonkin face: a broad gold-bronze snout, a cream jaw, two long horns hung with gold chains, heavy-lidded ember eyes, a gold ring through the snout",
+  "expression": "a gloating, imperious sneer",
+  "archetype_family": "hollow puppet",
+  "twist": "speaks only in the dragon's voice and has forgotten his own name",
+  "personality": "grand, pompous, devoted past reason",
+  "clothing_family": "costume",
+  "clothes": "a heavy crimson and gold vestment open over his bare belly, gold chains across his chest, a gold-scaled kilt, gold sandals",
+  "details": "gold dust rubbed into his scales, rings on every claw",
+  "gear": "a great round gong of beaten hoard-gold hung in a frame of drake horns on a pole, struck with a bronze mallet",
+  "item": "focus (gong) · casts from the gong",
+  "colors": [
+   [
+    "hoard gold",
+    "#d0a030"
+   ],
+   [
+    "vestment crimson",
+    "#9a1a20"
+   ],
+   [
+    "wing grey",
+    "#5a5456"
+   ]
+  ],
+  "signature": "a gong beaten from the dragon's own hoard",
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Kobold ash-witch",
+  "member": "kobolds",
+  "people": true,
+  "race": "kobold",
+  "gender": "woman",
+  "height_cm": 110,
+  "build": "slender",
+  "body": "a slender grown kobold woman: small and wiry, a grown woman's figure, pale ashen skin, a long ash-grey scaled tail, grey scales on her shoulders and hips",
+  "face": "a sharp kobold woman's face: pale ashen skin, two thin curling horns, slit-pupilled ember eyes, ash smeared under the eyes, long black hair braided with small bones",
+  "expression": "a cruel, muttering glare",
+  "archetype_family": "glutton for power",
+  "twist": "smokes the ash from the dragon's bed to take a little of its power",
+  "personality": "spiteful, hungry for more, never satisfied",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a hooded black wrap-dress belted with a cord of gold coins, an ash-grey shawl, bone anklets, bare clawed feet",
+  "details": "ash handprints on the hood, a necklace of burnt bones",
+  "gear": "a long pipe of drake bone, the ash of the dragon's bed smouldering in its bowl",
+  "item": "focus (bone pipe) · casts from the pipe's bowl",
+  "colors": [
+   [
+    "ash grey",
+    "#8a8480"
+   ],
+   [
+    "obsidian",
+    "#221c1c"
+   ],
+   [
+    "coin gold",
+    "#c8a03a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Black Egg Queen",
+  "member": "dragonkin",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 220,
+  "build": "curvy",
+  "body": "a tall curvy dragonkin woman: a full bust, a soft narrow waist and full hips, pale ivory skin, a long black-scaled tail, black scales over her shoulders, hips and the backs of her hands",
+  "face": "a dragonkin woman's face: pale ivory skin, two great curved black horns, slit-pupilled violet-red eyes, black lips, small black scales along her jaw, long straight black hair",
+  "expression": "a cold, venomous smile",
+  "archetype_family": "fanatic",
+  "twist": "cradles the dragon's one black egg and swears what hatches will burn the world",
+  "personality": "cold, devoted, cruel to anyone who comes near the egg",
+  "clothing_family": "revealing",
+  "clothes": "a black silk gown with a high slit, the bodice cut low with the bust fully covered, gold chains across her hips, gold armlets",
+  "details": "gold rings on her horns, black lacquer on her claws",
+  "gear": "a great black dragon egg held in both hands, a thin crack across its shell",
+  "item": "focus (egg) · casts from the crack",
+  "colors": [
+   [
+    "obsidian",
+    "#221c1c"
+   ],
+   [
+    "ivory",
+    "#efe6d6"
+   ],
+   [
+    "violet red",
+    "#8a1a4a"
+   ]
+  ],
+  "signature": "the dragon's black egg, warm and cracked, that no common may touch",
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Dragonkin wing-shield",
+  "member": "dragonkin",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 190,
+  "build": "athletic",
+  "body": "an athletic dragonkin woman: strong shoulders, toned arms, a firm waist and long legs, sun-bronzed skin, a long crimson-scaled tail",
+  "face": "a dragonkin woman's face: sun-bronzed skin, two straight swept-back gold horns, slit-pupilled amber eyes, a line of small crimson scales along her cheekbones, short copper-red hair",
+  "expression": "a stern, scornful glare over the shield rim",
+  "archetype_family": "cold killer",
+  "twist": "guards the brood mothers and has killed every egg-thief she ever caught",
+  "personality": "stern, unbending, merciless to thieves",
+  "clothing_family": "armored",
+  "clothes": "a crimson-lacquered bronze cuirass, bronze pauldrons, a short skirt of bronze plates over fitted dark leggings, greaves and bronze sabatons",
+  "details": "gold claw marks painted down her cuirass",
+  "gear": "a kite shield shaped like a folded dragon's wing, of crimson-lacquered bronze, on her left arm and a flanged bronze mace in her right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "lacquer crimson",
+    "#a8201c"
+   ],
+   [
+    "bronze",
+    "#a07838"
+   ],
+   [
+    "sky blue",
+    "#6a9ac8"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Brood-Warden",
+  "member": "dragonkin",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 250,
+  "build": "bara",
+  "body": "a towering bara dragonkin: a massive chest and shoulders, thick scaled arms, gold scales with a cream throat and belly, a thick tail",
+  "face": "a dragonkin face: a broad golden snout, a cream jaw, two great backswept horns capped in bronze, calm cold amber eyes, an old scar through one nostril",
+  "expression": "an immovable, contemptuous stare",
+  "archetype_family": "brute",
+  "twist": "has never stepped back from the place the dragon set him, and the wing on his arm has never been pierced",
+  "personality": "unshakable, crushing, slow to anger and slower to stop",
+  "clothing_family": "armored",
+  "clothes": "gold-chased bronze plate over his chest and shoulders, a crimson tabard to the knees, armoured greaves over scaled clawed feet",
+  "details": "the brood's claw sign on his breastplate",
+  "gear": "a huge tower shield of gilded bronze shaped like a dragon's spread wing on his left arm, and a heavy bronze warhammer in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "dragon gold",
+    "#d8a83a"
+   ],
+   [
+    "cream",
+    "#ecdcb8"
+   ],
+   [
+    "dark teal",
+    "#1a4a4a"
+   ]
+  ],
+  "signature": "a tower shield shaped like a dragon's spread wing, the brood's highest honour",
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Kobold drake-goad",
+  "member": "kobolds",
+  "people": true,
+  "race": "kobold",
+  "gender": "man",
+  "height_cm": 120,
+  "build": "lean",
+  "body": "a lean grown kobold: small, wiry and scarred, a long tail, dark red scales with a cream belly",
+  "face": "a sharp kobold face: a narrow snout, small back-swept horns, sharp yellow eyes, a notched frill, needle teeth",
+  "expression": "a sly, watchful glare",
+  "archetype_family": "schemer",
+  "twist": "trains his drake to go for the healer first",
+  "personality": "sly, nervous, cruel to the beast and to the squad",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a short hide coat with padded sleeves, fitted breeches, wrapped shins, bare clawed feet",
+  "details": "claw and tooth scars all over his forearms",
+  "gear": "a long bronze goad in his right hand; at his side a crimson war-drake the size of a tiger on a heavy chain",
+  "item": "companion (drake) + point (goad)",
+  "colors": [
+   [
+    "dark red",
+    "#8a2018"
+   ],
+   [
+    "chain iron",
+    "#5a5a5e"
+   ],
+   [
+    "straw yellow",
+    "#d8c060"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragons",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Drake-Mother",
+  "member": "dragonkin",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 210,
+  "build": "voluptuous",
+  "body": "a tall voluptuous dragonkin woman: a full bust, a narrow waist and wide hips, strong thighs, deep bronze skin, a long gold-scaled tail, gold scales on her shoulders and thighs",
+  "face": "a dragonkin woman's face: deep bronze skin, two long curling gold horns, slit-pupilled ember eyes, a dusting of gold scales on her cheeks, long thick black hair bound in gold rings",
+  "expression": "an imperious, gloating glare",
+  "archetype_family": "savage",
+  "twist": "lets her drake eat first from every kill and fights tooth and claw beside it",
+  "personality": "fierce, proud, wild in the fight",
+  "clothing_family": "revealing",
+  "clothes": "a gold-scale breast band that fully covers the bust, a long crimson loincloth skirt slit at both thighs, gold arm rings, gold anklets",
+  "details": "claw-scar lines down her arms from her drake",
+  "gear": "a long gilded goad in her right hand; at her side a great crimson drake twice her height on a gold chain",
+  "item": "companion (drake) + point (goad)",
+  "colors": [
+   [
+    "dragon gold",
+    "#d0a030"
+   ],
+   [
+    "ember orange",
+    "#ff7a2a"
+   ],
+   [
+    "deep bronze",
+    "#5a3a20"
+   ]
+  ],
+  "signature": "a drake twice her height that answers only to her",
+  "change": ""
+ }
+]

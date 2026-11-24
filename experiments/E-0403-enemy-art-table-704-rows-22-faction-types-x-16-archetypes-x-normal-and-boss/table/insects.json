@@ -1,0 +1,1282 @@
+[
+ {
+  "type": "Insects",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Shieldback beetle",
+  "member": "giant insects",
+  "people": false,
+  "race": "beetle",
+  "gender": "none",
+  "height_cm": 140,
+  "build": "armoured",
+  "body": "a giant beetle as wide as a cart, a domed glossy black carapace flared at the front into a broad shield-plate, six thick jointed legs dug into the ground",
+  "face": "a low armoured head tucked under the shield-plate, short serrated mandibles, two small hard amber eyes",
+  "expression": "a braced, unmoving stillness, the shield-plate lowered",
+  "archetype_family": "hive mind",
+  "twist": "locks its legs and shell edge into the ground and the line breaks around it like water round a stone",
+  "personality": "unmoving, unthinking, unbreakable",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "spear-scratches criss-crossing the shield-plate, a faint emerald sheen on the shell",
+  "gear": "its flared shield-plate shell",
+  "item": "natural (shell) · the shell slams",
+  "colors": [
+   [
+    "chitin black",
+    "#1a1c1a"
+   ],
+   [
+    "beetle emerald",
+    "#2f7a4a"
+   ],
+   [
+    "amber",
+    "#c8782a"
+   ]
+  ],
+  "look": "A fearsome armoured beetle with a broad, solid shield silhouette and a glossy carapace, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Door of the Mound",
+  "member": "giant insects",
+  "people": false,
+  "race": "termite soldier",
+  "gender": "none",
+  "height_cm": 200,
+  "build": "hulking",
+  "body": "a colossal termite soldier, a pale amber body with a heavy segmented abdomen, six thick legs, and a huge head armoured in dark chitin shaped like a round plug",
+  "face": "a massive armoured head as broad as a door, two crossed scythe-like black mandibles, no eyes but two pale sensing pits",
+  "expression": "a blind, implacable advance, the great head lowered like a ram",
+  "archetype_family": "hive mind",
+  "twist": "was bred with a head the size of the hive's gate so it could plug the door with its own skull",
+  "personality": "mindless, obedient to the hive, impossible to pass",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "the head plate scarred and chipped, mud of the mound caked on its legs",
+  "gear": "its door-sized armoured head and crossed mandibles",
+  "item": "natural (head) · the mandibles strike",
+  "colors": [
+   [
+    "mound amber",
+    "#c8782a"
+   ],
+   [
+    "chitin black",
+    "#1a1c1a"
+   ],
+   [
+    "pale ivory",
+    "#e8dcc0"
+   ]
+  ],
+  "look": "A terrifying armoured giant with a strong, blocky silhouette and convincing weight, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a head as broad as a gate, grown to plug the hive's door",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Infested beetle-brute",
+  "member": "the infested",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 210,
+  "build": "bara",
+  "body": "a huge bara build, a broad heavy chest and thick arms, grey-green skin with plates of glossy black beetle chitin grown through the shoulders, forearms and down the spine",
+  "face": "a rugged orc face, grey-green skin, two short tusks, a shaved head, eyes gone all glossy black like a beetle's, a dark ridge of chitin over the brow",
+  "expression": "a blank, hollow glare",
+  "archetype_family": "hollow puppet",
+  "twist": "swallowed a beetle grub on a dare at a river camp and has not spoken in his own voice since",
+  "personality": "silent, tireless, moves when the hive moves",
+  "clothing_family": "revealing",
+  "clothes": "a bare chest, a wide iron-studded belt, fitted brown hide trousers, the remains of iron greaves, bare feet with chitin-crusted toes",
+  "details": "a pale grub-shaped bump moving under the skin of his nape, beetle chitin over the knuckles",
+  "gear": "a huge two-handed iron maul",
+  "item": "haft: the maul head",
+  "colors": [
+   [
+    "chitin black",
+    "#1a1c1a"
+   ],
+   [
+    "grey green",
+    "#6a7a60"
+   ],
+   [
+    "iron",
+    "#5a5c60"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Antlered Titan",
+  "member": "giant insects",
+  "people": false,
+  "race": "stag beetle",
+  "gender": "none",
+  "height_cm": 290,
+  "build": "towering",
+  "body": "a colossal stag beetle reared up on its hind legs, a glossy dark chestnut carapace with an emerald sheen, a broad thorax, four forelegs raised",
+  "face": "a broad armoured head with two enormous branching mandibles as long as a man, toothed like antlers, small glossy black eyes",
+  "expression": "a rearing, terrifying threat, the mandibles flung open",
+  "archetype_family": "territorial brute",
+  "twist": "lifts a man in its antler-jaws and throws him the length of the field, then lifts the next",
+  "personality": "proud, brutal, challenges anything that moves",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "the broken half of a knight's lance stuck in its shell",
+  "gear": "its antler-like mandibles, brought down in one great crush",
+  "item": "natural (mandibles) · the jaws crush",
+  "colors": [
+   [
+    "chestnut",
+    "#5a2a1a"
+   ],
+   [
+    "emerald",
+    "#2f8a4a"
+   ],
+   [
+    "black",
+    "#141414"
+   ]
+  ],
+  "look": "A terrifying, majestic beetle colossus with a huge, antlered silhouette and real weight, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "mandibles as long as a man, branching like a stag's antlers",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Reaper mantis",
+  "member": "giant insects",
+  "people": false,
+  "race": "mantis",
+  "gender": "none",
+  "height_cm": 180,
+  "build": "lithe",
+  "body": "a giant praying mantis standing upright, a long slender green body, folded wings along its back, two raptorial forelegs ending in long serrated blades",
+  "face": "a triangular head on a swivelling neck, two big emerald compound eyes with dark pseudo-pupils, small sharp mandibles",
+  "expression": "a cold, swaying stillness before the strike",
+  "archetype_family": "devourer",
+  "twist": "stands so still among the reeds that it is taken for a plant until the first head falls, and eats what it cuts",
+  "personality": "patient, precise, faster than an eye",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a pale yellow edge to each blade",
+  "gear": "its two serrated foreleg blades",
+  "item": "natural (blades ×2) · the blades strike",
+  "colors": [
+   [
+    "mantis green",
+    "#5a9a3a"
+   ],
+   [
+    "venom yellow",
+    "#e0c82a"
+   ],
+   [
+    "dark olive",
+    "#3a4a24"
+   ]
+  ],
+  "look": "A sleek, deadly mantis with a tall, elegant blade-armed silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Orchid Empress",
+  "member": "giant insects",
+  "people": false,
+  "race": "orchid mantis",
+  "gender": "none",
+  "height_cm": 240,
+  "build": "graceful",
+  "body": "a colossal orchid mantis standing tall, a body of pearl-white and violet-pink chitin shaped like flower petals, petal-lobed legs, a long slender thorax, two great raptorial forelegs with blades like scythes",
+  "face": "a petal-crowned triangular head, two huge violet compound eyes, fine mandibles",
+  "expression": "a beautiful, merciless poise, blades raised like a dancer's arms",
+  "archetype_family": "apex predator",
+  "twist": "grows from the queen's garden like a flower, and the hunters who came to pick her were the first to fall",
+  "personality": "graceful, vain, kills to be admired",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a fine violet edge on every petal, dew-like gloss on the chitin",
+  "gear": "her two scythe-bladed forelegs",
+  "item": "natural (blades ×2) · the blades strike",
+  "colors": [
+   [
+    "orchid white",
+    "#f0e8f0"
+   ],
+   [
+    "iridescent violet",
+    "#5a4a9a"
+   ],
+   [
+    "petal pink",
+    "#e0a0c8"
+   ]
+  ],
+  "look": "A stunning, deadly mantis queen, beautiful as an orchid with a tall, elegant silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "attractive",
+  "signature": "a body of flower-shaped chitin and blades like scythes, beautiful as an orchid",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Ant soldier",
+  "member": "giant insects",
+  "people": false,
+  "race": "ant",
+  "gender": "none",
+  "height_cm": 150,
+  "build": "armoured",
+  "body": "a giant soldier ant standing high on six legs, a glossy dark red-brown body, a narrow waist, a heavy armoured head",
+  "face": "a broad head with two thick curved mandibles, small black eyes, bent feelers swept forward",
+  "expression": "a relentless, jaws-open advance",
+  "archetype_family": "hive mind",
+  "twist": "never fights alone and never stops while one of its sisters still stands",
+  "personality": "tireless, fearless, one of thousands",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a pale chalk mark of its nest on the head plate",
+  "gear": "its curved mandibles, one plain bite",
+  "item": "natural (mandibles) · the jaws strike",
+  "colors": [
+   [
+    "ant red",
+    "#7a2a1a"
+   ],
+   [
+    "chitin black",
+    "#1a1c1a"
+   ],
+   [
+    "chalk",
+    "#d8d0c0"
+   ]
+  ],
+  "look": "A fearsome giant ant with a crisp, armoured silhouette and real weight, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Silk Marshal",
+  "member": "spiders",
+  "people": true,
+  "race": "arachne",
+  "gender": "woman",
+  "height_cm": 250,
+  "build": "athletic",
+  "body": "an arachne: a strong athletic woman's body from the hips up, toned arms and shoulders, pale skin with a faint violet tint, joined at the hips to the body of a huge glossy black spider on eight long legs, no fur",
+  "face": "a striking face, pale violet-tinted skin, sharp cheekbones, narrow violet eyes, black hair cropped short at the sides",
+  "expression": "a cold, commanding glare",
+  "archetype_family": "tyrant",
+  "twist": "marshals the brood in ranks like an army and executes any spider that breaks them",
+  "personality": "disciplined, ruthless, contemptuous of disorder",
+  "clothing_family": "armored",
+  "clothes": "a fitted breastplate of black chitin plates laced with silk that fully covers the bust, chitin pauldrons and vambraces",
+  "details": "a violet hourglass mark on her spider abdomen, silk cords wound round the glaive's haft",
+  "gear": "a long glaive with a curved black chitin blade",
+  "item": "blade",
+  "colors": [
+   [
+    "chitin black",
+    "#1a1c1a"
+   ],
+   [
+    "silk white",
+    "#e8e8e0"
+   ],
+   [
+    "violet",
+    "#6a4aaa"
+   ]
+  ],
+  "signature": "a chitin-plated breastplate and a glaive no common spider carries",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Spine-tail scorpion",
+  "member": "giant insects",
+  "people": false,
+  "race": "scorpion",
+  "gender": "none",
+  "height_cm": 130,
+  "build": "armoured",
+  "body": "a giant scorpion as big as a cart, a sand-amber armoured body, heavy pincers held low, a long jointed tail arched high, its stinger a long barbed spine",
+  "face": "a low armoured head, a cluster of small black eyes on the crest, short mouthparts",
+  "expression": "a dead-still aim, the tail drawn back over its body",
+  "archetype_family": "territorial brute",
+  "twist": "buries itself in the sand to the eyes and fires its spine at the first thing that casts a shadow",
+  "personality": "buried, patient, deadly at long range",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a spare spine growing in beside the one it fires",
+  "gear": "its barbed tail spine, fired like a bolt",
+  "item": "natural (tail) · fires from the stinger",
+  "colors": [
+   [
+    "amber",
+    "#c8782a"
+   ],
+   [
+    "sand",
+    "#d8c090"
+   ],
+   [
+    "dark umber",
+    "#3a2a1a"
+   ]
+  ],
+  "look": "A fearsome desert scorpion with a sharp, tail-arched silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Spitting Widow",
+  "member": "spiders",
+  "people": false,
+  "race": "spitting spider",
+  "gender": "none",
+  "height_cm": 200,
+  "build": "high-domed",
+  "body": "a colossal spitting spider, a tall domed amber head-shell spotted black, a short rounded black abdomen, long slender banded legs braced wide",
+  "face": "a high domed head with two large glossy black eyes at the front, short curved fangs held forward to aim",
+  "expression": "a dead-still, patient aim, the fangs levelled",
+  "archetype_family": "cunning stalker",
+  "twist": "spits a line of venom-glue from a hundred paces and pins its target to the ground for the brood",
+  "personality": "patient, exact, never closer than it must be",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "old dried strands of glue zigzagged across its fangs",
+  "gear": "its own venom-glue, spat in one long line from the fangs",
+  "item": "natural (fangs) · fires from the fangs",
+  "colors": [
+   [
+    "amber",
+    "#c8782a"
+   ],
+   [
+    "deep crimson",
+    "#7a1a2a"
+   ],
+   [
+    "silk cream",
+    "#ece4d0"
+   ]
+  ],
+  "look": "A terrifying, sleek giant spider with a tall domed silhouette and long braced legs, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a venom-glue spit that pins a man from a hundred paces",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Needle wasp",
+  "member": "giant insects",
+  "people": false,
+  "race": "wasp",
+  "gender": "none",
+  "height_cm": 120,
+  "build": "sleek",
+  "body": "a giant wasp the length of a man, hovering, a glossy black and venom-yellow banded body, a narrow waist, four amber wings, a long curved stinger",
+  "face": "a black head with two big yellow compound eyes, short sharp mandibles, bent black feelers",
+  "expression": "a furious, darting aggression",
+  "archetype_family": "hive mind",
+  "twist": "fires its stinger, grows another before the next shot, and fires again",
+  "personality": "furious, quick, relentless",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "fine yellow hairs on the thorax",
+  "gear": "its stinger, fired in quick volleys of needles",
+  "item": "natural (stinger) · fires from the stinger",
+  "colors": [
+   [
+    "venom yellow",
+    "#e0c82a"
+   ],
+   [
+    "black",
+    "#141414"
+   ],
+   [
+    "wing amber",
+    "#d8a060"
+   ]
+  ],
+  "look": "A sleek, deadly wasp with a sharp, banded silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Red Hornet",
+  "member": "giant insects",
+  "people": false,
+  "race": "hornet",
+  "gender": "none",
+  "height_cm": 200,
+  "build": "sleek",
+  "body": "a colossal hornet hovering, a glossy rust-red and black thorax, a heavy banded amber abdomen, four broad smoky wings, long legs hanging",
+  "face": "a broad amber head with huge dark compound eyes, heavy jagged mandibles",
+  "expression": "a terrifying, droning fury",
+  "archetype_family": "devourer",
+  "twist": "strips a whole beehive in an hour and has come down from the hills for bigger hives",
+  "personality": "merciless, ravenous, never tires",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a crown of bristling red hairs on its thorax",
+  "gear": "a stinger as long as a sword, firing barbed needles in quick volleys",
+  "item": "natural (stinger) · fires from the stinger",
+  "colors": [
+   [
+    "hornet red",
+    "#9a3a1a"
+   ],
+   [
+    "amber",
+    "#c8782a"
+   ],
+   [
+    "smoke",
+    "#4a4a50"
+   ]
+  ],
+  "look": "A terrifying giant hornet with a sharp, heavy-winged silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a stinger as long as a sword on a hornet bigger than a horse",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Net-weaver spider",
+  "member": "spiders",
+  "people": false,
+  "race": "spider",
+  "gender": "none",
+  "height_cm": 130,
+  "build": "spindly",
+  "body": "a giant spider on long legs, a slim grey-brown body striped emerald, two long front legs held up and stretched apart holding a square of sticky silk net",
+  "face": "two huge dark forward eyes with smaller ones beside them, short fangs",
+  "expression": "a poised, waiting stillness, the net spread wide",
+  "archetype_family": "cunning stalker",
+  "twist": "holds its net between its front legs and casts it over a face from three paces",
+  "personality": "patient, precise, never wastes silk",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "silk threads trailing from its legs",
+  "gear": "a square of sticky silk net held between its front legs, cast",
+  "item": "thrown (net)",
+  "colors": [
+   [
+    "spider grey",
+    "#7a7468"
+   ],
+   [
+    "emerald",
+    "#2f8a4a"
+   ],
+   [
+    "silk white",
+    "#f0f0e8"
+   ]
+  ],
+  "look": "An eerie, sleek spider with a long-legged, net-spread silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Trapdoor Tyrant",
+  "member": "spiders",
+  "people": false,
+  "race": "trapdoor spider",
+  "gender": "none",
+  "height_cm": 170,
+  "build": "hulking",
+  "body": "a colossal trapdoor spider, a heavy glossy black body with a thick hairless abdomen, short powerful legs, holding up its burrow's lid: a round slab of earth and stone bound with silk",
+  "face": "a high armoured head with a tight cluster of glinting eyes, two massive downward fangs",
+  "expression": "a terrifying lunge, the stone lid raised to hurl",
+  "archetype_family": "territorial brute",
+  "twist": "tears the lid off its own burrow and hurls it, then digs a new one under the bodies",
+  "personality": "ambushing, brutal, guards its hole to the death",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "roots and stones caught in the silk of its lid",
+  "gear": "its burrow lid, a slab of earth and stone bound in silk, held up to hurl",
+  "item": "thrown (stone lid)",
+  "colors": [
+   [
+    "chitin black",
+    "#1a1c1a"
+   ],
+   [
+    "clay red",
+    "#a85a3a"
+   ],
+   [
+    "stone grey",
+    "#9a9a90"
+   ]
+  ],
+  "look": "A terrifying heavy spider with a compact, powerful silhouette and real weight, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "its burrow's whole stone lid, thrown like a shield",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Bombardier beetle",
+  "member": "giant insects",
+  "people": false,
+  "race": "bombardier beetle",
+  "gender": "none",
+  "height_cm": 110,
+  "build": "armoured",
+  "body": "a giant bombardier beetle, a glossy dark blue-black shell, a bright amber-orange head and legs, its abdomen tipped up and aimed over its back",
+  "face": "an amber head with small black eyes and short mandibles",
+  "expression": "a crouched, hissing threat, the abdomen raised",
+  "archetype_family": "territorial brute",
+  "twist": "mixes two poisons in its gut and fires the boiling brew where it hears footsteps",
+  "personality": "defensive, sharp-tempered, dangerous to corner",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "stains of old brew around its abdomen tip",
+  "gear": "its own boiling brew, fired from the tail",
+  "item": "natural (abdomen) · casts from the abdomen tip",
+  "colors": [
+   [
+    "blue black",
+    "#1a2030"
+   ],
+   [
+    "amber",
+    "#c8782a"
+   ],
+   [
+    "steel blue",
+    "#4a6a9a"
+   ]
+  ],
+  "look": "A fearsome beetle with a crisp, armoured silhouette and a glossy two-coloured shell, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Brood-Bearer",
+  "member": "the infested",
+  "people": true,
+  "race": "southerner",
+  "heritage": "indian",
+  "skin": "brown",
+  "gender": "woman",
+  "height_cm": 205,
+  "build": "voluptuous",
+  "body": "a voluptuous build, a full bust and wide hips, warm brown skin with glossy emerald chitin grown in plates over the shoulders and hips, two translucent dragonfly wings from her back",
+  "face": "An Indian-style face, warm brown skin, large eyes gone glossy emerald like a beetle's, a straight nose, full lips, long black hair with chitin ridges at the temples",
+  "expression": "an empty, serene smile, cold and wrong",
+  "archetype_family": "hollow puppet",
+  "twist": "was a court alchemist who opened the wrong jar, and now carries the hive's eggs in her flasks",
+  "personality": "serene, mechanical, speaks for the hive",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted emerald silk choli that fully covers the bust, a long wrapped skirt of dark silk, a wide belt of glass flasks, gold anklets",
+  "details": "a pale parasite curled at her nape, gold bangles grown over with chitin",
+  "gear": "a glass flask of writhing grubs held up to throw, more flasks at her belt",
+  "item": "thrown (flask)",
+  "colors": [
+   [
+    "emerald",
+    "#2f8a4a"
+   ],
+   [
+    "gold",
+    "#d0a838"
+   ],
+   [
+    "deep plum",
+    "#4a2040"
+   ]
+  ],
+  "signature": "wings from her back and flasks of the hive's living brood",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Moth-winged seer",
+  "member": "the infested",
+  "people": true,
+  "race": "easterner",
+  "heritage": "korean",
+  "skin": "fair",
+  "gender": "man",
+  "height_cm": 180,
+  "build": "lean",
+  "body": "a lean, long-limbed build, fair pale skin, two broad dusty grey moth wings grown from his shoulder blades, fine grey chitin along the collarbones",
+  "face": "A Korean face, fair pale skin, a straight nose, a narrow jaw, eyes gone huge and black like a moth's, long grey-black hair, two feathered moth antennae from the brow",
+  "expression": "a blank, swaying trance",
+  "archetype_family": "hollow puppet",
+  "twist": "was the village's fortune-teller and still speaks fortunes, all of them the hive's",
+  "personality": "dreamy, slow, utterly gone",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long open grey robe belted with a cord, loose dark trousers, bare feet",
+  "details": "a pale grub curled at the nape of his neck, fine grey dust on his hands",
+  "gear": "a tall staff of dry reed topped by a cocoon bound in silk",
+  "item": "focus (staff) · casts from the wings",
+  "colors": [
+   [
+    "moth grey",
+    "#8a8478"
+   ],
+   [
+    "iridescent violet",
+    "#5a4a9a"
+   ],
+   [
+    "ash white",
+    "#e8e4dc"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Death's-Head",
+  "member": "giant insects",
+  "people": false,
+  "race": "moth",
+  "gender": "none",
+  "height_cm": 230,
+  "build": "vast-winged",
+  "body": "a colossal hawk moth, a thick furred dark thorax marked with a pale skull-shaped pattern, a banded amber and black abdomen, two vast dark wings spread, each marked with a pale eyespot",
+  "face": "a broad furred head, two great dark glossy eyes, feathered antennae swept back",
+  "expression": "an eerie, looming hover, the wings spread to show the skull",
+  "archetype_family": "abomination",
+  "twist": "comes at dusk to the lamps of the camp, and men who see the skull on its back lose the strength in their arms",
+  "personality": "drawn to light, silent, terrifying up close",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "dusty dark scales on the wings, a few worn bare",
+  "gear": "its vast patterned wings, beaten slow",
+  "item": "natural (wings) · casts from the wings",
+  "colors": [
+   [
+    "moth black",
+    "#201c1a"
+   ],
+   [
+    "iridescent violet",
+    "#5a4a9a"
+   ],
+   [
+    "dust rose",
+    "#b88a80"
+   ]
+  ],
+  "look": "A terrifying, majestic giant moth with a huge, wide-winged silhouette and a skull marking, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a skull-shaped marking on its back and wings as wide as a cart",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Shrieking cicada",
+  "member": "giant insects",
+  "people": false,
+  "race": "cicada",
+  "gender": "none",
+  "height_cm": 120,
+  "build": "stout",
+  "body": "a giant cicada clinging upright, a thick emerald-green body, clear veined wings folded like a roof, ridged drum plates on its sides",
+  "face": "a broad blunt head with two wide-set red eyes",
+  "expression": "a rigid, deafening shriek, the drum plates swelling",
+  "archetype_family": "territorial brute",
+  "twist": "shrieks so loud that every soldier on the line drops his weapon to cover his ears",
+  "personality": "mindless, loud, fearless",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "an empty old skin still clinging to its back legs",
+  "gear": "its drum plates",
+  "item": "natural (sides) · casts from the drum plates",
+  "colors": [
+   [
+    "emerald",
+    "#2f8a4a"
+   ],
+   [
+    "red eye",
+    "#b02a20"
+   ],
+   [
+    "clear grey",
+    "#c8ccc8"
+   ]
+  ],
+  "look": "A fearsome giant cicada with a solid, roof-winged silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Locust King",
+  "member": "giant insects",
+  "people": false,
+  "race": "locust",
+  "gender": "none",
+  "height_cm": 260,
+  "build": "towering",
+  "body": "a colossal desert locust reared up on its great hind legs, a sand-yellow and black-banded body, armoured thorax plates like a breastplate, long brown wings spread",
+  "face": "a long armoured head with heavy black mandibles, two huge amber eyes, long feelers swept back like a crown",
+  "expression": "a terrifying, ravenous roar of wings",
+  "archetype_family": "devourer",
+  "twist": "comes before the swarm, and where it lands the harvest and the harvesters are gone by morning",
+  "personality": "ravenous, endless, a famine on legs",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "stalks of torn wheat caught in its leg spines",
+  "gear": "its beating wings and great hind legs",
+  "item": "natural (wings) · casts from the beating wings",
+  "colors": [
+   [
+    "venom yellow",
+    "#e0c82a"
+   ],
+   [
+    "locust brown",
+    "#6a4a2a"
+   ],
+   [
+    "black",
+    "#141414"
+   ]
+  ],
+  "look": "A terrifying giant locust, a plague given a body, with a huge, armoured silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a crown of swept feelers and armoured plates like a king's breastplate",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Jewel jumper",
+  "member": "spiders",
+  "people": false,
+  "race": "jumping spider",
+  "gender": "none",
+  "height_cm": 100,
+  "build": "compact",
+  "body": "a giant jumping spider, a compact black body flecked with iridescent emerald and violet scales, short powerful legs",
+  "face": "a square head with two huge glossy black forward eyes, emerald-green fangs",
+  "expression": "a sharp, locked-on stare, poised to leap",
+  "archetype_family": "cunning stalker",
+  "twist": "watches one man with its great eyes until he stops moving, then jumps on the next",
+  "personality": "curious, quick, single-minded",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a fringe of white bristles over its eyes",
+  "gear": "its great forward eyes",
+  "item": "natural (eyes) · casts from the eyes",
+  "colors": [
+   [
+    "chitin black",
+    "#1a1c1a"
+   ],
+   [
+    "jewel emerald",
+    "#3aaa6a"
+   ],
+   [
+    "white",
+    "#f0f0ec"
+   ]
+  ],
+  "look": "A sleek, striking jumping spider with a compact, crisp silhouette and jewel-like scales, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Silk Seer",
+  "member": "spiders",
+  "people": true,
+  "race": "arachne",
+  "gender": "woman",
+  "height_cm": 245,
+  "build": "slender",
+  "body": "an arachne: a slender woman's body from the hips up, long arms, pale grey-white skin, joined at the hips to the body of a huge pale grey spider with violet-banded legs, no fur",
+  "face": "a beautiful, severe face, pale grey-white skin, long silver-white hair falling to the waist, cold violet eyes, dark violet lips",
+  "expression": "an imperious, cold stare",
+  "archetype_family": "schemer",
+  "twist": "reads the threads of her web like a book and has foreseen the squad's fall in it",
+  "personality": "aloof, calculating, never wrong in her own eyes",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a high-collared fitted bodice of woven grey silk that fully covers the bust, long silk sleeves to the fingers, a silver chain belt at the waist",
+  "details": "a violet crystal set on her brow, silk threads trailing from her fingertips",
+  "gear": "a violet crystal orb held in a cradle of woven silk in her right hand",
+  "item": "focus (orb) · casts from the crystal",
+  "colors": [
+   [
+    "pale grey",
+    "#c8c8cc"
+   ],
+   [
+    "iridescent violet",
+    "#5a4a9a"
+   ],
+   [
+    "silver",
+    "#a8a8b0"
+   ]
+  ],
+  "signature": "a violet crystal orb in a cradle of her own woven silk",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Arachne venom-blade",
+  "member": "spiders",
+  "people": true,
+  "race": "arachne",
+  "gender": "woman",
+  "height_cm": 195,
+  "build": "athletic",
+  "body": "an arachne: an athletic woman's body from the hips up, toned arms and stomach, olive skin, joined at the hips to the body of a black spider striped venom-yellow, no fur",
+  "face": "a sharp face, olive skin, narrow yellow eyes, high cheekbones, a black undercut with a long yellow-streaked fringe",
+  "expression": "a vicious snarl, the blade raised",
+  "archetype_family": "sadist",
+  "twist": "coats her chitin sword in her own venom before every fight and licks the drops from the edge",
+  "personality": "wild, hot-tempered, eager for blood",
+  "clothing_family": "skimpy",
+  "clothes": "a black chitin breast-plate on silk cords that fully covers the bust, a silk wrap at the hips, chitin bracers",
+  "details": "yellow stripes painted down her arms to match her legs",
+  "gear": "a curved black chitin sword",
+  "item": "blade: the edge glows",
+  "colors": [
+   [
+    "chitin black",
+    "#1a1c1a"
+   ],
+   [
+    "venom yellow",
+    "#e0c82a"
+   ],
+   [
+    "blood red",
+    "#9a1a2a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Emperor Scorpion",
+  "member": "giant insects",
+  "people": false,
+  "race": "scorpion",
+  "gender": "none",
+  "height_cm": 235,
+  "build": "armoured",
+  "body": "a colossal black scorpion, a glossy blue-black armoured body, two enormous crushing pincers held forward, a thick segmented tail arched over its back",
+  "face": "a broad armoured head with a pair of glinting black eyes on the crest, heavy mouthparts",
+  "expression": "a terrifying, pincers-wide advance",
+  "archetype_family": "apex predator",
+  "twist": "crushes armour in its pincers like eggshells and has a hall of dented helmets in its burrow",
+  "personality": "methodical, armoured, merciless",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a dented crown caught on one pincer's spikes, venom-yellow joints between the plates",
+  "gear": "its two crushing pincers",
+  "item": "natural (pincers ×2) · the pincers glow",
+  "colors": [
+   [
+    "blue black",
+    "#1a1c2a"
+   ],
+   [
+    "venom yellow",
+    "#e0c82a"
+   ],
+   [
+    "bone white",
+    "#e8e0d0"
+   ]
+  ],
+  "look": "A terrifying, majestic armoured colossus with a broad, pincered silhouette and real weight, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "pincers big enough to crush a knight and a dented crown caught on one",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Hive-priest",
+  "member": "the infested",
+  "people": true,
+  "race": "westerner",
+  "heritage": "roman",
+  "skin": "fair",
+  "gender": "man",
+  "height_cm": 185,
+  "build": "hunk",
+  "body": "a tall hunk build, a broad chest and narrow waist, fair skin with plates of glossy amber chitin grown over the shoulders and down the arms",
+  "face": "A Roman face, fair skin, a straight strong nose, a firm jaw, eyes gone glossy amber like a bee's, short dark curls, two short antennae from the brow",
+  "expression": "a fervent, empty stare",
+  "archetype_family": "fanatic",
+  "twist": "rings the hive's bell over the fight and every infested on the field moves faster at once",
+  "personality": "devout, loud, joyful in a way no man should be",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a sleeveless amber linen tunic belted with rope, a short cloak of grey wool, sandals laced to the knee",
+  "details": "a wax-sealed comb hung at his belt, a parasite curled at his nape",
+  "gear": "a tall staff topped by a brass bell shaped like a hive",
+  "item": "focus (bell staff) · casts from the bell",
+  "colors": [
+   [
+    "amber",
+    "#c8782a"
+   ],
+   [
+    "honey",
+    "#e8b84a"
+   ],
+   [
+    "grey wool",
+    "#7a7a7a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Mound Queen",
+  "member": "giant insects",
+  "people": false,
+  "race": "ant queen",
+  "gender": "none",
+  "height_cm": 250,
+  "build": "regal",
+  "body": "a colossal winged ant queen standing tall on six long legs, a sleek glossy dark violet-black body, a long tapered abdomen, four long clear wings folded behind her like a mantle",
+  "face": "an elegant armoured head with a crest of chitin like a crown, two large dark compound eyes, fine curved mandibles",
+  "expression": "a majestic, regal stillness",
+  "archetype_family": "ancient sovereign",
+  "twist": "has ruled the same mound for a century and every ant on the field is her daughter",
+  "personality": "stately, cold, commands without a sound",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a sheen of iridescent violet across the wings",
+  "gear": "her crowned head and her silent scent",
+  "item": "natural (antennae) · casts from the antennae",
+  "colors": [
+   [
+    "iridescent violet",
+    "#5a4a9a"
+   ],
+   [
+    "chitin black",
+    "#1a1c1a"
+   ],
+   [
+    "queen gold",
+    "#d8b048"
+   ]
+  ],
+  "look": "A majestic, stunning insect queen with a tall, crowned, mantle-winged silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "cool",
+  "signature": "a crown of chitin and wings worn like a mantle, mother of the whole mound",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Spindle witch",
+  "member": "spiders",
+  "people": true,
+  "race": "arachne",
+  "gender": "woman",
+  "height_cm": 190,
+  "build": "curvy",
+  "body": "an arachne: a curvy woman's body from the hips up, a full bust and narrow waist, pale olive skin, joined at the hips to the body of a dark emerald spider on long thin legs, no fur",
+  "face": "a sly face, pale olive skin, heavy-lidded emerald eyes, dark green lips, long dark hair woven with silk threads",
+  "expression": "a slow, cruel smile",
+  "archetype_family": "schemer",
+  "twist": "spins a thread for each enemy and snips it slowly, a little at a time",
+  "personality": "patient, spiteful, enjoys the waiting",
+  "clothing_family": "revealing",
+  "clothes": "a low-cut bodice of dark silk that fully covers the bust, long open sleeves of sheer silk, silver rings on every finger",
+  "details": "a dark emerald hourglass mark on her abdomen",
+  "gear": "a black wooden spindle wound with grey thread and a pair of silver shears",
+  "item": "focus (spindle) · casts from the thread",
+  "colors": [
+   [
+    "emerald",
+    "#2f8a4a"
+   ],
+   [
+    "dark silk",
+    "#2a2a34"
+   ],
+   [
+    "silver",
+    "#b8b8c0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Widow Below",
+  "member": "spiders",
+  "people": false,
+  "race": "black widow",
+  "gender": "none",
+  "height_cm": 250,
+  "build": "spindly",
+  "body": "a colossal black widow spider, a huge glossy black round abdomen marked with a blood-red hourglass, eight long thin jointed legs raised high",
+  "face": "a small glossy black head with a cluster of shining dark eyes, curved black fangs",
+  "expression": "a terrifying, poised stillness",
+  "archetype_family": "devourer",
+  "twist": "has eaten every spider that tried to share her cellar, and the cellar was once a castle",
+  "personality": "patient, poisonous, always hungry",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "old silk shrouds hanging from her legs",
+  "gear": "her fangs and her venom",
+  "item": "natural (fangs) · casts from the fangs",
+  "colors": [
+   [
+    "widow black",
+    "#101012"
+   ],
+   [
+    "hourglass red",
+    "#b01a1a"
+   ],
+   [
+    "silk grey",
+    "#a8a8a0"
+   ]
+  ],
+  "look": "A terrifying, glossy spider queen with a tall, long-legged silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a blood-red hourglass on an abdomen as big as a barrel",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Infested knight",
+  "member": "the infested",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 195,
+  "build": "hunk",
+  "body": "a tall hunk build, broad shoulders and a narrow waist, dark bronze scales with glossy black chitin grown over them in plates, a thick dragon tail",
+  "face": "a dragonkin face, a strong bronze-scaled snout, swept-back horns crusted with chitin, eyes gone glossy black and faceted",
+  "expression": "a hollow, fervent glare",
+  "archetype_family": "hollow puppet",
+  "twist": "was a knight sent to burn the hive, and now guards it with the same oath",
+  "personality": "unshakable, silent, devoted to the queen",
+  "clothing_family": "armored",
+  "clothes": "black steel plate armour half overgrown with chitin, a long dark green tabard, armoured greaves over scaled feet",
+  "details": "a parasite curled under the gorget, the order's old badge half covered by chitin",
+  "gear": "a beetle-shell shield on his left arm and a black steel longsword in his right hand",
+  "item": "shield + blade",
+  "colors": [
+   [
+    "bronze",
+    "#b08a4a"
+   ],
+   [
+    "chitin black",
+    "#1a1c1a"
+   ],
+   [
+    "iron grey",
+    "#8a8c90"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Golden Scarab",
+  "member": "giant insects",
+  "people": false,
+  "race": "scarab",
+  "gender": "none",
+  "height_cm": 235,
+  "build": "armoured",
+  "body": "a colossal scarab beetle, a domed shell of glossy gold-green metal-bright chitin, a broad toothed head plate, powerful spiked forelegs",
+  "face": "a wide toothed head shield like a crown, small glowing amber eyes, a single short forward horn",
+  "expression": "a majestic, unshakable advance",
+  "archetype_family": "relentless sentinel",
+  "twist": "heals its cracked shell by rolling in the dead, and comes back gleaming",
+  "personality": "ponderous, ancient, never turns",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "gold coins and ring-bands caught in the seams of its shell",
+  "gear": "its domed gold shell as a shield and its toothed head as a hammer",
+  "item": "natural (shell) · shield and strike",
+  "colors": [
+   [
+    "scarab gold",
+    "#c8a030"
+   ],
+   [
+    "emerald",
+    "#2f8a4a"
+   ],
+   [
+    "dark bronze",
+    "#4a3a1a"
+   ]
+  ],
+  "look": "A majestic, gleaming armoured beetle with a strong, domed silhouette and real weight, drawn as seriously as a raid boss; no gore.",
+  "tone": "cool",
+  "signature": "a shell of gleaming gold-green chitin and a head shield like a crown",
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Brood-tender",
+  "member": "spiders",
+  "people": true,
+  "race": "arachne",
+  "gender": "woman",
+  "height_cm": 205,
+  "build": "slender",
+  "body": "an arachne: a slender woman's body from the hips up, long arms, light tan skin, joined at the hips to the body of a banded brown and amber spider, no fur",
+  "face": "a sharp face, light tan skin, amber eyes, a pointed chin, short wild auburn hair",
+  "expression": "a cold, watchful glare",
+  "archetype_family": "schemer",
+  "twist": "raises one giant wasp from the egg in her web and sends it at one throat at a time",
+  "personality": "quiet, practical, fond of her wasp and nothing else",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted wrap of brown silk across the chest that fully covers the bust, silk arm wraps, a belt of silk cords",
+  "details": "amber bands on her spider legs, a wasp sting healed on her shoulder",
+  "gear": "a silk tether in her right hand; on it a giant hunting wasp the size of a hawk",
+  "item": "companion (wasp) + point",
+  "colors": [
+   [
+    "venom yellow",
+    "#e0c82a"
+   ],
+   [
+    "rust brown",
+    "#7a3a1a"
+   ],
+   [
+    "sky grey",
+    "#8a9aa8"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Insects",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Brood Matriarch",
+  "member": "spiders",
+  "people": true,
+  "race": "arachne",
+  "gender": "woman",
+  "height_cm": 260,
+  "build": "voluptuous",
+  "body": "an arachne: a voluptuous woman's body from the hips up, a full bust and wide hips, deep tan skin, joined at the hips to the body of a huge black spider with emerald-banded legs, no fur",
+  "face": "a regal face, deep tan skin, heavy-lidded emerald eyes, full dark lips, long black hair in coils held by silver pins",
+  "expression": "a triumphant, imperious glare",
+  "archetype_family": "schemer",
+  "twist": "has bred one of her spiders to the size of a bull and means to breed one bigger than a keep",
+  "personality": "ambitious, doting on her brood, merciless to all else",
+  "clothing_family": "revealing",
+  "clothes": "a jewelled silk bodice that fully covers the bust and leaves the midriff bare, silver arm cuffs, silk tassels at the hips",
+  "details": "emerald and silver jewels on her brow, silk threads to her pet's legs",
+  "gear": "a long silver goad in her right hand; at her side a giant emerald-banded hunting spider as big as a bull",
+  "item": "companion (spider) + point (goad)",
+  "colors": [
+   [
+    "emerald",
+    "#2f8a4a"
+   ],
+   [
+    "silver",
+    "#c0c0c8"
+   ],
+   [
+    "deep black",
+    "#121212"
+   ]
+  ],
+  "signature": "a hunting spider as big as a bull, bred by her, at her side",
+  "change": ""
+ }
+]

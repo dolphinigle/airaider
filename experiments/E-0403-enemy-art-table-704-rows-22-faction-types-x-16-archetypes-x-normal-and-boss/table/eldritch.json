@@ -1,0 +1,1260 @@
+[
+ {
+  "type": "Eldritch",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Crab-shell deep one",
+  "member": "deep ones",
+  "people": true,
+  "race": "deep one",
+  "gender": "man",
+  "height_cm": 205,
+  "build": "bara",
+  "body": "a huge bara build, a massive chest and arms, blue-grey skin with a scaled sheen across the shoulders, gill slits along the ribs, webbed hands",
+  "face": "a broad handsome face, a heavy brow, large dark eyes with luminous teal irises, gill slits at the jaw, a crest of dark fins in place of hair",
+  "expression": "a zealous, unblinking glare",
+  "archetype_family": "zealot",
+  "twist": "took the shell from a crab the size of a cart, and the crab still lives in his prayers",
+  "personality": "sets the shell before him and lets the squad break their blades on it",
+  "clothing_family": "revealing",
+  "clothes": "a bare chest under a harness of black coral plates, a wrap of dark kelp-green cloth at the hips over fitted scale-hide trousers, coral greaves",
+  "details": "luminous teal spots down his arms, black pearls threaded through the fin crest",
+  "gear": "a great shield made from the shell of a giant crab, one of its claws still on the rim, and a short coral-headed club",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "abyss teal",
+    "#1f5a5f"
+   ],
+   [
+    "crab red",
+    "#a84a30"
+   ],
+   [
+    "coral black",
+    "#1a1a20"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Shellwall Horror",
+  "member": "horrors",
+  "people": false,
+  "race": "horror",
+  "gender": "none",
+  "height_cm": 330,
+  "build": "armoured",
+  "body": "a towering horror whose whole front is a wall of overlapping black chitin plates, eight great tentacles beneath it bracing it to the ground, smaller tentacles curling round the edges of the plates",
+  "face": "no face: a long slit of eldritch magenta light between the top two plates, a crown of tentacle tips curling above it",
+  "expression": "a cold, implacable presence",
+  "archetype_family": "ancient sovereign",
+  "twist": "was the gate of a drowned city before the city was a city",
+  "personality": "plants its tentacles and becomes a wall; nothing passes while it stands",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "star-gold markings spiralling over the black plates, barnacles in the seams",
+  "gear": "its own wall of black chitin plates, braced on eight tentacles",
+  "item": "shield + natural (tentacles)",
+  "colors": [
+   [
+    "deep purple",
+    "#3a1f4f"
+   ],
+   [
+    "chitin black",
+    "#141218"
+   ],
+   [
+    "star gold",
+    "#d8b03a"
+   ]
+  ],
+  "look": "A towering, majestic horror, its front a wall of black chitin plates braced on eight tentacles",
+  "tone": "fearsome",
+  "signature": "a chitin wall as wide as a gate, braced on eight tentacles",
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Abyssal maul-horror",
+  "member": "horrors",
+  "people": false,
+  "race": "horror",
+  "gender": "none",
+  "height_cm": 240,
+  "build": "hulking",
+  "body": "a hulking horror with a broad hunched back of grey-violet hide, a heavy chest, two huge arms ending in great knotted clubs of tentacle",
+  "face": "a small low head sunk between the shoulders, a smooth eyeless front split by a wide fanged maw",
+  "expression": "a slow, crushing menace",
+  "archetype_family": "devourer",
+  "twist": "pounds the sea floor all night and the living above it hear the drum",
+  "personality": "lifts both clubbed arms and brings them down together",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "pale scars across its back, barnacles on the knuckles of its clubs",
+  "gear": "its own two arms, each ending in a great knotted club of tentacle",
+  "item": "natural (clubbed arms)",
+  "colors": [
+   [
+    "bruise magenta",
+    "#8a2a6a"
+   ],
+   [
+    "hide grey-violet",
+    "#5a4a6a"
+   ],
+   [
+    "barnacle white",
+    "#e0dcd0"
+   ]
+  ],
+  "look": "A terrifying hulking horror, both arms ending in great knotted clubs of tentacle",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Leviathan's Jaw",
+  "member": "deep ones",
+  "people": true,
+  "race": "deep one",
+  "gender": "man",
+  "height_cm": 300,
+  "build": "bara",
+  "body": "a towering bara build, a massive chest, huge arms and a thick neck, dark teal skin scaled across the shoulders and back, gill slits along the ribs",
+  "face": "a broad fierce face, a heavy jaw, luminous teal eyes, gill slits at the jaw, a tall crest of black fins swept back like a mane",
+  "expression": "a wrathful, butcher's glare",
+  "archetype_family": "butcher",
+  "twist": "killed the leviathan whose jaw he swings, and ate its heart raw",
+  "personality": "swings the jaw in wide slow arcs and carves through whatever it meets",
+  "clothing_family": "revealing",
+  "clothes": "a bare chest crossed by a harness of leviathan teeth, a wide belt of sharkskin, a short kelp-green war wrap over fitted scale-hide trousers",
+  "details": "a necklace of shark teeth, luminous teal bands on his arms",
+  "gear": "a huge two-handed weapon made from a leviathan's jawbone, its edge lined with teeth as long as daggers",
+  "item": "haft: the jawbone",
+  "colors": [
+   [
+    "abyss teal",
+    "#1f5a5f"
+   ],
+   [
+    "jawbone ivory",
+    "#e8dcc4"
+   ],
+   [
+    "blood maroon",
+    "#5a1a24"
+   ]
+  ],
+  "signature": "a leviathan's whole jawbone as a weapon, and a harness of its teeth",
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Eel-quick deep one",
+  "member": "deep ones",
+  "people": true,
+  "race": "deep one",
+  "gender": "woman",
+  "height_cm": 176,
+  "build": "slender",
+  "body": "a slender build, long legs and a narrow waist, smooth blue-violet skin with luminous spots along the hips and arms, webbed fingers, fin ridges on the forearms",
+  "face": "a sharp beautiful face, large black eyes with luminous teal rims, gill slits at the jaw, long dark tentacle-tipped hair",
+  "expression": "a savage, hungry stare",
+  "archetype_family": "savage",
+  "twist": "swims up behind the boats at night and only the wake ever shows",
+  "personality": "slides in low, slashes twice and is gone",
+  "clothing_family": "skimpy",
+  "clothes": "a wrap of dark teal cloth over the bust, a short wrap skirt slit to the hip, black pearl anklets, bare webbed feet",
+  "details": "black pearls on her fingers, luminous spots along her ribs",
+  "gear": "two hooked knives of black coral, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "abyss teal",
+    "#1f5a5f"
+   ],
+   [
+    "blue-violet",
+    "#4a3a7a"
+   ],
+   [
+    "lure teal",
+    "#3ad0c0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Swordfish Barb",
+  "member": "deep ones",
+  "people": true,
+  "race": "deep one",
+  "gender": "man",
+  "height_cm": 225,
+  "build": "hunk",
+  "body": "a tall muscular hunk build, broad shoulders and a narrow waist, sleek silver-blue scaled skin, gill slits along the ribs, sail-like fins down both forearms",
+  "face": "a sharp handsome face, luminous gold-ringed eyes, gill slits at the jaw, a swept-back crest of indigo fins",
+  "expression": "a cold, butcher's focus",
+  "archetype_family": "butcher",
+  "twist": "cut the bills from two great swordfish and has been cutting with them since",
+  "personality": "darts in faster than a blade can turn, and cuts twice for every cut taken",
+  "clothing_family": "skimpy",
+  "clothes": "a short wrap of indigo sharkskin at the hips over fitted scale-hide shorts, a coral arm guard, bare webbed feet",
+  "details": "a gold ring through one fin, luminous lines down his spine",
+  "gear": "two long serrated swordfish bills set in coral grips, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "silver blue",
+    "#8aa0c0"
+   ],
+   [
+    "indigo",
+    "#2a2a6a"
+   ],
+   [
+    "star gold",
+    "#d8b03a"
+   ]
+  ],
+  "signature": "two swordfish bills as long as swords, and sail-fins down both arms",
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Coral-glaive deep one",
+  "member": "deep ones",
+  "people": true,
+  "race": "deep one",
+  "gender": "woman",
+  "height_cm": 182,
+  "build": "curvy",
+  "body": "a curvy build, a full bust and hips, smooth sea-green skin with a scaled sheen at the shoulders, webbed hands",
+  "face": "a strong pretty face, luminous teal eyes, gill slits at the jaw, long dark hair with tentacle tips bound back in a coral ring",
+  "expression": "a zealous, cold glare",
+  "archetype_family": "zealot",
+  "twist": "swore her first catch to the thing below and has never kept a catch since",
+  "personality": "steady and devout; each sweep of the glaive keeps a vow",
+  "clothing_family": "armored",
+  "clothes": "a breastplate of black coral plates fully covering the bust, coral pauldrons, a sharkskin war skirt over fitted scale-hide breeches",
+  "details": "a pallid shell charm of the thing below on a cord at her throat",
+  "gear": "a heavy hooked glaive with a blade of pink coral on a long whalebone haft",
+  "item": "haft: the glaive blade",
+  "colors": [
+   [
+    "sea green",
+    "#2a6a5a"
+   ],
+   [
+    "pink coral",
+    "#d87a8a"
+   ],
+   [
+    "pallid flesh",
+    "#c9b8c0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The High Spawn of the Trench",
+  "member": "deep ones",
+  "people": true,
+  "race": "deep one",
+  "gender": "man",
+  "height_cm": 265,
+  "build": "bara",
+  "body": "a towering bara build, a massive chest and arms, deep indigo skin scaled across the shoulders, gill slits along the ribs, luminous magenta lines down the arms",
+  "face": "a broad proud face, a heavy brow, luminous magenta eyes, gill slits at the jaw, a crest of long black fins like a crown",
+  "expression": "an imperious, hungry glare",
+  "archetype_family": "glutton for power",
+  "twist": "was the first of his line to hear the thing below speak, and wants to be the last",
+  "personality": "steps in with the great falchion and takes the front for his own",
+  "clothing_family": "armored",
+  "clothes": "great pauldrons of black chitin, a breastplate of a giant crab's shell, a long kelp-dark war wrap, coral greaves",
+  "details": "a crown of black pearls set into the fin crest, star-gold rings on his fingers",
+  "gear": "a great falchion of black volcanic glass with a whalebone grip",
+  "item": "blade",
+  "colors": [
+   [
+    "deep indigo",
+    "#1e1e4a"
+   ],
+   [
+    "bruise magenta",
+    "#8a2a6a"
+   ],
+   [
+    "pearl black",
+    "#18141c"
+   ]
+  ],
+  "signature": "a crown of black pearls in his fin crest and a falchion of black glass",
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Lure-stalker",
+  "member": "horrors",
+  "people": false,
+  "race": "horror",
+  "gender": "none",
+  "height_cm": 210,
+  "build": "serpentine",
+  "body": "a long sleek horror reared up on a coil of thick tentacles, a smooth dark body like a deep-sea eel, a glowing lure on a slender stalk arching over its head",
+  "face": "a long narrow head with a jaw of needle teeth, two small luminous magenta eyes",
+  "expression": "a cold, patient menace",
+  "archetype_family": "cunning stalker",
+  "twist": "lights its lure in the dark and waits for whoever comes to look",
+  "personality": "rears, aims its long jaw and spits one bone needle across the field",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "pale lines along its flanks, a star-gold sheen on the lure",
+  "gear": "the long bone needles it spits from its jaw",
+  "item": "natural (jaw) · launches needles",
+  "colors": [
+   [
+    "abyss teal",
+    "#1f5a5f"
+   ],
+   [
+    "eel black",
+    "#121418"
+   ],
+   [
+    "lure magenta",
+    "#e060c0"
+   ]
+  ],
+  "look": "A sleek, eerie abyssal stalker reared on its coils, a glowing lure arched over its long jaw",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Leviathan Hunter",
+  "member": "deep ones",
+  "people": true,
+  "race": "deep one",
+  "gender": "man",
+  "height_cm": 245,
+  "build": "hunk",
+  "body": "a tall muscular hunk build, broad shoulders, dark grey-blue scaled skin, gill slits along the ribs, webbed hands",
+  "face": "a rugged handsome face, a scarred jaw, luminous teal eyes, gill slits at the jaw, a crest of grey fins with one torn away",
+  "expression": "a savage, patient hunger",
+  "archetype_family": "savage",
+  "twist": "has harpooned three leviathans and hung each tusk over his door",
+  "personality": "lies still on the rocks, then fires one tusk that pins a merc to the ground",
+  "clothing_family": "revealing",
+  "clothes": "a bare chest under a sharkskin bandolier of tusks, a kelp-green wrap over fitted scale-hide trousers, coral bracers",
+  "details": "leviathan teeth tied at his belt, old harpoon scars across the chest",
+  "gear": "a long speargun of whalebone and black coral loaded with a barbed narwhal tusk, and a bandolier of tusks",
+  "item": "launcher (speargun)",
+  "colors": [
+   [
+    "grey blue",
+    "#4a5a6a"
+   ],
+   [
+    "tusk ivory",
+    "#ece4d0"
+   ],
+   [
+    "abyss teal",
+    "#1f5a5f"
+   ]
+  ],
+  "signature": "a whalebone speargun firing narwhal tusks, and a bandolier of them across his chest",
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Tooth-arrow deep one",
+  "member": "deep ones",
+  "people": true,
+  "race": "deep one",
+  "gender": "woman",
+  "height_cm": 172,
+  "build": "curvy",
+  "body": "a curvy build, a full bust and hips, smooth pale lilac skin with luminous spots on the shoulders, webbed fingers",
+  "face": "a sharp lovely face, large black eyes with luminous gold rims, gill slits at the jaw, short dark tentacle-tipped hair",
+  "expression": "a cold, steady aim",
+  "archetype_family": "cold killer",
+  "twist": "tips her arrows with teeth pulled from the mouths of anglerfish",
+  "personality": "looses arrow after arrow without ever blinking",
+  "clothing_family": "skimpy",
+  "clothes": "a wrap of black sharkskin over the bust, a short wrap skirt, a coral arm guard, bare webbed feet",
+  "details": "a string of anglerfish teeth at her hip",
+  "gear": "a short double-curved bow of whalebone and a hip quiver of arrows tipped with anglerfish teeth",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "pallid lilac",
+    "#c0a8c8"
+   ],
+   [
+    "sharkskin black",
+    "#1a1a1e"
+   ],
+   [
+    "lure gold",
+    "#e0b840"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Reef Archer-Queen",
+  "member": "deep ones",
+  "people": true,
+  "race": "deep one",
+  "gender": "woman",
+  "height_cm": 205,
+  "build": "voluptuous",
+  "body": "a voluptuous build, a full bust and wide hips and a narrow waist, smooth deep blue skin with luminous gold spots, long venom spines along her forearms and shoulders",
+  "face": "a striking imperious face, luminous gold eyes, gill slits at the jaw, a crown of black coral, long dark tentacle hair falling to the waist",
+  "expression": "a cold, imperious sneer",
+  "archetype_family": "tyrant",
+  "twist": "shoots down every boat that sails over her reef, and keeps the figureheads",
+  "personality": "looses three arrows in a breath and commands the reef to strike",
+  "clothing_family": "revealing",
+  "clothes": "a black coral bodice covering the bust, a long sheer kelp-green skirt slit to both hips, gold arm bands, bare webbed feet",
+  "details": "a crown of black coral, black pearls in her tentacle hair",
+  "gear": "a short double-curved bow of black coral strung with gold, and a great quiver of barbed arrows at her hip",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "deep blue",
+    "#1e2a6a"
+   ],
+   [
+    "reef gold",
+    "#d8b03a"
+   ],
+   [
+    "venom red",
+    "#c03040"
+   ]
+  ],
+  "signature": "a crown of black coral and a bow strung with gold",
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Conch-hurling deep one",
+  "member": "deep ones",
+  "people": true,
+  "race": "deep one",
+  "gender": "man",
+  "height_cm": 208,
+  "build": "bara",
+  "body": "a huge bara build, a massive chest, thick arms, mottled grey-green scaled skin, gill slits along the ribs, webbed hands",
+  "face": "a broad blunt face, a heavy brow, luminous teal eyes, gill slits at the jaw, a short crest of dark fins",
+  "expression": "a brutal, sullen glare",
+  "archetype_family": "brute",
+  "twist": "grinds the edges of his conches on the bones of drowned sailors",
+  "personality": "stands at the front and heaves conch after conch",
+  "clothing_family": "revealing",
+  "clothes": "a bare chest under a net bag on a cord, a sharkskin wrap over fitted scale-hide trousers, coral arm rings",
+  "details": "a net bag of spare conches at his hip, luminous spots across his shoulders",
+  "gear": "a heavy sharpened conch shell raised in his right hand to throw, and a net bag of more at his hip",
+  "item": "thrown (conch)",
+  "colors": [
+   [
+    "grey green",
+    "#5a6a5a"
+   ],
+   [
+    "conch pink",
+    "#e0a090"
+   ],
+   [
+    "abyss teal",
+    "#1f5a5f"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Reef-Breaker",
+  "member": "horrors",
+  "people": false,
+  "race": "horror",
+  "gender": "none",
+  "height_cm": 340,
+  "build": "hulking",
+  "body": "a colossal hunched horror of black coral and barnacled hide, a huge humped back, long heavy arms ending in great grasping tentacle hands",
+  "face": "a low heavy head with a smooth eyeless front, a ring of tentacles round a wide maw",
+  "expression": "a terrifying, rumbling roar",
+  "archetype_family": "territorial brute",
+  "twist": "tears up the reefs that wreck ships and throws them at whoever survived",
+  "personality": "rips a lump of reef from its own back and hurls it into the line",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "star-gold markings on its back, live coral growing along its arms",
+  "gear": "a great boulder of black coral torn from its own back, held up in both tentacle hands to throw",
+  "item": "thrown (coral boulder)",
+  "colors": [
+   [
+    "coral black",
+    "#1a1418"
+   ],
+   [
+    "star gold",
+    "#d8b03a"
+   ],
+   [
+    "live coral",
+    "#c05a5a"
+   ]
+  ],
+  "look": "A terrifying colossal reef horror hoisting a boulder of black coral in its tentacle hands",
+  "tone": "fearsome",
+  "signature": "a back of living reef that it breaks off and throws",
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Ink-flask seer",
+  "member": "mad prophets",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "japanese",
+  "skin": "fair",
+  "height_cm": 168,
+  "build": "slender",
+  "body": "a slender build, long thin arms, pale fair skin with ink stains up to the elbows",
+  "face": "A Japanese face, pale fair skin, single-lidded dark eyes with too-wide pupils, a small sharp nose, thin lips, long straight black hair falling loose",
+  "expression": "a zealous, unblinking stare",
+  "archetype_family": "zealot",
+  "twist": "brews the visions out of her head into ink so the others can drink them",
+  "personality": "murmurs a prophecy, then throws it",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted deep purple kimono-cut coat closed to the throat, a black obi, black hakama trousers, wooden sandals",
+  "details": "ink marks of star charts drawn up her arms",
+  "gear": "a sash of stoppered glass flasks of black ink that glints magenta, one raised to throw",
+  "item": "thrown (flask)",
+  "colors": [
+   [
+    "deep purple",
+    "#3a1f4f"
+   ],
+   [
+    "ink black",
+    "#101014"
+   ],
+   [
+    "paper white",
+    "#ece8e0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Venom Pearl",
+  "member": "deep ones",
+  "people": true,
+  "race": "deep one",
+  "gender": "woman",
+  "height_cm": 205,
+  "build": "voluptuous",
+  "body": "a voluptuous build, a full bust and wide hips, smooth pearl-white skin with a faint blue sheen and luminous spots along the hips, webbed hands",
+  "face": "a cold beautiful face, luminous magenta eyes, gill slits at the jaw, long white tentacle-tipped hair",
+  "expression": "a cold, appraising stare",
+  "archetype_family": "cold killer",
+  "twist": "milks the venom of a hundred deep things and keeps it in pearls of glass",
+  "personality": "tosses one pearl, watches, and tosses another where it is needed",
+  "clothing_family": "revealing",
+  "clothes": "a sheer pearl-white gown with a deep neckline, slit to the hip, a girdle of black pearls, gold anklets",
+  "details": "black pearls woven in her hair, a glass pearl on each finger",
+  "gear": "a girdle of glass globes of glowing venom, one raised in her right hand to throw",
+  "item": "thrown (globe) glows",
+  "colors": [
+   [
+    "pallid flesh",
+    "#c9b8c0"
+   ],
+   [
+    "pearl black",
+    "#18141c"
+   ],
+   [
+    "venom teal",
+    "#2ac0a0"
+   ]
+  ],
+  "signature": "a girdle of venom globes and a crown of black pearls",
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Bell-drifter",
+  "member": "horrors",
+  "people": false,
+  "race": "horror",
+  "gender": "none",
+  "height_cm": 190,
+  "build": "lithe",
+  "body": "a floating horror like a great jellyfish: a translucent violet bell as wide as a man, long trailing ribbon tentacles, a single great gold eye inside the bell",
+  "face": "the bell itself, with a single great gold eye at its centre and a rim of short tentacles",
+  "expression": "an eerie, hypnotic stare",
+  "archetype_family": "hive mind",
+  "twist": "drifts in the thoughts of every merc at once and makes them slow",
+  "personality": "hangs over the line, and the squad's limbs grow heavy",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "faint star-gold lines in the bell, magenta tips on the ribbons",
+  "gear": "its long ribbon tentacles and its single eye",
+  "item": "natural (eye) · casts from the eye",
+  "colors": [
+   [
+    "deep purple",
+    "#3a1f4f"
+   ],
+   [
+    "bell violet",
+    "#9a7ad0"
+   ],
+   [
+    "eye gold",
+    "#e0b030"
+   ]
+  ],
+  "look": "A majestic, eerie horror like a great violet jellyfish, one gold eye inside its bell",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Abyssal Matriarch",
+  "member": "deep ones",
+  "people": true,
+  "race": "deep one",
+  "gender": "woman",
+  "height_cm": 220,
+  "build": "slender",
+  "body": "a tall slender build, long limbs, smooth deep teal skin with luminous spots along the arms, webbed fingers, fin ridges on the forearms",
+  "face": "a long regal face, luminous magenta eyes, gill slits at the jaw, a tall coronet of tentacle hair bound in black pearls",
+  "expression": "a zealous, imperious glare",
+  "archetype_family": "zealot",
+  "twist": "hears the thing below as a lullaby and sings it to the squad",
+  "personality": "lifts the sceptre and sings, and the squad slows and weakens",
+  "clothing_family": "revealing",
+  "clothes": "a long dark kelp-green gown with a plunging neckline and long slits, a mantle of black sharkskin, gold arm cuffs",
+  "details": "black pearls in her hair, a star-gold ring on every finger",
+  "gear": "a long sceptre of black coral hung with strands of black pearls",
+  "item": "focus (sceptre) · casts from the coral head",
+  "colors": [
+   [
+    "abyss teal",
+    "#1f5a5f"
+   ],
+   [
+    "kelp green",
+    "#2a4a2a"
+   ],
+   [
+    "pearl lilac",
+    "#c8b0d8"
+   ]
+  ],
+  "signature": "a coronet of black pearls and a black coral sceptre older than the shore",
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Abyss chantress",
+  "member": "deep ones",
+  "people": true,
+  "race": "deep one",
+  "gender": "woman",
+  "height_cm": 178,
+  "build": "voluptuous",
+  "body": "a voluptuous build, a full bust and wide hips, smooth blue-grey skin with luminous magenta spots, webbed hands",
+  "face": "a beautiful fierce face, luminous teal eyes, gill slits at the jaw, long dark tentacle hair floating loose",
+  "expression": "a rapt, zealous glare",
+  "archetype_family": "zealot",
+  "twist": "chants the tide in over the shore once a year, and this year it is early",
+  "personality": "raises the staff and chants, and the whole squad is struck",
+  "clothing_family": "revealing",
+  "clothes": "a black sharkskin wrap top over the bust, a long sheer violet skirt slit to the hip, shell anklets",
+  "details": "shell rings on her fingers, magenta spots down her throat",
+  "gear": "a staff of white coral crowned with a living jellyfish in a cage of gold",
+  "item": "focus (staff) · casts from the jellyfish",
+  "colors": [
+   [
+    "blue grey",
+    "#5a6a80"
+   ],
+   [
+    "chant violet",
+    "#7a3aa0"
+   ],
+   [
+    "cage gold",
+    "#d8b03a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Star-Spawn",
+  "member": "horrors",
+  "people": false,
+  "race": "horror",
+  "gender": "none",
+  "height_cm": 440,
+  "build": "towering",
+  "body": "a vast towering horror with a powerful scaled body, great bat-like wings spread wide, long clawed arms, the head of an octopus with a beard of long tentacles",
+  "face": "an octopus-like head with two great glowing magenta eyes and a beard of long writhing tentacles",
+  "expression": "a majestic, terrifying presence",
+  "archetype_family": "ancient sovereign",
+  "twist": "came down from the stars before the sea was salt",
+  "personality": "spreads its wings over the field and the minds of the squad break",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "star-gold markings across its wings and chest",
+  "gear": "its own eyes and spread wings",
+  "item": "natural (eyes) · casts from the eyes",
+  "colors": [
+   [
+    "deep purple",
+    "#3a1f4f"
+   ],
+   [
+    "spawn green",
+    "#3a6a4a"
+   ],
+   [
+    "star gold",
+    "#d8b03a"
+   ]
+  ],
+  "look": "A majestic, terrifying star-spawn: great wings spread, an octopus head with a beard of tentacles",
+  "tone": "fearsome",
+  "signature": "great wings and a crown of star-gold markings: the thing the others pray to",
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Westerner star-gazer",
+  "member": "mad prophets",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "roman",
+  "skin": "fair",
+  "height_cm": 180,
+  "build": "lean",
+  "body": "a lean build, long limbs, fair skin pale from sleepless nights",
+  "face": "A Roman face, fair skin, a strong straight nose, sunken dark eyes that never blink, close-cropped dark hair, a short beard",
+  "expression": "a fevered, fanatical stare",
+  "archetype_family": "fanatic",
+  "twist": "saw the thing between the stars through his glass and has never looked away since",
+  "personality": "sights one merc through the glass, and the glass burns them",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long plain dark purple scholar's robe, a cord belt hung with brass instruments, sandals",
+  "details": "star charts inked on his palms, a brass compass on a chain",
+  "gear": "a long brass spyglass held to one eye and aimed",
+  "item": "focus (spyglass) · casts from the lens",
+  "colors": [
+   [
+    "deep purple",
+    "#3a1f4f"
+   ],
+   [
+    "spyglass brass",
+    "#c09a48"
+   ],
+   [
+    "robe grey",
+    "#8a8690"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Eye Beyond",
+  "member": "horrors",
+  "people": false,
+  "race": "horror",
+  "gender": "none",
+  "height_cm": 260,
+  "build": "lithe",
+  "body": "a floating horror: a great single eye as tall as a man, wrapped in a cloak of dark membrane, a crown of slender tentacles rising from its top and trailing below",
+  "face": "one huge eye with a magenta iris ringed in star gold, lidded by membrane",
+  "expression": "a cold, all-seeing stare",
+  "archetype_family": "hive mind",
+  "twist": "sees each merc as they will be when they die, and makes it so",
+  "personality": "opens its eye fully on one merc and holds it there",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "star-gold rings round the iris, faint magenta veins in the membrane",
+  "gear": "its one great eye",
+  "item": "natural (eye) · casts from the eye",
+  "colors": [
+   [
+    "membrane plum",
+    "#4a2040"
+   ],
+   [
+    "star gold",
+    "#d8b03a"
+   ],
+   [
+    "pallid flesh",
+    "#c9b8c0"
+   ]
+  ],
+  "look": "A majestic, eerie horror: one great gold-ringed eye in a crown of slender tentacles",
+  "tone": "cool",
+  "signature": "one eye as tall as a man, and a crown of tentacles",
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Glowfin brawler",
+  "member": "deep ones",
+  "people": true,
+  "race": "deep one",
+  "gender": "man",
+  "height_cm": 198,
+  "build": "hunk",
+  "body": "a muscular hunk build, a broad chest and narrow waist, smooth blue-black skin with luminous teal lines, long sharp fin blades along both forearms",
+  "face": "a sharp handsome face, luminous teal eyes, gill slits at the jaw, a short swept crest of fins",
+  "expression": "a sadistic, eager grin",
+  "archetype_family": "sadist",
+  "twist": "lights his fins up just before he cuts so his prey can see it coming",
+  "personality": "wades in and slashes with both forearms, close enough to hear the cry",
+  "clothing_family": "skimpy",
+  "clothes": "a black sharkskin wrap at the hips over fitted scale-hide shorts, coral rings on both upper arms, bare webbed feet",
+  "details": "luminous teal lines down the arms, a black pearl in one ear",
+  "gear": "his own long fin blades along both forearms",
+  "item": "natural (fin blades) glows",
+  "colors": [
+   [
+    "blue black",
+    "#141a2a"
+   ],
+   [
+    "glow teal",
+    "#3ad0b0"
+   ],
+   [
+    "star gold",
+    "#d8b03a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Lashing Dark",
+  "member": "horrors",
+  "people": false,
+  "race": "horror",
+  "gender": "none",
+  "height_cm": 290,
+  "build": "lithe",
+  "body": "a tall lithe horror standing on four long jointed legs, a sleek dark body, two great tentacle arms ending in long hooked blades of bone",
+  "face": "a smooth sleek head with no mouth, two narrow luminous magenta eyes",
+  "expression": "a cold, predatory poise",
+  "archetype_family": "apex predator",
+  "twist": "was bred below to hunt the hunters of the deep",
+  "personality": "strides into the line and lashes both bone blades across the front",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "magenta lines down the bone blades, star-gold sheen on the legs",
+  "gear": "its two tentacle arms ending in long hooked bone blades",
+  "item": "natural (blade arms) glows",
+  "colors": [
+   [
+    "night purple",
+    "#24143a"
+   ],
+   [
+    "bone",
+    "#e0d8c8"
+   ],
+   [
+    "lash magenta",
+    "#c03a9a"
+   ]
+  ],
+  "look": "A sleek, deadly horror on four jointed legs, two tentacle arms ending in long hooked bone blades",
+  "tone": "cool",
+  "signature": "two tentacle arms ending in bone blades longer than a man",
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Island bell-prophetess",
+  "member": "mad prophets",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "beach",
+  "skin": "tanned",
+  "height_cm": 172,
+  "build": "slender",
+  "body": "a slender build, long thin arms, tanned skin",
+  "face": "An island face, tanned skin, wide dark eyes that never blink, a broad soft nose, full lips, long wild black hair",
+  "expression": "a hollow, rapt stare",
+  "archetype_family": "hollow puppet",
+  "twist": "rings the end of the world into the ears of anyone who stands near",
+  "personality": "rings and cries, and the horrors around her surge forward",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long plain grey linen wrap dress belted with rope, a heavy cloak of sea-faded purple, bare feet",
+  "details": "tin charms of the thing below hung all over the cloak",
+  "gear": "a tall iron staff topped with a cage of seven little brass bells",
+  "item": "focus (staff) · casts from the bells",
+  "colors": [
+   [
+    "faded purple",
+    "#5a3a6a"
+   ],
+   [
+    "linen grey",
+    "#a8a49a"
+   ],
+   [
+    "star gold",
+    "#d8b03a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Pearl Herald",
+  "member": "deep ones",
+  "people": true,
+  "race": "deep one",
+  "gender": "woman",
+  "height_cm": 220,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build, a full bust and wide hips and a narrow waist, smooth pale lilac skin with luminous gold spots, webbed hands",
+  "face": "a beautiful proud face, luminous gold eyes, gill slits at the jaw, long dark tentacle hair crowned with shells",
+  "expression": "a gloating, imperious glare",
+  "archetype_family": "glutton for power",
+  "twist": "announces the thing below to every shore, and grows stronger with each that kneels",
+  "personality": "shakes the chimes, and every deep one in the line fights harder",
+  "clothing_family": "revealing",
+  "clothes": "a long pearl-white gown with a plunging neckline, slit to both hips, a gold girdle, a long sheer mantle",
+  "details": "shells and pearls in her crown, gold bands on both arms",
+  "gear": "a tall staff of white coral hung with chimes of shell and pearl",
+  "item": "focus (staff) · casts from the chimes",
+  "colors": [
+   [
+    "pallid flesh",
+    "#c9b8c0"
+   ],
+   [
+    "pearl white",
+    "#f0ece4"
+   ],
+   [
+    "herald gold",
+    "#c8a030"
+   ]
+  ],
+  "signature": "a crown of shells and a chime staff heard in every drowned city",
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Scrying-bowl prophetess",
+  "member": "mad prophets",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "nordic",
+  "skin": "pale",
+  "height_cm": 176,
+  "build": "voluptuous",
+  "body": "a voluptuous build, a full bust and wide hips, pale skin",
+  "face": "A Nordic face, pale skin, wide pale grey eyes that stare without blinking, high cheekbones, full lips, long ash-blond hair falling loose",
+  "expression": "a zealous, hollow stare",
+  "archetype_family": "zealot",
+  "twist": "sees the squad's deaths in her bowl of black water and stirs them closer",
+  "personality": "stirs the bowl, and a merc sickens",
+  "clothing_family": "revealing",
+  "clothes": "a low-cut dark magenta wool gown laced at the front, a long hooded grey cloak, bare feet",
+  "details": "silver rings of star shapes on her fingers",
+  "gear": "a shallow bowl of black water held in both hands",
+  "item": "focus (bowl) · casts from the water",
+  "colors": [
+   [
+    "bruise magenta",
+    "#8a2a6a"
+   ],
+   [
+    "ash blond",
+    "#d8c8a0"
+   ],
+   [
+    "cloak grey",
+    "#6a6a72"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Veiled One",
+  "member": "horrors",
+  "people": false,
+  "race": "horror",
+  "gender": "none",
+  "height_cm": 270,
+  "build": "towering",
+  "body": "a tall horror draped in a long veil of pale membrane like a robed figure, slender tentacles curling out beneath the hem and from the sleeves",
+  "face": "a single gold eye glowing beneath the veil where a face should be",
+  "expression": "an eerie, patient malice",
+  "archetype_family": "cunning stalker",
+  "twist": "wears the shape of a mourning woman to walk among the living",
+  "personality": "lifts its veil a little, and the squad's wounds open",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "star-gold lines along the veil's hem",
+  "gear": "its own gaze from under the veil",
+  "item": "natural (eye) · casts from the eye",
+  "colors": [
+   [
+    "pallid flesh",
+    "#c9b8c0"
+   ],
+   [
+    "veil grey",
+    "#8a8090"
+   ],
+   [
+    "eye gold",
+    "#e0b030"
+   ]
+  ],
+  "look": "An eerie, uncanny horror veiled like a mourning woman, tentacles curling from under its hem",
+  "tone": "cool",
+  "signature": "a veil of membrane like a mourner's, and one gold eye beneath it",
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Coral-knight deep one",
+  "member": "deep ones",
+  "people": true,
+  "race": "deep one",
+  "gender": "man",
+  "height_cm": 206,
+  "build": "bara",
+  "body": "a huge bara build, a massive chest and arms, dark green scaled skin, gill slits along the ribs, webbed hands",
+  "face": "a broad stern face, a heavy jaw, luminous teal eyes, gill slits at the jaw, a crest of black fins",
+  "expression": "a brutal, devoted glare",
+  "archetype_family": "brute",
+  "twist": "was knighted by the thing below with a touch that left a scar shaped like a star",
+  "personality": "holds the front behind the coral shield and heals with the tide",
+  "clothing_family": "armored",
+  "clothes": "a breastplate and pauldrons of black coral, a sharkskin war skirt, coral greaves",
+  "details": "a star-shaped scar on his chest",
+  "gear": "a kite shield of black coral grown into shape, and a barbed coral war pick",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "scale green",
+    "#2a5a3a"
+   ],
+   [
+    "coral black",
+    "#1a1a20"
+   ],
+   [
+    "pallid flesh",
+    "#c9b8c0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Drowned Champion of the Pact",
+  "member": "deep ones",
+  "people": true,
+  "race": "deep one",
+  "gender": "man",
+  "height_cm": 250,
+  "build": "hunk",
+  "body": "a tall muscular hunk build, broad shoulders and a narrow waist, deep teal scaled skin, gill slits along the ribs, luminous star-gold lines on the chest",
+  "face": "a stern handsome face, luminous gold eyes, gill slits at the jaw, a tall crest of black fins",
+  "expression": "a fanatical, cold glare",
+  "archetype_family": "fanatic",
+  "twist": "sealed the pact between the drowned city and the thing below, and holds the line for both",
+  "personality": "raises the great scale shield, mends in the wet, and lifts the line behind him",
+  "clothing_family": "armored",
+  "clothes": "full armour of black chitin and gold, a long kelp-green surcoat, coral greaves",
+  "details": "gold star lines on his chest, the pact's seal on a chain",
+  "gear": "a great shield made from a single leviathan scale, and a long whalebone sword",
+  "item": "shield + blade",
+  "colors": [
+   [
+    "abyss teal",
+    "#1f5a5f"
+   ],
+   [
+    "chitin gold",
+    "#c8a040"
+   ],
+   [
+    "kelp dark",
+    "#1a2a1e"
+   ]
+  ],
+  "signature": "a shield of a single leviathan scale and the seal of the drowned pact",
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Eel-caller deep one",
+  "member": "deep ones",
+  "people": true,
+  "race": "deep one",
+  "gender": "man",
+  "height_cm": 190,
+  "build": "hunk",
+  "body": "a muscular hunk build, a broad chest and narrow waist, smooth sea-blue skin with luminous spots along the arms, webbed hands",
+  "face": "a sharp handsome face, luminous magenta eyes, gill slits at the jaw, a swept crest of dark fins",
+  "expression": "a cold, appraising stare",
+  "archetype_family": "cold killer",
+  "twist": "raised his eel-horror from a spawn and taught it one word",
+  "personality": "speaks the word, and the eel-horror strikes",
+  "clothing_family": "skimpy",
+  "clothes": "a black sharkskin wrap at the hips over fitted scale-hide shorts, coral arm cuffs, bare webbed feet",
+  "details": "luminous spots down his throat, a pearl at his ear",
+  "gear": "a long black eel-like horror the size of a big cat coiled round his left arm with its head raised, and a coral goad in his right hand",
+  "item": "companion (eel-horror) + point",
+  "colors": [
+   [
+    "sea blue",
+    "#2a5a8a"
+   ],
+   [
+    "eel black",
+    "#121418"
+   ],
+   [
+    "bruise magenta",
+    "#8a2a6a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eldritch",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Shepherd of Spawn",
+  "member": "deep ones",
+  "people": true,
+  "race": "deep one",
+  "gender": "man",
+  "height_cm": 245,
+  "build": "bara",
+  "body": "a towering bara build, a massive chest and arms, dark violet-grey scaled skin, gill slits along the ribs",
+  "face": "a broad hard face, luminous magenta eyes, gill slits at the jaw, a crest of long dark fins",
+  "expression": "a gloating, hungry glare",
+  "archetype_family": "glutton for power",
+  "twist": "herds the spawn of the thing below and grows stronger each time one feeds",
+  "personality": "sets the horror on the squad and drives it with the crook",
+  "clothing_family": "revealing",
+  "clothes": "a bare chest under a mantle of black sharkskin, a kelp-dark wrap over fitted scale-hide trousers, coral arm rings",
+  "details": "spawn-shell charms on cords at his belt",
+  "gear": "a tall crook of whalebone in his right hand; at his side a tentacled horror twice his height with a single great eye",
+  "item": "companion (horror) + point",
+  "colors": [
+   [
+    "violet grey",
+    "#5a4a6a"
+   ],
+   [
+    "crook bone",
+    "#e0d8c8"
+   ],
+   [
+    "deep purple",
+    "#3a1f4f"
+   ]
+  ],
+  "signature": "a tentacled horror twice his height, herded on his crook",
+  "change": ""
+ }
+]

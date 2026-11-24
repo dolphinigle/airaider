@@ -1,0 +1,1258 @@
+[
+ {
+  "type": "Spirits",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Ancestor shield-warden",
+  "member": "ancestor spirits",
+  "people": true,
+  "race": "ancestor spirit",
+  "gender": "man",
+  "height_cm": 198,
+  "build": "bara",
+  "body": "a huge bara build, a massive chest and arms, skin of pale jade-gold light, solid but softly lit from within",
+  "face": "a broad stern face, a heavy brow, glowing jade eyes, a long braided beard bound with amber beads, long hair tied in a warrior's knot",
+  "expression": "a stern, forbidding glare",
+  "archetype_family": "zealot",
+  "twist": "has turned back every stranger at the barrow mouth for nine hundred years",
+  "personality": "sets the shield and will not move while the barrow stands behind him",
+  "clothing_family": "armored",
+  "clothes": "a bronze scale shirt over a long tunic of birch-bark brown, bronze arm rings, a heavy cloak of moss-green wool, wrapped legs",
+  "details": "the faces of his descendants carved round the shield's rim",
+  "gear": "a great round shield of carved oak bossed with bronze, and a short bronze sword",
+  "item": "shield + blade",
+  "colors": [
+   [
+    "moss",
+    "#4f7a3a"
+   ],
+   [
+    "bronze",
+    "#a07a3a"
+   ],
+   [
+    "jade glow",
+    "#8ae0b8"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Great Totem",
+  "member": "nature spirits",
+  "people": false,
+  "race": "totem spirit",
+  "gender": "none",
+  "height_cm": 340,
+  "build": "towering",
+  "body": "a towering living totem pole of carved cedar on two short thick legs of root, stacked carved faces of a bear, an owl and a stag from base to crown, two carved arms holding a broad cedar shield-board before it",
+  "face": "the topmost carved stag face, its antlers of real branch, its eyes two glowing amber stones",
+  "expression": "a solemn, unyielding stare",
+  "archetype_family": "ancient sovereign",
+  "twist": "was carved by the first tribe of the valley and has outlived all of them",
+  "personality": "stamps its roots into the earth and stands as a wall before the spirits behind it",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "moss in every carved groove, jade paint lines round each face",
+  "gear": "the broad carved cedar shield-board held in its two arms, and its own weight",
+  "item": "shield + natural (body)",
+  "colors": [
+   [
+    "bark",
+    "#6a4a2e"
+   ],
+   [
+    "jade",
+    "#3fbf8f"
+   ],
+   [
+    "totem red",
+    "#a83a2a"
+   ]
+  ],
+  "look": "A towering, majestic living totem of stacked carved beast faces, a cedar shield-board held before it",
+  "tone": "cool",
+  "signature": "a living totem twice a man's height, its every carved face awake",
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Mossback aurochs spirit",
+  "member": "nature spirits",
+  "people": false,
+  "race": "aurochs spirit",
+  "gender": "none",
+  "height_cm": 230,
+  "build": "hulking",
+  "body": "a colossal wild bull spirit standing on four legs, a hump of moss and bark over its shoulders, a deep chest, hide of dark bark brown with jade light in the cracks",
+  "face": "a broad heavy bull head, long forward-curving horns wrapped in ivy, two glowing amber eyes, breath steaming from the nostrils",
+  "expression": "a furious, lowered-head glare",
+  "archetype_family": "territorial brute",
+  "twist": "charged the first plough ever brought into its meadow and has hated iron since",
+  "personality": "lowers its horns and comes through the line like a rockslide",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "ivy wound round its horns, moss hanging from the hump",
+  "gear": "its great ivy-wound horns and its sheer weight",
+  "item": "natural (horns)",
+  "colors": [
+   [
+    "bark",
+    "#6a4a2e"
+   ],
+   [
+    "ivy green",
+    "#3a6a2a"
+   ],
+   [
+    "amber",
+    "#e0a23a"
+   ]
+  ],
+  "look": "A terrifying wild aurochs spirit of moss and bark, its ivy-wound horns lowered to charge",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The First Chieftain",
+  "member": "ancestor spirits",
+  "people": true,
+  "race": "ancestor spirit",
+  "gender": "man",
+  "height_cm": 270,
+  "build": "bara",
+  "body": "a towering bara build, a massive chest, huge arms and a thick neck, skin of pale jade-gold light, solid but softly lit from within",
+  "face": "a broad fierce face, a heavy jaw, glowing jade eyes, a great grey beard, a crown of antler tines on his brow",
+  "expression": "a wrathful, imperious glare",
+  "archetype_family": "tyrant",
+  "twist": "broke the first enemy of the clan with the stone he now swings, and has not set it down since",
+  "personality": "raises the stone maul high and brings it down once, hard",
+  "clothing_family": "armored",
+  "clothes": "a heavy shirt of bronze scales, a cloak of a great black bear pelt, a red-dyed war belt of carved bone plates, wrapped legs",
+  "details": "gold rings on his beard braids, the clan marks painted in jade on his arms",
+  "gear": "a huge two-handed maul whose head is a carved standing stone, bound to an oak haft",
+  "item": "haft: the stone head",
+  "colors": [
+   [
+    "jade",
+    "#3fbf8f"
+   ],
+   [
+    "chief red",
+    "#8a2a24"
+   ],
+   [
+    "bear black",
+    "#1e1814"
+   ]
+  ],
+  "signature": "a maul headed with the clan's own standing stone, and a crown of antler tines",
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Lynx spirit",
+  "member": "nature spirits",
+  "people": false,
+  "race": "lynx spirit",
+  "gender": "none",
+  "height_cm": 150,
+  "build": "sleek",
+  "body": "a big lynx spirit standing on four legs, a lean powerful body, fur of birch-white and leaf-green dapples, long claws of pale wood",
+  "face": "a broad lynx face, tall tufted ears, a ruff of leaf-shaped fur, two glowing jade eyes, long fangs",
+  "expression": "a cold, stalking snarl",
+  "archetype_family": "cunning stalker",
+  "twist": "leaves no tracks on the forest floor, only scratches on the trees",
+  "personality": "drops from the branches, rakes twice and is gone into the leaves",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "leaf-shaped dapples down its flanks",
+  "gear": "its long wooden claws and its fangs",
+  "item": "natural (claws ×2)",
+  "colors": [
+   [
+    "birch white",
+    "#e6e2d0"
+   ],
+   [
+    "leaf green",
+    "#5a8a3a"
+   ],
+   [
+    "lynx grey",
+    "#7a7a80"
+   ]
+  ],
+  "look": "A sleek, deadly lynx spirit dappled like leaves, its long pale claws bared",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Hunt-Mother",
+  "member": "ancestor spirits",
+  "people": true,
+  "race": "ancestor spirit",
+  "gender": "woman",
+  "height_cm": 205,
+  "build": "athletic",
+  "body": "a tall athletic build, toned arms and long strong legs, skin of pale jade-gold light, solid but softly lit from within",
+  "face": "a sharp fierce face, high cheekbones, glowing jade eyes, jade paint across the eyes, long black hair in two braids hung with feathers",
+  "expression": "a zealous, hunting glare",
+  "archetype_family": "zealot",
+  "twist": "has run down every poacher in the forest's memory, and the forest remembers far",
+  "personality": "circles the squad, cuts with both blades and is behind them before they turn",
+  "clothing_family": "skimpy",
+  "clothes": "a short hide wrap top covering the bust, a short skirt of hide strips over fitted hide shorts, jade-beaded arm bands, bare feet",
+  "details": "a necklace of carved jade teeth, feathers in her braids",
+  "gear": "two long curved blades of green jade with antler grips, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "jade",
+    "#3fbf8f"
+   ],
+   [
+    "hide tan",
+    "#b08a60"
+   ],
+   [
+    "night black",
+    "#16181a"
+   ]
+  ],
+  "signature": "twin blades of green jade, and the forest's memory of every hunt",
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Ancestor leaf-sword warrior",
+  "member": "ancestor spirits",
+  "people": true,
+  "race": "ancestor spirit",
+  "gender": "man",
+  "height_cm": 192,
+  "build": "hunk",
+  "body": "a tall muscular hunk build, a broad chest and narrow waist, skin of pale jade-gold light, solid but softly lit from within",
+  "face": "a strong handsome face, a square jaw, glowing jade eyes, a short beard, long hair bound back with a bronze clasp",
+  "expression": "a fanatical, cold glare",
+  "archetype_family": "fanatic",
+  "twist": "fell defending the ford and still fights the battle as if it might yet be won",
+  "personality": "steps up, cuts, and steps up again",
+  "clothing_family": "armored",
+  "clothes": "a bronze breastplate over a short moss-green tunic, a short wool cape, bronze greaves, sandals",
+  "details": "clan spirals painted in sky blue on his arms",
+  "gear": "a leaf-shaped bronze sword in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "moss",
+    "#4f7a3a"
+   ],
+   [
+    "sky blue",
+    "#6a9ac8"
+   ],
+   [
+    "bronze dark",
+    "#5a3a20"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Warrior-Queen Returned",
+  "member": "ancestor spirits",
+  "people": true,
+  "race": "ancestor spirit",
+  "gender": "woman",
+  "height_cm": 228,
+  "build": "curvy",
+  "body": "a tall curvy build, a full bust and wide hips, strong arms, skin of pale jade-gold light, solid but softly lit from within",
+  "face": "a regal stern face, high cheekbones, glowing jade eyes, full lips, long dark red hair under a bronze circlet",
+  "expression": "a cold, regal wrath",
+  "archetype_family": "zealot",
+  "twist": "led the clans to the last battle of their age, and rose when strangers came to dig up her grave",
+  "personality": "advances behind the curved blade, never hurrying, cutting down the front",
+  "clothing_family": "armored",
+  "clothes": "a bronze breastplate shaped to her figure, a long kilt of green-dyed wool, a cloak of birch-white wool pinned with a gold brooch, bronze greaves",
+  "details": "a gold torc at her throat, a bronze circlet on her brow",
+  "gear": "a long curved bronze sickle-sword in her right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "birch white",
+    "#e6e2d0"
+   ],
+   [
+    "queen green",
+    "#2a5a3a"
+   ],
+   [
+    "torc gold",
+    "#d0a840"
+   ]
+  ],
+  "signature": "a gold torc and a bronze circlet, and the sickle-sword buried with her",
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Ancestor yew-bow huntress",
+  "member": "ancestor spirits",
+  "people": true,
+  "race": "ancestor spirit",
+  "gender": "woman",
+  "height_cm": 178,
+  "build": "slender",
+  "body": "a slender build, long arms and legs, skin of pale jade-gold light, solid but softly lit from within",
+  "face": "a fine sharp face, glowing jade eyes, a narrow nose, long straight pale hair to the waist",
+  "expression": "a fanatical, unwavering aim",
+  "archetype_family": "fanatic",
+  "twist": "shoots only those who cut green wood, and the forest tells her who they are",
+  "personality": "waits on the high branch for one long shot",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted deerskin tunic laced up the side, fitted leggings, a short hooded cape of moss green, soft boots",
+  "details": "a birch-bark quiver painted with jade rings",
+  "gear": "a tall bow of living yew still in leaf, and a quiver of thorn-tipped arrows",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "moss",
+    "#4f7a3a"
+   ],
+   [
+    "deerskin",
+    "#a8885a"
+   ],
+   [
+    "pale gold",
+    "#e8d8a0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Hawk-Eyed Forefather",
+  "member": "ancestor spirits",
+  "people": true,
+  "race": "ancestor spirit",
+  "gender": "man",
+  "height_cm": 235,
+  "build": "hunk",
+  "body": "a tall muscular hunk build, broad shoulders and long arms, skin of pale jade-gold light, solid but softly lit from within",
+  "face": "a hawk-like handsome face, a hooked nose, glowing amber eyes, a short grey beard, a headdress of hawk feathers",
+  "expression": "a zealous, far-seeing glare",
+  "archetype_family": "zealot",
+  "twist": "can see a stranger from three valleys away, and his arrows reach two of them",
+  "personality": "stands on the ridge, draws the great bow and fires once across the whole field",
+  "clothing_family": "revealing",
+  "clothes": "a bare chest under a bandolier of feathered arrows, a long wrap of dusk-violet wool at the hips over fitted hide leggings, jade arm bands",
+  "details": "a headdress of hawk feathers, a hawk skull pendant",
+  "gear": "a great bow of a whole bent ash sapling still in leaf, strung with braided vine, and a quiver of long hawk-fletched arrows",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "amber",
+    "#e0a23a"
+   ],
+   [
+    "dusk violet",
+    "#5a4a7a"
+   ],
+   [
+    "hawk rust",
+    "#9a4a2a"
+   ]
+  ],
+  "signature": "a bow of a living ash sapling and a headdress of hawk feathers",
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Thorn sprite",
+  "member": "nature spirits",
+  "people": false,
+  "race": "sprite",
+  "gender": "none",
+  "height_cm": 172,
+  "build": "lithe",
+  "body": "a tall lithe sprite the size of a grown person, a body of smooth birch bark and thorny briar, long thin arms with long fingers, leaf-like wings folded on its back",
+  "face": "a narrow mask-like face of smooth bark, two slanted glowing jade eyes, a crown of short thorns",
+  "expression": "a spiteful, glittering glare",
+  "archetype_family": "cunning stalker",
+  "twist": "grows a new thorn for every hand that breaks a branch",
+  "personality": "flicks thorn after thorn from its fingertips in quick volleys",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "small white flowers in the briar on its shoulders",
+  "gear": "the long sharp thorns it flicks from its fingertips",
+  "item": "natural (fingers) · launches thorns",
+  "colors": [
+   [
+    "birch white",
+    "#e6e2d0"
+   ],
+   [
+    "briar green",
+    "#3a5a2a"
+   ],
+   [
+    "thorn red",
+    "#8a2a2a"
+   ]
+  ],
+  "look": "A cool, eerie thorn sprite of birch bark and briar, thorns between its long fingers",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Thornwood Queen",
+  "member": "nature spirits",
+  "people": false,
+  "race": "sprite",
+  "gender": "none",
+  "height_cm": 210,
+  "build": "lithe",
+  "body": "a tall lithe sprite of smooth birch bark and black briar, long arms, a mantle of long thorns down her back, great leaf wings spread behind",
+  "face": "a long elegant mask-like face of white bark, glowing amber eyes, a crown of branching birch antlers hung with white blossom",
+  "expression": "a cold, regal malice",
+  "archetype_family": "ancient sovereign",
+  "twist": "grew the thornwood round the old kings' graves and rules it still",
+  "personality": "spreads her wings and sends the thorns of her mantle out in storms",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "white blossom on her antlers, amber sap at her joints",
+  "gear": "the long thorns of her mantle, flung out in volleys from her raised hands",
+  "item": "natural (hands) · launches thorns",
+  "colors": [
+   [
+    "birch white",
+    "#e6e2d0"
+   ],
+   [
+    "black briar",
+    "#1e2418"
+   ],
+   [
+    "amber",
+    "#e0a23a"
+   ]
+  ],
+  "look": "A majestic, cold queen of the thornwood, white bark and black briar, antlers crowned with blossom",
+  "tone": "cool",
+  "signature": "a crown of birch antlers in blossom and a mantle of thorns she can throw",
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Ancestor boomerang-runner",
+  "member": "ancestor spirits",
+  "people": true,
+  "race": "ancestor spirit",
+  "gender": "woman",
+  "height_cm": 180,
+  "build": "athletic",
+  "body": "an athletic build, long strong legs and toned arms, skin of pale jade-gold light, solid but softly lit from within",
+  "face": "a bold sharp face, glowing jade eyes, white clay dots across the cheekbones, short curly black hair",
+  "expression": "a mocking, bright-eyed sneer",
+  "archetype_family": "mocking duelist",
+  "twist": "throws so that the boomerang strikes on its way back, and laughs at the turned heads",
+  "personality": "darts at the front, throws, catches, and throws again",
+  "clothing_family": "skimpy",
+  "clothes": "a short hide wrap top over the bust, a short hide skirt with a fringe, jade-beaded anklets, bare feet",
+  "details": "white clay dots on her cheeks and arms",
+  "gear": "three carved hardwood boomerangs at her belt, one raised in her right hand to throw",
+  "item": "thrown (boomerang)",
+  "colors": [
+   [
+    "jade",
+    "#3fbf8f"
+   ],
+   [
+    "clay white",
+    "#e8e0d0"
+   ],
+   [
+    "hardwood red",
+    "#8a4a2a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Moon-Blade Mother",
+  "member": "ancestor spirits",
+  "people": true,
+  "race": "ancestor spirit",
+  "gender": "woman",
+  "height_cm": 215,
+  "build": "curvy",
+  "body": "a tall curvy build, a full bust and wide hips, strong arms, skin of pale jade-gold light, solid but softly lit from within",
+  "face": "a proud beautiful face, glowing jade eyes, white clay lines across the brow, long black hair in many fine braids",
+  "expression": "a zealous, commanding glare",
+  "archetype_family": "zealot",
+  "twist": "carved her great blade from the moon's reflection on the lake, or so the clan swears",
+  "personality": "stands at the front and sends the great blade out in long arcs over the line",
+  "clothing_family": "revealing",
+  "clothes": "a short wrap top of white hide over the bust, a long skirt of fringed hide slit to the hip, jade and amber bead necklaces, bare feet",
+  "details": "amber beads in her braids, white clay lines on her arms",
+  "gear": "a great crescent boomerang of whalebone as long as her arm, inlaid with jade",
+  "item": "thrown (boomerang)",
+  "colors": [
+   [
+    "moon white",
+    "#f0ece0"
+   ],
+   [
+    "jade",
+    "#3fbf8f"
+   ],
+   [
+    "amber",
+    "#e0a23a"
+   ]
+  ],
+  "signature": "a crescent boomerang of whalebone as long as her arm, inlaid with jade",
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Mature spore druid",
+  "member": "shamans and druids",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 180,
+  "build": "mature",
+  "body": "a mature build, lean and wiry, weathered fair skin",
+  "face": "A European face, weathered fair skin, deep-set grey eyes, a high-bridged nose, a long grey beard woven with moss, long grey hair",
+  "expression": "a savage, cold stare",
+  "archetype_family": "savage",
+  "twist": "gathers the spores of the oldest toadstools and feeds them to trespassers",
+  "personality": "lobs gourd after gourd and walks away from the clouds",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long hooded robe of undyed wool belted with a rope of woven vine, bare feet",
+  "details": "moss woven into his beard, an amber pendant on a cord",
+  "gear": "a belt of dried gourds sealed with wax, one raised in his right hand to throw",
+  "item": "thrown (gourd)",
+  "colors": [
+   [
+    "moss",
+    "#4f7a3a"
+   ],
+   [
+    "undyed wool",
+    "#c8bca0"
+   ],
+   [
+    "spore violet",
+    "#7a5a8a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Amber Elder",
+  "member": "ancestor spirits",
+  "people": true,
+  "race": "ancestor spirit",
+  "gender": "man",
+  "height_cm": 215,
+  "build": "mature",
+  "body": "a tall mature build, broad and upright, skin of pale jade-gold light, solid but softly lit from within",
+  "face": "a lined grave face, glowing amber eyes, a long white beard bound with amber beads, long white hair",
+  "expression": "a cold, judging contempt",
+  "archetype_family": "tyrant",
+  "twist": "traps a stranger in amber for every tree they fell, and keeps the stones",
+  "personality": "lifts an amber globe, studies the squad, and throws",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long robe of dark plum wool, a mantle of moss-green wool, amber-beaded belts",
+  "details": "rings of amber on every finger",
+  "gear": "a belt of amber globes full of sticky resin, one raised to throw",
+  "item": "thrown (globe)",
+  "colors": [
+   [
+    "amber",
+    "#e0a23a"
+   ],
+   [
+    "robe plum",
+    "#5a2a4a"
+   ],
+   [
+    "lichen teal",
+    "#3a7a7a"
+   ]
+  ],
+  "signature": "a great globe of amber with a spirit moth trapped inside it, hung at his breast",
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Moth spirit",
+  "member": "nature spirits",
+  "people": false,
+  "race": "moth spirit",
+  "gender": "none",
+  "height_cm": 170,
+  "build": "lithe",
+  "body": "a great moth spirit as tall as a person, a slender furred body, four broad wings patterned with two great eye-spots, long feathery antennae",
+  "face": "a soft furred head, two large dark glossy eyes, feathery antennae swept back",
+  "expression": "an eerie, hypnotic stillness",
+  "archetype_family": "cunning stalker",
+  "twist": "flutters its eye-spots and the squad forgets which way they were walking",
+  "personality": "opens its wings wide and the squad grows sluggish and confused",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "amber dust on its wings, jade eye-spots ringed in white",
+  "gear": "its great wings and their eye-spots",
+  "item": "natural (wings) · casts from the eye-spots",
+  "colors": [
+   [
+    "moth amber",
+    "#c8903a"
+   ],
+   [
+    "wing brown",
+    "#5a4030"
+   ],
+   [
+    "eye jade",
+    "#3fbf8f"
+   ]
+  ],
+  "look": "A majestic, eerie moth spirit, its great wings spread to show two jade eye-spots",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Owl of the Long Night",
+  "member": "nature spirits",
+  "people": false,
+  "race": "owl spirit",
+  "gender": "none",
+  "height_cm": 260,
+  "build": "towering",
+  "body": "a great horned owl spirit taller than a man, a broad feathered body of bark-brown and birch-white plumage, vast wings half spread, talons of pale wood",
+  "face": "a broad owl face with tall ear tufts, two huge glowing amber eyes, a hooked beak",
+  "expression": "a majestic, unblinking stare",
+  "archetype_family": "ancient sovereign",
+  "twist": "has watched every night since the first one, and has never blinked",
+  "personality": "fixes the squad with its eyes, and every merc slows and weakens",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "jade light in the bars of its feathers",
+  "gear": "its two great amber eyes",
+  "item": "natural (eyes) · casts from the eyes",
+  "colors": [
+   [
+    "birch white",
+    "#e6e2d0"
+   ],
+   [
+    "owl brown",
+    "#5a4028"
+   ],
+   [
+    "night amber",
+    "#ffb030"
+   ]
+  ],
+  "look": "A majestic great horned owl spirit, vast wings half spread, its huge amber eyes fixed on the viewer",
+  "tone": "fearsome",
+  "signature": "an owl taller than a man with eyes that have never blinked",
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Leshy",
+  "member": "nature spirits",
+  "people": false,
+  "race": "forest spirit",
+  "gender": "none",
+  "height_cm": 215,
+  "build": "lithe",
+  "body": "a tall lithe forest spirit with a body of smooth dark bark, long arms like branches, moss hanging from its shoulders, root-like feet",
+  "face": "a long smooth mask-like face of birch bark, two glowing jade eyes, a great spread of stag antlers",
+  "expression": "a cold, wrathful stare",
+  "archetype_family": "territorial brute",
+  "twist": "leads lost travellers in circles until they lie down and become trees",
+  "personality": "raises its long arms, and the antlers call the storm of leaves down on the whole squad",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "birds' nests in its antlers, mushrooms along its arms",
+  "gear": "its great antlers",
+  "item": "natural (antlers) · casts from the antlers",
+  "colors": [
+   [
+    "bark",
+    "#6a4a2e"
+   ],
+   [
+    "lichen",
+    "#9ab07a"
+   ],
+   [
+    "jade",
+    "#3fbf8f"
+   ]
+  ],
+  "look": "A cool, eerie forest spirit of dark bark, a birch-bark mask and a great spread of antlers",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Forest's Wrath",
+  "member": "nature spirits",
+  "people": false,
+  "race": "forest spirit",
+  "gender": "none",
+  "height_cm": 430,
+  "build": "towering",
+  "body": "a colossal forest spirit of dark bark and living wood, a broad trunk of a body, long branching arms, a cloak of moss and hanging vine, roots for feet",
+  "face": "a vast mask-like face of white birch bark, two glowing amber eyes, antlers like a whole crown of oak branches",
+  "expression": "a majestic, terrifying wrath",
+  "archetype_family": "ancient sovereign",
+  "twist": "is what the forest becomes when too many of its trees have burned",
+  "personality": "lifts its branching arms and the whole forest falls on the squad",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "whole bird flocks nesting in its antlers, flowers opening along its arms",
+  "gear": "its crown of oak-branch antlers",
+  "item": "natural (antlers) · casts from the antlers",
+  "colors": [
+   [
+    "moss",
+    "#4f7a3a"
+   ],
+   [
+    "oak dark",
+    "#3a2a1a"
+   ],
+   [
+    "blossom white",
+    "#f0ece4"
+   ]
+  ],
+  "look": "A majestic, terrifying colossus of living wood, a birch-bark mask crowned with oak-branch antlers",
+  "tone": "fearsome",
+  "signature": "a crown of antlers like a whole oak, and the forest itself behind it",
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Elf birch-wand druid",
+  "member": "shamans and druids",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 176,
+  "build": "slender",
+  "body": "a slender elf build, long limbs, pale skin",
+  "face": "a fine elven face, long pointed ears, green eyes, freckles across the nose, long copper hair woven with leaves",
+  "expression": "a cold, scheming stare",
+  "archetype_family": "schemer",
+  "twist": "tells the spirits which stranger to punish, and always has a reason ready",
+  "personality": "points the wand at one merc, and the forest strikes them",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted moss-green dress laced at the sides, a short cape of birch-white wool, soft boots",
+  "details": "leaves woven into her hair, an amber ring",
+  "gear": "a wand of white birch tipped with a raw jade crystal",
+  "item": "focus (wand) · casts from the jade crystal",
+  "colors": [
+   [
+    "moss",
+    "#4f7a3a"
+   ],
+   [
+    "copper",
+    "#b8642e"
+   ],
+   [
+    "birch white",
+    "#e6e2d0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Speaker of the Dead",
+  "member": "ancestor spirits",
+  "people": true,
+  "race": "ancestor spirit",
+  "gender": "woman",
+  "height_cm": 215,
+  "build": "curvy",
+  "body": "a tall curvy build, a full bust and wide hips, skin of pale jade-gold light, solid but softly lit from within",
+  "face": "a stern beautiful face, glowing jade eyes, tattooed jade lines on the chin, long silver hair to the hips",
+  "expression": "a zealous, judging stare",
+  "archetype_family": "zealot",
+  "twist": "speaks the verdict of every ancestor at once, and the verdict is always death",
+  "personality": "points the staff at one merc and speaks a single word",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long plain robe of birch-white wool, a heavy mantle of black feathers, bead strands of jade and amber",
+  "details": "jade lines tattooed on her chin, jade rings on her fingers",
+  "gear": "a tall staff of black wood topped with a carved jade head of an ancestor",
+  "item": "focus (staff) · casts from the jade head",
+  "colors": [
+   [
+    "birch white",
+    "#e6e2d0"
+   ],
+   [
+    "feather black",
+    "#141414"
+   ],
+   [
+    "jade",
+    "#3fbf8f"
+   ]
+  ],
+  "signature": "a mantle of black feathers and a staff topped with the jade head of the first ancestor",
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Ancestor jade-spear warrior",
+  "member": "ancestor spirits",
+  "people": true,
+  "race": "ancestor spirit",
+  "gender": "man",
+  "height_cm": 195,
+  "build": "hunk",
+  "body": "a tall muscular hunk build, a broad chest and narrow waist, skin of pale jade-gold light, solid but softly lit from within",
+  "face": "a fierce handsome face, glowing jade eyes, black paint stripes across the cheeks, a shaved head with a long topknot",
+  "expression": "a butcher's cold glare",
+  "archetype_family": "butcher",
+  "twist": "still wears the paint of the war he died in and wants another",
+  "personality": "thrusts the spear through the front merc and twists",
+  "clothing_family": "revealing",
+  "clothes": "a bare chest under a crossed hide harness, a short wrap of ochre cloth over fitted hide leggings, jade-beaded arm bands, bare feet",
+  "details": "black paint stripes on his cheeks and chest",
+  "gear": "a long spear with a broad leaf-shaped head of green jade",
+  "item": "haft: the jade spearhead glows",
+  "colors": [
+   [
+    "moss",
+    "#4f7a3a"
+   ],
+   [
+    "war ochre",
+    "#c07a2a"
+   ],
+   [
+    "paint black",
+    "#141414"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Spear of the First Hunt",
+  "member": "ancestor spirits",
+  "people": true,
+  "race": "ancestor spirit",
+  "gender": "man",
+  "height_cm": 245,
+  "build": "bara",
+  "body": "a towering bara build, a massive chest, huge arms, skin of pale jade-gold light, solid but softly lit from within",
+  "face": "a broad fierce face, a heavy jaw, glowing amber eyes, a short black beard, a headdress of boar tusks",
+  "expression": "a fanatical, wrathful glare",
+  "archetype_family": "fanatic",
+  "twist": "killed the great boar of the first hunt with this spear, and the boar's spirit still lives in its blade",
+  "personality": "charges in with the great spear and drives through whatever stands in front",
+  "clothing_family": "armored",
+  "clothes": "a breastplate of boar tusks and bronze plates, a heavy cloak of boar hide, bronze greaves, wrapped legs",
+  "details": "a headdress of boar tusks, amber rings on his arms",
+  "gear": "a huge boar spear with a jade blade as long as a forearm and a bronze crossbar",
+  "item": "haft: the jade blade glows",
+  "colors": [
+   [
+    "jade",
+    "#3fbf8f"
+   ],
+   [
+    "boar red-brown",
+    "#7a3a24"
+   ],
+   [
+    "tusk ivory",
+    "#e8e0cc"
+   ]
+  ],
+  "signature": "the spear of the first hunt, its jade blade a forearm long",
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Catkin totem shaman",
+  "member": "shamans and druids",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 172,
+  "build": "curvy",
+  "body": "a curvy build, a full bust and hips, tanned skin, a long striped tail",
+  "face": "a sharp pretty face, tawny cat ears, amber eyes, a small nose, long dark hair hung with wooden beads",
+  "expression": "a gloating, cold stare",
+  "archetype_family": "glutton for power",
+  "twist": "takes a little of the spirits' strength for herself each time she calls them",
+  "personality": "shakes the totem staff, and the spirits around her fight harder",
+  "clothing_family": "revealing",
+  "clothes": "a short hide wrap top over the bust, a long skirt of green-dyed hide slit to the hip, wooden bead necklaces, bare feet",
+  "details": "wooden beads in her hair, jade paint on her cheeks",
+  "gear": "a tall totem staff carved with stacked beast faces and hung with feathers",
+  "item": "focus (totem staff) · casts from the top face",
+  "colors": [
+   [
+    "jade",
+    "#3fbf8f"
+   ],
+   [
+    "hide tan",
+    "#b08a60"
+   ],
+   [
+    "bead red",
+    "#a83a2a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The White Stag",
+  "member": "nature spirits",
+  "people": false,
+  "race": "stag spirit",
+  "gender": "none",
+  "height_cm": 260,
+  "build": "towering",
+  "body": "a great white stag spirit standing on four long legs, a powerful body of birch-white fur, a mane of pale moss at the throat",
+  "face": "a noble stag head, two glowing jade eyes, vast branching antlers hung with little jade bells and strands of blossom",
+  "expression": "a majestic, cold disdain",
+  "archetype_family": "relentless sentinel",
+  "twist": "has never been caught, and every hunter who tried now guards it",
+  "personality": "lowers its antlers and the bells ring, and the spirits around it heal and rally",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "jade bells and blossom strands hanging from the antlers",
+  "gear": "its great antlers hung with jade bells",
+  "item": "natural (antlers) · casts from the antler bells",
+  "colors": [
+   [
+    "birch white",
+    "#e6e2d0"
+   ],
+   [
+    "jade",
+    "#3fbf8f"
+   ],
+   [
+    "stag silver",
+    "#a8a8a0"
+   ]
+  ],
+  "look": "A majestic, cold white stag spirit, vast antlers hung with jade bells",
+  "tone": "cool",
+  "signature": "antlers wider than a cart, hung with jade bells",
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Crow-mother spirit",
+  "member": "nature spirits",
+  "people": false,
+  "race": "crow spirit",
+  "gender": "none",
+  "height_cm": 165,
+  "build": "lithe",
+  "body": "a great crow spirit as tall as a person, standing upright, a sleek body of black feathers with a jade sheen, wings half spread like a cloak",
+  "face": "a sleek crow head, a long black beak, two glowing jade eyes",
+  "expression": "a cold, knowing malice",
+  "archetype_family": "cunning stalker",
+  "twist": "remembers the face of every stranger who ever harmed a nest",
+  "personality": "caws once at a merc and their wounds open",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a jade sheen on its feathers, a string of small stolen trinkets at its neck",
+  "gear": "its long black beak",
+  "item": "natural (beak) · casts from the beak",
+  "colors": [
+   [
+    "crow black",
+    "#121214"
+   ],
+   [
+    "jade sheen",
+    "#2a8a6a"
+   ],
+   [
+    "trinket gold",
+    "#c8a040"
+   ]
+  ],
+  "look": "An eerie, cold crow spirit standing upright, wings half spread like a black cloak",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Mask-Mother",
+  "member": "ancestor spirits",
+  "people": true,
+  "race": "ancestor spirit",
+  "gender": "woman",
+  "height_cm": 200,
+  "build": "slender",
+  "body": "a tall slender build, long limbs, skin of pale jade-gold light, solid but softly lit from within",
+  "face": "a long cold face half hidden behind a carved wooden spirit mask pushed up on the brow, glowing jade eyes, long black hair to the knees",
+  "expression": "a cold, merciless stare",
+  "archetype_family": "cold killer",
+  "twist": "carved a mask for every curse she ever laid, and wears the worst one",
+  "personality": "lowers the mask over her face, and a merc burns",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long robe of dark moss-green wool, a mantle of crow feathers, strings of carved wooden masks at her belt",
+  "details": "small wooden masks at her belt, jade lines painted down her arms",
+  "gear": "a great carved wooden spirit mask held up in her hand, painted red and gold",
+  "item": "focus (mask) · casts from the mask's eyes",
+  "colors": [
+   [
+    "moss dark",
+    "#2a4a2a"
+   ],
+   [
+    "mask red",
+    "#b03a2a"
+   ],
+   [
+    "mask gold",
+    "#d8b040"
+   ]
+  ],
+  "signature": "a mask carved for the worst curse of all, and a mantle of crow feathers",
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Ancestor oath-guard",
+  "member": "ancestor spirits",
+  "people": true,
+  "race": "ancestor spirit",
+  "gender": "man",
+  "height_cm": 194,
+  "build": "hunk",
+  "body": "a tall muscular hunk build, a broad chest, skin of pale jade-gold light, solid but softly lit from within",
+  "face": "a hard handsome face, a strong jaw, glowing jade eyes, a short braided beard, long hair braided back",
+  "expression": "a savage, protective glare",
+  "archetype_family": "savage",
+  "twist": "swore on the clan stone to guard the clan's line forever, and holds every stranger to that oath",
+  "personality": "holds the front behind the shield and the spirits behind him take heart",
+  "clothing_family": "armored",
+  "clothes": "a shirt of bronze rings, a moss-green cloak pinned with an amber brooch, bronze greaves, wrapped legs",
+  "details": "an amber brooch carved with the clan stone",
+  "gear": "a tall shield of painted hide over wicker and a stone-headed war axe",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "moss",
+    "#4f7a3a"
+   ],
+   [
+    "hide ochre",
+    "#c08a40"
+   ],
+   [
+    "axe stone",
+    "#6a6a6a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The First King Returned",
+  "member": "ancestor spirits",
+  "people": true,
+  "race": "ancestor spirit",
+  "gender": "man",
+  "height_cm": 245,
+  "build": "bara",
+  "body": "a towering bara build, a massive chest and arms, skin of pale jade-gold light, solid but softly lit from within",
+  "face": "a broad regal face, a long grey beard, glowing jade eyes, a bronze crown set with raw jade",
+  "expression": "a zealous, kingly wrath",
+  "archetype_family": "zealot",
+  "twist": "was buried with his whole hall and rises whenever a stranger opens its door",
+  "personality": "raises the great shield, mends in the jade light, and lifts the whole line",
+  "clothing_family": "armored",
+  "clothes": "bronze plate shaped like scales, a long kingly cloak of royal-blue wool edged with gold, bronze greaves",
+  "details": "a bronze crown set with raw jade, gold rings on his beard",
+  "gear": "a great round shield of bronze and jade and a long bronze sword",
+  "item": "shield + blade",
+  "colors": [
+   [
+    "jade",
+    "#3fbf8f"
+   ],
+   [
+    "king bronze",
+    "#8a6a2a"
+   ],
+   [
+    "royal blue",
+    "#2a3a7a"
+   ]
+  ],
+  "signature": "a bronze crown of raw jade and a shield of the first king's hall",
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Wolfkin bear-shaman",
+  "member": "shamans and druids",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 186,
+  "build": "bear",
+  "body": "a big bear build, a broad heavy chest and belly and thick arms, a furry wolf anthro with thick grey-brown fur, a lighter cream chest",
+  "face": "a broad wolf head with a heavy muzzle, amber eyes, a scarred ear, jade paint lines on the brow",
+  "expression": "a brutal, territorial snarl",
+  "archetype_family": "brute",
+  "twist": "calls his wolverine with a word only it and he still remember",
+  "personality": "points his staff, and the wolverine flies at the nearest throat",
+  "clothing_family": "revealing",
+  "clothes": "a bare chest under a bead-strung harness, a hide loincloth over fitted hide leggings, wrapped feet",
+  "details": "bead strings of bone and jade, jade paint on the brow",
+  "gear": "a spirit wolverine of moss and bark the size of a big cat at his side, and a carved staff in his right hand",
+  "item": "companion (wolverine) + point",
+  "colors": [
+   [
+    "bark",
+    "#6a4a2e"
+   ],
+   [
+    "fur grey",
+    "#8a8478"
+   ],
+   [
+    "bead jade",
+    "#2aa070"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Spirits",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Bear-Mother",
+  "member": "ancestor spirits",
+  "people": true,
+  "race": "ancestor spirit",
+  "gender": "woman",
+  "height_cm": 215,
+  "build": "athletic",
+  "body": "a tall athletic build, strong shoulders and long powerful legs, skin of pale jade-gold light, solid but softly lit from within",
+  "face": "a fierce handsome face, glowing jade eyes, bear-claw scars across one cheek, long dark hair under a bear-head hood",
+  "expression": "a fanatical, protective glare",
+  "archetype_family": "fanatic",
+  "twist": "was raised by the great bear she now calls, and still answers to its name for her",
+  "personality": "lets the bear go at the squad and fights at its shoulder",
+  "clothing_family": "revealing",
+  "clothes": "a short hide wrap top over the bust, a bear-pelt hood and mantle, a short skirt of hide strips, wrapped legs",
+  "details": "a necklace of bear claws, jade bands on her arms",
+  "gear": "a short stone-headed spear in her right hand; at her side a great spirit bear of moss and bark taller than a man",
+  "item": "companion (bear) + point",
+  "colors": [
+   [
+    "bear brown",
+    "#4a3020"
+   ],
+   [
+    "moss light",
+    "#7aa05a"
+   ],
+   [
+    "jade glow",
+    "#8ae0b8"
+   ]
+  ],
+  "signature": "a spirit bear of moss and bark taller than a man",
+  "change": ""
+ }
+]

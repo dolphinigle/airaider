@@ -1,0 +1,1256 @@
+[
+ {
+  "type": "Gargoyles",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Caryatid lintel-bearer",
+  "member": "living statues",
+  "people": true,
+  "race": "living statue",
+  "gender": "woman",
+  "height_cm": 220,
+  "build": "voluptuous",
+  "body": "a voluptuous caryatid of pale marble: a full bust, a narrow waist and full hips, strong arms made to hold up a roof, pale lichen-grey stone skin veined with moss",
+  "face": "a classical marble face: smooth pale stone skin, a straight nose, full stone lips, carved eyes lit faint rune-green, hair carved in heavy braided coils",
+  "expression": "a cold, imperious stillness",
+  "archetype_family": "tyrant",
+  "twist": "holds the broken lintel of her fallen temple and lets no one pass who will not kneel",
+  "personality": "proud, unbending, contemptuous of the living",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a carved marble peplos gown belted under the bust, the bust fully covered, the skirt in deep stone folds, bare stone feet",
+  "details": "moss growing in the folds of her gown, a hairline crack across one shoulder",
+  "gear": "a broken marble lintel block carved with a frieze, held as a shield in both arms",
+  "item": "shield + unarmed (the lintel slams)",
+  "colors": [
+   [
+    "pale lichen",
+    "#c9c8a8"
+   ],
+   [
+    "moss",
+    "#5f7a3a"
+   ],
+   [
+    "rose marble",
+    "#c8a0a0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Cathedral Giant",
+  "member": "gargoyles",
+  "people": false,
+  "race": "gargoyle",
+  "gender": "none",
+  "height_cm": 400,
+  "build": "colossal",
+  "body": "a colossal hunched gargoyle of grey granite that was once the corner of a great temple, a carved stone buttress still grown onto its back, huge folded stone wings, arms like pillars, clawed stone feet",
+  "face": "a horned, heavy-jawed gargoyle head with deep-set eyes lit rune-green, carved fangs, moss in the furrows of its brow",
+  "expression": "a vast, cold glower down at the viewer",
+  "archetype_family": "hive mind",
+  "twist": "every gargoyle on the roof wakes when it does and fights as its claws",
+  "personality": "slow, vast, wrathful when woken",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "lead gutter pipes hanging from its shoulders, ivy grown down its back",
+  "gear": "a great round rose window of carved stone tracery held as a shield on its left arm, and its pillar of a right fist",
+  "item": "shield + unarmed (the fist)",
+  "colors": [
+   [
+    "granite",
+    "#6e6c6a"
+   ],
+   [
+    "ivy green",
+    "#3a6a3a"
+   ],
+   [
+    "lead grey",
+    "#4a4e58"
+   ]
+  ],
+  "look": "A terrifying colossal temple gargoyle with a vast, buttressed silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a temple's rose window for a shield and a stone buttress grown on its back",
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Millstone-fist gargoyle",
+  "member": "gargoyles",
+  "people": false,
+  "race": "gargoyle",
+  "gender": "none",
+  "height_cm": 220,
+  "build": "hulking",
+  "body": "a hulking horned gargoyle of dark slate standing on thick bent legs, a deep chest, huge arms ending in fists of solid stone as big as millstones, short heavy wings folded behind",
+  "face": "a broad horned head with a heavy underjaw of carved tusks, small eyes lit rune-green, a ridge of stone spines",
+  "expression": "a savage, brooding glower",
+  "archetype_family": "devourer",
+  "twist": "has crushed so many trespassers that the courtyard under its roost is paved with their helmets",
+  "personality": "brooding, sudden, crushes whatever comes under its roost",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "old iron clamps from its roost still on its ankles",
+  "gear": "its own two fists of solid stone",
+  "item": "unarmed: the stone fists",
+  "colors": [
+   [
+    "slate",
+    "#3f4448"
+   ],
+   [
+    "rust clamp",
+    "#8a4a2a"
+   ],
+   [
+    "lichen",
+    "#b8b890"
+   ]
+  ],
+  "look": "A fearsome, hulking slate gargoyle with huge stone fists and real weight, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Fallen Colossus",
+  "member": "living statues",
+  "people": true,
+  "race": "living statue",
+  "gender": "man",
+  "height_cm": 420,
+  "build": "mature",
+  "body": "a colossal statue of weathered bronze with a mature, heavy-muscled king's body: a broad chest and thick arms, a strong thick waist, green-brown bronze skin streaked with verdigris",
+  "face": "a stern bronze king's face: weathered green-bronze skin, a heavy curled beard cast in bronze, a broad nose, blank eyes lit rune-green, a crown of bronze spikes cast as part of the head",
+  "expression": "a crushing, imperious glare",
+  "archetype_family": "hollow puppet",
+  "twist": "a conqueror's statue that knows only the last order carved on its plinth: take the city",
+  "personality": "slow, imperious, crushing",
+  "clothing_family": "armored",
+  "clothes": "a cast-bronze cuirass and pteruges, a bronze cloak cast in folds from its shoulders, greaves, bronze sandals",
+  "details": "a long crack across its chest where it fell from its plinth, verdigris running down its legs",
+  "gear": "a stone mace the size of a temple column, held in both hands",
+  "item": "haft: the column mace",
+  "colors": [
+   [
+    "weathered bronze",
+    "#8a6f3a"
+   ],
+   [
+    "verdigris",
+    "#4a9a80"
+   ],
+   [
+    "column white",
+    "#d8d4c4"
+   ]
+  ],
+  "signature": "a mace the size of a temple column and a crown cast into its own head",
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Roof-runner gargoyle",
+  "member": "gargoyles",
+  "people": false,
+  "race": "gargoyle",
+  "gender": "none",
+  "height_cm": 160,
+  "build": "sleek",
+  "body": "a sleek, lean winged gargoyle of dark slate, long limbs built to leap from roof to roof, bat-like stone wings, long hooked stone talons on hands and feet, a whip-thin tail",
+  "face": "a narrow, fanged gargoyle head with swept-back horns, sharp ears, eyes lit rune-green",
+  "expression": "a cold, crouching predator's stare",
+  "archetype_family": "hive mind",
+  "twist": "hunts in threes from the rooftops and all three strike at once",
+  "personality": "quick, silent, hunts from above",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "moss in the creases of its wings, chipped talon tips",
+  "gear": "its long hooked stone talons",
+  "item": "natural (talons ×2) · the talons strike",
+  "colors": [
+   [
+    "slate",
+    "#3f4448"
+   ],
+   [
+    "moss",
+    "#5f7a3a"
+   ],
+   [
+    "night blue",
+    "#1e2a44"
+   ]
+  ],
+  "look": "A sleek, deadly winged gargoyle with a lean, fast silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Night Spire",
+  "member": "gargoyles",
+  "people": true,
+  "race": "gargoyle",
+  "gender": "woman",
+  "height_cm": 205,
+  "build": "athletic",
+  "body": "a tall athletic gargoyle woman: long strong legs, a hard narrow waist, toned arms, smooth dark grey stone skin veined with pale lichen, great bat-like stone wings, long stone talons",
+  "face": "a striking gargoyle woman's face: smooth dark grey stone skin, two swept-back stone horns, sharp cheekbones, eyes lit rune-green, black stone hair carved in a long braid",
+  "expression": "a cold, hungry stare",
+  "archetype_family": "glutton for power",
+  "twist": "has killed the three gargoyles above her on the spire and wants the top",
+  "personality": "proud, ruthless, climbs over anyone above her",
+  "clothing_family": "revealing",
+  "clothes": "a carved stone breast band that fully covers the bust, a short stone-plated skirt, bronze arm rings",
+  "details": "bronze rings round her horns, lichen spots along her wings",
+  "gear": "long stone talons on both hands",
+  "item": "natural (talons ×2) · the talons strike",
+  "colors": [
+   [
+    "dark granite",
+    "#4a4846"
+   ],
+   [
+    "pale lichen",
+    "#c9c8a8"
+   ],
+   [
+    "rune teal",
+    "#2a7a6a"
+   ]
+  ],
+  "signature": "the highest spire's wings, the largest on the roof, and talons like daggers",
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Granite gargoyle warrior",
+  "member": "gargoyles",
+  "people": true,
+  "race": "gargoyle",
+  "gender": "man",
+  "height_cm": 200,
+  "build": "hunk",
+  "body": "a hunk gargoyle man: broad shoulders, a hard chest and stomach, long powerful arms, rough grey granite skin, folded stone wings, a stone tail",
+  "face": "a rugged gargoyle man's face: rough granite skin, two short curved horns, a heavy brow, a strong jaw, eyes lit rune-green, short carved stone hair",
+  "expression": "a hard, contemptuous stare",
+  "archetype_family": "schemer",
+  "twist": "poses as a roof ornament until the squad has walked past beneath him",
+  "personality": "patient, sly, strikes from behind",
+  "clothing_family": "armored",
+  "clothes": "a bronze-scaled harness across his bare stone chest, a short bronze war-kilt, bronze greaves",
+  "details": "moss in the creases of his wings, a bronze ring through one horn",
+  "gear": "a plain stone-bladed falchion in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "granite",
+    "#6e6c6a"
+   ],
+   [
+    "weathered bronze",
+    "#8a6f3a"
+   ],
+   [
+    "dusk red",
+    "#6a2a2a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Marble Champion",
+  "member": "living statues",
+  "people": true,
+  "race": "living statue",
+  "gender": "man",
+  "height_cm": 240,
+  "build": "bara",
+  "body": "a towering bara marble statue: a massive chest and shoulders, thick arms, a heavy waist, white marble skin veined with grey",
+  "face": "a heroic marble face: smooth white stone skin, curled carved hair and beard, a straight nose, blank eyes lit rune-green",
+  "expression": "an arrogant, cold stare down the nose",
+  "archetype_family": "hollow puppet",
+  "twist": "was carved for a hero no one remembers and fights to prove the carving true",
+  "personality": "vain, tireless, deaf to anything but the challenge",
+  "clothing_family": "revealing",
+  "clothes": "a carved marble cloak pinned at one shoulder, a bare chest, a short carved marble war-skirt, bronze sandals",
+  "details": "a bronze laurel wreath on his head, a crack through one knee",
+  "gear": "a bronze sword with a leaf-shaped blade in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "white marble",
+    "#ecebe4"
+   ],
+   [
+    "laurel bronze",
+    "#8a6f3a"
+   ],
+   [
+    "vein grey",
+    "#7a7a80"
+   ]
+  ],
+  "signature": "a bronze laurel crown and the broken plinth of his victories still clinging to his heels",
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Bronze huntress statue",
+  "member": "living statues",
+  "people": true,
+  "race": "living statue",
+  "gender": "woman",
+  "height_cm": 195,
+  "build": "athletic",
+  "body": "an athletic bronze statue of a huntress: long legs, toned arms and shoulders, a strong waist, dark weathered bronze skin streaked green",
+  "face": "a calm bronze huntress's face: dark green-bronze skin, a straight nose, carved hair bound up in a knot, blank eyes lit rune-green",
+  "expression": "a cold, distant aim",
+  "archetype_family": "hollow puppet",
+  "twist": "was cast aiming at a stag that is long gone and shoots whatever stands where it stood",
+  "personality": "still, single-minded, never lowers the bow",
+  "clothing_family": "revealing",
+  "clothes": "a short cast-bronze hunting tunic belted at the waist, one shoulder bare, bronze sandals laced to the knee",
+  "details": "verdigris down her arms",
+  "gear": "a tall bronze longbow and a bronze quiver of bronze arrows at her hip",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "weathered bronze",
+    "#8a6f3a"
+   ],
+   [
+    "verdigris",
+    "#3a8a72"
+   ],
+   [
+    "dusk violet",
+    "#4a3a5a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Harbour Archer",
+  "member": "living statues",
+  "people": true,
+  "race": "living statue",
+  "gender": "woman",
+  "height_cm": 300,
+  "build": "curvy",
+  "body": "a colossal curvy bronze statue: a full bust, a narrow waist and wide hips, long strong legs, dark bronze skin gone green at the edges",
+  "face": "a regal bronze face: dark green-bronze skin, a high straight nose, carved hair in a crown of braids, blank eyes lit rune-green",
+  "expression": "a cold, imperious aim down the arrow",
+  "archetype_family": "fanatic",
+  "twist": "still guards a harbour city that sank long ago and shoots at every mast she sees",
+  "personality": "vigilant, merciless, sure the city still stands",
+  "clothing_family": "revealing",
+  "clothes": "a cast-bronze gown with one shoulder bare, belted high, slit to the thigh, bronze sandals",
+  "details": "barnacles on her lower legs from the sea, a bronze crown",
+  "gear": "a bronze longbow as tall as she is and a bronze quiver of spear-long arrows at her hip",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "sea bronze",
+    "#7a6a3a"
+   ],
+   [
+    "barnacle white",
+    "#e0dcd0"
+   ],
+   [
+    "harbour blue",
+    "#2a4a6a"
+   ]
+  ],
+  "signature": "a bronze crown and a bow that once guarded a whole harbour",
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Spout gargoyle",
+  "member": "gargoyles",
+  "people": false,
+  "race": "spout gargoyle",
+  "gender": "none",
+  "height_cm": 130,
+  "build": "serpentine",
+  "body": "a long serpent-bodied spout gargoyle of grey granite, coiled on short clawed forelegs, its long neck ending in a gaping spout mouth, a lead pipe running down its throat",
+  "face": "a horned serpent head with a wide gaping spout mouth, eyes lit rune-green, carved scales round the jaw",
+  "expression": "a cold, open-mouthed menace",
+  "archetype_family": "relentless sentinel",
+  "twist": "spat the rain off one roof for five hundred years and now spits stones the same way",
+  "personality": "patient, cold, fires in steady streams",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "lichen round its spout, lead stains down its chin",
+  "gear": "the hard jets of grit and gravel it spits from its spout in quick bursts",
+  "item": "natural (spout) · spits from the spout",
+  "colors": [
+   [
+    "granite",
+    "#6e6c6a"
+   ],
+   [
+    "lead",
+    "#4a4e58"
+   ],
+   [
+    "lichen yellow",
+    "#c0b860"
+   ]
+  ],
+  "look": "A fearsome serpent-necked spout gargoyle with a long, coiled silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Storm-Drain",
+  "member": "gargoyles",
+  "people": false,
+  "race": "spout gargoyle",
+  "gender": "none",
+  "height_cm": 200,
+  "build": "serpentine",
+  "body": "a huge dragon-headed spout gargoyle of black slate, its long body wound round a broken chunk of gutter and buttress, four clawed legs, a long horned neck carrying a lead-lined spout throat",
+  "face": "a great horned gargoyle head, jaws wide as a gutter mouth, eyes lit rune-green, a fringe of carved stone frills",
+  "expression": "a cold, roaring glare",
+  "archetype_family": "devourer",
+  "twist": "drinks the storm off the whole temple roof and spits it back as a hail of stone",
+  "personality": "vast, cold, a torrent once it starts",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "lead gutters hanging from its coils, moss down its throat",
+  "gear": "the torrent of grit and broken slate it spits from its spout throat in quick bursts",
+  "item": "natural (spout) · spits from the spout",
+  "colors": [
+   [
+    "slate",
+    "#3f4448"
+   ],
+   [
+    "storm teal",
+    "#3a6a7a"
+   ],
+   [
+    "lead white",
+    "#d0d0c8"
+   ]
+  ],
+  "look": "A terrifying dragon-headed spout gargoyle with a long, coiled, horned silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "the temple's great storm-drain spout grown into a beast, wound round its own broken buttress",
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Masonry-hurler",
+  "member": "gargoyles",
+  "people": false,
+  "race": "gargoyle",
+  "gender": "none",
+  "height_cm": 180,
+  "build": "stocky",
+  "body": "a stocky, thick-armed horned gargoyle of grey granite, a broad back and short folded wings, a stack of broken masonry blocks gripped against its chest",
+  "face": "a heavy-browed horned head with a wide mouth of stone fangs, eyes lit rune-green",
+  "expression": "a savage, snarling glower",
+  "archetype_family": "territorial brute",
+  "twist": "tears its own roost apart block by block rather than let anyone climb it",
+  "personality": "furious, spiteful, throws harder the closer they come",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "chisel marks on its knuckles, ivy wrapped round one horn",
+  "gear": "broken masonry blocks held against its chest, one raised in its right hand to throw",
+  "item": "thrown (masonry block)",
+  "colors": [
+   [
+    "granite",
+    "#6e6c6a"
+   ],
+   [
+    "ivy",
+    "#4a7a3a"
+   ],
+   [
+    "brick red",
+    "#9a4a3a"
+   ]
+  ],
+  "look": "A fearsome, stocky horned gargoyle with a heavy, hunched silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Spire-Breaker",
+  "member": "gargoyles",
+  "people": false,
+  "race": "gargoyle",
+  "gender": "none",
+  "height_cm": 280,
+  "build": "towering",
+  "body": "a towering winged gargoyle of dark granite, great spread stone wings, thick arms and a deep chest",
+  "face": "a long horned head with a beak-like jaw of fangs, eyes lit rune-green, a crest of stone spikes",
+  "expression": "a wrathful, roaring glare",
+  "archetype_family": "apex predator",
+  "twist": "hurls the spire from the sky and lands on whatever is left",
+  "personality": "proud, wrathful, strikes from on high",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "moss along its wing ribs",
+  "gear": "the broken stone tip of a temple spire, sheathed in lead, held up in its right hand to throw like a javelin",
+  "item": "thrown (spire)",
+  "colors": [
+   [
+    "dark granite",
+    "#4a4846"
+   ],
+   [
+    "moss",
+    "#5f7a3a"
+   ],
+   [
+    "spire lead",
+    "#8a8e98"
+   ]
+  ],
+  "look": "A terrifying, towering winged gargoyle with a vast spread-winged silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a whole spire tip for a javelin and wings wider than the nave",
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Quicklime gargoyle",
+  "member": "gargoyles",
+  "people": false,
+  "race": "gargoyle",
+  "gender": "none",
+  "height_cm": 150,
+  "build": "crouching",
+  "body": "a crouching roof gargoyle of pale limestone, long arms, a net of clay pots slung round its body, short bat wings, clawed feet that grip like a bird's",
+  "face": "a goat-horned head with a long chin, a lipless fanged mouth, eyes lit rune-green, a carved stone beard",
+  "expression": "a sly, malicious glare",
+  "archetype_family": "cunning stalker",
+  "twist": "waits on the eaves for a crowd to gather below before it drops a pot",
+  "personality": "sly, spiteful, patient on the eaves",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "white lime dust caked on its claws and chin",
+  "gear": "clay pots of quicklime in a net round its body, one raised in its right hand to throw",
+  "item": "thrown (pot)",
+  "colors": [
+   [
+    "limestone",
+    "#c9c8a8"
+   ],
+   [
+    "clay red",
+    "#a85a3a"
+   ],
+   [
+    "slate",
+    "#3f4448"
+   ]
+  ],
+  "look": "A fearsome, crouching goat-horned gargoyle with a sharp, eave-perched silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Pitch-Bearer",
+  "member": "gargoyles",
+  "people": false,
+  "race": "gargoyle",
+  "gender": "none",
+  "height_cm": 240,
+  "build": "hulking",
+  "body": "a hulking gargoyle of soot-darkened granite, broad and heavy, a stack of iron-bound pitch casks lashed to its back, long thick arms, great folded wings",
+  "face": "a broad horned head with a heavy fanged jaw, eyes lit rune-green, soot round its mouth",
+  "expression": "a slow, cruel glower",
+  "archetype_family": "territorial brute",
+  "twist": "threw the pitch on the last siege of its castle and has gathered every cask since",
+  "personality": "slow, methodical, pitiless",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "black pitch hardened down its arms and claws",
+  "gear": "small iron-bound casks of pitch, one raised in its right hand to throw, the rest lashed to its back",
+  "item": "thrown (cask)",
+  "colors": [
+   [
+    "soot granite",
+    "#3a3836"
+   ],
+   [
+    "lead silver",
+    "#a8acb0"
+   ],
+   [
+    "weathered bronze",
+    "#8a6f3a"
+   ]
+  ],
+  "look": "A terrifying, hulking cask-laden gargoyle with a broad, heavy silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a castle's whole store of pitch casks lashed to its back",
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Veiled idol",
+  "member": "living statues",
+  "people": false,
+  "race": "idol",
+  "gender": "none",
+  "height_cm": 160,
+  "build": "narrow",
+  "body": "a tall, narrow idol of black basalt carved as a robed, veiled figure, its stone robes falling to the plinth it glides on, long thin hands cupping a stone bowl",
+  "face": "a smooth veiled stone face with no features but two eyes lit rune-green through the carved veil",
+  "expression": "an eerie, unmoving stare through the veil",
+  "archetype_family": "ancient sovereign",
+  "twist": "was worshipped in a hill shrine before the kingdom had a name and expects the same of the squad",
+  "personality": "silent, patient, heavy as a held breath",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "green bronze coins of old offerings fused into its plinth",
+  "gear": "a shallow stone bowl held in both hands",
+  "item": "focus (bowl) · casts from the bowl",
+  "colors": [
+   [
+    "basalt",
+    "#2a2a2c"
+   ],
+   [
+    "rune moss",
+    "#5f7a3a"
+   ],
+   [
+    "offering bronze",
+    "#9a7a3a"
+   ]
+  ],
+  "look": "A cool, eerie black basalt idol with a tall, veiled silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Gorgon Caryatid",
+  "member": "living statues",
+  "people": true,
+  "race": "living statue",
+  "gender": "woman",
+  "height_cm": 260,
+  "build": "voluptuous",
+  "body": "a towering voluptuous caryatid of grey-green marble: a full bust, a narrow waist and wide hips, long strong arms, smooth grey-green stone skin",
+  "face": "a beautiful, cruel marble face: smooth grey-green stone skin, high cheekbones, full stone lips, eyes lit rune-green, a crown of carved stone serpents for hair",
+  "expression": "a cold, venomous stare",
+  "archetype_family": "sadist",
+  "twist": "her serpents hiss and the squad stiffens to stone slowly, from the feet up, while she watches",
+  "personality": "slow, cold, savouring",
+  "clothing_family": "revealing",
+  "clothes": "a carved marble chiton fallen from one shoulder, the bust fully covered, belted with a stone serpent, bare stone feet",
+  "details": "moss in the coils of her serpent hair",
+  "gear": "a tall staff of twined stone serpents, and the hissing serpents of her own hair",
+  "item": "focus (serpent crown) · casts from the serpents' mouths",
+  "colors": [
+   [
+    "sage marble",
+    "#8a9a88"
+   ],
+   [
+    "rune green",
+    "#3a8a5a"
+   ],
+   [
+    "weathered bronze",
+    "#8a6f3a"
+   ]
+  ],
+  "signature": "a crown of living stone serpents whose hiss stiffens flesh to stone",
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Gargoyle rune-caller",
+  "member": "gargoyles",
+  "people": true,
+  "race": "gargoyle",
+  "gender": "woman",
+  "height_cm": 190,
+  "build": "curvy",
+  "body": "a curvy gargoyle woman: a full bust, a narrow waist and full hips, smooth slate-blue stone skin, folded stone wings, a long stone tail",
+  "face": "a gargoyle woman's face: smooth slate-blue stone skin, two curling stone horns, full dark lips, eyes lit rune-green, short carved stone hair swept back",
+  "expression": "a scornful, chanting glare",
+  "archetype_family": "schemer",
+  "twist": "carves the squad's names into her tablet before the fight begins",
+  "personality": "cold, scornful, patient",
+  "clothing_family": "revealing",
+  "clothes": "a carved stone breastplate that fully covers the bust, a long split skirt of stone-grey cloth, bronze armlets",
+  "details": "rune-cut lines across her arms, bronze rings in her horns",
+  "gear": "a heavy stone tablet carved with runes, held up in her left hand",
+  "item": "focus (tablet) · casts from the runes",
+  "colors": [
+   [
+    "slate blue",
+    "#4a5868"
+   ],
+   [
+    "rune green",
+    "#5af08a"
+   ],
+   [
+    "pale lichen",
+    "#c9c8a8"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Earthshaker",
+  "member": "living statues",
+  "people": true,
+  "race": "living statue",
+  "gender": "man",
+  "height_cm": 400,
+  "build": "bara",
+  "body": "a colossal statue of a titan carved from grey granite: a huge bara chest and shoulders, massive arms, thick legs, rough grey stone skin seamed and mossed",
+  "face": "a titan's carved granite face: rough grey stone skin, a heavy brow, a great stone beard, eyes lit rune-green",
+  "expression": "a thunderous, wrathful glare",
+  "archetype_family": "brute",
+  "twist": "was carved to hold up a mountain pass and now shakes it down on whoever walks through",
+  "personality": "vast, wrathful, slow to wake",
+  "clothing_family": "revealing",
+  "clothes": "a carved stone loincloth and a stone mantle over one shoulder, bronze bands round his arms",
+  "details": "moss in his beard, a broken stone chain on one wrist",
+  "gear": "a stone sceptre as tall as a pillar, its head carved with runes, held in both hands",
+  "item": "focus (sceptre) · casts from the sceptre's head",
+  "colors": [
+   [
+    "granite",
+    "#6e6c6a"
+   ],
+   [
+    "moss",
+    "#5f7a3a"
+   ],
+   [
+    "rune bronze",
+    "#a8803a"
+   ]
+  ],
+  "signature": "a pillar-sized rune sceptre that shakes the ground",
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Orb-bearer statue",
+  "member": "living statues",
+  "people": true,
+  "race": "living statue",
+  "gender": "man",
+  "height_cm": 195,
+  "build": "lean",
+  "body": "a lean marble statue of a robed mage: a narrow frame, long hands, smooth white-grey marble skin",
+  "face": "a stern scholar's marble face: smooth white-grey stone skin, a long nose, a carved forked beard, eyes lit rune-green",
+  "expression": "a cold, disdainful stare",
+  "archetype_family": "tyrant",
+  "twist": "the statue of a mage-lord who ruled the city, still demanding that it bow",
+  "personality": "haughty, cold, intolerant of interruption",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "long carved marble robes with the hood down, a stone stole carved with runes, bare stone feet",
+  "details": "a crack across the hood, lichen in the folds",
+  "gear": "a stone orb carved with runes, held out in his right hand",
+  "item": "focus (orb) · casts from the orb",
+  "colors": [
+   [
+    "white-grey marble",
+    "#d8d6d0"
+   ],
+   [
+    "granite",
+    "#6e6c6a"
+   ],
+   [
+    "rune green",
+    "#4ad07a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Oracle of the Plinth",
+  "member": "living statues",
+  "people": true,
+  "race": "living statue",
+  "gender": "woman",
+  "height_cm": 260,
+  "build": "slender",
+  "body": "a towering slender statue of black marble: a long-limbed, graceful woman's frame, smooth black stone skin veined with gold",
+  "face": "a serene, merciless black marble face: smooth black stone skin, a long straight nose, eyes carved wide open and lit rune-green, carved hair falling straight",
+  "expression": "a cold, all-seeing stare",
+  "archetype_family": "fanatic",
+  "twist": "has foretold every death she causes and will not let a prophecy go unfulfilled",
+  "personality": "calm, certain, utterly without pity",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a carved black marble gown clinging close, high-necked, gold-veined, falling to her plinth",
+  "details": "a gold circlet, gold leaf at her collar",
+  "gear": "a long bronze rod topped with a carved stone eye, held in her right hand",
+  "item": "focus (rod) · casts from the stone eye",
+  "colors": [
+   [
+    "black marble",
+    "#1e1e22"
+   ],
+   [
+    "vein gold",
+    "#c8a040"
+   ],
+   [
+    "slate",
+    "#3f4448"
+   ]
+  ],
+  "signature": "eyes carved open that see the death she foretells",
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Rune-pick gargoyle",
+  "member": "gargoyles",
+  "people": true,
+  "race": "gargoyle",
+  "gender": "man",
+  "height_cm": 205,
+  "build": "bara",
+  "body": "a bara gargoyle man: a broad heavy chest, huge stone arms, a thick waist, rough dark slate skin, short folded wings",
+  "face": "a fierce gargoyle man's face: rough slate skin, two thick ram horns, a heavy jaw, eyes lit rune-green, a short carved beard",
+  "expression": "a fierce, fanged snarl",
+  "archetype_family": "zealot",
+  "twist": "cuts a new rune into his pick before every fight and swears each one is a prayer",
+  "personality": "fervent, hard, fearless",
+  "clothing_family": "revealing",
+  "clothes": "a bronze-studded harness over his bare stone chest, a short hide war-kilt, bronze bracers",
+  "details": "runes carved deep into both forearms",
+  "gear": "a heavy stone-headed war pick carved with runes, in his right hand",
+  "item": "haft: the pick head glows",
+  "colors": [
+   [
+    "dark slate",
+    "#3a3e44"
+   ],
+   [
+    "bronze",
+    "#8a6f3a"
+   ],
+   [
+    "rune green",
+    "#5af08a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Rune-Knight",
+  "member": "living statues",
+  "people": true,
+  "race": "living statue",
+  "gender": "man",
+  "height_cm": 255,
+  "build": "hunk",
+  "body": "a towering hunk statue of a knight in grey granite: broad shoulders, a hard chest, long powerful limbs",
+  "face": "a stern carved knight's face: smooth grey stone skin, a square jaw, short carved hair, eyes lit rune-green",
+  "expression": "a grim, wrathful stare",
+  "archetype_family": "cold killer",
+  "twist": "the tomb knight carved over a murderer's grave, who took up the murderer's trade",
+  "personality": "silent, grim, unhurried",
+  "clothing_family": "armored",
+  "clothes": "carved granite plate armour with a stone surcoat, a stone cloak hanging in folds",
+  "details": "runes cut down the edges of every carved plate",
+  "gear": "a great two-handed stone war pick as long as a man, runes carved down its haft and head",
+  "item": "haft: the pick head glows",
+  "colors": [
+   [
+    "granite",
+    "#6e6c6a"
+   ],
+   [
+    "rune green",
+    "#5af08a"
+   ],
+   [
+    "cloak black",
+    "#1a1a1e"
+   ]
+  ],
+  "signature": "a rune war pick as long as a man and runes cut in every plate",
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Weathervane gargoyle",
+  "member": "gargoyles",
+  "people": false,
+  "race": "gargoyle",
+  "gender": "none",
+  "height_cm": 150,
+  "build": "wiry",
+  "body": "a crouching, long-armed gargoyle of grey limestone, its wings folded tight, gripping a tall iron rod topped with a bronze dragon weathervane",
+  "face": "a narrow pointed-eared head with a hooked snout, eyes lit rune-green, a stone crest",
+  "expression": "a sharp, sly stare",
+  "archetype_family": "cunning stalker",
+  "twist": "turns its vane toward the squad's weakest flank and the whole roof follows",
+  "personality": "watchful, sly, never still",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "verdigris running down the vane's rod",
+  "gear": "a tall iron rod topped with a bronze dragon weathervane, held upright in both hands",
+  "item": "focus (weathervane) · casts from the vane",
+  "colors": [
+   [
+    "limestone",
+    "#c9c8a8"
+   ],
+   [
+    "vane verdigris",
+    "#4a9a7a"
+   ],
+   [
+    "iron",
+    "#3a3a3e"
+   ]
+  ],
+  "look": "A cool, crouching weathervane gargoyle with a tall, sharp silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Stone Standard",
+  "member": "living statues",
+  "people": true,
+  "race": "living statue",
+  "gender": "man",
+  "height_cm": 280,
+  "build": "bear",
+  "body": "a towering bear-built bronze statue: massive and broad, a deep barrel chest, thick arms, dark weathered bronze skin streaked green",
+  "face": "a fierce bronze face: dark green-bronze skin, a thick cast moustache, a broad nose, eyes lit rune-green, a cast bronze helmet with cheek guards",
+  "expression": "a roaring, wrathful war-cry",
+  "archetype_family": "butcher",
+  "twist": "the statue of a standard-bearer who put a whole city to the sword, cast in bronze for it",
+  "personality": "loud, merciless, drives the line on",
+  "clothing_family": "armored",
+  "clothes": "cast bronze scale armour and a cloak cast mid-billow, bronze greaves",
+  "details": "the names of conquered cities cast round the foot of the standard",
+  "gear": "a great bronze standard on a tall pole, its banner cast in solid bronze as if blowing in the wind",
+  "item": "focus (standard) · casts from the standard's top",
+  "colors": [
+   [
+    "weathered bronze",
+    "#8a6f3a"
+   ],
+   [
+    "verdigris",
+    "#4a9a7a"
+   ],
+   [
+    "banner red",
+    "#8a2a24"
+   ]
+  ],
+  "signature": "a banner of solid bronze frozen mid-wave",
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Mourning statue",
+  "member": "living statues",
+  "people": true,
+  "race": "living statue",
+  "gender": "woman",
+  "height_cm": 185,
+  "build": "slender",
+  "body": "a slender statue of grey cemetery marble: a long-limbed, graceful woman's frame, smooth grey stone skin stained dark with rain",
+  "face": "a sorrowful, cold marble face under a carved hood: smooth grey stone skin, downcast carved eyes lit rune-green, carved tear stains on her cheeks, thin stone lips",
+  "expression": "a cold, grieving, merciless stare",
+  "archetype_family": "hollow puppet",
+  "twist": "mourns a grave no one visits and curses every living thing that walks past it",
+  "personality": "silent, bitter, unforgiving",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long carved marble hooded mourning gown clasped at the throat, falling in heavy folds to her bare stone feet",
+  "details": "ivy creeping up her gown, dark rain streaks",
+  "gear": "a carved stone wreath of lilies held in both hands",
+  "item": "focus (wreath) · casts from the wreath",
+  "colors": [
+   [
+    "cemetery grey",
+    "#8a8a88"
+   ],
+   [
+    "ivy",
+    "#3a5a2a"
+   ],
+   [
+    "rain black",
+    "#2a2c30"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Lady of the Sunken Garden",
+  "member": "living statues",
+  "people": true,
+  "race": "living statue",
+  "gender": "woman",
+  "height_cm": 230,
+  "build": "curvy",
+  "body": "a tall curvy statue of green-grey garden stone: a full bust, a soft narrow waist and wide hips, smooth stone skin overgrown with moss and small white flowers",
+  "face": "a beautiful, cruel garden-statue face: smooth moss-patched stone skin, heavy-lidded eyes lit rune-green, full stone lips, carved hair crowned with stone roses",
+  "expression": "a slow, cruel smile",
+  "archetype_family": "mocking duelist",
+  "twist": "mocks the squad in the voices of the lovers who once met in her garden",
+  "personality": "languid, mocking, cruel",
+  "clothing_family": "revealing",
+  "clothes": "a carved stone gown slipping off both shoulders, the bust fully covered, moss growing in its folds, bare stone feet",
+  "details": "a garland of stone roses, roots wound round her ankles",
+  "gear": "a stone urn of black water held at her hip",
+  "item": "focus (urn) · casts from the urn's mouth",
+  "colors": [
+   [
+    "moss",
+    "#5f7a3a"
+   ],
+   [
+    "rose stone",
+    "#b89090"
+   ],
+   [
+    "garden grey",
+    "#9a9a8a"
+   ]
+  ],
+  "signature": "a whole sunken garden grown over her: moss, roots and stone roses",
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Tomb effigy knight",
+  "member": "living statues",
+  "people": true,
+  "race": "living statue",
+  "gender": "man",
+  "height_cm": 200,
+  "build": "hunk",
+  "body": "a hunk statue of a knight risen from a tomb lid: broad shoulders, a strong chest, smooth pale grey stone skin, the back flat where it lay on the tomb",
+  "face": "a stern effigy face: smooth pale stone skin, carved eyelids open on rune-green light, short carved hair, a strong jaw",
+  "expression": "a cold, unblinking glare",
+  "archetype_family": "glutton for power",
+  "twist": "a tomb knight who rose to take back the lands of the house that buried him",
+  "personality": "cold, grasping, patient",
+  "clothing_family": "armored",
+  "clothes": "carved stone mail and a long stone surcoat, a carved sword belt, stone sabatons",
+  "details": "lichen on his shoulders, his house's arms carved on the surcoat",
+  "gear": "a carved stone kite shield bearing his house's arms on his left arm and a stone longsword in his right hand",
+  "item": "shield + blade",
+  "colors": [
+   [
+    "tomb stone",
+    "#b8b6ac"
+   ],
+   [
+    "lichen",
+    "#9aa070"
+   ],
+   [
+    "heraldic blue",
+    "#2a3a6a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Colossus of the Gate",
+  "member": "living statues",
+  "people": true,
+  "race": "living statue",
+  "gender": "man",
+  "height_cm": 400,
+  "build": "bara",
+  "body": "a colossal bara statue of bronze: a massive chest and shoulders, huge arms, thick legs, dark weathered bronze skin going green",
+  "face": "a stern colossus face: green-bronze skin, a strong jaw, a cast bronze helmet with a tall crest, eyes lit rune-green",
+  "expression": "a vast, wrathful glare down at the viewer",
+  "archetype_family": "butcher",
+  "twist": "stood astride the city gate and broke the last army that came for it, and still breaks whatever comes",
+  "personality": "vast, wrathful, does not let anything through",
+  "clothing_family": "armored",
+  "clothes": "cast bronze armour: a muscled cuirass and pteruges, greaves, a bronze cloak",
+  "details": "a crack running the length of its chest, verdigris pouring down its legs",
+  "gear": "a great round bronze shield as wide as a gate on its left arm and a bronze spear as long as a ship's mast in its right hand",
+  "item": "shield + point (spear)",
+  "colors": [
+   [
+    "dark bronze",
+    "#6a5a2a"
+   ],
+   [
+    "verdigris",
+    "#4aa088"
+   ],
+   [
+    "sky gold",
+    "#e0c060"
+   ]
+  ],
+  "signature": "a bronze shield as wide as a gate, a colossus no common stands beside",
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Gargoyle roost-mistress",
+  "member": "gargoyles",
+  "people": true,
+  "race": "gargoyle",
+  "gender": "woman",
+  "height_cm": 190,
+  "build": "thick",
+  "body": "a thick, powerful gargoyle woman: broad shoulders, strong heavy arms and thighs, a full figure, rough granite skin, folded stone wings",
+  "face": "a hard gargoyle woman's face: rough grey granite skin, two short straight horns, a strong jaw, eyes lit rune-green, carved stone hair cropped short",
+  "expression": "a cold, commanding glare",
+  "archetype_family": "tyrant",
+  "twist": "rules the lesser gargoyles of the roof and feeds them whatever the squad leaves",
+  "personality": "harsh, commanding, cruel to the weak",
+  "clothing_family": "revealing",
+  "clothes": "a carved stone breast band that fully covers the bust, a short stone-plated skirt, bronze cuffs on her wrists",
+  "details": "claw marks scored across her forearms from her beast",
+  "gear": "a short bronze goad in her right hand; at her side a stone griffin the size of a big cat, its stone wings half open",
+  "item": "companion (stone griffin) + point (goad)",
+  "colors": [
+   [
+    "granite",
+    "#6e6c6a"
+   ],
+   [
+    "dusk rose",
+    "#8a5a6a"
+   ],
+   [
+    "pale lichen",
+    "#c9c8a8"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Gargoyles",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Lion-Gate King",
+  "member": "living statues",
+  "people": true,
+  "race": "living statue",
+  "gender": "man",
+  "height_cm": 260,
+  "build": "mature",
+  "body": "a tall mature statue of a king in dark granite: still broad and powerful, a thick chest and waist, rough dark stone skin",
+  "face": "a stern old king's carved face: dark granite skin, a long carved beard, deep-set eyes lit rune-green, a carved stone crown",
+  "expression": "an imperious, cold glare",
+  "archetype_family": "zealot",
+  "twist": "the founder-king of a city that is gone, who still demands the old rites at his gate",
+  "personality": "stern, ancient, demands obedience",
+  "clothing_family": "costume",
+  "clothes": "a carved stone royal robe and mantle trimmed with carved fur, a heavy stone chain of office",
+  "details": "moss in his beard, the city's arms carved on his chest",
+  "gear": "a stone sceptre in his right hand; at his side a great stone gate-lion twice his height, its mane carved in heavy curls",
+  "item": "companion (stone lion) + point (sceptre)",
+  "colors": [
+   [
+    "dark granite",
+    "#4a4846"
+   ],
+   [
+    "crown bronze",
+    "#8a6f3a"
+   ],
+   [
+    "royal purple",
+    "#4a2a5a"
+   ]
+  ],
+  "signature": "a gate-lion of stone twice his height that wakes when he does",
+  "change": ""
+ }
+]

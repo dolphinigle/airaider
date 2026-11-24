@@ -1,0 +1,1246 @@
+[
+ {
+  "type": "Demons",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Obsidian-shield demoness",
+  "member": "demon brutes",
+  "people": true,
+  "race": "demon",
+  "gender": "woman",
+  "height_cm": 198,
+  "build": "athletic",
+  "body": "an athletic build, broad strong shoulders, hard abs and powerful thighs, deep crimson skin, a long barbed tail",
+  "face": "a fierce handsome face, a strong jaw, ember-gold glowing eyes, two thick black horns curving forward from the brow, short spiky black hair",
+  "expression": "a savage, challenging snarl",
+  "archetype_family": "savage",
+  "twist": "breaks the arm of anyone who touches her shield, friend or foe",
+  "personality": "stamps the slab down and dares the squad to move her",
+  "clothing_family": "armored",
+  "clothes": "a black iron breastplate fully covering the bust, iron pauldrons, a short skirt of brass-studded plates over fitted black breeches, iron greaves",
+  "details": "brass rings down both horns, a brass ring through her lower lip",
+  "gear": "a great slab shield of black obsidian rimmed and spiked with brass, and a short heavy brass-headed mace",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "crimson",
+    "#9a1c1c"
+   ],
+   [
+    "slab grey-blue",
+    "#4a5a6a"
+   ],
+   [
+    "bone",
+    "#d8ccb0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Wingwall",
+  "member": "winged demons",
+  "people": true,
+  "race": "demon",
+  "gender": "man",
+  "height_cm": 290,
+  "build": "bara",
+  "body": "a towering bara build, a massive chest and arms, ash-grey skin, two vast bat wings armoured along their bones with plates of ivory horn",
+  "face": "a broad brutal face, a heavy brow, a short black beard, ember-orange glowing eyes, two great ram horns curling round the ears",
+  "expression": "a wrathful, immovable glare",
+  "archetype_family": "brute",
+  "twist": "has never once flown from a fight; his wings are only for closing the way",
+  "personality": "folds his armoured wings before him like a gate and lets the squad hammer on them",
+  "clothing_family": "armored",
+  "clothes": "a brass-edged black iron harness over the bare chest, a heavy plated war skirt, iron greaves, clawed bare feet",
+  "details": "brass spikes riveted along the horn plates of both wings, a stripe of ember-red war paint across the eyes",
+  "gear": "his own two vast wings plated with black horn, folded before him as a wall, and a brass-spiked gauntlet on each fist",
+  "item": "shield (wings) + natural (fists)",
+  "colors": [
+   [
+    "ash grey",
+    "#6a6460"
+   ],
+   [
+    "horn ivory",
+    "#e0d8c0"
+   ],
+   [
+    "war teal",
+    "#2a6a6a"
+   ]
+  ],
+  "signature": "wings plated with black horn, folded into a wall no common demon can raise",
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Brute hammerer",
+  "member": "demon brutes",
+  "people": true,
+  "race": "demon",
+  "gender": "man",
+  "height_cm": 225,
+  "build": "bara",
+  "body": "a huge bara build, a massive chest, thick arms and a thick neck, deep crimson skin, a heavy tail",
+  "face": "a broad horned face, a heavy brow, a short black beard, ember-gold glowing eyes, two thick curved horns sweeping back",
+  "expression": "a brutal, hungry glare",
+  "archetype_family": "brute",
+  "twist": "was forged at the hellgate anvils and swings his hammer like he never left them",
+  "personality": "swings once, hard, and waits for the next head",
+  "clothing_family": "revealing",
+  "clothes": "a bare chest under a brass-studded black harness, a heavy black loincloth over fitted black breeches, iron-capped hooves",
+  "details": "brass rings on both horns, soot ground into the knuckles",
+  "gear": "a huge two-handed hammer with a black iron head bound in brass",
+  "item": "haft: the hammer head",
+  "colors": [
+   [
+    "crimson",
+    "#9a1c1c"
+   ],
+   [
+    "forge iron",
+    "#3a3a3e"
+   ],
+   [
+    "soot brown",
+    "#4a3020"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Pit Lord",
+  "member": "demon brutes",
+  "people": true,
+  "race": "demon",
+  "gender": "man",
+  "height_cm": 320,
+  "build": "musclegut",
+  "body": "a colossal musclegut build, a thick round belly over a huge muscled frame, massive arms, obsidian-black skin cracked with glowing ember seams",
+  "face": "a broad tusked face, a heavy jaw, a thick black beard braided with brass, ember-orange glowing eyes, four great horns, a brass crown riveted between them",
+  "expression": "an imperious, wrathful roar",
+  "archetype_family": "tyrant",
+  "twist": "rules the deepest fighting pit below, and has never left a challenger standing",
+  "personality": "stamps forward and brings the axe down as if the field were his pit floor",
+  "clothing_family": "armored",
+  "clothes": "great black iron pauldrons and gauntlets, a brass-plated war belt under the belly, a heavy plated war skirt, iron greaves",
+  "details": "a brass crown riveted between his horns, chains of brass trophy rings across the belly",
+  "gear": "a colossal two-headed great axe of black obsidian on an iron haft",
+  "item": "haft: the axe heads",
+  "colors": [
+   [
+    "obsidian",
+    "#1e1a1c"
+   ],
+   [
+    "ember",
+    "#ff5a1a"
+   ],
+   [
+    "pit brass",
+    "#c49a40"
+   ]
+  ],
+  "signature": "a brass crown riveted between four horns, and an axe of obsidian no common demon could lift",
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Razor fiend",
+  "member": "imps and fiends",
+  "people": false,
+  "race": "fiend",
+  "gender": "none",
+  "height_cm": 150,
+  "build": "lithe",
+  "body": "a lean, wiry fiend, long limbs and long clawed hands, ash-grey hide over tight muscle, small bat wings, a long barbed tail",
+  "face": "a narrow horned head, swept-back horns, long pointed ears, ember-yellow slit eyes, a jaw of needle fangs",
+  "expression": "a vicious, darting snarl",
+  "archetype_family": "apex predator",
+  "twist": "files its claws on the bones of whatever it last killed",
+  "personality": "leaps, rakes and is gone before the blade turns",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "brass rings through both ears, old scars across the shoulders",
+  "gear": "its own long blade-like claws on both hands",
+  "item": "natural (claws ×2)",
+  "colors": [
+   [
+    "ash grey",
+    "#6a6460"
+   ],
+   [
+    "ember yellow",
+    "#ffb020"
+   ],
+   [
+    "dried blood",
+    "#5a1418"
+   ]
+  ],
+  "look": "A sleek, deadly fiend crouched to spring, long blade claws on both hands",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Velvet Ruin",
+  "member": "succubi and incubi",
+  "people": true,
+  "race": "incubus",
+  "gender": "man",
+  "height_cm": 215,
+  "build": "hunk",
+  "body": "a tall muscular hunk build, broad shoulders and a narrow waist, smooth dusky-red skin, black bat wings folded behind, a long slender tail",
+  "face": "a strikingly handsome face, high cheekbones, ember-gold eyes, two swept-back black horns, long black hair falling over one eye",
+  "expression": "a cruel, knowing smirk",
+  "archetype_family": "sadist",
+  "twist": "lets each victim believe for a moment that he is in love with them",
+  "personality": "glides in close, cuts twice, and withdraws to watch",
+  "clothing_family": "revealing",
+  "clothes": "an open black silk shirt to the waist, a crimson sash, fitted black breeches, tall boots, a short cape on one shoulder",
+  "details": "gold rings on both horns, a ruby stud in one ear",
+  "gear": "two long curved sabres with gold basket hilts, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "plum",
+    "#5a2a4a"
+   ],
+   [
+    "black silk",
+    "#141216"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "signature": "wings of black silk-sheen membrane and twin gold-hilted sabres from the courts below",
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Hellgate legionnaire",
+  "member": "demon brutes",
+  "people": true,
+  "race": "demon",
+  "gender": "man",
+  "height_cm": 205,
+  "build": "hunk",
+  "body": "a tall muscular hunk build, a broad chest and narrow waist, ash-grey skin, a long tail",
+  "face": "a hard handsome horned face, a strong jaw, ember-orange glowing eyes, two short straight horns, black hair shaved at the sides",
+  "expression": "a cold, brutal sneer",
+  "archetype_family": "butcher",
+  "twist": "counts his kills by notches on his horns and has run out of horn",
+  "personality": "cuts straight through the front and on to the next",
+  "clothing_family": "military",
+  "clothes": "a crimson legion tunic under a black iron cuirass, a brass-studded belt, fitted black breeches, iron greaves",
+  "details": "notches cut all along both horns, a brass legion badge of a horned skull",
+  "gear": "a broad single-edged jagged sword of black iron in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "ash grey",
+    "#6a6460"
+   ],
+   [
+    "legion crimson",
+    "#a82020"
+   ],
+   [
+    "brass",
+    "#b8923a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Duchess of Cinders",
+  "member": "noble demons",
+  "people": true,
+  "race": "demon",
+  "gender": "woman",
+  "height_cm": 240,
+  "build": "curvy",
+  "body": "a tall curvy build, a full bust and wide hips, a narrow waist, pale ash-white skin, a long elegant tail",
+  "face": "a cold beautiful aristocratic face, ember-red eyes, two long black horns sweeping back like a crown, long black hair pinned up high",
+  "expression": "an imperious, cold disdain",
+  "archetype_family": "cold killer",
+  "twist": "has fought a duel in every court below and kept a ring from each loser",
+  "personality": "advances with the sword, never hurrying, never missing",
+  "clothing_family": "armored",
+  "clothes": "black plate fitted to her figure and chased with brass, a high-collared crimson cloak, a long armoured skirt split for the stride",
+  "details": "a ring from every duel on her fingers, brass filigree along the horns",
+  "gear": "a long straight black sword with a brass crossguard in her right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "ash white",
+    "#d8d0c8"
+   ],
+   [
+    "cinder crimson",
+    "#7a1418"
+   ],
+   [
+    "obsidian",
+    "#1e1a1c"
+   ]
+  ],
+  "signature": "a duchess's horn-crown of brass filigree and a sword that has never lost a duel",
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Winged horn-bow huntress",
+  "member": "winged demons",
+  "people": true,
+  "race": "demon",
+  "gender": "woman",
+  "height_cm": 190,
+  "build": "athletic",
+  "body": "an athletic build, toned arms and shoulders, a strong waist, ash-grey skin, two great bat wings, a long tail",
+  "face": "a sharp fierce face, ember-gold eyes, two slender curved horns, a long black braid",
+  "expression": "a hungry, predatory stare",
+  "archetype_family": "savage",
+  "twist": "hunts from the cliff tops and only comes down to take a trophy",
+  "personality": "perches, draws, and waits for one clean shot",
+  "clothing_family": "skimpy",
+  "clothes": "a black hide wrap top covering the bust, a short skirt of crimson cloth strips over fitted shorts, brass arm bands, bare clawed feet",
+  "details": "feathers of her kills tied in the braid",
+  "gear": "a long recurve bow of black horn taller than she is, and a quiver of black-fletched arrows at her hip",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "ash grey",
+    "#6a6460"
+   ],
+   [
+    "kill red",
+    "#c02828"
+   ],
+   [
+    "bone",
+    "#d8ccb0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Burning Eye",
+  "member": "winged demons",
+  "people": true,
+  "race": "demon",
+  "gender": "man",
+  "height_cm": 230,
+  "build": "lean",
+  "body": "a tall lean build, long arms, deep red skin, two vast flame-orange bat wings, a long barbed tail",
+  "face": "a sharp narrow face, blazing ember-gold eyes under a heavy brow, two long swept-back horns, long black hair bound back",
+  "expression": "a cold, all-seeing contempt",
+  "archetype_family": "glutton for power",
+  "twist": "traded his shadow below for eyes that see through any cover",
+  "personality": "holds high above the field and picks off the one who matters most",
+  "clothing_family": "revealing",
+  "clothes": "a black iron gorget and pauldron on one shoulder, a long crimson loincloth over fitted black breeches, brass greaves",
+  "details": "brass rings round the base of the horns",
+  "gear": "a great recurve warbow of black horn as tall as himself, and a quiver of spear-long black iron arrows",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "flame orange",
+    "#ff7a1a"
+   ],
+   [
+    "sky grey",
+    "#7a8aa0"
+   ],
+   [
+    "horn black",
+    "#141214"
+   ]
+  ],
+  "signature": "wings of flame-orange membrane and arrows as long as spears",
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Spine fiend",
+  "member": "imps and fiends",
+  "people": false,
+  "race": "fiend",
+  "gender": "none",
+  "height_cm": 160,
+  "build": "lithe",
+  "body": "a lean fiend standing on clawed legs, ash-grey hide, a ridge of long black spines down its back to a heavy whip of a tail bristling with them",
+  "face": "a narrow head with short horns, ember-red eyes, a wide fanged mouth",
+  "expression": "a spiteful, hissing glare",
+  "archetype_family": "cunning stalker",
+  "twist": "grows its spines back by morning and spends them all by noon",
+  "personality": "lashes its tail and spines rain on the squad, again and again",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "brass rings clamped round two of its tail spines",
+  "gear": "the long barbed spines on its tail, flicked out in volleys",
+  "item": "natural (tail) · launches spines",
+  "colors": [
+   [
+    "ash grey",
+    "#6a6460"
+   ],
+   [
+    "spine purple",
+    "#3a2040"
+   ],
+   [
+    "bone tip",
+    "#e0d4b8"
+   ]
+  ],
+  "look": "A cool, deadly fiend lashing a tail bristling with long black spines",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Thornback",
+  "member": "imps and fiends",
+  "people": false,
+  "race": "fiend",
+  "gender": "none",
+  "height_cm": 230,
+  "build": "hulking",
+  "body": "a hulking fiend on four powerful clawed limbs, crimson hide over heavy muscle, a great crest of long white-tipped quills along its back and tail",
+  "face": "a broad horned head with a heavy jaw of fangs, ember-orange eyes",
+  "expression": "a savage, bristling roar",
+  "archetype_family": "territorial brute",
+  "twist": "shoots down anything that flies over its pit, demons included",
+  "personality": "shakes its back and fires a storm of quills over the line",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "bone-white tips on its quills, old arrowheads in its hide",
+  "gear": "the white-tipped quills of its back and tail, shaken loose in volleys",
+  "item": "natural (back) · launches quills",
+  "colors": [
+   [
+    "crimson",
+    "#9a1c1c"
+   ],
+   [
+    "quill white",
+    "#ece4d0"
+   ],
+   [
+    "hide umber",
+    "#5a3a24"
+   ]
+  ],
+  "look": "A terrifying hulking fiend with a crest of white-tipped quills raised along its back",
+  "tone": "fearsome",
+  "signature": "a fiend the size of an ox with a crest of white-tipped quills",
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Brimstone hurler",
+  "member": "demon brutes",
+  "people": true,
+  "race": "demon",
+  "gender": "man",
+  "height_cm": 215,
+  "build": "musclegut",
+  "body": "a heavy musclegut build, a round hard belly, huge arms, obsidian-black skin with ember cracks across the shoulders",
+  "face": "a broad horned face, a heavy jaw, a short braided beard, ember-gold glowing eyes, two blunt horns",
+  "expression": "a gloating, brutal glare",
+  "archetype_family": "brute",
+  "twist": "cools his brimstone in the blood of whoever it hits",
+  "personality": "stands at the front and heaves lump after lump",
+  "clothing_family": "revealing",
+  "clothes": "a bare chest and belly, a wide brass-studded belt, fitted black breeches, iron-shod boots",
+  "details": "a brass ring through his nose, ash smeared on his forearms",
+  "gear": "a net sack of glowing brimstone lumps at his hip, one lump raised in his right hand to throw",
+  "item": "thrown (brimstone) glows",
+  "colors": [
+   [
+    "obsidian",
+    "#1e1a1c"
+   ],
+   [
+    "brimstone yellow",
+    "#d8d020"
+   ],
+   [
+    "sulfur green",
+    "#6a8a2a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Harrier Queen",
+  "member": "winged demons",
+  "people": true,
+  "race": "demon",
+  "gender": "woman",
+  "height_cm": 250,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build, a full bust and wide hips, strong arms, smoke-grey skin, two great violet-black bat wings with bronze-clawed tips, a long tail",
+  "face": "a fierce beautiful face, full dark lips, ember-gold eyes, two long curved horns, a mane of black hair",
+  "expression": "a vicious, gloating sneer",
+  "archetype_family": "sadist",
+  "twist": "pins her prey to the ground and leaves them there for the fiends",
+  "personality": "hovers low at the front and drives javelin after javelin into the line",
+  "clothing_family": "armored",
+  "clothes": "a black iron breastplate shaped to the bust, brass pauldrons, a short plated war skirt over fitted black breeches, iron greaves",
+  "details": "brass caps on her wing claws, a brass torc at her throat",
+  "gear": "a bundle of barbed black iron javelins in a quiver on her hip, one raised in her right hand",
+  "item": "thrown (javelin)",
+  "colors": [
+   [
+    "ash grey",
+    "#6a6460"
+   ],
+   [
+    "war bronze",
+    "#8a5a2a"
+   ],
+   [
+    "wing violet",
+    "#4a2a5a"
+   ]
+  ],
+  "signature": "brass-clawed wings as wide as a cart and a quiver of barbed black iron javelins",
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Flask imp",
+  "member": "imps and fiends",
+  "people": false,
+  "race": "imp",
+  "gender": "none",
+  "height_cm": 110,
+  "build": "lithe",
+  "body": "a small wiry adult imp, a lean grown body, ash-grey hide, little bat wings, a long thin tail, long clever fingers",
+  "face": "a sharp narrow face, a long pointed nose, narrow ember-orange eyes, two little curled horns, pointed ears",
+  "expression": "a spiteful, mean-eyed glare",
+  "archetype_family": "cunning stalker",
+  "twist": "steals hellfire in stoppered flasks and sells none of it",
+  "personality": "flits behind the line and lobs flask after flask of liquid fire",
+  "clothing_family": "worn",
+  "clothes": "a soot-black leather apron, a belt of brass-capped flasks",
+  "details": "soot on its fingers, a brass ring in one ear",
+  "gear": "a bandolier of brass-capped glass flasks of liquid fire, one raised to throw",
+  "item": "thrown (flask) glows",
+  "colors": [
+   [
+    "ash grey",
+    "#6a6460"
+   ],
+   [
+    "liquid fire",
+    "#ff8a20"
+   ],
+   [
+    "flask green",
+    "#3a8a4a"
+   ]
+  ],
+  "look": "A spiteful little imp with soot-black wings and a flask of liquid fire raised to throw",
+  "tone": "cute",
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Brimstone Apothecary",
+  "member": "succubi and incubi",
+  "people": true,
+  "race": "incubus",
+  "gender": "man",
+  "height_cm": 205,
+  "build": "hunk",
+  "body": "a tall muscular hunk build, broad shoulders, smooth dark red skin, black bat wings folded, a slender tail",
+  "face": "a handsome sharp face, a trimmed black beard, ember-gold eyes, two short polished black horns, slicked-back black hair",
+  "expression": "a cold, sadistic interest",
+  "archetype_family": "sadist",
+  "twist": "tests every new brew on the prettiest face in the squad",
+  "personality": "uncorks, tosses, and leans in to watch the burns spread",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted black waistcoat over an open crimson shirt, fitted black breeches, a brass-buckled bandolier, tall boots",
+  "details": "brass rings on the horns, stains of every colour on his fingertips",
+  "gear": "a bandolier of teal glass flasks, one raised to throw, and a big brass alembic on his back",
+  "item": "thrown (flask)",
+  "colors": [
+   [
+    "brass",
+    "#b08a3c"
+   ],
+   [
+    "dark red",
+    "#6a1a1a"
+   ],
+   [
+    "flask teal",
+    "#2a8a8a"
+   ]
+  ],
+  "signature": "a brass alembic on his back still bubbling with his latest brew",
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "European pact warlock",
+  "member": "warlocks",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 182,
+  "build": "lean",
+  "body": "a lean build, long limbs, fair skin gone sallow, black pact lines tattooed down both forearms",
+  "face": "A European face, fair sallow skin, a high-bridged nose, deep-set eyes with ember-red irises, a sharp chin, chestnut hair swept back",
+  "expression": "a cold, greedy stare",
+  "archetype_family": "glutton for power",
+  "twist": "signed away his soul for a lifetime of hexes and plans to spend every one",
+  "personality": "reads a line of the contract aloud, and the squad weakens",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a long fitted black coat with ink-blue lining, a black waistcoat, black breeches, tall boots",
+  "details": "a brass seal ring, black pact lines on his forearms",
+  "gear": "an infernal contract scroll unrolled from his left hand, sealed in black wax",
+  "item": "focus (scroll) · casts from the contract",
+  "colors": [
+   [
+    "black",
+    "#141418"
+   ],
+   [
+    "ink blue",
+    "#2a3a6a"
+   ],
+   [
+    "parchment",
+    "#d8c8a0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Countess of Ash",
+  "member": "noble demons",
+  "people": true,
+  "race": "demon",
+  "gender": "woman",
+  "height_cm": 230,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build, a full bust, wide hips and a narrow waist, smooth ash-grey skin, a long elegant tail",
+  "face": "a beautiful languid face, heavy-lidded ember-red eyes, full dark lips, two long swept-back horns, long silver-grey hair in loose curls",
+  "expression": "a bored, cold contempt",
+  "archetype_family": "glutton for power",
+  "twist": "breathes out the squad's strength in smoke and breathes it back in",
+  "personality": "draws on the pipe, exhales, and the squad sags",
+  "clothing_family": "revealing",
+  "clothes": "a black velvet gown with a plunging neckline and a slit to the hip, long black gloves, a stole of grey fur",
+  "details": "brass filigree caps on her horns, a ruby at her throat",
+  "gear": "a long black-lacquered smoking pipe with a brass bowl",
+  "item": "focus (pipe) · casts from the pipe bowl",
+  "colors": [
+   [
+    "ash grey",
+    "#6a6460"
+   ],
+   [
+    "velvet black",
+    "#120e12"
+   ],
+   [
+    "ruby",
+    "#a01830"
+   ]
+  ],
+  "signature": "a countess's brass-capped horns and a pipe that smokes the strength out of the living",
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Wolfkin brimstone warlock",
+  "member": "warlocks",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "woman",
+  "height_cm": 175,
+  "build": "curvy",
+  "body": "a curvy build, a full bust and hips, a grey wolf tail, tanned skin marked with black pact lines up the arms",
+  "face": "a sharp pretty face, grey wolf ears, ember-red irises, a strong nose, long grey hair in a thick braid",
+  "expression": "a hungry, gloating stare",
+  "archetype_family": "glutton for power",
+  "twist": "sold her pack's names for the fire, one name at a time",
+  "personality": "raises the staff, and fire falls across the whole squad",
+  "clothing_family": "revealing",
+  "clothes": "a short crimson wrap top covering the bust, a long black skirt slit to the hip, a brass-studded belt, bare feet with anklets",
+  "details": "brass rings in her wolf ears, black pact lines up both arms",
+  "gear": "a tall iron staff topped with a ring of brass horns round a lump of brimstone",
+  "item": "focus (staff) · casts from the brimstone",
+  "colors": [
+   [
+    "brimstone",
+    "#d8b020"
+   ],
+   [
+    "crimson",
+    "#9a1c1c"
+   ],
+   [
+    "wolf grey",
+    "#8a8a86"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Storm of Cinders",
+  "member": "winged demons",
+  "people": true,
+  "race": "demon",
+  "gender": "man",
+  "height_cm": 290,
+  "build": "bara",
+  "body": "a towering bara build, a massive chest and arms, obsidian-black skin cracked with glowing ember seams, two vast bat wings",
+  "face": "a broad fierce face, a heavy brow, ember-orange glowing eyes, a long black beard, two great forward-curving horns",
+  "expression": "a triumphant, wrathful roar",
+  "archetype_family": "tyrant",
+  "twist": "burned the sky over three cities and wants a fourth",
+  "personality": "spreads his wings over the field and brings the cinders down on everyone",
+  "clothing_family": "armored",
+  "clothes": "a black iron breastplate with brass horns at the shoulders, a long crimson war skirt, iron greaves",
+  "details": "brass chains across the breastplate, ash on his wings",
+  "gear": "a great horned staff of black iron with a cage of glowing brimstone at its head",
+  "item": "focus (staff) · casts from the brimstone cage",
+  "colors": [
+   [
+    "obsidian",
+    "#1e1a1c"
+   ],
+   [
+    "cinder orange",
+    "#ff6a20"
+   ],
+   [
+    "ash white",
+    "#e0dcd4"
+   ]
+  ],
+  "signature": "wings as wide as a hall and a staff caging a burning heart of brimstone",
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Ember-eyed incubus",
+  "member": "succubi and incubi",
+  "people": true,
+  "race": "incubus",
+  "gender": "man",
+  "height_cm": 190,
+  "build": "lean",
+  "body": "a lean build, long limbs, smooth deep crimson skin, small black bat wings, a slender tail",
+  "face": "a sharp beautiful face, ember-gold glowing eyes, two thin swept-back horns, long black hair tied low",
+  "expression": "a mocking, heavy-lidded sneer",
+  "archetype_family": "mocking duelist",
+  "twist": "points at a merc as if choosing a dance partner",
+  "personality": "picks one target, points a single finger, and burns it",
+  "clothing_family": "revealing",
+  "clothes": "an open jade silk robe to the waist over his bare chest, black silk trousers, gold anklets, bare feet",
+  "details": "a black iron ring on his pointing finger, gold hoops in his ears",
+  "gear": "his own pointing hand, a black iron ring on the forefinger",
+  "item": "focus (ring) · casts from the fingertip",
+  "colors": [
+   [
+    "deep crimson",
+    "#9a1c1c"
+   ],
+   [
+    "silk jade",
+    "#3a9a7a"
+   ],
+   [
+    "ink black",
+    "#101014"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Prince of Brass",
+  "member": "noble demons",
+  "people": true,
+  "race": "demon",
+  "gender": "man",
+  "height_cm": 225,
+  "build": "hunk",
+  "body": "a tall muscular hunk build, broad shoulders and a narrow waist, burnished bronze-red skin, a long tail",
+  "face": "a proud handsome face, a sharp jaw, ember-gold eyes, two tall straight horns capped in brass, black hair to the shoulders",
+  "expression": "a cold, sadistic hauteur",
+  "archetype_family": "sadist",
+  "twist": "keeps the horns of the rivals he has burned, and holds one now",
+  "personality": "lifts the sceptre, picks one merc, and lets them burn slowly",
+  "clothing_family": "costume",
+  "clothes": "a long brass-buttoned violet court coat open over the bare chest, a brass gorget, fitted black breeches, tall black boots",
+  "details": "brass caps on his horns, a brass signet on every finger",
+  "gear": "a long black iron sceptre tipped with the horn of a rival demon",
+  "item": "focus (sceptre) · casts from the horn tip",
+  "colors": [
+   [
+    "brass",
+    "#c49a48"
+   ],
+   [
+    "court violet",
+    "#4a1e5a"
+   ],
+   [
+    "bronze red",
+    "#8a3a24"
+   ]
+  ],
+  "signature": "a sceptre tipped with the horn of a rival prince",
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Hellblade demoness",
+  "member": "demon brutes",
+  "people": true,
+  "race": "demon",
+  "gender": "woman",
+  "height_cm": 196,
+  "build": "athletic",
+  "body": "an athletic build, toned shoulders and arms, hard abs, ash-grey skin with ember seams down the arms, a long tail",
+  "face": "a fierce sharp face, ember-orange glowing eyes, two short back-swept horns, a shaved head with a white crest",
+  "expression": "a savage, eager snarl",
+  "archetype_family": "savage",
+  "twist": "heats her blade in the wound of her last kill",
+  "personality": "wades in cutting, the blade hissing hotter each swing",
+  "clothing_family": "skimpy",
+  "clothes": "a black iron band across the bust, a short plated war skirt over fitted black shorts, iron vambraces, iron-shod boots",
+  "details": "ember seams down both arms, brass studs along the horns",
+  "gear": "a heavy jagged black iron sword in her right hand",
+  "item": "blade: the blade glows",
+  "colors": [
+   [
+    "ash grey",
+    "#6a6460"
+   ],
+   [
+    "ember",
+    "#ff5a1a"
+   ],
+   [
+    "crest white",
+    "#e8e4dc"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Hellfire Champion",
+  "member": "noble demons",
+  "people": true,
+  "race": "demon",
+  "gender": "man",
+  "height_cm": 275,
+  "build": "bara",
+  "body": "a towering bara build, a massive chest and arms, deep crimson skin, a heavy tail",
+  "face": "a broad proud face, a heavy jaw, a short black beard, ember-gold eyes, two long curved horns hung with brass rings",
+  "expression": "a triumphant, wrathful glare",
+  "archetype_family": "tyrant",
+  "twist": "won his court's championship a thousand years running and is bored of winning",
+  "personality": "swings the great blade in wide arcs and laughs at every parry",
+  "clothing_family": "armored",
+  "clothes": "black plate chased with brass flame shapes over the shoulders and arms, the chest bare under a brass gorget, a royal-blue war skirt, iron greaves",
+  "details": "a champion's brass torc, brass rings on both horns",
+  "gear": "a great two-handed jagged sword of black iron with a brass hilt",
+  "item": "blade: the blade glows",
+  "colors": [
+   [
+    "crimson",
+    "#9a1c1c"
+   ],
+   [
+    "champion brass",
+    "#d0a040"
+   ],
+   [
+    "royal blue",
+    "#2a3a7a"
+   ]
+  ],
+  "signature": "a champion's brass-chased plate and a greatsword as long as a man is tall",
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Korean gong warlock",
+  "member": "warlocks",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "korean",
+  "skin": "fair",
+  "height_cm": 178,
+  "build": "mature",
+  "body": "a mature build, lean and upright, fair skin, black pact lines on the hands",
+  "face": "A Korean face, fair skin, narrow ember-red eyes, high cheekbones, a long thin grey-streaked beard, grey-streaked black hair in a topknot",
+  "expression": "a fanatical, cold glare",
+  "archetype_family": "fanatic",
+  "twist": "struck the gong to call his master once, and has been his drummer ever since",
+  "personality": "strikes the gong, and the demons around him surge forward",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long black robe with wide jade-edged sleeves, a black sash, black slippers, a black horsehair hat",
+  "details": "black pact lines on his hands, a brass bell at the sash",
+  "gear": "a round brass gong hung on a short black pole, struck with an iron hammer",
+  "item": "focus (gong) · casts from the gong",
+  "colors": [
+   [
+    "robe black",
+    "#16141a"
+   ],
+   [
+    "gong brass",
+    "#c09030"
+   ],
+   [
+    "jade",
+    "#2a7a5a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Herald of the Courts Below",
+  "member": "noble demons",
+  "people": true,
+  "race": "demon",
+  "gender": "woman",
+  "height_cm": 232,
+  "build": "curvy",
+  "body": "a tall curvy build, a full bust and wide hips, a narrow waist, deep red skin, a long tail",
+  "face": "a beautiful stern face, ember-gold eyes, two long elegant horns, long black hair in a high braid",
+  "expression": "a zealous, commanding glare",
+  "archetype_family": "zealot",
+  "twist": "carries the summons of the courts below and no mortal has refused one twice",
+  "personality": "raises the standard, and every demon in the line fights harder",
+  "clothing_family": "uniform, body-hugging",
+  "clothes": "a fitted crimson herald's tabard over black plate, the tabard bearing a brass horned crown, black gloves, tall black boots",
+  "details": "brass rings on the horns, the court's seal on a chain",
+  "gear": "a tall black standard pole topped with a brass horned crown, flying a long white banner edged in red",
+  "item": "focus (standard) · casts from the crown",
+  "colors": [
+   [
+    "herald brass",
+    "#b88a3a"
+   ],
+   [
+    "deep red",
+    "#7a1a1a"
+   ],
+   [
+    "banner white",
+    "#ece6da"
+   ]
+  ],
+  "signature": "the courts' own standard, topped by the brass horned crown",
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Heart-cage succubus",
+  "member": "succubi and incubi",
+  "people": true,
+  "race": "succubus",
+  "gender": "woman",
+  "height_cm": 178,
+  "build": "curvy",
+  "body": "a curvy build, a full bust and wide hips, smooth rose-pink skin, black bat wings, a long slender tail with a heart-shaped tip",
+  "face": "a beautiful sultry face, full lips, ember-gold eyes with long lashes, two small curved black horns, long wavy black hair",
+  "expression": "a cold, hungry stare",
+  "archetype_family": "schemer",
+  "twist": "keeps a stolen heart in a cage and squeezes it to make her curses bite",
+  "personality": "whispers to the heart in the cage, and a merc clutches their chest",
+  "clothing_family": "skimpy",
+  "clothes": "a violet lace bustier fully covering the bust, a short violet skirt, black thigh-high stockings, heeled boots",
+  "details": "gold rings on her horns, a ruby on her tail tip",
+  "gear": "a little brass heart-cage on a chain with a glowing heart inside",
+  "item": "focus (heart-cage) · casts from the heart",
+  "colors": [
+   [
+    "rose pink",
+    "#d87a9a"
+   ],
+   [
+    "lace violet",
+    "#4a2a5a"
+   ],
+   [
+    "cage brass",
+    "#b08a3c"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Queen of Desire",
+  "member": "succubi and incubi",
+  "people": true,
+  "race": "succubus",
+  "gender": "woman",
+  "height_cm": 215,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build, a full bust, wide hips and a narrow waist, smooth crimson skin, vast black bat wings, a long tail",
+  "face": "a breathtaking cold face, full dark lips, ember-gold eyes, two great curving black horns, a mane of red-black hair",
+  "expression": "a predatory, cruel smile",
+  "archetype_family": "schemer",
+  "twist": "grants every wish in the squad at once, each one twisted",
+  "personality": "smiles at the squad and curses every one of them",
+  "clothing_family": "revealing",
+  "clothes": "a crimson silk gown with a plunging neckline and slits to both hips, long gold-clawed gloves, a gold girdle",
+  "details": "a gold crown on her horns, ruby drops at her ears",
+  "gear": "a sceptre of black gold topped with a ruby heart wrapped in brass thorns",
+  "item": "focus (sceptre) · casts from the ruby heart",
+  "colors": [
+   [
+    "crimson",
+    "#9a1c1c"
+   ],
+   [
+    "gold",
+    "#d8b040"
+   ],
+   [
+    "desire pink",
+    "#e05a8a"
+   ]
+  ],
+  "signature": "a queen's gold crown set on her horns and a sceptre topped with a ruby heart",
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Brass-oath brute",
+  "member": "demon brutes",
+  "people": true,
+  "race": "demon",
+  "gender": "man",
+  "height_cm": 218,
+  "build": "bara",
+  "body": "a huge bara build, a massive chest and arms, obsidian-black skin, a heavy tail",
+  "face": "a broad brutal face, a heavy brow, ember-gold eyes, two great curved horns banded with brass, a black beard",
+  "expression": "a brutal, zealous glare",
+  "archetype_family": "brute",
+  "twist": "swore an oath of brass to the courts and breaks only the people it is sworn against",
+  "personality": "raises the spiked shield, takes the blows, and the demons behind him take heart",
+  "clothing_family": "armored",
+  "clothes": "black brass-trimmed plate over the shoulders and arms, a brass-studded harness on the chest, a plated war skirt, iron greaves",
+  "details": "brass bands on the horns, the court's horned crown stamped on the shoulder plates",
+  "gear": "a spiked round shield of black iron and brass and a heavy iron flail",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "obsidian",
+    "#1e1a1c"
+   ],
+   [
+    "oath brass",
+    "#c4a040"
+   ],
+   [
+    "steel grey",
+    "#7a7a80"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Black Paladin of the Ninth Court",
+  "member": "noble demons",
+  "people": true,
+  "race": "demon",
+  "gender": "man",
+  "height_cm": 265,
+  "build": "hunk",
+  "body": "a tall muscular hunk build, broad shoulders, deep red skin, black bat wings folded behind",
+  "face": "a proud cold handsome face, ember-gold eyes, two long straight horns crowned with a silver circlet, long black hair",
+  "expression": "a cold, imperious contempt",
+  "archetype_family": "glutton for power",
+  "twist": "drinks the strength of every fallen ally to close his own wounds",
+  "personality": "holds the front behind the great shield, mends, and lifts the line",
+  "clothing_family": "armored",
+  "clothes": "full black plate edged in silver, a long blood-purple surcoat with a silver horned crown, a black cloak",
+  "details": "a silver circlet between his horns, the ninth court's seal on his gauntlet",
+  "gear": "a great black tower shield bearing a silver horned crown, and a long glaive with a black blade",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "ninth black",
+    "#141216"
+   ],
+   [
+    "blood purple",
+    "#5a1a4a"
+   ],
+   [
+    "silver",
+    "#b8bcc4"
+   ]
+  ],
+  "signature": "a silver circlet of the ninth court and its great black tower shield",
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Salamander-keeper succubus",
+  "member": "succubi and incubi",
+  "people": true,
+  "race": "succubus",
+  "gender": "woman",
+  "height_cm": 176,
+  "build": "curvy",
+  "body": "a curvy build, a full bust and hips, smooth ash-grey skin, small black bat wings, a long slender tail",
+  "face": "a sharp beautiful face, ember-orange eyes, two short curled horns, a high black ponytail",
+  "expression": "a cold, scheming glare",
+  "archetype_family": "schemer",
+  "twist": "feeds her salamander only on the fingers of those who disappoint her",
+  "personality": "points with the whip, and the salamander lunges",
+  "clothing_family": "skimpy",
+  "clothes": "a black hide corset fully covering the bust, a short black skirt, black thigh-high boots, brass arm cuffs",
+  "details": "brass hoops on her horns, a little brass key at her throat",
+  "gear": "a fire salamander the size of a big cat on a brass chain in her left hand, and a short black whip in her right",
+  "item": "companion (salamander) + point",
+  "colors": [
+   [
+    "ash grey",
+    "#6a6460"
+   ],
+   [
+    "salamander orange",
+    "#ff7a20"
+   ],
+   [
+    "corset black",
+    "#141214"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Demons",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Dragonkin Summoner",
+  "member": "warlocks",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 230,
+  "build": "hunk",
+  "body": "a tall muscular hunk build, scaled like an anthro dragon: dark bronze-brown scales, a long heavy tail, black pact lines burned into the scales of his arms",
+  "face": "a dragon's head with a long snout, two swept-back horns, ember-red pact eyes, a crest of black spines",
+  "expression": "a fanatical, gloating glare",
+  "archetype_family": "fanatic",
+  "twist": "sold his dragon blood to the courts below for a fiend of his own",
+  "personality": "sends the winged fiend down on the squad and chants it on",
+  "clothing_family": "revealing",
+  "clothes": "a black open robe over the bare scaled chest, a crimson sash, fitted black trousers, brass greaves",
+  "details": "brass rings on his horns, black pact lines burned into his arm scales",
+  "gear": "a staff of black iron in his right hand; at his side a winged fiend twice his height, its wings half spread",
+  "item": "companion (winged fiend) + point",
+  "colors": [
+   [
+    "ember",
+    "#ff5a1a"
+   ],
+   [
+    "scale bronze",
+    "#7a5030"
+   ],
+   [
+    "bone",
+    "#e0d4c0"
+   ]
+  ],
+  "signature": "a winged fiend twice his height, bound to his blood",
+  "change": ""
+ }
+]

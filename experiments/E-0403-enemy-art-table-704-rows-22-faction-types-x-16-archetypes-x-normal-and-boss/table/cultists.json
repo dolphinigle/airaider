@@ -1,0 +1,1270 @@
+[
+  {
+    "type": "Cultists",
+    "archetype": "Guardian",
+    "rank": "normal",
+    "name": "Temple-door bearer",
+    "member": "cultists",
+    "people": true,
+    "race": "westerner",
+    "gender": "man",
+    "heritage": "european",
+    "skin": "fair",
+    "height_cm": 182,
+    "build": "musclegut",
+    "body": "a heavy musclegut build, a round hard belly over a thick chest and arms, fair skin with violet ash smeared on the forearms",
+    "face": "A European face, fair skin, a broken high-bridged nose, small deep-set grey eyes and a heavy jaw, a shaved scalp under a black hood",
+    "expression": "a fanatic's fixed, wide-eyed glare",
+    "archetype_family": "fanatic",
+    "twist": "tore the door off the temple that cast him out and carries it still",
+    "personality": "mutters the rites under his breath; walks into blows without flinching",
+    "clothing_family": "non-revealing, plain",
+    "clothes": "a heavy black wool robe belted with a rope, the hood up, sleeves rolled to the elbow, bare feet",
+    "details": "the cult's open eye stitched in gold thread on the hood, wax drippings on the shoulders",
+    "gear": "a carved oak door panel bound in iron used as a tall shield, and a short iron cudgel",
+    "item": "shield + haft",
+    "colors": [
+      [
+        "tarnished gold",
+        "#a8883a"
+      ],
+      [
+        "slate blue",
+        "#4a6a90"
+      ],
+      [
+        "oak brown",
+        "#6a4a30"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Guardian",
+    "rank": "boss",
+    "name": "The Altar Wall",
+    "member": "anointed champions",
+    "people": true,
+    "race": "orc",
+    "gender": "man",
+    "height_cm": 245,
+    "build": "bara",
+    "body": "a colossal bara orc, a massive chest, shoulders like boulders, slate-grey skin with the cult's eye burned large into the chest",
+    "face": "a brutal orc face, slate-grey skin, heavy tusks capped in gold, a shaved head, eyes glowing faint violet under a heavy brow",
+    "expression": "a slow, crushing scowl",
+    "archetype_family": "brute",
+    "twist": "was anointed on the altar he now carries and will let no one else touch it",
+    "personality": "silent and immovable; answers every blow with the stone",
+    "clothing_family": "armored",
+    "clothes": "a black iron gorget and pauldrons over a bare chest, a heavy black kilt of iron-studded hide, iron greaves",
+    "details": "the burned eye sigil on his chest, gold rings through the tusks",
+    "gear": "a whole black stone altar slab chained to his left forearm as a shield, and a heavy iron maul",
+    "item": "shield + haft",
+    "colors": [
+      [
+        "bone",
+        "#d8ccb0"
+      ],
+      [
+        "iron grey",
+        "#5a5a60"
+      ],
+      [
+        "blood red",
+        "#7e1820"
+      ]
+    ],
+    "signature": "the cult's own sacrificial altar, a slab of carved black stone, carried as a shield",
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Heavyweight",
+    "rank": "normal",
+    "name": "Masked headsman",
+    "member": "anointed champions",
+    "people": true,
+    "race": "northerner",
+    "gender": "man",
+    "heritage": "slavic",
+    "skin": "pale",
+    "height_cm": 192,
+    "build": "bara",
+    "body": "a heavy bara build, a thick chest and bull neck, pale skin crossed with old cuts",
+    "face": "A Slavic face, pale skin, high broad cheekbones and a heavy brow, ash-blond stubble, the upper face hidden by a smooth bone-white mask with narrow eye slits",
+    "expression": "a cold, blank stare through the mask slits",
+    "archetype_family": "butcher",
+    "twist": "keeps count of his work in notches on the mask's edge",
+    "personality": "methodical, silent, never hurried",
+    "clothing_family": "revealing",
+    "clothes": "a black hood and short cape over bare shoulders and chest, a heavy blood-red apron of hide over black breeches, high boots",
+    "details": "a bone mask with a gold eye painted on the brow, notches cut along its edge",
+    "gear": "a huge two-handed ritual cleaver with a crescent blade",
+    "item": "haft: the crescent blade",
+    "colors": [
+      [
+        "black",
+        "#1a1618"
+      ],
+      [
+        "blood red",
+        "#7e1820"
+      ],
+      [
+        "ash",
+        "#b8b0a8"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Heavyweight",
+    "rank": "boss",
+    "name": "The Called Hunger",
+    "member": "summoned things",
+    "people": false,
+    "race": "bound fire-beast",
+    "gender": "none",
+    "height_cm": 300,
+    "build": "hulking",
+    "body": "a towering hunched beast of cracked black stone-hide, molten orange seams glowing between the plates, huge long arms ending in fists like anvils",
+    "face": "a heavy horned head, two curling ram horns, a lipless maw of broken teeth, eyes like burning coals",
+    "expression": "a furious, hungering roar",
+    "archetype_family": "abomination",
+    "twist": "was called up by a hundred cultists and ate the first ten",
+    "personality": "rages against its bindings and smashes whatever it is turned toward",
+    "clothing_family": "worn",
+    "clothes": "heavy iron shackles on both wrists and horns, broken chains hanging from them, a ring of gold sigil plates riveted round its neck",
+    "details": "the cult's eye stamped on each sigil plate, ash flaking from its hide",
+    "gear": "its own anvil-sized fists, the broken chains swinging from them",
+    "item": "natural (fists)",
+    "colors": [
+      [
+        "violet",
+        "#5a2a7a"
+      ],
+      [
+        "ember orange",
+        "#e06020"
+      ],
+      [
+        "black",
+        "#1a1618"
+      ]
+    ],
+    "look": "A terrifying bound fire-beast, a hulk of cracked black stone and molten seams in broken chains",
+    "tone": "fearsome",
+    "signature": "a creature called from below, twice a man's height, the snapped chains of its summoning still on it",
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Rogue",
+    "rank": "normal",
+    "name": "Rite-knife sister",
+    "member": "cultists",
+    "people": true,
+    "race": "southerner",
+    "gender": "woman",
+    "heritage": "desert",
+    "skin": "tanned",
+    "height_cm": 168,
+    "build": "slender",
+    "body": "a slender lithe woman, long limbs and a narrow waist, tanned skin with violet sigils inked on her arms",
+    "face": "A desert face, tanned skin, a fine hooked nose and kohl-rimmed dark eyes, full lips, black hair in a long tail, a red lace half-mask over the eyes",
+    "expression": "a sadistic, heavy-lidded stare",
+    "archetype_family": "sadist",
+    "twist": "cuts each enemy once for every rite she has missed",
+    "personality": "playful with the knife, slow with the kill",
+    "clothing_family": "skintight",
+    "clothes": "a fitted black wrap bodice and fitted black trousers bound at the shins, a blood-red sash",
+    "details": "violet sigils inked from wrist to shoulder, a gold ring on every finger",
+    "gear": "two wavy-bladed sacrificial knives with gold eye pommels",
+    "item": "blade ×2",
+    "colors": [
+      [
+        "blood red",
+        "#7e1820"
+      ],
+      [
+        "sand",
+        "#d8b880"
+      ],
+      [
+        "violet",
+        "#5a2a7a"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Rogue",
+    "rank": "boss",
+    "name": "The Red Hand",
+    "member": "cultists",
+    "people": true,
+    "race": "catkin",
+    "gender": "man",
+    "height_cm": 215,
+    "build": "hunk",
+    "body": "a tall muscular furry catkin man, a broad chest and long arms under black panther fur",
+    "face": "a sleek panther's head, a red handprint painted across the face, narrow violet eyes, ears pierced with gold",
+    "expression": "a cold, unblinking stare",
+    "archetype_family": "cold killer",
+    "twist": "dips his claws in the offering bowl before every hunt",
+    "personality": "quiet and very fast; kills the priests' enemies without being asked",
+    "clothing_family": "revealing",
+    "clothes": "a short black hooded cape over a bare chest, a blood-red cloth wrapped at the hips, black wraps at the shins",
+    "details": "a red handprint painted on his face and chest, a long black tail ringed with gold",
+    "gear": "two iron claw-gauntlets with long hooked blades over his own claws",
+    "item": "blade ×2 (claws)",
+    "colors": [
+      [
+        "black",
+        "#1a1618"
+      ],
+      [
+        "rust orange",
+        "#b85a28"
+      ],
+      [
+        "bone",
+        "#d8ccb0"
+      ]
+    ],
+    "signature": "claw-gauntlets of black iron, each blade as long as a dagger, the cult's eye set in gold on the backs",
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Balanced Fighter",
+    "rank": "normal",
+    "name": "Chinese falchion acolyte",
+    "member": "cultists",
+    "people": true,
+    "race": "easterner",
+    "gender": "man",
+    "heritage": "chinese",
+    "skin": "fair",
+    "height_cm": 178,
+    "build": "hunk",
+    "body": "a muscular hunk build, a firm chest and flat stomach, fair skin painted with a gold eye over the heart",
+    "face": "A Chinese face, fair skin, a narrow jaw, sharp single-lidded dark eyes and straight black brows, black hair in a topknot",
+    "expression": "a zealot's hard, fixed glare",
+    "archetype_family": "zealot",
+    "twist": "painted the eye over his heart so the god sees where to strike first",
+    "personality": "rigid, devout and quick to strike the faithless",
+    "clothing_family": "revealing",
+    "clothes": "a black robe worn open to the waist, a wide blood-red sash, black trousers and soft boots",
+    "details": "a gold eye painted on the chest, a string of carved bone beads at the wrist",
+    "gear": "a broad heavy falchion with a gold-wrapped grip",
+    "item": "blade",
+    "colors": [
+      [
+        "blood red",
+        "#7e1820"
+      ],
+      [
+        "jade",
+        "#3a7a5a"
+      ],
+      [
+        "gold",
+        "#c8a040"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Balanced Fighter",
+    "rank": "boss",
+    "name": "The Weeping Mask",
+    "member": "anointed champions",
+    "people": true,
+    "race": "dragonkin",
+    "gender": "man",
+    "height_cm": 240,
+    "build": "musclegut",
+    "body": "a huge musclegut dragonkin man, a round armoured belly and massive arms under dark crimson scales",
+    "face": "a dragon's head mostly hidden behind a gold mask of a weeping face, long black horns curving back over it, violet eyes behind the mask",
+    "expression": "the gold mask's frozen weeping, violet eyes glaring behind it",
+    "archetype_family": "butcher",
+    "twist": "weeps for every sacrifice and does not slow down",
+    "personality": "mournful, relentless and thorough",
+    "clothing_family": "armored",
+    "clothes": "a black lamellar coat to the knees over a bare belly, gold-edged pauldrons, black greaves",
+    "details": "gold tears painted under the mask's eyes, a ring of gold on each horn",
+    "gear": "a long heavy falchion as broad as a man's hand",
+    "item": "blade",
+    "colors": [
+      [
+        "tarnished gold",
+        "#a8883a"
+      ],
+      [
+        "black",
+        "#1a1618"
+      ],
+      [
+        "crimson",
+        "#a01e30"
+      ]
+    ],
+    "signature": "the gold weeping mask of the anointed, cast from the cult's melted offerings",
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Sniper",
+    "rank": "normal",
+    "name": "Wolfkin black-bow huntress",
+    "member": "cultists",
+    "people": true,
+    "race": "wolfkin",
+    "gender": "woman",
+    "height_cm": 172,
+    "build": "athletic",
+    "body": "a lean athletic wolfkin woman, strong shoulders and long legs, pale olive skin",
+    "face": "a sharp face, black wolf ears, cold violet-grey eyes, black hair cut short and ragged at the nape",
+    "expression": "a cold, narrowed stare down the arrow",
+    "archetype_family": "cold killer",
+    "twist": "fletches her arrows with feathers from the cult's offering crows",
+    "personality": "aloof and pitiless; hunts whoever the priests point at",
+    "clothing_family": "non-revealing, body-hugging",
+    "clothes": "a fitted black hooded jerkin laced up the side, fitted black breeches, soft black boots",
+    "details": "a black wolf tail, a single violet sigil inked under one eye",
+    "gear": "a tall longbow of black-stained bone and a quiver of crow-fletched arrows",
+    "item": "launcher (bow)",
+    "colors": [
+      [
+        "violet",
+        "#5a2a7a"
+      ],
+      [
+        "slate",
+        "#5a6470"
+      ],
+      [
+        "bone",
+        "#d8ccb0"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Sniper",
+    "rank": "boss",
+    "name": "The Eye in the Dark",
+    "member": "cultists",
+    "people": true,
+    "race": "elf",
+    "gender": "man",
+    "height_cm": 225,
+    "build": "lean",
+    "body": "a tall lean elf man, long wiry muscle, ashen skin",
+    "face": "a gaunt elven face, long pointed ears hung with gold chains, one eye sewn shut, the other a glowing violet, white hair to the waist",
+    "expression": "a cold, one-eyed stare",
+    "archetype_family": "cold killer",
+    "twist": "gave one eye to the god and shoots with the one it returned",
+    "personality": "still, patient and contemptuous of the living",
+    "clothing_family": "non-revealing, plain",
+    "clothes": "a long black hooded coat to the ankles, a high collar, a gold eye clasp at the throat",
+    "details": "gold stitches across one eyelid, a ring of gold eyes embroidered round the hem",
+    "gear": "a longbow of black horn taller than he is and arrows with gold heads",
+    "item": "launcher (bow)",
+    "colors": [
+      [
+        "black",
+        "#1a1618"
+      ],
+      [
+        "midnight blue",
+        "#1e2a50"
+      ],
+      [
+        "tarnished gold",
+        "#a8883a"
+      ]
+    ],
+    "signature": "a horn longbow taller than any man, a carved gold eye at its grip where the arrow rests",
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Shooter",
+    "rank": "normal",
+    "name": "Mediterranean sling-zealot",
+    "member": "cultists",
+    "people": true,
+    "race": "southerner",
+    "gender": "woman",
+    "heritage": "mediterranean",
+    "skin": "olive",
+    "height_cm": 170,
+    "build": "athletic",
+    "body": "a strong athletic woman, a firm stomach and toned arms, olive skin with violet ash on the shoulders",
+    "face": "A Mediterranean face, olive skin, a straight nose, dark heavy-lashed eyes and thick brows, black curls bound with a red cord",
+    "expression": "a fevered, screaming glare",
+    "archetype_family": "fanatic",
+    "twist": "carves the god's eye into every stone she throws",
+    "personality": "shrieking, wild, never stops whirling",
+    "clothing_family": "skimpy",
+    "clothes": "a short black linen wrap at the breast and hips, a blood-red cord belt, leather sandals",
+    "details": "violet ash smeared on the shoulders, a pouch of carved stones at the hip",
+    "gear": "a sling of braided black cord and a pouch of stones carved with eyes",
+    "item": "launcher (sling)",
+    "colors": [
+      [
+        "bone",
+        "#d8ccb0"
+      ],
+      [
+        "terracotta",
+        "#b0583a"
+      ],
+      [
+        "sea green",
+        "#3a8a6a"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Shooter",
+    "rank": "boss",
+    "name": "The Stone-Caster",
+    "member": "cultists",
+    "people": true,
+    "race": "northerner",
+    "gender": "woman",
+    "heritage": "nordic",
+    "skin": "fair",
+    "height_cm": 205,
+    "build": "voluptuous",
+    "body": "a tall voluptuous woman, a full bust and wide hips, fair skin with violet runes painted on the thighs",
+    "face": "A Nordic face, fair skin, high cheekbones, pale ice-blue eyes and full lips, platinum hair in a crown of braids",
+    "expression": "a mocking, cruel smile",
+    "archetype_family": "mocking duelist",
+    "twist": "lets each enemy choose which stone will kill them",
+    "personality": "teasing, showy and merciless",
+    "clothing_family": "revealing",
+    "clothes": "a low-cut violet gown slit to both hips over black boots, a gold chain belt",
+    "details": "violet runes on her thighs, gold rings in her braids",
+    "gear": "a long sling of gold chain and a satchel of skull-carved stones",
+    "item": "launcher (sling)",
+    "colors": [
+      [
+        "violet",
+        "#5a2a7a"
+      ],
+      [
+        "pale gold",
+        "#e0c870"
+      ],
+      [
+        "white",
+        "#f4f0ea"
+      ]
+    ],
+    "signature": "a sling of gold chain twice the common's length, its stones carved from the skulls of martyrs",
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Thrower",
+    "rank": "normal",
+    "name": "Orc hook-thrower",
+    "member": "cultists",
+    "people": true,
+    "race": "orc",
+    "gender": "man",
+    "height_cm": 195,
+    "build": "hunk",
+    "body": "a muscular orc hunk, a broad chest and heavy arms, ash-grey skin with blood-red paint across the chest",
+    "face": "a hard orc face, ash-grey skin, short tusks, a black braid down the back, narrow yellow eyes",
+    "expression": "a butcher's hungry, flat stare",
+    "archetype_family": "butcher",
+    "twist": "drags the hooked ones back to the altar himself",
+    "personality": "patient and grim; never lets go of the chain",
+    "clothing_family": "revealing",
+    "clothes": "a black hooded short cape over a bare chest, a blood-red loincloth over black breeches, iron-shod boots",
+    "details": "blood-red paint in a wide band across the chest, iron rings through both ears",
+    "gear": "two iron hooks on long chains, thrown and hauled back, the chain coiled on one forearm",
+    "item": "thrown (hook on a chain)",
+    "colors": [
+      [
+        "blood red",
+        "#7e1820"
+      ],
+      [
+        "iron",
+        "#6a6a6a"
+      ],
+      [
+        "leather brown",
+        "#5a3a24"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Thrower",
+    "rank": "boss",
+    "name": "The Hook-Mother",
+    "member": "cultists",
+    "people": true,
+    "race": "westerner",
+    "gender": "woman",
+    "heritage": "roman",
+    "skin": "fair",
+    "height_cm": 228,
+    "build": "voluptuous",
+    "body": "a tall voluptuous woman, wide hips and strong arms, fair skin with a gold eye painted on the sternum",
+    "face": "A Roman face, fair skin, a strong straight nose, heavy-lidded dark eyes and a full mouth, black hair pinned up in a high crown",
+    "expression": "a cruel, triumphant stare",
+    "archetype_family": "sadist",
+    "twist": "names each hook for a martyr of the cult and sends it out to fetch",
+    "personality": "doting and monstrous; croons to the chains",
+    "clothing_family": "revealing",
+    "clothes": "a black velvet gown cut to the navel, its skirt split high, a corset of gold-studded black hide",
+    "details": "a gold eye painted on her sternum, a crown of iron spikes in her hair",
+    "gear": "a great barbed hook on a heavy chain, a dozen smaller hooks hanging from her belt",
+    "item": "thrown (hook on a chain)",
+    "colors": [
+      [
+        "black",
+        "#1a1618"
+      ],
+      [
+        "wine",
+        "#5a1030"
+      ],
+      [
+        "gold",
+        "#d0a030"
+      ]
+    ],
+    "signature": "a barbed hook as big as a man's torso on a long chain, swung and thrown",
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Alchemist",
+    "rank": "normal",
+    "name": "Korean ichor-bearer",
+    "member": "cultists",
+    "people": true,
+    "race": "easterner",
+    "gender": "woman",
+    "heritage": "korean",
+    "skin": "fair",
+    "height_cm": 165,
+    "build": "slender",
+    "body": "a slender woman, a narrow waist and long arms, pale fair skin stained violet at the fingertips",
+    "face": "A Korean face, pale fair skin, a soft oval face with narrow dark eyes and thin brows, a sleek black bob",
+    "expression": "a sly, calculating stare",
+    "archetype_family": "schemer",
+    "twist": "tests every new brew on the cult's own doubters",
+    "personality": "quiet, precise and secretive",
+    "clothing_family": "non-revealing, body-hugging",
+    "clothes": "a fitted high-collared black coat to the hip, fitted black trousers, a violet sash hung with flask loops",
+    "details": "violet-stained fingertips, a gold eye pin on the collar",
+    "gear": "glass flasks of black ichor sealed with wax sigils, one in her throwing hand",
+    "item": "thrown (flask)",
+    "colors": [
+      [
+        "violet",
+        "#5a2a7a"
+      ],
+      [
+        "teal",
+        "#2a6a6a"
+      ],
+      [
+        "black",
+        "#1a1618"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Alchemist",
+    "rank": "boss",
+    "name": "The Distiller of Tears",
+    "member": "cultists",
+    "people": true,
+    "race": "southerner",
+    "gender": "man",
+    "heritage": "indian",
+    "skin": "brown",
+    "height_cm": 220,
+    "build": "mature",
+    "body": "a tall mature man, broad shoulders and a lean hard frame, brown skin with violet burns on both hands",
+    "face": "An Indian-style face, brown skin, a long aquiline nose, deep-set black eyes and a long grey beard, grey hair tied back",
+    "expression": "a greedy, gloating stare",
+    "archetype_family": "glutton for power",
+    "twist": "drinks a drop of every brew to be first to the god",
+    "personality": "grand, greedy and certain of his own ascension",
+    "clothing_family": "costume",
+    "clothes": "a long crimson-and-gold robe open over a bare chest, a high gold collar, a belt of brass flask cages",
+    "details": "violet burn marks on both hands, gold rings on every finger",
+    "gear": "a bandolier of skull-shaped clay bombs sealed with gold wax, one held up to throw",
+    "item": "thrown (clay bomb)",
+    "colors": [
+      [
+        "tarnished gold",
+        "#a8883a"
+      ],
+      [
+        "saffron",
+        "#d88a20"
+      ],
+      [
+        "deep red",
+        "#6a1018"
+      ]
+    ],
+    "signature": "a great clay bomb shaped like a weeping skull, as big as a cauldron, held up in both hands",
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Hexer",
+    "rank": "normal",
+    "name": "Elf black-mirror hexer",
+    "member": "cultists",
+    "people": true,
+    "race": "elf",
+    "gender": "woman",
+    "height_cm": 172,
+    "build": "slender",
+    "body": "a slender elf woman, a long neck and narrow waist, pale moon-white skin",
+    "face": "a fine elven face, long pointed ears, violet eyes ringed in black paint, straight silver hair to the waist",
+    "expression": "a cold, scheming half-smile",
+    "archetype_family": "schemer",
+    "twist": "hexes the enemy's reflection and lets the rest follow",
+    "personality": "soft-voiced and patient; never meets a gaze directly",
+    "clothing_family": "non-revealing, body-hugging",
+    "clothes": "a fitted black velvet gown to the floor with long sleeves, a high lace collar",
+    "details": "black paint round the eyes, a gold eye ring on her thumb",
+    "gear": "a hand mirror of black glass in a bone frame, held up to face the enemy",
+    "item": "focus (mirror) · casts from the glass",
+    "colors": [
+      [
+        "bone",
+        "#d8ccb0"
+      ],
+      [
+        "silver",
+        "#b0b4bc"
+      ],
+      [
+        "violet",
+        "#5a2a7a"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Hexer",
+    "rank": "boss",
+    "name": "The Mirror Matron",
+    "member": "cultists",
+    "people": true,
+    "race": "northerner",
+    "gender": "woman",
+    "heritage": "slavic",
+    "skin": "fair",
+    "height_cm": 210,
+    "build": "voluptuous",
+    "body": "a tall voluptuous woman, a full bust and wide hips, fair skin with gold leaf on the shoulders",
+    "face": "A Slavic face, fair skin, broad high cheekbones, cold green eyes and a strong chin, copper-red hair coiled high",
+    "expression": "an imperious, contemptuous stare",
+    "archetype_family": "tyrant",
+    "twist": "has the faithless brought before the glass to see what the god sees",
+    "personality": "regal, cold and absolute over the cult's women",
+    "clothing_family": "costume",
+    "clothes": "a blood-red gown with a high standing collar of gold lace, a black corset over it, long gold-cuffed sleeves",
+    "details": "gold leaf on her shoulders and brow, a gold eye at her throat",
+    "gear": "a tall oval mirror of black glass in a gilt frame on a pole, held upright beside her",
+    "item": "focus (mirror) · casts from the glass",
+    "colors": [
+      [
+        "blood red",
+        "#7e1820"
+      ],
+      [
+        "pearl",
+        "#e8e4dc"
+      ],
+      [
+        "teal",
+        "#2a7a80"
+      ]
+    ],
+    "signature": "a mirror as tall as a door in a gilt frame, its black glass showing the cult's eye",
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Area Damage Wizard",
+    "rank": "normal",
+    "name": "Winged horror",
+    "member": "summoned things",
+    "people": false,
+    "race": "winged horror",
+    "gender": "none",
+    "height_cm": 200,
+    "build": "spindly",
+    "body": "a gaunt winged thing, a long ribbed body of grey-violet hide, two great leathery wings, long thin arms ending in hooked fingers, a whip of a tail",
+    "face": "an eyeless skull-like head with a long crest, a vertical maw lined with needle teeth",
+    "expression": "an eerie, shrieking gape",
+    "archetype_family": "devourer",
+    "twist": "shrieks with the voices of everyone the cult fed it",
+    "personality": "hovers, screams and dives on the weak",
+    "clothing_family": "worn",
+    "clothes": "a gold sigil ring riveted round its neck and gold bands on its wrists",
+    "details": "the cult's eye stamped on the neck ring, wing membranes veined in violet",
+    "gear": "its shrieking maw and hooked fingers",
+    "item": "natural (maw) · casts from the maw",
+    "colors": [
+      [
+        "violet",
+        "#5a2a7a"
+      ],
+      [
+        "bone",
+        "#d8ccb0"
+      ],
+      [
+        "sickly green",
+        "#7a8a3a"
+      ]
+    ],
+    "look": "A terrifying winged horror, eyeless and gaunt, wings spread wide",
+    "tone": "fearsome",
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Area Damage Wizard",
+    "rank": "boss",
+    "name": "The High Celebrant",
+    "member": "cultists",
+    "people": true,
+    "race": "westerner",
+    "gender": "man",
+    "heritage": "roman",
+    "skin": "fair",
+    "height_cm": 235,
+    "build": "hunk",
+    "body": "a tall muscular hunk build, a broad chest and strong arms, fair skin oiled and painted with a gold eye on the chest",
+    "face": "A Roman face, fair skin, a strong aquiline nose, cold dark eyes and a hard jaw, black hair cropped short under a gold circlet",
+    "expression": "a zealot's exalted, wrathful glare",
+    "archetype_family": "zealot",
+    "twist": "has offered up his own brothers to keep his place at the bowl",
+    "personality": "booming and certain; his rites hit everyone in sight",
+    "clothing_family": "revealing",
+    "clothes": "a long blood-red mantle open over a bare chest, a black pleated waist wrap to the knee, gold arm rings, sandals",
+    "details": "a gold eye painted on the chest, a circlet of gold eyes",
+    "gear": "a great bronze offering bowl on a short staff, held up overhead",
+    "item": "focus (bowl) · casts from the bowl",
+    "colors": [
+      [
+        "tarnished gold",
+        "#a8883a"
+      ],
+      [
+        "ivory",
+        "#efe8d8"
+      ],
+      [
+        "blood red",
+        "#7e1820"
+      ]
+    ],
+    "signature": "an offering bowl as wide as a cart wheel, its rim set with gold eyes",
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Single Target Wizard",
+    "rank": "normal",
+    "name": "Dragonkin iron-hand caller",
+    "member": "cultists",
+    "people": true,
+    "race": "dragonkin",
+    "gender": "man",
+    "height_cm": 184,
+    "build": "lean",
+    "body": "a lean dragonkin man, long hard muscle under black scales with a violet throat",
+    "face": "a narrow dragon's head, two thin horns swept back, glowing violet eyes, a black frill",
+    "expression": "a fanatic's unblinking glare",
+    "archetype_family": "fanatic",
+    "twist": "points the iron hand and believes the god points with it",
+    "personality": "feverish and devout; chants the target's name",
+    "clothing_family": "non-revealing, plain",
+    "clothes": "a long black hooded robe belted with blood-red cord, bare clawed feet",
+    "details": "gold rings on the horns, a gold eye sigil on the hood",
+    "gear": "a crooked iron staff topped with an open iron hand gripping a violet crystal",
+    "item": "focus (staff) · casts from the crystal",
+    "colors": [
+      [
+        "black",
+        "#1a1618"
+      ],
+      [
+        "verdigris",
+        "#4a8a78"
+      ],
+      [
+        "violet",
+        "#5a2a7a"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Single Target Wizard",
+    "rank": "boss",
+    "name": "The Grasping Hand",
+    "member": "cultists",
+    "people": true,
+    "race": "orc",
+    "gender": "woman",
+    "height_cm": 225,
+    "build": "curvy",
+    "body": "a tall curvy orc woman, full hips and bust, dusky green skin with violet sigils down both arms",
+    "face": "a striking orc face, dusky green skin, small gold-capped tusks, heavy-lidded violet eyes, black hair in a long braid",
+    "expression": "a greedy, imperious stare",
+    "archetype_family": "glutton for power",
+    "twist": "wears the rings of every priest who rose above her once",
+    "personality": "ambitious, commanding and cruel",
+    "clothing_family": "revealing",
+    "clothes": "a black silk gown with a plunging front and a high slit, a gold chain harness over it",
+    "details": "violet sigils from wrist to shoulder, a ring on every finger",
+    "gear": "a tall iron staff topped with a great clawed iron hand closed round a violet crystal",
+    "item": "focus (staff) · casts from the crystal",
+    "colors": [
+      [
+        "blood red",
+        "#7e1820"
+      ],
+      [
+        "orchid",
+        "#a060a0"
+      ],
+      [
+        "iron",
+        "#4a4a50"
+      ]
+    ],
+    "signature": "an iron hand as big as a shield at the staff's head, its fingers closed round a crystal the size of a skull",
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Frontline Mage",
+    "rank": "normal",
+    "name": "Catkin scythe-zealot",
+    "member": "cultists",
+    "people": true,
+    "race": "catkin",
+    "gender": "woman",
+    "height_cm": 170,
+    "build": "athletic",
+    "body": "a lean athletic catkin woman, strong arms and long legs, pale ivory skin with violet sigils on the thighs",
+    "face": "a sharp face, white cat ears tipped black, slit violet eyes, white hair cut blunt at the jaw",
+    "expression": "a fevered, wide-eyed glare",
+    "archetype_family": "fanatic",
+    "twist": "reaps the field in front of the altar each dawn and the enemy at dusk",
+    "personality": "frantic and fearless; spins into the thickest press",
+    "clothing_family": "skintight",
+    "clothes": "a fitted black bodysuit of wrapped cloth from neck to ankle, a blood-red sash, bare clawed feet",
+    "details": "a white tail ringed in black, violet sigils on the thighs",
+    "gear": "a war scythe with a long black blade",
+    "item": "haft: the scythe blade glows",
+    "colors": [
+      [
+        "bone",
+        "#d8ccb0"
+      ],
+      [
+        "plum",
+        "#3a1a3a"
+      ],
+      [
+        "ember",
+        "#c84020"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Frontline Mage",
+    "rank": "boss",
+    "name": "The Reaper of the Rite",
+    "member": "anointed champions",
+    "people": true,
+    "race": "wolfkin",
+    "gender": "man",
+    "height_cm": 240,
+    "build": "bara",
+    "body": "a huge bara wolf-man, a massive chest and arms under black fur, the cult's eye burned into the bare skin of his chest",
+    "face": "a heavy wolf's head, a scarred muzzle, burning violet eyes, a gold ring through one ear",
+    "expression": "a savage, slavering snarl",
+    "archetype_family": "savage",
+    "twist": "was given the god's eye in fire and has not been able to stop hunting since",
+    "personality": "a mad, howling reaper",
+    "clothing_family": "armored",
+    "clothes": "a black iron gorget and one heavy pauldron, a kilt of black iron scales, iron bracers",
+    "details": "the burned eye sigil on his chest, gold chains hung from the pauldron",
+    "gear": "a great two-handed scythe with a crescent blade as long as he is tall",
+    "item": "haft: the scythe blade glows",
+    "colors": [
+      [
+        "blood red",
+        "#7e1820"
+      ],
+      [
+        "steel",
+        "#8a8e96"
+      ],
+      [
+        "amber",
+        "#d89020"
+      ]
+    ],
+    "signature": "a scythe blade as long as a man, the cult's eye cut through it",
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Support Mage",
+    "rank": "normal",
+    "name": "Nordic banner-elder",
+    "member": "cultists",
+    "people": true,
+    "race": "northerner",
+    "gender": "man",
+    "heritage": "nordic",
+    "skin": "pale",
+    "height_cm": 180,
+    "build": "mature",
+    "body": "a mature man's build, broad and still strong, pale skin weathered and scarred",
+    "face": "A Nordic face, pale weathered skin, a long straight nose, pale blue eyes and a long ash-grey beard, ash-grey hair under the hood",
+    "expression": "a zealot's grim, burning stare",
+    "archetype_family": "zealot",
+    "twist": "carried the banner out of the fire that killed his village and blames the living",
+    "personality": "stern, fervent and tireless; chants the whole fight",
+    "clothing_family": "non-revealing, plain",
+    "clothes": "a long grey wool robe with a blood-red hood, a rope belt, wrapped boots",
+    "details": "the cult's eye sewn on his back, iron rings in the beard",
+    "gear": "a tall banner pole flying a hide banner painted with the cult's eye",
+    "item": "focus (banner) · casts from the painted eye",
+    "colors": [
+      [
+        "tarnished gold",
+        "#a8883a"
+      ],
+      [
+        "grey wool",
+        "#8a8680"
+      ],
+      [
+        "violet",
+        "#5a2a7a"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Support Mage",
+    "rank": "boss",
+    "name": "The Standard of the Eye",
+    "member": "cultists",
+    "people": true,
+    "race": "dragonkin",
+    "gender": "woman",
+    "height_cm": 215,
+    "build": "voluptuous",
+    "body": "a tall voluptuous dragonkin woman, a full bust and wide hips, ivory skin with violet scale patches at the shoulders and thighs",
+    "face": "a regal face, two long violet horns swept up, gold eyes with slit pupils, long black hair to the hips",
+    "expression": "an imperious, exalted stare",
+    "archetype_family": "tyrant",
+    "twist": "will not let the banner fall even to block a blow meant for her",
+    "personality": "proud and commanding; her chant drives the faithful",
+    "clothing_family": "costume",
+    "clothes": "a violet silk gown with a long train, a gold breastplate shaped as an eye, gold bracers",
+    "details": "a violet-scaled tail ringed with gold, gold chains between the horns",
+    "gear": "a great standard on a gilt pole flying violet silk with an embroidered gold eye",
+    "item": "focus (banner) · casts from the gold eye",
+    "colors": [
+      [
+        "violet",
+        "#5a2a7a"
+      ],
+      [
+        "gold",
+        "#c8a040"
+      ],
+      [
+        "crimson",
+        "#9a1a28"
+      ]
+    ],
+    "signature": "a standard twice her height, its banner a whole bolt of violet silk with an eye of gold thread",
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Witch",
+    "rank": "normal",
+    "name": "Horned shade",
+    "member": "summoned things",
+    "people": false,
+    "race": "horned shade",
+    "gender": "none",
+    "height_cm": 190,
+    "build": "lithe",
+    "body": "a tall lithe figure of solid black smoke-dark flesh, long thin limbs, fingers like knife blades, its lower body tapering into a ragged trail",
+    "face": "a long horned head, two curling black horns, a smooth faceless front with two small violet eyes",
+    "expression": "an eerie, cold stare",
+    "archetype_family": "cunning stalker",
+    "twist": "speaks curses in the voice of whoever summoned it",
+    "personality": "drifts close, whispers and withdraws",
+    "clothing_family": "worn",
+    "clothes": "a thin gold sigil ring round each horn",
+    "details": "the cult's eye etched on the gold rings",
+    "gear": "its long knife-like fingers held out to curse",
+    "item": "natural (hands) · casts from the fingertips",
+    "colors": [
+      [
+        "black",
+        "#1a1618"
+      ],
+      [
+        "electric violet",
+        "#8a4ac0"
+      ],
+      [
+        "ash grey",
+        "#6a6a70"
+      ]
+    ],
+    "look": "A terrifying horned shade, a tall faceless shadow with long knife-blade fingers",
+    "tone": "fearsome",
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Witch",
+    "rank": "boss",
+    "name": "The Mother of Wax",
+    "member": "cultists",
+    "people": true,
+    "race": "easterner",
+    "gender": "woman",
+    "heritage": "japanese",
+    "skin": "pale",
+    "height_cm": 222,
+    "build": "curvy",
+    "body": "a tall curvy woman, full hips and a narrow waist, pale skin with black wax drips on her shoulders",
+    "face": "A Japanese face, pale skin, a soft round jaw, long-lashed dark eyes and a small red mouth, long black hair loose to the knees",
+    "expression": "a sadistic, hungry stare",
+    "archetype_family": "sadist",
+    "twist": "pours black wax over the cursed and waits for them to stop moving",
+    "personality": "soft-spoken, unhurried and cruel",
+    "clothing_family": "costume",
+    "clothes": "a long black kimono worn off the shoulders, a blood-red obi, a crown of black candles",
+    "details": "black wax drips on her shoulders and hands, a gold eye on the obi",
+    "gear": "a bundle of black wax candles held in both hands, unlit, their wicks smoking",
+    "item": "focus (candles) · casts from the wicks",
+    "colors": [
+      [
+        "bone",
+        "#d8ccb0"
+      ],
+      [
+        "indigo",
+        "#2a2a6a"
+      ],
+      [
+        "rose",
+        "#c04070"
+      ]
+    ],
+    "signature": "a crown of a dozen tall black candles and a bundle of them as thick as her arm",
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Paladin",
+    "rank": "normal",
+    "name": "Wolfkin eye-shield knight",
+    "member": "cultists",
+    "people": true,
+    "race": "wolfkin",
+    "gender": "man",
+    "height_cm": 186,
+    "build": "hunk",
+    "body": "a muscular furry wolfkin man, a broad chest and strong arms under grey-brown fur with a pale chest",
+    "face": "a strong wolf's head, a grey muzzle, cold violet eyes, ears notched by old fights",
+    "expression": "a fanatic's hard, fixed glare",
+    "archetype_family": "fanatic",
+    "twist": "swore his sword to the cult the night it saved him from the gallows",
+    "personality": "loyal to the death, deaf to doubt",
+    "clothing_family": "armored",
+    "clothes": "a black iron breastplate and pauldrons over black mail, a blood-red tabard, black greaves",
+    "details": "a gold eye painted on the breastplate, an iron ring on one ear",
+    "gear": "a black kite shield bearing a gold eye and a heavy flanged mace",
+    "item": "shield + haft",
+    "colors": [
+      [
+        "black",
+        "#1a1618"
+      ],
+      [
+        "tarnished gold",
+        "#a8883a"
+      ],
+      [
+        "white",
+        "#eae6de"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Paladin",
+    "rank": "boss",
+    "name": "The Vessel",
+    "member": "cultists",
+    "people": true,
+    "race": "southerner",
+    "gender": "man",
+    "heritage": "beach",
+    "skin": "brown",
+    "height_cm": 235,
+    "build": "bara",
+    "body": "a towering bara build, a massive chest and thick arms, brown skin oiled and painted with gold eyes",
+    "face": "A Polynesian islander face, brown skin, a broad nose, full lips and black eyes glowing violet, a black beard and long black hair tied up",
+    "expression": "an exalted, wrathful glare",
+    "archetype_family": "zealot",
+    "twist": "believes the god lives in his body and will not die while he stands",
+    "personality": "serene in his certainty, terrible in his wrath",
+    "clothing_family": "armored",
+    "clothes": "a gold-edged black plate cuirass and pauldrons over a bare stomach, a long blood-red war skirt, black greaves",
+    "details": "gold eyes painted across his arms, a gold circlet",
+    "gear": "a great round shield of beaten gold shaped as an open eye and a heavy curved sword",
+    "item": "shield + blade",
+    "colors": [
+      [
+        "tarnished gold",
+        "#a8883a"
+      ],
+      [
+        "turquoise",
+        "#30a0a0"
+      ],
+      [
+        "black",
+        "#1a1618"
+      ]
+    ],
+    "signature": "a shield of beaten gold made in the shape of the god's open eye, its pupil a black stone",
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Animal Master",
+    "rank": "normal",
+    "name": "European beast-keeper",
+    "member": "cultists",
+    "people": true,
+    "race": "westerner",
+    "gender": "woman",
+    "heritage": "european",
+    "skin": "fair",
+    "height_cm": 170,
+    "build": "curvy",
+    "body": "a curvy woman, full hips and bust, fair freckled skin with burn scars on the forearms",
+    "face": "A European face, fair freckled skin, a small high-bridged nose, sharp hazel eyes and full lips, auburn hair in a loose braid",
+    "expression": "a cruel, thin smile",
+    "archetype_family": "sadist",
+    "twist": "feeds the bound beast by hand and enjoys the screams",
+    "personality": "sweet-voiced and vicious",
+    "clothing_family": "non-revealing, body-hugging",
+    "clothes": "a fitted black hooded bodice and long fitted sleeves, a black skirt split at the front over black boots, a blood-red apron",
+    "details": "burn scars on both forearms, a gold eye pendant",
+    "gear": "a bound fire-beast the size of a big cat on a heavy chain in her fist, a black iron goad in the other",
+    "item": "companion (fire-beast) + point",
+    "colors": [
+      [
+        "blood red",
+        "#7e1820"
+      ],
+      [
+        "rose pink",
+        "#d88a9a"
+      ],
+      [
+        "forest",
+        "#2a4a2a"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Cultists",
+    "archetype": "Animal Master",
+    "rank": "boss",
+    "name": "The Keeper of the Pit",
+    "member": "cultists",
+    "people": true,
+    "race": "elf",
+    "gender": "man",
+    "height_cm": 225,
+    "build": "mature",
+    "body": "a tall mature elf man, lean and hard, grey-pale skin with black veins at the wrists",
+    "face": "a sharp aged elven face, long pointed ears, sunken violet eyes, a hooked nose, long white hair and a short white beard",
+    "expression": "a gloating, greedy stare",
+    "archetype_family": "glutton for power",
+    "twist": "fed his rivals to the thing in the pit and calls it his son",
+    "personality": "proud, calculating and hungry for more summonings",
+    "clothing_family": "costume",
+    "clothes": "a long black-and-violet robe with a high gold collar, a black stole hung with gold chains",
+    "details": "black veins at the wrists, a gold eye ring on each hand",
+    "gear": "a winged horror the size of a horse on a long gold chain, and a gold-shod staff",
+    "item": "companion (winged horror) + point",
+    "colors": [
+      [
+        "bone",
+        "#d8ccb0"
+      ],
+      [
+        "deep green",
+        "#1e3a2a"
+      ],
+      [
+        "violet",
+        "#5a2a7a"
+      ]
+    ],
+    "signature": "a winged horror grown huge, chained to him, wings spread wider than a cart",
+    "change": ""
+  }
+]

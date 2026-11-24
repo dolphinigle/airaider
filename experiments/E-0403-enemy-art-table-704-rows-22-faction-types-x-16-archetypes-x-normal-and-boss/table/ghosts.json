@@ -1,0 +1,1256 @@
+[
+ {
+  "type": "Ghosts",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Battlefield shade",
+  "member": "the restless dead",
+  "people": true,
+  "race": "ghost",
+  "gender": "man",
+  "height_cm": 186,
+  "build": "hunk",
+  "body": "a muscular hunk build, a broad chest and shoulders, pale grey-blue skin faintly see-through, the legs fading out below the knees",
+  "face": "a hard square-jawed face, hollow pale cyan eyes, cropped dark hair, a split lip from the blow that killed him",
+  "expression": "a grim, dead-eyed glare",
+  "archetype_family": "fanatic",
+  "twist": "still holds the hill his company died on, though the battle was lost a lifetime ago",
+  "personality": "plants the pavise and will not be moved; the living break on him",
+  "clothing_family": "armored",
+  "clothes": "a dented steel breastplate over a padded grey arming coat, mail sleeves, a steel kettle hat",
+  "details": "three arrows still stuck through his pavise, an old regiment's ribbon tied round one arm",
+  "gear": "a tall wooden pavise stuck with the arrows that killed him, and a short arming sword",
+  "item": "shield + blade",
+  "colors": [
+   [
+    "mist grey-blue",
+    "#8ea4b8"
+   ],
+   [
+    "pavise red",
+    "#8a2a2a"
+   ],
+   [
+    "steel",
+    "#6a7078"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Grey Castellan",
+  "member": "the restless dead",
+  "people": true,
+  "race": "ghost",
+  "gender": "man",
+  "height_cm": 262,
+  "build": "bara",
+  "body": "a huge bara build, a massive chest and arms, see-through grey-blue skin, the legs fading out below the knees",
+  "face": "a broad bearded face, a heavy brow, pale cyan eyes without pupils, a short grey beard, long grey hair tied back",
+  "expression": "an imperious, immovable glare",
+  "archetype_family": "tyrant",
+  "twist": "ordered his gate held to the last man, and was the last man",
+  "personality": "sets the portcullis down before him and lets the squad break on its bars",
+  "clothing_family": "armored",
+  "clothes": "heavy grey plate with a castellan's chain of office across the breastplate, a long slate-blue surcoat, a mail skirt",
+  "details": "a great iron key ring at his belt, the castle's tower device on the surcoat",
+  "gear": "a section of iron portcullis held as a tower shield on his left arm, its chains wound round his forearm, and a heavy iron mace",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "deep slate",
+    "#2b3440"
+   ],
+   [
+    "iron",
+    "#4a4e54"
+   ],
+   [
+    "shroud white",
+    "#e8eef0"
+   ]
+  ],
+  "signature": "a portcullis torn from his own gatehouse, carried as a shield",
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Drowned anchor-wraith",
+  "member": "the restless dead",
+  "people": false,
+  "race": "wraith",
+  "gender": "none",
+  "height_cm": 220,
+  "build": "hulking",
+  "body": "a hulking wraith with a broad chest and long heavy arms, grey-blue see-through flesh slick from the sea, the lower body tapering into a long trailing tail",
+  "face": "a heavy hooded head, a face of shadow with two pale cyan eyes, strands of black weed hanging from the hood",
+  "expression": "a slow, drowning menace",
+  "archetype_family": "territorial brute",
+  "twist": "was chained to the anchor when the ship went down and never let go of it",
+  "personality": "hauls the anchor up and brings it down on whoever stands nearest",
+  "clothing_family": "worn",
+  "clothes": "a sodden grey sailor's hood and the iron collar of its chain",
+  "details": "barnacles on the chain links, a ship's bell clapper hanging from the collar",
+  "gear": "a huge barnacled iron ship's anchor on a heavy chain, swung in both hands",
+  "item": "haft: the anchor",
+  "colors": [
+   [
+    "deep slate",
+    "#2b3440"
+   ],
+   [
+    "sea green",
+    "#3a6a60"
+   ],
+   [
+    "rust",
+    "#8a4a2a"
+   ]
+  ],
+  "look": "A terrifying drowned wraith hauling a barnacled iron anchor on its chain",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Headless Knight",
+  "member": "the restless dead",
+  "people": false,
+  "race": "headless knight",
+  "gender": "none",
+  "height_cm": 270,
+  "build": "armoured",
+  "body": "a towering knight's figure in full black plate, see-through grey-blue where the armour gapes, no head above the gorget",
+  "face": "no head: an empty gorget ringed with iron spikes, a cold cyan light burning inside it",
+  "expression": "a silent, terrible menace in the set of the shoulders",
+  "archetype_family": "relentless sentinel",
+  "twist": "lost his head on the block for a crime he never did, and takes a head for every year of it",
+  "personality": "strides on without hurry and brings the great morningstar down once",
+  "clothing_family": "worn",
+  "clothes": "a long blood-red surcoat over black plate, a heavy cloak hanging from the pauldrons",
+  "details": "the headsman's notch cut into the gorget, a broken knight's chain hanging from the belt",
+  "gear": "a huge two-handed morningstar, a spiked iron ball on a long haft",
+  "item": "haft: the morningstar head",
+  "colors": [
+   [
+    "black plate",
+    "#1c1e22"
+   ],
+   [
+    "mist grey-blue",
+    "#8ea4b8"
+   ],
+   [
+    "headsman red",
+    "#9a2020"
+   ]
+  ],
+  "look": "A terrifying headless knight in black plate, cold light in its empty gorget, a two-handed morningstar raised",
+  "tone": "fearsome",
+  "signature": "no head, a cold light burning in the empty gorget where the headsman's notch is cut",
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Hooded flicker-shade",
+  "member": "the restless dead",
+  "people": false,
+  "race": "shade",
+  "gender": "none",
+  "height_cm": 180,
+  "build": "lithe",
+  "body": "a lean hooded shade with long thin arms, a body of grey-blue see-through flesh, the lower body tapering into a long trailing point",
+  "face": "a deep hood over a face of shadow, two narrow pale cyan eyes",
+  "expression": "a cold, flickering menace",
+  "archetype_family": "cunning stalker",
+  "twist": "is only ever seen between two blinks",
+  "personality": "vanishes, appears behind the line, cuts and is gone",
+  "clothing_family": "worn",
+  "clothes": "a long grey hooded cloak that trails away with its body, a belt of black cord",
+  "details": "a silver coin for the ferryman still tucked in its belt",
+  "gear": "two long thin bodkin daggers, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "mist grey-blue",
+    "#8ea4b8"
+   ],
+   [
+    "night black",
+    "#16181c"
+   ],
+   [
+    "coin silver",
+    "#c8ccd0"
+   ]
+  ],
+  "look": "A sleek, deadly hooded shade with two long thin daggers, its body trailing to a point",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Red-Ribbon Lady",
+  "member": "the restless dead",
+  "people": true,
+  "race": "ghost",
+  "gender": "woman",
+  "height_cm": 210,
+  "build": "slender",
+  "body": "a tall slender build, long legs and a narrow waist, pale blue-white skin faintly see-through, the legs fading out below the knees",
+  "face": "a beautiful cold face, high cheekbones, pale cyan eyes, dark lips, long black hair pinned up high, a thin red ribbon tied round the throat",
+  "expression": "a cruel, thin smile",
+  "archetype_family": "sadist",
+  "twist": "never unties the red ribbon round her neck, and the squad soon learns why",
+  "personality": "dances close, cuts, and laughs as she draws back",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted grey silk court gown with a low square neckline and tight sleeves, its long skirt split at the side",
+  "details": "a thin red ribbon round her throat, pearl drops in her ears",
+  "gear": "two long thin knives with pearl grips, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "shroud white",
+    "#e8eef0"
+   ],
+   [
+    "ribbon red",
+    "#b01e2a"
+   ],
+   [
+    "pearl grey",
+    "#a8a8b0"
+   ]
+  ],
+  "signature": "the red ribbon round her neck, the only thing holding her head on",
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Drowned boarder",
+  "member": "the restless dead",
+  "people": true,
+  "race": "ghost",
+  "gender": "man",
+  "height_cm": 180,
+  "build": "lean",
+  "body": "a lean wiry build, see-through grey-green skin glistening wet, the legs fading out below the knees",
+  "face": "a narrow hollow-cheeked face, pale cyan eyes, long wet black hair plastered to the brow, a gold ring in one ear",
+  "expression": "a feral, drowned snarl",
+  "archetype_family": "savage",
+  "twist": "went down with his ship halfway through a boarding and is still trying to take her",
+  "personality": "comes over the side swinging and never looks back",
+  "clothing_family": "ragged",
+  "clothes": "a torn striped sailor's shirt open to the waist, rolled canvas trousers, a wide sash, bare feet",
+  "details": "seaweed caught in the sash, a crust of sea salt on his shoulders",
+  "gear": "a broad cutlass in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "mist grey-blue",
+    "#8ea4b8"
+   ],
+   [
+    "sash red",
+    "#9a2a2a"
+   ],
+   [
+    "canvas",
+    "#c8bca0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Dawn Duellist",
+  "member": "the restless dead",
+  "people": true,
+  "race": "ghost",
+  "gender": "man",
+  "height_cm": 215,
+  "build": "hunk",
+  "body": "a tall muscular hunk build, broad shoulders and a narrow waist, see-through pale blue skin, a pale sword wound over the heart, the legs fading out below the knees",
+  "face": "a handsome aristocratic face, a thin moustache, pale cyan eyes, long dark hair tied back with a ribbon",
+  "expression": "a mocking, cold disdain",
+  "archetype_family": "mocking duelist",
+  "twist": "lost his duel at dawn, and has issued the same challenge every dawn since",
+  "personality": "salutes, then fences in cold perfect form, mocking every parry",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "an open-necked white duelling shirt fitted to the chest, a fitted grey waistcoat, black breeches, tall boots",
+  "details": "the wound over his heart showing through the shirt, lace cuffs at both wrists",
+  "gear": "a long straight smallsword with a silver shell guard in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "pale cyan",
+    "#bfeef0"
+   ],
+   [
+    "duel black",
+    "#121418"
+   ],
+   [
+    "wine",
+    "#6a1e30"
+   ]
+  ],
+  "signature": "the duel's wound still open over his heart, and the very sword that made it",
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Tower arbalester's ghost",
+  "member": "the restless dead",
+  "people": true,
+  "race": "ghost",
+  "gender": "woman",
+  "height_cm": 172,
+  "build": "curvy",
+  "body": "a curvy build, full hips and bust, see-through pale grey-blue skin, the legs fading out below the knees",
+  "face": "a stern handsome face, a strong jaw, pale cyan eyes, short cropped silver-grey hair, a scar through one brow",
+  "expression": "a cold, unblinking aim",
+  "archetype_family": "sadist",
+  "twist": "shoots only at those who run, and has never once missed one",
+  "personality": "waits for the squad to turn its back",
+  "clothing_family": "uniform, plain",
+  "clothes": "a padded grey gambeson buttoned to the throat, the slate-blue tabard of the old garrison, a steel cap, gauntlets",
+  "details": "tally marks cut all along the arbalest stock",
+  "gear": "a heavy arbalest with its windlass",
+  "item": "launcher (crossbow)",
+  "colors": [
+   [
+    "faded violet",
+    "#7d6f9a"
+   ],
+   [
+    "gambeson grey",
+    "#9a948a"
+   ],
+   [
+    "steel blue",
+    "#3a4a5a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Long Shadow",
+  "member": "the restless dead",
+  "people": false,
+  "race": "wraith",
+  "gender": "none",
+  "height_cm": 260,
+  "build": "towering",
+  "body": "a towering hooded wraith, long and narrow, long arms, see-through grey-blue flesh, the lower body trailing into a long tapering train",
+  "face": "a hood over a void of shadow, two pale cyan eye-lights far back inside it",
+  "expression": "a patient, cold menace",
+  "archetype_family": "apex predator",
+  "twist": "froze on a marsh waiting for a shot that never came, and has been taking shots ever since",
+  "personality": "stands utterly still for long breaths, then fires",
+  "clothing_family": "worn",
+  "clothes": "a long grey hooded mantle that trails into its body, a belt strung with iron bolts",
+  "details": "frost on the rim of the hood",
+  "gear": "a huge siege arbalest as long as a man, its windlass of black iron",
+  "item": "launcher (crossbow)",
+  "colors": [
+   [
+    "frost white",
+    "#dce8ec"
+   ],
+   [
+    "marsh green",
+    "#3a4a3a"
+   ],
+   [
+    "peat brown",
+    "#4a3020"
+   ]
+  ],
+  "look": "A terrifying towering wraith carrying a siege arbalest as long as a man",
+  "tone": "fearsome",
+  "signature": "a siege arbalest as long as a man, carried in its arms like a bow",
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Drowned deck-gunner",
+  "member": "the restless dead",
+  "people": true,
+  "race": "ghost",
+  "gender": "man",
+  "height_cm": 184,
+  "build": "hunk",
+  "body": "a muscular hunk build, thick arms and a broad bare chest, see-through grey-green skin, powder burns on the forearms, the legs fading out below the knees",
+  "face": "a weathered handsome face, a short dark beard, pale cyan eyes, a knotted red headscarf over the brow",
+  "expression": "a vicious, powder-black sneer",
+  "archetype_family": "butcher",
+  "twist": "fired the shot that holed his own ship, and has been reloading ever since",
+  "personality": "fires, reloads and fires again without moving his feet",
+  "clothing_family": "revealing",
+  "clothes": "an open canvas waistcoat over his bare chest, wide sailor's trousers, a powder-stained sash, bare feet",
+  "details": "a powder horn on a cord, an iron ring through one ear",
+  "gear": "a short brass blunderbuss with a flared muzzle, and a bandolier of powder charges",
+  "item": "launcher (blunderbuss)",
+  "colors": [
+   [
+    "mist grey-blue",
+    "#8ea4b8"
+   ],
+   [
+    "brass",
+    "#b08a3c"
+   ],
+   [
+    "headscarf red",
+    "#a8302a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Powder Ghost",
+  "member": "the restless dead",
+  "people": true,
+  "race": "ghost",
+  "gender": "man",
+  "height_cm": 215,
+  "build": "mature",
+  "body": "a tall mature build, broad and heavy-set, see-through pale grey skin, the legs fading out below the knees",
+  "face": "a lined mature face, grey side-whiskers, pale cyan eyes, a burn scar across one cheek",
+  "expression": "a grim, burning glare",
+  "archetype_family": "brute",
+  "twist": "blew up his own powder store rather than surrender it, and carries the blast inside him",
+  "personality": "lights all seven barrels at once and lets the squad have them",
+  "clothing_family": "military",
+  "clothes": "a long navy master-gunner's coat with brass buttons and faded gold cuffs, a black stock, breeches and boots",
+  "details": "the master-gunner's brass match case at his belt",
+  "gear": "a seven-barrelled brass volley gun held at the hip in both hands",
+  "item": "launcher (volley gun)",
+  "colors": [
+   [
+    "navy slate",
+    "#22303e"
+   ],
+   [
+    "brass",
+    "#c09a48"
+   ],
+   [
+    "pale cyan",
+    "#bfeef0"
+   ]
+  ],
+  "signature": "a seven-barrelled volley gun, every barrel fired at once",
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Poltergeist",
+  "member": "the restless dead",
+  "people": false,
+  "race": "poltergeist",
+  "gender": "none",
+  "height_cm": 175,
+  "build": "lithe",
+  "body": "a hunched lithe shade, long wiry arms with long fingers, see-through grey-blue flesh, the lower body tapering into a trailing point",
+  "face": "a long narrow face like a pale mask, two pale cyan eyes and no mouth",
+  "expression": "a spiteful, eerie glare",
+  "archetype_family": "territorial brute",
+  "twist": "stripped every slate off the roof of the house it haunts, and now throws them at the living",
+  "personality": "hurls slate after slate without pause, closer than any archer would stand",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "plaster dust on its arms, an old iron latch-key on a cord round its neck",
+  "gear": "a stack of heavy grey roof slates held against its chest, one raised to throw",
+  "item": "thrown (slate)",
+  "colors": [
+   [
+    "slate",
+    "#4a525c"
+   ],
+   [
+    "plaster white",
+    "#e0ded6"
+   ],
+   [
+    "faded violet",
+    "#7d6f9a"
+   ]
+  ],
+  "look": "An eerie, spiteful poltergeist with a pale mask of a face, a roof slate raised to throw",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Lady of Glass",
+  "member": "the restless dead",
+  "people": true,
+  "race": "ghost",
+  "gender": "woman",
+  "height_cm": 205,
+  "build": "voluptuous",
+  "body": "a voluptuous build, a full bust and wide hips and a narrow waist, see-through pale blue-white skin, the legs fading out below the knees",
+  "face": "a striking cold face, full dark lips, pale cyan eyes, long silver-white hair in loose waves, fine cracks like broken glass along one cheek",
+  "expression": "a mocking, cold sneer",
+  "archetype_family": "mocking duelist",
+  "twist": "broke the mirror that held her, and kept every shard",
+  "personality": "flicks shards in fans of three and laughs at every flinch",
+  "clothing_family": "revealing",
+  "clothes": "a low-cut gown of grey-blue silk off both shoulders, a high slit up one leg, long silver gloves",
+  "details": "slivers of mirror glass set like jewels at her throat",
+  "gear": "a fan of long mirror shards held between the fingers of each hand like throwing knives, and an empty gilt mirror frame on her back",
+  "item": "thrown (shards ×3)",
+  "colors": [
+   [
+    "pale cyan",
+    "#bfeef0"
+   ],
+   [
+    "gilt",
+    "#c8a848"
+   ],
+   [
+    "deep slate",
+    "#2b3440"
+   ]
+  ],
+  "signature": "an empty gilt mirror frame on her back, the mirror she broke out of",
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Dragonkin grave medium",
+  "member": "mediums and the possessed",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 170,
+  "build": "curvy",
+  "body": "a curvy build, a full bust and hips, fair skin with a few violet scales at the temples and wrists, a long violet-scaled tail",
+  "face": "a sharp pretty face, two swept-back ivory horns, eyes rolled half white, full lips, long black hair in a heavy braid",
+  "expression": "a fevered, hostile stare",
+  "archetype_family": "fanatic",
+  "twist": "bottles what the dead whisper to her and breaks it over the living",
+  "personality": "lobs her bottles while she mutters in voices not her own",
+  "clothing_family": "revealing",
+  "clothes": "a low-cut fitted bodice of deep violet velvet, a long grey-blue skirt slit to the thigh, rows of silver anklets",
+  "details": "silver bangles to the elbows, silver rings on her horns",
+  "gear": "a belt of stoppered glass bottles of grey grave-mist, one raised in her right hand to throw",
+  "item": "thrown (bottle)",
+  "colors": [
+   [
+    "faded violet",
+    "#7d6f9a"
+   ],
+   [
+    "anklet silver",
+    "#c0c4c8"
+   ],
+   [
+    "horn ivory",
+    "#e8dcc0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Poisoner of Grey Hall",
+  "member": "the restless dead",
+  "people": true,
+  "race": "ghost",
+  "gender": "man",
+  "height_cm": 200,
+  "build": "mature",
+  "body": "a tall mature build, lean and upright, see-through pale grey skin, the legs fading out below the knees",
+  "face": "a lined refined face, a neat grey pointed beard, pale cyan eyes, swept-back silver hair",
+  "expression": "a cold, knowing contempt",
+  "archetype_family": "schemer",
+  "twist": "poisoned his whole family at a feast for the house, and was poisoned last",
+  "personality": "pours carefully, throws precisely, and watches with interest",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long buttoned coat of slate-blue velvet with a high collar, a velvet cap",
+  "details": "a poison ring with a hinged lid on his forefinger",
+  "gear": "a great glass flask of grey vapour on a brass chain, and a bandolier of small stoppered phials, one raised to throw",
+  "item": "thrown (flask)",
+  "colors": [
+   [
+    "deep slate",
+    "#2b3440"
+   ],
+   [
+    "vapour grey",
+    "#a0a8a8"
+   ],
+   [
+    "poison green",
+    "#5aa050"
+   ]
+  ],
+  "signature": "a great glass flask of the grey vapour that ended his house, on a brass chain",
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Chain-rattler wraith",
+  "member": "the restless dead",
+  "people": false,
+  "race": "wraith",
+  "gender": "none",
+  "height_cm": 190,
+  "build": "lithe",
+  "body": "a gaunt wraith of grey-blue see-through flesh wrapped from shoulders to waist in heavy iron chains and padlocks, long arms, the lower body trailing into a long tapering train",
+  "face": "a hooded head, a face of shadow with two pale cyan eyes",
+  "expression": "an eerie, dragging menace",
+  "archetype_family": "relentless sentinel",
+  "twist": "added a padlock for every wrong it did in life, and adds one for every merc it slows",
+  "personality": "drifts forward rattling, and the squad's limbs grow heavy",
+  "clothing_family": "worn",
+  "clothes": "a grey hooded shroud under the coils of chain",
+  "details": "dozens of iron padlocks hanging from the chains",
+  "gear": "a ring of old iron keys held up in its right hand, shaken like a rattle",
+  "item": "focus (key ring) · casts from the keys",
+  "colors": [
+   [
+    "old iron",
+    "#4e5258"
+   ],
+   [
+    "mist grey-blue",
+    "#8ea4b8"
+   ],
+   [
+    "padlock rust",
+    "#8a5030"
+   ]
+  ],
+  "look": "An eerie, terrifying wraith wound in iron chains and padlocks, a ring of keys raised",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Grey Spinner",
+  "member": "the restless dead",
+  "people": true,
+  "race": "ghost",
+  "gender": "woman",
+  "height_cm": 222,
+  "build": "slender",
+  "body": "a tall slender build, long fingers and long legs, see-through grey-white skin, the legs fading out below the knees",
+  "face": "a long elegant face, hollow cheeks, pale cyan eyes, grey hair in a long braid wound round her head",
+  "expression": "a cold, patient malice",
+  "archetype_family": "glutton for power",
+  "twist": "spins the thread of every life in the room, and cuts the ones she likes least",
+  "personality": "spins as she drifts, and the squad slows with every turn of the spindle",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long plain grey wool gown with a fitted bodice and long sleeves, a white linen coif",
+  "details": "skeins of grey thread wound round her wrists, iron shears at her belt",
+  "gear": "a tall distaff of black wood wound with grey thread in her left hand and a drop spindle turning in her right",
+  "item": "focus (spindle) · casts from the spindle",
+  "colors": [
+   [
+    "shroud white",
+    "#e8eef0"
+   ],
+   [
+    "thread grey",
+    "#8a8a8e"
+   ],
+   [
+    "night blue",
+    "#1e2840"
+   ]
+  ],
+  "signature": "a distaff wound with every thread she has cut, and the iron shears to cut more",
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Wailing shade",
+  "member": "the restless dead",
+  "people": false,
+  "race": "shade",
+  "gender": "none",
+  "height_cm": 185,
+  "build": "lithe",
+  "body": "a tall thin shade of grey-blue see-through flesh, long arms flung wide, the lower body trailing into a long tapering train",
+  "face": "a hood thrown back from a gaunt pale mask-like face, the mouth stretched wide, two pale cyan eyes",
+  "expression": "a terrifying, endless wail",
+  "archetype_family": "devourer",
+  "twist": "wails for a name nobody living remembers",
+  "personality": "throws its arms wide and screams over the whole squad",
+  "clothing_family": "worn",
+  "clothes": "a long hooded grey shroud",
+  "details": "a burial cord still tied round one wrist",
+  "gear": "its own screaming mouth",
+  "item": "natural (maw) · casts from the mouth",
+  "colors": [
+   [
+    "pale cyan",
+    "#bfeef0"
+   ],
+   [
+    "grave purple",
+    "#3a1e4a"
+   ],
+   [
+    "ash",
+    "#6a6a6a"
+   ]
+  ],
+  "look": "A terrifying wailing shade, arms flung wide, its mouth open in an endless cry",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Banshee Queen",
+  "member": "the restless dead",
+  "people": true,
+  "race": "ghost",
+  "gender": "woman",
+  "height_cm": 215,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build, a full bust, wide hips and a narrow waist, see-through pale blue-white skin, the legs fading out below the knees",
+  "face": "a striking wild face, sharp cheekbones, pale cyan eyes wide and blazing, full dark lips, a great mane of white hair",
+  "expression": "a wrathful, keening scream",
+  "archetype_family": "savage",
+  "twist": "keened at the death of a king, then at the death of his whole line, and has not stopped",
+  "personality": "rises, screams, and the whole squad reels",
+  "clothing_family": "revealing",
+  "clothes": "a long grey-white burial gown off both shoulders with a low neckline, slit high on both legs, a girdle of silver chain",
+  "details": "gold torcs on her upper arms",
+  "gear": "her own scream, and a silver comb held up in one hand",
+  "item": "natural (maw) · casts from the mouth",
+  "colors": [
+   [
+    "shroud white",
+    "#e8eef0"
+   ],
+   [
+    "keening crimson",
+    "#8a1e3a"
+   ],
+   [
+    "torc gold",
+    "#c8a040"
+   ]
+  ],
+  "signature": "a crown of silver combs in her white mane, and a scream that has outlived a royal line",
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Chinese crystal-ball medium",
+  "member": "mediums and the possessed",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "chinese",
+  "skin": "fair",
+  "height_cm": 178,
+  "build": "lean",
+  "body": "a lean build, long limbs, fair skin",
+  "face": "A Chinese face, fair skin, narrow dark eyes rolled up to the whites, a long thin moustache, high cheekbones, long black hair in a topknot",
+  "expression": "a vacant, hostile stare",
+  "archetype_family": "schemer",
+  "twist": "lets the dead speak through him for a fee, and the dead have stopped paying",
+  "personality": "stares into the ball, and someone else's voice picks a target",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long dark violet scholar's robe with wide sleeves embroidered with silver stars, a black cap",
+  "details": "jade rings on both hands, ink marks on his palms",
+  "gear": "a crystal ball on a black stand held in both hands",
+  "item": "focus (crystal ball) · casts from the ball",
+  "colors": [
+   [
+    "faded violet",
+    "#7d6f9a"
+   ],
+   [
+    "jade",
+    "#3a8a6a"
+   ],
+   [
+    "black",
+    "#141418"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Cold Hand",
+  "member": "the restless dead",
+  "people": false,
+  "race": "wraith",
+  "gender": "none",
+  "height_cm": 240,
+  "build": "towering",
+  "body": "a towering hooded wraith of see-through grey-blue flesh, one long arm reaching out with a pale clawed hand, the lower body trailing into a long tapering train",
+  "face": "a deep hood over a void, two cold cyan eye-lights",
+  "expression": "a cold, reaching menace",
+  "archetype_family": "apex predator",
+  "twist": "has never touched a living thing it did not stop",
+  "personality": "reaches for the front merc, and the cold goes straight through their armour",
+  "clothing_family": "worn",
+  "clothes": "a long grey hooded mantle trailing into its body",
+  "details": "frost along the mantle, a black iron ring on its reaching finger",
+  "gear": "its long outstretched pale hand with a black iron ring on the forefinger",
+  "item": "natural (hand) · casts from the palm",
+  "colors": [
+   [
+    "deep slate",
+    "#2b3440"
+   ],
+   [
+    "frost blue",
+    "#9ac0d8"
+   ],
+   [
+    "ring black",
+    "#1a1a1e"
+   ]
+  ],
+  "look": "A terrifying towering wraith reaching out one long pale clawed hand",
+  "tone": "fearsome",
+  "signature": "a hand that freezes whatever it reaches for, and the iron ring that binds it to the world",
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Ice-drowned revenant",
+  "member": "the restless dead",
+  "people": true,
+  "race": "ghost",
+  "gender": "woman",
+  "height_cm": 174,
+  "build": "slender",
+  "body": "a slender build, long limbs, see-through blue-white skin rimed with frost, the legs fading out below the knees",
+  "face": "a sharp lovely face, blue lips, pale cyan eyes, frost on the lashes, long white-blond hair frozen in strands",
+  "expression": "a cold, empty hatred",
+  "archetype_family": "cold killer",
+  "twist": "fell through the ice of the mill pond and pulls the living down after her",
+  "personality": "hooks the front merc with the gaff and drags them close",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted grey-blue wool dress with a laced bodice, a short fur-trimmed cape, high boots",
+  "details": "frost on her shoulders, a silver wedding ring on a cord",
+  "gear": "a long boat-hook gaff with a barbed iron head",
+  "item": "haft: the gaff head glows",
+  "colors": [
+   [
+    "pale cyan",
+    "#bfeef0"
+   ],
+   [
+    "dress blue",
+    "#3a5a7a"
+   ],
+   [
+    "fur grey",
+    "#8a8078"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Revenant Jarl",
+  "member": "the restless dead",
+  "people": true,
+  "race": "ghost",
+  "gender": "man",
+  "height_cm": 232,
+  "build": "bara",
+  "body": "a huge bara build, a massive chest and arms, see-through grey-blue skin, the legs fading out below the knees",
+  "face": "a broad fierce face, a long grey braided beard, pale cyan eyes, a shaved head with a long braid at the crown",
+  "expression": "a wrathful, roaring glare",
+  "archetype_family": "brute",
+  "twist": "was sent to sea on his burning funeral ship, and walked back out of the wreck",
+  "personality": "charges in with the great axe roaring a name no one knows",
+  "clothing_family": "armored",
+  "clothes": "a heavy mail shirt over a thick tunic, a bear pelt over the shoulders, iron arm rings, wrapped legs",
+  "details": "runes cut into his arm rings",
+  "gear": "a long two-handed bearded axe with runes down the blade",
+  "item": "haft: the axe head glows",
+  "colors": [
+   [
+    "mist grey-blue",
+    "#8ea4b8"
+   ],
+   [
+    "jarl gold",
+    "#c8a040"
+   ],
+   [
+    "bear brown",
+    "#5a3a28"
+   ]
+  ],
+  "signature": "a bear-pelt mantle and the gold rings of a king's burial on every finger",
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Corpse-light bearer",
+  "member": "the restless dead",
+  "people": true,
+  "race": "ghost",
+  "gender": "woman",
+  "height_cm": 172,
+  "build": "slender",
+  "body": "a slender build, see-through grey-white skin, the legs fading out below the knees",
+  "face": "a pale gaunt pretty face, pale cyan eyes, long straight grey hair under a hood",
+  "expression": "a hollow, unwavering stare",
+  "archetype_family": "hollow puppet",
+  "twist": "lights the way for the dead and leads the living off the path",
+  "personality": "raises the pole, and the dead around her move faster",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long grey hooded cloak over a plain grey gown",
+  "details": "candle wax hardened on her fingers",
+  "gear": "a tall black pole hung with three small iron lanterns, a blue candle in each",
+  "item": "focus (lanterns) · casts from the lanterns",
+  "colors": [
+   [
+    "shroud white",
+    "#e8eef0"
+   ],
+   [
+    "lantern blue",
+    "#4a6a9a"
+   ],
+   [
+    "black iron",
+    "#1e2024"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Tolling Wraith",
+  "member": "the restless dead",
+  "people": false,
+  "race": "wraith",
+  "gender": "none",
+  "height_cm": 250,
+  "build": "towering",
+  "body": "a towering broad wraith of grey-blue see-through flesh, an iron yoke across its shoulders, long arms, the lower body trailing into a long train",
+  "face": "a hooded head with two pale cyan eye-lights",
+  "expression": "a solemn, dreadful presence",
+  "archetype_family": "ancient sovereign",
+  "twist": "rang the bell for a town's plague dead until it was the last of them, and rings it still",
+  "personality": "tolls the great bell, and every ghost around it rises stronger",
+  "clothing_family": "worn",
+  "clothes": "a grey hooded mantle and the iron yoke",
+  "details": "the town's name cast round the bell's lip",
+  "gear": "a great cracked bronze bell hung from the iron yoke it wears, struck with an iron hammer in its right hand",
+  "item": "focus (bell) · casts from the bell",
+  "colors": [
+   [
+    "bell bronze",
+    "#9a7040"
+   ],
+   [
+    "deep slate",
+    "#2b3440"
+   ],
+   [
+    "verdigris",
+    "#4a8a78"
+   ]
+  ],
+  "look": "A majestic, dreadful wraith with a great cracked bronze bell on a yoke across its shoulders",
+  "tone": "fearsome",
+  "signature": "a cracked bronze town bell carried on a yoke across its shoulders",
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Gallows witch",
+  "member": "the restless dead",
+  "people": true,
+  "race": "ghost",
+  "gender": "woman",
+  "height_cm": 170,
+  "build": "curvy",
+  "body": "a curvy build, a full bust and hips, see-through pale grey skin, a rope burn round the throat, the legs fading out below the knees",
+  "face": "a striking sharp face, dark brows, pale cyan eyes, full lips, wild dark red hair",
+  "expression": "a venomous glare",
+  "archetype_family": "fanatic",
+  "twist": "tied seven knots in the rope that hanged her, one for each of her accusers",
+  "personality": "picks at a knot, and a merc doubles over",
+  "clothing_family": "revealing",
+  "clothes": "a low-cut black bodice laced over a loose grey chemise, a long dark skirt with a high slit",
+  "details": "black ribbons in her hair",
+  "gear": "a length of hangman's rope tied in seven knots, held up in both hands",
+  "item": "focus (knotted rope) · casts from the knots",
+  "colors": [
+   [
+    "faded violet",
+    "#7d6f9a"
+   ],
+   [
+    "rope tan",
+    "#a88a60"
+   ],
+   [
+    "witch black",
+    "#141216"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Locket Widow",
+  "member": "the restless dead",
+  "people": true,
+  "race": "ghost",
+  "gender": "woman",
+  "height_cm": 200,
+  "build": "voluptuous",
+  "body": "a voluptuous build, a full bust and wide hips, see-through blue-white skin, the legs fading out below the knees",
+  "face": "a beautiful haughty face, pale cyan eyes, dark painted lips, black hair in elaborate curls",
+  "expression": "a bitter, imperious contempt",
+  "archetype_family": "schemer",
+  "twist": "keeps her murderer's portrait in her locket so she never forgets whose line to curse",
+  "personality": "opens the locket, and the squad's wounds burn",
+  "clothing_family": "revealing",
+  "clothes": "a black mourning gown with a deep sweetheart neckline and a long train, black lace gloves",
+  "details": "a cameo at her throat, a black lace veil pinned back from the face",
+  "gear": "an open silver locket on a long chain, held out in her right hand",
+  "item": "focus (locket) · casts from the locket",
+  "colors": [
+   [
+    "mourning black",
+    "#18161c"
+   ],
+   [
+    "locket silver",
+    "#c0c4c8"
+   ],
+   [
+    "pale cyan",
+    "#bfeef0"
+   ]
+  ],
+  "signature": "a silver locket holding her murderer's portrait",
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Nordic possessed knight",
+  "member": "mediums and the possessed",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 186,
+  "build": "hunk",
+  "body": "a muscular hunk build, a broad chest and shoulders, fair skin gone grey and cold",
+  "face": "A Nordic face, fair cold skin, a strong square jaw, eyes turned milky white, a short blond beard, cropped blond hair",
+  "expression": "a blank, hollow glare",
+  "archetype_family": "hollow puppet",
+  "twist": "went out to lay a ghost to rest and came back wearing it",
+  "personality": "fights with a dead man's skill and a living man's strength",
+  "clothing_family": "armored",
+  "clothes": "steel plate over mail, a pale grey surcoat with a faded violet band, steel gauntlets",
+  "details": "a cracked silver warding charm on a chain at his neck",
+  "gear": "a steel heater shield painted with a faded violet tower, and a longsword",
+  "item": "shield + blade",
+  "colors": [
+   [
+    "faded violet",
+    "#7d6f9a"
+   ],
+   [
+    "steel",
+    "#8a9098"
+   ],
+   [
+    "charm silver",
+    "#d0d4d8"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Oathbound Queen",
+  "member": "the restless dead",
+  "people": true,
+  "race": "ghost",
+  "gender": "woman",
+  "height_cm": 216,
+  "build": "curvy",
+  "body": "a tall curvy build, a full bust and hips, see-through pale blue-white skin, the legs fading out below the knees",
+  "face": "a regal stern face, high cheekbones, pale cyan eyes, long silver hair under a slim crown",
+  "expression": "a cold, regal wrath",
+  "archetype_family": "zealot",
+  "twist": "swore her kingdom would not fall while she stood, and has stood five hundred years over its ruins",
+  "personality": "raises the shield, closes her own wounds with the cold, and the dead behind her rally",
+  "clothing_family": "armored",
+  "clothes": "silver-grey plate shaped to her figure over a long slate-blue gown, a long white cloak",
+  "details": "a slim silver crown, the royal seal ring on her gauntlet",
+  "gear": "a great round shield of silver-grey steel bearing a crowned tower, and a long straight sword",
+  "item": "shield + blade",
+  "colors": [
+   [
+    "shroud white",
+    "#e8eef0"
+   ],
+   [
+    "royal slate",
+    "#3a4a6a"
+   ],
+   [
+    "crown silver",
+    "#a8b0b8"
+   ]
+  ],
+  "signature": "a crown over a fallen kingdom and the great seal of its last queen",
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Elf possessed falconer",
+  "member": "mediums and the possessed",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 176,
+  "build": "slender",
+  "body": "a slender elf build, long legs, pale skin gone cold grey",
+  "face": "a fine elven face, long pointed ears, milky white eyes, pale lips, long straight silver-blond hair",
+  "expression": "a blank, hostile stare",
+  "archetype_family": "hollow puppet",
+  "twist": "her hawk was possessed first, and now the hawk tells her what to do",
+  "personality": "looses the hawk with a flick and stares where it strikes",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted grey-green hunting coat, a long glove on the left arm, fitted breeches, tall boots",
+  "details": "a hawk's bell on her glove, a silver jess cord at the belt",
+  "gear": "a white-eyed hawk on her gloved left arm, and a short hunting spear in her right hand",
+  "item": "companion (hawk) + point",
+  "colors": [
+   [
+    "pale cyan",
+    "#bfeef0"
+   ],
+   [
+    "hunt green",
+    "#3a5a40"
+   ],
+   [
+    "glove brown",
+    "#7a5030"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ghosts",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Marsh Warden",
+  "member": "the restless dead",
+  "people": true,
+  "race": "ghost",
+  "gender": "man",
+  "height_cm": 215,
+  "build": "hunk",
+  "body": "a tall muscular hunk build, see-through grey-green skin, the legs fading out below the knees",
+  "face": "a rugged handsome face, a short beard, pale cyan eyes, long wet dark hair",
+  "expression": "a cruel, watching patience",
+  "archetype_family": "sadist",
+  "twist": "feeds lost travellers to his heron and watches every one go",
+  "personality": "sends the heron stabbing at the weakest and listens to the cries",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long grey-green oilcloth coat, a wide-brimmed hat, tall marsh boots",
+  "details": "a string of wicker eel-traps at his belt",
+  "gear": "a long fish-spear in his right hand; standing at his side a ghost heron taller than a man, its beak like a spear",
+  "item": "companion (heron) + point",
+  "colors": [
+   [
+    "marsh green",
+    "#4a6a5a"
+   ],
+   [
+    "mist grey-blue",
+    "#8ea4b8"
+   ],
+   [
+    "heron white",
+    "#e0e4e0"
+   ]
+  ],
+  "signature": "a ghost heron taller than a man, its beak a spear",
+  "change": ""
+ }
+]

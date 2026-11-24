@@ -1,0 +1,1282 @@
+[
+ {
+  "type": "Beasts",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Dire badger",
+  "member": "wild beasts",
+  "people": false,
+  "race": "badger",
+  "gender": "none",
+  "height_cm": 130,
+  "build": "low and armoured",
+  "body": "a dire badger as broad as a cart, low to the ground, a thick grey-black pelt over hide hard as boiled leather, heavy shoulders and short digging forelegs ending in long black claws",
+  "face": "a wedge-shaped head with a bold white stripe from nose to crown, small black eyes set deep, short rounded ears, a mouth of short thick fangs",
+  "expression": "a low, bristling hiss, the head down and the claws planted",
+  "archetype_family": "relentless sentinel",
+  "twist": "has dug in across the only ford and will not be moved by spear or fire",
+  "personality": "stubborn, short-tempered, unafraid of anything that walks",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "old arrow shafts snapped off in the thick hide of its back, a notched ear",
+  "gear": "its own armoured hide and its digging claws",
+  "item": "natural (whole body) · the claws strike",
+  "colors": [
+   [
+    "slate",
+    "#5a5e62"
+   ],
+   [
+    "badger white",
+    "#e6e2d8"
+   ],
+   [
+    "charcoal",
+    "#26262a"
+   ]
+  ],
+  "look": "A fearsome, low, armoured beast with a strong wide silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Barrow Sow",
+  "member": "wild beasts",
+  "people": false,
+  "race": "badger",
+  "gender": "none",
+  "height_cm": 190,
+  "build": "hulking",
+  "body": "a colossal dire badger standing high on all fours, a pelt gone iron-grey with age, the hide of its back grown into thick ridged plates, a broken spear-wall of old spearheads and shafts set in it like a hedge",
+  "face": "a huge striped head with a scarred white blaze, small hard eyes burning amber, a jaw of thick yellowed fangs",
+  "expression": "a terrifying stillness, the head lowered behind the claws, the fangs bared",
+  "archetype_family": "territorial brute",
+  "twist": "the old barrow is her sett, and the bones of every lord's war band sent to clear it lie in her tunnels",
+  "personality": "patient until crossed, then unstoppable",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a dozen broken spearheads and shafts standing out of her back plates, a torn iron helmet caught on one claw",
+  "gear": "her plated back and claws as long as sickles",
+  "item": "natural (whole body) · the claws strike",
+  "colors": [
+   [
+    "iron grey",
+    "#6a6e72"
+   ],
+   [
+    "dark umber",
+    "#3a2a20"
+   ],
+   [
+    "lichen green",
+    "#7a9a5a"
+   ]
+  ],
+  "look": "A terrifying ancient beast with a broad, armoured silhouette and real weight, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a hedge of broken spearheads and shafts standing out of her plated back, the weapons of the war bands that failed",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Cave bear",
+  "member": "wild beasts",
+  "people": false,
+  "race": "cave bear",
+  "gender": "none",
+  "height_cm": 250,
+  "build": "hulking",
+  "body": "a cave bear reared up on its hind legs, a massive humped shoulder, a dark brown shaggy coat over slabs of muscle, forepaws as wide as shields with long hooked claws",
+  "face": "a broad heavy head, small dark eyes under a thick brow, a long muzzle with the lips drawn back off yellow fangs",
+  "expression": "a roaring snarl, the forepaws raised to come down",
+  "archetype_family": "apex predator",
+  "twist": "wakes from its winter sleep hungry and takes the first thing that walks into its cave's mouth",
+  "personality": "slow to start, then a landslide",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "three pale claw scars across the muzzle from an older bear",
+  "gear": "its own forepaws and the weight behind them",
+  "item": "natural (forepaws) · the claws strike",
+  "colors": [
+   [
+    "brown",
+    "#6a4a30"
+   ],
+   [
+    "moss",
+    "#5a6a3a"
+   ],
+   [
+    "old ivory",
+    "#d8c8a0"
+   ]
+  ],
+  "look": "A fearsome, towering predator with a heavy, powerful silhouette and convincing weight, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Trap-Breaker",
+  "member": "wild beasts",
+  "people": false,
+  "race": "grizzly",
+  "gender": "none",
+  "height_cm": 330,
+  "build": "towering",
+  "body": "a colossal grizzly standing upright, a silver-tipped hump of muscle, a coat of grizzled brown and grey, a rusted iron bear trap clamped shut on its right forearm, its chain wrapped round the arm",
+  "face": "a huge scarred head, a torn ear, one eye milky and one glaring amber, a long muzzle with cracked fangs",
+  "expression": "a deep, rumbling roar, the trapped arm drawn back to swing",
+  "archetype_family": "devourer",
+  "twist": "tore the trap from its stake twenty winters ago and has swung it at men ever since",
+  "personality": "vengeful, tireless, hunts the trappers' trails on purpose",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "broken arrows in the hump, the trap's iron teeth worn bright",
+  "gear": "the rusted iron bear trap on its forearm, swung like a mace",
+  "item": "natural (forepaws) · the trap strikes",
+  "colors": [
+   [
+    "grizzle",
+    "#8a7860"
+   ],
+   [
+    "rust",
+    "#8a3a20"
+   ],
+   [
+    "iron",
+    "#3a3c40"
+   ]
+  ],
+  "look": "A terrifying, colossal bear with a massive, heavy silhouette and real anatomy, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "an iron bear trap clamped on its forearm, swung as a club",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Dire wolf",
+  "member": "wild beasts",
+  "people": false,
+  "race": "dire wolf",
+  "gender": "none",
+  "height_cm": 140,
+  "build": "lean",
+  "body": "a dire wolf as tall as a pony at the shoulder, lean and long-legged, a grey and black coat, a deep chest and a thick ruff, long dark claws",
+  "face": "a long narrow muzzle, pale yellow eyes, ears flat back, the lips peeled off long white fangs",
+  "expression": "a low, hungry stalk, the hackles up",
+  "archetype_family": "hive mind",
+  "twist": "moves with its pack as one animal and circles behind the line while the others make noise in front",
+  "personality": "quick, patient, never alone",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a torn left ear, a pale scar along the flank",
+  "gear": "its fangs and quick forepaw claws",
+  "item": "natural (maw) · the fangs strike",
+  "colors": [
+   [
+    "wolf grey",
+    "#7a7a78"
+   ],
+   [
+    "dark umber",
+    "#3a2a20"
+   ],
+   [
+    "pale yellow",
+    "#e8d890"
+   ]
+  ],
+  "look": "A sleek, deadly predator with a lean, fast silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Black Widow-Cat",
+  "member": "wild beasts",
+  "people": false,
+  "race": "panther",
+  "gender": "none",
+  "height_cm": 170,
+  "build": "sleek",
+  "body": "a huge black panther, long and low, a glossy black coat with faint rosettes showing in the light, a lashing tail, heavy shoulders and long curved claws",
+  "face": "a narrow black head, green-gold eyes that catch the light, long white fangs, a scar across the nose",
+  "expression": "a cold, predatory stare, crouched to spring",
+  "archetype_family": "apex predator",
+  "twist": "took the mate of the huntsman who shot her and has followed his family ever since",
+  "personality": "silent, patient, cruel with what it catches",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "an old iron arrowhead healed into one shoulder, a gold ring caught round one claw",
+  "gear": "its claws and fangs, struck in pairs",
+  "item": "natural (claws ×2) · the claws strike",
+  "colors": [
+   [
+    "panther black",
+    "#141416"
+   ],
+   [
+    "blood red",
+    "#8a2a20"
+   ],
+   [
+    "green gold",
+    "#a8b040"
+   ]
+  ],
+  "look": "A sleek, deadly great cat with a long, elegant striking silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "cool",
+  "signature": "a gold ring from the huntsman's hand caught on one claw",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Boar-man raider",
+  "member": "beast-men",
+  "people": true,
+  "race": "boar-man",
+  "gender": "man",
+  "height_cm": 205,
+  "build": "bara",
+  "body": "a huge furry anthro boar man, a broad bara chest and thick arms, coarse dark brown bristles on a lighter tan chest and belly",
+  "face": "a boar's head on a man's neck, a long snout, two curved ivory tusks from the lower jaw, small red eyes, a black bristle crest down the skull",
+  "expression": "a snorting glare, the tusks bared",
+  "archetype_family": "brute",
+  "twist": "marks his ground by gouging his tusk across every waystone on the road",
+  "personality": "blunt, quick to charge, proud of his tusks",
+  "clothing_family": "revealing",
+  "clothes": "a bare chest under a single hide shoulder strap, a wide rawhide belt, a short hide kilt over fitted hide breeches, wrapped forearms, bare hoofed feet",
+  "details": "iron rings through both ears, red mud smeared on the tusks",
+  "gear": "a broad single-bladed iron chopper in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "tan hide",
+    "#c8a878"
+   ],
+   [
+    "bristle black",
+    "#202024"
+   ],
+   [
+    "ochre red",
+    "#b04a2a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Grey Alpha",
+  "member": "wild beasts",
+  "people": false,
+  "race": "dire wolf",
+  "gender": "none",
+  "height_cm": 240,
+  "build": "powerful",
+  "body": "a dire wolf as big as a horse, a silver-grey coat white at the muzzle and chest, a mane-like ruff, a massively muscled neck and forelegs",
+  "face": "a long broad head, pale ice-blue eyes, ears torn ragged, fangs as long as daggers",
+  "expression": "a majestic, cold snarl, standing over its ground",
+  "archetype_family": "ancient sovereign",
+  "twist": "has led the same pack for more winters than any wolf lives, and every younger challenger lies under the snow",
+  "personality": "calm, measured, utterly sure of its rank",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a white muzzle crossed with old scars, the ruff hung with burrs and pine needles",
+  "gear": "its jaws, one plain killing bite",
+  "item": "natural (maw) · the fangs strike",
+  "colors": [
+   [
+    "silver",
+    "#b8b8b4"
+   ],
+   [
+    "slate",
+    "#5a5e62"
+   ],
+   [
+    "ice blue",
+    "#a8d0e0"
+   ]
+  ],
+  "look": "A majestic, terrifying pack leader with a strong, noble silhouette and convincing weight, drawn as seriously as a raid boss; no gore.",
+  "tone": "cool",
+  "signature": "a mane-like silver ruff and fangs as long as daggers, the size of a horse",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Slavic ridge huntsman",
+  "member": "beastmasters and hunters",
+  "people": true,
+  "race": "northerner",
+  "heritage": "slavic",
+  "skin": "fair",
+  "gender": "man",
+  "height_cm": 186,
+  "build": "lean",
+  "body": "a lean, wiry build, long arms and a strong back, fair weathered skin",
+  "face": "A Slavic face, fair weathered skin, broad high cheekbones, deep-set grey eyes, a short copper beard and long copper hair tied back",
+  "expression": "a flat, patient stare down the arrow",
+  "archetype_family": "savage",
+  "twist": "lies for a day in the snow on the ridge above a pass and shoots only the one who leads",
+  "personality": "silent, unhurried, contemptuous of townsmen",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a hooded wolf-pelt mantle over a belted grey wool kaftan, fur-lined leggings, wrapped boots",
+  "details": "a necklace of bear claws, a wolf's tail at the belt",
+  "gear": "a great bow of laminated elk antler and sinew as tall as he is, a quiver of long grey-fletched arrows at his hip",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "wolf grey",
+    "#888680"
+   ],
+   [
+    "brown",
+    "#6a4a30"
+   ],
+   [
+    "copper",
+    "#b0602a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Antler Queen",
+  "member": "beastmasters and hunters",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "woman",
+  "height_cm": 220,
+  "build": "athletic",
+  "body": "a tall, athletic build, strong shoulders and long legs, tanned skin, grey wolf ears and a long grey wolf tail",
+  "face": "a striking wolfkin face, grey wolf ears, sharp golden eyes, high cheekbones, long silver-grey hair braided with feathers",
+  "expression": "an imperious, predatory gaze, the bow drawn",
+  "archetype_family": "glutton for power",
+  "twist": "means to hang the antlers of every lord who hunts her forest in her own hall",
+  "personality": "proud, cold, a queen in her own woods",
+  "clothing_family": "revealing",
+  "clothes": "a short fur-trimmed hide bodice that bares the midriff, a mantle of a great stag's hide with the antlered skull as its hood, a hide skirt split high over fitted leggings, wrapped boots",
+  "details": "red ochre stripes on the cheeks, a belt of stag teeth",
+  "gear": "a colossal bow carved from a great stag's antler rack, taller than she is, and a quiver of black-fletched arrows",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "tan",
+    "#c8a878"
+   ],
+   [
+    "blood red",
+    "#8a2a20"
+   ],
+   [
+    "silver grey",
+    "#a8a8a4"
+   ]
+  ],
+  "signature": "a bow carved from a great stag's whole antler rack and the antlered skull worn as her hood",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Quillback",
+  "member": "wild beasts",
+  "people": false,
+  "race": "dire porcupine",
+  "gender": "none",
+  "height_cm": 120,
+  "build": "bristling",
+  "body": "a dire porcupine the size of a boar, a back of long black-and-white banded quills raised in a fan, a thick dark underfur, strong digging claws",
+  "face": "a blunt dark muzzle, small glinting black eyes, big orange gnawing teeth",
+  "expression": "a rattling, bristling threat, the quills flared",
+  "archetype_family": "territorial brute",
+  "twist": "rattles its quills once as a warning and never twice",
+  "personality": "irritable, fearless, quick to loose",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a few quills missing from its fan, regrowing short",
+  "gear": "its own quills, shot off its back in quick volleys",
+  "item": "natural (quills) · loosed from the back",
+  "colors": [
+   [
+    "dark umber",
+    "#3a2a20"
+   ],
+   [
+    "quill white",
+    "#ece8dc"
+   ],
+   [
+    "orange",
+    "#d0702a"
+   ]
+  ],
+  "look": "A fearsome, bristling beast with a sharp, spiked silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Thorn Mother",
+  "member": "wild beasts",
+  "people": false,
+  "race": "dire porcupine",
+  "gender": "none",
+  "height_cm": 180,
+  "build": "bristling",
+  "body": "a colossal dire porcupine as big as a bear, a towering crest of quills as long as spears banded black and bone, a heavy body and thick clawed legs",
+  "face": "a wide dark muzzle, deep-set red-brown eyes, long chisel teeth",
+  "expression": "a furious, rattling rage, every quill raised",
+  "archetype_family": "abomination",
+  "twist": "has grown so many quills she can no longer lie down, and hates everything for it",
+  "personality": "furious, sleepless, lashes out at any sound",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "broken arrows tangled among her quills",
+  "gear": "spear-long quills loosed from her crest in volleys",
+  "item": "natural (quills) · loosed from the crest",
+  "colors": [
+   [
+    "bone",
+    "#d8d0b8"
+   ],
+   [
+    "slate",
+    "#5a5e62"
+   ],
+   [
+    "rust brown",
+    "#8a4a2a"
+   ]
+  ],
+  "look": "A terrifying, spiked colossus with a huge, crown-like quill silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a crest of quills as long as spears rising above her like a crown",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Bear-man stone-hurler",
+  "member": "beast-men",
+  "people": true,
+  "race": "bear-man",
+  "gender": "man",
+  "height_cm": 215,
+  "build": "bear",
+  "body": "a huge furry anthro bear man, a heavy bear build, thick round chest and belly, dark brown fur with a lighter tan chest",
+  "face": "a bear's head, a short broad muzzle, small dark eyes, round ears, a scar over the brow",
+  "expression": "a growling glare, the stone drawn back",
+  "archetype_family": "butcher",
+  "twist": "picks stones from the river the size of a man's head and keeps the bloodiest ones",
+  "personality": "grim, patient, sure of his arm",
+  "clothing_family": "revealing",
+  "clothes": "a bare chest, a wide hide belt, a short fur loincloth over fitted hide shorts, wrapped forearms",
+  "details": "a necklace of river stones, white clay hand prints on the shoulders",
+  "gear": "a stone the size of a man's head raised in his right hand, a net bag of stones at his left hip",
+  "item": "thrown (stone)",
+  "colors": [
+   [
+    "dark brown",
+    "#4a3424"
+   ],
+   [
+    "river grey",
+    "#8a9090"
+   ],
+   [
+    "clay white",
+    "#e0d8c8"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Hill-Breaker",
+  "member": "beast-men",
+  "people": true,
+  "race": "bear-man",
+  "gender": "man",
+  "height_cm": 290,
+  "build": "musclegut",
+  "body": "a colossal furry anthro bear man, a musclegut build, a round hard belly over a huge muscled frame, thick grizzled brown fur, a cream chest",
+  "face": "a broad grizzled bear face, a heavy muzzle with one broken fang, amber eyes, torn round ears",
+  "expression": "a booming, wrathful roar",
+  "archetype_family": "tyrant",
+  "twist": "rules the hill clans of bear-men because no one else can lift the stones he throws",
+  "personality": "loud, wrathful, demands tribute from every valley",
+  "clothing_family": "revealing",
+  "clothes": "a cloak of a great elk's hide on the shoulders, a bare chest and belly, a thick rawhide belt, a fur loincloth over fitted hide shorts, wrapped shins",
+  "details": "a crown of elk antler tines on his head, iron rings in both ears",
+  "gear": "a boulder as big as a barrel held up in both paws",
+  "item": "thrown (boulder)",
+  "colors": [
+   [
+    "grizzle",
+    "#7a6448"
+   ],
+   [
+    "blood red",
+    "#8a2a20"
+   ],
+   [
+    "antler cream",
+    "#e8dcc0"
+   ]
+  ],
+  "signature": "a crown of elk antler tines and a barrel-sized boulder no common could lift",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Catkin musk-pot trapper",
+  "member": "beastmasters and hunters",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 172,
+  "build": "curvy",
+  "body": "a curvy build, a full bust and hips, tanned skin, tawny cat ears and a tawny striped tail",
+  "face": "a sharp catkin face, tawny cat ears, slit-pupilled amber eyes, a sly mouth, shoulder-length messy brown hair",
+  "expression": "a narrow-eyed, gleeful leer",
+  "archetype_family": "butcher",
+  "twist": "renders the gall and musk of the beasts she guts into clay pots that drive men mad with fear",
+  "personality": "crude, cunning, fond of a long hunt",
+  "clothing_family": "skimpy",
+  "clothes": "a hide breast wrap, a short fur-trimmed hide skirt, a crossed belt of clay pots, wrapped calves, bare feet",
+  "details": "dried blood under her nails, a lynx tail tied at her hip",
+  "gear": "a sealed clay pot of rendered musk and gall raised in her right hand, more pots on her belts",
+  "item": "thrown (pot)",
+  "colors": [
+   [
+    "tan",
+    "#c8a878"
+   ],
+   [
+    "moss green",
+    "#5a6a30"
+   ],
+   [
+    "clay",
+    "#a86a40"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Gall-Father",
+  "member": "beastmasters and hunters",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 235,
+  "build": "bara",
+  "body": "a huge bara build, a broad heavy chest and thick arms, dark green skin streaked with dried blood",
+  "face": "a rugged orc face, dark green skin, two short broken tusks, a shaved head with a long grey scalp-lock, a grey beard, deep-set yellow eyes",
+  "expression": "a gloating, savage leer",
+  "archetype_family": "butcher",
+  "twist": "keeps a cauldron of beast gall boiling at his camp and tests each brew on a captive hunter",
+  "personality": "jovial over the pot, vicious over the kill",
+  "clothing_family": "revealing",
+  "clothes": "a crossed harness of rawhide straps over a bare chest, fitted hide breeches, a bear's skin as a cloak, fur boots",
+  "details": "a necklace of dried gall bladders and bear teeth, scars on both forearms",
+  "gear": "a big black iron pot of boiling gall on a chain in his right hand, a bandolier of horn flasks across his chest",
+  "item": "thrown (brew)",
+  "colors": [
+   [
+    "dark umber",
+    "#3a2a20"
+   ],
+   [
+    "gall green",
+    "#7a9a30"
+   ],
+   [
+    "horn",
+    "#c8b890"
+   ]
+  ],
+  "signature": "a boiling iron pot of beast gall swung on a chain and a bear's whole skin as his cloak",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Moon howler",
+  "member": "wild beasts",
+  "people": false,
+  "race": "wolf",
+  "gender": "none",
+  "height_cm": 115,
+  "build": "rangy",
+  "body": "a long-legged black wolf, a lean rangy body, a thick black coat with a pale grey throat, a long brush tail",
+  "face": "a narrow black muzzle, glowing pale amber eyes, tall ears, the throat stretched long",
+  "expression": "an eerie, drawn-out howl, the head thrown back",
+  "archetype_family": "cunning stalker",
+  "twist": "howls from out of sight, and men who hear it forget which way they were walking",
+  "personality": "shy of the fight, never far from it",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a grey crescent of fur on the throat, burrs in the tail",
+  "gear": "its own howl",
+  "item": "natural (maw) · casts from the throat and maw",
+  "colors": [
+   [
+    "black",
+    "#18181a"
+   ],
+   [
+    "slate",
+    "#5a5e62"
+   ],
+   [
+    "moon amber",
+    "#e8b860"
+   ]
+  ],
+  "look": "An eerie, sleek predator with a long, lean silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Grey Watcher",
+  "member": "wild beasts",
+  "people": false,
+  "race": "great horned owl",
+  "gender": "none",
+  "height_cm": 190,
+  "build": "towering",
+  "body": "a colossal great horned owl standing taller than a man, mottled grey and brown plumage, a broad barred chest, huge folded wings, talons like iron hooks gripping the ground",
+  "face": "a round grey facial disc, two tall feathered ear tufts like horns, huge glowing amber eyes, a hooked black beak",
+  "expression": "an unblinking, terrifying stare",
+  "archetype_family": "ancient sovereign",
+  "twist": "has watched the forest from the same dead oak for three hundred years, and men who meet its stare lose the will to lift a sword",
+  "personality": "utterly still, utterly aware",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a few old iron arrowheads caught among the chest feathers, moss on its talons",
+  "gear": "its stare and its great talons",
+  "item": "natural (eyes) · casts from the eyes",
+  "colors": [
+   [
+    "owl grey",
+    "#8a8478"
+   ],
+   [
+    "brown",
+    "#6a4a30"
+   ],
+   [
+    "amber",
+    "#e0a040"
+   ]
+  ],
+  "look": "A majestic, terrifying ancient bird with a tall, horned silhouette and real weight, drawn as seriously as a raid boss; no gore.",
+  "tone": "cool",
+  "signature": "eyes as big as shields under feathered horns, standing taller than a man",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Thunder bison",
+  "member": "wild beasts",
+  "people": false,
+  "race": "bison",
+  "gender": "none",
+  "height_cm": 200,
+  "build": "humped",
+  "body": "a huge wild bison, a towering humped shoulder under a shaggy dark brown mane, a short tan-brown back, heavy forelegs that stamp the ground",
+  "face": "a massive bearded head, short black curved horns, small dark eyes, flared nostrils",
+  "expression": "a bellowing, head-down fury, a forehoof raised to stamp",
+  "archetype_family": "territorial brute",
+  "twist": "stamps until the ground under the whole line shakes and the horses of the baggage train bolt",
+  "personality": "short-sighted, short-fused, impossible to turn",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "burrs and dried mud in the mane, a split hoof",
+  "gear": "its stamping forehooves",
+  "item": "natural (forehooves) · casts from the stamped ground",
+  "colors": [
+   [
+    "dark umber",
+    "#3a2a20"
+   ],
+   [
+    "tan",
+    "#c8a878"
+   ],
+   [
+    "black horn",
+    "#202020"
+   ]
+  ],
+  "look": "A fearsome, massive beast with a huge humped silhouette and convincing weight, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Herd-Lord",
+  "member": "wild beasts",
+  "people": false,
+  "race": "aurochs",
+  "gender": "none",
+  "height_cm": 280,
+  "build": "colossal",
+  "body": "a colossal black aurochs bull, a mountain of shoulder and neck muscle, a short glossy black coat with a pale stripe down the spine, legs like oak trunks",
+  "face": "a huge long head, forward-curving horns spanning a cart's width, their tips pale, small red eyes, a ring of old iron through the nose",
+  "expression": "a majestic, wrathful bellow, the horns lowered at the line",
+  "archetype_family": "ancient sovereign",
+  "twist": "the last of the old wild herds, who trampled the king's hunt and wears the king's hunting ring through its nose",
+  "personality": "proud, wrathful, will not suffer a rival on its plain",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a ring of old iron through the nose, broken lance tips in the shoulder",
+  "gear": "its horns and its stampede-heavy hooves",
+  "item": "natural (horns) · casts from the stamped ground",
+  "colors": [
+   [
+    "aurochs black",
+    "#1a1816"
+   ],
+   [
+    "slate",
+    "#5a5e62"
+   ],
+   [
+    "rust gold",
+    "#b08030"
+   ]
+  ],
+  "look": "A majestic, terrifying colossus with a huge, wide-horned silhouette and real weight, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "horns spanning a cart's width and an iron ring of the king's hunt through its nose",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Evil-eye lynx",
+  "member": "wild beasts",
+  "people": false,
+  "race": "lynx",
+  "gender": "none",
+  "height_cm": 105,
+  "build": "sleek",
+  "body": "a big northern lynx, a thick tawny-grey coat spotted dark, long legs and huge furred paws, a short black-tipped tail",
+  "face": "a broad face with a ruff of side whiskers, tall black ear tufts, piercing glowing amber eyes",
+  "expression": "a cold, fixed stare locked on one target",
+  "archetype_family": "cunning stalker",
+  "twist": "picks one man out of a crowd with its stare and he falls before it moves",
+  "personality": "silent, choosy, never wastes a stare",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a notch in one ear tuft",
+  "gear": "its piercing stare",
+  "item": "natural (eyes) · casts from the eyes",
+  "colors": [
+   [
+    "lynx tan",
+    "#b8a080"
+   ],
+   [
+    "slate",
+    "#5a5e62"
+   ],
+   [
+    "deep amber",
+    "#c88a2a"
+   ]
+  ],
+  "look": "A sleek, deadly hunter with a crisp, elegant silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Ember Tiger",
+  "member": "wild beasts",
+  "people": false,
+  "race": "tiger",
+  "gender": "none",
+  "height_cm": 160,
+  "build": "powerful",
+  "body": "a colossal tiger, longer than a wagon, a deep orange coat with black stripes and a white belly, massive shoulders, a heavy tail",
+  "face": "a broad striped head, a white ruff, glowing amber eyes, long white fangs",
+  "expression": "a majestic, predatory snarl, the eyes fixed on one man",
+  "archetype_family": "apex predator",
+  "twist": "roars once at the hunter it has chosen before the fight begins and kills him first, every time",
+  "personality": "regal, unhurried, merciless",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a torn ear, three pale scars down the flank",
+  "gear": "its roar, loosed at one man",
+  "item": "natural (maw) · casts from the maw",
+  "colors": [
+   [
+    "tiger orange",
+    "#d0702a"
+   ],
+   [
+    "dark umber",
+    "#3a2a20"
+   ],
+   [
+    "white",
+    "#f0ece4"
+   ]
+  ],
+  "look": "A majestic, deadly great cat with a long, powerful silhouette and real anatomy, drawn as seriously as a raid boss; no gore.",
+  "tone": "cool",
+  "signature": "a tiger longer than a wagon, the size no wild cat reaches",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Boar-man tusk-fist",
+  "member": "beast-men",
+  "people": true,
+  "race": "boar-man",
+  "gender": "man",
+  "height_cm": 200,
+  "build": "hunk",
+  "body": "a tall furry anthro boar man, a hunk build, a broad chest and narrow waist, coarse grey-brown bristles with a pale tan chest",
+  "face": "a lean boar's head, a long snout, two short sharp tusks, narrow amber eyes, a black bristle mane tied back",
+  "expression": "a snarling glare, fists raised",
+  "archetype_family": "brute",
+  "twist": "carved his own tusk-knuckles from the tusks of the boar he killed to earn his name",
+  "personality": "wild, quick, eager for close work",
+  "clothing_family": "revealing",
+  "clothes": "a bare chest crossed by one rawhide strap, a wide belt, fitted hide breeches, wrapped shins, bare hoofed feet",
+  "details": "a ring through the snout, amber clay smeared down the arms",
+  "gear": "curved tusk knuckle-guards bound over both fists",
+  "item": "unarmed: the fists glow",
+  "colors": [
+   [
+    "grey brown",
+    "#6a5e50"
+   ],
+   [
+    "tan",
+    "#c8a878"
+   ],
+   [
+    "amber clay",
+    "#d89a40"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Burning Tusk",
+  "member": "wild beasts",
+  "people": false,
+  "race": "boar",
+  "gender": "none",
+  "height_cm": 240,
+  "build": "hulking",
+  "body": "a colossal wild boar, a towering bristled hump, coarse black bristles grizzled red at the ridge, a deep chest and short powerful legs",
+  "face": "a long heavy snout, two enormous curved tusks like sabres, small red eyes, torn ears",
+  "expression": "a savage, foaming charge-stance, the tusks lowered",
+  "archetype_family": "devourer",
+  "twist": "roots up the battlefield dead and the living alike, and its tusks are said to burn what they open",
+  "personality": "maddened, endless, never retreats",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a broken boar-spear lodged in the hump, its crossbar still on",
+  "gear": "its sabre-long tusks",
+  "item": "natural (tusks) · the tusks glow",
+  "colors": [
+   [
+    "boar black",
+    "#1e1a18"
+   ],
+   [
+    "bristle red",
+    "#8a3a24"
+   ],
+   [
+    "ivory",
+    "#e8dcc0"
+   ]
+  ],
+  "look": "A terrifying, massive boar with a bristling, sabre-tusked silhouette and real weight, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "tusks like sabres and a broken boar-spear still in its hump",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Bugling elk",
+  "member": "wild beasts",
+  "people": false,
+  "race": "elk",
+  "gender": "none",
+  "height_cm": 230,
+  "build": "tall",
+  "body": "a bull elk standing tall, a dark brown neck mane, a tan body, long powerful legs, a wide many-tined antler rack",
+  "face": "a long head, dark eyes, the neck stretched and the mouth open to bugle",
+  "expression": "a shrill, rallying bugle, the head raised",
+  "archetype_family": "relentless sentinel",
+  "twist": "bugles over the fight and every beast that hears it fights on with its wounds",
+  "personality": "alert, loud, never leaves the herd",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "strips of velvet hanging from the antler tines",
+  "gear": "its bugle call and its antlers",
+  "item": "natural (throat) · casts from the open mouth",
+  "colors": [
+   [
+    "elk tan",
+    "#b89870"
+   ],
+   [
+    "brown",
+    "#6a4a30"
+   ],
+   [
+    "moss",
+    "#6a7a40"
+   ]
+  ],
+  "look": "A cool, commanding beast with a tall, wide-antlered silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Antler King",
+  "member": "wild beasts",
+  "people": false,
+  "race": "elk",
+  "gender": "none",
+  "height_cm": 320,
+  "build": "towering",
+  "body": "a colossal bull elk, taller than a barn door, a deep chocolate mane down the neck and chest, a pale grey-tan body, a vast antler rack hung with moss and old banners",
+  "face": "a long heavy head, deep dark eyes, a scarred brow",
+  "expression": "a majestic, thundering bugle",
+  "archetype_family": "ancient sovereign",
+  "twist": "wears the torn banners of three hunts tangled in its antlers and calls the forest to war with them",
+  "personality": "stately, fearless, the forest's king",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "torn hunting banners and moss hanging from the antlers, a broken lance haft in the mane",
+  "gear": "its bugle and its banner-hung antlers",
+  "item": "natural (throat) · casts from the open mouth",
+  "colors": [
+   [
+    "chocolate",
+    "#4a3020"
+   ],
+   [
+    "banner red",
+    "#a02a24"
+   ],
+   [
+    "grey tan",
+    "#a8a090"
+   ]
+  ],
+  "look": "A majestic, stunning beast king with a towering, crowned silhouette and real anatomy, drawn as seriously as a raid boss; no gore.",
+  "tone": "cool",
+  "signature": "a vast antler rack hung with the torn banners of the hunts it broke",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Grave raven",
+  "member": "wild beasts",
+  "people": false,
+  "race": "raven",
+  "gender": "none",
+  "height_cm": 110,
+  "build": "spindly",
+  "body": "a raven as big as a man's chest, glossy blue-black feathers, ragged wing edges half spread, grey taloned feet",
+  "face": "a heavy black beak, a shaggy throat ruff, glinting pale grey eyes",
+  "expression": "a harsh, croaking threat, the wings half open",
+  "archetype_family": "devourer",
+  "twist": "perches on the dying and croaks the name of the next to fall",
+  "personality": "patient, mocking, always overhead",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a gold earring caught on its foot, a white feather in one wing",
+  "gear": "its croak and its beak",
+  "item": "natural (beak) · casts from the beak",
+  "colors": [
+   [
+    "raven black",
+    "#141820"
+   ],
+   [
+    "slate",
+    "#5a5e62"
+   ],
+   [
+    "gold",
+    "#c8a040"
+   ]
+  ],
+  "look": "An eerie, sleek bird with a sharp, ragged-winged silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Crow-Queen",
+  "member": "wild beasts",
+  "people": false,
+  "race": "raven",
+  "gender": "none",
+  "height_cm": 200,
+  "build": "towering",
+  "body": "a colossal raven standing taller than a man, wings like black sails half spread, a shaggy ruff of throat feathers, taloned feet gripping a broken cart wheel",
+  "face": "a huge black beak, a crest of long ragged feathers, cold glowing white eyes",
+  "expression": "a terrifying, triumphant croak, the wings spread wide",
+  "archetype_family": "ancient sovereign",
+  "twist": "follows every war, and the soldiers she has cursed see her shadow over their tent the night before",
+  "personality": "old, hungry, delights in the fallen",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a crown of stolen rings and torn gold chain woven into the crest",
+  "gear": "her croak and her beak",
+  "item": "natural (beak) · casts from the beak",
+  "colors": [
+   [
+    "crow black",
+    "#101418"
+   ],
+   [
+    "blood red",
+    "#8a2a20"
+   ],
+   [
+    "white eye",
+    "#e8eef0"
+   ]
+  ],
+  "look": "A terrifying, majestic bird of ill omen with a huge, sail-winged silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a crown of stolen rings and gold chain woven into her crest",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Crownhorn ram",
+  "member": "wild beasts",
+  "people": false,
+  "race": "ram",
+  "gender": "none",
+  "height_cm": 150,
+  "build": "armoured",
+  "body": "a mountain ram as big as a pony, a thick cream fleece on a heavy muscled body, two huge curled horns sweeping round its face like a helm and a shield",
+  "face": "a broad face behind the curled horns, slot-pupilled gold eyes, a hard scarred brow",
+  "expression": "a fierce, head-lowered challenge",
+  "archetype_family": "territorial brute",
+  "twist": "guards the ewes of the high crag and has butted three hunters off the cliff",
+  "personality": "proud, stubborn, fights to the last butt",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "chips and cracks in the horns, a burr-tangled fleece",
+  "gear": "its curled horns as a shield and its hooves",
+  "item": "natural (horns) · shield and strike",
+  "colors": [
+   [
+    "fleece cream",
+    "#e0d4b8"
+   ],
+   [
+    "dark umber",
+    "#3a2a20"
+   ],
+   [
+    "crag blue",
+    "#6a8aa8"
+   ]
+  ],
+  "look": "A fearsome, armoured mountain beast with a strong, curled-horn silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The White Hart",
+  "member": "wild beasts",
+  "people": false,
+  "race": "stag",
+  "gender": "none",
+  "height_cm": 290,
+  "build": "towering",
+  "body": "a colossal pure white stag, a long muscled neck and a deep chest, slender powerful legs, a vast palmate antler rack broad as a tower shield",
+  "face": "a long white head, glowing pale gold eyes, a dark nose, a white mane on the throat",
+  "expression": "a majestic, cold disdain, the antlers lowered like a shield wall",
+  "archetype_family": "ancient sovereign",
+  "twist": "is the beast every king has sworn to hunt, and every king who tried lies under its oak",
+  "personality": "serene, untouchable, merciless to hunters",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a gold hunting collar of a dead king hanging broken from one antler",
+  "gear": "its broad antlers as a shield and its sharp forehooves",
+  "item": "natural (antlers) · shield and strike",
+  "colors": [
+   [
+    "hart white",
+    "#f0eee8"
+   ],
+   [
+    "tan",
+    "#c8a878"
+   ],
+   [
+    "pale gold",
+    "#d8c070"
+   ]
+  ],
+  "look": "A majestic, stunning creature of legend with a tall, crowned silhouette and real anatomy, drawn as seriously as a raid boss; no gore.",
+  "tone": "cool",
+  "signature": "a pure white hide and antlers broad as a tower shield, a dead king's gold collar hanging from them",
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Nordic wolfhound mistress",
+  "member": "beastmasters and hunters",
+  "people": true,
+  "race": "northerner",
+  "heritage": "nordic",
+  "skin": "fair",
+  "gender": "woman",
+  "height_cm": 176,
+  "build": "athletic",
+  "body": "an athletic build, strong shoulders and legs, a narrow waist, fair freckled skin",
+  "face": "A Nordic face, fair freckled skin, broad high cheekbones, pale blue eyes, a strong jaw, long platinum hair in two thick braids",
+  "expression": "a cold, hunting glare",
+  "archetype_family": "cold killer",
+  "twist": "sets her great wolfhound on whoever she points to and never calls it off",
+  "personality": "curt, hard, loyal only to her hound",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted brown hide jerkin laced up the front, a grey wolf-pelt shoulder cape, fitted wool leggings, tall fur-cuffed boots",
+  "details": "a leash chain wrapped round her left wrist, blue woad lines on the chin",
+  "gear": "a short boar spear in her right hand; at her side a huge rough-coated grey wolfhound on a chain",
+  "item": "companion (wolfhound) + point",
+  "colors": [
+   [
+    "slate",
+    "#5a5e62"
+   ],
+   [
+    "platinum",
+    "#e8e4d0"
+   ],
+   [
+    "woad blue",
+    "#3a5a8a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Beasts",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Boar Lord",
+  "member": "beast-men",
+  "people": true,
+  "race": "boar-man",
+  "gender": "man",
+  "height_cm": 250,
+  "build": "musclegut",
+  "body": "a colossal furry anthro boar man, a musclegut build, a thick hard belly over a massive frame, black bristles going silver, a tan chest",
+  "face": "a huge boar's head, long ivory tusks capped in iron, small fierce red eyes, a scarred snout",
+  "expression": "a wrathful, snorting glare",
+  "archetype_family": "brute",
+  "twist": "rules the oak forest with a herd of wild boar that eat what he leaves",
+  "personality": "domineering, greedy, roars at his own herd",
+  "clothing_family": "armored",
+  "clothes": "a breastplate of overlapping boar-hide scales over a bare belly, iron-studded hide pauldrons, fitted hide breeches, iron-shod hooves",
+  "details": "iron caps on his tusks, a crown of acorn-carved bone",
+  "gear": "a long iron-hooked goad in his right hand; at his side a giant black wild boar the height of a man's chest, iron rings on its tusks",
+  "item": "companion (boar) + point (goad)",
+  "colors": [
+   [
+    "boar black",
+    "#221c1a"
+   ],
+   [
+    "blood red",
+    "#8a2a20"
+   ],
+   [
+    "iron",
+    "#6a6c70"
+   ]
+  ],
+  "signature": "a giant iron-ringed boar taller than any wild boar, at his side",
+  "change": ""
+ }
+]

@@ -1,0 +1,1250 @@
+[
+  {
+    "type": "Vampires",
+    "archetype": "Guardian",
+    "rank": "normal",
+    "name": "European house-guard thrall",
+    "member": "thralls",
+    "people": true,
+    "race": "westerner",
+    "gender": "man",
+    "heritage": "european",
+    "skin": "fair",
+    "height_cm": 186,
+    "build": "hunk",
+    "body": "a muscular hunk build, a broad chest and narrow waist, fair skin gone pale, two healed bite marks on the side of the neck",
+    "face": "A European face, fair pallid skin, a high-bridged nose, a strong jaw and glazed eyes with a red glint, dark chestnut hair cropped short",
+    "expression": "a glazed, devoted glare",
+    "archetype_family": "fanatic",
+    "twist": "begs to be bitten again after every fight he survives",
+    "personality": "loyal past reason; stands at the door until he falls",
+    "clothing_family": "uniform, plain",
+    "clothes": "a black velvet livery coat with crimson cuffs over a steel breastplate, black breeches, tall black boots",
+    "details": "two bite scars on the neck, the house's silver bat crest on the coat",
+    "gear": "a tall black kite shield painted with a silver bat and a short spiked mace",
+    "item": "shield + haft",
+    "colors": [
+      [
+        "black velvet",
+        "#1c1418"
+      ],
+      [
+        "steel blue",
+        "#4a6080"
+      ],
+      [
+        "ivory",
+        "#ece3d2"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Guardian",
+    "rank": "boss",
+    "name": "The Iron Count",
+    "member": "vampire nobles",
+    "people": true,
+    "race": "vampire",
+    "gender": "man",
+    "height_cm": 230,
+    "build": "hunk",
+    "body": "a tall powerful vampire man, a broad chest and long arms, deathly pale ivory skin",
+    "face": "a hard aristocratic face, high cheekbones, red eyes, long white fangs, black hair swept back with a widow's peak",
+    "expression": "an imperious, cold contempt",
+    "archetype_family": "tyrant",
+    "twist": "carries his own coffin lid into battle so no one may close it on him",
+    "personality": "proud and immovable; treats every enemy as a trespasser",
+    "clothing_family": "armored",
+    "clothes": "black baroque plate chased with silver over a crimson doublet, a high-collared black cloak lined in crimson",
+    "details": "a silver signet ring, a crimson jewel at the throat of the cloak",
+    "gear": "the black oak lid of his own coffin, bound in tarnished silver, used as a tower shield, and a heavy flanged mace",
+    "item": "shield + haft",
+    "colors": [
+      [
+        "blood crimson",
+        "#8e1b2c"
+      ],
+      [
+        "gold",
+        "#d0a838"
+      ],
+      [
+        "iron",
+        "#4a4c50"
+      ]
+    ],
+    "signature": "his own coffin lid as a shield, carved with his house's arms and bound in silver",
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Heavyweight",
+    "rank": "normal",
+    "name": "Werewolf",
+    "member": "werewolves",
+    "people": true,
+    "race": "werewolf",
+    "gender": "man",
+    "height_cm": 220,
+    "build": "bara",
+    "body": "a hulking bara wolf-man, a massive chest and long heavy arms under shaggy grey-brown fur, huge clawed hands",
+    "face": "a great wolf's head, a long muzzle full of fangs, yellow eyes, ears laid back",
+    "expression": "a slavering, fang-baring snarl",
+    "archetype_family": "savage",
+    "twist": "was the count's huntsman before the count's bite turned him",
+    "personality": "a howling frenzy of claws",
+    "clothing_family": "skimpy",
+    "clothes": "the remains of black velvet breeches cut off at the knee on a heavy leather belt, bare chest",
+    "details": "an iron cuff on one wrist with a dangling house chain, claw scars across the chest",
+    "gear": "his own huge claws",
+    "item": "natural (claws)",
+    "colors": [
+      [
+        "deep plum",
+        "#4a2040"
+      ],
+      [
+        "wolf grey",
+        "#7a7670"
+      ],
+      [
+        "amber",
+        "#d09030"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Heavyweight",
+    "rank": "boss",
+    "name": "The Moon-Gorged",
+    "member": "werewolves",
+    "people": true,
+    "race": "werewolf",
+    "gender": "man",
+    "height_cm": 290,
+    "build": "bara",
+    "body": "a colossal bara wolf-man, a vast chest and arms like tree trunks under black fur streaked with silver, claws like sickles",
+    "face": "a huge black wolf's head, a scarred muzzle, burning red eyes, one ear torn away",
+    "expression": "a thunderous, triumphant roar",
+    "archetype_family": "brute",
+    "twist": "the house keeps him caged in the cellar and lets him out for guests",
+    "personality": "a beast of pure ruin that the nobles barely hold",
+    "clothing_family": "skimpy",
+    "clothes": "a massive iron cage-collar round his neck with a snapped chain hanging from it, a scrap of black hide at the hips on an iron-studded belt",
+    "details": "silver streaks in the fur, old bars burned into the skin of his palms",
+    "gear": "his own sickle claws and the broken chain swinging from his collar",
+    "item": "natural (claws)",
+    "colors": [
+      [
+        "black velvet",
+        "#1c1418"
+      ],
+      [
+        "iron",
+        "#5a5c60"
+      ],
+      [
+        "blood crimson",
+        "#8e1b2c"
+      ]
+    ],
+    "signature": "the house's iron cage-collar still locked on his neck with its snapped chain, the beast they could not keep",
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Rogue",
+    "rank": "normal",
+    "name": "Giant vampire bat",
+    "member": "giant bats",
+    "people": false,
+    "race": "giant bat",
+    "gender": "none",
+    "height_cm": 140,
+    "build": "sleek",
+    "body": "a bat the size of a man, a lean furred body of dusk-brown fur, great leathery wings with hooked thumb claws, long clawed feet",
+    "face": "a sharp fox-like bat face, tall pointed ears, a pug leaf nose, small red eyes, long needle fangs",
+    "expression": "a hissing, predatory snarl",
+    "archetype_family": "apex predator",
+    "twist": "only drinks from the throat, and only from the living",
+    "personality": "swoops, rakes and is gone before the blade turns",
+    "clothing_family": "none",
+    "clothes": "none",
+    "details": "a silver ring through one ear, the house's mark",
+    "gear": "its hooked wing claws and its fangs",
+    "item": "natural (claws ×2)",
+    "colors": [
+      [
+        "deep plum",
+        "#4a2040"
+      ],
+      [
+        "dusk brown",
+        "#6a4a3a"
+      ],
+      [
+        "red",
+        "#e02030"
+      ]
+    ],
+    "look": "A sleek, deadly giant bat, wings half spread, fangs bared",
+    "tone": "cool",
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Rogue",
+    "rank": "boss",
+    "name": "The Velvet Knife",
+    "member": "vampire nobles",
+    "people": true,
+    "race": "vampire",
+    "gender": "man",
+    "height_cm": 210,
+    "build": "lean",
+    "body": "a tall lean vampire man, long hard limbs and a narrow waist, pale ivory skin",
+    "face": "a fine aristocratic face, sharp cheekbones, red eyes under heavy lids, small fangs, long platinum hair tied with a black ribbon",
+    "expression": "a thin, mocking smile showing a fang",
+    "archetype_family": "mocking duelist",
+    "twist": "returns every cut he takes with three",
+    "personality": "languid, teasing and terrifyingly fast",
+    "clothing_family": "non-revealing, body-hugging",
+    "clothes": "a fitted black velvet tailcoat over a crimson waistcoat, a lace cravat, fitted black breeches, polished boots",
+    "details": "a ruby stud in one ear, black lace at the cuffs",
+    "gear": "two long thin stilettos of blackened steel with ruby pommels",
+    "item": "blade ×2",
+    "colors": [
+      [
+        "ivory",
+        "#ece3d2"
+      ],
+      [
+        "black velvet",
+        "#1c1418"
+      ],
+      [
+        "emerald",
+        "#1e6a4a"
+      ]
+    ],
+    "signature": "a pair of heirloom stilettos older than the kingdom, their rubies drunk dark with blood",
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Balanced Fighter",
+    "rank": "normal",
+    "name": "Catkin bitten maid-at-arms",
+    "member": "thralls",
+    "people": true,
+    "race": "catkin",
+    "gender": "woman",
+    "height_cm": 168,
+    "build": "curvy",
+    "body": "a curvy catkin woman, full hips and bust, pale cream skin, a bite mark on her throat",
+    "face": "a pretty sharp face, black cat ears, glazed amber eyes with a red glint, black hair in a neat bun",
+    "expression": "a glazed, devoted glare",
+    "archetype_family": "fanatic",
+    "twist": "serves the wine at dinner and the sabre after it",
+    "personality": "prim, obedient and lethal",
+    "clothing_family": "uniform, body-hugging",
+    "clothes": "a fitted black maid's dress with a white lace apron and collar, a crimson ribbon at the throat, black stockings and boots",
+    "details": "a black cat tail with a crimson bow, two bite marks above the collar",
+    "gear": "a slim curved sabre",
+    "item": "blade",
+    "colors": [
+      [
+        "black velvet",
+        "#1c1418"
+      ],
+      [
+        "white lace",
+        "#f6f2ea"
+      ],
+      [
+        "rose",
+        "#c06080"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Balanced Fighter",
+    "rank": "boss",
+    "name": "The Rapier Duchess",
+    "member": "vampire nobles",
+    "people": true,
+    "race": "vampire",
+    "gender": "woman",
+    "height_cm": 210,
+    "build": "voluptuous",
+    "body": "a tall voluptuous vampire woman, a full bust and wide hips, pale ivory skin",
+    "face": "a cold beautiful face, high cheekbones, red eyes, dark red lips over small fangs, black hair in glossy ringlets",
+    "expression": "a cold, appraising stare",
+    "archetype_family": "cold killer",
+    "twist": "has fought a duel every night for three hundred years and remembers none of them",
+    "personality": "elegant, bored and flawless",
+    "clothing_family": "revealing",
+    "clothes": "a crimson velvet frock coat cut open over a black lace corset, fitted black breeches, thigh-high boots",
+    "details": "a gold-and-ruby choker, black lace gloves",
+    "gear": "a long rapier with a gold swept hilt",
+    "item": "blade",
+    "colors": [
+      [
+        "blood crimson",
+        "#8e1b2c"
+      ],
+      [
+        "gold",
+        "#c8a040"
+      ],
+      [
+        "ivory",
+        "#ece3d2"
+      ]
+    ],
+    "signature": "a rapier with a hilt of gold roses, said to have killed a king",
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Sniper",
+    "rank": "normal",
+    "name": "Slavic gamekeeper thrall",
+    "member": "thralls",
+    "people": true,
+    "race": "northerner",
+    "gender": "woman",
+    "heritage": "slavic",
+    "skin": "pale",
+    "height_cm": 174,
+    "build": "slender",
+    "body": "a slender long-limbed woman, a narrow waist, pale skin, a bite scar on the wrist",
+    "face": "A Slavic face, pale skin, broad high cheekbones, glazed grey eyes with a red glint and a strong chin, strawberry-blonde hair in a long braid",
+    "expression": "a cold, glazed stare down the barrel",
+    "archetype_family": "cold killer",
+    "twist": "hunts the guests who try to leave the manor",
+    "personality": "quiet, obedient and unerring",
+    "clothing_family": "non-revealing, body-hugging",
+    "clothes": "a fitted dark green hunting coat, a crimson neckerchief, fitted breeches and tall boots",
+    "details": "a bite scar on the wrist, the house's silver bat pin on the lapel",
+    "gear": "a long hunting musket with a carved stock and a powder horn",
+    "item": "launcher (musket)",
+    "colors": [
+      [
+        "tarnished silver",
+        "#9ea3a8"
+      ],
+      [
+        "forest green",
+        "#2a4a30"
+      ],
+      [
+        "tan",
+        "#b08a5a"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Sniper",
+    "rank": "boss",
+    "name": "The Huntsman Lord",
+    "member": "vampire nobles",
+    "people": true,
+    "race": "vampire",
+    "gender": "man",
+    "height_cm": 215,
+    "build": "lean",
+    "body": "a tall lean vampire man, long wiry limbs, pale ivory skin",
+    "face": "a gaunt aristocratic face, a hawk nose, red eyes, long fangs, silver hair to the shoulders",
+    "expression": "a sadistic, hungry stare",
+    "archetype_family": "sadist",
+    "twist": "lets his quarry run until dawn is an hour away",
+    "personality": "a sportsman of murder; savours the chase",
+    "clothing_family": "non-revealing, body-hugging",
+    "clothes": "a long black hunting coat with crimson facings, a high collar, fitted breeches, tall boots",
+    "details": "a necklace of hunting trophies in silver, a ruby ring",
+    "gear": "a long hunting rifle chased in silver with a ruby set in the sight",
+    "item": "launcher (musket)",
+    "colors": [
+      [
+        "black velvet",
+        "#1c1418"
+      ],
+      [
+        "hunter green",
+        "#2a5a3a"
+      ],
+      [
+        "gold",
+        "#c8a040"
+      ]
+    ],
+    "signature": "a hunting gun as long as he is tall, chased in silver, a ruby for its sight",
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Shooter",
+    "rank": "normal",
+    "name": "Chinese pocket-pistol thrall",
+    "member": "thralls",
+    "people": true,
+    "race": "easterner",
+    "gender": "woman",
+    "heritage": "chinese",
+    "skin": "pale",
+    "height_cm": 165,
+    "build": "slender",
+    "body": "a slender woman, a narrow waist and long legs, pale skin, two bite marks at the collarbone",
+    "face": "A Chinese face, pale skin, a fine oval face, glazed dark eyes with a red glint and red lips, black hair in a high bun with a crimson pin",
+    "expression": "a hollow, glazed stare",
+    "archetype_family": "hollow puppet",
+    "twist": "was the countess's courtesan and now fires on her nod",
+    "personality": "empty, graceful and quick",
+    "clothing_family": "revealing",
+    "clothes": "a black silk qipao embroidered with crimson bats, slit to the hip, black heeled boots",
+    "details": "two bite marks at the collarbone, a jade bangle",
+    "gear": "a pair of ornate pocket pistols with ivory grips",
+    "item": "launcher ×2 (pistols)",
+    "colors": [
+      [
+        "deep plum",
+        "#4a2040"
+      ],
+      [
+        "jade",
+        "#4a9a7a"
+      ],
+      [
+        "ivory",
+        "#ece3d2"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Shooter",
+    "rank": "boss",
+    "name": "The Duelling Widow",
+    "member": "vampire nobles",
+    "people": true,
+    "race": "vampire",
+    "gender": "woman",
+    "height_cm": 205,
+    "build": "curvy",
+    "body": "a tall curvy vampire woman, full hips and a narrow waist, pale ivory skin",
+    "face": "a sharp beautiful face, red eyes behind a black lace veil, small fangs, auburn hair pinned high",
+    "expression": "a cruel smirk under the veil",
+    "archetype_family": "mocking duelist",
+    "twist": "shot all seven of her husbands and wears black for none of them",
+    "personality": "witty, cruel and quick on the trigger",
+    "clothing_family": "costume",
+    "clothes": "a black silk mourning gown with a low neck, a black lace veil from a small hat, long black gloves",
+    "details": "a jet mourning brooch, seven gold rings",
+    "gear": "a brace of four duelling pistols in a velvet bandolier, one in each hand",
+    "item": "launcher ×2 (pistols)",
+    "colors": [
+      [
+        "black velvet",
+        "#1c1418"
+      ],
+      [
+        "ivory",
+        "#ece3d2"
+      ],
+      [
+        "wine",
+        "#6a1a30"
+      ]
+    ],
+    "signature": "four silver-chased duelling pistols, one for each of her favourite husbands",
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Thrower",
+    "rank": "normal",
+    "name": "Orc groundskeeper thrall",
+    "member": "thralls",
+    "people": true,
+    "race": "orc",
+    "gender": "man",
+    "height_cm": 192,
+    "build": "hunk",
+    "body": "a muscular orc hunk, a broad chest and thick arms, grey-green skin gone pale, bite scars on the forearm",
+    "face": "a rugged orc face, grey-green skin, short tusks, glazed red-glinting eyes, a black braid",
+    "expression": "a flat, glazed glare",
+    "archetype_family": "butcher",
+    "twist": "buries what the masters leave and keeps the axes sharp for more",
+    "personality": "silent, steady and grim",
+    "clothing_family": "non-revealing, plain",
+    "clothes": "a black leather apron over a rolled-sleeve grey shirt, black breeches, heavy boots",
+    "details": "bite scars on the forearm, a ring of iron keys to the crypts",
+    "gear": "a belt of short hand axes, one raised to throw",
+    "item": "thrown (hand axe)",
+    "colors": [
+      [
+        "blood crimson",
+        "#8e1b2c"
+      ],
+      [
+        "leather brown",
+        "#6a4a30"
+      ],
+      [
+        "steel",
+        "#8a9098"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Thrower",
+    "rank": "boss",
+    "name": "The Grave-Hurler",
+    "member": "werewolves",
+    "people": true,
+    "race": "werewolf",
+    "gender": "man",
+    "height_cm": 270,
+    "build": "bara",
+    "body": "a towering bara wolf-man, a huge chest and arms under grey fur crusted with grave dirt",
+    "face": "a heavy grey wolf's head, a broad scarred muzzle, pale yellow eyes, fangs like daggers",
+    "expression": "a savage, roaring snarl",
+    "archetype_family": "savage",
+    "twist": "tears up the headstones of the house's own dead to throw",
+    "personality": "a raging thing of the graveyard",
+    "clothing_family": "skimpy",
+    "clothes": "a scrap of black velvet knotted at the hips, an iron band round one arm",
+    "details": "grave dirt in the fur, a broken iron manacle on one wrist",
+    "gear": "a carved gravestone held up in one paw to throw, a second under his arm",
+    "item": "thrown (gravestone)",
+    "colors": [
+      [
+        "tarnished silver",
+        "#9ea3a8"
+      ],
+      [
+        "moss",
+        "#4a5a3a"
+      ],
+      [
+        "black",
+        "#121012"
+      ]
+    ],
+    "signature": "a whole carved gravestone thrown like a stone, and another ready under his arm",
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Alchemist",
+    "rank": "normal",
+    "name": "Mediterranean apothecary thrall",
+    "member": "thralls",
+    "people": true,
+    "race": "southerner",
+    "gender": "woman",
+    "heritage": "mediterranean",
+    "skin": "olive",
+    "height_cm": 168,
+    "build": "curvy",
+    "body": "a curvy woman, full hips and bust, olive skin gone sallow, a bite mark on the neck",
+    "face": "A Mediterranean face, olive skin, a straight nose, dark heavy-lashed eyes with a red glint and full lips, black curls pinned up",
+    "expression": "a hollow, glazed stare",
+    "archetype_family": "hollow puppet",
+    "twist": "bottles the masters' leftovers and throws them back at the living",
+    "personality": "absent, careful and obedient",
+    "clothing_family": "non-revealing, plain",
+    "clothes": "a long plum work gown with rolled sleeves, a black apron with vial loops, a crimson neckerchief",
+    "details": "a bite mark on the neck, stained fingertips",
+    "gear": "stoppered glass vials of black blood, one raised to throw",
+    "item": "thrown (vial)",
+    "colors": [
+      [
+        "deep plum",
+        "#4a2040"
+      ],
+      [
+        "ochre",
+        "#c08a3a"
+      ],
+      [
+        "cream",
+        "#efe4cc"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Alchemist",
+    "rank": "boss",
+    "name": "The Blood Distiller",
+    "member": "vampire nobles",
+    "people": true,
+    "race": "vampire",
+    "gender": "woman",
+    "height_cm": 212,
+    "build": "slender",
+    "body": "a tall slender vampire woman, a long neck and narrow waist, pale ivory skin",
+    "face": "a sharp clever face, red eyes behind gold spectacles, small fangs, silver-white hair in a severe braid",
+    "expression": "a sadistic, clinical stare",
+    "archetype_family": "sadist",
+    "twist": "distils the blood of her enemies and makes them watch her taste it",
+    "personality": "precise, curious and pitiless",
+    "clothing_family": "non-revealing, body-hugging",
+    "clothes": "a fitted crimson high-collared coat to the knee, a black leather corset belt with crystal loops, fitted black breeches, boots",
+    "details": "gold spectacles, crystal vials hung on a chain at her hip",
+    "gear": "a crystal decanter of boiling blood held up to throw, and a belt of smaller crystal vials",
+    "item": "thrown (decanter)",
+    "colors": [
+      [
+        "blood crimson",
+        "#8e1b2c"
+      ],
+      [
+        "crystal blue",
+        "#a8d0e8"
+      ],
+      [
+        "black",
+        "#141014"
+      ]
+    ],
+    "signature": "a crystal decanter as big as a skull, full of distilled blood that has never cooled",
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Hexer",
+    "rank": "normal",
+    "name": "Pale screech-bat",
+    "member": "giant bats",
+    "people": false,
+    "race": "giant bat",
+    "gender": "none",
+    "height_cm": 150,
+    "build": "lithe",
+    "body": "a pale albino bat as tall as a man, thin white fur, wide translucent pink wings, long clawed feet",
+    "face": "a wrinkled leaf-nosed face, enormous ribbed ears, tiny pink-red eyes, a gaping fanged mouth",
+    "expression": "an eerie, open-mouthed shriek",
+    "archetype_family": "cunning stalker",
+    "twist": "screams so high the ears bleed before anyone hears it",
+    "personality": "clings to the rafters, shrieks and drops",
+    "clothing_family": "none",
+    "clothes": "none",
+    "details": "veins showing through the pale wings, a silver band on one claw",
+    "gear": "its shrieking mouth and vast ears",
+    "item": "natural (maw) · casts from the maw",
+    "colors": [
+      [
+        "ivory",
+        "#ece3d2"
+      ],
+      [
+        "pink",
+        "#e0a0b0"
+      ],
+      [
+        "grey",
+        "#6a6a6a"
+      ]
+    ],
+    "look": "An eerie albino bat, vast ears and pale veined wings, terrifying when it shrieks",
+    "tone": "fearsome",
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Hexer",
+    "rank": "boss",
+    "name": "The Lady of Fans",
+    "member": "vampire nobles",
+    "people": true,
+    "race": "vampire",
+    "gender": "woman",
+    "height_cm": 210,
+    "build": "slender",
+    "body": "a tall slender vampire woman, a long neck and narrow waist, pale ivory skin",
+    "face": "a cool elegant face, red eyes peering over the fan's edge, small fangs, lilac-grey hair piled high with jet pins",
+    "expression": "a scheming stare over the fan",
+    "archetype_family": "schemer",
+    "twist": "has ruined every court she has danced at with one flick",
+    "personality": "graceful, whispering and venomous",
+    "clothing_family": "costume",
+    "clothes": "a black court gown with wide panniers, a plunging lace front, long lilac gloves",
+    "details": "jet pins in the hair, a beauty mark painted at the eye",
+    "gear": "a large black lace fan on ribs of carved bone",
+    "item": "focus (fan) · casts from the fan",
+    "colors": [
+      [
+        "black velvet",
+        "#1c1418"
+      ],
+      [
+        "lilac",
+        "#a888c8"
+      ],
+      [
+        "tarnished silver",
+        "#9ea3a8"
+      ]
+    ],
+    "signature": "a court fan of black lace as wide as her shoulders, its bone ribs carved from rivals",
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Area Damage Wizard",
+    "rank": "normal",
+    "name": "Belfry bat",
+    "member": "giant bats",
+    "people": false,
+    "race": "giant bat",
+    "gender": "none",
+    "height_cm": 160,
+    "build": "hulking",
+    "body": "a heavy bat larger than a man, a deep chest of black-brown fur, huge ragged-edged wings spread wide, thick clawed feet",
+    "face": "a broad blunt bat face, a crumpled snout, short ears, red eyes, a wide maw of fangs",
+    "expression": "a terrifying, wide-jawed scream",
+    "archetype_family": "devourer",
+    "twist": "nests in the chapel bell and screams on every hour",
+    "personality": "beats its wings over the whole squad and screams them down",
+    "clothing_family": "none",
+    "clothes": "none",
+    "details": "old scars through the wings, a rusted bell clapper caught in its fur",
+    "gear": "its screaming maw and beating wings",
+    "item": "natural (maw) · casts from the maw",
+    "colors": [
+      [
+        "black velvet",
+        "#1c1418"
+      ],
+      [
+        "rust brown",
+        "#7a3a20"
+      ],
+      [
+        "red",
+        "#c02030"
+      ]
+    ],
+    "look": "A terrifying giant bat, a heavy-bodied night beast with vast wings and a screaming maw",
+    "tone": "fearsome",
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Area Damage Wizard",
+    "rank": "boss",
+    "name": "The Chalice Prince",
+    "member": "vampire nobles",
+    "people": true,
+    "race": "vampire",
+    "gender": "man",
+    "height_cm": 230,
+    "build": "hunk",
+    "body": "a tall muscular vampire man, a broad chest and strong arms, pale ivory skin",
+    "face": "a handsome cruel face, a strong jaw, red eyes, long fangs, dark gold hair to the shoulders",
+    "expression": "an exultant, greedy stare",
+    "archetype_family": "glutton for power",
+    "twist": "drank his own sire dry to take his seat",
+    "personality": "grand, hungry and certain he deserves all of it",
+    "clothing_family": "revealing",
+    "clothes": "a long crimson velvet robe open over his bare chest, a gold chain collar, fitted black breeches, boots",
+    "details": "a gold chain of rubies across the chest, rings on every finger",
+    "gear": "a great golden chalice brimming with blood, held up in one hand",
+    "item": "focus (chalice) · casts from the chalice",
+    "colors": [
+      [
+        "gold",
+        "#d8b040"
+      ],
+      [
+        "blood crimson",
+        "#8e1b2c"
+      ],
+      [
+        "white",
+        "#f4f0ea"
+      ]
+    ],
+    "signature": "a golden chalice as big as a helm that is never empty",
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Single Target Wizard",
+    "rank": "normal",
+    "name": "Ruby-wand vampire",
+    "member": "vampire nobles",
+    "people": true,
+    "race": "vampire",
+    "gender": "man",
+    "height_cm": 182,
+    "build": "slender",
+    "body": "a slender vampire man, long limbs and a narrow waist, pale ivory skin",
+    "face": "a fine aristocratic face, red eyes, small fangs, black hair in soft curls",
+    "expression": "a cold, disdainful stare",
+    "archetype_family": "cold killer",
+    "twist": "points the wand once and walks away before the body falls",
+    "personality": "aloof, polite and lethal",
+    "clothing_family": "non-revealing, body-hugging",
+    "clothes": "a fitted plum velvet frock coat, a black silk waistcoat, a white lace cravat, fitted black trousers",
+    "details": "a ruby cravat pin, black leather gloves",
+    "gear": "a slim wand of black bone capped with a large ruby",
+    "item": "focus (wand) · casts from the ruby",
+    "colors": [
+      [
+        "black velvet",
+        "#1c1418"
+      ],
+      [
+        "ruby",
+        "#b01030"
+      ],
+      [
+        "silver",
+        "#c8ccd0"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Single Target Wizard",
+    "rank": "boss",
+    "name": "The Ruby Margravine",
+    "member": "vampire nobles",
+    "people": true,
+    "race": "vampire",
+    "gender": "woman",
+    "height_cm": 212,
+    "build": "curvy",
+    "body": "a tall curvy vampire woman, full hips and bust, pale ivory skin",
+    "face": "a proud striking face, red eyes, red lips over long fangs, deep plum hair coiled in a crown",
+    "expression": "an imperious, wrathful glare",
+    "archetype_family": "tyrant",
+    "twist": "has the village bled once a year to keep the ruby full",
+    "personality": "absolute and cruel; her word is the law of the valley",
+    "clothing_family": "costume",
+    "clothes": "a deep plum velvet gown with a high standing lace collar and a plunging front, a gold-embroidered train",
+    "details": "a crown of rubies, gold rings on every finger",
+    "gear": "a tall staff of black wood topped with a ruby as big as a fist",
+    "item": "focus (staff) · casts from the ruby",
+    "colors": [
+      [
+        "deep plum",
+        "#4a2040"
+      ],
+      [
+        "ruby",
+        "#c01838"
+      ],
+      [
+        "gold",
+        "#c8a040"
+      ]
+    ],
+    "signature": "a ruby the size of a heart atop her staff, full of the valley's blood",
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Frontline Mage",
+    "rank": "normal",
+    "name": "Dragonkin blood-sworn glaive",
+    "member": "thralls",
+    "people": true,
+    "race": "dragonkin",
+    "gender": "man",
+    "height_cm": 192,
+    "build": "hunk",
+    "body": "a tall muscular dragonkin man, a broad chest under dark bronze scales gone dull and grey, a bite scar at the throat",
+    "face": "a strong dragon's head, swept-back horns, glazed red-glinting eyes, a short frill",
+    "expression": "a glazed, fanatic's glare",
+    "archetype_family": "fanatic",
+    "twist": "swore his blood to the house in exchange for a single taste",
+    "personality": "proud and devoted; fights in front of his master",
+    "clothing_family": "military",
+    "clothes": "a black velvet military coat with crimson facings and silver frogging, a crimson sash, fitted black breeches, tall boots",
+    "details": "a bite scar at the throat, the house's silver bat on the collar",
+    "gear": "a long glaive with a crimson-lacquered blade",
+    "item": "haft: the glaive blade glows",
+    "colors": [
+      [
+        "blood crimson",
+        "#8e1b2c"
+      ],
+      [
+        "bronze",
+        "#9a6a30"
+      ],
+      [
+        "slate",
+        "#3a4450"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Frontline Mage",
+    "rank": "boss",
+    "name": "The Crimson Glaive",
+    "member": "vampire nobles",
+    "people": true,
+    "race": "vampire",
+    "gender": "man",
+    "height_cm": 232,
+    "build": "hunk",
+    "body": "a tall powerful vampire man, a broad chest and heavy shoulders, pale ivory skin",
+    "face": "a harsh handsome face, a scar through one brow, red eyes, long fangs, black hair cropped short",
+    "expression": "a wrathful, bloodthirsty glare",
+    "archetype_family": "butcher",
+    "twist": "fought in a war that ended four centuries ago and never stopped",
+    "personality": "a soldier who loves the work far too much",
+    "clothing_family": "armored",
+    "clothes": "a black steel cuirass and pauldrons over a crimson coat with long tails, black greaves",
+    "details": "old war medals pinned to the coat, a scar through the brow",
+    "gear": "a great glaive with a long crimson blade of blood-glass",
+    "item": "haft: the glaive blade glows",
+    "colors": [
+      [
+        "black velvet",
+        "#1c1418"
+      ],
+      [
+        "crimson",
+        "#b01828"
+      ],
+      [
+        "steel",
+        "#7a8088"
+      ]
+    ],
+    "signature": "a glaive blade forged from blood turned to glass, as long as a man's arm",
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Support Mage",
+    "rank": "normal",
+    "name": "Elf thrall violinist",
+    "member": "thralls",
+    "people": true,
+    "race": "elf",
+    "gender": "man",
+    "height_cm": 182,
+    "build": "slender",
+    "body": "a slender elf man, long fingers and a narrow waist, pale skin, a bite mark at the wrist",
+    "face": "a fine elven face, long pointed ears, glazed violet eyes with a red glint, long black hair tied back",
+    "expression": "a hollow, glazed stare",
+    "archetype_family": "hollow puppet",
+    "twist": "has played the same waltz for forty years and cannot stop",
+    "personality": "absent and tireless; only the music lives",
+    "clothing_family": "uniform, plain",
+    "clothes": "a black musician's tailcoat over a white shirt, a crimson cravat, black breeches and shoes",
+    "details": "a bite mark at the wrist, calluses on the fingertips",
+    "gear": "a violin and bow",
+    "item": "focus (violin) · casts from the strings",
+    "colors": [
+      [
+        "ivory",
+        "#ece3d2"
+      ],
+      [
+        "midnight blue",
+        "#1a2040"
+      ],
+      [
+        "tarnished silver",
+        "#9ea3a8"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Support Mage",
+    "rank": "boss",
+    "name": "The Night Maestra",
+    "member": "vampire nobles",
+    "people": true,
+    "race": "vampire",
+    "gender": "woman",
+    "height_cm": 212,
+    "build": "voluptuous",
+    "body": "a tall voluptuous vampire woman, a full bust and wide hips, pale ivory skin",
+    "face": "a dramatic beautiful face, red eyes, dark lips over fangs, long black hair falling loose to the hips",
+    "expression": "a commanding, exalted stare",
+    "archetype_family": "tyrant",
+    "twist": "her whole household dances to her playing until they drop",
+    "personality": "passionate, imperious and merciless",
+    "clothing_family": "revealing",
+    "clothes": "a deep plum velvet gown cut low and open at the back, long black lace sleeves, a high lace collar",
+    "details": "a necklace of black pearls, silver rings",
+    "gear": "a black violin strung with silver and a long bow",
+    "item": "focus (violin) · casts from the strings",
+    "colors": [
+      [
+        "deep plum",
+        "#4a2040"
+      ],
+      [
+        "black",
+        "#0e0c0e"
+      ],
+      [
+        "pearl",
+        "#f0eef0"
+      ]
+    ],
+    "signature": "a black violin carved from a coffin, strung with the silver hair of her first lover",
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Witch",
+    "rank": "normal",
+    "name": "Black-rose vampire",
+    "member": "vampire nobles",
+    "people": true,
+    "race": "vampire",
+    "gender": "woman",
+    "height_cm": 175,
+    "build": "voluptuous",
+    "body": "a voluptuous vampire woman, a full bust and wide hips, pale ivory skin",
+    "face": "a sultry face, red eyes, red-painted lips over small fangs, dark auburn hair in loose waves",
+    "expression": "a cruel, red-lipped smile",
+    "archetype_family": "sadist",
+    "twist": "pricks her finger on the thorns and the curse bleeds into her target",
+    "personality": "languid, playful and vicious",
+    "clothing_family": "revealing",
+    "clothes": "a black velvet gown with a deep neckline and a slit to the hip, a corset bodice, black lace gloves",
+    "details": "a black rose pinned in her hair, a ruby drop earring",
+    "gear": "a single long-stemmed black rose with thorns",
+    "item": "focus (rose) · casts from the rose",
+    "colors": [
+      [
+        "black velvet",
+        "#1c1418"
+      ],
+      [
+        "violet",
+        "#5a2a8a"
+      ],
+      [
+        "rose",
+        "#d05070"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Witch",
+    "rank": "boss",
+    "name": "The Thorn Bride",
+    "member": "vampire nobles",
+    "people": true,
+    "race": "vampire",
+    "gender": "woman",
+    "height_cm": 212,
+    "build": "curvy",
+    "body": "a tall curvy vampire woman, full hips and a narrow waist, pale ivory skin",
+    "face": "a haunting beautiful face, red eyes, pale lips over long fangs, white-blonde hair under a black lace veil",
+    "expression": "a sadistic, hungry stare through the veil",
+    "archetype_family": "sadist",
+    "twist": "has been a bride a hundred times and a widow the same night each time",
+    "personality": "dreamy, possessive and cruel",
+    "clothing_family": "costume",
+    "clothes": "a black lace wedding gown with a corset bodice and a long train, a black lace veil, long gloves",
+    "details": "thorned vines wound round her arms, a ring on every finger",
+    "gear": "a bridal bouquet of black thorned roses",
+    "item": "focus (bouquet) · casts from the roses",
+    "colors": [
+      [
+        "deep plum",
+        "#4a2040"
+      ],
+      [
+        "thorn green",
+        "#3a6a30"
+      ],
+      [
+        "pale rose",
+        "#e8b8c0"
+      ]
+    ],
+    "signature": "a black bridal train of lace and thorns and a bouquet that has bled a hundred grooms",
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Paladin",
+    "rank": "normal",
+    "name": "Roman blood-oath knight",
+    "member": "thralls",
+    "people": true,
+    "race": "westerner",
+    "gender": "man",
+    "heritage": "roman",
+    "skin": "fair",
+    "height_cm": 186,
+    "build": "bara",
+    "body": "a heavy bara build, a thick chest and arms, fair skin gone pale, a bite scar at the neck",
+    "face": "A Roman face, fair pallid skin, a strong aquiline nose, a heavy jaw and glazed dark eyes with a red glint, black hair cropped close",
+    "expression": "a fanatic's glazed, fixed glare",
+    "archetype_family": "fanatic",
+    "twist": "drinks from the master's wrist each dawn to keep his oath",
+    "personality": "stern, devoted and immovable",
+    "clothing_family": "armored",
+    "clothes": "black steel plate with crimson enamel trim, a crimson surcoat with the silver bat, a black cloak",
+    "details": "a bite scar at the neck, a silver bat on the surcoat",
+    "gear": "a crimson heater shield with a silver bat and a longsword with a bat-wing crossguard",
+    "item": "shield + blade",
+    "colors": [
+      [
+        "tarnished silver",
+        "#9ea3a8"
+      ],
+      [
+        "blood crimson",
+        "#8e1b2c"
+      ],
+      [
+        "navy",
+        "#1a2a4a"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Paladin",
+    "rank": "boss",
+    "name": "The Blood Knight",
+    "member": "vampire nobles",
+    "people": true,
+    "race": "vampire",
+    "gender": "man",
+    "height_cm": 235,
+    "build": "hunk",
+    "body": "a towering muscular vampire man, a broad chest and long arms, pale ivory skin",
+    "face": "a stern noble face, a square jaw, red eyes, long fangs, silver-white hair tied back",
+    "expression": "a proud, contemptuous glare",
+    "archetype_family": "tyrant",
+    "twist": "heals from every wound by drinking from his own knights",
+    "personality": "honour-bound to nothing but the house",
+    "clothing_family": "armored",
+    "clothes": "full black plate with crimson enamel and gold edges, a winged black helm carried at his side, a long crimson cloak",
+    "details": "a gold bat crest on the breastplate, a ruby in the pommel of his hammer",
+    "gear": "a great crimson shield with a gold bat and a long-hafted warhammer",
+    "item": "shield + haft",
+    "colors": [
+      [
+        "black velvet",
+        "#1c1418"
+      ],
+      [
+        "blood crimson",
+        "#8e1b2c"
+      ],
+      [
+        "gold",
+        "#b89030"
+      ]
+    ],
+    "signature": "a black helm with bat wings of gold and a shield as tall as he is",
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Animal Master",
+    "rank": "normal",
+    "name": "Bat-keeper countess",
+    "member": "vampire nobles",
+    "people": true,
+    "race": "vampire",
+    "gender": "woman",
+    "height_cm": 170,
+    "build": "slender",
+    "body": "a slender vampire woman, a narrow waist and long legs, pale ivory skin",
+    "face": "a sharp pretty face, red eyes, small fangs, sleek black hair in a long tail",
+    "expression": "a cruel, imperious stare",
+    "archetype_family": "sadist",
+    "twist": "lets the bat feed first and takes what is left",
+    "personality": "cold, spoiled and cruel",
+    "clothing_family": "non-revealing, body-hugging",
+    "clothes": "a fitted black velvet coat with a high collar, a crimson corset over it, fitted breeches and tall boots, black lace gloves",
+    "details": "a silver bat brooch, a ring of black pearls",
+    "gear": "a giant bat the size of a great cat on a silver chain held in her fist, wings half open, and a slim silver-hilted dagger",
+    "item": "companion (giant bat) + point",
+    "colors": [
+      [
+        "deep plum",
+        "#4a2040"
+      ],
+      [
+        "silver",
+        "#c0c4c8"
+      ],
+      [
+        "teal",
+        "#2a6a70"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Vampires",
+    "archetype": "Animal Master",
+    "rank": "boss",
+    "name": "The Lord of the Belfry",
+    "member": "vampire nobles",
+    "people": true,
+    "race": "vampire",
+    "gender": "man",
+    "height_cm": 222,
+    "build": "lean",
+    "body": "a tall lean vampire man, long wiry limbs, pale ivory skin",
+    "face": "a gaunt ancient face, a hooked nose, red eyes, long fangs, long silver hair",
+    "expression": "a triumphant, imperious stare",
+    "archetype_family": "tyrant",
+    "twist": "has fed the bat for a thousand years until it outgrew the tower",
+    "personality": "ancient, proud and utterly cold",
+    "clothing_family": "costume",
+    "clothes": "a long black high-collared cloak lined with crimson over a black velvet doublet, fitted breeches, tall boots",
+    "details": "a crown-like silver circlet, rings with bat sigils",
+    "gear": "a monstrous bat towering behind him with wings wider than a cart, and a long iron crook",
+    "item": "companion (giant bat) + point",
+    "colors": [
+      [
+        "black velvet",
+        "#1c1418"
+      ],
+      [
+        "burgundy",
+        "#6a1020"
+      ],
+      [
+        "pale gold",
+        "#e0c880"
+      ]
+    ],
+    "signature": "a monstrous bat grown taller than the tower it roosts in, wings spread wider than a cart",
+    "change": ""
+  }
+]

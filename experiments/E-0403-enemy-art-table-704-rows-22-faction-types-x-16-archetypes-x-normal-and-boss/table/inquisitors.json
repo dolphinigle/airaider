@@ -1,0 +1,1264 @@
+[
+ {
+  "type": "Inquisitors",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Shield brother",
+  "member": "knights",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 190,
+  "build": "hunk",
+  "body": "a tall hunk build: broad shoulders, a strong chest, a narrow waist, fair skin",
+  "face": "a Nordic face: fair ruddy skin, a square jaw, short ash-blond hair, a close-cut ash-blond beard, pale blue eyes, broad high cheekbones",
+  "expression": "a stern, unyielding glare over the shield",
+  "archetype_family": "zealot",
+  "twist": "will hold the line for the pyre until the last heretic is tied to it",
+  "personality": "steady, stern, loyal to the order past all mercy",
+  "clothing_family": "armored",
+  "clothes": "a white surcoat with a crimson border over chain mail, a gold sun disc on the chest, steel pauldrons and vambraces, a brown belt with nothing hanging from it, mail chausses, steel-capped boots",
+  "details": "a small gold sun pin at the collar, a thin scar on the chin",
+  "gear": "a tall white kite shield painted with a gold sun on his left arm, and a steel flanged mace in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "white surcoat",
+    "#f2efe6"
+   ],
+   [
+    "mail grey",
+    "#6a6e74"
+   ],
+   [
+    "sun gold",
+    "#e0b030"
+   ]
+  ],
+  "change": "kept (the E-0401 spec); member knights; a hostile expression added"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Wall of Saints",
+  "member": "knights",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 250,
+  "build": "bear",
+  "body": "a towering bear build: huge and heavy, a thick barrel chest and belly, massive scaled arms, a thick dragon tail, ivory-white scales",
+  "face": "a dragonkin face: a strong scaled snout with ivory-white scales, a lighter cream jaw and throat, two swept-back gold horns, cold amber eyes, a short white crest of head hair tied back",
+  "expression": "a cold, immovable stare down at the heretics, the jaw set",
+  "archetype_family": "fanatic",
+  "twist": "carries the bones of the order's martyrs in his shield and means to add the squad's to them",
+  "personality": "patient, unshakable, deaf to every plea; hums the pyre hymn as he advances",
+  "clothing_family": "armored",
+  "clothes": "white plate armour chased with gold, a crimson tabard to the knees, a gold sun on the breastplate, scaled clawed hands, armoured greaves over scaled feet",
+  "details": "a string of small gold bells on one horn, a gold ring on the tail",
+  "gear": "a huge tower shield shaped like a cathedral door with small gold relic boxes set into its face on his left arm, and a heavy gold warhammer in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "ivory white",
+    "#ece6d6"
+   ],
+   [
+    "gold trim",
+    "#c9a13b"
+   ],
+   [
+    "amber",
+    "#d88a2a"
+   ]
+  ],
+  "signature": "a tower shield shaped like a cathedral door, set with relic boxes",
+  "change": "kept (the E-0401 spec); the personality made hostile (was kind to the weak)"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Headsman flagellant",
+  "member": "flagellants",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 195,
+  "build": "bara",
+  "body": "a bara build: a massive bare chest and shoulders, thick arms, a heavy waist, fair skin, the back crossed with scourge welts",
+  "face": "a European face: fair skin, a heavy brow, deep-set grey eyes, a broken nose, a thick brown beard; the head under a crimson hood",
+  "expression": "a dull, merciless stare through the hood",
+  "archetype_family": "butcher",
+  "twist": "scourges his own back each night for the heads he took that day, and takes more the next",
+  "personality": "silent, heavy, swings without hurry",
+  "clothing_family": "revealing",
+  "clothes": "a crimson hood over the head and shoulders, bare chest and back, a long brown leather apron, a rope belt, heavy brown trousers, bare feet",
+  "details": "scourge welts across the back, a wax-sealed scroll of names tied to the apron",
+  "gear": "a long headsman's axe with a broad crescent blade, held in both hands",
+  "item": "haft: the axe head",
+  "colors": [
+   [
+    "crimson hood",
+    "#9e1f2a"
+   ],
+   [
+    "wax-seal brown",
+    "#7a6248"
+   ],
+   [
+    "bone",
+    "#e0d8c4"
+   ]
+  ],
+  "change": "member flagellants (bare scourged back); the axe in both hands, not over the shoulder (D-0586); was \"Headsman Acolyte\""
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Lord Executioner",
+  "member": "inquisitors",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 255,
+  "build": "musclegut",
+  "body": "a colossal musclegut build: a huge round belly over a massively muscled frame, enormous arms, dark olive-green skin",
+  "face": "a heavy orc face: dark olive-green skin, two thick tusks, a broad nose, small red eyes behind a gilt half-mask, a shaved head",
+  "expression": "a slow, relishing glare behind the gilt mask",
+  "archetype_family": "sadist",
+  "twist": "has taken the head of every heretic the order ever condemned and keeps their names stitched in his mantle",
+  "personality": "ceremonious, patient, enjoys the wait before the blow",
+  "clothing_family": "revealing",
+  "clothes": "a long crimson mantle over the bare chest and belly, a wide gold-studded belt, heavy black trousers, iron-shod boots",
+  "details": "thousands of names stitched in gold thread inside the mantle, a gilt half-mask",
+  "gear": "a great executioner's axe with a blade the size of a door, held in both hands",
+  "item": "haft: the axe head",
+  "colors": [
+   [
+    "crimson",
+    "#9e1f2a"
+   ],
+   [
+    "olive green",
+    "#5a6a3a"
+   ],
+   [
+    "gilt",
+    "#d8b048"
+   ]
+  ],
+  "signature": "a gilt half-mask and an executioner's axe with a door-sized blade",
+  "change": "kept"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Witch-finder",
+  "member": "inquisitors",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 175,
+  "build": "slender",
+  "body": "a slender build: long legs, a narrow waist, slim arms, pale skin",
+  "face": "a sharp elf face: pale skin, long pointed ears, narrow black eyes, a thin nose, straight black hair cut at the jaw under a wide hat",
+  "expression": "a cold, searching stare",
+  "archetype_family": "cold killer",
+  "twist": "can smell a hedge charm on a stranger and is never wrong twice in one village",
+  "personality": "quiet, suspicious, quick to the knife",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a long fitted black coat with a crimson lining, a white collar, tight black breeches, tall boots, a wide-brimmed black hat",
+  "details": "a silver witch-pricking needle pinned at the collar, a crimson seal on the hat band",
+  "gear": "two long silver stilettos, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "blackened steel",
+    "#2b2d33"
+   ],
+   [
+    "silver",
+    "#c8ccd0"
+   ],
+   [
+    "crimson",
+    "#9e1f2a"
+   ]
+  ],
+  "change": "kept"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Mother Confessor",
+  "member": "priests",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "desert",
+  "skin": "olive",
+  "height_cm": 205,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a full bust, a narrow waist, wide hips, long legs, light olive skin",
+  "face": "a desert face: light olive skin, large dark almond eyes lined in kohl, a fine high nose, full dark lips, long black hair under a crimson veil-hood",
+  "expression": "a soft, cruel smile",
+  "archetype_family": "schemer",
+  "twist": "hears every confession in the province and decides from it who burns",
+  "personality": "gentle-voiced, patient, merciless",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted crimson habit with a high gold collar, cut close to the body, long sleeves, the skirt split to mid-thigh over black leggings, black heeled boots",
+  "details": "a ring of iron keys at her belt, a gold confessor's ring",
+  "gear": "two long thin knives, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "crimson",
+    "#9e1f2a"
+   ],
+   [
+    "olive",
+    "#8a7a5a"
+   ],
+   [
+    "iron",
+    "#5a5c60"
+   ]
+  ],
+  "signature": "a gold confessor's collar and the ring of keys to every cell in the province",
+  "change": "member priests (confessors); kept"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Inquisition blade",
+  "member": "inquisitors",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "chinese",
+  "skin": "fair",
+  "height_cm": 185,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a hard chest, a narrow waist, strong arms, fair skin",
+  "face": "a Chinese face: fair skin, sharp single-lidded dark eyes, a straight nose, a hard mouth, black hair tied in a short top-knot",
+  "expression": "a cold, flat glare",
+  "archetype_family": "cold killer",
+  "twist": "cuts down whoever the confessor points to and never asks the charge",
+  "personality": "disciplined, quiet, cold",
+  "clothing_family": "uniform, plain",
+  "clothes": "a white tabard with a red wax seal on the chest over a quilted gambeson, a crimson belt, grey trousers, steel greaves, boots",
+  "details": "a crimson cord on the sword hilt, a gold sun pin",
+  "gear": "a plain steel arming sword in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "white surcoat",
+    "#f2efe6"
+   ],
+   [
+    "grey",
+    "#8a8a8a"
+   ],
+   [
+    "wax red",
+    "#b03030"
+   ]
+  ],
+  "change": "kept"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The High Templar",
+  "member": "knights",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 235,
+  "build": "hunk",
+  "body": "a towering hunk build: broad armoured shoulders, a deep chest, a narrow waist, long legs, fair skin",
+  "face": "a European face: fair skin, a high-bridged nose, cold blue eyes, a square jaw, golden hair to the shoulders, a short golden beard",
+  "expression": "a proud, pitiless glare",
+  "archetype_family": "butcher",
+  "twist": "marched the order into a free city and left it a cinder for one hidden witch",
+  "personality": "grand, certain, cruel to the defeated",
+  "clothing_family": "armored",
+  "clothes": "white-and-gold plate armour, a crimson cape, a gold sun on the breastplate, armoured boots",
+  "details": "a gold sun pommel, a crimson plume on the helm under his arm",
+  "gear": "a bastard sword with a gold sun for a pommel in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "gold trim",
+    "#c9a13b"
+   ],
+   [
+    "white",
+    "#f2efe6"
+   ],
+   [
+    "sky blue",
+    "#7aa0c8"
+   ]
+  ],
+  "signature": "white-and-gold plate and a bastard sword with a sun pommel",
+  "change": "the \"heroic\" look made menacing (point 288)"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Bolt warden",
+  "member": "inquisitors",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "woman",
+  "height_cm": 180,
+  "build": "athletic",
+  "body": "an athletic build: toned shoulders and arms, a firm waist, long strong legs, fair skin, brown wolf ears and a bushy brown tail",
+  "face": "a hard wolf-eared face: fair skin, brown wolf ears, narrow amber eyes, a straight nose, chestnut hair in a long braid under a wide hat",
+  "expression": "a fervent, narrowed glare down the bolt",
+  "archetype_family": "fanatic",
+  "twist": "shoots the heretic in the back as he runs and calls it mercy",
+  "personality": "patient, devout, utterly sure",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted brown leather coat with a white collar and crimson cuffs, tight brown breeches, tall boots, a wide-brimmed hat",
+  "details": "a crimson wax seal on the hat band, a gold sun earring",
+  "gear": "a heavy crossbow with its windlass",
+  "item": "launcher (crossbow)",
+  "colors": [
+   [
+    "wax-seal brown",
+    "#7a6248"
+   ],
+   [
+    "chestnut",
+    "#8a4a2a"
+   ],
+   [
+    "cream",
+    "#e8dcc0"
+   ]
+  ],
+  "change": "westerner to wolfkin woman for the people spread"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Eye of Judgement",
+  "member": "inquisitors",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 225,
+  "build": "curvy",
+  "body": "a tall curvy build: a full bust, a narrow waist, full hips, long legs, ivory skin with gold scales on the shoulders and thighs, a long scaled tail",
+  "face": "a striking dragonkin face: ivory skin, two swept-back gold horns, narrow gold slit-pupilled eyes, a fine nose, long white hair in a braid",
+  "expression": "a cold, unblinking judge's stare",
+  "archetype_family": "zealot",
+  "twist": "judges from three hundred paces and has never once been asked for proof",
+  "personality": "serene, cold, absolutely certain",
+  "clothing_family": "armored",
+  "clothes": "gilded scale armour over a white gambeson, a deep violet half-cape, white fitted breeches, gold-plated greaves",
+  "details": "a gold halo ring worn on a band at the brow, crimson cords on the scale",
+  "gear": "a crossbow as long as she is tall, its sight a gold ring shaped like a halo",
+  "item": "launcher (crossbow)",
+  "colors": [
+   [
+    "gold trim",
+    "#c9a13b"
+   ],
+   [
+    "ivory",
+    "#f0ead8"
+   ],
+   [
+    "deep violet",
+    "#4a2a6a"
+   ]
+  ],
+  "signature": "a crossbow as long as she is tall with a gold halo sight",
+  "change": "kept"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Silent crossbow sister",
+  "member": "penitents",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "korean",
+  "skin": "fair",
+  "height_cm": 175,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, full hips, fair skin",
+  "face": "a Korean face: fair skin, single-lidded dark eyes, a small straight nose, a still mouth, black hair hidden under a deep grey hood",
+  "expression": "an empty, silent stare under the hood",
+  "archetype_family": "hollow puppet",
+  "twist": "took a vow of silence and gave up her own name, and fires when the bell tells her to",
+  "personality": "silent, obedient, unhesitating",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a deep grey hood and a long white habit belted with rope, grey leggings, soft boots, brown bracers",
+  "details": "a wax seal stamped with the order's sun on the hood, a rope of knots at the belt",
+  "gear": "a light crossbow and a bolt case at her hip",
+  "item": "launcher (crossbow)",
+  "colors": [
+   [
+    "grey",
+    "#7a7a7e"
+   ],
+   [
+    "white surcoat",
+    "#f2efe6"
+   ],
+   [
+    "rose",
+    "#c08080"
+   ]
+  ],
+  "change": "member penitents: hooded and silent"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Two-Bolt Judge",
+  "member": "inquisitors",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 215,
+  "build": "bara",
+  "body": "a big bara furry build: a massive chest and shoulders, thick arms, a solid waist, white fur with grey markings, a long white tail",
+  "face": "a white cat head: white fur with faint grey stripes, cold blue eyes, a pink scarred nose, a gold ring in one ear",
+  "expression": "a fervent, contemptuous glare",
+  "archetype_family": "fanatic",
+  "twist": "sentences with one hand-bow and carries out the sentence with the other",
+  "personality": "quick, devout, quick to anger",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long white coat hung with gold seals, a crimson sash, white breeches, tall black boots, a wide white hat",
+  "details": "a dozen gold wax seals hanging on cords from the coat",
+  "gear": "a hand crossbow in each hand",
+  "item": "launcher ×2 (hand crossbows)",
+  "colors": [
+   [
+    "white surcoat",
+    "#f2efe6"
+   ],
+   [
+    "black",
+    "#1a1a1e"
+   ],
+   [
+    "steel blue",
+    "#5a7a9a"
+   ]
+  ],
+  "signature": "a long white coat hung with the gold seals of every sentence he has passed",
+  "change": "renamed from \"The Twin Judges\" (the plural read as two figures)"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Javelin flagellant",
+  "member": "flagellants",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 190,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a muscled chest, a narrow waist, grey-green skin, the back crossed with scourge welts",
+  "face": "a fervent orc face: grey-green skin, two short tusks, burning amber eyes, a shaved head, a scarred brow",
+  "expression": "a fervent, tortured glare",
+  "archetype_family": "fanatic",
+  "twist": "scourges himself before each battle and throws blessed javelins until his arm gives out",
+  "personality": "fervent, unflinching, shouts the hymn as he throws",
+  "clothing_family": "revealing",
+  "clothes": "bare chest and back, a slate-blue loincloth-skirt over brown trousers bound with rope, a crimson sash, bare feet",
+  "details": "scourge welts across the back, prayer ribbons tied round his arms",
+  "gear": "blessed javelins tied with crimson ribbons in a quiver on his back, one raised in his right hand",
+  "item": "thrown (javelin)",
+  "colors": [
+   [
+    "grey-green",
+    "#6a7a6a"
+   ],
+   [
+    "crimson hood",
+    "#9e1f2a"
+   ],
+   [
+    "slate blue",
+    "#3a5a7a"
+   ]
+  ],
+  "change": "member flagellants: bare scourged back"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Hammer of Heretics",
+  "member": "knights",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "slavic",
+  "skin": "fair",
+  "height_cm": 240,
+  "build": "athletic",
+  "body": "a tall athletic build: broad strong shoulders, muscular arms, a firm waist, powerful legs, fair skin",
+  "face": "a Slavic face: fair skin, broad high cheekbones, ice-grey eyes, a hard mouth, flame-red hair in a thick braid",
+  "expression": "a fierce, wrathful glare",
+  "archetype_family": "savage",
+  "twist": "throws a blessed warhammer through doors, shields and heretics, and it comes back to her hand",
+  "personality": "loud, ferocious, never gives quarter",
+  "clothing_family": "armored",
+  "clothes": "a gold-trimmed steel hauberk to mid-thigh, a white surcoat with a crimson border, steel greaves, armoured boots",
+  "details": "a gold sun on the hammer head, a ring of iron on the braid",
+  "gear": "a heavy warhammer raised in her right hand to throw, a second on her belt",
+  "item": "thrown (hammer)",
+  "colors": [
+   [
+    "steel",
+    "#a0a6ae"
+   ],
+   [
+    "flame red",
+    "#c8402a"
+   ],
+   [
+    "gold trim",
+    "#c9a13b"
+   ]
+  ],
+  "signature": "twin blessed warhammers, each with a gold sun on its head",
+  "change": "kept"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Holy water penitent",
+  "member": "penitents",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 180,
+  "build": "lean",
+  "body": "a lean build: narrow shoulders, a wiry frame, long arms, pale skin",
+  "face": "a gaunt elf face: pale skin, long pointed ears, sunken grey eyes, a thin nose, the head shaved under a grey hood",
+  "expression": "a blank, fervent stare",
+  "archetype_family": "hollow puppet",
+  "twist": "carries the holy water that burns heretics and drinks it himself to prove he is not one",
+  "personality": "mute, devoted, steps into any fire he is sent",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a grey habit belted with knotted rope, a deep grey hood, bare feet",
+  "details": "a bandolier of glass flasks of holy water, rope-burn on the wrists",
+  "gear": "a glass flask of holy water raised in his right hand, more on the bandolier",
+  "item": "thrown (flask)",
+  "colors": [
+   [
+    "grey",
+    "#8a8a8e"
+   ],
+   [
+    "pale blue",
+    "#b0c8d8"
+   ],
+   [
+    "wax-seal brown",
+    "#7a6248"
+   ]
+  ],
+  "change": "member penitents"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Purifier",
+  "member": "priests",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 230,
+  "build": "thick",
+  "body": "a broad thick build: heavy shoulders, strong arms, a full bust, a solid waist, wide hips and heavy thighs, grey-green skin",
+  "face": "a severe orc face: grey-green skin, two short tusks, narrow amber eyes, a broad nose, black hair shaved to stubble under a crimson hood",
+  "expression": "a fanatical, burning glare",
+  "archetype_family": "zealot",
+  "twist": "burns out a heretic village with holy oil and calls the ashes clean",
+  "personality": "zealous, loud, delights in the flames",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted crimson habit with sleeves rolled to the elbow, a black apron, heavy gloves, a crimson hood, iron-capped boots",
+  "details": "soot on her forearms, a brass censer-chain at the belt",
+  "gear": "a big brass tank of holy oil on her back and a clay flask of the oil in her right hand, its neck lit",
+  "item": "thrown (flask)",
+  "colors": [
+   [
+    "brass",
+    "#b08a3a"
+   ],
+   [
+    "crimson hood",
+    "#9e1f2a"
+   ],
+   [
+    "soot",
+    "#3a3a3a"
+   ]
+  ],
+  "signature": "a brass tank of holy oil on her back",
+  "change": "member priests (pyre-priests); the hose and nozzle dropped for a thrown flask, so the role reads as the normal's"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Penitent chanter",
+  "member": "penitents",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "mediterranean",
+  "skin": "tanned",
+  "height_cm": 180,
+  "build": "lean",
+  "body": "a lean build: wiry shoulders, a narrow chest, long arms, warm tanned skin",
+  "face": "a Mediterranean face: warm tanned skin, a long nose, sunken dark eyes, hollow cheeks, a black stubble beard under a sackcloth hood",
+  "expression": "a hollow, droning stare",
+  "archetype_family": "hollow puppet",
+  "twist": "chants the litany of sins until his listeners falter, and has not slept a night through in years",
+  "personality": "monotonous, unblinking, never stops chanting",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a sackcloth habit belted with rope, the hood up, bare feet",
+  "details": "a censer at his belt, ash smudged on the brow",
+  "gear": "a prayer book held open in both hands",
+  "item": "focus (book) · casts from the book",
+  "colors": [
+   [
+    "sackcloth",
+    "#b0a080"
+   ],
+   [
+    "ash",
+    "#6a6a6a"
+   ],
+   [
+    "wax-seal brown",
+    "#7a6248"
+   ]
+  ],
+  "change": "westerner to southerner for the people spread"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Censor",
+  "member": "priests",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 235,
+  "build": "mature",
+  "body": "a tall mature build: broad bony shoulders, a long lean frame, strong hands, pale skin",
+  "face": "a stern elf face: pale skin, long pointed ears, cold pale eyes, a hooked nose, a long white beard, white hair under a tall hood",
+  "expression": "a cold, condemning stare",
+  "archetype_family": "tyrant",
+  "twist": "has burned more books than anyone alive has read, and reads the squad's sins from the last one",
+  "personality": "cold, unhurried, absolute",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "long white-and-gold vestments, a tall gold-crowned white hood, a crimson stole, soft white boots",
+  "details": "gold rings on every finger, a gold seal of office on a chain",
+  "gear": "a lectern-sized tome bound in brass held on a chain harness across his chest",
+  "item": "focus (tome) · casts from the open tome",
+  "colors": [
+   [
+    "white surcoat",
+    "#f2efe6"
+   ],
+   [
+    "ink black",
+    "#1a1a2a"
+   ],
+   [
+    "crimson",
+    "#9e1f2a"
+   ]
+  ],
+  "signature": "a lectern-sized brass-bound tome on a chain harness",
+  "change": "the mitre swapped for a tall crowned hood (no real religion's cue, D-0823)"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Pyre priest",
+  "member": "priests",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "desert",
+  "skin": "brown",
+  "height_cm": 185,
+  "build": "bara",
+  "body": "a bara build: a heavy chest and shoulders, thick arms, a solid waist, warm brown skin",
+  "face": "a desert face: warm brown skin, a strong hooked nose, deep-set dark eyes, a full black beard, the head shaved",
+  "expression": "a fanatical, fire-lit glare",
+  "archetype_family": "fanatic",
+  "twist": "lights the pyres himself and stands closer to them than anyone",
+  "personality": "fervent, loud, cannot look away from a fire",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long red robe with a gold border, a black rope belt, sandals",
+  "details": "soot on his hands and beard, a gold sun pendant",
+  "gear": "a brass censer swung on a long chain",
+  "item": "focus (censer) · casts from the censer",
+  "colors": [
+   [
+    "pyre red",
+    "#b02a20"
+   ],
+   [
+    "gold trim",
+    "#c9a13b"
+   ],
+   [
+    "soot",
+    "#2a2a2a"
+   ]
+  ],
+  "change": "kept; member priests"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Burning Saint",
+  "member": "inquisitors",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 240,
+  "build": "hunk",
+  "body": "a towering hunk build: broad shoulders, a hard scaled chest, a narrow waist, a long tail, copper-red scales with a cream belly",
+  "face": "a dragonkin head: a long copper-red snout, two curling gold horns, burning gold eyes, a crest of white spines",
+  "expression": "a serene, terrible glare",
+  "archetype_family": "fanatic",
+  "twist": "had himself declared a saint while still living and means to be worshipped by what is left of the world",
+  "personality": "serene, grand, vain beyond measure",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "long white robes with a gold border, a crimson stole, gold arm-rings, bare clawed feet",
+  "details": "a sunburst halo of gold on a frame behind his head, gold caps on his horns",
+  "gear": "a tall brass brazier staff",
+  "item": "focus · casts from the halo and staff",
+  "colors": [
+   [
+    "copper red",
+    "#b05a3a"
+   ],
+   [
+    "white surcoat",
+    "#f2efe6"
+   ],
+   [
+    "gold",
+    "#e0b040"
+   ]
+  ],
+  "signature": "a gold sunburst halo on a frame behind his head",
+  "change": "kept"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Elf lightbearer",
+  "member": "inquisitors",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 180,
+  "build": "slender",
+  "body": "a slender build, long legs, a narrow waist, pale skin",
+  "face": "a beautiful elf face: pale skin, long pointed ears, long straight silver-white hair, violet eyes, a calm mouth",
+  "expression": "a serene, pitiless stare",
+  "archetype_family": "zealot",
+  "twist": "shines her lantern into a crowd and burns down whoever flinches from it",
+  "personality": "serene, devout, cold to heretics",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a long white habit with a crimson border and a high collar, a laced white bodice over it that fully covers the bust, the skirt split to mid-thigh over white leggings, a crimson rope belt with nothing hanging from it, soft white boots",
+  "details": "a thin gold circlet, a small sun tattoo under one eye",
+  "gear": "a tall brass pole with a brass lantern hung from its top",
+  "item": "focus (lantern) · casts from the lantern",
+  "colors": [
+   [
+    "white surcoat",
+    "#f2efe6"
+   ],
+   [
+    "violet",
+    "#8a6ab0"
+   ],
+   [
+    "brass",
+    "#b08a3a"
+   ]
+  ],
+  "change": "kept (the E-0401 spec)"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Grand Inquisitor",
+  "member": "inquisitors",
+  "people": true,
+  "race": "westerner",
+  "gender": "woman",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 230,
+  "build": "voluptuous",
+  "body": "a voluptuous build: a full bust, a narrow waist and full hips, tall and commanding, fair skin",
+  "face": "a European face: fair skin, a high-bridged nose, deep-set grey eyes, sharp brows, dark red lips, long dark auburn hair in a high crown braid",
+  "expression": "a cold, imperious smile",
+  "archetype_family": "tyrant",
+  "twist": "has signed ten thousand death warrants and taps her seal ring once for each",
+  "personality": "imperious, cunning, merciless; taps her seal ring when she judges",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a crimson and gold robe with a high gold collar, a fitted gold-embroidered bodice cut low, the bust fully covered, long sleeves, a floor-length skirt split to mid-thigh over crimson leggings, gold-heeled boots",
+  "details": "a heavy gold seal ring, a gold chain of office across the shoulders",
+  "gear": "a tall gold staff topped by a gold eye set in a sunburst",
+  "item": "focus · casts from the eye",
+  "colors": [
+   [
+    "crimson",
+    "#9e1f2a"
+   ],
+   [
+    "gold trim",
+    "#c9a13b"
+   ],
+   [
+    "ivory",
+    "#f0ead8"
+   ]
+  ],
+  "signature": "a tall gold staff topped by an eye in a sunburst, and the gold chain of office",
+  "change": "kept (the E-0401 spec)"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Orc burning blade",
+  "member": "inquisitors",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 195,
+  "build": "athletic",
+  "body": "an athletic build, toned arms and shoulders, a strong waist and legs, sage-green skin",
+  "face": "a beautiful orc face: sage-green skin, two small ivory tusks, a short crimson bob, golden eyes, sharp cheekbones",
+  "expression": "a fervent, furious glare",
+  "archetype_family": "fanatic",
+  "twist": "soaks her blade in pyre oil each dawn and swears to quench it only in heretic blood",
+  "personality": "fervent, fearless, quick to anger",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a white tabard with a crimson border over a fitted mail shirt, a gold sun on the chest, a crimson sash at the waist, fitted grey leggings, steel greaves and boots",
+  "details": "a gold sun earring, a thin gold chain on the brow",
+  "gear": "a broad longsword with a blackened, oil-darkened blade",
+  "item": "blade: the blade glows fire",
+  "colors": [
+   [
+    "white surcoat",
+    "#f2efe6"
+   ],
+   [
+    "sage green",
+    "#8aa07a"
+   ],
+   [
+    "blackened steel",
+    "#2b2d33"
+   ]
+  ],
+  "change": "kept (the E-0401 spec)"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Pyre Knight",
+  "member": "knights",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 245,
+  "build": "bear",
+  "body": "a huge bear build: massive and broad, a deep barrel chest, thick arms and legs, fair ruddy skin",
+  "face": "a Nordic face: fair ruddy skin, a heavy jaw, a full flame-red beard, long flame-red hair swept back, pale green eyes, a burn scar on one cheek",
+  "expression": "a grim zealot's glare",
+  "archetype_family": "zealot",
+  "twist": "has walked out of three pyres alive and takes it as a sign he must light more",
+  "personality": "relentless, solemn, unforgiving; kisses his sword's crossguard before he fights",
+  "clothing_family": "armored",
+  "clothes": "fire-blackened full plate armour with gold edges, a burnt crimson cape on the shoulders, a gold sun on the breastplate, armoured boots",
+  "details": "soot along the edges of his armour, a gold sun pendant at the throat",
+  "gear": "a great two-handed flamberge with a long wavy blade",
+  "item": "blade: the wavy blade glows fire",
+  "colors": [
+   [
+    "blackened steel",
+    "#2b2d33"
+   ],
+   [
+    "gold trim",
+    "#c9a13b"
+   ],
+   [
+    "flame orange",
+    "#d8602a"
+   ]
+  ],
+  "signature": "a great flamberge and fire-blackened plate",
+  "change": "kept (the E-0401 spec); member knights"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Choir sister",
+  "member": "inquisitors",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 175,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, full hips, fair skin, white cat ears and a long white tail",
+  "face": "a severe catkin face: fair skin, white cat ears, slit-pupilled pale blue eyes, a small nose, a pale blonde braid under a white veil-hood",
+  "expression": "a fervent, pitiless stare",
+  "archetype_family": "zealot",
+  "twist": "sings the order's battle hymn and rings the bell for every heretic who falls",
+  "personality": "devout, shrill, merciless to the faithless",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted white habit with a crimson border, a crimson rope belt, white leggings, soft white boots, a white veil-hood",
+  "details": "a small gold sun at the throat, wax drippings on the hymnal",
+  "gear": "a hymnal in her left hand and a brass handbell raised in her right",
+  "item": "focus (bell) · casts from the bell",
+  "colors": [
+   [
+    "white surcoat",
+    "#f2efe6"
+   ],
+   [
+    "pale blue",
+    "#a8c8e0"
+   ],
+   [
+    "crimson",
+    "#9e1f2a"
+   ]
+  ],
+  "change": "kept"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Voice of Dawn",
+  "member": "inquisitors",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "japanese",
+  "skin": "fair",
+  "height_cm": 220,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a full bust, a narrow waist, wide hips, long legs, fair porcelain skin",
+  "face": "a Japanese face: fair porcelain skin, long narrow dark eyes, a fine nose, pale lips, long straight black hair to the waist under a gold circlet",
+  "expression": "a radiant, merciless stare",
+  "archetype_family": "fanatic",
+  "twist": "leads the order's choirs into battle and the hymn does not end until the field is silent",
+  "personality": "exalted, commanding, without pity",
+  "clothing_family": "costume",
+  "clothes": "layered white silks with gold embroidery and a long trailing train, a fitted gold bodice, wide sleeves, soft white boots",
+  "details": "a gold halo frame behind her head, gold bells on her sleeves",
+  "gear": "a tall staff hung with gold bells",
+  "item": "focus (staff) · casts from the bells",
+  "colors": [
+   [
+    "dawn gold",
+    "#e8c060"
+   ],
+   [
+    "white",
+    "#f2efe6"
+   ],
+   [
+    "rose",
+    "#d89090"
+   ]
+  ],
+  "signature": "a tall staff hung with gold bells and a gold halo frame",
+  "change": "elf to easterner for the people spread; otherwise kept"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Brand-bearer",
+  "member": "flagellants",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 185,
+  "build": "bara",
+  "body": "a bara furry build: a massive chest and shoulders, thick arms, a solid waist, dark grey fur with a pale chest, the back fur parted by scourge welts, a bushy tail",
+  "face": "a wolf head: dark grey fur, a pale muzzle, burning yellow eyes, a scarred brow, ears flat back",
+  "expression": "a fervent, cruel glare",
+  "archetype_family": "zealot",
+  "twist": "brands the order's sun on every heretic he catches and on himself for every one he missed",
+  "personality": "grim, patient, takes his time",
+  "clothing_family": "revealing",
+  "clothes": "bare chest and scourged back, a long brown leather apron, a rope belt, heavy brown trousers, wrapped feet",
+  "details": "a sun-shaped brand scar on his own shoulder, scourge welts across the back",
+  "gear": "a long branding iron with a sun seal at its end",
+  "item": "focus (iron) · casts from the seal",
+  "colors": [
+   [
+    "dark grey",
+    "#4a4a4e"
+   ],
+   [
+    "wax-seal brown",
+    "#7a6248"
+   ],
+   [
+    "ember",
+    "#d07030"
+   ]
+  ],
+  "change": "member flagellants: bare scourged back"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Anathema",
+  "member": "priests",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 235,
+  "build": "bara",
+  "body": "a hulking bara furry build: a massive chest and shoulders, huge arms, a thick waist, dark grey fur striped black, a grey chest, a heavy tail",
+  "face": "a tiger head: dark grey fur with black stripes, sunken gold eyes, a scarred muzzle, crimson sun rays dyed into the fur of the brow",
+  "expression": "a wrathful, damning glare",
+  "archetype_family": "sadist",
+  "twist": "reads the names of the damned from his scroll, and each one read sickens where it stands",
+  "personality": "booming, grim, delights in a curse that lingers",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "long black vestments with a crimson stole, a black cord belt, heavy black boots",
+  "details": "crimson sun rays dyed into the brow fur, iron rings on every claw",
+  "gear": "a heavy chain censer in his right hand and a long scroll of the damned trailing from his left",
+  "item": "focus (censer) · casts from the censer",
+  "colors": [
+   [
+    "black",
+    "#1c1c20"
+   ],
+   [
+    "crimson hood",
+    "#9e1f2a"
+   ],
+   [
+    "grey-green",
+    "#6a7a6a"
+   ]
+  ],
+  "signature": "a scroll of the damned so long it trails along the ground",
+  "change": "kept; member priests; orc to catkin for the people spread"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Oathsworn",
+  "member": "knights",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 190,
+  "build": "athletic",
+  "body": "an athletic build: strong shoulders, toned arms, a firm waist, long legs, fair skin",
+  "face": "a Nordic face: fair skin, broad high cheekbones, pale blue eyes, a strong jaw, platinum-blond hair in a tight braid",
+  "expression": "a hard, righteous glare",
+  "archetype_family": "zealot",
+  "twist": "swore to burn her own village when it hid a witch, and kept the oath",
+  "personality": "severe, devout, pitiless",
+  "clothing_family": "armored",
+  "clothes": "white plate armour with a crimson tabard, a gold sun on the breastplate, a mail skirt, armoured boots",
+  "details": "a gold oath-ring on a cord at the throat, a scar across the brow",
+  "gear": "a sun-painted shield on her left arm and a steel mace in her right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "white surcoat",
+    "#f2efe6"
+   ],
+   [
+    "platinum",
+    "#d8d8d0"
+   ],
+   [
+    "wax-seal brown",
+    "#7a6248"
+   ]
+  ],
+  "change": "kept"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Lord Paladin",
+  "member": "knights",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "korean",
+  "skin": "fair",
+  "height_cm": 245,
+  "build": "hunk",
+  "body": "a towering hunk build: broad armoured shoulders, a deep chest, a narrow waist, long legs, fair skin",
+  "face": "a Korean face: fair skin, sharp single-lidded dark eyes, a straight nose, a hard mouth, black hair tied back",
+  "expression": "an imperious, merciless stare",
+  "archetype_family": "glutton for power",
+  "twist": "leads the order's holy wars and decides alone which lands are heretic",
+  "personality": "commanding, untouchable, cold",
+  "clothing_family": "armored",
+  "clothes": "white-and-gold full plate with gold metal wings on the helm, a long white cloak lined in emerald, armoured boots",
+  "details": "gold wings on the helm, a gold chain of the order across the breastplate",
+  "gear": "a great white shield with a gold sun on his left arm and a long sword in his right hand",
+  "item": "shield + blade",
+  "colors": [
+   [
+    "gold",
+    "#d8b048"
+   ],
+   [
+    "emerald",
+    "#2a6a4a"
+   ],
+   [
+    "white surcoat",
+    "#f2efe6"
+   ]
+  ],
+  "signature": "gold metal wings on the helm and a great white sun shield",
+  "change": "kept"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Leopard warden",
+  "member": "inquisitors",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "beach",
+  "skin": "tanned",
+  "height_cm": 185,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a hard chest, a narrow waist, strong legs, sun-tanned skin",
+  "face": "a beach face: sun-tanned skin, a broad nose, heavy-lidded dark eyes, a short black beard, black hair tied back",
+  "expression": "a hunter's cold stare",
+  "archetype_family": "cold killer",
+  "twist": "his white leopard tracks witches by scent, and he lets it finish what it finds",
+  "personality": "quiet, hard, cruel to the hunted",
+  "clothing_family": "uniform, plain",
+  "clothes": "a white tabard with a crimson seal over a brown gambeson, brown breeches, tall boots",
+  "details": "claw scars on the forearms, a gold sun pin",
+  "gear": "a short spear in his right hand; at his side a white snow leopard on a gold chain leash",
+  "item": "companion (snow leopard) + point",
+  "colors": [
+   [
+    "tan",
+    "#c89a6a"
+   ],
+   [
+    "white surcoat",
+    "#f2efe6"
+   ],
+   [
+    "slate",
+    "#6a7078"
+   ]
+  ],
+  "change": "the mastiff swapped for a snow leopard (no dogs, point 288); westerner to southerner"
+ },
+ {
+  "type": "Inquisitors",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Lion Knight",
+  "member": "knights",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 245,
+  "build": "hunk",
+  "body": "a towering hunk furry build: broad armoured shoulders, a deep chest, a narrow waist under thick pale grey fur, a white chest, a bushy tail",
+  "face": "a wolf head: pale grey fur, a white muzzle, cold gold eyes, a crimson-tasselled ear-ring",
+  "expression": "a cold, commanding glare",
+  "archetype_family": "tyrant",
+  "twist": "leads the white lion of the order, and the lion has eaten every heretic it was given",
+  "personality": "stern, proud, merciless",
+  "clothing_family": "armored",
+  "clothes": "white plate armour with gold trim, a crimson tabard, a long white cape, armoured boots",
+  "details": "a gold lion on the breastplate, crimson tassels on the pauldrons",
+  "gear": "a long sword raised in his right hand; standing beside him a great white-maned lion in a gold-chased collar and chest plate",
+  "item": "companion (lion) + blade",
+  "colors": [
+   [
+    "pale grey fur",
+    "#a8a8a8"
+   ],
+   [
+    "crimson",
+    "#9e1f2a"
+   ],
+   [
+    "gold",
+    "#d8b048"
+   ]
+  ],
+  "signature": "a great white-maned lion in gold, standing beside him",
+  "change": "the lion's barding made a collar and chest plate (no mount read, point 289); northerner to wolfkin"
+ }
+]

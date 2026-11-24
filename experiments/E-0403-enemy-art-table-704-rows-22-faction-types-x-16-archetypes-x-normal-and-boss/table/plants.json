@@ -1,0 +1,1264 @@
+[
+ {
+  "type": "Plants",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Briar wall",
+  "member": "walking plants",
+  "people": false,
+  "race": "briar",
+  "gender": "none",
+  "height_cm": 190,
+  "build": "wall-like",
+  "body": "a walking wall of woven thorn branches as wide as a gate, dark bark-brown stems thick as arms, long crimson thorns, a heavy root-mass that drags it forward",
+  "face": "no head: a dark hollow in the weave near the top, two deep crimson seed-eyes glinting inside it",
+  "expression": "a creaking, unstoppable advance, every thorn turned outward",
+  "archetype_family": "territorial brute",
+  "twist": "grew up round a dead knight's grave and still guards the road he died on",
+  "personality": "slow, patient, impossible to push back",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a rusted helmet and the torn scraps of a banner caught deep in the thorns",
+  "gear": "its wall of thorned branches",
+  "item": "natural (whole body) · the thorns strike",
+  "colors": [
+   [
+    "bark",
+    "#5a3e2a"
+   ],
+   [
+    "crimson bloom",
+    "#a8203a"
+   ],
+   [
+    "dry olive",
+    "#7a7a4a"
+   ]
+  ],
+  "look": "A fearsome living wall of thorns with a broad, solid silhouette and real weight, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Elder Oak",
+  "member": "walking plants",
+  "people": false,
+  "race": "treant",
+  "gender": "none",
+  "height_cm": 420,
+  "build": "towering",
+  "body": "a colossal treant, an ancient oak walking on great split roots, a trunk as wide as a tower, bark grey-brown and deep-furrowed, two massive bough-arms, a crown of dark leaves",
+  "face": "a long stern face in the bark of the trunk: a heavy brow of knots, two deep hollows with glowing pink-gold light inside, a mouth like a split in the wood",
+  "expression": "a majestic, terrible wrath",
+  "archetype_family": "ancient sovereign",
+  "twist": "has stood over the forest's heart for a thousand years and takes one step only to block the way to it",
+  "personality": "slow to wake, impossible to sway once woken",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "old axe-scars healed over into ridges, a ring of standing stones caught among its roots",
+  "gear": "its own trunk and bough-arms, a wall of living oak",
+  "item": "natural (whole body) · the boughs strike",
+  "colors": [
+   [
+    "oak grey",
+    "#7a7060"
+   ],
+   [
+    "petal pink",
+    "#e890b0"
+   ],
+   [
+    "dark moss",
+    "#2a3a20"
+   ]
+  ],
+  "look": "A majestic, terrifying ancient tree with a towering, wide-rooted silhouette and real weight, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a trunk as wide as a tower and a ring of standing stones in its roots",
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Rootbound mauler",
+  "member": "dryads and alraune",
+  "people": true,
+  "race": "dryad",
+  "gender": "man",
+  "height_cm": 215,
+  "build": "bear",
+  "body": "a huge bear build, a thick barrel chest and belly, massive arms, skin of dark ridged bark with moss in the creases, roots twisting round the ankles",
+  "face": "a broad, rugged face of dark bark, a heavy brow, deep green eyes, a beard of moss and hanging lichen, hair of short leafy twigs",
+  "expression": "a deep, grim scowl",
+  "archetype_family": "zealot",
+  "twist": "swings a root-ball club at anyone who cut wood that year, and knows them by the smell of the axe",
+  "personality": "slow, grim, angered by the smell of an axe",
+  "clothing_family": "revealing",
+  "clothes": "a bare bark chest, a belt of braided roots, a kilt of overlapping dry leaves over fitted bark-hide breeches, bare root-feet",
+  "details": "fungus shelves growing on one shoulder",
+  "gear": "a huge two-handed club of a gnarled root-ball on a thick bough",
+  "item": "haft: the root-ball head",
+  "colors": [
+   [
+    "bark",
+    "#5a3e2a"
+   ],
+   [
+    "moss green",
+    "#4a6a2a"
+   ],
+   [
+    "lichen grey",
+    "#9aa088"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Heartwood King",
+  "member": "dryads and alraune",
+  "people": true,
+  "race": "dryad",
+  "gender": "man",
+  "height_cm": 290,
+  "build": "bara",
+  "body": "a towering bara build, a massive chest and shoulders, thick muscled arms, skin of polished red-brown heartwood with pale growth rings showing on the chest, roots spread at the feet",
+  "face": "a hard, handsome face of red-brown heartwood, a strong jaw, glowing amber eyes, a crown of antler-like branches with crimson blossoms",
+  "expression": "an imperious, wrathful glare",
+  "archetype_family": "tyrant",
+  "twist": "took the forest from the old druids and rules every tree in it as his subject",
+  "personality": "proud, commanding, merciless to anything with an axe",
+  "clothing_family": "armored",
+  "clothes": "pauldrons and a breastplate of thick dark bark plates, a belt of iron axe-heads he took from woodcutters, a short kilt of crimson leaves over fitted bark breeches",
+  "details": "a crown of branching boughs with crimson blossoms, axe-heads hung at his belt",
+  "gear": "a colossal two-handed hammer of a whole oak log banded with roots",
+  "item": "haft: the log head",
+  "colors": [
+   [
+    "heartwood red",
+    "#8a3a2a"
+   ],
+   [
+    "crimson bloom",
+    "#a8203a"
+   ],
+   [
+    "pale gold",
+    "#d8c080"
+   ]
+  ],
+  "signature": "a crown of living boughs and a hammer of a whole oak log",
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Briar stalker",
+  "member": "walking plants",
+  "people": false,
+  "race": "briar",
+  "gender": "none",
+  "height_cm": 160,
+  "build": "lithe",
+  "body": "a lithe four-legged creature of woven thorn stems, long thin limbs, a crest of long crimson thorns down its back, two forelimbs ending in thorn hooks like sickles",
+  "face": "a narrow head of knotted briar with two glinting pink seed-eyes and a split of thorn teeth",
+  "expression": "a low, predatory crouch",
+  "archetype_family": "devourer",
+  "twist": "lies in the hedgerows like any other bramble until the cart stops beside it",
+  "personality": "silent, quick, cruel",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a few late crimson rosehips among its thorns",
+  "gear": "its two sickle-hooked forelimbs",
+  "item": "natural (thorn hooks ×2) · the hooks strike",
+  "colors": [
+   [
+    "crimson bloom",
+    "#a8203a"
+   ],
+   [
+    "thorn black",
+    "#2a2420"
+   ],
+   [
+    "rose hip",
+    "#d05a3a"
+   ]
+  ],
+  "look": "A sleek, deadly thorn creature with a lean, spiked silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Rose Duchess",
+  "member": "dryads and alraune",
+  "people": true,
+  "race": "dryad",
+  "gender": "woman",
+  "height_cm": 205,
+  "build": "slender",
+  "body": "a tall slender build, long legs and a narrow waist, smooth pale green skin veined darker like a leaf, thorned rose vines winding up her arms and legs",
+  "face": "a beautiful, sharp face, pale green skin, crimson eyes, crimson lips, long crimson hair of petals falling to her waist, a few thorns at her temples",
+  "expression": "a cold, disdainful sneer",
+  "archetype_family": "mocking duelist",
+  "twist": "wears a rose for every knight who came to cut her hedge, and lets the last one pick which",
+  "personality": "elegant, vicious, delights in a dance",
+  "clothing_family": "revealing",
+  "clothes": "a bodice of overlapping crimson rose petals that fully covers the bust, a long split skirt of petals over bare legs, thorn vines as garters, bare feet",
+  "details": "a dozen crimson roses woven in her hair",
+  "gear": "two long thin thorn blades grown from rose stems, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "crimson bloom",
+    "#a8203a"
+   ],
+   [
+    "leaf green",
+    "#3f7a2f"
+   ],
+   [
+    "pale green",
+    "#b8d8a0"
+   ]
+  ],
+  "signature": "a gown and crown of living roses no common dryad grows",
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Ironwood warden",
+  "member": "dryads and alraune",
+  "people": true,
+  "race": "dryad",
+  "gender": "man",
+  "height_cm": 198,
+  "build": "hunk",
+  "body": "a tall hunk build, a broad chest and narrow waist, skin of smooth grey ironwood bark, green leaf patterns veining the shoulders",
+  "face": "a handsome, stern face of grey bark, a straight nose, deep green eyes, short hair of dark ivy leaves",
+  "expression": "a hard, contemptuous glare",
+  "archetype_family": "cold killer",
+  "twist": "cuts down trespassers with a sword grown from his own wood and plants an acorn in each one",
+  "personality": "silent, precise, unforgiving",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted coat of overlapping dark ivy leaves, a belt of woven bark, fitted bark breeches, bare root-feet",
+  "details": "ivy growing in a spiral round one arm",
+  "gear": "a long single-edged sword of black ironwood",
+  "item": "blade",
+  "colors": [
+   [
+    "ironwood grey",
+    "#6a6a64"
+   ],
+   [
+    "leaf green",
+    "#3f7a2f"
+   ],
+   [
+    "ivy dark",
+    "#1e3a1e"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Hawthorn Queen",
+  "member": "dryads and alraune",
+  "people": true,
+  "race": "dryad",
+  "gender": "woman",
+  "height_cm": 240,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build, a full bust, a narrow waist and wide hips, skin of smooth silver-grey hawthorn bark, white hawthorn blossom blooming at the shoulders",
+  "face": "a regal face, silver-grey bark skin, high cheekbones, cold pale green eyes, long hair of white blossom and dark twigs",
+  "expression": "an imperious, cold contempt",
+  "archetype_family": "glutton for power",
+  "twist": "has crowned herself queen of every hedge in the shire and means to grow over the towns next",
+  "personality": "ambitious, haughty, never forgives a cut branch",
+  "clothing_family": "armored",
+  "clothes": "a breastplate of overlapping dark hawthorn bark that fully covers the bust, shoulder guards of thorn, a long skirt of white blossom split at the front over bark greaves",
+  "details": "a crown of long white thorns, red haws strung at her throat",
+  "gear": "a long straight sword of white hawthorn wood edged with thorns",
+  "item": "blade",
+  "colors": [
+   [
+    "blossom white",
+    "#f0ece4"
+   ],
+   [
+    "crimson bloom",
+    "#a8203a"
+   ],
+   [
+    "silver bark",
+    "#9a9a94"
+   ]
+  ],
+  "signature": "a crown of long white thorns and a sword grown from the oldest hawthorn",
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Seed-cannon pod",
+  "member": "walking plants",
+  "people": false,
+  "race": "pod plant",
+  "gender": "none",
+  "height_cm": 170,
+  "build": "stalked",
+  "body": "a tall walking pod plant on a mass of roots, a thick green stalk rising to a long hard pod like a cannon barrel, broad leaves at its base, the pod's mouth packed with black seeds",
+  "face": "no face: a ring of pollen-yellow eyespots round the pod's mouth",
+  "expression": "a slow, swinging aim, the pod tilting toward its mark",
+  "archetype_family": "relentless sentinel",
+  "twist": "swings its pod toward the loudest voice and fires a seed hard as an iron ball",
+  "personality": "blind, patient, accurate",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a few spent pod husks hanging dry from its stalk",
+  "gear": "its long cannon-pod, firing seeds hard as iron",
+  "item": "natural (pod) · fires from the pod's mouth",
+  "colors": [
+   [
+    "leaf green",
+    "#3f7a2f"
+   ],
+   [
+    "pollen yellow",
+    "#e8c83a"
+   ],
+   [
+    "seed black",
+    "#1e1a16"
+   ]
+  ],
+  "look": "A fearsome living plant cannon with a tall, sharp silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Siege Gourd",
+  "member": "walking plants",
+  "people": false,
+  "race": "pod plant",
+  "gender": "none",
+  "height_cm": 300,
+  "build": "towering",
+  "body": "a colossal walking gourd-vine, a trunk of twisted green vines rising from a spread of thick roots, topped by a huge striped bark-brown gourd pod like a siege barrel, thorned leaves as big as shields",
+  "face": "no face: a ring of dark crimson eyespots round the gourd's mouth",
+  "expression": "a terrifying, creaking swing as the gourd lowers to aim",
+  "archetype_family": "territorial brute",
+  "twist": "grew from a seed that fell on a castle wall and brought the wall down from inside",
+  "personality": "ponderous, deadly, never misses a slow target",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "broken stones of the castle wall still caught in its roots",
+  "gear": "its huge siege gourd, firing seeds the size of cannonballs",
+  "item": "natural (gourd) · fires from the gourd's mouth",
+  "colors": [
+   [
+    "bark",
+    "#5a3e2a"
+   ],
+   [
+    "gourd green",
+    "#6a8a3a"
+   ],
+   [
+    "crimson bloom",
+    "#a8203a"
+   ]
+  ],
+  "look": "A terrifying living siege engine with a towering, heavy silhouette and real weight, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a gourd as big as a siege barrel and stones of a fallen wall in its roots",
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Whip-vine",
+  "member": "walking plants",
+  "people": false,
+  "race": "vine",
+  "gender": "none",
+  "height_cm": 175,
+  "build": "whipping",
+  "body": "a walking knot of dark green vines on a mass of roots, a dozen long whip-thin vines rising and lashing above it, each tipped with a hard black thorn it flicks off like a sling-stone",
+  "face": "no face: a crimson bud at the heart of the knot, opening and closing like a watching eye",
+  "expression": "a restless, lashing menace, every whip raised",
+  "archetype_family": "territorial brute",
+  "twist": "cracks its vines like a coachman's whips and every crack sends a thorn",
+  "personality": "restless, quick, never still",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "spare thorns budding along every vine",
+  "gear": "its whip-thin vines, flicking hard black thorns in quick volleys",
+  "item": "natural (vines) · flicked from the whip tips",
+  "colors": [
+   [
+    "vine green",
+    "#2a5a3a"
+   ],
+   [
+    "thorn black",
+    "#1e1a18"
+   ],
+   [
+    "crimson bloom",
+    "#a8203a"
+   ]
+  ],
+  "look": "A fearsome lashing vine creature with a wild, whip-crowned silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Bramble Archeress",
+  "member": "dryads and alraune",
+  "people": true,
+  "race": "dryad",
+  "gender": "woman",
+  "height_cm": 210,
+  "build": "athletic",
+  "body": "a tall athletic build, strong shoulders and long legs, skin of smooth light green bark, bramble vines wound round her arms, a few leaves growing at the hips",
+  "face": "a sharp, striking face, light green skin, narrow golden eyes, a pointed chin, short spiky hair of bramble leaves",
+  "expression": "a hungry, predatory focus",
+  "archetype_family": "savage",
+  "twist": "fires thorn arrows faster than a man can count and grows new ones from her own arms",
+  "personality": "wild, quick, takes joy in the chase",
+  "clothing_family": "skimpy",
+  "clothes": "a wrap of bramble leaves round the bust and hips, thorn-vine bracers, bare legs and feet",
+  "details": "blackberries growing in her hair, scratches of thorn patterns on her cheeks",
+  "gear": "a short recurve bow of living bramble wood, its string a twisted vine, and a hip quiver of thorn arrows",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "blackberry",
+    "#3a1a3a"
+   ],
+   [
+    "crimson bloom",
+    "#a8203a"
+   ],
+   [
+    "pale leaf",
+    "#b8d890"
+   ]
+  ],
+  "signature": "a bow of living bramble that grows her arrows",
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Burr-hurler",
+  "member": "dryads and alraune",
+  "people": true,
+  "race": "dryad",
+  "gender": "man",
+  "height_cm": 205,
+  "build": "bara",
+  "body": "a big bara build, a broad heavy chest and thick arms, skin of rough chestnut bark, green leaves sprouting at the shoulders",
+  "face": "a rugged face of chestnut bark, a broad nose, narrow amber eyes, a short beard of dry leaves",
+  "expression": "a mocking sneer, a burr drawn back",
+  "archetype_family": "sadist",
+  "twist": "throws spiked chestnut burrs the size of a skull and laughs at what they leave",
+  "personality": "crude, cheerful about the work, cruel",
+  "clothing_family": "revealing",
+  "clothes": "a bare bark chest, a sash of woven grass from shoulder to hip, a short kilt of chestnut leaves over fitted bark breeches",
+  "details": "spines of old burrs stuck in his palms",
+  "gear": "a spiked chestnut burr the size of a skull raised in his right hand, a net of more at his hip",
+  "item": "thrown (burr)",
+  "colors": [
+   [
+    "chestnut",
+    "#7a4a2a"
+   ],
+   [
+    "pollen yellow",
+    "#e8c83a"
+   ],
+   [
+    "grass green",
+    "#6a9a3a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Stump-Hurler",
+  "member": "walking plants",
+  "people": false,
+  "race": "treant",
+  "gender": "none",
+  "height_cm": 360,
+  "build": "hulking",
+  "body": "a hulking treant of gnarled black pine, a squat thick trunk, long powerful bough-arms dragging on the ground, root-feet as wide as wagons, holding up an uprooted stump",
+  "face": "a heavy face in the bark: a jutting brow of knots, two narrow hollows with pink light in them, a wide cracked mouth",
+  "expression": "a wrathful roar, the stump hoisted to throw",
+  "archetype_family": "devourer",
+  "twist": "pulls up the stumps of the trees men cut and hurls them back at the camp",
+  "personality": "furious, unrelenting, hates fire and smoke",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a woodcutter's axe still lodged in its side, grown over",
+  "gear": "an uprooted tree stump held up in both bough-arms",
+  "item": "thrown (stump)",
+  "colors": [
+   [
+    "pine black",
+    "#1e221a"
+   ],
+   [
+    "bark",
+    "#5a3e2a"
+   ],
+   [
+    "needle green",
+    "#4a7a4a"
+   ]
+  ],
+  "look": "A terrifying, hulking tree-giant with a heavy, wide silhouette and real weight, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a whole uprooted stump hurled like a boulder, and the woodcutter's axe grown into its side",
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Spore puffball",
+  "member": "walking plants",
+  "people": false,
+  "race": "fungus",
+  "gender": "none",
+  "height_cm": 130,
+  "build": "bulbous",
+  "body": "a walking fungus on a mass of pale root-threads, a tall stalk under a broad round cap the colour of old ivory, the cap's underside lined with dark gills, smaller round puffballs budding along its stalk",
+  "face": "no face: two dark slits under the rim of the cap",
+  "expression": "a swelling, trembling menace, the puffballs ready to burst",
+  "archetype_family": "hive mind",
+  "twist": "bursts its puffballs over the line, and the men who breathe them start to hear its voice",
+  "personality": "slow, silent, spreads wherever it is hit",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "pink-dusted gills",
+  "gear": "its own puffballs, plucked off its stalk and thrown",
+  "item": "thrown (puffball)",
+  "colors": [
+   [
+    "ivory cap",
+    "#e0d8c0"
+   ],
+   [
+    "petal pink",
+    "#e890b0"
+   ],
+   [
+    "gill brown",
+    "#4a3a30"
+   ]
+  ],
+  "look": "An eerie, menacing fungus with a strong, capped silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Nectar Queen",
+  "member": "dryads and alraune",
+  "people": true,
+  "race": "alraune",
+  "gender": "woman",
+  "height_cm": 230,
+  "build": "curvy",
+  "body": "an alraune: a curvy woman's body, a full bust and wide hips, smooth pale gold skin, rising waist-deep from the lip of a huge pollen-yellow and crimson pitcher plant, its deep cup brimming with nectar, on a walking mass of roots",
+  "face": "a beautiful, sly face, pale gold skin, honey-amber eyes, glossy lips, long golden hair falling in petal-like waves",
+  "expression": "a honeyed, venomous smile that never reaches the eyes",
+  "archetype_family": "schemer",
+  "twist": "brews a nectar so sweet that men drink it knowing it will kill them",
+  "personality": "honeyed, patient, poisonous",
+  "clothing_family": "revealing",
+  "clothes": "the pitcher's curled crimson lip leaves rising to cover the bust, gold pollen dusted over her shoulders, gold vine bracelets",
+  "details": "honey beading on her petals, a ring of nectar-filled seed cups round her petals",
+  "gear": "a seed cup of sticky poison nectar held up to throw, more cups ringed round her petals",
+  "item": "thrown (nectar cup)",
+  "colors": [
+   [
+    "pollen yellow",
+    "#e8c83a"
+   ],
+   [
+    "crimson bloom",
+    "#a8203a"
+   ],
+   [
+    "honey",
+    "#c88a3a"
+   ]
+  ],
+  "signature": "a whole walking pitcher plant brewing nectar under her, ringed with cups of poison nectar",
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Elf rootbinder druid",
+  "member": "druids",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 188,
+  "build": "lean",
+  "body": "a lean, long-limbed build, pale skin traced with faint green veins, thin roots wound round his forearms",
+  "face": "a sharp elf face, pale skin, long pointed ears, deep-set green eyes, hollow cheeks, long dark brown hair braided with ivy",
+  "expression": "a cold, hateful stare",
+  "archetype_family": "zealot",
+  "twist": "believes every road is a wound in the forest and binds the legs of those who walk it",
+  "personality": "bitter, devout to the wild, hates towns",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long hooded robe of undyed green wool belted with a twisted root, a mantle of moss-grown hide, bare feet",
+  "details": "a necklace of acorns and small bird skulls",
+  "gear": "a crooked staff of twisted roots with a living sprig budding at its head",
+  "item": "focus (staff) · casts from the root-head",
+  "colors": [
+   [
+    "moss green",
+    "#4a6a2a"
+   ],
+   [
+    "bark",
+    "#5a3e2a"
+   ],
+   [
+    "bone white",
+    "#e8e0d0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Mandrake Queen",
+  "member": "dryads and alraune",
+  "people": true,
+  "race": "mandrake",
+  "gender": "woman",
+  "height_cm": 225,
+  "build": "slender",
+  "body": "a tall slender woman's body grown from a pale mandrake root, smooth ivory root-skin with fine root hairs at the wrists and ankles, legs that split into thick roots at the feet, broad dark leaves growing from her shoulders like a mantle",
+  "face": "a beautiful, eerie face, ivory root-skin, wide black eyes, dark lips, a crown of broad dark mandrake leaves and purple flowers for hair",
+  "expression": "a terrifying, open-mouthed shriek",
+  "archetype_family": "sadist",
+  "twist": "was pulled from the earth by a thief, and her scream has stopped the heart of every man who dug since",
+  "personality": "spiteful, wailing, delights in a faltering foe",
+  "clothing_family": "costume",
+  "clothes": "a gown of her own dark leaves wrapped close round the bust and hips, a train of trailing roots",
+  "details": "purple mandrake flowers at her temples, earth on her root-feet",
+  "gear": "her own voice, and a sceptre of a twisted black root",
+  "item": "focus (sceptre) · casts from her open mouth",
+  "colors": [
+   [
+    "root ivory",
+    "#e8dcc8"
+   ],
+   [
+    "mandrake purple",
+    "#6a3a7a"
+   ],
+   [
+    "leaf green",
+    "#3f7a2f"
+   ]
+  ],
+  "signature": "a scream that stops hearts and a mantle of mandrake leaves",
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Spore bloom",
+  "member": "walking plants",
+  "people": false,
+  "race": "bloom",
+  "gender": "none",
+  "height_cm": 160,
+  "build": "tall-stemmed",
+  "body": "a walking flower on a bundle of root-legs, a thick dark stem with broad serrated leaves, topped by a huge pink trumpet bloom with petals curling outward, its throat dark",
+  "face": "no face: a deep dark throat at the bloom's heart, ringed with pollen-yellow stamens",
+  "expression": "a swelling, trembling menace, the bloom opening wide",
+  "archetype_family": "hive mind",
+  "twist": "opens over the line and fills the air with spores that make the squad cough as one",
+  "personality": "silent, swaying, everywhere at once",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a carpet of fallen pink petals round its roots",
+  "gear": "its huge trumpet bloom",
+  "item": "natural (bloom) · casts from the bloom's throat",
+  "colors": [
+   [
+    "petal pink",
+    "#e890b0"
+   ],
+   [
+    "stem dark",
+    "#2a3a22"
+   ],
+   [
+    "pollen yellow",
+    "#e8c83a"
+   ]
+  ],
+  "look": "An eerie, beautiful and menacing flower with a tall, trumpet-crowned silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Corpse Flower",
+  "member": "walking plants",
+  "people": false,
+  "race": "titan bloom",
+  "gender": "none",
+  "height_cm": 340,
+  "build": "towering",
+  "body": "a colossal walking titan flower, a great ruffled cup of dark crimson petals as wide as a cart, a tall pale spadix rising from its heart, the whole bloom carried on a mass of thick creeping roots",
+  "face": "no face: the dark crimson cup opens like a vast maw, its rim ridged with thorns",
+  "expression": "a terrifying bloom, the great cup spread to engulf the line",
+  "archetype_family": "abomination",
+  "twist": "blooms once in seven years, on a battlefield, and the stench brings every carrion bird for a hundred miles",
+  "personality": "vast, patient, utterly indifferent to the living",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "crows perched on the rim of its cup",
+  "gear": "its vast crimson cup",
+  "item": "natural (bloom) · casts from the bloom's heart",
+  "colors": [
+   [
+    "crimson bloom",
+    "#a8203a"
+   ],
+   [
+    "spadix cream",
+    "#e8dcc0"
+   ],
+   [
+    "deep maroon",
+    "#4a1020"
+   ]
+  ],
+  "look": "A terrifying, stunning giant flower with a huge, cup-crowned silhouette and real weight, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a bloom as wide as a cart with a spadix taller than a man",
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Thornwand dryad",
+  "member": "dryads and alraune",
+  "people": true,
+  "race": "dryad",
+  "gender": "woman",
+  "height_cm": 178,
+  "build": "curvy",
+  "body": "a curvy build, a full bust and hips, smooth birch-white bark skin with dark marks like birch bark, slender twigs growing from the shoulders",
+  "face": "a pretty, sharp face, birch-white skin, long lashes, cold grey-green eyes, long pale hair of fine weeping-birch leaves",
+  "expression": "a disdainful, narrowed stare along the wand",
+  "archetype_family": "cold killer",
+  "twist": "points her wand at one woodcutter and walks on as he grows roots where he stands",
+  "personality": "aloof, quiet, untouched by pleading",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted gown of overlapping pale birch-bark scales that fully covers the bust, long sleeves of fine leaves, bare feet",
+  "details": "a ring of catkins at her brow",
+  "gear": "a long slender wand of living birch with a thorn at its tip",
+  "item": "focus (wand) · casts from the thorn tip",
+  "colors": [
+   [
+    "birch white",
+    "#ece8e0"
+   ],
+   [
+    "leaf green",
+    "#3f7a2f"
+   ],
+   [
+    "birch black",
+    "#2a2a2a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Thorn Archdruid",
+  "member": "druids",
+  "people": true,
+  "race": "westerner",
+  "heritage": "european",
+  "skin": "fair",
+  "gender": "woman",
+  "height_cm": 215,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build, a full bust, a narrow waist and wide hips, fair skin with ivy-green tattoos winding up the arms",
+  "face": "A European face, fair skin, a high-bridged nose, deep-set hazel eyes, dark red lips, long auburn hair crowned with a circlet of thorns",
+  "expression": "a wrathful, imperious glare",
+  "archetype_family": "fanatic",
+  "twist": "burned the abbey that cleared her grove and planted the ashes with thorns",
+  "personality": "furious, devout to the old wood, merciless",
+  "clothing_family": "revealing",
+  "clothes": "a low-cut gown of dark green wool laced up the front, the bust fully covered, split to the thigh, a mantle of black feathers, bare feet",
+  "details": "thorn scratches healed in patterns on her shoulders, a ring of oak leaves in bronze on each wrist",
+  "gear": "a tall staff of black thorn wood, its head a cage of thorns round a pink crystal seed",
+  "item": "focus (staff) · casts from the seed",
+  "colors": [
+   [
+    "ivy green",
+    "#2a5a2a"
+   ],
+   [
+    "auburn",
+    "#8a3a2a"
+   ],
+   [
+    "bark",
+    "#5a3e2a"
+   ]
+  ],
+  "signature": "a thorn-caged seed crystal on her staff and a mantle of black feathers",
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Thorn-spear dryad",
+  "member": "dryads and alraune",
+  "people": true,
+  "race": "dryad",
+  "gender": "man",
+  "height_cm": 200,
+  "build": "hunk",
+  "body": "a tall hunk build, a broad chest and narrow waist, skin of smooth brown oak bark, his forearms grown thick with knotted bark like gauntlets",
+  "face": "a handsome, hard face of oak bark, a strong jaw, bright green eyes, hair of short oak leaves and acorns",
+  "expression": "a fierce, eager glare, fists up",
+  "archetype_family": "savage",
+  "twist": "grows a new thorn head on his spear after every kill and leaves the old one in the body",
+  "personality": "hot-blooded, fearless, loves the press of the front line",
+  "clothing_family": "revealing",
+  "clothes": "a bare chest, a belt of plaited vine, a short kilt of oak leaves over fitted bark breeches, bare root-feet",
+  "details": "a crack healed white across his chest, acorns at his belt",
+  "gear": "a long spear of ironwood whose head is a single huge black thorn",
+  "item": "haft: the thorn head glows",
+  "colors": [
+   [
+    "oak brown",
+    "#6a4a2a"
+   ],
+   [
+    "pollen yellow",
+    "#e8c83a"
+   ],
+   [
+    "slate",
+    "#4a5058"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Briar Knight",
+  "member": "walking plants",
+  "people": false,
+  "race": "briar",
+  "gender": "none",
+  "height_cm": 260,
+  "build": "armoured",
+  "body": "a towering knight-shaped mass of woven black thorn stems, broad shoulders of twisted briar like pauldrons, a chest of thorn-plate, long legs of braided stems, crimson roses blooming at the joints",
+  "face": "a helm-shaped head of woven thorns, a dark visor slit with two pink lights glowing inside",
+  "expression": "a cold, unstoppable advance",
+  "archetype_family": "relentless sentinel",
+  "twist": "grew through a fallen knight's armour until the armour was gone and only the thorns kept his shape",
+  "personality": "silent, knightly in form, merciless in deed",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a single dented steel gauntlet still caught in the briars of one arm",
+  "gear": "a long greatsword of hardened black thorn",
+  "item": "blade: the thorn blade glows",
+  "colors": [
+   [
+    "thorn black",
+    "#221c1a"
+   ],
+   [
+    "crimson bloom",
+    "#a8203a"
+   ],
+   [
+    "steel",
+    "#8a8c90"
+   ]
+  ],
+  "look": "A cool, stunning knight of living thorns with a tall, armoured silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "cool",
+  "signature": "a whole knight's shape grown of thorns and a greatsword of hardened briar",
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Chinese blossom druid",
+  "member": "druids",
+  "people": true,
+  "race": "easterner",
+  "heritage": "chinese",
+  "skin": "fair",
+  "gender": "woman",
+  "height_cm": 166,
+  "build": "slender",
+  "body": "a slender build, long legs and a narrow waist, fair skin",
+  "face": "A Chinese face, fair skin, almond-shaped dark eyes, a small straight nose, long black hair pinned up with flowering twigs",
+  "expression": "a cold, serene contempt",
+  "archetype_family": "sadist",
+  "twist": "sings the trees awake and makes them bloom on the bodies of the fallen",
+  "personality": "serene, devout, quietly pleased by suffering",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted pale pink qipao embroidered with plum branches, a short green shawl, soft cloth shoes",
+  "details": "plum blossoms in her hair, a jade bangle",
+  "gear": "a tall staff of a living plum branch in full blossom",
+  "item": "focus (staff) · casts from the blossoms",
+  "colors": [
+   [
+    "petal pink",
+    "#e890b0"
+   ],
+   [
+    "jade",
+    "#3a8a6a"
+   ],
+   [
+    "plum dark",
+    "#4a2a3a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Bloom Mother",
+  "member": "dryads and alraune",
+  "people": true,
+  "race": "alraune",
+  "gender": "woman",
+  "height_cm": 240,
+  "build": "voluptuous",
+  "body": "an alraune: a voluptuous woman's body, a full bust and wide hips, smooth rose-pink skin, rising waist-deep from a huge open pink peony bloom carried on a walking mass of thick roots, long leafy vines trailing from her arms",
+  "face": "a beautiful, regal face, rose-pink skin, deep crimson eyes, full lips, a great mane of curling pink petals for hair",
+  "expression": "a gloating, possessive stare",
+  "archetype_family": "glutton for power",
+  "twist": "feeds her daughters' roots on the battlefield and wants a forest of them",
+  "personality": "doting on her own, possessive, cruel to all else",
+  "clothing_family": "costume",
+  "clothes": "a bodice of crimson petals that fully covers the bust, long vine sleeves, a crown of pollen-gold stamens",
+  "details": "small buds opening along her vines",
+  "gear": "a long vine sceptre heavy with pink buds",
+  "item": "focus (sceptre) · casts from the buds",
+  "colors": [
+   [
+    "petal pink",
+    "#e890b0"
+   ],
+   [
+    "crimson bloom",
+    "#a8203a"
+   ],
+   [
+    "stamen gold",
+    "#e0b030"
+   ]
+  ],
+  "signature": "a peony bloom as wide as a cart and a crown of golden stamens",
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Nightshade dryad",
+  "member": "dryads and alraune",
+  "people": true,
+  "race": "dryad",
+  "gender": "woman",
+  "height_cm": 176,
+  "build": "slender",
+  "body": "a slender build, long limbs, dusky violet-green skin like a nightshade stem, small dark leaves along the arms",
+  "face": "a sly, beautiful face, dusky violet-green skin, heavy-lidded black eyes, dark purple lips, long black hair hung with purple nightshade flowers and berries",
+  "expression": "a heavy-lidded, malicious stare",
+  "archetype_family": "cold killer",
+  "twist": "leaves a sprig of nightshade in every camp she passes, and someone always eats it",
+  "personality": "sly, patient, spiteful",
+  "clothing_family": "revealing",
+  "clothes": "a wrap of dark leaves round the bust, a long skirt of hanging nightshade vines split to the hip",
+  "details": "glossy black berries strung at her throat",
+  "gear": "a sprig of nightshade flowers and berries held up in her right hand",
+  "item": "focus (sprig) · casts from the berries",
+  "colors": [
+   [
+    "nightshade purple",
+    "#5a2a6a"
+   ],
+   [
+    "leaf green",
+    "#3f7a2f"
+   ],
+   [
+    "berry black",
+    "#1a1220"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Hanging Willow",
+  "member": "walking plants",
+  "people": false,
+  "race": "treant",
+  "gender": "none",
+  "height_cm": 360,
+  "build": "towering",
+  "body": "a towering weeping-willow treant, a pale grey twisted trunk walking on long roots, curtains of long trailing grey-green fronds hanging to the ground like hair, two thin bough-arms with long twig fingers",
+  "face": "a long, sorrowful face in the pale bark behind the fronds, two hollows with cold pink light, a thin crack of a mouth",
+  "expression": "an eerie, mournful menace",
+  "archetype_family": "ancient sovereign",
+  "twist": "stood over the pool where the condemned were drowned, and still weeps their curse on whoever walks beneath",
+  "personality": "slow, sorrowful, vengeful forever",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "old nooses of rotted rope hanging among the fronds",
+  "gear": "its long trailing fronds and twig fingers",
+  "item": "natural (fronds) · casts from the twig fingers",
+  "colors": [
+   [
+    "willow grey",
+    "#a8aaa0"
+   ],
+   [
+    "frond green",
+    "#6a8a5a"
+   ],
+   [
+    "petal pink",
+    "#e890b0"
+   ]
+  ],
+  "look": "An eerie, majestic willow giant with a tall, curtain-fronded silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "cool",
+  "signature": "curtains of fronds to the ground and the nooses of the drowned hanging in them",
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Barkshield warden",
+  "member": "dryads and alraune",
+  "people": true,
+  "race": "dryad",
+  "gender": "man",
+  "height_cm": 195,
+  "build": "musclegut",
+  "body": "a broad musclegut build, a thick round belly over a strong frame, heavy arms, skin of dark mossy elm bark",
+  "face": "a broad, stern face of elm bark, a heavy jaw, deep brown eyes, a beard of grey moss",
+  "expression": "a grim, unyielding glare",
+  "archetype_family": "zealot",
+  "twist": "swore to the oldest tree to stand at its roots and has not moved a step from them in a hundred years",
+  "personality": "stubborn, sworn, unshakable",
+  "clothing_family": "armored",
+  "clothes": "plates of thick dark bark grown over the shoulders and chest, a belt of braided roots, fitted bark breeches, bare root-feet",
+  "details": "moss on the shoulders, a carved rune of the old tree on his chest",
+  "gear": "a round shield of a cross-cut elm slab on his left arm and a thorn-studded club of black oak in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "elm moss",
+    "#5a6a3a"
+   ],
+   [
+    "bark",
+    "#5a3e2a"
+   ],
+   [
+    "slab tan",
+    "#c8a878"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Green Warden",
+  "member": "dryads and alraune",
+  "people": true,
+  "race": "dryad",
+  "gender": "man",
+  "height_cm": 265,
+  "build": "hunk",
+  "body": "a towering hunk build, a broad chest and narrow waist, skin of smooth green-gold living wood, vines and small leaves winding over the shoulders",
+  "face": "a handsome, severe face of green-gold wood, a straight nose, glowing golden eyes, long hair of hanging green leaves, a short leaf beard",
+  "expression": "a cold, righteous wrath",
+  "archetype_family": "cold killer",
+  "twist": "judges every traveller who enters the wood and heals himself on the roots of those he condemns",
+  "personality": "stern, regal, beyond mercy",
+  "clothing_family": "armored",
+  "clothes": "full armour of polished dark bark plates grown seamless over the body, a green leaf mantle, a belt of gold-green vines",
+  "details": "a crown of antler-shaped branches, small white flowers at the joints of his armour",
+  "gear": "a great shield of a cross-cut oak trunk showing all its rings on his left arm, and a long axe of green-gold wood in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "green gold",
+    "#8a9a3a"
+   ],
+   [
+    "blossom white",
+    "#f0f0e8"
+   ],
+   [
+    "bark",
+    "#5a3e2a"
+   ]
+  ],
+  "signature": "a shield cut from a whole oak trunk with a thousand rings",
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Tribal flytrap keeper",
+  "member": "druids",
+  "people": true,
+  "race": "southerner",
+  "heritage": "tribal",
+  "skin": "brown",
+  "gender": "man",
+  "height_cm": 184,
+  "build": "bara",
+  "body": "a heavy bara build, a broad chest and thick arms, warm brown skin painted with green leaf patterns",
+  "face": "A tribal face, warm brown skin, a broad nose, dark deep-set eyes, a strong brow, long black locks tied back with vine",
+  "expression": "a hard, savage glare",
+  "archetype_family": "butcher",
+  "twist": "feeds his flytrap the hands of poachers and lets it choose which hand",
+  "personality": "grim, territorial, fond only of his plant",
+  "clothing_family": "revealing",
+  "clothes": "a bare chest, a loincloth of woven bark cloth over fitted hide shorts, vine cords round his upper arms, bare feet",
+  "details": "green leaf paint over the chest, a necklace of seed pods",
+  "gear": "a short spear of black wood in his right hand; at his side a walking flytrap as big as a great cat, its toothed jaws on a vine leash",
+  "item": "companion (flytrap) + point",
+  "colors": [
+   [
+    "leaf green",
+    "#3f7a2f"
+   ],
+   [
+    "warm brown",
+    "#7a4a30"
+   ],
+   [
+    "jaw red",
+    "#c03030"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Plants",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Briar-Stag Druidess",
+  "member": "druids",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 218,
+  "build": "thick",
+  "body": "a strong thick build, a full bust, broad hips and heavy thighs, sage-green skin with dark bark-brown tattoos of antlers on the arms",
+  "face": "a fierce orc face, sage-green skin, two small ivory tusks, narrow amber eyes, long dark hair knotted with leaves and twigs",
+  "expression": "a wrathful, commanding glare",
+  "archetype_family": "savage",
+  "twist": "grew a stag out of thorn and bramble round the bones of the last white stag, and goes to war walking beside it",
+  "personality": "wild, commanding, at war with every town",
+  "clothing_family": "skimpy",
+  "clothes": "a hide breast wrap, a short kilt of leaves and hide, a cloak of moss, vine wraps on the shins, bare feet",
+  "details": "a crown of small antler tines, crimson berries at her throat",
+  "gear": "a long staff of living ash in her right hand; at her side a great stag of woven thorn and bramble, taller than a horse, crimson roses at its antlers",
+  "item": "companion (briar stag) + point (staff)",
+  "colors": [
+   [
+    "sage",
+    "#7a9a6a"
+   ],
+   [
+    "petal pink",
+    "#e890b0"
+   ],
+   [
+    "bramble brown",
+    "#4a2a1a"
+   ]
+  ],
+  "signature": "a stag of thorn and bramble taller than a horse, grown round a white stag's bones",
+  "change": ""
+ }
+]

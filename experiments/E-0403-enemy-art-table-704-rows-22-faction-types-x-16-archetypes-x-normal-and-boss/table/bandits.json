@@ -1,0 +1,1264 @@
+[
+ {
+  "type": "Bandits",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Bandit wheel-shield thug",
+  "member": "outlaws",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 196,
+  "build": "bara",
+  "body": "a bara furry build: a huge barrel chest and thick arms under coarse grey-brown fur, a lighter buff chest, a heavy wolf tail",
+  "face": "a broad wolf head: grey-brown fur, a scarred muzzle, one notched ear, small yellow eyes under a heavy brow, a black nose",
+  "expression": "a low, bared-fang snarl",
+  "archetype_family": "brute",
+  "twist": "holds the toll road behind an iron-rimmed wheel wrenched off a merchant's wagon",
+  "personality": "slow, stubborn, enjoys the crunch of a shield rim on bone",
+  "clothing_family": "revealing",
+  "clothes": "an open brown hide vest over the bare furred chest, a wide studded belt, patched green wool trousers, rag-wrapped forearms, heavy boots",
+  "details": "a dozen stolen copper rings threaded through one ear, a tally of kills cut into the wheel's spokes",
+  "gear": "an iron-rimmed oak wagon wheel held as a round shield on his left arm, a short heavy hatchet in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "brown hide",
+    "#6a4a30"
+   ],
+   [
+    "moss green",
+    "#4f6b3a"
+   ],
+   [
+    "rust",
+    "#a0522d"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Black Bastion",
+  "member": "hedge knights",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 236,
+  "build": "hunk",
+  "body": "a towering hunk build: broad armoured shoulders, a deep chest, long powerful legs, fair skin",
+  "face": "a European face: fair skin gone hard and pale, a high-bridged broken nose, deep-set grey eyes, a cropped black beard, black hair shaved at the sides",
+  "expression": "a cold, contemptuous stare over the shield rim",
+  "archetype_family": "tyrant",
+  "twist": "a disgraced knight who bars the high pass and takes his toll in blood",
+  "personality": "arrogant, patient, merciless; makes travellers kneel before he lets them die",
+  "clothing_family": "armored",
+  "clothes": "blackened full plate with the heraldry ground off the breastplate, a dark red surcoat cut short at the hips, a black mail skirt, armoured boots",
+  "details": "the scraped-out ghost of a noble crest on his chest, a ring of knightly signets on a chain at his belt",
+  "gear": "a huge black tower shield bolted over with the defaced shields of knights he has beaten, a heavy iron mace in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "black steel",
+    "#2a2a2e"
+   ],
+   [
+    "dark red",
+    "#7a2420"
+   ],
+   [
+    "tarnished silver",
+    "#9a9a96"
+   ]
+  ],
+  "signature": "a tower shield taller than a man, plated with the defaced shields of beaten knights",
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Highway axe-woman",
+  "member": "outlaws",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "slavic",
+  "skin": "fair",
+  "height_cm": 182,
+  "build": "thick",
+  "body": "a thick build: broad strong shoulders, heavy arms, a full bust, wide hips and solid thighs, fair skin flushed by the cold",
+  "face": "a Slavic face: fair ruddy skin, broad high cheekbones, a wide jaw, pale grey eyes, thick copper-red braids, a scar through one eyebrow",
+  "expression": "a wide-eyed, savage glare",
+  "archetype_family": "savage",
+  "twist": "a woodcutter's widow who took to the road and fells travellers like oaks",
+  "personality": "loud, wild, swings first and laughs at the screaming",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted dark red wool kirtle laced tight over the bust, rolled sleeves, a broad hide belt, a short brown wool skirt over fitted trousers, fur-lined boots",
+  "details": "a fox-pelt mantle pinned with a stolen silver brooch, axe-callused hands",
+  "gear": "a long two-handed felling axe with a wide iron head, held in both hands",
+  "item": "haft: the axe head",
+  "colors": [
+   [
+    "dark red",
+    "#7a2420"
+   ],
+   [
+    "fox orange",
+    "#c4632a"
+   ],
+   [
+    "birch white",
+    "#e6e0d0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Millstone",
+  "member": "outlaws",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 262,
+  "build": "musclegut",
+  "body": "a towering musclegut build: a huge round belly over a massively muscled frame, arms like tree trunks, dark moss-green skin",
+  "face": "a heavy orc face: dark moss-green skin, two thick chipped tusks, a flattened nose, small red eyes, a shaved scalp with one long black topknot, a thick black beard",
+  "expression": "a bellowing roar, the tusks bared",
+  "archetype_family": "brute",
+  "twist": "swings the millstone of the village he burned, on a ship's chain",
+  "personality": "boastful, crushing, never runs; pounds his chest before he charges",
+  "clothing_family": "revealing",
+  "clothes": "bare chest and belly, a wide iron-studded belt, baggy brown trousers bound at the shin with rope, iron-shod boots, a bear-pelt mantle",
+  "details": "the chain wound three times round his left forearm, a ring through his nose, faded green war paint",
+  "gear": "a millstone as wide as a wagon wheel on a thick iron chain, swung in both hands",
+  "item": "haft: the millstone (flail)",
+  "colors": [
+   [
+    "moss green",
+    "#3e5a34"
+   ],
+   [
+    "iron",
+    "#5a5c60"
+   ],
+   [
+    "millstone grey",
+    "#a8a49a"
+   ]
+  ],
+  "signature": "a whole village millstone swung on an anchor chain",
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Bandit hook-knife cutthroat",
+  "member": "outlaws",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "korean",
+  "skin": "fair",
+  "height_cm": 168,
+  "build": "slender",
+  "body": "a slender build: long legs, a narrow waist, lean wiry arms, fair skin",
+  "face": "a Korean face: fair porcelain skin, single-lidded narrow dark eyes, a small straight nose, high cheekbones, a sleek black bob cut sharp at the jaw",
+  "expression": "a flat, cold stare",
+  "archetype_family": "cold killer",
+  "twist": "cuts purse strings and throats with the same flick and never looks back",
+  "personality": "silent, quick, patient as a cat at a mousehole",
+  "clothing_family": "skintight",
+  "clothes": "a close-fitting black wool jerkin laced up the sides, fitted dark hose, a short forest-green hooded capelet, soft wrapped boots",
+  "details": "a thin white scar across the throat, a row of stolen earrings up one ear",
+  "gear": "two short hooked knives, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "forest green",
+    "#3a5a3a"
+   ],
+   [
+    "black",
+    "#1e1e22"
+   ],
+   [
+    "pewter",
+    "#8a8c90"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "Silk-Knife Vesh",
+  "member": "outlaws",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 226,
+  "build": "hunk",
+  "body": "a tall hunk furry build: broad shoulders, a lean muscled chest and long limbs under sleek tawny fur with dark rosettes, a cream chest, a long spotted tail",
+  "face": "a leopard-cat head: tawny fur with dark rosettes, narrowed green eyes, long white whiskers, a split ear, a small scar on the lip",
+  "expression": "a mocking, toothy grin",
+  "archetype_family": "mocking duelist",
+  "twist": "bows to each victim before he opens them, and wears their best clothes after",
+  "personality": "vain, quick-witted, cruel; dances round a fight and laughs at clumsy blows",
+  "clothing_family": "revealing",
+  "clothes": "an open crimson silk coat taken from a lord, no shirt beneath, a wide black sash, fitted dark breeches, tall cuffed boots",
+  "details": "small knife hilts in loops all along the coat lining, gold rings on every finger",
+  "gear": "two long curved daggers, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "crimson silk",
+    "#9a2a2a"
+   ],
+   [
+    "tawny",
+    "#c08a4a"
+   ],
+   [
+    "black",
+    "#1c1a1c"
+   ]
+  ],
+  "signature": "a lord's crimson coat lined with a hundred stolen knives",
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Bandit ring-taker",
+  "member": "outlaws",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "desert",
+  "skin": "brown",
+  "height_cm": 186,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a hard muscled chest and arms, a narrow waist, warm brown skin",
+  "face": "a desert face: warm brown skin, a strong hooked nose, heavy-lidded dark eyes, a trimmed black beard, black hair under a dark red headwrap",
+  "expression": "a slow, cruel sneer",
+  "archetype_family": "butcher",
+  "twist": "takes rings with the fingers still in them",
+  "personality": "unhurried, mean, likes to make them beg",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long-sleeved brown linen shirt under a sleeveless hide jerkin, a dark red sash, loose sand trousers bound at the ankle, soft desert boots",
+  "details": "a cord strung with dozens of stolen rings round his neck",
+  "gear": "a broad single-edged falchion in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "sand",
+    "#c8aa78"
+   ],
+   [
+    "dark red",
+    "#7a2420"
+   ],
+   [
+    "umber",
+    "#4a3220"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Bandit King",
+  "member": "outlaws",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "roman",
+  "skin": "fair",
+  "height_cm": 240,
+  "build": "bara",
+  "body": "a huge bara build: a massive chest and shoulders, thick arms, a heavy waist, fair sun-reddened skin",
+  "face": "a Roman face: fair skin, a strong aquiline nose, a heavy square jaw, dark curly hair and a short curly beard, hard brown eyes",
+  "expression": "an imperious glower",
+  "archetype_family": "tyrant",
+  "twist": "crowned himself with a duke's circlet and holds court on a throne of wagon wheels",
+  "personality": "commanding, greedy, grand; calls his gang his court",
+  "clothing_family": "costume",
+  "clothes": "a cloak stitched from captured noble banners, a gilded breastplate over a green doublet, wide red breeches, tall boots",
+  "details": "a stolen gold circlet worn crooked, a dozen gold chains on his chest",
+  "gear": "a heavy broadsword with a gilded hilt in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "gold",
+    "#c9a23a"
+   ],
+   [
+    "forest green",
+    "#3a5a3a"
+   ],
+   [
+    "banner red",
+    "#a8302a"
+   ]
+  ],
+  "signature": "a stolen duke's gold circlet and a cloak of captured banners",
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Bandit poacher",
+  "member": "outlaws",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 178,
+  "build": "slender",
+  "body": "a slender build: long legs, a narrow waist, lean arms, pale skin",
+  "face": "a sharp elf face: pale skin, long pointed ears, narrow hazel eyes, ash-brown hair in a long rough braid, a thin scar over the nose",
+  "expression": "a narrow-eyed, patient stare",
+  "archetype_family": "cold killer",
+  "twist": "a royal forester gone bad who hunts the king's men in the king's own wood",
+  "personality": "patient, silent, merciless; waits hours for one shot",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted green hooded jerkin with mottled leaf patches, close brown hose, hide bracers, soft boots",
+  "details": "oak leaves woven into her hood, bark-brown paint under the eyes",
+  "gear": "a yew longbow taller than she is, a quiver of long grey-fletched arrows at her hip",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "leaf green",
+    "#4a6a3a"
+   ],
+   [
+    "bark brown",
+    "#5a4030"
+   ],
+   [
+    "ash grey",
+    "#9a9890"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Crow Mother",
+  "member": "outlaws",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "woman",
+  "height_cm": 222,
+  "build": "athletic",
+  "body": "an athletic build: strong shoulders and back, toned arms, a firm waist, long legs, sun-browned skin, black wolf ears and a bushy black tail",
+  "face": "a striking wolf-eared face: sun-browned skin, black wolf ears, cold gold eyes, sharp cheekbones, long black hair woven with crow feathers",
+  "expression": "a feral, unblinking hunter's stare",
+  "archetype_family": "savage",
+  "twist": "leaves a crow feather in every corpse and keeps the count in her hair",
+  "personality": "proud, wild, cruel; names her mark before she looses",
+  "clothing_family": "revealing",
+  "clothes": "a black feathered mantle over a fitted brown hide bodice open at the sides, bare midriff, a short wrapped skirt over fitted hose, knee bracers",
+  "details": "hundreds of black crow feathers in her hair and mantle, a necklace of arrowheads",
+  "gear": "a great recurve warbow of horn and black yew taller than she is, a quiver of black-fletched arrows at her hip",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "crow black",
+    "#1e1c22"
+   ],
+   [
+    "bone",
+    "#d8d0c0"
+   ],
+   [
+    "bronze",
+    "#9a6a3a"
+   ]
+  ],
+  "signature": "a horn-and-yew warbow longer than she is tall, and a mantle of a hundred crow feathers",
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Bandit highwaywoman",
+  "member": "outlaws",
+  "people": true,
+  "race": "westerner",
+  "gender": "woman",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 172,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, full hips and thighs, fair skin",
+  "face": "a European face: fair freckled skin, a high-bridged nose, sharp green eyes, dark auburn hair loose under a tricorn hat, a beauty mark by the lip",
+  "expression": "a mocking sneer",
+  "archetype_family": "mocking duelist",
+  "twist": "calls \"stand and deliver\" and shoots whoever stands",
+  "personality": "brazen, quick, cruel for the fun of it",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted dark red long coat with brass buttons, a laced cream shirt open at the collar, a black corset belt, tight brown breeches, tall black boots, a black tricorn",
+  "details": "a black silk mask pushed up on the brow, a stolen pearl necklace",
+  "gear": "two long flintlock pistols, one in each hand",
+  "item": "launcher ×2 (pistols)",
+  "colors": [
+   [
+    "dark red",
+    "#7a2420"
+   ],
+   [
+    "cream",
+    "#e0d4b8"
+   ],
+   [
+    "black",
+    "#1c1c1c"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Pistol Baron",
+  "member": "outlaws",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "height_cm": 225,
+  "build": "hunk",
+  "body": "a tall hunk build: broad shoulders, a hard chest, strong arms, light tan skin",
+  "face": "a Chinese face: light tan skin, sharp single-lidded black eyes, a long straight nose, a thin black mustache and goatee, long black hair tied in a high tail",
+  "expression": "a bored, cold-eyed sneer",
+  "archetype_family": "sadist",
+  "twist": "fires one pistol after another and throws each empty one at the dying",
+  "personality": "lazy, cruel, precise; never reloads in a fight",
+  "clothing_family": "military",
+  "clothes": "an officer's dark green coat with the insignia cut off, open over a bare chest, a wide bandolier, black breeches, tall boots",
+  "details": "a powder-burn scar across the jaw, brass powder flasks on a cord",
+  "gear": "a long flintlock pistol in each hand and a bandolier of four more loaded pistols across his chest",
+  "item": "launcher ×2 (pistols)",
+  "colors": [
+   [
+    "bottle green",
+    "#2e4a36"
+   ],
+   [
+    "brass",
+    "#b08a3a"
+   ],
+   [
+    "black",
+    "#1a1a1a"
+   ]
+  ],
+  "signature": "a bandolier of loaded pistols across the chest, spent ones thrown away",
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Bandit hatchet-thrower",
+  "member": "outlaws",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 172,
+  "build": "athletic",
+  "body": "an athletic build: toned arms and shoulders, a firm waist, strong legs, light olive skin, tabby cat ears and a long striped tail",
+  "face": "a sharp catkin face: light olive skin, tabby-striped cat ears, slit-pupilled amber eyes, a short messy mane of brown hair, a nicked ear",
+  "expression": "a hissing snarl, the fangs shown",
+  "archetype_family": "savage",
+  "twist": "can split a lantern at thirty paces and does it for the screaming in the dark",
+  "personality": "twitchy, wild, quick to throw",
+  "clothing_family": "skimpy",
+  "clothes": "a cropped brown hide top, a wide belt of hatchet loops, short brown hide shorts, bare thighs, wrapped shins and sandals",
+  "details": "a necklace of teeth, cloth wraps on the wrists",
+  "gear": "four small throwing hatchets in belt loops, one raised in her right hand",
+  "item": "thrown (hatchet)",
+  "colors": [
+   [
+    "tan hide",
+    "#a07a4a"
+   ],
+   [
+    "iron",
+    "#5a5c60"
+   ],
+   [
+    "moss",
+    "#6a7a3a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "Ten-Axe Haldor",
+  "member": "outlaws",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 228,
+  "build": "bear",
+  "body": "a huge bear build: a massive barrel chest and belly, thick arms, broad shoulders, fair ruddy skin with red-gold chest hair",
+  "face": "a Nordic face: fair ruddy skin, a broad flat nose, small pale blue eyes, a huge braided red-gold beard, a shaved scalp tattooed with knotwork",
+  "expression": "a wrathful roar",
+  "archetype_family": "brute",
+  "twist": "carries ten axes and has never needed the tenth twice",
+  "personality": "loud, reckless, delights in the thud of iron in a shield",
+  "clothing_family": "revealing",
+  "clothes": "a heavy bear-pelt mantle, bare chest and belly, a harness of hide straps holding axe loops, wool trousers wrapped to the knee, fur boots",
+  "details": "knotwork tattoos over the scalp, iron rings in the beard braids",
+  "gear": "small throwing axes in loops all over his harness and belt, and one huge bearded throwing axe raised in his right hand",
+  "item": "thrown (axe)",
+  "colors": [
+   [
+    "iron",
+    "#5a5c60"
+   ],
+   [
+    "red-gold",
+    "#c0602a"
+   ],
+   [
+    "bear brown",
+    "#4a3020"
+   ]
+  ],
+  "signature": "a bearded throwing axe the size of a felling axe, and nine more on his harness",
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Hedge poisoner",
+  "member": "hedge wizards",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "indian",
+  "skin": "brown",
+  "height_cm": 170,
+  "build": "voluptuous",
+  "body": "a voluptuous build: a full bust, a narrow waist, wide hips and full thighs, warm brown skin",
+  "face": "an Indian-style face: warm brown skin, large dark kohl-lined eyes, a straight nose with a small gold nose ring, full dark lips, long black hair in a thick braid",
+  "expression": "a knowing, venomous smile",
+  "archetype_family": "schemer",
+  "twist": "sells cures in the market and the sickness for them on the road",
+  "personality": "soft-voiced, patient, poisonous",
+  "clothing_family": "revealing",
+  "clothes": "a dark green fitted bodice baring the midriff, a long wrapped brown skirt slit to the thigh, a belt of flask loops, bare feet with ankle bells",
+  "details": "stained fingertips, a row of glass vials in loops at her hips, gold bangles",
+  "gear": "a stoppered glass flask of green poison raised in her right hand, more vials at her belt",
+  "item": "thrown (flask)",
+  "colors": [
+   [
+    "poison green",
+    "#5a8a3a"
+   ],
+   [
+    "brown",
+    "#6a4a30"
+   ],
+   [
+    "gold",
+    "#d0a040"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "Mother Cinder",
+  "member": "outlaws",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 232,
+  "build": "curvy",
+  "body": "a tall curvy build: a full bust, a strong waist, broad hips and thick muscled thighs, ash-grey green skin",
+  "face": "a hard orc face: ash-grey green skin, two short tusks, a soot-smudged nose, narrow amber eyes, a black braided mohawk, a burn scar on one cheek",
+  "expression": "a gloating sneer",
+  "archetype_family": "schemer",
+  "twist": "smuggles black powder to every war and keeps the best kegs for herself",
+  "personality": "greedy, fearless, loves the sound of a wagon going up",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted dark red smuggler's coat, a laced black bodice, sturdy brown trousers, heavy boots, a bandolier of clay firepots",
+  "details": "soot on her forearms, a powder-horn earring, a slow-match cord wound round one wrist",
+  "gear": "a round clay firepot with a lit fuse in her right hand, a small iron-hooped powder keg on her back",
+  "item": "thrown (bomb)",
+  "colors": [
+   [
+    "ember orange",
+    "#d06a2a"
+   ],
+   [
+    "cream",
+    "#e0d4b8"
+   ],
+   [
+    "iron",
+    "#5a5c60"
+   ]
+  ],
+  "signature": "an iron-hooped powder keg on her back, fused and ready",
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Hedge charm-seller",
+  "member": "hedge wizards",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "japanese",
+  "skin": "fair",
+  "height_cm": 176,
+  "build": "slender",
+  "body": "a slender build: narrow shoulders, long limbs, a lean waist, fair skin",
+  "face": "a Japanese face: fair skin, narrow single-lidded dark eyes, a thin sharp nose, a sly thin mouth, long black hair tied loose at the nape with a strand over one eye",
+  "expression": "a sly, sidelong sneer",
+  "archetype_family": "schemer",
+  "twist": "sells luck charms to travellers and curses whoever bought the cheap ones",
+  "personality": "oily, polite, vindictive",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long dark brown travelling coat over a cream shirt, a green sash hung with charm strings, loose trousers, straw sandals",
+  "details": "paper and copper charms tied all over his sleeves, a cracked jade bead on a cord",
+  "gear": "a crooked hazel staff hung with copper charms and little bells",
+  "item": "focus (staff) · casts from the charms",
+  "colors": [
+   [
+    "cream",
+    "#e0d4b8"
+   ],
+   [
+    "copper",
+    "#b0683a"
+   ],
+   [
+    "jade",
+    "#4a8a6a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Hermit of Hollow Fen",
+  "member": "outcasts",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 214,
+  "build": "mature",
+  "body": "a tall mature build: a long lean frame, broad bony shoulders, sinewy arms, grey-pale skin",
+  "face": "a gaunt elf face: grey-pale skin, long pointed ears, sunken pale eyes, a long hooked nose, a long white beard and wild white hair tangled with reeds",
+  "expression": "a fixed, glassy stare, the lips moving without sound",
+  "archetype_family": "hollow puppet",
+  "twist": "an exiled court sage who obeys the voice in his cracked mirror",
+  "personality": "muttering, unreadable, then suddenly vicious",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long hooded robe of moss-green wool over a cream undertunic, a rope belt hung with reed bundles, bare feet",
+  "details": "reed and bone charms woven into his hair, a mirror shard on a cord",
+  "gear": "a tall gnarled staff topped by a cracked bronze mirror in a frame of antlers",
+  "item": "focus (staff) · casts from the mirror",
+  "colors": [
+   [
+    "moss green",
+    "#4a5e3a"
+   ],
+   [
+    "bone",
+    "#d8ccb0"
+   ],
+   [
+    "bronze",
+    "#9a7040"
+   ]
+  ],
+  "signature": "a staff crowned with a cracked bronze mirror that speaks to him",
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Hedge fire-trickster",
+  "member": "hedge wizards",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "woman",
+  "height_cm": 174,
+  "build": "athletic",
+  "body": "an athletic build: toned shoulders and arms, a firm flat waist, strong legs, sun-browned skin, grey wolf ears and a bushy grey tail",
+  "face": "a fierce wolf-eared face: sun-browned skin, pointed grey wolf ears, sharp yellow eyes, a wild grey mane of hair, soot smudged on the cheeks",
+  "expression": "a wild, gleeful glare",
+  "archetype_family": "sadist",
+  "twist": "breathes oil across a torch at village fairs and across thatch roofs on the road",
+  "personality": "restless, cackling, loves a fire too much",
+  "clothing_family": "skimpy",
+  "clothes": "a short dark red wrap top, a brown hide skirt split to the hip, a belt of oil flasks, bare arms and midriff, wrapped boots",
+  "details": "burn scars on her forearms, brass rings in her wolf ears",
+  "gear": "a short iron staff with an oil cup at its head",
+  "item": "focus (staff) · casts from the oil cup",
+  "colors": [
+   [
+    "dark red",
+    "#7a2420"
+   ],
+   [
+    "ash grey",
+    "#8a8a88"
+   ],
+   [
+    "ochre",
+    "#c08a30"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Smoke Lord",
+  "member": "hedge wizards",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 232,
+  "build": "bara",
+  "body": "a huge bara build: a massive scaled chest and belly, thick arms, a heavy tail, charcoal-grey scales with a pale ash belly",
+  "face": "a dragonkin head: a broad charcoal-scaled snout, two thick curling horns, ember-amber eyes, soot-darkened fangs, a crest of black spines",
+  "expression": "a slow, imperious glare",
+  "archetype_family": "glutton for power",
+  "twist": "rules three bandit gangs by burning out any fourth",
+  "personality": "patient, greedy, grand; speaks softly and burns loudly",
+  "clothing_family": "costume",
+  "clothes": "a long dark green court-magus robe with its crest cut away, open over the scaled chest, a wide brass-studded belt, heavy trousers, armoured greaves",
+  "details": "a chain of stolen guild seals across the chest, soot along his horns",
+  "gear": "a tall iron staff topped with a cage holding a great amber stone",
+  "item": "focus (staff) · casts from the caged stone",
+  "colors": [
+   [
+    "charcoal",
+    "#3a3a3e"
+   ],
+   [
+    "smoky amber",
+    "#d08a30"
+   ],
+   [
+    "forest green",
+    "#3a5a3a"
+   ]
+  ],
+  "signature": "a staff caging a great amber stone, and a chain of stolen guild seals",
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Hedge wand-duellist",
+  "member": "hedge wizards",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 192,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a hard muscled chest, a narrow waist, sage-green skin",
+  "face": "a sharp orc face: sage-green skin, two small filed tusks, a long thin nose, cold golden eyes, black hair slicked back into a queue",
+  "expression": "a contemptuous, half-lidded stare",
+  "archetype_family": "mocking duelist",
+  "twist": "bows to his target, counts aloud to three and fires on two",
+  "personality": "theatrical, cruel, vain about his aim",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted brown hide doublet with brass buttons, a cream ruffled collar, close dark green breeches, tall boots, a short black cape",
+  "details": "a monocle of smoked amber glass, rings on every finger",
+  "gear": "a long black thornwood wand capped with an amber bead, in his right hand",
+  "item": "focus (wand) · casts from the amber bead",
+  "colors": [
+   [
+    "brown hide",
+    "#6a4a30"
+   ],
+   [
+    "sage",
+    "#8aa07a"
+   ],
+   [
+    "amber",
+    "#d89a3a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Deserter Magus",
+  "member": "outlaws",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "height_cm": 228,
+  "build": "hunk",
+  "body": "a tall hunk build: broad shoulders, a strong chest, powerful arms, light olive skin",
+  "face": "a Mediterranean face: light olive skin, a strong straight nose, dark hooded eyes, a trimmed black beard streaked grey at the chin, short black curls",
+  "expression": "a cold, disdainful glare",
+  "archetype_family": "tyrant",
+  "twist": "a royal war-mage who deserted with the army's pay and hunts the men sent to bring him back",
+  "personality": "proud, bitter, exact; one bolt for each man",
+  "clothing_family": "military",
+  "clothes": "an officer's long war-coat in iron grey with the regiment's facings cut away, open over a dark red waistcoat, an empty sword belt, black breeches, tall boots",
+  "details": "a dented officer's gorget at the throat, a pay-chest key on a chain",
+  "gear": "a long iron war-wand of the royal army, its tip set with a fist-sized smoky crystal",
+  "item": "focus (wand) · casts from the crystal",
+  "colors": [
+   [
+    "iron grey",
+    "#5a5c60"
+   ],
+   [
+    "dark red",
+    "#7a2420"
+   ],
+   [
+    "olive",
+    "#7a7a4a"
+   ]
+  ],
+  "signature": "an army war-wand twice the length of a common one, set with a fist-sized crystal",
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Bandit wrecker",
+  "member": "outlaws",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 176,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, full hips, strong arms, fair windburned skin",
+  "face": "a Nordic face: fair windburned skin, broad high cheekbones, a strong jaw, ice-blue eyes, platinum-blond hair shaved on one side and braided on the other",
+  "expression": "a fierce, hungry glare",
+  "archetype_family": "butcher",
+  "twist": "lured ships onto the rocks and now cuts down the survivors with a charm-etched cutlass",
+  "personality": "fearless, greedy, quick to kill a witness",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted dark green sea-coat with brass buttons, a laced cream shirt, a wide red sash, tight brown breeches, tall boots folded at the knee",
+  "details": "a gold hoop in one ear, tattooed rope knots round both wrists",
+  "gear": "a broad cutlass with a dark, charm-etched blade in her right hand",
+  "item": "blade: the blade glows amber",
+  "colors": [
+   [
+    "sea green",
+    "#2e5a4e"
+   ],
+   [
+    "brass",
+    "#b8903a"
+   ],
+   [
+    "platinum",
+    "#d8d8d0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Oathbreaker",
+  "member": "hedge knights",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 220,
+  "build": "hunk",
+  "body": "a tall hunk build: broad armoured shoulders, a deep chest, long legs, pale ashen skin",
+  "face": "a severe elf face: pale ashen skin, long pointed ears, hollow cheeks, cold violet eyes, long straight black hair, a thin scar from brow to jaw",
+  "expression": "a cold, wrathful glare",
+  "archetype_family": "fanatic",
+  "twist": "broke every vow to his order for a cursed sword and now serves the sword alone",
+  "personality": "silent, relentless, devoted to the blade",
+  "clothing_family": "armored",
+  "clothes": "blackened full plate with jagged pauldrons, a dark red tabard, a long black cape, armoured boots",
+  "details": "his order's crest hacked off the breastplate, a black iron circlet",
+  "gear": "a great two-handed black sword with runes cut down the blade",
+  "item": "blade: the runes glow amber",
+  "colors": [
+   [
+    "black steel",
+    "#26262a"
+   ],
+   [
+    "smoky amber",
+    "#d8902a"
+   ],
+   [
+    "dark red",
+    "#6a1e1a"
+   ]
+  ],
+  "signature": "a cursed black greatsword taller than a man",
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Bandit horn-blower",
+  "member": "outlaws",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "tribal",
+  "skin": "brown",
+  "height_cm": 188,
+  "build": "musclegut",
+  "body": "a musclegut build: a broad round belly over a heavy muscled frame, thick arms, deep brown skin",
+  "face": "a tribal face: deep brown skin, a broad nose, heavy brows, dark fierce eyes, a shaved head and a black beard braided in two",
+  "expression": "a savage, wide-eyed glare",
+  "archetype_family": "savage",
+  "twist": "blows the ambush call so the caravan hears death coming",
+  "personality": "loud, tireless, works the gang into a frenzy",
+  "clothing_family": "revealing",
+  "clothes": "bare chest and belly, a dark red sash, a hide strap across the chest, baggy brown trousers bound at the shins, bare feet",
+  "details": "white ochre stripes painted down the arms, bone plugs in the ears",
+  "gear": "a long ox-horn war horn bound in iron bands, held in both hands",
+  "item": "focus (horn) · casts from the horn's mouth",
+  "colors": [
+   [
+    "deep brown",
+    "#4a2e1e"
+   ],
+   [
+    "dark red",
+    "#7a2420"
+   ],
+   [
+    "white ochre",
+    "#f0e8d0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Horn of the Pass",
+  "member": "outlaws",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 228,
+  "build": "bara",
+  "body": "a huge bara furry build: a massive chest and shoulders, thick arms, a heavy waist, glossy black fur with a grey chest, a thick black tail",
+  "face": "a panther head: glossy black fur, a grey-streaked muzzle, burning orange eyes, a notched ear ringed with brass, long fangs",
+  "expression": "a deep, wrathful snarl",
+  "archetype_family": "savage",
+  "twist": "sounds a war horn taken from a slain hill-king, and the gang fights mad while it lasts",
+  "personality": "grim, tireless, cruel; sounds the horn louder as the blood flows",
+  "clothing_family": "revealing",
+  "clothes": "a bear-pelt mantle, bare chest, a heavy harness of hide straps, baggy dark red trousers, wrapped feet",
+  "details": "brass rings in one ear, captured sword hilts hung on chains from the horn",
+  "gear": "a great bronze war horn as long as he is tall, its mouth cast as a roaring boar's head, held in both hands",
+  "item": "focus (horn) · casts from the boar-head mouth",
+  "colors": [
+   [
+    "black fur",
+    "#1e1e20"
+   ],
+   [
+    "caravan brass",
+    "#c8a040"
+   ],
+   [
+    "cream",
+    "#e0d4b8"
+   ]
+  ],
+  "signature": "a bronze war horn as long as he is tall, its mouth a roaring boar's head",
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Outcast poppet-witch",
+  "member": "outcasts",
+  "people": true,
+  "race": "westerner",
+  "gender": "woman",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 170,
+  "build": "slender",
+  "body": "a slender build: long limbs, a narrow waist, a small bust, pale fair skin",
+  "face": "a European face: pale fair skin, sharp cheekbones, deep-set hazel eyes ringed dark, a thin nose, long tangled black hair with a white streak",
+  "expression": "a hateful, unblinking stare",
+  "archetype_family": "sadist",
+  "twist": "driven out of her village, she stitches each traveller's hair into a doll and drives the nails in slowly",
+  "personality": "whispering, spiteful, patient",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long dark green hooded wool dress belted with rope, a brown shawl knotted at the bust, bare feet",
+  "details": "dried flowers and pins in her hair, needle-scarred fingertips",
+  "gear": "a nail-pierced cloth doll in her left hand and a long iron nail in her right",
+  "item": "focus (doll) · casts from the doll",
+  "colors": [
+   [
+    "midnight",
+    "#2a2a40"
+   ],
+   [
+    "bone",
+    "#d8d0b8"
+   ],
+   [
+    "forest green",
+    "#3a5a3a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "Mother Gallows",
+  "member": "outcasts",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "chinese",
+  "skin": "pale",
+  "height_cm": 214,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a full bust, a narrow waist, wide hips, long legs, pale ivory skin",
+  "face": "a Chinese face: pale ivory skin, long narrow dark eyes lined in red, a fine nose, dark red lips, long black hair pinned up with iron needles",
+  "expression": "a cold, cruel smile",
+  "archetype_family": "glutton for power",
+  "twist": "cut the hand from a hanged thief and burns its fingers to steal the will of the living",
+  "personality": "calm, commanding, merciless; the gang fears her more than any lord",
+  "clothing_family": "revealing",
+  "clothes": "a long black gown open in a deep V to the waist over a dark red bodice cut low, slit to the hip on one side, a shawl of black crow feathers, bare feet",
+  "details": "a black silk noose worn as a necklace, iron rings on every finger",
+  "gear": "a Hand of Glory, a dried hand holding five black candles, raised in her left hand",
+  "item": "focus (hand of glory) · casts from the candles",
+  "colors": [
+   [
+    "crow black",
+    "#141418"
+   ],
+   [
+    "blood red",
+    "#9a1a1a"
+   ],
+   [
+    "jade",
+    "#4a8a6a"
+   ]
+  ],
+  "signature": "a Hand of Glory: a hanged thief's dried hand holding five black candles",
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Hedge knight of the chain",
+  "member": "hedge knights",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 186,
+  "build": "athletic",
+  "body": "an athletic build: strong shoulders, toned arms, a firm waist, long powerful legs, pale grey skin with dark slate scales on the shoulders and hips, a long scaled tail",
+  "face": "a severe dragonkin face: pale grey skin, two short black horns swept back, steel-grey slit-pupilled eyes, a hard mouth, short black hair cut at the jaw",
+  "expression": "a grim, contemptuous stare",
+  "archetype_family": "fanatic",
+  "twist": "keeps the vows of her fallen order to the letter and kills every traveller who will not swear to her",
+  "personality": "rigid, solemn, utterly without mercy",
+  "clothing_family": "armored",
+  "clothes": "black scale armour over dark mail, a forest-green surcoat bearing a black chain where her order's sun once was, black plate pauldrons and vambraces, armoured boots",
+  "details": "a holy medal hung upside down on its chain, a scar across the lips",
+  "gear": "a round black shield banded with iron on her left arm and a spiked morningstar on a short haft in her right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "black steel",
+    "#2a2a2e"
+   ],
+   [
+    "forest green",
+    "#3a5a3a"
+   ],
+   [
+    "slate",
+    "#6a7078"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Lord of the Black Company",
+  "member": "hedge knights",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 244,
+  "build": "bara",
+  "body": "a towering bara build: a massive armoured chest and shoulders, huge arms, a thick waist, dark olive-green skin",
+  "face": "a scarred orc face: dark olive-green skin, two heavy tusks capped in iron, a broken nose, deep-set red eyes, a shaved head and a black beard braided with iron rings",
+  "expression": "a triumphant, wrathful glare",
+  "archetype_family": "tyrant",
+  "twist": "sells his company's swords to any lord, then takes the lord's castle as his fee",
+  "personality": "grim, commanding, never bargains twice",
+  "clothing_family": "armored",
+  "clothes": "heavy blackened plate with spiked pauldrons, a long dark red cloak, an iron gorget, a mail skirt, armoured boots",
+  "details": "a necklace of captured knightly spurs, the company's black chain sigil painted on one pauldron",
+  "gear": "a black kite shield with an iron chain sigil on his left arm, a war hammer with an anvil-sized head in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "black iron",
+    "#222224"
+   ],
+   [
+    "olive green",
+    "#4a5a2a"
+   ],
+   [
+    "oxblood",
+    "#5a1a18"
+   ]
+  ],
+  "signature": "a black iron crown riveted to his helm and a war hammer with a head like an anvil",
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Outcast boar-keeper",
+  "member": "outcasts",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 190,
+  "build": "bear",
+  "body": "a bear furry build: a heavy barrel chest and round belly, thick arms, shaggy rust-brown fur with a pale chest, a bushy tail",
+  "face": "a wolf head: shaggy rust-brown fur, a grizzled muzzle, wild yellow eyes, a ragged ear, a mane of matted fur",
+  "expression": "a feral, slavering glare",
+  "archetype_family": "butcher",
+  "twist": "lives with his boar in the deep wood and feeds it what is left of the travellers",
+  "personality": "wordless, territorial, horribly patient",
+  "clothing_family": "ragged",
+  "clothes": "a ragged brown hide wrap and a torn green cloak bound with twine, bare furred chest, wrapped feet",
+  "details": "boar bristles and teeth knotted in his mane, old tusk scars across the belly",
+  "gear": "a short boar spear in his right hand; at his side a huge black wild boar with long curved tusks",
+  "item": "companion (boar) + point",
+  "colors": [
+   [
+    "rust brown",
+    "#8a4a2a"
+   ],
+   [
+    "forest green",
+    "#3a5a3a"
+   ],
+   [
+    "boar black",
+    "#2a2420"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Bandits",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Bear-Wife of Blackwood",
+  "member": "outlaws",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 224,
+  "build": "curvy",
+  "body": "a tall curvy build: a full bust, a narrow waist, broad hips, strong arms, tanned golden skin, tufted lynx ears and a short tail",
+  "face": "a fierce catkin face: tanned golden skin, tufted lynx ears, slit-pupilled pale green eyes, freckles across the nose, a mane of tawny hair",
+  "expression": "a predatory stare",
+  "archetype_family": "glutton for power",
+  "twist": "starves her chained cave bear before every ambush",
+  "personality": "cool, proud, cruel to her bear and crueller to the caught",
+  "clothing_family": "revealing",
+  "clothes": "a bear-fur mantle over a dark red bodice laced low, bare midriff, a short brown hide skirt over fitted trousers, tall fur boots",
+  "details": "a bear-claw necklace, the bear's iron chain wound round her left forearm",
+  "gear": "a long iron goad in her right hand; at her side a huge scarred cave bear held on a heavy chain",
+  "item": "companion (bear) + point",
+  "colors": [
+   [
+    "bear brown",
+    "#5a3a24"
+   ],
+   [
+    "dark red",
+    "#7a2420"
+   ],
+   [
+    "tawny",
+    "#c8a060"
+   ]
+  ],
+  "signature": "a starved cave bear twice a man's size on a heavy chain",
+  "change": ""
+ }
+]

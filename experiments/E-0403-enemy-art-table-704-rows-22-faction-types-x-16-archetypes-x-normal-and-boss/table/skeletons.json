@@ -1,0 +1,1294 @@
+[
+ {
+  "type": "Skeletons",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Legion shield skeleton",
+  "member": "skeletons",
+  "people": false,
+  "race": "skeleton",
+  "gender": "none",
+  "height_cm": 185,
+  "build": "armoured",
+  "body": "a tall skeleton of old yellowed bone, a broad ribcage and long arms, the joints dark with grave earth",
+  "face": "a bare skull under a bronze legion helmet with a tall faded red crest and hinged cheek guards, ghost-fire green points burning deep in the eye sockets",
+  "expression": "a cold, unblinking stare from the burning sockets",
+  "archetype_family": "relentless sentinel",
+  "twist": "still dresses its line to the left on a centurion's order given a thousand years ago",
+  "personality": "silent and drilled; locks shields with the dead beside it and never steps back",
+  "clothing_family": "worn",
+  "clothes": "a bronze segmented cuirass green with verdigris, a war skirt of leather strips over the hip bones, bronze greaves on the shins",
+  "details": "a bronze legion tag on a cord round the neck bones, an old sword cut across the skull",
+  "gear": "a tall curved oblong bronze shield green with verdigris, and a short broad stabbing sword",
+  "item": "shield + blade",
+  "colors": [
+   [
+    "verdigris",
+    "#4f8a7a"
+   ],
+   [
+    "legion red",
+    "#9a2a22"
+   ],
+   [
+    "old bronze",
+    "#a07a3a"
+   ]
+  ],
+  "look": "A cool, disciplined legion skeleton behind a tall curved bronze shield",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Ossuary Gate",
+  "member": "bone constructs",
+  "people": false,
+  "race": "bone golem",
+  "gender": "none",
+  "height_cm": 320,
+  "build": "hulking",
+  "body": "a towering golem built of thousands of fused bones: thighbones bundled into its arms and legs, a barrel chest of stacked ribcages, its left forearm grown out into a broad wall of fused skulls",
+  "face": "a heavy head of three skulls fused into one, a crown of jawbones round the brow, two big ghost-fire green eyes in the central skull",
+  "expression": "a slow, crushing glare",
+  "archetype_family": "relentless sentinel",
+  "twist": "was built from the whole ossuary of a city that refused its necromancer",
+  "personality": "plods forward and sets its skull-wall down before the line like a gate closing",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "iron bands riveted round every joint, old grave tags and burial rings caught between the bones",
+  "gear": "its left forearm, a great shield of fused skulls, and a right fist like a bone mallet",
+  "item": "shield + natural (fist)",
+  "colors": [
+   [
+    "bone",
+    "#e3d8bd"
+   ],
+   [
+    "old iron",
+    "#55585e"
+   ],
+   [
+    "grave moss",
+    "#3f5a3a"
+   ]
+  ],
+  "look": "A towering, majestic ossuary golem, a gate of fused skulls on its arm",
+  "tone": "fearsome",
+  "signature": "a cage in its ribcage holding a green heart of ghost-fire, the light its necromancer bound it with",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Rusted dreadknight",
+  "member": "skeletons",
+  "people": false,
+  "race": "skeleton",
+  "gender": "none",
+  "height_cm": 200,
+  "build": "armoured",
+  "body": "a tall broad-framed skeleton of dark old bone, heavy shoulders and long arm bones",
+  "face": "a skull inside a black great helm with a narrow eye slit, ghost-fire green light in the slit",
+  "expression": "a silent, looming menace",
+  "archetype_family": "relentless sentinel",
+  "twist": "was buried standing in its armour so it could rise the moment its barrow was opened",
+  "personality": "slow, heavy and unstoppable; each swing is meant to end a fight",
+  "clothing_family": "worn",
+  "clothes": "the black plate of a knight gone rust-red at every edge, a long grave-blue surcoat hanging from the belt",
+  "details": "barrow dirt in the joints of the plate, the broken chain of a lord's order round its gorget",
+  "gear": "a rust-dark two-handed greatsword as tall as itself, held in both hands",
+  "item": "blade (two-handed)",
+  "colors": [
+   [
+    "rust",
+    "#8a4f2c"
+   ],
+   [
+    "blackened steel",
+    "#2a2a2e"
+   ],
+   [
+    "grave blue",
+    "#2e3f5c"
+   ]
+  ],
+  "look": "A terrifying dreadknight skeleton in black rust-edged plate, a greatsword as tall as itself",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Giant-Bones",
+  "member": "skeletons",
+  "people": false,
+  "race": "giant skeleton",
+  "gender": "none",
+  "height_cm": 380,
+  "build": "towering",
+  "body": "the risen skeleton of a true giant, bones as thick as tree limbs, a ribcage wide enough to hold a man, long heavy arms",
+  "face": "a huge heavy-browed giant's skull with a jutting jaw, two great ghost-fire green eyes, a crown of iron spikes hammered into the skull",
+  "expression": "a slow, terrible bellow without breath",
+  "archetype_family": "territorial brute",
+  "twist": "wears the shields of the army that killed it nailed along its ribs",
+  "personality": "stamps through the line swinging wide, scattering whatever stands near",
+  "clothing_family": "worn",
+  "clothes": "a mail skirt sized for a giant, iron bands round the forearms and shins",
+  "details": "dozens of battered painted shields of a fallen army nailed along its ribcage",
+  "gear": "an enormous club of a whole oak trunk banded with iron at the head, swung in both hands",
+  "item": "haft: the club head",
+  "colors": [
+   [
+    "bone",
+    "#e3d8bd"
+   ],
+   [
+    "oak brown",
+    "#5a3e24"
+   ],
+   [
+    "shield red",
+    "#a8302a"
+   ]
+  ],
+  "look": "A terrifying giant's skeleton crowned with iron spikes, an oak-trunk club in both hands",
+  "tone": "fearsome",
+  "signature": "a giant's whole skeleton with the shields of an army nailed to its ribs",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Bone gladiator",
+  "member": "skeletons",
+  "people": false,
+  "race": "skeleton",
+  "gender": "none",
+  "height_cm": 182,
+  "build": "lithe",
+  "body": "a lean, quick skeleton of pale bone, long arm bones, a narrow ribcage",
+  "face": "a skull in a bronze gladiator's helmet with a wide brim and a grated visor, ghost-fire green eyes behind the grate",
+  "expression": "a hungry, darting stare through the grate",
+  "archetype_family": "cunning stalker",
+  "twist": "fights for the roar of an arena crowd long dead, and pauses as if to hear it",
+  "personality": "circles, feints and darts in with both blades",
+  "clothing_family": "worn",
+  "clothes": "a bronze arm guard on the right arm, a wide bronze belt over a short linen wrap, wrapped shin guards",
+  "details": "a victor's palm scratched into the helmet, a wreath of bronze leaves on the belt",
+  "gear": "two short curved swords, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "bone",
+    "#e3d8bd"
+   ],
+   [
+    "arena sand",
+    "#c9a06a"
+   ],
+   [
+    "sun bronze",
+    "#b0782e"
+   ]
+  ],
+  "look": "A sleek, deadly arena skeleton, twin curved swords held low and ready",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Four-Handed Reaper",
+  "member": "bone constructs",
+  "people": false,
+  "race": "bone construct",
+  "gender": "none",
+  "height_cm": 260,
+  "build": "lithe",
+  "body": "a tall bone construct of two skeletons fused at the spine: four long arms from one broad ribcage, long legs of joined thighbones bent like a beast's",
+  "face": "a long narrow skull with swept-back horns of carved bone, two ghost-fire green eyes",
+  "expression": "a cold, predatory stillness before it strikes",
+  "archetype_family": "apex predator",
+  "twist": "its maker joined two rival duellists so that neither could ever lose again",
+  "personality": "spins into the line, four blades falling from four angles",
+  "clothing_family": "worn",
+  "clothes": "a long grave-blue sash wound round its waist, iron rings on each forearm",
+  "details": "brass wire binding the two spines together, a duellist's signet ring on two of its hands",
+  "gear": "four long curved sickle-blades, one in each hand",
+  "item": "blade ×4",
+  "colors": [
+   [
+    "steel blue",
+    "#4a6a8a"
+   ],
+   [
+    "bone",
+    "#e3d8bd"
+   ],
+   [
+    "copper",
+    "#c06a3a"
+   ]
+  ],
+  "look": "A sleek, deadly four-armed bone reaper, a curved blade in every hand",
+  "tone": "cool",
+  "signature": "four arms and four blades: two duellists' skeletons fused into one",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Lacquer-armoured skeleton",
+  "member": "skeletons",
+  "people": false,
+  "race": "skeleton",
+  "gender": "none",
+  "height_cm": 180,
+  "build": "armoured",
+  "body": "a lean skeleton of old ivory-yellow bone",
+  "face": "a skull in a black-lacquered iron helmet with a flared neck guard and a fierce iron half-mask over the jaw, ghost-fire green eyes",
+  "expression": "a stern, cold glare over the iron mask",
+  "archetype_family": "relentless sentinel",
+  "twist": "still bows to each enemy before it cuts them down",
+  "personality": "measured and exact; one clean cut, then the next",
+  "clothing_family": "worn",
+  "clothes": "lamellar armour of small black-lacquered plates laced with crimson cord, wide shoulder guards, plated thigh guards",
+  "details": "a small crest of three leaves on the helmet, a broken arrow shaft lodged in the lamellar",
+  "gear": "a single curved single-edged sword held in both hands",
+  "item": "blade",
+  "colors": [
+   [
+    "black lacquer",
+    "#1e1c20"
+   ],
+   [
+    "crimson cord",
+    "#8e2030"
+   ],
+   [
+    "bone",
+    "#e3d8bd"
+   ]
+  ],
+  "look": "A cool lacquer-armoured skeleton warrior, a curved sword raised in both hands",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Hollow Marshal",
+  "member": "skeletons",
+  "people": false,
+  "race": "skeleton",
+  "gender": "none",
+  "height_cm": 230,
+  "build": "armoured",
+  "body": "a tall skeleton of polished old bone, a broad upright frame",
+  "face": "a skull under an open gilded helmet with a tall plume of black horsehair, a gold death mask over the face with the eyes cut out, ghost-fire green behind them",
+  "expression": "an imperious, cold command",
+  "archetype_family": "ancient sovereign",
+  "twist": "commands an army it lost in a single afternoon, and means to win the battle this time",
+  "personality": "points the blade and the dead move; steps in only to finish",
+  "clothing_family": "worn",
+  "clothes": "gilded fluted plate over a long grave-blue war coat, a marshal's sash of faded gold across the breastplate",
+  "details": "a marshal's baton thrust through the sash, rows of tarnished medals on the coat",
+  "gear": "a long straight war sword with a gilded basket hilt in its right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "gold",
+    "#c9a23a"
+   ],
+   [
+    "grave blue",
+    "#2e3f5c"
+   ],
+   [
+    "black",
+    "#1a1a1e"
+   ]
+  ],
+  "look": "A majestic skeleton marshal in gilded plate and a gold death mask",
+  "tone": "cool",
+  "signature": "a gold death mask and a marshal's gilded plate: the one skeleton that still gives orders",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Arquebusier skeleton",
+  "member": "skeletons",
+  "people": false,
+  "race": "skeleton",
+  "gender": "none",
+  "height_cm": 182,
+  "build": "spindly",
+  "body": "a thin skeleton of grey-white bone, long steady arm bones",
+  "face": "a skull under a steel morion helmet with a curved crest, ghost-fire green eyes",
+  "expression": "a patient, cold aim",
+  "archetype_family": "cunning stalker",
+  "twist": "lights a slow match that has burned for a century and never shortens",
+  "personality": "plants the fork, waits, and fires once",
+  "clothing_family": "worn",
+  "clothes": "a padded doublet of faded grave blue, puffed breeches, a steel gorget, tall boots",
+  "details": "a bandolier of little wooden powder flasks, a coil of slow match at the belt",
+  "gear": "a long matchlock arquebus and the forked wooden rest it fires from",
+  "item": "launcher (musket)",
+  "colors": [
+   [
+    "grave blue",
+    "#2e3f5c"
+   ],
+   [
+    "buff",
+    "#c8a878"
+   ],
+   [
+    "powder red",
+    "#a03028"
+   ]
+  ],
+  "look": "A cool skeletal arquebusier in a steel morion, a long matchlock on its forked rest",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Wall-Gunner",
+  "member": "skeletons",
+  "people": false,
+  "race": "skeleton",
+  "gender": "none",
+  "height_cm": 250,
+  "build": "towering",
+  "body": "a tall heavy-boned skeleton of an old siege gunner, broad shoulders",
+  "face": "a broad skull under a brimmed iron gunner's helm, a brass sighting lens fixed round one eye socket, ghost-fire green eyes",
+  "expression": "a cold, unhurried aim",
+  "archetype_family": "relentless sentinel",
+  "twist": "has kept the one gate of a fallen fortress covered since the day it fell",
+  "personality": "kneels behind its gun and fires one shot that crosses the whole field",
+  "clothing_family": "worn",
+  "clothes": "a long gunner's coat of faded rust red, an iron breastplate, a wide belt of powder flasks",
+  "details": "a hundred tally marks scratched down its thighbone, a brass gunner's quadrant at the belt",
+  "gear": "a huge wall-gun twice its length, a long iron barrel on a walnut stock",
+  "item": "launcher (wall-gun)",
+  "colors": [
+   [
+    "rust",
+    "#8a4f2c"
+   ],
+   [
+    "walnut",
+    "#4a2e1c"
+   ],
+   [
+    "brass",
+    "#c4a050"
+   ]
+  ],
+  "look": "A terrifying skeletal siege-gunner with a fortress wall-gun twice its length",
+  "tone": "fearsome",
+  "signature": "a fortress wall-gun twice its length and a brass sighting lens set into its skull",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Bone archer",
+  "member": "skeletons",
+  "people": false,
+  "race": "skeleton",
+  "gender": "none",
+  "height_cm": 178,
+  "build": "lithe",
+  "body": "a lean skeleton of pale bone",
+  "face": "a skull under a hood of grave-blue cloth, ghost-fire green eyes",
+  "expression": "a cold, flat stare down the arrow",
+  "archetype_family": "hive mind",
+  "twist": "draws and looses in perfect time with every other archer in its barrow",
+  "personality": "looses fast and steady and never pauses to see what it hit",
+  "clothing_family": "worn",
+  "clothes": "a short hooded cloak of grave blue, a studded leather jerkin, an arm guard of bone plates",
+  "details": "a finger bone tied to the bowstring for luck that never came",
+  "gear": "a short recurved bow of horn and a hip quiver of black-fletched arrows",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "grave blue",
+    "#2e3f5c"
+   ],
+   [
+    "bone",
+    "#e3d8bd"
+   ],
+   [
+    "crow plum",
+    "#5a2a4a"
+   ]
+  ],
+  "look": "A cool skeleton archer in a grave-blue hood, a short horn bow drawn",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Khan of Bones",
+  "member": "skeletons",
+  "people": false,
+  "race": "skeleton",
+  "gender": "none",
+  "height_cm": 225,
+  "build": "armoured",
+  "body": "a broad skeleton of sun-browned old bone",
+  "face": "a skull under a gilded pointed helmet rimmed with black fur, a gold plate on the brow, ghost-fire green eyes",
+  "expression": "a proud, merciless stare",
+  "archetype_family": "ancient sovereign",
+  "twist": "was buried with a thousand archers so it would never go to war alone",
+  "personality": "looses three arrows for every one its archers do",
+  "clothing_family": "worn",
+  "clothes": "gilded lamellar over a long fur-trimmed coat of faded crimson, a wide sash, felt boots",
+  "details": "gold rings on its finger bones, a khan's gold plaque on a chain",
+  "gear": "a short composite bow of dragon horn and gold, and a great quiver of black arrows at its hip",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "crimson",
+    "#8a2030"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ],
+   [
+    "old iron",
+    "#55585e"
+   ]
+  ],
+  "look": "A majestic skeleton khan in gilded lamellar and fur, a short dragon-horn bow drawn",
+  "tone": "cool",
+  "signature": "a short bow of dragon horn and gold, and a khan's gilded fur-rimmed helmet",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Tomb ring-guard",
+  "member": "skeletons",
+  "people": false,
+  "race": "skeleton",
+  "gender": "none",
+  "height_cm": 184,
+  "build": "lithe",
+  "body": "a lean skeleton of sand-pale bone, faded blue paint lines down the arm bones",
+  "face": "a skull wrapped in a striped linen headcloth with a gold band, ghost-fire green eyes",
+  "expression": "a cold, watchful stare",
+  "archetype_family": "relentless sentinel",
+  "twist": "guards a tomb robbed empty centuries ago and still turns back every visitor",
+  "personality": "plants its feet at the front and sends the rings spinning one after another",
+  "clothing_family": "worn",
+  "clothes": "a pleated white linen kilt with a gold-trimmed belt, a broad collar of blue and gold beads, gold arm bands",
+  "details": "faded blue paint on the bones of its arms, a gold scarab clasp on the belt",
+  "gear": "a stack of sharpened bronze throwing rings on its left forearm, one raised to throw in its right hand",
+  "item": "thrown (ring)",
+  "colors": [
+   [
+    "linen white",
+    "#e8e0c8"
+   ],
+   [
+    "lapis",
+    "#2a4a9a"
+   ],
+   [
+    "tomb gold",
+    "#d0a840"
+   ]
+  ],
+  "look": "A cool tomb-guard skeleton in a gold-banded headcloth, a bronze throwing ring raised",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Discus King",
+  "member": "skeletons",
+  "people": false,
+  "race": "skeleton",
+  "gender": "none",
+  "height_cm": 260,
+  "build": "towering",
+  "body": "the tall skeleton of an ancient tomb-king, long and broad-shouldered, its joints capped in gold",
+  "face": "a skull under a tall blue-and-gold striped royal headdress, lapis inlay on the brow, ghost-fire green eyes",
+  "expression": "a regal, merciless stare",
+  "archetype_family": "ancient sovereign",
+  "twist": "had its name chiselled off every monument and rose to carve it back",
+  "personality": "hurls the great ring, catches it as it returns, and hurls again",
+  "clothing_family": "worn",
+  "clothes": "a pleated gold-trimmed kilt, a broad jewelled collar of lapis and gold, gold arm bands and a gold belt",
+  "details": "its name in carved signs on the gold collar",
+  "gear": "a great bronze throwing ring as wide as a shield, its outer edge honed",
+  "item": "thrown (ring)",
+  "colors": [
+   [
+    "tomb gold",
+    "#d0a840"
+   ],
+   [
+    "lapis",
+    "#24408a"
+   ],
+   [
+    "verdigris",
+    "#4f8a7a"
+   ]
+  ],
+  "look": "A majestic tomb-king skeleton under a striped royal headdress, a shield-wide bronze ring raised to throw",
+  "tone": "cool",
+  "signature": "a war ring as wide as a shield and a tomb-king's striped headdress",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Desert embalmer",
+  "member": "necromancers",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "desert",
+  "skin": "brown",
+  "height_cm": 172,
+  "build": "curvy",
+  "body": "a curvy build, a full bust and wide hips, warm brown skin dusted pale with embalming salt at the hands",
+  "face": "A desert face, warm brown skin, heavy-lidded dark eyes lined in black kohl to the temples, a strong straight nose, full lips, long black hair bound in gold rings",
+  "expression": "a cold, contemptuous stare",
+  "archetype_family": "sadist",
+  "twist": "seals the living into her jars as readily as the dead",
+  "personality": "measures every throw, then watches the fumes work",
+  "clothing_family": "revealing",
+  "clothes": "a low-cut black linen dress slit to the hip, a wide gold-trimmed belt, a gauze shawl of grave blue, gold sandals",
+  "details": "gold cuffs on both upper arms, a gold ring through one nostril",
+  "gear": "a sash of stoppered clay burial jars with carved lids, one raised in her right hand to throw",
+  "item": "thrown (jar)",
+  "colors": [
+   [
+    "natron white",
+    "#ece6d4"
+   ],
+   [
+    "lapis",
+    "#2a4a9a"
+   ],
+   [
+    "burnt umber",
+    "#7a3a1e"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Plague Doctor",
+  "member": "skeletons",
+  "people": false,
+  "race": "skeleton",
+  "gender": "none",
+  "height_cm": 215,
+  "build": "spindly",
+  "body": "a tall thin skeleton of grey bone, long jointed fingers",
+  "face": "a skull behind a long beaked leather mask with round glass eye-lenses, ghost-fire green eyes behind the glass",
+  "expression": "a cold, clinical stillness",
+  "archetype_family": "devourer",
+  "twist": "still makes its rounds of a plague city, and every house it visits sickens",
+  "personality": "drifts behind the line and lobs plague where the squad stands thickest",
+  "clothing_family": "worn",
+  "clothes": "a long waxed black coat to the ankles, a wide-brimmed black hat, long leather gloves, a belt of herb pouches",
+  "details": "a black cane tucked through the belt, a little brass bell on the coat",
+  "gear": "a bandolier of sealed black clay vessels, one raised in its right hand to throw, and a great brass censer-bomb hung at its belt",
+  "item": "thrown (bomb)",
+  "colors": [
+   [
+    "waxed black",
+    "#18161a"
+   ],
+   [
+    "sick green",
+    "#6a7a3a"
+   ],
+   [
+    "rust",
+    "#8a4f2c"
+   ]
+  ],
+  "look": "A terrifying skeletal plague doctor in a beaked mask and a long waxed coat",
+  "tone": "fearsome",
+  "signature": "a great brass censer-bomb holding the plague that emptied its city",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Elf skull-bearer",
+  "member": "necromancers",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 185,
+  "build": "slender",
+  "body": "a tall slender elf build, long limbs, pale grey-white skin",
+  "face": "a sharp elven face, long pointed ears, hollow cheeks, pale grey eyes ringed in dark shadow, long straight black hair",
+  "expression": "a cold, superior sneer",
+  "archetype_family": "glutton for power",
+  "twist": "speaks to the skull in his hand, and the skull answers",
+  "personality": "never raises his voice; whispers, and the squad's strength drains",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a high-collared fitted black coat to the knees lined in grave-blue silk, black breeches, tall soft boots",
+  "details": "silver rings on every finger, a silver chain of tiny vertebrae at the collar",
+  "gear": "a polished human skull held out in his left hand, its jaw bound with silver wire",
+  "item": "focus (skull) · casts from the eye sockets",
+  "colors": [
+   [
+    "black",
+    "#141418"
+   ],
+   [
+    "grave blue",
+    "#2e3f5c"
+   ],
+   [
+    "silver",
+    "#b8bcc4"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Barrow Lich",
+  "member": "skeletons",
+  "people": false,
+  "race": "lich",
+  "gender": "none",
+  "height_cm": 225,
+  "build": "spindly",
+  "body": "a tall gaunt skeleton of dark old bone",
+  "face": "a skull under a crown of black iron and old gold, a ghost-fire green flame burning in each socket",
+  "expression": "an ancient, cold contempt",
+  "archetype_family": "ancient sovereign",
+  "twist": "trades a year of its unlife for every hex, and has centuries to spend",
+  "personality": "lifts its staff and the squad's limbs turn to lead",
+  "clothing_family": "worn",
+  "clothes": "long layered robes of deep violet and black heavy with old gold embroidery, a high stiff collar",
+  "details": "rings on every finger bone, an amulet of green stone hung over the ribs",
+  "gear": "a tall black staff topped with a cage of iron fingers holding a ghost-fire green crystal",
+  "item": "focus (staff) · casts from the crystal",
+  "colors": [
+   [
+    "deep violet",
+    "#3a2a5a"
+   ],
+   [
+    "old gold",
+    "#a88a3a"
+   ],
+   [
+    "bone",
+    "#e3d8bd"
+   ]
+  ],
+  "look": "A majestic, terrifying lich crowned in black iron and gold, its robes heavy with old embroidery",
+  "tone": "fearsome",
+  "signature": "a crown of iron and gold and a staff caging a crystal of ghost-fire",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Urn-bearer skeleton",
+  "member": "skeletons",
+  "people": false,
+  "race": "skeleton",
+  "gender": "none",
+  "height_cm": 180,
+  "build": "spindly",
+  "body": "a thin skeleton of ash-grey bone",
+  "face": "a skull under a deep grave-blue cowl, ghost-fire green light in the sockets",
+  "expression": "an eerie, empty stare",
+  "archetype_family": "hive mind",
+  "twist": "carries the ashes of its own pyre and pours them over the living",
+  "personality": "holds the urn high and empties it over every merc at once",
+  "clothing_family": "worn",
+  "clothes": "a long grave-blue robe with wide sleeves, a cord belt, bare bone feet",
+  "details": "ash smeared down the robe, a ring of bronze bells round the urn's neck",
+  "gear": "a bronze funeral urn with a wide mouth, held up in both hands",
+  "item": "focus (urn) · casts from the urn's mouth",
+  "colors": [
+   [
+    "ash grey",
+    "#8a8680"
+   ],
+   [
+    "grave blue",
+    "#2e3f5c"
+   ],
+   [
+    "bronze",
+    "#9a6a30"
+   ]
+  ],
+  "look": "An eerie cowled skeleton raising a bronze funeral urn",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Bone Wyrm",
+  "member": "bone constructs",
+  "people": false,
+  "race": "skeletal wyrm",
+  "gender": "none",
+  "height_cm": 420,
+  "build": "serpentine",
+  "body": "the reassembled skeleton of a dragon: a long serpentine spine, great ribbed wings of bare bone with no membrane, four clawed legs, a long whip of a tail",
+  "face": "a long horned dragon skull, a jaw lined with fangs, a frill of bone spikes, two ghost-fire green eyes",
+  "expression": "a terrifying, silent roar",
+  "archetype_family": "apex predator",
+  "twist": "was a dragon its killers boasted of, raised to hunt their grandsons",
+  "personality": "spreads its bare wings and breathes over the whole squad",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "the iron chains of its raising riveted round its neck, old arrowheads lodged in its ribs",
+  "gear": "its own jaws",
+  "item": "natural (maw) · casts from the maw",
+  "colors": [
+   [
+    "bone",
+    "#e3d8bd"
+   ],
+   [
+    "old iron",
+    "#55585e"
+   ],
+   [
+    "ghost-fire green",
+    "#6cf0a0"
+   ]
+  ],
+  "look": "A majestic, terrifying skeletal dragon, wings of bare bone spread wide",
+  "tone": "fearsome",
+  "signature": "a whole dragon's skeleton, ghost-fire burning in its ribcage",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Bone serpent",
+  "member": "bone constructs",
+  "people": false,
+  "race": "bone serpent",
+  "gender": "none",
+  "height_cm": 190,
+  "build": "serpentine",
+  "body": "a great serpent built of hundreds of linked vertebrae and curved ribs, reared up tall on its coils",
+  "face": "a long narrow serpent skull with two curved fangs and a hood of fanned rib bones, two ghost-fire green eyes",
+  "expression": "a cold, swaying menace",
+  "archetype_family": "cunning stalker",
+  "twist": "was made from the backbones of a hundred hanged thieves joined end to end",
+  "personality": "sways, fixes one target and spits",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "brass wire binding each joint, an old iron ring fused round its neck",
+  "gear": "its own fanged jaws",
+  "item": "natural (maw) · casts from the maw",
+  "colors": [
+   [
+    "bone",
+    "#e3d8bd"
+   ],
+   [
+    "deep teal",
+    "#1a4a50"
+   ],
+   [
+    "venom yellow",
+    "#c8c040"
+   ]
+  ],
+  "look": "A sleek, deadly bone serpent reared on its coils under a hood of fanned ribs",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Pale Archmage",
+  "member": "skeletons",
+  "people": false,
+  "race": "skeleton",
+  "gender": "none",
+  "height_cm": 225,
+  "build": "spindly",
+  "body": "a tall thin skeleton of bone gone white as chalk",
+  "face": "a skull under a tall black scholar's hood, a thin gold circlet across the brow, ghost-fire green eyes",
+  "expression": "a cold, scholarly disdain",
+  "archetype_family": "devourer",
+  "twist": "finished the spell that killed its whole college, and has been perfecting it since",
+  "personality": "picks the strongest merc and unmakes them one bolt at a time",
+  "clothing_family": "worn",
+  "clothes": "a long scholar's robe of deep green velvet, a black stole embroidered with silver signs",
+  "details": "pages of spell-script pinned to the robe, ink stains on its finger bones",
+  "gear": "a long wand carved from a giant's finger bone, tipped with a green gem",
+  "item": "focus (wand) · casts from the gem",
+  "colors": [
+   [
+    "deep green",
+    "#1e4a34"
+   ],
+   [
+    "silver",
+    "#b8bcc4"
+   ],
+   [
+    "chalk bone",
+    "#ece6d6"
+   ]
+  ],
+  "look": "A cool, sinister skeleton archmage in green velvet robes, a long bone wand raised",
+  "tone": "cool",
+  "signature": "a wand of a giant's finger bone and the gold circlet of a fallen college",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Skull-flail skeleton",
+  "member": "skeletons",
+  "people": false,
+  "race": "skeleton",
+  "gender": "none",
+  "height_cm": 188,
+  "build": "armoured",
+  "body": "a broad skeleton of dark old bone",
+  "face": "a skull under an iron bascinet with its visor raised, ghost-fire green eyes",
+  "expression": "a savage, rattling menace",
+  "archetype_family": "territorial brute",
+  "twist": "fills the iron cage of its flail with the skull of each new kill",
+  "personality": "wades in swinging, the caged skull whirling",
+  "clothing_family": "worn",
+  "clothes": "a rusted mail shirt under a sleeveless jerkin, iron vambraces, mail leggings",
+  "details": "a string of old teeth on a cord at its belt",
+  "gear": "a heavy flail whose head is a skull in an iron cage on a chain",
+  "item": "haft: the caged skull glows",
+  "colors": [
+   [
+    "old iron",
+    "#55585e"
+   ],
+   [
+    "rust",
+    "#8a4f2c"
+   ],
+   [
+    "tallow",
+    "#d8c070"
+   ]
+  ],
+  "look": "A terrifying skeleton man-at-arms in rusted mail, a caged-skull flail swinging",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Deathless Champion",
+  "member": "skeletons",
+  "people": false,
+  "race": "skeleton",
+  "gender": "none",
+  "height_cm": 240,
+  "build": "armoured",
+  "body": "the broad skeleton of a tourney champion, heavy dark bones",
+  "face": "a skull in a tall black iron great helm crested with iron spikes, ghost-fire green light in the eye slits",
+  "expression": "a triumphant, deathless glare",
+  "archetype_family": "apex predator",
+  "twist": "won a hundred tourneys alive and means to win a hundred more dead",
+  "personality": "swings three caged skulls at once and never tires",
+  "clothing_family": "worn",
+  "clothes": "full black tourney plate edged with old gold, a long rust-red tabard bearing its old arms",
+  "details": "tourney prize chains of gold round its gorget",
+  "gear": "a great two-handed flail with three skulls in iron cages on three chains",
+  "item": "haft: the three caged skulls glow",
+  "colors": [
+   [
+    "black iron",
+    "#222024"
+   ],
+   [
+    "old gold",
+    "#b0903a"
+   ],
+   [
+    "rust red",
+    "#8a3a24"
+   ]
+  ],
+  "look": "A terrifying skeleton champion in black and gold plate, a three-skull flail swinging",
+  "tone": "fearsome",
+  "signature": "a three-headed flail of caged skulls and a champion's black-and-gold plate",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Barrow horn-blower",
+  "member": "skeletons",
+  "people": false,
+  "race": "skeleton",
+  "gender": "none",
+  "height_cm": 182,
+  "build": "lithe",
+  "body": "a tall skeleton of brown-stained bone",
+  "face": "a skull under a bronze helmet with curled boar crests, ghost-fire green eyes",
+  "expression": "an eerie, hollow stare",
+  "archetype_family": "hive mind",
+  "twist": "has no breath, yet its horn still sounds",
+  "personality": "sounds the horn, and the dead around it move faster",
+  "clothing_family": "worn",
+  "clothes": "a mail shirt, a heavy wool cloak of rust red pinned with a bronze brooch, wrapped leg bindings",
+  "details": "amber beads on a cord round the neck bones, barrow dirt in the mail",
+  "gear": "a long curved bronze war horn as tall as itself, held up in both hands",
+  "item": "focus (horn) · casts from the horn's bell",
+  "colors": [
+   [
+    "rust red",
+    "#8a4f2c"
+   ],
+   [
+    "bronze",
+    "#a07a3a"
+   ],
+   [
+    "amber",
+    "#e0a23a"
+   ]
+  ],
+  "look": "A cool barrow-warrior skeleton raising a long curved bronze war horn",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Eagle of the Dead Legion",
+  "member": "skeletons",
+  "people": false,
+  "race": "skeleton",
+  "gender": "none",
+  "height_cm": 230,
+  "build": "armoured",
+  "body": "a tall skeleton of polished bone",
+  "face": "a skull under the head of a white lion pelt worn as a hood, ghost-fire green eyes",
+  "expression": "a proud, unbreaking stare",
+  "archetype_family": "relentless sentinel",
+  "twist": "carries the standard its legion lost, and the legion follows it out of the earth",
+  "personality": "plants the standard, and the fallen dead around it stand back up",
+  "clothing_family": "worn",
+  "clothes": "a bronze scale cuirass green with verdigris, a white lion pelt over the shoulders and back, a war skirt of leather strips",
+  "details": "bronze honour discs on a harness over the cuirass",
+  "gear": "a tall bronze eagle standard on an iron-shod pole, hung with bronze discs",
+  "item": "focus (standard) · casts from the eagle",
+  "colors": [
+   [
+    "verdigris",
+    "#4f8a7a"
+   ],
+   [
+    "lion white",
+    "#ece6dc"
+   ],
+   [
+    "old bronze",
+    "#a07a3a"
+   ]
+  ],
+  "look": "A majestic skeleton standard-bearer under a white lion pelt, a bronze eagle standard held high",
+  "tone": "cool",
+  "signature": "the lost eagle standard of a whole legion and a white lion pelt",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Veiled skeleton witch",
+  "member": "skeletons",
+  "people": false,
+  "race": "skeleton",
+  "gender": "none",
+  "height_cm": 160,
+  "build": "spindly",
+  "body": "a thin skeleton of grey bone with long finger bones",
+  "face": "a skull under a long black mourning veil held by a band of tarnished silver, ghost-fire green eyes",
+  "expression": "an eerie, hateful stare through the veil",
+  "archetype_family": "cunning stalker",
+  "twist": "was buried with a curse unspoken and speaks it now at every warm face",
+  "personality": "lifts the lantern and names each merc in turn",
+  "clothing_family": "worn",
+  "clothes": "a long black mourning dress with a high collar and tight sleeves, a silver chatelaine at the waist",
+  "details": "silver mourning rings on its finger bones",
+  "gear": "a hollowed skull made into a lantern on a short black chain, a candle inside",
+  "item": "focus (skull lantern) · casts from the lantern's eyes",
+  "colors": [
+   [
+    "mourning black",
+    "#151318"
+   ],
+   [
+    "old iron",
+    "#55585e"
+   ],
+   [
+    "dusk violet",
+    "#5a3a6a"
+   ]
+  ],
+  "look": "An eerie, terrifying skeleton witch in a black mourning veil, a skull lantern raised",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Widow of the Ossuary",
+  "member": "necromancers",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "slavic",
+  "skin": "pale",
+  "height_cm": 186,
+  "build": "slender",
+  "body": "a tall slender build, long legs and a narrow waist, pale cold skin",
+  "face": "A Slavic face, pale cold skin, high wide cheekbones, pale grey eyes ringed in dark kohl, dark lips, long straight raven-black hair",
+  "expression": "an imperious, cold contempt",
+  "archetype_family": "fanatic",
+  "twist": "raised her husband first, and every skeleton since is practice for raising him whole",
+  "personality": "curses the squad in a soft voice, never hurried",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a black velvet mourning gown fitted close to the body, a high lace collar, long tight sleeves, a long sheer black veil",
+  "details": "a crown of bleached finger bones bound in silver wire, a wedding ring of black iron",
+  "gear": "a tall black staff topped with a raven skull caged in iron",
+  "item": "focus (staff) · casts from the raven skull",
+  "colors": [
+   [
+    "plum velvet",
+    "#3a1830"
+   ],
+   [
+    "bone",
+    "#e3d8bd"
+   ],
+   [
+    "lilac grey",
+    "#9a8aa8"
+   ]
+  ],
+  "signature": "a crown of bleached finger bones, and her raised husband's skeleton in his wedding coat standing at her back",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Death-knight skeleton",
+  "member": "skeletons",
+  "people": false,
+  "race": "skeleton",
+  "gender": "none",
+  "height_cm": 190,
+  "build": "armoured",
+  "body": "a broad skeleton of dark old bone",
+  "face": "a skull under a black iron helm with a narrow T-shaped opening, ghost-fire green eyes",
+  "expression": "a cold, sworn menace",
+  "archetype_family": "relentless sentinel",
+  "twist": "broke its vows in life, and keeps them now that breaking them is impossible",
+  "personality": "holds the front and lifts its shield, and the dead behind it steady",
+  "clothing_family": "worn",
+  "clothes": "black plate over mail, a black surcoat with a grave-blue skull device",
+  "details": "the broken chain of a knightly order hung from its belt",
+  "gear": "a black kite shield bearing a white skull and a heavy flanged mace",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "old iron",
+    "#55585e"
+   ],
+   [
+    "ice white",
+    "#dfe8ee"
+   ],
+   [
+    "deep teal",
+    "#1e4a4a"
+   ]
+  ],
+  "look": "A cool death-knight skeleton in black plate behind a skull-marked kite shield",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Oathless Commander",
+  "member": "skeletons",
+  "people": false,
+  "race": "skeleton",
+  "gender": "none",
+  "height_cm": 250,
+  "build": "towering",
+  "body": "the towering skeleton of a giant knight, its great bones banded with iron",
+  "face": "a skull under a great crowned iron helm with a raised visor, ghost-fire green eyes",
+  "expression": "a cold, sovereign contempt",
+  "archetype_family": "ancient sovereign",
+  "twist": "leads the knights who swore to follow it to the grave, and holds them to it",
+  "personality": "raises the bone shield, and every fallen knight behind it rises with it",
+  "clothing_family": "worn",
+  "clothes": "black plate edged in tarnished silver over a long grave-blue surcoat, a heavy black cloak",
+  "details": "the rings of a hundred knights strung on a chain across its breastplate",
+  "gear": "a great tower shield of fused bone plates and a long iron morningstar",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "grave blue",
+    "#2e3f5c"
+   ],
+   [
+    "tarnished silver",
+    "#8e9298"
+   ],
+   [
+    "blood crimson",
+    "#6a1418"
+   ]
+  ],
+  "look": "A majestic, terrifying giant skeleton knight under a crowned iron helm, a tower shield of fused bone",
+  "tone": "fearsome",
+  "signature": "a tower shield grown from the bones of its own fallen knights, and an iron crown on its helm",
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Orc bone-priest",
+  "member": "necromancers",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 196,
+  "build": "bara",
+  "body": "a huge bara build, a broad heavy chest and thick arms, grey-green orc skin painted with white lines along the bones",
+  "face": "a broad orc face, grey-green skin, two short tusks, a shaved head, deep-set pale eyes, a skull painted in white across the face",
+  "expression": "a grim, hungry glare",
+  "archetype_family": "zealot",
+  "twist": "lets his raven choose the target and has never once disagreed",
+  "personality": "points his spear, and the bone raven dives",
+  "clothing_family": "revealing",
+  "clothes": "a bare chest crossed by a harness of bone plates, a short black kilt over fitted grave-blue trousers, bone-bead anklets, bare feet",
+  "details": "rings of bone through both ears, a necklace of finger bones",
+  "gear": "a skeletal giant raven with wings of bare bone perched on his left arm, and a long bone-tipped spear in his right hand",
+  "item": "companion (bone raven) + point",
+  "colors": [
+   [
+    "bone white",
+    "#e6dcc2"
+   ],
+   [
+    "grey green",
+    "#6a7a5a"
+   ],
+   [
+    "raven black",
+    "#121214"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Skeletons",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Huntmaster of the Dead",
+  "member": "skeletons",
+  "people": false,
+  "race": "skeleton",
+  "gender": "none",
+  "height_cm": 232,
+  "build": "lithe",
+  "body": "a tall skeleton of a huntsman, long-limbed and lean",
+  "face": "a skull under a wide black hunting hat with a long black plume, ghost-fire green eyes",
+  "expression": "a cold, patient hunger",
+  "archetype_family": "apex predator",
+  "twist": "still blows the hunt for a lord three centuries buried",
+  "personality": "loosens the sabre-cat on the weakest and follows its kill",
+  "clothing_family": "worn",
+  "clothes": "a long green hunting coat with brass buttons, a leather baldric, tall hunting boots",
+  "details": "a silver hunting horn on the baldric, trophy teeth on a cord",
+  "gear": "a long boar spear in its right hand; at its side a skeletal sabre-toothed cat the size of a horse, ghost-fire in its ribs",
+  "item": "companion (bone sabre-cat) + point",
+  "colors": [
+   [
+    "hunt green",
+    "#2e4a2a"
+   ],
+   [
+    "verdigris",
+    "#4f8a7a"
+   ],
+   [
+    "fawn",
+    "#c8a070"
+   ]
+  ],
+  "look": "A cool skeleton huntmaster in a plumed hat beside a skeletal sabre-cat the size of a horse",
+  "tone": "cool",
+  "signature": "a skeletal sabre-toothed cat the size of a horse, its ribs lit with ghost-fire",
+  "change": ""
+ }
+]

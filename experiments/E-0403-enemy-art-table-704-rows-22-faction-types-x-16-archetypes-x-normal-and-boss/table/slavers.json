@@ -1,0 +1,1262 @@
+[
+ {
+  "type": "Slavers",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Pen-guard",
+  "member": "takers",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 200,
+  "build": "bara",
+  "body": "a bara build: a massive chest and shoulders, thick arms, a heavy waist, dark grey-green skin",
+  "face": "a heavy orc face: dark grey-green skin, two thick tusks, a flattened nose, small black eyes, a shaved head, a short black beard",
+  "expression": "a heavy, contemptuous scowl",
+  "archetype_family": "brute",
+  "twist": "guards the pens with a cage panel for a shield and has never let a captive past it",
+  "personality": "slow, watchful, enjoys a captive who tries to run",
+  "clothing_family": "revealing",
+  "clothes": "a sleeveless black hide jerkin open over the chest, a wide iron-studded belt, heavy rope-tan trousers, iron-shod boots",
+  "details": "a ring of iron keys at his belt, rope-burn scars on both palms",
+  "gear": "a tall shield made from a panel of iron cage bars hung with open manacles on his left arm, a heavy iron-shod cudgel in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "iron",
+    "#4a4c50"
+   ],
+   [
+    "rope tan",
+    "#b89a6a"
+   ],
+   [
+    "grey-green",
+    "#5a6a5a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Unbroken Wall",
+  "member": "warrior thralls",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 245,
+  "build": "bara",
+  "body": "a towering bara build: a colossal chest and shoulders, huge arms, a thick waist, fair ruddy skin, red-gold hair on the chest",
+  "face": "a Nordic face: fair ruddy skin, a broad broken nose, a heavy jaw, empty pale blue eyes, a matted red-gold beard, long red-gold hair hanging loose",
+  "expression": "a hollow, unblinking stare",
+  "archetype_family": "hollow puppet",
+  "twist": "his wall-shield is riveted to his wrist cuff, and the takers have long since broken any wish to put it down",
+  "personality": "mute, immovable, obeys the whistle and nothing else",
+  "clothing_family": "skimpy",
+  "clothes": "a crossed harness of iron chain over the bare chest, shoulder-loop chains round each shoulder and through each armpit, a rawhide loincloth on a rope belt, hide wraps on the shins, bare feet",
+  "details": "a heavy iron collar resting loose and low on the collarbones, a broken leash chain hanging from it",
+  "gear": "a huge riveted iron wall-shield chained to his left wrist cuff, a short iron bar in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "black iron",
+    "#2a2a2e"
+   ],
+   [
+    "rope tan",
+    "#b89a6a"
+   ],
+   [
+    "red-gold",
+    "#c06a3a"
+   ]
+  ],
+  "signature": "an iron wall-shield taller than a man, riveted to his wrist cuff",
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Ball-and-chain thrall",
+  "member": "warrior thralls",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 198,
+  "build": "bara",
+  "body": "a bara furry build: a huge barrel chest and shoulders, thick arms, a heavy waist, coarse black-and-tan fur with a tan chest, a thick tail",
+  "face": "a wolf head: black-and-tan fur, a scarred muzzle, wild amber eyes, one ear notched by an old tag",
+  "expression": "a savage, foaming snarl",
+  "archetype_family": "savage",
+  "twist": "swings the iron ball that once held his ankle, and the takers keep the pit between him and them",
+  "personality": "feral, roaring, swings at anything the whip points to",
+  "clothing_family": "skimpy",
+  "clothes": "a diagonal harness of rawhide straps across the furred chest, a hide loincloth on a rope belt, rope-wrapped forearms, bare clawed feet",
+  "details": "a loose iron collar low on the collarbones, iron shackle cuffs on both wrists",
+  "gear": "a huge spiked iron ball on a long chain, swung in both hands",
+  "item": "haft: the iron ball (flail)",
+  "colors": [
+   [
+    "black-and-tan",
+    "#3a2a1e"
+   ],
+   [
+    "iron",
+    "#4a4c50"
+   ],
+   [
+    "rawhide",
+    "#c8a878"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Oarsman",
+  "member": "warrior thralls",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 240,
+  "build": "hunk",
+  "body": "a towering hunk build: broad shoulders, a hard scaled chest, a narrow waist, huge arms, dark bronze scales with a pale gold belly, a heavy tail",
+  "face": "a dragonkin head: a long dark bronze snout, two horns sawn short, smouldering gold eyes, old scars across the snout",
+  "expression": "a burning, murderous glare",
+  "archetype_family": "butcher",
+  "twist": "rowed a galley for twenty years and now swings its iron-shod oar through the takers' enemies",
+  "personality": "silent, enormous, kills with patient, even strokes",
+  "clothing_family": "skimpy",
+  "clothes": "shoulder-loop iron chains round both shoulders and through each armpit, crossed at the back, a rope-tan hide loincloth, iron greaves, bare clawed feet",
+  "details": "a wide iron collar resting loose low on the collarbones, rowing callouses, a brass ring through one sawn horn",
+  "gear": "a huge galley oar shod in iron at the blade, swung in both hands",
+  "item": "haft: the oar blade",
+  "colors": [
+   [
+    "bronze",
+    "#8a5a2a"
+   ],
+   [
+    "iron",
+    "#4a4c50"
+   ],
+   [
+    "pale gold",
+    "#e0c890"
+   ]
+  ],
+  "signature": "an iron-shod galley oar as long as two men",
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Sickle snatcher",
+  "member": "takers",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "japanese",
+  "skin": "fair",
+  "height_cm": 168,
+  "build": "athletic",
+  "body": "an athletic build: toned arms and shoulders, a firm waist, strong quick legs, fair skin",
+  "face": "a Japanese face: fair skin, sharp single-lidded dark eyes, a small straight nose, a thin mouth, black hair in a tight high knot",
+  "expression": "a cold, relishing stare",
+  "archetype_family": "sadist",
+  "twist": "cuts a captive's hamstrings so cleanly the price barely drops",
+  "personality": "silent, quick, all business",
+  "clothing_family": "skintight",
+  "clothes": "a close-fitting indigo wrapped jacket tied at the waist with a rope-tan sash, fitted indigo trousers wrapped at the shin, split-toe hide boots",
+  "details": "a coil of thin cord at her hip, a brass tally of captives on a chain",
+  "gear": "two short iron sickles, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "indigo",
+    "#2a2a5a"
+   ],
+   [
+    "rope tan",
+    "#b89a6a"
+   ],
+   [
+    "bone",
+    "#e0d8c8"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Leashed Blade",
+  "member": "warrior thralls",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 205,
+  "build": "athletic",
+  "body": "a tall athletic build: strong shoulders, toned arms, a firm flat waist, long powerful legs, warm tan skin, spotted cat ears and a long spotted tail",
+  "face": "a fierce catkin face: warm tan skin, spotted cat ears, slit-pupilled green eyes, a scar across the nose, a wild mane of dark hair",
+  "expression": "a bared-fang, hateful snarl",
+  "archetype_family": "savage",
+  "twist": "the takers' prize pit-fighter, loosed on a leash and pulled back only when she is done",
+  "personality": "vicious, restless, hates everything that is not her master",
+  "clothing_family": "skimpy",
+  "clothes": "a crossed harness of iron chain over a rawhide breastband, a short hide skirt on a rope belt, rope wraps on the forearms and shins, bare feet",
+  "details": "a loose iron collar low on the collarbones with a long broken leash chain trailing from it",
+  "gear": "two long curved iron hook-blades joined by a chain, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "rawhide",
+    "#c8a878"
+   ],
+   [
+    "oxblood",
+    "#6a2020"
+   ],
+   [
+    "spotted tan",
+    "#a8783a"
+   ]
+  ],
+  "signature": "a long broken leash chain trailing from her collar, and chained twin hook-blades",
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Collared cleaver",
+  "member": "warrior thralls",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "tribal",
+  "skin": "brown",
+  "height_cm": 188,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a hard muscled chest, a narrow waist, strong legs, deep brown skin",
+  "face": "a tribal face: deep brown skin, a broad nose, high cheekbones, dark hard eyes, a shaved head, white tally scars on the cheek",
+  "expression": "a grim, joyless glare",
+  "archetype_family": "brute",
+  "twist": "kills on the whistle for one more day's bread",
+  "personality": "numb, heavy, hits until told to stop",
+  "clothing_family": "skimpy",
+  "clothes": "an X harness of rope over the bare chest, a hide loincloth on an iron chain belt, rope-wrapped shins, bare feet",
+  "details": "a loose iron collar on the collarbones, iron cuffs on both wrists",
+  "gear": "a heavy iron cleaver-sword in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "rope tan",
+    "#b89a6a"
+   ],
+   [
+    "deep brown",
+    "#4a2a1a"
+   ],
+   [
+    "ochre red",
+    "#a04a2a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Overseer",
+  "member": "takers",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "woman",
+  "height_cm": 220,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a full bust, a narrow waist, wide hips, long legs, fair skin, black wolf ears and a long black tail",
+  "face": "a cold wolf-eared face: fair skin, black wolf ears, heavy-lidded pale blue eyes, dark red lips, black hair in a tight crown braid",
+  "expression": "a cold, satisfied smile",
+  "archetype_family": "schemer",
+  "twist": "runs the pens like a counting house and marks each thrall's worth on its collar",
+  "personality": "composed, exacting, cruel without raising her voice",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted oxblood coat cut low at the bust, a black hide corset, tight black breeches, tall black boots, brass buttons",
+  "details": "a heavy brass seal ring, a ledger chain of brass on her belt",
+  "gear": "a heavy hooked falchion with a brass guard in her right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "oxblood",
+    "#6a2020"
+   ],
+   [
+    "brass",
+    "#b08a3a"
+   ],
+   [
+    "black",
+    "#1c1a1a"
+   ]
+  ],
+  "signature": "the overseer's brass ledger chain and a hooked falchion with a brass basket guard",
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Harpoon-bow taker",
+  "member": "takers",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 184,
+  "build": "lean",
+  "body": "a lean build: wiry shoulders, a narrow chest, long arms, pale skin",
+  "face": "a gaunt elf face: pale skin, long pointed ears, colourless grey eyes, a long nose, lank black hair to the shoulders",
+  "expression": "a patient, emotionless stare",
+  "archetype_family": "cold killer",
+  "twist": "shoots a barbed bolt into a runaway and reels him back in on the line",
+  "personality": "patient, cold, keeps count",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long rope-tan coat over a dark grey shirt, black trousers, hide boots, a coil of line at the hip",
+  "details": "a brass reel at his belt, notches cut in the crossbow stock",
+  "gear": "a long heavy crossbow firing a barbed iron bolt that trails a rope line from a reel",
+  "item": "launcher (crossbow)",
+  "colors": [
+   [
+    "rope tan",
+    "#b89a6a"
+   ],
+   [
+    "dark grey",
+    "#3a3a40"
+   ],
+   [
+    "pale green",
+    "#a8c0a0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Long Reel",
+  "member": "takers",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 216,
+  "build": "athletic",
+  "body": "a tall athletic build: broad strong shoulders, toned arms, a firm waist, long legs, olive-green skin",
+  "face": "a sharp orc face: olive-green skin, two small ivory tusks, narrow yellow eyes, a straight nose, a long black braid, a ring in one brow",
+  "expression": "a cold, hungry stare down the line",
+  "archetype_family": "schemer",
+  "twist": "harpoons the strongest captive in a column and sells the rest at once to the frightened",
+  "personality": "calculating, patient, greedy",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted oxblood hide jerkin, a bone-white sash, tight dark trousers, tall hide boots, a short oxblood cape",
+  "details": "brass rings on her tusks, a brass harpoon pin at the collar",
+  "gear": "a huge harpoon arbalest with a brass winch reel holding a long rope line",
+  "item": "launcher (crossbow)",
+  "colors": [
+   [
+    "olive green",
+    "#6a7a3a"
+   ],
+   [
+    "oxblood",
+    "#6a2020"
+   ],
+   [
+    "bone",
+    "#d8ccb0"
+   ]
+  ],
+  "signature": "a harpoon arbalest with a winch reel big enough to haul a captive in",
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Sleep-bolt taker",
+  "member": "takers",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "indian",
+  "skin": "brown",
+  "height_cm": 170,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, full hips and thighs, warm brown skin",
+  "face": "an Indian-style face: warm brown skin, large dark eyes lined in kohl, a fine straight nose, full lips, long black hair in a thick braid",
+  "expression": "a slow, sadistic stare",
+  "archetype_family": "sadist",
+  "twist": "shoots drugged bolts so her captives fall asleep and wake up collared",
+  "personality": "teasing, patient, likes watching them go down",
+  "clothing_family": "revealing",
+  "clothes": "a cropped oxblood bodice baring the midriff, a long rope-tan skirt split to the hip, a brass belt, hide sandals",
+  "details": "gold bangles, a brass vial case at the hip",
+  "gear": "a light repeating crossbow with a box of drugged bolts on top",
+  "item": "launcher (repeating crossbow)",
+  "colors": [
+   [
+    "oxblood",
+    "#6a2020"
+   ],
+   [
+    "warm brown",
+    "#8a5a3a"
+   ],
+   [
+    "gold",
+    "#d8b050"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Sleep Merchant",
+  "member": "takers",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "height_cm": 222,
+  "build": "hunk",
+  "body": "a tall hunk build: broad shoulders, a hard chest, a narrow waist, strong arms, fair light-tan skin",
+  "face": "a Chinese face: fair light-tan skin, sharp single-lidded black eyes, a straight nose, a long thin mustache, black hair in a long braid",
+  "expression": "a greedy, calculating glare",
+  "archetype_family": "glutton for power",
+  "twist": "drugs whole villages from the treeline and sells them before they wake",
+  "personality": "smooth, rich, never hurries",
+  "clothing_family": "costume",
+  "clothes": "a long black silk coat embroidered in brass thread, open over a fitted oxblood vest, black trousers, black boots",
+  "details": "brass rings on every finger, a gold toothpick between his teeth",
+  "gear": "a heavy double repeating crossbow with two boxes of drugged bolts",
+  "item": "launcher (repeating crossbow)",
+  "colors": [
+   [
+    "black",
+    "#1c1a1a"
+   ],
+   [
+    "brass",
+    "#b08a3a"
+   ],
+   [
+    "jade",
+    "#3a7a5a"
+   ]
+  ],
+  "signature": "a double-boxed repeating crossbow and a coat stitched with brass coins",
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Net-thrower",
+  "member": "takers",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 194,
+  "build": "hunk",
+  "body": "a hunk furry build: broad shoulders, a lean muscled chest under short grey tabby fur, a cream chest, a long striped tail",
+  "face": "a tabby cat head: grey striped fur, narrowed yellow eyes, long whiskers, a notched ear, a sly mouth",
+  "expression": "a sly, predatory stare",
+  "archetype_family": "schemer",
+  "twist": "throws the net and walks away; the bolas do the rest",
+  "personality": "easy, sly, patient",
+  "clothing_family": "revealing",
+  "clothes": "an open rope-tan vest over the bare furred chest, a wide moss-green sash hung with bolas hooks, loose moss-green trousers bound at the shin, hide boots",
+  "details": "brass weights on the net's edge, a brass ring in one ear",
+  "gear": "a weighted rope net held ready in both hands, bolas hanging from his belt",
+  "item": "thrown (net, bolas)",
+  "colors": [
+   [
+    "grey tabby",
+    "#7a7a7a"
+   ],
+   [
+    "rope tan",
+    "#b89a6a"
+   ],
+   [
+    "moss",
+    "#4a6a3a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Net Queen",
+  "member": "takers",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 228,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a full bust, a narrow waist, wide hips, long legs, dusky red skin with dark scales on the shoulders and thighs, a long scaled tail",
+  "face": "a striking dragonkin face: dusky red skin, two long black horns curving back, burning gold slit-pupilled eyes, a sharp nose, long black hair",
+  "expression": "a hungry, sadistic stare",
+  "archetype_family": "sadist",
+  "twist": "casts a hooked net over three at once and drags the screamer behind her",
+  "personality": "commanding, cruel, savours the struggle",
+  "clothing_family": "revealing",
+  "clothes": "a black hide bodice cut low, bare arms and midriff, a long oxblood skirt split to the hip, a brass-studded belt, tall hide boots",
+  "details": "brass hoops in her horns, an iron hook earring",
+  "gear": "a huge iron-weighted net with iron hooks round its edge, held ready in both hands, bolas at her belt",
+  "item": "thrown (net)",
+  "colors": [
+   [
+    "dusky red",
+    "#8a3a30"
+   ],
+   [
+    "black",
+    "#1c1a1a"
+   ],
+   [
+    "bone",
+    "#d8ccb0"
+   ]
+  ],
+  "signature": "a hooked iron net wide enough to take three at a throw",
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Stupor brewer",
+  "member": "takers",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "chinese",
+  "skin": "fair",
+  "height_cm": 176,
+  "build": "slender",
+  "body": "a slender build: long legs, a narrow waist, slim arms, fair skin",
+  "face": "a Chinese face: fair skin, long heavy-lidded dark eyes, a small sharp nose, pale lips, long black hair pinned with silver pins",
+  "expression": "a languid, venomous stare",
+  "archetype_family": "schemer",
+  "twist": "her powder eggs burst into a dust that turns a struggling captive soft and obedient",
+  "personality": "soft-voiced, careful, without pity",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted grey-violet gown with long sleeves, a rope-tan sash hung with pouches of powder eggs, a high collar, soft hide boots",
+  "details": "stained fingertips, a brass vial pendant",
+  "gear": "a wax-sealed egg of sleeping powder raised in her right hand, a basket of more at her hip",
+  "item": "thrown (powder egg)",
+  "colors": [
+   [
+    "grey violet",
+    "#7a6a8a"
+   ],
+   [
+    "rope tan",
+    "#b89a6a"
+   ],
+   [
+    "silver",
+    "#c8c8c8"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Poppy Baron",
+  "member": "takers",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "slavic",
+  "skin": "fair",
+  "height_cm": 226,
+  "build": "musclegut",
+  "body": "a huge musclegut build: a great round belly over a massive frame, thick arms, fair flushed skin, coarse blond chest hair",
+  "face": "a Slavic face: fair flushed skin, broad high cheekbones, small pale eyes, a heavy jaw, a long blond moustache, a shaved head",
+  "expression": "a gloating, greedy leer",
+  "archetype_family": "glutton for power",
+  "twist": "keeps half the takers on his poppy smoke and the other half afraid of him",
+  "personality": "jovial in voice, rotten in heart, never full",
+  "clothing_family": "costume",
+  "clothes": "a long oxblood brocade kaftan open over the bare chest and belly, a wide brass belt, baggy black trousers, tall hide boots, a fur hat",
+  "details": "brass rings on every finger, a brass smoke-pipe on a chain",
+  "gear": "a big iron-caged clay pot of smoke in his right hand, a bandolier of small black clay pots across his chest",
+  "item": "thrown (bomb)",
+  "colors": [
+   [
+    "oxblood",
+    "#6a2020"
+   ],
+   [
+    "poppy red",
+    "#c03a3a"
+   ],
+   [
+    "brass",
+    "#b08a3a"
+   ]
+  ],
+  "signature": "an iron-caged smoke pot the size of a head, and a bandolier of black clay pots",
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Chain binder",
+  "member": "takers",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "woman",
+  "height_cm": 178,
+  "build": "athletic",
+  "body": "an athletic build: toned shoulders and arms, a firm waist, strong legs, fair skin, black wolf ears and a bushy black tail",
+  "face": "a sharp wolf-eared face: fair skin, black wolf ears, cold amber eyes, a thin nose, a black mane of hair cut ragged at the jaw",
+  "expression": "a narrow, sadistic glare",
+  "archetype_family": "sadist",
+  "twist": "binds a whole squad's limbs heavy with her chain rod and laughs as they stagger",
+  "personality": "cruel, playful, quick-tempered",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted blood-red hide jerkin, an iron-grey sash, tight dark grey trousers, iron-capped boots, iron bracers",
+  "details": "small iron manacles hung from her belt, a brass ring in one ear",
+  "gear": "a short iron rod wrapped in chain with an iron ring at its tip",
+  "item": "focus (rod) · casts from the iron ring",
+  "colors": [
+   [
+    "iron",
+    "#4a4c50"
+   ],
+   [
+    "amber",
+    "#d8a040"
+   ],
+   [
+    "blood red",
+    "#9a2a2a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Chainweaver",
+  "member": "takers",
+  "people": true,
+  "race": "westerner",
+  "gender": "woman",
+  "heritage": "roman",
+  "skin": "fair",
+  "height_cm": 214,
+  "build": "curvy",
+  "body": "a tall curvy build: a full bust, a narrow waist, full hips, long legs, fair skin",
+  "face": "a Roman face: fair skin, a straight classical nose, dark heavy-lidded eyes, a hard red mouth, dark hair coiled high and pinned with iron pins",
+  "expression": "an imperious, contemptuous stare",
+  "archetype_family": "glutton for power",
+  "twist": "has bound a thousand captives with her sceptre and wears a tiny manacle for each hundred",
+  "personality": "cold, regal, speaks of people as stock",
+  "clothing_family": "costume",
+  "clothes": "a long ivory gown with a high collar of iron links, a fitted oxblood bodice, the skirt split to the thigh, black hide gloves, heeled boots",
+  "details": "ten tiny iron manacles on a chain at her hip, a brass circlet",
+  "gear": "a tall iron sceptre hung with dozens of tiny manacles that clink as she moves",
+  "item": "focus (sceptre) · casts from the manacles",
+  "colors": [
+   [
+    "iron",
+    "#4a4c50"
+   ],
+   [
+    "rose gold",
+    "#c08a7a"
+   ],
+   [
+    "ivory",
+    "#ece4d4"
+   ]
+  ],
+  "signature": "a tall iron sceptre hung with a hundred tiny manacles",
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Collared war-mage",
+  "member": "warrior thralls",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "korean",
+  "skin": "fair",
+  "height_cm": 180,
+  "build": "slender",
+  "body": "a slender build: narrow shoulders, a lean torso, long arms, fair skin",
+  "face": "a Korean face: fair skin, single-lidded hollow dark eyes, a straight nose, high cheekbones, long black hair hanging loose over the face",
+  "expression": "a hollow, empty-eyed stare",
+  "archetype_family": "hollow puppet",
+  "twist": "a captured court mage made to rain fire on the takers' foes, who no longer remembers saying no",
+  "personality": "silent, obedient, burns whatever the whip points at",
+  "clothing_family": "ragged",
+  "clothes": "a ragged grey scholar's robe torn open to the waist, a rope belt, rope wraps on the feet, shoulder-loop chains round both shoulders",
+  "details": "a loose iron collar low on the collarbones, rope-burn marks on the wrists",
+  "gear": "a tall staff of black wood chained to his left wrist, an iron cage at its top holding an amber crystal",
+  "item": "focus (staff) · casts from the caged crystal",
+  "colors": [
+   [
+    "grey",
+    "#8a8a8a"
+   ],
+   [
+    "amber",
+    "#d8a040"
+   ],
+   [
+    "iron",
+    "#4a4c50"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Auctioneer",
+  "member": "takers",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "indian",
+  "skin": "brown",
+  "height_cm": 228,
+  "build": "bara",
+  "body": "a huge bara build: a massive chest and shoulders, thick arms, a heavy waist, warm brown skin",
+  "face": "an Indian-style face: warm brown skin, heavy-lidded dark eyes, a strong nose, a thick black beard oiled to a point, a brass-trimmed turban",
+  "expression": "a broad, gloating grin",
+  "archetype_family": "glutton for power",
+  "twist": "calls the bids on a crowd of captives and drops his gavel-staff on any squad that interrupts",
+  "personality": "booming, greedy, savours every sale",
+  "clothing_family": "costume",
+  "clothes": "a long oxblood silk coat stitched with brass thread, open over a fitted black vest, wide black trousers, curled hide slippers",
+  "details": "heavy gold rings, a ledger of sales on a brass chain",
+  "gear": "a tall brass staff topped by a brass bell and a gavel head",
+  "item": "focus (staff) · casts from the bell",
+  "colors": [
+   [
+    "oxblood",
+    "#6a2020"
+   ],
+   [
+    "gold",
+    "#d8b050"
+   ],
+   [
+    "saffron",
+    "#d88a2a"
+   ]
+  ],
+  "signature": "the auction bell on a brass staff twice his height, and the ledger of every sale he has called",
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Collar-caster",
+  "member": "takers",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 172,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, full hips, light olive skin, black cat ears and a long black tail",
+  "face": "a sleek catkin face: light olive skin, black cat ears, slit-pupilled green eyes, a fine nose, a black bob",
+  "expression": "a cold, narrowed stare",
+  "archetype_family": "cold killer",
+  "twist": "snaps a band of binding light round one captive's throat from across a field",
+  "personality": "cool, detached, efficient",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted brass-buttoned violet coat, a rope-tan sash, tight black trousers, tall hide boots",
+  "details": "a brass chain at her throat, iron rings on her fingers",
+  "gear": "an open iron manacle held out in her right hand",
+  "item": "focus (manacle) · casts from the manacle",
+  "colors": [
+   [
+    "midnight violet",
+    "#3a2a5a"
+   ],
+   [
+    "olive",
+    "#8a8a5a"
+   ],
+   [
+    "brass",
+    "#b08a3a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Buyer",
+  "member": "takers",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 222,
+  "build": "hunk",
+  "body": "a tall hunk build: broad shoulders, a strong scaled chest, a narrow waist, long legs, glossy black scales with a pale grey belly, a long tail",
+  "face": "a dragonkin head: a sleek glossy black snout, two polished horns capped in gold, cold green eyes, a thin gold ring through the jaw scales",
+  "expression": "a bored, contemptuous stare",
+  "archetype_family": "schemer",
+  "twist": "buys the best captives of every taking and the takers themselves when it suits him",
+  "personality": "smooth, idle, ruthless; never touches a captive with his own hand",
+  "clothing_family": "costume",
+  "clothes": "a long black velvet coat with an oxblood lining, a brass-buttoned waistcoat, fitted black trousers, polished boots",
+  "details": "gold caps on his horns, rings of every metal on his claws",
+  "gear": "a long black cane with a gold knob set with an amber stone",
+  "item": "focus (cane) · casts from the amber knob",
+  "colors": [
+   [
+    "black",
+    "#1c1a1a"
+   ],
+   [
+    "gold",
+    "#d8b050"
+   ],
+   [
+    "emerald",
+    "#2a7a4a"
+   ]
+  ],
+  "signature": "a gold-capped cane set with an amber stone the size of an egg, and horns capped in gold",
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Pit-brawler thrall",
+  "member": "warrior thralls",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 182,
+  "build": "athletic",
+  "body": "an athletic build: broad strong shoulders, toned arms, a hard flat waist, powerful legs, fair pale skin",
+  "face": "a Nordic face: fair pale skin, broad high cheekbones, a strong jaw, ice-blue eyes, white-blonde hair shorn to the scalp on the sides",
+  "expression": "a fierce, hate-filled glare",
+  "archetype_family": "brute",
+  "twist": "fights in the pits for the takers' wagers and has stopped counting the dead",
+  "personality": "tight-lipped, ferocious, never begs",
+  "clothing_family": "skimpy",
+  "clothes": "a rawhide breastband under a crossed harness of iron chain, a short hide loincloth skirt on a rope belt, rope-wrapped shins, bare feet",
+  "details": "a loose iron collar low on the collarbones, old cuts across the knuckles",
+  "gear": "heavy iron cestus gauntlets on both fists, studded with iron rings",
+  "item": "natural (fists) · the gauntlets glow amber",
+  "colors": [
+   [
+    "pale",
+    "#e8dcd0"
+   ],
+   [
+    "iron",
+    "#4a4c50"
+   ],
+   [
+    "ice blue",
+    "#8ab0d0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Shackled Titan",
+  "member": "warrior thralls",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 250,
+  "build": "bara",
+  "body": "a colossal bara build: a gigantic chest and shoulders, huge arms, a thick waist, dark green skin",
+  "face": "a heavy orc face: dark green skin, two long broken tusks, a flat nose, burning red eyes, a shaved head, a black beard grown wild",
+  "expression": "a wrathful, bellowing roar",
+  "archetype_family": "savage",
+  "twist": "broke his wrist stocks in half and fights with the pieces, which the takers have bound with their light",
+  "personality": "unstoppable, raging, held only by the binding",
+  "clothing_family": "skimpy",
+  "clothes": "a heavy X harness of iron chain over the bare chest, shoulder-loop chains, a hide loincloth on an iron chain belt, iron greaves, bare feet",
+  "details": "a massive iron collar resting low on the collarbones, broken chains hanging from it",
+  "gear": "the two halves of a broken wooden-and-iron wrist stock, one locked on each forearm, swung as clubs",
+  "item": "natural (forearms) · the iron stock halves glow amber",
+  "colors": [
+   [
+    "dark green",
+    "#2a4a2a"
+   ],
+   [
+    "black iron",
+    "#2a2a2e"
+   ],
+   [
+    "amber",
+    "#e0a030"
+   ]
+  ],
+  "signature": "the broken halves of a giant wrist stock locked on his forearms",
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Pace drummer",
+  "member": "takers",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 186,
+  "build": "musclegut",
+  "body": "a musclegut build: a broad round belly over a heavy muscled frame, thick arms, rust-red scales with a pale belly, a heavy tail",
+  "face": "a dragonkin head: a blunt rust-red snout, two thick short horns, small hard orange eyes, an iron ring through the nostril",
+  "expression": "a hard, pitiless glare",
+  "archetype_family": "brute",
+  "twist": "beats the galley pace for the rowers and the charge pace for the fighters, and never misses a beat",
+  "personality": "stolid, pitiless, keeps time and nothing else",
+  "clothing_family": "revealing",
+  "clothes": "bare chest and belly, a black hide drum strap, a rope-tan wrap skirt over black trousers, bare feet",
+  "details": "brass rings in both ears, iron rings on the drumsticks",
+  "gear": "a round iron-hooped pace drum at his hip, beaten with two iron-capped sticks",
+  "item": "focus (drum) · casts from the drumhead",
+  "colors": [
+   [
+    "rope tan",
+    "#b89a6a"
+   ],
+   [
+    "rust scales",
+    "#8a4a30"
+   ],
+   [
+    "teal",
+    "#2a6a6a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Drum-Master of the Pens",
+  "member": "takers",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 222,
+  "build": "bara",
+  "body": "a huge bara furry build: a massive chest and shoulders, thick arms, a heavy waist, ash-grey fur with a pale chest, a heavy tail",
+  "face": "a wolf head: ash-grey fur, a broad scarred muzzle, small cold yellow eyes, one ear ringed with brass",
+  "expression": "a grim, domineering glower",
+  "archetype_family": "tyrant",
+  "twist": "drives a hundred thralls to battle on one drum, and the drum never stops while one still stands",
+  "personality": "commanding, tireless, merciless",
+  "clothing_family": "revealing",
+  "clothes": "an open black hide vest over the bare furred chest, a heavy brass-buckled belt, black trousers, iron-shod boots",
+  "details": "brass rings on his ears and claws, a coiled whip at his belt",
+  "gear": "a great iron-hooped war drum carried on a harness at his front, beaten with two heavy iron-capped sticks",
+  "item": "focus (drum) · casts from the drumhead",
+  "colors": [
+   [
+    "ash grey",
+    "#9a9a98"
+   ],
+   [
+    "black",
+    "#1c1a1a"
+   ],
+   [
+    "brass",
+    "#b08a3a"
+   ]
+  ],
+  "signature": "a great iron-hooped galley drum carried on a harness, as wide as a man",
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Whip-witch",
+  "member": "takers",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "height_cm": 172,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, full hips and thighs, light olive skin",
+  "face": "a Mediterranean face: light olive skin, a small straight nose, sharp green eyes, dark red lips, black hair in a long tail",
+  "expression": "a cruel, eager smile",
+  "archetype_family": "sadist",
+  "twist": "lays a curse in every lash, so the welts burn for days",
+  "personality": "playful, vicious, loves the crack of the whip",
+  "clothing_family": "revealing",
+  "clothes": "a black hide corset over a cream shirt open at the bust, tight black breeches, tall black boots, an oxblood half-cape",
+  "details": "a brass whistle on a chain, rings on every finger",
+  "gear": "a long black braided hide whip with a brass handle",
+  "item": "focus (whip) · casts from the lash",
+  "colors": [
+   [
+    "black",
+    "#1c1a1a"
+   ],
+   [
+    "copper",
+    "#c0602a"
+   ],
+   [
+    "cream",
+    "#e8dcc0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Mistress of Collars",
+  "member": "takers",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 216,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a full bust, a narrow waist, wide hips, long legs, pale moon-white skin",
+  "face": "a cold elf face: pale moon-white skin, long pointed ears, pale violet eyes, a fine nose, dark plum lips, long black hair to the waist",
+  "expression": "a cold, condemning stare",
+  "archetype_family": "tyrant",
+  "twist": "owns every taker in three cities, and her curses fall on whoever her collars cannot hold",
+  "personality": "regal, unhurried, absolutely cruel",
+  "clothing_family": "costume",
+  "clothes": "a long oxblood gown open at the front over black breeches, a black hide corset cut low, a high collar of brass links, long black gloves, heeled boots",
+  "details": "a ring of a hundred iron keys at her hip, a brass circlet",
+  "gear": "a long black whip with a brass handle hung with small keys, coiled in her right hand",
+  "item": "focus (whip) · casts from the lash",
+  "colors": [
+   [
+    "oxblood",
+    "#6a2020"
+   ],
+   [
+    "plum",
+    "#5a2a4a"
+   ],
+   [
+    "pale",
+    "#e8e4ec"
+   ]
+  ],
+  "signature": "a ring of a hundred iron keys and a whip hung with keys",
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Shield-thrall",
+  "member": "warrior thralls",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 186,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a lean muscled chest, a narrow waist, long legs, pale skin",
+  "face": "a stern elf face: pale skin, long pointed ears, dead grey eyes, a straight nose, long silver hair tied back with rope",
+  "expression": "a fixed, empty glare",
+  "archetype_family": "hollow puppet",
+  "twist": "believes his masters are his gods and heals his own wounds to keep serving them",
+  "personality": "devoted, grim, throws himself in front of any blow aimed at a taker",
+  "clothing_family": "skimpy",
+  "clothes": "a diagonal harness of iron chain over the bare chest, iron pauldron on one shoulder, a hide loincloth on a rope belt, iron greaves, hide sandals",
+  "details": "a loose brass collar low on the collarbones, a short broken leash chain",
+  "gear": "a round iron-banded shield on his left arm, a heavy iron war-pick in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "silver",
+    "#c8c8c8"
+   ],
+   [
+    "oxblood",
+    "#6a2020"
+   ],
+   [
+    "rawhide",
+    "#c8a878"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Favoured One",
+  "member": "warrior thralls",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "roman",
+  "skin": "fair",
+  "height_cm": 228,
+  "build": "hunk",
+  "body": "a towering hunk build: broad shoulders, a hard muscled chest, a narrow waist, powerful legs, fair oiled skin",
+  "face": "a Roman face: fair skin, a strong aquiline nose, a square jaw, dark adoring eyes gone hard, short black curls bound with a brass band",
+  "expression": "a fanatical, wrathful glare",
+  "archetype_family": "fanatic",
+  "twist": "the takers' favourite, decked in gilded chains, who would kill the world for one word of praise",
+  "personality": "adoring to his masters, savage to everyone else",
+  "clothing_family": "skimpy",
+  "clothes": "gilded shoulder-loop chains round both shoulders and through each armpit, crossed at the chest, a brass-plated hide loincloth on a gilded chain belt, brass greaves, bare feet",
+  "details": "a loose gilded collar low on the collarbones, gilded cuffs on both wrists",
+  "gear": "a tall brass-faced tower shield on his left arm, a heavy brass-headed mace in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "brass",
+    "#b08a3a"
+   ],
+   [
+    "gilt",
+    "#e0c060"
+   ],
+   [
+    "black",
+    "#1c1a1a"
+   ]
+  ],
+  "signature": "gilded chains and a brass-faced tower shield, the gifts of his masters",
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Lizard-keeper",
+  "member": "takers",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "slavic",
+  "skin": "fair",
+  "height_cm": 178,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, full hips, strong arms, fair windburned skin",
+  "face": "a Slavic face: fair windburned skin, broad high cheekbones, pale grey eyes, a wide mouth, ash-blonde hair in two thick braids",
+  "expression": "a cold, hungry stare",
+  "archetype_family": "savage",
+  "twist": "lets her great lizard run down the ones who flee and takes only what it leaves",
+  "personality": "rough, savage, closer to the lizard than to people",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long rope-tan hide coat, a black wool shirt, heavy black trousers, fur-trimmed boots, a thick hide gauntlet on the left arm",
+  "details": "scale-scratch scars on the gauntlet, a brass ring on the chain",
+  "gear": "a long iron goad in her right hand; at her side a giant grey monitor lizard on a heavy chain leash",
+  "item": "companion (lizard) + point",
+  "colors": [
+   [
+    "rope tan",
+    "#b89a6a"
+   ],
+   [
+    "lizard grey",
+    "#6a7a6a"
+   ],
+   [
+    "ash blonde",
+    "#d8d0b0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Slavers",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Beastmonger",
+  "member": "takers",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 230,
+  "build": "musclegut",
+  "body": "a towering musclegut build: a huge round belly over a massively muscled frame, enormous arms, ash-grey green skin",
+  "face": "a brutal orc face: ash-grey green skin, two great curved tusks, a flattened nose, small red eyes, a shaved head, a braided black beard",
+  "expression": "a savage, gloating leer",
+  "archetype_family": "butcher",
+  "twist": "sells beasts and people in the same pens and feeds the leftovers of one to the other",
+  "personality": "loud, brutal, greedy",
+  "clothing_family": "revealing",
+  "clothes": "a black bear-fur mantle over the bare chest and belly, a wide iron-studded belt, heavy oxblood trousers, iron-shod boots",
+  "details": "a necklace of beast teeth, brass rings in both ears",
+  "gear": "a heavy iron-barbed whip in his right hand; at his side a huge scarred war-ape with iron cuffs on its wrists, held by a thick chain",
+  "item": "companion (war-ape) + lash",
+  "colors": [
+   [
+    "ash green",
+    "#6a7a6a"
+   ],
+   [
+    "oxblood",
+    "#6a2020"
+   ],
+   [
+    "bear black",
+    "#2a2420"
+   ]
+  ],
+  "signature": "a hulking war-ape twice a man's size, chained and cuffed in iron",
+  "change": ""
+ }
+]

@@ -1,0 +1,1266 @@
+[
+ {
+  "type": "Soldiers",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Line shieldman",
+  "member": "soldiers",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 192,
+  "build": "hunk",
+  "body": "a hunk furry build: broad shoulders, a deep chest, strong arms and legs under short sandy fur, a cream chest, a long ringed tail",
+  "face": "a lion-cat head: short sandy fur, a cropped dark mane under the helmet, flat amber eyes, a scarred nose, ears pinned back",
+  "expression": "a blank, unblinking stare over the shield rim",
+  "archetype_family": "hollow puppet",
+  "twist": "drilled so long he no longer hears anything but the sergeant's call",
+  "personality": "silent, immovable, steps forward only on the drum",
+  "clothing_family": "uniform, plain",
+  "clothes": "a royal-blue padded gambeson under a steel breastplate, a white sash, steel kettle helmet with a brim, blue breeches, steel greaves, buckled boots",
+  "details": "a brass regimental number on the helmet, a white cord on the left shoulder",
+  "gear": "a tall curved rectangular shield painted royal blue with a white crown on his left arm, a short steel-headed spear in his right hand",
+  "item": "shield + point",
+  "colors": [
+   [
+    "royal blue",
+    "#2a4a9a"
+   ],
+   [
+    "steel",
+    "#a0a6ae"
+   ],
+   [
+    "sandy fur",
+    "#c8a46a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Rolling Bastion",
+  "member": "siege engines",
+  "people": false,
+  "race": "mantlet",
+  "gender": "none",
+  "height_cm": 340,
+  "build": "armoured",
+  "body": "a rolling wall of oak beams faced with riveted blue-black iron plates, wider than three men, on six iron-shod wheels, rows of iron spikes jutting from its face",
+  "face": "no head: a row of narrow arrow slits across its top, each lit cold silver-blue from within like a line of eyes",
+  "expression": "a cold, unblinking row of lit slits",
+  "archetype_family": "relentless sentinel",
+  "twist": "rolls forward a hand's breadth at a time and has never once rolled back",
+  "personality": "slow, patient, unstoppable; stops only where its company stops",
+  "clothing_family": "worn",
+  "clothes": "the royal-blue and white banner of the realm nailed across its upper beams",
+  "details": "brass crown bosses on every plate, old bolts still buried in the wood",
+  "gear": "its spiked iron front, held as a wall before the line",
+  "item": "shield: the spiked iron front",
+  "colors": [
+   [
+    "blue-black iron",
+    "#2a3040"
+   ],
+   [
+    "oak",
+    "#7a5a3a"
+   ],
+   [
+    "royal blue",
+    "#2a4a9a"
+   ]
+  ],
+  "look": "A fearsome rolling siege wall of iron and oak, spiked across its whole face",
+  "tone": "fearsome",
+  "signature": "six iron wheels and a whole wall of spiked iron plate where a common would carry a shield",
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Knight poleaxer",
+  "member": "knights",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 194,
+  "build": "bara",
+  "body": "a bara build: a massive chest and shoulders, thick arms, a solid waist, fair ruddy skin",
+  "face": "a Nordic face: fair ruddy skin, a broad flat nose, a heavy jaw, pale blue eyes, a thick blond beard, blond hair cropped short under an open helm",
+  "expression": "a heavy, brutal scowl",
+  "archetype_family": "brute",
+  "twist": "breaks shield walls for the crown and counts the dents in his poleaxe rather than the dead",
+  "personality": "stolid, crushing, enjoys a long fight",
+  "clothing_family": "armored",
+  "clothes": "heavy steel plate over blue mail, a short white surcoat with a blue cross-band, an open-faced steel helm, armoured boots",
+  "details": "a brass knight's spur on each heel, a dented gorget",
+  "gear": "a long steel poleaxe with an axe blade, a hammer back and a spike, held in both hands",
+  "item": "haft: the poleaxe head",
+  "colors": [
+   [
+    "steel",
+    "#a0a6ae"
+   ],
+   [
+    "ice blue",
+    "#8ab0d0"
+   ],
+   [
+    "blond",
+    "#d8c080"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Iron Ram",
+  "member": "siege engines",
+  "people": false,
+  "race": "ram-tower",
+  "gender": "none",
+  "height_cm": 300,
+  "build": "hulking",
+  "body": "a roofed timber ram-house on four great iron wheels, its walls hung with wet ox-hides and iron plates, and slung on chains inside it a tree-trunk ram with an iron head shaped like a ram's skull",
+  "face": "the ram's iron skull-head with curling horns and deep eye sockets, jutting from the front",
+  "expression": "a brooding, crushing stillness",
+  "archetype_family": "territorial brute",
+  "twist": "has broken thirty gates and goes looking for a thirty-first",
+  "personality": "slow, then sudden; swings back once and drives through anything",
+  "clothing_family": "worn",
+  "clothes": "blue-and-white striped pennants on poles at its roof corners",
+  "details": "scorch marks and arrow stubs all over its hides, a brass crown on the roof peak",
+  "gear": "the tree-trunk ram with its iron skull-head, swinging out from the front",
+  "item": "haft: the ram head",
+  "colors": [
+   [
+    "oxblood hide",
+    "#6e2420"
+   ],
+   [
+    "iron",
+    "#4a4e56"
+   ],
+   [
+    "oak",
+    "#8a6a44"
+   ]
+  ],
+  "look": "A terrifying siege ram-tower, a horned iron skull swinging from its open front",
+  "tone": "fearsome",
+  "signature": "a horned iron ram-skull on a tree-trunk ram, the size of an ox",
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Army skirmisher",
+  "member": "soldiers",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 178,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a hard scaled chest, a narrow waist, powerful legs, pale gold scales with small blue scales on the forearms, a long tail",
+  "face": "a sharp dragonkin head: a narrow pale-gold scaled snout, two short swept-back silver horns, narrow blue slit-pupilled eyes, a row of short spines down the neck",
+  "expression": "a cold, narrow-eyed stare",
+  "archetype_family": "butcher",
+  "twist": "goes in ahead of the line at night and leaves the sentries for the line to find",
+  "personality": "quiet, quick, efficient; never takes prisoners",
+  "clothing_family": "uniform, body-hugging",
+  "clothes": "a close-fitted royal-blue jacket with brass buttons, a white cross-belt, tight grey breeches, soft high boots, a short blue cape",
+  "details": "a brass scout badge on the collar, a thin scar on the chin",
+  "gear": "two short broad-bladed swords, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "royal blue",
+    "#2a4a9a"
+   ],
+   [
+    "silver",
+    "#c8ccd0"
+   ],
+   [
+    "pale gold",
+    "#d8c08a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The King's Knife",
+  "member": "soldiers",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 212,
+  "build": "lean",
+  "body": "a tall lean build: wiry shoulders, a hard narrow chest, long limbs, pale fair skin",
+  "face": "a European face: pale fair skin, a long high-bridged nose, sunken grey eyes, a thin moustache, black hair combed flat and tied back",
+  "expression": "a thin, cold smile",
+  "archetype_family": "schemer",
+  "twist": "the crown's spymaster, who settles a doubtful officer's loyalty himself, at night",
+  "personality": "soft-spoken, watchful, utterly loyal to the crown and to no one in it",
+  "clothing_family": "military",
+  "clothes": "a black-and-royal-blue officer's coat cut close, a high white stock, a brass gorget, black breeches, tall polished boots",
+  "details": "a brass seal ring of the crown, a black ribbon on the left sleeve",
+  "gear": "a long steel rapier with a brass basket hilt in his right hand and a matching parrying dagger in his left",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "black",
+    "#1a1a20"
+   ],
+   [
+    "royal blue",
+    "#2a4a9a"
+   ],
+   [
+    "white",
+    "#ecece6"
+   ]
+  ],
+  "signature": "a brass gorget engraved with the crown's own seal, and a coat lined with sealed death warrants",
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Halberd sergeant",
+  "member": "soldiers",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 186,
+  "build": "musclegut",
+  "body": "a musclegut build: a thick round belly over broad muscled shoulders, heavy arms, fair ruddy skin",
+  "face": "a European face: fair ruddy skin, a broad broken nose, small hard blue eyes, a thick brown moustache, close-cropped brown hair greying at the temples",
+  "expression": "a bullying, red-faced bark",
+  "archetype_family": "sadist",
+  "twist": "drills his men with the butt of his halberd and the enemy with the blade",
+  "personality": "loud, petty, cruel to the weak and the new",
+  "clothing_family": "uniform, plain",
+  "clothes": "an oxblood doublet straining at the belly, a white sergeant's sash, a steel breastplate, a brimmed steel helmet, blue breeches, buckled shoes",
+  "details": "three white chevrons on the sleeve, a whistle on a brass chain",
+  "gear": "a steel halberd held in both hands",
+  "item": "haft: the halberd blade",
+  "colors": [
+   [
+    "oxblood",
+    "#6e2420"
+   ],
+   [
+    "olive",
+    "#8a8a5a"
+   ],
+   [
+    "steel",
+    "#a0a6ae"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Knight-Captain",
+  "member": "knights",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "japanese",
+  "skin": "fair",
+  "height_cm": 220,
+  "build": "athletic",
+  "body": "a tall athletic build: broad strong shoulders, toned arms, a firm waist, long powerful legs, fair skin",
+  "face": "a Japanese face: fair skin, sharp single-lidded dark eyes, a straight nose, high cheekbones, long black hair in a high tail through the open helm",
+  "expression": "an imperious, cold glare",
+  "archetype_family": "mocking duelist",
+  "twist": "took her captaincy by duelling the last captain and keeps it the same way",
+  "personality": "proud, exacting, harsh; punishes a broken line with the sword",
+  "clothing_family": "armored",
+  "clothes": "fluted steel plate with brass edges, a crimson tabard to the knees with a brass crown on the chest, a crimson half-cape, armoured boots",
+  "details": "a brass captain's gorget, a white plume on the helm tucked under her arm",
+  "gear": "a long steel longsword with a brass crossguard in her right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "brass",
+    "#b8963a"
+   ],
+   [
+    "crimson",
+    "#a02a3a"
+   ],
+   [
+    "steel",
+    "#a0a6ae"
+   ]
+  ],
+  "signature": "a captain's white plume and fluted brass-edged plate no common knight wears",
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Walking scorpion",
+  "member": "siege engines",
+  "people": false,
+  "race": "ballista",
+  "gender": "none",
+  "height_cm": 200,
+  "build": "spindly",
+  "body": "a bolt-thrower of dark oak and blued iron on four long iron-shod timber legs, its bow arms of laminated horn drawn back by a brass winch",
+  "face": "no head: a long iron sighting groove along its stock, a brass ring sight at the end lit faint silver-blue",
+  "expression": "an eerie, patient aim",
+  "archetype_family": "cunning stalker",
+  "twist": "stalks along the back of the line on its four legs and waits for one head to rise",
+  "personality": "still, patient, precise",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "the realm's crown painted white on its stock, tally marks scratched into its legs",
+  "gear": "its own long bow arms and a heavy iron-headed bolt laid in the groove",
+  "item": "launcher (ballista) · the bolt leaves the groove",
+  "colors": [
+   [
+    "dark oak",
+    "#4a3a2a"
+   ],
+   [
+    "blued iron",
+    "#3a4a6a"
+   ],
+   [
+    "brass",
+    "#b8963a"
+   ]
+  ],
+  "look": "A sleek, deadly ballista striding on four long iron-shod legs",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Crown's Arbalest",
+  "member": "soldiers",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 236,
+  "build": "bara",
+  "body": "a huge bara furry build: a massive chest and shoulders, thick arms, a heavy waist, thick grey-and-white fur with a white chest, a bushy grey tail",
+  "face": "a wolf head: grey fur with a white muzzle, cold ice-blue eyes, a notched ear, a scar through the lip",
+  "expression": "a cold, unblinking marksman's stare",
+  "archetype_family": "cold killer",
+  "twist": "has never fired a second bolt at the same man",
+  "personality": "patient, proud, utterly calm under fire",
+  "clothing_family": "military",
+  "clothes": "a royal-blue greatcoat with brass buttons open over a steel breastplate, white cross-belts, grey breeches, tall boots",
+  "details": "a brass marksman's medal, a white feather in the hat band",
+  "gear": "a huge steel arbalest with a brass windlass, longer than he is tall",
+  "item": "launcher (crossbow)",
+  "colors": [
+   [
+    "grey fur",
+    "#8a8c90"
+   ],
+   [
+    "royal blue",
+    "#2a4a9a"
+   ],
+   [
+    "brass",
+    "#b8963a"
+   ]
+  ],
+  "signature": "a siege arbalest with a brass windlass, longer than he is tall",
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Line carbineer",
+  "member": "soldiers",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 172,
+  "build": "athletic",
+  "body": "an athletic build: toned shoulders and arms, a firm waist, strong legs, light tan skin, black cat ears and a long black tail",
+  "face": "a sharp catkin face: light tan skin, black cat ears, slit-pupilled gold eyes, a straight nose, a short black bob under a tricorn",
+  "expression": "a cold, narrowed glare",
+  "archetype_family": "cold killer",
+  "twist": "picks off the officers first and collects their gorgets after",
+  "personality": "cool, precise, contemptuous of the enemy",
+  "clothing_family": "uniform, body-hugging",
+  "clothes": "a fitted sky-blue light-company coat with white facings and brass buttons, a white waistcoat, a black cross-belt, tight white breeches, black gaiters, a black tricorn",
+  "details": "a brass powder flask on a cord, the regiment's number on the hat cockade",
+  "gear": "a short flintlock carbine with a brass butt plate, held at the ready",
+  "item": "launcher (carbine)",
+  "colors": [
+   [
+    "sky blue",
+    "#7aa8d8"
+   ],
+   [
+    "white",
+    "#ecece6"
+   ],
+   [
+    "black",
+    "#1c1c20"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Gunnery Sergeant",
+  "member": "soldiers",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 222,
+  "build": "thick",
+  "body": "a tall thick build: broad heavy shoulders, thick strong arms, a full bust, a solid waist, wide hips and heavy thighs, olive-green skin",
+  "face": "a hard orc face: olive-green skin, two short tusks, a broad nose, narrow brown eyes, a powder-burn on the cheek, black hair in a thick braid",
+  "expression": "a savage, gloating sneer",
+  "archetype_family": "butcher",
+  "twist": "has burned three villages for hiding a deserter and would burn a fourth for less",
+  "personality": "loud, brutal, proud of her guns",
+  "clothing_family": "military",
+  "clothes": "a royal-blue artillery coat with oxblood facings open over a white shirt, a steel breastplate, broad white cross-belts, heavy grey breeches, tall boots",
+  "details": "sergeant's chevrons on both sleeves, a row of brass powder flasks on the belt",
+  "gear": "a heavy wheel-lock musket with a gilded barrel and a long bayonet, held at the hip, a second loaded musket slung on her back",
+  "item": "launcher (musket)",
+  "colors": [
+   [
+    "oxblood",
+    "#6e2420"
+   ],
+   [
+    "olive green",
+    "#6a7a3a"
+   ],
+   [
+    "white",
+    "#ecece6"
+   ]
+  ],
+  "signature": "a gilded wheel-lock musket and a second loaded one always ready",
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Dart thrower",
+  "member": "soldiers",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "desert",
+  "skin": "tanned",
+  "height_cm": 170,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, full hips, strong arms, warm tanned skin",
+  "face": "a desert face: warm tanned skin, large dark almond eyes, a fine straight nose, full lips, long black hair braided under a steel cap",
+  "expression": "a cold, narrowed glare",
+  "archetype_family": "cold killer",
+  "twist": "aims her weighted darts at the eyes and calls the score aloud",
+  "personality": "quick, cool, contemptuous of anyone without a uniform",
+  "clothing_family": "uniform, body-hugging",
+  "clothes": "a fitted royal-blue arming doublet with white piping, a steel cap, a white sash, tight grey trousers, buckled shin guards, light boots",
+  "details": "a brass regimental badge on the cap, kohl round the eyes",
+  "gear": "a round steel-rimmed buckler on her left arm with five lead-weighted darts clipped behind it, one dart raised in her right hand",
+  "item": "thrown (dart)",
+  "colors": [
+   [
+    "royal blue",
+    "#2a4a9a"
+   ],
+   [
+    "tan",
+    "#c89a6a"
+   ],
+   [
+    "steel grey",
+    "#787e86"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Iron Spear of the Realm",
+  "member": "knights",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 236,
+  "build": "hunk",
+  "body": "a tall hunk build: broad shoulders, a hard scaled chest, a narrow waist, powerful legs, deep blue scales with a pale silver belly, a heavy tail",
+  "face": "a dragonkin head: a long deep-blue scaled snout, two swept-back silver horns, piercing white eyes, a row of short spines down the neck",
+  "expression": "a wrathful, commanding glare",
+  "archetype_family": "zealot",
+  "twist": "hurls iron javelins through shields and the men behind them, then walks over both",
+  "personality": "grim, brutal, proud of his throw",
+  "clothing_family": "armored",
+  "clothes": "steel plate on the shoulders, arms and legs, an oxblood surcoat with a white crown, a mail skirt, armoured clawed feet",
+  "details": "a brass knight's chain across the chest, old javelin scars on the scales",
+  "gear": "a bundle of long iron javelins in a quiver on his back and one raised in his right hand",
+  "item": "thrown (javelin)",
+  "colors": [
+   [
+    "deep blue",
+    "#2a3a7a"
+   ],
+   [
+    "white",
+    "#ecece6"
+   ],
+   [
+    "oxblood",
+    "#6e2420"
+   ]
+  ],
+  "signature": "iron javelins as long as lances, a bundle of six on his back",
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Grenadier",
+  "member": "soldiers",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "korean",
+  "skin": "fair",
+  "height_cm": 182,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a muscular chest and arms, a narrow waist, fair skin",
+  "face": "a Korean face: fair skin, narrow single-lidded dark eyes, a straight nose, a strong jaw, short black hair under a tall grenadier cap",
+  "expression": "a cold, satisfied glare",
+  "archetype_family": "butcher",
+  "twist": "throws his bombs through the windows of the houses that would not open their doors",
+  "personality": "calm, thorough, enjoys a burning street",
+  "clothing_family": "uniform, plain",
+  "clothes": "a white grenadier coat with soot-grey facings, a tall brass-fronted grenadier cap, a white cross-belt with a grenade pouch, grey breeches, black gaiters",
+  "details": "a lit slow-match wound round his left wrist, soot on the knuckles",
+  "gear": "a round black iron grenade with a short fuse in his right hand, more in the pouch at his hip",
+  "item": "thrown (bomb)",
+  "colors": [
+   [
+    "soot",
+    "#3a3a3a"
+   ],
+   [
+    "white",
+    "#ecece6"
+   ],
+   [
+    "brass",
+    "#b8963a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Great Mortar",
+  "member": "siege engines",
+  "people": false,
+  "race": "mortar",
+  "gender": "none",
+  "height_cm": 230,
+  "build": "squat",
+  "body": "a huge squat bronze mortar, its barrel wide enough to swallow a barrel, set on a heavy oak bed that walks on four short iron-shod legs",
+  "face": "the mortar's wide open muzzle tilted up like a gaping mouth, its bronze rim cast with a crowned lion's face",
+  "expression": "a gaping, menacing stillness",
+  "archetype_family": "relentless sentinel",
+  "twist": "squats behind the line and drops firebombs on anything that moves for three streets",
+  "personality": "silent until it speaks; then it never stops",
+  "clothing_family": "worn",
+  "clothes": "a royal-blue canvas cover rolled back on its bed, white crown painted on it",
+  "details": "soot round the muzzle, a brass touch-hole guard, a pile of round firebombs on its bed",
+  "gear": "its own wide bronze barrel and a heap of round iron firebombs on its bed",
+  "item": "launcher (mortar) · bombs leave the muzzle",
+  "colors": [
+   [
+    "bronze",
+    "#a8783a"
+   ],
+   [
+    "royal blue",
+    "#2a4a9a"
+   ],
+   [
+    "soot black",
+    "#222226"
+   ]
+  ],
+  "look": "A terrifying walking bronze mortar, its crowned lion-faced muzzle gaping at the sky",
+  "tone": "fearsome",
+  "signature": "a lion-faced bronze barrel wide enough to swallow a barrel",
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Field battle-magus",
+  "member": "soldiers",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 180,
+  "build": "slender",
+  "body": "a slender build: long legs, a narrow waist, slim arms, pale skin",
+  "face": "a sharp elf face: pale skin, long pointed ears, cold grey eyes, a narrow nose, long straight pale gold hair in a severe braid",
+  "expression": "a cool, measuring stare",
+  "archetype_family": "schemer",
+  "twist": "maps the enemy squad through a brass astrolabe and drags each of them down in turn",
+  "personality": "precise, detached, treats a battle like a sum",
+  "clothing_family": "uniform, plain",
+  "clothes": "a long royal-blue officer's coat with silver piping over a white waistcoat, grey breeches, tall boots, a brass compass at the belt",
+  "details": "silver spectacles, ink stains on her fingers",
+  "gear": "a tall staff topped by a brass astrolabe of turning rings",
+  "item": "focus (staff) · casts from the astrolabe",
+  "colors": [
+   [
+    "silver",
+    "#c8ccd0"
+   ],
+   [
+    "royal blue",
+    "#2a4a9a"
+   ],
+   [
+    "pale gold",
+    "#e0cc8a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "Lady Attrition",
+  "member": "soldiers",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "slavic",
+  "skin": "fair",
+  "height_cm": 218,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a full bust, a narrow waist, wide hips, long legs, fair cool skin",
+  "face": "a Slavic face: fair cool skin, broad high cheekbones, ice-grey eyes, a straight nose, a hard red mouth, platinum hair pinned under a fur hat",
+  "expression": "a cold, imperious stare down the nose",
+  "archetype_family": "tyrant",
+  "twist": "a field marshal who wins by starving armies and the towns behind them",
+  "personality": "aloof, patient, coldly sure of every loss she causes",
+  "clothing_family": "military",
+  "clothes": "a long white greatcoat with royal-blue facings and brass frogging, a fitted blue tunic cut low, white breeches, tall black boots, a white fur hat",
+  "details": "a marshal's brass star on the breast, a fur collar",
+  "gear": "a marshal's ebony baton topped by a small brass orrery of turning rings",
+  "item": "focus (baton) · casts from the orrery",
+  "colors": [
+   [
+    "white",
+    "#ecece6"
+   ],
+   [
+    "black",
+    "#1a1a1e"
+   ],
+   [
+    "ice grey",
+    "#b0b8c0"
+   ]
+  ],
+  "signature": "a marshal's baton crowned with a brass orrery, and the white greatcoat of the high command",
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Battery mage",
+  "member": "soldiers",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 196,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a hard chest, thick strong arms, a narrow waist, grey-green skin",
+  "face": "a stern orc face: grey-green skin, two short tusks, a broad nose, burning amber eyes, a black topknot, a short black beard",
+  "expression": "a fierce, brutal glare",
+  "archetype_family": "brute",
+  "twist": "fires the army's barrages by hand and stands in the smoke after, laughing",
+  "personality": "loud, crushing, loves the sound of a barrage",
+  "clothing_family": "uniform, plain",
+  "clothes": "a royal-blue battery coat with oxblood facings, a steel gorget, a white sash, grey breeches, heavy boots",
+  "details": "brass buttons stamped with a cannon, burn scars on both hands",
+  "gear": "a tall iron-shod staff topped by a steel cage holding a pale blue crystal",
+  "item": "focus (staff) · casts from the crystal",
+  "colors": [
+   [
+    "oxblood",
+    "#6e2420"
+   ],
+   [
+    "grey-green",
+    "#6a7a6a"
+   ],
+   [
+    "pale blue",
+    "#b0c8e0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Royal Magus",
+  "member": "soldiers",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 232,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a full bust, a narrow waist, wide hips, long legs, pale fair skin",
+  "face": "a Nordic face: pale fair skin, broad high cheekbones, cold violet-grey eyes, a sharp nose, long white-blonde hair falling to the waist",
+  "expression": "a haughty, triumphant glare",
+  "archetype_family": "tyrant",
+  "twist": "the crown's war-sorceress, who levels a rebel town each season to keep the rest kneeling",
+  "personality": "grand, ruthless, rules by fear",
+  "clothing_family": "costume",
+  "clothes": "a long royal-blue court gown open at the front over white fitted breeches, a brass-plated bodice cut low, a high white collar, a short ermine cape",
+  "details": "a brass crown-pin at the collar, sapphire rings on her fingers",
+  "gear": "a tall brass staff ringed with three turning brass hoops round a pale blue crystal",
+  "item": "focus (staff) · casts from the crystal",
+  "colors": [
+   [
+    "royal blue",
+    "#2a4a9a"
+   ],
+   [
+    "ivory",
+    "#f0ead8"
+   ],
+   [
+    "violet",
+    "#7a5aa0"
+   ]
+  ],
+  "signature": "a court gown in the crown's colours and a staff of three turning brass hoops",
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Line wand-officer",
+  "member": "soldiers",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "height_cm": 172,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, full hips and thighs, light olive skin",
+  "face": "a Mediterranean face: light olive skin, a straight nose, dark brown eyes under level brows, a firm mouth, black curls pinned under a bicorne",
+  "expression": "a hard, contemptuous glare",
+  "archetype_family": "sadist",
+  "twist": "shoots the first rebel who lifts a banner, and then the banner",
+  "personality": "cold, prim, enjoys the shot that silences a crowd",
+  "clothing_family": "uniform, body-hugging",
+  "clothes": "a fitted royal-blue officer's coat with white lapels, a white waistcoat, tight white breeches, tall black boots, a black bicorne",
+  "details": "a brass gorget, a rose ribbon cockade",
+  "gear": "a short ebony wand tipped with a brass crown, held out like a pistol",
+  "item": "focus (wand) · casts from the crown tip",
+  "colors": [
+   [
+    "royal blue",
+    "#2a4a9a"
+   ],
+   [
+    "rose",
+    "#c07080"
+   ],
+   [
+    "cream",
+    "#e8dcc0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Colonel-Magus",
+  "member": "soldiers",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 222,
+  "build": "bara",
+  "body": "a huge bara furry build: a massive chest and shoulders, thick arms, a heavy waist, tawny fur with a cream chest, a thick tufted tail",
+  "face": "a lion head: tawny fur, a thick dark mane braided at the sides, heavy-lidded gold eyes, a scarred muzzle",
+  "expression": "a disdainful, wrathful glower",
+  "archetype_family": "glutton for power",
+  "twist": "took a colonelcy for one shot that killed a rival general, and wants a crown for the next",
+  "personality": "smooth, proud, ambitious past all loyalty",
+  "clothing_family": "military",
+  "clothes": "a royal-blue colonel's coat with heavy brass epaulettes open over the furred chest, a white sash, white breeches, tall boots",
+  "details": "brass medals across the chest, a gold ring in one ear",
+  "gear": "a long ebony rod capped with a brass crown and a pale blue gem",
+  "item": "focus (rod) · casts from the gem",
+  "colors": [
+   [
+    "tawny",
+    "#c89a5a"
+   ],
+   [
+    "royal blue",
+    "#2a4a9a"
+   ],
+   [
+    "oxblood",
+    "#6e2420"
+   ]
+  ],
+  "signature": "a colonel's rod twice a common wand's length, and brass epaulettes as wide as plates",
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Spellblade knight",
+  "member": "knights",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 178,
+  "build": "hunk",
+  "body": "a hunk furry build: broad shoulders, a hard chest, a narrow waist under silver-grey fur, a white chest, a bushy silver tail",
+  "face": "a wolf head: silver-grey fur, a white muzzle, sharp pale blue eyes, ears pricked forward",
+  "expression": "a hungry, fierce glare",
+  "archetype_family": "glutton for power",
+  "twist": "took the knight's vow only for the battle blessing, and wants more of it",
+  "personality": "fierce, ambitious, never yields a step",
+  "clothing_family": "armored",
+  "clothes": "polished steel half-plate over royal-blue mail, a white surcoat with a blue cross-band, steel greaves, armoured boots",
+  "details": "a brass blessing-seal on a cord at the throat, blue ribbons on the vambraces",
+  "gear": "a curved steel sabre with blessing words etched down the blade",
+  "item": "blade: the etched blade glows silver-blue",
+  "colors": [
+   [
+    "silver",
+    "#c8ccd0"
+   ],
+   [
+    "steel blue",
+    "#4a6a8a"
+   ],
+   [
+    "brass",
+    "#b8963a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Storm Champion",
+  "member": "knights",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "beach",
+  "skin": "brown",
+  "height_cm": 230,
+  "build": "hunk",
+  "body": "a tall hunk build: broad shoulders, a hard muscled chest, a narrow waist, powerful legs, warm brown skin",
+  "face": "a Polynesian islander face: warm brown skin, a broad nose, strong cheekbones, dark fierce eyes, long black hair tied back, a tattooed line along the jaw",
+  "expression": "a towering, scornful glare",
+  "archetype_family": "mocking duelist",
+  "twist": "the crown's champion of the lists, who fights every duel to the death because the crown asks it",
+  "personality": "proud, unbending, believes his sword is the king's own hand",
+  "clothing_family": "armored",
+  "clothes": "gleaming steel plate with brass edges, a white tabard to the knees, a brass-trimmed half-cape, armoured boots, the helm under one arm",
+  "details": "tattooed bands round both upper arms, a brass champion's chain across the chest",
+  "gear": "a great two-handed sword with a brass crossguard and blessing words etched down the blade",
+  "item": "blade: the etched blade glows silver-blue",
+  "colors": [
+   [
+    "brass",
+    "#b8963a"
+   ],
+   [
+    "warm brown",
+    "#7a4a2a"
+   ],
+   [
+    "white",
+    "#ecece6"
+   ]
+  ],
+  "signature": "the champion's brass chain and a greatsword as long as he is tall",
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Pennant-bearer",
+  "member": "soldiers",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "chinese",
+  "skin": "fair",
+  "height_cm": 170,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, full hips, strong arms, fair skin",
+  "face": "a Chinese face: fair skin, long narrow dark eyes, a fine nose, red lips set hard, long black hair in a high knot",
+  "expression": "a stern, zealous glare",
+  "archetype_family": "zealot",
+  "twist": "carries the company pennant and the blessing that runs down its pole into every soldier near it",
+  "personality": "stiff, devout to the crown, sharp with laggards",
+  "clothing_family": "uniform, body-hugging",
+  "clothes": "a fitted royal-blue tunic with brass buttons and white piping, a steel breastplate, tight white trousers, tall black boots",
+  "details": "a brass blessing-bell on the pole's collar, the regiment's number on her sleeve",
+  "gear": "a tall lance-pole flying a royal-blue and white swallow-tailed pennant",
+  "item": "focus (banner pole) · casts from the pennant",
+  "colors": [
+   [
+    "royal blue",
+    "#2a4a9a"
+   ],
+   [
+    "red",
+    "#b03030"
+   ],
+   [
+    "white",
+    "#ecece6"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Colour-Sergeant",
+  "member": "soldiers",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 228,
+  "build": "bara",
+  "body": "a huge bara build: a massive chest and shoulders, thick arms, a heavy waist, dark green skin",
+  "face": "a heavy orc face: dark green skin, two long tusks capped in brass, a broad nose, deep-set red eyes, a shaved head, a thick black beard",
+  "expression": "a booming, fanatical roar",
+  "archetype_family": "fanatic",
+  "twist": "has never let the colours touch the ground and kills anyone who runs past them",
+  "personality": "loud, devoted, savage to cowards",
+  "clothing_family": "military",
+  "clothes": "a royal-blue coat with white facings open over a bare chest, a broad white cross-belt holding the standard's socket, grey breeches, tall boots",
+  "details": "sergeant's chevrons, a brass colour-guard badge, a scar from shoulder to hip",
+  "gear": "the great royal standard on a tall pole, a blue and white banner with a brass crown finial",
+  "item": "focus (banner pole) · casts from the standard",
+  "colors": [
+   [
+    "dark green",
+    "#3a5a3a"
+   ],
+   [
+    "white",
+    "#ecece6"
+   ],
+   [
+    "brass",
+    "#b8963a"
+   ]
+  ],
+  "signature": "the great royal standard, twice the height of a common pennant, crowned in brass",
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Provost's curse-scribe",
+  "member": "soldiers",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 184,
+  "build": "lean",
+  "body": "a lean build: narrow shoulders, a wiry frame, long arms, pale skin",
+  "face": "a narrow elf face: pale skin, long pointed ears, cold black eyes, a long thin nose, black hair cut straight at the jaw",
+  "expression": "a thin, pitiless stare",
+  "archetype_family": "schemer",
+  "twist": "writes a deserter's name in his black ledger and watches the fever take him",
+  "personality": "dry, unhurried, enjoys reading the names aloud",
+  "clothing_family": "uniform, plain",
+  "clothes": "a long black clerk's coat with royal-blue cuffs, a white stock, black breeches, buckled shoes",
+  "details": "ink-black fingertips, a brass inkwell on a chain",
+  "gear": "a black iron-bound ledger held open and a long black quill",
+  "item": "focus (ledger) · casts from the open page",
+  "colors": [
+   [
+    "black",
+    "#1a1a20"
+   ],
+   [
+    "steel",
+    "#a0a6ae"
+   ],
+   [
+    "ink blue",
+    "#2a2a5a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Provost-Marshal",
+  "member": "soldiers",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 216,
+  "build": "mature",
+  "body": "a tall mature build: broad shoulders, a solid chest, a thick waist, strong arms, fair weathered skin",
+  "face": "a European face: fair weathered skin, a hooked nose, deep-set pale blue eyes, a grey moustache and short grey beard, grey hair cropped short",
+  "expression": "a cold, condemning stare",
+  "archetype_family": "tyrant",
+  "twist": "hangs a man from every company that breaks, and lays a curse on the rest",
+  "personality": "grim, unmoved, keeps the army afraid of him above all",
+  "clothing_family": "military",
+  "clothes": "a black provost's coat with oxblood facings and brass buttons, a steel gorget, white gloves, black breeches, tall boots",
+  "details": "a brass provost's badge, a ring of iron keys at the belt",
+  "gear": "a black staff topped with an iron gibbet hung with a small iron cage",
+  "item": "focus (staff) · casts from the cage",
+  "colors": [
+   [
+    "black",
+    "#1a1a1e"
+   ],
+   [
+    "oxblood",
+    "#6e2420"
+   ],
+   [
+    "brass",
+    "#b8963a"
+   ]
+  ],
+  "signature": "a staff topped by an iron gibbet, and the provost's black coat",
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Knight of the Realm",
+  "member": "knights",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "woman",
+  "height_cm": 180,
+  "build": "athletic",
+  "body": "an athletic build: strong shoulders, toned arms, a firm waist, long legs, fair skin, ash-grey wolf ears and a bushy ash-grey tail",
+  "face": "a hard wolf-eared face: fair skin, ash-grey wolf ears, ice-blue eyes, a strong jaw, ash-blond hair in a tight braid crown",
+  "expression": "a hard, righteous glare",
+  "archetype_family": "zealot",
+  "twist": "swore her sword to the crown on the field where it burned her father's town, and thanked it",
+  "personality": "severe, loyal past reason, without pity",
+  "clothing_family": "armored",
+  "clothes": "white-enamelled steel plate with royal-blue edges, a blue surcoat with a white crown, a mail skirt, armoured boots",
+  "details": "a blue and white knight's ribbon on the sword arm, a small scar on the cheekbone",
+  "gear": "a royal-blue heater shield with a white crown on her left arm and a steel flanged mace in her right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "white",
+    "#ecece6"
+   ],
+   [
+    "ice blue",
+    "#a0c0e0"
+   ],
+   [
+    "ash blond",
+    "#c8b890"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Lord Commander",
+  "member": "knights",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 236,
+  "build": "hunk",
+  "body": "a towering hunk build: broad armoured shoulders, a deep chest, long powerful legs, pale skin",
+  "face": "a cold elf face: pale skin, long pointed ears, hard silver eyes, a straight nose, long white hair tied back",
+  "expression": "a merciless, imperious stare",
+  "archetype_family": "cold killer",
+  "twist": "commands the royal army and has never once asked how many it cost",
+  "personality": "aloof, exact, cold to every loss",
+  "clothing_family": "armored",
+  "clothes": "heavy fluted steel plate with brass trim, a long royal-blue cloak, a crowned helm under his arm, armoured boots",
+  "details": "a brass commander's baton at the belt, a white sash across the breastplate",
+  "gear": "a great steel tower shield bearing the royal arms in blue and brass on his left arm, a long steel sword in his right hand",
+  "item": "shield + blade",
+  "colors": [
+   [
+    "brass",
+    "#b8963a"
+   ],
+   [
+    "steel",
+    "#a0a6ae"
+   ],
+   [
+    "midnight blue",
+    "#1a2a5a"
+   ]
+  ],
+  "signature": "a tower shield of the royal arms and a crowned helm no other knight may wear",
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Army eagle-handler",
+  "member": "soldiers",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 190,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, full hips, strong arms, bronze skin with dark scales on the forearms, a long scaled tail",
+  "face": "a hard dragonkin face: bronze skin, two short black horns, amber slit-pupilled eyes, a scar on the lip, black hair cropped short",
+  "expression": "a savage, watchful glare",
+  "archetype_family": "sadist",
+  "twist": "trains the army's war eagles on the eyes of prisoners",
+  "personality": "gruff, cruel, speaks more to the bird than to anyone",
+  "clothing_family": "uniform, plain",
+  "clothes": "a royal-blue scout jacket with brass buttons, a thick hide gauntlet on the left arm, grey breeches, tall boots",
+  "details": "eagle feathers on the jacket's collar, beak scars on the gauntlet",
+  "gear": "a short steel-headed spear in her right hand; a huge war eagle in a brass-studded hood perched on her gauntleted left arm",
+  "item": "companion (eagle) + point",
+  "colors": [
+   [
+    "dark brown",
+    "#4a3020"
+   ],
+   [
+    "royal blue",
+    "#2a4a9a"
+   ],
+   [
+    "tan",
+    "#c8a070"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Soldiers",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Griffin Knight",
+  "member": "knights",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 220,
+  "build": "curvy",
+  "body": "a tall curvy build: a full bust, a narrow waist, full hips, strong arms and thighs, fair skin, tawny cat ears and a long tawny tail",
+  "face": "a proud catkin face: fair skin, tawny cat ears, slit-pupilled gold eyes, a fine nose, long golden hair in a braid",
+  "expression": "a cold, commanding glare",
+  "archetype_family": "schemer",
+  "twist": "lets her griffin hunt down the crown's fleeing debtors, and keeps what they carried",
+  "personality": "proud, cool, quietly greedy",
+  "clothing_family": "armored",
+  "clothes": "brass-trimmed steel half-plate over royal-blue mail, a short white surcoat, a blue half-cape, armoured boots",
+  "details": "griffin feathers in her braid, a brass griffin badge on the breastplate",
+  "gear": "a long steel lance-spear in her right hand; standing at her side a great griffin with a white eagle head, golden lion body and folded wings, in a brass-studded collar",
+  "item": "companion (griffin) + point",
+  "colors": [
+   [
+    "gold",
+    "#c8a040"
+   ],
+   [
+    "royal blue",
+    "#2a4a9a"
+   ],
+   [
+    "white",
+    "#ecece6"
+   ]
+  ],
+  "signature": "a great griffin, as tall as a man at the shoulder, standing beside her",
+  "change": ""
+ }
+]

@@ -1,0 +1,1264 @@
+[
+  {
+    "type": "Tribesmen",
+    "archetype": "Guardian",
+    "rank": "normal",
+    "name": "Islander shell-shield",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "southerner",
+    "gender": "man",
+    "heritage": "beach",
+    "skin": "brown",
+    "height_cm": 188,
+    "build": "bara",
+    "body": "a huge bara build, a broad slab of a chest and thick arms, warm brown skin covered in black tattoo bands",
+    "face": "A Polynesian islander face, warm brown skin, a broad flat nose, heavy brows and a square jaw, black hair tied in a high knot",
+    "expression": "a heavy, unblinking glare over the shell's rim",
+    "archetype_family": "brute",
+    "twist": "has never once lowered the shell, even to eat",
+    "personality": "slow, immovable and patient; lets the enemy break on him",
+    "clothing_family": "skimpy",
+    "clothes": "a short wrap of bark cloth at the hips, a belt of braided fibre, bare chest, shell anklets",
+    "details": "black geometric tattoos from neck to wrist, a necklace of shark teeth",
+    "gear": "a huge sea-turtle shell worn as a shield on his left arm and a short club studded with shark teeth",
+    "item": "shield + haft",
+    "colors": [
+      [
+        "turquoise",
+        "#2fa0a0"
+      ],
+      [
+        "sand",
+        "#d8b878"
+      ],
+      [
+        "dark teak",
+        "#4a2e1c"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Guardian",
+    "rank": "boss",
+    "name": "The Living Rampart",
+    "member": "war beasts",
+    "people": false,
+    "race": "giant lizard",
+    "gender": "none",
+    "height_cm": 240,
+    "build": "armoured",
+    "body": "a massive low-slung lizard as long as a hut, a rough hide of olive and slate scales, thick bony plates along its back and flanks, four pillar legs with hooked claws",
+    "face": "a broad flat head with a bony frill of horns, small cold amber eyes, a jaw full of short blunt teeth",
+    "expression": "a cold, territorial stare, the frill raised",
+    "archetype_family": "relentless sentinel",
+    "twist": "the tribe built their palisade round the spot where it chose to sleep",
+    "personality": "plants itself and will not be moved; hisses and slams anything that comes near",
+    "clothing_family": "worn",
+    "clothes": "a war-shield of lashed mammoth ribs and painted hide strapped along its flank with braided rope",
+    "details": "ochre hand prints painted along the bony plates, a ring of bone charms bound to one horn",
+    "gear": "its own armoured bulk and the lashed rib-shield on its flank",
+    "item": "natural (body) + shield (the rib-shield)",
+    "colors": [
+      [
+        "charcoal",
+        "#2a2624"
+      ],
+      [
+        "moss green",
+        "#5e7a3a"
+      ],
+      [
+        "bone white",
+        "#e6dcc4"
+      ]
+    ],
+    "look": "A terrifying armoured war lizard, a moving wall of horn, scale and bone",
+    "tone": "fearsome",
+    "signature": "a whole wall of lashed mammoth ribs strapped to its flank, the tribe's war-shield carried on a living beast",
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Heavyweight",
+    "rank": "normal",
+    "name": "War boar",
+    "member": "war beasts",
+    "people": false,
+    "race": "boar",
+    "gender": "none",
+    "height_cm": 160,
+    "build": "hulking",
+    "body": "a boar the size of a bull, a humped back of coarse black bristles, a deep chest, short thick legs and split hooves",
+    "face": "a long heavy snout, four curved tusks capped in sharpened bone, small furious red-brown eyes",
+    "expression": "a snorting, head-down glare, tusks lowered",
+    "archetype_family": "territorial brute",
+    "twist": "was raised on the blood of the tribe's beaten enemies",
+    "personality": "charges anything that moves; stops only when it is dead or the other thing is",
+    "clothing_family": "worn",
+    "clothes": "a breastplate of overlapping bone plates tied over its chest with rawhide",
+    "details": "red ochre stripes painted down its bristled flanks, feathers knotted into the bristles",
+    "gear": "its bone-capped tusks and its sheer weight",
+    "item": "natural (tusks)",
+    "colors": [
+      [
+        "earth brown",
+        "#6a4a2e"
+      ],
+      [
+        "ochre red",
+        "#b04a2a"
+      ],
+      [
+        "ash grey",
+        "#9a948a"
+      ]
+    ],
+    "look": "A terrifying war boar, a slab of bristle and muscle with bone-capped tusks",
+    "tone": "fearsome",
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Heavyweight",
+    "rank": "boss",
+    "name": "The Mammoth Breaker",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "wolfkin",
+    "gender": "man",
+    "height_cm": 250,
+    "build": "bara",
+    "body": "a towering bara wolf-man, a massive chest and shoulders under thick grey fur with a cream chest, arms like tree trunks",
+    "face": "a heavy wolf's head, a scarred muzzle, one torn ear, pale yellow eyes under a thick brow ridge",
+    "expression": "a wide-jawed roar, fangs bared, the hackles up",
+    "archetype_family": "savage",
+    "twist": "brought down a mammoth with his hands and now wields its jaw",
+    "personality": "a howling avalanche; fights until nothing stands near him",
+    "clothing_family": "skimpy",
+    "clothes": "a loincloth of mammoth hide on a thick hide belt, bone-plated bracers, bare chest and legs",
+    "details": "a necklace of mammoth molars, red ochre streaked across the muzzle, healed spear scars across the chest",
+    "gear": "a colossal two-handed maul, a boulder of granite bound in rawhide onto a mammoth's jawbone for a haft",
+    "item": "haft: the stone head",
+    "colors": [
+      [
+        "bone white",
+        "#e6dcc4"
+      ],
+      [
+        "slate blue",
+        "#4a5a78"
+      ],
+      [
+        "rust",
+        "#8a3a1e"
+      ]
+    ],
+    "signature": "a maul made from a whole mammoth's jaw and a boulder, too heavy for any other warrior to lift",
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Rogue",
+    "rank": "normal",
+    "name": "Painted sabre-cat",
+    "member": "war beasts",
+    "people": false,
+    "race": "sabre-toothed cat",
+    "gender": "none",
+    "height_cm": 130,
+    "build": "sleek",
+    "body": "a long lean great cat, sleek tawny fur over rippling muscle, heavy forelegs with long hooked claws, a short thick tail",
+    "face": "a broad cat's head, two long curved sabre fangs, slit green-gold eyes, ears flattened back",
+    "expression": "a low predatory snarl, sabres bared",
+    "archetype_family": "apex predator",
+    "twist": "is let off its tether only when the drums stop",
+    "personality": "circles, darts in, rakes and is gone before the blood falls",
+    "clothing_family": "none",
+    "clothes": "none",
+    "details": "ochre war stripes painted over its natural ones, a cord of turquoise beads round its neck",
+    "gear": "its fore-claws and sabre fangs",
+    "item": "natural (claws ×2)",
+    "colors": [
+      [
+        "ochre red",
+        "#b04a2a"
+      ],
+      [
+        "tawny gold",
+        "#d0a040"
+      ],
+      [
+        "charcoal",
+        "#2a2624"
+      ]
+    ],
+    "look": "A sleek, deadly sabre-toothed cat, war-painted and all muscle",
+    "tone": "cool",
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Rogue",
+    "rank": "boss",
+    "name": "The Night Fang",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "catkin",
+    "gender": "woman",
+    "height_cm": 205,
+    "build": "athletic",
+    "body": "a tall athletic catkin woman, long hard legs and strong shoulders, sun-browned skin striped with charcoal paint",
+    "face": "a sharp face with high cheekbones, black cat ears with notched tips, slit amber eyes, black hair in a long braid",
+    "expression": "a cold, unblinking hunter's stare",
+    "archetype_family": "cold killer",
+    "twist": "hunts only on moonless nights and paints her face black for it",
+    "personality": "silent and patient, then terribly fast; never wastes a cut",
+    "clothing_family": "skimpy",
+    "clothes": "a black hide breast wrap, a short black hide skirt over a thong of the same, knee-high wraps of black cord",
+    "details": "charcoal stripes across her arms and thighs, a black cat tail with a turquoise bead at the tip, a necklace of claws",
+    "gear": "two long curved obsidian knives with bone grips",
+    "item": "blade ×2",
+    "colors": [
+      [
+        "charcoal",
+        "#2a2624"
+      ],
+      [
+        "jade",
+        "#3a8a5a"
+      ],
+      [
+        "copper",
+        "#c07038"
+      ]
+    ],
+    "signature": "knives of a single split obsidian stone the length of her forearms, black and glassy",
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Balanced Fighter",
+    "rank": "normal",
+    "name": "Orc obsidian clubman",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "orc",
+    "gender": "man",
+    "height_cm": 194,
+    "build": "hunk",
+    "body": "a broad muscular hunk build, a deep chest and a narrow waist, jade-green skin daubed with white clay",
+    "face": "a strong orc face, jade-green skin, short ivory tusks, black hair in a crest of spikes stiffened with clay, small dark eyes",
+    "expression": "a tusked snarl, head lowered to charge",
+    "archetype_family": "savage",
+    "twist": "chips a new obsidian tooth into his club for every skull it cracks",
+    "personality": "hot-blooded, howling and quick to the front",
+    "clothing_family": "revealing",
+    "clothes": "a padded cotton vest open over his bare chest, a wide hide belt, a short hide kilt, feathered anklets",
+    "details": "white clay handprints on the chest, a jaguar-tooth plug in each ear",
+    "gear": "a flat wooden war club edged on both sides with rows of black obsidian teeth",
+    "item": "blade",
+    "colors": [
+      [
+        "earth brown",
+        "#6a4a2e"
+      ],
+      [
+        "turquoise",
+        "#2fa0a0"
+      ],
+      [
+        "cream",
+        "#efe6cc"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Balanced Fighter",
+    "rank": "boss",
+    "name": "The Sun-Scale Champion",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "dragonkin",
+    "gender": "man",
+    "height_cm": 235,
+    "build": "hunk",
+    "body": "a tall muscular dragonkin man, a powerful chest and long limbs under turquoise scales with a gold belly plate",
+    "face": "a proud dragon's head, a crest of swept-back horns hung with gold rings, burning gold eyes, a long jaw",
+    "expression": "an imperious stare down the snout, jaw set",
+    "archetype_family": "tyrant",
+    "twist": "won his name by killing the last champion in front of the whole tribe",
+    "personality": "proud, ceremonious and merciless; fights as if every blow were a rite",
+    "clothing_family": "costume",
+    "clothes": "a towering headdress of long turquoise and gold feathers, a short gold-plaited kilt, gold-bead armbands, bare chest",
+    "details": "a gold sun disc on his chest on a bead collar, ochre bars painted on the jaw",
+    "gear": "a long wooden war club lined with obsidian teeth, its grip wrapped in gold wire",
+    "item": "blade",
+    "colors": [
+      [
+        "turquoise",
+        "#2fa0a0"
+      ],
+      [
+        "sun gold",
+        "#e0b030"
+      ],
+      [
+        "crimson",
+        "#9a1e28"
+      ]
+    ],
+    "signature": "a feather headdress as tall as he is, the champion's crown, and a club twice the common's length",
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Sniper",
+    "rank": "normal",
+    "name": "Elf long-tube hunter",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "elf",
+    "gender": "woman",
+    "height_cm": 178,
+    "build": "athletic",
+    "body": "a lean athletic elf woman, long legs and toned arms, light tan skin streaked with green leaf paint",
+    "face": "a narrow elven face, long pointed ears hung with seed beads, sharp green eyes, dark brown hair cropped at the jaw",
+    "expression": "a cold, narrowed stare along the tube",
+    "archetype_family": "cold killer",
+    "twist": "brews her own dart poison from frogs she raises in a gourd",
+    "personality": "patient as a heron, silent for hours, then one breath",
+    "clothing_family": "skimpy",
+    "clothes": "a leaf-green bark breast wrap, a short wrap skirt of the same, a woven fibre belt with a dart quiver",
+    "details": "green leaf patterns painted across her shoulders, a red seed necklace",
+    "gear": "a blowgun taller than she is, carved from a single cane, and a quiver of long fletched darts",
+    "item": "launcher (blowgun) · shoots from the tube's mouth",
+    "colors": [
+      [
+        "bone white",
+        "#e6dcc4"
+      ],
+      [
+        "forest green",
+        "#2e5a3a"
+      ],
+      [
+        "ochre red",
+        "#b04a2a"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Sniper",
+    "rank": "boss",
+    "name": "The Silent Breath",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "southerner",
+    "gender": "man",
+    "heritage": "tribal",
+    "skin": "brown",
+    "height_cm": 215,
+    "build": "lean",
+    "body": "a tall lean hunter's build, long ropy muscles, deep brown skin painted with white dots",
+    "face": "A tribal southern face, deep brown skin, high sharp cheekbones, a long straight nose and hooded eyes, a shaved head with one long braid",
+    "expression": "a dead-calm, hooded stare",
+    "archetype_family": "cold killer",
+    "twist": "has never been seen by anyone he shot",
+    "personality": "unhurried, near silent; speaks only to count the dead",
+    "clothing_family": "non-revealing, plain",
+    "clothes": "a long sleeveless wrap of undyed bark cloth to the knee, a hide belt, bound leg wraps",
+    "details": "white dot paint along the arms like stars, a turquoise stone in one ear",
+    "gear": "a blowgun as long as a spear with a carved serpent mouthpiece, and a long dart case of bone",
+    "item": "launcher (blowgun) · shoots from the serpent's mouth",
+    "colors": [
+      [
+        "charcoal",
+        "#2a2624"
+      ],
+      [
+        "sand",
+        "#c8a870"
+      ],
+      [
+        "teal",
+        "#1e7070"
+      ]
+    ],
+    "signature": "a blowgun twice his height carved as one long serpent, the darts loosed from its open jaws",
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Shooter",
+    "rank": "normal",
+    "name": "Catkin horn-bow raider",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "catkin",
+    "gender": "man",
+    "height_cm": 186,
+    "build": "hunk",
+    "body": "a muscular furry catkin man, a broad chest and strong arms under spotted golden fur with a cream chest",
+    "face": "a leopard's head, rosette spots, round ears with bead rings, slit green eyes, white whiskers",
+    "expression": "a fanged snarl, ears pinned back",
+    "archetype_family": "savage",
+    "twist": "shoots from a sprint and has never stood still to aim",
+    "personality": "restless, yowling and reckless; loves the chase more than the kill",
+    "clothing_family": "skimpy",
+    "clothes": "a short red-dyed hide loincloth on a beaded belt, a bow bracer, bare chest",
+    "details": "red ochre lines over the spots, a crest of red feathers tied behind one ear",
+    "gear": "a short recurved bow of horn and sinew and a hip quiver of red-fletched arrows",
+    "item": "launcher (bow)",
+    "colors": [
+      [
+        "ochre red",
+        "#b04a2a"
+      ],
+      [
+        "indigo",
+        "#3a3a7a"
+      ],
+      [
+        "gold",
+        "#e8c040"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Shooter",
+    "rank": "boss",
+    "name": "The Hundred Feathers",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "northerner",
+    "gender": "woman",
+    "heritage": "slavic",
+    "skin": "fair",
+    "height_cm": 218,
+    "build": "curvy",
+    "body": "a tall curvy northern woman, full hips and strong shoulders, fair skin with blue woad swirls",
+    "face": "A Slavic face, fair skin, broad high cheekbones, pale grey eyes and a strong chin, ash-blonde hair in many braids threaded with feathers",
+    "expression": "a mocking, cruel smirk, one brow raised",
+    "archetype_family": "mocking duelist",
+    "twist": "names each arrow after a chief she has shamed",
+    "personality": "taunting, quick and showy; laughs between shots",
+    "clothing_family": "revealing",
+    "clothes": "a fur-trimmed hide bodice laced low, a long hide skirt split to the hip, fur-topped boots",
+    "details": "blue woad swirls on her arms and cheek, a choker of bear claws",
+    "gear": "a short horn bow and a great back-quiver bristling with a hundred painted arrows",
+    "item": "launcher (bow)",
+    "colors": [
+      [
+        "bone white",
+        "#e6dcc4"
+      ],
+      [
+        "sky blue",
+        "#7ab0d8"
+      ],
+      [
+        "earth brown",
+        "#6a4a2e"
+      ]
+    ],
+    "signature": "a quiver as long as her back fanned with a hundred arrows of a hundred colours, each one named",
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Thrower",
+    "rank": "normal",
+    "name": "Javelin runner",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "southerner",
+    "gender": "woman",
+    "heritage": "tribal",
+    "skin": "tanned",
+    "height_cm": 174,
+    "build": "athletic",
+    "body": "a hard athletic runner's build, long muscular legs and a flat stomach, tanned skin with ochre bars",
+    "face": "A tribal southern face, tanned skin, wide cheekbones, full lips and large dark eyes, black hair shaved at the sides into a crest",
+    "expression": "a fierce, open-mouthed war cry",
+    "archetype_family": "savage",
+    "twist": "runs down the enemy line and throws on the turn",
+    "personality": "wild and tireless; screams as she throws",
+    "clothing_family": "skimpy",
+    "clothes": "a short hide breast band, a short hide loincloth, bead belt, bound feet",
+    "details": "red ochre bars across the thighs and cheeks, a bone ring in the septum",
+    "gear": "a bundle of fire-hardened javelins with stone heads held in her off hand",
+    "item": "thrown (javelin)",
+    "colors": [
+      [
+        "turquoise",
+        "#2fa0a0"
+      ],
+      [
+        "ochre red",
+        "#b04a2a"
+      ],
+      [
+        "black",
+        "#141210"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Thrower",
+    "rank": "boss",
+    "name": "The Spear-Thrower King",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "orc",
+    "gender": "man",
+    "height_cm": 245,
+    "build": "bear",
+    "body": "a huge bear build, a heavy belly over powerful muscle, wide shoulders, deep green skin crossed with old scars",
+    "face": "a rugged orc face, dark green skin, thick tusks capped in copper, a black beard braided with beads, small hard eyes",
+    "expression": "an imperious scowl, the jaw jutting",
+    "archetype_family": "tyrant",
+    "twist": "throws first at whoever stands nearest the enemy chief",
+    "personality": "booming, proud and cruel to the weak",
+    "clothing_family": "costume",
+    "clothes": "a cape of feathers and hide over both shoulders, a short beaded kilt, copper armbands, bare chest",
+    "details": "copper tusk caps, a pectoral of copper plates, scars like tally marks",
+    "gear": "a long carved spear-thrower of black wood and a sheaf of heavy darts as long as spears",
+    "item": "thrown (atlatl dart)",
+    "colors": [
+      [
+        "earth brown",
+        "#6a4a2e"
+      ],
+      [
+        "mustard",
+        "#c8a020"
+      ],
+      [
+        "deep green",
+        "#1e4030"
+      ]
+    ],
+    "signature": "a spear-thrower carved as a crocodile's jaw, his darts tipped with whole spearheads",
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Alchemist",
+    "rank": "normal",
+    "name": "Wolfkin venom-gourd thrower",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "wolfkin",
+    "gender": "woman",
+    "height_cm": 172,
+    "build": "curvy",
+    "body": "a curvy wolfkin woman, wide hips and a full bust, olive-tan skin with green-black finger paint",
+    "face": "a fox-sharp face, grey wolf ears with notched edges, slanted yellow eyes, wild grey hair to the shoulders",
+    "expression": "a cruel grin, teeth bared",
+    "archetype_family": "sadist",
+    "twist": "lets the poisoned crawl a while before she finishes them",
+    "personality": "spiteful and playful in the worst way",
+    "clothing_family": "revealing",
+    "clothes": "a short hide vest laced under the bust, a beaded hip wrap slit at both sides, bare midriff",
+    "details": "green-black stripes on her cheeks, a grey wolf tail tied with beads",
+    "gear": "a net bag of round gourd bombs sealed with black wax, one gourd in her throwing hand",
+    "item": "thrown (gourd bomb)",
+    "colors": [
+      [
+        "charcoal",
+        "#2a2624"
+      ],
+      [
+        "venom green",
+        "#8ab030"
+      ],
+      [
+        "bone white",
+        "#e6dcc4"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Alchemist",
+    "rank": "boss",
+    "name": "The Hive Mother",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "easterner",
+    "gender": "woman",
+    "heritage": "japanese",
+    "skin": "light tan",
+    "height_cm": 205,
+    "build": "thick",
+    "body": "a big thick woman, heavy thighs and arms, a round belly and a broad back, light tan skin with honey-gold paint",
+    "face": "A Japanese face, light tan skin, a round face with narrow dark eyes and a small full mouth, black hair piled high and pinned with wax",
+    "expression": "a slow, gloating stare",
+    "archetype_family": "sadist",
+    "twist": "keeps her hives in the skulls of the tribe's enemies",
+    "personality": "calm, heavy-lidded and pitiless; hums while she works",
+    "clothing_family": "non-revealing, plain",
+    "clothes": "a long sleeveless hemp robe tied with a rope belt, thick beeswax-stiffened arm wraps",
+    "details": "honey-gold hexagon patterns painted on her arms, a pendant of black amber",
+    "gear": "clay pots sealed with wax, a living hornet nest packed in each, slung in net bags at both hips",
+    "item": "thrown (clay pot)",
+    "colors": [
+      [
+        "ochre red",
+        "#b04a2a"
+      ],
+      [
+        "honey",
+        "#e0a838"
+      ],
+      [
+        "dark brown",
+        "#3a2414"
+      ]
+    ],
+    "signature": "a hornet nest as big as her own torso, wrapped in a net, carried in both arms to be thrown",
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Hexer",
+    "rank": "normal",
+    "name": "Woad bone-doll shaman",
+    "member": "shamans",
+    "people": true,
+    "race": "westerner",
+    "gender": "man",
+    "heritage": "european",
+    "skin": "fair",
+    "height_cm": 178,
+    "build": "mature",
+    "body": "a mature man's build, still hard and wiry, fair skin covered in blue woad spirals",
+    "face": "A European face, fair skin, a hawk nose, deep-set grey eyes and a lined brow, a long chestnut beard plaited with bones",
+    "expression": "a sly, narrowed stare over the doll",
+    "archetype_family": "schemer",
+    "twist": "ties a hair from each enemy into his doll before the fight",
+    "personality": "murmuring, patient and spiteful; enjoys a slow decline",
+    "clothing_family": "non-revealing, plain",
+    "clothes": "a long hooded cloak of undyed wool over a woad-dyed tunic, hide leggings",
+    "details": "blue woad spirals on the face and hands, finger bones knotted into the beard",
+    "gear": "a doll of twisted twine and small bones held up in one hand, a stag-antler wand in the other",
+    "item": "focus (doll) · casts from the doll",
+    "colors": [
+      [
+        "bone white",
+        "#e6dcc4"
+      ],
+      [
+        "woad blue",
+        "#2a4a8a"
+      ],
+      [
+        "charcoal",
+        "#2a2624"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Hexer",
+    "rank": "boss",
+    "name": "The Owl Who Watches",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "elf",
+    "gender": "man",
+    "height_cm": 225,
+    "build": "lean",
+    "body": "a tall lean elf man, long hard muscles, pale bark-brown skin painted with grey feather marks",
+    "face": "a long elven face, pointed ears pierced with owl feathers, huge pale gold eyes ringed in black paint, grey hair falling loose",
+    "expression": "an unblinking, judging stare",
+    "archetype_family": "zealot",
+    "twist": "swears the great owl tells him which of the enemy will break",
+    "personality": "still and ominous; speaks every curse as a prophecy",
+    "clothing_family": "costume",
+    "clothes": "a long cloak of grey owl feathers over bare shoulders, a feathered loincloth over hide leggings",
+    "details": "black rings painted round the eyes, a collar of owl talons",
+    "gear": "a tall staff topped with a carved wooden owl mask with two turquoise eyes",
+    "item": "focus (staff) · casts from the owl mask's eyes",
+    "colors": [
+      [
+        "earth brown",
+        "#6a4a2e"
+      ],
+      [
+        "owl grey",
+        "#8a8478"
+      ],
+      [
+        "turquoise",
+        "#2fa0a0"
+      ]
+    ],
+    "signature": "a mask-staff carved from the whole skull of a giant owl, its turquoise eyes as big as fists",
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Area Damage Wizard",
+    "rank": "normal",
+    "name": "Dragonkin bullroarer caller",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "dragonkin",
+    "gender": "woman",
+    "height_cm": 178,
+    "build": "athletic",
+    "body": "a lean athletic dragonkin woman, long legs and strong shoulders, warm brown skin with coral scale patches on the shoulders and hips",
+    "face": "a fierce angular face, two swept-back coral horns, slit turquoise eyes, black hair in a high tail",
+    "expression": "a fevered, open-eyed glare",
+    "archetype_family": "fanatic",
+    "twist": "spins until she drops, and believes the storm stops when she does",
+    "personality": "frenzied, chanting, given wholly to the spirits",
+    "clothing_family": "skimpy",
+    "clothes": "a short wrap of coral-dyed fibre at the breast and hips, beaded armbands, bare feet",
+    "details": "a coral-scaled tail ringed with copper, turquoise dots painted across the cheeks",
+    "gear": "a bullroarer, a flat carved blade of bone whirled on a long braided cord",
+    "item": "focus (bullroarer) · casts from the whirling bone",
+    "colors": [
+      [
+        "turquoise",
+        "#2fa0a0"
+      ],
+      [
+        "coral",
+        "#e07858"
+      ],
+      [
+        "ivory",
+        "#f0e8d8"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Area Damage Wizard",
+    "rank": "boss",
+    "name": "The Voice of the Reef",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "southerner",
+    "gender": "man",
+    "heritage": "beach",
+    "skin": "brown",
+    "height_cm": 230,
+    "build": "hunk",
+    "body": "a tall muscular hunk build, broad shoulders and a long torso, brown skin wet with sea salt and painted with white wave lines",
+    "face": "A Polynesian islander face, brown skin, a broad nose, full lips and fierce black eyes, long black curls tied back with shells",
+    "expression": "an exultant, wrathful roar",
+    "archetype_family": "glutton for power",
+    "twist": "drowned his own teacher to inherit the reef's voice",
+    "personality": "grand and greedy; wants every spirit of the sea to answer to him alone",
+    "clothing_family": "revealing",
+    "clothes": "a short wrap of woven pandanus at the hips, a cape of white shells over one shoulder, shell anklets",
+    "details": "white wave lines painted across chest and arms, a necklace of whale teeth",
+    "gear": "a huge bullroarer of whale bone on a long cord of braided hair",
+    "item": "focus (bullroarer) · casts from the whirling whale bone",
+    "colors": [
+      [
+        "charcoal",
+        "#2a2624"
+      ],
+      [
+        "sea blue",
+        "#2a6a9a"
+      ],
+      [
+        "bone white",
+        "#e6dcc4"
+      ]
+    ],
+    "signature": "a bullroarer of whale bone as long as a man, carved with the faces of the drowned",
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Single Target Wizard",
+    "rank": "normal",
+    "name": "Wolfkin antler caller",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "wolfkin",
+    "gender": "man",
+    "height_cm": 190,
+    "build": "hunk",
+    "body": "a muscular furry wolfkin man, a broad chest and strong arms under brown fur with a tan chest",
+    "face": "a lean wolf's head, a grey-flecked muzzle, ears hung with copper rings, piercing turquoise eyes",
+    "expression": "a fixed, zealous glare at one target",
+    "archetype_family": "zealot",
+    "twist": "calls the spirit of the stag he killed to strike through his hand",
+    "personality": "grave, single-minded, contemptuous of outsiders",
+    "clothing_family": "revealing",
+    "clothes": "a short hide cape clasped at the throat over a bare chest, a fringed hide loincloth, wrapped shins",
+    "details": "a crown of small antler tines bound to his brow, ochre handprints on the chest",
+    "gear": "a wand of carved stag antler with a raw turquoise stone bound into its tip",
+    "item": "focus (wand) · casts from the turquoise",
+    "colors": [
+      [
+        "earth brown",
+        "#6a4a2e"
+      ],
+      [
+        "lichen",
+        "#9aa070"
+      ],
+      [
+        "ochre red",
+        "#b04a2a"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Single Target Wizard",
+    "rank": "boss",
+    "name": "The Skull-Speaker",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "catkin",
+    "gender": "woman",
+    "height_cm": 222,
+    "build": "curvy",
+    "body": "a tall curvy catkin woman, full hips and a narrow waist, dark brown skin painted with white bone lines along the ribs",
+    "face": "a striking face with heavy-lidded gold eyes, tawny lion ears, full dark lips, a mane of dark gold curls",
+    "expression": "a cold, scornful half-lidded stare",
+    "archetype_family": "schemer",
+    "twist": "speaks only through the skull, so no one hears her own voice",
+    "personality": "aloof, cunning and soft-spoken; turns chiefs against each other",
+    "clothing_family": "revealing",
+    "clothes": "a halter of plaited gold cords over the bust, a long split hip wrap of plum-dyed hide, gold anklets",
+    "details": "white bone lines painted over ribs and collarbones, a tawny lion tail with a gold cuff",
+    "gear": "the horned skull of a great beast held in both hands, turquoise stones set in its eye sockets",
+    "item": "focus (skull) · casts from the eye sockets",
+    "colors": [
+      [
+        "bone white",
+        "#e6dcc4"
+      ],
+      [
+        "plum",
+        "#6a2a5a"
+      ],
+      [
+        "turquoise",
+        "#2fa0a0"
+      ]
+    ],
+    "signature": "the skull of a horned titan, as big as her chest, its jaw wired to speak",
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Frontline Mage",
+    "rank": "normal",
+    "name": "Nordic spirit-fist brawler",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "northerner",
+    "gender": "man",
+    "heritage": "nordic",
+    "skin": "ruddy",
+    "height_cm": 189,
+    "build": "bara",
+    "body": "a heavy bara build, a thick chest and huge arms, ruddy skin with red-gold chest hair and spiral scars",
+    "face": "A Nordic face, ruddy skin, a broad nose, pale blue eyes under a heavy brow, a copper beard knotted with bone beads",
+    "expression": "a bellowing roar, teeth bared",
+    "archetype_family": "brute",
+    "twist": "carved his own knuckles from the bones of a bear he strangled",
+    "personality": "loud, laughing and brutal; wants it bare-handed",
+    "clothing_family": "skimpy",
+    "clothes": "a loincloth of brown bearskin on a rope belt, fur wraps at the shins, bare chest",
+    "details": "spiral scars on both shoulders, bone beads in the beard",
+    "gear": "a pair of carved bone knuckle-guards strapped over both fists, spirit spirals cut into them",
+    "item": "fist ×2: the bone knuckles glow",
+    "colors": [
+      [
+        "ochre red",
+        "#b04a2a"
+      ],
+      [
+        "steel grey",
+        "#7a8088"
+      ],
+      [
+        "bone white",
+        "#e6dcc4"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Frontline Mage",
+    "rank": "boss",
+    "name": "The Hands of the Ancestors",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "orc",
+    "gender": "woman",
+    "height_cm": 225,
+    "build": "thick",
+    "body": "a big thick orc woman, heavy shoulders and thighs, a strong round belly, dark olive skin crossed with ritual scars",
+    "face": "a fierce orc face, dark olive skin, two short white tusks, black hair shaved to a strip, small blazing eyes",
+    "expression": "a wrathful, flared-nostril glare",
+    "archetype_family": "butcher",
+    "twist": "believes each dead ancestor lends one finger to her fists",
+    "personality": "methodical and savage; breaks bones one by one",
+    "clothing_family": "armored",
+    "clothes": "a short coat of overlapping bone plates over a hide breast wrap, a hide kilt, bone greaves",
+    "details": "scars in rows across both arms, a necklace of finger bones",
+    "gear": "two huge gauntlets of stacked bone plates and finger bones bound in rawhide, covering her arms to the elbow",
+    "item": "fist ×2: the bone gauntlets glow",
+    "colors": [
+      [
+        "charcoal",
+        "#2a2624"
+      ],
+      [
+        "turquoise",
+        "#2fa0a0"
+      ],
+      [
+        "blood red",
+        "#7a1818"
+      ]
+    ],
+    "signature": "gauntlets built from the hand bones of a hundred dead chiefs, each one a club",
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Support Mage",
+    "rank": "normal",
+    "name": "Desert war drummer",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "southerner",
+    "gender": "man",
+    "heritage": "desert",
+    "skin": "tanned",
+    "height_cm": 184,
+    "build": "bear",
+    "body": "a stocky bear build, a heavy chest and belly, thick arms, tanned skin with ochre dots",
+    "face": "A desert face, tanned skin, a strong hooked nose, deep-set dark eyes and a thick black beard, a shaved head",
+    "expression": "a fierce, chanting scowl",
+    "archetype_family": "fanatic",
+    "twist": "beats the drum faster as more of his own side fall",
+    "personality": "devoted to the beat; would drum through his own death",
+    "clothing_family": "non-revealing, plain",
+    "clothes": "a sleeveless wrap of dun cloth to the knees, a broad sash, sandals",
+    "details": "ochre dots across the scalp, a copper ring through each ear",
+    "gear": "a wide frame drum of stretched hide and a bone beater",
+    "item": "focus (drum) · casts from the drumhead",
+    "colors": [
+      [
+        "earth brown",
+        "#6a4a2e"
+      ],
+      [
+        "saffron",
+        "#e89a20"
+      ],
+      [
+        "teal",
+        "#2a8080"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Support Mage",
+    "rank": "boss",
+    "name": "The Drum-Mother",
+    "member": "shamans",
+    "people": true,
+    "race": "southerner",
+    "gender": "woman",
+    "heritage": "tribal",
+    "skin": "brown",
+    "height_cm": 212,
+    "build": "thick",
+    "body": "a tall thick woman, heavy hips and strong arms, a broad back, deep brown skin painted with white bars",
+    "face": "A tribal southern face, deep brown skin, a wide nose, broad cheekbones and fierce eyes, a crown of braids wound with cowrie shells",
+    "expression": "a commanding, wrathful stare",
+    "archetype_family": "zealot",
+    "twist": "the drumhead is the hide of the shaman she unseated",
+    "personality": "majestic and terrible; the whole tribe moves to her rhythm",
+    "clothing_family": "costume",
+    "clothes": "a wooden spirit mask pushed up on her head, a cape of black feathers, a beaded bodice and long beaded skirt",
+    "details": "white bars painted down the arms, cowrie shells sewn on everything",
+    "gear": "a great drum on a woven strap across her chest and two heavy bone beaters",
+    "item": "focus (drum) · casts from the drumhead",
+    "colors": [
+      [
+        "ochre red",
+        "#b04a2a"
+      ],
+      [
+        "bone white",
+        "#e6dcc4"
+      ],
+      [
+        "deep teal",
+        "#14504e"
+      ]
+    ],
+    "signature": "a drum as wide as her body rimmed with teeth, its hide painted with a staring face",
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Witch",
+    "rank": "normal",
+    "name": "Orc rattle-witch",
+    "member": "shamans",
+    "people": true,
+    "race": "orc",
+    "gender": "woman",
+    "height_cm": 176,
+    "build": "curvy",
+    "body": "a curvy orc woman, full hips and bust, sage-green skin daubed with charcoal ash",
+    "face": "a sharp orc face, sage-green skin, small tusks, black eyes ringed in ash, wild black hair stiff with clay",
+    "expression": "a hungry, spiteful glare",
+    "archetype_family": "sadist",
+    "twist": "rattles the gourd once for each night the curse will last",
+    "personality": "cackling under her breath, petty and vicious",
+    "clothing_family": "revealing",
+    "clothes": "a breast wrap of black-dyed hide, a long fringed hip skirt slit to the thigh, bone anklets",
+    "details": "ash handprints on her arms, a lower jaw of a beast worn as a pendant",
+    "gear": "a gourd rattle full of teeth and a bone mask held in her other hand",
+    "item": "focus (rattle) · casts from the gourd",
+    "colors": [
+      [
+        "charcoal",
+        "#2a2624"
+      ],
+      [
+        "bruise purple",
+        "#5a3a6a"
+      ],
+      [
+        "ochre",
+        "#c08040"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Witch",
+    "rank": "boss",
+    "name": "The Hollow Mask",
+    "member": "shamans",
+    "people": true,
+    "race": "wolfkin",
+    "gender": "man",
+    "height_cm": 228,
+    "build": "bear",
+    "body": "a huge bear-built wolf-man, a heavy belly over thick muscle, black fur greying at the chest",
+    "face": "a broad wolf's head mostly hidden behind a carved mask of black wood with empty eye holes, white fangs below it",
+    "expression": "only the mask's empty stare, the jaw below curled in a snarl",
+    "archetype_family": "glutton for power",
+    "twist": "wears the mask that ate the face of every shaman before him",
+    "personality": "greedy for spirits, cold to his own people",
+    "clothing_family": "costume",
+    "clothes": "a long cloak of black feathers and hide strips, a short hide kilt, bead-wrapped wrists",
+    "details": "bone charms hanging from the mask's rim, ochre cracks painted down the fur",
+    "gear": "a tall staff hung with clattering finger bones and a black wooden mask on his face",
+    "item": "focus (staff) · casts from the mask's eyes",
+    "colors": [
+      [
+        "bone white",
+        "#e6dcc4"
+      ],
+      [
+        "black",
+        "#141210"
+      ],
+      [
+        "blood red",
+        "#8a1a1a"
+      ]
+    ],
+    "signature": "a mask as tall as a man's torso with a fringe of real shaman braids, carried on his face",
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Paladin",
+    "rank": "normal",
+    "name": "Catkin hide-shield guard",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "catkin",
+    "gender": "woman",
+    "height_cm": 170,
+    "build": "athletic",
+    "body": "a strong athletic catkin woman, hard shoulders and long legs, warm tan skin",
+    "face": "a sharp face with a scar across one cheek, striped tiger ears, narrow orange eyes, short black-and-orange hair",
+    "expression": "a fierce, guarded glare over the shield",
+    "archetype_family": "fanatic",
+    "twist": "swore to the tribe's spirit she would die before the shaman does",
+    "personality": "devoted, stubborn and harsh to outsiders",
+    "clothing_family": "armored",
+    "clothes": "a vest of hardened hide plates, a short hide skirt, hide bracers and greaves",
+    "details": "a striped orange-and-black tail, a carved spirit token at her throat",
+    "gear": "a tall oval shield of painted buffalo hide and a stone-headed axe",
+    "item": "shield + haft",
+    "colors": [
+      [
+        "earth brown",
+        "#6a4a2e"
+      ],
+      [
+        "white",
+        "#f4f0e6"
+      ],
+      [
+        "red clay",
+        "#a84030"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Paladin",
+    "rank": "boss",
+    "name": "The Copper Chief",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "northerner",
+    "gender": "man",
+    "heritage": "nordic",
+    "skin": "fair",
+    "height_cm": 235,
+    "build": "hunk",
+    "body": "a towering muscular hunk build, a broad chest and long arms, fair sun-reddened skin painted with blue woad",
+    "face": "A Nordic face, fair skin, a strong straight nose, ice-blue eyes and a square jaw, platinum hair in a high war knot",
+    "expression": "a proud, contemptuous stare",
+    "archetype_family": "tyrant",
+    "twist": "made himself chief by holding a hill alone for three days",
+    "personality": "proud and unyielding; demands the tribe kneel when he passes",
+    "clothing_family": "armored",
+    "clothes": "a breastplate of beaten copper over a bare torso, a fur kilt, copper greaves",
+    "details": "blue woad bars across the chest, a torc of twisted copper",
+    "gear": "a great round shield of beaten copper set with turquoise and a long leaf-bladed spear",
+    "item": "shield + haft",
+    "colors": [
+      [
+        "turquoise",
+        "#2fa0a0"
+      ],
+      [
+        "copper",
+        "#c07038"
+      ],
+      [
+        "earth brown",
+        "#6a4a2e"
+      ]
+    ],
+    "signature": "a shield of beaten copper as tall as a man, inlaid with a turquoise sun, the chief's own crown",
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Animal Master",
+    "rank": "normal",
+    "name": "Eagle-caller",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "southerner",
+    "gender": "woman",
+    "heritage": "desert",
+    "skin": "tanned",
+    "height_cm": 170,
+    "build": "curvy",
+    "body": "a curvy woman with full hips and strong arms, tanned skin with ochre feather paint",
+    "face": "A desert face, tanned skin, a high-bridged nose, kohl-lined dark eyes and full lips, black hair in two long braids",
+    "expression": "a sharp, predatory stare",
+    "archetype_family": "savage",
+    "twist": "trained her eagle on the eyes of captives",
+    "personality": "fierce and wild; whistles the kill",
+    "clothing_family": "revealing",
+    "clothes": "a short hide vest laced under the bust, a long split hide skirt, a thick hide glove on one arm",
+    "details": "ochre feather shapes painted on her cheeks, a cuff of eagle talons",
+    "gear": "a hunting eagle on her gloved arm and a short spear",
+    "item": "companion (eagle) + point",
+    "colors": [
+      [
+        "ochre red",
+        "#b04a2a"
+      ],
+      [
+        "feather brown",
+        "#8a6a48"
+      ],
+      [
+        "sky",
+        "#9ac8e0"
+      ]
+    ],
+    "change": ""
+  },
+  {
+    "type": "Tribesmen",
+    "archetype": "Animal Master",
+    "rank": "boss",
+    "name": "The Lord of Talons",
+    "member": "tribal warriors",
+    "people": true,
+    "race": "dragonkin",
+    "gender": "man",
+    "height_cm": 240,
+    "build": "bara",
+    "body": "a huge bara dragonkin man, a massive chest and arms under forest-green scales with an ochre belly plate",
+    "face": "a heavy dragon's head, short curling horns, a jaw lined with bone studs, small fierce red eyes",
+    "expression": "a triumphant, imperious snarl",
+    "archetype_family": "tyrant",
+    "twist": "raised his war bird from an egg he stole from its mother's nest",
+    "personality": "domineering and proud; treats the bird better than his warriors",
+    "clothing_family": "skimpy",
+    "clothes": "a short loincloth of feathered hide, a wide belt of bone plates, bare chest",
+    "details": "ochre bars on the scales, a crest of long red feathers bound between the horns",
+    "gear": "a terror bird taller than a man at his side, a hooked beak and taloned feet, and a bone-tipped goad",
+    "item": "companion (terror bird) + point",
+    "colors": [
+      [
+        "charcoal",
+        "#2a2624"
+      ],
+      [
+        "lizard green",
+        "#4a7a3a"
+      ],
+      [
+        "ochre",
+        "#c89040"
+      ]
+    ],
+    "signature": "a giant flightless terror bird twice a man's height, crested and war-painted, the beast no common could hold",
+    "change": ""
+  }
+]

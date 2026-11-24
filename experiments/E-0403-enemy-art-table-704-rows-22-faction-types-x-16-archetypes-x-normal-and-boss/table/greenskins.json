@@ -1,0 +1,1234 @@
+[
+ {
+  "type": "Greenskins",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Ogre plankwall",
+  "member": "ogres",
+  "people": true,
+  "race": "ogre",
+  "gender": "man",
+  "height_cm": 270,
+  "build": "musclegut",
+  "body": "a thick-necked, heavy-bellied ogre: a huge round gut over a massive muscled frame, arms like tree limbs, mottled grey-green skin",
+  "face": "a broad ogre face: mottled grey-green skin, a heavy shelf of a brow, small deep-set yellow eyes, two stubby lower tusks, a shaved scalp with a black topknot",
+  "expression": "a slow, heavy-lidded glare over the shield rim",
+  "archetype_family": "butcher",
+  "twist": "nails the shields of the men he has flattened onto his planks, one more after every fight",
+  "personality": "slow, patient, crushing; leans his whole weight into the wall and waits for the line to break",
+  "clothing_family": "revealing",
+  "clothes": "bare chest and belly, a wide iron-studded belt, a hide loincloth over fitted hide breeches, iron-banded forearm guards, wrapped feet",
+  "details": "blue woad handprints on his belly, a row of iron nails through one ear",
+  "gear": "a door-sized shield of nailed oak planks and iron bands on his left arm, studded with smaller captured shields, and a tree-limb club in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "mottled grey-green",
+    "#6a7458"
+   ],
+   [
+    "raw oak",
+    "#a88a5a"
+   ],
+   [
+    "woad blue",
+    "#3a5a8a"
+   ]
+  ],
+  "change": "kept; the captured shields nailed to his planks as his hook, a musclegut build"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Gate Warden",
+  "member": "ogres",
+  "people": true,
+  "race": "ogre",
+  "gender": "man",
+  "height_cm": 320,
+  "build": "bear",
+  "body": "a colossal bear-built ogre: a vast barrel chest and belly, enormous rounded shoulders, mottled grey-green skin crossed with old chain scars",
+  "face": "a broad ogre face: grey-green skin, a jutting underbite with two thick yellowed tusks, a flattened nose, small red eyes under a heavy brow, a braided black beard",
+  "expression": "a deep, contemptuous scowl, the tusks bared",
+  "archetype_family": "savage",
+  "twist": "tore the gate off the last fort that shut it on him and has carried it ever since",
+  "personality": "immovable and spiteful; stands in the gap and roars at anything that comes near",
+  "clothing_family": "armored",
+  "clothes": "a mail shirt split at the sides over his gut, iron plates hammered from captured helmets laced across his shoulders, hide breeches, iron-shod boots",
+  "details": "chains wrapped round both forearms, a crown of hammered helmets on his head",
+  "gear": "a torn-off fortress gate of oak and iron held as a shield in both arms, its broken hinges and chains hanging",
+  "item": "shield + unarmed (the gate slams)",
+  "colors": [
+   [
+    "iron",
+    "#5d6066"
+   ],
+   [
+    "gate oak",
+    "#5a3e26"
+   ],
+   [
+    "grey-green",
+    "#7d8a6a"
+   ]
+  ],
+  "signature": "a whole fortress gate for a shield and a crown hammered from the helmets of its defenders",
+  "change": "kept; a scowl, a bear build"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Orc bruiser",
+  "member": "orcs",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 205,
+  "build": "bara",
+  "body": "a huge bara build, a broad heavy chest, thick arms and a thick neck, olive-green skin",
+  "face": "a hard orc face: olive-green skin, two short ivory tusks from the lower jaw, a black topknot with shaved sides, amber eyes, a strong brow",
+  "expression": "a tusked sneer, eyes fixed on the next skull",
+  "archetype_family": "sadist",
+  "twist": "laughs at every bone he breaks and waits for the man to stand up so he can do it again",
+  "personality": "brash, loud, likes to hurt a man slowly",
+  "clothing_family": "revealing",
+  "clothes": "a spiked iron pauldron on the right shoulder, a crossed rust-leather strap harness over his bare chest, a wide leather belt, baggy brown trousers, wrapped shins, heavy hide boots",
+  "details": "a bone ring in one ear, a white war-paint stripe across the nose",
+  "gear": "a huge two-handed iron cleaver-axe",
+  "item": "haft: the axe head",
+  "colors": [
+   [
+    "olive green",
+    "#6f7f3a"
+   ],
+   [
+    "rust brown",
+    "#8a4b2a"
+   ],
+   [
+    "iron grey",
+    "#5d6066"
+   ]
+  ],
+  "change": "kept (the E-0401 slice's bruiser); a sadist's sneer in place of his brawler's cheer"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Tusk Warchief",
+  "member": "orcs",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 280,
+  "build": "musclegut",
+  "body": "a towering musclegut build: a thick round belly over a huge muscled frame, massive arms and shoulders, olive-green skin",
+  "face": "a rugged orc face: dark olive skin, two long curved ivory tusks, a shaved head with a long black braid at the crown, a short black beard, red eyes, a scar over the brow",
+  "expression": "a savage tusked grin, laughing down at the viewer",
+  "archetype_family": "glutton for power",
+  "twist": "means to hang the helmet of every clan chief in the hills on the rack on his back",
+  "personality": "proud, booming, fearless; slaps his belly before a fight",
+  "clothing_family": "revealing",
+  "clothes": "a mantle of grey wolf pelts over both shoulders, bare chest and belly, iron bracers, a wide iron-studded belt, fitted dark hide trousers, fur-trimmed boots",
+  "details": "three gold rings in each ear, red war paint in claw marks across the chest",
+  "gear": "a huge double-bladed iron great axe nearly as tall as himself, and a wooden rack on his back hung with the dented helmets of beaten foes",
+  "item": "haft: the axe heads",
+  "colors": [
+   [
+    "olive green",
+    "#6a7a3a"
+   ],
+   [
+    "blood red",
+    "#8a1a1a"
+   ],
+   [
+    "wolf grey",
+    "#8a8a86"
+   ]
+  ],
+  "signature": "the rack of beaten chiefs' helmets on his back and a double-bladed great axe no common could lift",
+  "change": "kept (the slice's warchief); the bulge phrase dropped (point 288), a glutton for power"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Goblin cutter",
+  "member": "goblins",
+  "people": true,
+  "race": "goblin",
+  "gender": "man",
+  "height_cm": 135,
+  "build": "lean",
+  "body": "a lean, wiry grown goblin: small and sinewy, long arms, a hard flat stomach, bright green skin",
+  "face": "a sharp adult goblin face: bright green skin, long notched ears, a narrow hooked nose, a thin mouth of small pointed teeth, narrow yellow eyes, a mature face",
+  "expression": "a jeering sneer, knives held low",
+  "archetype_family": "mocking duelist",
+  "twist": "jeers in the squad's own tongue, learned from the scouts he has cut down",
+  "personality": "quick, spiteful, darts in and out of reach and never stands still",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted rust-leather vest laced shut, dark wrapped trousers, bandaged hands and forearms, soft hide boots",
+  "details": "a dozen tiny iron rings along one ear, a red paint stripe across the eyes",
+  "gear": "two notched knives with bone grips, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "bright green",
+    "#5aa040"
+   ],
+   [
+    "rust leather",
+    "#8a4b2a"
+   ],
+   [
+    "bandage white",
+    "#e8e0d0"
+   ]
+  ],
+  "change": "kept; a mocking duelist who jeers in the squad's tongue"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Red Fang",
+  "member": "orcs",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 200,
+  "build": "athletic",
+  "body": "a tall athletic orc woman: long legs, a strong narrow waist, toned arms and shoulders, sage-olive skin",
+  "face": "a striking orc face: sage-olive skin, two small sharp tusks, a slash of red paint across both eyes, a long black braid, pale gold eyes, high cheekbones",
+  "expression": "a cold, hungry stare over the blades",
+  "archetype_family": "butcher",
+  "twist": "sews one stolen knife into her coat for every throat she opens",
+  "personality": "silent, patient, ruthless; never speaks before she strikes",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a long fitted coat of red-dyed leather sewn all over with stolen knives in loops, open over a black leather bodice that fully covers the bust, fitted dark trousers, tall soft boots",
+  "details": "a necklace of filed teeth, small iron hoops up both ears",
+  "gear": "a curved fang-shaped blade in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "red war paint",
+    "#a8302a"
+   ],
+   [
+    "black leather",
+    "#1e1a1a"
+   ],
+   [
+    "sage olive",
+    "#8a9a6a"
+   ]
+  ],
+  "signature": "the long coat sewn with a hundred stolen knives",
+  "change": "kept; the coat of stolen knives as her signature"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Orc raider",
+  "member": "orcs",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 200,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a hard chest and stomach, thick arms, olive-green skin",
+  "face": "a rugged orc face: dark olive skin, two thick lower tusks, a shaved head with a ridge of black hair, a broken nose, narrow red-brown eyes",
+  "expression": "a snarling challenge, the chin up",
+  "archetype_family": "cold killer",
+  "twist": "raids in silence and never takes captives, only their boots",
+  "personality": "grim, efficient, quiet as a shut door",
+  "clothing_family": "armored",
+  "clothes": "a studded rust-leather jerkin, iron vambraces, a hide kilt over fitted breeches, wrapped shins and hide boots",
+  "details": "a row of iron studs along one tusk, a black paint band across the jaw",
+  "gear": "a heavy single-edged chopping sword in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "olive green",
+    "#6f7f3a"
+   ],
+   [
+    "studded leather",
+    "#5a3a22"
+   ],
+   [
+    "blackened iron",
+    "#2a2c30"
+   ]
+  ],
+  "change": "the slung buckler dropped (one plain weapon, nothing slung); a silent raider"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Pit Champion",
+  "member": "orcs",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 260,
+  "build": "bara",
+  "body": "a towering oiled bara build: a massive chest and shoulders, thick arms, a hard heavy waist, olive-green skin",
+  "face": "a scarred orc face: olive-green skin, two long ivory tusks, one capped in iron, a shaved head, a short black beard, small fierce black eyes",
+  "expression": "a mocking, toothy sneer, the sword pointed at the viewer",
+  "archetype_family": "sadist",
+  "twist": "has never once let a pit opponent die quickly in two hundred fights",
+  "personality": "showy, cruel, plays to the crowd",
+  "clothing_family": "revealing",
+  "clothes": "bare oiled chest and arms, chain wraps on both forearms, a champion's belt of riveted iron plates, short fitted hide breeches, wrapped shins, bare feet",
+  "details": "tally marks of white paint down both arms, an iron ring through the nose",
+  "gear": "a slab-bladed greatsword of black iron held in both hands",
+  "item": "blade",
+  "colors": [
+   [
+    "olive green",
+    "#76863f"
+   ],
+   [
+    "iron plate",
+    "#5d6066"
+   ],
+   [
+    "sand",
+    "#c8a878"
+   ]
+  ],
+  "signature": "the champion's belt of iron plates, one plate for every champion he beat in the pit",
+  "change": "kept; a sadist who drags out every fight"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Goblin longshot",
+  "member": "goblins",
+  "people": true,
+  "race": "goblin",
+  "gender": "man",
+  "height_cm": 135,
+  "build": "slender",
+  "body": "a slender adult goblin: small, long-limbed and wiry, a grown man's narrow frame, dark moss-green skin",
+  "face": "a sharp adult goblin face: moss-green skin, long ears swept back, a long pointed nose, a thin mouth, one eye half-shut from long aiming, a mature face",
+  "expression": "a cold, unblinking squint down the shaft",
+  "archetype_family": "schemer",
+  "twist": "picks off the officers first and sells their rings back to their own men",
+  "personality": "patient, greedy, always counting",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a short hooded jerkin of patched rust leather, a feathered cap, fitted dark trousers, wrapped shins",
+  "details": "crow feathers in the cap, a string of officers' rings round his neck",
+  "gear": "a black bow twice his height, and a quiver of long black arrows at his hip",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "moss green",
+    "#4a6a2a"
+   ],
+   [
+    "bone",
+    "#d9cfb4"
+   ],
+   [
+    "crow black",
+    "#18181c"
+   ]
+  ],
+  "change": "kept; a schemer who sells the rings of the officers he shoots"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "Old One-Eye",
+  "member": "orcs",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 240,
+  "build": "mature",
+  "body": "a big mature orc build: still broad and heavy-muscled, a thick waist, grey-flecked olive skin",
+  "face": "a weathered orc face: grey-olive skin, long grey tusks, an iron eyepatch over the left eye, a grey crest of hair, a grey beard braided in two",
+  "expression": "a cold one-eyed squint, the jaw set",
+  "archetype_family": "tyrant",
+  "twist": "has shot every orc who ever tried to take the clan from him, each from farther away",
+  "personality": "gruff, suspicious, unforgiving",
+  "clothing_family": "armored",
+  "clothes": "a long iron-studded hide coat over a mail shirt, heavy breeches, iron-shod boots",
+  "details": "a bandolier of iron bolts as long as spears across his chest, a notch cut in his tusk for every rival",
+  "gear": "a siege crossbow as long as he is tall, held braced in both hands, and the bandolier of spear-long bolts",
+  "item": "launcher (crossbow)",
+  "colors": [
+   [
+    "grey olive",
+    "#6e7a5a"
+   ],
+   [
+    "bolt steel",
+    "#9aa4b0"
+   ],
+   [
+    "deep blue",
+    "#2a3a5a"
+   ]
+  ],
+  "signature": "a siege crossbow torn from a fort's wall and bolts as long as spears",
+  "change": "kept; a mature build and a tyrant; the crossbow held in both hands, not on the shoulder (D-0586)"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Goblin archer",
+  "member": "goblins",
+  "people": true,
+  "race": "goblin",
+  "gender": "woman",
+  "height_cm": 130,
+  "build": "slender",
+  "body": "a slender adult goblin woman: small and wiry, long legs, a grown woman's figure, bright yellow-green skin",
+  "face": "a sharp adult goblin face: yellow-green skin, long pointed ears with brass rings, a narrow nose, narrow amber eyes, a sly thin mouth, a mature face, a shock of red-black hair",
+  "expression": "a sneering, narrow-eyed aim",
+  "archetype_family": "sadist",
+  "twist": "aims for hands and knees so the screaming slows the rest",
+  "personality": "quick, shrill, spiteful",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a patched hood and short cape of rust leather, a fitted laced vest that fully covers the bust, a short hide skirt over fitted leggings, wrapped feet",
+  "details": "red paint dots under the eyes, a quiver strap of braided hide",
+  "gear": "a short horn bow, arrows stuck in the ground at her feet and more in a hip quiver",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "yellow-green",
+    "#9aa83a"
+   ],
+   [
+    "rust leather",
+    "#8a4b2a"
+   ],
+   [
+    "hide tan",
+    "#b08a5a"
+   ]
+  ],
+  "change": "kept; a sadist who aims low"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Boomstick Boss",
+  "member": "orcs",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 230,
+  "build": "thick",
+  "body": "a big thick orc woman: broad shoulders, heavy strong arms, a full bust and wide hips, a thick waist, olive skin",
+  "face": "a bold orc face: olive skin, two short tusks with gold caps, a shaved head with a black mohawk, soot round the eyes, bright yellow eyes",
+  "expression": "a fierce, mocking roar over the barrels",
+  "archetype_family": "glutton for power",
+  "twist": "built her gun from the barrels of every rival's cannon and wants the rest",
+  "personality": "loud, greedy, never lets anyone else touch the powder",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a heavy rust-leather bodice that fully covers the bust, iron-plated bracers, fitted hide trousers, heavy boots",
+  "details": "a powder horn and fuse cord across her chest, burn scars on both forearms, gold rings in her ears",
+  "gear": "a hand cannon of six scrap barrels bound with wire, held at the hip in both hands",
+  "item": "launcher (gun)",
+  "colors": [
+   [
+    "olive skin",
+    "#6f7f3a"
+   ],
+   [
+    "gunmetal",
+    "#3a3e44"
+   ],
+   [
+    "fuse orange",
+    "#d07a2a"
+   ]
+  ],
+  "signature": "six cannon barrels bound into one gun no common could carry",
+  "change": "kept; a thick build, the gun held at the hip; a glutton for power"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Orc spearchucker",
+  "member": "orcs",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 195,
+  "build": "athletic",
+  "body": "an athletic build, toned arms and shoulders, a strong waist, olive-green skin",
+  "face": "a pretty orc face: olive-green skin, two small ivory tusks, a high black ponytail, yellow eyes, freckles of white war paint on the cheeks",
+  "expression": "a cocky sneer down the javelin",
+  "archetype_family": "mocking duelist",
+  "twist": "calls out which limb she will hit and has not missed one yet",
+  "personality": "keen-eyed, cocky, scornful",
+  "clothing_family": "revealing",
+  "clothes": "a laced hide bodice that fully covers the bust, a leather shoulder guard on the right shoulder, a short hide skirt over fitted brown shorts reaching to mid-thigh, wrapped shins, soft hide boots",
+  "details": "a bone stud in the nose, a leather cuff on the right wrist",
+  "gear": "a bundle of four crude iron-tipped javelins in a quiver on her back, and one javelin in her right hand",
+  "item": "thrown (javelin)",
+  "colors": [
+   [
+    "olive green",
+    "#71803e"
+   ],
+   [
+    "tan hide",
+    "#b8905a"
+   ],
+   [
+    "bone white",
+    "#e0d6bc"
+   ]
+  ],
+  "change": "kept (the slice's spearchucker); her laugh turned to a cocky, scornful sneer"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Rock-Thrower",
+  "member": "ogres",
+  "people": true,
+  "race": "ogre",
+  "gender": "man",
+  "height_cm": 320,
+  "build": "musclegut",
+  "body": "a colossal musclegut ogre build: bare chest and a huge round bare belly, enormous muscled arms and shoulders, a thick neck, mottled grey-green skin",
+  "face": "a broad ogre face: mottled grey-green skin, a heavy brow, a wide jaw with two short tusks, small bright yellow eyes, a shaved head with a short black crest",
+  "expression": "a bellowing, gap-toothed roar",
+  "archetype_family": "brute",
+  "twist": "the goblins paint a handprint on him for every wall he has knocked down",
+  "personality": "simple, brutal, strong as a landslide; tosses a rock from hand to hand while he picks a target",
+  "clothing_family": "revealing",
+  "clothes": "a thick rope belt, a hide loincloth over fitted hide shorts reaching to mid-thigh, wrapped forearms, bare feet with wrapped ankles",
+  "details": "small goblin handprints painted in white all over his bare chest and belly, a copper ring in one ear",
+  "gear": "a boulder the size of a barrel held in both hands, and a net bag of small rocks at his right hip",
+  "item": "thrown (boulder)",
+  "colors": [
+   [
+    "grey green",
+    "#7a866a"
+   ],
+   [
+    "chalk white",
+    "#e8e4da"
+   ],
+   [
+    "earth brown",
+    "#6a4a30"
+   ]
+  ],
+  "signature": "a boulder the size of a barrel, a throw no common could make",
+  "change": "kept (the slice's rock-thrower); his cheer and grin swapped for a brutal roar"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Goblin bomber",
+  "member": "goblins",
+  "people": true,
+  "race": "goblin",
+  "gender": "woman",
+  "height_cm": 135,
+  "build": "slender",
+  "body": "a slender adult goblin build: small, wiry and long-limbed, a grown woman's figure, bright green skin",
+  "face": "a sharp adult goblin face: bright green skin, long pointed ears, a narrow pointed nose, a wide sly mouth, big orange eyes, a mature face, short spiky black hair",
+  "expression": "a wild, wicked cackle",
+  "archetype_family": "savage",
+  "twist": "has lost two fingers to her own fuses and cuts them shorter every time",
+  "personality": "reckless, cackling, loves the noise more than the kill",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a sooty canvas apron over a laced leather vest that fully covers the bust, rolled-up brown trousers, a belt of corked clay pots, soft leather boots",
+  "details": "brass goggles pushed up on her forehead, soot smudges on her cheeks, two fingers missing on her left hand",
+  "gear": "a satchel of round clay bombs with fuses at her left hip, and one clay bomb in her right hand",
+  "item": "thrown (bomb)",
+  "colors": [
+   [
+    "bright green",
+    "#58a845"
+   ],
+   [
+    "soot black",
+    "#221e1c"
+   ],
+   [
+    "rust clay",
+    "#9a5030"
+   ]
+  ],
+  "change": "kept (the slice's bomber); the missing fingers as her hook"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Bomb-King",
+  "member": "goblins",
+  "people": true,
+  "race": "goblin",
+  "gender": "man",
+  "height_cm": 160,
+  "build": "musclegut",
+  "body": "a stocky musclegut adult goblin build: short and broad, a round firm belly, strong arms, a grown man's body, bright green skin",
+  "face": "a sharp adult goblin face: bright green skin, long pointed ears with gold hoops, a hooked nose, a pointed black goatee, red eyes, a mature face",
+  "expression": "a manic, wicked toothy grin",
+  "archetype_family": "tyrant",
+  "twist": "rules the warband because every goblin knows which kegs under their bunks are his",
+  "personality": "mad, grand, gloating over every boom",
+  "clothing_family": "costume",
+  "clothes": "a red velvet waistcoat with brass buttons over his bare belly, a short red cape on his shoulders, baggy striped trousers, a belt of corked flasks, iron-toed boots",
+  "details": "a crown of twisted fuses and iron spikes on his head, burn marks on both forearms",
+  "gear": "a small powder keg strapped to his back, a long lit fuse-staff in his left hand, and a big round black bomb in his right hand",
+  "item": "thrown (bomb)",
+  "colors": [
+   [
+    "bright green",
+    "#5ca848"
+   ],
+   [
+    "royal red",
+    "#a82a2a"
+   ],
+   [
+    "brass gold",
+    "#c8a040"
+   ]
+  ],
+  "signature": "the crown of fuses and a whole powder keg on his back, which no common is trusted to carry",
+  "change": "the powder wagon dropped (no riders, point 289): he walks with the keg on his back, as the slice drew him; a tyrant"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Goblin hexer",
+  "member": "goblins",
+  "people": true,
+  "race": "goblin",
+  "gender": "man",
+  "height_cm": 130,
+  "build": "lean",
+  "body": "a lean adult goblin man: small, wiry and sinewy, a grown man's ropy arms, dark olive-green skin",
+  "face": "a sharp adult goblin face half under a carved wooden mask: dark olive skin, long ears hung with bone rings, a pointed chin, red eyes through the mask's holes, a mature face",
+  "expression": "a still, malicious stare through the mask",
+  "archetype_family": "zealot",
+  "twist": "speaks only through the mask and swears it is the mask that hexes, not him",
+  "personality": "silent, devout, unsettling",
+  "clothing_family": "revealing",
+  "clothes": "a short cape of black feathers over a bare chest, a hide kilt over fitted breeches, bone bracelets, bare wrapped feet",
+  "details": "a carved wooden mask with a long chin and painted ochre eyes",
+  "gear": "a rattle staff hung with teeth and little bones",
+  "item": "focus (rattle staff) · casts from the rattle",
+  "colors": [
+   [
+    "dark olive",
+    "#4e5a2a"
+   ],
+   [
+    "mask ochre",
+    "#c09040"
+   ],
+   [
+    "bone",
+    "#d9cfb4"
+   ]
+  ],
+  "change": "kept; a zealot of his mask"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Great Mask",
+  "member": "orcs",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 235,
+  "build": "bear",
+  "body": "a big bear build: heavy and broad, a thick belly and chest, huge arms, dark olive skin",
+  "face": "an old orc face under a mask as tall as his torso: dark olive skin, long yellowed tusks jutting below the mask, a grey beard in braids, eyes painted all over the mask",
+  "expression": "an unreadable stare from a hundred painted eyes",
+  "archetype_family": "fanatic",
+  "twist": "believes every eye painted on the mask is a dead shaman watching through it",
+  "personality": "slow, droning, certain the dead are with him",
+  "clothing_family": "costume",
+  "clothes": "a long cloak of black feathers and hide, bone plates laced across his chest, a heavy hide kilt, wrapped legs",
+  "details": "strings of finger-bone beads, red handprints on his belly",
+  "gear": "a staff of tied skulls and antlers held upright in his right hand, and the great mask on his face",
+  "item": "focus · casts from the mask's mouth",
+  "colors": [
+   [
+    "dark olive",
+    "#55602e"
+   ],
+   [
+    "red war paint",
+    "#a8302a"
+   ],
+   [
+    "feather black",
+    "#18161a"
+   ]
+  ],
+  "signature": "a mask as tall as his torso, painted with a hundred eyes",
+  "change": "kept; a fanatic"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Goblin storm-caller",
+  "member": "goblins",
+  "people": true,
+  "race": "goblin",
+  "gender": "woman",
+  "height_cm": 135,
+  "build": "slender",
+  "body": "a slender adult goblin woman: small and wiry, long arms, a grown woman's figure, pale lime-green skin",
+  "face": "a sharp adult goblin face: lime-green skin, long ears with copper wire wound round them, a narrow nose, wide yellow eyes, a mature face, wild black hair standing up on end",
+  "expression": "a shrieking, wide-eyed cackle",
+  "archetype_family": "savage",
+  "twist": "calls the storm down even on her own side and laughs at whoever it takes",
+  "personality": "wild, careless, hungry for the crack of the bolt",
+  "clothing_family": "revealing",
+  "clothes": "a short hide dress belted with copper wire, a cape of crow feathers, copper bangles, bare wrapped feet",
+  "details": "copper rings through both ears, soot burns on her fingertips",
+  "gear": "a totem staff topped by a copper rod and a bird skull",
+  "item": "focus (totem staff) · casts from the copper rod",
+  "colors": [
+   [
+    "lime green",
+    "#8ab83a"
+   ],
+   [
+    "rust copper",
+    "#96522c"
+   ],
+   [
+    "storm blue",
+    "#3a5a9a"
+   ]
+  ],
+  "change": "kept; a savage who storms her own side"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Storm Mother",
+  "member": "orcs",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 245,
+  "build": "voluptuous",
+  "body": "a tall voluptuous orc woman: a full bust, a narrow waist and wide hips, strong arms and thighs, deep olive skin",
+  "face": "a commanding orc face: deep olive skin, two curved ivory tusks, long grey-streaked black hair braided with feathers, storm-grey eyes, a black paint band across the eyes",
+  "expression": "a wrathful glare down at the viewer",
+  "archetype_family": "zealot",
+  "twist": "carries the totem pole of her dead clan and swears the storm is their anger",
+  "personality": "grave, furious, unforgiving",
+  "clothing_family": "revealing",
+  "clothes": "a cloak of storm-crow feathers over a hide bodice that fully covers the bust, a long hide skirt split to the thigh, copper arm rings, bare feet with wrapped ankles",
+  "details": "lightning-branch scars down one arm, copper rings in her ears",
+  "gear": "a whole totem pole held upright in both hands, copper rings at its top",
+  "item": "focus (totem pole) · casts from the pole's top",
+  "colors": [
+   [
+    "deep olive",
+    "#5e6e32"
+   ],
+   [
+    "storm grey",
+    "#5a6270"
+   ],
+   [
+    "crow feather",
+    "#2a2a3a"
+   ]
+  ],
+  "signature": "a whole clan totem pole for a staff",
+  "change": "kept; the pole held upright in both hands, not on the shoulder; a zealot"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Goblin sparker",
+  "member": "goblins",
+  "people": true,
+  "race": "goblin",
+  "gender": "man",
+  "height_cm": 130,
+  "build": "slender",
+  "body": "a slender adult goblin man: small, narrow-shouldered and wiry, a grown man's long fingers, yellow-green skin",
+  "face": "a sharp adult goblin face: yellow-green skin, long pointed ears, a hooked nose, singed eyebrows, bright yellow eyes, a mature face, a thin black moustache",
+  "expression": "a cold, calculating squint down the wand",
+  "archetype_family": "glutton for power",
+  "twist": "hoards every lodestone he finds and wants the one in the Lightning-Eye's skull",
+  "personality": "twitchy, envious, clever with wire",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a short rust-leather coat full of little pockets, a fitted vest, fitted striped trousers, soft boots",
+  "details": "a satchel of lodestones, copper wire wound round his wrists",
+  "gear": "a bone wand tipped with a copper nail in his right hand",
+  "item": "focus (wand) · casts from the tip",
+  "colors": [
+   [
+    "yellow-green skin",
+    "#a0a848"
+   ],
+   [
+    "bone",
+    "#d9cfb4"
+   ],
+   [
+    "copper",
+    "#b06a38"
+   ]
+  ],
+  "change": "kept; wants the boss's lodestone"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Lightning-Eye",
+  "member": "orcs",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 240,
+  "build": "bara",
+  "body": "a tall bara build: a heavy chest and shoulders, thick arms wound with copper wire, olive-green skin",
+  "face": "a hard orc face: olive-green skin, a lodestone set in the empty right socket, a long black topknot, thick lower tusks, a scarred lip",
+  "expression": "a cold, one-eyed stare that never blinks",
+  "archetype_family": "cold killer",
+  "twist": "cut out his own eye to make room for the stone",
+  "personality": "quiet, exact, without mercy",
+  "clothing_family": "revealing",
+  "clothes": "a long cape of grey hide, a bare chest crossed with copper chains, a hide kilt over fitted breeches, iron greaves",
+  "details": "copper wire wound in spirals up both arms, branching burn scars across his chest",
+  "gear": "a long copper-wound spear-staff in his right hand",
+  "item": "focus (spear-staff) · casts from the eye and the staff tip",
+  "colors": [
+   [
+    "olive green",
+    "#6a7a38"
+   ],
+   [
+    "copper",
+    "#b0623a"
+   ],
+   [
+    "storm violet",
+    "#5a4a8a"
+   ]
+  ],
+  "signature": "a lodestone in his eye socket",
+  "change": "kept; a cold killer"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Orc thunderfist",
+  "member": "orcs",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 195,
+  "build": "thick",
+  "body": "a thick, powerful orc woman: broad shoulders, heavy muscled arms, a strong thick waist and hips, olive skin",
+  "face": "a fierce orc face: olive skin, two short tusks, a shaved head with a short black crest, a split brow, hard amber eyes",
+  "expression": "a snarling battle-roar, fists up",
+  "archetype_family": "sadist",
+  "twist": "breaks the shield arm first, then asks for the other one",
+  "personality": "hot-headed, hard, enjoys the crunch",
+  "clothing_family": "revealing",
+  "clothes": "a wrapped hide chest band that fully covers the bust, bare strong arms and midriff, a hide kilt over fitted breeches, wrapped shins",
+  "details": "red war-paint bars on her cheeks, wire wrapped up both forearms",
+  "gear": "her own fists in copper knuckle bands, forearms wire-wrapped to the elbow",
+  "item": "unarmed: the fists glow",
+  "colors": [
+   [
+    "red war paint",
+    "#a8302a"
+   ],
+   [
+    "bright copper",
+    "#c8783a"
+   ],
+   [
+    "hide cream",
+    "#e8d8b0"
+   ]
+  ],
+  "change": "a woman in place of the concept's man (the type's women); a thick build, a sadist"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Storm-Blade",
+  "member": "orcs",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 265,
+  "build": "hunk",
+  "body": "a towering hunk build: broad shoulders, a hard chest and stomach, long powerful arms, olive-green skin",
+  "face": "a fierce orc face: olive-green skin, long ivory tusks, long black hair under a totem headdress of crow feathers and bull horns, pale yellow eyes",
+  "expression": "an imperious, thunderous glare",
+  "archetype_family": "tyrant",
+  "twist": "killed the last chief by calling the storm into his blade, and wears the chief's horns",
+  "personality": "commanding, ruthless, never lowers his eyes",
+  "clothing_family": "revealing",
+  "clothes": "a totem headdress of crow feathers and bull horns, iron pauldrons over a bare chest, a war-kilt of iron-studded hide strips, fitted breeches, heavy boots",
+  "details": "copper rings in his tusks, white storm lines painted across chest and arms",
+  "gear": "a copper-wound greatsword held in both hands",
+  "item": "blade: the copper-wound blade glows",
+  "colors": [
+   [
+    "olive green",
+    "#738340"
+   ],
+   [
+    "copper",
+    "#a86a3a"
+   ],
+   [
+    "storm white",
+    "#e8e8e0"
+   ]
+  ],
+  "signature": "the totem headdress of the warlord-shamans and a greatsword wound in copper",
+  "change": "kept; a hunk build, a tyrant"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Goblin drummer",
+  "member": "goblins",
+  "people": true,
+  "race": "goblin",
+  "gender": "man",
+  "height_cm": 135,
+  "build": "lean",
+  "body": "a lean adult goblin man: small, hard and sinewy, a grown man's strong drumming arms, green skin",
+  "face": "a sharp adult goblin face: green skin, long notched ears, a flat nose, a heavy brow, small black eyes, a mature face, a black braid",
+  "expression": "a fierce, chanting snarl",
+  "archetype_family": "savage",
+  "twist": "drums faster the more of his own side fall, until the rest run forward screaming",
+  "personality": "frenzied, tireless, drives the others like cattle",
+  "clothing_family": "revealing",
+  "clothes": "a bare chest with a crossed drum strap of rust leather, a hide kilt, wrapped shins, bare feet",
+  "details": "red war-paint stripes on his arms, bone rings in his ears",
+  "gear": "a hide war drum on a strap at his hip and two bone drumsticks",
+  "item": "focus (drum) · casts from the drum",
+  "colors": [
+   [
+    "green skin",
+    "#5f8a3a"
+   ],
+   [
+    "drum hide",
+    "#c8aa80"
+   ],
+   [
+    "red war paint",
+    "#a8302a"
+   ]
+  ],
+  "change": "kept; a savage"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Big Drum",
+  "member": "ogres",
+  "people": true,
+  "race": "ogre",
+  "gender": "woman",
+  "height_cm": 300,
+  "build": "curvy",
+  "body": "a huge curvy ogre woman: a full bust, a soft round belly, wide heavy hips and thighs, massive arms, mottled grey-green skin",
+  "face": "a broad ogre face: mottled grey-green skin, full dark lips, two short lower tusks, small fierce yellow eyes, a thick black braid wound round her head",
+  "expression": "a booming war-chant roar",
+  "archetype_family": "brute",
+  "twist": "beats the drum with the thighbone of the last ogre who tried to take it from her",
+  "personality": "loud, heavy-handed, sets the pace and smacks whoever lags",
+  "clothing_family": "revealing",
+  "clothes": "a wrapped hide bodice that fully covers the bust, a heavy hide skirt to the knee, iron arm rings, bare feet",
+  "details": "white handprint war paint on her belly, an iron ring through her lower lip",
+  "gear": "a drum as big as a cart wheel hung at her hip, beaten with a thighbone club",
+  "item": "focus (drum) · casts from the drum",
+  "colors": [
+   [
+    "grey green",
+    "#788468"
+   ],
+   [
+    "rust leather",
+    "#8a4b2a"
+   ],
+   [
+    "drum cream",
+    "#e0cc9a"
+   ]
+  ],
+  "signature": "a war drum as big as a cart wheel",
+  "change": "kept; a curvy build, a brute"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Goblin bone-witch",
+  "member": "goblins",
+  "people": true,
+  "race": "goblin",
+  "gender": "woman",
+  "height_cm": 130,
+  "build": "slender",
+  "body": "a slender adult goblin woman: small, wiry and long-limbed, a grown woman's figure, grey-green skin",
+  "face": "a sharp adult goblin face: grey-green skin, long ears hung with tiny bones, a narrow pointed nose, black lips, pale yellow eyes, a mature face, long black hair",
+  "expression": "a cruel, knowing sneer",
+  "archetype_family": "cold killer",
+  "twist": "has cursed three chiefs to death and wears a knucklebone of each",
+  "personality": "quiet, patient, holds a grudge for years",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a fringed shawl of black hide over a laced bodice that fully covers the bust, a long split hide skirt, bone anklets, bare feet",
+  "details": "bone jewellery, three knucklebones on a cord",
+  "gear": "a staff topped with a rat skull",
+  "item": "focus (staff) · casts from the skull",
+  "colors": [
+   [
+    "grey green",
+    "#6e7a5e"
+   ],
+   [
+    "black hide",
+    "#1c1a1a"
+   ],
+   [
+    "bone",
+    "#d9cfb4"
+   ]
+  ],
+  "change": "the tattered shawl now fringed and whole (ragged is for two rows at most); a cold killer"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Swamp Mother",
+  "member": "orcs",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 235,
+  "build": "voluptuous",
+  "body": "a tall voluptuous orc woman: a full bust, a narrow waist and wide hips, long strong legs, mossy olive skin",
+  "face": "a beautiful, cruel orc face: mossy olive skin, two small tusks, long black hair hung with reeds and snail shells, green-gold eyes, dark lips",
+  "expression": "a slow, venomous smile",
+  "archetype_family": "zealot",
+  "twist": "drowns an offering in her bog every new moon, and the bog has never once refused",
+  "personality": "languid, cruel, devoted to the bog",
+  "clothing_family": "revealing",
+  "clothes": "a gown of moss and woven reeds, the bodice fully covering the bust, the skirt split to the thigh, a belt of hanging snail shells, bare feet",
+  "details": "green swamp paint in spirals on her arms, a necklace of river pearls and teeth",
+  "gear": "a staff grown from a dead tree with crows perched on its branches",
+  "item": "focus (staff) · casts from the staff's crown",
+  "colors": [
+   [
+    "moss olive",
+    "#5f6e32"
+   ],
+   [
+    "bog black",
+    "#1e2418"
+   ],
+   [
+    "reed gold",
+    "#b8a050"
+   ]
+  ],
+  "signature": "a living dead-tree staff whose crows never leave it",
+  "change": "kept; a zealot of the bog"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Orc totem-guard",
+  "member": "orcs",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 200,
+  "build": "athletic",
+  "body": "an athletic orc woman: broad shoulders, toned arms, a strong waist and long legs, olive skin",
+  "face": "a stern orc face: olive skin, two small ivory tusks, a high black ponytail, a red painted eye on her brow, hard green eyes",
+  "expression": "a fierce, unblinking glare over the shield",
+  "archetype_family": "mocking duelist",
+  "twist": "taunts the squad to break her shield and spits at each try that fails",
+  "personality": "stubborn, scornful, proud of every dent",
+  "clothing_family": "armored",
+  "clothes": "a rust-leather jerkin with iron plates laced on, a hide skirt over fitted breeches, iron greaves, hide boots",
+  "details": "a red clan eye painted on her brow, bone beads in her hair",
+  "gear": "a round shield painted with a red clan eye on her left arm and a short totem mace in her right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "clan red",
+    "#b02a24"
+   ],
+   [
+    "bone white",
+    "#e4dcc4"
+   ],
+   [
+    "dark hide",
+    "#3a2a20"
+   ]
+  ],
+  "change": "a woman in place of the concept's man; a mocking duelist behind the shield"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Clan Father",
+  "member": "orcs",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 270,
+  "build": "bear",
+  "body": "a huge bear build: massive and broad, a heavy barrel chest and belly, thick arms, grey-olive skin",
+  "face": "an old orc face: grey-olive skin, long yellowed tusks banded in gold, a long white beard in three braids, deep-set black eyes, a scarred brow",
+  "expression": "a grave, imperious glare",
+  "archetype_family": "schemer",
+  "twist": "has outlived nine sons by sending each one first into battle",
+  "personality": "slow, sly, patient as a mountain",
+  "clothing_family": "armored",
+  "clothes": "a heavy mantle of hide and iron scale over plate on chest and shoulders, a hide war-kilt over breeches, iron boots",
+  "details": "gold bands on his tusks, the clan's red eye painted on his forehead",
+  "gear": "an ancestor-skull shield of bone and iron on his left arm and a heavy totem mace in his right hand, a banner of clan trophies on a pole at his back",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "clan red",
+    "#a02a26"
+   ],
+   [
+    "old gold",
+    "#b8902e"
+   ],
+   [
+    "night blue",
+    "#1e2a4a"
+   ]
+  ],
+  "signature": "the ancestor-skull shield and the clan's trophy banner on his back",
+  "change": "kept; a schemer who spends his sons"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Goblin snake-keeper",
+  "member": "goblins",
+  "people": true,
+  "race": "goblin",
+  "gender": "man",
+  "height_cm": 135,
+  "build": "lean",
+  "body": "a lean adult goblin man: wiry, long arms, a grown man's scarred hands, dusky green skin",
+  "face": "a sharp adult goblin face: dusky green skin, long ears pierced with snake fangs, a hooked nose, a lipless mouth of small teeth, pale unblinking eyes, a mature face",
+  "expression": "a hungry, unblinking stare",
+  "archetype_family": "fanatic",
+  "twist": "feeds the python the squad's wounded and calls it his god",
+  "personality": "soft-spoken, devoted, cruel",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a sleeveless rust-leather jerkin, a hide kilt over fitted dark trousers, wrapped forearms, wrapped feet",
+  "details": "snake fangs through his ears, a shed snakeskin wound round his neck",
+  "gear": "a short hooked spear in his right hand; a huge black-and-olive python coiled round his body and arms, its head raised beside his",
+  "item": "companion (python) + point",
+  "colors": [
+   [
+    "dusky green",
+    "#5a6a40"
+   ],
+   [
+    "python cream",
+    "#e0d8b0"
+   ],
+   [
+    "blood red",
+    "#7a1a1a"
+   ]
+  ],
+  "change": "the wolf rider replaced (no riders and no wolf riders, point 289): a goblin on foot with a war python coiled round him"
+ },
+ {
+  "type": "Greenskins",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Goblin King",
+  "member": "goblins",
+  "people": true,
+  "race": "goblin",
+  "gender": "man",
+  "height_cm": 160,
+  "build": "lean",
+  "body": "a tall lean adult goblin man: long-limbed and hard, a grown man's wiry chest under a fur mantle, dark green skin",
+  "face": "a sharp adult goblin face: dark green skin, very long ears hung with gold rings, a hooked nose, thin cruel lips, small red eyes, a mature face, a long thin black beard",
+  "expression": "an imperious, cruel sneer",
+  "archetype_family": "sadist",
+  "twist": "keeps his ogre chained and starved so it is always angry",
+  "personality": "vain, petty, cruel to everything beneath him",
+  "clothing_family": "costume",
+  "clothes": "a mantle of black bear fur over a gold-buttoned red waistcoat, a bare chest, fitted striped breeches, iron-toed boots",
+  "details": "a heavy fitted iron crown set with stolen gems, gold rings on every finger",
+  "gear": "a long iron goad in his right hand; at his side a huge chained ogre in an iron collar, twice his height, that does the smashing",
+  "item": "companion (ogre) + point (goad)",
+  "colors": [
+   [
+    "dark green",
+    "#3e5a2e"
+   ],
+   [
+    "royal red",
+    "#a8302a"
+   ],
+   [
+    "bear-fur black",
+    "#141214"
+   ]
+  ],
+  "signature": "a chained ogre twice his height as his beast",
+  "change": "no longer rides in a basket on the ogre's shoulders (no riders, point 289): the chained ogre walks at his side; the too-big crown is now heavy and fitted (no oversized cues)"
+ }
+]

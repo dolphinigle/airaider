@@ -1,0 +1,1278 @@
+[
+ {
+  "type": "Slimes",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Wall jelly",
+  "member": "slimes and oozes",
+  "people": false,
+  "race": "ooze",
+  "gender": "none",
+  "height_cm": 150,
+  "build": "wall-like",
+  "body": "a broad, heaving wall of dense cloudy lime-green jelly as wide as a cart, a darker green core, a bright glossy rim, old dented shields suspended inside it",
+  "face": "two narrow cold slit eyes high in the jelly, no mouth",
+  "expression": "a slow, heaving advance, the whole wall leaning in",
+  "archetype_family": "relentless sentinel",
+  "twist": "has swallowed the shields of a whole shield wall and holds the line with them still inside",
+  "personality": "patient, mindless, impossible to cut through",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "three dented shields and a few spear tips drifting in its jelly",
+  "gear": "its own wall of jelly, slammed forward",
+  "item": "natural (whole body)",
+  "colors": [
+   [
+    "lime slime",
+    "#9ed64a"
+   ],
+   [
+    "core green",
+    "#3a6a2a"
+   ],
+   [
+    "shield steel",
+    "#9aa0a8"
+   ]
+  ],
+  "look": "A fearsome, solid wall of dense glossy jelly with a broad, strong silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": "wobbly made heaving and dense; two cold slit eyes added for menace; a darker core and bright rim named"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Engulfing Mound",
+  "member": "slimes and oozes",
+  "people": false,
+  "race": "ooze",
+  "gender": "none",
+  "height_cm": 260,
+  "build": "mountainous",
+  "body": "a hill of dense glossy teal jelly with a dark blue-green core, a bright rim of light along its edges, a whole armoured knight trapped and floating upright inside it, swords and helmets drifting round him",
+  "face": "two long narrow slit eyes glowing near its crown",
+  "expression": "a terrible, looming stillness, the mound swelling over the line",
+  "archetype_family": "devourer",
+  "twist": "keeps the knight it swallowed whole and upright inside it, his sword still raised",
+  "personality": "slow, vast, hungry for armour",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a whole knight in plate floating upright in its core, swords and helmets drifting round him",
+  "gear": "its own vast body",
+  "item": "natural (whole body)",
+  "colors": [
+   [
+    "teal slime",
+    "#3fb8a6"
+   ],
+   [
+    "deep core",
+    "#1a4a4a"
+   ],
+   [
+    "knight steel",
+    "#b8bcc0"
+   ]
+  ],
+  "look": "A terrifying mountain of dense glossy jelly with a huge, solid silhouette and a trapped knight inside, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a whole knight trapped and floating upright inside it",
+  "change": "kept; two slit eyes added"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Lead-slime brute",
+  "member": "slime-bodied people",
+  "people": true,
+  "race": "slime",
+  "gender": "man",
+  "height_cm": 210,
+  "build": "bara",
+  "body": "a huge bara man made of dense glossy grey-violet slime, a broad heavy chest and massive arms, fists as big as anvils, a darker core showing through the chest, a bright rim along the shoulders, his legs flowing into a broad base of jelly",
+  "face": "a heavy, rugged face of glossy grey-violet jelly, a thick brow, small cold glowing eyes, a hard set mouth, short slicked jelly hair",
+  "expression": "a slow, menacing glare",
+  "archetype_family": "sadist",
+  "twist": "rises twice his height before every blow and comes down with all of his weight",
+  "personality": "slow, heavy, enjoys the crunch",
+  "clothing_family": "revealing",
+  "clothes": "a broken iron pauldron sunk into one shoulder and a wide iron belt sunk round his waist",
+  "details": "lead shot and a few iron nails sinking slowly through his chest",
+  "gear": "his own anvil-sized jelly fists",
+  "item": "natural (fists)",
+  "colors": [
+   [
+    "violet slime",
+    "#8a5ad1"
+   ],
+   [
+    "lead grey",
+    "#5a5868"
+   ],
+   [
+    "iron",
+    "#3a3c40"
+   ]
+  ],
+  "change": "the low lead blob became a slime-bodied bara man (the type's people), keeping the heavy rise-and-crash"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Crushing Mother",
+  "member": "slimes and oozes",
+  "people": false,
+  "race": "ooze",
+  "gender": "none",
+  "height_cm": 270,
+  "build": "towering",
+  "body": "a towering mass of dense glossy dark purple slime with a near-black core and a bright violet rim, rising from a broad base into two huge pseudopod fists as big as barrels",
+  "face": "two narrow glowing violet slit eyes set deep in the top of the mass",
+  "expression": "a terrifying rise, both fists lifted to come down",
+  "archetype_family": "devourer",
+  "twist": "pounds the ground flat round her pool and lets nothing stand on it",
+  "personality": "wrathful, slow, relentless",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "crushed armour plates and broken spears pressed flat inside her fists",
+  "gear": "her two barrel-sized pseudopod fists",
+  "item": "natural (fists)",
+  "colors": [
+   [
+    "dark purple",
+    "#4a2a7a"
+   ],
+   [
+    "violet slime",
+    "#8a5ad1"
+   ],
+   [
+    "crushed bronze",
+    "#a07a40"
+   ]
+  ],
+  "look": "A terrifying towering mass of dense glossy slime with a heavy, two-fisted silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "two pseudopod fists as big as barrels, crushed armour pressed flat inside them",
+  "change": "kept; slit eyes and the crushed armour inside added"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Slime-ridden wolf",
+  "member": "slime-ridden hosts",
+  "people": false,
+  "race": "slime-ridden wolf",
+  "gender": "none",
+  "height_cm": 110,
+  "build": "lean",
+  "body": "a lean grey wolf whose body is filled through with glossy lime slime, the slime showing bright through its thin fur and pushing out from its jaws and forelegs as two long blade-thin tendrils",
+  "face": "a wolf's head, the eyes gone a glowing lime, glossy slime dripping from the fangs",
+  "expression": "a silent, twitching lunge",
+  "archetype_family": "hollow puppet",
+  "twist": "the slime moved in when the wolf drank from its pool, and now runs the wolf faster than any wolf ever ran",
+  "personality": "fast, jerky, tireless",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "lime slime glistening in the fur along its spine",
+  "gear": "two blade-thin slime tendrils from its forelegs",
+  "item": "flexible (tendrils ×2)",
+  "colors": [
+   [
+    "lime slime",
+    "#9ed64a"
+   ],
+   [
+    "wolf grey",
+    "#7a7a78"
+   ],
+   [
+    "dark fur",
+    "#2a2a2a"
+   ]
+  ],
+  "look": "A sleek, eerie, deadly hunter with a lean, fast silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": "the small quickling droplet (80 cm, under the size floor and drawn cute) became a slime-ridden wolf host keeping the fast blade tendrils"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Silk Ooze",
+  "member": "slime-bodied people",
+  "people": true,
+  "race": "slime",
+  "gender": "woman",
+  "height_cm": 190,
+  "build": "curvy",
+  "body": "a curvy woman made of glossy translucent rose slime from the hips up, a full bust and narrow waist, a darker core at the heart, a bright rim along her curves, melting below the hips into a wide glossy puddle, her forearms ending in long knife-thin tendrils",
+  "face": "a beautiful, sharp face of glossy rose jelly, narrow glowing crimson eyes, full lips, long sleek hair of rose slime",
+  "expression": "a hungry, predatory smile",
+  "archetype_family": "sadist",
+  "twist": "cuts a man a hundred times so thinly he does not feel it until he looks down",
+  "personality": "playful, vicious, quick",
+  "clothing_family": "skimpy",
+  "clothes": "a swallowed silk sash wound round the bust and hips, half sunk in her jelly",
+  "details": "rings and small knives drifting inside her",
+  "gear": "her two knife-thin forearm tendrils",
+  "item": "flexible ×2",
+  "colors": [
+   [
+    "rose slime",
+    "#e889b4"
+   ],
+   [
+    "deep crimson",
+    "#8a1a3a"
+   ],
+   [
+    "silk white",
+    "#f0e8ec"
+   ]
+  ],
+  "signature": "a woman's body grown from the slime and knife-thin tendril blades no blob has",
+  "change": "kept; a swallowed silk sash covers the bust; a hungry smile for the enemy face"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Slime-filled soldier",
+  "member": "slime-ridden hosts",
+  "people": false,
+  "race": "slime-ridden armour",
+  "gender": "none",
+  "height_cm": 175,
+  "build": "armoured",
+  "body": "an empty soldier's armour walking, a dented steel breastplate, helm and greaves filled with glossy teal slime that bulges from every joint and gap, slime hands",
+  "face": "an open-faced helm full of teal jelly, two cold glowing slit eyes inside it",
+  "expression": "a slow, unfeeling advance, sword raised",
+  "archetype_family": "hollow puppet",
+  "twist": "swallowed a soldier at a river crossing and still marches his patrol, sword drawn",
+  "personality": "dutiful, empty, tireless",
+  "clothing_family": "worn",
+  "clothes": "a dented steel breastplate, an open-faced helm and greaves, all filled with slime",
+  "details": "the soldier's regiment badge still on the breastplate",
+  "gear": "a plain steel soldier's sword held in a slime hand",
+  "item": "blade",
+  "colors": [
+   [
+    "teal slime",
+    "#3fb8a6"
+   ],
+   [
+    "steel",
+    "#9aa0a8"
+   ],
+   [
+    "regiment red",
+    "#a02a2a"
+   ]
+  ],
+  "look": "An eerie, menacing armoured figure filled with slime, with a strong soldier's silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": "the mimic ooze in a soldier's outline became a slime-ridden host filling a real soldier's armour"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Slime Knight",
+  "member": "slime-bodied people",
+  "people": true,
+  "race": "slime",
+  "gender": "man",
+  "height_cm": 230,
+  "build": "hunk",
+  "body": "a tall muscular man made of glossy translucent teal slime, a broad chest and narrow waist, a darker core at the chest, a bright rim along the muscles, legs flowing into a jelly base at the feet",
+  "face": "a handsome, cold face of glossy teal jelly, a strong jaw, narrow glowing pale eyes, swept-back jelly hair",
+  "expression": "an arrogant, cold contempt",
+  "archetype_family": "schemer",
+  "twist": "swallowed a king's champion and took his armour, his crown and his manners",
+  "personality": "haughty, formal, ruthless",
+  "clothing_family": "armored",
+  "clothes": "a captured steel breastplate, steel pauldrons and gauntlets half sunk into his jelly, a gold crown sitting on his head",
+  "details": "the champion's gold crown on his head, a signet ring drifting in his chest",
+  "gear": "a greatsword held half sunk inside his right arm",
+  "item": "blade",
+  "colors": [
+   [
+    "teal slime",
+    "#3fb8a6"
+   ],
+   [
+    "crown gold",
+    "#d0a838"
+   ],
+   [
+    "deep teal",
+    "#1a4a50"
+   ]
+  ],
+  "signature": "a captured crown and a greatsword sunk half inside his arm",
+  "change": "kept; blue slime made teal for the faction palette"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Amber spitter",
+  "member": "slimes and oozes",
+  "people": false,
+  "race": "ooze",
+  "gender": "none",
+  "height_cm": 120,
+  "build": "squat",
+  "body": "a squat dome of dense glossy amber slime with a darker orange core and a bright rim, a wide round maw at the front ringed with hardened amber teeth",
+  "face": "two narrow cold slit eyes above the maw",
+  "expression": "a still, patient aim, the maw pursed to spit",
+  "archetype_family": "devourer",
+  "twist": "sits in the sun on a hilltop looking like resin until it spits",
+  "personality": "greedy, patient, accurate",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "old coins and a bone drifting in its jelly",
+  "gear": "its acid spit, fired from the maw",
+  "item": "natural (mouth) · casts from the mouth",
+  "colors": [
+   [
+    "amber slime",
+    "#e2a73a"
+   ],
+   [
+    "core orange",
+    "#b0501a"
+   ],
+   [
+    "coin gold",
+    "#d8c060"
+   ]
+  ],
+  "look": "A fearsome, solid dome of glossy jelly with a squat, strong silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": "the two big glossy eyes (cute) became two narrow slit eyes; the mouth-hole a maw ringed with hardened teeth"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Long Spitter",
+  "member": "slimes and oozes",
+  "people": false,
+  "race": "acid serpent",
+  "gender": "none",
+  "height_cm": 280,
+  "build": "serpentine",
+  "body": "a towering serpent of dense glossy acid-green jelly rising from a coiled base, a flared cobra hood, a darker core running down its length and a bright rim along its edges",
+  "face": "a cobra's head of jelly, two narrow slit-pupilled eyes, one wide maw lined with long hardened fangs",
+  "expression": "a cold, terrifying predator's stare, the hood flared",
+  "archetype_family": "apex predator",
+  "twist": "rears up over the treeline and spits from further than an arrow flies",
+  "personality": "patient, watchful, cruel",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a few old bones suspended deep in its coils",
+  "gear": "its acid spit, fired from the maw",
+  "item": "natural (mouth) · casts from the mouth",
+  "colors": [
+   [
+    "acid green",
+    "#a8e040"
+   ],
+   [
+    "lime slime",
+    "#9ed64a"
+   ],
+   [
+    "dark teal",
+    "#1a3a3a"
+   ]
+  ],
+  "look": "A terrifying acid serpent of dense glossy jelly with a tall, hooded silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a flared cobra hood of jelly and a serpent's body taller than a tower door",
+  "change": "the stalk with three mouths became the slice's acid serpent (point 276) with two slit eyes, not six (point 278)"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Spout ooze",
+  "member": "slimes and oozes",
+  "people": false,
+  "race": "ooze",
+  "gender": "none",
+  "height_cm": 110,
+  "build": "crowned",
+  "body": "a round dense ooze of glossy lime-green jelly with a darker core and a bright rim, a ring of short hardened spouts round its crown like a crown of horns",
+  "face": "two narrow slit eyes under the ring of spouts",
+  "expression": "a tense, swelling threat, the spouts aimed",
+  "archetype_family": "territorial brute",
+  "twist": "sprays quick volleys of acid from its crown at anything that comes near its pool",
+  "personality": "irritable, quick, relentless",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "etched pits in the stones round it from old sprays",
+  "gear": "its crown of spouts, firing acid droplets",
+  "item": "natural (spouts) · casts from the crown",
+  "colors": [
+   [
+    "lime slime",
+    "#9ed64a"
+   ],
+   [
+    "violet slime",
+    "#8a5ad1"
+   ],
+   [
+    "core black",
+    "#1a2018"
+   ]
+  ],
+  "look": "A fearsome glossy ooze with a crowned, spiked silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": "the pores (an ugly read) became a crown of hardened spouts"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Acid Archeress",
+  "member": "slime-bodied people",
+  "people": true,
+  "race": "slime",
+  "gender": "woman",
+  "height_cm": 220,
+  "build": "athletic",
+  "body": "a tall athletic woman made of glossy translucent acid-green slime, toned arms and long legs, a darker core at the heart, a bright rim along her shape, her feet flowing into a jelly base",
+  "face": "a striking, cold face of glossy green jelly, narrow glowing lime eyes, sharp cheekbones, a long sleek ponytail of slime",
+  "expression": "a cold, mocking sneer",
+  "archetype_family": "sadist",
+  "twist": "flicks acid darts from her fingertips faster than a crossbow loads, and names each one aloud",
+  "personality": "cocky, quick, cruel",
+  "clothing_family": "skimpy",
+  "clothes": "a swallowed leather archer's bracer on one arm, a wrap of swallowed green silk round the bust and hips",
+  "details": "arrowheads drifting in her forearms",
+  "gear": "her own fingertips, flicking acid darts in quick volleys",
+  "item": "natural (hands) · casts from the fingertips",
+  "colors": [
+   [
+    "acid green",
+    "#a8e040"
+   ],
+   [
+    "teal slime",
+    "#3fb8a6"
+   ],
+   [
+    "silk dark",
+    "#1a3a2a"
+   ]
+  ],
+  "signature": "a woman's body of slime that fires acid from its fingertips",
+  "change": "the boiling pool with a dozen mouths (an ugly read) became a slime woman firing quick acid volleys"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Glob lobber",
+  "member": "slimes and oozes",
+  "people": false,
+  "race": "ooze",
+  "gender": "none",
+  "height_cm": 130,
+  "build": "rearing",
+  "body": "a rearing ooze of dense glossy violet jelly with a darker core and a bright rim, one thick pseudopod raised holding a torn-off chunk of its own jelly",
+  "face": "two narrow cold slit eyes in its upper mass",
+  "expression": "a cold, menacing wind-up, the chunk raised",
+  "archetype_family": "devourer",
+  "twist": "tears off chunks of itself to throw and eats them back up off the dead",
+  "personality": "spiteful, wasteful, always hungry",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "stones and teeth drifting in its jelly",
+  "gear": "a torn-off glob of its own jelly, thrown",
+  "item": "thrown (glob)",
+  "colors": [
+   [
+    "violet slime",
+    "#8a5ad1"
+   ],
+   [
+    "deep plum",
+    "#3a1a4a"
+   ],
+   [
+    "bone",
+    "#e0d8c8"
+   ]
+  ],
+  "look": "A fearsome, rearing ooze of dense glossy jelly with a strong, raised silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": "kept; slit eyes and a rearing stance added"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Hoarder",
+  "member": "slimes and oozes",
+  "people": false,
+  "race": "ooze",
+  "gender": "none",
+  "height_cm": 250,
+  "build": "hulking",
+  "body": "a hulking ooze of dense glossy gold-amber jelly with a darker bronze core and a bright rim, stuffed with coins, crowns and swords, two thick pseudopods raised",
+  "face": "two narrow glowing gold slit eyes high in its mass",
+  "expression": "a greedy, terrifying swell, a crown raised to throw",
+  "archetype_family": "glutton for power",
+  "twist": "swallowed a dragon's hoard and throws only the cheap pieces",
+  "personality": "greedy, jealous, wrathful when robbed",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "coins, crowns, cups and swords drifting everywhere in its jelly",
+  "gear": "crowns, swords and coins from its hoard, flung",
+  "item": "thrown (treasure)",
+  "colors": [
+   [
+    "amber slime",
+    "#e2a73a"
+   ],
+   [
+    "bronze core",
+    "#6a4a1a"
+   ],
+   [
+    "treasure gold",
+    "#f0d060"
+   ]
+  ],
+  "look": "A terrifying, glittering hoard of dense glossy jelly with a heavy, hulking silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "cool",
+  "signature": "a whole dragon's hoard floating in its jelly",
+  "change": "kept; slit eyes added"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Jelly brewer",
+  "member": "slime-bodied people",
+  "people": true,
+  "race": "slime",
+  "gender": "woman",
+  "height_cm": 175,
+  "build": "thick",
+  "body": "a thick woman made of glossy translucent amber slime, a full bust, broad hips and heavy thighs, a darker core at the belly, a bright rim along her curves, her feet flowing into a jelly base",
+  "face": "a sly, full face of glossy amber jelly, heavy-lidded glowing orange eyes, full lips, short bobbed hair of slime",
+  "expression": "a cruel, knowing smile",
+  "archetype_family": "glutton for power",
+  "twist": "bottles her own acid in stolen glass and sells it to the alchemists who come looking for her",
+  "personality": "sly, mercenary, poisonous",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a swallowed leather apron-dress laced over the bust, a belt of glass flasks sunk into her hips",
+  "details": "corks and glass stoppers drifting in her",
+  "gear": "a stoppered glass flask of her own bubbling acid raised in her right hand",
+  "item": "thrown (flask)",
+  "colors": [
+   [
+    "amber slime",
+    "#e2a73a"
+   ],
+   [
+    "rose slime",
+    "#e889b4"
+   ],
+   [
+    "glass grey",
+    "#a8b0b0"
+   ]
+  ],
+  "change": "the bulging pod-slime with sacs became a slime woman brewing her own acid in flasks"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Rot Vat",
+  "member": "slimes and oozes",
+  "people": false,
+  "race": "ooze",
+  "gender": "none",
+  "height_cm": 240,
+  "build": "hulking",
+  "body": "a huge ooze of dense glossy yellow-green jelly with a dark core, a bright rim, wrapped round a swallowed copper alchemist's vat that sits in its chest, its brews bubbling through the jelly",
+  "face": "two narrow glowing slit eyes above the vat",
+  "expression": "a looming, bubbling menace, a brew raised",
+  "archetype_family": "abomination",
+  "twist": "swallowed an alchemist and his vat together and still brews through the vat, flinging the brews",
+  "personality": "strange, patient, brews without end",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "copper pipes and the alchemist's goggles drifting in its jelly",
+  "gear": "brews scooped from the vat and flung",
+  "item": "thrown (brew)",
+  "colors": [
+   [
+    "lime slime",
+    "#9ed64a"
+   ],
+   [
+    "vat copper",
+    "#b0602a"
+   ],
+   [
+    "dark core",
+    "#2a3a1a"
+   ]
+  ],
+  "look": "A terrifying, hulking ooze wrapped round a copper vat, with a heavy, strong silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a whole copper alchemist's vat in its chest",
+  "change": "kept; slit eyes added"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Hooded jelly",
+  "member": "slimes and oozes",
+  "people": false,
+  "race": "ooze",
+  "gender": "none",
+  "height_cm": 145,
+  "build": "hooded",
+  "body": "a tall, narrow ooze of dense glossy crimson-violet jelly shaped like a hooded figure in a long cloak, a dark core inside the hood, a bright rim along the folds",
+  "face": "no face: only two cold glowing slit eyes deep in the dark of the hood",
+  "expression": "an eerie, swaying stillness",
+  "archetype_family": "abomination",
+  "twist": "stands in the doorway like a hooded monk and men who meet its eyes forget how to lift their arms",
+  "personality": "silent, patient, drains the will",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a swallowed monk's cord belt drifting at its middle",
+  "gear": "its stare",
+  "item": "natural (eyes) · casts from the hood",
+  "colors": [
+   [
+    "violet slime",
+    "#8a5ad1"
+   ],
+   [
+    "crimson core",
+    "#6a1a3a"
+   ],
+   [
+    "hood dark",
+    "#1a1020"
+   ]
+  ],
+  "look": "An eerie, menacing ooze shaped like a hooded figure, with a tall, cloaked silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": "the leech jelly with leech mouths round its rim (an ugly read) became a hooded jelly with two cold eyes"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Dreaming Ooze",
+  "member": "slimes and oozes",
+  "people": false,
+  "race": "ooze",
+  "gender": "none",
+  "height_cm": 240,
+  "build": "looming",
+  "body": "a vast looming ooze of dense glossy violet jelly with a dark indigo core and a bright rim, the pale sleeping faces of its victims drifting deep inside it",
+  "face": "two long glowing violet slit eyes at its crown, the drifting faces beneath",
+  "expression": "a terrifying, dreaming calm",
+  "archetype_family": "abomination",
+  "twist": "keeps every man it swallowed asleep and dreaming inside it, and their dreams slow the squad",
+  "personality": "drowsy, vast, utterly patient",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "the calm sleeping faces of swallowed soldiers drifting inside",
+  "gear": "its dreaming core",
+  "item": "focus (core) · casts from the core",
+  "colors": [
+   [
+    "violet slime",
+    "#8a5ad1"
+   ],
+   [
+    "indigo core",
+    "#2a1a5a"
+   ],
+   [
+    "dream pale",
+    "#d8d0e8"
+   ]
+  ],
+  "look": "A terrifying, eerie ooze with a vast, looming silhouette and sleeping faces deep inside, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "the sleeping faces of everyone it swallowed, drifting inside",
+  "change": "the faces pressed against its skin moved deep inside it; two slit eyes added"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Acid geyser",
+  "member": "slimes and oozes",
+  "people": false,
+  "race": "ooze",
+  "gender": "none",
+  "height_cm": 130,
+  "build": "spouting",
+  "body": "a squat ooze of dense glossy acid-lime jelly with a dark core and a bright rim, a tall hardened spout rising from its top like a chimney",
+  "face": "two narrow cold slit eyes at the base of the spout",
+  "expression": "a swelling, shuddering build-up before the spurt",
+  "archetype_family": "relentless sentinel",
+  "twist": "sits in hot springs and spurts acid straight up to rain down on the whole line",
+  "personality": "pressured, explosive, regular as a clock",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "etched rocks round its base",
+  "gear": "its chimney spout",
+  "item": "natural (top) · on target",
+  "colors": [
+   [
+    "acid lime",
+    "#b0e050"
+   ],
+   [
+    "teal slime",
+    "#3fb8a6"
+   ],
+   [
+    "rock grey",
+    "#6a6a6a"
+   ]
+  ],
+  "look": "A fearsome, solid ooze with a tall spouted silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": "kept; a hardened chimney spout and slit eyes added"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Flood",
+  "member": "slimes and oozes",
+  "people": false,
+  "race": "ooze",
+  "gender": "none",
+  "height_cm": 260,
+  "build": "wave-shaped",
+  "body": "a great wave-shaped mass of dense glossy sea-teal jelly curling over at its crest, a dark deep-green core, a bright rim of light along the crest, wreckage and a ship's anchor drifting in it",
+  "face": "two long glowing pale slit eyes inside the curl of the crest",
+  "expression": "a terrifying rise, the wave about to break",
+  "archetype_family": "devourer",
+  "twist": "rose out of the sea in a storm and swept a harbour town away, and is still hungry",
+  "personality": "vast, rushing, merciless",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a ship's anchor, oars and planks drifting inside",
+  "gear": "its own breaking wave",
+  "item": "natural (the wave) · casts from the crest",
+  "colors": [
+   [
+    "teal slime",
+    "#3fb8a6"
+   ],
+   [
+    "deep sea",
+    "#103a3a"
+   ],
+   [
+    "foam white",
+    "#e8f0ec"
+   ]
+  ],
+  "look": "A terrifying, stunning wave of dense glossy jelly with a huge, curling silhouette, drawn as seriously as a raid boss; no gore.",
+  "tone": "cool",
+  "signature": "a wave of jelly as tall as a house with a ship's anchor inside",
+  "change": "kept; slit eyes and the wreckage added"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Glow jelly",
+  "member": "slimes and oozes",
+  "people": false,
+  "race": "ooze",
+  "gender": "none",
+  "height_cm": 110,
+  "build": "floating",
+  "body": "a jellyfish-shaped slime floating a hand above the ground, a dense glossy rose-violet bell, a bright glowing core inside it like a lantern, long trailing jelly tendrils",
+  "face": "no face: the glowing core watches like an eye",
+  "expression": "an eerie, drifting calm",
+  "archetype_family": "apex predator",
+  "twist": "drifts toward the brightest light in a camp at night and stops it",
+  "personality": "drifting, curious, deadly",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "tiny bright motes inside its bell",
+  "gear": "its glowing core",
+  "item": "focus (core) · casts from the core",
+  "colors": [
+   [
+    "rose slime",
+    "#e889b4"
+   ],
+   [
+    "violet slime",
+    "#8a5ad1"
+   ],
+   [
+    "core light",
+    "#f8e8f0"
+   ]
+  ],
+  "look": "A cool, eerie floating jelly with an elegant, bell-shaped silhouette and a glowing core, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": "kept"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Eye in the Ooze",
+  "member": "slimes and oozes",
+  "people": false,
+  "race": "ooze",
+  "gender": "none",
+  "height_cm": 240,
+  "build": "orb-like",
+  "body": "a huge round mass of dense glossy dark teal jelly with a bright rim, a single giant eye held at its centre, long tendrils trailing from its base",
+  "face": "a single great eye with a gold iris and a narrow slit pupil, set deep in the jelly",
+  "expression": "a cold, terrifying stare",
+  "archetype_family": "ancient sovereign",
+  "twist": "is said to be the eye of something that drowned long ago, still looking for its killer",
+  "personality": "ancient, cold, all-seeing",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "old coins and a cracked crown drifting round the eye",
+  "gear": "its great eye",
+  "item": "focus (eye) · casts from the eye",
+  "colors": [
+   [
+    "deep teal",
+    "#1a4a50"
+   ],
+   [
+    "teal slime",
+    "#3fb8a6"
+   ],
+   [
+    "iris gold",
+    "#d8a830"
+   ]
+  ],
+  "look": "A terrifying, majestic orb of dense glossy jelly round one great slit-pupilled eye, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "one great gold eye and a cracked crown drifting round it",
+  "change": "kept; the eye given a slit pupil and gold iris"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Acid-blade slime",
+  "member": "slime-bodied people",
+  "people": true,
+  "race": "slime",
+  "gender": "man",
+  "height_cm": 190,
+  "build": "hunk",
+  "body": "a tall hunk man made of glossy translucent lime slime, broad shoulders and a narrow waist, a darker core at the chest, a bright rim along his muscles, his right forearm hardened into a long dripping blade",
+  "face": "a handsome, hard face of glossy lime jelly, a strong jaw, narrow glowing yellow-green eyes, short slicked slime hair",
+  "expression": "a cold, cutting glare",
+  "archetype_family": "cold killer",
+  "twist": "hardens his arm into a blade and dissolves whatever he cuts",
+  "personality": "quiet, efficient, merciless",
+  "clothing_family": "revealing",
+  "clothes": "a swallowed steel gorget round the neck and a wide swallowed belt sunk round the hips",
+  "details": "a few steel rivets drifting in his arm",
+  "gear": "his own right forearm hardened into an acid blade",
+  "item": "blade (his arm) · the blade glows",
+  "colors": [
+   [
+    "lime slime",
+    "#9ed64a"
+   ],
+   [
+    "blade green",
+    "#5a9a2a"
+   ],
+   [
+    "steel",
+    "#8a9098"
+   ]
+  ],
+  "change": "the standing ooze became a slime-bodied man, keeping the hardened acid-blade arm"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Corrosion",
+  "member": "slime-bodied people",
+  "people": true,
+  "race": "slime",
+  "gender": "man",
+  "height_cm": 235,
+  "build": "bara",
+  "body": "a towering bara man of glossy translucent acid-green slime, a massive chest and huge arms, a dark core at the heart, a bright rim along the muscles, both forearms hardened into long acid blades",
+  "face": "a fierce, rugged face of glossy green jelly, a heavy brow, glowing yellow eyes, a jaw set hard, a crest of slime hair",
+  "expression": "a wrathful, terrifying glare",
+  "archetype_family": "butcher",
+  "twist": "has dissolved three knights' orders down to their spurs and wears the spurs",
+  "personality": "brutal, wrathful, never stops cutting",
+  "clothing_family": "armored",
+  "clothes": "swallowed steel pauldrons half eaten away, a swallowed iron war-belt hung with spurs",
+  "details": "knights' spurs hung from his belt, pitted armour drifting in his chest",
+  "gear": "both forearms hardened into long acid blades",
+  "item": "blade ×2 (his arms) · the blades glow",
+  "colors": [
+   [
+    "acid green",
+    "#a8e040"
+   ],
+   [
+    "pitted iron",
+    "#4a4c48"
+   ],
+   [
+    "violet slime",
+    "#8a5ad1"
+   ]
+  ],
+  "signature": "both arms hardened into acid blades and a belt of knights' spurs",
+  "change": "kept; bara build named"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Rose bud slime",
+  "member": "slimes and oozes",
+  "people": false,
+  "race": "ooze",
+  "gender": "none",
+  "height_cm": 90,
+  "build": "small",
+  "body": "a small round translucent rose-pink slime with a glowing pink core, three jelly buds on its top, two short jelly tendrils",
+  "face": "two narrow glowing slit eyes and a small sharp-cornered mouth",
+  "expression": "a spiteful, narrow-eyed glare",
+  "archetype_family": "hive mind",
+  "twist": "buds off droplets that crawl back to heal its kin, and bites the hand that reaches for it",
+  "personality": "spiteful, clingy to its kin, vicious when touched",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a single flower petal floating inside",
+  "gear": "its blooming jelly buds",
+  "item": "focus (body) · casts from the buds",
+  "colors": [
+   [
+    "rose slime",
+    "#e889b4"
+   ],
+   [
+    "deep rose",
+    "#a03a6a"
+   ],
+   [
+    "bud white",
+    "#f0e8ec"
+   ]
+  ],
+  "look": "A cute but spiteful little slime with a clear, round silhouette, small enough to underestimate, never friendly; no gore.",
+  "tone": "cute",
+  "change": "kept as the slice's cute-but-spiteful one; the smiling mouth made spiteful (enemies are never friendly)"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Slime Queen",
+  "member": "slime-bodied people",
+  "people": true,
+  "race": "slime",
+  "gender": "woman",
+  "height_cm": 240,
+  "build": "voluptuous",
+  "body": "a voluptuous woman's figure of glossy translucent violet slime from the hips up, a full bust, a narrow waist and wide hips, a darker core, a bright rim, the lower body melting into a wide round mound of her own jelly",
+  "face": "a beautiful slime face, glossy violet jelly skin, long flowing hair of thick violet slime, big glowing pink eyes, full lips",
+  "expression": "a cold, regal smile",
+  "archetype_family": "cold killer",
+  "twist": "sits on a throne of her own jelly and every slime on the field moves at her nod",
+  "personality": "regal, possessive, merciless to the disobedient",
+  "clothing_family": "costume",
+  "clothes": "a gold breastplate shaped like a bodice that fully covers the bust, gold bracelets, a gold belt where she melts into the mound",
+  "details": "a gold crown floating inside her head, gold coins drifting in the mound",
+  "gear": "a gold sceptre topped with a pink gem",
+  "item": "focus (sceptre) · casts from the gem",
+  "colors": [
+   [
+    "violet slime",
+    "#8a5ad1"
+   ],
+   [
+    "crown gold",
+    "#d8b040"
+   ],
+   [
+    "rose slime",
+    "#e889b4"
+   ]
+  ],
+  "signature": "a gold crown floating inside her head and a throne of her own jelly",
+  "change": "kept from the slice; the sly smile made cold, the warm habit dropped"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Rot-stump slime",
+  "member": "slime-ridden hosts",
+  "people": false,
+  "race": "slime-ridden stump",
+  "gender": "none",
+  "height_cm": 140,
+  "build": "gnarled",
+  "body": "a hollow dead willow stump walking on its roots, brimming with dense glossy black-green slime that spills over its rim and drips in long strands like hair, pale toadstools growing round the rim",
+  "face": "two narrow glowing green slit eyes in the slime inside the hollow",
+  "expression": "an eerie, creaking menace",
+  "archetype_family": "abomination",
+  "twist": "the slime crawled into the stump of the hanging tree, and the stump walked",
+  "personality": "slow, spiteful, rots what it curses",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a frayed old noose still round one root, pale toadstools on the rim",
+  "gear": "its dripping strands of slime",
+  "item": "focus (body) · casts from the hollow",
+  "colors": [
+   [
+    "rot green",
+    "#3a5a2a"
+   ],
+   [
+    "lime slime",
+    "#9ed64a"
+   ],
+   [
+    "toadstool white",
+    "#e8e4d8"
+   ]
+  ],
+  "look": "An eerie, menacing slime-filled stump with a gnarled, strong silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": "the rot jelly with toadstools became a slime-ridden host: a walking willow stump filled with slime"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Black Bile",
+  "member": "slime-bodied people",
+  "people": true,
+  "race": "slime",
+  "gender": "woman",
+  "height_cm": 240,
+  "build": "slender",
+  "body": "a tall slender woman of black, tar-glossy slime, long limbs and a narrow waist, a deep violet core, a bright violet rim along her shape, her feet melting into a black pool",
+  "face": "a beautiful, gaunt face of black glossy jelly, glowing violet eyes, dark lips, a veil of long dripping slime strands over her head",
+  "expression": "a cold, wicked stare",
+  "archetype_family": "zealot",
+  "twist": "swallowed the witch who called her and now curses in the witch's voice",
+  "personality": "cold, devout to the swallowed witch's rites, patient as tar",
+  "clothing_family": "costume",
+  "clothes": "a swallowed black lace bodice that fully covers the bust, a veil of her own dripping strands",
+  "details": "the witch's silver rings drifting in her fingers",
+  "gear": "a swallowed witch's staff of twisted black wood held in her hand",
+  "item": "focus (staff) · casts from the staff",
+  "colors": [
+   [
+    "tar black",
+    "#141018"
+   ],
+   [
+    "violet slime",
+    "#8a5ad1"
+   ],
+   [
+    "silver",
+    "#b0b0b8"
+   ]
+  ],
+  "signature": "a veil of dripping tar-black strands and the staff of the witch she swallowed",
+  "change": "kept; the bust covered by a swallowed bodice"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Amber-filled knight",
+  "member": "slime-ridden hosts",
+  "people": false,
+  "race": "slime-ridden armour",
+  "gender": "none",
+  "height_cm": 185,
+  "build": "armoured",
+  "body": "an empty knight's plate armour walking, filled with glossy resin-gold amber slime that bulges from the joints and visor, a slime hand gripping a mace",
+  "face": "a closed great helm, glossy amber jelly glowing through the visor slit as two cold eyes",
+  "expression": "a steady, empty advance behind the shield",
+  "archetype_family": "relentless sentinel",
+  "twist": "the slime still keeps the dead knight's vows, and mends its own cracks by drinking from the fallen",
+  "personality": "steadfast, empty, unyielding",
+  "clothing_family": "worn",
+  "clothes": "a knight's full plate armour and closed great helm, filled with slime",
+  "details": "a faded order's sun-rayed crest on the shield",
+  "gear": "a swallowed round shield held on its front and a flanged mace",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "amber slime",
+    "#e2a73a"
+   ],
+   [
+    "plate steel",
+    "#a0a4a8"
+   ],
+   [
+    "resin dark",
+    "#6a3a10"
+   ]
+  ],
+  "look": "An eerie, menacing knight's armour filled with glowing amber slime, with a strong armoured silhouette, drawn as seriously as a raid enemy; no gore.",
+  "tone": "cool",
+  "change": "the amber ooze holding a shield became a slime-ridden host: a knight's armour filled with amber slime, keeping the swallowed shield"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Gilded Slime",
+  "member": "slime-bodied people",
+  "people": true,
+  "race": "slime",
+  "gender": "man",
+  "height_cm": 240,
+  "build": "musclegut",
+  "body": "a towering musclegut man of glossy translucent gold-amber slime, a thick round belly over a huge muscled frame, a darker bronze core, a bright gold rim, legs flowing into a jelly base",
+  "face": "a proud, heavy face of glossy gold jelly, a thick jaw, glowing white-gold eyes, a short crest of slime hair",
+  "expression": "a triumphant, imperious glare",
+  "archetype_family": "hollow puppet",
+  "twist": "swallowed a paladin and kept his faith, preaching it to the slimes in a voice like boiling honey",
+  "personality": "sanctimonious, booming, convinced of his glory",
+  "clothing_family": "armored",
+  "clothes": "an engulfed paladin's gilded plate half sunk into his jelly, a gold-trimmed white cape on the shoulders",
+  "details": "the paladin's holy medallion drifting in his chest",
+  "gear": "a gilded round shield on his left arm and a heavy gold mace in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "amber slime",
+    "#e2a73a"
+   ],
+   [
+    "paladin white",
+    "#f0ece0"
+   ],
+   [
+    "gilt",
+    "#c8a030"
+   ]
+  ],
+  "signature": "a paladin's gilded plate and medallion swallowed whole",
+  "change": "kept; musclegut build named"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Spawn-flinger",
+  "member": "slimes and oozes",
+  "people": false,
+  "race": "ooze",
+  "gender": "none",
+  "height_cm": 125,
+  "build": "squat",
+  "body": "a squat ooze of dense glossy teal jelly with a dark core and a bright rim, a smaller slime it budded off clinging to its side, ready to be flung",
+  "face": "two narrow cold slit eyes",
+  "expression": "a cold, menacing poise, the spawn raised",
+  "archetype_family": "hive mind",
+  "twist": "buds off a little slime of its own and flings it at a face, then calls it back",
+  "personality": "protective of its spawn, vicious to all else",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a few teeth drifting inside it",
+  "gear": "its budded spawn, a fist-sized slime on its side",
+  "item": "companion (spawn)",
+  "colors": [
+   [
+    "teal slime",
+    "#3fb8a6"
+   ],
+   [
+    "lime slime",
+    "#9ed64a"
+   ],
+   [
+    "dark core",
+    "#14302a"
+   ]
+  ],
+  "look": "A fearsome, solid ooze with a strong, squat silhouette and a spawn at its side, drawn as seriously as a raid enemy; no gore.",
+  "tone": "fearsome",
+  "change": "the slime pup became its spawn (no dogs or pups outside the Beasts); slit eyes for menace"
+ },
+ {
+  "type": "Slimes",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Hive Mother",
+  "member": "slimes and oozes",
+  "people": false,
+  "race": "ooze",
+  "gender": "none",
+  "height_cm": 230,
+  "build": "towering",
+  "body": "a huge towering ooze of dense glossy rose-violet jelly with a dark core and a bright rim, trailing a swarm of smaller slimes of every colour that crawl ahead of her",
+  "face": "two long narrow glowing slit eyes at her crown",
+  "expression": "a terrifying, brooding swell",
+  "archetype_family": "ancient sovereign",
+  "twist": "is the mother of every slime in the marsh and sends them ahead of her to eat first",
+  "personality": "brooding, possessive, vast",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "half-formed little slimes budding from her flanks",
+  "gear": "her brood of smaller slimes, which strike for her",
+  "item": "companion (brood)",
+  "colors": [
+   [
+    "rose slime",
+    "#e889b4"
+   ],
+   [
+    "violet core",
+    "#4a2a6a"
+   ],
+   [
+    "amber slime",
+    "#e2a73a"
+   ]
+  ],
+  "look": "A terrifying, towering brood-mother of dense glossy jelly with a huge silhouette and a swarm of smaller slimes, drawn as seriously as a raid boss; no gore.",
+  "tone": "fearsome",
+  "signature": "a brood of slimes of every colour crawling ahead of her",
+  "change": "kept; slit eyes added"
+ }
+]
