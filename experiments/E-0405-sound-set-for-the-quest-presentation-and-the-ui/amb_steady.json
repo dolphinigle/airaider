@@ -1,0 +1,2109 @@
+{
+ "a_flies": {
+  "st_range_db": 7.2,
+  "crest_db": 18.3,
+  "onsets_min": 0.0,
+  "fg_db": 8.4,
+  "loud_db": -24.4
+ },
+ "a_nighthawk": {
+  "st_range_db": 17.0,
+  "crest_db": 28.6,
+  "onsets_min": 27.0,
+  "fg_db": 26.0,
+  "loud_db": -36.3
+ },
+ "a_owls": {
+  "st_range_db": 14.4,
+  "crest_db": 26.9,
+  "onsets_min": 4.5,
+  "fg_db": 21.4,
+  "loud_db": -44.7
+ },
+ "c_basement": {
+  "st_range_db": 1.3,
+  "crest_db": 12.7,
+  "onsets_min": 0.0,
+  "fg_db": 3.4,
+  "loud_db": -24.4
+ },
+ "c_bunker_drip": {
+  "st_range_db": 1.8,
+  "crest_db": 18.6,
+  "onsets_min": 0.0,
+  "fg_db": 2.4,
+  "loud_db": -24.4
+ },
+ "c_cave_drips_sr": {
+  "st_range_db": 3.4,
+  "crest_db": 32.3,
+  "onsets_min": 25.7,
+  "fg_db": 7.6,
+  "loud_db": -32.2
+ },
+ "c_cave_river": {
+  "st_range_db": 0.3,
+  "crest_db": 14.5,
+  "onsets_min": 0.0,
+  "fg_db": 0.9,
+  "loud_db": -26.0
+ },
+ "c_cave_trickle": {
+  "st_range_db": 1.1,
+  "crest_db": 27.2,
+  "onsets_min": 2.1,
+  "fg_db": 4.7,
+  "loud_db": -26.6
+ },
+ "c_cavern_og": {
+  "st_range_db": 5.8,
+  "crest_db": 16.5,
+  "onsets_min": 0.0,
+  "fg_db": 6.3,
+  "loud_db": -22.5
+ },
+ "c_drip_iron": {
+  "st_range_db": 6.4,
+  "crest_db": 29.1,
+  "onsets_min": 10.5,
+  "fg_db": 6.8,
+  "loud_db": -29.8
+ },
+ "c_dungeon_rumble": {
+  "st_range_db": 15.5,
+  "crest_db": 17.3,
+  "onsets_min": 0.0,
+  "fg_db": 10.6,
+  "loud_db": -26.3
+ },
+ "c_eerie_cave": {
+  "st_range_db": 1.7,
+  "crest_db": 14.3,
+  "onsets_min": 0.0,
+  "fg_db": 2.4,
+  "loud_db": -20.3
+ },
+ "c_footsteps_drops": {
+  "st_range_db": 8.0,
+  "crest_db": 22.1,
+  "onsets_min": 15.0,
+  "fg_db": 9.4,
+  "loud_db": -25.9
+ },
+ "c_imt_cave_design": {
+  "st_range_db": 8.5,
+  "crest_db": 30.6,
+  "onsets_min": 48.0,
+  "fg_db": 12.8,
+  "loud_db": -32.7
+ },
+ "c_mine_shaft_stress": {
+  "st_range_db": 13.0,
+  "crest_db": 20.6,
+  "onsets_min": 22.9,
+  "fg_db": 16.2,
+  "loud_db": -23.2
+ },
+ "c_niah_cave": {
+  "st_range_db": 2.5,
+  "crest_db": 21.2,
+  "onsets_min": 1.5,
+  "fg_db": 8.0,
+  "loud_db": -26.6
+ },
+ "c_sewage_duct": {
+  "st_range_db": 1.5,
+  "crest_db": 25.4,
+  "onsets_min": 2.0,
+  "fg_db": 2.9,
+  "loud_db": -27.0
+ },
+ "c_sewer_drain": {
+  "st_range_db": 1.0,
+  "crest_db": 27.3,
+  "onsets_min": 0.0,
+  "fg_db": 3.1,
+  "loud_db": -29.1
+ },
+ "c_sizzle_drips": {
+  "st_range_db": 26.3,
+  "crest_db": 22.4,
+  "onsets_min": 0.0,
+  "fg_db": 11.9,
+  "loud_db": -31.4
+ },
+ "c_sorata_caves": {
+  "st_range_db": 1.4,
+  "crest_db": 28.0,
+  "onsets_min": 0.0,
+  "fg_db": 3.8,
+  "loud_db": -26.2
+ },
+ "c_torture_chamber": {
+  "st_range_db": 0.6,
+  "crest_db": 11.1,
+  "onsets_min": 0.0,
+  "fg_db": 2.6,
+  "loud_db": -22.4
+ },
+ "c_underground_wind": {
+  "st_range_db": 9.5,
+  "crest_db": 17.0,
+  "onsets_min": 0.0,
+  "fg_db": 8.5,
+  "loud_db": -23.6
+ },
+ "c_water_tunnel": {
+  "st_range_db": 1.3,
+  "crest_db": 29.2,
+  "onsets_min": 4.4,
+  "fg_db": 3.3,
+  "loud_db": -29.2
+ },
+ "c_waterworks_tunnel": {
+  "st_range_db": 2.4,
+  "crest_db": 17.3,
+  "onsets_min": 0.0,
+  "fg_db": 1.4,
+  "loud_db": -25.7
+ },
+ "c_westwolf_cave": {
+  "st_range_db": 2.0,
+  "crest_db": 20.2,
+  "onsets_min": 1.7,
+  "fg_db": 8.5,
+  "loud_db": -27.7
+ },
+ "c_zinc_mine": {
+  "st_range_db": 1.0,
+  "crest_db": 31.2,
+  "onsets_min": 1.5,
+  "fg_db": 4.1,
+  "loud_db": -32.9
+ },
+ "d_afterlife": {
+  "st_range_db": 0.9,
+  "crest_db": 11.8,
+  "onsets_min": 0.0,
+  "fg_db": 2.4,
+  "loud_db": -23.5
+ },
+ "d_astral": {
+  "st_range_db": 0.9,
+  "crest_db": 13.2,
+  "onsets_min": 0.0,
+  "fg_db": 1.9,
+  "loud_db": -25.4
+ },
+ "d_biohazard_insect": {
+  "st_range_db": 3.7,
+  "crest_db": 12.8,
+  "onsets_min": 0.0,
+  "fg_db": 3.2,
+  "loud_db": -23.0
+ },
+ "d_black_soul": {
+  "st_range_db": 4.7,
+  "crest_db": 16.1,
+  "onsets_min": 0.0,
+  "fg_db": 7.5,
+  "loud_db": -23.3
+ },
+ "d_bluezone_dark047": {
+  "st_range_db": 3.3,
+  "crest_db": 18.5,
+  "onsets_min": 2.0,
+  "fg_db": 5.9,
+  "loud_db": -21.6
+ },
+ "d_bowels": {
+  "st_range_db": 8.2,
+  "crest_db": 10.0,
+  "onsets_min": 0.0,
+  "fg_db": 6.5,
+  "loud_db": -23.4
+ },
+ "d_chimes_dark01": {
+  "st_range_db": 5.7,
+  "crest_db": 16.8,
+  "onsets_min": 6.0,
+  "fg_db": 6.9,
+  "loud_db": -29.4
+ },
+ "d_chimes_dark06": {
+  "st_range_db": 3.8,
+  "crest_db": 22.2,
+  "onsets_min": 10.5,
+  "fg_db": 8.6,
+  "loud_db": -29.3
+ },
+ "d_clattering_machine": {
+  "st_range_db": 0.8,
+  "crest_db": 13.7,
+  "onsets_min": 0.0,
+  "fg_db": 1.5,
+  "loud_db": -23.0
+ },
+ "d_dark_industrial": {
+  "st_range_db": 1.0,
+  "crest_db": 12.1,
+  "onsets_min": 0.0,
+  "fg_db": 1.8,
+  "loud_db": -22.9
+ },
+ "d_death_scene": {
+  "st_range_db": 9.1,
+  "crest_db": 17.2,
+  "onsets_min": 0.0,
+  "fg_db": 8.1,
+  "loud_db": -23.7
+ },
+ "d_deep_waves_dark": {
+  "st_range_db": 2.2,
+  "crest_db": 13.2,
+  "onsets_min": 0.0,
+  "fg_db": 4.5,
+  "loud_db": -23.5
+ },
+ "d_dream_drone": {
+  "st_range_db": 5.3,
+  "crest_db": 13.9,
+  "onsets_min": 0.0,
+  "fg_db": 4.5,
+  "loud_db": -24.6
+ },
+ "d_electric_waves": {
+  "st_range_db": 0.7,
+  "crest_db": 10.9,
+  "onsets_min": 0.0,
+  "fg_db": 2.5,
+  "loud_db": -23.3
+ },
+ "d_enchanting_bells": {
+  "st_range_db": 9.8,
+  "crest_db": 16.3,
+  "onsets_min": 0.0,
+  "fg_db": 9.9,
+  "loud_db": -26.6
+ },
+ "d_eternity_synth": {
+  "st_range_db": 11.5,
+  "crest_db": 11.6,
+  "onsets_min": 0.0,
+  "fg_db": 3.8,
+  "loud_db": -21.1
+ },
+ "d_ethereal_breaths": {
+  "st_range_db": 153.0,
+  "crest_db": 22.1,
+  "onsets_min": 12.0,
+  "fg_db": 61.8,
+  "loud_db": -35.0
+ },
+ "d_evil_presence": {
+  "st_range_db": 6.7,
+  "crest_db": 13.8,
+  "onsets_min": 0.0,
+  "fg_db": 3.6,
+  "loud_db": -24.3
+ },
+ "d_evil_spell": {
+  "st_range_db": 5.0,
+  "crest_db": 15.9,
+  "onsets_min": 0.0,
+  "fg_db": 5.9,
+  "loud_db": -23.8
+ },
+ "d_evolving": {
+  "st_range_db": 1.4,
+  "crest_db": 12.2,
+  "onsets_min": 0.0,
+  "fg_db": 4.9,
+  "loud_db": -19.2
+ },
+ "d_gates_mydian": {
+  "st_range_db": 3.0,
+  "crest_db": 15.9,
+  "onsets_min": 0.0,
+  "fg_db": 3.5,
+  "loud_db": -22.8
+ },
+ "d_ghostly_angelic": {
+  "st_range_db": 11.8,
+  "crest_db": 16.2,
+  "onsets_min": 0.0,
+  "fg_db": 7.0,
+  "loud_db": -27.5
+ },
+ "d_gong_drone25": {
+  "st_range_db": 5.0,
+  "crest_db": 12.2,
+  "onsets_min": 0.0,
+  "fg_db": 4.0,
+  "loud_db": -22.1
+ },
+ "d_groaning_depths": {
+  "st_range_db": 9.2,
+  "crest_db": 15.4,
+  "onsets_min": 0.0,
+  "fg_db": 4.8,
+  "loud_db": -24.0
+ },
+ "d_heaven_atmo": {
+  "st_range_db": 3.4,
+  "crest_db": 13.9,
+  "onsets_min": 0.0,
+  "fg_db": 4.3,
+  "loud_db": -25.6
+ },
+ "d_heaven_pad": {
+  "st_range_db": 2.2,
+  "crest_db": 11.2,
+  "onsets_min": 0.0,
+  "fg_db": 3.9,
+  "loud_db": -24.4
+ },
+ "d_hell_swarm": {
+  "st_range_db": 2.9,
+  "crest_db": 11.0,
+  "onsets_min": 0.0,
+  "fg_db": 4.5,
+  "loud_db": -21.4
+ },
+ "d_insectoid_humming": {
+  "st_range_db": 9.4,
+  "crest_db": 18.6,
+  "onsets_min": 0.0,
+  "fg_db": 6.7,
+  "loud_db": -32.3
+ },
+ "d_mecha_insects": {
+  "st_range_db": 31.9,
+  "crest_db": 21.4,
+  "onsets_min": 0.0,
+  "fg_db": 2.8,
+  "loud_db": -32.6
+ },
+ "d_mercury": {
+  "st_range_db": 21.2,
+  "crest_db": 18.3,
+  "onsets_min": 13.5,
+  "fg_db": 16.8,
+  "loud_db": -21.8
+ },
+ "d_middle_eastern": {
+  "st_range_db": 10.5,
+  "crest_db": 17.6,
+  "onsets_min": 0.0,
+  "fg_db": 8.8,
+  "loud_db": -26.8
+ },
+ "d_monster_destruction": {
+  "st_range_db": 5.3,
+  "crest_db": 19.7,
+  "onsets_min": 0.0,
+  "fg_db": 11.1,
+  "loud_db": -21.9
+ },
+ "d_omar_canine": {
+  "st_range_db": 9.4,
+  "crest_db": 23.4,
+  "onsets_min": 10.5,
+  "fg_db": 13.7,
+  "loud_db": -25.7
+ },
+ "d_omar_drone": {
+  "st_range_db": 7.1,
+  "crest_db": 15.8,
+  "onsets_min": 0.0,
+  "fg_db": 9.0,
+  "loud_db": -20.5
+ },
+ "d_orgallone008": {
+  "st_range_db": 1.9,
+  "crest_db": 16.8,
+  "onsets_min": 1.5,
+  "fg_db": 4.5,
+  "loud_db": -22.8
+ },
+ "d_orgallone049": {
+  "st_range_db": 1.1,
+  "crest_db": 15.7,
+  "onsets_min": 0.0,
+  "fg_db": 3.9,
+  "loud_db": -23.9
+ },
+ "d_orgallone104": {
+  "st_range_db": 2.2,
+  "crest_db": 13.1,
+  "onsets_min": 0.0,
+  "fg_db": 2.9,
+  "loud_db": -23.4
+ },
+ "d_orgallone127": {
+  "st_range_db": 0.6,
+  "crest_db": 13.4,
+  "onsets_min": 0.0,
+  "fg_db": 1.6,
+  "loud_db": -23.9
+ },
+ "d_parallax_low": {
+  "st_range_db": 4.7,
+  "crest_db": 13.5,
+  "onsets_min": 0.0,
+  "fg_db": 4.7,
+  "loud_db": -22.9
+ },
+ "d_pulsating_movement": {
+  "st_range_db": 0.7,
+  "crest_db": 9.2,
+  "onsets_min": 0.0,
+  "fg_db": 1.5,
+  "loud_db": -19.1
+ },
+ "d_pulsing_darkness": {
+  "st_range_db": 8.0,
+  "crest_db": 16.0,
+  "onsets_min": 0.0,
+  "fg_db": 7.7,
+  "loud_db": -23.1
+ },
+ "d_resonant_solemn": {
+  "st_range_db": 3.6,
+  "crest_db": 12.4,
+  "onsets_min": 0.0,
+  "fg_db": 5.1,
+  "loud_db": -25.5
+ },
+ "d_ring_high": {
+  "st_range_db": 7.2,
+  "crest_db": 16.5,
+  "onsets_min": 0.0,
+  "fg_db": 7.9,
+  "loud_db": -26.9
+ },
+ "d_rising_bells": {
+  "st_range_db": 4.3,
+  "crest_db": 12.2,
+  "onsets_min": 0.0,
+  "fg_db": 5.6,
+  "loud_db": -23.9
+ },
+ "d_sanctuary_death": {
+  "st_range_db": 8.7,
+  "crest_db": 14.1,
+  "onsets_min": 0.0,
+  "fg_db": 4.5,
+  "loud_db": -24.9
+ },
+ "d_screaming_swarm": {
+  "st_range_db": 0.6,
+  "crest_db": 13.7,
+  "onsets_min": 0.0,
+  "fg_db": 0.5,
+  "loud_db": -30.4
+ },
+ "d_shimmer_drone": {
+  "st_range_db": 8.7,
+  "crest_db": 15.1,
+  "onsets_min": 0.0,
+  "fg_db": 2.7,
+  "loud_db": -25.3
+ },
+ "d_showdown": {
+  "st_range_db": 2.3,
+  "crest_db": 7.4,
+  "onsets_min": 0.0,
+  "fg_db": 2.4,
+  "loud_db": -21.6
+ },
+ "d_space_amb07": {
+  "st_range_db": 2.6,
+  "crest_db": 10.3,
+  "onsets_min": 0.0,
+  "fg_db": 4.5,
+  "loud_db": -24.7
+ },
+ "d_space_amb14": {
+  "st_range_db": 7.7,
+  "crest_db": 14.7,
+  "onsets_min": 0.0,
+  "fg_db": 5.5,
+  "loud_db": -25.6
+ },
+ "d_spellbound": {
+  "st_range_db": 8.3,
+  "crest_db": 16.4,
+  "onsets_min": 0.0,
+  "fg_db": 5.5,
+  "loud_db": -26.4
+ },
+ "d_spinning_top": {
+  "st_range_db": 2.2,
+  "crest_db": 13.0,
+  "onsets_min": 0.0,
+  "fg_db": 3.2,
+  "loud_db": -22.0
+ },
+ "d_starbrick": {
+  "st_range_db": 9.0,
+  "crest_db": 18.4,
+  "onsets_min": 0.0,
+  "fg_db": 9.0,
+  "loud_db": -23.8
+ },
+ "d_subtext_eerie": {
+  "st_range_db": 4.1,
+  "crest_db": 13.1,
+  "onsets_min": 0.0,
+  "fg_db": 3.3,
+  "loud_db": -22.0
+ },
+ "d_subtext_meditative": {
+  "st_range_db": 6.8,
+  "crest_db": 12.0,
+  "onsets_min": 0.0,
+  "fg_db": 6.7,
+  "loud_db": -26.2
+ },
+ "d_tension_metal": {
+  "st_range_db": 7.9,
+  "crest_db": 13.4,
+  "onsets_min": 0.0,
+  "fg_db": 3.8,
+  "loud_db": -27.1
+ },
+ "d_tension_stone": {
+  "st_range_db": 19.8,
+  "crest_db": 16.0,
+  "onsets_min": 0.0,
+  "fg_db": 9.2,
+  "loud_db": -26.6
+ },
+ "d_tibetan_rainstick": {
+  "st_range_db": 5.2,
+  "crest_db": 14.6,
+  "onsets_min": 0.0,
+  "fg_db": 5.2,
+  "loud_db": -26.4
+ },
+ "d_vampire_prison": {
+  "st_range_db": 152.9,
+  "crest_db": 28.4,
+  "onsets_min": 30.0,
+  "fg_db": 80.9,
+  "loud_db": -33.2
+ },
+ "d_volcanic": {
+  "st_range_db": 4.7,
+  "crest_db": 14.3,
+  "onsets_min": 0.0,
+  "fg_db": 4.8,
+  "loud_db": -19.0
+ },
+ "d_washy_whistle": {
+  "st_range_db": 5.0,
+  "crest_db": 17.8,
+  "onsets_min": 0.0,
+  "fg_db": 6.1,
+  "loud_db": -29.2
+ },
+ "f_baltic_pine": {
+  "st_range_db": 2.8,
+  "crest_db": 13.8,
+  "onsets_min": 0.0,
+  "fg_db": 2.1,
+  "loud_db": -24.5
+ },
+ "f_bora_leaves": {
+  "st_range_db": 2.2,
+  "crest_db": 14.1,
+  "onsets_min": 0.0,
+  "fg_db": 2.6,
+  "loud_db": -23.3
+ },
+ "f_bora_squeak": {
+  "st_range_db": 6.3,
+  "crest_db": 18.7,
+  "onsets_min": 0.0,
+  "fg_db": 9.5,
+  "loud_db": -20.7
+ },
+ "f_chaffinch": {
+  "st_range_db": 27.2,
+  "crest_db": 22.5,
+  "onsets_min": 31.5,
+  "fg_db": 19.0,
+  "loud_db": -34.4
+ },
+ "f_country_night": {
+  "st_range_db": 1.4,
+  "crest_db": 14.5,
+  "onsets_min": 0.0,
+  "fg_db": 1.3,
+  "loud_db": -25.6
+ },
+ "f_crow_winter": {
+  "st_range_db": 26.3,
+  "crest_db": 23.5,
+  "onsets_min": 16.5,
+  "fg_db": 28.3,
+  "loud_db": -33.0
+ },
+ "f_crows": {
+  "st_range_db": 8.3,
+  "crest_db": 22.8,
+  "onsets_min": 25.5,
+  "fg_db": 11.5,
+  "loud_db": -26.2
+ },
+ "f_eerie_night": {
+  "st_range_db": 2.9,
+  "crest_db": 12.8,
+  "onsets_min": 0.0,
+  "fg_db": 3.3,
+  "loud_db": -26.4
+ },
+ "f_florida_cicadas": {
+  "st_range_db": 12.9,
+  "crest_db": 18.1,
+  "onsets_min": 0.0,
+  "fg_db": 8.5,
+  "loud_db": -32.1
+ },
+ "f_imt_forest04": {
+  "st_range_db": 12.4,
+  "crest_db": 24.0,
+  "onsets_min": 19.5,
+  "fg_db": 13.8,
+  "loud_db": -31.1
+ },
+ "f_imt_forest08": {
+  "st_range_db": 5.8,
+  "crest_db": 33.9,
+  "onsets_min": 6.0,
+  "fg_db": 6.8,
+  "loud_db": -36.3
+ },
+ "f_jse_conifer": {
+  "st_range_db": 18.5,
+  "crest_db": 23.2,
+  "onsets_min": 22.5,
+  "fg_db": 22.7,
+  "loud_db": -34.0
+ },
+ "f_jse_decid": {
+  "st_range_db": 1.8,
+  "crest_db": 16.4,
+  "onsets_min": 0.0,
+  "fg_db": 2.1,
+  "loud_db": -25.3
+ },
+ "f_jse_mixed": {
+  "st_range_db": 14.2,
+  "crest_db": 20.6,
+  "onsets_min": 27.0,
+  "fg_db": 16.8,
+  "loud_db": -31.6
+ },
+ "f_jse_owls_night": {
+  "st_range_db": 14.0,
+  "crest_db": 22.8,
+  "onsets_min": 61.5,
+  "fg_db": 21.2,
+  "loud_db": -27.9
+ },
+ "f_night_woods": {
+  "st_range_db": 1.0,
+  "crest_db": 12.4,
+  "onsets_min": 0.0,
+  "fg_db": 2.1,
+  "loud_db": -20.2
+ },
+ "f_nz_bush": {
+  "st_range_db": 3.8,
+  "crest_db": 15.5,
+  "onsets_min": 0.0,
+  "fg_db": 3.7,
+  "loud_db": -25.9
+ },
+ "f_nz_forest": {
+  "st_range_db": 4.3,
+  "crest_db": 15.0,
+  "onsets_min": 0.0,
+  "fg_db": 4.1,
+  "loud_db": -24.1
+ },
+ "f_pnw_stream": {
+  "st_range_db": 0.2,
+  "crest_db": 15.1,
+  "onsets_min": 0.0,
+  "fg_db": 0.6,
+  "loud_db": -27.5
+ },
+ "f_raven_winter": {
+  "st_range_db": 19.1,
+  "crest_db": 24.3,
+  "onsets_min": 28.5,
+  "fg_db": 21.4,
+  "loud_db": -34.0
+ },
+ "f_red_deer": {
+  "st_range_db": 25.6,
+  "crest_db": 23.9,
+  "onsets_min": 18.0,
+  "fg_db": 29.3,
+  "loud_db": -28.6
+ },
+ "f_rustle": {
+  "st_range_db": 5.3,
+  "crest_db": 25.7,
+  "onsets_min": 0.0,
+  "fg_db": 4.2,
+  "loud_db": -27.8
+ },
+ "f_stags": {
+  "st_range_db": 17.6,
+  "crest_db": 25.8,
+  "onsets_min": 6.0,
+  "fg_db": 18.8,
+  "loud_db": -24.9
+ },
+ "f_tree_creaks": {
+  "st_range_db": 13.3,
+  "crest_db": 20.8,
+  "onsets_min": 16.5,
+  "fg_db": 16.3,
+  "loud_db": -19.8
+ },
+ "f_uk_forest": {
+  "st_range_db": 5.7,
+  "crest_db": 24.0,
+  "onsets_min": 24.0,
+  "fg_db": 13.0,
+  "loud_db": -28.7
+ },
+ "f_werewolf_atmo": {
+  "st_range_db": 14.3,
+  "crest_db": 22.2,
+  "onsets_min": 6.0,
+  "fg_db": 15.8,
+  "loud_db": -23.8
+ },
+ "f_westwolf_birds": {
+  "st_range_db": 2.2,
+  "crest_db": 19.6,
+  "onsets_min": 69.0,
+  "fg_db": 6.8,
+  "loud_db": -20.0
+ },
+ "f_wolf_rain": {
+  "st_range_db": 1.0,
+  "crest_db": 26.8,
+  "onsets_min": 0.0,
+  "fg_db": 1.6,
+  "loud_db": -30.1
+ },
+ "f_wolves_winter_night": {
+  "st_range_db": 13.2,
+  "crest_db": 17.4,
+  "onsets_min": 4.5,
+  "fg_db": 13.0,
+  "loud_db": -24.9
+ },
+ "i_church_far": {
+  "st_range_db": 2.4,
+  "crest_db": 17.0,
+  "onsets_min": 0.0,
+  "fg_db": 5.2,
+  "loud_db": -24.8
+ },
+ "i_church_near": {
+  "st_range_db": 8.0,
+  "crest_db": 19.4,
+  "onsets_min": 16.5,
+  "fg_db": 8.6,
+  "loud_db": -27.0
+ },
+ "i_entrance_hall": {
+  "st_range_db": 1.0,
+  "crest_db": 11.1,
+  "onsets_min": 0.0,
+  "fg_db": 2.1,
+  "loud_db": -21.9
+ },
+ "i_pub_walla": {
+  "st_range_db": 2.4,
+  "crest_db": 16.8,
+  "onsets_min": 1.5,
+  "fg_db": 5.1,
+  "loud_db": -26.2
+ },
+ "i_quiet_living": {
+  "st_range_db": 1.2,
+  "crest_db": 12.5,
+  "onsets_min": 0.0,
+  "fg_db": 2.5,
+  "loud_db": -18.9
+ },
+ "i_rain_greenhouse": {
+  "st_range_db": 1.9,
+  "crest_db": 15.9,
+  "onsets_min": 0.0,
+  "fg_db": 3.2,
+  "loud_db": -25.9
+ },
+ "i_uk_bedroom": {
+  "st_range_db": 1.6,
+  "crest_db": 18.1,
+  "onsets_min": 0.0,
+  "fg_db": 3.6,
+  "loud_db": -22.7
+ },
+ "i_uk_groundfloor": {
+  "st_range_db": 10.9,
+  "crest_db": 15.8,
+  "onsets_min": 0.0,
+  "fg_db": 14.3,
+  "loud_db": -21.0
+ },
+ "i_walla_nigeria": {
+  "st_range_db": 8.7,
+  "crest_db": 18.4,
+  "onsets_min": 36.0,
+  "fg_db": 11.2,
+  "loud_db": -24.4
+ },
+ "i_walla_sa": {
+  "st_range_db": 3.4,
+  "crest_db": 22.1,
+  "onsets_min": 0.0,
+  "fg_db": 5.5,
+  "loud_db": -25.2
+ },
+ "i_wood_creek": {
+  "st_range_db": 8.3,
+  "crest_db": 21.2,
+  "onsets_min": 43.8,
+  "fg_db": 9.3,
+  "loud_db": -30.4
+ },
+ "j_bolivia_amboro": {
+  "st_range_db": 6.1,
+  "crest_db": 18.6,
+  "onsets_min": 0.0,
+  "fg_db": 10.4,
+  "loud_db": -20.5
+ },
+ "j_hawaii": {
+  "st_range_db": 19.0,
+  "crest_db": 26.9,
+  "onsets_min": 28.5,
+  "fg_db": 24.1,
+  "loud_db": -31.5
+ },
+ "j_india_jungle": {
+  "st_range_db": 10.6,
+  "crest_db": 20.2,
+  "onsets_min": 7.5,
+  "fg_db": 10.6,
+  "loud_db": -28.6
+ },
+ "j_mangrove": {
+  "st_range_db": 0.7,
+  "crest_db": 16.0,
+  "onsets_min": 0.0,
+  "fg_db": 1.2,
+  "loud_db": -29.9
+ },
+ "j_rainforest_morning": {
+  "st_range_db": 3.3,
+  "crest_db": 17.4,
+  "onsets_min": 1.5,
+  "fg_db": 7.4,
+  "loud_db": -29.5
+ },
+ "j_rainforest_night": {
+  "st_range_db": 2.8,
+  "crest_db": 17.4,
+  "onsets_min": 0.0,
+  "fg_db": 5.1,
+  "loud_db": -31.5
+ },
+ "j_ricefield_frogs": {
+  "st_range_db": 1.8,
+  "crest_db": 17.4,
+  "onsets_min": 0.0,
+  "fg_db": 2.6,
+  "loud_db": -30.0
+ },
+ "j_sa_tropical": {
+  "st_range_db": 7.1,
+  "crest_db": 18.4,
+  "onsets_min": 0.0,
+  "fg_db": 7.3,
+  "loud_db": -33.3
+ },
+ "j_sa_wetland": {
+  "st_range_db": 1.8,
+  "crest_db": 18.0,
+  "onsets_min": 0.0,
+  "fg_db": 4.0,
+  "loud_db": -29.3
+ },
+ "j_swamp_frogs": {
+  "st_range_db": 1.6,
+  "crest_db": 20.2,
+  "onsets_min": 0.0,
+  "fg_db": 4.2,
+  "loud_db": -31.7
+ },
+ "j_swamp_night": {
+  "st_range_db": 3.9,
+  "crest_db": 20.5,
+  "onsets_min": 0.0,
+  "fg_db": 3.6,
+  "loud_db": -30.8
+ },
+ "j_tamcoc": {
+  "st_range_db": 2.7,
+  "crest_db": 19.9,
+  "onsets_min": 0.0,
+  "fg_db": 5.7,
+  "loud_db": -30.7
+ },
+ "j_thai_jungle": {
+  "st_range_db": 7.9,
+  "crest_db": 23.4,
+  "onsets_min": 3.0,
+  "fg_db": 11.3,
+  "loud_db": -30.1
+ },
+ "k_antique_mill_clank": {
+  "st_range_db": 0.4,
+  "crest_db": 17.4,
+  "onsets_min": 0.0,
+  "fg_db": 1.5,
+  "loud_db": -23.5
+ },
+ "k_antique_mill_wood": {
+  "st_range_db": 1.2,
+  "crest_db": 14.4,
+  "onsets_min": 0.0,
+  "fg_db": 2.5,
+  "loud_db": -22.5
+ },
+ "k_boat_pulley": {
+  "st_range_db": 7.5,
+  "crest_db": 30.1,
+  "onsets_min": 120.0,
+  "fg_db": 18.5,
+  "loud_db": -31.4
+ },
+ "k_chain_ferry": {
+  "st_range_db": 7.2,
+  "crest_db": 25.2,
+  "onsets_min": 1.5,
+  "fg_db": 13.5,
+  "loud_db": -24.5
+ },
+ "k_clicker_clock": {
+  "st_range_db": 1.7,
+  "crest_db": 35.3,
+  "onsets_min": 115.5,
+  "fg_db": 47.6,
+  "loud_db": -35.2
+ },
+ "k_clock_chimes": {
+  "st_range_db": 40.0,
+  "crest_db": 19.3,
+  "onsets_min": 30.0,
+  "fg_db": 14.7,
+  "loud_db": -27.5
+ },
+ "k_exciter_1945": {
+  "st_range_db": 16.4,
+  "crest_db": 13.2,
+  "onsets_min": 0.0,
+  "fg_db": 9.5,
+  "loud_db": -24.1
+ },
+ "k_factory": {
+  "st_range_db": 3.3,
+  "crest_db": 13.6,
+  "onsets_min": 0.0,
+  "fg_db": 3.6,
+  "loud_db": -23.4
+ },
+ "k_gears_large": {
+  "st_range_db": 6.7,
+  "crest_db": 22.8,
+  "onsets_min": 78.0,
+  "fg_db": 4.2,
+  "loud_db": -28.2
+ },
+ "k_letterpress_pedal": {
+  "st_range_db": 4.5,
+  "crest_db": 26.1,
+  "onsets_min": 69.0,
+  "fg_db": 8.6,
+  "loud_db": -28.7
+ },
+ "k_machine_hall": {
+  "st_range_db": 3.4,
+  "crest_db": 17.6,
+  "onsets_min": 0.0,
+  "fg_db": 4.8,
+  "loud_db": -22.6
+ },
+ "k_tannery_hammer": {
+  "st_range_db": 0.9,
+  "crest_db": 17.3,
+  "onsets_min": 0.0,
+  "fg_db": 2.9,
+  "loud_db": -24.2
+ },
+ "m_cicadas_loud": {
+  "st_range_db": 0.9,
+  "crest_db": 15.1,
+  "onsets_min": 0.0,
+  "fg_db": 1.7,
+  "loud_db": -28.6
+ },
+ "m_countryside_day": {
+  "st_range_db": 12.6,
+  "crest_db": 24.4,
+  "onsets_min": 6.0,
+  "fg_db": 15.8,
+  "loud_db": -27.8
+ },
+ "m_countryside_night": {
+  "st_range_db": 12.7,
+  "crest_db": 26.7,
+  "onsets_min": 21.0,
+  "fg_db": 19.1,
+  "loud_db": -31.9
+ },
+ "m_cow_barn": {
+  "st_range_db": 33.3,
+  "crest_db": 19.5,
+  "onsets_min": 54.0,
+  "fg_db": 37.2,
+  "loud_db": -28.7
+ },
+ "m_crimea_vineyard": {
+  "st_range_db": 5.7,
+  "crest_db": 21.2,
+  "onsets_min": 3.0,
+  "fg_db": 9.4,
+  "loud_db": -29.2
+ },
+ "m_farm_rooster": {
+  "st_range_db": 20.7,
+  "crest_db": 30.6,
+  "onsets_min": 21.0,
+  "fg_db": 25.3,
+  "loud_db": -29.9
+ },
+ "m_field_birds": {
+  "st_range_db": 5.9,
+  "crest_db": 19.1,
+  "onsets_min": 7.5,
+  "fg_db": 10.5,
+  "loud_db": -28.3
+ },
+ "m_grassland_gust": {
+  "st_range_db": 10.2,
+  "crest_db": 19.2,
+  "onsets_min": 10.5,
+  "fg_db": 11.0,
+  "loud_db": -25.1
+ },
+ "m_horse_pasture": {
+  "st_range_db": 5.9,
+  "crest_db": 30.4,
+  "onsets_min": 37.5,
+  "fg_db": 9.4,
+  "loud_db": -35.2
+ },
+ "m_meadow_goats": {
+  "st_range_db": 4.7,
+  "crest_db": 17.0,
+  "onsets_min": 1.5,
+  "fg_db": 5.5,
+  "loud_db": -21.0
+ },
+ "m_morocco_village": {
+  "st_range_db": 14.0,
+  "crest_db": 29.7,
+  "onsets_min": 30.0,
+  "fg_db": 18.0,
+  "loud_db": -29.4
+ },
+ "m_mountain_village": {
+  "st_range_db": 6.4,
+  "crest_db": 19.0,
+  "onsets_min": 0.0,
+  "fg_db": 8.3,
+  "loud_db": -28.2
+ },
+ "m_nz_farm": {
+  "st_range_db": 27.0,
+  "crest_db": 28.1,
+  "onsets_min": 13.5,
+  "fg_db": 34.3,
+  "loud_db": -33.6
+ },
+ "m_phil_village": {
+  "st_range_db": 13.2,
+  "crest_db": 24.1,
+  "onsets_min": 22.5,
+  "fg_db": 18.0,
+  "loud_db": -28.7
+ },
+ "m_phil_village2": {
+  "st_range_db": 5.2,
+  "crest_db": 23.4,
+  "onsets_min": 7.5,
+  "fg_db": 9.6,
+  "loud_db": -28.5
+ },
+ "m_rural_bg": {
+  "st_range_db": 3.4,
+  "crest_db": 19.2,
+  "onsets_min": 2.7,
+  "fg_db": 5.7,
+  "loud_db": -29.7
+ },
+ "m_tall_grass": {
+  "st_range_db": 10.2,
+  "crest_db": 21.0,
+  "onsets_min": 0.0,
+  "fg_db": 11.8,
+  "loud_db": -27.5
+ },
+ "r_bluezone_lake": {
+  "st_range_db": 5.4,
+  "crest_db": 23.4,
+  "onsets_min": 52.5,
+  "fg_db": 15.3,
+  "loud_db": -26.6
+ },
+ "r_calm_river": {
+  "st_range_db": 0.7,
+  "crest_db": 16.6,
+  "onsets_min": 0.0,
+  "fg_db": 1.5,
+  "loud_db": -25.8
+ },
+ "r_creek_lively": {
+  "st_range_db": 0.8,
+  "crest_db": 20.2,
+  "onsets_min": 0.0,
+  "fg_db": 1.7,
+  "loud_db": -26.4
+ },
+ "r_dam": {
+  "st_range_db": 0.5,
+  "crest_db": 14.3,
+  "onsets_min": 0.0,
+  "fg_db": 1.1,
+  "loud_db": -25.5
+ },
+ "r_dripping_puddle": {
+  "st_range_db": 3.5,
+  "crest_db": 31.6,
+  "onsets_min": 16.5,
+  "fg_db": 9.3,
+  "loud_db": -32.0
+ },
+ "r_drybubble": {
+  "st_range_db": 1.3,
+  "crest_db": 20.5,
+  "onsets_min": 0.0,
+  "fg_db": 3.1,
+  "loud_db": -23.7
+ },
+ "r_fort_mcallister": {
+  "st_range_db": 4.0,
+  "crest_db": 21.3,
+  "onsets_min": 0.0,
+  "fg_db": 6.3,
+  "loud_db": -25.9
+ },
+ "r_geyser": {
+  "st_range_db": 4.7,
+  "crest_db": 26.1,
+  "onsets_min": 3.0,
+  "fg_db": 9.9,
+  "loud_db": -28.6
+ },
+ "r_geyser_steam": {
+  "st_range_db": 0.9,
+  "crest_db": 20.0,
+  "onsets_min": 0.0,
+  "fg_db": 2.8,
+  "loud_db": -28.9
+ },
+ "r_glacial": {
+  "st_range_db": 14.4,
+  "crest_db": 27.9,
+  "onsets_min": 79.5,
+  "fg_db": 22.4,
+  "loud_db": -28.1
+ },
+ "r_huron_evening": {
+  "st_range_db": 4.1,
+  "crest_db": 17.2,
+  "onsets_min": 0.0,
+  "fg_db": 5.6,
+  "loud_db": -26.7
+ },
+ "r_huron_lap": {
+  "st_range_db": 2.7,
+  "crest_db": 29.1,
+  "onsets_min": 37.2,
+  "fg_db": 7.5,
+  "loud_db": -29.3
+ },
+ "r_inlet_bubbles": {
+  "st_range_db": 8.8,
+  "crest_db": 19.8,
+  "onsets_min": 9.0,
+  "fg_db": 10.3,
+  "loud_db": -23.7
+ },
+ "r_kd_stream": {
+  "st_range_db": 2.0,
+  "crest_db": 25.9,
+  "onsets_min": 1.5,
+  "fg_db": 4.0,
+  "loud_db": -27.5
+ },
+ "r_lake_lap": {
+  "st_range_db": 7.8,
+  "crest_db": 23.7,
+  "onsets_min": 75.0,
+  "fg_db": 14.1,
+  "loud_db": -27.9
+ },
+ "r_river_ivo": {
+  "st_range_db": 1.5,
+  "crest_db": 19.7,
+  "onsets_min": 0.0,
+  "fg_db": 4.1,
+  "loud_db": -25.7
+ },
+ "r_river_lyna": {
+  "st_range_db": 0.3,
+  "crest_db": 11.9,
+  "onsets_min": 0.0,
+  "fg_db": 1.0,
+  "loud_db": -25.8
+ },
+ "r_savanna_riverbed": {
+  "st_range_db": 7.3,
+  "crest_db": 19.1,
+  "onsets_min": 6.0,
+  "fg_db": 7.4,
+  "loud_db": -29.9
+ },
+ "r_savanna_waterhole": {
+  "st_range_db": 3.5,
+  "crest_db": 22.5,
+  "onsets_min": 3.0,
+  "fg_db": 6.4,
+  "loud_db": -28.6
+ },
+ "r_sorata_lagoon": {
+  "st_range_db": 0.3,
+  "crest_db": 14.1,
+  "onsets_min": 0.0,
+  "fg_db": 1.0,
+  "loud_db": -23.3
+ },
+ "r_stream08": {
+  "st_range_db": 0.3,
+  "crest_db": 19.3,
+  "onsets_min": 0.0,
+  "fg_db": 0.6,
+  "loud_db": -26.8
+ },
+ "r_waterfall_rainforest": {
+  "st_range_db": 0.3,
+  "crest_db": 15.2,
+  "onsets_min": 0.0,
+  "fg_db": 0.6,
+  "loud_db": -26.5
+ },
+ "r_watermill": {
+  "st_range_db": 0.6,
+  "crest_db": 22.4,
+  "onsets_min": 0.0,
+  "fg_db": 2.8,
+  "loud_db": -26.9
+ },
+ "s_beach_calm_far": {
+  "st_range_db": 9.1,
+  "crest_db": 16.2,
+  "onsets_min": 0.0,
+  "fg_db": 8.1,
+  "loud_db": -22.2
+ },
+ "s_beach_fienup": {
+  "st_range_db": 8.4,
+  "crest_db": 19.8,
+  "onsets_min": 9.0,
+  "fg_db": 7.8,
+  "loud_db": -25.5
+ },
+ "s_black_sea_winter": {
+  "st_range_db": 8.2,
+  "crest_db": 17.1,
+  "onsets_min": 0.0,
+  "fg_db": 7.2,
+  "loud_db": -23.3
+ },
+ "s_cormorants": {
+  "st_range_db": 6.4,
+  "crest_db": 20.1,
+  "onsets_min": 22.5,
+  "fg_db": 10.2,
+  "loud_db": -26.2
+ },
+ "s_desert_island": {
+  "st_range_db": 7.1,
+  "crest_db": 23.7,
+  "onsets_min": 0.0,
+  "fg_db": 7.5,
+  "loud_db": -25.3
+ },
+ "s_distant_ocean": {
+  "st_range_db": 4.6,
+  "crest_db": 15.5,
+  "onsets_min": 0.0,
+  "fg_db": 5.5,
+  "loud_db": -23.7
+ },
+ "s_dock_creak": {
+  "st_range_db": 14.1,
+  "crest_db": 24.9,
+  "onsets_min": 60.0,
+  "fg_db": 17.3,
+  "loud_db": -25.9
+ },
+ "s_ivo_mid_waves": {
+  "st_range_db": 8.0,
+  "crest_db": 18.8,
+  "onsets_min": 0.0,
+  "fg_db": 7.2,
+  "loud_db": -25.5
+ },
+ "s_ivo_tunnel": {
+  "st_range_db": 4.1,
+  "crest_db": 19.8,
+  "onsets_min": 0.0,
+  "fg_db": 6.6,
+  "loud_db": -25.4
+ },
+ "s_jse_gentle_rocks": {
+  "st_range_db": 14.0,
+  "crest_db": 27.3,
+  "onsets_min": 7.5,
+  "fg_db": 18.9,
+  "loud_db": -27.0
+ },
+ "s_jse_strong_cliff": {
+  "st_range_db": 4.9,
+  "crest_db": 16.1,
+  "onsets_min": 0.0,
+  "fg_db": 4.5,
+  "loud_db": -24.5
+ },
+ "s_kauai_night": {
+  "st_range_db": 8.2,
+  "crest_db": 21.6,
+  "onsets_min": 3.0,
+  "fg_db": 12.2,
+  "loud_db": -23.4
+ },
+ "s_malta_port": {
+  "st_range_db": 5.8,
+  "crest_db": 25.2,
+  "onsets_min": 6.0,
+  "fg_db": 9.7,
+  "loud_db": -25.7
+ },
+ "s_marina_rope": {
+  "st_range_db": 5.9,
+  "crest_db": 37.1,
+  "onsets_min": 18.0,
+  "fg_db": 31.4,
+  "loud_db": -39.8
+ },
+ "s_ocean_cave": {
+  "st_range_db": 3.9,
+  "crest_db": 15.9,
+  "onsets_min": 0.0,
+  "fg_db": 5.1,
+  "loud_db": -22.8
+ },
+ "s_port_surf": {
+  "st_range_db": 3.5,
+  "crest_db": 17.7,
+  "onsets_min": 0.0,
+  "fg_db": 4.0,
+  "loud_db": -25.2
+ },
+ "s_rocks_mediterr": {
+  "st_range_db": 16.4,
+  "crest_db": 30.1,
+  "onsets_min": 16.5,
+  "fg_db": 17.7,
+  "loud_db": -29.7
+ },
+ "s_sea_narrow_rocks": {
+  "st_range_db": 9.3,
+  "crest_db": 25.4,
+  "onsets_min": 9.0,
+  "fg_db": 10.2,
+  "loud_db": -26.9
+ },
+ "s_sea_ruins": {
+  "st_range_db": 14.1,
+  "crest_db": 23.2,
+  "onsets_min": 4.5,
+  "fg_db": 16.3,
+  "loud_db": -26.1
+ },
+ "s_seagulls": {
+  "st_range_db": 1.4,
+  "crest_db": 17.4,
+  "onsets_min": 64.5,
+  "fg_db": 6.2,
+  "loud_db": -20.0
+ },
+ "s_seashell": {
+  "st_range_db": 9.8,
+  "crest_db": 22.1,
+  "onsets_min": 37.5,
+  "fg_db": 18.0,
+  "loud_db": -24.6
+ },
+ "s_surf_close": {
+  "st_range_db": 4.3,
+  "crest_db": 16.8,
+  "onsets_min": 0.0,
+  "fg_db": 5.9,
+  "loud_db": -24.1
+ },
+ "s_surf_rocks": {
+  "st_range_db": 5.0,
+  "crest_db": 16.1,
+  "onsets_min": 0.0,
+  "fg_db": 4.2,
+  "loud_db": -24.1
+ },
+ "u_abyss": {
+  "st_range_db": 7.8,
+  "crest_db": 19.1,
+  "onsets_min": 6.0,
+  "fg_db": 6.0,
+  "loud_db": -23.2
+ },
+ "u_deep_into": {
+  "st_range_db": 2.8,
+  "crest_db": 12.8,
+  "onsets_min": 0.0,
+  "fg_db": 3.0,
+  "loud_db": -22.6
+ },
+ "u_geophonic_echoes": {
+  "st_range_db": 17.7,
+  "crest_db": 22.5,
+  "onsets_min": 18.0,
+  "fg_db": 19.2,
+  "loud_db": -20.5
+ },
+ "u_lava_move": {
+  "st_range_db": 2.4,
+  "crest_db": 16.6,
+  "onsets_min": 0.0,
+  "fg_db": 4.3,
+  "loud_db": -21.9
+ },
+ "u_slow_bubbles": {
+  "st_range_db": 15.9,
+  "crest_db": 18.6,
+  "onsets_min": 31.5,
+  "fg_db": 12.6,
+  "loud_db": -25.0
+ },
+ "u_watery_dreams": {
+  "st_range_db": 1.5,
+  "crest_db": 15.7,
+  "onsets_min": 0.0,
+  "fg_db": 3.1,
+  "loud_db": -23.5
+ },
+ "w_attic": {
+  "st_range_db": 10.4,
+  "crest_db": 21.5,
+  "onsets_min": 15.0,
+  "fg_db": 13.9,
+  "loud_db": -21.7
+ },
+ "w_blizzard": {
+  "st_range_db": 2.6,
+  "crest_db": 13.9,
+  "onsets_min": 0.0,
+  "fg_db": 2.5,
+  "loud_db": -24.7
+ },
+ "w_bora_grass": {
+  "st_range_db": 6.8,
+  "crest_db": 15.0,
+  "onsets_min": 0.0,
+  "fg_db": 4.6,
+  "loud_db": -22.1
+ },
+ "w_bridge_wind": {
+  "st_range_db": 7.5,
+  "crest_db": 22.7,
+  "onsets_min": 0.0,
+  "fg_db": 10.3,
+  "loud_db": -23.6
+ },
+ "w_desert_canyon": {
+  "st_range_db": 13.8,
+  "crest_db": 22.8,
+  "onsets_min": 24.0,
+  "fg_db": 13.1,
+  "loud_db": -27.6
+ },
+ "w_desert_ollie": {
+  "st_range_db": 8.4,
+  "crest_db": 17.5,
+  "onsets_min": 1.5,
+  "fg_db": 8.6,
+  "loud_db": -21.1
+ },
+ "w_desert_sa": {
+  "st_range_db": 4.1,
+  "crest_db": 13.9,
+  "onsets_min": 0.0,
+  "fg_db": 3.6,
+  "loud_db": -20.8
+ },
+ "w_door_gap": {
+  "st_range_db": 7.0,
+  "crest_db": 15.2,
+  "onsets_min": 4.5,
+  "fg_db": 4.3,
+  "loud_db": -23.7
+ },
+ "w_dovrefjell": {
+  "st_range_db": 12.3,
+  "crest_db": 19.4,
+  "onsets_min": 1.5,
+  "fg_db": 10.3,
+  "loud_db": -24.6
+ },
+ "w_eye_storm": {
+  "st_range_db": 2.6,
+  "crest_db": 14.7,
+  "onsets_min": 0.0,
+  "fg_db": 3.9,
+  "loud_db": -25.9
+ },
+ "w_flute_wind": {
+  "st_range_db": 5.6,
+  "crest_db": 18.7,
+  "onsets_min": 0.0,
+  "fg_db": 9.3,
+  "loud_db": -23.0
+ },
+ "w_forest_cold_alt": {
+  "st_range_db": 9.9,
+  "crest_db": 15.8,
+  "onsets_min": 0.0,
+  "fg_db": 4.5,
+  "loud_db": -25.3
+ },
+ "w_galactic": {
+  "st_range_db": 5.0,
+  "crest_db": 12.7,
+  "onsets_min": 0.0,
+  "fg_db": 5.0,
+  "loud_db": -28.7
+ },
+ "w_harsh_mtn": {
+  "st_range_db": 6.0,
+  "crest_db": 18.0,
+  "onsets_min": 0.0,
+  "fg_db": 7.7,
+  "loud_db": -25.0
+ },
+ "w_heavy_fienup": {
+  "st_range_db": 9.5,
+  "crest_db": 19.0,
+  "onsets_min": 0.0,
+  "fg_db": 10.0,
+  "loud_db": -25.0
+ },
+ "w_howl_int": {
+  "st_range_db": 5.8,
+  "crest_db": 14.7,
+  "onsets_min": 2.0,
+  "fg_db": 6.1,
+  "loud_db": -21.8
+ },
+ "w_hurricane_wires": {
+  "st_range_db": 5.5,
+  "crest_db": 16.3,
+  "onsets_min": 0.0,
+  "fg_db": 4.6,
+  "loud_db": -24.9
+ },
+ "w_ice_drift": {
+  "st_range_db": 8.3,
+  "crest_db": 16.9,
+  "onsets_min": 0.0,
+  "fg_db": 5.1,
+  "loud_db": -22.3
+ },
+ "w_ice_stream": {
+  "st_range_db": 10.5,
+  "crest_db": 37.4,
+  "onsets_min": 20.8,
+  "fg_db": 12.4,
+  "loud_db": -36.1
+ },
+ "w_jupiter": {
+  "st_range_db": 3.2,
+  "crest_db": 12.9,
+  "onsets_min": 0.0,
+  "fg_db": 3.9,
+  "loud_db": -21.9
+ },
+ "w_lookout_snow_birds": {
+  "st_range_db": 9.7,
+  "crest_db": 17.6,
+  "onsets_min": 0.0,
+  "fg_db": 11.1,
+  "loud_db": -22.4
+ },
+ "w_morocco_desert_camp": {
+  "st_range_db": 5.2,
+  "crest_db": 18.6,
+  "onsets_min": 0.0,
+  "fg_db": 6.8,
+  "loud_db": -26.9
+ },
+ "w_mountainside_birds": {
+  "st_range_db": 14.0,
+  "crest_db": 18.0,
+  "onsets_min": 10.5,
+  "fg_db": 9.9,
+  "loud_db": -23.3
+ },
+ "w_mtn_slope_hood": {
+  "st_range_db": 7.2,
+  "crest_db": 15.6,
+  "onsets_min": 0.0,
+  "fg_db": 6.4,
+  "loud_db": -17.3
+ },
+ "w_rooftop_soft": {
+  "st_range_db": 6.5,
+  "crest_db": 19.1,
+  "onsets_min": 0.0,
+  "fg_db": 8.2,
+  "loud_db": -21.7
+ },
+ "w_seal_howl": {
+  "st_range_db": 7.5,
+  "crest_db": 17.5,
+  "onsets_min": 0.0,
+  "fg_db": 9.5,
+  "loud_db": -22.2
+ },
+ "w_snow_gusts": {
+  "st_range_db": 13.2,
+  "crest_db": 20.9,
+  "onsets_min": 1.5,
+  "fg_db": 16.2,
+  "loud_db": -21.9
+ },
+ "w_soft_whistle": {
+  "st_range_db": 13.7,
+  "crest_db": 20.7,
+  "onsets_min": 9.0,
+  "fg_db": 13.5,
+  "loud_db": -23.0
+ },
+ "w_summer_mtn": {
+  "st_range_db": 3.9,
+  "crest_db": 23.7,
+  "onsets_min": 3.0,
+  "fg_db": 5.2,
+  "loud_db": -28.0
+ },
+ "w_velebit": {
+  "st_range_db": 9.5,
+  "crest_db": 25.4,
+  "onsets_min": 3.0,
+  "fg_db": 13.9,
+  "loud_db": -26.0
+ },
+ "w_venus": {
+  "st_range_db": 1.7,
+  "crest_db": 13.8,
+  "onsets_min": 0.0,
+  "fg_db": 2.7,
+  "loud_db": -24.7
+ },
+ "w_wind_swells": {
+  "st_range_db": 6.1,
+  "crest_db": 17.2,
+  "onsets_min": 0.0,
+  "fg_db": 5.6,
+  "loud_db": -23.1
+ },
+ "w_window_whistle": {
+  "st_range_db": 5.8,
+  "crest_db": 18.3,
+  "onsets_min": 1.5,
+  "fg_db": 10.5,
+  "loud_db": -24.2
+ },
+ "w_winter_grass": {
+  "st_range_db": 13.0,
+  "crest_db": 26.4,
+  "onsets_min": 10.5,
+  "fg_db": 17.4,
+  "loud_db": -25.3
+ },
+ "w_wire_fence19": {
+  "st_range_db": 2.9,
+  "crest_db": 12.9,
+  "onsets_min": 0.0,
+  "fg_db": 4.0,
+  "loud_db": -24.5
+ },
+ "wx_ashfall_1": {
+  "st_range_db": 8.7,
+  "crest_db": 17.6,
+  "onsets_min": 38.0,
+  "fg_db": 15.3,
+  "loud_db": -22.6
+ },
+ "wx_ashfall_2": {
+  "st_range_db": 0.2,
+  "crest_db": 16.2,
+  "onsets_min": 0.0,
+  "fg_db": 0.4,
+  "loud_db": -26.2
+ },
+ "wx_cold_2": {
+  "st_range_db": 166.6,
+  "crest_db": 20.5,
+  "onsets_min": 24.0,
+  "fg_db": 17.9,
+  "loud_db": -19.2
+ },
+ "wx_dusty_1": {
+  "st_range_db": 3.6,
+  "crest_db": 20.4,
+  "onsets_min": 0.0,
+  "fg_db": 3.5,
+  "loud_db": -28.4
+ },
+ "wx_dusty_2": {
+  "st_range_db": 4.7,
+  "crest_db": 20.8,
+  "onsets_min": 0.0,
+  "fg_db": 4.9,
+  "loud_db": -28.4
+ },
+ "wx_fog_2": {
+  "st_range_db": 2.6,
+  "crest_db": 14.2,
+  "onsets_min": 0.0,
+  "fg_db": 3.2,
+  "loud_db": -24.4
+ },
+ "wx_gloom_1": {
+  "st_range_db": 1.7,
+  "crest_db": 12.9,
+  "onsets_min": 0.0,
+  "fg_db": 2.6,
+  "loud_db": -25.7
+ },
+ "wx_gloom_2": {
+  "st_range_db": 13.8,
+  "crest_db": 19.4,
+  "onsets_min": 0.0,
+  "fg_db": 14.0,
+  "loud_db": -21.7
+ },
+ "wx_rain_2": {
+  "st_range_db": 1.8,
+  "crest_db": 20.4,
+  "onsets_min": 0.0,
+  "fg_db": 1.1,
+  "loud_db": -29.0
+ },
+ "wx_sandstorm_1": {
+  "st_range_db": 3.7,
+  "crest_db": 14.4,
+  "onsets_min": 0.0,
+  "fg_db": 5.3,
+  "loud_db": -17.8
+ },
+ "wx_sandstorm_2": {
+  "st_range_db": 3.4,
+  "crest_db": 13.6,
+  "onsets_min": 0.0,
+  "fg_db": 3.0,
+  "loud_db": -24.0
+ },
+ "wx_smoky_1": {
+  "st_range_db": 3.2,
+  "crest_db": 17.9,
+  "onsets_min": 0.0,
+  "fg_db": 3.0,
+  "loud_db": -20.9
+ },
+ "wx_smoky_2": {
+  "st_range_db": 17.5,
+  "crest_db": 36.1,
+  "onsets_min": 88.0,
+  "fg_db": 21.1,
+  "loud_db": -44.6
+ },
+ "wx_snowfall_2": {
+  "st_range_db": 12.2,
+  "crest_db": 17.9,
+  "onsets_min": 6.0,
+  "fg_db": 11.0,
+  "loud_db": -18.3
+ },
+ "wx_storm_2": {
+  "st_range_db": 8.1,
+  "crest_db": 18.8,
+  "onsets_min": 0.0,
+  "fg_db": 10.3,
+  "loud_db": -23.8
+ },
+ "x_campfire_ivo": {
+  "st_range_db": 8.8,
+  "crest_db": 25.1,
+  "onsets_min": 4.5,
+  "fg_db": 10.1,
+  "loud_db": -23.3
+ },
+ "x_campfire_sc": {
+  "st_range_db": 2.2,
+  "crest_db": 34.6,
+  "onsets_min": 46.5,
+  "fg_db": 7.0,
+  "loud_db": -34.4
+ },
+ "x_lava_windy": {
+  "st_range_db": 14.4,
+  "crest_db": 19.1,
+  "onsets_min": 15.0,
+  "fg_db": 13.8,
+  "loud_db": -19.5
+ },
+ "x_mongolia_camp": {
+  "st_range_db": 8.3,
+  "crest_db": 24.7,
+  "onsets_min": 34.5,
+  "fg_db": 15.9,
+  "loud_db": -25.4
+ },
+ "x_smithy_bellows": {
+  "st_range_db": 3.9,
+  "crest_db": 18.0,
+  "onsets_min": 3.0,
+  "fg_db": 3.7,
+  "loud_db": -23.8
+ },
+ "x_volcano_eth": {
+  "st_range_db": 5.9,
+  "crest_db": 19.1,
+  "onsets_min": 0.0,
+  "fg_db": 7.4,
+  "loud_db": -21.2
+ },
+ "x_witch_cauldron": {
+  "st_range_db": 3.0,
+  "crest_db": 33.2,
+  "onsets_min": 10.5,
+  "fg_db": 7.7,
+  "loud_db": -32.6
+ },
+ "x_woodstove": {
+  "st_range_db": 17.5,
+  "crest_db": 36.1,
+  "onsets_min": 88.0,
+  "fg_db": 21.1,
+  "loud_db": -44.6
+ },
+ "c_airy_cavern": {
+  "st_range_db": 1.9,
+  "crest_db": 13.0,
+  "onsets_min": 0.0,
+  "fg_db": 1.8,
+  "loud_db": -25.7
+ },
+ "d_dark_pulse": {
+  "st_range_db": 3.3,
+  "crest_db": 14.9,
+  "onsets_min": 0.0,
+  "fg_db": 5.8,
+  "loud_db": -24.8
+ },
+ "d_pulsating_metal": {
+  "st_range_db": 5.3,
+  "crest_db": 12.2,
+  "onsets_min": 0.0,
+  "fg_db": 7.5,
+  "loud_db": -23.1
+ },
+ "d_space03": {
+  "st_range_db": 2.8,
+  "crest_db": 14.0,
+  "onsets_min": 0.0,
+  "fg_db": 6.2,
+  "loud_db": -24.5
+ },
+ "d_space24": {
+  "st_range_db": 14.8,
+  "crest_db": 13.4,
+  "onsets_min": 6.0,
+  "fg_db": 5.0,
+  "loud_db": -25.1
+ },
+ "f_cattails": {
+  "st_range_db": 7.2,
+  "crest_db": 17.7,
+  "onsets_min": 0.0,
+  "fg_db": 6.8,
+  "loud_db": -26.1
+ },
+ "f_crickets_owls": {
+  "st_range_db": 23.9,
+  "crest_db": 24.0,
+  "onsets_min": 25.5,
+  "fg_db": 8.8,
+  "loud_db": -32.5
+ },
+ "f_hz_treeline": {
+  "st_range_db": 2.8,
+  "crest_db": 16.1,
+  "onsets_min": 0.0,
+  "fg_db": 2.2,
+  "loud_db": -28.0
+ },
+ "f_ivo_pines": {
+  "st_range_db": 6.3,
+  "crest_db": 16.2,
+  "onsets_min": 0.0,
+  "fg_db": 6.0,
+  "loud_db": -30.9
+ },
+ "f_seaside_forest": {
+  "st_range_db": 7.2,
+  "crest_db": 21.6,
+  "onsets_min": 63.0,
+  "fg_db": 15.6,
+  "loud_db": -30.9
+ },
+ "f_wind_forest": {
+  "st_range_db": 6.6,
+  "crest_db": 16.8,
+  "onsets_min": 0.0,
+  "fg_db": 6.0,
+  "loud_db": -25.4
+ },
+ "i_boilerroom": {
+  "st_range_db": 3.1,
+  "crest_db": 13.7,
+  "onsets_min": 1.5,
+  "fg_db": 6.9,
+  "loud_db": -17.7
+ },
+ "m_crickets_gusts": {
+  "st_range_db": 18.3,
+  "crest_db": 21.4,
+  "onsets_min": 22.5,
+  "fg_db": 19.7,
+  "loud_db": -21.5
+ },
+ "m_crickets_lime": {
+  "st_range_db": 7.7,
+  "crest_db": 23.0,
+  "onsets_min": 9.0,
+  "fg_db": 11.3,
+  "loud_db": -26.6
+ },
+ "r_alpine": {
+  "st_range_db": 0.6,
+  "crest_db": 16.2,
+  "onsets_min": 0.0,
+  "fg_db": 1.0,
+  "loud_db": -25.7
+ },
+ "r_tennessee": {
+  "st_range_db": 11.9,
+  "crest_db": 26.4,
+  "onsets_min": 9.0,
+  "fg_db": 13.6,
+  "loud_db": -27.6
+ },
+ "s_beach_calm_close": {
+  "st_range_db": 7.2,
+  "crest_db": 20.5,
+  "onsets_min": 3.0,
+  "fg_db": 9.5,
+  "loud_db": -24.3
+ },
+ "s_shoreline_wide": {
+  "st_range_db": 3.1,
+  "crest_db": 15.6,
+  "onsets_min": 0.0,
+  "fg_db": 4.4,
+  "loud_db": -24.0
+ },
+ "s_soft_cliffs": {
+  "st_range_db": 8.2,
+  "crest_db": 15.8,
+  "onsets_min": 0.0,
+  "fg_db": 5.5,
+  "loud_db": -24.3
+ },
+ "w_highlands": {
+  "st_range_db": 2.6,
+  "crest_db": 15.7,
+  "onsets_min": 0.0,
+  "fg_db": 3.8,
+  "loud_db": -25.5
+ },
+ "w_sheltered": {
+  "st_range_db": 8.4,
+  "crest_db": 18.4,
+  "onsets_min": 0.0,
+  "fg_db": 9.0,
+  "loud_db": -21.5
+ },
+ "x_fire_loop": {
+  "st_range_db": 5.0,
+  "crest_db": 19.9,
+  "onsets_min": 0.0,
+  "fg_db": 3.0,
+  "loud_db": -23.0
+ }
+}

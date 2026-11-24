@@ -9,7 +9,7 @@ LIMIT = 15 * 1024 * 1024
 SECTIONS = [
     ('fight', 'Fights', 'Hits by material, with a tier layer under them; swings, shots, casts by element, statuses, kills, cries and the boss.'),
     ('check', 'Checks', 'The skill check at a curio: the step up, the roll, pass or fail, and what it opens and drops.'),
-    ('walk', 'Walk and world', 'Footsteps by ground, the ambience loop of each location type, the weather over it, and fire.'),
+    ('walk', 'Walk and world', 'Footsteps by ground, rustle, the fire loop and the thunder roll. Place and weather beds live in ambience.json.'),
     ('home', 'The board and home', 'Sending a squad out and bringing it home.'),
     ('ui', 'The UI', 'The interface everywhere else.'),
 ]
@@ -172,7 +172,7 @@ footer { margin-top: 32px; color: var(--muted); font-size: 13px; }
   <nav>%NAV%</nav>
 </div></header>
 <main class="wrap">
-<p class="intro">Each button plays one take, with a random pitch and volume picked inside that sound's range, as the game would play it, so the same button sounds a little different every press. Loops keep going until you press them again or Stop all. Every one-shot is normalized to about the same loudness; the volume range is its place in the mix. Round 4: rows marked <b>new: pick one</b> carry candidates A to E, picked by measuring the audio (length, attack, loudness, tone, brightness); numbered takes are the ones you kept.</p>
+<p class="intro">The final sound effects: one take per event. Each press plays it with a random pitch and volume inside its range, as the game would. Every one-shot is normalized to about the same loudness; the volume range is its place in the mix.</p>
 %BODY%
 <footer>E-0405. Picked by file name and length only; nobody listened before this page. Licenses: Kenney packs CC0 1.0; Sonniss #GameAudioGDC bundles (2015-2024, 2026) royalty-free for commercial use, no attribution required.</footer>
 </main>

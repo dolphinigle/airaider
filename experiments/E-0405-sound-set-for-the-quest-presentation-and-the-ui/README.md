@@ -2,10 +2,10 @@
 id: E-0405
 title: The sound set for the quest presentation and the UI, from the free packs, on a sound board
 date: 2026-11-24
-status: running
+status: done
 type: lab
 question: Does a set of about 70 files from the free packs (Kenney CC0, Sonniss GDC bundles) cover every presentation and UI event?
-verdict:
+verdict: "Yes: 75 sound effects (one take each) and one steady bed for each of the 230 LOCATIONs plus one loop per weather kind, all from the free packs, cover the presentation and the UI; the designer chose by listening, then left the last picks and the ambience to Claude (D-1103 points 294-304)"
 decisions: []
 commit:
 ---
@@ -33,6 +33,70 @@ What would change our minds: the designer hears that the free packs miss whole f
 - **Round 4 (D-1103 point 296), measured picks:** `r4_analyze.py` name-shortlists the one-shot library (`/home/irvan/airaider-assets/sound/sonniss-lib/`, 2,206 WAVs), the 2026 bundle, the round-2 extracts and Kenney (725 files across the six events) and measures each from one ffmpeg decode: trimmed length, attack (onset to peak), loudness (max 400 ms RMS, dBFS), spectral flatness (0 tonal, 1 noise), centroid (brightness), low share (energy under 200 Hz), tail share (energy after 0.3 s), centroid and dominant-pitch trends (second half / first half). `r4_peak.py` measures bomb and storm cuts from the loudest moment (the crack's centroid, the body's low share, and a buzz index: max / mean of the first 300 ms spectrum, high for a narrow tonal buzz). The candidates were chosen from the files passing each event's rule, then built through `picks.py` / `build.py` like every take; `r4_final.py` re-measures the files as built (`r4_final.json`).
 
 ## Result
+
+### Final set: round 4 settled, round 5 ambience (D-1103 points 301-304)
+
+**The sound effects (point 304 and after).** The designer, verbatim: "no need tick rows." then "you just pick i think ill trust u", and later "pick one each then done." and "no need final listen page. the only ones i need are the sound effect. for ambience i trust u".
+
+So the set is now **one take per event: 75 files for 75 events**. `board.html` (1.8 MB) lists them, with no candidate badges. The changes:
+- **Round-4 candidates.** Claude's measured picks stand, with no swaps: hit-big A, bomb C, cast-storm A, fail C, and A for each loot tier.
+  - The numbers gave no runner-up a clear case over its pick.
+  - The round-4 table above records what each pick beat.
+- **Cries.**
+  - cry-man and cry-woman keep their candidate B: the Gamemaster battle shout (0.88 s) and attack (0.60 s). These are one adult voice each, quick to the peak and not anime. They replace the anime takes.
+  - cry-monster keeps take 1, the orc attack, as the most general.
+- **Other events that had two or three takes** keep take 1:
+  - hit-flesh: the medium punch. The heavy one overlaps hit-big.
+  - hit-jelly: the blood squelch. The sci-fi liquid hit is dropped.
+  - swing-light, step-dirt, step-stone: take 1.
+  - shot-bow: the arrow landing.
+  - kill: the blow, the "Enemy Death" blast.
+- **The round-1 ambience and weather loops leave `sounds.json`** (amb-* and wx-rain, wx-wind, wx-fog, wx-snow, and the wx-storm loop). Place and weather beds now live in `ambience.json`. The storm's thunder roll stays as an effect, renamed `thunder`. The fire loop stays.
+- **Licences:** 32 Kenney (CC0), 33 Sonniss 2026, and 10 from the Sonniss bundles of 2015-2023.
+
+**The weather (point 301).** One loop per kind, as the designer picked:
+
+| Kind | Take | Source |
+|---|---|---|
+| rain | 2 | Soundopolis Rain Medium (2015) |
+| storm | 2 | Mechanical Wave Heavy Wind Thunder Rain (2015) |
+| fog | 2 | aXLsound Scottish Highlands air tone (2020) |
+| gloom | 1 | Bottle Rocket Drone Horror Swirling Wind (2016) |
+| snowfall | 2 | Borys Peter wind winter open space (2019) |
+| cold | 2 | 344 Audio Strong Wind Gusts Arctic (2023) |
+| sandstorm | 2 | Soundrangers wind desert (2018) |
+| ashfall | 1 | Gregor Quendel Designed Fire Winds (2018). Claude's choice: ash falls dry, and the 2020 take reads as rain. |
+| dusty | 1 | Systematic Sound field wheat dry sizzle (2024) |
+| smoky | 2 | UberDuo woodstove (2024) |
+
+Each is `picked/amb/<kind>/1.ogg` at -24 LUFS. The other takes are deleted.
+
+**The places (point 302).** The designer, verbatim: "i think you should pick the sounds actually. in general, prefer background sounds thats like ambience. for example, vampires wood creek is way too loud." Then: "you can use the same sound for multiple locations if needed".
+
+- **The rule.** `amb_measure.py` measures every encoded bed:
+  - **short-term range:** the 95th minus the 10th percentile of 3 s RMS;
+  - **crest factor:** peak minus RMS;
+  - **onsets:** 50 ms frames at least 10 dB over the median of the second before them;
+  - **foreground prominence:** the loudest 400 ms minus the median 400 ms.
+
+  A bed passes at **range ≤ 6 dB, crest ≤ 24 dB, onsets ≤ 6 a minute and foreground ≤ 7 dB**, and must carry no voices, crowds or hammering by name.
+
+  The calibration case, the stronghold/vampires wood creek, fails three of the four: range 8.3 dB, crest 21.2 dB, 43.8 onsets a minute, foreground 9.3 dB. Of the 279 measured beds, 105 passed.
+- **The pick.** Each LOCATION gets **one bed**. Where one or both of its round-3 beds pass, it keeps the steadier: 64 kept their first bed and 73 their second. Where neither passed, the bed is a hand-picked passing replacement that fits the place: **93 LOCATIONs were replaced**.
+  - The replacements reuse proven steady beds, as the designer allowed. The most used are soft desert day ×8, hurricane wires ×7, blizzard ×7, the stone entrance-hall room tone ×7 and a quiet room tone ×6.
+  - 22 new candidates were fetched (0.81 GB) and measured. Five passed and serve 16 LOCATIONs: a constant treeline breeze, an airy cavern drone, a wide distant shoreline, the 2026 Norway highlands and the approved 2026 fire loop.
+  - Four LOCATIONs whose only passing round-3 bed was the tannery hammer were replaced as well. Hammering in front counts as an event.
+- **The result.** Across the 230 chosen beds: median range 2.6 dB (max 5.8), median crest 14.7 dB (max 23.7), median onsets 0 a minute (max 6), median foreground 3.6 dB (max 6.9). Every bed's numbers, and those of the round-3 beds it beat, are in `ambience.json`.
+- **The level.** Place beds are re-leveled to **-30 LUFS, 6 dB under the weather layer (-24 LUFS)**. That keeps the bed a background, lets the weather read on top, and leaves the one-shots (-16 LUFS) 14 dB clear. They were re-encoded from the round-3 loops, a second Vorbis q5 generation.
+- **The files.** `picked/amb` is now one `<location-dir>/1.ogg` per LOCATION and one `<kind>/1.ogg` per weather kind, hard links into `beds/` (100 place beds, 10 weather): 68 MB. 835 old files were deleted. `amb_r5.py` does all of it and rewrites `ambience.json`.
+- **Still weak, by fit rather than by steadiness:**
+  - Steady room tones stand in for halls, manors and dungeons. These are the modern stone entrance hall, a quiet flat, a UK bedroom, a basement, and the "torture chamber" tone with its light hum.
+  - The constructs' factory and machine-hall loops are modern.
+  - Village life is reduced to birdsong and goats (settlement/soldiers, settlement/slavers and settlement/ensorcelled-thralls get "rural background").
+  - Burning places use the designed fire loop.
+  - Many Wastes share two desert winds.
+  - Ruins in the open lean on wind beds.
+  - `amb-board.html` is stale: round 3's sample. No ambience page is needed now.
 
 ### Round 4: candidates picked by measuring the audio (D-1103 point 296)
 
@@ -223,8 +287,13 @@ Loudness: long one-shots land at -16 LUFS; short transients (steps, clicks, tick
 
 ## Verdict
 
-Running: the designer's listen on the Quest Sound Board (https://claude.ai/artifact/KgcwReQzBf3sMGNfrhKf6L; `board.html` is gitignored, rebuilt by the two scripts) is the verdict.
+Done. The free packs cover every presentation and UI event:
+- 75 sound effects, one take each, settled by the designer's listens on the Quest Sound Board (https://claude.ai/artifact/KgcwReQzBf3sMGNfrhKf6L; `board.html` is gitignored, rebuilt by the two scripts) and Claude's measured picks;
+- one steady background bed per LOCATION;
+- one loop per weather kind.
+
+What failed was picking by file name alone. Twice the designer heard "weird" candidates (an electric arc that sounded like an error, a wood creek that was all foreground). What worked was measuring each file: attack, centroid, flatness and buzz for effects; short-term range, crest, onsets and foreground prominence for beds.
 
 ## Next
 
-The designer picks one of A to E in each "new" row of `board.html` and listens to `amb-board.html`. The unpicked candidates leave `picks.py`; a weak LOCATION bed is swapped in `amb_picks.py` and rebuilt; then the final set is recorded before the quest player wires `sounds.json` and `ambience.json` in.
+The quest player (presentation-plan.md, "The build", item 5) wires `sounds.json` (75 effects, one take each) and `ambience.json` (a place bed per LOCATION at -30 LUFS, a weather loop per kind at -24 LUFS) in. Weak fits (the modern room tones and machines, the village beds) can be swapped by editing `amb_r5.py`'s FALLBACK and re-running it.
