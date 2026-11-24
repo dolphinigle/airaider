@@ -65,6 +65,7 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
     <li><b>Images are not designed around particles</b> (point 229): a prompt describes the thing as it is, and the particles are added after, from the image, wherever it has a source. Many images have none.</li>
     <li><b>Three parts, one source file</b> (<code>docs/design/particles.js</code>): the <b>types</b> (each one code effect), the <b>read</b> (what Haiku is asked, and the code checks) and the <b>renderer</b>.</li>
     <li><b>The type list is the game's whole list</b> (point 236): every kind of source any room, curio, sprite or building will show. When an image needs a kind that isn't here, a type is added here, one row and one effect; there is never a second list.</li>
+    <li><b>Two kinds</b> (point 247): the <b>types</b> are sources in an image, found by the cheap model and saved with it. The <b>weather</b> is the quest's, drawn by code over the whole scene and never read; each kind falls only on the location types it lists, and it is dealt at random once per quest (clear half the time). An indoor room (its LOCATION file marks each room) shows the weather only through its windows.</li>
     <li><b>The effects on this page are stand-ins</b> (point 236): plain canvas 2D with additive glow, to judge placement and timing. <b>When the real game is built, the effects are rebuilt</b> at the proper particle system's quality (E-0397's WebGL mock: textured GPU particles, bloom, trails). <b>The system is kept:</b> the type list, the read and its prompt, the saved <code>.particles.json</code> sources, and the emitters interface.</li>
   </ul>
 </section>
@@ -80,9 +81,15 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
 </section>
 
 <section>
+  <div class="sec-head"><h2>The weather <span class="tag">decided</span></h2></div>
+  <div class="scroll"><table><thead><tr><th>Weather</th><th>The effect</th><th>Falls on</th></tr></thead><tbody id="weather"></tbody></table></div>
+  <p class="note">Clear is always allowed. Dealt at random once per quest: clear half the time, else one of the location type's kinds, evenly (<code>Particles.dealWeather</code>). Drawn by the stage's code; today's stand-ins (rain, fog) are on the Quest Slice page.</p>
+</section>
+
+<section>
   <div class="sec-head"><h2>The read: once per image <span class="tag">decided</span></h2></div>
   <ul class="rules">
-    <li><b>Always a cheap model</b> (point 233): Haiku now, about $0.0037 a read at API rates (measured); in the shipped game, the provider's cheapest vision model. Never the model that writes the quest texts, never a premium one.</li>
+    <li><b>Always a cheap model</b> (point 233): Haiku now, about $0.0013 a read (measured, the lean call: the image inline, no tools); in the shipped game, the provider's cheapest vision model. Never the model that writes the quest texts, never a premium one.</li>
     <li><b>Who:</b> Haiku, through the Claude CLI on the subscription (<code>node tools/particles-read.mjs &lt;kind&gt; &lt;image&gt;…</code>). It runs once, at import, and never while the game plays.</li>
     <li><b>How:</b> the image gets a labelled grid (lines every tenth, numbered 0-10, E-0396's method for reading points), and Haiku answers with JSON.</li>
     <li><b>The answer is saved beside the image</b> as <code>&lt;image&gt;.particles.json</code>: <code>{ sources: [{ type, x, y, w, h, color }] }</code>. x and y are the centre, w and h the size, all as fractions of the image.</li>
@@ -93,7 +100,9 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
         <li>a hex colour;</li>
         <li>a flame, ember or window must sit on a bright, warm pixel;</li>
         <li>a crystal or a mushroom on a bright, coloured one;</li>
-        <li>a point source never on a curio's empty background.</li>
+        <li>a point source never on a curio's empty background;</li>
+        <li>a glint on a bright shine (point 246);</li>
+        <li>an ambient room effect (fireflies, leaves, mist) never on a prop.</li>
       </ul>
       Added after the first trial, where Haiku put a flame on sunlit leaves. <span class="tag pro">Claude's</span></li>
   </ul>
@@ -104,8 +113,8 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
 <section>
   <div class="sec-head"><h2>Who uses it</h2></div>
   <div class="scroll"><table><thead><tr><th>Images</th><th>Status</th><th>Where</th></tr></thead><tbody>
-    <tr><td><b>Rooms</b> (the 220 LOCATIONS × 12)</td><td>the vertical slice: Bandits in the Wilderness</td><td>E-0398, the Quest Slice page</td></tr>
-    <tr><td><b>Curios</b>, unopened and opened</td><td>the vertical slice</td><td>E-0398 (point 231)</td></tr>
+    <tr><td><b>Rooms</b> (the 230 LOCATIONS × about 12)</td><td>all drawn and read (E-0398 v34)</td><td>E-0398, the Quest Slice page</td></tr>
+    <tr><td><b>Curios</b>, unopened and opened</td><td>all drawn; read once a sheet of four, mapped onto each cut</td><td>E-0398 (point 231)</td></tr>
     <tr><td><b>Merc and foe sprites</b></td><td>the frame anchors (grip, tip, origin, head) are read the same way; particles on sprites come with them</td><td>E-0396, points 192-196</td></tr>
     <tr><td><b>Battle effects</b></td><td>the shipped renderer (WebGL, bloom, trails)</td><td>E-0397, point 195</td></tr>
     <tr><td><b>Buildings</b></td><td>later, as needed</td><td>point 229</td></tr>
@@ -119,6 +128,7 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
   const T = Particles.TYPES;
   document.getElementById('types').innerHTML = Object.entries(T).map(([k, t]) =>
     `<tr><td><span class="sw" style="background:${t.color}"></span> <b>${k}</b></td><td>${t.glow ? 'yes' : 'no'}</td><td>${t.area ? 'area' : 'point'}</td><td>${t.sources}</td><td>${t.effect}</td></tr>`).join('');
+  document.getElementById('weather').innerHTML = Object.entries(Particles.WEATHER).map(([k, w]) => `<tr><td><b>${w.label}</b></td><td>${w.effect}</td><td>${w.where.join(', ')}</td></tr>`).join('');
   document.getElementById('prompt').textContent = Particles.READ_PROMPT('room background');
   // a little scene per type: a dark painted ground, the source drawn as a simple shape, the effect on top
   const SRC = {
@@ -131,6 +141,8 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
     drips: [{ x: .5, y: .12, w: .3, h: .02 }], spray: [{ x: .5, y: .72, w: .3, h: .08 }], bubbles: [{ x: .5, y: .8, w: .5, h: .08 }], snow: [{ x: .3, y: .25, w: .5, h: .15 }],
     shadow: [{ x: .5, y: .65, w: .3, h: .1 }], flock: [{ x: .5, y: .35, w: .8, h: .35 }],
     sleep: [{ x: .5, y: .5, w: .05, h: .05 }], breath: [{ x: .45, y: .55, w: .03, h: .03 }],
+    glint: [{ x: .5, y: .7, w: .4, h: .15 }], fumes: [{ x: .5, y: .72, w: .1, h: .05 }], swarm: [{ x: .5, y: .5, w: .12, h: .1 }],
+    blood: [{ x: .5, y: .3, w: .04, h: .02 }], debris: [{ x: .5, y: .1, w: .2, h: .02 }], haze: [{ x: .5, y: .6, w: .6, h: .2 }],
   };
   const grid = document.getElementById('tiles'), scenes = [];
   for (const k of Object.keys(T)) {
