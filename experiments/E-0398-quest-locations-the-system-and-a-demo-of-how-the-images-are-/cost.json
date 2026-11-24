@@ -87849,5 +87849,925 @@
    "total_tokens": 1758
   },
   "cost": 0.01301
+ },
+ {
+  "at": "2026-11-24T06:38:26.461Z",
+  "round": "bulk",
+  "tag": "waterside/inquisitors/sheet-gibbet-on-a-rotten-post",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 483,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 483
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1111
+  },
+  "cost": 0.01063
+ },
+ {
+  "at": "2026-11-24T06:38:26.470Z",
+  "round": "bulk",
+  "tag": "waterside/insects/sheet-coin-jar-in-a-burrow-mound",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 543,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 543
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1171
+  },
+  "cost": 0.01078
+ },
+ {
+  "at": "2026-11-24T06:38:26.483Z",
+  "round": "bulk",
+  "tag": "waterside/insects/sheet-iridescent-wing-case",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 548,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 548
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1176
+  },
+  "cost": 0.01079
+ },
+ {
+  "at": "2026-11-24T06:38:26.495Z",
+  "round": "bulk",
+  "tag": "waterside/insects/sheet-venom-milker-s-bench",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 531,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 531
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1159
+  },
+  "cost": 0.01075
+ },
+ {
+  "at": "2026-11-24T06:38:26.505Z",
+  "round": "bulk",
+  "tag": "waterside/insects/sheet-sand-flea-mound",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 539,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 539
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1167
+  },
+  "cost": 0.01077
+ },
+ {
+  "at": "2026-11-24T06:38:26.518Z",
+  "round": "bulk",
+  "tag": "waterside/insects/sheet-pheromone-soaked-log",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 547,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 547
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1175
+  },
+  "cost": 0.01079
+ },
+ {
+  "at": "2026-11-24T06:38:26.525Z",
+  "round": "bulk",
+  "tag": "waterside/insects/sheet-legs-under-a-fishing-net",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 474,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 474
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1102
+  },
+  "cost": 0.0106
+ },
+ {
+  "at": "2026-11-24T06:38:26.535Z",
+  "round": "bulk",
+  "tag": "waterside/plants/sheet-closed-lily-bud-with-gold",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 573,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 573
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1201
+  },
+  "cost": 0.01085
+ },
+ {
+  "at": "2026-11-24T06:38:26.546Z",
+  "round": "bulk",
+  "tag": "waterside/plants/sheet-giant-lotus-seed-head",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 522,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 522
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1150
+  },
+  "cost": 0.01073
+ },
+ {
+  "at": "2026-11-24T06:38:26.555Z",
+  "round": "bulk",
+  "tag": "waterside/plants/sheet-petal-bath-barrel",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 552,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 552
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1180
+  },
+  "cost": 0.0108
+ },
+ {
+  "at": "2026-11-24T06:38:26.563Z",
+  "round": "bulk",
+  "tag": "waterside/plants/sheet-barrow-of-scythes-and-billhooks",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 551,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 551
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1179
+  },
+  "cost": 0.0108
+ },
+ {
+  "at": "2026-11-24T06:38:26.587Z",
+  "round": "bulk",
+  "tag": "waterside/plants/sheet-lily-stem-screen",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 553,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 553
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1181
+  },
+  "cost": 0.0108
+ },
+ {
+  "at": "2026-11-24T06:38:26.596Z",
+  "round": "bulk",
+  "tag": "waterside/mermen/sheet-upturned-bell-of-coins",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 550,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 550
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1178
+  },
+  "cost": 0.0108
+ },
+ {
+  "at": "2026-11-24T06:38:26.604Z",
+  "round": "bulk",
+  "tag": "waterside/mermen/sheet-abalone-shell-heap",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 544,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 544
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1172
+  },
+  "cost": 0.01078
+ },
+ {
+  "at": "2026-11-24T06:38:26.611Z",
+  "round": "bulk",
+  "tag": "waterside/mermen/sheet-coral-shrine-offering",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 540,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 540
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1168
+  },
+  "cost": 0.01077
+ },
+ {
+  "at": "2026-11-24T06:38:26.618Z",
+  "round": "bulk",
+  "tag": "waterside/mermen/sheet-urchin-covered-rock",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 551,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 551
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1179
+  },
+  "cost": 0.0108
+ },
+ {
+  "at": "2026-11-24T06:38:26.629Z",
+  "round": "bulk",
+  "tag": "waterside/mermen/sheet-pufferfish-tub",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 548,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 548
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1176
+  },
+  "cost": 0.01079
+ },
+ {
+  "at": "2026-11-24T06:38:26.635Z",
+  "round": "bulk",
+  "tag": "waterside/mermen/sheet-octopus-in-an-amphora",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 479,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 479
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1107
+  },
+  "cost": 0.01062
+ },
+ {
+  "at": "2026-11-24T06:38:26.642Z",
+  "round": "bulk",
+  "tag": "waterside/beasts/sheet-mud-sunk-crock",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 553,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 553
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1181
+  },
+  "cost": 0.0108
+ },
+ {
+  "at": "2026-11-24T06:38:26.650Z",
+  "round": "bulk",
+  "tag": "waterside/beasts/sheet-crocodile-hide-on-a-frame",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 547,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 547
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1175
+  },
+  "cost": 0.01079
+ },
+ {
+  "at": "2026-11-24T06:38:26.657Z",
+  "round": "bulk",
+  "tag": "waterside/beasts/sheet-naturalist-s-folding-desk",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 564,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 564
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1192
+  },
+  "cost": 0.01083
+ },
+ {
+  "at": "2026-11-24T06:38:26.667Z",
+  "round": "bulk",
+  "tag": "waterside/beasts/sheet-beaver-gnawed-trunk",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 554,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 554
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1182
+  },
+  "cost": 0.01081
+ },
+ {
+  "at": "2026-11-24T06:38:26.673Z",
+  "round": "bulk",
+  "tag": "waterside/beasts/sheet-drowned-stag-in-a-net",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 549,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 549
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1177
+  },
+  "cost": 0.01079
+ },
+ {
+  "at": "2026-11-24T06:38:26.677Z",
+  "round": "bulk",
+  "tag": "waterside/beasts/sheet-crocodile-like-a-log",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 480,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 480
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1108
+  },
+  "cost": 0.01062
+ },
+ {
+  "at": "2026-11-24T06:38:26.684Z",
+  "round": "bulk",
+  "tag": "waterside/dragons/sheet-kobold-coin-barrel",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 555,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 555
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1183
+  },
+  "cost": 0.01081
+ },
+ {
+  "at": "2026-11-24T06:38:26.691Z",
+  "round": "bulk",
+  "tag": "waterside/dragons/sheet-dragon-tooth-in-a-hull-plank",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 544,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 544
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1172
+  },
+  "cost": 0.01078
+ },
+ {
+  "at": "2026-11-24T06:38:26.698Z",
+  "round": "bulk",
+  "tag": "waterside/dragons/sheet-smouldering-wreck-timbers",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 538,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 538
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1166
+  },
+  "cost": 0.01077
+ },
+ {
+  "at": "2026-11-24T06:38:26.706Z",
+  "round": "bulk",
+  "tag": "waterside/dragons/sheet-kobold-stew-pot",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 546,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 546
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1174
+  },
+  "cost": 0.01078
+ },
+ {
+  "at": "2026-11-24T06:38:26.711Z",
+  "round": "bulk",
+  "tag": "waterside/dragons/sheet-kobold-net-drop-frame",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 485,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 485
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1113
+  },
+  "cost": 0.01063
+ },
+ {
+  "at": "2026-11-24T06:38:26.718Z",
+  "round": "bulk",
+  "tag": "waterside/bandits/sheet-half-dug-sea-chest",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 550,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 550
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1178
+  },
+  "cost": 0.0108
+ },
+ {
+  "at": "2026-11-24T06:38:26.725Z",
+  "round": "bulk",
+  "tag": "waterside/bandits/sheet-stack-of-ebony-logs",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 544,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 544
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1172
+  },
+  "cost": 0.01078
+ },
+ {
+  "at": "2026-11-24T06:38:26.732Z",
+  "round": "bulk",
+  "tag": "waterside/bandits/sheet-turtle-soup-fire",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 554,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 554
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1182
+  },
+  "cost": 0.01081
+ },
+ {
+  "at": "2026-11-24T06:38:26.742Z",
+  "round": "bulk",
+  "tag": "waterside/bandits/sheet-cutlass-barrel",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 526,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 526
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1154
+  },
+  "cost": 0.01073
+ },
+ {
+  "at": "2026-11-24T06:38:26.749Z",
+  "round": "bulk",
+  "tag": "waterside/bandits/sheet-palisade-gate-with-a-ship-s-bell",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 562,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 562
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1190
+  },
+  "cost": 0.01082
+ },
+ {
+  "at": "2026-11-24T06:38:26.754Z",
+  "round": "bulk",
+  "tag": "waterside/unknown/sheet-money-belt-on-an-oar",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 555,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 555
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1183
+  },
+  "cost": 0.01081
+ },
+ {
+  "at": "2026-11-24T06:38:26.761Z",
+  "round": "bulk",
+  "tag": "waterside/unknown/sheet-mist-pearl-oyster-crate",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 536,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 536
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1164
+  },
+  "cost": 0.01076
+ },
+ {
+  "at": "2026-11-24T06:38:26.768Z",
+  "round": "bulk",
+  "tag": "waterside/unknown/sheet-fisher-s-tackle-box-of-charms",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 544,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 544
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1172
+  },
+  "cost": 0.01078
+ },
+ {
+  "at": "2026-11-24T06:38:26.775Z",
+  "round": "bulk",
+  "tag": "waterside/unknown/sheet-snarl-of-hooked-line",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 545,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 545
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1173
+  },
+  "cost": 0.01078
+ },
+ {
+  "at": "2026-11-24T06:38:26.781Z",
+  "round": "bulk",
+  "tag": "waterside/unknown/sheet-driftwood-watcher",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 561,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 561
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1189
+  },
+  "cost": 0.01082
+ },
+ {
+  "at": "2026-11-24T06:38:26.786Z",
+  "round": "bulk",
+  "tag": "waterside/unknown/sheet-something-in-the-lobster-keep",
+  "batch": "batch_6b0501e4f76c81908109d133898d7bbf",
+  "usage": {
+   "input_tokens": 474,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 474
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1102
+  },
+  "cost": 0.0106
+ },
+ {
+  "at": "2026-11-24T06:38:36.039Z",
+  "round": "bulk",
+  "tag": "waterside/demons/sheet-prisoner-by-the-scalding-tub",
+  "batch": "batch_6b0501e60580819085b3301facf0cc84",
+  "usage": {
+   "input_tokens": 1121,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 609
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1749
+  },
+  "cost": 0.01299
+ },
+ {
+  "at": "2026-11-24T06:38:36.048Z",
+  "round": "bulk",
+  "tag": "waterside/plants/sheet-sleeper-in-a-closing-lily",
+  "batch": "batch_6b0501e60580819085b3301facf0cc84",
+  "usage": {
+   "input_tokens": 1130,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 618
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1758
+  },
+  "cost": 0.01301
+ },
+ {
+  "at": "2026-11-24T06:38:36.055Z",
+  "round": "bulk",
+  "tag": "waterside/beasts/sheet-hunter-cornered-on-a-log-pile",
+  "batch": "batch_6b0501e60580819085b3301facf0cc84",
+  "usage": {
+   "input_tokens": 1130,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 618
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1758
+  },
+  "cost": 0.01301
+ },
+ {
+  "at": "2026-11-24T06:38:36.062Z",
+  "round": "bulk",
+  "tag": "waterside/dragons/sheet-merchant-s-jewel-case",
+  "batch": "batch_6b0501e60580819085b3301facf0cc84",
+  "usage": {
+   "input_tokens": 1105,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 593
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1733
+  },
+  "cost": 0.01295
+ },
+ {
+  "at": "2026-11-24T06:38:36.068Z",
+  "round": "bulk",
+  "tag": "waterside/bandits/sheet-pirate-fed-up-with-the-captain",
+  "batch": "batch_6b0501e60580819085b3301facf0cc84",
+  "usage": {
+   "input_tokens": 1137,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 625
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1765
+  },
+  "cost": 0.01303
+ },
+ {
+  "at": "2026-11-24T06:38:36.075Z",
+  "round": "bulk",
+  "tag": "waterside/unknown/sheet-clam-digger-frozen-in-fear",
+  "batch": "batch_6b0501e60580819085b3301facf0cc84",
+  "usage": {
+   "input_tokens": 1116,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 604
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1744
+  },
+  "cost": 0.01298
  }
 ]

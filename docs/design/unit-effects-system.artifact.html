@@ -401,7 +401,8 @@ fx.step(dt); fx.draw(ctx, box, { dark })           // as Particles.emitters
   <ul class="rules">
     <li><b>Sound.</b> Every recipe layer can name a sound cue, so the same five tables drive sound: a swing whoosh on the release, a launch twang or blast, the impact by element and material (a fire whump, a metal clang, a wet hit), a crit or weak sting, a stream's roar for its length, a status's arrival. The cues come from the free packs (point 192). Volume and pitch vary a little on each play so repeated hits don't sound identical.</li>
     <li><b>Game speed and skipping.</b> At 2× and 4× the beat's phases shrink with the clock, but the telegraph never drops below 90 ms and the impact always plays, so a fast fight still reads. Skip jumps to the result and plays no effects.</li>
-    <li><b>Skill checks at curios.</b> A merc's skill check at a curio plays its work frames as a work beat: the trail if its tool swings, the impact at the curio with the curio's material (a lock clicks, a crate splinters, a vein throws rock chips), then the curio's opened state with its own particles.</li>
+    <li><b>Every pose, everywhere it plays.</b> A pose's effects belong to the pose, not to a screen: the work frames play their trail and impact in the base's regular play (a merc at their job in town, the week report) as much as anywhere else, and the idle, walk and rest frames carry their effects on every screen that shows them (point 255).</li>
+    <li><b>Skill checks at curios</b> reuse that: a merc's skill check at a curio plays its work frames as a work beat: the trail if its tool swings, the impact at the curio with the curio's material (a lock clicks, a crate splinters, a vein throws rock chips), then the curio's opened state with its own particles.</li>
   </ul>
 </section>
 
