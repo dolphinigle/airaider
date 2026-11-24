@@ -155,10 +155,10 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
 
   // ---- minor consumptions the table ignores, kept small in the engine (designer: "wages and decay are also minor can ignore")
   // D-1112 (the designer: "the healing price goes up not linearly (but derived from the core wp table)"; "sacrifice early game ... so 1* can
-  // start at 20 gold"; "spread more evenly, ie more jags"): an injury's fee by star (1★ to 5★ in half stars) is the weekly quest's injury
-  // cap at these levels, 1★ the designer's 20 gold; a down deals the highest star whose fee is at most INJURY_CAP_SHARE x (1 - 1/mult) of
-  // the quest's whole reward (two thirds of a won quest's profit share: easy 29%, medium 33%, hard 37%, nightmare 40%; Claude's, accepted)
-  INJURY_LEVELS: [3, 5, 7, 10, 12, 14, 17, 19, 21],
+  // start at 20 gold"; D-1113: "just make them smooth ish"): an injury's fee by star (1★ to 5★ in half stars) runs geometric, one steady
+  // ratio a half star, from 1★ the designer's 20 gold to 5★ the weekly quest's injury cap at MAX_LEVEL; a down deals the highest star whose
+  // fee is at most INJURY_CAP_SHARE x (1 - 1/mult) of the quest's whole reward (two thirds of a won quest's profit share: easy 29%, medium
+  // 33%, hard 37%, nightmare 40%; Claude's, accepted)
   INJURY_FIRST: 20,
   INJURY_CAP_SHARE: 2 / 3,
   WAGE_SHARE: 0.1,                                           // wages take about this share of progress at the T2 middle level

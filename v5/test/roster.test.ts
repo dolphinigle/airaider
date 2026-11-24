@@ -248,7 +248,8 @@ describe('mercs.md checklist: injuries, dismissal, thralls', () => {
   it('D-1112: a down deals the highest star whose fee fits the difficulty\'s cap of the whole reward (1★ when none fits)', () => {
     expect(P.roster.injuryFee).toHaveLength(9);
     expect(dealtStar({ budget: 18, difficulty: 'easy' })).toBe(1);
-    expect(dealtStar({ budget: 113, difficulty: 'easy' })).toBe(1.5);
+    expect(dealtStar({ budget: 113, difficulty: 'easy' })).toBe(1);
+    expect(dealtStar({ budget: 135, difficulty: 'easy' })).toBe(1.5);
     expect(dealtStar({ budget: 6569, difficulty: 'nightmare' })).toBe(5);
     for (const d of ['easy', 'medium', 'hard', 'nightmare'] as const) for (const budget of [50, 400, 1500, 4000]) {
       const x = dealtStar({ budget, difficulty: d });

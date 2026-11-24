@@ -74,5 +74,5 @@ export function downText(m: Pick<Merc, 'injuries'>, star: number): string {
   return parts.join(', or ');
 }
 
-/** D-1112 (shown as data on the quest card): what one down costs on this quest: "a down: 3½★, 536 gold". */
+/** D-1112 (shown as data on the quest card): what one down costs on this quest: "a down: 3½★, 421 gold". */
 export const downCostText = (q: { budget: number; difficulty: Difficulty }): string => { const x = dealtStar(q); return `a down: ${injuryStarText(x)}, ${injuryFee(x)} gold`; };

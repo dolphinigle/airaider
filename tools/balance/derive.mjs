@@ -895,15 +895,17 @@ function deriveOnce(C) {
 
   // ---------------------------------------------------------- 13. what else reads a point of work or an old Morale point
   const mid2 = row(T.TIER_MID[1]);
-  const injuryFees = T.INJURY_LEVELS.map((L, i) => (i === 0 ? T.INJURY_FIRST : Math.floor(injuryCap(weeklyDiff(L)) * quest(weeklyDiff(L), L).budget * T.WP_TO_GOLD))); // floored: the anchor quest deals its star
+  // D-1113: geometric from 1★ INJURY_FIRST to 5★ the weekly quest's cap at MAX_LEVEL (floored: that quest deals 5★), one ratio a half star
+  const injuryTop = Math.floor(injuryCap(weeklyDiff(T.MAX_LEVEL)) * quest(weeklyDiff(T.MAX_LEVEL), T.MAX_LEVEL).budget * T.WP_TO_GOLD);
+  const injuryFees = Array.from({ length: 9 }, (_, i) => (i === 8 ? injuryTop : Math.floor(T.INJURY_FIRST * (injuryTop / T.INJURY_FIRST) ** (i / 8))));
   D.misc = {
     wagePerW, // section 2 (the thrall peg reads the wage): WAGE_SHARE of progress at the T2 middle level
     // training is progression: a Trainer's week buys what a purchase buys. A T2 tier step on a one-worker building pays back in
     // price / (step x base WP) weeks; a skill level (+1 base WP at the row's Effectiveness) is worth that many weeks of its gain
     trainPayback: D.priceWp[1] / (T.STEPS[6] * mid2.base), // D-1055: a skill level is +INCREMENT base WP (was +1 under the 1.0 increment)
     trainXpPerWp: r1(D.skillXpToNext[mid2.L] / ((D.priceWp[1] / (T.STEPS[6] * mid2.base)) * T.INCREMENT * (1 + mid2.eff))), traineeXp: r1(D.xpToNext[mid2.L] / ((D.priceWp[1] / (T.STEPS[6] * mid2.base)) * T.INCREMENT * (1 + mid2.eff))),
-    // D-1112: an injury's fee by star, the weekly quest's injury cap (INJURY_CAP_SHARE x (1 - 1/mult) of its whole reward) at INJURY_LEVELS,
-    // the weekly quest being its tier's difficulty (T1 easy .. T4 nightmare); 1★ INJURY_FIRST. `bill`: one down's fee (R95: a balanced quest
+    // D-1112, D-1113: an injury's fee by star, geometric from 1★ INJURY_FIRST to 5★ the weekly quest's injury cap (INJURY_CAP_SHARE x
+    // (1 - 1/mult) of its whole reward) at MAX_LEVEL, the weekly quest being its tier's difficulty (T1 easy .. T4 nightmare). `bill`: one down's fee (R95: a balanced quest
     // costs about one) as a share of the weekly quest's reward and of its won profit, Lv 1 to 21 (inside the quest's pay, as before)
     injuryFee: injuryFees,
     injuryBill: LEVELS.map(L => { const d = weeklyDiff(L), q = quest(d, L), gold = q.budget * T.WP_TO_GOLD, star = dealtStar(injuryFees, d, gold), fee = injuryFees[(star - 1) * 2]; return { L, d, star, fee, reward: Math.round(gold), ofReward: fee / gold, ofProfit: fee / (q.win * T.WP_TO_GOLD) }; }),

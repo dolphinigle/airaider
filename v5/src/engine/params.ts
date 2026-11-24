@@ -488,7 +488,7 @@ export const P = {
     // D-1112 (the designer: "the healing price goes up not linearly (but derived from the core wp table)"): an injury's fee (its value,
     // what a Patient bed charges, a healing potion's value) by its star, 1★ to 5★ in half stars: the weekly quest's injury cap at
     // Lv 3 / 5 / 7 / 10 / 12 / 14 / 17 / 19 / 21 (its tier's difficulty), floored, 1★ the designer's 20 gold (the early game sacrificed)
-    injuryFee: [20, 32, 122, 198, 402, 536, 1570, 2072, 2627] as number[], // balance-numbers.md "misc": the weekly quest's injury cap (injuryCapShare x (1 - 1/mult) x its reward) at T.INJURY_LEVELS (D-1112)
+    injuryFee: [20, 36, 67, 124, 229, 421, 775, 1427, 2627] as number[], // balance-numbers.md "misc": geometric from T.INJURY_FIRST to the weekly quest's injury cap (injuryCapShare x (1 - 1/mult) x its reward) at T.MAX_LEVEL (D-1112, D-1113)
     // D-1112: a down deals one fixed star: the highest whose fee is at most this x (1 - 1/mult) of the quest's whole reward (easy 29%, medium
     // 33%, hard 37%, nightmare 40%: two thirds of a won quest's profit share)
     injuryCapShare: 0.6666666666666666, // balance-numbers.md "misc": INJURY_CAP_SHARE (D-1112)
