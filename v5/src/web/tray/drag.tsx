@@ -11,6 +11,7 @@ import { unitById } from '../look';
 import { PortraitCard } from '../kit';
 import { dropKey, isSquadAt, planDrop, type DropAt, type Plan } from '../screens/jobdrag';
 import { dropMode, planAll, planSquad, planSquadClick, type DropMode } from './drops';
+import { sfx } from '../sound';
 
 export type HoldFrom = 'tray' | 'job' | 'squad';
 export interface Hold { unit: string; from: HoldFrom; drag: boolean }
@@ -89,7 +90,7 @@ export function TrayDragProvider({ s, act, toast, children }: {
       for (const c of p.steps) { const x = act(c.cmd); if (!x) break; r = x; if (!assigns || c.cmd.t === 'assign') said.push(...x.events); }
     }
     if (route.length && r) { const back = choices(r.state).find(c => c.cmd.t === 'back'); if (back) act(back.cmd); }
-    if (p && !p.ok) { toast([{ t: 'error', text: p.why }]); setRefused({ why: p.why, n: Date.now() }); } else toast(said);
+    if (p && !p.ok) { toast([{ t: 'error', text: p.why }]); setRefused({ why: p.why, n: Date.now() }); } else { sfx('drop'); toast(said); } // D-1118: a refusal's toast denies
   }, [act, toast]);
 
   // a drop reads the state as it is then (a drag's release runs in a closure from its start)
@@ -113,7 +114,7 @@ export function TrayDragProvider({ s, act, toast, children }: {
     const move = (ev: PointerEvent): void => {
       if (ev.pointerId !== id) return;
       if (!dragging && Math.hypot(ev.clientX - x0, ev.clientY - y0) < 6) return;
-      if (!dragging) { dragging = true; setHold({ unit, from, drag: true }); setRefused(null); }
+      if (!dragging) { dragging = true; setHold({ unit, from, drag: true }); setRefused(null); sfx('pick-up'); }
       pos.current = { x: ev.clientX, y: ev.clientY };
       if (ghost.current) ghost.current.style.transform = `translate(${ev.clientX}px, ${ev.clientY}px)`;
       const at = targetAt(ev.clientX, ev.clientY);
@@ -145,7 +146,7 @@ export function TrayDragProvider({ s, act, toast, children }: {
 
   const value = useMemo<TrayDrag>(() => ({
     hold, mode, plans, over, state, overWhy, refused: refused?.why ?? null, put, drop, grab, squadClick,
-    pick: (unit, from) => { setOver(null); setRefused(null); setHold(h => (h?.unit === unit ? null : { unit, from, drag: false })); },
+    pick: (unit, from) => { setOver(null); setRefused(null); if (hold?.unit !== unit) sfx('pick-up'); setHold(h => (h?.unit === unit ? null : { unit, from, drag: false })); },
   }), [hold, mode, plans, over, state, overWhy, refused, put, drop, grab, squadClick]);
 
   const m = hold?.drag ? unitById(s, hold.unit) : undefined;

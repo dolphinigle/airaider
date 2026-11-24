@@ -1,0 +1,94 @@
+// The audio player's pure parts (D-1118): the sound set as data (web/audio/table.ts) against E-0405's sounds.json and ambience.json,
+// the draws inside each event's ranges, the loops' levels and muffle, and the earlier synth names mapped onto the set.
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { describe, expect, it } from 'vitest';
+import { busOf, eventsOf, fileOf, isLoop, loopParams, MUFFLE, OPEN_HZ, pickIn, shotParams, sliderGain, SOUNDS, type Sfx } from '../src/web/audio/table';
+import { ambOf, wxOf, HIT_SOUND } from '../src/web/stage/sound';
+import { LOCATIONS } from '../src/engine/data/locations';
+
+const E = join(__dirname, '..', '..', 'experiments', 'E-0405-sound-set-for-the-quest-presentation-and-the-ui');
+interface Row { event: string; file: string; loop: boolean; vary: { pitch: [number, number]; volume: [number, number] } }
+const rows = JSON.parse(readFileSync(join(E, 'sounds.json'), 'utf8')) as Row[];
+const amb = JSON.parse(readFileSync(join(E, 'ambience.json'), 'utf8')) as { locations: Record<string, { file: string }>; weather: Record<string, { file: string }> };
+const fixed = (...rs: number[]) => { let i = 0; return () => rs[i++ % rs.length]!; };
+
+describe('the sound table', () => {
+  it('is sounds.json, one take an event (scripts/port-sounds.mjs is current)', () => {
+    expect(Object.keys(SOUNDS).sort()).toEqual(rows.map(r => r.event).sort());
+    for (const r of rows) {
+      const t = SOUNDS[r.event]!;
+      expect(t.file).toBe(r.file);
+      expect(fileOf(r.event)).toBe(r.file);
+      expect(t.pitch).toEqual(r.vary.pitch);
+      expect(t.volume).toEqual(r.vary.volume);
+      expect(isLoop(r.event)).toBe(r.loop);
+    }
+  });
+  it('finds each LOCATION bed and each weather loop as ambience.json names them', () => {
+    for (const [dir, l] of Object.entries(amb.locations)) expect(fileOf(ambOf(dir))).toBe(l.file);
+    for (const [kind, w] of Object.entries(amb.weather)) expect(fileOf(wxOf(kind)!)).toBe(w.file);
+    for (const l of LOCATIONS) expect(fileOf(ambOf(l.dir))).toBe(amb.locations[l.dir]!.file);
+    expect(wxOf('clear')).toBeUndefined();
+    expect(fileOf('wx:clear')).toBeNull();
+    expect(fileOf('nothing')).toBeNull();
+    expect(busOf(ambOf('wilderness/greenskins'))).toBe('ambience');
+    expect(busOf('fire')).toBe('ambience');
+    expect(busOf('hit-flesh')).toBe('effects');
+  });
+  it('has a take for every hit material the stage names', () => {
+    for (const n of Object.values(HIT_SOUND)) expect(SOUNDS[n]).toBeTruthy();
+  });
+});
+
+describe('the draws', () => {
+  it('picks inside a range, clamped', () => {
+    expect(pickIn([0.9, 1.1], 0)).toBeCloseTo(0.9);
+    expect(pickIn([0.9, 1.1], 1)).toBeCloseTo(1.1);
+    expect(pickIn([0.9, 1.1], 0.5)).toBeCloseTo(1.0);
+    expect(pickIn([0.9, 1.1], 7)).toBeCloseTo(1.1);
+    expect(pickIn([0.9, 1.1], -1)).toBeCloseTo(0.9);
+  });
+  it('draws a one-shot pitch and volume inside its event range, for every event', () => {
+    for (const r of rows.filter(x => !x.loop)) for (const k of [0, 0.37, 0.999]) {
+      const p = shotParams({ name: r.event }, fixed(k))!;
+      expect(p.rate).toBeGreaterThanOrEqual(r.vary.pitch[0] - 1e-9); expect(p.rate).toBeLessThanOrEqual(r.vary.pitch[1] + 1e-9);
+      expect(p.gain).toBeGreaterThanOrEqual(r.vary.volume[0] - 1e-9); expect(p.gain).toBeLessThanOrEqual(r.vary.volume[1] + 1e-9);
+      expect(p.lowpassHz).toBeNull();
+      expect(p.file).toBe(r.file);
+    }
+  });
+  it('takes the cue volume and muffles indoors', () => {
+    const open = shotParams({ name: 'thunder' }, fixed(0.5))!, half = shotParams({ name: 'thunder', volume: 0.5 }, fixed(0.5))!, inside = shotParams({ name: 'thunder', muffled: true }, fixed(0.5))!;
+    expect(half.gain).toBeCloseTo(open.gain * 0.5);
+    expect(inside.gain).toBeCloseTo(open.gain * MUFFLE.gain);
+    expect(inside.lowpassHz).toBe(MUFFLE.lowpassHz);
+    expect(shotParams({ name: 'nothing' })).toBeNull();
+  });
+  it('plays the beds and weather at their files\' own levels, the fire loop at its middle, muffled weather lower', () => {
+    expect(loopParams({ name: ambOf('wilderness/greenskins') })).toMatchObject({ gain: 1, lowpassHz: OPEN_HZ, bus: 'ambience' });
+    expect(loopParams({ name: 'wx:rain' })).toMatchObject({ gain: 1, lowpassHz: OPEN_HZ });
+    expect(loopParams({ name: 'wx:rain', muffled: true })).toMatchObject({ gain: MUFFLE.gain, lowpassHz: MUFFLE.lowpassHz });
+    expect(loopParams({ name: 'fire' })!.gain).toBeCloseTo(0.55);
+    expect(loopParams({ name: 'hit-flesh' })).toBeNull();
+  });
+  it('maps a slider on a squared curve', () => {
+    expect(sliderGain(0)).toBe(0); expect(sliderGain(1)).toBe(1); expect(sliderGain(0.5)).toBeCloseTo(0.25); expect(sliderGain(2)).toBe(1);
+  });
+});
+
+describe('the earlier synth names', () => {
+  const OLD: Sfx[] = ['click', 'hover', 'arm', 'deny', 'swing', 'hit', 'crit', 'miss', 'coins', 'coin', 'heal', 'shield', 'statusBad', 'statusGood',
+    'deathsDoor', 'death', 'turn', 'round', 'win', 'loss', 'success', 'failure', 'levelUp'];
+  it('each plays takes of the set (turn none)', () => {
+    for (const n of OLD) { const es = eventsOf(n); expect(es.length).toBe(n === 'turn' ? 0 : n === 'hit' ? 2 : 1); for (const e of es) expect(SOUNDS[e]).toBeTruthy(); }
+  });
+  it('tiers a hit by its share of HP and coins by count', () => {
+    expect(eventsOf('hit', { k: 0.1 })).toEqual(['hit-flesh', 'hit-small']);
+    expect(eventsOf('hit', { k: 0.3 })).toEqual(['hit-flesh', 'hit-medium']);
+    expect(eventsOf('hit', { k: 0.6 })).toEqual(['hit-flesh', 'hit-big']);
+    expect(eventsOf('coins', { n: 2 })).toEqual(['coins-few']);
+    expect(eventsOf('coins', { n: 8 })).toEqual(['coins-pile']);
+    expect(eventsOf('level-up')).toEqual(['level-up']);
+  });
+});

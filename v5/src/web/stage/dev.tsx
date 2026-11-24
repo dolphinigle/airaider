@@ -9,6 +9,7 @@ import { DEMO_FOE, DEMO_LOC, DEMO_MERC, demoBeats, demoPlan } from './demo';
 import type { Stage, StageStats } from './stage';
 import type { Quality } from './quality';
 import type { SoundCue } from './sound';
+import { play, unlock } from '../audio/player';
 
 const LOC = DEMO_LOC, MERC = DEMO_MERC, FOE = DEMO_FOE;
 
@@ -27,7 +28,8 @@ function Dev(): JSX.Element {
   useEffect(() => { st.current?.setHour(hour); }, [hour]);
   useEffect(() => { st.current?.setWeather(weather); }, [weather]);
   useEffect(() => { const id = setInterval(() => { if (st.current) { setStats(st.current.stats()); setHour((h) => (Math.abs(st.current!.getHour() - h) > 0.01 ? st.current!.getHour() : h)); } }, 500); return () => clearInterval(id); }, []);
-  const onSound = (c: SoundCue): void => setLog((l) => [`${c.kind === 'once' ? '' : c.kind + ' '}${c.name}${c.muffled ? ' (muffled)' : ''}`, ...l].slice(0, 8));
+  useEffect(() => { document.addEventListener('pointerdown', unlock, true); return () => document.removeEventListener('pointerdown', unlock, true); }, []); // D-1118: heard after the first click
+  const onSound = (c: SoundCue): void => { play(c); setLog((l) => [`${c.kind === 'once' ? '' : c.kind + ' '}${c.name}${c.muffled ? ' (muffled)' : ''}`, ...l].slice(0, 8)); };
   const hh = Math.floor(hour), mm = Math.round((hour - hh) * 60);
   return (
     <div style={{ maxWidth: new URLSearchParams(location.search).has('full') ? 'none' : 1240, margin: '0 auto', padding: '16px', display: 'flex', flexDirection: 'column', gap: 10, font: '14px Inter, system-ui, sans-serif', color: '#e6e9ef' }}>
@@ -41,7 +43,7 @@ function Dev(): JSX.Element {
         <label><input type="checkbox" checked={loop} onChange={(e) => setLoop(e.target.checked)} /> repeat</label>
         <span data-stats style={{ fontFamily: 'JetBrains Mono, monospace', color: '#98a1b1' }}>{stats ? `${stats.fps.toFixed(0)} fps · stage ${stats.frameMs.toFixed(1)} ms/frame (draw ${stats.drawMs.toFixed(1)}) · ${stats.parts} parts · room ${st.current?.roomSlug ?? '-'} (${st.current?.cover ?? '-'})` : ''}</span>
       </div>
-      <div style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 12, color: '#98a1b1' }}>sound events (wired to nothing): {log.join(' · ')}</div>
+      <div style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 12, color: '#98a1b1' }}>sound events (heard after a first click): {log.join(' · ')}</div>
     </div>
   );
 }

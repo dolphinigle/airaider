@@ -4,6 +4,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { speak } from './voice';
+import { sfx } from './sound';
 import { aiRequests, choices, newGame, prepPending, reportPending, step } from '../engine/index';
 import type { Choice, Command, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
 import { createGuiAi } from '../ai/browser';
@@ -141,7 +142,11 @@ export function App() {
     if (nt) setNotice(nt);
     return r;
   }, [ai]);
-  const sendNow = useCallback((c: Choice) => { const before = gameRef.current; const r = act(c.cmd); if (r) toast(r.events, before, r.state); }, [act, toast]);
+  const sendNow = useCallback((c: Choice) => {
+    const before = gameRef.current; const r = act(c.cmd);
+    if (r && c.cmd.t === 'endWeek') sfx('week-end'); // D-1118: the week's end (its toasts then stay quiet a moment)
+    if (r) toast(r.events, before, r.state);
+  }, [act, toast]);
   // End week waits for the planned run's AI call (the designer, 2026-11-09), at most END_WAIT_MS; with the AI off nothing waits
   const [aiWait, setAiWait] = useState(false);
   const waiting = useRef(false);

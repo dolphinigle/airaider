@@ -70,8 +70,12 @@ button.tb-block:hover { background: var(--dark-2); }
 .sh-seg button[aria-checked="true"] { background: var(--ink); color: var(--panel); }
 .sh-warn { font: 600 var(--t-sm) var(--body); color: var(--warn); }
 .sh-note { font: 600 var(--t-sm) var(--mono); color: var(--muted); }
-.snd { display: inline-flex; gap: var(--s2); align-items: center; }
-.snd-vol { width: 160px; accent-color: var(--gold); }
+.snd { display: flex; flex-direction: column; gap: var(--s2); }
+.snd-top { display: flex; gap: var(--s2); }
+.snd-row { display: grid; grid-template-columns: 1.5em 5.5em minmax(0, 1fr); gap: var(--s2); align-items: center; }
+.snd-row.off { opacity: .5; }
+.snd.off .snd-row { opacity: .6; }
+.snd-vol { width: 100%; max-width: 220px; accent-color: var(--gold); }
 .seed { width: 120px; font: 500 var(--t-md) var(--mono); padding: var(--s1) var(--s2); border: 1px solid var(--edge); border-radius: var(--r); background: var(--panel); color: var(--ink); }
 
 /* ---------------------------------------------------------------- the resource rail (D-0451, D-0452, D-0483, D-0484): a column left of the screen */

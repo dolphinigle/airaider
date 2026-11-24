@@ -7,6 +7,7 @@ import { skillXpGroups, type SkillXpView } from '../../engine/index';
 import { unitById } from '../look';
 import { Gauge, Panel, PortraitCard, num, useUnitCard } from '../kit';
 import { SkillIcon } from '../SkillIcon';
+import { useXpTicks } from '../sound';
 
 function Pill({ v }: { v: SkillXpView }) {
   return (
@@ -30,6 +31,8 @@ function Pill({ v }: { v: SkillXpView }) {
 /** `only`: the units to list (the quest's squad); `did`: what each did this week (the report); `rule`: a line under the title. */
 export function SkillXpBlock({ s, only, did, rule, title = 'Skill XP' }: { s: GameState; only?: readonly string[]; did?: (id: string) => string; rule?: string; title?: string }) {
   const groups = skillXpGroups(s, only), card = useUnitCard();
+  // D-1118: the week's XP adding up, a soft tick a gain (the Reward's block, `only` the squad, is quiet: its homecoming ticks, D-1117)
+  useXpTicks(only ? 0 : groups.reduce((n, g) => n + g.rows.filter(v => v.got).length, 0));
   if (!groups.length) return null;
   return (
     <Panel className="sx" testid="skill-xp" icon={<span aria-hidden="true">✦</span>} title={title}>

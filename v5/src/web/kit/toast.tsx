@@ -6,6 +6,8 @@ import type { ReactNode } from 'react';
 import { useSyncExternalStore } from 'react';
 import { createPortal } from 'react-dom';
 import { num, type Tone } from './chips';
+import { toastSound } from '../sound';
+import type { SoundEvent } from '../audio/table';
 import './kit.css';
 
 export interface ToastInput {
@@ -14,6 +16,7 @@ export interface ToastInput {
   n?: number;        // a signed number, summed when toasts merge
   tone?: Tone;       // the number's and the edge's tone (ok for a gain, bad for a loss)
   kind?: string;     // what merges: same kind within 1s is one toast (default: the icon, tone and text)
+  sound?: SoundEvent | null; // its sound as it shows (D-1118; default notify, null none); a merge plays none
 }
 export interface ToastItem extends ToastInput { id: number; key: string; count: number; at: number; until: number }
 
@@ -40,6 +43,7 @@ export function pushToast(t: ToastInput): void {
     items = items.map(x => (x === hit ? merged : x));
   } else {
     items = [...items, { ...t, id: ++seq, key, count: 1, at: now, until: now + TOAST_MS }].slice(-TOAST_MAX);
+    if (t.sound !== null) toastSound(t.sound ?? 'notify');
   }
   emit(); sweep();
 }

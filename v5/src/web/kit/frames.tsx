@@ -7,6 +7,7 @@ import { createPortal } from 'react-dom';
 import type { Choice } from '../../engine/types';
 import { ChoiceBtn } from '../ui';
 import { tip, type TipLines } from './tip';
+import { uiSoft } from '../sound';
 import './kit.css';
 
 type Send = (c: Choice) => void;
@@ -84,6 +85,7 @@ export function useOverlay(open: boolean, onClose: () => void, box: RefObject<HT
     if (!open) return;
     const me = Symbol('overlay'), opener = document.activeElement instanceof HTMLElement ? document.activeElement : null;
     stack.push(me);
+    uiSoft('open'); // D-1118: every overlay opens and closes with a sound (a named sound of the same moment, a popup's chime, stands in)
     const top = () => stack[stack.length - 1] === me;
     const items = (): HTMLElement[] => [...(box.current?.querySelectorAll<HTMLElement>(FOCUSABLE) ?? [])].filter(el => el.offsetParent !== null || el === document.activeElement);
     // the dialog itself takes focus (not its first button, whose tip the #tip layer would pop up at once); Tab then walks its items
@@ -108,6 +110,7 @@ export function useOverlay(open: boolean, onClose: () => void, box: RefObject<HT
       document.removeEventListener('keydown', key, true);
       document.removeEventListener('focusin', into);
       const i = stack.indexOf(me); if (i >= 0) stack.splice(i, 1);
+      uiSoft('close');
       if (lock && !--locks) document.body.style.overflow = lockWas;
       if (opener?.isConnected) opener.focus({ preventScroll: true });
     };
