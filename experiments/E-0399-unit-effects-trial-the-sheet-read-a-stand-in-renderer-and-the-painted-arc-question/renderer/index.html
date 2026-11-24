@@ -78,6 +78,7 @@ canvas.stage, .tile canvas, .pa canvas { width: 100%; height: auto; display: blo
     <label>Area <select id="b-area"></select></label>
     <label>Weight <select id="b-w"></select></label>
     <label>Ability <select id="b-kind"></select></label>
+    <label>Cast form <select id="b-form"></select></label>
   </div>
   <div class="tools">
     <button class="btn primary" id="b-play">Play</button>
@@ -126,7 +127,7 @@ canvas.stage, .tile canvas, .pa canvas { width: 100%; height: auto; display: blo
     <label class="toggle"><input type="checkbox" id="sh-in"> indoors</label>
   </div>
   <canvas class="stage" id="sh-cv" width="1000" height="380"></canvas>
-  <p class="note">The contact shadow is always on: a soft ellipse at the ground point, as wide as the figure's lowest band. The cast shadow is the sprite's own silhouette, flattened and skewed along the ground away from the sun. It is short at noon and long toward dusk, and it fades out indoors and at night.</p>
+  <p class="note">The contact shadow is always on: a soft ellipse at the ground point, as wide as the figure's lowest band. The cast shadow is the sprite's own silhouette flipped down onto the ground in front of it, toward the viewer: the sun is behind the scene. It is short at noon and longer toward dusk, leans a little with the sun's side, and fades out indoors and at night.</p>
 </section>
 
 <section id="painted">

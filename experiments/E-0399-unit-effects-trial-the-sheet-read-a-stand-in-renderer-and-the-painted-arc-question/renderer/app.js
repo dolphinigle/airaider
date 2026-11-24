@@ -20,10 +20,14 @@
     resist: { scale: 0.5, tier: 'small', dmg: 9, tag: 'RESISTS', tagCol: '#aab0bb', grey: true }, immune: { scale: 0, tier: 'small', dmg: 0, tag: 'IMMUNE', tagCol: '#aab0bb' },
     blocked: { scale: 0.7, tier: 'small', dmg: 4, tag: 'BLOCKED', tagCol: COL.shield }, ethereal: { scale: 0.5, tier: 'small', dmg: 12 }, kill: { scale: 1, tier: 'big', dmg: 31 },
   };
-  const SPEED = { arrow: 2400, bolt: 1500, bomb: 1100, wave: 1400 }; // stage px a second: a projectile crosses the stage in 150-300 ms
+  // cast forms (D-1103 point 265): each drawn in every element's palette; the form comes from data (the ability or the caster), else the
+  // element's default
+  const FORM_DEFAULT = { Fire: 'orb', Frost: 'shards', Storm: 'lightning', Dark: 'beam', Spirit: 'pillar', Physical: 'beam' };
+  const FORM_DEL = { beam: 'beam', orb: 'orb', shards: 'shards', stream: 'jet', pillar: 'pillar', lightning: 'instant' };
+  const SPEED = { arrow: 2400, bolt: 1500, bomb: 1100, wave: 1400, orb: 1150, shards: 2300 }; // stage px a second: a projectile crosses the stage in 150-300 ms
   const DOT_TYPE = { Physical: ['blood', COL.blood], Fire: ['embers', EL.Fire], Frost: ['rime', '#cdeeff'], Storm: ['arcs', '#4a6cf0'], Dark: ['hex', EL.Dark], Spirit: ['magic', EL.Spirit] };
   const GLOW_EMIT = { Fire: ['embers', EL.Fire], Frost: ['rime', '#cdeeff'], Storm: ['arcs', '#4a6cf0'], Dark: ['hex', '#8a3ab0'], Spirit: ['magic', EL.Spirit] };
-  const WORK_MAT = { wood: 'wood chips', rock: 'rock chips', anvil: 'anvil sparks', steam: 'steam' };
+  const WORK_MAT = { wood: 'wood chips', rock: 'rock chips', anvil: 'anvil sparks', steam: 'steam', paper: 'papers and ink' };
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const opts = { points: false };
   let DATA = null; const IMG = {};
@@ -78,21 +82,21 @@
   // the wrong side: "shouldnt the logic be simple? you trace where the tip before and new tip is, then where base before new base is".)
   // A haft's inner edge is halfway down to where its head starts, so a hammer's or pick's band is big enough. Null without the read's
   // grip and base at both ends (claws, fists and whips keep the ribbon through their read arc).
-  function sweepBand(arc, shape, n = 28) {
+  function sweepBand(arc, shape, n = 28, scale = 1) {
     if (!arc.gripFrom || !arc.baseFrom || !['blade', 'haft', 'point'].includes(shape)) return null;
     const g0 = arc.gripFrom, g1 = arc.gripTo, ang = (g, q) => Math.atan2(q[1] - g[1], q[0] - g[0]), len = (g, q) => Math.hypot(q[0] - g[0], q[1] - g[1]);
     const a0 = ang(g0, arc.from), a1 = ang(g1, arc.to), L0 = len(g0, arc.from), L1 = len(g1, arc.to), k = shape === 'haft' ? 0.5 : 1;
-    const B0 = len(g0, arc.baseFrom) * k, B1 = len(g1, arc.baseTo) * k;
+    const B0 = len(g0, arc.baseFrom) * k * Math.sqrt(scale), B1 = len(g1, arc.baseTo) * k * Math.sqrt(scale); // a cleave's band is scaled out from the grip
     let d = a1 - a0; while (d <= -Math.PI) d += 2 * Math.PI; while (d > Math.PI) d -= 2 * Math.PI;
     const other = d > 0 ? d - 2 * Math.PI : d + 2 * Math.PI;
     const midX = (dd) => lerp(g0[0], g1[0], 0.5) + lerp(L0, L1, 0.5) * Math.cos(a0 + dd / 2);
     if (shape !== 'point' && midX(other) > midX(d) + 1) d = other; // the way round that passes in front of the body
-    const tip = [], base = [];
+    const tip = [], base = [], grip = [];
     for (let i = 0; i <= n; i++) {
-      const t = i / n, g = [lerp(g0[0], g1[0], t), lerp(g0[1], g1[1], t)], a = a0 + d * t, L = lerp(L0, L1, t), B = Math.min(lerp(B0, B1, t), 0.85 * L);
-      tip.push([g[0] + L * Math.cos(a), g[1] + L * Math.sin(a)]); base.push([g[0] + B * Math.cos(a), g[1] + B * Math.sin(a)]);
+      const t = i / n, g = [lerp(g0[0], g1[0], t), lerp(g0[1], g1[1], t)], a = a0 + d * t, L = lerp(L0, L1, t) * scale, B = Math.min(lerp(B0, B1, t), 0.85 * L);
+      tip.push([g[0] + L * Math.cos(a), g[1] + L * Math.sin(a)]); base.push([g[0] + B * Math.cos(a), g[1] + B * Math.sin(a)]); grip.push(g);
     }
-    return { tip, base };
+    return { tip, base, grip };
   }
 
   // ------------------------------------------------------------------ a unit on a stage
@@ -177,7 +181,7 @@
       const gr = ctx.createRadialGradient(0, 0, 0, 0, 0, w / 2); gr.addColorStop(0, `rgba(0,0,0,${a})`); gr.addColorStop(0.6, `rgba(0,0,0,${a * 0.6})`); gr.addColorStop(1, 'rgba(0,0,0,0)');
       ctx.fillStyle = gr; ctx.beginPath(); ctx.arc(0, 0, w / 2, 0, 7); ctx.fill(); ctx.restore();
     }
-    drawCastShadow(ctx, skew, sy, a) { // the sprite's silhouette flattened and skewed along the ground away from the sun (part 9b)
+    drawCastShadow(ctx, skew, sy, a) { // the sprite's silhouette flattened onto the ground, flipped toward the viewer (sy < 0) and skewed (part 9b)
       const F = this.fr(), img = IMG[F.src]; if (!img || a <= 0.005) return;
       const g = this.P(F.points.ground), k = this.k, gyf = F.points.ground[1];
       ctx.save(); ctx.globalAlpha = a * this.alpha;
@@ -300,6 +304,20 @@
   // ------------------------------------------------------------------ the effect layers: particles, rings, decals, ribbons, projectiles, text
   class FX {
     constructor(sc) { this.sc = sc; this.parts = []; this.rings = []; this.decals = []; this.ribbons = []; this.projs = []; this.texts = []; this.zigs = []; this.waves = []; this.streams = []; this.glows = []; }
+    // an elemental trail sheds a few particles from its outer edge while it sweeps and briefly after (D-1103 point 264)
+    shed(r, dt) {
+      if (!r.el || r.el === 'Physical' || r.age > r.sweep + Math.min(r.hold, 0.15) + 0.1) return;
+      const path = r.tip || r.pts, N = path.length - 1, head = clamp(r.age / r.sweep, 0, 1) * N, n = Math.floor(dt * 90 + Math.random());
+      for (let i = 0; i < n; i++) {
+        const j = Math.min(N, Math.floor(Math.random() * (head + 1))), p0 = path[j], q = r.base ? Math.sqrt(Math.random()) * 0.7 + 0.3 : 1;
+        const x = r.base ? lerp(r.base[j][0], p0[0], q) : p0[0] + rnd(-4, 4), y = r.base ? lerp(r.base[j][1], p0[1], q) : p0[1] + rnd(-4, 4), c = EL[r.el];
+        if (r.el === 'Fire') this.p({ kind: 'glowp', x, y, vx: rnd(-30, 30), vy: rnd(-90, -30), life: rnd(0.35, 0.7), color: Math.random() < 0.35 ? RIM.Fire : c, size: rnd(4, 7) });
+        else if (r.el === 'Frost') { if (Math.random() < 0.6) this.p({ kind: 'spark', x, y, vx: rnd(-25, 25), vy: rnd(-10, 30), life: rnd(0.3, 0.6), color: '#e6fbff', size: 1.5 }); else this.p({ kind: 'smoke', add: false, x, y, vx: rnd(-10, 10), vy: rnd(-5, 15), life: 0.7, color: '#d8f4ff', size: 4, a: 0.22, grow: 1.6 }); }
+        else if (r.el === 'Storm') { this.p({ kind: 'spark', x, y, vx: rnd(-120, 120), vy: rnd(-120, 120), life: rnd(0.08, 0.18), color: '#9fb4ff', size: 1.6 }); if (Math.random() < 0.12) this.zigs.push({ x0: x, y0: y, x1: x + rnd(-22, 22), y1: y + rnd(-22, 22), life: 0.07, age: 0, w: 1.5, jit: 5 }); }
+        else if (r.el === 'Dark') this.p({ kind: 'smoke', add: false, x, y, vx: rnd(-15, 15), vy: rnd(-35, -5), life: rnd(0.6, 0.9), color: EL.Dark, size: rnd(4, 7), a: 0.4, grow: 1.5 });
+        else if (r.el === 'Spirit') this.p({ kind: 'dot', x, y, vx: rnd(-20, 20), vy: rnd(-45, -10), life: rnd(0.5, 0.9), color: Math.random() < 0.5 ? c : '#fff6d0', size: 1.5 });
+      }
+    }
     clear() { for (const k of ['parts', 'rings', 'decals', 'ribbons', 'projs', 'texts', 'zigs', 'waves', 'streams', 'glows']) this[k].length = 0; }
     p(o) { this.parts.push(Object.assign({ age: 0, vx: 0, vy: 0, g: 0, drag: 0, size: 3, add: true, rot: 0, vr: 0 }, o)); }
     ring(x, y, r0, r1, life, color, width = 3, squash = 1) { this.rings.push({ x, y, r0, r1, life, age: 0, color, width, squash }); }
@@ -356,6 +374,11 @@
       if (mat === 'wood') for (let i = 0; i < 9; i++) this.p({ kind: 'chip', add: false, x, y, vx: dir * rnd(20, 200) + rnd(-60, 60), vy: rnd(-260, -80), g: 900, life: rnd(0.5, 0.8), color: i % 3 ? '#c8a06a' : '#8a6438', size: rnd(2.5, 4.5), rot: rnd(0, 6), vr: rnd(-14, 14) });
       if (mat === 'rock') { for (let i = 0; i < 8; i++) this.p({ kind: 'chip', add: false, x, y, vx: dir * rnd(20, 200) + rnd(-60, 60), vy: rnd(-240, -60), g: 900, life: rnd(0.5, 0.8), color: i % 2 ? '#9a948a' : '#6e6a64', size: rnd(2, 4), rot: rnd(0, 6), vr: rnd(-12, 12) }); for (let i = 0; i < 3; i++) this.p({ kind: 'smoke', add: false, x, y, vx: rnd(-30, 30), vy: rnd(-25, -5), drag: 2, life: rnd(0.6, 0.9), color: '#b8ada0', size: rnd(6, 10), a: 0.3, grow: 1.4 }); }
       if (mat === 'anvil') for (let i = 0; i < 16; i++) { const a = rnd(Math.PI, 2 * Math.PI), v = rnd(200, 520); this.p({ kind: 'spark', x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, g: 900, drag: 1, life: rnd(0.25, 0.5), color: i % 3 ? '#ffcf6a' : '#ffffff', size: 2 }); }
+      // paperwork (the designer: "for work also add something appropriate for papers"): a few sheets lifting and fluttering down, a
+      // fleck or two of ink, a little paper dust
+      if (mat === 'paper') { for (let i = 0; i < 3; i++) this.p({ kind: 'leaf', add: false, x: x + rnd(-10, 10), y, vx: dir * rnd(10, 70) + rnd(-30, 30), vy: rnd(-150, -70), g: 160, drag: 2.2, life: rnd(1.1, 1.6), color: i % 2 ? '#f4efe2' : '#e8dcc0', size: rnd(6, 9), rot: rnd(0, 6), vr: rnd(-6, 6) });
+        for (let i = 0; i < 3; i++) this.p({ kind: 'drop', add: false, x, y, vx: rnd(-60, 60), vy: rnd(-120, -40), g: 900, life: rnd(0.3, 0.5), color: '#1e2230', size: rnd(1.2, 2) });
+        for (let i = 0; i < 3; i++) this.p({ kind: 'smoke', add: false, x: x + rnd(-6, 6), y, vx: rnd(-15, 15), vy: rnd(-25, -5), drag: 1.5, life: 0.6, color: '#efe8d8', size: rnd(3, 5), a: 0.3, grow: 1.5 }); }
       if (mat === 'steam') for (let i = 0; i < 6; i++) this.p({ kind: 'smoke', add: false, x: x + rnd(-8, 8), y, vx: rnd(-15, 15), vy: rnd(-70, -40), drag: 0.6, life: rnd(0.9, 1.4), color: '#f2f4f6', size: rnd(6, 10), a: 0.4, grow: 2 });
     }
     puff(x, y, dir) { for (let i = 0; i < 3; i++) this.p({ kind: 'smoke', add: false, x: x + rnd(-6, 6), y: y - 2, vx: -dir * rnd(10, 35), vy: rnd(-18, -6), drag: 1.5, life: rnd(0.45, 0.7), color: '#cdb89a', size: rnd(4, 7), a: 0.45, grow: 1.6 }); }
@@ -365,7 +388,7 @@
       for (const pr of this.projs) pr.step(dt); this.projs = this.projs.filter((p) => !p.done);
       for (const s of this.streams) s.step(dt); this.streams = this.streams.filter((s) => !s.done);
       for (const w of this.waves) w.age += dt; this.waves = this.waves.filter((w) => w.age < w.life);
-      for (const r of this.ribbons) r.age += dt; this.ribbons = this.ribbons.filter((r) => r.age < r.sweep + r.hold + r.fade);
+      for (const r of this.ribbons) { r.age += dt; this.shed(r, dt); } this.ribbons = this.ribbons.filter((r) => r.age < r.sweep + r.hold + r.fade);
     }
     drawUnder(ctx) {
       for (const d of this.decals) { const a = d.a * Math.min(1, (d.life - d.age) / 1.2) * Math.min(1, d.age * 6); ctx.save(); ctx.translate(d.x, d.y); ctx.scale(1, 0.2); const g = ctx.createRadialGradient(0, 0, 0, 0, 0, d.rx); g.addColorStop(0, rgba(d.color, a)); g.addColorStop(1, rgba(d.color, 0)); ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, d.rx, 0, 7); ctx.fill(); ctx.restore(); }
@@ -429,39 +452,60 @@
     ctx.restore();
   }
 
-  // the sweep band, drawn: quads between the inner edge and the tip's path, each a gradient from clear at the inner edge through the
-  // colour to white at the tip's edge; the leading part brightest; it sweeps in with the release, holds, and fades
+  // the sweep band, drawn as ONE shape (no seams, even at a cleave's size): the band's outline filled with a radial gradient from
+  // the grip (clear at the inner edge, through the colour, to the tip's edge colour), then faded along the sweep with a conic gradient
+  // (the older part dimmer, the leading part brightest); it sweeps in with the release, holds, and fades as an afterimage
+  const bandC = document.createElement('canvas'), bandG = bandC.getContext('2d');
   function drawBand(ctx, r) {
     const N = r.tip.length - 1, u = clamp(r.age / r.sweep, 0, 1), head = Math.max(1, Math.round(u * N));
     const fadeT = clamp((r.age - r.sweep - r.hold) / r.fade, 0, 1), a = r.alpha * Math.pow(1 - fadeT, 1.6); // the afterimage lingers, then goes
     if (a <= 0.01) return;
-    ctx.save(); ctx.globalCompositeOperation = 'lighter';
-    for (let j = 0; j < head; j++) {
-      const b0 = r.base[j], b1 = r.base[j + 1], t0 = r.tip[j], t1 = r.tip[j + 1];
-      const lead = 0.3 + 0.7 * (j / Math.max(1, head - 1)); // older parts of the sweep dimmer
-      const bm = [(b0[0] + b1[0]) / 2, (b0[1] + b1[1]) / 2], tm = [(t0[0] + t1[0]) / 2, (t0[1] + t1[1]) / 2];
-      const gr = ctx.createLinearGradient(bm[0], bm[1], tm[0], tm[1]);
-      gr.addColorStop(0, rgba(r.color, 0)); gr.addColorStop(0.55, rgba(r.color, 0.3 * lead)); gr.addColorStop(0.88, rgba(r.color, 0.75 * lead)); gr.addColorStop(1, rgba(r.edge, lead));
-      ctx.globalAlpha = a; ctx.fillStyle = gr;
-      // each quad pushed out a hair past its neighbours, so no seam shows
-      const ex = (p, q) => [p[0] + (p[0] - q[0]) * 0.04, p[1] + (p[1] - q[1]) * 0.04];
-      ctx.beginPath(); const A0 = ex(b0, b1), A1 = ex(b1, b0), C0 = ex(t0, t1), C1 = ex(t1, t0);
-      ctx.moveTo(A0[0], A0[1]); ctx.lineTo(A1[0], A1[1]); ctx.lineTo(C1[0], C1[1]); ctx.lineTo(C0[0], C0[1]); ctx.closePath(); ctx.fill();
+    const W = ctx.canvas.width, H = ctx.canvas.height; if (bandC.width !== W || bandC.height !== H) { bandC.width = W; bandC.height = H; }
+    const g = bandG, m = Math.floor(head / 2), c = r.grip ? r.grip[m] : r.base[m];
+    const R0 = Math.hypot(r.base[m][0] - c[0], r.base[m][1] - c[1]), R1 = Math.max(R0 + 1, Math.hypot(r.tip[m][0] - c[0], r.tip[m][1] - c[1]));
+    g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1; g.clearRect(0, 0, W, H); g.setTransform(ctx.getTransform());
+    g.beginPath(); for (let j = 0; j <= head; j++) (j ? g.lineTo(r.base[j][0], r.base[j][1]) : g.moveTo(r.base[j][0], r.base[j][1])); for (let j = head; j >= 0; j--) g.lineTo(r.tip[j][0], r.tip[j][1]); g.closePath();
+    const rg = g.createRadialGradient(c[0], c[1], R0, c[0], c[1], R1 * 1.02);
+    rg.addColorStop(0, rgba(r.color, 0)); rg.addColorStop(0.5, rgba(r.color, 0.32)); rg.addColorStop(0.86, rgba(r.color, 0.8)); rg.addColorStop(1, rgba(r.edge, 1));
+    g.fillStyle = rg; g.fill();
+    if (g.createConicGradient) { // the fade along the sweep: from the swing's start (dim) to its leading edge (bright)
+      const ang = (q) => Math.atan2(q[1] - c[1], q[0] - c[0]), a0 = ang(r.tip[0]), aH = ang(r.tip[head]), aM = ang(r.tip[m]);
+      let d = aM - a0; while (d <= -Math.PI) d += 2 * Math.PI; while (d > Math.PI) d -= 2 * Math.PI; // the sweep's turning direction
+      let span = aH - a0; if (d >= 0) { while (span < 0) span += 2 * Math.PI; } else { while (span > 0) span -= 2 * Math.PI; }
+      const frac = clamp(Math.abs(span) / (2 * Math.PI), 0.001, 0.999);
+      const cg = g.createConicGradient(d >= 0 ? a0 : aH, c[0], c[1]);
+      if (d >= 0) { cg.addColorStop(0, 'rgba(0,0,0,0.3)'); cg.addColorStop(frac, 'rgba(0,0,0,1)'); cg.addColorStop(Math.min(1, frac + 0.001), 'rgba(0,0,0,1)'); cg.addColorStop(1, 'rgba(0,0,0,0.3)'); }
+      else { cg.addColorStop(0, 'rgba(0,0,0,1)'); cg.addColorStop(frac, 'rgba(0,0,0,0.3)'); cg.addColorStop(Math.min(1, frac + 0.001), 'rgba(0,0,0,0.3)'); cg.addColorStop(1, 'rgba(0,0,0,1)'); }
+      g.globalCompositeOperation = 'destination-in'; g.setTransform(1, 0, 0, 1, 0, 0); g.setTransform(ctx.getTransform()); g.fillStyle = cg; g.fill();
     }
+    ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = a; ctx.drawImage(bandC, 0, 0); ctx.restore();
     // the bright outer edge along the tip's path
-    ctx.globalAlpha = a * 0.9; ctx.strokeStyle = r.edge; ctx.lineWidth = r.edgeW; ctx.lineCap = 'round'; ctx.shadowColor = r.color; ctx.shadowBlur = r.edgeW * 3;
+    ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = a * 0.9; ctx.strokeStyle = r.edge; ctx.lineWidth = r.edgeW; ctx.lineCap = 'round'; ctx.shadowColor = r.color; ctx.shadowBlur = r.edgeW * 3;
     ctx.beginPath(); for (let j = 0; j <= head; j++) (j ? ctx.lineTo(r.tip[j][0], r.tip[j][1]) : ctx.moveTo(r.tip[j][0], r.tip[j][1])); ctx.stroke();
     ctx.restore();
   }
 
   // projectiles (part 7): arrow, bomb, magic bolt by element; each lands at the hit point
   class Proj {
-    constructor(fx, kind, el, from, to, dur, o = {}) { Object.assign(this, { fx, kind, el, from, to, dur, age: 0, done: false, arcH: o.arcH || 0, converted: el !== 'Physical', hist: [] }); }
+    constructor(fx, kind, el, from, to, dur, o = {}) { Object.assign(this, { fx, kind, el, from, to, dur, age: 0, done: false, arcH: o.arcH || 0, big: o.big ? 1.8 : 1, converted: el !== 'Physical', hist: [] }); }
     pos(u) { const x = lerp(this.from[0], this.to[0], u), y = lerp(this.from[1], this.to[1], u) - 4 * this.arcH * u * (1 - u); const wob = this.kind === 'bolt' ? (this.el === 'Spirit' ? Math.sin(u * Math.PI) * 30 : Math.sin(u * 20) * 3) : 0; return [x, y + wob]; }
     step(dt) {
       this.age += dt; const u = clamp(this.age / this.dur, 0, 1), p = this.pos(u); this.hist.push(p); if (this.hist.length > 18) this.hist.shift();
-      if (u >= 1) { this.done = true; if (this.kind === 'arrow') this.fx.stuck = { x: p[0], y: p[1], ang: this.ang, age: 0 }; return; }
+      if (u >= 1 && (this.kind !== 'shards' || this.age >= this.dur + 0.12)) { this.done = true; if (this.kind === 'arrow') this.fx.stuck = { x: p[0], y: p[1], ang: this.ang, age: 0 }; return; }
       const fx = this.fx, c = EL[this.el];
+      if (this.kind === 'orb' || this.kind === 'shards') { // the path sheds the element's particles (point 264)
+        const [o, , core] = TONES[this.el], n = this.kind === 'orb' ? 3 : 1;
+        for (let k = 0; k < (this.kind === 'shards' ? 4 : 1); k++) { const q = this.kind === 'shards' ? this.shardPos(k) : p; if (!q) continue;
+          for (let i = 0; i < n; i++) {
+            const base = { x: q[0] + rnd(-4, 4), y: q[1] + rnd(-4, 4) };
+            if (this.el === 'Fire') fx.p({ ...base, kind: 'glowp', vx: rnd(-30, 30), vy: rnd(-70, -20), life: rnd(0.25, 0.5), color: Math.random() < 0.3 ? core : o, size: rnd(6, 11) });
+            else if (this.el === 'Frost') fx.p(Math.random() < 0.6 ? { ...base, kind: 'spark', vx: rnd(-30, 30), vy: rnd(-30, 30), life: 0.35, color: '#e6fbff', size: 1.5 } : { ...base, kind: 'smoke', add: false, vx: rnd(-10, 10), vy: rnd(-10, 10), life: 0.6, color: '#d8f4ff', size: 5, a: 0.25, grow: 1.6 });
+            else if (this.el === 'Storm') { fx.p({ ...base, kind: 'spark', vx: rnd(-140, 140), vy: rnd(-140, 140), life: 0.12, color: '#9fb4ff', size: 1.6 }); if (Math.random() < 0.15) fx.zigs.push({ x0: q[0], y0: q[1], x1: q[0] + rnd(-25, 25), y1: q[1] + rnd(-25, 25), life: 0.06, age: 0, w: 1.5, jit: 5 }); }
+            else if (this.el === 'Dark') fx.p({ ...base, kind: 'smoke', add: false, vx: rnd(-15, 15), vy: rnd(-25, 0), life: 0.7, color: EL.Dark, size: 6, a: 0.45, grow: 1.5 });
+            else if (this.el === 'Spirit') fx.p({ ...base, kind: 'dot', vx: rnd(-25, 25), vy: rnd(-35, 5), life: rnd(0.4, 0.8), color: Math.random() < 0.5 ? o : '#ffffff', size: 1.6 });
+            else fx.p({ ...base, kind: 'dot', vx: rnd(-15, 15), vy: rnd(-15, 15), life: 0.25, color: '#e8ecf2', size: 1.2, a: 0.6 });
+          } }
+      }
       if (this.kind === 'arrow' && this.converted) fx.p({ kind: this.el === 'Dark' || this.el === 'Frost' ? 'smoke' : 'dot', add: this.el !== 'Dark' && this.el !== 'Frost', x: p[0], y: p[1], vx: rnd(-20, 20), vy: rnd(-30, 10), life: 0.35, color: c, size: this.el === 'Dark' || this.el === 'Frost' ? 4 : 1.6, a: 0.6 });
       if (this.kind === 'bomb') { if (Math.random() < 0.9) fx.p({ kind: 'spark', x: p[0], y: p[1] - 11, vx: rnd(-90, 90), vy: rnd(-140, -20), g: 300, life: 0.25, color: '#ffd27a', size: 1.8 }); fx.p({ kind: 'smoke', add: false, x: p[0], y: p[1], vx: rnd(-10, 10), vy: rnd(-20, 0), life: 0.6, color: '#8a8278', size: 5, a: 0.3, grow: 1.6 }); }
       if (this.kind === 'bolt') {
@@ -472,9 +516,12 @@
         else fx.p({ kind: 'dot', x: p[0], y: p[1], vx: rnd(-10, 10), vy: rnd(-10, 10), life: 0.2, color: RIM.Physical, size: 1, a: 0.4 });
       }
     }
+    // a shard's place: four shards leave 40 ms apart in a small fan that closes on the target
+    shardPos(k) { const u = clamp((this.age - k * 0.04) / this.dur, 0, 1); if (this.age < k * 0.04) return null; const x = lerp(this.from[0], this.to[0], u), y = lerp(this.from[1], this.to[1], u), dx = this.to[0] - this.from[0], dy = this.to[1] - this.from[1], L = Math.hypot(dx, dy) || 1, off = (k - 1.5) * 16 * (1 - u) * Math.sin(Math.PI * Math.min(1, u * 2)); return [x - dy / L * off, y + dx / L * off, u]; }
     draw(ctx) {
       const u = clamp(this.age / this.dur, 0, 1), p = this.pos(u), q = this.pos(Math.max(0, u - 0.03)), ang = Math.atan2(p[1] - q[1], p[0] - q[0]); this.ang = ang;
       const c = EL[this.el]; ctx.save();
+      if (this.kind === 'orb' || this.kind === 'shards') { this.drawCast(ctx, p, ang); ctx.restore(); return; }
       if (this.kind === 'arrow') { // a solid arrow with a long tapered streak behind it (point 262: the old one looked flimsy)
         const sc2 = this.converted ? c : '#e8ecf2', H2 = this.hist;
         ctx.globalCompositeOperation = 'lighter'; ctx.lineCap = 'round';
@@ -507,8 +554,12 @@
   // element: Fire a flame jet widening toward the target, Frost a crisp ice beam with crystals, Dark a dark core in a purple rim with
   // twisting strands and smoke, Spirit a gold beam with motes, Physical a steel force beam with pulses running along it (Storm keeps its
   // lightning). v5 stand-ins; the real game rebuilds them (point 236).
+  // each element's three tones for a drawn body: outer, middle, core
+  const TONES = { Fire: ['#ff6a1a', '#ffb347', '#fff0b0'], Frost: ['#5ab8ff', '#a8e4ff', '#ffffff'], Storm: ['#2f4fc8', '#6a86ff', '#e6ecff'], Dark: ['#8a3ab0', '#5a1a80', '#d6a8ff'], Spirit: ['#ffc93a', '#ffe48a', '#ffffff'], Physical: ['#8a9ab4', '#cfd8e6', '#ffffff'] };
   class Beam {
-    constructor(fx, el, getFrom, to, dur, w) { Object.assign(this, { fx, el, getFrom, to, dur, w, age: 0, done: false, grow: 0.09, fade: 0.6, seed: Math.random() * 10 }); }
+    constructor(fx, el, getFrom, to, dur, w, form = 'beam') { Object.assign(this, { fx, el, getFrom, to, dur, w, form, age: 0, done: false, grow: 0.09, fade: 0.6, seed: Math.random() * 10 }); }
+    // where the beam ends: its target, or, for a beam sweeping across a group (point 266), a point moving along the targets 120 ms apart
+    target() { if (!Array.isArray(this.to[0])) return this.to; const P = this.to, u = clamp((this.age - this.grow) / 0.12, 0, P.length - 1), i = Math.min(P.length - 2, Math.floor(u)), f = u - i; return [lerp(P[i][0], P[i + 1][0], f), lerp(P[i][1], P[i + 1][1], f)]; }
     k() { // 0..1 how far out the front is; the body's alpha and width
       const a = this.age, fadeT = clamp((a - this.grow - this.dur) / this.fade, 0, 1);
       return { front: clamp(a / this.grow, 0, 1), alpha: Math.pow(1 - fadeT, 1.5), wk: 1 - 0.5 * fadeT, live: a < this.grow + this.dur };
@@ -516,7 +567,7 @@
     step(dt) {
       this.age += dt; if (this.age > this.grow + this.dur + this.fade) { this.done = true; return; }
       const K = this.k(); if (!K.live) return;
-      const f = this.getFrom(), t = this.to, c = EL[this.el], n = Math.round(dt * 120), W = this.w;
+      const f = this.getFrom(), t = this.target(), c = EL[this.el], n = Math.round(dt * 120), W = this.w;
       for (let i = 0; i < n; i++) { // particles along the reached part of the beam
         const q = Math.random() * K.front, x = lerp(f[0], t[0], q), y = lerp(f[1], t[1], q);
         if (this.el === 'Fire') this.fx.p({ kind: 'glowp', x, y, vx: rnd(-30, 30) + (t[0] - f[0]) * 0.8, vy: rnd(-60, -10), life: rnd(0.15, 0.3), color: Math.random() < 0.3 ? RIM.Fire : c, size: rnd(8, 14) * (0.5 + q) * W / 12 });
@@ -529,18 +580,24 @@
     }
     draw(ctx) {
       const K = this.k(); if (K.alpha <= 0.01) return;
-      const f = this.getFrom(), T = this.to, t = [lerp(f[0], T[0], K.front), lerp(f[1], T[1], K.front)], c = EL[this.el], W = this.w * K.wk, now = this.age + this.seed;
+      const f = this.getFrom(), T = this.target(), t = [lerp(f[0], T[0], K.front), lerp(f[1], T[1], K.front)], c = EL[this.el], W = this.w * K.wk, now = this.age + this.seed;
       const dx = t[0] - f[0], dy = t[1] - f[1], L = Math.hypot(dx, dy) || 1, nx = -dy / L, ny = dx / L, N = 24;
       // a polyline from source to front, with an offset (wobble) and a width profile per element
       const strip = (wf, off = () => 0) => { const Lp = [], Rp = []; for (let i = 0; i <= N; i++) { const q = i / N, x = f[0] + dx * q, y = f[1] + dy * q, o = off(q), w = wf(q) / 2; Lp.push([x + nx * (o + w), y + ny * (o + w)]); Rp.push([x + nx * (o - w), y + ny * (o - w)]); } ctx.beginPath(); Lp.forEach((p, i) => (i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]))); for (let i = Rp.length - 1; i >= 0; i--) ctx.lineTo(Rp[i][0], Rp[i][1]); ctx.closePath(); };
       const line = (off, lw, col, a) => { ctx.globalAlpha = a * K.alpha; ctx.strokeStyle = col; ctx.lineWidth = lw; ctx.beginPath(); for (let i = 0; i <= N; i++) { const q = i / N, o = off(q), x = f[0] + dx * q + nx * o, y = f[1] + dy * q + ny * o; i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); } ctx.stroke(); };
       ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
       const flick = 0.85 + 0.15 * Math.sin(now * 40);
-      if (this.el === 'Fire') { // a flame jet: narrow at the hand, wide at the target, licking edges
-        const wob = (q) => Math.sin(q * 11 - now * 30) * W * 0.5 * q;
-        ctx.globalAlpha = 0.45 * K.alpha; ctx.fillStyle = c; ctx.shadowColor = c; ctx.shadowBlur = W * 2; strip((q) => W * (1 + 3.2 * q) * flick, wob); ctx.fill(); ctx.shadowBlur = 0;
-        ctx.globalAlpha = 0.7 * K.alpha; ctx.fillStyle = '#ffb347'; strip((q) => W * (0.6 + 1.9 * q) * flick, wob); ctx.fill();
-        ctx.globalAlpha = 0.9 * K.alpha; ctx.fillStyle = RIM.Fire; strip((q) => W * (0.25 + 0.8 * q), wob); ctx.fill();
+      if (this.form === 'stream') { // a jet: narrow at the hand, wide at the target, licking edges, in the element's three tones
+        const [o, m2, core] = TONES[this.el], wob = (q) => Math.sin(q * 11 - now * 30) * W * 0.5 * q;
+        ctx.globalAlpha = 0.45 * K.alpha; ctx.fillStyle = o; ctx.shadowColor = o; ctx.shadowBlur = W * 2; strip((q) => W * (1 + 3.2 * q) * flick, wob); ctx.fill(); ctx.shadowBlur = 0;
+        if (this.el === 'Dark') { ctx.globalCompositeOperation = 'source-over'; ctx.globalAlpha = 0.8 * K.alpha; ctx.fillStyle = '#1a0626'; strip((q) => W * (0.5 + 1.5 * q), wob); ctx.fill(); ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = 0.8 * K.alpha; ctx.strokeStyle = core; ctx.lineWidth = 2; strip((q) => W * (0.5 + 1.5 * q), wob); ctx.stroke(); }
+        else { ctx.globalAlpha = 0.7 * K.alpha; ctx.fillStyle = m2; strip((q) => W * (0.6 + 1.9 * q) * flick, wob); ctx.fill(); ctx.globalAlpha = 0.9 * K.alpha; ctx.fillStyle = core; strip((q) => W * (0.25 + 0.8 * q), wob); ctx.fill(); }
+      } else if (this.el === 'Fire') { // a fire beam: a hot rope of flame
+        const wob = (q) => Math.sin(q * 20 - now * 40) * W * 0.15;
+        line(wob, W * 2.4, c, 0.35); line(wob, W * 1.2, '#ffb347', 0.75); line(() => 0, W * 0.45, RIM.Fire, 1);
+      } else if (this.el === 'Storm') { // a crackling blue beam: a core and zigzags round it
+        line(() => 0, W * 2.2, '#2f4fc8', 0.4); line(() => 0, W * 0.9, '#6a86ff', 0.8); line(() => 0, W * 0.35, '#ffffff', 1);
+        for (let j = 0; j < 2; j++) { ctx.globalAlpha = 0.9 * K.alpha; ctx.strokeStyle = '#cdd8ff'; ctx.lineWidth = 1.6; zig(ctx, f[0], f[1], t[0], t[1], W * 1.2, 12); }
       } else if (this.el === 'Frost') { // a crisp ice beam
         line(() => 0, W * 2.2, c, 0.3); line(() => 0, W * 1.1, c, 0.6); line(() => 0, W * 0.4, '#ffffff', 1);
         for (let j = 0; j < 6; j++) { const q = ((now * 0.9 + j / 6) % 1) * K.front, x = f[0] + dx * q, y = f[1] + dy * q, r = W * 0.7; ctx.globalAlpha = 0.9 * K.alpha; ctx.fillStyle = '#e6fbff'; ctx.save(); ctx.translate(x, y); ctx.rotate(now * 3 + j); ctx.fillRect(-r, -r * 0.15, r * 2, r * 0.3); ctx.fillRect(-r * 0.15, -r, r * 0.3, r * 2); ctx.restore(); }
@@ -561,6 +618,56 @@
       ctx.restore();
     }
   }
+
+  // a pillar (point 265): a column striking down from above onto the target, held a moment, then fading; Storm a bolt from the sky
+  class Pillar {
+    constructor(fx, el, at, gy, w) { Object.assign(this, { fx, el, at, gy, w, age: 0, done: false, drop: 0.16, dur: 0.35, fade: 0.6 }); }
+    step(dt) {
+      this.age += dt; if (this.age > this.drop + this.dur + this.fade) { this.done = true; return; }
+      if (this.age > this.drop && this.age < this.drop + this.dur) for (let i = 0; i < Math.round(dt * 80); i++) { const [o, , core] = TONES[this.el]; this.fx.p({ kind: this.el === 'Dark' ? 'smoke' : 'glowp', add: this.el !== 'Dark', x: this.at[0] + rnd(-this.w, this.w), y: this.gy - rnd(0, 6), vx: rnd(-60, 60), vy: rnd(-120, -30), life: rnd(0.3, 0.6), color: Math.random() < 0.4 ? core : o, size: rnd(5, 9), a: 0.6, grow: 1.4 }); }
+    }
+    draw(ctx) {
+      const a0 = this.age, x = this.at[0], [o, m2, core] = TONES[this.el], W = this.w;
+      const fall = clamp(a0 / this.drop, 0, 1), fadeT = clamp((a0 - this.drop - this.dur) / this.fade, 0, 1), A = Math.pow(1 - fadeT, 1.5), bot = lerp(-40, this.gy, fall * fall);
+      ctx.save(); ctx.globalCompositeOperation = 'lighter';
+      if (this.el === 'Storm') { ctx.globalAlpha = A; ctx.strokeStyle = '#cdd8ff'; ctx.lineWidth = 4; zig(ctx, x + rnd(-20, 20), -40, x, bot, 22, 10); ctx.strokeStyle = '#6a86ff'; ctx.lineWidth = 10; ctx.globalAlpha = 0.35 * A; zig(ctx, x, -40, x, bot, 18, 10); }
+      else {
+        for (const [wk, col, al] of [[3, o, 0.3], [1.6, m2, 0.55], [0.6, core, 0.9]]) { const gr = ctx.createLinearGradient(0, -40, 0, bot); gr.addColorStop(0, rgba(col, 0)); gr.addColorStop(0.5, rgba(col, al)); gr.addColorStop(1, rgba(col, al)); ctx.globalAlpha = A; ctx.fillStyle = gr; ctx.fillRect(x - W * wk / 2, -40, W * wk, bot + 40); }
+        if (this.el === 'Dark') { ctx.globalCompositeOperation = 'source-over'; ctx.globalAlpha = 0.7 * A; ctx.fillStyle = '#1a0626'; ctx.fillRect(x - W * 0.35, -40, W * 0.7, bot + 40); ctx.globalCompositeOperation = 'lighter'; }
+      }
+      if (fall >= 1) { // the strike at the ground: a ring and a flare
+        const k = clamp((a0 - this.drop) / 0.3, 0, 1); ctx.globalAlpha = (1 - k) * A; ctx.strokeStyle = core; ctx.lineWidth = 3; ctx.beginPath(); ctx.ellipse(x, this.gy, W * (1.5 + 4 * k), W * (0.4 + 1 * k), 0, 0, 7); ctx.stroke();
+        glowAt(ctx, x, this.at[1], W * 3.5, o, 0.8 * A); glowAt(ctx, x, this.gy, W * 2.5, core, 0.6 * A);
+      }
+      ctx.restore();
+    }
+  }
+
+  // the cast projectiles (point 265), in the element's tones: the orb (a fireball, an ice orb, a dark orb, a sun orb, ball lightning, a
+  // force orb) with a glowing tail, and the shards (pointed, with a streak each)
+  Proj.prototype.drawCast = function (ctx, p, ang) {
+    const [o, m2, core] = TONES[this.el], t = this.age;
+    ctx.globalCompositeOperation = 'lighter';
+    if (this.kind === 'orb') {
+      const B = this.big, H2 = this.hist; for (let i = 0; i < H2.length; i++) { const f = (i + 1) / H2.length; glowAt(ctx, H2[i][0], H2[i][1], 26 * f * B, o, 0.35 * f); }
+      glowAt(ctx, p[0], p[1], 40 * B, o, 0.9); glowAt(ctx, p[0], p[1], 24 * B, m2, 0.9);
+      if (this.el === 'Dark') { ctx.globalCompositeOperation = 'source-over'; ctx.fillStyle = '#1a0626'; ctx.beginPath(); ctx.arc(p[0], p[1], 12, 0, 7); ctx.fill(); ctx.globalCompositeOperation = 'lighter'; ctx.strokeStyle = core; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(p[0], p[1], 13 + Math.sin(t * 20) * 1.5, 0, 7); ctx.stroke(); }
+      else glowAt(ctx, p[0], p[1], 11, core, 1);
+      if (this.el === 'Storm') { ctx.strokeStyle = '#cdd8ff'; ctx.lineWidth = 1.5; for (let j = 0; j < 3; j++) { const a = rnd(0, 6.283); zig(ctx, p[0], p[1], p[0] + Math.cos(a) * 26, p[1] + Math.sin(a) * 26, 5, 4); } }
+      if (this.el === 'Frost') { ctx.fillStyle = '#ffffff'; ctx.save(); ctx.translate(p[0], p[1]); ctx.rotate(t * 4); for (let j = 0; j < 3; j++) { ctx.rotate(Math.PI / 3); ctx.fillRect(-15, -1.2, 30, 2.4); } ctx.restore(); }
+    } else for (let k = 0; k < 4; k++) {
+      const q = this.shardPos(k); if (!q || q[2] >= 1) continue;
+      const back = this.shardPos(k) && [q[0] - Math.cos(ang) * 40, q[1] - Math.sin(ang) * 40];
+      const gr = ctx.createLinearGradient(back[0], back[1], q[0], q[1]); gr.addColorStop(0, rgba(o, 0)); gr.addColorStop(1, rgba(m2, 0.8));
+      ctx.strokeStyle = gr; ctx.lineWidth = 4; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(back[0], back[1]); ctx.lineTo(q[0], q[1]); ctx.stroke();
+      glowAt(ctx, q[0], q[1], 16, o, 0.7);
+      ctx.save(); ctx.translate(q[0], q[1]); ctx.rotate(ang);
+      if (this.el === 'Dark') { ctx.globalCompositeOperation = 'source-over'; ctx.fillStyle = '#1a0626'; } else ctx.fillStyle = core;
+      ctx.beginPath(); ctx.moveTo(12, 0); ctx.lineTo(-4, -4); ctx.lineTo(-10, 0); ctx.lineTo(-4, 4); ctx.closePath(); ctx.fill();
+      if (this.el === 'Dark') { ctx.globalCompositeOperation = 'lighter'; ctx.strokeStyle = core; ctx.lineWidth = 1.2; ctx.stroke(); }
+      ctx.restore();
+    }
+  };
 
   // a stream (part 7): a jet from the mouth or emit point to the hit point, or a cone over several, held for the release
   class Stream {
@@ -651,45 +758,52 @@
     let del;
     // a cast with no focus and no open hand leaves from the held item's end (an enchanted mace's head, a holy mirror's face; point 257)
     const fromItem = cast && ['blade', 'haft', 'point', 'flexible', 'shield'].includes(shape);
+    const castish = fromItem || shape === 'focus' || (cast && shape === 'unarmed');
     if (fromItem) del = storm ? 'instant' : 'beam';
     else if (CONTACT.has(shape) || shape === 'shield') del = cast && shape === 'natural' ? 'stream' : cast && shape === 'unarmed' ? (storm ? 'instant' : 'beam') : 'contact';
     else if (shape === 'launcher') del = storm ? 'instant' : 'arrow';
     else if (shape === 'thrown') del = 'bomb';
     else del = storm ? 'instant' : 'beam'; // focus
+    if (castish) del = FORM_DEL[cfg.form || FORM_DEFAULT[el]];
     let shown = del;
-    if (n > 1) shown = { contact: 'wave', bolt: 'wave', beam: 'wave', arrow: 'volley', instant: 'chain', stream: 'cone', bomb: 'bomb' }[del];
+    // an area move (point 266): a swing is a cleave (a stomp, a fist or a foot, a ground wave); a cast takes its form
+    if (n > 1) shown = { contact: ['blade', 'haft', 'point', 'flexible', 'natural', 'companion'].includes(shape) ? 'cleave' : 'wave', bolt: 'wave', beam: 'sweep', orb: 'blast', shards: 'shardfan', jet: 'cone', pillar: 'pillar', arrow: 'volley', instant: 'chain', stream: 'cone', bomb: 'bomb' }[del];
     const end = itemEnd(item);
     const reach = end || [FA.box[2], FA.points.chest[1]];
     const emit = (del === 'stream' ? FA.points.mouth || end : end) || FA.points.handF || FA.points.chest;
     const arc = item ? S.arcs[rA + ':' + shape] : null;
-    const trailOn = (del === 'contact') && !!arc && arc.trail && item.ok; // a cast's ranged move has no swing trail; a failed item loses its trail
+    const trailOn = (del === 'contact') && !!arc && (arc.trail || shown === 'cleave') && item.ok; // a cast's ranged move has no swing trail; a failed item loses its trail
     const T = TELE[cfg.weight], R = REL[cfg.weight], o = OUT[cfg.outcome], tier = cfg.outcome === 'weak' && cfg.kill ? 'big' : o.tier;
     // placement: a contact move lunges until its reach meets the target's front edge, overlapping it by 4% of the target's width
     let L = 0, lungeNote = '';
     const T0 = Ts[0], FT = T0.fr('idle'), frontX = T0.x + T0.f * (FT.box[2] - T0.gx0) * T0.k, widthT = (FT.box[2] - FT.box[0]) * T0.k;
-    if (shown === 'contact') {
+    if (shown === 'contact' || shown === 'cleave') {
       const want = frontX + A.f * 0.04 * widthT, have = A.P(reach, rA, 0)[0]; L = want - have;
       lungeNote = `lunge ${Math.round(A.f * L)} px (reach ${end ? END[shape] : 'box front (no point)'} on ${rA})`;
     } else lungeNote = n > 1 ? 'area: no lunge' : 'stays in place';
     // the hit points
     const chestOf = (u, jit = true) => { const F = u.fr('hurt'), c = u.P(F.points.chest, 'hurt'), fh = u.figH(); return jit ? [c[0] + rnd(-0.04, 0.04) * fh, c[1] + rnd(-0.05, 0.05) * fh] : c; };
     const hits = Ts.map((u) => chestOf(u));
-    if (shown === 'contact') { const r = A.P(reach, rA, L), F = T0.fr('idle'), top = T0.P(F.points.head, 'idle')[1], bot = T0.P(F.points.belt || F.points.chest, 'idle')[1]; hits[0] = [r[0], clamp(r[1], top, Math.max(top, bot))]; }
+    if (shown === 'contact' || shown === 'cleave') { const r = A.P(reach, rA, L), F = T0.fr('idle'), top = T0.P(F.points.head, 'idle')[1], bot = T0.P(F.points.belt || F.points.chest, 'idle')[1]; hits[0] = [r[0], clamp(r[1], top, Math.max(top, bot))]; }
     const emitS = A.P(emit, rA, 0);
     const center = [hits.reduce((s, h) => s + h[0], 0) / n, hits.reduce((s, h) => s + h[1], 0) / n];
     // the contact times
     let tc = [], rel = R, flight = 0, kind = null;
+    const oneShot = n > 1 && (del === 'bomb' || shown === 'blast'), fanned = shown === 'volley' || shown === 'shardfan'; // one blast over the group; one shot to each
     if (shown === 'contact') tc = [T + R];
+    else if (shown === 'cleave') tc = Ts.map((_, i) => T + R * 0.7 + i * 45); // each target hit as the big band reaches it
+    else if (shown === 'sweep') { rel = Math.max(STREAM[cfg.weight], 90 + 120 * (n - 1) + 150); tc = Ts.map((_, i) => T + 90 + i * 120); }
     else if (shown === 'instant') tc = [T + 30];
     else if (shown === 'chain') tc = Ts.map((_, i) => T + 30 + i * 50);
-    else if (shown === 'stream' || shown === 'cone' || shown === 'beam') { rel = STREAM[cfg.weight]; tc = Ts.map((_, i) => T + 90 + i * 50); }
+    else if (shown === 'stream' || shown === 'cone' || shown === 'beam' || shown === 'jet') { rel = STREAM[cfg.weight]; tc = Ts.map((_, i) => T + 90 + i * 50); }
+    else if (shown === 'pillar') tc = Ts.map((_, i) => T + 160 + i * 60);
     else if (shown === 'wave') { const x0 = A.P(reach, rA, 0)[0]; tc = Ts.map((u) => T + R * 0.5 + (Math.abs(u.x - u.f * 0.25 * widthT - x0) / SPEED.wave) * 1000); }
     else { kind = shown === 'volley' ? 'arrow' : del === 'bomb' ? 'bomb' : del; const sp = SPEED[kind];
-      const tgt = del === 'bomb' && n > 1 ? [center] : hits;
+      const tgt = oneShot ? [center] : hits;
       flight = tgt.map((h) => Math.hypot(h[0] - emitS[0], h[1] - emitS[1]) / sp * 1000);
-      tc = del === 'bomb' && n > 1 ? Ts.map((_, i) => T + R + flight[0] + i * 50) : Ts.map((_, i) => T + R + flight[i] + (shown === 'volley' ? i * 30 : 0)); }
+      tc = oneShot ? Ts.map((_, i) => T + R + flight[0] + i * 50) : Ts.map((_, i) => T + R + flight[i] + (fanned ? i * 30 : 0)); }
     const H = HOLD[tier], last = Math.max(...tc), endHold = Math.max(last + H, T + rel), total = endHold + 1000;
-    return { A, Ts, n, rW, rA, item, shape, del, shown, el, cfg, o, tier, T, R, rel, L, lungeNote, hits, emit, emitS, center, tc, H, endHold, total, arc, trailOn, kind, flight, cast, hasCast, reach };
+    return { oneShot, fanned, A, Ts, n, rW, rA, item, shape, del, shown, el, cfg, o, tier, T, R, rel, L, lungeNote, hits, emit, emitS, center, tc, H, endHold, total, arc, trailOn, kind, flight, cast, hasCast, reach };
   }
 
   class Beat {
@@ -703,20 +817,26 @@
       at(p.T, () => {
         if (p.shown !== 'contact' && p.shown !== 'wave') { const e = A.P(p.emit, p.rA); fx.glow(e[0], e[1], 34 * ws, c, 0.18, 1); fx.glow(e[0], e[1], 14 * ws, RIM[p.el], 0.1); }
         if (p.trailOn || (p.shown === 'wave' && p.arc && p.arc.trail && p.item.ok)) {
-          const pts = arcPoints(p.arc, p.shape).map((q) => A.P(q, p.rA, p.shown === 'contact' ? p.L : 0));
-          const phys = p.el === 'Physical', band = sweepBand(p.arc, p.shape), toStage = (q) => A.P(q, p.rA, p.shown === 'contact' ? p.L : 0);
-          if (band) fx.ribbons.push({ tip: band.tip.map(toStage), base: band.base.map(toStage), age: 0, sweep: p.R / 1000, hold: (p.endHold - p.T - p.R) / 1000, fade: 0.9, color: phys ? '#9fb0c8' : c, edge: phys ? '#ffffff' : RIM[p.el], edgeW: 2.5 * ws * (A.figH() / 170), alpha: phys ? 0.85 : 1 });
-          else fx.ribbons.push({ pts, age: 0, sweep: p.R / 1000, hold: (p.endHold - p.T - p.R) / 1000, fade: 0.9, width: 26 * ws * (A.figH() / 170), color: phys ? '#e8ecf2' : c, core: phys ? null : RIM[p.el], alpha: phys ? 0.55 : 0.95, flex: p.shape === 'flexible' ? 0.08 * A.figH() : 0 });
+          const pts = arcPoints(p.arc, p.shape).map((q) => A.P(q, p.rA, p.shown === 'contact' || p.shown === 'cleave' ? p.L : 0));
+          const toStage = (q) => A.P(q, p.rA, p.shown === 'contact' || p.shown === 'cleave' ? p.L : 0);
+          // a cleave (point 266): the swing's band scaled out from the grip until its tip reaches past the farthest target
+          let scale = 1;
+          if (p.shown === 'cleave' && p.arc.gripTo) { const g = toStage(p.arc.gripTo), tp = toStage(p.arc.to), far = Math.max(...p.hits.map((h) => Math.hypot(h[0] - g[0], h[1] - g[1]))); scale = clamp((far + 30) / Math.max(20, Math.hypot(tp[0] - g[0], tp[1] - g[1])), 1, 4); }
+          const phys = p.el === 'Physical', band = sweepBand(p.arc, p.shape, 28, scale);
+          if (band) fx.ribbons.push({ tip: band.tip.map(toStage), base: band.base.map(toStage), grip: band.grip.map(toStage), age: 0, sweep: p.R / 1000, hold: (p.endHold - p.T - p.R) / 1000, fade: 0.9, color: phys ? '#9fb0c8' : c, edge: phys ? '#ffffff' : RIM[p.el], edgeW: 2.5 * ws * (A.figH() / 170), alpha: phys ? 0.85 : 1, el: p.el });
+          else fx.ribbons.push({ pts, age: 0, sweep: p.R / 1000, hold: (p.endHold - p.T - p.R) / 1000, fade: 0.9, width: 26 * ws * (A.figH() / 170), color: phys ? '#e8ecf2' : c, core: phys ? null : RIM[p.el], alpha: phys ? 0.55 : 0.95, flex: p.shape === 'flexible' ? 0.08 * A.figH() : 0, el: p.el });
         }
         if (p.shown === 'instant' || p.shown === 'chain') p.Ts.forEach((u, i) => at(p.tc[i] - 30, () => this.lightning(A.P(p.emit, p.rA), p.hits[i])));
         if (p.shown === 'stream' || p.shown === 'cone') fx.streams.push(new Stream(fx, p.el, () => A.P(p.emit, p.rA), p.hits, p.rel / 1000));
-        if (p.shown === 'beam') fx.streams.push(new Beam(fx, p.el, () => A.P(p.emit, p.rA), p.hits[0], p.rel / 1000, 11 * ws * (A.figH() / 170)));
+        if (p.shown === 'sweep') fx.streams.push(new Beam(fx, p.el, () => A.P(p.emit, p.rA), p.hits, p.rel / 1000, 11 * ws * (A.figH() / 170), 'beam'));
+        if (p.shown === 'beam' || p.shown === 'jet') fx.streams.push(new Beam(fx, p.el, () => A.P(p.emit, p.rA), p.hits[0], p.rel / 1000, 11 * ws * (A.figH() / 170), p.shown === 'jet' ? 'stream' : 'beam'));
+        if (p.shown === 'pillar') p.Ts.forEach((u, i) => at(p.tc[i] - 160, () => fx.streams.push(new Pillar(fx, p.el, p.hits[i], sc.gy, 13 * ws * (A.figH() / 170)))));
         if (p.shown === 'wave') { const x0 = A.P(p.reach, p.rA, 0)[0]; const far = Math.max(...p.Ts.map((u) => Math.abs(u.x - x0))) + 60; fx.waves.push(waveFx(x0, sc.gy, A.f, far, SPEED.wave, p.el, ws, p.R / 2000)); }
       });
       if (p.kind) { // projectiles leave mid-release and land at contact
-        const launch = p.T + p.R * 0.5, tgts = p.del === 'bomb' && p.n > 1 ? [p.center] : p.hits;
-        tgts.forEach((h, i) => at(launch + (p.shown === 'volley' ? i * 30 : 0), () => { const e = A.P(p.emit, p.rA), d = Math.hypot(h[0] - e[0], h[1] - e[1]);
-          fx.projs.push(new Proj(fx, p.kind, p.el, e, h, (p.tc[p.del === 'bomb' && p.n > 1 ? 0 : i] - launch - (p.shown === 'volley' ? i * 30 : 0)) / 1000, { arcH: p.kind === 'bomb' ? d * 0.35 : p.kind === 'arrow' ? d * 0.06 : 0 })); }));
+        const launch = p.T + p.R * 0.5, tgts = p.oneShot ? [p.center] : p.hits;
+        tgts.forEach((h, i) => at(launch + (p.fanned ? i * 30 : 0), () => { const e = A.P(p.emit, p.rA), d = Math.hypot(h[0] - e[0], h[1] - e[1]);
+          fx.projs.push(new Proj(fx, p.kind, p.el, e, h, (p.tc[p.oneShot ? 0 : i] - launch - (p.fanned ? i * 30 : 0)) / 1000, { big: p.shown === 'blast', arcH: p.kind === 'bomb' ? d * 0.35 : p.kind === 'arrow' ? d * 0.06 : 0 })); }));
       }
       // contact: one impact (an area move: one big burst over the group), each target its flash, hurt frame and number
       const dir = A.f;
@@ -847,10 +967,10 @@
     sel('b-att', setOpts(() => true), 'greenskins'); sel('b-tgt', setOpts((s) => s.kind !== 'painted'), 'm-shield');
     sel('b-el', Object.keys(EL).map((k) => [k, k]), 'Physical'); sel('b-out', Object.keys(OUT).map((k) => [k, k]), 'normal');
     sel('b-ap', [['none', 'none'], ['dot', 'damage over time'], ['stun', 'stun'], ['weaken', 'weaken'], ['mark', 'mark']], 'none');
-    sel('b-area', [['1', '1 target'], ['3', '3 targets (area)']], '1'); sel('b-w', [['light', 'light'], ['normal', 'normal'], ['heavy', 'heavy']], 'normal'); sel('b-kind', [['attack', 'attack'], ['cast', 'cast']], 'attack');
+    sel('b-area', [['1', '1 target'], ['3', '3 targets (area)']], '1'); sel('b-w', [['light', 'light'], ['normal', 'normal'], ['heavy', 'heavy']], 'normal'); sel('b-kind', [['attack', 'attack'], ['cast', 'cast']], 'attack'); sel('b-form', [['', 'by element (the default)'], ['beam', 'beam'], ['orb', 'orb (fireball)'], ['shards', 'shards'], ['stream', 'stream'], ['pillar', 'pillar from above'], ['lightning', 'lightning']], '');
     $('b-auto').checked = !reduceMotion;
     let gap = 0;
-    const cfg = () => ({ el: $('b-el').value, outcome: $('b-out').value, applies: $('b-ap').value, area: +$('b-area').value, weight: $('b-w').value, kind: $('b-kind').value });
+    const cfg = () => ({ el: $('b-el').value, outcome: $('b-out').value, applies: $('b-ap').value, area: +$('b-area').value, weight: $('b-w').value, kind: $('b-kind').value, form: $('b-form').value || null });
     const rebuild = () => { buildFight(sc, $('b-att').value, $('b-tgt').value, +$('b-area').value, 0.85, { aL: 250, aR: 860, tR: 700, tL: 400 }); sc.beat = null; sc.fx.clear(); play(); };
     const play = () => {
       for (const u of sc.units) { u.force = null; u.lunge = 0; u.st.dot = null; u.st.stun = false; u.st.weak = false; u.st.mark = false; u.markStamp = undefined; }
@@ -859,11 +979,11 @@
     const describe = (p) => {
       const arcTxt = p.arc ? `${p.rA}:${p.shape} (${p.arc.via ? 'through the swing point' : 'fallback round the grip'}, travel ${p.arc.travel}, trail ${p.arc.trail ? 'on' : 'off'})` : 'none';
       $('b-desc').innerHTML = `<b>${p.shown}</b> from ${p.item ? `${p.item.slot} ${p.item.shape}${p.item.ok ? '' : ' (failed check)'}` : 'no item (unarmed fallback)'} on <code>${p.rW}</code> → <code>${p.rA}</code>${p.cast && !p.hasCast ? ' (no cast frames: the attack pair)' : ''} · arc ${arcTxt} · swing trail ${p.trailOn || (p.shown === 'wave' && p.arc && p.arc.trail) ? 'yes' : 'no'} · ${p.lungeNote}<br>`
-        + `telegraph ${p.T} · release ${Math.round(p.rel)} · travel ${Math.round(Math.max(0, Math.max(...p.tc) - p.T - (p.shown === 'stream' || p.shown === 'cone' || p.shown === 'beam' ? 90 : p.shown.startsWith('inst') || p.shown === 'chain' ? 30 : p.R)))} · hold ${p.H} (${p.tier}) · linger 1000 ms · material ${p.Ts[0].S.material}`;
+        + `telegraph ${p.T} · release ${Math.round(p.rel)} · travel ${Math.round(Math.max(0, Math.max(...p.tc) - p.T - (p.shown === 'stream' || p.shown === 'cone' || p.shown === 'beam' || p.shown === 'jet' ? 90 : p.shown === 'pillar' ? 160 : p.shown.startsWith('inst') || p.shown === 'chain' ? 30 : p.R)))} · hold ${p.H} (${p.tier}) · linger 1000 ms · material ${p.Ts[0].S.material}`;
     };
     sc.onStep = (dt) => { if (sc.beat && sc.beat.done) { if ($('b-auto').checked) { gap += dt; if (gap > 0.4) play(); } } };
     for (const id of ['b-att', 'b-tgt', 'b-area']) $(id).addEventListener('change', rebuild);
-    for (const id of ['b-el', 'b-out', 'b-ap', 'b-w', 'b-kind']) $(id).addEventListener('change', play);
+    for (const id of ['b-el', 'b-out', 'b-ap', 'b-w', 'b-kind', 'b-form']) $(id).addEventListener('change', play);
     $('b-play').addEventListener('click', play);
     for (const b of document.querySelectorAll('[data-speed]')) b.addEventListener('click', () => { for (const s of scenes) if (s.group === 'beat' || s === sc) s.speed = +b.dataset.speed; document.querySelectorAll('[data-speed]').forEach((x) => x.setAttribute('aria-pressed', x === b)); });
     sc.group = 'beat'; rebuild();
@@ -904,7 +1024,7 @@
         if (role !== 'work-b') return;
         const F = u.fr('work-b'), it = u.mainItem(F), e = itemEnd(it) || F.points.handF || F.points.chest, a = it && u.S.arcs['work-b:' + it.shape];
         const band = a && a.trail && it.ok && sweepBand(a, a.shape), toW = (q) => u.P(q, 'work-b');
-        if (band) sc.fx.ribbons.push({ tip: band.tip.map(toW), base: band.base.map(toW), age: 0, sweep: 0.1, hold: 0.1, fade: 0.6, color: '#9fb0c8', edge: '#ffffff', edgeW: 1.8 * (u.figH() / 170), alpha: 0.5 });
+        if (band) sc.fx.ribbons.push({ tip: band.tip.map(toW), base: band.base.map(toW), grip: band.grip.map(toW), age: 0, sweep: 0.1, hold: 0.1, fade: 0.6, color: '#9fb0c8', edge: '#ffffff', edgeW: 1.8 * (u.figH() / 170), alpha: 0.5 });
         else if (a && a.trail && it.ok) sc.fx.ribbons.push({ pts: arcPoints(a, a.shape).map((q) => u.P(q, 'work-b')), age: 0, sweep: 0.1, hold: 0.1, fade: 0.3, width: 9 * (u.figH() / 170), color: '#e8ecf2', core: null, alpha: 0.35, flex: 0 });
         const q = u.P(e, 'work-b'); sc.fx.work($('w-mat').value, q[0], q[1], u.f);
       };
@@ -929,7 +1049,10 @@
       const g2 = c.createLinearGradient(0, sc.gy, 0, sc.H); g2.addColorStop(0, indoor ? '#3a322a' : `rgb(${50 + 60 * e},${56 + 70 * e},${40 + 40 * e})`); g2.addColorStop(1, '#16130f'); c.fillStyle = g2; c.fillRect(0, sc.gy, sc.W, sc.H - sc.gy);
     }, cast: (c, sc) => {
       const { th, e, day } = sun(), want = !$('sh-in').checked && day ? clamp(e / 0.25, 0, 1) : 0; castA = lerp(castA, want, 0.15);
-      const skew = clamp(Math.cos(th) / Math.max(e, 0.22) * 0.9, -3, 3), sy = 0.14 + 0.3 * (1 - e);
+      // the sun is behind the scene (the designer: "sun is usually BEHIND the unit so shadow should drop to front not back"): the
+      // silhouette is flipped down onto the ground in front, toward the viewer; short at noon, longer toward dusk, leaning a little
+      // left or right as the sun crosses the sky
+      const skew = clamp(Math.cos(th) * 0.7, -1, 1), sy = -(0.12 + 0.32 * (1 - e));
       for (const u of sc.units) u.drawCastShadow(c, skew, sy, 0.36 * castA);
     } });
     sc.units = names.map((n, i) => new Unit(sc, n, 120 + i * 190, i === 0 ? 1 : -1, 0.62)); sc.att = sc.units[0];
