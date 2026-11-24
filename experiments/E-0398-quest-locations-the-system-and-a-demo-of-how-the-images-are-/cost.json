@@ -84089,5 +84089,385 @@
    "total_tokens": 1081
   },
   "cost": 0.01055
+ },
+ {
+  "at": "2026-11-24T05:19:44.238Z",
+  "round": "bulk",
+  "tag": "otherworld/slavers/room-bazaar-gate",
+  "batch": "batch_6b050f4dd2688190bb46ddb8cc6216e4",
+  "usage": {
+   "input_tokens": 434,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 434
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 736
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T05:19:44.244Z",
+  "round": "bulk",
+  "tag": "otherworld/slavers/room-cage-row",
+  "batch": "batch_6b050f4dd2688190bb46ddb8cc6216e4",
+  "usage": {
+   "input_tokens": 433,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 433
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 735
+  },
+  "cost": 0.00561
+ },
+ {
+  "at": "2026-11-24T05:19:44.251Z",
+  "round": "bulk",
+  "tag": "otherworld/slavers/room-contract-alley",
+  "batch": "batch_6b050f4dd2688190bb46ddb8cc6216e4",
+  "usage": {
+   "input_tokens": 437,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 437
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 739
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T05:19:44.257Z",
+  "round": "bulk",
+  "tag": "otherworld/slavers/room-brimstone-pits",
+  "batch": "batch_6b050f4dd2688190bb46ddb8cc6216e4",
+  "usage": {
+   "input_tokens": 429,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 429
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 731
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:19:44.264Z",
+  "round": "bulk",
+  "tag": "otherworld/slavers/room-spice-stalls",
+  "batch": "batch_6b050f4dd2688190bb46ddb8cc6216e4",
+  "usage": {
+   "input_tokens": 429,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 429
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 731
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:19:44.270Z",
+  "round": "bulk",
+  "tag": "otherworld/slavers/room-feast-pavilion",
+  "batch": "batch_6b050f4dd2688190bb46ddb8cc6216e4",
+  "usage": {
+   "input_tokens": 432,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 432
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 734
+  },
+  "cost": 0.00561
+ },
+ {
+  "at": "2026-11-24T05:19:44.276Z",
+  "round": "bulk",
+  "tag": "otherworld/slavers/room-idol-plaza",
+  "batch": "batch_6b050f4dd2688190bb46ddb8cc6216e4",
+  "usage": {
+   "input_tokens": 433,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 433
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 735
+  },
+  "cost": 0.00561
+ },
+ {
+  "at": "2026-11-24T05:19:44.282Z",
+  "round": "bulk",
+  "tag": "otherworld/slavers/room-rib-bridge",
+  "batch": "batch_6b050f4dd2688190bb46ddb8cc6216e4",
+  "usage": {
+   "input_tokens": 440,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 440
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 742
+  },
+  "cost": 0.00563
+ },
+ {
+  "at": "2026-11-24T05:19:44.291Z",
+  "round": "bulk",
+  "tag": "otherworld/slavers/room-curio-tent",
+  "batch": "batch_6b050f4dd2688190bb46ddb8cc6216e4",
+  "usage": {
+   "input_tokens": 428,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 428
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 730
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:19:44.297Z",
+  "round": "bulk",
+  "tag": "otherworld/slavers/room-mortals-corner",
+  "batch": "batch_6b050f4dd2688190bb46ddb8cc6216e4",
+  "usage": {
+   "input_tokens": 429,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 429
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 731
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:19:44.303Z",
+  "round": "bulk",
+  "tag": "otherworld/slavers/room-bazaar-holding-yard",
+  "batch": "batch_6b050f4dd2688190bb46ddb8cc6216e4",
+  "usage": {
+   "input_tokens": 475,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 475
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 777
+  },
+  "cost": 0.00572
+ },
+ {
+  "at": "2026-11-24T05:19:44.309Z",
+  "round": "bulk",
+  "tag": "otherworld/slavers/room-the-peddler-s-great-tent",
+  "batch": "batch_6b050f4dd2688190bb46ddb8cc6216e4",
+  "usage": {
+   "input_tokens": 473,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 473
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 775
+  },
+  "cost": 0.00571
+ },
+ {
+  "at": "2026-11-24T05:19:44.319Z",
+  "round": "bulk",
+  "tag": "otherworld/slavers/sheet-brimstone-till",
+  "batch": "batch_6b050f4dd2688190bb46ddb8cc6216e4",
+  "usage": {
+   "input_tokens": 526,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 526
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1154
+  },
+  "cost": 0.01073
+ },
+ {
+  "at": "2026-11-24T05:19:44.327Z",
+  "round": "bulk",
+  "tag": "otherworld/slavers/sheet-cart-of-red-silk-and-spice",
+  "batch": "batch_6b050f4dd2688190bb46ddb8cc6216e4",
+  "usage": {
+   "input_tokens": 541,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 541
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1169
+  },
+  "cost": 0.01077
+ },
+ {
+  "at": "2026-11-24T05:19:44.333Z",
+  "round": "bulk",
+  "tag": "otherworld/slavers/sheet-grinning-luck-idol",
+  "batch": "batch_6b050f4dd2688190bb46ddb8cc6216e4",
+  "usage": {
+   "input_tokens": 521,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 521
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1149
+  },
+  "cost": 0.01072
+ },
+ {
+  "at": "2026-11-24T05:19:44.339Z",
+  "round": "bulk",
+  "tag": "otherworld/slavers/sheet-spiked-iron-turnstile",
+  "batch": "batch_6b050f4dd2688190bb46ddb8cc6216e4",
+  "usage": {
+   "input_tokens": 531,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 531
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1159
+  },
+  "cost": 0.01075
+ },
+ {
+  "at": "2026-11-24T05:19:49.450Z",
+  "round": "bulk",
+  "tag": "otherworld/slavers/sheet-mortal-in-a-gilded-birdcage",
+  "batch": "batch_6b050f4fd48c8190814ef9d5d188101e",
+  "usage": {
+   "input_tokens": 1126,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 614
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1754
+  },
+  "cost": 0.013
+ },
+ {
+  "at": "2026-11-24T05:19:49.456Z",
+  "round": "bulk",
+  "tag": "otherworld/slavers/sheet-mortal-broker-at-the-scales",
+  "batch": "batch_6b050f4fd48c8190814ef9d5d188101e",
+  "usage": {
+   "input_tokens": 1101,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 589
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1729
+  },
+  "cost": 0.01294
+ },
+ {
+  "at": "2026-11-24T05:19:49.469Z",
+  "round": "bulk",
+  "tag": "otherworld/slavers/sheet-mortal-healer-on-a-stool",
+  "batch": "batch_6b050f4fd48c8190814ef9d5d188101e",
+  "usage": {
+   "input_tokens": 1091,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 579
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1719
+  },
+  "cost": 0.01292
  }
 ]

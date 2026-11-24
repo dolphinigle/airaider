@@ -1,0 +1,256 @@
+<title>Unit Effects</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Unit Effects: the proposal for particles and effects on mercs and foes (D-1103 point 250). Same look as the Particle System page.
+   Layout: one reading column; the goal, then every goal in four tables, then the system in parts, then the open questions. */
+:root {
+  --bg: #f3f4f6; --panel: #ffffff; --ink: #1b2230; --muted: #5b6474; --line: #d9dde4;
+  --gold: #a8740d; --gold-soft: #f6ead0; --safe: #1f7a5a; --safe-soft: #dcefe6; --info: #3c5a99; --info-soft: #e1e8f6;
+  --fig: #c9ced8; --fig-ink: #1b2230;
+  --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12161d; --panel: #1a2029; --ink: #e6e9ef; --muted: #98a1b1; --line: #2c3441;
+  --gold: #e5b14a; --gold-soft: #3a2f17; --safe: #5cc79c; --safe-soft: #173329; --info: #8eaaf0; --info-soft: #1e2a45;
+  --fig: #3a4352; --fig-ink: #e6e9ef; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #12161d; --panel: #1a2029; --ink: #e6e9ef; --muted: #98a1b1; --line: #2c3441;
+  --gold: #e5b14a; --gold-soft: #3a2f17; --safe: #5cc79c; --safe-soft: #173329; --info: #8eaaf0; --info-soft: #1e2a45;
+  --fig: #3a4352; --fig-ink: #e6e9ef; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.55; margin: 0; }
+.wrap { max-width: 1080px; margin: 0 auto; padding-block: 40px 72px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 44px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.1; margin: 0; text-wrap: balance; }
+h1 { font-size: 44px; } h2 { font-size: 30px; } h3 { font-size: 21px; }
+p { margin: 0; max-width: 78ch; }
+header, section, .part { display: flex; flex-direction: column; gap: 14px; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.lede { color: var(--muted); font-size: 16px; }
+.sec-head { display: flex; flex-direction: column; gap: 6px; border-bottom: 2px solid var(--ink); padding-bottom: 8px; }
+.rules { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.rules li { padding: 2px 0 2px 14px; border-left: 2px solid var(--safe); max-width: 84ch; overflow-wrap: anywhere; }
+.rules li.pro { border-left-color: var(--gold); }
+.rules li.q { border-left-color: var(--info); }
+.tag { display: inline-flex; font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; white-space: nowrap; vertical-align: middle; color: var(--safe); background: var(--safe-soft); }
+.tag.pro { color: var(--gold); background: var(--gold-soft); }
+.tag.q { color: var(--info); background: var(--info-soft); }
+.note { font-size: 13px; color: var(--muted); }
+.scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 500; white-space: nowrap; }
+td:first-child { font-family: var(--mono); font-size: 12.5px; white-space: nowrap; color: var(--muted); }
+tr:last-child td { border-bottom: 0; }
+code { font-family: var(--mono); font-size: 12.5px; }
+.cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+@media (max-width: 760px) { .cols { grid-template-columns: minmax(0, 1fr); } }
+.fig { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 12px; }
+.fig svg { width: 100%; height: auto; display: block; }
+.sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -1px; border: 1px solid var(--line); }
+.flow { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-family: var(--mono); font-size: 12.5px; }
+.flow span { padding: 6px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); }
+.flow i { font-style: normal; color: var(--muted); }
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">Proposal · D-1103 point 250 · mercs and foes</div>
+  <h1>Unit Effects</h1>
+  <p class="lede">How mercs and foes show what the fight's rules are doing to them, built on the same particle system as the rooms and curios. This page designs the system and lists every goal it must serve. The exact look of each effect comes later.</p>
+</header>
+
+<section>
+  <div class="sec-head"><h2>The goal</h2></div>
+  <p><b>Every rule fact a viewer should notice in a fight is visible on the unit it belongs to, so a player's preparation pays off and the fight reads at a glance.</b> A fire sword glows even while its holder stands idle. A buffed merc carries a gold aura. A poisoned foe drips green. A boss and an elite look like what they are. A hit that lands on a weakness bursts bigger than one that is resisted.</p>
+  <ul class="rules">
+    <li><b>Presentation, not mechanics</b> (points 9, 12, 44). The effects add no rules. They show what the simulation already decided: its setup, its timeline of states, and its log of events.</li>
+    <li><b>Gear and training pay off by looking cool</b> (points 18, 19). A merc's conversion, items and mods show on the merc. Two copies of the same sprite look different once their gear differs (point 192).</li>
+    <li><b>One system</b> (points 165, 229, 236). Mercs and foes use the same anchors, recipes and table. The rooms' and curios' particle types are reused for what a sprite itself shows. The effects on this page are drawn by code, at E-0397's approved quality when the real game is built.</li>
+    <li><b>Readable before pretty</b> (point 183, UI readability). Each unit has a limit per channel, and anything over the limit still shows as a pill. Every effect also has a text form, which keeps the fight playable as text.</li>
+  </ul>
+</section>
+
+<section>
+  <div class="sec-head"><h2>Every goal <span class="tag pro">proposed</span></h2></div>
+  <p>This is every fact in the current rules that a viewer might need to see, sorted by how long it lasts, with no exceptions. The last column is the channel that shows it (the channels are defined in part 2 below). Sources are D-1103 points, the engine's data, and the Enemy Mods and Foe Archetypes pages.</p>
+
+  <h3>A. Identity: known at setup, shown for the whole fight</h3>
+  <div class="scroll"><table><thead><tr><th>Goal</th><th>What the viewer sees</th><th>From the rules</th><th>Channel</th></tr></thead><tbody>
+    <tr><td>A1 element</td><td>The unit's damage element: the weapon (or just its head) glows in that colour in every pose, and its trails, shots and casts take the colour too</td><td>Element conversion mod, a Magic merc's element, Spirit, a Fire-, Frost- or Storm-touched quest mod; points 171, 194</td><td>weapon, event</td></tr>
+    <tr><td>A2 rank</td><td>An elite has a quiet aura and a boss has a strong one; a boss is drawn larger and gets its intro card</td><td>common / elite / boss; points 184, 185, 192</td><td>aura</td></tr>
+    <tr><td>A3 starred mods</td><td>Each of an elite's or boss's mods has its own mark: Tough, a heavy stone sheen; Resistant, a faint shield shimmer; Strong, embers on the weapon; Fast, afterimage streaks; Poisonous, green drips from the weapon</td><td>Tough, Resistant, Strong, Fast, Poisonous (1-5★); point 3</td><td>weapon, body, shader, pill</td></tr>
+    <tr><td>A4 quest mods</td><td>One look shared by every foe on the quest: Ethereal, see-through with wisps; Iron-, Hex- or Radiant-skinned, a metal, violet or golden sheen; Regenerating, green motes; Vampiric, red motes; Thorns, a spike glint; Mirrored, a glassy sheen; touched, element wisps on every weapon; Ambush, the Smoke weather (point 248)</td><td>the T3 counter mods</td><td>shader, body, ground, weather</td></tr>
+    <tr><td>A5 nightmare mods</td><td>Undying, a faint grave-light; Ironclad, a plated sheen; Frenzied, a red tremor; Herculean, a swollen red outline</td><td>the T4 mods</td><td>aura, shader</td></tr>
+    <tr><td>A6 the sprite itself</td><td>Whatever the drawing shows burning, glowing or dripping: a demon's flames, a ghost's wisps, glowing eyes, a thrall's collar (hex), a slime's bubbles</td><td>the particle TYPES list, read from the sprite like any image; points 229, 238, 248</td><td>body</td></tr>
+    <tr><td>A7 merc gear</td><td>Battle items a merc carries into the fight: a coating glows on the weapon (Venom green, Corrosive acid, Soulbane violet); a charm or ward shimmers once on the squad when the fight opens; bombs hang ready; the relic's class bonus gives a subtle aura</td><td>T3 and T4 battle items, relic Effectiveness; points 18, 192</td><td>weapon, aura, pill</td></tr>
+    <tr><td>A8 cold and light</td><td>Living units' breath shows in a Cold snap or Snowfall; actors are lit softly at night</td><td>the quest's weather, the hour; points 232, 249</td><td>body, shader</td></tr>
+  </tbody></table></div>
+
+  <h3>B. States: on while the timeline says so</h3>
+  <div class="scroll"><table><thead><tr><th>Goal</th><th>What the viewer sees</th><th>From the rules</th><th>Channel</th></tr></thead><tbody>
+    <tr><td>B1 Strength</td><td>A gold aura pulsing upward</td><td>Inspire, Empower, Strengthening: +15%</td><td>aura, pill</td></tr>
+    <tr><td>B2 Block / Ward</td><td>A pale shield bubble that cracks as it absorbs, its value in the pill</td><td>Guard, Shield Wall, Ward, Guarded</td><td>body, pill</td></tr>
+    <tr><td>B3 Brace</td><td>A planted glint at the feet</td><td>Brace: 10% less from the next hit</td><td>ground, pill</td></tr>
+    <tr><td>B4 Weak</td><td>Desaturated, kneeling instead of standing idle</td><td>Weaken, Weakening: deals 15% less; point 187</td><td>shader, pose, pill</td></tr>
+    <tr><td>B5 Mark</td><td>A brand glowing over the head</td><td>Mark: takes 10% more</td><td>body, pill</td></tr>
+    <tr><td>B6 damage over time</td><td>Coloured by the DoT's element: poison drips green, a burn sheds embers, a bleed drips blood, dark DoT trails hex smoke</td><td>DoT, Pure DoT, Area DoT, Poisonous</td><td>body, pill</td></tr>
+    <tr><td>B7 Stun</td><td>Sparks circling the head, the attack bar shaking back</td><td>Stun, Area Stun, Stunning</td><td>body, pill</td></tr>
+    <tr><td>B8 Rally</td><td>A brief rush of speed streaks, the attack bar jumping forward</td><td>Rally</td><td>body</td></tr>
+    <tr><td>B9 Spikes armed</td><td>Possibly nothing: point 91 says the strike back has no animation. Question 3 asks whether the armed state shows</td><td>Spikes</td><td>pill</td></tr>
+    <tr><td>B10 low HP</td><td>Blood drips from the core, the kneel pose, faster breath</td><td>HP under a threshold; points 174, 187</td><td>body, pose</td></tr>
+    <tr><td>B11 Enraged</td><td>The foes' red glow grows second by second</td><td>the clock: +9% a second after 30 s (40 s for a boss)</td><td>aura, pill</td></tr>
+    <tr><td>B12 Ambush slow</td><td>The squad moves through smoke, their attack bars dimmed</td><td>Ambush: half speed for 10-20 s</td><td>shader, weather</td></tr>
+    <tr><td>B13 broken skin</td><td>The skin's sheen gone, with cracks and a shard falling now and then</td><td>skins broken by a bomb, then Weak to it</td><td>shader, body</td></tr>
+    <tr><td>B14 risen</td><td>A grave-light aura on an Undying foe that has already risen</td><td>Undying</td><td>aura</td></tr>
+    <tr><td>B15 down</td><td>A foe lies as a corpse; a downed merc lies in the hurt pose, out of the fight and injured</td><td>0 HP; D-1112</td><td>pose</td></tr>
+  </tbody></table></div>
+
+  <h3>C. Events: one beat</h3>
+  <div class="scroll"><table><thead><tr><th>Goal</th><th>What the viewer sees</th><th>From the rules</th><th>Channel</th></tr></thead><tbody>
+    <tr><td>C1 wind-up</td><td>A telegraph sized to the move: the weapon charging in its element, a cast circle under a caster</td><td>every ability's wind-up frame</td><td>weapon, event</td></tr>
+    <tr><td>C2 the move</td><td>By kind and element: slash and thrust leave a trail from grip to tip, a shot flies from the origin point, a cast is a beam, burst or wave</td><td>the move kinds: slash, thrust, shot, cast, beam, burst; E-0389</td><td>event</td></tr>
+    <tr><td>C3 impact</td><td>Sparks by element and weight. A crit bursts bigger. A hit on a weakness is a big burst with its tag. A resisted hit fizzles dull. A blocked hit pings off the shield. On an Ethereal foe the hit passes through with a ripple. A skin clangs, and a broken skin shatters</td><td>crit, Weak, Resist, Block, Ethereal, skins; points 183, 191</td><td>event, camera</td></tr>
+    <tr><td>C4 several targets</td><td>A cleave arc across two foes, an area wave across all, a double strike</td><td>Cleave, Double Attack, Area Attack</td><td>event</td></tr>
+    <tr><td>C5 heals</td><td>Green motes rising on the healed, with a thread from the healer</td><td>Heal, Self Heal, Healing draught</td><td>event</td></tr>
+    <tr><td>C6 drain</td><td>Red motes flowing from the hit unit to whoever heals from it</td><td>Leeching, Vampiric</td><td>event</td></tr>
+    <tr><td>C7 buff or debuff cast</td><td>A pulse from the caster to each target, in the buff's or debuff's colour</td><td>Inspire, Empower, Weaken, Mark, Ward</td><td>event</td></tr>
+    <tr><td>C8 damage tick</td><td>A small pop of the DoT's particles and its number</td><td>DoT ticks</td><td>event</td></tr>
+    <tr><td>C9 strike back</td><td>No animation by point 91, only the number</td><td>Spikes, Thorns, Mirrored</td><td>number</td></tr>
+    <tr><td>C10 battle items</td><td>A bomb arcs and bursts, a skin breaks, a draught flashes green, the salts lift a downed merc in a burst</td><td>bombs, Healing draught, Smelling salts</td><td>event</td></tr>
+    <tr><td>C11 a foe dies</td><td>A death cue so a corpse never reads as asleep: a blood or dust burst, then the corpse (question 5)</td><td>point 174's open death cue</td><td>event, pose</td></tr>
+    <tr><td>C12 a merc goes down</td><td>A collapse, then the injury pop</td><td>D-1112</td><td>event, pose</td></tr>
+    <tr><td>C13 rising again</td><td>A grave-light burst, back on its feet at full HP</td><td>Undying</td><td>event</td></tr>
+    <tr><td>C14 fight start and end</td><td>The battle cry pose with a shout ring, the victory pose with a sparkle</td><td>point 174's poses</td><td>pose, event</td></tr>
+    <tr><td>C15 enrage starts</td><td>A red flash across every foe</td><td>the clock</td><td>event, camera</td></tr>
+    <tr><td>C16 big beats</td><td>Hit-stop, shake, push-in, cut-in, slow-motion kill, in three tiers</td><td>E-0395, points 181-191</td><td>camera</td></tr>
+  </tbody></table></div>
+
+  <h3>D. Fight-wide: not on one unit</h3>
+  <div class="scroll"><table><thead><tr><th>Goal</th><th>What the viewer sees</th><th>From the rules</th><th>Channel</th></tr></thead><tbody>
+    <tr><td>D1 weather</td><td>The quest's one weather over the room, by the room's cover</td><td>points 247-249</td><td>weather</td></tr>
+    <tr><td>D2 the room's particles</td><td>Torches, leaves and the like, drawn behind the units</td><td>point 241</td><td>(room)</td></tr>
+    <tr><td>D3 boss intro</td><td>The splash card with the boss's name and mods</td><td>point 184</td><td>UI, not particles</td></tr>
+  </tbody></table></div>
+</section>
+
+<section>
+  <div class="sec-head"><h2>The system <span class="tag pro">proposed</span></h2></div>
+  <p>The system has five parts. Content adds only data: a new mod, ability or item is a new row in the table, never new effect code. The particle types already work this way.</p>
+
+  <div class="part">
+    <h3>1. Anchors: read once per frame, saved with the sheet</h3>
+    <div class="cols">
+      <div style="display:flex;flex-direction:column;gap:10px;min-width:0">
+        <p>When a sheet is cut into frames, the cheap vision model (Haiku now, the provider's cheapest in the shipped game) reads every frame once. It gives two things:</p>
+        <ul class="rules">
+          <li><b>Points.</b> The weapon's <code>grip</code>, <code>tip</code> and <code>head</code>, the <code>emit</code> point a shot or cast leaves from, the <code>head</code>, <code>mouth</code> and <code>core</code> (the chest), and the <code>feet</code> line. Each is a fraction of the frame, as with the particle sources.</li>
+          <li><b>The sprite's own sources</b> (A6), from the same TYPES list and READ prompt as the rooms, with the kind "unit sprite".</li>
+        </ul>
+        <p>Code checks each read: every point must lie on the drawn figure, grip to tip must keep the same length across frames, and the feet must sit at the bottom. A failed check falls back to the figure's outline: head at the top, core at the centre, feet at the bottom, and a body aura in place of a weapon glow (point 196). Since the read is an import step, user-made and in-game images get it too.</p>
+      </div>
+      <div class="fig" aria-label="The anchor points on a unit">
+        <svg viewBox="0 0 360 300" role="img">
+          <title>Anchor points on a figure: head, mouth, core, feet, and the weapon's grip, head and tip; the emit point for casts</title>
+          <g fill="var(--fig)">
+            <circle cx="150" cy="62" r="24"/>
+            <rect x="126" y="90" width="48" height="92" rx="14"/>
+            <rect x="130" y="180" width="17" height="80" rx="7"/><rect x="153" y="180" width="17" height="80" rx="7"/>
+            <rect x="170" y="98" width="52" height="14" rx="7" transform="rotate(-20 170 105)"/>
+          </g>
+          <line x1="214" y1="88" x2="282" y2="30" stroke="var(--fig-ink)" stroke-width="5" stroke-linecap="round"/>
+          <g fill="var(--gold)" stroke="var(--panel)" stroke-width="2">
+            <circle cx="150" cy="52" r="6"/><circle cx="158" cy="72" r="5"/><circle cx="150" cy="130" r="6"/>
+            <circle cx="214" cy="88" r="6"/><circle cx="268" cy="42" r="6"/><circle cx="282" cy="30" r="6"/>
+          </g>
+          <line x1="110" y1="262" x2="190" y2="262" stroke="var(--gold)" stroke-width="3" stroke-dasharray="6 4"/>
+          <circle cx="96" cy="120" r="7" fill="none" stroke="var(--info)" stroke-width="3"/>
+          <g font-family="JetBrains Mono, monospace" font-size="12" fill="var(--ink)">
+            <text x="70" y="40">head</text><line x1="104" y1="44" x2="143" y2="52" stroke="var(--muted)"/>
+            <text x="190" y="72">mouth</text><line x1="188" y1="70" x2="164" y2="72" stroke="var(--muted)"/>
+            <text x="60" y="150">core</text><line x1="92" y1="146" x2="143" y2="132" stroke="var(--muted)"/>
+            <text x="40" y="112" fill="var(--info)">emit</text>
+            <text x="226" y="112">grip</text><line x1="224" y1="108" x2="216" y2="94" stroke="var(--muted)"/>
+            <text x="286" y="62">head</text><line x1="284" y1="58" x2="272" y2="46" stroke="var(--muted)"/>
+            <text x="296" y="26">tip</text>
+            <text x="200" y="266">feet</text>
+          </g>
+          <text x="10" y="292" font-family="Inter, sans-serif" font-size="12" fill="var(--muted)">gold: points read per frame · blue: where a cast or shot leaves</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="part">
+    <h3>2. Channels: what a unit can show, with a limit for each</h3>
+    <div class="scroll"><table><thead><tr><th>Channel</th><th>What it is</th><th>Anchored to</th><th>Limit</th><th>Shows</th></tr></thead><tbody>
+      <tr><td>weapon</td><td>A glow over the weapon or its head, with an emitter at the head (embers, drips, sparks)</td><td>grip, tip, head</td><td>1 glow</td><td>A1, A3, A7, C1</td></tr>
+      <tr><td>aura</td><td>A soft outline glow around the figure</td><td>the figure's outline</td><td>1</td><td>A2, A5, B1, B11, B14</td></tr>
+      <tr><td>ground</td><td>A ring or mark at the feet</td><td>feet</td><td>1</td><td>A4 (quest mods), B3</td></tr>
+      <tr><td>body</td><td>Particle emitters from the points (any TYPE and the new ones below)</td><td>head, mouth, core, feet</td><td>the sprite's own + 2 states</td><td>A6, A8, B2, B5-B8, B10, B13</td></tr>
+      <tr><td>shader</td><td>The figure's colour: tint, desaturate, see-through, sheen, flash</td><td>the figure</td><td>1 standing + flashes</td><td>A3-A5, B4, B12, B13</td></tr>
+      <tr><td>pose</td><td>Which frame plays: idle, kneel, battle cry, victory, corpse</td><td>the sheet</td><td>1</td><td>B4, B10, B15, C14</td></tr>
+      <tr><td>event</td><td>Trails, shots, casts, impacts, threads between units, ground marks (a scorch)</td><td>points of both units</td><td>one beat at a time</td><td>C1-C15</td></tr>
+      <tr><td>pill</td><td>An icon with its value over the HP bar, explained on tap or hover</td><td>the HP bar</td><td>all (2 rows, then "+N")</td><td>every A3-A7 and B fact</td></tr>
+      <tr><td>camera</td><td>Hit-stop, shake, push-in, cut-in, slow motion</td><td>the scene</td><td>1 tier at a time</td><td>C3, C15, C16</td></tr>
+    </tbody></table></div>
+    <p class="note">The body channel needs a few emitters the TYPES list lacks: a shield bubble, circling sparks (stun), a brand (mark), speed streaks, an afterimage, a thread between two units. Each is added to the one list in particles.js (point 236).</p>
+  </div>
+
+  <div class="part">
+    <h3>3. The table: each fact maps to a recipe</h3>
+    <p>The simulation already reports three feeds: the <b>setup</b> (who carries what), the <b>timeline</b> (states with their start and end) and the <b>log</b> (events). One table maps each fact from those feeds to a channel, a recipe from a fixed vocabulary, a colour and a priority. Examples:</p>
+    <div class="scroll"><table><thead><tr><th>Fact</th><th>Feed</th><th>Channel</th><th>Recipe</th><th>Colour</th><th>Priority</th></tr></thead><tbody>
+      <tr><td>element: Fire</td><td>setup</td><td>weapon</td><td>glow head + embers</td><td>Fire</td><td>3</td></tr>
+      <tr><td>rank: boss</td><td>setup</td><td>aura</td><td>strong aura</td><td>the boss's element, or gold</td><td>1</td></tr>
+      <tr><td>mod: Ethereal</td><td>setup</td><td>shader</td><td>see-through + wisps</td><td>pale</td><td>2</td></tr>
+      <tr><td>state: Strength</td><td>timeline</td><td>aura</td><td>rising pulse</td><td>buff gold</td><td>4</td></tr>
+      <tr><td>state: DoT</td><td>timeline</td><td>body</td><td>drips from core (by element)</td><td>the DoT's element</td><td>3</td></tr>
+      <tr><td>event: hit, weak</td><td>log</td><td>event + camera</td><td>big burst + tag, tier 2</td><td>the attack's element</td><td>—</td></tr>
+    </tbody></table></div>
+    <p>The vocabulary is fixed: glow, aura, ring, emitter (a TYPE), tint, pose, trail, shot, cast, burst, thread, decal, pill and camera, each taking a colour and a size. These are the stand-ins today; the real game rebuilds how each one looks at E-0397's quality and keeps the table.</p>
+  </div>
+
+  <div class="part">
+    <h3>4. Priority and limits</h3>
+    <ul class="rules">
+      <li>When two facts want a channel that holds one, the lower priority number wins: boss or elite, then nightmare mods, then quest mods and starred mods, then element, then timed buffs and debuffs. The fact that loses still shows as a pill, so nothing goes unseen.</li>
+      <li>A timed state that loses its channel takes it once the winner ends.</li>
+      <li>The quality setting (Low, Medium, High; FT-031) changes only particle counts and bloom, never which facts show.</li>
+    </ul>
+  </div>
+
+  <div class="part">
+    <h3>5. One colour language</h3>
+    <div class="scroll"><table><thead><tr><th>Meaning</th><th>Colour</th><th>Meaning</th><th>Colour</th></tr></thead><tbody>
+      <tr><td>Physical</td><td><span class="sw" style="background:#e8ecf2"></span> steel white</td><td>buff</td><td><span class="sw" style="background:#f2c14e"></span> gold</td></tr>
+      <tr><td>Fire</td><td><span class="sw" style="background:#ff7a2e"></span> orange</td><td>debuff</td><td><span class="sw" style="background:#9a7fb8"></span> dull violet</td></tr>
+      <tr><td>Frost</td><td><span class="sw" style="background:#8fe0ff"></span> ice blue</td><td>heal</td><td><span class="sw" style="background:#6fe39a"></span> green</td></tr>
+      <tr><td>Storm</td><td><span class="sw" style="background:#cfe8ff"></span> electric white-blue</td><td>poison</td><td><span class="sw" style="background:#b6d46a"></span> sickly green</td></tr>
+      <tr><td>Dark</td><td><span class="sw" style="background:#6a2a8a"></span> purple</td><td>blood, drain</td><td><span class="sw" style="background:#a3121a"></span> red</td></tr>
+      <tr><td>Spirit</td><td><span class="sw" style="background:#ffe7a0"></span> pale gold</td><td>shield</td><td><span class="sw" style="background:#cfe0f2"></span> pale blue</td></tr>
+    </tbody></table></div>
+    <p class="note">Buff gold and Spirit gold sit close together. The aura's motion tells them apart: a buff pulses upward and a Spirit unit gives off a steady halo. Final colours come with the look pass.</p>
+  </div>
+
+  <div class="part">
+    <h3>The pipeline and its cost</h3>
+    <div class="flow"><span>sheet drawn with no painted effects (FT-030)</span><i>→</i><span>cut into frames</span><i>→</i><span>one cheap read per sheet: points + sources</span><i>→</i><span>code checks</span><i>→</i><span>saved beside the sheet</span><i>→</i><span>the table drives it in the fight</span></div>
+    <p>This is the same import step as the rooms and curios. Reading every frame of a sheet in one call costs about what a curio sheet's read costs now, about $0.0016. The planned 1,104 foe sheets (23 types × 16 archetypes × 3 ranks) come to about $2, plus the merc sheets. As point 199 set, the trial goes first: a few clean sheets, read by Haiku with the code checks, shown to you in a gallery.</p>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><h2>Questions for you <span class="tag q">open</span></h2></div>
+  <ul class="rules">
+    <li class="q"><b>1. Foes converted to an element.</b> Your example is a Greenskin axe glowing with a "convert to fire" mod (point 194). Today a foe's damage only takes an element from the quest-wide Fire-, Frost- or Storm-touched mods, and the Element conversion is never dealt to foes. Should foes be dealt the Element conversion? The effects work either way.</li>
+    <li class="q"><b>2. How a weakened foe stands.</b> Point 174 says the idle alternates with the kneel; point 187 says the kneel replaces it. My proposal: Weak and low HP replace the idle with the kneel, and other debuffs keep the standing idle with their effect and pill. Mercs have no kneel frame yet. Should they get one, or keep the standing idle with the desaturated tint?</li>
+    <li class="q"><b>3. Spikes and Thorns.</b> The strike back has no animation (point 91). Should the armed state show a spike glint, or only a pill?</li>
+    <li class="q"><b>4. How much at once.</b> The proposed limit per unit is 1 weapon glow, 1 aura, 1 ground mark, 2 timed states and 1 standing tint, with everything else in pills. Is that the right density?</li>
+    <li class="q"><b>5. The death cue.</b> Corpses still read as asleep (E-0393). I propose a short burst at death, blood for the living and dust or wisps for the undead and spirits, then a dark pool or scorch under the corpse. Is that fine?</li>
+  </ul>
+</section>
+</div>
