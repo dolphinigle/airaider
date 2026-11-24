@@ -1,7 +1,7 @@
 # Combat and foes
 The autobattle: a squad of 1 to 3 mercs, each with one attack on one timer, against a quest's foes; it wins by Power plus the right classes for the quest's traits (D-0556, D-0561).
 
-Every number on this page is a starting sketch that testing may change (D-0321); the fight, ability-mod and foe numbers live in `v5/src/engine/params.ts` (`P.fight`, `P.foes`); the abilities on the Foe Archetypes page (R102). Who goes on a quest, quest lines, checks and rewards: [quests.md](quests.md). Merc level, attributes, skill levels, relic slots, injury traits: [mercs.md](mercs.md). Sprites, the run screen and AI naming: [ui-ai.md](ui-ai.md).
+Every number on this page is a starting sketch that testing may change (D-0321); the fight, ability-mod and foe numbers live in `v5/src/engine/params.ts` (`P.fight`, `P.foes`); the abilities on the Foe Archetypes page (R102). Who goes on a quest, quest lines, checks and rewards: [quests.md](quests.md). Merc level, attributes, skill levels, relic slots, injury traits: [mercs.md](mercs.md). Sprites, the run screen and AI naming: [ui-ai.md](ui-ai.md). How a fight looks and sounds: [presentation-plan.md](presentation-plan.md); its fight and particle sounds come first from the Sonniss one-shot library listed there under "Sound" (D-1103 point 295).
 
 ## Pending effective-level HP refinement (D-0389)
 
