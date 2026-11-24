@@ -313,15 +313,19 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
         // 1. the steady glows under everything (additive)
         ctx.globalCompositeOperation = 'lighter';
         for (const s of src) {
-          const T = TYPES[s.type]; if (!T.glow || s.type === 'fungi') continue;
+          const T = TYPES[s.type]; if (!T.glow || s.type === 'fungi' || s.noHalo) continue; // noHalo: particles only (an item glow's emitter, whose light is the item glow itself)
           const flick = s.type === 'flame' ? 0.85 + 0.15 * Math.sin(t * 17 + s.i) * Math.sin(t * 7.3 + s.i * 2) : s.type === 'magic' || s.type === 'fungi' ? 0.75 + 0.25 * Math.sin(t * 1.6 + s.i) : 1;
           const a = ({ flame: 0.25 + 0.75 * dark, embers: 0.15 + 0.6 * dark, window: 0.9 * dark, magic: 0.3 + 0.6 * dark, fungi: 0.15 + 0.75 * dark, lava: (0.45 + 0.55 * dark) * (0.8 + 0.2 * Math.sin(t * 1.1 + s.i)), sparks: 0.15 + 0.4 * dark, arcs: (0.2 + 0.45 * dark) * (0.6 + 0.4 * Math.abs(Math.sin(t * 9 + s.i))) }[s.type] ?? 0) * flick;
           const S = strengthOf(s), aS = a * S.glow;
           if (aS <= 0.01) continue;
-          const sp = glowSprite(s.color), R = (Math.max(s.w * box.w, s.h * box.h) * (s.type === 'window' ? 1.2 : T.area ? 0.75 : 3.2) + 4 * U * (s.type === 'flame' ? 1 : 0.5)) * S.reach;
+          // the light hugs the source's own shape: an ellipse over its box, reaching past it by its size times k (a torch lights well
+          // past its flame) but by at most a tenth of the image, so a long or big source (a sword painted in flames, half the sprite
+          // tall; a bonfire) does not flood the scene (E-0399: one flaming sword's glow was one and a half figures wide)
+          const k = s.type === 'window' ? 1.2 : T.area ? 0.75 : 3.2, ext = (d) => Math.min(d * k, d + 0.1 * box.h) + 4 * U * (s.type === 'flame' ? 1 : 0.5);
+          const Rx = ext(s.w * box.w) * S.reach, Ry = ext(s.h * box.h) * S.reach, sp = glowSprite(s.color);
           ctx.globalAlpha = Math.min(1, aS);
-          if (sp) ctx.drawImage(sp, X(s.x) - R, Y(s.y) - R, R * 2, R * 2);
-          if (aS > 1 && sp) { ctx.globalAlpha = Math.min(1, aS - 1); ctx.drawImage(sp, X(s.x) - R * 0.6, Y(s.y) - R * 0.6, R * 1.2, R * 1.2); } // a bright source's hot core
+          if (sp) ctx.drawImage(sp, X(s.x) - Rx, Y(s.y) - Ry, Rx * 2, Ry * 2);
+          if (aS > 1 && sp) { ctx.globalAlpha = Math.min(1, aS - 1); ctx.drawImage(sp, X(s.x) - Rx * 0.6, Y(s.y) - Ry * 0.6, Rx * 1.2, Ry * 1.2); } // a bright source's hot core
         }
         // 2. the particles
         for (const p of live) {
@@ -378,11 +382,14 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
   // circles [x, y, r] in the frame's px (an axe: one big circle on the head; a sword: a row of dots along the blade), and the glow is
   // the sprite's own pixels inside the circles. Two looks, for the designer to pick (point 258: "they glow either: AROUND the swords
   // (like aura but only on the sword), or if thats hard just make the blade have effects"):
-  //   aura: those pixels in the colour, blurred out past the blade's edge, so the light hangs around the blade only;
-  //   lit:  those pixels tinted, with a bright shimmer running along the blade from the grip side to the end;
+  //   aura: those pixels in the colour, thickened and blurred, with the part's own pixels cut out: the light hangs around the
+  //         blade only and the blade keeps its own painted look (E-0399: drawn additively over the blade, a sword already painted in
+  //         flames, the inquisitor's and the demon's, went blinding white; drawn behind the sprite, a blade across the body was hidden);
+  //   lit:  those pixels recoloured in the colour (the 'color' blend keeps each pixel's own lightness, so painted fire cannot blow
+  //         out), with a soft shimmer running along the blade from the grip side to the end;
   //   both: the two together.
   // The element's particles rise from inside the circles (pointInCircles). The strength (faint, normal, bright) scales it like a source.
-  // ctx is set so that the frame draws at (0, 0, W, H); draw this right after the sprite.
+  // ctx is set so that the frame draws at (0, 0, W, H); draw it right after the sprite.
   const ITEM_GLOW_LOOKS = { aura: 'an aura around the glowing part only', lit: 'the glowing part itself lit, a shimmer running along it', both: 'the aura and the lit part together' };
   let gA = null, gB = null;
   function itemGlow(ctx, img, W, H, circles, color, o = {}) {
@@ -403,22 +410,30 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
     const pul = 0.85 + 0.15 * Math.sin(t * 2.4);
     ctx.save(); ctx.globalCompositeOperation = 'lighter';
     if (look === 'aura' || look === 'both') {
-      // a wide soft halo twice, then a tight one hugging the edge: the light hangs around the part, the part itself stays readable
-      ctx.filter = `blur(${(0.008 * H).toFixed(1)}px)`; ctx.globalAlpha = Math.min(1, 0.8 * A * pul); ctx.drawImage(gA, -pad, -pad); // a hot core, so a thin blade still reads
-      ctx.filter = `blur(${(0.07 * H * S.reach).toFixed(1)}px)`; ctx.globalAlpha = Math.min(1, 0.9 * A * pul); ctx.drawImage(gA, -pad, -pad); ctx.drawImage(gA, -pad, -pad);
-      ctx.filter = `blur(${(0.025 * H * S.reach).toFixed(1)}px)`; ctx.globalAlpha = Math.min(1, 0.7 * A * pul); ctx.drawImage(gA, -pad, -pad);
-      if (A * pul > 1) { ctx.globalAlpha = Math.min(1, A * pul - 1); ctx.drawImage(gA, -pad, -pad); }
-      ctx.filter = 'none';
+      // the halo: the part thickened a little and blurred (a tight rim, so a thin blade's or prong's light shows, and a wide soft
+      // glow), then the part's own pixels cut out of it, so the light falls AROUND the part, over whatever is behind it (a leg, a
+      // cape), and never brightens the part itself (E-0399: drawn over the blade, a sword already painted in flames blew out white;
+      // drawn behind the sprite, a sword crossing the body was hidden by it)
+      const d = 0.012 * H * S.reach;
+      g.filter = `blur(${(0.014 * H).toFixed(1)}px)`; g.globalAlpha = 1;
+      for (let i = 0; i < 8; i++) { const an = i * Math.PI / 4; g.drawImage(gA, Math.cos(an) * d, Math.sin(an) * d); }
+      g.filter = `blur(${(0.05 * H * S.reach).toFixed(1)}px)`; g.globalAlpha = 0.8; g.drawImage(gA, 0, 0); g.drawImage(gA, 0, 0);
+      g.filter = 'none'; g.globalAlpha = 1; g.globalCompositeOperation = 'destination-out'; g.drawImage(gA, 0, 0);
+      ctx.globalAlpha = Math.min(1, A * pul); ctx.drawImage(gB, -pad, -pad);
+      if (A * pul > 1) { ctx.globalAlpha = Math.min(1, A * pul - 1); ctx.drawImage(gB, -pad, -pad); }
+      if (look === 'aura') { ctx.globalAlpha = Math.min(1, 0.12 * A * pul); ctx.drawImage(gA, -pad, -pad); } // a faint tint, so the blade belongs to its light
+      g.globalCompositeOperation = 'source-over'; g.clearRect(0, 0, gB.width, gB.height);
     }
     if (look === 'lit' || look === 'both') {
-      ctx.globalAlpha = Math.min(1, (look === 'both' ? 0.2 : 0.45) * A * pul); ctx.drawImage(gA, -pad, -pad);
+      ctx.globalCompositeOperation = 'color'; ctx.globalAlpha = Math.min(1, (look === 'both' ? 0.5 : 0.75) * A * pul); ctx.drawImage(gA, -pad, -pad);
+      ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = Math.min(1, 0.12 * A * pul); ctx.drawImage(gA, -pad, -pad);
       // the shimmer: a bright band sweeping along the part, from the grip side (o.from) to the end (o.to)
       const c0 = circles[0], c1 = circles[circles.length - 1];
       const [x0, y0] = o.from || (circles.length > 1 ? c0 : [c0[0] - c0[2], c0[1]]), [x1, y1] = o.to || (circles.length > 1 ? c1 : [c0[0] + c0[2], c0[1]]);
       const ph = ((t * 0.6) % 1.4) - 0.2, gr = g.createLinearGradient(x0 + pad, y0 + pad, x1 + pad, y1 + pad), cl = (v) => Math.max(0, Math.min(1, v));
       gr.addColorStop(0, 'rgba(255,255,255,0)'); gr.addColorStop(cl(ph - 0.18), 'rgba(255,255,255,0)'); gr.addColorStop(cl(ph), 'rgba(255,255,255,0.95)'); gr.addColorStop(cl(ph + 0.18), 'rgba(255,255,255,0)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
       g.fillStyle = gr; g.fillRect(0, 0, gB.width, gB.height); g.globalCompositeOperation = 'destination-in'; g.drawImage(gA, 0, 0);
-      ctx.globalAlpha = Math.min(1, 0.85 * A); ctx.drawImage(gB, -pad, -pad);
+      ctx.globalAlpha = Math.min(1, 0.45 * A); ctx.drawImage(gB, -pad, -pad);
     }
     ctx.restore();
   }
@@ -556,8 +571,9 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
       const c = s.ctx, W = s.cv.width, H = s.cv.height; c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over';
       c.fillStyle = '#141a24'; c.fillRect(0, 0, W, H);
       const k = 1.05, ox = W / 2 - 100 * k, oy = 6; c.setTransform(k, 0, 0, k, ox, oy);
+      const go = { look: igLook.value, t, strength: st, from: s.w.from, to: s.w.to };
       c.drawImage(s.img, 0, 0);
-      Particles.itemGlow(c, s.img, 200, 260, s.w.circles, col, { look: igLook.value, t, strength: st, from: s.w.from, to: s.w.to });
+      Particles.itemGlow(c, s.img, 200, 260, s.w.circles, col, go);
       // the element's motes rising from inside the circles
       if (Math.random() < dt * 14 * Particles.STRENGTH[st].rate) { const p = Particles.pointInCircles(s.w.circles); s.motes.push({ x: p[0], y: p[1], age: 0 }); }
       c.globalCompositeOperation = 'lighter';

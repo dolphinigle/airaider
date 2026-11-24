@@ -71,6 +71,23 @@
     return pts;
   }
 
+  // the sweep band (D-1103 point 260: "say sword is ! then move to _, then the arc should be a semi circle full, with the outer one white
+  // and it dimmens to mid"): the tip's path (the read arc) and the inner edge's path. The blade is rigid: at each step the inner edge
+  // lies on the line from the (moving) grip to the tip, at the base's distance from the grip (a blade's base, where it leaves the hilt;
+  // a haft's inner edge halfway down to where its head starts, so a hammer's or pick's band is big enough). Null without the read's
+  // grip and base at both ends (natural strikers, fists, whips keep the old ribbon).
+  function sweepBand(arc, shape, n = 28) {
+    if (!arc.gripFrom || !arc.baseFrom || !['blade', 'haft', 'point'].includes(shape)) return null;
+    const tip = arcPoints(arc, shape, n), base = [], k = shape === 'haft' ? 0.5 : 1;
+    const r0 = Math.hypot(arc.baseFrom[0] - arc.gripFrom[0], arc.baseFrom[1] - arc.gripFrom[1]) * k, r2 = Math.hypot(arc.baseTo[0] - arc.gripTo[0], arc.baseTo[1] - arc.gripTo[1]) * k;
+    tip.forEach((q, i) => {
+      const t = i / n, g = [lerp(arc.gripFrom[0], arc.gripTo[0], t), lerp(arc.gripFrom[1], arc.gripTo[1], t)];
+      const dx = q[0] - g[0], dy = q[1] - g[1], L = Math.hypot(dx, dy) || 1, r = Math.min(lerp(r0, r2, t), 0.85 * L);
+      base.push([g[0] + dx / L * r, g[1] + dy / L * r]);
+    });
+    return { tip, base };
+  }
+
   // ------------------------------------------------------------------ a unit on a stage
   class Unit {
     constructor(sc, setName, x, facing, pxPerCm, opt = {}) {
@@ -115,7 +132,7 @@
       const end = it && it[END[it.shape]];
       this.glowA = lerp(this.glowA, el && end && it.ok ? 1 : 0, Math.min(1, dt * 10));
       if (el && GLOW_EMIT[el]) {
-        if (this.glowEl !== el) { const [type, color] = GLOW_EMIT[el]; this.glowEm = Particles.emitters([{ type, x: 0.5, y: 0.5, w: 0.03, h: 0.03, color }]); this.glowEl = el; this.anc.glow = null; }
+        if (this.glowEl !== el) { const [type, color] = GLOW_EMIT[el]; this.glowEm = Particles.emitters([{ type, x: 0.5, y: 0.5, w: 0.03, h: 0.03, color, noHalo: true }]); this.glowEl = el; this.anc.glow = null; } // its source hops between the circles: no halo of its own, or a ball of light jumps along the blade
         const s0 = this.glowEm.sources[0];
         const circ = this.st.look !== 'line' && it && it.glow && it.glow.length ? it.glow : null;
         const c0 = circ ? [circ.reduce((a, c) => a + c[0] * c[2] * c[2], 0) / circ.reduce((a, c) => a + c[2] * c[2], 0), circ.reduce((a, c) => a + c[1] * c[2] * c[2], 0) / circ.reduce((a, c) => a + c[2] * c[2], 0)] : end;
@@ -348,7 +365,7 @@
       for (const w of this.waves) w.draw(ctx);
     }
     draw(ctx) {
-      for (const r of this.ribbons) drawRibbon(ctx, r);
+      for (const r of this.ribbons) (r.tip ? drawBand : drawRibbon)(ctx, r);
       for (const s of this.streams) s.draw(ctx);
       for (const pr of this.projs) pr.draw(ctx);
       ctx.save();
@@ -402,6 +419,31 @@
     const path = () => { ctx.beginPath(); L.forEach((p, i) => (i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]))); for (let i = R.length - 1; i >= 0; i--) ctx.lineTo(R[i][0], R[i][1]); ctx.closePath(); };
     ctx.globalAlpha = a * 0.55; ctx.fillStyle = r.color; ctx.shadowColor = r.color; ctx.shadowBlur = r.width; path(); ctx.fill(); ctx.shadowBlur = 0;
     if (r.core) { ctx.globalAlpha = a * 0.8; ctx.strokeStyle = r.core; ctx.lineWidth = Math.max(1.5, r.width * 0.18); ctx.beginPath(); for (let i = 0; i < L.length; i++) { const x = (L[i][0] + R[i][0]) / 2, y = (L[i][1] + R[i][1]) / 2; i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); } ctx.stroke(); }
+    ctx.restore();
+  }
+
+  // the sweep band, drawn: quads between the inner edge and the tip's path, each a gradient from clear at the inner edge through the
+  // colour to white at the tip's edge; the leading part brightest; it sweeps in with the release, holds, and fades
+  function drawBand(ctx, r) {
+    const N = r.tip.length - 1, u = clamp(r.age / r.sweep, 0, 1), head = Math.max(1, Math.round(u * N));
+    const fadeT = clamp((r.age - r.sweep - r.hold) / r.fade, 0, 1), a = r.alpha * (1 - fadeT);
+    if (a <= 0.01) return;
+    ctx.save(); ctx.globalCompositeOperation = 'lighter';
+    for (let j = 0; j < head; j++) {
+      const b0 = r.base[j], b1 = r.base[j + 1], t0 = r.tip[j], t1 = r.tip[j + 1];
+      const lead = 0.3 + 0.7 * (j / Math.max(1, head - 1)); // older parts of the sweep dimmer
+      const bm = [(b0[0] + b1[0]) / 2, (b0[1] + b1[1]) / 2], tm = [(t0[0] + t1[0]) / 2, (t0[1] + t1[1]) / 2];
+      const gr = ctx.createLinearGradient(bm[0], bm[1], tm[0], tm[1]);
+      gr.addColorStop(0, rgba(r.color, 0)); gr.addColorStop(0.55, rgba(r.color, 0.3 * lead)); gr.addColorStop(0.88, rgba(r.color, 0.75 * lead)); gr.addColorStop(1, rgba(r.edge, lead));
+      ctx.globalAlpha = a; ctx.fillStyle = gr;
+      // each quad pushed out a hair past its neighbours, so no seam shows
+      const ex = (p, q) => [p[0] + (p[0] - q[0]) * 0.04, p[1] + (p[1] - q[1]) * 0.04];
+      ctx.beginPath(); const A0 = ex(b0, b1), A1 = ex(b1, b0), C0 = ex(t0, t1), C1 = ex(t1, t0);
+      ctx.moveTo(A0[0], A0[1]); ctx.lineTo(A1[0], A1[1]); ctx.lineTo(C1[0], C1[1]); ctx.lineTo(C0[0], C0[1]); ctx.closePath(); ctx.fill();
+    }
+    // the bright outer edge along the tip's path
+    ctx.globalAlpha = a * 0.9; ctx.strokeStyle = r.edge; ctx.lineWidth = r.edgeW; ctx.lineCap = 'round'; ctx.shadowColor = r.color; ctx.shadowBlur = r.edgeW * 3;
+    ctx.beginPath(); for (let j = 0; j <= head; j++) (j ? ctx.lineTo(r.tip[j][0], r.tip[j][1]) : ctx.moveTo(r.tip[j][0], r.tip[j][1])); ctx.stroke();
     ctx.restore();
   }
 
@@ -589,8 +631,9 @@
         if (p.shown !== 'contact' && p.shown !== 'wave') { const e = A.P(p.emit, p.rA); fx.glow(e[0], e[1], 34 * ws, c, 0.18, 1); fx.glow(e[0], e[1], 14 * ws, RIM[p.el], 0.1); }
         if (p.trailOn || (p.shown === 'wave' && p.arc && p.arc.trail && p.item.ok)) {
           const pts = arcPoints(p.arc, p.shape).map((q) => A.P(q, p.rA, p.shown === 'contact' ? p.L : 0));
-          const phys = p.el === 'Physical';
-          fx.ribbons.push({ pts, age: 0, sweep: p.R / 1000, hold: (p.endHold - p.T - p.R) / 1000, fade: 0.4, width: 16 * ws * (A.figH() / 170), color: phys ? '#e8ecf2' : c, core: phys ? null : RIM[p.el], alpha: phys ? 0.55 : 0.95, flex: p.shape === 'flexible' ? 0.08 * A.figH() : 0 });
+          const phys = p.el === 'Physical', band = sweepBand(p.arc, p.shape), toStage = (q) => A.P(q, p.rA, p.shown === 'contact' ? p.L : 0);
+          if (band) fx.ribbons.push({ tip: band.tip.map(toStage), base: band.base.map(toStage), age: 0, sweep: p.R / 1000, hold: (p.endHold - p.T - p.R) / 1000, fade: 0.35, color: phys ? '#9fb0c8' : c, edge: phys ? '#ffffff' : RIM[p.el], edgeW: 2.5 * ws * (A.figH() / 170), alpha: phys ? 0.85 : 1 });
+          else fx.ribbons.push({ pts, age: 0, sweep: p.R / 1000, hold: (p.endHold - p.T - p.R) / 1000, fade: 0.4, width: 16 * ws * (A.figH() / 170), color: phys ? '#e8ecf2' : c, core: phys ? null : RIM[p.el], alpha: phys ? 0.55 : 0.95, flex: p.shape === 'flexible' ? 0.08 * A.figH() : 0 });
         }
         if (p.shown === 'instant' || p.shown === 'chain') p.Ts.forEach((u, i) => at(p.tc[i] - 30, () => this.lightning(A.P(p.emit, p.rA), p.hits[i])));
         if (p.shown === 'stream' || p.shown === 'cone') fx.streams.push(new Stream(fx, p.el, () => A.P(p.emit, p.rA), p.hits, p.rel / 1000));
@@ -786,7 +829,9 @@
       const onWork = (u, role) => {
         if (role !== 'work-b') return;
         const F = u.fr('work-b'), it = u.mainItem(F), e = itemEnd(it) || F.points.handF || F.points.chest, a = it && u.S.arcs['work-b:' + it.shape];
-        if (a && a.trail && it.ok) sc.fx.ribbons.push({ pts: arcPoints(a, a.shape).map((q) => u.P(q, 'work-b')), age: 0, sweep: 0.1, hold: 0.1, fade: 0.3, width: 9 * (u.figH() / 170), color: '#e8ecf2', core: null, alpha: 0.35, flex: 0 });
+        const band = a && a.trail && it.ok && sweepBand(a, a.shape), toW = (q) => u.P(q, 'work-b');
+        if (band) sc.fx.ribbons.push({ tip: band.tip.map(toW), base: band.base.map(toW), age: 0, sweep: 0.1, hold: 0.1, fade: 0.3, color: '#9fb0c8', edge: '#ffffff', edgeW: 1.8 * (u.figH() / 170), alpha: 0.5 });
+        else if (a && a.trail && it.ok) sc.fx.ribbons.push({ pts: arcPoints(a, a.shape).map((q) => u.P(q, 'work-b')), age: 0, sweep: 0.1, hold: 0.1, fade: 0.3, width: 9 * (u.figH() / 170), color: '#e8ecf2', core: null, alpha: 0.35, flex: 0 });
         const q = u.P(e, 'work-b'); sc.fx.work($('w-mat').value, q[0], q[1], u.f);
       };
       const onWalk = (u) => { const g = u.P(u.fr().points.ground); sc.fx.puff(g[0], g[1], u.f); };

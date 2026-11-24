@@ -237,8 +237,9 @@ pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywh
       const c = s.ctx, W = s.cv.width, H = s.cv.height; c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over';
       c.fillStyle = '#141a24'; c.fillRect(0, 0, W, H);
       const k = 1.05, ox = W / 2 - 100 * k, oy = 6; c.setTransform(k, 0, 0, k, ox, oy);
+      const go = { look: igLook.value, t, strength: st, from: s.w.from, to: s.w.to };
       c.drawImage(s.img, 0, 0);
-      Particles.itemGlow(c, s.img, 200, 260, s.w.circles, col, { look: igLook.value, t, strength: st, from: s.w.from, to: s.w.to });
+      Particles.itemGlow(c, s.img, 200, 260, s.w.circles, col, go);
       // the element's motes rising from inside the circles
       if (Math.random() < dt * 14 * Particles.STRENGTH[st].rate) { const p = Particles.pointInCircles(s.w.circles); s.motes.push({ x: p[0], y: p[1], age: 0 }); }
       c.globalCompositeOperation = 'lighter';

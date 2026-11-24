@@ -97,7 +97,7 @@ def main():
             frames[role] = {'src': f'frames/{fn}', 'size': [w, h], 'box': scale_pts(f['box'], s), 'points': pts, 'items': items,
                             'sources': [dict(src, color=hexcolor(src.get('color'))) if hexcolor(src.get('color')) else {k: v for k, v in src.items() if k != 'color'} for src in f['sources']],
                             'foot': foot}
-        arcs = {k: {kk: scale_pts(vv, s) if kk in ('from', 'to', 'via', 'pivot') else vv for kk, vv in a.items()} for k, a in rd['arcs'].items()}
+        arcs = {k: {kk: scale_pts(vv, s) if kk in ('from', 'to', 'via', 'pivot', 'gripFrom', 'gripTo', 'baseFrom', 'baseTo') else vv for kk, vv in a.items()} for k, a in rd['arcs'].items()}
         base = name[2:].rsplit('-', 1)[0] if name.startswith('p-') else name
         kind = 'merc' if name in MERCS else 'painted' if name.startswith('p-') else 'foe'
         label = LABEL.get(name) or (f'{base} ({name.rsplit("-", 1)[1]} painted arc)' if kind == 'painted' else base)

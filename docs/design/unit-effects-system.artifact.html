@@ -221,7 +221,9 @@ a { color: var(--info); }
       <p><b>The trail comes from the AI's points; code only joins them.</b> Games usually get a trail one of two ways: the animator paints a smear into the frames, or the engine records the weapon tip's position on every frame of a skeletal or many-frame animation and draws a ribbon through those positions. Our sheets have two frames per move (wind-up, then attack; work, then work-b), so there are not enough frames to record. The read gives three points per swing instead: the tip on the wind-up frame, the swing point (where the tip passed halfway, read on the attack frame), and the tip on the attack frame. Code draws the ribbon through them:</p>
       <ul class="rules">
         <li><b>The arc</b> is the curve through the three read points, so an overhead chop, a side sweep and an upward slash each get their own path. The swing point is checked to lie between the two tips; if it fails, code falls back to an arc around the grip hand. A point shape (a thrust) gets a straight line between the two tips instead.</li>
-        <li><b>The ribbon.</b> On release the ribbon sweeps along the arc in 80-120 ms, wide at the leading edge and tapering behind, then fades in the linger. Its width grows with weight. Its colour is the move's element; a plain Physical move is a faint steel-white edge.</li>
+        <li><b>The sweep band</b> (points 260-261). A blade, haft or spear fills the whole band it sweeps: the read also gives the item's <b>base</b> (where the blade leaves the hilt, where an axe's or hammer's head starts, where a spearhead starts), and the band runs from the base's path to the tip's path, from the wind-up pose to the attack pose. A sword going from upright to level leaves a full quarter-to-half disc. The tip's edge is white and the band dims toward the base. A haft's band starts halfway down to its head, so a hammer's or pick's stroke is big enough. On release it sweeps in over 80-120 ms, holds, then fades in the linger. Its colour is the move's element; a plain Physical move is steel and white. Work strokes use the same band, fainter.</li>
+        <li><b>No painted arc</b> (point 261). The sprites carry no painted arc or other effect; the code's band is the trail.</li>
+        <li><b>Other shapes.</b> Claws, fists and jaws keep a ribbon along the strike point's path, wide at the leading edge.</li>
         <li><b>Flexible shapes</b> (whip, chain, tentacle) bend the ribbon to a curve that lags behind the tip.</li>
       </ul>
     </div>
@@ -413,7 +415,7 @@ fx.step(dt); fx.draw(ctx, box, { dark })           // as Particles.emitters
   <ul class="rules">
     <li><b>Step 1, the read.</b> Run <code>fx-read</code> on about 8 existing foe sheets (E-0393's third layout, chosen to cover blade, haft, launcher, magic focus, natural and companion) and 4 merc sheets. The code checks report the hit rate. About $0.02.</li>
     <li><b>Step 2, the stand-in renderer.</b> A page in the Particle System's style: each unit idling with its attachments; a fight beat of every delivery with its trail, projectile and impact for each outcome; a work loop. It is drawn with plain canvas 2D stand-ins.</li>
-    <li><b>Step 3, the painted-arc question.</b> Two or three sheets drawn twice, with a slight painted arc and with none, both with code effects on top, side by side, for you to pick (the goals page's sprite-prompt lines).</li>
+    <li><b>Step 3, the painted-arc question.</b> Two or three sheets drawn twice, with a slight painted arc and with none, both with code effects on top, side by side. <b>Settled (point 261): no painted arc, and the code arc bigger.</b></li>
     <li><b>Then</b>: the enemy sprite run (sprites per type, archetype and rank, a boss's splash first) uses the sprite-prompt lines, and every sheet is imported with <code>fx-read</code> as it is cut.</li>
   </ul>
 </section>

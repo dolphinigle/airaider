@@ -29,6 +29,7 @@ LAYOUTS = {
 PAIRS = [('windup', 'attack'), ('cast-windup', 'cast'), ('work', 'work-b')]  # the swing into the second frame starts at the first
 SWINGERS = {'blade', 'haft', 'point', 'flexible', 'unarmed', 'natural', 'companion'}
 END = {'blade': 'tip', 'point': 'tip', 'flexible': 'tip', 'haft': 'head', 'launcher': 'emit', 'focus': 'emit', 'shield': 'face', 'thrown': 'emit', 'unarmed': 'strike', 'natural': 'strike', 'companion': 'strike'}
+BASE_AT = {'blade': 0.22, 'haft': 0.7, 'point': 0.75}  # where the blade or head begins along grip -> end, when the read gives none
 BODY = ['head', 'mouth', 'neck', 'chest', 'handF', 'handB', 'belt', 'ground']
 
 PROMPT = """This image shows {n} frames of ONE character sprite from a 2D side-view fantasy game, each frame in its own cell, labelled with its name above it ({names}). The character faces RIGHT in every frame. Each frame has its own thin grid: lines every tenth of that frame's width and height, numbered 0-10 from the frame's left edge and top edge. Give every point as [x, y] fractions of THAT frame (0 to 1; 5 on its grid is 0.5).
@@ -36,7 +37,7 @@ PROMPT = """This image shows {n} frames of ONE character sprite from a 2D side-v
 For every cell give:
 - "points": head (centre of the head), mouth, neck, chest (centre of the chest), handF (the front hand, nearer the right), handB (the back hand), belt (the waist), ground (where the character stands on the ground, between the feet; for a flying or floating character, the spot on the ground directly under it). Leave out a point you cannot see, except ground.
 - "items": up to two things the character holds or strikes with, each {{"slot": "main" or "off", "shape": ..., and that shape's points}}. Shapes and their points:
-  blade (sword, dagger, saw, scythe): grip, tip | haft (axe, hammer, mace, club, pick, a staff swung): grip, head (the heavy end) | point (spear, rapier, needle, quill): grip, tip | flexible (whip, chain, flail, vine, tentacle): grip, tip | launcher (bow, crossbow, gun, sling): grip, emit (where the shot leaves) | focus (staff, wand, orb, tome, holy symbol used for magic): grip, emit (where the magic leaves) | shield: face (its centre), rim (its front edge) | thrown (bomb, flask, throwing knife): emit (the hand holding it) | unarmed (fist, kick, an open casting hand): strike | natural (claw, jaws, horn, stinger, tail; a breath's mouth; a slime's whole body): strike | companion (an animal fighting beside the character): strike.
+  blade (sword, dagger, saw, scythe): grip, base (where the blade leaves the hilt), tip | haft (axe, hammer, mace, club, pick, a staff swung): grip, base (where the head starts on the handle), head (the far end of the head) | point (spear, rapier, needle, quill): grip, base (where the spearhead starts), tip | flexible (whip, chain, flail, vine, tentacle): grip, tip | launcher (bow, crossbow, gun, sling): grip, emit (where the shot leaves) | focus (staff, wand, orb, tome, holy symbol used for magic): grip, emit (where the magic leaves) | shield: face (its centre), rim (its front edge) | thrown (bomb, flask, throwing knife): emit (the hand holding it) | unarmed (fist, kick, an open casting hand): strike | natural (claw, jaws, horn, stinger, tail; a breath's mouth; a slime's whole body): strike | companion (an animal fighting beside the character): strike.
   A character with nothing in its hands that fights barehanded gets one unarmed item. A creature with no held weapon (a beast, a dragon, a slime, a plant) gives its natural or flexible striker as an item in EVERY cell, even at rest. A tool used for work (a pick, hammer, saw, ladle, needle) is an item too.
 - Every item also gets "glow": the part of it that would glow if it were enchanted, as circles [[x, y, r], ...] with r the radius as a fraction of the frame's HEIGHT; together the circles cover that part and as little else as they can. A sword, dagger or saw blade: 3 to 6 small circles in a line from where the blade leaves the hilt to the tip, each about as wide as the blade. A spear: one or two circles on the spearhead. A trident or fork: one circle on each prong and one where the prongs meet. An axe, hammer, mace or pick: ONE big circle on the head, as big as the head. A staff or wand: one circle on the crystal or top; an orb, tome or holy symbol: one circle on it. A shield: one circle on its face. Claws, fists, jaws: one circle on the striking part. NEVER on the handle, the shaft, the hilt, the grip or the hand: an axe's handle and a spear's shaft do not glow.
 - On the cells named attack, cast and work-b, every blade, haft, point, flexible, unarmed, natural or companion item also gets "swing": where its tip (or head or strike point) was HALFWAY through the motion that ends in this frame. The motion starts from the pose in the windup, cast-windup or work cell.
@@ -126,6 +127,40 @@ def ask(img, roles, hint=''):
 GLOW_FROM = {'blade': 0.12, 'point': 0.55, 'haft': 0.5, 'flexible': 0.3, 'launcher': 0.0, 'focus': 0.5}
 
 
+def snap_dot(x, y, r, inside, H):
+    """A blade's or a spearhead's dot moved onto the blade's centre line and sized to its full width (E-0399: the read's dots sat a
+    little off-centre and covered half a sword's width, so a thin blade barely lit). The centre line is where the distance to the
+    outline peaks in a small window; only a thin part is snapped (that peak at most 3% of the frame), so a dot over the body stays."""
+    w = int(max(r, 0.02 * H)); y0, y1, x0, x1 = max(0, int(y) - w), min(inside.shape[0], int(y) + w + 1), max(0, int(x) - w), min(inside.shape[1], int(x) + w + 1)
+    win = inside[y0:y1, x0:x1]
+    if not win.size: return x, y, r
+    m = float(win.max())
+    if m <= 0 or m > 0.03 * H: return x, y, r
+    yy, xx = np.unravel_index(int(np.argmax(win)), win.shape)
+    return float(x0 + xx), float(y0 + yy), max(r, min(1.6 * m, 0.035 * H))
+
+
+def resnap(outdir, spec):
+    """Re-run the dot snap on a set's saved read (no new AI call)."""
+    name, layout, groups, hint = frame_paths(spec)
+    p = os.path.join(outdir, f'{name}.fx.json'); d = json.load(open(p))
+    for g in groups:
+        for role, path in g:
+            f = d['frames'].get(role)
+            if not f: continue
+            a = np.asarray(Image.open(path).convert('RGBA').getchannel('A')) > 40; inside = ndimage.distance_transform_edt(a); H = a.shape[0]
+            for it in f['items']:
+                if it['shape'] in ('blade', 'point', 'flexible') and it.get('glow'):
+                    gp = it.get('grip')
+                    new = []
+                    for x, y, r in it['glow']:
+                        x, y, r = snap_dot(x, y, r, inside, H)
+                        if gp: r = min(r, 0.9 * np.hypot(x - gp[0], y - gp[1]))
+                        new.append([round(x, 1), round(y, 1), round(r, 1)])
+                    it['glow'] = new
+    json.dump(d, open(p, 'w'), indent=1, default=float); print(f'{name}: resnapped')
+
+
 def glow_circles(role, raw, q, e, a, dist, tol, H, flags):
     inside = ndimage.distance_transform_edt(a)  # px to the outline, inside the figure: half the width of a blade there
     g, end = q.get('grip'), q.get(e)
@@ -140,9 +175,7 @@ def glow_circles(role, raw, q, e, a, dist, tol, H, flags):
         if not (0 <= x < q['_W'] and 0 <= y < H) or dist[int(y), int(x)] > tol: flags.append(f'{role}: {q["shape"]} glow circle off the figure'); continue
         if along([x, y]) < lo: flags.append(f'{role}: {q["shape"]} glow circle on the handle'); continue
         r = min(max(r, 0.006 * H), 0.16 * H)
-        # a blade's or a spearhead's dot is at least as wide as the blade there (E-0399: the read's dots covered half a sword's width,
-        # so a thin blade barely lit); capped, so a dot over the body does not swell onto it
-        if q['shape'] in ('blade', 'point', 'flexible') and a[int(y), int(x)]: r = max(r, min(1.5 * float(inside[int(y), int(x)]), 0.03 * H))
+        if q['shape'] in ('blade', 'point', 'flexible'): x, y, r = snap_dot(x, y, r, inside, H)
         if g: r = min(r, 0.9 * np.hypot(x - g[0], y - g[1]))
         out.append([x, y, r])
     if out: return out, 'read'
@@ -190,14 +223,30 @@ def check(role, path, cell):
         sh = it.get('shape')
         if sh not in END: flags.append(f'{role}: unknown shape {sh}'); continue
         q = {'slot': it.get('slot', 'main'), 'shape': sh, 'ok': True, '_W': W}
-        for k in ['grip', 'tip', 'head', 'emit', 'face', 'rim', 'strike', 'swing']:
+        for k in ['grip', 'base', 'tip', 'head', 'emit', 'face', 'rim', 'strike', 'swing']:
             v = it.get(k)
             if isinstance(v, list) and len(v) == 2: q[k] = P(v)
         e = END[sh]
         if e not in q: q['ok'] = False; flags.append(f'{role}: {sh} has no {e}')
         q['glow'], q['glowFrom'] = glow_circles(role, it.get('glow'), q, e, a, dist, tol, H, flags)
+        # an end read just past the drawn tip is pulled back along the grip -> end line onto the figure (E-0399: a soldier's sword
+        # tip a little above the blade failed the whole item); more than a quarter of the item's length off still fails
+        if 'grip' in q and e in q and e in ('tip', 'head') and not on(q[e]):
+            g0, e0 = q['grip'], q[e]
+            for t in np.linspace(0.98, 0.75, 24):
+                c = [g0[0] + (e0[0] - g0[0]) * t, g0[1] + (e0[1] - g0[1]) * t]
+                if on(c): q[e] = c; flags.append(f'{role}: {sh} {e} pulled onto the figure'); break
         for k in ['grip', 'tip', 'head', 'face', 'rim', 'strike']:
             if k in q and not on(q[k]): q['ok'] = False; flags.append(f'{role}: {sh} {k} off the figure')
+        # the base (D-1103 point 260): where the blade or head begins, between the grip and the end; else made from them
+        if sh in BASE_AT and 'grip' in q and e in q:
+            b, g0, e0 = q.get('base'), q['grip'], q[e]
+            L2 = (e0[0] - g0[0]) ** 2 + (e0[1] - g0[1]) ** 2
+            tb = ((b[0] - g0[0]) * (e0[0] - g0[0]) + (b[1] - g0[1]) * (e0[1] - g0[1])) / L2 if b and L2 else -1
+            if not (b and on(b) and 0.02 < tb < 0.95):
+                if b: flags.append(f'{role}: {sh} base not between grip and end')
+                q['base'] = [g0[0] + (e0[0] - g0[0]) * BASE_AT[sh], g0[1] + (e0[1] - g0[1]) * BASE_AT[sh]]; q['baseFrom'] = 'code'
+        else: q.pop('base', None)
         if 'emit' in q and not on(q['emit'], 2): q['ok'] = False; flags.append(f'{role}: {sh} emit off the figure')
         if 'grip' in q and any(h in pts for h in ['handF', 'handB']):
             dh = min(np.hypot(q['grip'][0] - pts[h][0], q['grip'][1] - pts[h][1]) for h in ['handF', 'handB'] if h in pts)
@@ -239,6 +288,9 @@ def derive(frames, flags):
             hgt = fb['box'][3] - fb['box'][1]
             travel = float(np.hypot(p2[0] - p0[0], p2[1] - p0[1]))
             arc = {'item': it['slot'], 'shape': it['shape'], 'from': p0, 'to': p2, 'travel': round(travel / hgt, 3), 'trail': travel > 0.15 * hgt}
+            # the sweep's inner edge (point 260): the grip and the base at both ends, so the trail fills the band the blade sweeps
+            for k in ('grip', 'base'):
+                if k in prev and k in it: arc[k + 'From'], arc[k + 'To'] = prev[k], it[k]
             if it.get('swing'):
                 v = it['swing']; d0, d2 = np.hypot(v[0] - p0[0], v[1] - p0[1]), np.hypot(v[0] - p2[0], v[1] - p2[1])
                 if travel and d0 < 1.3 * travel and d2 < 1.3 * travel and min(d0, d2) > 0.1 * travel: arc['via'] = v
@@ -331,6 +383,9 @@ def run(spec, outdir):
 
 
 if __name__ == '__main__':
+    if sys.argv[1] == '--resnap':
+        for sp in sys.argv[3:]: resnap(sys.argv[2], sp)
+        sys.exit(0)
     outdir, specs = sys.argv[1], sys.argv[2:]
     os.makedirs(outdir, exist_ok=True)
     with ThreadPoolExecutor(int(os.environ.get('READS', 3))) as ex:
