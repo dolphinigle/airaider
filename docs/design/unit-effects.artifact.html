@@ -58,7 +58,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
 
 <div class="wrap">
 <header>
-  <div class="eyebrow">Proposal · D-1103 point 250 · mercs and foes</div>
+  <div class="eyebrow">Design · D-1103 point 250 · mercs and foes</div>
   <h1>Unit Effects</h1>
   <p class="lede">How mercs and foes show what they are, what is happening to them and what they do, in fights, at work and everywhere else they appear. It is built on the same particle system as the rooms and curios. This page designs the system and lists every goal it must serve. The exact look of each effect comes later.</p>
 </header>
@@ -76,31 +76,29 @@ code { font-family: var(--mono); font-size: 12.5px; }
 </section>
 
 <section>
-  <div class="sec-head"><h2>The goals <span class="tag pro">proposed</span></h2></div>
-  <p>Six broad goals. All of them hold for mercs and foes and for every context a sprite plays in. The details follow.</p>
+  <div class="sec-head"><h2>The goals <span class="tag">decided</span></h2></div>
+  <p>Five broad goals. All of them hold for mercs and foes. G3 is the key one: the effects listed under it are the means to make the fight satisfying, not goals of their own.</p>
   <div class="scroll"><table><thead><tr><th>Goal</th><th>The viewer sees</th><th>In short</th><th>Where</th></tr></thead><tbody>
-    <tr><td>G1</td><td><b>What a unit is</b></td><td>Its element, rank, mods, gear and nature show on it, so units that are different look different and what was earned pays off.</td><td>fight, and wherever the unit shows</td></tr>
+    <tr><td>G1</td><td><b>What a unit is</b></td><td>Its element, rank, mods and gear show on it in every sprite it has, in any view: a wolfkin swordsman's enchanted sword glows slightly in the fight, in town and on his page.</td><td>every sprite, every view</td></tr>
     <tr><td>G2</td><td><b>What is happening to it</b></td><td>Every state it is in shows while it lasts: buffs, debuffs, damage over time, shields, low HP.</td><td>fight</td></tr>
-    <tr><td>G3</td><td><b>What it does</b></td><td>Every action pose has motion and an effect fitted to what it holds: an axe swing leaves a trail, a staff charges, a bow looses, a hammer comes down.</td><td>fight, work at a building, walking, rest</td></tr>
-    <tr><td>G4</td><td><b>What its action does</b></td><td>The result lands where the action meets its target: a hit on a weakness bursts, a resisted one fizzles, a heal rises, an axe throws wood chips, a hammer throws anvil sparks, a level-up sparkles.</td><td>fight, work, the week report</td></tr>
-    <tr><td>G5</td><td><b>That the world is alive</b></td><td>Small ambient effects on and around units: breath in the cold, what the sprite itself shows burning or glowing, light by the hour, the weather.</td><td>everywhere</td></tr>
-    <tr><td>G6</td><td><b>That big moments land</b></td><td>A few beats are bigger than the rest: crits and weak hits, kills, a boss's entry, the enrage, the victory.</td><td>fight</td></tr>
+    <tr><td>G3</td><td><b>The fight feels satisfying to watch</b> (the key goal)</td><td>Every move is telegraphed, travels, and lands with a result the eye can read, and the big moments land bigger. The trails, bursts and camera beats are the means.</td><td>fight</td></tr>
+    <tr><td>G4</td><td><b>Work and everyday life look lively</b></td><td>The same moves and landings at work (an axe swing throws wood chips), and small touches when walking, resting and in the week report.</td><td>work, walking, rest, the week report</td></tr>
+    <tr><td>G5</td><td><b>The world is alive</b></td><td>What the sprite itself shows burning or glowing, breath in the cold, light by the hour, the weather.</td><td>every sprite, every view</td></tr>
   </tbody></table></div>
 </section>
 
 <section>
-  <div class="sec-head"><h2>The goals in detail <span class="tag pro">proposed</span></h2></div>
-  <p>This is every fact in the current rules that a viewer might need to see, sorted under the six goals, with no exceptions. The last column is the channel that shows it (the channels are defined in part 2 below). Sources are D-1103 points, the engine's data, the Enemy Mods and Foe Archetypes pages, and the sprite poses in <code>look.ts</code>.</p>
+  <div class="sec-head"><h2>The goals in detail <span class="tag">decided</span></h2></div>
+  <p>This is every fact in the current rules that a viewer might need to see, sorted under the five goals, with no exceptions. The last column is the channel that shows it (the channels are defined in part 2 below). Sources are D-1103 points, the engine's data, the Enemy Mods and Foe Archetypes pages, and the sprite poses in <code>look.ts</code> and E-0393.</p>
 
-  <h3>G1. What a unit is: known at setup, shown the whole time</h3>
+  <h3>G1. What a unit is: known at setup, shown in every sprite</h3>
   <div class="scroll"><table><thead><tr><th>Goal</th><th>What the viewer sees</th><th>From the rules</th><th>Channel</th></tr></thead><tbody>
-    <tr><td>A1 element</td><td>The unit's damage element: the weapon (or just its head) glows in that colour in every pose, and its trails, shots and casts take the colour too</td><td>Element conversion mod, a Magic merc's element, Spirit, a Fire-, Frost- or Storm-touched quest mod; points 171, 194</td><td>held item, event</td></tr>
+    <tr><td>A1 element</td><td>The unit's damage element: the weapon (or just its head) glows slightly in that colour in every sprite, and its trails, shots and casts take the colour too</td><td>Element conversion mod, a Magic merc's element, Spirit, a Fire-, Frost- or Storm-touched quest mod; points 171, 194</td><td>held item, event</td></tr>
     <tr><td>A2 rank</td><td>An elite has a quiet aura and a boss has a strong one; a boss is drawn larger and gets its intro card</td><td>common / elite / boss; points 184, 185, 192</td><td>aura</td></tr>
-    <tr><td>A3 starred mods</td><td>Each of an elite's or boss's mods has its own mark: Tough, a heavy stone sheen; Resistant, a faint shield shimmer; Strong, embers on the weapon; Fast, afterimage streaks; Poisonous, green drips from the weapon</td><td>Tough, Resistant, Strong, Fast, Poisonous (1-5★); point 3</td><td>held item, body, shader, pill</td></tr>
+    <tr><td>A3 starred mods</td><td>Each of an elite's or boss's mods has its own mark: Tough, a heavy stone sheen; Resistant, a faint shield shimmer; Strong, embers on the weapon; Fast, afterimage streaks; Poisonous, drips from the weapon in its damage type's colour</td><td>Tough, Resistant, Strong, Fast, Poisonous (1-5★); point 3</td><td>held item, body, shader, pill</td></tr>
     <tr><td>A4 quest mods</td><td>One look shared by every foe on the quest: Ethereal, see-through with wisps; Iron-, Hex- or Radiant-skinned, a metal, violet or golden sheen; Regenerating, green motes; Vampiric, red motes; Thorns, a spike glint; Mirrored, a glassy sheen; touched, element wisps on every weapon; Ambush, the Smoke weather (point 248)</td><td>the T3 counter mods</td><td>shader, body, ground, weather</td></tr>
     <tr><td>A5 nightmare mods</td><td>Undying, a faint grave-light; Ironclad, a plated sheen; Frenzied, a red tremor; Herculean, a swollen red outline</td><td>the T4 mods</td><td>aura, shader</td></tr>
-    <tr><td>A6 the sprite itself</td><td>Whatever the drawing shows burning, glowing or dripping: a demon's flames, a ghost's wisps, glowing eyes, a thrall's collar (hex), a slime's bubbles</td><td>the particle TYPES list, read from the sprite like any image; points 229, 238, 248</td><td>body</td></tr>
-    <tr><td>A7 merc gear</td><td>Battle items a merc carries into the fight: a coating glows on the weapon (Venom green, Corrosive acid, Soulbane violet); a charm or ward shimmers once on the squad when the fight opens; bombs hang ready; the relic's class bonus gives a subtle aura</td><td>T3 and T4 battle items, relic Effectiveness; points 18, 192</td><td>held item, aura, pill</td></tr>
+    <tr><td>A6 merc gear</td><td>What a merc carries shows where it is worn: a coating glows on the weapon (Venom, Corrosive, Soulbane); a charm or ward hangs glowing at the neck and shimmers over the squad as the fight opens; bombs and flasks hang at the belt; the relic's class bonus gives a subtle aura</td><td>T3 and T4 battle items, relic Effectiveness; points 18, 192</td><td>held item, body, aura, pill</td></tr>
   </tbody></table></div>
 
   <h3>G2. What is happening to it: on while the timeline says so</h3>
@@ -110,11 +108,11 @@ code { font-family: var(--mono); font-size: 12.5px; }
     <tr><td>B3 Brace</td><td>A planted glint at the feet</td><td>Brace: 10% less from the next hit</td><td>ground, pill</td></tr>
     <tr><td>B4 Weak</td><td>Desaturated, kneeling instead of standing idle</td><td>Weaken, Weakening: deals 15% less; point 187</td><td>shader, pose, pill</td></tr>
     <tr><td>B5 Mark</td><td>A brand glowing over the head</td><td>Mark: takes 10% more</td><td>body, pill</td></tr>
-    <tr><td>B6 damage over time</td><td>Coloured by the DoT's element: poison drips green, a burn sheds embers, a bleed drips blood, dark DoT trails hex smoke</td><td>DoT, Pure DoT, Area DoT, Poisonous</td><td>body, pill</td></tr>
+    <tr><td>B6 damage over time</td><td>One look for each of the 6 damage types: Physical bleeds blood drops, Fire burns with embers, Frost rimes with cold vapour, Storm crackles with small arcs, Dark trails hex smoke, Spirit fades with pale motes</td><td>DoT, Pure DoT, Area DoT, Poisonous; the dealer's damage type</td><td>body, pill</td></tr>
     <tr><td>B7 Stun</td><td>Sparks circling the head, the attack bar shaking back</td><td>Stun, Area Stun, Stunning</td><td>body, pill</td></tr>
     <tr><td>B8 Rally</td><td>A brief rush of speed streaks, the attack bar jumping forward</td><td>Rally</td><td>body</td></tr>
     <tr><td>B9 Spikes armed</td><td>Possibly nothing: point 91 says the strike back has no animation. Question 3 asks whether the armed state shows</td><td>Spikes</td><td>pill</td></tr>
-    <tr><td>B10 low HP</td><td>Blood drips from the core, the kneel pose, faster breath</td><td>HP under a threshold; points 174, 187</td><td>body, pose</td></tr>
+    <tr><td>B10 low HP</td><td>Blood drips from the chest, the kneel pose, faster breath</td><td>HP under a threshold; points 174, 187</td><td>body, pose</td></tr>
     <tr><td>B11 Enraged</td><td>The foes' red glow grows second by second</td><td>the clock: +9% a second after 30 s (40 s for a boss)</td><td>aura, pill</td></tr>
     <tr><td>B12 Ambush slow</td><td>The squad moves through smoke, their attack bars dimmed</td><td>Ambush: half speed for 10-20 s</td><td>shader, weather</td></tr>
     <tr><td>B13 broken skin</td><td>The skin's sheen gone, with cracks and a shard falling now and then</td><td>skins broken by a bomb, then Weak to it</td><td>shader, body</td></tr>
@@ -122,52 +120,44 @@ code { font-family: var(--mono); font-size: 12.5px; }
     <tr><td>B15 down</td><td>A foe lies as a corpse; a downed merc lies in the hurt pose, out of the fight and injured</td><td>0 HP; D-1112</td><td>pose</td></tr>
   </tbody></table></div>
 
-  <h3>G3. What it does: every action pose</h3>
+  <h3>G3. The fight feels satisfying to watch: the means</h3>
   <div class="scroll"><table><thead><tr><th>Goal</th><th>What the viewer sees</th><th>From the rules</th><th>Channel</th></tr></thead><tbody>
-    <tr><td>C1 wind-up</td><td>A telegraph sized to the move: the weapon charging in its element, a cast circle under a caster</td><td>every ability's wind-up frame</td><td>held item, event</td></tr>
-    <tr><td>C2 the move</td><td>Fitted to what is held (part 1): a blade or haft leaves a trail along its swing, a point leaves a thrust line, a bow, gun or staff looses a shot from its emit point, a focus casts a beam, burst or wave, a claw, bite or breath strikes from the body</td><td>the move kinds; E-0389</td><td>event</td></tr>
+    <tr><td>C1 telegraph</td><td>The wind-up sized to the move: the weapon charging in its element, a cast circle under a caster, a breath drawn in</td><td>every ability's wind-up frame</td><td>held item, event</td></tr>
+    <tr><td>C2 the move</td><td>Fitted to what is held (part 1): a blade or haft leaves a trail along its swing, a point a thrust line, a launcher looses a shot from its emit point, a magic focus or open hand casts a beam, burst or wave, a fist, claw, bite or breath strikes from the body, a companion lunges</td><td>the move kinds; E-0389</td><td>event</td></tr>
     <tr><td>C3 several targets</td><td>A cleave arc across two foes, an area wave across all, a double strike</td><td>Cleave, Double Attack, Area Attack</td><td>event</td></tr>
     <tr><td>C4 buff or debuff cast</td><td>A pulse from the caster to each target, in the buff's or debuff's colour</td><td>Inspire, Empower, Weaken, Mark, Ward</td><td>event</td></tr>
-    <tr><td>C5 battle items</td><td>A bomb arcs from the hand, a draught is drunk, the salts are sniffed</td><td>bombs, Healing draught, Smelling salts</td><td>event</td></tr>
-    <tr><td>C6 work</td><td>The work frames get the same motion: an axe or pick swing leaves a trail, a hammer comes down, a saw goes back and forth, a ladle stirs, a needle or quill moves</td><td>the work pose at a building (week report scenes, town tiles)</td><td>held item, event</td></tr>
-    <tr><td>C7 walking</td><td>Dust at the feet on dry ground, splashes in the rain, puffs of snow</td><td>the walk pose; the room's ground and the weather</td><td>body</td></tr>
-    <tr><td>C8 rest and leisure</td><td>Sleep marks while resting, a pipe's smoke, a mug's steam, by what the frame shows</td><td>the rest and leisure poses</td><td>body</td></tr>
-    <tr><td>C9 fight start and end</td><td>The battle cry with a shout ring, the victory pose with a sparkle</td><td>point 174's poses; celebrate</td><td>pose, event</td></tr>
+    <tr><td>C5 the landing</td><td>Sparks by element and weight. A crit bursts bigger. A hit on a weakness is a big burst with its tag. A resisted hit fizzles dull. A blocked hit pings off the shield. On an Ethereal foe the hit passes through with a ripple. A skin clangs, and a broken skin shatters</td><td>crit, Weak, Resist, Block, Ethereal, skins; points 183, 191</td><td>event, camera</td></tr>
+    <tr><td>C6 heals and drains</td><td>Green motes rising on the healed, with a thread from the healer; red motes flowing from a hit unit to whoever drains it</td><td>Heal, Self Heal, Healing draught, Leeching, Vampiric</td><td>event</td></tr>
+    <tr><td>C7 damage tick</td><td>A small pop of the DoT's particles and its number</td><td>DoT ticks</td><td>event</td></tr>
+    <tr><td>C8 strike back</td><td>No animation by point 91, only the number</td><td>Spikes, Thorns, Mirrored</td><td>number</td></tr>
+    <tr><td>C9 battle items</td><td>A bomb arcs from the hand and bursts in its element, a skin breaks, a draught flashes green, the salts lift a downed merc in a burst</td><td>bombs, Healing draught, Smelling salts</td><td>event</td></tr>
+    <tr><td>C10 a foe dies</td><td>A death cue so a corpse never reads as asleep: a blood or dust burst, then the corpse (question 5)</td><td>point 174's open death cue</td><td>event, pose</td></tr>
+    <tr><td>C11 a merc goes down</td><td>A collapse, then the injury pop</td><td>D-1112</td><td>event, pose</td></tr>
+    <tr><td>C12 rising again</td><td>A grave-light burst, back on its feet at full HP</td><td>Undying</td><td>event</td></tr>
+    <tr><td>C13 start and end</td><td>The battle cry with a shout ring, the victory pose with a sparkle</td><td>point 174's poses; celebrate</td><td>pose, event</td></tr>
+    <tr><td>C14 big beats</td><td>Hit-stop, shake, push-in, cut-in, slow-motion kill, in three tiers; a red flash across every foe as the enrage starts; the boss's splash card</td><td>E-0395, points 181-191, 184</td><td>camera, event, UI</td></tr>
   </tbody></table></div>
 
-  <h3>G4. What its action does: where it lands</h3>
+  <h3>G4. Work and everyday life look lively</h3>
   <div class="scroll"><table><thead><tr><th>Goal</th><th>What the viewer sees</th><th>From the rules</th><th>Channel</th></tr></thead><tbody>
-    <tr><td>D1 impact</td><td>Sparks by element and weight. A crit bursts bigger. A hit on a weakness is a big burst with its tag. A resisted hit fizzles dull. A blocked hit pings off the shield. On an Ethereal foe the hit passes through with a ripple. A skin clangs, and a broken skin shatters</td><td>crit, Weak, Resist, Block, Ethereal, skins; points 183, 191</td><td>event, camera</td></tr>
-    <tr><td>D2 heals</td><td>Green motes rising on the healed, with a thread from the healer</td><td>Heal, Self Heal, Healing draught</td><td>event</td></tr>
-    <tr><td>D3 drain</td><td>Red motes flowing from the hit unit to whoever heals from it</td><td>Leeching, Vampiric</td><td>event</td></tr>
-    <tr><td>D4 damage tick</td><td>A small pop of the DoT's particles and its number</td><td>DoT ticks</td><td>event</td></tr>
-    <tr><td>D5 strike back</td><td>No animation by point 91, only the number</td><td>Spikes, Thorns, Mirrored</td><td>number</td></tr>
-    <tr><td>D6 bomb lands</td><td>A burst of its element; a skin breaks; the salts lift a downed merc in a burst</td><td>bombs, Smelling salts</td><td>event</td></tr>
-    <tr><td>D7 a foe dies</td><td>A death cue so a corpse never reads as asleep: a blood or dust burst, then the corpse (question 5)</td><td>point 174's open death cue</td><td>event, pose</td></tr>
-    <tr><td>D8 a merc goes down</td><td>A collapse, then the injury pop</td><td>D-1112</td><td>event, pose</td></tr>
-    <tr><td>D9 rising again</td><td>A grave-light burst, back on its feet at full HP</td><td>Undying</td><td>event</td></tr>
-    <tr><td>D10 work lands</td><td>At the tool's contact point, by what the building works: wood chips, rock chips, anvil sparks, sawdust, a splash, steam from a pot, flour dust, alchemy sparkles</td><td>the job's building</td><td>event</td></tr>
-    <tr><td>D11 the week's results</td><td>A good made pops from the work, a level-up or skill-up sparkles, a heal at the infirmary rises green, an injury pops</td><td>the week report's scenes: work, level, skill, heal, hurt</td><td>event</td></tr>
+    <tr><td>D1 work moves</td><td>The work frames get the fight's motion: an axe or pick swing leaves a trail, a hammer comes down, a saw goes back and forth, a ladle stirs, a needle or quill moves</td><td>the work pose at a building (week report scenes, town tiles)</td><td>held item, event</td></tr>
+    <tr><td>D2 work lands</td><td>At the tool's contact point, by what the building works: wood chips, rock chips, anvil sparks, sawdust, a splash, steam from a pot, flour dust, alchemy sparkles</td><td>the job's building</td><td>event</td></tr>
+    <tr><td>D3 walking</td><td>Dust at the feet on dry ground, splashes in the rain, puffs of snow</td><td>the walk pose; the room's ground and the weather</td><td>body</td></tr>
+    <tr><td>D4 rest and leisure</td><td>Sleep marks while resting, a pipe's smoke, a mug's steam, by what the frame shows</td><td>the rest and leisure poses</td><td>body</td></tr>
+    <tr><td>D5 the week's results</td><td>A good made pops from the work, a level-up or skill-up sparkles, a heal at the infirmary rises green, an injury pops</td><td>the week report's scenes: work, level, skill, heal, hurt</td><td>event</td></tr>
   </tbody></table></div>
 
-  <h3>G5. That the world is alive</h3>
+  <h3>G5. The world is alive</h3>
   <div class="scroll"><table><thead><tr><th>Goal</th><th>What the viewer sees</th><th>From the rules</th><th>Channel</th></tr></thead><tbody>
-    <tr><td>E1 breath</td><td>Living units' breath shows in a Cold snap or Snowfall, and at the mouth of anyone asleep</td><td>the weather; points 238, 249</td><td>body</td></tr>
-    <tr><td>E2 the sprite's own sources</td><td>As A6, in every pose: flames keep burning, eyes keep glowing</td><td>the TYPES read</td><td>body</td></tr>
+    <tr><td>E1 the sprite's own sources</td><td>Whatever the drawing shows burning, glowing or dripping, in every pose: a demon's flames, a ghost's wisps, glowing eyes, a thrall's collar (hex), a slime's bubbles</td><td>the particle TYPES list, read from the sprite like any image; points 229, 238, 248</td><td>body</td></tr>
+    <tr><td>E2 breath</td><td>Living units' breath shows in a Cold snap or Snowfall, and at the mouth of anyone asleep</td><td>the weather; points 238, 249</td><td>body</td></tr>
     <tr><td>E3 light by the hour</td><td>Actors lit softly at night; glows strengthen in the dark</td><td>point 232</td><td>shader</td></tr>
     <tr><td>E4 weather and room</td><td>The quest's one weather by the room's cover; the room's own particles drawn behind the units</td><td>points 241, 247-249</td><td>weather, (room)</td></tr>
-  </tbody></table></div>
-
-  <h3>G6. That big moments land</h3>
-  <div class="scroll"><table><thead><tr><th>Goal</th><th>What the viewer sees</th><th>From the rules</th><th>Channel</th></tr></thead><tbody>
-    <tr><td>F1 big beats</td><td>Hit-stop, shake, push-in, cut-in, slow-motion kill, in three tiers</td><td>E-0395, points 181-191</td><td>camera</td></tr>
-    <tr><td>F2 enrage starts</td><td>A red flash across every foe</td><td>the clock</td><td>event, camera</td></tr>
-    <tr><td>F3 boss intro</td><td>The splash card with the boss's name and mods</td><td>point 184</td><td>UI, not particles</td></tr>
   </tbody></table></div>
 </section>
 
 <section>
-  <div class="sec-head"><h2>The system <span class="tag pro">proposed</span></h2></div>
+  <div class="sec-head"><h2>The system <span class="tag">decided</span></h2></div>
   <p>The system has five parts. Content adds only data: a new mod, ability or item is a new row in the table, never new effect code. The particle types already work this way.</p>
 
   <div class="part">
@@ -176,27 +166,30 @@ code { font-family: var(--mono); font-size: 12.5px; }
       <div style="display:flex;flex-direction:column;gap:10px;min-width:0">
         <p>When a sheet is cut into frames, the cheap vision model (Haiku now, the provider's cheapest in the shipped game) reads every frame once. It gives two things:</p>
         <ul class="rules">
-          <li><b>The body's points:</b> <code>head</code>, <code>mouth</code>, <code>core</code> (the chest) and the <code>feet</code> line.</li>
+          <li><b>The body's points:</b> <code>head</code>, <code>mouth</code>, <code>neck</code> (a charm or ward hangs here), <code>chest</code>, each <code>hand</code>, the <code>belt</code> (bombs, flasks) and the <code>feet</code> line.</li>
           <li><b>Each held item</b> (up to two: a sword and shield, two daggers, a staff and a book): its <b>shape</b> from the list below and the points that shape needs. Every point is a fraction of the frame, as with the particle sources.</li>
           <li><b>The sprite's own sources</b> (A6), from the same TYPES list and READ prompt as the rooms, with the kind "unit sprite".</li>
         </ul>
         <p>The shapes cover every weapon and tool, for both fights and work. The effects key on the shape, never on the item's name, so a new weapon needs no new code:</p>
         <div class="scroll"><table><thead><tr><th>Shape</th><th>Points</th><th>Examples</th><th>Its move and impact</th></tr></thead><tbody>
-          <tr><td>blade</td><td>grip, tip</td><td>sword, dagger, sickle, saw, cleaver, scythe</td><td>a trail along the edge; the impact at the tip's path</td></tr>
-          <tr><td>haft</td><td>grip, head</td><td>axe, hammer, mace, club, pick, maul, ladle</td><td>a heavy arc at the head; the impact at the head</td></tr>
+          <tr><td>blade</td><td>grip, tip</td><td>sword, dagger, katana, sickle, saw, cleaver, scythe</td><td>a trail along the edge; the impact at the tip's path</td></tr>
+          <tr><td>haft</td><td>grip, head</td><td>axe, hammer, mace, club, pick, maul, ladle, a staff swung</td><td>a heavy arc at the head; the impact at the head</td></tr>
           <tr><td>point</td><td>grip, tip</td><td>spear, lance, rapier thrust, needle, quill, fishing rod</td><td>a thrust line; the impact at the tip</td></tr>
-          <tr><td>launcher</td><td>grip, emit</td><td>bow, crossbow, gun, sling, wand, a staff's orb</td><td>a flash at the emit point and a shot to the target</td></tr>
-          <tr><td>focus</td><td>emit</td><td>orb, tome, censer, totem, holy symbol, an open hand casting</td><td>a charge at the emit point, then a beam, burst or wave</td></tr>
+          <tr><td>flexible</td><td>grip, tip</td><td>whip, chain, flail, rope dart, a vine or tentacle</td><td>a trail along its curve; the impact at the tip</td></tr>
+          <tr><td>launcher</td><td>grip, emit</td><td>bow, crossbow, gun, sling, blowgun, a construct's cannon</td><td>a flash at the emit point and a shot to the target</td></tr>
+          <tr><td>magic focus</td><td>grip, emit</td><td>staff, wand, orb, tome, censer, totem, holy symbol</td><td>a charge at the emit point, then a bolt, beam, burst or wave</td></tr>
           <tr><td>shield</td><td>face, rim</td><td>shield, buckler, a raised arm</td><td>a guard flash on the face; blocks ping here</td></tr>
-          <tr><td>thrown</td><td>emit (the hand)</td><td>bomb, axe or knife thrown, a flask</td><td>an arc from the hand, then a burst</td></tr>
-          <tr><td>body</td><td>strike (on the body)</td><td>fist, claw, bite, horn, stinger, tail, tentacle, a dragon's breath (from the mouth)</td><td>a swipe or lunge from the strike point; breath streams from the mouth</td></tr>
+          <tr><td>thrown</td><td>emit (the hand)</td><td>bomb, flask, thrown axe or knife, boomerang</td><td>an arc from the hand, then a burst</td></tr>
+          <tr><td>unarmed</td><td>strike (the hand or foot that hits)</td><td>fist, kick, knee, elbow, headbutt; an open hand casting with no focus</td><td>a short arc and a punchy impact; a cast from the open hand</td></tr>
+          <tr><td>natural</td><td>strike (on the body)</td><td>claw, bite, horn, stinger, tail, a slime's whole body, a dragon's breath (from the mouth)</td><td>a swipe, bite or lunge from the strike point; breath streams from the mouth</td></tr>
+          <tr><td>companion</td><td>strike (on the companion)</td><td>an Animal Master's or Animal companion merc's beast, a familiar</td><td>the companion lunges and lands; the master's cast, if any, from its own hand</td></tr>
         </tbody></table></div>
-        <p>A staff can be two at once: a haft when it is swung and a launcher when it casts. The move decides which shape's effect plays. A held item with no element and no gear effect gets no glow, but it still gets its move and its impact. On work frames the impact's particles come from what the building works: wood chips, rock chips, anvil sparks (D10).</p>
-        <p>Code checks each read: every point must lie on the drawn figure, an item's length must stay the same across frames, and the feet must sit at the bottom. A failed check falls back to the figure's outline: head at the top, core at the centre, feet at the bottom, and a body aura in place of a weapon glow (point 196). Since the read is an import step, user-made and in-game images get it too.</p>
+        <p>Magic weapons and casts are covered twice over. A staff, wand, orb or tome is a magic focus, and its cast frames charge at the emit point and loose from it. A magic melee weapon (an enchanted sword) is its own shape plus the element glow (A1). A staff can be two shapes at once: a haft when it is swung and a magic focus when it casts. The move decides which shape's effect plays. A held item with no element and no gear effect gets no glow, but it still gets its move and its impact. On work frames the impact's particles come from what the building works: wood chips, rock chips, anvil sparks (D10).</p>
+        <p>Code checks each read: every point must lie on the drawn figure, an item's length must stay the same across frames, and the feet must sit at the bottom. A failed check falls back to the figure's outline: head at the top, chest at the centre, feet at the bottom, and a body aura in place of a weapon glow (point 196). Since the read is an import step, user-made and in-game images get it too.</p>
       </div>
       <div class="fig" aria-label="The anchor points on a unit">
         <svg viewBox="0 0 360 300" role="img">
-          <title>Anchor points on a figure: head, mouth, core, feet, and the weapon's grip, head and tip; the emit point for casts</title>
+          <title>Anchor points on a figure: head, mouth, neck, chest, hand, belt, feet, and the weapon's grip, head and tip; the emit point for casts</title>
           <g fill="var(--fig)">
             <circle cx="150" cy="62" r="24"/>
             <rect x="126" y="90" width="48" height="92" rx="14"/>
@@ -205,17 +198,17 @@ code { font-family: var(--mono); font-size: 12.5px; }
           </g>
           <line x1="214" y1="88" x2="282" y2="30" stroke="var(--fig-ink)" stroke-width="5" stroke-linecap="round"/>
           <g fill="var(--gold)" stroke="var(--panel)" stroke-width="2">
-            <circle cx="150" cy="52" r="6"/><circle cx="158" cy="72" r="5"/><circle cx="150" cy="130" r="6"/>
+            <circle cx="150" cy="52" r="6"/><circle cx="158" cy="72" r="5"/><circle cx="150" cy="96" r="5"/><circle cx="150" cy="130" r="6"/><circle cx="150" cy="172" r="5"/><circle cx="210" cy="92" r="5"/>
             <circle cx="214" cy="88" r="6"/><circle cx="268" cy="42" r="6"/><circle cx="282" cy="30" r="6"/>
           </g>
           <line x1="110" y1="262" x2="190" y2="262" stroke="var(--gold)" stroke-width="3" stroke-dasharray="6 4"/>
           <circle cx="96" cy="120" r="7" fill="none" stroke="var(--info)" stroke-width="3"/>
           <g font-family="JetBrains Mono, monospace" font-size="12" fill="var(--ink)">
             <text x="70" y="40">head</text><line x1="104" y1="44" x2="143" y2="52" stroke="var(--muted)"/>
-            <text x="190" y="72">mouth</text><line x1="188" y1="70" x2="164" y2="72" stroke="var(--muted)"/>
-            <text x="60" y="150">core</text><line x1="92" y1="146" x2="143" y2="132" stroke="var(--muted)"/>
+            <text x="190" y="72">mouth</text><text x="70" y="94">neck</text><line x1="100" y1="92" x2="144" y2="96" stroke="var(--muted)"/><text x="70" y="180">belt</text><line x1="100" y1="177" x2="144" y2="172" stroke="var(--muted)"/><line x1="188" y1="70" x2="164" y2="72" stroke="var(--muted)"/>
+            <text x="56" y="150">chest</text><line x1="92" y1="146" x2="143" y2="132" stroke="var(--muted)"/>
             <text x="40" y="112" fill="var(--info)">emit</text>
-            <text x="226" y="112">grip</text><line x1="224" y1="108" x2="216" y2="94" stroke="var(--muted)"/>
+            <text x="226" y="112">grip · hand</text><line x1="224" y1="108" x2="216" y2="94" stroke="var(--muted)"/>
             <text x="286" y="62">head</text><line x1="284" y1="58" x2="272" y2="46" stroke="var(--muted)"/>
             <text x="296" y="26">tip</text>
             <text x="200" y="266">feet</text>
@@ -229,15 +222,15 @@ code { font-family: var(--mono); font-size: 12.5px; }
   <div class="part">
     <h3>2. Channels: what a unit can show, with a limit for each</h3>
     <div class="scroll"><table><thead><tr><th>Channel</th><th>What it is</th><th>Anchored to</th><th>Limit</th><th>Shows</th></tr></thead><tbody>
-      <tr><td>held item</td><td>A glow over the item or its head, with an emitter at the head or emit point (embers, drips, sparks)</td><td>the shape's points</td><td>1 glow</td><td>A1, A3, A7, C1, C6</td></tr>
-      <tr><td>aura</td><td>A soft outline glow around the figure</td><td>the figure's outline</td><td>1</td><td>A2, A5, B1, B11, B14</td></tr>
+      <tr><td>held item</td><td>A glow over the item or its head, with an emitter at the head or emit point (embers, drips, sparks)</td><td>the shape's points</td><td>1 glow</td><td>A1, A3, A6, C1, C2, D1</td></tr>
+      <tr><td>aura</td><td>A soft outline glow around the figure</td><td>the figure's outline</td><td>1</td><td>A2, A5, A6, B1, B11, B14</td></tr>
       <tr><td>ground</td><td>A ring or mark at the feet</td><td>feet</td><td>1</td><td>A4, B3</td></tr>
-      <tr><td>body</td><td>Particle emitters from the points (any TYPE and the new ones below)</td><td>head, mouth, core, feet</td><td>the sprite's own + 2 states</td><td>A6, B2, B5-B8, B10, B13, C7, C8, E1, E2</td></tr>
+      <tr><td>body</td><td>Particle emitters from the points (any TYPE and the new ones below)</td><td>head, mouth, core, feet</td><td>the sprite's own + 2 states</td><td>A3, A4, A6, B2, B5-B8, B10, B13, D3, D4, E1, E2</td></tr>
       <tr><td>shader</td><td>The figure's colour: tint, desaturate, see-through, sheen, flash</td><td>the figure</td><td>1 standing + flashes</td><td>A3-A5, B4, B12, B13, E3</td></tr>
-      <tr><td>pose</td><td>Which frame plays: idle, kneel, battle cry, victory, corpse</td><td>the sheet</td><td>1</td><td>B4, B10, B15, C9, D7, D8</td></tr>
-      <tr><td>event</td><td>Trails, shots, casts, impacts, threads between units, ground marks (a scorch)</td><td>points of both units</td><td>one beat at a time</td><td>C1-C9, D1-D11, F2</td></tr>
-      <tr><td>pill</td><td>An icon with its value over the HP bar, explained on tap or hover</td><td>the HP bar</td><td>all (2 rows, then "+N")</td><td>every A3-A7 and B fact</td></tr>
-      <tr><td>camera</td><td>Hit-stop, shake, push-in, cut-in, slow motion</td><td>the scene</td><td>1 tier at a time</td><td>D1, F1, F2</td></tr>
+      <tr><td>pose</td><td>Which frame plays: idle, kneel, battle cry, victory, corpse</td><td>the sheet</td><td>1</td><td>B4, B10, B15, C10, C11, C13</td></tr>
+      <tr><td>event</td><td>Trails, shots, casts, impacts, threads between units, ground marks (a scorch)</td><td>points of both units</td><td>one beat at a time</td><td>C1-C14, D1, D2, D5</td></tr>
+      <tr><td>pill</td><td>An icon with its value over the HP bar, explained on tap or hover</td><td>the HP bar</td><td>all (2 rows, then "+N")</td><td>every A3-A6 and B fact</td></tr>
+      <tr><td>camera</td><td>Hit-stop, shake, push-in, cut-in, slow motion</td><td>the scene</td><td>1 tier at a time</td><td>C5, C14</td></tr>
     </tbody></table></div>
     <p class="note">The body channel needs a few emitters the TYPES list lacks: a shield bubble, circling sparks (stun), a brand (mark), speed streaks, an afterimage, a thread between two units. Each is added to the one list in particles.js (point 236).</p>
   </div>
@@ -250,7 +243,7 @@ code { font-family: var(--mono); font-size: 12.5px; }
       <tr><td>rank: boss</td><td>setup</td><td>aura</td><td>strong aura</td><td>the boss's element, or gold</td><td>1</td></tr>
       <tr><td>mod: Ethereal</td><td>setup</td><td>shader</td><td>see-through + wisps</td><td>pale</td><td>2</td></tr>
       <tr><td>state: Strength</td><td>timeline</td><td>aura</td><td>rising pulse</td><td>buff gold</td><td>4</td></tr>
-      <tr><td>state: DoT</td><td>timeline</td><td>body</td><td>drips from core (by element)</td><td>the DoT's element</td><td>3</td></tr>
+      <tr><td>state: DoT</td><td>timeline</td><td>body</td><td>drips from chest (by element)</td><td>the DoT's element</td><td>3</td></tr>
       <tr><td>event: hit, weak</td><td>log</td><td>event + camera</td><td>big burst + tag, tier 2</td><td>the attack's element</td><td>—</td></tr>
       <tr><td>work: Lumberyard</td><td>week</td><td>event</td><td>trail + wood chips at the head</td><td>wood brown</td><td>—</td></tr>
     </tbody></table></div>
@@ -272,11 +265,44 @@ code { font-family: var(--mono); font-size: 12.5px; }
       <tr><td>Physical</td><td><span class="sw" style="background:#e8ecf2"></span> steel white</td><td>buff</td><td><span class="sw" style="background:#f2c14e"></span> gold</td></tr>
       <tr><td>Fire</td><td><span class="sw" style="background:#ff7a2e"></span> orange</td><td>debuff</td><td><span class="sw" style="background:#9a7fb8"></span> dull violet</td></tr>
       <tr><td>Frost</td><td><span class="sw" style="background:#8fe0ff"></span> ice blue</td><td>heal</td><td><span class="sw" style="background:#6fe39a"></span> green</td></tr>
-      <tr><td>Storm</td><td><span class="sw" style="background:#cfe8ff"></span> electric white-blue</td><td>poison</td><td><span class="sw" style="background:#b6d46a"></span> sickly green</td></tr>
+      <tr><td>Storm</td><td><span class="sw" style="background:#cfe8ff"></span> electric white-blue</td><td>damage over time</td><td>its damage type's colour</td></tr>
       <tr><td>Dark</td><td><span class="sw" style="background:#6a2a8a"></span> purple</td><td>blood, drain</td><td><span class="sw" style="background:#a3121a"></span> red</td></tr>
       <tr><td>Spirit</td><td><span class="sw" style="background:#ffe7a0"></span> pale gold</td><td>shield</td><td><span class="sw" style="background:#cfe0f2"></span> pale blue</td></tr>
     </tbody></table></div>
     <p class="note">Buff gold and Spirit gold sit close together. The aura's motion tells them apart: a buff pulses upward and a Spirit unit gives off a steady halo. Final colours come with the look pass.</p>
+  </div>
+
+  <div class="part">
+    <h3>What the sprite prompt asks for</h3>
+    <p>The system needs the poses drawn so that their items read and their effects can sit on top. The sheet prompt (mercs and foes alike) adds four lines:</p>
+    <ul class="rules">
+      <li class="pro"><b>The held item reads in every frame.</b> It is drawn whole, in clear silhouette, not cropped by the frame or hidden behind the body, so the cheap read finds its points.</li>
+      <li class="pro"><b>The move reads in the pose.</b> The wind-up is drawn back and loaded, and the attack is drawn at full extension: the blade past the swing, the bow drawn, the casting hand or focus thrust forward. The cast's emit point stays clear of the body.</li>
+      <li class="pro"><b>Painted effects stay slight.</b> A light motion arc in plain white or the metal's colour, like the Greenskin bruiser's, is fine: the code effects sit on top, and the two together may look better than either alone. No element colours, fire waves, rings, glows or big bursts painted in, since code draws those by element (FT-030).</li>
+      <li class="pro"><b>Gear is drawn where it is worn.</b> A charm at the neck, bombs and flasks at the belt, so the glows sit on something real.</li>
+    </ul>
+    <p class="note">Whether a slight painted arc plus code looks better than a clean frame plus code is checked in the trial gallery (point 199): a few sheets drawn both ways, shown to you side by side.</p>
+  </div>
+
+  <div class="part">
+    <h3>Checked against every pose and every unit</h3>
+    <p>I checked the system against the merc frames (<code>look.ts</code>), the foe sheet (E-0393's third layout), the 30 merc fight styles, the 16 foe archetypes and the 23 enemy types:</p>
+    <div class="scroll"><table><thead><tr><th>Sprite</th><th>Frames</th><th>What they get</th></tr></thead><tbody>
+      <tr><td>merc, idle</td><td>idle, idle-b, serious, splash, faces</td><td>G1 gear and element glows, G2 states, G5 sources and breath</td></tr>
+      <tr><td>merc, fight</td><td>windup, attack, hurt, celebrate</td><td>G3 in full; casters use the same two frames for their cast (no merc cast frames)</td></tr>
+      <tr><td>merc, life</td><td>work, work-b, walk, walk-b, rest, rest-b, leisure</td><td>G4: work moves and landings, walking dust, rest marks; G1 glows stay on</td></tr>
+      <tr><td>foe sheet</td><td>base-1, base-2, hurt, battle cry, kneel, attack wind-up, attack, corpse, cast wind-up, cast</td><td>G1-G3 and G5 in full; the kneel is B4 and B10; the corpse takes C10's death cue</td></tr>
+      <tr><td>boss splash</td><td>the intro card</td><td>G1 glows and aura, G5 sources</td></tr>
+    </tbody></table></div>
+    <div class="scroll"><table><thead><tr><th>Who</th><th>Shapes</th></tr></thead><tbody>
+      <tr><td>Melee styles</td><td>Two-handed heavy: haft. Two-handed graceful, Single weapon: blade. Polearm: point or haft. Weapon and shield: blade or haft + shield. Dual wield: two blades. Unarmed: unarmed. Natural weapons, Beast form: natural. Unorthodox: any, including flexible.</td></tr>
+      <tr><td>Ranged styles</td><td>Bow, Crossbow, Firearm: launcher. Throwing: thrown. Unorthodox: sling, blowgun, boomerang.</td></tr>
+      <tr><td>Magic styles</td><td>Fire, Frost, Lightning, Dark, Elemental, Blood, Unorthodox: magic focus or an open hand (unarmed), coloured by the element.</td></tr>
+      <tr><td>Spirit styles</td><td>Fae, Holy, Nature, Faith: magic focus or open hand. Draconic: natural breath or focus. Animal companion: companion.</td></tr>
+      <tr><td>Foe archetypes</td><td>Guardian: shield + haft or blade. Heavyweight: haft. Rogue: two blades. Balanced Fighter: blade. Sniper, Shooter: launcher. Thrower, Alchemist: thrown. Hexer, Witch, both Wizards, Support Mage: magic focus. Frontline Mage, Paladin: blade or haft + magic focus. Animal Master: companion.</td></tr>
+      <tr><td>Enemy types' bodies</td><td>Beasts, Dragons, Insects, Slimes, Plants, Eldritch: natural or flexible. Ghosts, Spirits: natural or unarmed, see-through. Constructs: unarmed, launcher. The people types: as their archetype.</td></tr>
+    </tbody></table></div>
+    <p>Every frame and every unit has a shape and points, so every goal can be drawn. The two gaps are small: mercs have no kneel frame (a tint stands in, see Settled) and no cast frames, so their casts play on the wind-up and attack frames, which works.</p>
   </div>
 
   <div class="part">
@@ -287,13 +313,14 @@ code { font-family: var(--mono); font-size: 12.5px; }
 </section>
 
 <section>
-  <div class="sec-head"><h2>Questions for you <span class="tag q">open</span></h2></div>
+  <div class="sec-head"><h2>Settled <span class="tag">decided</span></h2></div>
+  <p class="note">You answered question 1 and left the other four to me (point 250).</p>
   <ul class="rules">
-    <li class="q"><b>1. Foes converted to an element.</b> Your example is a Greenskin axe glowing with a "convert to fire" mod (point 194). Today a foe's damage only takes an element from the quest-wide Fire-, Frost- or Storm-touched mods, and the Element conversion is never dealt to foes. Should foes be dealt the Element conversion? The effects work either way.</li>
-    <li class="q"><b>2. How a weakened foe stands.</b> Point 174 says the idle alternates with the kneel; point 187 says the kneel replaces it. My proposal: Weak and low HP replace the idle with the kneel, and other debuffs keep the standing idle with their effect and pill. Mercs have no kneel frame yet. Should they get one, or keep the standing idle with the desaturated tint?</li>
-    <li class="q"><b>3. Spikes and Thorns.</b> The strike back has no animation (point 91). Should the armed state show a spike glint, or only a pill?</li>
-    <li class="q"><b>4. How much at once.</b> The proposed limit per unit is 1 weapon glow, 1 aura, 1 ground mark, 2 timed states and 1 standing tint, with everything else in pills. Is that the right density?</li>
-    <li class="q"><b>5. The death cue.</b> Corpses still read as asleep (E-0393). I propose a short burst at death, blood for the living and dust or wisps for the undead and spirits, then a dark pool or scorch under the corpse. Is that fine?</li>
+    <li><b>Foes converted to an element.</b> The conversions exist as the Fire-, Frost- and Storm-touched quest mods and as the Element ability mod, so the glow (A1) reads either. The Element ability mod is not in the list foes are dealt today, so only a whole quest's foes are converted, through a touched mod. Adding it to the foes' list is one line, if single converted foes are wanted.</li>
+    <li><b>How a weakened unit stands.</b> On a foe, Weak and low HP replace the standing idle with the kneel; every other debuff keeps the idle and shows by its effect and pill. Mercs have no kneel frame, so a weakened merc stands with the desaturated tint. A kneel frame joins the merc sheet when merc sheets are next drawn.</li>
+    <li><b>Spikes and Thorns.</b> Armed shows as a pill only; the strike back stays without animation (point 91).</li>
+    <li><b>How much at once.</b> The limit per unit is 1 held-item glow, 1 aura, 1 ground mark, 2 timed states and 1 standing tint; everything else shows as a pill.</li>
+    <li><b>The death cue.</b> A short burst at death, blood for the living and dust or wisps for the undead and spirits, then a dark pool or scorch under the corpse.</li>
   </ul>
 </section>
 </div>

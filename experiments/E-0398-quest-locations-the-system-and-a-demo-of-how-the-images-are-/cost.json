@@ -84469,5 +84469,3345 @@
    "total_tokens": 1719
   },
   "cost": 0.01292
+ },
+ {
+  "at": "2026-11-24T05:49:20.313Z",
+  "round": "bulk",
+  "tag": "wastes/slavers/room-dune-track",
+  "batch": "batch_6b050f5bcc38819081a99e672126b7ba",
+  "usage": {
+   "input_tokens": 429,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 429
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 731
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:49:20.320Z",
+  "round": "bulk",
+  "tag": "wastes/slavers/room-the-camp-well",
+  "batch": "batch_6b050f5bcc38819081a99e672126b7ba",
+  "usage": {
+   "input_tokens": 433,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 433
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 735
+  },
+  "cost": 0.00561
+ },
+ {
+  "at": "2026-11-24T05:49:20.328Z",
+  "round": "bulk",
+  "tag": "wastes/slavers/room-camel-lines",
+  "batch": "batch_6b050f5bcc38819081a99e672126b7ba",
+  "usage": {
+   "input_tokens": 435,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 435
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 737
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T05:49:20.334Z",
+  "round": "bulk",
+  "tag": "wastes/slavers/room-takers-tents",
+  "batch": "batch_6b050f5bcc38819081a99e672126b7ba",
+  "usage": {
+   "input_tokens": 433,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 433
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 735
+  },
+  "cost": 0.00561
+ },
+ {
+  "at": "2026-11-24T05:49:20.341Z",
+  "round": "bulk",
+  "tag": "wastes/slavers/room-thrall-pens",
+  "batch": "batch_6b050f5bcc38819081a99e672126b7ba",
+  "usage": {
+   "input_tokens": 430,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 430
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 732
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:49:20.347Z",
+  "round": "bulk",
+  "tag": "wastes/slavers/room-salt-crust",
+  "batch": "batch_6b050f5bcc38819081a99e672126b7ba",
+  "usage": {
+   "input_tokens": 428,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 428
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 730
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:49:20.353Z",
+  "round": "bulk",
+  "tag": "wastes/slavers/room-rock-arch",
+  "batch": "batch_6b050f5bcc38819081a99e672126b7ba",
+  "usage": {
+   "input_tokens": 429,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 429
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 731
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:49:20.360Z",
+  "round": "bulk",
+  "tag": "wastes/slavers/room-collar-smith-s-tent",
+  "batch": "batch_6b050f5bcc38819081a99e672126b7ba",
+  "usage": {
+   "input_tokens": 435,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 435
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 737
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T05:49:20.367Z",
+  "round": "bulk",
+  "tag": "wastes/slavers/room-dune-crest",
+  "batch": "batch_6b050f5bcc38819081a99e672126b7ba",
+  "usage": {
+   "input_tokens": 431,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 431
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 733
+  },
+  "cost": 0.00561
+ },
+ {
+  "at": "2026-11-24T05:49:20.374Z",
+  "round": "bulk",
+  "tag": "wastes/slavers/room-palm-pool",
+  "batch": "batch_6b050f5bcc38819081a99e672126b7ba",
+  "usage": {
+   "input_tokens": 429,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 429
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 731
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:49:20.380Z",
+  "round": "bulk",
+  "tag": "wastes/slavers/room-pen-yard",
+  "batch": "batch_6b050f5bcc38819081a99e672126b7ba",
+  "usage": {
+   "input_tokens": 473,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 473
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 775
+  },
+  "cost": 0.00571
+ },
+ {
+  "at": "2026-11-24T05:49:20.386Z",
+  "round": "bulk",
+  "tag": "wastes/slavers/room-camp-master-s-pavilion",
+  "batch": "batch_6b050f5bcc38819081a99e672126b7ba",
+  "usage": {
+   "input_tokens": 462,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 462
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 764
+  },
+  "cost": 0.00568
+ },
+ {
+  "at": "2026-11-24T05:49:20.395Z",
+  "round": "bulk",
+  "tag": "wastes/slavers/sheet-saddlebags-of-coin",
+  "batch": "batch_6b050f5bcc38819081a99e672126b7ba",
+  "usage": {
+   "input_tokens": 538,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 538
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1166
+  },
+  "cost": 0.01077
+ },
+ {
+  "at": "2026-11-24T05:49:20.405Z",
+  "round": "bulk",
+  "tag": "wastes/slavers/sheet-kneeling-pack-camel",
+  "batch": "batch_6b050f5bcc38819081a99e672126b7ba",
+  "usage": {
+   "input_tokens": 546,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 546
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1174
+  },
+  "cost": 0.01078
+ },
+ {
+  "at": "2026-11-24T05:49:20.411Z",
+  "round": "bulk",
+  "tag": "wastes/slavers/sheet-camp-well",
+  "batch": "batch_6b050f5bcc38819081a99e672126b7ba",
+  "usage": {
+   "input_tokens": 529,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 529
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1157
+  },
+  "cost": 0.01074
+ },
+ {
+  "at": "2026-11-24T05:49:20.418Z",
+  "round": "bulk",
+  "tag": "wastes/slavers/sheet-caravan-drum",
+  "batch": "batch_6b050f5bcc38819081a99e672126b7ba",
+  "usage": {
+   "input_tokens": 526,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 526
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1154
+  },
+  "cost": 0.01073
+ },
+ {
+  "at": "2026-11-24T05:49:20.424Z",
+  "round": "bulk",
+  "tag": "wastes/slavers/sheet-thorn-and-tailboard-wall",
+  "batch": "batch_6b050f5bcc38819081a99e672126b7ba",
+  "usage": {
+   "input_tokens": 525,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 525
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1153
+  },
+  "cost": 0.01073
+ },
+ {
+  "at": "2026-11-24T05:55:47.488Z",
+  "round": "bulk",
+  "tag": "settlement/ensorcelled-thralls/room-toy-shop",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 431,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 431
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 733
+  },
+  "cost": 0.00561
+ },
+ {
+  "at": "2026-11-24T05:55:47.495Z",
+  "round": "bulk",
+  "tag": "settlement/ensorcelled-thralls/room-deserted-guard-post",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 434,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 434
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 736
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T05:55:47.502Z",
+  "round": "bulk",
+  "tag": "settlement/ensorcelled-thralls/room-clinic",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 427,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 427
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 729
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:55:47.511Z",
+  "round": "bulk",
+  "tag": "settlement/ensorcelled-thralls/room-music-hall",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 428,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 428
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 730
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:55:47.520Z",
+  "round": "bulk",
+  "tag": "settlement/ensorcelled-thralls/room-park-walk",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 432,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 432
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 734
+  },
+  "cost": 0.00561
+ },
+ {
+  "at": "2026-11-24T05:55:47.527Z",
+  "round": "bulk",
+  "tag": "settlement/ensorcelled-thralls/room-puppet-theatre",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 465,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 465
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 767
+  },
+  "cost": 0.00569
+ },
+ {
+  "at": "2026-11-24T05:55:47.534Z",
+  "round": "bulk",
+  "tag": "settlement/ensorcelled-thralls/room-puppet-master-s-hall",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 462,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 462
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 764
+  },
+  "cost": 0.00568
+ },
+ {
+  "at": "2026-11-24T05:55:47.541Z",
+  "round": "bulk",
+  "tag": "settlement/ensorcelled-thralls/sheet-teller-s-cage",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 546,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 546
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1174
+  },
+  "cost": 0.01078
+ },
+ {
+  "at": "2026-11-24T05:55:47.548Z",
+  "round": "bulk",
+  "tag": "settlement/ensorcelled-thralls/sheet-rack-of-identical-loaves",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 530,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 530
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1158
+  },
+  "cost": 0.01074
+ },
+ {
+  "at": "2026-11-24T05:55:47.555Z",
+  "round": "bulk",
+  "tag": "settlement/ensorcelled-thralls/sheet-town-band-drum",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 522,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 522
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1150
+  },
+  "cost": 0.01073
+ },
+ {
+  "at": "2026-11-24T05:55:47.562Z",
+  "round": "bulk",
+  "tag": "settlement/soldiers/room-curfew-street",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 437,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 437
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 739
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T05:55:47.568Z",
+  "round": "bulk",
+  "tag": "settlement/soldiers/room-billet-kitchen",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 434,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 434
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 736
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T05:55:47.575Z",
+  "round": "bulk",
+  "tag": "settlement/soldiers/room-market-tents",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 428,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 428
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 730
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:55:47.580Z",
+  "round": "bulk",
+  "tag": "settlement/soldiers/room-church-storehouse",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 427,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 427
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 729
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:55:47.588Z",
+  "round": "bulk",
+  "tag": "settlement/soldiers/room-town-stables",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 426,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 426
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 728
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:55:47.593Z",
+  "round": "bulk",
+  "tag": "settlement/soldiers/room-tavern",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 429,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 429
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 731
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:55:47.600Z",
+  "round": "bulk",
+  "tag": "settlement/soldiers/room-camp-lines",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 426,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 426
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 728
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:55:47.606Z",
+  "round": "bulk",
+  "tag": "settlement/soldiers/room-bridge-checkpoint",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 436,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 436
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 738
+  },
+  "cost": 0.00562
+ },
+ {
+  "at": "2026-11-24T05:55:47.614Z",
+  "round": "bulk",
+  "tag": "settlement/soldiers/room-bell-square",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 428,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 428
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 730
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:55:47.621Z",
+  "round": "bulk",
+  "tag": "settlement/soldiers/room-walled-garden",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 431,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 431
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 733
+  },
+  "cost": 0.00561
+ },
+ {
+  "at": "2026-11-24T05:55:47.627Z",
+  "round": "bulk",
+  "tag": "settlement/soldiers/room-officers-billet",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 427,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 427
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 729
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:55:47.634Z",
+  "round": "bulk",
+  "tag": "settlement/soldiers/room-palisade-line",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 423,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 423
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 725
+  },
+  "cost": 0.00559
+ },
+ {
+  "at": "2026-11-24T05:55:47.641Z",
+  "round": "bulk",
+  "tag": "settlement/soldiers/room-fort-gate",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 458,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 458
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 760
+  },
+  "cost": 0.00568
+ },
+ {
+  "at": "2026-11-24T05:55:47.647Z",
+  "round": "bulk",
+  "tag": "settlement/soldiers/room-command-tent",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 458,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 458
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 760
+  },
+  "cost": 0.00568
+ },
+ {
+  "at": "2026-11-24T05:55:47.653Z",
+  "round": "bulk",
+  "tag": "settlement/soldiers/sheet-sealed-tavern-till",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 556,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 556
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1184
+  },
+  "cost": 0.01081
+ },
+ {
+  "at": "2026-11-24T05:55:47.661Z",
+  "round": "bulk",
+  "tag": "settlement/soldiers/sheet-tack-rack",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 523,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 523
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1151
+  },
+  "cost": 0.01073
+ },
+ {
+  "at": "2026-11-24T05:55:47.668Z",
+  "round": "bulk",
+  "tag": "settlement/soldiers/sheet-breastplate-cart",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 528,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 528
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1156
+  },
+  "cost": 0.01074
+ },
+ {
+  "at": "2026-11-24T05:55:47.691Z",
+  "round": "bulk",
+  "tag": "settlement/tribesmen/room-trading-post-porch",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 429,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 429
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 731
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:55:47.699Z",
+  "round": "bulk",
+  "tag": "settlement/tribesmen/room-main-street",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 428,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 428
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 730
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:55:47.708Z",
+  "round": "bulk",
+  "tag": "settlement/tribesmen/room-hide-hut-camp",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 423,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 423
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 725
+  },
+  "cost": 0.00559
+ },
+ {
+  "at": "2026-11-24T05:55:47.715Z",
+  "round": "bulk",
+  "tag": "settlement/tribesmen/room-painted-pole-ring",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 419,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 419
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 721
+  },
+  "cost": 0.00558
+ },
+ {
+  "at": "2026-11-24T05:55:47.722Z",
+  "round": "bulk",
+  "tag": "settlement/tribesmen/room-corrals",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 421,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 421
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 723
+  },
+  "cost": 0.00558
+ },
+ {
+  "at": "2026-11-24T05:55:47.730Z",
+  "round": "bulk",
+  "tag": "settlement/tribesmen/room-fur-press-yard",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 423,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 423
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 725
+  },
+  "cost": 0.00559
+ },
+ {
+  "at": "2026-11-24T05:55:47.737Z",
+  "round": "bulk",
+  "tag": "settlement/tribesmen/room-smithy",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 424,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 424
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 726
+  },
+  "cost": 0.00559
+ },
+ {
+  "at": "2026-11-24T05:55:47.743Z",
+  "round": "bulk",
+  "tag": "settlement/tribesmen/room-river-landing",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 428,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 428
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 730
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:55:47.749Z",
+  "round": "bulk",
+  "tag": "settlement/tribesmen/room-medicine-lodge",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 422,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 422
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 724
+  },
+  "cost": 0.00558
+ },
+ {
+  "at": "2026-11-24T05:55:47.756Z",
+  "round": "bulk",
+  "tag": "settlement/tribesmen/room-saloon",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 428,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 428
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 730
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:55:47.760Z",
+  "round": "bulk",
+  "tag": "settlement/tribesmen/room-stockade-wall-walk",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 428,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 428
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 730
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:55:47.767Z",
+  "round": "bulk",
+  "tag": "settlement/tribesmen/room-war-drum-circle",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 449,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 449
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 751
+  },
+  "cost": 0.00565
+ },
+ {
+  "at": "2026-11-24T05:55:47.773Z",
+  "round": "bulk",
+  "tag": "settlement/tribesmen/room-chieftain-s-longhall",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 452,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 452
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 754
+  },
+  "cost": 0.00566
+ },
+ {
+  "at": "2026-11-24T05:55:47.780Z",
+  "round": "bulk",
+  "tag": "settlement/tribesmen/sheet-coin-bag-in-a-pelt-bundle",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 551,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 551
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1179
+  },
+  "cost": 0.0108
+ },
+ {
+  "at": "2026-11-24T05:55:47.785Z",
+  "round": "bulk",
+  "tag": "settlement/tribesmen/sheet-trade-goods-stack",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 526,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 526
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1154
+  },
+  "cost": 0.01073
+ },
+ {
+  "at": "2026-11-24T05:55:47.792Z",
+  "round": "bulk",
+  "tag": "settlement/tribesmen/sheet-trade-tomahawk-rack",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 509,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 509
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1137
+  },
+  "cost": 0.01069
+ },
+ {
+  "at": "2026-11-24T05:55:47.799Z",
+  "round": "bulk",
+  "tag": "settlement/tribesmen/sheet-wall-of-fur-bales",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 541,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 541
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1169
+  },
+  "cost": 0.01077
+ },
+ {
+  "at": "2026-11-24T05:55:47.806Z",
+  "round": "bulk",
+  "tag": "settlement/inquisitors/room-gibbet-square",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 430,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 430
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 732
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:55:47.812Z",
+  "round": "bulk",
+  "tag": "settlement/inquisitors/room-courtroom",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 425,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 425
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 727
+  },
+  "cost": 0.00559
+ },
+ {
+  "at": "2026-11-24T05:55:47.818Z",
+  "round": "bulk",
+  "tag": "settlement/inquisitors/room-burned-archive",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 425,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 425
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 727
+  },
+  "cost": 0.00559
+ },
+ {
+  "at": "2026-11-24T05:55:47.824Z",
+  "round": "bulk",
+  "tag": "settlement/inquisitors/room-pyre-field",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 427,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 427
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 729
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:55:47.831Z",
+  "round": "bulk",
+  "tag": "settlement/inquisitors/room-parish-church",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 427,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 427
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 729
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:55:47.838Z",
+  "round": "bulk",
+  "tag": "settlement/inquisitors/room-market-lane",
+  "batch": "batch_6b0501de1e6c81909951437abd7dbf12",
+  "usage": {
+   "input_tokens": 426,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 426
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 728
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:56:59.724Z",
+  "round": "bulk",
+  "tag": "settlement/inquisitors/room-ropewalk",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 424,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 424
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 726
+  },
+  "cost": 0.00559
+ },
+ {
+  "at": "2026-11-24T05:56:59.730Z",
+  "round": "bulk",
+  "tag": "settlement/inquisitors/room-healer-s-house",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 427,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 427
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 729
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:56:59.737Z",
+  "round": "bulk",
+  "tag": "settlement/inquisitors/room-banner-camp",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 428,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 428
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 730
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:56:59.744Z",
+  "round": "bulk",
+  "tag": "settlement/inquisitors/room-town-gate",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 430,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 430
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 732
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:56:59.752Z",
+  "round": "bulk",
+  "tag": "settlement/inquisitors/room-penitents-road",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 425,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 425
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 727
+  },
+  "cost": 0.00559
+ },
+ {
+  "at": "2026-11-24T05:56:59.758Z",
+  "round": "bulk",
+  "tag": "settlement/inquisitors/room-chapter-house-gate",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 457,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 457
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 759
+  },
+  "cost": 0.00567
+ },
+ {
+  "at": "2026-11-24T05:56:59.765Z",
+  "round": "bulk",
+  "tag": "settlement/inquisitors/room-chapter-house-yard",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 456,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 456
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 758
+  },
+  "cost": 0.00567
+ },
+ {
+  "at": "2026-11-24T05:56:59.772Z",
+  "round": "bulk",
+  "tag": "settlement/inquisitors/sheet-judge-s-bench-with-a-bribe-jar",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 548,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 548
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1176
+  },
+  "cost": 0.01079
+ },
+ {
+  "at": "2026-11-24T05:56:59.778Z",
+  "round": "bulk",
+  "tag": "settlement/inquisitors/sheet-ropewalk-coils",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 527,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 527
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1155
+  },
+  "cost": 0.01074
+ },
+ {
+  "at": "2026-11-24T05:56:59.784Z",
+  "round": "bulk",
+  "tag": "settlement/inquisitors/sheet-sanctuary-pew",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 542,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 542
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1170
+  },
+  "cost": 0.01077
+ },
+ {
+  "at": "2026-11-24T05:56:59.789Z",
+  "round": "bulk",
+  "tag": "settlement/inquisitors/sheet-crier-s-podium",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 520,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 520
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1148
+  },
+  "cost": 0.01072
+ },
+ {
+  "at": "2026-11-24T05:56:59.797Z",
+  "round": "bulk",
+  "tag": "settlement/insects/room-webbed-lane",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 425,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 425
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 727
+  },
+  "cost": 0.00559
+ },
+ {
+  "at": "2026-11-24T05:56:59.804Z",
+  "round": "bulk",
+  "tag": "settlement/insects/room-well-green",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 426,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 426
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 728
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:56:59.811Z",
+  "round": "bulk",
+  "tag": "settlement/insects/room-cottage-garden",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 429,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 429
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 731
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:56:59.819Z",
+  "round": "bulk",
+  "tag": "settlement/insects/room-orchard",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 427,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 427
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 729
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:56:59.826Z",
+  "round": "bulk",
+  "tag": "settlement/insects/room-dovecote-yard",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 428,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 428
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 730
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:56:59.832Z",
+  "round": "bulk",
+  "tag": "settlement/insects/room-village-church",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 430,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 430
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 732
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:56:59.839Z",
+  "round": "bulk",
+  "tag": "settlement/insects/room-webbed-barn",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 430,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 430
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 732
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:56:59.845Z",
+  "round": "bulk",
+  "tag": "settlement/insects/room-cottage-parlour",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 429,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 429
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 731
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:56:59.852Z",
+  "round": "bulk",
+  "tag": "settlement/insects/room-burrowed-field",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 430,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 430
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 732
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:56:59.860Z",
+  "round": "bulk",
+  "tag": "settlement/insects/room-pump-yard",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 426,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 426
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 728
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:56:59.867Z",
+  "round": "bulk",
+  "tag": "settlement/insects/room-mound-path",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 423,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 423
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 725
+  },
+  "cost": 0.00559
+ },
+ {
+  "at": "2026-11-24T05:56:59.872Z",
+  "round": "bulk",
+  "tag": "settlement/insects/room-egg-sac-mill",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 454,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 454
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 756
+  },
+  "cost": 0.00566
+ },
+ {
+  "at": "2026-11-24T05:56:59.880Z",
+  "round": "bulk",
+  "tag": "settlement/insects/room-hive-mound",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 459,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 459
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 761
+  },
+  "cost": 0.00568
+ },
+ {
+  "at": "2026-11-24T05:56:59.886Z",
+  "round": "bulk",
+  "tag": "settlement/insects/sheet-well-bucket-of-coins",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 527,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 527
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1155
+  },
+  "cost": 0.01074
+ },
+ {
+  "at": "2026-11-24T05:56:59.892Z",
+  "round": "bulk",
+  "tag": "settlement/insects/sheet-webbed-apple-barrels",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 516,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 516
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1144
+  },
+  "cost": 0.01071
+ },
+ {
+  "at": "2026-11-24T05:56:59.899Z",
+  "round": "bulk",
+  "tag": "settlement/insects/sheet-poison-sprayer-barrel",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 536,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 536
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1164
+  },
+  "cost": 0.01076
+ },
+ {
+  "at": "2026-11-24T05:56:59.906Z",
+  "round": "bulk",
+  "tag": "settlement/insects/sheet-webbed-hay-wain",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 524,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 524
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1152
+  },
+  "cost": 0.01073
+ },
+ {
+  "at": "2026-11-24T05:56:59.913Z",
+  "round": "bulk",
+  "tag": "settlement/plants/room-orchard-lane",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 419,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 419
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 721
+  },
+  "cost": 0.00558
+ },
+ {
+  "at": "2026-11-24T05:56:59.920Z",
+  "round": "bulk",
+  "tag": "settlement/plants/room-apple-rows",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 420,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 420
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 722
+  },
+  "cost": 0.00558
+ },
+ {
+  "at": "2026-11-24T05:56:59.927Z",
+  "round": "bulk",
+  "tag": "settlement/plants/room-cider-house",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 421,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 421
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 723
+  },
+  "cost": 0.00558
+ },
+ {
+  "at": "2026-11-24T05:56:59.934Z",
+  "round": "bulk",
+  "tag": "settlement/plants/room-greenhouse",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 425,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 425
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 727
+  },
+  "cost": 0.00559
+ },
+ {
+  "at": "2026-11-24T05:56:59.943Z",
+  "round": "bulk",
+  "tag": "settlement/plants/room-potting-yard",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 424,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 424
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 726
+  },
+  "cost": 0.00559
+ },
+ {
+  "at": "2026-11-24T05:56:59.950Z",
+  "round": "bulk",
+  "tag": "settlement/plants/room-village-green",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 419,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 419
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 721
+  },
+  "cost": 0.00558
+ },
+ {
+  "at": "2026-11-24T05:56:59.958Z",
+  "round": "bulk",
+  "tag": "settlement/plants/room-beehive-meadow",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 426,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 426
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 728
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:56:59.967Z",
+  "round": "bulk",
+  "tag": "settlement/plants/room-pressing-yard",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 420,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 420
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 722
+  },
+  "cost": 0.00558
+ },
+ {
+  "at": "2026-11-24T05:56:59.975Z",
+  "round": "bulk",
+  "tag": "settlement/plants/room-grafting-nursery",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 417,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 417
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 719
+  },
+  "cost": 0.00557
+ },
+ {
+  "at": "2026-11-24T05:56:59.982Z",
+  "round": "bulk",
+  "tag": "settlement/plants/room-farmhouse-kitchen",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 422,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 422
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 724
+  },
+  "cost": 0.00558
+ },
+ {
+  "at": "2026-11-24T05:56:59.991Z",
+  "round": "bulk",
+  "tag": "settlement/plants/room-thorn-lane",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 421,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 421
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 723
+  },
+  "cost": 0.00558
+ },
+ {
+  "at": "2026-11-24T05:56:59.998Z",
+  "round": "bulk",
+  "tag": "settlement/plants/room-giant-bloom-field",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 445,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 445
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 747
+  },
+  "cost": 0.00564
+ },
+ {
+  "at": "2026-11-24T05:57:00.007Z",
+  "round": "bulk",
+  "tag": "settlement/plants/room-heart-tree-garden",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 458,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 458
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 760
+  },
+  "cost": 0.00568
+ },
+ {
+  "at": "2026-11-24T05:57:00.015Z",
+  "round": "bulk",
+  "tag": "settlement/plants/sheet-giant-apple-of-coins",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 526,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 526
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1154
+  },
+  "cost": 0.01073
+ },
+ {
+  "at": "2026-11-24T05:57:00.022Z",
+  "round": "bulk",
+  "tag": "settlement/plants/sheet-cider-dray",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 548,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 548
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1176
+  },
+  "cost": 0.01079
+ },
+ {
+  "at": "2026-11-24T05:57:00.029Z",
+  "round": "bulk",
+  "tag": "settlement/plants/sheet-balm-flower-barrow",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 518,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 518
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1146
+  },
+  "cost": 0.01072
+ },
+ {
+  "at": "2026-11-24T05:57:00.038Z",
+  "round": "bulk",
+  "tag": "settlement/plants/sheet-wassail-bowl",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 542,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 542
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1170
+  },
+  "cost": 0.01077
+ },
+ {
+  "at": "2026-11-24T05:57:00.046Z",
+  "round": "bulk",
+  "tag": "settlement/plants/sheet-vine-tangled-ladder-heap",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 541,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 541
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1169
+  },
+  "cost": 0.01077
+ },
+ {
+  "at": "2026-11-24T05:57:00.059Z",
+  "round": "bulk",
+  "tag": "settlement/mermen/room-wharf",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 429,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 429
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 731
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:57:00.066Z",
+  "round": "bulk",
+  "tag": "settlement/mermen/room-fish-market",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 428,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 428
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 730
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:57:00.072Z",
+  "round": "bulk",
+  "tag": "settlement/mermen/room-customs-house",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 424,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 424
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 726
+  },
+  "cost": 0.00559
+ },
+ {
+  "at": "2026-11-24T05:57:00.078Z",
+  "round": "bulk",
+  "tag": "settlement/mermen/room-chandlery",
+  "batch": "batch_6b0501df3f7881908bb3831358bfa371",
+  "usage": {
+   "input_tokens": 427,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 427
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 729
+  },
+  "cost": 0.0056
+ },
+ {
+  "at": "2026-11-24T05:58:05.270Z",
+  "round": "bulk",
+  "tag": "settlement/greenskins/sheet-villager-roped-to-a-spiked-log",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1139,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 627
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1767
+  },
+  "cost": 0.01304
+ },
+ {
+  "at": "2026-11-24T05:58:05.276Z",
+  "round": "bulk",
+  "tag": "settlement/greenskins/sheet-raider-gorging-on-a-ham",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1141,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 629
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1769
+  },
+  "cost": 0.01304
+ },
+ {
+  "at": "2026-11-24T05:58:05.282Z",
+  "round": "bulk",
+  "tag": "settlement/vampires/sheet-woman-in-a-salt-circle",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1125,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 613
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1753
+  },
+  "cost": 0.013
+ },
+ {
+  "at": "2026-11-24T05:58:05.289Z",
+  "round": "bulk",
+  "tag": "settlement/vampires/sheet-coffin-maker-for-the-night-folk",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1137,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 625
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1765
+  },
+  "cost": 0.01303
+ },
+ {
+  "at": "2026-11-24T05:58:05.296Z",
+  "round": "bulk",
+  "tag": "settlement/skeletons/sheet-sexton-cornered-on-a-tomb",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1128,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 616
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1756
+  },
+  "cost": 0.01301
+ },
+ {
+  "at": "2026-11-24T05:58:05.303Z",
+  "round": "bulk",
+  "tag": "settlement/skeletons/sheet-grave-robber-filling-a-sack",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1112,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 600
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1740
+  },
+  "cost": 0.01297
+ },
+ {
+  "at": "2026-11-24T05:58:05.311Z",
+  "round": "bulk",
+  "tag": "settlement/ghosts/sheet-farmhand-in-cold-hands",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1106,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 594
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1734
+  },
+  "cost": 0.01295
+ },
+ {
+  "at": "2026-11-24T05:58:05.318Z",
+  "round": "bulk",
+  "tag": "settlement/ghosts/sheet-manor-maid-polishing-silver",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1114,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 602
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1742
+  },
+  "cost": 0.01297
+ },
+ {
+  "at": "2026-11-24T05:58:05.325Z",
+  "round": "bulk",
+  "tag": "settlement/constructs/sheet-mill-girl-under-a-spinning-frame",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1117,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 605
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1745
+  },
+  "cost": 0.01298
+ },
+ {
+  "at": "2026-11-24T05:58:05.332Z",
+  "round": "bulk",
+  "tag": "settlement/constructs/sheet-key-winder-at-her-bench",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1119,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 607
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1747
+  },
+  "cost": 0.01299
+ },
+ {
+  "at": "2026-11-24T05:58:05.339Z",
+  "round": "bulk",
+  "tag": "settlement/constructs/sheet-mill-sawbones",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1114,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 602
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1742
+  },
+  "cost": 0.01297
+ },
+ {
+  "at": "2026-11-24T05:58:05.346Z",
+  "round": "bulk",
+  "tag": "settlement/gargoyles/sheet-bell-ringer-s-daughter-under-a-fallen-block",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1117,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 605
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1745
+  },
+  "cost": 0.01298
+ },
+ {
+  "at": "2026-11-24T05:58:05.356Z",
+  "round": "bulk",
+  "tag": "settlement/gargoyles/sheet-statue-thief-on-a-plinth",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1125,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 613
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1753
+  },
+  "cost": 0.013
+ },
+ {
+  "at": "2026-11-24T05:58:05.363Z",
+  "round": "bulk",
+  "tag": "settlement/spirits/sheet-harvest-king-wound-in-ribbons",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1119,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 607
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1747
+  },
+  "cost": 0.01299
+ },
+ {
+  "at": "2026-11-24T05:58:05.370Z",
+  "round": "bulk",
+  "tag": "settlement/spirits/sheet-stag-masked-mummer",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1113,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 601
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1741
+  },
+  "cost": 0.01297
+ },
+ {
+  "at": "2026-11-24T05:58:05.378Z",
+  "round": "bulk",
+  "tag": "settlement/spirits/sheet-herb-wife-at-the-cider-tent",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1126,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 614
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1754
+  },
+  "cost": 0.013
+ },
+ {
+  "at": "2026-11-24T05:58:05.384Z",
+  "round": "bulk",
+  "tag": "settlement/slimes/sheet-apprentice-in-a-slime-tank",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1127,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 615
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1755
+  },
+  "cost": 0.01301
+ },
+ {
+  "at": "2026-11-24T05:58:05.391Z",
+  "round": "bulk",
+  "tag": "settlement/slimes/sheet-alchemist-bottling-ooze",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1108,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 596
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1736
+  },
+  "cost": 0.01296
+ },
+ {
+  "at": "2026-11-24T05:58:05.398Z",
+  "round": "bulk",
+  "tag": "settlement/demons/sheet-exorcist-in-a-ring-of-chains",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1118,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 606
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1746
+  },
+  "cost": 0.01298
+ },
+ {
+  "at": "2026-11-24T05:58:05.405Z",
+  "round": "bulk",
+  "tag": "settlement/demons/sheet-mayor-with-sigils-on-his-chest",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1126,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 614
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1754
+  },
+  "cost": 0.013
+ },
+ {
+  "at": "2026-11-24T05:58:05.411Z",
+  "round": "bulk",
+  "tag": "settlement/demons/sheet-salve-woman-with-honey-pots",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1097,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 585
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1725
+  },
+  "cost": 0.01293
+ },
+ {
+  "at": "2026-11-24T05:58:05.418Z",
+  "round": "bulk",
+  "tag": "settlement/cultists/sheet-drugged-guest-at-supper",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1099,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 587
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1727
+  },
+  "cost": 0.01294
+ },
+ {
+  "at": "2026-11-24T05:58:05.426Z",
+  "round": "bulk",
+  "tag": "settlement/cultists/sheet-butcher-plucking-a-black-hen",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1119,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 607
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1747
+  },
+  "cost": 0.01299
+ },
+ {
+  "at": "2026-11-24T05:58:05.435Z",
+  "round": "bulk",
+  "tag": "settlement/cultists/sheet-procession-float",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1109,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 597
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1737
+  },
+  "cost": 0.01296
+ },
+ {
+  "at": "2026-11-24T05:58:05.443Z",
+  "round": "bulk",
+  "tag": "settlement/eldritch/sheet-fisherman-in-a-blindfold",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1121,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 609
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1749
+  },
+  "cost": 0.01299
+ },
+ {
+  "at": "2026-11-24T05:58:05.450Z",
+  "round": "bulk",
+  "tag": "settlement/eldritch/sheet-scrimshaw-case",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1093,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 581
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1721
+  },
+  "cost": 0.01292
+ },
+ {
+  "at": "2026-11-24T05:58:05.455Z",
+  "round": "bulk",
+  "tag": "settlement/eldritch/sheet-net-mender-with-too-many-fingers",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1042,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 530
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1670
+  },
+  "cost": 0.01279
+ },
+ {
+  "at": "2026-11-24T05:58:05.463Z",
+  "round": "bulk",
+  "tag": "settlement/ensorcelled-thralls/sheet-man-in-the-barber-s-chair",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1120,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 608
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1748
+  },
+  "cost": 0.01299
+ },
+ {
+  "at": "2026-11-24T05:58:05.470Z",
+  "round": "bulk",
+  "tag": "settlement/ensorcelled-thralls/sheet-tailor-stitching-dark-thread",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1102,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 590
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1730
+  },
+  "cost": 0.01294
+ },
+ {
+  "at": "2026-11-24T05:58:05.476Z",
+  "round": "bulk",
+  "tag": "settlement/ensorcelled-thralls/sheet-doctor-fighting-the-spell",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1094,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 582
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1722
+  },
+  "cost": 0.01292
+ },
+ {
+  "at": "2026-11-24T05:58:05.482Z",
+  "round": "bulk",
+  "tag": "settlement/ensorcelled-thralls/sheet-linked-smiling-townsfolk",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1109,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 597
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1737
+  },
+  "cost": 0.01296
+ },
+ {
+  "at": "2026-11-24T05:58:05.489Z",
+  "round": "bulk",
+  "tag": "settlement/soldiers/sheet-man-in-a-drunkard-s-barrel",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1118,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 606
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1746
+  },
+  "cost": 0.01298
+ },
+ {
+  "at": "2026-11-24T05:58:05.496Z",
+  "round": "bulk",
+  "tag": "settlement/soldiers/sheet-soldier-at-his-shave",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1111,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 599
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1739
+  },
+  "cost": 0.01297
+ },
+ {
+  "at": "2026-11-24T05:58:05.502Z",
+  "round": "bulk",
+  "tag": "settlement/soldiers/sheet-townswoman-nursing-in-secret",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1112,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 600
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1740
+  },
+  "cost": 0.01297
+ },
+ {
+  "at": "2026-11-24T05:58:05.510Z",
+  "round": "bulk",
+  "tag": "settlement/soldiers/sheet-wine-barrel-roadblock",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1086,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 574
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1714
+  },
+  "cost": 0.0129
+ },
+ {
+  "at": "2026-11-24T05:58:05.519Z",
+  "round": "bulk",
+  "tag": "settlement/tribesmen/sheet-trapper-bound-to-a-painted-pole",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1099,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 587
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1727
+  },
+  "cost": 0.01294
+ },
+ {
+  "at": "2026-11-24T05:58:05.525Z",
+  "round": "bulk",
+  "tag": "settlement/tribesmen/sheet-pole-painter-at-work",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1098,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 586
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1726
+  },
+  "cost": 0.01293
+ },
+ {
+  "at": "2026-11-24T05:58:05.531Z",
+  "round": "bulk",
+  "tag": "settlement/tribesmen/sheet-herb-woman-of-the-post",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1104,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 592
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1732
+  },
+  "cost": 0.01295
+ },
+ {
+  "at": "2026-11-24T05:58:05.537Z",
+  "round": "bulk",
+  "tag": "settlement/inquisitors/sheet-accused-in-the-dock",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1117,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 605
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1745
+  },
+  "cost": 0.01298
+ },
+ {
+  "at": "2026-11-24T05:58:05.543Z",
+  "round": "bulk",
+  "tag": "settlement/inquisitors/sheet-herald-folding-the-banner",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1102,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 590
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1730
+  },
+  "cost": 0.01294
+ },
+ {
+  "at": "2026-11-24T05:58:05.549Z",
+  "round": "bulk",
+  "tag": "settlement/inquisitors/sheet-line-of-pyre-stakes",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1099,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 587
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1727
+  },
+  "cost": 0.01294
+ },
+ {
+  "at": "2026-11-24T05:58:05.555Z",
+  "round": "bulk",
+  "tag": "settlement/insects/sheet-man-silked-to-the-pump",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1111,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 599
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1739
+  },
+  "cost": 0.01297
+ },
+ {
+  "at": "2026-11-24T05:58:05.561Z",
+  "round": "bulk",
+  "tag": "settlement/insects/sheet-hive-feeder-at-the-trough",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1108,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 596
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1736
+  },
+  "cost": 0.01296
+ },
+ {
+  "at": "2026-11-24T05:58:05.567Z",
+  "round": "bulk",
+  "tag": "settlement/insects/sheet-healer-in-a-veiled-hat",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1115,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 603
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1743
+  },
+  "cost": 0.01298
+ },
+ {
+  "at": "2026-11-24T05:58:05.574Z",
+  "round": "bulk",
+  "tag": "settlement/plants/sheet-cider-maker-caught-in-the-press",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1116,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 604
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1744
+  },
+  "cost": 0.01298
+ },
+ {
+  "at": "2026-11-24T05:58:05.580Z",
+  "round": "bulk",
+  "tag": "settlement/plants/sheet-grafter-at-his-stump",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1091,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 579
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1719
+  },
+  "cost": 0.01292
+ },
+ {
+  "at": "2026-11-24T05:58:05.589Z",
+  "round": "bulk",
+  "tag": "settlement/mermen/sheet-dockhand-under-a-fallen-crate",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1115,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 603
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1743
+  },
+  "cost": 0.01298
+ },
+ {
+  "at": "2026-11-24T05:58:05.595Z",
+  "round": "bulk",
+  "tag": "settlement/mermen/sheet-harbourmaster-on-the-take",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1109,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 597
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1737
+  },
+  "cost": 0.01296
+ },
+ {
+  "at": "2026-11-24T05:58:05.601Z",
+  "round": "bulk",
+  "tag": "settlement/mermen/sheet-toppled-harbour-crane",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1091,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 579
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1719
+  },
+  "cost": 0.01292
+ },
+ {
+  "at": "2026-11-24T05:58:05.607Z",
+  "round": "bulk",
+  "tag": "settlement/beasts/sheet-milkmaid-on-the-churn-cart",
+  "batch": "batch_6b0501e1176c8190b56f764150c019c8",
+  "usage": {
+   "input_tokens": 1128,
+   "input_tokens_details": {
+    "image_tokens": 512,
+    "text_tokens": 616
+   },
+   "output_tokens": 628,
+   "output_tokens_details": {
+    "image_tokens": 628,
+    "text_tokens": 0
+   },
+   "total_tokens": 1756
+  },
+  "cost": 0.01301
  }
 ]
