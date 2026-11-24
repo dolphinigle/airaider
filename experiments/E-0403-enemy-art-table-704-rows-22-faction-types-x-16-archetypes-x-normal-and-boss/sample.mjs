@@ -27,14 +27,17 @@ function spec(ref) {
     ...r, name: n.name ?? r.name, colors: r.colors.map(c => c[0]), clothes: r.clothes === 'none' ? undefined : r.clothes,
     personality: r.personality.split(';')[0], poses: p.poses, splashLine: p.splash, enemyFace: true,
     rim: n.rim ?? `${cast[0].split(/ (crackle|light|glow|fire|flame|from|of)\b/)[0]} (${cast[1]})`,
+    ...(n.fields ?? {}), // per-sample wording fixes (personality as traits, a natural weapon as its own), noted for the table's redo
   };
 }
 const out = path.join(here, 'sample'), raw = path.join(here, 'raw', 'sample');
 fs.mkdirSync(out, { recursive: true }); fs.mkdirSync(raw, { recursive: true });
 const specs = Object.fromEntries(refs.map(r => [idOf(r), spec(r)]));
 fs.writeFileSync(path.join(here, 'specs.json'), JSON.stringify({ _note: 'E-0403 sample specs (sample.mjs): table rows + poses, for the cutter', ...specs }, null, 1));
-const splashP = sp => bossSplashPrompt(sp, sp.splashLine);
-const sheetP = sp => sheetPrompt(sp, { splash: sp.rank === 'boss' ? 'solo' : false });
+// A natural weapon is fought with, not carried (E-0393's gearLine; the merc splash line always says carrying).
+const splashP = sp => bossSplashPrompt(sp, sp.splashLine).replace(/carrying ((its|her|his) own\b)/, 'fighting with $1');
+// An attractive or cute monster is not called fearsome (point 298 tones; E-0401 handled only the cute look).
+const sheetP = sp => { const t = sheetPrompt(sp, { splash: sp.rank === 'boss' ? 'solo' : false }); return !sp.people && ['attractive', 'cute'].includes(sp.tone) ? t.replace(/\ba fearsome /, 'a ') : t; };
 for (const [id, sp] of Object.entries(specs)) {
   if (sp.rank === 'boss') fs.writeFileSync(path.join(out, `${id}-splash-prompt.txt`), splashP(sp));
   fs.writeFileSync(path.join(out, `${id}-sheet-prompt.txt`), sheetP(sp));
