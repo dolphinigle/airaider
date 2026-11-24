@@ -1304,5 +1304,85 @@
    "total_tokens": 4281
   },
   "cost": 0.03796
+ },
+ {
+  "at": "2026-11-24T14:23:38.900Z",
+  "run": "demo",
+  "tag": "dr-v2",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 560,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 560
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 999
+  },
+  "cost": 0.01597
+ },
+ {
+  "at": "2026-11-24T14:23:39.074Z",
+  "run": "demo",
+  "tag": "dr-v4",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 551,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 551
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 990
+  },
+  "cost": 0.01593
+ },
+ {
+  "at": "2026-11-24T14:24:04.811Z",
+  "run": "demo",
+  "tag": "dr-v1",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 558,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 558
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 997
+  },
+  "cost": 0.01596
+ },
+ {
+  "at": "2026-11-24T14:24:07.060Z",
+  "run": "demo",
+  "tag": "dr-v3",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 531,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 531
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 970
+  },
+  "cost": 0.01582
  }
 ]

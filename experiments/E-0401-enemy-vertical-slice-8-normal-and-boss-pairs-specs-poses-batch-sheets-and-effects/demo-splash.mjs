@@ -54,6 +54,31 @@ export const DEMO = {
   'dr-elder': {
     expression: 'a majestic, merciless stare down at the viewer, the jaws parted over the long fangs, embers glowing in the throat',
     pose: 'rearing high on its hind legs, the huge wings spread wide, the head lowered toward the viewer, one clawed foreleg reaching toward the viewer' },
+  // Point 285: four dragon boss designs for the designer's pick (each a spec override of dr-elder; fire is the type's breath throughout).
+  'dr-v1': { base: 'dr-elder', // the elder flame dragon, as drawn, with the type's rim colour fixed
+    expression: 'a majestic, merciless stare down at the viewer, the jaws parted over the long fangs, embers glowing in the throat',
+    pose: 'rearing high on its hind legs, the huge wings spread wide, the head lowered toward the viewer, one clawed foreleg reaching toward the viewer' },
+  'dr-v2': { base: 'dr-elder', spec: { name: 'Obsidian magma dragon',
+      body: 'a colossal body of black volcanic stone scales on four massive clawed legs, glowing molten lava running in the cracks between its scales, great leathery wings edged with cooling rock, a long tail ending in a jagged basalt club',
+      face: 'a heavy armoured head with a jaw like a cave mouth, a crown of broken black horns, eyes like white-hot coals', details: 'smoke rising from its back, a glow of magma deep in its open throat',
+      colors: ['obsidian black', 'molten orange', 'ash grey'],
+      look: 'A monstrous, terrifying creature design: a living volcano of a dragon with a strong clear silhouette, immense weight and real menace, drawn as seriously as a raid boss; no gore.' },
+    expression: 'a low, terrifying snarl, the white-hot eyes fixed on the viewer, magma glowing between the bared fangs',
+    pose: 'crouched low on all four legs and stalking toward the viewer, the head thrust forward and down at the viewer, the wings half raised behind like a cloak' },
+  'dr-v3': { base: 'dr-elder', spec: { name: 'Crimson wyvern',
+      body: 'a sleek crimson body: two powerful taloned legs, the wings its arms with clawed wing-hands, a lean muscular body built for speed, a long whip-like tail with a blade-shaped tip',
+      face: 'a narrow, angular head with swept-back horns like blades, a long fanged snout, piercing amber eyes', details: 'black stripes along its flanks like a raptor\'s', personality: 'fast, cruel, relentless',
+      colors: ['crimson', 'black', 'amber'],
+      look: 'A cool, stunning creature design: a sleek aerial predator, fast and lethal, with a sharp, elegant silhouette and convincing anatomy, drawn as seriously as a raid boss; no gore.' },
+    expression: 'a piercing predator\'s glare at the viewer, the jaws open in a screech',
+    pose: 'landing before the viewer, the great wings flared wide and back, the talons reaching forward, the jaws open, the tail whipping behind' },
+  'dr-v4': { base: 'dr-elder', spec: { name: 'Gold-armoured dragon king',
+      body: 'a towering body rearing on powerful digitigrade hind legs, a long neck and a deep chest, deep red scales under ornate plates of gold armour on the chest and shoulders, vast wings with gold-tipped spines, a long tail wrapped in gold rings',
+      face: 'a regal horned head ringed with tall golden horns, a long fanged jaw, calm burning gold eyes', details: 'gems set in its armour plates',
+      colors: ['royal red', 'gold', 'black'],
+      look: 'A majestic, stunning creature design: an ancient dragon king of immense pride and power, with a strong clear silhouette, drawn as seriously as a raid boss; no gore.' },
+    expression: 'a calm, contemptuous, regal look down at the viewer, a thin curl of flame at the corner of the jaw',
+    pose: 'rearing tall, the wings raised high and spread behind it, one clawed foreleg raised toward the viewer, the long neck arched and the head high' },
   'sl-queen': {
     traits: 'regal, cruel, possessive',
     expression: 'a cold, cruel stare, the lips curled back in contempt, the eyes fixed on the viewer as on prey',
@@ -65,7 +90,7 @@ const line = (text, head) => text.split('\n').find(l => l.startsWith(head + ':')
 // out), and its rendering names jelly, not muscle, cloth and fur.
 const blob = sp => sp.jelly || (!sp.people && sp.type === 'Slimes'); // a jelly body: a slime (point 283: a dragon is not one)
 export function bossSplashPrompt(sp, d) {
-  let merc = splashPrompt({ ...sp, face: Array.isArray(d.face) ? sp.face.replace(...d.face) : sp.face, expression: d.expression, personality: d.traits ?? sp.personality.split(';')[0] });
+  let merc = splashPrompt({ ...sp, tone: sp.people ? sp.tone : 'fearsome', face: Array.isArray(d.face) ? sp.face.replace(...d.face) : sp.face, expression: d.expression, personality: d.traits ?? sp.personality.split(';')[0] });
   const look = d.look ?? sp.look;
   if (look) merc = merc.replace('A cool, fearsome monster drawn with clean, appealing shapes, never grotesque: no gore.', look);
   const beast = !sp.people; // no face or chest: the eyes and mouths are its face
@@ -75,14 +100,14 @@ export function bossSplashPrompt(sp, d) {
     line(merc, 'Subject'),
     sp.people ? 'Mood: a villain meeting the heroes: dangerous, hostile and in command, the threat aimed straight at the viewer; still attractive and appealing, never ugly or grotesque; no friendly smile and no flirting.'
       : 'Mood: a monster meeting the heroes: dangerous, hostile and in command, the threat aimed straight at the viewer.',
-    `Splash: the whole figure from ${ends} inside the image, large, seen from a full-body distance with the camera a little below ${beast ? 'the middle of the figure' : 'chest height'} so the boss looms over the viewer, a clear band of empty background above the head and below the ${blob(sp) ? 'base' : 'feet'}, ${beast ? 'the head, eyes and jaws fully visible and turned' : 'the face fully visible and turned'} toward the viewer; ${d.pose}.`,
+    `Splash: the whole figure from ${ends} inside the image, large, seen from a full-body distance with the camera a little below ${beast ? 'the middle of the figure' : 'chest height'} so the boss looms over the viewer, a clear band of empty background on every side: above the head, below the ${blob(sp) ? 'base' : 'feet'}, and beyond the wingtips, tail and reaching limbs, ${beast ? 'the head, eyes and jaws fully visible and turned' : 'the face fully visible and turned'} toward the viewer; ${d.pose}.`,
     `Light: a strong rim light in ${rim(sp.type)} outlines the whole figure.`,
     ...(blob(sp) ? ['The jelly is dense and deep-toned, glossy, lit from inside by its own glow, and solid against the background: the background never shows through it.'] : []),
     ...(sp.people && !sp.jelly ? ['The clothes are whole and undamaged.', 'Every layer the outfit names is drawn in full and opaque.'] : []),
     line(merc, 'Writing'),
     line(merc, 'Style').replace(' and a strong rim light on the splash', ''),
-    blob(sp) ? line(merc, 'Rendering').replace('muscles, cloth and leather, textured strokes on hair and fur', 'the jelly\'s folds and curves, glossy highlights on the jelly').replace('dense ink hatching', 'ink hatching') : line(merc, 'Rendering'),
-    `Background: transparent behind the figure, edge to edge, with no frame, border or card; the image holds only the boss${blob(sp) && beast ? ' (its body and the pool it rises from) and the acid dripping from its jaws' : beast ? ' and its own claws and jaws' : ' and what it holds'}.`,
+    beast && !blob(sp) ? line(merc, 'Rendering').replace('muscles, cloth and leather, textured strokes on hair and fur', 'muscles, scales, horns and wing membranes') : blob(sp) ? line(merc, 'Rendering').replace('muscles, cloth and leather, textured strokes on hair and fur', 'the jelly\'s folds and curves, glossy highlights on the jelly').replace('dense ink hatching', 'ink hatching') : line(merc, 'Rendering'),
+    `Background: transparent behind the figure, with no frame, border or card; the image holds only the boss${blob(sp) && beast ? ' (its body and the pool it rises from) and the acid dripping from its jaws' : beast ? ', and only the small flame, embers or smoke its subject names' : ' and what it holds'}.`,
   ].join('\n');
 }
 

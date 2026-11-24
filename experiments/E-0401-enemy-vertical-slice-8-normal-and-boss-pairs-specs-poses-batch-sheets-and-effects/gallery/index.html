@@ -31,6 +31,7 @@ h2{font:700 21px/1.2 Cinzel,Georgia,serif;margin:30px 0 8px}
 .wash{aspect-ratio:3/4;display:flex;align-items:flex-end;justify-content:center;padding:10px;background:radial-gradient(ellipse at 50% 40%,color-mix(in srgb,var(--w) 38%,#15120d),#0f0d09 75%)}
 .card .wash img{max-width:100%;max-height:100%;width:auto;object-fit:contain;aspect-ratio:auto;background:none}
 .box{background:rgba(10,9,7,.94)}
+.wash.sq{aspect-ratio:1/1;align-items:center}
 .srow{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 14px;overflow:hidden}
 .srow .meta{padding:10px 14px}
 .strip{overflow-x:auto;background:#14120e;padding:12px}
@@ -38,6 +39,11 @@ h2{font:700 21px/1.2 Cinzel,Georgia,serif;margin:30px 0 8px}
 </style>
 <div class="wrap">
   <h1>Enemy slice</h1>
+  <section class="dragons">
+    <h2>Dragon boss: four versions, pick the coolest</h2>
+    <p class="lede">Four designs for the Dragons boss (D-1103 point 285), each drawn square on real transparency with the mercs' splash style, for $0.095 (two of them redrawn once by the edge check). Click one to see it full size. The pick becomes the slice's dragon boss, and its sprite sheet is drawn from it.</p>
+    <div class="grid demo-grid" id="dragons"></div>
+  </section>
   <section class="sheets">
     <h2>Sample sprites: 5 bosses, 4 normal foes</h2>
     <p class="lede">Ten battle frames each, drawn directly for $0.29 and cut with the foe cutter (D-1103 point 277). Each boss sheet is drawn from its splash below, and the long spitter is the A serpent. Every sheet now carries the enemy face line (a glare at the heroes, a snarl when hurt), and the monsters carry the look they aim for (point 276). The rose bud is the one cute monster, small, round and spiteful. Frames, left to right: idle, idle B, hurt, battle cry, injured, wind-up, attack, defeated, cast wind-up, cast. Scroll each strip sideways. <b>Backgrounds, the root fix (points 278, 279, 281):</b> asked to keep a flat magenta key colour, the model sometimes repaints it as a backdrop, a cyan gradient with soft shadows. Over about 20 test draws this hit the person bosses drawn from their splash in every variant tried, whatever the wording or the image sizes. The fix is to ask the API itself for a transparent background, so there is no key colour left to repaint: 4 of 4 clean, including the warchief, which had failed 7 of 7 times on magenta. The cutters now read a transparent sheet. The warchief and the grand inquisitor shown here are drawn from their full splashes that way, and the serpent with two eyes.</p>
@@ -77,6 +83,11 @@ const sg=document.getElementById("sheets");
 for(const[id,n,t,a,rk,who]of SH){const c=document.createElement("article");c.className="srow";c.style.setProperty("--c",C[t]);
  c.innerHTML=`<div class="meta"><div class="name">${n}</div><div class="row"><span class="chip t">${t}</span><span class="chip">${a}</span><span class="chip">${rk}</span><span class="chip">${who}</span></div></div><div class="strip"><img loading="lazy" src="sheets/${id}.webp" alt="${n} frames"></div>`;
  c.querySelector("img").onclick=()=>{box.querySelector("img").src=`sheets/${id}.webp`;box.hidden=false};sg.append(c)}
+const DV=[["dr-v1","1. Elder flame dragon","Upright and majestic: crimson scales, glowing ember cracks in the chest, huge tattered wings."],["dr-v2","2. Obsidian magma dragon","Terrifying, on four legs: black volcanic stone scales with lava in the cracks, stalking toward you."],["dr-v3","3. Crimson wyvern","Sleek and fast: a lean predator landing on you, wings flared, black raptor stripes."],["dr-v4","4. Gold-armoured dragon king","Majestic and regal: deep red under ornate gold armour, a ring of golden horns."]];
+const dvg=document.getElementById("dragons");
+for(const[id,n,look]of DV){const c=document.createElement("article");c.className="card";c.style.setProperty("--c","#d0583a");
+ c.innerHTML=`<div class="wash sq" style="--w:#ff8a3c"><img loading="lazy" src="demo/${id}-cut.png" alt="${n}"></div><div class="meta"><div class="name">${n}</div><div class="pair">${look}</div></div>`;
+ c.querySelector("img").onclick=()=>{box.querySelector("img").src=`demo/${id}-cut.png`;box.hidden=false};dvg.append(c)}
 const dg=document.getElementById("demo");
 for(const[id,n,t,a,look]of D){const c=document.createElement("article");c.className="card";c.style.setProperty("--c",C[t]);
  c.innerHTML=`<div class="wash" style="--w:${W[t]}"><img loading="lazy" src="demo/${id}-cut.png" alt="${n} demo splash"></div><div class="meta"><div class="name">${n}</div><div class="row"><span class="chip t">${t}</span><span class="chip">${a}</span></div><div class="pair">${look}</div></div>`;

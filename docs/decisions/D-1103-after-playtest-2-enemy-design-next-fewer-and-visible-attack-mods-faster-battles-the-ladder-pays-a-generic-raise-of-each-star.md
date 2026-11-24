@@ -372,6 +372,8 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 
 284. **Enemy splashes are square, 1024 x 1024.** On the elder dragon's splash, whose spread wings touched the edges of its 1024 x 1536 portrait, the designer, verbatim: "splash image edges, wtf is this? why dont you just make it a square 1024 x 1024????" So every enemy splash is drawn at 1024 x 1024 (the mercs' size; a wide creature fits), and a code check flags a figure touching the image edge and redraws it once. Then, verbatim: "DIDNT WE DISCARD TALL FRAME BEFORE?" Yes: point 280's "yes" was to the square, which Claude misread; the tall frame is gone. Then, verbatim: "we paid for the square might as well use it no? we didnt do this for mercs because of faces but bosses dont have. for artstyle, did you use the same artstyle that we use for merc splashes?" Yes: the boss splash fills the whole square, and its Style, Rendering and Writing lines are the mercs' (the rim light moved to its own line in the type's colour).
 
+285. **Four versions of the dragon boss, to pick the coolest.** The designer, verbatim: "ok sounds good. can you do several versions of the dragon, so we can get which one is \"coolest\"?" and "like 4 versions". So E-0401 draws four dragon boss splashes (square, real transparency), each a different design, for the designer's pick.
+
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
 Problem now: a foe is a name on its family's one sprite, every foe in a fight alike, the battle mods quest-wide and invisible; an attack has up to 5 mods, most +10% and unfelt, emoji icons; a normal fight about 14 s of fight time, about 21 s watched at 1x (a held beat on every hit).
