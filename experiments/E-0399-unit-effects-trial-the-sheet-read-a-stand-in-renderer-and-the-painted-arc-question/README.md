@@ -2,10 +2,10 @@
 id: E-0399
 title: Unit effects trial: the sheet read, a stand-in renderer, and the painted-arc question
 date: 2026-11-24
-status: running
+status: done
 type: lab
 question: Does one cheap read per sprite sheet give the points the Unit Effects System needs (body points, held items with shapes, swing points, the ground point), well enough for code checks to pass, and do the effects drawn from them look right to the designer?
-verdict:
+verdict: Yes. One cheap read per set (about $0.0066), with the archetype hint and code checks that complete the glow and pull stray points onto the figure, gives what the system needs; the designer approved the effects for v5 (D-1103 point 271) after points 257-270 (glow circles in the aura look, the rigid sweep band, beams and cast forms, three parts per action, cleaves, shadows to the front). No painted arc.
 decisions: [D-1103]
 commit:
 ---
@@ -63,5 +63,5 @@ The designer, verbatim (D-1103 point 255): "ok go ahead and trial." The trial is
 
 ## Still to do
 
-1. **The designer judges** the rigid sweep, the afterimage and the beams on the trial page.
-2. **Then** whether the enemy sprite run (type × archetype × rank, a boss's splash first) comes next.
+1. **Read every merc set** while enemy design runs (point 271): `tools/fx-read.py` on the v3 merc sets with the fight style or skill as the hint, in the background.
+2. **The enemy sprite run**, drawn with no painted effects (point 261), each sheet read as it is cut.
