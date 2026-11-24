@@ -1,0 +1,82 @@
+[
+ {
+  "at": "2026-11-24T13:57:45.412Z",
+  "tag": "icons",
+  "size": "1024x1024",
+  "quality": "low",
+  "usage": {
+   "input_tokens": 279,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 279
+   },
+   "output_tokens": 196,
+   "output_tokens_details": {
+    "image_tokens": 196,
+    "text_tokens": 0
+   },
+   "total_tokens": 475
+  },
+  "cost": 0.00728
+ },
+ {
+  "at": "2026-11-24T13:57:51.635Z",
+  "tag": "room",
+  "size": "1824x1024",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 403,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 403
+   },
+   "output_tokens": 302,
+   "output_tokens_details": {
+    "image_tokens": 302,
+    "text_tokens": 0
+   },
+   "total_tokens": 705
+  },
+  "cost": 0.01107
+ },
+ {
+  "at": "2026-11-24T13:57:57.195Z",
+  "tag": "merc-splash",
+  "size": "1024x1024",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 931,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 931
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1370
+  },
+  "cost": 0.01783
+ },
+ {
+  "at": "2026-11-24T13:58:34.725Z",
+  "tag": "merc-sheet",
+  "size": "1280x1024",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 3880,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2024
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4258
+  },
+  "cost": 0.03631
+ }
+]

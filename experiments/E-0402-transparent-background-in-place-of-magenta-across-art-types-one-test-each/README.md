@@ -1,0 +1,41 @@
+---
+id: E-0402
+title: Transparent background in place of magenta, across art types (one test each)
+date: 2026-11-24
+status: done
+type: lab
+question: Does gpt-image-2.5-sunburst's transparent background replace the magenta key on every art type that still asks for it?
+verdict: "Yes: a location room's sky, goods icons, a merc splash with faces and a merc sheet all came back transparent with no magenta; a global rule (D-1103 point 282)"
+decisions: [D-1103]
+commit:
+---
+
+## Question
+
+The designer (D-1103 point 282), verbatim: "wait this transparent instead of magenat is supported on 2.5 right? can you try a few, eg on location, curio, etc too? like 1 each. if they work then this should be a global rule."
+
+E-0401 found that asked to keep a flat magenta key, the model sometimes repaints it as a backdrop (7 of 7 for a person boss drawn from its splash), and that the API's transparent background fixes it (4 of 4). E-0384 had met the same fault on trait icons. What would change our minds: a type that comes back opaque, with a painted backdrop, or with transparency eating into the subject (a room's land, a figure).
+
+## Setup
+
+- **The types still on a key colour:** a location room's sky (E-0398 `prompts3.mjs` roomPrompt, the saved `bulk/waterside/slimes/raw/room-sea-arch-prompt.txt`), a goods icon sheet (E-0379 `prompts/icons-1.txt`), a merc splash with its faces (E-0206 `splashFacesPrompt`, an E-0213 catkin woman) and a merc sprite sheet drawn from that splash (E-0206 `spritePrompt` with E-0213's stand-in template). Already transparent: E-0398's curios (the whole bulk run), E-0384's trait icons, E-0401's foe sheets. Building tiles have no key.
+- **`run.mjs`:** each prompt is its builder's own with only the key-colour words changed (`clear()`: the sky "left fully transparent", the icons' "fully transparent background", "transparent inside" the boxes, the Background line saying transparent and moved last), sent with `background: 'transparent'`, PNG, at each type's own size and quality; direct calls.
+
+## Result
+
+| Test | Size, quality | Transparent | Opaque magenta | Note |
+|---|---|---|---|---|
+| Location room | 1824 x 1024, medium | 19% (top third 35%, bottom third 0%) | 0% | only the sky through the sea arch is cut out; the land is whole |
+| Goods icons | 1024 x 1024, low | 56% | 0% | four clean cut-outs |
+| Merc splash with faces | 1024 x 1024, medium | 42% | 0% | the cyan panel lines kept for the cutter |
+| Merc sprite sheet | 1280 x 1024, medium | 54% | 0% | the box lines kept |
+
+Cost $0.073 (`cost.json`). Claude looked at one checkerboard contact sheet of the four. Shown: https://claude.ai/artifact/A67nG82w1tVDvCW4AtbLqE
+
+## Verdict
+
+Every type works: the transparent background is the global rule (AGENTS.md, D-1103 point 282; findings.md). The cutters flatten a transparent sheet onto magenta on load (`v5/scripts/cut-unit-sheets.py` `load_rgb`, used by the merc and foe cutters); E-0379's `cut.py` and E-0398's sky fill take the alpha when those types are next drawn.
+
+## Next
+
+- Each builder switches when its type is next drawn (no redraw of finished sets for this alone).

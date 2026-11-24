@@ -366,6 +366,8 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 
 281. **Try the sheets again; a dragon in place of one slime.** The designer, verbatim: "try agn. also, replace one of the slimes with a monster, eg, a dragon". So the two person bosses' sheets are drawn again on the root-cause fix under test, and the sample's rose bud gives way to a dragon (E-0393's red drake as a normal foe).
 
+282. **The API's transparent background in place of a key colour is a global rule, tried on every art type first.** The designer, verbatim: "wait this transparent instead of magenat is supported on 2.5 right? can you try a few, eg on location, curio, etc too? like 1 each. if they work then this should be a global rule." Yes, on gpt-image-2.5-sunburst; E-0402 drew one of each type still on magenta (a location room's sky, a goods icon sheet, a merc splash with faces, a merc sprite sheet from it): all four came back transparent with no magenta (curios and trait icons were already drawn so). So every image whose background is cut out asks the API for a transparent background and says so in its last line; a cutter reads the alpha (flattening onto magenta where its keyer expects it).
+
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
 Problem now: a foe is a name on its family's one sprite, every foe in a fight alike, the battle mods quest-wide and invisible; an attack has up to 5 mods, most +10% and unfelt, emoji icons; a normal fight about 14 s of fight time, about 21 s watched at 1x (a held beat on every hit).
