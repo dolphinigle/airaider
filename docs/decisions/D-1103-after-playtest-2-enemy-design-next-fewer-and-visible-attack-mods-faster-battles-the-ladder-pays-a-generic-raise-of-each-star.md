@@ -640,3 +640,8 @@ Questions put to the designer: (1) mods onto foes as rule species? (2) a boss ru
     - **1000:** the first time its meter fills, the faction's T5 unlock (its blueprint, point 368) opens.
 
 376. **Negative favour is a debt, repaid slowly and linearly.** The designer, verbatim: "negative "decay" to 0 should be much slower and LINEAR instead fo tiered, since negative doesnt have lingering negatie effec.t in essence, negative should act like a dEBT." So below 0 there are no steps: favour climbs back toward 0 by one small flat amount a week, and quests or Embassy tiles repay it faster. This replaces Claude's mirrored ladder (point 369's events taking goods as the debt recovers).
+
+377. **Favour's decay is a fixed amount, not a share; a faction's recruits are its own.** The designer, verbatim: "so DECAY for favor works differently than goods, its not FRACTIONAL its fixed value. still unclear what the decay should be for negative, +1 per week is a bit too OP? -- also the recruits should have specializations, e.g., elf ones always give elf recruit, etc." So:
+    - **Favour decays by a fixed amount a week** (the reached step's), never by a share of the stock as goods do (D-0790). This replaces point 351's "decays like goods".
+    - **The debt's rate is open.** Claude's proposal: no recovery at all, as a gold debt does not decay in the engine today (decay.ts), so the debt is repaid only by the faction's quests or Embassy tiles.
+    - **The recruits meter follows the faction's specialization:** the elves' always gives an elf recruit, and so on.
