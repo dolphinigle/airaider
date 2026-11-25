@@ -127,6 +127,8 @@ export function withSkill(r: RngState, e: Item): Item {
 }
 /** D-1097 points 8, 15, 32 (currency.md "Values"): a consumable's gold value, the easy quest's whole reward at its level (Skill XP x5). Both UIs show it. */
 export const itemGold = (it: Item): number => itemValue(it);
+/** D-1103 point 315: what one sells for, P.inventory.sellShare (half) of its gold value. */
+export const itemSellGold = (it: Item): number => Math.round(itemGold(it) * P.inventory.sellShare);
 /** D-0996: the rarity tier of a star (D-0970's words by star: 1★ Common .. 5★ Legendary, a half star at the "+" tier between). */
 export const starTier = (star: number): number => Math.max(0, Math.min(RARITY.length - 1, Math.round((star - 1) * 2)));
 export const starRarity = (star: number): string => RARITY[starTier(star)]!;
@@ -407,6 +409,7 @@ export function inventoryChoices(s: GameState): Choice[] {
   const it = key ? stackOf(s, key) : undefined;
   if (it) {
     out.push({ id: 'ivl', label: 'Back to every consumable', group: 'inventory', cmd: { t: 'open', screen: 'inventory' } });
+    out.push({ id: 'ivs', label: `Sell one ${itemName(it)} for ${itemSellGold(it)} gold (half its value)`, group: 'inventory', cmd: { t: 'sellItem', key: key! } }); // D-1103 point 315
     itemTargets(s, key!).forEach((t, k) => { if (t.ok) out.push({ id: `iu${k + 1}`, label: `Use ${itemName(it)} on ${t.label}: ${t.odds}`, group: 'use', cmd: { t: 'useItem', key: key!, ...t.target }, preview: { odds: t.odds, rarity: rarityWord(it) } }); });
   }
   return out;
@@ -416,6 +419,7 @@ const sameTarget = (a: ItemTarget, b: ItemTarget): boolean => a.unit === b.unit 
 
 export function applyInventoryCommand(s: GameState, cmd: InventoryCommand, ev: GameEvent[]): void {
   if (cmd.t === 'combine') return applyCombine(s, cmd, ev);
+  if (cmd.t === 'sellItem') return sellItem(s, cmd.key, ev);
   if (s.phase !== 'plan') return err(ev, 'Consumables are used while planning.');
   if (!inventoryOpen(s)) return err(ev, 'Build a Warehouse to open the Inventory.');
   const it = stackOf(s, cmd.key);
@@ -433,6 +437,21 @@ export function applyInventoryCommand(s: GameState, cmd: InventoryCommand, ev: G
   const name = itemName(it);
   ev.push({ t: 'used', key: cmd.key, item: name, target: row.who, change, text: `Used ${name} on ${row.who}: ${change}.` });
   if (!stackOf(s, cmd.key) && s.screen.name === 'inventory') delete s.screen.id; // the last of a stack: back to the list
+}
+
+/** D-1103 point 315: sell one of a stack for half its gold value, while planning (the use's rules: the Inventory open, the stack held). */
+function sellItem(s: GameState, key: string, ev: GameEvent[]): void {
+  if (s.phase !== 'plan') return err(ev, 'Consumables are sold while planning.');
+  if (!inventoryOpen(s)) return err(ev, 'Build a Warehouse to open the Inventory.');
+  const it = stackOf(s, key);
+  if (!it) return err(ev, 'No such consumable held.');
+  const gold = itemSellGold(it), name = itemName(it), v = inv(s);
+  it.n--;
+  v.stacks = v.stacks.filter(x => x.n > 0);
+  s.gold += gold;
+  tally(s, 'sell');
+  ev.push({ t: 'itemSold', key, item: name, gold, text: `Sold ${name} for ${gold} gold (gold ${s.gold}).` });
+  if (!stackOf(s, key) && s.screen.name === 'inventory') delete s.screen.id; // the last of a stack: back to the list
 }
 
 /** The Inventory's lines for the base and the text UI: locked, or how many it holds. */

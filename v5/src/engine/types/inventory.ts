@@ -31,10 +31,13 @@ export interface ItemTarget { unit?: string; skill?: SkillName; injury?: number;
 
 export type InventoryCommand =
   | ({ t: 'useItem'; key: string } & ItemTarget)   // D-0964: use one of a stack on a target, instantly, while planning
+  | { t: 'sellItem'; key: string }                 // D-1103 point 315: sell one of a stack for P.inventory.sellShare of its gold value
   | { t: 'combine'; relic: string; on: boolean };  // D-0968: a loose relic onto the Warehouse combinator (on) or off it
 
 export type InventoryEvent =
   // a consumable used: its words and the change (both UIs' reveal)
   | { t: 'used'; key: string; item: string; target: string; change: string; text: string }
+  // one of a stack sold for gold (D-1103 point 315)
+  | { t: 'itemSold'; key: string; item: string; gold: number; text: string }
   // the Warehouse combined two relics into a new one as the week resolved
   | { t: 'combined'; relic: string; from: string[]; gold: number; text: string };

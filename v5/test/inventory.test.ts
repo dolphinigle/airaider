@@ -259,3 +259,23 @@ describe('the combinator (D-0968, D-0972)', () => {
     expect(r.state.prep).toBeTruthy();
   });
 });
+
+describe('selling a consumable (D-1103 point 315)', () => {
+  it('sells one of a stack for half its gold value, listed as a choice on the open stack, the last one back to the list', () => {
+    const s0 = warehouse(3), it = rungItem(s0, 12);
+    giveItem(s0, it); giveItem(s0, it);
+    const key = itemKey(it), s = { ...s0, screen: { name: 'inventory' as const, id: key, from: 'base' as const } };
+    const c = choices(s).find(x => x.id === 'ivs');
+    expect(c?.cmd).toEqual({ t: 'sellItem', key });
+    const half = Math.round(itemValue(it) * P.inventory.sellShare);
+    expect(P.inventory.sellShare).toBe(0.5);
+    const r = step(s, c!.cmd);
+    expect(r.events.find(e => e.t === 'itemSold')).toMatchObject({ key, gold: half });
+    expect(r.state.gold).toBe(s.gold + half);
+    expect(inventoryView(r.state).find(x => x.key === key)?.n).toBe(1);
+    const r2 = step(r.state, { t: 'sellItem', key });
+    expect(inventoryView(r2.state).some(x => x.key === key)).toBe(false);
+    expect(r2.state.screen.id).toBeUndefined();
+    expect(step(r2.state, { t: 'sellItem', key }).events.some(e => e.t === 'error')).toBe(true); // nothing left to sell
+  });
+});

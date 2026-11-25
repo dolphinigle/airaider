@@ -5,7 +5,7 @@
 // change shows in the reveal popup (the 'used' event). Reads engine helpers and listed choices only.
 
 import { useState } from 'react';
-import { inventoryLine, inventoryOpen, inventoryView, itemTargets, stackOf, type InvRow } from '../../engine/index';
+import { inventoryLine, inventoryOpen, inventoryView, itemSellGold, itemTargets, stackOf, type InvRow } from '../../engine/index';
 import type { Choice, GameEvent, ItemKind } from '../../engine/types';
 import { ScreenHead } from './common';
 import { RewardPopup } from '../RewardPopup';
@@ -44,7 +44,7 @@ export function Inventory({ s, cs, send, act, toast }: ScreenProps) {
   if (!inventoryOpen(s)) return <section className="screen"><ScreenHead title="Inventory" icon="🎒" cs={cs} send={send} /><p className="note inv-lock">🔒 {inventoryLine(s)}</p></section>;
   const rows = inventoryView(s), key = s.screen.id, it = key ? stackOf(s, key) : undefined, row = rows.find(r => r.key === key);
   const opener = (r: InvRow): Choice | undefined => cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'inventory' && c.cmd.id === r.key);
-  const list = cs.find(c => c.id === 'ivl');
+  const list = cs.find(c => c.id === 'ivl'), sell = cs.find(c => c.id === 'ivs'); // D-1103 point 315: sell one for half its value
   const ts = it ? itemTargets(s, key!) : [];
   const useOf = (k: number): Choice | undefined => cs.find(c => c.id === `iu${k + 1}`);
   const confirm = (): void => {
@@ -72,6 +72,7 @@ export function Inventory({ s, cs, send, act, toast }: ScreenProps) {
               <h3 className="inv-oname">{row.name} <RarityChip word={row.word} color={row.color} /> <span className="inv-gold" data-testid="inv-gold">🪙 {row.gold} gold</span> <b>×{row.n}</b></h3>
               <p className="inv-otext">{row.text}</p>
             </div>
+            {sell && <button type="button" className="btn small" data-testid="inv-sell" onClick={() => { const r = act(sell.cmd); if (r) toast(r.events); }}>Sell one · 🪙 {itemSellGold(it)}</button>}
             {list && <button type="button" className="btn small" onClick={() => send(list)}>All consumables</button>}
           </div>
           <h4 className="uh">Pick a target</h4>

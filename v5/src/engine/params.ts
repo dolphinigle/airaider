@@ -994,6 +994,7 @@ innRows: [
     combineGold: 0.5,        // D-0972: the combine's gold = this x the two relics' average sale value (Claude's number)
     combineQualities: [2, 4] as [number, number], // D-0968 (approved): the new relic's qualities, 2 to 4 drawn from the two relics' pool
     combineTraits: [0, 2] as [number, number],    // and 0 to 2 traits from theirs
+    sellShare: 0.5,          // D-1103 point 315 (the designer: "add the ability to sell warehouse items for ... 50%" of its price): a consumable sells for this x its gold value
   },
 
   // ------------------------------------------------------------ battle items and the Arsenal (D-0977 to D-0993; the Quest Rework artifact)
