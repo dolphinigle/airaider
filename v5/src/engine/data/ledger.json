@@ -4073,16 +4073,16 @@
    ],
    "base": {
     "goods": [
-     "woodenware"
+     "rope"
     ],
-    "text": "Unlocks around tier 2."
+    "text": "Unlocks around tier 2. point 330: starts with rope (was woodenware)."
    },
    "upgrades": [
     {
      "kind": "yield",
-     "name": "rope",
+     "name": "woodenware",
      "tier": 2,
-     "good": "rope"
+     "good": "woodenware"
     },
     {
      "kind": "yield",

@@ -303,7 +303,7 @@ describe('week/views: a good stopped for want of an input', () => {
   });
   it('names a tile\'s good whose input is missing while another tile takes the work', () => {
     const s = clone(s0), id = takeWorker(s);
-    const b = makeBuilding('Workshop', 30), rope = treeOf('Workshop').find(n => n.kind === 'yield' && n.good === 'rope')!;
+    const b = makeBuilding('Workshop', 30), rope = treeOf('Workshop').find(n => n.kind === 'yield' && n.good === 'woodenware')!; // point 330: woodenware is the recipe upgrade now, rope the starting good
     for (let n: typeof rope | undefined = rope; n; n = treeOf('Workshop').find(x => x.id === n!.parent)) b.nodes[n.id] = 1;
     b.tiles = ['rope', 'woodenware', 'woodenware']; b.targets = { rope: 5 }; b.jobs[0]!.workers = [id];
     s.base.buildings.Workshop = b;

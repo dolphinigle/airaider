@@ -174,7 +174,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   },
   // ---------------------------------------------------------------- Production: Workshops
   Workshop: {
-    icon: '🪚', role: 'Carpenters make woodenware here, and later rope, planks and more.', build: 'A bench and a saw.', gold: 'Steady Hands', verb: 'makes',
+    icon: '🪚', role: 'Carpenters make rope here, and later woodenware, planks and more.', build: 'A bench and a saw.', gold: 'Steady Hands', verb: 'makes',
     steps: [s('Joinery', 'Planes, chisels and a glue pot.'), s('Craft Hall', 'Every trade under one roof.'), s('Guild Works', 'Masters and apprentices by the dozen.')],
     items: { Blueprints: 'Blueprints', 'Iron Tools': 'Iron Chisels', 'Steel Tools': 'Steel Chisels' },
   },
