@@ -314,9 +314,11 @@ Each image carries a label: male, female, or the genderless set's version letter
 
 ## FT-035 — A more common item that raises a merc's highest skill star
 
-**Status:** todo, not designed · **Reported:** 2026-11-25
+**Status:** built (D-1120; the ladder's share waits for the ladder redesign) · **Reported:** 2026-11-25
 
 The designer, verbatim: "pls put a todo: add a more common item that raises a merc's HIGHEST skill star rating." A cheaper, more common sibling of FT-010's very rare endgame star item: it works only on the merc's best skill (their highest-starred one), so it deepens a specialist instead of patching a weak skill. Design it inside FT-010's family (with FT-012's orbs): its rarity and what that rarity caps (the star it can raise to), half a star or a whole one a use, the tie when two skills share the top star, where it drops, and how it moves the spine's rising worker star (D-0937, D-0950's assumed items a run).
+
+**Built (D-1120):** the Raise item's fifth form, Raise best skill: +½★ to the unit's highest-starred skill (each of a tie a target), up to its star. It sits a tier under the specific raise of its star in the loot table's raise row (2½★ Rare to 5★ Legendary+), at the specific raise's level and value. Its place on the Prestige ladder is left to the ladder's reward redesign, which places both raise sets at the star caps' cusps.
 
 ## FT-036 — Difficulty settings for release
 
