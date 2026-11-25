@@ -495,3 +495,5 @@ Questions put to the designer: (1) mods onto foes as rule species? (2) a boss ru
     - FT-005 (needs and pressure hints) is dropped. If pressure is wanted, a scenario sets a time limit, such as a yearly rent payment.
     - The v5 work left: event rebalancing, then relationships and factions together (FT-007, FT-006, moved into v5). The rest is minor.
 
+335. **A world map, from the RimWorld check.** The designer, verbatim: "ok pls check rimworld. what other featuers in rimworld we are missing except relationship and factions?" / "a world map i guess". So a world map is on the list (FT-037, the Final Game Blueprint): quests, places and faction lands on a map rather than only a board. Claude's comparison with RimWorld went to the designer for picks; nothing else is added until the designer picks.
+
