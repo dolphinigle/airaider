@@ -158,7 +158,7 @@
   "clothing_family": "none",
   "details": "small white flowers in the briar on its shoulders",
   "gear": "its own long sharp thorns held between its fingertips",
-  "item": "natural (fingers) · launches thorns",
+  "item": "natural (fingers) \u00b7 launches thorns",
   "colors": [
    "birch white",
    "briar green",
@@ -180,5 +180,2117 @@
   },
   "enemyFace": true,
   "rim": "jade spirit (#6effc8)"
+ },
+ "bandits--guardian": {
+  "type": "Bandits",
+  "height_cm": 196,
+  "name": "Bandit wheel-shield thug",
+  "archetype": "Guardian"
+ },
+ "bandits--heavyweight": {
+  "type": "Bandits",
+  "height_cm": 182,
+  "name": "Highway axe-woman",
+  "archetype": "Heavyweight"
+ },
+ "bandits--rogue": {
+  "type": "Bandits",
+  "height_cm": 168,
+  "name": "Bandit hook-knife cutthroat",
+  "archetype": "Rogue"
+ },
+ "bandits--balanced-fighter": {
+  "type": "Bandits",
+  "height_cm": 186,
+  "name": "Bandit ring-taker",
+  "archetype": "Balanced Fighter"
+ },
+ "bandits--sniper": {
+  "type": "Bandits",
+  "height_cm": 178,
+  "name": "Bandit poacher",
+  "archetype": "Sniper"
+ },
+ "bandits--shooter": {
+  "type": "Bandits",
+  "height_cm": 172,
+  "name": "Bandit highwaywoman",
+  "archetype": "Shooter"
+ },
+ "bandits--thrower": {
+  "type": "Bandits",
+  "height_cm": 172,
+  "name": "Bandit hatchet-thrower",
+  "archetype": "Thrower"
+ },
+ "bandits--alchemist": {
+  "type": "Bandits",
+  "height_cm": 170,
+  "name": "Hedge poisoner",
+  "archetype": "Alchemist"
+ },
+ "bandits--hexer": {
+  "type": "Bandits",
+  "height_cm": 176,
+  "name": "Hedge charm-seller",
+  "archetype": "Hexer"
+ },
+ "bandits--area-damage-wizard": {
+  "type": "Bandits",
+  "height_cm": 174,
+  "name": "Hedge fire-trickster",
+  "archetype": "Area Damage Wizard"
+ },
+ "bandits--single-target-wizard": {
+  "type": "Bandits",
+  "height_cm": 192,
+  "name": "Hedge wand-duellist",
+  "archetype": "Single Target Wizard"
+ },
+ "bandits--frontline-mage": {
+  "type": "Bandits",
+  "height_cm": 176,
+  "name": "Bandit wrecker",
+  "archetype": "Frontline Mage"
+ },
+ "bandits--support-mage": {
+  "type": "Bandits",
+  "height_cm": 188,
+  "name": "Bandit horn-blower",
+  "archetype": "Support Mage"
+ },
+ "bandits--witch": {
+  "type": "Bandits",
+  "height_cm": 170,
+  "name": "Outcast poppet-witch",
+  "archetype": "Witch"
+ },
+ "bandits--paladin": {
+  "type": "Bandits",
+  "height_cm": 186,
+  "name": "Hedge knight of the chain",
+  "archetype": "Paladin"
+ },
+ "bandits--animal-master": {
+  "type": "Bandits",
+  "height_cm": 190,
+  "name": "Outcast boar-keeper",
+  "archetype": "Animal Master"
+ },
+ "beasts--guardian": {
+  "type": "Beasts",
+  "height_cm": 130,
+  "name": "Dire badger",
+  "archetype": "Guardian"
+ },
+ "beasts--heavyweight": {
+  "type": "Beasts",
+  "height_cm": 250,
+  "name": "Cave bear",
+  "archetype": "Heavyweight"
+ },
+ "beasts--rogue": {
+  "type": "Beasts",
+  "height_cm": 140,
+  "name": "Dire wolf",
+  "archetype": "Rogue"
+ },
+ "beasts--balanced-fighter": {
+  "type": "Beasts",
+  "height_cm": 205,
+  "name": "Boar-man raider",
+  "archetype": "Balanced Fighter"
+ },
+ "beasts--sniper": {
+  "type": "Beasts",
+  "height_cm": 186,
+  "name": "Slavic ridge huntsman",
+  "archetype": "Sniper"
+ },
+ "beasts--shooter": {
+  "type": "Beasts",
+  "height_cm": 95,
+  "name": "Quillback",
+  "archetype": "Shooter"
+ },
+ "beasts--thrower": {
+  "type": "Beasts",
+  "height_cm": 215,
+  "name": "Bear-man stone-hurler",
+  "archetype": "Thrower"
+ },
+ "beasts--alchemist": {
+  "type": "Beasts",
+  "height_cm": 172,
+  "name": "Catkin musk-pot trapper",
+  "archetype": "Alchemist"
+ },
+ "beasts--hexer": {
+  "type": "Beasts",
+  "height_cm": 115,
+  "name": "Moon howler",
+  "archetype": "Hexer"
+ },
+ "beasts--area-damage-wizard": {
+  "type": "Beasts",
+  "height_cm": 200,
+  "name": "Thunder bison",
+  "archetype": "Area Damage Wizard"
+ },
+ "beasts--single-target-wizard": {
+  "type": "Beasts",
+  "height_cm": 105,
+  "name": "Evil-eye lynx",
+  "archetype": "Single Target Wizard"
+ },
+ "beasts--frontline-mage": {
+  "type": "Beasts",
+  "height_cm": 200,
+  "name": "Boar-man tusk-fist",
+  "archetype": "Frontline Mage"
+ },
+ "beasts--support-mage": {
+  "type": "Beasts",
+  "height_cm": 230,
+  "name": "Bugling elk",
+  "archetype": "Support Mage"
+ },
+ "beasts--witch": {
+  "type": "Beasts",
+  "height_cm": 90,
+  "name": "Grave raven",
+  "archetype": "Witch"
+ },
+ "beasts--paladin": {
+  "type": "Beasts",
+  "height_cm": 150,
+  "name": "Crownhorn ram",
+  "archetype": "Paladin"
+ },
+ "beasts--animal-master": {
+  "type": "Beasts",
+  "height_cm": 176,
+  "name": "Nordic wolfhound mistress",
+  "archetype": "Animal Master"
+ },
+ "constructs--guardian": {
+  "type": "Constructs",
+  "height_cm": 210,
+  "name": "Brass shieldwall automaton",
+  "archetype": "Guardian"
+ },
+ "constructs--heavyweight": {
+  "type": "Constructs",
+  "height_cm": 230,
+  "name": "Piston-hammer automaton",
+  "archetype": "Heavyweight"
+ },
+ "constructs--rogue": {
+  "type": "Constructs",
+  "height_cm": 180,
+  "name": "Hollow assassin harness",
+  "archetype": "Rogue"
+ },
+ "constructs--balanced-fighter": {
+  "type": "Constructs",
+  "height_cm": 195,
+  "name": "Hollow man-at-arms",
+  "archetype": "Balanced Fighter"
+ },
+ "constructs--sniper": {
+  "type": "Constructs",
+  "height_cm": 170,
+  "name": "Long-barrel turret",
+  "archetype": "Sniper"
+ },
+ "constructs--shooter": {
+  "type": "Constructs",
+  "height_cm": 100,
+  "name": "Rivet-spitter",
+  "archetype": "Shooter"
+ },
+ "constructs--thrower": {
+  "type": "Constructs",
+  "height_cm": 190,
+  "name": "Gear-flinger",
+  "archetype": "Thrower"
+ },
+ "constructs--alchemist": {
+  "type": "Constructs",
+  "height_cm": 168,
+  "name": "Chinese bomb-wright",
+  "archetype": "Alchemist"
+ },
+ "constructs--hexer": {
+  "type": "Constructs",
+  "height_cm": 200,
+  "name": "Tuning-fork automaton",
+  "archetype": "Hexer"
+ },
+ "constructs--area-damage-wizard": {
+  "type": "Constructs",
+  "height_cm": 120,
+  "name": "Flamer automaton",
+  "archetype": "Area Damage Wizard"
+ },
+ "constructs--single-target-wizard": {
+  "type": "Constructs",
+  "height_cm": 180,
+  "name": "Lens-eye walker",
+  "archetype": "Single Target Wizard"
+ },
+ "constructs--frontline-mage": {
+  "type": "Constructs",
+  "height_cm": 200,
+  "name": "Forge-blade armour",
+  "archetype": "Frontline Mage"
+ },
+ "constructs--support-mage": {
+  "type": "Constructs",
+  "height_cm": 195,
+  "name": "Orc key-winder",
+  "archetype": "Support Mage"
+ },
+ "constructs--witch": {
+  "type": "Constructs",
+  "height_cm": 190,
+  "name": "Rust-bringer",
+  "archetype": "Witch"
+ },
+ "constructs--paladin": {
+  "type": "Constructs",
+  "height_cm": 205,
+  "name": "Oath-bound armour",
+  "archetype": "Paladin"
+ },
+ "constructs--animal-master": {
+  "type": "Constructs",
+  "height_cm": 172,
+  "name": "Catkin spider-keeper",
+  "archetype": "Animal Master"
+ },
+ "cultists--guardian": {
+  "type": "Cultists",
+  "height_cm": 182,
+  "name": "Shut-eye shield-bearer",
+  "archetype": "Guardian"
+ },
+ "cultists--heavyweight": {
+  "type": "Cultists",
+  "height_cm": 192,
+  "name": "Masked cage-flail champion",
+  "archetype": "Heavyweight"
+ },
+ "cultists--rogue": {
+  "type": "Cultists",
+  "height_cm": 168,
+  "name": "Rite-knife sister",
+  "archetype": "Rogue"
+ },
+ "cultists--balanced-fighter": {
+  "type": "Cultists",
+  "height_cm": 178,
+  "name": "Chinese falchion acolyte",
+  "archetype": "Balanced Fighter"
+ },
+ "cultists--sniper": {
+  "type": "Cultists",
+  "height_cm": 172,
+  "name": "Wolfkin altar-gonner",
+  "archetype": "Sniper"
+ },
+ "cultists--shooter": {
+  "type": "Cultists",
+  "height_cm": 170,
+  "name": "Mediterranean sling-zealot",
+  "archetype": "Shooter"
+ },
+ "cultists--thrower": {
+  "type": "Cultists",
+  "height_cm": 195,
+  "name": "Orc hook-thrower",
+  "archetype": "Thrower"
+ },
+ "cultists--alchemist": {
+  "type": "Cultists",
+  "height_cm": 165,
+  "name": "Korean ichor-bearer",
+  "archetype": "Alchemist"
+ },
+ "cultists--hexer": {
+  "type": "Cultists",
+  "height_cm": 172,
+  "name": "Elf black-mirror hexer",
+  "archetype": "Hexer"
+ },
+ "cultists--area-damage-wizard": {
+  "type": "Cultists",
+  "height_cm": 200,
+  "name": "Winged horror",
+  "archetype": "Area Damage Wizard"
+ },
+ "cultists--single-target-wizard": {
+  "type": "Cultists",
+  "height_cm": 184,
+  "name": "Dragonkin iron-hand caller",
+  "archetype": "Single Target Wizard"
+ },
+ "cultists--frontline-mage": {
+  "type": "Cultists",
+  "height_cm": 170,
+  "name": "Catkin scythe-zealot",
+  "archetype": "Frontline Mage"
+ },
+ "cultists--support-mage": {
+  "type": "Cultists",
+  "height_cm": 180,
+  "name": "Nordic banner-elder",
+  "archetype": "Support Mage"
+ },
+ "cultists--witch": {
+  "type": "Cultists",
+  "height_cm": 190,
+  "name": "Horned shade",
+  "archetype": "Witch"
+ },
+ "cultists--paladin": {
+  "type": "Cultists",
+  "height_cm": 186,
+  "name": "Wolfkin eye-shield knight",
+  "archetype": "Paladin"
+ },
+ "cultists--animal-master": {
+  "type": "Cultists",
+  "height_cm": 170,
+  "name": "European beast-keeper",
+  "archetype": "Animal Master"
+ },
+ "demons--guardian": {
+  "type": "Demons",
+  "height_cm": 198,
+  "name": "Obsidian-shield demoness",
+  "archetype": "Guardian"
+ },
+ "demons--heavyweight": {
+  "type": "Demons",
+  "height_cm": 225,
+  "name": "Brute hammerer",
+  "archetype": "Heavyweight"
+ },
+ "demons--rogue": {
+  "type": "Demons",
+  "height_cm": 150,
+  "name": "Razor fiend",
+  "archetype": "Rogue"
+ },
+ "demons--balanced-fighter": {
+  "type": "Demons",
+  "height_cm": 205,
+  "name": "Hellgate legionnaire",
+  "archetype": "Balanced Fighter"
+ },
+ "demons--sniper": {
+  "type": "Demons",
+  "height_cm": 190,
+  "name": "Winged horn-bow huntress",
+  "archetype": "Sniper"
+ },
+ "demons--shooter": {
+  "type": "Demons",
+  "height_cm": 110,
+  "name": "Spine fiend",
+  "archetype": "Shooter"
+ },
+ "demons--thrower": {
+  "type": "Demons",
+  "height_cm": 215,
+  "name": "Brimstone hurler",
+  "archetype": "Thrower"
+ },
+ "demons--alchemist": {
+  "type": "Demons",
+  "height_cm": 110,
+  "name": "Flask imp",
+  "archetype": "Alchemist"
+ },
+ "demons--hexer": {
+  "type": "Demons",
+  "height_cm": 182,
+  "name": "European pact warlock",
+  "archetype": "Hexer"
+ },
+ "demons--area-damage-wizard": {
+  "type": "Demons",
+  "height_cm": 175,
+  "name": "Wolfkin brimstone warlock",
+  "archetype": "Area Damage Wizard"
+ },
+ "demons--single-target-wizard": {
+  "type": "Demons",
+  "height_cm": 190,
+  "name": "Ember-eyed incubus",
+  "archetype": "Single Target Wizard"
+ },
+ "demons--frontline-mage": {
+  "type": "Demons",
+  "height_cm": 196,
+  "name": "Hellblade demoness",
+  "archetype": "Frontline Mage"
+ },
+ "demons--support-mage": {
+  "type": "Demons",
+  "height_cm": 178,
+  "name": "Korean gong warlock",
+  "archetype": "Support Mage"
+ },
+ "demons--witch": {
+  "type": "Demons",
+  "height_cm": 178,
+  "name": "Heart-cage succubus",
+  "archetype": "Witch"
+ },
+ "demons--paladin": {
+  "type": "Demons",
+  "height_cm": 218,
+  "name": "Brass-oath brute",
+  "archetype": "Paladin"
+ },
+ "demons--animal-master": {
+  "type": "Demons",
+  "height_cm": 176,
+  "name": "Salamander-keeper succubus",
+  "archetype": "Animal Master"
+ },
+ "dragons--guardian": {
+  "type": "Dragons",
+  "height_cm": 180,
+  "name": "Bastion drake",
+  "archetype": "Guardian"
+ },
+ "dragons--heavyweight": {
+  "type": "Dragons",
+  "height_cm": 230,
+  "name": "Ram-horned war drake",
+  "archetype": "Heavyweight"
+ },
+ "dragons--rogue": {
+  "type": "Dragons",
+  "height_cm": 115,
+  "name": "Kobold tunnel-knife",
+  "archetype": "Rogue"
+ },
+ "dragons--balanced-fighter": {
+  "type": "Dragons",
+  "height_cm": 120,
+  "name": "Kobold brood-spear",
+  "archetype": "Balanced Fighter"
+ },
+ "dragons--sniper": {
+  "type": "Dragons",
+  "height_cm": 118,
+  "name": "Kobold dragon-gunner",
+  "archetype": "Sniper"
+ },
+ "dragons--shooter": {
+  "type": "Dragons",
+  "height_cm": 90,
+  "name": "Tar salamander",
+  "archetype": "Shooter"
+ },
+ "dragons--thrower": {
+  "type": "Dragons",
+  "height_cm": 185,
+  "name": "Dragonkin scale-hurler",
+  "archetype": "Thrower"
+ },
+ "dragons--alchemist": {
+  "type": "Dragons",
+  "height_cm": 115,
+  "name": "Kobold bile-potter",
+  "archetype": "Alchemist"
+ },
+ "dragons--hexer": {
+  "type": "Dragons",
+  "height_cm": 182,
+  "name": "Dragonkin dread-seer",
+  "archetype": "Hexer"
+ },
+ "dragons--area-damage-wizard": {
+  "type": "Dragons",
+  "height_cm": 270,
+  "name": "Red drake",
+  "archetype": "Area Damage Wizard"
+ },
+ "dragons--single-target-wizard": {
+  "type": "Dragons",
+  "height_cm": 112,
+  "name": "Kobold fang-caller",
+  "archetype": "Single Target Wizard"
+ },
+ "dragons--frontline-mage": {
+  "type": "Dragons",
+  "height_cm": 205,
+  "name": "Dragonkin fang-blade",
+  "archetype": "Frontline Mage"
+ },
+ "dragons--support-mage": {
+  "type": "Dragons",
+  "height_cm": 118,
+  "name": "Kobold bell-keeper",
+  "archetype": "Support Mage"
+ },
+ "dragons--witch": {
+  "type": "Dragons",
+  "height_cm": 110,
+  "name": "Kobold ash-witch",
+  "archetype": "Witch"
+ },
+ "dragons--paladin": {
+  "type": "Dragons",
+  "height_cm": 190,
+  "name": "Dragonkin wing-shield",
+  "archetype": "Paladin"
+ },
+ "dragons--animal-master": {
+  "type": "Dragons",
+  "height_cm": 120,
+  "name": "Kobold drake-goad",
+  "archetype": "Animal Master"
+ },
+ "eldritch--guardian": {
+  "type": "Eldritch",
+  "height_cm": 205,
+  "name": "Crab-shell deep one",
+  "archetype": "Guardian"
+ },
+ "eldritch--heavyweight": {
+  "type": "Eldritch",
+  "height_cm": 240,
+  "name": "Abyssal maul-horror",
+  "archetype": "Heavyweight"
+ },
+ "eldritch--rogue": {
+  "type": "Eldritch",
+  "height_cm": 176,
+  "name": "Eel-quick deep one",
+  "archetype": "Rogue"
+ },
+ "eldritch--balanced-fighter": {
+  "type": "Eldritch",
+  "height_cm": 182,
+  "name": "Coral-glaive deep one",
+  "archetype": "Balanced Fighter"
+ },
+ "eldritch--sniper": {
+  "type": "Eldritch",
+  "height_cm": 210,
+  "name": "Lure-stalker",
+  "archetype": "Sniper"
+ },
+ "eldritch--shooter": {
+  "type": "Eldritch",
+  "height_cm": 172,
+  "name": "Tooth-arrow deep one",
+  "archetype": "Shooter"
+ },
+ "eldritch--thrower": {
+  "type": "Eldritch",
+  "height_cm": 208,
+  "name": "Conch-hurling deep one",
+  "archetype": "Thrower"
+ },
+ "eldritch--alchemist": {
+  "type": "Eldritch",
+  "height_cm": 168,
+  "name": "Ink-flask seer",
+  "archetype": "Alchemist"
+ },
+ "eldritch--hexer": {
+  "type": "Eldritch",
+  "height_cm": 190,
+  "name": "Bell-drifter",
+  "archetype": "Hexer"
+ },
+ "eldritch--area-damage-wizard": {
+  "type": "Eldritch",
+  "height_cm": 178,
+  "name": "Abyss chantress",
+  "archetype": "Area Damage Wizard"
+ },
+ "eldritch--single-target-wizard": {
+  "type": "Eldritch",
+  "height_cm": 180,
+  "name": "Westerner star-gazer",
+  "archetype": "Single Target Wizard"
+ },
+ "eldritch--frontline-mage": {
+  "type": "Eldritch",
+  "height_cm": 198,
+  "name": "Glowfin brawler",
+  "archetype": "Frontline Mage"
+ },
+ "eldritch--support-mage": {
+  "type": "Eldritch",
+  "height_cm": 172,
+  "name": "Island bell-prophetess",
+  "archetype": "Support Mage"
+ },
+ "eldritch--witch": {
+  "type": "Eldritch",
+  "height_cm": 176,
+  "name": "Scrying-bowl prophetess",
+  "archetype": "Witch"
+ },
+ "eldritch--paladin": {
+  "type": "Eldritch",
+  "height_cm": 206,
+  "name": "Coral-knight deep one",
+  "archetype": "Paladin"
+ },
+ "eldritch--animal-master": {
+  "type": "Eldritch",
+  "height_cm": 190,
+  "name": "Eel-caller deep one",
+  "archetype": "Animal Master"
+ },
+ "ensorcelled-thralls--guardian": {
+  "type": "Ensorcelled thralls",
+  "height_cm": 192,
+  "name": "Orc buckled-shield thrall",
+  "archetype": "Guardian"
+ },
+ "ensorcelled-thralls--heavyweight": {
+  "type": "Ensorcelled thralls",
+  "height_cm": 188,
+  "name": "Nordic harnessed hammer",
+  "archetype": "Heavyweight"
+ },
+ "ensorcelled-thralls--rogue": {
+  "type": "Ensorcelled thralls",
+  "height_cm": 170,
+  "name": "Blindfolded knife thrall",
+  "archetype": "Rogue"
+ },
+ "ensorcelled-thralls--balanced-fighter": {
+  "type": "Ensorcelled thralls",
+  "height_cm": 178,
+  "name": "Japanese collared swordsman",
+  "archetype": "Balanced Fighter"
+ },
+ "ensorcelled-thralls--sniper": {
+  "type": "Ensorcelled thralls",
+  "height_cm": 172,
+  "name": "Wolfkin cuffed arbalest",
+  "archetype": "Sniper"
+ },
+ "ensorcelled-thralls--shooter": {
+  "type": "Ensorcelled thralls",
+  "height_cm": 182,
+  "name": "Islander chain-cuff crossbowman",
+  "archetype": "Shooter"
+ },
+ "ensorcelled-thralls--thrower": {
+  "type": "Ensorcelled thralls",
+  "height_cm": 170,
+  "name": "Desert collar-disc thrall",
+  "archetype": "Thrower"
+ },
+ "ensorcelled-thralls--alchemist": {
+  "type": "Ensorcelled thralls",
+  "height_cm": 180,
+  "name": "European philtre-monger",
+  "archetype": "Alchemist"
+ },
+ "ensorcelled-thralls--hexer": {
+  "type": "Ensorcelled thralls",
+  "height_cm": 176,
+  "name": "Korean pendulum mesmerist",
+  "archetype": "Hexer"
+ },
+ "ensorcelled-thralls--area-damage-wizard": {
+  "type": "Ensorcelled thralls",
+  "height_cm": 175,
+  "name": "Elf lyre siren",
+  "archetype": "Area Damage Wizard"
+ },
+ "ensorcelled-thralls--single-target-wizard": {
+  "type": "Ensorcelled thralls",
+  "height_cm": 183,
+  "name": "Catkin puppet-master",
+  "archetype": "Single Target Wizard"
+ },
+ "ensorcelled-thralls--frontline-mage": {
+  "type": "Ensorcelled thralls",
+  "height_cm": 190,
+  "name": "Orc chain-fist thrall",
+  "archetype": "Frontline Mage"
+ },
+ "ensorcelled-thralls--support-mage": {
+  "type": "Ensorcelled thralls",
+  "height_cm": 168,
+  "name": "Roman bell-mistress",
+  "archetype": "Support Mage"
+ },
+ "ensorcelled-thralls--witch": {
+  "type": "Ensorcelled thralls",
+  "height_cm": 170,
+  "name": "Japanese crop mistress",
+  "archetype": "Witch"
+ },
+ "ensorcelled-thralls--paladin": {
+  "type": "Ensorcelled thralls",
+  "height_cm": 184,
+  "name": "European thrall knight",
+  "archetype": "Paladin"
+ },
+ "gargoyles--guardian": {
+  "type": "Gargoyles",
+  "height_cm": 220,
+  "name": "Caryatid lintel-bearer",
+  "archetype": "Guardian"
+ },
+ "gargoyles--heavyweight": {
+  "type": "Gargoyles",
+  "height_cm": 220,
+  "name": "Millstone-fist gargoyle",
+  "archetype": "Heavyweight"
+ },
+ "gargoyles--rogue": {
+  "type": "Gargoyles",
+  "height_cm": 160,
+  "name": "Roof-runner gargoyle",
+  "archetype": "Rogue"
+ },
+ "gargoyles--balanced-fighter": {
+  "type": "Gargoyles",
+  "height_cm": 200,
+  "name": "Granite gargoyle warrior",
+  "archetype": "Balanced Fighter"
+ },
+ "gargoyles--sniper": {
+  "type": "Gargoyles",
+  "height_cm": 195,
+  "name": "Bronze huntress statue",
+  "archetype": "Sniper"
+ },
+ "gargoyles--shooter": {
+  "type": "Gargoyles",
+  "height_cm": 130,
+  "name": "Spout gargoyle",
+  "archetype": "Shooter"
+ },
+ "gargoyles--thrower": {
+  "type": "Gargoyles",
+  "height_cm": 180,
+  "name": "Masonry-hurler",
+  "archetype": "Thrower"
+ },
+ "gargoyles--alchemist": {
+  "type": "Gargoyles",
+  "height_cm": 95,
+  "name": "Quicklime gargoyle",
+  "archetype": "Alchemist"
+ },
+ "gargoyles--hexer": {
+  "type": "Gargoyles",
+  "height_cm": 160,
+  "name": "Veiled idol",
+  "archetype": "Hexer"
+ },
+ "gargoyles--area-damage-wizard": {
+  "type": "Gargoyles",
+  "height_cm": 190,
+  "name": "Gargoyle rune-caller",
+  "archetype": "Area Damage Wizard"
+ },
+ "gargoyles--single-target-wizard": {
+  "type": "Gargoyles",
+  "height_cm": 195,
+  "name": "Orb-bearer statue",
+  "archetype": "Single Target Wizard"
+ },
+ "gargoyles--frontline-mage": {
+  "type": "Gargoyles",
+  "height_cm": 205,
+  "name": "Rune-pick gargoyle",
+  "archetype": "Frontline Mage"
+ },
+ "gargoyles--support-mage": {
+  "type": "Gargoyles",
+  "height_cm": 150,
+  "name": "Weathervane gargoyle",
+  "archetype": "Support Mage"
+ },
+ "gargoyles--witch": {
+  "type": "Gargoyles",
+  "height_cm": 185,
+  "name": "Mourning statue",
+  "archetype": "Witch"
+ },
+ "gargoyles--paladin": {
+  "type": "Gargoyles",
+  "height_cm": 200,
+  "name": "Tomb effigy knight",
+  "archetype": "Paladin"
+ },
+ "gargoyles--animal-master": {
+  "type": "Gargoyles",
+  "height_cm": 190,
+  "name": "Gargoyle roost-mistress",
+  "archetype": "Animal Master"
+ },
+ "ghosts--guardian": {
+  "type": "Ghosts",
+  "height_cm": 186,
+  "name": "Battlefield shade",
+  "archetype": "Guardian"
+ },
+ "ghosts--heavyweight": {
+  "type": "Ghosts",
+  "height_cm": 220,
+  "name": "Gallows wraith",
+  "archetype": "Heavyweight"
+ },
+ "ghosts--rogue": {
+  "type": "Ghosts",
+  "height_cm": 180,
+  "name": "Hooded flicker-shade",
+  "archetype": "Rogue"
+ },
+ "ghosts--balanced-fighter": {
+  "type": "Ghosts",
+  "height_cm": 180,
+  "name": "Drowned boarder",
+  "archetype": "Balanced Fighter"
+ },
+ "ghosts--sniper": {
+  "type": "Ghosts",
+  "height_cm": 172,
+  "name": "Tower arbalester's ghost",
+  "archetype": "Sniper"
+ },
+ "ghosts--shooter": {
+  "type": "Ghosts",
+  "height_cm": 184,
+  "name": "Drowned deck-gunner",
+  "archetype": "Shooter"
+ },
+ "ghosts--thrower": {
+  "type": "Ghosts",
+  "height_cm": 105,
+  "name": "Poltergeist",
+  "archetype": "Thrower"
+ },
+ "ghosts--alchemist": {
+  "type": "Ghosts",
+  "height_cm": 170,
+  "name": "Dragonkin grave medium",
+  "archetype": "Alchemist"
+ },
+ "ghosts--hexer": {
+  "type": "Ghosts",
+  "height_cm": 190,
+  "name": "Chain-rattler wraith",
+  "archetype": "Hexer"
+ },
+ "ghosts--area-damage-wizard": {
+  "type": "Ghosts",
+  "height_cm": 185,
+  "name": "Wailing shade",
+  "archetype": "Area Damage Wizard"
+ },
+ "ghosts--single-target-wizard": {
+  "type": "Ghosts",
+  "height_cm": 178,
+  "name": "Chinese crystal-ball medium",
+  "archetype": "Single Target Wizard"
+ },
+ "ghosts--frontline-mage": {
+  "type": "Ghosts",
+  "height_cm": 174,
+  "name": "Ice-drowned revenant",
+  "archetype": "Frontline Mage"
+ },
+ "ghosts--support-mage": {
+  "type": "Ghosts",
+  "height_cm": 172,
+  "name": "Corpse-light bearer",
+  "archetype": "Support Mage"
+ },
+ "ghosts--witch": {
+  "type": "Ghosts",
+  "height_cm": 170,
+  "name": "Gallows witch",
+  "archetype": "Witch"
+ },
+ "ghosts--paladin": {
+  "type": "Ghosts",
+  "height_cm": 186,
+  "name": "Nordic possessed knight",
+  "archetype": "Paladin"
+ },
+ "ghosts--animal-master": {
+  "type": "Ghosts",
+  "height_cm": 176,
+  "name": "Elf possessed falconer",
+  "archetype": "Animal Master"
+ },
+ "greenskins--guardian": {
+  "type": "Greenskins",
+  "height_cm": 270,
+  "name": "Ogre plankwall",
+  "archetype": "Guardian"
+ },
+ "greenskins--heavyweight": {
+  "type": "Greenskins",
+  "height_cm": 205,
+  "name": "Orc bruiser",
+  "archetype": "Heavyweight"
+ },
+ "greenskins--rogue": {
+  "type": "Greenskins",
+  "height_cm": 135,
+  "name": "Goblin cutter",
+  "archetype": "Rogue"
+ },
+ "greenskins--balanced-fighter": {
+  "type": "Greenskins",
+  "height_cm": 200,
+  "name": "Orc raider",
+  "archetype": "Balanced Fighter"
+ },
+ "greenskins--sniper": {
+  "type": "Greenskins",
+  "height_cm": 135,
+  "name": "Goblin longshot",
+  "archetype": "Sniper"
+ },
+ "greenskins--shooter": {
+  "type": "Greenskins",
+  "height_cm": 130,
+  "name": "Goblin archer",
+  "archetype": "Shooter"
+ },
+ "greenskins--thrower": {
+  "type": "Greenskins",
+  "height_cm": 195,
+  "name": "Orc spearchucker",
+  "archetype": "Thrower"
+ },
+ "greenskins--alchemist": {
+  "type": "Greenskins",
+  "height_cm": 135,
+  "name": "Goblin bomber",
+  "archetype": "Alchemist"
+ },
+ "greenskins--hexer": {
+  "type": "Greenskins",
+  "height_cm": 130,
+  "name": "Goblin hexer",
+  "archetype": "Hexer"
+ },
+ "greenskins--area-damage-wizard": {
+  "type": "Greenskins",
+  "height_cm": 135,
+  "name": "Goblin storm-caller",
+  "archetype": "Area Damage Wizard"
+ },
+ "greenskins--single-target-wizard": {
+  "type": "Greenskins",
+  "height_cm": 130,
+  "name": "Goblin sparker",
+  "archetype": "Single Target Wizard"
+ },
+ "greenskins--frontline-mage": {
+  "type": "Greenskins",
+  "height_cm": 195,
+  "name": "Orc thunderfist",
+  "archetype": "Frontline Mage"
+ },
+ "greenskins--support-mage": {
+  "type": "Greenskins",
+  "height_cm": 135,
+  "name": "Goblin drummer",
+  "archetype": "Support Mage"
+ },
+ "greenskins--witch": {
+  "type": "Greenskins",
+  "height_cm": 130,
+  "name": "Goblin bone-witch",
+  "archetype": "Witch"
+ },
+ "greenskins--paladin": {
+  "type": "Greenskins",
+  "height_cm": 200,
+  "name": "Orc totem-guard",
+  "archetype": "Paladin"
+ },
+ "greenskins--animal-master": {
+  "type": "Greenskins",
+  "height_cm": 135,
+  "name": "Goblin snake-keeper",
+  "archetype": "Animal Master"
+ },
+ "inquisitors--guardian": {
+  "type": "Inquisitors",
+  "height_cm": 190,
+  "name": "Shield brother",
+  "archetype": "Guardian"
+ },
+ "inquisitors--heavyweight": {
+  "type": "Inquisitors",
+  "height_cm": 195,
+  "name": "Headsman flagellant",
+  "archetype": "Heavyweight"
+ },
+ "inquisitors--rogue": {
+  "type": "Inquisitors",
+  "height_cm": 175,
+  "name": "Witch-finder",
+  "archetype": "Rogue"
+ },
+ "inquisitors--balanced-fighter": {
+  "type": "Inquisitors",
+  "height_cm": 185,
+  "name": "Inquisition blade",
+  "archetype": "Balanced Fighter"
+ },
+ "inquisitors--sniper": {
+  "type": "Inquisitors",
+  "height_cm": 180,
+  "name": "Bolt warden",
+  "archetype": "Sniper"
+ },
+ "inquisitors--shooter": {
+  "type": "Inquisitors",
+  "height_cm": 175,
+  "name": "Silent crossbow sister",
+  "archetype": "Shooter"
+ },
+ "inquisitors--thrower": {
+  "type": "Inquisitors",
+  "height_cm": 190,
+  "name": "Javelin flagellant",
+  "archetype": "Thrower"
+ },
+ "inquisitors--alchemist": {
+  "type": "Inquisitors",
+  "height_cm": 180,
+  "name": "Holy water penitent",
+  "archetype": "Alchemist"
+ },
+ "inquisitors--hexer": {
+  "type": "Inquisitors",
+  "height_cm": 180,
+  "name": "Penitent chanter",
+  "archetype": "Hexer"
+ },
+ "inquisitors--area-damage-wizard": {
+  "type": "Inquisitors",
+  "height_cm": 185,
+  "name": "Pyre priest",
+  "archetype": "Area Damage Wizard"
+ },
+ "inquisitors--single-target-wizard": {
+  "type": "Inquisitors",
+  "height_cm": 180,
+  "name": "Elf lightbearer",
+  "archetype": "Single Target Wizard"
+ },
+ "inquisitors--frontline-mage": {
+  "type": "Inquisitors",
+  "height_cm": 195,
+  "name": "Orc burning blade",
+  "archetype": "Frontline Mage"
+ },
+ "inquisitors--support-mage": {
+  "type": "Inquisitors",
+  "height_cm": 175,
+  "name": "Choir sister",
+  "archetype": "Support Mage"
+ },
+ "inquisitors--witch": {
+  "type": "Inquisitors",
+  "height_cm": 185,
+  "name": "Brand-bearer",
+  "archetype": "Witch"
+ },
+ "inquisitors--paladin": {
+  "type": "Inquisitors",
+  "height_cm": 190,
+  "name": "Oathsworn",
+  "archetype": "Paladin"
+ },
+ "inquisitors--animal-master": {
+  "type": "Inquisitors",
+  "height_cm": 185,
+  "name": "Leopard warden",
+  "archetype": "Animal Master"
+ },
+ "insects--guardian": {
+  "type": "Insects",
+  "height_cm": 140,
+  "name": "Shieldback beetle",
+  "archetype": "Guardian"
+ },
+ "insects--heavyweight": {
+  "type": "Insects",
+  "height_cm": 210,
+  "name": "Infested beetle-brute",
+  "archetype": "Heavyweight"
+ },
+ "insects--rogue": {
+  "type": "Insects",
+  "height_cm": 180,
+  "name": "Reaper mantis",
+  "archetype": "Rogue"
+ },
+ "insects--balanced-fighter": {
+  "type": "Insects",
+  "height_cm": 150,
+  "name": "Ant soldier",
+  "archetype": "Balanced Fighter"
+ },
+ "insects--sniper": {
+  "type": "Insects",
+  "height_cm": 130,
+  "name": "Spine-tail scorpion",
+  "archetype": "Sniper"
+ },
+ "insects--shooter": {
+  "type": "Insects",
+  "height_cm": 120,
+  "name": "Needle wasp",
+  "archetype": "Shooter"
+ },
+ "insects--thrower": {
+  "type": "Insects",
+  "height_cm": 130,
+  "name": "Net-weaver spider",
+  "archetype": "Thrower"
+ },
+ "insects--alchemist": {
+  "type": "Insects",
+  "height_cm": 90,
+  "name": "Bombardier beetle",
+  "archetype": "Alchemist"
+ },
+ "insects--hexer": {
+  "type": "Insects",
+  "height_cm": 180,
+  "name": "Moth-winged seer",
+  "archetype": "Hexer"
+ },
+ "insects--area-damage-wizard": {
+  "type": "Insects",
+  "height_cm": 120,
+  "name": "Shrieking cicada",
+  "archetype": "Area Damage Wizard"
+ },
+ "insects--single-target-wizard": {
+  "type": "Insects",
+  "height_cm": 90,
+  "name": "Jewel jumper",
+  "archetype": "Single Target Wizard"
+ },
+ "insects--frontline-mage": {
+  "type": "Insects",
+  "height_cm": 195,
+  "name": "Arachne venom-blade",
+  "archetype": "Frontline Mage"
+ },
+ "insects--support-mage": {
+  "type": "Insects",
+  "height_cm": 185,
+  "name": "Hive-priest",
+  "archetype": "Support Mage"
+ },
+ "insects--witch": {
+  "type": "Insects",
+  "height_cm": 190,
+  "name": "Spindle witch",
+  "archetype": "Witch"
+ },
+ "insects--paladin": {
+  "type": "Insects",
+  "height_cm": 195,
+  "name": "Infested knight",
+  "archetype": "Paladin"
+ },
+ "insects--animal-master": {
+  "type": "Insects",
+  "height_cm": 205,
+  "name": "Brood-tender",
+  "archetype": "Animal Master"
+ },
+ "mermen--guardian": {
+  "type": "Mermen",
+  "height_cm": 140,
+  "name": "Shield-claw crab",
+  "archetype": "Guardian"
+ },
+ "mermen--heavyweight": {
+  "type": "Mermen",
+  "height_cm": 215,
+  "name": "Hammerhead anchor-swinger",
+  "archetype": "Heavyweight"
+ },
+ "mermen--rogue": {
+  "type": "Mermen",
+  "height_cm": 130,
+  "name": "Reef moray",
+  "archetype": "Rogue"
+ },
+ "mermen--balanced-fighter": {
+  "type": "Mermen",
+  "height_cm": 192,
+  "name": "Trident merman",
+  "archetype": "Balanced Fighter"
+ },
+ "mermen--sniper": {
+  "type": "Mermen",
+  "height_cm": 188,
+  "name": "Harpoon-gunner",
+  "archetype": "Sniper"
+ },
+ "mermen--shooter": {
+  "type": "Mermen",
+  "height_cm": 180,
+  "name": "Scorpionfish spiner",
+  "archetype": "Shooter"
+ },
+ "mermen--thrower": {
+  "type": "Mermen",
+  "height_cm": 190,
+  "name": "Net-and-spear merman",
+  "archetype": "Thrower"
+ },
+ "mermen--alchemist": {
+  "type": "Mermen",
+  "height_cm": 100,
+  "name": "Ink squid",
+  "archetype": "Alchemist"
+ },
+ "mermen--hexer": {
+  "type": "Mermen",
+  "height_cm": 130,
+  "name": "Lantern angler",
+  "archetype": "Hexer"
+ },
+ "mermen--area-damage-wizard": {
+  "type": "Mermen",
+  "height_cm": 170,
+  "name": "Man-o'-war",
+  "archetype": "Area Damage Wizard"
+ },
+ "mermen--single-target-wizard": {
+  "type": "Mermen",
+  "height_cm": 172,
+  "name": "Coral-wand mermaid",
+  "archetype": "Single Target Wizard"
+ },
+ "mermen--frontline-mage": {
+  "type": "Mermen",
+  "height_cm": 200,
+  "name": "Sawfin sharkman",
+  "archetype": "Frontline Mage"
+ },
+ "mermen--support-mage": {
+  "type": "Mermen",
+  "height_cm": 190,
+  "name": "Sharkskin drummer",
+  "archetype": "Support Mage"
+ },
+ "mermen--witch": {
+  "type": "Mermen",
+  "height_cm": 172,
+  "name": "Drowning witch",
+  "archetype": "Witch"
+ },
+ "mermen--paladin": {
+  "type": "Mermen",
+  "height_cm": 205,
+  "name": "Coral-shield sharkman",
+  "archetype": "Paladin"
+ },
+ "mermen--animal-master": {
+  "type": "Mermen",
+  "height_cm": 205,
+  "name": "Crab-keeper sharkman",
+  "archetype": "Animal Master"
+ },
+ "plants--guardian": {
+  "type": "Plants",
+  "height_cm": 190,
+  "name": "Briar wall",
+  "archetype": "Guardian"
+ },
+ "plants--heavyweight": {
+  "type": "Plants",
+  "height_cm": 215,
+  "name": "Rootbound mauler",
+  "archetype": "Heavyweight"
+ },
+ "plants--rogue": {
+  "type": "Plants",
+  "height_cm": 160,
+  "name": "Briar stalker",
+  "archetype": "Rogue"
+ },
+ "plants--balanced-fighter": {
+  "type": "Plants",
+  "height_cm": 198,
+  "name": "Ironwood warden",
+  "archetype": "Balanced Fighter"
+ },
+ "plants--sniper": {
+  "type": "Plants",
+  "height_cm": 170,
+  "name": "Seed-cannon pod",
+  "archetype": "Sniper"
+ },
+ "plants--shooter": {
+  "type": "Plants",
+  "height_cm": 175,
+  "name": "Whip-vine",
+  "archetype": "Shooter"
+ },
+ "plants--thrower": {
+  "type": "Plants",
+  "height_cm": 205,
+  "name": "Burr-hurler",
+  "archetype": "Thrower"
+ },
+ "plants--alchemist": {
+  "type": "Plants",
+  "height_cm": 95,
+  "name": "Spore puffball",
+  "archetype": "Alchemist"
+ },
+ "plants--hexer": {
+  "type": "Plants",
+  "height_cm": 188,
+  "name": "Elf rootbinder druid",
+  "archetype": "Hexer"
+ },
+ "plants--area-damage-wizard": {
+  "type": "Plants",
+  "height_cm": 160,
+  "name": "Spore bloom",
+  "archetype": "Area Damage Wizard"
+ },
+ "plants--single-target-wizard": {
+  "type": "Plants",
+  "height_cm": 178,
+  "name": "Thornwand dryad",
+  "archetype": "Single Target Wizard"
+ },
+ "plants--frontline-mage": {
+  "type": "Plants",
+  "height_cm": 200,
+  "name": "Thorn-spear dryad",
+  "archetype": "Frontline Mage"
+ },
+ "plants--support-mage": {
+  "type": "Plants",
+  "height_cm": 166,
+  "name": "Chinese blossom druid",
+  "archetype": "Support Mage"
+ },
+ "plants--witch": {
+  "type": "Plants",
+  "height_cm": 176,
+  "name": "Nightshade dryad",
+  "archetype": "Witch"
+ },
+ "plants--paladin": {
+  "type": "Plants",
+  "height_cm": 195,
+  "name": "Barkshield warden",
+  "archetype": "Paladin"
+ },
+ "plants--animal-master": {
+  "type": "Plants",
+  "height_cm": 184,
+  "name": "Tribal flytrap keeper",
+  "archetype": "Animal Master"
+ },
+ "skeletons--guardian": {
+  "type": "Skeletons",
+  "height_cm": 185,
+  "name": "Legion shield skeleton",
+  "archetype": "Guardian"
+ },
+ "skeletons--heavyweight": {
+  "type": "Skeletons",
+  "height_cm": 200,
+  "name": "Rusted dreadknight",
+  "archetype": "Heavyweight"
+ },
+ "skeletons--rogue": {
+  "type": "Skeletons",
+  "height_cm": 182,
+  "name": "Bone gladiator",
+  "archetype": "Rogue"
+ },
+ "skeletons--balanced-fighter": {
+  "type": "Skeletons",
+  "height_cm": 180,
+  "name": "Lacquer-armoured skeleton",
+  "archetype": "Balanced Fighter"
+ },
+ "skeletons--sniper": {
+  "type": "Skeletons",
+  "height_cm": 182,
+  "name": "Arquebusier skeleton",
+  "archetype": "Sniper"
+ },
+ "skeletons--shooter": {
+  "type": "Skeletons",
+  "height_cm": 178,
+  "name": "Bone archer",
+  "archetype": "Shooter"
+ },
+ "skeletons--thrower": {
+  "type": "Skeletons",
+  "height_cm": 184,
+  "name": "Tomb ring-guard",
+  "archetype": "Thrower"
+ },
+ "skeletons--alchemist": {
+  "type": "Skeletons",
+  "height_cm": 172,
+  "name": "Desert embalmer",
+  "archetype": "Alchemist"
+ },
+ "skeletons--hexer": {
+  "type": "Skeletons",
+  "height_cm": 185,
+  "name": "Elf skull-bearer",
+  "archetype": "Hexer"
+ },
+ "skeletons--area-damage-wizard": {
+  "type": "Skeletons",
+  "height_cm": 180,
+  "name": "Urn-bearer skeleton",
+  "archetype": "Area Damage Wizard"
+ },
+ "skeletons--single-target-wizard": {
+  "type": "Skeletons",
+  "height_cm": 190,
+  "name": "Bone serpent",
+  "archetype": "Single Target Wizard"
+ },
+ "skeletons--frontline-mage": {
+  "type": "Skeletons",
+  "height_cm": 188,
+  "name": "Skull-flail skeleton",
+  "archetype": "Frontline Mage"
+ },
+ "skeletons--support-mage": {
+  "type": "Skeletons",
+  "height_cm": 182,
+  "name": "Barrow horn-blower",
+  "archetype": "Support Mage"
+ },
+ "skeletons--witch": {
+  "type": "Skeletons",
+  "height_cm": 110,
+  "name": "Veiled skeleton witch",
+  "archetype": "Witch"
+ },
+ "skeletons--paladin": {
+  "type": "Skeletons",
+  "height_cm": 190,
+  "name": "Death-knight skeleton",
+  "archetype": "Paladin"
+ },
+ "skeletons--animal-master": {
+  "type": "Skeletons",
+  "height_cm": 196,
+  "name": "Orc bone-priest",
+  "archetype": "Animal Master"
+ },
+ "slavers--guardian": {
+  "type": "Slavers",
+  "height_cm": 200,
+  "name": "Pen-guard",
+  "archetype": "Guardian"
+ },
+ "slavers--heavyweight": {
+  "type": "Slavers",
+  "height_cm": 198,
+  "name": "Ball-and-chain thrall",
+  "archetype": "Heavyweight"
+ },
+ "slavers--rogue": {
+  "type": "Slavers",
+  "height_cm": 168,
+  "name": "Sickle snatcher",
+  "archetype": "Rogue"
+ },
+ "slavers--balanced-fighter": {
+  "type": "Slavers",
+  "height_cm": 188,
+  "name": "Collared cleaver",
+  "archetype": "Balanced Fighter"
+ },
+ "slavers--sniper": {
+  "type": "Slavers",
+  "height_cm": 184,
+  "name": "Harpoon-bow taker",
+  "archetype": "Sniper"
+ },
+ "slavers--shooter": {
+  "type": "Slavers",
+  "height_cm": 170,
+  "name": "Sleep-bolt taker",
+  "archetype": "Shooter"
+ },
+ "slavers--thrower": {
+  "type": "Slavers",
+  "height_cm": 194,
+  "name": "Net-thrower",
+  "archetype": "Thrower"
+ },
+ "slavers--alchemist": {
+  "type": "Slavers",
+  "height_cm": 176,
+  "name": "Stupor brewer",
+  "archetype": "Alchemist"
+ },
+ "slavers--hexer": {
+  "type": "Slavers",
+  "height_cm": 178,
+  "name": "Chain binder",
+  "archetype": "Hexer"
+ },
+ "slavers--area-damage-wizard": {
+  "type": "Slavers",
+  "height_cm": 180,
+  "name": "Collared war-mage",
+  "archetype": "Area Damage Wizard"
+ },
+ "slavers--single-target-wizard": {
+  "type": "Slavers",
+  "height_cm": 172,
+  "name": "Collar-caster",
+  "archetype": "Single Target Wizard"
+ },
+ "slavers--frontline-mage": {
+  "type": "Slavers",
+  "height_cm": 182,
+  "name": "Pit-brawler thrall",
+  "archetype": "Frontline Mage"
+ },
+ "slavers--support-mage": {
+  "type": "Slavers",
+  "height_cm": 186,
+  "name": "Pace drummer",
+  "archetype": "Support Mage"
+ },
+ "slavers--witch": {
+  "type": "Slavers",
+  "height_cm": 172,
+  "name": "Whip-witch",
+  "archetype": "Witch"
+ },
+ "slavers--paladin": {
+  "type": "Slavers",
+  "height_cm": 186,
+  "name": "Shield-thrall",
+  "archetype": "Paladin"
+ },
+ "slavers--animal-master": {
+  "type": "Slavers",
+  "height_cm": 178,
+  "name": "Lizard-keeper",
+  "archetype": "Animal Master"
+ },
+ "slimes--guardian": {
+  "type": "Slimes",
+  "height_cm": 150,
+  "name": "Wall jelly",
+  "archetype": "Guardian"
+ },
+ "slimes--heavyweight": {
+  "type": "Slimes",
+  "height_cm": 210,
+  "name": "Lead-slime brute",
+  "archetype": "Heavyweight"
+ },
+ "slimes--rogue": {
+  "type": "Slimes",
+  "height_cm": 110,
+  "name": "Slime-ridden wolf",
+  "archetype": "Rogue"
+ },
+ "slimes--balanced-fighter": {
+  "type": "Slimes",
+  "height_cm": 175,
+  "name": "Slime-filled soldier",
+  "archetype": "Balanced Fighter"
+ },
+ "slimes--sniper": {
+  "type": "Slimes",
+  "height_cm": 95,
+  "name": "Amber spitter",
+  "archetype": "Sniper"
+ },
+ "slimes--shooter": {
+  "type": "Slimes",
+  "height_cm": 90,
+  "name": "Spout ooze",
+  "archetype": "Shooter"
+ },
+ "slimes--thrower": {
+  "type": "Slimes",
+  "height_cm": 130,
+  "name": "Glob lobber",
+  "archetype": "Thrower"
+ },
+ "slimes--alchemist": {
+  "type": "Slimes",
+  "height_cm": 175,
+  "name": "Jelly brewer",
+  "archetype": "Alchemist"
+ },
+ "slimes--hexer": {
+  "type": "Slimes",
+  "height_cm": 145,
+  "name": "Hooded jelly",
+  "archetype": "Hexer"
+ },
+ "slimes--area-damage-wizard": {
+  "type": "Slimes",
+  "height_cm": 130,
+  "name": "Acid geyser",
+  "archetype": "Area Damage Wizard"
+ },
+ "slimes--single-target-wizard": {
+  "type": "Slimes",
+  "height_cm": 110,
+  "name": "Glow jelly",
+  "archetype": "Single Target Wizard"
+ },
+ "slimes--frontline-mage": {
+  "type": "Slimes",
+  "height_cm": 190,
+  "name": "Acid-blade slime",
+  "archetype": "Frontline Mage"
+ },
+ "slimes--support-mage": {
+  "type": "Slimes",
+  "height_cm": 90,
+  "name": "Rose bud slime",
+  "archetype": "Support Mage"
+ },
+ "slimes--witch": {
+  "type": "Slimes",
+  "height_cm": 140,
+  "name": "Rot-stump slime",
+  "archetype": "Witch"
+ },
+ "slimes--paladin": {
+  "type": "Slimes",
+  "height_cm": 185,
+  "name": "Amber-filled knight",
+  "archetype": "Paladin"
+ },
+ "slimes--animal-master": {
+  "type": "Slimes",
+  "height_cm": 100,
+  "name": "Spawn-flinger",
+  "archetype": "Animal Master"
+ },
+ "soldiers--guardian": {
+  "type": "Soldiers",
+  "height_cm": 192,
+  "name": "Line shieldman",
+  "archetype": "Guardian"
+ },
+ "soldiers--heavyweight": {
+  "type": "Soldiers",
+  "height_cm": 194,
+  "name": "Knight poleaxer",
+  "archetype": "Heavyweight"
+ },
+ "soldiers--rogue": {
+  "type": "Soldiers",
+  "height_cm": 178,
+  "name": "Army skirmisher",
+  "archetype": "Rogue"
+ },
+ "soldiers--balanced-fighter": {
+  "type": "Soldiers",
+  "height_cm": 186,
+  "name": "Halberd sergeant",
+  "archetype": "Balanced Fighter"
+ },
+ "soldiers--sniper": {
+  "type": "Soldiers",
+  "height_cm": 200,
+  "name": "Walking scorpion",
+  "archetype": "Sniper"
+ },
+ "soldiers--shooter": {
+  "type": "Soldiers",
+  "height_cm": 172,
+  "name": "Line carbineer",
+  "archetype": "Shooter"
+ },
+ "soldiers--thrower": {
+  "type": "Soldiers",
+  "height_cm": 170,
+  "name": "Dart thrower",
+  "archetype": "Thrower"
+ },
+ "soldiers--alchemist": {
+  "type": "Soldiers",
+  "height_cm": 182,
+  "name": "Grenadier",
+  "archetype": "Alchemist"
+ },
+ "soldiers--hexer": {
+  "type": "Soldiers",
+  "height_cm": 180,
+  "name": "Field battle-magus",
+  "archetype": "Hexer"
+ },
+ "soldiers--area-damage-wizard": {
+  "type": "Soldiers",
+  "height_cm": 196,
+  "name": "Battery mage",
+  "archetype": "Area Damage Wizard"
+ },
+ "soldiers--single-target-wizard": {
+  "type": "Soldiers",
+  "height_cm": 172,
+  "name": "Line wand-officer",
+  "archetype": "Single Target Wizard"
+ },
+ "soldiers--frontline-mage": {
+  "type": "Soldiers",
+  "height_cm": 178,
+  "name": "Spellblade knight",
+  "archetype": "Frontline Mage"
+ },
+ "soldiers--support-mage": {
+  "type": "Soldiers",
+  "height_cm": 170,
+  "name": "Pennant-bearer",
+  "archetype": "Support Mage"
+ },
+ "soldiers--witch": {
+  "type": "Soldiers",
+  "height_cm": 184,
+  "name": "Provost's curse-scribe",
+  "archetype": "Witch"
+ },
+ "soldiers--paladin": {
+  "type": "Soldiers",
+  "height_cm": 180,
+  "name": "Knight of the Realm",
+  "archetype": "Paladin"
+ },
+ "soldiers--animal-master": {
+  "type": "Soldiers",
+  "height_cm": 190,
+  "name": "Army eagle-handler",
+  "archetype": "Animal Master"
+ },
+ "spirits--guardian": {
+  "type": "Spirits",
+  "height_cm": 198,
+  "name": "Ancestor shield-warden",
+  "archetype": "Guardian"
+ },
+ "spirits--heavyweight": {
+  "type": "Spirits",
+  "height_cm": 230,
+  "name": "Mossback aurochs spirit",
+  "archetype": "Heavyweight"
+ },
+ "spirits--rogue": {
+  "type": "Spirits",
+  "height_cm": 150,
+  "name": "Lynx spirit",
+  "archetype": "Rogue"
+ },
+ "spirits--balanced-fighter": {
+  "type": "Spirits",
+  "height_cm": 192,
+  "name": "Ancestor leaf-sword warrior",
+  "archetype": "Balanced Fighter"
+ },
+ "spirits--sniper": {
+  "type": "Spirits",
+  "height_cm": 178,
+  "name": "Ancestor stone-slinger",
+  "archetype": "Sniper"
+ },
+ "spirits--shooter": {
+  "type": "Spirits",
+  "height_cm": 100,
+  "name": "Thorn sprite",
+  "archetype": "Shooter"
+ },
+ "spirits--thrower": {
+  "type": "Spirits",
+  "height_cm": 180,
+  "name": "Ancestor boomerang-runner",
+  "archetype": "Thrower"
+ },
+ "spirits--alchemist": {
+  "type": "Spirits",
+  "height_cm": 180,
+  "name": "Mature spore druid",
+  "archetype": "Alchemist"
+ },
+ "spirits--hexer": {
+  "type": "Spirits",
+  "height_cm": 110,
+  "name": "Moth spirit",
+  "archetype": "Hexer"
+ },
+ "spirits--area-damage-wizard": {
+  "type": "Spirits",
+  "height_cm": 215,
+  "name": "Leshy",
+  "archetype": "Area Damage Wizard"
+ },
+ "spirits--single-target-wizard": {
+  "type": "Spirits",
+  "height_cm": 176,
+  "name": "Elf birch-wand druid",
+  "archetype": "Single Target Wizard"
+ },
+ "spirits--frontline-mage": {
+  "type": "Spirits",
+  "height_cm": 195,
+  "name": "Ancestor jade-spear warrior",
+  "archetype": "Frontline Mage"
+ },
+ "spirits--support-mage": {
+  "type": "Spirits",
+  "height_cm": 172,
+  "name": "Catkin totem shaman",
+  "archetype": "Support Mage"
+ },
+ "spirits--witch": {
+  "type": "Spirits",
+  "height_cm": 165,
+  "name": "Crow-mother spirit",
+  "archetype": "Witch"
+ },
+ "spirits--paladin": {
+  "type": "Spirits",
+  "height_cm": 194,
+  "name": "Ancestor oath-guard",
+  "archetype": "Paladin"
+ },
+ "spirits--animal-master": {
+  "type": "Spirits",
+  "height_cm": 186,
+  "name": "Wolfkin bear-shaman",
+  "archetype": "Animal Master"
+ },
+ "tribesmen--guardian": {
+  "type": "Tribesmen",
+  "height_cm": 188,
+  "name": "Islander shell-shield",
+  "archetype": "Guardian"
+ },
+ "tribesmen--heavyweight": {
+  "type": "Tribesmen",
+  "height_cm": 160,
+  "name": "War boar",
+  "archetype": "Heavyweight"
+ },
+ "tribesmen--rogue": {
+  "type": "Tribesmen",
+  "height_cm": 130,
+  "name": "Painted sabre-cat",
+  "archetype": "Rogue"
+ },
+ "tribesmen--balanced-fighter": {
+  "type": "Tribesmen",
+  "height_cm": 194,
+  "name": "Orc obsidian clubman",
+  "archetype": "Balanced Fighter"
+ },
+ "tribesmen--sniper": {
+  "type": "Tribesmen",
+  "height_cm": 178,
+  "name": "Elf long-tube hunter",
+  "archetype": "Sniper"
+ },
+ "tribesmen--shooter": {
+  "type": "Tribesmen",
+  "height_cm": 186,
+  "name": "Catkin horn-bow raider",
+  "archetype": "Shooter"
+ },
+ "tribesmen--thrower": {
+  "type": "Tribesmen",
+  "height_cm": 174,
+  "name": "Javelin runner",
+  "archetype": "Thrower"
+ },
+ "tribesmen--alchemist": {
+  "type": "Tribesmen",
+  "height_cm": 172,
+  "name": "Wolfkin venom-gourd thrower",
+  "archetype": "Alchemist"
+ },
+ "tribesmen--hexer": {
+  "type": "Tribesmen",
+  "height_cm": 178,
+  "name": "Woad bone-doll shaman",
+  "archetype": "Hexer"
+ },
+ "tribesmen--area-damage-wizard": {
+  "type": "Tribesmen",
+  "height_cm": 178,
+  "name": "Dragonkin bullroarer caller",
+  "archetype": "Area Damage Wizard"
+ },
+ "tribesmen--single-target-wizard": {
+  "type": "Tribesmen",
+  "height_cm": 190,
+  "name": "Wolfkin antler caller",
+  "archetype": "Single Target Wizard"
+ },
+ "tribesmen--frontline-mage": {
+  "type": "Tribesmen",
+  "height_cm": 189,
+  "name": "Nordic spirit-fist brawler",
+  "archetype": "Frontline Mage"
+ },
+ "tribesmen--support-mage": {
+  "type": "Tribesmen",
+  "height_cm": 184,
+  "name": "Desert war drummer",
+  "archetype": "Support Mage"
+ },
+ "tribesmen--witch": {
+  "type": "Tribesmen",
+  "height_cm": 176,
+  "name": "Orc rattle-witch",
+  "archetype": "Witch"
+ },
+ "tribesmen--paladin": {
+  "type": "Tribesmen",
+  "height_cm": 170,
+  "name": "Catkin hide-shield guard",
+  "archetype": "Paladin"
+ },
+ "tribesmen--animal-master": {
+  "type": "Tribesmen",
+  "height_cm": 170,
+  "name": "Eagle-caller",
+  "archetype": "Animal Master"
+ },
+ "vampires--guardian": {
+  "type": "Vampires",
+  "height_cm": 186,
+  "name": "European house-guard thrall",
+  "archetype": "Guardian"
+ },
+ "vampires--heavyweight": {
+  "type": "Vampires",
+  "height_cm": 220,
+  "name": "Werewolf",
+  "archetype": "Heavyweight"
+ },
+ "vampires--rogue": {
+  "type": "Vampires",
+  "height_cm": 140,
+  "name": "Giant vampire bat",
+  "archetype": "Rogue"
+ },
+ "vampires--balanced-fighter": {
+  "type": "Vampires",
+  "height_cm": 168,
+  "name": "Catkin bitten maid-at-arms",
+  "archetype": "Balanced Fighter"
+ },
+ "vampires--sniper": {
+  "type": "Vampires",
+  "height_cm": 174,
+  "name": "Slavic gamekeeper thrall",
+  "archetype": "Sniper"
+ },
+ "vampires--shooter": {
+  "type": "Vampires",
+  "height_cm": 165,
+  "name": "Chinese pocket-pistol thrall",
+  "archetype": "Shooter"
+ },
+ "vampires--thrower": {
+  "type": "Vampires",
+  "height_cm": 192,
+  "name": "Orc groundskeeper thrall",
+  "archetype": "Thrower"
+ },
+ "vampires--alchemist": {
+  "type": "Vampires",
+  "height_cm": 168,
+  "name": "Mediterranean apothecary thrall",
+  "archetype": "Alchemist"
+ },
+ "vampires--hexer": {
+  "type": "Vampires",
+  "height_cm": 95,
+  "name": "Pale screech-bat",
+  "archetype": "Hexer"
+ },
+ "vampires--area-damage-wizard": {
+  "type": "Vampires",
+  "height_cm": 160,
+  "name": "Belfry bat",
+  "archetype": "Area Damage Wizard"
+ },
+ "vampires--single-target-wizard": {
+  "type": "Vampires",
+  "height_cm": 182,
+  "name": "Ruby-wand vampire",
+  "archetype": "Single Target Wizard"
+ },
+ "vampires--frontline-mage": {
+  "type": "Vampires",
+  "height_cm": 192,
+  "name": "Dragonkin blood-sworn glaive",
+  "archetype": "Frontline Mage"
+ },
+ "vampires--support-mage": {
+  "type": "Vampires",
+  "height_cm": 182,
+  "name": "Elf thrall violinist",
+  "archetype": "Support Mage"
+ },
+ "vampires--paladin": {
+  "type": "Vampires",
+  "height_cm": 186,
+  "name": "Roman blood-oath knight",
+  "archetype": "Paladin"
+ },
+ "vampires--animal-master": {
+  "type": "Vampires",
+  "height_cm": 170,
+  "name": "Bat-keeper countess",
+  "archetype": "Animal Master"
+ },
+ "ensorcelled-thralls--animal-master": {
+  "type": "Ensorcelled thralls",
+  "height_cm": 172,
+  "name": "Elf brute-charmer",
+  "archetype": "Animal Master"
+ },
+ "vampires--witch": {
+  "type": "Vampires",
+  "height_cm": 175,
+  "name": "Black-rose vampire",
+  "archetype": "Witch"
  }
 }

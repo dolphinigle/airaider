@@ -1,1 +1,1446 @@
-{}
+{
+ "bandits--alchemist": {
+  "type": "Bandits",
+  "cm": 170
+ },
+ "bandits--animal-master": {
+  "type": "Bandits",
+  "cm": 190
+ },
+ "bandits--area-damage-wizard": {
+  "type": "Bandits",
+  "cm": 174
+ },
+ "bandits--balanced-fighter": {
+  "type": "Bandits",
+  "cm": 186
+ },
+ "bandits--frontline-mage": {
+  "type": "Bandits",
+  "cm": 176
+ },
+ "bandits--guardian": {
+  "type": "Bandits",
+  "cm": 196
+ },
+ "bandits--heavyweight": {
+  "type": "Bandits",
+  "cm": 182
+ },
+ "bandits--hexer": {
+  "type": "Bandits",
+  "cm": 176
+ },
+ "bandits--paladin": {
+  "type": "Bandits",
+  "cm": 186
+ },
+ "bandits--rogue": {
+  "type": "Bandits",
+  "cm": 168
+ },
+ "bandits--shooter": {
+  "type": "Bandits",
+  "cm": 172
+ },
+ "bandits--single-target-wizard": {
+  "type": "Bandits",
+  "cm": 192
+ },
+ "bandits--sniper": {
+  "type": "Bandits",
+  "cm": 178
+ },
+ "bandits--support-mage": {
+  "type": "Bandits",
+  "cm": 188
+ },
+ "bandits--thrower": {
+  "type": "Bandits",
+  "cm": 172
+ },
+ "bandits--witch": {
+  "type": "Bandits",
+  "cm": 170
+ },
+ "beasts--alchemist": {
+  "type": "Beasts",
+  "cm": 172
+ },
+ "beasts--animal-master": {
+  "type": "Beasts",
+  "cm": 176
+ },
+ "beasts--area-damage-wizard": {
+  "type": "Beasts",
+  "cm": 200
+ },
+ "beasts--balanced-fighter": {
+  "type": "Beasts",
+  "cm": 205,
+  "scale": 1.025
+ },
+ "beasts--frontline-mage": {
+  "type": "Beasts",
+  "cm": 200
+ },
+ "beasts--guardian": {
+  "type": "Beasts",
+  "cm": 130
+ },
+ "beasts--heavyweight": {
+  "type": "Beasts",
+  "cm": 250,
+  "scale": 1.25
+ },
+ "beasts--hexer": {
+  "type": "Beasts",
+  "cm": 115
+ },
+ "beasts--paladin": {
+  "type": "Beasts",
+  "cm": 150
+ },
+ "beasts--rogue": {
+  "type": "Beasts",
+  "cm": 140
+ },
+ "beasts--shooter": {
+  "type": "Beasts",
+  "cm": 95
+ },
+ "beasts--single-target-wizard": {
+  "type": "Beasts",
+  "cm": 105
+ },
+ "beasts--sniper": {
+  "type": "Beasts",
+  "cm": 186
+ },
+ "beasts--support-mage": {
+  "type": "Beasts",
+  "cm": 230,
+  "scale": 1.15
+ },
+ "beasts--thrower": {
+  "type": "Beasts",
+  "cm": 215,
+  "scale": 1.075
+ },
+ "beasts--witch": {
+  "type": "Beasts",
+  "cm": 90
+ },
+ "constructs--alchemist": {
+  "type": "Constructs",
+  "cm": 168
+ },
+ "constructs--animal-master": {
+  "type": "Constructs",
+  "cm": 172
+ },
+ "constructs--area-damage-wizard": {
+  "type": "Constructs",
+  "cm": 120
+ },
+ "constructs--balanced-fighter": {
+  "type": "Constructs",
+  "cm": 195
+ },
+ "constructs--frontline-mage": {
+  "type": "Constructs",
+  "cm": 200
+ },
+ "constructs--guardian": {
+  "type": "Constructs",
+  "cm": 210,
+  "scale": 1.05
+ },
+ "constructs--heavyweight": {
+  "type": "Constructs",
+  "cm": 230,
+  "scale": 1.15
+ },
+ "constructs--hexer": {
+  "type": "Constructs",
+  "cm": 200
+ },
+ "constructs--paladin": {
+  "type": "Constructs",
+  "cm": 205,
+  "scale": 1.025
+ },
+ "constructs--rogue": {
+  "type": "Constructs",
+  "cm": 180
+ },
+ "constructs--shooter": {
+  "type": "Constructs",
+  "cm": 100
+ },
+ "constructs--single-target-wizard": {
+  "type": "Constructs",
+  "cm": 180
+ },
+ "constructs--sniper": {
+  "type": "Constructs",
+  "cm": 170
+ },
+ "constructs--support-mage": {
+  "type": "Constructs",
+  "cm": 195
+ },
+ "constructs--thrower": {
+  "type": "Constructs",
+  "cm": 190
+ },
+ "constructs--witch": {
+  "type": "Constructs",
+  "cm": 190
+ },
+ "cultists--alchemist": {
+  "type": "Cultists",
+  "cm": 165
+ },
+ "cultists--animal-master": {
+  "type": "Cultists",
+  "cm": 170
+ },
+ "cultists--area-damage-wizard": {
+  "type": "Cultists",
+  "cm": 200
+ },
+ "cultists--balanced-fighter": {
+  "type": "Cultists",
+  "cm": 178
+ },
+ "cultists--frontline-mage": {
+  "type": "Cultists",
+  "cm": 170
+ },
+ "cultists--guardian": {
+  "type": "Cultists",
+  "cm": 182
+ },
+ "cultists--heavyweight": {
+  "type": "Cultists",
+  "cm": 192
+ },
+ "cultists--hexer": {
+  "type": "Cultists",
+  "cm": 172
+ },
+ "cultists--paladin": {
+  "type": "Cultists",
+  "cm": 186
+ },
+ "cultists--rogue": {
+  "type": "Cultists",
+  "cm": 168
+ },
+ "cultists--shooter": {
+  "type": "Cultists",
+  "cm": 170
+ },
+ "cultists--single-target-wizard": {
+  "type": "Cultists",
+  "cm": 184
+ },
+ "cultists--sniper": {
+  "type": "Cultists",
+  "cm": 172
+ },
+ "cultists--support-mage": {
+  "type": "Cultists",
+  "cm": 180
+ },
+ "cultists--thrower": {
+  "type": "Cultists",
+  "cm": 195
+ },
+ "cultists--witch": {
+  "type": "Cultists",
+  "cm": 190
+ },
+ "demons--alchemist": {
+  "type": "Demons",
+  "cm": 110
+ },
+ "demons--animal-master": {
+  "type": "Demons",
+  "cm": 176
+ },
+ "demons--area-damage-wizard": {
+  "type": "Demons",
+  "cm": 175
+ },
+ "demons--balanced-fighter": {
+  "type": "Demons",
+  "cm": 205,
+  "scale": 1.025
+ },
+ "demons--frontline-mage": {
+  "type": "Demons",
+  "cm": 196
+ },
+ "demons--guardian": {
+  "type": "Demons",
+  "cm": 198
+ },
+ "demons--heavyweight": {
+  "type": "Demons",
+  "cm": 225,
+  "scale": 1.125
+ },
+ "demons--hexer": {
+  "type": "Demons",
+  "cm": 182
+ },
+ "demons--paladin": {
+  "type": "Demons",
+  "cm": 218,
+  "scale": 1.09
+ },
+ "demons--rogue": {
+  "type": "Demons",
+  "cm": 150
+ },
+ "demons--shooter": {
+  "type": "Demons",
+  "cm": 110
+ },
+ "demons--single-target-wizard": {
+  "type": "Demons",
+  "cm": 190
+ },
+ "demons--sniper": {
+  "type": "Demons",
+  "cm": 190
+ },
+ "demons--support-mage": {
+  "type": "Demons",
+  "cm": 178
+ },
+ "demons--thrower": {
+  "type": "Demons",
+  "cm": 215,
+  "scale": 1.075
+ },
+ "demons--witch": {
+  "type": "Demons",
+  "cm": 178
+ },
+ "dragons--alchemist": {
+  "type": "Dragons",
+  "cm": 115
+ },
+ "dragons--animal-master": {
+  "type": "Dragons",
+  "cm": 120
+ },
+ "dragons--area-damage-wizard": {
+  "type": "Dragons",
+  "cm": 270,
+  "scale": 1.35
+ },
+ "dragons--balanced-fighter": {
+  "type": "Dragons",
+  "cm": 120
+ },
+ "dragons--frontline-mage": {
+  "type": "Dragons",
+  "cm": 205,
+  "scale": 1.025
+ },
+ "dragons--guardian": {
+  "type": "Dragons",
+  "cm": 180
+ },
+ "dragons--heavyweight": {
+  "type": "Dragons",
+  "cm": 230,
+  "scale": 1.15
+ },
+ "dragons--hexer": {
+  "type": "Dragons",
+  "cm": 182
+ },
+ "dragons--paladin": {
+  "type": "Dragons",
+  "cm": 190
+ },
+ "dragons--rogue": {
+  "type": "Dragons",
+  "cm": 115
+ },
+ "dragons--shooter": {
+  "type": "Dragons",
+  "cm": 90
+ },
+ "dragons--single-target-wizard": {
+  "type": "Dragons",
+  "cm": 112
+ },
+ "dragons--sniper": {
+  "type": "Dragons",
+  "cm": 118
+ },
+ "dragons--support-mage": {
+  "type": "Dragons",
+  "cm": 118
+ },
+ "dragons--thrower": {
+  "type": "Dragons",
+  "cm": 185
+ },
+ "dragons--witch": {
+  "type": "Dragons",
+  "cm": 110
+ },
+ "eldritch--alchemist": {
+  "type": "Eldritch",
+  "cm": 168
+ },
+ "eldritch--animal-master": {
+  "type": "Eldritch",
+  "cm": 190
+ },
+ "eldritch--area-damage-wizard": {
+  "type": "Eldritch",
+  "cm": 178
+ },
+ "eldritch--balanced-fighter": {
+  "type": "Eldritch",
+  "cm": 182
+ },
+ "eldritch--frontline-mage": {
+  "type": "Eldritch",
+  "cm": 198
+ },
+ "eldritch--guardian": {
+  "type": "Eldritch",
+  "cm": 205,
+  "scale": 1.025
+ },
+ "eldritch--heavyweight": {
+  "type": "Eldritch",
+  "cm": 240,
+  "scale": 1.2
+ },
+ "eldritch--hexer": {
+  "type": "Eldritch",
+  "cm": 190
+ },
+ "eldritch--paladin": {
+  "type": "Eldritch",
+  "cm": 206,
+  "scale": 1.03
+ },
+ "eldritch--rogue": {
+  "type": "Eldritch",
+  "cm": 176
+ },
+ "eldritch--shooter": {
+  "type": "Eldritch",
+  "cm": 172
+ },
+ "eldritch--single-target-wizard": {
+  "type": "Eldritch",
+  "cm": 180
+ },
+ "eldritch--sniper": {
+  "type": "Eldritch",
+  "cm": 210,
+  "scale": 1.05
+ },
+ "eldritch--support-mage": {
+  "type": "Eldritch",
+  "cm": 172
+ },
+ "eldritch--thrower": {
+  "type": "Eldritch",
+  "cm": 208,
+  "scale": 1.04
+ },
+ "eldritch--witch": {
+  "type": "Eldritch",
+  "cm": 176
+ },
+ "ensorcelled-thralls--alchemist": {
+  "type": "Ensorcelled thralls",
+  "cm": 180
+ },
+ "ensorcelled-thralls--animal-master": {
+  "type": "Ensorcelled thralls",
+  "cm": 172
+ },
+ "ensorcelled-thralls--area-damage-wizard": {
+  "type": "Ensorcelled thralls",
+  "cm": 175
+ },
+ "ensorcelled-thralls--balanced-fighter": {
+  "type": "Ensorcelled thralls",
+  "cm": 178
+ },
+ "ensorcelled-thralls--frontline-mage": {
+  "type": "Ensorcelled thralls",
+  "cm": 190
+ },
+ "ensorcelled-thralls--guardian": {
+  "type": "Ensorcelled thralls",
+  "cm": 192
+ },
+ "ensorcelled-thralls--heavyweight": {
+  "type": "Ensorcelled thralls",
+  "cm": 188
+ },
+ "ensorcelled-thralls--hexer": {
+  "type": "Ensorcelled thralls",
+  "cm": 176
+ },
+ "ensorcelled-thralls--paladin": {
+  "type": "Ensorcelled thralls",
+  "cm": 184
+ },
+ "ensorcelled-thralls--rogue": {
+  "type": "Ensorcelled thralls",
+  "cm": 170
+ },
+ "ensorcelled-thralls--shooter": {
+  "type": "Ensorcelled thralls",
+  "cm": 182
+ },
+ "ensorcelled-thralls--single-target-wizard": {
+  "type": "Ensorcelled thralls",
+  "cm": 183
+ },
+ "ensorcelled-thralls--sniper": {
+  "type": "Ensorcelled thralls",
+  "cm": 172
+ },
+ "ensorcelled-thralls--support-mage": {
+  "type": "Ensorcelled thralls",
+  "cm": 168
+ },
+ "ensorcelled-thralls--thrower": {
+  "type": "Ensorcelled thralls",
+  "cm": 170
+ },
+ "ensorcelled-thralls--witch": {
+  "type": "Ensorcelled thralls",
+  "cm": 170
+ },
+ "gargoyles--alchemist": {
+  "type": "Gargoyles",
+  "cm": 95
+ },
+ "gargoyles--animal-master": {
+  "type": "Gargoyles",
+  "cm": 190
+ },
+ "gargoyles--area-damage-wizard": {
+  "type": "Gargoyles",
+  "cm": 190
+ },
+ "gargoyles--balanced-fighter": {
+  "type": "Gargoyles",
+  "cm": 200
+ },
+ "gargoyles--frontline-mage": {
+  "type": "Gargoyles",
+  "cm": 205,
+  "scale": 1.025
+ },
+ "gargoyles--guardian": {
+  "type": "Gargoyles",
+  "cm": 220,
+  "scale": 1.1
+ },
+ "gargoyles--heavyweight": {
+  "type": "Gargoyles",
+  "cm": 220,
+  "scale": 1.1
+ },
+ "gargoyles--hexer": {
+  "type": "Gargoyles",
+  "cm": 160
+ },
+ "gargoyles--paladin": {
+  "type": "Gargoyles",
+  "cm": 200
+ },
+ "gargoyles--rogue": {
+  "type": "Gargoyles",
+  "cm": 160
+ },
+ "gargoyles--shooter": {
+  "type": "Gargoyles",
+  "cm": 130
+ },
+ "gargoyles--single-target-wizard": {
+  "type": "Gargoyles",
+  "cm": 195
+ },
+ "gargoyles--sniper": {
+  "type": "Gargoyles",
+  "cm": 195
+ },
+ "gargoyles--support-mage": {
+  "type": "Gargoyles",
+  "cm": 150
+ },
+ "gargoyles--thrower": {
+  "type": "Gargoyles",
+  "cm": 180
+ },
+ "gargoyles--witch": {
+  "type": "Gargoyles",
+  "cm": 185
+ },
+ "ghosts--alchemist": {
+  "type": "Ghosts",
+  "cm": 170
+ },
+ "ghosts--animal-master": {
+  "type": "Ghosts",
+  "cm": 176
+ },
+ "ghosts--area-damage-wizard": {
+  "type": "Ghosts",
+  "cm": 185
+ },
+ "ghosts--balanced-fighter": {
+  "type": "Ghosts",
+  "cm": 180
+ },
+ "ghosts--frontline-mage": {
+  "type": "Ghosts",
+  "cm": 174
+ },
+ "ghosts--guardian": {
+  "type": "Ghosts",
+  "cm": 186
+ },
+ "ghosts--heavyweight": {
+  "type": "Ghosts",
+  "cm": 220,
+  "scale": 1.1
+ },
+ "ghosts--hexer": {
+  "type": "Ghosts",
+  "cm": 190
+ },
+ "ghosts--paladin": {
+  "type": "Ghosts",
+  "cm": 186
+ },
+ "ghosts--rogue": {
+  "type": "Ghosts",
+  "cm": 180
+ },
+ "ghosts--shooter": {
+  "type": "Ghosts",
+  "cm": 184
+ },
+ "ghosts--single-target-wizard": {
+  "type": "Ghosts",
+  "cm": 178
+ },
+ "ghosts--sniper": {
+  "type": "Ghosts",
+  "cm": 172
+ },
+ "ghosts--support-mage": {
+  "type": "Ghosts",
+  "cm": 172
+ },
+ "ghosts--thrower": {
+  "type": "Ghosts",
+  "cm": 105
+ },
+ "ghosts--witch": {
+  "type": "Ghosts",
+  "cm": 170
+ },
+ "greenskins--alchemist": {
+  "type": "Greenskins",
+  "cm": 135
+ },
+ "greenskins--animal-master": {
+  "type": "Greenskins",
+  "cm": 135
+ },
+ "greenskins--area-damage-wizard": {
+  "type": "Greenskins",
+  "cm": 135
+ },
+ "greenskins--balanced-fighter": {
+  "type": "Greenskins",
+  "cm": 200
+ },
+ "greenskins--frontline-mage": {
+  "type": "Greenskins",
+  "cm": 195
+ },
+ "greenskins--guardian": {
+  "type": "Greenskins",
+  "cm": 270,
+  "scale": 1.35
+ },
+ "greenskins--heavyweight": {
+  "type": "Greenskins",
+  "cm": 205,
+  "scale": 1.025
+ },
+ "greenskins--hexer": {
+  "type": "Greenskins",
+  "cm": 130
+ },
+ "greenskins--paladin": {
+  "type": "Greenskins",
+  "cm": 200
+ },
+ "greenskins--rogue": {
+  "type": "Greenskins",
+  "cm": 135
+ },
+ "greenskins--shooter": {
+  "type": "Greenskins",
+  "cm": 130
+ },
+ "greenskins--single-target-wizard": {
+  "type": "Greenskins",
+  "cm": 130
+ },
+ "greenskins--sniper": {
+  "type": "Greenskins",
+  "cm": 135
+ },
+ "greenskins--support-mage": {
+  "type": "Greenskins",
+  "cm": 135
+ },
+ "greenskins--thrower": {
+  "type": "Greenskins",
+  "cm": 195
+ },
+ "greenskins--witch": {
+  "type": "Greenskins",
+  "cm": 130
+ },
+ "inquisitors--alchemist": {
+  "type": "Inquisitors",
+  "cm": 180
+ },
+ "inquisitors--animal-master": {
+  "type": "Inquisitors",
+  "cm": 185
+ },
+ "inquisitors--area-damage-wizard": {
+  "type": "Inquisitors",
+  "cm": 185
+ },
+ "inquisitors--balanced-fighter": {
+  "type": "Inquisitors",
+  "cm": 185
+ },
+ "inquisitors--frontline-mage": {
+  "type": "Inquisitors",
+  "cm": 195
+ },
+ "inquisitors--guardian": {
+  "type": "Inquisitors",
+  "cm": 190
+ },
+ "inquisitors--heavyweight": {
+  "type": "Inquisitors",
+  "cm": 195
+ },
+ "inquisitors--hexer": {
+  "type": "Inquisitors",
+  "cm": 180
+ },
+ "inquisitors--paladin": {
+  "type": "Inquisitors",
+  "cm": 190
+ },
+ "inquisitors--rogue": {
+  "type": "Inquisitors",
+  "cm": 175
+ },
+ "inquisitors--shooter": {
+  "type": "Inquisitors",
+  "cm": 175
+ },
+ "inquisitors--single-target-wizard": {
+  "type": "Inquisitors",
+  "cm": 180
+ },
+ "inquisitors--sniper": {
+  "type": "Inquisitors",
+  "cm": 180
+ },
+ "inquisitors--support-mage": {
+  "type": "Inquisitors",
+  "cm": 175
+ },
+ "inquisitors--thrower": {
+  "type": "Inquisitors",
+  "cm": 190
+ },
+ "inquisitors--witch": {
+  "type": "Inquisitors",
+  "cm": 185
+ },
+ "insects--alchemist": {
+  "type": "Insects",
+  "cm": 90
+ },
+ "insects--animal-master": {
+  "type": "Insects",
+  "cm": 205,
+  "scale": 1.025
+ },
+ "insects--area-damage-wizard": {
+  "type": "Insects",
+  "cm": 120
+ },
+ "insects--balanced-fighter": {
+  "type": "Insects",
+  "cm": 150
+ },
+ "insects--frontline-mage": {
+  "type": "Insects",
+  "cm": 195
+ },
+ "insects--guardian": {
+  "type": "Insects",
+  "cm": 140
+ },
+ "insects--heavyweight": {
+  "type": "Insects",
+  "cm": 210,
+  "scale": 1.05
+ },
+ "insects--hexer": {
+  "type": "Insects",
+  "cm": 180
+ },
+ "insects--paladin": {
+  "type": "Insects",
+  "cm": 195
+ },
+ "insects--rogue": {
+  "type": "Insects",
+  "cm": 180
+ },
+ "insects--shooter": {
+  "type": "Insects",
+  "cm": 120
+ },
+ "insects--single-target-wizard": {
+  "type": "Insects",
+  "cm": 90
+ },
+ "insects--sniper": {
+  "type": "Insects",
+  "cm": 130
+ },
+ "insects--support-mage": {
+  "type": "Insects",
+  "cm": 185
+ },
+ "insects--thrower": {
+  "type": "Insects",
+  "cm": 130
+ },
+ "insects--witch": {
+  "type": "Insects",
+  "cm": 190
+ },
+ "mermen--alchemist": {
+  "type": "Mermen",
+  "cm": 100
+ },
+ "mermen--animal-master": {
+  "type": "Mermen",
+  "cm": 205,
+  "scale": 1.025
+ },
+ "mermen--area-damage-wizard": {
+  "type": "Mermen",
+  "cm": 170
+ },
+ "mermen--balanced-fighter": {
+  "type": "Mermen",
+  "cm": 192
+ },
+ "mermen--frontline-mage": {
+  "type": "Mermen",
+  "cm": 200
+ },
+ "mermen--guardian": {
+  "type": "Mermen",
+  "cm": 140
+ },
+ "mermen--heavyweight": {
+  "type": "Mermen",
+  "cm": 215,
+  "scale": 1.075
+ },
+ "mermen--hexer": {
+  "type": "Mermen",
+  "cm": 130
+ },
+ "mermen--paladin": {
+  "type": "Mermen",
+  "cm": 205,
+  "scale": 1.025
+ },
+ "mermen--rogue": {
+  "type": "Mermen",
+  "cm": 130
+ },
+ "mermen--shooter": {
+  "type": "Mermen",
+  "cm": 180
+ },
+ "mermen--single-target-wizard": {
+  "type": "Mermen",
+  "cm": 172
+ },
+ "mermen--sniper": {
+  "type": "Mermen",
+  "cm": 188
+ },
+ "mermen--support-mage": {
+  "type": "Mermen",
+  "cm": 190
+ },
+ "mermen--thrower": {
+  "type": "Mermen",
+  "cm": 190
+ },
+ "mermen--witch": {
+  "type": "Mermen",
+  "cm": 172
+ },
+ "plants--alchemist": {
+  "type": "Plants",
+  "cm": 95
+ },
+ "plants--animal-master": {
+  "type": "Plants",
+  "cm": 184
+ },
+ "plants--area-damage-wizard": {
+  "type": "Plants",
+  "cm": 160
+ },
+ "plants--balanced-fighter": {
+  "type": "Plants",
+  "cm": 198
+ },
+ "plants--frontline-mage": {
+  "type": "Plants",
+  "cm": 200
+ },
+ "plants--guardian": {
+  "type": "Plants",
+  "cm": 190
+ },
+ "plants--heavyweight": {
+  "type": "Plants",
+  "cm": 215,
+  "scale": 1.075
+ },
+ "plants--hexer": {
+  "type": "Plants",
+  "cm": 188
+ },
+ "plants--paladin": {
+  "type": "Plants",
+  "cm": 195
+ },
+ "plants--rogue": {
+  "type": "Plants",
+  "cm": 160
+ },
+ "plants--shooter": {
+  "type": "Plants",
+  "cm": 175
+ },
+ "plants--single-target-wizard": {
+  "type": "Plants",
+  "cm": 178
+ },
+ "plants--sniper": {
+  "type": "Plants",
+  "cm": 170
+ },
+ "plants--support-mage": {
+  "type": "Plants",
+  "cm": 166
+ },
+ "plants--thrower": {
+  "type": "Plants",
+  "cm": 205,
+  "scale": 1.025
+ },
+ "plants--witch": {
+  "type": "Plants",
+  "cm": 176
+ },
+ "skeletons--alchemist": {
+  "type": "Skeletons",
+  "cm": 172
+ },
+ "skeletons--animal-master": {
+  "type": "Skeletons",
+  "cm": 196
+ },
+ "skeletons--area-damage-wizard": {
+  "type": "Skeletons",
+  "cm": 180
+ },
+ "skeletons--balanced-fighter": {
+  "type": "Skeletons",
+  "cm": 180
+ },
+ "skeletons--frontline-mage": {
+  "type": "Skeletons",
+  "cm": 188
+ },
+ "skeletons--guardian": {
+  "type": "Skeletons",
+  "cm": 185
+ },
+ "skeletons--heavyweight": {
+  "type": "Skeletons",
+  "cm": 200
+ },
+ "skeletons--hexer": {
+  "type": "Skeletons",
+  "cm": 185
+ },
+ "skeletons--paladin": {
+  "type": "Skeletons",
+  "cm": 190
+ },
+ "skeletons--rogue": {
+  "type": "Skeletons",
+  "cm": 182
+ },
+ "skeletons--shooter": {
+  "type": "Skeletons",
+  "cm": 178
+ },
+ "skeletons--single-target-wizard": {
+  "type": "Skeletons",
+  "cm": 190
+ },
+ "skeletons--sniper": {
+  "type": "Skeletons",
+  "cm": 182
+ },
+ "skeletons--support-mage": {
+  "type": "Skeletons",
+  "cm": 182
+ },
+ "skeletons--thrower": {
+  "type": "Skeletons",
+  "cm": 184
+ },
+ "skeletons--witch": {
+  "type": "Skeletons",
+  "cm": 110
+ },
+ "slavers--alchemist": {
+  "type": "Slavers",
+  "cm": 176
+ },
+ "slavers--animal-master": {
+  "type": "Slavers",
+  "cm": 178
+ },
+ "slavers--area-damage-wizard": {
+  "type": "Slavers",
+  "cm": 180
+ },
+ "slavers--balanced-fighter": {
+  "type": "Slavers",
+  "cm": 188
+ },
+ "slavers--frontline-mage": {
+  "type": "Slavers",
+  "cm": 182
+ },
+ "slavers--guardian": {
+  "type": "Slavers",
+  "cm": 200
+ },
+ "slavers--heavyweight": {
+  "type": "Slavers",
+  "cm": 198
+ },
+ "slavers--hexer": {
+  "type": "Slavers",
+  "cm": 178
+ },
+ "slavers--paladin": {
+  "type": "Slavers",
+  "cm": 186
+ },
+ "slavers--rogue": {
+  "type": "Slavers",
+  "cm": 168
+ },
+ "slavers--shooter": {
+  "type": "Slavers",
+  "cm": 170
+ },
+ "slavers--single-target-wizard": {
+  "type": "Slavers",
+  "cm": 172
+ },
+ "slavers--sniper": {
+  "type": "Slavers",
+  "cm": 184
+ },
+ "slavers--support-mage": {
+  "type": "Slavers",
+  "cm": 186
+ },
+ "slavers--thrower": {
+  "type": "Slavers",
+  "cm": 194
+ },
+ "slavers--witch": {
+  "type": "Slavers",
+  "cm": 172
+ },
+ "slimes--alchemist": {
+  "type": "Slimes",
+  "cm": 175
+ },
+ "slimes--animal-master": {
+  "type": "Slimes",
+  "cm": 100
+ },
+ "slimes--area-damage-wizard": {
+  "type": "Slimes",
+  "cm": 130
+ },
+ "slimes--balanced-fighter": {
+  "type": "Slimes",
+  "cm": 175
+ },
+ "slimes--frontline-mage": {
+  "type": "Slimes",
+  "cm": 190
+ },
+ "slimes--guardian": {
+  "type": "Slimes",
+  "cm": 150
+ },
+ "slimes--heavyweight": {
+  "type": "Slimes",
+  "cm": 210,
+  "scale": 1.05
+ },
+ "slimes--hexer": {
+  "type": "Slimes",
+  "cm": 145
+ },
+ "slimes--paladin": {
+  "type": "Slimes",
+  "cm": 185
+ },
+ "slimes--rogue": {
+  "type": "Slimes",
+  "cm": 110
+ },
+ "slimes--shooter": {
+  "type": "Slimes",
+  "cm": 90
+ },
+ "slimes--single-target-wizard": {
+  "type": "Slimes",
+  "cm": 110
+ },
+ "slimes--sniper": {
+  "type": "Slimes",
+  "cm": 95
+ },
+ "slimes--support-mage": {
+  "type": "Slimes",
+  "cm": 90
+ },
+ "slimes--thrower": {
+  "type": "Slimes",
+  "cm": 130
+ },
+ "slimes--witch": {
+  "type": "Slimes",
+  "cm": 140
+ },
+ "soldiers--alchemist": {
+  "type": "Soldiers",
+  "cm": 182
+ },
+ "soldiers--animal-master": {
+  "type": "Soldiers",
+  "cm": 190
+ },
+ "soldiers--area-damage-wizard": {
+  "type": "Soldiers",
+  "cm": 196
+ },
+ "soldiers--balanced-fighter": {
+  "type": "Soldiers",
+  "cm": 186
+ },
+ "soldiers--frontline-mage": {
+  "type": "Soldiers",
+  "cm": 178
+ },
+ "soldiers--guardian": {
+  "type": "Soldiers",
+  "cm": 192
+ },
+ "soldiers--heavyweight": {
+  "type": "Soldiers",
+  "cm": 194
+ },
+ "soldiers--hexer": {
+  "type": "Soldiers",
+  "cm": 180
+ },
+ "soldiers--paladin": {
+  "type": "Soldiers",
+  "cm": 180
+ },
+ "soldiers--rogue": {
+  "type": "Soldiers",
+  "cm": 178
+ },
+ "soldiers--shooter": {
+  "type": "Soldiers",
+  "cm": 172
+ },
+ "soldiers--single-target-wizard": {
+  "type": "Soldiers",
+  "cm": 172
+ },
+ "soldiers--sniper": {
+  "type": "Soldiers",
+  "cm": 200
+ },
+ "soldiers--support-mage": {
+  "type": "Soldiers",
+  "cm": 170
+ },
+ "soldiers--thrower": {
+  "type": "Soldiers",
+  "cm": 170
+ },
+ "soldiers--witch": {
+  "type": "Soldiers",
+  "cm": 184
+ },
+ "spirits--alchemist": {
+  "type": "Spirits",
+  "cm": 180
+ },
+ "spirits--animal-master": {
+  "type": "Spirits",
+  "cm": 186
+ },
+ "spirits--area-damage-wizard": {
+  "type": "Spirits",
+  "cm": 215,
+  "scale": 1.075
+ },
+ "spirits--balanced-fighter": {
+  "type": "Spirits",
+  "cm": 192
+ },
+ "spirits--frontline-mage": {
+  "type": "Spirits",
+  "cm": 195
+ },
+ "spirits--guardian": {
+  "type": "Spirits",
+  "cm": 198
+ },
+ "spirits--heavyweight": {
+  "type": "Spirits",
+  "cm": 230,
+  "scale": 1.15
+ },
+ "spirits--hexer": {
+  "type": "Spirits",
+  "cm": 110
+ },
+ "spirits--paladin": {
+  "type": "Spirits",
+  "cm": 194
+ },
+ "spirits--rogue": {
+  "type": "Spirits",
+  "cm": 150
+ },
+ "spirits--shooter": {
+  "type": "Spirits",
+  "cm": 100
+ },
+ "spirits--single-target-wizard": {
+  "type": "Spirits",
+  "cm": 176
+ },
+ "spirits--sniper": {
+  "type": "Spirits",
+  "cm": 178
+ },
+ "spirits--support-mage": {
+  "type": "Spirits",
+  "cm": 172
+ },
+ "spirits--thrower": {
+  "type": "Spirits",
+  "cm": 180
+ },
+ "spirits--witch": {
+  "type": "Spirits",
+  "cm": 165
+ },
+ "tribesmen--alchemist": {
+  "type": "Tribesmen",
+  "cm": 172
+ },
+ "tribesmen--animal-master": {
+  "type": "Tribesmen",
+  "cm": 170
+ },
+ "tribesmen--area-damage-wizard": {
+  "type": "Tribesmen",
+  "cm": 178
+ },
+ "tribesmen--balanced-fighter": {
+  "type": "Tribesmen",
+  "cm": 194
+ },
+ "tribesmen--frontline-mage": {
+  "type": "Tribesmen",
+  "cm": 189
+ },
+ "tribesmen--guardian": {
+  "type": "Tribesmen",
+  "cm": 188
+ },
+ "tribesmen--heavyweight": {
+  "type": "Tribesmen",
+  "cm": 160
+ },
+ "tribesmen--hexer": {
+  "type": "Tribesmen",
+  "cm": 178
+ },
+ "tribesmen--paladin": {
+  "type": "Tribesmen",
+  "cm": 170
+ },
+ "tribesmen--rogue": {
+  "type": "Tribesmen",
+  "cm": 130
+ },
+ "tribesmen--shooter": {
+  "type": "Tribesmen",
+  "cm": 186
+ },
+ "tribesmen--single-target-wizard": {
+  "type": "Tribesmen",
+  "cm": 190
+ },
+ "tribesmen--sniper": {
+  "type": "Tribesmen",
+  "cm": 178
+ },
+ "tribesmen--support-mage": {
+  "type": "Tribesmen",
+  "cm": 184
+ },
+ "tribesmen--thrower": {
+  "type": "Tribesmen",
+  "cm": 174
+ },
+ "tribesmen--witch": {
+  "type": "Tribesmen",
+  "cm": 176
+ },
+ "vampires--alchemist": {
+  "type": "Vampires",
+  "cm": 168
+ },
+ "vampires--animal-master": {
+  "type": "Vampires",
+  "cm": 170
+ },
+ "vampires--area-damage-wizard": {
+  "type": "Vampires",
+  "cm": 160
+ },
+ "vampires--balanced-fighter": {
+  "type": "Vampires",
+  "cm": 168
+ },
+ "vampires--frontline-mage": {
+  "type": "Vampires",
+  "cm": 192
+ },
+ "vampires--guardian": {
+  "type": "Vampires",
+  "cm": 186
+ },
+ "vampires--heavyweight": {
+  "type": "Vampires",
+  "cm": 220,
+  "scale": 1.1
+ },
+ "vampires--hexer": {
+  "type": "Vampires",
+  "cm": 95
+ },
+ "vampires--paladin": {
+  "type": "Vampires",
+  "cm": 186
+ },
+ "vampires--rogue": {
+  "type": "Vampires",
+  "cm": 140
+ },
+ "vampires--shooter": {
+  "type": "Vampires",
+  "cm": 165
+ },
+ "vampires--single-target-wizard": {
+  "type": "Vampires",
+  "cm": 182
+ },
+ "vampires--sniper": {
+  "type": "Vampires",
+  "cm": 174
+ },
+ "vampires--support-mage": {
+  "type": "Vampires",
+  "cm": 182
+ },
+ "vampires--thrower": {
+  "type": "Vampires",
+  "cm": 192
+ },
+ "vampires--witch": {
+  "type": "Vampires",
+  "cm": 175
+ }
+}
