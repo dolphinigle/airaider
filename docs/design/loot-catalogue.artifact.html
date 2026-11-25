@@ -196,8 +196,9 @@ for (const [name, eff, whole, half = {}] of FAMILIES) {
   });
 }
 ITEMS.push(
-  ['Healing potion, one injury', 2, R, 6, 113, 'Heals one injury you pick.', 'c'],
-  ['Healing potion, all injuries', 3, E, 11, 273, 'Heals every injury of one unit.', 'c'],
+  // D-1112, D-1103 point 413: a potion per injury star, 1★ to 5★ in half stars, every one Rare; its value the star's injury fee (v5 params roster.injuryFee); no level
+  ...[[1, 20], [1.5, 36], [2, 67], [2.5, 124], [3, 229], [3.5, 421], [4, 775], [4.5, 1427], [5, 2627]].map(([s, fee], i) =>
+    ['Healing potion', s, R, '–', fee, i === 0 ? 'Heals one injury you pick, of its star or less. Its value is that star\'s injury fee (what an Infirmary bed charges). Every potion is Rare; when one is drawn, its star is the highest whose value fits the budget left.' : '', 'd']),
   ['Attribute trade', 3, E, 11, 273, '+1 to one attribute, −1 to another, leaning to even the unit out.', 'c'],
   ['Reroll an attack', 3, E, 11, 273, 'Redoes an attack: a new move, mods at the skill\'s star odds, a new name.', 'c'],
   ['Annul a skill', 4, E, 16, 865, 'Removes a random starred skill (never a common one).', 'd'],
@@ -250,7 +251,7 @@ const ROWS = [
   ['Skill XP', { 2: 'random', 3: 'random · specific', 4: 'specific · generic', 5: 'generic' }, 'The form by the rarity; its star the highest whose value fits the budget left (D-1097 point 28).', '1.0'],
   ['Raise a skill', (() => { const o = fromStars([[2.5, 5], [3, 6], [3.5, 7], [4, 8], [4.5, 9], [5, 10]]); const g = fromStars([[2.5, 7], [3, 8], [3.5, 9], [4, 10], [4.5, 11], [5, 12]]); for (const t in g) o[t] = (o[t] ? o[t] + ' spec/vol, ' : '') + g[t] + ' gen'; const b = fromStars([[2.5, 4], [3, 5], [3.5, 6], [4, 7], [4.5, 8], [5, 9]]); for (const t in b) o[t] = (o[t] ? o[t] + (o[t].endsWith('gen') ? ', ' : ' spec/vol, ') : '') + '<b>' + b[t] + ' best</b>'; return o; })(), 'One item at that star; specific or volatile (even odds), generic where it says so, and the new best-skill raise (bold, FT-035) half a tier below the specific.', '1.0'],
   ['Add a skill', (() => { const o = fromStars([[1, 4], [1.5, 5], [2, 6], [2.5, 7], [3, 8], [3.5, 9], [4, 10], [4.5, 11], [5, 12]]); const v = fromStars([[2, 8], [2.5, 9], [3, 10], [3.5, 11], [4, 12]]); for (const t in v) o[t] = o[t] + ' craft/martial, ' + v[t] + ' volatile'; return o; })(), 'One item at that star; craft or martial (even odds), or volatile where it says so.', '1.0'],
-  ['Healing potion', { 4: 'one injury', 5: 'one injury', 6: 'all injuries', 7: 'all injuries' }, 'One potion.', '1.0'],
+  ['Healing potion', { 4: '1★–5★' }, 'One potion, always Rare; its star the highest whose value (its injury fee) fits the budget left, as Skill XP (D-1103 point 413).', '1.0'],
   ['Attribute trade', { 6: '3★', 7: '3★' }, 'One item.', '1.0'],
   ['Reroll an attack', { 6: '3★', 7: '3★' }, 'One item.', '1.0'],
   ['Annul a skill', { 6: '4★', 7: '4★' }, 'One item.', '1.0'],

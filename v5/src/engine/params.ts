@@ -1031,8 +1031,9 @@ innRows: [
         7: ['item:addSkill:craft:2.5', 'item:addSkill:martial:2.5'], 8: ['item:addSkill:craft:3', 'item:addSkill:martial:3', 'item:addSkill:volatile:2'],
         9: ['item:addSkill:craft:3.5', 'item:addSkill:martial:3.5', 'item:addSkill:volatile:2.5'], 10: ['item:addSkill:craft:4', 'item:addSkill:martial:4', 'item:addSkill:volatile:3'],
         11: ['item:addSkill:craft:4.5', 'item:addSkill:martial:4.5', 'item:addSkill:volatile:3.5'], 12: ['item:addSkill:craft:5', 'item:addSkill:martial:5', 'item:addSkill:volatile:4'] } },
-      // D-1112: a healing potion of each star, its rarity as a recruit ticket's (its star half a tier up: 1★ Common+ .. 5★ Legendary+); its value the star's injury fee
-      { row: 'heal', price: 1, weight: 1, unlock: 'always', cells: { 1: ['item:heal:1'], 2: ['item:heal:1.5'], 3: ['item:heal:2'], 4: ['item:heal:2.5'], 5: ['item:heal:3'], 6: ['item:heal:3.5'], 7: ['item:heal:4'], 8: ['item:heal:4.5'], 9: ['item:heal:5'] } },
+      // D-1103 point 413 (was D-1112's star-by-rarity cells): every healing potion is Rare, one cell, and works like Skill XP: drawn once,
+      // its star the highest whose value (the star's injury fee) fits the budget left
+      { row: 'heal', price: 1, weight: 1, unlock: 'always', cells: { 4: ['item:heal'] } },
       { row: 'attrTrade', price: 1, weight: 1, unlock: 'always', cells: { 6: ['item:attrTrade'], 7: ['item:attrTrade'] } },
       { row: 'rerollAttack', price: 1, weight: 1, unlock: 'always', cells: { 6: ['item:rerollAttack'], 7: ['item:rerollAttack'] } },
       { row: 'annul', price: 1, weight: 1, unlock: 'always', cells: { 6: ['item:annul'], 7: ['item:annul'] } },

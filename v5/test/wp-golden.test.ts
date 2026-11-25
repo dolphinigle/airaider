@@ -21,6 +21,7 @@
 // And for D-1103 point 338 (2026-11-25): no two cards of a week at one LOCATION (the enemy type and the place redrawn only on a clash): seeds 1, 3 and 6 move, each first at the week the old board dealt one LOCATION twice (seed 1 week 44, 3 week 40, 6 week 7, felt that week or the next); seeds 2, 4 and 5 unchanged; regenerated.
 // And for D-1103 point 339 (2026-11-25, E-0404): a LOCATION hosts every enemy type Sonnet allowed there (10.8 each), the card picks one of its location type's hosting LOCATIONs evenly (one more card rng draw): every seed moves first at week 1 done (the week-1 quest's foes); regenerated.
 // And for D-1103 point 341 (2026-11-25, E-0404 round 2): each LOCATION's enemy types narrowed to 2-5 (4.6 each): first changes seed 1 week 3 done, 2 week 3 done, 3 week 1 done, 4 week 4 end, 5 week 9 done, 6 week 1 done (a card's LOCATION, so its rooms, curios and checks); regenerated.
+// And for D-1103 point 413 (2026-11-26): every healing potion Rare, one loot cell, its star the highest that fits the budget left (as Skill XP): seeds 2 and 5 unchanged; first changes seed 1 week 28 end, 3 week 12 done, 4 week 49 done, 6 week 60 end (a pull that drew a potion); regenerated.
 // unstaffed base value, D-0490) is the only reason to regenerate: `npx tsx test/wp-golden-gen.ts --write`, with a decision saying why.
 // Subset while working: WP_GOLDEN_SEEDS=1,2 npx vitest run test/wp-golden.test.ts (the full check takes ~4 min).
 import { readFileSync } from 'node:fs';

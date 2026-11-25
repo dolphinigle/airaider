@@ -48,7 +48,7 @@ describe('rarity (D-0971 to D-0975)', () => {
     expect(rarityWord({ kind: 'addSkill', form: 'volatile', star: 4 })).toBe('Mythic++');
     expect(rarityWord({ kind: 'skillXp', form: 'random', star: 2 })).toBe('Uncommon'); // D-1097 point 33: by form
     expect(rarityWord({ kind: 'skillXp', form: 'generic', star: 5 })).toBe('Rare');
-    expect([1, 3, 5].map(star => rarityWord({ kind: 'heal', star }))).toEqual(['Common+', 'Rare+', 'Legendary+']); // D-1112: a recruit ticket's
+    expect([1, 3, 5].map(star => rarityWord({ kind: 'heal', star }))).toEqual(['Rare', 'Rare', 'Rare']); // D-1103 point 413: every healing potion is Rare
     expect(rarityWord({ kind: 'attrTrade' })).toBe('Epic');
   });
   it('a Skill XP item holds its value in XP, 1 XP a gold (D-1097 point 32)', () => {
@@ -64,7 +64,7 @@ describe('the ladder pays consumables (D-1103 point 333)', () => {
     expect([1, 2, 3, 4].map(k => rung(k).kind)).toEqual(['item', 'item', 'item', 'relic']);
     const r = rungFor(s, 1);
     expect(r.item).toEqual({ kind: 'heal', star: 1 });
-    expect(r.text).toMatch(/\(Common\+?, \d+ gold\)$/); // its gold value on the label
+    expect(r.text).toMatch(/\(Rare, \d+ gold\)$/); // its gold value on the label (a potion is Rare, D-1103 point 413)
     expect(rungFor(newGame({ seed: 4 }), 2).item).toEqual(rungFor(s, 2).item); // a specific Skill XP item's skill: the seed and the rung decide it
     expect(rungFor(s, 2).item?.skill).toBeTruthy();
   });

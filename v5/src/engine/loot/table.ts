@@ -68,7 +68,7 @@ export type LootOption =
   | { thing: 'gold' }
   | { thing: 'goods'; goodsTier: number }
   | { thing: 'recruit' | 'captive' | 'material' | 'box'; star: number }
-  | { thing: 'item'; item: Item; budgetStar: boolean }; // budgetStar: a Skill XP item, its star the highest that fits (D-1097 point 28)
+  | { thing: 'item'; item: Item; budgetStar: boolean }; // budgetStar: a Skill XP item or a healing potion, its star the highest that fits (D-1097 point 28, D-1103 point 413)
 export interface LootRow { row: string; price: number; weight: number; unlock: 'always' | 'goods' | 'prison' | 'forge'; cells: Record<number, LootOption[]> }
 
 function parseOption(x: string): LootOption {
@@ -79,7 +79,7 @@ function parseOption(x: string): LootOption {
   // 'item:kind[:form][:star]': a part that is a number is the star
   const kind = b as ItemKind, rest = [c, d].filter((v): v is string => v != null), star = rest.find(v => /^\d/.test(v)), form = rest.find(v => !/^\d/.test(v)) as ItemForm | undefined;
   const item: Item = { kind, ...(form ? { form } : {}), ...(star ? { star: Number(star) } : {}) };
-  return { thing: 'item', item, budgetStar: kind === 'skillXp' && !star };
+  return { thing: 'item', item, budgetStar: (kind === 'skillXp' || kind === 'heal') && !star }; // D-1103 point 413: a healing potion too
 }
 /** An 'item:kind[:form][:star]' entry as its item (the loot table's spelling; P.prestige.ladder.rewards), or null for any other. */
 export const parseItem = (x: string): Item | null => { const o = parseOption(x); return o.thing === 'item' ? o.item : null; };

@@ -118,7 +118,7 @@ const skillsFor = (it: Item): SkillName[] => (it.kind === 'raise' ? ALL_SKILLS.f
 export function drawItem(r: RngState, hi: number, lo = 0): Item {
   const entries = itemEntries(), tiers = RARITY.map((_, i) => i).filter(i => i >= lo && i <= hi && entries[i]!.length);
   const t = weighted(r, tiers, i => P.loot.base[i] ?? 0), e: Item = { ...pick(r, entries[t]!) };
-  if (e.kind === 'skillXp' && e.star == null) e.star = itemStars(e.kind, e.form)[0]!;
+  if ((e.kind === 'skillXp' || e.kind === 'heal') && e.star == null) e.star = itemStars(e.kind, e.form)[0]!; // D-1103 point 413: a potion too
   return withSkill(r, e);
 }
 /** A specific form's skill (and the volatile raise's specific half, at even odds). */
