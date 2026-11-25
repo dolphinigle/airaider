@@ -677,3 +677,5 @@ Questions put to the designer: (1) mods onto foes as rule species? (2) a boss ru
     - **Ticking a race on the Kin notice is no longer bought** (D-1068 point 1 amended): each race has its own search upgrade, free (no gold, goods or Prestige), locked behind that race's blueprint.
     - **The blueprint arrives by event** the first time favour with the race's faction reaches 10 (one faction per race, point 337). It is the one first-reach present kept (point 380 dropped the others).
     - **Claude's readings:** one race's blueprint opens that race on every building with a Kin notice (the Inn and the Captive Market); genders, the scope and the Sharp and Exact notices stay as D-1068 built them; blueprints now have two uses, race searches and T5 upgrades (point 368).
+
+386. **A weird mod by race.** The designer, verbatim: "also add idea for the special quest mods: halve damage, except for a certain race that gets quad damage." So a special quest's mod may halve all damage except for one named race, whose mercs deal ×4 damage: the race version of point 336's Negotiation example, calling for mercs of that race (an idea for the mod list, not yet built).
