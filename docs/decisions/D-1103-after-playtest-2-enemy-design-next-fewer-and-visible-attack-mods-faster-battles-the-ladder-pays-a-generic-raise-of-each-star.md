@@ -450,6 +450,8 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 
 323. **A release todo: difficulty settings.** The designer, verbatim: "add todo for release: difficulty settings: game is balanced on this difficulty (HARD). on lower: increase manpower, reduce overall goods usage." Recorded as FT-036.
 
+324. **No bench for balancing; math only.** After Claude ran quick benches to "confirm" the hazard pay, the Warehouse tier and the item worths, the designer, verbatim: "dont bench for balancing! just math." So a balance change is checked by its derivation alone (what it preserves, the key rows), with the suite and the golden replay as code checks; the bench readings recorded in points 317, 311 and 321 are not evidence for those changes.
+
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
 Problem now: a foe is a name on its family's one sprite, every foe in a fight alike, the battle mods quest-wide and invisible; an attack has up to 5 mods, most +10% and unfelt, emoji icons; a normal fight about 14 s of fight time, about 21 s watched at 1x (a held beat on every hit).
