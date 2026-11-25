@@ -162,9 +162,19 @@ export const questLocation = (q: Pick<Quest, 'place' | 'foeType'>): Location =>
  * weighted, the card's rng), then that pair's LOCATION; ONE weather, evenly over the type's kinds with clear among them, and the starting
  * hour (0-23), both hashed from the card (presentation only, no rng). A quest event's weather wins (makeBoard, events questSky).
  */
-function dealPlace(s: GameState, id: string, enemy: string): QuestPlace {
-  const lean = (t: string): number => LOCATION_TYPES[t]?.lean[enemy] ?? 0;
-  const locationType = LOCATION_TYPE_NAMES.some(t => lean(t) > 0) ? weighted(s.rng, LOCATION_TYPE_NAMES, lean) : LOCATION_TYPE_NAMES[0]!;
+function dealPlace(s: GameState, id: string, enemy: string, used: Set<string> = new Set()): QuestPlace {
+  // D-1103 point 338 (the designer: "on a ny given weeks, no two same locations can appear as choices"): a LOCATION already on this
+  // week's board is out; with none of the leaned types free, any free type of the enemy evenly (the card's rng)
+  // drawn as before; only a type already on the board is redrawn among the free leaned ones, so a board with no clash deals as it did
+  const key = (t: string): string => `${t}|${enemy}`, free = (t: string): boolean => !!locationOf(t, enemy) && !used.has(key(t));
+  const lean = (t: string): number => LOCATION_TYPES[t]?.lean[enemy] ?? 0, freeLean = (t: string): number => (free(t) ? lean(t) : 0);
+  let locationType = LOCATION_TYPE_NAMES.some(t => lean(t) > 0) ? weighted(s.rng, LOCATION_TYPE_NAMES, lean) : LOCATION_TYPE_NAMES[0]!;
+  if (!free(locationType)) {
+    const open = LOCATION_TYPE_NAMES.filter(free);
+    if (LOCATION_TYPE_NAMES.some(t => freeLean(t) > 0)) locationType = weighted(s.rng, LOCATION_TYPE_NAMES, freeLean);
+    else if (open.length) locationType = pick(s.rng, open);
+  }
+  used.add(key(locationType));
   const location = locationOf(locationType, enemy)?.name ?? '';
   const kinds = LOCATION_TYPES[locationType]?.weather ?? ['clear'];
   return { locationType, location, weather: hashPick(`${s.seed}:${id}:weather`, kinds), hour: hash(`${s.seed}:${id}:hour`) % 24 };
@@ -328,12 +338,15 @@ export const targetingOpen = (s: GameState): boolean => (s.base.buildings['War R
 export const questTier = levelTier;
 
 /** One quest's skeleton: level, enemy type, mods, the node line with each fight's foes (D-0305, D-0310, E-0387). Drops and gold come after (fillRewards). */
-function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLevel: number, squad: Merc[]): Quest {
+function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLevel: number, squad: Merc[], used?: Set<string>): Quest {
   const r = s.rng, q = P.quest;
   const id = newId(s, 'q'), level = Math.max(1, baseLevel); // R88 (D-1103 point 51): every card at the squad's level, no level offset
   // E-0387 (D-1103 points 144-152): the enemy type fixes Weak and Resist (Storm = Lightning, Dark = Chaos); Bandits have none; Unknown
   // keeps D-0310's deal of about 3 ordered pairs or none, of Physical, Fire, Frost, Lightning and Chaos (never Spirit, point 144)
-  const type = pick(r, ENEMY_TYPES);
+  // D-1103 point 338: an enemy type with no leaned LOCATION left free this week is not dealt (only then does the pick differ)
+  const leanFree = (e: string): boolean => LOCATION_TYPE_NAMES.some(t => (LOCATION_TYPES[t]?.lean[e] ?? 0) > 0 && !used?.has(`${t}|${e}`));
+  let type = pick(r, ENEMY_TYPES);
+  if (used?.size && !leanFree(type.name)) { const ok = ENEMY_TYPES.filter(t => leanFree(t.name)); if (ok.length) type = pick(r, ok); }
   let weak: DamageType | null, resist: DamageType | null;
   const pairs: ([DamageType, DamageType] | null)[] = [];
   if (type.name === 'Unknown') {
@@ -375,7 +388,7 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
   const starList = q.modStar[difficulty] ?? [1], stars: Partial<Record<StarredMod, number>> = {};
   for (const m of STARRED_MODS) stars[m] = pick(r, starList);
   const quest: Quest = {
-    id, difficulty, level, size, place: dealPlace(s, id, type.name), foeType: type.name, foeRoll, weak, resist, immune, mods, stars, nodes, wp, budget,
+    id, difficulty, level, size, place: dealPlace(s, id, type.name, used), foeType: type.name, foeRoll, weak, resist, immune, mods, stars, nodes, wp, budget,
     title: '', hook: '', foeNames: [], bossName: '', targeted: false,
   };
   if (difficulty === 'nightmare') quest.elite = pick(r, ELITE_MODS); // D-0981, D-0982: one elite mod, the nightmare's only
@@ -438,9 +451,11 @@ export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
   // reducing prestige enough."): the board is made at the world level; a week with no quest sent no longer eases it (was D-0750)
   const level = world;
   const two = boardSquad(s, squadSize(s));
-  const weekly = weeklyDiffs(s).map(d => makeQuest(s, d, cardSize(d, s), level, d === 'easy' ? two : squad)); // D-0991, D-1105
   const standing = standingNightmare(s, last);
-  const fresh = !standing && nightmareOpen(s) ? makeQuest(s, 'nightmare', cardSize('nightmare', s), world, squad) : null;
+  // D-1103 point 338: no two cards of a week at one LOCATION (a standing nightmare's place counts)
+  const used = new Set<string>(standing?.place ? [`${standing.place.locationType}|${standing.foeType}`] : []);
+  const weekly = weeklyDiffs(s).map(d => makeQuest(s, d, cardSize(d, s), level, d === 'easy' ? two : squad, used)); // D-0991, D-1105
+  const fresh = !standing && nightmareOpen(s) ? makeQuest(s, 'nightmare', cardSize('nightmare', s), world, squad, used) : null;
   if (fresh) fresh.stands = s.week + P.quest.nightmareWeeks - 1;
   const made = fresh ? [...weekly, fresh] : weekly;
   const tilt = targetingOpen(s) ? s.quest.target.kinds : [];

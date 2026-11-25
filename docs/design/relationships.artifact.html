@@ -69,10 +69,10 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <p class="lede">How mercs feel about each other, and what they remember. RimWorld's social system is the starting point, scaled down to a game played a week at a time. The memory ledger lives here too, because memories are what relationships grow from.</p>
   <div class="meta">
     <span class="chip">Status <b>not designed; in v5 with factions</b></span>
-    <span class="chip">Records <b>FT-007, FT-038 · D-1103 points 334, 336, 337</b></span>
+    <span class="chip">Records <b>FT-007, FT-038 · D-1103 points 334, 336-338</b></span>
     <span class="chip">Reference <b>docs/reference/rimworld-social-factions-map.md</b></span>
   </div>
-  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#memories">The memory ledger</a><a href="#rimworld">RimWorld's system</a><a href="#others">Other games</a><a href="#ours">Shaping it for us</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
+  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#memories">The memory ledger</a><a href="#rooms">Merc rooms</a><a href="#rimworld">RimWorld's system</a><a href="#others">Other games</a><a href="#ours">Shaping it for us</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
 </header>
 
 <section id="decided" class="decided">
@@ -89,25 +89,42 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 
 <section id="memories">
   <h2>The memory ledger (the simple form)</h2>
-  <p>Each merc keeps a list of what happened to them, each entry with a star for how memorable it was. It is read on the merc's card. The company's chronicle is the same entries, seen for the whole company.</p>
-  <p><b>An entry's star is the star of the thing it is about,</b> on the game's own scale, so no new numbers are needed. These are first readings, open to the designer:</p>
+  <p>Each merc keeps a list of what happened to them. The player reads it on the merc's card, and it never touches Morale. The company's chronicle is the same entries, seen for the whole company.</p>
+  <blockquote>"for memory: i think use RARITY instead of STARs. so use the rarity table for most thigns. also things like injury, relationship etc are memory."<cite>the designer, 2026-11-25 (D-1103 point 338)</cite></blockquote>
+  <p><b>Each entry has a rarity word from the rarity table:</b> Common, Common+, Uncommon, Uncommon+, Rare, Rare+, Epic, Epic+, Legendary, Legendary+, Mythic, Mythic+, Mythic++. That is the same 13-tier scale and colours as the consumables.</p>
+  <p>A thing with a star takes its star's rarity: 1★ Common, 2★ Uncommon, 3★ Rare, 4★ Epic, 5★ Legendary, a half star the "+" tier between. A thing that already has a rarity keeps it. The Mythic tiers are left for once-a-game moments.</p>
+  <p>First readings, open to the designer:</p>
   <div class="scroll"><table>
-    <thead><tr><th>Entry</th><th>Its star</th></tr></thead>
+    <thead><tr><th>Memory</th><th>Its rarity</th></tr></thead>
     <tbody>
-      <tr><td>Joined the company (as a 5★ recruit)</td><td>the recruit's star (5★)</td></tr>
-      <tr><td>Won a quest; beat its boss</td><td>the quest's difficulty: easy 1★ up to nightmare 4★, and a boss +1★</td></tr>
-      <tr><td>Was injured; was healed</td><td>the injury's star</td></tr>
-      <tr><td>A skill reached a new star; a raise used</td><td>the new star</td></tr>
-      <tr><td>Found or was given a relic, a Material, a consumable</td><td>its star or rarity word</td></tr>
-      <tr><td>Fought beside another merc on a quest won</td><td>the quest's star, written for both mercs (this is what relationships read)</td></tr>
-      <tr><td>A key event, a raid at the gates, a faction first</td><td>the event's own star</td></tr>
-      <tr><td>Captured or freed a captive; a captive became a thrall</td><td>the unit's star</td></tr>
+      <tr><td>Joined the company (a 5★ recruit)</td><td>its star's rarity: Legendary</td></tr>
+      <tr><td>Won a quest; beat its boss</td><td>by difficulty, easy Common to nightmare Epic, a boss one tier up</td></tr>
+      <tr><td>Was injured; was healed</td><td>the injury's star (a 3★ wound is Rare)</td></tr>
+      <tr><td>A relationship moment: became friends, a rivalry, fell in love, a wedding</td><td>by its weight: a friendship Uncommon to a wedding Legendary</td></tr>
+      <tr><td>A skill reached a new star; a raise used</td><td>the new star's rarity</td></tr>
+      <tr><td>Found or was given a relic, a Material, a consumable</td><td>the thing's own rarity</td></tr>
+      <tr><td>Fought beside another merc on a quest won</td><td>the quest's rarity, written for both (what relationships read)</td></tr>
+      <tr><td>A key event, a raid beaten at the gates, a faction first</td><td>the event's own rarity</td></tr>
+      <tr><td>Captured or freed a captive; a captive became a thrall</td><td>the unit's star's rarity</td></tr>
+      <tr><td>The company's firsts: first nightmare won, the ending reached</td><td>Mythic tiers</td></tr>
     </tbody>
   </table></div>
   <ul>
-    <li><b>Writing:</b> the engine writes each entry as plain data (what, when, who, its star). The AI may add one line of flavour, and the entry reads complete without it.</li>
-    <li><b>Many low entries</b> (1★ and 2★) can fold into one line a season, so the list stays readable.</li>
+    <li><b>Writing:</b> the engine writes each entry as plain data (what, when, who, its rarity). The AI may add one line of flavour, and the entry reads complete without it.</li>
+    <li><b>Many Common entries</b> can fold into one line a season, so the list stays readable.</li>
   </ul>
+</section>
+
+<section id="rooms">
+  <h2>Each merc's room</h2>
+  <blockquote>"also need a background image for each merc room, so we can animate them etc, for example, when we add relationship and we want to make two lovers talk in their room. it also personalize the bedrooms so more fun"<cite>the designer, 2026-11-25 (D-1103 point 338)</cite></blockquote>
+  <ul>
+    <li><b>Every merc's bedroom has a background image,</b> made in the same way as the location rooms: real transparency for anything cut out, effect points read once.</li>
+    <li><b>Relationship scenes play there:</b> two lovers talking, friends at a table, a rival's visit. The mercs' own sprites stand in the room.</li>
+    <li><b>The room is personal:</b> it can follow the merc's race, background, traits and relics.</li>
+    <li><b>It belongs to the base's location</b> (World Map page): the base is a location whose rooms are its buildings, and the bedrooms are rooms of the housing.</li>
+  </ul>
+  <p class="note">Open: one image per merc, made when the merc joins (an AI call by the preload rule), or a set of room styles dealt by race and background?</p>
 </section>
 
 <section id="rimworld">
@@ -162,7 +179,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <li>Does a relationship change numbers (squad, work, Morale), or only the story and the choices?</li>
     <li>How much the player controls: matchmaking, keeping rivals apart, forbidding romance?</li>
     <li>Do recruits arrive with relationships (siblings, an old comrade already in the company)?</li>
-    <li>Memory stars: are the first readings above right? Do memories fade, as in Dwarf Fortress, or stay forever?</li>
+    <li>Memory rarities: are the first readings above right? Do memories fade, as in Dwarf Fortress, or stay forever?</li>
   </ul>
 </section>
 
@@ -171,6 +188,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <p class="note">New ideas land here first, dated, then move up once settled.</p>
   <ul>
     <li><span class="d">2026-11-25</span>Page started from D-1103 points 334, 336 and 337, with the RimWorld research sweep.</li>
+    <li><span class="d">2026-11-25</span>Memories by rarity, not stars; injuries and relationship moments are memories; each merc's room gets a background image (point 338).</li>
   </ul>
 </section>
 

@@ -352,6 +352,8 @@ The designer, verbatim: "memories is a good idea. putting them into morale is no
 
 **2026-11-25 (D-1103 point 337), the simple form:** "no need to make dedicarted artirfact for memories/chronicle yet. i think a simple one will do, one whose SOLE purpose is for player to reminsince. so its list of events / thinsg, each with a star denoting on how memorable it is. for example, a 5* recdruit is a 5* event, etc." So the first version is a list of what happened, each entry with a memorability star (a 5★ recruit is a 5★ memory), shown for reminiscing only. Its notes sit on the Relationships page.
 
+**2026-11-25 (D-1103 point 338):** "for memory: i think use RARITY instead of STARs. so use the rarity table for most thigns. also things like injury, relationship etc are memory." So each memory takes a rarity word from the rarity table, and injuries and relationship moments are memories too.
+
 ## FT-039 — An ending
 
 **Status:** wanted; the simple form any time · **Reported:** 2026-11-25 (D-1103 point 336)

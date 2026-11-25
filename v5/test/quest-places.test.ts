@@ -13,6 +13,19 @@ import { openNightmare } from './unlock-helpers';
 
 const boards = (n: number): Quest[] => Array.from({ length: n }, (_, i) => { const s = openNightmare(newGame({ seed: i + 1 })); return makeBoard(s); }).flat();
 
+describe('D-1103 point 338: no two cards of a week at one LOCATION', () => {
+  it('every board of 40 seeds, its first 6 weeks, deals each LOCATION at most once', () => {
+    for (let seed = 1; seed <= 40; seed++) {
+      const s = openNightmare(newGame({ seed }));
+      for (let w = 0; w < 6; w++) {
+        const b = makeBoard(s), keys = b.map(q => `${q.place.locationType}|${q.foeType}`);
+        expect(new Set(keys).size).toBe(keys.length);
+        s.quest.board = b;
+      }
+    }
+  });
+});
+
 describe('D-1114: the place and the rooms', () => {
   const qs = boards(12);
   it('every quest has a LOCATION of its enemy type, one of its type\'s weathers and an hour; every node a room of that LOCATION that hosts it', () => {

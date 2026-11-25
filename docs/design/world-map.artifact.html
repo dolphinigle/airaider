@@ -69,10 +69,10 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <p class="lede">Every place a quest can go is a point on one painted map, with the company's base and each faction's home on it too. Sending a squad shows the mercs walking there. Each scenario has its own map.</p>
   <div class="meta">
     <span class="chip">Status <b>not designed</b></span>
-    <span class="chip">Records <b>FT-037 · D-1103 points 335, 337</b></span>
+    <span class="chip">Records <b>FT-037 · D-1103 points 335, 337, 338</b></span>
     <span class="chip">With <b>Factions, Events</b></span>
   </div>
-  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#rimworld">RimWorld's map</a><a href="#pipeline">Making a map</a><a href="#play">In play</a><a href="#ideas">Ideas</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
+  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#rimworld">RimWorld's map</a><a href="#pipeline">Making a map</a><a href="#base">The base</a><a href="#rule">No repeats</a><a href="#play">In play</a><a href="#ideas">Ideas</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
 </header>
 
 <section id="decided" class="decided">
@@ -99,7 +99,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <div class="scroll"><table>
     <thead><tr><th>Step</th><th>What happens</th><th>Who</th></tr></thead>
     <tbody>
-      <tr><td>1. Brief</td><td>The scenario lists its regions: the 10 location types it uses (Wilderness, Mountains / Frozen North, Caves / Undercity, Waterside, Wastes, Ruins, Settlement, Stronghold, Sanctum, Otherworld; 23 places each today) and each faction's homeland. Code writes the map prompt from that list, giving each region a share of land by how many places it holds.</td><td>code</td></tr>
+      <tr><td>1. Brief</td><td>The scenario lists its regions: the 10 location types it uses (Wilderness, Mountains / Frozen North, Caves / Undercity, Waterside, Wastes, Ruins, Settlement, Stronghold, Sanctum, Otherworld; 23 places each today) and each faction's homeland. Code writes the map prompt from that list, giving each region a share of land by how many places it holds. <b>The brief must leave room for every location to fit</b> (point 338): code first works out how much ground the pins need (the place count x the spacing, per region), then sizes the canvas and each region from that, and the read in step 3 rejects a map whose regions came out too small.</td><td>code</td></tr>
       <tr><td>2. Draw</td><td>The image model paints the map at its largest landscape size, with no text. Names, pins and borders are drawn by the game, so they stay readable and can change. Then it is upscaled for full screen.</td><td>image model</td></tr>
       <tr><td>3. Read</td><td>Haiku reads the painted map once, as a grid (for example 24 x 16 cells): each cell's terrain and region. This is the same idea as E-0399's one vision read per image.</td><td>Haiku</td></tr>
       <tr><td>4. Pin</td><td>Code places each location in a cell of its type, with a minimum spacing and the places of one enemy kept together. Each faction's home goes in its homeland, and the company's base on open ground near the middle. A fixed seed per scenario keeps the map the same for every player.</td><td>code</td></tr>
@@ -107,6 +107,22 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     </tbody>
   </table></div>
   <p class="note">The grid read keeps Haiku's job to what vision models do well, naming what is where. The exact coordinates come from code, so the pins never sit in the sea by accident and spacing is guaranteed. Asking Haiku for exact pin coordinates directly is the fallback to try if the grid looks too coarse.</p>
+</section>
+
+<section id="base">
+  <h2>The company's base is a location</h2>
+  <blockquote>"ALSO need a location for the merc base, with each building having its own ROOM. we can use this room too for when we click a building in the real game (simnce everything is full screen)."<cite>the designer, 2026-11-25 (D-1103 point 338)</cite></blockquote>
+  <ul>
+    <li><b>A point on the map</b> like any other place, with one room per building: the Kitchen, the Forge, the Inn and the rest. Each room is made like the location rooms.</li>
+    <li><b>The real game's building screen is that room,</b> full screen: clicking a building opens its room with its workers in it.</li>
+    <li><b>The mercs' bedrooms are rooms too,</b> each with its own background, where relationship scenes play (Relationships page).</li>
+    <li><b>Scenarios restyle the base:</b> a prison scenario's rooms are cells and yards.</li>
+  </ul>
+</section>
+
+<section id="rule">
+  <h2>Built in v5: no repeated location on a board</h2>
+  <p>The designer: "add a restriction then that on a ny given weeks, no two same locations can appear as choices" (point 338). Built: no two cards of one week's board share a LOCATION. The enemy type and the place are redrawn only when they clash, so a board with no clash deals exactly as before.</p>
 </section>
 
 <section id="play">
@@ -146,6 +162,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <p class="note">New ideas land here first, dated, then move up once settled.</p>
   <ul>
     <li><span class="d">2026-11-25</span>Page started from D-1103 points 335 and 337.</li>
+    <li><span class="d">2026-11-25</span>The painting must fit every location; no repeated location on a board (built); the base is a location with a room per building (point 338).</li>
   </ul>
 </section>
 
