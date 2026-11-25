@@ -69,7 +69,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <p class="lede">The peoples and powers around the company. Each one deals its own special quests, requests and events, and is known for one kind of reward. The starting set is one faction per race, plus a few hostile ones.</p>
   <div class="meta">
     <span class="chip">Status <b>not designed; in v5 with relationships</b></span>
-    <span class="chip">Records <b>FT-006 · D-0376, D-1103 points 203, 334, 336-338, 343-355 · E-0407</b></span>
+    <span class="chip">Records <b>FT-006 · D-0376, D-1103 points 203, 334, 336-338, 343-356 · E-0407</b></span>
     <span class="chip">Reference <b>rimworld-social-factions-map.md · songs-of-syx-factions-world.md · world-alive-factions-games.md</b></span>
   </div>
   <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#effects">Effects</a><a href="#goals">Goals</a><a href="#systems">Systems</a><a href="#system">The faction system</a><a href="#syx">Songs of Syx</a><a href="#alive">Other games</a><a href="#roster">The starting roster</a><a href="#rewards">Rewards</a><a href="#weird">Special quests</a><a href="#standing">Standing</a><a href="#rimworld">RimWorld's factions</a><a href="#bb">Battle Brothers</a><a href="#ties">Ties</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
@@ -132,6 +132,13 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <ul>
     <li><b>The Embassy's Job skill is Negotiation</b> (Claude's pick). Today Negotiation has one job, the Market's Trader (one worker at most), and the Warden's "win over" order. Leadership already staffs two Jobs: the Guild Hall's Steward and the Inn's Recruiter. Lobbying a people is a negotiator's work.</li>
   </ul>
+  <blockquote>"(with this change you can remove the merchant slot from markets. it never made sense. merchant effectivenss is now not based on WP. market no longer has toggles or effectiveness, upgrades simply increase the tiers of items it provides. market no longer offers tickets) -- just note that while it is INTERNALLY stored as goods, display wise should be proper. also this goods can go INTO NEGATIVES is a key difference. but yes, faction favor is GOODS. for faction benefits we just brainstorm ideas first, e.g., production effectiveness for certain building, quest rewards, free captives/material/recruits, etc."<cite>the designer, 2026-11-25 (D-1103 point 356)</cite></blockquote>
+  <ul>
+    <li><b>The Market loses its Trader slot.</b> Its output no longer reads WP: no toggles, no Effectiveness. Its upgrades raise the tiers of the items it offers, and it sells no premium tickets. It is built together with the Embassy, so Negotiation always has a Job.</li>
+    <li><b>Faction favour is a good inside the engine, shown properly:</b> each faction's favour, never an Inventory line.</li>
+    <li><b>Favour can go below 0,</b> the one key difference from every other good.</li>
+    <li><b>Benefits are brainstormed first</b> (the list below).</li>
+  </ul>
 </section>
 
 <section id="effects">
@@ -158,12 +165,32 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <tbody>
       <tr><td><b>Make</b></td><td>One WP of a worker's work fills one tile and makes standing for that tile's faction, times the Embassy's Effectiveness.</td><td>Tiles (D-0549), Effectiveness</td></tr>
       <tr><td><b>Decay</b></td><td>Each week a share of each faction's standing is lost. The stock settles where the week's making equals its decay. Standing's own rate is set by the math: faster than goods, so a good name needs upkeep.</td><td>Goods decay (D-0790)</td></tr>
-      <tr><td><b>Below 0</b></td><td>A negative standing is a stock below 0 that recovers toward 0 by the same share each week. Embassy tiles set to that faction fill it back up.</td><td>New: goods never go below 0, and a gold debt never decays</td></tr>
+      <tr><td><b>Below 0</b></td><td>A negative standing is a stock below 0 that recovers toward 0 by the same share each week. Embassy tiles set to that faction fill it back up.</td><td>New, the key difference (point 356): goods never go below 0, and a gold debt never decays</td></tr>
       <tr><td><b>Price</b></td><td>A standing point is worth the WP it took to make, like any good. The key table prices the worker: Lv 9 6.7 WP a week, Lv 14 14.4, Lv 19 29.8.</td><td>Goods' WP worth, the key table</td></tr>
       <tr><td><b>Bands</b></td><td>A band's threshold is the stock that a set share of the company's work holds against decay. It rises with the week along the key table's Merc WP, so it never snowballs (point 345).</td><td>The key table</td></tr>
       <tr><td><b>Benefit</b></td><td>A band's custom benefit is worth the WP a week it takes to hold that band (its decay at the threshold) × the customization penalty factor (points 353, 354). The designer's example: "10 WP in embassy is equivalent to 8 WP (if penalty is 0.8)". Each benefit (a price cut, better odds) is sized to that. <b>The factor is the designer's number;</b> 0.8 is the working value, so a lobbied band pays back 80% of its upkeep in its faction's speciality: the price of choosing your playstyle.</td><td>Derived from the decay; the penalty is the designer's</td></tr>
       <tr><td><b>Workers</b></td><td>Like any production building, with no fixed slot count; at most half the factions (point 352).</td><td>Jobs</td></tr>
       <tr><td><b>Quests</b></td><td>A quest's standing is a good in its reward, priced in WP like the other goods it pays, so it is never free. The rival's loss is a share of the same points.</td><td>The quest's reward budget</td></tr>
+    </tbody>
+  </table></div>
+
+    <h3>Benefits and penalties, a brainstorm <span class="tag">ideas</span></h3>
+  <p>The designer's starters (a building's production Effectiveness, quest rewards, free captives, Materials and recruits), then Claude's. Each one is a modifier on a flow the game already has, so any of them can be sized by the same rule: worth the favour's upkeep × 0.8. A faction gets a few, picked from its leans.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Flow</th><th>Good favour</th><th>Bad favour</th></tr></thead>
+    <tbody>
+      <tr><td><b>Production</b></td><td>+Effectiveness at one building its leans name (orcs at the Arena, elves at the Library, the southern clans at the Farm)</td><td>−Effectiveness there (their craftsmen refuse to share tricks)</td></tr>
+      <tr><td><b>Quest rewards</b></td><td>More gold or a rarer loot draw from its quests, or from quests at its home location type</td><td>Its quests pay less, or stop</td></tr>
+      <tr><td><b>Gifts</b></td><td>Every few weeks a free captive, a Material, a recruit, a consumable or a research item (the techprint idea)</td><td>None; instead, tribute it demands (an event)</td></tr>
+      <tr><td><b>The Inn</b></td><td>Its race more common, a higher star for its recruits, or a lower hiring cost</td><td>Its race refuses to join</td></tr>
+      <tr><td><b>The Market</b></td><td>Its goods cheaper to buy, its wants dearer to sell, its rare goods on the stall</td><td>Its goods dearer, or off the stall</td></tr>
+      <tr><td><b>Captives</b></td><td>Its captive buyers pay more; its people freed bring favour</td><td>Its people refuse ransom; its buyers stop coming</td></tr>
+      <tr><td><b>Mercs of its race</b></td><td>Their Morale up, or lower wages</td><td>Their Morale down</td></tr>
+      <tr><td><b>Fights on its land</b></td><td>Scouting: its home location type's quests show their mods ahead, or the squad fights there with a small edge</td><td>Its ambushes: an extra mod on quests in its land</td></tr>
+      <tr><td><b>Healing and training</b></td><td>Its healers: injuries heal faster. Its teachers: more skill XP</td><td>—</td></tr>
+      <tr><td><b>Goods kept</b></td><td>Its storehouses: goods decay slower</td><td>—</td></tr>
+      <tr><td><b>Prestige</b></td><td>Favour with an old, proud people raises the Prestige held</td><td>Prestige held falls while it scorns you</td></tr>
+      <tr><td><b>Events</b></td><td>It sends help against a raid; its envoys and traders visit</td><td>Its raids, bounty hunters and sabotage (events)</td></tr>
     </tbody>
   </table></div>
 
@@ -402,6 +429,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <li><span class="d">2026-11-25</span>The designer (point 349): everything carries a faction ("no faction" before the Embassy), quests move standing, custom benefits worth the Embassy worker's WP, two slots. Effects section drafted.</li>
     <li><span class="d">2026-11-25</span>The designer (points 350, 351): standing is a good with decay, made by the Embassy as a production building, each tile set to a faction.</li>
     <li><span class="d">2026-11-25</span>The designer (points 352, 353): Embassy workers capped at half the factions; lobbying is customization, so its effect has a penalty (×0.8 working value, point 354); the Embassy's Job is Negotiation (point 355).</li>
+    <li><span class="d">2026-11-25</span>The designer (point 356): the Market loses its Trader, toggles, Effectiveness and tickets; favour is a good shown properly, and can go below 0; benefits brainstormed.</li>
   </ul>
 </section>
 

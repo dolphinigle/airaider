@@ -135,6 +135,7 @@ The card shows, before the pick (D-0305, D-0310):
 
 ## The Market
 
+- **To be replaced, built with the Embassy (D-1103 point 356):** the Market loses its Trader slot, toggles, Effectiveness and premium tickets; its upgrades raise the tiers of the items it offers. Negotiation moves to the Embassy (Factions page). The Trader and ticket rules below hold until then.
 - **Without a Trader the stall sells a small stock; the Trader (Negotiation, max 1) opens the full stall** and its premium tickets; selling always works, Trader or not (D-0300, D-0329).
 - **Premium tickets are the late gold sink** (D-0329): with a Trader at work the stall also sells Unknowns better than the week's wares at a higher price, more of them as the Market's tier rises.
 - **The stall sells every Unknown kind, and goods,** at a markup (D-0300, D-0305); captive Unknowns only once the pens are built, Materials only once the forge is unlocked (D-0426, D-0428). It restocks weekly with about seven wares (D-0320).
