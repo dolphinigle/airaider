@@ -96,7 +96,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <li><b>T5 for now:</b> every building has one T5 upgrade, +10% Effectiveness flat, locked behind a blueprint, which a faction's T5 unlock gives. T5 postgame buildings are FT-043 (point 368).</li>
     <li><b>Quest favour is a free bonus:</b> a faction quest pays its usual budget plus favour worth about 20% of it, outside the calc, and may cost favour with another faction (+50% to A, −30% to B). Each faction past 10 deals a quest or request with odds 1/X a week, X the number of factions; each running faction conflict event (any of the six shapes) adds 0.5 a week from its two factions, at most 2 such events at once: 1-2 faction quests a week (points 365, 373, 374, 387).</li>
     <li><b>Favour below 0 is a debt:</b> valued at half, with no recovery; only Embassy tiles repay it, since a faction below 10 deals no work. Hostile events from debt come later (points 369, 376, 380, 408).</li>
-    <li><b>The T5 unlock is one blueprint a faction,</b> for one building matching its skills, not all of them (point 409).</li>
+    <li><b>The T5 unlock is one blueprint a faction,</b> for one building matching its skills, not all of them; the other buildings' blueprints come from other sources (points 409, 410).</li>
     <li><b>Relations between factions are events</b> (Battle Brothers): a war or an alliance between two factions lasts about 10 weeks. A war's quests pay +50% to one side and cost −30% to the other; an alliance's quest for one also gives the other +25% (Claude's). Between events, factions are neutral to each other. There are no natural rivals or friends; Claude's reading: an event picks its pair and its shape at random (points 345, 347, 387, 395).</li>
     <li><b>Leans belong to quest design,</b> a separate system for the factions' quests, not to the faction system (point 395).</li>
     <li><b>The Market loses its Trader slot,</b> toggles, Effectiveness and premium tickets. Its upgrades raise the tiers of the items it offers. It is built together with the Embassy (point 356).</li>
@@ -161,6 +161,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <blockquote>"no special quest is a misunderstanding. when i say special quest its just faction quest."<cite>the designer, 2026-11-26 (D-1103 point 400)</cite></blockquote>
     <blockquote>"weird mods yes: counter mod whose answer is  amerc. in particular, it can make a usually non combat merc suddenly become valuable. so NOT T3 slot etc, this is IN ADDITION to any. faction quests can appear on all difficulties. [...] a quest thats rolled will first roll if it becomes a faction quest or not, same with requests. [...] WHENEVER thers a roll for skill etc, it tries to match the faction leaning. this means you NEED to put a faction's favored skills / traits in its data. [...] for requests, the favor bonus should be reduced to 10% since it does not add difficulties. for quest, it should be 10%, but ones with weird mods gets increased to 30% (so average stays at 20%)."<cite>the designer, 2026-11-26 (D-1103 point 402)</cite></blockquote>
     <blockquote>"btw not ALL T5 blueprints should be given" / "just pick one matching per faction"<cite>the designer, 2026-11-26 (D-1103 point 409)</cite></blockquote>
+    <blockquote>"the rest of the blueprints will be given via other sources"<cite>the designer, 2026-11-26 (D-1103 point 410)</cite></blockquote>
   </details>
 </section>
 
@@ -491,7 +492,7 @@ const rows = [
   ['The 17 weird-mod skills, one faction each', verdict(work, n => n === 1)],
   ['All 11 styles, exactly one home each', verdict(st, n => n === 1)],
   ['The 9 races, one faction each', ROSTER.map(f => f.race).sort().join() === Object.keys(RACE_SHOWN).sort().join() ? 'yes' : 'no'],
-  ['T5 blueprints: one building each, never shared', verdict(t5, n => n === 1) + ` (${ROSTER.length} of 45 buildings; the rest have no faction blueprint yet)`],
+  ['T5 blueprints: one building each, never shared', verdict(t5, n => n === 1) + ` (${ROSTER.length} of 45 buildings; the rest come from other sources, point 410)`],
   ['No two factions share a first loot lean (second leans may repeat: 13 rows, 18 places)', verdict(firsts, n => n === 1)],
   ['Every loot row leaned by someone', homeless(lr).length ? 'no: ' + homeless(lr).join(', ') : 'yes'],
   ['Backgrounds: at most one home', verdict(bg, n => n <= 1) + `; without a home: ${homeless(bg).join(', ') || 'none'} (28 backgrounds, 27 places)`],
