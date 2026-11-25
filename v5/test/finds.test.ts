@@ -101,7 +101,7 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     expect(prizes.slice(0, 2).every(r => r.star === L.prizeStar)).toBe(true); // the first round: relic, captive-as-recruit (its recruit a box)
     expect(prizes.slice(2, 4).every(r => r.star === L.prizeStar + L.prizeStarStep)).toBe(true); // the round's relic (Material) and captive
     expect(Math.max(...prizes.map(r => r.star))).toBe(L.prizeStarMax);
-    expect(Array.from({ length: 30 }, (_, k) => rung(k)).filter(r => !r.prize).every(r => r.kind === 'item')).toBe(true);
+    expect(Array.from({ length: 30 }, (_, k) => rung(k)).filter(r => !r.prize).every(r => r.kind === 'item' || r.kind === 'gold')).toBe(true); // D-1103 point 333: or a gold rung
   });
 
   it('a gated prize pays its fallback: a captive a recruit with no pens, a Material a relic with no Forge (D-1027); a small rung names its consumable', () => {

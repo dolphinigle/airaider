@@ -2,7 +2,7 @@
 // System artifact docs/design/inventory-system.artifact.html). The Warehouse opens the Inventory; before it stands, consumables won
 // are kept but cannot be seen or used. Each consumable has a kind, a form, maybe a star (its power) and a rarity word (how seldom it
 // drops, set by its star and form: D-0971, D-0972; a half star sits at the "+" tier between its neighbours: D-0973, D-0974). For now
-// they come only from the Prestige ladder (D-0976: rungItem) and the Warehouse's key event (giftItem).
+// they come from the Prestige ladder (D-1103 point 333: P.prestige.ladder.rewards), the loot and the Warehouse's key event (giftItem).
 //
 // A use is instant, while planning, on any valid target wherever the unit is (D-0964). Its dice are the stream of the game's seed and
 // the use's count (s.inv.uses), so a reload gives the same result and s.rng draws nothing for it. Files: index.ts (catalogue, rarity,
@@ -136,10 +136,6 @@ export const starTier = (star: number): number => Math.max(0, Math.min(RARITY.le
 export const starRarity = (star: number): string => RARITY[starTier(star)]!;
 export const starColor = (star: number): string => RARITY_COLOR[starTier(star)]!;
 
-/** D-0976 (Claude's, D-0994): the tiers rung k can pay: up to floor(capBase + capPerRung x k). */
-export const rungCap = (k: number): number => Math.min(RARITY.length - 1, Math.floor(P.inventory.capBase + P.inventory.capPerRung * k + 1e-9));
-/** D-0976: rung k's consumable, drawn from the rung's own stream (the game's seed and k): the next rung shows what it pays, and s.rng draws nothing. */
-export const rungItem = (s: GameState, k: number): Item => drawItem(seedRng(hash(`${s.seed}:rung:${k}`)), rungCap(k));
 /** D-0970: the Warehouse's key event's one consumable (the artifact: Uncommon), from its own stream. */
 export const giftItem = (s: GameState): Item => drawItem(seedRng(hash(`${s.seed}:warehouse-gift`)), P.inventory.giftTier, P.inventory.giftTier);
 

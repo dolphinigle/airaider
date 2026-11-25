@@ -81,6 +81,8 @@ function parseOption(x: string): LootOption {
   const item: Item = { kind, ...(form ? { form } : {}), ...(star ? { star: Number(star) } : {}) };
   return { thing: 'item', item, budgetStar: kind === 'skillXp' && !star };
 }
+/** An 'item:kind[:form][:star]' entry as its item (the loot table's spelling; P.prestige.ladder.rewards), or null for any other. */
+export const parseItem = (x: string): Item | null => { const o = parseOption(x); return o.thing === 'item' ? o.item : null; };
 let parsed: { src: unknown; cells: Record<number, LootOption[]>[] } | null = null;
 /** The loot table (P.loot.rows) with its cells parsed; price, weight and unlock read live from the params. */
 export function lootTable(): LootRow[] {

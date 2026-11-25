@@ -1,6 +1,6 @@
 // engine/base/ladder: the Prestige ladder (D-0363, D-0364, D-0366, D-0367; D-0426 item 4, the carrot ladder): the visible goal. Each
 // rung is a Prestige HELD level; reaching it pays a one-time reward. Rung 0 pays a 3★ recruit Unknown (the opening's bait, D-0366);
-// after it small frequent rungs (D-0976: a consumable each, drawn by rarity; was gold and goods) and, every few rungs, a big prize at a known milestone: a relic, a captive, a recruit,
+// after it small frequent rungs (D-1103 point 333: a fixed table of consumables and gold, P.prestige.ladder.rewards; was drawn by rarity, D-0976) and, every few rungs, a big prize at a known milestone: a relic, a captive, a recruit,
 // at 3★ and rising (D-0426: "the big prizes (a 3-star+ ticket, a relic) land at known milestones; quests give the small frequent
 // rewards"). D-1027: the first relic prize is a relic, the later ones a Material; D-1028: the first two unit tickets are recruits.
 // Held is never accumulated and a rung is paid once (the claimed count only grows), so a fall in held takes nothing back. The rungs
@@ -9,19 +9,21 @@
 import { P } from '../params';
 import type { GameEvent, GameState, RungPaid } from '../types';
 import { newTicket, pensOpen, prepareUnit, prizeRelic, promiseLean, pushFind, starNum, ticketKinds, ticketShown } from '../roster';
-import { tally } from '../util';
+import { hash, tally } from '../util';
 import { starText } from '../text';
-import { giveItem, inventoryOpen, itemLabel, rungItem } from '../inventory';
+import { giveItem, inventoryOpen, itemLabel, withSkill } from '../inventory';
+import { parseItem } from '../loot/table';
+import { seedRng } from '../rng';
 import type { Item } from '../types';
 import { grantDrops, openBox } from '../loot';
 
-export type RungKind = 'recruit' | 'captive' | 'relic' | 'material' | 'item' | 'box';
+export type RungKind = 'recruit' | 'captive' | 'relic' | 'material' | 'item' | 'gold' | 'box';
 export interface Rung {
   index: number; at: number; kind: RungKind;
-  amount: number;          // 1
+  amount: number;          // 1; a gold rung's gold
   star: number;            // a ticket's quality (a unit's promised lean star), a relic's or a Material's star; 0 for a consumable
   worth?: number;          // D-1099 point 25: a box prize's worth in gold
-  item?: Item;             // D-0976: the consumable rung's consumable (rungFor draws it: rungItem)
+  item?: Item;             // D-1103 point 333: the consumable rung's consumable (P.prestige.ladder.rewards; rungFor draws a specific Skill XP item's skill)
   prize: boolean;          // D-0426 item 4: a big prize (rung 0 and every `prize` place in the cycle)
   text: string;            // what it pays, for the screens and the report
   note?: string;           // why it pays this now (a gated prize's fallback), shown with the next rung only
@@ -55,10 +57,11 @@ export function rung(k: number): Rung {
   if (k === 0) return { index, at, kind: 'recruit', amount: 1, star: L.firstStar, prize: true, text: ticketText('recruit', L.firstStar) };
   const slot = L.cycle[(k - 1) % L.cycle.length]!;
   if (slot === 'item') {
-    // D-1103 point 3: a fixed generic raise of each star 2★ to 5★, once each, on the rungs the paper names (P.prestige.ladder.raises)
-    const rz = (L.raises ?? []).find(x => x[0] === k);
-    if (rz) { const item: Item = { kind: 'raise', form: 'generic', star: rz[1] }; return { index, at, kind: 'item', amount: 1, star: 0, prize: false, item, text: itemLabel(item) }; }
-    return { index, at, kind: 'item', amount: 1, star: 0, prize: false, text: 'a consumable' };
+    // D-1103 point 333: the rung's fixed reward (P.prestige.ladder.rewards); past the table the last gold rung's gold
+    const t = L.rewards, x = t.find(r => r[0] === k)?.[1] ?? (k > (t.at(-1)?.[0] ?? 0) ? t.filter(r => r[1].startsWith('gold:')).at(-1)?.[1] : undefined) ?? 'gold:0';
+    const item = parseItem(x);
+    if (!item) { const g = Number(x.split(':')[1]) || 0; return { index, at, kind: 'gold', amount: g, star: 0, prize: false, text: `${g} gold` }; }
+    return { index, at, kind: 'item', amount: 1, star: 0, prize: false, item, text: item.kind === 'skillXp' && item.form === 'specific' ? 'a named skill\'s XP' : itemLabel(item) };
   }
   const n = prizesBefore(k), dealt = L.prizes[n % L.prizes.length]!;
   const star = Math.min(L.prizeStarMax, L.prizeStar + L.prizeStarStep * Math.floor(n / L.prizes.length));
@@ -87,19 +90,22 @@ export function firstRelicRung(): number {
 /**
  * Rung k as it pays in this game now. D-0428 (Claude's reading, BT-011): a captive Unknown needs the pens, so while no Captives'
  * Yard stands a captive prize pays a recruit Unknown at its star. D-1027: a Material needs the Forge, so while none stands a
- * Material prize pays a relic at its star. D-0976: a consumable rung names its consumable (rungItem: drawn
- * by rarity from the rung's own stream, so the next rung shows what it pays).
+ * Material prize pays a relic at its star. D-1103 point 333: a consumable rung names its consumable (the table's;
+ * a specific Skill XP item's skill drawn from the rung's own stream, so the next rung shows what it pays).
  */
 export function rungFor(s: GameState, k: number): Rung {
   const r = rung(k);
   if (r.kind === 'captive' && !pensOpen(s)) return { ...r, kind: 'recruit', text: ticketText('recruit', r.star), note: 'a captive one once the pens stand' };
   if (r.kind === 'material' && !ticketKinds(s).includes('material')) return { ...r, kind: 'relic', text: `a ${starNum(r.star)} relic`, note: 'a Material once the Forge stands' };
   if (r.kind === 'item') {
-    const item = r.item ?? rungItem(s, k); // D-1103 point 3: a fixed raise rung keeps its raise
+    const item = withRungSkill(s, k, r.item!); // D-1103 point 333: a specific Skill XP item's skill from the rung's own stream
     return { ...r, item, text: itemLabel(item), ...(inventoryOpen(s) ? {} : { note: 'kept until you build a Warehouse' }) };
   }
   return r;
 }
+
+/** A specific Skill XP item's skill, drawn from rung k's own stream (the game's seed and k: the next rung shows what it pays, s.rng draws nothing). */
+const withRungSkill = (s: GameState, k: number, it: Item): Item => (it.kind === 'skillXp' && it.form === 'specific' && !it.skill ? withSkill(seedRng(hash(`${s.seed}:rung:${k}`)), it) : it);
 
 /** A loop guard past the whole table (was 200, under the table's 280 rungs: the last manpower rungs never paid; D-1101's audit). */
 const RUNG_GUARD = (): number => P.prestige.ladder.rungs.length + 1000;
@@ -184,6 +190,9 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
       const box = openBox(s, r.star, r.worth ?? 0, { level: medianLevel(s), from: 'prestige' });
       s.gold += grantDrops(s, [{ kind: 'box', box, value: r.worth ?? 0, tier: Math.max(0, Math.round((r.star - 1) * 2) + 1) }], ev);
       paid.detail = 'opened at once';
+    } else if (r.kind === 'gold') {
+      s.gold += r.amount; // D-1103 point 333
+      paid.detail = 'added to your gold';
     } else if (r.kind === 'item') {
       giveItem(s, r.item!);
       where = inventoryOpen(s) ? ' (see Inventory)' : ' (kept until you build a Warehouse)';

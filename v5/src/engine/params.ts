@@ -421,11 +421,61 @@ export const P = {
       // D-1099 point 25 (the designer: "the ladder keeps only its first two recruit prizes"): every later recruit prize is a lootbox, [rung, star,
       // worth gold]: a week of progress at the level the paper reaches that rung, its star by that level's tier row (D-1099 point 23). Written by the paper
       prizeBoxes: [[12, 2, 193], [24, 2, 272], [36, 2, 316], [48, 3, 611], [60, 3, 611], [72, 3, 701], [84, 3, 797], [96, 3, 897], [108, 4, 1056], [120, 4, 1627], [132, 4, 1627], [144, 4, 1627], [156, 4, 1860], [168, 4, 1860], [180, 4, 1860], [192, 4, 2106], [204, 4, 2106], [216, 4, 2363], [228, 4, 2363], [240, 4, 2363], [252, 4, 2363], [264, 4, 2363], [276, 4, 2363]] as [number, number, number][], // balance-numbers.md "loot": D-1099 points 23, 25: each recruit prize past the first two unit tickets (D-1028) is a box: [rung, star by the landing level's tier row, a week of progress at that level x WP_TO_GOLD]
-      // D-1103 point 3 (the designer: "make sur eprestige ladder gives one each of the genreric +1/2 star of each star level from 2* to 5*
-      // (all are only once so its fine)"): [rung, star]: consumable rungs that pay a generic raise (Raise any skill, +½★ up to its star) of
-      // each star 2★ to 5★ once, in place of their drawn consumable. Written by the paper: each the first consumable rung paid at or after
-      // the reach of the raise's own level (P.loot.itemLevel 'raise:generic'; R87)
-      raises: [[39, 2], [61, 2.5], [90, 3], [119, 3.5], [182, 4], [274, 4.5], [275, 5]] as [number, number][], // D-1103 point 3 (R87): [rung, star]: a generic raise of each star 2★ to 5★ once, each on the first consumable rung the paper pays at or after the reach of the raise's own level (P.loot.itemLevel 'raise:generic')
+      // D-1103 point 333 (the designer: "too many healing potions: instead just give more skill XP of various kinds. id suggest ditribution
+      // is like 18 healing potions (2 copies of each star), 50 gold, 100 skill XP or something like that"): every consumable rung's reward,
+      // [rung, reward]: 'item:kind[:form][:star]' (the loot table's spelling; a specific Skill XP item's skill drawn from the rung's own
+      // stream) or 'gold:N'. Written by E-0406 rewards.mts from the proposal (docs/design/prestige-ladder.artifact.html): the raises at the
+      // star caps' cusps (best skill at the cusp, Raise any skill a level after; D-1103 point 3's 2★ only as Raise any skill), 12 rare
+      // copies at or after their own level, 18 potions (two of each star from the level the weekly quest first deals it), the rest Skill
+      // XP, Skill XP, gold (the XP forms in turn, each its star nearest the rung's value; gold the value: 0.876% of the company's week x
+      // WP_TO_GOLD, at least 20). Past the table a consumable rung pays the last gold rung's gold.
+      rewards: [
+        [1, 'item:heal:1'], [2, 'item:skillXp:specific:1'], [3, 'item:heal:1'], [5, 'item:skillXp:random:1'], [6, 'item:heal:1.5'],
+        [7, 'item:raise:generic:2'], [9, 'item:heal:1.5'], [10, 'item:heal:2'], [11, 'gold:20'], [13, 'item:heal:2'], [14, 'item:skillXp:generic:1'],
+        [15, 'item:heal:2.5'], [17, 'item:skillXp:specific:1'], [18, 'gold:20'], [19, 'item:skillXp:random:1'], [21, 'item:skillXp:generic:1'],
+        [22, 'gold:20'], [23, 'item:raise:best:2.5'], [25, 'item:skillXp:specific:1'], [26, 'item:skillXp:random:1'], [27, 'gold:20'],
+        [29, 'item:skillXp:generic:1'], [30, 'item:heal:2.5'], [31, 'item:raise:generic:2.5'], [33, 'item:skillXp:specific:1'], [34, 'gold:20'],
+        [35, 'item:skillXp:random:1'], [37, 'item:skillXp:generic:1'], [38, 'gold:20'], [39, 'item:raise:best:3'], [41, 'item:attrTrade'],
+        [42, 'item:skillXp:specific:1'], [43, 'item:skillXp:random:1'], [45, 'gold:20'], [46, 'item:skillXp:generic:1'],
+        [47, 'item:raise:generic:3'], [49, 'item:rerollAttack'], [50, 'item:heal:3'], [51, 'item:skillXp:specific:1'], [53, 'gold:20'],
+        [54, 'item:skillXp:random:1'], [55, 'item:heal:3'], [57, 'item:skillXp:generic:1'], [58, 'gold:20'], [59, 'item:skillXp:specific:1'],
+        [61, 'item:raise:best:3.5'], [62, 'item:heal:3.5'], [63, 'item:skillXp:random:1'], [65, 'gold:22'], [66, 'item:skillXp:generic:1'],
+        [67, 'item:skillXp:specific:1'], [69, 'gold:22'], [70, 'item:skillXp:random:1'], [71, 'item:skillXp:generic:1'], [73, 'gold:22'],
+        [74, 'item:skillXp:specific:1'], [75, 'item:skillXp:random:1'], [77, 'item:raise:generic:3.5'], [78, 'item:attrTrade'], [79, 'gold:28'],
+        [81, 'item:skillXp:generic:1'], [82, 'item:skillXp:specific:1'], [83, 'gold:28'], [85, 'item:skillXp:random:1'],
+        [86, 'item:skillXp:generic:1'], [87, 'gold:28'], [89, 'item:heal:3.5'], [90, 'item:raise:best:4'], [91, 'item:rerollAttack'],
+        [93, 'item:skillXp:specific:1'], [94, 'item:skillXp:random:1'], [95, 'gold:34'], [97, 'item:skillXp:generic:1'],
+        [98, 'item:skillXp:specific:1'], [99, 'gold:34'], [101, 'item:skillXp:random:1'], [102, 'item:skillXp:generic:1'], [103, 'gold:34'],
+        [105, 'item:raise:generic:4'], [106, 'item:annul'], [107, 'item:addSkill:craft:1'], [109, 'item:skillXp:specific:1'],
+        [110, 'item:skillXp:random:1'], [111, 'gold:42'], [113, 'item:skillXp:generic:1'], [114, 'item:skillXp:specific:1'], [115, 'gold:42'],
+        [117, 'item:skillXp:random:1'], [118, 'item:skillXp:generic:1'], [119, 'item:raise:best:4.5'], [121, 'item:addSkill:martial:1'],
+        [122, 'item:heal:4'], [123, 'item:heal:4'], [125, 'item:heal:4.5'], [126, 'gold:51'], [127, 'item:skillXp:specific:1'],
+        [129, 'item:skillXp:random:1'], [130, 'gold:51'], [131, 'item:skillXp:generic:1'], [133, 'item:skillXp:specific:1'], [134, 'gold:51'],
+        [135, 'item:skillXp:random:1'], [137, 'item:skillXp:generic:1'], [138, 'gold:51'], [139, 'item:skillXp:specific:1'],
+        [141, 'item:skillXp:random:1'], [142, 'gold:51'], [143, 'item:skillXp:generic:1'], [145, 'item:skillXp:specific:1'], [146, 'gold:51'],
+        [147, 'item:skillXp:random:1'], [149, 'item:skillXp:generic:1'], [150, 'item:raise:generic:4.5'], [151, 'item:attrTrade'], [153, 'gold:62'],
+        [154, 'item:skillXp:specific:1'], [155, 'item:skillXp:random:1'], [157, 'gold:62'], [158, 'item:skillXp:generic:1'],
+        [159, 'item:skillXp:specific:1'], [161, 'gold:62'], [162, 'item:skillXp:random:1'], [163, 'item:skillXp:generic:1'], [165, 'gold:62'],
+        [166, 'item:skillXp:specific:1'], [167, 'item:heal:4.5'], [169, 'item:skillXp:random:1'], [170, 'gold:62'], [171, 'item:skillXp:generic:1'],
+        [173, 'item:skillXp:specific:1'], [174, 'gold:62'], [175, 'item:skillXp:random:1'], [177, 'item:skillXp:generic:1'], [178, 'gold:62'],
+        [179, 'item:skillXp:specific:1'], [181, 'item:skillXp:random:1'], [182, 'item:raise:best:5'], [183, 'item:rerollAttack'],
+        [185, 'item:addSkill:craft:3'], [186, 'gold:74'], [187, 'item:skillXp:generic:1'], [189, 'item:skillXp:specific:1'], [190, 'gold:74'],
+        [191, 'item:skillXp:random:1'], [193, 'item:skillXp:generic:1'], [194, 'gold:74'], [195, 'item:skillXp:specific:1'],
+        [197, 'item:skillXp:random:1'], [198, 'gold:74'], [199, 'item:skillXp:generic:1'], [201, 'item:skillXp:specific:1'], [202, 'gold:74'],
+        [203, 'item:skillXp:random:1'], [205, 'item:skillXp:generic:1'], [206, 'gold:74'], [207, 'item:skillXp:specific:1'],
+        [209, 'item:skillXp:random:1'], [210, 'gold:74'], [211, 'item:skillXp:generic:1'], [213, 'item:raise:generic:5'],
+        [214, 'item:addSkill:martial:3'], [215, 'item:annul'], [217, 'item:heal:5'], [218, 'item:skillXp:specific:1'], [219, 'gold:89'],
+        [221, 'item:skillXp:random:1'], [222, 'item:skillXp:generic:1'], [223, 'gold:89'], [225, 'item:skillXp:specific:1'],
+        [226, 'item:skillXp:random:1'], [227, 'gold:89'], [229, 'item:skillXp:generic:1'], [230, 'item:skillXp:specific:1'], [231, 'gold:89'],
+        [233, 'item:skillXp:random:1'], [234, 'item:skillXp:generic:1'], [235, 'gold:89'], [237, 'item:skillXp:specific:1'],
+        [238, 'item:skillXp:random:1'], [239, 'gold:89'], [241, 'item:skillXp:generic:1'], [242, 'item:skillXp:specific:1'], [243, 'gold:89'],
+        [245, 'item:skillXp:random:1'], [246, 'item:skillXp:generic:1'], [247, 'item:heal:5'], [249, 'gold:89'], [250, 'item:skillXp:specific:1'],
+        [251, 'item:skillXp:random:1'], [253, 'gold:89'], [254, 'item:skillXp:generic:1'], [255, 'item:skillXp:specific:1'], [257, 'gold:89'],
+        [258, 'item:skillXp:random:1'], [259, 'item:skillXp:generic:1'], [261, 'gold:89'], [262, 'item:skillXp:specific:1'],
+        [263, 'item:skillXp:random:1'], [265, 'gold:89'], [266, 'item:skillXp:generic:1'], [267, 'item:skillXp:specific:1'], [269, 'gold:89'],
+        [270, 'item:skillXp:random:1'], [271, 'item:skillXp:generic:1'], [273, 'gold:89'], [274, 'item:skillXp:specific:1'],
+        [275, 'item:skillXp:random:1'], [277, 'gold:106'],
+      ] as [number, string][],
       prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a unit ticket's promised Guaranteed skill lean, D-0472 item 8; a relic's or a Material's); +½★ each full round of the prizes, up to 4★
     },
     // D-0629 (the designer: "for prestige one do comment on WHAT prestige tier it is up. if its unnamed you should name them"): the
@@ -994,9 +1044,6 @@ innRows: [
   inventory: {
     building: 'Warehouse',   // D-0968: its building; built, it opens the Inventory
     tierStep: 0.1,           // D-0968 point 4: each tier step adds this to the Warehouse's effectiveness E (1.3 at tier 4)
-    // D-0976 (Claude's, the record D-0994): the ladder's rung k draws among the tiers up to floor(capBase + capPerRung x k): Uncommon at
-    // rung 1, Rare from rung 10, Epic from 20, Legendary from 30, Mythic from 40, Mythic++ from 50 (the late rungs, at tiny odds)
-    capBase: 2, capPerRung: 0.2,
     giftTier: 2,             // D-0970 (the artifact): the Warehouse's key event gives one Uncommon consumable
     craftMax: 3,             // the artifact (approved): Add a skill's craft form only for a unit with fewer than this many specific skills (the common skills not counted)
     volatileUp: 0.5,         // D-0973: the volatile raise's chance of +1/2 star (else -1/2 star, never below the skill's minimum)

@@ -5,7 +5,7 @@ import { describe, expect, it } from 'vitest';
 import { choices, itemValue, newGame, P, step } from '../src/engine';
 import { DECAY_NODE, claimRungs, decayFactor, makeBuilding, rung, rungFor } from '../src/engine/base';
 import {
-  COMBINE_NODE, RARITY, combineCost, combineView, combineWeek, drawItem, giftItem, giveItem, inventoryOpen, inventoryView, itemKey, itemTargets, itemTier, rarityWord, rungCap, rungItem, xpOf,
+  COMBINE_NODE, RARITY, combineCost, combineView, combineWeek, drawItem, giftItem, giveItem, inventoryOpen, inventoryView, itemKey, itemTargets, itemTier, rarityWord, xpOf,
 } from '../src/engine/inventory';
 import { newInjury, newTicket, prepareUnit, prizeRelic } from '../src/engine/roster';
 import { drawEvents } from '../src/engine/events/director';
@@ -58,34 +58,21 @@ describe('rarity (D-0971 to D-0975)', () => {
   });
 });
 
-describe('the ladder pays consumables (D-0976, D-0994)', () => {
-  it('the small rungs are consumable rungs; each names its consumable, drawn from its own stream', () => {
+describe('the ladder pays consumables (D-1103 point 333)', () => {
+  it('the small rungs are consumable rungs; each names its reward from the table', () => {
     const s = newGame({ seed: 4 });
     expect([1, 2, 3, 4].map(k => rung(k).kind)).toEqual(['item', 'item', 'item', 'relic']);
     const r = rungFor(s, 1);
-    expect(r.item).toEqual(rungItem(s, 1));
-    expect(r.text).toMatch(/\((Common|Uncommon)\+?, \d+ gold\)$/); // its gold value on the label
-    expect(rungItem(newGame({ seed: 4 }), 7)).toEqual(rungItem(s, 7)); // the seed and the rung decide it
-  });
-  it('a rung draws only tiers up to its cap; the cap climbs with the rung', () => {
-    expect(rungCap(1)).toBe(2);
-    expect(rungCap(30)).toBe(8);
-    expect(rungCap(50)).toBe(12);
-    for (let seed = 1; seed <= 40; seed++) for (const k of [1, 5, 10, 20, 30]) expect(itemTier(rungItem(newGame({ seed }), k))).toBeLessThanOrEqual(rungCap(k));
-  });
-  it('the draw follows the weights: Common most, Legendary and above seldom', () => {
-    const r = seedRng(9), n = 20000, got = RARITY.map(() => 0);
-    for (let i = 0; i < n; i++) { const t = itemTier(drawItem(r, 12)); got[t] = got[t]! + 1; }
-    // D-1098 point 11: the loot's base odds; Common and Common+ hold no item, so Uncommon leads
-    expect(got[0]).toBe(0);
-    expect(got[8]! / n).toBeLessThan(0.02);
-    expect(got[2]).toBeGreaterThan(got[4]!);
+    expect(r.item).toEqual({ kind: 'heal', star: 1 });
+    expect(r.text).toMatch(/\(Common\+?, \d+ gold\)$/); // its gold value on the label
+    expect(rungFor(newGame({ seed: 4 }), 2).item).toEqual(rungFor(s, 2).item); // a specific Skill XP item's skill: the seed and the rung decide it
+    expect(rungFor(s, 2).item?.skill).toBeTruthy();
   });
   it('a paid rung puts its consumable in the Inventory (kept before the Warehouse stands)', () => {
     const s = newGame({ seed: 2 });
     s.base.prestige.rungs = 1; s.base.prestige.held = 10000;
     const ev: GameEvent[] = [];
-    const want = rungItem(s, 1);
+    const want = rungFor(s, 1).item!;
     const lines = claimRungs(s, ev);
     expect(lines[0]).toMatch(/kept until you build a Warehouse/);
     expect(s.inv!.stacks.some(x => itemKey(x) === itemKey(want))).toBe(true);
@@ -262,7 +249,7 @@ describe('the combinator (D-0968, D-0972)', () => {
 
 describe('selling a consumable (D-1103 point 315)', () => {
   it('sells one of a stack for half its gold value, listed as a choice on the open stack, the last one back to the list', () => {
-    const s0 = warehouse(3), it = rungItem(s0, 12);
+    const s0 = warehouse(3), it: Item = { kind: 'heal', star: 2 };
     giveItem(s0, it); giveItem(s0, it);
     const key = itemKey(it), s = { ...s0, screen: { name: 'inventory' as const, id: key, from: 'base' as const } };
     const c = choices(s).find(x => x.id === 'ivs');

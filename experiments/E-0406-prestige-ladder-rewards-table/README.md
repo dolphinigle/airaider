@@ -5,7 +5,7 @@ date: 2026-11-25
 status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: What should each Prestige ladder consumable rung pay, sized by the company's WP at the level the paper reaches it, with two raise sets at the star-cap cusps?
-verdict: A paper proposal (docs/design/prestige-ladder.artifact.html). Each consumable rung is worth 0.88% of the company's week (gold), at least 20 gold, so the ladder pays today's total (24,349 gold). Filler rotates potion, Skill XP and gold; 12 rare copies; 13 raises at the cusps. Awaits the designer.
+verdict: Built (D-1103 point 333). The consumable rungs are a fixed table (P.prestige.ladder.rewards). It has 13 raises at the cusps (best skill first), 12 rare copies, 18 potions (two of each star), 110 Skill XP and 55 gold. Each XP or gold rung is sized at 0.876% of the company's week, at least 20 gold. The ladder pays 38,148 gold over the game, against 24,349 for the drawn one.
 decisions: [D-1103]
 commit: c83e0cbc2
 ---
@@ -53,3 +53,14 @@ The ladder's consumables can be sized from the key table with one number, the sh
 ## Next
 
 Once the designer rules: a ladder reward table in params (`[rung, item]` for every consumable rung, written by the paper from these rules), `rung()` reading it in place of `rungItem`, and the paper's R87 rule replaced by the cusp rule.
+
+## Build (D-1103 point 333)
+
+The designer, on the proposal: "too many healing potions: instead just give more skill XP of various kinds. id suggest ditribution is like 18 healing potions (2 copies of each star), 50 gold, 100 skill XP or something like that." / "then just impl". The raise order was not answered, so Claude's reading stands: best skill at the cusp, Raise any skill a level later.
+
+- **Inputs:** `rungs.json` holds every rung's paper level and value, read back from the proposal page. `rewards.mts` writes the table (run from v5: `npx tsx ../experiments/E-0406-prestige-ladder-rewards-table/rewards.mts`). It prints the table and the totals.
+- **Potions:** a star's two copies start at the level where the weekly quest first deals that star or more. That level comes from the paper's `quest(weeklyDiff(L), L)` budget × the injury cap (D-1112): 1★ Lv 1, 1½★ 6, 2★ 7, 2½★ 8, 3★ 12, 3½★ 13, 4★ and 4½★ 17, 5★ Lv 20. 5★ would come at Lv 21, but that level holds one rung, so it is capped to Lv 20. The second copy sits midway to the next star's first.
+- **The rest:** Skill XP, Skill XP, gold in turn. The XP forms go specific, random, generic in turn; each is its form's star nearest the rung's value.
+- **Totals:** potions 18 (11,452 g), Skill XP 110 (9,083 g), gold 55 (3,126 g), raises 13 (8,991 g), rares 12 (5,496 g). All: 38,148 g on 208 consumable rungs. The total is 57% over the drawn ladder, mostly from the 4★ to 5★ potions at their injury fee.
+- **Engine:** `rung()` reads the table: a gold rung (`kind: 'gold'`) adds its gold, and an item rung gives its item. A specific Skill XP item's skill is drawn from the rung's own stream. `rungItem` and `rungCap` are gone (capBase/capPerRung too). The paper's R87 now checks the table, and the paper writes no `ladder.raises`.
+- **Golden:** only seed 4 moves. Its first difference is week 45 done, when rung 11 pays the first gold rung (20 gold). The item rungs before it are kept, since there is no Warehouse yet.

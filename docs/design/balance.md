@@ -641,10 +641,13 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Check:** not on paper (events sit outside the table); the engine's `dealNow` (events/director.ts).
 - **Status:** holds: T1 events give 1★ 90%, 1.5★ 5.7%, 2★ 4.3% (a captive 1★ 95.7%, 1.5★ 4.3%).
 
-**R87. The ladder pays one generic raise (Raise any skill, +½★ up to its star) of each star 2★ to 5★, once each,** in place of a consumable rung's drawn consumable: each on the first consumable rung the paper pays at or after the reach of the raise's own level (`P.loot.itemLevel` 'raise:generic': 2★ Lv 11, 2½★ 13, 3★ 15, 3½★ 17, 4★ 19), and the two Lv 21 raises (4½★, 5★, Lv 21 reached as the paper ends) on the game's last two consumable rungs. The 2★ generic raise exists only here (loot deals 2½★ up); its level is the specific 2★'s cap level (9) + 2, as the other generic stars, and its rarity a tier under the 2½★'s (Epic). Claude's placement.
-- Designer: "make sur eprestige ladder gives one each of the genreric +1/2 star of each star level from 2* to 5* (all are only once so its fine)" (D-1103 point 3).
-- **Reads:** the paper's rung weeks (R41) and level reaches; `P.loot.itemLevel`.
-- **Check:** `R87` (seven raises 2★ to 5★ in rising rungs, each a consumable rung); balance-apply writes `P.prestige.ladder.raises`.
+**R87. The ladder's consumable rungs pay a fixed table** (D-1103 points 3 and 333, E-0406; `P.prestige.ladder.rewards`, written by `experiments/E-0406-*/rewards.mts` from the proposal docs/design/prestige-ladder.artifact.html): every consumable rung, once each, pays its row: `item:kind[:form][:star]` (a specific Skill XP item's skill drawn from the rung's own stream) or `gold:N`. Was a draw by rarity (D-0976, mostly healing potions) and seven fixed generic raises.
+- **The raises at the cusps:** an X★ raise lifts (X−½)★ to X★, so it lands on the first consumable rung at the level the (X−½)★ star cap is reached (`levelStarCap`: 7, 9, ..., 19). The best-skill raise (2½★ to 5★) is at the cusp, Raise any skill (2★ to 5★) a level after; the 2★ exists only as Raise any skill, at Lv 7.
+- **Rare copies:** 3 Attribute trades, 3 Reroll an attack, 2 Annul a skill, Add a craft skill 1★ and 3★, Add a martial skill 1★ and 3★, each at or after its own `P.loot.itemLevel`.
+- **Potions:** 18, two of each star 1★ to 5★, from the level the weekly quest first deals that star or more (its injury cap x its reward, D-1112; 5★ at Lv 20, the last level with rungs), the second copy midway to the next star's first.
+- **The rest:** Skill XP, Skill XP, gold in turn (110 and 55 on today's 278 rungs); the XP forms specific, random, generic in turn, each at its form's star nearest the rung's value; gold the value. A rung's value = 0.876% of the company's week (the key table's Company WP x `WP_TO_GOLD`), at least 20 gold. Past the table a consumable rung pays the last gold rung's gold. Claude's rules on the designer's split ("18 healing potions (2 copies of each star), 50 gold, 100 skill XP or something like that").
+- **Total:** 38,148 gold over the game (potions 11,452, Skill XP 9,083, gold 3,126, raises 8,991, rares 5,496); the drawn ladder paid 24,349.
+- **Check:** `R87` (the table covers every consumable rung once; 18 potions two a star; Raise any skill 2★ to 5★ and Raise best skill 2½★ to 5★, each best one first). balance-apply writes nothing for it; re-run rewards.mts when the rungs are re-applied.
 - **Status:** holds: rungs 39 (2★), 61 (2½★), 90 (3★), 119 (3½★), 182 (4★), 274 (4½★), 275 (5★) (D-1105; were 62, 183, 278, 279).
 
 ### 3.12 The fight
@@ -1065,7 +1068,7 @@ The quest budgets (R42, R43, R45), the loot on paper (R56-R67), the ticket count
 | 4★ | 103 | 16 (314.3) | 1056 |
 | 5★ | 276 | 21 (831.7) | 2363 |
 
-The ladder's recruit prizes past the first two unit tickets, as boxes (D-1099 point 25), [rung, star, worth]: [12, 2, 193] [24, 2, 272] [36, 2, 316] [48, 3, 611] [60, 3, 611] [72, 3, 701] [84, 3, 797] [96, 3, 897] [108, 4, 1056] [120, 4, 1627] [132, 4, 1627] [144, 4, 1627] [156, 4, 1860] [168, 4, 1860] [180, 4, 1860] [192, 4, 2106] [204, 4, 2106] [216, 4, 2363] [228, 4, 2363] [240, 4, 2363] [252, 4, 2363] [264, 4, 2363] [276, 4, 2363]. The ladder's generic raises (D-1103 point 3, R87), [rung, star]: [39, 2] [61, 2.5] [90, 3] [119, 3.5] [182, 4] [274, 4.5] [275, 5]. The ladder's own tickets a game: 2 recruits, 22 captives, 22 Materials, 1 relics, 23 boxes.
+The ladder's recruit prizes past the first two unit tickets, as boxes (D-1099 point 25), [rung, star, worth]: [12, 2, 193] [24, 2, 272] [36, 2, 316] [48, 3, 611] [60, 3, 611] [72, 3, 701] [84, 3, 797] [96, 3, 897] [108, 4, 1056] [120, 4, 1627] [132, 4, 1627] [144, 4, 1627] [156, 4, 1860] [168, 4, 1860] [180, 4, 1860] [192, 4, 2106] [204, 4, 2106] [216, 4, 2363] [228, 4, 2363] [240, 4, 2363] [252, 4, 2363] [264, 4, 2363] [276, 4, 2363]. The ladder's consumable rungs pay a fixed table (D-1103 point 333, R87: P.prestige.ladder.rewards, written by E-0406 rewards.mts). The ladder's own tickets a game: 2 recruits, 22 captives, 22 Materials, 1 relics, 23 boxes.
 
 | Anchor Lv | Relic from | Its value (gold) | Value star | Value bonus (the share divides by it) |
 |---|---|---|---|---|
