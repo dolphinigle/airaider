@@ -625,6 +625,7 @@ pts.push({ok: !tierBreak.length, text: tierBreak.length ? "A need or dread row u
 const single = [...goods.values()].filter(x => x.raw && !x.users.length && x.feeds.length === 1 && goods.get(x.feeds[0]).recipes.length > 1).map(x => x.name);
 if (single.length) pts.push({text: "Gathered goods that only serve as an alternative recipe for one good. Keep them or cut them?", goods: single});
 pts.push({text: "Tier 5 (postgame) luxury goods are to be designed for every need and building.", goods: []});
+pts.push({text: "To do with the goods reshuffle (many more T1 goods, to support scenarios): redo each faction's favoured goods, which are temporary until then (D-1103 point 411). The roster's goods: the Factions page, https://claude.ai/artifact/QztaQRoBSBiGsmb7xiwtLk#roster (docs/design/factions.artifact.html).", goods: []});
 if (missing.size) pts.push({text: "Named but not defined: " + [...missing].join(", "), goods: []});
 const op = document.getElementById("open");
 pts.forEach(p => { const d = el("div", "pt" + (p.ok ? " ok" : "")); d.append(el("p", "", esc(p.text)));

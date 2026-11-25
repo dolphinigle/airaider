@@ -162,6 +162,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <blockquote>"weird mods yes: counter mod whose answer is  amerc. in particular, it can make a usually non combat merc suddenly become valuable. so NOT T3 slot etc, this is IN ADDITION to any. faction quests can appear on all difficulties. [...] a quest thats rolled will first roll if it becomes a faction quest or not, same with requests. [...] WHENEVER thers a roll for skill etc, it tries to match the faction leaning. this means you NEED to put a faction's favored skills / traits in its data. [...] for requests, the favor bonus should be reduced to 10% since it does not add difficulties. for quest, it should be 10%, but ones with weird mods gets increased to 30% (so average stays at 20%)."<cite>the designer, 2026-11-26 (D-1103 point 402)</cite></blockquote>
     <blockquote>"btw not ALL T5 blueprints should be given" / "just pick one matching per faction"<cite>the designer, 2026-11-26 (D-1103 point 409)</cite></blockquote>
     <blockquote>"the rest of the blueprints will be given via other sources"<cite>the designer, 2026-11-26 (D-1103 point 410)</cite></blockquote>
+    <blockquote>"ok lets decide name later. lets decide the NON NAMES first. -- wolfkin feels wrong. id put ranged on elf. put elf's spirit on dragonkin. put dragonkin's mining on orcs. put orc's athletics on wolfkin. - wait why do we have more styles than races? i dont remember i thought we had one style per race or no? loot leans: the leans should just be one lean each. the RARE drops like "raise a skill" is "item lean" instead. every one of them has the "raise a skill" or skill xp as leans, just for their specific skills. for favored goods, just put its temporary. later we'll have to reshuffle goods properly by making much more T1s etc to support scenario -- do put link in the goods document to fix this when we do that. repropose the rest"<cite>the designer, 2026-11-26 (D-1103 point 411)</cite></blockquote>
   </details>
 </section>
 
@@ -231,11 +232,13 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <div class="scroll"><table>
     <thead><tr><th>Favour</th><th>Size</th><th>The rolls it leans</th><th>Example (an elf-coded faction)</th></tr></thead>
     <tbody>
-      <tr><td><b>Loot leans</b></td><td>2-3 loot rows</td><td>The prizes, from its own loot table</td><td>Research, wood</td></tr>
-      <tr><td><b>Favoured skills</b></td><td>2-3 skills</td><td>Its specific raises and Skill XP; each check's skill among the curio's options (the curio still sets the options, point 217); a loan's skill; a captive request's skill; the weird mod's answer</td><td>Nature, Lore</td></tr>
+      <tr><td><b>Loot lean</b> <span class="tag ok">designer, point 411</span></td><td>One plain loot row</td><td>The prizes, from its own loot table</td><td>Material ticket</td></tr>
+      <tr><td><b>Item lean</b> <span class="tag ok">designer, point 411</span></td><td>The same for all</td><td>Raise a skill and Skill XP, specific to its favoured skills</td><td>Nature, Lore, Ranged raises and XP</td></tr>
+      <tr><td><b>Favoured skills</b></td><td>2-3 skills</td><td>Its specific raises and Skill XP; each check's skill among the curio's options (the curio still sets the options, point 217); a loan's skill; a captive request's skill; the weird mod's answer</td><td>Nature, Lore, Ranged</td></tr>
       <tr><td><b>Favoured traits</b></td><td>1-3 traits, a race among them</td><td>A captive request's race and trait; recruits and captives in its rewards; the weird mod's answer</td><td>race: elf; Sharp-eyed</td></tr>
       <tr><td><b>Favoured backgrounds</b> <span class="tag ok">designer, point 405</span></td><td>2-3 of the 28 backgrounds</td><td>A captive request's background; recruits and captives in its rewards</td><td>Scholar, Shaman, Hunter</td></tr>
-      <tr><td><b>Favoured styles</b></td><td>1-2 Styles</td><td>A relic request's Style quality</td><td>Elven</td></tr>
+      <tr><td colspan="4" class="note">Favoured goods are temporary until the goods reshuffle (point 411).</td></tr>
+      <tr><td><b>Favoured style</b></td><td>Its race's Style (point 411)</td><td>A relic request's Style quality</td><td>Elven</td></tr>
       <tr><td><b>Favoured goods</b> <span class="tag ok">designer, point 403</span></td><td>At least one of each goods tier, T1 to T4 (4-8 in all)</td><td>Its Supply requests, at any office tier or quest level</td><td>T1 herbs, wood; T2 flowers, parchment; T3 honey, wine; T4 ink, fragrance</td></tr>
     </tbody>
   </table></div>
@@ -349,20 +352,29 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 <section id="content">
   <h2>Content drafts <span class="tag">after the system</span></h2>
   <p>First readings, kept for when the roster is drawn up.</p>
-  <h3 id="roster">The roster <span class="tag">Claude's draft, for review (point 409)</span></h3>
-  <p>One faction per race (point 337). Each row is what a scenario sets (point 395), its favours (points 401-407) and its one T5 blueprint (point 409). The split: <b>every skill, style and building blueprint has exactly one home</b>; each faction's first loot lean is its own. The tables below are drawn from one data block, and the coverage check at the end is computed from it.</p>
+  <h3 id="roster">The roster <span class="tag">Claude's draft, for review (points 409, 411)</span></h3>
+  <p>One faction per race (point 337). Each row is what a scenario sets (point 395), its favours (points 401-407, 411) and its one T5 blueprint (point 409). The split: <b>every skill and every race style has exactly one home</b>, and each faction has one blueprint. The tables below are drawn from one data block, and the coverage check at the end is computed from it. Names are decided later (point 411); the cards keep the first draft's.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Lean</th><th>Rule</th></tr></thead>
+    <tbody>
+      <tr><td><b>Loot lean</b> <span class="tag ok">designer, point 411</span></td><td>One a faction, on one of the plain loot rows: Gold, Goods, Recruit ticket, Captive ticket, Material ticket, Lootbox. Six rows for nine factions, so three are shared (Claude's picks).</td></tr>
+      <tr><td><b>Item lean</b> <span class="tag ok">designer, point 411</span></td><td>The same for every faction: <b>Raise a skill</b> and <b>Skill XP</b>, in the specific form for its favoured skills. The rare item rows (Add a skill, Healing potion, Attribute trade, Reroll an attack, Annul a skill) are no faction's lean.</td></tr>
+      <tr><td><b>Style</b> <span class="tag">Claude's, point 411</span></td><td>One a faction: its race's Style (D-0299). Classical and Gothic are the two Styles with no race ("tastes beyond race", D-0299; no Demonkin or Celestial race, D-0826), so no faction favours them.</td></tr>
+      <tr><td><b>Favoured goods</b> <span class="tag no">temporary (point 411)</span></td><td>A stand-in until the goods are reshuffled with many more T1 goods to support scenarios; then each faction's goods are redone (noted on the goods ledger's open points).</td></tr>
+    </tbody>
+  </table></div>
   <h3>Who they are</h3>
   <div class="grid" id="rosterCards"></div>
   <h3>Favours</h3>
   <div class="scroll"><table id="rosterFavours"></table></div>
-  <h3>Favoured goods</h3>
+  <h3>Favoured goods <span class="tag no">temporary</span></h3>
   <div class="scroll"><table id="rosterGoods"></table></div>
   <h3>Weird-mod answers and the T5 blueprint</h3>
   <p class="note">The answers follow from the favours: the faction's non-battle skills and its race (point 402's "Which"). The T5 blueprint is one building working one of its skills (point 409), drawn at a very high chance at 1000 until owned (point 399).</p>
   <div class="scroll"><table id="rosterAnswers"></table></div>
   <h3>Coverage check</h3>
   <div class="scroll"><table id="rosterCoverage"></table></div>
-  <p class="note">How the old reward specializations moved to loot leans: relics, battle items and research are not loot rows (the loot catalogue's "Not in loot"), so the catfolk lean the Lootbox (treasure), the wolfkin Reroll an attack and Attribute trade (fight boons), the elves Skill XP and Raise a skill (old lore). Favour, the specific raise and the specific Skill XP are on every faction's table and lean nothing.</p>
+  <p class="note">How the old reward specializations moved to loot leans: relics, battle items and research are not loot rows (the loot catalogue's "Not in loot"). So the catfolk (relics, treasure) lean the Lootbox; the wolfkin (battle items) lean Goods, since bombs and the hunt's hides and beasts are goods; the elves (research, old things) lean Material tickets, with the dragonkin; the eastern court (consumables) lean Gold, with the western league, its consumables coming through the item lean.</p>
 <script>
 const ROSTER = [
   { name: 'The Stenhold Jarls', race: 'northerner', home: 'Stenhold, a walled timber fort in the pine snows',
@@ -370,7 +382,7 @@ const ROSTER = [
     story: 'Nine holds that swore to one jarl after a hard winter war. They prize a strong arm and a kept oath, and send their young south to learn the trade of war.',
     voice: 'Short and blunt; says what it wants and what it pays.', line: 'The High Jarl needs blades at the east pass. Come in strength. We pay in silver.',
     banner: ['#4a5560', '#f1f1ec'], mark: 'a white pine on slate',
-    leans: ['Recruit ticket', 'Raise a skill'], skills: ['Melee', 'Leadership'], traits: ['Tough', 'Brave'],
+    lean: 'Recruit ticket', skills: ['Melee', 'Leadership'], traits: ['Tough', 'Brave'],
     backgrounds: ['Soldier', 'Officer', 'Knight'], styles: ['Rustic'],
     goods: { 1: ['wood'], 2: ['fish', 'rope'], 3: ['beer', 'practice weapons'], 4: ['frost essence', 'liqueur'] },
     t5: 'Training Ground' },
@@ -379,8 +391,8 @@ const ROSTER = [
     story: 'A league of sea towns run by their guilds, the cloth guild first among them. Everything has a price in Saltmere, and the League keeps the books.',
     voice: 'Polite and businesslike; talks in terms and dates.', line: 'The League has a contract for you. The terms are on the second page. Payment on delivery, as always.',
     banner: ['#1f3a5f', '#d9b44a'], mark: 'a gold scale on navy',
-    leans: ['Gold', 'Goods'], skills: ['Negotiation', 'Tailoring'], traits: ['Gregarious', 'Honest'],
-    backgrounds: ['Merchant', 'Noble', 'Sailor'], styles: ['Medieval', 'Classical'],
+    lean: 'Gold', skills: ['Negotiation', 'Tailoring'], traits: ['Gregarious', 'Honest'],
+    backgrounds: ['Merchant', 'Noble', 'Courtier'], styles: ['Medieval'],
     goods: { 1: ['flax', 'linen'], 2: ['basic clothes', 'boots'], 3: ['wool', 'gloves'], 4: ['fine clothes', 'dye'] },
     t5: 'Tailor' },
   { name: 'The Lantern Court', race: 'easterner', home: 'The Lantern City, a palace town on a still lake',
@@ -388,7 +400,7 @@ const ROSTER = [
     story: 'An old court of ministers, physicians and mages, ruled by a regent for a child emperor. Its gifts come in small boxes with long letters.',
     voice: 'Formal and careful; greets first, asks second.', line: 'The Regent sends her greetings and a small request. Please read it with care.',
     banner: ['#8e2a2a', '#1b1b1b'], mark: 'a paper lantern on crimson',
-    leans: ['Healing potion', 'Add a skill', 'Annul a skill'], skills: ['Alchemy', 'Doctor', 'Magic'], traits: ['Clever', 'Calm'],
+    lean: 'Gold', skills: ['Alchemy', 'Doctor', 'Magic'], traits: ['Clever', 'Calm'],
     backgrounds: ['Physician', 'Wizard', 'Monk'], styles: ['Japanese'],
     goods: { 1: ['herbs'], 2: ['bandages', 'salve'], 3: ['potion', 'magic scrolls'], 4: ['medicines', 'tea', 'lightning essence'] },
     t5: 'Alchemy Lab' },
@@ -397,7 +409,7 @@ const ROSTER = [
     story: 'Farming clans of the warm south and the caravans that carry their harvests. They feed half the roads and remember who helped on a bad one.',
     voice: 'Warm and loud; calls everyone friend.', line: 'Friend! The east road is bad again. We need good people on the wagons. There is food and coin in it.',
     banner: ['#d99a2b', '#1f7a73'], mark: 'a sun over a road on saffron',
-    leans: ['Goods', 'Lootbox'], skills: ['Cooking', 'Crafting', 'Animal Handling'], traits: ['Diligent', 'Kind'],
+    lean: 'Goods', skills: ['Cooking', 'Crafting', 'Animal Handling'], traits: ['Diligent', 'Kind'],
     backgrounds: ['Farmer', 'Cook', 'Artisan'], styles: ['Tropical'],
     goods: { 1: ['vegetables'], 2: ['grain', 'fruit'], 3: ['bread', 'cheese', 'pottery'], 4: ['sweets', 'feast'] },
     t5: 'Kitchen' },
@@ -406,8 +418,8 @@ const ROSTER = [
     story: 'Hunting packs bound by blood and a shared ridge. They pay in what the hunt needs and trust those who have hunted beside them.',
     voice: 'Few words, plain ones; talks about the hunt.', line: 'The pack needs help. Big beasts in the north woods. You hunt with us, you eat with us.',
     banner: ['#6b6f72', '#e8e0cc'], mark: 'a bone fang on grey',
-    leans: ['Reroll an attack', 'Attribute trade'], skills: ['Ranged', 'Survival'], traits: ['Nimble', 'Patient'],
-    backgrounds: ['Hunter', 'Bandit', 'Assassin'], styles: ['Tribal'],
+    lean: 'Goods', skills: ['Survival', 'Athletics'], traits: ['Nimble', 'Patient'],
+    backgrounds: ['Bandit', 'Freed Thrall', 'Sailor'], styles: ['Tribal'],
     goods: { 1: ['water'], 2: ['hides', 'leather'], 3: ['meat', 'bombs'], 4: ['beasts', 'spirit essence'] },
     t5: "Hunter's Lodge" },
   { name: 'The Velvet Bazaar', race: 'catfolk', home: 'Qasra, a covered market city in the dunes',
@@ -415,8 +427,8 @@ const ROSTER = [
     story: 'A market where anything can be bought, and a guild of finders who know where everything else is kept. Saffi takes a cut of all of it.',
     voice: 'Sly and friendly; likes a secret.', line: 'I have a job, and nobody else needs to know about it. Interested?',
     banner: ['#5b2a6e', '#d9b44a'], mark: 'a gold key on violet',
-    leans: ['Lootbox', 'Material ticket'], skills: ['Roguery', 'Artistry'], traits: ['Deceitful', 'Handsome'],
-    backgrounds: ['Thief', 'Entertainer', 'Courtier'], styles: ['Arabesque'],
+    lean: 'Lootbox', skills: ['Roguery', 'Artistry'], traits: ['Deceitful', 'Handsome'],
+    backgrounds: ['Thief', 'Entertainer', 'Assassin'], styles: ['Arabesque'],
     goods: { 1: ['linen'], 2: ['games', 'oil'], 3: ['charms', 'poison'], 4: ['jewelry', 'fine boots'] },
     t5: 'Salon' },
   { name: 'The Ash Concord', race: 'elf', home: 'The Ash Grove, a ring of old ash trees',
@@ -424,8 +436,8 @@ const ROSTER = [
     story: 'Circles of elves who keep old lore and older names. They ask small favours and remember every one.',
     voice: 'Quiet and slow; never in a hurry.', line: 'The Concord asks a favour. It is a small one, for now.',
     banner: ['#e9ece4', '#3f6b3a'], mark: 'a green ash leaf on white',
-    leans: ['Skill XP', 'Raise a skill'], skills: ['Nature', 'Lore', 'Spirit'], traits: ['Sharp-eyed', 'Quiet'],
-    backgrounds: ['Scholar', 'Shaman', 'Priest'], styles: ['Elven'],
+    lean: 'Material ticket', skills: ['Nature', 'Lore', 'Ranged'], traits: ['Sharp-eyed', 'Quiet'],
+    backgrounds: ['Scholar', 'Shaman', 'Hunter'], styles: ['Elven'],
     goods: { 1: ['herbs', 'wood'], 2: ['flowers', 'parchment'], 3: ['honey', 'wine'], 4: ['ink', 'fragrance'] },
     t5: 'Library' },
   { name: 'The Ember Vaults', race: 'dragonkin', home: 'The Ember Vaults, a mountain cut into vaults',
@@ -433,19 +445,19 @@ const ROSTER = [
     story: 'Dragonkin houses that mine, forge and hoard. Every stone and bar in the Vaults is counted, and they want more to count.',
     voice: 'Exact and a little proud; names weights and prices.', line: 'The Hoardwarden wants something found. He will weigh your fee in gold, to the grain.',
     banner: ['#1d1d1d', '#d9672b'], mark: 'an ember in a locked chest on black',
-    leans: ['Material ticket', 'Gold'], skills: ['Mining', 'Smithing'], traits: ['Proud', 'Greedy'],
-    backgrounds: ['Smith', 'Laborer', 'Apprentice'], styles: ['Ancient', 'Gothic'],
-    goods: { 1: ['water'], 2: ['coal', 'stone'], 3: ['iron ore', 'steel'], 4: ['gems', 'fire essence', 'steel tools'] },
+    lean: 'Material ticket', skills: ['Smithing', 'Spirit'], traits: ['Proud', 'Greedy'],
+    backgrounds: ['Smith', 'Priest', 'Apprentice'], styles: ['Ancient'],
+    goods: { 1: ['water'], 2: ['planks'], 3: ['steel', 'spirits'], 4: ['gems', 'fire essence', 'steel tools'] },
     t5: 'Smithy' },
   { name: 'The Red Tusk Warbands', race: 'orc', home: 'The Red Tusk camp, on the move, last seen at the river fords',
     leader: 'Warchief Grukka Red Tusk', envoy: 'Ogg, a scarred herald',
     story: 'Raiding bands under one warchief, who sell what they take, people included. They respect strength and pay for it.',
     voice: 'Rough and direct; short sentences.', line: 'Warchief says you fight good. He has work. Bring rope.',
     banner: ['#8f2b22', '#3b3b3b'], mark: 'a red tusk on iron',
-    leans: ['Captive ticket', 'Healing potion'], skills: ['Intimidation', 'Athletics'], traits: ['Scarred', 'Wrathful'],
-    backgrounds: ['Thug', 'Mercenary', 'Freed Thrall'], styles: ['Martial'],
-    goods: { 1: ['vegetables'], 2: ['gruel'], 3: ['cages', 'spirits'], 4: ['roast', 'dark essence'] },
-    t5: 'Work Yard' },
+    lean: 'Captive ticket', skills: ['Intimidation', 'Mining'], traits: ['Scarred', 'Wrathful'],
+    backgrounds: ['Thug', 'Mercenary', 'Laborer'], styles: ['Martial'],
+    goods: { 1: ['vegetables'], 2: ['coal', 'stone'], 3: ['iron ore', 'cages'], 4: ['roast', 'dark essence'] },
+    t5: 'Mine' },
 ];
 const RACE_SHOWN = { northerner: 'Northern human', westerner: 'Western human', easterner: 'Eastern human', southerner: 'Southern human', wolfkin: 'Wolfkin', catfolk: 'Catfolk', elf: 'Elf', dragonkin: 'Dragonkin', orc: 'Orc' };
 const BATTLE = ['Melee', 'Ranged', 'Magic', 'Spirit'];
@@ -459,7 +471,7 @@ const GOODS = {
   3: ['wool', 'honey', 'meat', 'fertilizer', 'sand', 'clay', 'iron ore', 'practice weapons', 'salt', 'pottery', 'bombs', 'cloak', 'gloves', 'belts and clasps', 'iron', 'steel', 'iron tools', 'glassware', 'cages', 'spirits', 'potion', 'poison', 'meal', 'bread', 'cheese', 'beer', 'wine', 'charms', 'magic scrolls'],
   4: ['beasts', 'gems', 'fine clothes', 'fine boots', 'jewelry', 'steel tools', 'dye', 'fragrance', 'liqueur', 'ink', 'medicines', 'tea', 'feast', 'roast', 'sweets', 'spirit essence', 'lightning essence', 'frost essence', 'fire essence', 'dark essence', 'strong fertilizer'],
 };
-const BUILDING_SKILL = { 'Training Ground': 'Leadership', Tailor: 'Tailoring', 'Alchemy Lab': 'Alchemy', Kitchen: 'Cooking', "Hunter's Lodge": 'Survival', Salon: 'Roguery', Library: 'Lore', Smithy: 'Smithing', 'Work Yard': 'Athletics' };
+const BUILDING_SKILL = { 'Training Ground': 'Leadership', Tailor: 'Tailoring', 'Alchemy Lab': 'Alchemy', Kitchen: 'Cooking', "Hunter's Lodge": 'Survival', Salon: 'Roguery', Library: 'Lore', Smithy: 'Smithing', Mine: 'Mining' };
 const short = f => f.name.replace(/^The /, '');
 const list = a => a.join(', ');
 document.getElementById('rosterCards').innerHTML = ROSTER.map(f => `<div class="card">
@@ -470,8 +482,8 @@ document.getElementById('rosterCards').innerHTML = ROSTER.map(f => `<div class="
   <span><i>${f.voice}</i></span>
   <blockquote style="font-size:14.5px;padding:8px 12px">“${f.line}”</blockquote>
 </div>`).join('');
-document.getElementById('rosterFavours').innerHTML = `<thead><tr><th>Faction</th><th>Loot leans</th><th>Skills</th><th>Traits</th><th>Backgrounds</th><th>Styles</th></tr></thead><tbody>` +
-  ROSTER.map(f => `<tr><td><b>${short(f)}</b></td><td>${list(f.leans)}</td><td>${list(f.skills)}</td><td>race: ${RACE_SHOWN[f.race].toLowerCase()}; ${list(f.traits)}</td><td>${list(f.backgrounds)}</td><td>${list(f.styles)}</td></tr>`).join('') + '</tbody>';
+document.getElementById('rosterFavours').innerHTML = `<thead><tr><th>Faction</th><th>Loot lean</th><th>Item lean</th><th>Skills</th><th>Traits</th><th>Backgrounds</th><th>Style</th></tr></thead><tbody>` +
+  ROSTER.map(f => `<tr><td><b>${short(f)}</b></td><td>${f.lean}</td><td>Raise a skill, Skill XP: ${list(f.skills)}</td><td>${list(f.skills)}</td><td>race: ${RACE_SHOWN[f.race].toLowerCase()}; ${list(f.traits)}</td><td>${list(f.backgrounds)}</td><td>${list(f.styles)}</td></tr>`).join('') + '</tbody>';
 document.getElementById('rosterGoods').innerHTML = `<thead><tr><th>Faction</th><th>T1</th><th>T2</th><th>T3</th><th>T4</th><th>All</th></tr></thead><tbody>` +
   ROSTER.map(f => `<tr><td><b>${short(f)}</b></td>${[1, 2, 3, 4].map(t => `<td>${list(f.goods[t])}</td>`).join('')}<td>${[1, 2, 3, 4].reduce((n, t) => n + f.goods[t].length, 0)}</td></tr>`).join('') + '</tbody>';
 document.getElementById('rosterAnswers').innerHTML = `<thead><tr><th>Faction</th><th>Weird-mod answers</th><th>T5 blueprint</th></tr></thead><tbody>` +
@@ -480,25 +492,27 @@ document.getElementById('rosterAnswers').innerHTML = `<thead><tr><th>Faction</th
 const count = (vals, pick) => vals.map(v => [v, ROSTER.filter(f => pick(f).includes(v)).length]);
 const verdict = (pairs, want) => { const bad = pairs.filter(([, n]) => !want(n)); return bad.length ? 'no: ' + bad.map(([v, n]) => `${v} ${n}`).join(', ') : 'yes'; };
 const homeless = pairs => pairs.filter(([, n]) => n === 0).map(([v]) => v);
-const sk = count(SKILLS, f => f.skills), st = count(STYLES, f => f.styles), bg = count(BACKGROUNDS, f => f.backgrounds), lr = count(LOOT_ROWS, f => f.leans);
+const RACE_STYLE = { northerner: 'Rustic', westerner: 'Medieval', easterner: 'Japanese', southerner: 'Tropical', wolfkin: 'Tribal', catfolk: 'Arabesque', elf: 'Elven', dragonkin: 'Ancient', orc: 'Martial' };
+const PLAIN_ROWS = ['Gold', 'Goods', 'Recruit ticket', 'Captive ticket', 'Material ticket', 'Lootbox'];
+const sk = count(SKILLS, f => f.skills), st = count(STYLES, f => f.styles), bg = count(BACKGROUNDS, f => f.backgrounds), lr = count(PLAIN_ROWS, f => [f.lean]);
 const t5 = ROSTER.map(f => [f.t5, ROSTER.filter(g => g.t5 === f.t5).length]);
 const work = count(SKILLS.filter(s => !BATTLE.includes(s)), f => f.skills);
-const firsts = ROSTER.map(f => [f.leans[0], ROSTER.filter(g => g.leans[0] === f.leans[0]).length]);
 const g1 = count(GOODS[1], f => f.goods[1]), gHi = count([...GOODS[2], ...GOODS[3], ...GOODS[4]], f => [...f.goods[2], ...f.goods[3], ...f.goods[4]]);
-const sizes = ROSTER.map(f => [short(f), f.skills.length >= 2 && f.skills.length <= 3 && f.backgrounds.length >= 2 && f.backgrounds.length <= 3 && f.styles.length <= 2 && f.leans.length >= 2 && f.leans.length <= 3 && [1, 2, 3, 4].every(t => f.goods[t].length) && [1, 2, 3, 4].reduce((n, t) => n + f.goods[t].length, 0) <= 8 ? 1 : 0]);
-const knownSkill = ROSTER.every(f => f.skills.every(s => SKILLS.includes(s))) && ROSTER.every(f => [1, 2, 3, 4].every(t => f.goods[t].every(g => GOODS[t].includes(g)))) && ROSTER.every(f => f.backgrounds.every(b => BACKGROUNDS.includes(b)) && f.styles.every(s => STYLES.includes(s)) && f.leans.every(l => LOOT_ROWS.includes(l)));
+const sizes = ROSTER.map(f => [short(f), f.skills.length >= 2 && f.skills.length <= 3 && f.backgrounds.length >= 2 && f.backgrounds.length <= 3 && f.styles.length === 1 && typeof f.lean === 'string' && [1, 2, 3, 4].every(t => f.goods[t].length) && [1, 2, 3, 4].reduce((n, t) => n + f.goods[t].length, 0) <= 8 ? 1 : 0]);
+const knownSkill = ROSTER.every(f => f.skills.every(s => SKILLS.includes(s))) && ROSTER.every(f => [1, 2, 3, 4].every(t => f.goods[t].every(g => GOODS[t].includes(g)))) && ROSTER.every(f => f.backgrounds.every(b => BACKGROUNDS.includes(b)) && f.styles.every(s => STYLES.includes(s)) && LOOT_ROWS.includes(f.lean));
 const rows = [
   ['All 21 skills, exactly one home each', verdict(sk, n => n === 1)],
   ['The 17 weird-mod skills, one faction each', verdict(work, n => n === 1)],
-  ['All 11 styles, exactly one home each', verdict(st, n => n === 1)],
+  ['Each faction favours its own race’s style, and no other', ROSTER.every(f => f.styles.length === 1 && f.styles[0] === RACE_STYLE[f.race]) ? 'yes' : 'no'],
+  ['The 9 race styles, exactly one home each', verdict(st.filter(([s]) => Object.values(RACE_STYLE).includes(s)), n => n === 1) + `; with no faction: ${homeless(st).join(', ')}`],
   ['The 9 races, one faction each', ROSTER.map(f => f.race).sort().join() === Object.keys(RACE_SHOWN).sort().join() ? 'yes' : 'no'],
   ['T5 blueprints: one building each, never shared', verdict(t5, n => n === 1) + ` (${ROSTER.length} of 45 buildings; the rest come from other sources, point 410)`],
-  ['No two factions share a first loot lean (second leans may repeat: 13 rows, 18 places)', verdict(firsts, n => n === 1)],
-  ['Every loot row leaned by someone', homeless(lr).length ? 'no: ' + homeless(lr).join(', ') : 'yes'],
+  ['One loot lean each, on a plain row (never a rare item)', ROSTER.every(f => PLAIN_ROWS.includes(f.lean)) ? 'yes' : 'no'],
+  ['Every plain row leaned, none by more than two (6 rows, 9 factions)', verdict(lr, n => n >= 1 && n <= 2) + `; shared: ${lr.filter(([, n]) => n === 2).map(([v]) => v).join(', ')}`],
   ['Backgrounds: at most one home', verdict(bg, n => n <= 1) + `; without a home: ${homeless(bg).join(', ') || 'none'} (28 backgrounds, 27 places)`],
   ['T1 goods: at most two homes (6 goods, 9 factions)', verdict(g1, n => n <= 2)],
   ['T2-T4 goods: at most one home', verdict(gHi, n => n <= 1) + `; ${gHi.filter(([, n]) => n).length} of ${gHi.length} placed`],
-  ['Sizes: 2-3 skills, 2-3 backgrounds, 1-2 styles, 2-3 leans, a good every tier, 8 goods at most', verdict(sizes, n => n === 1)],
+  ['Sizes: 2-3 skills, 2-3 backgrounds, one style, one loot lean, a good every tier, 8 goods at most', verdict(sizes, n => n === 1)],
   ['Every name is one the game has', knownSkill ? 'yes' : 'no'],
 ];
 document.getElementById('rosterCoverage').innerHTML = `<thead><tr><th>Check</th><th>Holds?</th></tr></thead><tbody>` + rows.map(([c, v]) => `<tr><td>${c}</td><td>${v}</td></tr>`).join('') + '</tbody>';
