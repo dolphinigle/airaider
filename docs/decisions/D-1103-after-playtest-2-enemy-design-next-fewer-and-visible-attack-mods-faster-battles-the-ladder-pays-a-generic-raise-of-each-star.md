@@ -458,6 +458,8 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 
 327. **The first recruit prize is 4★.** The designer, verbatim: "the FIRST recruit ticket reward should be a 4*, after that it can decrease again. this is to make player get the early dopamine". So rung 0 pays a 4★ recruit Unknown (`P.prestige.ladder.firstStar` 4, was 3, D-0366); the later prizes keep their own stars.
 
+328. **The Whetstone is made of wood.** The designer, verbatim: "change arsenal whetstone to use wood instead." So the Arsenal's Whetstone uses wood (was stone; `data/battleItems.ts`); golden regenerated (seed 4 first differs at week 43, its Arsenal standing).
+
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
 Problem now: a foe is a name on its family's one sprite, every foe in a fight alike, the battle mods quest-wide and invisible; an attack has up to 5 mods, most +10% and unfelt, emoji icons; a normal fight about 14 s of fight time, about 21 s watched at 1x (a held beat on every hit).

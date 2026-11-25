@@ -60,7 +60,7 @@ const bomb = (type: DamageType, name: string, mod: BattleMod): BattleItemDef => 
 export const BATTLE_ITEMS: BattleItemDef[] = [
   // T1: general buffs on the carrier (D-0981, D-0983; R93: +15% each, point 321); D-1006: on cheap goods
   { id: 'bandages', name: 'Bandages', tier: 1, who: 'any', goods: ['herbs'], unlock: 'Bandages', effect: 'bandages', text: 'heals 15% more of its max HP over the quest, shared over the heals between its fights' },
-  { id: 'whetstone', name: 'Whetstone', tier: 1, who: 'any', goods: ['stone'], unlock: 'Whetstone', effect: 'whetstone', text: '+15% damage all quest' },
+  { id: 'whetstone', name: 'Whetstone', tier: 1, who: 'any', goods: ['wood'], unlock: 'Whetstone', effect: 'whetstone', text: '+15% damage all quest' }, // D-1103 point 328: on wood (was stone)
   { id: 'jack', name: 'Padded jack', tier: 1, who: 'any', goods: ['hides'], unlock: 'Padded jack', effect: 'jack', text: '+15% max HP all quest' },
   // T2: reactive
   { id: 'map', name: 'Map', tier: 2, who: 'any', goods: ['parchment'], unlock: 'Map', effect: 'map', text: '+15% level on any check it takes' },
