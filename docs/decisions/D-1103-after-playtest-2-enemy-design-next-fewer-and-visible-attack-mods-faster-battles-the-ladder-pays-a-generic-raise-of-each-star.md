@@ -692,3 +692,5 @@ Questions put to the designer: (1) mods onto foes as rule species? (2) a boss ru
 389. **The cap of 2 is on faction conflict events.** The designer, verbatim: "at most 2 FACTION CONFLICT events yes." So at most 2 of the six relation shapes (point 388, alliances included, which the designer calls "conflict" shapes) run at once; the other events do not count toward it (point 387's cap made precise).
 
 390. **Intelligence events deal requests to lend mercs and buy captives.** The designer, verbatim: "intelligence is requests for lending mercs / buying captives" So the cold war and the intelligence alliance (point 388) deal requests: to lend a merc to a faction, and to sell it captives (the faction buys them). Point 388's reading (quests for the non-combat skills) withdrawn.
+
+391. **Trade events deal requests for goods and relics.** The designer, verbatim: "trade is goods and relic requests" So the trade war and the trade alliance (point 388) deal requests for goods and for relics. Point 388's price moves (Claude's addition) are dropped.
