@@ -1248,5 +1248,221 @@
   "why": "upskirt: a short skirt with nothing under it, and she kneels on one knee; an undergarment named under it",
   "before": "a bodice of dark scale plates that fully covers the bust, a short skirt of hanging gold chains over sea-silk, gold arm rings",
   "after": "a bodice of dark scale plates that fully covers the bust, a short skirt of hanging gold chains over sea-silk, over fitted shorts reaching to mid-thigh in the same colour, gold arm rings"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 30,
+  "name": "Elf brute-charmer",
+  "file": "table",
+  "field": "name",
+  "why": "moderation: a collared man on a chain leash, a crop and a leather bodice read as bondage (Claude: the image API refused the sheet; D-1103 point 314)",
+  "before": "Elf leash-mistress",
+  "after": "Elf brute-charmer"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 30,
+  "name": "Elf brute-charmer",
+  "file": "table",
+  "field": "gear",
+  "why": "moderation: a collared man on a chain leash, a crop and a leather bodice read as bondage (Claude: the image API refused the sheet; D-1103 point 314)",
+  "before": "a collared thrall brute on a long chain leash beside her, and a short leather crop",
+  "after": "an ensorcelled ogre brute bound to her will, crouched close at her side, and a slender silver wand she commands it with"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 30,
+  "name": "Elf brute-charmer",
+  "file": "table",
+  "field": "item",
+  "why": "moderation: a collared man on a chain leash, a crop and a leather bodice read as bondage (Claude: the image API refused the sheet; D-1103 point 314)",
+  "before": "companion (leashed thrall) + point",
+  "after": "companion (ensorcelled brute) + point (wand)"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 30,
+  "name": "Elf brute-charmer",
+  "file": "table",
+  "field": "clothes",
+  "why": "moderation: a collared man on a chain leash, a crop and a leather bodice read as bondage (Claude: the image API refused the sheet; D-1103 point 314)",
+  "before": "a fitted black leather bodice laced to the throat, a long black skirt split at the side over tall boots, black leather gloves",
+  "after": "a fitted black velvet bodice laced to the throat, a long black skirt split to mid-thigh over tall boots, black gloves"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 30,
+  "name": "Elf brute-charmer",
+  "file": "table",
+  "field": "twist",
+  "why": "moderation: a collared man on a chain leash, a crop and a leather bodice read as bondage (Claude: the image API refused the sheet; D-1103 point 314)",
+  "before": "sends her leashed brute forward and pulls him back when he has had enough",
+  "after": "sends her charmed brute forward and calls him back with a flick of the wand when he has had enough"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 30,
+  "name": "Elf leash-mistress",
+  "file": "poses",
+  "field": "held",
+  "why": "moderation: a collared man on a chain leash, a crop and a leather bodice read as bondage (Claude: the image API refused the sheet; D-1103 point 314)",
+  "before": [
+   "brute",
+   "crop"
+  ],
+  "after": [
+   "brute",
+   "wand"
+  ]
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 30,
+  "name": "Elf brute-charmer",
+  "file": "poses",
+  "field": "name",
+  "why": "moderation: a collared man on a chain leash, a crop and a leather bodice read as bondage (Claude: the image API refused the sheet; D-1103 point 314)",
+  "before": "Elf leash-mistress",
+  "after": "Elf brute-charmer"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 30,
+  "name": "Elf brute-charmer",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "moderation: a collared man on a chain leash, a crop and a leather bodice read as bondage (Claude: the image API refused the sheet; D-1103 point 314)",
+  "before": "feet apart, the leash chain in her left fist, the collared brute crouched waist-high at her side, the crop in her right hand, a cold, possessive stare",
+  "after": "feet apart, the wand raised at her chest in her right hand, the charmed brute crouched waist-high at her side, the left hand on his shoulder, a cold stare"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 30,
+  "name": "Elf brute-charmer",
+  "file": "poses",
+  "field": "poses.hurt",
+  "why": "moderation: a collared man on a chain leash, a crop and a leather bodice read as bondage (Claude: the image API refused the sheet; D-1103 point 314)",
+  "before": "stepping back on her left foot, the leash chain jerked, the brute flinching up at her side, the crop raised to guard, a hiss",
+  "after": "stepping back on her left foot, the wand raised to guard, the brute flinching up at her side, the black bob tossed, a hiss"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 30,
+  "name": "Elf brute-charmer",
+  "file": "poses",
+  "field": "poses.cry",
+  "why": "moderation: a collared man on a chain leash, a crop and a leather bodice read as bondage (Claude: the image API refused the sheet; D-1103 point 314)",
+  "before": "feet apart, the crop raised to head height, the brute crouched snarling at her side on its leash, a cold command",
+  "after": "feet apart, the wand raised to head height, the brute crouched snarling at her side, the left hand pointing right, a cold command"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 30,
+  "name": "Elf brute-charmer",
+  "file": "poses",
+  "field": "poses.kneel",
+  "why": "moderation: a collared man on a chain leash, a crop and a leather bodice read as bondage (Claude: the image API refused the sheet; D-1103 point 314)",
+  "before": "down on her right knee, the leash chain wound round her fist, the brute hunched beside her, the crop on her thigh, glaring right",
+  "after": "down on her right knee, the wand held before her chest, the brute hunched beside her, the left hand on the ground, glaring right"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 30,
+  "name": "Elf brute-charmer",
+  "file": "poses",
+  "field": "poses.windup",
+  "why": "moderation: a collared man on a chain leash, a crop and a leather bodice read as bondage (Claude: the image API refused the sheet; D-1103 point 314)",
+  "before": "feet apart, the leash chain drawn short, the brute bunched low at her side, the crop raised beside her face, the eyes narrowed",
+  "after": "feet apart, the wand drawn back across her body, the brute bunched low at her side, ready to spring, the eyes narrowed"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 30,
+  "name": "Elf brute-charmer",
+  "file": "poses",
+  "field": "poses.attack",
+  "why": "moderation: a collared man on a chain leash, a crop and a leather bodice read as bondage (Claude: the image API refused the sheet; D-1103 point 314)",
+  "before": "a step to the right, the crop flicked forward, the leash chain let out at full reach, the brute lunging at the enemy with a fist swung",
+  "after": "a step to the right, the wand flicked forward, the brute lunging at the enemy at full reach with a fist swung"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 30,
+  "name": "Elf brute-charmer",
+  "file": "poses",
+  "field": "poses.corpse",
+  "why": "moderation: a collared man on a chain leash, a crop and a leather bodice read as bondage (Claude: the image API refused the sheet; D-1103 point 314)",
+  "before": "crumpled dead on her side in a narrow heap, the leash chain slack in her open hand, the crop fallen, the eyes blank, the brute crouched beside her",
+  "after": "crumpled dead on her side in a narrow heap, the wand fallen from her open hand, the eyes blank, the brute slumped beside her"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 30,
+  "name": "Elf brute-charmer",
+  "file": "poses",
+  "field": "poses.castWindup",
+  "why": "moderation: a collared man on a chain leash, a crop and a leather bodice read as bondage (Claude: the image API refused the sheet; D-1103 point 314)",
+  "before": "feet apart, the leash chain held short, the crop tapping the brute's back at her side, a cold, amused stare",
+  "after": "feet apart, the wand touched to the brute's brow at her side, the left hand raised, a cold, amused stare"
+ },
+ {
+  "slug": "ensorcelled-thralls",
+  "index": 30,
+  "name": "Elf brute-charmer",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "moderation: a collared man on a chain leash, a crop and a leather bodice read as bondage (Claude: the image API refused the sheet; D-1103 point 314)",
+  "before": "the left foot forward, the crop pointed to the right, the brute hurled forward at full reach on the leash chain, both fists raised to smash",
+  "after": "the left foot forward, the wand pointed to the right, the brute hurled forward at full reach toward the enemy, both fists raised to smash"
+ },
+ {
+  "slug": "vampires",
+  "index": 26,
+  "name": "Black-rose vampire",
+  "file": "table",
+  "field": "face",
+  "why": "moderation: stacked cues (sultry, voluptuous, deep neckline, a cocked hip, half-lidded eyes, a rose at her lips, a blown kiss) (Claude: the image API refused the sheet; D-1103 point 314)",
+  "before": "a sultry face, red eyes, red-painted lips over small fangs, dark auburn hair in loose waves",
+  "after": "a cold, beautiful face, red eyes, dark red lips over small fangs, dark auburn hair in loose waves"
+ },
+ {
+  "slug": "vampires",
+  "index": 26,
+  "name": "Black-rose vampire",
+  "file": "table",
+  "field": "clothes",
+  "why": "moderation: stacked cues (sultry, voluptuous, deep neckline, a cocked hip, half-lidded eyes, a rose at her lips, a blown kiss) (Claude: the image API refused the sheet; D-1103 point 314)",
+  "before": "a black velvet gown with a deep neckline and a slit to mid-thigh, a corset bodice, black lace gloves",
+  "after": "a black velvet gown cut low with the bust fully covered by a corset bodice, the skirt slit to mid-thigh, black lace gloves"
+ },
+ {
+  "slug": "vampires",
+  "index": 26,
+  "name": "Black-rose vampire",
+  "file": "poses",
+  "field": "poses.idle",
+  "why": "moderation: stacked cues (sultry, voluptuous, deep neckline, a cocked hip, half-lidded eyes, a rose at her lips, a blown kiss) (Claude: the image API refused the sheet; D-1103 point 314)",
+  "before": "feet together, one hip cocked, the black rose held up at her lips by its long stem, the left hand on her hip, a cruel, red-lipped smile",
+  "after": "feet apart, the black rose held upright before her chest by its long stem, the left hand at her side, a cruel smile"
+ },
+ {
+  "slug": "vampires",
+  "index": 26,
+  "name": "Black-rose vampire",
+  "file": "poses",
+  "field": "poses.windup",
+  "why": "moderation: stacked cues (sultry, voluptuous, deep neckline, a cocked hip, half-lidded eyes, a rose at her lips, a blown kiss) (Claude: the image API refused the sheet; D-1103 point 314)",
+  "before": "feet apart, the rose drawn in to her lips, the eyes half lidded, a cruel smile",
+  "after": "feet apart, the rose drawn back across her body by its stem, the eyes narrowed, a cruel smile"
+ },
+ {
+  "slug": "vampires",
+  "index": 26,
+  "name": "Black-rose vampire",
+  "file": "poses",
+  "field": "poses.cast",
+  "why": "moderation: stacked cues (sultry, voluptuous, deep neckline, a cocked hip, half-lidded eyes, a rose at her lips, a blown kiss) (Claude: the image API refused the sheet; D-1103 point 314)",
+  "before": "feet apart, the rose held out at full reach toward the enemy to the right, the left hand blowing a kiss over it, a cruel smile",
+  "after": "feet apart, the rose held out at full reach toward the enemy to the right, the left hand opened beside it, a cruel smile"
  }
 ]

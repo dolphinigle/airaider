@@ -634,23 +634,23 @@
   }
  },
  {
-  "name": "Elf leash-mistress",
+  "name": "Elf brute-charmer",
   "rank": "normal",
   "archetype": "Animal Master",
   "held": [
    "brute",
-   "crop"
+   "wand"
   ],
   "poses": {
-   "idle": "feet apart, the leash chain in her left fist, the collared brute crouched waist-high at her side, the crop in her right hand, a cold, possessive stare",
-   "hurt": "stepping back on her left foot, the leash chain jerked, the brute flinching up at her side, the crop raised to guard, a hiss",
-   "cry": "feet apart, the crop raised to head height, the brute crouched snarling at her side on its leash, a cold command",
-   "kneel": "down on her right knee, the leash chain wound round her fist, the brute hunched beside her, the crop on her thigh, glaring right",
-   "windup": "feet apart, the leash chain drawn short, the brute bunched low at her side, the crop raised beside her face, the eyes narrowed",
-   "attack": "a step to the right, the crop flicked forward, the leash chain let out at full reach, the brute lunging at the enemy with a fist swung",
-   "corpse": "crumpled dead on her side in a narrow heap, the leash chain slack in her open hand, the crop fallen, the eyes blank, the brute crouched beside her",
-   "castWindup": "feet apart, the leash chain held short, the crop tapping the brute's back at her side, a cold, amused stare",
-   "cast": "the left foot forward, the crop pointed to the right, the brute hurled forward at full reach on the leash chain, both fists raised to smash"
+   "idle": "feet apart, the wand raised at her chest in her right hand, the charmed brute crouched waist-high at her side, the left hand resting on his head, a cold stare",
+   "hurt": "stepping back on her left foot, the wand raised to guard, the brute flinching up at her side, the black bob tossed, a hiss",
+   "cry": "feet apart, the wand raised to head height, the brute crouched snarling at her side, the left hand pointing right, a cold command",
+   "kneel": "down on her right knee, the wand held before her chest, the brute hunched beside her, the left hand on the ground, glaring right",
+   "windup": "feet apart, the wand drawn back across her body, the brute bunched low at her side, ready to spring, the eyes narrowed",
+   "attack": "a step to the right, the wand flicked forward, the brute lunging at the enemy at full reach with a fist swung",
+   "corpse": "crumpled dead on her side in a narrow heap, the wand fallen from her open hand, the eyes blank, the brute slumped beside her",
+   "castWindup": "feet apart, the wand touched to the brute's brow at her side, the left hand raised, a cold, amused stare",
+   "cast": "the left foot forward, the wand pointed to the right, the brute hurled forward at full reach toward the enemy, both fists raised to smash"
   }
  },
  {

@@ -1,1266 +1,1266 @@
 [
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Guardian",
-    "rank": "normal",
-    "name": "Orc buckled-shield thrall",
-    "member": "spellbound thralls",
-    "people": true,
-    "race": "orc",
-    "gender": "man",
-    "height_cm": 192,
-    "build": "bara",
-    "body": "a heavy bara orc, a huge chest and thick arms, moss-green skin, a chain looped round each shoulder and through each armpit",
-    "face": "a broad orc face, moss-green skin, short tusks, a shaved head, empty eyes glowing violet-pink",
-    "expression": "an empty, glowing stare, the jaw slack and set",
-    "archetype_family": "hollow puppet",
-    "twist": "his mistress buckled the shield onto him herself, and only her hands can undo it",
-    "personality": "stands where he is put and does not fall; feels nothing",
-    "clothing_family": "skimpy",
-    "clothes": "a short loincloth of grey wool on a wide leather belt, shoulder-loop chains crossing at his back, a loose iron collar low on the collarbones, bare legs",
-    "details": "iron cuffs on both wrists, a short broken leash chain hanging from the collar ring",
-    "gear": "a tall shield of black leather over iron, buckled to his left forearm by three leather straps, and a short iron club",
-    "item": "shield + haft",
-    "colors": [
-      [
-        "steel",
-        "#9aa0a8"
-      ],
-      [
-        "rust",
-        "#a8542a"
-      ],
-      [
-        "forest",
-        "#2a4a3a"
-      ]
-    ],
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Guardian",
-    "rank": "boss",
-    "name": "The Stocked Bulwark",
-    "member": "spellbound thralls",
-    "people": true,
-    "race": "dragonkin",
-    "gender": "man",
-    "height_cm": 240,
-    "build": "bara",
-    "body": "a colossal bara dragonkin man, a vast chest and arms under slate-grey scales with a pale belly plate, an iron chain harness crossing his chest",
-    "face": "a heavy dragon's head, blunt horns sawn short and capped in steel, eyes glowing violet-pink and empty",
-    "expression": "a vacant, glowing stare, utterly unmoved",
-    "archetype_family": "hollow puppet",
-    "twist": "his master locked both his wrists in the stock and riveted the shield to it",
-    "personality": "a wall that walks where the master points",
-    "clothing_family": "revealing",
-    "clothes": "an iron chain harness crossing his bare chest to a ring on the breastbone, a leather war kilt with steel studs, a loose iron collar, leather greaves",
-    "details": "steel caps on the sawn horns, a broken leash chain on the collar",
-    "gear": "a heavy iron wrist stock locking both forearms together, a tower shield riveted to its face",
-    "item": "shield (riveted to the wrist stock)",
-    "colors": [
-      [
-        "dark grey",
-        "#3a3a40"
-      ],
-      [
-        "bronze",
-        "#a07a3a"
-      ],
-      [
-        "ice blue",
-        "#a8d0e0"
-      ]
-    ],
-    "signature": "a tower shield riveted onto the iron stock that locks both his wrists, a wall he can never put down",
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Heavyweight",
-    "rank": "normal",
-    "name": "Nordic harnessed hammer",
-    "member": "spellbound thralls",
-    "people": true,
-    "race": "northerner",
-    "gender": "man",
-    "heritage": "nordic",
-    "skin": "fair",
-    "height_cm": 188,
-    "build": "musclegut",
-    "body": "a heavy musclegut build, a hard round belly and a broad chest, fair skin with red-gold chest hair, a leather X harness across the chest",
-    "face": "A Nordic face, fair skin, a broad nose and a square bearded jaw, a copper beard, eyes glowing violet-pink and empty",
-    "expression": "a blank, heavy-lidded glowing stare",
-    "archetype_family": "brute",
-    "twist": "was a smith once and still swings like one, blow after blow, without stopping",
-    "personality": "slow, tireless and mindless",
-    "clothing_family": "revealing",
-    "clothes": "a leather strap harness crossing his bare chest and belly, low-slung wool breeches on a leather belt, a loose iron collar, bare feet",
-    "details": "iron wrist cuffs, a strip of wine-red ribbon tied to the collar by his mistress",
-    "gear": "a huge two-handed iron war hammer",
-    "item": "haft: the hammer head",
-    "colors": [
-      [
-        "wine",
-        "#6a2030"
-      ],
-      [
-        "steel",
-        "#9aa0a8"
-      ],
-      [
-        "pale gold",
-        "#e0c890"
-      ]
-    ],
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Heavyweight",
-    "rank": "boss",
-    "name": "The Blind Giant",
-    "member": "spellbound thralls",
-    "people": true,
-    "race": "southerner",
-    "gender": "man",
-    "heritage": "tribal",
-    "skin": "brown",
-    "height_cm": 235,
-    "build": "bear",
-    "body": "a towering bear build, a massive belly and chest over heavy muscle, deep brown skin, an iron chain harness over the chest and shoulders",
-    "face": "A tribal southern face, deep brown skin, a broad nose, heavy brows and a thick black beard, a black leather blindfold buckled over the eyes, violet-pink light leaking round its edges",
-    "expression": "a blind, slack-jawed menace, the head cocked to listen",
-    "archetype_family": "savage",
-    "twist": "is kept blindfolded so he never sees what his master makes him cut",
-    "personality": "a hulking puppet that swings at whatever the master's voice names",
-    "clothing_family": "skimpy",
-    "clothes": "a short rawhide loincloth on a chain belt, an iron chain harness crossing his chest, a loose heavy iron collar, iron cuffs",
-    "details": "old chain marks on the wrists, a broken leash link hanging from the collar, the blindfold's buckle at the back of the skull",
-    "gear": "a huge two-handed greatsword, its grip chained to both of his wrist cuffs",
-    "item": "blade (two-handed)",
-    "colors": [
-      [
-        "faded cream",
-        "#d8d0bc"
-      ],
-      [
-        "iron black",
-        "#1c1c20"
-      ],
-      [
-        "ochre",
-        "#c0802a"
-      ]
-    ],
-    "signature": "a greatsword as tall as a man chained to both his wrists, and the buckled blindfold he never takes off",
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Rogue",
-    "rank": "normal",
-    "name": "Blindfolded knife thrall",
-    "member": "spellbound thralls",
-    "people": true,
-    "race": "catkin",
-    "gender": "woman",
-    "height_cm": 170,
-    "build": "slender",
-    "body": "a slender lithe catkin woman, a narrow waist and long legs, pale skin, a leather strap harness over a corset",
-    "face": "a fine face, grey cat ears, a black silk blindfold tied over her eyes with a faint violet-pink glow seeping round it, short black hair",
-    "expression": "a still, blind, tilted-head menace",
-    "archetype_family": "cold killer",
-    "twist": "fights blindfolded, guided only by her mistress's whisper",
-    "personality": "silent and eerily precise",
-    "clothing_family": "skintight",
-    "clothes": "a black leather corset over a fitted black body wrap, fitted black breeches, leather straps round both thighs, a loose iron collar",
-    "details": "a grey cat tail with a steel ring, a broken leash chain hanging down her back",
-    "gear": "two long thin daggers",
-    "item": "blade ×2",
-    "colors": [
-      [
-        "violet",
-        "#6a3a9a"
-      ],
-      [
-        "black",
-        "#141218"
-      ],
-      [
-        "silver",
-        "#c8ccd4"
-      ]
-    ],
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Rogue",
-    "rank": "boss",
-    "name": "The Master's Favourite",
-    "member": "spellbound thralls",
-    "people": true,
-    "race": "westerner",
-    "gender": "woman",
-    "heritage": "european",
-    "skin": "fair",
-    "height_cm": 205,
-    "build": "voluptuous",
-    "body": "a tall voluptuous woman, a full bust and wide hips cinched by a corset, fair porcelain skin",
-    "face": "A European face, fair porcelain skin, a high-bridged nose, full red lips and eyes glowing violet-pink, chestnut hair in long glossy curls",
-    "expression": "a glowing, adoring stare that turns murderous",
-    "archetype_family": "fanatic",
-    "twist": "was dressed up by her master as his prize and kills anyone who looks at him",
-    "personality": "devoted, possessive and jealous of every other thrall",
-    "clothing_family": "revealing",
-    "clothes": "a wine-red lace-and-leather corset, a short black skirt split to mid-thigh over knee-length leggings of the same colour, long black gloves, thigh-high black boots, a jewelled collar worn low",
-    "details": "a silver leash chain hanging broken from the jewelled collar, a beauty mark on one cheek",
-    "gear": "two crescent-bladed knives with jewelled grips",
-    "item": "blade ×2",
-    "colors": [
-      [
-        "wine",
-        "#6a2030"
-      ],
-      [
-        "ivory lace",
-        "#f0e8e0"
-      ],
-      [
-        "gold",
-        "#c8a040"
-      ]
-    ],
-    "signature": "a jewelled collar and silver leash, her master's gift, and the crescent knives he had made to match",
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Balanced Fighter",
-    "rank": "normal",
-    "name": "Japanese collared swordsman",
-    "member": "spellbound thralls",
-    "people": true,
-    "race": "easterner",
-    "gender": "man",
-    "heritage": "japanese",
-    "skin": "fair",
-    "height_cm": 178,
-    "build": "hunk",
-    "body": "a muscular hunk build, a firm chest and flat stomach, fair skin, chains looped round each shoulder and through each armpit",
-    "face": "A Japanese face, fair skin, a narrow jaw, sharp single-lidded eyes glowing violet-pink, black hair loose to the shoulders",
-    "expression": "an empty, glowing stare",
-    "archetype_family": "hollow puppet",
-    "twist": "was a duellist of a great house and still bows before he kills",
-    "personality": "formal, empty and swift",
-    "clothing_family": "revealing",
-    "clothes": "a grey hakama tied low on the hips, bare chest, shoulder-loop chains crossing at his back, a loose iron collar, leather wrist cuffs",
-    "details": "a faded house crest on the hakama, a broken leash chain on the collar",
-    "gear": "a plain straight sword with a cord-wrapped grip",
-    "item": "blade",
-    "colors": [
-      [
-        "dark grey",
-        "#3a3a40"
-      ],
-      [
-        "indigo",
-        "#2a3060"
-      ],
-      [
-        "faded cream",
-        "#d8d0bc"
-      ]
-    ],
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Balanced Fighter",
-    "rank": "boss",
-    "name": "The Silver Mesmerist",
-    "member": "masters and mistresses",
-    "people": true,
-    "race": "elf",
-    "gender": "man",
-    "height_cm": 225,
-    "build": "hunk",
-    "body": "a tall muscular elf man, a broad chest and long limbs, pale skin, a black leather harness over an open shirt",
-    "face": "a handsome elven face, long pointed ears hung with silver chains, violet eyes, silver hair tied back",
-    "expression": "a mocking, cruel smirk",
-    "archetype_family": "mocking duelist",
-    "twist": "lets the enemy's own thralls watch as he duels them",
-    "personality": "vain, elegant and toying",
-    "clothing_family": "revealing",
-    "clothes": "a long violet velvet coat over an open white shirt, a black leather chest harness, fitted black breeches, high boots",
-    "details": "silver chains from ear to collar, a ring of keys at his belt",
-    "gear": "a slim longsword whose pommel is a swinging crystal pendulum",
-    "item": "blade",
-    "colors": [
-      [
-        "violet",
-        "#6a3a9a"
-      ],
-      [
-        "silver",
-        "#c0c4cc"
-      ],
-      [
-        "sky blue",
-        "#7ab0e0"
-      ]
-    ],
-    "signature": "a sword whose pommel is a mesmer pendulum, and a ring of keys to every collar in his house",
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Sniper",
-    "rank": "normal",
-    "name": "Wolfkin cuffed arbalest",
-    "member": "spellbound thralls",
-    "people": true,
-    "race": "wolfkin",
-    "gender": "woman",
-    "height_cm": 172,
-    "build": "slender",
-    "body": "a slender wolfkin woman, long legs, a narrow waist and fine arms, tanned skin, a rawhide harness in an X over her chest",
-    "face": "a sharp face, brown wolf ears, eyes glowing violet-pink and empty, brown hair in a rough braid",
-    "expression": "a flat, glowing, unblinking stare",
-    "archetype_family": "hollow puppet",
-    "twist": "the windlass is chained to her cuff so the bow is never far from her",
-    "personality": "patient as a trap; shoots whatever the master looks at",
-    "clothing_family": "skimpy",
-    "clothes": "a rawhide X harness over a short grey breast band, a short grey wrap at the hips over knee-length leggings of the same colour, leather thigh straps, a loose iron collar",
-    "details": "a brown wolf tail, iron wrist cuffs, a broken leash hanging from the collar",
-    "gear": "a heavy arbalest, its windlass chained to her left wrist cuff",
-    "item": "launcher (crossbow)",
-    "colors": [
-      [
-        "steel",
-        "#9aa0a8"
-      ],
-      [
-        "moss",
-        "#5a6a3a"
-      ],
-      [
-        "black",
-        "#18161a"
-      ]
-    ],
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Sniper",
-    "rank": "boss",
-    "name": "The Leashed Eye",
-    "member": "spellbound thralls",
-    "people": true,
-    "race": "northerner",
-    "gender": "woman",
-    "heritage": "slavic",
-    "skin": "fair",
-    "height_cm": 210,
-    "build": "curvy",
-    "body": "a tall curvy woman, full hips and bust under a laced leather bodice, fair skin",
-    "face": "A Slavic face, fair skin, broad high cheekbones, a strong chin and one eye glowing violet-pink, the other behind a leather eyepatch, platinum hair in a long braid",
-    "expression": "a cold, one-eyed glowing stare",
-    "archetype_family": "cold killer",
-    "twist": "her mistress holds the leash, and she shoots where the leash tugs",
-    "personality": "remote and absolute; never misses twice",
-    "clothing_family": "non-revealing, body-hugging",
-    "clothes": "a fitted black leather bodice laced to the throat, fitted grey breeches, tall boots, a loose steel collar with a long leash chain",
-    "details": "a long steel leash chain trailing from the collar, a leather eyepatch",
-    "gear": "a great arbalest as long as she is tall, with a steel windlass",
-    "item": "launcher (crossbow)",
-    "colors": [
-      [
-        "faded cream",
-        "#d8d0bc"
-      ],
-      [
-        "wine",
-        "#6a2030"
-      ],
-      [
-        "slate",
-        "#4a5260"
-      ]
-    ],
-    "signature": "an arbalest as long as she is tall, and the long steel leash that ties her to her mistress",
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Shooter",
-    "rank": "normal",
-    "name": "Islander chain-cuff crossbowman",
-    "member": "spellbound thralls",
-    "people": true,
-    "race": "southerner",
-    "gender": "man",
-    "heritage": "beach",
-    "skin": "tanned",
-    "height_cm": 182,
-    "build": "hunk",
-    "body": "a muscular hunk build, a broad chest and narrow waist, tanned skin, a leather strap harness across the chest",
-    "face": "A Polynesian islander face, tanned skin, a broad nose, full lips and eyes glowing violet-pink, black curls cropped short",
-    "expression": "a vacant, glowing stare",
-    "archetype_family": "hollow puppet",
-    "twist": "his cuffs are joined by a long chain he shoots across",
-    "personality": "quick and mechanical; reloads without looking",
-    "clothing_family": "skimpy",
-    "clothes": "a short grey cloth wrap at the hips on a leather belt, a leather strap harness over the bare chest, a loose iron collar",
-    "details": "iron wrist cuffs joined by a long chain, a broken leash on the collar",
-    "gear": "a hand crossbow in each hand",
-    "item": "launcher ×2 (hand crossbows)",
-    "colors": [
-      [
-        "dark grey",
-        "#3a3a40"
-      ],
-      [
-        "teal",
-        "#2a8a8a"
-      ],
-      [
-        "steel",
-        "#9aa0a8"
-      ]
-    ],
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Shooter",
-    "rank": "boss",
-    "name": "The Riveted Arm",
-    "member": "spellbound thralls",
-    "people": true,
-    "race": "dragonkin",
-    "gender": "woman",
-    "height_cm": 212,
-    "build": "voluptuous",
-    "body": "a tall voluptuous dragonkin woman, a full bust lifted by the corset, a narrow waist, wide hips and thick thighs, ivory skin with copper scale patches at the shoulders, a chain harness over a corset",
-    "face": "a sharp face, two copper horns swept back, eyes glowing violet-pink, copper hair cut short",
-    "expression": "a cold, glowing glare",
-    "archetype_family": "savage",
-    "twist": "her master riveted the crossbow onto her arm so she would never set it down",
-    "personality": "relentless; fires until the magazine is empty and then charges",
-    "clothing_family": "revealing",
-    "clothes": "a black leather corset with a chain harness over the shoulders, a short leather skirt over fitted shorts reaching to mid-thigh in the same colour, thigh-high boots, a loose iron collar",
-    "details": "a copper-scaled tail, iron cuffs, a broken leash chain at the collar",
-    "gear": "a repeating crossbow built into a steel gauntlet riveted to her right forearm",
-    "item": "launcher (crossbow gauntlet)",
-    "colors": [
-      [
-        "violet",
-        "#6a3a9a"
-      ],
-      [
-        "copper",
-        "#b8683a"
-      ],
-      [
-        "faded cream",
-        "#d8d0bc"
-      ]
-    ],
-    "signature": "a repeating crossbow riveted into her own steel arm, its bolt magazine strapped across her back",
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Thrower",
-    "rank": "normal",
-    "name": "Desert collar-disc thrall",
-    "member": "spellbound thralls",
-    "people": true,
-    "race": "southerner",
-    "gender": "woman",
-    "heritage": "desert",
-    "skin": "tanned",
-    "height_cm": 170,
-    "build": "curvy",
-    "body": "a curvy woman, full hips and bust, tanned skin, a chain looped round each shoulder and through each armpit",
-    "face": "A desert face, tanned skin, a fine hooked nose, full lips and kohl-lined eyes glowing violet-pink, black hair loose to the waist",
-    "expression": "a blank, glowing stare with parted lips",
-    "archetype_family": "savage",
-    "twist": "throws open steel collars like discs, and each one that lands is one more for her master",
-    "personality": "wild and quick, howling without words",
-    "clothing_family": "skimpy",
-    "clothes": "a short wine-red silk wrap at the breast and hips over knee-length leggings of the same colour, shoulder-loop chains, a loose iron collar, bare feet",
-    "details": "iron cuffs on both ankles, a broken leash chain on the collar",
-    "gear": "a stack of open steel collars on her left arm, one drawn back to throw like a disc",
-    "item": "thrown (collar disc)",
-    "colors": [
-      [
-        "wine",
-        "#6a2030"
-      ],
-      [
-        "sand",
-        "#d8b878"
-      ],
-      [
-        "steel",
-        "#9aa0a8"
-      ]
-    ],
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Thrower",
-    "rank": "boss",
-    "name": "The Shackle-Flinger",
-    "member": "spellbound thralls",
-    "people": true,
-    "race": "wolfkin",
-    "gender": "man",
-    "height_cm": 230,
-    "build": "bara",
-    "body": "a towering bara wolf-man, a massive chest and arms under black fur with a grey chest, an iron chain harness across the chest",
-    "face": "a heavy wolf's head, a scarred muzzle, eyes glowing violet-pink and empty, ears clipped with iron rings",
-    "expression": "a slack-jawed, glowing stare, fangs showing",
-    "archetype_family": "hollow puppet",
-    "twist": "throws open shackles that snap shut on whatever they hit",
-    "personality": "mindless and tireless; collects new captives for his master",
-    "clothing_family": "skimpy",
-    "clothes": "a short leather loincloth on a chain belt, an iron chain harness crossing his chest, a loose iron collar, iron cuffs",
-    "details": "iron rings on the ears, a long broken leash chain from the collar",
-    "gear": "heavy iron shackles on chains, thrown open, and a great coil of them carried on his arm",
-    "item": "thrown (shackles)",
-    "colors": [
-      [
-        "dark grey",
-        "#3a3a40"
-      ],
-      [
-        "blood orange",
-        "#c04a20"
-      ],
-      [
-        "bone",
-        "#e8e0cc"
-      ]
-    ],
-    "signature": "a whole coil of linked shackles as heavy as a man, flung open in one throw",
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Alchemist",
-    "rank": "normal",
-    "name": "European philtre-monger",
-    "member": "masters and mistresses",
-    "people": true,
-    "race": "westerner",
-    "gender": "man",
-    "heritage": "european",
-    "skin": "fair",
-    "height_cm": 180,
-    "build": "mature",
-    "body": "a mature man's build, lean and upright, fair skin with violet stains on the fingers",
-    "face": "A European face, fair skin, a sharp high-bridged nose, cold grey eyes and a trimmed dark goatee, black hair greying at the temples",
-    "expression": "a sly, appraising stare",
-    "archetype_family": "schemer",
-    "twist": "won his first thrall with a love-draught and has never stopped brewing",
-    "personality": "smooth, patient and utterly without conscience",
-    "clothing_family": "non-revealing, body-hugging",
-    "clothes": "a fitted wine-red waistcoat and black velvet coat, fitted black breeches, polished boots, black leather gloves",
-    "details": "a silver chain from waistcoat to collar, a ring of thrall keys at his hip",
-    "gear": "a leather bandolier of stoppered crystal philtres of charm-draught, one held up to throw",
-    "item": "thrown (philtre)",
-    "colors": [
-      [
-        "steel",
-        "#9aa0a8"
-      ],
-      [
-        "plum",
-        "#5a2a4a"
-      ],
-      [
-        "olive",
-        "#6a6a30"
-      ]
-    ],
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Alchemist",
-    "rank": "boss",
-    "name": "The Perfumer",
-    "member": "masters and mistresses",
-    "people": true,
-    "race": "catkin",
-    "gender": "woman",
-    "height_cm": 210,
-    "build": "voluptuous",
-    "body": "a tall voluptuous catkin woman, a full bust and wide hips in a tight corset, light olive skin",
-    "face": "a sultry face, cream cat ears with violet tips, heavy-lidded gold eyes, full painted lips, cream hair in a high coil",
-    "expression": "a slow, gloating stare",
-    "archetype_family": "glutton for power",
-    "twist": "breathes one scent and the room is hers",
-    "personality": "purring, insatiable and cruel to anyone who resists",
-    "clothing_family": "revealing",
-    "clothes": "a black leather corset over a sheer violet blouse off the shoulders, a long black skirt split to mid-thigh, long black gloves",
-    "details": "a cream tail tipped in violet, a leash chain wound round her wrist",
-    "gear": "crystal perfume bottles on silver chains at her belt, and a huge crystal decanter held up to throw",
-    "item": "thrown (perfume bottle)",
-    "colors": [
-      [
-        "violet",
-        "#6a3a9a"
-      ],
-      [
-        "rose",
-        "#e090b0"
-      ],
-      [
-        "black",
-        "#18161a"
-      ]
-    ],
-    "signature": "a crystal decanter of charm-scent as big as a head, the essence of a hundred broken wills",
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Hexer",
-    "rank": "normal",
-    "name": "Korean pendulum mesmerist",
-    "member": "masters and mistresses",
-    "people": true,
-    "race": "easterner",
-    "gender": "man",
-    "heritage": "korean",
-    "skin": "fair",
-    "height_cm": 176,
-    "build": "slender",
-    "body": "a slender man, long limbs and a narrow waist, fair pale skin",
-    "face": "A Korean face, fair pale skin, a smooth oval face, narrow dark eyes with a faint violet ring and a thin mouth, black hair parted and tied back",
-    "expression": "a cold, hypnotic stare",
-    "archetype_family": "schemer",
-    "twist": "swings the pendulum once and counts his new thralls",
-    "personality": "soft-spoken, unhurried and patient",
-    "clothing_family": "non-revealing, body-hugging",
-    "clothes": "a long fitted black coat with a high collar, a violet silk sash, fitted trousers, black gloves",
-    "details": "a silver ring with a violet stone, a thin leash chain looped on his belt",
-    "gear": "a crystal pendulum on a long silver chain, swung from one hand",
-    "item": "focus (pendulum) · casts from the crystal",
-    "colors": [
-      [
-        "faded cream",
-        "#d8d0bc"
-      ],
-      [
-        "jade",
-        "#3a7a5a"
-      ],
-      [
-        "violet",
-        "#6a3a9a"
-      ]
-    ],
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Hexer",
-    "rank": "boss",
-    "name": "The Grand Mesmerist",
-    "member": "masters and mistresses",
-    "people": true,
-    "race": "northerner",
-    "gender": "man",
-    "heritage": "nordic",
-    "skin": "pale",
-    "height_cm": 220,
-    "build": "mature",
-    "body": "a tall mature man, broad shoulders and a lean hard frame, pale skin",
-    "face": "A Nordic face, pale skin, high cheekbones, pale grey eyes ringed with violet and a long ash-white beard, ash-white hair to the shoulders",
-    "expression": "an imperious, mesmeric stare",
-    "archetype_family": "tyrant",
-    "twist": "keeps a hall of thralls who have not blinked in years",
-    "personality": "grand, cold and absolute; never raises his voice",
-    "clothing_family": "costume",
-    "clothes": "a long royal-purple velvet robe with a high collar, a black leather corset belt, silver chains across the chest",
-    "details": "silver chains from collar to rings, a ring of keys hung at his hip",
-    "gear": "a tall black staff with a great crystal pendulum hanging from its crook",
-    "item": "focus (staff) · casts from the pendulum",
-    "colors": [
-      [
-        "dark grey",
-        "#3a3a40"
-      ],
-      [
-        "royal purple",
-        "#4a2070"
-      ],
-      [
-        "silver",
-        "#c8ccd4"
-      ]
-    ],
-    "signature": "a pendulum crystal as big as a heart, hung from a staff taller than he is",
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Area Damage Wizard",
-    "rank": "normal",
-    "name": "Elf lyre siren",
-    "member": "masters and mistresses",
-    "people": true,
-    "race": "elf",
-    "gender": "woman",
-    "height_cm": 175,
-    "build": "curvy",
-    "body": "a curvy elf woman, full hips and a narrow waist, pale luminous skin",
-    "face": "a beautiful elven face, long pointed ears, violet eyes, full lips, pale lilac hair falling to the hips",
-    "expression": "a cruel, singing smile",
-    "archetype_family": "sadist",
-    "twist": "sings the squad toward her and laughs when they cannot stop",
-    "personality": "lovely, cruel and delighted by struggle",
-    "clothing_family": "revealing",
-    "clothes": "a violet gown with sheer sleeves and a plunging neck, the bust fully covered, and a slit to mid-thigh, a black leather bodice over it, silver anklets",
-    "details": "silver chains in her hair, a leash wrapped round her wrist",
-    "gear": "a silver lyre held against her hip",
-    "item": "focus (lyre) · casts from the strings",
-    "colors": [
-      [
-        "violet",
-        "#6a3a9a"
-      ],
-      [
-        "pearl",
-        "#f4f0f4"
-      ],
-      [
-        "sea blue",
-        "#2a6a9a"
-      ]
-    ],
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Area Damage Wizard",
-    "rank": "boss",
-    "name": "The Siren Queen",
-    "member": "masters and mistresses",
-    "people": true,
-    "race": "southerner",
-    "gender": "woman",
-    "heritage": "beach",
-    "skin": "brown",
-    "height_cm": 210,
-    "build": "voluptuous",
-    "body": "a tall voluptuous woman, a full bust and wide hips, glossy brown skin",
-    "face": "A Polynesian islander face, brown skin, a broad nose, full lips and large eyes rimmed in violet, black hair in long waves to the hips",
-    "expression": "an exultant, wrathful stare mid-song",
-    "archetype_family": "glutton for power",
-    "twist": "sang a whole harbour into her service and wants the next one",
-    "personality": "majestic, greedy and never satisfied",
-    "clothing_family": "revealing",
-    "clothes": "a wine-red silk gown cut to the navel and split to mid-thigh, a gold chain harness over it, gold arm cuffs",
-    "details": "pearls woven into her hair, gold chains looped from her cuffs",
-    "gear": "a tall gilt harp held upright beside her",
-    "item": "focus (harp) · casts from the strings",
-    "colors": [
-      [
-        "wine",
-        "#6a2030"
-      ],
-      [
-        "aqua",
-        "#50c0c0"
-      ],
-      [
-        "gold",
-        "#d8b040"
-      ]
-    ],
-    "signature": "a harp as tall as she is, its strings made from the hair of her thralls",
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Single Target Wizard",
-    "rank": "normal",
-    "name": "Catkin puppet-master",
-    "member": "masters and mistresses",
-    "people": true,
-    "race": "catkin",
-    "gender": "man",
-    "height_cm": 183,
-    "build": "hunk",
-    "body": "a muscular furry catkin man, a broad chest and long arms under smoky grey fur with a pale chest",
-    "face": "a sleek cat's head, a smoky grey muzzle, narrow violet eyes, a silver ring in one ear",
-    "expression": "a hungry, superior stare",
-    "archetype_family": "glutton for power",
-    "twist": "wants a thrall of every people and keeps a list",
-    "personality": "greedy, refined and possessive",
-    "clothing_family": "revealing",
-    "clothes": "a long crimson coat worn open over his bare chest, a black leather harness across the chest, fitted black breeches, boots",
-    "details": "a long grey tail with a silver cuff, silver rings on his claws",
-    "gear": "a marionette control bar of black wood held up, its strings hanging from his fingers",
-    "item": "focus (control bar) · casts from the bar",
-    "colors": [
-      [
-        "steel",
-        "#9aa0a8"
-      ],
-      [
-        "crimson",
-        "#a01828"
-      ],
-      [
-        "cream",
-        "#f0e6c8"
-      ]
-    ],
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Single Target Wizard",
-    "rank": "boss",
-    "name": "The Puppet Queen",
-    "member": "masters and mistresses",
-    "people": true,
-    "race": "dragonkin",
-    "gender": "woman",
-    "height_cm": 212,
-    "build": "slender",
-    "body": "a tall slender dragonkin woman, a long neck and narrow waist, pale ivory skin with violet scale patches at the shoulders",
-    "face": "a cold regal face, two long violet horns, gold slit eyes, black hair in a sleek high tail",
-    "expression": "an imperious, bored contempt",
-    "archetype_family": "tyrant",
-    "twist": "has never once moved her own hand to kill",
-    "personality": "detached and absolute; speaks only to command",
-    "clothing_family": "costume",
-    "clothes": "a violet silk gown with a high gold collar, a black leather corset over it, long black gloves",
-    "details": "a violet-scaled tail, gold chains hung between the horns",
-    "gear": "a gilt control bar as long as her arm, fine silver chains hanging from it as strings",
-    "item": "focus (control bar) · casts from the bar",
-    "colors": [
-      [
-        "violet",
-        "#6a3a9a"
-      ],
-      [
-        "gold",
-        "#d8b040"
-      ],
-      [
-        "ivory",
-        "#f0ece0"
-      ]
-    ],
-    "signature": "a gilt control bar strung with silver chains, each chain once tied to a thrall",
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Frontline Mage",
-    "rank": "normal",
-    "name": "Orc chain-fist thrall",
-    "member": "spellbound thralls",
-    "people": true,
-    "race": "orc",
-    "gender": "man",
-    "height_cm": 190,
-    "build": "hunk",
-    "body": "a muscular orc hunk, a broad chest and heavy arms, olive skin, chains looped round each shoulder and through each armpit",
-    "face": "a hard orc face, olive skin, short tusks, a black topknot, eyes glowing violet-pink and empty",
-    "expression": "a slack, glowing snarl",
-    "archetype_family": "savage",
-    "twist": "beats the enemy with the chain of his own broken shackles",
-    "personality": "frenzied, a puppet with its strings pulled hard",
-    "clothing_family": "skimpy",
-    "clothes": "a short grey loincloth on a leather belt, shoulder-loop chains, a loose iron collar, bare feet",
-    "details": "broken iron cuffs on both wrists, a leash link hanging from the collar",
-    "gear": "a long iron chain from his broken cuffs wound round his right fist and forearm",
-    "item": "fist: the wound chain glows",
-    "colors": [
-      [
-        "dark grey",
-        "#3a3a40"
-      ],
-      [
-        "rust",
-        "#a0502a"
-      ],
-      [
-        "faded cream",
-        "#d8d0bc"
-      ]
-    ],
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Frontline Mage",
-    "rank": "boss",
-    "name": "The Unchained",
-    "member": "spellbound thralls",
-    "people": true,
-    "race": "easterner",
-    "gender": "woman",
-    "heritage": "chinese",
-    "skin": "fair",
-    "height_cm": 220,
-    "build": "athletic",
-    "body": "a tall athletic woman, strong shoulders and hard thighs, fair skin, a steel chain harness over a leather corset",
-    "face": "A Chinese face, fair skin, high cheekbones, sharp single-lidded eyes glowing violet-pink, black hair in two long braids",
-    "expression": "a wrathful, glowing glare",
-    "archetype_family": "brute",
-    "twist": "tore the chains off the wall she was bound to and kept them",
-    "personality": "furious, spellbound and unstoppable",
-    "clothing_family": "skintight",
-    "clothes": "a black leather corset with a steel chain harness, fitted black leather leggings, leather wrist and thigh straps, a loose steel collar",
-    "details": "chain marks on her wrists, a broken leash hanging from the collar",
-    "gear": "two long chains wound round both arms from wrist to shoulder, their loose ends swung like whips",
-    "item": "fist ×2: the chains glow",
-    "colors": [
-      [
-        "steel",
-        "#9aa0a8"
-      ],
-      [
-        "jade green",
-        "#2a7a4a"
-      ],
-      [
-        "wine",
-        "#6a2030"
-      ]
-    ],
-    "signature": "the chains of a whole dungeon wall still hooked to her wrists, wound round her like armour",
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Support Mage",
-    "rank": "normal",
-    "name": "Roman bell-mistress",
-    "member": "masters and mistresses",
-    "people": true,
-    "race": "westerner",
-    "gender": "woman",
-    "heritage": "roman",
-    "skin": "fair",
-    "height_cm": 168,
-    "build": "slender",
-    "body": "a slender woman, a narrow waist cinched by a corset, fair skin",
-    "face": "A Roman face, fair skin, a straight noble nose, cold dark eyes and a thin red mouth, black hair in a tight pinned crown",
-    "expression": "a thin, sadistic stare",
-    "archetype_family": "sadist",
-    "twist": "rings the bell and watches her thralls move faster than they can bear",
-    "personality": "strict, precise and pleased by obedience",
-    "clothing_family": "uniform, body-hugging",
-    "clothes": "a fitted black house-mistress's gown with a high collar and a leather corset over it, long black gloves",
-    "details": "a ring of keys at her waist, a short leash chain looped on her wrist",
-    "gear": "a silver handbell on a chain",
-    "item": "focus (bell) · casts from the bell",
-    "colors": [
-      [
-        "faded cream",
-        "#d8d0bc"
-      ],
-      [
-        "lilac",
-        "#b898d8"
-      ],
-      [
-        "black",
-        "#18161a"
-      ]
-    ],
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Support Mage",
-    "rank": "boss",
-    "name": "The Bell-Master",
-    "member": "masters and mistresses",
-    "people": true,
-    "race": "southerner",
-    "gender": "man",
-    "heritage": "desert",
-    "skin": "tanned",
-    "height_cm": 220,
-    "build": "hunk",
-    "body": "a tall muscular hunk build, a broad chest and strong arms, tanned skin, a black leather harness over his bare chest",
-    "face": "A desert face, tanned skin, a hooked nose, kohl-lined dark eyes and a trimmed black beard, black hair swept back",
-    "expression": "a greedy, commanding glare",
-    "archetype_family": "glutton for power",
-    "twist": "has a bell for every thrall and wants more bells",
-    "personality": "lordly, avaricious and loud",
-    "clothing_family": "revealing",
-    "clothes": "a long wine-red silk robe open to the waist, a black leather chest harness, wide silk trousers on a gold sash, gold-tipped boots",
-    "details": "gold rings on every finger, a fistful of leash chains tied at his belt",
-    "gear": "a tall staff hung with dozens of silver bells and leash rings",
-    "item": "focus (staff) · casts from the bells",
-    "colors": [
-      [
-        "wine",
-        "#6a2030"
-      ],
-      [
-        "saffron",
-        "#e09a2a"
-      ],
-      [
-        "dark grey",
-        "#3a3a40"
-      ]
-    ],
-    "signature": "a staff of a hundred silver bells, one rung for each thrall he owns",
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Witch",
-    "rank": "normal",
-    "name": "Japanese crop mistress",
-    "member": "masters and mistresses",
-    "people": true,
-    "race": "easterner",
-    "gender": "woman",
-    "heritage": "japanese",
-    "skin": "pale",
-    "height_cm": 170,
-    "build": "curvy",
-    "body": "a curvy woman, full hips and a narrow waist in a tight corset, pale skin",
-    "face": "A Japanese face, pale skin, a sharp chin, long-lashed dark eyes and a red-painted mouth, black hair in a long straight curtain",
-    "expression": "a cold, disdainful stare down the nose",
-    "archetype_family": "sadist",
-    "twist": "curses with a tap of the crop and never needs a second",
-    "personality": "icy, exacting and delighted by pain",
-    "clothing_family": "skintight",
-    "clothes": "a black leather corset over a fitted black body wrap, long black leather gloves, thigh-high black boots",
-    "details": "a scarlet ribbon at her throat, a ring of keys on her hip",
-    "gear": "a short black leather crop with a silver tip",
-    "item": "focus (crop) · casts from the tip",
-    "colors": [
-      [
-        "black",
-        "#141218"
-      ],
-      [
-        "scarlet",
-        "#c02030"
-      ],
-      [
-        "steel",
-        "#9aa0a8"
-      ]
-    ],
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Witch",
-    "rank": "boss",
-    "name": "The Leather Mistress",
-    "member": "masters and mistresses",
-    "people": true,
-    "race": "orc",
-    "gender": "woman",
-    "height_cm": 220,
-    "build": "voluptuous",
-    "body": "a tall voluptuous orc woman, a full bust and wide hips, strong arms, dusky green skin",
-    "face": "a striking orc face, dusky green skin, small silver-capped tusks, heavy-lidded violet eyes, black hair in a high tail",
-    "expression": "an imperious, contemptuous stare",
-    "archetype_family": "tyrant",
-    "twist": "turns the master key and every collar in sight tightens a notch",
-    "personality": "commanding, possessive and cruel",
-    "clothing_family": "revealing",
-    "clothes": "a black leather corset with a plunging front, a leather strap harness over the shoulders, a short leather skirt over fitted shorts reaching to mid-thigh in the same colour, thigh-high laced boots, long gloves",
-    "details": "a bundle of leash chains knotted at her waist, silver tusk caps, a coiled whip at her belt",
-    "gear": "a great iron master key as long as her forearm, held up like a sceptre, and a ring of smaller keys at her hip",
-    "item": "focus (key) · casts from the key's bit",
-    "colors": [
-      [
-        "black",
-        "#141218"
-      ],
-      [
-        "wine",
-        "#6a2030"
-      ],
-      [
-        "silver",
-        "#c8ccd4"
-      ]
-    ],
-    "signature": "the master key to every collar in her house, as long as her arm, and a skirt of leashes that once held a dozen thralls",
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Paladin",
-    "rank": "normal",
-    "name": "European thrall knight",
-    "member": "spellbound thralls",
-    "people": true,
-    "race": "westerner",
-    "gender": "man",
-    "heritage": "european",
-    "skin": "fair",
-    "height_cm": 184,
-    "build": "hunk",
-    "body": "a muscular hunk build, a broad chest and narrow waist, fair skin",
-    "face": "A European face, fair skin, a straight nose, a strong cleft jaw and eyes glowing violet-pink, dark gold hair cropped short",
-    "expression": "an empty, glowing stare behind the raised visor",
-    "archetype_family": "fanatic",
-    "twist": "was a knight sworn to hunt the enchanters and now guards one",
-    "personality": "devoted to his mistress, dead to his old oath",
-    "clothing_family": "armored",
-    "clothes": "a steel breastplate worn over a chain harness, steel pauldrons, a short leather war kilt, steel greaves, a loose steel collar over the gorget",
-    "details": "his old order's crest scratched out on the breastplate, a broken leash chain on the collar",
-    "gear": "a steel heater shield and an arming sword",
-    "item": "shield + blade",
-    "colors": [
-      [
-        "steel",
-        "#9aa0a8"
-      ],
-      [
-        "white",
-        "#f0f0f0"
-      ],
-      [
-        "violet",
-        "#6a3a9a"
-      ]
-    ],
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Paladin",
-    "rank": "boss",
-    "name": "The Lord of Chains",
-    "member": "masters and mistresses",
-    "people": true,
-    "race": "wolfkin",
-    "gender": "man",
-    "height_cm": 235,
-    "build": "bara",
-    "body": "a huge bara wolf-man, a massive chest and arms under silver-grey fur with a white chest",
-    "face": "a proud wolf's head, a silver muzzle, cold violet eyes, a mane of long grey fur",
-    "expression": "a domineering, contemptuous glare",
-    "archetype_family": "tyrant",
-    "twist": "chains every captain he beats to his shield and drags them along",
-    "personality": "lordly, brutal and possessive",
-    "clothing_family": "armored",
-    "clothes": "black plate pauldrons and a black breastplate open at the sides, a black leather harness under it, a long black war skirt, black greaves",
-    "details": "a ring of keys on his belt, leashes knotted to his gauntlet",
-    "gear": "a black tower shield hung with chains and broken leashes, and a heavy flail of iron manacles",
-    "item": "shield + haft",
-    "colors": [
-      [
-        "black",
-        "#141218"
-      ],
-      [
-        "steel",
-        "#9aa0a8"
-      ],
-      [
-        "gold",
-        "#c8a040"
-      ]
-    ],
-    "signature": "a tower shield hung with the chains and leashes of every captain he has taken",
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Animal Master",
-    "rank": "normal",
-    "name": "Elf leash-mistress",
-    "member": "masters and mistresses",
-    "people": true,
-    "race": "elf",
-    "gender": "woman",
-    "height_cm": 172,
-    "build": "curvy",
-    "body": "a curvy elf woman, full hips and bust in a laced bodice, pale skin",
-    "face": "a sharp elven face, long pointed ears, cold green eyes, black hair cut in a sleek bob",
-    "expression": "a cold, possessive stare",
-    "archetype_family": "sadist",
-    "twist": "sends her leashed brute forward and pulls him back when he has had enough",
-    "personality": "cool, controlling and amused by pain",
-    "clothing_family": "non-revealing, body-hugging",
-    "clothes": "a fitted black leather bodice laced to the throat, a long black skirt split at the side over tall boots, black leather gloves",
-    "details": "a ring of keys at her waist, silver chains on her ears",
-    "gear": "a collared thrall brute on a long chain leash beside her, and a short leather crop",
-    "item": "companion (leashed thrall) + point",
-    "colors": [
-      [
-        "violet",
-        "#6a3a9a"
-      ],
-      [
-        "emerald",
-        "#2a8a5a"
-      ],
-      [
-        "black",
-        "#18161a"
-      ]
-    ],
-    "change": ""
-  },
-  {
-    "type": "Ensorcelled thralls",
-    "archetype": "Animal Master",
-    "rank": "boss",
-    "name": "The Keeper of Leashes",
-    "member": "masters and mistresses",
-    "people": true,
-    "race": "dragonkin",
-    "gender": "man",
-    "height_cm": 235,
-    "build": "hunk",
-    "body": "a tall muscular dragonkin man, a broad chest and long limbs under bronze scales with a cream belly plate, a leather harness across the chest",
-    "face": "a proud dragon's head, long bronze horns ringed in silver, cold violet eyes, a short frill",
-    "expression": "a triumphant, imperious stare",
-    "archetype_family": "tyrant",
-    "twist": "has broken a giant and walks him like a beast",
-    "personality": "grand, cruel and proud of his collection",
-    "clothing_family": "revealing",
-    "clothes": "a long wine-red coat open over a bare scaled chest, a black leather chest harness, fitted black breeches, tall boots",
-    "details": "a bronze tail with silver rings, a fistful of leash chains",
-    "gear": "a giant collared thrall on a heavy chain leash, a huge orc in an iron harness, and a coiled whip",
-    "item": "companion (leashed giant thrall) + point",
-    "colors": [
-      [
-        "wine",
-        "#6a2030"
-      ],
-      [
-        "bronze",
-        "#a87838"
-      ],
-      [
-        "teal",
-        "#2a6a6a"
-      ]
-    ],
-    "signature": "a leashed giant thrall twice a man's height in an iron harness, and the chain that holds him",
-    "change": ""
-  }
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Orc buckled-shield thrall",
+  "member": "spellbound thralls",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 192,
+  "build": "bara",
+  "body": "a heavy bara orc, a huge chest and thick arms, moss-green skin, a chain looped round each shoulder and through each armpit",
+  "face": "a broad orc face, moss-green skin, short tusks, a shaved head, empty eyes glowing violet-pink",
+  "expression": "an empty, glowing stare, the jaw slack and set",
+  "archetype_family": "hollow puppet",
+  "twist": "his mistress buckled the shield onto him herself, and only her hands can undo it",
+  "personality": "stands where he is put and does not fall; feels nothing",
+  "clothing_family": "skimpy",
+  "clothes": "a short loincloth of grey wool on a wide leather belt, shoulder-loop chains crossing at his back, a loose iron collar low on the collarbones, bare legs",
+  "details": "iron cuffs on both wrists, a short broken leash chain hanging from the collar ring",
+  "gear": "a tall shield of black leather over iron, buckled to his left forearm by three leather straps, and a short iron club",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "steel",
+    "#9aa0a8"
+   ],
+   [
+    "rust",
+    "#a8542a"
+   ],
+   [
+    "forest",
+    "#2a4a3a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Stocked Bulwark",
+  "member": "spellbound thralls",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 240,
+  "build": "bara",
+  "body": "a colossal bara dragonkin man, a vast chest and arms under slate-grey scales with a pale belly plate, an iron chain harness crossing his chest",
+  "face": "a heavy dragon's head, blunt horns sawn short and capped in steel, eyes glowing violet-pink and empty",
+  "expression": "a vacant, glowing stare, utterly unmoved",
+  "archetype_family": "hollow puppet",
+  "twist": "his master locked both his wrists in the stock and riveted the shield to it",
+  "personality": "a wall that walks where the master points",
+  "clothing_family": "revealing",
+  "clothes": "an iron chain harness crossing his bare chest to a ring on the breastbone, a leather war kilt with steel studs, a loose iron collar, leather greaves",
+  "details": "steel caps on the sawn horns, a broken leash chain on the collar",
+  "gear": "a heavy iron wrist stock locking both forearms together, a tower shield riveted to its face",
+  "item": "shield (riveted to the wrist stock)",
+  "colors": [
+   [
+    "dark grey",
+    "#3a3a40"
+   ],
+   [
+    "bronze",
+    "#a07a3a"
+   ],
+   [
+    "ice blue",
+    "#a8d0e0"
+   ]
+  ],
+  "signature": "a tower shield riveted onto the iron stock that locks both his wrists, a wall he can never put down",
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Nordic harnessed hammer",
+  "member": "spellbound thralls",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 188,
+  "build": "musclegut",
+  "body": "a heavy musclegut build, a hard round belly and a broad chest, fair skin with red-gold chest hair, a leather X harness across the chest",
+  "face": "A Nordic face, fair skin, a broad nose and a square bearded jaw, a copper beard, eyes glowing violet-pink and empty",
+  "expression": "a blank, heavy-lidded glowing stare",
+  "archetype_family": "brute",
+  "twist": "was a smith once and still swings like one, blow after blow, without stopping",
+  "personality": "slow, tireless and mindless",
+  "clothing_family": "revealing",
+  "clothes": "a leather strap harness crossing his bare chest and belly, low-slung wool breeches on a leather belt, a loose iron collar, bare feet",
+  "details": "iron wrist cuffs, a strip of wine-red ribbon tied to the collar by his mistress",
+  "gear": "a huge two-handed iron war hammer",
+  "item": "haft: the hammer head",
+  "colors": [
+   [
+    "wine",
+    "#6a2030"
+   ],
+   [
+    "steel",
+    "#9aa0a8"
+   ],
+   [
+    "pale gold",
+    "#e0c890"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Blind Giant",
+  "member": "spellbound thralls",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "tribal",
+  "skin": "brown",
+  "height_cm": 235,
+  "build": "bear",
+  "body": "a towering bear build, a massive belly and chest over heavy muscle, deep brown skin, an iron chain harness over the chest and shoulders",
+  "face": "A tribal southern face, deep brown skin, a broad nose, heavy brows and a thick black beard, a black leather blindfold buckled over the eyes, violet-pink light leaking round its edges",
+  "expression": "a blind, slack-jawed menace, the head cocked to listen",
+  "archetype_family": "savage",
+  "twist": "is kept blindfolded so he never sees what his master makes him cut",
+  "personality": "a hulking puppet that swings at whatever the master's voice names",
+  "clothing_family": "skimpy",
+  "clothes": "a short rawhide loincloth on a chain belt, an iron chain harness crossing his chest, a loose heavy iron collar, iron cuffs",
+  "details": "old chain marks on the wrists, a broken leash link hanging from the collar, the blindfold's buckle at the back of the skull",
+  "gear": "a huge two-handed greatsword, its grip chained to both of his wrist cuffs",
+  "item": "blade (two-handed)",
+  "colors": [
+   [
+    "faded cream",
+    "#d8d0bc"
+   ],
+   [
+    "iron black",
+    "#1c1c20"
+   ],
+   [
+    "ochre",
+    "#c0802a"
+   ]
+  ],
+  "signature": "a greatsword as tall as a man chained to both his wrists, and the buckled blindfold he never takes off",
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Blindfolded knife thrall",
+  "member": "spellbound thralls",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 170,
+  "build": "slender",
+  "body": "a slender lithe catkin woman, a narrow waist and long legs, pale skin, a leather strap harness over a corset",
+  "face": "a fine face, grey cat ears, a black silk blindfold tied over her eyes with a faint violet-pink glow seeping round it, short black hair",
+  "expression": "a still, blind, tilted-head menace",
+  "archetype_family": "cold killer",
+  "twist": "fights blindfolded, guided only by her mistress's whisper",
+  "personality": "silent and eerily precise",
+  "clothing_family": "skintight",
+  "clothes": "a black leather corset over a fitted black body wrap, fitted black breeches, leather straps round both thighs, a loose iron collar",
+  "details": "a grey cat tail with a steel ring, a broken leash chain hanging down her back",
+  "gear": "two long thin daggers",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "violet",
+    "#6a3a9a"
+   ],
+   [
+    "black",
+    "#141218"
+   ],
+   [
+    "silver",
+    "#c8ccd4"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Master's Favourite",
+  "member": "spellbound thralls",
+  "people": true,
+  "race": "westerner",
+  "gender": "woman",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 205,
+  "build": "voluptuous",
+  "body": "a tall voluptuous woman, a full bust and wide hips cinched by a corset, fair porcelain skin",
+  "face": "A European face, fair porcelain skin, a high-bridged nose, full red lips and eyes glowing violet-pink, chestnut hair in long glossy curls",
+  "expression": "a glowing, adoring stare that turns murderous",
+  "archetype_family": "fanatic",
+  "twist": "was dressed up by her master as his prize and kills anyone who looks at him",
+  "personality": "devoted, possessive and jealous of every other thrall",
+  "clothing_family": "revealing",
+  "clothes": "a wine-red lace-and-leather corset, a short black skirt split to mid-thigh over knee-length leggings of the same colour, long black gloves, thigh-high black boots, a jewelled collar worn low",
+  "details": "a silver leash chain hanging broken from the jewelled collar, a beauty mark on one cheek",
+  "gear": "two crescent-bladed knives with jewelled grips",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "wine",
+    "#6a2030"
+   ],
+   [
+    "ivory lace",
+    "#f0e8e0"
+   ],
+   [
+    "gold",
+    "#c8a040"
+   ]
+  ],
+  "signature": "a jewelled collar and silver leash, her master's gift, and the crescent knives he had made to match",
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Japanese collared swordsman",
+  "member": "spellbound thralls",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "japanese",
+  "skin": "fair",
+  "height_cm": 178,
+  "build": "hunk",
+  "body": "a muscular hunk build, a firm chest and flat stomach, fair skin, chains looped round each shoulder and through each armpit",
+  "face": "A Japanese face, fair skin, a narrow jaw, sharp single-lidded eyes glowing violet-pink, black hair loose to the shoulders",
+  "expression": "an empty, glowing stare",
+  "archetype_family": "hollow puppet",
+  "twist": "was a duellist of a great house and still bows before he kills",
+  "personality": "formal, empty and swift",
+  "clothing_family": "revealing",
+  "clothes": "a grey hakama tied low on the hips, bare chest, shoulder-loop chains crossing at his back, a loose iron collar, leather wrist cuffs",
+  "details": "a faded house crest on the hakama, a broken leash chain on the collar",
+  "gear": "a plain straight sword with a cord-wrapped grip",
+  "item": "blade",
+  "colors": [
+   [
+    "dark grey",
+    "#3a3a40"
+   ],
+   [
+    "indigo",
+    "#2a3060"
+   ],
+   [
+    "faded cream",
+    "#d8d0bc"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Silver Mesmerist",
+  "member": "masters and mistresses",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 225,
+  "build": "hunk",
+  "body": "a tall muscular elf man, a broad chest and long limbs, pale skin, a black leather harness over an open shirt",
+  "face": "a handsome elven face, long pointed ears hung with silver chains, violet eyes, silver hair tied back",
+  "expression": "a mocking, cruel smirk",
+  "archetype_family": "mocking duelist",
+  "twist": "lets the enemy's own thralls watch as he duels them",
+  "personality": "vain, elegant and toying",
+  "clothing_family": "revealing",
+  "clothes": "a long violet velvet coat over an open white shirt, a black leather chest harness, fitted black breeches, high boots",
+  "details": "silver chains from ear to collar, a ring of keys at his belt",
+  "gear": "a slim longsword whose pommel is a swinging crystal pendulum",
+  "item": "blade",
+  "colors": [
+   [
+    "violet",
+    "#6a3a9a"
+   ],
+   [
+    "silver",
+    "#c0c4cc"
+   ],
+   [
+    "sky blue",
+    "#7ab0e0"
+   ]
+  ],
+  "signature": "a sword whose pommel is a mesmer pendulum, and a ring of keys to every collar in his house",
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Wolfkin cuffed arbalest",
+  "member": "spellbound thralls",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "woman",
+  "height_cm": 172,
+  "build": "slender",
+  "body": "a slender wolfkin woman, long legs, a narrow waist and fine arms, tanned skin, a rawhide harness in an X over her chest",
+  "face": "a sharp face, brown wolf ears, eyes glowing violet-pink and empty, brown hair in a rough braid",
+  "expression": "a flat, glowing, unblinking stare",
+  "archetype_family": "hollow puppet",
+  "twist": "the windlass is chained to her cuff so the bow is never far from her",
+  "personality": "patient as a trap; shoots whatever the master looks at",
+  "clothing_family": "skimpy",
+  "clothes": "a rawhide X harness over a short grey breast band, a short grey wrap at the hips over knee-length leggings of the same colour, leather thigh straps, a loose iron collar",
+  "details": "a brown wolf tail, iron wrist cuffs, a broken leash hanging from the collar",
+  "gear": "a heavy arbalest, its windlass chained to her left wrist cuff",
+  "item": "launcher (crossbow)",
+  "colors": [
+   [
+    "steel",
+    "#9aa0a8"
+   ],
+   [
+    "moss",
+    "#5a6a3a"
+   ],
+   [
+    "black",
+    "#18161a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Leashed Eye",
+  "member": "spellbound thralls",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "slavic",
+  "skin": "fair",
+  "height_cm": 210,
+  "build": "curvy",
+  "body": "a tall curvy woman, full hips and bust under a laced leather bodice, fair skin",
+  "face": "A Slavic face, fair skin, broad high cheekbones, a strong chin and one eye glowing violet-pink, the other behind a leather eyepatch, platinum hair in a long braid",
+  "expression": "a cold, one-eyed glowing stare",
+  "archetype_family": "cold killer",
+  "twist": "her mistress holds the leash, and she shoots where the leash tugs",
+  "personality": "remote and absolute; never misses twice",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted black leather bodice laced to the throat, fitted grey breeches, tall boots, a loose steel collar with a long leash chain",
+  "details": "a long steel leash chain trailing from the collar, a leather eyepatch",
+  "gear": "a great arbalest as long as she is tall, with a steel windlass",
+  "item": "launcher (crossbow)",
+  "colors": [
+   [
+    "faded cream",
+    "#d8d0bc"
+   ],
+   [
+    "wine",
+    "#6a2030"
+   ],
+   [
+    "slate",
+    "#4a5260"
+   ]
+  ],
+  "signature": "an arbalest as long as she is tall, and the long steel leash that ties her to her mistress",
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Islander chain-cuff crossbowman",
+  "member": "spellbound thralls",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "beach",
+  "skin": "tanned",
+  "height_cm": 182,
+  "build": "hunk",
+  "body": "a muscular hunk build, a broad chest and narrow waist, tanned skin, a leather strap harness across the chest",
+  "face": "A Polynesian islander face, tanned skin, a broad nose, full lips and eyes glowing violet-pink, black curls cropped short",
+  "expression": "a vacant, glowing stare",
+  "archetype_family": "hollow puppet",
+  "twist": "his cuffs are joined by a long chain he shoots across",
+  "personality": "quick and mechanical; reloads without looking",
+  "clothing_family": "skimpy",
+  "clothes": "a short grey cloth wrap at the hips on a leather belt, a leather strap harness over the bare chest, a loose iron collar",
+  "details": "iron wrist cuffs joined by a long chain, a broken leash on the collar",
+  "gear": "a hand crossbow in each hand",
+  "item": "launcher ×2 (hand crossbows)",
+  "colors": [
+   [
+    "dark grey",
+    "#3a3a40"
+   ],
+   [
+    "teal",
+    "#2a8a8a"
+   ],
+   [
+    "steel",
+    "#9aa0a8"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Riveted Arm",
+  "member": "spellbound thralls",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 212,
+  "build": "voluptuous",
+  "body": "a tall voluptuous dragonkin woman, a full bust lifted by the corset, a narrow waist, wide hips and thick thighs, ivory skin with copper scale patches at the shoulders, a chain harness over a corset",
+  "face": "a sharp face, two copper horns swept back, eyes glowing violet-pink, copper hair cut short",
+  "expression": "a cold, glowing glare",
+  "archetype_family": "savage",
+  "twist": "her master riveted the crossbow onto her arm so she would never set it down",
+  "personality": "relentless; fires until the magazine is empty and then charges",
+  "clothing_family": "revealing",
+  "clothes": "a black leather corset with a chain harness over the shoulders, a short leather skirt over fitted shorts reaching to mid-thigh in the same colour, thigh-high boots, a loose iron collar",
+  "details": "a copper-scaled tail, iron cuffs, a broken leash chain at the collar",
+  "gear": "a repeating crossbow built into a steel gauntlet riveted to her right forearm",
+  "item": "launcher (crossbow gauntlet)",
+  "colors": [
+   [
+    "violet",
+    "#6a3a9a"
+   ],
+   [
+    "copper",
+    "#b8683a"
+   ],
+   [
+    "faded cream",
+    "#d8d0bc"
+   ]
+  ],
+  "signature": "a repeating crossbow riveted into her own steel arm, its bolt magazine strapped across her back",
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Desert collar-disc thrall",
+  "member": "spellbound thralls",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "desert",
+  "skin": "tanned",
+  "height_cm": 170,
+  "build": "curvy",
+  "body": "a curvy woman, full hips and bust, tanned skin, a chain looped round each shoulder and through each armpit",
+  "face": "A desert face, tanned skin, a fine hooked nose, full lips and kohl-lined eyes glowing violet-pink, black hair loose to the waist",
+  "expression": "a blank, glowing stare with parted lips",
+  "archetype_family": "savage",
+  "twist": "throws open steel collars like discs, and each one that lands is one more for her master",
+  "personality": "wild and quick, howling without words",
+  "clothing_family": "skimpy",
+  "clothes": "a short wine-red silk wrap at the breast and hips over knee-length leggings of the same colour, shoulder-loop chains, a loose iron collar, bare feet",
+  "details": "iron cuffs on both ankles, a broken leash chain on the collar",
+  "gear": "a stack of open steel collars on her left arm, one drawn back to throw like a disc",
+  "item": "thrown (collar disc)",
+  "colors": [
+   [
+    "wine",
+    "#6a2030"
+   ],
+   [
+    "sand",
+    "#d8b878"
+   ],
+   [
+    "steel",
+    "#9aa0a8"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Shackle-Flinger",
+  "member": "spellbound thralls",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 230,
+  "build": "bara",
+  "body": "a towering bara wolf-man, a massive chest and arms under black fur with a grey chest, an iron chain harness across the chest",
+  "face": "a heavy wolf's head, a scarred muzzle, eyes glowing violet-pink and empty, ears clipped with iron rings",
+  "expression": "a slack-jawed, glowing stare, fangs showing",
+  "archetype_family": "hollow puppet",
+  "twist": "throws open shackles that snap shut on whatever they hit",
+  "personality": "mindless and tireless; collects new captives for his master",
+  "clothing_family": "skimpy",
+  "clothes": "a short leather loincloth on a chain belt, an iron chain harness crossing his chest, a loose iron collar, iron cuffs",
+  "details": "iron rings on the ears, a long broken leash chain from the collar",
+  "gear": "heavy iron shackles on chains, thrown open, and a great coil of them carried on his arm",
+  "item": "thrown (shackles)",
+  "colors": [
+   [
+    "dark grey",
+    "#3a3a40"
+   ],
+   [
+    "blood orange",
+    "#c04a20"
+   ],
+   [
+    "bone",
+    "#e8e0cc"
+   ]
+  ],
+  "signature": "a whole coil of linked shackles as heavy as a man, flung open in one throw",
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "European philtre-monger",
+  "member": "masters and mistresses",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 180,
+  "build": "mature",
+  "body": "a mature man's build, lean and upright, fair skin with violet stains on the fingers",
+  "face": "A European face, fair skin, a sharp high-bridged nose, cold grey eyes and a trimmed dark goatee, black hair greying at the temples",
+  "expression": "a sly, appraising stare",
+  "archetype_family": "schemer",
+  "twist": "won his first thrall with a love-draught and has never stopped brewing",
+  "personality": "smooth, patient and utterly without conscience",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted wine-red waistcoat and black velvet coat, fitted black breeches, polished boots, black leather gloves",
+  "details": "a silver chain from waistcoat to collar, a ring of thrall keys at his hip",
+  "gear": "a leather bandolier of stoppered crystal philtres of charm-draught, one held up to throw",
+  "item": "thrown (philtre)",
+  "colors": [
+   [
+    "steel",
+    "#9aa0a8"
+   ],
+   [
+    "plum",
+    "#5a2a4a"
+   ],
+   [
+    "olive",
+    "#6a6a30"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Perfumer",
+  "member": "masters and mistresses",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 210,
+  "build": "voluptuous",
+  "body": "a tall voluptuous catkin woman, a full bust and wide hips in a tight corset, light olive skin",
+  "face": "a sultry face, cream cat ears with violet tips, heavy-lidded gold eyes, full painted lips, cream hair in a high coil",
+  "expression": "a slow, gloating stare",
+  "archetype_family": "glutton for power",
+  "twist": "breathes one scent and the room is hers",
+  "personality": "purring, insatiable and cruel to anyone who resists",
+  "clothing_family": "revealing",
+  "clothes": "a black leather corset over a sheer violet blouse off the shoulders, a long black skirt split to mid-thigh, long black gloves",
+  "details": "a cream tail tipped in violet, a leash chain wound round her wrist",
+  "gear": "crystal perfume bottles on silver chains at her belt, and a huge crystal decanter held up to throw",
+  "item": "thrown (perfume bottle)",
+  "colors": [
+   [
+    "violet",
+    "#6a3a9a"
+   ],
+   [
+    "rose",
+    "#e090b0"
+   ],
+   [
+    "black",
+    "#18161a"
+   ]
+  ],
+  "signature": "a crystal decanter of charm-scent as big as a head, the essence of a hundred broken wills",
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Korean pendulum mesmerist",
+  "member": "masters and mistresses",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "korean",
+  "skin": "fair",
+  "height_cm": 176,
+  "build": "slender",
+  "body": "a slender man, long limbs and a narrow waist, fair pale skin",
+  "face": "A Korean face, fair pale skin, a smooth oval face, narrow dark eyes with a faint violet ring and a thin mouth, black hair parted and tied back",
+  "expression": "a cold, hypnotic stare",
+  "archetype_family": "schemer",
+  "twist": "swings the pendulum once and counts his new thralls",
+  "personality": "soft-spoken, unhurried and patient",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a long fitted black coat with a high collar, a violet silk sash, fitted trousers, black gloves",
+  "details": "a silver ring with a violet stone, a thin leash chain looped on his belt",
+  "gear": "a crystal pendulum on a long silver chain, swung from one hand",
+  "item": "focus (pendulum) · casts from the crystal",
+  "colors": [
+   [
+    "faded cream",
+    "#d8d0bc"
+   ],
+   [
+    "jade",
+    "#3a7a5a"
+   ],
+   [
+    "violet",
+    "#6a3a9a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Grand Mesmerist",
+  "member": "masters and mistresses",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "nordic",
+  "skin": "pale",
+  "height_cm": 220,
+  "build": "mature",
+  "body": "a tall mature man, broad shoulders and a lean hard frame, pale skin",
+  "face": "A Nordic face, pale skin, high cheekbones, pale grey eyes ringed with violet and a long ash-white beard, ash-white hair to the shoulders",
+  "expression": "an imperious, mesmeric stare",
+  "archetype_family": "tyrant",
+  "twist": "keeps a hall of thralls who have not blinked in years",
+  "personality": "grand, cold and absolute; never raises his voice",
+  "clothing_family": "costume",
+  "clothes": "a long royal-purple velvet robe with a high collar, a black leather corset belt, silver chains across the chest",
+  "details": "silver chains from collar to rings, a ring of keys hung at his hip",
+  "gear": "a tall black staff with a great crystal pendulum hanging from its crook",
+  "item": "focus (staff) · casts from the pendulum",
+  "colors": [
+   [
+    "dark grey",
+    "#3a3a40"
+   ],
+   [
+    "royal purple",
+    "#4a2070"
+   ],
+   [
+    "silver",
+    "#c8ccd4"
+   ]
+  ],
+  "signature": "a pendulum crystal as big as a heart, hung from a staff taller than he is",
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Elf lyre siren",
+  "member": "masters and mistresses",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 175,
+  "build": "curvy",
+  "body": "a curvy elf woman, full hips and a narrow waist, pale luminous skin",
+  "face": "a beautiful elven face, long pointed ears, violet eyes, full lips, pale lilac hair falling to the hips",
+  "expression": "a cruel, singing smile",
+  "archetype_family": "sadist",
+  "twist": "sings the squad toward her and laughs when they cannot stop",
+  "personality": "lovely, cruel and delighted by struggle",
+  "clothing_family": "revealing",
+  "clothes": "a violet gown with sheer sleeves and a plunging neck, the bust fully covered, and a slit to mid-thigh, a black leather bodice over it, silver anklets",
+  "details": "silver chains in her hair, a leash wrapped round her wrist",
+  "gear": "a silver lyre held against her hip",
+  "item": "focus (lyre) · casts from the strings",
+  "colors": [
+   [
+    "violet",
+    "#6a3a9a"
+   ],
+   [
+    "pearl",
+    "#f4f0f4"
+   ],
+   [
+    "sea blue",
+    "#2a6a9a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Siren Queen",
+  "member": "masters and mistresses",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "beach",
+  "skin": "brown",
+  "height_cm": 210,
+  "build": "voluptuous",
+  "body": "a tall voluptuous woman, a full bust and wide hips, glossy brown skin",
+  "face": "A Polynesian islander face, brown skin, a broad nose, full lips and large eyes rimmed in violet, black hair in long waves to the hips",
+  "expression": "an exultant, wrathful stare mid-song",
+  "archetype_family": "glutton for power",
+  "twist": "sang a whole harbour into her service and wants the next one",
+  "personality": "majestic, greedy and never satisfied",
+  "clothing_family": "revealing",
+  "clothes": "a wine-red silk gown cut to the navel and split to mid-thigh, a gold chain harness over it, gold arm cuffs",
+  "details": "pearls woven into her hair, gold chains looped from her cuffs",
+  "gear": "a tall gilt harp held upright beside her",
+  "item": "focus (harp) · casts from the strings",
+  "colors": [
+   [
+    "wine",
+    "#6a2030"
+   ],
+   [
+    "aqua",
+    "#50c0c0"
+   ],
+   [
+    "gold",
+    "#d8b040"
+   ]
+  ],
+  "signature": "a harp as tall as she is, its strings made from the hair of her thralls",
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Catkin puppet-master",
+  "member": "masters and mistresses",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 183,
+  "build": "hunk",
+  "body": "a muscular furry catkin man, a broad chest and long arms under smoky grey fur with a pale chest",
+  "face": "a sleek cat's head, a smoky grey muzzle, narrow violet eyes, a silver ring in one ear",
+  "expression": "a hungry, superior stare",
+  "archetype_family": "glutton for power",
+  "twist": "wants a thrall of every people and keeps a list",
+  "personality": "greedy, refined and possessive",
+  "clothing_family": "revealing",
+  "clothes": "a long crimson coat worn open over his bare chest, a black leather harness across the chest, fitted black breeches, boots",
+  "details": "a long grey tail with a silver cuff, silver rings on his claws",
+  "gear": "a marionette control bar of black wood held up, its strings hanging from his fingers",
+  "item": "focus (control bar) · casts from the bar",
+  "colors": [
+   [
+    "steel",
+    "#9aa0a8"
+   ],
+   [
+    "crimson",
+    "#a01828"
+   ],
+   [
+    "cream",
+    "#f0e6c8"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Puppet Queen",
+  "member": "masters and mistresses",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 212,
+  "build": "slender",
+  "body": "a tall slender dragonkin woman, a long neck and narrow waist, pale ivory skin with violet scale patches at the shoulders",
+  "face": "a cold regal face, two long violet horns, gold slit eyes, black hair in a sleek high tail",
+  "expression": "an imperious, bored contempt",
+  "archetype_family": "tyrant",
+  "twist": "has never once moved her own hand to kill",
+  "personality": "detached and absolute; speaks only to command",
+  "clothing_family": "costume",
+  "clothes": "a violet silk gown with a high gold collar, a black leather corset over it, long black gloves",
+  "details": "a violet-scaled tail, gold chains hung between the horns",
+  "gear": "a gilt control bar as long as her arm, fine silver chains hanging from it as strings",
+  "item": "focus (control bar) · casts from the bar",
+  "colors": [
+   [
+    "violet",
+    "#6a3a9a"
+   ],
+   [
+    "gold",
+    "#d8b040"
+   ],
+   [
+    "ivory",
+    "#f0ece0"
+   ]
+  ],
+  "signature": "a gilt control bar strung with silver chains, each chain once tied to a thrall",
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Orc chain-fist thrall",
+  "member": "spellbound thralls",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 190,
+  "build": "hunk",
+  "body": "a muscular orc hunk, a broad chest and heavy arms, olive skin, chains looped round each shoulder and through each armpit",
+  "face": "a hard orc face, olive skin, short tusks, a black topknot, eyes glowing violet-pink and empty",
+  "expression": "a slack, glowing snarl",
+  "archetype_family": "savage",
+  "twist": "beats the enemy with the chain of his own broken shackles",
+  "personality": "frenzied, a puppet with its strings pulled hard",
+  "clothing_family": "skimpy",
+  "clothes": "a short grey loincloth on a leather belt, shoulder-loop chains, a loose iron collar, bare feet",
+  "details": "broken iron cuffs on both wrists, a leash link hanging from the collar",
+  "gear": "a long iron chain from his broken cuffs wound round his right fist and forearm",
+  "item": "fist: the wound chain glows",
+  "colors": [
+   [
+    "dark grey",
+    "#3a3a40"
+   ],
+   [
+    "rust",
+    "#a0502a"
+   ],
+   [
+    "faded cream",
+    "#d8d0bc"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Unchained",
+  "member": "spellbound thralls",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "chinese",
+  "skin": "fair",
+  "height_cm": 220,
+  "build": "athletic",
+  "body": "a tall athletic woman, strong shoulders and hard thighs, fair skin, a steel chain harness over a leather corset",
+  "face": "A Chinese face, fair skin, high cheekbones, sharp single-lidded eyes glowing violet-pink, black hair in two long braids",
+  "expression": "a wrathful, glowing glare",
+  "archetype_family": "brute",
+  "twist": "tore the chains off the wall she was bound to and kept them",
+  "personality": "furious, spellbound and unstoppable",
+  "clothing_family": "skintight",
+  "clothes": "a black leather corset with a steel chain harness, fitted black leather leggings, leather wrist and thigh straps, a loose steel collar",
+  "details": "chain marks on her wrists, a broken leash hanging from the collar",
+  "gear": "two long chains wound round both arms from wrist to shoulder, their loose ends swung like whips",
+  "item": "fist ×2: the chains glow",
+  "colors": [
+   [
+    "steel",
+    "#9aa0a8"
+   ],
+   [
+    "jade green",
+    "#2a7a4a"
+   ],
+   [
+    "wine",
+    "#6a2030"
+   ]
+  ],
+  "signature": "the chains of a whole dungeon wall still hooked to her wrists, wound round her like armour",
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Roman bell-mistress",
+  "member": "masters and mistresses",
+  "people": true,
+  "race": "westerner",
+  "gender": "woman",
+  "heritage": "roman",
+  "skin": "fair",
+  "height_cm": 168,
+  "build": "slender",
+  "body": "a slender woman, a narrow waist cinched by a corset, fair skin",
+  "face": "A Roman face, fair skin, a straight noble nose, cold dark eyes and a thin red mouth, black hair in a tight pinned crown",
+  "expression": "a thin, sadistic stare",
+  "archetype_family": "sadist",
+  "twist": "rings the bell and watches her thralls move faster than they can bear",
+  "personality": "strict, precise and pleased by obedience",
+  "clothing_family": "uniform, body-hugging",
+  "clothes": "a fitted black house-mistress's gown with a high collar and a leather corset over it, long black gloves",
+  "details": "a ring of keys at her waist, a short leash chain looped on her wrist",
+  "gear": "a silver handbell on a chain",
+  "item": "focus (bell) · casts from the bell",
+  "colors": [
+   [
+    "faded cream",
+    "#d8d0bc"
+   ],
+   [
+    "lilac",
+    "#b898d8"
+   ],
+   [
+    "black",
+    "#18161a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Bell-Master",
+  "member": "masters and mistresses",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "desert",
+  "skin": "tanned",
+  "height_cm": 220,
+  "build": "hunk",
+  "body": "a tall muscular hunk build, a broad chest and strong arms, tanned skin, a black leather harness over his bare chest",
+  "face": "A desert face, tanned skin, a hooked nose, kohl-lined dark eyes and a trimmed black beard, black hair swept back",
+  "expression": "a greedy, commanding glare",
+  "archetype_family": "glutton for power",
+  "twist": "has a bell for every thrall and wants more bells",
+  "personality": "lordly, avaricious and loud",
+  "clothing_family": "revealing",
+  "clothes": "a long wine-red silk robe open to the waist, a black leather chest harness, wide silk trousers on a gold sash, gold-tipped boots",
+  "details": "gold rings on every finger, a fistful of leash chains tied at his belt",
+  "gear": "a tall staff hung with dozens of silver bells and leash rings",
+  "item": "focus (staff) · casts from the bells",
+  "colors": [
+   [
+    "wine",
+    "#6a2030"
+   ],
+   [
+    "saffron",
+    "#e09a2a"
+   ],
+   [
+    "dark grey",
+    "#3a3a40"
+   ]
+  ],
+  "signature": "a staff of a hundred silver bells, one rung for each thrall he owns",
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Japanese crop mistress",
+  "member": "masters and mistresses",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "japanese",
+  "skin": "pale",
+  "height_cm": 170,
+  "build": "curvy",
+  "body": "a curvy woman, full hips and a narrow waist in a tight corset, pale skin",
+  "face": "A Japanese face, pale skin, a sharp chin, long-lashed dark eyes and a red-painted mouth, black hair in a long straight curtain",
+  "expression": "a cold, disdainful stare down the nose",
+  "archetype_family": "sadist",
+  "twist": "curses with a tap of the crop and never needs a second",
+  "personality": "icy, exacting and delighted by pain",
+  "clothing_family": "skintight",
+  "clothes": "a black leather corset over a fitted black body wrap, long black leather gloves, thigh-high black boots",
+  "details": "a scarlet ribbon at her throat, a ring of keys on her hip",
+  "gear": "a short black leather crop with a silver tip",
+  "item": "focus (crop) · casts from the tip",
+  "colors": [
+   [
+    "black",
+    "#141218"
+   ],
+   [
+    "scarlet",
+    "#c02030"
+   ],
+   [
+    "steel",
+    "#9aa0a8"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Leather Mistress",
+  "member": "masters and mistresses",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 220,
+  "build": "voluptuous",
+  "body": "a tall voluptuous orc woman, a full bust and wide hips, strong arms, dusky green skin",
+  "face": "a striking orc face, dusky green skin, small silver-capped tusks, heavy-lidded violet eyes, black hair in a high tail",
+  "expression": "an imperious, contemptuous stare",
+  "archetype_family": "tyrant",
+  "twist": "turns the master key and every collar in sight tightens a notch",
+  "personality": "commanding, possessive and cruel",
+  "clothing_family": "revealing",
+  "clothes": "a black leather corset with a plunging front, a leather strap harness over the shoulders, a short leather skirt over fitted shorts reaching to mid-thigh in the same colour, thigh-high laced boots, long gloves",
+  "details": "a bundle of leash chains knotted at her waist, silver tusk caps, a coiled whip at her belt",
+  "gear": "a great iron master key as long as her forearm, held up like a sceptre, and a ring of smaller keys at her hip",
+  "item": "focus (key) · casts from the key's bit",
+  "colors": [
+   [
+    "black",
+    "#141218"
+   ],
+   [
+    "wine",
+    "#6a2030"
+   ],
+   [
+    "silver",
+    "#c8ccd4"
+   ]
+  ],
+  "signature": "the master key to every collar in her house, as long as her arm, and a skirt of leashes that once held a dozen thralls",
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "European thrall knight",
+  "member": "spellbound thralls",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 184,
+  "build": "hunk",
+  "body": "a muscular hunk build, a broad chest and narrow waist, fair skin",
+  "face": "A European face, fair skin, a straight nose, a strong cleft jaw and eyes glowing violet-pink, dark gold hair cropped short",
+  "expression": "an empty, glowing stare behind the raised visor",
+  "archetype_family": "fanatic",
+  "twist": "was a knight sworn to hunt the enchanters and now guards one",
+  "personality": "devoted to his mistress, dead to his old oath",
+  "clothing_family": "armored",
+  "clothes": "a steel breastplate worn over a chain harness, steel pauldrons, a short leather war kilt, steel greaves, a loose steel collar over the gorget",
+  "details": "his old order's crest scratched out on the breastplate, a broken leash chain on the collar",
+  "gear": "a steel heater shield and an arming sword",
+  "item": "shield + blade",
+  "colors": [
+   [
+    "steel",
+    "#9aa0a8"
+   ],
+   [
+    "white",
+    "#f0f0f0"
+   ],
+   [
+    "violet",
+    "#6a3a9a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Lord of Chains",
+  "member": "masters and mistresses",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 235,
+  "build": "bara",
+  "body": "a huge bara wolf-man, a massive chest and arms under silver-grey fur with a white chest",
+  "face": "a proud wolf's head, a silver muzzle, cold violet eyes, a mane of long grey fur",
+  "expression": "a domineering, contemptuous glare",
+  "archetype_family": "tyrant",
+  "twist": "chains every captain he beats to his shield and drags them along",
+  "personality": "lordly, brutal and possessive",
+  "clothing_family": "armored",
+  "clothes": "black plate pauldrons and a black breastplate open at the sides, a black leather harness under it, a long black war skirt, black greaves",
+  "details": "a ring of keys on his belt, leashes knotted to his gauntlet",
+  "gear": "a black tower shield hung with chains and broken leashes, and a heavy flail of iron manacles",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "black",
+    "#141218"
+   ],
+   [
+    "steel",
+    "#9aa0a8"
+   ],
+   [
+    "gold",
+    "#c8a040"
+   ]
+  ],
+  "signature": "a tower shield hung with the chains and leashes of every captain he has taken",
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Elf brute-charmer",
+  "member": "masters and mistresses",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 172,
+  "build": "curvy",
+  "body": "a curvy elf woman, full hips and bust in a laced bodice, pale skin",
+  "face": "a sharp elven face, long pointed ears, cold green eyes, black hair cut in a sleek bob",
+  "expression": "a cold, possessive stare",
+  "archetype_family": "sadist",
+  "twist": "sends her charmed brute forward and calls him back with a flick of the wand when he has had enough",
+  "personality": "cool, controlling and amused by pain",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted black velvet bodice laced to the throat, a long black skirt split to mid-thigh over tall boots, black gloves",
+  "details": "a ring of keys at her waist, silver chains on her ears",
+  "gear": "an ensorcelled ogre brute bound to her will, crouched close at her side, and a slender silver wand she commands it with",
+  "item": "companion (ensorcelled brute) + point (wand)",
+  "colors": [
+   [
+    "violet",
+    "#6a3a9a"
+   ],
+   [
+    "emerald",
+    "#2a8a5a"
+   ],
+   [
+    "black",
+    "#18161a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Ensorcelled thralls",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Keeper of Leashes",
+  "member": "masters and mistresses",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 235,
+  "build": "hunk",
+  "body": "a tall muscular dragonkin man, a broad chest and long limbs under bronze scales with a cream belly plate, a leather harness across the chest",
+  "face": "a proud dragon's head, long bronze horns ringed in silver, cold violet eyes, a short frill",
+  "expression": "a triumphant, imperious stare",
+  "archetype_family": "tyrant",
+  "twist": "has broken a giant and walks him like a beast",
+  "personality": "grand, cruel and proud of his collection",
+  "clothing_family": "revealing",
+  "clothes": "a long wine-red coat open over a bare scaled chest, a black leather chest harness, fitted black breeches, tall boots",
+  "details": "a bronze tail with silver rings, a fistful of leash chains",
+  "gear": "a giant collared thrall on a heavy chain leash, a huge orc in an iron harness, and a coiled whip",
+  "item": "companion (leashed giant thrall) + point",
+  "colors": [
+   [
+    "wine",
+    "#6a2030"
+   ],
+   [
+    "bronze",
+    "#a87838"
+   ],
+   [
+    "teal",
+    "#2a6a6a"
+   ]
+  ],
+  "signature": "a leashed giant thrall twice a man's height in an iron harness, and the chain that holds him",
+  "change": ""
+ }
 ]

@@ -118,5 +118,7395 @@
    "total_tokens": 3426
   },
   "cost": 0.03061
+ },
+ {
+  "at": "2026-11-24T18:44:14.775Z",
+  "run": "n1",
+  "tag": "dragons-0-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d943645881909f91ead7075808c4",
+  "usage": {
+   "input_tokens": 2934,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1590
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3312
+  },
+  "cost": 0.01502
+ },
+ {
+  "at": "2026-11-24T18:44:14.783Z",
+  "run": "n1",
+  "tag": "dragons-2-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d943645881909f91ead7075808c4",
+  "usage": {
+   "input_tokens": 2896,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1552
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3274
+  },
+  "cost": 0.01493
+ },
+ {
+  "at": "2026-11-24T18:44:14.790Z",
+  "run": "n1",
+  "tag": "dragons-4-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d943645881909f91ead7075808c4",
+  "usage": {
+   "input_tokens": 3079,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1735
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3457
+  },
+  "cost": 0.01538
+ },
+ {
+  "at": "2026-11-24T18:44:14.795Z",
+  "run": "n1",
+  "tag": "dragons-6-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d943645881909f91ead7075808c4",
+  "usage": {
+   "input_tokens": 3038,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1694
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3416
+  },
+  "cost": 0.01528
+ },
+ {
+  "at": "2026-11-24T18:44:14.801Z",
+  "run": "n1",
+  "tag": "dragons-8-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d943645881909f91ead7075808c4",
+  "usage": {
+   "input_tokens": 3081,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1737
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3459
+  },
+  "cost": 0.01539
+ },
+ {
+  "at": "2026-11-24T18:44:14.806Z",
+  "run": "n1",
+  "tag": "dragons-10-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d943645881909f91ead7075808c4",
+  "usage": {
+   "input_tokens": 2877,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1533
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3255
+  },
+  "cost": 0.01488
+ },
+ {
+  "at": "2026-11-24T18:44:14.810Z",
+  "run": "n1",
+  "tag": "dragons-12-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d943645881909f91ead7075808c4",
+  "usage": {
+   "input_tokens": 3122,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1778
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3500
+  },
+  "cost": 0.01549
+ },
+ {
+  "at": "2026-11-24T18:44:14.815Z",
+  "run": "n1",
+  "tag": "dragons-14-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d943645881909f91ead7075808c4",
+  "usage": {
+   "input_tokens": 3079,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1735
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3457
+  },
+  "cost": 0.01538
+ },
+ {
+  "at": "2026-11-24T18:44:14.820Z",
+  "run": "n1",
+  "tag": "dragons-16-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d943645881909f91ead7075808c4",
+  "usage": {
+   "input_tokens": 3102,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1758
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3480
+  },
+  "cost": 0.01544
+ },
+ {
+  "at": "2026-11-24T18:44:14.826Z",
+  "run": "n1",
+  "tag": "dragons-18-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d943645881909f91ead7075808c4",
+  "usage": {
+   "input_tokens": 2861,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1517
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3239
+  },
+  "cost": 0.01484
+ },
+ {
+  "at": "2026-11-24T18:44:14.830Z",
+  "run": "n1",
+  "tag": "dragons-20-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d943645881909f91ead7075808c4",
+  "usage": {
+   "input_tokens": 3080,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1736
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3458
+  },
+  "cost": 0.01539
+ },
+ {
+  "at": "2026-11-24T18:44:14.836Z",
+  "run": "n1",
+  "tag": "dragons-22-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d943645881909f91ead7075808c4",
+  "usage": {
+   "input_tokens": 3085,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1741
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3463
+  },
+  "cost": 0.0154
+ },
+ {
+  "at": "2026-11-24T18:44:14.841Z",
+  "run": "n1",
+  "tag": "dragons-24-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d943645881909f91ead7075808c4",
+  "usage": {
+   "input_tokens": 3034,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1690
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3412
+  },
+  "cost": 0.01527
+ },
+ {
+  "at": "2026-11-24T18:44:14.845Z",
+  "run": "n1",
+  "tag": "dragons-26-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d943645881909f91ead7075808c4",
+  "usage": {
+   "input_tokens": 3077,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1733
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3455
+  },
+  "cost": 0.01538
+ },
+ {
+  "at": "2026-11-24T18:44:14.850Z",
+  "run": "n1",
+  "tag": "dragons-28-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d943645881909f91ead7075808c4",
+  "usage": {
+   "input_tokens": 3103,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1759
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3481
+  },
+  "cost": 0.01544
+ },
+ {
+  "at": "2026-11-24T18:44:14.855Z",
+  "run": "n1",
+  "tag": "dragons-30-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d943645881909f91ead7075808c4",
+  "usage": {
+   "input_tokens": 3074,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1730
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3452
+  },
+  "cost": 0.01537
+ },
+ {
+  "at": "2026-11-24T18:44:31.946Z",
+  "run": "n1",
+  "tag": "eldritch-0-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94446088190aaca5d726d9effd3",
+  "usage": {
+   "input_tokens": 3076,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1732
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3454
+  },
+  "cost": 0.01538
+ },
+ {
+  "at": "2026-11-24T18:44:31.953Z",
+  "run": "n1",
+  "tag": "eldritch-2-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94446088190aaca5d726d9effd3",
+  "usage": {
+   "input_tokens": 2821,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1477
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3199
+  },
+  "cost": 0.01474
+ },
+ {
+  "at": "2026-11-24T18:44:31.959Z",
+  "run": "n1",
+  "tag": "eldritch-4-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94446088190aaca5d726d9effd3",
+  "usage": {
+   "input_tokens": 3061,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1717
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3439
+  },
+  "cost": 0.01534
+ },
+ {
+  "at": "2026-11-24T18:44:31.966Z",
+  "run": "n1",
+  "tag": "eldritch-6-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94446088190aaca5d726d9effd3",
+  "usage": {
+   "input_tokens": 3030,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1686
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3408
+  },
+  "cost": 0.01526
+ },
+ {
+  "at": "2026-11-24T18:44:31.972Z",
+  "run": "n1",
+  "tag": "eldritch-8-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94446088190aaca5d726d9effd3",
+  "usage": {
+   "input_tokens": 2854,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1510
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3232
+  },
+  "cost": 0.01482
+ },
+ {
+  "at": "2026-11-24T18:44:31.978Z",
+  "run": "n1",
+  "tag": "eldritch-10-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94446088190aaca5d726d9effd3",
+  "usage": {
+   "input_tokens": 3099,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1755
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3477
+  },
+  "cost": 0.01543
+ },
+ {
+  "at": "2026-11-24T18:44:31.984Z",
+  "run": "n1",
+  "tag": "eldritch-12-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94446088190aaca5d726d9effd3",
+  "usage": {
+   "input_tokens": 3061,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1717
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3439
+  },
+  "cost": 0.01534
+ },
+ {
+  "at": "2026-11-24T18:44:31.989Z",
+  "run": "n1",
+  "tag": "eldritch-14-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94446088190aaca5d726d9effd3",
+  "usage": {
+   "input_tokens": 3038,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1694
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3416
+  },
+  "cost": 0.01528
+ },
+ {
+  "at": "2026-11-24T18:44:31.998Z",
+  "run": "n1",
+  "tag": "eldritch-16-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94446088190aaca5d726d9effd3",
+  "usage": {
+   "input_tokens": 2791,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1447
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3169
+  },
+  "cost": 0.01466
+ },
+ {
+  "at": "2026-11-24T18:44:32.003Z",
+  "run": "n1",
+  "tag": "eldritch-18-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94446088190aaca5d726d9effd3",
+  "usage": {
+   "input_tokens": 3029,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1685
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3407
+  },
+  "cost": 0.01526
+ },
+ {
+  "at": "2026-11-24T18:44:32.007Z",
+  "run": "n1",
+  "tag": "eldritch-20-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94446088190aaca5d726d9effd3",
+  "usage": {
+   "input_tokens": 3012,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1668
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3390
+  },
+  "cost": 0.01522
+ },
+ {
+  "at": "2026-11-24T18:44:32.012Z",
+  "run": "n1",
+  "tag": "eldritch-22-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94446088190aaca5d726d9effd3",
+  "usage": {
+   "input_tokens": 3017,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1673
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3395
+  },
+  "cost": 0.01523
+ },
+ {
+  "at": "2026-11-24T18:44:32.017Z",
+  "run": "n1",
+  "tag": "eldritch-24-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94446088190aaca5d726d9effd3",
+  "usage": {
+   "input_tokens": 2994,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1650
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3372
+  },
+  "cost": 0.01517
+ },
+ {
+  "at": "2026-11-24T18:44:32.021Z",
+  "run": "n1",
+  "tag": "eldritch-26-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94446088190aaca5d726d9effd3",
+  "usage": {
+   "input_tokens": 2987,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1643
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3365
+  },
+  "cost": 0.01515
+ },
+ {
+  "at": "2026-11-24T18:44:32.027Z",
+  "run": "n1",
+  "tag": "eldritch-28-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94446088190aaca5d726d9effd3",
+  "usage": {
+   "input_tokens": 3032,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1688
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3410
+  },
+  "cost": 0.01527
+ },
+ {
+  "at": "2026-11-24T18:44:32.031Z",
+  "run": "n1",
+  "tag": "eldritch-30-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94446088190aaca5d726d9effd3",
+  "usage": {
+   "input_tokens": 3081,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1737
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3459
+  },
+  "cost": 0.01539
+ },
+ {
+  "at": "2026-11-24T18:44:46.616Z",
+  "run": "n1",
+  "tag": "ensorcelled-thralls-0-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94620c48190af290180762bf877",
+  "usage": {
+   "input_tokens": 3045,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1701
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3423
+  },
+  "cost": 0.0153
+ },
+ {
+  "at": "2026-11-24T18:44:46.630Z",
+  "run": "n1",
+  "tag": "ensorcelled-thralls-2-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94620c48190af290180762bf877",
+  "usage": {
+   "input_tokens": 3009,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1665
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3387
+  },
+  "cost": 0.01521
+ },
+ {
+  "at": "2026-11-24T18:44:46.634Z",
+  "run": "n1",
+  "tag": "ensorcelled-thralls-4-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94620c48190af290180762bf877",
+  "usage": {
+   "input_tokens": 3033,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1689
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3411
+  },
+  "cost": 0.01527
+ },
+ {
+  "at": "2026-11-24T18:44:46.639Z",
+  "run": "n1",
+  "tag": "ensorcelled-thralls-6-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94620c48190af290180762bf877",
+  "usage": {
+   "input_tokens": 3012,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1668
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3390
+  },
+  "cost": 0.01522
+ },
+ {
+  "at": "2026-11-24T18:44:46.644Z",
+  "run": "n1",
+  "tag": "ensorcelled-thralls-8-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94620c48190af290180762bf877",
+  "usage": {
+   "input_tokens": 3053,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1709
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3431
+  },
+  "cost": 0.01532
+ },
+ {
+  "at": "2026-11-24T18:44:46.648Z",
+  "run": "n1",
+  "tag": "ensorcelled-thralls-10-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94620c48190af290180762bf877",
+  "usage": {
+   "input_tokens": 3010,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1666
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3388
+  },
+  "cost": 0.01521
+ },
+ {
+  "at": "2026-11-24T18:44:46.653Z",
+  "run": "n1",
+  "tag": "ensorcelled-thralls-12-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94620c48190af290180762bf877",
+  "usage": {
+   "input_tokens": 3037,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1693
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3415
+  },
+  "cost": 0.01528
+ },
+ {
+  "at": "2026-11-24T18:44:46.658Z",
+  "run": "n1",
+  "tag": "ensorcelled-thralls-14-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94620c48190af290180762bf877",
+  "usage": {
+   "input_tokens": 3017,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1673
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3395
+  },
+  "cost": 0.01523
+ },
+ {
+  "at": "2026-11-24T18:44:46.662Z",
+  "run": "n1",
+  "tag": "ensorcelled-thralls-16-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94620c48190af290180762bf877",
+  "usage": {
+   "input_tokens": 2989,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1645
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3367
+  },
+  "cost": 0.01516
+ },
+ {
+  "at": "2026-11-24T18:44:46.669Z",
+  "run": "n1",
+  "tag": "ensorcelled-thralls-18-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94620c48190af290180762bf877",
+  "usage": {
+   "input_tokens": 3011,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1667
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3389
+  },
+  "cost": 0.01521
+ },
+ {
+  "at": "2026-11-24T18:44:46.674Z",
+  "run": "n1",
+  "tag": "ensorcelled-thralls-20-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94620c48190af290180762bf877",
+  "usage": {
+   "input_tokens": 2982,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1638
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3360
+  },
+  "cost": 0.01514
+ },
+ {
+  "at": "2026-11-24T18:44:46.679Z",
+  "run": "n1",
+  "tag": "ensorcelled-thralls-22-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94620c48190af290180762bf877",
+  "usage": {
+   "input_tokens": 2998,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1654
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3376
+  },
+  "cost": 0.01518
+ },
+ {
+  "at": "2026-11-24T18:44:46.685Z",
+  "run": "n1",
+  "tag": "ensorcelled-thralls-24-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94620c48190af290180762bf877",
+  "usage": {
+   "input_tokens": 2997,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1653
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3375
+  },
+  "cost": 0.01518
+ },
+ {
+  "at": "2026-11-24T18:44:46.690Z",
+  "run": "n1",
+  "tag": "ensorcelled-thralls-26-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94620c48190af290180762bf877",
+  "usage": {
+   "input_tokens": 2980,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1636
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3358
+  },
+  "cost": 0.01514
+ },
+ {
+  "at": "2026-11-24T18:44:46.695Z",
+  "run": "n1",
+  "tag": "ensorcelled-thralls-28-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94620c48190af290180762bf877",
+  "usage": {
+   "input_tokens": 2996,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1652
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3374
+  },
+  "cost": 0.01518
+ },
+ {
+  "at": "2026-11-24T18:45:03.234Z",
+  "run": "n1",
+  "tag": "inquisitors-0-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94b97f88190a99a38d48238e5ba",
+  "usage": {
+   "input_tokens": 3055,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1711
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3433
+  },
+  "cost": 0.01532
+ },
+ {
+  "at": "2026-11-24T18:45:03.238Z",
+  "run": "n1",
+  "tag": "inquisitors-2-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94b97f88190a99a38d48238e5ba",
+  "usage": {
+   "input_tokens": 3039,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1695
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3417
+  },
+  "cost": 0.01528
+ },
+ {
+  "at": "2026-11-24T18:45:03.242Z",
+  "run": "n1",
+  "tag": "inquisitors-4-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94b97f88190a99a38d48238e5ba",
+  "usage": {
+   "input_tokens": 3032,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1688
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3410
+  },
+  "cost": 0.01527
+ },
+ {
+  "at": "2026-11-24T18:45:03.247Z",
+  "run": "n1",
+  "tag": "inquisitors-6-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94b97f88190a99a38d48238e5ba",
+  "usage": {
+   "input_tokens": 3012,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1668
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3390
+  },
+  "cost": 0.01522
+ },
+ {
+  "at": "2026-11-24T18:45:03.252Z",
+  "run": "n1",
+  "tag": "inquisitors-8-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94b97f88190a99a38d48238e5ba",
+  "usage": {
+   "input_tokens": 3034,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1690
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3412
+  },
+  "cost": 0.01527
+ },
+ {
+  "at": "2026-11-24T18:45:03.256Z",
+  "run": "n1",
+  "tag": "inquisitors-10-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94b97f88190a99a38d48238e5ba",
+  "usage": {
+   "input_tokens": 3013,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1669
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3391
+  },
+  "cost": 0.01522
+ },
+ {
+  "at": "2026-11-24T18:45:03.260Z",
+  "run": "n1",
+  "tag": "inquisitors-12-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94b97f88190a99a38d48238e5ba",
+  "usage": {
+   "input_tokens": 3055,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1711
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3433
+  },
+  "cost": 0.01532
+ },
+ {
+  "at": "2026-11-24T18:45:03.265Z",
+  "run": "n1",
+  "tag": "inquisitors-14-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94b97f88190a99a38d48238e5ba",
+  "usage": {
+   "input_tokens": 3013,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1669
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3391
+  },
+  "cost": 0.01522
+ },
+ {
+  "at": "2026-11-24T18:45:03.270Z",
+  "run": "n1",
+  "tag": "inquisitors-16-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94b97f88190a99a38d48238e5ba",
+  "usage": {
+   "input_tokens": 2984,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1640
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3362
+  },
+  "cost": 0.01515
+ },
+ {
+  "at": "2026-11-24T18:45:03.275Z",
+  "run": "n1",
+  "tag": "inquisitors-18-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94b97f88190a99a38d48238e5ba",
+  "usage": {
+   "input_tokens": 3002,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1658
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3380
+  },
+  "cost": 0.01519
+ },
+ {
+  "at": "2026-11-24T18:45:03.280Z",
+  "run": "n1",
+  "tag": "inquisitors-20-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94b97f88190a99a38d48238e5ba",
+  "usage": {
+   "input_tokens": 3021,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1677
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3399
+  },
+  "cost": 0.01524
+ },
+ {
+  "at": "2026-11-24T18:45:03.286Z",
+  "run": "n1",
+  "tag": "inquisitors-22-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94b97f88190a99a38d48238e5ba",
+  "usage": {
+   "input_tokens": 3025,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1681
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3403
+  },
+  "cost": 0.01525
+ },
+ {
+  "at": "2026-11-24T18:45:03.293Z",
+  "run": "n1",
+  "tag": "inquisitors-24-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94b97f88190a99a38d48238e5ba",
+  "usage": {
+   "input_tokens": 3056,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1712
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3434
+  },
+  "cost": 0.01533
+ },
+ {
+  "at": "2026-11-24T18:45:03.298Z",
+  "run": "n1",
+  "tag": "inquisitors-26-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94b97f88190a99a38d48238e5ba",
+  "usage": {
+   "input_tokens": 3007,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1663
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3385
+  },
+  "cost": 0.0152
+ },
+ {
+  "at": "2026-11-24T18:45:03.304Z",
+  "run": "n1",
+  "tag": "inquisitors-28-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94b97f88190a99a38d48238e5ba",
+  "usage": {
+   "input_tokens": 3006,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1662
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3384
+  },
+  "cost": 0.0152
+ },
+ {
+  "at": "2026-11-24T18:45:03.310Z",
+  "run": "n1",
+  "tag": "inquisitors-30-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94b97f88190a99a38d48238e5ba",
+  "usage": {
+   "input_tokens": 3007,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1663
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3385
+  },
+  "cost": 0.0152
+ },
+ {
+  "at": "2026-11-24T18:45:19.661Z",
+  "run": "n1",
+  "tag": "skeletons-0-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95164a88190808adf4f50a921d1",
+  "usage": {
+   "input_tokens": 2934,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1590
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3312
+  },
+  "cost": 0.01502
+ },
+ {
+  "at": "2026-11-24T18:45:19.666Z",
+  "run": "n1",
+  "tag": "skeletons-2-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95164a88190808adf4f50a921d1",
+  "usage": {
+   "input_tokens": 2928,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1584
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3306
+  },
+  "cost": 0.01501
+ },
+ {
+  "at": "2026-11-24T18:45:19.670Z",
+  "run": "n1",
+  "tag": "skeletons-4-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95164a88190808adf4f50a921d1",
+  "usage": {
+   "input_tokens": 2889,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1545
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3267
+  },
+  "cost": 0.01491
+ },
+ {
+  "at": "2026-11-24T18:45:19.674Z",
+  "run": "n1",
+  "tag": "skeletons-6-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95164a88190808adf4f50a921d1",
+  "usage": {
+   "input_tokens": 2889,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1545
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3267
+  },
+  "cost": 0.01491
+ },
+ {
+  "at": "2026-11-24T18:45:19.678Z",
+  "run": "n1",
+  "tag": "skeletons-8-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95164a88190808adf4f50a921d1",
+  "usage": {
+   "input_tokens": 2947,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1603
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3325
+  },
+  "cost": 0.01505
+ },
+ {
+  "at": "2026-11-24T18:45:19.683Z",
+  "run": "n1",
+  "tag": "skeletons-10-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95164a88190808adf4f50a921d1",
+  "usage": {
+   "input_tokens": 2919,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1575
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3297
+  },
+  "cost": 0.01498
+ },
+ {
+  "at": "2026-11-24T18:45:19.688Z",
+  "run": "n1",
+  "tag": "skeletons-12-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95164a88190808adf4f50a921d1",
+  "usage": {
+   "input_tokens": 2935,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1591
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3313
+  },
+  "cost": 0.01502
+ },
+ {
+  "at": "2026-11-24T18:45:19.693Z",
+  "run": "n1",
+  "tag": "skeletons-14-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95164a88190808adf4f50a921d1",
+  "usage": {
+   "input_tokens": 3077,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1733
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3455
+  },
+  "cost": 0.01538
+ },
+ {
+  "at": "2026-11-24T18:45:19.699Z",
+  "run": "n1",
+  "tag": "skeletons-16-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95164a88190808adf4f50a921d1",
+  "usage": {
+   "input_tokens": 3030,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1686
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3408
+  },
+  "cost": 0.01526
+ },
+ {
+  "at": "2026-11-24T18:45:19.705Z",
+  "run": "n1",
+  "tag": "skeletons-18-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95164a88190808adf4f50a921d1",
+  "usage": {
+   "input_tokens": 2868,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1524
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3246
+  },
+  "cost": 0.01486
+ },
+ {
+  "at": "2026-11-24T18:45:19.711Z",
+  "run": "n1",
+  "tag": "skeletons-20-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95164a88190808adf4f50a921d1",
+  "usage": {
+   "input_tokens": 2816,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1472
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3194
+  },
+  "cost": 0.01473
+ },
+ {
+  "at": "2026-11-24T18:45:19.716Z",
+  "run": "n1",
+  "tag": "skeletons-22-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95164a88190808adf4f50a921d1",
+  "usage": {
+   "input_tokens": 2917,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1573
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3295
+  },
+  "cost": 0.01498
+ },
+ {
+  "at": "2026-11-24T18:45:19.722Z",
+  "run": "n1",
+  "tag": "skeletons-24-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95164a88190808adf4f50a921d1",
+  "usage": {
+   "input_tokens": 2899,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1555
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3277
+  },
+  "cost": 0.01493
+ },
+ {
+  "at": "2026-11-24T18:45:19.727Z",
+  "run": "n1",
+  "tag": "skeletons-26-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95164a88190808adf4f50a921d1",
+  "usage": {
+   "input_tokens": 2910,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1566
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3288
+  },
+  "cost": 0.01496
+ },
+ {
+  "at": "2026-11-24T18:45:19.732Z",
+  "run": "n1",
+  "tag": "skeletons-28-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95164a88190808adf4f50a921d1",
+  "usage": {
+   "input_tokens": 2885,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1541
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3263
+  },
+  "cost": 0.0149
+ },
+ {
+  "at": "2026-11-24T18:45:19.737Z",
+  "run": "n1",
+  "tag": "skeletons-30-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95164a88190808adf4f50a921d1",
+  "usage": {
+   "input_tokens": 3089,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1745
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3467
+  },
+  "cost": 0.01541
+ },
+ {
+  "at": "2026-11-24T18:45:38.326Z",
+  "run": "n1",
+  "tag": "tribesmen-0-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d958180881909f318218d6c4182c",
+  "usage": {
+   "input_tokens": 3047,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1703
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3425
+  },
+  "cost": 0.0153
+ },
+ {
+  "at": "2026-11-24T18:45:38.336Z",
+  "run": "n1",
+  "tag": "tribesmen-2-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d958180881909f318218d6c4182c",
+  "usage": {
+   "input_tokens": 2951,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1607
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3329
+  },
+  "cost": 0.01506
+ },
+ {
+  "at": "2026-11-24T18:45:38.341Z",
+  "run": "n1",
+  "tag": "tribesmen-4-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d958180881909f318218d6c4182c",
+  "usage": {
+   "input_tokens": 2857,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1513
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3235
+  },
+  "cost": 0.01483
+ },
+ {
+  "at": "2026-11-24T18:45:38.347Z",
+  "run": "n1",
+  "tag": "tribesmen-6-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d958180881909f318218d6c4182c",
+  "usage": {
+   "input_tokens": 3031,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1687
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3409
+  },
+  "cost": 0.01526
+ },
+ {
+  "at": "2026-11-24T18:45:38.353Z",
+  "run": "n1",
+  "tag": "tribesmen-8-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d958180881909f318218d6c4182c",
+  "usage": {
+   "input_tokens": 3057,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1713
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3435
+  },
+  "cost": 0.01533
+ },
+ {
+  "at": "2026-11-24T18:45:38.359Z",
+  "run": "n1",
+  "tag": "tribesmen-10-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d958180881909f318218d6c4182c",
+  "usage": {
+   "input_tokens": 3044,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1700
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3422
+  },
+  "cost": 0.0153
+ },
+ {
+  "at": "2026-11-24T18:45:38.365Z",
+  "run": "n1",
+  "tag": "tribesmen-12-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d958180881909f318218d6c4182c",
+  "usage": {
+   "input_tokens": 3059,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1715
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3437
+  },
+  "cost": 0.01533
+ },
+ {
+  "at": "2026-11-24T18:45:38.371Z",
+  "run": "n1",
+  "tag": "tribesmen-14-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d958180881909f318218d6c4182c",
+  "usage": {
+   "input_tokens": 3047,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1703
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3425
+  },
+  "cost": 0.0153
+ },
+ {
+  "at": "2026-11-24T18:45:38.377Z",
+  "run": "n1",
+  "tag": "tribesmen-16-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d958180881909f318218d6c4182c",
+  "usage": {
+   "input_tokens": 3057,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1713
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3435
+  },
+  "cost": 0.01533
+ },
+ {
+  "at": "2026-11-24T18:45:38.383Z",
+  "run": "n1",
+  "tag": "tribesmen-18-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d958180881909f318218d6c4182c",
+  "usage": {
+   "input_tokens": 3069,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1725
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3447
+  },
+  "cost": 0.01536
+ },
+ {
+  "at": "2026-11-24T18:45:38.389Z",
+  "run": "n1",
+  "tag": "tribesmen-20-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d958180881909f318218d6c4182c",
+  "usage": {
+   "input_tokens": 3030,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1686
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3408
+  },
+  "cost": 0.01526
+ },
+ {
+  "at": "2026-11-24T18:45:38.395Z",
+  "run": "n1",
+  "tag": "tribesmen-22-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d958180881909f318218d6c4182c",
+  "usage": {
+   "input_tokens": 3031,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1687
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3409
+  },
+  "cost": 0.01526
+ },
+ {
+  "at": "2026-11-24T18:45:38.401Z",
+  "run": "n1",
+  "tag": "tribesmen-24-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d958180881909f318218d6c4182c",
+  "usage": {
+   "input_tokens": 3004,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1660
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3382
+  },
+  "cost": 0.0152
+ },
+ {
+  "at": "2026-11-24T18:45:38.408Z",
+  "run": "n1",
+  "tag": "tribesmen-26-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d958180881909f318218d6c4182c",
+  "usage": {
+   "input_tokens": 3041,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1697
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3419
+  },
+  "cost": 0.01529
+ },
+ {
+  "at": "2026-11-24T18:45:38.414Z",
+  "run": "n1",
+  "tag": "tribesmen-28-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d958180881909f318218d6c4182c",
+  "usage": {
+   "input_tokens": 3026,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1682
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3404
+  },
+  "cost": 0.01525
+ },
+ {
+  "at": "2026-11-24T18:45:38.420Z",
+  "run": "n1",
+  "tag": "tribesmen-30-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d958180881909f318218d6c4182c",
+  "usage": {
+   "input_tokens": 3033,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1689
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3411
+  },
+  "cost": 0.01527
+ },
+ {
+  "at": "2026-11-24T18:49:58.875Z",
+  "run": "n1",
+  "tag": "cultists-0-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93d5eac8190a78bbd92dbf1aae8",
+  "usage": {
+   "input_tokens": 3074,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1730
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3452
+  },
+  "cost": 0.01537
+ },
+ {
+  "at": "2026-11-24T18:49:58.881Z",
+  "run": "n1",
+  "tag": "cultists-2-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93d5eac8190a78bbd92dbf1aae8",
+  "usage": {
+   "input_tokens": 3064,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1720
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3442
+  },
+  "cost": 0.01535
+ },
+ {
+  "at": "2026-11-24T18:49:58.886Z",
+  "run": "n1",
+  "tag": "cultists-4-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93d5eac8190a78bbd92dbf1aae8",
+  "usage": {
+   "input_tokens": 3050,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1706
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3428
+  },
+  "cost": 0.01531
+ },
+ {
+  "at": "2026-11-24T18:49:58.891Z",
+  "run": "n1",
+  "tag": "cultists-6-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93d5eac8190a78bbd92dbf1aae8",
+  "usage": {
+   "input_tokens": 3026,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1682
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3404
+  },
+  "cost": 0.01525
+ },
+ {
+  "at": "2026-11-24T18:49:58.895Z",
+  "run": "n1",
+  "tag": "cultists-8-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93d5eac8190a78bbd92dbf1aae8",
+  "usage": {
+   "input_tokens": 3078,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1734
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3456
+  },
+  "cost": 0.01538
+ },
+ {
+  "at": "2026-11-24T18:49:58.900Z",
+  "run": "n1",
+  "tag": "cultists-10-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93d5eac8190a78bbd92dbf1aae8",
+  "usage": {
+   "input_tokens": 3035,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1691
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3413
+  },
+  "cost": 0.01527
+ },
+ {
+  "at": "2026-11-24T18:49:58.905Z",
+  "run": "n1",
+  "tag": "cultists-12-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93d5eac8190a78bbd92dbf1aae8",
+  "usage": {
+   "input_tokens": 3028,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1684
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3406
+  },
+  "cost": 0.01526
+ },
+ {
+  "at": "2026-11-24T18:49:58.912Z",
+  "run": "n1",
+  "tag": "cultists-14-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93d5eac8190a78bbd92dbf1aae8",
+  "usage": {
+   "input_tokens": 3005,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1661
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3383
+  },
+  "cost": 0.0152
+ },
+ {
+  "at": "2026-11-24T18:49:58.918Z",
+  "run": "n1",
+  "tag": "cultists-16-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93d5eac8190a78bbd92dbf1aae8",
+  "usage": {
+   "input_tokens": 3003,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1659
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3381
+  },
+  "cost": 0.01519
+ },
+ {
+  "at": "2026-11-24T18:49:58.925Z",
+  "run": "n1",
+  "tag": "cultists-18-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93d5eac8190a78bbd92dbf1aae8",
+  "usage": {
+   "input_tokens": 2905,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1561
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3283
+  },
+  "cost": 0.01495
+ },
+ {
+  "at": "2026-11-24T18:49:58.932Z",
+  "run": "n1",
+  "tag": "cultists-20-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93d5eac8190a78bbd92dbf1aae8",
+  "usage": {
+   "input_tokens": 2994,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1650
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3372
+  },
+  "cost": 0.01517
+ },
+ {
+  "at": "2026-11-24T18:49:58.938Z",
+  "run": "n1",
+  "tag": "cultists-22-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93d5eac8190a78bbd92dbf1aae8",
+  "usage": {
+   "input_tokens": 3028,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1684
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3406
+  },
+  "cost": 0.01526
+ },
+ {
+  "at": "2026-11-24T18:49:58.948Z",
+  "run": "n1",
+  "tag": "cultists-24-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93d5eac8190a78bbd92dbf1aae8",
+  "usage": {
+   "input_tokens": 2987,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1643
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3365
+  },
+  "cost": 0.01515
+ },
+ {
+  "at": "2026-11-24T18:49:58.953Z",
+  "run": "n1",
+  "tag": "cultists-26-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93d5eac8190a78bbd92dbf1aae8",
+  "usage": {
+   "input_tokens": 2880,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1536
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3258
+  },
+  "cost": 0.01489
+ },
+ {
+  "at": "2026-11-24T18:49:58.958Z",
+  "run": "n1",
+  "tag": "cultists-28-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93d5eac8190a78bbd92dbf1aae8",
+  "usage": {
+   "input_tokens": 2996,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1652
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3374
+  },
+  "cost": 0.01518
+ },
+ {
+  "at": "2026-11-24T18:49:58.963Z",
+  "run": "n1",
+  "tag": "cultists-30-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93d5eac8190a78bbd92dbf1aae8",
+  "usage": {
+   "input_tokens": 3060,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1716
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3438
+  },
+  "cost": 0.01534
+ },
+ {
+  "at": "2026-11-24T18:50:15.926Z",
+  "run": "n1",
+  "tag": "gargoyles-0-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d947ab7c81908d133c11ff0212b7",
+  "usage": {
+   "input_tokens": 3086,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1742
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3464
+  },
+  "cost": 0.0154
+ },
+ {
+  "at": "2026-11-24T18:50:15.936Z",
+  "run": "n1",
+  "tag": "gargoyles-2-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d947ab7c81908d133c11ff0212b7",
+  "usage": {
+   "input_tokens": 2858,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1514
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3236
+  },
+  "cost": 0.01483
+ },
+ {
+  "at": "2026-11-24T18:50:15.943Z",
+  "run": "n1",
+  "tag": "gargoyles-4-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d947ab7c81908d133c11ff0212b7",
+  "usage": {
+   "input_tokens": 2869,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1525
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3247
+  },
+  "cost": 0.01486
+ },
+ {
+  "at": "2026-11-24T18:50:15.952Z",
+  "run": "n1",
+  "tag": "gargoyles-6-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d947ab7c81908d133c11ff0212b7",
+  "usage": {
+   "input_tokens": 3048,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1704
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3426
+  },
+  "cost": 0.01531
+ },
+ {
+  "at": "2026-11-24T18:50:15.960Z",
+  "run": "n1",
+  "tag": "gargoyles-8-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d947ab7c81908d133c11ff0212b7",
+  "usage": {
+   "input_tokens": 3084,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1740
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3462
+  },
+  "cost": 0.0154
+ },
+ {
+  "at": "2026-11-24T18:50:15.968Z",
+  "run": "n1",
+  "tag": "gargoyles-10-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d947ab7c81908d133c11ff0212b7",
+  "usage": {
+   "input_tokens": 2851,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1507
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3229
+  },
+  "cost": 0.01481
+ },
+ {
+  "at": "2026-11-24T18:50:15.979Z",
+  "run": "n1",
+  "tag": "gargoyles-12-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d947ab7c81908d133c11ff0212b7",
+  "usage": {
+   "input_tokens": 2834,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1490
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3212
+  },
+  "cost": 0.01477
+ },
+ {
+  "at": "2026-11-24T18:50:15.986Z",
+  "run": "n1",
+  "tag": "gargoyles-14-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d947ab7c81908d133c11ff0212b7",
+  "usage": {
+   "input_tokens": 2866,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1522
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3244
+  },
+  "cost": 0.01485
+ },
+ {
+  "at": "2026-11-24T18:50:15.993Z",
+  "run": "n1",
+  "tag": "gargoyles-16-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d947ab7c81908d133c11ff0212b7",
+  "usage": {
+   "input_tokens": 2844,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1500
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3222
+  },
+  "cost": 0.0148
+ },
+ {
+  "at": "2026-11-24T18:50:16.001Z",
+  "run": "n1",
+  "tag": "gargoyles-18-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d947ab7c81908d133c11ff0212b7",
+  "usage": {
+   "input_tokens": 3062,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1718
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3440
+  },
+  "cost": 0.01534
+ },
+ {
+  "at": "2026-11-24T18:50:16.009Z",
+  "run": "n1",
+  "tag": "gargoyles-20-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d947ab7c81908d133c11ff0212b7",
+  "usage": {
+   "input_tokens": 3017,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1673
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3395
+  },
+  "cost": 0.01523
+ },
+ {
+  "at": "2026-11-24T18:50:16.020Z",
+  "run": "n1",
+  "tag": "gargoyles-22-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d947ab7c81908d133c11ff0212b7",
+  "usage": {
+   "input_tokens": 3050,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1706
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3428
+  },
+  "cost": 0.01531
+ },
+ {
+  "at": "2026-11-24T18:50:16.027Z",
+  "run": "n1",
+  "tag": "gargoyles-24-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d947ab7c81908d133c11ff0212b7",
+  "usage": {
+   "input_tokens": 2864,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1520
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3242
+  },
+  "cost": 0.01485
+ },
+ {
+  "at": "2026-11-24T18:50:16.035Z",
+  "run": "n1",
+  "tag": "gargoyles-26-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d947ab7c81908d133c11ff0212b7",
+  "usage": {
+   "input_tokens": 3023,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1679
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3401
+  },
+  "cost": 0.01524
+ },
+ {
+  "at": "2026-11-24T18:50:16.043Z",
+  "run": "n1",
+  "tag": "gargoyles-28-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d947ab7c81908d133c11ff0212b7",
+  "usage": {
+   "input_tokens": 3053,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1709
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3431
+  },
+  "cost": 0.01532
+ },
+ {
+  "at": "2026-11-24T18:50:16.052Z",
+  "run": "n1",
+  "tag": "gargoyles-30-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d947ab7c81908d133c11ff0212b7",
+  "usage": {
+   "input_tokens": 3099,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1755
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3477
+  },
+  "cost": 0.01543
+ },
+ {
+  "at": "2026-11-24T18:50:31.315Z",
+  "run": "n1",
+  "tag": "ghosts-0-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9490ed88190aee21ab584a4ece7",
+  "usage": {
+   "input_tokens": 3073,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1729
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3451
+  },
+  "cost": 0.01537
+ },
+ {
+  "at": "2026-11-24T18:50:31.324Z",
+  "run": "n1",
+  "tag": "ghosts-2-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9490ed88190aee21ab584a4ece7",
+  "usage": {
+   "input_tokens": 2954,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1610
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3332
+  },
+  "cost": 0.01507
+ },
+ {
+  "at": "2026-11-24T18:50:31.328Z",
+  "run": "n1",
+  "tag": "ghosts-4-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9490ed88190aee21ab584a4ece7",
+  "usage": {
+   "input_tokens": 2924,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1580
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3302
+  },
+  "cost": 0.015
+ },
+ {
+  "at": "2026-11-24T18:50:31.333Z",
+  "run": "n1",
+  "tag": "ghosts-6-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9490ed88190aee21ab584a4ece7",
+  "usage": {
+   "input_tokens": 3009,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1665
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3387
+  },
+  "cost": 0.01521
+ },
+ {
+  "at": "2026-11-24T18:50:31.337Z",
+  "run": "n1",
+  "tag": "ghosts-8-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9490ed88190aee21ab584a4ece7",
+  "usage": {
+   "input_tokens": 3066,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1722
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3444
+  },
+  "cost": 0.01535
+ },
+ {
+  "at": "2026-11-24T18:50:31.341Z",
+  "run": "n1",
+  "tag": "ghosts-10-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9490ed88190aee21ab584a4ece7",
+  "usage": {
+   "input_tokens": 3073,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1729
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3451
+  },
+  "cost": 0.01537
+ },
+ {
+  "at": "2026-11-24T18:50:31.345Z",
+  "run": "n1",
+  "tag": "ghosts-12-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9490ed88190aee21ab584a4ece7",
+  "usage": {
+   "input_tokens": 2861,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1517
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3239
+  },
+  "cost": 0.01484
+ },
+ {
+  "at": "2026-11-24T18:50:31.350Z",
+  "run": "n1",
+  "tag": "ghosts-14-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9490ed88190aee21ab584a4ece7",
+  "usage": {
+   "input_tokens": 3060,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1716
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3438
+  },
+  "cost": 0.01534
+ },
+ {
+  "at": "2026-11-24T18:50:31.355Z",
+  "run": "n1",
+  "tag": "ghosts-16-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9490ed88190aee21ab584a4ece7",
+  "usage": {
+   "input_tokens": 2912,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1568
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3290
+  },
+  "cost": 0.01497
+ },
+ {
+  "at": "2026-11-24T18:50:31.359Z",
+  "run": "n1",
+  "tag": "ghosts-18-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9490ed88190aee21ab584a4ece7",
+  "usage": {
+   "input_tokens": 2850,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1506
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3228
+  },
+  "cost": 0.01481
+ },
+ {
+  "at": "2026-11-24T18:50:31.364Z",
+  "run": "n1",
+  "tag": "ghosts-20-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9490ed88190aee21ab584a4ece7",
+  "usage": {
+   "input_tokens": 3000,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1656
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3378
+  },
+  "cost": 0.01519
+ },
+ {
+  "at": "2026-11-24T18:50:31.370Z",
+  "run": "n1",
+  "tag": "ghosts-22-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9490ed88190aee21ab584a4ece7",
+  "usage": {
+   "input_tokens": 3039,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1695
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3417
+  },
+  "cost": 0.01528
+ },
+ {
+  "at": "2026-11-24T18:50:31.376Z",
+  "run": "n1",
+  "tag": "ghosts-24-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9490ed88190aee21ab584a4ece7",
+  "usage": {
+   "input_tokens": 2992,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1648
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3370
+  },
+  "cost": 0.01517
+ },
+ {
+  "at": "2026-11-24T18:50:31.382Z",
+  "run": "n1",
+  "tag": "ghosts-26-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9490ed88190aee21ab584a4ece7",
+  "usage": {
+   "input_tokens": 3037,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1693
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3415
+  },
+  "cost": 0.01528
+ },
+ {
+  "at": "2026-11-24T18:50:31.388Z",
+  "run": "n1",
+  "tag": "ghosts-28-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9490ed88190aee21ab584a4ece7",
+  "usage": {
+   "input_tokens": 3028,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1684
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3406
+  },
+  "cost": 0.01526
+ },
+ {
+  "at": "2026-11-24T18:50:31.394Z",
+  "run": "n1",
+  "tag": "ghosts-30-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9490ed88190aee21ab584a4ece7",
+  "usage": {
+   "input_tokens": 3047,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1703
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3425
+  },
+  "cost": 0.0153
+ },
+ {
+  "at": "2026-11-24T18:50:47.486Z",
+  "run": "n1",
+  "tag": "mermen-0-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94e5e9081908a0795dca87d2fc8",
+  "usage": {
+   "input_tokens": 2843,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1499
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3221
+  },
+  "cost": 0.01479
+ },
+ {
+  "at": "2026-11-24T18:50:47.493Z",
+  "run": "n1",
+  "tag": "mermen-2-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94e5e9081908a0795dca87d2fc8",
+  "usage": {
+   "input_tokens": 3079,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1735
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3457
+  },
+  "cost": 0.01538
+ },
+ {
+  "at": "2026-11-24T18:50:47.499Z",
+  "run": "n1",
+  "tag": "mermen-4-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94e5e9081908a0795dca87d2fc8",
+  "usage": {
+   "input_tokens": 2817,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1473
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3195
+  },
+  "cost": 0.01473
+ },
+ {
+  "at": "2026-11-24T18:50:47.505Z",
+  "run": "n1",
+  "tag": "mermen-6-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94e5e9081908a0795dca87d2fc8",
+  "usage": {
+   "input_tokens": 3042,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1698
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3420
+  },
+  "cost": 0.01529
+ },
+ {
+  "at": "2026-11-24T18:50:47.510Z",
+  "run": "n1",
+  "tag": "mermen-8-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94e5e9081908a0795dca87d2fc8",
+  "usage": {
+   "input_tokens": 3064,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1720
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3442
+  },
+  "cost": 0.01535
+ },
+ {
+  "at": "2026-11-24T18:50:47.516Z",
+  "run": "n1",
+  "tag": "mermen-10-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94e5e9081908a0795dca87d2fc8",
+  "usage": {
+   "input_tokens": 3028,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1684
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3406
+  },
+  "cost": 0.01526
+ },
+ {
+  "at": "2026-11-24T18:50:47.521Z",
+  "run": "n1",
+  "tag": "mermen-12-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94e5e9081908a0795dca87d2fc8",
+  "usage": {
+   "input_tokens": 3030,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1686
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3408
+  },
+  "cost": 0.01526
+ },
+ {
+  "at": "2026-11-24T18:50:47.526Z",
+  "run": "n1",
+  "tag": "mermen-14-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94e5e9081908a0795dca87d2fc8",
+  "usage": {
+   "input_tokens": 2813,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1469
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3191
+  },
+  "cost": 0.01472
+ },
+ {
+  "at": "2026-11-24T18:50:47.531Z",
+  "run": "n1",
+  "tag": "mermen-16-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94e5e9081908a0795dca87d2fc8",
+  "usage": {
+   "input_tokens": 2853,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1509
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3231
+  },
+  "cost": 0.01482
+ },
+ {
+  "at": "2026-11-24T18:50:47.537Z",
+  "run": "n1",
+  "tag": "mermen-18-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94e5e9081908a0795dca87d2fc8",
+  "usage": {
+   "input_tokens": 2780,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1436
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3158
+  },
+  "cost": 0.01464
+ },
+ {
+  "at": "2026-11-24T18:50:47.543Z",
+  "run": "n1",
+  "tag": "mermen-20-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94e5e9081908a0795dca87d2fc8",
+  "usage": {
+   "input_tokens": 3048,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1704
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3426
+  },
+  "cost": 0.01531
+ },
+ {
+  "at": "2026-11-24T18:50:47.549Z",
+  "run": "n1",
+  "tag": "mermen-22-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94e5e9081908a0795dca87d2fc8",
+  "usage": {
+   "input_tokens": 3036,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1692
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3414
+  },
+  "cost": 0.01528
+ },
+ {
+  "at": "2026-11-24T18:50:47.554Z",
+  "run": "n1",
+  "tag": "mermen-24-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94e5e9081908a0795dca87d2fc8",
+  "usage": {
+   "input_tokens": 3043,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1699
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3421
+  },
+  "cost": 0.01529
+ },
+ {
+  "at": "2026-11-24T18:50:47.560Z",
+  "run": "n1",
+  "tag": "mermen-26-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94e5e9081908a0795dca87d2fc8",
+  "usage": {
+   "input_tokens": 3049,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1705
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3427
+  },
+  "cost": 0.01531
+ },
+ {
+  "at": "2026-11-24T18:50:47.566Z",
+  "run": "n1",
+  "tag": "mermen-28-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94e5e9081908a0795dca87d2fc8",
+  "usage": {
+   "input_tokens": 3054,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1710
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3432
+  },
+  "cost": 0.01532
+ },
+ {
+  "at": "2026-11-24T18:50:47.572Z",
+  "run": "n1",
+  "tag": "mermen-30-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94e5e9081908a0795dca87d2fc8",
+  "usage": {
+   "input_tokens": 3054,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1710
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3432
+  },
+  "cost": 0.01532
+ },
+ {
+  "at": "2026-11-24T18:51:04.014Z",
+  "run": "n1",
+  "tag": "slavers-0-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d952dacc8190bdbde0e249844821",
+  "usage": {
+   "input_tokens": 3074,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1730
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3452
+  },
+  "cost": 0.01537
+ },
+ {
+  "at": "2026-11-24T18:51:04.020Z",
+  "run": "n1",
+  "tag": "slavers-2-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d952dacc8190bdbde0e249844821",
+  "usage": {
+   "input_tokens": 3062,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1718
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3440
+  },
+  "cost": 0.01534
+ },
+ {
+  "at": "2026-11-24T18:51:04.025Z",
+  "run": "n1",
+  "tag": "slavers-4-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d952dacc8190bdbde0e249844821",
+  "usage": {
+   "input_tokens": 3032,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1688
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3410
+  },
+  "cost": 0.01527
+ },
+ {
+  "at": "2026-11-24T18:51:04.030Z",
+  "run": "n1",
+  "tag": "slavers-6-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d952dacc8190bdbde0e249844821",
+  "usage": {
+   "input_tokens": 3025,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1681
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3403
+  },
+  "cost": 0.01525
+ },
+ {
+  "at": "2026-11-24T18:51:04.035Z",
+  "run": "n1",
+  "tag": "slavers-8-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d952dacc8190bdbde0e249844821",
+  "usage": {
+   "input_tokens": 3030,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1686
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3408
+  },
+  "cost": 0.01526
+ },
+ {
+  "at": "2026-11-24T18:51:04.041Z",
+  "run": "n1",
+  "tag": "slavers-10-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d952dacc8190bdbde0e249844821",
+  "usage": {
+   "input_tokens": 3030,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1686
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3408
+  },
+  "cost": 0.01526
+ },
+ {
+  "at": "2026-11-24T18:51:04.047Z",
+  "run": "n1",
+  "tag": "slavers-12-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d952dacc8190bdbde0e249844821",
+  "usage": {
+   "input_tokens": 3033,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1689
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3411
+  },
+  "cost": 0.01527
+ },
+ {
+  "at": "2026-11-24T18:51:04.052Z",
+  "run": "n1",
+  "tag": "slavers-14-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d952dacc8190bdbde0e249844821",
+  "usage": {
+   "input_tokens": 3020,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1676
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3398
+  },
+  "cost": 0.01524
+ },
+ {
+  "at": "2026-11-24T18:51:04.058Z",
+  "run": "n1",
+  "tag": "slavers-16-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d952dacc8190bdbde0e249844821",
+  "usage": {
+   "input_tokens": 3024,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1680
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3402
+  },
+  "cost": 0.01525
+ },
+ {
+  "at": "2026-11-24T18:51:04.068Z",
+  "run": "n1",
+  "tag": "slavers-18-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d952dacc8190bdbde0e249844821",
+  "usage": {
+   "input_tokens": 3020,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1676
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3398
+  },
+  "cost": 0.01524
+ },
+ {
+  "at": "2026-11-24T18:51:04.072Z",
+  "run": "n1",
+  "tag": "slavers-20-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d952dacc8190bdbde0e249844821",
+  "usage": {
+   "input_tokens": 3010,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1666
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3388
+  },
+  "cost": 0.01521
+ },
+ {
+  "at": "2026-11-24T18:51:04.077Z",
+  "run": "n1",
+  "tag": "slavers-22-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d952dacc8190bdbde0e249844821",
+  "usage": {
+   "input_tokens": 3041,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1697
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3419
+  },
+  "cost": 0.01529
+ },
+ {
+  "at": "2026-11-24T18:51:04.081Z",
+  "run": "n1",
+  "tag": "slavers-24-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d952dacc8190bdbde0e249844821",
+  "usage": {
+   "input_tokens": 3011,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1667
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3389
+  },
+  "cost": 0.01521
+ },
+ {
+  "at": "2026-11-24T18:51:04.086Z",
+  "run": "n1",
+  "tag": "slavers-26-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d952dacc8190bdbde0e249844821",
+  "usage": {
+   "input_tokens": 3011,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1667
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3389
+  },
+  "cost": 0.01521
+ },
+ {
+  "at": "2026-11-24T18:51:04.090Z",
+  "run": "n1",
+  "tag": "slavers-28-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d952dacc8190bdbde0e249844821",
+  "usage": {
+   "input_tokens": 3033,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1689
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3411
+  },
+  "cost": 0.01527
+ },
+ {
+  "at": "2026-11-24T18:51:04.095Z",
+  "run": "n1",
+  "tag": "slavers-30-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d952dacc8190bdbde0e249844821",
+  "usage": {
+   "input_tokens": 3060,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1716
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3438
+  },
+  "cost": 0.01534
+ },
+ {
+  "at": "2026-11-24T18:51:19.844Z",
+  "run": "n1",
+  "tag": "soldiers-0-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95573d0819092db4ef74d51c636",
+  "usage": {
+   "input_tokens": 3066,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1722
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3444
+  },
+  "cost": 0.01535
+ },
+ {
+  "at": "2026-11-24T18:51:19.849Z",
+  "run": "n1",
+  "tag": "soldiers-2-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95573d0819092db4ef74d51c636",
+  "usage": {
+   "input_tokens": 3031,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1687
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3409
+  },
+  "cost": 0.01526
+ },
+ {
+  "at": "2026-11-24T18:51:19.853Z",
+  "run": "n1",
+  "tag": "soldiers-4-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95573d0819092db4ef74d51c636",
+  "usage": {
+   "input_tokens": 3046,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1702
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3424
+  },
+  "cost": 0.0153
+ },
+ {
+  "at": "2026-11-24T18:51:19.857Z",
+  "run": "n1",
+  "tag": "soldiers-6-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95573d0819092db4ef74d51c636",
+  "usage": {
+   "input_tokens": 3031,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1687
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3409
+  },
+  "cost": 0.01526
+ },
+ {
+  "at": "2026-11-24T18:51:19.862Z",
+  "run": "n1",
+  "tag": "soldiers-8-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95573d0819092db4ef74d51c636",
+  "usage": {
+   "input_tokens": 2856,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1512
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3234
+  },
+  "cost": 0.01483
+ },
+ {
+  "at": "2026-11-24T18:51:19.866Z",
+  "run": "n1",
+  "tag": "soldiers-10-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95573d0819092db4ef74d51c636",
+  "usage": {
+   "input_tokens": 3057,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1713
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3435
+  },
+  "cost": 0.01533
+ },
+ {
+  "at": "2026-11-24T18:51:19.870Z",
+  "run": "n1",
+  "tag": "soldiers-12-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95573d0819092db4ef74d51c636",
+  "usage": {
+   "input_tokens": 3052,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1708
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3430
+  },
+  "cost": 0.01532
+ },
+ {
+  "at": "2026-11-24T18:51:19.874Z",
+  "run": "n1",
+  "tag": "soldiers-14-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95573d0819092db4ef74d51c636",
+  "usage": {
+   "input_tokens": 3034,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1690
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3412
+  },
+  "cost": 0.01527
+ },
+ {
+  "at": "2026-11-24T18:51:19.880Z",
+  "run": "n1",
+  "tag": "soldiers-16-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95573d0819092db4ef74d51c636",
+  "usage": {
+   "input_tokens": 3003,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1659
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3381
+  },
+  "cost": 0.01519
+ },
+ {
+  "at": "2026-11-24T18:51:19.884Z",
+  "run": "n1",
+  "tag": "soldiers-18-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95573d0819092db4ef74d51c636",
+  "usage": {
+   "input_tokens": 2998,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1654
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3376
+  },
+  "cost": 0.01518
+ },
+ {
+  "at": "2026-11-24T18:51:19.889Z",
+  "run": "n1",
+  "tag": "soldiers-20-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95573d0819092db4ef74d51c636",
+  "usage": {
+   "input_tokens": 3010,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1666
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3388
+  },
+  "cost": 0.01521
+ },
+ {
+  "at": "2026-11-24T18:51:19.898Z",
+  "run": "n1",
+  "tag": "soldiers-22-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95573d0819092db4ef74d51c636",
+  "usage": {
+   "input_tokens": 3010,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1666
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3388
+  },
+  "cost": 0.01521
+ },
+ {
+  "at": "2026-11-24T18:51:19.903Z",
+  "run": "n1",
+  "tag": "soldiers-24-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95573d0819092db4ef74d51c636",
+  "usage": {
+   "input_tokens": 3004,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1660
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3382
+  },
+  "cost": 0.0152
+ },
+ {
+  "at": "2026-11-24T18:51:19.907Z",
+  "run": "n1",
+  "tag": "soldiers-26-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95573d0819092db4ef74d51c636",
+  "usage": {
+   "input_tokens": 3002,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1658
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3380
+  },
+  "cost": 0.01519
+ },
+ {
+  "at": "2026-11-24T18:51:19.912Z",
+  "run": "n1",
+  "tag": "soldiers-28-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95573d0819092db4ef74d51c636",
+  "usage": {
+   "input_tokens": 3034,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1690
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3412
+  },
+  "cost": 0.01527
+ },
+ {
+  "at": "2026-11-24T18:51:19.916Z",
+  "run": "n1",
+  "tag": "soldiers-30-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d95573d0819092db4ef74d51c636",
+  "usage": {
+   "input_tokens": 3072,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1728
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3450
+  },
+  "cost": 0.01537
+ },
+ {
+  "at": "2026-11-24T18:51:35.919Z",
+  "run": "n1",
+  "tag": "bandits-0-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db54c1588190876c53cc28916e0d",
+  "usage": {
+   "input_tokens": 3105,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1761
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3483
+  },
+  "cost": 0.01545
+ },
+ {
+  "at": "2026-11-24T18:51:35.924Z",
+  "run": "n1",
+  "tag": "bandits-2-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db54c1588190876c53cc28916e0d",
+  "usage": {
+   "input_tokens": 3082,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1738
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3460
+  },
+  "cost": 0.01539
+ },
+ {
+  "at": "2026-11-24T18:51:35.928Z",
+  "run": "n1",
+  "tag": "bandits-4-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db54c1588190876c53cc28916e0d",
+  "usage": {
+   "input_tokens": 3060,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1716
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3438
+  },
+  "cost": 0.01534
+ },
+ {
+  "at": "2026-11-24T18:51:35.933Z",
+  "run": "n1",
+  "tag": "bandits-6-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db54c1588190876c53cc28916e0d",
+  "usage": {
+   "input_tokens": 3067,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1723
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3445
+  },
+  "cost": 0.01535
+ },
+ {
+  "at": "2026-11-24T18:51:35.937Z",
+  "run": "n1",
+  "tag": "bandits-8-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db54c1588190876c53cc28916e0d",
+  "usage": {
+   "input_tokens": 3065,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1721
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3443
+  },
+  "cost": 0.01535
+ },
+ {
+  "at": "2026-11-24T18:51:35.941Z",
+  "run": "n1",
+  "tag": "bandits-10-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db54c1588190876c53cc28916e0d",
+  "usage": {
+   "input_tokens": 3060,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1716
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3438
+  },
+  "cost": 0.01534
+ },
+ {
+  "at": "2026-11-24T18:51:35.945Z",
+  "run": "n1",
+  "tag": "bandits-12-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db54c1588190876c53cc28916e0d",
+  "usage": {
+   "input_tokens": 3099,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1755
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3477
+  },
+  "cost": 0.01543
+ },
+ {
+  "at": "2026-11-24T18:51:35.949Z",
+  "run": "n1",
+  "tag": "bandits-14-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db54c1588190876c53cc28916e0d",
+  "usage": {
+   "input_tokens": 3069,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1725
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3447
+  },
+  "cost": 0.01536
+ },
+ {
+  "at": "2026-11-24T18:51:35.954Z",
+  "run": "n1",
+  "tag": "bandits-16-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db54c1588190876c53cc28916e0d",
+  "usage": {
+   "input_tokens": 3040,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1696
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3418
+  },
+  "cost": 0.01529
+ },
+ {
+  "at": "2026-11-24T18:51:35.958Z",
+  "run": "n1",
+  "tag": "bandits-18-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db54c1588190876c53cc28916e0d",
+  "usage": {
+   "input_tokens": 3062,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1718
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3440
+  },
+  "cost": 0.01534
+ },
+ {
+  "at": "2026-11-24T18:51:35.964Z",
+  "run": "n1",
+  "tag": "bandits-20-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db54c1588190876c53cc28916e0d",
+  "usage": {
+   "input_tokens": 3033,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1689
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3411
+  },
+  "cost": 0.01527
+ },
+ {
+  "at": "2026-11-24T18:51:35.972Z",
+  "run": "n1",
+  "tag": "bandits-22-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db54c1588190876c53cc28916e0d",
+  "usage": {
+   "input_tokens": 3052,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1708
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3430
+  },
+  "cost": 0.01532
+ },
+ {
+  "at": "2026-11-24T18:51:35.977Z",
+  "run": "n1",
+  "tag": "bandits-24-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db54c1588190876c53cc28916e0d",
+  "usage": {
+   "input_tokens": 3030,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1686
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3408
+  },
+  "cost": 0.01526
+ },
+ {
+  "at": "2026-11-24T18:51:35.981Z",
+  "run": "n1",
+  "tag": "bandits-26-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db54c1588190876c53cc28916e0d",
+  "usage": {
+   "input_tokens": 3046,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1702
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3424
+  },
+  "cost": 0.0153
+ },
+ {
+  "at": "2026-11-24T18:51:35.985Z",
+  "run": "n1",
+  "tag": "bandits-28-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db54c1588190876c53cc28916e0d",
+  "usage": {
+   "input_tokens": 3078,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1734
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3456
+  },
+  "cost": 0.01538
+ },
+ {
+  "at": "2026-11-24T18:51:35.990Z",
+  "run": "n1",
+  "tag": "bandits-30-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db54c1588190876c53cc28916e0d",
+  "usage": {
+   "input_tokens": 3062,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1718
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3440
+  },
+  "cost": 0.01534
+ },
+ {
+  "at": "2026-11-24T18:51:51.021Z",
+  "run": "n1",
+  "tag": "demons-0-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db5615dc8190b2a61ce9921c726b",
+  "usage": {
+   "input_tokens": 3047,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1703
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3425
+  },
+  "cost": 0.0153
+ },
+ {
+  "at": "2026-11-24T18:51:51.026Z",
+  "run": "n1",
+  "tag": "demons-2-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db5615dc8190b2a61ce9921c726b",
+  "usage": {
+   "input_tokens": 3046,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1702
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3424
+  },
+  "cost": 0.0153
+ },
+ {
+  "at": "2026-11-24T18:51:51.030Z",
+  "run": "n1",
+  "tag": "demons-4-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db5615dc8190b2a61ce9921c726b",
+  "usage": {
+   "input_tokens": 2850,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1506
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3228
+  },
+  "cost": 0.01481
+ },
+ {
+  "at": "2026-11-24T18:51:51.035Z",
+  "run": "n1",
+  "tag": "demons-6-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db5615dc8190b2a61ce9921c726b",
+  "usage": {
+   "input_tokens": 3041,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1697
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3419
+  },
+  "cost": 0.01529
+ },
+ {
+  "at": "2026-11-24T18:51:51.040Z",
+  "run": "n1",
+  "tag": "demons-8-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db5615dc8190b2a61ce9921c726b",
+  "usage": {
+   "input_tokens": 3094,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1750
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3472
+  },
+  "cost": 0.01542
+ },
+ {
+  "at": "2026-11-24T18:51:51.045Z",
+  "run": "n1",
+  "tag": "demons-10-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db5615dc8190b2a61ce9921c726b",
+  "usage": {
+   "input_tokens": 2855,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1511
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3233
+  },
+  "cost": 0.01482
+ },
+ {
+  "at": "2026-11-24T18:51:51.052Z",
+  "run": "n1",
+  "tag": "demons-12-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db5615dc8190b2a61ce9921c726b",
+  "usage": {
+   "input_tokens": 3050,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1706
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3428
+  },
+  "cost": 0.01531
+ },
+ {
+  "at": "2026-11-24T18:51:51.056Z",
+  "run": "n1",
+  "tag": "demons-14-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db5615dc8190b2a61ce9921c726b",
+  "usage": {
+   "input_tokens": 2890,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1546
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3268
+  },
+  "cost": 0.01491
+ },
+ {
+  "at": "2026-11-24T18:51:51.062Z",
+  "run": "n1",
+  "tag": "demons-16-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db5615dc8190b2a61ce9921c726b",
+  "usage": {
+   "input_tokens": 3029,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1685
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3407
+  },
+  "cost": 0.01526
+ },
+ {
+  "at": "2026-11-24T18:51:51.068Z",
+  "run": "n1",
+  "tag": "demons-18-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db5615dc8190b2a61ce9921c726b",
+  "usage": {
+   "input_tokens": 3046,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1702
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3424
+  },
+  "cost": 0.0153
+ },
+ {
+  "at": "2026-11-24T18:51:51.074Z",
+  "run": "n1",
+  "tag": "demons-20-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db5615dc8190b2a61ce9921c726b",
+  "usage": {
+   "input_tokens": 3016,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1672
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3394
+  },
+  "cost": 0.01523
+ },
+ {
+  "at": "2026-11-24T18:51:51.091Z",
+  "run": "n1",
+  "tag": "demons-22-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db5615dc8190b2a61ce9921c726b",
+  "usage": {
+   "input_tokens": 3037,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1693
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3415
+  },
+  "cost": 0.01528
+ },
+ {
+  "at": "2026-11-24T18:51:51.096Z",
+  "run": "n1",
+  "tag": "demons-24-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db5615dc8190b2a61ce9921c726b",
+  "usage": {
+   "input_tokens": 3019,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1675
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3397
+  },
+  "cost": 0.01523
+ },
+ {
+  "at": "2026-11-24T18:51:51.103Z",
+  "run": "n1",
+  "tag": "demons-26-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db5615dc8190b2a61ce9921c726b",
+  "usage": {
+   "input_tokens": 3079,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1735
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3457
+  },
+  "cost": 0.01538
+ },
+ {
+  "at": "2026-11-24T18:51:51.108Z",
+  "run": "n1",
+  "tag": "demons-28-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db5615dc8190b2a61ce9921c726b",
+  "usage": {
+   "input_tokens": 3059,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1715
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3437
+  },
+  "cost": 0.01533
+ },
+ {
+  "at": "2026-11-24T18:51:51.113Z",
+  "run": "n1",
+  "tag": "demons-30-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05db5615dc8190b2a61ce9921c726b",
+  "usage": {
+   "input_tokens": 3093,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1749
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3471
+  },
+  "cost": 0.01542
+ },
+ {
+  "at": "2026-11-24T18:56:07.096Z",
+  "run": "n1",
+  "tag": "insects-0-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94d37508190bef0f848f75389ee",
+  "usage": {
+   "input_tokens": 2876,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1532
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3254
+  },
+  "cost": 0.01488
+ },
+ {
+  "at": "2026-11-24T18:56:07.101Z",
+  "run": "n1",
+  "tag": "insects-2-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94d37508190bef0f848f75389ee",
+  "usage": {
+   "input_tokens": 3090,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1746
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3468
+  },
+  "cost": 0.01541
+ },
+ {
+  "at": "2026-11-24T18:56:07.105Z",
+  "run": "n1",
+  "tag": "insects-4-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94d37508190bef0f848f75389ee",
+  "usage": {
+   "input_tokens": 2822,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1478
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3200
+  },
+  "cost": 0.01474
+ },
+ {
+  "at": "2026-11-24T18:56:07.109Z",
+  "run": "n1",
+  "tag": "insects-6-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94d37508190bef0f848f75389ee",
+  "usage": {
+   "input_tokens": 2799,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1455
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3177
+  },
+  "cost": 0.01468
+ },
+ {
+  "at": "2026-11-24T18:56:07.113Z",
+  "run": "n1",
+  "tag": "insects-8-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94d37508190bef0f848f75389ee",
+  "usage": {
+   "input_tokens": 2833,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1489
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3211
+  },
+  "cost": 0.01477
+ },
+ {
+  "at": "2026-11-24T18:56:07.118Z",
+  "run": "n1",
+  "tag": "insects-10-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94d37508190bef0f848f75389ee",
+  "usage": {
+   "input_tokens": 2797,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1453
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3175
+  },
+  "cost": 0.01468
+ },
+ {
+  "at": "2026-11-24T18:56:07.122Z",
+  "run": "n1",
+  "tag": "insects-12-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94d37508190bef0f848f75389ee",
+  "usage": {
+   "input_tokens": 2805,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1461
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3183
+  },
+  "cost": 0.0147
+ },
+ {
+  "at": "2026-11-24T18:56:07.126Z",
+  "run": "n1",
+  "tag": "insects-14-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94d37508190bef0f848f75389ee",
+  "usage": {
+   "input_tokens": 2811,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1467
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3189
+  },
+  "cost": 0.01471
+ },
+ {
+  "at": "2026-11-24T18:56:07.131Z",
+  "run": "n1",
+  "tag": "insects-16-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94d37508190bef0f848f75389ee",
+  "usage": {
+   "input_tokens": 3062,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1718
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3440
+  },
+  "cost": 0.01534
+ },
+ {
+  "at": "2026-11-24T18:56:07.135Z",
+  "run": "n1",
+  "tag": "insects-18-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94d37508190bef0f848f75389ee",
+  "usage": {
+   "input_tokens": 2797,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1453
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3175
+  },
+  "cost": 0.01468
+ },
+ {
+  "at": "2026-11-24T18:56:07.142Z",
+  "run": "n1",
+  "tag": "insects-20-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94d37508190bef0f848f75389ee",
+  "usage": {
+   "input_tokens": 2803,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1459
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3181
+  },
+  "cost": 0.01469
+ },
+ {
+  "at": "2026-11-24T18:56:07.147Z",
+  "run": "n1",
+  "tag": "insects-22-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94d37508190bef0f848f75389ee",
+  "usage": {
+   "input_tokens": 3058,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1714
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3436
+  },
+  "cost": 0.01533
+ },
+ {
+  "at": "2026-11-24T18:56:07.151Z",
+  "run": "n1",
+  "tag": "insects-24-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94d37508190bef0f848f75389ee",
+  "usage": {
+   "input_tokens": 3026,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1682
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3404
+  },
+  "cost": 0.01525
+ },
+ {
+  "at": "2026-11-24T18:56:07.156Z",
+  "run": "n1",
+  "tag": "insects-26-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94d37508190bef0f848f75389ee",
+  "usage": {
+   "input_tokens": 3062,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1718
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3440
+  },
+  "cost": 0.01534
+ },
+ {
+  "at": "2026-11-24T18:56:07.161Z",
+  "run": "n1",
+  "tag": "insects-28-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94d37508190bef0f848f75389ee",
+  "usage": {
+   "input_tokens": 3070,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1726
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3448
+  },
+  "cost": 0.01536
+ },
+ {
+  "at": "2026-11-24T18:56:07.165Z",
+  "run": "n1",
+  "tag": "insects-30-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94d37508190bef0f848f75389ee",
+  "usage": {
+   "input_tokens": 3090,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1746
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3468
+  },
+  "cost": 0.01541
+ },
+ {
+  "at": "2026-11-24T18:56:22.040Z",
+  "run": "n1",
+  "tag": "slimes-0-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9548b088190b3f93dd2c27927d0",
+  "usage": {
+   "input_tokens": 2791,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1447
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3169
+  },
+  "cost": 0.01466
+ },
+ {
+  "at": "2026-11-24T18:56:22.047Z",
+  "run": "n1",
+  "tag": "slimes-2-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9548b088190b3f93dd2c27927d0",
+  "usage": {
+   "input_tokens": 3063,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1719
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3441
+  },
+  "cost": 0.01534
+ },
+ {
+  "at": "2026-11-24T18:56:22.053Z",
+  "run": "n1",
+  "tag": "slimes-4-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9548b088190b3f93dd2c27927d0",
+  "usage": {
+   "input_tokens": 2826,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1482
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3204
+  },
+  "cost": 0.01475
+ },
+ {
+  "at": "2026-11-24T18:56:22.059Z",
+  "run": "n1",
+  "tag": "slimes-6-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9548b088190b3f93dd2c27927d0",
+  "usage": {
+   "input_tokens": 2867,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1523
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3245
+  },
+  "cost": 0.01485
+ },
+ {
+  "at": "2026-11-24T18:56:22.064Z",
+  "run": "n1",
+  "tag": "slimes-8-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9548b088190b3f93dd2c27927d0",
+  "usage": {
+   "input_tokens": 2781,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1437
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3159
+  },
+  "cost": 0.01464
+ },
+ {
+  "at": "2026-11-24T18:56:22.069Z",
+  "run": "n1",
+  "tag": "slimes-10-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9548b088190b3f93dd2c27927d0",
+  "usage": {
+   "input_tokens": 2791,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1447
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3169
+  },
+  "cost": 0.01466
+ },
+ {
+  "at": "2026-11-24T18:56:22.075Z",
+  "run": "n1",
+  "tag": "slimes-12-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9548b088190b3f93dd2c27927d0",
+  "usage": {
+   "input_tokens": 2790,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1446
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3168
+  },
+  "cost": 0.01466
+ },
+ {
+  "at": "2026-11-24T18:56:22.084Z",
+  "run": "n1",
+  "tag": "slimes-14-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9548b088190b3f93dd2c27927d0",
+  "usage": {
+   "input_tokens": 3056,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1712
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3434
+  },
+  "cost": 0.01533
+ },
+ {
+  "at": "2026-11-24T18:56:22.093Z",
+  "run": "n1",
+  "tag": "slimes-16-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9548b088190b3f93dd2c27927d0",
+  "usage": {
+   "input_tokens": 2787,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1443
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3165
+  },
+  "cost": 0.01465
+ },
+ {
+  "at": "2026-11-24T18:56:22.098Z",
+  "run": "n1",
+  "tag": "slimes-18-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9548b088190b3f93dd2c27927d0",
+  "usage": {
+   "input_tokens": 2765,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1421
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3143
+  },
+  "cost": 0.0146
+ },
+ {
+  "at": "2026-11-24T18:56:22.102Z",
+  "run": "n1",
+  "tag": "slimes-20-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9548b088190b3f93dd2c27927d0",
+  "usage": {
+   "input_tokens": 2764,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1420
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3142
+  },
+  "cost": 0.0146
+ },
+ {
+  "at": "2026-11-24T18:56:22.107Z",
+  "run": "n1",
+  "tag": "slimes-22-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9548b088190b3f93dd2c27927d0",
+  "usage": {
+   "input_tokens": 3041,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1697
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3419
+  },
+  "cost": 0.01529
+ },
+ {
+  "at": "2026-11-24T18:56:22.110Z",
+  "run": "n1",
+  "tag": "slimes-24-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9548b088190b3f93dd2c27927d0",
+  "usage": {
+   "input_tokens": 2734,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1390
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3112
+  },
+  "cost": 0.01452
+ },
+ {
+  "at": "2026-11-24T18:56:22.115Z",
+  "run": "n1",
+  "tag": "slimes-26-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9548b088190b3f93dd2c27927d0",
+  "usage": {
+   "input_tokens": 2805,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1461
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3183
+  },
+  "cost": 0.0147
+ },
+ {
+  "at": "2026-11-24T18:56:22.122Z",
+  "run": "n1",
+  "tag": "slimes-28-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9548b088190b3f93dd2c27927d0",
+  "usage": {
+   "input_tokens": 2874,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1530
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3252
+  },
+  "cost": 0.01487
+ },
+ {
+  "at": "2026-11-24T18:56:22.128Z",
+  "run": "n1",
+  "tag": "slimes-30-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9548b088190b3f93dd2c27927d0",
+  "usage": {
+   "input_tokens": 2773,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1429
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3151
+  },
+  "cost": 0.01462
+ },
+ {
+  "at": "2026-11-24T18:56:37.319Z",
+  "run": "n1",
+  "tag": "beasts-0-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9fc7abc8190a69239104a90e851",
+  "usage": {
+   "input_tokens": 2910,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1566
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3288
+  },
+  "cost": 0.01496
+ },
+ {
+  "at": "2026-11-24T18:56:37.327Z",
+  "run": "n1",
+  "tag": "beasts-2-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9fc7abc8190a69239104a90e851",
+  "usage": {
+   "input_tokens": 2870,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1526
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3248
+  },
+  "cost": 0.01486
+ },
+ {
+  "at": "2026-11-24T18:56:37.332Z",
+  "run": "n1",
+  "tag": "beasts-4-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9fc7abc8190a69239104a90e851",
+  "usage": {
+   "input_tokens": 2854,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1510
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3232
+  },
+  "cost": 0.01482
+ },
+ {
+  "at": "2026-11-24T18:56:37.336Z",
+  "run": "n1",
+  "tag": "beasts-6-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9fc7abc8190a69239104a90e851",
+  "usage": {
+   "input_tokens": 3097,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1753
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3475
+  },
+  "cost": 0.01543
+ },
+ {
+  "at": "2026-11-24T18:56:37.341Z",
+  "run": "n1",
+  "tag": "beasts-8-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9fc7abc8190a69239104a90e851",
+  "usage": {
+   "input_tokens": 3070,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1726
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3448
+  },
+  "cost": 0.01536
+ },
+ {
+  "at": "2026-11-24T18:56:37.345Z",
+  "run": "n1",
+  "tag": "beasts-10-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9fc7abc8190a69239104a90e851",
+  "usage": {
+   "input_tokens": 2869,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1525
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3247
+  },
+  "cost": 0.01486
+ },
+ {
+  "at": "2026-11-24T18:56:37.349Z",
+  "run": "n1",
+  "tag": "beasts-12-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9fc7abc8190a69239104a90e851",
+  "usage": {
+   "input_tokens": 3090,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1746
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3468
+  },
+  "cost": 0.01541
+ },
+ {
+  "at": "2026-11-24T18:56:37.354Z",
+  "run": "n1",
+  "tag": "beasts-14-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9fc7abc8190a69239104a90e851",
+  "usage": {
+   "input_tokens": 3096,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1752
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3474
+  },
+  "cost": 0.01543
+ },
+ {
+  "at": "2026-11-24T18:56:37.357Z",
+  "run": "n1",
+  "tag": "beasts-16-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9fc7abc8190a69239104a90e851",
+  "usage": {
+   "input_tokens": 2812,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1468
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3190
+  },
+  "cost": 0.01472
+ },
+ {
+  "at": "2026-11-24T18:56:37.362Z",
+  "run": "n1",
+  "tag": "beasts-18-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9fc7abc8190a69239104a90e851",
+  "usage": {
+   "input_tokens": 2848,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1504
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3226
+  },
+  "cost": 0.01481
+ },
+ {
+  "at": "2026-11-24T18:56:37.366Z",
+  "run": "n1",
+  "tag": "beasts-20-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9fc7abc8190a69239104a90e851",
+  "usage": {
+   "input_tokens": 2828,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1484
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3206
+  },
+  "cost": 0.01476
+ },
+ {
+  "at": "2026-11-24T18:56:37.372Z",
+  "run": "n1",
+  "tag": "beasts-22-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9fc7abc8190a69239104a90e851",
+  "usage": {
+   "input_tokens": 3066,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1722
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3444
+  },
+  "cost": 0.01535
+ },
+ {
+  "at": "2026-11-24T18:56:37.377Z",
+  "run": "n1",
+  "tag": "beasts-24-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9fc7abc8190a69239104a90e851",
+  "usage": {
+   "input_tokens": 2824,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1480
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3202
+  },
+  "cost": 0.01475
+ },
+ {
+  "at": "2026-11-24T18:56:37.382Z",
+  "run": "n1",
+  "tag": "beasts-26-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9fc7abc8190a69239104a90e851",
+  "usage": {
+   "input_tokens": 2841,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1497
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3219
+  },
+  "cost": 0.01479
+ },
+ {
+  "at": "2026-11-24T18:56:37.388Z",
+  "run": "n1",
+  "tag": "beasts-28-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9fc7abc8190a69239104a90e851",
+  "usage": {
+   "input_tokens": 2827,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1483
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3205
+  },
+  "cost": 0.01475
+ },
+ {
+  "at": "2026-11-24T18:56:37.395Z",
+  "run": "n1",
+  "tag": "beasts-30-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9fc7abc8190a69239104a90e851",
+  "usage": {
+   "input_tokens": 3093,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1749
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3471
+  },
+  "cost": 0.01542
+ },
+ {
+  "at": "2026-11-24T19:00:53.197Z",
+  "run": "n1",
+  "tag": "greenskins-0-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94ab6488190b882617698e57df4",
+  "usage": {
+   "input_tokens": 3125,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1781
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3503
+  },
+  "cost": 0.0155
+ },
+ {
+  "at": "2026-11-24T19:00:53.203Z",
+  "run": "n1",
+  "tag": "greenskins-2-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94ab6488190b882617698e57df4",
+  "usage": {
+   "input_tokens": 3097,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1753
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3475
+  },
+  "cost": 0.01543
+ },
+ {
+  "at": "2026-11-24T19:00:53.208Z",
+  "run": "n1",
+  "tag": "greenskins-4-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94ab6488190b882617698e57df4",
+  "usage": {
+   "input_tokens": 3059,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1715
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3437
+  },
+  "cost": 0.01533
+ },
+ {
+  "at": "2026-11-24T19:00:53.213Z",
+  "run": "n1",
+  "tag": "greenskins-6-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94ab6488190b882617698e57df4",
+  "usage": {
+   "input_tokens": 3055,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1711
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3433
+  },
+  "cost": 0.01532
+ },
+ {
+  "at": "2026-11-24T19:00:53.217Z",
+  "run": "n1",
+  "tag": "greenskins-8-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94ab6488190b882617698e57df4",
+  "usage": {
+   "input_tokens": 3087,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1743
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3465
+  },
+  "cost": 0.0154
+ },
+ {
+  "at": "2026-11-24T19:00:53.222Z",
+  "run": "n1",
+  "tag": "greenskins-10-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94ab6488190b882617698e57df4",
+  "usage": {
+   "input_tokens": 3095,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1751
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3473
+  },
+  "cost": 0.01542
+ },
+ {
+  "at": "2026-11-24T19:00:53.227Z",
+  "run": "n1",
+  "tag": "greenskins-12-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94ab6488190b882617698e57df4",
+  "usage": {
+   "input_tokens": 3126,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1782
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3504
+  },
+  "cost": 0.0155
+ },
+ {
+  "at": "2026-11-24T19:00:53.231Z",
+  "run": "n1",
+  "tag": "greenskins-14-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94ab6488190b882617698e57df4",
+  "usage": {
+   "input_tokens": 3108,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1764
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3486
+  },
+  "cost": 0.01546
+ },
+ {
+  "at": "2026-11-24T19:00:53.236Z",
+  "run": "n1",
+  "tag": "greenskins-16-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94ab6488190b882617698e57df4",
+  "usage": {
+   "input_tokens": 3072,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1728
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3450
+  },
+  "cost": 0.01537
+ },
+ {
+  "at": "2026-11-24T19:00:53.242Z",
+  "run": "n1",
+  "tag": "greenskins-18-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94ab6488190b882617698e57df4",
+  "usage": {
+   "input_tokens": 3073,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1729
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3451
+  },
+  "cost": 0.01537
+ },
+ {
+  "at": "2026-11-24T19:00:53.247Z",
+  "run": "n1",
+  "tag": "greenskins-20-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94ab6488190b882617698e57df4",
+  "usage": {
+   "input_tokens": 3060,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1716
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3438
+  },
+  "cost": 0.01534
+ },
+ {
+  "at": "2026-11-24T19:00:53.252Z",
+  "run": "n1",
+  "tag": "greenskins-22-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94ab6488190b882617698e57df4",
+  "usage": {
+   "input_tokens": 3057,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1713
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3435
+  },
+  "cost": 0.01533
+ },
+ {
+  "at": "2026-11-24T19:00:53.259Z",
+  "run": "n1",
+  "tag": "greenskins-24-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94ab6488190b882617698e57df4",
+  "usage": {
+   "input_tokens": 3049,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1705
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3427
+  },
+  "cost": 0.01531
+ },
+ {
+  "at": "2026-11-24T19:00:53.265Z",
+  "run": "n1",
+  "tag": "greenskins-26-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94ab6488190b882617698e57df4",
+  "usage": {
+   "input_tokens": 3075,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1731
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3453
+  },
+  "cost": 0.01537
+ },
+ {
+  "at": "2026-11-24T19:00:53.273Z",
+  "run": "n1",
+  "tag": "greenskins-28-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94ab6488190b882617698e57df4",
+  "usage": {
+   "input_tokens": 3053,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1709
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3431
+  },
+  "cost": 0.01532
+ },
+ {
+  "at": "2026-11-24T19:00:53.280Z",
+  "run": "n1",
+  "tag": "greenskins-30-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d94ab6488190b882617698e57df4",
+  "usage": {
+   "input_tokens": 3099,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1755
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3477
+  },
+  "cost": 0.01543
+ },
+ {
+  "at": "2026-11-24T19:01:08.377Z",
+  "run": "n1",
+  "tag": "vampires-0-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9592ed081909b70038cf09eab7f",
+  "usage": {
+   "input_tokens": 3012,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1668
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3390
+  },
+  "cost": 0.01522
+ },
+ {
+  "at": "2026-11-24T19:01:08.384Z",
+  "run": "n1",
+  "tag": "vampires-2-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9592ed081909b70038cf09eab7f",
+  "usage": {
+   "input_tokens": 3005,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1661
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3383
+  },
+  "cost": 0.0152
+ },
+ {
+  "at": "2026-11-24T19:01:08.389Z",
+  "run": "n1",
+  "tag": "vampires-4-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9592ed081909b70038cf09eab7f",
+  "usage": {
+   "input_tokens": 2838,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1494
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3216
+  },
+  "cost": 0.01478
+ },
+ {
+  "at": "2026-11-24T19:01:08.395Z",
+  "run": "n1",
+  "tag": "vampires-6-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9592ed081909b70038cf09eab7f",
+  "usage": {
+   "input_tokens": 3007,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1663
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3385
+  },
+  "cost": 0.0152
+ },
+ {
+  "at": "2026-11-24T19:01:08.404Z",
+  "run": "n1",
+  "tag": "vampires-8-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9592ed081909b70038cf09eab7f",
+  "usage": {
+   "input_tokens": 3001,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1657
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3379
+  },
+  "cost": 0.01519
+ },
+ {
+  "at": "2026-11-24T19:01:08.409Z",
+  "run": "n1",
+  "tag": "vampires-10-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9592ed081909b70038cf09eab7f",
+  "usage": {
+   "input_tokens": 2988,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1644
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3366
+  },
+  "cost": 0.01516
+ },
+ {
+  "at": "2026-11-24T19:01:08.416Z",
+  "run": "n1",
+  "tag": "vampires-12-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9592ed081909b70038cf09eab7f",
+  "usage": {
+   "input_tokens": 2984,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1640
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3362
+  },
+  "cost": 0.01515
+ },
+ {
+  "at": "2026-11-24T19:01:08.425Z",
+  "run": "n1",
+  "tag": "vampires-14-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9592ed081909b70038cf09eab7f",
+  "usage": {
+   "input_tokens": 2989,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1645
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3367
+  },
+  "cost": 0.01516
+ },
+ {
+  "at": "2026-11-24T19:01:08.433Z",
+  "run": "n1",
+  "tag": "vampires-16-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9592ed081909b70038cf09eab7f",
+  "usage": {
+   "input_tokens": 2808,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1464
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3186
+  },
+  "cost": 0.01471
+ },
+ {
+  "at": "2026-11-24T19:01:08.438Z",
+  "run": "n1",
+  "tag": "vampires-18-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9592ed081909b70038cf09eab7f",
+  "usage": {
+   "input_tokens": 2800,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1456
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3178
+  },
+  "cost": 0.01469
+ },
+ {
+  "at": "2026-11-24T19:01:08.443Z",
+  "run": "n1",
+  "tag": "vampires-20-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9592ed081909b70038cf09eab7f",
+  "usage": {
+   "input_tokens": 2964,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1620
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3342
+  },
+  "cost": 0.0151
+ },
+ {
+  "at": "2026-11-24T19:01:08.447Z",
+  "run": "n1",
+  "tag": "vampires-22-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9592ed081909b70038cf09eab7f",
+  "usage": {
+   "input_tokens": 2992,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1648
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3370
+  },
+  "cost": 0.01517
+ },
+ {
+  "at": "2026-11-24T19:01:08.453Z",
+  "run": "n1",
+  "tag": "vampires-24-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9592ed081909b70038cf09eab7f",
+  "usage": {
+   "input_tokens": 2960,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1616
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3338
+  },
+  "cost": 0.01509
+ },
+ {
+  "at": "2026-11-24T19:01:08.458Z",
+  "run": "n1",
+  "tag": "vampires-28-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9592ed081909b70038cf09eab7f",
+  "usage": {
+   "input_tokens": 3004,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1660
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3382
+  },
+  "cost": 0.0152
+ },
+ {
+  "at": "2026-11-24T19:01:08.463Z",
+  "run": "n1",
+  "tag": "vampires-30-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9592ed081909b70038cf09eab7f",
+  "usage": {
+   "input_tokens": 3028,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1684
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3406
+  },
+  "cost": 0.01526
+ },
+ {
+  "at": "2026-11-24T20:25:49.881Z",
+  "run": "n1",
+  "tag": "spirits-0-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9566d748190b10775f8a2663e34",
+  "usage": {
+   "input_tokens": 3028,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1684
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3406
+  },
+  "cost": 0.01526
+ },
+ {
+  "at": "2026-11-24T20:25:49.890Z",
+  "run": "n1",
+  "tag": "spirits-2-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9566d748190b10775f8a2663e34",
+  "usage": {
+   "input_tokens": 2825,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1481
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3203
+  },
+  "cost": 0.01475
+ },
+ {
+  "at": "2026-11-24T20:25:49.897Z",
+  "run": "n1",
+  "tag": "spirits-4-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9566d748190b10775f8a2663e34",
+  "usage": {
+   "input_tokens": 2819,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1475
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3197
+  },
+  "cost": 0.01473
+ },
+ {
+  "at": "2026-11-24T20:25:49.903Z",
+  "run": "n1",
+  "tag": "spirits-6-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9566d748190b10775f8a2663e34",
+  "usage": {
+   "input_tokens": 3015,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1671
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3393
+  },
+  "cost": 0.01522
+ },
+ {
+  "at": "2026-11-24T20:25:49.909Z",
+  "run": "n1",
+  "tag": "spirits-8-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9566d748190b10775f8a2663e34",
+  "usage": {
+   "input_tokens": 3021,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1677
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3399
+  },
+  "cost": 0.01524
+ },
+ {
+  "at": "2026-11-24T20:25:49.914Z",
+  "run": "n1",
+  "tag": "spirits-10-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9566d748190b10775f8a2663e34",
+  "usage": {
+   "input_tokens": 2795,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1451
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3173
+  },
+  "cost": 0.01467
+ },
+ {
+  "at": "2026-11-24T20:25:49.918Z",
+  "run": "n1",
+  "tag": "spirits-12-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9566d748190b10775f8a2663e34",
+  "usage": {
+   "input_tokens": 3056,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1712
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3434
+  },
+  "cost": 0.01533
+ },
+ {
+  "at": "2026-11-24T20:25:49.923Z",
+  "run": "n1",
+  "tag": "spirits-14-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9566d748190b10775f8a2663e34",
+  "usage": {
+   "input_tokens": 3019,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1675
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3397
+  },
+  "cost": 0.01523
+ },
+ {
+  "at": "2026-11-24T20:25:49.928Z",
+  "run": "n1",
+  "tag": "spirits-16-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9566d748190b10775f8a2663e34",
+  "usage": {
+   "input_tokens": 2803,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1459
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3181
+  },
+  "cost": 0.01469
+ },
+ {
+  "at": "2026-11-24T20:25:49.933Z",
+  "run": "n1",
+  "tag": "spirits-18-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9566d748190b10775f8a2663e34",
+  "usage": {
+   "input_tokens": 2776,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1432
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3154
+  },
+  "cost": 0.01463
+ },
+ {
+  "at": "2026-11-24T20:25:49.938Z",
+  "run": "n1",
+  "tag": "spirits-20-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9566d748190b10775f8a2663e34",
+  "usage": {
+   "input_tokens": 2993,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1649
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3371
+  },
+  "cost": 0.01517
+ },
+ {
+  "at": "2026-11-24T20:25:49.943Z",
+  "run": "n1",
+  "tag": "spirits-22-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9566d748190b10775f8a2663e34",
+  "usage": {
+   "input_tokens": 3006,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1662
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3384
+  },
+  "cost": 0.0152
+ },
+ {
+  "at": "2026-11-24T20:25:49.948Z",
+  "run": "n1",
+  "tag": "spirits-24-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9566d748190b10775f8a2663e34",
+  "usage": {
+   "input_tokens": 3018,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1674
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3396
+  },
+  "cost": 0.01523
+ },
+ {
+  "at": "2026-11-24T20:25:49.952Z",
+  "run": "n1",
+  "tag": "spirits-26-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9566d748190b10775f8a2663e34",
+  "usage": {
+   "input_tokens": 2780,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1436
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3158
+  },
+  "cost": 0.01464
+ },
+ {
+  "at": "2026-11-24T20:25:49.956Z",
+  "run": "n1",
+  "tag": "spirits-28-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9566d748190b10775f8a2663e34",
+  "usage": {
+   "input_tokens": 3037,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1693
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3415
+  },
+  "cost": 0.01528
+ },
+ {
+  "at": "2026-11-24T20:25:49.963Z",
+  "run": "n1",
+  "tag": "spirits-30-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d9566d748190b10775f8a2663e34",
+  "usage": {
+   "input_tokens": 3043,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1699
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3421
+  },
+  "cost": 0.01529
+ },
+ {
+  "at": "2026-11-24T22:02:26.707Z",
+  "run": "n1",
+  "tag": "constructs-0-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93b1dc88190abdffa4bd61917e4",
+  "usage": {
+   "input_tokens": 2896,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1552
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3274
+  },
+  "cost": 0.01493
+ },
+ {
+  "at": "2026-11-24T22:02:26.715Z",
+  "run": "n1",
+  "tag": "constructs-2-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93b1dc88190abdffa4bd61917e4",
+  "usage": {
+   "input_tokens": 2904,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1560
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3282
+  },
+  "cost": 0.01495
+ },
+ {
+  "at": "2026-11-24T22:02:26.721Z",
+  "run": "n1",
+  "tag": "constructs-4-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93b1dc88190abdffa4bd61917e4",
+  "usage": {
+   "input_tokens": 2850,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1506
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3228
+  },
+  "cost": 0.01481
+ },
+ {
+  "at": "2026-11-24T22:02:26.726Z",
+  "run": "n1",
+  "tag": "constructs-6-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93b1dc88190abdffa4bd61917e4",
+  "usage": {
+   "input_tokens": 2914,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1570
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3292
+  },
+  "cost": 0.01497
+ },
+ {
+  "at": "2026-11-24T22:02:26.731Z",
+  "run": "n1",
+  "tag": "constructs-8-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93b1dc88190abdffa4bd61917e4",
+  "usage": {
+   "input_tokens": 2840,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1496
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3218
+  },
+  "cost": 0.01479
+ },
+ {
+  "at": "2026-11-24T22:02:26.735Z",
+  "run": "n1",
+  "tag": "constructs-10-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93b1dc88190abdffa4bd61917e4",
+  "usage": {
+   "input_tokens": 2876,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1532
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3254
+  },
+  "cost": 0.01488
+ },
+ {
+  "at": "2026-11-24T22:02:26.739Z",
+  "run": "n1",
+  "tag": "constructs-12-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93b1dc88190abdffa4bd61917e4",
+  "usage": {
+   "input_tokens": 2868,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1524
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3246
+  },
+  "cost": 0.01486
+ },
+ {
+  "at": "2026-11-24T22:02:26.744Z",
+  "run": "n1",
+  "tag": "constructs-14-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93b1dc88190abdffa4bd61917e4",
+  "usage": {
+   "input_tokens": 3060,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1716
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3438
+  },
+  "cost": 0.01534
+ },
+ {
+  "at": "2026-11-24T22:02:26.748Z",
+  "run": "n1",
+  "tag": "constructs-16-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93b1dc88190abdffa4bd61917e4",
+  "usage": {
+   "input_tokens": 2826,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1482
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3204
+  },
+  "cost": 0.01475
+ },
+ {
+  "at": "2026-11-24T22:02:26.752Z",
+  "run": "n1",
+  "tag": "constructs-18-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93b1dc88190abdffa4bd61917e4",
+  "usage": {
+   "input_tokens": 2873,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1529
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3251
+  },
+  "cost": 0.01487
+ },
+ {
+  "at": "2026-11-24T22:02:26.757Z",
+  "run": "n1",
+  "tag": "constructs-20-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93b1dc88190abdffa4bd61917e4",
+  "usage": {
+   "input_tokens": 2813,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1469
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3191
+  },
+  "cost": 0.01472
+ },
+ {
+  "at": "2026-11-24T22:02:26.762Z",
+  "run": "n1",
+  "tag": "constructs-22-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93b1dc88190abdffa4bd61917e4",
+  "usage": {
+   "input_tokens": 2859,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1515
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3237
+  },
+  "cost": 0.01483
+ },
+ {
+  "at": "2026-11-24T22:02:26.767Z",
+  "run": "n1",
+  "tag": "constructs-24-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93b1dc88190abdffa4bd61917e4",
+  "usage": {
+   "input_tokens": 3044,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1700
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3422
+  },
+  "cost": 0.0153
+ },
+ {
+  "at": "2026-11-24T22:02:26.771Z",
+  "run": "n1",
+  "tag": "constructs-26-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93b1dc88190abdffa4bd61917e4",
+  "usage": {
+   "input_tokens": 2858,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1514
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3236
+  },
+  "cost": 0.01483
+ },
+ {
+  "at": "2026-11-24T22:02:26.776Z",
+  "run": "n1",
+  "tag": "constructs-28-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93b1dc88190abdffa4bd61917e4",
+  "usage": {
+   "input_tokens": 2929,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1585
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3307
+  },
+  "cost": 0.01501
+ },
+ {
+  "at": "2026-11-24T22:02:26.781Z",
+  "run": "n1",
+  "tag": "constructs-30-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d93b1dc88190abdffa4bd61917e4",
+  "usage": {
+   "input_tokens": 3099,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1755
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3477
+  },
+  "cost": 0.01543
+ },
+ {
+  "at": "2026-11-24T22:02:43.399Z",
+  "run": "n1",
+  "tag": "plants-0-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d950407c81908f12e2605c389aff",
+  "usage": {
+   "input_tokens": 2853,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1509
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3231
+  },
+  "cost": 0.01482
+ },
+ {
+  "at": "2026-11-24T22:02:43.403Z",
+  "run": "n1",
+  "tag": "plants-2-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d950407c81908f12e2605c389aff",
+  "usage": {
+   "input_tokens": 3068,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1724
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3446
+  },
+  "cost": 0.01536
+ },
+ {
+  "at": "2026-11-24T22:02:43.408Z",
+  "run": "n1",
+  "tag": "plants-4-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d950407c81908f12e2605c389aff",
+  "usage": {
+   "input_tokens": 2832,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1488
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3210
+  },
+  "cost": 0.01477
+ },
+ {
+  "at": "2026-11-24T22:02:43.413Z",
+  "run": "n1",
+  "tag": "plants-6-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d950407c81908f12e2605c389aff",
+  "usage": {
+   "input_tokens": 3013,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1669
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3391
+  },
+  "cost": 0.01522
+ },
+ {
+  "at": "2026-11-24T22:02:43.417Z",
+  "run": "n1",
+  "tag": "plants-8-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d950407c81908f12e2605c389aff",
+  "usage": {
+   "input_tokens": 2823,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1479
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3201
+  },
+  "cost": 0.01474
+ },
+ {
+  "at": "2026-11-24T22:02:43.421Z",
+  "run": "n1",
+  "tag": "plants-10-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d950407c81908f12e2605c389aff",
+  "usage": {
+   "input_tokens": 2825,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1481
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3203
+  },
+  "cost": 0.01475
+ },
+ {
+  "at": "2026-11-24T22:02:43.426Z",
+  "run": "n1",
+  "tag": "plants-12-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d950407c81908f12e2605c389aff",
+  "usage": {
+   "input_tokens": 3036,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1692
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3414
+  },
+  "cost": 0.01528
+ },
+ {
+  "at": "2026-11-24T22:02:43.430Z",
+  "run": "n1",
+  "tag": "plants-14-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d950407c81908f12e2605c389aff",
+  "usage": {
+   "input_tokens": 2838,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1494
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3216
+  },
+  "cost": 0.01478
+ },
+ {
+  "at": "2026-11-24T22:02:43.434Z",
+  "run": "n1",
+  "tag": "plants-16-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d950407c81908f12e2605c389aff",
+  "usage": {
+   "input_tokens": 3007,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1663
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3385
+  },
+  "cost": 0.0152
+ },
+ {
+  "at": "2026-11-24T22:02:43.439Z",
+  "run": "n1",
+  "tag": "plants-18-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d950407c81908f12e2605c389aff",
+  "usage": {
+   "input_tokens": 2816,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1472
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3194
+  },
+  "cost": 0.01473
+ },
+ {
+  "at": "2026-11-24T22:02:43.443Z",
+  "run": "n1",
+  "tag": "plants-20-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d950407c81908f12e2605c389aff",
+  "usage": {
+   "input_tokens": 3025,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1681
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3403
+  },
+  "cost": 0.01525
+ },
+ {
+  "at": "2026-11-24T22:02:43.447Z",
+  "run": "n1",
+  "tag": "plants-22-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d950407c81908f12e2605c389aff",
+  "usage": {
+   "input_tokens": 3042,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1698
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3420
+  },
+  "cost": 0.01529
+ },
+ {
+  "at": "2026-11-24T22:02:43.452Z",
+  "run": "n1",
+  "tag": "plants-24-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d950407c81908f12e2605c389aff",
+  "usage": {
+   "input_tokens": 2999,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1655
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3377
+  },
+  "cost": 0.01518
+ },
+ {
+  "at": "2026-11-24T22:02:43.456Z",
+  "run": "n1",
+  "tag": "plants-26-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d950407c81908f12e2605c389aff",
+  "usage": {
+   "input_tokens": 3031,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1687
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3409
+  },
+  "cost": 0.01526
+ },
+ {
+  "at": "2026-11-24T22:02:43.463Z",
+  "run": "n1",
+  "tag": "plants-28-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d950407c81908f12e2605c389aff",
+  "usage": {
+   "input_tokens": 3040,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1696
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3418
+  },
+  "cost": 0.01529
+ },
+ {
+  "at": "2026-11-24T22:02:43.470Z",
+  "run": "n1",
+  "tag": "plants-30-sheet",
+  "quality": "medium",
+  "batch": "batch_6b05d950407c81908f12e2605c389aff",
+  "usage": {
+   "input_tokens": 3080,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1736
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3458
+  },
+  "cost": 0.01539
+ },
+ {
+  "at": "2026-11-25T03:25:08.581Z",
+  "run": "n1-fix",
+  "tag": "ensorcelled-thralls-30",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 3030,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1686
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3408
+  },
+  "cost": 0.03052
+ },
+ {
+  "at": "2026-11-25T03:25:31.974Z",
+  "run": "n1-fix",
+  "tag": "vampires-26",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2987,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1643
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3365
+  },
+  "cost": 0.03031
  }
 ]

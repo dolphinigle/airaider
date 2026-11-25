@@ -430,6 +430,8 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 
 313. **Battle items show when they act.** On the quest player, the designer, verbatim: "still no animation / indicator of using battle items. eg bandages." The sim already plays the items (a bomb's action, a draught's heal, the salts' stand-up, the bandages' extra heal between fights; NodeFacts.items), but the player showed at most a bare "+N". So each item's moment shows on its carrier (its icon and name, a short effect, its sound, a log line), and the passive ones show on the squad strip and flash once as the first fight opens; built by an agent (D-1119).
 
+314. **Refused sheets are fixed; nothing else is redrawn.** On the Batch run (350 of 352), the designer, verbatim: "no rerolls but for refused do fix them." So a sheet the image API refused gets its row reworded and one more draw (direct): the Elf leash-mistress (a collared man on a chain leash, a crop, a leather bodice read as bondage) became the Elf brute-charmer, whose ensorcelled ogre follows a silver wand; the Black-rose vampire lost her stacked cues (sultry, a cocked hip, half-lidded eyes, a rose at her lips, a blown kiss). Both drew at once ($0.06; E-0403 `fix-refused.mjs`).
+
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
 Problem now: a foe is a name on its family's one sprite, every foe in a fight alike, the battle mods quest-wide and invisible; an attack has up to 5 mods, most +10% and unfelt, emoji icons; a normal fight about 14 s of fight time, about 21 s watched at 1x (a held beat on every hit).
