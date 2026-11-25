@@ -2,7 +2,7 @@
 
 > The status board: live state only, in these four sections, under 10 KB (`rec.mjs check` enforces both). **Rewrite it, never append:** what is done leaves (its record is the decision, the experiment or the commit), deferred ideas go to [future-todo.md](future-todo.md), balance feedback to [balancer-todo.md](balancer-todo.md), working rules to `AGENTS.md`. The board before the 2026-11-18 rewrite: `git show e02a51e4e:docs/NOW.md`.
 
-**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1121, E-0404 (D-1076 reserved: the manpower limit and Prestige held, awaiting the designer) (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
+**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1121, E-0408 (D-1076 reserved: the manpower limit and Prestige held, awaiting the designer) (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
 
 ## In flight
 
@@ -20,7 +20,7 @@
     - **Done (points 250-271): unit effects, approved for v5** (E-0399; system https://claude.ai/artifact/TNVFvjzDNunAumXZtJTQWR).
     - **Now (points 287-333): the presentation is in v5** (engine D-1114, stage D-1115, quest player D-1116, board/homecoming D-1117, sound D-1118, battle items shown D-1119), plus the designer's playtest fixes (points 306-331). Each checkout needs its gitignored links: `v5/public/loc`, `v5/public/sound`, `v5/public/img/units/foes/arch` (to /home/irvan/airaider-assets). **Enemy art:** E-0403's 352 normal foe sheets drawn, read and wired (bosses borrow theirs; boss art waits on the designer). **The Prestige ladder's rewards are built** (point 333, E-0406, https://claude.ai/artifact/B6kPRT6k6rLGPeX2Roezpg): a fixed table of 18 potions, 110 Skill XP, 55 gold, 13 raises at the cusps (best skill first) and 12 rares. Re-run E-0406 rewards.mts when the rungs are re-applied (the paper has 353 rungs, params 278). Balance: math only, never a bench (point 324); BT-020/021: the auto-player never builds the Warehouse or packs items. E-0401 waits on the dragon pick.
 
-- **Next (the designer, 2026-11-25): Factions** (D-1103 point 342). The order: Factions, then Relationships, then the World Map, Events last. Start from the Factions idea pool (https://claude.ai/artifact/QztaQRoBSBiGsmb7xiwtLk; drafts await picks; the hostile factions need thinking). E-0404's location hosts (2-5 enemy types each) await review.
+- **Next (the designer, 2026-11-25): Factions** (D-1103 points 342, 343). The order: Factions, then Relationships, then the World Map, Events last. Goals and systems first (E-0407): drafted on the Factions idea pool (https://claude.ai/artifact/QztaQRoBSBiGsmb7xiwtLk), awaiting the designer; the specializations wait. E-0404's hosts await review.
 
 - **v5 is the final prototype (D-1103 point 334).** What is left in it: factions, relationships, the world map, then the events rebalancing (point 342), then a final balance pass. The real game's frame and reminders: the Final Game Blueprint (docs/design/final-game.artifact.html, https://claude.ai/artifact/DG8pxWvjQD1NGC1St7ysiJ). Core idea pools (linked in docs/README.md): Relationships, Factions, World Map, Events (point 337).
 

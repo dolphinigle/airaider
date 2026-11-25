@@ -69,10 +69,10 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <p class="lede">The peoples and powers around the company. Each one deals its own special quests, requests and events, and is known for one kind of reward. The starting set is one faction per race, plus a few hostile ones.</p>
   <div class="meta">
     <span class="chip">Status <b>not designed; in v5 with relationships</b></span>
-    <span class="chip">Records <b>FT-006 · D-0376, D-1103 points 203, 334, 336-338</b></span>
-    <span class="chip">Reference <b>docs/reference/rimworld-social-factions-map.md</b></span>
+    <span class="chip">Records <b>FT-006 · D-0376, D-1103 points 203, 334, 336-338, 343 · E-0407</b></span>
+    <span class="chip">Reference <b>rimworld-social-factions-map.md · songs-of-syx-factions-world.md · world-alive-factions-games.md</b></span>
   </div>
-  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#roster">The starting roster</a><a href="#rewards">Rewards</a><a href="#weird">Special quests</a><a href="#standing">Standing</a><a href="#rimworld">RimWorld's factions</a><a href="#bb">Battle Brothers</a><a href="#ties">Ties</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
+  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#goals">Goals</a><a href="#systems">Systems</a><a href="#syx">Songs of Syx</a><a href="#alive">Other games</a><a href="#roster">The starting roster</a><a href="#rewards">Rewards</a><a href="#weird">Special quests</a><a href="#standing">Standing</a><a href="#rimworld">RimWorld's factions</a><a href="#bb">Battle Brothers</a><a href="#ties">Ties</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
 </header>
 
 <section id="decided" class="decided">
@@ -87,6 +87,74 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <li><b>Each faction has a home base on the world map</b> (point 337).</li>
     <li><b>The art stays faction-free</b> (point 203): a faction shows as banners and marks drawn by code, or as faction-run enemies.</li>
   </ul>
+  <blockquote>"before doing specializaiton listing etc, start with the GOALs and SYSTEMs. pls figure out factions in Song of Syx and Rimworld. AFAIK, the key goal is to make the world feels ALIVE, that you're not the only one out there. Some points i propose: (1) a new building. no worker. its effectiveness slows relationship DECAY rate and fasten relationship RECOVERY rate (recovery is when their relationship &lt; 0, decay when &gt; 0). (2) song of syx has the best scoring system i think, no caps but with decay. (3) any other goals first? again key goal for me is world building"<cite>the designer, 2026-11-25 (D-1103 point 343)</cite></blockquote>
+  <ul>
+    <li><b>The key goal is world-building:</b> the world feels alive, and the company is not the only one out there.</li>
+    <li><b>Goals and systems come first;</b> the specializations and the roster wait.</li>
+    <li><b>A new building with no worker:</b> its Effectiveness slows the decay of a positive standing and speeds the recovery of a negative one.</li>
+    <li><b>Standing scores the Songs of Syx way:</b> no cap, with decay.</li>
+  </ul>
+</section>
+
+<section id="goals">
+  <h2>Goals <span class="tag">draft</span></h2>
+  <p>Five goals. The first is the designer's; the other four are what makes it land, from the research below.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Goal</th><th>What the player feels</th><th>Where it comes from</th></tr></thead>
+    <tbody>
+      <tr><td><b>1. The world lives without you</b></td><td>Every week, something happened out there that you did not cause: a war, a famine, a festival, a new chief. You see it, and it changes what is on offer.</td><td>The designer. Battle Brothers, Kenshi and Bannerlord, whose maps change while you are away. RimWorld's "dead world" is the warning.</td></tr>
+      <tr><td><b>2. The world notices you</b></td><td>As the company rises, more eyes turn to it: envoys come, peoples ask for things, rivals grow jealous, raiders aim higher.</td><td>Songs of Syx (rivalry and raids grow with your riches), Starsector's colony crises, Fallout: New Vegas's fame</td></tr>
+      <tr><td><b>3. Your work picks sides</b></td><td>A job for one people is a blow against another. The board asks whose side you are on, not just which card pays most.</td><td>Battle Brothers' noble houses, XCOM 2's resistance factions, Frostpunk 2</td></tr>
+      <tr><td><b>4. Ties need keeping</b></td><td>No friendship is ever finished, and no grudge lasts forever. Standing has no ceiling, but it fades back toward zero, so a good name is upkeep.</td><td>The designer's point 2; Songs of Syx ("a game that doesn't snowball with progress")</td></tr>
+      <tr><td><b>5. Each people is its own</b></td><td>The northern holds want different things from the catfolk bazaar, pay in different coin and offer stranger quests.</td><td>The designer's points 336-338: special quests, weird mods, reward specializations</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">The one lesson every source repeats: <b>presentation beats depth.</b> Battle Brothers' thin simulation reads as alive because it is shown well; Dwarf Fortress's and Kenshi's deep ones get called dead when the player cannot see them. So the plan is a small world that is shown every week, not a big one simulated off-screen.</p>
+</section>
+
+<section id="systems">
+  <h2>Systems <span class="tag">draft</span></h2>
+  <p>Six systems, each built on an engine piece the game already has. None simulates armies.</p>
+  <div class="grid">
+    <div class="card"><b>1. Standing: no cap, fading</b><span>One number for each faction. Deeds add to it or take from it with no cap. Each week it moves back toward 0 by a share of itself. Above 0 that is <i>decay</i>; below 0 it is <i>recovery</i>. A share fade is the Songs of Syx brake: steady work levels off where the week's gain equals the week's fade, so loyal service holds a high standing without a ceiling. The bands (hostile to allied) are thresholds read on the number. Goals 2 and 4.</span></div>
+    <div class="card"><b>2. The Embassy (designer's point 1)</b><span>A new building with no worker. Its Effectiveness slows decay and speeds recovery, so friends stay friends longer and old grudges heal faster. RimWorld is the other way round: it drifts down from above at −0.4 a day and up from below at only +0.2. The Embassy flips that for the player who invests. Its Effectiveness comes from its tier and room relics, like any unstaffed building. Name to be decided.</span></div>
+    <div class="card"><b>3. World news</b><span>A "Word from abroad" part of the weekly report: two or three lines on what the factions did. The facts are chips (who, what, the effect on the board); the AI writes only the line of flavour. This is the window that makes every other system visible. Goal 1. Cheap.</span></div>
+    <div class="card"><b>4. Faction states</b><span>Each faction is in one state at a time: at peace, at war with its rival, in crisis (plague, famine, monsters), feasting, expanding, mourning a dead chief. A state lasts some weeks and then rolls on, with odds set by the faction's temper. It changes what the faction deals: a war brings escort and siege quests, a famine brings refugees to the Inn and food prices up. Factions fight each other this way, as states, with no AI armies. Goal 1.</span></div>
+    <div class="card"><b>5. Rivalries</b><span>Each faction has one or two rivals (data). Work for one costs standing with its rivals, and twice as much while they are at war. Goal 3.</span></div>
+    <div class="card"><b>6. Attention: the world answers your rise</b><span>Hostile factions' raids (Enemy at the Gates) and the peoples' demands read the company's Prestige. A raid repelled draws a stronger one later, and a lost one buys quiet: the Songs of Syx raider ladder, which balances itself. A big raid is announced a week or two ahead. Goal 2.</span></div>
+  </div>
+  <p class="note">The faction work then sits on top: requests from the Contracts Office with a sender, special quests with weird mods, each faction's reward specialization (goal 5, the sections below). For later: named leaders with faces, whose death or change is a faction state (Kenshi, CK3, Shadow of Mordor's Nemesis).</p>
+</section>
+
+<section id="syx">
+  <h2>Songs of Syx, the scoring model</h2>
+  <div class="grid">
+    <div class="card"><b>No ceiling, a rising brake</b><span>Happiness = fulfilment ÷ expectations × boosts, read by players at 322%, 332%, even 1,000%. No cap. What holds it back is expectations, which rise with the city's size: one city's fulfilment term fell from 3.22 at 144 people to 1.03 at 690 with the same services. Thresholds read the uncapped value: immigration above 80%, riots at 70% loyalty or lower.</span></div>
+    <div class="card"><b>Real decay over time</b><span>Money inflates about 10% a year. Memories of wrongful deaths are "slowly forgotten". Diplomatic penalties fade, and a treaty's "freshness" fades from 100% to 0%: breaking a fresh treaty costs about −10 opinion, a stale one about −0.1. Values drift toward a target instead of jumping. No source gives the rates.</span></div>
+    <div class="card"><b>Opinion and stances</b><span>Opinion is a plain number with no stated cap. Each stance needs a minimum: trade (about 1.5), then non-aggression, then alliance. Gifts scale with the receiver's wealth, so they move only small neighbours.</span></div>
+    <div class="card"><b>The world answers your size</b><span>Rivalry grows with your wealth and population compared with theirs, and sets how much the AI demands. The V67 raider ladder: a fixed set of raider groups, and you climb it by wealth; losing a raid moves you down, winning moves you up.</span></div>
+    <div class="card"><b>The AI waits for a sure win</b><span>Neighbours do not attack just because they dislike you; they wait until they would win. A hostile faction that cannot attack turns others against you. Rulers have traits and heirs, and embassy points can flatter, sabotage or assassinate them.</span></div>
+    <div class="card"><b>What players think</b><span>The top complaint is "everyone hates you" as rivalry piles up. The AI's expansion also waited on the player's (the developer called that unintended). The design aim, in the developer's words (V69): "a game that doesn't snowball with progress."</span></div>
+  </div>
+</section>
+
+<section id="alive">
+  <h2>What makes a world feel alive, in other games</h2>
+  <p>Battle Brothers, Bannerlord, Kenshi, Crusader Kings 3, Dwarf Fortress, XCOM 2: War of the Chosen, Darkest Dungeon 2, Frostpunk 2, Stellaris, Wildermyth, Caves of Qud, Fallout: New Vegas, Starsector and the Nemesis system. The techniques, ranked by how much sources credit them:</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Technique</th><th>Games</th><th>Cost</th></tr></thead>
+    <tbody>
+      <tr><td>Others change the map while you are away</td><td>Battle Brothers, Bannerlord, Kenshi, Wildermyth</td><td>medium</td></tr>
+      <tr><td>A news feed of what others did</td><td>Dwarf Fortress, Battle Brothers' rumours, Starsector's intel, Qud</td><td>cheap</td></tr>
+      <tr><td>Named leaders whose fate changes their faction</td><td>Kenshi, CK3, Bannerlord, Nemesis</td><td>medium</td></tr>
+      <tr><td>Rivalries make the jobs</td><td>Battle Brothers, Starsector, XCOM 2, Frostpunk 2</td><td>cheap to medium</td></tr>
+      <tr><td>Escalating crises on a clock</td><td>Battle Brothers' late crises, Wildermyth, Stellaris</td><td>medium</td></tr>
+      <tr><td>Factions answer your growth, with a warning first</td><td>Starsector, Fallout: New Vegas, Kenshi</td><td>medium</td></tr>
+      <tr><td>A generated past with stated reasons</td><td>Caves of Qud, Dwarf Fortress</td><td>cheap the Qud way</td></tr>
+      <tr><td>Places with changing situations (short of food, roads ambushed)</td><td>Battle Brothers, Frostpunk 2</td><td>cheap</td></tr>
+      <tr><td>Factions fight each other in a full simulation</td><td>Bannerlord, Stellaris, CK3</td><td>dear, and the most complained about (snowballing, wars that stop)</td></tr>
+    </tbody>
+  </table></div>
 </section>
 
 <section id="roster">
@@ -144,7 +212,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 
 <section id="standing">
   <h2>Standing</h2>
-  <p>RimWorld's goodwill shape fits: one number per faction, −100 to +100, with named bands. A draft:</p>
+  <p>The bands below were drafted on RimWorld's −100 to +100. Under the Songs of Syx scoring (Systems 1) the number has no cap, so the top band is open-ended, and the bounds will be set by the math. A draft:</p>
   <div class="scroll"><table>
     <thead><tr><th>Band</th><th>Standing</th><th>What it gives</th></tr></thead>
     <tbody>
@@ -197,6 +265,9 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 <section id="questions">
   <h2>Open questions</h2>
   <ul>
+    <li><b>Now:</b> are the five goals right, and is anything missing?</li>
+    <li><b>Now:</b> is a weekly fade by a share of the standing your "no caps but with decay"? The alternative is each deed fading on its own, like RimWorld's memories; summed, the two come out the same.</li>
+    <li><b>Now:</b> do factions fight each other only as states (a war that changes the board), with no armies on the map?</li>
     <li>Are the specializations above right, and is each faction's one specialty enough, or does each have a main and a side one?</li>
     <li>Do factions fight each other on their own (moving borders, wars as events), or only through the company's choices?</li>
     <li>Is there a title ladder per faction (like the Empire's), or does the company's Prestige stay the only ladder?</li>
@@ -211,9 +282,10 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <ul>
     <li><span class="d">2026-11-25</span>Page started from D-1103 points 336 and 337, with the RimWorld research sweep.</li>
     <li><span class="d">2026-11-25</span>Rewards: rare captives and recruits, research options unlocked by a consumed item; the hostile factions need thinking (point 338).</li>
+    <li><span class="d">2026-11-25</span>Goals and systems drafted (point 343, E-0407): the world lives without you, notices you, your work picks sides, ties need keeping, each people is its own; standing uncapped and fading, the Embassy, world news, faction states, rivalries, attention.</li>
   </ul>
 </section>
 
-<footer>Source: <code>docs/design/factions.artifact.html</code>. Linked from <code>docs/README.md</code>. Reference: <code>docs/reference/rimworld-social-factions-map.md</code>. Related: Relationships, World Map, Events, the Final Game Blueprint.</footer>
+<footer>Source: <code>docs/design/factions.artifact.html</code>. Linked from <code>docs/README.md</code>. Reference: <code>docs/reference/rimworld-social-factions-map.md</code>, <code>songs-of-syx-factions-world.md</code>, <code>world-alive-factions-games.md</code>. Related: Relationships, World Map, Events, the Final Game Blueprint.</footer>
 
 </div>
