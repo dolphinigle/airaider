@@ -790,3 +790,5 @@ Questions put to the designer: (1) mods onto foes as rule species? (2) a boss ru
 421. **The dragonkin faction is Dragon Throne.** Of point 419's names (Dragonkin Dynasty, Dragon Throne, Ember Throne), the designer, verbatim: "dragon throne is good". So the dragonkin faction is Dragon Throne; its leader stays the Hoardlord, ruling from the mountain vaults.
 
 422. **Elven Woods' prophecy is a short verse.** On point 420's prophecy sample, the designer, verbatim: "too long. make it sound like a poem/song/etc but keep it short." So an Elven Woods request is a prophecy in verse, like a line of an old song: two rhymed lines, the task inside it clear ("When the moon is thin and the river black, / the barrow wakes. The fort shall put it back.").
+
+423. **The elven verse need not spell out its task.** On point 422's tone note, the designer, verbatim: ""the task inside is clear" can be removed". So Elven Woods' tone is only: a short prophecy in verse, two rhymed lines at most; the quest card's own data carries what the task is (AI text is flavour, D-0467).
