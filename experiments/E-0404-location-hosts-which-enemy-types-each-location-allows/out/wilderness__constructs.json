@@ -1,0 +1,21 @@
+{
+ "location": "The sunken engines",
+ "type": "Wilderness",
+ "home": "Constructs",
+ "enemies": [
+  "Greenskins",
+  "Bandits",
+  "Slimes",
+  "Insects",
+  "Plants",
+  "Beasts",
+  "Dragons",
+  "Ghosts",
+  "Cultists",
+  "Spirits",
+  "Mermen",
+  "Unknown"
+ ],
+ "note": "Scavengers and squatters (Greenskins, Bandits, Cultists, Dragons with kobold broods) can take over the camp, foundry and vents. The bog, reeds, runoff and fume vat suit Slimes, Insects, Plants, Beasts, Mermen and Spirits. Ghosts can haunt the dead engines. I left out stone, holy, military, undead-noble and otherworldly types because nothing in these rooms fits them.",
+ "odd": []
+}

@@ -1,0 +1,18 @@
+{
+ "location": "The occupied town",
+ "type": "Settlement",
+ "home": "Soldiers",
+ "enemies": [
+  "Bandits",
+  "Greenskins",
+  "Tribesmen",
+  "Inquisitors",
+  "Cultists",
+  "Vampires",
+  "Ensorcelled thralls",
+  "Skeletons",
+  "Ghosts"
+ ],
+ "note": "A garrisoned town with a church, officers' billet, palisade and stables can plausibly be seized by raiders, held by a vampire lord or cult, or haunted and undead-raised, while monsters, nature, sea and machine types have no reason to be in these soldier-built rooms.",
+ "odd": []
+}

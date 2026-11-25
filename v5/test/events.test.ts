@@ -360,7 +360,7 @@ describe('D-0406: Quest Danger and Quest Boon', () => {
       const a = makeFoes(q, at), b = makeFoes(m, at), sum = (xs: typeof a) => xs.reduce((t, f) => t + f.hp, 0);
       expect(b).toHaveLength(a.length + 1);
       const plain = (xs: typeof a) => xs.filter(f => !f.boss);
-      expect(sum(b) / (1.4 * (sum(a) + a.find(f => f.ver === 'normal')!.hp))).toBeCloseTo(1, 1); // E-0387: the extra foe a copy of the line's first plain foe
+      expect(sum(b) / (1.4 * (sum(a) + (a.find(f => f.ver !== 'boss' && f.ver !== 'elite') ?? a[0]!).hp))).toBeCloseTo(1, 1); // E-0387: the extra foe a copy of the line's first plain foe (fight/index.ts makeFoes: the first foe when all are elite)
       expect(plain(b)[0]!.hp / plain(a)[0]!.hp).toBeCloseTo(1.4, 1); // per foe: the +40%
     });
     expect(read).toBe(4); // the easy (E-0387: its one fight elite-led, no boss), medium, medium and hard cards

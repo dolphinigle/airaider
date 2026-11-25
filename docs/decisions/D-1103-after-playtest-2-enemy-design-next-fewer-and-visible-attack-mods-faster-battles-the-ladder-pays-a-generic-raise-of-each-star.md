@@ -523,3 +523,7 @@ Questions put to the designer: (1) mods onto foes as rule species? (2) a boss ru
     - **The company's base is a location,** each building its own room. The real game reuses the room as the full-screen view of a building when it is clicked.
     - **Each merc's room gets a background image,** so scenes can play there (two lovers talking) and bedrooms feel personal.
 
+339. **A LOCATION hosts more enemy types than the one it was painted for.** The designer, verbatim: "right now each location has fixed enemy faction right? should be less strict." / "Alright ask a cheaper model (eg sonnet) to propose, for each location, what factions is allowed to spawn there as enemies as well. then implement that." So:
+    - **Built in v5 (E-0404):** Sonnet proposed, for each of the 230 LOCATIONs, the other enemy types that fit it as painted (one call each, 4 to 18 others, 10.8 enemy types each with its own). The lists are in `locations.json` as each LOCATION's `enemies`, drafts for the designer's review ([hosts.md](../../experiments/E-0404-location-hosts-which-enemy-types-each-location-allows/hosts.md)).
+    - **The deal:** the enemy type, then the location type by its leaning (as before), then evenly one of that type's LOCATIONs that host the enemy type and are not yet on the board (Claude's choice: the one painted for it gets no extra weight).
+    - Golden: every seed moves first at week 1 done (one more card rng draw); regenerated.

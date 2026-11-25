@@ -18,8 +18,9 @@ export type RoomCover = 'outdoor' | 'sheltered' | 'indoor';
 export interface Room { name: string; slug: string; hosts: RoomHost[]; curioTypes: string[]; cover: RoomCover }
 /** A curio of a LOCATION (points 221-226, 242): its curio type (a label), what it can hold, its skills (the check lean picks one). */
 export interface Curio { name: string; slug: string; type: string; holds: HoldKind[]; skills: SkillName[]; size: 'small' | 'medium' | 'large'; form: 'object' | 'person' }
-/** A LOCATION: `dir` its image folder (`<type slug>/<enemy slug>`). */
-export interface Location { type: string; enemy: string; name: string; dir: string; rooms: Room[]; curios: Curio[] }
+/** A LOCATION: `enemy` the enemy type it was designed and painted for, `enemies` every enemy type that can be fought there (that one first,
+ *  then E-0404's, D-1103 point 339), `dir` its image folder (`<type slug>/<enemy slug>`, its id). */
+export interface Location { type: string; enemy: string; enemies: string[]; name: string; dir: string; rooms: Room[]; curios: Curio[] }
 /** A location type: the weather kinds it allows (clear among them, point 248) and each enemy type's leaning to it (1-3). */
 export interface LocationType { weather: string[]; lean: Record<string, number> }
 
@@ -30,7 +31,12 @@ export const LOCATIONS: Location[] = L.locations;
 /** The weather kinds in words ("Cold snap"), v5/src/web/stage/particles.js WEATHER's labels. */
 export const WEATHER_LABEL: Record<string, string> = L.weather;
 const BY = new Map(L.locations.map(l => [`${l.type}|${l.enemy}`, l]));
-/** The LOCATION of a (location type, enemy type) pair. */
+/** The LOCATION of a (location type, enemy type it was painted for) pair. */
 export const locationOf = (type: string, enemy: string): Location | undefined => BY.get(`${type}|${enemy}`);
+const BY_DIR = new Map(L.locations.map(l => [l.dir, l]));
+/** The LOCATION of an image folder (its id). */
+export const locationAt = (dir: string): Location | undefined => BY_DIR.get(dir);
+/** D-1103 point 339 (E-0404): the LOCATIONs of a location type where an enemy type can be fought. */
+export const locationsFor = (type: string, enemy: string): Location[] => L.locations.filter(l => l.type === type && l.enemies.includes(enemy));
 export const PRIZE_HOLDS: PrizeHold[] = ['gold', 'lootbox', 'recruit', 'captive', 'material', 'goods', 'item'];
 export const HAZARD_KINDS: HazardKind[] = ['healing', 'injure', 'strengthen', 'weaken', 'gate', 'wound'];

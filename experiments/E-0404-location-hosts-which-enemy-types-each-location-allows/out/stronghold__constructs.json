@@ -1,0 +1,17 @@
+{
+ "location": "The turret fort",
+ "type": "Stronghold",
+ "home": "Constructs",
+ "enemies": [
+  "Bandits",
+  "Greenskins",
+  "Soldiers",
+  "Skeletons",
+  "Ghosts",
+  "Cultists",
+  "Ensorcelled thralls",
+  "Dragons"
+ ],
+ "note": "Groups that can garrison, squat in or haunt a fort (outlaws, goblin tinkerers, a rival garrison, the dead engineers, fanatics, a spellbound crew, a kobold-bred drake) fit the machinery, while nature, beast, sea, ooze and stone types would look out of place among the brass and boilers.",
+ "odd": []
+}

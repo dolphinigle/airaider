@@ -1,7 +1,7 @@
 // Port the quest LOCATIONs (D-1103 points 221-249, 287-289; E-0398) into the engine: node scripts/port-locations.mjs
 // Reads experiments/E-0398-*/curios/input.json (the location types, their LOCATIONs and each enemy type's leaning 1-3) and every
 // curios/out/<locationType>/<enemy>.json (the rooms and curios as designed and drawn), and the quest weather kinds each location type
-// allows from v5/src/web/stage/particles.js (WEATHER, points 247-249). Writes src/engine/data/locations.json (compact; never hand-edit it).
+// allows from v5/src/web/stage/particles.js (WEATHER, points 247-249), and each LOCATION's other enemy types (E-0404, D-1103 point 339). Writes src/engine/data/locations.json (compact; never hand-edit it).
 // The slugs mirror E-0398 bulk.mjs / bulk.py: lower case, every run of non [a-z0-9] a dash, the dashes at the ends dropped. The images
 // (outside git, /home/irvan/airaider-assets/locations; the GUI serves them at /loc/, v5/public/loc) are <type slug>/<enemy slug>/cut/room-<room slug>.png and curio-<curio slug>-closed|open.png, so `dir` + slug finds them.
 // Slavers are in the data (point 245) but not in foes.json, so the deal never reaches their LOCATIONs until they get sprites.
@@ -19,6 +19,10 @@ const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, 
 const Particles = createRequire(import.meta.url)(join(REPO, 'v5', 'src', 'web', 'stage', 'particles.js'));
 
 const input = JSON.parse(readFileSync(join(E, 'curios', 'input.json'), 'utf8'));
+// D-1103 point 339: the other enemy types each LOCATION allows, as Sonnet proposed them (E-0404 out/<type slug>__<enemy slug>.json)
+const hostsExp = readdirSync(join(REPO, 'experiments')).find(d => d.startsWith('E-0404-'));
+if (!hostsExp) throw new Error('E-0404 not found');
+const HOSTS_DIR = join(REPO, 'experiments', hostsExp, 'out');
 const HOLDS = ['gold', 'lootbox', 'recruit', 'captive', 'material', 'goods', 'item', 'healing', 'injure', 'strengthen', 'weaken', 'gate', 'wound'];
 const HOSTS = ['curio', 'fight', 'boss'], COVERS = ['outdoor', 'sheltered', 'indoor'];
 const types = {}, locations = [], problems = [];
@@ -41,11 +45,14 @@ for (const [type, cells] of Object.entries(input)) {
     for (const r of rooms) if (!COVERS.includes(r.cover)) problems.push(`${dir}: ${r.name} cover ${r.cover}`);
     if (!rooms.some(r => r.hosts.includes('boss'))) problems.push(`${dir}: no boss room`);
     if (new Set(rooms.map(r => r.slug)).size !== rooms.length || new Set(curios.map(x => x.slug)).size !== curios.length) problems.push(`${dir}: slug clash`);
-    locations.push({ type, enemy: c.enemy, name: d.location ?? c.location, dir, rooms, curios });
+    const hf = join(HOSTS_DIR, `${dir.replace('/', '__')}.json`);
+    if (!existsSync(hf)) problems.push(`${dir}: no E-0404 hosts file`);
+    const others = existsSync(hf) ? JSON.parse(readFileSync(hf, 'utf8')).enemies.filter(e => e !== c.enemy && cells.some(x => x.enemy === e)) : [];
+    locations.push({ type, enemy: c.enemy, enemies: [c.enemy, ...others], name: d.location ?? c.location, dir, rooms, curios });
   }
 }
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
 const weather = Object.fromEntries(Object.entries(Particles.WEATHER).map(([k, w]) => [k, w.label]));
 const out = { source: `experiments/${exp}/curios (scripts/port-locations.mjs)`, weather, types, locations };
 writeFileSync(join(HERE, '..', 'src', 'engine', 'data', 'locations.json'), JSON.stringify(out) + '\n');
-console.log(`locations.json: ${Object.keys(types).length} location types, ${locations.length} LOCATIONs, ${locations.reduce((a, l) => a + l.rooms.length, 0)} rooms, ${locations.reduce((a, l) => a + l.curios.length, 0)} curios`);
+console.log(`locations.json: ${Object.keys(types).length} location types, ${locations.length} LOCATIONs (${(locations.reduce((a, l) => a + l.enemies.length, 0) / locations.length).toFixed(1)} enemy types each), ${locations.reduce((a, l) => a + l.rooms.length, 0)} rooms, ${locations.reduce((a, l) => a + l.curios.length, 0)} curios`);

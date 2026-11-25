@@ -18,7 +18,7 @@ describe('D-1103 point 338: no two cards of a week at one LOCATION', () => {
     for (let seed = 1; seed <= 40; seed++) {
       const s = openNightmare(newGame({ seed }));
       for (let w = 0; w < 6; w++) {
-        const b = makeBoard(s), keys = b.map(q => `${q.place.locationType}|${q.foeType}`);
+        const b = makeBoard(s), keys = b.map(q => questLocation(q).dir);
         expect(new Set(keys).size).toBe(keys.length);
         s.quest.board = b;
       }
@@ -26,12 +26,20 @@ describe('D-1103 point 338: no two cards of a week at one LOCATION', () => {
   });
 });
 
+describe('D-1103 point 339 (E-0404): a LOCATION hosts more enemy types than the one it was painted for', () => {
+  it('every LOCATION lists its own enemy type first; the deal reaches LOCATIONs painted for other enemy types', () => {
+    for (const l of LOCATIONS) { expect(l.enemies[0]).toBe(l.enemy); expect(new Set(l.enemies).size).toBe(l.enemies.length); }
+    expect(boards(20).some(q => questLocation(q).enemy !== q.foeType)).toBe(true);
+  });
+});
+
 describe('D-1114: the place and the rooms', () => {
   const qs = boards(12);
-  it('every quest has a LOCATION of its enemy type, one of its type\'s weathers and an hour; every node a room of that LOCATION that hosts it', () => {
+  it('every quest has a LOCATION its enemy type can be fought at, one of its type\'s weathers and an hour; every node a room of that LOCATION that hosts it', () => {
     for (const q of qs) {
       const loc = questLocation(q);
-      expect(loc.enemy).toBe(q.foeType);
+      expect(loc.enemies).toContain(q.foeType);
+      expect(q.place.dir).toBe(loc.dir);
       expect(loc.type).toBe(q.place.locationType);
       expect(q.place.location).toBe(loc.name);
       expect(LOCATION_TYPES[q.place.locationType]!.lean[q.foeType]).toBeGreaterThan(0);
