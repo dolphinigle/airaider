@@ -228,19 +228,19 @@ describe('D-0993: battle items are picked on the quest screen; their upkeep come
   });
 });
 
-describe('D-0983, R93: the items in the fight (T1 / T2 at +10% on the carrier)', () => {
+describe('D-0983, R93: the items in the fight (T1 / T2 at +15% on the carrier since D-1103 point 321)', () => {
   const mercOf = (s: GameState): Merc => s.roster.mercs[0]!;
   it('the Whetstone adds 10% to its carrier\'s hit; the Padded jack 10% max HP', () => {
     const s = newGame({ seed: 3 }), m = mercOf(s), hp = { [m.id]: 50 };
     const bare = fightLine(s, [m], hp)[0]!;
-    expect(fightLine(s, [m], hp, { [m.id]: 'whetstone' })[0]!.hit).toBe(Math.max(1, Math.round(bare.hit * 1.1)));
+    expect(fightLine(s, [m], hp, { [m.id]: 'whetstone' })[0]!.hit).toBe(Math.max(1, Math.round(bare.hit * (1 + P.items.whetstone))));
     expect(fightLine(s, [m], hp, { [m.id]: 'jack' })[0]!.maxHp).toBe(questMaxHp(m, 'jack'));
-    expect(questMaxHp(m, 'jack')).toBe(Math.round(bare.maxHp * 1.1));
-    expect([P.items.whetstone, P.items.jack]).toEqual([0.1, 0.1]);
+    expect(questMaxHp(m, 'jack')).toBe(Math.round(bare.maxHp * (1 + P.items.jack)));
+    expect([P.items.whetstone, P.items.jack]).toEqual([0.15, 0.15]); // point 321
   });
   it('Bandages: 10% of max HP over the quest, 10% ÷ (fights − 1) more at each between-fight heal', () => {
-    expect(healShare('bandages', 2, true)).toBeCloseTo(P.fight.healAfterFight + 0.1, 9); // medium's one heal between
-    expect(healShare('bandages', 3, true)).toBeCloseTo(P.fight.healAfterFight + 0.05, 9); // a 3-fight quest's two
+    expect(healShare('bandages', 2, true)).toBeCloseTo(P.fight.healAfterFight + P.items.bandages, 9); // medium's one heal between
+    expect(healShare('bandages', 3, true)).toBeCloseTo(P.fight.healAfterFight + P.items.bandages / 2, 9); // a 3-fight quest's two
     expect(healShare('bandages', 3, false)).toBe(P.fight.healAfterFight); // after the last fight: no fight follows
     expect(healShare('bandages', 1, false)).toBe(P.fight.healAfterFight); // easy's one fight: no heal between
     expect(healShare('whetstone', 3, true)).toBe(P.fight.healAfterFight);
@@ -251,19 +251,19 @@ describe('D-0983, R93: the items in the fight (T1 / T2 at +10% on the carrier)',
     const at = (lv: number): number => Math.min(Q.checkClamp[1]!, Math.max(Q.checkClamp[0]!, Q.checkAt + Q.checkSlope * (lv / 12 - 1)));
     expect(checkChance(m, 'Lore', 12)).toBeCloseTo(at(effLevel(m, 'Lore')), 9);
     expect(checkChance(m, 'Lore', 12, 'map')).toBeCloseTo(at(effLevel(m, 'Lore') * (1 + P.items.map)), 9);
-    expect(P.items.map).toBe(0.1);
+    expect(P.items.map).toBe(0.15); // point 321
   });
   it('Smelling salts stand the carrier up once at 10% HP, no injury; the Healing draught heals 10% once below 50%', () => {
     const big = foe('f', { hp: 5000, maxHp: 5000, hit: 60, timer: 1 });
     const salts = runFight(fight({ mercs: [plainMerc('a', { item: 'salts' })], foes: [big] }), seedRng(1));
     const up = salts.events.find(e => e.t === 'heal' && /Smelling salts/.test(e.text));
-    expect(up && up.t === 'heal' && up.hp).toBe(10);
+    expect(up && up.t === 'heal' && up.hp).toBe(Math.round(100 * P.items.saltsHp));
     expect(salts.mercs[0]!.spent).toBe(true);
     const spentAlready = runFight(fight({ mercs: [plainMerc('a', { item: 'salts', spent: true })], foes: [big] }), seedRng(1));
     expect(spentAlready.events.some(e => e.t === 'heal' && /Smelling salts/.test(e.text))).toBe(false);
     const dr = runFight(fight({ mercs: [plainMerc('a', { item: 'draught' })], foes: [foe('f', { hp: 5000, maxHp: 5000, hit: 20, timer: 1 })] }), seedRng(1), {});
     const sip = dr.events.find(e => e.t === 'heal' && /Healing draught/.test(e.text));
-    expect(sip && sip.t === 'heal' && sip.amount).toBe(10);
+    expect(sip && sip.t === 'heal' && sip.amount).toBe(Math.round(100 * P.items.draughtHeal));
   });
   it('R99: the T3 counters on their goods (coatings, charms, ward scrolls, bombs); the old poisons, Purifying incense, Explosion, Arcana and the element bombs gone', () => {
     const t3 = BATTLE_ITEMS.filter(d => d.tier === 3);

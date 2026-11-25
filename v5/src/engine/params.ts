@@ -867,7 +867,9 @@ innRows: [
     relic: [0, 0, 0.025, 0.1, 0.225] as number[],
     mods: [0.5, 0.95, 1.95, 3.41, 4.1] as number[],
     modWorth: 0.1,           // D-0294, point 106: an ability mod is worth +10% (also a foe's ability mod on its damage weight, point 135)
-    pack: { easy: 1, medium: 1.1, hard: 1.28, nightmare: 1.612 } as Record<string, number>, // R93: the balanced pack by difficulty
+    // R93: the balanced pack by difficulty, from the item worths (D-1103 point 321: T1-T2 +15%, T3 +25%, T4 +35%; the designer: the foes grow
+    // with the items): medium (1.15 x 3) / 3, hard (1.15 + 1.15 + 1) / 3 x 1.25, nightmare (1.15 + 1 + 1) / 3 x 1.25 x 1.35; was 1.1 / 1.28 / 1.612
+    pack: { easy: 1, medium: 1.15, hard: 1.375, nightmare: 1.771875 } as Record<string, number>,
     rankWant: { S: 3, w: 1, '-': 0 } as Record<string, number>, // Foe Archetypes section 1 step 2: strong 3, weak 1
     modStar: { normal: 1, elite: 2, boss: 3 } as Record<string, number>, // point 141: a foe's ability-mod count from P.fight.modOdds at this star by version
     // Enemy Mods section 2 (R98): starred mods by difficulty: how many the quest deals and their stars (half steps, rolled per mod)
@@ -1008,23 +1010,25 @@ innRows: [
     // D-1019, D-1035: an item's upkeep is its tier's share of a merc's WP on the quest (P.quest.itemWp) in its good's value, x 1/E; a two-good item splits it half and half
     easySlots: true,         // D-1001: easy quests may carry items (nothing forbids it; they are easy, so the player rarely bothers)
     // R93 (E-0387, derived: the fight rests on HP × damage, so +10% of either is +10%, read at medium, the pack's difficulty, 2 fights):
-    bandages: 0.1,           //   +10% of max HP over the quest, this ÷ (fights − 1) more at each between-fight heal (on top of P.fight.healAfterFight); was 20% each
-    whetstone: 0.1,          //   +10% damage all quest (was 25%)
-    jack: 0.1,               //   +10% max HP all quest (was 25%)
-    map: 0.1,                // D-1103 (E-0387 build spec section 7, the T1 / T2 rule at +10%): its carrier checks at effective level × (1 + this); was +30% on the odds (D-0982)
-    draughtBelow: 0.5, draughtHeal: 0.1, // R93: once a quest, below 50% HP, heals 10% of max HP (was 50%)
-    saltsHp: 0.1,            // R93: once a quest, at 0 HP it stands up at 10% HP and takes no injury (was 30%)
+    // D-1103 point 321 (the designer: "battle items should be slightly stronger in power. instead of 10/20/30 make it 15/25/35."): T1-T2 +15%, T3 +25%, T4 +35%
+    bandages: 0.15,          //   +15% of max HP over the quest (was 10%), this ÷ (fights − 1) more at each between-fight heal (on top of P.fight.healAfterFight); was 20% each
+    whetstone: 0.15,         //   +15% damage all quest (was 10%, 25% before)
+    jack: 0.15,              //   +15% max HP all quest (was 10%, 25% before)
+    map: 0.15,               // D-1103 (E-0387 build spec section 7, the T1 / T2 rule, +15% since point 321): its carrier checks at effective level × (1 + this); was +30% on the odds (D-0982)
+    draughtBelow: 0.5, draughtHeal: 0.15, // R93: once a quest, below 50% HP, heals 15% of max HP (was 10%, point 321)
+    saltsHp: 0.15,           // R93: once a quest, at 0 HP it stands up at 15% HP and takes no injury (was 10%, point 321)
     // R99 (Enemy Mods sections 3-5): the counters, squad-wide, all quest, carrier down or not, only on a quest with their mod.
     //   t3Gain: a T3 counter disables its mod and the squad deals this much more to the foes with it (point 122: "t3 20%")
     //   ward: a ward scroll: the squad takes this × its touched element (point 126: 1.5 × 5/9 = 1 ÷ 1.2, worth +20%; no t3Gain)
     //   bomb: its first throw opens each fight and breaks every foe's skin; then a throw every bombEvery s hits every foe for bombShare ×
     //     the squad's damage a second × bombEvery (a whole number), × bombSkin on a broken skin of its element (5% × 2 all-target × 2 = 20%; no t3Gain)
     //   t4Gain: a T4 counter mitigates its mod and the squad deals this much more to the foes with it (R99: 1.3 ÷ 1.69 = 1 ÷ 1.3, worth +30%)
-    t3Gain: 0.2, ward: 5 / 9, bombShare: 0.05, bombEvery: 2, bombSkin: 2, t4Gain: 0.69,
+    // point 321: T3 worth +25% (t3Gain; the ward 1.5 x 8/15 = 1 / 1.25; the bomb 6.25% x 2 all-target x 2), T4 +35% (the mod cut to x1.35, +82%: 1.35 / 1.8225 = 1 / 1.35)
+    t3Gain: 0.25, ward: 8 / 15, bombShare: 0.0625, bombEvery: 2, bombSkin: 2, t4Gain: 0.8225,
     // D-0982, Enemy Mods section 5 (point 129): the elite mods, [left on, mitigated]: Undying rises at this share of max HP; Ironclad takes
     // this share of every hit (½, mitigated 1 ÷ 1.3; was 60% less, 30% softened); Frenzied attacks this many times as fast; Herculean hits
     // this many times as hard (today's softeners' 30%)
-    elite: { Undying: [1, 0.3], Ironclad: [0.5, 1 / 1.3], Frenzied: [2, 1.3], Herculean: [2, 1.3] } as Record<string, [number, number]>,
+    elite: { Undying: [1, 0.35], Ironclad: [0.5, 1 / 1.35], Frenzied: [2, 1.35], Herculean: [2, 1.35] } as Record<string, [number, number]>, // point 321: mitigated to x1.35 (was 1.3)
   },
 
   // ------------------------------------------------------------ AI (stage 6)

@@ -444,6 +444,8 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 
 320. **The highest-skill raise: proposed on the Inventory System page first.** The designer, verbatim: "higher skill star: go ahead and do it but start with the artifact and propose its location" (FT-035). So the item is drafted on the Inventory System page with its place on the loot table before any code.
 
+321. **Battle items worth +15 / 25 / 35%; the foes grow with them.** The designer, verbatim: "battle items should be slightly stronger in power. instead of 10/20/30 make it 15/25/35." Asked whether the foes follow (the balanced pack, R93) or stay, the designer chose: the foes grow with the items. So the T1-T2 items give +15% (whetstone, jack, bandages, map, draught, salts), a T3 counter +25% (t3Gain; the ward 1.5 × 8/15 = 1 ÷ 1.25; the bomb 6.25%), a T4 answer +35% (its mod cut to × 1.35, +82%: 1.35 ÷ 1.8225 = 1 ÷ 1.35; Undying rises at 35%), and the balanced pack is re-derived from them: medium × 1.15, hard × 1.375, nightmare × 1.772 (was 1.1 / 1.28 / 1.612). A squad carrying its pack meets the same odds; one without meets bigger foes. The quick bench's seed 1 paid 8 rungs by week 120 against 18: the auto-player never packs an item (balancer-todo BT-021), so it met the grown foes bare.
+
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
 Problem now: a foe is a name on its family's one sprite, every foe in a fight alike, the battle mods quest-wide and invisible; an attack has up to 5 mods, most +10% and unfelt, emoji icons; a normal fight about 14 s of fight time, about 21 s watched at 1x (a held beat on every hit).

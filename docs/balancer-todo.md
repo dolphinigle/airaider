@@ -175,6 +175,12 @@ Claude's reading: the consumables are the valued drops of D-0996 (hard quests dr
 
 `fitFighters` (`v5/src/engine/policy.ts`, about line 575) skips a merc with no combat skill; a sensible player compares the candidates by Power instead (the auto-player stands for a competent human: fix the habit, never bend numbers around it). Leftover proposals from the same old board: "XP full" shown on the squad picker (or banked XP), and the Market's tier-1 build in gold only.
 
+### BT-021 — The auto-player never packs battle items, so the grown foes hit it bare
+
+**Priority:** high · **Status:** open (found 2026-11-25 with D-1103 point 321)
+
+D-1103 point 321 raised the items to +15 / 25 / 35% and, the designer's choice, the foes with them (the balanced pack × 1.15 / 1.375 / 1.772). The quick bench shows "packed nothing" on every quest of every seed, and seed 1 paid 8 Prestige rungs by week 120 against 18 the commit before. The bench now measures an unpacked squad against foes sized for a packed one. Teach the auto-player to pack (the Arsenal's unlocks, a sensible item a merc, the counters against the card's mods) with the engine's own rule, then bench again; until then the bench reads too hard on medium and up.
+
 ### BT-020 — The auto-player never builds the Warehouse, so quest items are never used
 
 **Priority:** medium · **Status:** open (found 2026-11-25 with D-1103 point 311)

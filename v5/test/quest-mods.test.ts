@@ -59,8 +59,7 @@ describe('R99: the quest mods are the counter mods, on every foe, no stars', () 
     const [rg, vp] = modChips(q);
     expect(rg).toMatchObject({ mod: 'Regenerating', star: null });
     expect(rg!.text).toContain(`about ${Math.round(balancedMerc('hard', 16).Y)} a second`);
-    expect(vp!.text).toContain('63%'); // Enemy Mods section 4: 63% at hard Lv 16
-    expect(Math.round((1 + effectiveness('nightmare', 21)) / 3 * 100)).toBe(93); // and 93% at nightmare Lv 21
+    expect(vp!.text).toContain(`${Math.round((1 + effectiveness('hard', 16)) / 3 * 100)}%`); // Enemy Mods section 4: (1 + E) ÷ 3 at hard Lv 16 (68% since the pack follows the items, D-1103 point 321; was 63%)
   });
 });
 
@@ -97,7 +96,7 @@ describe('R99: each T3 counter mod left on, at its number', () => {
     const taken = (o: Partial<FightInput>) => hitsOn(run({ mercs: [merc('a', { hit: 1, cooldown: 100 })], foes: [big({ hit: 18 })], ...o }), 'a')[0]!.amount;
     expect(taken({})).toBe(18);
     expect(taken({ mods: ['Fire-touched'] })).toBe(27);
-    expect(taken({ mods: ['Fire-touched'], pack: away('ward-fire') })).toBe(15);
+    expect(taken({ mods: ['Fire-touched'], pack: away('ward-fire') })).toBeCloseTo(18 * 1.5 * P.items.ward, 1); // 1 ÷ 1.25 (point 321)
     expect(taken({ mods: ['Fire-touched'], pack: away('ward-frost') })).toBe(27); // another element's scroll does nothing
   });
   it('Iron-skinned: each foe takes ⅔ of all damage until its bomb breaks it; the Shrapnel Bomb breaks every skin as the fight opens, then hits every foe every 2 s, × 2 on the broken skin', () => {
@@ -138,8 +137,8 @@ describe('R99: a T3 counter disables its mod and the squad deals +20% to the foe
   it('the squad deals +20% to the foes with the countered mod (Soulbane: Ethereal off and × 1.2); packed against another mod it does nothing', () => {
     const first = (o: Partial<FightInput>) => hitsBy(run({ mercs: [merc('a', { hit: 50 })], foes: [big()], ...o }), 'a')[0]!.amount;
     const whole = first({});
-    expect(first({ mods: ['Ethereal'], pack: away('soulbane') })).toBeCloseTo(whole * 1.2, 1);
-    expect(first({ mods: ['Thorns'], pack: away('corrosive') })).toBeCloseTo(whole * 1.2, 1);
+    expect(first({ mods: ['Ethereal'], pack: away('soulbane') })).toBeCloseTo(whole * (1 + P.items.t3Gain), 1);
+    expect(first({ mods: ['Thorns'], pack: away('corrosive') })).toBeCloseTo(whole * (1 + P.items.t3Gain), 1);
     expect(first({ mods: ['Thorns'], pack: away('soulbane') })).toBeCloseTo(whole, 1);
     expect(first({ pack: away('soulbane') })).toBeCloseTo(whole, 1);
   });
@@ -150,17 +149,17 @@ describe('R99: a T4 counter mitigates its elite mod to × 1.3 and the squad deal
     const first = (o: Partial<FightInput>) => hitsBy(run({ mercs: [merc('a', { hit: 100 })], foes: [big()], ...o }), 'a')[0]!.amount;
     const whole = first({});
     expect(first({ elite: 'Ironclad' })).toBeCloseTo(whole * 0.5, 1);
-    expect(first({ elite: 'Ironclad', soft: true })).toBeCloseTo(whole / 1.3 * 1.69, 1);
-    expect(first({ elite: 'Herculean', soft: true })).toBeCloseTo(whole * 1.69, 1);
+    expect(first({ elite: 'Ironclad', soft: true })).toBeCloseTo(whole / 1.35 * (1 + P.items.t4Gain), 1); // point 321: × 1.35
+    expect(first({ elite: 'Herculean', soft: true })).toBeCloseTo(whole * (1 + P.items.t4Gain), 1);
     const taken = (o: Partial<FightInput>) => hitsOn(run({ mercs: [merc('a', { hit: 1, cooldown: 100 })], foes: [big({ hit: 20 })], ...o }), 'a')[0]!.amount;
     expect(taken({ elite: 'Herculean' })).toBe(40);
-    expect(taken({ elite: 'Herculean', soft: true })).toBe(26);
+    expect(taken({ elite: 'Herculean', soft: true })).toBe(27); // × 1.35 (point 321; was 26 at × 1.3)
     const timer = (o: Partial<FightInput>) => { const r = run({ mercs: [merc('a', { hit: 1, cooldown: 100 })], foes: [big({ hit: 20, timer: 2.6 })], ...o }); const [x, y] = r.events.filter(e => e.t === 'act' && e.side === 'foe').map(e => e.at); return y! - x!; };
     expect(timer({ elite: 'Frenzied' })).toBeCloseTo(1.3, 1);
-    expect(timer({ elite: 'Frenzied', soft: true })).toBeCloseTo(2, 1);
+    expect(timer({ elite: 'Frenzied', soft: true })).toBeCloseTo(2.6 / 1.35, 1);
     const rise = (soft: boolean): number => { const e = run({ mercs: [merc('a', { hit: 600 })], foes: [foe('f', { hp: 500, maxHp: 500, hit: 0 })], elite: 'Undying', soft }).events.find(x => x.t === 'heal' && /rises again/.test(x.text)); return e?.t === 'heal' ? e.hp : 0; };
     expect(rise(false)).toBe(500);
-    expect(rise(true)).toBe(150);
+    expect(rise(true)).toBe(175); // 35% (point 321; was 30%)
   });
 });
 

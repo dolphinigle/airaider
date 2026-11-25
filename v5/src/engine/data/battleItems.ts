@@ -10,10 +10,10 @@ export const ELITE_MODS = ['Undying', 'Ironclad', 'Frenzied', 'Herculean'] as co
 export type EliteMod = (typeof ELITE_MODS)[number];
 
 /**
- * What an item does in the engine (fight/sim.ts, fight/index.ts fightLine, quest/run.ts read it). T1 / T2 on their carrier (R93: +10%
+ * What an item does in the engine (fight/sim.ts, fight/index.ts fightLine, quest/run.ts read it). T1 / T2 on their carrier (R93: +15% since D-1103 point 321, was +10%
  * each); the T3 and T4 counters squad-wide, all quest, carrier down or not, only on a quest with their mod (Enemy Mods section 1):
- * `counter` disables its T3 mod and the squad deals +20% to the foes with it; `ward` (a ward scroll) the squad takes 5/9 of its touched
- * element; `bomb` breaks its skin and hits every foe on its own timer; `soften` mitigates the T4 mod to × 1.3 and the squad deals +69%.
+ * `counter` disables its T3 mod and the squad deals +25% to the foes with it (point 321); `ward` (a ward scroll) the squad takes 8/15 of its touched
+ * element; `bomb` breaks its skin and hits every foe on its own timer; `soften` mitigates the T4 mod to × 1.35 and the squad deals +82% (point 321).
  */
 export type ItemEffect = 'bandages' | 'whetstone' | 'jack' | 'map' | 'draught' | 'salts' | 'counter' | 'ward' | 'bomb' | 'soften';
 
@@ -38,18 +38,18 @@ export interface BattleItemDef {
   text: string;
 }
 
-/** Enemy Mods section 4: a Melee coating (on poison goods, as Coating: Melting): its mod off, +20% to the foes with it. */
+/** Enemy Mods section 4: a Melee coating (on poison goods, as Coating: Melting): its mod off, +25% to the foes with it. */
 const coating = (id: string, name: string, mod: BattleMod, off: string): BattleItemDef => ({
-  id, name, tier: 3, who: 'Melee', goods: ['poison'], unlock: 'Poisons', effect: 'counter', mod, text: `the whole squad, all quest: ${off}; +20% damage to them`,
+  id, name, tier: 3, who: 'Melee', goods: ['poison'], unlock: 'Poisons', effect: 'counter', mod, text: `the whole squad, all quest: ${off}; +25% damage to them`,
 });
-/** A Spirit charm (on charms, D-1009): its mod off, +20% to the foes with it. */
+/** A Spirit charm (on charms, D-1009): its mod off, +25% to the foes with it. */
 const charm = (id: string, name: string, mod: BattleMod, off: string): BattleItemDef => ({
-  id, name, tier: 3, who: 'Spirit', goods: ['charms'], unlock: 'Blessings', effect: 'counter', mod, text: `the whole squad, all quest: ${off}; +20% damage to them`,
+  id, name, tier: 3, who: 'Spirit', goods: ['charms'], unlock: 'Blessings', effect: 'counter', mod, text: `the whole squad, all quest: ${off}; +25% damage to them`,
 });
 /** A Magic ward scroll (on magic scrolls): the squad takes 5/9 of its element (points 126, 128). */
 const ward = (type: DamageType, label: string, mod: BattleMod): BattleItemDef => ({
   id: `ward-${type.toLowerCase()}`, name: `${label} ward scroll`, tier: 3, who: 'Magic', goods: ['magic scrolls'], unlock: 'Scrolls', effect: 'ward', type, mod,
-  text: `the whole squad, all quest: takes 44% less ${label} damage from ${mod} foes`,
+  text: `the whole squad, all quest: takes 47% less ${label} damage from ${mod} foes`,
 });
 /** A Ranged bomb (on bombs, points 125, 128): its first throw breaks every foe's skin, then a throw every 2 s hits every foe. */
 const bomb = (type: DamageType, name: string, mod: BattleMod): BattleItemDef => ({
@@ -58,14 +58,14 @@ const bomb = (type: DamageType, name: string, mod: BattleMod): BattleItemDef => 
 });
 
 export const BATTLE_ITEMS: BattleItemDef[] = [
-  // T1: general buffs on the carrier (D-0981, D-0983; R93: +10% each); D-1006: on cheap goods
-  { id: 'bandages', name: 'Bandages', tier: 1, who: 'any', goods: ['herbs'], unlock: 'Bandages', effect: 'bandages', text: 'heals 10% more of its max HP over the quest, shared over the heals between its fights' },
-  { id: 'whetstone', name: 'Whetstone', tier: 1, who: 'any', goods: ['stone'], unlock: 'Whetstone', effect: 'whetstone', text: '+10% damage all quest' },
-  { id: 'jack', name: 'Padded jack', tier: 1, who: 'any', goods: ['hides'], unlock: 'Padded jack', effect: 'jack', text: '+10% max HP all quest' },
+  // T1: general buffs on the carrier (D-0981, D-0983; R93: +15% each, point 321); D-1006: on cheap goods
+  { id: 'bandages', name: 'Bandages', tier: 1, who: 'any', goods: ['herbs'], unlock: 'Bandages', effect: 'bandages', text: 'heals 15% more of its max HP over the quest, shared over the heals between its fights' },
+  { id: 'whetstone', name: 'Whetstone', tier: 1, who: 'any', goods: ['stone'], unlock: 'Whetstone', effect: 'whetstone', text: '+15% damage all quest' },
+  { id: 'jack', name: 'Padded jack', tier: 1, who: 'any', goods: ['hides'], unlock: 'Padded jack', effect: 'jack', text: '+15% max HP all quest' },
   // T2: reactive
-  { id: 'map', name: 'Map', tier: 2, who: 'any', goods: ['parchment'], unlock: 'Map', effect: 'map', text: '+10% level on any check it takes' },
-  { id: 'draught', name: 'Healing draught', tier: 2, who: 'any', goods: ['potion'], unlock: 'Healing draught', effect: 'draught', text: 'once a quest, below 50% HP, heals 10% of its max HP' },
-  { id: 'salts', name: 'Smelling salts', tier: 2, who: 'any', goods: ['salt'], unlock: 'Smelling salts', effect: 'salts', text: 'once a quest, when it goes down, it stands up at 10% HP with no injury' },
+  { id: 'map', name: 'Map', tier: 2, who: 'any', goods: ['parchment'], unlock: 'Map', effect: 'map', text: '+15% level on any check it takes' },
+  { id: 'draught', name: 'Healing draught', tier: 2, who: 'any', goods: ['potion'], unlock: 'Healing draught', effect: 'draught', text: 'once a quest, below 50% HP, heals 15% of its max HP' },
+  { id: 'salts', name: 'Smelling salts', tier: 2, who: 'any', goods: ['salt'], unlock: 'Smelling salts', effect: 'salts', text: 'once a quest, when it goes down, it stands up at 15% HP with no injury' },
   // T3: three counters a class (Enemy Mods section 4): Melee coatings, Spirit charms, Magic ward scrolls, Ranged bombs
   coating('venom', 'Coating: Venom', 'Vampiric', 'foes cannot drink life (Vampiric)'),
   coating('corrosive', 'Coating: Corrosive', 'Thorns', 'no thorns (Thorns)'),
@@ -75,11 +75,11 @@ export const BATTLE_ITEMS: BattleItemDef[] = [
   charm('vigil', 'Vigil charm', 'Ambush', 'no Ambush slow (Ambush)'),
   ward('Fire', 'Fire', 'Fire-touched'), ward('Frost', 'Frost', 'Frost-touched'), ward('Lightning', 'Storm', 'Storm-touched'),
   bomb('Physical', 'Shrapnel Bomb', 'Iron-skinned'), bomb('Spirit', 'Spirit Bomb', 'Hex-skinned'), bomb('Chaos', 'Dark Bomb', 'Radiant-skinned'),
-  // T4: mitigate the nightmare's elite mod to × 1.3, the squad deals +69% to its foes (section 5); D-1003: the Ironclad one Coating: Melting
-  { id: 'turn-undead', name: 'Turn undead scroll', tier: 4, who: 'Magic', goods: ['spirit essence', 'magic scrolls'], unlock: 'Turn undead scroll', effect: 'soften', elite: 'Undying', text: 'Undying foes rise again at 30% HP, not 100%; +69% damage to them' },
-  { id: 'melting', name: 'Coating: Melting', tier: 4, who: 'Melee', goods: ['fire essence', 'poison'], unlock: 'Coating: Melting', effect: 'soften', elite: 'Ironclad', text: 'Ironclad foes take 23% less damage, not half; +69% damage to them' },
-  { id: 'incense', name: 'Chilling incense', tier: 4, who: 'Spirit', goods: ['frost essence', 'fragrance'], unlock: 'Chilling incense', effect: 'soften', elite: 'Frenzied', text: 'Frenzied foes attack 30% faster, not twice as fast; +69% damage to them' },
-  { id: 'smoke', name: 'Blinding smoke', tier: 4, who: 'Ranged', goods: ['dark essence', 'bombs'], unlock: 'Blinding smoke', effect: 'soften', elite: 'Herculean', text: 'Herculean foes deal 30% more damage, not double; +69% damage to them' },
+  // T4: mitigate the nightmare's elite mod to × 1.35, the squad deals +82% to its foes (section 5); D-1003: the Ironclad one Coating: Melting
+  { id: 'turn-undead', name: 'Turn undead scroll', tier: 4, who: 'Magic', goods: ['spirit essence', 'magic scrolls'], unlock: 'Turn undead scroll', effect: 'soften', elite: 'Undying', text: 'Undying foes rise again at 35% HP, not 100%; +82% damage to them' },
+  { id: 'melting', name: 'Coating: Melting', tier: 4, who: 'Melee', goods: ['fire essence', 'poison'], unlock: 'Coating: Melting', effect: 'soften', elite: 'Ironclad', text: 'Ironclad foes take 26% less damage, not half; +82% damage to them' },
+  { id: 'incense', name: 'Chilling incense', tier: 4, who: 'Spirit', goods: ['frost essence', 'fragrance'], unlock: 'Chilling incense', effect: 'soften', elite: 'Frenzied', text: 'Frenzied foes attack 35% faster, not twice as fast; +82% damage to them' },
+  { id: 'smoke', name: 'Blinding smoke', tier: 4, who: 'Ranged', goods: ['dark essence', 'bombs'], unlock: 'Blinding smoke', effect: 'soften', elite: 'Herculean', text: 'Herculean foes deal 35% more damage, not double; +82% damage to them' },
 ];
 export const BATTLE_ITEM: Record<string, BattleItemDef> = Object.fromEntries(BATTLE_ITEMS.map(x => [x.id, x]));
 

@@ -1,7 +1,7 @@
 // The quest player's translator (D-1116, web/quest/beats.ts): real runs played node by node through the engine, each node's events turned
 // into stage beats and overlay steps, checked against the engine's own facts (no canvas, no DOM).
 import { describe, expect, it } from 'vitest';
-import { choices, newGame, nextFight, step } from '../src/engine';
+import { choices, newGame, nextFight, P, step } from '../src/engine';
 import type { FightHit, GameEvent, GameState, Quest } from '../src/engine/types';
 import { clone } from '../src/engine/util';
 import { startRun } from '../src/engine/quest';
@@ -275,8 +275,8 @@ describe('the quest player shows battle items as they act (D-1119)', () => {
       if (!ev || kindOf(p) !== 'check') continue;
       expect(ev.item).toBe('map');
       const view = uis(p.items).find((x): x is Extract<UiStep, { t: 'check' }> => x.t === 'check' && !!x.view)!.view!;
-      expect(view.map).toMatchObject({ name: 'Map', icon: '🗺️', pct: 10 });
-      expect(itemSteps(p.items).find(x => x.name === 'Map')).toMatchObject({ actor: ev.unit, note: '+10% level' });
+      expect(view.map).toMatchObject({ name: 'Map', icon: '🗺️', pct: Math.round(P.items.map * 100) });
+      expect(itemSteps(p.items).find(x => x.name === 'Map')).toMatchObject({ actor: ev.unit, note: `+${Math.round(P.items.map * 100)}% level` });
       maps++;
     }
     expect(maps).toBeGreaterThan(0);
@@ -309,7 +309,7 @@ describe('the quest player shows battle items as they act (D-1119)', () => {
     expect(lines.some(l => l.includes('🧂 Smelling salts') && l.includes('stands back up'))).toBe(true);
     const passive: string[] = [];
     for (const p of packed(3, 2, ['whetstone'])) for (const e of p.events) passive.push(...itemLines(e));
-    expect(passive.some(l => l.includes('🪨 Whetstone') && l.includes('+10% damage'))).toBe(true);
+    expect(passive.some(l => l.includes('🪨 Whetstone') && l.includes(`+${Math.round(P.items.whetstone * 100)}% damage`))).toBe(true);
   });
 
   it('a run with nothing packed shows no item', () => {
