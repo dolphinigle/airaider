@@ -100,6 +100,21 @@ export const packWp = (difficulty: Difficulty): number =>
  * A quest's value budget in gold (D-0305, D-1019; balance-numbers.md "Quest reward budgets"): (mercs × a merc's WP + the balanced
  * pack's items ÷ the Arsenal's E) × the difficulty's multiplier, at the peg. `wp`: the merc's WP (questWp; a dealt card's own, Quest.wp).
  */
+/**
+ * D-1103 point 317 (the designer: "medium/hard quests that have hazard checks should reward more." / "or alternatively reduce when it
+ * DOESNT hav eit"): a quest's reward follows its hazards' threat, the average quest of its difficulty unchanged. R101 prices a hazard at
+ * h × a normal fight's budget (B = N × Y × T, R100), so the quest's threat in fight-length units is W = the fights' T + hazards × h × T_normal;
+ * the pay is × W ÷ (W's mean over the difficulty's dealt fights and checks, evenly, the first check the reward check, h at its mean).
+ */
+export function hazardPay(d: Difficulty, fights: number, hazards: number): number {
+  const L = P.foes.length, h = P.quest.hazardH[d] ?? 0, [f0, f1] = P.foes.fights[d] ?? [1, 1], [c0, c1] = P.quest.checkCount[d] ?? [1, 1];
+  if (!h || d === 'easy') return 1;
+  const W = (f: number, n: number): number => (f - 1) * L.normal! + L.boss! + n * h * L.normal!;
+  let sum = 0, k = 0;
+  for (let f = f0; f <= f1; f++) for (let c = c0; c <= c1; c++) { sum += W(f, Math.max(0, c - 1)); k++; }
+  return W(fights, hazards) / (sum / k);
+}
+
 export function questBudget(s: GameState, size: number, difficulty: Difficulty, wp: number): number {
   return Math.round((size * wp + (packWp(difficulty) * wp) / arsenalE(s)) * (P.quest.mult[difficulty] ?? 1) * P.base.wpToGold);
 }
@@ -339,7 +354,7 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
   const gaps = Math.max(1, len.fights - 1), after = Array<number>(len.fights).fill(0); // checks after fight i (never after the boss)
   shuffle(r, Array.from({ length: gaps }, (_, i) => i)).forEach((g, k) => { if (k < checks) after[g]!++; });
   if (checks > gaps) after[gaps - 1]! += checks - gaps;
-  const wp = questWp(s, level), budget = questBudget(s, size, difficulty, wp);
+  const wp = questWp(s, level), budget = Math.round(questBudget(s, size, difficulty, wp) * hazardPay(difficulty, len.fights, Math.max(0, checks - 1))); // D-1103 point 317
   const nodes: QuestNode[] = [];
   const check = (): void => { nodes.push({ kind: 'check', skill: 'Athletics', place: '', prize: null, ends: false }); };
   // D-1102 point 7 (the designer: "for easy quests, just make it a skill check and boss battles"): a one-fight quest's checks come before its boss

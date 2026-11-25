@@ -502,3 +502,18 @@ describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
     expect(run.paid).not.toBeNull();
   });
 });
+
+describe('the reward follows the hazards (D-1103 point 317)', () => {
+  it('pays a quest with more hazard threat more and one with less less, the mean of each difficulty unchanged; easy untouched', async () => {
+    const { hazardPay } = await import('../src/engine/quest/board');
+    for (const d of ['medium', 'hard', 'nightmare'] as const) {
+      const [f0, f1] = P.foes.fights[d]!, [c0, c1] = P.quest.checkCount[d]!;
+      let sum = 0, k = 0;
+      for (let f = f0; f <= f1; f++) for (let c = c0; c <= c1; c++) { sum += hazardPay(d, f, c - 1); k++; }
+      expect(sum / k).toBeCloseTo(1, 9); // the average quest pays as before
+      expect(hazardPay(d, f0, c1 - 1)).toBeGreaterThan(hazardPay(d, f0, c0 - 1)); // a hazard more pays more
+    }
+    expect(hazardPay('medium', 2, 0)).toBeLessThan(1); // medium with no hazard pays less than before
+    expect(hazardPay('easy', 1, 0)).toBe(1);
+  });
+});
