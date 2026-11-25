@@ -464,6 +464,8 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 
 330. **The Workshop starts with rope.** The designer, verbatim: "ALSO workshop pls make Rope the default unlocked item instead of Woodenware." So the Workshop's starting good is rope (from flax) and woodenware becomes its tier-2 recipe upgrade in rope's place (docs/production-chains.html, ported to ledger.json; the build tier is unchanged, both goods tier 2). The port's re-adding of the Slavers to foes.json was reverted (point 245 keeps them out until they have art).
 
+331. **A release todo: scenarios change the production rules.** The designer, verbatim: "pls add a release TODO: when we eventually add "scenarios" (i think its planned), it also should CHANGE what the toggles are etc, so the games feel different with different scenarios." / "it should roughly follow the baseline that T2 toggles are T2 goods, etc." / "(need to have a balance pass for that, including swapping item tiers around later. but yea later just put so we dont forget)" / "(it also includes swappig the skk\\ills required around)" / "(in particular, certain goods may appear only in certain scenarios)". Recorded in FT-017 (Scenarios).
+
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
 Problem now: a foe is a name on its family's one sprite, every foe in a fight alike, the battle mods quest-wide and invisible; an attack has up to 5 mods, most +10% and unfelt, emoji icons; a normal fight about 14 s of fight time, about 21 s watched at 1x (a held beat on every hit).
