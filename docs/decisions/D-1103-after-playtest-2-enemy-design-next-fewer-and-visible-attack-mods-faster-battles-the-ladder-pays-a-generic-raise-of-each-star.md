@@ -432,6 +432,8 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 
 314. **Refused sheets are fixed; nothing else is redrawn.** On the Batch run (350 of 352), the designer, verbatim: "no rerolls but for refused do fix them." So a sheet the image API refused gets its row reworded and one more draw (direct): the Elf leash-mistress (a collared man on a chain leash, a crop, a leather bodice read as bondage) became the Elf brute-charmer, whose ensorcelled ogre follows a silver wand; the Black-rose vampire lost her stacked cues (sultry, a cocked hip, half-lidded eyes, a rose at her lips, a blown kiss). Both drew at once ($0.06; E-0403 `fix-refused.mjs`).
 
+315. **Warehouse items sell for half their value.** The designer, verbatim: "add the ability to sell warehouse items for 75% of its price" then "50*". So an open stack in the Inventory has "Sell one" (`sellItem`, choice `ivs`): one consumable for `P.inventory.sellShare` 0.5 × its gold value, while planning, under the Inventory's own rules; both UIs (the GUI's button with the gold, the text UI's listed choice and its event line).
+
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
 Problem now: a foe is a name on its family's one sprite, every foe in a fight alike, the battle mods quest-wide and invisible; an attack has up to 5 mods, most +10% and unfelt, emoji icons; a normal fight about 14 s of fight time, about 21 s watched at 1x (a held beat on every hit).
