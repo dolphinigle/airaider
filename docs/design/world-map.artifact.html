@@ -1,0 +1,154 @@
+<title>World Map</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column under a status header; each page an idea pool with decided points first, then the starting point, then ideas and questions. */
+:root {
+  --bg: #f2f3ef; --surface: #ffffff; --ink: #1e2327; --muted: #5b646b; --line: #d6dad5;
+  --accent: #2f5d7c; --accent-soft: #e2ebf1; --brass: #8a6a1f; --brass-soft: #f3ecd9;
+  --ok: #2e6b45; --ok-soft: #e2efe6; --no: #8f3a32; --no-soft: #f4e3e0;
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #15191c; --surface: #1d2226; --ink: #e6e9e7; --muted: #9aa3a9; --line: #343b40;
+  --accent: #8cb8d6; --accent-soft: #1f3241; --brass: #d8b763; --brass-soft: #362d17;
+  --ok: #82c79b; --ok-soft: #1c3325; --no: #e39a90; --no-soft: #3a2220; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #15191c; --surface: #1d2226; --ink: #e6e9e7; --muted: #9aa3a9; --line: #343b40;
+  --accent: #8cb8d6; --accent-soft: #1f3241; --brass: #d8b763; --brass-soft: #362d17;
+  --ok: #82c79b; --ok-soft: #1c3325; --no: #e39a90; --no-soft: #3a2220; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font: 400 16px/1.6 var(--body); }
+.wrap { max-width: 900px; margin: 0 auto; padding-block: 40px 80px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 44px; }
+header.top { display: grid; gap: 12px; border-bottom: 2px solid var(--ink); padding-bottom: 24px; }
+.eyebrow { font: 500 12px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--brass); }
+h1 { font: 800 clamp(32px, 5vw, 46px)/1.05 var(--display); margin: 0; text-wrap: balance; }
+.lede { font-size: 18px; margin: 0; max-width: 66ch; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font: 500 12px/1 var(--mono); padding: 6px 9px; border: 1px solid var(--line); border-radius: 3px; background: var(--surface); color: var(--muted); }
+.chip b { color: var(--ink); font-weight: 500; }
+nav.jump { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; }
+nav.jump a { color: var(--accent); }
+section { display: grid; gap: 14px; scroll-margin-top: 20px; }
+h2 { font: 700 26px/1.15 var(--display); margin: 0; text-wrap: balance; }
+h3 { font: 700 17px/1.3 var(--display); margin: 8px 0 0; }
+p, li { max-width: 70ch; }
+p { margin: 0; }
+ul, ol { margin: 0; padding-left: 22px; display: grid; gap: 6px; }
+code { font: 400 .88em/1.4 var(--mono); background: var(--accent-soft); padding: 1px 5px; border-radius: 3px; overflow-wrap: anywhere; }
+blockquote { margin: 0; padding: 12px 16px; border-left: 3px solid var(--brass); background: var(--brass-soft); font-style: italic; max-width: 70ch; }
+blockquote cite { display: block; font: 500 12px/1.4 var(--mono); font-style: normal; color: var(--muted); margin-top: 6px; }
+.decided { border: 1px solid var(--ok); background: var(--ok-soft); border-radius: 4px; padding: 14px 18px; display: grid; gap: 8px; }
+.decided h2 { font-size: 20px; color: var(--ok); }
+.scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 14.5px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid var(--line); }
+th { font: 600 12px/1.3 var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--muted); background: var(--bg); }
+tr:last-child td { border-bottom: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; }
+.card { border: 1px solid var(--line); background: var(--surface); border-radius: 4px; padding: 14px 16px; display: grid; gap: 6px; align-content: start; min-width: 0; }
+.card b { font: 700 15.5px/1.3 var(--display); }
+.card span { font-size: 14.5px; color: var(--muted); }
+.tag { display: inline-block; font: 500 11px/1 var(--mono); padding: 4px 6px; border-radius: 3px; white-space: nowrap; background: var(--accent-soft); color: var(--accent); }
+.tag.no { background: var(--no-soft); color: var(--no); }
+.tag.ok { background: var(--ok-soft); color: var(--ok); }
+.note { font-size: 14px; color: var(--muted); }
+.pool { border: 1px dashed var(--muted); border-radius: 4px; padding: 14px 18px; display: grid; gap: 8px; background: var(--surface); }
+.pool li .d { font: 500 12px/1 var(--mono); color: var(--muted); margin-right: 6px; }
+a { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px; color: var(--muted); }
+</style>
+<div class="wrap">
+<header class="top">
+  <div class="eyebrow">airaider · core page · idea pool</div>
+  <h1>World Map</h1>
+  <p class="lede">Every place a quest can go is a point on one painted map, with the company's base and each faction's home on it too. Sending a squad shows the mercs walking there. Each scenario has its own map.</p>
+  <div class="meta">
+    <span class="chip">Status <b>not designed</b></span>
+    <span class="chip">Records <b>FT-037 · D-1103 points 335, 337</b></span>
+    <span class="chip">With <b>Factions, Events</b></span>
+  </div>
+  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#rimworld">RimWorld's map</a><a href="#pipeline">Making a map</a><a href="#play">In play</a><a href="#ideas">Ideas</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
+</header>
+
+<section id="decided" class="decided">
+  <h2>Decided by the designer</h2>
+  <blockquote>"each LOCATION should be a POINT in the world map. AI draws the world map in a relatively large canvas, then haiku is asked to pinpoint the 220+ locations,a s well as the home bases for each faction. idea is dispatching a merc shows a cute animation of them walking from your base to there. your base is also a point there. for now just ask ai to pick too, later can maek you pick it. the map is different per scenario."<cite>the designer, 2026-11-25 (D-1103 point 337)</cite></blockquote>
+  <ul>
+    <li><b>Points:</b> each of the 230 LOCATIONs, each faction's home base, and the company's base.</li>
+    <li><b>Drawing:</b> the AI draws the map on a large canvas, and Haiku pins the points.</li>
+    <li><b>The base's spot:</b> the AI picks it for now; later the player picks it.</li>
+    <li><b>Dispatching a squad</b> shows a cute animation of the mercs walking from the base to the quest's point.</li>
+    <li><b>One map per scenario.</b></li>
+  </ul>
+</section>
+
+<section id="rimworld">
+  <h2>RimWorld's map, the starting point</h2>
+  <p>RimWorld's world is a sphere of hex tiles, each with a biome, terrain, rivers and roads. Faction settlements sit on tiles. Quest sites appear as temporary map objects. Caravans travel tile by tile, and travel time depends on terrain, roads, season and load. The player picks the colony's starting tile before the game begins.</p>
+  <p>What carries over for us: a map that says where things are, and how far. What does not: caravan travel and supply management. In our game a quest takes its week whatever the distance (see the open questions).</p>
+</section>
+
+<section id="pipeline">
+  <h2>Making a map</h2>
+  <p>One map per scenario, made once when the scenario is made and kept with it. It follows the preload rule: computed ahead and shown complete.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Step</th><th>What happens</th><th>Who</th></tr></thead>
+    <tbody>
+      <tr><td>1. Brief</td><td>The scenario lists its regions: the 10 location types it uses (Wilderness, Mountains / Frozen North, Caves / Undercity, Waterside, Wastes, Ruins, Settlement, Stronghold, Sanctum, Otherworld; 23 places each today) and each faction's homeland. Code writes the map prompt from that list, giving each region a share of land by how many places it holds.</td><td>code</td></tr>
+      <tr><td>2. Draw</td><td>The image model paints the map at its largest landscape size, with no text. Names, pins and borders are drawn by the game, so they stay readable and can change. Then it is upscaled for full screen.</td><td>image model</td></tr>
+      <tr><td>3. Read</td><td>Haiku reads the painted map once, as a grid (for example 24 x 16 cells): each cell's terrain and region. This is the same idea as E-0399's one vision read per image.</td><td>Haiku</td></tr>
+      <tr><td>4. Pin</td><td>Code places each location in a cell of its type, with a minimum spacing and the places of one enemy kept together. Each faction's home goes in its homeland, and the company's base on open ground near the middle. A fixed seed per scenario keeps the map the same for every player.</td><td>code</td></tr>
+      <tr><td>5. Check</td><td>Code checks every location is placed, spacing holds and every type has room. The designer sees one overlay of the pins on the map.</td><td>code, then the designer</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">The grid read keeps Haiku's job to what vision models do well, naming what is where. The exact coordinates come from code, so the pins never sit in the sea by accident and spacing is guaranteed. Asking Haiku for exact pin coordinates directly is the fallback to try if the grid looks too coarse.</p>
+</section>
+
+<section id="play">
+  <h2>In play</h2>
+  <div class="grid">
+    <div class="card"><b>The board on the map</b><span>This week's quests light up as pins. The quest card opens from its pin, so the board becomes a view of the map.</span></div>
+    <div class="card"><b>Walking there</b><span>On dispatch, the squad's mercs walk a dotted path from the base to the pin: small, cute, a few seconds, skippable. Their walk frames come from the unit sheets.</span></div>
+    <div class="card"><b>Coming home</b><span>The return walk plays before the homecoming. A won quest leaves a mark on its pin, so the map fills with the company's history.</span></div>
+    <div class="card"><b>Faction lands</b><span>The game tints each faction's land around its home base (borders drawn in code, never painted), so standing can move a border without a new image.</span></div>
+  </div>
+</section>
+
+<section id="ideas">
+  <h2>Ideas</h2>
+  <ul>
+    <li><b>Past quests on the map:</b> pins of past quests show their memory star (the memory ledger). The map becomes the chronicle's picture.</li>
+    <li><b>Danger by region:</b> places far from the base or deep in hostile lands deal harder quests; home is safe ground.</li>
+    <li><b>Hostile factions' camps</b> sit on the map; an Enemy at the Gates raid walks from a camp toward the base.</li>
+    <li><b>Map events:</b> a region can be hit by a weekly event, such as a flood on the Waterside places or a blizzard in the north. The forecast shows it on the map.</li>
+    <li><b>Discovering the map:</b> places start hidden and are revealed as the company's standing grows. Open: does this help or just hide content?</li>
+    <li><b>Scenario maps:</b> an abandoned-prison scenario puts the base inside a ruin, and a coastal one has more Waterside.</li>
+  </ul>
+</section>
+
+<section id="questions">
+  <h2>Open questions</h2>
+  <ul>
+    <li>Does distance matter in play (more weeks away, a travel cost, harder quests), or is it presentation only, as the walk is today?</li>
+    <li>Is a map drawn per scenario (fixed, the same for everyone), or per game from the scenario's brief?</li>
+    <li>How the player picks the base's spot later: at game start, or as part of character creation?</li>
+    <li>Pin style: by location type, by enemy, or by faction?</li>
+  </ul>
+</section>
+
+<section id="pool" class="pool">
+  <h2>Idea dump</h2>
+  <p class="note">New ideas land here first, dated, then move up once settled.</p>
+  <ul>
+    <li><span class="d">2026-11-25</span>Page started from D-1103 points 335 and 337.</li>
+  </ul>
+</section>
+
+<footer>Source: <code>docs/design/world-map.artifact.html</code>. Linked from <code>docs/README.md</code>. Related: Factions, Events, the Final Game Blueprint.</footer>
+
+</div>

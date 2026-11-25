@@ -1,0 +1,181 @@
+<title>Events Redesign</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column under a status header; each page an idea pool with decided points first, then the starting point, then ideas and questions. */
+:root {
+  --bg: #f2f3ef; --surface: #ffffff; --ink: #1e2327; --muted: #5b646b; --line: #d6dad5;
+  --accent: #2f5d7c; --accent-soft: #e2ebf1; --brass: #8a6a1f; --brass-soft: #f3ecd9;
+  --ok: #2e6b45; --ok-soft: #e2efe6; --no: #8f3a32; --no-soft: #f4e3e0;
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #15191c; --surface: #1d2226; --ink: #e6e9e7; --muted: #9aa3a9; --line: #343b40;
+  --accent: #8cb8d6; --accent-soft: #1f3241; --brass: #d8b763; --brass-soft: #362d17;
+  --ok: #82c79b; --ok-soft: #1c3325; --no: #e39a90; --no-soft: #3a2220; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #15191c; --surface: #1d2226; --ink: #e6e9e7; --muted: #9aa3a9; --line: #343b40;
+  --accent: #8cb8d6; --accent-soft: #1f3241; --brass: #d8b763; --brass-soft: #362d17;
+  --ok: #82c79b; --ok-soft: #1c3325; --no: #e39a90; --no-soft: #3a2220; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font: 400 16px/1.6 var(--body); }
+.wrap { max-width: 900px; margin: 0 auto; padding-block: 40px 80px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 44px; }
+header.top { display: grid; gap: 12px; border-bottom: 2px solid var(--ink); padding-bottom: 24px; }
+.eyebrow { font: 500 12px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--brass); }
+h1 { font: 800 clamp(32px, 5vw, 46px)/1.05 var(--display); margin: 0; text-wrap: balance; }
+.lede { font-size: 18px; margin: 0; max-width: 66ch; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font: 500 12px/1 var(--mono); padding: 6px 9px; border: 1px solid var(--line); border-radius: 3px; background: var(--surface); color: var(--muted); }
+.chip b { color: var(--ink); font-weight: 500; }
+nav.jump { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; }
+nav.jump a { color: var(--accent); }
+section { display: grid; gap: 14px; scroll-margin-top: 20px; }
+h2 { font: 700 26px/1.15 var(--display); margin: 0; text-wrap: balance; }
+h3 { font: 700 17px/1.3 var(--display); margin: 8px 0 0; }
+p, li { max-width: 70ch; }
+p { margin: 0; }
+ul, ol { margin: 0; padding-left: 22px; display: grid; gap: 6px; }
+code { font: 400 .88em/1.4 var(--mono); background: var(--accent-soft); padding: 1px 5px; border-radius: 3px; overflow-wrap: anywhere; }
+blockquote { margin: 0; padding: 12px 16px; border-left: 3px solid var(--brass); background: var(--brass-soft); font-style: italic; max-width: 70ch; }
+blockquote cite { display: block; font: 500 12px/1.4 var(--mono); font-style: normal; color: var(--muted); margin-top: 6px; }
+.decided { border: 1px solid var(--ok); background: var(--ok-soft); border-radius: 4px; padding: 14px 18px; display: grid; gap: 8px; }
+.decided h2 { font-size: 20px; color: var(--ok); }
+.scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 14.5px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid var(--line); }
+th { font: 600 12px/1.3 var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--muted); background: var(--bg); }
+tr:last-child td { border-bottom: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; }
+.card { border: 1px solid var(--line); background: var(--surface); border-radius: 4px; padding: 14px 16px; display: grid; gap: 6px; align-content: start; min-width: 0; }
+.card b { font: 700 15.5px/1.3 var(--display); }
+.card span { font-size: 14.5px; color: var(--muted); }
+.tag { display: inline-block; font: 500 11px/1 var(--mono); padding: 4px 6px; border-radius: 3px; white-space: nowrap; background: var(--accent-soft); color: var(--accent); }
+.tag.no { background: var(--no-soft); color: var(--no); }
+.tag.ok { background: var(--ok-soft); color: var(--ok); }
+.note { font-size: 14px; color: var(--muted); }
+.pool { border: 1px dashed var(--muted); border-radius: 4px; padding: 14px 18px; display: grid; gap: 8px; background: var(--surface); }
+.pool li .d { font: 500 12px/1 var(--mono); color: var(--muted); margin-right: 6px; }
+a { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px; color: var(--muted); }
+</style>
+<div class="wrap">
+<header class="top">
+  <div class="eyebrow">airaider · core page · idea pool</div>
+  <h1>Events</h1>
+  <p class="lede">The week's happenings: good and bad conditions, raids at the gates, faction visits, relationship moments and the seasons. Events touch almost every system, so this page is designed last, after relationships, factions and the world map.</p>
+  <div class="meta">
+    <span class="chip">Status <b>built once (D-0406, D-0417); rebalancing next in v5</b></span>
+    <span class="chip">Records <b>FT-003, FT-013, FT-016, FT-018, FT-023, FT-024</b></span>
+    <span class="chip">Order <b>after Relationships, Factions, World Map</b></span>
+  </div>
+  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#today">What exists</a><a href="#storyteller">RimWorld's storytellers</a><a href="#kinds">Kinds of events</a><a href="#ties">What events touch</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
+</header>
+
+<section id="decided" class="decided">
+  <h2>Decided by the designer</h2>
+  <blockquote>"(4) EVENTS, as last one after all above, since events tie with almost everything."<cite>the designer, 2026-11-25 (D-1103 point 337)</cite></blockquote>
+  <ul>
+    <li><b>Design events last:</b> after relationships, factions and the world map.</li>
+    <li><b>Forecasts and a calendar,</b> so shortages can be seen coming (FT-023): "add FORECASTS and CALENDAR so shortages etc are predictable".</li>
+    <li><b>Enemy at the Gates</b> (FT-024): one of the week's quests becomes a hard quest that costs you if left undone, such as a bad event next week. <b>Raids on the base are this</b> (D-1103 point 336): "raids on base is already planned for events, marked as special quests that if not done bad things happen".</li>
+    <li><b>Quests and events link up</b> (FT-013): a quest can reward an event, and some ignored quests trigger a bad one.</li>
+    <li><b>Timed base buffs</b> as items, "on the same wavelength" as events (FT-016): for example +20% Work Yard Effectiveness for 3 weeks.</li>
+    <li><b>Events that involve certain mercs,</b> and mercs commenting on the week's event at the start of the week (FT-018).</li>
+    <li><b>Guests, refugees and wanderers are events</b> (D-1103 point 336).</li>
+    <li><b>Factions bring their own events,</b> along with their special quests and requests (D-1103 point 336).</li>
+  </ul>
+</section>
+
+<section id="today">
+  <h2>What exists in v5</h2>
+  <p>Built in 2026-11 (design/events.md, D-0406, D-0417): about 85 one-week conditions in 8 families, dealt at the start of the week and shown on a banner. The engine picks the event, its target and its effect, and the AI writes only a flavour line.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Family</th><th>Example</th></tr></thead>
+    <tbody>
+      <tr><td>Output down / up</td><td>Shaft Collapse: the Mine's goods −50%. Bumper Harvest: the Farm +50%.</td></tr>
+      <tr><td>Need drain / met free</td><td>Cold Snap: Clothing drains x2. Feast Day: Food is met free.</td></tr>
+      <tr><td>Free stuff</td><td>Wandering Sellsword (a free recruit), Windfall Cart, Found Cache.</td></tr>
+      <tr><td>Quest danger / boon</td><td>Blood Moon: foes +40% and one more a fight. Favourable Omens: quest gold +25%.</td></tr>
+      <tr><td>Market and Inn</td><td>Washed-Out Road, Travelling Merchant, Mercenary Caravan.</td></tr>
+      <tr><td>Key events</td><td>Once a game, when a building first stands: The Inn Opens (two free recruits), Market Day, The Warehouse Opens.</td></tr>
+      <tr><td>Seasons</td><td>Winter halts the food producers for 3 weeks.</td></tr>
+    </tbody>
+  </table></div>
+  <p><b>The director:</b> nothing in weeks 1 and 2, then two independent rolls a week (bad about 30%, good about 45%), with spacing, cooldowns and "scarier is rarer and later" weights. A hard week skips the next bad slot.</p>
+  <p class="note">Rules from D-0406 that the redesign will need to revisit: "it never adds a task" and "no raids, disease or betrayal". Raids now come back as special quests, which are a choice on the board rather than a forced task.</p>
+</section>
+
+<section id="storyteller">
+  <h2>RimWorld's storytellers, the starting point</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>Storyteller</th><th>First big threat</th><th>Rhythm</th></tr></thead>
+    <tbody>
+      <tr><td>Cassandra Classic</td><td>Day 11</td><td>4.6 days on, 6 off; one or two threats each cycle, at least 1.9 days apart; about 8.5 big threats a year</td></tr>
+      <tr><td>Phoebe Chillax</td><td>Day 13</td><td>8 days on, 8 off; exactly one threat a cycle</td></tr>
+      <tr><td>Randy Random</td><td>Day 1</td><td>No cycle: an event every 1.35 days on average, a big threat forced after 13 quiet days, threat size x0.5 to 1.5, and threats can stack</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li><b>Threat size follows the colony:</b> raid points = (wealth points + colonist points) x difficulty x a starting factor x adaptation. Wealth counts items, creatures and half the buildings. Difficulty runs from 0.1 (Peaceful) to 2.2 (Losing is fun).</li>
+    <li><b>Adaptation</b> eases after losses: a death lowers it by about 20 to 30 days' worth.</li>
+    <li><b>Population intent:</b> joiners get likelier when the colony is small and stop when it is big (x8 at 0 colonists, x1 at 5, 0 at 12).</li>
+    <li><b>Quests</b> come about every 10 days, sized by the raid points x a 1 to 3 star rating, with an accept-by timer and a reward choice (items, goodwill, honor or a colonist).</li>
+  </ul>
+  <p><b>What players think:</b> they like the storyteller framed as a narrator they choose, and Cassandra's readable rhythm. They dislike wealth scaling that punishes building a nice base (players game their wealth instead), unfair stacked raids, and death spirals after a loss.</p>
+  <p class="note">What fits us: a narrator the player picks, pacing by the company's own key numbers (its level and WP, not its stockpile, which avoids the wealth trap), quiet weeks after a hard one (v5 already skips the bad slot), and joiners when the company is small. Full numbers: docs/reference/rimworld-social-factions-map.md.</p>
+</section>
+
+<section id="kinds">
+  <h2>Kinds of events, old and new</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>Kind</th><th>What it is</th><th>Comes from</th></tr></thead>
+    <tbody>
+      <tr><td>Conditions</td><td>Today's one-week output, need, quest and market effects, rebalanced.</td><td>v5</td></tr>
+      <tr><td>Special quests</td><td>A quest an event puts on the board: Enemy at the Gates (a raid), a faction's request, a rescue. Leaving it undone has a cost.</td><td>FT-013, FT-024, Factions</td></tr>
+      <tr><td>Visitors</td><td>Guests, refugees, wanderers, traders, a faction's envoy. A visitor might join, trade, ask for shelter or bring trouble.</td><td>D-1103 point 336, Factions</td></tr>
+      <tr><td>Merc moments</td><td>Events about certain mercs: two friends' rivalry, a wedding, a merc's old enemy turning up. Mercs comment on the week's event.</td><td>FT-018, Relationships</td></tr>
+      <tr><td>Map events</td><td>A region-wide condition, such as a flood on the Waterside places or a blizzard in the north, shown on the map.</td><td>World Map</td></tr>
+      <tr><td>Buffs and curses</td><td>Timed effects lasting some weeks, from items, quests or events.</td><td>FT-016</td></tr>
+      <tr><td>Scenario events</td><td>A scenario's own events and its time limits, such as the yearly rent payment.</td><td>FT-017</td></tr>
+      <tr><td>Key events</td><td>Once-a-game milestones, today's kind, extended to new buildings and faction firsts.</td><td>v5</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="ties">
+  <h2>What events touch</h2>
+  <div class="grid">
+    <div class="card"><b>Memories</b><span>Every event leaves an entry with its memorability star; a raid beaten is a high one.</span></div>
+    <div class="card"><b>Relationships</b><span>Shared events build opinion; some events exist because of a relationship.</span></div>
+    <div class="card"><b>Factions</b><span>Envoys, requests and raids come from factions; the outcome moves standing.</span></div>
+    <div class="card"><b>World map</b><span>Events have a place; forecasts show on the map.</span></div>
+    <div class="card"><b>Quests and loot</b><span>Special quests, rewards that are events, and the loot budget behind them.</span></div>
+    <div class="card"><b>Scenarios</b><span>A scenario adds, removes or reweights events, and sets its storyteller.</span></div>
+  </div>
+</section>
+
+<section id="questions">
+  <h2>Open questions</h2>
+  <ul>
+    <li>Pacing: fixed weights by week, as today, or a storyteller that reads the company's strength? Can the player pick the storyteller, as in RimWorld?</li>
+    <li>How far ahead the forecast sees, and how sure it is ("likely" or certain).</li>
+    <li>How hard a raid ignored should hit, since there is no death: lost goods, injured mercs at home, a building damaged, Prestige lost?</li>
+    <li>Do timed buffs and events share one banner and one list?</li>
+  </ul>
+</section>
+
+<section id="pool" class="pool">
+  <h2>Idea dump</h2>
+  <p class="note">New ideas land here first, dated, then move up once settled.</p>
+  <ul>
+    <li><span class="d">2026-11-25</span>Page started from D-1103 points 336 and 337.</li>
+  </ul>
+</section>
+
+<footer>Source: <code>docs/design/events.artifact.html</code> (the built rules: <code>docs/design/events.md</code>). Linked from <code>docs/README.md</code>. Related: Relationships, Factions, World Map, the Final Game Blueprint.</footer>
+
+</div>

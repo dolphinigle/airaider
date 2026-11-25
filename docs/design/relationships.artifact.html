@@ -1,0 +1,179 @@
+<title>Merc Relationships</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column under a status header; each page an idea pool with decided points first, then the starting point, then ideas and questions. */
+:root {
+  --bg: #f2f3ef; --surface: #ffffff; --ink: #1e2327; --muted: #5b646b; --line: #d6dad5;
+  --accent: #2f5d7c; --accent-soft: #e2ebf1; --brass: #8a6a1f; --brass-soft: #f3ecd9;
+  --ok: #2e6b45; --ok-soft: #e2efe6; --no: #8f3a32; --no-soft: #f4e3e0;
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #15191c; --surface: #1d2226; --ink: #e6e9e7; --muted: #9aa3a9; --line: #343b40;
+  --accent: #8cb8d6; --accent-soft: #1f3241; --brass: #d8b763; --brass-soft: #362d17;
+  --ok: #82c79b; --ok-soft: #1c3325; --no: #e39a90; --no-soft: #3a2220; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #15191c; --surface: #1d2226; --ink: #e6e9e7; --muted: #9aa3a9; --line: #343b40;
+  --accent: #8cb8d6; --accent-soft: #1f3241; --brass: #d8b763; --brass-soft: #362d17;
+  --ok: #82c79b; --ok-soft: #1c3325; --no: #e39a90; --no-soft: #3a2220; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font: 400 16px/1.6 var(--body); }
+.wrap { max-width: 900px; margin: 0 auto; padding-block: 40px 80px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 44px; }
+header.top { display: grid; gap: 12px; border-bottom: 2px solid var(--ink); padding-bottom: 24px; }
+.eyebrow { font: 500 12px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--brass); }
+h1 { font: 800 clamp(32px, 5vw, 46px)/1.05 var(--display); margin: 0; text-wrap: balance; }
+.lede { font-size: 18px; margin: 0; max-width: 66ch; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font: 500 12px/1 var(--mono); padding: 6px 9px; border: 1px solid var(--line); border-radius: 3px; background: var(--surface); color: var(--muted); }
+.chip b { color: var(--ink); font-weight: 500; }
+nav.jump { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; }
+nav.jump a { color: var(--accent); }
+section { display: grid; gap: 14px; scroll-margin-top: 20px; }
+h2 { font: 700 26px/1.15 var(--display); margin: 0; text-wrap: balance; }
+h3 { font: 700 17px/1.3 var(--display); margin: 8px 0 0; }
+p, li { max-width: 70ch; }
+p { margin: 0; }
+ul, ol { margin: 0; padding-left: 22px; display: grid; gap: 6px; }
+code { font: 400 .88em/1.4 var(--mono); background: var(--accent-soft); padding: 1px 5px; border-radius: 3px; overflow-wrap: anywhere; }
+blockquote { margin: 0; padding: 12px 16px; border-left: 3px solid var(--brass); background: var(--brass-soft); font-style: italic; max-width: 70ch; }
+blockquote cite { display: block; font: 500 12px/1.4 var(--mono); font-style: normal; color: var(--muted); margin-top: 6px; }
+.decided { border: 1px solid var(--ok); background: var(--ok-soft); border-radius: 4px; padding: 14px 18px; display: grid; gap: 8px; }
+.decided h2 { font-size: 20px; color: var(--ok); }
+.scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 14.5px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid var(--line); }
+th { font: 600 12px/1.3 var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--muted); background: var(--bg); }
+tr:last-child td { border-bottom: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; }
+.card { border: 1px solid var(--line); background: var(--surface); border-radius: 4px; padding: 14px 16px; display: grid; gap: 6px; align-content: start; min-width: 0; }
+.card b { font: 700 15.5px/1.3 var(--display); }
+.card span { font-size: 14.5px; color: var(--muted); }
+.tag { display: inline-block; font: 500 11px/1 var(--mono); padding: 4px 6px; border-radius: 3px; white-space: nowrap; background: var(--accent-soft); color: var(--accent); }
+.tag.no { background: var(--no-soft); color: var(--no); }
+.tag.ok { background: var(--ok-soft); color: var(--ok); }
+.note { font-size: 14px; color: var(--muted); }
+.pool { border: 1px dashed var(--muted); border-radius: 4px; padding: 14px 18px; display: grid; gap: 8px; background: var(--surface); }
+.pool li .d { font: 500 12px/1 var(--mono); color: var(--muted); margin-right: 6px; }
+a { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px; color: var(--muted); }
+</style>
+<div class="wrap">
+<header class="top">
+  <div class="eyebrow">airaider · core page · idea pool</div>
+  <h1>Relationships</h1>
+  <p class="lede">How mercs feel about each other, and what they remember. RimWorld's social system is the starting point, scaled down to a game played a week at a time. The memory ledger lives here too, because memories are what relationships grow from.</p>
+  <div class="meta">
+    <span class="chip">Status <b>not designed; in v5 with factions</b></span>
+    <span class="chip">Records <b>FT-007, FT-038 · D-1103 points 334, 336, 337</b></span>
+    <span class="chip">Reference <b>docs/reference/rimworld-social-factions-map.md</b></span>
+  </div>
+  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#memories">The memory ledger</a><a href="#rimworld">RimWorld's system</a><a href="#others">Other games</a><a href="#ours">Shaping it for us</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
+</header>
+
+<section id="decided" class="decided">
+  <h2>Decided by the designer</h2>
+  <blockquote>"(1) RELATIONSHIP -- starting point is rimworld system i think."<cite>the designer, 2026-11-25 (D-1103 point 337)</cite></blockquote>
+  <blockquote>"memories is a good idea. putting them into morale is not. a memory ledger for each merc that players can see and reminisnce is probably a good idea and cheap to do. but this will have to tie with relationship." … "no need to make dedicarted artirfact for memories/chronicle yet. i think a simple one will do, one whose SOLE purpose is for player to reminsince. so its list of events / thinsg, each with a star denoting on how memorable it is. for example, a 5* recdruit is a 5* event, etc."<cite>the designer, 2026-11-25 (D-1103 points 336, 337)</cite></blockquote>
+  <ul>
+    <li><b>Built in v5,</b> together with factions, after the events rebalancing (point 334).</li>
+    <li><b>RimWorld's system is the starting point.</b></li>
+    <li><b>Memories never feed Morale.</b> They exist for the player to reminisce, and they tie into relationships.</li>
+    <li><b>The chronicle is the same system</b> as the memories. Mercs recalling memories in dialogue is the full system, likely after 1.0.</li>
+  </ul>
+</section>
+
+<section id="memories">
+  <h2>The memory ledger (the simple form)</h2>
+  <p>Each merc keeps a list of what happened to them, each entry with a star for how memorable it was. It is read on the merc's card. The company's chronicle is the same entries, seen for the whole company.</p>
+  <p><b>An entry's star is the star of the thing it is about,</b> on the game's own scale, so no new numbers are needed. These are first readings, open to the designer:</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Entry</th><th>Its star</th></tr></thead>
+    <tbody>
+      <tr><td>Joined the company (as a 5★ recruit)</td><td>the recruit's star (5★)</td></tr>
+      <tr><td>Won a quest; beat its boss</td><td>the quest's difficulty: easy 1★ up to nightmare 4★, and a boss +1★</td></tr>
+      <tr><td>Was injured; was healed</td><td>the injury's star</td></tr>
+      <tr><td>A skill reached a new star; a raise used</td><td>the new star</td></tr>
+      <tr><td>Found or was given a relic, a Material, a consumable</td><td>its star or rarity word</td></tr>
+      <tr><td>Fought beside another merc on a quest won</td><td>the quest's star, written for both mercs (this is what relationships read)</td></tr>
+      <tr><td>A key event, a raid at the gates, a faction first</td><td>the event's own star</td></tr>
+      <tr><td>Captured or freed a captive; a captive became a thrall</td><td>the unit's star</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li><b>Writing:</b> the engine writes each entry as plain data (what, when, who, its star). The AI may add one line of flavour, and the entry reads complete without it.</li>
+    <li><b>Many low entries</b> (1★ and 2★) can fold into one line a season, so the list stays readable.</li>
+  </ul>
+</section>
+
+<section id="rimworld">
+  <h2>RimWorld's system, the starting point</h2>
+  <div class="grid">
+    <div class="card"><b>Opinion</b><span>One pawn's view of another, −100 to +100, and one-sided: A can like B while B dislikes A. Rival below −20, friend above +20. It is a sum: looks (±40 at most), traits, family (+10 to +30), partners (lover +35), and memory thoughts that expire after some days.</span></div>
+    <div class="card"><b>Interactions</b><span>Chitchat (+0.66 each, +10 at most), deep talk (+15 for 20 days), kind words, slights (−5), insults (−15). Insults get likelier as opinion falls, so dislike spirals into rivalry. An insult starts a fist fight 4% of the time.</span></div>
+    <div class="card"><b>Romance</b><span>An attempt at most every 12 days, needing the target's opinion; the initiator's looks matter (×0.3 to ×2.3). Lovers, then fiancés, then a wedding (+40 mood for 30 days). Breakups, affairs (−70 opinion) and divorce.</span></div>
+    <div class="card"><b>Mood from others</b><span>Grief for the dead by closeness: a child or spouse −20, a friend −10, any colonist −3, a rival's death +10. A loved one sold −10 for 120 days.</span></div>
+    <div class="card"><b>Traits</b><span>Kind (never insults), Abrasive (insults x2.3), Psychopath (no opinion from talk), Bloodlust (fights x4), Recluse (happier alone).</span></div>
+    <div class="card"><b>What players think</b><span>They love the drama: grief, rivals' fights, weddings, couples worth protecting. They hate the romance spam ("turned down 45 times"; a bride "rebuffing 5 men on her wedding day"), long grief spirals, and how little they control.</span></div>
+  </div>
+</section>
+
+<section id="others">
+  <h2>Other games, for contrast</h2>
+  <ul>
+    <li><b>Crusader Kings 3:</b> named relations at opinion thresholds (friend about +60, rival −60, nemesis), each with a reason and a date. Memories log key events and events read them back. Stress comes from acting against one's traits.</li>
+    <li><b>Dwarf Fortress:</b> each dwarf keeps 8 short-term memory slots for the year's strongest feelings. The strongest move to 8 long-term slots and keep coming back, and reliving them can change the dwarf's personality. Friendships and grudges grow from repeated talks.</li>
+    <li><b>Battle Brothers:</b> no relations between brothers; the drama comes from the company's fights and losses.</li>
+  </ul>
+</section>
+
+<section id="ours">
+  <h2>Shaping it for us</h2>
+  <p>Where our game differs from RimWorld, and what that suggests:</p>
+  <div class="scroll"><table>
+    <thead><tr><th>RimWorld</th><th>Our game</th><th>So</th></tr></thead>
+    <tbody>
+      <tr><td>Real time, many small interactions a day</td><td>One week a turn</td><td>Opinion moves on the week's shared moments, not on chatter: who went on a quest together, who saved whom, who works the same building or shares a room, who comments on whom in the dialogue. At most one or two relationship moments a week, which avoids the romance spam.</td></tr>
+      <tr><td>Death and grief</td><td>No death (D-1112)</td><td>Concern in place of grief: a friend badly injured, a friend dismissed or leaving, a friend sold as a captive.</td></tr>
+      <tr><td>Mood from relationships</td><td>Memories never feed Morale</td><td>Open: whether relationships themselves touch Morale, or act only through the squad and the story.</td></tr>
+      <tr><td>Social skill</td><td>Negotiation, Leadership, Intimidation exist</td><td>These can steer relationships: Leadership calms rivals in a squad, Intimidation keeps captives in line.</td></tr>
+      <tr><td>Romance by chance</td><td>Hot but SFW art and adult mercs</td><td>Romance can exist, shown tastefully, and the player can steer it: encourage, forbid, or let it be.</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Ideas for what a relationship does</h3>
+  <ul>
+    <li><b>Squad pairs:</b> friends in one squad fight better (a covering hit, a heal aimed at the friend first). Rivals in one squad fight worse, or compete, which might help.</li>
+    <li><b>Work pairs:</b> friends in one building work a little better; rivals argue.</li>
+    <li><b>Leaving together:</b> a merc whose close friend is dismissed may leave too, or be angry.</li>
+    <li><b>Story:</b> the week's dialogue and comments name friends and rivals, and the memory ledger shows shared entries.</li>
+    <li><b>Factions:</b> a merc of a race whose faction the company angers is uneasy. A merc with kin in a faction opens its door.</li>
+    <li><b>Captives and thralls:</b> a merc may know a captive (an old comrade, a rival). Open: how far relationships reach the thralls.</li>
+  </ul>
+</section>
+
+<section id="questions">
+  <h2>Open questions</h2>
+  <ul>
+    <li>What relationship kinds exist: friend, rival, lover, partner, family, mentor and student (the Training Ground's lessons)?</li>
+    <li>Does a relationship change numbers (squad, work, Morale), or only the story and the choices?</li>
+    <li>How much the player controls: matchmaking, keeping rivals apart, forbidding romance?</li>
+    <li>Do recruits arrive with relationships (siblings, an old comrade already in the company)?</li>
+    <li>Memory stars: are the first readings above right? Do memories fade, as in Dwarf Fortress, or stay forever?</li>
+  </ul>
+</section>
+
+<section id="pool" class="pool">
+  <h2>Idea dump</h2>
+  <p class="note">New ideas land here first, dated, then move up once settled.</p>
+  <ul>
+    <li><span class="d">2026-11-25</span>Page started from D-1103 points 334, 336 and 337, with the RimWorld research sweep.</li>
+  </ul>
+</section>
+
+<footer>Source: <code>docs/design/relationships.artifact.html</code>. Linked from <code>docs/README.md</code>. Reference: <code>docs/reference/rimworld-social-factions-map.md</code>. Related: Factions, Events, World Map, the Final Game Blueprint.</footer>
+
+</div>

@@ -350,6 +350,8 @@ The designer, verbatim: "memories is a good idea. putting them into morale is no
 - **The chronicle** is the company's view of the same records, not a second system.
 - **The full system,** with mercs recalling memories in dialogue, is complicated and likely after 1.0.
 
+**2026-11-25 (D-1103 point 337), the simple form:** "no need to make dedicarted artirfact for memories/chronicle yet. i think a simple one will do, one whose SOLE purpose is for player to reminsince. so its list of events / thinsg, each with a star denoting on how memorable it is. for example, a 5* recdruit is a 5* event, etc." So the first version is a list of what happened, each entry with a memorability star (a 5★ recruit is a 5★ memory), shown for reminiscing only. Its notes sit on the Relationships page.
+
 ## FT-039 — An ending
 
 **Status:** wanted; the simple form any time · **Reported:** 2026-11-25 (D-1103 point 336)

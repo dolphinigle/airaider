@@ -1,0 +1,206 @@
+<title>Factions and Standing</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column under a status header; each page an idea pool with decided points first, then the starting point, then ideas and questions. */
+:root {
+  --bg: #f2f3ef; --surface: #ffffff; --ink: #1e2327; --muted: #5b646b; --line: #d6dad5;
+  --accent: #2f5d7c; --accent-soft: #e2ebf1; --brass: #8a6a1f; --brass-soft: #f3ecd9;
+  --ok: #2e6b45; --ok-soft: #e2efe6; --no: #8f3a32; --no-soft: #f4e3e0;
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #15191c; --surface: #1d2226; --ink: #e6e9e7; --muted: #9aa3a9; --line: #343b40;
+  --accent: #8cb8d6; --accent-soft: #1f3241; --brass: #d8b763; --brass-soft: #362d17;
+  --ok: #82c79b; --ok-soft: #1c3325; --no: #e39a90; --no-soft: #3a2220; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #15191c; --surface: #1d2226; --ink: #e6e9e7; --muted: #9aa3a9; --line: #343b40;
+  --accent: #8cb8d6; --accent-soft: #1f3241; --brass: #d8b763; --brass-soft: #362d17;
+  --ok: #82c79b; --ok-soft: #1c3325; --no: #e39a90; --no-soft: #3a2220; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font: 400 16px/1.6 var(--body); }
+.wrap { max-width: 900px; margin: 0 auto; padding-block: 40px 80px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 44px; }
+header.top { display: grid; gap: 12px; border-bottom: 2px solid var(--ink); padding-bottom: 24px; }
+.eyebrow { font: 500 12px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--brass); }
+h1 { font: 800 clamp(32px, 5vw, 46px)/1.05 var(--display); margin: 0; text-wrap: balance; }
+.lede { font-size: 18px; margin: 0; max-width: 66ch; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font: 500 12px/1 var(--mono); padding: 6px 9px; border: 1px solid var(--line); border-radius: 3px; background: var(--surface); color: var(--muted); }
+.chip b { color: var(--ink); font-weight: 500; }
+nav.jump { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; }
+nav.jump a { color: var(--accent); }
+section { display: grid; gap: 14px; scroll-margin-top: 20px; }
+h2 { font: 700 26px/1.15 var(--display); margin: 0; text-wrap: balance; }
+h3 { font: 700 17px/1.3 var(--display); margin: 8px 0 0; }
+p, li { max-width: 70ch; }
+p { margin: 0; }
+ul, ol { margin: 0; padding-left: 22px; display: grid; gap: 6px; }
+code { font: 400 .88em/1.4 var(--mono); background: var(--accent-soft); padding: 1px 5px; border-radius: 3px; overflow-wrap: anywhere; }
+blockquote { margin: 0; padding: 12px 16px; border-left: 3px solid var(--brass); background: var(--brass-soft); font-style: italic; max-width: 70ch; }
+blockquote cite { display: block; font: 500 12px/1.4 var(--mono); font-style: normal; color: var(--muted); margin-top: 6px; }
+.decided { border: 1px solid var(--ok); background: var(--ok-soft); border-radius: 4px; padding: 14px 18px; display: grid; gap: 8px; }
+.decided h2 { font-size: 20px; color: var(--ok); }
+.scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 14.5px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid var(--line); }
+th { font: 600 12px/1.3 var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--muted); background: var(--bg); }
+tr:last-child td { border-bottom: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; }
+.card { border: 1px solid var(--line); background: var(--surface); border-radius: 4px; padding: 14px 16px; display: grid; gap: 6px; align-content: start; min-width: 0; }
+.card b { font: 700 15.5px/1.3 var(--display); }
+.card span { font-size: 14.5px; color: var(--muted); }
+.tag { display: inline-block; font: 500 11px/1 var(--mono); padding: 4px 6px; border-radius: 3px; white-space: nowrap; background: var(--accent-soft); color: var(--accent); }
+.tag.no { background: var(--no-soft); color: var(--no); }
+.tag.ok { background: var(--ok-soft); color: var(--ok); }
+.note { font-size: 14px; color: var(--muted); }
+.pool { border: 1px dashed var(--muted); border-radius: 4px; padding: 14px 18px; display: grid; gap: 8px; background: var(--surface); }
+.pool li .d { font: 500 12px/1 var(--mono); color: var(--muted); margin-right: 6px; }
+a { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px; color: var(--muted); }
+</style>
+<div class="wrap">
+<header class="top">
+  <div class="eyebrow">airaider · core page · idea pool</div>
+  <h1>Factions</h1>
+  <p class="lede">The peoples and powers around the company. Each one deals its own special quests, requests and events, and is known for one kind of reward. The starting set is one faction per race, plus a few hostile ones.</p>
+  <div class="meta">
+    <span class="chip">Status <b>not designed; in v5 with relationships</b></span>
+    <span class="chip">Records <b>FT-006 · D-0376, D-1103 points 203, 334, 336, 337</b></span>
+    <span class="chip">Reference <b>docs/reference/rimworld-social-factions-map.md</b></span>
+  </div>
+  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#roster">The starting roster</a><a href="#weird">Special quests</a><a href="#standing">Standing</a><a href="#rimworld">RimWorld's factions</a><a href="#bb">Battle Brothers</a><a href="#ties">Ties</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
+</header>
+
+<section id="decided" class="decided">
+  <h2>Decided by the designer</h2>
+  <blockquote>"(2) FACTIONS -- again starting point is probably rimworld. pls note some key ideas, where factions can give special quests/requests, and each faction has a reward specialization (eg some grant great captives, some great recruits, etc). Starting point is one faction per race, and a few hostile factions."<cite>the designer, 2026-11-25 (D-1103 point 337)</cite></blockquote>
+  <blockquote>"its effect is adding special quests / requests / events. special quest for example can have a special mod that halve all damage, but quadruples damage by a certain non combat skill (eg negotation), and other similarly "weird" mods."<cite>the designer, 2026-11-25 (D-1103 point 336)</cite></blockquote>
+  <ul>
+    <li><b>RimWorld is the starting point.</b> Factions are built with relationships, in v5 (point 334).</li>
+    <li><b>A faction's effect is special quests, requests and events,</b> including quests with "weird" mods.</li>
+    <li><b>Each faction has a reward specialization:</b> one grants great captives, another great recruits.</li>
+    <li><b>The starting set:</b> one faction per race, plus a few hostile factions.</li>
+    <li><b>Each faction has a home base on the world map</b> (point 337).</li>
+    <li><b>The art stays faction-free</b> (point 203): a faction shows as banners and marks drawn by code, or as faction-run enemies.</li>
+  </ul>
+</section>
+
+<section id="roster">
+  <h2>The starting roster</h2>
+  <p>Nine races today, so nine race factions. The specializations below are first readings for the designer to change; each uses a reward the loot table already deals.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Faction</th><th>Race</th><th>Reward specialization (draft)</th><th>Flavour</th></tr></thead>
+    <tbody>
+      <tr><td>The northern holds</td><td>Northerners</td><td>Great recruits (fighters)</td><td>Hard folk of the frozen north; sell their sons and daughters' swords</td></tr>
+      <tr><td>The western league</td><td>Westerners</td><td>Gold and better Market prices</td><td>Merchant cities and guilds</td></tr>
+      <tr><td>The eastern courts</td><td>Easterners</td><td>Consumables (Skill XP, raises)</td><td>Scholars and alchemists</td></tr>
+      <tr><td>The southern clans</td><td>Southerners</td><td>Goods, including rare ones</td><td>Farmers and caravaners of the warm south</td></tr>
+      <tr><td>The wolfkin packs</td><td>Wolfkin</td><td>Battle items and quest boons</td><td>Hunters who pay in the tools of the hunt</td></tr>
+      <tr><td>The catfolk bazaar</td><td>Catfolk</td><td>Relics</td><td>Treasure hunters and fences</td></tr>
+      <tr><td>The elven circles</td><td>Elves</td><td>Research and Prestige</td><td>Old lore and old names that lend standing</td></tr>
+      <tr><td>The dragonkin hoards</td><td>Dragonkin</td><td>Materials (relic stuff)</td><td>Hoarders of rare stones and metals</td></tr>
+      <tr><td>The orc warbands</td><td>Orcs</td><td>Great captives</td><td>Raiders who trade in prisoners</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Hostile factions</h3>
+  <p>A few, drawn from today's enemy types that already act like factions: <b>Bandits</b>, <b>Cultists</b>, the <b>Inquisitors</b> and a court of <b>Vampires</b>. Like RimWorld's pirates, they cannot be befriended. They send raids (Enemy at the Gates), hold camps on the map and are the targets of other factions' requests.</p>
+  <p>Monsters (Slimes, Insects, Plants, Beasts, Constructs and the like) are not factions, the same as RimWorld's insectoids: no standing and no leader.</p>
+  <p class="note">The orc race faction and the Greenskins foes are different groups. Greenskins can stay a hostile tribe, or become the orcs' outcasts.</p>
+</section>
+
+<section id="weird">
+  <h2>Special quests with weird mods</h2>
+  <p>A faction's special quest bends the fight's rules, so a different merc becomes the right pick. That is the meaningful board choice the quest design has been missing. The designer's example, with more in the same spirit (drafts):</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Mod</th><th>Rule</th><th>Who it calls for</th></tr></thead>
+    <tbody>
+      <tr><td>A war of words</td><td>All damage halved; Negotiation deals x4 damage (the designer's example)</td><td>Talkers</td></tr>
+      <tr><td>Under the banner</td><td>Leadership's holder's allies hit x2; the squad loses if that merc falls</td><td>A leader</td></tr>
+      <tr><td>Hold them by fear</td><td>Foes flee at half HP; Intimidation deals x3</td><td>Intimidators</td></tr>
+      <tr><td>The quiet job</td><td>The fight ends after a few rounds; Roguery deals x4</td><td>Rogues</td></tr>
+      <tr><td>The old tongue</td><td>Magic is blocked; Lore deals x3</td><td>Scholars</td></tr>
+      <tr><td>The wounded caravan</td><td>No healing except Doctor's, which heals x3</td><td>A doctor</td></tr>
+      <tr><td>Beast country</td><td>Beasts join the foes; Animal Handling turns one to your side</td><td>Handlers</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">This is the same mod system as today's quest mods. A special quest is a quest card with a faction's name on it and one of these mods.</p>
+</section>
+
+<section id="standing">
+  <h2>Standing</h2>
+  <p>RimWorld's goodwill shape fits: one number per faction, −100 to +100, with named bands. A draft:</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Band</th><th>Standing</th><th>What it gives</th></tr></thead>
+    <tbody>
+      <tr><td>Hostile</td><td>−100 to −50</td><td>Raids; their special quests stop; their race's recruits turn wary</td></tr>
+      <tr><td>Wary</td><td>−50 to 0</td><td>Few requests, poor terms</td></tr>
+      <tr><td>Neutral</td><td>0 to +40</td><td>Requests and special quests now and then</td></tr>
+      <tr><td>Friendly</td><td>+40 to +75</td><td>Better rewards in their specialization; their envoy and traders visit</td></tr>
+      <tr><td>Allied</td><td>+75 to +100</td><td>Their best quests, a favour to call on (a merc loan, an escort), their race more common at the Inn</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li><b>Raises standing:</b> their requests and special quests done, their captives returned, their rivals' quests won.</li>
+    <li><b>Lowers it:</b> their quests failed or ignored, their people taken captive or sold, working for their rivals.</li>
+    <li><b>Rivalries make the choice:</b> as in Battle Brothers, helping one faction can anger its rival. The board then asks whose side the company is on.</li>
+    <li><b>One pipeline:</b> every effect of standing is a modifier (the blueprint's modifier system), so the "why" lines show it.</li>
+  </ul>
+</section>
+
+<section id="rimworld">
+  <h2>RimWorld's factions, the starting point</h2>
+  <div class="grid">
+    <div class="card"><b>Kinds</b><span>Outlanders (civil or rough), tribes (gentle, fierce or savage), pirates (locked at −100), the Empire (Royalty), and monsters with no leader (mechanoids, insectoids). Up to 11 or 12 factions in a world.</span></div>
+    <div class="card"><b>Goodwill</b><span>−100 to +100. Hostile at ≤ −75 until it is back to 0; allied at ≥ +75 until it drops to 0. Goodwill drifts back toward a natural range (neutral kinds −50 to +50).</span></div>
+    <div class="card"><b>Moving it</b><span>Up: a prisoner returned +12, a request filled +12, a mutual enemy's base destroyed +20, gifts (about 2,000 silver for 0 to +40). Down: hitting their people, arresting a visitor (straight to −75), stripping the downed −40.</span></div>
+    <div class="card"><b>What they do</b><span>Hostile ones raid; neutral ones trade, visit and give quests; allies send gifts, caravans on call (15 to 19 goodwill) and military aid (31 goodwill, troops by drop pod).</span></div>
+    <div class="card"><b>The Empire's ladder</b><span>Honor buys titles from Freeholder to Archon (65 honor). Titles bring demands (throne rooms, no manual labour) and permits (troops, strikes, resource drops on 40- to 60-day cooldowns).</span></div>
+    <div class="card"><b>What players think</b><span>They like the Empire's titles, allies' help, buying peace and quest rewards. They find the world "dead": factions never fight each other or move borders, diplomacy is just gifts and trade, and the locked-hostile ones offer nothing.</span></div>
+  </div>
+</section>
+
+<section id="bb">
+  <h2>Battle Brothers, for contrast</h2>
+  <p>The closest game to ours. Every town and noble house holds a relation with the company. Contracts raise it, and hostile acts lower it. Helping one house can hurt its rival. Relation sets prices, contract terms and recruits, and whether a faction attacks on sight.</p>
+  <p>Noble houses own towns, compete, and make contracts out of their rivalries. Late crises (a noble war, a greenskin invasion, the undead rising) reshape the world. Contracts are haggled: pay up front or on completion, with a few rounds of haggling. Noble contracts need renown.</p>
+  <p class="note">What it suggests for us: rivalries between factions keep the world alive, which answers RimWorld's "dead world" complaint, and a world crisis can be a scenario's endgame.</p>
+</section>
+
+<section id="ties">
+  <h2>Ties to other systems</h2>
+  <div class="grid">
+    <div class="card"><b>World map</b><span>Home bases, lands tinted by code around them, hostile camps; standing can move borders.</span></div>
+    <div class="card"><b>Events</b><span>Envoys, traders, refugees of a people, raids from a hostile faction, a faction's crisis.</span></div>
+    <div class="card"><b>Relationships</b><span>A merc's people matter: their faction's standing touches the merc, and kin can open doors.</span></div>
+    <div class="card"><b>Recruits and captives</b><span>Standing tilts the Inn's race mix (a modifier); taking a people's members captive costs standing with them.</span></div>
+    <div class="card"><b>The Contracts Office</b><span>Requests come from named factions; the office's requests already exist and gain a sender.</span></div>
+    <div class="card"><b>Scenarios</b><span>A scenario picks its factions, their specializations and their rivalries.</span></div>
+  </div>
+</section>
+
+<section id="questions">
+  <h2>Open questions</h2>
+  <ul>
+    <li>Are the specializations above right, and is each faction's one specialty enough, or does each have a main and a side one?</li>
+    <li>Do factions fight each other on their own (moving borders, wars as events), or only through the company's choices?</li>
+    <li>Is there a title ladder per faction (like the Empire's), or does the company's Prestige stay the only ladder?</li>
+    <li>How many hostile factions, and are any of them redeemable (RimWorld's "rough" kind)?</li>
+    <li>Where do the special quests appear: the normal board with a faction badge, or a faction's own board?</li>
+  </ul>
+</section>
+
+<section id="pool" class="pool">
+  <h2>Idea dump</h2>
+  <p class="note">New ideas land here first, dated, then move up once settled.</p>
+  <ul>
+    <li><span class="d">2026-11-25</span>Page started from D-1103 points 336 and 337, with the RimWorld research sweep.</li>
+  </ul>
+</section>
+
+<footer>Source: <code>docs/design/factions.artifact.html</code>. Linked from <code>docs/README.md</code>. Reference: <code>docs/reference/rimworld-social-factions-map.md</code>. Related: Relationships, World Map, Events, the Final Game Blueprint.</footer>
+
+</div>
