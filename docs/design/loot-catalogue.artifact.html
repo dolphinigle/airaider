@@ -1,0 +1,281 @@
+<title>Loot Catalogue</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,750&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a ledger. A header with the six concepts, the odds, then one catalogue table filtered by kind; status marks on every number. */
+:root {
+  --bg: #f4f5f8; --surface: #ffffff; --fg: #1b1e27; --muted: #5d6474; --line: #dfe2ea;
+  --accent: #a9761c; --accent-soft: #f3e8d2;
+  --st-designer: #2f6f4f; --st-claude: #7a5a14; --st-open: #9b2c3c;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --r0: #6b7079; --r1: #5f7d5a; --r2: #2f8a3e; --r3: #1d8780; --r4: #2c68bd; --r5: #4a50bd;
+  --r6: #7a41b8; --r7: #a3459f; --r8: #c06a12; --r9: #cc4b1c; --r10: #b81f37; --r11: #8c1240; --r12: #1b1e27; --r12fg: #ffffff;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12141a; --surface: #1a1d25; --fg: #e8eaf0; --muted: #9aa1b2; --line: #2b2f3a;
+  --accent: #e0aa4c; --accent-soft: #3a2f1b;
+  --st-designer: #6fc89a; --st-claude: #e0b85c; --st-open: #f08592;
+  --r0: #7c818b; --r1: #6f8f69; --r2: #3c9d4b; --r3: #28a096; --r4: #3d7fd6; --r5: #6168d6;
+  --r6: #9259d1; --r7: #bd5cb8; --r8: #d97f22; --r9: #e0612f; --r10: #d23a50; --r11: #b02a5c; --r12: #f2f3f7; --r12fg: #12141a;
+  color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #12141a; --surface: #1a1d25; --fg: #e8eaf0; --muted: #9aa1b2; --line: #2b2f3a;
+  --accent: #e0aa4c; --accent-soft: #3a2f1b;
+  --st-designer: #6fc89a; --st-claude: #e0b85c; --st-open: #f08592;
+  --r0: #7c818b; --r1: #6f8f69; --r2: #3c9d4b; --r3: #28a096; --r4: #3d7fd6; --r5: #6168d6;
+  --r6: #9259d1; --r7: #bd5cb8; --r8: #d97f22; --r9: #e0612f; --r10: #d23a50; --r11: #b02a5c; --r12: #f2f3f7; --r12fg: #12141a;
+  color-scheme: dark }
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.55; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-block: 32px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 40px; }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; letter-spacing: -0.01em; }
+h1 { font-size: 2.3rem; font-weight: 750; }
+h2 { font-size: 1.45rem; font-weight: 750; }
+h3 { font-size: 1.05rem; font-weight: 600; }
+p { margin: 0; max-width: 68ch; }
+.lede { color: var(--muted); }
+header { display: grid; gap: 12px; }
+.eyebrow { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+section { display: grid; gap: 16px; }
+.concepts { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.concept { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: grid; gap: 6px; align-content: start; min-width: 0; }
+.concept h3 { color: var(--accent); }
+.concept p { font-size: 0.9rem; color: var(--fg); }
+.scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-family: var(--mono); font-weight: 500; font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); background: var(--bg); position: sticky; top: 0; }
+tr:last-child td { border-bottom: 0; }
+td.num, th.num { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.chip { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 0.75rem; font-weight: 600; color: #fff; white-space: nowrap; }
+.r12 { background: var(--r12); color: var(--r12fg); }
+.star { font-family: var(--mono); white-space: nowrap; color: var(--accent); font-weight: 500; }
+.st { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.04em; text-transform: uppercase; white-space: nowrap; }
+.st.d { color: var(--st-designer); } .st.c { color: var(--st-claude); } .st.o { color: var(--st-open); }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 0.85rem; color: var(--muted); }
+.legend span { display: inline-flex; gap: 6px; align-items: baseline; }
+.tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.tabs button { font: 500 0.85rem var(--body); padding: 6px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); cursor: pointer; }
+.tabs button[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--fg); }
+.tabs button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.note { font-size: 0.85rem; color: var(--muted); }
+.kindnote { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; display: grid; gap: 6px; font-size: 0.9rem; }
+.kindnote b { font-weight: 600; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 760px) { .pair { grid-template-columns: 1fr; } h1 { font-size: 1.8rem; } }
+.outside { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.outside div { border: 1px dashed var(--line); border-radius: 8px; padding: 12px 14px; font-size: 0.88rem; display: grid; gap: 4px; }
+.open li { margin-bottom: 6px; }
+.open { margin: 0; padding-left: 20px; max-width: 75ch; }
+.bar { display: inline-block; height: 8px; border-radius: 4px; vertical-align: middle; margin-right: 6px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Loot and values rework · D-1088 to D-1098</div>
+    <h1>Loot Catalogue</h1>
+    <p class="lede">Everything a loot pull can give, gold included (gold is Common loot), with its star, its rarity, its value and what it does. Every number carries who set it: <span class="st d">designer</span>, <span class="st c">Claude's</span> (a reading or proposal you can change), or <span class="st o">open</span>. Nothing on this page past the item removals is built yet.</p>
+    <p class="lede"><b>New (FT-035, D-1103 point 320):</b> the <b>best-skill raise</b>, +½★ to a unit's highest skill, sits half a rarity tier below the specific raise: 2½★ at Rare up to 5★ at Legendary+ (bold in the Raise a skill row below, and in the catalogue's Items tab). It also comes on the Prestige ladder, one of each star, beside the generic raises. Being built now.</p>
+  </header>
+
+  <section aria-labelledby="concepts">
+    <h2 id="concepts">The six concepts</h2>
+    <div class="concepts">
+      <div class="concept"><h3>Star</h3><p>A thing's grade, its power. On an item it sets the item's level, and so its value. Separate from rarity (D-1097 point 21).</p></div>
+      <div class="concept"><h3>Rarity</h3><p>How often a thing drops, on one ladder of 13 tiers, Common to Mythic++. Everything loot gives has one; gold is Common (D-1097 point 16, D-1098 point 26).</p></div>
+      <div class="concept"><h3>Value</h3><p>The gold a thing is worth; loot is counted in it. An item's value is the easy quest's whole reward at its level (D-1097 point 8).</p></div>
+      <div class="concept"><h3>Budget</h3><p>What a source hands the loot engine. Quests and requests pay half their reward in gold and give the other half as the budget (D-1097 point 14).</p></div>
+      <div class="concept"><h3>Loot</h3><p>Fills a budget: draws a rarity, then a thing of that rarity that fits what is left, until the pull ends. It takes only a budget, no level (D-1098 point 2).</p></div>
+      <div class="concept"><h3>Lootbox</h3><p>A pre-rolled box that can hold anything, with a star that raises the rarity inside. Designed after loot.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="odds">
+    <h2 id="odds">Rarity odds a draw</h2>
+    <p class="note">The difficulty caps the top word, then its increased rarity multiplies every word above Common, Common takes the rest of 100%, and any word that falls below the next is averaged with it. The base odds are fitted so +50%, +200% and +800% are exactly where the lower words even out, Legendary is fitted to 1% on hard, and Mythic++ is 0.0005% in the base (inside Mythic's 0.0164%) (D-1098 points 3 to 15, <span class="st d">designer</span>; the fit derived). Requests use the same rows.</p>
+    <div class="scroll"><table id="oddsTable"></table></div>
+  </section>
+
+  <section aria-labelledby="core">
+    <h2 id="core">The loot table</h2>
+    <p class="note">A draw first rolls a rarity (the odds above), then a row among those that give something at that rarity, by the row's weight. Each row is one self-contained loot type: the cell says what it gives at that rarity (its star, tier or form), and the row's own rule sets the amount. Where a cell holds several options, each is equally likely (D-1098 point 29). Loot assigns all the budget it is given (D-1098 point 32): each draw first multiplies the budget left by the ±10% variance; a row with no fixed value (gold, goods, a Material ticket, a lootbox) takes all of it and the pull ends; a thing with a fixed value takes its value and the pull goes on with the rest. A row's price multiplier is what a thing costs from the budget per gold of its value: at 0.8, 100 of budget buys 125 worth of goods (points 33 and 35). All the multipliers are the designer's (D-1098 point 36): goods 0.8, lootboxes 0.9, everything else 1.0. What a row takes from the budget lives here, not on the thing (D-1098 points 18 to 20 and 27, <span class="st d">designer</span>). The rows are <span class="st c">Claude's</span>; the weights and the amounts marked open are still to set.</p>
+    <div class="scroll"><table id="lootTable"></table></div>
+    <div class="scroll"><table id="rowRules"></table></div>
+  </section>
+
+  <section aria-labelledby="catalogue">
+    <h2 id="catalogue">The catalogue</h2>
+    <div class="tabs" role="group" aria-label="Kind of loot" id="tabs"></div>
+    <div class="kindnote" id="kindNote"></div>
+    <div class="scroll"><table id="catTable"></table></div>
+  </section>
+
+  <section aria-labelledby="outside">
+    <h2 id="outside">Not in loot</h2>
+    <div class="outside">
+      <div><h3>Relics</h3><span>Never a drop. A relic comes only from the Prestige ladder's first relic prize; later relic prizes give Material tickets (D-1097 point 3).</span></div>
+      <div><h3>Battle items</h3><span>Goods made at the Arsenal, never a drop (D-1092).</span></div>
+      <div><h3>The Prestige ladder and events</h3><span>Outside the loot: the ladder is a bonus, and events get their own rebalance later (D-1097 points 4 and 5).</span></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="openq">
+    <h2 id="openq">Still open</h2>
+    <ol class="open">
+      <li>Does loot drop recruit and captive tickets, or only Material tickets?</li>
+      <li>The Material Value bands' edges (soft-derived from quest rewards, set with the loot tables).</li>
+      <li>The rarity table itself: each thing's rarity. The items show D-0972's rarities until it is set.</li>
+      <li>The lootbox: its value swing, where boxes come from.</li>
+    </ol>
+  </section>
+</div>
+
+<script>
+const RARITY = ['Common','Common+','Uncommon','Uncommon+','Rare','Rare+','Epic','Epic+','Legendary','Legendary+','Mythic','Mythic+','Mythic++'];
+const chip = t => `<span class="chip ${t === 12 ? 'r12' : ''}" style="${t === 12 ? '' : `background:var(--r${t})`}">${RARITY[t]}</span>`;
+const st = s => s === 'd' ? '<span class="st d">designer</span>' : s === 'c' ? '<span class="st c">Claude\'s</span>' : '<span class="st o">open</span>';
+const stars = x => x == null ? '–' : (Math.floor(x) + (x % 1 ? '½' : '')) + '★';
+const gold = v => v == null ? '–' : v.toLocaleString('en-US');
+const C = 0, U = 2, R = 4, E = 6, L = 8, M = 10, MPP = 12;
+
+// The odds (D-1098 point 13): by word.
+const WORDS = [['Common', 0], ['Uncommon', 2], ['Rare', 4], ['Epic', 6], ['Legendary', 8], ['Mythic', 10]];
+const ODDS = [
+  ['Base', '–', 'none', [60.04, 26.82, 10.10, 2.69, 0.333, 0.0164]],
+  ['Easy', '+0%', 'Rare', [61.9, 27.7, 10.4, null, null, null]],
+  ['Medium', '+50%', 'Epic', [40.4, 40.4, 15.2, 4.0, null, null]],
+  ['Hard', '+200%', 'Legendary', [30.3, 30.3, 30.3, 8.1, 1.0, null]],
+  ['Nightmare', '+800%', 'Mythic', [24.2, 24.2, 24.2, 24.2, 3.0, 0.148]],
+];
+const pct = v => v == null ? '–' : (v < 1 ? v.toFixed(v < 0.1 ? 3 : 2) : v.toFixed(1)) + '%';
+document.getElementById('oddsTable').innerHTML =
+  `<thead><tr><th>Source</th><th class="num">Increased rarity</th><th>Cap</th>${WORDS.map(([w, t]) => `<th class="num">${chip(t)}</th>`).join('')}</tr></thead><tbody>` +
+  ODDS.map(([n, ir, cap, v]) => `<tr><td><b>${n}</b></td><td class="num">${ir}</td><td>${cap}</td>${v.map((x, i) => `<td class="num">${x == null ? '–' : `<span class="bar" style="width:${Math.max(2, Math.round(x * 0.6))}px;background:var(--r${WORDS[i][1]})"></span>${pct(x)}`}</td>`).join('')}</tr>`).join('') + '</tbody>';
+
+// Items: [name, star, rarity tier, level, value, effect, star/level status]
+const XP = 'Holds 5 × its level\'s value in XP, and its value is 5 × too, so 1 XP a gold. Its rarity is fixed by its form; when one is drawn, its star is the highest whose value fits the budget left.';
+const XP_MULT = 5; // D-1097 point 32: the XP and the value both x5 (Claude's starting number in the designer's 5 to 10)
+// The easy quest's whole reward by level (D-1097 point 8).
+const EASY = [0, 18, 35, 53, 72, 92, 113, 135, 165, 198, 235, 273, 473, 560, 654, 756, 865, 982, 1153, 1337, 1533, 1742];
+// A family: whole stars {star: [level, rarity tier]}; a half star sits between (D-1098 point 25): its level the rounded mean of its
+// neighbours' (Claude's), its rarity the "+" tier between (D-0973). half: an explicit half-star level where Claude set one.
+const FAMILIES = [
+  ['Raise a skill, specific', '+½★ to the named skill, up to the item\'s star; level and XP kept.', { 2.5: [11, R + 1], 3: [13, E], 4: [17, L], 5: [21, M] }, { 3.5: 15, 4.5: 19 }],
+  ['Raise a skill, volatile', '50% +½★ up to the item\'s star, 50% −½★ (never below the skill\'s minimum); a named skill or any.', { 2.5: [11, R + 1], 3: [13, E], 4: [17, L], 5: [21, M] }, { 3.5: 15, 4.5: 19 }],
+  ['Raise a skill, generic', '+½★ to a skill you pick, up to the item\'s star.', { 2.5: [13, E + 1], 3: [15, L], 4: [19, M], 5: [21, MPP] }, { 3.5: 17, 4.5: 21 }],
+  // FT-035 (D-1103 point 320, the designer: "half rarity below raise a skill specific"): new, being built
+  ['Raise a skill, best (new)', '+½★ to the unit\'s highest-starred skill (you pick on a tie), up to the item\'s star; half a rarity tier below the specific raise; also on the Prestige ladder, one of each star.', { 2.5: [11, R], 3: [13, R + 1], 4: [17, E + 1], 5: [21, L + 1] }, { 3.5: 15, 4.5: 19 }],
+  ['Add a skill, craft', 'Adds a random specific skill at Lv 1, its star from the item\'s up; for a unit with fewer than 3.', { 1: [16, R], 2: [17, E], 3: [18, L], 4: [20, M], 5: [21, MPP] }],
+  ['Add a skill, martial', 'Adds a random combat class at Lv 1 to a unit with none; it fights with it.', { 1: [16, R], 2: [17, E], 3: [18, L], 4: [20, M], 5: [21, MPP] }],
+  ['Add a skill, volatile', 'Adds a random skill and removes a random other starred skill.', { 2: [17, L], 3: [18, M], 4: [20, MPP] }],
+  ['Skill XP, specific', 'XP into the named skill (the star cap cuts it steeply past the cap). ' + XP, { 1: [1, U + 1], 2: [6, U + 1], 3: [11, U + 1], 4: [16, U + 1], 5: [21, U + 1] }],
+  ['Skill XP, random', 'XP into a random held skill. ' + XP, { 1: [1, U], 2: [4, U], 3: [9, U], 4: [14, U], 5: [19, U] }],
+  ['Skill XP, generic', 'XP into a skill you pick. ' + XP, { 1: [3, R], 2: [8, R], 3: [13, R], 4: [18, R], 5: [21, R] }],
+];
+const ITEMS = [];
+for (const [name, eff, whole, half = {}] of FAMILIES) {
+  const ks = Object.keys(whole).map(Number).sort((a, b) => a - b);
+  ks.forEach((k, idx) => {
+    const [lv, t] = whole[k];
+    const mult = name.startsWith('Skill XP') ? XP_MULT : 1;
+    ITEMS.push([name, k, t, lv, EASY[lv] * mult, idx === 0 ? eff : '', 'c']);
+    const nk = ks[idx + 1];
+    if (nk != null && nk - k === 1) {
+      const [lv2, t2] = whole[nk], hs = k + 0.5, hl = half[hs] ?? Math.round((lv + lv2) / 2);
+      ITEMS.push([name, hs, Math.round((t + t2) / 2), hl, EASY[hl] * mult, '', 'c']);
+    }
+  });
+}
+ITEMS.push(
+  ['Healing potion, one injury', 2, R, 6, 113, 'Heals one injury you pick.', 'c'],
+  ['Healing potion, all injuries', 3, E, 11, 273, 'Heals every injury of one unit.', 'c'],
+  ['Attribute trade', 3, E, 11, 273, '+1 to one attribute, −1 to another, leaning to even the unit out.', 'c'],
+  ['Reroll an attack', 3, E, 11, 273, 'Redoes an attack: a new move, mods at the skill\'s star odds, a new name.', 'c'],
+  ['Annul a skill', 4, E, 16, 865, 'Removes a random starred skill (never a common one).', 'd'],
+);
+const FLOORS = { 'Raise': 'designer: raises from Lv 11', 'Skill XP': 'designer: Skill XP from Lv 1', 'Add a skill': 'designer: Add a skill at Lv 16', 'Annul': 'designer: Lv 16' };
+
+const UNIT_VALUE = s => Math.round(10 + 22.5 * (s - 1));
+const KINDS = {
+  items: {
+    label: 'Items', note: `<p><b>Items</b> work on a unit (mercs, thralls and, for Skill XP, captives). A star sets the level, the level sets the value: the easy quest's whole reward there (<span class="st d">designer</span>, D-1097 point 8). The floors are the designer's: raises from Lv 11, Skill XP from Lv 1, Add a skill and Annul at Lv 16. The spreads, the form steps and the fixed stars of the starless items are <span class="st c">Claude's</span>. Every item with several stars comes in half stars too (D-1098 point 25, <span class="st d">designer</span>): a half star's level is the rounded mean of its neighbours' (<span class="st c">Claude's</span>), its rarity the "+" tier between. Rarity shows D-0972's until the rarity table is set.</p><p class="note">Cut (D-1097): the random raise, Exalt a ticket, the gender and race rerolls, the Tome of experience, and the planned ticket rerolls and Material items.</p>`,
+    head: ['Item', 'Star', 'Rarity', 'Level', 'Value (gold)', 'Effect', 'Star and level'],
+    rows: () => ITEMS.map(([n, s, t, lv, v, eff, k], i) => {
+      const first = i === 0 || ITEMS[i - 1][0] !== n;
+      return `<tr><td>${first ? `<b>${n}</b>` : `<span class="note">${n}</span>`}</td><td class="star">${stars(s)}</td><td>${chip(t)} <span class="st o">D-0972</span></td><td class="num">${lv}</td><td class="num">${gold(v)}</td><td>${eff || '<span class="note">as above</span>'}</td><td>${st(k)}</td></tr>`;
+    }).join(''),
+  },
+  material: {
+    label: 'Material tickets', note: `<p><b>Material tickets</b> open into a Material, rolled by the same formula as a recruit or captive ticket: its qualities and traits come from that roll; the Forge only gives it a shape (D-1096). Its rarity is its star nudged a whole tier (1★ Uncommon, 5★ Mythic); its value is the ticket's, set where it drops, shown as a Value quality in stars, each star a fixed gold band (5★ extremely rare).</p>`,
+    head: ['Ticket', 'Star', 'Rarity', 'Value', 'Effect', 'Status'],
+    rows: () => [1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5].map(s => `<tr><td><b>Material ticket</b></td><td class="star">${stars(s)}</td><td>${chip(Math.round((s - 1) * 2) + 2)} ${st('d')}</td><td>its Value band ${st('o')}</td><td>${s === 1 ? 'Opens into a Material of this star; forged into a relic of the Type you pick.' : '<span class="note">as above</span>'}</td><td>${st('d')} rarity = star + a tier (D-1098 point 24)</td></tr>`).join('') +
+      `<tr><td colspan="6" class="note">The Value bands' soft anchors (D-1096 §51): 1★ about a ticket's value at Lv 1, 2★ from Lv 6's, 3★ from Lv 11's, 4★ from Lv 16's, 5★ about a whole nightmare quest's reward at Lv 21 (6,382). The edges are set with the loot tables.</td></tr>`,
+  },
+  units: {
+    label: 'Recruit and captive tickets', note: `<p><b>Recruit and captive tickets</b> open into a unit at Lv 1 (every merc and captive starts there). Their value is the captive star line, a token: 10 + 22.5 × (star − 1) gold (D-1094), rounded to whole gold. Rarity follows the star, a half star a "+" tier, nudged up (<span class="st d">designer</span>, D-1098 point 22): a recruit ticket half a tier (1★ Common+, 5★ Legendary+), a captive ticket a whole tier (1★ Uncommon, 5★ Mythic). <span class="st o">Open:</span> whether loot drops them at all.</p>`,
+    head: ['Ticket', 'Star', 'Rarity', 'Value (gold)', 'Effect', 'Status'],
+    rows: () => [1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5].flatMap(s => ['Recruit ticket', 'Captive ticket'].map(n => `<tr><td><b>${n}</b></td><td class="star">${stars(s)}</td><td>${chip(Math.min(12, (s - 1) * 2 + (n === 'Recruit ticket' ? 1 : 2)))}</td><td class="num">${gold(UNIT_VALUE(s))}</td><td>${n === 'Recruit ticket' ? 'Opens into a recruit to hire.' : 'Opens into a captive for the pens.'}</td><td>${st('d')} value, rarity · ${st('o')} in loot?</td></tr>`)).join(''),
+  },
+  goods: {
+    label: 'Goods', note: `<p><b>Goods</b> come in whole units at their home value (the work to make them at 10 gold a WP), shown rounded to whole gold. Rarity by tier (<span class="st d">designer</span>, D-1098 point 16): T1 Common, T2 Common+, T3 Uncommon, T4 Uncommon+. Which goods a pull may give is set with the pools (today: the build materials of the tier, and any good up to the base's top tier + 1 for the War Room's lean).</p>`,
+    head: ['Good', 'Tier', 'Rarity', 'Value a unit (gold)'],
+    rows: () => GOODS.slice().sort((a, b) => a[1] - b[1] || a[2] - b[2] || a[0].localeCompare(b[0])).map(([n, t, v]) => `<tr><td>${n}</td><td class="star">T${t}</td><td>${chip(t - 1)}</td><td class="num">${Math.round(v).toLocaleString('en-US')}</td></tr>`).join(''),
+  },
+  box: {
+    label: 'Lootbox', note: `<p><b>Lootboxes</b> are designed after loot. Noted so far: a box is pre-rolled, can hold anything with its contents scaled to average its worth, and its value swings widely with jackpots (D-1092). Its star sets the increased rarity of what is inside, 1★ +0% to 5★ +5,000% (D-1098 point 8, <span class="st o">noted, not settled</span>). Not linear (the designer, point 21): Claude's curve multiplies (1 + increased rarity) by the same factor each half star, about ×1.63, from ×1 at 1★ to ×51 at 5★. It comes in half stars, and its rarity is its star nudged half a tier: 1★ Common+, 1½★ Uncommon, up to 5★ Legendary+ (<span class="st d">designer</span>, D-1098 points 17 and 23).</p>`,
+    head: ['Box', 'Star', 'Rarity', 'Contents\' increased rarity', 'Value'],
+    rows: () => [1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5].map(s => `<tr><td><b>Lootbox</b></td><td class="star">${stars(s)}</td><td>${chip(Math.round((s - 1) * 2) + 1)} ${st('d')}</td><td class="num">+${Math.round((Math.pow(51, (s - 1) / 4) - 1) * 100).toLocaleString('en-US')}% ${st('c')}</td><td>its worth ${st('o')}</td></tr>`).join(''),
+  },
+};
+const GOODS = [["vegetables",1,10],["grain",2,10],["flax",1,10],["fruit",2,10],["flowers",2,10],["milk",2,21],["wool",3,21],["honey",3,21],["meat",3,21],["fertilizer",3,10],["beasts",4,101.5],["hides",2,10],["herbs",1,10],["fish",2,10],["mushrooms",2,10],["wood",1,10],["water",1,10],["sand",3,10],["clay",3,10],["iron ore",3,10],["gems",4,40],["coal",2,10],["stone",2,10],["woodenware",2,21],["planks",2,21],["rope",2,21],["practice weapons",3,54.6],["games",2,32.6],["parchment",2,21],["salt",3,21],["pottery",3,21],["bombs",3,43.0],["linen",1,10.5],["leather",2,21],["basic clothes",2,32.6],["boots",2,54.6],["cloak",3,32.6],["gloves",3,54.6],["belts and clasps",3,87.7],["fine clothes",4,141.8],["fine boots",4,169.8],["iron",3,31.5],["steel",3,54.1],["jewelry",4,97.7],["iron tools",3,65.6],["steel tools",4,89.3],["glassware",3,31.5],["cages",3,65.6],["oil",2,21],["soap",2,43.0],["dye",4,43.0],["spirits",3,55.7],["fragrance",4,112.6],["liqueur",4,113.1],["ink",4,43.0],["bandages",2,32.6],["salve",2,43.0],["potion",3,112.6],["medicines",4,148.4],["poison",3,39.7],["tea",4,87.2],["meal",3,53.5],["feast",4,169.3],["roast",4,75.6],["bread",3,43.0],["cheese",3,54.6],["sweets",4,180.3],["juice",2,21],["beer",3,43.0],["wine",3,43.0],["gruel",2,31.5],["charms",3,43.0],["spirit essence",4,77.8],["magic scrolls",3,75.4],["lightning essence",4,76.7],["frost essence",4,139.2],["fire essence",4,79.5],["dark essence",4,81.1],["strong fertilizer",4,101.5]];
+
+// The loot table (D-1098 point 27): rows x the 13 rarity tiers; a cell is what the row gives at that tier.
+const half = (s0, nudge) => { const o = {}; for (let st = 1; st <= 5; st += 0.5) { const t = Math.round((st - 1) * 2) + nudge; if (t <= 12) o[t] = stars(st); } return o; };
+const fromStars = m => { const o = {}; for (const [st, t] of m) o[t] = (o[t] ? o[t] + ' · ' : '') + stars(st); return o; };
+const ROWS = [
+  ['Gold', { 0: 'gold', 1: 'gold' }, 'All the budget left; the pull ends.', '1.0'],
+  ['Goods', { 0: 'T1', 1: 'T2', 2: 'T3', 3: 'T4' }, 'All the budget left, in whole units of one good of the tier; the pull ends.', '0.8'],
+  ['Recruit ticket', half(1, 1), 'One ticket at that star, its value fixed by the star (10 to 100).', '1.0'],
+  ['Captive ticket', half(1, 2), 'One ticket at that star, its value fixed by the star (10 to 100).', '1.0'],
+  ['Material ticket', half(1, 2), 'All the budget left is its value (its Value band); the pull ends.', '1.0'],
+  ['Skill XP', { 2: 'random', 3: 'random · specific', 4: 'specific · generic', 5: 'generic' }, 'The form by the rarity; its star the highest whose value fits the budget left (D-1097 point 28).', '1.0'],
+  ['Raise a skill', (() => { const o = fromStars([[2.5, 5], [3, 6], [3.5, 7], [4, 8], [4.5, 9], [5, 10]]); const g = fromStars([[2.5, 7], [3, 8], [3.5, 9], [4, 10], [4.5, 11], [5, 12]]); for (const t in g) o[t] = (o[t] ? o[t] + ' spec/vol, ' : '') + g[t] + ' gen'; const b = fromStars([[2.5, 4], [3, 5], [3.5, 6], [4, 7], [4.5, 8], [5, 9]]); for (const t in b) o[t] = (o[t] ? o[t] + (o[t].endsWith('gen') ? ', ' : ' spec/vol, ') : '') + '<b>' + b[t] + ' best</b>'; return o; })(), 'One item at that star; specific or volatile (even odds), generic where it says so, and the new best-skill raise (bold, FT-035) half a tier below the specific.', '1.0'],
+  ['Add a skill', (() => { const o = fromStars([[1, 4], [1.5, 5], [2, 6], [2.5, 7], [3, 8], [3.5, 9], [4, 10], [4.5, 11], [5, 12]]); const v = fromStars([[2, 8], [2.5, 9], [3, 10], [3.5, 11], [4, 12]]); for (const t in v) o[t] = o[t] + ' craft/martial, ' + v[t] + ' volatile'; return o; })(), 'One item at that star; craft or martial (even odds), or volatile where it says so.', '1.0'],
+  ['Healing potion', { 4: 'one injury', 5: 'one injury', 6: 'all injuries', 7: 'all injuries' }, 'One potion.', '1.0'],
+  ['Attribute trade', { 6: '3★', 7: '3★' }, 'One item.', '1.0'],
+  ['Reroll an attack', { 6: '3★', 7: '3★' }, 'One item.', '1.0'],
+  ['Annul a skill', { 6: '4★', 7: '4★' }, 'One item.', '1.0'],
+  ['Lootbox', half(1, 1), 'All the budget left is its worth; the pull ends.', '0.9'],
+];
+document.getElementById('lootTable').innerHTML = `<thead><tr><th>Row</th>${RARITY.map((_, t) => `<th class="num">${chip(t)}</th>`).join('')}</tr></thead><tbody>` +
+  ROWS.map(([n, cells]) => `<tr><td><b>${n}</b></td>${RARITY.map((_, t) => `<td class="num">${cells[t] ? `<span class="star">${cells[t]}</span>` : ''}</td>`).join('')}</tr>`).join('') + '</tbody>';
+const REQ = {
+  'Gold': 'Always.',
+  'Goods': 'A good of tier T drops once the base\'s highest building tier is T − 1 or more (today\'s rule): T1 and T2 from the start.',
+  'Recruit ticket': 'Always.',
+  'Captive ticket': 'Once the Prison stands (the pens); before, the row is skipped.',
+  'Material ticket': 'Once the Forge stands.',
+  'Skill XP': 'Once the Warehouse stands (the Inventory; D-1092\'s items from T2).',
+  'Raise a skill': 'Once the Warehouse stands.', 'Add a skill': 'Once the Warehouse stands.', 'Healing potion': 'Once the Warehouse stands.',
+  'Attribute trade': 'Once the Warehouse stands.', 'Reroll an attack': 'Once the Warehouse stands.', 'Annul a skill': 'Once the Warehouse stands.',
+  'Lootbox': 'Once the Warehouse stands.',
+};
+document.getElementById('rowRules').innerHTML = `<thead><tr><th>Row</th><th>Drops from <span class="st c">Claude's</span></th><th>Its amount</th><th class="num">Price multiplier</th><th class="num">Weight</th></tr></thead><tbody>` +
+  ROWS.map(([n, , amt, take]) => `<tr><td><b>${n}</b></td><td>${REQ[n]}</td><td>${amt}</td><td class="num">${take}</td><td class="num">${({ 'Recruit ticket': '0.5', 'Captive ticket': '0.3', 'Material ticket': '0.2' })[n] ?? '1'} <span class="st d">for now</span></td></tr>`).join('') + '</tbody>';
+
+const ORDER = ['items', 'material', 'units', 'goods', 'box'];
+let current = 'items';
+try { const h = location.hash.slice(1); if (ORDER.includes(h)) current = h; } catch (e) {}
+function render() {
+  document.getElementById('tabs').innerHTML = ORDER.map(k => `<button type="button" id="tab-${k}" aria-pressed="${k === current}" data-k="${k}">${KINDS[k].label}</button>`).join('');
+  const K = KINDS[current];
+  document.getElementById('kindNote').innerHTML = K.note;
+  document.getElementById('catTable').innerHTML = `<thead><tr>${K.head.map((h, i) => `<th class="${/Value|Level|Contents|Takes/.test(h) ? 'num' : ''}">${h}</th>`).join('')}</tr></thead><tbody>${K.rows()}</tbody>`;
+}
+document.getElementById('tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; current = b.dataset.k; try { history.replaceState(null, '', '#' + current); } catch (err) {} render(); });
+window.addEventListener('hashchange', () => { const h = location.hash.slice(1); if (ORDER.includes(h)) { current = h; render(); } });
+render();
+</script>
