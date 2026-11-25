@@ -546,3 +546,12 @@ Questions put to the designer: (1) mods onto foes as rule species? (2) a boss ru
     - **Attention** (raids and demands that grow with the company) belongs to events; it is noted on the Events page.
 
 346. **Factions' wars and crises are long-lasting events.** On Claude's point-345 leans for the faction system (wars as states, leaders, land, alliances, temper, strength), the designer, verbatim: "(1) these are basically long lasting EVENTS -- pls put in events todo. for example, can say something: "in three weeks, kingdom A and B likely go to war. effect: food prices increase because B is a food producer, some new quests, etc)". So they are noted as FT-041 and on the Events page: forecast ahead, with their effects as data (prices by what a faction produces, new quests). They are designed with the events, last.
+
+347. **The faction system kept small: no leaders, land, strength, crisis or past; alliances are rivalries' other side; temper becomes leans.** On Claude's point-345 leans, the designer, verbatim: "leaders is probably overcoding for now. land overcoding. alliances is basically same system with rivalries. my question is whether they are using the same mechanic as relationship between mercs or not. probably a bit different?. temper should be changed to leans, what a faction leans on. strength probably bad idea. world crisis bad, overcoding for now. past bad but AI should write flavor texts for the factions for sure." So:
+    - **Cut for now:** leaders, land that changes, strength, a world crisis, a generated past.
+    - **Alliances and rivalries are one system:** a relation between two factions, friendly or hostile.
+    - **Temper is renamed leans:** what a faction leans on.
+    - **The AI writes the factions' flavour text.**
+    - **Open (the designer's question):** do the factions' relations use the same mechanic as the mercs' relationships? The designer: "probably a bit different". Claude's answer is on the Factions page.
+
+348. **Faction leaders are a todo: they need an NPC unit kind.** The designer, verbatim: "leader is defo a todo. it requires a NPC mechanic which we dont have yet. i.e., now unit is either merc, thrall, or captive. this adds a new one NPC. so difficult and a new system". Noted as FT-042.

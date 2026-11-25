@@ -376,3 +376,9 @@ Today the 20 enemy types with a pair (all but Bandits and Unknown) cover each or
 The designer, verbatim, on the faction system's leans (wars between factions as states, leaders, and so on): "these are basically long lasting EVENTS -- pls put in events todo. for example, can say something: "in three weeks, kingdom A and B likely go to war. effect: food prices increase because B is a food producer, some new quests, etc)".
 
 So a faction's war, crisis, feast or change of leader is a long-lasting event. It is forecast ahead ("in three weeks, A and B likely go to war"), and it states its effects as data: prices move because of what a faction produces, new quests appear, and so on. This ties to the forecasts and calendar (FT-023) and to world news (the Factions page). Each faction then needs what it produces, so a war or crisis can move that market. The options and Claude's leans are on the Factions page, in "The faction system".
+
+## FT-042 — Faction leaders, and the NPC unit kind they need
+
+**Status:** todo, a new system; not in v5's factions · **Reported:** 2026-11-25 (D-1103 points 347, 348)
+
+The designer, verbatim: "leader is defo a todo. it requires a NPC mechanic which we dont have yet. i.e., now unit is either merc, thrall, or captive. this adds a new one NPC. so difficult and a new system". So a faction's named leader waits for a fourth kind of unit, the NPC, beside mercs, thralls and captives. The research behind it: Songs of Syx's rulers with traits and heirs; Kenshi's, CK3's and Bannerlord's leaders whose fate changes their faction; Shadow of Mordor's Nemesis (docs/reference/world-alive-factions-games.md). An NPC could later also serve envoys, guests and the like.

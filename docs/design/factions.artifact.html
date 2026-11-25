@@ -100,6 +100,12 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <li><b>Rivalries are in.</b></li>
     <li><b>Attention belongs to events</b> (noted on the Events page).</li>
   </ul>
+  <blockquote>"leaders is probably overcoding for now. land overcoding. alliances is basically same system with rivalries. my question is whether they are using the same mechanic as relationship between mercs or not. probably a bit different?. temper should be changed to leans, what a faction leans on. strength probably bad idea. world crisis bad, overcoding for now. past bad but AI should write flavor texts for the factions for sure."<cite>the designer, 2026-11-25 (D-1103 point 347)</cite></blockquote>
+  <ul>
+    <li><b>Leaders are a todo</b> (point 348, FT-042): they need a new kind of unit, the NPC, beside mercs, thralls and captives.</li>
+    <li><b>Cut for now:</b> land that changes, strength, a world crisis, a generated past.</li>
+    <li><b>Alliances and rivalries are one system;</b> a faction's temper is its <b>leans</b>; the AI writes the factions' flavour text.</li>
+  </ul>
 </section>
 
 <section id="goals">
@@ -108,7 +114,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <div class="scroll"><table>
     <thead><tr><th>Goal</th><th>What the player feels</th><th>Where it comes from</th></tr></thead>
     <tbody>
-      <tr><td><b>1. The world lives without you</b></td><td>Every week, something happened out there that you did not cause: a war, a famine, a festival, a new chief. You see it, and it changes what is on offer.</td><td>The designer. Battle Brothers, Kenshi and Bannerlord, whose maps change while you are away. RimWorld's "dead world" is the warning.</td></tr>
+      <tr><td><b>1. The world lives without you</b></td><td>Every week, something happened out there that you did not cause: a war, a famine, a festival. You see it, and it changes what is on offer.</td><td>The designer. Battle Brothers, Kenshi and Bannerlord, whose maps change while you are away. RimWorld's "dead world" is the warning.</td></tr>
       <tr><td><b>2. The world notices you</b></td><td>As the company rises, more eyes turn to it: envoys come, peoples ask for things, rivals grow jealous, raiders aim higher.</td><td>Songs of Syx (rivalry and raids grow with your riches), Starsector's colony crises, Fallout: New Vegas's fame</td></tr>
       <tr><td><b>3. Your work picks sides</b></td><td>A job for one people is a blow against another. The board asks whose side you are on, not just which card pays most.</td><td>Battle Brothers' noble houses, XCOM 2's resistance factions, Frostpunk 2</td></tr>
       <tr><td><b>4. Ties need keeping</b></td><td>No friendship is ever finished, and no grudge lasts forever. Standing has no ceiling, but it fades back toward zero, so a good name is upkeep.</td><td>The designer's point 2; Songs of Syx ("a game that doesn't snowball with progress")</td></tr>
@@ -136,18 +142,32 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <p class="note"><b>The designer (point 346):</b> "these are basically long lasting EVENTS -- pls put in events todo. for example, can say something: "in three weeks, kingdom A and B likely go to war. effect: food prices increase because B is a food producer, some new quests, etc)". So wars, crises and changes of leader are designed with the events (FT-041, the Events page): forecast ahead, with their effects as data. That gives each faction something it produces.</p>
   <p>What factions are and do on their own. World news reports only what this makes happen, so these come first. For each question, the options as the researched games do them; the cost is cheap (data and text), medium (a new system) or dear (simulation).</p>
   <div class="scroll"><table>
-    <thead><tr><th>Question</th><th>Options, with the games that do them</th><th>Claude's lean</th></tr></thead>
+    <thead><tr><th>Question</th><th>The designer (point 347)</th></tr></thead>
     <tbody>
-      <tr><td><b>Wars between factions?</b></td><td>None, factions only relate to you (RimWorld, called a "dead world") · <b>wars as states</b>: a war lasts some weeks and changes what each side deals (Battle Brothers' noble war, Darkest Dungeon 2's sieges), medium · simulated armies and borders (Bannerlord, Stellaris, CK3), dear, and the most complained about (snowballing, wars that stop)</td><td>Wars as states: each faction is at peace, at war, in crisis, feasting or mourning for some weeks. A war brings escort and siege quests; a famine brings refugees to the Inn.</td></tr>
-      <tr><td><b>Leaders?</b></td><td>None (RimWorld's are a name) · a named leader with a trait or two and an heir (Songs of Syx rulers, CK3), cheap to medium · leaders you meet, capture or kill, whose fall changes the faction (Kenshi, Shadow of Mordor's Nemesis), medium</td><td>A named leader with one trait that sets the faction's temper; a new leader is a state change and a news line. Meeting or killing them comes later.</td></tr>
-      <tr><td><b>Land?</b></td><td>A fixed home base (point 337) · places that change hands (Battle Brothers' towns, Bannerlord), medium · moving borders, dear</td><td>Fixed home bases; a war or crisis marks a place for a while (besieged, burned), drawn by code on the world map.</td></tr>
-      <tr><td><b>Alliances between factions?</b></td><td>Fixed rivals only (Battle Brothers' houses) · pacts that form and break (CK3, Stellaris; players say they stick and never break)</td><td>Fixed rivals (in), maybe one friendship each. No changing pacts.</td></tr>
-      <tr><td><b>Temper?</b></td><td>Traits that set what a faction wants and how it acts (Battle Brothers' Warmonger and Schemer, Stellaris's personalities), cheap as data</td><td>Yes: a temper biases its states, its requests and its weird quests.</td></tr>
-      <tr><td><b>Strength that rises and falls?</b></td><td>A faction's own wealth and might, changed by wars and crises (Songs of Syx's kingdoms, Kenshi) · none</td><td>Maybe one number, so a lost war shows. Only if it changes the board.</td></tr>
-      <tr><td><b>A world crisis?</b></td><td>A threat on a clock that reshapes the late game (Battle Brothers' late crises, Wildermyth's calamities, Stellaris)</td><td>Later, with scenarios: a crisis can be a scenario's endgame.</td></tr>
-      <tr><td><b>A past?</b></td><td>A generated history with stated reasons for grudges (Caves of Qud, cheap; Dwarf Fortress, dear) · none</td><td>A line or two per faction and rivalry, AI-written at the start.</td></tr>
+      <tr><td><b>Wars between factions</b></td><td>Long-lasting events, forecast ahead (point 346, FT-041)</td></tr>
+      <tr><td><b>Leaders</b></td><td><span class="tag">todo, FT-042</span> "overcoding for now" / "leader is defo a todo. it requires a NPC mechanic which we dont have yet. i.e., now unit is either merc, thrall, or captive. this adds a new one NPC. so difficult and a new system" (point 348)</td></tr>
+      <tr><td><b>Land that changes</b></td><td><span class="tag no">cut</span> "overcoding"; fixed home bases stay (point 337)</td></tr>
+      <tr><td><b>Alliances</b></td><td><span class="tag ok">in</span> "basically same system with rivalries": one relation between two factions, friendly or hostile</td></tr>
+      <tr><td><b>Temper</b></td><td><span class="tag ok">in, as leans</span> "what a faction leans on"</td></tr>
+      <tr><td><b>Strength</b></td><td><span class="tag no">cut</span> "probably bad idea"</td></tr>
+      <tr><td><b>A world crisis</b></td><td><span class="tag no">cut</span> "bad, overcoding for now"</td></tr>
+      <tr><td><b>A past</b></td><td><span class="tag no">cut</span>, but "AI should write flavor texts for the factions for sure"</td></tr>
     </tbody>
   </table></div>
+  <h3>Leans <span class="tag">draft</span></h3>
+  <p>The same word and shape as an enemy type's lean toward location types: a weight table. A faction's leans say what it leans on: the skills its quests call for, the goods it makes and wants, the rewards it pays, the weird mods it deals. One table per faction then drives its requests, its special quests, its market and its reward specialization. The specializations and the roster are drawn up from these leans.</p>
+  <h3>Do the factions' relations use the mercs' mechanic? <span class="tag">Claude's answer</span></h3>
+  <p>The math is the same, but the inputs differ. Three kinds of relation share one engine: a number with no cap, named bands read on it, and the same week-by-week drift. They differ in what moves them:</p>
+  <div class="scroll"><table>
+    <thead><tr><th></th><th>Merc and merc</th><th>Company and faction (standing)</th><th>Faction and faction</th></tr></thead>
+    <tbody>
+      <tr><td>Direction</td><td>One-sided: A can like B while B dislikes A (RimWorld)</td><td>One number per faction</td><td>Two-sided: the same both ways</td></tr>
+      <tr><td>What moves it</td><td>The week's shared moments: quests together, a rescue, a shared room (the memory ledger)</td><td>The company's deeds, and the Embassy against a demand that grows with time</td><td>Only long-lasting events: a war worsens it, a peace mends it. The player moves it only through those events.</td></tr>
+      <tr><td>Drift</td><td>Fades toward neutral</td><td>Fades toward 0 (no cap, with decay)</td><td>None: a set rivalry or friendship holds until an event changes it, or the world would drift to all-neutral</td></tr>
+      <tr><td>How many</td><td>Every pair of mercs who share moments</td><td>One per faction</td><td>A few pairs, set by the scenario</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">So one engine is built once (number, bands, drift rate), and each kind sets its inputs and its drift; faction and faction sets its drift to 0.</p>
 </section>
 
 <section id="syx">
@@ -291,7 +311,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <ul>
     <li><b>Now:</b> are the five goals right, and is anything missing?</li>
     <li><b>Now:</b> is a weekly fade by a share of the standing your "no caps but with decay"? The alternative is each deed fading on its own, like RimWorld's memories; summed, the two come out the same.</li>
-    <li><b>Now:</b> the faction system's questions (wars, leaders, land, alliances, temper, strength), in <a href="#system">The faction system</a>.</li>
+    <li><b>Now:</b> is Claude's answer on the relation mechanic right (one engine, three kinds of relation with their own inputs)?</li>
     <li>Are the specializations above right, and is each faction's one specialty enough, or does each have a main and a side one?</li>
     <li>Do factions fight each other on their own (moving borders, wars as events), or only through the company's choices?</li>
     <li>Is there a title ladder per faction (like the Empire's), or does the company's Prestige stay the only ladder?</li>
@@ -308,6 +328,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <li><span class="d">2026-11-25</span>Rewards: rare captives and recruits, research options unlocked by a consumed item; the hostile factions need thinking (point 338).</li>
     <li><span class="d">2026-11-25</span>Goals and systems drafted (point 343, E-0407): the world lives without you, notices you, your work picks sides, ties need keeping, each people is its own; standing uncapped and fading, the Embassy, world news, faction states, rivalries, attention.</li>
     <li><span class="d">2026-11-25</span>The designer (point 345): the Embassy has a worker and a demand that grows with time; world news waits for the faction system; rivalries in; attention moves to events.</li>
+    <li><span class="d">2026-11-25</span>The designer (point 347): leaders, land, strength, a world crisis and a past cut; alliances are the other side of rivalries; temper becomes leans; the AI writes the factions' flavour.</li>
   </ul>
 </section>
 
