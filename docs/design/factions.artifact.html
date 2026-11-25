@@ -71,7 +71,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <h1>Factions</h1>
   <p class="lede">The peoples around the company, and the company's favour with each. The key goal is a world that feels alive: the company is not the only one out there. Favour is made like a good, at the Embassy, and every quest, request and event carries a faction.</p>
   <div class="meta">
-    <span class="chip">Status <b>system drafted; benefits and roster next</b></span>
+    <span class="chip">Status <b>system designed; roster drafted, for review</b></span>
     <span class="chip">Records <b>FT-006, FT-041, FT-042 · D-0376, D-1103 points 203, 334, 336-338, 343-357 · E-0407</b></span>
     <span class="chip">Reference <b>songs-of-syx-factions-world.md · world-alive-factions-games.md · rimworld-social-factions-map.md</b></span>
   </div>
@@ -95,7 +95,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <li><b>A race's search is a blueprint:</b> a favour lane draws it at a very high chance until it is owned (point 399; was an event at the first reach of 10). It is the blueprint of the race the faction's rewards are coded for (point 396), and it opens a free upgrade: that race can be ticked on the Kin notice (the Inn and the Captive Market). Races are no longer bought there (point 385).</li>
     <li><b>T5 for now:</b> every building has one T5 upgrade, +10% Effectiveness flat, locked behind a blueprint, which a faction's T5 unlock gives. T5 postgame buildings are FT-043 (point 368).</li>
     <li><b>Quest favour is a free bonus:</b> a faction quest pays its usual budget plus favour worth about 20% of it, outside the calc, and may cost favour with another faction (+50% to A, −30% to B). Each faction past 10 deals a quest or request with odds 1/X a week, X the number of factions; each running faction conflict event (any of the six shapes) adds 0.5 a week from its two factions, at most 2 such events at once: 1-2 faction quests a week (points 365, 373, 374, 387).</li>
-    <li><b>Favour below 0 is a debt:</b> valued at half, with no recovery; only the faction's quests or Embassy tiles repay it. Hostile events from debt come later (points 369, 376, 380).</li>
+    <li><b>Favour below 0 is a debt:</b> valued at half, with no recovery; only Embassy tiles repay it, since a faction below 10 deals no work. Hostile events from debt come later (points 369, 376, 380, 408).</li>
+    <li><b>The T5 unlock is one blueprint a faction,</b> for one building matching its skills, not all of them (point 409).</li>
     <li><b>Relations between factions are events</b> (Battle Brothers): a war or an alliance between two factions lasts about 10 weeks. A war's quests pay +50% to one side and cost −30% to the other; an alliance's quest for one also gives the other +25% (Claude's). Between events, factions are neutral to each other. There are no natural rivals or friends; Claude's reading: an event picks its pair and its shape at random (points 345, 347, 387, 395).</li>
     <li><b>Leans belong to quest design,</b> a separate system for the factions' quests, not to the faction system (point 395).</li>
     <li><b>The Market loses its Trader slot,</b> toggles, Effectiveness and premium tickets. Its upgrades raise the tiers of the items it offers. It is built together with the Embassy (point 356).</li>
@@ -159,6 +160,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <blockquote>"for the decoration you should mock later. for real game definitely we want to gpt image them. for prototype you can prototype, then we acn gen the images since theres only few. -- loot catalogue: skill raise should drop half rarity, so 2.5 is RARE. specific skill xp stays, its rarity lowered by half rarity, and get removed from the common drop table. -- (1) yes it is on TOP of the free 20% favour bonus. this is CONVERTED from the budget though, not FREE like the favour bonus. (2) favour reward track draws from the loot table yes, but with some additions. For example, it initially has a (very high) chance to draw the "scout race" blueprint, then gets disabled once you own the blueprint. At 1000 favour, it also initially has a (very hgih) chance to draw the unlock T5 building for its tier, then gets disabled."<cite>the designer, 2026-11-26 (D-1103 point 399)</cite></blockquote>
     <blockquote>"no special quest is a misunderstanding. when i say special quest its just faction quest."<cite>the designer, 2026-11-26 (D-1103 point 400)</cite></blockquote>
     <blockquote>"weird mods yes: counter mod whose answer is  amerc. in particular, it can make a usually non combat merc suddenly become valuable. so NOT T3 slot etc, this is IN ADDITION to any. faction quests can appear on all difficulties. [...] a quest thats rolled will first roll if it becomes a faction quest or not, same with requests. [...] WHENEVER thers a roll for skill etc, it tries to match the faction leaning. this means you NEED to put a faction's favored skills / traits in its data. [...] for requests, the favor bonus should be reduced to 10% since it does not add difficulties. for quest, it should be 10%, but ones with weird mods gets increased to 30% (so average stays at 20%)."<cite>the designer, 2026-11-26 (D-1103 point 402)</cite></blockquote>
+    <blockquote>"btw not ALL T5 blueprints should be given" / "just pick one matching per faction"<cite>the designer, 2026-11-26 (D-1103 point 409)</cite></blockquote>
   </details>
 </section>
 
@@ -346,21 +348,160 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 <section id="content">
   <h2>Content drafts <span class="tag">after the system</span></h2>
   <p>First readings, kept for when the roster is drawn up.</p>
-  <h3>The starting roster</h3>
-  <div class="scroll"><table>
-    <thead><tr><th>Faction</th><th>Race</th><th>Reward specialization (draft)</th><th>Flavour</th></tr></thead>
-    <tbody>
-      <tr><td>The northern holds</td><td>Northerners</td><td>Great recruits (fighters)</td><td>Hard folk of the frozen north</td></tr>
-      <tr><td>The western league</td><td>Westerners</td><td>Gold and better Market prices</td><td>Merchant cities and guilds</td></tr>
-      <tr><td>The eastern courts</td><td>Easterners</td><td>Consumables (Skill XP, raises)</td><td>Scholars and alchemists</td></tr>
-      <tr><td>The southern clans</td><td>Southerners</td><td>Goods, including rare ones</td><td>Farmers and caravaners of the warm south</td></tr>
-      <tr><td>The wolfkin packs</td><td>Wolfkin</td><td>Battle items and quest boons</td><td>Hunters who pay in the tools of the hunt</td></tr>
-      <tr><td>The catfolk bazaar</td><td>Catfolk</td><td>Relics</td><td>Treasure hunters and fences</td></tr>
-      <tr><td>The elven circles</td><td>Elves</td><td>Research and Prestige</td><td>Old lore and old names</td></tr>
-      <tr><td>The dragonkin hoards</td><td>Dragonkin</td><td>Materials (relic stuff)</td><td>Hoarders of rare stones and metals</td></tr>
-      <tr><td>The orc warbands</td><td>Orcs</td><td>Great captives</td><td>Raiders who trade in prisoners</td></tr>
-    </tbody>
-  </table></div>
+  <h3 id="roster">The roster <span class="tag">Claude's draft, for review (point 409)</span></h3>
+  <p>One faction per race (point 337). Each row is what a scenario sets (point 395), its favours (points 401-407) and its one T5 blueprint (point 409). The split: <b>every skill, style and building blueprint has exactly one home</b>; each faction's first loot lean is its own. The tables below are drawn from one data block, and the coverage check at the end is computed from it.</p>
+  <h3>Who they are</h3>
+  <div class="grid" id="rosterCards"></div>
+  <h3>Favours</h3>
+  <div class="scroll"><table id="rosterFavours"></table></div>
+  <h3>Favoured goods</h3>
+  <div class="scroll"><table id="rosterGoods"></table></div>
+  <h3>Weird-mod answers and the T5 blueprint</h3>
+  <p class="note">The answers follow from the favours: the faction's non-battle skills and its race (point 402's "Which"). The T5 blueprint is one building working one of its skills (point 409), drawn at a very high chance at 1000 until owned (point 399).</p>
+  <div class="scroll"><table id="rosterAnswers"></table></div>
+  <h3>Coverage check</h3>
+  <div class="scroll"><table id="rosterCoverage"></table></div>
+  <p class="note">How the old reward specializations moved to loot leans: relics, battle items and research are not loot rows (the loot catalogue's "Not in loot"), so the catfolk lean the Lootbox (treasure), the wolfkin Reroll an attack and Attribute trade (fight boons), the elves Skill XP and Raise a skill (old lore). Favour, the specific raise and the specific Skill XP are on every faction's table and lean nothing.</p>
+<script>
+const ROSTER = [
+  { name: 'The Stenhold Jarls', race: 'northerner', home: 'Stenhold, a walled timber fort in the pine snows',
+    leader: 'High Jarl Ulfhild Stenmark', envoy: 'Bjorn, her shield-bearer',
+    story: 'Nine holds that swore to one jarl after a hard winter war. They prize a strong arm and a kept oath, and send their young south to learn the trade of war.',
+    voice: 'Short and blunt; says what it wants and what it pays.', line: 'The High Jarl needs blades at the east pass. Come in strength. We pay in silver.',
+    banner: ['#4a5560', '#f1f1ec'], mark: 'a white pine on slate',
+    leans: ['Recruit ticket', 'Raise a skill'], skills: ['Melee', 'Leadership'], traits: ['Tough', 'Brave'],
+    backgrounds: ['Soldier', 'Officer', 'Knight'], styles: ['Rustic'],
+    goods: { 1: ['wood'], 2: ['fish', 'rope'], 3: ['beer', 'practice weapons'], 4: ['frost essence', 'liqueur'] },
+    t5: 'Training Ground' },
+  { name: 'The Saltmere League', race: 'westerner', home: 'Saltmere, a harbour city of guild halls',
+    leader: 'First Burgher Ottaline Vance', envoy: 'Master Pell, a League factor',
+    story: 'A league of sea towns run by their guilds, the cloth guild first among them. Everything has a price in Saltmere, and the League keeps the books.',
+    voice: 'Polite and businesslike; talks in terms and dates.', line: 'The League has a contract for you. The terms are on the second page. Payment on delivery, as always.',
+    banner: ['#1f3a5f', '#d9b44a'], mark: 'a gold scale on navy',
+    leans: ['Gold', 'Goods'], skills: ['Negotiation', 'Tailoring'], traits: ['Gregarious', 'Honest'],
+    backgrounds: ['Merchant', 'Noble', 'Sailor'], styles: ['Medieval', 'Classical'],
+    goods: { 1: ['flax', 'linen'], 2: ['basic clothes', 'boots'], 3: ['wool', 'gloves'], 4: ['fine clothes', 'dye'] },
+    t5: 'Tailor' },
+  { name: 'The Lantern Court', race: 'easterner', home: 'The Lantern City, a palace town on a still lake',
+    leader: 'The Lantern Regent, Lady Hoshida', envoy: 'Aoi, a court scribe',
+    story: 'An old court of ministers, physicians and mages, ruled by a regent for a child emperor. Its gifts come in small boxes with long letters.',
+    voice: 'Formal and careful; greets first, asks second.', line: 'The Regent sends her greetings and a small request. Please read it with care.',
+    banner: ['#8e2a2a', '#1b1b1b'], mark: 'a paper lantern on crimson',
+    leans: ['Healing potion', 'Add a skill', 'Annul a skill'], skills: ['Alchemy', 'Doctor', 'Magic'], traits: ['Clever', 'Calm'],
+    backgrounds: ['Physician', 'Wizard', 'Monk'], styles: ['Japanese'],
+    goods: { 1: ['herbs'], 2: ['bandages', 'salve'], 3: ['potion', 'magic scrolls'], 4: ['medicines', 'tea', 'lightning essence'] },
+    t5: 'Alchemy Lab' },
+  { name: 'The Sunroad Clans', race: 'southerner', home: 'Kesh Oasis, where the caravans meet',
+    leader: 'Mother Amarra of the long caravan', envoy: 'Tavi, a caravan-master',
+    story: 'Farming clans of the warm south and the caravans that carry their harvests. They feed half the roads and remember who helped on a bad one.',
+    voice: 'Warm and loud; calls everyone friend.', line: 'Friend! The east road is bad again. We need good people on the wagons. There is food and coin in it.',
+    banner: ['#d99a2b', '#1f7a73'], mark: 'a sun over a road on saffron',
+    leans: ['Goods', 'Lootbox'], skills: ['Cooking', 'Crafting', 'Animal Handling'], traits: ['Diligent', 'Kind'],
+    backgrounds: ['Farmer', 'Cook', 'Artisan'], styles: ['Tropical'],
+    goods: { 1: ['vegetables'], 2: ['grain', 'fruit'], 3: ['bread', 'cheese', 'pottery'], 4: ['sweets', 'feast'] },
+    t5: 'Kitchen' },
+  { name: 'The Greyfang Packs', race: 'wolfkin', home: 'The Greyfang Den, caves under a forest ridge',
+    leader: 'Old Varra, the pack’s alpha', envoy: 'Rusk, a runner',
+    story: 'Hunting packs bound by blood and a shared ridge. They pay in what the hunt needs and trust those who have hunted beside them.',
+    voice: 'Few words, plain ones; talks about the hunt.', line: 'The pack needs help. Big beasts in the north woods. You hunt with us, you eat with us.',
+    banner: ['#6b6f72', '#e8e0cc'], mark: 'a bone fang on grey',
+    leans: ['Reroll an attack', 'Attribute trade'], skills: ['Ranged', 'Survival'], traits: ['Nimble', 'Patient'],
+    backgrounds: ['Hunter', 'Bandit', 'Assassin'], styles: ['Tribal'],
+    goods: { 1: ['water'], 2: ['hides', 'leather'], 3: ['meat', 'bombs'], 4: ['beasts', 'spirit essence'] },
+    t5: "Hunter's Lodge" },
+  { name: 'The Velvet Bazaar', race: 'catfolk', home: 'Qasra, a covered market city in the dunes',
+    leader: 'Saffi Nine-Lives, mistress of the Bazaar', envoy: 'Mizz, a fence',
+    story: 'A market where anything can be bought, and a guild of finders who know where everything else is kept. Saffi takes a cut of all of it.',
+    voice: 'Sly and friendly; likes a secret.', line: 'I have a job, and nobody else needs to know about it. Interested?',
+    banner: ['#5b2a6e', '#d9b44a'], mark: 'a gold key on violet',
+    leans: ['Lootbox', 'Material ticket'], skills: ['Roguery', 'Artistry'], traits: ['Deceitful', 'Handsome'],
+    backgrounds: ['Thief', 'Entertainer', 'Courtier'], styles: ['Arabesque'],
+    goods: { 1: ['linen'], 2: ['games', 'oil'], 3: ['charms', 'poison'], 4: ['jewelry', 'fine boots'] },
+    t5: 'Salon' },
+  { name: 'The Ash Concord', race: 'elf', home: 'The Ash Grove, a ring of old ash trees',
+    leader: 'The Eldest of the Concord', envoy: 'Sera, an envoy of the circle',
+    story: 'Circles of elves who keep old lore and older names. They ask small favours and remember every one.',
+    voice: 'Quiet and slow; never in a hurry.', line: 'The Concord asks a favour. It is a small one, for now.',
+    banner: ['#e9ece4', '#3f6b3a'], mark: 'a green ash leaf on white',
+    leans: ['Skill XP', 'Raise a skill'], skills: ['Nature', 'Lore', 'Spirit'], traits: ['Sharp-eyed', 'Quiet'],
+    backgrounds: ['Scholar', 'Shaman', 'Priest'], styles: ['Elven'],
+    goods: { 1: ['herbs', 'wood'], 2: ['flowers', 'parchment'], 3: ['honey', 'wine'], 4: ['ink', 'fragrance'] },
+    t5: 'Library' },
+  { name: 'The Ember Vaults', race: 'dragonkin', home: 'The Ember Vaults, a mountain cut into vaults',
+    leader: 'Hoardwarden Kaszar', envoy: 'Ilsk, an appraiser',
+    story: 'Dragonkin houses that mine, forge and hoard. Every stone and bar in the Vaults is counted, and they want more to count.',
+    voice: 'Exact and a little proud; names weights and prices.', line: 'The Hoardwarden wants something found. He will weigh your fee in gold, to the grain.',
+    banner: ['#1d1d1d', '#d9672b'], mark: 'an ember in a locked chest on black',
+    leans: ['Material ticket', 'Gold'], skills: ['Mining', 'Smithing'], traits: ['Proud', 'Greedy'],
+    backgrounds: ['Smith', 'Laborer', 'Apprentice'], styles: ['Ancient', 'Gothic'],
+    goods: { 1: ['water'], 2: ['coal', 'stone'], 3: ['iron ore', 'steel'], 4: ['gems', 'fire essence', 'steel tools'] },
+    t5: 'Smithy' },
+  { name: 'The Red Tusk Warbands', race: 'orc', home: 'The Red Tusk camp, on the move, last seen at the river fords',
+    leader: 'Warchief Grukka Red Tusk', envoy: 'Ogg, a scarred herald',
+    story: 'Raiding bands under one warchief, who sell what they take, people included. They respect strength and pay for it.',
+    voice: 'Rough and direct; short sentences.', line: 'Warchief says you fight good. He has work. Bring rope.',
+    banner: ['#8f2b22', '#3b3b3b'], mark: 'a red tusk on iron',
+    leans: ['Captive ticket', 'Healing potion'], skills: ['Intimidation', 'Athletics'], traits: ['Scarred', 'Wrathful'],
+    backgrounds: ['Thug', 'Mercenary', 'Freed Thrall'], styles: ['Martial'],
+    goods: { 1: ['vegetables'], 2: ['gruel'], 3: ['cages', 'spirits'], 4: ['roast', 'dark essence'] },
+    t5: 'Work Yard' },
+];
+const RACE_SHOWN = { northerner: 'Northern human', westerner: 'Western human', easterner: 'Eastern human', southerner: 'Southern human', wolfkin: 'Wolfkin', catfolk: 'Catfolk', elf: 'Elf', dragonkin: 'Dragonkin', orc: 'Orc' };
+const BATTLE = ['Melee', 'Ranged', 'Magic', 'Spirit'];
+const SKILLS = [...BATTLE, 'Nature', 'Athletics', 'Cooking', 'Crafting', 'Tailoring', 'Mining', 'Artistry', 'Negotiation', 'Leadership', 'Intimidation', 'Lore', 'Smithing', 'Roguery', 'Animal Handling', 'Doctor', 'Alchemy', 'Survival'];
+const STYLES = ['Elven', 'Tribal', 'Arabesque', 'Ancient', 'Martial', 'Rustic', 'Medieval', 'Japanese', 'Tropical', 'Classical', 'Gothic'];
+const BACKGROUNDS = ['Soldier', 'Farmer', 'Hunter', 'Thief', 'Sailor', 'Laborer', 'Thug', 'Bandit', 'Merchant', 'Entertainer', 'Cook', 'Mercenary', 'Monk', 'Priest', 'Apprentice', 'Smith', 'Physician', 'Scholar', 'Artisan', 'Officer', 'Knight', 'Noble', 'Assassin', 'Witch', 'Wizard', 'Freed Thrall', 'Shaman', 'Courtier'];
+const LOOT_ROWS = ['Gold', 'Goods', 'Recruit ticket', 'Captive ticket', 'Material ticket', 'Skill XP', 'Raise a skill', 'Add a skill', 'Healing potion', 'Attribute trade', 'Reroll an attack', 'Annul a skill', 'Lootbox'];
+const GOODS = {
+  1: ['vegetables', 'flax', 'herbs', 'wood', 'water', 'linen'],
+  2: ['grain', 'fruit', 'flowers', 'milk', 'hides', 'fish', 'mushrooms', 'coal', 'stone', 'woodenware', 'planks', 'rope', 'games', 'parchment', 'leather', 'basic clothes', 'boots', 'oil', 'soap', 'bandages', 'salve', 'juice', 'gruel'],
+  3: ['wool', 'honey', 'meat', 'fertilizer', 'sand', 'clay', 'iron ore', 'practice weapons', 'salt', 'pottery', 'bombs', 'cloak', 'gloves', 'belts and clasps', 'iron', 'steel', 'iron tools', 'glassware', 'cages', 'spirits', 'potion', 'poison', 'meal', 'bread', 'cheese', 'beer', 'wine', 'charms', 'magic scrolls'],
+  4: ['beasts', 'gems', 'fine clothes', 'fine boots', 'jewelry', 'steel tools', 'dye', 'fragrance', 'liqueur', 'ink', 'medicines', 'tea', 'feast', 'roast', 'sweets', 'spirit essence', 'lightning essence', 'frost essence', 'fire essence', 'dark essence', 'strong fertilizer'],
+};
+const BUILDING_SKILL = { 'Training Ground': 'Leadership', Tailor: 'Tailoring', 'Alchemy Lab': 'Alchemy', Kitchen: 'Cooking', "Hunter's Lodge": 'Survival', Salon: 'Roguery', Library: 'Lore', Smithy: 'Smithing', 'Work Yard': 'Athletics' };
+const short = f => f.name.replace(/^The /, '');
+const list = a => a.join(', ');
+document.getElementById('rosterCards').innerHTML = ROSTER.map(f => `<div class="card">
+  <div style="display:flex;gap:10px;align-items:center"><span aria-hidden="true" style="flex:none;width:34px;height:44px;border:1px solid var(--line);background:linear-gradient(${f.banner[0]} 62%, ${f.banner[1]} 62%);clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%)"></span><b>${f.name}</b></div>
+  <span><b style="font:600 13px var(--mono)">${RACE_SHOWN[f.race]}</b> · banner: ${f.mark}</span>
+  <span>${f.home}. Led by ${f.leader}; ${f.envoy} brings its work.</span>
+  <span>${f.story}</span>
+  <span><i>${f.voice}</i></span>
+  <blockquote style="font-size:14.5px;padding:8px 12px">“${f.line}”</blockquote>
+</div>`).join('');
+document.getElementById('rosterFavours').innerHTML = `<thead><tr><th>Faction</th><th>Loot leans</th><th>Skills</th><th>Traits</th><th>Backgrounds</th><th>Styles</th></tr></thead><tbody>` +
+  ROSTER.map(f => `<tr><td><b>${short(f)}</b></td><td>${list(f.leans)}</td><td>${list(f.skills)}</td><td>race: ${RACE_SHOWN[f.race].toLowerCase()}; ${list(f.traits)}</td><td>${list(f.backgrounds)}</td><td>${list(f.styles)}</td></tr>`).join('') + '</tbody>';
+document.getElementById('rosterGoods').innerHTML = `<thead><tr><th>Faction</th><th>T1</th><th>T2</th><th>T3</th><th>T4</th><th>All</th></tr></thead><tbody>` +
+  ROSTER.map(f => `<tr><td><b>${short(f)}</b></td>${[1, 2, 3, 4].map(t => `<td>${list(f.goods[t])}</td>`).join('')}<td>${[1, 2, 3, 4].reduce((n, t) => n + f.goods[t].length, 0)}</td></tr>`).join('') + '</tbody>';
+document.getElementById('rosterAnswers').innerHTML = `<thead><tr><th>Faction</th><th>Weird-mod answers</th><th>T5 blueprint</th></tr></thead><tbody>` +
+  ROSTER.map(f => `<tr><td><b>${short(f)}</b></td><td>${list([...f.skills.filter(s => !BATTLE.includes(s)), RACE_SHOWN[f.race]])}</td><td>${f.t5} (${BUILDING_SKILL[f.t5]})</td></tr>`).join('') + '</tbody>';
+// coverage: how many factions hold each value
+const count = (vals, pick) => vals.map(v => [v, ROSTER.filter(f => pick(f).includes(v)).length]);
+const verdict = (pairs, want) => { const bad = pairs.filter(([, n]) => !want(n)); return bad.length ? 'no: ' + bad.map(([v, n]) => `${v} ${n}`).join(', ') : 'yes'; };
+const homeless = pairs => pairs.filter(([, n]) => n === 0).map(([v]) => v);
+const sk = count(SKILLS, f => f.skills), st = count(STYLES, f => f.styles), bg = count(BACKGROUNDS, f => f.backgrounds), lr = count(LOOT_ROWS, f => f.leans);
+const t5 = ROSTER.map(f => [f.t5, ROSTER.filter(g => g.t5 === f.t5).length]);
+const work = count(SKILLS.filter(s => !BATTLE.includes(s)), f => f.skills);
+const firsts = ROSTER.map(f => [f.leans[0], ROSTER.filter(g => g.leans[0] === f.leans[0]).length]);
+const g1 = count(GOODS[1], f => f.goods[1]), gHi = count([...GOODS[2], ...GOODS[3], ...GOODS[4]], f => [...f.goods[2], ...f.goods[3], ...f.goods[4]]);
+const sizes = ROSTER.map(f => [short(f), f.skills.length >= 2 && f.skills.length <= 3 && f.backgrounds.length >= 2 && f.backgrounds.length <= 3 && f.styles.length <= 2 && f.leans.length >= 2 && f.leans.length <= 3 && [1, 2, 3, 4].every(t => f.goods[t].length) && [1, 2, 3, 4].reduce((n, t) => n + f.goods[t].length, 0) <= 8 ? 1 : 0]);
+const knownSkill = ROSTER.every(f => f.skills.every(s => SKILLS.includes(s))) && ROSTER.every(f => [1, 2, 3, 4].every(t => f.goods[t].every(g => GOODS[t].includes(g)))) && ROSTER.every(f => f.backgrounds.every(b => BACKGROUNDS.includes(b)) && f.styles.every(s => STYLES.includes(s)) && f.leans.every(l => LOOT_ROWS.includes(l)));
+const rows = [
+  ['All 21 skills, exactly one home each', verdict(sk, n => n === 1)],
+  ['The 17 weird-mod skills, one faction each', verdict(work, n => n === 1)],
+  ['All 11 styles, exactly one home each', verdict(st, n => n === 1)],
+  ['The 9 races, one faction each', ROSTER.map(f => f.race).sort().join() === Object.keys(RACE_SHOWN).sort().join() ? 'yes' : 'no'],
+  ['T5 blueprints: one building each, never shared', verdict(t5, n => n === 1) + ` (${ROSTER.length} of 45 buildings; the rest have no faction blueprint yet)`],
+  ['No two factions share a first loot lean (second leans may repeat: 13 rows, 18 places)', verdict(firsts, n => n === 1)],
+  ['Every loot row leaned by someone', homeless(lr).length ? 'no: ' + homeless(lr).join(', ') : 'yes'],
+  ['Backgrounds: at most one home', verdict(bg, n => n <= 1) + `; without a home: ${homeless(bg).join(', ') || 'none'} (28 backgrounds, 27 places)`],
+  ['T1 goods: at most two homes (6 goods, 9 factions)', verdict(g1, n => n <= 2)],
+  ['T2-T4 goods: at most one home', verdict(gHi, n => n <= 1) + `; ${gHi.filter(([, n]) => n).length} of ${gHi.length} placed`],
+  ['Sizes: 2-3 skills, 2-3 backgrounds, 1-2 styles, 2-3 leans, a good every tier, 8 goods at most', verdict(sizes, n => n === 1)],
+  ['Every name is one the game has', knownSkill ? 'yes' : 'no'],
+];
+document.getElementById('rosterCoverage').innerHTML = `<thead><tr><th>Check</th><th>Holds?</th></tr></thead><tbody>` + rows.map(([c, v]) => `<tr><td>${c}</td><td>${v}</td></tr>`).join('') + '</tbody>';
+</script>
   <h3>Hostile factions <span class="tag no">shelved (point 395)</span></h3>
   <p>A sketch (point 338): Bandits, Cultists, the Inquisitors and a court of Vampires, enemy types that already act like factions. Like RimWorld's pirates they cannot be befriended; they send raids and are the targets of other factions' requests. Monsters (Slimes, Insects, Beasts and the like) are not factions. The orc race faction and the Greenskins foes are different groups.</p>
   <h3>Rewards</h3>
@@ -402,7 +543,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 <section id="questions">
   <h2>Open questions</h2>
   <ul>
-    <li><b>The system is designed</b> (points 342-400). Left: content, the roster (each faction's name, backstory, voice, banner, leans, weird mods) and its loot table (its skills, the race its rewards are coded for, the T5 building it unlocks).</li>
+    <li><b>The system is designed</b> (points 342-409). <b>The roster is drafted, for review</b> (<a href="#roster">the roster</a>): names, leaders, envoys, voices, banners, favours, goods, T5 blueprints. Next: each faction's loot table.</li>
     <li><b>Faction quests:</b> designed (points 396-402): favours, the faction-or-not roll, weird mods answered by a merc. For review: the weird-mod list and the champion's size (Claude's).</li>
     <li><b>Numbers, set with the balance:</b> the tiny decay from 10 (Claude's: 1 favour a week).</li>
     <li>Events rework: hostile events from debt; the conflict events' forecast and timing.</li>
