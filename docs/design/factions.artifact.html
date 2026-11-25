@@ -129,7 +129,9 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <blockquote>"blueprints in particular should be required for ALL T4 upgrades for all the buildings." / "(but since we dont have enough sources of blueprints, just cherrypick some to be used as reward for faction friendship final)"<cite>the designer, 2026-11-25 (D-1103 point 367)</cite></blockquote>
     <blockquote>"(wait im wrong. blueprint should be for T5 buldings, which is "future todo")" / "for POSTGAME buildings" / "i think for now, we can IMPLEMENT T5 upgrade on all buidlings, which just adds a flat 10% effectiveness. they are LOCKED behind blueprints"<cite>the designer, 2026-11-25 (D-1103 point 368)</cite></blockquote>
     <blockquote>""negative favours" should be valued at HALF positive favours for valuing favours"<cite>the designer, 2026-11-25 (D-1103 point 369)</cite></blockquote>
-    <blockquote>"^ for the embassy worker we want exactly 1.0"<cite>the designer, 2026-11-25 (D-1103 point 370)</cite></blockquote>
+    <blockquote>"^ for the embassy worker we want exactly 1.0" / "so you want the second steps etc to sum "nicely"" / "so the table should show: the decay, the WP for that tier ONLY (eg at T3, say wp is 30, already used 10 in T2 so its 20)"<cite>the designer, 2026-11-25 (D-1103 points 370-372)</cite></blockquote>
+    <blockquote>"ok above is correct. 7.2, 7.8 and 15.8 is what you have to work with. so 4 benefits per is correct. can you scale the favour so first owne is 10. -- quest favor is fine, faction quests are not offered EVERY WEEK."<cite>the designer, 2026-11-25 (D-1103 point 373)</cite></blockquote>
+    <blockquote>"We have several factions so lets say we have X factions. then each is like offered at 2/X probability so when EVERY faction is at least 5, you get 2 faction quests/requests per week on average"<cite>the designer, 2026-11-25 (D-1103 point 374)</cite></blockquote>
   </details>
 </section>
 
@@ -152,8 +154,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <h2>The system</h2>
   <div class="grid">
     <div class="card"><b>Faction labels <span class="tag ok">designer</span></b><span>Every quest, request and event names a faction. Before the Embassy, all are "no faction" (flavour only). Building the Embassy is the click that opens factions (the unlock-by-clicking rule).</span></div>
-    <div class="card"><b>Favour <span class="tag ok">designer</span></b><span>A good for each faction, worth 1 WP a point (Claude's), shown as favour, never in the Inventory. No cap. It drains each week by the decay of the ladder steps it has reached, and the drain is paid back as the steps' perks. It can go below 0, a debt of the same value.</span></div>
-    <div class="card"><b>The Embassy <span class="tag ok">designer</span></b><span>A T2 Negotiation production building. One WP fills one tile, and each tile makes 0.8 favour for the faction it is set to. All tiles on one faction goes deep; spread over several keeps them friendly. Make-until targets ("hold the elves at 50") and Auto work as at any workshop. At most half the factions in workers.</span></div>
+    <div class="card"><b>Favour <span class="tag ok">designer</span></b><span>A good for each faction, worth 0.5 WP a point, shown as favour, never in the Inventory. No cap. It drains each week by the decay of the ladder steps it has reached, and the drain is paid back as the steps' perks. It can go below 0, a debt of the same value.</span></div>
+    <div class="card"><b>The Embassy <span class="tag ok">designer</span></b><span>A T2 Negotiation production building. One WP fills one tile, and each tile makes 1.6 favour (0.8 WP of it) for the faction it is set to. All tiles on one faction goes deep; spread over several keeps them friendly. Make-until targets ("hold the elves at 50") and Auto work as at any workshop. At most half the factions in workers.</span></div>
     <div class="card"><b>Quests move favour <span class="tag ok">designer</span></b><span>A faction's quest pays its usual budget plus favour worth about 20% of it, free and outside the calc. Some also cost favour with another faction, which offsets it (+50% to A, −30% to B). The board asks: whose friend are you?</span></div>
     <div class="card"><b>Relations between factions <span class="tag ok">designer</span></b><span>Each faction has a rival or two and maybe a friend: one system, friendly or hostile. They never drift. Only a long-lasting event changes them (a war worsens one, a peace mends it).</span></div>
     <div class="card"><b>Leans <span class="tag">to design</span></b><span>What a faction leans on. What a lean means is not designed yet, so it has no effect for now.</span></div>
@@ -180,25 +182,26 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 
 <section id="math">
   <h2>The math: the favour ladder <span class="tag">draft</span></h2>
-  <p>Favour is worth 1 WP a point, and a point below 0 −0.5 WP (point 369). <b>One Embassy worker at a step's row holds that step exactly</b> (point 370): the stacked decay at a step is 0.8 × the Merc WP at its tier's jump row. A step's own decay is the rise over the step below; its perk is worth that, paid through its meter, so every point drained comes back as a point of goods. The Embassy's 0.8 is the only loss. Numbers are fixed per step, never read from the player's level.</p>
+  <p>A favour point is worth 0.5 WP, and a point below 0 0.25 WP (points 369, 373). <b>One Embassy worker at a step's row holds that step exactly</b> (point 370): the total decay at a step is that worker's week × 0.8. A step's own decay is the rise over the step below; its perk is worth that, paid through its meter, so every WP drained comes back as a WP of goods. The Embassy's 0.8 is the only loss. Numbers are fixed per step, never read from the player's level. Four benefits a faction (point 373).</p>
   <div class="scroll"><table>
-    <thead><tr><th>Favour</th><th>Step</th><th>A worker's WP at the row</th><th>Its favour a week (× 0.8) = the total decay</th><th>Used by the steps below</th><th>This tier only: its decay = its perk's worth a week</th><th>Perk (Elf example)</th></tr></thead>
+    <thead><tr><th>Favour</th><th>Step</th><th>A worker's WP at the row</th><th>× 0.8 = the total decay (WP)</th><th>Used by the steps below (WP)</th><th>This tier only: its perk's worth a week (WP)</th><th>Its decay a week (favour)</th><th>Perk (Elf example)</th></tr></thead>
     <tbody>
-      <tr><td>5</td><td>Quests</td><td>–</td><td>0</td><td>–</td><td>0</td><td>Elf faction quests on the board</td></tr>
-      <tr><td>40</td><td>T2 (Lv 11)</td><td>9</td><td>7.2</td><td>0</td><td><b>7.2</b></td><td>Gifts of the forest: about 29 WP of T2 goods (14 planks) each time the meter fills, about every 4 weeks</td></tr>
-      <tr><td>120</td><td>T3 (Lv 16)</td><td>18.7</td><td>15.0</td><td>7.2</td><td><b>7.8</b></td><td>Rarer Elf quests (Battle Brothers style), about one every 8 weeks, with about 62 WP of extra reward</td></tr>
-      <tr><td>275</td><td>T4 (Lv 21)</td><td>38.5</td><td>30.8</td><td>15.0</td><td><b>15.8</b></td><td>Elf champion: a high-star Elf recruit or an Elf relic worth about 160 WP, every 10 weeks</td></tr>
+      <tr><td>10</td><td>Quests</td><td>–</td><td>0</td><td>–</td><td>0</td><td>0</td><td>Elf faction quests on the board</td></tr>
+      <tr><td>80</td><td>T2 (Lv 11)</td><td>9</td><td>7.2</td><td>0</td><td><b>7.2</b></td><td>14.4</td><td>Gifts of the forest: about 29 WP of T2 goods (14 planks) each time the meter fills, about every 4 weeks</td></tr>
+      <tr><td>240</td><td>T3 (Lv 16)</td><td>18.7</td><td>15.0</td><td>7.2</td><td><b>7.8</b></td><td>15.6</td><td>Rarer Elf quests (Battle Brothers style), about one every 8 weeks, with about 62 WP of extra reward</td></tr>
+      <tr><td>550</td><td>T4 (Lv 21)</td><td>38.5</td><td>30.8</td><td>15.0</td><td><b>15.8</b></td><td>31.6</td><td>Elf champion: a high-star Elf recruit or an Elf relic worth about 160 WP, every 10 weeks</td></tr>
     </tbody>
   </table></div>
   <div class="scroll"><table>
     <thead><tr><th>Piece</th><th>Rule</th></tr></thead>
     <tbody>
-      <tr><td><b>Thresholds</b></td><td>About 5 weeks of the stacked decay above the step below (Claude's): the cushion before a step is lost once lobbying stops. 40 → 5 in 4.9 weeks, 120 → 40 in 5.3, 275 → 120 in 5.0.</td></tr>
+      <tr><td><b>Thresholds</b></td><td>About 5 weeks of the stacked decay above the step below (Claude's): the cushion before a step is lost once lobbying stops. 80 → 10 in 4.9 weeks, 240 → 80 in 5.3, 550 → 240 in 5.0 (totals 14.4 / 30 / 61.6 favour a week).</td></tr>
       <tr><td><b>The meter</b></td><td>Each week on a step, its decay goes into its meter; the perk's event fires when the meter reaches the perk's value. Spikes, hovering at a threshold or falling mid-way can never pay out more than was drained.</td></tr>
       <tr><td><b>The Embassy's cap</b></td><td>At the T4 cap its 4 workers hold four factions at the top step, one worker each.</td></tr>
-      <tr><td><b>Quest favour</b></td><td>About 20% of the quest's budget, free: medium at Lv 11 68.4 WP → 13.7 favour; hard at Lv 16 218.2 → 43.6; nightmare at Lv 21 656.9 → 131. That is 1.9, 2.9 and 4.3 times the step's stacked decay, if one faction's quest is taken every week. An offset counts the lost favour at half: +50% to A and −30% to B nets +35% of the budget in value.</td></tr>
+      <tr><td><b>Quest favour</b></td><td>About 20% of the quest's budget, free (kept, point 373: faction quests are not offered every week): medium at Lv 11 68.4 WP → 13.7 WP = 27 favour; hard at Lv 16 218.2 → 44 WP = 87 favour; nightmare at Lv 21 656.9 → 131 WP = 263 favour. An offset counts the lost favour at half: +50% to A and −30% to B nets +35% of the budget in value.</td></tr>
+      <tr><td><b>How often</b></td><td>A faction past the quest step deals a quest or request with odds 2/X a week, X the number of factions, so with all of them past it the board has two faction offers a week on average (point 374). With 9 factions (22% each), taking every one of a faction's offers yields 3.0 / 9.7 / 29.2 WP of favour a week at Lv 11 / 16 / 21: 42% / 65% / 95% of that faction's total decay. Quests help hold a friend; the Embassy carries the rest.</td></tr>
       <tr><td><b>First-reach presents</b></td><td>Free and outside the calc, like the quest bonus. Claude's size: a week of progress at the step's row, as a ladder box is (Lv 11 36 WP, Lv 16 106 WP). The final step's present is a blueprint.</td></tr>
-      <tr><td><b>Below 0</b></td><td>The ladder in mirror (Claude's): from −40, −120 and −275 favour recovers toward 0 by the same stacked decay, and the faction's hostile events take goods worth half that recovery (a point below 0 is worth half, point 369) through the same meter. The debt is collected by events, not by penalties.</td></tr>
+      <tr><td><b>Below 0</b></td><td>The ladder in mirror (Claude's): from −80, −240 and −550 favour recovers toward 0 by the same stacked decay, and the faction's hostile events take goods worth half that recovery (a point below 0 is worth half, point 369) through the same meter. The debt is collected by events, not by penalties.</td></tr>
     </tbody>
   </table></div>
 </section>
@@ -300,7 +303,6 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <h2>Open questions</h2>
   <ul>
     <li><b>Now:</b> "thresholds at Lv 11 / 16 / 21": is that each step's decay read there (Claude's reading, above), or the favour needed equal to the tier's purchase price (18 / 80 / 421)?</li>
-    <li><b>Now:</b> quest favour at 20% is 1.9 to 4.3 times a step's stacked decay when one faction's quest is taken every week, so quests alone hold a friend at the top. Keep 20% (the Embassy then reaches more factions), or about 5-10%?</li>
     <li><b>Now:</b> which building's T5 blueprint each faction gives.</li>
     <li>The hostile factions: factions with favour that is always low, or event-only foes?</li>
     <li>Do special quests sit on the normal board with a faction badge, or on a faction's own board?</li>
