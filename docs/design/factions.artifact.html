@@ -55,6 +55,9 @@ tr:last-child td { border-bottom: 0; }
 .tag { display: inline-block; font: 500 11px/1 var(--mono); padding: 4px 6px; border-radius: 3px; white-space: nowrap; background: var(--accent-soft); color: var(--accent); }
 .tag.no { background: var(--no-soft); color: var(--no); }
 .tag.ok { background: var(--ok-soft); color: var(--ok); }
+.steps { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 10px; }
+.steps button { font: 500 13px/1.3 var(--mono); padding: 7px 10px; border: 1px solid var(--line); border-radius: 3px; background: var(--surface); color: var(--ink); cursor: pointer; text-align: left; }
+.steps button[aria-selected="true"] { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
 .note { font-size: 14px; color: var(--muted); }
 .pool { border: 1px dashed var(--muted); border-radius: 4px; padding: 14px 18px; display: grid; gap: 8px; background: var(--surface); }
 .pool li .d { font: 500 12px/1 var(--mono); color: var(--muted); margin-right: 6px; }
@@ -75,7 +78,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <span class="chip">Records <b>FT-006, FT-041, FT-042 · D-0376, D-1103 points 203, 334, 336-338, 343-357 · E-0407</b></span>
     <span class="chip">Reference <b>songs-of-syx-factions-world.md · world-alive-factions-games.md · rimworld-social-factions-map.md</b></span>
   </div>
-  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#goals">Goals</a><a href="#system">The system</a><a href="#fquests">Faction quests</a><a href="#math">The math</a><a href="#benefits">Benefits</a><a href="#elsewhere">Elsewhere and later</a><a href="#content">Content drafts</a><a href="#research">Research</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
+  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#goals">Goals</a><a href="#system">The system</a><a href="#fquests">Faction quests</a><a href="#math">The math</a><a href="#loottables">Loot tables</a><a href="#elsewhere">Elsewhere and later</a><a href="#content">Content drafts</a><a href="#research">Research</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
 </header>
 
 <section id="decided" class="decided">
@@ -177,6 +180,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <blockquote>"&quot;the task inside is clear&quot; can be removed"<cite>the designer, 2026-11-26 (D-1103 point 423)</cite></blockquote>
     <blockquote>"ok decent enough. save that. anything else for factions?"<cite>the designer, 2026-11-26 (D-1103 point 424)</cite></blockquote>
     <blockquote>"(2) that placeholder is fine. (3) event rework is ON A DIFFERNT STAGE OF DESIGN THIS ISNT IT????? stop asking about this. (4) merc having origin faction is a good flavorful idea, and the faction can include the factionless."<cite>the designer, 2026-11-26 (D-1103 point 425)</cite></blockquote>
+    <blockquote>"loot table: pls design and propose"<cite>the designer, 2026-11-26 (D-1103 point 426)</cite></blockquote>
+    <blockquote>"do derive it as much as possible from the faction table"<cite>the designer, 2026-11-26 (D-1103 point 427)</cite></blockquote>
   </details>
 </section>
 
@@ -329,17 +334,57 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   </table></div>
 </section>
 
-<section id="benefits">
-  <h2>Rewards for the two lanes <span class="tag">ideas</span></h2>
-  <p>Each faction needs two loot tables, one a lane. Every entry has a WP worth, so the meter can size it.</p>
+<section id="loottables">
+  <h2>Each faction's loot table <span class="tag">Claude's proposal (points 426-427)</span></h2>
+  <p><b>The rule: no faction has hand-made loot data.</b> A faction's loot table is the general loot table (the loot catalogue's rows, odds and values) with five settings read straight from its <a href="#roster">roster row</a>. Change a roster row and its loot changes with it; a scenario's factions get their tables for free.</p>
   <div class="scroll"><table>
-    <thead><tr><th>Lane</th><th>Candidates</th></tr></thead>
+    <thead><tr><th>From the roster row</th><th>What it does to the table</th></tr></thead>
     <tbody>
-      <tr><td><b>Value</b></td><td>The faction's goods (wood from the elves, meat from the orcs); gold; battle items and consumables at their loot price; Materials and relics at a purchase's price; rarer quests with extra reward (Battle Brothers style); a random pool of these. Some only from a minimum step.</td></tr>
-      <tr><td><b>Second lane</b></td><td>Recruits of the faction's race (the elves' always an elf), captives, better stars at each step; from the faction's loot table; the race search blueprint early and the T5 unlock at 1000, each very likely until owned (point 399).</td></tr>
+      <tr><td><b>Race</b></td><td>Every recruit and captive ticket it deals is of its race (point 377): the Orc Horde's are orcs.</td></tr>
+      <tr><td><b>Skills</b> (the item lean)</td><td>Two rows of its own: <b>Raise a skill</b> and <b>Skill XP</b> in their specific form, the skill one of its skills, at the general rows' cells, each weighing 3 (<code>leanMult</code>). The specific forms leave the general table (points 397, 399), so only a faction deals them.</td></tr>
+      <tr><td><b>Loot lean</b></td><td>Its row weighs 3, as a War Room lean does. Gold, not a row, leans its chance as a weight of 3 against the rest: medium's 40% becomes 67%. Items: every item row weighs 3. XP items: the Skill XP row, every form. None: nothing.</td></tr>
+      <tr><td><b>Favoured goods</b></td><td>A goods draw picks among the tier's goods with its goods weighing 3 (the favours' rule, point 401).</td></tr>
+      <tr><td><b>T5 blueprint</b></td><td>Its one-time row at 1000 (below).</td></tr>
     </tbody>
   </table></div>
-  <p class="note">Percentages are out: no +Effectiveness, cheaper prices, slower decay, faster healing or lower wages (point 358).</p>
+  <p>The general rules stay as they are: a draw's rarity tier from the source's odds, the rows that fit, the budget left in gold, two draws at most, ±10% variance. <b>Some entries need a minimum step</b> by the odds' own caps: Legendary first at 160 (hard), Mythic only at 640 (nightmare); goods by their tier's level, captives with the pens, Material tickets with the Forge.</p>
+
+  <h3>Who uses it</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>Source</th><th>Its pull</th></tr></thead>
+    <tbody>
+      <tr><td><b>Faction quests and requests</b></td><td>The quest's own difficulty and budget, as any quest (point 398). One more row, <b>Favour</b>, at Common: it takes the budget left, 5 gold a point (0.5 WP), on top of the free bonus (point 399). Only quests and requests have it.</td></tr>
+      <tr><td><b>The value lane</b> (40 / 160 / 640)</td><td>One reward is one pull worth <b>8 weeks of the step's decay</b>: 72 / 150 / 308 WP, so <b>720 / 1,496 / 3,080 gold</b>, at <b>medium / hard / nightmare</b> odds and gold chance, the difficulties of T2 / T3 / T4. The meter fills to the pull's worth, so a reward takes about 8 weeks, ±10% by the variance. The prize stays hidden until it arrives.</td></tr>
+      <tr><td><b>The free lane</b> (20 / 80 / 320 / 1000)</td><td>Counts weeks, no budget (point 383). Only units and the two blueprints, below.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>The value lane: what a reward is likely to be</h3>
+  <p class="note">The first draw's chances in %, from <code>tools/faction-lane-odds.ts</code> over the engine's own table. The faction's lean is <b>bold</b>. A pull that is not Gold, goods, a Material ticket or a box draws once more; whatever is left is paid in gold.</p>
+  <div class="steps" role="tablist" aria-label="Value step" id="laneSteps"></div>
+  <div class="scroll"><table id="laneValue"></table></div>
+
+  <h3>The free lane: units of its race, and two blueprints</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>Step</th><th>The unit's star</th><th>Weeks</th></tr></thead>
+    <tbody>
+      <tr><td><b>20</b> (T1 row, Lv 6)</td><td>2★, or 2½★ one time in 4</td><td rowspan="3">7 weeks for the step's star, 11 for the half star above: 8 on average, the better one slower (point 384)</td></tr>
+      <tr><td><b>80</b> (T2 row, Lv 11)</td><td>3★, or 3½★ one time in 4</td></tr>
+      <tr><td><b>320</b> (T3 row, Lv 16)</td><td>4★, or 4½★ one time in 4</td></tr>
+      <tr><td><b>1000</b> (T4 row, Lv 21)</td><td>5★</td><td>8 weeks</td></tr>
+    </tbody>
+  </table></div>
+  <p>The star is each step's tier row's star (Lv 6 / 11 / 16 / 21: 2★ to 5★). A unit is a recruit or a captive ticket of its race, recruits weighing 2 and captives 1 (the designer's "captives half of the recruits"), its loot lean weighing 3; with no pens, always a recruit.</p>
+  <div class="scroll"><table id="laneFree"></table></div>
+  <div class="scroll"><table>
+    <thead><tr><th>One-time row</th><th>When</th><th>Chance</th></tr></thead>
+    <tbody>
+      <tr><td><b>Race search blueprint</b> (point 399)</td><td>The free lane from 20, until owned</td><td rowspan="2">90% of the lane's draw while not owned (so about 99% within two rewards); 8 weeks, as a unit</td></tr>
+      <tr><td><b>T5 blueprint</b>, its one building (point 409)</td><td>The free lane at 1000, until owned</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Both blueprints sit in the free lane only: it opens at 20, before the value lane's 40, and its 1000 step is the T5 step. Percentages stay out: no +Effectiveness, cheaper prices or slower decay (point 358).</p>
+  <p class="note"><b>Worth a look:</b> the Items and Goods leans are faint at 40, since items sit at Rare and up (medium deals Rare 10% of the time) and goods share Common with few rows: the Eastern Empire's items 4.0% against 2.3% with no lean, the Southern Isles' goods 34% against 28%. Both read clearly from 160 on.</p>
 </section>
 
 <section id="elsewhere">
@@ -550,6 +595,26 @@ const rows = [
 ];
 document.getElementById('rosterCoverage').innerHTML = `<thead><tr><th>Check</th><th>Holds?</th></tr></thead><tbody>` + rows.map(([c, v]) => `<tr><td>${c}</td><td>${v}</td></tr>`).join('') + '</tbody>';
 </script>
+<script>
+// D-1103 points 426-427: each faction's loot table from its roster row. LANE: tools/faction-lane-odds.ts, the first draw's % by loot lean and value step
+const LANE = {"Recruit ticket":{"40":[40,21.4,19.9,0.5,4.2,2.1,0.8,5,4.3,1.5],"160":[25,19.9,23.2,0.6,5.5,2.5,3.8,7,5.3,7.1],"640":[10,22.1,27.5,0.7,6.7,3,6,7.7,5.9,10.3]},"Gold":{"40":[66.7,15.7,0.6,0.4,3.9,2.6,0.6,4.2,4,1.1],"160":[50,17.6,0.7,0.6,5.7,3.3,3.5,6.5,5.6,6.6],"640":[25,24.5,1,0.9,8.6,4.7,6.9,9,7.7,11.7]},"Items":{"40":[40,28.3,1,0.7,6.8,4.6,0.7,7,6.9,4],"160":[25,26.4,1,0.8,7.2,4.4,3.2,7.6,7.2,17.2],"640":[10,29.4,1.1,0.9,8.5,5.1,4.9,8.5,8,23.7]},"Goods":{"40":[40,33.9,0.6,0.6,5.5,2.8,1.1,7.6,5.6,2.3],"160":[25,33.4,0.7,0.8,6.9,3.1,5.3,8.6,6.6,9.7],"640":[10,37.1,0.8,0.9,8.4,3.7,8.3,9.5,7.3,14.1]},"none":{"40":[40,28.3,1,0.8,7.1,4.7,1.1,7.6,7.2,2.3],"160":[25,26.4,1.1,0.9,8.6,4.9,5.3,9.7,8.3,9.7],"640":[10,29.4,1.2,1.1,10.3,5.7,8.3,10.8,9.3,14.1]},"Lootbox":{"40":[40,21.7,0.5,0.5,4.4,20.8,0.9,5.2,4.4,1.8],"160":[25,20.1,0.6,0.6,5.7,24.1,3.9,7.1,5.5,7.4],"640":[10,22.4,0.7,0.8,6.9,28.5,6.2,7.9,6.1,10.5]},"XP items":{"40":[40,26.7,0.9,0.5,4.8,3.9,0.9,5.6,14.8,1.9],"160":[25,24.6,0.9,0.7,6.3,4.1,4.5,7.7,18,8.4],"640":[10,27.4,1.1,0.8,7.8,4.8,7.4,8.5,19.9,12.5]},"Material ticket":{"40":[40,26.7,0.9,0.5,14.8,3.9,0.9,5.6,4.9,1.8],"160":[25,24.6,0.9,0.7,19.1,4.1,4.2,7.6,6,7.9],"640":[10,27.4,1,0.8,23.1,4.7,6.6,8.4,6.6,11.3]},"Captive ticket":{"40":[40,26.3,0.8,13.1,4.2,3.7,0.8,5.1,4.3,1.5],"160":[25,24.2,0.8,17.2,5.5,3.9,3.8,7,5.3,7.2],"640":[10,26.9,1,20.8,6.7,4.5,6,7.7,5.9,10.3]}};
+const LANE_COLS = ['Gold', 'Goods', 'Recruit', 'Captive', 'Material ticket', 'Lootbox', 'Its raise', 'Its Skill XP', 'Other Skill XP', 'Other items'];
+const LEAN_COL = { Gold: [0], Goods: [1], 'Recruit ticket': [2], 'Captive ticket': [3], 'Material ticket': [4], Lootbox: [5], 'XP items': [7, 8], Items: [6, 9] };
+const STEP_INFO = { 40: 'T2, medium odds, 720 gold', 160: 'T3, hard odds, 1,496 gold', 640: 'T4, nightmare odds, 3,080 gold' };
+function laneTable(step) {
+  document.getElementById('laneValue').innerHTML = `<thead><tr><th>Faction (lean)</th>${LANE_COLS.map(c => `<th>${c}</th>`).join('')}</tr></thead><tbody>` +
+    ROSTER.map(f => { const lean = f.lean ?? 'none', v = LANE[lean][step], bold = LEAN_COL[lean] ?? [];
+      return `<tr><td><b>${f.name}</b> <span class="note">(${lean}; ${list(f.skills)})</span></td>${v.map((x, i) => `<td>${bold.includes(i) ? `<b>${x}</b>` : x}</td>`).join('')}</tr>`; }).join('') + '</tbody>';
+  document.querySelectorAll('#laneSteps button').forEach(b => b.setAttribute('aria-selected', String(b.dataset.step === String(step))));
+}
+document.getElementById('laneSteps').innerHTML = [40, 160, 640].map(s => `<button role="tab" data-step="${s}">Favour ${s} <span class="note">${STEP_INFO[s]}</span></button>`).join('');
+document.getElementById('laneSteps').addEventListener('click', e => { const b = e.target.closest('button'); if (b) laneTable(+b.dataset.step); });
+laneTable(40);
+const unitSplit = lean => lean === 'Recruit ticket' ? [3, 1] : lean === 'Captive ticket' ? [2, 3] : [2, 1];
+document.getElementById('laneFree').innerHTML = `<thead><tr><th>Faction</th><th>Its units</th><th>Recruit : captive</th><th>Race blueprint</th><th>T5 blueprint</th></tr></thead><tbody>` +
+  ROSTER.map(f => { const [r, c] = unitSplit(f.lean), p = x => Math.round(100 * x / (r + c));
+    return `<tr><td><b>${f.name}</b></td><td>${RACE_SHOWN[f.race]}</td><td>${p(r)}% : ${p(c)}%${f.lean === 'Recruit ticket' || f.lean === 'Captive ticket' ? ' <b>(its lean)</b>' : ''}</td><td>${RACE_SHOWN[f.race]} search</td><td>${f.t5}</td></tr>`; }).join('') + '</tbody>';
+</script>
   <h3>Hostile factions <span class="tag no">shelved (point 395)</span></h3>
   <p>A sketch (point 338): Bandits, Cultists, the Inquisitors and a court of Vampires, enemy types that already act like factions. Like RimWorld's pirates they cannot be befriended; they send raids and are the targets of other factions' requests. Monsters (Slimes, Insects, Beasts and the like) are not factions. The orc race faction and the Greenskins foes are different groups.</p>
   <h3>Rewards</h3>
@@ -592,7 +657,7 @@ document.getElementById('rosterCoverage').innerHTML = `<thead><tr><th>Check</th>
   <h2>Open questions</h2>
   <ul>
     <li><b>The system is designed</b> (points 342-410), <b>faction quests too</b> (points 396-408: favours, the faction-or-not roll, weird mods), and <b>the roster is accepted</b> (points 409-424, <a href="#roster">the roster</a>). Favoured goods stay temporary until the goods reshuffle.</li>
-    <li><b>Next:</b> each faction's loot table (its unique rows, the two lanes' tables, the entries that need a minimum step).</li>
+    <li><b>Each faction's loot table:</b> <a href="#loottables">Claude's proposal</a>, derived from the roster row (points 426-427), for the designer's review. After it, the engine build.</li>
     <li><b>The tiny decay from 10:</b> 1 favour a week (point 425).</li>
     <li><b>A merc's origin faction:</b> flavour on the merc's card, one of the nine or factionless (point 425).</li>
   </ul>
