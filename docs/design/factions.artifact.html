@@ -255,12 +255,11 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <thead><tr><th>Piece</th><th>Rule</th></tr></thead>
     <tbody>
       <tr><td><b>Where</b> <span class="tag ok">designer</span></td><td>Half of all faction quests, on any difficulty, carry one, in addition to every other mod. It is no T3 or T4 mod and takes no counter slot.</td></tr>
-      <tr><td><b>Which</b> <span class="tag">Claude's</span></td><td>Rolled from the one shared list, the mods whose answer is a favoured skill or trait of the faction weighing ×3.</td></tr>
-      <tr><td><b>The threat</b> <span class="tag">Claude's</span></td><td>One squad-blind lever, so it hits every squad alike: the squad's damage ×a, the foes' HP ×b or the foes' damage ×c, sized so the unanswered fight needs +50% Effectiveness (the T3 danger, reused).</td></tr>
-      <tr><td><b>The answer</b> <span class="tag">Claude's</span></td><td>A skill, or a trait (a race among them). The squad's best match becomes the <b>champion</b>: it fights with that skill in place of its battle skill (a trait's champion with its best skill), at ×k, while the threat stays on the rest.</td></tr>
-      <tr><td><b>Its size</b> <span class="tag">Claude's</span></td><td>k derived so the answered fight is a plain fight of its difficulty: the extra favour (30% against 10%) pays for bringing the champion. The champion's strength follows its level in the skill: a Lv 3 talker on a Lv 16 quest is a weak answer.</td></tr>
-      <tr><td><b>The card</b></td><td>Shows the mod, its threat and its answer ("needs: Negotiation", "needs: an elf"), where a counter mod shows its item.</td></tr>
-      <tr><td><b>How it looks</b></td><td>The champion deals damage in the engine; the AI tells how (talks the foes down, turns the beasts, reads the old ward).</td></tr>
+      <tr><td><b>The rule</b> <span class="tag ok">designer, point 404</span></td><td>The squad deals <b>40% less damage</b>; a merc with the chosen <b>X hits ×4</b>. X is one of the 17 non-battle skills or a race trait: one version for each answer, 26 in all.</td></tr>
+      <tr><td><b>Readings</b> <span class="tag">Claude's</span></td><td>The ×4 is on top of the cut (×0.6 × 4 = ×2.4). Every merc that has X hits ×4; a skill X hits with its level in X in place of its battle skill, so a Lv 3 talker on a Lv 16 quest is a weak answer. With a squad of 4 and one answer at par strength: 3 × 0.6 + 2.4 = 4.2, about 5% above a plain fight; unanswered, 2.4 of 4, a fight that needs about +67% Effectiveness.</td></tr>
+      <tr><td><b>Which</b> <span class="tag">Claude's</span></td><td>The answer rolled with the faction's favours ×3: its favoured skills and its favoured race.</td></tr>
+      <tr><td><b>The card</b></td><td>Shows the mod and its answer ("needs: Negotiation", "needs: an elf"), where a counter mod shows its item.</td></tr>
+      <tr><td><b>How it looks</b></td><td>X's holder deals damage in the engine; the AI tells how (talks the foes down, brings the roof down, turns the beasts).</td></tr>
     </tbody>
   </table></div>
   <h3>The card's decoration <span class="tag">Claude's proposal, mocked later</span></h3>
@@ -377,33 +376,14 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     </tbody>
   </table></div>
   <h3>Weird mods on faction quests</h3>
-  <p><span class="tag">Claude's proposal, for review</span> One shared list of 20: one for each of the 17 non-battle skills, so every faction's favoured skills have a mod, and three answered by a trait. Each is a squad-blind threat and a champion (point 402's shape); the numbers come from the rule, the name and the line are flavour.</p>
+  <p><span class="tag ok">designer, point 404</span> One rule, 26 versions: the squad deals 40% less damage and the merc with X hits ×4. The name and the AI's line are flavour.</p>
   <div class="scroll"><table>
-    <thead><tr><th>Mod</th><th>Threat</th><th>Answer</th><th>How the champion fights (the AI's line)</th></tr></thead>
+    <thead><tr><th>X</th><th>Versions</th></tr></thead>
     <tbody>
-      <tr><td>A war of words</td><td>Squad damage cut (the designer's example)</td><td>Negotiation</td><td>Talks foes out of the fight, one by one</td></tr>
-      <tr><td>Under the banner</td><td>Squad damage cut: a ragged line, no one leads it</td><td>Leadership</td><td>Rallies the line and leads the charge</td></tr>
-      <tr><td>Hold them by fear</td><td>Foe HP up: fearless, they fight to the last</td><td>Intimidation</td><td>Breaks their nerve; they rout</td></tr>
-      <tr><td>The quiet job</td><td>Foe HP up: the alarm brings their reserves</td><td>Roguery</td><td>Knives in the dark before the bell rings</td></tr>
-      <tr><td>The old ward</td><td>Squad damage cut: a ward on the place dulls every blade</td><td>Lore</td><td>Reads the ward and turns it on them</td></tr>
-      <tr><td>The wounded caravan</td><td>Foe damage up: wagons and wounded to shield</td><td>Doctor</td><td>Keeps the wounded standing, strikes where it hurts</td></tr>
-      <tr><td>Beast country</td><td>Foe HP up: the beasts join them</td><td>Animal Handling</td><td>Turns the beasts on their masters</td></tr>
-      <tr><td>Poisoned wells</td><td>Foe damage up: no water, no rest</td><td>Survival</td><td>Finds water and the ground to fight on</td></tr>
-      <tr><td>The living wood</td><td>Foe HP up: the forest shields them</td><td>Nature</td><td>Turns root and thorn against them</td></tr>
-      <tr><td>Cliffs and rigging</td><td>Squad damage cut: a fight on ledges and ropes</td><td>Athletics</td><td>Climbs above them and drops in</td></tr>
-      <tr><td>The long siege</td><td>Squad damage cut: hungry and cold</td><td>Cooking</td><td>Feeds the squad; boiling pots and a cleaver</td></tr>
-      <tr><td>The broken works</td><td>Foe damage up: siege engines on the walls</td><td>Crafting</td><td>Jams the engines, turns one round</td></tr>
-      <tr><td>Rusted steel</td><td>Squad damage cut: a curse of rust on every blade</td><td>Smithing</td><td>Mends and edges the blades on the field</td></tr>
-      <tr><td>The deep tunnels</td><td>Foe HP up: they are dug in</td><td>Mining</td><td>Brings the tunnel roof down on them</td></tr>
-      <tr><td>Foul air</td><td>Foe damage up: choking fumes</td><td>Alchemy</td><td>Brews the antidote, throws the fire</td></tr>
-      <tr><td>In borrowed colours</td><td>Squad damage cut: the squad must fight in disguise</td><td>Tailoring</td><td>Dresses the squad so the foes strike their own</td></tr>
-      <tr><td>The singing hall</td><td>Squad damage cut: a siren song charms the squad</td><td>Artistry</td><td>Sings the counter-song</td></tr>
-      <tr><td>Kin of the land</td><td>Squad damage cut (point 386)</td><td>Race (the faction's favoured race)</td><td>The land answers its own</td></tr>
-      <tr><td>The marksman's dusk</td><td>Foe HP up: they hide in failing light</td><td>Trait Sharp-eyed</td><td>Sees them first and calls the shots</td></tr>
-      <tr><td>Trial by oath</td><td>Squad damage cut: the oath-stone weakens liars' blows</td><td>Trait Honest</td><td>Swears true and strikes with the stone's weight</td></tr>
+      <tr><td><b>A non-battle skill</b> (17)</td><td>Negotiation (A war of words, the designer's example), Leadership, Intimidation, Roguery, Lore, Doctor, Animal Handling, Survival, Nature, Athletics, Cooking, Crafting, Tailoring, Mining, Smithing, Alchemy, Artistry</td></tr>
+      <tr><td><b>A race</b> (9)</td><td>Kin of the land (point 386): Northern, Western, Eastern and Southern humans, Wolfkin, Catfolk, Elves, Dragonkin, Orcs</td></tr>
     </tbody>
   </table></div>
-  <p class="note">A trait's champion fights with its own best skill, as no skill names its strength. Personality and mark traits more than these three can join later as factions need them.</p>
 </section>
 
 <section id="research">
