@@ -163,6 +163,7 @@ export class FightBeat {
     sc.cue('hit', { target: u.id, actor: p.A.id, key: p.cfg.key, index: i, outcome: out, kill: !!hit.kill, dmg: hit.dmg });
     if (out === 'miss') { u.kb = -8; fx.text(u.x, u.P(u.fr('idle').points.head, 'idle')[1] - 0.12 * u.figH(), '', '#fff', 24, 'MISS', '#c0c4cc'); sc.sound('miss'); return; }
     if (PUSH[p.tier as Tier]) u.punch = Math.max(u.punch, PUSH[p.tier as Tier]); // point 316: the defender too
+    u.jolt = Math.max(u.jolt, SHAKE[p.tier as Tier]); // point 322: the hit unit shakes, never the whole world
     u.force = 'hurt'; u.flash = out === 'crit' ? 1.6 : out === 'immune' ? 0.4 : 1; u.kb = { small: 6, medium: 11, big: 16 }[p.tier as Tier] * ws;
     if (p.n === 1) this.impact(h, u, 1, dir, out);
     if (out === 'blocked') u.crack = 1;
@@ -173,7 +174,7 @@ export class FightBeat {
     if (hit.hp !== undefined && u.bars) u.bars.hp = hit.hp;
     if (out !== 'immune') { sc.sound(out === 'blocked' ? 'hit-metal' : HIT_SOUND[u.S.material] ?? 'hit-flesh'); sc.sound(p.tier === 'big' ? 'hit-big' : p.tier === 'medium' ? 'hit-medium' : 'hit-small', 0.6); }
     if (out === 'crit') sc.sound('crit');
-    if (i === 0) { sc.stop = STOP[p.tier as Tier]; sc.shakeA = SHAKE[p.tier as Tier]; if (PUSH[p.tier as Tier]) p.A.punch = Math.max(p.A.punch, PUSH[p.tier as Tier]); if (out === 'crit') sc.whiteA = 0.45; } // D-1103 point 316: the attacker and the hit unit punch in size, never the whole world
+    if (i === 0) { sc.stop = STOP[p.tier as Tier]; p.A.jolt = Math.max(p.A.jolt, SHAKE[p.tier as Tier]); if (PUSH[p.tier as Tier]) p.A.punch = Math.max(p.A.punch, PUSH[p.tier as Tier]); if (out === 'crit') sc.whiteA = 0.45; } // D-1103 point 316: the attacker and the hit unit punch in size, never the whole world
     const ap = p.cfg.applies; if (!ap || ap === 'none' || out === 'immune' || out === 'blocked' || hit.kill) return;
     const c = u.P(u.fr('hurt').points.chest, 'hurt'), fh = u.figH();
     if (ap === 'dot') { const [type] = DOT_TYPE[p.el as Element]; if (p.el === 'Physical') fx.debris('flesh', c[0], c[1], 1.4, dir); else fx.burst(p.el, c[0], c[1], 0.45, { unit: u, dir }); if (type === 'embers') for (let k = 0; k < 6; k++) fx.p({ kind: 'glowp', x: c[0] + rnd(-15, 15), y: c[1] + rnd(-20, 20), vx: 0, vy: -50, life: 0.5, color: EL.Fire, size: 10 }); sc.sound('debuff-poison'); }

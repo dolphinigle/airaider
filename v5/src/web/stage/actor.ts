@@ -136,7 +136,7 @@ export interface Bars { hp: number; max: number }
 export class Actor {
   S: Sheet; fh: number; k: number; gx0: number; H: number;
   force: string | null = null; loop: { roles: string[]; ms: number } = { roles: ['idle', 'idle-b'], ms: 520 }; lt = Math.random() * 500; role = 'idle';
-  lunge = 0; kb = 0; punch = 0; alpha = 1; // punch: a short size punch on its own attack or hit (D-1103 point 316), decaying in step
+  lunge = 0; kb = 0; punch = 0; jolt = 0; alpha = 1; // punch: a short size punch on its own attack or hit (D-1103 point 316); jolt: its own shake on them (point 322); both decay in step
    flash = 0; rime = 0; wash = -1; ghost = false; bubble = 0; crack = 0; markStamp: number | undefined; dead = false; back = 0; slot: number | undefined; facing: 1 | -1 | undefined; at: number | undefined; // facing: which way it turns once in place (point 309); at: its own spot as a share of the stage width (the homecoming spreads the squad, point 308)
   st: Status = { dot: null, stun: false, weak: false, mark: false, glow: null, look: 'aura', aura: null, ring: null, sources: true, breath: false };
   em: Record<string, Emitters> = {}; anc: Record<string, any> = {}; dotEm: Emitters | null = null; dotEl: Element | null = null; glowEm: Emitters | null = null; glowEl: Element | null = null; breathEm: Emitters | null = null;
@@ -153,13 +153,14 @@ export class Actor {
   image(role = this.role): HTMLImageElement | undefined { return this.S.img[role] ?? this.S.img.idle; }
   ox(): number { return this.x + this.lunge - this.f * this.kb; }
   P(p: P2 | number[], role = this.role, lunge: number | null = null): P2 { const F = this.fr(role), ox = lunge === null ? this.ox() : this.x + lunge, k = this.k * (1 + this.punch); return [ox + this.f * (p[0]! - this.gx0) * k, this.w.gy + (p[1]! - F.points.ground[1]) * k]; }
-  applyT(ctx: CanvasRenderingContext2D, role = this.role): void { const F = this.fr(role), k = this.k * (1 + this.punch); ctx.translate(this.ox(), this.w.gy); ctx.scale(this.f * k, k); ctx.translate(-this.gx0, -F.points.ground[1]); }
+  applyT(ctx: CanvasRenderingContext2D, role = this.role): void { const F = this.fr(role), k = this.k * (1 + this.punch), j = this.jolt; ctx.translate(this.ox() + (j ? (Math.random() * 2 - 1) * j : 0), this.w.gy + (j ? (Math.random() * 2 - 1) * j * 0.5 : 0)); ctx.scale(this.f * k, k); ctx.translate(-this.gx0, -F.points.ground[1]); }
   figH(): number { return this.fh * this.k; }
   idleRoles(): string[] { return this.st.weak && this.has('kneel') ? ['kneel'] : this.loop.roles; }
   mainItem(F = this.fr()): FxItem | null { return F.items.find((i) => i.slot === 'main' && i.shape !== 'shield') || F.items.find((i) => i.shape !== 'shield') || null; }
   step(dt: number): void {
     this.t += dt;
     if (this.punch) this.punch = this.punch < 0.002 ? 0 : this.punch * Math.exp(-dt * 6);
+    if (this.jolt) this.jolt = this.jolt < 0.2 ? 0 : this.jolt * Math.exp(-dt * 6);
     const prev = this.role;
     if (this.force) this.role = this.has(this.force) ? this.force : this.force === 'corpse' && this.has('hurt') ? 'hurt' : 'idle';
     else { this.lt += dt * 1000; const rs = this.idleRoles().filter((r) => this.has(r)); this.role = rs.length ? rs[Math.floor(this.lt / this.loop.ms) % rs.length]! : 'idle'; }

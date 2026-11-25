@@ -361,7 +361,6 @@ export class Stage implements BeatHost {
     this.curio?.draw(c, env, q);
     // 5. the world: decals, shadows, rings, the units, the effects
     c.setTransform(s * Z, 0, 0, s * Z, this.ox, this.oy);
-    if (this.shakeA > 0.2) c.translate(rnd(-1, 1) * this.shakeA, rnd(-1, 1) * this.shakeA);
     if (this.push && this.push.a > 0.001) { const p = this.push; c.translate(p.x, p.y); c.scale(1 + p.a, 1 + p.a); c.translate(-p.x, -p.y); }
     this.fx.drawUnder(c);
     const units = [...this.actors.values()].sort((a, b) => (Number(b.dead) - Number(a.dead)) || (b.back - a.back));

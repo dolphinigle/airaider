@@ -317,3 +317,9 @@ Each image carries a label: male, female, or the genderless set's version letter
 **Status:** todo, not designed · **Reported:** 2026-11-25
 
 The designer, verbatim: "pls put a todo: add a more common item that raises a merc's HIGHEST skill star rating." A cheaper, more common sibling of FT-010's very rare endgame star item: it works only on the merc's best skill (their highest-starred one), so it deepens a specialist instead of patching a weak skill. Design it inside FT-010's family (with FT-012's orbs): its rarity and what that rarity caps (the star it can raise to), half a star or a whole one a use, the tie when two skills share the top star, where it drops, and how it moves the spine's rising worker star (D-0937, D-0950's assumed items a run).
+
+## FT-036 — Difficulty settings for release
+
+**Status:** todo, for the release · **Reported:** 2026-11-25
+
+The designer, verbatim: "add todo for release: difficulty settings: game is balanced on this difficulty (HARD). on lower: increase manpower, reduce overall goods usage." So the balance as it stands is the game's Hard setting; lower settings ease it with two levers: a higher manpower limit (more mercs, P.base's manpower rows) and less goods used overall (the Morale baskets, upkeep and build costs scaled down). To design then: the settings' names and count, each one's two numbers, whether quest difficulty or rewards move too, and that the bench and the paper keep Hard as the reference.
