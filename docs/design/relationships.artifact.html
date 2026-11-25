@@ -68,11 +68,11 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <h1>Relationships</h1>
   <p class="lede">How mercs feel about each other, and what they remember. RimWorld's social system is the starting point, scaled down to a game played a week at a time. The memory ledger lives here too, because memories are what relationships grow from.</p>
   <div class="meta">
-    <span class="chip">Status <b>not designed; in v5 with factions</b></span>
-    <span class="chip">Records <b>FT-007, FT-038 · D-1103 points 334, 336-338</b></span>
+    <span class="chip">Status <b>goals and system proposed, for review</b></span>
+    <span class="chip">Records <b>FT-007, FT-038 · D-1103 points 334, 336-338, 431</b></span>
     <span class="chip">Reference <b>docs/reference/rimworld-social-factions-map.md</b></span>
   </div>
-  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#memories">The memory ledger</a><a href="#rooms">Merc rooms</a><a href="#rimworld">RimWorld's system</a><a href="#others">Other games</a><a href="#ours">Shaping it for us</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
+  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#goals">Goals</a><a href="#system">The system</a><a href="#bonds-games">Squad games</a><a href="#memories">The memory ledger</a><a href="#rooms">Merc rooms</a><a href="#rimworld">RimWorld's system</a><a href="#others">Other games</a><a href="#ours">Shaping it for us</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
 </header>
 
 <section id="decided" class="decided">
@@ -85,6 +85,67 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <li><b>Memories never feed Morale.</b> They exist for the player to reminisce, and they tie into relationships.</li>
     <li><b>The chronicle is the same system</b> as the memories. Mercs recalling memories in dialogue is the full system, likely after 1.0.</li>
   </ul>
+</section>
+
+<section id="goals">
+  <h2>Goals <span class="tag">proposal</span></h2>
+  <blockquote>"faciton is done i think? after this next is relationship. pls check the artifact, then propose with the GOAL, then the SYSTEM. pls check this faction document for example on how to DESIGN starting with goals."<cite>the designer, 2026-11-26 (D-1103 point 431)</cite></blockquote>
+  <p><b>The key goal (Claude's proposal): attachment.</b> The mercs feel like people with ties, so the player cares who they are and not only what they do. It serves the rule that units are grown, not replaced (D-0468): a merc with friends in the company is harder to let go.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Goal</th><th>What the player feels</th><th>Built by</th></tr></thead>
+    <tbody>
+      <tr><td><b>1. The company is a cast</b></td><td>Each merc has people they care about, and "those two" is how you remember them.</td><td>Named bonds on the card; scenes in their rooms, later</td></tr>
+      <tr><td><b>2. Ties grow from what they lived through</b></td><td>A friendship has a reason you watched happen, such as the nightmare they survived together.</td><td>Shared memories in the ledger are the only thing that moves a bond</td></tr>
+      <tr><td><b>3. Who goes with whom is a choice</b></td><td>Picking a squad means weighing pairs: send the two friends together and keep the rivals apart.</td><td>Small squad and Morale effects, shown as numbers</td></tr>
+      <tr><td><b>4. Drama, rare and steerable</b></td><td>A wedding or a falling-out is a week you remember. It never turns into spam you swat away, and you have a say in it.</td><td>At most one bond moment a week; a clash shown before it bites; a choice on romance</td></tr>
+      <tr><td><b>5. Veterans are worth keeping</b></td><td>Long service deepens ties, and dismissing a merc hurts their friends.</td><td>Bonds hold once reached; a friend's leaving costs Morale for a while</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">The factions research's lesson holds here too: <b>presentation beats depth.</b> A few ties shown well (a chip, a line in the week's report, a scene) read as alive. A hidden opinion sum that ticks every day reads as noise. RimWorld players' main complaint is exactly that spam.</p>
+</section>
+
+<section id="system">
+  <h2>The system <span class="tag">proposal</span></h2>
+  <p>One chain: <b>shared memories → a bond score per pair → named steps → small effects</b>. The engine decides everything, and the AI writes one line of flavour for each moment.</p>
+  <div class="grid">
+    <div class="card"><b>A bond: one number per pair</b><span>The same both ways (Claude's pick over RimWorld's one-sided opinion): one line on each card, and nothing like "A likes B, B hates A" for the player to work out. It starts at 0 and has no cap, like favour.</span></div>
+    <div class="card"><b>Moved only by shared moments</b><span>Every memory that names two mercs moves their bond by its rarity: a quest won or lost together, one healing or covering the other in the fight, a week worked on the same building. Nothing moves a bond off-screen.</span></div>
+    <div class="card"><b>Chemistry sets the direction</b><span>It comes from the two mercs' personality traits: +1 for each trait they share, −1 for each pair of opposite ends (Kind and Cruel). At 0 or above, shared moments push the pair toward friendship; below 0, toward rivalry. It is shown at the squad pick before it bites ("clash: Kind / Cruel"). <b>A rescue always bonds,</b> whatever the chemistry, and it is how rivals make peace.</span></div>
+    <div class="card"><b>Named steps</b><span>Rival at −20, Friend at +20, Close friend at +50. Lover is the Close step taken as a romance. Reaching a step is itself a memory with a rarity (Friend and Rival Uncommon, Close Rare, Lover Epic) and a line in the week's report.</span></div>
+    <div class="card"><b>A reached step holds</b><span>As favour never decays below 10, a bond never decays below the step it reached. Between steps the score drifts back 1 a week toward that step. Only a moment pushing the other way can break a bond.</span></div>
+    <div class="card"><b>Caps keep it readable</b><span>Each merc has at most 3 named bonds, one of them a lover. Across the company at most one step is reached a week (the strongest); the others wait for the next week.</span></div>
+    <div class="card"><b>Romance, with a say</b><span>When a pair reaches Close, the report may ask: "bless it" or "keep them friends". Chaste never asks; Lustful asks more often. Lovers get the bigger effects, and the bigger hurt.</span></div>
+    <div class="card"><b>Effects: small numbers</b><span><b>In the squad:</b> a friend gives +5% to the merc's hits, a lover +10%, a rival −5% (the size of Tall's 5%). <b>Morale:</b> +1 for each friend in the company, +2 for a lover, −1 for a rival (the size of Optimist). <b>A friend dismissed, sold or leaving:</b> −2 Morale for 4 weeks. There is no death (D-1112); an injured friend is a memory only.</span></div>
+    <div class="card"><b>Shown as data</b><span>A Bonds row on the card: chips with the kind, the name, and the distance to the next step. The squad pick shows its pairs and chemistry. Shared entries in the memory ledger, a line in the week's report, and later, scenes in the mercs' rooms.</span></div>
+  </div>
+  <h3>The same engine as favour?</h3>
+  <p>This answers point 347 ("probably a bit different?"). The shape is the same: one number, named steps, and a reached step that holds. It differs in three ways: no building produces it, only shared moments move it, and the pair can go negative into rivalry through chemistry, not through debt.</p>
+  <div class="scroll"><table>
+    <thead><tr><th></th><th>Merc and merc (bond)</th><th>Company and faction (favour)</th></tr></thead>
+    <tbody>
+      <tr><td>What moves it</td><td>Shared memories, by rarity; chemistry sets the sign</td><td>Quests and the Embassy</td></tr>
+      <tr><td>Steps</td><td>Rival −20 · Friend 20 · Close 50 (or Lover)</td><td>10 · 20 · 40 … 1000</td></tr>
+      <tr><td>Drift</td><td>Back to the step held, 1 a week</td><td>The step's fixed decay, never below 10</td></tr>
+      <tr><td>What it gives</td><td>Small squad and Morale numbers, story</td><td>Two lanes of loot</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Pace, for the math step</h3>
+  <p>A rough target to math against later: the core squad's first friendship around weeks 6 to 10. By week 40, a company of 10 holds about 4 to 6 friendships, 1 or 2 rivalries and 1 couple. The squad effects count in the Core Balancing Table, as favour's rewards do.</p>
+  <h3>Left out of this stage</h3>
+  <p class="note">Family, mentor and student, recruits who arrive with ties, captives and thralls, and a merc uneasy about the company angering its origin faction. They stay in the idea dump.</p>
+</section>
+
+<section id="bonds-games">
+  <h2>Squad games with bonds, for contrast</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>Game</th><th>How ties work</th><th>The lesson for us</th></tr></thead>
+    <tbody>
+      <tr><td><b>XCOM 2: War of the Chosen</b></td><td>Two compatible soldiers bond by fighting together, at three levels; the higher levels need time off to train together. Each level unlocks pair abilities. One bondmate a soldier.</td><td>One partner, and a cost to deepen it, make a real choice.</td></tr>
+      <tr><td><b>Fire Emblem</b> (Awakening, Three Houses)</td><td>Support ranks C, B and A (S with one partner) are earned by fighting side by side. Each rank opens a conversation and a small bonus when the two stand near.</td><td>The conversation is the reward players chase. Grinding supports is the complaint.</td></tr>
+      <tr><td><b>Darkest Dungeon II</b></td><td>Heroes build affinity on the road. Past a threshold they form a good or a bad relationship, each with combat effects.</td><td>Bad ties that felt random and could wreck a run angered players. Show the cause and let the player steer.</td></tr>
+      <tr><td><b>Wildermyth</b></td><td>Friendships, rivalries and romances happen as story events between missions, drawn as comic panels, and they shape later stories.</td><td>Ties as story beats: presentation over simulation.</td></tr>
+    </tbody>
+  </table></div>
 </section>
 
 <section id="memories">
@@ -174,10 +235,16 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 
 <section id="questions">
   <h2>Open questions</h2>
+  <p><b>For the designer's review (point 431):</b></p>
   <ul>
-    <li>What relationship kinds exist: friend, rival, lover, partner, family, mentor and student (the Training Ground's lessons)?</li>
-    <li>Does a relationship change numbers (squad, work, Morale), or only the story and the choices?</li>
-    <li>How much the player controls: matchmaking, keeping rivals apart, forbidding romance?</li>
+    <li>Is attachment the key goal, and are the five goals the right ones?</li>
+    <li>Should bonds be one number shared by the pair (Claude's pick), or RimWorld's one-sided opinion?</li>
+    <li>Should bonds change numbers (the small squad and Morale effects, Claude's pick), or only the story?</li>
+    <li>Is romance in, with a "bless it / keep them friends" choice?</li>
+  </ul>
+  <p class="note">Older questions, still open:</p>
+  <ul>
+    <li>What relationship kinds exist: friend, rival, lover, partner, family, mentor and student (the Training Ground's lessons)? <i>The proposal has Rival, Friend, Close and Lover.</i></li>
     <li>Do recruits arrive with relationships (siblings, an old comrade already in the company)?</li>
     <li>Memory rarities: are the first readings above right? Do memories fade, as in Dwarf Fortress, or stay forever?</li>
   </ul>
@@ -189,6 +256,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <ul>
     <li><span class="d">2026-11-25</span>Page started from D-1103 points 334, 336 and 337, with the RimWorld research sweep.</li>
     <li><span class="d">2026-11-25</span>Memories by rarity, not stars; injuries and relationship moments are memories; each merc's room gets a background image (point 338).</li>
+    <li><span class="d">2026-11-26</span>Goals and the system proposed (point 431): attachment as the key goal; a bond per pair moved by shared memories, its direction set by chemistry; Rival, Friend, Close and Lover; small squad and Morale effects.</li>
   </ul>
 </section>
 
