@@ -14,7 +14,7 @@ import { autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../bas
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, jobWho, materialWp, prestigeCovers, prestigeFree, shortOf } from '../base/rules';
 import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
-import { AUTO_NODE, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, HOUSING, hasPlaceNode, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef } from '../base/tree';
+import { AUTO_NODE, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, HOUSING, hasPlaceNode, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, relicNodeCost, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
 import { isConsumed } from '../base/week';
 import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, toggleCostText, type Raise } from '../base/wp';
 import { buildingEff } from '../base/index';
@@ -234,6 +234,8 @@ export interface RNode {
   sources: string[];       // where a missing good comes from ("Hunter's Lodge", "Market 🪙8 each")
   idle: boolean;           // it would add nothing this week (no good in stock, or a gold level on a good not made)
   goals: Goal[];
+  recipes: RecipeView[];   // D-1103 point 318: the goods it opens making of and their materials (a yield; a production building's research and Build); [] none
+  recipeLine: string;      // ... in words, both UIs: "from flour + water" (a yield, its good named in the line), "woodenware from wood" (research, Build); '' none
 }
 
 /** Where a good comes from: the buildings that make it (built ones marked), the Market's price a unit, and whether this week as
@@ -284,6 +286,13 @@ export interface RTree {
   parent: string | null;   // its research parent
   children: string[];      // the buildings its research opens
   gate: string | null;     // not yet open to research: what opens it
+}
+
+/** D-1103 point 318: the recipes a node opens and their words (base/tree.ts nodeRecipes, recipeText): a yield's line names its
+ *  good, so its words are "from …"; a research or Build names each good ("woodenware from wood"). */
+function recipesOf(name: string, n: NodeDef | 'build'): Pick<RNode, 'recipes' | 'recipeLine'> {
+  const recipes = nodeRecipes(name, n);
+  return { recipes, recipeLine: recipeText(recipes, n === 'build') };
 }
 
 /** A tree node's name: the data's name for its ledger label, a step's, a place's. */
@@ -398,7 +407,7 @@ function itemNode(s: GameState, name: string, label: string, goods: string[], ti
     key: `item:${label}`, building: name, branch: 'extra', row: 0, name: namesOf(name).items?.[label] ?? label, icon: goods[0] ? goodGlyph(goods[0]) : NEED_GLYPH[need] ?? '✨', tier: null, flavour: null,
     effect: { lever: 'base', scope: `need:${need}`, amount: pts, unit: 'points', cond: goods.length ? (durable ? 'lasts' : 'stock') : null, opens: [], raises: [itemRaise(need, tier)] },
     line: `${raisesText([itemRaise(need, tier)])} ${unit}${cond}`, state: built ? 'owned' : 'locked', repeat: false, copies: built ? 1 : 0, max: 1, cost: null, chips: [], choice: null, cmd: null,
-    gate: built ? null : 'comes with Build', why: built ? [] : ['Comes with Build'], ...gn, idle: !!gn.note, goals: goalsOf(name),
+    gate: built ? null : 'comes with Build', why: built ? [] : ['Comes with Build'], ...gn, idle: !!gn.note, goals: goalsOf(name), recipes: [], recipeLine: '',
   };
 }
 
@@ -432,7 +441,7 @@ function makeTree(s: GameState, name: string): RTree {
   const lockedGate = parentsMet(RESEARCH_NODES[name], s.base.research) ? undefined : RESEARCH_NODES[name]?.anyParent ? parentRes.join(' or the ') : parentRes.find(p => !s.base.research.includes(p));
   const base = (key: string, branch: Branch, row: number, nmText: string, icon: string, fx: { effect: REffect; line: string }): RNode => ({
     key, building: name, branch, row, name: nmText, icon, tier: null, flavour: null, ...fx, state: 'locked', repeat: false, copies: 0, max: 1, cost: null, chips: [],
-    choice: null, cmd: null, gate: null, why: [], note: null, sources: [], idle: false, goals,
+    choice: null, cmd: null, gate: null, why: [], note: null, sources: [], idle: false, goals, recipes: [], recipeLine: '',
   });
 
   // the Build row: Research (until researched) and Build (until built)
@@ -440,6 +449,7 @@ function makeTree(s: GameState, name: string): RTree {
     const r = researchOpen(s).find(x => x.id === name), cost = r?.cost ?? 0;
     const fx = { effect: { lever: 'opens' as const, scope: 'building', amount: 0, unit: '', cond: null, opens: ['build'], raises: [] }, line: cardLine(name) };
     const n = base('research', 'research', 0, `Research ${name}`, nm.icon, fx);
+    Object.assign(n, recipesOf(name, 'build'));
     n.cost = { prestige: cost, gold: 0, wp: 0, materials: [], seed: null, tier: 1 };
     n.chips = costView(s, n.cost); n.then = costView(s, buildCost(name));
     n.cmd = { t: 'research', building: name };
@@ -453,6 +463,7 @@ function makeTree(s: GameState, name: string): RTree {
     const cost = buildCost(name), entry = s.base.prestige.entries.find(e => e.kind === 'research' && e.building === name);
     const n = base('build', 'build', 0, `Build ${name}`, nm.icon, { effect: { lever: 'opens', scope: 'building', amount: 0, unit: '', cond: null, opens: [], raises: [] }, line: buildLine(name) });
     n.tier = 1; n.flavour = nm.build; n.cost = cost; n.chips = costView(s, cost); n.cmd = { t: 'build', building: name };
+    Object.assign(n, recipesOf(name, 'build'));
     if (st !== 'researched') { n.gate = 'after its research'; n.why = [`Research ${name} first`]; }
     else if (entry?.disabled) { n.gate = 'its research is switched off'; n.why = ['Switch its research back on (Prestige upkeep)']; }
     else if (shortOf(s, cost).length) { n.state = 'short'; n.why = shortWhy(s, cost); }
@@ -471,6 +482,7 @@ function makeTree(s: GameState, name: string): RTree {
     v.repeat = n.max == null || n.max > 1;
     v.max = n.max;
     v.cmd = { t: 'buy', building: name, node: n.id };
+    Object.assign(v, recipesOf(name, n));
     if (n.kind === 'tier') { v.tier = n.tier; v.flavour = nm.steps[n.tier - 2]?.flavour ?? null; }
     if (n.consumes?.length && b) { Object.assign(v, goodsNote(s, n.consumes)); v.idle = !!v.note; }
     if (!b) {
@@ -596,7 +608,7 @@ export function relicNode(s: GameState): RNode {
     key: 'relic', building: '', branch: 'research', row: 0, name: RELIC_NAME.name, icon: '🏺', tier: null, flavour: RELIC_NAME.flavour,
     effect: { lever: 'special', scope: 'building', amount: 0, unit: '', cond: null, opens: [], raises: [] }, line: 'every building holds a relic',
     state: owned ? 'owned' : 'locked', repeat: false, copies: owned ? 1 : 0, max: 1, cost: owned ? null : c, chips: owned ? [] : costView(s, c),
-    choice: null, cmd: { t: 'research', building: RELIC_NODE }, gate: null, why: [], note: null, sources: [], idle: false, goals: ['Prestige'],
+    choice: null, cmd: { t: 'research', building: RELIC_NODE }, gate: null, why: [], note: null, sources: [], idle: false, goals: ['Prestige'], recipes: [], recipeLine: '',
   };
   if (owned) return n;
   if (!ready) { n.gate = 'once any building reaches tier 2'; n.why = ['Raise any building to tier 2 first']; } // relicNodeReady: a building at tier 2 (was worded as its first named step)
@@ -612,7 +624,7 @@ export function autoNode(s: GameState): RNode {
     key: 'auto', building: '', branch: 'research', row: 0, name: AUTO_NODE, icon: '🤖', tier: null, flavour: null,
     effect: { lever: 'special', scope: 'building', amount: 0, unit: '', cond: null, opens: [], raises: [] }, line: 'a Manual/Auto switch on every production building: Auto makes the lowest stock first until its target',
     state: owned ? 'owned' : 'locked', repeat: false, copies: owned ? 1 : 0, max: 1, cost: owned ? null : c, chips: owned ? [] : costView(s, c),
-    choice: null, cmd: { t: 'research', building: AUTO_NODE }, gate: null, why: [], note: null, sources: [], idle: false, goals: ['Goods'],
+    choice: null, cmd: { t: 'research', building: AUTO_NODE }, gate: null, why: [], note: null, sources: [], idle: false, goals: ['Goods'], recipes: [], recipeLine: '',
   };
   if (owned) return n;
   if (!ready) { n.gate = 'after a production building\'s first named step'; n.why = ['Raise a gatherer or workshop to its second step first']; }
@@ -635,6 +647,8 @@ export interface MapCard {
   badge: string;             // the rail's mark: "▲3", "◆7", "ready to build", "after Farm"
   build?: CostItem[];        // not built yet: its build cost (gold and goods), paid after the research
   goals: Goal[];
+  recipes?: RecipeView[];    // not built yet: the goods it opens making of and their materials (D-1103 point 318; RNode's)
+  recipeLine?: string;       // ... in words ("woodenware from wood")
 }
 export interface MapLane extends Lane { next: number | null; ramp: number; cards: MapCard[] }
 
@@ -653,7 +667,7 @@ export function researchMap(s: GameState): MapLane[] {
           : t.state === 'open' ? `◆${r?.cost ?? 0}` : '🔒';
       return {
         building: nd.id, lane: l.name, depth: researchDepth(nd.id), parent: nd.parents[0] ?? null, icon: t.icon, state: t.state, tier: t.tier, stepName: t.stepName,
-        line: keyLine, research: r?.cost ?? 0, ready: t.ready, badge, goals: goalsOf(nd.id), ...(t.state === 'built' ? {} : { build: costView(s, buildCost(nd.id)) }),
+        line: keyLine, research: r?.cost ?? 0, ready: t.ready, badge, goals: goalsOf(nd.id), ...(t.state === 'built' ? {} : { build: costView(s, buildCost(nd.id)), ...recipesOf(nd.id, 'build') }),
       };
     });
     return { ...l, next: prices.length ? Math.min(...prices) : null, ramp, cards };

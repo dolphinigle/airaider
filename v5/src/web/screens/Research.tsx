@@ -14,6 +14,7 @@ import { buildingImg, byId } from '../look';
 import { ChoiceBtn } from '../ui';
 import { Badge, Chip, Cost, Delta, Drawer, Gauge, IconBtn, Panel, Pips, ScreenHead, num, tip, useNarrow } from '../kit';
 import { Rest } from './parts';
+import { RecipeNote } from './common';
 import { JobWhoIcons } from '../icons';
 import type { ScreenProps } from './props';
 import { getView, setView, useResearchView } from '../researchView';
@@ -49,8 +50,11 @@ function findPick(s: GameState, id: string | null): RNode | null {
   return treeNodes(buildingTree(s, b)).find(n => n.key === key) ?? null;
 }
 
+/** D-1103 point 318: a research or Build node names each good it opens before its materials; a yield's line already names it. */
+const named = (n: RNode): boolean => n.branch === 'research' || n.branch === 'build';
+
 /** A node's tip lines: its name, its effect, then its gate or what it is short of, then where a missing good comes from. */
-const nodeTip = (n: RNode): string[] => [n.name, n.line, ...(n.state === 'locked' && n.gate ? [n.gate] : n.why), ...(n.note ? [`${n.note}: ${n.sources.join(', ')}`] : []), ...(n.flavour ? [n.flavour] : [])];
+const nodeTip = (n: RNode): string[] => [n.name, n.line, ...(n.recipeLine ? [n.recipeLine] : []), ...(n.state === 'locked' && n.gate ? [n.gate] : n.why), ...(n.note ? [`${n.note}: ${n.sources.join(', ')}`] : []), ...(n.flavour ? [n.flavour] : [])];
 
 /** One node of a tree (research-screen.md "Node anatomy"): its icon (a step's picture), name, effect line, price chips until owned
  *  (a locked node's too, so the price is known before the buys that open it; Research adds the build cost), its gate when locked,
@@ -66,6 +70,7 @@ function NodeTile({ n, on, pick, size = 'md', goal = null }: { n: RNode; on: boo
       <span className="rs-nbody">
         <span className="rs-nname">{n.name}</span>
         <span className="rs-line">{n.line}</span>
+        <RecipeNote rs={n.recipes} named={named(n)} />
         {priced && n.chips.length > 0 && <span className="rs-chips"><Cost items={n.chips} size="sm" /><ThenBuild items={n.then} /></span>}
         {n.state === 'locked' && n.gate && <span className="rs-gate">{n.gate}</span>}
       </span>
@@ -120,6 +125,7 @@ function SidePanel({ s, cs, send, n, tree, open, away }: { s: GameState; cs: Cho
       </div>
       {n.flavour && <p className="rs-flavour">{n.flavour}</p>}
       <p className="rs-sline">{n.line}</p>
+      <RecipeNote rs={n.recipes} named={named(n)} />
       <PreviewBox s={s} p={p} n={n} />
       {(parentStep || n.gate || n.note) && (
         <ul className="rs-needs" aria-label="Needs">
@@ -202,9 +208,9 @@ function MapView({ s, pickB, pickCard, goal }: { s: GameState; pickB: string | n
               <div key={d} className="rs-lcol">
                 {l.cards.filter(c => Math.min(2, c.depth) === d).map(c => (
                   <button key={c.building} type="button" className={`rs-card st-${c.state}${pickB === c.building ? ' on' : ''}`} data-card={c.building} onClick={() => pickCard(c)} {...goalAttr(goal, c.goals)}
-                    {...tip([c.building, c.line, c.state === 'locked' ? `after ${c.parent ?? ''}` : c.badge], { named: true })}>
+                    {...tip([c.building, c.line, c.recipeLine || null, c.state === 'locked' ? `after ${c.parent ?? ''}` : c.badge], { named: true })}>
                     <BArt b={c.building} tier={c.tier || 1} grey={c.state !== 'built'} />
-                    <span className="rs-cbody"><span className="rs-cname">{c.building}<GoalMark goal={goal} goals={c.goals} /></span><span className="rs-cline">{c.line}{c.badge && <b className={`rs-cbadge${c.ready ? ' hot' : ''}`}> · {c.badge}</b>}</span><ThenBuild items={c.build} word={c.state === 'researched' ? 'build' : 'then build'} /></span>
+                    <span className="rs-cbody"><span className="rs-cname">{c.building}<GoalMark goal={goal} goals={c.goals} /></span><span className="rs-cline">{c.line}{c.badge && <b className={`rs-cbadge${c.ready ? ' hot' : ''}`}> · {c.badge}</b>}</span><RecipeNote rs={c.recipes} named /><ThenBuild items={c.build} word={c.state === 'researched' ? 'build' : 'then build'} /></span>
                   </button>
                 ))}
                 {d === 1 && gn.filter(rn => GLOBAL_LANE[rn.key] === l.name).map(rn => (
@@ -277,6 +283,7 @@ function ReadyCard({ s, cs, send, n, on, pick }: { s: GameState; cs: Choice[]; s
             ? <span className="rs-line">{p.key.icon} <Delta from={p.key.before} to={p.key.after} unit={p.key.unit ? ` ${p.key.unit}` : undefined} /></span>
             : p.ok && p.held.before !== p.held.after ? <span className="rs-line">◆ held <Delta from={p.held.before} to={p.held.after} /></span>
               : <span className="rs-line">{n.line}</span>}
+          <RecipeNote rs={n.recipes} named={named(n)} />
           <ThenBuild items={n.then} />
         </span>
         {n.note && <span className="rs-note" aria-hidden="true">!</span>}

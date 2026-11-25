@@ -28,13 +28,16 @@ export function chipsText(items: readonly CostItem[]): string {
   }).join(' · ');
 }
 
+/** A node's effect line with the materials of the good it opens (D-1103 point 318, the GUI's recipe note): "also bakes bread · from flour + water". */
+const lineOf = (n: { line: string; recipeLine?: string }): string => (n.recipeLine ? `${n.line} · ${n.recipeLine}` : n.line);
+
 /** One node on one line: marker, icon, name, effect line, its cost until owned (a locked node's too; Research adds the build
  *  cost), its note, its id or gate. */
 function nodeLine(n: RNode): string {
   const cost = n.state !== 'owned' && n.chips.length ? ` · ${chipsText(n.chips)}${n.then?.length ? `; then build ${chipsText(n.then)}` : ''}` : '';
   const note = n.note ? ` · ! ${n.note}${n.sources.length ? ` (${n.sources.join(', ')})` : ''}` : '';
   const tail = n.choice ? ` [${n.choice}]` : n.state === 'locked' && n.gate ? ` · ${n.gate}` : n.state === 'short' ? ` · ${n.why.join('; ')}` : n.state === 'off' ? ' · switched off' : '';
-  return `${mark(n)} ${n.icon} ${n.name}: ${n.line}${cost}${note}${tail}`;
+  return `${mark(n)} ${n.icon} ${n.name}: ${lineOf(n)}${cost}${note}${tail}`;
 }
 
 const keyText = (t: RTree): string => {
@@ -71,7 +74,7 @@ function lookLines(s: GameState, n: RNode, t: RTree | null): string[] {
   const where = t ? `${t.building}${n.row > 0 && n.branch !== 'step' && n.branch !== 'gold' ? ` · ${t.rows.find(r => r.tier === n.row + 1)?.name ?? ''}` : n.branch === 'gold' ? ' · Gold levels' : ''}` : 'Research';
   const out = [`${n.icon} ${n.name.toUpperCase()} · ${where} · ${mark(n)}`];
   if (n.flavour) out.push(`"${n.flavour}"`);
-  out.push(n.line);
+  out.push(lineOf(n));
   const p = previewBuy(s, n);
   if (p.ok) out.push(`After: ${buyPreviewText(p)}${p.topped ? ' (with the gold or goods it is short of)' : ''} · counts at End week`);
   const needs: string[] = [];
@@ -102,7 +105,7 @@ const readyLines = (s: GameState, goal: Goal | null, k = 5): string[] => {
   if (!rl.length) return [libraryOpen(s) ? 'READY NOW: nothing this week' : 'READY NOW: build the Library first (on the Base screen)'];
   return [`READY NOW (${Math.min(k, rl.length)} of ${all})`, ...rl.slice(0, k).map(n => {
     const p = previewBuy(s, n), pv = buyPreviewText(p);
-    return `  ${mark(n)} ${n.icon} ${n.name} · ${n.building || 'Research'}: ${n.line}${pv ? ` · ${pv}` : ''} · ${chipsText(n.chips)}${n.then?.length ? `; then build ${chipsText(n.then)}` : ''}${n.note ? ` · ! ${n.note}` : ''} [${n.choice}]`;
+    return `  ${mark(n)} ${n.icon} ${n.name} · ${n.building || 'Research'}: ${lineOf(n)}${pv ? ` · ${pv}` : ''} · ${chipsText(n.chips)}${n.then?.length ? `; then build ${chipsText(n.then)}` : ''}${n.note ? ` · ! ${n.note}` : ''} [${n.choice}]`;
   })];
 };
 
@@ -137,7 +140,7 @@ export const RESEARCH_SCREEN: Render = (s, viewArg) => {
       out.push(`${l.icon} ${l.label.toUpperCase()}${l.next != null ? ` · next research ◆${l.next}, each one +${l.ramp}` : ''}`);
       for (const c of l.cards) {
         const t = c.state === 'built' ? '[v]' : c.state === 'researched' ? '[^]' : c.state === 'open' ? (c.badge.startsWith('◆') ? '[^]' : '[$]') : '[#]';
-        out.push(`${'  '.repeat(c.depth + 1)}${c.parent && laneOf(c.parent) === l.name ? '└ ' : ''}${t} ${c.icon} ${c.building}${c.state === 'built' && c.tier > 1 ? ` (${c.stepName})` : ''} · ${c.line}${c.badge ? ` · ${c.badge}` : ''}${c.build?.length ? ` · ${c.state === 'researched' ? 'build' : 'then build'} ${chipsText(c.build)}` : ''}`);
+        out.push(`${'  '.repeat(c.depth + 1)}${c.parent && laneOf(c.parent) === l.name ? '└ ' : ''}${t} ${c.icon} ${c.building}${c.state === 'built' && c.tier > 1 ? ` (${c.stepName})` : ''} · ${lineOf(c)}${c.badge ? ` · ${c.badge}` : ''}${c.build?.length ? ` · ${c.state === 'researched' ? 'build' : 'then build'} ${chipsText(c.build)}` : ''}`);
       }
       for (const rn of globalNodes(s).filter(n => GLOBAL_LANE[n.key] === l.name)) out.push(`    ${nodeLine(rn)}`);
     }

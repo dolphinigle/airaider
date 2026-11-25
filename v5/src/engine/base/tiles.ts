@@ -5,11 +5,11 @@
 // week (runHomeWork), buildingWp, both UIs and the auto-player read it. Pure: no state changes.
 
 import { P } from '../params';
-import { BUILDINGS, GOODS } from '../data';
+import { BUILDINGS } from '../data';
 import type { BuildingState, GameState, TilePlan, TileRow } from '../types';
 import { haltsGood } from '../calendar';
 import { activeNodes } from './rules';
-import { goodValue, isProduction, treeOf, unitWork, inputUnits } from './tree';
+import { goodValue, isProduction, recipesAt, treeOf, unitWork, inputUnits } from './tree';
 
 const EPS = 1e-9;
 
@@ -19,8 +19,8 @@ export function unlockedGoods(s: GameState, b: BuildingState, act = activeNodes(
   return [...def.base.goods, ...treeOf(b.name).filter(n => n.kind === 'yield' && act[n.id]).map(n => n.good!)];
 }
 
-/** A good's recipes at a building (alternatives; [] for a good gathered from nothing). */
-export const recipesAt = (building: string, good: string): string[][] => GOODS[good]?.sources.find(x => x.building === building)?.recipes ?? [];
+/** A good's recipes at a building (alternatives; [] for a good gathered from nothing): tree.ts's. */
+export { recipesAt };
 
 // ------------------------------------------------------------ D-0871: one tile, one recipe
 // A tile's paint is a tile key: the good's name where the building has one way to make it (or gathers it from nothing), else the
