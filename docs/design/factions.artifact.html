@@ -94,7 +94,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <li><b>The Embassy is a T2 production building</b> with the same mechanics as the others: workers, tiles, Effectiveness, tiers, gold levels, bought tiles, make-until targets, Auto. Each tile is set to the faction it lobbies. Its Job skill is <b>Negotiation</b> (Claude's pick of the designer's two). It takes at most half the factions in workers. Factions open at the end of T1 or the start of T2. The name stays; a scenario may rename or repurpose buildings (points 351, 352, 355, 358, 364).</li>
     <li><b>Favour decays by a fixed amount a week,</b> the reached step's, never a share of the stock as goods do. A point is worth 0.5 WP; the Embassy makes 2 points a WP, with no penalty (points 377, 379).</li>
     <li><b>The ladder:</b> 10, 20, 40, 80, 160, 320, 640, 1000. At 10 faction quests open; from 10 a tiny decay starts, and decay never takes favour below 10. A higher step replaces the lower in its lane. One Embassy worker at a tier's jump row (Lv 11 / 16 / 21) holds its step exactly (points 370, 375, 379).</li>
-    <li><b>Two lanes a faction.</b> The <b>value lane</b> (40 / 160 / 640, T2 / T3 / T4) carries the decay; its meter fills at the step's total decay and pays from the faction's own value pool: goods, gold, items or a random pool. The pool grows with the steps, and some entries need a minimum step. The <b>free lane</b> (20 / 80 / 320 / 1000) adds a small upkeep, 0.1 of a worker; its meter counts weeks, not WP, and pays rewards such as captives or recruits of the faction's own kind, better at each step. Both lanes roll a hidden reward from the faction's loot table, about one reward every 4 weeks between them (points 381-383, 399). <b>The lanes add two one-time rows:</b> the race search blueprint, at a very high chance from the start until it is owned; and at the 1000 step the faction's T5 building unlock, at a very high chance until it is owned (point 399).</li>
+    <li><b>Two lanes a faction.</b> The <b>value lane</b> (40 / 160 / 640, T2 / T3 / T4) carries the decay; its meter fills at the step's total decay and pays from the faction's own value pool: goods, gold, items or a random pool. The pool grows with the steps, and some entries need a minimum step. The <b>free lane</b> (20 / 80 / 320 / 1000) adds a small upkeep, 0.1 of a worker; its meter counts weeks, not WP, and pays rewards such as captives or recruits of the faction's own kind, better at each step. Both lanes roll a hidden reward from the faction's loot table, about every 8 weeks on the value lane and every 12 on the free lane (points 381-383, 399, 430). <b>The lanes add two one-time rows:</b> the race search blueprint, at a very high chance from the start until it is owned; and at the 1000 step the faction's T5 building unlock, at a very high chance until it is owned (point 399).</li>
     <li><b>A race's search is a blueprint:</b> a favour lane draws it at a very high chance until it is owned (point 399; was an event at the first reach of 10). It is the blueprint of the race the faction's rewards are coded for (point 396), and it opens a free upgrade: that race can be ticked on the Kin notice (the Inn and the Captive Market). Races are no longer bought there (point 385).</li>
     <li><b>T5 for now:</b> every building has one T5 upgrade, +10% Effectiveness flat, locked behind a blueprint, which a faction's T5 unlock gives. T5 postgame buildings are FT-043 (point 368).</li>
     <li><b>Quest favour is a free bonus:</b> a faction quest pays its usual budget plus favour worth about 20% of it, outside the calc, and may cost favour with another faction (+50% to A, −30% to B). Each faction past 10 deals a quest or request with odds 1/X a week, X the number of factions; each running faction conflict event (any of the six shapes) adds 0.5 a week from its two factions, at most 2 such events at once: 1-2 faction quests a week (points 365, 373, 374, 387).</li>
@@ -183,6 +183,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <blockquote>"loot table: pls design and propose"<cite>the designer, 2026-11-26 (D-1103 point 426)</cite></blockquote>
     <blockquote>"do derive it as much as possible from the faction table"<cite>the designer, 2026-11-26 (D-1103 point 427)</cite></blockquote>
     <blockquote>"loot lean should weight more for this, i suggest 5. for goods too. free lane unit star is too high if guaranteed??? 20 is good. 80 is good.. 320 should be 3.5 or 4. 1000 should be 4* or 4.5*. we want 5* to be VERY RARE not this "always in 1000"?????????????"<cite>the designer, 2026-11-26 (D-1103 point 428)</cite></blockquote>
+    <blockquote>"no 5 for everything leaned by faction. for fre elane: usual unit should be 2, 2.5, 3, and 3.5 -- then 1 in 4 half above that."<cite>the designer, 2026-11-26 (D-1103 point 429)</cite></blockquote>
+    <blockquote>"hmm actually, i think im ok making it half star higher (so 2.5, 3, 3.5, 4), BUT, make it every 12 weeks instead of every 8 weeks"<cite>the designer, 2026-11-26 (D-1103 point 430)</cite></blockquote>
   </details>
 </section>
 
@@ -238,7 +240,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <tbody>
       <tr><td><b>Where it sits</b> <span class="tag ok">designer</span></td><td>On the normal quest board, in the place of a card of the same difficulty. The board shows the requests too (point 397).</td></tr>
       <tr><td><b>Who brings it</b> <span class="tag ok">designer</span></td><td>The faction's envoy, in the faction's voice; the AI writes the card from its backstory and how it talks.</td></tr>
-      <tr><td><b>Leans</b> <span class="tag ok">designer</span></td><td>Like the War Room's reward ticks: a lean weighs a row 3 plain rows (<code>P.loot.leanMult</code>). Claude's proposal (point 401): the same ×3 on every table the deal draws from, set by the faction's quest profile below.</td></tr>
+      <tr><td><b>Leans</b> <span class="tag ok">designer</span></td><td>Like the War Room's reward ticks: a lean weighs a row as plain rows; <b>a faction's leans weigh 5</b> (point 429; the War Room's own lean stays 3, <code>P.loot.leanMult</code>). Claude's proposal (point 401): the same ×5 on every table the deal draws from, set by the faction's favours below.</td></tr>
       <tr><td><b>Its loot table</b> <span class="tag ok">designer</span></td><td>Each faction has its own: the general table plus its unique rows. Its quests, requests and events draw from it (point 398). The unique rows: <b>favour</b>, converted from the budget at its value (0.5 WP a point), on top of the free ~20% bonus (point 399); the <b>specific skill raise</b> of its skills; the <b>specific Skill XP</b> of its skills. Both items leave the general table (points 397, 399).</td></tr>
       <tr><td><b>Its skills</b> <span class="tag ok">designer</span></td><td>Its favoured skills (point 402), 2-3, also its raises and Skill XP; Claude's: the 21 skills split so every one has a faction (9 factions: 2.3 each). An elf-coded faction gives Nature.</td></tr>
       <tr><td><b>Pay</b> <span class="tag">Claude's</span></td><td>Favour on a win only; a lost quest pays none and costs none. Leaving a faction quest on the board costs nothing.</td></tr>
@@ -248,7 +250,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   </table></div>
 
   <h3>A faction's favours: what it leans on <span class="tag ok">designer, points 401-402</span></h3>
-  <p>A faction's work should feel like its own on every line of the card, with no new system. Its data holds its <b>favours</b>; <b>whenever a deal rolls a skill, a trait, a style or a good, the rows it favours weigh ×3</b> (<code>P.loot.leanMult</code>).</p>
+  <p>A faction's work should feel like its own on every line of the card, with no new system. Its data holds its <b>favours</b>; <b>whenever a deal rolls a skill, a trait, a style or a good, the rows it favours weigh ×5</b> (point 429).</p>
   <div class="scroll"><table>
     <thead><tr><th>Favour</th><th>Size</th><th>The rolls it leans</th><th>Example (an elf-coded faction)</th></tr></thead>
     <tbody>
@@ -286,7 +288,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
       <tr><td><b>Where</b> <span class="tag ok">designer</span></td><td>Half of all faction quests, on any difficulty, carry one, in addition to every other mod. It is no T3 or T4 mod and takes no counter slot.</td></tr>
       <tr><td><b>The rule</b> <span class="tag ok">designer, point 404</span></td><td>The squad deals <b>40% less damage</b>; a merc with the chosen <b>X hits ×4</b>. X is one of the 17 non-battle skills or a race trait (backgrounds removed, point 407): one version for each answer, 26 in all.</td></tr>
       <tr><td><b>Readings</b> <span class="tag">Claude's</span></td><td>The ×4 is on top of the cut (×0.6 × 4 = ×2.4). Every merc that has X hits ×4; a skill X hits with its level in X in place of its battle skill, so a Lv 3 talker on a Lv 16 quest is a weak answer. With a squad of 4 and one answer at par strength: 3 × 0.6 + 2.4 = 4.2, about 5% above a plain fight; unanswered, 2.4 of 4, a fight that needs about +67% Effectiveness.</td></tr>
-      <tr><td><b>Which</b> <span class="tag">Claude's</span></td><td>The answer rolled with the faction's favours ×3: its favoured skills and race. A race's mercs hit ×4 with their own battle skill.</td></tr>
+      <tr><td><b>Which</b> <span class="tag">Claude's</span></td><td>The answer rolled with the faction's favours ×5: its favoured skills and race. A race's mercs hit ×4 with their own battle skill.</td></tr>
       <tr><td><b>The card</b></td><td>Shows the mod and its answer ("needs: Negotiation", "needs: an elf"), where a counter mod shows its item.</td></tr>
       <tr><td><b>How it looks</b></td><td>X's holder deals damage in the engine; the AI tells how (talks the foes down, brings the roof down, turns the beasts).</td></tr>
     </tbody>
@@ -324,7 +326,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <thead><tr><th>Piece</th><th>Rule</th></tr></thead>
     <tbody>
       <tr><td><b>A reward</b></td><td>Each lane has a loot table (the loot system's, scaled to the lane). It rolls a loot type; the lane's meter fills toward it; when full, the reward arrives by event. The prize stays hidden until then. The value lane's meter counts WP (the reward's required WP); the free lane's counts weeks, with no WP price (points 381-383).</td></tr>
-      <tr><td><b>Its size</b></td><td>About 8 weeks of its lane on average, so with two lanes a faction sends a reward about every 4 weeks. It varies by reward: a costlier value reward needs more WP, a better free reward more weeks; the table's weights keep the average near 8 (point 384). Value lane rewards worth 72 / 150 / 308 WP at T2 / T3 / T4; the free lane one reward every 8 weeks on its step, better at each step.</td></tr>
+      <tr><td><b>Its size</b></td><td>About 8 weeks on the value lane and 12 on the free lane (point 430), so a faction sends a reward about every 4.8 weeks. It varies by reward: a better free reward takes more weeks (point 384). Value lane rewards worth 72 / 150 / 308 WP at T2 / T3 / T4; the free lane's units better at each step (<a href="#loottables">the loot tables</a>).</td></tr>
       <tr><td><b>Saved and carried</b></td><td>If favour drops below a lane's step, its rolled reward is saved and resumes when favour climbs back. A climb finishes the reward in progress first. Leftover fill carries over.</td></tr>
       <tr><td><b>The tables</b></td><td>Each faction's own, from its specialization: value lane goods, gold, items or a random pool; second lane recruits of its race, captives and the like. Some entries need a minimum step.</td></tr>
       <tr><td><b>The Embassy's cap</b></td><td>At the T4 cap its 4 workers hold about four factions at the top, with quest favour covering the extra 0.1.</td></tr>
@@ -342,9 +344,9 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <thead><tr><th>From the roster row</th><th>What it does to the table</th></tr></thead>
     <tbody>
       <tr><td><b>Race</b></td><td>Every recruit and captive ticket it deals is of its race (point 377): the Orc Horde's are orcs.</td></tr>
-      <tr><td><b>Skills</b> (the item lean)</td><td>Two rows of its own: <b>Raise a skill</b> and <b>Skill XP</b> in their specific form, the skill one of its skills, at the general rows' cells, each weighing 3 (<code>leanMult</code>). The specific forms leave the general table (points 397, 399), so only a faction deals them.</td></tr>
-      <tr><td><b>Loot lean</b></td><td>Its row weighs 3, as a War Room lean does; <b>Items and Goods weigh 5</b> (point 428). Gold, not a row, leans its chance as a weight of 3 against the rest: medium's 40% becomes 67%. Items: every item row weighs 5. XP items: the Skill XP row, every form. None: nothing.</td></tr>
-      <tr><td><b>Favoured goods</b></td><td>A goods draw picks among the tier's goods with its goods weighing 3 (the favours' rule, point 401).</td></tr>
+      <tr><td><b>Skills</b> (the item lean)</td><td>Two rows of its own: <b>Raise a skill</b> and <b>Skill XP</b> in their specific form, the skill one of its skills, at the general rows' cells, each weighing 5 (point 429). The specific forms leave the general table (points 397, 399), so only a faction deals them.</td></tr>
+      <tr><td><b>Loot lean</b></td><td>Its row weighs 5, like everything a faction leans (point 429). Gold, not a row, leans its chance as a weight of 5 against the rest: medium's 40% becomes 77%. Items: every item row weighs 5. XP items: the Skill XP row, every form. None: nothing.</td></tr>
+      <tr><td><b>Favoured goods</b></td><td>A goods draw picks among the tier's goods with its goods weighing 5 (the favours' rule, points 401, 429).</td></tr>
       <tr><td><b>T5 blueprint</b></td><td>Its one-time row at 1000 (below).</td></tr>
     </tbody>
   </table></div>
@@ -356,7 +358,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <tbody>
       <tr><td><b>Faction quests and requests</b></td><td>The quest's own difficulty and budget, as any quest (point 398). One more row, <b>Favour</b>, at Common: it takes the budget left, 5 gold a point (0.5 WP), on top of the free bonus (point 399). Only quests and requests have it.</td></tr>
       <tr><td><b>The value lane</b> (40 / 160 / 640)</td><td>One reward is one pull worth <b>8 weeks of the step's decay</b>: 72 / 150 / 308 WP, so <b>720 / 1,496 / 3,080 gold</b>, at <b>medium / hard / nightmare</b> odds and gold chance, the difficulties of T2 / T3 / T4. The meter fills to the pull's worth, so a reward takes about 8 weeks, ±10% by the variance. The prize stays hidden until it arrives.</td></tr>
-      <tr><td><b>The free lane</b> (20 / 80 / 320 / 1000)</td><td>Counts weeks, no budget (point 383). Only units and the two blueprints, below.</td></tr>
+      <tr><td><b>The free lane</b> (20 / 80 / 320 / 1000)</td><td>Counts weeks, no budget (point 383): <b>a reward about every 12 weeks</b> (point 430). Only units and the two blueprints, below.</td></tr>
     </tbody>
   </table></div>
 
@@ -369,23 +371,23 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <div class="scroll"><table>
     <thead><tr><th>Step</th><th>The unit's star</th><th>Weeks</th></tr></thead>
     <tbody>
-      <tr><td><b>20</b></td><td>2★, or 2½★ one time in 4</td><td rowspan="4">7 weeks for the lower star, 11 for the half star above: 8 on average, the better one slower (point 384)</td></tr>
+      <tr><td><b>20</b></td><td>2½★, or 3★ one time in 4</td><td rowspan="4">10½ weeks for the usual star, 16½ for the half star above: <b>12 on average</b> (point 430), the better one slower (point 384)</td></tr>
       <tr><td><b>80</b></td><td>3★, or 3½★ one time in 4</td></tr>
       <tr><td><b>320</b></td><td>3½★, or 4★ one time in 4</td></tr>
       <tr><td><b>1000</b></td><td>4★, or 4½★ one time in 4</td></tr>
     </tbody>
   </table></div>
-  <p>The designer's stars (point 428): <b>5★ stays very rare</b>, so the free lane never deals one; the top step tops out at 4½★. A unit is a recruit or a captive ticket of its race, recruits weighing 2 and captives 1 (the designer's "captives half of the recruits"), its loot lean weighing 3; with no pens, always a recruit.</p>
+  <p>The designer's stars (points 428-430): <b>5★ stays very rare</b>, so the free lane never deals one; the top step tops out at 4½★. The rarer, slower rewards make the free lane a reward every 12 weeks, so with the value lane's 8 a faction at the top sends one about every 4.8 weeks. A unit is a recruit or a captive ticket of its race, recruits weighing 2 and captives 1 (the designer's "captives half of the recruits"), its loot lean weighing 5; with no pens, always a recruit.</p>
   <div class="scroll"><table id="laneFree"></table></div>
   <div class="scroll"><table>
     <thead><tr><th>One-time row</th><th>When</th><th>Chance</th></tr></thead>
     <tbody>
-      <tr><td><b>Race search blueprint</b> (point 399)</td><td>The free lane from 20, until owned</td><td rowspan="2">90% of the lane's draw while not owned (so about 99% within two rewards); 8 weeks, as a unit</td></tr>
+      <tr><td><b>Race search blueprint</b> (point 399)</td><td>The free lane from 20, until owned</td><td rowspan="2">90% of the lane's draw while not owned (so about 99% within two rewards); 12 weeks, as a unit</td></tr>
       <tr><td><b>T5 blueprint</b>, its one building (point 409)</td><td>The free lane at 1000, until owned</td></tr>
     </tbody>
   </table></div>
   <p class="note">Both blueprints sit in the free lane only: it opens at 20, before the value lane's 40, and its 1000 step is the T5 step. Percentages stay out: no +Effectiveness, cheaper prices or slower decay (point 358).</p>
-  <p class="note"><b>Worth a look:</b> the Items and Goods leans are faint at 40, since items sit at Rare and up (medium deals Rare 10% of the time) and goods share Common with few rows: the Eastern Empire's items 4.0% against 2.3% with no lean, the Southern Isles' goods 34% against 28%. With Items and Goods at 5 (point 428), from 160 the Empire's items are 20% against 10% with no lean, and 28% against 14% at 640. At 40 they are still 5.2% against 3.4%: medium odds deal Rare or better on only 11% of draws, and a row's weight cannot raise that.</p>
+  <p class="note">With every lean at 5 (point 429), the Eastern Empire's other items are 18% against 8% with no lean at 160, and 25% against 11% at 640. At 40 they are 4.3% against 1.9%: medium odds deal Rare or better on only 11% of draws, and a row's weight cannot raise that.</p>
 </section>
 
 <section id="elsewhere">
@@ -598,7 +600,7 @@ document.getElementById('rosterCoverage').innerHTML = `<thead><tr><th>Check</th>
 </script>
 <script>
 // D-1103 points 426-427: each faction's loot table from its roster row. LANE: tools/faction-lane-odds.ts, the first draw's % by loot lean and value step
-const LANE = {"Recruit ticket":{"40":[40,21.4,19.9,0.5,4.2,2.1,0.8,5,4.3,1.5],"160":[25,19.9,23.2,0.6,5.5,2.5,3.8,7,5.3,7.1],"640":[10,22.1,27.5,0.7,6.7,3,6,7.7,5.9,10.3]},"Gold":{"40":[66.7,15.7,0.6,0.4,3.9,2.6,0.6,4.2,4,1.1],"160":[50,17.6,0.7,0.6,5.7,3.3,3.5,6.5,5.6,6.6],"640":[25,24.5,1,0.9,8.6,4.7,6.9,9,7.7,11.7]},"Items":{"40":[40,28.3,1,0.7,6.6,4.5,0.5,6.8,6.8,4.7],"160":[25,26.4,0.9,0.7,6.7,4.3,2.3,6.8,6.7,20.1],"640":[10,29.4,1.1,0.8,7.7,4.8,3.5,7.5,7.5,27.7]},"Goods":{"40":[40,36.2,0.5,0.5,4.8,2.2,1.1,7.6,4.9,2.3],"160":[25,36.6,0.6,0.7,6,2.5,5.3,7.9,5.7,9.7],"640":[10,40.7,0.7,0.8,7.4,3.1,8.3,8.8,6.3,14.1]},"none":{"40":[40,28.3,1,0.8,7.1,4.7,1.1,7.6,7.2,2.3],"160":[25,26.4,1.1,0.9,8.6,4.9,5.3,9.7,8.3,9.7],"640":[10,29.4,1.2,1.1,10.3,5.7,8.3,10.8,9.3,14.1]},"Lootbox":{"40":[40,21.7,0.5,0.5,4.4,20.8,0.9,5.2,4.4,1.8],"160":[25,20.1,0.6,0.6,5.7,24.1,3.9,7.1,5.5,7.4],"640":[10,22.4,0.7,0.8,6.9,28.5,6.2,7.9,6.1,10.5]},"XP items":{"40":[40,26.7,0.9,0.5,4.8,3.9,0.9,5.6,14.8,1.9],"160":[25,24.6,0.9,0.7,6.3,4.1,4.5,7.7,18,8.4],"640":[10,27.4,1.1,0.8,7.8,4.8,7.4,8.5,19.9,12.5]},"Material ticket":{"40":[40,26.7,0.9,0.5,14.8,3.9,0.9,5.6,4.9,1.8],"160":[25,24.6,0.9,0.7,19.1,4.1,4.2,7.6,6,7.9],"640":[10,27.4,1,0.8,23.1,4.7,6.6,8.4,6.6,11.3]},"Captive ticket":{"40":[40,26.3,0.8,13.1,4.2,3.7,0.8,5.1,4.3,1.5],"160":[25,24.2,0.8,17.2,5.5,3.9,3.8,7,5.3,7.2],"640":[10,26.9,1,20.8,6.7,4.5,6,7.7,5.9,10.3]}};
+const LANE = {"Recruit ticket":{"40":[40,20.1,23.8,0.3,3.1,1.5,1,5.8,3.1,1],"160":[25,18.4,27.9,0.4,4.1,1.8,4.7,8.4,3.9,5.3],"640":[10,20.5,33.2,0.5,4.9,2.1,7.4,9.3,4.3,7.5]},"Gold":{"40":[76.9,10.9,0.4,0.3,2.5,1.7,0.6,3.6,2.5,0.6],"160":[62.5,13,0.5,0.4,3.8,2.3,3.5,6.4,3.7,4.1],"640":[35.7,20.7,0.8,0.7,6.4,3.8,7.8,10.1,5.9,8.3]},"Items":{"40":[40,28.3,0.9,0.7,6.1,4.3,0.8,8.5,6.2,4.3],"160":[25,26.1,0.9,0.7,6.2,4.1,3.5,9.1,6.2,18.4],"640":[10,29,1,0.8,7.1,4.6,5.2,10.1,6.9,25.1]},"Goods":{"40":[40,36.2,0.4,0.4,4.1,2,1.5,9.4,4.2,1.9],"160":[25,35.8,0.5,0.6,5.2,2.3,7,10.8,4.9,7.9],"640":[10,39.9,0.6,0.7,6.4,2.7,11,12,5.5,11.3]},"none":{"40":[40,28.3,1,0.7,6.4,4.4,1.5,9.4,6.5,1.9],"160":[25,26.1,1,0.8,7.6,4.6,7,12.8,7.4,7.9],"640":[10,29,1.2,1,9,5.3,11,14.1,8.2,11.3]},"Lootbox":{"40":[40,20.2,0.3,0.3,3.2,24.5,1,5.9,3.2,1],"160":[25,18.6,0.4,0.5,4.2,28.7,4.7,8.5,4,5.3],"640":[10,20.6,0.5,0.6,5.1,34.1,7.5,9.5,4.4,8]},"XP items":{"40":[40,25.9,0.8,0.4,3.4,3.4,1.1,6.2,17.3,1.6],"160":[25,23.6,0.8,0.5,4.5,3.5,5.5,9,21.4,6.1],"640":[10,26.2,0.9,0.6,5.7,4.1,9.4,9.9,23.7,9.5]},"Material ticket":{"40":[40,25.9,0.8,0.4,17.5,3.4,1.1,6.2,3.5,1.3],"160":[25,23.6,0.8,0.5,22.8,3.5,5,8.9,4.3,5.6],"640":[10,26.2,0.9,0.6,27.7,4,7.8,9.9,4.7,8.3]},"Captive ticket":{"40":[40,25.7,0.7,15.9,3.1,3.3,1,5.8,3.2,1],"160":[25,23.4,0.7,21.1,4.1,3.4,4.7,8.4,3.9,5.3],"640":[10,26,0.9,25.6,5,3.9,7.4,9.3,4.4,7.8]}};
 const LANE_COLS = ['Gold', 'Goods', 'Recruit', 'Captive', 'Material ticket', 'Lootbox', 'Its raise', 'Its Skill XP', 'Other Skill XP', 'Other items'];
 const LEAN_COL = { Gold: [0], Goods: [1], 'Recruit ticket': [2], 'Captive ticket': [3], 'Material ticket': [4], Lootbox: [5], 'XP items': [7, 8], Items: [6, 9] };
 const STEP_INFO = { 40: 'T2, medium odds, 720 gold', 160: 'T3, hard odds, 1,496 gold', 640: 'T4, nightmare odds, 3,080 gold' };
@@ -611,7 +613,7 @@ function laneTable(step) {
 document.getElementById('laneSteps').innerHTML = [40, 160, 640].map(s => `<button role="tab" data-step="${s}">Favour ${s} <span class="note">${STEP_INFO[s]}</span></button>`).join('');
 document.getElementById('laneSteps').addEventListener('click', e => { const b = e.target.closest('button'); if (b) laneTable(+b.dataset.step); });
 laneTable(40);
-const unitSplit = lean => lean === 'Recruit ticket' ? [3, 1] : lean === 'Captive ticket' ? [2, 3] : [2, 1];
+const unitSplit = lean => lean === 'Recruit ticket' ? [5, 1] : lean === 'Captive ticket' ? [2, 5] : [2, 1];
 document.getElementById('laneFree').innerHTML = `<thead><tr><th>Faction</th><th>Its units</th><th>Recruit : captive</th><th>Race blueprint</th><th>T5 blueprint</th></tr></thead><tbody>` +
   ROSTER.map(f => { const [r, c] = unitSplit(f.lean), p = x => Math.round(100 * x / (r + c));
     return `<tr><td><b>${f.name}</b></td><td>${RACE_SHOWN[f.race]}</td><td>${p(r)}% : ${p(c)}%${f.lean === 'Recruit ticket' || f.lean === 'Captive ticket' ? ' <b>(its lean)</b>' : ''}</td><td>${RACE_SHOWN[f.race]} search</td><td>${f.t5}</td></tr>`; }).join('') + '</tbody>';
@@ -658,7 +660,7 @@ document.getElementById('laneFree').innerHTML = `<thead><tr><th>Faction</th><th>
   <h2>Open questions</h2>
   <ul>
     <li><b>The system is designed</b> (points 342-410), <b>faction quests too</b> (points 396-408: favours, the faction-or-not roll, weird mods), and <b>the roster is accepted</b> (points 409-424, <a href="#roster">the roster</a>). Favoured goods stay temporary until the goods reshuffle.</li>
-    <li><b>Each faction's loot table:</b> <a href="#loottables">Claude's proposal</a>, derived from the roster row (points 426-428), for the designer's review. After it, the engine build.</li>
+    <li><b>Each faction's loot table:</b> <a href="#loottables">Claude's proposal</a>, derived from the roster row (points 426-430), for the designer's review. After it, the engine build.</li>
     <li><b>The tiny decay from 10:</b> 1 favour a week (point 425).</li>
     <li><b>A merc's origin faction:</b> flavour on the merc's card, one of the nine or factionless (point 425).</li>
   </ul>
