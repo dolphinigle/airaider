@@ -83,7 +83,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <ul>
     <li><b>The key goal is world-building:</b> the world feels alive, and the company is not the only one out there (point 343).</li>
     <li><b>A faction's effect is special quests, requests and events,</b> including special quests with "weird" mods (point 336).</li>
-    <li><b>The starting set:</b> one faction per race, plus a few hostile ones. Each faction has a home base on the world map and a reward specialization (point 337). The art stays faction-free: banners and marks drawn by code (point 203).</li>
+    <li><b>The starting set:</b> one faction per race (point 337). Hostile factions are shelved for now (point 395).</li>
+    <li><b>What a faction is, set by the scenario:</b> a name; a home base (on the world map, later); a backstory that includes its leader and how it reaches the company (envoys and the like, never the ruler in person); how it talks; a banner, drawn by code or by gpt-image; its reward pools (the two lanes' loot tables); and a starting favour. No natural friends or rivals (point 395). Claude's readings: the race stays a fact of the faction; a starting favour of 10 or more gives the race's blueprint when factions open, and one below 0 is a debt. Unit art stays faction-free (point 203).</li>
     <li><b>Everything carries a faction:</b> quests, requests and events. Before the Embassy is built they all belong to "no faction": flavour only, no favour gained or lost (point 349).</li>
     <li><b>Quests move favour:</b> a faction's quest raises favour with it and sometimes lowers it with another (point 349).</li>
     <li><b>Favour is a good with a value:</b> stored as one inside the engine, shown properly as each faction's favour, never as an Inventory line. Favour below 0 is the same value, negative. Both are balanced against the Core Balancing Table. <b>Unlike any other good, it can go below 0</b> (points 351, 356, 358).</li>
@@ -95,8 +96,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <li><b>T5 for now:</b> every building has one T5 upgrade, +10% Effectiveness flat, locked behind a blueprint, which a faction's T5 unlock gives. T5 postgame buildings are FT-043 (point 368).</li>
     <li><b>Quest favour is a free bonus:</b> a faction quest pays its usual budget plus favour worth about 20% of it, outside the calc, and may cost favour with another faction (+50% to A, −30% to B). Each faction past 10 deals a quest or request with odds 1/X a week, X the number of factions; each running faction conflict event (any of the six shapes) adds 0.5 a week from its two factions, at most 2 such events at once: 1-2 faction quests a week (points 365, 373, 374, 387).</li>
     <li><b>Favour below 0 is a debt:</b> valued at half, with no recovery; only the faction's quests or Embassy tiles repay it. Hostile events from debt come later (points 369, 376, 380).</li>
-    <li><b>Relations between factions are events</b> (Battle Brothers): a war or an alliance between two factions lasts about 10 weeks and is forecast ahead. A war's quests pay +50% to one side and cost −30% to the other; an alliance's quest for one also gives the other +25% (Claude's). Between events, factions are neutral to each other. Each faction's natural rivals and friend, with an AI-written reason, only weight which pairs the events pick (points 345, 347, 387).</li>
-    <li><b>A faction's leans</b> (not "temper") say what it leans on. What a lean means is still to be designed, so it has no effect yet. The AI writes the factions' flavour text (points 347, 358).</li>
+    <li><b>Relations between factions are events</b> (Battle Brothers): a war or an alliance between two factions lasts about 10 weeks. A war's quests pay +50% to one side and cost −30% to the other; an alliance's quest for one also gives the other +25% (Claude's). Between events, factions are neutral to each other. There are no natural rivals or friends; Claude's reading: an event picks its pair and its shape at random (points 345, 347, 387, 395).</li>
+    <li><b>Leans belong to quest design,</b> a separate system for the factions' quests, not to the faction system (point 395).</li>
     <li><b>The Market loses its Trader slot,</b> toggles, Effectiveness and premium tickets. Its upgrades raise the tiers of the items it offers. It is built together with the Embassy (point 356).</li>
     <li><b>Moved or held back:</b> wars and crises are long-lasting events (FT-041); attention goes to events; leaders are a todo needing an NPC unit (FT-042); world news waits for the system. Cut for now: land that changes, strength, a world crisis, a generated past (points 345-348).</li>
   </ul>
@@ -151,6 +152,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <blockquote>"trade is goods and relic requests"<cite>the designer, 2026-11-26 (D-1103 point 391)</cite></blockquote>
     <blockquote>"forecast etc is part of events rework, nto here."<cite>the designer, 2026-11-26 (D-1103 point 392)</cite></blockquote>
     <blockquote>"it should have a winner, just that the winner/loser has no effect in game, just flavor."<cite>the designer, 2026-11-26 (D-1103 point 393)</cite></blockquote>
+    <blockquote>"faction should be (determined per scenario): name, home base (world map thing later), backstory including leader and how they contact us (envoys, etc, definitely not the royalty themself for example for kingdsom), how they talk, (what they want is weird? wtf is that?) banner (either code drawn or gpt drawn), reward pools. LEANS is part of their quest design , which should be a separate system. no natural friends/rivals, we alreayd talked about this. i think we instead want a starting favour. -- i think for hostile faction we can shelf them for now."<cite>the designer, 2026-11-26 (D-1103 point 395)</cite></blockquote>
   </details>
 </section>
 
@@ -176,15 +178,14 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <div class="card"><b>Favour <span class="tag ok">designer</span></b><span>A good for each faction, worth 0.5 WP a point, shown as favour, never in the Inventory. No cap. It drops each week by the fixed decay of the value step it has reached, and that decay is paid back through the value lane. Below 0 it is a debt, valued at half, that never recovers on its own.</span></div>
     <div class="card"><b>The Embassy <span class="tag ok">designer</span></b><span>A T2 Negotiation production building. One WP fills one tile, and each tile makes 2 favour for the faction it is set to, with no penalty. All tiles on one faction goes deep; spread over several keeps them friendly. Make-until targets ("hold the elves at 160") and Auto work as at any workshop. At most half the factions in workers.</span></div>
     <div class="card"><b>Quests move favour <span class="tag ok">designer</span></b><span>A faction's quest pays its usual budget plus favour worth about 20% of it, free and outside the calc. Some also cost favour with another faction, which offsets it (+50% to A, −30% to B). The board asks: whose friend are you?</span></div>
-    <div class="card"><b>Relations between factions <span class="tag ok">designer</span></b><span>Events, not a table: one of six shapes (military, trade, intelligence; conflict or alliance) for about 10 weeks, forecast ahead, with its own quests and requests (about 5) and side-picks. At most 2 faction conflict events run at once; other events do not count. Between them factions are neutral to each other; natural rivals and friends only weight the pairs. Both sides deal work and you pick whose to take; a conflict ends with a winner and a loser, flavour only, with no effect in the game (point 393). Forecast and start rate belong to the events rework (point 392).</span></div>
-    <div class="card"><b>Leans <span class="tag">to design</span></b><span>What a faction leans on. What a lean means is not designed yet, so it has no effect for now.</span></div>
+    <div class="card"><b>Relations between factions <span class="tag ok">designer</span></b><span>Events, not a table: one of six shapes (military, trade, intelligence; conflict or alliance) for about 10 weeks, forecast ahead, with its own quests and requests (about 5) and side-picks. At most 2 faction conflict events run at once; other events do not count. Between them factions are neutral to each other; the pair is picked at random (no natural rivals, point 395). Both sides deal work and you pick whose to take; a conflict ends with a winner and a loser, flavour only, with no effect in the game (point 393). Forecast and start rate belong to the events rework (point 392).</span></div>
+    <div class="card"><b>What a faction is <span class="tag ok">designer</span></b><span>Set by the scenario: name, home base, backstory (with its leader and its envoys), how it talks, banner, reward pools, starting favour (point 395). Leans move to the factions' quest design, a separate system.</span></div>
     <div class="card"><b>The ladder and its two lanes <span class="tag ok">designer</span></b><span>10, 20, 40, 80, 160, 320, 640, 1000. The value lane (40 / 160 / 640) pays from the faction's value pool at the decay it costs; the second lane (20 / 80 / 320 / 1000), at 0.1 of a worker, pays rewards of the faction's kind, and its 1000 meter's first fill opens the faction's T5. Each faction is then just two lists: its two loot tables.</span></div>
     <div class="card"><b>The Market <span class="tag ok">designer</span></b><span>No Trader, no toggles, no Effectiveness, no premium tickets. Upgrades raise the tiers of the items it offers. Built with the Embassy, so Negotiation always has a Job.</span></div>
   </div>
   <h3>Claude's additions <span class="tag">draft</span></h3>
   <ul>
     <li><b>Favour tilts the board:</b> the week's deal draws its factions by favour, so friends send more work. Each faction's weird-mod special quests appear only from friendly up.</li>
-    <li><b>A faction's goods:</b> from its leans it makes some goods and wants others; its events (a war, a famine) move those prices. That gives "B is a food producer" its effect.</li>
     <li><b>Its people:</b> taking a faction's people captive costs favour with it, and freeing them gains favour. A merc's own faction shows on their card, ready for relationships.</li>
   </ul>
   <h3>One relation engine, three kinds</h3>
@@ -260,13 +261,13 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <div class="card"><b>World map</b><span>Each faction's home base; hostile camps; a place marked for a while by a war or crisis, drawn by code.</span></div>
     <div class="card"><b>Relationships</b><span>The same relation engine; a merc's own people show on their card.</span></div>
     <div class="card"><b>The Contracts Office</b><span>Its requests gain a faction sender.</span></div>
-    <div class="card"><b>Scenarios</b><span>A scenario picks its factions, their leans and their relations.</span></div>
+    <div class="card"><b>Scenarios</b><span>A scenario sets its factions: each one's name, home base, backstory, voice, banner, reward pools and starting favour (point 395).</span></div>
   </div>
 </section>
 
 <section id="content">
   <h2>Content drafts <span class="tag">after the system</span></h2>
-  <p>First readings, kept for when the roster is drawn up from the leans.</p>
+  <p>First readings, kept for when the roster is drawn up.</p>
   <h3>The starting roster</h3>
   <div class="scroll"><table>
     <thead><tr><th>Faction</th><th>Race</th><th>Reward specialization (draft)</th><th>Flavour</th></tr></thead>
@@ -282,7 +283,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
       <tr><td>The orc warbands</td><td>Orcs</td><td>Great captives</td><td>Raiders who trade in prisoners</td></tr>
     </tbody>
   </table></div>
-  <h3>Hostile factions <span class="tag no">needs thinking</span></h3>
+  <h3>Hostile factions <span class="tag no">shelved (point 395)</span></h3>
   <p>A sketch (point 338): Bandits, Cultists, the Inquisitors and a court of Vampires, enemy types that already act like factions. Like RimWorld's pirates they cannot be befriended; they send raids and are the targets of other factions' requests. Monsters (Slimes, Insects, Beasts and the like) are not factions. The orc race faction and the Greenskins foes are different groups.</p>
   <h3>Rewards</h3>
   <ul>
@@ -330,7 +331,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 <section id="questions">
   <h2>Open questions</h2>
   <ul>
-    <li><b>System tasks left (point 394):</b> (1) what a faction is: its fields and its backstory; (2) what a lean means; (3) hostile factions; (4) whether special quests sit on the normal board with a faction badge or on the faction's own board.</li>
+    <li><b>System task left:</b> whether special quests sit on the normal board with a faction badge or on the faction's own board. What a faction is, leans and hostile factions were settled in point 395.</li>
+    <li><b>Separate system, next:</b> the factions' quest design, where leans live.</li>
     <li><b>Numbers, set with the balance:</b> the tiny decay from 10 (Claude's: 1 favour a week).</li>
     <li><b>After the systems:</b> each faction's two loot tables, and which building's T5 blueprint it gives.</li>
     <li>Events rework: hostile events from debt; the conflict events' forecast and timing.</li>
