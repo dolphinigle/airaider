@@ -434,6 +434,8 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 
 315. **Warehouse items sell for half their value.** The designer, verbatim: "add the ability to sell warehouse items for 75% of its price" then "50*". So an open stack in the Inventory has "Sell one" (`sellItem`, choice `ivs`): one consumable for `P.inventory.sellShare` 0.5 × its gold value, while planning, under the Inventory's own rules; both UIs (the GUI's button with the gold, the text UI's listed choice and its event line).
 
+316. **Allies' auras glow in place.** On the quest player, the designer, verbatim: "animation for combat: there is this constant enlarge/shrinking on allied units? kinda weird?" The idle frames are not it (idle B against idle A over 1,188 merc sets: height ×1.002 median, width ×1.000, the read's ground unmoved). Two auras drew the unit larger or rising: a merc's fallback body aura (an enchanted attack whose item the read could not place) was a silhouette at ×1.012 throbbing in alpha, and the Strengthen buff was two silhouette copies rising 7% of the height. Now both glow in place (scale 1, no offset) with a slow, small light pulse; only the boss's aura stays drawn larger (`stage/actor.ts` drawAura). Claude's reading, not seen in play: if the pulsing persists, it is something else.
+
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
 Problem now: a foe is a name on its family's one sprite, every foe in a fight alike, the battle mods quest-wide and invisible; an attack has up to 5 mods, most +10% and unfelt, emoji icons; a normal fight about 14 s of fight time, about 21 s watched at 1x (a held beat on every hit).

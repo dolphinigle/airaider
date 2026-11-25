@@ -244,12 +244,13 @@ export class Actor {
     ctx.save(); ctx.globalCompositeOperation = 'lighter';
     if (kind === 'str') {
       const sil = silhouette(img, col, soft ? 0.02 * H : 0);
-      for (let j = 0; j < 2; j++) { const p = (this.t * 0.8 + j * 0.5) % 1; ctx.globalAlpha = 0.45 * (1 - p); ctx.drawImage(sil.c, -sil.pad, -sil.pad - p * 0.07 * H); }
+      // D-1103 point 316 ("constant enlarge/shrinking on allied units"): a glow in place, its light breathing slowly; the rising copies read as the unit growing
+      ctx.globalAlpha = 0.34 + 0.1 * Math.sin(this.t * 1.6); ctx.drawImage(sil.c, -sil.pad, -sil.pad);
     } else {
-      const boss = kind === 'boss', a = boss ? 0.6 + 0.3 * Math.sin(this.t * Math.PI) : 0.32 + 0.08 * Math.sin(this.t * 2);
+      const boss = kind === 'boss', a = boss ? 0.6 + 0.3 * Math.sin(this.t * Math.PI) : 0.3 + 0.04 * Math.sin(this.t * 1.2); // point 316: a merc's or elite's aura barely breathes
       const sil = silhouette(img, col, soft ? (boss ? 0.035 : 0.018) * H : 0);
       ctx.globalAlpha = soft ? a : a * 0.6;
-      const s = boss ? 1.03 : 1.012, cx = this.gx0, cy = F.points.ground[1];
+      const s = boss ? 1.03 : 1, cx = this.gx0, cy = F.points.ground[1]; // point 316: only the boss's aura is drawn larger than the unit
       ctx.translate(cx, cy); ctx.scale(s, s); ctx.translate(-cx, -cy); ctx.drawImage(sil.c, -sil.pad, -sil.pad); if (boss) ctx.drawImage(sil.c, -sil.pad, -sil.pad);
     }
     ctx.restore();
