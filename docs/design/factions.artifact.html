@@ -213,12 +213,51 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <tbody>
       <tr><td><b>Where it sits</b> <span class="tag ok">designer</span></td><td>On the normal quest board, in the place of a card of the same difficulty. The board shows the requests too (point 397).</td></tr>
       <tr><td><b>Who brings it</b> <span class="tag ok">designer</span></td><td>The faction's envoy, in the faction's voice; the AI writes the card from its backstory and how it talks.</td></tr>
-      <tr><td><b>Leans</b> <span class="tag ok">designer</span></td><td>Like the War Room's reward ticks: a lean weighs a row of the faction's loot table 3 plain rows (<code>P.loot.leanMult</code>). Claude's reading: enemy type and check skills are not leaned.</td></tr>
+      <tr><td><b>Leans</b> <span class="tag ok">designer</span></td><td>Like the War Room's reward ticks: a lean weighs a row 3 plain rows (<code>P.loot.leanMult</code>). Claude's proposal (point 401): the same ×3 on every table the deal draws from, set by the faction's quest profile below.</td></tr>
       <tr><td><b>Its loot table</b> <span class="tag ok">designer</span></td><td>Each faction has its own: the general table plus its unique rows. Its quests, requests and events draw from it (point 398). The unique rows: <b>favour</b>, converted from the budget at its value (0.5 WP a point), on top of the free ~20% bonus (point 399); the <b>specific skill raise</b> of its skills; the <b>specific Skill XP</b> of its skills. Both items leave the general table (points 397, 399).</td></tr>
       <tr><td><b>Its skills</b> <span class="tag">Claude's</span></td><td>Each faction names 2-3 skills for its raises and Skill XP, the 21 skills split so every one has a faction (9 factions: 2.3 each). An elf-coded faction gives Nature.</td></tr>
       <tr><td><b>Pay</b> <span class="tag">Claude's</span></td><td>Favour on a win only; a lost quest pays none and costs none. Leaving a faction quest on the board costs nothing.</td></tr>
-      <tr><td><b>Weird mods</b> <span class="tag">Claude's</span></td><td>A "special quest" is just a faction quest (point 400). A faction quest carries one of its faction's weird mods in place of a battle mod, on the same budget; how often is set in the build.</td></tr>
+      <tr><td><b>Weird mods</b> <span class="tag">Claude's proposal</span></td><td>A "special quest" is just a faction quest (point 400). A weird mod is a counter mod answered by a merc instead of an item, in a counter slot (below).</td></tr>
       <tr><td><b>During a relation event</b></td><td>The event's extra 0.5 a week are faction quests and requests of its two sides, the kind picking what is dealt: military, combat quests; trade and intelligence, requests.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>The quest profile: what a faction leans on <span class="tag">Claude's proposal, point 401</span></h3>
+  <p>A faction's work should feel like its own on every line of the card, with no new system: each step of the ordinary deal reads one list from the faction's profile and weighs those rows ×3. The profile is content, one row a faction.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Profile list</th><th>Size</th><th>The deal step it leans</th><th>Example (an elf-coded faction)</th></tr></thead>
+    <tbody>
+      <tr><td><b>Loot leans</b></td><td>2-3 loot rows</td><td>The prizes, from its own loot table (settled)</td><td>Research, wood</td></tr>
+      <tr><td><b>Its skills</b></td><td>2-3 skills</td><td>Four uses of one list: its specific raises and Skill XP; each check's skill, picked among the curio's options (the curio still sets the options, point 217); its loan asks; its weird mods' answers</td><td>Nature, Lore</td></tr>
+      <tr><td><b>Its foes</b></td><td>2-3 of the 22 enemy types</td><td>The enemy type, whom it hires the company to fight; the location type and LOCATION follow as now</td><td>Undead, Cultists</td></tr>
+      <tr><td><b>Its weird mods</b></td><td>1-2, its own</td><td>A counter slot (below); each answered by one of its skills or its coded race</td><td>The old tongue (Lore), Kin of the land (elves)</td></tr>
+      <tr><td><b>Its goods</b></td><td>2-3 goods, 1-2 relic Types</td><td>Its Supply and relic requests</td><td>Wood, herbs; Rings</td></tr>
+    </tbody>
+  </table></div>
+  <p>Not leaned: the difficulty (the board place it takes), and the starred mods, which belong to the foes' enemy type, not to whoever hires the company. So training Nature on the elves' raises pays off on the elves' own checks and mods: a faction's rewards and its work point the same way.</p>
+
+  <h3>Weird mods: a counter mod answered by a merc <span class="tag">Claude's proposal, point 401</span></h3>
+  <p>A counter mod is a devastating threat that the right answer turns into a bonus (Enemy Mods). A weird mod is the same shape with a merc as the answer, so it reuses the counter mods' danger budget and needs no new formula.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Piece</th><th>Rule</th></tr></thead>
+    <tbody>
+      <tr><td><b>Where</b></td><td>In a counter slot: a hard faction quest's T3 slot, a nightmare's T3 or T4. Each slot takes one of the faction's weird mods instead of an item counter mod half the time. Easy and medium have no counter slot (their packs hold no T3), so they carry none; their faction flavour is the foes, checks and prizes.</td></tr>
+      <tr><td><b>The threat</b></td><td>One squad-blind lever, so it hits every squad alike: the squad's damage ×a, the foes' HP ×b or the foes' damage ×c, sized so the unanswered fight needs the slot's danger: +50% Effectiveness (T3) or +100% (T4).</td></tr>
+      <tr><td><b>The answer</b></td><td>A skill from the faction's list, or its coded race. The squad's best holder of it becomes the <b>champion</b>: it fights with that skill in place of its battle skill, at ×k. The threat stays on the rest.</td></tr>
+      <tr><td><b>Its size</b></td><td>k is derived so the answered squad lands the slot's bonus, +20% (T3) or +30% (T4), from the squad size and the threat. The champion's strength follows its level in the skill, like any battle skill: a Lv 3 talker on a Lv 16 quest is a weak answer.</td></tr>
+      <tr><td><b>The card</b></td><td>Shows the mod, its threat and its answer ("needs: Negotiation", "needs: an elf"), where a counter mod shows its item.</td></tr>
+      <tr><td><b>How it looks</b></td><td>The champion still deals damage in the engine; the AI tells how (talks the foes down, turns the beasts, reads the old ward).</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Faction requests <span class="tag">Claude's proposal, point 401</span></h3>
+  <div class="scroll"><table>
+    <thead><tr><th>Piece</th><th>Rule</th></tr></thead>
+    <tbody>
+      <tr><td><b>The kinds</b></td><td>Today's: Supply, Merc loan, Relic buyer, and the captive sale. A faction asks through its profile: its goods, a loan in one of its skills, its relic Types, a captive of its coded race or with one of its skills. The asked levels follow the board's world level, by the office's rules.</td></tr>
+      <tr><td><b>The pay</b></td><td>What it takes plus the surplus S (the office's, at its target), the surplus paid as a pull from the faction's loot table with its leans (point 398), plus the free favour bonus: about 20% of S, as a quest's is 20% of its budget. The favour row can take more of S, converted.</td></tr>
+      <tr><td><b>Where</b></td><td>In the board's request row beside the Contracts Office's offers, which stay "no faction" notices. It stands one week, like the office's.</td></tr>
+      <tr><td><b>Quest or request</b></td><td>A faction's weekly deal is a quest 2 times in 3, a request 1 in 3. During a relation event the kind decides: military, quests; trade, Supply and relic requests; intelligence, loans and captive sales.</td></tr>
     </tbody>
   </table></div>
   <h3>The card's decoration <span class="tag">Claude's proposal, mocked later</span></h3>
@@ -335,18 +374,19 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     </tbody>
   </table></div>
   <h3>Weird mods on faction quests</h3>
-  <p>A faction quest's weird mod bends the fight's rules so a different merc becomes the right pick. It uses the same mod system as today's quest mods.</p>
+  <p>Drafts on the point-401 shape: a squad-blind threat, a champion answer, the numbers derived from the slot. Each faction takes 1-2 whose answers are its skills or its race.</p>
   <div class="scroll"><table>
-    <thead><tr><th>Mod</th><th>Rule</th><th>Who it calls for</th></tr></thead>
+    <thead><tr><th>Mod</th><th>Threat</th><th>Answer (the champion)</th></tr></thead>
     <tbody>
-      <tr><td>A war of words</td><td>All damage halved; Negotiation deals x4 damage (the designer's example)</td><td>Talkers</td></tr>
-      <tr><td>Under the banner</td><td>Leadership's holder's allies hit x2; the squad loses if that merc falls</td><td>A leader</td></tr>
-      <tr><td>Hold them by fear</td><td>Foes flee at half HP; Intimidation deals x3</td><td>Intimidators</td></tr>
-      <tr><td>The quiet job</td><td>The fight ends after a few rounds; Roguery deals x4</td><td>Rogues</td></tr>
-      <tr><td>The old tongue</td><td>Magic is blocked; Lore deals x3</td><td>Scholars</td></tr>
-      <tr><td>The wounded caravan</td><td>No healing except Doctor's, which heals x3</td><td>A doctor</td></tr>
-      <tr><td>Kin of the land</td><td>All damage halved; one named race deals x4 damage (point 386)</td><td>Mercs of that race</td></tr>
-      <tr><td>Beast country</td><td>Beasts join the foes; Animal Handling turns one to your side</td><td>Handlers</td></tr>
+      <tr><td>A war of words</td><td>The squad's damage cut (the designer's example: halved)</td><td>Negotiation</td></tr>
+      <tr><td>Under the banner</td><td>The squad's damage cut: a ragged line with no one to lead it</td><td>Leadership</td></tr>
+      <tr><td>Hold them by fear</td><td>The foes' HP up: fearless, they fight to the last</td><td>Intimidation</td></tr>
+      <tr><td>The quiet job</td><td>The foes' HP up: the alarm brings their reserves</td><td>Roguery</td></tr>
+      <tr><td>The old tongue</td><td>The squad's damage cut: an old ward on the place</td><td>Lore</td></tr>
+      <tr><td>The wounded caravan</td><td>The foes' damage up: wagons and wounded to shield</td><td>Doctor</td></tr>
+      <tr><td>Kin of the land</td><td>The squad's damage cut (point 386: halved)</td><td>A merc of the named race</td></tr>
+      <tr><td>Beast country</td><td>The foes' HP up: beasts join them</td><td>Animal Handling</td></tr>
+      <tr><td>Poisoned wells</td><td>The foes' damage up: no water, no rest</td><td>Survival</td></tr>
     </tbody>
   </table></div>
 </section>
@@ -366,7 +406,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <h2>Open questions</h2>
   <ul>
     <li><b>The system is designed</b> (points 342-400). Left: content, the roster (each faction's name, backstory, voice, banner, leans, weird mods) and its loot table (its skills, the race its rewards are coded for, the T5 building it unlocks).</li>
-    <li><b>Faction quests:</b> designed (points 396-400), leans included.</li>
+    <li><b>Faction quests:</b> the frame designed (points 396-400); the quest profile, weird mods as counter mods with a champion, and faction requests proposed (point 401), for review.</li>
     <li><b>Numbers, set with the balance:</b> the tiny decay from 10 (Claude's: 1 favour a week).</li>
     <li>Events rework: hostile events from debt; the conflict events' forecast and timing.</li>
   </ul>
