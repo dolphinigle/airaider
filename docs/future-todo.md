@@ -382,3 +382,9 @@ So a faction's war, crisis, feast or change of leader is a long-lasting event. I
 **Status:** todo, a new system; not in v5's factions · **Reported:** 2026-11-25 (D-1103 points 347, 348)
 
 The designer, verbatim: "leader is defo a todo. it requires a NPC mechanic which we dont have yet. i.e., now unit is either merc, thrall, or captive. this adds a new one NPC. so difficult and a new system". So a faction's named leader waits for a fourth kind of unit, the NPC, beside mercs, thralls and captives. The research behind it: Songs of Syx's rulers with traits and heirs; Kenshi's, CK3's and Bannerlord's leaders whose fate changes their faction; Shadow of Mordor's Nemesis (docs/reference/world-alive-factions-games.md). An NPC could later also serve envoys, guests and the like.
+
+## FT-043 — T5 postgame buildings, unlocked by blueprints
+
+**Status:** todo, postgame; v5 has only the stand-in T5 upgrade · **Reported:** 2026-11-25 (D-1103 point 368)
+
+The designer, verbatim: "(wait im wrong. blueprint should be for T5 buldings, which is "future todo")" and "for POSTGAME buildings". So past the Lv 21 cap, T5 buildings open with blueprints, a faction's final-step present. Until then each building's one T5 upgrade (+10% Effectiveness flat, behind a blueprint) stands in. More blueprint sources are needed before every building can reach T5.

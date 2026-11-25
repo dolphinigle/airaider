@@ -86,13 +86,17 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <li><b>The starting set:</b> one faction per race, plus a few hostile ones. Each faction has a home base on the world map and a reward specialization (point 337). The art stays faction-free: banners and marks drawn by code (point 203).</li>
     <li><b>Everything carries a faction:</b> quests, requests and events. Before the Embassy is built they all belong to "no faction": flavour only, no favour gained or lost (point 349).</li>
     <li><b>Quests move favour:</b> a faction's quest raises favour with it and sometimes lowers it with another (point 349).</li>
-    <li><b>Favour is a good:</b> stored as one inside the engine, shown properly as each faction's favour, never as an Inventory line. It decays each week like every good, with no cap. <b>Unlike any other good, it can go below 0</b> (points 343, 351, 356).</li>
-    <li><b>The Embassy is a production building</b> with the same mechanics as the others: workers, tiles, Effectiveness, tiers, gold levels, bought tiles, make-until targets, Auto. Each tile is set to the faction it lobbies. Its Job skill is <b>Negotiation</b> (Claude's pick of the designer's two). It takes at most half the factions in workers (points 345, 351, 352, 355).</li>
-    <li><b>Favour never snowballs:</b> what a faction demands grows with time, the Songs of Syx way (point 345).</li>
-    <li><b>Good favour has its own benefits for each faction,</b> derived from the WP needed to hold that favour in the core balance table. Lobbying is customization, so the effect carries a penalty: "10 WP in embassy is equivalent to 8 WP (if penalty is 0.8)" (points 349, 353, 354).</li>
+    <li><b>Favour is a good with a value:</b> stored as one inside the engine, shown properly as each faction's favour, never as an Inventory line. Favour below 0 is the same value, negative. Both are balanced against the Core Balancing Table. <b>Unlike any other good, it can go below 0</b> (points 351, 356, 358).</li>
+    <li><b>The Embassy is a T2 production building</b> with the same mechanics as the others: workers, tiles, Effectiveness, tiers, gold levels, bought tiles, make-until targets, Auto. Each tile is set to the faction it lobbies. Its Job skill is <b>Negotiation</b> (Claude's pick of the designer's two). It takes at most half the factions in workers. Factions open at the end of T1 or the start of T2. The name stays; a scenario may rename or repurpose buildings (points 351, 352, 355, 358, 364).</li>
+    <li><b>The 0.8 is the Embassy's output only:</b> it makes favour at 0.8 of its WP. Benefits pay goods at the full value of the favour they use, never a percentage such as +10% Effectiveness (point 358).</li>
+    <li><b>Favour has a ladder,</b> one step per tier from T2. Each step adds a perk and a flat weekly decay that pays for it: the step's decay equals its perk's weekly worth, so favour drained becomes goods. Each step is priced once at its tier's jump row: T2 at Lv 11, T3 at Lv 16, T4 at Lv 21 (points 363, 364, 366, 365).</li>
+    <li><b>The meter:</b> each week on a step, its decay fills the step's meter; when the meter reaches the perk's value, the perk's event fires. The payout equals the favour drained on any path (point 365).</li>
+    <li><b>First-reach presents:</b> reaching a step for the first time gives a one-time present. The first time a faction's final step is reached, the present is a <b>blueprint</b>. Blueprints are for T5, the postgame buildings (FT-043). For now every building has one T5 upgrade, a flat +10% Effectiveness, locked behind a blueprint (points 365, 368).</li>
+    <li><b>Quest favour is a free bonus:</b> a faction quest pays its usual budget plus favour worth about 20% of it, outside the calc. It may also cost favour with another faction to offset it (e.g. +50% to A, −30% to B) (point 365).</li>
+    <li><b>Each faction has its own specialization;</b> its perks follow it (point 365).</li>
     <li><b>Bad favour has no penalties.</b> It triggers the faction's events (point 357).</li>
     <li><b>Relations between factions:</b> rivalries and alliances are one system. They use the same engine as the mercs' relationships, with their own inputs and no drift (points 345, 347, 349).</li>
-    <li><b>A faction's leans</b> (not "temper") say what it leans on. The AI writes the factions' flavour text (point 347).</li>
+    <li><b>A faction's leans</b> (not "temper") say what it leans on. What a lean means is still to be designed, so it has no effect yet. The AI writes the factions' flavour text (points 347, 358).</li>
     <li><b>The Market loses its Trader slot,</b> toggles, Effectiveness and premium tickets. Its upgrades raise the tiers of the items it offers. It is built together with the Embassy (point 356).</li>
     <li><b>Moved or held back:</b> wars and crises are long-lasting events (FT-041); attention goes to events; leaders are a todo needing an NPC unit (FT-042); world news waits for the system. Cut for now: land that changes, strength, a world crisis, a generated past (points 345-348).</li>
   </ul>
@@ -115,6 +119,14 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <blockquote>"this gives NEGOTIATION or LEADERSHIP (pick one) its usage, which it lacks right now"<cite>the designer, 2026-11-25 (D-1103 point 355)</cite></blockquote>
     <blockquote>"(with this change you can remove the merchant slot from markets. it never made sense. merchant effectivenss is now not based on WP. market no longer has toggles or effectiveness, upgrades simply increase the tiers of items it provides. market no longer offers tickets) -- just note that while it is INTERNALLY stored as goods, display wise should be proper. also this goods can go INTO NEGATIVES is a key difference. but yes, faction favor is GOODS. for faction benefits we just brainstorm ideas first, e.g., production effectiveness for certain building, quest rewards, free captives/material/recruits, etc."<cite>the designer, 2026-11-25 (D-1103 point 356)</cite></blockquote>
     <blockquote>"bad favour should not have penalties. instead bad favour will trigger events."<cite>the designer, 2026-11-25 (D-1103 point 357)</cite></blockquote>
+    <blockquote>"(1) faction favor are GOODS. meaning they have value. negative standing is similarly negative value. so balancing balance them with respect to the core bablancing table. (2) embassy is good name -- pls dd note to the scenario artiafact (if missing do create) that scenario can rename/repurpose buildings. (3) leans have yet to be designed what it means, dont put the effect yet. (4) benefits need to be "scaled" to the goods. the "0.8" is for EMBASSY specifially only, so embassy produce the favor "goods" at 0.8 multiplier. -- favor effect: using percentage (eg +10% work yard eff) is not good because it does not translate cleanly between the favor VALUE and the goods VALUE. better as something like this: 10 Elf favor: Gifts of the forests (every few weeks, they spawn an event that grant you wood / other wood gifts. the value is so that the math checks out when factoring decay. Example: say 10 favor is equivalent to 10 wood. then the event should give you 10 wood, and the 10 favor should mostly decay by 4 weeks so you dont get a second week. on the other hand, if you have 10 favor, you should get the wood twice. the "decay rate" should be designed so we have these thresholds appropriately spaced. For example, 10 favor: gifts. 30 favor: occassional free elf recruit (recruits are "free" so its fine). 100 favor: ... 300 favor: ... 1000 favor: ... (should be mathed so that 10 favor is "affordable" for T2, and 1000 is basically T4 cap). what do you think? can you propose an example favor effect for these tiers with its maths"<cite>the designer, 2026-11-25 (D-1103 point 358)</cite></blockquote>
+    <blockquote>"alternatively, we can also do ti battle borotehrs style. good relations = "rarer" quests that give extra reward. the extra reward is basically the "conversion" from favour value -&gt; goods"<cite>the designer, 2026-11-25 (D-1103 point 359)</cite></blockquote>
+    <blockquote>"ok i think the correct math is like this. We have embassy worker production x WP per week. where x depends on the level, in the core balancing table." / "so there is a certain amount of favour where decay equals x." / "at this favour level, it emans the weekly benefit is roughly equal to x."<cite>the designer, 2026-11-25 (D-1103 points 360-362)</cite></blockquote>
+    <blockquote>"ok so the system is somethign like this. favour has LADDER. each ladder step is an extra (passive?)reward, and an INCREASE in decay to "maintain" that reward. does the math check out like this? for example, i set the decay to be 0 at favor 0-5. at 5 favor, i unlock faction quests, and still 0 decay. at 20 favor, i unlock gifts, which is roughly worth x WP per merc week, and the decay is now exactly x too (before the 0.8 penaltyo on embassy). at 50 favor, i unlock occassional free recruit, and decay is x+y (y is computed from wp required to get that recruit), etc. what do you think?"<cite>the designer, 2026-11-25 (D-1103 point 363)</cite></blockquote>
+    <blockquote>"the goal is we have one step per tier, starting from T2 (factions starts at end of T1 / start of T2)" / "(embassy should be a T2 building)"<cite>the designer, 2026-11-25 (D-1103 point 364)</cite></blockquote>
+    <blockquote>"(1) meter one is a good idea. (2) yes of course. (3) i think we want specializations for each faction. (4) one time presents are also a good idea for reaching x for the first itme. In particular, for reaching the final tier for the first time for each faction, the reward is a BLUEPRINT. (5) need to math it out so quests that grant faction favor is mathed out properly. in general, i suggest for faction quests, it rewards the usual budget, but it has a free, out-of-calc bonus of like 20% as FAVOUR. so it grants the usual reward AND favour on top of it. it can also reward negative favour to another, which offsets this (eg +50% favour A, -30% favour B)."<cite>the designer, 2026-11-25 (D-1103 point 365)</cite></blockquote>
+    <blockquote>"thresholds are the usual, at T11 (T2 price), T16 (T3 price), T21 (T4 price)."<cite>the designer, 2026-11-25 (D-1103 point 366)</cite></blockquote>
+    <blockquote>"blueprints in particular should be required for ALL T4 upgrades for all the buildings." / "(but since we dont have enough sources of blueprints, just cherrypick some to be used as reward for faction friendship final)"<cite>the designer, 2026-11-25 (D-1103 point 367)</cite></blockquote>
   </details>
 </section>
 
@@ -137,12 +149,12 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <h2>The system</h2>
   <div class="grid">
     <div class="card"><b>Faction labels <span class="tag ok">designer</span></b><span>Every quest, request and event names a faction. Before the Embassy, all are "no faction" (flavour only). Building the Embassy is the click that opens factions (the unlock-by-clicking rule).</span></div>
-    <div class="card"><b>Favour <span class="tag ok">designer</span></b><span>A good for each faction, shown as favour, never in the Inventory. No cap. It decays each week by a share of itself, so it settles where the week's making equals its decay. It can go below 0, and from there it recovers toward 0 by the same share.</span></div>
-    <div class="card"><b>The Embassy <span class="tag ok">designer</span></b><span>A Negotiation production building. One WP fills one tile, and each tile makes favour for the faction it is set to. All tiles on one faction goes deep; spread over several keeps them friendly. Make-until targets ("hold the elves at 40") and Auto work as at any workshop. At most half the factions in workers. Name to be decided.</span></div>
-    <div class="card"><b>Quests move favour <span class="tag ok">designer</span></b><span>A faction's quest pays favour with it, and some cost favour with its rival. Claude's pricing: the favour is part of the quest's reward, priced in WP like the goods it pays, so a favour quest pays less gold. The board asks: gold, or a friend?</span></div>
+    <div class="card"><b>Favour <span class="tag ok">designer</span></b><span>A good for each faction, worth 1 WP a point (Claude's), shown as favour, never in the Inventory. No cap. It drains each week by the decay of the ladder steps it has reached, and the drain is paid back as the steps' perks. It can go below 0, a debt of the same value.</span></div>
+    <div class="card"><b>The Embassy <span class="tag ok">designer</span></b><span>A T2 Negotiation production building. One WP fills one tile, and each tile makes 0.8 favour for the faction it is set to. All tiles on one faction goes deep; spread over several keeps them friendly. Make-until targets ("hold the elves at 50") and Auto work as at any workshop. At most half the factions in workers.</span></div>
+    <div class="card"><b>Quests move favour <span class="tag ok">designer</span></b><span>A faction's quest pays its usual budget plus favour worth about 20% of it, free and outside the calc. Some also cost favour with another faction, which offsets it (+50% to A, −30% to B). The board asks: whose friend are you?</span></div>
     <div class="card"><b>Relations between factions <span class="tag ok">designer</span></b><span>Each faction has a rival or two and maybe a friend: one system, friendly or hostile. They never drift. Only a long-lasting event changes them (a war worsens one, a peace mends it).</span></div>
-    <div class="card"><b>Leans <span class="tag ok">designer</span></b><span>A weight table per faction, the same shape as an enemy type's lean toward location types. It sets the skills its quests call for, the goods it makes and wants, the benefits it pays and the weird mods it deals. The roster is drawn up from the leans.</span></div>
-    <div class="card"><b>Benefits and events <span class="tag ok">designer</span></b><span>Good favour pays the faction's own benefits, each worth the WP of holding that favour × 0.8. Bad favour takes nothing away; it makes the faction's hostile events likelier.</span></div>
+    <div class="card"><b>Leans <span class="tag">to design</span></b><span>What a faction leans on. What a lean means is not designed yet, so it has no effect for now.</span></div>
+    <div class="card"><b>The ladder and its perks <span class="tag ok">designer</span></b><span>One step per tier from T2. Each step adds a perk from the faction's own specialization, and the decay that pays for it, through the step's meter. The first time a step is reached, a one-time present; at the final step, a blueprint. Bad favour takes nothing away; it makes the faction's hostile events likelier.</span></div>
     <div class="card"><b>The Market <span class="tag ok">designer</span></b><span>No Trader, no toggles, no Effectiveness, no premium tickets. Upgrades raise the tiers of the items it offers. Built with the Embassy, so Negotiation always has a Job.</span></div>
   </div>
   <h3>Claude's additions <span class="tag">draft</span></h3>
@@ -157,50 +169,55 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <tbody>
       <tr><td>Direction</td><td>One-sided (A likes B, B dislikes A)</td><td>One number per faction</td><td>The same both ways</td></tr>
       <tr><td>What moves it</td><td>The week's shared moments (the memory ledger)</td><td>Quests and the Embassy</td><td>Only long-lasting events</td></tr>
-      <tr><td>Drift</td><td>Toward neutral</td><td>Decay toward 0, as a good</td><td>None, or the world would fade to all-neutral</td></tr>
+      <tr><td>Drift</td><td>Toward neutral</td><td>The reached steps' decay, paid back as perks</td><td>None, or the world would fade to all-neutral</td></tr>
       <tr><td>How many</td><td>Every pair of mercs who share moments</td><td>One per faction</td><td>A few pairs, set by the scenario</td></tr>
     </tbody>
   </table></div>
 </section>
 
 <section id="math">
-  <h2>The math: favour priced like a good <span class="tag">draft</span></h2>
-  <p>Favour is a good, so its math is the production math the game already has.</p>
+  <h2>The math: the favour ladder <span class="tag">draft</span></h2>
+  <p>Favour is worth 1 WP a point. Each step's decay is x, the Merc WP at its tier's jump row (the designer's "exactly x … before the 0.8"), and the steps stack. A step's perk is worth its decay, paid through its meter, so every point drained comes back as a point of goods. The Embassy's 0.8 is the only loss. Numbers are fixed per step, never read from the player's level.</p>
   <div class="scroll"><table>
-    <thead><tr><th>Piece</th><th>Rule</th><th>Existing rule it reuses</th></tr></thead>
+    <thead><tr><th>Favour</th><th>Step</th><th>Perk (Elf example)</th><th>Its decay a week</th><th>Stacked decay</th><th>Embassy WP to hold (÷ 0.8)</th><th>Workers at that row</th></tr></thead>
     <tbody>
-      <tr><td><b>Make</b></td><td>One WP fills one tile and makes favour for that tile's faction, times the Embassy's Effectiveness.</td><td>Tiles (D-0549), Effectiveness</td></tr>
-      <tr><td><b>Decay</b></td><td>A share of each faction's favour is lost each week. Its rate is set by the math: faster than goods, so a good name needs upkeep.</td><td>Goods decay (D-0790)</td></tr>
-      <tr><td><b>Below 0</b></td><td>A stock below 0 that recovers toward 0 by the same share; Embassy tiles fill it back up.</td><td>New: goods never go below 0, and a gold debt never decays</td></tr>
-      <tr><td><b>Price</b></td><td>A favour point is worth the WP it took to make. The key table prices the worker: Lv 9 6.7 WP a week, Lv 14 14.4, Lv 19 29.8.</td><td>Goods' WP worth, the key table</td></tr>
-      <tr><td><b>Bands</b></td><td>A band's threshold is the stock that a set share of the company's work holds against decay. It rises with the week along the key table's Merc WP, so favour never snowballs (Claude's reading of the growing demand).</td><td>The key table</td></tr>
-      <tr><td><b>Benefit</b></td><td>Worth the WP a week of holding its band (its decay at the threshold) × the penalty factor. 0.8 is the working value: 10 WP at the Embassy buys 8 WP of benefit.</td><td>Derived from the decay</td></tr>
-      <tr><td><b>Quests</b></td><td>A quest's favour is part of its reward, priced in WP, so it is never free. The rival's loss is a share of the same points.</td><td>The quest's reward budget</td></tr>
+      <tr><td>0–5</td><td>–</td><td>–</td><td>0</td><td>0</td><td>0</td><td>–</td></tr>
+      <tr><td>5</td><td>Quests</td><td>Elf faction quests on the board</td><td>0</td><td>0</td><td>0</td><td>–</td></tr>
+      <tr><td>50</td><td>T2 (Lv 11)</td><td>Gifts of the forest: about 36 WP of T2 goods (17 planks) each time the meter fills, about every 4 weeks</td><td>9</td><td>9</td><td>11.3</td><td>1.25 at Lv 11</td></tr>
+      <tr><td>200</td><td>T3 (Lv 16)</td><td>Rarer Elf quests (Battle Brothers style), about one every 4 weeks, with about 75 WP of extra reward</td><td>18.7</td><td>27.7</td><td>34.6</td><td>1.85 at Lv 16</td></tr>
+      <tr><td>500</td><td>T4 (Lv 21)</td><td>Elf champion: a high-star Elf recruit or an Elf relic worth about 385 WP, every 10 weeks</td><td>38.5</td><td>66.2</td><td>82.8</td><td>2.15 at Lv 21</td></tr>
     </tbody>
   </table></div>
-  <p class="note">The risk this pricing guards against: if quests paid favour on top of their reward, every faction would stay friendly without the Embassy, and its workers would be pointless.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Piece</th><th>Rule</th></tr></thead>
+    <tbody>
+      <tr><td><b>Thresholds</b></td><td>About 5 weeks of the stacked decay above the step below (Claude's): the cushion before a step is lost once lobbying stops. 50 → 5 in 5 weeks, 200 → 50 in 5.4, 500 → 200 in 4.5.</td></tr>
+      <tr><td><b>The meter</b></td><td>Each week on a step, its decay goes into its meter; the perk's event fires when the meter reaches the perk's value. Spikes, hovering at a threshold or falling mid-way can never pay out more than was drained.</td></tr>
+      <tr><td><b>The Embassy's cap</b></td><td>At the T4 cap its 4 workers make 123 favour a week: one faction at the top step and one at T3 (94 together), with 29 to spare. Two factions at the top would take 132.</td></tr>
+      <tr><td><b>Quest favour</b></td><td>About 20% of the quest's budget, free: medium at Lv 11 68.4 WP → 13.7 favour; hard at Lv 16 218.2 → 43.6; nightmare at Lv 21 656.9 → 131. That is 1.5 to 2 times the current step's decay, if one faction's quest is taken every week.</td></tr>
+      <tr><td><b>First-reach presents</b></td><td>Free and outside the calc, like the quest bonus. Claude's size: a week of progress at the step's row, as a ladder box is (Lv 11 36 WP, Lv 16 106 WP). The final step's present is a blueprint.</td></tr>
+      <tr><td><b>Below 0</b></td><td>The ladder in mirror (Claude's): from −50, −200 and −500 favour recovers toward 0 by the same stacked decay, and the faction's hostile events take goods worth that recovery through the same meter. The debt is collected by events, not by penalties.</td></tr>
+    </tbody>
+  </table></div>
 </section>
 
 <section id="benefits">
   <h2>Benefits, a brainstorm <span class="tag">ideas</span></h2>
-  <p>The designer's starters (a building's production Effectiveness, quest rewards, free captives, Materials and recruits), then Claude's. Each one works through something the game already has, so each is sized by the same rule. A faction gets a few, picked from its leans.</p>
+  <p>A perk pays a thing with a value, never a percentage, so its meter can size it. Each faction picks its three from its specialization (one a step). The ones that fit:</p>
   <div class="scroll"><table>
-    <thead><tr><th>Flow</th><th>Good favour</th></tr></thead>
+    <thead><tr><th>Perk</th><th>What its meter pays</th></tr></thead>
     <tbody>
-      <tr><td><b>Production</b></td><td>+Effectiveness at one building its leans name (orcs at the Arena, elves at the Library, the southern clans at the Farm)</td></tr>
-      <tr><td><b>Quest rewards</b></td><td>More gold or a rarer loot draw from its quests, or from quests at its home location type</td></tr>
-      <tr><td><b>Gifts</b></td><td>Every few weeks a free captive, Material, recruit, consumable or research item (the techprint idea)</td></tr>
-      <tr><td><b>The Inn</b></td><td>Its race more common, a higher star for its recruits, or a lower hiring cost</td></tr>
-      <tr><td><b>The Market</b></td><td>Its goods cheaper to buy, its wants dearer to sell, its rare goods on the stall</td></tr>
-      <tr><td><b>Captives</b></td><td>Its captive buyers pay more</td></tr>
-      <tr><td><b>Mercs of its race</b></td><td>Their Morale up, or lower wages</td></tr>
-      <tr><td><b>Fights on its land</b></td><td>Its home location type's quests show their mods ahead, or the squad fights there with a small edge</td></tr>
-      <tr><td><b>Healing and training</b></td><td>Injuries heal faster; more skill XP</td></tr>
-      <tr><td><b>Goods kept</b></td><td>Goods decay slower</td></tr>
-      <tr><td><b>Prestige</b></td><td>Favour with an old, proud people raises the Prestige held</td></tr>
-      <tr><td><b>Events</b></td><td>It sends help against a raid; its envoys and traders visit</td></tr>
+      <tr><td><b>Gifts</b></td><td>The faction's goods, worth the meter (wood from the elves, meat from the orcs)</td></tr>
+      <tr><td><b>Recruits</b></td><td>A free recruit of its race, priced as the ladder's recruit box at its star</td></tr>
+      <tr><td><b>Captives</b></td><td>A captive handed over, priced as a captive ticket</td></tr>
+      <tr><td><b>Materials and relics</b></td><td>A Material or relic, priced as a purchase of its tier</td></tr>
+      <tr><td><b>Rarer quests</b></td><td>Battle Brothers style: its quests carry extra reward worth the meter, including its weird-mod special quests</td></tr>
+      <tr><td><b>Consumables</b></td><td>Skill XP, raises, research items, priced as loot items</td></tr>
+      <tr><td><b>Gold</b></td><td>A payment, the plainest perk, for a merchant people</td></tr>
+      <tr><td><b>Help against a raid</b></td><td>Its troops join a defence; the meter pays the fight's worth</td></tr>
     </tbody>
   </table></div>
+  <p class="note">Dropped because they are percentages: +Effectiveness at a building, cheaper Market prices, slower decay, faster healing, more XP, lower wages (point 358).</p>
   <p class="note"><b>Bad favour</b> has no row: it triggers the faction's events (its raids, ambushes on quests in its land, bounty hunters, tribute demanded, sabotage), likelier the worse the favour. Noted on the Events page.</p>
 </section>
 
@@ -280,11 +297,10 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 <section id="questions">
   <h2>Open questions</h2>
   <ul>
-    <li><b>Now:</b> which benefits to keep, and what to add?</li>
-    <li><b>Now:</b> is a quest's favour paid out of its reward (Claude's pricing)?</li>
-    <li><b>Now:</b> the penalty factor: 0.8, or another?</li>
+    <li><b>Now:</b> "thresholds at Lv 11 / 16 / 21": is that each step's decay read there (Claude's reading, above), or the favour needed equal to the tier's purchase price (18 / 80 / 421)?</li>
+    <li><b>Now:</b> quest favour at 20% is 1.5 to 2 times a step's decay when one faction's quest is taken every week, so quests alone can hold a friend. Keep 20% (the Embassy then reaches more factions), or about 10%?</li>
+    <li><b>Now:</b> which building's T5 blueprint each faction gives.</li>
     <li>The hostile factions: factions with favour that is always low, or event-only foes?</li>
-    <li>Does each faction have one specialization, or a main and a side one?</li>
     <li>Do special quests sit on the normal board with a faction badge, or on a faction's own board?</li>
   </ul>
 </section>
