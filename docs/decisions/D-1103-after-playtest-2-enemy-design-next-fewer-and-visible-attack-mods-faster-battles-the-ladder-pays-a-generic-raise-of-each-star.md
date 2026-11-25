@@ -617,3 +617,9 @@ Questions put to the designer: (1) mods onto foes as rule species? (2) a boss ru
     - **T5 postgame buildings** are a future todo (FT-043).
     - **Now:** every building has one T5 upgrade, +10% Effectiveness flat, that a blueprint unlocks. T4's upgrades need no blueprint (point 367 withdrawn).
     - **Where blueprints come from:** a faction's final-step first-reach present (point 365). Claude's reading: each blueprint names one building, picked to fit the faction's specialization, so the factions a company courts decide which buildings reach T5. It is postgame, past the Lv 21 cap, so it stays outside the Core Balancing Table.
+
+369. **Negative favour is valued at half.** The designer, verbatim: ""negative favours" should be valued at HALF positive favours for valuing favours". So a point below 0 is worth −0.5 WP, a point above 0 1 WP. A quest's offset nets out by value: +50% to A and −30% to B is worth +50% − 15% = +35% of the budget, not +20%. Below 0, the faction's hostile events' meter fills at half the favour recovered: a point of recovery takes 0.5 WP of goods.
+
+370. **One Embassy worker holds a step exactly.** The designer, verbatim: "^ for the embassy worker we want exactly 1.0" (on the workers needed to hold a step). So the stacked decay at a step is what one Embassy worker at its row makes: 0.8 × Merc WP at Lv 11 / 16 / 21 = 7.2 / 15.0 / 30.8 a week. Each step's own decay (its perk's weekly worth) is the rise: 7.2 / 7.8 / 15.8. This replaces point 364's "exactly x before the 0.8". Claude's thresholds, about 5 weeks of the stacked decay above the step below: 40 / 120 / 275. At the T4 cap the Embassy's 4 workers hold four factions at the top.
+
+371. **The steps sum to one worker's week.** The designer, verbatim: "so you want the second steps etc to sum "nicely"". So each later step's own decay is the rise that brings the stack to one worker's favour at its row: 7.2 + 7.8 = 15.0 (Lv 16), + 15.8 = 30.8 (Lv 21), as point 370 sets.
