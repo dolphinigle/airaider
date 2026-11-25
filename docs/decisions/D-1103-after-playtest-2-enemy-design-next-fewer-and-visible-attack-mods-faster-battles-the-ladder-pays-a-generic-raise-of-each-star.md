@@ -788,3 +788,5 @@ Questions put to the designer: (1) mods onto foes as rule species? (2) a boss ru
 420. **Elven Woods speaks in prophecy.** On point 419's mysterious emissary, the designer, verbatim: "make elven one sounds like a prophecy instead." So every Elven Woods request is told as something foretold ("shall", omens and signs, the company as the ones the Elder has seen), the task inside it still clear. The emissary's arrival stays (unseen, or a pale leaf with the words on it).
 
 421. **The dragonkin faction is Dragon Throne.** Of point 419's names (Dragonkin Dynasty, Dragon Throne, Ember Throne), the designer, verbatim: "dragon throne is good". So the dragonkin faction is Dragon Throne; its leader stays the Hoardlord, ruling from the mountain vaults.
+
+422. **Elven Woods' prophecy is a short verse.** On point 420's prophecy sample, the designer, verbatim: "too long. make it sound like a poem/song/etc but keep it short." So an Elven Woods request is a prophecy in verse, like a line of an old song: two rhymed lines, the task inside it clear ("When the moon is thin and the river black, / the barrow wakes. The fort shall put it back.").
