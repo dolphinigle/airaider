@@ -1,0 +1,26 @@
+{
+ "location": "The watchtower",
+ "type": "Stronghold",
+ "home": "Gargoyles",
+ "enemies": [
+  "Soldiers",
+  "Bandits",
+  "Dragons",
+  "Inquisitors"
+ ],
+ "note": "A watchtower stronghold with a wall-walk, guardroom, cot and signal fire is naturally held or contested by soldiers and bandits, with dragons attacking the high tower crown and inquisitors purging its warding idols.",
+ "was": [
+  "Greenskins",
+  "Vampires",
+  "Skeletons",
+  "Ghosts",
+  "Demons",
+  "Cultists",
+  "Eldritch",
+  "Ensorcelled thralls",
+  "Soldiers",
+  "Inquisitors",
+  "Dragons",
+  "Bandits"
+ ]
+}

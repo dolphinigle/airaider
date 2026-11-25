@@ -1,0 +1,22 @@
+{
+ "location": "The masked town",
+ "type": "Settlement",
+ "home": "Cultists",
+ "enemies": [
+  "Ensorcelled thralls",
+  "Inquisitors",
+  "Demons",
+  "Vampires"
+ ],
+ "note": "A masked-cult town fits spellbound townsfolk and witch hunters hunting the cult, with demons as the cult's summoned patrons and vampires as masked nobles at the ballroom and dining room.",
+ "was": [
+  "Vampires",
+  "Ghosts",
+  "Demons",
+  "Eldritch",
+  "Ensorcelled thralls",
+  "Soldiers",
+  "Inquisitors",
+  "Bandits"
+ ]
+}

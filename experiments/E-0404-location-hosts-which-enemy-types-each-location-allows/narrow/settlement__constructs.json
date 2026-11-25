@@ -1,0 +1,29 @@
+{
+ "location": "The mill town",
+ "type": "Settlement",
+ "home": "Constructs",
+ "enemies": [
+  "Bandits",
+  "Cultists",
+  "Soldiers"
+ ],
+ "note": "Constructs is not in the candidate list, so I picked the closest fits: bandits and soldiers fit a mill town's strikes and street fights, and cultists fit the clockwork foundry.",
+ "was": [
+  "Greenskins",
+  "Vampires",
+  "Skeletons",
+  "Ghosts",
+  "Gargoyles",
+  "Slimes",
+  "Demons",
+  "Cultists",
+  "Eldritch",
+  "Ensorcelled thralls",
+  "Soldiers",
+  "Inquisitors",
+  "Insects",
+  "Dragons",
+  "Bandits",
+  "Unknown"
+ ]
+}

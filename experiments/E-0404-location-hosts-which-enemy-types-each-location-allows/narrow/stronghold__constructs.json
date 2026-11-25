@@ -1,0 +1,21 @@
+{
+ "location": "The turret fort",
+ "type": "Stronghold",
+ "home": "Constructs",
+ "enemies": [
+  "Soldiers",
+  "Bandits",
+  "Cultists"
+ ],
+ "note": "Constructs are not in the candidate list, so the natural fits are the human garrison (Soldiers), outlaws holding a fort (Bandits), and fanatics tinkering with the machines (Cultists).",
+ "was": [
+  "Bandits",
+  "Greenskins",
+  "Soldiers",
+  "Skeletons",
+  "Ghosts",
+  "Cultists",
+  "Ensorcelled thralls",
+  "Dragons"
+ ]
+}

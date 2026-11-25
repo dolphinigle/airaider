@@ -1,0 +1,24 @@
+{
+ "location": "The sun pyramid",
+ "type": "Wastes",
+ "home": "Cultists",
+ "enemies": [
+  "Skeletons",
+  "Ghosts",
+  "Gargoyles",
+  "Insects"
+ ],
+ "note": "An Egyptian-style pyramid with burial chambers, embalmers and canopic jars suits undead (Skeletons, Ghosts), animated statues and effigies (Gargoyles), and tomb-dwelling scarabs and stingers (Insects) alongside the painted Cultists.",
+ "was": [
+  "Skeletons",
+  "Ghosts",
+  "Constructs",
+  "Gargoyles",
+  "Insects",
+  "Bandits",
+  "Tribesmen",
+  "Ensorcelled thralls",
+  "Demons",
+  "Inquisitors"
+ ]
+}

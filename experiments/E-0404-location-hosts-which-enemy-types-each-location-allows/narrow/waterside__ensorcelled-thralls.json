@@ -1,0 +1,22 @@
+{
+ "location": "The river barges",
+ "type": "Waterside",
+ "home": "Ensorcelled thralls",
+ "enemies": [
+  "Cultists",
+  "Bandits",
+  "Soldiers",
+  "Mermen"
+ ],
+ "note": "Spell-driven thralls suit robed cultists, while bandits and soldiers fit a barge and wharf, and mermen belong in the canal waters.",
+ "was": [
+  "Bandits",
+  "Soldiers",
+  "Mermen",
+  "Cultists",
+  "Vampires",
+  "Ghosts",
+  "Constructs",
+  "Beasts"
+ ]
+}

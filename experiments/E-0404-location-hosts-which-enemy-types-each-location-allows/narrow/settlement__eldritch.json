@@ -1,0 +1,22 @@
+{
+ "location": "The fishing village",
+ "type": "Settlement",
+ "home": "Eldritch",
+ "enemies": [
+  "Cultists",
+  "Ensorcelled thralls",
+  "Mermen",
+  "Ghosts"
+ ],
+ "note": "Cultists and mind-controlled villagers fit the Eldritch-warped village, while mermen suit the harbour and drowned church and ghosts the drowned dead of the chapel and altar.",
+ "was": [
+  "Mermen",
+  "Ghosts",
+  "Skeletons",
+  "Cultists",
+  "Ensorcelled thralls",
+  "Inquisitors",
+  "Bandits",
+  "Slimes"
+ ]
+}

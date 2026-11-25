@@ -1,0 +1,22 @@
+{
+ "location": "The swarmed temple",
+ "type": "Sanctum",
+ "home": "Insects",
+ "enemies": [
+  "Cultists",
+  "Skeletons",
+  "Ghosts",
+  "Plants"
+ ],
+ "note": "A desecrated temple fits cultists, the restless dead (skeletons, ghosts) in the crypt and nave, and plants creeping through the collapsed cloister and overgrown yards.",
+ "was": [
+  "Cultists",
+  "Skeletons",
+  "Ghosts",
+  "Vampires",
+  "Gargoyles",
+  "Slimes",
+  "Inquisitors",
+  "Plants"
+ ]
+}

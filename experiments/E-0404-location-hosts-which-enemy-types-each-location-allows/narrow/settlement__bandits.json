@@ -1,0 +1,22 @@
+{
+ "location": "The thieves' quarter",
+ "type": "Settlement",
+ "home": "Bandits",
+ "enemies": [
+  "Soldiers",
+  "Inquisitors",
+  "Cultists"
+ ],
+ "note": "A thieves' quarter would plausibly see the city watch (Soldiers) raiding it, zealous Inquisitors purging its vice, and Cultists hiding in its cellars and back rooms.",
+ "was": [
+  "Greenskins",
+  "Vampires",
+  "Ghosts",
+  "Slimes",
+  "Cultists",
+  "Eldritch",
+  "Ensorcelled thralls",
+  "Soldiers",
+  "Inquisitors"
+ ]
+}

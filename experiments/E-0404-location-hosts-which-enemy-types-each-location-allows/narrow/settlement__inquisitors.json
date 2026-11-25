@@ -1,0 +1,22 @@
+{
+ "location": "The town on trial",
+ "type": "Settlement",
+ "home": "Inquisitors",
+ "enemies": [
+  "Soldiers",
+  "Cultists",
+  "Bandits",
+  "Vampires"
+ ],
+ "note": "Soldiers fit the drilled town watch and camps, cultists are the accused heretics and fanatics in the church and on the pyre field, bandits fit the market lane, ropewalk and penitents' road, and vampires fit as the hunted witches' quarry in a witch-hunt town.",
+ "was": [
+  "Soldiers",
+  "Bandits",
+  "Cultists",
+  "Ghosts",
+  "Skeletons",
+  "Vampires",
+  "Ensorcelled thralls",
+  "Demons"
+ ]
+}

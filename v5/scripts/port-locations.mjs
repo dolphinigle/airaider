@@ -19,10 +19,11 @@ const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, 
 const Particles = createRequire(import.meta.url)(join(REPO, 'v5', 'src', 'web', 'stage', 'particles.js'));
 
 const input = JSON.parse(readFileSync(join(E, 'curios', 'input.json'), 'utf8'));
-// D-1103 point 339: the other enemy types each LOCATION allows, as Sonnet proposed them (E-0404 out/<type slug>__<enemy slug>.json)
+// D-1103 points 339, 341: the other enemy types each LOCATION allows, as Sonnet proposed them and then narrowed to 1-4
+// (E-0404 narrow/<type slug>__<enemy slug>.json; round 1, about 10 each, in out/)
 const hostsExp = readdirSync(join(REPO, 'experiments')).find(d => d.startsWith('E-0404-'));
 if (!hostsExp) throw new Error('E-0404 not found');
-const HOSTS_DIR = join(REPO, 'experiments', hostsExp, 'out');
+const HOSTS_DIR = join(REPO, 'experiments', hostsExp, 'narrow');
 const HOLDS = ['gold', 'lootbox', 'recruit', 'captive', 'material', 'goods', 'item', 'healing', 'injure', 'strengthen', 'weaken', 'gate', 'wound'];
 const HOSTS = ['curio', 'fight', 'boss'], COVERS = ['outdoor', 'sheltered', 'indoor'];
 const types = {}, locations = [], problems = [];

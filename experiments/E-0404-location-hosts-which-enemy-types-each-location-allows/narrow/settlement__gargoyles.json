@@ -1,0 +1,25 @@
+{
+ "location": "The rooftops",
+ "type": "Settlement",
+ "home": "Gargoyles",
+ "enemies": [
+  "Constructs",
+  "Bandits",
+  "Cultists",
+  "Ghosts"
+ ],
+ "note": "Living statues and clockwork bell-tower machinery fit Constructs, while rooftop thieves, steeplejacks' hideouts, robed ward-carver rites, and a haunted cathedral belfry suit Bandits, Cultists and Ghosts.",
+ "was": [
+  "Bandits",
+  "Cultists",
+  "Ghosts",
+  "Vampires",
+  "Demons",
+  "Constructs",
+  "Soldiers",
+  "Inquisitors",
+  "Greenskins",
+  "Ensorcelled thralls",
+  "Dragons"
+ ]
+}

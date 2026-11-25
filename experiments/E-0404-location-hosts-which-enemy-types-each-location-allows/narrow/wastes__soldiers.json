@@ -1,0 +1,22 @@
+{
+ "location": "The desert fort",
+ "type": "Wastes",
+ "home": "Soldiers",
+ "enemies": [
+  "Bandits",
+  "Tribesmen",
+  "Insects"
+ ],
+ "note": "Soldiers is not a candidate, so the fit is Bandits and Tribesmen raiding or fighting in a desert fort, with Insects from the sandy Wastes setting.",
+ "was": [
+  "Bandits",
+  "Tribesmen",
+  "Greenskins",
+  "Skeletons",
+  "Ghosts",
+  "Cultists",
+  "Ensorcelled thralls",
+  "Insects",
+  "Beasts"
+ ]
+}

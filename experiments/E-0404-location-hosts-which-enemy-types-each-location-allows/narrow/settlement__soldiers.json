@@ -1,0 +1,23 @@
+{
+ "location": "The occupied town",
+ "type": "Settlement",
+ "home": "Soldiers",
+ "enemies": [
+  "Bandits",
+  "Inquisitors",
+  "Cultists",
+  "Ensorcelled thralls"
+ ],
+ "note": "An occupied town with a drilled garrison fits Bandits (deserters/raiders), Inquisitors (chaplain and church setting), Cultists (hidden secrets in the church), and Ensorcelled thralls (a controlled, occupied populace).",
+ "was": [
+  "Bandits",
+  "Greenskins",
+  "Tribesmen",
+  "Inquisitors",
+  "Cultists",
+  "Vampires",
+  "Ensorcelled thralls",
+  "Skeletons",
+  "Ghosts"
+ ]
+}

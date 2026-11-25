@@ -1,0 +1,23 @@
+{
+ "location": "The shuttered town",
+ "type": "Settlement",
+ "home": "Vampires",
+ "enemies": [
+  "Inquisitors",
+  "Ghosts",
+  "Beasts",
+  "Ensorcelled thralls"
+ ],
+ "note": "A plague-and-vampire town naturally draws witch hunters, restless dead from its graveyard and sickhouse, wolves and bats as beasts, and spellbound thralls serving the vampire lords.",
+ "was": [
+  "Ghosts",
+  "Skeletons",
+  "Cultists",
+  "Inquisitors",
+  "Ensorcelled thralls",
+  "Bandits",
+  "Beasts",
+  "Gargoyles",
+  "Soldiers"
+ ]
+}

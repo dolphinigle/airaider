@@ -1,0 +1,22 @@
+{
+ "location": "The garrisoned abbey",
+ "type": "Sanctum",
+ "home": "Soldiers",
+ "enemies": [
+  "Bandits",
+  "Inquisitors",
+  "Skeletons"
+ ],
+ "note": "Deserters and brigands plausibly raid a garrisoned abbey's wagons and cashbox, Inquisitors fit the church setting with holy knights and crossbows, and Skeletons suit an abbey's undead-haunted churchyard and drilled shield lines.",
+ "was": [
+  "Bandits",
+  "Greenskins",
+  "Tribesmen",
+  "Skeletons",
+  "Ghosts",
+  "Vampires",
+  "Cultists",
+  "Inquisitors",
+  "Ensorcelled thralls"
+ ]
+}

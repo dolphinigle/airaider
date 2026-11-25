@@ -1,0 +1,19 @@
+{
+ "location": "The war camp in the woods",
+ "type": "Wilderness",
+ "home": "Greenskins",
+ "enemies": [
+  "Tribesmen",
+  "Bandits",
+  "Beasts"
+ ],
+ "note": "A tribal war camp with slave pens, wolf riders, boars and a chained warg fits tribesmen, outlaws who raid or squat in it, and wild beasts of the woods, while spirits, cultists and ghosts have no sign in the painted rooms.",
+ "was": [
+  "Tribesmen",
+  "Bandits",
+  "Beasts",
+  "Spirits",
+  "Cultists",
+  "Ghosts"
+ ]
+}

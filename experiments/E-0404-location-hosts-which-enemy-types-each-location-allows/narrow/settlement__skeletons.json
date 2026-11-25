@@ -1,0 +1,27 @@
+{
+ "location": "The open churchyard",
+ "type": "Settlement",
+ "home": "Skeletons",
+ "enemies": [
+  "Ghosts",
+  "Cultists",
+  "Vampires",
+  "Ensorcelled thralls"
+ ],
+ "note": "A graveyard and church with a necromancer's barrow naturally hosts restless dead, dark cultists, vampiric nobles, and spellbound thralls; bandits were considered for the grave-robber but were left out as less central.",
+ "was": [
+  "Ghosts",
+  "Vampires",
+  "Cultists",
+  "Ensorcelled thralls",
+  "Bandits",
+  "Beasts",
+  "Gargoyles",
+  "Spirits",
+  "Inquisitors",
+  "Soldiers",
+  "Slimes",
+  "Insects",
+  "Greenskins"
+ ]
+}

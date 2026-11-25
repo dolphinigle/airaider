@@ -1,0 +1,19 @@
+{
+ "location": "The captured fort",
+ "type": "Stronghold",
+ "home": "Greenskins",
+ "enemies": [
+  "Bandits",
+  "Tribesmen",
+  "Beasts"
+ ],
+ "note": "A captured fort with chained wagons, a grog yard and warg kennels suits outlaws holding it, tribal raiders camped in it, and beasts from the kennels, while disciplined soldiers, skeletons and ghosts have no sign here.",
+ "was": [
+  "Soldiers",
+  "Bandits",
+  "Tribesmen",
+  "Beasts",
+  "Skeletons",
+  "Ghosts"
+ ]
+}

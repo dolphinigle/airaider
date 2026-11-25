@@ -1,0 +1,22 @@
+{
+ "location": "The asylum keep",
+ "type": "Stronghold",
+ "home": "Eldritch",
+ "enemies": [
+  "Cultists",
+  "Ghosts",
+  "Ensorcelled thralls",
+  "Vampires"
+ ],
+ "note": "An asylum of eldritch horror fits cultists, restless dead patients, and mind-controlled thralls, with vampires as a gothic fit for the keep.",
+ "was": [
+  "Cultists",
+  "Ghosts",
+  "Ensorcelled thralls",
+  "Vampires",
+  "Inquisitors",
+  "Soldiers",
+  "Bandits",
+  "Slimes"
+ ]
+}

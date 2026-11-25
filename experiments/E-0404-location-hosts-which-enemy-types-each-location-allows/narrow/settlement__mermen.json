@@ -1,0 +1,29 @@
+{
+ "location": "The harbour town",
+ "type": "Settlement",
+ "home": "Mermen",
+ "enemies": [
+  "Bandits",
+  "Ghosts",
+  "Cultists",
+  "Eldritch"
+ ],
+ "note": "A harbour town's wharves and smugglers suit Bandits, drowned sailors and the chapel suit Ghosts, a tide-grotto and flooded warehouse suit sea-cults and Cultists, and Eldritch tentacled things fit the kraken beak and deep tide pools.",
+ "was": [
+  "Bandits",
+  "Soldiers",
+  "Greenskins",
+  "Vampires",
+  "Skeletons",
+  "Ghosts",
+  "Cultists",
+  "Eldritch",
+  "Slimes",
+  "Spirits",
+  "Inquisitors",
+  "Ensorcelled thralls",
+  "Insects",
+  "Demons",
+  "Unknown"
+ ]
+}

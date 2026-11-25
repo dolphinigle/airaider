@@ -1,0 +1,26 @@
+{
+ "location": "The pirate cove",
+ "type": "Waterside",
+ "home": "Bandits",
+ "enemies": [
+  "Mermen",
+  "Skeletons",
+  "Ghosts",
+  "Beasts"
+ ],
+ "note": "Mermen fit the harbour and shipwreck coast, Skeletons and Ghosts suit the ships' graveyard and drowned crews, and Beasts roam the palm grove and beach.",
+ "was": [
+  "Mermen",
+  "Skeletons",
+  "Ghosts",
+  "Beasts",
+  "Cultists",
+  "Greenskins",
+  "Tribesmen",
+  "Insects",
+  "Plants",
+  "Slimes",
+  "Soldiers",
+  "Unknown"
+ ]
+}

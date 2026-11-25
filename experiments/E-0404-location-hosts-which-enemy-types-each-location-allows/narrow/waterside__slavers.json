@@ -1,0 +1,22 @@
+{
+ "location": "The galley docks",
+ "type": "Waterside",
+ "home": "Slavers",
+ "enemies": [
+  "Bandits",
+  "Mermen",
+  "Soldiers"
+ ],
+ "note": "Slavers at a galley dock fit outlaws (Bandits), sea folk (Mermen) from the harbour and breakwater, and drilled guards (Soldiers) for the barracks and holding yard.",
+ "was": [
+  "Bandits",
+  "Mermen",
+  "Soldiers",
+  "Greenskins",
+  "Skeletons",
+  "Ghosts",
+  "Cultists",
+  "Eldritch",
+  "Slimes"
+ ]
+}

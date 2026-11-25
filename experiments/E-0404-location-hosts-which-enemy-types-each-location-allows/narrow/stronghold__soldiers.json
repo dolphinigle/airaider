@@ -1,0 +1,24 @@
+{
+ "location": "The fort",
+ "type": "Stronghold",
+ "home": "Soldiers",
+ "enemies": [
+  "Bandits",
+  "Greenskins",
+  "Inquisitors"
+ ],
+ "note": "Deserters and raiders fit a fort as bandit-held or orc-sieged ground, and zealous holy knights suit its drilled, chaplain-led military feel.",
+ "was": [
+  "Bandits",
+  "Greenskins",
+  "Tribesmen",
+  "Beasts",
+  "Skeletons",
+  "Ghosts",
+  "Vampires",
+  "Cultists",
+  "Demons",
+  "Ensorcelled thralls",
+  "Inquisitors"
+ ]
+}

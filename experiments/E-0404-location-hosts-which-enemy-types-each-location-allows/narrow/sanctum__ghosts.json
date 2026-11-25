@@ -1,0 +1,21 @@
+{
+ "location": "The empty abbey",
+ "type": "Sanctum",
+ "home": "Ghosts",
+ "enemies": [
+  "Skeletons",
+  "Cultists",
+  "Vampires",
+  "Inquisitors"
+ ],
+ "note": "An abandoned abbey fits undead (Skeletons, Vampires) alongside the cultists who defile it and the inquisitors who would purge it.",
+ "was": [
+  "Skeletons",
+  "Vampires",
+  "Gargoyles",
+  "Cultists",
+  "Inquisitors",
+  "Ensorcelled thralls",
+  "Bandits"
+ ]
+}
