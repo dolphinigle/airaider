@@ -645,3 +645,5 @@ Questions put to the designer: (1) mods onto foes as rule species? (2) a boss ru
     - **Favour decays by a fixed amount a week** (the reached step's), never by a share of the stock as goods do (D-0790). This replaces point 351's "decays like goods".
     - **The debt's rate is open.** Claude's proposal: no recovery at all, as a gold debt does not decay in the engine today (decay.ts), so the debt is repaid only by the faction's quests or Embassy tiles.
     - **The recruits meter follows the faction's specialization:** the elves' always gives an elf recruit, and so on.
+
+378. **The goods meter pays from the faction's own pool, which grows.** The designer, verbatim: "goods: doesnt HAVE to force the tier. instead, it has a POOl of goods, the pool expands. the pool depends on the faction" So the goods meter does not pay only the highest tier reached: each faction has its own pool of goods, and each tier step (40 / 160 / 640) adds goods to it. A gift draws from the whole pool, worth the meter's value (point 375's "goods of the highest tier reached" withdrawn).
