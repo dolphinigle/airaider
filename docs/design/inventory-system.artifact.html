@@ -150,7 +150,7 @@ code { font-family: var(--mono); font-size: 13px; }
 <div class="wrap">
 
 <header>
-  <span class="eyebrow">airaider v5 · key decision document · FT-010 / FT-012 · 2026-11-17</span>
+  <span class="eyebrow">airaider v5 · key decision document · FT-010 / FT-012 / FT-035 · 2026-11-17, updated 2026-11-25</span>
   <h1>Inventory System</h1>
   <p class="lede">The Inventory holds Consumables: rare, valuable things used up in one click, to grow a unit the player already has or to gamble on a ticket or a Material before it is opened. They are rare enough that using one is never a chore (D-0970). Consumables and the Inventory are the last layer of features built in v5 (D-0968).</p>
   <div class="legend">
@@ -165,6 +165,7 @@ code { font-family: var(--mono); font-size: 13px; }
     <a href="#using">Using one</a>
     <a href="#stars">Star and rarity</a>
     <a href="#getting">Sources</a>
+    <a href="#best">New: Raise your best skill</a>
     <a href="#unit">Unit consumables</a>
     <a href="#ticket">Ticket consumables</a>
     <a href="#material">Material consumables</a>
@@ -201,7 +202,7 @@ code { font-family: var(--mono); font-size: 13px; }
     <li class="dec"><b>Guild Vaults moves here from the Market.</b> It is the repeatable decay research, and each level adds 10% to E.</li>
     <li class="dec"><b>The plain decay rates rise slightly to compensate.</b> Claude's first numbers: ×1.15 (gold 2% → 2.3%, goods 0.5% → 0.575%, perishable 3% → 3.45%). A tier-2 Warehouse brings them back to today's.</li>
     <li class="dec"><b>The combinator</b> is a tier-3 upgrade. It combines two relics unpredictably (see <a href="#relic">Relic combining</a>).</li>
-    <li class="pro"><b>Where it opens:</b> a root research node in the Prestige tab, like the Forge, with the tier-2 build price. The key event's consumable is one Uncommon, and its notice explains the Inventory.</li>
+    <li class="pro"><b>Where it opens:</b> a root research node in the Prestige tab, like the Forge, with the tier-1 build price (D-1103 point 311: the Warehouse is tier 1, so quest items can be used from the start). The key event's consumable is one Uncommon, and its notice explains the Inventory.</li>
   </ul>
 </section>
 
@@ -215,7 +216,7 @@ code { font-family: var(--mono); font-size: 13px; }
     <li class="dec"><b>Images later.</b> Each consumable gets a picture from OpenAI once the full list exists. Until then, placeholders, or a few OpenAI Batch calls at 9 tiles a sheet (D-0970).</li>
     <li class="pro"><b>Until the Warehouse stands,</b> the Inventory button shows a lock and "Build a Warehouse to open the Inventory" (unlock by clicking, D-0799).</li>
     <li class="pro"><b>Consumables stack:</b> the same kind, form and star share one tile with a count. Each tile shows its rarity word and colour.</li>
-    <li class="dec"><b>Consumables can't be sold,</b> for now (D-0972).</li>
+    <li class="dec"><b>A consumable sells for half its gold value</b> (D-1103 point 315; was "can't be sold", D-0972): "Sell one" on its open stack.</li>
     <li class="pro"><b>No cap, no decay.</b> The stock has no size limit (D-0301), and only goods and gold decay.</li>
     <li class="pro"><b>Text UI parity:</b> <code>inv</code> lists the Inventory, and <code>use &lt;n&gt; on &lt;target&gt;</code> uses one.</li>
   </ul>
@@ -313,6 +314,37 @@ code { font-family: var(--mono); font-size: 13px; }
   <p class="note">Legendary and above come only from nightmare quests and late Prestige rungs, at tiny odds.</p>
 </section>
 
+<section id="best">
+  <div class="sec-head">
+    <span class="eyebrow">New · FT-035 · D-1103 point 320</span>
+    <h2>Raise your best skill <span class="tag pro">proposal · where it goes</span></h2>
+  </div>
+  <p>The designer: "add a more common item that raises a merc's HIGHEST skill star rating", then "go ahead and do it but start with the artifact and propose its location". Claude's proposal: a fifth form of no. 1, <b>Raise a skill's star</b>, so it shares that item's rules (+½★ a use, up to its star; the skill's level and XP kept; its soft cap rising with the star).</p>
+  <ul class="rules">
+    <li class="pro"><b>What it does:</b> +½★ to the unit's <b>highest-starred skill</b>, up to the item's star. When two skills share the top star, the player picks which (both show as targets). It can't be used when the best skill is already at or above its star; the target is dimmed with "best skill already 4★".</li>
+    <li class="pro"><b>Why more common:</b> it works on any merc, captive or thrall (a specific raise needs that one skill), but only on the skill the unit is already best at. So a low one mostly lifts a weak recruit, and the high ones are what a specialist wants. That makes it narrower than the generic raise (any skill) and about as useful as a specific one: one rarity tier below specific.</li>
+    <li class="pro"><b>Where it drops:</b> in the loot table's Raise row (quests, requests, boxes, the ladder's consumable rungs, events), beside the specific, volatile and generic raises. The row's weight is unchanged, so the new form takes its share at each tier, and raises reach Rare for the first time.</li>
+    <li class="pro"><b>Its value:</b> the specific raise's level a star (2½★ Lv 11 up to 5★ Lv 21), so a gold value as a specific raise of the same star, and half that when sold.</li>
+    <li class="pro"><b>Name in game:</b> "Raise best skill 3★" (the specific raise reads "Raise Cooking 3★").</li>
+  </ul>
+  <div class="scroll"><table>
+    <thead><tr><th>Rarity tier</th><th>Specific</th><th>Volatile</th><th>Generic (any skill)</th><th>Best skill (new)</th></tr></thead>
+    <tbody>
+      <tr><td><span class="rar r3">Rare</span></td><td>–</td><td>–</td><td>–</td><td><b>2½★</b></td></tr>
+      <tr><td><span class="rar p3">Rare+</span></td><td>2½★</td><td>2½★</td><td>–</td><td><b>3★</b></td></tr>
+      <tr><td><span class="rar r4">Epic</span></td><td>3★</td><td>3★</td><td>–</td><td><b>3½★</b></td></tr>
+      <tr><td><span class="rar p4">Epic+</span></td><td>3½★</td><td>3½★</td><td>2½★</td><td><b>4★</b></td></tr>
+      <tr><td><span class="rar r5">Legendary</span></td><td>4★</td><td>4★</td><td>3★</td><td><b>4½★</b></td></tr>
+      <tr><td><span class="rar p5">Legendary+</span></td><td>4½★</td><td>4½★</td><td>3½★</td><td><b>5★</b></td></tr>
+      <tr><td><span class="rar r6">Mythic</span></td><td>5★</td><td>5★</td><td>4★</td><td>–</td></tr>
+      <tr><td><span class="rar p6">Mythic+</span></td><td>–</td><td>–</td><td>4½★</td><td>–</td></tr>
+      <tr><td><span class="rar r7">Mythic++</span></td><td>–</td><td>–</td><td>5★</td><td>–</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">The other columns are today's loot table (P.loot.rows, D-1098). FT-010's very rare endgame star item stays separate and rarer.</p>
+  <div class="ask"><b>For you:</b> one tier below the specific raise, as above? Or the same tiers as the specific raise (rarer), or two below (2½★ at Uncommon+, more common still)?</div>
+</section>
+
 <section id="unit">
   <div class="sec-head">
     <span class="eyebrow">7 · Catalogue · mercs, captives and thralls</span>
@@ -337,6 +369,7 @@ code { font-family: var(--mono); font-size: 13px; }
           <li><b>Generic:</b> the player picks the skill.</li>
           <li><b>Random:</b> a random held skill; nothing happens if that skill is already at or above its star.</li>
           <li><b>Volatile:</b> 50% +½★ (up to its star), 50% −½★, never below the skill's minimum star (D-0973). Comes as specific or generic.</li>
+          <li><b>Best skill</b> <span class="tag pro">proposal</span>: the unit's highest-starred skill; see <a href="#best">Raise your best skill</a>.</li>
         </ul></dd>
       </dl>
       
@@ -549,6 +582,7 @@ code { font-family: var(--mono); font-size: 13px; }
   </div>
   <ol>
     <li><b>Mythic++'s count:</b> about 1 game in 125 to 170 (Claude's). Right?</li>
+    <li><b>Raise your best skill:</b> one rarity tier below the specific raise (2½★ Rare to 5★ Legendary+)? See <a href="#best">the proposal</a>.</li>
   </ol>
 </section>
 
