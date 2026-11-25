@@ -154,6 +154,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <blockquote>"it should have a winner, just that the winner/loser has no effect in game, just flavor."<cite>the designer, 2026-11-26 (D-1103 point 393)</cite></blockquote>
     <blockquote>"faction should be (determined per scenario): name, home base (world map thing later), backstory including leader and how they contact us (envoys, etc, definitely not the royalty themself for example for kingdsom), how they talk, (what they want is weird? wtf is that?) banner (either code drawn or gpt drawn), reward pools. LEANS is part of their quest design , which should be a separate system. no natural friends/rivals, we alreayd talked about this. i think we instead want a starting favour. -- i think for hostile faction we can shelf them for now."<cite>the designer, 2026-11-26 (D-1103 point 395)</cite></blockquote>
     <blockquote>"race is not a faction identity. but their rewards are coded that way instead. starting favour just set to 0 for now. ok next: faction quest mechs etc."<cite>the designer, 2026-11-26 (D-1103 point 396)</cite></blockquote>
+    <blockquote>"(1) where it is, yes on the same menu (btw that menu shoudl also have the requests as well). (2) who brings it: yes in the envoy voice. it should be decorated with the faction, pls propose. maybe different paper? a symbol sticking out? -- all quests and reqs have faction so have to think what is the decoration for the factionless one too. (3) leans work like war room reward yea. ALSO faction quests can add exclusive rewards to it, in particular, it can convert some of the budget to FAVOUR as well. pls add the following items as exclusive rewards for the facitons: a SPECIFIC skill star increaser (eg increase nature skill by half star, max 2.5* item) -- pls open the item artifact and propose rarity for this family of items. for example, elf faction can give out these nature skill star increasers. pls also make the skill XP specific into faction drops. (because we're moving out items out of the loot table, make the item fraction slighly lower there for the "choose what reward to give")."<cite>the designer, 2026-11-26 (D-1103 point 397)</cite></blockquote>
+    <blockquote>"so we want the loot table to support extra unique rewards added to the table. so each faction has its own "loot table", which it draws for rewards from things like qusets, requests, etc"<cite>the designer, 2026-11-26 (D-1103 point 398)</cite></blockquote>
   </details>
 </section>
 
@@ -202,21 +204,33 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 </section>
 
 <section id="fquests">
-  <h2>Faction quests <span class="tag">draft, for the designer</span></h2>
-  <p><b>The goal:</b> a faction quest is an ordinary quest in a faction's colours. Its content leans the faction's way, so taking it feels like working for them, and it is where favour is won and lost. No second quest system: the same deal, card, budget and fight (point 396 opens this).</p>
+  <h2>Faction quests <span class="tag">partly decided</span></h2>
+  <p><b>The goal:</b> a faction quest is an ordinary quest in a faction's colours. Its rewards lean the faction's way, so taking it feels like working for them, and it is where favour is won and lost. No second quest system: the same deal, card, budget and fight (points 396-398).</p>
   <div class="scroll"><table>
-    <thead><tr><th>Piece</th><th>Draft</th></tr></thead>
+    <thead><tr><th>Piece</th><th>Rule</th></tr></thead>
     <tbody>
-      <tr><td><b>Where it sits</b></td><td>On the normal board, the faction's banner on the card. It takes the place of a card of the same difficulty, so the board's size and the War Room ladder stay as they are.</td></tr>
-      <tr><td><b>Who brings it</b></td><td>The faction's envoy. The AI writes the card in the faction's voice, from its backstory and how it talks.</td></tr>
-      <tr><td><b>Leans</b></td><td>Each faction has 2-3 leans. A lean adds weight to one row of the quest's deal, as the War Room's reward ticks already do (<code>P.loot.leanWeight</code>); it never fixes the result. The rows are the card's own facts: the <b>enemy type</b> it fights, the <b>skill</b> its checks ask, the <b>reward kind</b> it pays. Example: a faction leaning on Undead foes, Lore checks and captives.</td></tr>
-      <tr><td><b>Pay</b></td><td>The usual budget plus favour worth about 20% of it (decided). Favour on a win only; a lost quest pays none and costs none. Leaving a faction quest on the board costs nothing.</td></tr>
-      <tr><td><b>Special quests</b></td><td>A faction quest may come as a special: one of the faction's weird mods takes a battle mod's place, on the same budget. From favour 40, one in three of its quests.</td></tr>
-      <tr><td><b>During a relation event</b></td><td>The event's extra 0.5 a week are faction quests of its two sides, the kind picking what is dealt: military, combat quests; trade and intelligence, requests.</td></tr>
-      <tr><td><b>Requests</b></td><td>On the Contracts Office board, the faction as sender, under the same 20% favour rule.</td></tr>
+      <tr><td><b>Where it sits</b> <span class="tag ok">designer</span></td><td>On the normal quest board, in the place of a card of the same difficulty. The board shows the requests too (point 397).</td></tr>
+      <tr><td><b>Who brings it</b> <span class="tag ok">designer</span></td><td>The faction's envoy, in the faction's voice; the AI writes the card from its backstory and how it talks.</td></tr>
+      <tr><td><b>Leans</b> <span class="tag ok">designer</span></td><td>Like the War Room's reward ticks: a lean weighs a row of the faction's loot table 3 plain rows (<code>P.loot.leanMult</code>). Claude's reading: enemy type and check skills are not leaned.</td></tr>
+      <tr><td><b>Its loot table</b> <span class="tag ok">designer</span></td><td>Each faction has its own: the general table plus its unique rows. Its quests, requests and events draw from it (point 398). The unique rows: <b>favour</b>, bought from the budget at its value (0.5 WP a point; besides the free ~20% bonus, Claude's reading); the <b>specific skill raise</b> of its skills; the <b>specific Skill XP</b> of its skills. Both items leave the general table (point 397).</td></tr>
+      <tr><td><b>Its skills</b> <span class="tag">Claude's</span></td><td>Each faction names 2-3 skills for its raises and Skill XP, the 21 skills split so every one has a faction (9 factions: 2.3 each). An elf-coded faction gives Nature.</td></tr>
+      <tr><td><b>Pay</b> <span class="tag">Claude's</span></td><td>Favour on a win only; a lost quest pays none and costs none. Leaving a faction quest on the board costs nothing.</td></tr>
+      <tr><td><b>Special quests</b> <span class="tag">Claude's</span></td><td>A faction quest may come as a special: one of the faction's weird mods takes a battle mod's place, on the same budget. From favour 40, one in three of its quests.</td></tr>
+      <tr><td><b>During a relation event</b></td><td>The event's extra 0.5 a week are faction quests and requests of its two sides, the kind picking what is dealt: military, combat quests; trade and intelligence, requests.</td></tr>
     </tbody>
   </table></div>
-  <p class="note">For the designer: (1) a faction quest replaces a card or adds one? (2) the lean rows: enemy type, check skill, reward kind, all three or fewer? (3) the specials' gate and share.</p>
+  <h3>The card's decoration <span class="tag">Claude's proposal</span></h3>
+  <p>Every quest and request names a faction, so every card gets a look: a <b>posted notice</b> for "no faction", a <b>sealed letter</b> for a faction. Drawn by code, readable at a glance.</p>
+  <div class="scroll"><table>
+    <thead><tr><th></th><th>No faction: a posted notice</th><th>A faction: an envoy's letter</th></tr></thead>
+    <tbody>
+      <tr><td><b>Paper</b></td><td>Plain board paper, a torn top edge</td><td>Clean paper with a band of the faction's banner colours along its top</td></tr>
+      <tr><td><b>Fixed by</b></td><td>An iron nail at the top</td><td>A wax seal at the top, stamped with the banner's mark</td></tr>
+      <tr><td><b>Sticking out</b></td><td>Nothing</td><td>A ribbon tab in the banner's colours, standing above the card's top edge, so a glance along the board's top row tells whose work it is</td></tr>
+      <tr><td><b>Signed</b></td><td>No signature</td><td>"Brought by Sera, envoy of the Ash Concord" at the foot</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Open: (1) favour bought from the budget is besides the free ~20% bonus, or replaces it? (2) do the two favour lanes draw from the faction's loot table too? (3) the specials' gate and share.</p>
 </section>
 
 <section id="math">
