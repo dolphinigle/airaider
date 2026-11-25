@@ -182,13 +182,12 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <h2>The math: the favour ladder <span class="tag">draft</span></h2>
   <p>Favour is worth 1 WP a point, and a point below 0 −0.5 WP (point 369). <b>One Embassy worker at a step's row holds that step exactly</b> (point 370): the stacked decay at a step is 0.8 × the Merc WP at its tier's jump row. A step's own decay is the rise over the step below; its perk is worth that, paid through its meter, so every point drained comes back as a point of goods. The Embassy's 0.8 is the only loss. Numbers are fixed per step, never read from the player's level.</p>
   <div class="scroll"><table>
-    <thead><tr><th>Favour</th><th>Step</th><th>Perk (Elf example)</th><th>Its decay a week</th><th>Stacked decay = one worker's favour</th></tr></thead>
+    <thead><tr><th>Favour</th><th>Step</th><th>A worker's WP at the row</th><th>Its favour a week (× 0.8) = the total decay</th><th>Used by the steps below</th><th>This tier only: its decay = its perk's worth a week</th><th>Perk (Elf example)</th></tr></thead>
     <tbody>
-      <tr><td>0–5</td><td>–</td><td>–</td><td>0</td><td>0</td></tr>
-      <tr><td>5</td><td>Quests</td><td>Elf faction quests on the board</td><td>0</td><td>0</td></tr>
-      <tr><td>40</td><td>T2 (Lv 11)</td><td>Gifts of the forest: about 29 WP of T2 goods (14 planks) each time the meter fills, about every 4 weeks</td><td>7.2</td><td>7.2 (a Lv 11 worker: 9 × 0.8)</td></tr>
-      <tr><td>120</td><td>T3 (Lv 16)</td><td>Rarer Elf quests (Battle Brothers style), about one every 8 weeks, with about 62 WP of extra reward</td><td>7.8</td><td>15.0 (a Lv 16 worker: 18.7 × 0.8)</td></tr>
-      <tr><td>275</td><td>T4 (Lv 21)</td><td>Elf champion: a high-star Elf recruit or an Elf relic worth about 160 WP, every 10 weeks</td><td>15.8</td><td>30.8 (a Lv 21 worker: 38.5 × 0.8)</td></tr>
+      <tr><td>5</td><td>Quests</td><td>–</td><td>0</td><td>–</td><td>0</td><td>Elf faction quests on the board</td></tr>
+      <tr><td>40</td><td>T2 (Lv 11)</td><td>9</td><td>7.2</td><td>0</td><td><b>7.2</b></td><td>Gifts of the forest: about 29 WP of T2 goods (14 planks) each time the meter fills, about every 4 weeks</td></tr>
+      <tr><td>120</td><td>T3 (Lv 16)</td><td>18.7</td><td>15.0</td><td>7.2</td><td><b>7.8</b></td><td>Rarer Elf quests (Battle Brothers style), about one every 8 weeks, with about 62 WP of extra reward</td></tr>
+      <tr><td>275</td><td>T4 (Lv 21)</td><td>38.5</td><td>30.8</td><td>15.0</td><td><b>15.8</b></td><td>Elf champion: a high-star Elf recruit or an Elf relic worth about 160 WP, every 10 weeks</td></tr>
     </tbody>
   </table></div>
   <div class="scroll"><table>
