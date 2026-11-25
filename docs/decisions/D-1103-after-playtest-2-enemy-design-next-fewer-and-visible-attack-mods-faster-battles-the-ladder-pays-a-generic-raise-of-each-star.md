@@ -484,3 +484,7 @@ Questions put to the designer: (1) mods onto foes as rule species? (2) a boss ru
 
 - `docs/NOW.md`: the Inn follow-up leaves; enemy design is in flight.
 - `--check` clean with R87; 1026 tests pass.
+
+332. **A release todo: scenarios can change the needs.** The designer, verbatim: "for the scenario do allow modifying needs, e.g., vampires dont need hygiene but need blood, etc". Recorded in FT-017 (Scenarios).
+
+333. **The ladder's filler: few potions, much Skill XP.** The designer, verbatim: "too many healing potions: instead just give more skill XP of various kinds. id suggest ditribution is like 18 healing potions (2 copies of each star), 50 gold, 100 skill XP or something like that." / "then just impl". So the ladder's consumable rungs become a fixed table (E-0406): 18 healing potions (two of each star, 1★ to 5★), about 50 gold rungs and the rest Skill XP of all three forms, plus the proposal's raises at the cusps (best-skill at the cusp, Raise any skill a level after) and its 12 rare copies.
