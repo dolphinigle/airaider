@@ -544,3 +544,5 @@ Questions put to the designer: (1) mods onto foes as rule species? (2) a boss ru
     - **World news waits for the faction system:** first the design of the faction system itself (wars between factions, leaders, and so on). The questions are on the Factions page.
     - **Rivalries are in.**
     - **Attention** (raids and demands that grow with the company) belongs to events; it is noted on the Events page.
+
+346. **Factions' wars and crises are long-lasting events.** On Claude's point-345 leans for the faction system (wars as states, leaders, land, alliances, temper, strength), the designer, verbatim: "(1) these are basically long lasting EVENTS -- pls put in events todo. for example, can say something: "in three weeks, kingdom A and B likely go to war. effect: food prices increase because B is a food producer, some new quests, etc)". So they are noted as FT-041 and on the Events page: forecast ahead, with their effects as data (prices by what a faction produces, new quests). They are designed with the events, last.

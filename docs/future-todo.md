@@ -368,3 +368,11 @@ The designer, verbatim: "need to add more enemies. specifically, rpeviously we o
 
 Today the 20 enemy types with a pair (all but Bandits and Unknown) cover each ordered (Weak, Resist) pair of Physical, Fire, Frost, Storm and Dark exactly once (5 × 4 = 20). Spirit is never Weak or Resist (E-0387, D-1103 point 144). With Spirit in the table there are 6 × 5 = 30 ordered pairs, so 10 new enemy types: Weak to Spirit with each of the 5 other Resists, and Resist to Spirit with each of the 5 other Weaks. Each needs its look, archetype leanings, sprites (FT-034's two versions), a location-type leaning and its own 10 LOCATIONs (E-0398), and a place in the E-0404 host lists. Unknown's dealt pairs (D-0310) may then include Spirit too (point 144 reopens).
 
+
+## FT-041 — Long-lasting world events: the factions' wars, crises and the rest
+
+**Status:** wanted, with the event design (events last, D-1103 point 342) · **Reported:** 2026-11-25 (D-1103 point 346)
+
+The designer, verbatim, on the faction system's leans (wars between factions as states, leaders, and so on): "these are basically long lasting EVENTS -- pls put in events todo. for example, can say something: "in three weeks, kingdom A and B likely go to war. effect: food prices increase because B is a food producer, some new quests, etc)".
+
+So a faction's war, crisis, feast or change of leader is a long-lasting event. It is forecast ahead ("in three weeks, A and B likely go to war"), and it states its effects as data: prices move because of what a faction produces, new quests appear, and so on. This ties to the forecasts and calendar (FT-023) and to world news (the Factions page). Each faction then needs what it produces, so a war or crisis can move that market. The options and Claude's leans are on the Factions page, in "The faction system".
