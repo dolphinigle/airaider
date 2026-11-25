@@ -37,6 +37,7 @@ const FAMILIES: Family[] = [
   { kind: 'raise', form: 'specific', skill: true },
   { kind: 'raise', form: 'volatile', either: true },
   { kind: 'raise', form: 'generic' },
+  { kind: 'raise', form: 'best' }, // D-1120 (FT-035): the unit's highest-starred skill
   { kind: 'addSkill', form: 'craft' },
   { kind: 'addSkill', form: 'martial' },
   { kind: 'addSkill', form: 'volatile' },
@@ -61,7 +62,7 @@ const st = (x: number | undefined): string => (x == null ? '' : ` ${STAR_NUM(x)}
 /** A consumable's name: "Raise Cooking 3★", "Healing potion 3½★". Never "ticket" (the player-facing word is Unknown). */
 export function itemName(it: Item): string {
   switch (it.kind) {
-    case 'raise': return it.form === 'generic' ? `Raise any skill${st(it.star)}`
+    case 'raise': return it.form === 'generic' ? `Raise any skill${st(it.star)}` : it.form === 'best' ? `Raise best skill${st(it.star)}`
       : it.form === 'volatile' ? `Volatile raise${it.skill ? ` ${it.skill}` : ', any skill'}${st(it.star)}` : `Raise ${it.skill}${st(it.star)}`;
     case 'addSkill': return it.form === 'volatile' ? `Volatile Add a skill${st(it.star)}` : `Add a ${it.form} skill${st(it.star)}`;
     case 'skillXp': return it.form === 'specific' ? `${it.skill} XP${st(it.star)}` : it.form === 'random' ? `Random skill XP${st(it.star)}` : `Skill XP, any skill${st(it.star)}`;
@@ -78,6 +79,7 @@ export function itemText(it: Item): string {
   const x = it.star ?? 1, xp = xpOf(it);
   switch (it.kind) {
     case 'raise': {
+      if (it.form === 'best') return `+½★ to the unit's highest skill, up to ${STAR_NUM(x)}`; // D-1120
       const on = it.skill ?? 'a skill you pick';
       return it.form === 'volatile' ? `${on}: 50% +½★ (up to ${STAR_NUM(x)}), 50% −½★ (never below its minimum)` : `${on}: +½★, up to ${STAR_NUM(x)}; level and XP kept`;
     }
@@ -173,6 +175,8 @@ const isCommon = (k: string): boolean => (COMMON_SKILLS as readonly string[]).in
 const floorStar = (k: SkillName): number => (isCommon(k) ? 1 : minStar(k));
 const held = (m: Merc): SkillName[] => ALL_SKILLS.filter(k => m.skills[k]);
 const starred = (m: Merc): SkillName[] => held(m).filter(k => !isCommon(k));
+/** D-1120: the unit's best skills, every held skill at its highest star (a tie lists each). */
+const topSkills = (m: Merc): SkillName[] => { const ks = held(m), top = Math.max(...ks.map(k => m.skills[k]!.star)); return ks.filter(k => m.skills[k]!.star === top); };
 const specificHeld = (m: Merc): number => SPECIFIC_SKILLS.filter(k => m.skills[k]).length;
 const whoOf = (m: Merc): string => `${m.name}${m.captive ? ' (captive)' : m.thrall ? ' (thrall)' : ''}`;
 const pct = (p: number): string => `${Math.round(p * 100)}%`;
@@ -225,6 +229,13 @@ export function itemTargets(s: GameState, key: string): UseTarget[] {
     case 'raise': {
       for (const m of units(s, false)) {
         if (it.skill) { row({ unit: m.id, skill: it.skill }, whoOf(m), `${whoOf(m)}: ${it.skill}`, raiseRow(m, it.skill, it)); continue; }
+        if (it.form === 'best') { // D-1120: each skill at the unit's top star is a target (a tie: the player picks); at or above the item's star, dimmed
+          const ks = topSkills(m), top = ks.length ? m.skills[ks[0]!]!.star : 0;
+          if (!ks.length) row({ unit: m.id }, whoOf(m), whoOf(m), { ok: false, why: 'no skill', odds: '' });
+          else if (top >= (it.star ?? 5)) row({ unit: m.id }, whoOf(m), `${whoOf(m)}: ${ks.join(', ')}`, { ok: false, why: `best skill already ${STAR_NUM(top)}`, odds: '' });
+          else for (const k of ks) row({ unit: m.id, skill: k }, whoOf(m), `${whoOf(m)}: ${k}`, raiseRow(m, k, it));
+          continue;
+        }
         for (const k of held(m)) row({ unit: m.id, skill: k }, whoOf(m), `${whoOf(m)}: ${k}`, raiseRow(m, k, it)); // generic (and the generic volatile): the player picks the skill
       }
       break;
@@ -330,7 +341,7 @@ function applyUse(s: GameState, it: Stack, tg: ItemTarget, r: RngState, ev: Game
   const m = tg.unit ? unitOf(s, tg.unit) : undefined, x = it.star ?? 1;
   switch (it.kind) {
     case 'raise': {
-      const k = tg.skill ?? (pick(r, held(m!)));
+      const k = tg.skill ?? (pick(r, it.form === 'best' ? topSkills(m!) : held(m!)));
       const sk = m!.skills[k]!, from = sk.star;
       if (sk.star >= x) return `${m!.name}'s ${k} is already ${STAR_NUM(sk.star)}: nothing happens`;
       if (it.form === 'volatile' && !chance(r, P.inventory.volatileUp)) {

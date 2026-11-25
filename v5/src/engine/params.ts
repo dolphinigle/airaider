@@ -947,6 +947,7 @@ innRows: [
       'raise:specific': { 2.5: 11, 3: 13, 3.5: 15, 4: 17, 4.5: 19, 5: 21 },
       'raise:volatile': { 2.5: 11, 3: 13, 3.5: 15, 4: 17, 4.5: 19, 5: 21 },
       'raise:generic': { 2: 11, 2.5: 13, 3: 15, 3.5: 17, 4: 19, 4.5: 21, 5: 21 }, // D-1103 point 3: the 2★ only for the ladder's fixed raise (loot deals 2½★ up), its level the specific 2★'s cap level (9) + 2 as the others
+      'raise:best': { 2.5: 11, 3: 13, 3.5: 15, 4: 17, 4.5: 19, 5: 21 }, // D-1120 (FT-035): the best-skill raise is worth a specific raise of its star
       'addSkill:craft': { 1: 16, 2: 17, 3: 18, 4: 20, 5: 21 },
       'addSkill:martial': { 1: 16, 2: 17, 3: 18, 4: 20, 5: 21 },
       'addSkill:volatile': { 1: 16, 2: 17, 3: 18, 4: 20, 5: 21 },
@@ -966,10 +967,12 @@ innRows: [
       { row: 'captive', price: 1, weight: 0.3, unlock: 'prison', cells: { 2: ['captive:1'], 3: ['captive:1.5'], 4: ['captive:2'], 5: ['captive:2.5'], 6: ['captive:3'], 7: ['captive:3.5'], 8: ['captive:4'], 9: ['captive:4.5'], 10: ['captive:5'] } },
       { row: 'material', price: 1, weight: 0.2, unlock: 'forge', cells: { 2: ['material:1'], 3: ['material:1.5'], 4: ['material:2'], 5: ['material:2.5'], 6: ['material:3'], 7: ['material:3.5'], 8: ['material:4'], 9: ['material:4.5'], 10: ['material:5'] } },
       { row: 'skillXp', price: 1, weight: 1, unlock: 'always', cells: { 2: ['item:skillXp:random'], 3: ['item:skillXp:random', 'item:skillXp:specific'], 4: ['item:skillXp:specific', 'item:skillXp:generic'], 5: ['item:skillXp:generic'] } },
+      // D-1120 (FT-035): the best-skill raise ('raise:best') sits a tier (half a rarity word) below the specific raise of its star
       { row: 'raise', price: 1, weight: 1, unlock: 'always', cells: {
-        5: ['item:raise:specific:2.5', 'item:raise:volatile:2.5'], 6: ['item:raise:specific:3', 'item:raise:volatile:3'],
-        7: ['item:raise:specific:3.5', 'item:raise:volatile:3.5', 'item:raise:generic:2.5'], 8: ['item:raise:specific:4', 'item:raise:volatile:4', 'item:raise:generic:3'],
-        9: ['item:raise:specific:4.5', 'item:raise:volatile:4.5', 'item:raise:generic:3.5'], 10: ['item:raise:specific:5', 'item:raise:volatile:5', 'item:raise:generic:4'],
+        4: ['item:raise:best:2.5'],
+        5: ['item:raise:specific:2.5', 'item:raise:volatile:2.5', 'item:raise:best:3'], 6: ['item:raise:specific:3', 'item:raise:volatile:3', 'item:raise:best:3.5'],
+        7: ['item:raise:specific:3.5', 'item:raise:volatile:3.5', 'item:raise:generic:2.5', 'item:raise:best:4'], 8: ['item:raise:specific:4', 'item:raise:volatile:4', 'item:raise:generic:3', 'item:raise:best:4.5'],
+        9: ['item:raise:specific:4.5', 'item:raise:volatile:4.5', 'item:raise:generic:3.5', 'item:raise:best:5'], 10: ['item:raise:specific:5', 'item:raise:volatile:5', 'item:raise:generic:4'],
         11: ['item:raise:generic:4.5'], 12: ['item:raise:generic:5'] } },
       { row: 'addSkill', price: 1, weight: 1, unlock: 'always', cells: {
         4: ['item:addSkill:craft:1', 'item:addSkill:martial:1'], 5: ['item:addSkill:craft:1.5', 'item:addSkill:martial:1.5'], 6: ['item:addSkill:craft:2', 'item:addSkill:martial:2'],
