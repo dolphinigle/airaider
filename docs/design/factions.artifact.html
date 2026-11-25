@@ -169,6 +169,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <blockquote>"west should be kingdom since western human theme is knights etc. north should be like tribes etc, warrior culture. east is empire yea. south should be tropical city and the like. wolfkin one should be a snow city / jarldom. catfolk good, oasis too. elf is forest city, living in trees and the like. dragon good. orc good."<cite>the designer, 2026-11-26 (D-1103 point 415)</cite></blockquote>
     <blockquote>"all having "The" is so weird."<cite>the designer, 2026-11-26 (D-1103 point 416)</cite></blockquote>
     <blockquote>"change wolfkin envoy to a warrior. change wolfkin one to emissary. change orc horde one to a slave trader. -- ok change northern tribes to jarldom and wolfkin to tribes instead -- then go ahead and fill in the remaining details like story, dialogue tone etc."<cite>the designer, 2026-11-26 (D-1103 point 417)</cite></blockquote>
+    <blockquote>"vary it. for example, western kingdom one delivers a letter, so its like "by the royal decree of xxx" or something. southern isles one can speak like a pirate for fun. also the "when let down" remove pls. the "after a win" also remove for now, not used yet."<cite>the designer, 2026-11-26 (D-1103 point 418)</cite></blockquote>
   </details>
 </section>
 
@@ -359,7 +360,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <h2>Content drafts <span class="tag">after the system</span></h2>
   <p>First readings, kept for when the roster is drawn up.</p>
   <h3 id="roster">The roster <span class="tag">Claude's draft, for review (points 409, 411)</span></h3>
-  <p>One faction per race (point 337). Each row is what a scenario sets (point 395), its favours (points 401-407, 411) and its one T5 blueprint (point 409). The split: <b>every skill and every race style has exactly one home</b>, and each faction has one blueprint. The tables below are drawn from one data block, and the coverage check at the end is computed from it. The names are generic, each with its archetype (points 413, 415-417); each card has its story, its dialogue tone and three sample lines, for the designer's review of the tone: the leader and the envoy are titles, and the AI names an envoy on a card. The banners' colours and marks are a brief for the real game's gpt-image flags (point 414).</p>
+  <p>One faction per race (point 337). Each row is what a scenario sets (point 395), its favours (points 401-407, 411) and its one T5 blueprint (point 409). The split: <b>every skill and every race style has exactly one home</b>, and each faction has one blueprint. The tables below are drawn from one data block, and the coverage check at the end is computed from it. The names are generic, each with its archetype (points 413, 415-417); each card has its story, how its work arrives, its tone and a sample of a work offer (point 418), for the designer's review of the tone: the leader and the envoy are titles, and the AI names an envoy on a card. The banners' colours and marks are a brief for the real game's gpt-image flags (point 414).</p>
   <div class="scroll"><table>
     <thead><tr><th>Lean</th><th>Rule</th></tr></thead>
     <tbody>
@@ -386,8 +387,9 @@ const ROSTER = [
   { name: 'Northern Jarldom', race: 'northerner', home: 'A snow city in the northern mountains',
     leader: 'Jarl', envoy: 'A shieldbearer',
     story: 'A cold mountain city ruled by its Jarl from a great timber hall. Its people are sailors, soldiers and fighters who settle quarrels with steel and keep their word. The Jarl sends a shieldbearer with each request, and pays in silver and in young fighters who want to see the world.',
-    voice: 'Short and blunt. States the job, the danger and the pay. Respects strength; no patience for long talk.',
-    lines: ['The Jarl needs fighters at the east pass. It will be cold and hard. We pay in silver.', 'You fought well. The Jarl will hear of it.', 'The Jarl does not ask twice.'],
+    form: 'Spoken at the gate by the shieldbearer, who will not come inside.',
+    voice: 'Short and blunt. The job, the danger, the pay; nothing else.',
+    line: 'Jarl Hrolf sends me. Raiders at the east pass. Bring blades. Silver when it is done.',
     banner: ['#4a5560', '#f1f1ec'], mark: 'crossed white axes on slate',
     lean: 'Recruit ticket', skills: ['Melee', 'Leadership'], traits: ['Tough', 'Brave'],
     backgrounds: ['Soldier', 'Officer', 'Sailor'], styles: ['Rustic'],
@@ -396,8 +398,9 @@ const ROSTER = [
   { name: 'Western Kingdom', race: 'westerner', home: 'The royal castle',
     leader: 'King', envoy: 'A knight of the court',
     story: 'An old kingdom of castles, knights and noble houses. The King rules from the royal castle with a court that loves fine clothes, good manners and long talks. A knight of the court carries his requests, always politely and always under seal.',
-    voice: 'Courteous and proud. Uses titles, says please and thank you, never haggles openly.',
-    lines: ['His Majesty asks for your help with a small matter. You will be well paid.', 'The King thanks you. Your name was spoken at court today.', 'His Majesty is disappointed. I am sure it will not happen again.'],
+    form: 'A sealed letter, written as a royal decree and read aloud by the knight.',
+    voice: 'Formal and grand, in the King’s own voice: "hereby", "His Majesty", titles in full.',
+    line: 'By royal decree of His Majesty King Aldric the Second: the company is hereby called upon to clear the bandits from the King’s road. A fitting reward shall be paid upon completion. Sealed this day at the royal castle.',
     banner: ['#1f3a5f', '#d9b44a'], mark: 'a gold lion on blue',
     lean: 'Gold', skills: ['Negotiation', 'Tailoring'], traits: ['Gregarious', 'Honest'],
     backgrounds: ['Merchant', 'Noble', 'Knight'], styles: ['Medieval'],
@@ -406,8 +409,9 @@ const ROSTER = [
   { name: 'Eastern Empire', race: 'easterner', home: 'The imperial palace',
     leader: 'Empress', envoy: 'A court scribe',
     story: 'A vast and very old empire, ruled by the Empress from the imperial palace. Its court is full of scholars, physicians and mages, and nothing happens there without a letter. Her requests come through a court scribe, written out with great care.',
-    voice: 'Formal and careful. Greets first, asks second, thanks at length. Never rude, never hurried.',
-    lines: ['The Empress sends her greetings and a small request. Please read it with care.', 'The Empress is pleased. A small gift is enclosed.', 'The Empress has noted the delay.'],
+    form: 'A long scroll in fine brushwork, brought by the scribe, who waits while it is read.',
+    voice: 'Very polite and indirect. Greets at length, praises the reader, asks humbly.',
+    line: 'To the honoured captain, greetings from the imperial palace. Her Radiance the Empress has heard of your company’s skill, and wonders, humbly, whether you might look into a small trouble on the river road.',
     banner: ['#8e2a2a', '#1b1b1b'], mark: 'a paper lantern on crimson',
     lean: 'Items', skills: ['Alchemy', 'Doctor', 'Magic'], traits: ['Clever', 'Calm'],
     backgrounds: ['Physician', 'Wizard', 'Monk'], styles: ['Japanese'],
@@ -416,8 +420,9 @@ const ROSTER = [
   { name: 'Southern Isles', race: 'southerner', home: 'The great harbour city of the tropics',
     leader: 'Prince of the Isles', envoy: 'A trade captain',
     story: 'Sunny island cities with busy harbours, big markets and bigger feasts. The Prince of the Isles rules from the largest port, and the island ships carry fruit, grain and pottery up and down the coast. A trade captain brings the requests, usually with something to eat.',
-    voice: 'Warm and loud. Calls everyone friend, talks about food and the weather, laughs easily.',
-    lines: ['Friend! The harbour is busy and we need good hands. There is food and coin in it.', 'Wonderful! Come by the docks, we saved you a plate.', 'Ah, friend. That one hurt us. Next time, yes?'],
+    form: 'Shouted from the deck of a ship, or across the yard, by the trade captain.',
+    voice: 'A pirate captain, for fun: "ahoy", "ye", "be", loud and cheerful.',
+    line: 'Ahoy, friend! There be smugglers in the north cove, and the Prince wants ’em gone. Fair pay, and a barrel of rum for yer trouble. What say ye?',
     banner: ['#d99a2b', '#1f7a73'], mark: 'a sun over waves on saffron',
     lean: 'Goods', skills: ['Cooking', 'Crafting', 'Animal Handling'], traits: ['Diligent', 'Kind'],
     backgrounds: ['Farmer', 'Cook', 'Artisan'], styles: ['Tropical'],
@@ -426,8 +431,9 @@ const ROSTER = [
   { name: 'Wolfkin Tribes', race: 'wolfkin', home: 'The hunting camps of the deep forest',
     leader: 'Chieftain', envoy: 'A warrior',
     story: 'Wolfkin tribes who follow the hunt through the deep forest, moving camp with the seasons. The Chieftain leads because nobody hunts better. A warrior brings each request, and the tribes trust only those who have bled beside them.',
-    voice: 'Few words, plain ones. Talks about the hunt, the tribe and the season. Says "good" where others say thank you.',
-    lines: ['The Chieftain needs hunters. Big beasts in the north woods. You hunt with us, you eat with us.', 'Good hunt. You can come back.', 'You were not there. The tribe remembers.'],
+    form: 'Said once by the warrior at the edge of camp, who leaves a fang as a token.',
+    voice: 'Few words, no small talk. Talks like a hunter: the prey, the place, the pack.',
+    line: 'Big beast. North woods. Chieftain says you hunt with us.',
     banner: ['#6b6f72', '#e8e0cc'], mark: 'a bone fang on grey',
     lean: null, skills: ['Survival', 'Athletics'], traits: ['Nimble', 'Patient'],
     backgrounds: ['Bandit', 'Freed Thrall', 'Witch'], styles: ['Tribal'],
@@ -436,8 +442,9 @@ const ROSTER = [
   { name: 'Catfolk Bazaar', race: 'catfolk', home: 'The market at the desert oasis',
     leader: 'Bazaar Master', envoy: 'A fence',
     story: 'A huge market at a desert oasis, where caravans stop and anything can be bought. The Bazaar Master takes a cut of every deal and knows every secret in it. A fence brings the jobs, quietly, usually after dark.',
-    voice: 'Sly and friendly. Likes secrets, deals and a good joke. Talks as if everything is a bargain.',
-    lines: ['I have a job, and nobody else needs to know about it. Interested?', 'Lovely work. The Master will remember this.', 'The Master lost money on that one. That is never good.'],
+    form: 'Whispered by the fence in a dark corner, or slipped under the door as a note.',
+    voice: 'Sly and friendly. Hints, winks, never says the whole thing out loud.',
+    line: 'Psst. A little bird says a merchant’s caravan carries something it should not. Bring it to me, and nobody asks questions. Deal?',
     banner: ['#5b2a6e', '#d9b44a'], mark: 'a gold key on violet',
     lean: 'Lootbox', skills: ['Roguery', 'Artistry'], traits: ['Deceitful', 'Handsome'],
     backgrounds: ['Thief', 'Entertainer', 'Assassin'], styles: ['Arabesque'],
@@ -446,8 +453,9 @@ const ROSTER = [
   { name: 'Elven Woods', race: 'elf', home: 'The city in the great trees',
     leader: 'Elder', envoy: 'An emissary',
     story: 'An elven city built high in the branches of great trees. The Elder has led it for longer than anyone remembers, and its archers and sages keep the old lore. An emissary of the woods brings their requests, which start small.',
-    voice: 'Quiet and slow. Speaks softly, thinks in years, never hurries.',
-    lines: ['The Elder asks a favour. It is a small one, for now.', 'The woods are grateful. That will be remembered.', 'The Elder is patient. But not forever.'],
+    form: 'Spoken softly by the emissary, who seems to have been there for a while already.',
+    voice: 'Quiet and slow. Thinks in seasons and years; never hurries, never threatens.',
+    line: 'The Elder has watched your company for some seasons. There is a small thing the woods would ask of you.',
     banner: ['#e9ece4', '#3f6b3a'], mark: 'a green leaf on white',
     lean: 'XP items', skills: ['Nature', 'Lore', 'Ranged'], traits: ['Sharp-eyed', 'Quiet'],
     backgrounds: ['Scholar', 'Shaman', 'Hunter'], styles: ['Elven'],
@@ -456,8 +464,9 @@ const ROSTER = [
   { name: 'Dragonkin Hoard', race: 'dragonkin', home: 'The vaults inside the mountain',
     leader: 'Hoardlord', envoy: 'An appraiser',
     story: 'Proud dragonkin houses carved into a mountain, full of forges, fire shrines and vaults. The Hoardlord rules because that vault is the deepest. Requests come through an appraiser, who writes down the price of everything.',
-    voice: 'Exact and a little proud. Names weights and prices, hates waste, never jokes.',
-    lines: ['The Hoardlord wants something found. Your fee will be weighed in gold, to the grain.', 'Delivered in full. The Hoardlord approves.', 'The Hoardlord has written this loss down.'],
+    form: 'A written contract with a number, a list and a price, brought by the appraiser.',
+    voice: 'Exact and dry, like a ledger. Numbers, weights and terms; no feelings.',
+    line: 'Contract 4,112. Item: one blue gem, three grains, stolen. Task: recover and return. Fee: weighed in gold on delivery. For the Hoardlord.',
     banner: ['#1d1d1d', '#d9672b'], mark: 'an ember in a locked chest on black',
     lean: 'Material ticket', skills: ['Smithing', 'Spirit'], traits: ['Proud', 'Greedy'],
     backgrounds: ['Smith', 'Priest', 'Apprentice'], styles: ['Ancient'],
@@ -466,8 +475,9 @@ const ROSTER = [
   { name: 'Orc Horde', race: 'orc', home: 'The war camp, always on the move',
     leader: 'Warchief', envoy: 'A slave trader',
     story: 'Orc warbands that raid and roam under one Warchief, who keeps the title by winning. They sell what they take, people included, and respect anyone who fights well. A slave trader brings their offers, with a wagon of cages behind.',
-    voice: 'Rough and direct. Short sentences, simple words, likes to boast.',
-    lines: ['Warchief says you fight good. Warchief has work. Bring rope.', 'Strong! Warchief is happy. Take your share.', 'Warchief says you are weak now.'],
+    form: 'Shouted by the slave trader from the wagon, cages rattling behind.',
+    voice: 'Crude and loud. Simple words, bad grammar, all business.',
+    line: 'Oi! Warchief got a job. River village don’t pay tribute no more. Go remind ’em. Bring back anybody, I buy ’em.',
     banner: ['#8f2b22', '#3b3b3b'], mark: 'a red tusk on iron',
     lean: 'Captive ticket', skills: ['Intimidation', 'Mining'], traits: ['Scarred', 'Wrathful'],
     backgrounds: ['Thug', 'Mercenary', 'Laborer'], styles: ['Martial'],
@@ -494,8 +504,9 @@ document.getElementById('rosterCards').innerHTML = ROSTER.map(f => `<div class="
   <span><b style="font:600 13px var(--mono)">${RACE_SHOWN[f.race]}</b> · banner: ${f.mark}</span>
   <span>Home: ${f.home} · Leader: ${f.leader} · Envoy: ${f.envoy.replace(/^A/, 'a')}</span>
   <span>${f.story}</span>
+  <span><b style="font:600 12px var(--mono)">HOW IT ARRIVES</b> ${f.form}</span>
   <span><b style="font:600 12px var(--mono)">TONE</b> <i>${f.voice}</i></span>
-  <blockquote style="font-size:14.5px;padding:8px 12px">${['Offers work', 'After a win', 'When let down'].map((k, i) => `<span style="display:block"><b style="font:600 11px var(--mono);font-style:normal">${k.toUpperCase()}</b> “${f.lines[i]}”</span>`).join('')}</blockquote>
+  <blockquote style="font-size:14.5px;padding:8px 12px">“${f.line}”</blockquote>
 </div>`).join('');
 document.getElementById('rosterFavours').innerHTML = `<thead><tr><th>Faction</th><th>Loot lean</th><th>Item lean</th><th>Skills</th><th>Traits</th><th>Backgrounds</th><th>Style</th></tr></thead><tbody>` +
   ROSTER.map(f => `<tr><td><b>${short(f)}</b></td><td>${f.lean ?? 'none'}</td><td>Raise a skill, Skill XP: ${list(f.skills)}</td><td>${list(f.skills)}</td><td>race: ${RACE_SHOWN[f.race].toLowerCase()}; ${list(f.traits)}</td><td>${list(f.backgrounds)}</td><td>${list(f.styles)}</td></tr>`).join('') + '</tbody>';
