@@ -90,7 +90,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <li><b>The Embassy is a T2 production building</b> with the same mechanics as the others: workers, tiles, Effectiveness, tiers, gold levels, bought tiles, make-until targets, Auto. Each tile is set to the faction it lobbies. Its Job skill is <b>Negotiation</b> (Claude's pick of the designer's two). It takes at most half the factions in workers. Factions open at the end of T1 or the start of T2. The name stays; a scenario may rename or repurpose buildings (points 351, 352, 355, 358, 364).</li>
     <li><b>Favour decays by a fixed amount a week,</b> the reached step's, never a share of the stock as goods do. A point is worth 0.5 WP; the Embassy makes 2 points a WP, with no penalty (points 377, 379).</li>
     <li><b>The ladder:</b> 10, 20, 40, 80, 160, 320, 640, 1000. At 10 faction quests open; from 10 a tiny decay starts, and decay never takes favour below 10. A higher step replaces the lower in its lane. One Embassy worker at a tier's jump row (Lv 11 / 16 / 21) holds its step exactly (points 370, 375, 379).</li>
-    <li><b>Two lanes a faction.</b> The <b>value lane</b> (40 / 160 / 640, T2 / T3 / T4) carries the decay; its meter fills at the step's total decay and pays from the faction's own value pool: goods, gold, items or a random pool. The pool grows with the steps, and some entries need a minimum step. The <b>free lane</b> (20 / 80 / 320 / 1000) adds no decay; its meter pays rewards outside the calc, such as captives or recruits of the faction's own kind, better at each step. The first time the 1000 meter fills, the faction's T5 unlock opens (points 375, 378, 380).</li>
+    <li><b>Two lanes a faction.</b> The <b>value lane</b> (40 / 160 / 640, T2 / T3 / T4) carries the decay; its meter fills at the step's total decay and pays from the faction's own value pool: goods, gold, items or a random pool. The pool grows with the steps, and some entries need a minimum step. The <b>second lane</b> (20 / 80 / 320 / 1000) adds a small decay, 0.1 of a worker; its meter pays rewards such as captives or recruits of the faction's own kind, better at each step. Both lanes roll a hidden reward from their loot table and fill toward its WP, about one reward every 4 weeks (points 381, 382). The first time the 1000 meter fills, the faction's T5 unlock opens (points 375, 378, 380).</li>
     <li><b>T5 for now:</b> every building has one T5 upgrade, +10% Effectiveness flat, locked behind a blueprint, which a faction's T5 unlock gives. T5 postgame buildings are FT-043 (point 368).</li>
     <li><b>Quest favour is a free bonus:</b> a faction quest pays its usual budget plus favour worth about 20% of it, outside the calc, and may cost favour with another faction (+50% to A, −30% to B). Each faction past 10 deals a quest or request with odds 2/X a week, X the number of factions (points 365, 373, 374).</li>
     <li><b>Favour below 0 is a debt:</b> valued at half, with no recovery; only the faction's quests or Embassy tiles repay it. Hostile events from debt come later (points 369, 376, 380).</li>
@@ -137,6 +137,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <blockquote>"goods: doesnt HAVE to force the tier. instead, it has a POOl of goods, the pool expands. the pool depends on the faction"<cite>the designer, 2026-11-25 (D-1103 point 378)</cite></blockquote>
     <blockquote>"remove the 0.8 penatly, seems pretty moot now"<cite>the designer, 2026-11-25 (D-1103 point 379)</cite></blockquote>
     <blockquote>"(1) yup debt has no recovery, agree. first reach presents: agree drop. hostile events: later. ok so main mech is this. Each faction has tiers like the above, and "two lanes". the ifrst lane is the "value" lane, like the goods above. the second lane is the "free" lane, like the catpive rewards. so the "this tier only" is irrelevant. understand? that way we just need to determine for each fation what the value rewards and the non value rewards can be. for example the value rewards can be goods, gold, even items, and a random pool." / "some items there are only unlocked at minimum tiers."<cite>the designer, 2026-11-25 (D-1103 point 380)</cite></blockquote>
+    <blockquote>"(1) the free tier is misnamed, it should actually hav esmall decay. for example, (1) at 20, (9->10) at 80, and (19.7->22) at 320, and (41.5 -> 50) at 1000 for example. the extra reward is for the free tier reward WP. both rewards should work like this imo: it has a loot table, (see loot), scaled accordingly. Hit a loot type. then it has required WP. then it tries to fill the meter, once filled the reward is sent via event. this should settle the reward design right? or is there antyhing esle?"<cite>the designer, 2026-11-25 (D-1103 point 381)</cite></blockquote>
+    <blockquote>"yes adjust the table so its like 1.1 -- the exxtra "0.1" is from things like quset rewards etc. (2) i think can keep the prize hidden is fine. (3) if favour drops, the reward is "saved", so later if climb again it is resumed. if climb finish it first yea. yea leftover carires. loot table: the target is about one reward every 4 weeks, (so 8 weeks on each lane)."<cite>the designer, 2026-11-25 (D-1103 point 382)</cite></blockquote>
   </details>
 </section>
 
@@ -164,7 +166,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <div class="card"><b>Quests move favour <span class="tag ok">designer</span></b><span>A faction's quest pays its usual budget plus favour worth about 20% of it, free and outside the calc. Some also cost favour with another faction, which offsets it (+50% to A, −30% to B). The board asks: whose friend are you?</span></div>
     <div class="card"><b>Relations between factions <span class="tag ok">designer</span></b><span>Each faction has a rival or two and maybe a friend: one system, friendly or hostile. They never drift. Only a long-lasting event changes them (a war worsens one, a peace mends it).</span></div>
     <div class="card"><b>Leans <span class="tag">to design</span></b><span>What a faction leans on. What a lean means is not designed yet, so it has no effect for now.</span></div>
-    <div class="card"><b>The ladder and its two lanes <span class="tag ok">designer</span></b><span>10, 20, 40, 80, 160, 320, 640, 1000. The value lane (40 / 160 / 640) pays from the faction's value pool at the decay it costs; the free lane (20 / 80 / 320 / 1000) pays free rewards of the faction's kind, and its 1000 meter's first fill opens the faction's T5. Each faction is then just two lists: its value rewards and its free rewards.</span></div>
+    <div class="card"><b>The ladder and its two lanes <span class="tag ok">designer</span></b><span>10, 20, 40, 80, 160, 320, 640, 1000. The value lane (40 / 160 / 640) pays from the faction's value pool at the decay it costs; the second lane (20 / 80 / 320 / 1000), at 0.1 of a worker, pays rewards of the faction's kind, and its 1000 meter's first fill opens the faction's T5. Each faction is then just two lists: its two loot tables.</span></div>
     <div class="card"><b>The Market <span class="tag ok">designer</span></b><span>No Trader, no toggles, no Effectiveness, no premium tickets. Upgrades raise the tiers of the items it offers. Built with the Embassy, so Negotiation always has a Job.</span></div>
   </div>
   <h3>Claude's additions <span class="tag">draft</span></h3>
@@ -187,29 +189,30 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 
 <section id="math">
   <h2>The math: the favour ladder</h2>
-  <p>A favour point is worth 0.5 WP (a point of debt 0.25 WP). The Embassy makes 2 points a WP. One Embassy worker at a tier's jump row holds its value step exactly, so a step's total decay is the Merc WP at that row. A higher step replaces the lower in its lane, so each lane has one meter, filled at the reached step's rate. Numbers are fixed per step, never read from the player's level.</p>
+  <p>A favour point is worth 0.5 WP (a point of debt 0.25 WP); the Embassy makes 2 points a WP. Each tier has a value step and a second-lane step. The value lane costs one Embassy worker at the tier's jump row; the second lane 0.1 of one, so a tier's top step totals 1.1 workers, the 0.1 covered by quest favour and the like (point 382). A higher step replaces the lower in its lane; the two lanes stack. Numbers are fixed per step, never read from the player's level.</p>
   <div class="scroll"><table>
-    <thead><tr><th>Favour</th><th>Lane</th><th>Decay a week (favour)</th><th>Decay a week (WP) = one worker at the row</th><th>The meter pays</th></tr></thead>
+    <thead><tr><th>Favour</th><th>Step</th><th>Value lane (WP a week)</th><th>Second lane (WP a week)</th><th>Total decay (WP / favour a week)</th><th>Workers at the row</th></tr></thead>
     <tbody>
-      <tr><td>10</td><td>Faction quests open</td><td>tiny; never below 10</td><td>–</td><td>–</td></tr>
-      <tr><td>20</td><td>Free</td><td>no extra</td><td>–</td><td>Free rewards of the faction's kind, lowest quality</td></tr>
-      <tr><td>40</td><td>Value, T2</td><td>18</td><td>9 (Lv 11)</td><td>9 WP a week from the value pool</td></tr>
-      <tr><td>80</td><td>Free</td><td>no extra</td><td>–</td><td>Better free rewards (replaces 20)</td></tr>
-      <tr><td>160</td><td>Value, T3</td><td>37.4</td><td>18.7 (Lv 16)</td><td>18.7 WP a week from the value pool (grown)</td></tr>
-      <tr><td>320</td><td>Free</td><td>no extra</td><td>–</td><td>Better again (replaces 80)</td></tr>
-      <tr><td>640</td><td>Value, T4</td><td>77</td><td>38.5 (Lv 21)</td><td>38.5 WP a week from the value pool (grown)</td></tr>
-      <tr><td>1000</td><td>Free</td><td>no extra</td><td>–</td><td>The best free rewards; the first fill opens the faction's T5</td></tr>
+      <tr><td>10</td><td>Faction quests open</td><td>–</td><td>–</td><td>tiny; never below 10</td><td>–</td></tr>
+      <tr><td>20</td><td>Second lane (T1 row, Lv 6)</td><td>–</td><td>0.4</td><td>0.4 / 0.8</td><td>–</td></tr>
+      <tr><td>40</td><td>Value, T2 (Lv 11)</td><td>9</td><td>0.4</td><td>9.4 / 18.8</td><td>1.04</td></tr>
+      <tr><td>80</td><td>Second lane, T2</td><td>9</td><td>0.9</td><td>9.9 / 19.8</td><td>1.1</td></tr>
+      <tr><td>160</td><td>Value, T3 (Lv 16)</td><td>18.7</td><td>0.9</td><td>19.6 / 39.2</td><td>1.05</td></tr>
+      <tr><td>320</td><td>Second lane, T3</td><td>18.7</td><td>1.87</td><td>20.6 / 41.1</td><td>1.1</td></tr>
+      <tr><td>640</td><td>Value, T4 (Lv 21)</td><td>38.5</td><td>1.87</td><td>40.4 / 80.7</td><td>1.05</td></tr>
+      <tr><td>1000</td><td>Second lane, T4; first fill opens the faction's T5</td><td>38.5</td><td>3.85</td><td>42.4 / 84.7</td><td>1.1</td></tr>
     </tbody>
   </table></div>
   <div class="scroll"><table>
     <thead><tr><th>Piece</th><th>Rule</th></tr></thead>
     <tbody>
-      <tr><td><b>The value meter</b></td><td>Each week it gains the reached value step's decay in WP; when it reaches a reward's value, the reward arrives. It can never pay out more than was drained, whatever the path.</td></tr>
-      <tr><td><b>The value pool</b></td><td>The faction's own list: goods, gold, items, or a random pool. Each value step adds entries, and some entries need a minimum step. A reward is drawn from the whole pool, worth what the meter holds.</td></tr>
-      <tr><td><b>The free meter</b></td><td>Adds no decay, so it costs only the climb above the value step below: 5 / 20 / 80 / 180 Embassy WP once, for 20 / 80 / 320 / 1000. What fills it (by weeks on the step, Claude's) is open.</td></tr>
-      <tr><td><b>The Embassy's cap</b></td><td>At the T4 cap its 4 workers hold four factions at 640, one worker each.</td></tr>
+      <tr><td><b>A reward</b></td><td>Each lane has a loot table (the loot system's, scaled to the lane). It rolls a loot type; the reward has a required WP; the lane's meter fills toward it; when full, the reward arrives by event. The prize stays hidden until then (points 381, 382).</td></tr>
+      <tr><td><b>Its size</b></td><td>About 8 weeks of its lane's meter, so with two lanes a faction sends a reward about every 4 weeks. Value lane 72 / 150 / 308 WP at T2 / T3 / T4; second lane 3 / 7 / 15 / 31 WP at 20 / 80 / 320 / 1000.</td></tr>
+      <tr><td><b>Saved and carried</b></td><td>If favour drops below a lane's step, its rolled reward is saved and resumes when favour climbs back. A climb finishes the reward in progress first. Leftover fill carries over.</td></tr>
+      <tr><td><b>The tables</b></td><td>Each faction's own, from its specialization: value lane goods, gold, items or a random pool; second lane recruits of its race, captives and the like. Some entries need a minimum step.</td></tr>
+      <tr><td><b>The Embassy's cap</b></td><td>At the T4 cap its 4 workers hold about four factions at the top, with quest favour covering the extra 0.1.</td></tr>
       <tr><td><b>Quest favour</b></td><td>About 20% of the quest's budget, free: medium at Lv 11 68.4 WP → 13.7 WP = 27 favour; hard at Lv 16 218.2 → 44 WP = 87 favour; nightmare at Lv 21 656.9 → 131 WP = 263 favour. A rival's loss counts at half: +50% to A and −30% to B nets +35% of the budget in value.</td></tr>
-      <tr><td><b>How often</b></td><td>A faction past 10 deals a quest or request with odds 2/X a week. With 9 factions (22% each), taking every offer of one faction yields 3.0 / 9.7 / 29.2 WP of favour a week at Lv 11 / 16 / 21, a third to all of its value step's decay. Quests help hold a friend; the Embassy carries the rest.</td></tr>
+      <tr><td><b>How often</b></td><td>A faction past 10 deals a quest or request with odds 2/X a week. With 9 factions (22% each), taking every offer of one faction yields 3.0 / 9.7 / 29.2 WP of favour a week at Lv 11 / 16 / 21.</td></tr>
       <tr><td><b>Debt</b></td><td>No recovery. Only the faction's quests or Embassy tiles (2 points a WP) repay it.</td></tr>
     </tbody>
   </table></div>
@@ -217,12 +220,12 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 
 <section id="benefits">
   <h2>Rewards for the two lanes <span class="tag">ideas</span></h2>
-  <p>Each faction needs two lists. Value rewards have a WP worth, so the meter can size them; free rewards sit outside the calc.</p>
+  <p>Each faction needs two loot tables, one a lane. Every entry has a WP worth, so the meter can size it.</p>
   <div class="scroll"><table>
     <thead><tr><th>Lane</th><th>Candidates</th></tr></thead>
     <tbody>
       <tr><td><b>Value</b></td><td>The faction's goods (wood from the elves, meat from the orcs); gold; battle items and consumables at their loot price; Materials and relics at a purchase's price; rarer quests with extra reward (Battle Brothers style); a random pool of these. Some only from a minimum step.</td></tr>
-      <tr><td><b>Free</b></td><td>Recruits of the faction's race (the elves' always an elf), captives, better stars at each step; the faction's T5 unlock at 1000.</td></tr>
+      <tr><td><b>Second lane</b></td><td>Recruits of the faction's race (the elves' always an elf), captives, better stars at each step; the faction's T5 unlock at 1000.</td></tr>
     </tbody>
   </table></div>
   <p class="note">Percentages are out: no +Effectiveness, cheaper prices, slower decay, faster healing or lower wages (point 358).</p>
@@ -304,9 +307,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 <section id="questions">
   <h2>Open questions</h2>
   <ul>
-    <li><b>Now:</b> what fills the free meter: weeks on a free step (Claude's: a reward about every 8 weeks)?</li>
     <li><b>Now:</b> the tiny decay from 10 (Claude's: 1 favour a week).</li>
-    <li><b>Next:</b> each faction's value pool and free rewards, and which building's T5 blueprint it gives.</li>
+    <li><b>Next:</b> each faction's two loot tables, and which building's T5 blueprint it gives.</li>
     <li>Later: hostile events from debt; the hostile factions.</li>
     <li>Do special quests sit on the normal board with a faction badge, or on a faction's own board?</li>
   </ul>
