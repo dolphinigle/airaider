@@ -668,3 +668,5 @@ Questions put to the designer: (1) mods onto foes as rule species? (2) a boss ru
     - **The prize stays hidden** until it arrives.
     - **A rolled reward is saved** if favour drops below its lane's step, and resumes when favour climbs back; a climb finishes the reward in progress first; leftover fill carries over.
     - **Each lane rolls a reward worth about 8 weeks of its meter,** so with two lanes a faction sends a reward about every 4 weeks: value 72 / 150 / 308 WP, second lane 3 / 7 / 15 / 31 WP.
+
+383. **The second lane counts weeks, not WP.** The designer, verbatim: "for the free lane, dont count WP, instead count weeks." So the second lane (the free lane) rolls its hidden reward from its loot table and its meter fills by weeks on its step, one reward about every 8 weeks (point 382), with no WP price on the reward. Its small decay (0.1 of a worker, point 382) stays as the lane's upkeep (Claude's reading).
