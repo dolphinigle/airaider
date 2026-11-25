@@ -26,10 +26,10 @@ describe('D-0363: no Prestige for a standing base', () => {
 });
 
 describe('D-0367: the Prestige ladder', () => {
-  it('rungs rise with held; the first is a 3★ recruit Unknown, then consumables (D-0976) with a prize every fourth rung (D-0426 item 4)', () => {
+  it('rungs rise with held; the first is a 4★ recruit Unknown (D-1103 point 327), then consumables (D-0976) with a prize every fourth rung (D-0426 item 4)', () => {
     const ks = Array.from({ length: 30 }, (_, k) => rung(k));
     for (let k = 1; k < ks.length; k++) expect(ks[k]!.at).toBeGreaterThan(ks[k - 1]!.at);
-    expect(ks[0]).toMatchObject({ at: P.prestige.ladder.rungs[0]![0], kind: 'recruit', star: 3 }); // the rungs are a table (P.prestige.ladder.rungs)
+    expect(ks[0]).toMatchObject({ at: P.prestige.ladder.rungs[0]![0], kind: 'recruit', star: P.prestige.ladder.firstStar }); expect(P.prestige.ladder.firstStar).toBe(4); // the rungs are a table (P.prestige.ladder.rungs)
     expect(ks[0]!.at).toBeGreaterThan(P.prestige.buildingPerW); // E-0260: above a lone Library's starting Scribe (one point of work)
     expect(ks.slice(1, 9).map(r => r.kind)).toEqual(['item', 'item', 'item', 'relic', 'item', 'item', 'item', 'recruit']); // D-1028: the first captive prize is a recruit
     expect(ks.map(r => r.at)).toEqual(P.prestige.ladder.rungs.slice(0, 30).map(r => r[0]));

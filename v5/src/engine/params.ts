@@ -407,7 +407,7 @@ export const P = {
         [4514, 0], [4527, 0], [4541, 0], [4555, 0], [4568, 0], [4582, 0], [4595, 0], [4609, 0], [4623, 0], [4636, 0],
         [4650, 0], [4663, 0], [4677, 0], [4691, 0], [4704, 0], [4718, 0], [4731, 2], [4744, 0],
       ] as [number, number][],
-      firstStar: 3,
+      firstStar: 4,            // D-1103 point 327 (the designer: "the FIRST recruit ticket reward should be a 4*, after that it can decrease again. this is to make player get the early dopamine"); was 3 (D-0366)
       cycle: ['item', 'item', 'item', 'prize'] as ('item' | 'prize')[], // D-0976: the three small rungs pay a consumable each (was gold, goods, gold: D-0426 item 4), then a prize
       // D-0426 item 4: the n-th prize rung pays prizes[n % 3]. D-1027: the first relic prize is a relic, the later ones a Material at the
       // prize's star (a relic while no Forge stands). A captive pays a recruit while no pens stand (D-0428)
