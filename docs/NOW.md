@@ -19,9 +19,8 @@
     - **Done (points 199-249), awaiting the re-roll pick:** E-0398 v34, all 230 LOCATIONs drawn and read; samples https://claude.ai/artifact/St2DH29J34cKsr4B2bmDkW; flags in its `flags.txt`.
     - **Done (points 250-271): unit effects, approved for v5** (E-0399; system https://claude.ai/artifact/TNVFvjzDNunAumXZtJTQWR).
     - **Now (points 287-333): the presentation is in v5** (engine D-1114, stage D-1115, quest player D-1116, board/homecoming D-1117, sound D-1118, battle items shown D-1119), plus the designer's playtest fixes (points 306-331). Each checkout needs its gitignored links: `v5/public/loc`, `v5/public/sound`, `v5/public/img/units/foes/arch` (to /home/irvan/airaider-assets). **Enemy art:** E-0403's 352 normal foe sheets drawn, read and wired (bosses borrow theirs; boss art waits on the designer). **The Prestige ladder's rewards are built** (point 333, E-0406, https://claude.ai/artifact/B6kPRT6k6rLGPeX2Roezpg): a fixed table of 18 potions, 110 Skill XP, 55 gold, 13 raises at the cusps (best skill first) and 12 rares. Re-run E-0406 rewards.mts when the rungs are re-applied (the paper has 353 rungs, params 278). Balance: math only, never a bench (point 324); BT-020/021: the auto-player never builds the Warehouse or packs items. E-0401 waits on the dragon pick.
-- **Enemy sheets:** E-0388's set is in the game (21 of 22); E-0393's third layout stands; per type, archetype and rank next, after the slice.
 
-- **The designer's core issues for v5 after playtest 2 (D-1102 point 1): event design next** (with forecasts and a calendar, FT-023, and Enemy at the Gates, FT-024), **then the combat's presentation as the combat work's final phase** (D-1103 point 17).
+- **v5 is the final prototype (D-1103 point 334).** What is left in it: the events rebalancing, then relationships and factions together (FT-006, FT-007), then a final balance pass. The real game's frame and reminders: the Final Game Blueprint (docs/design/final-game.artifact.html, https://claude.ai/artifact/DG8pxWvjQD1NGC1St7ysiJ).
 
 - **First: the loot and values rework,** step by step per [design/loot-and-values-plan.md](design/loot-and-values-plan.md).
 

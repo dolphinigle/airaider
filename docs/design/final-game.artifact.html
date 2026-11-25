@@ -1,0 +1,355 @@
+<title>Final Game Blueprint</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a field manual. A sticky contents rail on wide screens, one reading column, tables and diagrams in their own scroll boxes. */
+:root {
+  --bg: #f3f4f1; --surface: #ffffff; --ink: #1d2226; --muted: #5a636b; --line: #d5d9d6;
+  --iron: #2f5d7c; --iron-soft: #e3ecf2; --brass: #8a6a1f; --brass-soft: #f3ecd9;
+  --ok: #2e6b45; --ok-soft: #e2efe6; --no: #8f3a32; --no-soft: #f4e3e0;
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #15191c; --surface: #1d2226; --ink: #e6e9e7; --muted: #9aa3a9; --line: #343b40;
+  --iron: #8cb8d6; --iron-soft: #1f3241; --brass: #d8b763; --brass-soft: #362d17;
+  --ok: #82c79b; --ok-soft: #1c3325; --no: #e39a90; --no-soft: #3a2220; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #15191c; --surface: #1d2226; --ink: #e6e9e7; --muted: #9aa3a9; --line: #343b40;
+  --iron: #8cb8d6; --iron-soft: #1f3241; --brass: #d8b763; --brass-soft: #362d17;
+  --ok: #82c79b; --ok-soft: #1c3325; --no: #e39a90; --no-soft: #3a2220; color-scheme: dark }
+
+body { background: var(--bg); color: var(--ink); font: 400 16px/1.6 var(--body); }
+.wrap { max-width: 1180px; margin: 0 auto; padding-block: 40px 80px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 48px; }
+@media (max-width: 900px) { .wrap { grid-template-columns: minmax(0, 1fr); gap: 24px; } nav.toc { position: static !important; } }
+nav.toc { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 24px); align-self: start; font-size: 14px; }
+nav.toc .k { font: 500 11px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
+nav.toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; counter-reset: s; }
+nav.toc li { counter-increment: s; }
+nav.toc a { color: var(--ink); text-decoration: none; display: flex; gap: 8px; }
+nav.toc a::before { content: counter(s); font: 500 12px/1.6 var(--mono); color: var(--brass); min-width: 14px; }
+nav.toc a:hover, nav.toc a:focus-visible { color: var(--iron); }
+main { min-width: 0; display: grid; gap: 56px; }
+header.top { display: grid; gap: 14px; border-bottom: 2px solid var(--ink); padding-bottom: 28px; }
+.eyebrow { font: 500 12px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--brass); }
+h1 { font: 800 clamp(34px, 5vw, 52px)/1.04 var(--display); margin: 0; letter-spacing: -.01em; text-wrap: balance; }
+.lede { font-size: 18px; max-width: 66ch; margin: 0; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font: 500 12px/1 var(--mono); padding: 6px 9px; border: 1px solid var(--line); border-radius: 3px; background: var(--surface); color: var(--muted); }
+.chip b { color: var(--ink); font-weight: 500; }
+section { display: grid; gap: 16px; scroll-margin-top: 24px; }
+h2 { font: 700 28px/1.15 var(--display); margin: 0; text-wrap: balance; display: flex; gap: 12px; align-items: baseline; }
+h2 .n { font: 500 14px/1 var(--mono); color: var(--brass); }
+h3 { font: 700 18px/1.3 var(--display); margin: 10px 0 0; text-wrap: balance; }
+p, li { max-width: 70ch; }
+p { margin: 0; }
+ul, ol { margin: 0; padding-left: 22px; display: grid; gap: 6px; }
+code, .id { font: 400 .88em/1.4 var(--mono); background: var(--iron-soft); color: var(--ink); padding: 1px 5px; border-radius: 3px; overflow-wrap: anywhere; }
+blockquote { margin: 0; padding: 12px 16px; border-left: 3px solid var(--brass); background: var(--brass-soft); font-style: italic; max-width: 70ch; }
+blockquote cite { display: block; font: 500 12px/1.4 var(--mono); font-style: normal; color: var(--muted); margin-top: 6px; }
+.note { font-size: 14px; color: var(--muted); }
+.scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 14.5px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+th { font: 600 12px/1.3 var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--muted); background: var(--bg); }
+tr:last-child td { border-bottom: 0; }
+td.nw { white-space: nowrap; }
+.tag { display: inline-block; font: 500 11px/1 var(--mono); padding: 4px 6px; border-radius: 3px; white-space: nowrap; }
+.t-v5 { background: var(--iron-soft); color: var(--iron); }
+.t-final { background: var(--brass-soft); color: var(--brass); }
+.t-ok { background: var(--ok-soft); color: var(--ok); }
+.t-no { background: var(--no-soft); color: var(--no); }
+.goals { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.goal { border: 1px solid var(--line); background: var(--surface); border-radius: 4px; padding: 14px 16px; display: grid; gap: 6px; align-content: start; }
+.goal b { font: 700 15.5px/1.3 var(--display); }
+.goal span { font-size: 14.5px; color: var(--muted); }
+.goal .test { font: 400 12.5px/1.45 var(--mono); color: var(--ink); border-top: 1px dashed var(--line); padding-top: 6px; }
+/* the pipeline diagram */
+.flow { display: grid; grid-template-columns: repeat(6, minmax(130px, 1fr)); gap: 0; min-width: 860px; padding: 18px; }
+.step { position: relative; padding: 12px 12px 12px; margin-right: 22px; border: 1px solid var(--line); border-radius: 4px; background: var(--bg); display: grid; gap: 4px; align-content: start; }
+.step::after { content: ""; position: absolute; right: -18px; top: 26px; width: 14px; height: 2px; background: var(--muted); }
+.step::before { content: ""; position: absolute; right: -19px; top: 22px; border: 5px solid transparent; border-left: 6px solid var(--muted); transform: translateX(6px); }
+.step:last-child { margin-right: 0; } .step:last-child::after, .step:last-child::before { display: none; }
+.step .k { font: 500 10.5px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--brass); }
+.step b { font: 700 14.5px/1.25 var(--display); }
+.step span { font-size: 12.5px; line-height: 1.45; color: var(--muted); }
+.step.key { border-color: var(--iron); background: var(--iron-soft); }
+pre { margin: 0; padding: 14px 16px; font: 400 13px/1.55 var(--mono); background: var(--surface); border: 1px solid var(--line); border-radius: 4px; overflow-x: auto; color: var(--ink); }
+pre .c { color: var(--muted); }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.box { border: 1px solid var(--line); border-radius: 4px; background: var(--surface); padding: 14px 16px; display: grid; gap: 8px; align-content: start; min-width: 0; }
+.box h3 { margin: 0; }
+a { color: var(--iron); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--iron); outline-offset: 2px; }
+footer { border-top: 1px solid var(--line); padding-top: 16px; font-size: 13.5px; color: var(--muted); }
+</style>
+
+<div class="wrap">
+<nav class="toc" aria-label="Contents">
+  <div class="k">Contents</div>
+  <ol>
+    <li><a href="#v5">Where v5 ends</a></li>
+    <li><a href="#goals">Goals for the build</a></li>
+    <li><a href="#arch">The architecture</a></li>
+    <li><a href="#scen">Scenarios change the rules</a></li>
+    <li><a href="#planned">Planned for the final game</a></li>
+    <li><a href="#lessons">Lessons to carry</a></li>
+  </ol>
+</nav>
+
+<main>
+<header class="top">
+  <div class="eyebrow">airaider · after prototype v5</div>
+  <h1>Final Game Blueprint</h1>
+  <p class="lede">v5 is the last prototype. This page is the frame the real game is built on: how to build it so it stays easy to change, how a scenario can rewrite the game's rules without new code, and the reminders the designer wants carried over.</p>
+  <div class="meta">
+    <span class="chip">Ruling <b>D-1103 point 334</b></span>
+    <span class="chip">Source <b>docs/design/final-game.artifact.html</b></span>
+    <span class="chip">Status <b>living document</b></span>
+    <span class="chip">Started <b>2026-11-25</b></span>
+  </div>
+  <blockquote>"can you make an artifact / core document for when we implement the real game. Im at stage where I strongly believe v5 is final prototype. so that document should document things that i want to put as reminder. as first, it should DESIGN the game in a way thats easy to maintain. in particular, do take note of scenarios able to alter game mechanics etc, and to design the system to support it."<cite>the designer, 2026-11-25</cite></blockquote>
+</header>
+
+<section id="v5">
+  <h2><span class="n">1</span>Where v5 ends</h2>
+  <p>The designer's reading, confirmed: the core features still to put in v5 are the events rebalancing, then relationships and factions, designed together. Everything else on the list is minor. After those three, one more step is needed before the real game starts: a final balance pass, since the paper and the game's numbers have drifted apart.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Left in v5</th><th>Why it is core</th><th>Records</th></tr></thead>
+    <tbody>
+      <tr><td><b>Events rebalancing</b></td><td>The week's good and bad conditions exist (about 85 events), but the designer named event design the next core issue, with forecasts, a calendar and the Enemy at the Gates idea.</td><td class="nw">FT-003, FT-016, FT-023, FT-024</td></tr>
+      <tr><td><b>Relationships and factions</b></td><td>Designed together (point 203). They are the main source of story between mercs and the world around the company. Factions can live on as banners and faction-run foes, so the location art stays faction-free.</td><td class="nw">FT-006, FT-007</td></tr>
+      <tr><td><b>A final balance pass</b></td><td>The paper derives 353 ladder rungs while the game holds 278, and 22 numbers differ. The real game should start from one consistent table.</td><td class="nw">balance.md section 0</td></tr>
+      <tr><td>Assets, any time</td><td>Boss art (waiting on the designer's go-ahead), music (no files yet; the sound player's music channel is ready).</td><td class="nw">E-0403, D-1118</td></tr>
+    </tbody>
+  </table></div>
+  <h3>What the real game keeps from v5</h3>
+  <ul>
+    <li><b>The design.</b> The pages in <code>docs/design/</code> are the spec of every mechanic, and balance.md's paper is the spec of every number.</li>
+    <li><b>The content tables:</b> buildings, goods, needs, skills, races, foes, archetypes, locations, items, research, the ladder.</li>
+    <li><b>The pipelines:</b> art generation, cutting, the vision read of effect points, sound picks and the AI prompts that worked.</li>
+    <li><b>The test style:</b> seeded replays, golden runs and rule checks.</li>
+  </ul>
+  <p>The v5 code structure does not carry over. The real game is designed from scratch around the preload rule (D-0720), with the parts below built in from the start.</p>
+</section>
+
+<section id="goals">
+  <h2><span class="n">2</span>Goals for the build</h2>
+  <p>Each goal comes with a test, so a later design question can be settled by checking it.</p>
+  <div class="goals">
+    <div class="goal"><b>A rule change is a data change</b><span>The designer changes a table and reruns the build. No engine code is touched for content, numbers or scenario rules.</span><div class="test">Test: adding a need, a good or a building needs no code change.</div></div>
+    <div class="goal"><b>The base game is a scenario</b><span>The default game is the first scenario, built with the same tools as every other one. There are no "real rules plus exceptions".</span><div class="test">Test: the default game loads through the same scenario loader.</div></div>
+    <div class="goal"><b>Every number has one source</b><span>A number is either a designer target (a tunable) or a derivation from the paper. Nothing is hand-patched, and generated numbers are never edited.</span><div class="test">Test: the build fails if a number does not match its derivation.</div></div>
+    <div class="goal"><b>Headless and deterministic</b><span>The simulation runs without a screen and gives the same week from the same seed and choices. Screens, text UI, AI and saves read it.</span><div class="test">Test: a replay of a save's choices reproduces the save.</div></div>
+    <div class="goal"><b>One system per idea</b><span>Parallel features reuse one pipeline: every bonus is a modifier, every random draw a named stream, every reward a loot pull.</span><div class="test">Test: a new bonus source needs no new math.</div></div>
+    <div class="goal"><b>AI is flavor, prepared ahead</b><span>AI writes names, lines and small story. Facts are shown as data. Everything decided is written ahead and shown only when complete (D-0467, D-0720).</span><div class="test">Test: the game is fully playable with AI off.</div></div>
+  </div>
+</section>
+
+<section id="arch">
+  <h2><span class="n">3</span>The architecture</h2>
+  <p>One line of steps from content to screen. The two shaded steps are where scenarios get their power: the resolver merges a scenario into the base, and the derivation re-balances the result.</p>
+  <div class="scroll" role="img" aria-label="Pipeline: content packs, resolver, ruleset, balance derivation, simulation core, views">
+    <div class="flow">
+      <div class="step"><span class="k">Author</span><b>Content packs</b><span>Base pack, the scenario's patch, the difficulty patch, mods. Plain data files.</span></div>
+      <div class="step key"><span class="k">Load</span><b>Resolver</b><span>Applies patches in order, checks every schema and every reference, and reports what a patch breaks.</span></div>
+      <div class="step"><span class="k">Result</span><b>Ruleset</b><span>The resolved, read-only content of this game: what exists and how it connects.</span></div>
+      <div class="step key"><span class="k">Balance</span><b>Derivation</b><span>The paper: tunables plus the ruleset give every number, with its source. Rule checks run here.</span></div>
+      <div class="step"><span class="k">Play</span><b>Simulation core</b><span>Systems, state, commands, an event log, named random streams. No screen.</span></div>
+      <div class="step"><span class="k">Read</span><b>Views</b><span>GUI, text UI, AI preload jobs, saves, replays, tests.</span></div>
+    </div>
+  </div>
+
+  <h3>3.1 Content: everything is data with an id</h3>
+  <p>Every kind of thing is a typed record with an id, checked against its schema at load: goods, needs, buildings, jobs, upgrades and toggles, skills, attributes, peoples and races, traits, unit templates, foes, archetypes and mods, locations and curios, quest templates, items, events, ladder rungs, research, factions, relationship rules, objectives, and theme words.</p>
+  <p><b>Code knows roles, never names.</b> A building has the capability <code>opens-inventory</code>; a need has a service kind; a skill has the tag <code>battle</code>. The code never asks whether a building is called "Inn".</p>
+  <p class="note">Why it matters, from v5: the engine checks building names directly (eight times for the Inn alone), and the needs, skills and races are fixed lists in the code's types. So a vampire scenario's Blood need could not exist in v5 without new code.</p>
+
+  <h3>3.2 Systems: each mechanic is a module</h3>
+  <p>Each mechanic (production, needs and Morale, recruiting, quests, combat, loot, the ladder, research, captives, events, relationships, factions) is a module that declares five things:</p>
+  <ul>
+    <li>the content kinds it reads;</li>
+    <li>the part of the state it owns;</li>
+    <li>its steps in the week (start of week, plan, home work, the quest, end of week);</li>
+    <li>the commands it takes;</li>
+    <li>the views it gives both UIs.</li>
+  </ul>
+  <p>A registry runs the steps in a fixed order. Modules talk through the event log and shared read functions, never by writing each other's state. A scenario can switch a module off (no captives) or pick another variant of it (Terror in place of Morale).</p>
+
+  <h3>3.3 Modifiers: one pipeline for every bonus</h3>
+  <p>A modifier is <code>{source, target, stat, op, value, duration}</code>. The target is a selector by id, tag or condition. The stat is a named key from a registry, and the op is add, multiply, set or cap. Traits, relics, events, timed buffs, scenario rules, difficulty, faction standing and relationships all speak this one language.</p>
+  <ul>
+    <li>"80% of recruits are wolfkin" is one modifier on <code>recruit.race-weight</code>.</li>
+    <li>"Easier: more manpower, fewer goods" is two modifiers: <code>manpower.limit</code> and <code>need.weekly-goods</code>.</li>
+    <li>Every applied modifier appears in the "why" breakdowns on its own, so the UI's explanations never fall behind the rules.</li>
+  </ul>
+
+  <h3>3.4 Numbers: generated, with their source</h3>
+  <p>The designer's targets live in one small tunables file. The derivation writes every other number into a generated file, each with its source row ("the key table's Company WP at Lv 16 x 0.876%"). Generated files are never edited by hand. The build fails when they are stale, which is the drift v5 ran into (22 keys apart, 353 rungs against 278). The reasons behind a number live in the records and the source row, not in long code comments.</p>
+
+  <h3>3.5 Randomness, state and saves</h3>
+  <ul>
+    <li><b>Named random streams</b>, one per purpose, keyed by seed and subject (v5 already does this for ladder rungs and item uses). A change in one system then leaves the dice of the others unchanged, and replays stay comparable.</li>
+    <li><b>State is plain data</b>, owned by one system per slice.</li>
+    <li><b>Saves are versioned from the first public build.</b> Each save records its ruleset: the scenario, its version and a content hash. Every schema change ships a migration. (v5 skips migrations by ruling, for the prototype only.)</li>
+  </ul>
+
+  <h3>3.6 Words, AI and assets</h3>
+  <ul>
+    <li><b>Player-facing words are separate from ids</b>, ready for translation. A scenario's theme words rename them: the Kitchen becomes a field kitchen.</li>
+    <li><b>AI calls are preload jobs.</b> Their templates live in data and their results are cached into the state. Each has a written fallback, so the game plays offline. Calls go through our server, and players buy tokens (D-0247, D-0248).</li>
+    <li><b>Art is keyed by content id and variant</b> (two versions of every sprite for a settings toggle, FT-034), with per-frame anchor points in data.</li>
+    <li><b>The image import pipeline is a tool the game also runs:</b> cut the frames, read the points with one cheap vision call, check them, save them, and fall back to an aura when the read fails. It covers user-made and in-game images too.</li>
+    <li><b>Large assets stay out of the main repository.</b></li>
+  </ul>
+
+  <h3>3.7 Tests</h3>
+  <ul>
+    <li><b>Load:</b> the schemas and references of every pack, every scenario resolved.</li>
+    <li><b>Derivation:</b> every balance rule (the R-rules), per scenario.</li>
+    <li><b>Simulation:</b> deterministic unit tests, plus golden replays per scenario that move only when a decision says why.</li>
+    <li><b>Auto-player:</b> a sensible-human player as a smoke test.</li>
+    <li><b>Balance is never set by running benches.</b> It comes from the math.</li>
+  </ul>
+
+  <h3>3.8 Engine choice</h3>
+  <p>Still open (FT-031). It must handle the approved battle look:</p>
+  <ul>
+    <li>hundreds of GPU particles, additive blending under bloom, ribbon trails, heat haze, glow outlines and colour shaders on sprites;</li>
+    <li>data-driven effect anchors;</li>
+    <li>parallax with weather and light graded in code;</li>
+    <li>Low, Medium and High graphics settings that run smoothly on integrated graphics;</li>
+    <li>full screen.</li>
+  </ul>
+  <p>E-0389's comparison: Godot 4 is the best all-round fit, and PixiJS in Electron the smallest move from v5. Whichever wins, the core above is the same. Its data and rules are engine-free.</p>
+</section>
+
+<section id="scen">
+  <h2><span class="n">4</span>Scenarios change the rules</h2>
+  <p>A scenario is a content pack: patches to the base, settings, objectives and a theme. It is picked at the start of a game for replayability, and the AI may write new ones (FT-017).</p>
+  <div class="scroll"><table>
+    <thead><tr><th>A scenario can change</th><th>The designer's example</th><th>How the system does it</th></tr></thead>
+    <tbody>
+      <tr><td>Setting and company theme</td><td>An abandoned prison, a military company; the Kitchen becomes a field kitchen</td><td>Theme words rename content; company-wide, never per building (D-0969)</td></tr>
+      <tr><td>Prestige rewards</td><td>The prison's ladder pays mostly captive tickets</td><td>The ladder table is content; the scenario replaces its rows</td></tr>
+      <tr><td>Production rules</td><td>Different toggles; tiers swapped; skills swapped; goods only in some scenarios</td><td>Patches on buildings, toggles, goods and job skills, under the baseline that a tier-N toggle uses tier-N goods</td></tr>
+      <tr><td>Needs</td><td>Vampires need no hygiene, but need blood</td><td>Remove a need, add a need with its goods and sources; Morale reads whatever needs exist</td></tr>
+      <tr><td>Game-wide effects</td><td>80% of recruits are wolfkin</td><td>Modifiers that apply to the whole game</td></tr>
+      <tr><td>Who you start with</td><td>Character creation, a self-insert, the starting mercs</td><td>The scenario sets the start; character creation fills it</td></tr>
+      <tr><td>Pressure</td><td>A yearly rent payment</td><td>Objectives: timed goals with a cost on failure (replaces needs hints, FT-005)</td></tr>
+      <tr><td>Which systems run</td><td>No captives; another Morale variant</td><td>The module registry's switches and variants</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Patches, not copies</h3>
+  <p>A scenario never copies the base. It lists operations: <b>add</b>, <b>remove</b>, <b>replace</b>, <b>set</b> (one field), <b>scale</b>. The resolver applies them in order and checks every reference afterwards.</p>
+  <p>If a scenario removes the Hygiene need, every building that only served it is reported. Load stops with the list until the patch removes or repurposes them. So a scenario cannot leave a broken game behind it, and a base update reaches every scenario that did not touch what changed.</p>
+  <p class="note">An example of the shape (illustrative, not a settled format):</p>
+<pre><span class="c"># scenarios/vampire-court.scenario</span>
+id: vampire-court        version: 1
+theme:   { company: "a noble household", words: { Kitchen: "Feast Hall" } }
+needs:
+  remove: [Hygiene]
+  add:    [{ id: blood, tiers: [{ tier: 1, goods: [blood] }, { tier: 2, goods: [vintage-blood] }] }]
+goods:
+  add:    [{ id: blood, tier: 1 }, { id: vintage-blood, tier: 2 }]
+buildings:
+  remove: [Bathhouse, Laundry]
+  add:    [{ id: blood-cellar, jobs: [{ skill: Intimidation }], makes: [blood] }]
+modifiers:
+  - { target: recruits, stat: recruit.race-weight, op: set, value: { vampire: 0.8 } }
+objectives:
+  - { id: tithe, every: 52 weeks, pay: { gold: derived }, fail: lose-prestige }
+systems: { captives: on }</pre>
+
+  <h3>Balanced by the same derivation</h3>
+  <p>The paper runs on the resolved ruleset, so every scenario gets its own derived numbers: prices, worker output, need sizes, rewards. A scenario passes when every balance rule passes on it.</p>
+  <p>Scenario authors, the designer or the AI, choose content and targets. They never type the derived numbers. The baseline rules make that possible: a tier-N toggle consumes tier-N goods, each need takes its share of the week, and rewards follow the WP spine. The rent's gold amount above is "derived" for that reason.</p>
+  <p><b>AI-made scenarios</b> write a patch in the same format. The resolver and the derivation reject what breaks, and the AI never sets a number.</p>
+
+  <h3>The same mechanism, three uses</h3>
+  <div class="two">
+    <div class="box"><h3>Difficulty settings</h3><p>A small patch of modifiers. The game is balanced on Hard; lower settings get more manpower and use fewer goods (FT-036).</p></div>
+    <div class="box"><h3>Mods and the Workshop</h3><p>Later, player-made scenarios and content use this format with no extra engine work.</p></div>
+    <div class="box"><h3>Re-theming the company</h3><p>The player can re-theme the company once the system exists (FT-017): a theme patch on its own.</p></div>
+  </div>
+</section>
+
+<section id="planned">
+  <h2><span class="n">5</span>Planned for the final game</h2>
+  <p>Reminders, grouped. The tag says where each item stands.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Feature</th><th>Note</th><th>Where</th></tr></thead>
+    <tbody>
+      <tr><td colspan="3"><b>Game</b></td></tr>
+      <tr><td><b>Character creation</b></td><td>The designer, 2026-11-25. Build the starting merc or mercs, including a self-insert, the player's own character (FT-017's note).</td><td><span class="tag t-final">final game</span></td></tr>
+      <tr><td><b>Scenarios</b></td><td>Section 4. Setting, theme, rules, needs, game-wide effects, objectives, AI-made ones, re-theming.</td><td><span class="tag t-final">final game</span></td></tr>
+      <tr><td>Difficulty settings</td><td>Balanced on Hard; lower gets more manpower and fewer goods.</td><td><span class="tag t-final">release</span> FT-036</td></tr>
+      <tr><td>Opening story</td><td>A story that motivates the climb in Prestige.</td><td><span class="tag t-final">final game</span> FT-004</td></tr>
+      <tr><td>Objectives and achievements</td><td>Goals with rewards, such as hiring a mercenary; may merge with scenario objectives.</td><td><span class="tag t-final">final game</span> FT-002</td></tr>
+      <tr><td>Mercs comment on the week's event</td><td>Events that involve certain mercs; their comment at the start of the week.</td><td><span class="tag t-final">final game</span> FT-018</td></tr>
+      <tr><td>Body type as a trait</td><td>Open question: should the picture's body type become a trait?</td><td><span class="tag t-final">question</span> FT-008</td></tr>
+      <tr><td>Events, relationships, factions</td><td>Built in v5 first (section 1); the real game ports them.</td><td><span class="tag t-v5">v5</span> FT-006, 007, 023, 024</td></tr>
+      <tr><td colspan="3"><b>Presentation and tech</b></td></tr>
+      <tr><td>Engine choice</td><td>The requirements are listed in 3.8.</td><td><span class="tag t-final">after v5</span> FT-031</td></tr>
+      <tr><td>Full screen, graphics settings</td><td>Full screen on every screen; Low, Medium and High.</td><td><span class="tag t-final">final game</span> FT-029</td></tr>
+      <tr><td>Music</td><td>Free libraries or a few AI tracks for testing; a commissioned score for release. About 8 loops: base, travel, battle, boss, Inn, title, win and lose stings.</td><td><span class="tag t-final">final game</span></td></tr>
+      <tr><td>Art style for non-splash art</td><td>The designer: the splash art is fine, the rest may want another style.</td><td><span class="tag t-final">question</span></td></tr>
+      <tr><td>Boss art</td><td>The bosses borrow their archetype's sheet today.</td><td><span class="tag t-v5">waiting</span> E-0403</td></tr>
+      <tr><td>Redraw the painted-in effects</td><td>The sprite generator should draw no effects; the engine draws them.</td><td><span class="tag t-final">after v5</span> FT-030</td></tr>
+      <tr><td>Two versions of every sprite</td><td>Labelled for a settings toggle.</td><td><span class="tag t-final">production</span> FT-034</td></tr>
+      <tr><td>Several work sprites a sheet</td><td>Offline unit art doing their jobs.</td><td><span class="tag t-final">later</span> FT-022</td></tr>
+      <tr><td>Particle budget, colour-blind support</td><td>For crowded moments.</td><td><span class="tag t-final">later</span> FT-033</td></tr>
+      <tr><td>A more game-like research screen</td><td>Redo the Research screen.</td><td><span class="tag t-final">later</span> FT-025</td></tr>
+      <tr><td>Quest mods: aimed hits, weather</td><td>Foes that hit past the front merc; mods that set the weather.</td><td><span class="tag t-final">later</span> FT-026, FT-032</td></tr>
+      <tr><td colspan="3"><b>Release</b></td></tr>
+      <tr><td>Steam</td><td>AI disclosure (pre-made and live), the free content survey for ratings, store page and capsules, Next Fest needs a public demo.</td><td><span class="tag t-final">release</span> grand-plan.md</td></tr>
+      <tr><td>AI server and tokens</td><td>Every AI call through our server; a token pack at about twice its provider cost.</td><td><span class="tag t-final">release</span> D-0247, D-0248</td></tr>
+      <tr><td>Saves and translation</td><td>Versioned saves with migrations; player-facing words ready for translation.</td><td><span class="tag t-final">release</span></td></tr>
+      <tr><td colspan="3"><b>Not planned</b></td></tr>
+      <tr><td>Needs and pressure hints</td><td>Dropped. "hints about needs and pressure are not needed, if we need we can add a "time limit" in scenario (eg a yearly rent payment, etc)".</td><td><span class="tag t-no">dropped</span> FT-005</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="lessons">
+  <h2><span class="n">6</span>Lessons to carry</h2>
+  <p>The rulings that proved themselves in v5 and should shape the real game from day one.</p>
+  <div class="two">
+    <div class="box"><h3>Balance</h3><ul>
+      <li>Song of Syx's balance principles are the key guide (D-0397).</li>
+      <li>One spine: expected WP a merc a week, by week and tier. Every budget starts there.</li>
+      <li>Derive, never patch. Never bench a balance change; the math decides.</li>
+      <li>Each balance pass ends with a check of every written rule against the paper.</li>
+    </ul></div>
+    <div class="box"><h3>Design</h3><ul>
+      <li>Squad building on top of base building; the squad is picked for the quest; fights play themselves (D-0289).</li>
+      <li>Units are grown, not replaced (D-0468).</li>
+      <li>Features open by an upgrade the player clicks (D-0799).</li>
+      <li>One system with data tables over many special cases; one number over a rule.</li>
+      <li>No hidden-answer guessing games.</li>
+    </ul></div>
+    <div class="box"><h3>AI</h3><ul>
+      <li>Mechanics carry the fun; AI writes small story (D-0004). Facts are shown as data (D-0467).</li>
+      <li>One call per artifact; re-rolls and AI checking AI measured worse.</li>
+      <li>Cheap models get short prompts with few fields and word counts.</li>
+      <li>Dialogue sounds like people talking, never clever or quotable.</li>
+      <li>Decided things are written ahead and shown when complete (D-0720).</li>
+    </ul></div>
+    <div class="box"><h3>Look and UI</h3><ul>
+      <li>Gamified, not a spreadsheet: icons, gauges, one key number, roleplay names.</li>
+      <li>Readability over atmosphere: no rotated text, no hover-only facts, big unit faces.</li>
+      <li>Real transparency on every cut-out image.</li>
+      <li>Art budget by visibility: mercs get full checks, rarely-seen units do not.</li>
+      <li>A desktop Steam game: full-resolution art.</li>
+    </ul></div>
+  </div>
+</section>
+
+<footer>Kept in the repo at <code>docs/design/final-game.artifact.html</code>. Add reminders here as they come up; each new rule cites its decision. Related: <code>docs/future-todo.md</code> (the FT items), <code>docs/grand-plan.md</code> (the road to Early Access), <code>docs/design/balance.md</code> (the paper).</footer>
+</main>
+</div>

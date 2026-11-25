@@ -28,13 +28,13 @@ A short opening sequence/story could establish why the company wants Prestige an
 
 ## FT-005 — Contextual needs/pressure hints
 
-**Status:** after v5, designer ruling D-0365 · **Reported:** 2026-11-05
+**Status:** dropped (D-1103 point 334: "hints about needs and pressure are not needed, if we need we can add a \"time limit\" in scenario (eg a yearly rent payment, etc)") · **Reported:** 2026-11-05
 
 Contextual explanations for Prestige production, Morale/food and workforce bottlenecks, linked to useful actions. The underlying game remains needs-driven; extra guidance UI waits until after v5.
 
 ## FT-006 — Factions and requests tied to them
 
-**Status:** after v5, designer D-0376 · **Reported:** 2026-11-05
+**Status:** in v5, with relationships (D-1103 point 334), after the events rebalancing; not designed · **Reported:** 2026-11-05
 
 Add factions later; requests could come from named factions and connect to relationships and differing interests. Persistent reputation, competing employers and faction-specific demand/rewards are possible future design questions, not accepted mechanics. V5 requests work without factions. Do not introduce a v5 faction dependency or revive rejected sponsored expeditions/paid burdens through this TODO. Designer's verbatim instruction is in D-0376.
 
@@ -42,7 +42,7 @@ Add factions later; requests could come from named factions and connect to relat
 
 ## FT-007 — Merc relationships
 
-**Status:** future todo, not designed, not approved for building · **Reported:** 2026-11-14
+**Status:** in v5, with factions (D-1103 point 334), after the events rebalancing; not designed · **Reported:** 2026-11-14
 
 The designer, during the 2026-11-14 playtest, verbatim: "add a future todo: merc relationship". Nothing more was said about its shape. Related ideas already on record and not built: events that involve certain mercs (FT-018, idea only); the quest and end-of-week dialogue already lets mercs answer and name each other (D-0358, D-0590). The design (what a relationship is, what it changes, how it is shown) is the designer's to open.
 
@@ -54,7 +54,7 @@ The designer, during the 2026-11-14 playtest, verbatim: "also pls add to TODO wh
 
 ## FT-009 — Rework how quest difficulty is determined
 
-**Status:** DESIGNED and accepted 2026-11-18 (D-0991) in the Quest Rework artifact https://claude.ai/artifact/R8vjg8Nqgz79xNqdFC8QYB; not built; the death spiral itself is still open there · **Reported:** 2026-11-14 · **Designed together with FT-015** (battle tonics; designer 2026-11-17)
+**Status:** built (D-0991, D-0997, E-0370; design/quests.md) · **Reported:** 2026-11-14 · **Designed together with FT-015** (battle tonics; designer 2026-11-17)
 
 The designer, 2026-11-14, verbatim: "pls add todo on the quests to rework how the difficulty is determined. right now its based on threat level, which means its possible to go into death spiral etc. not now, at final stages of v5 or after." What exists: the board's quest level comes from the world level, the land's threat, which grows with the base's progress (Prestige rungs paid) and not with the squad, held within a band around the board squad's fighting level (`docs/design/quests.md`, D-0507, D-0520, D-0521). The worry: a company that falls behind its threat level (losses, deaths, a weak squad) keeps meeting quests it cannot win, which costs it more, a death spiral. To design then: what difficulty should follow instead of, or beside, the threat level.
 
@@ -73,7 +73,7 @@ The designer, 2026-11-14, verbatim: "pls add todo on the quests to rework how th
 
 ## FT-010 — A very rare endgame item that raises a skill's star
 
-**Status:** being designed from 2026-11-17 in [design/currency.md](design/currency.md) (goals: D-0952) · **Reported:** 2026-11-14  · **When built:** the last layer of features (D-0968)
+**Status:** built as the raise items (design/currency.md; D-1103 point 3, D-1120) · **Reported:** 2026-11-14  · **When built:** the last layer of features (D-0968)
 
 **The design process:**
 1. **The items have a rarity of their own, and it is the highest star they can raise a skill to.** The designer, 2026-11-17, verbatim: "these currency items must have rarity too indiciating max rarity it can raise the skill into". A 3★ item raises a skill no higher than 3★, a 5★ item to 5★.
@@ -99,7 +99,7 @@ The designer, 2026-11-14, on finding the gold-and-goods Skill Star-up button, ve
 
 ## FT-012 — "Orb of augmentation" and the like: rare items that add a skill to a merc
 
-**Status:** being designed from 2026-11-17 with FT-010 in [design/currency.md](design/currency.md) (goals: D-0952) · **Reported:** 2026-11-16
+**Status:** built as the Add a skill items (design/currency.md) · **Reported:** 2026-11-16
 
 The designer, 2026-11-16, verbatim: "add a future todo after or end of v5: "orb of augmentation" and the likes, e.g., "give a merc without combat skill a randomc obmat skill" or "give a merc with less than 3 non combat skill a non combat skill"."
 
@@ -119,7 +119,7 @@ The designer, 2026-11-16, verbatim: "add to idea pool (not impl): quets can also
 
 ## FT-014 — Give units MORE of a good for more Morale (the Song of Syx way)
 
-**Status:** BEING BUILT as D-0929 (the designer: "actually you should build it") · **Reported:** 2026-11-17
+**Status:** built (D-0929) · **Reported:** 2026-11-17
 
 The designer, 2026-11-17, verbatim: "in fact pls add to tod about song of syx way: you CAN give them MORE. e.g, in song of syx, food needs can be increased later on to get more "morale""
 
@@ -130,7 +130,7 @@ The designer, 2026-11-17, verbatim: "in fact pls add to tod about song of syx wa
 
 ## FT-015 — Battle tonics: items a unit carries on a quest, to change its outcome and give the player agency
 
-**Status:** DESIGNED and accepted 2026-11-18 as the battle items (D-0977 to D-0991, the Quest Rework artifact); not built · **Reported:** 2026-11-17 · **Kept apart from the currency brainstorm** (designer) · **When:** together with FT-009, the quest difficulty rework, not with the currency items (the designer, 2026-11-17, verbatim: "no FT15 is together with FT9. FT16 is separate.")
+**Status:** built as the battle items (D-0977 to D-0991; shown in play, D-1119) · **Reported:** 2026-11-17 · **Kept apart from the currency brainstorm** (designer) · **When:** together with FT-009, the quest difficulty rework, not with the currency items (the designer, 2026-11-17, verbatim: "no FT15 is together with FT9. FT16 is separate.")
 
 While the currency items were being brainstormed (design/currency.md), I proposed a battle tonic: a consumable used on a merc before the squad leaves that buffs it for that one quest, for example more Power, or getting back up once from 0 HP. The designer, 2026-11-17, verbatim: "battle tonic is extremely good idea, it can be used to alter quest outcomes. pls put this idea somewhere, but not part of this brainstorming. but excellent idea, fixes a core issue with quests where player has no agency."
 
@@ -151,7 +151,7 @@ In the currency brainstorm (design/currency.md, D-0965) the designer kept items 
 
 ## FT-017 — Scenarios: a setting and a company theme for each game, replacing per-building theming
 
-**Status:** future todo, not designed · **Reported:** 2026-11-17 · **When:** the end of v5, or after · **Ruling:** D-0969 (per-building theming is retired, replaced by this)
+**Status:** for the final game (docs/design/final-game.artifact.html, D-1103 point 334); not designed · **Reported:** 2026-11-17 · **When:** the end of v5, or after · **Ruling:** D-0969 (per-building theming is retired, replaced by this)
 
 The designer, 2026-11-17, verbatim: "also add a todo (after v5 or at the end of v5): scenarios. retire the "per building themeing", this replaces it. for example, scenario can be that your setting is an abandoned prison and the mercenary theme is military company. so your rooms are themed after the keyword (eg kitchen becomes field kitchen), and since its abadndoned perison, the prestige rewards become mostly captive tickets (prisoners found inside the prison still alive). this is for adding replayability. should allow ai to generate the settings too"
 
@@ -317,7 +317,7 @@ Each image carries a label: male, female, or the genderless set's version letter
 
 ## FT-035 — A more common item that raises a merc's highest skill star
 
-**Status:** built (D-1120; the ladder's share waits for the ladder redesign) · **Reported:** 2026-11-25
+**Status:** built (D-1120), on the ladder too (D-1103 point 333) · **Reported:** 2026-11-25
 
 The designer, verbatim: "pls put a todo: add a more common item that raises a merc's HIGHEST skill star rating." A cheaper, more common sibling of FT-010's very rare endgame star item: it works only on the merc's best skill (their highest-starred one), so it deepens a specialist instead of patching a weak skill. Design it inside FT-010's family (with FT-012's orbs): its rarity and what that rarity caps (the star it can raise to), half a star or a whole one a use, the tie when two skills share the top star, where it drops, and how it moves the spine's rising worker star (D-0937, D-0950's assumed items a run).
 
