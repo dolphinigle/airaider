@@ -17,7 +17,7 @@ import {
   slotAsk, slotOpen, slotScore, slotUnit, slotWants, workJob, workerMods, workerW, relicMod,
 } from './rules';
 import { bark } from '../quest/dialogue';
-import { AUTO_NODE, BEDS_NODE, PLACE_NODE, WARD_NODE, FORGE, hasPlaceNode, placeName, NEED_OF, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from './tree';
+import { AUTO_NODE, BEDS_NODE, PLACE_NODE, WARD_NODE, FORGE, hasPlaceNode, placeName, NEED_OF, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, lessonsFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, goodLevel, hasAccess, healFeeText, levelCap, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
 import { figText, toggleCap, toggleLevel, toggleText } from './wp';
@@ -34,8 +34,12 @@ const jobHint = (name: string): string => {
   // a need building names what it serves first (E-0039 playtest r3: the Tavern stood idle until a water yield was bought)
   const t1 = need ? needItems(need).filter(i => i.tier === 1) : [];
   const serves = t1.length ? `; serves ${need}: ${t1.map(i => (i.goods.length ? `${i.label} (${i.goods.join('/')})` : `${i.label} (no goods)`)).join(', ')}` : '';
-  return `${j ? `; Job ${j.name}${j.skill ? ` (${j.skill})` : ''}` : ''}${serves}`;
+  return `${madeHint(name)}${j ? `; Job ${j.name}${j.skill ? ` (${j.skill})` : ''}` : ''}${serves}`;
 };
+/** D-1103 point 318: what a production building's research or Build opens making of, with its materials ("; makes woodenware from wood"); '' none. */
+const madeHint = (name: string): string => { const t = recipeText(nodeRecipes(name, 'build'), true); return t ? `; makes ${t}` : ''; };
+/** A node's buy as its listed choice says it: its label, then the materials of the good it opens (D-1103 point 318: "Yield: bread from flour + water"). */
+const buyLabel = (b: BuildingState, n: NodeDef, copies: number): string => { const t = recipeText(nodeRecipes(b.name, n)); return `${nodeLabel(b, n, copies)}${t ? ` ${t}` : ''}`; };
 
 export const libraryOpen = (s: GameState): boolean => !!s.base.buildings.Library; // D-0300, D-0307: unstaffed, any tier
 
@@ -277,7 +281,7 @@ function buildChoices(s: GameState): Choice[] {
     const cost = buildCost(name), res = s.base.prestige.entries.find(e => e.kind === 'research' && e.building === name);
     if (shortOf(s, cost).length || res?.disabled) return [];
     // ids stable across builds: the building's place in the ledger (E-0039 playtest r3)
-    return [{ id: buildId(name), label: `Build ${name} (${costText(cost)})`, group: 'build', cmd: { t: 'build', building: name }, preview: { ...cost } }];
+    return [{ id: buildId(name), label: `Build ${name} (${costText(cost)}${madeHint(name)})`, group: 'build', cmd: { t: 'build', building: name }, preview: { ...cost } }];
   });
 }
 
@@ -315,7 +319,7 @@ function treeBuyChoices(s: GameState): Choice[] {
     const act = activeNodes(s, b);
     treeOf(name).forEach((n, i) => {
       const st = nodeState(s, b, n, act);
-      if (!st.blocked) out.push({ id: buyId(name, i), label: `Buy ${name}: ${nodeLabel(b, n, st.copies)} (${costText(st.cost, s)})`, group: 'upgrade', cmd: { t: 'buy', building: name, node: n.id }, preview: { ...st.cost, freeAfter: prestigeFree(s) - st.cost.prestige } });
+      if (!st.blocked) out.push({ id: buyId(name, i), label: `Buy ${name}: ${buyLabel(b, n, st.copies)} (${costText(st.cost, s)})`, group: 'upgrade', cmd: { t: 'buy', building: name, node: n.id }, preview: { ...st.cost, freeAfter: prestigeFree(s) - st.cost.prestige } });
     });
   }
   return out;
@@ -407,7 +411,7 @@ function buildingChoices(s: GameState, b: BuildingState): Choice[] {
   // the mini tree (D-0307): every buyable node, numbered by its place in the tree
   treeOf(b.name).forEach((n, i) => {
     const st = nodeState(s, b, n, act);
-    if (!st.blocked) out.push({ id: `up${i + 1}`, label: `Buy ${nodeLabel(b, n, st.copies)} (${costText(st.cost, s)})`, group: 'upgrade', cmd: { t: 'buy', building: b.name, node: n.id }, preview: { ...st.cost, freeAfter: prestigeFree(s) - st.cost.prestige } });
+    if (!st.blocked) out.push({ id: `up${i + 1}`, label: `Buy ${buyLabel(b, n, st.copies)} (${costText(st.cost, s)})`, group: 'upgrade', cmd: { t: 'buy', building: b.name, node: n.id }, preview: { ...st.cost, freeAfter: prestigeFree(s) - st.cost.prestige } });
   });
   // toggles (D-0300): owned, active; a need or dread good is a toggle too. D-1023: an output toggle's step, - and + (tgd<n>, tgu<n>),
   // between its own tier and the building's supplies cap

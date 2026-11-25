@@ -2,7 +2,8 @@
 // nothing, ui-language.md section 3), the Library guide and the week's event banner.
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { ScreenProps } from './props';
-import { FORGE, KEY_EVENTS, RESOURCE_GLYPH, choices, eventBanner, forgeStep, step, workDoes, type EventBanner, type ForgeStep } from '../../engine/index';
+import { FORGE, KEY_EVENTS, RESOURCE_GLYPH, choices, eventBanner, forgeStep, step, workDoes, type EventBanner, type ForgeStep, type RecipeView } from '../../engine/index';
+import { GoodIcon } from '../GoodIcon';
 import { setView } from '../researchView';
 import { RewardPopup } from '../RewardPopup';
 import type { Choice, GameEvent, GameState, Merc, ScreenName } from '../../engine/types';
@@ -13,6 +14,27 @@ import { Chip, Modal, tip } from '../kit';
 import './weekplan.css';
 import './building.css';
 export { ScreenHead } from '../kit/frames';
+
+/**
+ * D-1103 point 318 (the designer: "for recipe unlocks in research needs to say its material"): the goods a buy opens making of and
+ * their materials, on the card in words with the goods' icons: "from [flour] flour + [water] water", alternatives "or"; `named` (or
+ * several goods) puts each good first ("[woodenware] woodenware from [wood] wood"). The engine's recipeText words, the text UI's.
+ * Nothing for a good gathered from nothing.
+ */
+export function RecipeNote({ rs, named = false }: { rs?: readonly RecipeView[]; named?: boolean }) {
+  if (!rs?.length) return null;
+  const nm = named || rs.length > 1;
+  const good = (g: string): ReactNode => <span className="rn-good"><GoodIcon good={g} /> {g}</span>;
+  return (
+    <span className="recipe-note" data-testid="recipe-note">
+      {rs.map((r, i) => (
+        <span key={r.good}>{i > 0 && '; '}{nm && <>{good(r.good)} </>}from {r.from.map((alt, k) => (
+          <span key={k}>{k > 0 && ' or '}{alt.map((g, j) => <span key={g}>{j > 0 && ' + '}{good(g)}</span>)}</span>
+        ))}</span>
+      ))}
+    </span>
+  );
+}
 
 /**
  * What a service building's work buys, in the open on the building's OWN screen (the designer, 2026-11-15: "buildings like market,

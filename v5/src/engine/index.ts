@@ -63,11 +63,11 @@ export type { ControlView, ManKind, ManpowerView } from './base';
 export type { JobWho } from './base';
 export { basePlots, buildingOutput, healFee, healFeeText, freeCells, freeRooms, housingCap, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {
-  SHORTAGE_RULE, LIFT_NODE, PORTIONS_NAME, TOGGLE_LIFT, SUPPLIES_NAME, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, toggleUnits, toggleWork, relicMod, goodLevel, levelCap, levelText, accessLock, hasAccess, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, placeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, jobWho, whoRefused, whoRefusedText, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
+  SHORTAGE_RULE, LIFT_NODE, PORTIONS_NAME, TOGGLE_LIFT, SUPPLIES_NAME, nodeRecipes, recipeText, recipeViews, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, toggleUnits, toggleWork, relicMod, goodLevel, levelCap, levelText, accessLock, hasAccess, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, placeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, jobWho, whoRefused, whoRefusedText, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
   relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, shortOf, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE, AUTO_NODE, BEDS_NODE, WARD_NODE, PLACE_NODE, hasPlaceNode, isPlaceNode, placeBuyName, placeName, placeShut, FORGE, isForgeUpgrade, forgeSkill, forgeType, workJob, autoNodeCost, autoNodeReady, autoOn,
   askText, fitsSlot, slotAsk, slotUnit, unfitText, fitLines, slotFits, boostCost, boostPct, boostMods, boostGoods, boostText, boostTotals, boostView, paybackText, nodeCost, relicNodeCost, unplacePreview,
 } from './base';
-export type { BoostView, SlotFit } from './base';
+export type { BoostView, RecipeView, SlotFit } from './base';
 // D-0462: the Research outline both UIs draw (read only)
 export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, researchOutline, sinkList, sinkPayback, treeView } from './base';
 export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './base';
