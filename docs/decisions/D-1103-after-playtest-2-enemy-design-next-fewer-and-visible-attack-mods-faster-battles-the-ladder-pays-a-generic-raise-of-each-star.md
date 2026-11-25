@@ -580,3 +580,5 @@ Questions put to the designer: (1) mods onto foes as rule species? (2) a boss ru
     - **Faction favour is a good internally, shown properly:** never as an Inventory good, always as each faction's favour.
     - **It can go below 0,** the key difference from every other good.
     - **Faction benefits are brainstormed first:** ideas such as a building's production Effectiveness, quest rewards, and free captives, Materials or recruits. Claude's list is on the Factions page.
+
+357. **Bad favour has no penalties; it triggers events.** The designer, verbatim: "bad favour should not have penalties. instead bad favour will trigger events." So favour below 0 takes nothing away directly. It raises the odds of that faction's hostile events (raids, ambushes, bounty hunters, tribute demanded), designed with the events. Benefits come only from good favour. Noted on the Events page.

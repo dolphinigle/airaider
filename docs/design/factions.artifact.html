@@ -69,7 +69,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <p class="lede">The peoples and powers around the company. Each one deals its own special quests, requests and events, and is known for one kind of reward. The starting set is one faction per race, plus a few hostile ones.</p>
   <div class="meta">
     <span class="chip">Status <b>not designed; in v5 with relationships</b></span>
-    <span class="chip">Records <b>FT-006 · D-0376, D-1103 points 203, 334, 336-338, 343-356 · E-0407</b></span>
+    <span class="chip">Records <b>FT-006 · D-0376, D-1103 points 203, 334, 336-338, 343-357 · E-0407</b></span>
     <span class="chip">Reference <b>rimworld-social-factions-map.md · songs-of-syx-factions-world.md · world-alive-factions-games.md</b></span>
   </div>
   <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#effects">Effects</a><a href="#goals">Goals</a><a href="#systems">Systems</a><a href="#system">The faction system</a><a href="#syx">Songs of Syx</a><a href="#alive">Other games</a><a href="#roster">The starting roster</a><a href="#rewards">Rewards</a><a href="#weird">Special quests</a><a href="#standing">Standing</a><a href="#rimworld">RimWorld's factions</a><a href="#bb">Battle Brothers</a><a href="#ties">Ties</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
@@ -139,6 +139,10 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <li><b>Favour can go below 0,</b> the one key difference from every other good.</li>
     <li><b>Benefits are brainstormed first</b> (the list below).</li>
   </ul>
+  <blockquote>"bad favour should not have penalties. instead bad favour will trigger events."<cite>the designer, 2026-11-25 (D-1103 point 357)</cite></blockquote>
+  <ul>
+    <li><b>Bad favour has no penalties.</b> It triggers that faction's events instead (the Events page); benefits come only from good favour.</li>
+  </ul>
 </section>
 
 <section id="effects">
@@ -150,7 +154,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
       <tr><td><b>1. Everything carries a faction</b></td><td>Every quest, request and event has a faction label. Before the Embassy it is "no faction": flavour only. Building the Embassy is the click that opens factions (the unlock-by-clicking rule): from then on, labels name real factions.</td><td>the designer</td></tr>
       <tr><td><b>2. Quests move standing</b></td><td>A faction's quest raises standing with it, and a quest against its rival lowers the rival's. A quest's standing is paid out of its reward, priced at the Embassy's rate (the math below), so a standing quest pays less gold than a plain one. The board then asks: gold, or a friend?</td><td>the designer; the pricing is Claude's</td></tr>
       <tr><td><b>3. The Embassy makes standing</b></td><td><b>Point 351:</b> standing is a good, and the Embassy is a production building with the exact same mechanics: workers, tiles at one WP each, Effectiveness, tier steps, gold levels, tiles bought with gold, make-until targets ("hold the elves at 40"), Auto. Each tile is set to a faction. All tiles on one faction is "diving deep"; spread across two or three keeps them friendly.</td><td>the designer</td></tr>
-      <tr><td><b>4. Each faction's own benefits and penalties</b></td><td>Good standing pays the faction's specialty: better odds of great captives, its race's recruits at the Inn, its goods cheaper, its research item. Bad standing has its own cost: its goods dearer, its people refuse to join, its events turn against you. Each is one modifier on an existing flow, sized by the math below.</td><td>the designer; the examples are Claude's</td></tr>
+      <tr><td><b>4. Each faction's own benefits</b></td><td>Good favour pays the faction's specialty: better odds of great captives, its race's recruits at the Inn, its goods cheaper, its research item. Each is one modifier on an existing flow, sized by the math below. <b>Bad favour has no penalties; it triggers the faction's events</b> (point 357).</td><td>the designer; the examples are Claude's</td></tr>
       <tr><td><b>5. Events carry a faction</b></td><td>A faction's long-lasting events (its wars and crises, FT-041) move its quests and its goods. A war between A and B makes B's food dear if B grows food, and adds both sides' war quests.</td><td>the designer</td></tr>
       <tr><td><b>6. Standing tilts the board</b></td><td>The week's quest deal draws its factions by standing: friends send more work, the hated send little. Each faction's weird-mod special quests appear only from its friendly band up.</td><td>Claude</td></tr>
       <tr><td><b>7. A faction's goods</b></td><td>From its leans, each faction makes some goods and wants others. Standing, and its events, move those goods' prices at the Market. This is what gives "B is a food producer" its effect.</td><td>Claude</td></tr>
@@ -174,23 +178,24 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     </tbody>
   </table></div>
 
-    <h3>Benefits and penalties, a brainstorm <span class="tag">ideas</span></h3>
+    <h3>Benefits, a brainstorm <span class="tag">ideas</span></h3>
   <p>The designer's starters (a building's production Effectiveness, quest rewards, free captives, Materials and recruits), then Claude's. Each one is a modifier on a flow the game already has, so any of them can be sized by the same rule: worth the favour's upkeep × 0.8. A faction gets a few, picked from its leans.</p>
   <div class="scroll"><table>
-    <thead><tr><th>Flow</th><th>Good favour</th><th>Bad favour</th></tr></thead>
+    <thead><tr><th>Flow</th><th>Good favour</th></tr></thead>
     <tbody>
-      <tr><td><b>Production</b></td><td>+Effectiveness at one building its leans name (orcs at the Arena, elves at the Library, the southern clans at the Farm)</td><td>−Effectiveness there (their craftsmen refuse to share tricks)</td></tr>
-      <tr><td><b>Quest rewards</b></td><td>More gold or a rarer loot draw from its quests, or from quests at its home location type</td><td>Its quests pay less, or stop</td></tr>
-      <tr><td><b>Gifts</b></td><td>Every few weeks a free captive, a Material, a recruit, a consumable or a research item (the techprint idea)</td><td>None; instead, tribute it demands (an event)</td></tr>
-      <tr><td><b>The Inn</b></td><td>Its race more common, a higher star for its recruits, or a lower hiring cost</td><td>Its race refuses to join</td></tr>
-      <tr><td><b>The Market</b></td><td>Its goods cheaper to buy, its wants dearer to sell, its rare goods on the stall</td><td>Its goods dearer, or off the stall</td></tr>
-      <tr><td><b>Captives</b></td><td>Its captive buyers pay more; its people freed bring favour</td><td>Its people refuse ransom; its buyers stop coming</td></tr>
-      <tr><td><b>Mercs of its race</b></td><td>Their Morale up, or lower wages</td><td>Their Morale down</td></tr>
-      <tr><td><b>Fights on its land</b></td><td>Scouting: its home location type's quests show their mods ahead, or the squad fights there with a small edge</td><td>Its ambushes: an extra mod on quests in its land</td></tr>
-      <tr><td><b>Healing and training</b></td><td>Its healers: injuries heal faster. Its teachers: more skill XP</td><td>—</td></tr>
-      <tr><td><b>Goods kept</b></td><td>Its storehouses: goods decay slower</td><td>—</td></tr>
-      <tr><td><b>Prestige</b></td><td>Favour with an old, proud people raises the Prestige held</td><td>Prestige held falls while it scorns you</td></tr>
-      <tr><td><b>Events</b></td><td>It sends help against a raid; its envoys and traders visit</td><td>Its raids, bounty hunters and sabotage (events)</td></tr>
+      <tr><td><b>Production</b></td><td>+Effectiveness at one building its leans name (orcs at the Arena, elves at the Library, the southern clans at the Farm)</td></tr>
+      <tr><td><b>Quest rewards</b></td><td>More gold or a rarer loot draw from its quests, or from quests at its home location type</td></tr>
+      <tr><td><b>Gifts</b></td><td>Every few weeks a free captive, a Material, a recruit, a consumable or a research item (the techprint idea)</td></tr>
+      <tr><td><b>The Inn</b></td><td>Its race more common, a higher star for its recruits, or a lower hiring cost</td></tr>
+      <tr><td><b>The Market</b></td><td>Its goods cheaper to buy, its wants dearer to sell, its rare goods on the stall</td></tr>
+      <tr><td><b>Captives</b></td><td>Its captive buyers pay more; its people freed bring favour</td></tr>
+      <tr><td><b>Mercs of its race</b></td><td>Their Morale up, or lower wages</td></tr>
+      <tr><td><b>Fights on its land</b></td><td>Scouting: its home location type's quests show their mods ahead, or the squad fights there with a small edge</td></tr>
+      <tr><td><b>Healing and training</b></td><td>Its healers: injuries heal faster. Its teachers: more skill XP</td></tr>
+      <tr><td><b>Goods kept</b></td><td>Its storehouses: goods decay slower</td></tr>
+      <tr><td><b>Prestige</b></td><td>Favour with an old, proud people raises the Prestige held</td></tr>
+      <tr><td><b>Events</b></td><td>It sends help against a raid; its envoys and traders visit</td></tr>
+      <tr><td><b>Bad favour</b></td><td>No penalties (point 357). It triggers the faction's events: its raids, ambushes on quests in its land, bounty hunters, tribute demanded, sabotage. The worse the favour, the likelier.</td></tr>
     </tbody>
   </table></div>
 
@@ -430,6 +435,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <li><span class="d">2026-11-25</span>The designer (points 350, 351): standing is a good with decay, made by the Embassy as a production building, each tile set to a faction.</li>
     <li><span class="d">2026-11-25</span>The designer (points 352, 353): Embassy workers capped at half the factions; lobbying is customization, so its effect has a penalty (×0.8 working value, point 354); the Embassy's Job is Negotiation (point 355).</li>
     <li><span class="d">2026-11-25</span>The designer (point 356): the Market loses its Trader, toggles, Effectiveness and tickets; favour is a good shown properly, and can go below 0; benefits brainstormed.</li>
+    <li><span class="d">2026-11-25</span>The designer (point 357): bad favour has no penalties; it triggers events.</li>
   </ul>
 </section>
 
