@@ -90,7 +90,7 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
 
   it('small rungs (a consumable each, D-0976) between prizes; the prizes cycle relic, captive, recruit at 3★ and rise by ½★ a round, capped; D-1027: the later relic prizes are Materials; D-1028: the first captive prize is a recruit', () => {
     const L = P.prestige.ladder;
-    expect(rung(0)).toMatchObject({ kind: 'recruit', star: 3, prize: true });
+    expect(rung(0)).toMatchObject({ kind: 'recruit', star: P.prestige.ladder.firstStar, prize: true }); // 4★ since D-1103 point 327;
     expect([1, 2, 3, 4, 5, 6, 7, 8].map(k => rung(k).kind)).toEqual(['item', 'item', 'item', 'relic', 'item', 'item', 'item', 'recruit']);
     const all = Array.from({ length: 80 }, (_, k) => rung(k)).filter(r => r.prize && r.index > 0);
     // D-1099 point 25: past the first two unit tickets (D-1028) a recruit prize is a lootbox (P.prestige.ladder.prizeBoxes: a week of progress where it lands)

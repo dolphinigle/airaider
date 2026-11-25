@@ -460,6 +460,8 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 
 328. **The Whetstone is made of wood.** The designer, verbatim: "change arsenal whetstone to use wood instead." So the Arsenal's Whetstone uses wood (was stone; `data/battleItems.ts`); golden regenerated (seed 4 first differs at week 43, its Arsenal standing).
 
+329. **A skill check is easier for the right merc.** The designer, verbatim: "skill check should be easier if a merc got the apporpriate skill at the correponding level." Offered 80 / 85 / 90% at the quest level, the designer picked 85%. So pass = 0.85 + 0.9 × (the check level ÷ the quest level − 1), 5-95% (`checkAt` 0.85, `checkSlope` 0.9; was 0.7 + 0.65): at level 85%, three quarters 62%, half 40%, no skill 5% (the steeper slope keeps the ease for the merc who holds the skill). Golden regenerated (each seed first differs at its first check, weeks 2-18).
+
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
 Problem now: a foe is a name on its family's one sprite, every foe in a fight alike, the battle mods quest-wide and invisible; an attack has up to 5 mods, most +10% and unfelt, emoji icons; a normal fight about 14 s of fight time, about 21 s watched at 1x (a held beat on every hit).

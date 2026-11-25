@@ -677,8 +677,10 @@ export const P = {
     // quests.md Open details "Check odds" (Claude's reading, E-0039 r6): pass = checkAt + checkSlope × (that level ÷ quest
     // level − 1), 5–95%: at the quest level 70%, with a good attribute (12–13) 83–90%; half the level 38%; no skill 5%
     // (r6 bench at 60% + 60%: mean odds 39%, a quarter under 20%, once medium and hard moved to the squad's level + 1)
-    checkAt: 0.7,
-    checkSlope: 0.65,
+    // D-1103 point 329 (the designer: "skill check should be easier if a merc got the apporpriate skill at the correponding level."; picked 85%):
+    // at the quest level 85%, half the level 40%, no skill 5% (slope 0.9 keeps the ease for the right merc); was 0.7 + 0.65
+    checkAt: 0.85,
+    checkSlope: 0.9,
     checkClamp: [0.05, 0.95],
     // D-1103 points 153-158 (balance.md R101; Quest Play "Skill checks"): the checks a quest, rolled when the card is dealt and shown on it
     // (point 158): easy 1, medium 1-2, hard 2-3, nightmare 2-3. The first is the reward check, the rest deterrents (point 154). Replaces
