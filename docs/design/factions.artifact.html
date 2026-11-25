@@ -140,6 +140,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <blockquote>"(1) the free tier is misnamed, it should actually hav esmall decay. for example, (1) at 20, (9->10) at 80, and (19.7->22) at 320, and (41.5 -> 50) at 1000 for example. the extra reward is for the free tier reward WP. both rewards should work like this imo: it has a loot table, (see loot), scaled accordingly. Hit a loot type. then it has required WP. then it tries to fill the meter, once filled the reward is sent via event. this should settle the reward design right? or is there antyhing esle?"<cite>the designer, 2026-11-25 (D-1103 point 381)</cite></blockquote>
     <blockquote>"yes adjust the table so its like 1.1 -- the exxtra "0.1" is from things like quset rewards etc. (2) i think can keep the prize hidden is fine. (3) if favour drops, the reward is "saved", so later if climb again it is resumed. if climb finish it first yea. yea leftover carires. loot table: the target is about one reward every 4 weeks, (so 8 weeks on each lane)."<cite>the designer, 2026-11-25 (D-1103 point 382)</cite></blockquote>
     <blockquote>"for the free lane, dont count WP, instead count weeks."<cite>the designer, 2026-11-25 (D-1103 point 383)</cite></blockquote>
+    <blockquote>"btw the "8 weeks average" is a rough estimate only. you can have it fluctuate, esp. for the more valuable rewards."<cite>the designer, 2026-11-25 (D-1103 point 384)</cite></blockquote>
   </details>
 </section>
 
@@ -208,7 +209,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <thead><tr><th>Piece</th><th>Rule</th></tr></thead>
     <tbody>
       <tr><td><b>A reward</b></td><td>Each lane has a loot table (the loot system's, scaled to the lane). It rolls a loot type; the lane's meter fills toward it; when full, the reward arrives by event. The prize stays hidden until then. The value lane's meter counts WP (the reward's required WP); the free lane's counts weeks, with no WP price (points 381-383).</td></tr>
-      <tr><td><b>Its size</b></td><td>About 8 weeks of its lane, so with two lanes a faction sends a reward about every 4 weeks. Value lane rewards worth 72 / 150 / 308 WP at T2 / T3 / T4; the free lane one reward every 8 weeks on its step, better at each step.</td></tr>
+      <tr><td><b>Its size</b></td><td>About 8 weeks of its lane on average, so with two lanes a faction sends a reward about every 4 weeks. It varies by reward: a costlier value reward needs more WP, a better free reward more weeks; the table's weights keep the average near 8 (point 384). Value lane rewards worth 72 / 150 / 308 WP at T2 / T3 / T4; the free lane one reward every 8 weeks on its step, better at each step.</td></tr>
       <tr><td><b>Saved and carried</b></td><td>If favour drops below a lane's step, its rolled reward is saved and resumes when favour climbs back. A climb finishes the reward in progress first. Leftover fill carries over.</td></tr>
       <tr><td><b>The tables</b></td><td>Each faction's own, from its specialization: value lane goods, gold, items or a random pool; second lane recruits of its race, captives and the like. Some entries need a minimum step.</td></tr>
       <tr><td><b>The Embassy's cap</b></td><td>At the T4 cap its 4 workers hold about four factions at the top, with quest favour covering the extra 0.1.</td></tr>

@@ -670,3 +670,5 @@ Questions put to the designer: (1) mods onto foes as rule species? (2) a boss ru
     - **Each lane rolls a reward worth about 8 weeks of its meter,** so with two lanes a faction sends a reward about every 4 weeks: value 72 / 150 / 308 WP, second lane 3 / 7 / 15 / 31 WP.
 
 383. **The second lane counts weeks, not WP.** The designer, verbatim: "for the free lane, dont count WP, instead count weeks." So the second lane (the free lane) rolls its hidden reward from its loot table and its meter fills by weeks on its step, one reward about every 8 weeks (point 382), with no WP price on the reward. Its small decay (0.1 of a worker, point 382) stays as the lane's upkeep (Claude's reading).
+
+384. **The 8 weeks is an average; rewards may vary around it.** The designer, verbatim: "btw the "8 weeks average" is a rough estimate only. you can have it fluctuate, esp. for the more valuable rewards." So a lane's loot table may hold rewards above and below 8 weeks: in the value lane a costlier reward needs more WP and so more weeks; in the free lane each reward carries its own weeks, more for the better ones. The table's weights keep the average near 8 weeks a lane.
