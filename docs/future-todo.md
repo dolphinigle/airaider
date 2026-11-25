@@ -38,6 +38,8 @@ Contextual explanations for Prestige production, Morale/food and workforce bottl
 
 Add factions later; requests could come from named factions and connect to relationships and differing interests. Persistent reputation, competing employers and faction-specific demand/rewards are possible future design questions, not accepted mechanics. V5 requests work without factions. Do not introduce a v5 faction dependency or revive rejected sponsored expeditions/paid burdens through this TODO. Designer's verbatim instruction is in D-0376.
 
+**2026-11-25 (D-1103 point 336), the effect of factions:** "its effect is adding special quests / requests / events. special quest for example can have a special mod that halve all damage, but quadruples damage by a certain non combat skill (eg negotation), and other similarly "weird" mods." So a faction brings its own special quests, requests and events. A special quest may carry a rule-bending mod that changes which skill wins.
+
 **2026-11-23 (D-1103 point 203):** the designer, verbatim: "plas add todo to add factions featuer, done at the same time with relationship after v5 maybe." So factions are built together with relationships (FT-007), probably after v5. On locations, Claude's answer: a faction need not redraw the location art. Its presence can be its banners and marks drawn on a room by code, or a faction-run enemy type (Soldiers, Inquisitors, Cultists, Bandits are faction-like already), so the location rooms stay faction-free. The E-0398 room prompts keep named heraldry out for that reason.
 
 ## FT-007 — Merc relationships
@@ -225,6 +227,8 @@ The designer, verbatim: "(btw, add ideas for events: - enemy at gates: one of th
 - **Enemy at the Gates:** as an event, one of the week's quests becomes a difficult quest. Leaving it undone has a penalty, for example a bad event the next week.
 - It is a case of FT-013's "quests that cause a bad event when ignored", made into an event. With FT-023's forecasts and calendar the player could see it coming and get ready for it.
 
+**2026-11-25 (D-1103 point 336):** "raids on base is already planned for events, marked as special quests that if not done bad things happen (see enemy at the gates)". This is the RimWorld raid in our form.
+
 ## FT-025 — Redo the research screen: more gamey
 
 **Status:** designer note, later · **Reported:** 2026-11-22 (D-1103 point 20)
@@ -334,4 +338,21 @@ The designer, verbatim: "add todo for release: difficulty settings: game is bala
 **Status:** idea, not designed; with factions (FT-006) or the final game · **Reported:** 2026-11-25 (D-1103 point 335)
 
 The designer, verbatim, on what RimWorld has that we lack: "a world map i guess". In RimWorld the world map holds the factions' settlements, biomes and travel by caravan. For airaider, Claude's reading: the week's quests are pins on a map, with distance (travel weeks), regions by danger and biome, faction lands and towns to trade with. The quest board becomes a view of the map. Not designed.
+
+## FT-038 — Memories and the chronicle: one system
+
+**Status:** wanted, not designed; the ledger is cheap, the full system is likely after 1.0 · **Reported:** 2026-11-25 (D-1103 point 336)
+
+The designer, verbatim: "memories is a good idea. putting them into morale is not. a memory ledger for each merc that players can see and reminisnce is probably a good idea and cheap to do. but this will have to tie with relationship." / "yup chronicle should be the SAME SYSTEM as memories. definitely will have to be thought out properly. a full fledged system is its own thing though and likely out of scope for until 1.0? because this requires mercs recalling etc, which is very complicated."
+
+- **The ledger:** each merc's memories (quests won and lost, who fought beside whom, injuries, finds, events), readable by the player. It never feeds Morale.
+- **Tied to relationships** (FT-007): shared memories are what relationships grow from.
+- **The chronicle** is the company's view of the same records, not a second system.
+- **The full system,** with mercs recalling memories in dialogue, is complicated and likely after 1.0.
+
+## FT-039 — An ending
+
+**Status:** wanted; the simple form any time · **Reported:** 2026-11-25 (D-1103 point 336)
+
+The designer, verbatim: "ending with prestige is fine for now. e.g., ending is reach a certain prestige. later scenario will refine this, each scenario can have an ending." So for now the game ends when the company reaches a set Prestige. Later each scenario sets its own ending (FT-017).
 
