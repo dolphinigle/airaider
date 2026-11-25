@@ -360,3 +360,11 @@ The designer, verbatim: "memories is a good idea. putting them into morale is no
 
 The designer, verbatim: "ending with prestige is fine for now. e.g., ending is reach a certain prestige. later scenario will refine this, each scenario can have an ending." So for now the game ends when the company reaches a set Prestige. Later each scenario sets its own ending (FT-017).
 
+## FT-040 — More enemy types: Spirit in the Weak and Resist table
+
+**Status:** wanted · **Reported:** 2026-11-25 (D-1103 point 340)
+
+The designer, verbatim: "need to add more enemies. specifically, rpeviously we only have enemies weak/resist to 5 damage types, with spirit neutral to everything. we need to include spirit int he table. so number of combination grows from 20 to 30 i think".
+
+Today the 20 enemy types with a pair (all but Bandits and Unknown) cover each ordered (Weak, Resist) pair of Physical, Fire, Frost, Storm and Dark exactly once (5 × 4 = 20). Spirit is never Weak or Resist (E-0387, D-1103 point 144). With Spirit in the table there are 6 × 5 = 30 ordered pairs, so 10 new enemy types: Weak to Spirit with each of the 5 other Resists, and Resist to Spirit with each of the 5 other Weaks. Each needs its look, archetype leanings, sprites (FT-034's two versions), a location-type leaning and its own 10 LOCATIONs (E-0398), and a place in the E-0404 host lists. Unknown's dealt pairs (D-0310) may then include Spirit too (point 144 reopens).
+

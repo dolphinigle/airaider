@@ -527,3 +527,6 @@ Questions put to the designer: (1) mods onto foes as rule species? (2) a boss ru
     - **Built in v5 (E-0404):** Sonnet proposed, for each of the 230 LOCATIONs, the other enemy types that fit it as painted (one call each, 4 to 18 others, 10.8 enemy types each with its own). The lists are in `locations.json` as each LOCATION's `enemies`, drafts for the designer's review ([hosts.md](../../experiments/E-0404-location-hosts-which-enemy-types-each-location-allows/hosts.md)).
     - **The deal:** the enemy type, then the location type by its leaning (as before), then evenly one of that type's LOCATIONs that host the enemy type and are not yet on the board (Claude's choice: the one painted for it gets no extra weight).
     - Golden: every seed moves first at week 1 done (one more card rng draw); regenerated.
+
+340. **More enemy types, with Spirit in the Weak and Resist table.** The designer, verbatim: "pls add note: need to add more enemies. specifically, rpeviously we only have enemies weak/resist to 5 damage types, with spirit neutral to everything. we need to include spirit int he table. so number of combination grows from 20 to 30 i think". So: 6 × 5 = 30 ordered pairs against today's 20, so 10 new enemy types (5 Weak to Spirit, 5 Resist to Spirit). Noted as FT-040; this amends point 144's "never Spirit".
+
