@@ -69,10 +69,10 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <p class="lede">The peoples and powers around the company. Each one deals its own special quests, requests and events, and is known for one kind of reward. The starting set is one faction per race, plus a few hostile ones.</p>
   <div class="meta">
     <span class="chip">Status <b>not designed; in v5 with relationships</b></span>
-    <span class="chip">Records <b>FT-006 · D-0376, D-1103 points 203, 334, 336-338, 343 · E-0407</b></span>
+    <span class="chip">Records <b>FT-006 · D-0376, D-1103 points 203, 334, 336-338, 343-355 · E-0407</b></span>
     <span class="chip">Reference <b>rimworld-social-factions-map.md · songs-of-syx-factions-world.md · world-alive-factions-games.md</b></span>
   </div>
-  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#goals">Goals</a><a href="#systems">Systems</a><a href="#system">The faction system</a><a href="#syx">Songs of Syx</a><a href="#alive">Other games</a><a href="#roster">The starting roster</a><a href="#rewards">Rewards</a><a href="#weird">Special quests</a><a href="#standing">Standing</a><a href="#rimworld">RimWorld's factions</a><a href="#bb">Battle Brothers</a><a href="#ties">Ties</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
+  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#effects">Effects</a><a href="#goals">Goals</a><a href="#systems">Systems</a><a href="#system">The faction system</a><a href="#syx">Songs of Syx</a><a href="#alive">Other games</a><a href="#roster">The starting roster</a><a href="#rewards">Rewards</a><a href="#weird">Special quests</a><a href="#standing">Standing</a><a href="#rimworld">RimWorld's factions</a><a href="#bb">Battle Brothers</a><a href="#ties">Ties</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
 </header>
 
 <section id="decided" class="decided">
@@ -91,7 +91,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <ul>
     <li><b>The key goal is world-building:</b> the world feels alive, and the company is not the only one out there.</li>
     <li><b>Goals and systems come first;</b> the specializations and the roster wait.</li>
-    <li><b>Standing scores the Songs of Syx way:</b> no cap, with decay.</li>
+    <li><b>Standing scores the Songs of Syx way:</b> no cap, with decay (point 351: as a good).</li>
   </ul>
   <blockquote>"(2) embassy: ok i think should be changed. instead, it has a WORKER slot that when staffed increases relations with a chosen faction. Song of syx style where the "demand" grows with time so never snowballs (3) world news REQUIRES proper faction system first. e.g., do we want wars between them, them having leaders, etc. make sure this is in the research artifact. (4) rivalries for sure. (5) attention is part of event yea. will be put in event, just put a note in the event artifact."<cite>the designer, 2026-11-25 (D-1103 point 345)</cite></blockquote>
   <ul>
@@ -105,6 +105,75 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <li><b>Leaders are a todo</b> (point 348, FT-042): they need a new kind of unit, the NPC, beside mercs, thralls and captives.</li>
     <li><b>Cut for now:</b> land that changes, strength, a world crisis, a generated past.</li>
     <li><b>Alliances and rivalries are one system;</b> a faction's temper is its <b>leans</b>; the AI writes the factions' flavour text.</li>
+  </ul>
+  <blockquote>"ok agree for faction to faction. not roster firs,t next is designing the system. for example, what are the EFFECTS we want the faction mecahcnic do. pls create the artifact / update it with suggestions. among other things: (1) once you build the embassy, quests can now be labeled with factions. They reward faction relationship, and sometime may damage relationship with another faction. in general, i think you want ALL quests to be labeled with faction, with all quests before you build embassy labeled as the "no faction" faction (you cant gain/lose relations with them, they have no effect, only flavor). same with requests etc also can be faction-coded. EVENTS also can be faction coded. Having good relationship / bad relationship with each factions has CUSTOM benefits each i think, but this is "costly" to maintain because you have to assign a worker to embassy. it should be mathed out so the bonus is proportional to the WP required by the core balancint table. In general, each company can only "lobby" a faction or two (embassy has up to two slots). what do you think?"<cite>the designer, 2026-11-25 (D-1103 point 349)</cite></blockquote>
+  <ul>
+    <li><b>The system's effects come before the roster.</b> Faction-and-faction relations as Claude proposed (one engine, no drift).</li>
+    <li><b>Everything carries a faction:</b> quests, requests and events. Before the Embassy they all belong to the "no faction" faction: flavour only, no standing.</li>
+    <li><b>After the Embassy,</b> a quest raises standing with its faction and sometimes lowers it with another.</li>
+    <li><b>Each faction's good or bad standing has its own benefits,</b> costly because the Embassy takes a worker; the bonus is proportional to that worker's WP in the core balance table.</li>
+    <li><b>The Embassy has up to two slots:</b> a company lobbies one or two factions.</li>
+  </ul>
+  <blockquote>"alternatively, we keep embassy to one slot but allows it to split its relationship across multiple factions. so you can "dive deep" to one faction or have two factions at "friendly""<cite>the designer, 2026-11-25 (D-1103 point 350)</cite></blockquote>
+  <ul>
+    <li><b>The alternative:</b> one slot, its lobbying split, deep on one faction or friendly with two.</li>
+  </ul>
+  <blockquote>"actually i think you can use the same "system" as production buildings by treating faction relationship as "goods" with decay. that way you can just use the exact same mechanic as production, each "tile" you can assign what faction you want to give it to"<cite>the designer, 2026-11-25 (D-1103 point 351)</cite></blockquote>
+  <ul>
+    <li><b>Standing is a good with decay,</b> and the <b>Embassy is a production building:</b> each tile is set to the faction it lobbies. This replaces the slot count of points 349 and 350; the tiles give the choice of deep or wide.</li>
+  </ul>
+  <blockquote>"so that means number of embassy worker should be "infinite" too (maybe cap it at half the factions though)"<cite>the designer, 2026-11-25 (D-1103 point 352)</cite></blockquote>
+  <blockquote>"since this is basically customization (eg you can lobby factoins depending on what your playstyle want), it should have a PENALTY to the effect"<cite>the designer, 2026-11-25 (D-1103 point 353)</cite></blockquote>
+  <ul>
+    <li><b>The Embassy takes workers like a production building,</b> capped at half the factions (4 of the 9 race factions, rounded down).</li>
+    <li><b>Lobbying is customization, so its effect has a penalty:</b> a band's benefit is worth less than the WP it takes to hold. "for example, 10 WP in embassy is equivalent to 8 WP (if penalty is 0.8)" (point 354).</li>
+  </ul>
+  <blockquote>"this gives NEGOTIATION or LEADERSHIP (pick one) its usage, which it lacks right now"<cite>the designer, 2026-11-25 (D-1103 point 355)</cite></blockquote>
+  <ul>
+    <li><b>The Embassy's Job skill is Negotiation</b> (Claude's pick). Today Negotiation has one job, the Market's Trader (one worker at most), and the Warden's "win over" order. Leadership already staffs two Jobs: the Guild Hall's Steward and the Inn's Recruiter. Lobbying a people is a negotiator's work.</li>
+  </ul>
+</section>
+
+<section id="effects">
+  <h2>Effects: what the faction system does <span class="tag">draft</span></h2>
+  <p>The designer's five, then Claude's suggestions. Every effect is one modifier on a flow the game already has (the board, prices, the Inn, captives, the loot table), so each faction's custom benefit is one number to derive, not a new rule.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Effect</th><th>What it does</th><th>Whose</th></tr></thead>
+    <tbody>
+      <tr><td><b>1. Everything carries a faction</b></td><td>Every quest, request and event has a faction label. Before the Embassy it is "no faction": flavour only. Building the Embassy is the click that opens factions (the unlock-by-clicking rule): from then on, labels name real factions.</td><td>the designer</td></tr>
+      <tr><td><b>2. Quests move standing</b></td><td>A faction's quest raises standing with it, and a quest against its rival lowers the rival's. A quest's standing is paid out of its reward, priced at the Embassy's rate (the math below), so a standing quest pays less gold than a plain one. The board then asks: gold, or a friend?</td><td>the designer; the pricing is Claude's</td></tr>
+      <tr><td><b>3. The Embassy makes standing</b></td><td><b>Point 351:</b> standing is a good, and the Embassy is a production building with the exact same mechanics: workers, tiles at one WP each, Effectiveness, tier steps, gold levels, tiles bought with gold, make-until targets ("hold the elves at 40"), Auto. Each tile is set to a faction. All tiles on one faction is "diving deep"; spread across two or three keeps them friendly.</td><td>the designer</td></tr>
+      <tr><td><b>4. Each faction's own benefits and penalties</b></td><td>Good standing pays the faction's specialty: better odds of great captives, its race's recruits at the Inn, its goods cheaper, its research item. Bad standing has its own cost: its goods dearer, its people refuse to join, its events turn against you. Each is one modifier on an existing flow, sized by the math below.</td><td>the designer; the examples are Claude's</td></tr>
+      <tr><td><b>5. Events carry a faction</b></td><td>A faction's long-lasting events (its wars and crises, FT-041) move its quests and its goods. A war between A and B makes B's food dear if B grows food, and adds both sides' war quests.</td><td>the designer</td></tr>
+      <tr><td><b>6. Standing tilts the board</b></td><td>The week's quest deal draws its factions by standing: friends send more work, the hated send little. Each faction's weird-mod special quests appear only from its friendly band up.</td><td>Claude</td></tr>
+      <tr><td><b>7. A faction's goods</b></td><td>From its leans, each faction makes some goods and wants others. Standing, and its events, move those goods' prices at the Market. This is what gives "B is a food producer" its effect.</td><td>Claude</td></tr>
+      <tr><td><b>8. Its people</b></td><td>A faction is its race's people. Taking its people captive, or selling them, costs standing with it, and freeing them gains standing. A merc's own faction shows on their card, ready for relationships.</td><td>Claude</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>The math: standing priced like a good <span class="tag">draft</span></h3>
+  <p>With standing a good (point 351), the math is the production math the game already has. Each piece reuses an existing rule.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Piece</th><th>Rule</th><th>Existing rule it reuses</th></tr></thead>
+    <tbody>
+      <tr><td><b>Make</b></td><td>One WP of a worker's work fills one tile and makes standing for that tile's faction, times the Embassy's Effectiveness.</td><td>Tiles (D-0549), Effectiveness</td></tr>
+      <tr><td><b>Decay</b></td><td>Each week a share of each faction's standing is lost. The stock settles where the week's making equals its decay. Standing's own rate is set by the math: faster than goods, so a good name needs upkeep.</td><td>Goods decay (D-0790)</td></tr>
+      <tr><td><b>Below 0</b></td><td>A negative standing is a stock below 0 that recovers toward 0 by the same share each week. Embassy tiles set to that faction fill it back up.</td><td>New: goods never go below 0, and a gold debt never decays</td></tr>
+      <tr><td><b>Price</b></td><td>A standing point is worth the WP it took to make, like any good. The key table prices the worker: Lv 9 6.7 WP a week, Lv 14 14.4, Lv 19 29.8.</td><td>Goods' WP worth, the key table</td></tr>
+      <tr><td><b>Bands</b></td><td>A band's threshold is the stock that a set share of the company's work holds against decay. It rises with the week along the key table's Merc WP, so it never snowballs (point 345).</td><td>The key table</td></tr>
+      <tr><td><b>Benefit</b></td><td>A band's custom benefit is worth the WP a week it takes to hold that band (its decay at the threshold) × the customization penalty factor (points 353, 354). The designer's example: "10 WP in embassy is equivalent to 8 WP (if penalty is 0.8)". Each benefit (a price cut, better odds) is sized to that. <b>The factor is the designer's number;</b> 0.8 is the working value, so a lobbied band pays back 80% of its upkeep in its faction's speciality: the price of choosing your playstyle.</td><td>Derived from the decay; the penalty is the designer's</td></tr>
+      <tr><td><b>Workers</b></td><td>Like any production building, with no fixed slot count; at most half the factions (point 352).</td><td>Jobs</td></tr>
+      <tr><td><b>Quests</b></td><td>A quest's standing is a good in its reward, priced in WP like the other goods it pays, so it is never free. The rival's loss is a share of the same points.</td><td>The quest's reward budget</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>What Claude thinks</h3>
+  <ul>
+    <li><b>"No faction" before the Embassy is right.</b> The early game stays simple, and the Embassy becomes the click that opens a whole system.</li>
+    <li><b>Standing as a good is the best of the three</b> (point 351). It needs no new building rules, and the deep-or-wide pick falls out of the tiles. With rivals, the pick has a cost: lobbying A while doing B's quests fights itself.</li>
+    <li><b>The one new rule is a stock below 0.</b> Goods cannot go negative today, and a gold debt does not decay. A hated faction's standing needs both.</li>
+    <li><b>The risk is free standing from quests.</b> If quests pay standing on top of their reward, a player holds every faction friendly without the Embassy, and the worker is pointless. Paying standing out of the reward fixes it.</li>
+    <li><b>The second risk is nine custom benefits to balance.</b> Each one stays a single modifier on an existing flow, sized by one rule (worth the WP of holding its band), so they are derived, not tuned one by one.</li>
   </ul>
 </section>
 
@@ -129,7 +198,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <p>Each system is built on an engine piece the game already has. The designer's picks are tagged.</p>
   <div class="grid">
     <div class="card"><b>1. Standing: no cap, fading</b><span>One number for each faction. Deeds add to it or take from it with no cap. Each week it moves back toward 0 by a share of itself. Above 0 that is <i>decay</i>; below 0 it is <i>recovery</i>. A share fade is the Songs of Syx brake: steady work levels off where the week's gain equals the week's fade, so loyal service holds a high standing without a ceiling. The bands (hostile to allied) are thresholds read on the number. Goals 2 and 4.</span></div>
-    <div class="card"><b>2. The Embassy <span class="tag ok">designer</span></b><span>A building with a worker slot. Staffed, it raises standing each week with one faction the player picks. Songs of Syx style, what that faction demands grows with time: a week's gain is the work divided by the demand, so the same envoy buys less as the weeks go by and standing never snowballs (Claude's reading). The demand is the Songs of Syx expectations, which grow with the city. Name to be decided.</span></div>
+    <div class="card"><b>2. The Embassy <span class="tag ok">designer</span></b><span>A production building whose good is standing (point 351). Its workers (Negotiation, point 355; at most half the factions, point 352) work tiles, and each tile is set to the faction it lobbies. Like every good, standing decays each week by a share of the stock (D-0790's Songs of Syx decay). The demand that grows with time (point 345) is the band thresholds rising along the key table, so the same stock means less as the weeks go by (Claude's reading). Name to be decided.</span></div>
     <div class="card"><b>3. World news <span class="tag">after the faction system</span></b><span>A "Word from abroad" part of the weekly report, a few lines on what the factions did; the facts are chips and the AI writes only the flavour. It is the window that makes the world visible, but it can only report what the faction system makes happen, so it waits for <a href="#system">The faction system</a>.</span></div>
     <div class="card"><b>4. Rivalries <span class="tag ok">designer</span></b><span>Each faction has one or two rivals (data). Work for one costs standing with its rivals. Goal 3.</span></div>
     <div class="card"><b>Attention <span class="tag">moved to events</span></b><span>Raids and demands that grow with the company's Prestige (the Songs of Syx raider ladder) are part of events; noted on the Events page. Goal 2.</span></div>
@@ -311,7 +380,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <ul>
     <li><b>Now:</b> are the five goals right, and is anything missing?</li>
     <li><b>Now:</b> is a weekly fade by a share of the standing your "no caps but with decay"? The alternative is each deed fading on its own, like RimWorld's memories; summed, the two come out the same.</li>
-    <li><b>Now:</b> is Claude's answer on the relation mechanic right (one engine, three kinds of relation with their own inputs)?</li>
+    <li><b>Now:</b> the Effects: anything to add or cut, and is paying a quest's standing out of its reward right?</li>
+    <li><b>Now:</b> the customization penalty factor (0.8, the designer's example, as the working value).</li>
     <li>Are the specializations above right, and is each faction's one specialty enough, or does each have a main and a side one?</li>
     <li>Do factions fight each other on their own (moving borders, wars as events), or only through the company's choices?</li>
     <li>Is there a title ladder per faction (like the Empire's), or does the company's Prestige stay the only ladder?</li>
@@ -329,6 +399,9 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <li><span class="d">2026-11-25</span>Goals and systems drafted (point 343, E-0407): the world lives without you, notices you, your work picks sides, ties need keeping, each people is its own; standing uncapped and fading, the Embassy, world news, faction states, rivalries, attention.</li>
     <li><span class="d">2026-11-25</span>The designer (point 345): the Embassy has a worker and a demand that grows with time; world news waits for the faction system; rivalries in; attention moves to events.</li>
     <li><span class="d">2026-11-25</span>The designer (point 347): leaders, land, strength, a world crisis and a past cut; alliances are the other side of rivalries; temper becomes leans; the AI writes the factions' flavour.</li>
+    <li><span class="d">2026-11-25</span>The designer (point 349): everything carries a faction ("no faction" before the Embassy), quests move standing, custom benefits worth the Embassy worker's WP, two slots. Effects section drafted.</li>
+    <li><span class="d">2026-11-25</span>The designer (points 350, 351): standing is a good with decay, made by the Embassy as a production building, each tile set to a faction.</li>
+    <li><span class="d">2026-11-25</span>The designer (points 352, 353): Embassy workers capped at half the factions; lobbying is customization, so its effect has a penalty (×0.8 working value, point 354); the Embassy's Job is Negotiation (point 355).</li>
   </ul>
 </section>
 
