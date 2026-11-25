@@ -438,6 +438,12 @@ The designer, after the compact that followed D-1102, verbatim: "compacted. real
 
 317. **A quest's pay follows its hazards.** The designer, verbatim: "medium/hard quests that have hazard checks should reward more." then "or alternatively reduce when it DOESNT hav eit". R101 prices a hazard at h × a normal fight's budget and R100 a fight at N × Y × T, so a quest's threat in fight-length units is W = its fights' T + hazards × h × T_normal; its reward budget is × W ÷ W's mean over its difficulty's dealt fights and checks (`hazardPay`, quest/board.ts). The average quest of each difficulty pays as before (paper and economy unmoved: the quick bench reads the same rungs; the golden replay unchanged), a quest with more hazards more (hard 0.89-1.13×, medium 0.92 or 1.08×), easy untouched. Claude's reading, flagged to the designer: W counts the fights too, so a three-fight hard now pays more than a two-fight one (its extra fight is extra threat on the same derivation).
 
+318. **Research names a recipe's material.** The designer, verbatim: "for recipe unlocks in research needs to say its material." So a research or upgrade that unlocks a recipe says the goods it uses (to build).
+
+319. **Seeds only where a good grows from its own stock.** The designer, verbatim: "remove these \"seeds\" for building materials, such as hide requiring hde and fish requiring fish. that design is obsolete." then "only have them if it makes sense". So a gathered good's yield upgrade costs some of that good only for the crops and the mushrooms' spawn (`P.base.seedGoods`: grain, fruit, flowers, mushrooms); hides, fish, stone, iron ore, coal, gems, sand, clay and fertilizer no longer take one (was every gathered good of tier 2 and up, D-0305, D-0644). The suite and the golden replay pass unchanged (no seeded upgrade of those goods in the replay's 60 weeks); no bench (a price taken away).
+
+320. **The highest-skill raise: proposed on the Inventory System page first.** The designer, verbatim: "higher skill star: go ahead and do it but start with the artifact and propose its location" (FT-035). So the item is drafted on the Inventory System page with its place on the loot table before any code.
+
 ## Claude's proposal (point 3; awaiting the designer's rulings)
 
 Problem now: a foe is a name on its family's one sprite, every foe in a fight alike, the battle mods quest-wide and invisible; an attack has up to 5 mods, most +10% and unfelt, emoji icons; a normal fight about 14 s of fight time, about 21 s watched at 1x (a held beat on every hit).

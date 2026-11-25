@@ -253,10 +253,10 @@ export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
       // D-0978: the Arsenal's item unlocks cost gold and goods only, never Prestige ("no prestige cost, just gold and goods")
       // D-1068: the Kin notices are cosmetic: no Prestige
       const cost = priced(c.other![nt - 1]!, nt, 1, /^special:portions\d$/.test(n.id) || building === P.items.building || KIN_NODES.includes(n.id) ? 0 : held(nt));
-      // D-0305, D-0308: a raw gatherable's yield upgrade costs some of that good (a seed); recipes and starting goods do not.
-      // D-0644: nor a tier-1 good (P.base.seedFromTier): the opening's first source of a basic good never costs that good
+      // D-0305, D-0308: a gathered good's yield upgrade costs some of that good (a seed); recipes and starting goods do not.
+      // D-1103 point 319: only a good grown from its own stock (P.base.seedGoods: the crops, the mushrooms' spawn)
       const src = n.good ? GOODS[n.good]?.sources.find(x => x.building === building) : undefined;
-      if (src && src.gathered && src.recipes.length === 0 && (GOODS[n.good!]?.tier ?? 1) >= P.base.seedFromTier) cost.seed = { good: n.good!, units: P.base.seedUnits };
+      if (src && src.gathered && src.recipes.length === 0 && P.base.seedGoods.includes(n.good!)) cost.seed = { good: n.good!, units: P.base.seedUnits };
       return cost;
     }
   }

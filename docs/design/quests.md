@@ -142,7 +142,7 @@ The card shows, before the pick (D-0305, D-0310):
 - **A bought ticket costs more than its expected sale,** so buying and selling never loops gold. Sketch: buy at 2 × value (D-0300, D-0305).
 - **Market toggles:** linen T2, iron tools T3, glassware T4 (D-0300).
 - **What sells for gold** (D-0300, D-0301, D-0304; NOW build notes): relics, captives (priced by their best BASE skill), thralls (by level), identified (unforged) Materials, and captive and material Unknowns at their value from their leans (D-0428, D-0472 item 5; [balance.md](balance.md)). Captives (in the pens, met, and captive Unknowns) sell only once the Captive Market stands (D-1068). Goods, currency, mercs and recruit Strangers never sell. A Captive buyer at the Contracts Office pays above that floor ([requests.md](requests.md)).
-- **Goods bought here also seed production:** a raw gatherable's yield upgrade of a tier-2 or higher good costs some of that good, from a quest drop or the Market (D-0305; tier-1 goods take no seed, D-0644). Detail: [base.md](base.md).
+- **Goods bought here also seed production:** a crop's yield upgrade (grain, fruit, flowers, mushrooms) costs some of that good, from a quest drop or the Market (D-0305; D-1103 point 319 kept seeds only where a good grows from its own stock). Detail: [base.md](base.md).
 
 ## Not in v5
 

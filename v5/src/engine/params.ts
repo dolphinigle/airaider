@@ -270,8 +270,11 @@ export const P = {
     extraRoomGrowth: 2,
     thrallHousing: 0.5,      // D-0810, D-0813, D-0843 (was 0.75, D-0816): a thrall takes this much of the overall manpower limit (a merc 1), so a Thrall master and his four thralls take three; captives in the pens take none
     targetStepWp: 40,        // D-0324 (Claude's reading): the listed "make until" choice raises a target by 40 WP of the good (40 wood, 10 iron)
-    seedUnits: 3,            // balance.md: a raw gatherable's yield upgrade costs 3 units of that good (D-0305, D-0308)
-    seedFromTier: 2,         // D-0644 (designer: "water building should not require water to build i think. its a weird starting game wall"): only a good of this tier or above takes a seed, so a tier-1 raw good (water, flax), the opening's basics, never costs itself to start (from tier 2 the seed is a mid-game price, its shortfall paid in gold)
+    seedUnits: 3,            // balance.md: a seeded yield upgrade costs 3 units of that good (D-0305, D-0308)
+    // D-1103 point 319 (the designer: "remove these \"seeds\" for building materials, such as hide requiring hde and fish requiring fish. that
+    // design is obsolete." / "only have them if it makes sense"): only a good grown from its own stock takes a seed: the Farm's crops and the
+    // mushrooms' spawn; hides, fish, stone, ore, coal, gems, sand, clay and fertilizer no longer do (was every gathered good of tier 2 and up, D-0644)
+    seedGoods: ['grain', 'fruit', 'flowers', 'mushrooms'] as string[],
     // balance.md: a building's Build node tier is its intro tier: the tier of its starting good by default (need, Prestige and
     // quest buildings 1); these are the stated exceptions.
     buildTier: {
