@@ -182,6 +182,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <blockquote>"(2) that placeholder is fine. (3) event rework is ON A DIFFERNT STAGE OF DESIGN THIS ISNT IT????? stop asking about this. (4) merc having origin faction is a good flavorful idea, and the faction can include the factionless."<cite>the designer, 2026-11-26 (D-1103 point 425)</cite></blockquote>
     <blockquote>"loot table: pls design and propose"<cite>the designer, 2026-11-26 (D-1103 point 426)</cite></blockquote>
     <blockquote>"do derive it as much as possible from the faction table"<cite>the designer, 2026-11-26 (D-1103 point 427)</cite></blockquote>
+    <blockquote>"loot lean should weight more for this, i suggest 5. for goods too. free lane unit star is too high if guaranteed??? 20 is good. 80 is good.. 320 should be 3.5 or 4. 1000 should be 4* or 4.5*. we want 5* to be VERY RARE not this "always in 1000"?????????????"<cite>the designer, 2026-11-26 (D-1103 point 428)</cite></blockquote>
   </details>
 </section>
 
@@ -342,7 +343,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <tbody>
       <tr><td><b>Race</b></td><td>Every recruit and captive ticket it deals is of its race (point 377): the Orc Horde's are orcs.</td></tr>
       <tr><td><b>Skills</b> (the item lean)</td><td>Two rows of its own: <b>Raise a skill</b> and <b>Skill XP</b> in their specific form, the skill one of its skills, at the general rows' cells, each weighing 3 (<code>leanMult</code>). The specific forms leave the general table (points 397, 399), so only a faction deals them.</td></tr>
-      <tr><td><b>Loot lean</b></td><td>Its row weighs 3, as a War Room lean does. Gold, not a row, leans its chance as a weight of 3 against the rest: medium's 40% becomes 67%. Items: every item row weighs 3. XP items: the Skill XP row, every form. None: nothing.</td></tr>
+      <tr><td><b>Loot lean</b></td><td>Its row weighs 3, as a War Room lean does; <b>Items and Goods weigh 5</b> (point 428). Gold, not a row, leans its chance as a weight of 3 against the rest: medium's 40% becomes 67%. Items: every item row weighs 5. XP items: the Skill XP row, every form. None: nothing.</td></tr>
       <tr><td><b>Favoured goods</b></td><td>A goods draw picks among the tier's goods with its goods weighing 3 (the favours' rule, point 401).</td></tr>
       <tr><td><b>T5 blueprint</b></td><td>Its one-time row at 1000 (below).</td></tr>
     </tbody>
@@ -368,13 +369,13 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <div class="scroll"><table>
     <thead><tr><th>Step</th><th>The unit's star</th><th>Weeks</th></tr></thead>
     <tbody>
-      <tr><td><b>20</b> (T1 row, Lv 6)</td><td>2★, or 2½★ one time in 4</td><td rowspan="3">7 weeks for the step's star, 11 for the half star above: 8 on average, the better one slower (point 384)</td></tr>
-      <tr><td><b>80</b> (T2 row, Lv 11)</td><td>3★, or 3½★ one time in 4</td></tr>
-      <tr><td><b>320</b> (T3 row, Lv 16)</td><td>4★, or 4½★ one time in 4</td></tr>
-      <tr><td><b>1000</b> (T4 row, Lv 21)</td><td>5★</td><td>8 weeks</td></tr>
+      <tr><td><b>20</b></td><td>2★, or 2½★ one time in 4</td><td rowspan="4">7 weeks for the lower star, 11 for the half star above: 8 on average, the better one slower (point 384)</td></tr>
+      <tr><td><b>80</b></td><td>3★, or 3½★ one time in 4</td></tr>
+      <tr><td><b>320</b></td><td>3½★, or 4★ one time in 4</td></tr>
+      <tr><td><b>1000</b></td><td>4★, or 4½★ one time in 4</td></tr>
     </tbody>
   </table></div>
-  <p>The star is each step's tier row's star (Lv 6 / 11 / 16 / 21: 2★ to 5★). A unit is a recruit or a captive ticket of its race, recruits weighing 2 and captives 1 (the designer's "captives half of the recruits"), its loot lean weighing 3; with no pens, always a recruit.</p>
+  <p>The designer's stars (point 428): <b>5★ stays very rare</b>, so the free lane never deals one; the top step tops out at 4½★. A unit is a recruit or a captive ticket of its race, recruits weighing 2 and captives 1 (the designer's "captives half of the recruits"), its loot lean weighing 3; with no pens, always a recruit.</p>
   <div class="scroll"><table id="laneFree"></table></div>
   <div class="scroll"><table>
     <thead><tr><th>One-time row</th><th>When</th><th>Chance</th></tr></thead>
@@ -384,7 +385,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     </tbody>
   </table></div>
   <p class="note">Both blueprints sit in the free lane only: it opens at 20, before the value lane's 40, and its 1000 step is the T5 step. Percentages stay out: no +Effectiveness, cheaper prices or slower decay (point 358).</p>
-  <p class="note"><b>Worth a look:</b> the Items and Goods leans are faint at 40, since items sit at Rare and up (medium deals Rare 10% of the time) and goods share Common with few rows: the Eastern Empire's items 4.0% against 2.3% with no lean, the Southern Isles' goods 34% against 28%. Both read clearly from 160 on.</p>
+  <p class="note"><b>Worth a look:</b> the Items and Goods leans are faint at 40, since items sit at Rare and up (medium deals Rare 10% of the time) and goods share Common with few rows: the Eastern Empire's items 4.0% against 2.3% with no lean, the Southern Isles' goods 34% against 28%. With Items and Goods at 5 (point 428), from 160 the Empire's items are 20% against 10% with no lean, and 28% against 14% at 640. At 40 they are still 5.2% against 3.4%: medium odds deal Rare or better on only 11% of draws, and a row's weight cannot raise that.</p>
 </section>
 
 <section id="elsewhere">
@@ -597,7 +598,7 @@ document.getElementById('rosterCoverage').innerHTML = `<thead><tr><th>Check</th>
 </script>
 <script>
 // D-1103 points 426-427: each faction's loot table from its roster row. LANE: tools/faction-lane-odds.ts, the first draw's % by loot lean and value step
-const LANE = {"Recruit ticket":{"40":[40,21.4,19.9,0.5,4.2,2.1,0.8,5,4.3,1.5],"160":[25,19.9,23.2,0.6,5.5,2.5,3.8,7,5.3,7.1],"640":[10,22.1,27.5,0.7,6.7,3,6,7.7,5.9,10.3]},"Gold":{"40":[66.7,15.7,0.6,0.4,3.9,2.6,0.6,4.2,4,1.1],"160":[50,17.6,0.7,0.6,5.7,3.3,3.5,6.5,5.6,6.6],"640":[25,24.5,1,0.9,8.6,4.7,6.9,9,7.7,11.7]},"Items":{"40":[40,28.3,1,0.7,6.8,4.6,0.7,7,6.9,4],"160":[25,26.4,1,0.8,7.2,4.4,3.2,7.6,7.2,17.2],"640":[10,29.4,1.1,0.9,8.5,5.1,4.9,8.5,8,23.7]},"Goods":{"40":[40,33.9,0.6,0.6,5.5,2.8,1.1,7.6,5.6,2.3],"160":[25,33.4,0.7,0.8,6.9,3.1,5.3,8.6,6.6,9.7],"640":[10,37.1,0.8,0.9,8.4,3.7,8.3,9.5,7.3,14.1]},"none":{"40":[40,28.3,1,0.8,7.1,4.7,1.1,7.6,7.2,2.3],"160":[25,26.4,1.1,0.9,8.6,4.9,5.3,9.7,8.3,9.7],"640":[10,29.4,1.2,1.1,10.3,5.7,8.3,10.8,9.3,14.1]},"Lootbox":{"40":[40,21.7,0.5,0.5,4.4,20.8,0.9,5.2,4.4,1.8],"160":[25,20.1,0.6,0.6,5.7,24.1,3.9,7.1,5.5,7.4],"640":[10,22.4,0.7,0.8,6.9,28.5,6.2,7.9,6.1,10.5]},"XP items":{"40":[40,26.7,0.9,0.5,4.8,3.9,0.9,5.6,14.8,1.9],"160":[25,24.6,0.9,0.7,6.3,4.1,4.5,7.7,18,8.4],"640":[10,27.4,1.1,0.8,7.8,4.8,7.4,8.5,19.9,12.5]},"Material ticket":{"40":[40,26.7,0.9,0.5,14.8,3.9,0.9,5.6,4.9,1.8],"160":[25,24.6,0.9,0.7,19.1,4.1,4.2,7.6,6,7.9],"640":[10,27.4,1,0.8,23.1,4.7,6.6,8.4,6.6,11.3]},"Captive ticket":{"40":[40,26.3,0.8,13.1,4.2,3.7,0.8,5.1,4.3,1.5],"160":[25,24.2,0.8,17.2,5.5,3.9,3.8,7,5.3,7.2],"640":[10,26.9,1,20.8,6.7,4.5,6,7.7,5.9,10.3]}};
+const LANE = {"Recruit ticket":{"40":[40,21.4,19.9,0.5,4.2,2.1,0.8,5,4.3,1.5],"160":[25,19.9,23.2,0.6,5.5,2.5,3.8,7,5.3,7.1],"640":[10,22.1,27.5,0.7,6.7,3,6,7.7,5.9,10.3]},"Gold":{"40":[66.7,15.7,0.6,0.4,3.9,2.6,0.6,4.2,4,1.1],"160":[50,17.6,0.7,0.6,5.7,3.3,3.5,6.5,5.6,6.6],"640":[25,24.5,1,0.9,8.6,4.7,6.9,9,7.7,11.7]},"Items":{"40":[40,28.3,1,0.7,6.6,4.5,0.5,6.8,6.8,4.7],"160":[25,26.4,0.9,0.7,6.7,4.3,2.3,6.8,6.7,20.1],"640":[10,29.4,1.1,0.8,7.7,4.8,3.5,7.5,7.5,27.7]},"Goods":{"40":[40,36.2,0.5,0.5,4.8,2.2,1.1,7.6,4.9,2.3],"160":[25,36.6,0.6,0.7,6,2.5,5.3,7.9,5.7,9.7],"640":[10,40.7,0.7,0.8,7.4,3.1,8.3,8.8,6.3,14.1]},"none":{"40":[40,28.3,1,0.8,7.1,4.7,1.1,7.6,7.2,2.3],"160":[25,26.4,1.1,0.9,8.6,4.9,5.3,9.7,8.3,9.7],"640":[10,29.4,1.2,1.1,10.3,5.7,8.3,10.8,9.3,14.1]},"Lootbox":{"40":[40,21.7,0.5,0.5,4.4,20.8,0.9,5.2,4.4,1.8],"160":[25,20.1,0.6,0.6,5.7,24.1,3.9,7.1,5.5,7.4],"640":[10,22.4,0.7,0.8,6.9,28.5,6.2,7.9,6.1,10.5]},"XP items":{"40":[40,26.7,0.9,0.5,4.8,3.9,0.9,5.6,14.8,1.9],"160":[25,24.6,0.9,0.7,6.3,4.1,4.5,7.7,18,8.4],"640":[10,27.4,1.1,0.8,7.8,4.8,7.4,8.5,19.9,12.5]},"Material ticket":{"40":[40,26.7,0.9,0.5,14.8,3.9,0.9,5.6,4.9,1.8],"160":[25,24.6,0.9,0.7,19.1,4.1,4.2,7.6,6,7.9],"640":[10,27.4,1,0.8,23.1,4.7,6.6,8.4,6.6,11.3]},"Captive ticket":{"40":[40,26.3,0.8,13.1,4.2,3.7,0.8,5.1,4.3,1.5],"160":[25,24.2,0.8,17.2,5.5,3.9,3.8,7,5.3,7.2],"640":[10,26.9,1,20.8,6.7,4.5,6,7.7,5.9,10.3]}};
 const LANE_COLS = ['Gold', 'Goods', 'Recruit', 'Captive', 'Material ticket', 'Lootbox', 'Its raise', 'Its Skill XP', 'Other Skill XP', 'Other items'];
 const LEAN_COL = { Gold: [0], Goods: [1], 'Recruit ticket': [2], 'Captive ticket': [3], 'Material ticket': [4], Lootbox: [5], 'XP items': [7, 8], Items: [6, 9] };
 const STEP_INFO = { 40: 'T2, medium odds, 720 gold', 160: 'T3, hard odds, 1,496 gold', 640: 'T4, nightmare odds, 3,080 gold' };
@@ -657,7 +658,7 @@ document.getElementById('laneFree').innerHTML = `<thead><tr><th>Faction</th><th>
   <h2>Open questions</h2>
   <ul>
     <li><b>The system is designed</b> (points 342-410), <b>faction quests too</b> (points 396-408: favours, the faction-or-not roll, weird mods), and <b>the roster is accepted</b> (points 409-424, <a href="#roster">the roster</a>). Favoured goods stay temporary until the goods reshuffle.</li>
-    <li><b>Each faction's loot table:</b> <a href="#loottables">Claude's proposal</a>, derived from the roster row (points 426-427), for the designer's review. After it, the engine build.</li>
+    <li><b>Each faction's loot table:</b> <a href="#loottables">Claude's proposal</a>, derived from the roster row (points 426-428), for the designer's review. After it, the engine build.</li>
     <li><b>The tiny decay from 10:</b> 1 favour a week (point 425).</li>
     <li><b>A merc's origin faction:</b> flavour on the merc's card, one of the nine or factionless (point 425).</li>
   </ul>
