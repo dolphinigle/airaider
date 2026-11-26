@@ -75,12 +75,13 @@ r = [('The Inn Opens', H, '3★', 'none', 'gives two recruit tickets', ''),
      ('The Warehouse Opens', H, '3★', 'none', 'gives one Uncommon consumable', ''),
      ('The Embassy Opens', H, '3★', 'none', 'gives +10 favour with the faction of the race your mercs are most of (a random one on a tie)', 'new')]
 G.append(('keys', 'Milestones (once a game)', 'v5\'s three, plus the Embassy (point 478).', r, 'reviewed'))
-r = [('Raiders Sighted', H, '3★', '2 weeks', 'deals the raid, a special quest due in 2 weeks; the raider is a faction in debt, or bandits', 'new'),
-     ('Raid Beaten', N, '3★', 'none', 'the next raid comes a step harder', 'new'),
-     ('Raided', H, '3★', 'none', 'the raid left or lost: gold taken; gives everyone the "Raided" moodlet', 'new')]
-r = [('Escape Attempt', H, '3★', R1, 'a captive or thrall breaks out: deals a special quest to catch them, due in 1 week; left or lost, they are gone. Only while the company holds captives or thralls', 'new')]
-G.append(('cells', 'Captives and thralls', 'Accepted with the escape attempt only (point 479; the ransom offer is out). It is the one event that can cost a unit, through its special quest: an exception to "no unit lost to an event", for the designer to confirm.', r, 'reviewed'))
-G.append(('raids', 'Raids and special quests', 'To go through later, one category at a time (point 478).', r, 'later'))
+r = [('Raiders Sighted', H, '3★', 'the card is the warning', 'deals the raid: a threat card due in 2 weeks. Bandits, on the raid clock (from about week 10, every 6-8 weeks)', 'new'),
+     ('Debt Collectors', H, '3★', 'the card is the warning', 'a faction in debt takes the raid\'s turn: the same threat card, half the time with that faction\'s weird mod', 'new'),
+     ('Raided', H, '3★', 'none', 'the raid left or lost: gold taken; gives everyone the "Raided" moodlet', 'new'),
+     ('Raid Beaten', '—', '—', '—', 'cut (point 485): its only effect was the ladder; a win writes its memory like any quest', 'cut')]
+G.append(('raids', 'Threats (raids)', 'Threats are special quests with a consequence: raids, a debtor\'s raid and the escape attempt, nothing else (points 481-485). An extra card on the board, one per live threat; answering one is the week\'s one send. Its level comes from Prestige, as every quest\'s; the ladder is cut. The card\'s details are in review.', r, 'reviewed'))
+r = [('Escape Attempt', H, '3★', R1, 'a captive or thrall breaks out: deals a threat card to catch them, due in 1 week; left or lost, they are gone. Only while the company holds captives or thralls', 'new')]
+G.append(('cells', 'Captives and thralls', 'Accepted with the escape attempt only (point 479; the ransom offer is out). Its threat is the one event that can cost a unit, accepted (point 482).', r, 'reviewed'))
 r = []
 for s, w in [('War', 'combat quests'), ('Military Alliance', 'combat quests'), ('Trade War', 'goods and relic requests'), ('Trade Alliance', 'goods and relic requests'), ('Cold War', 'loans and captive sales'), ('Intelligence Alliance', 'loans and captive sales')]:
     r.append((f'{s} between A and B', H, '3★', '3 weeks', f'condition: {s}, 10 weeks: +0.5 of the two factions\' work a week ({w})', 'new'))
