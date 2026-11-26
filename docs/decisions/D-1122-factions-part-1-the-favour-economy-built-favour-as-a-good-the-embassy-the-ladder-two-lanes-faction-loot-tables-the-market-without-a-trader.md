@@ -93,3 +93,11 @@ Embassy (Quest and other) ●○○○ · work 0.93: base 0.93 × effectiveness 
 ```
 
 From the golden tests (test/factions.test.ts), the free lane held at 20 on seed 5: the Elf search blueprint in week 12, a 2½★ elf recruit Unknown in week 23 (10½ weeks), the next in week 33 (the half week left over carried).
+
+## Coordinator's fix after the build
+
+- **Point 399 applied:** the faction-only rows now sit half a rarity tier lower than their old general-table cells, as the designer ruled and the loot catalogue shows. The specific raise is 2½★ Rare up to 5★ Legendary+; the specific Skill XP is Uncommon at every star. The build had kept the old cells.
+- **Tests updated:** `battle-items` (Nature XP 3★ now reads Uncommon) and `factions` (seed 5's week-16 gift is now the faction's own Ranged XP).
+- **Stale page data:** the Factions page's value-lane odds (`tools/faction-lane-odds.ts` output) predate this. They are to be re-run in the final paper balance pass.
+- **Kept:** the Market still deals goods one tier above its own (the agent's open question 2), the old offset.
+- **Open:** the auto-player's Embassy habit stays weak (open question 3). This is noted for the balance pass; it is not a game rule.

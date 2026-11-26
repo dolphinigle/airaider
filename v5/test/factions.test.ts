@@ -92,7 +92,7 @@ describe('the value lane (points 375, 381-382, 427)', () => {
     const gifts = lines.filter(l => l.includes('sends a gift'));
     expect(gifts).toEqual([
       'week 8: Elven Woods sends a gift (favour 40): 678 gold.',
-      'week 16: Elven Woods sends a gift (favour 40): a 1½★ lootbox (Uncommon) + 1 gold.',
+      'week 16: Elven Woods sends a gift (favour 40): Ranged XP 2★ (Uncommon) + 178 gold.', // point 399: its own Skill XP at Uncommon
     ]);
     const v = s.factions!.lanes.woods!.value.cur!;
     expect(v.step).toBe(40);

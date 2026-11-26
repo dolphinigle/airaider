@@ -1089,11 +1089,12 @@ innRows: [
     // D-1122: Claude's placeholder, no formula (point 425 "merc having origin faction"): a merc's origin is its race's faction, or the
     // factionless this share of the time (a flavour line on the merc's card)
     factionless: 0.2,
-    // D-1103 points 397, 399, 427: the two rows only a faction deals, the specific Raise a skill and the specific Skill XP of its skills, at
-    // the cells they held in the general table (P.loot.rows; the page's tools/faction-lane-odds.ts reads them there), each weighing leanWeight
+    // D-1103 points 397, 399, 427: the two rows only a faction deals, the specific Raise a skill and the specific Skill XP of its skills, each
+    // weighing leanWeight. Point 399: both half a rarity tier lower than their old general-table cells (the loot catalogue: the raise
+    // 2½★ Rare .. 5★ Legendary+; the Skill XP Uncommon at every star)
     lootRows: [
-      { row: 'itsRaise', price: 1, weight: 5, unlock: 'always', cells: { 5: ['item:raise:specific:2.5'], 6: ['item:raise:specific:3'], 7: ['item:raise:specific:3.5'], 8: ['item:raise:specific:4'], 9: ['item:raise:specific:4.5'], 10: ['item:raise:specific:5'] } },
-      { row: 'itsXp', price: 1, weight: 5, unlock: 'always', cells: { 3: ['item:skillXp:specific'], 4: ['item:skillXp:specific'] } },
+      { row: 'itsRaise', price: 1, weight: 5, unlock: 'always', cells: { 4: ['item:raise:specific:2.5'], 5: ['item:raise:specific:3'], 6: ['item:raise:specific:3.5'], 7: ['item:raise:specific:4'], 8: ['item:raise:specific:4.5'], 9: ['item:raise:specific:5'] } },
+      { row: 'itsXp', price: 1, weight: 5, unlock: 'always', cells: { 2: ['item:skillXp:specific'] } },
     ] as { row: string; price: number; weight: number; unlock: 'always' | 'goods' | 'prison' | 'forge'; cells: Record<number, string[]> }[],
   },
 

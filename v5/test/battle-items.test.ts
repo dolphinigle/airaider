@@ -342,7 +342,7 @@ describe('D-1097, D-1098: consumable values by level and the rarity scale', () =
     expect([1, 2.5, 5].map(star => itemGold({ kind: 'heal', star }))).toEqual([20, 124, 2627]); // D-1112, D-1113: a potion's value is its star's injury fee
     expect(itemGold({ kind: 'raise', form: 'specific', star: 2.5, skill: 'Nature' })).toBe(273); // Lv 11 (point 25)
     expect(itemGold({ kind: 'raise', form: 'generic', star: 5 })).toBe(1191); // Lv 21's easy reward (D-1105: easy at 2, was 1786 at 3)
-    expect(itemLabel(xp(3))).toBe('Nature XP 3★ (Uncommon+, 1158 gold)'); // D-1097 point 33: specific Uncommon+ (its value, D-1100 point 29)
+    expect(itemLabel(xp(3))).toBe('Nature XP 3★ (Uncommon, 1158 gold)'); // D-1097 point 33: specific Uncommon+ (its value, D-1100 point 29)
   });
   it('a star\'s rarity: 1★ Common, 1½★ Common+, 2★ Uncommon, 3★ Rare, 4★ Epic, 4½★ Epic+, 5★ Legendary', () => {
     expect([1, 1.5, 2, 3, 4, 4.5, 5].map(starRarity)).toEqual(['Common', 'Common+', 'Uncommon', 'Rare', 'Epic', 'Epic+', 'Legendary']);
