@@ -408,22 +408,21 @@ describe('D-0406: Quest Danger and Quest Boon', () => {
 
 describe('D-0406: Market and Inn events', () => {
   const withMarket = (): GameState => { const s = mid(1, 20); s.base.output.Market = 3; s.base.output.Inn = 3; return s; };
-  it('Washed-Out Road: the stall halves, no premium tickets', () => {
-    const s = withMarket(), base = copy(s), road = force(copy(s), 'market.washed'), odds = P.roster.marketTicket.premium;
-    try { P.roster.marketTicket.premium = 1; nextWeekQuest(base, []); nextWeekQuest(road, []); } finally { P.roster.marketTicket.premium = odds; } // D-0795: a premium by chance; here every tier's
-    expect(base.quest.market.some(w => w.premium)).toBe(true);
+  it('Washed-Out Road: the stall halves (D-1122: the Market deals no premium Unknowns any more)', () => {
+    const s = withMarket(), base = copy(s), road = force(copy(s), 'market.washed');
+    nextWeekQuest(base, []); nextWeekQuest(road, []);
     expect(road.quest.market.some(w => w.premium)).toBe(false);
     expect(road.quest.market.length).toBeLessThan(base.quest.market.length * 0.55);
     expect(road.quest.market.length).toBeGreaterThan(base.quest.market.length * 0.3);
   });
-  it('Travelling Merchant: a stall with no Market built, every ware buyable with no Trader', () => {
+  it('Travelling Merchant: a stall with no Market built, every ware buyable', () => {
     const s = newGame({ seed: 4 });
     const none = copy(s); nextWeekQuest(none, []);
     expect(none.quest.market).toEqual([]);
     const m = force(copy(s), 'market.merchant'); nextWeekQuest(m, []);
     expect(m.quest.market.length).toBeGreaterThan(5);
     expect(m.quest.market.every(w => !w.needsTrader && !w.small)).toBe(true);
-    expect(m.quest.market.some(w => w.premium)).toBe(false); // D-0795: no Trader worked it, so no premium
+    expect(m.quest.market.some(w => w.premium)).toBe(false); // D-1122: no premium Unknowns
   });
   it('Quiet Road: the staffed Inn brings no Stranger; without it one comes', () => {
     const s = withMarket();

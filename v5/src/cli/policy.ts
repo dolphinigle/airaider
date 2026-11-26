@@ -57,10 +57,10 @@ export const HABITS = {
   wageReserveWeeks: 1,    // keeps this many weeks of wages in gold after a gold purchase
   pileWeeks: 15,          // gold above this many weeks of wages is spare (the Market, forging)
   // D-1122 (the Embassy, D-1103 points 351, 356): a sensible simple habit, no balancing: research it once the Market stands at tier 2 or
-  // more (embassyWant), staff one Envoy (embassySlot, above an idle hand's 11 and below every short good's maker), and lobby the one faction
+  // more (embassyWant), staff one Envoy (embassySlot, just above a production building's plain first hand (35) and below every short good's maker), and lobby the one faction
   // whose lean it likes, the Gold lean, up to its value step and its week's decay (so the value lane pays); D-1122 removed the Trader's habits
-  embassyWant: 30,
-  embassySlot: 30,
+  embassyWant: 60,
+  embassySlot: 36,
   embassyFaction: 'kingdom',
   embassyHold: 40,
   premiumWeeks: 4,        // B2 (E-0110): a premium ticket is bought from gold past the goal's own and this many weeks of wages (it was pileWeeks: the Trader almost never worked)
@@ -2484,7 +2484,8 @@ function pushes(s: GameState, c: Candidate, goods: Set<string>): boolean {
 /** A Market tier step toward the tier whose standing stock holds a wall good (gold can then buy what the hands make slowly). */
 function marketTierServes(s: GameState, c: Candidate, goods: Set<string>): boolean {
   const n = treeOf('Market').find(x => x.id === c.node), next = (s.base.buildings.Market?.tier ?? 0) + 1;
-  return n?.kind === 'tier' && Object.entries(LEDGER.buildMaterials).some(([g, t]) => t >= next && goods.has(g));
+  // D-1122 (D-1103 point 356): the next tier also sells the goods a tier above it on the stall's wares
+  return n?.kind === 'tier' && (Object.entries(LEDGER.buildMaterials).some(([g, t]) => t >= next && goods.has(g)) || [...goods].some(g => GOODS[g]?.tier === next + 1));
 }
 function wallMakers(s: GameState, goals: Candidate[]): Set<string> {
   const out = new Set<string>();

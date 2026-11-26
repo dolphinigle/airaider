@@ -105,6 +105,7 @@ describe('D-1068: the Kin notice', () => {
     const s = inn(false);
     s.base.buildings.Inn!.nodes.t2 = 1; // a tier-2 node runs under its tier step
     s.base.buildings.Inn!.nodes[KIN_NODE] = 1;
+    s.factions = { lanes: {}, blueprints: RACES.map(r => `race:${r}`), searches: [...RACES] }; // D-1122 (D-1103 point 385): every race's search bought (its blueprint from its faction)
     if (sharp >= 1) { s.base.buildings.Inn!.nodes.t3 = 1; s.base.buildings.Inn!.nodes[SHARP_NODE] = 1; }
     if (sharp >= 2) { s.base.buildings.Inn!.nodes.t4 = 1; s.base.buildings.Inn!.nodes[EXACT_NODE] = 1; }
     return s;

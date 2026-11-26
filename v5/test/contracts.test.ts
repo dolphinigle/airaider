@@ -46,7 +46,7 @@ describe('D-0405, D-0409: the office and the research gate', () => {
   it('the card: no Job (D-1096 point 38), no special upgrades (D-0644: the tier steps grow the board), a Quest-tab research root, built at tier 1', () => {
     expect(BUILDINGS[OFFICE]).toBeDefined();
     expect(JOBS[OFFICE]).toEqual([]);
-    expect(treeOf(OFFICE).filter(n => n.kind === 'special').map(n => n.label)).toEqual(['Fine supplies', 'Lavish supplies']); // D-1026: its toggles' step upgrades (D-1079: no tier-1 step)
+    expect(treeOf(OFFICE).filter(n => n.kind === 'special').map(n => n.label)).toEqual(['Fine supplies', 'Lavish supplies', 'T5 upgrade']); // D-1026: its toggles' step upgrades (D-1079: no tier-1 step); D-1122: every building's T5 upgrade
     expect(treeOf(OFFICE).filter(n => n.kind === 'toggle').map(n => n.label)).toEqual(['Hospitality', 'Client wine', 'Tea service']); // D-1026
     expect(buildCost(OFFICE).gold).toBe(P.base.cost.build![0]![1]);
     const node = RESEARCH_NODES[OFFICE]!;

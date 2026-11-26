@@ -136,7 +136,6 @@ describe('loop.md checklist: the week', () => {
     s0.base.buildings.Forge.jobs[0]!.workers = [s0.roster.mercs[1]!.id];
     s0.base.buildings.Farm = makeBuilding('Farm', 8); // D-0352: the Farm needs research, so the opening has no Farm and the rich-buyer case builds it
     s0.base.buildings.Market = makeBuilding('Market', 10);
-    s0.base.buildings.Market.jobs[0]!.workers = [s0.roster.mercs[2]!.id];
     s0.quest.market = restockMarket(s0);
     const mat = newMaterial(s0, 1, 10, 'x');
     s0.roster.materials.push(mat);

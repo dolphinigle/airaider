@@ -7,6 +7,7 @@
 //   projection read on both), so the UI does no maths;
 // - upkeep: the Prestige in use, newest first, with its switch off / on choices.
 
+import { T5_NODE } from '../factions/keys';
 import { P } from '../params';
 import { BUILDINGS, GOODS, JOBS, type JobDef, NEEDS, NEED_GLYPH, RESEARCH, RESEARCH_NODES, RESOURCE_GLYPH, goodGlyph, needName, parentsMet } from '../data';
 import { BUILDING_NAMES_DATA, RELIC_NAME, type BuildingNames } from '../data/names';
@@ -390,6 +391,8 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
       if (n.id === PLACE_NODE) return { effect: e('place', 'building', 1, 'places'), line: `opens the first worker place (it serves with nobody in it; a worker adds on top)` };
       // D-1023, D-1024: the supplies node raises how far each switched-on good's bar goes on the building's card
       if (n.id === TOGGLE_LIFT(n.tier)) return { effect: e('eff', 'building', rs[0]!.amount, '%', 'stock'), line: `each switched-on good's bar on the ${name}'s card goes up to step ${n.tier}: ${raisesText(rs)} each, its goods then worth ${toggleCostText(n.tier)}` };
+      // D-1122 (D-1103 point 368): the T5 upgrade, behind its blueprint
+      if (n.id === T5_NODE) return { effect: e('eff', 'building', Math.round(P.factions.t5Mod * 100), '%'), line: `${raisesText(rs)}, for good · needs its blueprint (a faction's gift at favour 1000)` };
       if (n.kind === 'special') return { effect: e('special', 'building', 0, ''), line: nm.specials?.[n.label] ?? cap(n.label) };
       // D-1024: a toggle shows twice its net and says what its goods are worth (its own tier's step; the supplies upgrades raise it)
       return { effect: e('eff', 'building', rs[0]!.amount, '%', 'stock'), line: `uses ${list(n.consumes ?? [])} worth ${toggleCostText(n.tier)}: ${raisesText(rs)}` };

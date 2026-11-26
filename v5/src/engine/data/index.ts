@@ -50,7 +50,7 @@ export interface JobDef { name: string; skill: SkillName | null; max: number | n
 const ANY_HAND_JOBS = new Set(['Colosseum/Gladiator']);
 /** base.md table: the Jobs that take mercs only where the ledger card does not say it: the Torture Chamber's Thrall master (D-0428);
  *  D-0845: the Recruiter, the Trader, the Broker, the Steward and both Trainers; D-1068: the Captive Market's Trafficker. */
-const MERC_ONLY_JOBS = new Set(['Captive Market/Trafficker', 'Captive Yard/Warden', 'Torture Chamber/Thrall master', 'Inn/Recruiter', 'Market/Trader', 'Contracts Office/Broker', 'Guild Hall/Steward', 'Training Ground/Trainer', 'Training Pit/Trainer']);
+const MERC_ONLY_JOBS = new Set(['Captive Market/Trafficker', 'Captive Yard/Warden', 'Torture Chamber/Thrall master', 'Inn/Recruiter', 'Embassy/Envoy', 'Contracts Office/Broker', 'Guild Hall/Steward', 'Training Ground/Trainer', 'Training Pit/Trainer']);
 
 function normJob(building: string, j: JobRow): JobDef {
   const phrase = j.skill.split(';')[0]!.trim();

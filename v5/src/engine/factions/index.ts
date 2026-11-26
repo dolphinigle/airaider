@@ -180,7 +180,7 @@ export function deliverReward(s: GameState, f: FactionDef, r: LaneReward, ev: Ga
     s.roster.tickets.push(t);
     prepareUnit(s, t);
     tally(s, 'unknown');
-    text = `${f.name} sends a ${star}★ ${raceWord(f.race)} ${kind} Unknown (favour ${r.step}): it waits on Unknowns.`;
+    text = `${f.name} sends a ${Math.floor(star)}${star % 1 ? '½' : ''}★ ${raceWord(f.race)} ${kind} Unknown (favour ${r.step}): it waits on Unknowns.`;
   }
   ev.push({ t: 'info', text });
   return text;

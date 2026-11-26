@@ -509,7 +509,7 @@ export function MercCard({ s, cs, send }: ScreenProps) {
           {pb && <p className="row" data-testid="to-pens"><ChoiceBtn c={pb} send={send} kind="small" title={pb.label}>↩ Back to the pens</ChoiceBtn><span className="note small"> free: keeps its skills and traits, loses its level; frees its cell</span></p>}
           <SpeechBubble m={m} line={mercCardLine(s, m)} testid="merc-say" />
           <Bio m={m} />
-          <p className="note small" data-testid="merc-origin" {...tip(['Origin', 'the faction this unit comes from: flavour (D-1122)'])}>Origin: {originText(s, m)}</p>
+          <p className="note small" data-testid="merc-origin" {...tip(['Origin', 'the faction this unit comes from: flavour'])}>Origin: {originText(s, m)}</p>
           <LevelBlock s={s} m={m} lv={lv} send={send} />
           <Vitals m={m} />
           <Attrs m={m} />

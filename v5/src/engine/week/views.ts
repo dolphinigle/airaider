@@ -680,7 +680,7 @@ export function workDoes(s: GameState, name: string): string[] | null {
   const pc = (x: number): string => `${x >= 1 ? Math.round(x * 10) / 10 : Math.round(x * 100) / 100}%`; // a tiny chance keeps two decimals (0.01%), never "0%"
   const odds = (st: number, rows: number[][]): string => starRow(st, rows).map((x, k) => (x >= 0.005 ? `${star(k)} ${pc(x)}` : '')).filter(Boolean).join(' · ');
   return [
-    `No Trader: every ware sells to whoever looks. Each tier step raises the tier of the goods it sells (tier ${tier}: up to tier-${tier} goods) and the star of its Unknowns. ${marketTicketText(s)}`, // D-0795
+    `No Trader: every ware sells to whoever looks. Each tier step raises the tier of the goods it sells (tier ${tier}: goods up to tier ${Math.min(4, tier + 1)}) and the star of its Unknowns. ${marketTicketText(s)}`, // D-0795
     `An Unknown's star at tier ${tier}: ${odds(t.steps, t.rows)}.`,
     ...(tier < 4 ? [`At tier ${tier + 1}: ${odds(tier + 1 - 2, P.quest.innRows)}.`] : []),
   ];

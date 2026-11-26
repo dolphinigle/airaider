@@ -7,7 +7,7 @@ import type { GameEvent, GameState } from '../src/engine/types';
 import { JOBS, type SkillName } from '../src/engine/data';
 import { BEDS_NODE, PLACE_NODE, applyBaseCommand, makeBuilding, needServing, nodeCost, placeName, treeOf } from '../src/engine/base';
 import { buildingWp } from '../src/engine/base/wp';
-import { canBuyWare, marketTable, restockMarket, starRow, traderAtWork } from '../src/engine/roster';
+import { canBuyWare, marketTable, restockMarket, starRow, stallOpen } from '../src/engine/roster';
 
 const NEEDS = ['Mess Hall', 'Tavern', 'Bathhouse', 'Laundry', 'Infirmary', 'Common Room'];
 /** a game with `name` standing at `tier` (its tier steps bought; with `place`, its place upgrade too, the place as the engine stores it), its screen open */
@@ -57,7 +57,7 @@ describe('D-1016: a Morale building\'s worker place is an upgrade at its place t
       expect(nodeCost(name, n, 0).prestige).toBe(P.prestige.purchase[n.tier - 1]);
     }
     expect(placeName('Mess Hall')).toBe('Server place');
-    expect(treeOf('Market').some(x => x.id === PLACE_NODE)).toBe(false); // D-0780: the Trader opens with the Market's tier step
+    expect(treeOf('Market').some(x => x.id === PLACE_NODE)).toBe(false); // D-1122: the Market has no worker place at all
     expect(treeOf('Torture Chamber').some(x => x.id === PLACE_NODE)).toBe(false);
   });
 
@@ -99,43 +99,33 @@ describe('D-1016: a Morale building\'s worker place is an upgrade at its place t
   });
 });
 
-describe('D-0770: the Market\'s rarity follows the Inn\'s table', () => {
-  it('no Trader at work: today\'s odds (the old no-Trader row); with a Trader the row is the Inn\'s at the same work', () => {
+describe('D-0770, D-1122: the Market\'s rarity follows the Inn\'s table, by its tier', () => {
+  // D-1122 (D-1103 point 356): no Trader and no Effectiveness: tier 1 keeps the old stall row, each tier step above it reads a row of the Inn's table
+  it('tier 1: the old no-Trader row; tier 2 up: the Inn\'s rows from the first, one a tier step', () => {
     const s = newGame({ seed: 12 });
     s.base.buildings.Market = makeBuilding('Market', 22);
-    s.base.buildings.Inn ??= makeBuilding('Inn', 23);
-    s.base.output.Market = 0;
     expect(marketTable(s)).toEqual({ steps: 0, rows: [[90, 8, 2]] });
-    for (const work of [1, 2.5, 4, 12]) {
-      s.base.output.Market = work; s.base.output.Inn = work;
-      const t = marketTable(s);
-      expect(t).toEqual({ steps: Math.max(0, (work - 1) / P.quest.innRowPerOutput), rows: P.quest.innRows }); // D-1095: the Inn's own ticket reads the loot odds now; the Market keeps the table
+    for (const tier of [2, 3, 4] as const) {
+      s.base.buildings.Market.tier = tier;
+      expect(marketTable(s)).toEqual({ steps: tier - 2, rows: P.quest.innRows });
       void starRow;
     }
   });
 });
 
-describe('D-0780: the Market\'s Trader place opens at its tier', () => {
-  it('below the tier: no Trader place, a Trader left there (an old save) is no Trader, the no-Trader stall; at the tier the place opens', () => {
+describe('D-1122: the Market has no Trader place (D-1103 point 356; was D-0780)', () => {
+  it('no Job, no toggles; every ware sells; its card says its tier sets its goods and Unknowns', () => {
     const s = newGame({ seed: 12 });
     s.base.buildings.Market = makeBuilding('Market', 22);
-    const b = s.base.buildings.Market;
-    expect(P.base.placeTier.Market).toBe(2);
-    expect(b.jobs[0]!.slots).toBe(0);
-    expect(activeSlots(activeNodes(s, b), 0, 'Market')).toBe(0);
-    b.jobs[0]!.workers = [s.roster.mercs[0]!.id]; // as an old save left it
-    expect(traderAtWork(s)).toBe(false);
-    s.base.output.Market = 0;
-    expect(marketTable(s).rows).toEqual([P.quest.marketNoTrader]);
-    expect(workDoes(s, 'Market')!.join('\n')).toContain('The Trader place opens at Tier 2');
-    b.nodes.t2 = 1; b.tier = 2; b.jobs[0]!.slots = 1;
-    expect(activeSlots(activeNodes(s, b), 0, 'Market')).toBe(1);
-    expect(traderAtWork(s)).toBe(true);
+    expect(s.base.buildings.Market.jobs).toEqual([]);
+    expect(P.base.placeTier.Market).toBeUndefined();
+    expect(stallOpen(s)).toBe(true);
+    expect(workDoes(s, 'Market')!.join('\n')).toContain('No Trader: every ware sells to whoever looks');
   });
 });
 
 describe('D-0795: the Market rarely sells an Unknown, and anyone can buy one', () => {
-  it('with no Trader (a tier-1 Market) an Unknown turns up now and then, never a premium, and sells with no Trader', () => {
+  it('at a tier-1 Market an Unknown turns up now and then, never a premium, and sells to anyone', () => {
     const s = newGame({ seed: 12 });
     s.base.buildings.Market = makeBuilding('Market', 22);
     let ws = restockMarket(s);

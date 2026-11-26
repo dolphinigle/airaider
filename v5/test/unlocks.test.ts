@@ -67,7 +67,7 @@ describe('D-0802, D-0797, D-0798: the Forge is its own building', () => {
   it('the Forge has no toggles: one named upgrade a tier beside its tier steps, each raising its work for good', () => {
     const t = treeOf('Forge');
     expect(t.some(n => n.kind === 'toggle')).toBe(false);
-    expect(t.filter(n => n.kind === 'special').map(n => n.tier)).toEqual([2, 3, 4]);
+    expect(t.filter(n => n.kind === 'special' && n.id !== 'special:T5').map(n => n.tier)).toEqual([2, 3, 4]); // D-1122: every building's T5 upgrade aside
     expect(t.filter(n => n.kind === 'slot')).toEqual([]); // one Forger place, never more
   });
 });

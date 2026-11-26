@@ -971,7 +971,7 @@ export function marketTable(s: GameState): { steps: number; rows: number[][] } {
 
 /**
  * The week's stall (D-0300, D-0305, D-0320, D-0795; balance.md "Market"; D-1122, D-1103 point 356: no Trader, no toggles, no
- * Effectiveness, no premium Unknowns): P.start.marketWares goods bundles (goods of tier <= the Market's tier, most of them goods the base
+ * Effectiveness, no premium Unknowns): P.start.marketWares goods bundles (goods of tier <= the Market's tier + 1, most of them goods the base
  * uses or builds with) and the standing goods (the tier-1 goods, the build materials and the built need buildings' goods up to its tier,
  * in the tier's bundle). By chance one of the week's wares is instead a plain Unknown of any kind at the roster's median level:
  * P.roster.marketTicket.none at tier 1, .trader by tier from tier 2 (D-0811's staffed odds, now the tier's). A good's price is its
@@ -982,7 +982,7 @@ export function restockMarket(s: GameState): Ware[] {
   const r = s.rng, q = P.quest, ro = P.roster, levels = s.roster.mercs.map(m => m.level).sort((a, b) => a - b);
   const level = levels.length ? levels[Math.floor(levels.length / 2)]! : 1;
   const mt = s.base.buildings.Market?.tier ?? 1;
-  const goods = Object.values(GOODS).filter(g => g.tier <= mt); // D-1122: the Market's tier is the top tier of the goods it offers
+  const goods = Object.values(GOODS).filter(g => g.tier <= mt + 1); // D-1122 (point 356): the Market's own tier steps raise the goods' tiers, one tier ahead of it (was the base's top tier + 1)
   // E-0039 round 2: the base's own goods fill most goods wares, so gold can buy the bulk it builds with (D-0308: the Market replaces day labor)
   const own = ownGoods(s), mine = goods.filter(g => own.has(g.name));
   const ware = (w: Pick<Ware, 'kind' | 'ticket' | 'good' | 'qty' | 'price'> & Partial<Ware>): Ware => ({ id: newId(s, 'w'), sold: false, needsTrader: false, premium: false, small: null, ...w });
@@ -1061,7 +1061,8 @@ export function openForge(s: GameState, ev: GameEvent[]): void {
  * (null: it can be bought). Loop.md checklist 16: gold >= 0 and >= the price.
  */
 export function wareOffer(s: GameState, w: Ware): { qty: number; price: number; why: string | null } {
-  const why = w.sold ? 'sold' : s.gold < 0 ? 'in debt' : s.gold < w.price ? 'not enough gold' : null;
+  // a ware marked needsTrader (no stall deals one now) waits on the Market being built
+  const why = w.sold ? 'sold' : w.needsTrader && !stallOpen(s) ? 'needs the Market' : s.gold < 0 ? 'in debt' : s.gold < w.price ? 'not enough gold' : null;
   return { qty: w.qty, price: w.price, why };
 }
 /** Buy one ware (D-0300, D-0329). An Unknown joins the Unknowns; goods the stock. */

@@ -17,7 +17,7 @@ import {
 import type { Command, GameEvent, GameState, Merc, Relic, Run, Ware } from '../src/engine/types';
 
 /** D-0780: a Market at tier 2, its Trader place open (these tests read the stall with and without a Trader) */
-const marketAtTier2 = () => { const b = makeBuilding('Market', 9); b.nodes.t2 = 1; b.tier = 2; b.jobs[0]!.slots = 1; return b; };
+const marketAtTier2 = () => { const b = makeBuilding('Market', 9); b.nodes.t2 = 1; b.tier = 2; return b; }; // D-1122: no Trader place any more
 
 const game = (seed = 1): GameState => newGame({ seed });
 /** Many fresh mercs (and thralls) from one game's rng; `star` above 1: each with a Guaranteed Smithing lean, stepping up from it (D-0466). */
@@ -440,10 +440,9 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
   it('Q28/Q29/Q30, D-0795: the stall sells every Unknown kind and goods; an Unknown sells to whoever looks; a bought Unknown costs more than it sells for', async () => {
     const { restockMarket, buyWare, canBuyWare } = await import('../src/engine/roster');
     const s = game();
-    s.base.buildings.Market = marketAtTier2(); // D-0780: the Trader place opens at tier 2
+    s.base.buildings.Market = marketAtTier2();
     s.base.buildings.Forge = forgeBuilding(10); // D-0799: Materials only once the forge is open
     s.base.buildings.Prison = makeBuilding('Prison', 11); // D-0428, D-1063: captive Unknowns only once the pens (the Prison's) stand
-    s.base.output.Market = 2; // a Trader worked the stall
     const kinds = new Set<string>();
     for (let i = 0; i < 400; i++) for (const w of restockMarket(s)) kinds.add(w.kind === 'goods' ? 'goods' : w.ticket!.kind);
     expect([...kinds].sort()).toEqual(['captive', 'goods', 'material', 'recruit']);
@@ -451,7 +450,7 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
     for (let i = 0; i < 200 && !w; i++) { s.quest.market = restockMarket(s); w = s.quest.market.find(x => x.kind === 'ticket'); }
     expect(s.quest.market.filter(x => x.ticket).every(x => !x.needsTrader)).toBe(true); // D-0795: no Trader needed to buy one
     s.gold = 1e6;
-    expect(canBuyWare(s, w!)).toBe(true); // nobody in the Trader's Job this week
+    expect(canBuyWare(s, w!)).toBe(true); // D-1122: no Trader
     expect(buyWare(s, w!.id, [])).toBe(true);
     expect(s.roster.tickets.map(t => t.id)).toContain(w!.ticket!.id);
     expect(s.tally).toMatchObject({ unknown: 1, buy: 1 });
@@ -461,37 +460,33 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
     s.gold = -1;
     expect(canBuyWare(s, s.quest.market.find(x => !x.sold)!)).toBe(false); // in debt: no buying
   });
-  it('D-0795, D-0811: at most one plain Unknown a week, about P.roster.marketTicket.none of weeks with no Trader and the tier\'s .trader with one; premiums only with a Trader', async () => {
+  // D-1122 (D-1103 point 356): no Trader: the chance is the Market's tier's (tier 1 the old unstaffed `none`, tiers 2-4 the old staffed `trader`); no premium
+  it('D-0795, D-0811, D-1122: at most one plain Unknown a week, at the Market tier\'s chance (P.roster.marketTicket); never a premium', async () => {
     const { restockMarket } = await import('../src/engine/roster');
     const { seedRng } = await import('../src/engine/rng');
     const s = game();
     s.base.buildings.Market = marketAtTier2();
-    s.base.buildings.Market.tier = 4;
-    const weeks = 4000, rate = (output: number): { plain: number; prem: number; most: number } => {
-      s.base.output.Market = output;
+    const weeks = 4000, rate = (tier: number): { plain: number; prem: number; most: number } => {
+      s.base.buildings.Market!.tier = tier as 1 | 2 | 3 | 4;
       let plain = 0, prem = 0, most = 0;
       for (let i = 0; i < weeks; i++) {
         s.rng = seedRng(1000 + i); // a seed a week, as the week's own stream
-        const ws = restockMarket(s), p = ws.filter(w => w.ticket && !w.premium).length;
+        const ws = restockMarket(s), p = ws.filter(w => w.ticket).length;
         plain += p; most = Math.max(most, p); prem += ws.filter(w => w.premium).length;
       }
       return { plain: plain / weeks, prem: prem / weeks, most };
     };
-    const none = rate(0), with1 = rate(2);
-    expect(none.most).toBe(1); expect(with1.most).toBe(1);
-    expect(Math.abs(none.plain - P.roster.marketTicket.none)).toBeLessThan(0.02);
-    expect(Math.abs(with1.plain - P.roster.marketTicket.trader[2]!)).toBeLessThan(0.03); // tier 4
-    for (const [tier, k] of [[2, 0], [3, 1]] as const) { s.base.buildings.Market.tier = tier; expect(Math.abs(rate(2).plain - P.roster.marketTicket.trader[k]!)).toBeLessThan(0.03); }
-    s.base.buildings.Market.tier = 4;
-    expect(none.prem).toBe(0);
-    expect(Math.abs(with1.prem - 4 * P.roster.marketTicket.premium)).toBeLessThan(0.06); // a chance a Market tier
-    expect(restockMarket(s).filter(w => w.kind === 'goods' && !w.premium).length).toBeGreaterThanOrEqual(P.start.marketWares - 1);
+    const t1 = rate(1);
+    expect(t1.most).toBe(1);
+    expect(Math.abs(t1.plain - P.roster.marketTicket.none)).toBeLessThan(0.02);
+    for (const [tier, k] of [[2, 0], [3, 1], [4, 2]] as const) { const r = rate(tier); expect(r.most).toBe(1); expect(r.prem).toBe(0); expect(Math.abs(r.plain - P.roster.marketTicket.trader[k]!)).toBeLessThan(0.03); }
+    expect(restockMarket(s).filter(w => w.kind === 'goods').length).toBeGreaterThanOrEqual(P.start.marketWares - 1);
   });
   it('E-0039 r4 (ruling e): the stall always stocks wood first and every tier-1 good; its tier adds build materials and depth', async () => {
     const { restockMarket } = await import('../src/engine/roster');
     const { GOODS, LEDGER } = await import('../src/engine/data');
     const s = game();
-    s.base.buildings.Market = marketAtTier2(); // D-0780: the Trader place opens at tier 2
+    s.base.buildings.Market = marketAtTier2();
     const goods = (): string[] => restockMarket(s).filter(w => w.kind === 'goods').map(w => w.good!);
     for (let i = 0; i < 5; i++) {
       const g = goods();
@@ -504,80 +499,36 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
     for (const [m, t] of Object.entries(LEDGER.buildMaterials)) if (t <= 3) expect(g3).toContain(m);
     expect(restockMarket(s).find(w => w.good === 'wood')!.qty).toBeGreaterThan(qty1);
   });
-  it('Q28: more Trader output raises the wares\' mean floor star; prices stay 2 × value', async () => {
+  // D-1122 (D-1103 point 356: "its upgrades raise the tiers of the items it offers"; was the Trader's output, D-0770)
+  it('Q28, D-1122: a higher Market tier raises the wares\' mean star and the goods\' top tier (its tier + 1); prices stay 2 × value', async () => {
     const { restockMarket } = await import('../src/engine/roster');
+    const { GOODS } = await import('../src/engine/data');
     const s = game();
-    s.base.buildings.Market = marketAtTier2(); // D-0780: the Trader place opens at tier 2
-    const mean = (): number => { const t = Array.from({ length: 600 }, () => restockMarket(s)).flat().filter(w => w.ticket && !w.premium); return t.reduce((a, w) => a + w.ticket!.star, 0) / t.length; };
-    s.base.output.Market = 1; const lo = mean();
-    s.base.output.Market = 5; const hi = mean();
-    expect(hi).toBeGreaterThan(lo);
-    for (let i = 0; i < 50; i++) for (const w of restockMarket(s)) if (w.ticket && !w.premium) expect(w.price).toBe(Math.round(P.quest.marketMarkup * ticketValue(w.ticket)));
+    s.base.buildings.Market = marketAtTier2();
+    const stalls = (tier: number) => { s.base.buildings.Market!.tier = tier as 1 | 2 | 3 | 4; return Array.from({ length: 600 }, () => restockMarket(s)).flat(); };
+    const mean = (ws: ReturnType<typeof stalls>): number => { const t = ws.filter(w => w.ticket); return t.reduce((a, w) => a + w.ticket!.star, 0) / t.length; };
+    const lo = stalls(1), hi = stalls(4);
+    expect(mean(hi)).toBeGreaterThan(mean(lo));
+    expect(Math.max(...lo.filter(w => w.good).map(w => GOODS[w.good!]!.tier))).toBe(2); // the Market's tier + 1, as the stall was a tier ahead of the base
+    expect(Math.max(...stalls(2).filter(w => w.good).map(w => GOODS[w.good!]!.tier))).toBe(3);
+    expect(Math.max(...hi.filter(w => w.good).map(w => GOODS[w.good!]!.tier))).toBe(4);
+    for (const w of hi) if (w.ticket) expect(w.price).toBe(Math.round(P.quest.marketMarkup * ticketValue(w.ticket)));
   });
-  it('D-0329, D-0795: without a Trader the small stock sells (the goods among the first 2 wares, tier-1 standing goods at the smallest bundle) and any Unknown; a Trader opens the rest', async () => {
+  it('D-1122: no Trader: every ware sells to whoever looks (no small stock, no locked wares, no premium)', async () => {
     const { restockMarket, buyWare, canBuyWare, wareOffer } = await import('../src/engine/roster');
     const s = game();
-    s.base.buildings.Market = marketAtTier2(); // D-0780: the Trader place opens at tier 2
+    s.base.buildings.Market = marketAtTier2();
     s.base.buildings.Market.tier = 3;
     s.quest.market = restockMarket(s);
     s.gold = 1e6;
-    const open = s.quest.market.filter(w => canBuyWare(s, w));
-    expect(open.filter(w => w.needsTrader)).toEqual([]);
-    expect(s.quest.market.filter(w => w.premium)).toEqual([]); // D-0795: no Trader worked the stall, no premium
-    // the week's wares: the first P.roster.marketSmallWares sell without a Trader, the rest need one
-    // the standing goods (the tier's bundle, 12 at Market T3): tier 1 sells without a Trader, higher tiers (planks, stone) need one
-    const { GOODS } = await import('../src/engine/data');
-    const standing = s.quest.market.filter(w => w.kind === 'goods' && w.qty === P.roster.marketStandingQty[2]);
-    const low = (w: (typeof standing)[number]): boolean => (GOODS[w.good!]?.tier ?? 1) <= P.roster.marketSmallGoodTier;
-    expect(standing.filter(low).length).toBeGreaterThan(0);
-    expect(standing.filter(w => !low(w)).length).toBeGreaterThan(0);
-    expect(standing.every(w => w.needsTrader === !low(w))).toBe(true);
-    const dealt = s.quest.market.filter(w => !w.premium && !standing.includes(w)), first = dealt.slice(0, P.roster.marketSmallWares);
-    expect(dealt.slice(P.roster.marketSmallWares).every(w => w.needsTrader === (w.kind === 'goods'))).toBe(true);
-    expect(first.every(w => !w.needsTrader)).toBe(true); // the first few: the small stock (D-0795: an Unknown never needs the Trader)
+    expect(s.quest.market.every(w => canBuyWare(s, w) && !w.needsTrader && !w.premium && !w.small)).toBe(true);
+    expect(choices({ ...s, screen: { name: 'market' } }).filter(c => c.cmd.t === 'buyWare').length).toBe(s.quest.market.length);
     const wood = s.quest.market.find(w => w.good === 'wood')!;
-    expect(wood.qty).toBe(P.roster.marketStandingQty[2]);
-    expect(wareOffer(s, wood)).toMatchObject({ qty: P.roster.marketStandingQty[0], why: null }); // the smallest bundle
-    const locked = s.quest.market.find(w => w.needsTrader)!;
-    expect(wareOffer(s, locked).why).toBe('needs the Trader');
-    expect(choices({ ...s, screen: { name: 'market' } }).filter(c => c.cmd.t === 'buyWare').length).toBe(open.length);
+    expect(wood.qty).toBe(P.roster.marketStandingQty[2]); // the tier's bundle
+    expect(wareOffer(s, wood)).toMatchObject({ qty: wood.qty, price: wood.price, why: null });
     const w0 = s.stock.wood ?? 0;
     expect(buyWare(s, wood.id, [])).toBe(true);
-    expect(s.stock.wood).toBe(w0 + P.roster.marketStandingQty[0]!);
-    // with a Trader: every ware, the standing goods at the tier's bundle
-    s.base.buildings.Market.jobs[0]!.workers = [s.roster.mercs[0]!.id];
-    expect(s.quest.market.filter(w => !w.sold).every(w => canBuyWare(s, w))).toBe(true);
-    const stone = s.quest.market.find(w => w.good === 'stone')!;
-    expect(wareOffer(s, stone)).toMatchObject({ qty: P.roster.marketStandingQty[2], price: stone.price });
-  });
-  it('D-0329, D-0795: premium tickets, by chance a Market tier with a Trader, priced above the usual markup, better than the week\'s wares', async () => {
-    const { restockMarket } = await import('../src/engine/roster');
-    const s = game();
-    s.base.buildings.Market = marketAtTier2(); // D-0780: the Trader place opens at tier 2
-    s.base.output.Market = 1; // a Trader worked the stall
-    s.roster.mercs[0]!.level = 9; s.roster.mercs[1]!.level = 3;
-    const top = Math.max(...s.roster.mercs.map(m => m.level));
-    const prem: number[] = [], wares: number[] = [];
-    for (const tier of [1, 2, 3, 4]) {
-      s.base.buildings.Market.tier = tier as 1 | 2 | 3 | 4;
-      let most = 0;
-      for (let i = 0; i < 300; i++) {
-        const st = restockMarket(s), p = st.filter(w => w.premium);
-        most = Math.max(most, p.length);
-        for (const w of st) if (w.ticket) (w.premium ? prem : wares).push(w.ticket.star);
-        for (const w of p) {
-          expect(w.ticket!.level).toBe(w.ticket!.kind === 'recruit' ? 1 : top); // the roster's top level (the wares: its median); a recruit Lv 1 (the designer, 2026-11-20)
-          expect(w.ticket!.star).toBeGreaterThanOrEqual(1 + P.roster.premiumStarUp); // never the plain 1★ (exit check; a unit's promises its star, D-0466)
-          expect(w.price).toBe(Math.round(P.quest.premiumMarkup * ticketValue(w.ticket!)));
-          expect(w.price).toBeGreaterThan(P.quest.marketMarkup * ticketValue(w.ticket!));
-        }
-        for (const w of st) if (w.ticket && !w.premium) expect(w.ticket.level).toBeLessThan(top);
-      }
-      expect(most).toBeLessThanOrEqual(tier); // at most one a Market tier
-      expect(most).toBeGreaterThan(0);
-    }
-    const mean = (xs: number[]): number => xs.reduce((a, x) => a + x, 0) / xs.length;
-    expect(mean(prem)).toBeGreaterThan(mean(wares) + P.roster.premiumStarUp); // floor star P.roster.premiumRows rows up, plus P.roster.premiumStarUp
+    expect(s.stock.wood).toBe(w0 + P.roster.marketStandingQty[2]!);
   });
 });
 

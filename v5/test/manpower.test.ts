@@ -291,7 +291,7 @@ describe('Thrall masters and the mercs-only Jobs', () => {
     expect(s.base.buildings[TC]!.jobs[0]!.workers).toEqual([]);
   });
   it('D-0845: the Recruiter, the Trader, the Steward and both Trainers take mercs only; a thrall cannot, a merc can (the Broker went with D-1096 point 38)', () => {
-    const named: [string, string][] = [['Inn', 'Recruiter'], ['Market', 'Trader'], ['Guild Hall', 'Steward'], ['Training Ground', 'Trainer'], ['Training Pit', 'Trainer']];
+    const named: [string, string][] = [['Inn', 'Recruiter'], ['Guild Hall', 'Steward'], ['Training Ground', 'Trainer'], ['Training Pit', 'Trainer']]; // D-1122: the Market's Trader is gone
     const s = game();
     const [t] = thralls(s, 1), m = s.roster.mercs[0]!;
     for (const [b, name] of named) {

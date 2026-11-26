@@ -2,6 +2,7 @@
 // WP = Base WP × Effectiveness, returned by buildingWp. runHomeWork stores it (base.output, base.wp), the Prestige sources and the
 // Morale service points read it, buildingKey and both UIs show it, so the same figure appears everywhere.
 
+import { T5_NODE } from '../factions/keys';
 import { P, workW } from '../params';
 import type { BuildingState, GameState, Merc, TilePlan, Wp, WpPart } from '../types';
 import { allUnits } from '../util';
@@ -203,6 +204,7 @@ export function raisesOf(name: string, n: NodeDef): Raise[] {
   // D-1023: a supplies upgrade lets each switched-on good rise a step: what one step adds to what it shows
   if (n.id === TOGGLE_LIFT(n.tier)) return [effRaise(of, Math.round((toggleShown(n.tier) - toggleShown(n.tier - 1)) * 100))];
   if (isForgeUpgrade(name, n)) return [effRaise(of, Math.round(P.forge.upgradeMod * 100))]; // D-0803: the Forge's named upgrades
+  if (n.id === T5_NODE) return [effRaise(of, Math.round(P.factions.t5Mod * 100))]; // D-1122 (D-1103 point 368): the T5 upgrade, +10% flat
   if (n.kind === 'toggle' || n.kind === 'special') {
     if (n.item) { const it = needItems(n.item).find(i => i.node === n.id); return [itemRaise(n.item, it?.tier ?? n.tier)]; }
     return n.kind === 'toggle' ? [effRaise(of, Math.round(toggleShown(n.tier) * 100))] : [];

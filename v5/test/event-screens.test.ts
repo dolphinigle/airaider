@@ -25,7 +25,7 @@ describe('D-0406: the Travelling Merchant on both UIs', () => {
     const s = newGame({ seed: 4 });
     s.gold = 1000; // the wares affordable whatever the opening's gold (D-1045 moved it)
     if (market) s.base.buildings.Market = makeBuilding('Market', 3);
-    if (market && !trader) s.base.buildings.Market!.jobs[0]!.workers = [];
+    void trader; // D-1122: the Market has no Trader any more
     force(s, 'market.merchant'); nextWeekQuest(s, []);
     return onScreen(s, 'market');
   };
@@ -35,7 +35,7 @@ describe('D-0406: the Travelling Merchant on both UIs', () => {
     expect(s.quest.market.length).toBeGreaterThan(5);
     const html = gui(Market, s);
     expect(html).toContain('Travelling Merchant');
-    expect(html).toContain('every ware sells this week, no Trader needed'); // the head chip's tip (D-0493: the stall's sentence is a tip)
+    expect(html).toContain('a stall stands this week, Market or not'); // the head chip's tip (D-0493: the stall's sentence is a tip; D-1122: no Trader)
     expect((html.match(/Buy [^"]* for \d+ gold/g) ?? []).length).toBeGreaterThanOrEqual(1);
     expect(html).not.toContain('small stock only');
   });
@@ -53,13 +53,13 @@ describe('D-0406: the Travelling Merchant on both UIs', () => {
     expect(out).not.toContain('small stock only');
     expect(out).toContain("Travelling Merchant's stall");
   });
-  it('without the event the old wording stays', () => {
+  it('without the event the stall\'s own wording (D-1122: no Trader, no locked shelf)', () => {
     const s = newGame({ seed: 4 });
-    s.base.buildings.Market = makeBuilding('Market', 3); s.base.buildings.Market.jobs[0]!.workers = [];
+    s.base.buildings.Market = makeBuilding('Market', 3);
     nextWeekQuest(s, []);
     const t = onScreen(s, 'market');
-    expect(gui(Market, t)).toContain('Needs the Trader'); // D-0493: the Trader's wares under one 🔒 banner
-    expect(renderScreen(t, choices(t))).toContain('Strangers turn up rarely without a Trader, often with one'); // D-0795
+    expect(gui(Market, t)).not.toContain('Needs the Trader');
+    expect(renderScreen(t, choices(t))).toContain('An Unknown turns up on the stall some weeks'); // D-0795
   });
   it('a ware can be bought with no Market built (the Buy choice exists)', () => {
     const s = merchantWeek(false, false), buy = choices(s).find(c => c.cmd.t === 'buyWare');

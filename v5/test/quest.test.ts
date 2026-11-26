@@ -444,13 +444,13 @@ describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
     expect(s.roster.tickets.filter(t => t.from === 'inn').every(t => t.kind === 'recruit')).toBe(true);
   });
 
-  it('28. the full stall needs a Trader at work (D-0329: the small stock does not); selling works without one', () => {
+  it('28. a ware needs the Market built (D-1122: no Trader); selling works without one', () => {
     let s = newGame({ seed: 32 });
     s.roster.tickets.push({ id: 't999', kind: 'material', star: 1, level: 1, leans: [], text: 'Unidentified material ★: a worn trinket', from: 'quest', week: 1 });
     s.quest.market = [{ id: 'wz', kind: 'goods', ticket: null, good: 'wood', qty: 5, price: 10, sold: false, needsTrader: true, premium: false, small: null }];
     s = doCmd(doId(s, 'skip'), { t: 'open', screen: 'market' });
     expect(ids(s)).toContain('sell999');
-    expect(ids(s).some(i => /^w\d/.test(i))).toBe(false); // no Market, no Trader
+    expect(ids(s).some(i => /^w\d/.test(i))).toBe(false); // no Market
     const g = s.gold;
     s = doId(s, 'sell999');
     expect(s.gold).toBeGreaterThan(g);

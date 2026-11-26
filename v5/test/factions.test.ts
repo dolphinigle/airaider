@@ -1,0 +1,225 @@
+// D-1122: factions, part 1, the favour economy (docs/design/factions.artifact.html; D-1103 points 342-431). Golden tests on fixed
+// seeds: the ladder's fixed decay and its floor at 10, debt that stays, the Embassy's 2 favour a WP, the value lane paying once its
+// meter fills, the free lane's weeks and star, saved and carried rewards, a race blueprint opening the Inn's race tick, the T5
+// upgrade's +10%, a faction loot table's weights, a merc's origin, and the Market without a Trader.
+import { describe, expect, it } from 'vitest';
+import { P, choices, newGame, step } from '../src/engine';
+import type { GameState, LaneReward } from '../src/engine/types';
+import { makeBuilding, nodeState, treeOf, KIN_NODE } from '../src/engine/base';
+import { buildingModParts, activeNodes } from '../src/engine/base/rules';
+import { goodValue } from '../src/engine/base/tree';
+import { tileYield } from '../src/engine/base/tiles';
+import { GOODS, RACES } from '../src/engine/data';
+import { lootTable, factionOnlyRows } from '../src/engine/loot';
+import { restockMarket } from '../src/engine/roster';
+import {
+  EMBASSY, FACTION, FACTIONS, T5_NODE, addFavour, decayAt, deliverReward, factionGoldChance, factionLoot, factionLootRows, factionWeek, favour, favourKey,
+  isFavourKey, originOf, raceBlueprint, stepAt, t5Blueprint,
+} from '../src/engine/factions';
+
+/** A game with the Embassy built (factions open). */
+function withEmbassy(seed = 5): GameState {
+  const s = newGame({ seed });
+  s.base.buildings[EMBASSY] = makeBuilding(EMBASSY, 20);
+  return s;
+}
+/** One faction week with `add` favour made first (the Embassy's work, as the week's home work adds it). */
+function week(s: GameState, id: string, add: number): string[] {
+  s.stock[favourKey(id)] = (s.stock[favourKey(id)] ?? 0) + add;
+  return factionWeek(s, []);
+}
+
+describe('favour and the ladder (D-1103 points 375-382, 425)', () => {
+  it('decays by the reached step\'s fixed amount, never below 10; a debt and favour under 10 stay', () => {
+    const s = withEmbassy(), k = favourKey('woods');
+    const after = (fav: number): number => { s.stock[k] = fav; s.factions = { lanes: {}, blueprints: [], searches: [] }; factionWeek(s, []); return Math.round(s.stock[k]! * 1000) / 1000; };
+    expect(P.factions.ladder.map(after)).toEqual([10, 19.2, 21.2, 60.2, 120.8, 278.9, 559.3, 915.3]);
+    expect(after(15)).toBe(14);      // step 10: 1 a week
+    expect(after(10.5)).toBe(10);    // never below 10
+    expect(after(45)).toBe(26.2);    // the step reached (40) decides, not the next
+    expect(after(5)).toBe(5);        // under 10: no decay
+    expect(after(-30)).toBe(-30);    // a debt never recovers on its own (point 380)
+    expect(stepAt(39.9)).toBe(20);
+    expect(decayAt(1000)).toBe(84.7);
+  });
+  it('is a good worth 0.5 WP that the Embassy makes 2 a WP; shown as favour, never a goods line', () => {
+    expect(goodValue(favourKey('kingdom'))).toBe(0.5);
+    expect(tileYield(favourKey('kingdom'), 1)).toBe(2);
+    expect(isFavourKey('Western Kingdom favour')).toBe(true);
+    expect(isFavourKey('wood')).toBe(false);
+  });
+  it('moves only once the Embassy stands (point 349: "no faction" before it)', () => {
+    const s = newGame({ seed: 5 });
+    expect(addFavour(s, 'horde', 12, 'a quest')).toBeNull();
+    expect(favour(s, 'horde')).toBe(0);
+    expect(factionWeek(s, [])).toEqual([]);
+    const t = withEmbassy();
+    expect(addFavour(t, 'horde', 12, 'a quest')).toBe('Orc Horde favour +12 (a quest): 0 → 12.');
+    expect(favour(t, 'horde')).toBe(12);
+  });
+});
+
+describe('the Embassy (D-1103 points 351-355, 364, 379)', () => {
+  it('is a T2 production building: an Envoy (Negotiation), empty tiles set to a faction, at most half the factions in workers', () => {
+    const s = withEmbassy(), b = s.base.buildings[EMBASSY]!;
+    expect(b.tiles).toEqual([null, null]);
+    const slot = treeOf(EMBASSY).find(n => n.kind === 'slot')!;
+    expect(1 + slot.max!).toBe(Math.floor(FACTIONS.length / 2)); // 4 of 9
+    s.screen = { name: 'building', id: EMBASSY };
+    expect(choices(s).filter(c => c.cmd.t === 'makeUntil').length).toBe(FACTIONS.length);
+  });
+  it('makes 2 favour a WP on the tile set to the faction it lobbies, through the week', () => {
+    let s = withEmbassy(7);
+    const m = s.roster.mercs[2]!;
+    for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(id => id !== m.id);
+    s.base.buildings[EMBASSY]!.jobs[0]!.workers = [m.id];
+    s = step(s, { t: 'paint', building: EMBASSY, tile: 0, good: favourKey('woods') }).state;
+    s.screen = { name: 'base' };
+    const r = step(s, { t: 'endWeek' });
+    const made = r.state.report!.made[favourKey('woods')] ?? 0, w = r.state.base.wp[EMBASSY]!;
+    expect(made).toBeCloseTo(2 * w.tiles!.used * w.eff, 9); // 2 favour a WP on the tile (this worker's 0.93 WP, Effectiveness 1 at tier 1)
+    expect(made).toBeCloseTo(1.8637425, 7);
+    expect(favour(r.state, 'woods')).toBeCloseTo(made, 9); // under 10: no decay
+    expect(r.state.report!.net?.[favourKey('woods')]).toBeUndefined(); // not a goods line
+  });
+});
+
+describe('the value lane (points 375, 381-382, 427)', () => {
+  it('fills by the step\'s WP a week toward a pull worth 8 weeks of it (±10%), then pays from the faction\'s table', () => {
+    const s = withEmbassy(5), lines: string[] = [];
+    s.stock[favourKey('woods')] = 40;
+    for (let w = 1; w <= 16; w++) lines.push(...week(s, 'woods', 18.8).map(l => `week ${w}: ${l}`)); // favour held at 40 by its decay
+    const gifts = lines.filter(l => l.includes('sends a gift'));
+    expect(gifts).toEqual([
+      'week 8: Elven Woods sends a gift (favour 40): 678 gold.',
+      'week 16: Elven Woods sends a gift (favour 40): a 1½★ lootbox (Uncommon) + 1 gold.',
+    ]);
+    const v = s.factions!.lanes.woods!.value.cur!;
+    expect(v.step).toBe(40);
+    expect(v.need).toBeGreaterThanOrEqual(72 * 0.9);
+    expect(v.need).toBeLessThanOrEqual(72 * 1.1);
+    // the free lane ran beside it (40 is past 20): the race blueprint at week 12, then the better half star, 3★ in 16½ weeks
+    expect(s.factions!.lanes.woods!.free.cur).toEqual({ step: 20, need: 16.5, fill: 4, kind: 'unit', star: 3 });
+  });
+});
+
+describe('the free lane (points 383, 399, 428-430)', () => {
+  it('counts weeks: the race blueprint first (90% while not owned), then a unit of the race at the step\'s star, half a star above one time in 4 (slower)', () => {
+    const s = withEmbassy(5), lines: string[] = [];
+    s.stock[favourKey('woods')] = 20;
+    for (let w = 1; w <= 40; w++) lines.push(...week(s, 'woods', 0.8).map(l => `week ${w}: ${l}`)); // favour held at 20
+    expect(lines).toEqual([
+      'week 12: Elven Woods sends the Elf search blueprint: the Elf search is a free upgrade on the Factions screen; then the Inn\'s and the Captive Market\'s Kin notices can tick Elf.',
+      'week 23: Elven Woods sends a 2½★ elf recruit Unknown (favour 20): it waits on Unknowns.', // 10½ weeks after the blueprint
+      'week 33: Elven Woods sends a 2½★ elf recruit Unknown (favour 20): it waits on Unknowns.', // the ½ week left over carried
+    ]);
+    const t = s.roster.tickets.at(-1)!;
+    expect(t.star).toBe(2.5); // the usual star at 20
+    expect(t.from).toBe('faction');
+    expect(t.leans.some(l => l.kind === 'race' && l.name === 'elf' && l.strength === 'guaranteed')).toBe(true);
+    expect(s.factions!.blueprints).toEqual([raceBlueprint('elf')]);
+  });
+  it('a usual unit takes 10½ weeks, the better 16½ (Claude\'s split of the 12-week average)', () => {
+    expect(P.factions.freeWeeks).toEqual({ usual: 10.5, better: 16.5, blueprint: 12 });
+    expect(P.factions.free.map(f => f.star)).toEqual([2.5, 3, 3.5, 4]);
+  });
+});
+
+describe('saved rewards and leftover fill (point 382)', () => {
+  it('a reward is saved when favour falls below its step, resumed on the climb back; a climb finishes the one in progress first', () => {
+    const s = withEmbassy(5), k = favourKey('throne');
+    s.factions = { lanes: { throne: { value: { cur: { step: 40, need: 70, fill: 30, kind: 'pull' }, saved: [] }, free: { cur: null, saved: [] } } }, blueprints: [raceBlueprint('dragonkin')], searches: [] };
+    s.stock[k] = 30; factionWeek(s, []);                 // below 40: saved, no fill
+    const ln = s.factions.lanes.throne!;
+    expect(ln.value.cur).toBeNull();
+    expect(ln.value.saved).toEqual([{ step: 40, need: 70, fill: 30, kind: 'pull' }]);
+    s.stock[k] = 40 + 18.8; factionWeek(s, []);          // back at 40: resumed, +9
+    expect(ln.value.cur).toEqual({ step: 40, need: 70, fill: 39, kind: 'pull' } satisfies LaneReward);
+    expect(ln.value.saved).toEqual([]);
+    s.stock[k] = 160 + 39.2; factionWeek(s, []);         // climbed to 160: the 40 reward goes on, at 160's 18.7 a week
+    expect(ln.value.cur).toEqual({ step: 40, need: 70, fill: 57.7, kind: 'pull' });
+    s.stock[k] = 160 + 39.2; const lines = factionWeek(s, []); // full: it pays, the 1.4 left over carries into the 160 reward
+    expect(lines.length).toBe(1);
+    expect(ln.value.cur!.step).toBe(160);
+    expect(ln.value.cur!.fill).toBeCloseTo(57.7 + 18.7 - 70, 9);
+  });
+});
+
+describe('blueprints (points 368, 385, 399, 409)', () => {
+  it('the race blueprint makes the race search a free upgrade; bought, the Inn\'s Kin notice can tick that race', () => {
+    let s = withEmbassy(41);
+    s.base.buildings.Inn = makeBuilding('Inn', 3);
+    Object.assign(s.base.buildings.Inn.nodes, { t2: 1, [KIN_NODE]: 1 }); // a tier-2 node runs under its tier step
+    s.screen = { name: 'building', id: 'Inn' };
+    const raceTicks = (x: GameState): string[] => choices(x).filter(c => c.cmd.t === 'kinTick' && c.cmd.axis === 'race').map(c => (c.cmd as { value: string }).value);
+    expect(raceTicks(s)).toEqual([]);
+    expect(step(s, { t: 'kinTick', building: 'Inn', axis: 'race', value: 'elf', on: true }).events.some(e => e.t === 'error')).toBe(true);
+    deliverReward(s, FACTION.woods!, { step: 20, need: 12, fill: 12, kind: 'race' }, []);
+    const buy = choices(s).find(c => c.cmd.t === 'raceSearch')!;
+    expect(buy.id).toBe(`fs${RACES.indexOf('elf') + 1}`);
+    s = step(s, buy.cmd).state;
+    expect(raceTicks(s)).toEqual(['elf']);
+    expect(step(s, { t: 'kinTick', building: 'Inn', axis: 'race', value: 'elf', on: true }).events.some(e => e.t === 'error')).toBe(false);
+  });
+  it('the T5 upgrade: blocked without its blueprint; bought, +10% Effectiveness flat', () => {
+    const s = withEmbassy(5), b = makeBuilding('Library', 21);
+    s.base.buildings.Library = b;
+    Object.assign(b.nodes, { t2: 1, t3: 1, t4: 1 }); b.tier = 4;
+    const n = treeOf('Library').find(x => x.id === T5_NODE)!;
+    expect(nodeState(s, b, n).blocked).toBe('needs the Library T5 blueprint (a faction\'s gift at favour 1000)');
+    deliverReward(s, FACTION.woods!, { step: 1000, need: 12, fill: 12, kind: 't5' }, []);
+    expect(s.factions!.blueprints).toEqual([t5Blueprint('Library')]);
+    expect(nodeState(s, b, n).blocked === null || nodeState(s, b, n).blocked!.startsWith('short of')).toBe(true);
+    b.nodes[T5_NODE] = 1;
+    const part = buildingModParts(s, b, activeNodes(s, b), 0).find(p => p.label === 'T5 upgrade')!;
+    expect(part.value).toBeCloseTo(0.1, 9);
+  });
+});
+
+describe('each faction\'s loot table (points 397-399, 426-430)', () => {
+  it('the specific raise and Skill XP leave the general table; a faction deals them in its skills, weighing 5', () => {
+    const forms = (rows: ReturnType<typeof lootTable>) => rows.flatMap(r => Object.values(r.cells).flat()).filter(o => o.thing === 'item' && o.item.form === 'specific');
+    expect(forms(lootTable())).toEqual([]);
+    expect(factionOnlyRows().map(r => [r.row, r.weight])).toEqual([['itsRaise', 5], ['itsXp', 5]]);
+    const woods = factionLootRows(FACTION.woods!), w = (row: string) => woods.find(r => r.row === row)!.weight;
+    expect(woods.find(r => r.row === 'itsRaise')!.skills).toEqual(['Nature', 'Lore', 'Ranged']);
+    expect(w('skillXp')).toBe(5);          // XP items: the Skill XP row
+    expect(w('raise')).toBe(1);
+    const empire = factionLootRows(FACTION.empire!);
+    expect(['raise', 'addSkill', 'heal', 'attrTrade', 'rerollAttack', 'annul'].map(r => empire.find(x => x.row === r)!.weight)).toEqual([5, 5, 5, 5, 5, 5]); // Items
+    expect(factionLootRows(FACTION.horde!).find(r => r.row === 'captive')!.weight).toBe(5);
+    expect(factionLootRows(FACTION.tribes!).map(r => r.weight)).toEqual([...lootTable().map(r => r.weight), 5, 5]); // no loot lean
+    expect(Math.round(factionGoldChance(FACTION.kingdom!, 'medium') * 1000) / 1000).toBe(0.769); // Gold: 40% → 77% (point 429)
+    expect(factionGoldChance(FACTION.woods!, 'medium')).toBe(0.4);
+  });
+  it('a pull from it names the faction\'s skills and its race', () => {
+    const s = withEmbassy(11), got: string[] = [];
+    for (let i = 0; i < 40; i++) for (const d of factionLoot(s, 'woods', 1500, { difficulty: 'hard', level: 16 }).drops) {
+      if (d.kind === 'item' && d.item.form === 'specific') got.push(`${d.item.kind}:${d.item.skill}`);
+      if (d.kind === 'ticket' && d.ticket.kind !== 'material') expect(d.ticket.leans.some(l => l.kind === 'race' && l.name === 'elf')).toBe(true);
+    }
+    expect(got.length).toBeGreaterThan(0);
+    expect(got.every(g => /:(Nature|Lore|Ranged)$/.test(g))).toBe(true);
+  });
+});
+
+describe('a merc\'s origin (point 425) and the Market without a Trader (point 356)', () => {
+  it('origin: the race\'s faction or the factionless, read from the seed and id (no rng draw)', () => {
+    const s = newGame({ seed: 3 }), rng = [...s.rng];
+    const o = s.roster.mercs.map(m => originOf(s, m)?.name ?? null);
+    expect(s.rng).toEqual(rng);
+    expect(o).toEqual(s.roster.mercs.map(m => originOf(s, m)?.name ?? null));
+    let none = 0;
+    for (let i = 0; i < 1000; i++) if (!originOf(s, { id: `m${i}`, traits: [{ kind: 'race', name: 'orc' }] })) none++;
+    expect(Math.abs(none / 1000 - P.factions.factionless)).toBeLessThan(0.04);
+  });
+  it('the Market has no Job, no toggles, and every ware sells; its tier + 1 is the top tier of its goods', () => {
+    const s = newGame({ seed: 9 });
+    s.base.buildings.Market = makeBuilding('Market', 9);
+    expect(s.base.buildings.Market.jobs).toEqual([]);
+    expect(treeOf('Market').some(n => n.kind === 'toggle')).toBe(false);
+    const ws = restockMarket(s);
+    expect(ws.every(w => !w.needsTrader && !w.premium && !w.small)).toBe(true);
+    expect(ws.filter(w => w.good).every(w => (GOODS[w.good!]?.tier ?? 9) <= 2)).toBe(true); // a tier-1 Market: goods up to tier 2
+  });
+});

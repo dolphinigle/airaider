@@ -152,7 +152,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
   market: s => {
     const m = s.quest.market, b = s.base.buildings.Market;
     // D-1122 (D-1103 point 356): no Trader: every ware on the stall sells to whoever looks; the Market's tier sets its goods' tiers and its Unknowns' stars
-    const out = [merchantStall(s) ? `Travelling Merchant's stall (event${b ? '' : ', no Market built'}); goods ${P.quest.goodsMarkup.join('/')}× value by tier, Unknowns ${P.quest.marketMarkup}×` : b ? `Market stall, tier ${b.tier} (goods up to tier ${b.tier}); goods ${P.quest.goodsMarkup.join('/')}× value by tier, Unknowns ${P.quest.marketMarkup}×` : 'No Market built: selling only.'];
+    const out = [merchantStall(s) ? `Travelling Merchant's stall (event${b ? '' : ', no Market built'}); goods ${P.quest.goodsMarkup.join('/')}× value by tier, Unknowns ${P.quest.marketMarkup}×` : b ? `Market stall, tier ${b.tier} (goods up to tier ${Math.min(4, b.tier + 1)}); goods ${P.quest.goodsMarkup.join('/')}× value by tier, Unknowns ${P.quest.marketMarkup}×` : 'No Market built: selling only.'];
     if (b || merchantStall(s)) out.push(marketTicketText(s));
     if (isHalt(s)) out.push(`Winter: food costs ×${P.calendar.winterFoodMult} this week (no food is gathered).`);
     out.push(...m.map((w, i) => {

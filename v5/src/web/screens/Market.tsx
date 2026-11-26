@@ -1,15 +1,13 @@
-// Market (D-0300, D-0304, D-0320, D-0329; ui-language.md): a shop. The head row: the Trader Slot (the face, or empty with 🤝; its tip
-// the rule, a press the Market's card where that is listed) and the Unknowns fan with Pull all (rvall, or the one rv). The stall: a
-// shelf of ware NodeCards (a good's icon and ×qty, or an Unknown's card back; premium ones in a gold frame), each with its price
-// button (w<n>, wareOffer's price; greyed with the engine's reason in its tip); the goods that need the Trader on a second shelf
-// under one lock banner; the line on how often an Unknown turns up (in the work box above the stall); ↻ the weekly restock. The bag: Tabs of what sells now (relics, thralls and captives, Materials, Unknowns),
+// Market (D-0300, D-0304, D-0320; D-1122: no Trader, no premium; ui-language.md): a shop. The head row: the Unknowns fan with Pull all
+// (rvall, or the one rv). The stall: one shelf of ware NodeCards (a good's icon and ×qty, or an Unknown's card back), each with its price
+// button (w<n>, wareOffer's price; greyed with the engine's reason in its tip); the line on how often an Unknown turns up (in the work
+// box above the stall); ↻ the weekly restock. The bag: Tabs of what sells now (relics, thralls and captives, Materials, Unknowns),
 // each a tile with its price button (sell<n>); a placed relic shows 📌 and asks to confirm in a Popover. No Market built: a locked
 // shop sign, and the bag still sells. Goods never sell. In winter a ❄ Chip in the head says food costs more (the CLI's winter line).
 
 import { useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc, Ticket, Ware } from '../../engine/types';
-import { JOBS } from '../../engine/data';
-import { P, TYPE_GLYPH, awayIds, placeTier, choices, isHalt, marketMult, merchantStall, projectDims, slotName, ticketNo, unitStar, unplacePreview, starColor } from '../../engine/index';
+import { P, TYPE_GLYPH, choices, isHalt, marketMult, merchantStall, projectDims, slotName, ticketNo, unitStar, unplacePreview, starColor } from '../../engine/index';
 import { wareOffer } from '../../engine/roster';
 import { KIND_ICON, buildingImg, cap, findChoice, goodIcon } from '../look';
 import { GoodIcon } from '../GoodIcon';

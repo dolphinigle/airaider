@@ -76,7 +76,7 @@ function mercCard(s: GameState, m: Merc): string[] {
     ...moraleLines(s, m),
     ...hungerStatus(m).map(h => `  ${h.text}`),
     `  ${m.backstory}`,
-    `  Origin: ${originText(s, m)} (flavour, D-1122)`,
+    `  Origin: ${originText(s, m)} (flavour)`,
     ...(m.persona ? [`  ${m.persona}`] : []),
     ...(mercCardLine(s, m) ? [`  “${mercCardLine(s, m)}”`] : []),
     `  Attributes: ${ATTRS.map(a => `${a} ${attrText(m, a)}${attrTenths(m, a, false) !== m.attrs[a] ? `, rolled ${tenths(m.attrs[a])}` : ''}`).join(' · ')}`, // D-0457: one decimal, the relic's part apart

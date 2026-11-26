@@ -265,9 +265,15 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     specials: { 'Medium quests': "the board holds four quests, two easy and two medium (War Room tier 2)", 'Reward targeting (pick gold, relic, captive or material)': 'choose what quests pay', 'Hard quests': "adds the week's hard quest: one easy, two medium and one hard", 'Super lean': 'a ticked reward kind weighs 5x in the loot instead of 3x', 'Nightmare quests': 'adds a nightmare quest, the richest, that stays on the board up to 4 weeks (one try, a new one once a squad is sent), and a second hard quest in place of a medium: five quests in all' },
   },
   Market: {
-    icon: '🛒', gold: 'Louder Criers', role: 'A Trader buys and sells goods and Unknowns here.', build: 'A stall and an awning.',
+    icon: '🛒', gold: 'Louder Criers', role: 'Goods and Unknowns for sale; each step sells goods of a higher tier.', build: 'A stall and an awning.', // D-1122: no Trader, no toggles
     steps: [s('Bazaar', 'Stalls in a row.'), s('Trading Post', 'Wagons from three kingdoms.'), s('Merchant Quarter', 'Gold changes hands by the hour.')],
-    card: 'Buy goods and Unknowns', items: { Awnings: 'Awnings', Scales: 'Honest Scales', 'Dyed Banners': 'Dyed Banners' }, // D-0968: Guild Vaults moved to the Warehouse
+    card: 'Buy goods and Unknowns',
+  },
+  // D-1122 (D-1103 points 351-355, 364): the Embassy, the Envoys' house; its tiles make favour with the factions they lobby
+  Embassy: {
+    icon: '🏛️', gold: 'Finer Gifts', role: 'Envoys win favour with the factions, each tile lobbying one.', build: 'A guest hall with a flag for every people.', verb: 'wins',
+    steps: [s('Envoys\' Hall', 'Letters, seals and a patient clerk.'), s('Consulate', 'Each people has its own room.'), s('Grand Embassy', 'Kings send their best to dine here.')],
+    card: 'Favour with the factions',
   },
   Inn: {
     icon: '🏨', gold: 'Warmer Welcome', role: 'A Recruiter finds new mercs here.', build: 'A room with a bed for strangers.',

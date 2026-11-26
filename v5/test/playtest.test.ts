@@ -290,23 +290,20 @@ describe('E-0042 playtest round 6 fixes', () => {
     expect(choices(s).some(c => c.id === 'rsrelic')).toBe(false);
   });
 
-  it('a Trader away on the quest leaves the stall to its small stock, as every away worker idles their slot (D-0329)', async () => {
-    const { traderAtWork, restockMarket } = await import('../src/engine/roster');
+  // D-1122 (D-1103 point 356): the Trader is gone, so nobody away can close the stall: every ware sells (was: a Trader away left the small stock, D-0329)
+  it('with the Market built every ware on the stall sells, whoever is away (D-1122: no Trader)', async () => {
+    const { stallOpen, restockMarket } = await import('../src/engine/roster');
     const { renderScreen } = await import('../src/cli/screen');
     let s = planBase(4);
     s.gold = 1e4; s.stock.wood = 100;
-    const m = s.roster.mercs[0]!;
-    (m.skills as Record<string, unknown>).Negotiation = { star: 1, level: 1, xp: 0 };
-    run(s, [{ t: 'build', building: 'Library' }, { t: 'research', building: 'Market' }, { t: 'build', building: 'Market' }, { t: 'assign', unit: m.id, building: 'Market', job: 0 }]);
-    expect(traderAtWork(s)).toBe(true);
-    s.quest.plan.squad = [m.id];
-    expect(traderAtWork(s)).toBe(false);
+    run(s, [{ t: 'build', building: 'Library' }, { t: 'research', building: 'Market' }, { t: 'build', building: 'Market' }]);
+    expect(stallOpen(s)).toBe(true);
+    s.quest.plan.squad = [s.roster.mercs[0]!.id];
     s.quest.market = restockMarket(s);
     s = step(s, { t: 'open', screen: 'market' }).state;
-    expect(renderScreen(s, choices(s))).toContain('the Trader is away on the quest: the small stock of goods'); // D-0795
+    expect(renderScreen(s, choices(s))).toContain('Market stall, tier 1');
     const ids = new Set(choices(s).flatMap(c => (c.cmd.t === 'buyWare' ? [c.cmd.ware] : [])));
-    expect(s.quest.market.filter(w => ids.has(w.id)).every(w => !w.needsTrader)).toBe(true);
-    expect(s.quest.market.filter(w => w.needsTrader).length).toBeGreaterThan(0);
+    expect(s.quest.market.every(w => ids.has(w.id))).toBe(true);
   });
 
   it('Fill leaves a Patient on its Infirmary bed while others can go, as the board odds do', () => {

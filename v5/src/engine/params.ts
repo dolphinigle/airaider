@@ -567,16 +567,8 @@ export const P = {
     // premium shows with chance `premium`, only when a Trader worked the stall. A ticket on the stall is bought by whoever looks.
     // D-0811 (the designer: "35% with one is too harsh. with one should be 50% to 100% of one ticket i think."): with a Trader at work the
     // chance by Market tier 2 / 3 / 4 (the Trader place opens at tier 2); was 0.35 at every tier
-    marketTicket: { none: 0.10, trader: [0.5, 0.75, 1.0] as number[], premium: 0.15 },
+    marketTicket: { none: 0.10, trader: [0.5, 0.75, 1.0] as number[] }, // D-1122 (D-1103 point 356): by the Market's tier now (none at tier 1, trader at 2 / 3 / 4); the premium chance, the small stock's marketSmallWares and marketSmallGoodTier, premiumRows, premiumStarUp and quest.premiumMarkup retired with the Trader
     forgeMaterial: 1,        // D-0797, D-0802: Material Unknowns that join the Unknowns when the Forge is built (once a game)
-    marketSmallWares: 2,     // D-0329 (sketch): of the week's wares, the goods among this many first sell without a Trader (with the
-                             //   standing goods at the smallest bundle, P.roster.marketStandingQty[0]); the rest need one (an Unknown never does, D-0795)
-    marketSmallGoodTier: 1,  // D-0329 ("SMALL amount of items"): standing goods up to this tier sell without a Trader (tier 1: wood,
-                             //   water, vegetables, flax, herbs, linen); exit check: all standing goods made 26 of 34 wares buyable without one
-    premiumRows: 2,          // D-0329 (sketch +1 to +2): a premium ticket's quality-star row sits this many rows above the week's wares,
-                             //   at the roster's top level (the wares: its median)
-    premiumStarUp: 0.5,      // D-0329 "better than the week's wares": the premium quality star is its row's roll plus this (capped 4.5★, never
-                             //   5★), so no premium is the plain 1★ (exit check: two rows up alone rolled 1★ 74% of the time)
     marketOwnGoods: 0.75,    // E-0039 r2 sketch: a goods ware is one the base uses or builds with this often (quests.md Open details "Market quality")
   },
 
@@ -779,7 +771,6 @@ innRows: [
     innSeekStrength: 'probably' as 'guaranteed' | 'likely' | 'probably' | 'maybe',
     marketMarkup: 2,         // balance.md, D-1025 point 2: an Unknown on the stall costs 2 × its value
     goodsMarkup: [1.5, 2, 3, 4] as number[], // D-1025, D-1085: the Market's goods markup by tier; was [2, 3, 4, 5]
-    premiumMarkup: 4,        // D-0329 (sketch 3–5×): a premium ticket's price × its value, above the usual markup (the late gold sink)
     tierStart: [1, 7, 12, 17], // balance-numbers.md "quests": the level each tier starts at (TIER_START): a quest's materials are its level's tier's (D-1054)
     // D-1097 points 13, 14: half a card's value is gold, the other half a loot pull (P.loot; engine/loot): the drop slots, their kinds and the
     // discount (D-1088) are gone
