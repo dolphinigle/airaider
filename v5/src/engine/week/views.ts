@@ -22,6 +22,7 @@ import { standingAt } from '../base/ladder';
 import { allUnits, clone, moraleArrowText, round1 } from '../util';
 import { figText } from '../base/wp';
 import { previewWeek, projectHome, stockView, unmetByNeed, type HomeProjection, type WeekPreview } from './index';
+import { moodletRows, type MoodletRow } from '../relations/moodlets';
 
 const EPS = 1e-9;
 const n1 = (x: number): string => String(round1(x) || 0); // one decimal at most, never "-0" (ui-language.md section 4)
@@ -135,24 +136,26 @@ export interface MoraleParts {
   relic: number;                          // the room (cell) relic
   unmet: { need: string; v: number }[];   // D-0546: each basic need left unmet this week and its penalty (negative)
   control: number;                        // D-1063: a thrall's Terror lost to the Control shortfall (0 or negative; mercs 0)
-  own: number;                            // traits + relic + unmet + control: the parts that are not needs
+  moodlets: MoodletRow[];                 // D-1123: its Morale moodlets this week (mercs), each with its Morale
+  own: number;                            // traits + relic + unmet + control + moodlets: the parts that are not needs
   total: number;                          // the projected Morale (Terror)
 }
 export function moraleParts(s: GameState, m: Merc): MoraleParts {
   const p = projectWeek(s), u = allUnits(p.projected).find(x => x.id === m.id);
-  if (!u) return { needs: { ...m.needs }, traits: [], relic: 0, unmet: [], control: 0, own: 0, total: m.morale }; // leaves this week: no projection
+  if (!u) return { needs: { ...m.needs }, traits: [], relic: 0, unmet: [], control: 0, moodlets: [], own: 0, total: m.morale }; // leaves this week: no projection
   const traits = u.thrall ? [] : u.traits.flatMap(t => (P.morale.traitMorale[t.name] ? [{ name: t.name, v: traitPointOf(t.name, u.level) }] : [])); // D-1054
   const relic = roomRelicMorale(p.projected, u), unmet = unmetMorale(u), total = p.morale[m.id] ?? u.morale;
   // D-1063: the thrall's Terror is its needs and cell relic x Control / Defiance: the cut is its own row (setMorale's rounding stays in it)
   const control = u.thrall ? Math.min(0, Math.round((total - Object.values(u.needs).reduce((a, b) => a + b, 0) - relic) * 100) / 100) : 0;
-  return { needs: { ...u.needs }, traits, relic, unmet, control, own: traits.reduce((a, t) => a + t.v, 0) + relic + unmet.reduce((a, x) => a + x.v, 0) + control, total };
+  const moodlets = u.thrall ? [] : moodletRows(u, p.projected.week); // D-1123: setMorale's moodlet term, row by row
+  return { needs: { ...u.needs }, traits, relic, unmet, control, moodlets, own: traits.reduce((a, t) => a + t.v, 0) + relic + unmet.reduce((a, x) => a + x.v, 0) + control + moodlets.reduce((a, x) => a + x.morale, 0), total };
 }
 
 /** D-0546: each basic need this week as planned leaves unmet, with the mercs it leaves unmet (names; the projection's consumeNeeds). */
 export const unmetMercs = (s: GameState): Record<string, string[]> => unmetByNeed(projectWeek(s).projected);
 
 /** One line of a unit's Morale (Terror) breakdown, RimWorld's mood list (D-0541). */
-export interface MoraleRow { kind: 'need' | 'trait' | 'relic' | 'penalty'; label: string; icon: string; value: number; tip: string[] }
+export interface MoraleRow { kind: 'need' | 'trait' | 'relic' | 'penalty' | 'moodlet'; label: string; icon: string; value: number; tip: string[] }
 export interface MoraleSources {
   stat: 'Morale' | 'Terror';
   rows: MoraleRow[];        // highest first: what gives the most, the 0 rows (a need not met, with why), then what takes
@@ -198,6 +201,8 @@ export function moraleSources(s: GameState, m: Merc): MoraleSources {
   // D-1067: the Morale buildings' staff serve the thralls too
   if (terror && (parts.needs.Service ?? 0) > EPS) rows.push({ kind: 'need', label: 'Staff service', icon: '🎭', value: parts.needs.Service!, tip: ['the Morale buildings\' staff serve the thralls as well as the mercs'] });
   for (const t of parts.traits) rows.push({ kind: 'trait', label: t.name, icon: traitGlyph(m.traits.find(x => x.name === t.name)?.kind ?? 'personality', t.name), value: t.v, tip: [`trait: ${t.v > 0 ? '+' : ''}${n1(t.v)} ${terror ? 'Terror' : 'Morale'}`] });
+  // D-1123: each Morale moodlet (its points this week, faded, and the weeks it has left)
+  for (const x of parts.moodlets) rows.push({ kind: 'moodlet', label: x.label, icon: x.morale > 0 ? '☺' : '☹', value: x.morale, tip: [`moodlet: ${x.points > 0 ? '+' : ''}${n1(x.points)} points (1% of the level's Morale each)${x.left == null ? ', while it lasts' : `, ${x.left} week${x.left === 1 ? '' : 's'} left, fading`}`] });
   if (Math.abs(parts.relic) >= 0.005) rows.push({ kind: 'relic', label: terror ? 'Cell relic' : 'Room relic', icon: RUNG_GLYPH.relic!, value: parts.relic, tip: [`the relic in ${terror ? 'its cell' : 'its room'}`] });
   // D-1063: the Control shortfall cuts every thrall's Terror to Control / Defiance
   if (terror && parts.control <= -0.005) rows.push({ kind: 'penalty', label: controlView(s).text, icon: '🔗', value: parts.control, tip: ['Control short: more Thrall masters at the Torture Chamber (or its Effectiveness) bring it back'] });
@@ -211,7 +216,7 @@ export function moraleSources(s: GameState, m: Merc): MoraleSources {
 }
 
 /** One source of the base's mean Morale (Terror): its mean over the units, and the units that get least from it. */
-export interface MoraleBreakdownRow { kind: 'need' | 'traits' | 'relic' | 'penalty' | 'other'; label: string; icon: string; value: number; low: string[] }
+export interface MoraleBreakdownRow { kind: 'need' | 'traits' | 'relic' | 'penalty' | 'moodlet' | 'other'; label: string; icon: string; value: number; low: string[] }
 export interface MoraleBreakdown {
   stat: 'Morale' | 'Terror';
   n: number;               // the units averaged
@@ -245,6 +250,8 @@ export function moraleBreakdown(s: GameState, who: 'mercs' | 'thralls' = 'mercs'
   rows.push({ kind: 'traits', label: 'Traits', icon: TRAIT_KIND_GLYPH.personality!, value: mean(ps.map(x => traits(x.p))), low: least(traits) });
   rows.push({ kind: 'relic', label: terror ? 'Cell relics' : 'Room relics', icon: RUNG_GLYPH.relic!, value: mean(ps.map(x => x.p.relic)), low: least(p => p.relic) });
   if (terror) rows.push({ kind: 'penalty', label: controlView(s).text, icon: '🔗', value: mean(ps.map(x => x.p.control)), low: [] }); // D-1063
+  const mood = (p: MoraleParts): number => p.moodlets.reduce((a, x) => a + x.morale, 0); // D-1123
+  if (!terror) rows.push({ kind: 'moodlet', label: 'Moodlets', icon: '☺', value: mean(ps.map(x => mood(x.p))), low: least(mood) });
   const unmet = [...new Set(ps.flatMap(x => x.p.unmet.map(u => u.need)))];
   for (const need of unmet) {
     const v = (p: MoraleParts): number => p.unmet.find(u => u.need === need)?.v ?? 0;

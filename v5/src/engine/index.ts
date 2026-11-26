@@ -14,6 +14,7 @@ import { applyAiText, pruneAi, recruitRequest } from './text';
 import { applyInventoryCommand, inventoryChoices, newInventory } from './inventory';
 import { applyFactionsCommand, factionsChoices } from './factions';
 import { chronicleStep, rememberFounders } from './chronicle';
+import { newRelations, relationsStep, seedPairs } from './relations';
 
 export * from './types';
 export { P, levelRow, levelValue, workW } from './params';
@@ -113,6 +114,8 @@ export {
 } from './factions';
 // D-1121 (engine/chronicle): memories and the chronicle: the kinds table, remember() (other systems' writer), the reads both UIs show
 export { MEMORY_KINDS, chronicleView, memoriesOf, memoryRarity, memoryRows, memoryText, namesText, personName, remember, sharedMemories, type ChronicleView, type MemorialCard, type MemoryInput, type MemoryKind, type MemoryRow } from './chronicle';
+// D-1123 (engine/relations): relationships and the Morale moodlets: the reads both UIs show (the card's Relations, the blurb, the moodlet rows)
+export { blurb, chemistry, chemParts, chemWhy, goodChance, kinTie, kinWord, moodletRows, nextStatus, opinion, orientationOf, pairOf, partnerOf, pointsMorale, postRelationshipNotice, relationsView, statusWord, tiesAmong, tiesOf, whereText, type MoodletRow, type RelationRow, type RelationsView } from './relations';
 // D-0628 (week/summary.ts): the End week confirmation's content, both UIs
 export { PLAN_LANES, endWeekSummary } from './week/summary';
 export type { EndWeekGood, EndWeekLane, EndWeekSummary } from './week/summary';
@@ -148,6 +151,8 @@ export function newGame(opts: NewGameOpts): GameState {
   recountPrestige(s, []); // D-0292: the starting base's small sources (prestige.md Open details)
   s.quest.board = makeBoard(s);
   rememberFounders(s); // D-1121: the chronicle opens with the founders joining
+  s.relations = newRelations(); // D-1123: the founders' first standings (silent: a first impression is not news)
+  for (const m of s.roster.mercs) seedPairs(s, m.id);
   return s;
 }
 
@@ -183,6 +188,7 @@ export function step(input: GameState, cmd: Command, listed?: Choice[]): StepRes
   settle(s, ev);
   syncWorn(s);
   syncOver(s);
+  relationsStep(input, s, ev); // D-1123: newcomers roll kin and take their first standings; a unit gone gives its leaving moodlets
   chronicleStep(input, s, ev); // D-1121: the step's memories, from its events and what changed on the units
   pruneAi(s);
   return { state: s, events: ev };

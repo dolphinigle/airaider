@@ -29,6 +29,7 @@ import { adoptPrep, checkPrep, keepPrep, prepMark } from './prep';
 import { P } from '../params';
 import { combineWeek, inventoryOpen } from '../inventory';
 import { factionWeek, factionsOpen, isFavourKey } from '../factions';
+import { relationsWeek } from '../relations';
 
 export { weekPlan } from './plan';
 export { prepPending, reportPending } from './prep';
@@ -300,7 +301,8 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const fed = noFed();
   const used = consumeNeeds(s, ev, fed);          // 4. need and dread baskets; the five basic rations always (D-0300, D-0302, D-0451)
   const hungerLines = hungerWeek(s, fed, ev);     // 4b. D-0426, D-0449: Food- and Drink-short streaks; a merc short P.food.leaveAt weeks in a row leaves
-  setMorale(s, ev);                               // 5. Morale and Terror from consumption (D-0291, D-0300)
+  const companyLines = relationsWeek(s, away, gone); // 4c. D-1123: the week's interactions, statuses, couples and moodlets (its own dice stream)
+  setMorale(s, ev);                               // 5. Morale and Terror from consumption (D-0291, D-0300); D-1123: the moodlets one more term
   const wages = payWages(s, ev);                  // 6. wages, even into debt (D-0298)
   const xp0 = new Map(allUnits(s).map(m => [m.id, xpBar(m).xp])), lv0 = new Map(allUnits(s).map(m => [m.id, m.level])), ev7 = ev.length;
   weeklyXp(s, work, away.length > 0, ev);         // 7. skill XP from work, lessons (both training buildings) and the quest (D-1094: the level follows the top skill)
@@ -331,6 +333,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     skillUps,
     skillXp,
     rungs: ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.rung ? [e.rung] : [])), // D-0593: the rungs paid this week, for the popup
+    ...(companyLines.length ? { company: companyLines } : {}), // D-1123: "In the company": the relationship notices since the last report
     forged: forged ? { relic: forged.relic, reforged: forged.reforged, by: forged.by } : null, // D-0802: the relic the Forge made (or re-forged), for the reveal
     combined: combined ? { relic: combined.relic } : null, // D-0968: the combined relic, for the foresee copy's AI name
     lines: [`Gold ${gold0} → ${s.gold}.`, ...forgeLines, ...combineLines, ...wardLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...factionLines, ...lessonSummary(s, work, gone)],

@@ -121,6 +121,7 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
       ...(innResult(s) ? [`  ${innResult(s)!.line}${innResult(s)!.came.map(t => ` [${ticketShown(t)}]`).join('')}`] : []), // the Inn's result (the designer's note)
       ...xpLines(s),
       ...reportTalk(r).map(t => `  ${t.about === 'held' ? '! ' : ''}"${t.line}" (${unitName(s, t.unit)}${t.face ? `, ${t.face}` : ''}${t.why ? `: ${t.why}` : ''})`), // D-0590: one dialogue block, the reason after the name; D-0607: a held level-up marked "!"
+      ...(r.company?.length ? ['  In the company:', ...r.company.map(l => `    ${l}`)] : []), // D-1123: the relationship notices since the last report
       ...(r.heldMore?.length ? [`  ! ${r.heldMore.length} more held by Morale: ${r.heldMore.map(id => unitName(s, id)).join(', ')}`] : []), // D-0607: past the two who speak
       ...r.work.map(w => `  ${unitName(s, w.unit)} (${roles(w.building) > 1 ? `${w.job} @ ${w.building}` : w.building}): ${r1(w.wp)} WP → ${Object.entries(w.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || effectOf(s, w.building, w)}`),
       `  Made: ${Object.entries(r.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'} · Used: ${Object.entries(r.used).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'}`,

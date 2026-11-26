@@ -42,7 +42,16 @@ export const MEMORY_KINDS: Record<string, MemoryKind> = {
   injured: { text: ['{who} was hurt: {about} ({star})[ at {place}].'], rarity: 'star', rule: "the wound's star", fold: 'Hurt {n} times.' },
   healed: { text: ['{who} recovered from {about} ({star}).'], rarity: 'star', rule: "the wound's star", fold: 'Recovered {n} times.' },
   skill_star: { text: ["{who}'s {about} reached {star}."], rarity: 'star', rule: "the new star's", fold: 'Skills rose ½★ {n} times.' },
-  tie: { text: ['{who} became {about}.'], rarity: 'given', rule: 'by weight: friends Uncommon to married Legendary (P.memories.tieTier)' },
+  // D-1123: the Relationships system's notices (relations postRelationshipNotice): {how} by the notice's kind, {about} the interaction that
+  // tipped it, the wedding's week or the family word; its rarity the notice's star (friends Uncommon to a wedding Legendary, P.memories.tieTier's ends)
+  tie: {
+    text: ['{who} {how} {with}[ ({about})].', '{who} {how}[ ({about})].'], rarity: 'given', rule: "the notice's star: friends Uncommon to a wedding Legendary (P.memories.tieTier)",
+    how: {
+      friend: 'became friends', goodFriend: 'became good friends', bestFriend: 'became best friends', rival: 'became rivals', nemesis: 'became nemeses',
+      drifted: 'drifted apart', hatchet: 'buried the hatchet', love: 'fell in love', engaged: 'got engaged', wedding: 'were married', trouble: 'are a couple in trouble',
+      brokeUp: 'broke up with', divorced: 'divorced', madeUp: 'made up and are a couple again', kinFound: 'turned out to be kin of', kinChains: 'was taken captive, kin of', '*': 'grew close',
+    },
+  },
   found: {
     text: ['{who} found a {star} {how}[ at {place}].', 'The company got a {star} {how}.'], rarity: 'star', rule: "the thing's own",
     how: { recruit: 'recruit Unknown', captive: 'captive Unknown', material: 'Material Unknown', relic: 'relic', '*': 'find' }, fold: 'Found {n} things.',

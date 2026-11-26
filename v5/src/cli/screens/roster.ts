@@ -12,6 +12,7 @@ import {
 import { gateText, mercLine, r1, type Render } from './common';
 import { lessonBlock } from './base';
 import { memoryLines } from './chronicle';
+import { relationLines } from './relations';
 
 /** The Broker's Hall's requests as the pens see them (what each captive is wanted for). */
 const brokerWants = (s: GameState): string[] => {
@@ -87,6 +88,7 @@ function mercCard(s: GameState, m: Merc): string[] {
     `  Traits: ${m.traits.map(t => `${t.name} (${t.kind}${t.skin ? `, shown as ${t.skin}` : ''})`).join(', ')}`,
     `  Injuries: ${m.injuries.map(i => `${injuryLabel(i)} ${i.attr} ${signedTenths(injuryTenths(i))} (${injuryFee(i.star)} gold)`).join(', ') || 'none'} (${m.injuries.length}/${P.roster.maxInjuries}; a down past them stacks on one)${m.injuries.length ? ` · a bed heals the worst first: ${injuryLabel(worstInjury(m)!)}, ${healFeeText(s, m)}` : ''}`,
     ...slotLines(s, m),
+    ...relationLines(s, m.id), // D-1123: the card's Relations row
     ...memoryLines(s, m.id), // D-1121: the card's Memories
   ];
 }
@@ -103,6 +105,7 @@ function captiveCard(s: GameState, c: Merc): string[] {
     `  Skills (BASE levels): ${ALL_SKILLS.filter(k => c.skills[k]).map(row).join(' · ')}`,
     ...captiveWants(s, c).map(w => `  Broker's Hall: ${w}`),
     `  Traits: ${c.traits.map(t => `${t.name} (${t.kind}${t.skin ? `, shown as ${t.skin}` : ''})`).join(', ')}`,
+    ...relationLines(s, c.id), // D-1123: a captive's family
   ];
 }
 

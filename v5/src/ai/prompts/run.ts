@@ -22,12 +22,12 @@ export function runPrompt(r: RunReq): AiPrompt {
   return r.after ? afterPrompt(r) : beforePrompt(r);
 }
 
-/** a merc as one plain line: id, name, persona and traits, then how they talk, a dealt quirk (D-0548: the part after the semicolon,
+/** a merc as one plain line: id, name, persona and traits, its ties to the squad (D-1123: the blurb, only for family or a status), then how they talk, a dealt quirk (D-0548: the part after the semicolon,
  *  on the departure call of one quest in P.ai.quirkEvery) and their own sample lines; empty parts left out */
 function mercLine(m: RunReq['party'][number]): string {
   const [tone = '', quirk = ''] = m.speech.split(';').map(x => x.trim()), who = [m.persona, m.traits.join(', ')].filter(Boolean).join('; ');
   const says = (m.speechExamples ?? []).map(x => `"${x}"`).join(' ');
-  return `${m.id} ${m.name}${who ? `: ${who}` : ''}.${tone ? ` Talks: ${tone}.` : ''}${quirk ? ` Habit, used in just one of their lines: ${quirk}.` : ''}${says ? ` Says things like: ${says}` : ''}`;
+  return `${m.id} ${m.name}${who ? `: ${who}` : ''}.${m.ties?.length ? ` ${m.name} to the squad: ${m.ties.join('; ')}.` : ''}${tone ? ` Talks: ${tone}.` : ''}${quirk ? ` Habit, used in just one of their lines: ${quirk}.` : ''}${says ? ` Says things like: ${says}` : ''}`;
 }
 const header = (r: RunReq): string[] => [
   `Quest: ${r.title}. ${r.hook}`,
