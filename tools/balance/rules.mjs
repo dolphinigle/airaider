@@ -83,7 +83,7 @@ export function checkRules(D, C, ops) {
   if (D.start.stock.herbs || D.start.stock.linen) bad('R25', 'the opening holds herbs or linen', 'OPENING_OUT');
   for (const r of D.rows) if (r.stallGoods > 1e-9 && r.L < T.WALK_MARKET) bad('R25', `Lv ${r.L}: goods bought at the stall before the Market stands (Lv ${T.WALK_MARKET})`, 'WALK_MARKET');
   // R26: starting wood
-  if (D.start.stock.wood !== Math.max(T.START_WOOD, Math.ceil((D.start.derivedWood / (D.goods.wood?.value ?? 1)) * 100 - 1e-9) / 100) || W('start.stock')?.wood !== D.start.stock.wood) bad('R26', `starting wood ${W('start.stock')?.wood}, the rule's max(${T.START_WOOD}, the derived)`, 'START_WOOD');
+  if (D.start.stock.wood + 1e-9 < Math.max(T.START_WOOD, Math.ceil((D.start.derivedWood / (D.goods.wood?.value ?? 1)) * 100 - 1e-9) / 100) || (D.start.stock.wood > T.START_WOOD + 1e-9 && D.start.stock.wood > D.start.lows.wood + 1e-9 && !D.start.raised?.wood) || W('start.stock')?.wood !== D.start.stock.wood) bad('R26', `starting wood ${W('start.stock')?.wood}, the rule's max(${T.START_WOOD}, the derived)`, 'START_WOOD');
   // R27: the no-linen path is computed on the walkthrough (its viability by another way is the player's: shown, not checked)
   for (const w of D.walk) if (!Number.isFinite(w.noLinen)) bad('R27', `Lv ${w.L}: the no-linen column is not computed`, 'derive.mjs walk');
   // R28: Lv 1-3 weeks
@@ -235,5 +235,36 @@ export function checkRules(D, C, ops) {
   // R85 (D-1100 point 26): a weekly quest's odds assume only a pack the walkthrough has bought: the T1 walkthrough buys no Arsenal (its
   // buildings are WALK_ORDER's need buildings and their makers, the Library, the Contracts Office and the Market), so no T1 weekly quest packs
   for (const r of D.rows) if (r.tier === 1 && T.QUEST[r.wq.d].pack.length) bad('R85', `Lv ${r.L}: the weekly quest ${r.wq.d} assumes a pack (${T.QUEST[r.wq.d].pack.join(', ')}) the T1 walkthrough has not bought`, 'WALK_MEDIUM');
+  // ---- D-1128's rules (R103-R108)
+  // R103 (D-1103 points 497, 499): a basic need is unmet only when the merc got none of its goods (a ration drawn meets it, Food too): the
+  // walkthrough's penalty reads only the needs whose good the opening holds none of and whose building does not serve yet; Food serves from Lv 1
+  for (const w of D.walk) { const i = w.L - 1, exp = mo.outNeeds[i].reduce((a, n) => a + (T.UNMET_ITEMS[n] ?? 0), 0) * mo.inc[0];
+    if (mo.outNeeds[i].some(n => !T.OPENING_OUT.includes(n) || T.WALK_ORDER.slice(0, mo.served[i]).includes(n)) || !near(mo.unmetAt[i], exp)) bad('R103', `Lv ${w.L}: the walkthrough charges an unmet need that has goods (${mo.outNeeds[i].join(', ')})`, 'OPENING_OUT or UNMET_ITEMS'); }
+  if (T.WALK_ORDER[0] !== 'Food') bad('R103', 'the walkthrough does not serve Food from Lv 1', 'WALK_ORDER');
+  // R104 (D-0426, D-1128): the T1 weekly ledger runs the engine's calendar: no halted good is made in a halt week, at least one winter falls
+  // in T1, and from the written opening no good goes under 0 through it (R24's check reads the same ledger)
+  { const hw = D.weekly.filter((w, k) => D.haltWeeks[k]);
+    if (!hw.length) bad('R104', 'no winter (halt week) falls in the T1 weekly ledger', 'P.calendar');
+    const food = new Set(C.foodGoods ?? []), halted = Object.entries(T.WALK_MAKERS).filter(([, mk]) => C.P.calendar.haltBuildings.includes(mk)).map(([n]) => ({ Food: 'vegetables', Drink: 'water', Hygiene: 'wood', Medicine: 'herbs', Clothing: 'linen' })[n]).filter(g => g && food.has(g));
+    for (const w of hw) for (const g of halted) if ((w.made[g] ?? 0) > 1e-9) bad('R104', `week ${w.week}: ${g} is made in a halt week`, 'derive.mjs runWeekly');
+    if (D.weekly.some(w => Object.values(w.stock).some(x => x < -1e-6))) bad('R104', 'a good goes under 0 on the weekly ledger from the written opening', 'the opening'); }
+  // R105 (D-1125, D-1128): the biome is +-10% on two gatherers' goods (the designer's), the work and the table's WP unchanged; the opening
+  // holds each good's lowest point over every land biome a base can settle on
+  if (C.P.worldMap.bonus !== 0.1 || C.P.worldMap.penalty !== 0.1) bad('R105', `the biome is +${C.P.worldMap.bonus} / -${C.P.worldMap.penalty}, not the designer's 10%`, 'P.worldMap');
+  for (const g of ['vegetables', 'water', 'wood']) { const need = Math.max(...D.winter.lows.map(l => l[g])), have = (D.start.stock[g] ?? 0) * (D.goods[g]?.value ?? 1);
+    if (have + 1e-6 < need) bad('R105', `the opening holds ${r2(have)} WP of ${g}, under its lowest point on some biome (${r2(need)})`, 'the opening'); }
+  // R106 (D-1103 points 366, 370, 379, 382; D-1128): one Embassy worker at a step's jump row holds its value step, at the Embassy's own
+  // Effectiveness (no toggles: the row's less the toggles' share); a tier's two lanes total 1 to 1.1 workers; a point is 0.5 WP
+  { const F = D.factions, val = W('factions.value'), dec = W('factions.decay'), fw = C.P.factions.favourWp;
+    if (fw !== 0.5) bad('R106', `a favour point is worth ${fw} WP, not the designer's 0.5`, 'P.factions.favourWp');
+    for (const v of val) { const L = v.level, e = BASE(L) * (1 + row(L).mEff); if (!near(v.wp, Math.round(e * 100) / 100, 1e-6)) bad('R106', `the ${v.step} step pays ${v.wp} WP a week, one Embassy worker at Lv ${L} makes ${r2(e)}`, 'balance-apply (factions.value)'); }
+    F.workers.forEach((n, i) => { if (i >= 2 && (n < 1 - 1e-6 || n > 1.1 + 0.01)) bad('R106', `step ${F.ladder[i]}: its decay takes ${r2(n)} Embassy workers at its row (1 to 1.1)`, 'factions.decay'); });
+    if (!eqJ(dec, F.decay)) bad('R106', `params.ts's factions.decay ${JSON.stringify(dec)} is not the derivation's ${JSON.stringify(F.decay)}`, 'balance-apply (factions.decay)');
+  // R107 (D-1103 point 402): quest favour is free, outside the budget: 10% of a quest's budget, 30% with a weird mod, a request 10% of its S;
+  // one faction's share of the faction deals at the cap pays at least the free lane's 0.1 worker at Lv 11 / 16 / 21 (point 382's "the extra 0.1")
+    const B = C.P.factionDeals.bonus; if (B.quest !== 0.1 || B.weird !== 0.3 || B.request !== 0.1) bad('R107', 'quest favour is not the designer\'s 10% / 30% / 10%', 'P.factionDeals.bonus');
+    for (const a of F.atRow) if (a.perWeek + 1e-9 < a.freeUpkeep) bad('R107', `Lv ${a.L}: one faction's deals pay ${r2(a.perWeek)} WP of favour a week, under the free lane's ${r2(a.freeUpkeep)}`, 'P.factionDeals'); }
+  // R108 (D-1103 point 368, D-1128): the T5 upgrade is postgame, outside the table: no purchase counts it, and the split has no T5 source
+  if (D.buys.some(b => /T5/.test(b.what))) bad('R108', 'a T5 upgrade is counted as a purchase', 'derive.mjs the purchases');
   for (const L of LEVELS) if (lootUnlocks(L).goodsMax !== Math.min(4, tierOf(L) + 1)) bad('R84', `Lv ${L}: a pull deals goods to tier ${lootUnlocks(L).goodsMax}, the rule's ${Math.min(4, tierOf(L) + 1)}`, 'lootUnlocks');
 }

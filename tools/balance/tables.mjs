@@ -143,6 +143,16 @@ export const BLOCKS = {
 
   tunables: () => md(['Tunable (tools/balance/tunables.mjs)', 'Value'], Object.entries(T).filter(([, v]) => typeof v !== 'function').map(([k, v]) => [`\`${k}\``, JSON.stringify(v).replace(/\|/g, '/').replace(/"/g, '').replace(/,/g, ', ').replace(/(\d\.\d{3})\d+/g, '$1')])),
 
+  // D-1128: the first winters on the weekly ledger (R104) and each good's lowest point by the base's biome (R105), from no stock
+  winter: D => { const w = D.weekly, at = k => w[k - 1]?.stock ?? {}, g3 = ['vegetables', 'water', 'wood'];
+    return [md(['Week (the forecast from week 5; winter 9-11, 21-23)', ...g3.map(cap)], [4, 8, 9, 10, 11, 12, 20, 21, 22, 23, 24].filter(k => k <= w.length).map(k => [`${k}${D.haltWeeks[k - 1] ? ' (winter)' : ''}`, ...g3.map(g => f(at(k)[g], 2))])),
+      '', md(['The base\'s biome (its gatherers)', ...g3.map(g => `${cap(g)}: lowest point (WP)`)], D.winter.bases.map((b, i) => [b, ...g3.map(g => f(D.winter.lows[i][g], 2))])),
+      '', `The opening holds each good's highest of these, rounded up, and the run from it never dips (the fixed point): ${['vegetables', 'water', 'wood'].map(g => `${f(D.start.stock[g], 2)} ${g}`).join(', ')}.`].join('\n'); },
+  // D-1128: factions on the table (R106, R107): one Embassy worker at a step's row, the ladder's decay, the value lane's pulls, quest favour
+  factions: D => { const x = D.factions, F = x; return [md(['Lv', 'Base WP', 'The Embassy\'s Effectiveness (the row less its toggles\' share)', '**One Embassy worker (WP a week)**', 'The row\'s Merc WP (toggles in)', 'Of the Merc WP'], x.embWp.map(e => [e.L, f(e.base, 2), pct(e.eff), f(e.wp, 2), f(e.merc, 2), pct(e.held)])),
+      '', md(['Step', 'Decay (favour a week)', '(WP)', 'Embassy workers at its row'], x.decay.map((d, i) => [x.ladder[i], f(d), f(d / 2, 2), f(x.workers[i], 2)])),
+      '', md(['Value step', 'Its row', 'WP a week', 'A reward (8 weeks)', 'gold'], x.value.map((v, i) => [v.step, `Lv ${v.level} (${v.difficulty})`, f(v.wp, 2), f(x.pull[i]), Math.round(x.pull[i] * T.WP_TO_GOLD)])),
+      '', md(['Lv', 'Quest (its budget, WP)', 'Quest favour 10% (WP)', '30% with a weird mod', 'A request 10% of S', 'One faction a week at the cap (taking all its deals)', 'The free lane\'s 0.1 worker'], x.atRow.map(a => [a.L, `${a.d} ${f(a.budget)}`, f(a.quest), f(a.weird), f(a.request, 2), f(a.perWeek, 2), f(a.freeUpkeep, 2)]))].join('\n'); },
   indicators: D => (D.indicators.length ? D.indicators.map(i => `- **${i.key}**: ${i.text} (tunable: ${i.fix})`).join('\n') : '_None: every check passes._') + `\n\nLeft open, a rule and not a number:\n${D.open.map(x => `- ${x}`).join('\n')}`,
 };
 

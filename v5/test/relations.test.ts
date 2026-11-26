@@ -269,6 +269,9 @@ describe('D-1123 a seeded game: the week step', () => {
   // D-1126: seed 2 (seed 7's company, its events redrawn, starves in its first winter: too few left for ties to read)
   it('seed 2, the auto-player for 30 weeks: the notices (each naming the interaction that tipped it) and a card\'s Relations', () => {
     let s = newGame({ seed: 2 });
+    // D-1128: the opening stock rose (6.34 / 7.14 / 11.24) and this company's auto-player then skips the Market, runs dry before the
+    // winter and empties by week 15 (an auto-player habit, D-1128); the fixture keeps its old opening so its ties stay readable
+    Object.assign(s.stock, { vegetables: 3.16, water: 4.54, wood: 10 });
     for (let guard = 0; s.history.length < 30 && guard < 20000; guard++) s = step(s, autoPick(s, choices(s))!.cmd).state;
     const ties = (s.chronicle ?? []).filter(e => e.kind === 'tie').map(e => `${e.week} ${memoryText(s, e)}`);
     expect(ties).toEqual([

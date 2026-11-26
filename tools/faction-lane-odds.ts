@@ -3,7 +3,7 @@
 // gold's chance as a weight of 5). Run: cd v5 && npx tsx ../tools/faction-lane-odds.ts
 import { P } from '../v5/src/engine/params';
 import { lootTable, factionOnlyRows, difficultyOdds, goldChance, itemValue, itemStars, unitTicketValue, RARITY } from '../v5/src/engine/loot/table';
-const steps = [ { fav: 40, d: 'medium', wp: 9, lvl: 11 }, { fav: 160, d: 'hard', wp: 18.7, lvl: 16 }, { fav: 640, d: 'nightmare', wp: 38.5, lvl: 21 } ];
+const steps = P.factions.value.map((v: any) => ({ fav: v.step, d: v.difficulty, wp: v.wp, lvl: v.level })); // D-1128: the built rows (one Embassy worker's WP at the row)
 const leans = ['Recruit ticket','Gold','Items','Goods','none','Lootbox','XP items','Material ticket','Captive ticket'];
 const ITEMROWS = ['raise','addSkill','heal','attrTrade','rerollAttack','annul'];
 const goodsOk = (t:number, lvl:number) => t <= (P.quest.tierStart.filter((l:number)=>lvl>=l).length||1) + 1;

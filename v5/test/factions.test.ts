@@ -33,14 +33,14 @@ describe('favour and the ladder (D-1103 points 375-382, 425)', () => {
   it('decays by the reached step\'s fixed amount, never below 10; a debt and favour under 10 stay', () => {
     const s = withEmbassy(), k = favourKey('woods');
     const after = (fav: number): number => { s.stock[k] = fav; s.factions = { lanes: {}, blueprints: [], searches: [] }; factionWeek(s, []); return Math.round(s.stock[k]! * 1000) / 1000; };
-    expect(P.factions.ladder.map(after)).toEqual([10, 19.2, 21.2, 60.2, 120.8, 278.9, 559.3, 915.3]);
+    expect(P.factions.ladder.map(after)).toEqual([10, 19.2, 24.2, 63.5, 133, 291.9, 590.1, 948]); // D-1128: the decay re-derived (balance.md R106)
     expect(after(15)).toBe(14);      // step 10: 1 a week
     expect(after(10.5)).toBe(10);    // never below 10
-    expect(after(45)).toBe(26.2);    // the step reached (40) decides, not the next
+    expect(after(45)).toBe(29.2);    // the step reached (40) decides, not the next
     expect(after(5)).toBe(5);        // under 10: no decay
     expect(after(-30)).toBe(-30);    // a debt never recovers on its own (point 380)
     expect(stepAt(39.9)).toBe(20);
-    expect(decayAt(1000)).toBe(84.7);
+    expect(decayAt(1000)).toBe(52); // D-1128: 23.65 + 2.365 WP over 0.5 (balance.md R106; was 84.7)
   });
   it('is a good worth 0.5 WP that the Embassy makes 2 a WP; shown as favour, never a goods line', () => {
     expect(goodValue(favourKey('kingdom'))).toBe(0.5);
@@ -88,16 +88,16 @@ describe('the value lane (points 375, 381-382, 427)', () => {
   it('fills by the step\'s WP a week toward a pull worth 8 weeks of it (±10%), then pays from the faction\'s table', () => {
     const s = withEmbassy(5), lines: string[] = [];
     s.stock[favourKey('woods')] = 40;
-    for (let w = 1; w <= 16; w++) lines.push(...week(s, 'woods', 18.8).map(l => `week ${w}: ${l}`)); // favour held at 40 by its decay
+    for (let w = 1; w <= 16; w++) lines.push(...week(s, 'woods', 15.8).map(l => `week ${w}: ${l}`)); // favour held at 40 by its decay (D-1128: 15.8)
     const gifts = lines.filter(l => l.includes('sends a gift'));
     expect(gifts).toEqual([
-      'week 8: Elven Woods sends a gift (favour 40): 678 gold.',
-      'week 16: Elven Woods sends a gift (favour 40): Ranged XP 2★ (Uncommon) + 178 gold.', // point 399: its own Skill XP at Uncommon
+      'week 8: Elven Woods sends a gift (favour 40): 565 gold.', // D-1128: a pull worth 8 x 7.5 WP (was 678 at 9 a week)
+      'week 16: Elven Woods sends a gift (favour 40): Ranged XP 2★ (Uncommon) + 68 gold.', // point 399: its own Skill XP at Uncommon
     ]);
     const v = s.factions!.lanes.woods!.value.cur!;
     expect(v.step).toBe(40);
-    expect(v.need).toBeGreaterThanOrEqual(72 * 0.9);
-    expect(v.need).toBeLessThanOrEqual(72 * 1.1);
+    expect(v.need).toBeGreaterThanOrEqual(60 * 0.9); // D-1128: 8 weeks of one Embassy worker's 7.5 WP at Lv 11 (was 72)
+    expect(v.need).toBeLessThanOrEqual(60 * 1.1);
     // the free lane ran beside it (40 is past 20): the race blueprint at week 12, then the better half star, 3★ in 16½ weeks
     expect(s.factions!.lanes.woods!.free.cur).toEqual({ step: 20, need: 16.5, fill: 4, kind: 'unit', star: 3 });
   });
@@ -128,20 +128,21 @@ describe('the free lane (points 383, 399, 428-430)', () => {
 describe('saved rewards and leftover fill (point 382)', () => {
   it('a reward is saved when favour falls below its step, resumed on the climb back; a climb finishes the one in progress first', () => {
     const s = withEmbassy(5), k = favourKey('throne');
-    s.factions = { lanes: { throne: { value: { cur: { step: 40, need: 70, fill: 30, kind: 'pull' }, saved: [] }, free: { cur: null, saved: [] } } }, blueprints: [raceBlueprint('dragonkin')], searches: [] };
+    // D-1128: the steps' WP re-derived (7.5 at 40, 12.75 at 160; balance.md R106), the hand-made reward's need 60 (was 70 at 9 a week)
+    s.factions = { lanes: { throne: { value: { cur: { step: 40, need: 60, fill: 30, kind: 'pull' }, saved: [] }, free: { cur: null, saved: [] } } }, blueprints: [raceBlueprint('dragonkin')], searches: [] };
     s.stock[k] = 30; factionWeek(s, []);                 // below 40: saved, no fill
     const ln = s.factions.lanes.throne!;
     expect(ln.value.cur).toBeNull();
-    expect(ln.value.saved).toEqual([{ step: 40, need: 70, fill: 30, kind: 'pull' }]);
-    s.stock[k] = 40 + 18.8; factionWeek(s, []);          // back at 40: resumed, +9
-    expect(ln.value.cur).toEqual({ step: 40, need: 70, fill: 39, kind: 'pull' } satisfies LaneReward);
+    expect(ln.value.saved).toEqual([{ step: 40, need: 60, fill: 30, kind: 'pull' }]);
+    s.stock[k] = 40 + 15.8; factionWeek(s, []);          // back at 40: resumed, +7.5
+    expect(ln.value.cur).toEqual({ step: 40, need: 60, fill: 37.5, kind: 'pull' } satisfies LaneReward);
     expect(ln.value.saved).toEqual([]);
-    s.stock[k] = 160 + 39.2; factionWeek(s, []);         // climbed to 160: the 40 reward goes on, at 160's 18.7 a week
-    expect(ln.value.cur).toEqual({ step: 40, need: 70, fill: 57.7, kind: 'pull' });
-    s.stock[k] = 160 + 39.2; const lines = factionWeek(s, []); // full: it pays, the 1.4 left over carries into the 160 reward
+    s.stock[k] = 160 + 27; factionWeek(s, []);           // climbed to 160: the 40 reward goes on, at 160's 12.75 a week
+    expect(ln.value.cur).toEqual({ step: 40, need: 60, fill: 50.25, kind: 'pull' });
+    s.stock[k] = 160 + 27; const lines = factionWeek(s, []); // full: it pays, the 3 left over carries into the 160 reward
     expect(lines.length).toBe(1);
     expect(ln.value.cur!.step).toBe(160);
-    expect(ln.value.cur!.fill).toBeCloseTo(57.7 + 18.7 - 70, 9);
+    expect(ln.value.cur!.fill).toBeCloseTo(50.25 + 12.75 - 60, 9);
   });
 });
 

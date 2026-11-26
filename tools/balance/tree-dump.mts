@@ -7,6 +7,9 @@ const { P } = await import(`${eng}/params.ts`);
 const D = await import(`${eng}/data/index.ts`);
 const T = await import(`${eng}/base/tree.ts`);
 const LOOT = await import(`${eng}/loot/table.ts`); // D-1098: the loot table parsed, and its values (the paper reads the engine's own)
+const STOCK = await import(`${eng}/stock.ts`); // D-1128: the Food group the winter halt stops (calendar.ts haltsGood)
+const FACT = await import(`${eng}/data/factions.ts`); // D-1128: the factions (one faction's share of the faction deals)
+const WMAP = await import(`${eng}/data/worldmap.ts`); // D-1128: the biomes a base can settle on (D-1125: each touches two gatherers)
 const { LEDGER, JOBS, RESEARCH, NEED_BUILDING } = D;
 
 const buildings = LEDGER.buildings.map((b: any) => ({
@@ -17,6 +20,7 @@ const buildings = LEDGER.buildings.map((b: any) => ({
 }));
 process.stdout.write(JSON.stringify({
   P, buildings, goods: LEDGER.goods, needs: LEDGER.needs, buildMaterials: LEDGER.buildMaterials, dreads: LEDGER.dreads, needBuilding: NEED_BUILDING, research: RESEARCH.sections,
-  battleItems: D.BATTLE_ITEMS ?? [],
+  battleItems: D.BATTLE_ITEMS ?? [], foodGoods: [...STOCK.FOOD_GOODS], factionCount: FACT.FACTIONS.length,
+  biomes: Object.entries(WMAP.BIOMES).filter(([, b]: [string, any]) => !b.water).map(([id, b]: [string, any]) => ({ id, name: b.name, up: b.up ?? null, down: b.down ?? null })),
   loot: { rows: LOOT.lootTable(), odds: Object.fromEntries(['easy', 'medium', 'hard', 'nightmare'].map(d => [d, LOOT.difficultyOdds(d)])) },
 }));

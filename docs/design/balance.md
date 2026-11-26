@@ -6,7 +6,7 @@ The designer, verbatim (2026-11-22, D-1100 point 9): "have one key balance docum
 **Contents**
 1. Start here: how a pass runs, how a ruling enters, the tools
 2. Core principles
-3. The rules (R1 to R102), then "Notes, not checked" and "Who sets each tunable"
+3. The rules (R1 to R109), then "Notes, not checked" and "Who sets each tunable"
 4. The Core Balancing Table, and `--check`'s indicators
 5. Derived blocks
 6. Open questions for the designer
@@ -242,7 +242,7 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - Designer: "the morale share at level 1 and 2 should be more than 100% then. it is compensated by starting goods." (D-1045); "the level 1/2 part should be smoothed out by starting stock/gold" (2026-11-18); "didnt we had a long discussion before where we are OK with early games (level 1-2) being "negative", i.e., the suprlus is negative, since its covered by starting goods?" / "yes take today." (D-1100 point 8).
 - **Reads:** Lv 1-2 (and Lv 3+ for the floor); the opening block.
 - **Check:** `R24`: a surplus under 0 only at Lv 1-2; from the written opening no good and no gold goes under 0 on the T1 ledgers (the opening is each good's lowest point before the Market's stall, Lv 1-2).
-- **Status:** holds (E-0383): Lv 1 Morale 114%, surplus −16%; Lv 2 76%, −2%; Lv 3 0%; Lv 4-6 +16 / +15 / +25% (D-1101 point 5). On the T1 ledger the squad's week counts as goods every week (R1, D-1100 point 23), and from the written opening no good and no gold goes under 0.
+- **Status:** holds (E-0383): Lv 1 Morale 114%, surplus −16%; Lv 2 76%, −2%; Lv 3 0%; Lv 4-6 +16 / +15 / +25% (D-1101 point 5). On the T1 ledger the squad's week counts as goods every week (R1, D-1100 point 23), and from the written opening no good and no gold goes under 0. D-1128: the weekly ledger now runs the calendar's winters (R104) on every base's biome (R105), so the goods' lowest points fall in the first autumn and winter (weeks 6-11, Lv 3-4), not only at Lv 1-2: the opening is 6.34 vegetables, 7.14 water, 11.24 wood (was 3.16 / 4.54 / 10; the paper's other drift, about +0.1 vegetables and +0.45 water, is in it).
 
 **R25. The opening is a ledger by good:** each good's opening stock is its lowest point; no good runs under 0; food, water and wood from Lv 1, herbs next, linen last; no linen and no herbs at the start; the Market's stall only once the Market stands.
 - Designer: "the idea is 1-6 starts with just food, water, wood. then add herbs. then add linen (the order of herb/linen doesnt matter)" (D-1052); "(1) start with 0 linen and make it "normal" for when starting out to be missing out of linen needs." and "to smooth out early game, i think i also want to make herbs by default have zero stock." (D-1046).
@@ -254,7 +254,7 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - Designer: "wood is particularly important because it gates buildings, so you have to have a decent supply at first. i suggest starting with 10 wood as starting point." (D-1100 point 5).
 - **Reads:** the opening's starting stock.
 - **Check:** `R26` (the written starting wood = max(`START_WOOD`, the derived lowest point)).
-- **Status:** holds (E-0383): `START_WOOD` 10 (the designer's); the derived lowest point is 5.4 (D-1101: the weekly ledger counts whole hands, never more than the row's company).
+- **Status:** holds (D-1128): the written wood 11.24, over `START_WOOD` 10 (the designer's): wood's own lowest point is 9.9 WP on the weekly ledger through the winters on every biome (R104, R105), and a run from 10 still dips (the autumn's hands on the Farm), so the fixed point raises it (was 10, the lowest point 5.4 with no calendar). Check: the written wood is at least max(10, the lowest point), and over 10 only where the fixed point raised it.
 
 **R27. A path a player can skip stays viable;** the paper models the standard path.
 - Designer: "a company can FORGO linen if they instead tunnel focus to, say, mess hall upgrade and providing T2 goods early. but yea for balancing do the above instead." (D-1045).
@@ -273,6 +273,24 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Reads:** the walkthroughs' gold column.
 - **Check:** `R29` (every walkthrough level buys; T4 has its gold levels).
 - **Status:** holds.
+
+**R103. A basic need is unmet only when the merc got none of its goods; a ration drawn meets it, Food too.** The walkthrough charges the unmet penalty (`UNMET_ITEMS`) only for a basic need whose good the opening holds none of (`OPENING_OUT`) and whose building does not serve yet: Clothing until the Tailor's linen (Medicine has no penalty). Food serves from Lv 1 (the Mess Hall with the Library), so Food's old rule (unmet while on rations) never entered the paper: the first Morale step (1 to reach Lv 2: a Lv 1 merc gets 3.8 − 1.9 for Clothing) and everything after it stand. In the engine a week before the Mess Hall is built now reads −1.9 (Clothing) instead of −5.7: Lv 2 still waits on the Mess Hall.
+- Designer: "the small questions up to u. ok pls recap what you going to build" (D-1103 point 497: Claude's call, one rule for every need); asked, "ok" / "keep" (point 499).
+- **Reads:** the T1 walkthrough's needs served and out (Lv 1-6).
+- **Check:** `R103` (every penalty the walkthrough charges is an out need's with no good and no serving building; Food first in `WALK_ORDER`).
+- **Status:** holds (D-1128): no key moves.
+
+**R104. The T1 ledger runs the engine's calendar: in a winter week the halt buildings make none of their Food goods, and a sensible player stocks them on the forecast.** The weekly whole-producer ledger reads `P.calendar` (a 12-week year from its second week: winters at weeks 9-11, 21-23, ...; the Farm, the Pasture and the Hunter's Lodge make no Food-group goods then: on the T1 walkthrough the Farm's vegetables stop, the Lodge's herbs go on). A hand's maker is the one whose goods hold the fewest weeks of draw, a good the coming winter stops counting the winter's weeks fewer once the forecast names it (`forecastWeeks` 4: from week 5). The opening holds each good's lowest point of this ledger (R24, R25). Winter is no cost in the table: a share of the year moves into the stock ahead of it; the Market's winter food (×2, at the T1 markup ×1.5: 30 gold a vegetable) is a gap filler, never planned (R47).
+- Designer: "add calendar system where food production may be halted at certain weeks. the goal is like in rimworld, its to jumpstart the early game." (D-0426; "stockpiling and the Market's dearer winter food are the answers", its decision); principle 5 ("if benching found it not playalbe, the fix is to go back to MATHING and REPRODUCE it in the mathing process").
+- **Reads:** the T1 rows by week (the weekly ledger; the winter block).
+- **Check:** `R104` (a winter falls in T1; no halted good is made in a winter week; from the written opening no good goes under 0 through it).
+- **Status:** holds (D-1128). Reproduced: D-1126's seed 7 emptied in its first winter with about 100 gold against Food at ×2. The paper had no calendar; with it, the old opening's company (3.16 vegetables, the hands by this week's stock alone) runs about 3.7 vegetables short by week 11, about 112 gold at the winter stall against the 47-51 gold the walkthrough holds then: it cannot buy its winter, it can only stock it. Stocking on the forecast (weeks 5-8, a hand on the Farm), the company holds 8.5 vegetables at week 8 and 2.1 after the winter (the second winter, at Lv 6: 18.3 → 9.9); the dips that moves into water and wood the opening holds (R26). Without the forecast stocking the opening would need 17.5 vegetables. So the paper holds with a stocking player: seed 7's empty winter is the auto-player's habit (no autumn stocking), not a number.
+
+**R105. The base's biome is ±10% on two gatherers' goods; the table's WP and its budget are unchanged, and the opening holds every biome.** The multiplier (`P.worldMap` 0.1 / 0.1, D-1125) is on the goods a tile makes, never on the work: a producer's WP is what the table counts (R1, R80). Over the cells a base can settle on (276), the Farm is ×0.9 on 42% and ×1.1 on 12% (mean ×0.970), the Work Yard ×1.016, the Hunter's Lodge, the Pasture and the Mine ×1.004-1.005: over T1's makers the goods per WP net about 0. A base's biome is random, so the opening holds each good's lowest point over every land biome (the winter block): a Farm-down base needs 6.34 vegetables against 4.80 on Plains.
+- Designer: "forest can add +10% to hunting grounds but -10% to mines. Plains +10% to farms but -10% to hunting grounds, etc." (D-1103 point 451; Plains got no effect in the page's table, point 464).
+- **Reads:** the T1 weekly ledger by biome.
+- **Check:** `R105` (the biome is the designer's ±10%; the written opening holds each good's lowest point on every biome).
+- **Status:** holds (D-1128).
 
 ### 3.4 Morale and items
 
@@ -335,6 +353,12 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Reads:** every row.
 - **Check:** `R39` (Defiance = the row's Merc WP in the engine; `captives.controlPerWp` 4).
 - **Status:** holds.
+
+**R109. Moodlets are Morale outside the table:** a point is 1% of the Morale to reach the merc's level (`P.morale.forLevel`), rounded, at least 1 (D-1123); they draw no WP, so production and consumption are untouched, and the thresholds stay the walkthrough's (a merc with no ties reaches every level). In steady state a merc carries about +1 to +2½ points on average (With a friend +2 on a quest or at a building together, about 1 friend a merc at the page's 4-6 friendships in 10, along most weeks; Beside a rival −2, about 0.3 rivals a merc; a couple's My love about +5 for the 2 in 10 coupled; Got married +20 over 24 weeks, about 250 point-weeks a wedding, and its mirror Divorced), so 1-2½% of the level's Morale, positive-leaning: inside the trait band (a trait point is 5% of the next level's Morale; the walkthrough shows the gloomy merc) and never counted. A heartbreak (−15, 12 weeks) holds a merc about a level while it lasts, as designed (D-1103 point 445).
+- Designer: "the mood penatly should be slight btw so its not "annoying" to micromanage. the moodlet penalty is mostly just flavor." (D-1103 point 442); "Say at level 10 the morale is expected at 50. each "point" of morale penalty/bonus is a PERCENTAGE of this. so for example, 1 point is 0.01 * 50 = 0.5, rounded to 1. etc." (point 444).
+- **Reads:** `P.morale.forLevel`; the T1 walkthrough's margins.
+- **Check:** none (outside the table, like a room relic's Morale).
+- **Status:** holds from Lv 8; **below it, open (section 6, point 10)**: the "at least 1" (Claude's reading of point 444's example) makes the everyday ±2 a ±1 Morale, 100 / 20 / 11 / 8 / 6% of the Morale to reach Lv 2 / 3 / 4 / 5 / 6, while the walkthrough's merc clears its next level by 0.9 / 0.7 / 0.5 / 0.3 / 2.0 / 0.8 at Lv 1-6: a rival along holds a T1 merc a level, a friend along carries a gloomy one.
 
 ### 3.5 Prestige
 
@@ -415,7 +439,7 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Check:** `R50` (Lv 20 is `GRIND` × its pace, Lv 21 has no end; `SOFT_CAP` 20).
 - **Status:** holds.
 
-**R51. Every purchase counts, goods unlocks included;** a thing in kind (a ticket, an item) is a purchase paid in kind, so the tree's purchases a week are `PURCHASES` less its worth ÷ the price (D-1058).
+**R51. Every purchase counts, goods unlocks included;** a thing in kind (a ticket, an item) is a purchase paid in kind, so the tree's purchases a week are `PURCHASES` less its worth ÷ the price (D-1058). The T5 upgrade is no purchase of the table (R108).
 - Designer: "eh the goods should be one time purchases right?" / "no that 417 purchases thing is wrong." (D-1032).
 - **Reads:** the time block.
 - **Check:** `R51`.
@@ -750,6 +774,26 @@ The fight's budget is designed from the fundamentals up (D-1103 points 46-61; th
 - **Check:** not on paper yet.
 - **Status:** ruled; the build is D-1109 (in progress).
 
+### 3.13 Factions and postgame (D-1128)
+
+**R106. One Embassy worker at a value step's jump row holds the step, at the Embassy's own Effectiveness; a tier's two lanes take 1 to 1.1 workers.** A favour point is a good worth 0.5 WP (an Embassy tile makes 2 a WP). The value steps 40 / 160 / 640 read the jump rows Lv 11 / 16 / 21; the free lane's upkeep is 0.1 of a worker at its step's row (20 / 80 / 320 / 1000: Lv 6 / 11 / 16 / 21); a step's decay is the value lane's WP plus the free lane's upkeep reached, over 0.5 (the first step's 1 a week is the designer's). The Embassy has no toggles (tier steps, relics, gold levels and tiles, D-1122), so its worker makes the row's base WP at the row's Effectiveness less the toggles' share (R12's no-toggle reading): 7.5 / 12.75 / 23.65 WP at Lv 11 / 16 / 21, so the value steps pay 7.5 / 12.75 / 23.65 WP a week and a value reward (8 weeks) is 60 / 102 / 189 WP (600 / 1,020 / 1,892 gold).
+- Designer: "(1) faction favor are GOODS. meaning they have value. negative standing is similarly negative value. so balancing balance them with respect to the core bablancing table." (D-1103 point 358); "thresholds are the usual, at T11 (T2 price), T16 (T3 price), T21 (T4 price)." (point 366); "^ for the embassy worker we want exactly 1.0" (point 370); "so DECAY for favor works differently than goods, its not FRACTIONAL its fixed value." (point 377); "remove the 0.8 penatly, seems pretty moot now" (point 379); "yes adjust the table so its like 1.1 -- the exxtra "0.1" is from things like quset rewards etc." (point 382); "ok ready for /compact. but before that: (2) that placeholder is fine." (point 425, the first step's 1 a week).
+- **Reads:** Lv 6 / 11 / 16 / 21 (base WP, Effectiveness, the toggles' share); the factions block.
+- **Check:** `R106` (favour 0.5 WP; each value step's WP is one Embassy worker's at its row; every step from 40 takes 1 to 1.1 workers at its row; the written decay is the derivation's).
+- **Status:** holds (D-1128): `factions.value` wp 9 / 18.7 / 38.5 → 7.5 / 12.75 / 23.65, `factions.decay` [1, 0.8, 18.8, 19.8, 39.2, 41.1, 80.7, 84.7] → [1, 0.8, 15.8, 16.5, 27, 28.1, 49.9, 52]. Point 379's reading took the row's Merc WP (the toggles in), which one Embassy worker reaches 83 / 68 / 61% of: a step needed 1.25 / 1.5 / 1.75 workers (the Embassy's 4 held about 2 factions at the top, not 4). The other choice is the designer's: give the Embassy toggles, and the old numbers hold (section 6, point 11).
+
+**R107. Quest favour is free, outside the budget, and pays the free lane's extra 0.1:** a faction quest's win gives 10% of its budget in favour (30% with a weird mod, half of them: 20% on average), a request 10% of its surplus S; one faction's share of the faction deals at the cap (1 a week over 9 factions, quests 2 : requests 1) pays at least the free lane's 0.1 worker at Lv 11 / 16 / 21.
+- Designer: "in general, i suggest for faction quests, it rewards the usual budget, but it has a free, out-of-calc bonus of like 20% as FAVOUR." (D-1103 point 365); "for requests, the favor bonus should be reduced to 10% since it does not add difficulties. for quest, it should be 10%, but ones with weird mods gets increased to 30% (so average stays at 20%)." (point 402); "so on average, should have ONE non relation event quest/contract per day is good." (point 407).
+- **Reads:** the quest budgets at Lv 11 / 16 / 21 (medium 68.4, hard 185.3, nightmare 656.9 WP), S (the office block), the factions block.
+- **Check:** `R107` (the shares 10 / 30 / 10%; one faction's deals a week at least the 0.1 worker).
+- **Status:** holds (D-1128): a quest's favour 6.8 / 20.5 WP at Lv 11, 18.5 / 55.6 at Lv 16 (the page had 21.8 / 65.5 on the old hard budget 218.2), 65.7 / 197 at Lv 21; a request 0.6 / 0.9 / 1.6 WP; one faction's deals 1.0 / 2.8 / 9.8 WP a week against the 0.1 worker's 0.75 / 1.28 / 2.37 (relation events add 0.5 deals a week each, more).
+
+**R108. The T5 upgrade is postgame: no purchase of the table, outside the split.** Its blueprint comes only from a faction's 1000 step (the T4 cap; one building a faction, the rest have no source), so like the ladder's prizes (R41) it sits outside the table: the purchases do not count it (R51) and its +10% is no source in R17.
+- Designer: "(wait im wrong. blueprint should be for T5 buldings, which is "future todo")", "for POSTGAME buildings" and "i think for now, we can IMPLEMENT T5 upgrade on all buidlings, which just adds a flat 10% effectiveness. they are LOCKED behind blueprints" (D-1103 point 368).
+- **Reads:** the purchases (the time block).
+- **Check:** `R108` (no T5 upgrade among the purchases).
+- **Status:** holds (D-1128): counted, the 42 buildings' T5 upgrades had made 42 T4 purchases (T4 143 → 184, its weeks a level 94.9 → 272 on today's paper). The Market lost its Trader slot, its toggles and Effectiveness (D-1122): no paper line read them; the tree count follows the engine (T2's toggles 27 → 26), and the Market's plain Unknown (10% at tier 1, 50 / 75 / 100% at tiers 2-4, now unstaffed) is a recruit source outside R63's fit, as the Inn is (section 6 point 3).
+
 ### Notes, not checked
 
 The designer, verbatim (2026-11-22, on the 11-17 lessons): "the rest are kinda meh you can just clean them up etc" (D-1100 point 18). They are notes, not rules, and nothing checks them:
@@ -912,6 +956,45 @@ The opening stock and gold (R24-R26), the paper walkthrough of T1 by level, by g
 
 **The old numbers reproduce the stall:** every tier-1 item drew the peak's 1.2 WP from Lv 1 (a ration 0.025 on top) and Lv 2 asked 10 Morale. The game's Lv 1 is 3 mercs with one producer (a quester and a Scribe), so the company drew 3.6 WP of vegetables a week against 1 made: the 15 vegetables lasted 5.8 weeks, a home worker needed 4.9 weeks of XP, and once the stock was out the Mess Hall gave 3.3 Morale against 10: nobody past Lv 1-2 (seeds 3 and 7, weeks 5-6).
 <!-- balance:opening:end -->
+
+### Winter and the base's biome
+
+The T1 weekly ledger through the first two winters on the Plains run (R104), then each good's lowest point by the base's biome, from no stock (R105). D-1128: the other generated blocks on this page were last written before tonight's systems (the paper's drift is parked for the designer's quest-difficulty playthrough); these two are today's.
+
+<!-- balance:winter:start -->
+
+| Week (the forecast from week 5; winter 9-11, 21-23) | Vegetables | Water | Wood |
+|---|---|---|---|
+| 4 | 3.12 | 3.98 | 5.88 |
+| 8 | 8.47 | 1.10 | 1.54 |
+| 9 (winter) | 6.34 | 1.17 | 1.63 |
+| 10 (winter) | 4.22 | 2.34 | 3.25 |
+| 11 (winter) | 2.09 | 3.51 | 4.87 |
+| 12 | 5.21 | 3.57 | 4.97 |
+| 20 | 18.33 | 4.75 | 6.48 |
+| 21 (winter) | 15.52 | 7.09 | 9.39 |
+| 22 (winter) | 12.71 | 9.43 | 12.29 |
+| 23 (winter) | 9.90 | 11.77 | 15.20 |
+| 24 | 18.64 | 12.39 | 15.97 |
+
+| The base's biome (its gatherers) | Vegetables: lowest point (WP) | Water: lowest point (WP) | Wood: lowest point (WP) |
+|---|---|---|---|
+| Plains | 4.80 | 5.79 | 9.56 |
+| Forest (Hunter's Lodge +, Mine -) | 4.80 | 5.79 | 9.56 |
+| Jungle (Farm +, Pasture -) | 4.92 | 5.29 | 8.57 |
+| Riverlands (Farm +, Hunter's Lodge -) | 4.92 | 5.29 | 8.57 |
+| Savanna (Hunter's Lodge +, Work Yard -) | 6.30 | 6.07 | 9.87 |
+| Hills (Pasture +, Farm -) | 6.34 | 5.79 | 9.56 |
+| Mountains (Mine +, Pasture -) | 4.80 | 5.79 | 9.56 |
+| Waterside (Work Yard +, Hunter's Lodge -) | 4.80 | 5.21 | 8.57 |
+| Marsh (Work Yard +, Farm -) | 6.34 | 5.21 | 8.57 |
+| Taiga (Hunter's Lodge +, Farm -) | 6.34 | 5.79 | 9.56 |
+| Tundra (Pasture +, Farm -) | 6.34 | 5.79 | 9.56 |
+| Desert (Work Yard +, Farm -) | 6.34 | 5.21 | 8.57 |
+| Volcanic (Mine +, Farm -) | 6.34 | 5.79 | 9.56 |
+
+The opening holds each good's highest of these, rounded up, and the run from it never dips (the fixed point): 6.34 vegetables, 7.14 water, 11.24 wood.
+<!-- balance:winter:end -->
 
 ### Morale and Terror
 
@@ -1334,6 +1417,43 @@ R18, R19.
 | Contracts Office | Tea service | T4 | tea (T4) | 31.8 | - | - | 1.64 |
 <!-- balance:toggles:end -->
 
+### Factions
+
+One Embassy worker at a step's row, the ladder's decay, the value lane's rewards and quest favour (R106, R107).
+
+<!-- balance:factions:start -->
+
+| Lv | Base WP | The Embassy's Effectiveness (the row less its toggles' share) | **One Embassy worker (WP a week)** | The row's Merc WP (toggles in) | Of the Merc WP |
+|---|---|---|---|---|---|
+| 6 | 3.50 | 10% | 3.85 | 3.85 | 100% |
+| 11 | 6 | 25% | 7.50 | 9 | 83% |
+| 16 | 8.50 | 50% | 12.75 | 18.70 | 68% |
+| 21 | 11 | 115% | 23.65 | 38.50 | 61% |
+
+| Step | Decay (favour a week) | (WP) | Embassy workers at its row |
+|---|---|---|---|
+| 10 | 1 | 0.50 | 0 |
+| 20 | 0.8 | 0.40 | 0.05 |
+| 40 | 15.8 | 7.90 | 1.05 |
+| 80 | 16.5 | 8.25 | 1.10 |
+| 160 | 27 | 13.50 | 1.06 |
+| 320 | 28.1 | 14.05 | 1.10 |
+| 640 | 49.9 | 24.95 | 1.05 |
+| 1000 | 52 | 26 | 1.10 |
+
+| Value step | Its row | WP a week | A reward (8 weeks) | gold |
+|---|---|---|---|---|
+| 40 | Lv 11 (medium) | 7.50 | 60 | 600 |
+| 160 | Lv 16 (hard) | 12.75 | 102 | 1020 |
+| 640 | Lv 21 (nightmare) | 23.65 | 189.2 | 1892 |
+
+| Lv | Quest (its budget, WP) | Quest favour 10% (WP) | 30% with a weird mod | A request 10% of S | One faction a week at the cap (taking all its deals) | The free lane's 0.1 worker |
+|---|---|---|---|---|---|---|
+| 11 | medium 68.4 | 6.8 | 20.5 | 0.57 | 1.03 | 0.75 |
+| 16 | hard 185.3 | 18.5 | 55.6 | 0.89 | 2.78 | 1.28 |
+| 21 | nightmare 656.9 | 65.7 | 197.1 | 1.61 | 9.79 | 2.36 |
+<!-- balance:factions:end -->
+
 ### Other numbers
 
 Wages, tiles, training, an injury's treatment and the minor numbers.
@@ -1459,5 +1579,8 @@ Only what no ruling settles yet (E-0383's fix pass):
 7. **A failed reward check lowers the quest's expected pay** (R96 keeps the table's rewards; R45 the whole expected pay): the prize is now at most 40% of the budget (R101's cap, D-1103 point 212), and a check at the quest level fails 30%. Count the prize at its odds in the table, or raise the pull? Not ruled.
 8. **The Map fills a pack slot that assumes fight Effectiveness** (R93's medium × 1.1 and nightmare's T1 / T2 slot): it helps only a check. Whether it counts in the balanced pack (R42) is not ruled.
 9. **A dealt line lasts 0.93-0.96 × its length on average** (0.85-1.16, E-0387): the plain line is exact; matching each dealt line's length would take a walk of that line, a per-fight solve (point 143). Fine as a tendency?
+10. **The moodlets' "at least 1" at T1** (R109, D-1128): below Lv 8 the everyday ±2 points is ±1 Morale, 6-100% of a T1 level's Morale, and the walkthrough's merc clears its next level by 0.3-0.9: a rival along holds a T1 merc a level. Keep it (flavour that bites early), drop the floor below Lv 8 (plain rounding: the ±2 is 0 there, but your Lv 10 example's 0.46 would round to 0 too), or keep the floor only for the big moodlets?
+11. **The Embassy has no toggles** (R106, D-1128): so one worker at Lv 11 / 16 / 21 makes 7.5 / 12.75 / 23.65 WP, not the row's 9 / 18.7 / 38.5, and the steps were re-derived to it (smaller value rewards: 60 / 102 / 189 WP). Or give the Embassy toggles like a workshop, and the old numbers hold.
+12. **Couples come slower than the page's pace** (D-1123's observation, D-1128's paper): Good friend (40) takes chemistry about +3 or more and an interaction most weeks, which only the core squad's 3 pairs get, so a company holds about 0.6 Good-friend pairs and, with the orientation match about half the time, about 0.3 couples in the long run, against the page's 1 couple in 10 mercs by week 40. Friendships are on pace or ahead (5 in 8 mercs at week 80 on seed 3, about 8 in a company of 10 at the same rate per pair, against 4-6 by week 40); the notices (one every 2.6 weeks) are the Events page's "one every 2-3 weeks". Claude's romance numbers (from Good friend, 10% a good interaction) are the levers; not moved.
 
 Settled 2026-11-22: the War Room's Medium quests upgrade at tier 2 (E-0383, following D-1100 point 26); production counts the Morale staff at the Effectiveness they work at (real output, Claude's: a derivation); a Material made outside loot is worth the easy quest's loot part (1 − 70%, derived); the Prestige a purchase holds reads the tier peaks (D-1100 point 16); Lv 21 is 250% (D-1100 point 17); target completeness is a guideline (R36, D-1100 point 20); tier-3 goods wait for T2 (R84, D-1100 point 21); the in-tier dip in the progress share is fine (R48, D-1100 point 22); the table never buys goods with the squad's gold (D-1100 point 23); the 1★ Random and Specific Skill XP items at half (D-1100 point 25); easy through T1 (R44, R85, D-1100 point 26); Gold is a rarity tier of its own (R56, R61, D-1100 point 28; points 24 and 27 superseded); nightmare's Skill XP at 4★ (R66, D-1100 point 29); the old Unknown worth retired (dead code, E-0383). Squads of three in T2 (D-1104's audit, the old point 4): answered by D-1105, the squad by difficulty: easy 2, medium, hard and nightmare always 3, the third slot opens when a medium+ card is picked, the War Room's Squads of three upgrade removed (R9).

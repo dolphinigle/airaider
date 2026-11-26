@@ -15,7 +15,7 @@ export function writes(D, C) {
   const ops = [
     // ---- the opening
     { path: 'start.gold', value: D.start.gold, cite: `${doc('opening')}: the lowest point of T1's gold: two T1 purchases a week's gold part (as written) against the progress, Lv 1-6 (D-1053)` },
-    { path: 'start.stock', value: D.start.stock, cite: `${doc('opening')}: each basic good's lowest point over T1 on the level ledger or the weekly whole-producer ledger, rounded up (its draw, wood with the purchases' goods part, less its maker's work and the quest's goods and materials; D-1050, D-1053, D-1054, D-1055)` },
+    { path: 'start.stock', value: D.start.stock, cite: `${doc('opening')}: each basic good's lowest point over T1 on the level ledger or the weekly whole-producer ledger, rounded up (its draw, wood with the purchases' goods part, less its maker's work and the quest's goods and materials; D-1050, D-1053, D-1054, D-1055); the weekly ledger through the winter halts on every base's biome (D-1128)` },
     // ---- base: work, mods, prices
     { path: 'base.wpPerLevel', value: T.INCREMENT, cite: `${doc('key-table')}: base WP = 1 + INCREMENT x (skill - 1), the key table's increment (D-1051)` },
     { path: 'base.needStanding', value: 0, cite: `${doc('morale')}: Morale IS the WP spent on it, so an empty Morale building gives none` },
@@ -107,6 +107,9 @@ export function writes(D, C) {
     { path: 'quest.worldClampDown', value: 0, cite: `${doc('quests')}: the budget is read at the squad's level, never under it` },
     { path: 'contracts.surplusWp', value: D.surplusWp, cite: `${doc('office')}: S an offer by the board's level: SIDE_PEG x the weekly quest's whole surplus over its 1x part / the tier's offers (D-1058)`, from: A },
     { path: 'contracts.effTarget', value: D.effTarget, cite: `${doc('key-table')}: the Effectiveness row`, from: A },
+    // ---- factions (D-1128, balance.md R106: one Embassy worker holds a step, at the Embassy's own Effectiveness, which has no toggles)
+    { path: 'factions.decay', value: D.factions.decay, cite: `${doc('factions')}: a step's decay in favour a week = (one Embassy worker's WP at its value step's row, at the row's Effectiveness less the toggles' share + ${D.factions.free0} of one at its free step's row) / favourWp; at 10 the designer's 1 (D-1103 points 366, 370, 379, 382, 425; D-1128)` },
+    { path: 'factions.value', value: D.factions.value, perLine: 1, cite: `${doc('factions')}: a value step's WP a week = one Embassy worker's WP at its jump row (D-1103 points 366, 370; D-1128)` },
     { path: 'contracts.supplyMult', value: D.supplyMult, cite: `${doc('office')}: a Supply pays halfway between a good's value and its stall price, (1 + the goods markup) / 2 by the good's tier (D-1085)`, from: A },
   ];
   return ops;

@@ -308,30 +308,30 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 
 <section id="math">
   <h2>The math: the favour ladder</h2>
-  <p>A favour point is worth 0.5 WP (a point of debt 0.25 WP); the Embassy makes 2 points a WP. Each tier has a value step and a second-lane step. The value lane costs one Embassy worker at the tier's jump row; the second lane 0.1 of one, so a tier's top step totals 1.1 workers, the 0.1 covered by quest favour and the like (point 382). A higher step replaces the lower in its lane; the two lanes stack. Numbers are fixed per step, never read from the player's level.</p>
+  <p>A favour point is worth 0.5 WP (a point of debt 0.25 WP); the Embassy makes 2 points a WP. Each tier has a value step and a second-lane step. The value lane costs one Embassy worker at the tier's jump row (its work at the Embassy's own Effectiveness: the row's less the toggles' share, since the Embassy has no toggles; D-1128); the second lane 0.1 of one, so a tier's top step totals 1.1 workers, the 0.1 covered by quest favour and the like (point 382). A higher step replaces the lower in its lane; the two lanes stack. Numbers are fixed per step, never read from the player's level.</p>
   <div class="scroll"><table>
     <thead><tr><th>Favour</th><th>Step</th><th>Value lane (WP a week)</th><th>Free lane's upkeep (WP a week)</th><th>Total decay (WP / favour a week)</th><th>Workers at the row</th></tr></thead>
     <tbody>
       <tr><td>10</td><td>Faction quests open</td><td>–</td><td>–</td><td>tiny; never below 10</td><td>–</td></tr>
-      <tr><td>20</td><td>Second lane (T1 row, Lv 6)</td><td>–</td><td>0.4</td><td>0.4 / 0.8</td><td>–</td></tr>
-      <tr><td>40</td><td>Value, T2 (Lv 11)</td><td>9</td><td>0.4</td><td>9.4 / 18.8</td><td>1.04</td></tr>
-      <tr><td>80</td><td>Second lane, T2</td><td>9</td><td>0.9</td><td>9.9 / 19.8</td><td>1.1</td></tr>
-      <tr><td>160</td><td>Value, T3 (Lv 16)</td><td>18.7</td><td>0.9</td><td>19.6 / 39.2</td><td>1.05</td></tr>
-      <tr><td>320</td><td>Second lane, T3</td><td>18.7</td><td>1.87</td><td>20.6 / 41.1</td><td>1.1</td></tr>
-      <tr><td>640</td><td>Value, T4 (Lv 21)</td><td>38.5</td><td>1.87</td><td>40.4 / 80.7</td><td>1.05</td></tr>
-      <tr><td>1000</td><td>Second lane, T4; very likely draws the faction's T5 unlock</td><td>38.5</td><td>3.85</td><td>42.4 / 84.7</td><td>1.1</td></tr>
+      <tr><td>20</td><td>Second lane (T1 row, Lv 6)</td><td>–</td><td>0.39</td><td>0.4 / 0.8</td><td>–</td></tr>
+      <tr><td>40</td><td>Value, T2 (Lv 11)</td><td>7.5</td><td>0.39</td><td>7.9 / 15.8</td><td>1.05</td></tr>
+      <tr><td>80</td><td>Second lane, T2</td><td>7.5</td><td>0.75</td><td>8.25 / 16.5</td><td>1.1</td></tr>
+      <tr><td>160</td><td>Value, T3 (Lv 16)</td><td>12.75</td><td>0.75</td><td>13.5 / 27</td><td>1.06</td></tr>
+      <tr><td>320</td><td>Second lane, T3</td><td>12.75</td><td>1.28</td><td>14.05 / 28.1</td><td>1.1</td></tr>
+      <tr><td>640</td><td>Value, T4 (Lv 21)</td><td>23.65</td><td>1.28</td><td>24.95 / 49.9</td><td>1.05</td></tr>
+      <tr><td>1000</td><td>Second lane, T4; very likely draws the faction's T5 unlock</td><td>23.65</td><td>2.37</td><td>26 / 52</td><td>1.1</td></tr>
     </tbody>
   </table></div>
   <div class="scroll"><table>
     <thead><tr><th>Piece</th><th>Rule</th></tr></thead>
     <tbody>
       <tr><td><b>A reward</b></td><td>Each lane has a loot table (the loot system's, scaled to the lane). It rolls a loot type; the lane's meter fills toward it; when full, the reward arrives by event. The prize stays hidden until then. The value lane's meter counts WP (the reward's required WP); the free lane's counts weeks, with no WP price (points 381-383).</td></tr>
-      <tr><td><b>Its size</b></td><td>About 8 weeks on the value lane and 12 on the free lane (point 430), so a faction sends a reward about every 4.8 weeks. It varies by reward: a better free reward takes more weeks (point 384). Value lane rewards worth 72 / 150 / 308 WP at T2 / T3 / T4; the free lane's units better at each step (<a href="#loottables">the loot tables</a>).</td></tr>
+      <tr><td><b>Its size</b></td><td>About 8 weeks on the value lane and 12 on the free lane (point 430), so a faction sends a reward about every 4.8 weeks. It varies by reward: a better free reward takes more weeks (point 384). Value lane rewards worth 60 / 102 / 189 WP at T2 / T3 / T4; the free lane's units better at each step (<a href="#loottables">the loot tables</a>).</td></tr>
       <tr><td><b>Saved and carried</b></td><td>If favour drops below a lane's step, its rolled reward is saved and resumes when favour climbs back. A climb finishes the reward in progress first. Leftover fill carries over.</td></tr>
       <tr><td><b>The tables</b></td><td>Each faction's own, from its specialization: value lane goods, gold, items or a random pool; second lane recruits of its race, captives and the like. Some entries need a minimum step.</td></tr>
       <tr><td><b>The Embassy's cap</b></td><td>At the T4 cap its 4 workers hold about four factions at the top, with quest favour covering the extra 0.1.</td></tr>
-      <tr><td><b>Quest favour</b></td><td>Free, 10% of the quest's budget, 30% with a weird mod, 20% on average (point 402); a request 10% of its surplus. Medium at Lv 11 68.4 WP → 6.8 / 20.5 WP = 14 / 41 favour; hard at Lv 16 218.2 → 21.8 / 65.5 WP = 44 / 131; nightmare at Lv 21 656.9 → 65.7 / 197 WP = 131 / 394. A rival's loss counts at half: +50% to A and −30% to B nets +35% of the budget in value.</td></tr>
-      <tr><td><b>How often</b></td><td>Each rolled quest card and office offer rolls faction-or-not (point 402), up to about 1 faction deal a week once the weights past 10 sum to 4 (point 407), and each running event adds 0.5 a week: 1-2 a week in all. With 9 factions (11% each) at the 20% average, taking every offer of one faction yields about 1.5 / 4.9 / 14.6 WP of favour a week at Lv 11 / 16 / 21, still above the extra 0.1 worker (0.9 / 1.87 / 3.85); requests at 10% pull it a little lower.</td></tr>
+      <tr><td><b>Quest favour</b></td><td>Free, 10% of the quest's budget, 30% with a weird mod, 20% on average (point 402); a request 10% of its surplus. Medium at Lv 11 68.4 WP → 6.8 / 20.5 WP = 14 / 41 favour; hard at Lv 16 185.3 → 18.5 / 55.6 WP = 37 / 111; nightmare at Lv 21 656.9 → 65.7 / 197 WP = 131 / 394. A rival's loss counts at half: +50% to A and −30% to B nets +35% of the budget in value.</td></tr>
+      <tr><td><b>How often</b></td><td>Each rolled quest card and office offer rolls faction-or-not (point 402), up to about 1 faction deal a week once the weights past 10 sum to 4 (point 407), and each running event adds 0.5 a week: 1-2 a week in all. With 9 factions (11% each) at the 20% average, taking every deal of one faction (quests 2 : requests 1) yields about 1.0 / 2.8 / 9.8 WP of favour a week at Lv 11 / 16 / 21, still above the extra 0.1 worker (0.75 / 1.28 / 2.37; balance.md R107).</td></tr>
       <tr><td><b>Debt</b></td><td>No recovery. Only Embassy tiles (2 points a WP) repay it: below 10 a faction deals no quests or requests (point 408).</td></tr>
     </tbody>
   </table></div>
@@ -357,7 +357,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <thead><tr><th>Source</th><th>Its pull</th></tr></thead>
     <tbody>
       <tr><td><b>Faction quests and requests</b></td><td>The quest's own difficulty and budget, as any quest (point 398). One more row, <b>Favour</b>, at Common: it takes the budget left, 5 gold a point (0.5 WP), on top of the free bonus (point 399). Only quests and requests have it.</td></tr>
-      <tr><td><b>The value lane</b> (40 / 160 / 640)</td><td>One reward is one pull worth <b>8 weeks of the step's decay</b>: 72 / 150 / 308 WP, so <b>720 / 1,496 / 3,080 gold</b>, at <b>medium / hard / nightmare</b> odds and gold chance, the difficulties of T2 / T3 / T4. The meter fills to the pull's worth, so a reward takes about 8 weeks, ±10% by the variance. The prize stays hidden until it arrives.</td></tr>
+      <tr><td><b>The value lane</b> (40 / 160 / 640)</td><td>One reward is one pull worth <b>8 weeks of the step's decay</b>: 60 / 102 / 189 WP, so <b>600 / 1,020 / 1,892 gold</b>, at <b>medium / hard / nightmare</b> odds and gold chance, the difficulties of T2 / T3 / T4. The meter fills to the pull's worth, so a reward takes about 8 weeks, ±10% by the variance. The prize stays hidden until it arrives.</td></tr>
       <tr><td><b>The free lane</b> (20 / 80 / 320 / 1000)</td><td>Counts weeks, no budget (point 383): <b>a reward about every 12 weeks</b> (point 430). Only units and the two blueprints, below.</td></tr>
     </tbody>
   </table></div>
@@ -387,7 +387,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     </tbody>
   </table></div>
   <p class="note">Both blueprints sit in the free lane only: it opens at 20, before the value lane's 40, and its 1000 step is the T5 step. Percentages stay out: no +Effectiveness, cheaper prices or slower decay (point 358).</p>
-  <p class="note">With every lean at 5 (point 429), the Eastern Empire's other items are 18% against 8% with no lean at 160, and 25% against 11% at 640. At 40 they are 4.3% against 1.9%: medium odds deal Rare or better on only 11% of draws, and a row's weight cannot raise that.</p>
+  <p class="note">With every lean at 5 (point 429), the Eastern Empire's other items are 18% against 8% with no lean at 160, and 25% against 11% at 640. At 40 they are 3.8% against 1.6%: medium odds deal Rare or better on only 11% of draws, and a row's weight cannot raise that.</p>
 </section>
 
 <section id="elsewhere">
@@ -600,10 +600,10 @@ document.getElementById('rosterCoverage').innerHTML = `<thead><tr><th>Check</th>
 </script>
 <script>
 // D-1103 points 426-427: each faction's loot table from its roster row. LANE: tools/faction-lane-odds.ts, the first draw's % by loot lean and value step
-const LANE = {"Recruit ticket":{"40":[40,19.4,23.5,0.3,3,1.5,2.2,5.7,3.1,1.0],"160":[25,18.3,27.2,0.4,3.9,1.8,9.3,5,3.8,5.3],"640":[10,20.3,32.4,0.5,4.8,2.1,12.4,5.6,4.2,7.5]},"Gold":{"40":[76.9,9.9,0.4,0.3,2.6,1.8,1.3,3.5,2.7,0.6],"160":[62.5,12.7,0.5,0.4,3.5,2.2,6.9,4,3.4,4.1],"640":[35.7,20.2,0.8,0.7,6,3.6,13.2,6.3,5.4,8.3]},"Items":{"40":[40,25.7,1,0.7,6.5,4.5,1.6,9,6.7,4.3],"160":[25,25.5,0.9,0.6,5.6,3.9,6.7,7.9,5.7,18.4],"640":[10,28.3,1,0.7,6.5,4.4,8.7,8.8,6.3,25.1]},"Goods":{"40":[40,32.1,0.6,0.7,6.3,2.7,3.3,6.1,6.5,1.9],"160":[25,35,0.5,0.5,5,2.2,13.8,5.4,4.8,7.9],"640":[10,38.9,0.6,0.7,6.2,2.6,18.5,6,5.3,11.3]},"none":{"40":[40,25.7,1,0.8,6.9,4.6,3.3,9,7,1.9],"160":[25,25.5,1,0.8,7,4.4,13.8,7.9,6.8,7.9],"640":[10,28.3,1.1,0.9,8.4,5.1,18.5,8.8,7.6,11.3]},"Lootbox":{"40":[40,19.5,0.3,0.3,3.1,24.2,2.2,5.8,3.2,1.0],"160":[25,18.4,0.4,0.4,4,27.9,9.4,5.1,3.9,5.3],"640":[10,20.5,0.5,0.5,4.9,33.2,12.6,5.7,4.3,8.0]},"XP items":{"40":[40,25.1,0.8,0.4,3.4,3.4,2.4,6.1,17.1,1.6],"160":[25,23.4,0.8,0.5,4.4,3.5,10.5,5.4,20.5,6.1],"640":[10,26,0.9,0.6,5.5,4.1,14.8,6,22.7,9.5]},"Material ticket":{"40":[40,25.1,0.7,0.4,17.2,3.4,2.3,6.1,3.4,1.3],"160":[25,23.4,0.8,0.5,21.9,3.4,9.9,5.4,4.1,5.6],"640":[10,26,0.9,0.6,26.7,4,13.2,6,4.5,8.3]},"Captive ticket":{"40":[40,25,0.7,15.7,3,3.3,2.2,5.7,3.1,1.0],"160":[25,23.2,0.7,20.3,3.9,3.3,9.3,5,3.8,5.3],"640":[10,25.8,0.8,24.8,4.8,3.9,12.5,5.6,4.2,7.8]}};
+const LANE = {"Recruit ticket":{"40":[40,19.4,23.6,0.3,3,1.5,2.2,5.7,3.1,0.9],"160":[25,18.3,27.2,0.4,3.9,1.8,9.3,5,3.8,5.3],"640":[10,20.3,32.4,0.5,4.8,2.1,12.4,5.6,4.2,7.5]},"Gold":{"40":[76.9,9.9,0.4,0.3,2.7,1.8,1.3,3.5,2.7,0.5],"160":[62.5,12.7,0.5,0.4,3.5,2.2,6.9,4,3.4,4.1],"640":[35.7,20.2,0.8,0.7,6,3.6,13.2,6.3,5.4,8.3]},"Items":{"40":[40,25.7,1,0.7,6.6,4.5,1.8,9,6.8,3.8],"160":[25,25.5,0.9,0.6,5.6,3.9,6.6,7.9,5.7,18.4],"640":[10,28.3,1,0.7,6.5,4.4,8.7,8.8,6.3,25.1]},"Goods":{"40":[40,32.1,0.6,0.7,6.4,2.7,3.3,6.1,6.5,1.6],"160":[25,35,0.5,0.6,5,2.2,13.8,5.4,4.8,7.9],"640":[10,38.9,0.6,0.7,6.2,2.6,18.5,6,5.3,11.3]},"none":{"40":[40,25.7,1,0.8,6.9,4.6,3.3,9,7.1,1.6],"160":[25,25.5,1,0.8,7,4.4,13.8,7.9,6.8,7.9],"640":[10,28.3,1.1,0.9,8.4,5.1,18.5,8.8,7.6,11.3]},"Lootbox":{"40":[40,19.5,0.3,0.3,3.1,24.4,2.2,5.8,3.2,0.9],"160":[25,18.4,0.4,0.4,4,28,9.4,5.1,3.9,5.3],"640":[10,20.5,0.5,0.5,4.9,33.2,12.6,5.7,4.3,8]},"XP items":{"40":[40,25.1,0.8,0.4,3.4,3.4,2.4,6.1,17.2,1.4],"160":[25,23.4,0.8,0.5,4.4,3.5,10.4,5.4,20.5,6.1],"640":[10,26,0.9,0.6,5.5,4.1,14.8,6,22.7,9.5]},"Material ticket":{"40":[40,25.1,0.8,0.4,17.3,3.4,2.3,6.1,3.4,1.1],"160":[25,23.4,0.8,0.5,22,3.4,9.8,5.4,4.1,5.6],"640":[10,26,0.9,0.6,26.7,4,13.2,6,4.5,8.3]},"Captive ticket":{"40":[40,25,0.7,15.8,3.1,3.3,2.2,5.7,3.1,0.9],"160":[25,23.2,0.7,20.4,3.9,3.3,9.3,5,3.8,5.3],"640":[10,25.8,0.8,24.8,4.8,3.9,12.5,5.6,4.2,7.8]}};
 const LANE_COLS = ['Gold', 'Goods', 'Recruit', 'Captive', 'Material ticket', 'Lootbox', 'Its raise', 'Its Skill XP', 'Other Skill XP', 'Other items'];
 const LEAN_COL = { Gold: [0], Goods: [1], 'Recruit ticket': [2], 'Captive ticket': [3], 'Material ticket': [4], Lootbox: [5], 'XP items': [7, 8], Items: [6, 9] };
-const STEP_INFO = { 40: 'T2, medium odds, 720 gold', 160: 'T3, hard odds, 1,496 gold', 640: 'T4, nightmare odds, 3,080 gold' };
+const STEP_INFO = { 40: 'T2, medium odds, 600 gold', 160: 'T3, hard odds, 1,020 gold', 640: 'T4, nightmare odds, 1,892 gold' };
 function laneTable(step) {
   document.getElementById('laneValue').innerHTML = `<thead><tr><th>Faction (lean)</th>${LANE_COLS.map(c => `<th>${c}</th>`).join('')}</tr></thead><tbody>` +
     ROSTER.map(f => { const lean = f.lean ?? 'none', v = LANE[lean][step], bold = LEAN_COL[lean] ?? [];
@@ -680,5 +680,6 @@ document.getElementById('laneFree').innerHTML = `<thead><tr><th>Faction</th><th>
 <footer>Source: <code>docs/design/factions.artifact.html</code>. Linked from <code>docs/README.md</code>. Related: Relationships, World Map, Events, the Final Game Blueprint.</footer>
 
 </div><li><span class="d">2026-11-26</span>Points 488-489: relation events 8-12 weeks, about one in 24 weeks, nobody picks a side; a conflict side's quest 30% free favour and −20% to the other side, an alliance's 10% to each ally; debt raids from −10.</li>
+<li><span class="d">2026-11-27</span>The paper pass (D-1128, balance.md R106-R108): one Embassy worker holds a step at the Embassy's own Effectiveness (no toggles: the row's less the toggles' share), so the steps' WP fell from the row's Merc WP 9 / 18.7 / 38.5 to 7.5 / 12.75 / 23.65 and the value rewards to 60 / 102 / 189 WP; the lane odds re-run on them; quest favour re-read on today's table (hard at Lv 16 185.3).</li>
 <li><span class="d">2026-11-27</span>Built in v5 (D-1122, D-1124). The value lane's first-draw odds re-run (<code>tools/faction-lane-odds.ts</code>) on the built rows: the faction's own raise and Skill XP sit half a tier lower (point 399), so more of a 40 or 160 pull is its own Skill XP; the other items' shares are unchanged.</li>
     

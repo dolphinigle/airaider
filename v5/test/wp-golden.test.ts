@@ -31,6 +31,9 @@
 // makes goods: seed 1 (Waterside) week 1 done (wood 9.315 -> 9.415, the Work Yard), 2 (Volcanic) week 2 done (vegetables 1.864 -> 1.756,
 // the Farm x0.9), 3 (Riverlands) week 2 done (vegetables 1.600 -> 1.699, the Farm x1.1), 5 and 6 (Hills) week 2 done (vegetables down,
 // the Farm x0.9); regenerated (with the make-until read, goodsWeek, now at the goods factor too); no seed stuck.
+// And for D-1128 (2026-11-27, the paper pass part 1: the T1 weekly ledger runs the winters on every base's biome; the Embassy's steps at its
+// own Effectiveness): the first change on every seed is week 1 start (the opening stock 3.16 / 4.54 / 10 -> 6.34 / 7.14 / 11.24 vegetables,
+// water, wood); regenerated.
 // unstaffed base value, D-0490) is the only reason to regenerate: `npx tsx test/wp-golden-gen.ts --write`, with a decision saying why.
 // Subset while working: WP_GOLDEN_SEEDS=1,2 npx vitest run test/wp-golden.test.ts (the full check takes ~4 min).
 import { readFileSync } from 'node:fs';

@@ -20,7 +20,7 @@ export const P = {
     // E-0368 (D-0927, D-0932): the tier-1 X fell 0.15 -> 0.019 (a point's cost rises with the tier, so the tier-1 point is the cheapest);
     // vegetables, water and linen 1.8 / 1.8 / 3 -> 0.25 / 0.25 / 0.5 keep D-0452's clock (about 4 weeks of the starters' Food and Drink
     // rations); wood (the builds) and herbs (the wounded) stay
-    stock: { vegetables: 3.16, water: 4.54, wood: 10, herbs: 0, linen: 0 } as Record<string, number>, // balance-numbers.md "opening": each basic good's lowest point over T1 on the level ledger or the weekly whole-producer ledger, rounded up (its draw, wood with the purchases' goods part, less its maker's work and the quest's goods and materials; D-1050, D-1053, D-1054, D-1055)
+    stock: { vegetables: 6.34, water: 7.14, wood: 11.24, herbs: 0, linen: 0 } as Record<string, number>, // balance-numbers.md "opening": each basic good's lowest point over T1 on the level ledger or the weekly whole-producer ledger, rounded up (its draw, wood with the purchases' goods part, less its maker's work and the quest's goods and materials; D-1050, D-1053, D-1054, D-1055); the weekly ledger through the winter halts on every base's biome (D-1128); was { vegetables: 3.16, water: 4.54, wood: 10, herbs: 0, linen: 0 }
     starters: 3,             // D-0298: 3 starter mercs
     // D-0464 item 6, D-0466: the player's character (first in the roster) rolls with a Guaranteed 4★ combat skill lean (was a 4★ unit);
     // the other starters are plain recruits (no leans). D-0561 item 3: the lean's class is Melee, Ranged or Magic, never Spirit (D-0556 item 12)
@@ -1142,15 +1142,17 @@ innRows: [
     // D-1103 point 375 (the ladder) and the page's table (total decay in favour a week, points 370-382); point 425: from 10, 1 a week,
     // never below 10. A fixed amount of the reached step, never a share (point 377); below 0 none (debt, point 380)
     ladder: [10, 20, 40, 80, 160, 320, 640, 1000] as number[],
-    decay: [1, 0.8, 18.8, 19.8, 39.2, 41.1, 80.7, 84.7] as number[],
+    decay: [1, 0.8, 15.8, 16.5, 27, 28.1, 49.9, 52] as number[], // balance-numbers.md "factions": a step's decay in favour a week = (one Embassy worker's WP at its value step's row, at the row's Effectiveness less the toggles' share + 0.1 of one at its free step's row) / favourWp; at 10 the designer's 1 (D-1103 points 366, 370, 379, 382, 425; D-1128); was [1, 0.8, 18.8, 19.8, 39.2, 41.1, 80.7, 84.7]
     floor: 10,               // D-1103 point 375: decay never takes favour below 10
     questsAt: 10,            // D-1103 point 375: at 10 the faction's quests open (part 2 reads it)
     // D-1103 points 375, 381-382, 427: the value lane (40 / 160 / 640, T2 / T3 / T4): its meter fills by the step's WP a week toward one
-    // loot pull worth `weeks` of it (72 / 150 / 308 WP), at the difficulty's odds and gold chance; Lv the tier's jump row (the pull's goods and Unknowns)
+    // loot pull worth `weeks` of it (60 / 102 / 189 WP), at the difficulty's odds and gold chance; Lv the tier's jump row (the pull's goods and Unknowns).
+    // D-1128 (balance.md R106): wp = one Embassy worker's WP at the row, base x (1 + the row's Effectiveness less the toggles' share: the
+    // Embassy has none); was the row's Merc WP 9 / 18.7 / 38.5, which one worker could not reach (83 / 68 / 61%)
     value: [
-      { step: 40, wp: 9, difficulty: 'medium', level: 11 },
-      { step: 160, wp: 18.7, difficulty: 'hard', level: 16 },
-      { step: 640, wp: 38.5, difficulty: 'nightmare', level: 21 },
+      { step: 40, wp: 7.5, difficulty: 'medium', level: 11 },
+      { step: 160, wp: 12.75, difficulty: 'hard', level: 16 },
+      { step: 640, wp: 23.65, difficulty: 'nightmare', level: 21 },
     ] as { step: number; wp: number; difficulty: string; level: number }[],
     valueWeeks: 8,           // D-1103 point 382: a value reward is 8 weeks of its step's WP
     // D-1103 points 383, 429-430: the free lane (20 / 80 / 320 / 1000) counts weeks: a unit of the faction's race at the step's usual star,

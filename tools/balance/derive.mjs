@@ -481,6 +481,11 @@ function deriveOnce(C) {
       // time purchases right?"); counted in their own column. They hold Prestige as the engine's nodeCost has it (items yes,
       // servings and the Arsenal's items no: D-0934, D-0978)
       if (n.item || /^special:portions\d$/.test(n.id)) { add(b.name, n.label, n.tier, 'need', !!n.item); continue; }
+      // D-1128: the T5 upgrade (D-1122, D-1103 point 368: "for POSTGAME buildings", "LOCKED behind blueprints") is no purchase of the
+      // table: its blueprint comes only from a faction's 1000 step (the T4 cap, one building a faction; the rest have no source), so it sits
+      // outside the table like the ladder's prizes (R41), and its +10% outside the split (R17). Counted, it made T4's 42 copies 42 T4
+      // purchases (T4 143 -> 184, its weeks a level 94.9 -> 272)
+      if (n.id === 'special:T5') continue;
       const holds = b.name !== C.P.items.building && !/^special:(Kin|Sharp|Exact) notice$/.test(n.id); // the Arsenal's items hold none (D-0978); nor the cosmetic Kin notices (D-1068), as the engine's nodeCost
       if (n.kind === 'room') { for (let t = 1; t <= 4; t++) for (let k = 0; k < roomCaps[t] - roomCaps[t - 1]; k++) if (b.name === 'Dormitory' || k < 1) add(b.name, n.label, Math.max(t, b.buildTier), 'room', false); continue; } // every room the manpower row asks; a cell a tier (the thrall company is optional)
       if (n.max == null) continue; // an unlimited Job's places: counted from the producers row below (D-1066)
@@ -694,18 +699,31 @@ function deriveOnce(C) {
   // the lowest point of either ledger.
   const tEnd = Math.ceil(D.reach[T.TIER_START[1] - 1] - 1e-9);
   const makerGoods = mk => Object.keys(NEED_GOOD).filter(n => T.WALK_MAKERS[n] === mk).map(n => NEED_GOOD[n]);
-  const runWeekly = (st0, gold0) => { const st = { ...st0 }, lo = Object.fromEntries(ration.map(g => [g, Math.min(0, st0[g])])), out = []; let gold = gold0, goldLo = gold0;
+  // D-1128 (principle 5: D-1126's seed 7 emptied in its first winter; the ledger had no calendar): the engine's calendar (P.calendar,
+  // calendar.ts): in a halt week (winter, game weeks 9-11, 21-23, ...) the halt buildings make none of their Food-group goods (haltsGood: the
+  // Farm's vegetables; the Hunter's Lodge's herbs and the Farm's flax go on). The forecast names the halt forecastWeeks ahead ("stock Food
+  // now"), so a sensible player counts a good the coming halt stops as holding the halt's weeks of draw fewer, and stocks it first
+  const cal = C.P.calendar, FOOD = new Set(C.foodGoods ?? []);
+  const isHalt = w => { let y = ((((w - 1 + cal.startAt - 1) % cal.yearWeeks) + cal.yearWeeks) % cal.yearWeeks) + 1; for (const s of cal.seasons) { if (y <= s.weeks) return s.halt; y -= s.weeks; } return cal.seasons.at(-1).halt; };
+  const halts = (mk, g) => cal.haltBuildings.includes(mk) && FOOD.has(g);
+  const haltAhead = w => { if (isHalt(w)) return 0; for (let d = 1; d <= cal.forecastWeeks; d++) if (isHalt(w + d)) { let n = 0; while (isHalt(w + d + n)) n++; return n; } return 0; }; // the coming halt's weeks, once forecast
+  D.haltWeeks = Array.from({ length: tEnd }, (_, wk) => isHalt(wk + 1));
+  // D-1128 (D-1125, R105): the base's biome makes one gatherer's goods x(1 + bonus) and another's x(1 - penalty); the base's cell is random,
+  // so the opening holds each good's lowest point on every land biome a base can settle on (`bio`: a maker's goods multiplier; none is Plains)
+  const BIOS = [{}, ...(C.biomes ?? []).filter(b => b.up).map(b => ({ [b.up]: 1 + C.P.worldMap.bonus, [b.down]: 1 - C.P.worldMap.penalty }))];
+  const runWeekly = (st0, gold0, bio = {}) => { const st = { ...st0 }, lo = Object.fromEntries(ration.map(g => [g, Math.min(0, st0[g])])), out = []; let gold = gold0, goldLo = gold0;
     for (let wk = 0; wk < tEnd; wk++) {
       const L = Math.min(t1.at(-1), LEVELS.filter(x => D.reach[x - 1] <= wk + 1e-9).at(-1)), o = opening[L - 1], r = row(L), n0 = Math.floor(r.producers - openScribe(L) + 1e-9) + r.squad; // whole hands, never more than the row's company (D-1101: the Prestige staff are fractional; a part-Scribe is a Scribe, not a hand)
       const standing = o.standing.filter(mk => mk === T.WALK_MAKERS.start || wk >= 1), drawnG = Object.keys(o.need);
+      const gw = wk + 1, ahead = haltAhead(gw), goodsOf = mk => makerGoods(mk).filter(g => drawnG.includes(g) && !(isHalt(gw) && halts(mk, g))); // D-1128: a halted good is made by none
       const week = (n, from, need) => { const work = {}, net = g => (need[g] ?? 0) - (from[g] ?? 0);
-        for (let k = 0; k < n; k++) { // each hand to the standing maker whose drawn goods hold the fewest weeks of net draw (plus the work already sent there; a good the opening holds none of, herbs and linen, first until its week is covered)
-          const score = mk => Math.min(...makerGoods(mk).filter(g => drawnG.includes(g)).map(g => (T.OPENING_OUT.some(x => NEED_GOOD[x] === g) && st[g] + (work[mk] ?? 0) < net(g) ? -1e9 : (st[g] + (work[mk] ?? 0)) / Math.max(1e-9, net(g)))), Infinity);
-          const pick = standing.filter(mk => makerGoods(mk).some(g => drawnG.includes(g))).sort((a, b) => score(a) - score(b) || (work[a] ?? 0) - (work[b] ?? 0))[0];
+        for (let k = 0; k < n; k++) { // each hand to the standing maker whose drawn goods hold the fewest weeks of net draw (plus the work already sent there; a good the opening holds none of, herbs and linen, first until its week is covered; D-1128: less the coming halt's weeks of a good it stops)
+          const score = mk => Math.min(...goodsOf(mk).map(g => (T.OPENING_OUT.some(x => NEED_GOOD[x] === g) && st[g] + (work[mk] ?? 0) < net(g) ? -1e9 : (st[g] + (work[mk] ?? 0) - (halts(mk, g) ? ahead * net(g) : 0)) / Math.max(1e-9, net(g)))), Infinity);
+          const pick = standing.filter(mk => goodsOf(mk).length).sort((a, b) => score(a) - score(b) || (work[a] ?? 0) - (work[b] ?? 0))[0];
           if (pick) work[pick] = (work[pick] ?? 0) + r.p;
         }
         const made = {};
-        for (const [mk, w] of Object.entries(work)) { const gs = makerGoods(mk).filter(g => drawnG.includes(g)), tot = sum(gs.map(g => Math.max(1e-9, net(g)))); for (const g of gs) made[g] = (made[g] ?? 0) + (w * Math.max(1e-9, net(g)) * perHand(g)) / tot; }
+        for (const [mk, w] of Object.entries(work)) { const gs = goodsOf(mk), tot = sum(gs.map(g => Math.max(1e-9, net(g)))); for (const g of gs) made[g] = (made[g] ?? 0) + (w * Math.max(1e-9, net(g)) * perHand(g) * (bio[mk] ?? 1)) / tot; }
         const end = Object.fromEntries(ration.map(g => [g, st[g] + (made[g] ?? 0) + (from[g] ?? 0) - (need[g] ?? 0)]));
         return { work, made, end }; };
       const x = week(n0, o.pull, o.need);
@@ -722,7 +740,10 @@ function deriveOnce(C) {
       out.push({ L: o.L, start, end: { ...st }, goldStart: g0, gold }); }
     return { levels: out, lo, goldLo, gold }; };
   const zero = Object.fromEntries(ration.map(g => [g, 0]));
-  const wk0 = runWeekly(zero, 0), lv0 = runLevels(zero, 0);
+  // every biome's run; the lowest point of each good over them (`lo`), the Plains run for the rest (its weeks, gold)
+  const runBases = (st0, gold0) => { const runs = BIOS.map(b => runWeekly(st0, gold0, b)); return { ...runs[0], lo: Object.fromEntries(ration.map(g => [g, Math.min(...runs.map(x => x.lo[g]))])), byBiome: runs.map(x => x.lo) }; };
+  const wk0 = runBases(zero, 0), lv0 = runLevels(zero, 0);
+  D.winter = { bases: ['Plains', ...(C.biomes ?? []).filter(b => b.up).map(b => `${b.name} (${b.up} +, ${b.down} -)`)], lows: wk0.byBiome.map(lo => Object.fromEntries(ration.map(g => [g, -lo[g]]))) };
   const byGood = Object.fromEntries(ration.map(g => [g, T.OPENING_OUT.some(x => NEED_GOOD[x] === g) ? 0 : Math.max(-lv0.lo[g], -wk0.lo[g])]));
   D.weeklyLow = Object.fromEntries(ration.map(g => [g, -wk0.lo[g]]));
   for (const n of T.OPENING_OUT) if (D.weeklyLow[NEED_GOOD[n]] > 0.05) bad('R25', `${NEED_GOOD[n]} runs ${r2(D.weeklyLow[NEED_GOOD[n]])} short on the weekly ledger with no opening stock (D-1046)`, 'WALK_ORDER or WALK_MAKERS');
@@ -732,10 +753,11 @@ function deriveOnce(C) {
   stockUnits.wood = Math.max(T.START_WOOD, stockUnits.wood);
   // the weekly ledger's producers follow the stock (a sensible player staffs what runs short), so a run from the written stock can dip where
   // the run from none did not: each good is raised by its dip until neither ledger dips (a fixed point; the stock as written, R24)
-  let stockWp0 = Object.fromEntries(ration.map(g => [g, stockUnits[g] * val(g)])), wk1 = runWeekly(stockWp0, 0), lv1 = runLevels(stockWp0, 0);
+  let stockWp0 = Object.fromEntries(ration.map(g => [g, stockUnits[g] * val(g)])), wk1 = runBases(stockWp0, 0), lv1 = runLevels(stockWp0, 0);
+  const raised = {}; // R26: a good the fixed point raised over its lowest point (wood past START_WOOD where a run from 10 dips)
   for (let k = 0; k < 20 && ration.some(g => !T.OPENING_OUT.some(x => NEED_GOOD[x] === g) && Math.min(wk1.lo[g], lv1.lo[g]) < -1e-6); k++) {
-    for (const g of ration) if (!T.OPENING_OUT.some(x => NEED_GOOD[x] === g)) { const dip = -Math.min(0, wk1.lo[g], lv1.lo[g]); if (dip > 0) stockUnits[g] = Math.ceil(((stockWp0[g] + dip) / val(g)) * 100 - 1e-9) / 100; }
-    stockWp0 = Object.fromEntries(ration.map(g => [g, stockUnits[g] * val(g)])); wk1 = runWeekly(stockWp0, 0); lv1 = runLevels(stockWp0, 0);
+    for (const g of ration) if (!T.OPENING_OUT.some(x => NEED_GOOD[x] === g)) { const dip = -Math.min(0, wk1.lo[g], lv1.lo[g]); if (dip > 0) raised[g] = true; if (dip > 0) stockUnits[g] = Math.ceil(((stockWp0[g] + dip) / val(g)) * 100 - 1e-9) / 100; }
+    stockWp0 = Object.fromEntries(ration.map(g => [g, stockUnits[g] * val(g)])); wk1 = runBases(stockWp0, 0); lv1 = runLevels(stockWp0, 0);
   }
   // gold: the lowest point of either ledger run from the written stock (it never goes under 0), to the 5 gold
   const startGold = Math.ceil((-Math.min(0, wk1.goldLo, lv1.goldLo) * T.WP_TO_GOLD) / 5) * 5;
@@ -753,7 +775,7 @@ function deriveOnce(C) {
   const t1Buys = sum(t1.map(L => D.weeks[L - 1] * D.treePer[0])), presLeft = row(t1.at(-1) + 1).prestige * T.POINTS_PER_WP - t1Buys * pr.purchase[0] * D.count[0].holding / D.count[0].all;
   D.carry = { goldT1: leftT1, presT1: presLeft };
   D.start = { goldWp: startGold / T.WP_TO_GOLD, woodWp, goodsWp, derivedWood: byGood.wood, openScribe: openScribe(1), gold: startGold, shortLevels: opening.filter(o => o.short > 1e-9).map(o => o.L), buyGoods, buyGold,
-    stock: stockUnits, lows: byGood };
+    stock: stockUnits, lows: byGood, raised };
   for (const r of rows) if (r.tier === 1) mo.cover[r.L - 1] = 1;
   // D-1055: the T1 leftover (the surplus column at Lv 4-6: the goods the level ledger holds at the T1 peak) has a consumer: the company at
   // T2's first level draws it over that level's weeks, on top of its row's goods (its T1 items stay on), so it counts in what a Lv 7 merc gets
@@ -1058,6 +1080,31 @@ function deriveOnce(C) {
   for (const x of lo.matSupply) { const got = lo.matByTier[x.t - 1] + x.ladder; if (x.need > 0 && Math.abs(got - x.need) > 0.1 * x.need) lo.matNotes.push( `T${x.t}: ${r1(got)} relics come (loot ${r1(lo.matByTier[x.t - 1])} + the ladder ${x.ladder}) against the ${r1(x.need)} the split's anchors put in the slots (accepted, D-1099 point 24)`); }
   // a reroll's gold: the formality price (D-1066's tile base: a Lv 1 merc's week, 1 base WP x WP_TO_GOLD)
   lo.reroll = T.WP_TO_GOLD * BASE(1);
+
+  // ---------------------------------------------------------- 13b. factions (D-1122, D-1124; docs/design/factions.artifact.html "The math"; D-1128)
+  // A favour point is a good worth favourWp (0.5 WP, D-1103 point 377), so an Embassy tile makes 1 / favourWp a WP (point 379: no penalty).
+  // The designer (point 370): "for the embassy worker we want exactly 1.0": one Embassy worker at a value step's jump row (Lv 11 / 16 / 21,
+  // point 366: "thresholds are the usual, at T11 (T2 price), T16 (T3 price), T21 (T4 price)") holds the step; the free lane's upkeep is FREE
+  // of a worker at its step's row (point 382: "adjust the table so its like 1.1"). The Embassy has no toggles (D-1122: tier steps, relics,
+  // gold levels and tiles only), so its worker makes the row's base WP at the row's Effectiveness less the toggles' share, as a Morale
+  // building's staff (R12's reading of a no-toggle building, mEff). Point 379's reading took the row's Merc WP, toggles in: there one worker
+  // held 83 / 68 / 61% of its value step
+  { const F = C.P.factions, FREE = 0.1, embWp = L => BASE(L) * (1 + row(L).mEff);
+    const value = F.value.map(v => ({ step: v.step, wp: r2(embWp(v.level)), difficulty: v.difficulty, level: v.level }));
+    const free = F.free.map(v => ({ step: v.step, L: v.level, upkeep: FREE * embWp(v.level) }));
+    // a step's decay (favour a week) = the value lane's WP at the highest value step reached + the free lane's upkeep at the highest free step
+    // reached, over favourWp; the first step (10) keeps the designer's 1 a week (point 425: "that placeholder is fine")
+    const decay = F.ladder.map((step, i) => { if (i === 0) return F.decay[0]; const v = value.filter(x => x.step <= step).at(-1), f = free.filter(x => x.step <= step).at(-1);
+      return Math.round((((v?.wp ?? 0) + (f?.upkeep ?? 0)) / F.favourWp) * 10 + 1e-9) / 10; });
+    const workers = F.ladder.map((step, i) => { const L = [...value, ...free.map(f => ({ step: f.step, level: f.L }))].filter(x => x.step <= step).reduce((a, x) => Math.max(a, x.level), 0);
+      return L ? (decay[i] * F.favourWp) / embWp(Math.max(L, T.TIER_PEAK[1])) : 0; }); // the Embassy's workers at the step's highest row (it stands from T2)
+    // quest favour (D-1103 point 402): free on a win, outside the budget: a quest bonus.quest of its budget (bonus.weird with a weird mod, half
+    // the faction quests carry one: the mean), a request bonus.request of its surplus S; one faction's share of the faction deals at the cap
+    const B = C.P.factionDeals, wMean = (1 - B.weirdChance) * B.bonus.quest + B.weirdChance * B.bonus.weird;
+    const atRow = [11, 16, 21].map((L, i) => { const d = ['medium', 'hard', 'nightmare'][i], q = quest(d, L), S = D.surplusWp?.[L - 1] ?? 0, n = C.factionCount ?? 9; // the engine's factions (9)
+      const perWeek = (B.perWeek / n) * (B.questShare * wMean * q.budget + (1 - B.questShare) * B.bonus.request * S);
+      return { L, d, budget: q.budget, quest: B.bonus.quest * q.budget, weird: B.bonus.weird * q.budget, request: B.bonus.request * S, perWeek, freeUpkeep: FREE * embWp(L) }; });
+    D.factions = { ladder: F.ladder, embWp: [6, 11, 16, 21].map(L => ({ L, base: BASE(L), eff: row(L).mEff, wp: embWp(L), merc: P(L), held: embWp(L) / P(L) })), value, free, decay, workers, pull: value.map(v => v.wp * F.valueWeeks), atRow, wMean, free0: FREE }; }
 
   // ---------------------------------------------------------- 14. left open (a rule, not a number)
   const capStar = L => (L - 1) / C.P.roster.starCap.perStar;
