@@ -114,10 +114,14 @@ r = [('An interaction', O, '1★', 'none', 'the relationship interaction itself 
      ('Worried for Home', N, '2★', 'none', 'a merc whose origin faction enters a conflict: gives "Worried" (−3, while the conflict runs)', 'new'),
      ("Rivals' Brawl, Drinking Contest", '—', '—', '—', 'cut (point 492): they are interactions, one event written by the AI', 'cut')]
 G.append(('moments', 'Merc moments', 'Pair moments are the relationship interactions, one event that moves opinion only; the AI writes the shown ones from the mercs\' data (examples, traits) and the place. Solo moments: 1 in 3 a week, a merc not again within 6 weeks, ±3 Morale (point 492).', r, 'reviewed'))
-r = [('Joined the company', O, 'the recruit\'s star', 'none', 'none', ''), ('A captive taken', O, 'the captive\'s star', 'none', 'none', ''),
+r = [('Joined the company', O, 'the recruit\'s star', 'none', 'none (Kin found posts its own notice)', ''),
+     ('Won over', O, 'the unit\'s star', 'none', 'a captive becomes a merc; none', 'new'),
+     ('A captive taken', O, 'the captive\'s star', 'none', 'none (Kin in chains posts its own news)', ''),
      ('Became a thrall', O, 'the unit\'s star', 'none', 'none', ''), ("A skill's new star", O, 'the star\'s', 'none', 'none', ''),
-     ('Left, sold, freed or died', O, 'the unit\'s star', 'none', 'gives A friend is gone, Heartbroken or Family is gone to those tied; Good riddance to rivals', '')]
-G.append(('company', 'The company', 'Notices. To go through later (point 478).', r, 'later'))
+     ('A year with the company', O, '2★', 'none', 'one per merc per year of service; none', 'new'),
+     ('Left, sold, freed or dismissed', O, 'the unit\'s star', 'none', 'gives A friend is gone (−5, 12 weeks), Heartbroken (−15, 12), Family is gone (−10, 12) to those tied; Good riddance (+3, 6) to rivals', ''),
+     ('Died, a level-up, an injury', '—', '—', '—', 'cut (point 493): no unit dies (D-1112); level-ups too frequent; injuries are in the report and the memories', 'cut')]
+G.append(('company', 'The company', 'Notices only: the player did it or it is slow growth (point 493).', r, 'reviewed'))
 r = [('Payday Grumbles', N, '1½★', R1, 'after a short pay week: gives everyone "Grumbling" (−3, 2 weeks)', 'new'),
      ('A Good Season', N, '2★', 'none', 'after many wins in a row: gives everyone "In High Spirits" (+3, 3 weeks)', 'new')]
 G.append(('mood', 'Company mood', 'Kept (point 480): company-wide moodlets from the life of the base. Claude\'s first two; to flesh out later.', r, 'later'))
