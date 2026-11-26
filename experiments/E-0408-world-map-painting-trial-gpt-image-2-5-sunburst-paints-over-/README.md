@@ -101,4 +101,4 @@ The layout-guided painting works: one call per map, about $0.03-0.06, best at 30
 
 ## Next
 
-The designer accepted the current painting (D-1103 point 462); the recipe is on the World Map page. Parked: round 6b, the quarter repaint, once the OpenAI account has credits again (4 calls, about $0.16 at medium). Open: whether the places' themes need to show more (they came out generic), and the looser fit. Then the Haiku read (step 4) on one painting, to see how many cells drift.
+The designer accepted the current painting (D-1103 point 462); the recipe is on the World Map page. Parked: round 6b, the quarter repaint, once the OpenAI account has credits again (4 calls, about $0.16 at medium). Open: whether the places' themes need to show more (they came out generic), and the looser fit. Then the Haiku read (step 4) on one painting, to see how many cells drift. The issues, the levers and the steps to remake the map with these scripts are on the World Map page, "Known issues, and how to remake the map" (D-1103 point 463).
