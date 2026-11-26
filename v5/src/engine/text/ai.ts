@@ -29,6 +29,7 @@ import type {
 import { allUnits, findMerc, hash, hashPick, voiceExamples } from '../util';
 import { attackOf, bestSkill, handStars, improvisedAttack, rollCombat, skillLeans, styleOf, typeLeans, unitArchetypes } from '../roster';
 import { ATOMS, GOALS, INITIALS, QUIRKS, STUFF, hashDeal } from './atoms';
+import { tiesAmong } from '../relations';
 import { bossWord, materialLead, materialName, questPlace, ticketPrefix } from './index';
 
 type Req<K extends AiRequest['kind']> = Extract<AiRequest, { kind: K }>;
@@ -163,7 +164,8 @@ function runReq(s: GameState, run: Run, quirk = false): RunReq {
     }),
     party: run.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean).map(m => {
       const speech = quirkSpeech(m.speech ?? '', `${s.seed}:${q.id}:${m.id}:quirk`);
-      return { id: m.id, name: m.name, persona: m.persona ?? '', speech: quirk ? speech : speech.split(';')[0]!.trim(), speechExamples: voiceExamples(m), traits: m.traits.filter(t => t.kind === 'personality').map(t => t.name) };
+      const ties = tiesAmong(s, m.id, run.squad); // D-1123 (point 442): one phrase for each squadmate with family or a status
+      return { id: m.id, name: m.name, persona: m.persona ?? '', speech: quirk ? speech : speech.split(';')[0]!.trim(), speechExamples: voiceExamples(m), traits: m.traits.filter(t => t.kind === 'personality').map(t => t.name), ...(ties.length ? { ties } : {}) };
     }),
     speaking: Object.keys(run.dialogue ?? {}).map(Number),
     fallback: Object.fromEntries(Object.entries(run.dialogue ?? {}).map(([i, x]) => [`n${Number(i) + 1}`, x])),
@@ -282,7 +284,11 @@ export function reportRequest(s: GameState): void {
   // D-0548: the speaker's tone in brackets; race, gender and trade stay out (the trade became the joke). A quirk (after the semicolon)
   // stays on one week in P.ai.quirkEvery, by hash, so it stays rare.
   const tone = (m: Merc | undefined): string => quirkSpeech(m?.speech ?? '', `${s.seed}:${r.week}:${m?.id ?? ''}:quirk`);
-  const speakers: Req<'report'>['speakers'] = r.notes.map(n => { const m = findMerc(s, n.unit); return { unit: n.unit, who: `${m?.name ?? n.unit} (${tone(m) || 'plain'})`, about: n.why }; });
+  const ids = r.notes.map(n => n.unit);
+  const speakers: Req<'report'>['speakers'] = r.notes.map(n => {
+    const m = findMerc(s, n.unit), ties = tiesAmong(s, n.unit, ids).join('; '); // D-1123: the blurb for each other speaker with family or a status
+    return { unit: n.unit, who: `${m?.name ?? n.unit} (${tone(m) || 'plain'})`, about: n.why, ...(ties ? { ties } : {}) };
+  });
   put(s, { id: `report:${r.week}`, kind: 'report', ref: String(r.week), week: s.week, speakers, fallback: { lines: r.notes.map(n => n.line) } });
 }
 

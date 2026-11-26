@@ -676,6 +676,71 @@ export const P = {
     revealStar: 4,
   },
 
+  // ------------------------------------------------------------ relationships and the Morale moodlets (D-1123; design/relationships.artifact.html, D-1103 points 431-450, 491-492)
+  // Morale moodlets (point 434: "a PROPER system ... to cover temporary effects"; other systems use it too). A moodlet has points and a
+  // length in weeks (0: "while" its writer keeps it) and fades evenly week by week; point 444: Morale = points × pointShare × the Morale its
+  // level needs (P.morale.forLevel), rounded, at least 1; each kind counted once (a new one of a kind replaces the old).
+  moodlets: {
+    pointShare: 0.01,        // point 444: "1 point is 0.01 * 50 = 0.5, rounded to 1"
+    // the page's table (points 443, 445, 447; Dumped is Claude's, between Broke it off and Divorced). love: points = opinion × perOpinion (point 445: ÷ 10)
+    kinds: {
+      friend: { label: 'With a friend', points: 2, weeks: 1 },
+      rival: { label: 'Beside a rival', points: -2, weeks: 1 },
+      love: { label: 'My love', points: 0, weeks: 0, perOpinion: 0.1 },
+      fellInLove: { label: 'Fell in love', points: 10, weeks: 6 },
+      married: { label: 'Got married', points: 20, weeks: 24 },
+      wedding: { label: 'At the wedding', points: 3, weeks: 4 },
+      dumped: { label: 'Dumped', points: -15, weeks: 12 },
+      divorced: { label: 'Divorced', points: -20, weeks: 24 },
+      brokeOff: { label: 'Broke it off', points: -5, weeks: 6 },
+      friendGone: { label: 'A friend is gone', points: -5, weeks: 12 },
+      heartbroken: { label: 'Heartbroken', points: -15, weeks: 12 },
+      familyGone: { label: 'Family is gone', points: -10, weeks: 12 },
+      kinChains: { label: 'Kin in chains', points: -5, weeks: 0 },
+      riddance: { label: 'Good riddance', points: 3, weeks: 6 },
+    } as Record<string, { label: string; points: number; weeks: number; perOpinion?: number }>,
+  },
+  // The chain chemistry → opinion → status (point 435). Every number is the page's (points 440-449); Claude's ones are marked.
+  relations: {
+    // point 441, 442: chemistry −10..+10: +3 a shared personality trait, −3 a pair of opposite ends, +1 same background, +1 same race,
+    // kin +1, lovers and spouses +1 (Claude's), exes −2; plus the pair's spark, two dice (2d6 − 7, −5..+5) rolled once per pair
+    chem: { shared: 3, opposite: -3, background: 1, race: 1, kin: 1, couple: 1, exes: -2, cap: 10, dice: 6 },
+    goodBase: 0.6, goodPerChem: 0.03, // point 440: P(good) = 60% + 3% × chemistry
+    size: 6,                 // point 441: every interaction leaves ±6 opinion
+    fadeWeeks: 24,           // point 439: an opinion moodlet fades evenly to 0 over 24 weeks
+    buildingChance: 1 / 3,   // point 441: sharing a building is one interaction every 3 weeks
+    startByTies: [1, 0.75, 0.5, 0.25, 0.1], // point 441: a merc starts a pairing a week with this chance by its ties (0, 1, 2, 3, 4+)
+    weightOpinion: 20,       // point 441: a partner weighs 2^(|chem| ÷ 2) × (1 + |opinion| ÷ 20)
+    busyTies: 3, busyMult: 0.25, // point 441: ×¼ for an untied pair when either has 3+ ties
+    // point 435's statuses (Claude's thresholds, accepted): rank 1 Friend, 2 Good friend, 3 Best friend; −1 Rival, −2 Nemesis
+    status: { '1': 20, '2': 40, '3': 70, '-1': -20, '-2': -60 } as Record<string, number>,
+    hold: 10,                // a status is lost 10 under the threshold that gave it
+    // opinion's fixed part (points 437, 442, 448): family by the tree's tie, romance, looks when attracted, Kind / Cruel with everyone
+    family: { parent: 30, sibling: 20, grand: 15, uncle: 10, cousin: 10, further: 5 },
+    romanceOpinion: { lovers: 35, engaged: 30, married: 30, exLovers: -15, exSpouses: -15 } as Record<string, number>,
+    looks: { Handsome: 10, Beautiful: 10, 'Very Handsome': 20, 'Very Beautiful': 20, Ugly: -10, 'Very Ugly': -20 } as Record<string, number>,
+    manner: { Kind: 5, Cruel: -5 } as Record<string, number>,
+    // point 448 (Claude's): from Good friend, both single, each good interaction 10%; a mismatch ×0.1 (point 442), Asexual ×0.1, Lustful ×2, Chaste ×¼
+    romance: { fromRank: 2, chance: 0.1, mismatch: 0.1, asexual: 0.1, traits: { Lustful: 2, Chaste: 0.25 } as Record<string, number> },
+    engage: { line: 60, weeks: 8, chance: 0.1, wedding: 4 }, // point 448: 10% a week after 8 weeks in a row above +60; the wedding 4 weeks later
+    // point 448: under the line (Lovers and Engaged +20, Married 0) 10% a week × the traits, married ×½; none in the first 12 weeks; 24-week cooldown
+    breakup: {
+      lovers: 20, married: 0, chance: 0.1, marriedMult: 0.5, grace: 12, cooldown: 24,
+      traits: { Fickle: 1.5, Wrathful: 1.5, Lustful: 1.5, Deceitful: 1.5, Patient: 2 / 3, Calm: 2 / 3, Honest: 2 / 3, Chaste: 2 / 3 } as Record<string, number>,
+      rearm: 10,             // D-1123: Claude's placeholder, no formula: "A couple in trouble" posts again only after the couple climbed this far back over its line
+    },
+    orientation: { Straight: 90, Bisexual: 5, Gay: 4, Asexual: 1 } as Record<string, number>, // point 437: the real-life rates
+    // points 448, 449: kin at a fixed 8% a hire or a captive; the spot's weights (parent or child 2 and the uncle-or-nephew 2 split evenly: Claude's)
+    kinChance: 0.08,
+    kinWeights: { sibling: 5, cousin: 4, parent: 1, child: 1, uncle: 1, nephew: 1, grandparent: 0.5, grandchild: 0.5 } as Record<string, number>,
+    // point 442: slight effects, for those two only; D-1123 (Claude's reading): each kind counted once, as the moodlets are
+    effects: { friendDamage: 0.01, rivalDamage: 0.03, friendEff: 0.01, rivalEff: 0.03 },
+    justMet: 4,              // the blurb (point 448): "just met" in the company under 4 weeks
+    terms: 5,                // the blurb: "on good terms" +5 to +19, "on bad terms" −19 to −5; nearer 0 "distant colleague"
+    // the Events page's Relationships rows (point 491): each notice's star; Wedding is the one headline
+    stars: { friend: 2, goodFriend: 2.5, bestFriend: 3, rival: 2, nemesis: 3, drifted: 1, hatchet: 2, love: 3, engaged: 3, wedding: 5, trouble: 1, brokeUp: 3, divorced: 4, madeUp: 3, kinFound: 2, kinChains: 3 } as Record<string, number>,
+  },
+
   // ------------------------------------------------------------ memories and the chronicle (D-1121; design/memories.artifact.html, D-1103 points 336-338, 464-466)
   // Every number is a tier of the rarity table (loot/table RARITY: 0 Common, 2 Uncommon, 4 Rare, 6 Epic, 8 Legendary, 10 Mythic, 12 Mythic++).
   // Display only: nothing in the game reads a memory's rarity (point 336: never Morale).

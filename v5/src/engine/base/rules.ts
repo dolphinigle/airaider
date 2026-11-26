@@ -7,6 +7,7 @@ import { COMMON_SKILLS, JOBS, RELIC_TYPES, TYPE_SKILLS, type JobDef, type RelicT
 import type { BuildingState, GameState, Merc, Relic, RelicSlotRef, Want, WardOrder } from '../types';
 import { effLevel, roomEffect, hasTrait, maxHp, slotScore, teacherSkill, valueBonus } from '../roster';
 import { allUnits } from '../util';
+import { tieWork } from '../relations';
 import { BEDS_NODE, PLACE_NODE, WARD_NODE, FORGE, hasPlaceNode, baseSlots, copyTier, goodValue, isForgeUpgrade, isHousing, stallGold, treeOf, RELIC_NODE, type Cost } from './tree';
 
 // ------------------------------------------------------------ the base's own goods (E-0039 round 2)
@@ -300,10 +301,10 @@ export function workerW(m: Merc, j: JobDef): number {
   return j.skill ? workW(Math.max(1, effLevel(m, j.skill))) : 0;
 }
 /** Worker mods (they add up, D-0302): Diligent/Lazy (D-0298), a wanted theme trait (base.md Open details). D-0325: the attribute is in W now. */
-export function workerMods(m: Merc, _j: JobDef, b: BuildingState): number {
+export function workerMods(m: Merc, _j: JobDef, b: BuildingState, s?: GameState): number {
   let mod = (hasTrait(m, 'Diligent') ? P.base.diligentMod : 0) + (hasTrait(m, 'Lazy') ? P.base.lazyMod : 0);
   if (b.theme?.traits.some(t => hasTrait(m, t))) mod += P.base.wantedTraitMod;
-  return mod;
+  return mod + tieWork(s, m.id, b); // D-1123 (point 442): a friend at work there +1%, a rival +3%, for those two only
 }
 
 /**

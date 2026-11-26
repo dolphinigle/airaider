@@ -20,6 +20,7 @@ import { modValue } from './mods';
 export { modChips, modStar, modValue, modText, starValue, type ModChip } from './mods';
 
 import { runFight } from './sim';
+import { tieDamage } from '../relations';
 export { runFight } from './sim';
 export { abilityCd, abilityOf, MERC_USER, modFits, partsOf, ruleOf } from './abilities';
 export { matchups, traitWants, type Matchup } from './matchup';
@@ -82,8 +83,10 @@ export const answerOf = (mod: BattleMod, items: Record<string, string> | undefin
  * (draught, salts, and the pack's counters: fightInput passes the whole pack, so a downed carrier's counter still counts).
  */
 export function fightLine(s: GameState, ms: Merc[], hp: Record<string, number>, items?: Record<string, string>, spent?: Record<string, boolean>): FightMerc[] {
+  const squad = ms.map(x => x.id);
   return ms.map(m => {
-    const item = items?.[m.id], def = item ? BATTLE_ITEM[item] : undefined, fm = fightMerc(s, m, hp[m.id] ?? 1);
+    // D-1123 (point 442): a friend along +1% damage, a rival +3% (the Strengthen factor's way)
+    const item = items?.[m.id], def = item ? BATTLE_ITEM[item] : undefined, fm = buffed(fightMerc(s, m, hp[m.id] ?? 1), tieDamage(s, m.id, squad));
     if (!def) return fm;
     const w = def.effect === 'whetstone' ? 1 + P.items.whetstone : 1;
     return {

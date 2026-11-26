@@ -12,6 +12,7 @@ import type { EventsState } from './events';
 import type { BrokerState, ContractsCommand, ContractsEvent, ContractsState } from './contracts';
 import type { InventoryCommand, InventoryEvent, InventoryState } from './inventory';
 import type { Memory } from './chronicle';
+import type { RelationsState } from './relations';
 
 // ------------------------------------------------------------ the weekly path (loop.md, ui-ai.md, D-0320)
 
@@ -55,6 +56,7 @@ export interface GameState {
   report: WeekReport | null; // the last resolved week, shown on the Base report
   history: WeekLog[];      // one line per resolved week: the bench's progress metrics (D-0321)
   chronicle?: Memory[];    // D-1121: the company's one long list of what happened (engine/chronicle); entries are written once and never changed (shared by step, as history)
+  relations?: RelationsState; // D-1123: relationships: the pairs, the family tree, this week's interactions, the notices for the next report (engine/relations)
   tally: Tally;            // this week's progress events (balance.md §2), counted by each module with util.tally(); reset each week
   raised?: { building: string; built: boolean }[]; // D-0600: this week's buildings built (or raised a tier), for the report's dialogue only; reset each week
   nextId: number;          // id counter for everything the game makes (mercs, tickets, relics, Materials, quests, wares)
@@ -149,6 +151,7 @@ export interface WeekReport {
   skillXp?: ReportSkillXp[];             // D-1020: each skill a merc or thrall trained this week, or tried to (from the week's skillXp events)
   combined?: { relic: string } | null;   // D-0968: the relic the Warehouse combined this week (the foresee copy's AI name, week/index.ts prepareWeek)
   rungs?: RungPaid[];                    // D-0593: the Prestige rungs paid this week, in order (the popup; the line stays in lines)
+  company?: string[];                    // D-1123: "In the company": the relationship notices posted since the last report (engine/relations)
 }
 /** D-0543: a skill that went up this week, from level `from` to `to`. */
 export interface ReportSkillUp { unit: string; skill: string; from: number; to: number }

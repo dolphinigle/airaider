@@ -5,6 +5,7 @@ import type { AbilityModName, Attr, BattleSkill, DamageType, InjuryKind, Quality
 import type { RelicSlotRef, Want } from './base';
 import type { BarkOn, SkillXpWhy } from './core';
 import type { GoneCard } from './chronicle';
+import type { Moodlet, Orientation } from './relations';
 
 /** 1–5 in half steps (D-0298). */
 export type Star = number;
@@ -92,6 +93,8 @@ export interface Merc {
   hunger?: number;         // D-0426: Food-short weeks in a row (absent or 0: fed last week); a merc leaves at P.food.leaveAt; mercs only
   thirst?: number;         // D-0449: Drink-short weeks in a row, the same ladder as hunger
   deal?: MercDeal;         // D-0298, D-0304: what the reveal dealt; the AI picks from it, the engine's picks stand without
+  orientation?: Orientation; // D-1123 (point 436): rolled with the traits (hashed); absent reads Straight
+  moodlets?: Moodlet[];    // D-1123 (point 434): its Morale moodlets (engine/relations/moodlets); mercs
 }
 
 /**

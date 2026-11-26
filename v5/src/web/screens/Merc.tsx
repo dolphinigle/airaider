@@ -26,6 +26,7 @@ import { Badge, Chip, Cost, Gauge, IconBtn, MoraleArrow, Popover, PortraitCard, 
 import { ATTR_DOES, ATTR_ICON, RelicSocket, traitIcon, unitOf } from './parts';
 import type { ScreenProps } from './props';
 import { Memories } from './Chronicle';
+import { Relations } from './Relations';
 import './merc.css';
 import { SkillIcon } from '../SkillIcon';
 import { TypeIcon } from '../TypeIcon';
@@ -142,7 +143,7 @@ function LevelBlock({ s, m }: { s: GameState; m: Merc; lv?: Choice; send?: Send 
   const short = g.need != null && g.morale < g.need;
   const moraleTip = [
     g.stat, `now ${num(g.morale)} → ${num(g.projected)} after this week`, g.need != null ? `Lv ${m.level + 1} needs ${num(g.need)}` : 'top level',
-    `needs ${num(parts.total - parts.own)}${parts.traits.map(t => ` · ${t.name} ${sign(round1(t.v))}`).join('')}${parts.relic ? ` · relic ${sign(round1(parts.relic))}` : ''}${parts.unmet.map(x => ` · no ${x.need} ${sign(round1(x.v))}`).join('')}${parts.control ? ` · Control short ${sign(round1(parts.control))}` : ''}`,
+    `needs ${num(parts.total - parts.own)}${parts.traits.map(t => ` · ${t.name} ${sign(round1(t.v))}`).join('')}${parts.relic ? ` · relic ${sign(round1(parts.relic))}` : ''}${parts.unmet.map(x => ` · no ${x.need} ${sign(round1(x.v))}`).join('')}${parts.control ? ` · Control short ${sign(round1(parts.control))}` : ''}${parts.moodlets.map(x => ` · ${x.label} ${sign(x.morale)}`).join('')}`,
     terror ? `Defiance ${num(defianceOf(m))} (its level); ${controlView(s).text}` : null, // D-1063
   ];
   const missing = g.blockedBy === 'xp' ? `✦ ${num(x.xp)} / ${num(x.need ?? 0)}` : g.blockedBy === 'morale' && g.need != null ? `${icon} ${num(g.morale)} / ${num(g.need)}` : null;
@@ -516,6 +517,7 @@ export function MercCard({ s, cs, send }: ScreenProps) {
           <Skills s={s} cs={cs} send={send} m={m} />
           <Traits s={s} m={m} />
           <Relics s={s} cs={cs} send={send} m={m} />
+          <Relations s={s} id={m.id} />
           <Memories s={s} id={m.id} />
         </div>
       </div>

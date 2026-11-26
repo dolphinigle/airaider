@@ -88,7 +88,8 @@ describe('D-1121 the chronicle: entries written as things happen', () => {
 describe('D-1121 the filter by person (point 465: one long list, a merc\'s memories are a filter of it)', () => {
   it('a merc sees the entries naming it as who, with, or one of the whole company; two mercs share the entries naming both', () => {
     const s = newGame({ seed: 7 });
-    remember(s, { kind: 'tie', people: [{ id: 'm1', role: 'who' }, { id: 'm2', role: 'who' }], about: { name: 'friends' }, rarity: P.memories.tieTier.friends });
+    // D-1123: the tie row words its notice by about.ref (the Relationships system's notice kind)
+    remember(s, { kind: 'tie', people: [{ id: 'm1', role: 'who' }, { id: 'm2', role: 'who' }], about: { ref: 'friend' }, rarity: P.memories.tieTier.friends });
     remember(s, { kind: 'captured', people: [{ id: 'm9', role: 'who' }, { id: 'm3', role: 'with' }] });
     remember(s, { kind: 'moment', all: true, line: 'The company sang at the harvest fair.', rarity: 4 });
     expect(memoriesOf(s, 'm1').map(e => e.kind)).toEqual(['joined', 'tie', 'moment']);

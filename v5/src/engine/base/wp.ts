@@ -30,7 +30,7 @@ export function staffOf(s: GameState, b: BuildingState, ctx: WpCtx, act = active
   const jobs = jobsOf(b.name), wi = jobs.findIndex(j => j.kind === 'worker');
   // present workers in the worker Job (the first `activeSlots` hold the usable slots)
   const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(act, wi, b.name)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m && !ctx.gone.has(m.id) && !ctx.taught.has(m.id));
-  const powers = present.map(m => { const j = workJob(s, b.name, jobs[wi]!, m); return workerW(m, j) * (1 + workerMods(m, j, b)); }); // D-0802: the Forger at the ordered Type's skill
+  const powers = present.map(m => { const j = workJob(s, b.name, jobs[wi]!, m); return workerW(m, j) * (1 + workerMods(m, j, b, s)); }); // D-0802: the Forger at the ordered Type's skill
   return { present, powers, raw: powers.reduce((a, x) => a + x, 0) };
 }
 
@@ -155,7 +155,7 @@ export function workerWp(s: GameState, m: Merc, building: string, job: number, s
   const b = s.base.buildings[building], j0 = jobsOf(building)[job];
   if (!b || !j0 || (j0.kind !== 'worker' && j0.kind !== 'warden')) return 0; // D-0857: the Warden's work, read against its captive
   const jw = workJob(s, building, j0, m), j = skill ? { ...jw, skill } : jw, E = 1 + sumMods(buildingModParts(s, b, activeNodes(s, b), 0));
-  return workerW(m, j) * (1 + workerMods(m, j, b)) * E * b.eff;
+  return workerW(m, j) * (1 + workerMods(m, j, b, s)) * E * b.eff;
 }
 
 /** A Morale building's service points for each unit it serves (balance-numbers.md "Morale and Terror"): Morale IS WP, so its work points

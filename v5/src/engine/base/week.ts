@@ -21,6 +21,7 @@ import { buildingWp, outputToggles, servicePoints, staffOf, staffTerror, toggleL
 import { unlockedGoods } from './tiles';
 import { claimRungs } from './ladder';
 import { TORTURE, syncOver, weekControlShare } from './manpower';
+import { moodletMorale } from '../relations/moodlets';
 import { FORGE, LIFT_NODE, NEED_OF, PRISON, WORK_ORDER, goodValue, inputUnits, isDread, itemDrawShare, itemPoints, rationDraw, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
 export { needItems };
 
@@ -572,7 +573,7 @@ export function roomRelicMorale(s: GameState, u: Merc): number {
  * Step 5 (D-0291, D-0299, D-0300): Morale (a thrall's Terror) = the sum of its need (dread) scores + its room relic; mercs add
  * their traits (D-0298) and lose P.morale.unmetPenalty for each basic need this week left unmet (D-0546, consumeNeeds' `unmet`:
  * Food at zero Food Morale, a ration eaten before the Mess Hall serves included, D-0307, D-0456 item 2; Drink, Hygiene, Clothing
- * when the merc got none of their goods). moraleLevel = the highest level that score supports (it caps every trained skill, D-0298).
+ * when the merc got none of their goods), and add their Morale moodlets (D-1123). moraleLevel = the highest level that score supports (it caps every trained skill, D-0298).
  */
 export const unmetMorale = (m: Merc): { need: string; v: number }[] =>
   m.thrall ? [] : (m.unmet ?? []).map(need => ({ need, v: -unmetPenaltyOf(need, m.level) }));
@@ -594,6 +595,7 @@ export function setMorale(s: GameState, ev: GameEvent[]): void {
     if (!m.thrall) {
       v += traitMoraleOf(m);
       v += unmetMorale(m).reduce((a, x) => a + x.v, 0);
+      v += moodletMorale(m, s.week); // D-1123 (point 444): the Morale moodlets, one more term
     } else v *= held;
     m.morale = Math.round(v * 100) / 100;
     const before = m.moraleLevel;

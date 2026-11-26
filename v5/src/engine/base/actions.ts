@@ -383,7 +383,7 @@ function assignFor(s: GameState, b: BuildingState, units: Merc[], act = activeNo
     if (b.jobs[k]!.workers.length >= activeSlots(act, k, b.name)) return;
     const after = (m: Merc): number => {
       if (j.kind !== 'worker' || ctx.gone.has(m.id) || ctx.taught.has(m.id)) return now; // a worker away or taught this week adds nothing
-      const jw = workJob(s, b.name, j, m), power = workerW(m, jw) * (1 + workerMods(m, jw, b));
+      const jw = workJob(s, b.name, j, m), power = workerW(m, jw) * (1 + workerMods(m, jw, b, s));
       return round1(buildingWp(s, b.name, { ctx, act, staff: { present: [...staff.present, m], powers: [...staff.powers, power], raw: staff.raw + power } }).wp);
     };
     units.filter(m => canWork(m, j) && !b.jobs[k]!.workers.includes(m.id) && !((b.name === TRAINING || b.name === PIT) && lessonsFor(s, m.id).some(l => l.building === b.name)) && !isLocked(s, m.id)).sort((x, y) => skillOf(s, y, b.name, k) - skillOf(s, x, b.name, k)) // D-0859: a locked Warden stays

@@ -10,4 +10,5 @@ export * from './events';
 export * from './contracts';
 export * from './inventory';
 export * from './chronicle';
+export * from './relations';
 export type { RngState } from '../rng';

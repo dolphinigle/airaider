@@ -36,7 +36,7 @@ export interface RunReq extends ReqBase {
   // foes: E-0387, the fight's own foes (not the boss); a check: its curio's name (place), the reward check (prize) or a hazard (D-1103
   // point 154) and its kind (D-1114); room: D-1114, the room of the LOCATION the node plays in
   nodes: ({ kind: 'fight'; boss: boolean; foes?: string[]; room?: string } | { kind: 'check'; skill: string; place?: string; prize?: boolean; endsQuest?: boolean; hazard?: string; room?: string })[];
-  party: { id: string; name: string; persona: string; speech: string; speechExamples?: string[]; speechExample?: string; traits: string[] }[];
+  party: { id: string; name: string; persona: string; speech: string; speechExamples?: string[]; speechExample?: string; traits: string[]; ties?: string[] }[]; // ties: D-1123's blurb for each squadmate with family or a status
   speaking: number[];  // node indices that speak (engine-selected, no gameplay rng): `before` lines; with `after`, the after-lines' nodes
   // D-0599: the departure call, from the run as foreseen: a fact line per speaking node (in `speaking` order), the end in words, and
   // the mercs alive at the end (each gets an end line). Absent: the plan-time call (before lines only).
@@ -100,7 +100,7 @@ export interface ThemeReq extends ReqBase {
 /** The Base report's speech bubbles (D-0320): two or three speakers the engine picked, each with what they react to. */
 export interface ReportReq extends ReqBase {
   kind: 'report';
-  speakers: { unit: string; who: string; about: string }[]; // who: name, race, gender, background; about: the week's event in words
+  speakers: { unit: string; who: string; about: string; ties?: string }[]; // ties: D-1123's blurb for each other speaker with family or a status // who: name, race, gender, background; about: the week's event in words
 }
 
 export type AiRequest = QuestReq | RunReq | RecruitReq | AbilitiesReq | MaterialReq | ForgeReq | ThemeReq | ReportReq;
