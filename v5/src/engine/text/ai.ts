@@ -31,6 +31,8 @@ import { attackOf, bestSkill, handStars, improvisedAttack, rollCombat, skillLean
 import { ATOMS, GOALS, INITIALS, QUIRKS, STUFF, hashDeal } from './atoms';
 import { tiesAmong } from '../relations';
 import { bossWord, materialLead, materialName, questPlace, ticketPrefix } from './index';
+import { FACTION } from '../data/factions';
+import { envoyTitle } from '../factions/deals';
 
 type Req<K extends AiRequest['kind']> = Extract<AiRequest, { kind: K }>;
 
@@ -76,7 +78,7 @@ export function styleDeal(key: string, race: Race, own: string): string[] {
 
 /** D-0310: each new board quest (quest/board.ts makeBoard). */
 export function questRequest(s: GameState, q: Quest): void {
-  const d = q.deal;
+  const d = q.deal, fac = q.faction ? FACTION[q.faction.id] : undefined;
   if (!d) return;
   put(s, {
     id: `quest:${q.id}`, kind: 'quest', ref: q.id, week: s.week,
@@ -85,9 +87,11 @@ export function questRequest(s: GameState, q: Quest): void {
     pairs: q.foeType === 'Unknown' ? d.pairs.map(pairWords) : null, foes: q.foeNames.length,
     drops: questTickets(q).map(t => ({ kind: t.kind, star: starWord(t.star), leans: leanWords(t.leans), is: isWords(t.leans) })),
     goal: hashPick(`${s.seed}:${q.id}:goal`, GOALS), bossWord: bossWord(s, q), boss: q.difficulty !== 'easy', // E-0387 section 9: easy has no boss (point 136)
+    ...(fac ? { faction: { name: fac.name, story: fac.story, form: fac.form, voice: fac.voice, line: fac.line, envoy: envoyTitle(fac) } } : {}), // D-1124: the envoy's voice
     fallback: {
       title: q.title, hook: q.hook, mods: q.mods, foes: q.foeNames,
       boss: q.bossName, ...(q.foeType === 'Unknown' ? { pair: pairWords(q.weak && q.resist ? [q.weak, q.resist] : null) } : {}),
+      ...(q.faction ? { envoy: q.faction.envoy } : {}),
     },
   });
 }
@@ -341,7 +345,8 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       each('foes', req.foes, x => nameOf(x, 24, 3));
       if (req.boss !== false) f('boss', nameOf(out.boss, 28, 3)); // E-0387 section 9: easy asks no boss name
       f('title', line(out.title, 40, { min: 3 }));
-      f('hook', line(out.hook, 160, { min: 10 }));
+      f('hook', line(out.hook, req.faction ? 220 : 160, { min: 10 })); // D-1124: an envoy's words run a little longer than a crier's
+      if (req.faction) f('envoy', nameOf(out.envoy, 16)); // D-1124: the envoy's first name
       if (req.drops.length) each('drops', req.drops.length, x => line(x, 70, { min: 4 })?.replace(/\.$/, '').replace(/^A /, 'a ') ?? null); // E-0040: a phrase in a list
       break;
     }
@@ -504,6 +509,7 @@ function applyQuestTo(s: GameState, req: Req<'quest'>, q: Quest, board: Quest[],
   if (typeof ok.boss === 'string' && !used.has(ok.boss.toLowerCase())) q.bossName = ok.boss;
   if (typeof ok.title === 'string' && !board.some(o => o.id !== q.id && o.title === ok.title)) q.title = ok.title;
   if (typeof ok.hook === 'string') q.hook = ok.hook;
+  if (typeof ok.envoy === 'string' && q.faction) q.faction.envoy = ok.envoy; // D-1124: the envoy the card names (the foot "Brought by ...")
   const drops = (ok.drops as (string | null)[] | undefined) ?? [];
   questTickets(q).forEach((t, i) => { const d = drops[i]; if (d) t.text = `${ticketPrefix(t)}: ${d}`; }); // D-0304: the line the reveal never contradicts
   if (!quiet) say(ev, `Quest card: ${q.title}. ${q.hook}`); // a prepared card is news only once shown

@@ -832,7 +832,7 @@ export function chooseQuest(s: GameState): Chosen | null {
       // E-0376: never the only worker of a Prestige building whose absence dims the base (bestSquad sends one only when the squad cannot
       // fill without it; seed 2 then sent its Scribe every week, held fell to 0 and every need building went dark)
       if (e.squad.some(id => crashKeepers(s).has(id))) continue;
-      const value = win * (q.budget * (1 + e.checks) + rationDropValue(s, q)) - HABITS.itemCostShare * cost - e.downs * injuryFee(dealtStar(q)) - e.dim * HABITS.awayDimCost * q.budget;
+      const value = win * (q.budget * (1 + e.checks) + rationDropValue(s, q) + lobbiedFavour(q)) - HABITS.itemCostShare * cost - e.downs * injuryFee(dealtStar(q)) - e.dim * HABITS.awayDimCost * q.budget;
       if (!best || value > best.value) best = { quest: q.id, squad: e.squad, win, items: pk.items, value };
       break; // the safer squad, when it qualifies
     }
@@ -842,6 +842,13 @@ export function chooseQuest(s: GameState): Chosen | null {
   const out = best && { quest: best.quest, squad: best.squad, win: best.win, items: best.items };
   CHOSEN.set(key, out);
   return out;
+}
+
+/** D-1124: a simple habit, not tuned: a faction quest of the faction it lobbies (HABITS.embassyFaction) counts its free favour's worth in
+ *  gold (a cost when it takes favour from that faction), so among good picks it leans to its friend's work. */
+function lobbiedFavour(q: GameState['quest']['board'][number]): number {
+  const n = q.faction?.favour[HABITS.embassyFaction] ?? 0;
+  return n * P.factions.favourWp * P.base.wpToGold;
 }
 
 /** D-0452 item 3: a quest's drops of a ration good the stock runs short of (under twice rationBuyFor of its need's draw) count again, HABITS.rationDropBonus x their value. */

@@ -4,12 +4,16 @@ import type { GameState, Offer } from '../../engine/types';
 import {
   OFFICE, BROKER, brokerLines, baseLevel, boardSize, closedReason, officeLines, workDoes, loanCandidates, loanCost, officePay, supplyUnit, weekPlan, effLevelText, endWeekSummary,
 } from '../../engine/index';
+import { NO_FACTION, broughtBy, dealFactionName, factionsOpen, favourWords } from '../../engine/index';
 import { r1, type Render } from './common';
 
 const KIND = { supply: 'Supply', loan: 'Merc loan' } as const;
 
 /** One offer as the board lists it: its place, kind, ask and pay, and what the player holds toward it. */
 export function offerLines(s: GameState, o: Offer, n: number): string[] {
+  return [...offerBody(s, o, n), ...(o.faction ? [`       FACTION ${dealFactionName(o.faction)} · ${broughtBy(o.faction)} · free favour when done: ${favourWords(o.faction)}${o.faction.event ? ' (relation event)' : ''}`] : factionsOpen(s) ? [`       ${NO_FACTION}`] : [])]; // D-1124
+}
+function offerBody(s: GameState, o: Offer, n: number): string[] {
   const head = `  ${n}. ${KIND[o.kind]}`;
   const state = o.status === 'done' ? ` · DONE: ${o.result ?? ''}` : o.status === 'declined' ? ' · declined' : '';
   if (o.kind === 'supply') {

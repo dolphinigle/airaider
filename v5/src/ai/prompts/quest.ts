@@ -30,13 +30,18 @@ export function questPrompt(r: QuestReq): AiPrompt {
     lines.push(`pair: what these strange foes are weak to and resist, from: ${list(r.pairs.map(p => `"${p}"`))}.`);
     props.pair = strEnum(r.pairs);
   }
+  // D-1124 (D-1103 point 397): a faction quest is brought by the faction's envoy, in the faction's voice (the roster's story, form, voice, sample)
+  const f = r.faction;
+  if (f) lines.splice(1, 0, `It comes from ${f.name}: ${f.story.split('. ')[0]!.replace(/\.?$/, '.')} ${f.form}`); // the story's first sentence (cheap models: short)
   lines.push(
     `foes: ${num(r.foes)} different foe names, singular, one to three words each, as "Bone Hound".`,
     ...(r.boss !== false ? [`boss: the boss's name, one to three words, built on the word ${r.bossWord}.`] : []), // E-0387 section 9: easy has no boss
     "title: the card's headline, two to four words naming the foes, the place or the prize.",
-    `hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job: ${r.goal}. As: "${CRIER[hash(r.id) % CRIER.length]}"`,
+    f ? `hook: the ${f.envoy}'s words giving this job, under thirty words: the foes, the place and the job: ${r.goal}. Voice: ${f.voice} The voice in another job: "${f.line}"`
+      : `hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job: ${r.goal}. As: "${CRIER[hash(r.id) % CRIER.length]}"`,
+    ...(f ? [`envoy: the ${f.envoy}'s first name, one word.`] : []),
   );
-  Object.assign(props, { foes: arr(str, r.foes), ...(r.boss !== false ? { boss: str } : {}), title: str, hook: str });
+  Object.assign(props, { foes: arr(str, r.foes), ...(r.boss !== false ? { boss: str } : {}), title: str, hook: str, ...(f ? { envoy: str } : {}) });
   if (r.drops.length) {
     // D-0466: a find's Guaranteed leans are given facts the line may name; X2 (zero-context check): finds apart with semicolons and a
     // find's leans joined by "and", so a lean never reads as another find; a gender after the kind, a race, body word or Type before it

@@ -8,7 +8,8 @@ import { BATTLE_MODS, DAMAGE_TYPES, ELITE_MODS, ENEMY_TYPES, LOCATIONS, LOCATION
 import type { CheckPrize, Difficulty, Drop, GameState, Merc, Quest, QuestNode, QuestPlace, Run, TargetKind } from '../types';
 import { HAZARD_WORD, prizeKind } from '../data/checks';
 import { hash, hashPick, newId } from '../util';
-import { questDeal, questFoes, questRequest, questText } from '../text';
+import { questDeal, questFoes, questPlace, questRequest, questText } from '../text';
+import { factionHook, factionLoot, factionOf, leanPick, rollDeal, stampDeal, type DealPick } from '../factions';
 import { edgeState, power } from '../fight';
 import { dealLine, fightSlots } from '../fight/foes';
 import { abilityLevel } from '../roster';
@@ -133,14 +134,14 @@ export const boardSquad = (s: GameState, size: number): Merc[] =>
  * a specialist, E-0043 r8b); else any of them. Within a step a skill the quest's other checks took goes last (Claude's: no repeats while
  * another fits). `best` is that squad's odds per skill.
  */
-function checkLean(s: GameState, squad: Merc[], level: number): { best: (k: SkillName) => number; skill: (options: readonly SkillName[]) => SkillName; place: <T extends { skills: readonly SkillName[] }>(places: readonly T[]) => T } {
+function checkLean(s: GameState, squad: Merc[], level: number, favoured?: readonly string[]): { best: (k: SkillName) => number; skill: (options: readonly SkillName[]) => SkillName; place: <T extends { skills: readonly SkillName[] }>(places: readonly T[]) => T } {
   const q = P.quest, used = new Set<SkillName>();
   const oddsOf = (ms: Merc[]) => (k: SkillName): number => Math.max(0, ...ms.map(m => checkChance(m, k, level)));
   const best = oddsOf(squad), anyone = oddsOf(s.roster.mercs);
   const step = (k: SkillName): number => (best(k) >= q.checkSquadMin ? 0 : anyone(k) >= q.checkSquadMin ? 1 : 2); // the lean's step: squad, roster, any
   const skill = (options: readonly SkillName[]): SkillName => {
     const top = Math.min(...options.map(step)), at = options.filter(k => step(k) === top);
-    const fresh = at.filter(k => !used.has(k)), k = pick(s.rng, fresh.length ? fresh : at);
+    const fresh = at.filter(k => !used.has(k)), k = leanPick(s.rng, fresh.length ? fresh : at, favoured); // D-1124 (point 402): a faction's skills x5
     used.add(k);
     return k;
   };
@@ -212,7 +213,7 @@ export function bossShare(q: Pick<Quest, 'size' | 'nodes'>, h: number): number {
  * boss's is converted (bossShare). A boon puts its h on its fight's budget (Healing the fight before, Strengthen the next; QuestNode `extra`).
  */
 function dealChecks(s: GameState, q: Quest, squad: Merc[], prize: CheckPrize): void {
-  const r = s.rng, Q = P.quest, lean = checkLean(s, squad, q.level), loc = questLocation(q), used = new Set<string>();
+  const r = s.rng, Q = P.quest, lean = checkLean(s, squad, q.level, factionOf(q.faction)?.skills), loc = questLocation(q), used = new Set<string>();
   const curio = (kind: HoldKind): Curio => {
     const all = loc.curios.filter(c => c.holds.includes(kind)), fresh = all.filter(c => !used.has(c.slug));
     const c = lean.place(fresh.length ? fresh : all.length ? all : loc.curios);
@@ -339,7 +340,7 @@ export const targetingOpen = (s: GameState): boolean => (s.base.buildings['War R
 export const questTier = levelTier;
 
 /** One quest's skeleton: level, enemy type, mods, the node line with each fight's foes (D-0305, D-0310, E-0387). Drops and gold come after (fillRewards). */
-function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLevel: number, squad: Merc[], used?: Set<string>): Quest {
+function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLevel: number, squad: Merc[], used?: Set<string>, dealt: DealPick | null = null): Quest {
   const r = s.rng, q = P.quest;
   const id = newId(s, 'q'), level = Math.max(1, baseLevel); // R88 (D-1103 point 51): every card at the squad's level, no level offset
   // E-0387 (D-1103 points 144-152): the enemy type fixes Weak and Resist (Storm = Lightning, Dark = Chaos); Bandits have none; Unknown
@@ -393,7 +394,10 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
     title: '', hook: '', foeNames: [], bossName: '', targeted: false,
   };
   if (difficulty === 'nightmare') quest.elite = pick(r, ELITE_MODS); // D-0981, D-0982: one elite mod, the nightmare's only
+  if (dealt) quest.faction = stampDeal(s, dealt, id, budget, true); // D-1124: the faction, its envoy, a weird mod half the time, the free favour
   Object.assign(quest, questText(s, quest), questFoes(s, quest));
+  const fac = factionOf(quest.faction);
+  if (fac) quest.hook = factionHook(fac, quest.foeType, questPlace(s, quest)); // D-1124: the envoy's words (the template fallback; the AI writes its own)
   // ui-ai.md: the quest card call picks from these (engine/text/ai.ts); the check skills are the engine's (dealChecks, D-1103 point 155)
   quest.deal = questDeal(s, quest, deal, [], pairs);
   return quest;
@@ -410,7 +414,9 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
 function fillRewards(s: GameState, q: Quest, tilt: readonly string[], squad: Merc[]): void {
   // D-1100 (D-1099 point 16): the card pays its difficulty's share of the budget in gold (70 / 60 / 50 / 40%), the rest goes to the loot engine (its own gold on top)
   const half = Math.round(q.budget * goldShare(q.difficulty)), odds = difficultyOdds(q.difficulty);
-  const pull = loot(s, q.budget - half, { odds, gold: goldChance(q.difficulty), level: q.level, from: 'quest', lean: tilt, leanMult: leanMult(s) }); // D-1100 point 28: its difficulty's Gold chance // D-1099 point 6: each ticked kind leans its own row
+  // D-1124 (D-1103 point 398): a faction quest pulls from its faction's own table, with the Favour row (point 399)
+  const pull = q.faction ? factionLoot(s, q.faction.id, q.budget - half, { difficulty: q.difficulty, level: q.level, deal: true, lean: tilt, leanMult: leanMult(s), from: 'quest' })
+    : loot(s, q.budget - half, { odds, gold: goldChance(q.difficulty), level: q.level, from: 'quest', lean: tilt, leanMult: leanMult(s) }); // D-1100 point 28: its difficulty's Gold chance // D-1099 point 6: each ticked kind leans its own row
   q.targeted = tilt.length > 0;
   const drops = [...pull.drops];
   let left = Math.max(0, half + pull.gold), prize: CheckPrize | null = null;
@@ -455,8 +461,10 @@ export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
   const standing = standingNightmare(s, last);
   // D-1103 point 338: no two cards of a week at one LOCATION (a standing nightmare's place counts)
   const used = new Set<string>(standing?.place ? [questLocation(standing).dir] : []);
-  const weekly = weeklyDiffs(s).map(d => makeQuest(s, d, cardSize(d, s), level, d === 'easy' ? two : squad, used)); // D-0991, D-1105
-  const fresh = !standing && nightmareOpen(s) ? makeQuest(s, 'nightmare', cardSize('nightmare', s), world, squad, used) : null;
+  // D-1124 (D-1103 point 402): each card first rolls faction-or-not (no draw while no faction deals work)
+  const diffs = weeklyDiffs(s), n = diffs.length + (!standing && nightmareOpen(s) ? 1 : 0);
+  const weekly = diffs.map(d => { const deal = rollDeal(s, 'quest', n); return makeQuest(s, d, cardSize(d, s), level, d === 'easy' ? two : squad, used, deal); }); // D-0991, D-1105
+  const fresh = !standing && nightmareOpen(s) ? makeQuest(s, 'nightmare', cardSize('nightmare', s), world, squad, used, rollDeal(s, 'quest', n)) : null;
   if (fresh) fresh.stands = s.week + P.quest.nightmareWeeks - 1;
   const made = fresh ? [...weekly, fresh] : weekly;
   const tilt = targetingOpen(s) ? s.quest.target.kinds : [];

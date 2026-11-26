@@ -40,6 +40,7 @@ export interface LootOpts {
   rows?: readonly LootRow[];
   goods?: readonly string[];
   race?: string;
+  favour?: string;         // D-1124 (D-1103 point 399): a faction quest's or request's favour key: its Favour row converts the budget left at favour's value
 }
 /** A pull: the things and the gold the rest was paid in. */
 export interface LootPull { drops: Drop[]; gold: number }
@@ -60,12 +61,15 @@ function unlocked(s: GameState, row: LootRow, o: LootOption, level: number): boo
 }
 /** A good's home value in gold (D-0302). */
 const unitGold = (good: string): number => goodValue(good) * P.base.wpToGold;
+/** D-1124: a favour point's worth in gold (P.factions.favourWp at the peg, 5 gold). */
+const favourGold = (): number => P.factions.favourWp * P.base.wpToGold;
 const goodsOf = (tier: number): string[] => Object.values(GOODS).filter(g => g.tier === tier).map(g => g.name);
 
 /** The cost of an option against the budget left, or null when it does not fit: a fixed value x the row's price; a row that takes all, 0. */
 function fit(o: LootOption, price: number, left: number): number | null {
   switch (o.thing) {
     case 'gold': case 'material': case 'box': return left >= 1 ? 0 : null;
+    case 'favour': return left >= favourGold() * price ? 0 : null;
     case 'goods': return goodsOf(o.goodsTier).some(g => unitGold(g) * price <= left) ? 0 : null;
     case 'recruit': case 'captive': { const c = unitTicketValue(o.star) * price; return c <= left ? c : null; }
     case 'item': {
@@ -104,6 +108,12 @@ function make(s: GameState, row: LootRow, o: LootOption, tier: number, left: num
       const t = newTicket(s, o.thing, o.star, opts.level, opts.from, [...(o.star >= 1.5 ? [promiseLean(r, o.star)] : []), ...race], false), v = unitTicketValue(o.star);
       if (race.length) { t.star = o.star; t.text = ticketLine(s, t); } // the race lean is the faction's promise, not a star of its own
       return { drop: { kind: 'ticket', ticket: t, value: Math.round(v * price), tier }, took: v * price, ends: false };
+    }
+    case 'favour': {
+      // D-1124 (D-1103 point 399): converted from the budget, on top of the free bonus: whole favour points at favour's value (5 gold a
+      // point), the rest in gold; given as the faction's favour good (it lands in the stock under its favour key)
+      const per = favourGold() * price, qty = Math.floor(left / per);
+      return { drop: { kind: 'goods', good: opts.favour ?? '', qty, value: Math.round(qty * per), tier }, took: qty * per, ends: true };
     }
     case 'material': {
       // D-1098 point 24, loot.md: a Material ticket takes all the budget left; its value is that budget (relics.md: its Value quality)

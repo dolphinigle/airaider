@@ -4,6 +4,7 @@
 
 import type { RelicType } from '../data/content';
 import type { Drop } from './quest';
+import type { DealFaction } from './factions';
 
 export type OfferKind = 'supply' | 'loan';
 /** open: on the board; accepted: a Merc loan waiting for End week (the merc is away); done: resolved; declined: turned down. */
@@ -19,6 +20,9 @@ interface OfferBase {
   // D-1097 point 14 ("for quests and all requests, should just make half of it to be gold, then the other half is given to the LOOT engine"):
   // a request's pay, stamped when dealt: half its price in gold, the other half a loot pull (its things and the rest in gold); absent on a loan
   pay?: { gold: number; drops: Drop[] };
+  // D-1124: a faction request's faction, envoy and free favour (absent: "No faction"). Its pay is what it takes in gold plus its surplus S as
+  // a pull from the faction's loot table (`pay`, a loan's too), stamped when dealt
+  faction?: DealFaction;
 }
 /** Supply: deliver `qty` of a good from home stock for `price` gold (above the good's value, below the Market's buy price). */
 export interface SupplyOffer extends OfferBase { kind: 'supply'; good: string; qty: number; price: number }

@@ -76,7 +76,7 @@ export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, resea
 export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './base';
 export { dropWords, questTier, rewardText } from './quest';
 export { checkChance, checkPreview, gateChance, packOf, restClear, shownSquad, goldMult, nextSquadStep, questBudget, questWp, packWp, questGold, questValue, questDrops, lineGold, checkStakeText, hazardText, hazardOf, placeText, roomName, questLocation, weatherWord, bossShare, nodeWords, squadSize, worldSquad, cardSize, targetingOpen, worldView, hardOpen, nightmareOpen, lockedPlaces, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SUPER_LEAN_NODE, leanMult, MEDIUM_NODE, mediumOpen, weeklyDiffs, answers, type ItemAnswers, arsenalE, arsenalOpen, canCarry, canPack, carryClass, packText, eliteLine, itemCost, itemMoment, itemOptions, itemSlots, itemTag, packCost, packLines, planUpkeep, unlockedItems, type ItemOption, type LockedPlace, type SquadStep } from './quest';
-export { attackType, estimateFight, estimateQuest, fightLine, healShare, questMaxHp, softens, fightMerc, fighterView, improvisedText, makeFoes, matchups, nextFight, oddsText, placeBonus, placeRule, power, squadPower, targetPower, quickQuest, restOfRun, ruleOf, partsOf, abilityCd, modFits, traitWants, answerOf, fightInput, modChips, modStar, modText, modValue, starValue, foeText, balancedMerc, effectiveness } from './fight';
+export { answersWeird, weirdMerc, attackType, estimateFight, estimateQuest, fightLine, healShare, questMaxHp, softens, fightMerc, fighterView, improvisedText, makeFoes, matchups, nextFight, oddsText, placeBonus, placeRule, power, squadPower, targetPower, quickQuest, restOfRun, ruleOf, partsOf, abilityCd, modFits, traitWants, answerOf, fightInput, modChips, modStar, modText, modValue, starValue, foeText, balancedMerc, effectiveness } from './fight';
 export type { FighterView, Matchup, ModChip } from './fight';
 export { goodsView, hungerPreview, idleUnits, mainScreen, mercRing, needNotes, prepPending, prestigeBreakdown, reportPending, prestigeFormula, previewWeek, rationView, stockView, topBar, weekPlan } from './week';
 export type { GoodLine, GoodsGroupView, HungerLine, RationView, StockGroupView, PlanFix, PlanKind, PlanRow, PlanWarnKind, PlanWarning, WeekPlan, WeekPreview } from './week';
@@ -111,6 +111,9 @@ export {
   EMBASSY, FACTION, FACTIONS, FACTION_OF_RACE, FAVOUR_KEYS, NO_FACTION, T5_NODE, addFavour, decayAt, deliverReward, factionLines, factionLoot, factionLootRows, factionGoldChance,
   factionView, factionWeek, factionsOpen, favour, favourKey, favourWp, freeLaneRow, hasBlueprint, isFavourKey, nextStep, originOf, originText, questsOpen, raceBlueprint, raceSearched,
   stepAt, t5Blueprint, valueLaneRow, type FactionDef, type FactionView, type LaneView,
+  // D-1124: factions, part 2: faction quests and requests, weird mods, relation events
+  broughtBy, dealFactionName, dealLine, dealOdds, dealWeight, dealingFactions, factionOf, factionsInDebt, favourPoints, favourStamp, favourWords, forecastRelations, relationLines, relationOf,
+  relationText, relationsOf, rollDeal, rollWeird, runningRelations, shapeName, weirdNeeds, weirdText, WEIRD_ANSWERS,
 } from './factions';
 // D-1121 (engine/chronicle): memories and the chronicle: the kinds table, remember() (other systems' writer), the reads both UIs show
 export { MEMORY_KINDS, chronicleView, memoriesOf, memoryRarity, memoryRows, memoryText, namesText, personName, remember, sharedMemories, type ChronicleView, type MemorialCard, type MemoryInput, type MemoryKind, type MemoryRow } from './chronicle';

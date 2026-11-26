@@ -1,0 +1,170 @@
+// engine/factions/deals: faction quests and requests (D-1124; docs/design/factions.artifact.html "Faction quests", "How a faction deal is
+// rolled", "Weird mods"; D-1103 points 396-408, 429, 489). No second quest system: each quest card the board rolls and each offer the
+// Contracts Office rolls first rolls faction-or-not (rollDeal); a faction deal is the same card with its faction stamped on it (DealFaction):
+// the envoy who brings it, a quest's weird mod (half of them), the free favour a win pays (by faction, a relation event's split in), its
+// rolls leaning the faction's favoured rows x5 (leanPick), and its reward pulled from the faction's own loot table with a Favour row.
+// Before the Embassy, and for a faction below 10, nothing is dealt: no draw at all, so a game without factions plays as before.
+
+import { P } from '../params';
+import { FACTION, FACTIONS, NO_FACTION, type FactionDef } from '../data/factions';
+import { RACES, WORK_SKILLS, raceLabel, raceWord } from '../data';
+import type { DealFaction, GameState, RelationEvent, WeirdMod } from '../types';
+import { float, pick, weighted, type RngState } from '../rng';
+import { hash } from '../util';
+import { fallbackName } from '../text';
+import { addFavour, favour, questsOpen } from './index';
+import { otherSide, relationOf, runningRelations } from './relations';
+
+// ------------------------------------------------------------ the faction-or-not roll (point 402) and which faction (point 405)
+
+/** D-1103 point 405: a faction's pick weight: 0 below favour 10 (or before the Embassy), 1 from 10, +1 at each value step reached (40, 160, 640). */
+export const dealWeight = (s: GameState, id: string): number =>
+  questsOpen(s, id) ? 1 + P.factionDeals.weightSteps.filter(x => favour(s, id) + 1e-9 >= x).length : 0;
+/** The factions dealing work now (favour 10 or more, the Embassy built; point 408: a faction below 10 deals none). */
+export const dealingFactions = (s: GameState): FactionDef[] => FACTIONS.filter(f => dealWeight(s, f.id) > 0);
+/**
+ * D-1103 points 402, 407: the odds a quest card (or a Contracts Office offer) is a faction one, outside relation events: at the cap about
+ * one faction deal a week, quests to requests 2 : 1 over the page's 4 cards and 3 offers; below the cap x (the weights' sum) / cap.
+ */
+export function dealOdds(s: GameState, slot: 'quest' | 'offer'): number {
+  const D = P.factionDeals, sum = dealingFactions(s).reduce((a, f) => a + dealWeight(s, f.id), 0);
+  const per = slot === 'quest' ? (D.perWeek * D.questShare) / D.cards : (D.perWeek * (1 - D.questShare)) / D.offers;
+  return per * Math.min(1, sum / D.cap);
+}
+/** D-1103 points 387, 390-391: the slot a relation event's work comes in (military: quest cards; trade: Supply offers; intelligence: Merc loans). */
+export const relationSlot = (e: Pick<RelationEvent, 'kind'>): { slot: 'quest' | 'offer'; kind?: 'supply' | 'loan' } =>
+  e.kind === 'military' ? { slot: 'quest' } : { slot: 'offer', kind: e.kind === 'trade' ? 'supply' : 'loan' };
+
+/** A faction deal as rolled: its faction, and the relation event that dealt it (absent: the plain roll). */
+export interface DealPick { faction: FactionDef; event?: RelationEvent }
+/**
+ * Point 402: a card or an offer first rolls whether it is a faction one. One draw: under the plain odds (dealOdds) a faction by weight;
+ * else under each running relation event's P.factionDeals.relation.deals a week spread over the slots of its kind (`n`, this week's), one of
+ * its sides past 10 (point 405: an event's own odds ignore favour); else none. `kinds`: the offer kinds the office deals (an event whose kind
+ * it cannot deal adds nothing). No draw at all when nothing can be dealt, so a game with no faction past 10 plays as before.
+ */
+export function rollDeal(s: GameState, slot: 'quest' | 'offer', n: number, kinds: readonly string[] = []): DealPick | null {
+  const open = dealingFactions(s), base = dealOdds(s, slot), per = Math.min(1, P.factionDeals.relation.deals / Math.max(1, n));
+  const evs = runningRelations(s).flatMap(e => {
+    const at = relationSlot(e), sides = [e.a, e.b].filter(id => questsOpen(s, id));
+    return at.slot === slot && (!at.kind || kinds.includes(at.kind)) && sides.length ? [{ e, sides }] : [];
+  });
+  if (base + per * evs.length <= 0) return null;
+  const u = float(s.rng);
+  if (u < base) return { faction: weighted(s.rng, open, f => dealWeight(s, f.id)) };
+  for (let i = 0; i < evs.length; i++) if (u < base + per * (i + 1)) return { faction: FACTION[pick(s.rng, evs[i]!.sides)]!, event: evs[i]!.e };
+  return null;
+}
+
+// ------------------------------------------------------------ leans (points 401-402, 429)
+
+/** Point 429: a roll a faction deal makes weighs the faction's favoured rows x5 (no faction: an even pick). */
+export function leanPick<T extends string>(r: RngState, xs: readonly T[], favoured: readonly string[] | undefined): T {
+  return favoured?.length ? weighted(r, xs, x => (favoured.includes(x) ? P.factionDeals.lean : 1)) : pick(r, xs);
+}
+/** The faction of a deal, or undefined. */
+export const factionOf = (d: DealFaction | undefined): FactionDef | undefined => (d ? FACTION[d.id] : undefined);
+
+// ------------------------------------------------------------ weird mods (points 402-407)
+
+/** The 26 answers: the 17 non-battle skills and the 9 races (point 407: backgrounds removed). */
+export const WEIRD_ANSWERS: readonly WeirdMod[] = [...WORK_SKILLS.map(skill => ({ kind: 'skill' as const, skill })), ...RACES.map(race => ({ kind: 'race' as const, race }))];
+const answerKey = (w: WeirdMod): string => (w.kind === 'skill' ? w.skill : w.race);
+/** Point 402 ("Which", Claude's): the answer rolled with the faction's favours x5: its non-battle skills and its race. */
+export function rollWeird(r: RngState, f: FactionDef): WeirdMod {
+  const fav = [...f.skills, f.race];
+  return weighted(r, WEIRD_ANSWERS, w => (fav.includes(answerKey(w)) ? P.factionDeals.lean : 1));
+}
+/** The card's words for it (point 402): "needs: Negotiation", "needs: an elf". */
+export const weirdNeeds = (w: WeirdMod): string => `needs: ${w.kind === 'skill' ? w.skill : `${/^[aeiou]/i.test(raceWord(w.race)) ? 'an' : 'a'} ${raceWord(w.race)}`}`;
+/** The rule in words, both UIs. */
+export function weirdText(w: WeirdMod): string {
+  const D = P.factionDeals, pc = Math.round((1 - D.weirdSquad) * 100), x = D.weirdAnswer, net = Math.round(D.weirdSquad * D.weirdAnswer * 100) / 100;
+  return w.kind === 'skill'
+    ? `the squad deals ${pc}% less damage; a merc with ${w.skill} hits x${x} (x${net} in all), fighting at its ${w.skill} level`
+    : `the squad deals ${pc}% less damage; ${raceLabel(w.race)} mercs hit x${x} (x${net} in all) with their own skill`;
+}
+
+// ------------------------------------------------------------ the free favour (points 402, 489)
+
+/** A gold value in favour points (D-1103 point 377: 0.5 WP a point, 5 gold at the peg). */
+export const favourPoints = (gold: number): number => gold / (P.factions.favourWp * P.base.wpToGold);
+/**
+ * Points 402, 489: the free favour a won deal pays, by faction: `share` of `gold` (a quest's 10%, 30% with a weird mod, of its budget; a
+ * request's 10% of its surplus); while its faction is a side of a running relation event, a conflict's x1.5 to it and x-1 to the other side,
+ * an alliance's x0.5 to each ally. To a tenth of a point (favour is fractional, as the Embassy makes it).
+ */
+export function favourStamp(s: GameState, id: string, share: number, gold: number): Record<string, number> {
+  const pts = favourPoints(share * gold), e = relationOf(s, id), r1 = (x: number): number => Math.round(x * 10) / 10;
+  if (!e) return { [id]: r1(pts) };
+  const k = P.factionDeals.stance[e.stance]!;
+  return { [id]: r1(pts * k.side), [otherSide(e, id)]: r1(pts * k.other) };
+}
+/** Pay a won deal's free favour (outside its budget); before the Embassy nothing moves (addFavour). Returns the report lines. */
+export function payFavour(s: GameState, d: DealFaction | undefined, why: string): string[] {
+  if (!d) return [];
+  return Object.entries(d.favour).flatMap(([id, n]) => { const l = addFavour(s, id, n, why); return l ? [l] : []; });
+}
+/** The free favour in words: "+14 Elven Woods favour" / "+21 Northern Jarldom, −14 Orc Horde favour". */
+export const favourWords = (d: DealFaction): string =>
+  Object.entries(d.favour).map(([id, n]) => `${n >= 0 ? '+' : '−'}${Math.abs(n)} ${FACTION[id]?.name ?? id} favour`).join(', ');
+
+// ------------------------------------------------------------ the envoy and the card's words (point 397)
+
+/** The envoy's title from the roster ("An emissary" → "emissary"). */
+export const envoyTitle = (f: FactionDef): string => f.envoy.replace(/^(an?|the) /i, '');
+/** A hashed envoy name (no rng): a first name of the faction's race (the AI names the envoy when it is on). */
+export const envoyName = (s: GameState, f: FactionDef, key: string): string =>
+  fallbackName(s, `envoy:${key}`, f.race, hash(`${s.seed}:${key}:envoy`) % 2 ? 'woman' : 'man').split(' ')[0]!;
+/** The card's foot (point 397): "Brought by Sera, emissary of Elven Woods"; a "no faction" card has none. */
+export const broughtBy = (d: DealFaction | undefined): string => {
+  const f = factionOf(d);
+  return f ? `Brought by ${d!.envoy}, ${envoyTitle(f)} of ${f.name}` : '';
+};
+/** The deal's sender: "Sera, emissary of Elven Woods" (a request's client), or the plain client. */
+export const senderOf = (d: DealFaction | undefined, plain: string): string => { const f = factionOf(d); return f ? `${d!.envoy}, ${envoyTitle(f)} of ${f.name}` : plain; };
+export const dealFactionName = (d: DealFaction | undefined): string => factionOf(d)?.name ?? NO_FACTION;
+
+/**
+ * The template fallback of a faction quest's hook with the AI off, in the style of the roster's sample line (data/factions.ts `line`):
+ * {foes} and {place} filled from the card. Claude's wording; the AI writes the envoy's own line when it is on.
+ */
+const HOOK: Record<string, string> = {
+  jarldom: 'The Jarl sends me. {Foes} at {place}. Bring blades. Silver when it is done.',
+  kingdom: 'By royal decree of His Majesty the King: the company is hereby called upon to clear the {foes} from {place}. A fitting reward shall be paid.',
+  empire: 'To the honoured captain, greetings. Her Radiance wonders, humbly, whether you might look into the {foes} near {place}.',
+  isles: 'Ahoy, friend! There be {foes} at {place}, and the Prince wants ’em gone. What say ye?',
+  tribes: '{Foes}. {Place}. Chieftain says you hunt with us.',
+  bazaar: 'Psst. A little bird says {foes} sit at {place}. Deal with them, and nobody asks questions. Deal?',
+  woods: 'Where {place} lies grey and still, / the {foes} wake. The fort shall bring them ill.',
+  throne: 'Contract. Task: clear the {foes} from {place}. Fee: weighed in gold on delivery. For the Hoardlord.',
+  horde: 'Oi! Warchief got a job. {Foes} at {place}. Go smash ’em.',
+};
+const cap = (x: string): string => x.charAt(0).toUpperCase() + x.slice(1);
+export function factionHook(f: FactionDef, foes: string, place: string): string {
+  const t = HOOK[f.id] ?? f.line, foe = foes.toLowerCase();
+  return t.replace('{Foes}', cap(foe)).replace('{foes}', foe).replace('{Place}', cap(place)).replace('{place}', place);
+}
+
+/**
+ * Stamp a deal's faction: the envoy (hashed; the AI renames it), a quest's weird mod at P.factionDeals.weirdChance (point 402: half),
+ * and the free favour on `gold` (a quest's budget, a request's surplus). `quest`: false for a request (10%, no weird mod).
+ */
+export function stampDeal(s: GameState, d: DealPick, key: string, gold: number, quest: boolean): DealFaction {
+  const D = P.factionDeals, f = d.faction;
+  const weird = quest && float(s.rng) < D.weirdChance ? rollWeird(s.rng, f) : undefined;
+  const share = !quest ? D.bonus.request : weird ? D.bonus.weird : D.bonus.quest;
+  return { id: f.id, envoy: envoyName(s, f, key), ...(d.event ? { event: d.event.id } : {}), ...(weird ? { weird } : {}), favour: favourStamp(s, f.id, share, gold) };
+}
+
+// ------------------------------------------------------------ debt (point 488, the events system's door)
+
+/** D-1103 points 488, 490: the factions at or below the debt line (−10): In debt fires, Debt Collectors may come (the events system's). */
+export const factionsInDebt = (s: GameState): FactionDef[] => FACTIONS.filter(f => favour(s, f.id) <= P.factionDeals.debtLine + 1e-9);
+
+/** A deal's faction line for the screens: "Elven Woods (brought by Sera, emissary) · pays +14 Elven Woods favour on a win". */
+export function dealLine(d: DealFaction | undefined): string {
+  const f = factionOf(d);
+  if (!f) return NO_FACTION;
+  return `${f.name} · ${broughtBy(d)} · free favour on a win: ${favourWords(d!)}${d!.event ? ' (relation event)' : ''}`;
+}
