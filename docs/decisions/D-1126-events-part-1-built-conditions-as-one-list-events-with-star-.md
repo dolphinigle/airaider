@@ -31,7 +31,7 @@ Built as the Events page says. Code: `v5/src/engine/events/` (`data.ts` the tabl
 
 **6. The director's pools, as reviewed** (135 events): production 91 (the Event list's 12 buildings x 7, and D-1070's Apothecary, which the list leaves out: it keeps its four and takes the three new shapes), only on built buildings; needs 18 (the thralls' three only while thralls are held); quests 14 (Blood Moon foes +40% rewards +40%, its extra foe cut; Dread Fog half HP rewards +30%; six regional dangers foes +25% rewards +25% and six boons gold +25%, by the quest LOCATION's biome read from locations.json; Foul Weather, Favourable Omens, Hero's Welcome cut); the Market and visitors 12 (Market Closed, the stall empty for the week; Windfall Cart worth 1-2 mercs' WP a week at the world level, growing with Prestige; recruit, Material and captive tickets in a plain 2★, a rarer 3★ and a rare 4★ version, each needing its room, the Forge or a free cell; Refugees 2-3 recruits at the easy quests' odds; the Merchant, Caravan, Quiet Road and Found Cache cut); the calendar 3; the milestones 3 (The Inn Opens, The Warehouse Opens, The Embassy Opens: +10 favour with the faction of the race most mercs are, a random one on a tie; Market Day cut). The pacing is kept (two rolls a week, spacing, cooldowns, the calm, the scripted weeks 3 and 5).
 
-**7. The auto-player** is unchanged: it runs (it does not read rumours).
+**7. The auto-player** (`cli/policy.ts`, two habits of a sensible player, not tuned): it reads the paper, stocking each ration a week further (`HABITS.closedMarketWeeks` 1) when Market Closed is rumoured for next week; and a Food or Drink short of this very week's draw is bought with the winter keep too (the keep exists for food; seed 7 had held 128 gold for a 150-gold winter bundle while its company starved, and seed 6 lost three mercs to thirst). Over seeds 1-10 x 30 weeks one company still empties (seed 7: about 100 gold cannot buy the first winter's food at ×2; the old events' free-Food weeks had carried it), against none before: the opening's winter money is the final balance pass's (open question 3).
 
 ### Claude's choices (implementation and readings)
 1. **Conditions are read off their events**, not kept as a second list (no state to drift; the prepared week carries them; a test that clears `s.events.active` clears this week's). Other systems' conditions go in `s.events.conds`.
@@ -76,7 +76,42 @@ Every other number is the page's or a D-1103 point's (−10/−50/−100%, 4 wee
 
 1. Should the late game be "mostly scary" by count (a week ramp on the bad roll's chance or the good roll's), or is "scarier events come later and rarer" enough?
 2. Should a forecast drawn before a hard week be calmed (taken back)? Built: forecasts always come true, so the calm shifts to the week drawn then.
+3. The first winter on a poor opening: with the old pools' frequent free-Food weeks gone (Need Met Free is one of nine good types now), the auto-player's seed 7 cannot afford the winter stall. For the final paper pass (the opening's winter gold), not changed here.
 
 ## Sample for the designer
 
-SAMPLE
+Text game, seed 1: `new --seed 1`, `auto --weeks 20`, then `show paper` (week 21, the first winter week), `show calendar`, then `auto --weeks 3` and `show paper` (the new year). Engine-written lines, the web screens show the same reads.
+
+```
+Y2 Winter 1 (Year 2, Winter, week 1) · NOW: Winter: no food is gathered (Farm, Pasture, Hunter's Lodge) until week 24, 3 weeks left
+THE WEEK'S PAPER · Year 2, Winter, week 1 (week 21)
+FRONT PAGE
+  [BAD] Winter Comes ★★: The first snow falls. The fields, the pastures and the woods give no food until spring.
+    Isabel Ashford: "Winter's here. I hope we stored enough food."
+THIS WEEK (the conditions in force)
+  + Cold war: +0.5 of the two factions' work a week (Merc loan requests) (6 weeks left; from Cold war between Wolfkin Tribes and Eastern Empire)
+      Their quests and requests come more often (see the board, the Contracts Office and Factions).
+  - Winter: Farm, Pasture, Hunter's Lodge: food goods −100%; the Market's food ×2 (3 weeks left; from Winter Comes)
+      Food in stock: 6.1 vegetables, 0.7 fish; the Market sells food at ×2.
+COMING UP (the next 6 weeks)
+  Y3 Spring 1 (in 3 weeks): Spring Returns: Winter's condition ends
+  Y3 Spring 1 (in 3 weeks): The New Year: Year 3 begins; Year 2 in review
+
+CALENDAR · Year 2 (Year 2, Winter, week 1, week 21)
+  Y2 Spring 2    week 13           headline: Windfall Cart
+  Y2 Spring 3    week 14           headline: Market Closed
+  Y2 Summer 2    week 16           headline: Overgrowth · Cold war (weeks 16-26)
+  Y2 Autumn 1    week 18           headline: Flooded Yard · Cold war (weeks 16-26)
+  Y2 Autumn 2    week 19           headline: Feast Day · Cold war (weeks 16-26)
+> Y2 Winter 1    week 21           headline: Winter Comes · Cold war (weeks 16-26) · Winter (weeks 21-23)
+
+THE WEEK'S PAPER · Year 3, Spring, week 1 (week 24)
+YEAR 2 IN REVIEW
+  Roxana Golzar and Jory Ember became rivals (a bad time at the base).
+  Gunnar Koval joined the company: a 2★ recruit from the Market.
+  Pell Crane and Isabel Ashford became friends (a good time at the base).
+FRONT PAGE
+  News: Spring Returns: The thaw comes: the gatherers bring in food again.
+```
+
+From the golden tests (`test/events.test.ts`, seed 7 with Shaft Collapse drawn for week 9): week 8's paper carries the rumour "Word is, next week: Shaft Collapse (Mine goods −50%, 1 week).", and week 9's front page "[BAD] Shaft Collapse ★★: The Mine is in real trouble this week: half of what it would make is gone." with Xiu Li's "The Mine will be slow this week. We can buy what we're short of." and This week's answer "Your Mine is staffed by Xiu Li; stock 12 coal." The Mine's card: "CONDITIONS on its goods: Shallow Vein +10%, Shaft Collapse −50% (its goods 2 → 1.2 at last week's work)". A regional danger: Blizzard and Blood Moon on a tundra card stamp foes ×1.65, rewards ×1.65; a marsh card only Blood Moon's ×1.4. The Embassy Opens on seed 3 (two easterners and an elf): "Eastern Empire favour +10 (The Embassy Opens): 0 → 10."
