@@ -31,7 +31,7 @@ import {
   relicDiffs, relicMatches, relicMenuOf, relicNear, relicPay, reforgeDraft, valueStar, forgedValue, thingPrice,
   rungsPaid, bestForger, firstDraft, firstType, typeLeans, unitStar, unitWorth, forgeOpen, forgePreview, normDraft, roomEffect, slotUnit, fitsSlot, slotAsk, slotFits,
   PIT, bestBase, pensOpen,
-  FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
+  FOOD_GOODS, isHalt, marketMult, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
   healFee, dealtStar, injuryFee, itemGold, innSeekOpen, INN_SEEK_NODE, PLACE_NODE, placeShut, manpowerLimit, manpowerTake, manpowerUsed, TORTURE,
   supported, xpBar, YARD, ORDER_SKILL, defianceOf, defianceSum, mastersAtWork, WARD_NODE, isLocked, wardForecast, wardOf, wardOpen, wardenBusy, wardenOf, manpowerOver,
@@ -199,6 +199,11 @@ export const HABITS = {
   winterMargin: 1.5,      // ... until the stock covers this many times its use from now to the halt's last week
   foodBasePush: 60,       // ... their research and build score this much more, and the player saves its gold (and Prestige) for them past HABITS.saveWeeks
   foodMakerFirst: 10,     // ... the maker (the Farm) this much more again: its stock must grow before the winter, the Mess Hall serves it from stock
+  // D-1130 (balance.md R104): a player who stocks its winter: before a halt each Food or Drink ration good the halt stops gathering holds
+  // the company's whole use through the halt's weeks (its cover counts those weeks fewer from the forecast, so its makers get hands), what
+  // its gatherers will not make by then is bought at the stall before the winter price, that food's gold is kept from other buys, and no
+  // slot copy nobody would fill is bought for it. false: E-0376's fed-share stockpile (one bundle's gold kept), the habit before D-1130
+  winterStock: true,
   // D-0449 to D-0452: the five basic rations (every merc draws Food, Drink, Hygiene, Clothing and Medicine from the stock from week 1;
   // Food and Drink short three weeks in a row and a merc leaves; every Medicine good out and the wounded stay wounded)
   rationPush: { Drink: 70, Medicine: 45, Hygiene: 30, Clothing: 25 } as Record<string, number>, // the research, build or yield node that first makes a need's ration good scores this much more (Food: foodBasePush)
@@ -286,6 +291,9 @@ export const goldReserve = (s: GameState): number => Math.max(5, HABITS.wageRese
 function winterKeep(s: GameState): number {
   const h = nextHalt(s);
   if (!isHalt(s) && !(h && h.inWeeks <= P.calendar.forecastWeeks)) return 0;
+  // D-1130 (R104): from the forecast, the stall's price of what the winter still lacks (winterLack), in whole bundles, at this week's
+  // price (the winter's ×2 only in the halt): the food that keeps the company fed comes before every buy that leaves it unfed
+  if (HABITS.winterStock) return memo(KEEP, s, () => [...rationDraws(s)].reduce((a, [g]) => a + winterBundles(s, g).gold, 0));
   const foods = [...foodDraws(s)].filter(([g]) => halted(g));
   if (!foods.length || foods.every(([g, d]) => (s.stock[g] ?? 0) >= d)) return 0;
   // E-0376 round 5 (D-1053): a merc is fed on P.food.fedShare of its Food item and nobody fed leaves, so the halted food in stock that
@@ -296,6 +304,14 @@ function winterKeep(s: GameState): number {
   if (foods.reduce((a, [g]) => a + (s.stock[g] ?? 0), 0) >= foods.reduce((a, [, d]) => a + d, 0) * P.food.fedShare * left) return 0;
   const g = foods.sort((a, b) => stallGold(a[0]) - stallGold(b[0]))[0]![0];
   return Math.round(P.roster.marketStandingQty[0]! * stallGold(g) * P.calendar.winterFoodMult);
+}
+const KEEP = new WeakMap<GameState, number>();
+/** D-1130: the stall bundles (the Market's standing quantity at its tier) a good's winter lack takes, and their gold at this week's price; none for a good the stall does not stand (tier 1 only before Market T2). */
+function winterBundles(s: GameState, g: string): { n: number; gold: number } {
+  const lack = winterLack(s, g), mt = s.base.buildings.Market?.tier ?? 1;
+  if (!HABITS.winterStock || lack <= 1e-9 || (GOODS[g]?.tier ?? 9) > 1) return { n: 0, gold: 0 };
+  const qty = P.roster.marketStandingQty[Math.min(P.roster.marketStandingQty.length, mt) - 1]!, n = Math.ceil(lack / qty - 1e-9);
+  return { n, gold: n * Math.round(qty * stallGold(g) * marketMult(s, g)) };
 }
 const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.thralls];
 
@@ -468,6 +484,11 @@ function foodPinch(s: GameState): Set<string> {
 }
 /** A good a halt building gathers (the winter stops it). */
 const halted = (g: string): boolean => FOOD_GOODS.has(g) && !!GOODS[g]?.sources.some(x => P.calendar.haltBuildings.includes(x.building));
+/** D-1130 (R104): the weeks a halted good's cover counts fewer: the coming halt's weeks, once the forecast names it (P.calendar.forecastWeeks); 0 in the halt (nothing gathers it then). */
+function winterCut(s: GameState, g: string): number {
+  const h = nextHalt(s);
+  return HABITS.winterStock && halted(g) && h && !isHalt(s) && h.inWeeks <= P.calendar.forecastWeeks ? h.to - h.from + 1 : 0;
+}
 /** Weeks of a halted food good's use the stock must hold now: to the last week of a halt within HABITS.winterAhead (0: no halt near). */
 function winterWeeks(s: GameState): number {
   const h = nextHalt(s);
@@ -475,6 +496,7 @@ function winterWeeks(s: GameState): number {
 }
 /** Units of a halted food good to hold before (and through) a near halt: its use (the mercs' draw, or last week's use with recipes) × weeks × margin. */
 function winterNeed(s: GameState, g: string): number {
+  if (HABITS.winterStock) return winterHold(s, g);
   const weeks = winterWeeks(s), h = nextHalt(s);
   if (!weeks || !halted(g) || !h) return 0;
   const use = Math.max(foodDraws(s).get(g) ?? 0, s.base.flows[g]?.used ?? 0), made = s.base.flows[g]?.made ?? 0;
@@ -483,6 +505,32 @@ function winterNeed(s: GameState, g: string): number {
   // and the Farmer slot and the Market outranked the Tavern while two starters' bars sat held by Morale (seed 3)
   const haltLeft = h.to - Math.max(s.week, h.from) + 1, before = Math.max(0, h.from - s.week);
   return (use * P.food.fedShare * haltLeft + Math.max(0, use - made) * before) * HABITS.winterMargin;
+}
+/**
+ * D-1130 (balance.md R104: the opening holds each good's lowest point through the winter): the stock of a Food or Drink ration good the
+ * halt stops gathering (halted) a near halt asks for now: the company's whole use through the halt's weeks still ahead, plus what the
+ * weeks before the halt eat over their making, × HABITS.winterMargin (a good the halt does not stop is still made then: its ration rules
+ * hold it). The engine draws the whole basket while the stock lasts, so E-0376's fed share (a fifth of the use) was eaten in the halt's
+ * first week and the mercs went unfed for two (seed 2: 0.8 vegetables at week 9, empty by week 15). The use: the mercs' draw, or last
+ * week's use when more (recipes, toggles).
+ */
+function winterHold(s: GameState, g: string): number {
+  const weeks = winterWeeks(s), h = nextHalt(s), d = rationDraws(s).get(g);
+  if (!weeks || !h || !d || (d.need !== 'Food' && d.need !== 'Drink') || !halted(g)) return 0;
+  const use = Math.max(d.draw, s.base.flows[g]?.used ?? 0), gap = Math.max(0, use - (isHalt(s) ? 0 : s.base.flows[g]?.made ?? 0));
+  const haltLeft = h.to - Math.max(s.week, h.from) + 1, before = Math.max(0, h.from - s.week);
+  return (use * haltLeft + gap * before) * HABITS.winterMargin;
+}
+/**
+ * D-1130: what a Food or Drink good still lacks for the near halt once its gatherers' making up to it is counted (last week's making over
+ * its use, each week before the halt): the units a player buys at the stall now, before the winter price, and keeps the gold for.
+ */
+function winterLack(s: GameState, g: string): number {
+  const need = winterHold(s, g);
+  if (need <= 0) return 0;
+  const h = nextHalt(s)!, before = Math.max(0, h.from - s.week), d = rationDraws(s).get(g)!;
+  const surplus = Math.max(0, (s.base.flows[g]?.made ?? 0) - Math.max(d.draw, s.base.flows[g]?.used ?? 0));
+  return Math.max(0, need - (s.stock[g] ?? 0) - surplus * before);
 }
 const category = (b: string): string => BUILDINGS[b]?.category ?? '';
 
@@ -1104,6 +1152,11 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
     const cost = goods.some(g => x.rationCost.has(g)) ? HABITS.rationCostSlot : 0;
     if ((feed || cost) && !copy) return Math.max(feed - 0.5, cost);
     // D-0426: a Food good the mercs eat faster than the base makes it, or short of the winter stockpile: a second hand on it (one; not in a halt week: it gathers no food)
+    // D-1130 (R104: a hand goes to the maker whose goods hold the fewest weeks, a halted good's the halt's weeks fewer): while a halted good
+    // the forecast names is short of the winter's stock, a second hand on its maker ranks a step below its first (seeds 4 and 5 met the winter
+    // with 1.0-1.2 vegetables, one Farmer making under the use and its second slot bought and empty)
+    const winterG = copy === 1 ? goods.find(g => winterCut(s, g) > 0 && (s.stock[g] ?? 0) < winterNeed(s, g)) : undefined;
+    if (winterG && x.feeds.has(winterG)) return Math.max(86, x.feeds.get(winterG)! - 1.5);
     if (copy === 1 && !(isHalt(s) && b !== 'Work Yard') && goods.some(g => leaveDraws(s).some(([x, d]) => x === g && d > 0) && low(g) && ((s.base.flows[g]?.made ?? 0) < useOf(s, g) || (s.stock[g] ?? 0) < winterNeed(s, g)))) return 86;
     if (b === 'Work Yard' && !copy) return 75; // wood for every early build
     if (goods.some(g => x.used.has(g) && low(g))) return copy ? 55 : 80;
@@ -1203,7 +1256,9 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
     // while the vegetables stood at 0; a tie went to the building listed first)
     // ... and a food the halt stops gathering ranks first the week before it (the water can be drawn in winter, the vegetables cannot: seed 3
     // left its Farm empty the week before the first winter and its Scribe left over Food in week 10)
-    const wk = rationWeeks(s, d.need), short = HABITS.rationShortSlot[d.need], pre = halted(g) && !isHalt(s) && (nextHalt(s)?.inWeeks ?? 99) <= 1 ? 0.5 : 0;
+    // ... D-1130 (R104): from the forecast a food the coming halt stops counts its stock the halt's weeks fewer, so its makers get the
+    // autumn's hands (seeds 1-7 met the first winter with 0.3-1.7 vegetables)
+    const wk = rationWeeks(s, d.need) - winterCut(s, g), short = HABITS.rationShortSlot[d.need], pre = halted(g) && !isHalt(s) && (nextHalt(s)?.inWeeks ?? 99) <= 1 ? 0.5 : 0;
     const p = short && wk < 2 * rationBuyFor(s, d.need) ? short - Math.min(wk, 4) / 10 + pre : HABITS.rationSlot[d.need] ?? 0;
     feeds.set(g, Math.max(feeds.get(g) ?? 0, p));
   }
@@ -2267,7 +2322,9 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   // E-0376: a basic need's good out with gold idle: the stall sells it (seeds 3 and 7 sat on 100-400 gold with the linen, water or
   // vegetables out and the Clothing penalty on every merc for weeks, the Market never researched)
   // ... or a halt is forecast (the stall sells food all winter: seed 10 had no Market, 150 gold and a merc leaving over Food in week 11)
-  else if (id === 'Market') v = s.gold > HABITS.pileWeeks * weeklyWages(s) ? ([...rationDraws(s).keys()].some(g => (s.stock[g] ?? 0) < 0.05) || winterKeep(s) > 0 ? HABITS.marketOutWant : 45) : 20;
+  // D-1130: whatever the gold idles: the winter's food lacks what the gatherers will make, and only the stall sells it (seed 2 met its
+  // first winter with no Market, 0.8 vegetables and 86 gold, and emptied by week 15 with 200 gold)
+  else if (id === 'Market') v = HABITS.winterStock && winterKeep(s) > 0 ? HABITS.marketOutWant : s.gold > HABITS.pileWeeks * weeklyWages(s) ? ([...rationDraws(s).keys()].some(g => (s.stock[g] ?? 0) < 0.05) || winterKeep(s) > 0 ? HABITS.marketOutWant : 45) : 20;
   // E-0355 (D-0808: Materials drop only once it stands): the Forge once two Prestige buildings stand (+ forgeWant): at the default 10 and
   // the no-hands cut it was researched on 1 of 6 seeds by week 120
   else if (id === FORGE) v = prestigeBuilt >= 2 ? 35 : 0;
@@ -2583,11 +2640,11 @@ function rawCandidates(s: GameState): Candidate[] {
   // E-0376 round 5: the Contracts Office deals its board unstaffed (D-0508), so it needs no hand either
   const hands = (b: string): number => ((JOBS[b] ?? []).some(j => j.kind === 'worker') && !moraleFor(b) && b !== FORGE && b !== 'Contracts Office' && !(b === TORTURE && s.roster.thralls.length) && spare <= 0 ? -HABITS.noHandsCut : 0);
   // a buy that earns Prestige (a Prestige building, its research or tier step) may spend the margin: it raises held
-  const lack = (c: { prestige: number; gold: number; wp: number; materials: string[]; seed?: { good: string; units: number } | null }, earns = false): string[] => {
+  const lack = (c: { prestige: number; gold: number; wp: number; materials: string[]; seed?: { good: string; units: number } | null }, earns = false, winterOff = 0): string[] => {
     const sh: string[] = [];
     if (c.prestige && c.prestige > free - (earns ? 0 : margin)) sh.push('Prestige');
     const gold = c.gold + (c.seed ? seedGold(s, c as Parameters<typeof seedGold>[1]) : 0); // a short seed is bought at the Market price
-    if (gold && gold > s.gold - reserve) sh.push('gold');
+    if (gold && gold > s.gold - reserve + winterOff) sh.push('gold'); // D-1130: the winter's food source and a room may spend the winter's keep (winterSource)
     if (c.wp > c.materials.reduce((a, g) => a + (s.stock[g] ?? 0) * goodValueOf(g), 0) + 1e-9) sh.push('goods');
     return sh;
   };
@@ -2604,7 +2661,7 @@ function rawCandidates(s: GameState): Candidate[] {
     if (ignored(name)) continue;
     if (category(name) === 'Prestige' && HABITS.staffBeforePrestige && unstaffedPrestige(s).filter(b => b !== name).length > HABITS.prestigeAhead) continue; // D-0794: its research is paid; build it, but not ahead of staffing another
     const c = buildCost(name), prod = category(name) === 'Gatherers' || category(name) === 'Workshops';
-    out.push({ kind: 'build', building: name, label: `build ${name}`, score: starvesNeed(s, name) ? HABITS.starvedNeed : (prod && !makesWanted(name, wanted) ? 40 : 92) + hands(name) + ladderPush(s, name) + (name === FORGE ? forgeWant() : 0), prestige: 0, gold: c.gold, wp: c.wp, materials: c.materials, short: lack(c, category(name) === 'Prestige') });
+    out.push({ kind: 'build', building: name, label: `build ${name}`, score: starvesNeed(s, name) ? HABITS.starvedNeed : (prod && !makesWanted(name, wanted) ? 40 : 92) + hands(name) + ladderPush(s, name) + (name === FORGE ? forgeWant() : 0), prestige: 0, gold: c.gold, wp: c.wp, materials: c.materials, short: lack(c, category(name) === 'Prestige', winterSource(s, { kind: 'build', building: name })) });
   }
   for (const b of Object.values(s.base.buildings)) {
     if (ignored(b.name)) continue;
@@ -2613,7 +2670,7 @@ function rawCandidates(s: GameState): Candidate[] {
       const st = nodeState(s, b, n, act);
       if (st.blocked && !st.blocked.startsWith('short of')) continue;
       const score = nodeScore(s, b.name, n.kind, n, wanted, idle, st.cost.gold, st.cost.gold + st.cost.wp * P.base.wpToGold);
-      out.push({ kind: 'node', building: b.name, node: n.id, label: `${b.name}: ${n.label}`, score, prestige: st.cost.prestige, gold: st.cost.gold + seedGold(s, st.cost), wp: st.cost.wp, materials: st.cost.materials, short: lack(st.cost, category(b.name) === 'Prestige' && n.kind === 'tier') });
+      out.push({ kind: 'node', building: b.name, node: n.id, label: `${b.name}: ${n.label}`, score, prestige: st.cost.prestige, gold: st.cost.gold + seedGold(s, st.cost), wp: st.cost.wp, materials: st.cost.materials, short: lack(st.cost, category(b.name) === 'Prestige' && n.kind === 'tier', winterSource(s, { kind: 'node', building: b.name, node: n.id })) });
     }
   }
   // re-enable what a dip made it Disable (no gold: D-0307), before buying more
@@ -2693,14 +2750,29 @@ const leaveMaker = (s: GameState, c: { kind: string; building: string; node?: st
 // D-1079: what keeps a merc from leaving (a leave maker) and the Mess Hall keep only a week's wages, not the reserve's weeks and the winter
 // fund: at the paper's starting gold (50) the reserve held back the Farm until every merc had left over Food (seed 2, weeks 6-10)
 const keepsGold = (s: GameState, c: Candidate, gold: number): boolean =>
-  s.gold - gold >= ((leaveMaker(s, c) || c.building === 'Mess Hall') && (c.kind === 'build' || c.kind === 'research' || !!c.ration) ? weeklyWages(s) : goldReserve(s) + keepGold(s, c));
+  s.gold - gold >= ((leaveMaker(s, c) || c.building === 'Mess Hall') && (c.kind === 'build' || c.kind === 'research' || !!c.ration) ? weeklyWages(s) : goldReserve(s) + keepGold(s, c) - winterSource(s, c));
+/** D-1130: the winter's food gold (winterKeep) is the pinch's own: its source (a pinched good maker's slot copy, the Market's research and
+ *  build) may spend it, and so may a room, as keepsGoods lets it (a recruit is a hand every source needs: seed 1 held its rooms back in
+ *  the autumn and let its recruits go). */
+const winterSource = (s: GameState, c: { kind: string; building: string; node?: string }): number => (HABITS.winterStock && (pinchSource(s, c) || (c.building === 'Dormitory' && c.node === 'room')) ? winterKeep(s) : 0);
 /**
  * D-0426: the source a Food or Drink pinch (foodPinch) puts first: a slot copy of a pinched good's maker, or the Market (it sells
  * food all winter). One rule for the pinch's push in candidates() and the keep below.
  */
 function pinchSource(s: GameState, c: { kind: string; building: string; node?: string }): boolean {
   const pinch = foodPinch(s);
-  return pinch.size > 0 && ((c.kind === 'node' && !!c.node?.startsWith('slot') && [...pinch].some(g => GOODS[g]?.sources.some(x => x.building === c.building))) || (c.building === 'Market' && c.kind !== 'node'));
+  return pinch.size > 0 && ((c.kind === 'node' && !!c.node?.startsWith('slot') && [...pinch].some(g => GOODS[g]?.sources.some(x => x.building === c.building)) && slotsFilled(s, c.building, c.node)) || (c.building === 'Market' && c.kind !== 'node'));
+}
+/**
+ * D-1130: a slot copy adds a hand only when the staffing fills every slot its Job has now: with one standing empty it feeds nobody (seed 5
+ * bought the Farm's third and fourth Farmer slots in its first autumn with one Farmer, 32 gold the winter's vegetables needed).
+ */
+function slotsFilled(s: GameState, b: string, node: string): boolean {
+  if (!HABITS.winterStock) return true;
+  const k = Number(node.slice(4)), bs = s.base.buildings[b];
+  if (!bs || !Number.isInteger(k)) return true;
+  const filled = [...baseline(s).want.values()].filter(v => v === `${b}#${k}`).length;
+  return filled >= activeSlots(activeNodes(s, bs), k, b);
 }
 /**
  * W1 review 3 (D-0471, E-0128): while a Food or Drink ration good is in a pinch, its cheapest next source (pinchSource) that waits
@@ -2945,19 +3017,22 @@ function rationAct(s: GameState): Act | null {
     const made = isHalt(s) && halted(g) ? 0 : s.base.flows[g]?.made ?? 0;
     const weeks = rationBuyFor(s, need);
     if (weeks <= 0) continue;
-    const want = Math.max(draw * weeks, need === 'Food' ? winterNeed(s, g) * (isHalt(s) ? 1 : 0.5) : 0); // before the halt the base makes most of it; in it the stall is the only source
-    if ((s.stock[g] ?? 0) + made >= want || (need === 'Medicine' && rationWeeks(s, need) >= weeks)) continue;
+    const want = Math.max(draw * weeks, need === 'Food' && !HABITS.winterStock ? winterNeed(s, g) * (isHalt(s) ? 1 : 0.5) : 0); // before the halt the base makes most of it; in it the stall is the only source
+    // D-1130 (R104): from the forecast, what the winter still lacks once the gatherers' making up to it counts is bought now, at this
+    // week's price (before the halt: no ×2), with the gold kept for it
+    const winter = winterKeep(s) > 0 && winterBundles(s, g).n > 0;
+    if (((s.stock[g] ?? 0) + made >= want && !winter) || (need === 'Medicine' && rationWeeks(s, need) >= weeks)) continue;
     const c = peek(s, at).find(x => x.cmd.t === 'buyWare' && s.quest.market.find(w => w.id === (x.cmd as { ware: string }).ware)?.good === g);
     // D-1126: a Food or Drink short of this very week's draw is bought with the winter keep too: the keep is for food, and a merc short now
     // walks before winter comes (seed 7: 128 gold held for a 150-gold winter bundle while the company starved; its free-Food weeks had saved it)
     const starving = (need === 'Food' || need === 'Drink') && (s.stock[g] ?? 0) + made < draw;
-    const keep = (need === 'Food' && isHalt(s) && halted(g)) || starving ? goldReserve(s) - winterKeep(s) : goldReserve(s) * (need === 'Food' || need === 'Drink' ? 1 : 2); // E-0376: the winter bundle's own gold
+    const keep = (need === 'Food' && isHalt(s) && halted(g)) || starving || winter ? goldReserve(s) - winterKeep(s) : goldReserve(s) * (need === 'Food' || need === 'Drink' ? 1 : 2); // E-0376: the winter bundle's own gold
     if (!c || s.gold - Number(c.preview?.price ?? 0) < keep) continue;
     // B5 (E-0148): before paying the stall, the Jobs settle (a new maker's hand) and this week's making is read as the Week plan
     // projects it (last week's making knows nothing of a maker built this week)
     if (jobsAct(s)) continue;
     const now = (s.stock[g] ?? 0) + (isHalt(s) && halted(g) ? 0 : projectedMade(s, g));
-    if (now >= want) continue;
+    if (now >= want && !winter) continue;
     // ... a bundle that only stocks ahead (this week's draw is covered) keeps the gold the other leave need's first maker still
     // costs (seed 101: the Food bundle took the water yield's gold, the yield waited three weeks and a starter left over Drink)
     const other = need === 'Food' ? drinkBaseGold(s) : need === 'Drink' ? (foodBaseGoal(s) ? foodMakerGold(s) : 0) : 0;
