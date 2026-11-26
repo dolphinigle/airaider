@@ -11,6 +11,7 @@ import type { AiState, TextCommand } from './text';
 import type { EventsState } from './events';
 import type { BrokerState, ContractsCommand, ContractsEvent, ContractsState } from './contracts';
 import type { InventoryCommand, InventoryEvent, InventoryState } from './inventory';
+import type { Memory } from './chronicle';
 
 // ------------------------------------------------------------ the weekly path (loop.md, ui-ai.md, D-0320)
 
@@ -20,7 +21,8 @@ import type { InventoryCommand, InventoryEvent, InventoryState } from './invento
  */
 export type ScreenName =
   | 'board' | 'base' | 'run' | 'reward' | 'report'
-  | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige' | 'training' | 'contracts' | 'weekplan' | 'forge' | 'pens' | 'inventory';
+  | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige' | 'training' | 'contracts' | 'weekplan' | 'forge' | 'pens' | 'inventory'
+  | 'chronicle'; // D-1121: the company's chronicle and the memorial of everyone gone
 /** `id`: the open building's name (building), the merc's or thrall's id (merc), the research tab or building tree (research). `forge` (D-0427, D-0802): the Forge building's screen (its Forger, Material place and order). `pens` (D-0428): the captives in the Captive Yard. */
 export interface Screen { name: ScreenName; id?: string; from?: ScreenName } // from: where `back` returns (board or base)
 
@@ -52,6 +54,7 @@ export interface GameState {
   calendar: CalendarState; // D-0426: the year's seasons (engine/calendar.ts)
   report: WeekReport | null; // the last resolved week, shown on the Base report
   history: WeekLog[];      // one line per resolved week: the bench's progress metrics (D-0321)
+  chronicle?: Memory[];    // D-1121: the company's one long list of what happened (engine/chronicle); entries are written once and never changed (shared by step, as history)
   tally: Tally;            // this week's progress events (balance.md §2), counted by each module with util.tally(); reset each week
   raised?: { building: string; built: boolean }[]; // D-0600: this week's buildings built (or raised a tier), for the report's dialogue only; reset each week
   nextId: number;          // id counter for everything the game makes (mercs, tickets, relics, Materials, quests, wares)

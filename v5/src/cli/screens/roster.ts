@@ -10,6 +10,7 @@ import {
 } from '../../engine/index';
 import { gateText, mercLine, r1, type Render } from './common';
 import { lessonBlock } from './base';
+import { memoryLines } from './chronicle';
 
 /** The Broker's Hall's requests as the pens see them (what each captive is wanted for). */
 const brokerWants = (s: GameState): string[] => {
@@ -84,6 +85,7 @@ function mercCard(s: GameState, m: Merc): string[] {
     `  Traits: ${m.traits.map(t => `${t.name} (${t.kind}${t.skin ? `, shown as ${t.skin}` : ''})`).join(', ')}`,
     `  Injuries: ${m.injuries.map(i => `${injuryLabel(i)} ${i.attr} ${signedTenths(injuryTenths(i))} (${injuryFee(i.star)} gold)`).join(', ') || 'none'} (${m.injuries.length}/${P.roster.maxInjuries}; a down past them stacks on one)${m.injuries.length ? ` · a bed heals the worst first: ${injuryLabel(worstInjury(m)!)}, ${healFeeText(s, m)}` : ''}`,
     ...slotLines(s, m),
+    ...memoryLines(s, m.id), // D-1121: the card's Memories
   ];
 }
 

@@ -4,6 +4,7 @@
 import type { AbilityModName, Attr, BattleSkill, DamageType, InjuryKind, QualityGroup, RelicTrait, RelicType, SkillName, TraitKind, WorkSkill } from '../data/content';
 import type { RelicSlotRef, Want } from './base';
 import type { BarkOn, SkillXpWhy } from './core';
+import type { GoneCard } from './chronicle';
 
 /** 1–5 in half steps (D-0298). */
 export type Star = number;
@@ -84,6 +85,7 @@ export interface Merc {
   backstory: string;       // D-0341: short life-so-far bio (older saves keep their original text)
   joined: number;          // week hired or kept
   metWeek?: number;        // D-0605: a met Stranger's first week of waiting (the week it was met; the next one when met after the week resolved); absent on an old save: counts from now
+  origin?: { from: Ticket['from']; week: number }; // D-1121: the Unknown it was met from (its source and week), the chronicle's joined and captured entries read it
   ticket: string | null;   // the ticket it was revealed from (its text line)
   leans?: LeanResult[];    // D-0466: the ticket's leans as given, each with its strength roll and where a skill lean's star landed (the reveal shows them); absent or [] for a plain one
   dropLevel: number;       // the level of the Unknown it was revealed from (1 for starters): a thrall's sale floor (balance.md)
@@ -208,7 +210,7 @@ export interface RosterState {
   // D-0720, D-0802: the relic the foresee copy forged at the End week click (its id) with its name and line as they stand: its AI call
   // is asked then, so the real week's relic takes the written text; a late answer writes text only
   forgeAhead?: { relic: string; name: string; text: string } | null;
-  fallen: { id: string; name: string; week: number; cause: 'dismissed' | 'hunger' | 'thirst' }[]; // D-0426: 'hunger', a merc who left over Food, D-0449: 'thirst', over Drink (not deaths)
+  fallen: GoneCard[];      // D-1121: every unit that went (merc, thrall, captive from the pens) keeps a card; D-0426: 'hunger', a merc who left over Food, D-0449: 'thirst', over Drink (not deaths)
 }
 
 // ------------------------------------------------------------ commands (engine/roster)

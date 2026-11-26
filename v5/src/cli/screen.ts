@@ -12,6 +12,7 @@ import { ROSTER_SCREENS } from './screens/roster';
 import { QUEST_SCREENS } from './screens/quest';
 import { FIGHT_EXTRAS } from './screens/fight';
 import { CONTRACT_SCREENS } from './screens/contracts';
+import { CHRONICLE_SCREENS } from './screens/chronicle';
 
 export { mercLine } from './screens/common';
 
@@ -131,7 +132,7 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
   },
 };
 
-const RENDER: Partial<Record<GameState['screen']['name'], Render>> = { ...WEEK_SCREENS, ...BASE_SCREENS, ...ROSTER_SCREENS, ...QUEST_SCREENS, ...CONTRACT_SCREENS };
+const RENDER: Partial<Record<GameState['screen']['name'], Render>> = { ...WEEK_SCREENS, ...BASE_SCREENS, ...ROSTER_SCREENS, ...QUEST_SCREENS, ...CONTRACT_SCREENS, ...CHRONICLE_SCREENS };
 
 /** The whole screen: header, the screen's lines (generic fallback: the screen name), numbered choices. */
 export function renderScreen(s: GameState, cs: Choice[], view?: string[]): string {

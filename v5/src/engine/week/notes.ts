@@ -53,7 +53,7 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
   const raw: Raw[] = [];
   const own = (m: Merc, kind: NoteKind, why: string): void => { raw.push({ kind, why, who: [m.id] }); };
 
-  for (const f of s.roster.fallen.filter(x => x.week === s.week && x.cause !== 'dismissed')) {
+  for (const f of s.roster.fallen.filter(x => x.week === s.week && (x.cause === 'hunger' || x.cause === 'thirst'))) { // D-1121: a sold unit's card is not a leave
     raw.push({ kind: 'left', why: `saw ${f.name} leave the company`, who: all });
   }
   for (const m of mercs) {

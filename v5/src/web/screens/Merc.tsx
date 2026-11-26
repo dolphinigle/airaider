@@ -25,6 +25,7 @@ import { AttrIcon } from '../AttrIcon';
 import { Badge, Chip, Cost, Gauge, IconBtn, MoraleArrow, Popover, PortraitCard, ScreenHead, Slot, num, tip } from '../kit';
 import { ATTR_DOES, ATTR_ICON, RelicSocket, traitIcon, unitOf } from './parts';
 import type { ScreenProps } from './props';
+import { Memories } from './Chronicle';
 import './merc.css';
 import { SkillIcon } from '../SkillIcon';
 import { TypeIcon } from '../TypeIcon';
@@ -515,6 +516,7 @@ export function MercCard({ s, cs, send }: ScreenProps) {
           <Skills s={s} cs={cs} send={send} m={m} />
           <Traits s={s} m={m} />
           <Relics s={s} cs={cs} send={send} m={m} />
+          <Memories s={s} id={m.id} />
         </div>
       </div>
     </section>
