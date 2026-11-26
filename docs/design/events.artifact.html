@@ -69,7 +69,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <p class="lede">The week's happenings: good and bad conditions, raids at the gates, faction visits, relationship moments and the seasons. Events touch almost every system, so this page is designed last, after relationships, factions and the world map.</p>
   <div class="meta">
     <span class="chip">Status <b>system proposed; stars, classes, the paper and the calendar added</b></span>
-    <span class="chip">Records <b>FT-003, FT-013, FT-018, FT-023, FT-024, FT-041, FT-044 · D-1103 points 345-392, 434, 467-469</b></span>
+    <span class="chip">Records <b>FT-003, FT-013, FT-018, FT-023, FT-024, FT-041, FT-044 · D-1103 points 345-392, 434, 467-470</b></span>
     <span class="chip">Order <b>after Relationships, Factions, World Map</b></span>
   </div>
   <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#goals">Goals</a><a href="#games">Games</a><a href="#today">What exists</a><a href="#storyteller">RimWorld's storytellers</a><a href="#system">The system</a><a href="#notes">Every note answered</a><a href="#v5">In v5</a><a href="#questions">Questions</a><a href="#pool">Idea dump</a></nav>
@@ -198,7 +198,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <div class="scroll"><table>
     <thead><tr><th>Field</th><th>What it holds</th></tr></thead>
     <tbody>
-      <tr><td><b>star</b></td><td>How big it is, on the one star scale the rest of the game uses (1★ to 5★, half stars between; point 469). The star sets its class (below) and its memory's rarity.</td></tr>
+      <tr><td><b>star</b></td><td>How big it is, on the one star scale the rest of the game uses (1★ to 5★, half stars between; point 469). It sets the memory's rarity. It does not set the class (point 470).</td></tr>
+      <tr><td><b>class</b></td><td>How loudly it shows: headline, news or notice (below). Set per row, apart from the star (point 470).</td></tr>
       <tr><td><b>source</b></td><td>Who starts it: the director, the calendar, a milestone, or another system (below).</td></tr>
       <tr><td><b>forecast</b></td><td>How many weeks ahead it is announced (0 for mild ones).</td></tr>
       <tr><td><b>weeks</b></td><td>How long it runs: 1 for a condition, about 10 for a war.</td></tr>
@@ -220,17 +221,17 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <li><b>Where they show:</b> the week's paper and the calendar (sections 5 and 6).</li>
   </ul>
 
-  <h3>4. Stars and classes: how loudly an event shows (points 468, 469)</h3>
-  <p>Every event has a star, like items, recruits and memories. The star sets its class, and the class decides where it shows, so big things are loud and small things stay quiet. Two mercs becoming lovers is never a popup.</p>
+  <h3>4. Classes: how loudly an event shows (points 468, 470)</h3>
+  <p>Every event row has a class, set apart from its star (point 470). The star says how big the event is (and its memory's rarity); the class says how loudly it shows. A small event can pop up because it changes this week's choices, and a big gift can arrive quietly.</p>
   <div class="scroll"><table>
-    <thead><tr><th>Star</th><th>Class</th><th>Where it shows</th><th>Examples</th></tr></thead>
+    <thead><tr><th>Class</th><th>Where it shows</th><th>Examples</th></tr></thead>
     <tbody>
-      <tr><td>4★ and up</td><td><b>Headline</b></td><td>A popup as the week opens (the reward popup, D-0593), then the paper's front page. A week has at most one popup; a second headline waits on the front page.</td><td>A raid announced, or at the gates; a war or alliance breaking out; a key event (the Inn opens); a wedding (5★); a faction's gift of 4★ or more.</td></tr>
-      <tr><td>3★ to 3½★</td><td><b>News</b></td><td>An item in the paper, no popup.</td><td>A strong condition (Bumper Harvest, a blizzard in the north); a special quest posted; a relation event ending; two mercs becoming lovers (3★); a smaller gift.</td></tr>
-      <tr><td>up to 2½★</td><td><b>Notice</b></td><td>A line in the paper's "In the company" column, and the memories. No popup.</td><td>A mild condition; two mercs becoming friends (2★); a skill's new star; a recruit arriving.</td></tr>
+      <tr><td><b>Headline</b></td><td>The popup as the week opens, then the paper's front page. All the week's headlines share one popup, so there is never more than one.</td><td>The week's random conditions, even a mild one (Work Yard −10%); a raid announced, or at the gates; a war or alliance breaking out; a key event (the Inn opens).</td></tr>
+      <tr><td><b>News</b></td><td>An item in the paper, no popup.</td><td>A faction's gift arriving; a special quest posted; a relation event running or ending; a wedding; a merc moment.</td></tr>
+      <tr><td><b>Notice</b></td><td>A line in the paper's "In the company" column, and the memories. No popup.</td><td>Two mercs becoming friends, lovers or rivals; a skill's new star; a recruit arriving.</td></tr>
     </tbody>
   </table></div>
-  <p class="note">The thresholds and each row's star are Claude's; both are data. A gift's star is its prize's, so a big gift is a headline and a small one a news item.</p>
+  <p class="note">Each row's class and star are data. The examples are Claude's placing, from the designer's two (point 470: the random conditions pop up, faction gifts do not).</p>
 
   <h3>5. The week's paper: the new start-of-week screen (point 468)</h3>
   <p>A new screen, opened as each week begins (after any popup), set out like a newspaper. It is where the week's events and the forecast are read. The week's report stays as it is: the report is what the company did; the paper is the world and the week ahead.</p>
@@ -280,7 +281,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <ul>
     <li>An event can put <b>one special quest</b> on the board: harder than the week's usual, marked, with a deadline and its stakes printed: "If left undone: the raiders take goods worth about 400 gold."</li>
     <li><b>Left undone or lost,</b> its consequence fires the next week as a bad event. <b>Won,</b> it pays as usual and writes a memory.</li>
-    <li><b>A raid's consequence</b> (Claude's lean, the open question below): raiders take goods worth about the raid's pay from stock, highest stocks first. Never units or buildings.</li>
+    <li><b>A raid's consequence</b> (point 470): <b>lost gold and a bad moodlet</b>. Left undone or lost, the raiders take gold (Claude's reading: about the raid's pay) and everyone in the company gets a "Raided" moodlet for some weeks. Never units or buildings.</li>
     <li>The reward side of FT-013 ("quests can reward events") stays an idea for later.</li>
   </ul>
 
@@ -345,7 +346,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
       <tr><td>D-0406's rules to revisit</td><td>The revised rules above.</td></tr>
       <tr><td>Open: storyteller pacing, pick a storyteller</td><td>v5 keeps one director, sized by level, not wealth. Picking a storyteller comes with scenarios and difficulty (final game).</td></tr>
       <tr><td>Open: how far and how sure the forecast is</td><td>A week for conditions, 2 for raids, 3 for relation events; forecasts come true (a question below).</td></tr>
-      <tr><td>Open: how hard an ignored raid hits</td><td>Goods worth about its pay (a question below).</td></tr>
+      <tr><td>Open: how hard an ignored raid hits</td><td>Lost gold and a bad moodlet (point 470).</td></tr>
       <tr><td>Open: one banner for buffs and events?</td><td>The week's paper shows every event by its class; one Conditions strip on the base and board lists what is in force.</td></tr>
       <tr><td>Point 468: fair pacing not a core goal; faction gifts in the one system; a classification; forecasts always true, in a newspaper-like start-of-week screen; buff items dropped; the calendar to design</td><td>Goal 6 replaced by "big things loud, small things quiet"; gifts are events; the three classes; the week's paper; buff items removed here, from FT-016, the Inventory page and currency.md; the calendar (section 6).</td></tr>
       <tr><td>What events touch: memories, relationships, world map, scenarios</td><td>Each row names its memory; merc moments read relationships; events have a place; scenarios add rows.</td></tr>
@@ -356,24 +357,27 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 <section id="v5">
   <h2>In v5, and later</h2>
   <ul>
-    <li><b>In v5:</b> event stars and classes, the week's paper, the calendar (year numbers, the calendar view, the new-year review), the effects list (relationships need its moodlets), the director dealing a week ahead with the calendar, special quests with consequences, raids on the attention ladder, relation events with their forecast, lane rewards by event, regional quest conditions, Refugees, the weekly comment bubble, memory entries.</li>
+    <li><b>In v5:</b> event stars and classes (separate), the week's paper, the calendar (year numbers, the calendar view, the new-year review), the effects list (relationships need its moodlets), the director dealing a week ahead with the calendar, special quests with consequences, raids on the attention ladder, relation events with their forecast, lane rewards by event, regional quest conditions, Refugees, the weekly comment bubble, memory entries.</li>
     <li><b>Later:</b> picking a storyteller, scenario dates (rent), crises, feasts and leaders, the peoples' demands, events shown on the map.</li>
   </ul>
 </section>
 
 <section id="questions">
-  <h2>Questions for the designer</h2>
+  <h2>The system's last pieces (point 470: "we want to design the system first")</h2>
+  <p>The event list and its numbers come after the system is settled. Three system pieces are left, each with Claude's lean:</p>
   <ul>
-    <li><b>The classes and the paper:</b> as below, or different?</li>
-    <li><b>An ignored or lost raid:</b> raiders take goods worth about its pay (Claude's lean), or something else, such as a building closed for a week or mercs at home hurt?</li>
-
+    <li><b>Chains:</b> an event row can name what follows it, by outcome: <i>won</i>, <i>left or lost</i>, <i>ended</i>. A raid's consequence, a war's ending and a merc moment's follow-up are all this one field, instead of each system wiring its own. Lean: yes.</li>
+    <li><b>One bad-week budget across sources:</b> the director's spacing counts bad events from every source. A raid week or a consequence week takes the bad condition slot, so a raid never lands on top of two bad conditions. Lean: yes.</li>
+    <li><b>Choices only through the board:</b> an event never asks yes or no in a popup. Anything the player chooses (take the refugees, which side of a war to work for, answer a raid) is work on the board or an offer, with its stakes printed, and doing nothing is always an answer. Lean: yes, it keeps the week's one decision screen.</li>
   </ul>
+  <p class="note">After these: the event rows (the new ones and v5's 85 restarred and reclassed), the numbers (raid clock and ladder, relation start rate, moodlet sizes) on paper, and the paper's layout, which playtests will shape.</p>
 </section>
 
 <section id="pool" class="pool">
   <h2>Idea dump</h2>
   <p class="note">New ideas land here first, dated, then move up once settled.</p>
   <ul>
+    <li><span class="d">2026-11-26</span>Point 470: star and class are separate (the random conditions pop up, faction gifts do not); an ignored or lost raid costs gold and a bad moodlet.</li>
     <li><span class="d">2026-11-26</span>Point 469: events have a star, which sets the class and the memory's rarity; moodlet items later; the calendar designed: year numbers, everything dated on it, the top bar, Coming up and a year view, a new-year review.</li>
     <li><span class="d">2026-11-26</span>Point 468: classes (headline, news, notice); the week's paper as the start-of-week screen; forecasts always true; faction gifts are events; buff items dropped; fair pacing is not a core goal; the calendar to design next.</li>
     <li><span class="d">2026-11-26</span>Point 467: goals and the system proposed: effects, one event table, the calendar; every note answered.</li>
