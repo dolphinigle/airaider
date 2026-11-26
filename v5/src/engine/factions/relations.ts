@@ -62,7 +62,7 @@ export function postRelation(s: GameState, e: RelationEvent, phase: 'forecast' |
   // D-1126 (the Event list's factions rows): routed into the events, the paper's Abroad: the forecast a headline (3★), the start news (3★),
   // a conflict's end news (2★), an alliance's news (1★); before the Embassy too
   const star = phase === 'end' ? (e.stance === 'conflict' ? 2 : 1) : 3;
-  postEvent(s, { id: `rel.${phase}`, poster: 'factions', class: phase === 'forecast' ? 'headline' : 'news', star, title: phase === 'forecast' ? `${shape} between ${names(e)}` : text.replace(/^News: /, ''), line: text.replace(/^News: /, ''), faction: e.a });
+  postEvent(s, { id: `rel.${phase}`, poster: 'factions', class: phase === 'forecast' ? 'headline' : 'news', star, title: `${shape} between ${names(e)}${phase === 'start' ? ' begins' : phase === 'end' ? ' ends' : ''}`, line: text.replace(/^News: /, ''), faction: e.a });
   return text;
 }
 
