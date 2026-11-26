@@ -32,7 +32,7 @@ describe('every recruit starts at Lv 1', () => {
     const got: Ticket[] = [];
     for (let i = 0; i < 300; i++) for (const w of restockMarket(s)) if (w.ticket) got.push(w.ticket);
     for (let i = 0; i < 40; i++) for (const q of makeBoard(s)) for (const d of questDrops(q)) if (d.kind === 'ticket') got.push(d.ticket);
-    const free = EVENTS.find(e => e.effect.kind === 'freeUnknown')!, rec = EVENTS.find(e => e.effect.kind === 'freeRecruit')!;
+    const free = EVENTS.find(e => e.id === 'free.material')!, rec = EVENTS.find(e => e.id === 'free.recruit')!; // D-1126: the free Unknown became the Material and captive gifts
     for (let i = 0; i < 40; i++) { dealNow(s, free, []); dealNow(s, rec, []); }
     got.push(...s.roster.tickets);
     const recruits = got.filter(t => t.kind === 'recruit');

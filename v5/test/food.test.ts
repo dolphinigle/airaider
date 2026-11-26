@@ -49,7 +49,7 @@ describe('D-0426: the calendar', () => {
     expect(calendarView(s, 12).forecast).toBeNull();
     const w5 = { ...s, week: 5 };
     expect(topBar(w5).calendar.forecast).toMatch(/Winter in 4 weeks/);
-    expect(topBar(w5).calendar.label).toBe('Summer, week 6 of 12 (year 1)');
+    expect(topBar(w5).calendar.label).toBe('Year 1, Summer, week 3'); // D-1126 (point 469): the date with years
     const base = { ...w5, screen: { name: 'base' as const } };
     const end = choices(base).find(c => c.id === 'end')!;
     expect(end.label).toMatch(/Winter in 4 weeks/);

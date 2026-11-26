@@ -1,20 +1,24 @@
-// D-0406: weekly events (docs/design/events.md): the tables, the director's schedule, every event kind's effect, Need Met Free,
-// the work-output exemption, determinism and the banner.
+// D-0406, D-1126: events and conditions (docs/design/events.artifact.html and its Event list tab; D-1103 points 467-497): the tables,
+// the director drawing ahead with its pacing kept, the conditions (one list, stacking and refresh, the "why"), the forecast's rumours
+// coming true, the regional conditions by biome group, the routed posters, the week's paper and the calendar with years.
 import { describe, expect, it } from 'vitest';
-import { choices, eventBanner, bannerLines, makeFoes, newGame, P, step } from '../src/engine';
+import { choices, eventBanner, makeFoes, newGame, P, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
 import { makeBuilding, runHomeWork, consumeNeeds, setMorale } from '../src/engine/base';
-import { EVENTS, EVENT_BY_ID, drawEvents, outputMult, pickEvent, startHpShare } from '../src/engine/events';
-import { bankRun, makeBoard, nextWeekQuest, questGold } from '../src/engine/quest';
-import { restockMarket } from '../src/engine/roster';
+import {
+  CONDITIONS, EVENTS, EVENT_BY_ID, calendarLines, conditionLines, conditions, drawEvents, fit, outputMult, outputWhy, paperLines, paperView, pickEvent,
+  postEvent, questStamp, spawnCondition, startHpShare, yearView,
+} from '../src/engine/events';
+import { makeBoard } from '../src/engine/quest';
+import { LOCATIONS } from '../src/engine/data/locations';
+import { dateShort, dateText } from '../src/engine/calendar';
+import { postRelationshipNotice } from '../src/engine/relations';
+import { postRelation } from '../src/engine/factions/relations';
 import { seedRng } from '../src/engine/rng';
 import { clone } from '../src/engine/util';
 import { renderScreen } from '../src/cli/screen';
-import type { GameEvent, GameState, Merc } from '../src/engine/types';
+import type { GameEvent, GameState, Merc, Quest, RelationEvent, WeekLog } from '../src/engine/types';
 import { openHard } from './unlock-helpers';
-// D-1049 pays a quest's 1x part in goods and D-1054 part of its surplus in materials; these tests pin the gold pay, so they run with the
-// whole pay in gold (quest.test's D-1049 test pins the split)
-
 
 const force = (s: GameState, ...ids: string[]): GameState => { s.events.active = ids.map(id => ({ id, week: s.week })); return s; };
 const copy = (s: GameState): GameState => clone(s);
@@ -27,151 +31,167 @@ function mid(seed = 1, week = 40): GameState {
     'Bathhouse', 'Mess Hall', 'Tavern', 'Laundry', 'Infirmary', 'Inn', 'Market'].forEach((b, i) => { s.base.buildings[b] = makeBuilding(b, 10 + i); });
   for (const b of Object.keys(s.base.buildings)) s.base.output[b] = 2;
   s.roster.mercs[0]!.injuries.push({ kind: 'chest' as const, star: 1, name: 'Bruised', attr: 'CON' as const, week: 1 });
-  s.events.keysDone = ['key.inn', 'key.market']; // D-0603: a mid-game base's key events fired long ago
+  s.events.keysDone = ['key.inn', 'key.warehouse', 'key.embassy']; // a mid-game base's milestones fired long ago
   return s;
 }
-const draws = (s: GameState, week: number): string[] => { const c = copy(s); c.week = week; drawEvents(c, []); return c.events.active.map(a => a.id); };
+/** The week starts from s.week + 1 to `to`, as the game makes them (the director draws ahead each start); each week's events that happened. */
+function starts(s: GameState, to: number, hard = false): Record<number, string[]> {
+  const out: Record<number, string[]> = {};
+  for (let w = s.week + 1; w <= to; w++) {
+    s.history.push({ week: w - 1, hard } as WeekLog);
+    s.week = w;
+    drawEvents(s, []);
+    out[w] = s.events.active.map(a => a.id);
+  }
+  return out;
+}
+const condOf = (id: string) => EVENT_BY_ID[id]!.condition!;
 
-describe('D-0406: the tables', () => {
-  it('about 85 events from the 8 shapes, each with its own name', () => {
-    expect(EVENTS).toHaveLength(76); // D-1070: the Apothecary's four; D-0574: 12 fewer (three buildings merged into the Laboratory); D-0672: the Visiting Surgeon gone
-    expect(EVENTS.filter(e => e.effect.kind === 'output')).toHaveLength(52); // 13 buildings × down/up × mild/strong
-    expect(EVENTS.filter(e => e.effect.kind === 'drain')).toHaveLength(6);
-    expect(EVENTS.filter(e => e.effect.kind === 'free')).toHaveLength(6);
-    expect(new Set(EVENTS.map(e => e.id)).size).toBe(76);
-    expect(new Set(EVENTS.map(e => e.title)).size).toBe(76); // distinct names, never "slump"
-    expect(EVENTS.some(e => /slump/i.test(e.title))).toBe(false);
-    expect(EVENT_BY_ID['out.farm.up.strong']!.title).toBe('Bumper Harvest');
-    expect(EVENT_BY_ID['need.hygiene.free']!.title).toBe('Bath Day');
+describe('D-1126: the tables (the Event list tab, as reviewed)', () => {
+  it('the director pools: production 91 (13 built-able buildings x 7), needs 18, quests 14, the Market and visitors 12', () => {
+    const out = EVENTS.filter(e => e.condition?.effect.kind === 'output');
+    expect(out).toHaveLength(91); // the Event list's 12 x 7, and D-1070's Apothecary
+    expect(EVENTS.filter(e => ['drain', 'free'].includes(e.condition?.effect.kind ?? ''))).toHaveLength(18);
+    expect(EVENTS.filter(e => e.condition?.effect.kind === 'quest')).toHaveLength(14);
+    expect(EVENTS.filter(e => e.target === 'market' || e.target.startsWith('free:'))).toHaveLength(12);
+    expect(EVENTS).toHaveLength(135);
+    expect(new Set(EVENTS.map(e => e.title)).size).toBe(135);
+    for (const cut of ['Foul Weather', 'Favourable Omens', "Hero's Welcome", 'Travelling Merchant', 'Mercenary Caravan', 'Quiet Road', 'Found Cache', 'Washed-Out Road', 'Market Day'])
+      expect(EVENTS.some(e => e.title === cut), cut).toBe(false);
   });
-  it('every output event is on a real production building', () => {
-    const s = mid();
-    for (const e of EVENTS) if (e.effect.kind === 'output') expect(s.base.buildings[e.effect.building], e.id).toBeDefined();
+  it('stars, classes and forecasts: every bad event forecast (4½★ two weeks), no good one; the director\'s all headlines', () => {
+    const star = (id: string): number => EVENT_BY_ID[id]!.star;
+    expect(['out.mine.down.mild', 'out.mine.down.strong', 'out.mine.down.huge', 'out.mine.down.disaster', 'out.mine.up.mild', 'out.mine.up.strong', 'out.mine.up.huge'].map(star)).toEqual([1, 2, 3, 4.5, 1, 2, 3]);
+    expect(EVENT_BY_ID['out.mine.down.strong']!.title).toBe('Shaft Collapse');
+    expect(EVENT_BY_ID['out.mine.down.disaster']!.title).toBe('The Deep Collapse');
+    expect(condOf('out.mine.down.disaster').weeks).toBe(4);
+    for (const e of EVENTS) {
+      expect(e.class, e.id).toBe('headline');
+      expect(e.forecast, e.id).toBe(e.good ? 0 : e.key === 'outputDisaster' ? 2 : 1);
+    }
+    expect(['danger.moon', 'danger.fog', 'region.north.bad', 'market.closed', 'free.recruit', 'free.recruit.rare', 'free.recruit.top', 'free.refugees'].map(star)).toEqual([2.5, 2, 1.5, 1, 2, 3, 4, 2]);
+    // point 478: Blood Moon's extra foe is cut; every danger that strengthens foes raises the rewards by the same share
+    expect(condOf('danger.moon').effect).toEqual({ kind: 'quest', foes: 0.4, rewards: 0.4 });
+    expect(condOf('danger.fog').effect).toEqual({ kind: 'quest', startHp: 0.5, rewards: 0.3 });
+    expect(condOf('region.north.bad').effect).toEqual({ kind: 'quest', region: 'north', foes: 0.25, rewards: 0.25 });
+    expect(condOf('region.north.good').effect).toEqual({ kind: 'quest', region: 'north', gold: 0.25 });
   });
 });
 
-describe('D-0406: the director schedule', () => {
-  it('weeks 1 and 2 nothing; week 3 one good event; week 4 nothing; week 5 one bad event (never a strong one)', () => {
+describe('D-0406, D-1126: the director (drawn ahead, the pacing kept)', () => {
+  it('weeks 1 and 2 nothing; week 3 one good event; week 4 nothing; week 5 one bad event (never a strong one), forecast at week 4', () => {
     for (let seed = 1; seed <= 20; seed++) {
-      const s = newGame({ seed });
-      expect(s.events.active).toEqual([]); // week 1
-      expect(draws(s, 2)).toEqual([]);
-      const w3 = draws(s, 3), w4 = draws(s, 4), w5 = draws(s, 5);
-      expect(w3).toHaveLength(1);
-      expect(EVENT_BY_ID[w3[0]!]!.good).toBe(true);
-      expect(w4).toEqual([]);
-      expect(w5).toHaveLength(1);
-      expect(EVENT_BY_ID[w5[0]!]!.good).toBe(false);
-      expect(EVENT_BY_ID[w5[0]!]!.key).not.toBe('outputStrong');
+      const s = newGame({ seed }), w = starts(s, 5);
+      expect(w[2], `seed ${seed}`).toEqual([]);
+      expect(w[3]).toHaveLength(1); expect(EVENT_BY_ID[w[3]![0]!]!.good).toBe(true);
+      expect(w[4]).toEqual([]);
+      expect(w[5]).toHaveLength(1); expect(EVENT_BY_ID[w[5]![0]!]!.good).toBe(false);
+      expect(EVENT_BY_ID[w[5]![0]!]!.key).not.toBe('outputStrong');
+      const rumour = s.events.log!.find(e => e.id === 'rumour')!;
+      expect([rumour.paper, rumour.about]).toEqual([4, { event: w[5]![0], week: 5 }]); // forecast one week ahead, and it came true
     }
   });
   it('played through the real flow: the history lines carry the events of weeks 3 and 5', () => {
     let s = newGame({ seed: 4 }), guard = 0;
     while (s.week <= 6 && guard++ < 3000) s = step(s, autoPick(s, choices(s))!.cmd).state;
-    const ev = (w: number): string[] => s.history.find(h => h.week === w)!.events!.filter(id => !id.startsWith('key.')); // D-0603: a key event comes on top
+    const ev = (w: number): string[] => s.history.find(h => h.week === w)!.events!.filter(id => !id.startsWith('key.'));
     expect(ev(1)).toEqual([]); expect(ev(2)).toEqual([]); expect(ev(4)).toEqual([]);
     expect(ev(3)).toHaveLength(1); expect(EVENT_BY_ID[ev(3)[0]!]!.good).toBe(true);
     expect(ev(5)).toHaveLength(1); expect(EVENT_BY_ID[ev(5)[0]!]!.good).toBe(false);
-    expect(s.history.find(h => h.week === 3)!.hard).toBeDefined();
   });
-  it('from week 6 two rolls a week: bad events keep P.events.spacing apart, and no three weeks pass without an event', () => {
+  it('every bad event is forecast by a rumour as far ahead as its forecast, and every forecast comes true (6 seeds x 120 weeks)', () => {
+    let bad = 0;
     for (let seed = 1; seed <= 6; seed++) {
-      const s = mid(seed, 2);
+      const s = mid(seed, 1), w = starts(s, 120), rumours = new Map<string, number>();
+      // the log keeps P.events.keepWeeks: read the rumours as they are posted, week by week
+      const t = mid(seed, 1);
+      for (let wk = 2; wk <= 120; wk++) {
+        t.history.push({ week: wk - 1, hard: false } as WeekLog); t.week = wk; drawEvents(t, []);
+        for (const r of (t.events.log ?? []).filter(e => e.id === 'rumour' && e.paper === wk)) rumours.set(`${r.about!.week}:${r.about!.event}`, wk);
+        for (const id of t.events.active.map(a => a.id)) {
+          const d = EVENT_BY_ID[id]!;
+          if (d.good || id.startsWith('key.')) continue;
+          bad++;
+          expect(rumours.get(`${wk}:${id}`), `seed ${seed} week ${wk} ${id}`).toBe(wk - d.forecast);
+        }
+      }
+      for (const [k, at] of rumours) { const [wk, id] = k.split(':'); if (Number(wk) <= 120) expect(w[Number(wk)], `${k} rumoured at ${at}`).toContain(id); }
+    }
+    expect(bad).toBeGreaterThan(100);
+  });
+  it('from week 6: bad events keep P.events.spacing apart, no three weeks pass without an event, one event a target a week', () => {
+    for (let seed = 1; seed <= 6; seed++) {
+      const w = starts(mid(seed, 2), 200);
       let lastBad = 0, lastAny = 0;
-      for (let w = 3; w <= 200; w++) {
-        s.week = w;
-        drawEvents(s, []);
-        s.history.push({ week: w, hard: false } as GameState['history'][number]);
-        const act = s.events.active.map(a => EVENT_BY_ID[a.id]!);
-        if (w >= 6) expect(w - lastAny, `seed ${seed} week ${w}`).toBeLessThanOrEqual(P.events.spacing.maxQuietWeeks);
-        if (act.some(e => !e.good)) { if (w > 5) expect(w - lastBad, `seed ${seed} week ${w}`).toBeGreaterThanOrEqual(P.events.spacing.badGapWeeks); lastBad = w; }
-        if (act.length) lastAny = w;
-        expect(new Set(act.map(e => e.target)).size).toBe(act.length); // one event a target a week
+      for (let wk = 3; wk <= 200; wk++) {
+        const act = w[wk]!.map(id => EVENT_BY_ID[id]!);
+        if (wk >= 6) expect(wk - lastAny, `seed ${seed} week ${wk}`).toBeLessThanOrEqual(P.events.spacing.maxQuietWeeks);
+        if (act.some(e => !e.good)) { if (wk > 5) expect(wk - lastBad).toBeGreaterThanOrEqual(P.events.spacing.badGapWeeks); lastBad = wk; }
+        if (act.length) lastAny = wk;
+        expect(new Set(act.map(e => e.target)).size).toBe(act.length);
       }
     }
   });
-  it('the bad slot is skipped the week after a hard week; the scripted week-5 event is not', () => {
+  it('the calm: a hard week skips the bad roll of the week drawn then (P.events.leadWeeks ahead); the scripted week-5 event is not skipped', () => {
     const bad = (hard: boolean): number => {
       let n = 0;
       for (let seed = 1; seed <= 120; seed++) {
-        const s = mid(seed, 20);
-        s.history = [{ week: 19, hard } as GameState['history'][number]];
-        n += draws(s, 20).filter(id => !EVENT_BY_ID[id]!.good).length;
+        const s = mid(seed, 17);
+        s.events.drawn = 19; // weeks to 19 drawn: the week-18 start draws week 20
+        s.history = [{ week: 17, hard } as WeekLog];
+        s.week = 18; drawEvents(s, []);
+        n += (s.events.ahead ?? []).filter(p => p.week === 20 && !p.good).length;
       }
       return n;
     };
     expect(bad(true)).toBe(0);
     expect(bad(false)).toBeGreaterThan(10);
-    const s = mid(1, 4); s.history = [{ week: 4, hard: true } as GameState['history'][number]];
-    expect(draws(s, 5)).toHaveLength(1);
+    const s = newGame({ seed: 1 });
+    expect(starts(s, 5, true)[5]).toHaveLength(1);
   });
-  it('a hard week is a lost quest, an injury, a death or debt (the history line)', () => {
-    let s = newGame({ seed: 2 });
-    s.gold = -5000; // deep enough that the week ends in debt whatever the quest pays
-    for (let guard = 0; s.history.length < 1 && guard < 200; guard++) s = step(s, autoPick(s, choices(s))!.cmd).state;
-    expect(s.history[0]!.hard).toBe(true);
-  });
-  it('after two empty weeks the third forces a good event even if both rolls miss', () => {
-    const keep = clone(P.events.perRollChance);
-    try {
-      P.events.perRollChance.bad = 0; P.events.perRollChance.good = 0;
-      const s = mid(3, 7);
-      s.events.past = [{ week: 5, id: 'x', target: 'x', good: false }];
-      expect(draws(s, 7)).toEqual([]);
-      const forced = draws(s, 8);
-      expect(forced).toHaveLength(1);
-      expect(EVENT_BY_ID[forced[0]!]!.good).toBe(true);
-    } finally { Object.assign(P.events.perRollChance, keep); }
-  });
-  it('scarier is rarer and later: weights order the types; strong events from week 10, Blood Moon from 15, Dread Fog from 20', () => {
+  it('scarier is rarer and later: the type weights order the picks; -100% from week 15, the 4½★ catastrophe from 20', () => {
     const count = (week: number, good: boolean): Record<string, number> => {
       const c: Record<string, number> = {}, s = mid(1, week);
-      for (let i = 0; i < 1500; i++) {
-        s.rng = seedRng(i + 1);
-        const e = pickEvent(s, good, new Set(), false);
-        if (e) c[e.key] = (c[e.key] ?? 0) + 1;
-      }
+      for (let i = 0; i < 2000; i++) { s.rng = seedRng(i + 1); const e = pickEvent(s, good, new Set(), false); if (e) c[e.key] = (c[e.key] ?? 0) + 1; }
       return c;
     };
     const late = count(40, false);
-    expect(late.outputMild!).toBeGreaterThan(late.outputStrong!);
-    expect(late.needDrain!).toBeGreaterThan(late.foulWeather!);
-    expect(late.foulWeather!).toBeGreaterThan(late.bloodMoon!);
+    expect(late.outputMild!).toBeGreaterThan(late.needDrain!);
+    expect(late.needDrain!).toBeGreaterThan(late.regionBad!);
+    expect(late.regionBad!).toBeGreaterThan(late.bloodMoon!);
     expect(late.bloodMoon!).toBeGreaterThan(late.dreadFog!);
-    expect(late.dreadFog!).toBeGreaterThan(0);
-    expect(count(9, false).outputStrong).toBeUndefined();
+    expect(late.dreadFog!).toBeGreaterThan(late.outputDisaster!);
+    expect(late.outputDisaster!).toBeGreaterThan(0);
+    expect(count(14, false).outputHuge).toBeUndefined();
+    expect(count(15, false).outputHuge).toBeGreaterThan(0);
+    expect(count(19, false).outputDisaster).toBeUndefined();
     expect(count(9, true).outputStrong).toBeUndefined();
-    expect(count(14, false).bloodMoon).toBeUndefined();
-    expect(count(19, false).dreadFog).toBeUndefined();
-    expect(count(10, false).outputStrong).toBeGreaterThan(0);
-    expect(count(15, false).bloodMoon).toBeGreaterThan(0);
-    expect(count(20, false).dreadFog).toBeGreaterThan(0);
+    expect(count(14, true).outputHuge).toBeUndefined();
+    const g = count(40, true);
+    expect(g.outputMild!).toBeGreaterThan(g.outputHuge!); // the good +100% is the occasional one
   });
-  it('a cooldown and the target rule: no event on the same target within 4 weeks', () => {
-    const s = mid(1, 20);
-    s.events.past = EVENTS.filter(e => e.effect.kind === 'output' && e.effect.building === 'Farm').map(e => ({ week: 18, id: e.id, target: e.target, good: e.good }));
-    for (let i = 0; i < 300; i++) { s.rng = seedRng(i + 1); expect(pickEvent(s, i % 2 === 0, new Set(), false)?.target).not.toBe('building:Farm'); }
-    s.week = 24; // 4+ weeks on (D-0426: not 22, a winter week, when no output event lands on the Farm)
-    const seen = new Set<string>();
-    for (let i = 0; i < 600; i++) { s.rng = seedRng(i + 1); seen.add(pickEvent(s, true, new Set(), false)!.target); }
-    expect(seen.has('building:Farm')).toBe(true);
+  it('a bad event is drawn only as far ahead as its forecast reaches (a catastrophe never with one week to go)', () => {
+    const s = mid(1, 40);
+    for (let i = 0; i < 500; i++) { s.rng = seedRng(i + 1); expect(pickEvent(s, false, new Set(), false, 41, 1)?.key).not.toBe('outputDisaster'); expect(pickEvent(s, false, new Set(), false, 40, 0)).toBeNull(); }
   });
-  it('fit: a bad event needs something to bend (a staffed building, a Market, an Inn, someone hurt, a free room)', () => {
-    const s = newGame({ seed: 1 }); // Dormitory, Work Yard, War Room only; the Work Yard staffed
+  it('fit: production events only on built buildings; thrall needs only with thralls; gifts need their room, the Forge, a free cell; rarer tickets their Prestige tier', () => {
+    const s = newGame({ seed: 1 }); // Dormitory, Work Yard, War Room; the Work Yard staffed
     s.base.output = { 'Work Yard': 3 };
     for (let i = 0; i < 400; i++) {
       s.rng = seedRng(i + 1);
       for (const good of [false, true]) {
-        const e = pickEvent(s, good, new Set(), false)!;
-        if (e.effect.kind === 'output') expect(e.effect.building, e.id).toBe('Work Yard');
-        expect(['drain', 'free', 'washedRoad', 'quietRoad']).not.toContain(e.effect.kind);
+        const e = pickEvent(s, good, new Set(), false)!, k = e.condition?.effect;
+        if (k?.kind === 'output') expect(k.building, e.id).toBe('Work Yard');
+        expect(['drain', 'free', 'marketClosed'], e.id).not.toContain(k?.kind);
+        expect(['free.material', 'free.captive', 'free.recruit.rare', 'free.recruit.top'], e.id).not.toContain(e.id);
       }
     }
+    const m = mid(1, 40);
+    expect(fit(m, EVENT_BY_ID['need.discipline.drain']!)).toBe(0); // no thralls held
+    expect(fit(m, EVENT_BY_ID['market.closed']!, 40)).toBe(1);
+    expect(fit(m, EVENT_BY_ID['market.closed']!, 45)).toBe(0); // a winter week: the Market is winter's answer for food
   });
-});
-
-describe('D-0406: determinism', () => {
-  it('the same seed and commands deal the same events; a saved state deals what the live one does', () => {
+  it('determinism: the same seed and commands deal the same events; a saved state draws what the live one does', () => {
     const play = (): string[][] => {
       let s = newGame({ seed: 9 }), guard = 0;
       while (s.week <= 14 && guard++ < 6000) s = step(s, autoPick(s, choices(s))!.cmd).state;
@@ -181,332 +201,208 @@ describe('D-0406: determinism', () => {
     expect(play()).toEqual(a);
     expect(a.flat().length).toBeGreaterThan(3);
     const s = mid(5, 29), saved = JSON.parse(JSON.stringify(s)) as GameState;
-    expect(draws(saved, 30)).toEqual(draws(s, 30));
-    expect(JSON.parse(JSON.stringify(force(copy(s), 'danger.fog')))).toEqual(force(copy(s), 'danger.fog')); // plain JSON
+    expect(starts(saved, 40)).toEqual(starts(s, 40));
   });
 });
 
-describe('D-0406: Output down and up', () => {
-  const yard = (event?: string): { made: number; out: number; s: GameState } => {
-    const s = newGame({ seed: 3 });
-    s.base.buildings['Work Yard']!.jobs[0]!.workers = [s.roster.mercs[1]!.id];
-    if (event) force(s, event);
-    const ev: GameEvent[] = [];
-    const lines = runHomeWork(s, [], ev);
-    return { made: lines.reduce((a, l) => a + (l.made.wood ?? 0), 0), out: s.base.output['Work Yard']!, s };
-  };
-  it('mild ±10% and strong ±50% of the building\'s goods, and nothing else', () => {
-    const base = yard();
-    expect(base.made).toBeGreaterThan(0);
-    expect(yard('out.work yard.down.mild').made).toBeCloseTo(base.made * 0.9);
-    expect(yard('out.work yard.down.strong').made).toBeCloseTo(base.made * 0.5);
-    expect(yard('out.work yard.up.mild').made).toBeCloseTo(base.made * 1.1);
-    expect(yard('out.work yard.up.strong').made).toBeCloseTo(base.made * 1.5);
+describe('D-1126: conditions (one list; stacking, refresh, nothing below zero; the "why")', () => {
+  it('different conditions add up and show by name; the CLI building card and the Conditions panel say why', () => {
+    const s = mid(1, 40);
+    force(s, 'out.mine.down.strong', 'out.mine.up.mild');
+    expect(outputMult(s, 'Mine')).toBeCloseTo(0.6);
+    expect(outputMult(s, 'Farm')).toBe(1);
+    expect(outputWhy(s, 'Mine')).toBe('Shallow Vein +10%, Shaft Collapse −50%'); // the list's order: buffs, then debuffs
+    const card = copy(s); card.phase = 'plan'; card.screen = { name: 'building', id: 'Mine', from: 'base' };
+    expect(renderScreen(card, choices(card))).toContain('CONDITIONS on its goods: Shallow Vein +10%, Shaft Collapse −50% (its goods 2 → 1.2 at last week\'s work)');
+    expect(conditionLines(s)).toEqual([
+      'CONDITIONS (the buffs and debuffs in force, Year 4, Summer, week 2)',
+      'Buffs:', '  Shallow Vein: Mine goods +10% · from Shallow Vein · this week',
+      'Debuffs:', '  Shaft Collapse: Mine goods −50% · from Shaft Collapse · this week',
+    ]);
   });
-  it('every output event scales its own building and no other', () => {
-    const s = mid();
-    for (const e of EVENTS) {
-      if (e.effect.kind !== 'output') continue;
-      force(s, e.id);
-      const f = 1 + e.effect.dir * (e.effect.tier === 'mild' ? P.events.mild : P.events.strong);
-      expect(outputMult(s, e.effect.building), e.id).toBeCloseTo(f);
-      expect(outputMult(s, e.effect.building === 'Farm' ? 'Mine' : 'Farm'), e.id).toBe(1);
-    }
+  it('the same condition again refreshes it (one line, the newer weeks); nothing drops below zero', () => {
+    const s = mid(1, 40);
+    s.events.past = [{ week: 38, id: 'out.mine.down.disaster', target: 'building:Mine', good: false }];
+    expect(conditions(s).map(c => [c.name, c.from, c.to])).toEqual([['The Deep Collapse', 38, 41]]);
+    force(s, 'out.mine.down.disaster', 'out.mine.down.huge'); // the catastrophe again this week, and Flooded Shafts
+    expect(conditions(s).map(c => [c.name, c.from, c.to])).toEqual([['The Deep Collapse', 40, 43], ['Flooded Shafts', 40, 40]]); // refreshed to weeks 40-43
+    expect(outputMult(s, 'Mine')).toBe(0); // −100% and −100%: never below zero
+    // another system's condition (spawnCondition): the same id and target again refreshes it
+    spawnCondition(s, 'danger.fog', 2, { source: 'a test' });
+    spawnCondition(s, 'danger.fog', 3, { source: 'a test' });
+    expect(s.events.conds).toEqual([{ id: 'danger.fog', week: 40, to: 42, source: 'a test' }]);
+    expect(startHpShare(s)).toBe(0.5);
   });
-  it('work output is exempt: the building\'s work output (its labour) does not change, only the goods it makes', () => {
-    const base = yard(), hit = yard('out.work yard.down.strong');
-    expect(hit.out).toBeCloseTo(base.out);
-    expect(hit.made).toBeLessThan(base.made);
+  it('winter is the calendar\'s condition (Winter Comes); a relation event is the factions\'; moodlets are not conditions', () => {
+    const s = newGame({ seed: 2 });
+    s.week = 10;
+    expect(conditions(s).map(c => [c.name, c.from, c.to, c.source])).toEqual([['Winter', 9, 11, 'Winter Comes']]);
+    s.factions = { lanes: {}, blueprints: [], searches: [], relations: [{ id: 'rel1', a: 'woods', b: 'horde', kind: 'military', stance: 'conflict', announced: 6, starts: 10, ends: 18 }] };
+    expect(conditions(s).map(c => c.name)).toEqual(['War', 'Winter']);
+    expect(Object.keys(CONDITIONS)).not.toContain('Raided');
   });
-  it('the Prestige buildings\' goods follow the same rule (the Shrine and the Laboratory are workshops)', () => {
-    const s = mid();
-    force(s, 'out.shrine.up.strong');
-    expect(outputMult(s, 'Shrine')).toBeCloseTo(1.5);
-  });
-});
-
-describe('D-0406: Need Drain and Need Met Free', () => {
-  /** A Mess Hall served by mercs[0] with vegetables in stock: one week of home work and consumption. */
-  const feed = (event: string | null, vegetables = 100, toggles: boolean | null = null): { used: number; food: number; s: GameState; ms: Merc[] } => {
-    const s = newGame({ seed: 3 });
-    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 5);
-    s.base.buildings['Mess Hall']!.jobs[0]!.workers = [s.roster.mercs[0]!.id];
-    s.stock.vegetables = vegetables;
-    s.stock.mushrooms = vegetables;
-    if (toggles === false) for (const k of Object.keys(s.base.buildings['Mess Hall']!.toggles)) s.base.buildings['Mess Hall']!.toggles[k] = false;
-    if (event) force(s, event);
-    const ev: GameEvent[] = [];
-    runHomeWork(s, [], ev);
-    const food = (): number => (s.stock.vegetables ?? 0) + (s.stock.mushrooms ?? 0); // the Food goods only: the other rations draw too (D-0451)
-    const before = food();
-    consumeNeeds(s, ev); setMorale(s, ev);
-    const after = food();
-    return { used: before - after, food: s.roster.mercs[1]!.needs.Food ?? 0, s, ms: s.roster.mercs };
-  };
-  it('Need Drain: the need\'s baskets draw ×2 (and only that need\'s)', () => {
-    const base = feed(null), drain = feed('need.food.drain');
-    expect(base.used).toBeGreaterThan(0);
-    expect(drain.used).toBeCloseTo(base.used * P.events.drainMult);
-    expect(feed('need.drink.drain').used).toBeCloseTo(base.used); // another need: no change
-  });
-  it('Need Drain: a short good is shared out, so a drained week with a thin stock lowers the need\'s score', () => {
-    const thin = feed(null, 0.02), drained = feed('need.food.drain', 0.02); // E-0368: thin against the X a merc draws (D-0927)
-    expect(drained.food).toBeLessThan(thin.food);
-  });
-  it('Need Met Free: uses no stock, even at zero stock, and scores like a fully stocked week', () => {
-    const full = feed(null, 100), free = feed('need.food.free', 0), freeFull = feed('need.food.free', 100);
-    expect(free.used).toBe(0);
-    expect(freeFull.used).toBe(0);
-    expect(free.s.stock.vegetables ?? 0).toBe(0);
-    expect(free.food).toBeGreaterThan(0);
-    expect(free.food).toBeCloseTo(full.food);
-  });
-  it('Need Met Free switches every owned item ON for the week: a toggle the player left off still counts', () => {
-    const s0 = newGame({ seed: 3 });
-    s0.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 5);
-    const mh0 = s0.base.buildings['Mess Hall']!;
-    mh0.nodes['t2'] = 1; mh0.nodes['toggle:Mushrooms'] = 1; mh0.tier = 2; mh0.toggles['toggle:Mushrooms'] = false; // owned, but left off
-    mh0.jobs[0]!.workers = [s0.roster.mercs[0]!.id];
-    s0.stock.vegetables = 100; s0.stock.mushrooms = 100;
-    const score = (event?: string): { food: number; mushrooms: number } => {
-      const s = copy(s0);
+  it('Need Drain draws x2 and Need Met Free uses no stock (the conditions read by the baskets)', () => {
+    const feed = (event: string | null, vegetables = 100): number => {
+      const s = newGame({ seed: 3 });
+      s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 5);
+      s.base.buildings['Mess Hall']!.jobs[0]!.workers = [s.roster.mercs[0]!.id];
+      s.stock.vegetables = vegetables; s.stock.mushrooms = vegetables;
       if (event) force(s, event);
       const ev: GameEvent[] = [];
-      runHomeWork(s, [], ev); const meat0 = s.stock.mushrooms!; consumeNeeds(s, ev); setMorale(s, ev);
-      return { food: s.roster.mercs[1]!.needs.Food ?? 0, mushrooms: meat0 - s.stock.mushrooms! };
+      runHomeWork(s, [], ev);
+      const food = (): number => (s.stock.vegetables ?? 0) + (s.stock.mushrooms ?? 0), before = food();
+      consumeNeeds(s, ev); setMorale(s, ev);
+      return before - food();
     };
-    const off = score(), free = score('need.food.free');
-    expect(off.mushrooms).toBe(0);
-    expect(free.mushrooms).toBe(0); // no stock used, even by the switched-on item
-    expect(free.food).toBeGreaterThan(off.food); // the Mushrooms item counts
+    const base = feed(null);
+    expect(base).toBeGreaterThan(0);
+    expect(feed('need.food.drain')).toBeCloseTo(base * P.events.drainMult);
+    expect(feed('need.drink.drain')).toBeCloseTo(base);
+    expect(feed('need.food.free', 0)).toBe(0);
   });
-  it('Need Met Free expires with the week: the next deal replaces it and the player\'s own toggles are back', () => {
-    const s = mid(2, 12);
-    force(s, 'need.food.free');
-    s.week = 13;
-    drawEvents(s, []);
-    expect(s.events.active.some(a => a.id === 'need.food.free' && a.week !== 13)).toBe(false); // gone unless the new deal drew it again
-    expect(feed(null).used).toBeGreaterThan(0); // a plain week draws again
-    // and through the weekly path: the free week's event is not in force once the next week begins
-    let g = newGame({ seed: 6 }), guard = 0;
-    while (g.week < 8 && guard++ < 4000) g = step(g, autoPick(g, choices(g))!.cmd).state;
-    const w = g.week;
-    expect(g.events.active.every(a => a.week === w)).toBe(true);
-  });
-  it('a need whose building is not built never gets the free or drain event', () => {
-    const s = newGame({ seed: 1 });
-    for (let i = 0; i < 200; i++) {
-      s.rng = seedRng(i + 1);
-      for (const good of [false, true]) { const e = pickEvent(s, good, new Set(), false)!; expect(['drain', 'free']).not.toContain(e.effect.kind); }
-    }
+  it('output: ±10 / ±50 / ±100% of the goods; the work itself (labour) is exempt', () => {
+    const yard = (event?: string): { made: number; out: number } => {
+      const s = newGame({ seed: 3 });
+      s.base.buildings['Work Yard']!.jobs[0]!.workers = [s.roster.mercs[1]!.id];
+      if (event) force(s, event);
+      const lines = runHomeWork(s, [], []);
+      return { made: lines.reduce((a, l) => a + (l.made.wood ?? 0), 0), out: s.base.output['Work Yard']! };
+    };
+    const base = yard();
+    expect(yard('out.work yard.down.mild').made).toBeCloseTo(base.made * 0.9);
+    expect(yard('out.work yard.down.strong').made).toBeCloseTo(base.made * 0.5);
+    expect(yard('out.work yard.down.huge').made).toBe(0);
+    expect(yard('out.work yard.up.huge').made).toBeCloseTo(base.made * 2);
+    expect(yard('out.work yard.down.strong').out).toBeCloseTo(base.out);
   });
 });
 
-describe('D-0406: Free Stuff', () => {
-  it.skip('Wandering Sellsword: a free recruit Stranger is in the pool only with a free room', () => {
-    const s = mid(1, 20);
-    const kinds = (x: GameState): Set<string> => { const k = new Set<string>(); for (let i = 0; i < 400; i++) { const t = copy(x); t.rng = seedRng(i + 1); k.add(pickEvent(t, true, new Set(), false)!.effect.kind); } return k; };
-    expect(kinds(s).has('freeRecruit')).toBe(true);
-    s.roster.mercs = [...s.roster.mercs, ...Array.from({ length: 4 }, (_, k) => ({ ...s.roster.mercs[0]!, id: `x${k}` }))]; // a full dormitory
-    expect(kinds(s).has('freeRecruit')).toBe(false);
+describe('D-1126: the quest conditions (all quests, and a region\'s by biome group)', () => {
+  const at = (biome: string): string => (LOCATIONS as (typeof LOCATIONS[number] & { biome?: string })[]).find(l => l.biome === biome)!.dir;
+  const card = (biome: string) => ({ place: { dir: at(biome) } } as Pick<Quest, 'place'>);
+  it('a regional danger hits only its region\'s quests: foes and rewards +25%; a boon gold +25%; Blood Moon every quest', () => {
+    const s = force(newGame({ seed: 8 }), 'region.north.bad', 'region.dry.good');
+    expect(questStamp(s, card('tundra'))).toEqual({ foeMult: 1.25, rewardMult: 1.25, conds: ['Blizzard'] });
+    expect(questStamp(s, card('taiga'))).toEqual({ foeMult: 1.25, rewardMult: 1.25, conds: ['Blizzard'] });
+    expect(questStamp(s, card('desert'))).toEqual({ goldMult: 1.25, conds: ['Caravan Season'] });
+    expect(questStamp(s, card('forest'))).toEqual({});
+    force(s, 'danger.moon', 'region.north.bad');
+    expect(questStamp(s, card('tundra'))).toEqual({ foeMult: 1.65, rewardMult: 1.65, conds: ['Blood Moon', 'Blizzard'] });
+    expect(questStamp(s, card('marsh'))).toEqual({ foeMult: 1.4, rewardMult: 1.4, conds: ['Blood Moon'] });
   });
-  it.skip('the one-shot gifts arrive when dealt: a recruit ticket, a goods bundle, an Unknown, the Caravan\'s extra recruit', () => {
-    const deal = (id: string): { s: GameState; note?: string } => {
-      const s = mid(1, 20);
-      // narrow the pool to the one event by cooling every other good event down to nothing
-      const old = EVENTS.filter(e => e.good && e.id !== id).map(e => ({ week: 19, id: e.id, target: e.target, good: true }));
-      s.events.past = old;
-      const keep = clone(P.events);
-      try {
-        P.events.targetRepeatWeeks = 4;
-        P.events.firstGoodWeek = 20;
-        drawEvents(s, []);
-      } finally { Object.assign(P.events, keep); }
-      return { s, note: s.events.active[0]?.note };
-    };
-    for (const id of ['free.recruit', 'free.goods', 'free.unknown', 'inn.caravan']) {
-      const { s, note } = deal(id);
-      expect(s.events.active.map(a => a.id), id).toEqual([id]);
-      expect(note, id).toBeTruthy();
-      if (id === 'free.goods') expect(Object.values(s.stock).reduce((a, b) => a + b, 0)).toBeGreaterThan(Object.values(mid(1, 20).stock).reduce((a, b) => a + b, 0));
-      else expect(s.roster.tickets.length, id).toBe(1);
-      if (id !== 'free.goods') expect(s.tally.unknown).toBe(1);
+  it('on the board: every card of the region carries it (foes +25%, a bigger reward), every other card none', () => {
+    let seen = 0;
+    for (let seed = 1; seed <= 40; seed++) {
+      const s = newGame({ seed }); openHard(s);
+      const plain = makeBoard(copy(s)), hit = makeBoard(force(s, 'region.woods.bad'));
+      hit.forEach((q, i) => {
+        const biome = (LOCATIONS as (typeof LOCATIONS[number] & { biome?: string })[]).find(l => l.dir === q.place.dir)!.biome!;
+        const inWoods = ['forest', 'jungle'].includes(biome);
+        expect(q.foeMult, `seed ${seed} ${biome}`).toBe(inWoods ? 1.25 : undefined);
+        if (inWoods) { seen++; const f = q.nodes.findIndex(n => n.kind === 'fight'); expect(makeFoes(q, f)[0]!.hp).toBeGreaterThan(makeFoes(plain[i]!, f)[0]!.hp); }
+      });
     }
-    expect(deal('free.recruit').s.roster.tickets[0]!.kind).toBe('recruit');
+    expect(seen).toBeGreaterThan(3);
   });
-});
-
-describe('D-0406: Quest Danger and Quest Boon', () => {
-  const board = (event?: string, hard = false): GameState => { const s = newGame({ seed: 8 }); if (hard) openHard(s); if (event) force(s, event); s.quest.board = makeBoard(s); return s; };
-  const hp = (q: GameState['quest']['board'][number]): number => makeFoes(q, q.nodes.findIndex(n => n.kind === 'fight')).reduce((a, f) => a + f.hp, 0);
-  it('Foul Weather: foes +25% on every card, the odds read it', () => {
-    const base = board(), foul = board('danger.foul');
-    base.quest.board.forEach((q, i) => {
-      const f = foul.quest.board[i]!;
-      expect(f.foeMult).toBeCloseTo(1.25);
-      expect(hp(f) / hp(q)).toBeCloseTo(1.25, 1);
-      const a = makeFoes(q, q.nodes.findIndex(n => n.kind === 'fight')), b = makeFoes(f, q.nodes.findIndex(n => n.kind === 'fight'));
-      expect(b[0]!.hit / a[0]!.hit).toBeCloseTo(1.25, 0); // a hit rounds to a tenth: at Lv 1 the ratio reads 1.33
-    });
-  });
-  it('Blood Moon: foes +40% and one extra foe a fight, each as strong as before', () => {
-    // D-1102 point 7: an easy quest's one fight is its boss, so the plain fight is read on the medium and hard cards (the Hard quests upgrade on)
-    const base = board(undefined, true), moon = board('danger.moon', true);
-    let read = 0;
-    base.quest.board.forEach((q, i) => {
-      const m = moon.quest.board[i]!, at = q.nodes.findIndex(n => n.kind === 'fight' && !n.boss);
-      if (at < 0) return;
-      read++;
-      const a = makeFoes(q, at), b = makeFoes(m, at), sum = (xs: typeof a) => xs.reduce((t, f) => t + f.hp, 0);
-      expect(b).toHaveLength(a.length + 1);
-      const plain = (xs: typeof a) => xs.filter(f => !f.boss);
-      expect(sum(b) / (1.4 * (sum(a) + (a.find(f => f.ver !== 'boss' && f.ver !== 'elite') ?? a[0]!).hp))).toBeCloseTo(1, 1); // E-0387: the extra foe a copy of the line's first plain foe (fight/index.ts makeFoes: the first foe when all are elite)
-      expect(plain(b)[0]!.hp / plain(a)[0]!.hp).toBeCloseTo(1.4, 1); // per foe: the +40%
-    });
-    expect(read).toBe(4); // the easy (E-0387: its one fight elite-led, no boss), medium, medium and hard cards
-  });
-  it('Dread Fog: the squad starts a quest at half HP (the odds read it)', () => {
+  it('Dread Fog: the squad starts a quest at half HP', () => {
     let s = force(newGame({ seed: 8 }), 'danger.fog');
     expect(startHpShare(s)).toBe(0.5);
-    s = step(s, choices(s).find(c => c.id === 'q1')!.cmd).state;
-    s = step(s, choices(s).find(c => c.id === 'fill')!.cmd).state;
-    s = step(s, choices(s).find(c => c.id === 'ok')!.cmd).state;
-    s = step(s, choices(s).find(c => c.id === 'end')!.cmd).state;
-    const run = s.quest.run!;
-    for (const id of run.squad) {
-      const m = s.roster.mercs.find(x => x.id === id)!;
-      expect(run.hp[id]).toBe(Math.round(m.hp * 0.5));
-    }
-    expect(startHpShare(force(newGame({ seed: 8 }), 'danger.foul'))).toBe(1);
-  });
-  it('Favourable Omens: quest gold +25% on the card and in the pay; Hero\'s Welcome: foes −15%', () => {
-    const base = board(), omens = board('boon.omens'), hero = board('boon.hero');
-    base.quest.board.forEach((q, i) => {
-      expect(questGold(omens.quest.board[i]!)).toBe(Math.round(questGold(q) * 1.25));
-      expect(omens.quest.board[i]!.foeMult).toBeUndefined();
-      expect(hp(hero.quest.board[i]!) / hp(q)).toBeCloseTo(0.85, 1);
-    });
-    expect(omens.quest.board[0]!.goldMult).toBeCloseTo(1.25);
-    // banked: a won run pays 1.25 × its gold (the squad's own factor on top)
-    const pay = (s: GameState): number => {
-      const g0 = s.gold;
-      s.quest.run = { quest: s.quest.board[0]!, squad: [], at: 0, hp: {}, banked: { gold: 100, goods: {}, tickets: [] }, fightsWon: 1, injuries: {}, skillUse: {}, log: [], result: 'win', paid: null };
-      bankRun(s, []);
-      return s.gold - g0;
-    };
-    expect(pay(base)).toBe(100);
-    expect(pay(omens)).toBe(125);
-  });
-  it('the danger is stamped on the board only, so the next week\'s board is clean', () => {
-    let s = force(newGame({ seed: 8 }), 'danger.moon');
-    expect(makeBoard(s).every(q => q.foeExtra === 1)).toBe(true);
-    s.events.active = [];
-    expect(makeBoard(s).every(q => q.foeExtra === undefined && q.foeMult === undefined)).toBe(true);
-    void s;
+    for (const id of ['q1', 'fill', 'ok', 'end']) s = step(s, choices(s).find(c => c.id === id)!.cmd).state;
+    for (const id of s.quest.run!.squad) expect(s.quest.run!.hp[id]).toBe(Math.round(s.roster.mercs.find(x => x.id === id)!.hp * 0.5));
   });
 });
 
-describe('D-0406: Market and Inn events', () => {
-  const withMarket = (): GameState => { const s = mid(1, 20); s.base.output.Market = 3; s.base.output.Inn = 3; return s; };
-  it('Washed-Out Road: the stall halves (D-1122: the Market deals no premium Unknowns any more)', () => {
-    const s = withMarket(), base = copy(s), road = force(copy(s), 'market.washed');
-    nextWeekQuest(base, []); nextWeekQuest(road, []);
-    expect(road.quest.market.some(w => w.premium)).toBe(false);
-    expect(road.quest.market.length).toBeLessThan(base.quest.market.length * 0.55);
-    expect(road.quest.market.length).toBeGreaterThan(base.quest.market.length * 0.3);
+describe('D-1126: postEvent, the one door (routed posters)', () => {
+  it('a relationship notice goes to the next paper\'s In the company; a lane gift is news; a relation event\'s forecast a headline, Abroad', () => {
+    const s = newGame({ seed: 7 }), [a, b] = s.roster.mercs as [Merc, Merc];
+    postRelationshipNotice(s, 'friend', [a.id, b.id], 'a good time at the base');
+    const rel: RelationEvent = { id: 'rel1', a: 'woods', b: 'horde', kind: 'military', stance: 'conflict', announced: 1, starts: 5, ends: 13 };
+    postRelation(s, rel, 'forecast', []);
+    postEvent(s, { id: 'faction.gift.pull', poster: 'factions', class: 'news', star: 1, title: 'A gift from Elven Woods', line: 'Elven Woods sends a gift (favour 40): 90 wood (Common) + 8 gold.' });
+    expect(s.events.log!.map(e => [e.poster, e.class, e.star, e.paper])).toEqual([['relations', 'notice', 2, 2], ['factions', 'headline', 3, 2], ['factions', 'news', 1, 2]]);
+    s.week = 2;
+    const p = paperView(s);
+    expect(p.company).toEqual([`★★ ${a.name} and ${b.name} became friends (a good time at the base).`]);
+    expect(p.front.map(f => f.title)).toEqual(['War between Elven Woods and Orc Horde']);
+    expect(p.abroad[0]).toBe('Elven Woods and Orc Horde are heading for a war; it starts in week 5 and lasts to week 13. Both sides will bring combat quests.');
+    expect(p.news.map(n => n.title)).toEqual(['A gift from Elven Woods']);
+    expect(s.chronicle!.filter(e => e.kind === 'event').map(e => e.about?.name)).toEqual(['War between Elven Woods and Orc Horde', 'A gift from Elven Woods']); // the notice's memory is its tie
   });
-  it('Travelling Merchant: a stall with no Market built, every ware buyable', () => {
-    const s = newGame({ seed: 4 });
-    const none = copy(s); nextWeekQuest(none, []);
-    expect(none.quest.market).toEqual([]);
-    const m = force(copy(s), 'market.merchant'); nextWeekQuest(m, []);
-    expect(m.quest.market.length).toBeGreaterThan(5);
-    expect(m.quest.market.every(w => !w.needsTrader && !w.small)).toBe(true);
-    expect(m.quest.market.some(w => w.premium)).toBe(false); // D-1122: no premium Unknowns
+});
+
+describe('D-1126: the week\'s paper and the calendar', () => {
+  /** Seed 7 at week 8: Shaft Collapse drawn for week 9 (rumoured at week 8), Blizzard for week 10, a war forecast; the Mine staffed. */
+  const paperWeek = (): GameState => {
+    const s = newGame({ seed: 7 });
+    s.base.buildings.Mine = makeBuilding('Mine', 10);
+    s.base.buildings.Mine.jobs[0]!.workers = [s.roster.mercs[1]!.id];
+    s.base.output.Mine = 2;
+    s.stock.coal = 12;
+    s.week = 7;
+    s.events.drawn = 10;
+    s.events.ahead = [{ week: 9, id: 'out.mine.down.strong', target: 'building:Mine', good: false }, { week: 10, id: 'region.north.bad', target: 'region:north', good: false }, { week: 10, id: 'free.goods', target: 'free:goods', good: true }];
+    s.factions = { lanes: {}, blueprints: [], searches: [], relations: [{ id: 'rel5', a: 'woods', b: 'horde', kind: 'military', stance: 'conflict', announced: 5, starts: 9, ends: 18 }] };
+    s.week = 8; drawEvents(s, []);
+    s.week = 9; drawEvents(s, []);
+    return s;
+  };
+  it('the paper\'s sections at a seed (week 9: the headline with a merc\'s comment, this week with its answer, coming up, abroad)', () => {
+    const s = paperWeek(), lines = paperLines(s), m = s.roster.mercs[1]!.name;
+    expect(lines).toEqual([
+      "THE WEEK'S PAPER · Year 1, Winter, week 1 (week 9)",
+      '',
+      'FRONT PAGE',
+      '  [BAD] Shaft Collapse ★★: The Mine is in real trouble this week: half of what it would make is gone.',
+      `    ${m}: "The Mine will be slow this week. We can buy what we're short of."`,
+      '  [BAD] Winter Comes ★★: The first snow falls. The fields, the pastures and the woods give no food until spring.',
+      `    ${paperView(s).front[1]!.comment!.name}: "Winter's here. I hope we stored enough food."`,
+      '',
+      'THIS WEEK (the conditions in force)',
+      '  + War: +0.5 of the two factions\' work a week (combat quests) (10 weeks left; from War between Elven Woods and Orc Horde)',
+      '      Their quests and requests come more often (see the board, the Contracts Office and Factions).',
+      '  - Shaft Collapse: Mine goods −50% (this week; from Shaft Collapse)',
+      `      Your Mine is staffed by ${m}; stock 12 coal.`,
+      '  - Winter: Farm, Pasture, Hunter\'s Lodge: food goods −100%; the Market\'s food ×2 (3 weeks left; from Winter Comes)',
+      paperView(s).thisWeek[2]!.answer.replace(/^/, '      '),
+      '',
+      'COMING UP (the next 6 weeks)',
+      '  Y1 Winter 2 (next week): Blizzard: quests in the north (tundra, taiga): foes +25%, rewards +25%, 1 week',
+      "  Y2 Spring 1 (in 3 weeks): Spring Returns: Winter's condition ends",
+      '  Y2 Spring 1 (in 3 weeks): The New Year: Year 2 begins; Year 1 in review',
+      '',
+      'ABROAD',
+      '  Running: War: Elven Woods and Orc Horde, weeks 9-18, 10 left. Both sides bring combat quests; a side\'s quest pays its faction 15% of a quest\'s budget (45% with a weird mod) as free favour and costs the other side 10% of a quest\'s budget (30% with a weird mod).',
+      '',
+      'IN THE COMPANY',
+      '  Nothing new.',
+    ]);
+    expect(eventBanner(s).map(b => [b.tag, b.title, b.chips.map(c => c.text).join(' ')])).toEqual([['BAD', 'Shaft Collapse', 'Mine −50% 1 wk'], ['BAD', 'Winter Comes', 'Food −100% 3 wk']]);
+    expect(s.events.log!.find(e => e.id === 'rumour' && e.paper === 8)!.line).toBe('Word is, next week: Shaft Collapse (Mine goods −50%, 1 week).');
   });
-  it('Quiet Road: the staffed Inn brings no Stranger; without it one comes', () => {
-    const s = withMarket();
-    const base = copy(s), quiet = force(copy(s), 'inn.quiet');
-    const t0 = base.roster.tickets.length;
-    nextWeekQuest(base, []); nextWeekQuest(quiet, []);
-    expect(base.roster.tickets.length - t0).toBe(P.quest.innRecruits);
-    expect(quiet.roster.tickets.length).toBe(t0);
-  });
-  it('the Market events need a Market; Quiet Road needs a staffed Inn', () => {
+  it('the calendar date strings: Year 1, Spring, week 2 at the start; 12-week years, four seasons of 3', () => {
     const s = newGame({ seed: 1 });
-    for (let i = 0; i < 300; i++) { s.rng = seedRng(i + 1); for (const good of [false, true]) expect(['washedRoad', 'quietRoad']).not.toContain(pickEvent(s, good, new Set(), false)!.effect.kind); }
-    // restockMarket is unchanged by an event on its own (the hook filters it in nextWeekQuest)
-    expect(restockMarket(mid(1, 20)).length).toBeGreaterThan(0);
+    expect([1, 2, 3, 8, 9, 11, 12, 35, 36].map(w => dateShort(s, w))).toEqual(['Y1 Spring 2', 'Y1 Spring 3', 'Y1 Summer 1', 'Y1 Autumn 3', 'Y1 Winter 1', 'Y1 Winter 3', 'Y2 Spring 1', 'Y3 Winter 3', 'Y4 Spring 1']);
+    expect(dateText(s, 1)).toBe('Year 1, Spring, week 2');
+    expect(dateText(s, 23)).toBe('Year 2, Winter, week 3');
   });
-});
-
-describe('D-0406: the banner (text UI and GUI read the same lines)', () => {
-  it('every event makes a banner: title, flavour, plain-number effect lines; no advice lines (D-0597)', () => {
-    const s = mid(2, 40);
-    s.quest.market = [];
-    for (const e of EVENTS) {
-      force(s, e.id);
-      s.events.active[0]!.note = e.id.startsWith('free') || e.id === 'inn.caravan' ? 'a note' : undefined;
-      const [b] = eventBanner(s);
-      expect(b, e.id).toBeDefined();
-      expect(b!.title).toBe(e.title);
-      expect(b!.tag).toBe(e.good ? 'GOOD' : 'BAD');
-      expect(b!.flavor.length).toBeGreaterThan(10);
-      expect(b!.effects.length, e.id).toBeGreaterThan(0);
-      expect('answer' in b!, e.id).toBe(false); // D-0597: no advice lines
-    }
+  it('the calendar view: 12 lines for the year, past weeks with their headline from the chronicle, the announced ahead, long spans', () => {
+    const s = paperWeek(), lines = calendarLines(s);
+    expect(lines).toHaveLength(13);
+    expect(lines[0]).toBe('CALENDAR · Year 1 (Year 1, Winter, week 1, week 9) · next threat: Blizzard next week');
+    expect(lines[1]).toBe('  Y1 Spring 1    (before the game)');
+    expect(lines[10]).toBe('> Y1 Winter 1    week  9           headline: Shaft Collapse · War (weeks 9-18) · Winter (weeks 9-11)');
+    expect(lines[11]).toBe('  Y1 Winter 2    week 10           coming: Blizzard: quests in the north (tundra, taiga): foes +25%, rewards +25%, 1 week · War (weeks 9-18) · Winter (weeks 9-11)');
+    s.week = 11; s.chronicle!.push({ week: 9, kind: 'event', people: [], about: { ref: 'out.mine.down.strong', name: 'Shaft Collapse', star: 2 }, rarity: 2 });
+    expect(yearView(s).cells.find(c => c.week === 9)!.headline).toBe('Shaft Collapse');
   });
-  it('every event gives icon chips (a signed number each), toned by the event, with no decision id and no WP; the text lines are unchanged', () => {
-    const s = mid(2, 40);
-    for (const e of EVENTS) {
-      force(s, e.id);
-      const [b] = eventBanner(s);
-      expect(b!.chips.length, e.id).toBeGreaterThan(0);
-      for (const c of b!.chips) {
-        expect(c.icon.length, e.id).toBeGreaterThan(0);
-        expect(c.text.length, e.id).toBeGreaterThan(0);
-        expect(c.text, e.id).not.toMatch(/D-\d{4}|\bWP\b/);
-        expect(c.icon, e.id).not.toMatch(/D-\d{4}|\bWP\b/);
-        expect(c.tone, e.id).toBe(e.good ? 'good' : 'bad');
-      }
-      expect(bannerLines(s).join('\n')).not.toMatch(/📅/); // the CLI keeps its words
-    }
-    const chips = (id: string, note?: string): string[] => { force(s, id); if (note) s.events.active[0]!.note = note; return eventBanner(s)[0]!.chips.map(c => `${c.icon} ${c.text}`); };
-    expect(chips('danger.foul')).toEqual(['⚔️ Foes +25%', '📅 1 wk']);
-    expect(chips('out.farm.up.mild')[0]).toMatch(/^\S+ Farm \+10%$/);
-    expect(chips('out.farm.down.strong')[0]).toMatch(/ Farm −50%$/);
-    expect(chips('need.drink.drain')[0]).toBe('🍺 ×2 use');
-    expect(chips('boon.omens')[0]).toBe('🪙 Quest gold +25%');
-    expect(chips('boon.hero')[0]).toBe('⚔️ Foes −15%');
-    expect(chips('free.goods', '12 wood added to the stock.')).toEqual(['🪵 +12 wood']);
-  });
-  it('the numbers in the lines are the params', () => {
-    const s = mid(2, 40);
-    const line = (id: string): string => bannerLines(force(s, id)).join('\n');
-    expect(line('out.farm.down.strong')).toMatch(/Farm goods output −50% this week/);
-    expect(line('out.farm.up.mild')).toMatch(/Farm goods output \+10% this week/);
-    expect(line('need.drink.drain')).toMatch(/Drink: every unit draws ×2/);
-    expect(line('danger.moon')).toMatch(/\+40% stronger and 1 extra foe/);
-    expect(line('boon.omens')).toMatch(/gold \+25%/);
-    expect(line('danger.fog')).toMatch(/50% of its HP/);
-    expect(line('out.farm.down.mild')).not.toMatch(/Answer:|Use it:/); // D-0597: no advice lines
-  });
-  it('the text UI shows the banner on the board and the base, the events on the report; none when none is in force', () => {
-    const text = (g: GameState): string => renderScreen(g, choices(g));
-    // the first seed whose auto-played week 3 holds exactly one event, a good one (the dice move with every balance pass: E-0376)
-    let s = newGame({ seed: 1 });
-    for (let seed = 1; seed <= 40; seed++) {
-      let x = newGame({ seed }), guard = 0;
-      if (seed === 1) expect(text(x)).not.toMatch(/\[GOOD\]|\[BAD\]/);
-      while (x.week < 3 && guard++ < 3000) x = step(x, autoPick(x, choices(x))!.cmd).state;
-      if (x.events.active.length === 1 && /\[GOOD\] /.test(text(x))) { s = x; break; }
-    }
-    expect(s.events.active).toHaveLength(1);
-    expect(text(s)).toMatch(/\[GOOD\] /); // week 3 board
-    s = step(s, choices(s).find(c => c.id === 'skip')!.cmd).state;
-    expect(s.screen.name).toBe('base');
-    expect(text(s)).toMatch(/\[GOOD\] /);
-    s = step(s, choices(s).find(c => c.id === 'end')!.cmd).state;
-    expect(text(s)).toContain('Events this week: ');
+  it('the New Year: the year\'s first paper leads with "Year N in review" (the year\'s rarest memories)', () => {
+    const s = paperWeek();
+    s.week = 10; drawEvents(s, []); s.week = 11; drawEvents(s, []); s.week = 12; drawEvents(s, []);
+    const p = paperView(s);
+    expect(p.date).toBe('Year 2, Spring, week 1');
+    expect(p.review!.year).toBe(1);
+    expect(p.review!.lines[0]).toMatch(/joined the company: a [\d½]+★/);
+    expect(paperLines(s).slice(0, 4)).toEqual(["THE WEEK'S PAPER · Year 2, Spring, week 1 (week 12)", '', 'YEAR 1 IN REVIEW', `  ${p.review!.lines[0]}`]);
+    expect(p.news.map(n => n.title)).toEqual(['Spring Returns']);
   });
 });

@@ -1,9 +1,11 @@
-// D-0603 key events (events.md "Key events"): once a game, the week after the milestone (the building first stands), on top of
-// the week's draw.
+// D-0603 key events (the milestones; events.md "Key events"; D-1126, the Event list's milestones, D-1103 points 478-479: Market Day cut,
+// The Embassy Opens added): once a game, the week after the milestone (the building first stands), on top of the week's draw; each a
+// 3★ headline posted through postEvent.
 import { describe, expect, it } from 'vitest';
 import { P, bannerLines, choices, eventBanner, newGame } from '../src/engine';
 import { makeBuilding } from '../src/engine/base';
-import { EVENT_BY_ID, KEY_EVENTS, merchantStall } from '../src/engine/events';
+import { EVENT_BY_ID, KEY_EVENTS } from '../src/engine/events';
+import { favour } from '../src/engine/factions';
 import { resolveWeek, startNextWeek } from '../src/engine/week';
 import { renderScreen } from '../src/cli/screen';
 import type { GameEvent, GameState } from '../src/engine/types';
@@ -19,10 +21,10 @@ const keysIn = (s: GameState): string[] => s.events.active.map(a => a.id).filter
 const text = (s: GameState): string => renderScreen(s, choices(s));
 const ordinary = (s: GameState): string[] => s.events.active.map(a => a.id).filter(id => !id.startsWith('key.'));
 
-describe('D-0603: key events', () => {
-  it('the table: each row has a milestone and is never in the weekly draw', () => {
-    expect(KEY_EVENTS.map(k => k.id)).toEqual(['key.inn', 'key.market', 'key.warehouse']); // D-0970: the Warehouse's
-    for (const k of KEY_EVENTS) expect(EVENT_BY_ID[k.id]).toBe(k);
+describe('D-0603, D-1126: the milestones', () => {
+  it('the table: each row has a milestone, is a 3★ headline and is never in the weekly draw', () => {
+    expect(KEY_EVENTS.map(k => k.id)).toEqual(['key.inn', 'key.warehouse', 'key.embassy']); // D-0970: the Warehouse's; point 479: Market Day cut; point 478: the Embassy's
+    for (const k of KEY_EVENTS) { expect(EVENT_BY_ID[k.id]).toBe(k); expect([k.star, k.class]).toEqual([3, 'headline']); }
   });
 
   it('the Inn: the week after it first stands two free recruit Strangers arrive, once; never again (rebuilt, later weeks)', () => {
@@ -39,10 +41,11 @@ describe('D-0603: key events', () => {
     expect(s.events.active.find(a => a.id === 'key.inn')!.note).toMatch(/^2 free recruits: .+; .+ \(see Unknowns\)\.$/);
     expect(s.events.keysDone).toContain('key.inn');
     expect(ev.some(e => e.t === 'event' && e.event === 'key.inn')).toBe(true);
-    // the banner, the text UI and the report show it like a drawn event
+    // the popup, the text UI, the paper and the report show it like a drawn event
     expect(eventBanner(s).find(b => b.id === 'key.inn')!.chips[0]!.text).toBe('+2 recruits');
     expect(bannerLines(s).some(l => l.startsWith('[GOOD] The Inn Opens:'))).toBe(true);
     expect(text(s)).toContain('The Inn Opens');
+    expect(s.chronicle!.some(e => e.kind === 'event' && e.about?.ref === 'key.inn' && e.rarity === 4)).toBe(true); // its memory: 3★ is Rare (D-1121 starTier)
     resolveWeek(s, [], []);
     expect(s.report!.events).toContain('The Inn Opens');
     // never again: later weeks, or the Inn torn down and built again
@@ -53,29 +56,31 @@ describe('D-0603: key events', () => {
     for (let i = 0; i < 4; i++) { nextWeek(s); expect(keysIn(s)).toEqual([]); }
   });
 
-  it('the Market: the week after it first stands a merchant\'s stall stands for the week, once', () => {
-    const s = newGame({ seed: 5 });
-    s.week = 10;
-    s.base.buildings.Market = makeBuilding('Market', 20);
+  it('the Embassy: +10 favour with the faction of the race most of the mercs are (seed 3: two easterners and an elf: the Eastern Empire)', () => {
+    const s = newGame({ seed: 3 });
+    expect(s.roster.mercs.map(m => m.traits.find(t => t.kind === 'race')!.name).sort()).toEqual(['easterner', 'easterner', 'elf']);
+    s.week = 12;
+    s.base.buildings.Embassy = makeBuilding('Embassy', 20);
     nextWeek(s);
-    expect(keysIn(s)).toEqual(['key.market']);
-    expect(merchantStall(s)).toBe(true);
-    expect(s.quest.market.every(w => !w.needsTrader)).toBe(true); // it sells without a Trader this week
-    expect(ordinary(s)).not.toContain('market.washed'); // the week's draw stays off the Market's target that week
+    expect(keysIn(s)).toEqual(['key.embassy']);
+    expect(favour(s, 'empire')).toBe(P.events.embassyFavour);
+    expect(favour(s, 'woods')).toBe(0);
+    expect(s.events.active.find(a => a.id === 'key.embassy')!.note).toBe('Eastern Empire favour +10 (The Embassy Opens): 0 → 10.');
     nextWeek(s);
     expect(keysIn(s)).toEqual([]);
   });
 
-  it('a week with a key event still has its ordinary draw (week 3\'s scripted good event)', () => {
+  it('a week with a milestone still has its ordinary draw (week 3\'s scripted good event), never on the milestone\'s target', () => {
     const s = newGame({ seed: 2 });
     s.week = 2;
     s.base.buildings.Inn = makeBuilding('Inn', 20);
-    s.base.buildings.Market = makeBuilding('Market', 21);
+    s.base.buildings.Warehouse = makeBuilding('Warehouse', 21);
     nextWeek(s);
     expect(s.week).toBe(P.events.firstGoodWeek);
-    expect(keysIn(s).sort()).toEqual(['key.inn', 'key.market']);
+    expect(keysIn(s).sort()).toEqual(['key.inn', 'key.warehouse']);
     expect(ordinary(s)).toHaveLength(1);
     expect(EVENT_BY_ID[ordinary(s)[0]!]!.good).toBe(true);
+    expect(EVENT_BY_ID[ordinary(s)[0]!]!.target).not.toBe('free:recruit');
   });
 
   it('an old save without keysDone, the Inn already standing: it fires at the next week start, once', () => {

@@ -1,6 +1,5 @@
-// D-0406: the event effects as the player sees them on both UIs (the engine tests alone let the GUI Market hide the Merchant's
-// stall unnoticed): the Travelling Merchant's stall with no Market built, its wording with a Market and no Trader, and a need
-// met free on the Needs screens and in the NOT SERVED warning. The GUI screens render to static markup (no DOM needed).
+// D-0406, D-1126: the conditions as the player sees them on both UIs: Market Closed on the Market screens, and a need met free on
+// the Needs screens and in the NOT SERVED warning. The GUI screens render to static markup (no DOM needed).
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
@@ -20,52 +19,29 @@ const gui = (C: typeof Market, s: GameState): string => {
 };
 const onScreen = (s: GameState, name: ScreenName): GameState => { const t = clone(s); t.screen = { name, from: 'base' }; return t; };
 
-describe('D-0406: the Travelling Merchant on both UIs', () => {
-  const merchantWeek = (market: boolean, trader: boolean): GameState => {
+describe('D-1126: Market Closed on both UIs (D-1103 point 478: was Washed-Out Road; the Travelling Merchant is cut)', () => {
+  const week = (closed: boolean): GameState => {
     const s = newGame({ seed: 4 });
-    s.gold = 1000; // the wares affordable whatever the opening's gold (D-1045 moved it)
-    if (market) s.base.buildings.Market = makeBuilding('Market', 3);
-    void trader; // D-1122: the Market has no Trader any more
-    force(s, 'market.merchant'); nextWeekQuest(s, []);
+    s.gold = 1000;
+    s.base.buildings.Market = makeBuilding('Market', 3);
+    if (closed) force(s, 'market.closed');
+    nextWeekQuest(s, []);
     return onScreen(s, 'market');
   };
-  it('no Market built: the GUI shows the stall and a Buy button per ware', () => {
-    const s = merchantWeek(false, false);
-    expect(s.base.buildings.Market).toBeUndefined();
-    expect(s.quest.market.length).toBeGreaterThan(5);
-    const html = gui(Market, s);
-    expect(html).toContain('Travelling Merchant');
-    expect(html).toContain('a stall stands this week, Market or not'); // the head chip's tip (D-0493: the stall's sentence is a tip; D-1122: no Trader)
-    expect((html.match(/Buy [^"]* for \d+ gold/g) ?? []).length).toBeGreaterThanOrEqual(1);
-    expect(html).not.toContain('small stock only');
+  it('closed: no stall, no Buy choice; the GUI shows the Closed chip and the text UI says so', () => {
+    const s = week(true);
+    expect(s.quest.market).toEqual([]);
+    expect(choices(s).some(c => c.cmd.t === 'buyWare')).toBe(false);
+    expect(gui(Market, s)).toContain('Market Closed');
+    expect(renderScreen(s, choices(s))).toContain('MARKET CLOSED this week');
   });
-  it('no Market built: the text UI lists the wares and names the Merchant', () => {
-    const s = merchantWeek(false, false), out = renderScreen(s, choices(s));
-    expect(out).toContain("Travelling Merchant's stall");
-    expect(out).toContain('1. ');
-    expect(out).not.toContain('small stock only');
-  });
-  it('a Market with no Trader: neither UI says "small stock only" that week', () => {
-    const s = merchantWeek(true, false);
-    const html = gui(Market, s), out = renderScreen(s, choices(s));
-    expect(html).not.toContain('small stock only');
-    expect(html).not.toContain('Without a Trader only the small stock sells');
-    expect(out).not.toContain('small stock only');
-    expect(out).toContain("Travelling Merchant's stall");
-  });
-  it('without the event the stall\'s own wording (D-1122: no Trader, no locked shelf)', () => {
-    const s = newGame({ seed: 4 });
-    s.base.buildings.Market = makeBuilding('Market', 3);
-    nextWeekQuest(s, []);
-    const t = onScreen(s, 'market');
+  it("open: the stall's own wording (D-1122: no Trader, no locked shelf) and its wares", () => {
+    const t = week(false);
+    expect(t.quest.market.length).toBeGreaterThan(5);
     expect(gui(Market, t)).not.toContain('Needs the Trader');
     expect(renderScreen(t, choices(t))).toContain('An Unknown turns up on the stall some weeks'); // D-0795
-  });
-  it('a ware can be bought with no Market built (the Buy choice exists)', () => {
-    const s = merchantWeek(false, false), buy = choices(s).find(c => c.cmd.t === 'buyWare');
-    expect(buy).toBeTruthy();
-    const r = step(s, buy!.cmd);
-    expect(r.events.some(e => e.t === 'error')).toBe(false);
+    const buy = choices(t).find(c => c.cmd.t === 'buyWare');
+    expect(step(t, buy!.cmd).events.some(e => e.t === 'error')).toBe(false);
   });
 });
 
@@ -90,6 +66,7 @@ describe('D-0406: a need met free on the Needs screens and the warnings', () => 
   it('text Needs says met free and not NOT SERVING', () => {
     const f = force(freeWeek(), 'need.food.free'), out = renderScreen(onScreen(f, 'needs'), choices(f));
     expect(out).toContain('met free by the event');
+    expect(out).toContain('CONDITION: Feast Day (Food met free'); // D-1126: the condition by name (the why)
     expect(out).not.toMatch(/Food · Mess Hall: NOT SERVING/);
   });
   it('NOT SERVED never shows for want of a worker (D-0495), with or without the event that meets the need free', () => {

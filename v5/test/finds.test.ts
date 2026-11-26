@@ -209,8 +209,8 @@ describe('D-0426 item 4: each rare find gets a reveal moment', () => {
     expect(renderScreen(s, [])).toMatch(/Unidentified material.*RARE FIND/);
   });
 
-  it('every Unknown an event gives free (Wandering Sellsword, Mercenary Caravan, free Unknown) gets its moment when rare, and only then (D-0442 item 5)', () => {
-    for (const id of ['free.recruit', 'inn.caravan', 'free.unknown']) {
+  it('every Unknown an event gives free (Wandering Sellsword, Refugees, the Material gift; D-1126) gets its moment when rare, and only then (D-0442 item 5)', () => {
+    for (const id of ['free.recruit', 'free.refugees', 'free.material']) { // D-1126 (a captive's star odds at easy never reach a rare find)
       const d = EVENT_BY_ID[id]!, s = newGame({ seed: 11 });
       let rare = 0;
       for (let i = 0; i < 1000; i++) { // a free recruit is rare about 1 deal in 200: 1000 deals, so no seed's stream misses it by luck
