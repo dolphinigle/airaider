@@ -900,3 +900,16 @@ So:
 - **Statuses touch chemistry:** kin +1 and ex-lovers or ex-spouses −2 (the designer's); lovers and spouses +1 (Claude's).
 
 443. **The moodlet table accepted, to be tuned later.** The designer, verbatim: "i think the moodlet table should be fine. just say we can tune it later eventually. also is this for morale? opinion? chemistry?" Claude's answer: the table's moodlets all act on Morale. Opinion has its own moodlets, ±6 per interaction, fading over 24 weeks. Chemistry has none: it is set by traits, statuses and the pair's spark. Kin are next, after the coming compaction.
+
+444. **The moodlet rule: a point is 1% of the level's Morale.** The designer, verbatim: "ok thats fine then. we are doing this the "multiplier" thing right? basically it should work like this. Say at level 10 the morale is expected at 50. each "point" of morale penalty/bonus is a PERCENTAGE of this. so for example, 1 point is 0.01 * 50 = 0.5, rounded to 1. etc." / "pls adjust the numbers by this rule, and do put the rule there." So a moodlet's Morale = points × 1% × the Morale the merc's level expects, rounded to the nearest whole, at least 1. That number is the Core Balancing Table's Morale to reach that level (P.morale.forLevel, 46 at Lv 10; Claude's reading of "expected"). The "at least 1" is Claude's reading of the example rounding 0.5 up to 1. This replaces point 442's trait point (5% of the next level's Morale).
+
+On the page (the points unchanged):
+
+| Level | 1 point | 2 points | 4 points |
+|---|---|---|---|
+| Lv 10 | 1 | 1 | 2 |
+| Lv 14 | 1 | 2 | 3 |
+| Lv 18 | 1 | 3 | 5 |
+| Lv 21 | 2 | 4 | 8 |
+
+Below about Lv 7, every moodlet is 1 Morale, to tune later. The rule is in FT-044 too.

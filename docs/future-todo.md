@@ -397,7 +397,7 @@ The designer, verbatim: "i think we are at the point where we need to add MOODLE
 
 - **What it is:** a timed effect on a unit (RimWorld's moodlets, or "thoughts"): a named line, a size and a number of weeks, shown in the Morale list.
 - **To design then:**
-  - How a moodlet scales with level. Claude's lean: its size is a share of the Morale the merc's level needs, so "small" means the same at Lv 3 and Lv 19.
+  - How a moodlet scales with level: **settled for Morale moodlets (D-1103 point 444):** Morale = points × 1% × the Morale the merc's level expects (P.morale.forLevel), rounded to the nearest whole, at least 1. To check in the rework: whether the other temporary effects use the same rule.
   - How moodlets stack and refresh.
   - Items that act on them, such as halving moodlet effects for a few weeks.
   - How they sit beside the week's events and the timed base buffs (FT-016), which are the base's own temporary effects. One system for both is the aim.
