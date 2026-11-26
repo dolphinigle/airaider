@@ -853,3 +853,5 @@ So:
 - **Orientation** at real-life rates, about Straight 90, Bisexual 5, Gay 4, Asexual 1 (rounded from Gallup 2024's 9.3% LGBTQ+ US adults, over half bisexual, and Bogaert 2004's about 1% asexual).
 
 438. **Affairs off.** The designer, verbatim: "leave affairs off for now." So affairs stay out; they wait in the page's left-out list.
+
+439. **Opinion moodlets fade over 24 weeks; the interaction sizes halved.** On point 437, the designer, verbatim: "i dont get it, so interactions have "weights"? some +- 6 etc? what does the "6" means? - opinion moodlet good idea but i suggest 24 weeks." Claude's answer: the number is an interaction's size, the opinion points it leaves, +size if it rolls good on the chemistry odds and −size if bad. The pairing weight is separate and only picks which pairs the random pairings choose. Opinion moodlets fade over 24 weeks. To keep the same targets, Claude halved the sizes: a quest together 3 (any difficulty), a week on the same building 1, a random pairing 2. A pair on a quest every week with good chemistry settles near +36 (Good friend). The first friendship comes after about eight quests together.
