@@ -1,0 +1,178 @@
+<title>Memories and Chronicle</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column under a status header; each page an idea pool with decided points first, then the starting point, then ideas and questions. */
+:root {
+  --r-common: #6b7177; --r-uncommon: #2e7d4a; --r-rare: #2b62a8; --r-epic: #7a3fa8; --r-legendary: #b8650f; --r-mythic: #b3261e;
+  --bg: #f2f3ef; --surface: #ffffff; --ink: #1e2327; --muted: #5b646b; --line: #d6dad5;
+  --accent: #2f5d7c; --accent-soft: #e2ebf1; --brass: #8a6a1f; --brass-soft: #f3ecd9;
+  --ok: #2e6b45; --ok-soft: #e2efe6; --no: #8f3a32; --no-soft: #f4e3e0;
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #15191c; --surface: #1d2226; --ink: #e6e9e7; --muted: #9aa3a9; --line: #343b40;
+  --accent: #8cb8d6; --accent-soft: #1f3241; --brass: #d8b763; --brass-soft: #362d17;
+  --ok: #82c79b; --ok-soft: #1c3325; --no: #e39a90; --no-soft: #3a2220;
+  --r-common: #a3aab0; --r-uncommon: #6cc58c; --r-rare: #7fb0ee; --r-epic: #c08ae8; --r-legendary: #f0a64e; --r-mythic: #f07a70; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #15191c; --surface: #1d2226; --ink: #e6e9e7; --muted: #9aa3a9; --line: #343b40;
+  --accent: #8cb8d6; --accent-soft: #1f3241; --brass: #d8b763; --brass-soft: #362d17;
+  --ok: #82c79b; --ok-soft: #1c3325; --no: #e39a90; --no-soft: #3a2220;
+  --r-common: #a3aab0; --r-uncommon: #6cc58c; --r-rare: #7fb0ee; --r-epic: #c08ae8; --r-legendary: #f0a64e; --r-mythic: #f07a70; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font: 400 16px/1.6 var(--body); }
+.wrap { max-width: 900px; margin: 0 auto; padding-block: 40px 80px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 44px; }
+header.top { display: grid; gap: 12px; border-bottom: 2px solid var(--ink); padding-bottom: 24px; }
+.eyebrow { font: 500 12px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--brass); }
+h1 { font: 800 clamp(32px, 5vw, 46px)/1.05 var(--display); margin: 0; text-wrap: balance; }
+.lede { font-size: 18px; margin: 0; max-width: 66ch; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font: 500 12px/1 var(--mono); padding: 6px 9px; border: 1px solid var(--line); border-radius: 3px; background: var(--surface); color: var(--muted); }
+.chip b { color: var(--ink); font-weight: 500; }
+nav.jump { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; }
+nav.jump a { color: var(--accent); }
+section { display: grid; gap: 14px; scroll-margin-top: 20px; }
+h2 { font: 700 26px/1.15 var(--display); margin: 0; text-wrap: balance; }
+h3 { font: 700 17px/1.3 var(--display); margin: 8px 0 0; }
+p, li { max-width: 70ch; }
+p { margin: 0; }
+ul, ol { margin: 0; padding-left: 22px; display: grid; gap: 6px; }
+code { font: 400 .88em/1.4 var(--mono); background: var(--accent-soft); padding: 1px 5px; border-radius: 3px; overflow-wrap: anywhere; }
+blockquote { margin: 0; padding: 12px 16px; border-left: 3px solid var(--brass); background: var(--brass-soft); font-style: italic; max-width: 70ch; }
+blockquote cite { display: block; font: 500 12px/1.4 var(--mono); font-style: normal; color: var(--muted); margin-top: 6px; }
+.decided { border: 1px solid var(--ok); background: var(--ok-soft); border-radius: 4px; padding: 14px 18px; display: grid; gap: 8px; }
+.decided h2 { font-size: 20px; color: var(--ok); }
+.scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 14.5px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid var(--line); }
+th { font: 600 12px/1.3 var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--muted); background: var(--bg); }
+tr:last-child td { border-bottom: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; }
+.card { border: 1px solid var(--line); background: var(--surface); border-radius: 4px; padding: 14px 16px; display: grid; gap: 6px; align-content: start; min-width: 0; }
+.card b { font: 700 15.5px/1.3 var(--display); }
+.card span { font-size: 14.5px; color: var(--muted); }
+.tag { display: inline-block; font: 500 11px/1 var(--mono); padding: 4px 6px; border-radius: 3px; white-space: nowrap; background: var(--accent-soft); color: var(--accent); }
+.tag.no { background: var(--no-soft); color: var(--no); }
+.tag.ok { background: var(--ok-soft); color: var(--ok); }
+.note { font-size: 14px; color: var(--muted); }
+.pool { border: 1px dashed var(--muted); border-radius: 4px; padding: 14px 18px; display: grid; gap: 8px; background: var(--surface); }
+.pool li .d { font: 500 12px/1 var(--mono); color: var(--muted); margin-right: 6px; }
+a { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px; color: var(--muted); }
+.r { font: 600 11px/1 var(--mono); padding: 4px 6px; border-radius: 3px; border: 1px solid currentColor; white-space: nowrap; }
+.r.c { color: var(--r-common); } .r.u { color: var(--r-uncommon); } .r.ra { color: var(--r-rare); } .r.e { color: var(--r-epic); } .r.l { color: var(--r-legendary); } .r.m { color: var(--r-mythic); }
+.ledger { list-style: none; padding: 0; gap: 0; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
+.ledger li { display: grid; grid-template-columns: 62px 1fr auto; gap: 10px; align-items: baseline; padding: 8px 12px; border-bottom: 1px solid var(--line); max-width: none; font-size: 14.5px; }
+.ledger li:last-child { border-bottom: 0; }
+.ledger .w { font: 500 12px/1 var(--mono); color: var(--muted); }
+.ledger .fold { color: var(--muted); font-style: italic; }
+</style>
+<div class="wrap">
+<header class="top">
+  <div class="eyebrow">airaider · core page · goals proposed</div>
+  <h1>Memories and Chronicle</h1>
+  <p class="lede">A record of what happened, kept so the player can look back. Each merc has a list of their own moments: joined, fought, was hurt, fell in love, found a relic. The company's chronicle shows the same entries for everyone. Each entry has a rarity word, so the big moments stand out. It is simple on purpose: a record, not a mechanic.</p>
+  <div class="meta">
+    <span class="chip">Status <b>goals proposed, for the designer</b></span>
+    <span class="chip">Records <b>FT-038 · D-1103 points 336-338, 449, 464</b></span>
+    <span class="chip">With <b>Relationships, World Map, Events</b></span>
+  </div>
+  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#goals">Goals</a><a href="#games">Games</a><a href="#sketch">Where it points</a><a href="#questions">Questions</a><a href="#pool">Idea dump</a></nav>
+</header>
+
+<section id="decided" class="decided">
+  <h2>Decided by the designer</h2>
+  <blockquote>"(5) memories is a good idea. putting them into morale is not. a memory ledger for each merc that players can see and reminisnce is probably a good idea and cheap to do. but this will have to tie with relationship. … (7) yup chronicle should be the SAME SYSTEM as memories. definitely will have to be thought out properly. a full fledged system is its own thing though and likely out of scope for until 1.0? because this requires mercs recalling etc, which is very complicated."<cite>the designer, 2026-11-25 (D-1103 point 336)</cite></blockquote>
+  <blockquote>"i think a simple one will do, one whose SOLE purpose is for player to reminsince. so its list of events / thinsg, each with a star denoting on how memorable it is. for example, a 5* recdruit is a 5* event, etc."<cite>the designer, 2026-11-25 (D-1103 point 337)</cite></blockquote>
+  <blockquote>"for memory: i think use RARITY instead of STARs. so use the rarity table for most thigns. also things like injury, relationship etc are memory."<cite>the designer, 2026-11-25 (D-1103 point 338)</cite></blockquote>
+  <blockquote>"ok memory/chronicles go ahead, we want something simple for now." / "as usual start with goals"<cite>the designer, 2026-11-26 (D-1103 point 464)</cite></blockquote>
+  <ul>
+    <li><b>Its sole purpose is to reminisce.</b> It never feeds Morale.</li>
+    <li><b>The chronicle and the memories are one system.</b></li>
+    <li><b>Each entry has a rarity</b> from the rarity table, not a star. A 5★ recruit is a Legendary memory.</li>
+    <li><b>Injuries and relationship moments are memories too.</b></li>
+    <li><b>Mercs recalling memories</b> (in dialogue, in events) is the full system, after 1.0.</li>
+    <li><b>Simple for now.</b></li>
+  </ul>
+</section>
+
+<section id="goals">
+  <h2>Goals, proposed</h2>
+  <p>Claude's proposal, for the designer to cut, change or add to. The first is the key goal; the others keep it simple.</p>
+  <div class="grid">
+    <div class="card"><b>1. Look back and feel it</b><span>The key goal. Reading a merc's list brings back their story in a few lines: "joined as a 5★ recruit, lost an eye at the Drowned Temple, married Tomas, beat the Lich Queen." The player gets attached to mercs whose history they can see.</span></div>
+    <div class="card"><b>2. A record, never a rule</b><span>Nothing reads it to change the game: no Morale, no stats, no odds. Relationships grow from their own interactions, not from the list. So it can never be wrong in a way that hurts play, and it can be built and changed freely.</span></div>
+    <div class="card"><b>3. One record, two views</b><span>A merc's memories and the company's chronicle are the same entries. A quest won by four mercs is one entry, seen on each of their pages and once in the chronicle.</span></div>
+    <div class="card"><b>4. Rarity shows what mattered</b><span>Every entry has a rarity word and colour from the one rarity table the player already knows. A Legendary wedding stands out, and a Common win sits quietly.</span></div>
+    <div class="card"><b>5. Short enough to read</b><span>No log dump. The big moments are few, and the many small ones fold into one line a season ("12 quests won"). A merc's whole career fits on one screen.</span></div>
+    <div class="card"><b>6. Nobody is forgotten</b><span>A merc who dies, leaves or is sold keeps their page. The chronicle holds the fallen, like a memorial wall. Losing someone is where the record means the most.</span></div>
+    <div class="card"><b>7. Written by the engine, for free</b><span>Every entry is plain data the engine already knows (what, when, who, where, its rarity), written the moment it happens. No AI call is needed, and the text game shows it the same way. AI flavour, if ever, is one optional line.</span></div>
+  </div>
+  <p class="note">Left out on purpose, by these goals: memories that fade or are forgotten (a record keeps everything; only the display folds), mercs citing memories (after 1.0), and any choice the player has to make about memories.</p>
+</section>
+
+<section id="games">
+  <h2>Games surveyed</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>Game</th><th>Its memories</th><th>What we take</th></tr></thead>
+    <tbody>
+      <tr><td>The Sims 2</td><td>Each Sim keeps a lifelong list of life events (first kiss, wedding, a friend's death, a promotion), each with an icon, good or bad. The later Sims games dropped it, and players still ask for it back.</td><td>The model for us: one list per character, life events only, read for the story. Proof that the simple form is loved.</td></tr>
+      <tr><td>Crusader Kings III</td><td>Since the 1.7 update, a Memory Viewer on the character window logs each character's past. Some memories fade, private ones show only to you, and events cite them (an assassin names an old slight).</td><td>The list on the character's own window. The citing is our "after 1.0".</td></tr>
+      <tr><td>XCOM (2012), XCOM 2</td><td>Each soldier's service record (missions, kills), and the Memorial wall of the fallen with the date and the mission.</td><td>The memorial: the dead stay in the chronicle.</td></tr>
+      <tr><td>Battle Brothers</td><td>An obituary of the fallen: name, days with the company, battles, kills, and what killed them.</td><td>A one-line summary for a fallen merc.</td></tr>
+      <tr><td>Wildermyth</td><td>Each hero's history grows from story events, and heroes carry it to later campaigns as legends.</td><td>History as a short story about one person. Carrying mercs across scenarios is later, if ever.</td></tr>
+      <tr><td>Caves of Qud</td><td>The journal's chronology lists the character's notable deeds, written automatically, with dates.</td><td>Automatic, dated entries, with no work for the player.</td></tr>
+      <tr><td>RimWorld</td><td>A Records tab of lifetime counts (kills, days in the colony), and "tales": big events are kept and later shown in art descriptions.</td><td>A few counts as the page's header. Not the art.</td></tr>
+      <tr><td>Dwarf Fortress</td><td>Legends mode: the complete history of the world, browsable.</td><td>The counterexample: complete but unreadable. We keep the moments, not everything.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">What players say, across these: they love seeing a character's life at a glance and they mourn the fallen; they skip long logs of small events (RimWorld's social log, Legends mode). Sources: the CK3 1.7 dev diary (<a href="https://admin-forum.paradoxplaza.com/forum/developer-diary/development-diary-105-1-7-bastion-update.1540182/page-2">#105</a>), the <a href="https://www.wildermyth.com/wiki/Writer%27s_Guide">Wildermyth writer's guide</a>, Sims 2 player forums (<a href="https://forums.ea.com/discussions/the-sims-2-en/sims-2-memories/11873312">EA forums</a>).</p>
+</section>
+
+<section id="sketch">
+  <h2>Where the goals point (a first sketch, after the goals)</h2>
+  <p>Not for review yet: a sketch of what the goals above would build, so they read concretely. The system comes once the goals are settled.</p>
+  <h3>A merc's memories, as the player would read them</h3>
+  <ul class="ledger">
+    <li><span class="w">Y1 Spr</span><span>Joined the company: a 5★ recruit from the Inn.</span><span class="r l">Legendary</span></li>
+    <li><span class="w">Y1 Spr</span><span class="fold">Won 6 quests, with Tomas, Ilse and Garr.</span><span class="r c">Common</span></li>
+    <li><span class="w">Y1 Sum</span><span>Became friends with Tomas.</span><span class="r u">Uncommon</span></li>
+    <li><span class="w">Y1 Sum</span><span>Lost an eye at the Drowned Temple (a 3★ wound).</span><span class="r ra">Rare</span></li>
+    <li><span class="w">Y1 Aut</span><span>Swords reached 4★.</span><span class="r e">Epic</span></li>
+    <li><span class="w">Y2 Win</span><span>Married Tomas.</span><span class="r l">Legendary</span></li>
+    <li><span class="w">Y2 Spr</span><span>Beat the Lich Queen at the Bone Spire, on nightmare.</span><span class="r m">Mythic</span></li>
+  </ul>
+  <ul>
+    <li><b>An entry:</b> the week, who (one merc or a few), what, where (a LOCATION, so the world map can mark it later), and its rarity, using the first readings on the <a href="https://claude.ai/artifact/J9gJxHN4RFrJfSMwTcpdgK">Relationships</a> page (a recruit by its star, a quest by its difficulty, an injury by its star, a relic by its own rarity).</li>
+    <li><b>The merc's page:</b> a Memories tab on the merc's card, oldest first, Common entries folded by season.</li>
+    <li><b>The chronicle:</b> the company's view of the same entries, by season, showing Rare and up, plus the fallen.</li>
+    <li><b>Where it comes from:</b> the week's report already holds most of it (quest outcomes, recruits, injuries, skill stars, finds, deaths). Relationship status changes add the rest.</li>
+  </ul>
+</section>
+
+<section id="questions">
+  <h2>Questions for the designer</h2>
+  <ul>
+    <li><b>The goals:</b> cut, change or add?</li>
+    <li><b>Thralls and captives:</b> do they keep memories too, or mercs only? Claude's lean: thralls yes (they are units the player keeps), captives in the pens no.</li>
+    <li><b>Sold or freed units</b> (point 449's open question on kin links): their page stays as a record, like the fallen. Claude's lean: yes, per goal 6.</li>
+  </ul>
+</section>
+
+<section id="pool" class="pool">
+  <h2>Idea dump</h2>
+  <p class="note">New ideas land here first, dated, then move up once settled.</p>
+  <ul>
+    <li><span class="d">2026-11-26</span>Page started (point 464): goals proposed, games surveyed, a first sketch.</li>
+    <li><span class="d">2026-11-26</span>Later: the world map marks a won quest's pin (World Map page, "Coming home"), read from the entries' places.</li>
+    <li><span class="d">2026-11-26</span>After 1.0: mercs recall memories in their bubbles and events ("remember the Drowned Temple?").</li>
+  </ul>
+</section>
+
+<footer>Source: <code>docs/design/memories.artifact.html</code>. Linked from <code>docs/README.md</code>. Related: Relationships (the first rarity readings), World Map, Events.</footer>
+</div>

@@ -68,11 +68,11 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <h1>World Map</h1>
   <p class="lede">One painted map per scenario, the backdrop the whole game happens on. Every place a quest goes is a pin on it, along with the company's base and each faction's home. It exists to look good and to give the story a "where". In play it does very little: distance never matters, and the only thing it affects is the biome of the base's spot, a small production bonus.</p>
   <div class="meta">
-    <span class="chip">Status <b>designed; painting recipe settled for now</b></span>
-    <span class="chip">Records <b>FT-037 · D-1103 points 335-338, 451-463 · E-0408</b></span>
+    <span class="chip">Status <b>designed; art style postponed</b></span>
+    <span class="chip">Records <b>FT-037 · D-1103 points 335-338, 451-464 · E-0408</b></span>
     <span class="chip">With <b>Factions, Events, the base's rooms</b></span>
   </div>
-  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#goals">Goals</a><a href="#games">Games</a><a href="#biomes">Biomes</a><a href="#making">Making a map</a><a href="#pins">Territories</a><a href="#redo">Issues, remaking</a><a href="#homes">Faction homes</a><a href="#base">The base</a><a href="#play">In play</a><a href="#v5">In v5</a><a href="#cut">Left out</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
+  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#goals">Goals</a><a href="#games">Games</a><a href="#biomes">Biomes</a><a href="#making">Making a map</a><a href="#pins">Territories</a><a href="#redo">Issues, remaking</a><a href="#homes">Faction homes</a><a href="#base">The base</a><a href="#play">In play</a><a href="#v5">In v5</a><a href="#cut">Left out</a><a href="#questions">Open</a><a href="#pool">Idea dump</a></nav>
 </header>
 
 <section id="decided" class="decided">
@@ -160,7 +160,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
       <tr><td>1. Layout</td><td>Code draws a rough colour map on the grid: one colour per biome, plus sea and lakes. Climate runs from cold in the north (Tundra, Taiga) to hot in the south (Desert, Savanna, Jungle), with Mountains on the high ground, Volcanic where it is hot, and Waterside along the coast. Each biome's area is sized from how many places it hosts, plus the faction homes and spare room, so every location fits (point 338). <b>The 9 faction homes are dots</b> placed in their homelands and spread apart. The <a href="https://claude.ai/artifact/DmDqpAbLqcPKHxL3ninZsf">World Map Grid</a> mock is this step.</td><td>code</td></tr>
       <tr><td>2. Assign</td><td>Haiku gives every land cell of the layout to a LOCATION of that cell's biome (see Territories), grouping each enemy type's places. This comes before painting, so the painter can be given region hints.</td><td>Haiku, then code</td></tr>
       <tr><td>3. Paint</td><td>Code draws the painter's input at 3072 × 2048: the biome colours, every territory outlined with its place's plain look in tiny text, and each faction city as a red circle sized to the city. The image model paints over it from the prompt below, which explains every mark.</td><td>code, then the image model</td></tr>
-      <tr><td>4. Read</td><td>Haiku checks the painting crop by crop: each cell's biome as painted, and each home's landmark. Where the painting drifted, the painting wins, since it is what the player sees: the cell joins a neighbouring territory of the painted biome. <b>This is where Haiku determines the biome:</b> once, ahead of time, so a player's click is an instant lookup.</td><td>Haiku, then code</td></tr>
+      <tr><td>4. <s>Read</s></td><td><b>Dropped</b> (point 464). The layout's biomes and points stand: each cell's biome is the one code drew, each home is where its circle was, and Haiku never reads the painting. The painting matches the layout to within 1 to 2 cells, and hovering shows each territory's outline anyway. A player's click is an instant lookup.</td><td>none</td></tr>
       <tr><td>5. Check</td><td>The designer sees one overlay of the territories on the painting.</td><td>the designer</td></tr>
     </tbody>
   </table></div>
@@ -192,9 +192,9 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <thead><tr><th>Issue</th><th>What we saw</th><th>The lever, if we fix it</th></tr></thead>
     <tbody>
       <tr><td><b>Scale not grand enough</b></td><td>A forest is about 20 trees across. The model draws a tree at about the same pixel size whatever the words say: rounds 2, 6.</td><td>The quarter repaint: cut the painting into 4 overlapping quarters, repaint each at 3072 × 2048, blend into about 5460 × 3640. Trees come out half as big against the map. Ready (<code>tiles.py</code>, <code>tile.mjs</code>), not run: the OpenAI account ran out of credits. About $0.16 at medium, $0.45 at high. Watch for: the quarters' seams, and drift between them.</td></tr>
-      <tr><td><b>Generic themes</b></td><td>Many places come out as plain towers, temples and ruins; the webs and insect mounds of the south-west jungle do not show: round 5.</td><td>Add round 2's region words on top of the per-place looks (one mood line per group of one enemy's places), which showed the themes most. Or accept it: the game draws the names and the room images carry the theme.</td></tr>
-      <tr><td><b>Looser fit</b></td><td>Borders within 1 to 2 cells, cities within about a cell; the volcano spreads beyond its area and the north-west coast moved: round 5 overlay.</td><td>Step 4, the Haiku read (not tried): the painting wins where it drifted. Or bolder biome edges in the input.</td></tr>
-      <tr><td><b>Generic art style</b></td><td>A painterly fantasy atlas, not tied to the game's look.</td><td>Add the mercs' style strip (E-0393) as a second input image.</td></tr>
+      <tr><td><b>Generic themes</b></td><td>Many places come out as plain towers, temples and ruins; the webs and insect mounds of the south-west jungle do not show: round 5.</td><td><b>Accepted</b> (point 464): the game draws the names and the room images carry the theme. If wanted later: add round 2's region words on top of the per-place looks (one mood line per group of one enemy's places).</td></tr>
+      <tr><td><b>Looser fit</b></td><td>Borders within 1 to 2 cells, cities within about a cell; the volcano spreads beyond its area and the north-west coast moved: round 5 overlay.</td><td><b>Accepted</b> (point 464): the layout's biomes stand, with no Haiku read. If wanted later: bolder biome edges in the input.</td></tr>
+      <tr><td><b>Generic art style</b></td><td>A painterly fantasy atlas, not tied to the game's look.</td><td><b>Postponed</b> (point 464). The lever: the mercs' style strip (E-0393) as a second input image.</td></tr>
       <tr><td><b>Big savanna trees</b></td><td>Acacias almost a quarter of the orc camp: round 3, less in round 5.</td><td>The quarter repaint, or a savanna line in the scale ladder.</td></tr>
       <tr><td><b>Long looks clipped</b></td><td>A few looks wrap to 3 or 4 lines or are cut at the cell edge in the input.</td><td>Smaller text for long looks, or a 4-word cap in the looks pass.</td></tr>
       <tr><td><b>Room on the grid</b></td><td>After FT-040's 100 new places: 339 territories on about 370 land cells.</td><td>Shrink the sea a little, or grow the grid to 33 × 22.</td></tr>
@@ -283,7 +283,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 <section id="v5">
   <h2>In v5</h2>
   <ul>
-    <li><b>One map</b> for the one scenario, painted and read once by us (steps 1 to 4).</li>
+    <li><b>One map</b> for the one scenario, painted once by us (steps 1 to 3).</li>
     <li><b>The base's spot is random:</b> a random land cell at game start (point 451), at least a few cells from the map's edge. The opening shows the biome and its effect.</li>
     <li><b>Territories</b> are assigned once for the scenario's map. The random base takes its cell at game start. Faction homes are added with the factions build.</li>
     <li><b>The biome effect</b> is one multiplier on the two gatherers' yield.</li>
@@ -304,11 +304,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 <section id="questions">
   <h2>Open questions</h2>
   <ul>
-    <li>The 13 land biomes and their effects are Claude's draft, after the designer asked for jungle, desert and the like (point 453). Plains stays neutral (point 453: "everything else is fine").</li>
-    <li>The homes' compass spots and landmark lines are Claude's draft (point 454).</li>
-    <li><b>The art style:</b> keep the generic painted atlas, or tie it to the game's look with the mercs' style strip as a second input.</li>
-    <li><b>Step 4, the Haiku read:</b> Claude's lean is to drop it and let the layout's biomes stand. The fit is within 1 to 2 cells, the hover outline shows each territory anyway, and the designer checks the overlay once. Haiku would then never read the painting.</li>
-    <li><b>Generic themes:</b> accept them, or add the region words (Known issues).</li>
+    <li><b>The art style</b> is postponed (point 464).</li>
+    <li><i>Settled in point 464:</i> the 13 biomes and their effects, and the homes' compass spots and landmark lines (Claude's drafts, "your draft is fine"); step 4 dropped; the generic places accepted.</li>
   </ul>
 </section>
 
@@ -318,6 +315,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <ul>
     <li><span class="d">2026-11-25</span>Page started from D-1103 points 335 and 337.</li>
     <li><span class="d">2026-11-25</span>The painting must fit every location; no repeated location on a board (built); the base is a location with a room per building (point 338).</li>
+    <li><span class="d">2026-11-26</span>Point 464: art style postponed; step 4 (the Haiku read) dropped, the layout's biomes and points stand; generic places accepted; Claude's biome and home drafts approved.</li>
     <li><span class="d">2026-11-26</span>Point 463: the known issues and how to remake the map, written down for a later reroll.</li>
     <li><span class="d">2026-11-26</span>Points 455-462: the painting trial (E-0408); the recipe settled for now, the current painting accepted.</li>
     <li><span class="d">2026-11-26</span>Point 454: the homes sit at their compass points (3 × 3), each painting its homeland; the painter is told clearly about each home and themed region by its mark on the layout.</li>

@@ -345,7 +345,7 @@ The designer, verbatim, on what RimWorld has that we lack: "a world map i guess"
 
 ## FT-038 — Memories and the chronicle: one system
 
-**Status:** wanted, not designed; the ledger is cheap, the full system is likely after 1.0 · **Reported:** 2026-11-25 (D-1103 point 336)
+**Status:** goals proposed (point 464); the ledger is cheap, the full system is likely after 1.0 · **Reported:** 2026-11-25 (D-1103 point 336)
 
 The designer, verbatim: "memories is a good idea. putting them into morale is not. a memory ledger for each merc that players can see and reminisnce is probably a good idea and cheap to do. but this will have to tie with relationship." / "yup chronicle should be the SAME SYSTEM as memories. definitely will have to be thought out properly. a full fledged system is its own thing though and likely out of scope for until 1.0? because this requires mercs recalling etc, which is very complicated."
 
@@ -361,6 +361,8 @@ The designer, verbatim: "memories is a good idea. putting them into morale is no
 **2026-11-26 (D-1103 point 449):** "memory ledger should be postponed, its its own system." So it is designed on its own later, not with relationships. The Relationships page keeps its notes and first rarity readings.
 
 **2026-11-26 (D-1103 point 450):** "next we design world map. after that, we need to design the memory/chronicle system." So it is designed right after the world map.
+
+**2026-11-26 (D-1103 point 464):** "ok memory/chronicles go ahead, we want something simple for now." / "as usual start with goals". Its own page now: [design/memories.artifact.html](design/memories.artifact.html) (claude.ai/artifact/X3KLmcpimJLiysXriHD4d1), with Claude's 7 goals, the games surveyed and a first sketch, for the designer.
 
 ## FT-039 — An ending
 
