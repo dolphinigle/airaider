@@ -2,9 +2,9 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
-:root { --bg:#f2f3ef; --surface:#fff; --ink:#1e2327; --muted:#5b646b; --line:#d6dad5; --accent:#2f5d7c; --ok:#2e6b45; --ok-soft:#e2efe6; --brass:#8a6a1f; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#15191c; --surface:#1d2226; --ink:#e6e9e7; --muted:#9aa3a9; --line:#343b40; --accent:#8cb8d6; --ok:#82c79b; --ok-soft:#1c3325; --brass:#d8b763; color-scheme:dark } }
-:root[data-theme="dark"] { --bg:#15191c; --surface:#1d2226; --ink:#e6e9e7; --muted:#9aa3a9; --line:#343b40; --accent:#8cb8d6; --ok:#82c79b; --ok-soft:#1c3325; --brass:#d8b763; color-scheme:dark }
+:root { --bg:#f2f3ef; --surface:#fff; --ink:#1e2327; --muted:#5b646b; --line:#d6dad5; --accent:#2f5d7c; --ok:#2e6b45; --ok-soft:#e2efe6; --brass:#8a6a1f; --need:#9a3b12; --need-soft:#f7e4d8; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#15191c; --surface:#1d2226; --ink:#e6e9e7; --muted:#9aa3a9; --line:#343b40; --accent:#8cb8d6; --ok:#82c79b; --ok-soft:#1c3325; --brass:#d8b763; --need:#f0a070; --need-soft:#3b2518; color-scheme:dark } }
+:root[data-theme="dark"] { --bg:#15191c; --surface:#1d2226; --ink:#e6e9e7; --muted:#9aa3a9; --line:#343b40; --accent:#8cb8d6; --ok:#82c79b; --ok-soft:#1c3325; --brass:#d8b763; --need:#f0a070; --need-soft:#3b2518; color-scheme:dark }
 body { background:var(--bg); color:var(--ink); font:400 15px/1.5 "IBM Plex Sans", system-ui, sans-serif; }
 .wrap { max-width:860px; margin:0 auto; padding-block:36px 72px; padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px)); display:grid; gap:18px; }
 .eyebrow { font:500 12px/1 "IBM Plex Mono", monospace; letter-spacing:.1em; text-transform:uppercase; color:var(--brass); }
@@ -25,27 +25,32 @@ input { width:17px; height:17px; accent-color:var(--ok); flex:none; }
 .t { font-weight:600; }
 .list a { color:var(--accent); font-weight:500; }
 .s { grid-column:1 / -1; padding-left:26px; font:400 12.5px "IBM Plex Mono", monospace; color:var(--muted); overflow-wrap:anywhere; }
+.tag { font:600 11px/1 "IBM Plex Mono", monospace; padding:3px 6px; border-radius:3px; margin-left:8px; white-space:nowrap; }
+.tag.need { background:var(--need-soft); color:var(--need); }
+.tag.help { background:var(--line); color:var(--ink); }
+.key { display:grid; gap:6px; padding:12px 14px; border:1px solid var(--need); border-radius:4px; background:var(--surface); max-width:68ch; }
 </style>
 <div class="wrap">
 <div class="eyebrow">airaider · 43 published pages · 2026-11-26</div>
 <h1>Page Directory</h1>
 <p>Every live Airaider page, grouped. To share them: open each, use its Share menu, then tick it here (the ticks stay in this browser only). Each page's source file is under its name, so an agent working in the repo can read the file directly and needs no access to the page.</p>
+<div class="key"><b>This round: factions, relationships, the world map and memories</b><span><span class="tag need" style="margin:0">needed</span> 5 pages: the specs, plus the World Map Grid, whose code is the map generator. <span class="tag help" style="margin:0">helpful</span> 5 pages these specs lean on. Everything else can wait. The events rework is designed later, so its page is not needed yet.</span></div>
 <div class="bar"><span><b id="c">0</b> / 43 shared</span><button id="clr" type="button">Clear ticks</button></div>
 <h2>Core design pages <span class="n">18</span></h2>
 <ol class="list">
-<li><label><input type="checkbox" data-id="DG8pxWvjQD1NGC1St7ysiJ"><span class="t">Final Game Blueprint</span></label><a href="https://claude.ai/artifact/DG8pxWvjQD1NGC1St7ysiJ" target="_blank" rel="noopener">open</a><span class="s">design/final-game.artifact.html</span></li>
-<li><label><input type="checkbox" data-id="QztaQRoBSBiGsmb7xiwtLk"><span class="t">Factions and Standing</span></label><a href="https://claude.ai/artifact/QztaQRoBSBiGsmb7xiwtLk" target="_blank" rel="noopener">open</a><span class="s">design/factions.artifact.html</span></li>
-<li><label><input type="checkbox" data-id="J9gJxHN4RFrJfSMwTcpdgK"><span class="t">Merc Relationships</span></label><a href="https://claude.ai/artifact/J9gJxHN4RFrJfSMwTcpdgK" target="_blank" rel="noopener">open</a><span class="s">design/relationships.artifact.html</span></li>
-<li><label><input type="checkbox" data-id="2hdnUXFu8h1xyTAo61fTp7"><span class="t">World Map</span></label><a href="https://claude.ai/artifact/2hdnUXFu8h1xyTAo61fTp7" target="_blank" rel="noopener">open</a><span class="s">design/world-map.artifact.html</span></li>
-<li><label><input type="checkbox" data-id="DmDqpAbLqcPKHxL3ninZsf"><span class="t">World Map Grid (mock)</span></label><a href="https://claude.ai/artifact/DmDqpAbLqcPKHxL3ninZsf" target="_blank" rel="noopener">open</a><span class="s">design/world-map-grid.artifact.html</span></li>
-<li><label><input type="checkbox" data-id="X3KLmcpimJLiysXriHD4d1"><span class="t">Memories and Chronicle</span></label><a href="https://claude.ai/artifact/X3KLmcpimJLiysXriHD4d1" target="_blank" rel="noopener">open</a><span class="s">design/memories.artifact.html</span></li>
+<li><label><input type="checkbox" data-id="DG8pxWvjQD1NGC1St7ysiJ"><span class="t">Final Game Blueprint</span><span class="tag help">helpful</span></label><a href="https://claude.ai/artifact/DG8pxWvjQD1NGC1St7ysiJ" target="_blank" rel="noopener">open</a><span class="s">build rules: data-driven, scenarios as patches · design/final-game.artifact.html</span></li>
+<li><label><input type="checkbox" data-id="QztaQRoBSBiGsmb7xiwtLk"><span class="t">Factions and Standing</span><span class="tag need">needed</span></label><a href="https://claude.ai/artifact/QztaQRoBSBiGsmb7xiwtLk" target="_blank" rel="noopener">open</a><span class="s">the spec · design/factions.artifact.html</span></li>
+<li><label><input type="checkbox" data-id="J9gJxHN4RFrJfSMwTcpdgK"><span class="t">Merc Relationships</span><span class="tag need">needed</span></label><a href="https://claude.ai/artifact/J9gJxHN4RFrJfSMwTcpdgK" target="_blank" rel="noopener">open</a><span class="s">the spec · design/relationships.artifact.html</span></li>
+<li><label><input type="checkbox" data-id="2hdnUXFu8h1xyTAo61fTp7"><span class="t">World Map</span><span class="tag need">needed</span></label><a href="https://claude.ai/artifact/2hdnUXFu8h1xyTAo61fTp7" target="_blank" rel="noopener">open</a><span class="s">the spec · design/world-map.artifact.html</span></li>
+<li><label><input type="checkbox" data-id="DmDqpAbLqcPKHxL3ninZsf"><span class="t">World Map Grid (mock)</span><span class="tag need">needed</span></label><a href="https://claude.ai/artifact/DmDqpAbLqcPKHxL3ninZsf" target="_blank" rel="noopener">open</a><span class="s">the map generator code · design/world-map-grid.artifact.html</span></li>
+<li><label><input type="checkbox" data-id="X3KLmcpimJLiysXriHD4d1"><span class="t">Memories and Chronicle</span><span class="tag need">needed</span></label><a href="https://claude.ai/artifact/X3KLmcpimJLiysXriHD4d1" target="_blank" rel="noopener">open</a><span class="s">the spec · design/memories.artifact.html</span></li>
 <li><label><input type="checkbox" data-id="KxhVDYd6LoNg5pK9AswFXZ"><span class="t">Events Redesign</span></label><a href="https://claude.ai/artifact/KxhVDYd6LoNg5pK9AswFXZ" target="_blank" rel="noopener">open</a><span class="s">design/events.artifact.html</span></li>
-<li><label><input type="checkbox" data-id="9vTR4x1u9P2BFGgMpFFnka"><span class="t">Quest Play</span></label><a href="https://claude.ai/artifact/9vTR4x1u9P2BFGgMpFFnka" target="_blank" rel="noopener">open</a><span class="s">design/quest-play.artifact.html</span></li>
+<li><label><input type="checkbox" data-id="9vTR4x1u9P2BFGgMpFFnka"><span class="t">Quest Play</span><span class="tag help">helpful</span></label><a href="https://claude.ai/artifact/9vTR4x1u9P2BFGgMpFFnka" target="_blank" rel="noopener">open</a><span class="s">how a quest runs, which faction quests reuse · design/quest-play.artifact.html</span></li>
 <li><label><input type="checkbox" data-id="WBVCxrsRuj9LB9Z81KsYk7"><span class="t">Foe Archetypes</span></label><a href="https://claude.ai/artifact/WBVCxrsRuj9LB9Z81KsYk7" target="_blank" rel="noopener">open</a><span class="s">design/foe-archetypes.artifact.html</span></li>
-<li><label><input type="checkbox" data-id="PwsoTFfzSgQnbsFKBcdMxG"><span class="t">Enemy Mods</span></label><a href="https://claude.ai/artifact/PwsoTFfzSgQnbsFKBcdMxG" target="_blank" rel="noopener">open</a><span class="s">design/enemy-mods.artifact.html</span></li>
+<li><label><input type="checkbox" data-id="PwsoTFfzSgQnbsFKBcdMxG"><span class="t">Enemy Mods</span><span class="tag help">helpful</span></label><a href="https://claude.ai/artifact/PwsoTFfzSgQnbsFKBcdMxG" target="_blank" rel="noopener">open</a><span class="s">faction quests carry mods · design/enemy-mods.artifact.html</span></li>
 <li><label><input type="checkbox" data-id="BoHo26HZus33A5KR8j7aUK"><span class="t">Enemy Concepts</span></label><a href="https://claude.ai/artifact/BoHo26HZus33A5KR8j7aUK" target="_blank" rel="noopener">open</a><span class="s">design/enemy-concepts.artifact.html</span></li>
 <li><label><input type="checkbox" data-id="R8vjg8Nqgz79xNqdFC8QYB"><span class="t">Quest Rework</span></label><a href="https://claude.ai/artifact/R8vjg8Nqgz79xNqdFC8QYB" target="_blank" rel="noopener">open</a><span class="s">design/quest-rework.artifact.html</span></li>
-<li><label><input type="checkbox" data-id="VdGhCdUWc6PUMQniHyZ3b4"><span class="t">Loot Catalogue</span></label><a href="https://claude.ai/artifact/VdGhCdUWc6PUMQniHyZ3b4" target="_blank" rel="noopener">open</a><span class="s">design/loot-catalogue.artifact.html</span></li>
+<li><label><input type="checkbox" data-id="VdGhCdUWc6PUMQniHyZ3b4"><span class="t">Loot Catalogue</span><span class="tag help">helpful</span></label><a href="https://claude.ai/artifact/VdGhCdUWc6PUMQniHyZ3b4" target="_blank" rel="noopener">open</a><span class="s">faction loot leans pick its rows · design/loot-catalogue.artifact.html</span></li>
 <li><label><input type="checkbox" data-id="GEYcpE5DyhhJgc5nnpkxHd"><span class="t">Inventory System</span></label><a href="https://claude.ai/artifact/GEYcpE5DyhhJgc5nnpkxHd" target="_blank" rel="noopener">open</a><span class="s">design/inventory-system.artifact.html</span></li>
 <li><label><input type="checkbox" data-id="B6kPRT6k6rLGPeX2Roezpg"><span class="t">Prestige Ladder Rewards</span></label><a href="https://claude.ai/artifact/B6kPRT6k6rLGPeX2Roezpg" target="_blank" rel="noopener">open</a><span class="s">design/prestige-ladder.artifact.html</span></li>
 <li><label><input type="checkbox" data-id="TNVFvjzDNunAumXZtJTQWR"><span class="t">Unit Effects System</span></label><a href="https://claude.ai/artifact/TNVFvjzDNunAumXZtJTQWR" target="_blank" rel="noopener">open</a><span class="s">design/unit-effects-system.artifact.html</span></li>
@@ -75,7 +80,7 @@ input { width:17px; height:17px; accent-color:var(--ok); flex:none; }
 <li><label><input type="checkbox" data-id="JuQ8YnQjRfjeUWfyP55KMV"><span class="t">Effects Lab</span></label><a href="https://claude.ai/artifact/JuQ8YnQjRfjeUWfyP55KMV" target="_blank" rel="noopener">open</a><span class="s">E-0396</span></li>
 <li><label><input type="checkbox" data-id="FNT6bBXKtDQQLYWU93E2VS"><span class="t">Sprite Effects Lab</span></label><a href="https://claude.ai/artifact/FNT6bBXKtDQQLYWU93E2VS" target="_blank" rel="noopener">open</a><span class="s">E-0389</span></li>
 <li><label><input type="checkbox" data-id="7iJN9y8dsnLMtoyLLDE2gM"><span class="t">Unit Effects Trial</span></label><a href="https://claude.ai/artifact/7iJN9y8dsnLMtoyLLDE2gM" target="_blank" rel="noopener">open</a><span class="s">E-0399</span></li>
-<li><label><input type="checkbox" data-id="GTonsN5UCF53LcnhR72GKM"><span class="t">World Map Painting Trial</span></label><a href="https://claude.ai/artifact/GTonsN5UCF53LcnhR72GKM" target="_blank" rel="noopener">open</a><span class="s">E-0408</span></li>
+<li><label><input type="checkbox" data-id="GTonsN5UCF53LcnhR72GKM"><span class="t">World Map Painting Trial</span><span class="tag help">helpful</span></label><a href="https://claude.ai/artifact/GTonsN5UCF53LcnhR72GKM" target="_blank" rel="noopener">open</a><span class="s">only to repaint the map · E-0408</span></li>
 </ol>
 <h2>Art and voices <span class="n">6</span></h2>
 <ol class="list">

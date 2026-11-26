@@ -34,6 +34,8 @@ Every piece of knowledge has exactly one home. If you are about to write somethi
 
 Every live page, at claude.ai/artifact/&lt;id&gt;; the same list as one page with share ticks: [page-directory.artifact.html](page-directory.artifact.html), claude.ai/artifact/XK3BgjMJGndr3NXmQxG8XH. A page's source is in the repo, so an agent reads the file and needs no access to the page. Updated 2026-11-26. Superseded trial pages are left off; their experiment records keep the links.
 
+**For the build of factions, relationships, the world map and memories:** needed, Factions and Standing, Merc Relationships, World Map, World Map Grid (its code is the map generator) and Memories and Chronicle; helpful, Loot Catalogue (faction loot leans), Enemy Mods (faction quest mods), Quest Play, the Final Game Blueprint (build rules) and the World Map Painting Trial (only to repaint).
+
 **Core design pages** (the spec for the build; source in `docs/design/`)
 
 | Page | Link | Source |
