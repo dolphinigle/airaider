@@ -25,6 +25,11 @@
 // And for D-1103 point 497 (2026-11-27): Food follows D-0546 rule 2 (unmet only when the merc got none of its goods, a ration drawn counts): the first change on every seed is week 1 done (the Food penalty gone from the Morale); regenerated.
 // And for D-1123 (2026-11-26): relationships and the Morale moodlets. Checked first with the moodlets' points and the ±1% / ±3% effects set to 0: every seed matched the old golden on every snapshot (the week's interactions roll on a dice stream of their own; orientation, the spark and kin are hashed). With them on, the first change on every seed is a week's resolution where a friend or partner shared the quest or a building ("With a friend", +1 Morale on both): seed 1 week 12 done, 2 week 7 done, 3 week 5 done (m1 and m14 Morale 3.03 -> 4.03, 3.28 -> 4.28), 4 week 10 done (m3 and m70 -1.9 -> -0.9, -2.8 -> -1.8), 5 week 12 done, 6 week 18 done; regenerated; no seed stuck.
 // And for the merge of D-1123 with D-1103 point 497 (2026-11-27): both changes together, each checked alone above; regenerated.
+// And for D-1125 (2026-11-27): the world map's base biome on two gatherers' goods (x1.1 / x0.9; the base's cell hashed from the seed, no
+// s.rng draw): seed 4 (Forest: Hunter's Lodge, Mine) unchanged; the first change on the others is the first week a touched gatherer
+// makes goods: seed 1 (Waterside) week 1 done (wood 9.315 -> 9.415, the Work Yard), 2 (Volcanic) week 2 done (vegetables 1.864 -> 1.756,
+// the Farm x0.9), 3 (Riverlands) week 2 done (vegetables 1.600 -> 1.699, the Farm x1.1), 5 and 6 (Hills) week 2 done (vegetables down,
+// the Farm x0.9); regenerated (with the make-until read, goodsWeek, now at the goods factor too); no seed stuck.
 // unstaffed base value, D-0490) is the only reason to regenerate: `npx tsx test/wp-golden-gen.ts --write`, with a decision saying why.
 // Subset while working: WP_GOLDEN_SEEDS=1,2 npx vitest run test/wp-golden.test.ts (the full check takes ~4 min).
 import { readFileSync } from 'node:fs';

@@ -107,7 +107,7 @@ describe('D-1125: the biome effect', () => {
   });
 
   it('Waterside makes the Work Yard\'s goods x1.1, Savanna x0.9; its work output stays; the "why" is on the card', () => {
-    const [pl, ws, sv] = ['plains', 'waterside', 'savanna'].map(baseOn);
+    const pl = baseOn('plains'), ws = baseOn('waterside'), sv = baseOn('savanna');
     const eff = [pl, ws, sv].map(s => weekTiles(s, 'Work Yard').eff);
     expect(eff[1]! / eff[0]!).toBeCloseTo(1.1, 9);
     expect(eff[2]! / eff[0]!).toBeCloseTo(0.9, 9);

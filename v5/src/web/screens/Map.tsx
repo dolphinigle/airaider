@@ -36,9 +36,10 @@ const LAND_RECTS = FACTION_LAND.flatMap((f, c) => (f ? [{ c, f }] : []));
 const nameOf = (s: GameState, id: string): string => (id === 'base' ? "The company's base" : homeAt(id)?.name ?? locationAt(id)?.name ?? id);
 
 /** A text label drawn over the painting, with a dark halo for contrast on any ground. */
-const Label = ({ x, y, text, size = 0.42, bold = false }: { x: number; y: number; text: string; size?: number; bold?: boolean }) => (
-  <text x={x} y={y} className={`wm-label${bold ? ' b' : ''}`} fontSize={size} textAnchor="middle">{text}</text>
-);
+const Label = ({ x, y, text, size = 0.42, bold = false }: { x: number; y: number; text: string; size?: number; bold?: boolean }) => {
+  const half = Math.min(MAP_W / 2, text.length * size * 0.28); // about half its width, so a label near the edge stays on the map
+  return <text x={Math.max(half + 0.1, Math.min(MAP_W - half - 0.1, x))} y={y} className={`wm-label${bold ? ' b' : ''}`} fontSize={size} textAnchor="middle">{text}</text>;
+};
 
 /** A quest's pin: the enemy's portrait in a ring at its territory's middle; a won mark beside it. */
 function QuestPin({ p }: { p: MapPin }) {
