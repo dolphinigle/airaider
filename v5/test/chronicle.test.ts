@@ -43,7 +43,10 @@ describe('D-1121 the chronicle: entries written as things happen', () => {
       '1 quest_won 0: Ines Ashford won the quest "Hunt in the strangling jungle" at the strangling jungle, on easy.',
       "1 first 10: The company's first quest won: Ines Ashford at the strangling jungle.",
       '2 quest_won 0: Ines Ashford won the quest "Secure the primal wilds" at the primal wilds, on easy.',
-      '3 quest_won 0: Ines Ashford won the quest "Hunt in the spill town" at the spill town, on easy.',
+      // D-1126: week 3's board is dealt from a week stream the director no longer draws on (its own stream), and its event is a memory
+      '3 event 0: Dry Logs: The Work Yard has a good week: a little more comes out of it.',
+      '3 injured 0: Ines Ashford was hurt: Bruised Ribs (1★) at the red-moon ballroom.',
+      '3 quest_lost 0: Ines Ashford lost the quest "Secure the red-moon ballroom" at the red-moon ballroom, on easy.',
     ]);
     const first = s.chronicle![4]!;
     expect(first).toEqual({ week: 1, kind: 'first', people: [{ id: 'm1', role: 'who' }], all: ['m1', 'm2', 'm3'], place: 'wilderness/plants', about: { ref: 'won', difficulty: 'easy' }, rarity: P.memories.firstTier.won });
@@ -57,13 +60,15 @@ describe('D-1121 the chronicle: entries written as things happen', () => {
       'Y1 Spr | Ines Ashford joined the company: a 4½★ founder. | Epic+ | 1',
       'Y1 Spr | Won 2 quests. | Common | 2',
       "Y1 Spr | The company's first quest won: Ines Ashford at the strangling jungle. | Mythic | 1",
-      'Y1 Sum | Ines Ashford won the quest "Hunt in the spill town" at the spill town, on easy. | Common | 1',
+      'Y1 Sum | Dry Logs: The Work Yard has a good week: a little more comes out of it. | Common | 1', // D-1126: the week's event, the whole company's
+      'Y1 Sum | Ines Ashford was hurt: Bruised Ribs (1★) at the red-moon ballroom. | Common | 1',
+      'Y1 Sum | Ines Ashford lost the quest "Secure the red-moon ballroom" at the red-moon ballroom, on easy. | Common | 1',
     ]);
-    // Xiu Li never went: only its joining and, as one of the whole company, the first win
-    expect(memoryRows(s, 'm2').map(r => r.text)).toEqual(['Xiu Li joined the company: a 2★ founder.', "The company's first quest won: Ines Ashford at the strangling jungle."]);
+    // Xiu Li never went: only its joining and, as one of the whole company, the first win and (D-1126) the week's event
+    expect(memoryRows(s, 'm2').map(r => r.text)).toEqual(['Xiu Li joined the company: a 2★ founder.', "The company's first quest won: Ines Ashford at the strangling jungle.", 'Dry Logs: The Work Yard has a good week: a little more comes out of it.']);
     const v = chronicleView(s);
     expect(v.seasons.map(x => [x.when, x.rows.map(r => r.word)])).toEqual([['Y1 Spr', ['Epic+', 'Mythic']]]);
-    expect([v.shown, v.total]).toEqual([2, 7]);
+    expect([v.shown, v.total]).toEqual([2, 9]);
   });
 
   it('folding names the others who were there, and a lone Common entry stays a sentence', () => {
@@ -140,7 +145,7 @@ describe('D-1121 the writers read what changed and the events', () => {
       x.roster.mercs[0]!.injuries.push({ kind: 'arm', star: 2, name: 'Broken Arm', attr: 'STR', week: x.week });
       return [];
     });
-    expect(texts(t).at(-1)).toBe(`3 injured 2: Ines Ashford was hurt: Broken Arm (2★) at the spill town.`);
+    expect(texts(t).at(-1)).toBe(`3 injured 2: Ines Ashford was hurt: Broken Arm (2★) at the red-moon ballroom.`);
     expect(t.chronicle!.at(-1)!.place).toBe(run.quest.place.dir);
     t.phase = 'plan';
     const k = Object.keys(t.roster.mercs[1]!.skills)[0]!;
@@ -159,16 +164,16 @@ describe('D-1121 the writers read what changed and the events', () => {
     run.quest.bossName = 'the Lich Queen';
     const t = after(s, () => [{ t: 'questEnd', result: 'win', gold: 0, text: '' }]);
     expect(texts(t).slice(-3)).toEqual([
-      '3 quest_won 4: Ines Ashford won the quest "Hunt in the spill town" at the spill town, on hard.',
-      '3 boss_beaten 5: Ines Ashford beat the Lich Queen at the spill town, on hard.',
-      "3 first 11: The company's first hard quest won: Ines Ashford at the spill town.",
+      '3 quest_won 4: Ines Ashford won the quest "Secure the red-moon ballroom" at the red-moon ballroom, on hard.',
+      '3 boss_beaten 5: Ines Ashford beat the Lich Queen at the red-moon ballroom, on hard.',
+      "3 first 11: The company's first hard quest won: Ines Ashford at the red-moon ballroom.",
     ]);
     // an easy boss stays out (one entry an easy quest); a second hard win is no first
     const u = after(t, () => [{ t: 'questEnd', result: 'win', gold: 0, text: '' }]);
     expect(u.chronicle!.length - t.chronicle!.length).toBe(2);
     run.quest.difficulty = 'easy';
     const e = after(s, () => [{ t: 'questEnd', result: 'retreat', gold: 0, text: '' }]);
-    expect(texts(e).at(-1)).toBe('3 quest_lost 0: Ines Ashford lost the quest "Hunt in the spill town" at the spill town, on easy.');
+    expect(texts(e).at(-1)).toBe('3 quest_lost 0: Ines Ashford lost the quest "Secure the red-moon ballroom" at the red-moon ballroom, on easy.');
   });
 
   it("a captive kept from a quest names that quest's squad and place; a hire names where the recruit came from", () => {
@@ -189,13 +194,13 @@ describe('D-1121 both screens in the text game', () => {
     expect(textChoices(s).some(c => c.id === 'chronicle')).toBe(true);
     s = go(s, c => c.id === 'chronicle');
     const chron = renderScreen(s, textChoices(s));
-    expect(chron).toContain("Chronicle: the company's story, Rare and up (2 of 7 entries");
+    expect(chron).toContain("Chronicle: the company's story, Rare and up (2 of 9 entries");
     expect(chron).toContain("    The company's first quest won: Ines Ashford at the strangling jungle. (Mythic)");
     expect(chron).toContain('Memorial (0):');
     s = go(s, c => c.cmd.t === 'back');
     s = go(s, c => c.cmd.t === 'open' && c.cmd.screen === 'merc' && c.cmd.id === 'm1');
     const card = renderScreen(s, textChoices(s));
-    expect(card).toContain('  Memories (5; the Common ones folded by season):');
+    expect(card).toContain('  Memories (7; the Common ones folded by season):');
     expect(card).toContain('    Y1 Spr  Won 2 quests. (Common)');
   });
 });

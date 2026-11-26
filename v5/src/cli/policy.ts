@@ -38,6 +38,7 @@ import {
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
+import { rumoured } from '../engine/events';
 import { EMBASSY, decayAt, favourKey } from '../engine/factions';
 import { TOGGLE_LIFT, baseSlots, goodLevel, levelCap, hasWorkerJob, workerW, workerWp, itemDrawShare, rationDraw, needItems, needServing, openSlots, seedGold, servedItems, toggleCap, toggleLevel, toggleUnits, unlockedGoods } from '../engine/base';
 
@@ -204,6 +205,7 @@ export const HABITS = {
   rationSlot: { Food: 100, Drink: 100, Medicine: 90, Hygiene: 80, Clothing: 72 } as Record<string, number>, // a ration good's maker's first hand, while the good runs low, ranks just below this
   rationCostSlot: 97.5,   // W1 (E-0128): the maker of a good a leave need's first ration maker still costs (wood for the water yield): its first hand ranks here until that maker is bought (above the Mess Hall's Server foodSlot 97, Morale only; below the ration makers and a Prestige hold)
   rationShortSlot: { Food: 102, Drink: 102, Medicine: 92 } as Record<string, number>, // ... and just below this while its need holds under twice rationBuyFor weeks of the draw: above the goal's makers (90; E-0124 seed 3's only Hunter carried wood while the herbs ran out; always above them starved the wood, E-0125). E-0350 (D-0792): Food and Drink 102, above prestigeHoldSlot: since D-0666 every Prestige building holds only with its workers, and the hold took the water maker's hands while mercs left over Drink (seeds 2, 6, 10, 2 to 8 mercs)
+  closedMarketWeeks: 1,   // D-1126: with Market Closed rumoured for next week, each ration is bought this many weeks further (the closed week's draw)
   rationBuyWeeks: { Food: 2, Drink: 2, Medicine: 1.5, Hygiene: 1.5, Clothing: 1.5 } as Record<string, number>, // buys a ration good at the Market when stock plus last week's making is under this many weeks of the draw (rationBuyFor: Hygiene and Clothing only once their core building stands)
   rationDropBonus: 1,     // a quest's drop of a ration good under rationBuyWeeks x 2 weeks of the draw counts this many times its value again (D-0452 item 3: quests that pay them)
   minHpToGo: 0.5,         // D-0451: a merc with a carried wound below this share of its max HP stays home (unless on a risky pick)
@@ -381,7 +383,9 @@ const useOf = (s: GameState, g: string): number => Math.max(s.base.flows[g]?.use
  * basket is Morale.
  */
 const rationBuyFor = (s: GameState, need: string): number =>
-  (LEAVE_NEEDS as readonly string[]).includes(need) || need === 'Medicine' || (P.morale.unmetPenalty[need] ?? 0) > 0 || s.base.buildings[NEED_BUILDING[need as keyof typeof NEED_BUILDING]] ? HABITS.rationBuyWeeks[need] ?? 0 : 0;
+  (LEAVE_NEEDS as readonly string[]).includes(need) || need === 'Medicine' || (P.morale.unmetPenalty[need] ?? 0) > 0 || s.base.buildings[NEED_BUILDING[need as keyof typeof NEED_BUILDING]] ? (HABITS.rationBuyWeeks[need] ?? 0) + (marketClosing(s) ? HABITS.closedMarketWeeks : 0) : 0;
+/** D-1126: a player who reads the paper: the Market's closing next week is rumoured now (forecasts come true), so the rations are stocked further. */
+const marketClosing = (s: GameState): boolean => (s.events?.ahead ?? []).some(p => p.id === 'market.closed' && p.week === s.week + 1 && rumoured(p, s.week));
 /** D-0458: a good drawn only by a ration that costs nothing short now (rationBuyFor 0) and used by nothing else last week. */
 const freeRationOnly = (s: GameState, g: string): boolean => {
   const d = rationDraws(s).get(g);
@@ -2931,7 +2935,10 @@ function rationAct(s: GameState): Act | null {
     const want = Math.max(draw * weeks, need === 'Food' ? winterNeed(s, g) * (isHalt(s) ? 1 : 0.5) : 0); // before the halt the base makes most of it; in it the stall is the only source
     if ((s.stock[g] ?? 0) + made >= want || (need === 'Medicine' && rationWeeks(s, need) >= weeks)) continue;
     const c = peek(s, at).find(x => x.cmd.t === 'buyWare' && s.quest.market.find(w => w.id === (x.cmd as { ware: string }).ware)?.good === g);
-    const keep = need === 'Food' && isHalt(s) && halted(g) ? goldReserve(s) - winterKeep(s) : goldReserve(s) * (need === 'Food' || need === 'Drink' ? 1 : 2); // E-0376: the winter bundle's own gold
+    // D-1126: a Food or Drink short of this very week's draw is bought with the winter keep too: the keep is for food, and a merc short now
+    // walks before winter comes (seed 7: 128 gold held for a 150-gold winter bundle while the company starved; its free-Food weeks had saved it)
+    const starving = (need === 'Food' || need === 'Drink') && (s.stock[g] ?? 0) + made < draw;
+    const keep = (need === 'Food' && isHalt(s) && halted(g)) || starving ? goldReserve(s) - winterKeep(s) : goldReserve(s) * (need === 'Food' || need === 'Drink' ? 1 : 2); // E-0376: the winter bundle's own gold
     if (!c || s.gold - Number(c.preview?.price ?? 0) < keep) continue;
     // B5 (E-0148): before paying the stall, the Jobs settle (a new maker's hand) and this week's making is read as the Week plan
     // projects it (last week's making knows nothing of a maker built this week)

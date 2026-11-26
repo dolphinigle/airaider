@@ -30,6 +30,7 @@ export interface PostedEvent {
   id: string; week: number; paper: number; poster: Poster; class: EventClass; star: number;
   title: string; line: string; good?: boolean;
   conds?: string[]; gave?: string; people?: string[]; faction?: string;
+  deals?: string[];        // the work it put on the board (quest ids; part 2's threats)
   about?: { event: string; week: number };
   flavor?: string; comment?: { unit: string; line: string };
   start?: boolean; memory?: boolean; review?: string[];

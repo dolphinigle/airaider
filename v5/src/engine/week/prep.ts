@@ -18,13 +18,16 @@ export function prepKey(s: GameState): string {
 }
 
 /** What the copy held before its next-week start, so the start's own additions can be told apart. */
-export interface PrepMark { key: string; requests: Set<string>; tickets: Set<string>; hidden: Set<string>; stock: Record<string, number>; log: number }
+export interface PrepMark { key: string; requests: Set<string>; tickets: Set<string>; hidden: Set<string>; stock: Record<string, number> }
 export function prepMark(c: GameState): PrepMark {
   return {
     key: prepKey(c), requests: new Set(c.ai.requests.map(r => r.id)), tickets: new Set(c.roster.tickets.map(t => t.id)),
-    hidden: new Set(Object.keys(c.roster.hidden ?? {})), stock: { ...c.stock }, log: c.events?.log?.length ?? 0,
+    hidden: new Set(Object.keys(c.roster.hidden ?? {})), stock: { ...c.stock },
   };
 }
+
+/** D-1126: the events state without its log (the real state keeps its own; the start's posts travel apart). */
+const noLog = (e: GameState['events']): GameState['events'] => { const { log: _, ...rest } = e; void _; return rest; };
 
 /** Keep the copy's next-week start in the real state (s.prep) and file its new AI requests there. */
 export function keepPrep(s: GameState, c: GameState, mark: PrepMark, ev: GameEvent[]): void {
@@ -32,8 +35,8 @@ export function keepPrep(s: GameState, c: GameState, mark: PrepMark, ev: GameEve
   for (const [g, n] of Object.entries(c.stock)) { const d = n - (mark.stock[g] ?? 0); if (Math.abs(d) > 1e-9) stock[g] = d; }
   const hidden = Object.fromEntries(Object.entries(c.roster.hidden ?? {}).filter(([id]) => !mark.hidden.has(id)));
   const prep: PrepWeek = {
-    // D-1126: the events state without its log, and apart the events the start posted (the real week posts its own resolution's)
-    week: c.week, key: mark.key, nextId: c.nextId, events: { ...c.events, log: [] }, posted: (c.events?.log ?? []).slice(mark.log), board: c.quest.board, market: c.quest.market, contracts: c.contracts, ...(c.broker ? { broker: c.broker } : {}),
+    // D-1126: the events state without its log, and apart the events its start posted (the real week posts its own resolution's)
+    week: c.week, key: mark.key, nextId: c.nextId, events: noLog(c.events), posted: (c.events?.log ?? []).filter(e => e.start && e.paper === c.week), board: c.quest.board, market: c.quest.market, contracts: c.contracts, ...(c.broker ? { broker: c.broker } : {}),
     tickets: c.roster.tickets.filter(t => !mark.tickets.has(t.id)), hidden, stock, tally: { ...c.tally }, ev,
   };
   s.prep = prep;
@@ -50,7 +53,8 @@ export function checkPrep(s: GameState): void {
 
 /** Leaving the report with a prepared week: take what the copy made; s.rng draws nothing for it. */
 export function adoptPrep(s: GameState, p: PrepWeek, ev: GameEvent[]): void {
-  s.events = { ...p.events, log: [...(s.events?.log ?? []), ...(p.posted ?? [])] }; // D-1126: the real week's posts, then the start's
+  const log = [...(s.events?.log ?? []), ...(p.posted ?? [])]; // D-1126: the real week's posts, then the start's
+  s.events = { ...p.events, ...(log.length ? { log } : {}) };
   s.quest.run = null;
   s.quest.plan = { quest: null, squad: [] };
   s.quest.board = p.board;

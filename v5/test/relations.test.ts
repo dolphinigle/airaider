@@ -266,25 +266,28 @@ describe('D-1123 leaving and the slight effects', () => {
 });
 
 describe('D-1123 a seeded game: the week step', () => {
-  it('seed 7, the auto-player for 30 weeks: the notices (each naming the interaction that tipped it) and a card\'s Relations', () => {
-    let s = newGame({ seed: 7 });
+  // D-1126: seed 2 (seed 7's company, its events redrawn, starves in its first winter: too few left for ties to read)
+  it('seed 2, the auto-player for 30 weeks: the notices (each naming the interaction that tipped it) and a card\'s Relations', () => {
+    let s = newGame({ seed: 2 });
     for (let guard = 0; s.history.length < 30 && guard < 20000; guard++) s = step(s, autoPick(s, choices(s))!.cmd).state;
     const ties = (s.chronicle ?? []).filter(e => e.kind === 'tie').map(e => `${e.week} ${memoryText(s, e)}`);
     expect(ties).toEqual([
-      '9 Ines Ashford and Sela Thorne became rivals (a bad time at the base).',
-      '12 Ines Ashford and Wren Greaves became friends (a good time at the base).',
-      '23 Wren Greaves and Fenn Marsh became friends (a good time at the base).',
-      '24 Xiu Li and Wren Greaves became friends (a good time at the base).',
-      '25 Ines Ashford and Sela Thorne buried the hatchet.', // the opinion faded back over the line: no interaction tipped it
-      '25 Wren Greaves and Fenn Marsh drifted apart.',
-      '29 Ines Ashford and Sela Thorne became rivals (a bad time at the base).',
-      '29 Wren Greaves and Fenn Marsh became friends (a good time at the base).',
+      '5 Pell Fallow and Lian Zhao became friends (a good time at the base).',
+      '6 Pell Fallow and Gale Vale became friends (a good time at the base).',
+      '8 Lian Zhao and Gale Vale became rivals (a bad time at the base).',
+      '13 Lian Zhao and Vera Moroz became friends (a good time at the base).',
+      '18 Pell Fallow and Gale Vale became good friends (a good time at the base).',
+      '19 Pell Fallow and Vera Moroz became rivals (a bad time at the base).',
+      '23 Pell Fallow and Lian Zhao drifted apart.',
+      '23 Pell Fallow and Gale Vale became good friends (a good time at the base).',
+      '24 Lian Zhao and Gale Vale buried the hatchet.', // the opinion faded back over the line: no interaction tipped it
+      '26 Gale Vale and Pell Fallow fell in love.',
     ]);
     expect(s.report!.company).toBeUndefined(); // week 30 posted nothing
     expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      'friend of Wren Greaves · 40 · 3 · good at the base (week 30)', // 39.75: short of Good friend's 40
-      'rival of Sela Thorne · -18 · -1 · bad at the base (week 29)',
-      'on good terms with Fenn Marsh · 17 · -1 · good at the base (week 30)',
+      'lover of Gale Vale · 100 · 7 · good at the base (week 30)',
+      'rival of Vera Moroz · -21 · -2 · bad on the quest "Hunt in the grey shore" (week 30)',
+      'on good terms with Lian Zhao · 12 · -4 · good at the base (week 30)',
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {
