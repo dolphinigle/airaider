@@ -3,7 +3,7 @@
 // every field against the request (picks on their deal, short lines, no digits, no markup) and keeps the fallback for a bad one.
 // Inputs are words only: the model never sees a number (D-0278).
 
-export type AiKind = 'quest' | 'run' | 'recruit' | 'abilities' | 'material' | 'forge' | 'theme' | 'report';
+export type AiKind = 'quest' | 'run' | 'recruit' | 'abilities' | 'material' | 'forge' | 'theme' | 'report' | 'moment';
 
 interface ReqBase {
   id: string;              // `${kind}:${ref}`: one request per artifact (D-0309, single-shot)
@@ -106,7 +106,17 @@ export interface ReportReq extends ReqBase {
   speakers: { unit: string; who: string; about: string; ties?: string }[]; // ties: D-1123's blurb for each other speaker with family or a status // who: name, race, gender, background; about: the week's event in words
 }
 
-export type AiRequest = QuestReq | RunReq | RecruitReq | AbilitiesReq | MaterialReq | ForgeReq | ThemeReq | ReportReq;
+/**
+ * D-1127 (D-1103 point 492): the paper's moment of the week, one interaction between two mercs: good or bad, the place in words, and
+ * each merc's data (name, persona, personality traits, sample lines, how they stand to the other); the model writes the one line.
+ */
+export interface MomentReq extends ReqBase {
+  kind: 'moment';
+  good: boolean; place: string;
+  pair: { name: string; persona: string; traits: string[]; examples: string[]; tie: string }[];
+}
+
+export type AiRequest = QuestReq | RunReq | RecruitReq | AbilitiesReq | MaterialReq | ForgeReq | ThemeReq | ReportReq | MomentReq;
 
 export interface AiState { requests: AiRequest[] }
 

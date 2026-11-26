@@ -24,7 +24,7 @@ import { BATTLE_ITEMS, type BattleItemDef } from '../engine/data';
 import type { Stack } from '../engine/types';
 import { isDread, stallGold } from '../engine/base/tree';
 import {
-  P, CAPTIVE_MARKET, DECAY_NODE, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
+  P, CAPTIVE_MARKET, DECAY_NODE, sellables, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, worldSquad, treeOf, wage, NEED_OF, RELIC_NODE, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE, FORGE, forgeSkill, forgerOf,
   baseLevel, lessonFor, lessonStatus, lessonsOf, skillCap, starCap, studentsOf, teachable, trainersOf, traineeOf, teacherSkill, awayIds, OBEDIENCE,
   BROKER, askedLevel, openRequests, requestMatches, requestNear, requestPay, sliderTop, captivePrice,
@@ -38,7 +38,7 @@ import {
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
-import { rumoured } from '../engine/events';
+import { rumoured, takeRange } from '../engine/events';
 import { EMBASSY, decayAt, favourKey } from '../engine/factions';
 import { TOGGLE_LIFT, baseSlots, goodLevel, levelCap, hasWorkerJob, workerW, workerWp, itemDrawShare, rationDraw, needItems, needServing, openSlots, seedGold, servedItems, toggleCap, toggleLevel, toggleUnits, unlockedGoods } from '../engine/base';
 
@@ -827,7 +827,7 @@ export function chooseQuest(s: GameState): Chosen | null {
       if (itemSlots(q)) for (const alt of e.alts ?? []) { const p2 = packFor(s, q, alt); if (p2.win > pk.win + HABITS.itemMinGain) { pk = p2; e.squad = alt; e.win = p2.empty; } }
       const gain = pk.win - pk.empty, win = Math.min(1, e.win + gain);
       const cost = Object.entries(pk.items).reduce((a, [, i]) => a + Object.entries(itemCost(s, q, BATTLE_ITEMS.find(d => d.id === i)!)).reduce((b, [g, n]) => b + n * goodValueOf(g) * P.base.wpToGold, 0), 0);
-      if (!risky) seen[q.difficulty] = { win, downs: e.downs, empty: e.win, items: Object.keys(pk.items).length };
+      if (!risky && !q.threat) seen[q.difficulty] = { win, downs: e.downs, empty: e.win, items: Object.keys(pk.items).length };
       // E-0355 (D-0828): a nightmare in its last week is lost unsent, so it goes at lower odds then (before, the usual line: wait for them)
       const line = q.difficulty === 'nightmare' && q.stands === s.week ? HABITS.nightmareLastWin : HABITS.minWin;
       if (win < (risky ? HABITS.riskyWin : line) || (risky && e.downs >= 0.5)) continue;
@@ -836,7 +836,7 @@ export function chooseQuest(s: GameState): Chosen | null {
       // E-0376: never the only worker of a Prestige building whose absence dims the base (bestSquad sends one only when the squad cannot
       // fill without it; seed 2 then sent its Scribe every week, held fell to 0 and every need building went dark)
       if (e.squad.some(id => crashKeepers(s).has(id))) continue;
-      const value = win * (q.budget * (1 + e.checks) + rationDropValue(s, q) + lobbiedFavour(q)) - HABITS.itemCostShare * cost - e.downs * injuryFee(dealtStar(q)) - e.dim * HABITS.awayDimCost * q.budget;
+      const value = win * (q.budget * (1 + e.checks) + rationDropValue(s, q) + lobbiedFavour(q) + threatStake(s, q)) - HABITS.itemCostShare * cost - e.downs * injuryFee(dealtStar(q)) - e.dim * HABITS.awayDimCost * q.budget;
       if (!best || value > best.value) best = { quest: q.id, squad: e.squad, win, items: pk.items, value };
       break; // the safer squad, when it qualifies
     }
@@ -846,6 +846,19 @@ export function chooseQuest(s: GameState): Chosen | null {
   const out = best && { quest: best.quest, squad: best.squad, win: best.win, items: best.items };
   CHOSEN.set(key, out);
   return out;
+}
+
+/**
+ * D-1127: a simple habit, not tuned: a threat card counts what a win saves (sent at the usual odds, so a raid it can win goes and one it
+ * would likely lose is left): a raid the gold the raiders would take (the middle of 2-3x its pay, what is held), an escape the unit's
+ * sale price.
+ */
+function threatStake(s: GameState, q: GameState['quest']['board'][number]): number {
+  const t = q.threat;
+  if (!t) return 0;
+  if (t.kind === 'escape') return sellables(s).find(x => x.id === t.unit)?.price ?? 0;
+  const [lo, hi] = takeRange(q);
+  return Math.min(Math.max(0, s.gold), (lo + hi) / 2);
 }
 
 /** D-1124: a simple habit, not tuned: a faction quest of the faction it lobbies (HABITS.embassyFaction) counts its free favour's worth in

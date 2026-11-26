@@ -1,0 +1,229 @@
+// engine/events/threats.ts: D-1127, events part 2 (docs/design/events.artifact.html "What events do", the Event list's threats, merc
+// moments and company mood; D-1103 points 481-494), built on D-1126's postEvent and the director.
+//
+// Threats (points 481-487): an extra card on the board, one per live threat (quest/board makeThreatQuest), answering it is the week's one
+// send, one try, a deadline (its card's `stands`), a consequence printed on the card that lands when it is left by the deadline or lost.
+// Three sources: the bandits' raid clock (from P.threats.raidFromRungs, every 6-8 weeks), a faction in debt (1 in 18 a week), the escape
+// attempt (the director's bad pool, while captives or thralls are held). `threatStart` deals the cards at the week's start, after the
+// board, on its own dice stream (the seed and the week), so no other system's rolls move; `eventsWeek` lands what is due as the week
+// resolves (before Morale is set, so the moodlets count this week): the threats' consequences, the mood events' moodlets, a solo moment
+// and the paper's moment of the week (its line written ahead by the AI, a template with the AI off).
+
+import { P } from '../params';
+import type { GameEvent, GameState, Interaction, Merc, Quest, QuestThreat } from '../types';
+import { chance, float, int, pick, seedRng } from '../rng';
+import { hash } from '../util';
+import { FACTION } from '../data/factions';
+import { raceWord } from '../data';
+import { factionsInDebt, favour, originOf } from '../factions';
+import { runningRelations, shapeName } from '../factions/relations';
+import { makeThreatQuest, questLocation, questValue } from '../quest/board';
+import { rungsPaid } from '../base/ladder';
+import { escapeUnit } from '../roster';
+import { dropMoodlet, giveMoodlet } from '../relations/moodlets';
+import { familyOf, genderOf, kinName, kinTie, raceOf } from '../relations/kin';
+import { isCouple, pairOf } from '../relations';
+import { remember } from '../chronicle';
+import { starTier } from '../inventory';
+import { momentPlace, momentRequest } from '../text/ai';
+import { dateShort } from '../calendar';
+import { postEvent } from './post';
+import { ESCAPE, EVENT_BY_ID, POSTS, SOLO } from './data';
+
+const nameOf = (s: GameState, id: string): string => s.roster.mercs.find(m => m.id === id)?.name ?? id;
+const first = (name: string): string => name.split(' ')[0]!;
+
+// ------------------------------------------------------------ the threat card's words (both UIs)
+
+/** Point 486: what the raiders would take, 2-3x the raid's pay (its value: gold and drops), as [low, high]. */
+export const takeRange = (q: Quest): [number, number] => [Math.round(P.threats.raidTake[0]! * questValue(q)), Math.round(P.threats.raidTake[1]! * questValue(q))];
+
+/** The consequence printed on a threat card (point 486): what lands if it is left by its deadline or lost. */
+export function threatStakes(s: GameState, q: Quest): string {
+  const t = q.threat!, by = `${dateShort(s, t.due)} (week ${t.due})`, k = P.moodlets.kinds.raided!;
+  if (t.kind === 'escape') return `if left by ${by} or lost: ${t.name ?? t.unit} is gone for good`;
+  const [lo, hi] = takeRange(q);
+  return `if left by ${by} or lost: the ${t.kind === 'debt' ? 'debt collectors' : 'raiders'} take ${lo}-${hi} gold (2-3x its pay) and everyone is "${k.label}" (−${Math.abs(k.points)} Morale points, fading over ${k.weeks} weeks)${t.kind === 'debt' ? '; the debt stays either way' : ''}`;
+}
+/** The card's threat line: what it is, the weeks left, one try, the stakes. */
+export function threatLine(s: GameState, q: Quest): string {
+  const t = q.threat!, left = (q.stands ?? s.week) - s.week + 1, what = t.kind === 'raid' ? 'RAID' : t.kind === 'debt' ? `DEBT COLLECTORS (${FACTION[t.faction ?? '']?.name ?? t.faction})` : `ESCAPE (${t.name ?? t.unit})`;
+  return `THREAT ${what}: ${left <= 1 ? 'its last week' : `${left} weeks left`}, one try; ${threatStakes(s, q)}`;
+}
+
+/** The card's title and hook (fixed words: the card is the warning, its stakes must read exactly; no AI card call). */
+function threatText(s: GameState, q: Quest): { title: string; hook: string } {
+  const t = q.threat!, place = questLocation(q).name.replace(/^The /, 'the '), by = `by ${dateShort(s, t.due)}`;
+  if (t.kind === 'raid') return { title: `Raiders' camp at ${place}`, hook: `Bandits are gathering at ${place}, and they mean to raid the fort. Beat them ${by}.` };
+  if (t.kind === 'debt') { const f = FACTION[t.faction!]!; return { title: `${POSTS.debt.title} of ${f.name}`, hook: `${f.name} has sent soldiers to collect what the company owes. They camp at ${place}. Beat them ${by}.` }; }
+  return { title: `${EVENT_BY_ID[ESCAPE]!.title}: ${t.name}`, hook: `${t.name} broke out and is hiding at ${place}. Catch them ${by}, or they are gone for good.` };
+}
+
+// ------------------------------------------------------------ the week's start: the threat cards dealt
+
+/**
+ * D-1127: the week's threats, at its start after the board is made (week/index.ts dealWeek), on their own dice stream: the bandits'
+ * raid clock (point 487: from a set Prestige, P.threats.raidFromRungs, then every 6-8 weeks, due in 4), each faction in debt (1 in 18 a
+ * week, none while its own card is up; its weird mod half the time), and the escape attempt the director dealt this week (a captive or
+ * thrall picked, its card due in 3). Each card is an extra card on the board, announced by its headline (the card is the warning).
+ */
+export function threatStart(s: GameState, ev: GameEvent[]): void {
+  const T = P.threats, w = s.week, st = s.events, main = s.rng;
+  s.rng = seedRng(hash(`${s.seed}:threats:${w}`));
+  const due = (n: number): number => w + n - 1, specs: QuestThreat[] = [];
+  if (st.raidNext == null && rungsPaid(s) >= T.raidFromRungs) st.raidNext = w;
+  if (st.raidNext != null && w >= st.raidNext) { specs.push({ kind: 'raid', due: due(T.raidWeeks) }); st.raidNext = w + int(s.rng, T.raidEvery[0]!, T.raidEvery[1]!); }
+  for (const f of factionsInDebt(s)) {
+    if (!s.quest.board.some(q => q.threat?.kind === 'debt' && q.threat.faction === f.id) && chance(s.rng, T.debtChance)) specs.push({ kind: 'debt', due: due(T.raidWeeks), faction: f.id });
+  }
+  const escaped = st.active.some(a => a.id === ESCAPE), held = [...(s.roster.pens ?? []), ...s.roster.thralls];
+  if (escaped && held.length) { const u = pick(s.rng, held); specs.push({ kind: 'escape', due: due(T.escapeWeeks), unit: u.id, name: u.name }); }
+  for (const t of specs) {
+    const q = makeThreatQuest(s, t);
+    Object.assign(q, threatText(s, q));
+    s.quest.board.push(q);
+    announce(s, q, ev);
+  }
+  if (escaped && !held.length) { const e = (st.log ?? []).find(x => x.id === ESCAPE && x.paper === w); if (e) e.gave = 'Nobody was held any more: nothing came of it.'; }
+  s.rng = main;
+}
+
+/** A threat's headline (the card is its announcement); the escape's headline is the director's, given its card here. */
+function announce(s: GameState, q: Quest, ev: GameEvent[]): void {
+  const t = q.threat!, stakes = threatStakes(s, q);
+  if (t.kind === 'escape') {
+    const e = (s.events.log ?? []).find(x => x.id === ESCAPE && x.paper === s.week);
+    if (e) { e.deals = [q.id]; e.gave = `${t.name} broke out: the card "${q.title}" is on the board, ${stakes}.`; }
+    return;
+  }
+  const f = t.faction ? FACTION[t.faction] : undefined, P_ = t.kind === 'raid' ? POSTS.raid : POSTS.debt;
+  const line = t.kind === 'raid' ? `Bandits are gathering to raid the fort. Their camp is on the board ("${q.title}"), ${stakes}.`
+    : `${f!.name} wants its debt (favour ${Math.round(favour(s, f!.id))}) and sends soldiers to collect. Their camp is on the board ("${q.title}")${q.faction?.weird ? ', with their own weird mod' : ''}, ${stakes}.`;
+  postEvent(s, { id: P_.id, poster: 'threats', class: P_.class, star: P_.star, title: f ? `${P_.title} from ${f.name}` : P_.title, line, good: false, start: true, deals: [q.id], ...(f ? { faction: f.id } : {}) }, ev);
+}
+
+// ------------------------------------------------------------ the week's resolution
+
+/**
+ * D-1127, the week resolves (week/index.ts resolveWeek, after the relationships' week, before Morale is set): the threats due land, the
+ * mood events give their moodlets, a solo moment may come, and the week's moment is picked for the paper. Returns the report's lines.
+ */
+export function eventsWeek(s: GameState, away: string[], ev: GameEvent[]): string[] {
+  const lines = threatEnd(s, away, ev);
+  moodWeek(s);
+  lines.push(...soloWeek(s, ev));
+  momentOfWeek(s);
+  return lines;
+}
+
+/** Points 486-487: a threat sent on and lost, or left on its deadline week, lands its consequence; a win pays as usual (its quest memory). */
+function threatEnd(s: GameState, away: string[], ev: GameEvent[]): string[] {
+  const run = away.length ? s.quest.run : null, out: string[] = [];
+  for (const q of s.quest.board) {
+    if (!q.threat) continue;
+    const sent = run?.quest.id === q.id;
+    if (sent ? run!.result === 'win' : q.stands !== s.week) continue;
+    const line = land(s, q, sent, ev);
+    if (line) out.push(line);
+  }
+  return out;
+}
+
+/** The consequence (point 486): a raid takes 2-3x its pay in gold (what is held, never into debt) and everyone gets Raided; an escape's unit is gone. */
+function land(s: GameState, q: Quest, lost: boolean, ev: GameEvent[]): string {
+  const t = q.threat!;
+  if (t.kind === 'escape') return escapeUnit(s, t.unit ?? '', ev) ? `${t.name} got away: the escape was ${lost ? 'not stopped (the quest was lost)' : 'never answered'}. They are gone for good.` : '';
+  const T = P.threats, r = seedRng(hash(`${s.seed}:raided:${q.id}`)), mult = T.raidTake[0]! + (T.raidTake[1]! - T.raidTake[0]!) * float(r);
+  const want = Math.round(mult * questValue(q)), taken = Math.max(0, Math.min(want, s.gold)), k = P.moodlets.kinds.raided!;
+  s.gold -= taken;
+  for (const m of s.roster.mercs) giveMoodlet(m, 'raided', s.week);
+  const who = t.kind === 'debt' ? `The debt collectors of ${FACTION[t.faction!]?.name ?? t.faction}` : 'The raiders';
+  const line = `${who} ${lost ? 'beat the squad sent against them' : 'came unopposed'} and took ${taken} gold${taken < want ? ` (all there was; they came for ${want})` : ''}. Everyone is ${k.label} (−${Math.abs(k.points)} Morale points, fading over ${k.weeks} weeks).${t.kind === 'debt' ? ' The debt stays.' : ''}`;
+  postEvent(s, { id: POSTS.raided.id, poster: 'threats', class: POSTS.raided.class, star: POSTS.raided.star, title: POSTS.raided.title, line, good: false, ...(t.faction ? { faction: t.faction } : {}) }, ev);
+  return line;
+}
+
+/** Point 494: this week's mood events give their moodlets (everyone, the race or the gender picked when it happened), felt this week. */
+function moodWeek(s: GameState): void {
+  for (const a of s.events?.active ?? []) {
+    const m = EVENT_BY_ID[a.id]?.mood;
+    if (m) for (const x of s.roster.mercs) if (m.who === 'all' || (m.who === 'race' ? raceOf(x) : genderOf(x)) === a.who) giveMoodlet(x, m.moodlet, s.week);
+  }
+}
+
+// ------------------------------------------------------------ solo moments (point 492)
+
+/** An origin faction's running conflict, if any. */
+const conflictOf = (s: GameState, id: string) => runningRelations(s).find(e => e.stance === 'conflict' && (e.a === id || e.b === id));
+/** The merc's off-screen kin (the family tree's people who are not units), for the letters. */
+const homeKin = (s: GameState, m: Merc): string[] => familyOf(s, m.id).filter(k => s.relations?.kin[k] && !s.relations.kin[k]!.unit);
+
+/** Who a solo moment fits (the Event list): off-screen kin (the letters), the only one of their race 12+ weeks in, an origin faction, one at war. */
+export function soloFits(s: GameState, m: Merc, id: string): boolean {
+  switch (id) {
+    case 'letter': case 'badNews': return homeKin(s, m).length > 0;
+    case 'homesick': return s.week - m.joined >= P.moments.homesickWeeks && !s.roster.mercs.some(x => x !== m && raceOf(x) === raceOf(m));
+    case 'comrade': return !!originOf(s, m);
+    case 'worried': { const f = originOf(s, m); return !!f && !!conflictOf(s, f.id) && !m.moodlets?.some(x => x.kind === 'worried'); }
+    default: return false;
+  }
+}
+/** The moment's line (plain words, the template; Claude's wording). */
+function soloLine(s: GameState, m: Merc, id: string): string {
+  const kin = homeKin(s, m), k = kin.length ? kinName(s, kin[hash(`${s.seed}:${s.week}:${m.id}:kin`) % kin.length]!) : 'family', f = originOf(s, m);
+  switch (id) {
+    case 'letter': return `${m.name} got a letter from ${k}: all is well at home.`;
+    case 'badNews': return `${m.name} got a letter from ${k}, and the news from home is bad.`;
+    case 'homesick': return `${m.name} is the only ${raceWord(raceOf(m))} in the company and misses their own people.`;
+    case 'comrade': return `An old comrade from ${f?.name ?? 'home'} sends ${m.name} word from home.`;
+    default: { const e = f ? conflictOf(s, f.id) : undefined, other = e ? FACTION[e.a === f!.id ? e.b : e.a]?.name : undefined; return `${f?.name ?? 'Home'} is in a ${e ? shapeName(e).toLowerCase() : 'conflict'}${other ? ` with ${other}` : ''}, and ${m.name} worries for home.`; }
+  }
+}
+
+/**
+ * Point 492: a solo moment, on a 1-in-3 weekly clock (its own dice stream), to a merc it fits and who had none within 6 weeks: a ±3
+ * Morale moodlet and a news item. Worried lasts while its faction's conflict runs (dropped here when it ends).
+ */
+function soloWeek(s: GameState, ev: GameEvent[]): string[] {
+  const M = P.moments, r = seedRng(hash(`${s.seed}:solo:${s.week}`)), st = (s.events.solo ??= {});
+  for (const m of s.roster.mercs) { const f = originOf(s, m); if (m.moodlets?.some(x => x.kind === 'worried') && !(f && conflictOf(s, f.id))) dropMoodlet(m, 'worried'); }
+  for (const id of Object.keys(st)) if (s.week - st[id]! >= M.soloGapWeeks || !s.roster.mercs.some(m => m.id === id)) delete st[id];
+  if (!chance(r, M.soloChance)) return [];
+  const ok = s.roster.mercs.filter(m => st[m.id] == null && SOLO.some(([id]) => soloFits(s, m, id)));
+  if (!ok.length) return [];
+  const m = pick(r, ok), [id, title, star, moodlet] = pick(r, SOLO.filter(([x]) => soloFits(s, m, x)));
+  giveMoodlet(m, moodlet, s.week);
+  st[m.id] = s.week;
+  const k = P.moodlets.kinds[moodlet]!, line = soloLine(s, m, id);
+  const gave = `${m.name}: ${k.label} (${k.points > 0 ? '+' : '−'}${Math.abs(k.points)} Morale points, ${k.weeks ? `${k.weeks} weeks` : 'while it lasts'}).`;
+  postEvent(s, { id: `solo.${id}`, poster: 'company', class: 'news', star, title, line, good: k.points > 0, people: [m.id], gave }, ev);
+  return [`${title}: ${line} ${gave}`];
+}
+
+// ------------------------------------------------------------ the moment of the week (point 492)
+
+/** The template line with the AI off (plain words; Claude's wording), hashed from the pair and the week. */
+export function momentTemplate(s: GameState, i: Interaction): string {
+  const a = first(nameOf(s, i.a)), b = first(nameOf(s, i.b)), at = momentPlace(i);
+  const good = [`${a} and ${b} worked well together ${at}.`, `${a} helped ${b} out ${at}.`, `${a} and ${b} shared a laugh ${at}.`];
+  const bad = [`${a} and ${b} argued ${at}.`, `${a} and ${b} got in each other's way ${at}.`, `${a} said something that stung ${b} ${at}.`];
+  const xs = i.good ? good : bad;
+  return xs[hash(`${s.seed}:${s.week}:${i.a}:${i.b}:moment`) % xs.length]!;
+}
+
+/**
+ * Point 492: one interaction of the week (D-1123 records them, `s.relations.week`) is the paper's moment of the week: a 1★ notice and a
+ * `moment` memory, a tied pair preferred (a status, a couple or kin), picked on its own dice stream. Its line is the AI's, asked now and
+ * written ahead of the paper (text/ai.ts momentRequest); the template stands with the AI off.
+ */
+function momentOfWeek(s: GameState): void {
+  const here = (id: string): boolean => s.roster.mercs.some(m => m.id === id);
+  const xs = (s.relations?.week ?? []).filter(i => here(i.a) && here(i.b));
+  if (!xs.length) return;
+  const tied = xs.filter(i => { const p = pairOf(s, i.a, i.b); return (!!p && (p.status !== 0 || isCouple(p))) || !!kinTie(s, i.a, i.b); });
+  const i = pick(seedRng(hash(`${s.seed}:moment:${s.week}`)), tied.length ? tied : xs), line = momentTemplate(s, i);
+  const dir = i.where === 'quest' ? s.quest.run?.quest.place?.dir : undefined;
+  remember(s, { kind: 'moment', people: [{ id: i.a, role: 'who' }, { id: i.b, role: 'who' }], ...(dir ? { place: dir } : {}), line, rarity: starTier(POSTS.moment.star) });
+  postEvent(s, { id: POSTS.moment.id, poster: 'relations', class: POSTS.moment.class, star: POSTS.moment.star, title: POSTS.moment.title, line, good: i.good, people: [i.a, i.b], memory: false });
+  momentRequest(s, i, line);
+}

@@ -7,7 +7,7 @@
 // factions' running relation events. An EVENT happens on one week (`log`): a star, a class, a poster, its words, what it spawned and gave.
 
 /** One director or milestone event that happened this week. `note`: what a one-shot gift gave when it was dealt (the recruits, goods, a ticket). */
-export interface ActiveEvent { id: string; week: number; note?: string }
+export interface ActiveEvent { id: string; week: number; note?: string; who?: string } // who: D-1127, a mood event's race or gender (A Holy Day, The Dread Hum)
 
 /** A director event that happened (or is planned ahead, `ahead`), for the director's cooldowns and spacing. `target` is what it bends. */
 export interface PastEvent { week: number; id: string; target: string; good: boolean }
@@ -18,7 +18,7 @@ export interface Condition { id: string; week: number; to: number; target?: stri
 /** D-1126 (D-1103 points 468, 470): how loudly an event shows. A headline pops up as the week opens and leads the paper; news is an item in the paper; a notice a line in its "In the company" column. */
 export type EventClass = 'headline' | 'news' | 'notice';
 /** D-1126: who posted an event, each on its own clock. */
-export type Poster = 'director' | 'calendar' | 'milestone' | 'relations' | 'factions' | 'company';
+export type Poster = 'director' | 'calendar' | 'milestone' | 'relations' | 'factions' | 'company' | 'threats'; // D-1127: 'threats', the raid clock and the debtors
 
 /**
  * D-1126: one event that happened (the paper's and the calendar's source). `paper` the week whose paper carries it (the week it was
@@ -44,4 +44,10 @@ export interface EventsState {
   drawn?: number;          // D-1126: the last week the director has drawn
   conds?: Condition[];     // D-1126: the conditions other systems spawned (spawnCondition)
   log?: PostedEvent[];     // D-1126: the events posted (the paper's; trimmed to P.events.keepWeeks)
+  raidNext?: number;       // D-1127: the bandits' raid clock, the week of the next raid (set once raids open, P.threats.raidFromRungs)
+  solo?: Record<string, number>; // D-1127: each merc's last solo moment's week (P.moments.soloGapWeeks)
 }
+
+/** D-1127 (D-1103 points 481-487): a threat card's facts: what it is, its deadline (the last week it stands, also Quest.stands), the debtor's
+ *  faction or the escaping unit (its name kept: the card outlives a sale). */
+export interface QuestThreat { kind: 'raid' | 'debt' | 'escape'; due: number; faction?: string; unit?: string; name?: string }

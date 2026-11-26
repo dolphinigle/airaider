@@ -8,7 +8,8 @@ import type { EventClass } from '../types';
 
 export type EventKey =
   | 'outputMild' | 'outputStrong' | 'outputHuge' | 'outputDisaster' | 'needDrain' | 'needFree' | 'marketBad' | 'bloodMoon' | 'dreadFog'
-  | 'regionBad' | 'regionBoon' | 'freeGoods' | 'freeTicket' | 'freeTicketRare' | 'freeTicketTop' | 'refugees';
+  | 'regionBad' | 'regionBoon' | 'freeGoods' | 'freeTicket' | 'freeTicketRare' | 'freeTicketTop' | 'refugees'
+  | 'escape' | 'moodGood' | 'moodBad'; // D-1127: the escape attempt (the bad roll's pool), company mood (the director's mood roll)
 
 /**
  * D-1126 (D-1103 points 472-476): what a condition changes, in the engine's terms. Percents of the same kind add up (never below 0);
@@ -49,7 +50,11 @@ export interface EventDef {
   flavor: string;          // its fixed line
   tier?: number;           // D-1126 (point 478): the Prestige tier it is locked behind (a rarer ticket's "drawn by your name")
   thralls?: boolean;       // D-1126 (point 478): a thrall need's event, only while the company holds thralls
+  mood?: EventMood;        // D-1127 (point 494): a company mood event: the moodlet it gives, to whom, in which season
 }
+
+/** D-1127 (point 494): a mood event's moodlet (P.moodlets.kinds) for everyone, one race present or one gender, in a season or out of winter. */
+export interface EventMood { moodlet: string; who: 'all' | 'race' | 'gender'; season?: 'spring' | 'notWinter' }
 
 /** D-0603: a key event (a milestone): fires once a game, the week after its milestone (the building first stands), on top of the week's draw. */
 export interface KeyEventDef extends EventDef { milestone: { built: string } }
@@ -169,8 +174,31 @@ function build(): EventDef[] {
         flavor: `Your fame reached far: ${what[t]} of real note comes to you.` },
     );
   }
+  // D-1127 (point 487): the escape attempt, from the bad pool while captives or thralls are held; it deals a threat card (events/threats.ts)
+  out.push({ id: ESCAPE, title: 'Escape Attempt', good: false, key: 'escape', target: 'threat:escape', star: 3, class: 'headline', forecast: E.forecast.bad,
+    flavor: 'A prisoner slips their bonds in the night and runs for the hills.' });
+  // D-1127 (point 494): company mood, the director's mood roll: minor headlines, the bad ones forecast a week ahead
+  for (const [id, title, good, star, moodlet, who, season, flavor] of MOODS) {
+    out.push({ id: `mood.${id}`, title, good, key: good ? 'moodGood' : 'moodBad', target: `mood:${id}`, star, class: 'headline', forecast: good ? 0 : E.forecast.bad, flavor,
+      mood: { moodlet, who, ...(season ? { season } : {}) } });
+  }
   return out;
 }
+
+/** D-1127: the escape attempt's id. */
+export const ESCAPE = 'threat.escape';
+/** D-1127 (the Event list's Company mood, point 494): [id, title, good, star, moodlet, who, season, its line]. */
+const MOODS: [string, string, boolean, number, string, EventMood['who'], EventMood['season'] | null, string][] = [
+  ['lights', 'Lights in the Sky', true, 1, 'lights', 'all', null, 'Green and violet lights ripple over the fort all night. Nobody wants to go to bed.'],
+  ['bard', 'A Bard Passes Through', true, 1, 'song', 'all', null, 'A travelling bard stops for a night and sings until the fire burns low.'],
+  ['warm', 'Warm Spell', true, 1, 'warm', 'all', 'notWinter', 'A week of soft sun and warm evenings. Everyone eats outside.'],
+  ['blossom', 'Blossom Week', true, 1, 'blossom', 'all', 'spring', 'The trees around the fort burst into blossom.'],
+  ['holy', 'A Holy Day', true, 1.5, 'holyDay', 'race', null, 'A holy day of their people: they feast, sing and rest.'],
+  ['grey', 'Grey Week', false, 1, 'grey', 'all', null, 'Endless drizzle. Everything is damp and nobody smiles.'],
+  ['howling', 'Howling Nights', false, 1, 'howling', 'all', null, 'Something howls beyond the walls every night. Nobody sleeps well.'],
+  ['dreams', 'Bad Dreams', false, 1, 'dreams', 'all', null, 'The whole fort wakes from the same bad dream, night after night.'],
+  ['hum', 'The Dread Hum', false, 1.5, 'hum', 'gender', null, 'A low hum in the air that only some can hear. It sets their teeth on edge.'],
+];
 
 export const EVENTS: readonly EventDef[] = build();
 
@@ -199,5 +227,37 @@ export const CALENDAR_EVENTS = {
 };
 /** D-1126: the winter condition's row (point 478): the gatherers' food −100% and the Market's food dearer, for the halt season. */
 export const WINTER = cond('cal.winter', 'Winter', false, { kind: 'halt', buildings: P.calendar.haltBuildings, foodPrice: P.calendar.winterFoodMult }, 3);
+
+/** D-1127: a mood event's moodlet in words: "everyone −3 Morale points, 1 week" (the rumour's and the paper's). */
+export function moodText(d: EventDef): string {
+  const m = d.mood!, k = P.moodlets.kinds[m.moodlet]!, whom = m.who === 'all' ? 'everyone' : m.who === 'race' ? 'one people of the company' : 'one gender';
+  return `${whom} ${k.points > 0 ? '+' : '−'}${Math.abs(k.points)} Morale points, ${k.weeks === 1 ? '1 week' : `${k.weeks} weeks`}`;
+}
+
+/**
+ * D-1127 (the Event list's rows outside the director's pools): what part 2 posts, each with its class and star. Threats (points 481-487),
+ * the factions' standing changes (points 488, 490), the paper's moment of the week (point 492) and the company's notices (point 493:
+ * star the unit's, the skill's, a year 2★).
+ */
+export const POSTS = {
+  raid: { id: 'threat.raid', title: 'Raiders Sighted', class: 'headline' as EventClass, star: 3 },
+  debt: { id: 'threat.debt', title: 'Debt Collectors', class: 'headline' as EventClass, star: 3 },
+  raided: { id: 'threat.raided', title: 'Raided', class: 'headline' as EventClass, star: 3 },
+  standing: { id: 'faction.standing', title: 'New standing', class: 'notice' as EventClass, star: 1 },
+  out: { id: 'faction.out', title: 'Out of favour', class: 'notice' as EventClass, star: 1 },
+  inDebt: { id: 'faction.debt', title: 'In debt', class: 'headline' as EventClass, star: 3 },
+  settled: { id: 'faction.settled', title: 'Debt settled', class: 'news' as EventClass, star: 2 },
+  moment: { id: 'moment', title: 'Moment of the week', class: 'notice' as EventClass, star: 1 },
+  year: { id: 'co.year', title: 'A year with the company', class: 'notice' as EventClass, star: 2 },
+};
+
+/**
+ * D-1127 (point 492): the solo moments, [id, title, star, moodlet], news; who each fits is events/threats.ts soloFits: off-screen kin
+ * (the letters), the only one of their race 12+ weeks in (Homesick), an origin faction (An Old Comrade), one in a conflict (Worried).
+ */
+export const SOLO: readonly [string, string, number, string][] = [
+  ['letter', 'Letter from Home', 1.5, 'letter'], ['badNews', 'Bad News from Home', 1.5, 'badNews'], ['homesick', 'Homesick', 1.5, 'homesick'],
+  ['comrade', 'An Old Comrade', 2, 'newsHome'], ['worried', 'Worried for Home', 2, 'worried'],
+];
 
 export const EVENT_BY_ID: Readonly<Record<string, EventDef>> = Object.fromEntries([...EVENTS, ...KEY_EVENTS].map(e => [e.id, e]));

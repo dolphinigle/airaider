@@ -19,7 +19,7 @@ import { needFree } from '../events/read';
 import { calendarView, type CalendarView } from '../calendar';
 import { bankRun, nextWeekQuest, planUpkeep, startRun } from '../quest';
 import { reportRequest } from '../text';
-import { drawEvents, eventTitles, isHardWeek, rememberStart } from '../events';
+import { drawEvents, eventTitles, eventsWeek, isHardWeek, rememberStart, threatStart } from '../events';
 import { weekPlan } from './plan';
 import { controlWarning } from '../base/manpower';
 import { BROKER, awayIds, dealBoard, dealBroker, loanedOut, resolveContracts } from '../contracts';
@@ -28,7 +28,7 @@ import { seedRng } from '../rng';
 import { adoptPrep, checkPrep, keepPrep, prepMark } from './prep';
 import { P } from '../params';
 import { combineWeek, inventoryOpen } from '../inventory';
-import { factionWeek, factionsOpen, isFavourKey, relationWeek } from '../factions';
+import { factionWeek, factionsOpen, isFavourKey, relationWeek, standingWeek } from '../factions';
 import { relationsWeek } from '../relations';
 
 export { weekPlan } from './plan';
@@ -305,6 +305,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const used = consumeNeeds(s, ev, fed);          // 4. need and dread baskets; the five basic rations always (D-0300, D-0302, D-0451)
   const hungerLines = hungerWeek(s, fed, ev);     // 4b. D-0426, D-0449: Food- and Drink-short streaks; a merc short P.food.leaveAt weeks in a row leaves
   const companyLines = relationsWeek(s, away, gone); // 4c. D-1123: the week's interactions, statuses, couples and moodlets (its own dice stream)
+  const threatLines = eventsWeek(s, away, ev);    // 4d. D-1127: the threats due land, the mood events' moodlets, a solo moment, the moment of the week
   setMorale(s, ev);                               // 5. Morale and Terror from consumption (D-0291, D-0300); D-1123: the moodlets one more term
   const wages = payWages(s, ev);                  // 6. wages, even into debt (D-0298)
   const xp0 = new Map(allUnits(s).map(m => [m.id, xpBar(m).xp])), lv0 = new Map(allUnits(s).map(m => [m.id, m.level])), ev7 = ev.length;
@@ -318,6 +319,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const decay = decayWeek(s);                     // 7e. D-0790: the stock and the gold held decay, on what the week left
   const factionLines = factionWeek(s, ev);        // 7f. D-1122: favour decays by its ladder step; the factions' lanes fill and their rewards arrive
   const relationLines = relationWeek(s, ev);      // 7g. D-1124: relation events end, start and are forecast (their own dice; news before the Embassy too)
+  standingWeek(s, ev);                            // 7h. D-1127: a faction's new standing, out of favour, in debt, debt settled (events)
 
   const made: Record<string, number> = {};
   for (const w of work) for (const [g, n] of Object.entries(w.made)) made[g] = (made[g] ?? 0) + n;
@@ -340,7 +342,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     ...(companyLines.length ? { company: companyLines } : {}), // D-1123: "In the company": the relationship notices since the last report
     forged: forged ? { relic: forged.relic, reforged: forged.reforged, by: forged.by } : null, // D-0802: the relic the Forge made (or re-forged), for the reveal
     combined: combined ? { relic: combined.relic } : null, // D-0968: the combined relic, for the foresee copy's AI name
-    lines: [`Gold ${gold0} → ${s.gold}.`, ...forgeLines, ...combineLines, ...wardLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...(run?.favour ?? []), ...factionLines, ...relationLines, ...lessonSummary(s, work, gone)],
+    lines: [`Gold ${gold0} → ${s.gold}.`, ...forgeLines, ...combineLines, ...wardLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...threatLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...(run?.favour ?? []), ...factionLines, ...relationLines, ...lessonSummary(s, work, gone)],
   };
   report.notes = weekNotes(s, report, away, ev.slice(ev0)); // D-0600, D-0607: the week's speakers, one list for the stock lines and the AI (flavor, D-0467)
   s.report = report;
@@ -444,6 +446,7 @@ function dealWeek(s: GameState, ev: GameEvent[]): void {
   s.rng = seedRng(hash(`${s.seed}:week:${s.week}`));
   drawEvents(s, ev);                              // D-0406: this week's events, before the board, Inn and Market are made
   nextWeekQuest(s, ev);
+  threatStart(s, ev);                             // D-1127: the week's threat cards (a raid, a debtor's, an escape), extra cards on the board (their own dice stream)
   dealBoard(s, ev);                               // D-0405, D-0508: the Contracts Office board, dealt every week the office stands lit
   dealBroker(s, ev);                              // D-1094 point 25: the Broker's Hall's requests (the standing ones kept)
   s.rng = main;
