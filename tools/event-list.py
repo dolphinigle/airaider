@@ -84,12 +84,14 @@ r = [('Escape Attempt', H, '3★', R1, 'a captive or thrall breaks out: deals a 
 G.append(('cells', 'Captives and thralls', 'Accepted with the escape attempt only (point 479; the ransom offer is out). Its threat is the one event that can cost a unit, accepted (point 482).', r, 'reviewed'))
 r = []
 for s, w in [('War', 'combat quests'), ('Military Alliance', 'combat quests'), ('Trade War', 'goods and relic requests'), ('Trade Alliance', 'goods and relic requests'), ('Cold War', 'loans and captive sales'), ('Intelligence Alliance', 'loans and captive sales')]:
-    r.append((f'{s} between A and B', H, '3★', '3 weeks', f'condition: {s}, 10 weeks: +0.5 of the two factions\' work a week ({w})', 'new'))
+    r.append((f'{s} between A and B', H, '3★', '3 weeks', f'condition: {s}, 8-12 weeks: +0.5 of the two factions\' work a week ({w})', 'new'))
 r += [('A conflict ends', N, '2★', 'none', 'the winner, told as flavour', 'new'), ('An alliance ends', N, '1★', 'none', 'none', 'new'),
-      ('A gift from a faction (the value lane)', N, 'the prize\'s', 'none', 'gives the value lane\'s prize (goods, gold, items)', 'new'),
-      ('A gift from a faction (the second lane)', N, 'the prize\'s', 'none', 'gives recruits or captives of the faction\'s kind', 'new'),
-      ('A blueprint from a faction', N, '4★', 'none', 'gives a race\'s search, or the faction\'s T5 blueprint', 'new')]
-G.append(('factions', 'Factions', 'To go through later (point 478).', r, 'later'))
+      ('A gift from a faction', N, 'the prize\'s', 'none', 'gives a lane\'s prize: goods, gold or items (the value lane), recruits or captives of its kind (the second lane), or a blueprint (a race\'s search, its T5 blueprint)', 'new'),
+      ('New standing', O, '1★', 'none', 'a ladder step reached ("the Jarldom counts you friends"); names the lane reward that starts', 'new'),
+      ('Out of favour', O, '1★', 'none', 'below 10: the faction posts no work until back at 10', 'new'),
+      ('In debt', H, '3★', 'none', 'below −10, mostly from taking the other side\'s work in a conflict: "they may come to collect" (Debt Collectors), and only the Embassy repays it', 'new'),
+      ('Debt settled', N, '2★', 'none', 'back above −10: no more Debt Collectors', 'new')]
+G.append(('factions', 'Factions', 'Relation events about one in 24 weeks, 8-12 weeks each; nobody picks a side; gifts are one event; standing changes are small notices; raids only from −10 (point 488).', r, 'reviewed'))
 r = [('Became friends', O, '2★', 'none', 'none', ''), ('Became good friends / best friends', O, '2½★ / 3★', 'none', 'none', ''),
      ('Became rivals / nemeses', O, '2★ / 3★', 'none', 'none', ''), ('Fell in love', O, '3★', 'none', 'gives both: Fell in love (+10, 6 weeks)', ''),
      ('Engaged', N, '3★', 'none', 'none', ''), ('Wedding', N, '5★', 'none', 'gives both: Got married (+20, 24 weeks); the rest: At the wedding (+3, 4 weeks)', ''),

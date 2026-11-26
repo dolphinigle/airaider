@@ -131,7 +131,7 @@ tr.cut td:last-child { text-decoration: none; }
   <div class="scroll"><table>
     <thead><tr><th>Spawner</th><th>Conditions</th></tr></thead>
     <tbody>
-      <tr><td><b>Events</b></td><td>Each event lists what it spawns. Shaft Collapse spawns "Mine −50%, 1 week"; a war breaking out spawns "War between A and B: +0.5 of their quests a week, 10 weeks".</td></tr>
+      <tr><td><b>Events</b></td><td>Each event lists what it spawns. Shaft Collapse spawns "Mine −50%, 1 week"; a war breaking out spawns "War between A and B: +0.5 of their quests a week, 8 to 12 weeks".</td></tr>
       <tr><td><b>The calendar</b></td><td>Winter: the gatherers' food −100% for its 3 weeks.</td></tr>
       <tr><td><b>Later</b></td><td>Scenario rules, difficulty.</td></tr>
     </tbody>
@@ -162,7 +162,7 @@ tr.cut td:last-child { text-decoration: none; }
       <tr><td>Shaft Collapse</td><td>Mine −50%, 1 week</td><td>none</td><td>none</td><td>headline</td></tr>
       <tr><td>Wandering Sellsword</td><td>none</td><td>none</td><td>a free recruit</td><td>headline</td></tr>
       <tr><td>Raiders sighted</td><td>none</td><td>the raid, a threat card due in about 4 weeks</td><td>none</td><td>headline</td></tr>
-      <tr><td>War breaks out (forecast 3 weeks)</td><td>War between A and B, 10 weeks</td><td>none (the condition raises their work)</td><td>none</td><td>headline</td></tr>
+      <tr><td>War breaks out (forecast 3 weeks)</td><td>War between A and B, 8 to 12 weeks</td><td>none (the condition raises their work)</td><td>none</td><td>headline</td></tr>
       <tr><td>A gift from the Elves</td><td>none</td><td>none</td><td>the lane's prize</td><td>news</td></tr>
       <tr><td>Bera and Tomas marry</td><td>none</td><td>none</td><td>moodlets: Got married to both (+20, 24 weeks), At the wedding to the rest (+3, 4 weeks)</td><td>news</td></tr>
       <tr><td>Bera and Tomas fall in love</td><td>none</td><td>none</td><td>moodlets: Fell in love to both (+10, 6 weeks)</td><td>notice</td></tr>
@@ -219,7 +219,7 @@ tr.cut td:last-child { text-decoration: none; }
   <ul>
     <li><b>The year v5 has</b> (D-0426): 12 weeks, four seasons of 3 weeks; winter halts the food gatherers.</li>
     <li><b>Year numbers:</b> "Year 2, Winter, week 3", short "Y2 Winter 3". The game opens in Year 1, Spring, week 2. A scenario may name its era later.</li>
-    <li><b>On it:</b> the seasons, every forecast event, special quests' deadlines, a long condition's span as a bar (a war's 10 weeks), later a scenario's dates.</li>
+    <li><b>On it:</b> the seasons, every forecast event, special quests' deadlines, a long condition's span as a bar (a war's 8 to 12 weeks), later a scenario's dates.</li>
     <li><b>Where:</b> the date and the next threat on the top bar; "Coming up" in the paper; a calendar view of the year from the date (12 cells in four season bands, past weeks with their headline from the chronicle).</li>
     <li><b>The new year:</b> each year's first paper leads with "Year N in review", the year's rarest memories.</li>
   </ul>
@@ -247,12 +247,12 @@ tr.cut td:last-child { text-decoration: none; }
     <li><b>The cost:</b> left or lost, the raiders take 2 to 3 times the raid's pay in gold, so it bites, and the event gives everyone the "Raided" moodlet (points 470, 486). Never units or buildings.</li>
     <li><b>Its own clock:</b> raids start once the company holds a set Prestige (about week 10), then come every 6 to 8 weeks; each one's card is its announcement, due in about 4 weeks.</li>
     <li><b>The escape attempt</b> is drawn from the director's pool with the other events, about once every 24 weeks or rarer, only while the company holds captives or thralls (point 487).</li>
-    <li><b>Who raids:</b> bandits on the raid clock (the hostile factions are shelved). <b>A faction in debt</b> raids on top of it, about once every 18 weeks whatever the size of its debt: a 1-in-18 chance each week, no roll while its own raid card is up (point 487). The raid leaves the debt untouched.</li>
+    <li><b>Who raids:</b> bandits on the raid clock (the hostile factions are shelved). <b>A faction in debt</b> raids on top of it, about once every 18 weeks whatever the size of its debt: a 1-in-18 chance each week, no roll while its own raid card is up (point 487), and only from −10 favour: a little debt is tolerated (point 488). The raid leaves the debt untouched.</li>
     <li><b>The "Raided" moodlet:</b> −10 points for everyone, about two thirds of a level's step (15 points cost about a level, Relationships page), fading evenly over 8 weeks (Claude's length).</li>
   </ul>
   <h3>Faction events (points 381, 387-393)</h3>
   <ul>
-    <li><b>Relation events:</b> when fewer than 2 run, a new one starts with about a 15% chance a week, forecast 3 weeks ahead. It spawns its 10-week condition, which raises the two factions' work. When the condition runs out, the faction system posts its end, with the winner as flavour. Before the Embassy they still run, as news, and their work comes as no-faction notices.</li>
+    <li><b>Relation events:</b> about one every 24 weeks: a 1-in-24 chance a week while fewer than 2 run, forecast 3 weeks ahead (point 488). It spawns its condition, 8 to 12 weeks (rolled), which raises the two factions' work. Nobody picks a side: both sides' quests come up, and a conflict side's quest pays its favour (+50% of the budget) and costs the other side's (−30%), as in point 365. When the condition runs out, the faction system posts its end, with the winner as flavour. Before the Embassy they still run, as news, and their work comes as no-faction notices.</li>
     <li><b>Gifts:</b> a favour lane's reward arrives as an event, news, never a popup.</li>
     <li><b>Later:</b> crises, feasts and changes of leader (FT-041, FT-042), the peoples' demands.</li>
   </ul>
@@ -323,8 +323,8 @@ tr.cut td:last-child { text-decoration: none; }
       <tr><td>Guests, refugees, wanderers (point 336)</td><td>Existing events plus Refugees.</td></tr>
       <tr><td>Factions bring their own events (point 336)</td><td>Relation events, gifts, the raider in debt.</td></tr>
       <tr><td>Attention, the Songs of Syx raider ladder (point 345)</td><td>Raids on their own clock; their level from Prestige, the ladder cut (point 485).</td></tr>
-      <tr><td>Long-lasting world events (FT-041, point 346)</td><td>Relation events as 10-week conditions now; crises, feasts and leaders later. The price moves were dropped for trade events (point 391).</td></tr>
-      <tr><td>Relation events: forecast, start rate, before the Embassy (point 392)</td><td>3 weeks ahead; about 15% a week while fewer than 2 run; news and no-faction work before the Embassy.</td></tr>
+      <tr><td>Long-lasting world events (FT-041, point 346)</td><td>Relation events as 8-to-12-week conditions now; crises, feasts and leaders later. The price moves were dropped for trade events (point 391).</td></tr>
+      <tr><td>Relation events: forecast, start rate, before the Embassy (point 392)</td><td>3 weeks ahead; about one in 24 weeks, while fewer than 2 run (point 488); news and no-faction work before the Embassy.</td></tr>
       <tr><td>Moodlets (FT-044, point 434)</td><td>Their own system (Relationships page; the settled size rule, point 444); events give them (point 476); items later (point 469).</td></tr>
       <tr><td>Bad favour triggers events (point 357)</td><td>A faction in debt becomes the raider.</td></tr>
       <tr><td>Fair pacing is not a core goal; gifts in the one system; classes; the paper (point 468)</td><td>Pacing stays the director's rule; gifts are events; classes; the week's paper.</td></tr>
@@ -389,6 +389,7 @@ tr.cut td:last-child { text-decoration: none; }
   <ul>
     <li><span class="d">2026-11-26</span>Point 480: company mood kept; personal quests after 1.0 (FT-045); the other category ideas cut. Next: flesh out each category, one by one.</li>
     <li><span class="d">2026-11-26</span>Point 479: Market Day cut; Great events postponed; Captives and thralls with the escape attempt only; category ideas listed in the Event list tab.</li>
+    <li><span class="d">2026-11-26</span>Point 488: factions: relation events 8-12 weeks, about one in 24 weeks; nobody picks a side (+50% / −30% favour on a conflict side's quest, point 365); gifts one event, blueprints included; standing changes as small notices; In debt a headline; Debt Collectors only from −10.</li>
     <li><span class="d">2026-11-26</span>Point 487: threats done: the escape attempt due in 2-3 weeks and drawn from the director's pool (once in 24 weeks or rarer); a debtor raids about once in 18 weeks whatever its debt, leaving the debt untouched; Raided −10 points.</li>
     <li><span class="d">2026-11-26</span>Point 486: the threat card settled: the warning is the deadline (a raid about 4 weeks), one try, a raid a level above the world at the top open difficulty; the escape attempt easy or medium, levelled by Prestige; a lost raid takes 2-3 times its pay; a debtor's weird mod swings it from easy to impossible.</li>
     <li><span class="d">2026-11-26</span>Points 481-485: threats are special quests with a consequence, from three sources (raids, a debtor's raid, the escape attempt, whose unit loss is accepted); an extra card on the board; answering one is the week's send; the level from Prestige, the ladder cut; a debtor's raid sometimes carries its weird mod.</li>
@@ -410,7 +411,7 @@ tr.cut td:last-child { text-decoration: none; }
 
 </div>
 <div class="tabpane" id="list" role="tabpanel" hidden>
-<p class="lede">Every event in the game, by who posts it: 172 events, 89 of them new. Each has a class (how loudly it shows), a star (how big; its memory's rarity), a forecast (a rumour, for bad events), and what it does. The director's groups, the calendar and the milestones are reviewed (point 478); the rest is to go through one category at a time.</p>
+<p class="lede">Every event in the game, by who posts it: 174 events, 91 of them new. Each has a class (how loudly it shows), a star (how big; its memory's rarity), a forecast (a rumour, for bad events), and what it does. The director's groups, the calendar and the milestones are reviewed (point 478); the rest is to go through one category at a time.</p>
 <section>
 <h2>The director: production <span class="n">84</span> <span class="tag new">reviewed</span></h2>
 <p class="note">Only for buildings that are built (point 478). Seven a building: −10%, −50%, −100% and the 4-week −100% catastrophe; +10%, +50%, +100%. The higher the star, the later it can come and the more of them are bad: the late game is mostly scary, with an occasional good one (RimWorld&#x27;s way).</p>
@@ -623,21 +624,23 @@ tr.cut td:last-child { text-decoration: none; }
 </tbody></table></div>
 </section>
 <section>
-<h2>Factions <span class="n">11</span> <span class="tag">later</span></h2>
-<p class="note">To go through later (point 478).</p>
+<h2>Factions <span class="n">13</span> <span class="tag new">reviewed</span></h2>
+<p class="note">Relation events about one in 24 weeks, 8-12 weeks each; nobody picks a side; gifts are one event; standing changes are small notices; raids only from −10 (point 488).</p>
 <div class="scroll"><table>
 <thead><tr><th>Event</th><th>Class</th><th>Star</th><th>Forecast</th><th>What it does</th></tr></thead><tbody>
-<tr><td><b>War between A and B</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>3 weeks</td><td>condition: War, 10 weeks: +0.5 of the two factions&#x27; work a week (combat quests)</td></tr>
-<tr><td><b>Military Alliance between A and B</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>3 weeks</td><td>condition: Military Alliance, 10 weeks: +0.5 of the two factions&#x27; work a week (combat quests)</td></tr>
-<tr><td><b>Trade War between A and B</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>3 weeks</td><td>condition: Trade War, 10 weeks: +0.5 of the two factions&#x27; work a week (goods and relic requests)</td></tr>
-<tr><td><b>Trade Alliance between A and B</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>3 weeks</td><td>condition: Trade Alliance, 10 weeks: +0.5 of the two factions&#x27; work a week (goods and relic requests)</td></tr>
-<tr><td><b>Cold War between A and B</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>3 weeks</td><td>condition: Cold War, 10 weeks: +0.5 of the two factions&#x27; work a week (loans and captive sales)</td></tr>
-<tr><td><b>Intelligence Alliance between A and B</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>3 weeks</td><td>condition: Intelligence Alliance, 10 weeks: +0.5 of the two factions&#x27; work a week (loans and captive sales)</td></tr>
+<tr><td><b>War between A and B</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>3 weeks</td><td>condition: War, 8-12 weeks: +0.5 of the two factions&#x27; work a week (combat quests)</td></tr>
+<tr><td><b>Military Alliance between A and B</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>3 weeks</td><td>condition: Military Alliance, 8-12 weeks: +0.5 of the two factions&#x27; work a week (combat quests)</td></tr>
+<tr><td><b>Trade War between A and B</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>3 weeks</td><td>condition: Trade War, 8-12 weeks: +0.5 of the two factions&#x27; work a week (goods and relic requests)</td></tr>
+<tr><td><b>Trade Alliance between A and B</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>3 weeks</td><td>condition: Trade Alliance, 8-12 weeks: +0.5 of the two factions&#x27; work a week (goods and relic requests)</td></tr>
+<tr><td><b>Cold War between A and B</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>3 weeks</td><td>condition: Cold War, 8-12 weeks: +0.5 of the two factions&#x27; work a week (loans and captive sales)</td></tr>
+<tr><td><b>Intelligence Alliance between A and B</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>3 weeks</td><td>condition: Intelligence Alliance, 8-12 weeks: +0.5 of the two factions&#x27; work a week (loans and captive sales)</td></tr>
 <tr><td><b>A conflict ends</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>2★</td><td>none</td><td>the winner, told as flavour</td></tr>
 <tr><td><b>An alliance ends</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>1★</td><td>none</td><td>none</td></tr>
-<tr><td><b>A gift from a faction (the value lane)</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>the prize&#x27;s</td><td>none</td><td>gives the value lane&#x27;s prize (goods, gold, items)</td></tr>
-<tr><td><b>A gift from a faction (the second lane)</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>the prize&#x27;s</td><td>none</td><td>gives recruits or captives of the faction&#x27;s kind</td></tr>
-<tr><td><b>A blueprint from a faction</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>4★</td><td>none</td><td>gives a race&#x27;s search, or the faction&#x27;s T5 blueprint</td></tr>
+<tr><td><b>A gift from a faction</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>the prize&#x27;s</td><td>none</td><td>gives a lane&#x27;s prize: goods, gold or items (the value lane), recruits or captives of its kind (the second lane), or a blueprint (a race&#x27;s search, its T5 blueprint)</td></tr>
+<tr><td><b>New standing</b> <span class="tag new">new</span></td><td><span class="c notice">notice</span></td><td>1★</td><td>none</td><td>a ladder step reached (&quot;the Jarldom counts you friends&quot;); names the lane reward that starts</td></tr>
+<tr><td><b>Out of favour</b> <span class="tag new">new</span></td><td><span class="c notice">notice</span></td><td>1★</td><td>none</td><td>below 10: the faction posts no work until back at 10</td></tr>
+<tr><td><b>In debt</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>below −10, mostly from taking the other side&#x27;s work in a conflict: &quot;they may come to collect&quot; (Debt Collectors), and only the Embassy repays it</td></tr>
+<tr><td><b>Debt settled</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>2★</td><td>none</td><td>back above −10: no more Debt Collectors</td></tr>
 </tbody></table></div>
 </section>
 <section>
