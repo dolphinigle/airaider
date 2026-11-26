@@ -69,7 +69,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <p class="lede">How mercs feel about each other, and what they remember. RimWorld's social system is the starting point, scaled down to a game played a week at a time. The memory ledger lives here too, because memories are what relationships grow from.</p>
   <div class="meta">
     <span class="chip">Status <b>goals set; system mostly settled</b></span>
-    <span class="chip">Records <b>FT-007, FT-038 · D-1103 points 334, 336-338, 431-442 · FT-044</b></span>
+    <span class="chip">Records <b>FT-007, FT-038 · D-1103 points 334, 336-338, 431-443 · FT-044</b></span>
     <span class="chip">Reference <b>docs/reference/rimworld-social-factions-map.md</b></span>
   </div>
   <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#goals">Goals</a><a href="#system">The system</a><a href="#bonds-games">Squad games</a><a href="#memories">The memory ledger</a><a href="#rooms">Merc rooms</a><a href="#rimworld">RimWorld's system</a><a href="#others">Other games</a><a href="#ours">Shaping it for us</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
@@ -128,7 +128,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <div class="card"><b>How the AI is told a pair <span class="tag ok">designer</span></b><span>One short phrase per pair (point 437), made by the engine: the family word, then the status, or with no status a band of opinion and contact. Family words: father, mother, son, daughter, brother, sister, cousin. Statuses: best friend, good friend, friend, rival, nemesis, lover, fiancé(e), husband, wife, spouse, ex. With no status: <i>just met</i> (in the company under 4 weeks), <i>distant colleague</i> (little contact, opinion near 0), <i>on good terms</i> (+5 to +19), <i>on bad terms</i> (−19 to −5). So: "father, good friend", "good friend", "just met", "sister, rival". The quest and report calls get these phrases, and nothing more.</span></div>
     <div class="card"><b>Shown as data</b><span>A Relations row on the card: chips with the status, the name, the opinion, the chemistry, and the family tie if there is one. Status changes go into the memory ledger and the week's report. Single interactions are shown only in the quest's bubbles, so the report never fills with chatter.</span></div>
   </div>
-  <h3>The moodlets <span class="tag">proposal</span></h3>
+  <h3>The Morale moodlets <span class="tag ok">designer</span></h3>
+  <p class="note">Accepted, to be tuned later (point 443). These all act on <b>Morale</b>. Opinion has its own moodlets: each interaction leaves ±6 opinion that fades over 24 weeks (the Opinion card). Chemistry has none: it is a number set by traits, statuses and the spark.</p>
   <p><b>The size scales with the merc's level</b> <span class="tag ok">designer</span> (point 442): a multiplier, never a percentage. It reuses the Core Balancing Table's trait point (balance-numbers.md "misc", <code>P.morale.traitShare</code>): <b>1 point = 5% of the Morale to reach the merc's next level</b>, the size of Optimist's +1. So 1 point is 0.25 Morale at Lv 2 (5% of Lv 3's 5) and 8.6 at Lv 19 (5% of Lv 20's 172), and a 2-point moodlet is twice that. Each kind is counted once a week, however many friends were along, so the moodlets stay slight.</p>
   <div class="scroll"><table>
     <thead><tr><th>Moodlet</th><th>When</th><th>Points</th><th>Weeks</th></tr></thead>
@@ -273,7 +274,6 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <h2>Open questions</h2>
   <p><b>For the designer's review (points 432-436 applied):</b></p>
   <ul>
-    <li>The moodlet table: is each moodlet's size (its points) and how long it lasts (its weeks) right?</li>
     <li>How kin are made: next, after the coming compaction (the designer, 2026-11-26).</li>
   </ul>
   <p class="note">Older questions, still open:</p>
@@ -290,6 +290,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <ul>
     <li><span class="d">2026-11-25</span>Page started from D-1103 points 334, 336 and 337, with the RimWorld research sweep.</li>
     <li><span class="d">2026-11-25</span>Memories by rarity, not stars; injuries and relationship moments are memories; each merc's room gets a background image (point 338).</li>
+    <li><span class="d">2026-11-26</span>Point 443: the Morale moodlet table accepted, to be tuned later; the three kinds told apart (Morale moodlets, opinion moodlets, chemistry with none).</li>
     <li><span class="d">2026-11-26</span>Point 442: the goals recorded, with "never a chore" as the test; slight effects (friends +1%, rivals +3% with a −1 moodlet); a lover's permanent moodlet from opinion; traits add opinion (looks if attracted); orientation mismatch ×0.1; moodlets scale by the trait point (5% of the next level's Morale); statuses touch chemistry; the pairing math accepted.</li>
     <li><span class="d">2026-11-26</span>Point 441: great matches bond with no quest together. Every interaction is size 6; the pair spark (−5 to +5) widens chemistry; a merc starts pairings by its ties (100/75/50/25/10%); a partner weighs 2^(|chem|/2) × (1 + |opinion|/20). The math is on the page.</li>
     <li><span class="d">2026-11-26</span>Point 440: 100 looked out of reach. The sizes went back to quest 6, building 2, random 4, the odds to 60% + 3% × chemistry, and a "where pairs settle" table was added; 100 is for couples and kin.</li>

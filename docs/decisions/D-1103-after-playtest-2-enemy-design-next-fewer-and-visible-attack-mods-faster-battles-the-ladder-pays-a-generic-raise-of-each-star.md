@@ -898,3 +898,5 @@ So:
 - **Orientation:** a mismatch is ×0.1 on romance, never barred; Asexual ×0.1 too.
 - **Moodlet size** is a multiplier on the Core Balancing Table's trait point (P.morale.traitShare: 1 point = 5% of the Morale to reach the next level, Optimist's +1). That is 0.25 Morale at Lv 2 and 8.6 at Lv 19. The list is in points: +1, −1, 2, 4.
 - **Statuses touch chemistry:** kin +1 and ex-lovers or ex-spouses −2 (the designer's); lovers and spouses +1 (Claude's).
+
+443. **The moodlet table accepted, to be tuned later.** The designer, verbatim: "i think the moodlet table should be fine. just say we can tune it later eventually. also is this for morale? opinion? chemistry?" Claude's answer: the table's moodlets all act on Morale. Opinion has its own moodlets, ±6 per interaction, fading over 24 weeks. Chemistry has none: it is set by traits, statuses and the pair's spark. Kin are next, after the coming compaction.
