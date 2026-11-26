@@ -88,8 +88,19 @@ function promptLooks(j) {
     'The lines, circles and words are notes for you only. The finished painting shows only the land, the sea and the places: no words, letters, numbers, labels, lines, circles, borders, grid, compass rose, frame or legend.',
   ].join('\n');
 }
+// v7 (round 6, point 461): v6 with a grander scale, so a forest is hundreds of trees wide.
+function promptGrand(j) {
+  return promptLooks(j)
+    .replace('a whole continent, hundreds of miles across, seen from very high above at a slight angle.',
+      'a whole continent, a thousand miles across, seen from the edge of the sky at a slight angle, the way a high mountain eagle would never see it: everything is far below and very small.')
+    .replace('- A single tree, house, rock or tent is a tiny speck, a few brushstrokes. Trees are never drawn large: forests, jungles and savanna are textures of countless tiny trees.',
+      '- A single tree, house, rock or tent is a dot, barely visible. Every forest and jungle is hundreds of trees across, a fine dense texture like moss or velvet, never a few big trees. Savanna trees are scattered dots. Mountains are long ranges of many small peaks, each peak small.')
+    .replace('- Each place in an area (a ruin, a camp, a tower, a village, a temple) is a small cluster that covers about a third of its area, with open land around it.',
+      '- Each place in an area (a ruin, a camp, a tower, a village, a temple) is a tiny cluster covering about a fifth of its area, with plenty of open land around it, yet still showing what makes it that place.');
+}
 export function prompt(j, v = 'v1') {
   if (v === 'v4') return promptLabelled(j);
+  if (v === 'v7') return promptGrand(j);
   if (v === 'v6') return promptLooks(j);
   if (v === 'v5') return promptPlaces(j);
   const used = [...new Set(j.bio)], big = v !== 'v1';

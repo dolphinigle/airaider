@@ -86,10 +86,19 @@ The designer: "ok go ahead and try. do tell in prompt to make the saling good."
 - **Looks:** many places came out as generic towers, temples and ruins. At full size in the south-west, the webs of "web-covered hive temple" and the insect mounds do not show.
 - **Fit (`overlay-4-high.jpg`):** looser than round 1. Most borders are within 1 to 2 cells and the cities within about a cell, but the volcano spreads beyond its area and the north-west coast moved.
 
+## Round 6: a grander scale (D-1103 point 461)
+
+The designer: "need to make the scale even grander i think, the forest shouldnt look like theres only 10 trees wide? can you try?"
+
+- `prompt.mjs` v7 asks for a continent a thousand miles across seen from the edge of the sky, every forest hundreds of trees across "like moss or velvet", and each place a tiny cluster about a fifth of its area. `SIZE=3072x2048 node paint.mjs 4 medium|high v7`: $0.040 and $0.112.
+- **No change:** at full size the jungle is still about 20 trees across. The model draws a tree at roughly the same pixel size whatever the words say, so wording cannot make the scale grander.
+- **The resolution lever (ready, not run):** `tiles.py cut` splits the painting into 4 overlapping 3:2 quarters (1728 × 1152 each, `raw/tiles/`). `tile.mjs` repaints one quarter at 3072 × 2048 with the same scene kept and finer detail, and `tiles.py join` blends the quarters into one map of about 5460 × 3640. Trees keep their pixel size, so they come out half as big relative to the map. **The run stopped:** the OpenAI account has no credits left (`credit_balance_exhausted` on all 4 calls; nothing billed).
+- Spend so far: $0.69 in all.
+
 ## Verdict
 
 The layout-guided painting works: one call per map, about $0.03-0.06, best at 3072 × 2048 for scale, keeps the layout well enough for the Haiku read to correct the drift, and paints the special places where they are marked. The art style is a generic painterly fantasy atlas; the designer judges whether it fits the game's look (the mercs' style strip, E-0393, could be added as a second input).
 
 ## Next
 
-The designer's look at round 5. Open: whether the places' themes need to show more (they came out generic), and the looser fit. Then the Haiku read (step 4) on one painting, to see how many cells drift.
+Round 6b, the quarter repaint, once the OpenAI account has credits again (4 calls, about $0.16 at medium). Open: whether the places' themes need to show more (they came out generic), and the looser fit. Then the Haiku read (step 4) on one painting, to see how many cells drift.

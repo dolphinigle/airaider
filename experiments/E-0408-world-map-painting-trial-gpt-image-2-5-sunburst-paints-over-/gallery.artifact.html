@@ -25,8 +25,16 @@ a { color: var(--accent); }
   <header>
     <div class="eyebrow">airaider · E-0408 · world map painting trial</div>
     <h1>World Map Painting Trial</h1>
-    <p>gpt-image-2.5-sunburst paints over the code layout of world #1 from the World Map Grid mock. Round 5, on top, paints the round 4 input: each place's plain look on its own land, with a scale ladder in the prompt. Below it are the input, round 3 (every place named, cities sized), round 2 (a word on every region) and round 1 (the first try). Ten paintings, $0.54 in all.</p>
+    <p>gpt-image-2.5-sunburst paints over the code layout of world #1 from the World Map Grid mock. Round 5, on top, paints the round 4 input: each place's plain look on its own land, with a scale ladder in the prompt. Below it are the input, round 3 (every place named, cities sized), round 2 (a word on every region) and round 1 (the first try). Twelve paintings, $0.69 in all. Round 6 (a grander scale by wording) is on top.</p>
   </header>
+
+  <section style="display:grid;gap:12px">
+    <h2>Round 6: asking for a grander scale (did not work)</h2>
+    <p>The prompt asked for a continent a thousand miles across, seen from the edge of the sky, with every forest hundreds of trees across "like moss or velvet", and each place a tiny cluster about a fifth of its area.</p>
+    <figure><img src="paint-4-high-v7-3072x2048.jpg" alt="Round 6 painting, high"><figcaption><b>High, $0.112.</b> The map looks about the same as round 5.</figcaption></figure>
+    <figure><img src="crop-5-high.jpg" alt="Full-size crop, round 6"><figcaption>At full size the jungle is still about 20 trees across. The model draws a tree at roughly the same pixel size whatever the words say, so the wording alone cannot make the scale grander.</figcaption></figure>
+    <p><b>Next lever, by resolution:</b> cut the painting into 4 overlapping quarters, repaint each quarter at the full 3072 × 2048, and blend them into one map of about 5460 × 3640. Trees come out at the same pixel size, so half as big relative to the map, and a forest twice as many trees across. The scripts are ready (<code>tiles.py</code>, <code>tile.mjs</code>), but the run stopped: the OpenAI account has no credits left.</p>
+  </section>
 
   <section style="display:grid;gap:12px">
     <h2>Round 5: the round 4 input painted, with a scale ladder</h2>
