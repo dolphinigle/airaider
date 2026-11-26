@@ -10,7 +10,7 @@
 // forged). Every number is the engine's (the stamped terms, officePay, loanCandidates, relicMatches, relicPay, requestMatches,
 // requestNear, requestPay, the choices' previews); every press a listed choice.
 
-import { OFFICE, BROKER, P, askedLevel, baseLevel, boardSize, brokerTargeting, closedReason, officeLines, loanCandidates, officePay, payRule, relicDiffs, relicMatches, relicMenuOf, relicNear, relicPay, requestMatches, requestNear, requestPay, requestWeeksLeft, sliderTop, openRequests, traitGlyph, dropLabel, dropWords, brokerEff, forgeOpen, qualityGlyph, valueStar } from '../../engine/index';
+import { OFFICE, BROKER, P, askedLevel, baseLevel, boardSize, brokerTargeting, closedReason, officeLines, loanCandidates, officePay, payRule, relicDiffs, relicMatches, relicMenuOf, relicNear, relicPay, requestMatches, requestNear, requestPay, requestWeeksLeft, sliderTop, openRequests, traitGlyph, dropLabel, dropWords, brokerEff, forgeOpen, qualityGlyph, valueStar, dealFactionName, favourWords } from '../../engine/index';
 import { RELIC_TYPES, raceWord, type SkillName } from '../../engine/data';
 import type { BrokerRequest, Choice, GameState, Offer } from '../../engine/types';
 import { SKILL_ICON, goodIcon, r1 } from '../look';
@@ -33,8 +33,8 @@ const KIND: Record<Offer['kind'], { icon: string; name: string; rule: string }> 
 };
 const gold = (n: number, tipLines?: string[]) => <Chip size="sm" icon="🪙" n={n} tone="gold" tip={tipLines ?? ['Pays', `${n} gold`]} />;
 /** D-1097 point 14: a request's pay: half its price in gold, the other half its loot (each thing with its rarity word in the tip). */
-const pays = (o: Offer) => (o.kind !== 'loan' && o.pay
-  ? <>{gold(o.pay.gold, ['Pays', `${o.pay.gold} gold`, `and loot worth about ${o.price - o.pay.gold} gold (half the price)`])}{o.pay.drops.map((d, i) => <Chip key={i} size="sm" icon={d.kind === 'box' ? '🎁' : d.kind === 'item' ? '🧪' : d.kind === 'goods' ? goodIcon(d.good) : '🎴'} text={dropWords(d)} tip={['Loot', dropLabel(d)]} />)}</>
+const pays = (o: Offer) => (o.pay
+  ? <>{gold(o.pay.gold, ['Pays', `${o.pay.gold} gold`, `and loot worth about ${(o.kind === 'loan' ? o.fee : o.price) - o.pay.gold} gold`])}{o.pay.drops.map((d, i) => <Chip key={i} size="sm" icon={d.kind === 'box' ? '🎁' : d.kind === 'item' ? '🧪' : d.kind === 'goods' ? goodIcon(d.good) : '🎴'} text={dropWords(d)} tip={['Loot', dropLabel(d)]} />)}</>
   : gold(o.kind === 'loan' ? o.fee : o.price));
 
 /** One notice: the kind icon, the client, WANT, GET and the way to fill it; ✕ declines. */
@@ -54,7 +54,7 @@ function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
   } else if (o.kind === 'loan') {
     const sk = o.skill as SkillName, icon = <SkillIcon skill={o.skill} />, cancel = cs.find(c => c.id === `cx${n}`);
     want = <Chip size="md" icon={icon} n={`Lv ${o.level}`} tip={[o.skill, `BASE level ${o.level} or better`, 'away the whole week']} />;
-    get = <>{gold(o.fee, ['Fee', `${o.fee} gold at End week`])}<Chip size="sm" icon={icon} n={`+${o.xp}`} text="XP" tone="xp" tip={[`${o.skill} XP`, `${o.xp} at End week`]} /></>;
+    get = <>{o.pay ? pays(o) : gold(o.fee, ['Fee', `${o.fee} gold at End week`])}<Chip size="sm" icon={icon} n={`+${o.xp}`} text="XP" tone="xp" tip={[`${o.skill} XP`, `${o.xp} at End week`]} /></>;
     if (o.status === 'accepted') {
       const who = unitOf(s, o.unit ?? '');
       ready = true;
@@ -80,6 +80,7 @@ function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
     <div className="ct-notice" data-testid="offer" data-kind={o.kind} data-status={o.status}>
       <NodeCard icon={kindIcon} state={state} title={<span className="ct-client" {...tip([o.client, o.status === 'done' ? o.result : null])}>{o.client}</span>}
         effect={<span className="ct-body">
+          {o.faction && <span className="ct-row" data-testid="offer-faction"><small><b>{dealFactionName(o.faction)}</b> · free favour: {favourWords(o.faction)}</small></span>}
           {o.status !== 'done' && <span className="ct-row">{want}</span>}
           <span className="ct-row"><span className="ct-arrow" aria-hidden="true">➜</span>{get}</span>
           {fill && <span className="ct-act">{fill}</span>}

@@ -21,6 +21,7 @@ import { isLocked, baseLevel, gainSkillXp, organicXp } from '../roster';
 import { OFFICE, loansOf, offerById } from './read';
 import { difficultyOdds, dropWords, goldChance, grantDrops, loot } from '../loot';
 import { goldShare } from '../loot/table';
+import { factionLoot, leanPick, payFavour, relationSlot, rollDeal, senderOf, stampDeal, type DealPick } from '../factions';
 
 export { OFFICE, awayIds, isLoaned, loanedOut, loansOf, offerById } from './read';
 export * from './broker';
@@ -113,24 +114,36 @@ export function loanCandidates(s: GameState, o: LoanOffer): Merc[] {
 // ------------------------------------------------------------ dealing the board
 
 /** D-1019: a Supply's bundle is worth S / (supplyMult - 1) WP in its good (whole units, at least one), so its surplus is S. */
-function dealSupply(s: GameState, pay: OfficePay): SupplyOffer {
-  const id = newId(s, 'o'), row = officeRow(officeTier(s));
+function dealSupply(s: GameState, pay: OfficePay, dealt: DealPick | null = null): SupplyOffer {
+  const id = newId(s, 'o'), row = officeRow(officeTier(s)), fav = dealt ? Object.values(dealt.faction.goods).flat() : undefined;
   // the goods the base makes or holds or builds with (never a good nothing at home could ever fill), up to the office's good tier (D-0644)
   const made = Object.values(s.base.buildings).flatMap(b => unlockedGoods(s, b));
   const held = Object.entries(s.stock).filter(([, n]) => n > 0.5).map(([g]) => g);
   const all = [...new Set([...made, ...held, ...ownGoods(s)])].filter(g => GOODS[g]).sort();
   const low = Math.min(...all.map(g => GOODS[g]!.tier)), goods = all.filter(g => GOODS[g]!.tier <= Math.max(row.goodTier, low)); // the base's lowest tier when it holds nothing that low
-  const good = pick(s.rng, goods), wp = pay.wp / (supplyMultOf(good) - 1);
-  const qty = Math.max(1, Math.round(wp / goodValue(good))), price = Math.round(qty * supplyUnit(good)), client = clientOf(s, id);
-  return { id, kind: 'supply', status: 'open', client, good, qty, price, text: `${client} wants ${qty} ${good} for ${price} gold.` };
+  const good = leanPick(s.rng, goods, fav), wp = pay.wp / (supplyMultOf(good) - 1); // D-1124 (point 403): a faction's goods x5
+  const qty = Math.max(1, Math.round(wp / goodValue(good))), price = Math.round(qty * supplyUnit(good));
+  const o: SupplyOffer = { id, kind: 'supply', status: 'open', client: clientOf(s, id), good, qty, price, text: '' };
+  if (dealt) { o.faction = stampDeal(s, dealt, id, Math.max(0, price - qty * goldValue(good)), false); o.client = senderOf(o.faction, o.client); }
+  o.text = `${o.client} wants ${qty} ${good} for ${price} gold.`;
+  return o;
 }
-function dealLoan(s: GameState, pay: OfficePay): LoanOffer {
+function dealLoan(s: GameState, pay: OfficePay, dealt: DealPick | null = null): LoanOffer {
   const c = P.contracts, id = newId(s, 'o'), m = pick(s.rng, s.roster.mercs);
-  const skill = pick(s.rng, Object.keys(m.skills) as SkillName[]), base = baseLevel(m, skill);
+  const skill = leanPick(s.rng, Object.keys(m.skills) as SkillName[], dealt?.faction.skills), base = baseLevel(m, skill); // D-1124 (point 402): a faction's skills x5
   const level = Math.min(P.roster.maxLevel, int(s.rng, 1, Math.max(1, base)) + (chance(s.rng, c.loanOver) ? 1 : 0));
-  const fee = Math.round(workW(level) * (1 + pay.target) * P.base.wpToGold) + pay.gold, client = clientOf(s, id); // D-1019: the merc's week + S
+  const week = Math.round(workW(level) * (1 + pay.target) * P.base.wpToGold), fee = week + pay.gold; // D-1019: the merc's week + S
   const xp = Math.round(organicXp(level)); // captives.md section 7: a loan's skill XP is a week of work's at the asked level (the bar / the key table's weeks)
-  return { id, kind: 'loan', status: 'open', client, skill, level, fee, xp, text: `${client} needs a hand with ${skill} (Lv ${level} or better) for the week: ${fee} gold and ${xp} ${skill} XP for whoever goes.` };
+  const o: LoanOffer = { id, kind: 'loan', status: 'open', client: clientOf(s, id), skill, level, fee, xp, text: '' };
+  if (dealt) {
+    // D-1124 (point 398, Claude's): a faction loan pays the merc's week in gold and its surplus S as a pull from the faction's table, stamped now
+    o.faction = stampDeal(s, dealt, id, pay.gold, false);
+    o.client = senderOf(o.faction, o.client);
+    const pull = factionLoot(s, dealt.faction.id, pay.gold, { difficulty: 'easy', level: pay.level, deal: true, from: 'contract' });
+    o.pay = { gold: week + pull.gold, drops: pull.drops };
+  }
+  o.text = `${o.client} needs a hand with ${skill} (Lv ${level} or better) for the week: ${payWords(o)} and ${xp} ${skill} XP for whoever goes.`;
+  return o;
 }
 
 
@@ -145,8 +158,10 @@ export function dealBoard(s: GameState, ev: GameEvent[]): void {
   // D-0644: the kinds the office's tier deals (P.contracts.byTier)
   const pay = officePay(s), allowed = officeRow(officeTier(s)).kinds, kinds = Object.keys(P.contracts.kindWeights).filter(k => allowed.includes(k));
   for (let i = 0, n = boardSize(s); i < n; i++) {
-    const kind = weighted(s.rng, kinds, k => P.contracts.kindWeights[k]!);
-    const o = kind === 'supply' ? dealSupply(s, pay) : dealLoan(s, pay);
+    // D-1124 (D-1103 point 402): each offer first rolls faction-or-not; a relation event's offer is its kind's (trade Supply, intelligence a loan)
+    const dealt = rollDeal(s, 'offer', n, kinds), forced = dealt?.event ? relationSlot(dealt.event).kind : undefined;
+    const kind = forced ?? weighted(s.rng, kinds, k => P.contracts.kindWeights[k]!);
+    const o = kind === 'supply' ? dealSupply(s, pay, dealt) : dealLoan(s, pay, dealt);
     if (o.kind !== 'loan') stampPay(s, o, pay.level);
     s.contracts.offers.push(o);
   }
@@ -161,15 +176,21 @@ export function dealBoard(s: GameState, ev: GameEvent[]): void {
  * increased rarity (Claude's), its Unknowns at the board's threat level.
  */
 function stampPay(s: GameState, o: SupplyOffer, level: number): void {
+  if (o.faction) { // D-1124 (point 398, Claude's): a faction Supply pays the goods' worth in gold and its surplus S as a pull from the faction's table
+    const worth = Math.round(o.qty * goldValue(o.good)), pull = factionLoot(s, o.faction.id, Math.max(0, o.price - worth), { difficulty: 'easy', level, deal: true, from: 'contract' });
+    o.pay = { gold: worth + pull.gold, drops: pull.drops };
+    o.text = o.text.replace(`${o.price} gold`, payWords(o));
+    return;
+  }
   const half = Math.round(o.price * goldShare('easy')), pull = loot(s, o.price - half, { odds: difficultyOdds('easy'), gold: goldChance('easy'), level, from: 'contract' }); // D-1100 point 28: a Supply reads easy's Gold chance
   o.pay = { gold: half + pull.gold, drops: pull.drops };
   o.text = o.text.replace(`${o.price} gold`, payWords(o));
 }
 /** An offer's pay in words: "60 gold + 3 wood + a 1★ recruit Unknown" (the whole price in gold on an offer with no pay stamped). */
-export const payWords = (o: Offer): string => (o.kind === 'loan' ? `${o.fee} gold` : o.pay ? [`${o.pay.gold} gold`, ...o.pay.drops.map(dropWords)].join(' + ') : `${o.price} gold`);
+export const payWords = (o: Offer): string => (o.pay ? [`${o.pay.gold} gold`, ...o.pay.drops.map(dropWords)].join(' + ') : o.kind === 'loan' ? `${o.fee} gold` : `${o.price} gold`);
 /** Pay an accepted request: its gold, then its loot to the base (a lootbox opened at once, D-1099 point 8). Returns the gold paid. */
-function payOffer(s: GameState, o: SupplyOffer, ev: GameEvent[]): number {
-  if (!o.pay) { s.gold += o.price; return o.price; }
+function payOffer(s: GameState, o: Offer, ev: GameEvent[]): number {
+  if (!o.pay) { const g = o.kind === 'loan' ? o.fee : o.price; s.gold += g; return g; }
   const gold = o.pay.gold + grantDrops(s, o.pay.drops, ev);
   s.gold += gold;
   return gold;
@@ -210,7 +231,7 @@ export function contractsChoices(s: GameState): Choice[] {
         const cost = loanCost(s, m.id);
         out.push({
           id: `cl${n}m${mercNo(s, m.id)}`, group: 'contracts', cmd: { t: 'offer', offer: o.id, unit: m.id },
-          label: `Loan ${m.name} (${o.skill} ${baseLevel(m, o.skill as SkillName)}) to ${o.client} for the week: ${o.fee} gold + ${o.xp} ${o.skill} XP${cost.length ? `; ${cost.join('; ')}` : ''}`,
+          label: `Loan ${m.name} (${o.skill} ${baseLevel(m, o.skill as SkillName)}) to ${o.client} for the week: ${payWords(o)} + ${o.xp} ${o.skill} XP${cost.length ? `; ${cost.join('; ')}` : ''}`,
           preview: { gold: o.fee, xp: o.xp, skill: o.skill, away: m.name, unit: m.id, idles: homeJobsOf(s, m.id), cost },
         });
       }
@@ -244,7 +265,8 @@ export function applyContractsCommand(s: GameState, cmd: ContractsCommand, ev: G
     s.stock[o.good] = stockOf(s, o.good) - o.qty;
     payOffer(s, o, ev);
     o.status = 'done';
-    o.result = `Delivered ${o.qty} ${o.good} to ${o.client} for ${payWords(o)}.`;
+    const fav = payFavour(s, o.faction, `${o.client}'s Supply`); // D-1124: a request's free favour (10% of its surplus), on delivery
+    o.result = `Delivered ${o.qty} ${o.good} to ${o.client} for ${payWords(o)}.${fav.length ? ` ${fav.join(' ')}` : ''}`;
     take(s, 'supply', o.price);
     ev.push({ t: 'contract', offer: o.id, kind: 'supply', gold: o.price, text: `${o.result} (gold ${s.gold})` });
     return;
@@ -254,7 +276,7 @@ export function applyContractsCommand(s: GameState, cmd: ContractsCommand, ev: G
     if (!m || !loanCandidates(s, o).some(x => x.id === m.id)) return err(ev, 'That merc cannot take this loan.');
     o.status = 'accepted';
     o.unit = m.id;
-    ev.push({ t: 'info', text: `${m.name} will go to ${o.client} for the week (${o.fee} gold and ${o.xp} ${o.skill} XP at End week).` });
+    ev.push({ t: 'info', text: `${m.name} will go to ${o.client} for the week (${payWords(o)} and ${o.xp} ${o.skill} XP at End week).` });
     return;
   }
 }
@@ -274,9 +296,10 @@ export function resolveContracts(s: GameState, ev: GameEvent[]): string[] {
     o.status = 'done';
     if (!m) { o.result = `The loan to ${o.client} fell through: nobody went.`; continue; }
     const before = baseLevel(m, o.skill as SkillName);
-    s.gold += o.fee;
+    payOffer(s, o, ev); // D-1124: a faction loan's stamped pay (its week in gold, its surplus a faction pull), else the fee
     gainSkillXp(m, o.skill as SkillName, o.xp, ev, 'loan');
-    o.result = `${m.name} worked ${o.skill} for ${o.client}: ${o.fee} gold and ${o.xp} XP${baseLevel(m, o.skill as SkillName) > before ? ` (${o.skill} reaches ${baseLevel(m, o.skill as SkillName)})` : ''}.`;
+    const fav = payFavour(s, o.faction, `${m.name}'s loan`); // D-1124: a request's free favour, when the loan is worked
+    o.result = `${m.name} worked ${o.skill} for ${o.client}: ${payWords(o)} and ${o.xp} XP${baseLevel(m, o.skill as SkillName) > before ? ` (${o.skill} reaches ${baseLevel(m, o.skill as SkillName)})` : ''}.${fav.length ? ` ${fav.join(' ')}` : ''}`;
     take(s, 'loan', o.fee);
     ev.push({ t: 'contract', offer: o.id, kind: 'loan', gold: o.fee, text: o.result });
   }

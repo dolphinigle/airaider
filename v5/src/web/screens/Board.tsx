@@ -15,6 +15,7 @@ import {
   BATTLE_ITEM, eliteLine, itemLabel, itemOptions, itemSlots, itemText, arsenalOpen, packOf, RARITY_COLOR, LOOT_RARITY, dropLabel, dropWords, type ItemOption,
   dealtStar, downCostText, downText, injuryLabel, injuryStarText,
 } from '../../engine/index';
+import { broughtBy, factionOf, favourWords, weirdNeeds, weirdText } from '../../engine/index'; // D-1124
 import { KIND_ICON, SKILL_ICON, byId, findChoice, foeIcon, foeTypeImg, goodIcon, pct } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { StarRow, TicketChips, starNum } from '../icons';
@@ -124,7 +125,11 @@ function Poster({ s, q, picked, c, send, wide, brief }: { s: GameState; q: Quest
   const sq = squadFor(s, q), est = estimateQuest(s, q, sq, undefined, packOf(s, q)), drops = questDrops(q);
   const el = eliteLine(q);
   const sims = est.sims?.of ? `from ${est.sims.of} test fights` : null, who = first(s, sq), gate = gateChance(s, q, sq);
+  const fac = factionOf(q.faction), fd = q.faction;
   const body = <>
+    {/* D-1124 (D-1103 point 397): a faction quest's plain decoration, a code-drawn stand-in: the banner's colours as a top band and its name */}
+    {fac && <span data-testid="faction-band" style={{ display: 'block', height: 8, background: `linear-gradient(90deg, ${fac.banner[0]} 50%, ${fac.banner[1]} 50%)` }} aria-hidden="true" />}
+    {fac && <span className="qb-slotsline" data-testid="faction-name"><b>{fac.name}</b></span>}
     <span className="qb-band">
       <Skulls d={q.difficulty} level={q.level} />
       <span className="qb-size" {...tip([`Squad of ${q.size}`])}><span aria-hidden="true">👤</span><b>{q.size}</b></span>
@@ -146,6 +151,8 @@ function Poster({ s, q, picked, c, send, wide, brief }: { s: GameState; q: Quest
     <span className="qb-text">
       <span className="qb-title">{q.title}</span>
       <span className="qb-hook" {...tip([q.hook])}>{q.hook}</span>
+      {fd && <span className="qb-slotsline" data-testid="faction-foot"><i>{broughtBy(fd)}</i> · free favour on a win: {favourWords(fd)}</span>}
+      {fd?.weird && <span className="qb-elite" data-testid="weird-mod" {...tip(['Weird mod', weirdText(fd.weird)])}>✦ {weirdNeeds(fd.weird)}: {weirdText(fd.weird)}</span>}
       {q.stands != null && <Stays s={s} q={q} />}
       {el && <span className="qb-elite" data-testid="elite">☠ {el.mod}: {el.text} · {el.softener} ({el.who}) answers it: {el.answered}</span>}
       <span className="qb-slotsline">{itemSlots(q) ? `🎒 one battle item a merc${arsenalOpen(s) ? '' : ' (build the Arsenal)'}${q.difficulty === 'easy' ? ' · rarely needed' : ''}` : '🎒 no items'}</span>

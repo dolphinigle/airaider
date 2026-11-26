@@ -16,6 +16,7 @@ import { answers, packAtDeparture, packCost } from './items';
 import { attrFrom10, dealtStar, effLevel, hasTrait, injure, maxHp, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
 import { runAfterRequest, runRequest } from '../text';
 import { ensureDialogue, speakAfter, speakIntro, speakNode } from './dialogue';
+import { payFavour } from '../factions';
 import { foreseeCopy } from './foresee';
 
 /** The squad's mercs still on the roster, in order. */
@@ -103,7 +104,7 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   const alive = living(s, run);
   if (!alive.length) { run.result = 'wipe'; return; }
   // D-0977: each merc's item counted; D-1114: a Strengthen's buff or a Weaken's debuff on the squad's damage for this whole fight, then gone
-  const mercs = fightLine(s, alive, run.hp, run.items, run.spent).map(f => buffed(f, run.buff ?? 1)), foes = makeFoes(q, idx, s.rng);
+  const mercs = fightLine(s, alive, run.hp, run.items, run.spent, q.faction?.weird).map(f => buffed(f, run.buff ?? 1)), foes = makeFoes(q, idx, s.rng);
   delete run.buff;
   const res = runFight(fightInput(q, mercs, foes, run.items, !!run.soft), s.rng);
   ev.push(...res.events);
@@ -329,6 +330,8 @@ export function bankRun(s: GameState, ev: GameEvent[]): void {
   for (const it of run.banked.items ?? []) giveItem(s, it); // the quest's consumables (D-1098: loot)
   tally(s, 'unknown', run.banked.tickets.length);
   if (run.result === 'win') s.quest.completed++;
+  // D-1124 (D-1103 point 402, Claude's "on a win only"): a faction quest's free favour, outside its budget; a lost quest pays none and costs none
+  if (run.result === 'win' && run.quest.faction) for (const text of (run.favour = payFavour(s, run.quest.faction, run.quest.title))) ev.push({ t: 'info', text });
   ev.push({ t: 'info', text: `Quest rewards banked: ${paid} gold${Object.entries(run.banked.goods).map(([g, n]) => `, ${n} ${g}`).join('')}${run.banked.tickets.length ? `, ${run.banked.tickets.length} Unknowns` : ''}${(run.banked.items ?? []).map(i => `, ${itemLabel(i)}`).join('')}.` });
   // D-0426 item 4: a rare Unknown come home (a material one, a high-star recruit or captive) gets its moment (the Reward screen shows it too)
   for (const t of run.banked.tickets) if (rareTicket(t)) pushFind(ev, 'drop', t.kind, t.star, t.id, `${ticketShown(t)} (Lv ${t.level}; see Unknowns).`);

@@ -7,6 +7,7 @@ import type { Item } from './inventory';
 import type { Ticket } from './roster';
 import type { Foe } from './fight';
 import type { HazardKind } from '../data/locations';
+import type { DealFaction } from './factions';
 
 export type Difficulty = 'easy' | 'medium' | 'hard' | 'nightmare'; // D-0804: nightmare, the War Room's standing quest
 
@@ -86,6 +87,7 @@ export interface Quest {
   foeExtra?: number;       // extra foes in every fight (Blood Moon 1), at the same strength each
   goldMult?: number;       // the quest's gold factor (Favourable Omens 1.25)
   elite?: EliteMod;        // D-0982: a nightmare quest's one elite mod (softened by its T4 item, never removed)
+  faction?: DealFaction;   // D-1124: a faction quest's faction, envoy, weird mod and free favour (absent: "No faction")
 }
 
 /** D-0310: the quest card's deals (the AI picks from these) and its word atoms (variety, hashed from the id, never the rng). */
@@ -183,6 +185,7 @@ export interface Run {
   soft?: boolean;          // D-0990: the squad packed the elite mod's softener: it is softened for the whole squad all quest
   right?: number;          // how many packed items answer a trait of the card at departure (the bench's with/without right items)
   buff?: number;           // D-1114: the squad's damage factor for the next fight (a Strengthen passed × (1 + h), a Weaken failed ÷ (1 + h)); cleared by that fight
+  favour?: string[];       // D-1124: a won faction quest's free favour as paid (the report's lines)
   tally?: Record<string, MercTally>; // D-1117: each merc's fights summed over the quest (the homecoming's part and the reward screen's recap; display only)
 }
 

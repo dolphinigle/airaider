@@ -68,6 +68,7 @@ export type LootOption =
   | { thing: 'gold' }
   | { thing: 'goods'; goodsTier: number }
   | { thing: 'recruit' | 'captive' | 'material' | 'box'; star: number }
+  | { thing: 'favour' } // D-1124 (D-1103 point 399): a faction deal's Favour row: the budget left converted to the faction's favour (LootOpts.favour)
   | { thing: 'item'; item: Item; budgetStar: boolean }; // budgetStar: a Skill XP item or a healing potion, its star the highest that fits (D-1097 point 28, D-1103 point 413)
 export interface LootRow { row: string; price: number; weight: number; unlock: 'always' | 'goods' | 'prison' | 'forge'; cells: Record<number, LootOption[]>; skills?: readonly string[] } // skills: D-1122, a faction's own raise and Skill XP rows name one of its skills
 

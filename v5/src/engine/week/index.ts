@@ -28,7 +28,7 @@ import { seedRng } from '../rng';
 import { adoptPrep, checkPrep, keepPrep, prepMark } from './prep';
 import { P } from '../params';
 import { combineWeek, inventoryOpen } from '../inventory';
-import { factionWeek, factionsOpen, isFavourKey } from '../factions';
+import { factionWeek, factionsOpen, isFavourKey, relationWeek } from '../factions';
 
 export { weekPlan } from './plan';
 export { prepPending, reportPending } from './prep';
@@ -312,6 +312,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const metLines = metWeekEnd(s, ev);             // 7d. D-0605: a met Stranger whose wait is up leaves
   const decay = decayWeek(s);                     // 7e. D-0790: the stock and the gold held decay, on what the week left
   const factionLines = factionWeek(s, ev);        // 7f. D-1122: favour decays by its ladder step; the factions' lanes fill and their rewards arrive
+  const relationLines = relationWeek(s, ev);      // 7g. D-1124: relation events end, start and are forecast (their own dice; news before the Embassy too)
 
   const made: Record<string, number> = {};
   for (const w of work) for (const [g, n] of Object.entries(w.made)) made[g] = (made[g] ?? 0) + n;
@@ -333,7 +334,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     rungs: ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.rung ? [e.rung] : [])), // D-0593: the rungs paid this week, for the popup
     forged: forged ? { relic: forged.relic, reforged: forged.reforged, by: forged.by } : null, // D-0802: the relic the Forge made (or re-forged), for the reveal
     combined: combined ? { relic: combined.relic } : null, // D-0968: the combined relic, for the foresee copy's AI name
-    lines: [`Gold ${gold0} → ${s.gold}.`, ...forgeLines, ...combineLines, ...wardLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...factionLines, ...lessonSummary(s, work, gone)],
+    lines: [`Gold ${gold0} → ${s.gold}.`, ...forgeLines, ...combineLines, ...wardLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...(run?.favour ?? []), ...factionLines, ...relationLines, ...lessonSummary(s, work, gone)],
   };
   report.notes = weekNotes(s, report, away, ev.slice(ev0)); // D-0600, D-0607: the week's speakers, one list for the stock lines and the AI (flavor, D-0467)
   s.report = report;

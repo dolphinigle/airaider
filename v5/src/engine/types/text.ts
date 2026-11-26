@@ -25,6 +25,9 @@ export interface QuestReq extends ReqBase {
   drops: { kind: string; star: string; leans: string[]; is?: string[] }[];
   goal: string; bossWord: string;                // hashed atoms for the hook's job and the boss's name (E-0040: variety)
   boss: boolean;                                 // the card has a boss to name (E-0387 section 9: easy has none, point 136)
+  // D-1124 (D-1103 point 397): a faction quest's sender: the faction's name, story, how its work arrives and how it talks (the roster's), its
+  // sample line, and the envoy's title; the hook is written in the envoy's voice and the call names the envoy
+  faction?: { name: string; story: string; form: string; voice: string; line: string; envoy: string };
 }
 
 /** A quest run (D-0309): lines in the order the run shows them. */

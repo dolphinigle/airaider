@@ -8,8 +8,8 @@
 
 import { P, workW } from '../params';
 import { seedRng, type RngState } from '../rng';
-import { ABILITY_WORDS, BATTLE_ITEM, CLASS_RULE, PASSIVE_MODS, isPassive, SKINNED, TOUCHED, typeLabel, type BattleItemDef, type BattleMod, type BattleSkill, type DamageType } from '../data';
-import type { FightEstimate, FightInput, FightMerc, Foe, GameState, Merc, Quest, QuestEstimate, Sims } from '../types';
+import { ABILITY_WORDS, BATTLE_ITEM, CLASS_RULE, PASSIVE_MODS, isPassive, SKINNED, TOUCHED, typeLabel, type BattleItemDef, type BattleMod, type BattleSkill, type DamageType, type SkillName } from '../data';
+import type { FightEstimate, FightInput, FightMerc, Foe, GameState, Merc, Quest, QuestEstimate, Sims, WeirdMod } from '../types';
 import { abilityLevel, attackOf, bestSkill, dealtStar, hasTrait, injuryFee, injuryStarText, maxHp, styleOf, workingLevel } from '../roster';
 import { startHpShare } from '../events/read';
 import { abilityCd, abilityOf, MERC_USER, partsOf, ruleOf } from './abilities';
@@ -81,9 +81,9 @@ export const answerOf = (mod: BattleMod, items: Record<string, string> | undefin
  * damage and the Padded jack's max HP in (R93: +10% each), the item and whether its once-a-quest use is spent. The sim plays the rest
  * (draught, salts, and the pack's counters: fightInput passes the whole pack, so a downed carrier's counter still counts).
  */
-export function fightLine(s: GameState, ms: Merc[], hp: Record<string, number>, items?: Record<string, string>, spent?: Record<string, boolean>): FightMerc[] {
+export function fightLine(s: GameState, ms: Merc[], hp: Record<string, number>, items?: Record<string, string>, spent?: Record<string, boolean>, weird?: WeirdMod): FightMerc[] {
   return ms.map(m => {
-    const item = items?.[m.id], def = item ? BATTLE_ITEM[item] : undefined, fm = fightMerc(s, m, hp[m.id] ?? 1);
+    const item = items?.[m.id], def = item ? BATTLE_ITEM[item] : undefined, fm = weirdMerc(m, fightMerc(s, m, hp[m.id] ?? 1), weird); // D-1124: a faction quest's weird mod
     if (!def) return fm;
     const w = def.effect === 'whetstone' ? 1 + P.items.whetstone : 1;
     return {
@@ -91,6 +91,30 @@ export function fightLine(s: GameState, ms: Merc[], hp: Record<string, number>, 
       ...(spent?.[m.id] ? { spent: true } : {}),
     };
   });
+}
+
+/** D-1124 (D-1103 points 402-407): does a merc answer a weird mod (it holds the skill, or is of the race)? */
+export const answersWeird = (m: Pick<Merc, 'skills' | 'traits'>, w: WeirdMod): boolean =>
+  w.kind === 'skill' ? !!m.skills[w.skill as SkillName] : m.traits.some(t => t.kind === 'race' && t.name === w.race);
+/**
+ * D-1124 (D-1103 points 402-407): a merc's fight entry on a faction quest with a weird mod: the squad deals x P.factionDeals.weirdSquad
+ * (40% less); a merc that answers it hits x weirdAnswer on top (x2.4 net). Claude's reading of "hits with its level in X in place of its
+ * battle skill": a skill answer's damage is read at its ability level in X, as if X were its battle skill (no improvised half); a race
+ * answer hits with its own skill. Its hit and damage a second scale as the Whetstone's do (R93).
+ */
+export function weirdMerc(m: Merc, f: FightMerc, w: WeirdMod | undefined): FightMerc {
+  if (!w) return f;
+  const D = P.factionDeals;
+  let k = D.weirdSquad, at: Partial<FightMerc> = {};
+  if (answersWeird(m, w)) {
+    k *= D.weirdAnswer;
+    if (w.kind === 'skill') {
+      const level = abilityLevel(m, w.skill as SkillName);
+      k *= workW(level) / workW(f.level) / (f.improvised ? P.fight.improvised : 1);
+      at = { skill: w.skill as SkillName, level, improvised: undefined };
+    }
+  }
+  return { ...f, ...at, hit: Math.max(1, Math.round(f.hit * k)), dps: f.dps * k };
 }
 
 /** D-1114 (D-1103 points 210, 214): a merc's fight entry under the squad's damage factor for this fight (a Strengthen passed × (1 + h), a
@@ -410,7 +434,7 @@ function playOut(s: GameState, q: Quest, ms: Merc[], hp0: Record<string, number>
   // D-1114: each fight's squad damage factor and the heal share after it, every check passed (the run's own buff on the first, buff0)
   const pass = nodes.map((i, j) => ({ buff: (j === 0 ? buff0 : 1) * passed(q, j === 0 ? from - 1 : nodes[j - 1]!, i).buff, heal: passed(q, i, nodes[j + 1] ?? q.nodes.length).heal }));
   // D-0977: each merc's line entry with its item counted (R99: fightInput passes the whole pack); `spent` its once-a-quest item used already
-  const line0 = fightLine(s, ms, Object.fromEntries(ms.map(m => [m.id, 1])), items, spent0), base = Object.fromEntries(line0.map(f => [f.id, f]));
+  const line0 = fightLine(s, ms, Object.fromEntries(ms.map(m => [m.id, 1])), items, spent0, q.faction?.weird), base = Object.fromEntries(line0.map(f => [f.id, f]));
   const soft = softens(q, items), fightsN = q.nodes.filter(n => n.kind === 'fight').length;
   const key = JSON.stringify([q.id, q.level, q.size, q.difficulty, q.mods, q.stars, q.weak, q.resist, q.elite, soft, items ?? null, q.nodes, q.bossName, q.foeMult, q.foeExtra, from, runs, ms.map(m => [base[m.id], hp0[m.id]]),
     q.foeType, q.foeNames, P.fight, P.foes, P.items, P.roster.injuryFee, P.roster.injuryCapShare, q.budget, buff0]);
@@ -429,7 +453,7 @@ function playOut(s: GameState, q: Quest, ms: Merc[], hp0: Record<string, number>
       const pj = per[j]!;
       pj.reached++;
       // the living line (R99: a fallen carrier's counter stays, fightInput passes the whole pack)
-      const lineNow = line.length === ms.length ? line.map(m => base[m.id]!) : fightLine(s, line, hp, items, spent), b = pass[j]!.buff;
+      const lineNow = line.length === ms.length ? line.map(m => base[m.id]!) : fightLine(s, line, hp, items, spent, q.faction?.weird), b = pass[j]!.buff;
       const input = fightInput(q, lineNow.map(f => ({ ...buffed(f, b), hp: hp[f.id]!, ...(spent[f.id] ? { spent: true } : {}) })), foes[j]!, items, soft);
       pj.quick ??= estimateFight(input);
       const r = runFight(input, rng, { quiet: true });

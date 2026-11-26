@@ -16,7 +16,26 @@ export interface FactionsState {
   lanes: Record<string, FactionLanes>; // by faction id
   blueprints: string[];    // owned for good: 'race:<race>' (a race's search, point 385), 't5:<building>' (its T5 upgrade, point 368)
   searches: string[];      // the races whose free search upgrade was clicked (the Kin notice may tick them)
+  relations?: RelationEvent[]; // D-1124: the relation events forecast or running (at most P.factionDeals.relation.max)
 }
+
+/**
+ * D-1124 (D-1103 points 387-393, 488-489): a relation event between two factions, one of six shapes (a kind x a stance). Forecast when
+ * rolled (`announced`), it runs from week `starts` to week `ends` (both in), then ends; a conflict names its `winner` then (flavour only).
+ */
+export type RelationKind = 'military' | 'trade' | 'intelligence';
+export type RelationStance = 'conflict' | 'alliance';
+export interface RelationEvent { id: string; a: string; b: string; kind: RelationKind; stance: RelationStance; announced: number; starts: number; ends: number; winner?: string }
+
+/** D-1124 (D-1103 points 402-407): a faction quest's weird mod: the squad deals x0.6, a merc with the answer (a non-battle skill, or a race) hits x4 on top. */
+export type WeirdMod = { kind: 'skill'; skill: string } | { kind: 'race'; race: string };
+
+/**
+ * D-1124: who brought a quest or a request (D-1103 points 397, 402): its faction (absent on the deal: "No faction"), the envoy's name (the
+ * AI's, or a hashed fallback), the relation event that dealt it, a quest's weird mod, and the free favour a win pays by faction id
+ * (stamped when dealt; a conflict's other side negative).
+ */
+export interface DealFaction { id: string; envoy: string; event?: string; weird?: WeirdMod; favour: Record<string, number> }
 
 /** D-1122: the free race search upgrade (point 385), clicked once its blueprint is owned. */
 export type FactionsCommand = { t: 'raceSearch'; race: string };

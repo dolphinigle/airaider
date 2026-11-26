@@ -10,7 +10,7 @@
 import { P } from '../params';
 import { FACTION, FACTIONS, FACTION_OF_RACE, NO_FACTION, type FactionDef } from '../data/factions';
 import { RACES, raceLabel, raceWord } from '../data';
-import type { Choice, FactionsCommand, FactionsState, GameEvent, GameState, LaneReward, LaneState, Lean, Merc } from '../types';
+import type { Choice, FactionsCommand, FactionsState, GameEvent, GameState, LaneReward, LaneState, Lean, Merc, Ticket } from '../types';
 import { chance, float, weighted } from '../rng';
 import { err, hash, info, tally } from '../util';
 import { difficultyOdds, dropLabel, factionOnlyRows, goldChance, grantDrops, loot, lootTable, type LootPull, type LootRow } from '../loot';
@@ -20,8 +20,12 @@ import { pensOpen } from '../roster/captives';
 import { ticketLine } from '../text';
 import { CAPTIVE_MARKET } from '../base/tree';
 import { EMBASSY, favourKey, factionsOpen, hasBlueprint, raceBlueprint, raceSearched, t5Blueprint } from './keys';
+import { forecastRelations, relationText, runningRelations } from './relations';
+import { dealOdds, dealWeight } from './deals';
 
 export * from './keys';
+export * from './relations';
+export * from './deals';
 export { FACTION, FACTIONS, FACTION_OF_RACE, NO_FACTION, type FactionDef } from '../data/factions';
 
 const EPS = 1e-9;
@@ -77,10 +81,19 @@ export function factionGoldChance(f: FactionDef, difficulty: string): number {
   const g = goldChance(difficulty), w = P.factions.leanWeight;
   return f.lean === 'Gold' ? (w * g) / (1 + (w - 1) * g) : g;
 }
-/** Part 2's door too: one pull from a faction's own table at a difficulty's odds (its goods ×5 in a goods draw, its tickets of its race). */
-export function factionLoot(s: GameState, id: string, budget: number, o: { difficulty: string; level: number }): LootPull {
+/** D-1124 (D-1103 point 399): a faction quest's and request's own row: Favour at Common, the budget left converted at favour's value. */
+const FAVOUR_ROW: LootRow = { row: 'favour', price: 1, weight: 1, unlock: 'always', cells: { 0: [{ thing: 'favour' }] } };
+/**
+ * Part 2's door too: one pull from a faction's own table at a difficulty's odds (its goods ×5 in a goods draw, its tickets of its race).
+ * D-1124: `deal` (a faction quest or request, point 399) adds the Favour row; `lean` / `leanMult` the War Room's ticks as on any quest;
+ * `from` where its Unknowns say they came from.
+ */
+export function factionLoot(s: GameState, id: string, budget: number, o: { difficulty: string; level: number; deal?: boolean; lean?: readonly string[]; leanMult?: number; from?: Ticket['from'] }): LootPull {
   const f = FACTION[id]!;
-  return loot(s, budget, { odds: difficultyOdds(o.difficulty), gold: factionGoldChance(f, o.difficulty), level: o.level, from: 'faction', rows: factionLootRows(f), goods: Object.values(f.goods).flat(), race: f.race });
+  return loot(s, budget, {
+    odds: difficultyOdds(o.difficulty), gold: factionGoldChance(f, o.difficulty), level: o.level, from: o.from ?? 'faction', rows: [...factionLootRows(f), ...(o.deal ? [FAVOUR_ROW] : [])],
+    goods: Object.values(f.goods).flat(), race: f.race, ...(o.deal ? { favour: favourKey(f) } : {}), ...(o.lean?.length ? { lean: o.lean, leanMult: o.leanMult } : {}),
+  });
 }
 
 // ------------------------------------------------------------ the two lanes (points 375, 381-384, 399, 428-430)
@@ -225,21 +238,32 @@ const meter = (l: LaneView | null, what: string): string => {
 };
 /** The Factions screen's text (the CLI prints it; the GUI's panel draws factionView). */
 export function factionLines(s: GameState): string[] {
-  if (!factionsOpen(s)) return [`Factions open when the ${EMBASSY} is built (research it under the Market). Until then every quest, request and event is "${NO_FACTION}".`];
-  const F = P.factions, out = [
+  if (!factionsOpen(s)) return [`Factions open when the ${EMBASSY} is built (research it under the Market). Until then every quest, request and event is "${NO_FACTION}".`, ...relationLines(s)];
+  const F = P.factions, D = P.factionDeals, out = [
     `Favour is made at the ${EMBASSY} (${1 / F.favourWp} a WP, each tile set to the faction it lobbies) and drops each week by its step's fixed decay, never below ${F.floor}; below 0 it is a debt that never recovers on its own.`,
     `Ladder ${F.ladder.join(' · ')}: quests open at ${F.questsAt}; the value lane pays at ${F.value.map(v => v.step).join(' / ')}, the free lane at ${F.free.map(v => v.step).join(' / ')}.`,
+    // D-1124: the faction-or-not roll and the free favour, in words
+    `Work: each quest card (${pct(dealOdds(s, 'quest'))} now, ${pct((D.perWeek * D.questShare) / D.cards)} at the cap) and each Contracts Office offer (${pct(dealOdds(s, 'offer'))}, ${pct((D.perWeek * (1 - D.questShare)) / D.offers)} at the cap) may be a faction's; a faction's pick weight is 1 from ${F.questsAt}, +1 at ${D.weightSteps.join(', ')}. A won faction quest pays ${pct(D.bonus.quest)} of its budget as free favour (${pct(D.bonus.weird)} with a weird mod), a request ${pct(D.bonus.request)} of its surplus.`,
+    ...relationLines(s),
   ];
   FACTIONS.forEach((f, i) => {
     const v = factionView(s, f);
     out.push(
-      `${i + 1}. ${f.name} [banner ${f.banner.join(' / ')}: ${f.mark}] · ${raceLabel(f.race)} · favour ${r1(v.favour)}${v.debt ? ' (DEBT)' : ''} (worth ${r1(v.worthWp)} WP) · step ${v.step || 'none'}${v.next ? `, next ${v.next}` : ''} · decay −${r1(v.decay)} a week${v.questsOpen ? ' · quests open' : ''} · ${v.tiles} Embassy tile${v.tiles === 1 ? '' : 's'}${v.target != null ? `, until ${v.target}` : ''}`,
+      `${i + 1}. ${f.name} [banner ${f.banner.join(' / ')}: ${f.mark}] · ${raceLabel(f.race)} · favour ${r1(v.favour)}${v.debt ? ' (DEBT)' : ''}${dealWeight(s, f.id) ? ` · deal weight ${dealWeight(s, f.id)}` : ''} (worth ${r1(v.worthWp)} WP) · step ${v.step || 'none'}${v.next ? `, next ${v.next}` : ''} · decay −${r1(v.decay)} a week${v.questsOpen ? ' · quests open' : ''} · ${v.tiles} Embassy tile${v.tiles === 1 ? '' : 's'}${v.target != null ? `, until ${v.target}` : ''}`,
       `     ${meter(v.value, 'Value lane')} · ${meter(v.free, 'Free lane')}`,
       `     ${f.leader}; ${f.envoy.toLowerCase()} brings its work. ${f.home}. ${f.story}`,
       `     Leans: ${f.lean ?? 'no loot lean'}; its skills ${f.skills.join(', ')}; T5 blueprint: ${f.t5}${hasBlueprint(s, t5Blueprint(f.t5)) ? ' (OWNED)' : ''}; ${raceLabel(f.race)} search blueprint${hasBlueprint(s, raceBlueprint(f.race)) ? raceSearched(s, f.race) ? ' (owned, search bought)' : ' (OWNED: buy the free search)' : ' (not yet)'}`,
     );
   });
   return out;
+}
+
+const pct = (x: number): string => `${Math.round(x * 1000) / 10}%`;
+/** D-1124: the relation events running and forecast, for the Factions screen (both UIs). */
+export function relationLines(s: GameState): string[] {
+  const run = runningRelations(s), fc = forecastRelations(s);
+  return [`Relation events (at most ${P.factionDeals.relation.max} at once; about one in ${Math.round(1 / P.factionDeals.relation.chance)} weeks): ${run.length + fc.length ? '' : 'none now.'}`,
+    ...run.map(e => `  RUNNING ${relationText(s, e)}`), ...fc.map(e => `  FORECAST ${relationText(s, e)}`)];
 }
 
 // ------------------------------------------------------------ choices and the command (the free race search, point 385)

@@ -1098,6 +1098,37 @@ innRows: [
     ] as { row: string; price: number; weight: number; unlock: 'always' | 'goods' | 'prison' | 'forge'; cells: Record<number, string[]> }[],
   },
 
+  // ------------------------------------------------------------ factions, part 2: faction quests and requests, weird mods, relation events (D-1124;
+  // docs/design/factions.artifact.html "Faction quests", "How a faction deal is rolled", "Weird mods", "Relation events: six shapes")
+  factionDeals: {
+    // D-1103 points 402, 407: each quest card and each Contracts Office offer first rolls faction-or-not. At the cap about one faction deal
+    // a week outside relation events (point 407), quests to requests 2 : 1 (point 402), over the page's 4 cards and 3 offers: 1 x 2/3 / 4 =
+    // 0.17 a card, 1 x 1/3 / 3 = 0.11 an offer. Below the cap x (the weights of the factions past 10) / cap (four at 10, or one at the top)
+    perWeek: 1,
+    questShare: 2 / 3,
+    cards: 4,
+    offers: 3,
+    cap: 4,
+    // D-1103 point 405 (Claude's reading of "each jump in maintenance": the value steps): weight 1 from favour 10, +1 at each of these, 4 at the top
+    weightSteps: [40, 160, 640] as number[],
+    lean: 5,                 // D-1103 point 429: every roll a faction deal makes (a check's skill, a loan's skill, a Supply's good, the weird mod's answer) weighs its favoured rows x5
+    // D-1103 points 402-404, 407: half of all faction quests carry a weird mod, on any difficulty, on top of every other mod: the squad deals
+    // x0.6 (40% less) and a merc with its answer X hits x4 on top (x2.4 net); X one of the 17 non-battle skills or a race (26 versions)
+    weirdChance: 0.5,
+    weirdSquad: 0.6,
+    weirdAnswer: 4,
+    // D-1103 point 402: free favour on a win, outside the budget, as a share of the deal's value: a quest 10% of its budget (30% with a
+    // weird mod, 20% on average), a request 10% of its surplus S
+    bonus: { quest: 0.1, weird: 0.3, request: 0.1 },
+    // D-1103 point 489: during a relation event the bonus is scaled (Claude's reading: the weird-mod split scales with it): a conflict side's
+    // deal x1.5 to its faction (15% / 45%, 30% on average) and x-1 to the other side (-10% / -30%); an alliance's x0.5 to each ally (5% / 15%)
+    stance: { conflict: { side: 1.5, other: -1 }, alliance: { side: 0.5, other: 0.5 } } as Record<string, { side: number; other: number }>,
+    // D-1103 points 387-393, 488: relation events between two factions: a 1-in-24 chance a week while fewer than 2 run (forecast ones count),
+    // forecast 3 weeks ahead, 8-12 weeks long (rolled); while one runs it adds 0.5 faction deals a week from its two sides (those past 10)
+    relation: { chance: 1 / 24, max: 2, forecast: 3, weeks: [8, 12] as [number, number], deals: 0.5 },
+    debtLine: -10,           // D-1103 points 488, 490: a faction at or below -10 is "in debt" (the events system's Debt Collectors read it)
+  },
+
   // ------------------------------------------------------------ the Inventory: consumables and the Warehouse (D-0968, D-0970 to D-0976; docs/design/currency.md)
   inventory: {
     building: 'Warehouse',   // D-0968: its building; built, it opens the Inventory

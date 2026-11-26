@@ -4,7 +4,7 @@
 // home, story), and its blueprints. Every number is the engine's factionView; every press a listed choice (the free race searches,
 // the Embassy's card). The CLI's Factions screen prints the same reads (factionLines).
 
-import { EMBASSY, FACTIONS, NO_FACTION, P, factionView, factionsOpen, hasBlueprint, raceBlueprint, raceSearched, t5Blueprint, type LaneView } from '../../engine/index';
+import { EMBASSY, FACTIONS, NO_FACTION, P, dealWeight, relationLines, factionView, factionsOpen, hasBlueprint, raceBlueprint, raceSearched, t5Blueprint, type LaneView } from '../../engine/index';
 import { raceLabel } from '../../engine/data';
 import { ChoiceList } from '../ui';
 import { Gauge, ScreenHead } from '../kit';
@@ -28,6 +28,10 @@ export function Factions({ s, cs, send }: ScreenProps) {
   return (
     <section className="screen" data-testid="factions">
       <ScreenHead title="Factions" crumb="Base ›" cs={cs} send={send} />
+      {/* D-1124: the relation events running and forecast (news even before the Embassy) */}
+      <div className="panel" data-testid="relations" style={{ padding: 10, marginBottom: 12 }}>
+        {relationLines(s).map((l, i) => <div key={i}>{i ? <small>{l.trim()}</small> : <b>{l}</b>}</div>)}
+      </div>
       {!factionsOpen(s) ? <p>Factions open when the {EMBASSY} is built. Until then everything is "{NO_FACTION}".</p> : <>
         <p>Favour is made at the {EMBASSY} ({1 / F.favourWp} a WP, each tile set to the faction it lobbies) and drops each week by its step's fixed decay, never below {F.floor}. Below 0 it is a debt. Ladder: {F.ladder.join(' · ')}.</p>
         <div style={{ display: 'grid', gap: 12, gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))' }}>
@@ -39,7 +43,7 @@ export function Factions({ s, cs, send }: ScreenProps) {
                   <span aria-hidden="true" title={f.mark} style={{ flex: 'none', width: 30, height: 40, border: '1px solid #888', background: `linear-gradient(${f.banner[0]} 62%, ${f.banner[1]} 62%)`, clipPath: 'polygon(0 0,100% 0,100% 100%,50% 82%,0 100%)' }} />
                   <div><b>{f.name}</b><br /><small>{raceLabel(f.race)} · banner: {f.mark}</small></div>
                 </div>
-                <div><b>Favour {r1(v.favour)}</b>{v.debt ? ' (DEBT)' : ''} · worth {r1(v.worthWp)} WP · step {v.step || 'none'}{v.next ? ` (next ${v.next})` : ''} · decay −{r1(v.decay)} a week{v.questsOpen ? ' · quests open' : ''}</div>
+                <div><b>Favour {r1(v.favour)}</b>{v.debt ? ' (DEBT)' : ''}{dealWeight(s, f.id) ? ` · deal weight ${dealWeight(s, f.id)}` : ''} · worth {r1(v.worthWp)} WP · step {v.step || 'none'}{v.next ? ` (next ${v.next})` : ''} · decay −{r1(v.decay)} a week{v.questsOpen ? ' · quests open' : ''}</div>
                 <div>{EMBASSY}: {v.tiles} tile{v.tiles === 1 ? '' : 's'}{v.target != null ? `, until ${v.target}` : ''}</div>
                 <Lane name="Value lane" l={v.value} />
                 <Lane name="Free lane" l={v.free} />

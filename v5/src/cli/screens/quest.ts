@@ -5,6 +5,7 @@ import { typeLabel } from '../../engine/data';
 import { P, checkPreview, downCostText, skillGlyph, goldMult, nextSquadStep, questGold, rewardText, rareDrops, starText, targetingOpen, ticketShown, wareOffer, marketTicketText, placeTier, merchantStall, isHalt, projectDims, placeBonus, slotName, unplacePreview, traitWants, homecoming, homeCardText, recapText, squadPower, targetPower, worldView, lockedPlaces, weeksLeft, eliteLine, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM, modChips, modStar, modText, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
 import { mercLine, skillXpLines, unitName, type Render } from './common';
 import { foeText, makeFoes, HAZARD_WORD, hazardText, placeText, roomName } from '../../engine/index';
+import { NO_FACTION, answersWeird, broughtBy, dealFactionName, factionsOpen, favourWords, relationsOf, shapeName, weirdNeeds, weirdText } from '../../engine/index';
 import { metLines } from './roster';
 import { chipText } from './fight';
 
@@ -31,6 +32,16 @@ export function standsText(s: GameState, q: Quest): string {
   return `${n <= 1 ? 'this is its last week' : `${n} weeks left`} (up to ${P.quest.nightmareWeeks}); one try: a new one the week after a squad is sent, won or lost`;
 }
 
+/** D-1124: a card's faction lines: the envoy's foot, the free favour on a win, a weird mod and its answer; "No faction" once factions are open. */
+function factionCard(s: GameState, q: Quest): string[] {
+  const d = q.faction;
+  if (!d) return factionsOpen(s) ? [`     ${NO_FACTION}`] : [];
+  return [
+    `     ${broughtBy(d)}. FACTION ${dealFactionName(d)} · free favour on a win: ${favourWords(d)}${d.event ? ` (${shapeName(relationsOf(s).find(e => e.id === d.event) ?? { kind: 'military', stance: 'conflict' })})` : ''}`,
+    ...(d.weird ? [`     WEIRD MOD (${weirdNeeds(d.weird)}): ${weirdText(d.weird)}${s.quest.plan.quest === q.id && s.quest.plan.squad.length ? ` · your answers: ${s.quest.plan.squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m && answersWeird(m, d.weird!)).map(m => m.name).join(', ') || 'none'}` : ''}`] : []),
+  ];
+}
+
 function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[] {
   // D-1000: Weak a flat x2; the Resist and every starred mod with its star and rarity word (the GUI's chip colour)
   const rs = q.resist ? modStar(q, 'Resist') : 0;
@@ -39,6 +50,7 @@ function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[]
     `${picked ? '▶' : ' '}Q${i + 1} ${q.difficulty.toUpperCase()} · ${q.title} · Lv ${q.level} · squad ${q.size} · target Power ${targetPower(q)} · ${q.foeType}${type}${q.targeted ? ' · TARGETED' : ''}`,
     ...(q.stands != null ? [`     STAYS on the board: ${standsText(s, q)}`] : []), // D-0804
     `     ${q.hook}`,
+    ...factionCard(s, q), // D-1124: who brought it, its weird mod and the free favour it pays
     // E-0387: each fight's foes as dealt: name, version and archetype, ability, mods, HP and hit
     ...q.nodes.flatMap((n, k) => (n.kind === 'fight' ? [`     node ${k + 1} foes: ${makeFoes(q, k).map(foeText).join(' | ')}`] : [])),
     `     mods: ${modChips(q).map(c => `${c.mod} (${c.text})`).join(' · ') || 'none'} · budget ${q.budget}`, // R99: the counter mods, on every foe, no stars
