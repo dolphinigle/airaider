@@ -91,7 +91,7 @@ r += [('A conflict ends', N, '2★', 'none', 'the winner, told as flavour', 'new
       ('Out of favour', O, '1★', 'none', 'below 10: the faction posts no work until back at 10', 'new'),
       ('In debt', H, '3★', 'none', 'below −10, mostly from taking the other side\'s work in a conflict: "they may come to collect" (Debt Collectors), and only the Embassy repays it', 'new'),
       ('Debt settled', N, '2★', 'none', 'back above −10: no more Debt Collectors', 'new')]
-G.append(('factions', 'Factions', 'Relation events about one in 24 weeks, 8-12 weeks each; nobody picks a side; gifts are one event; standing changes are small notices; raids only from −10 (point 488).', r, 'reviewed'))
+G.append(('factions', 'Factions', 'Relation events about one in 24 weeks, 8-12 weeks each; nobody picks a side: a conflict side\'s quest gives 30% free favour and costs the other side 20%, an alliance\'s gives each ally 10% (point 489); gifts are one event; standing changes are small notices; raids only from −10 (point 488).', r, 'reviewed'))
 r = [('Became friends', O, '2★', 'none', 'none', ''), ('Became good friends / best friends', O, '2½★ / 3★', 'none', 'none', ''),
      ('Became rivals / nemeses', O, '2★ / 3★', 'none', 'none', ''), ('Fell in love', O, '3★', 'none', 'gives both: Fell in love (+10, 6 weeks)', ''),
      ('Engaged', N, '3★', 'none', 'none', ''), ('Wedding', N, '5★', 'none', 'gives both: Got married (+20, 24 weeks); the rest: At the wedding (+3, 4 weeks)', ''),
