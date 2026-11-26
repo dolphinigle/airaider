@@ -647,7 +647,7 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Potions:** 18, two of each star 1★ to 5★, from the level the weekly quest first deals that star or more (its injury cap x its reward, D-1112; 5★ at Lv 20, the last level with rungs), the second copy midway to the next star's first.
 - **The rest:** Skill XP, Skill XP, gold in turn (110 and 55 on today's 278 rungs); the XP forms specific, random, generic in turn, each at its form's star nearest the rung's value; gold the value. A rung's value = 0.876% of the company's week (the key table's Company WP x `WP_TO_GOLD`), at least 20 gold. Past the table a consumable rung pays the last gold rung's gold. Claude's rules on the designer's split ("18 healing potions (2 copies of each star), 50 gold, 100 skill XP or something like that").
 - **Total:** 38,148 gold over the game (potions 11,452, Skill XP 9,083, gold 3,126, raises 8,991, rares 5,496); the drawn ladder paid 24,349.
-- **Check:** `R87` (the table covers every consumable rung once; 18 potions two a star; Raise any skill 2★ to 5★ and Raise best skill 2½★ to 5★, each best one first). balance-apply writes nothing for it; re-run rewards.mts when the rungs are re-applied.
+- **Check:** `R87` (the table covers every consumable rung once; 18 potions two a star; Raise any skill 2★ to 5★ and Raise attack skill 2½★ to 5★, each best one first). balance-apply writes nothing for it; re-run rewards.mts when the rungs are re-applied.
 - **Status:** holds: rungs 39 (2★), 61 (2½★), 90 (3★), 119 (3½★), 182 (4★), 274 (4½★), 275 (5★) (D-1105; were 62, 183, 278, 279).
 
 ### 3.12 The fight

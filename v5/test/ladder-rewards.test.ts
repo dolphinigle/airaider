@@ -25,7 +25,7 @@ describe('D-1103 point 333: the ladder\'s reward table', () => {
     expect(gold.length).toBeGreaterThan(40);
     expect(gold.every(([, x]) => Number(x.slice(5)) >= 20)).toBe(true);
   });
-  it('one raise of each star: Raise any skill 2★ to 5★, Raise best skill 2½★ to 5★, the best one first at each star', () => {
+  it('one raise of each star: Raise any skill 2★ to 5★, Raise attack skill 2½★ to 5★, the attack one first at each star', () => {
     const r = (form: string) => items.filter(([, it]) => it?.kind === 'raise' && it.form === form);
     expect(r('generic').map(([, it]) => it!.star)).toEqual([2, 2.5, 3, 3.5, 4, 4.5, 5]);
     expect(r('best').map(([, it]) => it!.star)).toEqual([2.5, 3, 3.5, 4, 4.5, 5]);
@@ -41,7 +41,7 @@ describe('D-1103 point 333: the ladder\'s reward table', () => {
     expect(s.gold - g0).toBe(Number(x.slice(5)));
     const [kr, xr] = table.find(([, x]) => x.startsWith('item:raise:best'))!;
     expect(rungFor(s, kr).item).toEqual(parseItem(xr));
-    expect(rungFor(s, kr).text).toContain('Raise best skill');
+    expect(rungFor(s, kr).text).toContain('Raise attack skill');
   });
   it('the 2★ generic raise (the ladder\'s only) reads a tier under the 2½★\'s', () => {
     const t25 = itemTierOf({ kind: 'raise', form: 'generic', star: 2.5 }), t2 = itemTierOf({ kind: 'raise', form: 'generic', star: 2 });

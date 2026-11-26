@@ -6,7 +6,7 @@ import type { SkillName } from '../data/content';
 /** D-0967, D-0972: the approved consumables (the Material ones postponed, Chaos and Divine not planned). */
 export type ItemKind = 'raise' | 'addSkill' | 'skillXp' | 'attrTrade' | 'heal' | 'rerollAttack' | 'annul';
 /**
- * A consumable's form: raise random / specific / generic / volatile / best (specific with `skill`, generic without; best: the unit's highest skill, D-1120); Add a skill craft /
+ * A consumable's form: raise random / specific / generic / volatile / best (specific with `skill`, generic without; best: the skill the unit's attack is based on, D-1120, D-1103 point 432); Add a skill craft /
  * martial / volatile; Skill XP specific / random / generic. Absent: one form only (the healing potion: its star, D-1112).
  */
 export type ItemForm = 'random' | 'specific' | 'generic' | 'volatile' | 'best' | 'craft' | 'martial';
