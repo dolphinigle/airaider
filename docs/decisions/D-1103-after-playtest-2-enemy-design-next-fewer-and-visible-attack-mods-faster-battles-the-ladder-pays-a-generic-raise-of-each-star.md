@@ -839,3 +839,15 @@ So the chain replaces point 431's bond. Family adds to opinion, not chemistry; t
 - **RimWorld's romance facts** (wiki, via agent) are on the page. Its romance rebuffs are the spam players hate, and here romance never asks. Affairs are left out, open.
 
 436. **Sexual orientation is a trait.** Mid-turn, the designer, verbatim: "the mercs should also have sexual orientation, the usual asexual bisexual gay straight etc." / "(as trait) (in the REAL game there should be a settings for this)". So orientation is a trait (Straight, Gay, Bisexual, Asexual), one for every unit, with no attribute shift; it decides who can fall for whom. Claude's weights: Straight 60, Bisexual 20, Gay 15, Asexual 5. In the real game a setting chooses the mix.
+
+437. **Interactions, the pairing bias, opinion's decay, the AI's phrase, orientation rates.** On point 435's page, the designer, verbatim: "- quest should not matter what the difficultyis. - few random pairings, with it BIASED towards paris that are either high opinion, low opinion, or a merc that doesnt relaly have "friends/rivals". it is BIASED so a merc "settles" at around having 3 friends/rivals/lovers combined. - Opinion need to figure out how it decay etc. Probably need to figure out if moodlet is for morale only, or if moodlet also affect opinion, and whether its value decay over time or binary (probably decay like in rimworld?). -- for asking ai to generate interaction text, merc relationship has to be "sumamrized". for example, "father, good friend", or "good friend", or "just met", or "distant colleague" etc. Orientation should follow the distribution IRL."
+
+So:
+- **Quests:** a quest together is ±6 for every pair in the squad, whatever its difficulty.
+- **Random pairings** (Claude's numbers): about one a week for every 4 mercs. A pair weighs 1 + |opinion| ÷ 25; ×2 for each of the two with fewer than 3 ties; ×¼ for a pair with no tie where either has 3 or more. This bias is the soft cap and replaces point 432's ÷ rule.
+- **Opinion** (Claude's proposal, RimWorld's way): fixed parts plus opinion moodlets.
+  - The fixed parts are family +30 / +20 / +10, Lovers +35, Engaged and Married +30, Ex −15.
+  - Each interaction leaves a ± moodlet that fades evenly to 0 over 12 weeks, so a pair meeting every week settles near +36.
+  - So moodlets have two targets, Morale or an opinion, and they fade rather than stop (added to FT-044).
+- **The AI** gets one phrase a pair: the family word, then the status, or with no status *just met*, *distant colleague*, *on good terms* or *on bad terms* ("father, good friend").
+- **Orientation** at real-life rates, about Straight 90, Bisexual 5, Gay 4, Asexual 1 (rounded from Gallup 2024's 9.3% LGBTQ+ US adults, over half bisexual, and Bogaert 2004's about 1% asexual).
