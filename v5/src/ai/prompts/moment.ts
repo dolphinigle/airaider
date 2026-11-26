@@ -17,8 +17,9 @@ export function momentPrompt(r: MomentReq): AiPrompt {
     `Two mercenaries of the same company had a ${r.good ? 'good' : 'bad'} moment together ${r.place} this week.`,
     ...r.pair.map(who),
     '',
-    'line: one plain sentence, ten to twenty words, telling what happened between them there, in the past tense, with both first names. It fits who they are.',
-    'From another company, for the level only: Bryn burned the stew again, and Tomas ate it anyway.',
+    // the zero-context reader check (D-1127): the first names given (a name like "Xiu Li" is unclear), the example's use said plainly
+    `line: one plain sentence, ten to twenty words, telling what happened between them there, in the past tense, naming them ${r.pair.map(m => m.name.split(' ')[0]).join(' and ')}. It fits who they are.`,
+    'An example from another company, to match its length and plainness only: Bryn burned the stew again, and Tomas ate it anyway.',
   ].join('\n');
   return { name: 'moment', system: SYSTEM, user, schema: obj({ line: str }) };
 }

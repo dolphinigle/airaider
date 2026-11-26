@@ -16,6 +16,7 @@ import {
   dealtStar, downCostText, downText, injuryLabel, injuryStarText,
 } from '../../engine/index';
 import { broughtBy, factionOf, favourWords, weirdNeeds, weirdText } from '../../engine/index'; // D-1124
+import { threatLine } from '../../engine/events'; // D-1127
 import { KIND_ICON, SKILL_ICON, byId, findChoice, foeIcon, foeTypeImg, goodIcon, pct } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { StarRow, TicketChips, starNum } from '../icons';
@@ -152,10 +153,11 @@ function Poster({ s, q, picked, c, send, wide, brief }: { s: GameState; q: Quest
     <span className="qb-text">
       <span className="qb-title">{q.title}</span>
       <span className="qb-hook" {...tip([q.hook])}>{q.hook}</span>
-      {fd && <span className="qb-slotsline" data-testid="faction-foot"><i>{broughtBy(fd)}</i> · free favour on a win: {favourWords(fd)}</span>}
+      {q.threat && <span className="qb-elite" data-testid="threat">⚔ {threatLine(s, q)}</span>}{/* D-1127: a threat card's deadline and stakes, written on the card */}
+      {fd && !q.threat && <span className="qb-slotsline" data-testid="faction-foot"><i>{broughtBy(fd)}</i> · free favour on a win: {favourWords(fd)}</span>}
       {fd?.weird && <span className="qb-elite" data-testid="weird-mod" {...tip(['Weird mod', weirdText(fd.weird)])}>✦ {weirdNeeds(fd.weird)}: {weirdText(fd.weird)}</span>}
       {q.conds?.length ? <span className="qb-elite" data-testid="card-conds">⚖ {q.conds.join(', ')}: {[q.foeMult ? `foes ×${q.foeMult}` : '', q.rewardMult ? `rewards ×${q.rewardMult}` : '', q.goldMult ? `gold ×${q.goldMult}` : ''].filter(Boolean).join(', ')}</span> : null}{/* D-1126: the card's conditions (the "why") */}
-      {q.stands != null && <Stays s={s} q={q} />}
+      {q.stands != null && !q.threat && <Stays s={s} q={q} />}
       {el && <span className="qb-elite" data-testid="elite">☠ {el.mod}: {el.text} · {el.softener} ({el.who}) answers it: {el.answered}</span>}
       <span className="qb-slotsline">{itemSlots(q) ? `🎒 one battle item a merc${arsenalOpen(s) ? '' : ' (build the Arsenal)'}${q.difficulty === 'easy' ? ' · rarely needed' : ''}` : '🎒 no items'}</span>
       {checkPreview(s, q, sq, packOf(s, q)).map((c, i) => ( // D-1103 points 153-154: each check's node, skill, odds and stake as plain text (text-UI parity)

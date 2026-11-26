@@ -193,6 +193,7 @@ export function dealNow(s: GameState, d: EventDef, finds: Ticket[]): string | un
  */
 function moodPick(s: GameState, d: EventDef): { who?: string; note: string } {
   const m = d.mood!, k = P.moodlets.kinds[m.moodlet]!, of = m.who === 'race' ? raceOf : genderOf;
+  if (!s.roster.mercs.length) return { note: 'Nobody in the company to feel it.' }; // drawn ahead while mercs were here; all gone since
   const who = m.who === 'all' ? undefined : pick(s.rng, [...new Set(s.roster.mercs.map(x => of(x)))].sort());
   const whom = m.who === 'all' ? 'Everyone' : m.who === 'race' ? `Every ${raceWord(who!)}` : `Every ${who}`;
   return { ...(who ? { who } : {}), note: `${whom}: ${k.label} (${k.points > 0 ? '+' : '−'}${Math.abs(k.points)} Morale points, ${k.weeks === 1 ? '1 week' : `${k.weeks} weeks`}).` };

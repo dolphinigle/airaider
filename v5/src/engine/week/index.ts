@@ -19,7 +19,7 @@ import { needFree } from '../events/read';
 import { calendarView, type CalendarView } from '../calendar';
 import { bankRun, nextWeekQuest, planUpkeep, startRun } from '../quest';
 import { reportRequest } from '../text';
-import { drawEvents, eventTitles, eventsWeek, isHardWeek, rememberStart, threatStart } from '../events';
+import { drawEvents, eventTitles, eventsWeek, isHardWeek, moodWeek, rememberStart, threatStart } from '../events';
 import { weekPlan } from './plan';
 import { controlWarning } from '../base/manpower';
 import { BROKER, awayIds, dealBoard, dealBroker, loanedOut, resolveContracts } from '../contracts';
@@ -81,6 +81,7 @@ export function projectHome(s: GameState): HomeProjection {
   recountPrestige(projected, ev);
   const fed = noFed();
   consumeNeeds(projected, ev, fed);
+  moodWeek(projected); // D-1127: this week's mood events' moodlets (their headline is known), as resolveWeek's step 4d gives them
   const wages = payWages(projected, ev);
   const decay = decayWeek(projected); // D-0790: as the week resolves (step 7e); quest pay unknown, so the gold's is on the gold before the quest
   const treatShort = ev.flatMap(e => (e.t === 'injury' && e.short != null ? [e.text] : []));

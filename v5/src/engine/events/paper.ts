@@ -97,7 +97,7 @@ export function paperView(s: GameState): PaperView {
   return {
     week: s.week, date: dateText(s, s.week),
     review: year ? { year: yearOf(s, s.week) - 1, lines: year.review ?? [] } : null,
-    front: now.filter(e => e.class === 'headline').map(e => item(s, e)),
+    front: now.filter(e => e.class === 'headline').sort((a, b) => b.star - a.star).map(e => item(s, e)), // D-1127: the biggest leads
     news: now.filter(e => e.class === 'news' && e.id !== 'rumour' && !(e.poster === 'factions' && e.id.startsWith('rel.')) && e.id !== CALENDAR_EVENTS.newYear.id).map(e => item(s, e)),
     thisWeek: conditions(s).map(c => ({ name: c.name, good: c.good, text: effectText(c.effect), left: leftText(c, s.week), source: c.source, answer: conditionAnswer(s, c) })),
     coming, abroad,
@@ -156,8 +156,10 @@ export function yearView(s: GameState): { year: number; cells: CalendarCell[] } 
     const se = seasonAt(s, wk), when: CalendarCell['when'] = wk < 1 ? 'before' : wk < s.week ? 'past' : wk === s.week ? 'now' : 'coming';
     let headline: string | null = null;
     if (when === 'past') {
+      // D-1127: the week's headline from the log while it holds the week (a notice's memory is never the week's headline), else the chronicle
+      const logged = (s.events?.log ?? []).filter(e => e.paper === wk && e.class === 'headline').sort((a, b) => b.star - a.star)[0];
       const mem = (s.chronicle ?? []).filter(e => e.week === wk && e.kind === 'event').sort((a, b) => b.rarity - a.rarity)[0];
-      headline = mem?.about?.name ?? null;
+      headline = logged?.title ?? mem?.about?.name ?? null;
     } else if (when === 'now') headline = (s.events?.log ?? []).find(e => e.paper === s.week && e.class === 'headline')?.title ?? null;
     const spans = wk < 1 ? [] : conditions(s, wk).filter(c => c.to > c.from).map(c => `${c.name} (weeks ${c.from}-${c.to})`);
     cells.push({ week: wk, date: dateShort(s, wk), season: se.name, seasonIndex: se.index, when, headline, coming: when === 'coming' ? comingAt(s, wk).map(c => `${c.title}: ${c.text}`) : [], spans });

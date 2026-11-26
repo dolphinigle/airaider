@@ -1,0 +1,301 @@
+// D-1127: events part 2 (docs/design/events.artifact.html "What events do" and its Event list's threats, factions, relationships, merc
+// moments, the company and company mood; D-1103 points 481-494): the raid clock and the threat card's deadline, Raided's gold and
+// moodlet, the debt collectors' odds and weird mod, the escape attempt (only with captives; the unit gone if left), the solo moments'
+// clock and six-week rule, the mood events' moodlets, the year-of-service notice, the moment of the week (template with the AI off, the
+// AI's line landing), the factions' standing notices and the company's notices. Fixed seeds, exact values.
+import { describe, expect, it } from 'vitest';
+import { P, newGame, step } from '../src/engine';
+import type { GameEvent, GameState, Merc, PostedEvent } from '../src/engine/types';
+import { makeBuilding } from '../src/engine/base';
+import { EMBASSY, FACTIONS, favourKey, standingWeek } from '../src/engine/factions';
+import { ESCAPE, EVENT_BY_ID, drawEvents, eventsWeek, fit, paperLines, paperView, takeRange, threatLine, threatStart } from '../src/engine/events';
+import { makeBoard } from '../src/engine/quest';
+import { worldLevel, worldSquad } from '../src/engine/quest/board';
+import { moodletRows } from '../src/engine/relations';
+import { genderOf, raceOf } from '../src/engine/relations/kin';
+import { aiRequests } from '../src/engine/text';
+import { renderScreen } from '../src/cli/screen';
+import { chronicleStep } from '../src/engine/chronicle';
+import { clone } from '../src/engine/util';
+
+const posts = (s: GameState, re: RegExp): PostedEvent[] => (s.events.log ?? []).filter(e => re.test(e.id));
+const kinds = (m: Merc): string[] => (m.moodlets ?? []).map(x => x.kind);
+
+/** A company with raids open (the third rung paid) at week `w`, its board made. */
+function raidReady(seed: number, w: number): GameState {
+  const s = newGame({ seed });
+  s.week = w;
+  s.base.prestige.rungs = P.threats.raidFromRungs;
+  s.quest.board = makeBoard(s, null);
+  return s;
+}
+
+describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
+  it('raids open at the third rung: a card the week the clock is met, then every 6-8 weeks; the card stands 4 weeks, one try', () => {
+    const s = raidReady(3, 12), ev: GameEvent[] = [];
+    const before = newGame({ seed: 3 });
+    before.week = 12; before.quest.board = makeBoard(before, null);
+    threatStart(before, []); // below the third rung: no clock, no card
+    expect([before.events.raidNext, before.quest.board.some(q => q.threat)]).toEqual([undefined, false]);
+    threatStart(s, ev);
+    const q = s.quest.board.find(x => x.threat)!;
+    expect(q.threat).toEqual({ kind: 'raid', due: 15 });
+    expect([q.stands, q.difficulty, q.foeType, q.level, worldLevel(s, worldSquad(s)) + 1]).toEqual([15, 'easy', 'Bandits', q.level, q.level]);
+    expect(s.events.raidNext).toBe(RAID_NEXT);
+    // paid as the time's ordinary card ("about the same rewards"): its budget is the world level's, its foes a level above
+    const easy = s.quest.board.find(x => !x.threat && x.difficulty === 'easy')!;
+    expect(q.budget).toBe(easy.budget);
+    expect(posts(s, /^threat\.raid$/).map(e => [e.class, e.star, e.title, e.deals])).toEqual([['headline', 3, 'Raiders Sighted', [q.id]]]);
+    expect(threatLine(s, q)).toBe(RAID_LINE);
+    // on the paper's Coming up and the calendar: its deadline
+    expect(paperView(s).coming.filter(c => c.title.startsWith('Deadline')).map(c => [c.week, c.bad])).toEqual([[15, true]]);
+    // the card stands to its deadline: the next boards carry it, the week after its deadline drops it
+    for (const w of [13, 14, 15]) { s.week = w; s.quest.board = makeBoard(s, null); expect(s.quest.board.some(x => x.id === q.id), `week ${w}`).toBe(true); }
+    s.week = 16; s.quest.board = makeBoard(s, null);
+    expect(s.quest.board.some(x => x.id === q.id)).toBe(false);
+    // one try: a squad sent on it (won or lost) ends it
+    const t = raidReady(3, 12); threatStart(t, []);
+    const r = t.quest.board.find(x => x.threat)!;
+    t.week = 13; t.quest.board = makeBoard(t, { quest: r } as never);
+    expect(t.quest.board.some(x => x.id === r.id)).toBe(false);
+  });
+
+  it('left by its deadline: Raided takes 2-3x the pay in gold (what is held) and gives every merc "Raided" (−10, fading over 8 weeks)', () => {
+    const s = raidReady(3, 12); threatStart(s, []);
+    const q = s.quest.board.find(x => x.threat)!;
+    expect(takeRange(q)).toEqual(RAID_RANGE);
+    s.gold = 1000;
+    s.week = 14; eventsWeek(s, [], []);
+    expect([s.gold, posts(s, /^threat\.raided$/).length]).toEqual([1000, 0]); // not yet its deadline
+    s.week = 15; eventsWeek(s, [], []);
+    expect(s.gold).toBe(1000 - RAIDED_TAKE);
+    expect(RAIDED_TAKE).toBeGreaterThanOrEqual(RAID_RANGE[0]); expect(RAIDED_TAKE).toBeLessThanOrEqual(RAID_RANGE[1]);
+    const raided = posts(s, /^threat\.raided$/);
+    expect(raided.map(e => [e.class, e.star, e.title, e.good, e.paper])).toEqual([['headline', 3, 'Raided', false, 16]]);
+    expect(raided[0]!.line).toBe(RAIDED_LINE);
+    for (const m of s.roster.mercs) expect(m.moodlets?.find(x => x.kind === 'raided')).toEqual({ kind: 'raided', points: -10, week: 16, weeks: 8 }); // felt from next week, its headline's
+    // fading evenly: none the week it lands, −10 the next (the paper's), −5 four weeks on, gone after eight
+    const m = s.roster.mercs[0]!;
+    expect([15, 16, 20, 23, 24].map(w => moodletRows(m, w).find(r => r.kind === 'raided')?.points ?? 0)).toEqual([0, -10, -5, -1.25, 0]);
+    // a poor company loses what it holds, never more (no debt)
+    const p = raidReady(3, 12); threatStart(p, []); p.gold = 40; p.week = 15; eventsWeek(p, [], []);
+    expect(p.gold).toBe(0);
+  });
+  it('sent on: lost, it lands at once; won, it pays as usual and nothing lands', () => {
+    const lost = raidReady(3, 12); threatStart(lost, []);
+    const q = lost.quest.board.find(x => x.threat)!, sq = [lost.roster.mercs[0]!.id];
+    lost.gold = 500; lost.quest.run = { quest: q, squad: sq, result: 'wipe' } as never;
+    expect(eventsWeek(lost, sq, [])[0]).toMatch(/^The raiders beat the squad sent against them and took \d+ gold/);
+    const won = raidReady(3, 12); threatStart(won, []);
+    const w = won.quest.board.find(x => x.threat)!;
+    won.gold = 500; won.quest.run = { quest: w, squad: sq, result: 'win' } as never;
+    expect([eventsWeek(won, sq, []).filter(l => /raiders/.test(l)), won.gold, posts(won, /^threat\.raided$/).length]).toEqual([[], 500, 0]);
+  });
+});
+
+describe('D-1127 threats: the debt collectors (points 481, 486-488)', () => {
+  it('a faction at −10 raids at 1 in 18 a week, none while its card is up, half the time with its weird mod; it pays no favour', () => {
+    let cards = 0, weird = 0, weeks = 0;
+    for (let seed = 1; seed <= 4; seed++) {
+      const s = newGame({ seed });
+      s.base.buildings[EMBASSY] = makeBuilding(EMBASSY, 20);
+      s.stock[favourKey('horde')] = -12; // in debt; the other factions at 0 (no debt: nothing)
+      for (let w = 10; w < 100; w++) {
+        s.week = w; s.quest.board = makeBoard(s, null);
+        const up = s.quest.board.some(q => q.threat?.kind === 'debt');
+        threatStart(s, []);
+        weeks++;
+        const got = s.quest.board.filter(q => q.threat?.kind === 'debt' && q.threat.due === w + P.threats.raidWeeks - 1);
+        if (up) expect(got, `seed ${seed} week ${w}: a card already up`).toHaveLength(0);
+        for (const q of got) {
+          cards++;
+          expect([q.threat!.faction, q.faction!.id, q.faction!.favour, q.foeType]).toEqual(['horde', 'horde', {}, 'Soldiers']);
+          if (q.faction!.weird) weird++;
+        }
+      }
+    }
+    expect([weeks, cards, weird]).toEqual(DEBT_COUNTS); // about 1 in 18 of the weeks with no card up; about half with the weird mod
+    const s = newGame({ seed: 2 });
+    s.base.buildings[EMBASSY] = makeBuilding(EMBASSY, 20);
+    s.stock[favourKey('horde')] = -9.5; // a little debt is tolerated (point 488): no roll above −10
+    let n = 0;
+    for (let w = 10; w < 100; w++) { s.week = w; s.quest.board = makeBoard(s, null); threatStart(s, []); n += s.quest.board.filter(q => q.threat).length; }
+    expect(n).toBe(0);
+  });
+});
+
+describe('D-1127 threats: the escape attempt (points 482, 487)', () => {
+  it('drawn from the bad pool only while captives or thralls are held; its card names the unit; left by its deadline, the unit is gone', () => {
+    const s = newGame({ seed: 4 }), d = EVENT_BY_ID[ESCAPE]!;
+    expect([d.class, d.star, d.forecast, d.good]).toEqual(['headline', 3, 1, false]);
+    expect(fit(s, d)).toBe(0); // nobody held
+    const c = { ...s.roster.mercs[2]!, id: 'c9', name: 'Varo Kett', captive: true } as Merc;
+    s.roster.mercs = s.roster.mercs.slice(0, 2);
+    s.roster.pens = [c];
+    expect(fit(s, d)).toBe(1);
+    s.week = 20; s.quest.board = makeBoard(s, null);
+    s.events.active = [{ id: ESCAPE, week: 20 }];
+    s.events.log = [{ id: ESCAPE, week: 20, paper: 20, poster: 'director', class: 'headline', star: 3, title: d.title, line: d.flavor, good: false, start: true }];
+    threatStart(s, []);
+    const q = s.quest.board.find(x => x.threat)!;
+    expect(q.threat).toEqual({ kind: 'escape', due: 22, unit: 'c9', name: 'Varo Kett' });
+    expect([q.title, q.difficulty, q.level]).toEqual(['Escape Attempt: Varo Kett', 'easy', worldLevel(s, worldSquad(s))]);
+    expect(s.events.log!.find(e => e.id === ESCAPE)!.deals).toEqual([q.id]);
+    expect(fit(s, d)).toBe(0); // one escape card at a time
+    s.week = 22; const ev: GameEvent[] = [];
+    const lines = eventsWeek(s, [], ev);
+    expect(s.roster.pens).toHaveLength(0);
+    expect(s.roster.fallen.at(-1)).toMatchObject({ id: 'c9', cause: 'escaped', was: 'captive' });
+    expect(lines).toEqual(['Varo Kett got away: the escape was never answered. They are gone for good.']);
+    expect(ev.filter(e => e.t === 'leave').map(e => (e as { text: string }).text)).toEqual(['Varo Kett escaped and is gone for good.']);
+  });
+});
+
+describe('D-1127 merc moments (point 492)', () => {
+  it('solo moments: about 1 in 3 weeks, a merc never again within 6 weeks, ±3 Morale moodlets', () => {
+    const s = newGame({ seed: 6 });
+    s.relations!.week = [];
+    const got: [number, string, string][] = [];
+    for (let w = 1; w <= 120; w++) {
+      s.week = w; s.events.active = []; s.relations!.week = [];
+      eventsWeek(s, [], []);
+      for (const e of posts(s, /^solo\./).filter(x => x.week === w)) got.push([w, e.id, e.people![0]!]);
+    }
+    expect(got.length).toBe(SOLO_N); // about 120 / 3
+    const last = new Map<string, number>();
+    for (const [w, , who] of got) { if (last.has(who)) expect(w - last.get(who)!, `${who} week ${w}`).toBeGreaterThanOrEqual(P.moments.soloGapWeeks); last.set(who, w); }
+    expect(got.slice(0, 4)).toEqual(SOLO_FIRST);
+    expect(posts(s, /^solo\./)[0]!.class).toBe('news');
+    for (const k of ['letter', 'badNews', 'homesick', 'newsHome']) expect(Math.abs(P.moodlets.kinds[k]!.points)).toBe(3);
+  });
+
+  it('the moment of the week: one interaction a week, a tied pair preferred, a 1★ notice and a memory; the template with the AI off, the AI\'s line landing on both', () => {
+    const s = newGame({ seed: 5 });
+    const [a, b, c] = s.roster.mercs.map(m => m.id) as [string, string, string];
+    s.relations!.pairs[a < c ? `${a}|${c}` : `${c}|${a}`] = { a: a < c ? a : c, b: a < c ? c : a, ops: [], status: 1 }; // friends
+    s.relations!.week = [{ week: 1, a, b, good: false, where: 'base' }, { week: 1, a, b: c, good: true, where: 'building', at: 'Farm' }];
+    eventsWeek(s, [], []);
+    const e = posts(s, /^moment$/)[0]!;
+    expect([e.class, e.star, e.title, e.people, e.paper]).toEqual(['notice', 1, 'Moment of the week', [a, c], 2]);
+    expect(e.line).toBe(MOMENT_LINE);
+    const mem = s.chronicle!.find(x => x.kind === 'moment')!;
+    expect([mem.line, mem.people.map(p => p.id)]).toEqual([MOMENT_LINE, [a, c]]);
+    const req = aiRequests(s).find(r => r.kind === 'moment')!;
+    expect(req).toMatchObject({ id: 'moment:1', ref: '1', week: 2, good: true, place: 'at the Farm', fallback: { line: MOMENT_LINE } });
+    // the AI's line lands on the paper item and the memory; the next paper shows it
+    const t = step(s, { t: 'aiText', id: 'moment:1', out: { line: 'Hugh showed Ines how to plant beans in straight rows at the Farm.' } }).state;
+    expect([t.events.log!.find(x => x.id === 'moment')!.line, t.chronicle!.find(x => x.kind === 'moment')!.line]).toEqual(['Hugh showed Ines how to plant beans in straight rows at the Farm.', 'Hugh showed Ines how to plant beans in straight rows at the Farm.']);
+    t.week = 2;
+    expect(paperLines(t).slice(paperLines(t).indexOf(paperLines(t).find(l => l.startsWith('MOMENT OF THE WEEK'))!), -2)).toEqual(MOMENT_PAPER);
+  });
+});
+
+describe('D-1127 relationships (point 491)', () => {
+  it('the wedding is forecast by the engagement: on the paper\'s Coming up and the calendar', () => {
+    const s = newGame({ seed: 5 });
+    const [a, b] = s.roster.mercs.map(m => m.id) as [string, string];
+    s.relations!.pairs[`${a}|${b}`] = { a, b, ops: [], status: 2, romance: 'engaged', wedding: 5 };
+    expect(paperView(s).coming.filter(c => c.title.startsWith('The wedding')).map(c => [c.week, c.bad])).toEqual([[5, false]]);
+  });
+});
+
+describe('D-1127 company mood (point 494)', () => {
+  it('the mood events give their moodlets as the week resolves: everyone ±3 for a week, a race +5 or a gender −5 for two', () => {
+    const s = newGame({ seed: 8 });
+    s.relations!.week = [];
+    s.week = 30;
+    s.events.active = [{ id: 'mood.grey', week: 30 }, { id: 'mood.holy', week: 30, who: raceOf(s.roster.mercs[0]!) }, { id: 'mood.hum', week: 30, who: genderOf(s.roster.mercs[1]!) }];
+    eventsWeek(s, [], []);
+    for (const m of s.roster.mercs) {
+      expect(m.moodlets?.find(x => x.kind === 'grey')).toEqual({ kind: 'grey', points: -3, week: 30, weeks: 1 });
+      expect(kinds(m).includes('holyDay')).toBe(raceOf(m) === raceOf(s.roster.mercs[0]!));
+      expect(kinds(m).includes('hum')).toBe(genderOf(m) === genderOf(s.roster.mercs[1]!));
+    }
+    expect(P.moodlets.kinds.holyDay).toMatchObject({ points: 5, weeks: 2 });
+    expect(P.moodlets.kinds.hum).toMatchObject({ points: -5, weeks: 2 });
+  });
+  it('the director\'s mood roll: about one every 5 weeks, good and bad evenly, the bad rumoured a week ahead, seasons kept', () => {
+    let good = 0, bad = 0, weeks = 0;
+    for (let seed = 1; seed <= 4; seed++) {
+      const s = newGame({ seed });
+      for (let w = 2; w <= 150; w++) {
+        s.history.push({ week: w - 1, hard: false } as never);
+        s.week = w; drawEvents(s, []); weeks++;
+        for (const a of s.events.active) {
+          const d = EVENT_BY_ID[a.id]!;
+          if (!d.mood) continue;
+          if (d.good) good++; else { bad++; expect(posts(s, /^rumour$/).some(r => r.about?.event === d.id && r.about.week === w && r.week === w - 1), `${seed} ${w} ${d.id}`).toBe(true); }
+          if (d.mood.season === 'spring') expect(paperView(s).date).toContain('Spring');
+          if (d.mood.season === 'notWinter') expect(paperView(s).date).not.toContain('Winter');
+        }
+      }
+    }
+    expect([weeks, good, bad]).toEqual(MOOD_COUNTS);
+  });
+});
+
+describe('D-1127 the company and the factions\' standing (points 488, 490, 493)', () => {
+  it('a year with the company: a 2★ notice per merc per year of service', () => {
+    const s = newGame({ seed: 2 });
+    s.week = 1 + P.calendar.yearWeeks;
+    drawEvents(s, []);
+    expect(posts(s, /^co\.year$/).map(e => [e.class, e.star, e.title, e.start])).toEqual(s.roster.mercs.map(m => ['notice', 2, `${m.name}: a year with the company.`, true]));
+    s.week += 1; drawEvents(s, []);
+    expect(posts(s, /^co\.year$/).filter(e => e.week === s.week)).toHaveLength(0);
+  });
+  it('the standing notices: a new highest step, out of favour under 10, in debt at −10, debt settled above it; a regained step is silent', () => {
+    const s = newGame({ seed: 3 });
+    s.base.buildings[EMBASSY] = makeBuilding(EMBASSY, 20);
+    const k = favourKey('woods'), at = (fav: number): string[] => { s.stock[k] = fav; const n = (s.events.log ?? []).length; standingWeek(s, []); return (s.events.log ?? []).slice(n).map(e => `${e.class} ${e.star} ${e.title}`); };
+    expect(at(0)).toEqual([]);
+    expect(at(22)).toEqual(['notice 1 New standing with Elven Woods']);
+    expect(at(12)).toEqual([]);           // a step lost: silent
+    expect(at(25)).toEqual([]);           // and regained: silent
+    expect(at(8)).toEqual(['notice 1 Out of favour with Elven Woods']);
+    expect(at(-10)).toEqual(['headline 3 In debt to Elven Woods']);
+    expect(at(-4)).toEqual(['news 2 Debt settled with Elven Woods']);
+    expect(at(45)).toEqual(['notice 1 New standing with Elven Woods']);
+    expect((s.events.log ?? []).find(e => e.id === 'faction.standing')!.line).toBe(STANDING_LINE);
+    expect(FACTIONS.filter(f => f.id !== 'woods').every(f => !(s.events.log ?? []).some(e => e.faction === f.id))).toBe(true);
+  });
+  it('the company\'s notices: a hire, a skill\'s new star and an escape post notices (the unit\'s or the skill\'s star) for the next paper', () => {
+    const s = newGame({ seed: 7 }), input = clone(s), m = s.roster.mercs[0]!, sk = Object.keys(m.skills)[0] as keyof typeof m.skills;
+    m.skills[sk]!.star += 0.5;
+    chronicleStep(input, s, [{ t: 'hire', unit: s.roster.mercs[1]!.id, text: '' }]);
+    expect(posts(s, /^co\./).map(e => `${e.id} ${e.class} ${e.star} p${e.paper}: ${e.title}`)).toEqual(COMPANY_NOTICES);
+    expect(paperView({ ...s, week: 2 }).company).toEqual(COMPANY_PAPER);
+  });
+});
+
+describe('D-1127 text-playable: the threat card on the board and the paper', () => {
+  it('the board shows the threat line; the paper its headline and deadline', () => {
+    const s = raidReady(3, 12); threatStart(s, []);
+    s.phase = 'plan'; s.screen = { name: 'board' };
+    const board = renderScreen(s, []);
+    expect(board).toContain(RAID_LINE);
+    expect(paperLines(s).filter(l => /Raiders|Deadline/.test(l))).toEqual(RAID_PAPER);
+  });
+});
+
+// ------------------------------------------------------------ the golden values (fixed seeds)
+const RAID_NEXT = 18; // week 12 + int(6, 8) on the threats' stream
+const RAID_LINE = 'THREAT RAID: 4 weeks left, one try; if left by Y2 Summer 1 (week 15) or lost: the raiders take 36-54 gold (2-3x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks)';
+const RAID_RANGE: [number, number] = [36, 54];
+const RAIDED_TAKE = 42; // its pay 18 x 2.33
+const RAIDED_LINE = 'The raiders came unopposed and took 42 gold. Everyone is Raided (−10 Morale points, fading over 8 weeks).';
+const DEBT_COUNTS = [360, 24, 12]; // 24 cards in 360 weeks (1 in 18 of the weeks with none up), 12 with the weird mod
+const SOLO_N = 37;
+const SOLO_FIRST: [number, string, string][] = [[2, 'solo.comrade', 'm3'], [3, 'solo.comrade', 'm1'], [7, 'solo.comrade', 'm2'], [8, 'solo.comrade', 'm3']];
+const MOMENT_LINE = 'Hugh and Ines worked well together at the Farm.';
+const MOMENT_PAPER: string[] = ['MOMENT OF THE WEEK (Hugh Blackwell and Ines Ashford)', '  Hugh showed Ines how to plant beans in straight rows at the Farm.', ''];
+const MOOD_COUNTS = [596, 64, 52]; // 116 in 596 weeks: one every 5.1
+const STANDING_LINE = 'Elven Woods favour reached 20: their quests and requests open; their free lane: a 2½★ unit of their people every 10.5 weeks, or a blueprint.';
+const RAID_PAPER: string[] = [
+  `  [BAD] Raiders Sighted ★★★: Bandits are gathering to raid the fort. Their camp is on the board ("Raiders' camp at the robbers' woods"), if left by Y2 Summer 1 (week 15) or lost: the raiders take 36-54 gold (2-3x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks).`,
+  `  Y2 Summer 1 (in 3 weeks): Deadline: Raiders' camp at the robbers' woods: if left or lost: the raiders take 36-54 gold (2-3x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks)`,
+];
+const COMPANY_NOTICES: string[] = [
+  "co.skill_star notice 2 p2: Ines Ashford's Nature reached 2★.",
+  'co.joined notice 2 p2: Xiu Li joined the company: a 2★ recruit.',
+];
+const COMPANY_PAPER: string[] = ["★★ Ines Ashford's Nature reached 2★.", '★★ Xiu Li joined the company: a 2★ recruit.'];

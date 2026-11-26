@@ -185,7 +185,8 @@ export function standingWeek(s: GameState, ev: GameEvent[]): void {
       const x = POSTS[k];
       postEvent(s, { id: x.id, poster: 'factions', class: x.class, star: x.star, title: `${x.title} ${k === 'inDebt' ? 'to' : 'with'} ${f.name}`, line, good: k === 'standing' || k === 'settled', faction: f.id }, ev);
     };
-    if (step > was.best) post('standing', `${f.name} favour reached ${step}: ${stepStarts(step)}.`);
+    // one notice, naming what each step passed starts (a jump from 0 to 22 opens the quests at 10 and the free lane at 20)
+    if (step > was.best) post('standing', `${f.name} favour reached ${step}: ${P.factions.ladder.filter(x => x > was.best && x <= step).map(stepStarts).join('; ')}.`);
     if (band === 'debt' && was.band !== 'debt') post('inDebt', `${f.name} favour is ${r1(fav)}, at or below ${D}: they may come to collect (Debt Collectors). Only the Embassy's lobbying repays it.`);
     if (band !== 'debt' && was.band === 'debt') post('settled', `${f.name} favour is back above ${D} (${r1(fav)}): no more Debt Collectors.`);
     if (band === 'out' && was.band === 'ok') post('out', `${f.name} favour fell below ${P.factions.questsAt} (${r1(fav)}): they post no work until it is back at ${P.factions.questsAt}.`);

@@ -136,15 +136,16 @@ function land(s: GameState, q: Quest, lost: boolean, ev: GameEvent[]): string {
   const T = P.threats, r = seedRng(hash(`${s.seed}:raided:${q.id}`)), mult = T.raidTake[0]! + (T.raidTake[1]! - T.raidTake[0]!) * float(r);
   const want = Math.round(mult * questValue(q)), taken = Math.max(0, Math.min(want, s.gold)), k = P.moodlets.kinds.raided!;
   s.gold -= taken;
-  for (const m of s.roster.mercs) giveMoodlet(m, 'raided', s.week);
+  for (const m of s.roster.mercs) giveMoodlet(m, 'raided', s.week + 1); // felt from next week, when its headline is read (in full once, as D-1123's leaving moodlets)
   const who = t.kind === 'debt' ? `The debt collectors of ${FACTION[t.faction!]?.name ?? t.faction}` : 'The raiders';
   const line = `${who} ${lost ? 'beat the squad sent against them' : 'came unopposed'} and took ${taken} gold${taken < want ? ` (all there was; they came for ${want})` : ''}. Everyone is ${k.label} (−${Math.abs(k.points)} Morale points, fading over ${k.weeks} weeks).${t.kind === 'debt' ? ' The debt stays.' : ''}`;
   postEvent(s, { id: POSTS.raided.id, poster: 'threats', class: POSTS.raided.class, star: POSTS.raided.star, title: POSTS.raided.title, line, good: false, ...(t.faction ? { faction: t.faction } : {}) }, ev);
   return line;
 }
 
-/** Point 494: this week's mood events give their moodlets (everyone, the race or the gender picked when it happened), felt this week. */
-function moodWeek(s: GameState): void {
+/** Point 494: this week's mood events give their moodlets (everyone, the race or the gender picked when it happened), felt this week; the
+ *  week's projection (week/index.ts projectHome) runs it too, since the headline is known. */
+export function moodWeek(s: GameState): void {
   for (const a of s.events?.active ?? []) {
     const m = EVENT_BY_ID[a.id]?.mood;
     if (m) for (const x of s.roster.mercs) if (m.who === 'all' || (m.who === 'race' ? raceOf(x) : genderOf(x)) === a.who) giveMoodlet(x, m.moodlet, s.week);
@@ -192,7 +193,7 @@ function soloWeek(s: GameState, ev: GameEvent[]): string[] {
   const ok = s.roster.mercs.filter(m => st[m.id] == null && SOLO.some(([id]) => soloFits(s, m, id)));
   if (!ok.length) return [];
   const m = pick(r, ok), [id, title, star, moodlet] = pick(r, SOLO.filter(([x]) => soloFits(s, m, x)));
-  giveMoodlet(m, moodlet, s.week);
+  giveMoodlet(m, moodlet, s.week + 1); // felt from next week, when the paper tells it (the week's Morale preview cannot foresee it)
   st[m.id] = s.week;
   const k = P.moodlets.kinds[moodlet]!, line = soloLine(s, m, id);
   const gave = `${m.name}: ${k.label} (${k.points > 0 ? '+' : '−'}${Math.abs(k.points)} Morale points, ${k.weeks ? `${k.weeks} weeks` : 'while it lasts'}).`;
