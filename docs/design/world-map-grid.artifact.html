@@ -1,0 +1,362 @@
+<title>World Map Grid</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root {
+  --bg: #f2f3ef; --surface: #ffffff; --ink: #1e2327; --muted: #5b646b; --line: #d6dad5;
+  --accent: #2f5d7c; --accent-soft: #e2ebf1; --brass: #8a6a1f; --warn: #8f3a32;
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #15191c; --surface: #1d2226; --ink: #e6e9e7; --muted: #9aa3a9; --line: #343b40;
+  --accent: #8cb8d6; --accent-soft: #1f3241; --brass: #d8b763; --warn: #e39a90; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #15191c; --surface: #1d2226; --ink: #e6e9e7; --muted: #9aa3a9; --line: #343b40;
+  --accent: #8cb8d6; --accent-soft: #1f3241; --brass: #d8b763; --warn: #e39a90; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font: 400 15px/1.55 var(--body); }
+.wrap { max-width: 1160px; margin: 0 auto; padding-block: 28px 60px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 20px; }
+.eyebrow { font: 500 12px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--brass); }
+h1 { font: 800 clamp(28px, 4vw, 40px)/1.05 var(--display); margin: 6px 0 8px; text-wrap: balance; }
+h2 { font: 700 18px/1.2 var(--display); margin: 0; }
+p { margin: 0; max-width: 75ch; }
+.note { color: var(--muted); font-size: 13.5px; }
+.bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+button { font: 500 13px/1 var(--body); padding: 8px 12px; border-radius: 4px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.chip { font: 500 12px/1 var(--mono); padding: 6px 8px; border: 1px solid var(--line); border-radius: 3px; background: var(--surface); color: var(--muted); }
+.chip b { color: var(--ink); font-weight: 500; }
+.main { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 16px; align-items: start; }
+@media (max-width: 860px) { .main { grid-template-columns: minmax(0, 1fr); } }
+.mapbox { background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: 8px; min-width: 0; }
+canvas { display: block; max-width: 100%; cursor: crosshair; touch-action: manipulation; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: 14px 16px; display: grid; gap: 8px; min-width: 0; }
+.panel .big { font: 700 17px/1.25 var(--display); }
+.sw { display: inline-block; width: 12px; height: 12px; border-radius: 2px; vertical-align: -1px; margin-right: 6px; border: 1px solid rgba(0,0,0,.25); }
+.eff { font: 500 13px/1.4 var(--mono); }
+.msg { font-size: 13.5px; color: var(--accent); }
+.msg.warn { color: var(--warn); }
+.scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th { font: 600 11.5px/1.3 var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--muted); background: var(--bg); }
+td.n { text-align: right; font-family: var(--mono); }
+tr:last-child td { border-bottom: 0; }
+.homes { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 10px 18px; font-size: 13.5px; margin: 0; padding-left: 18px; }
+</style>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">airaider · world map · grid mock</div>
+    <h1>World Map Grid</h1>
+    <p>Step 1 of making a map, drawn by code: the 30 × 20 layout the painter would paint over. Every land cell belongs to a territory: 230 LOCATIONs and 9 faction homes, each with at least one cell. Sea and lakes are decoration and cannot be chosen. Click any cell to see its biome and territory, then settle the base there. In v5 the starting spot is random.</p>
+  </header>
+
+  <div class="bar" role="toolbar" aria-label="Map controls">
+    <button id="vBiome" aria-pressed="false">Biomes</button>
+    <button id="vTerr" aria-pressed="true">Territories</button>
+    <button id="vGrid" aria-pressed="true">Grid lines</button>
+    <button id="newWorld">New world</button>
+    <button id="randBase">Random base (v5)</button>
+  </div>
+  <div class="bar" id="stats"></div>
+
+  <div class="main">
+    <div class="mapbox"><canvas id="map" aria-label="World map grid"></canvas></div>
+    <aside class="panel" id="info" aria-live="polite"></aside>
+  </div>
+
+  <section style="display:grid;gap:10px">
+    <h2>Faction homes</h2>
+    <p class="note">Each home sits at its compass point (a 3 × 3 layout) and paints its homeland around it in its biome. Under each is its landmark line for the painter, written once per race.</p>
+    <ul class="homes" id="homes"></ul>
+  </section>
+
+  <section style="display:grid;gap:10px">
+    <h2>Biomes</h2>
+    <div class="scroll"><table id="legend"></table></div>
+    <p class="note">The names are dealt to territories at random within each location type's leaning (Mountains / Frozen North go to Mountains, Tundra or Taiga; Waterside to Waterside, Marsh or Riverlands; Wastes to Desert, Volcanic or Savanna; Wilderness to the wild biomes; the rest anywhere). In the real map each LOCATION's biome comes from its own look, and Haiku assigns the territories, grouping each enemy type's places. The layout is sized so every biome fits its places, and "off its leaning" counts the places this random demo could not fit.</p>
+  </section>
+</div>
+
+<script>
+const LOCS = [[["war camp in the woods","Greenskins"],["black woods","Vampires"],["barrow woods","Skeletons"],["fog woods","Ghosts"],["sunken engines","Constructs"],["statue garden","Gargoyles"],["sacred grove","Spirits"],["ooze swamp","Slimes"],["burning forest","Demons"],["standing stones","Cultists"],["warped forest","Eldritch"],["logging camp","Ensorcelled thralls"],["forest camp","Soldiers"],["jungle village","Tribesmen"],["witch hunt","Inquisitors"],["webbed forest","Insects"],["strangling jungle","Plants"],["flooded mangroves","Mermen"],["hunting woods","Beasts"],["scorched forest","Dragons"],["robbers' woods","Bandits"],["silent woods","Unknown"],["netting woods","Slavers"]],[["pass stockade","Greenskins"],["ice palace","Vampires"],["frozen battlefield","Skeletons"],["lost camp","Ghosts"],["sealed gate","Constructs"],["carved cliffs","Gargoyles"],["peak shrine","Spirits"],["ice crevasse","Slimes"],["volcano","Demons"],["summit cairn","Cultists"],["impossible peak","Eldritch"],["pilgrim road","Ensorcelled thralls"],["border wall","Soldiers"],["frost camp","Tribesmen"],["penitents' road","Inquisitors"],["nest cliffs","Insects"],["frost-bloom slopes","Plants"],["frozen fjord","Mermen"],["snow wastes","Beasts"],["scorched peak","Dragons"],["toll pass","Bandits"],["empty pass","Unknown"],["frozen quarry","Slavers"]],[["warrens","Greenskins"],["blood cellars","Vampires"],["catacombs","Skeletons"],["flooded mine","Ghosts"],["deep mine","Constructs"],["carved underhall","Gargoyles"],["holy grotto","Spirits"],["sewers","Slimes"],["red depths","Demons"],["temple under the town","Cultists"],["breathing deep","Eldritch"],["thrall mines","Ensorcelled thralls"],["siege tunnels","Soldiers"],["painted caves","Tribesmen"],["dungeons","Inquisitors"],["web caves","Insects"],["fungal caverns","Plants"],["underground sea","Mermen"],["great den","Beasts"],["hoard cavern","Dragons"],["smugglers' caves","Bandits"],["empty mine","Unknown"],["thrall mines","Slavers"]],[["raider beach","Greenskins"],["misty lake isle","Vampires"],["wreck shore","Skeletons"],["ghost ship","Ghosts"],["waterworks","Constructs"],["lighthouse cliffs","Gargoyles"],["holy lake","Spirits"],["tide pools","Slimes"],["boiling lake","Demons"],["drowning cove","Cultists"],["black cove","Eldritch"],["river barges","Ensorcelled thralls"],["river crossing","Soldiers"],["stilt village","Tribesmen"],["ducking river","Inquisitors"],["burrow beach","Insects"],["lily lake","Plants"],["tide grotto","Mermen"],["river banks","Beasts"],["serpent cove","Dragons"],["pirate cove","Bandits"],["fog shore","Unknown"],["galley docks","Slavers"]],[["horde camp","Greenskins"],["desert caravanserai","Vampires"],["bone flats","Skeletons"],["mirage road","Ghosts"],["buried colossus","Constructs"],["valley of statues","Gargoyles"],["cairn wastes","Spirits"],["tar pits","Slimes"],["ash waste","Demons"],["sun pyramid","Cultists"],["fallen star","Eldritch"],["quarry","Ensorcelled thralls"],["desert fort","Soldiers"],["nomad tents","Tribesmen"],["crusade camp","Inquisitors"],["pit desert","Insects"],["hungry oasis","Plants"],["dead oasis","Mermen"],["canyon lands","Beasts"],["glass desert","Dragons"],["raiders' oasis","Bandits"],["Footprints in the sand","Unknown"],["slavers' camp","Slavers"]],[["junk town","Greenskins"],["old noble quarter","Vampires"],["necropolis","Skeletons"],["plague city","Ghosts"],["city of gears","Constructs"],["statue plaza","Gargoyles"],["old gods' shrine","Spirits"],["flooded ruins","Slimes"],["cursed city","Demons"],["reclaimed temple","Cultists"],["elder ruins","Eldritch"],["dig site","Ensorcelled thralls"],["dug-in ruins","Soldiers"],["giants' halls","Tribesmen"],["burned city","Inquisitors"],["mound ruins","Insects"],["overgrown city","Plants"],["sunken city","Mermen"],["den ruins","Beasts"],["razed city","Dragons"],["outlaw ruins","Bandits"],["silent ruins","Unknown"],["dig of the bound","Slavers"]],[["raided village","Greenskins"],["shuttered town","Vampires"],["open churchyard","Skeletons"],["quiet village","Ghosts"],["mill town","Constructs"],["rooftops","Gargoyles"],["festival village","Spirits"],["spill town","Slimes"],["possessed town","Demons"],["masked town","Cultists"],["fishing village","Eldritch"],["smiling town","Ensorcelled thralls"],["occupied town","Soldiers"],["frontier post","Tribesmen"],["town on trial","Inquisitors"],["hive village","Insects"],["wild orchard","Plants"],["harbour town","Mermen"],["farmstead","Beasts"],["burned town","Dragons"],["thieves' quarter","Bandits"],["empty village","Unknown"],["emptied village","Slavers"]],[["captured fort","Greenskins"],["dark castle","Vampires"],["fallen keep","Skeletons"],["feast hall","Ghosts"],["turret fort","Constructs"],["watchtower","Gargoyles"],["ancestral hillfort","Spirits"],["moat and drains","Slimes"],["black iron keep","Demons"],["patron's manor","Cultists"],["asylum keep","Eldritch"],["puppet castle","Ensorcelled thralls"],["fort","Soldiers"],["hillfort","Tribesmen"],["chapter house","Inquisitors"],["hollowed fort","Insects"],["thorn castle","Plants"],["sea fort","Mermen"],["broken menagerie","Beasts"],["roosted castle","Dragons"],["outlaw fort","Bandits"],["abandoned fort","Unknown"],["thrall prison","Slavers"]],[["looted temple","Greenskins"],["desecrated cathedral","Vampires"],["crypt","Skeletons"],["empty abbey","Ghosts"],["artificer's tower","Constructs"],["cathedral spires","Gargoyles"],["bell temple","Spirits"],["broken laboratory","Slimes"],["summoning temple","Demons"],["hijacked cathedral","Cultists"],["forbidden library","Eldritch"],["mesmerist's temple","Ensorcelled thralls"],["garrisoned abbey","Soldiers"],["ancestor mound","Tribesmen"],["white cathedral","Inquisitors"],["swarmed temple","Insects"],["glasshouse","Plants"],["drowned temple","Mermen"],["beast idol","Beasts"],["dragon idol","Dragons"],["robbed crypt","Bandits"],["empty chapel","Unknown"],["taken temple","Slavers"]],[["mushroom wild","Greenskins"],["red-moon ballroom","Vampires"],["grey shore","Skeletons"],["Veil","Ghosts"],["great clock","Constructs"],["petrified realm","Gargoyles"],["spirit tree","Spirits"],["primordial sea","Slimes"],["Abyss","Demons"],["dreaming god","Cultists"],["Beyond the stars","Eldritch"],["puppet stage","Ensorcelled thralls"],["endless war","Soldiers"],["ancestors' hunting grounds","Tribesmen"],["white heaven","Inquisitors"],["hive world","Insects"],["fey garden","Plants"],["deep","Mermen"],["primal wilds","Beasts"],["sky isles","Dragons"],["stolen market","Bandits"],["blank","Unknown"],["demon bazaar","Slavers"]]];
+const TYPES = ["Wilderness","Mountains / Frozen North","Caves / Undercity","Waterside","Wastes","Ruins","Settlement","Stronghold","Sanctum","Otherworld"];
+const W = 30, H = 20, N = W * H;
+const BIOMES = {
+  plains:     { name: "Plains",     col: "#b9c97a", eff: "no effect" },
+  forest:     { name: "Forest",     col: "#3f7a3c", eff: "Hunter's Lodge +10% · Mine −10%" },
+  jungle:     { name: "Jungle",     col: "#1d6b4c", eff: "Farm +10% · Pasture −10%" },
+  riverlands: { name: "Riverlands", col: "#8cc46a", eff: "Farm +10% · Hunter's Lodge −10%" },
+  savanna:    { name: "Savanna",    col: "#cdb15a", eff: "Hunter's Lodge +10% · Work Yard −10%" },
+  hills:      { name: "Hills",      col: "#9c8a58", eff: "Pasture +10% · Farm −10%" },
+  mountains:  { name: "Mountains",  col: "#8b8782", eff: "Mine +10% · Pasture −10%" },
+  waterside:  { name: "Waterside",  col: "#ddd2a0", eff: "Work Yard +10% · Hunter's Lodge −10%" },
+  marsh:      { name: "Marsh",      col: "#5d8a70", eff: "Work Yard +10% · Farm −10%" },
+  taiga:      { name: "Taiga",      col: "#4b6a5b", eff: "Hunter's Lodge +10% · Farm −10%" },
+  tundra:     { name: "Tundra",     col: "#e3eaec", eff: "Pasture +10% · Farm −10%" },
+  desert:     { name: "Desert",     col: "#e6c57c", eff: "Work Yard +10% · Farm −10%" },
+  volcanic:   { name: "Volcanic",   col: "#6e3c33", eff: "Mine +10% · Farm −10%" },
+  sea:        { name: "Sea",        col: "#2f5f86", eff: "decoration, cannot be chosen", water: true },
+  lake:       { name: "Lake",       col: "#4f8ab3", eff: "decoration, cannot be chosen", water: true },
+};
+const LEAN = {
+  "Wilderness": ["forest","jungle","plains","savanna","hills","taiga"],
+  "Mountains / Frozen North": ["mountains","tundra","taiga"],
+  "Waterside": ["waterside","marsh","riverlands"],
+  "Wastes": ["desert","volcanic","savanna"],
+};
+const TAG = { Northerners: "No", Westerners: "We", Easterners: "Ea", Southerners: "So", Elves: "El", Wolfkin: "Wf", Catfolk: "Ca", Dragonkin: "Dr", Orcs: "Or" };
+const HOMES = [
+  ["Wolfkin", "taiga", .15, .15, "north-west", "a ring of fur-hung lodges around a great bonfire among snowy pines"],
+  ["Northerners", "tundra", .5, .08, "north", "a Nordic longhouse town of dark timber and snowy roofs beside a frozen fjord"],
+  ["Elves", "forest", .85, .2, "north-east", "a city of pale towers grown into giant trees"],
+  ["Westerners", "hills", .08, .5, "west", "a European walled city with a stone castle on a hill"],
+  ["Dragonkin", "volcanic", .5, .45, "centre", "a fortress carved into a volcano, with lava falls"],
+  ["Easterners", "riverlands", .92, .5, "east", "a Japanese castle town with curved tiled roofs beside a wide river"],
+  ["Orcs", "savanna", .15, .85, "south-west", "a sprawling war camp of hide tents and spiked palisades"],
+  ["Southerners", "waterside", .5, .95, "south", "a tropical harbour town of white domes and stilt houses, boats in the bay"],
+  ["Catfolk", "desert", .85, .82, "south-east", "a domed oasis city of sandstone and silk awnings"],
+];
+const PLACES = 230 + HOMES.length;
+
+function rng(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function noise(r, res) {
+  const gw = Math.ceil(W / res) + 2, gh = Math.ceil(H / res) + 2, g = [];
+  for (let i = 0; i < gw * gh; i++) g.push(r());
+  const s = t => t * t * (3 - 2 * t);
+  return (x, y) => { const fx = x / res, fy = y / res, ix = Math.floor(fx), iy = Math.floor(fy), u = s(fx - ix), v = s(fy - iy);
+    const a = g[iy * gw + ix], b = g[iy * gw + ix + 1], c = g[(iy + 1) * gw + ix], d = g[(iy + 1) * gw + ix + 1];
+    return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v; };
+}
+function fbm(r) { const a = noise(r, 9), b = noise(r, 4.5), c = noise(r, 2.2); return (x, y) => a(x, y) * .55 + b(x, y) * .3 + c(x, y) * .15; }
+const X = i => i % W, Y = i => Math.floor(i / W);
+function nb4(i) { const x = X(i), y = Y(i), o = []; if (x > 0) o.push(i - 1); if (x < W - 1) o.push(i + 1); if (y > 0) o.push(i - W); if (y < H - 1) o.push(i + W); return o; }
+function nb8(i) { const x = X(i), y = Y(i), o = []; for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) { if (!dx && !dy) continue; const a = x + dx, b = y + dy; if (a >= 0 && a < W && b >= 0 && b < H) o.push(b * W + a); } return o; }
+const isLand = b => !BIOMES[b].water;
+function dist(a, b) { return Math.hypot(X(a) - X(b), Y(a) - Y(b)); }
+function shuffle(a, r) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+function components(bio, filter) {
+  const comp = new Array(N).fill(-1), list = [];
+  for (let i = 0; i < N; i++) {
+    if (comp[i] >= 0 || !filter(bio[i])) continue;
+    const id = list.length, cells = [i]; comp[i] = id;
+    for (let k = 0; k < cells.length; k++) for (const j of nb4(cells[k])) if (comp[j] < 0 && bio[j] === bio[i]) { comp[j] = id; cells.push(j); }
+    list.push({ biome: bio[i], cells });
+  }
+  return { comp, list };
+}
+
+function generate(seed) {
+  const r = rng(seed * 9973 + 17), E = fbm(r), M = fbm(r), T = fbm(r);
+  const el = new Array(N), bio = new Array(N);
+  for (let i = 0; i < N; i++) {
+    const x = X(i), y = Y(i), dx = (x - (W - 1) / 2) / (W / 2), dy = (y - (H - 1) / 2) / (H / 2);
+    el[i] = E(x, y) * .8 + (1 - Math.sqrt(dx * dx * .85 + dy * dy)) * .55;
+    if (x === 0 || y === 0 || x === W - 1 || y === H - 1) el[i] -= 1;
+  }
+  const seaT = [...el].sort((a, b) => a - b)[Math.floor(N * .37)];
+  for (let i = 0; i < N; i++) bio[i] = el[i] > seaT ? "land" : "sea";
+  // lone land specks sink; small enclosed water becomes lake
+  for (let i = 0; i < N; i++) if (bio[i] === "land" && nb4(i).every(j => bio[j] === "sea")) bio[i] = "sea";
+  { const { list } = components(bio, b => b === "sea");
+    for (const c of list) if (c.cells.length <= 3 && !c.cells.some(i => X(i) === 0 || Y(i) === 0 || X(i) === W - 1 || Y(i) === H - 1)) c.cells.forEach(i => bio[i] = "lake"); }
+  // one or two inland lakes
+  const seaDist = new Array(N).fill(99), q = [];
+  for (let i = 0; i < N; i++) if (bio[i] === "sea") { seaDist[i] = 0; q.push(i); }
+  for (let k = 0; k < q.length; k++) for (const j of nb4(q[k])) if (seaDist[j] > seaDist[q[k]] + 1) { seaDist[j] = seaDist[q[k]] + 1; q.push(j); }
+  const deep = shuffle([...Array(N).keys()].filter(i => bio[i] === "land" && seaDist[i] >= 3), r);
+  for (let L = 0; L < 2 && L < deep.length; L++) { let c = [deep[L * 7 % deep.length]], size = 2 + Math.floor(r() * 3);
+    for (let k = 0; k < c.length && c.length < size; k++) for (const j of shuffle(nb4(c[k]), r)) if (bio[j] === "land" && seaDist[j] >= 2 && c.length < size && !c.includes(j)) c.push(j);
+    c.forEach(i => bio[i] = "lake"); }
+  // biomes
+  const landEl = [...Array(N).keys()].filter(i => bio[i] === "land").map(i => el[i]).sort((a, b) => a - b);
+  const mtnT = landEl[Math.floor(landEl.length * .89)], hillT = landEl[Math.floor(landEl.length * .74)];
+  for (let i = 0; i < N; i++) {
+    if (bio[i] !== "land") continue;
+    const x = X(i), y = Y(i), t = y / (H - 1) * .95 + (T(x, y) - .5) * .4 + .07, m = M(x, y);
+    const coast = nb4(i).some(j => bio[j] === "sea"), byLake = nb8(i).some(j => bio[j] === "lake");
+    let b;
+    if (el[i] >= mtnT) b = "mountains";
+    else if (coast && r() < .62 && t > .12) b = "waterside";
+    else if (t < .15) b = "tundra";
+    else if (t < .27) b = "taiga";
+    else if (t < .63) b = el[i] >= hillT ? "hills" : (m > .6 || byLake) ? "marsh" : m > .49 ? "forest" : m > .42 ? "riverlands" : "plains";
+    else b = m > .6 ? "jungle" : m > .47 ? "savanna" : el[i] >= hillT && r() < .5 ? "hills" : "desert";
+    bio[i] = b;
+  }
+  // tidy: single-cell specks take the neighbours' biome
+  for (let pass = 0; pass < 3; pass++) {
+    const { list } = components(bio, isLand);
+    for (const c of list) if (c.cells.length === 1) {
+      const i = c.cells[0], cnt = {};
+      for (const j of nb8(i)) if (isLand(bio[j]) && bio[j] !== bio[i]) cnt[bio[j]] = (cnt[bio[j]] || 0) + 1;
+      const best = Object.entries(cnt).sort((a, b) => b[1] - a[1])[0];
+      if (best) bio[i] = best[0];
+    }
+  }
+  // faction homes at their compass points; each paints its homeland patch in its biome
+  const homes = [], owner = new Array(N).fill(-1), landCell = i => isLand(bio[i]);
+  HOMES.forEach(([name, biome, ax, ay], hi) => {
+    const tx = ax * (W - 1), ty = ay * (H - 1), coastal = i => nb4(i).some(j => bio[j] === "sea");
+    let pick = null, best = 1e9;
+    for (let pass = 0; pass < 2 && pick === null; pass++) for (let i = 0; i < N; i++) {
+      if (!landCell(i) || owner[i] >= 0) continue;
+      if (pass === 0 && (biome === "waterside" ? !coastal(i) : nb4(i).filter(landCell).length < 4)) continue;
+      const d = Math.hypot(X(i) - tx, Y(i) - ty) + r() * .3;
+      if (d < best) { best = d; pick = i; }
+    }
+    const R = biome === "waterside" ? 3.2 : 2.3;
+    for (let i = 0; i < N; i++) {
+      if (!landCell(i) || owner[i] >= 0 || dist(i, pick) > R) continue;
+      if (biome === "waterside" && !coastal(i)) continue;
+      bio[i] = biome; owner[i] = hi;
+    }
+    bio[pick] = biome; owner[pick] = hi;
+    homes.push({ name, cell: pick, biome });
+  });
+  // territories: seeds per same-biome patch, exactly PLACES in all, every patch at least one
+  const { list } = components(bio, isLand);
+  const land = list.reduce((s, c) => s + c.cells.length, 0), avg = land / PLACES;
+  list.forEach(c => { c.homes = homes.filter(h => c.cells.includes(h.cell)); c.q = c.cells.length / avg; c.n = Math.max(1, c.homes.length, Math.floor(c.q)); });
+  let sum = list.reduce((s, c) => s + c.n, 0);
+  while (sum < PLACES) { const c = list.filter(c => c.n < c.cells.length).sort((a, b) => (b.q - b.n) - (a.q - a.n))[0]; if (!c) break; c.n++; sum++; }
+  while (sum > PLACES) { const c = list.filter(c => c.n > Math.max(1, c.homes.length)).sort((a, b) => (a.q - a.n) - (b.q - b.n))[0]; if (!c) break; c.n--; sum--; }
+  const terr = new Array(N).fill(-1), T2 = [];
+  for (const c of list) {
+    const seeds = c.homes.map(h => h.cell);
+    while (seeds.length < c.n) { let best = -1, pick = null;
+      for (const i of c.cells) { if (seeds.includes(i)) continue; const md = seeds.length ? Math.min(...seeds.map(s => dist(s, i))) : 99; const s = md + r() * .3; if (s > best) { best = s; pick = i; } }
+      seeds.push(pick); }
+    const ids = seeds.map(s => { const id = T2.length; T2.push({ id, biome: c.biome, seed: s, cells: [s], home: homes.find(h => h.cell === s) || null }); terr[s] = id; return id; });
+    const qq = [...seeds];
+    for (let k = 0; k < qq.length; k++) for (const j of shuffle(nb4(qq[k]), r)) if (terr[j] < 0 && bio[j] === c.biome && c.cells.includes(j)) { terr[j] = terr[qq[k]]; T2[terr[j]].cells.push(j); qq.push(j); }
+  }
+  // deal names by leaning
+  const locs = [];
+  LOCS.forEach((arr, ti) => arr.forEach(([name, enemy]) => locs.push({ name: name[0].toUpperCase() + name.slice(1), enemy, type: TYPES[ti], lean: LEAN[TYPES[ti]] || null })));
+  shuffle(locs, r).sort((a, b) => (a.lean ? a.lean.length : 99) - (b.lean ? b.lean.length : 99));
+  const free = T2.filter(t => !t.home); let off = 0;
+  for (const L of locs) {
+    let opts = free.filter(t => !t.loc && (!L.lean || L.lean.includes(t.biome)));
+    if (!opts.length) { opts = free.filter(t => !t.loc); L.off = true; off++; }
+    if (opts.length) opts[Math.floor(r() * opts.length)].loc = L;
+  }
+  return { seed, bio, terr, T: T2, homes, land, off, base: null, moved: null };
+}
+
+// base: takes the clicked cell; a one-cell territory there moves its LOCATION to the nearest free cell of its biome
+function settle(world, cell) {
+  const w = world;
+  if (w.base !== null) restore(w);
+  const t = w.T[w.terr[cell]];
+  w.base = { cell, from: t.id }; w.moved = null;
+  t.cells = t.cells.filter(c => c !== cell); w.terr[cell] = -2;
+  if (!t.cells.length) {
+    const cand = [];
+    for (const d of w.T) if (d.id !== t.id && !d.home && d.cells.length >= 2) for (const c of d.cells) if (c !== d.seed) cand.push({ c, d, same: d.biome === t.biome, dd: dist(c, cell) });
+    cand.sort((a, b) => (b.same - a.same) || a.dd - b.dd);
+    for (const k of cand) {
+      const rest = k.d.cells.filter(c => c !== k.c), seen = new Set([rest[0]]), q = [rest[0]];
+      for (let i = 0; i < q.length; i++) for (const j of nb4(q[i])) if (rest.includes(j) && !seen.has(j)) { seen.add(j); q.push(j); }
+      if (seen.size !== rest.length) continue;
+      k.d.cells = rest; t.cells = [k.c]; w.terr[k.c] = t.id; w.moved = { t: t.id, from: k.d.id, same: k.same, cell: k.c, orig: cell }; break;
+    }
+  }
+}
+function restore(w) {
+  const b = w.base; if (!b) return;
+  if (w.moved) { const m = w.moved, d = w.T[m.from], t = w.T[m.t]; d.cells.push(m.cell); w.terr[m.cell] = d.id; t.cells = []; }
+  const t = w.T[b.from]; t.cells.push(b.cell); w.terr[b.cell] = t.id; w.base = null; w.moved = null;
+}
+
+// ---------------- view
+const cv = document.getElementById("map"), ctx = cv.getContext("2d");
+let world, view = { terr: true, grid: true }, sel = null, hover = null, msg = null, worldSeed = 1, cs = 30;
+function size() {
+  const box = cv.parentElement.clientWidth - 16; cs = Math.max(10, Math.floor(box / W));
+  const dpr = window.devicePixelRatio || 1; cv.width = W * cs * dpr; cv.height = H * cs * dpr; cv.style.width = W * cs + "px"; cv.style.height = H * cs + "px";
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); draw();
+}
+function draw() {
+  const w = world; ctx.clearRect(0, 0, W * cs, H * cs);
+  for (let i = 0; i < N; i++) { ctx.fillStyle = BIOMES[w.bio[i]].col; ctx.fillRect(X(i) * cs, Y(i) * cs, cs, cs); }
+  const focus = sel !== null ? sel : hover;
+  const ft = focus !== null && w.terr[focus] >= 0 ? w.terr[focus] : null;
+  if (ft !== null) { ctx.fillStyle = "rgba(255,255,255,.42)"; for (const c of w.T[ft].cells) ctx.fillRect(X(c) * cs, Y(c) * cs, cs, cs); }
+  if (view.grid) { ctx.strokeStyle = "rgba(0,0,0,.13)"; ctx.lineWidth = 1; ctx.beginPath();
+    for (let x = 0; x <= W; x++) { ctx.moveTo(x * cs + .5, 0); ctx.lineTo(x * cs + .5, H * cs); }
+    for (let y = 0; y <= H; y++) { ctx.moveTo(0, y * cs + .5); ctx.lineTo(W * cs, y * cs + .5); } ctx.stroke(); }
+  const edge = (i, j, vert) => { const x = X(i), y = Y(i); ctx.beginPath(); if (vert) { ctx.moveTo((x + 1) * cs, y * cs); ctx.lineTo((x + 1) * cs, (y + 1) * cs); } else { ctx.moveTo(x * cs, (y + 1) * cs); ctx.lineTo((x + 1) * cs, (y + 1) * cs); } ctx.stroke(); };
+  for (let i = 0; i < N; i++) for (const [j, vert] of [[X(i) < W - 1 ? i + 1 : -1, true], [Y(i) < H - 1 ? i + W : -1, false]]) {
+    if (j < 0) continue; const a = w.bio[i], b = w.bio[j];
+    if (isLand(a) !== isLand(b)) { ctx.strokeStyle = "rgba(20,30,40,.6)"; ctx.lineWidth = 2; edge(i, j, vert); }
+    else if (isLand(a) && a !== b) { ctx.strokeStyle = "rgba(0,0,0,.5)"; ctx.lineWidth = view.terr ? 2 : 1.2; edge(i, j, vert); }
+    else if (view.terr && isLand(a) && w.terr[i] !== w.terr[j]) { ctx.strokeStyle = "rgba(0,0,0,.32)"; ctx.lineWidth = 1; edge(i, j, vert); }
+  }
+  const dot = (c, fill, label) => { const cx = X(c) * cs + cs / 2, cy = Y(c) * cs + cs / 2, rr = cs * .4;
+    ctx.beginPath(); ctx.arc(cx, cy, rr, 0, Math.PI * 2); ctx.fillStyle = fill; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = "#fff"; ctx.stroke();
+    if (cs >= 16) { ctx.fillStyle = "#fff"; ctx.font = `700 ${Math.round(cs * (label.length > 1 ? .3 : .38))}px Archivo, sans-serif`; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(label, cx, cy + .5); } };
+  for (const h of w.homes) dot(h.cell, "#b2362b", TAG[h.name]);
+  if (w.base) dot(w.base.cell, "#c99a1c", "★");
+  if (w.moved) { ctx.strokeStyle = "#c99a1c"; ctx.lineWidth = 2; ctx.setLineDash([4, 3]); ctx.strokeRect(X(w.moved.cell) * cs + 2, Y(w.moved.cell) * cs + 2, cs - 4, cs - 4); ctx.setLineDash([]); }
+  if (sel !== null) { ctx.strokeStyle = "#111"; ctx.lineWidth = 2; ctx.strokeRect(X(sel) * cs + 1, Y(sel) * cs + 1, cs - 2, cs - 2); }
+}
+function el(tag, props, ...kids) { const e = document.createElement(tag); Object.assign(e, props || {}); for (const k of kids) e.append(k); return e; }
+function sw(b) { const s = el("span", { className: "sw" }); s.style.background = BIOMES[b].col; return s; }
+function info() {
+  const p = document.getElementById("info"); p.replaceChildren(); const w = world, c = sel !== null ? sel : hover;
+  if (w.base) { const t = w.T[w.base.from], b = BIOMES[w.bio[w.base.cell]];
+    p.append(el("div", { className: "eyebrow", textContent: "Your base" }), el("div", { className: "big" }, sw(w.bio[w.base.cell]), b.name), el("div", { className: "eff", textContent: b.eff }));
+    if (w.moved) { const m = w.T[w.moved.t]; p.append(el("div", { className: "msg" + (w.moved.same ? "" : " warn"), textContent: `${m.loc ? m.loc.name : "A place"} had only this cell, so it moved to the nearest free ${w.moved.same ? BIOMES[m.biome].name + " " : ""}cell (dashed).` })); }
+    else p.append(el("div", { className: "note", textContent: `The base took one cell from ${t.loc ? t.loc.name : "a territory"}, which keeps ${t.cells.length}.` }));
+    p.append(el("hr", { style: "border:0;border-top:1px solid var(--line);margin:4px 0;width:100%" })); }
+  if (c === null) { p.append(el("div", { className: "note", textContent: "Click a cell to see its biome and territory." })); return; }
+  const b = w.bio[c], B = BIOMES[b];
+  p.append(el("div", { className: "eyebrow", textContent: `Cell ${X(c) + 1}, ${Y(c) + 1}` }), el("div", { className: "big" }, sw(b), B.name), el("div", { className: "eff", textContent: B.eff }));
+  if (w.terr[c] === -2) p.append(el("div", { textContent: "The company's base." }));
+  else if (w.terr[c] >= 0) { const t = w.T[w.terr[c]];
+    if (t.home) p.append(el("div", { textContent: `Home of the ${t.home.name} · ${t.cells.length} cell${t.cells.length > 1 ? "s" : ""}` }));
+    else if (t.loc) { p.append(el("div", { textContent: t.loc.name }), el("div", { className: "note", textContent: `${t.loc.type} · painted for ${t.loc.enemy} · ${t.cells.length} cell${t.cells.length > 1 ? "s" : ""}${t.loc.off ? " · off its leaning" : ""}` })); }
+    const home = w.homes.some(h => h.cell === c);
+    if (!home) { const btn = el("button", { textContent: "Settle the base here" }); btn.onclick = () => { settle(w, c); sel = c; render(); }; p.append(btn); }
+    else p.append(el("div", { className: "note", textContent: "A faction home cannot hold the base." }));
+  } else p.append(el("div", { className: "note", textContent: "Water is decoration and cannot be chosen." }));
+}
+function stats() {
+  const w = world, sizes = w.T.map(t => t.cells.length), s = document.getElementById("stats"); s.replaceChildren();
+  const chip = (k, v) => el("span", { className: "chip" }, k + " ", el("b", { textContent: v }));
+  s.append(chip("grid", `${W} × ${H} = ${N}`), chip("land cells", w.land), chip("territories", w.T.length), chip("cells per place", (w.land / w.T.length).toFixed(2)),
+    chip("smallest", Math.min(...sizes)), chip("largest", Math.max(...sizes)), chip("off its leaning", w.off), chip("world", "#" + w.seed));
+}
+function legend() {
+  const w = world, t = document.getElementById("legend"); t.replaceChildren();
+  t.append(el("tr", {}, el("th", { textContent: "Biome" }), el("th", { textContent: "Base effect" }), el("th", { textContent: "Cells" }), el("th", { textContent: "Territories" })));
+  for (const [k, B] of Object.entries(BIOMES)) {
+    const cells = w.bio.filter(b => b === k).length, terrs = w.T.filter(x => x.biome === k).length;
+    t.append(el("tr", {}, el("td", {}, sw(k), B.name), el("td", { className: "eff", textContent: B.eff }), el("td", { className: "n", textContent: cells }), el("td", { className: "n", textContent: B.water ? "—" : terrs })));
+  }
+  const h = document.getElementById("homes"); h.replaceChildren();
+  for (const x of w.homes) { const H0 = HOMES.find(k => k[0] === x.name); h.append(el("li", {}, el("b", { textContent: TAG[x.name] + " " + x.name }), ` · ${H0[4]} · `, sw(x.biome), BIOMES[x.biome].name, el("div", { className: "note", textContent: "Painter: \u201c" + H0[5] + "\u201d" }))); }
+}
+function render() { draw(); info(); stats(); }
+function newWorld(seed) { worldSeed = seed; world = generate(seed); sel = null; hover = null; const r = rng(seed * 31 + 7); randomBase(r); legend(); render(); }
+function randomBase(r) { const cand = []; for (let i = 0; i < N; i++) if (world.terr[i] >= 0 && !world.T[world.terr[i]].home && X(i) > 2 && Y(i) > 2 && X(i) < W - 3 && Y(i) < H - 3) cand.push(i); settle(world, cand[Math.floor(r() * cand.length)]); }
+function cellAt(ev) { const r = cv.getBoundingClientRect(), x = Math.floor((ev.clientX - r.left) / (r.width / W)), y = Math.floor((ev.clientY - r.top) / (r.height / H)); return x >= 0 && x < W && y >= 0 && y < H ? y * W + x : null; }
+cv.addEventListener("mousemove", ev => { const c = cellAt(ev); if (c !== hover) { hover = c; if (sel === null) { draw(); info(); } else draw(); } });
+cv.addEventListener("mouseleave", () => { hover = null; draw(); if (sel === null) info(); });
+cv.addEventListener("click", ev => { const c = cellAt(ev); sel = sel === c ? null : c; render(); });
+const press = (id, on) => document.getElementById(id).setAttribute("aria-pressed", on);
+document.getElementById("vBiome").onclick = () => { view.terr = false; press("vBiome", true); press("vTerr", false); draw(); };
+document.getElementById("vTerr").onclick = () => { view.terr = true; press("vBiome", false); press("vTerr", true); draw(); };
+document.getElementById("vGrid").onclick = () => { view.grid = !view.grid; press("vGrid", view.grid); draw(); };
+document.getElementById("newWorld").onclick = () => newWorld(worldSeed + 1);
+let baseRoll = 1;
+document.getElementById("randBase").onclick = () => { restore(world); randomBase(rng(worldSeed * 31 + 7 + baseRoll++)); sel = world.base.cell; render(); };
+window.addEventListener("resize", size);
+newWorld(1); size();
+</script>
