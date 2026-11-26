@@ -824,3 +824,18 @@ So:
   - the tie is sibling 3 : cousin 2 : parent or child 1, siblings and cousins first;
   - a captive kin is the drama.
 - **Chaste** makes romance a quarter as likely, never barred. Kin never.
+
+435. **The relationship chain: chemistry → opinion → status; family orthogonal; marriage and break-ups.** On point 434, the designer, verbatim: "kin chemistry good. also there should be marriage, divorce, break up, etc too. pls check rimworld for inspirations. there should also be relationship score ya? the "opinion". unlike rimworld lets just make it bidirectional. family should add to opinion not chemistry. Chemistry instead should increase/decrease the probability of their "interaction" to be positive or negative on the opinion. Status (eg friendship, lovers, etc) is SEAPRATE from opinion and chemistry. So i thinkt he chain is: chemistry -> opinion -> status. Family status is orthogonal. for example, say A has 10 chemistry with B. if they never go on quests together or get chosen randomly for an interaction or in the same workplace together, theyll just never have strong opinions on each other.whenever they "interact", they roll chance, but since their chemistry is high the chance is high and they get good opinions with each other. High opinion AUTOMATICALLY gives friendship status, low opinion gives rivalry status, the higher the stronger the friendship. Friendship can DEVELOP into romance, which is status (Eg lovers, husband, etc). Romance can break down if opnion goes low with probability as well, and the chance should depend on many factors eg personalities etc. what do you think of this system?"
+
+So the chain replaces point 431's bond. Family adds to opinion, not chemistry; the designer's later words win over "kin chemistry good". The page's system, with Claude's numbers:
+- **Chemistry,** −10 to +10: shared trait +3, opposite ends −3, same background +1. An interaction's good chance is 50% + 4% × chemistry.
+- **Interactions:** a quest together ±4 / 6 / 8 / 12 by difficulty, the same building ±2 a week, random base pairings ±3.
+- **Opinion,** −100 to +100, shared by the pair, fades 1 a week toward the family offset.
+- **Status,** automatic: Rival −20, Nemesis −60, Friend 20, Good friend 40, Best friend 70; each lost 10 under its threshold.
+- **Romance:** from Good friend, on good interactions, by orientation; Lovers → Engaged (opinion above +60 for some weeks) → Married, with a wedding event.
+- **Break-ups:** a weekly roll when the opinion is low (lovers under +20, married under 0), raised by Fickle, Wrathful, Lustful and Deceitful, lowered by Patient, Calm, Honest and Chaste. Married couples are half as likely (divorce). The pair become Ex-lovers or Ex-spouses (−15, RimWorld's).
+- **Family offsets** from RimWorld's table: parent or child +30, sibling +20, cousin +10.
+- **Moodlets added:** Got married, At the wedding, Dumped / Divorced, Broke it off.
+- **RimWorld's romance facts** (wiki, via agent) are on the page. Its romance rebuffs are the spam players hate, and here romance never asks. Affairs are left out, open.
+
+436. **Sexual orientation is a trait.** Mid-turn, the designer, verbatim: "the mercs should also have sexual orientation, the usual asexual bisexual gay straight etc." / "(as trait) (in the REAL game there should be a settings for this)". So orientation is a trait (Straight, Gay, Bisexual, Asexual), one for every unit, with no attribute shift; it decides who can fall for whom. Claude's weights: Straight 60, Bisexual 20, Gay 15, Asexual 5. In the real game a setting chooses the mix.

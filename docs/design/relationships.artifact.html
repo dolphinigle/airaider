@@ -69,7 +69,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <p class="lede">How mercs feel about each other, and what they remember. RimWorld's social system is the starting point, scaled down to a game played a week at a time. The memory ledger lives here too, because memories are what relationships grow from.</p>
   <div class="meta">
     <span class="chip">Status <b>goals and system proposed, for review</b></span>
-    <span class="chip">Records <b>FT-007, FT-038 · D-1103 points 334, 336-338, 431-434 · FT-044</b></span>
+    <span class="chip">Records <b>FT-007, FT-038 · D-1103 points 334, 336-338, 431-436 · FT-044</b></span>
     <span class="chip">Reference <b>docs/reference/rimworld-social-factions-map.md</b></span>
   </div>
   <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#goals">Goals</a><a href="#system">The system</a><a href="#bonds-games">Squad games</a><a href="#memories">The memory ledger</a><a href="#rooms">Merc rooms</a><a href="#rimworld">RimWorld's system</a><a href="#others">Other games</a><a href="#ours">Shaping it for us</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
@@ -94,10 +94,10 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <div class="scroll"><table>
     <thead><tr><th>Goal</th><th>What the player feels</th><th>Built by</th></tr></thead>
     <tbody>
-      <tr><td><b>1. The company is a cast</b></td><td>Each merc has people they care about, and "those two" is how you remember them.</td><td>Named bonds on the card; scenes in their rooms, later</td></tr>
-      <tr><td><b>2. Ties grow from what they lived through</b></td><td>A friendship has a reason you watched happen, such as the nightmare they survived together.</td><td>Shared memories in the ledger are the only thing that moves a bond</td></tr>
+      <tr><td><b>1. The company is a cast</b></td><td>Each merc has people they care about, and "those two" is how you remember them.</td><td>Statuses on the card (friend, rival, married, kin); scenes in their rooms, later</td></tr>
+      <tr><td><b>2. Ties grow from what they lived through</b></td><td>A friendship has a reason you watched happen, such as the nightmare they survived together.</td><td>Only interactions (quests, work, the base) move opinion, rolled on their chemistry</td></tr>
       <tr><td><b>3. Ties show in what they say</b></td><td>Friends banter on a quest, rivals snipe, lovers worry about each other, and a brother calls his sister by name.</td><td>The quest dialogue and the week's report read the bonds; a flavour system, with minimal effects in play (point 432)</td></tr>
-      <tr><td><b>4. Drama, rare and readable</b></td><td>A wedding or a falling-out is a week you remember, never spam. You can always see why it happened. You never have to manage it: nobody keeps rivals apart (point 432). Sending rivals together is a trade (a combat edge, a sour week), never a chore.</td><td>At most one bond moment a week; a soft cap on bonds; chemistry shown on the card</td></tr>
+      <tr><td><b>4. Drama, rare and readable</b></td><td>A wedding or a falling-out is a week you remember, never spam. You can always see why it happened. You never have to manage it: nobody keeps rivals apart (point 432). Sending rivals together is a trade (a combat edge, a sour week), never a chore.</td><td>At most one bond moment a week; a soft cap on friends; chemistry shown on the card</td></tr>
       <tr><td><b>5. Veterans are worth keeping</b></td><td>Long service deepens ties, and dismissing a merc hurts their friends.</td><td>Bonds hold once reached; a friend's leaving costs Morale for a while</td></tr>
     </tbody>
   </table></div>
@@ -105,19 +105,20 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 </section>
 
 <section id="system">
-  <h2>The system <span class="tag">proposal</span></h2>
-  <p>One chain: <b>shared memories → a bond score per pair → named steps → flavour, mostly dialogue</b>. The engine decides everything, and the AI writes the words.</p>
+  <h2>The system</h2>
+  <p><b>The chain</b> <span class="tag ok">designer</span> (point 435): <b>chemistry → opinion → status</b>. Chemistry sets the odds that an interaction goes well. The interactions move the opinion. The opinion sets the status. Family is a status of its own, beside the chain. The engine decides everything, and the AI writes the words.</p>
   <div class="grid">
-    <div class="card"><b>A bond: one number per pair <span class="tag ok">designer</span></b><span>The same both ways, not RimWorld's one-sided opinion (point 432): one line on each card, and nothing like "A likes B, B hates A" for the player to work out. It starts at 0 and has no cap, like favour.</span></div>
-    <div class="card"><b>Moved only by shared moments</b><span>Every memory that names two mercs moves their bond by its rarity: a quest won or lost together, one healing or covering the other in the fight, a week worked on the same building. Nothing moves a bond off-screen.</span></div>
-    <div class="card"><b>Chemistry sets the direction <span class="tag ok">designer</span></b><span>It comes from the two mercs' personality traits: +1 for each trait they share, −1 for each pair of opposite ends (Kind and Cruel). At 0 or above, shared moments push the pair toward friendship; below 0, toward rivalry. The card shows it ("clash: Kind / Cruel"), so a rivalry is never a surprise. <b>A rescue always bonds,</b> whatever the chemistry, and it is how rivals make peace.</span></div>
-    <div class="card"><b>Named steps</b><span>Rival at −20, Friend at +20, Close friend at +50. Lover is the Close step taken as a romance. Reaching a step is itself a memory with a rarity (Friend and Rival Uncommon, Close Rare, Lover Epic) and a line in the week's report.</span></div>
-    <div class="card"><b>A reached step holds</b><span>As favour never decays below 10, a bond never decays below the step it reached. Between steps the score drifts back 1 a week toward that step. Only a moment pushing the other way can break a bond.</span></div>
-    <div class="card"><b>A soft cap, at a few</b><span>Every named bond a merc already holds makes the next one slower (point 432): a shared moment moves a bond by its points ÷ (1 + the named bonds held by whichever of the two holds more). With none held it moves at full pace, with one at half, with three at a quarter. So most mercs settle at 2 or 3 ties with no hard limit. One lover at a time. Across the company at most one step is reached a week (the strongest); the others wait for the next week.</span></div>
-    <div class="card"><b>Romance just happens</b><span>No prompt and no choice (point 433: "bless it" read wrong). When a pair reaches Close, a roll decides whether it becomes love: Chaste a quarter as likely (rarer, never barred; point 434), Lustful twice as likely, kin never. The week's report tells it ("Bera and Tomas are together now"), and it is an Epic memory for both.</span></div>
-    <div class="card"><b>Effects: flavour, plus moodlets</b><span><b>Quest dialogue:</b> the quest call gets one short line for each bonded pair in the squad ("Bera and Tomas: lovers"), so bubbles name each other, banter, snipe or worry. The week's report, the memory ledger and, later, scenes in the rooms read the bonds too. <b>The numbers are moodlets</b> (point 434): timed Morale effects, a system designed with the events (FT-044) and assumed here. Their list is below. There is no death (D-1112); an injured friend is a memory only.</span></div>
-    <div class="card"><b>Shown as data</b><span>A Bonds row on the card: chips with the kind, the name, the family tie if there is one, and the distance to the next step. Chemistry is shown beside each chip. Shared entries appear in the memory ledger, with a line in the week's report.</span></div>
-    <div class="card"><b>Family: a fixed tie, beside the bond <span class="tag ok">designer</span></b><span>Family is <b>orthogonal</b> to the bond, as in RimWorld: a fixed label, while the bond is still the score, so two siblings can be close friends or bitter rivals. Kin get <b>+1 chemistry</b> (point 434), and their bond starts at +10. How kin are made is below.</span></div>
+    <div class="card"><b>Chemistry: the odds <span class="tag ok">designer</span></b><span>A fixed number for a pair, from their traits, −10 to +10 (Claude's scale): +3 for each personality trait they share, −3 for each pair of opposite ends (Kind and Cruel), +1 for the same background. It never moves the opinion by itself. It sets the chance that an interaction is good: <b>50% + 4% × chemistry</b>, so +10 is a 90% chance and −10 is 10% (Claude's numbers). The card shows it ("clash: Kind / Cruel").</span></div>
+    <div class="card"><b>Interactions: the only thing that moves opinion <span class="tag ok">designer</span></b><span>A pair that never meets never has strong opinions. They meet three ways: on the week's quest together (the biggest, ±4 easy, ±6 medium, ±8 hard, ±12 nightmare); on the same building, ±2 a week; and in a few random pairings each week at the base, ±3 (a drink at the Tavern, a quarrel over the stew). Each one rolls good or bad on the chemistry odds. A good one adds, a bad one takes away. The quest's bubbles can show it: "Bera snaps at Tomas".</span></div>
+    <div class="card"><b>Opinion: one number, both ways <span class="tag ok">designer</span></b><span>−100 to +100, shared by the pair (point 432), RimWorld's opinion without the one-sidedness. It is the sum of what the interactions left plus the family offset. It fades 1 a week back toward that offset (Claude's), so a friendship needs time together, as favour needs the Embassy.</span></div>
+    <div class="card"><b>Status follows opinion <span class="tag ok">designer</span></b><span>Automatic, never picked by the player. The higher the opinion, the stronger the tie: <b>Rival</b> at −20 and <b>Nemesis</b> at −60; <b>Friend</b> at +20, <b>Good friend</b> at +40, <b>Best friend</b> at +70 (Claude's thresholds). A status is lost 10 under the threshold that gave it, so it never flickers week to week.</span></div>
+    <div class="card"><b>A soft cap, at a few</b><span>Each friend a merc already has slows the next one (point 432). A good interaction adds its points ÷ (1 + the friends of whichever of the pair has more). Bad ones are never slowed.</span></div>
+    <div class="card"><b>Romance grows from friendship <span class="tag ok">designer</span></b><span>From Good friend, each good interaction may become romance. The chance is set by orientation (both must be attracted), Lustful ×2, Chaste ×¼, Asexual rare, never between kin. The statuses run <b>Lovers → Engaged → Married</b>. Lovers whose opinion stays above +60 for some weeks may become engaged. A wedding is a week's event: a Legendary memory, "Got married" for the pair and "At the wedding" for the company.</span></div>
+    <div class="card"><b>Romance can break <span class="tag ok">designer</span></b><span>Each week a couple whose opinion has fallen low (Lovers under +20, Married under 0) rolls to break up. The chance rises with Fickle, Wrathful, Lustful and Deceitful, and falls with Patient, Calm, Honest and Chaste. Married couples are half as likely: that is a <b>divorce</b>. They become <b>Ex-lovers</b> or <b>Ex-spouses</b>, with −15 opinion (RimWorld's). The one who was left gets the worse moodlet. Exes can make it up as their opinion climbs.</span></div>
+    <div class="card"><b>Family: a status of its own <span class="tag ok">designer</span></b><span>Beside the chain and never moved by it. Kin add to the <b>opinion</b>, not to chemistry (point 435): a parent or child +30, a sibling +20, a cousin +10 (RimWorld's table). The opinion fades back to that offset, not to 0. Two siblings with a bad chemistry can still end up rivals. How kin are made is below.</span></div>
+    <div class="card"><b>Orientation: a trait <span class="tag ok">designer</span></b><span>Straight, Gay, Bisexual or Asexual (point 436), one for every unit, rolled with the other traits. It decides who can fall for whom. It has no other effect and no attribute shift. Claude's weights: Straight 60, Bisexual 20, Gay 15, Asexual 5. In the real game, a setting chooses the mix (for example everyone Bisexual, or the defaults).</span></div>
+    <div class="card"><b>Effects: flavour, plus moodlets</b><span>Quest dialogue gets one short line for each pair in the squad that has a status ("Bera and Tomas: married"), and shows the interactions that roll there. The numbers are moodlets (FT-044, assumed), listed below, and a rival pair gets +5% to their hits on a quest together. There is no death (D-1112).</span></div>
+    <div class="card"><b>Shown as data</b><span>A Relations row on the card: chips with the status, the name, the opinion, the chemistry, and the family tie if there is one. Status changes go into the memory ledger and the week's report. Single interactions are shown only in the quest's bubbles, so the report never fills with chatter.</span></div>
   </div>
   <h3>The moodlets <span class="tag">proposal</span></h3>
   <p>Sizes, not numbers. Small, medium and large get their values when the moodlet system is designed (FT-044); Claude's lean is a share of the Morale the merc's level needs.</p>
@@ -125,45 +126,41 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <thead><tr><th>Moodlet</th><th>When</th><th>Size</th><th>Weeks</th></tr></thead>
     <tbody>
       <tr><td>With a friend</td><td>On the week's quest together, or on the same building</td><td>+ small</td><td>1, renewed each week they are together</td></tr>
-      <tr><td>With my love</td><td>The same, for lovers</td><td>+ medium</td><td>1, renewed</td></tr>
-      <tr><td>Beside a rival</td><td>The same, for rivals. On the quest itself, both get <b>+5% to their hits</b>, out to outdo each other: a trade, never a chore (point 434)</td><td>− small</td><td>1, renewed</td></tr>
+      <tr><td>With my love</td><td>The same, for lovers and spouses</td><td>+ medium</td><td>1, renewed</td></tr>
+      <tr><td>Beside a rival</td><td>The same, for rivals. On the quest itself both get <b>+5% to their hits</b>, out to outdo each other: a trade, never a chore (point 434)</td><td>− small</td><td>1, renewed</td></tr>
       <tr><td>Fell in love</td><td>The pair became lovers</td><td>+ medium</td><td>2</td></tr>
+      <tr><td>Got married</td><td>The wedding, for the pair</td><td>+ large</td><td>4</td></tr>
+      <tr><td>At the wedding</td><td>The wedding, for everyone else in the company</td><td>+ small</td><td>1</td></tr>
+      <tr><td>Dumped / Divorced</td><td>For the one who was left</td><td>− large</td><td>6 / 8</td></tr>
+      <tr><td>Broke it off</td><td>For the one who left</td><td>− small</td><td>2</td></tr>
       <tr><td>A friend is gone</td><td>A friend is dismissed, sold or leaves</td><td>− small</td><td>4</td></tr>
-      <tr><td>Heartbroken</td><td>A lover is dismissed, sold or leaves</td><td>− large</td><td>8</td></tr>
+      <tr><td>Heartbroken</td><td>A lover or spouse is dismissed, sold or leaves</td><td>− large</td><td>8</td></tr>
       <tr><td>Family is gone</td><td>Kin are dismissed, sold or leave</td><td>− medium</td><td>6</td></tr>
       <tr><td>Kin in chains</td><td>Kin are held in the pens or the cells; it ends when they are freed or join</td><td>− small</td><td>while it lasts</td></tr>
       <tr><td>Good riddance</td><td>A rival leaves</td><td>+ small</td><td>2</td></tr>
     </tbody>
   </table></div>
   <h3>How kin are made <span class="tag">proposal</span></h3>
-  <p class="note">The starting point is RimWorld. Its wiki's family table: parent and child +30 opinion, sibling +20, half-sibling +15, grandparent, uncle and cousin +10 or +15, distant kin +5. In RimWorld, family is set when a pawn is generated, linked to pawns that already exist, so a raider or a prisoner can turn out to be a colonist's sister. That is where its family drama comes from. The wiki's generation page could not be read (a rate limit), so the details of its chance formula are not checked.</p>
+  <p class="note">The starting point is RimWorld. In RimWorld, family is set when a pawn is generated, linked to pawns that already exist, so a raider or a prisoner can turn out to be a colonist's sister. That is where its family drama comes from. The wiki's generation page could not be read (a rate limit), so its chance formula is not checked.</p>
   <div class="scroll"><table>
     <thead><tr><th>Piece</th><th>Rule</th></tr></thead>
     <tbody>
-      <tr><td><b>When</b></td><td>When a unit is made for the company to meet: an Inn recruit, a captive ticket, a faction's free-lane unit. The roll happens when the unit is made, so the reveal already shows "Bera's brother".</td></tr>
+      <tr><td><b>When</b></td><td>When a unit is made for the company to meet: an Inn recruit, a captive ticket, a faction's free-lane unit. The reveal already shows "Bera's brother".</td></tr>
       <tr><td><b>Linked to whom</b></td><td>Mercs in the company of the same race. Thralls and captives are never the anchor.</td></tr>
-      <tr><td><b>The chance</b></td><td>4% for each such merc, at most 20%. A company of 10 meets about 60 units over 40 weeks, so about 2 or 3 kin come along and 1 or 2 stay.</td></tr>
-      <tr><td><b>Which tie</b></td><td>Sibling 3, cousin 2, parent or child 1 (weights). Units show no age, so a parent reads as the elder in text only. Claude's lean is siblings and cousins first, and parents once a unit can show its age.</td></tr>
-      <tr><td><b>A captive kin</b></td><td>RimWorld's best drama: your merc's sister in the pens. Keep her, sell her (Family is gone) or free her into the company. "Kin in chains" lasts while she is held.</td></tr>
+      <tr><td><b>The chance</b></td><td>4% for each such merc, at most 20%. About 2 or 3 kin come along in 40 weeks, and 1 or 2 stay.</td></tr>
+      <tr><td><b>Which tie</b></td><td>Sibling 3, cousin 2, parent or child 1 (weights). Units show no age, so Claude's lean is siblings and cousins first, and parents once a unit can show its age.</td></tr>
+      <tr><td><b>A captive kin</b></td><td>RimWorld's best drama: your merc's sister in the pens. Keep her, sell her (Family is gone) or free her into the company.</td></tr>
       <tr><td><b>Writing</b></td><td>The recruit call is told the tie ("sister of Bera, a cook"), so the Bio can mention it. They share a race, and a family name where the race's names carry one.</td></tr>
-      <tr><td><b>Effects</b></td><td>Kin get +1 chemistry, a starting bond of +10, no romance, and the family moodlets above.</td></tr>
     </tbody>
   </table></div>
+  <h3>RimWorld's romance, for reference</h3>
+  <p class="note">From its wiki: Lover +35 opinion, Fiancé and Spouse +30. "Broke up with me" −50, "Divorced me" −70, an affair −70, Ex-lover and Ex-spouse −15 (they can make up). "Got married" +40 mood for 30 days; "Attended wedding" +20 for 10 days. A romance attempt can be made every 12 days, and a rebuff costs −10 / −15 opinion. The rebuffs are what players call spam. Here romance never asks, so nobody is ever turned down. Affairs are left out for now (open below). The wiki gives no formulas for proposals or breakups, so the chances here are Claude's.</p>
   <h3>The same engine as favour?</h3>
-  <p>This answers point 347 ("probably a bit different?"). The shape is the same: one number, named steps, and a reached step that holds. It differs in three ways: no building produces it, only shared moments move it, and the pair can go negative into rivalry through chemistry, not through debt.</p>
-  <div class="scroll"><table>
-    <thead><tr><th></th><th>Merc and merc (bond)</th><th>Company and faction (favour)</th></tr></thead>
-    <tbody>
-      <tr><td>What moves it</td><td>Shared memories, by rarity; chemistry sets the sign</td><td>Quests and the Embassy</td></tr>
-      <tr><td>Steps</td><td>Rival −20 · Friend 20 · Close 50 (or Lover)</td><td>10 · 20 · 40 … 1000</td></tr>
-      <tr><td>Drift</td><td>Back to the step held, 1 a week</td><td>The step's fixed decay, never below 10</td></tr>
-      <tr><td>What it gives</td><td>Dialogue and story; moodlets; a rival's +5% on a shared quest</td><td>Two lanes of loot</td></tr>
-    </tbody>
-  </table></div>
+  <p>This answers point 347 ("probably a bit different?"). The shape is the same: one number with named steps that fades toward a floor. It differs in what moves it: only interactions, rolled on the chemistry odds. No building produces it.</p>
   <h3>Pace, for the math step</h3>
-  <p>A rough target to math against later: the core squad's first friendship around weeks 6 to 10. By week 40, a company of 10 holds about 4 to 6 friendships, 1 or 2 rivalries and 1 couple, with most mercs at 2 or 3 ties under the soft cap. The moodlets' sizes are set with the moodlet system (FT-044).</p>
+  <p>A rough target to math against later: the core squad's first friendship around weeks 6 to 10 (about four quests together at good chemistry). By week 40, a company of 10 holds about 4 to 6 friendships, 1 or 2 rivalries and 1 couple, most mercs at 2 or 3 ties under the soft cap.</p>
   <h3>Left out of this stage</h3>
-  <p class="note">Mentor and student, friendships with captives and thralls (only kin reach them), and a merc uneasy about the company angering its origin faction. They stay in the idea dump.</p>
+  <p class="note">Mentor and student, affairs, friendships with captives and thralls (only kin reach them), and a merc uneasy about the company angering its origin faction. They stay in the idea dump.</p>
 </section>
 
 <section id="bonds-games">
@@ -266,10 +263,11 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 
 <section id="questions">
   <h2>Open questions</h2>
-  <p><b>For the designer's review (points 432-434 applied):</b></p>
+  <p><b>For the designer's review (points 432-436 applied):</b></p>
   <ul>
-    <li>The moodlet list: the right moments, sizes and weeks?</li>
-    <li>How kin are made: 4% for each same-race merc (at most 20%), captives included; siblings and cousins first, parents once age shows?</li>
+    <li>Should opinion fade 1 a week toward its floor (Claude's), or stay where the interactions left it?</li>
+    <li>Affairs (RimWorld's −70): in, or left out as too sour?</li>
+    <li>The moodlet list and how kin are made: right as proposed?</li>
   </ul>
   <p class="note">Older questions, still open:</p>
   <ul>
@@ -285,6 +283,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <ul>
     <li><span class="d">2026-11-25</span>Page started from D-1103 points 334, 336 and 337, with the RimWorld research sweep.</li>
     <li><span class="d">2026-11-25</span>Memories by rarity, not stars; injuries and relationship moments are memories; each merc's room gets a background image (point 338).</li>
+    <li><span class="d">2026-11-26</span>Points 435-436: the chain chemistry → opinion → status; chemistry sets an interaction's odds; family adds to opinion; status automatic; lovers, engaged, married, break-ups and divorce; orientation as a trait.</li>
     <li><span class="d">2026-11-26</span>Point 434: moodlets (FT-044, designed with the events) carry the numbers; rivals get +5% hits on a shared quest but a moodlet; family +1 chemistry, made the RimWorld way; Chaste rarer, never barred.</li>
     <li><span class="d">2026-11-26</span>Points 432-433: attachment, the shared bond and chemistry accepted; mostly flavour (quest dialogue), no squad effects, nobody keeps rivals apart; a soft cap on bonds; family proposed as a fixed tie; romance with no prompt.</li>
     <li><span class="d">2026-11-26</span>Goals and the system proposed (point 431): attachment as the key goal; a bond per pair moved by shared memories, its direction set by chemistry; Rival, Friend, Close and Lover; small squad and Morale effects.</li>
