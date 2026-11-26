@@ -364,6 +364,8 @@ The designer, verbatim: "memories is a good idea. putting them into morale is no
 
 **2026-11-26 (D-1103 point 464):** "ok memory/chronicles go ahead, we want something simple for now." / "as usual start with goals". Its own page now: [design/memories.artifact.html](design/memories.artifact.html) (claude.ai/artifact/X3KLmcpimJLiysXriHD4d1), with Claude's 7 goals, the games surveyed and a first sketch, for the designer.
 
+**2026-11-26 (D-1103 point 465):** "memories should be one LONG list that references ppl, so A's memory isnt stored in A, but the list of all memories fileterd to those including A. for v5 i think its sufficient just to make them viewable etc." Goals revised (reminisce, and the past referenced later as flavour); the model proposed on the page.
+
 ## FT-039 — An ending
 
 **Status:** wanted; the simple form any time · **Reported:** 2026-11-25 (D-1103 point 336)

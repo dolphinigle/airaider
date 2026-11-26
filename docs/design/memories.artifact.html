@@ -74,15 +74,15 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 </style>
 <div class="wrap">
 <header class="top">
-  <div class="eyebrow">airaider · core page · goals proposed</div>
+  <div class="eyebrow">airaider · core page · model proposed</div>
   <h1>Memories and Chronicle</h1>
-  <p class="lede">A record of what happened, kept so the player can look back. Each merc has a list of their own moments: joined, fought, was hurt, fell in love, found a relic. The company's chronicle shows the same entries for everyone. Each entry has a rarity word, so the big moments stand out. It is simple on purpose: a record, not a mechanic.</p>
+  <p class="lede">One long list of what happened to the company: joined, fought, was hurt, fell in love, found a relic. Each entry names the people in it. A merc's memories are that list filtered to the entries that include them. It exists for the player to look back, and later for the game to bring the past up as flavour ("remember the Drowned Temple?"). Each entry has a rarity word, so the big moments stand out. In v5 it is only viewable.</p>
   <div class="meta">
-    <span class="chip">Status <b>goals proposed, for the designer</b></span>
-    <span class="chip">Records <b>FT-038 · D-1103 points 336-338, 449, 464</b></span>
+    <span class="chip">Status <b>goals revised; model proposed</b></span>
+    <span class="chip">Records <b>FT-038 · D-1103 points 336-338, 449, 464-465</b></span>
     <span class="chip">With <b>Relationships, World Map, Events</b></span>
   </div>
-  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#goals">Goals</a><a href="#games">Games</a><a href="#sketch">Where it points</a><a href="#questions">Questions</a><a href="#pool">Idea dump</a></nav>
+  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#goals">Goals</a><a href="#games">Games</a><a href="#sketch">The model</a><a href="#questions">Questions</a><a href="#pool">Idea dump</a></nav>
 </header>
 
 <section id="decided" class="decided">
@@ -91,9 +91,11 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <blockquote>"i think a simple one will do, one whose SOLE purpose is for player to reminsince. so its list of events / thinsg, each with a star denoting on how memorable it is. for example, a 5* recdruit is a 5* event, etc."<cite>the designer, 2026-11-25 (D-1103 point 337)</cite></blockquote>
   <blockquote>"for memory: i think use RARITY instead of STARs. so use the rarity table for most thigns. also things like injury, relationship etc are memory."<cite>the designer, 2026-11-25 (D-1103 point 338)</cite></blockquote>
   <blockquote>"ok memory/chronicles go ahead, we want something simple for now." / "as usual start with goals"<cite>the designer, 2026-11-26 (D-1103 point 464)</cite></blockquote>
+  <blockquote>"the key purpose of memory is to reminisnce, and to support game referencing past later as flavors. FOr example, they can talk about it, etc. so the MODEL should support it, eg., it should have the list of participants, if any. memories should be one LONG list that references ppl, so A's memory isnt stored in A, but the list of all memories fileterd to those including A. for v5 i think its sufficient just to make them viewable etc."<cite>the designer, 2026-11-26 (D-1103 point 465)</cite></blockquote>
   <ul>
-    <li><b>Its sole purpose is to reminisce.</b> It never feeds Morale.</li>
-    <li><b>The chronicle and the memories are one system.</b></li>
+    <li><b>Two purposes:</b> the player reminisces, and later the game brings the past up as flavour (mercs talk about it). It never feeds Morale.</li>
+    <li><b>One long list that references people</b> (point 465). Each entry lists its participants, if any. A's memories are not stored on A: they are the list filtered to the entries that include A. So the chronicle and the memories are one system.</li>
+    <li><b>In v5, viewable only.</b> The flavour referencing comes later.</li>
     <li><b>Each entry has a rarity</b> from the rarity table, not a star. A 5★ recruit is a Legendary memory.</li>
     <li><b>Injuries and relationship moments are memories too.</b></li>
     <li><b>Mercs recalling memories</b> (in dialogue, in events) is the full system, after 1.0.</li>
@@ -102,18 +104,18 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 </section>
 
 <section id="goals">
-  <h2>Goals, proposed</h2>
-  <p>Claude's proposal, for the designer to cut, change or add to. The first is the key goal; the others keep it simple.</p>
+  <h2>Goals</h2>
+  <p>Claude's proposal, revised by point 465. Goals 1 and 2 are the purposes; the others keep it simple.</p>
   <div class="grid">
-    <div class="card"><b>1. Look back and feel it</b><span>The key goal. Reading a merc's list brings back their story in a few lines: "joined as a 5★ recruit, lost an eye at the Drowned Temple, married Tomas, beat the Lich Queen." The player gets attached to mercs whose history they can see.</span></div>
-    <div class="card"><b>2. A record, never a rule</b><span>Nothing reads it to change the game: no Morale, no stats, no odds. Relationships grow from their own interactions, not from the list. So it can never be wrong in a way that hurts play, and it can be built and changed freely.</span></div>
-    <div class="card"><b>3. One record, two views</b><span>A merc's memories and the company's chronicle are the same entries. A quest won by four mercs is one entry, seen on each of their pages and once in the chronicle.</span></div>
+    <div class="card"><b>1. Look back and feel it</b><span>Reading a merc's list brings back their story in a few lines: "joined as a 5★ recruit, lost an eye at the Drowned Temple, married Tomas, beat the Lich Queen." The player gets attached to mercs whose history they can see.</span></div>
+    <div class="card"><b>2. The past comes back as flavour</b><span>Later, the game can bring a memory up: two mercs talk about the quest they survived together, a widow mentions her late husband, a bubble recalls a first win. So every entry knows who was in it, where and what. The memories add flavour and never decide anything: no Morale, no stats, no odds.</span></div>
+    <div class="card"><b>3. One list that names people</b><span>The company keeps one long list. Each entry names its participants, and a merc's memories are the entries that name them. A quest won by four mercs is one entry, on each of their pages and once in the chronicle. "What do A and B share?" is the same filter, with both names.</span></div>
     <div class="card"><b>4. Rarity shows what mattered</b><span>Every entry has a rarity word and colour from the one rarity table the player already knows. A Legendary wedding stands out, and a Common win sits quietly.</span></div>
     <div class="card"><b>5. Short enough to read</b><span>No log dump. The big moments are few, and the many small ones fold into one line a season ("12 quests won"). A merc's whole career fits on one screen.</span></div>
     <div class="card"><b>6. Nobody is forgotten</b><span>A merc who dies, leaves or is sold keeps their page. The chronicle holds the fallen, like a memorial wall. Losing someone is where the record means the most.</span></div>
-    <div class="card"><b>7. Written by the engine, for free</b><span>Every entry is plain data the engine already knows (what, when, who, where, its rarity), written the moment it happens. No AI call is needed, and the text game shows it the same way. AI flavour, if ever, is one optional line.</span></div>
+    <div class="card"><b>7. Written by the engine, for free</b><span>Every entry is plain data the engine already knows (what, when, who, where, its rarity), written the moment it happens. No AI call is needed to make one, and the text game shows it the same way.</span></div>
   </div>
-  <p class="note">Left out on purpose, by these goals: memories that fade or are forgotten (a record keeps everything; only the display folds), mercs citing memories (after 1.0), and any choice the player has to make about memories.</p>
+  <p class="note">Left out on purpose: memories that fade or are forgotten (the list keeps everything; only the display folds), and any choice the player has to make about memories. In v5 nothing reads the list but the screens that show it.</p>
 </section>
 
 <section id="games">
@@ -135,8 +137,40 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 </section>
 
 <section id="sketch">
-  <h2>Where the goals point (a first sketch, after the goals)</h2>
-  <p>Not for review yet: a sketch of what the goals above would build, so they read concretely. The system comes once the goals are settled.</p>
+  <h2>The model (Claude's proposal, from point 465)</h2>
+  <h3>One entry</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>Field</th><th>What it holds</th><th>Example: a wedding</th></tr></thead>
+    <tbody>
+      <tr><td><b>week</b></td><td>When it happened. The screens show it as year and season.</td><td>week 61 (Y2 Winter)</td></tr>
+      <tr><td><b>kind</b></td><td>What happened, from a fixed list (below). Each kind has one plain sentence template, so the text is never stored and reads the same in both UIs.</td><td>married</td></tr>
+      <tr><td><b>people</b></td><td>The participants, if any, each a unit id with a role: <i>who</i> (it happened to them) or <i>with</i> (they were there). A merc's memories are the entries that name them.</td><td>Bera (who), Tomas (who); the whole company (with)</td></tr>
+      <tr><td><b>place</b></td><td>The LOCATION, if any. The world map can mark it later.</td><td>the base</td></tr>
+      <tr><td><b>about</b></td><td>The thing it was about, if any: the quest, the boss, the relic, the skill, the injury, the event.</td><td>none</td></tr>
+      <tr><td><b>rarity</b></td><td>A tier of the rarity table, 0 Common to 12 Mythic++, from the first readings (Relationships page).</td><td>Legendary</td></tr>
+    </tbody>
+  </table></div>
+  <p><b>"The whole company" is one flag,</b> not a list of every merc, so a wedding the company attended does not write ten names. Every merc in the company that week counts as there (the entry stores who that was, once).</p>
+  <h3>People who are gone</h3>
+  <p>An entry points at people by id, so the people must outlive the roster. When a merc dies, leaves or is sold, or a thrall or captive goes, the company keeps a small card for them: name, race, portrait, star, and how and when they went. v5 already keeps one for mercs who leave (<code>fallen</code>). It grows to cover every unit that goes, and the chronicle's memorial reads from it.</p>
+  <h3>The kinds, a first list</h3>
+  <ul>
+    <li><b>Joining and going:</b> joined (a recruit, by its star), became a thrall, was captured, died, left, was sold or freed.</li>
+    <li><b>Quests:</b> a quest won or lost (by difficulty), a boss beaten (one tier up), the company's firsts (first nightmare, the ending: the Mythic tiers).</li>
+    <li><b>Body:</b> was injured (the wound's star), was healed.</li>
+    <li><b>Growth:</b> a skill reached a new star, a raise.</li>
+    <li><b>Ties:</b> became friends or rivals, fell in love, engaged, married, broke up, divorced (each by its weight, a wedding Legendary).</li>
+    <li><b>Things:</b> found or was given a relic or a Material, a relic forged (the thing's own rarity).</li>
+    <li><b>Events:</b> a key event such as a raid beaten at the gates (the event's rarity).</li>
+  </ul>
+  <h3>In v5: viewable only</h3>
+  <ul>
+    <li><b>The engine writes entries</b> as things happen, mostly from what the week's report already holds.</li>
+    <li><b>A merc's Memories tab</b> on the merc's card: the list filtered to them, oldest first, Common entries folded by season ("Won 6 quests, with Tomas, Ilse and Garr").</li>
+    <li><b>The chronicle:</b> the whole list by season, showing Rare and up, with the memorial of everyone gone.</li>
+    <li><b>The text game</b> has both as screens.</li>
+    <li><b>Later, the flavour:</b> a bubble or event prompt gets the few rarest entries its speakers share (the list filtered to both). Nothing in v5 reads it.</li>
+  </ul>
   <h3>A merc's memories, as the player would read them</h3>
   <ul class="ledger">
     <li><span class="w">Y1 Spr</span><span>Joined the company: a 5★ recruit from the Inn.</span><span class="r l">Legendary</span></li>
@@ -147,18 +181,12 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <li><span class="w">Y2 Win</span><span>Married Tomas.</span><span class="r l">Legendary</span></li>
     <li><span class="w">Y2 Spr</span><span>Beat the Lich Queen at the Bone Spire, on nightmare.</span><span class="r m">Mythic</span></li>
   </ul>
-  <ul>
-    <li><b>An entry:</b> the week, who (one merc or a few), what, where (a LOCATION, so the world map can mark it later), and its rarity, using the first readings on the <a href="https://claude.ai/artifact/J9gJxHN4RFrJfSMwTcpdgK">Relationships</a> page (a recruit by its star, a quest by its difficulty, an injury by its star, a relic by its own rarity).</li>
-    <li><b>The merc's page:</b> a Memories tab on the merc's card, oldest first, Common entries folded by season.</li>
-    <li><b>The chronicle:</b> the company's view of the same entries, by season, showing Rare and up, plus the fallen.</li>
-    <li><b>Where it comes from:</b> the week's report already holds most of it (quest outcomes, recruits, injuries, skill stars, finds, deaths). Relationship status changes add the rest.</li>
-  </ul>
 </section>
 
 <section id="questions">
   <h2>Questions for the designer</h2>
   <ul>
-    <li><b>The goals:</b> cut, change or add?</li>
+    <li><b>The goals and the model:</b> anything to change?</li>
     <li><b>Thralls and captives:</b> do they keep memories too, or mercs only? Claude's lean: thralls yes (they are units the player keeps), captives in the pens no.</li>
     <li><b>Sold or freed units</b> (point 449's open question on kin links): their page stays as a record, like the fallen. Claude's lean: yes, per goal 6.</li>
   </ul>
@@ -168,9 +196,10 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <h2>Idea dump</h2>
   <p class="note">New ideas land here first, dated, then move up once settled.</p>
   <ul>
-    <li><span class="d">2026-11-26</span>Page started (point 464): goals proposed, games surveyed, a first sketch.</li>
+    <li><span class="d">2026-11-26</span>Page started (point 464): goals proposed, games surveyed.</li>
     <li><span class="d">2026-11-26</span>Later: the world map marks a won quest's pin (World Map page, "Coming home"), read from the entries' places.</li>
-    <li><span class="d">2026-11-26</span>After 1.0: mercs recall memories in their bubbles and events ("remember the Drowned Temple?").</li>
+    <li><span class="d">2026-11-26</span>Point 465: one long list naming its participants, a merc's memories a filter of it; the past referenced later as flavour; viewable only in v5. Goals revised, the model proposed.</li>
+    <li><span class="d">2026-11-26</span>Later: mercs recall memories in their bubbles and events ("remember the Drowned Temple?").</li>
   </ul>
 </section>
 
