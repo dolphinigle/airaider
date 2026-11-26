@@ -370,7 +370,7 @@ The designer, verbatim: "memories is a good idea. putting them into morale is no
 
 ## FT-039 — An ending
 
-**Status:** wanted; the simple form any time · **Reported:** 2026-11-25 (D-1103 point 336)
+**Status:** for the real game, not v5 (D-1103 point 496) · **Reported:** 2026-11-25 (D-1103 point 336)
 
 The designer, verbatim: "ending with prestige is fine for now. e.g., ending is reach a certain prestige. later scenario will refine this, each scenario can have an ending." So for now the game ends when the company reaches a set Prestige. Later each scenario sets its own ending (FT-017).
 
