@@ -913,3 +913,10 @@ On the page (the points unchanged):
 | Lv 21 | 2 | 4 | 8 |
 
 Below about Lv 7, every moodlet is 1 Morale, to tune later. The rule is in FT-044 too.
+
+445. **Moodlets bigger.** On point 444's table, the designer, verbatim: "ok good. i think youre too conservative though. e.g., losing a lover only 4%?" So Claude rescaled the points:
+- **The anchor:** a level's step is about 12 to 15% of its Morale, so 15 points cost about one level while they last. RimWorld's big moods are −20 / +40 on a mood of about 50.
+- **The everyday ones:** with a friend +2, beside a rival −2 (slight, never a chore).
+- **My love:** opinion ÷ 10, −10 to +10 (RimWorld's 1 mood per 10 opinion).
+- **The others:** fell in love +5 for 2 weeks; got married +15 for 4; at the wedding +3 for 1; dumped −12 for 6 and divorced −15 for 8; broke it off −3 for 2; a friend gone −5 for 4; heartbroken −15 for 8; family gone −8 for 6; kin in chains −5 while held; good riddance +3 for 2.
+- **In Morale:** 15 points are 7 at Lv 10, 13 at Lv 14, 20 at Lv 18 and 29 at Lv 21.

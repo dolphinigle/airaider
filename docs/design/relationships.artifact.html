@@ -69,7 +69,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <p class="lede">How mercs feel about each other, and what they remember. RimWorld's social system is the starting point, scaled down to a game played a week at a time. The memory ledger lives here too, because memories are what relationships grow from.</p>
   <div class="meta">
     <span class="chip">Status <b>goals set; system mostly settled</b></span>
-    <span class="chip">Records <b>FT-007, FT-038 · D-1103 points 334, 336-338, 431-444 · FT-044</b></span>
+    <span class="chip">Records <b>FT-007, FT-038 · D-1103 points 334, 336-338, 431-445 · FT-044</b></span>
     <span class="chip">Reference <b>docs/reference/rimworld-social-factions-map.md</b></span>
   </div>
   <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#goals">Goals</a><a href="#system">The system</a><a href="#bonds-games">Squad games</a><a href="#memories">The memory ledger</a><a href="#rooms">Merc rooms</a><a href="#rimworld">RimWorld's system</a><a href="#others">Other games</a><a href="#ours">Shaping it for us</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
@@ -132,34 +132,33 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <p class="note">Accepted, to be tuned later (point 443). These all act on <b>Morale</b>. Opinion has its own moodlets: each interaction leaves ±6 opinion that fades over 24 weeks (the Opinion card). Chemistry has none: it is a number set by traits, statuses and the spark.</p>
   <p><b>The rule: a point is 1% of the level's Morale</b> <span class="tag ok">designer</span> (point 444). A moodlet's points are a multiplier on the Morale the merc's level expects: the Core Balancing Table's Morale to reach that level (<code>P.morale.forLevel</code>, 46 at Lv 10). <b>Morale = points × 1% × that number, rounded to the nearest whole, at least 1.</b> The designer's example: about 50 at Lv 10, so 1 point is 0.5, rounded to 1. The points stay the same at every level, and the Morale grows with the level. Each kind is counted once a week, however many friends were along.</p>
   <div class="scroll"><table>
-    <thead><tr><th>Level</th><th>Its Morale</th><th>1 point</th><th>2 points</th><th>4 points</th></tr></thead>
+    <thead><tr><th>Level</th><th>Its Morale</th><th>2 points</th><th>5 points</th><th>10 points</th><th>15 points</th><th>The level below needs</th></tr></thead>
     <tbody>
-      <tr><td>Lv 3</td><td>5</td><td>1</td><td>1</td><td>1</td></tr>
-      <tr><td>Lv 7</td><td>22</td><td>1</td><td>1</td><td>1</td></tr>
-      <tr><td>Lv 10</td><td>46</td><td>1</td><td>1</td><td>2</td></tr>
-      <tr><td>Lv 14</td><td>84</td><td>1</td><td>2</td><td>3</td></tr>
-      <tr><td>Lv 16</td><td>107</td><td>1</td><td>2</td><td>4</td></tr>
-      <tr><td>Lv 18</td><td>136</td><td>1</td><td>3</td><td>5</td></tr>
-      <tr><td>Lv 21</td><td>191</td><td>2</td><td>4</td><td>8</td></tr>
+      <tr><td>Lv 7</td><td>22</td><td>1</td><td>1</td><td>2</td><td>3</td><td>17</td></tr>
+      <tr><td>Lv 10</td><td>46</td><td>1</td><td>2</td><td>5</td><td>7</td><td>38</td></tr>
+      <tr><td>Lv 14</td><td>84</td><td>2</td><td>4</td><td>8</td><td>13</td><td>73</td></tr>
+      <tr><td>Lv 18</td><td>136</td><td>3</td><td>7</td><td>14</td><td>20</td><td>119</td></tr>
+      <tr><td>Lv 21</td><td>191</td><td>4</td><td>10</td><td>19</td><td>29</td><td>172</td></tr>
     </tbody>
   </table></div>
-  <p class="note">The "at least 1" follows the example's rounding of 0.5 up to 1. Below about Lv 7, every moodlet is 1 Morale, a larger share of a small need (1 of 5 at Lv 3). That is a point to tune later. The "My love" moodlet (opinion ÷ 25, up to ±4 points) follows the same rule.</p>
+  <p><b>What the sizes mean</b> (point 445): a level's step is about 12 to 15% of its Morale, so <b>15 points cost about one level</b> for as long as they last. The big blows (Heartbroken, Divorced, Got married) sit there, like RimWorld's −20 / +40 on a mood of about 50. The everyday ones (a friend or a rival along) stay at 2, slight, so pairing is never a chore.</p>
+  <p class="note">The "at least 1" follows the example's rounding of 0.5 up to 1. Below about Lv 7, the small moodlets are all 1 Morale, a larger share of a small need (1 of 5 at Lv 3). That is a point to tune later. The "My love" moodlet (opinion ÷ 10, up to ±10 points) follows the same rule.</p>
   <div class="scroll"><table>
     <thead><tr><th>Moodlet</th><th>When</th><th>Points</th><th>Weeks</th></tr></thead>
     <tbody>
-      <tr><td>With a friend</td><td>On the week's quest together, or on the same building (with +1% damage or Effectiveness)</td><td>+1</td><td>1, renewed while together</td></tr>
-      <tr><td>Beside a rival</td><td>The same, for rivals (with +3% damage or Effectiveness)</td><td>−1</td><td>1, renewed</td></tr>
-      <tr><td>My love</td><td>Permanent, while a lover or spouse is in the company: opinion ÷ 25, so +100 gives +4 and −50 gives −2 (an unhappy marriage)</td><td>−4 to +4</td><td>always</td></tr>
-      <tr><td>Fell in love</td><td>The pair became lovers</td><td>+2</td><td>2</td></tr>
-      <tr><td>Got married</td><td>The wedding, for the pair</td><td>+4</td><td>4</td></tr>
-      <tr><td>At the wedding</td><td>The wedding, for everyone else in the company</td><td>+1</td><td>1</td></tr>
-      <tr><td>Dumped / Divorced</td><td>For the one who was left</td><td>−4</td><td>6 / 8</td></tr>
-      <tr><td>Broke it off</td><td>For the one who left</td><td>−1</td><td>2</td></tr>
-      <tr><td>A friend is gone</td><td>A friend is dismissed, sold or leaves</td><td>−1</td><td>4</td></tr>
-      <tr><td>Heartbroken</td><td>A lover or spouse is dismissed, sold or leaves</td><td>−4</td><td>8</td></tr>
-      <tr><td>Family is gone</td><td>Kin are dismissed, sold or leave</td><td>−2</td><td>6</td></tr>
-      <tr><td>Kin in chains</td><td>Kin are held in the pens or the cells; it ends when they are freed or join</td><td>−1</td><td>while it lasts</td></tr>
-      <tr><td>Good riddance</td><td>A rival leaves</td><td>+1</td><td>2</td></tr>
+      <tr><td>With a friend</td><td>On the week's quest together, or on the same building (with +1% damage or Effectiveness)</td><td>+2</td><td>1, renewed while together</td></tr>
+      <tr><td>Beside a rival</td><td>The same, for rivals (with +3% damage or Effectiveness)</td><td>−2</td><td>1, renewed</td></tr>
+      <tr><td>My love</td><td>Permanent, while a lover or spouse is in the company: opinion ÷ 10 (RimWorld's 1 mood per 10 opinion), so +100 gives +10 and −50 gives −5 (an unhappy marriage)</td><td>−10 to +10</td><td>always</td></tr>
+      <tr><td>Fell in love</td><td>The pair became lovers</td><td>+5</td><td>2</td></tr>
+      <tr><td>Got married</td><td>The wedding, for the pair</td><td>+15</td><td>4</td></tr>
+      <tr><td>At the wedding</td><td>The wedding, for everyone else in the company</td><td>+3</td><td>1</td></tr>
+      <tr><td>Dumped / Divorced</td><td>For the one who was left</td><td>−12 / −15</td><td>6 / 8</td></tr>
+      <tr><td>Broke it off</td><td>For the one who left</td><td>−3</td><td>2</td></tr>
+      <tr><td>A friend is gone</td><td>A friend is dismissed, sold or leaves</td><td>−5</td><td>4</td></tr>
+      <tr><td>Heartbroken</td><td>A lover or spouse is dismissed, sold or leaves</td><td>−15</td><td>8</td></tr>
+      <tr><td>Family is gone</td><td>Kin are dismissed, sold or leave</td><td>−8</td><td>6</td></tr>
+      <tr><td>Kin in chains</td><td>Kin are held in the pens or the cells; it ends when they are freed or join</td><td>−5</td><td>while it lasts</td></tr>
+      <tr><td>Good riddance</td><td>A rival leaves</td><td>+3</td><td>2</td></tr>
     </tbody>
   </table></div>
   <h3>How kin are made <span class="tag">proposal</span></h3>
@@ -303,6 +302,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <ul>
     <li><span class="d">2026-11-25</span>Page started from D-1103 points 334, 336 and 337, with the RimWorld research sweep.</li>
     <li><span class="d">2026-11-25</span>Memories by rarity, not stars; injuries and relationship moments are memories; each merc's room gets a background image (point 338).</li>
+    <li><span class="d">2026-11-26</span>Point 445: moodlets bigger: 15 points cost about a level (Heartbroken, Divorced, Got married); everyday ones 2; My love opinion ÷ 10.</li>
     <li><span class="d">2026-11-26</span>Point 444: the moodlet rule: Morale = points × 1% × the level's Morale (P.morale.forLevel), rounded, at least 1; a table by level.</li>
     <li><span class="d">2026-11-26</span>Point 443: the Morale moodlet table accepted, to be tuned later; the three kinds told apart (Morale moodlets, opinion moodlets, chemistry with none).</li>
     <li><span class="d">2026-11-26</span>Point 442: the goals recorded, with "never a chore" as the test; slight effects (friends +1%, rivals +3% with a −1 moodlet); a lover's permanent moodlet from opinion; traits add opinion (looks if attracted); orientation mismatch ×0.1; moodlets scale by the trait point (5% of the next level's Morale); statuses touch chemistry; the pairing math accepted.</li>
