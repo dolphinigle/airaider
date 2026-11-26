@@ -46,8 +46,28 @@ function promptLabelled(j) {
     'The finished painting shows only the land, the sea and the places: no words, letters, numbers, labels, borders, grid lines, compass rose, frame, legend, dots or outlines.',
   ].join('\n');
 }
+// v5 (round 3, point 457): every place outlined and named in tiny text on the layout; each city a red circle sized to the city.
+function promptPlaces(j) {
+  const used = [...new Set(j.bio)];
+  return [
+    OPEN.v2,
+    '',
+    'The image you are given is a planning sketch of this map, at the painting\'s own size. Keep it: every coloured area becomes that kind of land, in the same place, shape and size. The colours mean:',
+    ...used.map(b => '- ' + LAND[b]),
+    '',
+    'Thin dark lines divide the land into places, and the tiny black words inside each place name what is there, for example "Ooze swamp", "Barrow woods", "Statue garden" or "Sunken engines". Paint each place as its name says, small, inside its own area and blended into the land around it, so the whole map reads as one natural landscape dotted with these places.',
+    '',
+    'The red circles are the great cities. Each city fills its circle and no more, so their sizes differ: a small camp has a small circle, a great capital a large one.',
+    ...j.homes.map(h => `- ${h.label}: ${h.size}, ${h.landmark}.`),
+    '',
+    'Everything keeps one scale: a city is far larger than a village or a camp, and a single house or tree is a tiny speck.',
+    '',
+    'The lines, circles and words are notes for you only. The finished painting shows only the land, the sea and the places: no words, letters, numbers, labels, lines, circles, borders, grid, compass rose, frame or legend.',
+  ].join('\n');
+}
 export function prompt(j, v = 'v1') {
   if (v === 'v4') return promptLabelled(j);
+  if (v === 'v5') return promptPlaces(j);
   const used = [...new Set(j.bio)], big = v !== 'v1';
   return [
     OPEN[v],

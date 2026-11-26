@@ -43,6 +43,7 @@ const out = new Function('THEME', 'HOME_LABEL', js + `
     const enemy = k.split('|')[1];
     labels.push({ cell, enemy, text: THEME[enemy][0], phrase: THEME[enemy][1], n: ts.length });
   }
-  return { W, H, bio: w.bio, regions: [], labels,
+  const terr = w.T.map(t => ({ cells: t.cells, seed: t.seed, biome: t.biome, home: t.home ? t.home.name : null, name: t.loc ? t.loc.name : null, enemy: t.loc ? t.loc.enemy : null }));
+  return { W, H, bio: w.bio, regions: [], labels, terr,
     homes: w.homes.map(h => ({ ...h, label: HOME_LABEL[h.name], where: HOMES.find(k => k[0] === h.name)[4], landmark: HOMES.find(k => k[0] === h.name)[5] })) };`)(THEME, HOME_LABEL);
 if (import.meta.url === 'file://' + process.argv[1]) process.stdout.write(JSON.stringify(out));

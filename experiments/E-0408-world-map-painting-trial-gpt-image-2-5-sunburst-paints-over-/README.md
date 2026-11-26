@@ -5,7 +5,7 @@ date: 2026-11-26
 status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Does gpt-image-2.5-sunburst, given the code's colour layout as a reference image, paint a good-looking world map that keeps the layout's regions, faction homes and themed regions?
-verdict: Yes. The paintings keep the layout to within about a cell, with the home landmarks and region themes where marked and no text painted. For scale, the larger canvas (3072x2048, $0.041 at medium) is what works; scale words alone barely help, and landmarks stay drawn large.
+verdict: Yes. Painting over the code layout keeps it to within about a cell, with no marks painted. Scale comes from the 3072x2048 canvas plus an input that names every place in tiny text and sizes each city as a circle (round 3: high $0.11, medium $0.04); only the savanna trees are still drawn big.
 decisions: [D-1103]
 commit:
 ---
@@ -49,10 +49,25 @@ Round 2 results:
 - **Scale:** the scale words alone changed little at 1536 × 1024, and the extra themes crowd the land. **The 3072 × 2048 canvas is what helps:** forests read as one dense canopy of small trees, and the taiga and jungle look like real forests. Cities and themed landmarks are still drawn large.
 - Not measured this round: the fit to the layout (no overlay); by eye it is like round 1.
 
+## Round 3 (D-1103 point 457)
+
+The designer: "ok i think larger canvas is good. but i think you want to write ALL the details in tiny fonts though, or highlight the squares etc. and in the txt prompt you can clarify what they mean?" / "for example, that scaling is terrible in orc vs castle" / "that orc camp is as large as the castle...".
+
+- `layout-labels.mjs 1 > layout-3.json` now also lists every territory (`terr`). `draw3.py` draws the input at the painting's own size, 3072 × 2048: thin dark lines between territories on the grid, each territory's LOCATION name in tiny text (14 px) at its middle cell, and each faction city as a red circle sized to the city (`SIZE`: from 0.95 cells for the castle capitals down to 0.4 for the wolfkin village and 0.45 for the orc camp), with its size word for the prompt.
+- `prompt.mjs` v5: what the colours, lines, tiny names and circles mean; each place painted small inside its own area; each city fills its circle and no more, with its size word ("a small camp", "a great walled capital"); one scale throughout; none of the marks in the painting.
+- `SIZE=3072x2048 node paint.mjs 3 medium|high v5`.
+
+Round 3 results:
+- **Cost:** high $0.112, medium $0.040. All rounds: $0.39.
+- **City sizes now differ as asked:** the orc camp and the wolfkin village are small, and the castle capital, the Japanese castle city and the elven city are large. That holds in both.
+- **Places:** high scatters many small places over the land (ruins, a lighthouse, jungle temples, towers), reading more like a continent. Medium shows fewer.
+- **No text, lines or circles painted.**
+- **One scale slip left:** at full size the savanna's acacia trees are drawn big, almost a quarter of the orc camp.
+
 ## Verdict
 
 The layout-guided painting works: one call per map, about $0.03-0.06, best at 3072 × 2048 for scale, keeps the layout well enough for the Haiku read to correct the drift, and paints the special places where they are marked. The art style is a generic painterly fantasy atlas; the designer judges whether it fits the game's look (the mercs' style strip, E-0393, could be added as a second input).
 
 ## Next
 
-The designer's look at round 2. Open levers for scale: fewer region words (themes crowd the land), and asking for landmarks smaller than their area. Then the Haiku read (step 4) on one painting, to see how many cells drift.
+The designer's look at round 3. Then the Haiku read (step 4) on one painting, to see how many cells drift.

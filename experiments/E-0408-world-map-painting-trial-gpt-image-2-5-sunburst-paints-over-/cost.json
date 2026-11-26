@@ -112,5 +112,43 @@
   },
   "cost": 0.04059,
   "secs": 37
+ },
+ {
+  "at": "2026-11-26T10:45:59.253Z",
+  "tag": "paint-3-medium-v5-3072x2048",
+  "usage": {
+   "input_tokens": 2283,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 747
+   },
+   "output_tokens": 796,
+   "output_tokens_details": {
+    "image_tokens": 796,
+    "text_tokens": 0
+   },
+   "total_tokens": 3079
+  },
+  "cost": 0.0399,
+  "secs": 37
+ },
+ {
+  "at": "2026-11-26T10:46:28.745Z",
+  "tag": "paint-3-high-v5-3072x2048",
+  "usage": {
+   "input_tokens": 2283,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 747
+   },
+   "output_tokens": 3184,
+   "output_tokens_details": {
+    "image_tokens": 3184,
+    "text_tokens": 0
+   },
+   "total_tokens": 5467
+  },
+  "cost": 0.11154,
+  "secs": 66
  }
 ]
