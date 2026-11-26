@@ -122,9 +122,17 @@ r = [('Joined the company', O, 'the recruit\'s star', 'none', 'none (Kin found p
      ('Left, sold, freed or dismissed', O, 'the unit\'s star', 'none', 'gives A friend is gone (−5, 12 weeks), Heartbroken (−15, 12), Family is gone (−10, 12) to those tied; Good riddance (+3, 6) to rivals', ''),
      ('Died, a level-up, an injury', '—', '—', '—', 'cut (point 493): no unit dies (D-1112); level-ups too frequent; injuries are in the report and the memories', 'cut')]
 G.append(('company', 'The company', 'Notices only: the player did it or it is slow growth (point 493).', r, 'reviewed'))
-r = [('Payday Grumbles', N, '1½★', R1, 'after a short pay week: gives everyone "Grumbling" (−3, 2 weeks)', 'new'),
-     ('A Good Season', N, '2★', 'none', 'after many wins in a row: gives everyone "In High Spirits" (+3, 3 weeks)', 'new')]
-G.append(('mood', 'Company mood', 'Kept (point 480): company-wide moodlets from the life of the base. Claude\'s first two; to flesh out later.', r, 'later'))
+r = [('Lights in the Sky', H, '1★', 'none', 'an aurora: gives everyone "Lights in the Sky" (+3, 1 week)', 'new'),
+     ('A Bard Passes Through', H, '1★', 'none', 'gives everyone "A Good Song" (+3, 1 week)', 'new'),
+     ('Warm Spell', H, '1★', 'none', 'not in winter: gives everyone "Warm Spell" (+3, 1 week)', 'new'),
+     ('Blossom Week', H, '1★', 'none', 'spring only: gives everyone "Blossom Week" (+3, 1 week)', 'new'),
+     ('A Holy Day', H, '1½★', 'none', 'one race present in the company: gives them "Holy Day" (+5, 2 weeks)', 'new'),
+     ('Grey Week', H, '1★', R1, 'endless drizzle: gives everyone "Grey Week" (−3, 1 week)', 'new'),
+     ('Howling Nights', H, '1★', R1, 'gives everyone "Howling Nights" (−3, 1 week)', 'new'),
+     ('Bad Dreams', H, '1★', R1, 'gives everyone "Bad Dreams" (−3, 1 week)', 'new'),
+     ('The Dread Hum', H, '1½★', R1, 'one gender: gives them "Dread Hum" (−5, 2 weeks)', 'new'),
+     ('Payday Grumbles, A Good Season', '—', '—', '—', 'cut (point 494): triggered, not random', 'cut')]
+G.append(('mood', 'Company mood', 'Random company-wide mood gains and losses, as RimWorld\'s aurora or psychic drone: minor headlines from the director\'s pool, about one every 4-6 weeks, good and bad evenly; the bad forecast by a rumour (point 494).', r, 'reviewed'))
 
 PROPOSED = '''<section>
 <h2>Event categories: ideas and their fate</h2>
