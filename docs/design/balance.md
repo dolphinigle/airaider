@@ -6,7 +6,7 @@ The designer, verbatim (2026-11-22, D-1100 point 9): "have one key balance docum
 **Contents**
 1. Start here: how a pass runs, how a ruling enters, the tools
 2. Core principles
-3. The rules (R1 to R109), then "Notes, not checked" and "Who sets each tunable"
+3. The rules (R1 to R117), then "Notes, not checked" and "Who sets each tunable"
 4. The Core Balancing Table, and `--check`'s indicators
 5. Derived blocks
 6. Open questions for the designer
@@ -794,6 +794,58 @@ The fight's budget is designed from the fundamentals up (D-1103 points 46-61; th
 - **Check:** `R108` (no T5 upgrade among the purchases).
 - **Status:** holds (D-1128): counted, the 42 buildings' T5 upgrades had made 42 T4 purchases (T4 143 → 184, its weeks a level 94.9 → 272 on today's paper). The Market lost its Trader slot, its toggles and Effectiveness (D-1122): no paper line read them; the tree count follows the engine (T2's toggles 27 → 26), and the Market's plain Unknown (10% at tier 1, 50 / 75 / 100% at tiers 2-4, now unstaffed) is a recruit source outside R63's fit, as the Inn is (section 6 point 3).
 
+### 3.14 Events (D-1129)
+
+The events sit outside the table (R83: an event's goods are no consumption); these rules say what they cost or give a tier's week, on the engine's own director, rows and clocks (the "events" block, section 5). The design's line: "Balance: the director's good and bad weeks and the raids' expected loss against their pay are worked out on paper after the design (math, no bench)." (the Events page, "Rules"); the designer, on the events' numbers: "the above i'll leave to you." (D-1103 point 495).
+
+**R110. The director's star scheme is D-0406's own: a type's weight × 3/8 a star from its family's plain row, its gate 10 weeks a star from week 10 at 2★.** D-0406's weights go 1★ 8 → 2★ 3, its gates 2★ (the strong output) week 10 → 2½★ (Blood Moon) week 15. So the −100% and the +100% (3★) weigh 8 × (3/8)² = 1.125 from week 20, the 4½★ catastrophe 8 × (3/8)^3.5 = 0.258 from week 35, the rarer free tickets 3.5 × 3/8 = 1.313 (3★) and 3.5 × (3/8)² = 0.492 (4★) at Prestige tiers 2 and 3 (the rungs' world level, D-1126: rung 77 at about week 231, rung 146 at about week 438). The scheme is symmetric by star (D-0406's mild 8 / 8, strong 3 / 3): "the more of them are bad" at the higher stars has no rule in it (section 6 point 17). Dread Fog's week-20 gate is D-0406's own, off its 2★ (D-1126's star).
+- Designer: "for the goods -x%, add a  -100% and +100% 3* events. add a 4.5* event of these thats -100% and lasts for 4 weeks -- in general for higher tiers, events should be "scary", like in rimworld where most of the endgame events are scary with ocassional good ones." / "For the free ticket one, it should have several versions each with rarer versions of the ticket, and correpsondily rarer chance of happening (the hgiher ones locked behind high prestige and the event should say it is attracted by your prestige or something)." (D-1103 point 478).
+- **Reads:** `P.events.weights`, `P.events.minWeek`; the Event list's stars (the engine's rows).
+- **Check:** `R110` (each derived weight within 0.5% of the scheme's, each derived gate the scheme's).
+- **Status:** holds (D-1129): the 4½★ 0.42 → 0.258, its gate 20 → 35; the good +100% 0.42 → 1.125, its gate 15 → 20; the bad −100%'s gate 15 → 20; the tickets 1.3 / 0.49 → 1.313 / 0.492 (D-1126's placeholders).
+
+**R111. The director on paper: its weeks a tier as an exact chain, its WP by what each event bends at the tier's middle row.** The chain is the engine's pacing (events/director.ts): two rolls a week with the none weight, the bad roll's 2-week spacing, a good event forced after two quiet weeks, the calm on a share h of the weeks, the pools as their gates and fits open. What an event does: a production event ±10 / 50 / 100% of one building's week (the row's producers' WP over the buildings the tier stands: T1 the walkthrough's three makers at Lv 3, then R10's places by the peak, a whole worker or more), the 4½★ four weeks of it; a need event one need's week (the row's Morale goods over the needs drawn); Market Closed nothing (forecast a week ahead, the stall's buys come a week early); a quest danger the week's quest surplus (the table's squad is under edgeMargin of the danger's card, so it skips it and works at home, R1, R117); a regional one only when no card of the weekly difficulty lies outside its region (one of six a card); the Windfall Cart its goods; a free ticket its loot value (R67, a Material its outside value too, R76) at the hardest open difficulty's odds, one or two up for the rarer ones; Refugees 2.5 recruits at easy's. By tier, with no calm / the calm on a loss only / the calm as built: bad events 0.22 / 0.15-0.21 / 0-0.10 a week, good 0.47-0.52; the net **gives** 1.1-12.1 WP a week at T2-T4 (0.5-2.5% of the company's week, 4-13% of its progress) and 0.4-0.5 WP in T1 (4-5%). By count the good outnumber the bad about 2 : 1 at every tier, and 3★ or bigger bad events come about once in 20 weeks (mostly the escape), flat from week 35 (section 6 point 17).
+- Designer: the design's line above; "turning winter into an event/condition is a good idea. ... in general for higher tiers, events should be "scary"" (D-1103 point 478).
+- **Reads:** the tier middles Lv 3 / 9 / 14 / 19 (T1's weeks 6 to Lv 7); the events block.
+- **Check:** `R111` (T3, T4 with no calm: the chain's bad events a week equal its closed form q ÷ (1 + q), q = 0.3 W ÷ (W + 2)).
+- **Status:** holds (D-1129). The calm as built (D-0406: the bad slot skipped "the week after a lost quest, an injury or debt") reads every week from medium on as hard, since R95 and R100 step 5 price the balanced quest at about one down; T1's easy (its leeway: a down on 57% of quests, R95's 1.5 u² at edgeMargin) skips 59% of weeks: section 6 point 13.
+
+**R112. The escape attempt's weight deals it 1 in `ESCAPE_WEEKS` (24) weeks with the bad roll's spacing: w = ((1 + c) W0 + n) ÷ (c × 24 − (1 + c)).** c is the bad roll's 0.3, n the none weight 2, W0 the other bad types (Market Closed out of its halt weeks): on an eligible week the roll deals q = c W ÷ (W + n), the spacing makes the next week ineligible, so bad events come at q ÷ (1 + q) a week and the escape at c w ÷ ((1 + c) W + n). w = 6.26. The calm and the escape's own 4-week target rule only make it rarer, which the designer allows.
+- Designer: "(3) 1 every 24 weeks, can be less -- it should "share" pool with the other events." (D-1103 point 487).
+- **Reads:** `P.events.weights`, `perRollChance`, `noneWeight`; the chain (R111).
+- **Check:** `R112` (the written weight the derivation's; the chain deals it 1 in 24 within 5% at T2-T4 with no calm).
+- **Status:** holds (D-1129): 4.85 → 6.26 (D-1127's 0.3 w ÷ (W0 + 2 + w) = 1/24 left the spacing out: 1 in 30 with it). With the calm as built it never comes from T2 (R111); with the calm on a loss only, 1 in 28-37.
+
+**R113. A faction in debt raids 1 in `DEBT_RAID_WEEKS` (18) weeks: its chance a week p = 1 ÷ (18 − (raidWeeks − 1)) = 1/15**, since its own card, left to its deadline, blocks the roll the 3 weeks after it is dealt.
+- Designer: "(1) debtor raid should not be affected by how big it is. on average maybe one raid every 18 weeks. not sure if you want to use the meter filling or just random chance." (D-1103 point 487).
+- **Reads:** `P.threats.debtChance`, `raidWeeks`.
+- **Check:** `R113`.
+- **Status:** holds (D-1129): 1/18 → 1/15 (1/18 dealt a debtor's raid every 21 weeks). Its card is the raid's (R114), so a debtor costs a raid ÷ 18 a week; its faction's weird mod half the time swings it (easy with the answering merc), which the paper does not price.
+
+**R114. Raids on paper: the table's squad wins none before T4, so a sensible player leaves them, and the bite is the gold held.** A level above is × ρ the threat, ρ = (BASE(L + 1) ÷ BASE(L))² × (1 + E(L + 1)) ÷ (1 + E(L)) (R101's HP × damage: the foes' HP from the squad's damage, their hits from its HP; E the balanced merc's combat Effectiveness, R93, the pack cancelling): 1.45 / 1.24 / 1.18 / 1.14 at T1-T4 (a level is a bigger step low down), so the table's squad is 0.69 / 0.81 / 0.85 / 0.88 of the card's, under R100's 0.85 loss line to T3 and at the bare edge (2-3 down) in T4. Left or lost, the 2-3× (2.5 × the card's value: 24 / 134 / 379 / 763 WP) meets the cap, the gold held as the week resolves (after its quest is banked): in T1 the ledger's purse plus the week's quest gold (13 WP at the first raid, week 12), then the week's quest gold alone (33 / 67 / 160 WP: the walkthroughs spend the gold as it comes, purchases waiting, and the card's 4 weeks let a player spend first). A raid costs 13 / 33 / 67 / 160 WP, every 7 weeks from the third rung (week 9): 1.9 / 4.7 / 9.5 / 22.8 WP a week, 12 / 5 / 3 / 3% of the company's week and 35 / 19 / 18 / 25% of its progress. In T4 an answer wins 70%, but the 2.5 downs' fees past the weekly quest's one make it no better than leaving.
+- Designer: "(1) yes, the warning ist he deadline. no "advance warning" for this. the deadline should be longer, eg, 4 weeks ish. ... (5) 2-3x i i think it should bite." (D-1103 point 486); "cut it. raid level is just based on prestige, which is the "ladder" in our game." (point 485); raids "start once the company holds a set Prestige (about week 10)" (the Events page, point 487).
+- **Reads:** the quests at the tier middles (T1 at Lv 4, the first raid's), R93's E, R100's margin, the T1 weekly ledger's gold, the injury fees (the misc block).
+- **Check:** `R114` (the raid clock opens between weeks 8 and 12: the third rung pays at week 9).
+- **Status:** holds as the paper's reading (a tendency, D-1103 point 84). The level up, the cap and Raided's 8 weeks are section 6 points 14-16.
+
+**R115. A moodlet's Morale, the raids' included: a point is 1% of the Morale to reach the merc's level, rounded, at least 1, fading evenly (R109).** Raided (−10 over 8 weeks) at Lv 4 / 9 / 14 / 19 is −1 every week / −4 → −1 / −8 → −1 / −15 → −2 (in all −8 / −17 / −36 / −70 Morale), its first week 25 / 50 / 73 / 83% of the level's step; a level's step is 44 / 21 / 13 / 12 points (the Events page's "15 points cost about a level" holds at T3). At the walkthrough's margin (0.27 / 3.4 / 1.5 / 0.31) it holds a merc's next level 8 / 1 / 7 / 8 of its 8 weeks; a raid every 7 weeks (R114: raids are left) gives it again before it ends, so while raids run every merc carries about −1 / −2.3 / −5 / −9.7 Morale and stays held in T1, T3 and T4.
+- Designer: "(4) ill guesswork 10 (see how the point -> morale translates though)." (D-1103 point 487); point 444 as R109.
+- **Reads:** `P.morale.forLevel`; the walkthroughs' margins.
+- **Check:** none (outside the table, R109).
+- **Status:** shown for the designer: section 6 point 16.
+
+**R116. Company mood is even and slight; the solo moments lean good and are slighter still.** Mood: 1 in 5 a week, good or bad evenly; a good event gives 2.9 point-weeks a merc (everyone +3 for a week; A Holy Day +5 over 2 weeks to one race, about a third of the company), a bad one 3.2 (The Dread Hum to one gender, about half): −0.03 points a merc-week with no calm, about 0 (as built the calm skips the bad side, so +0.29 from T2, R111). A ±3 swing is 1 / 1 / 3 / 5 Morale at Lv 4 / 9 / 14 / 19: 11 / 3 / 4 / 3% of the level's Morale, 13-28% of its step, for one week. Solo moments: 1 in 3 a week to one merc, evenly among the moments that fit it, so one with kin and an origin faction gets +2 point-weeks a moment, one with an origin faction only +6 (An Old Comrade has no bad twin outside a conflict), kin only 0; spread over the company that is under 0.1 points a merc-week.
+- Designer: "nah this is not that. this is like rimworlds' random aurora etc events. its just a random mood gain/loss. minor 1-1.5 star hotline events" (D-1103 point 494); the solo moments "1 in 3 a week, a merc not again within 6 weeks, ±3 Morale" (point 492).
+- **Reads:** `P.events.mood`, `P.moments`, `P.moodlets.kinds`; the tier middles.
+- **Check:** `R116` (mood's expected points a merc-week with no calm within ±0.1).
+- **Status:** holds (D-1129). One race's third and one gender's half of the company, and Worried's 5 weeks left of a conflict, are Claude's readings.
+
+**R117. A quest danger pays its threat's share: its foes +x is the fight's budget +x (the foes' HP, R95), so its rewards +x keep the pay a budget (R96); Dread Fog's start at a share s of HP is × 1 ÷ s the threat (the edge's state × s, R101), so its rewards +(1 ÷ s − 1), +100% at half HP.**
+- Designer: "all the scary quest mods like blood moon and dread fog should have exta reawrds, actually if you incraese foes, add extra rewards." (D-1103 point 478; the Events page: "by the same share ... the balance pass checks it on paper").
+- **Reads:** `P.events` (`bloodMoon`, `regionFoes`, `dreadFogHp`, `dreadFogRewards`); R95, R96, R101.
+- **Check:** `R117` (each danger's threat on the budget equals its pay); the engine's `makeFoes` scales the HP only (test/quest-places.test.ts).
+- **Status:** holds (D-1129): the engine scaled the HP and the hits (× (1 + x)² the threat: Blood Moon × 1.96 for × 1.4 the pay) and scales the HP only now; Dread Fog's rewards +30% → +100%. For the table's squad a danger's card is still a loss (1 ÷ 1.4, 1 ÷ 1.25 and ½ of it, under edgeMargin), so it costs the week's quest (R111); a stronger company gets the same pay a budget.
+
 ### Notes, not checked
 
 The designer, verbatim (2026-11-22, on the 11-17 lessons): "the rest are kinda meh you can just clean them up etc" (D-1100 point 18). They are notes, not rules, and nothing checks them:
@@ -806,7 +858,7 @@ The designer, verbatim (2026-11-22, on the 11-17 lessons): "the rest are kinda m
 
 `balance-table.mjs --check` flags a tunable in `tools/balance/tunables.mjs` missing from this list. A tunable added in a pass is flagged to the designer. Today's values are the "tunables" block (section 5).
 - **Fixed by the design** (a pass never moves them): `TIER_START` `TIER_PEAK` `TIER_MID` `SQUAD` (its Lv 1 value Claude's, section 6 point 4) `START_BUILDINGS` `STARTERS` `BASIC_NEEDS` `PRESTIGE_BUILDINGS` `MAX_LEVEL`.
-- **The designer's:** `INJURY_FIRST` (the fee ladder's 1★ at 20 gold, D-1112; geometric up to the Lv 21 weekly quest's cap, D-1113) `TRAIT_SHARE` (0.05: ±1 / ±2 points ±5% / ±10% of the next level's Morale, D-1102 point 10) `INCREMENT` (D-1051) `EFF` (2026-11-18; Lv 21 250%, D-1100 point 17) `STEPS` `TOGGLES` `RELICS` `GOLD_LEVELS` (2026-11-18; Lv 21 40%, four levels, Claude's, D-1100 point 17) `TOGGLE_NET` `TOGGLE_SHOWN` (D-1024) `GOLD_LEVEL_PCT` `GOLD_LEVEL_GROWTH` (D-1023) `QUEST` `ITEM_WP` (2026-11-18) `PURCHASES` (2026-11-19) `SIDE_PEG` (2026-11-18) `GOODS_MARKUP` (D-1085) `MANPOWER` (D-1046, D-1070, D-1073) `MANPOWER_LIMIT` (D-1081) `WP_TO_GOLD` (accepted 2026-11-19) `OPENING_OUT` `RAW_VALUE` (D-1046) `RELIC_ANCHORS` (D-1046; the Lv 21 5★ Claude's) `LEVEL_WEEKS` (D-1079) `THRALL_UPKEEP_SHARE` `THRALLS_PER_MASTER` (D-1060) `INN_IR_TOP` (D-1099 point 15) `COIN_SHARE` (D-1100 point 1) `START_WOOD` (D-1100 point 5) `BOX_SHARE` (D-1100 point 14).
+- **The designer's:** `INJURY_FIRST` (the fee ladder's 1★ at 20 gold, D-1112; geometric up to the Lv 21 weekly quest's cap, D-1113) `TRAIT_SHARE` (0.05: ±1 / ±2 points ±5% / ±10% of the next level's Morale, D-1102 point 10) `INCREMENT` (D-1051) `EFF` (2026-11-18; Lv 21 250%, D-1100 point 17) `STEPS` `TOGGLES` `RELICS` `GOLD_LEVELS` (2026-11-18; Lv 21 40%, four levels, Claude's, D-1100 point 17) `TOGGLE_NET` `TOGGLE_SHOWN` (D-1024) `GOLD_LEVEL_PCT` `GOLD_LEVEL_GROWTH` (D-1023) `QUEST` `ITEM_WP` (2026-11-18) `PURCHASES` (2026-11-19) `SIDE_PEG` (2026-11-18) `GOODS_MARKUP` (D-1085) `MANPOWER` (D-1046, D-1070, D-1073) `MANPOWER_LIMIT` (D-1081) `WP_TO_GOLD` (accepted 2026-11-19) `OPENING_OUT` `RAW_VALUE` (D-1046) `RELIC_ANCHORS` (D-1046; the Lv 21 5★ Claude's) `LEVEL_WEEKS` (D-1079) `THRALL_UPKEEP_SHARE` `THRALLS_PER_MASTER` (D-1060) `INN_IR_TOP` (D-1099 point 15) `COIN_SHARE` (D-1100 point 1) `START_WOOD` (D-1100 point 5) `BOX_SHARE` (D-1100 point 14) `ESCAPE_WEEKS` (the escape attempt "1 every 24 weeks, can be less", D-1103 point 487) `DEBT_RAID_WEEKS` (a debtor "on average maybe one raid every 18 weeks", point 487).
 - **Claude's** (open to the designer): `INJURY_CAP_SHARE` (⅔ of a won quest's profit share, accepted by the designer, D-1112) `SOFT_CAP` (the designer's 20) `GRIND` `POINTS_PER_WP` `TOGGLE_MIN` `TILE_STEP_GOLD` (D-1066) `WALK_MEDIUM` `WALK_OFFICE` `WALK_MARKET` `WALK_ORDER` `WALK_MAKERS` (the walkthrough's plan, D-1045, D-1050, D-1055; `WALK_MARKET` E-0383) `MORALE_STAFF` `PRESTIGE_STAFF` (beyond the designer's Lv 16 / 21 splits) `OLD_MORALE_POINTS` (D-1054) `UNMET_ITEMS` `ROOM_RELIC_SHARE` `PRODUCTION_BONUS` (from the designer's "eg 5%/10%") `DRAW_MIN` `SIZE_OVERRIDE` `PROGRESS_SHARE` (a check target only) `BOUGHT` `GOODS_SHARE` `UNLIMITED_COUNT` `OFFERS` `SUPPLY_SPREAD` `RUNG_WEEKS` (from "every few weeks") `HEAL_WEEKS` `WAGE_SHARE` `WORK_XP` `WORK_XP_PER_LEVEL` `SKILL_XP_WORK`.
 
 ## 4. The Core Balancing Table
@@ -1454,6 +1506,79 @@ One Embassy worker at a step's row, the ladder's decay, the value lane's rewards
 | 21 | nightmare 656.9 | 65.7 | 197.1 | 1.61 | 9.79 | 2.36 |
 <!-- balance:factions:end -->
 
+### Events
+
+The director's star scheme, its weeks and WP by tier, the raids, the moodlets' Morale and the quest dangers' pay (R110-R117, D-1129). The calm's three readings are section 6 point 13.
+
+<!-- balance:events:start -->
+| The scheme (R110) | Weight | Gate (week) | How |
+|---|---|---|---|
+| −100% for a week (3★), bad | 1.125 | 20 | 8 x (3/8)² ; gate 10 + 10 x (3 - 2) |
+| −100% for 4 weeks (4½★), bad | 0.258 | 35 | 8 x (3/8)^3.5 ; gate 10 + 10 x (4.5 - 2) |
+| +100% for a week (3★), good | 1.125 | 20 | 8 x (3/8)² ; gate 10 + 10 x (3 - 2) |
+| A rarer free ticket (3★) | 1.313 | Prestige tier 2 (rung week 231) | 3.5 x 3/8 |
+| A rare free ticket (4★) | 0.492 | Prestige tier 3 (rung week 438) | 3.5 x (3/8)² |
+| The escape attempt (3★, R112) | 6.26 | captives held (T2) | 1 in 24 weeks with the spacing: ((1 + 0.3) W0 + 2) / (0.3 x 24 - 1.3); as written 6.26: 1 in 24.0 weeks |
+
+| T1 weeks (no calm) | Bad events a week | Good events a week | Of the bad, 3★ or more (by weight) |
+|---|---|---|---|
+| 6-9 | 0.21 | 0.47 | 0% |
+| 10-14 | 0.22 | 0.47 | 0% |
+| 15-19 | 0.22 | 0.47 | 0% |
+| 20-24 | 0.22 | 0.47 | 4% |
+
+| Tier (its middle row) | One production building (WP a week) | One need's week (WP) | The weekly quest's surplus | Windfall Cart (engine: base WP at the rungs' world) / at the row's Merc WP | Company WP | Progress WP |
+|---|---|---|---|---|---|---|
+| T1 (Lv 3): 3 buildings, 4 needs | 1.20 | 1.90 | 2.91 | 1.50 / 3.07 | 10.3 | 4.1 |
+| T2 (Lv 9): 7 buildings, 6 needs | 7.47 | 11.66 | 17.02 | 3 / 10.05 | 93.8 | 25.2 |
+| T3 (Lv 14): 9 buildings, 6 needs | 18.88 | 32.14 | 41.86 | 6 / 21.60 | 319.5 | 51.9 |
+| T4 (Lv 19): 9 buildings, 6 needs | 47.02 | 71.26 | 126.62 | 16.50 / 44.70 | 839.5 | 91.9 |
+
+| Tier | The calm | Share of calm weeks | Bad a week | Good a week | Bad WP | Good WP | **Net WP a week** | Of the company's week | Of the progress | 3★+ bad / good a week |
+|---|---|---|---|---|---|---|---|---|---|---|
+| T1 | the calm as built (an injury is a hard week) | 59% | 0.10 | 0.50 | -0.07 | 0.56 | **0.49** | 4.8% | 11.9% | 0.001 / 0.005 |
+| T1 | the calm on a lost quest or debt only | 5% | 0.21 | 0.47 | -0.15 | 0.53 | **0.39** | 3.8% | 9.3% | 0.002 / 0.005 |
+| T1 | no calm | 0% | 0.22 | 0.47 | -0.16 | 0.53 | **0.38** | 3.7% | 9.1% | 0.002 / 0.005 |
+| T2 | the calm as built (an injury is a hard week) | 100% | 0 | 0.52 | 0 | 2.30 | **2.30** | 2.5% | 9.1% | 0 / 0.020 |
+| T2 | the calm on a lost quest or debt only | 20% | 0.18 | 0.48 | -0.83 | 2.11 | **1.28** | 1.4% | 5.1% | 0.042 / 0.018 |
+| T2 | no calm | 0% | 0.22 | 0.47 | -0.99 | 2.07 | **1.08** | 1.2% | 4.3% | 0.051 / 0.018 |
+| T3 | the calm as built (an injury is a hard week) | 100% | 0 | 0.52 | 0 | 5.50 | **5.50** | 1.7% | 10.6% | 0 / 0.033 |
+| T3 | the calm on a lost quest or debt only | 30% | 0.17 | 0.48 | -2.01 | 5.09 | **3.07** | 1.0% | 5.9% | 0.038 / 0.031 |
+| T3 | no calm | 0% | 0.22 | 0.47 | -2.69 | 4.95 | **2.26** | 0.7% | 4.4% | 0.051 / 0.030 |
+| T4 | the calm as built (an injury is a hard week) | 100% | 0 | 0.52 | 0 | 12.09 | **12.09** | 1.4% | 13.2% | 0 / 0.048 |
+| T4 | the calm on a lost quest or debt only | 40% | 0.15 | 0.49 | -4.36 | 11.30 | **6.94** | 0.8% | 7.5% | 0.033 / 0.045 |
+| T4 | no calm | 0% | 0.22 | 0.47 | -6.63 | 10.89 | **4.26** | 0.5% | 4.6% | 0.051 / 0.044 |
+
+| Raids (R114) | Card (top open, a level up) | Its value V (WP) | 2.5 V | Gold held at the deadline + the week's quest gold | Threat x rho / the table's power | Won by the table | Leave / answer (WP vs a week with no raid) | Cost a raid, the better way | A week (every 7) | Of the company / progress |
+|---|---|---|---|---|---|---|---|---|---|---|
+| T1 (Lv 4) | easy | 9.5 | 23.7 | 13.0 | 1.45 / 0.69 | 0% | -13.0 / -16.2 | 13.0 (leave) | 1.85 | 11.8% / 34.7% |
+| T2 (Lv 9) | medium | 53.4 | 133.6 | 33.2 | 1.24 / 0.81 | 0% | -33.2 / -67.6 | 33.2 (leave) | 4.75 | 5.1% / 18.9% |
+| T3 (Lv 14) | hard | 151.7 | 379.2 | 66.5 | 1.18 / 0.85 | 0% | -66.5 / -190.4 | 66.5 (leave) | 9.50 | 3.0% / 18.3% |
+| T4 (Lv 19) | hard | 305.2 | 763.0 | 159.8 | 1.14 / 0.88 | 70% | -159.8 / -170.0 | 159.8 (leave) | 22.83 | 2.7% / 24.8% |
+
+| Raided (−10 points over 8 weeks, R115) at Lv | Morale a week, the 8 weeks | Total | The level's Morale / its step | First week of the step | Points a level's step | The walkthrough's margin | Weeks it holds a merc |
+|---|---|---|---|---|---|---|---|
+| 4 | -1 -1 -1 -1 -1 -1 -1 -1 | -8 | 9 / 4 | 25% | 44.4 | 0.27 | 8 |
+| 9 | -4 -3 -3 -2 -2 -1 -1 -1 | -17 | 38 / 8 | 50% | 21.1 | 3.40 | 1 |
+| 14 | -8 -7 -6 -5 -4 -3 -2 -1 | -36 | 84 / 11 | 73% | 13.1 | 1.50 | 7 |
+| 19 | -15 -13 -12 -10 -8 -6 -4 -2 | -70 | 154 / 18 | 83% | 11.7 | 0.31 | 8 |
+
+| A swing at Lv (R116) | ±3 points (Morale) | ±5 points | Of the level's Morale (±3) | Of its step (±3) |
+|---|---|---|---|---|
+| 4 | 1 | 1 | 11% | 25% |
+| 9 | 1 | 2 | 3% | 13% |
+| 14 | 3 | 4 | 4% | 27% |
+| 19 | 5 | 8 | 3% | 28% |
+
+Company mood: 20% a week, a good event 2.88 point-weeks a merc and a bad one -3.19 (one race 0.33 of the company, one gender 0.50): -0.03 points a merc-week with no calm, 0.29 with every week calm. Solo moments (1 in 3 a week, one merc), the point-weeks one gives by whom it fits: kin and an origin faction 2, kin only 0, an origin faction only 6, an origin faction at war, with kin -2.25 (Worried 5 weeks).
+
+| Quest danger (R117) | Threat (R101: HP x damage on R95's budget) | Pay |
+|---|---|---|
+| Blood Moon | x 1.40 | x 1.40 |
+| a regional danger | x 1.25 | x 1.25 |
+| Dread Fog | x 2 | x 2 |
+<!-- balance:events:end -->
+
 ### Other numbers
 
 Wages, tiles, training, an injury's treatment and the minor numbers.
@@ -1541,7 +1666,7 @@ Wages, tiles, training, an injury's treatment and the minor numbers.
 | `THRALL_UPKEEP_SHARE` | 0.75 |
 | `TILE_STEP_GOLD` | 1 |
 | `INJURY_FIRST` | 20 |
-| `INJURY_CAP_SHARE` | 0.6666666666666666 |
+| `INJURY_CAP_SHARE` | 0.666 |
 | `WAGE_SHARE` | 0.1 |
 | `LEVEL_WEEKS` | {1:1, 2:2, 3:4} |
 | `WORK_XP` | 15 |
@@ -1550,6 +1675,8 @@ Wages, tiles, training, an injury's treatment and the minor numbers.
 | `START_BUILDINGS` | [Dormitory, Work Yard, War Room] |
 | `STARTERS` | 3 |
 | `START_WOOD` | 10 |
+| `ESCAPE_WEEKS` | 24 |
+| `DEBT_RAID_WEEKS` | 18 |
 <!-- balance:tunables:end -->
 
 ### In the code today
@@ -1582,5 +1709,11 @@ Only what no ruling settles yet (E-0383's fix pass):
 10. **The moodlets' "at least 1" at T1** (R109, D-1128): below Lv 8 the everyday ±2 points is ±1 Morale, 6-100% of a T1 level's Morale, and the walkthrough's merc clears its next level by 0.3-0.9: a rival along holds a T1 merc a level. Keep it (flavour that bites early), drop the floor below Lv 8 (plain rounding: the ±2 is 0 there, but your Lv 10 example's 0.46 would round to 0 too), or keep the floor only for the big moodlets?
 11. **The Embassy has no toggles** (R106, D-1128): so one worker at Lv 11 / 16 / 21 makes 7.5 / 12.75 / 23.65 WP, not the row's 9 / 18.7 / 38.5, and the steps were re-derived to it (smaller value rewards: 60 / 102 / 189 WP). Or give the Embassy toggles like a workshop, and the old numbers hold.
 12. **Couples come slower than the page's pace** (D-1123's observation, D-1128's paper): Good friend (40) takes chemistry about +3 or more and an interaction most weeks, which only the core squad's 3 pairs get, so a company holds about 0.6 Good-friend pairs and, with the orientation match about half the time, about 0.3 couples in the long run, against the page's 1 couple in 10 mercs by week 40. Friendships are on pace or ahead (5 in 8 mercs at week 80 on seed 3, about 8 in a company of 10 at the same rate per pair, against 4-6 by week 40); the notices (one every 2.6 weeks) are the Events page's "one every 2-3 weeks". Claude's romance numbers (from Good friend, 10% a good interaction) are the levers; not moved.
+13. **The calm and the injuries** (R111, D-1129): D-0406's calm skips the bad roll the week after a lost quest, an injury or debt; since R95 and R100 step 5 a balanced quest costs about one down, so from T2 every week is calm and the director deals no bad event at all (the escape and the bad mood events included), and T1 skips 59% of weeks. Keep it (the director turns all good from T2: +2.3 / +5.5 / +12.1 WP a week), or calm only after a lost quest or debt (bad events 0.18 / 0.17 / 0.15 a week at T2-T4, still fewer as the weekly quest's unwinnable share grows)?
+14. **A raid a level above** (R114): × 1.45 / 1.24 / 1.18 / 1.14 the threat at T1-T4 (a level is a bigger step low down), so the table's squad wins none before T4 and leaves them all: raids are a tax unless the company is over the table. Keep, or a fixed threat (for instance × 1 ÷ edgeMargin, +18%: won at the bare edge by the table's squad at every tier)?
+15. **The raid's bite is the gold held** (R114; D-1127's "never into debt", Claude's): on paper the 2-3× meets the cap at every tier, taking 55 / 25 / 18 / 21% of what it came for; with the 4-week card a player spends first, so in T2-T4 a raid takes the week's quest gold (0.4-0.6 × the card's pay), and in T1 the whole purse every 7 weeks from week 12 (about a third of T1's progress). Keep, or let it take more (goods, or into debt)?
+16. **Raided against the raid clock** (R115): its 8 weeks (Claude's) outlast a raid every 6-8 weeks, so a company that leaves its raids is Raided for good: in T1 a standing −1 Morale, which at the walkthrough's margin (0.27 at Lv 4, 0.75 at Lv 6) holds every merc's next level like a gloomy trait (section 6 point 10's floor), and in T3 and T4 the same (−5 and −9.7 on average against margins of 1.5 and 0.3). Shorter than the clock's shortest gap (6 weeks), or keep?
+17. **"Mostly scary" late** (D-1126's open question 1; R110, R111): the scheme's gates are all in weeks 10-35 and its weights symmetric by star, so from week 35 the pool never changes: good events outnumber the bad 2 : 1 at every tier and a 3★ or bigger bad one comes about once in 20 weeks (mostly the escape). No existing formula ramps it; a week or tier ramp (the scariness curve by tier, the good roll's chance falling, or the good side a step under the bad per star as D-1126 had) is a design call.
+18. **The Windfall Cart** (R111): the engine pays 1-2 × the base WP at the rungs' world level (no Effectiveness, the raw world: Lv 3 at T2's middle), 1.5 / 3 / 6 / 16.5 WP at the tier middles against 1.5 × the row's Merc WP 3.1 / 10 / 22 / 45: a third to a half of "one or two mercs' WP". Read the row's Merc WP at the board's world level instead?
 
 Settled 2026-11-22: the War Room's Medium quests upgrade at tier 2 (E-0383, following D-1100 point 26); production counts the Morale staff at the Effectiveness they work at (real output, Claude's: a derivation); a Material made outside loot is worth the easy quest's loot part (1 − 70%, derived); the Prestige a purchase holds reads the tier peaks (D-1100 point 16); Lv 21 is 250% (D-1100 point 17); target completeness is a guideline (R36, D-1100 point 20); tier-3 goods wait for T2 (R84, D-1100 point 21); the in-tier dip in the progress share is fine (R48, D-1100 point 22); the table never buys goods with the squad's gold (D-1100 point 23); the 1★ Random and Specific Skill XP items at half (D-1100 point 25); easy through T1 (R44, R85, D-1100 point 26); Gold is a rarity tier of its own (R56, R61, D-1100 point 28; points 24 and 27 superseded); nightmare's Skill XP at 4★ (R66, D-1100 point 29); the old Unknown worth retired (dead code, E-0383). Squads of three in T2 (D-1104's audit, the old point 4): answered by D-1105, the squad by difficulty: easy 2, medium, hard and nightmare always 3, the third slot opens when a medium+ card is picked, the War Room's Squads of three upgrade removed (R9).

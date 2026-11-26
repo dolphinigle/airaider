@@ -191,8 +191,8 @@ export const squadPower = (s: GameState, ids: readonly string[]): number => ids.
  * The foes of one fight node (E-0387, R100): its line as dealt with the card (fight/foes.ts dealLine, kept on the node), named: each non-boss
  * foe in line order takes the quest's next foe name (the card call's, else its type's singular + archetype), an elite's with "Elite", the
  * boss the card's boss name; a name twice in one fight is numbered. A node with no line (a hand-built test quest) deals one now on a rng seeded
- * from the quest and the node, so the estimate and the fight see the same line. D-0406: Quest Danger / Boon scale HP and hits (foeMult) and
- * add copies of the line's first plain foe (foeExtra). The counter mods sit outside the budget (R99): nothing here reads them.
+ * from the quest and the node, so the estimate and the fight see the same line. D-0406: a quest condition scales the foes (foeMult: their
+ * HP, the fight's budget, D-1129) and adds copies of the line's first plain foe (foeExtra). The counter mods sit outside the budget (R99): nothing here reads them.
  */
 export function makeFoes(q: Quest, node: number, _rng?: RngState): Foe[] {
   const n = q.nodes[node];
@@ -208,11 +208,13 @@ export function makeFoes(q: Quest, node: number, _rng?: RngState): Foe[] {
   const all = [...named, ...Array.from({ length: plain ? extra : 0 }, (_, i) => ({ ...plain!, id: `f${node}-x${i}` }))];
   // D-1114 (E-0398 page section 2): a boon hazard's extra budget on this fight is its foes' HP × (1 + extra): the same damage a second, so
   // the fight lasts and deals (1 + extra) × as much (R100 step 4)
-  const k = q.foeMult ?? 1, kh = k * (1 + (n.extra ?? 0));
+  // D-1129 (balance.md R117): a quest condition's foes +x (foeMult) is the same: the fight's budget +x, its foes' HP (R95's budget), the hits
+  // unchanged, so its rewards +x keep the pay a budget (R96); it scaled the hits too (x (1 + x)² the threat, R101, for x (1 + x) the pay)
+  const kh = (q.foeMult ?? 1) * (1 + (n.extra ?? 0));
   return all.map(f => {
     const same = all.filter(x => x.name === f.name).length, nth = all.filter(x => x.name === f.name).indexOf(f) + 1;
     const hp = kh === 1 ? f.hp : Math.max(1, Math.round(f.hp * kh));
-    return { ...f, name: same > 1 ? `${f.name} ${nth}` : f.name, hp, maxHp: hp, hit: k === 1 ? f.hit : Math.max(1, Math.round(f.hit * k)) };
+    return { ...f, name: same > 1 ? `${f.name} ${nth}` : f.name, hp, maxHp: hp };
   });
 }
 /** A hand-built fight node's line, dealt on a rng seeded from the quest id and node (never s.rng). */

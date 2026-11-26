@@ -173,4 +173,8 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // D-1100 point 5, the designer: "wood is particularly important because it gates buildings, so you have to have a decent supply at first. i
   // suggest starting with 10 wood as starting point.": the starting wood is the larger of this and the derived lowest point (R26)
   START_WOOD: 10,
+  // ---- the events (D-1129, balance.md R112, R113): the designer's paces, verbatim in D-1103 point 487: "(3) 1 every 24 weeks, can be less
+  // -- it should "share" pool with the other events." (the escape attempt) and "on average maybe one raid every 18 weeks" (a faction in debt)
+  ESCAPE_WEEKS: 24,
+  DEBT_RAID_WEEKS: 18,
 };

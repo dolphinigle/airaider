@@ -142,19 +142,23 @@ export const P = {
     // D-0406 weights per type (scarier is rarer): the roll picks a type by these, then a target by fit. D-1126 (point 478): Foul Weather's
     // 3 goes to the regional dangers and the Quest Boon's 3 to the regional boons; the free Unknown's 1.5 joins the free recruit's 2 as the
     // three free tickets' 3.5 (recruit, Material, captive, picked by fit); the Merchant's and Caravan's Market-good 4 is cut with them,
-    // Refugees taking the Caravan's half (2). The new shapes go one step scarier each at the strong step's 3/8 (8 -> 3): -100% 3 x 3/8,
-    // the 4½★ catastrophe a step more; the good +100% and the rarer tickets one step under their plain ones ("occasional good ones")
+    // Refugees taking the Caravan's half (2). D-1129 (balance.md R110, the "events" block): the new shapes on D-0406's own star scheme, a
+    // type's weight x 3/8 a star (1★ 8 -> 2★ 3) from its family's plain row: -100% (3★) and +100% (3★) 8 x (3/8)² = 1.125, the 4½★
+    // catastrophe 8 x (3/8)^3.5 = 0.258, the rarer tickets 3.5 x 3/8 (3★) and 3.5 x (3/8)² (4★); was the good +100% one step under (0.42)
+    // and the catastrophe one step past the -100% (0.42), D-1126's placeholders
     weights: {
-      // D-1127 (point 487, the escape "from the director's pool ... about once in 24 weeks or rarer"): its weight so the bad roll deals it
-      // at 1 in 24 weeks with every bad type in the pool: 0.3 x w / (28.045 + 2 none + w) = 1/24, w = 4.85 (from perRollChance.bad, the
-      // weights above and noneWeight; the bad roll's spacing and the calm make it rarer, "or rarer"). moodBad and moodGood: the mood roll's
-      // one type each (its own roll, no "none": their weight is never weighed against another)
-      bad: { outputMild: 8, needDrain: 6, marketBad: 4, outputStrong: 3, regionBad: 3, bloodMoon: 1.5, dreadFog: 1, outputHuge: 1.125, outputDisaster: 0.42, escape: 4.85, moodBad: 1 },
-      good: { outputMild: 8, needFree: 6, outputStrong: 3, regionBoon: 3, freeGoods: 3, freeTicket: 3.5, refugees: 2, freeTicketRare: 1.3, freeTicketTop: 0.49, outputHuge: 0.42, moodGood: 1 },
-    } as Record<'bad' | 'good', Record<string, number>>, // D-1126: Claude's placeholders, no formula (the 3/8 step is the existing mild-to-strong ratio)
-    // D-0406: heavier events come later (default: from the first deal); D-1126: -100% from week 15 and the 4½★ catastrophe from 20, Blood
-    // Moon's and Dread Fog's gates (Claude's placeholders: the existing gates' 10 / 15 / 20 steps)
-    minWeek: { bad: { outputStrong: 10, bloodMoon: 15, dreadFog: 20, outputHuge: 15, outputDisaster: 20 }, good: { outputStrong: 10, outputHuge: 15 } } as Record<'bad' | 'good', Record<string, number>>,
+      // D-1129 (balance.md R112; point 487, the escape "1 every 24 weeks, can be less" from the director's pool): the bad roll deals an event
+      // on an eligible week at q = 0.3 W / (W + 2) and its 2-week spacing makes the next week ineligible, so the escape comes at
+      // 0.3 w / (1.3 (W0 + w) + 2) a week (W0 the other bad types, Market Closed out of its halt weeks): 1 in 24 at w = 6.26. The calm and its
+      // own 4-week target rule make it rarer ("can be less"). Was 4.85 (D-1127: the spacing left out, 1 in 30 with it). moodBad and moodGood:
+      // the mood roll's one type each (its own roll, no "none": their weight is never weighed against another)
+      bad: { outputMild: 8, needDrain: 6, marketBad: 4, outputStrong: 3, regionBad: 3, bloodMoon: 1.5, dreadFog: 1, outputHuge: 1.125, outputDisaster: 0.258, escape: 6.26, moodBad: 1 },
+      good: { outputMild: 8, needFree: 6, outputStrong: 3, regionBoon: 3, freeGoods: 3, freeTicket: 3.5, refugees: 2, freeTicketRare: 1.313, freeTicketTop: 0.492, outputHuge: 1.125, moodGood: 1 },
+    } as Record<'bad' | 'good', Record<string, number>>, // D-0406's weights; D-1129: the new shapes and the escape derived (above)
+    // D-0406: heavier events come later (default: from the first deal). D-1129 (R110): a gate 10 weeks a star from the two gates with a star
+    // (the 2★ strong output at week 10, the 2½★ Blood Moon at 15): -100% and +100% (3★) from week 20, the 4½★ catastrophe from 35 (was 15,
+    // 20, 15: D-1126's placeholders). Dread Fog's 20 is D-0406's own (its 2★ star, D-1126's, sits off the line)
+    minWeek: { bad: { outputStrong: 10, bloodMoon: 15, dreadFog: 20, outputHuge: 20, outputDisaster: 35 }, good: { outputStrong: 10, outputHuge: 20 } } as Record<'bad' | 'good', Record<string, number>>,
     scariness: { outputMild: 0, needDrain: 0, marketBad: 0, regionBad: 0, outputStrong: 1, bloodMoon: 2, dreadFog: 2, outputHuge: 2, outputDisaster: 3 } as Record<string, number>, // sketch: a bad type's scariness tier
     scarinessWeightCurve: [1, 1, 1, 1], // sketch: a bad type's weight factor by scariness tier (the balancer's "how scary" knob)
     // magnitudes (D-0406 families; D-1103 point 478)
@@ -163,9 +167,12 @@ export const P = {
     huge: 1,                 // D-1103 point 478: −100% and +100% (3★); the 4½★ catastrophe −100% ...
     disasterWeeks: 4,        //   ... for 4 weeks (point 478)
     drainMult: 2,            // Need Drain: the need's baskets draw ×2
-    bloodMoon: 0.4,          // Blood Moon: foes +40%, rewards +40% (point 478: its extra foe cut; a danger that strengthens foes raises the rewards by the same share)
+    // Blood Moon: foes +40%, rewards +40% (point 478: its extra foe cut; a danger that strengthens foes raises the rewards by the same share).
+    // D-1129 (balance.md R117): a condition's "foes +x" is the fight's budget +x, its foes' HP (R95), the hits unchanged (fight/index.ts makeFoes),
+    // so the rewards +x keep the pay a budget (R96); HP and hits both made it x (1 + x)² the threat (R101) for x (1 + x) the pay
+    bloodMoon: 0.4,
     dreadFogHp: 0.5,         // Dread Fog: the squad starts a quest at this share of its HP ...
-    dreadFogRewards: 0.3,    //   ... rewards +30% (the Event list, point 478)
+    dreadFogRewards: 1,      //   ... rewards +(1 / dreadFogHp - 1) = +100% (D-1129, balance.md R117: half HP is x 2 the threat, R101's HP x damage, so x 2 the pay keeps the share a budget, point 478); was 0.3
     regionFoes: 0.25,        // D-1126 (the Event list): a regional danger, foes +25%, rewards +25% on its region's quests (Foul Weather's 25%)
     regionGold: 0.25,        // D-1126 (the Event list): a regional boon, gold +25% on its region's quests (Favourable Omens' 25%)
     windfallMercs: [1, 2],   // D-1103 point 478: the Windfall Cart's goods are worth "about one or two mercs' WP a week" (a merc's WP at the world level, quest/board questWp), rolled
@@ -192,7 +199,10 @@ export const P = {
     raidWeeks: 4,            // point 486: a raid's card is due in about 4 weeks (it stands this many weeks, its first one counted)
     raidLevelUp: 1,          // point 486: a raid sits a level above the world, at the board's top open difficulty (the nightmare aside)
     raidTake: [2, 3],        // point 486: left or lost, the raiders take 2-3x the raid's pay in gold (rolled), never units or buildings
-    debtChance: 1 / 18,      // point 487: a faction at or below -10 raids about once in 18 weeks: a 1-in-18 chance a week, none while its card is up
+    // point 487 ("on average maybe one raid every 18 weeks"): a faction at or below -10 rolls this chance a week, none while its own card
+    // stands; left to its deadline the card blocks raidWeeks - 1 weeks, so the mean gap is 1 / p + 3 = 18 at p = 1 / 15 (D-1129, balance.md
+    // R113; was 1 / 18, a debtor every 21 weeks)
+    debtChance: 1 / 15,
     escapeWeeks: 3,          // point 487: the escape attempt's card is due in 2-3 weeks (Claude's pick 3)
     // the escape's weight is P.events.weights.bad.escape (the director's pool, point 487)
   },

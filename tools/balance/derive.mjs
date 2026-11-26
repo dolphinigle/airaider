@@ -1106,6 +1106,170 @@ function deriveOnce(C) {
       return { L, d, budget: q.budget, quest: B.bonus.quest * q.budget, weird: B.bonus.weird * q.budget, request: B.bonus.request * S, perWeek, freeUpkeep: FREE * embWp(L) }; });
     D.factions = { ladder: F.ladder, embWp: [6, 11, 16, 21].map(L => ({ L, base: BASE(L), eff: row(L).mEff, wp: embWp(L), merc: P(L), held: embWp(L) / P(L) })), value, free, decay, workers, pull: value.map(v => v.wp * F.valueWeeks), atRow, wMean, free0: FREE }; }
 
+  // ---------------------------------------------------------- 13c. events (D-1126, D-1127; docs/design/events.artifact.html; D-1129)
+  // Pen and paper on the engine's own director (events/director.ts) and its rows (C.events): the pools' weights and gates (P.events), the
+  // pacing (two rolls a week with a none weight, the bad roll's 2-week spacing, the calm, the forced good on the third quiet week), the
+  // threats' clocks (P.threats), the moments (P.moments) and the moodlets (P.moodlets). Events sit outside the table (R83: an event's goods
+  // are no consumption); this block says what they cost or give a tier's week, read at the tier's middle row (principle 12).
+  { const E = C.P.events, TH = C.P.threats, MO = C.P.moments, MK = C.P.moodlets.kinds, PS = C.P.moodlets.pointShare, EV = C.events ?? [], FO = C.P.foes;
+    const fl = D.morale.forLevel, lvlAt = w => { let L = 1; for (let i = 1; i < T.MAX_LEVEL; i++) if (D.reach[i] <= w + 1e-9) L = i + 1; return L; };
+    const starOf = (k, good) => Math.max(0, ...EV.filter(e => e.key === k && e.good === good).map(e => e.star));
+    // R110 (1) the director's star scheme, D-0406's own numbers on the Event list's stars: a type's weight x STEP a star (1★ 8 -> 2★ 3: 3/8),
+    // a family anchored at its plain row (production at 1★ 8, the free tickets at 2★ 3.5); a type's gate +GATE weeks a star from the two gates
+    // with a star (the 2★ strong output at week 10, the 2½★ Blood Moon at 15: 10 weeks a star). Dread Fog's 20 is D-0406's own, off its 2★
+    const W0 = E.weights, STEP = W0.bad.outputStrong / W0.bad.outputMild, s2 = starOf('outputStrong', false), s25 = starOf('bloodMoon', false);
+    const GATE = (E.minWeek.bad.bloodMoon - E.minWeek.bad.outputStrong) / (s25 - s2), gateAt = st => E.minWeek.bad.outputStrong + GATE * (st - s2);
+    const wAt = (base, from, st) => Math.round(base * STEP ** (st - from) * 1000) / 1000;
+    const scheme = {
+      bad: { outputHuge: wAt(W0.bad.outputMild, 1, starOf('outputHuge', false)), outputDisaster: wAt(W0.bad.outputMild, 1, starOf('outputDisaster', false)) },
+      good: { outputHuge: wAt(W0.good.outputMild, 1, starOf('outputHuge', true)), freeTicketRare: wAt(W0.good.freeTicket, starOf('freeTicket', true), starOf('freeTicketRare', true)), freeTicketTop: wAt(W0.good.freeTicket, starOf('freeTicket', true), starOf('freeTicketTop', true)) },
+      gate: { bad: { outputHuge: gateAt(starOf('outputHuge', false)), outputDisaster: gateAt(starOf('outputDisaster', false)) }, good: { outputHuge: gateAt(starOf('outputHuge', true)) } },
+    };
+    // R112: the escape attempt "1 every 24 weeks, can be less", sharing the bad pool (D-1103 point 487): the bad roll deals an event on an eligible
+    // week with q = c W / (W + n) (c its chance, W the pool's weights, n the none weight); the 2-week spacing makes a bad week's next one
+    // ineligible, so bad events come at q / (1 + q) a week and the escape at that x w / W: c w / ((1 + c) W + n), W = W0 + w. Solved for
+    // 1 in ESCAPE_WEEKS: w = ((1 + c) W0 + n) / (c ESCAPE_WEEKS - (1 + c)). The calm and the escape's own 4-week target rule only make it rarer
+    // ("can be less"). D-1127's 4.85 left the spacing out (0.3 w / (W0 + n + w) = 1/24). W0 counts Market Closed at its share of the year
+    // outside the halt weeks (it never lands in one, D-1126)
+    const ESCAPE_WEEKS = T.ESCAPE_WEEKS, c = E.perRollChance.bad, n = E.noneWeight;
+    const halt = C.P.calendar.seasons.filter(x => x.halt).reduce((a, x) => a + x.weeks, 0) / C.P.calendar.yearWeeks;
+    const badW = { ...W0.bad, ...scheme.bad }, W0b = sum(Object.entries(badW).filter(([k]) => k !== 'escape' && k !== 'moodBad').map(([k, w]) => (k === 'marketBad' ? w * (1 - halt) : w)));
+    const escapeW = Math.round((((1 + c) * W0b + n) / (c * ESCAPE_WEEKS - (1 + c))) * 100) / 100;
+    badW.escape = escapeW;
+    const goodW = { ...W0.good, ...scheme.good }, gateW = { bad: { ...E.minWeek.bad, ...scheme.gate.bad }, good: { ...E.minWeek.good, ...scheme.gate.good } };
+    // R113: a faction in debt raids "on average maybe one raid every 18 weeks" (point 487): a chance p a week, none while its own card stands
+    // (P.threats.raidWeeks, the week dealt counted), so the mean gap is 1 / p + (raidWeeks - 1) for a card left to its deadline: p = 1 / (18 - 3)
+    const DEBT_WEEKS = T.DEBT_RAID_WEEKS, debtChance = 1 / (DEBT_WEEKS - (TH.raidWeeks - 1));
+    // the pools a week: the types past their gates, the escape once captives are held (the Prison's tier), the rarer tickets at their Prestige
+    // tier (the world level from the rungs paid: P.quest worldBase + worldPerRung x rungs), Market Closed never in a halt week (3 of 12)
+    const rungFor = tier => { for (let r = 0; r < 2000; r++) if (Math.round(C.P.quest.worldBase + C.P.quest.worldPerRung * r) >= T.TIER_START[tier - 1]) return r; return 2000; };
+    const tierWeek = t => (rungFor(t) ? D.prestige.rungPay[rungFor(t) - 1] ?? Infinity : 0);
+    const pool = (week, good) => { const W = good ? goodW : badW, G = good ? gateW.good : gateW.bad, out = {};
+      for (const [k, w] of Object.entries(W)) { if (k === 'moodBad' || k === 'moodGood' || week < (G[k] ?? 0)) continue;
+        if (k === 'escape' && tierOf(lvlAt(week)) < (BT.Prison ?? 2)) continue;
+        const tk = EV.find(e => e.key === k && e.tier)?.tier; if (tk && week < tierWeek(tk)) continue;
+        out[k] = k === 'marketBad' ? w * (1 - halt) : w; }
+      return out; };
+    // the director's weeks as a chain (exact, not a run): the weeks since the last bad event (1 or 2+: the spacing) and since the last event
+    // (1, 2 or 3+: the forced good); each week the bad roll fires on an eligible, calm-free week with qb, the good roll with qg, and a week
+    // with none after two quiet ones forces a good event. h: the share of calm weeks (a hard week before it)
+    const chain = (qb, qg, h) => { let pi = new Array(6).fill(1 / 6); const idx = (a, b) => (a - 1) * 3 + (b - 1); let bad = 0, good = 0;
+      for (let it = 0; it < 400; it++) { const nx = new Array(6).fill(0); bad = 0; good = 0;
+        for (let a = 1; a <= 2; a++) for (let b = 1; b <= 3; b++) { const p = pi[idx(a, b)]; if (!p) continue; const pb = a >= 2 ? (1 - h) * qb : 0;
+          for (const [isB, pB] of [[1, pb], [0, 1 - pb]]) for (const [isG, pG] of [[1, qg], [0, 1 - qg]]) { const w = p * pB * pG; if (!w) continue;
+            const forced = !isB && !isG && b >= 3, any = isB || isG || forced; bad += isB * w; good += (isG || forced ? 1 : 0) * w;
+            nx[idx(isB ? 1 : 2, any ? 1 : Math.min(3, b + 1))] += w; } }
+        pi = nx; }
+      return { bad, good }; };
+    const q = (W, chance) => { const w = sum(Object.values(W)); return chance * w / (w + n); };
+    // the calm (D-0406: "the week after a lost quest, an injury or debt skips the bad slot"; isHardWeek) on paper: R95 / R100 step 5 price the
+    // balanced quest at about one down (edgeMargin 0.85: a squad needs x 1.77-1.87 the table to lose none), so every week from medium on is
+    // hard; easy's one fight with its leeway u (R95: the front merc takes 1.5 u² of its HP at the edge, x edgeMargin) falls for u past
+    // sqrt(1 / (1.5 edgeMargin)). hLoss reads the calm on a lost quest or debt only (the unwinnable share): the open question
+    const [u0, u1] = FO.leeway ?? [0.8, 1], uStar = Math.sqrt(1 / (1.5 * FO.edgeMargin)), pDownEasy = Math.max(0, Math.min(1, (u1 - uStar) / (u1 - u0)));
+    const weeklyD = t => Object.keys(T.QUEST)[t - 1];
+    const hBuilt = t => (t === 1 ? 1 - T.QUEST.easy.odds * (1 - pDownEasy) : 1), hLoss = t => 1 - T.QUEST[weeklyD(t)].odds;
+    const span = t => [t === 1 ? E.rollsFrom : Math.ceil(D.reach[T.TIER_START[t - 1] - 1]), t === 4 ? Math.ceil(D.reach[T.MAX_LEVEL - 1]) : Math.ceil(D.reach[T.TIER_START[t] - 1]) - 1];
+    const rates = (t, h) => { const [w0, w1] = span(t), acc = { bad: 0, good: 0, byBad: {}, byGood: {}, weeks: w1 - w0 + 1 }, cache = new Map();
+      for (let wk = w0; wk <= w1; wk++) { const pb = pool(wk, false), pg = pool(wk, true), key = JSON.stringify([pb, pg]);
+        if (!cache.has(key)) cache.set(key, chain(q(pb, c), q(pg, E.perRollChance.good), h)); const r = cache.get(key), Wb = sum(Object.values(pb)), Wg = sum(Object.values(pg));
+        acc.bad += r.bad; acc.good += r.good;
+        for (const [k, w] of Object.entries(pb)) acc.byBad[k] = (acc.byBad[k] ?? 0) + (r.bad * w) / Wb;
+        for (const [k, w] of Object.entries(pg)) acc.byGood[k] = (acc.byGood[k] ?? 0) + (r.good * w) / Wg; }
+      const N = acc.weeks; acc.bad /= N; acc.good /= N; for (const o of [acc.byBad, acc.byGood]) for (const k of Object.keys(o)) o[k] /= N;
+      return acc; };
+    // T1's stages: the pool as its gates open (weeks 6-9, 10-14, 15-19, 20 to Lv 7)
+    const stages = [[E.rollsFrom, 9], [10, 14], [15, 19], [20, span(1)[1]]].map(([a, b]) => { const pb = pool(a, false), pg = pool(a, true), r = chain(q(pb, c), q(pg, E.perRollChance.good), 0);
+      return { from: a, to: b, bad: r.bad, good: r.good, scary: sum(Object.entries(pb).filter(([k]) => starOf(k, false) >= 3).map(([, w]) => w)) / sum(Object.values(pb)) }; });
+
+    // R111 what an event does to a week, in WP, at the tier's middle row. A production event bends one built, staffed production building (its
+    // target by fit): the row's producers' WP over the buildings the tier stands (T1 the walkthrough's makers at Lv 3, then the places R10 buys by
+    // the tier's peak, a whole worker or more); a need event one serving need's week (the row's Morale goods over the needs drawn: T1 the
+    // walkthrough's, then the six); Market Closed nothing (forecast a week ahead: the stall's buys come a week early); a quest danger the week's
+    // quest surplus (the table's squad below edgeMargin of the danger's card skips it and works at home, R1) or its extra pay; a regional
+    // one only when no card of the weekly difficulty lies outside its region (one region of six a card); Windfall Cart 1-2 x a merc's base WP
+    // at the rungs' world level (the engine's: no Effectiveness, the raw world); a free ticket its loot value (P.loot.ticketValue; a Material
+    // also its outside value, R76) at the hardest open difficulty's odds (+1 / +2 for the rarer ones), Refugees 2-3 at easy's
+    const ticketV = star => C.P.loot.ticketValue.base + C.P.loot.ticketValue.perStar * (star - 1);
+    const meanStar = d => { const row = C.loot.rows.find(r => r.row === 'recruit'), cells = Object.keys(row.cells).map(Number).sort((a, b) => a - b), o = C.loot.odds[d];
+      return sum(o.map((p, tier) => { const cc = tier < cells[0] ? cells[0] : cells.filter(x => x <= tier).at(-1); return p * (row.cells[cc]?.[0]?.star ?? 1); })); };
+    const DIFFS = Object.keys(T.QUEST), REGIONS = 6;
+    const ticketWp = (t, step, L) => { const d = DIFFS[Math.min(3, t - 1 + step)], u = ticketV(meanStar(d)) / T.WP_TO_GOLD, mat = u + (C.P.loot.easyReward[L - 1] * (1 - T.COIN_SHARE.easy)) / T.WP_TO_GOLD; return (2 * u + mat) / 3; };
+    const nBuild = t => (t === 1 ? (D.walkMakers[T.TIER_MID[0] - 1] ?? []).length : Object.values(D.placesAt[t - 1]).filter(x => Math.round(x) >= 1).length);
+    const nNeeds = t => (t === 1 ? D.walk[T.TIER_MID[0] - 1].drawMerc / D.walk[T.TIER_MID[0] - 1].itemWp : 6);
+    const sameD = t => (t === 1 ? 3 : t === 2 ? 2 : 1); // the board's cards at the weekly difficulty (quest/board.ts weeklyDiffs: easy 3, medium 2, hard 1, the nightmare 1)
+    const dangerPower = { built: f => 1 / (1 + f) ** 2, budget: f => 1 / (1 + f) }; // R101: the outcome rests on HP x damage; the budget is the foes' HP (R95)
+    const effect = t => { const L = T.TIER_MID[t - 1], r = row(L), wq = r.wq, bWp = (r.producers * r.p) / nBuild(t), needWp = r.mGoods / nNeeds(t);
+      const lower = t > 1 ? quest(DIFFS[t - 2], L) : null, drop = wq.expected - Math.max(0, lower?.expected ?? 0), noOut = (1 / REGIONS) ** sameD(t), anyIn = 1 - (1 - 1 / REGIONS) ** sameD(t);
+      const goldIn = wq.payF * (wq.budget * wq.share + wq.loot.gold), worldBase = BASE(Math.max(1, Math.round(C.P.quest.worldBase + C.P.quest.worldPerRung * Math.max(0, D.prestige.rungPay.filter(x => x <= D.reach[L - 1] + 1e-9).length))));
+      const danger = (foes, rewards) => (dangerPower.budget(foes) >= FO.edgeMargin ? rewards * wq.paid : -wq.expected);
+      // the escape: the unit's price (a captive's worth at the captive tickets' star there) against the card (the top open difficulty held to medium, at the world level)
+      const ed = DIFFS[Math.min(1, t - 1)], eq = quest(ed, L), U = ticketV(meanStar(weeklyD(t))) / T.WP_TO_GOLD, escape = -Math.min(U, Math.max(0, wq.expected - eq.expected) + (1 - eq.odds) * U);
+      return { L, bWp, needWp, nB: nBuild(t), nN: nNeeds(t), goldIn, cart: ((E.windfallMercs[0] + E.windfallMercs[1]) / 2) * worldBase, cartRow: ((E.windfallMercs[0] + E.windfallMercs[1]) / 2) * r.p,
+        bad: { outputMild: -E.mild * bWp, outputStrong: -E.strong * bWp, outputHuge: -E.huge * bWp, outputDisaster: -E.huge * bWp * E.disasterWeeks, needDrain: -(E.drainMult - 1) * needWp, marketBad: 0,
+          regionBad: -noOut * drop, bloodMoon: danger(E.bloodMoon, E.bloodMoon), dreadFog: E.dreadFogHp >= FO.edgeMargin ? E.dreadFogRewards * wq.paid : -wq.expected, escape },
+        good: { outputMild: E.mild * bWp, outputStrong: E.strong * bWp, outputHuge: E.huge * bWp, needFree: needWp, regionBoon: anyIn * E.regionGold * wq.payF * wq.budget * wq.share, freeGoods: ((E.windfallMercs[0] + E.windfallMercs[1]) / 2) * worldBase,
+          freeTicket: ticketWp(t, 0, L), freeTicketRare: ticketWp(t, E.ticketSteps.rare, L), freeTicketTop: ticketWp(t, E.ticketSteps.top, L), refugees: ((E.refugees[0] + E.refugees[1]) / 2) * ticketV(meanStar('easy')) / T.WP_TO_GOLD } }; };
+    const tiers = [1, 2, 3, 4].map(t => { const ef = effect(t), r = row(ef.L), cases = {};
+      for (const [name, h] of [['built', hBuilt(t)], ['loss', hLoss(t)], ['none', 0]]) { const R = rates(t, h);
+        const badWp = sum(Object.entries(R.byBad).map(([k, x]) => x * (ef.bad[k] ?? 0))), goodWp = sum(Object.entries(R.byGood).map(([k, x]) => x * (ef.good[k] ?? 0)));
+        const scaryBad = sum(Object.entries(R.byBad).filter(([k]) => starOf(k, false) >= 3).map(([, x]) => x)), scaryGood = sum(Object.entries(R.byGood).filter(([k]) => starOf(k, true) >= 3).map(([, x]) => x));
+        cases[name] = { h, bad: R.bad, good: R.good, byBad: R.byBad, byGood: R.byGood, badWp, goodWp, net: badWp + goodWp, ofCompany: (badWp + goodWp) / r.company, ofProgress: (badWp + goodWp) / r.progress, scaryBad, scaryGood }; }
+      return { t, ...ef, company: r.company, progress: r.progress, cases }; });
+
+    // R114 raids: the board's top open difficulty (the nightmare aside) a level above the world (the squad's level on paper), paid at the world
+    // level. A level up is x rho the threat: R101's HP x damage, the foes' HP from the squad's damage (base WP x (1 + combat E), R94) and their
+    // damage from its HP (base WP, R91), so rho = (BASE(L + 1) / BASE(L))² x (1 + E(L + 1)) / (1 + E(L)), the pack cancelling; the table's squad
+    // is 1 / rho of the card's, and wins only at edgeMargin or over (R100 step 5: below 0.85 x the table a balanced quest is lost; a tendency).
+    // Left or lost the raiders take 2-3x the card's value, never more than the gold held: on paper the held gold at the deadline is the T1
+    // ledger's (T1) or none past the week's quest gold (T2-T4: the walkthroughs spend as the gold comes, purchases waiting; the 4-week card
+    // lets a player spend first), and the threat lands after the week's quest is banked (week/index.ts resolveWeek)
+    const cE = (d, L) => { const xs = FO.eLevels, x = Math.min(xs.at(-1), Math.max(xs[0], L)), j = Math.max(1, xs.findIndex(v => v >= x)), at = ys => ys[j - 1] + ((ys[j] - ys[j - 1]) * (x - xs[j - 1])) / (xs[j] - xs[j - 1] || 1);
+      return (1 + at(FO.relic)) * (1 + FO.modWorth * at(FO.mods)) * (FO.pack[d] ?? 1) - 1; };
+    const rho = (d, L) => (BASE(L + TH.raidLevelUp) / BASE(L)) ** 2 * ((1 + cE(d, L + TH.raidLevelUp)) / (1 + cE(d, L)));
+    const first = { rung: TH.raidFromRungs, week: Math.ceil(D.prestige.rungPay[TH.raidFromRungs - 1] - 1e-9) }, takeMean = (TH.raidTake[0] + TH.raidTake[1]) / 2, every = (TH.raidEvery[0] + TH.raidEvery[1]) / 2;
+    const raids = [1, 2, 3, 4].map(t => { const due = first.week + TH.raidWeeks - 1, L = t === 1 ? Math.max(T.TIER_MID[0], lvlAt(due)) : T.TIER_MID[t - 1], d = ['easy', 'medium', 'hard', 'hard'][t - 1];
+      const rq = quest(d, L), V = rq.budget * rq.share + rq.loot.value, wq = row(L).wq, goldIn = wq.payF * (wq.budget * wq.share + wq.loot.gold);
+      const held = t === 1 ? (D.weekly[due - 1]?.gold ?? 0) : 0, power = 1 / rho(d, L), win = power >= FO.edgeMargin - 1e-9 ? rq.odds : 0;
+      const takeLeft = Math.min(takeMean * V, held + goldIn), keep = rq.lossKeep * rq.budget * rq.share, takeLost = Math.min(takeMean * V, held + keep);
+      // the downs past the weekly quest's one (R95; its fee inside the table's pay): a win at the bare edge 2-3 down (R100 step 5), a loss the
+      // squad of 3, each at the fee its reward deals (D-1112: the highest star whose fee is at most the cap's share of the reward)
+      const fees = D.misc.injuryFee, fee = fees[(dealtStar(fees, d, V * T.WP_TO_GOLD) - 1) * 2] / T.WP_TO_GOLD, edgeDowns = 2.5, n3 = T.SQUAD(d, L);
+      const leave = wq.expected - takeLeft, answer = win * (V - rq.oneX - (edgeDowns - 1) * fee) + (1 - win) * (keep - rq.oneX - takeLost - (n3 - 1) * fee), best = Math.max(leave, answer);
+      return { t, L, d, V, take: takeMean * V, held, goldIn, takeLeft, power, rho: rho(d, L), win, leave, answer, fee, choice: answer > leave ? 'answer' : 'leave', cost: wq.expected - best, perWeek: (wq.expected - best) / every, ofCompany: (wq.expected - best) / every / row(L).company, ofProgress: (wq.expected - best) / every / row(L).progress, weekly: wq.expected }; });
+    // R115 the moodlets in Morale (point 444: a point 1% of the Morale to reach the merc's level, rounded, at least 1; a moodlet fades evenly):
+    // each week's Morale, its sum, a point's share of the level's step, and the weeks it holds a merc at the walkthrough's margin (what it gets
+    // less what its next level needs)
+    const margin = L => { const w = tierOf(L) === 1 ? D.walk[L - 1] : D.walks[tierOf(L)].find(x => x.L === L); return w && w.next != null ? w.gets - w.next : null; };
+    const mor = (pts, L) => (Math.abs(pts) < 1e-9 ? 0 : Math.sign(pts) * Math.max(1, Math.round(Math.abs(pts) * PS * fl[L])));
+    const moodlet = (kind, L) => { const k = MK[kind], wk = Math.max(1, k.weeks), rowsM = Array.from({ length: wk }, (_, i) => mor((k.points * (wk - i)) / wk, L)), mg = margin(L);
+      return { kind, L, points: k.points, weeks: k.weeks, morale: rowsM, total: sum(rowsM), full: fl[L], step: (fl[L + 1] ?? fl[L]) - fl[L], ofStep: Math.abs(rowsM[0]) / Math.max(1e-9, (fl[L + 1] ?? fl[L]) - fl[L]), perLevel: ((fl[L + 1] ?? fl[L]) - fl[L]) / (PS * fl[L]), margin: mg, held: mg == null ? null : rowsM.filter(x => Math.abs(x) > mg + 1e-9).length }; };
+    const mids = T.TIER_MID.map((L, i) => (i === 0 ? Math.max(L, raids[0].L) : L));
+    const raided = mids.map(L => moodlet('raided', L));
+    // R116 company mood (the director's third roll, P.events.mood: 1 in 5, good or bad evenly, the bad side skipped in the calm) and the solo
+    // moments (P.moments: 1 in 3 a week, one merc it fits, evenly among the moments that fit it). Point-weeks a merc: a moodlet of p points over
+    // n weeks gives p (n + 1) / 2 (fading); a mood event is everyone's (+-3, 1 week) or one race's or gender's (+-5, 2 weeks)
+    const ptw = kind => { const k = MK[kind]; return k.weeks > 0 ? (k.points * (k.weeks + 1)) / 2 : k.points; };
+    const MOODS = EV.filter(e => e.mood), seasonFit = s => (s === 'spring' ? 3 / 12 : s === 'notWinter' ? 1 - halt : 1);
+    const RACE = 1 / 3, GENDER = 1 / 2; // the share of the company one race present / one gender is (Claude's reading: three peoples, two genders)
+    const moodSide = good => { const xs = MOODS.filter(e => e.good === good), fits = xs.map(e => seasonFit(e.mood.season));
+      return sum(xs.map((e, i) => fits[i] * ptw(e.mood.moodlet) * (e.mood.who === 'all' ? 1 : e.mood.who === 'race' ? RACE : GENDER))) / sum(fits); };
+    const mood = { chance: E.mood.chance, good: moodSide(true), bad: moodSide(false), perMerc: h => E.mood.chance * (E.mood.goodShare * moodSide(true) + (1 - E.mood.goodShare) * (1 - h) * moodSide(false)) };
+    const SOLO_FITS = { 'kin and an origin faction': ['letter', 'badNews', 'newsHome'], 'kin only': ['letter', 'badNews'], 'an origin faction only': ['newsHome'], 'an origin faction at war, with kin': ['letter', 'badNews', 'newsHome', 'worried'] };
+    const WORRIED_WEEKS = 5; // a conflict's 8-12 weeks, Worried given at a random week of it: about 5 left (Claude's reading)
+    const soloPtw = k => (k === 'worried' ? MK.worried.points * WORRIED_WEEKS : ptw(k));
+    const solo = Object.entries(SOLO_FITS).map(([who, ks]) => ({ who, ptw: sum(ks.map(soloPtw)) / ks.length }));
+    const swings = mids.map(L => ({ L, three: mor(3, L), five: mor(5, L), full: fl[L], step: (fl[L + 1] ?? fl[L]) - fl[L] }));
+    // R117 the quest dangers' "rewards by the same share" (point 478, the Events page: "the balance pass checks it on paper"): the threat a
+    // danger adds against its pay, on R101's HP x damage. A condition's "foes +x" is the fight's budget +x, its HP (R95: the budget is the foes'
+    // HP; R101's hazards the same), so its rewards +x keep the pay a budget (R96); Dread Fog's start at a share s of HP is the edge's state x s
+    // (the closed form linear in it, R101), so x 1 / s the threat and 1 / s - 1 the rewards
+    const dangers = [['Blood Moon', E.bloodMoon, E.bloodMoon], ['a regional danger', E.regionFoes, E.regionFoes]].map(([name, f, rw]) => ({ name, threat: 1 + f, pay: 1 + rw }))
+      .concat([{ name: 'Dread Fog', threat: 1 / E.dreadFogHp, pay: 1 + E.dreadFogRewards }]);
+    D.events = { halt, STEP, GATE, scheme, escapeW, escapeWas: W0.bad.escape, dreadFogRewards: Math.round((1 / E.dreadFogHp - 1) * 1000) / 1000, debtChance, DEBT_WEEKS, ESCAPE_WEEKS, badW, goodW, gateW, stages, tiers, raids, first, takeMean, every, raided, mood, solo, swings, dangers, RACE, GENDER, WORRIED_WEEKS,
+      pDownEasy, uStar, hBuilt: [1, 2, 3, 4].map(hBuilt), hLoss: [1, 2, 3, 4].map(hLoss), tierWeek: [2, 3].map(tierWeek), escapeAt: { built: tiers.map(x => x.cases.built.byBad.escape ?? 0), none: tiers.map(x => x.cases.none.byBad.escape ?? 0) },
+      escapeOld: (() => { const Wb = W0b + W0.bad.escape; return (c * W0.bad.escape) / ((1 + c) * Wb + n); })(), debtGapBuilt: 1 / TH.debtChance + (TH.raidWeeks - 1) }; }
+
   // ---------------------------------------------------------- 14. left open (a rule, not a number)
   const capStar = L => (L - 1) / C.P.roster.starCap.perStar;
   D.open = [

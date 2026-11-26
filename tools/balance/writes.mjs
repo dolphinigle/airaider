@@ -110,6 +110,14 @@ export function writes(D, C) {
     // ---- factions (D-1128, balance.md R106: one Embassy worker holds a step, at the Embassy's own Effectiveness, which has no toggles)
     { path: 'factions.decay', value: D.factions.decay, cite: `${doc('factions')}: a step's decay in favour a week = (one Embassy worker's WP at its value step's row, at the row's Effectiveness less the toggles' share + ${D.factions.free0} of one at its free step's row) / favourWp; at 10 the designer's 1 (D-1103 points 366, 370, 379, 382, 425; D-1128)` },
     { path: 'factions.value', value: D.factions.value, perLine: 1, cite: `${doc('factions')}: a value step's WP a week = one Embassy worker's WP at its jump row (D-1103 points 366, 370; D-1128)` },
+    // ---- events (D-1129, balance.md R110, R112, R113, R117): the director's star scheme, the escape's and the debtors' paces, Dread Fog's pay
+    ...['outputHuge', 'outputDisaster'].map(k => ({ path: `events.weights.bad.${k}`, value: D.events.scheme.bad[k], cite: `${doc('events')}: R110` })),
+    ...['outputHuge', 'freeTicketRare', 'freeTicketTop'].map(k => ({ path: `events.weights.good.${k}`, value: D.events.scheme.good[k], cite: `${doc('events')}: R110` })),
+    ...['outputHuge', 'outputDisaster'].map(k => ({ path: `events.minWeek.bad.${k}`, value: D.events.scheme.gate.bad[k], cite: `${doc('events')}: R110` })),
+    { path: 'events.minWeek.good.outputHuge', value: D.events.scheme.gate.good.outputHuge, cite: `${doc('events')}: R110` },
+    { path: 'events.weights.bad.escape', value: D.events.escapeW, cite: `${doc('events')}: R112` },
+    { path: 'threats.debtChance', value: D.events.debtChance, cite: `${doc('events')}: R113` },
+    { path: 'events.dreadFogRewards', value: D.events.dreadFogRewards, cite: `${doc('events')}: R117, rewards +(1 / dreadFogHp - 1): half HP is x 2 the threat (R101: HP x damage), so x 2 the pay a budget keeps the share (D-1129)` },
     { path: 'contracts.supplyMult', value: D.supplyMult, cite: `${doc('office')}: a Supply pays halfway between a good's value and its stall price, (1 + the goods markup) / 2 by the good's tier (D-1085)`, from: A },
   ];
   return ops;

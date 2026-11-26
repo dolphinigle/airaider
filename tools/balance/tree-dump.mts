@@ -10,6 +10,7 @@ const LOOT = await import(`${eng}/loot/table.ts`); // D-1098: the loot table par
 const STOCK = await import(`${eng}/stock.ts`); // D-1128: the Food group the winter halt stops (calendar.ts haltsGood)
 const FACT = await import(`${eng}/data/factions.ts`); // D-1128: the factions (one faction's share of the faction deals)
 const WMAP = await import(`${eng}/data/worldmap.ts`); // D-1128: the biomes a base can settle on (D-1125: each touches two gatherers)
+const EVD = await import(`${eng}/events/data.ts`); // D-1129: the director's event rows (their type, star, pool, gate) for the events block
 const { LEDGER, JOBS, RESEARCH, NEED_BUILDING } = D;
 
 const buildings = LEDGER.buildings.map((b: any) => ({
@@ -22,5 +23,6 @@ process.stdout.write(JSON.stringify({
   P, buildings, goods: LEDGER.goods, needs: LEDGER.needs, buildMaterials: LEDGER.buildMaterials, dreads: LEDGER.dreads, needBuilding: NEED_BUILDING, research: RESEARCH.sections,
   battleItems: D.BATTLE_ITEMS ?? [], foodGoods: [...STOCK.FOOD_GOODS], factionCount: FACT.FACTIONS.length,
   biomes: Object.entries(WMAP.BIOMES).filter(([, b]: [string, any]) => !b.water).map(([id, b]: [string, any]) => ({ id, name: b.name, up: b.up ?? null, down: b.down ?? null })),
+  events: EVD.EVENTS.map((e: any) => ({ id: e.id, key: e.key, good: e.good, star: e.star, target: e.target, forecast: e.forecast, tier: e.tier ?? null, thralls: !!e.thralls, mood: e.mood ?? null, give: e.give ?? null })),
   loot: { rows: LOOT.lootTable(), odds: Object.fromEntries(['easy', 'medium', 'hard', 'nightmare'].map(d => [d, LOOT.difficultyOdds(d)])) },
 }));
