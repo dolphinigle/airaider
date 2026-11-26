@@ -266,31 +266,30 @@ describe('D-1123 leaving and the slight effects', () => {
 });
 
 describe('D-1123 a seeded game: the week step', () => {
-  // D-1126: seed 2 (seed 7's company, its events redrawn, starves in its first winter: too few left for ties to read)
+  // D-1126: seed 2 (seed 7's company, its events redrawn, starved in its first winter: too few left for ties to read)
   it('seed 2, the auto-player for 30 weeks: the notices (each naming the interaction that tipped it) and a card\'s Relations', () => {
     let s = newGame({ seed: 2 });
-    // D-1128: the opening stock rose (6.34 / 7.14 / 11.24) and this company's auto-player then skips the Market, runs dry before the
-    // winter and empties by week 15 (an auto-player habit, D-1128); the fixture keeps its old opening so its ties stay readable
-    Object.assign(s.stock, { vegetables: 3.16, water: 4.54, wood: 10 });
     for (let guard = 0; s.history.length < 30 && guard < 20000; guard++) s = step(s, autoPick(s, choices(s))!.cmd).state;
     const ties = (s.chronicle ?? []).filter(e => e.kind === 'tie').map(e => `${e.week} ${memoryText(s, e)}`);
+    // D-1130: the real opening (D-1128's 6.34 / 7.14 / 11.24): the auto-player stocks its first winter (7.2 vegetables at week 9) and the
+    // company lives (it emptied by week 15 before; D-1128 had pinned the old opening here): a kin found, a couple by week 29
     expect(ties).toEqual([
       '5 Pell Fallow and Lian Zhao became friends (a good time at the base).',
       '6 Pell Fallow and Gale Vale became friends (a good time at the base).',
-      '8 Lian Zhao and Gale Vale became rivals (a bad time at the base).',
-      '13 Lian Zhao and Vera Moroz became friends (a good time at the base).',
-      '18 Pell Fallow and Gale Vale became good friends (a good time at the base).',
-      '19 Pell Fallow and Vera Moroz became rivals (a bad time at the base).',
-      '23 Pell Fallow and Lian Zhao drifted apart.',
-      '24 Lian Zhao and Gale Vale buried the hatchet.', // the opinion faded back over the line: no interaction tipped it
-      // D-1127: from week 23 the company's play moves (part 2's events: the mood events', solo moments' and threats' Morale and gold): Pell and Gale's climb comes later, their romance after week 30
-      '29 Pell Fallow and Gale Vale became good friends (a good time at the base).',
+      '7 Jisung Zhao turned out to be kin of Lian Zhao (cousin).',
+      '17 Gale Vale and Quin Vale became friends (a good time at the base).',
+      '18 Pell Fallow and Lian Zhao drifted apart.',
+      '20 Gale Vale and Quin Vale drifted apart.',
+      '23 Lian Zhao and Quin Vale became friends (a good time at the base).',
+      '26 Pell Fallow and Gale Vale became good friends (a good time at the base).',
+      '28 Lian Zhao and Quin Vale drifted apart.',
+      '29 Pell Fallow and Gale Vale fell in love.',
+      '29 Gale Vale and Quin Vale became friends (a good time at the base).',
     ]);
     expect(s.report!.company).toBeUndefined(); // week 30 posted nothing
     expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      'good friend of Gale Vale · 56 · 6 · good at the base (week 30)', // D-1127: the later climb above
-      'on good terms with Lian Zhao · 17 · -4 · good at the base (week 30)',
-      'rival of Vera Moroz · -15 · -2 · good at the base (week 29)',
+      'lover of Gale Vale · 97 · 7 · good at the base (week 30)',
+      'on bad terms with Lian Zhao · -5 · -4 · bad at the base (week 30)',
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {

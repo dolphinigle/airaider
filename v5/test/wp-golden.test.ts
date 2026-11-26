@@ -35,6 +35,10 @@
 // And for D-1128 (2026-11-27, the paper pass part 1: the T1 weekly ledger runs the winters on every base's biome; the Embassy's steps at its
 // own Effectiveness): the first change on every seed is week 1 start (the opening stock 3.16 / 4.54 / 10 -> 6.34 / 7.14 / 11.24 vegetables,
 // water, wood); regenerated.
+// And for D-1130 (2026-11-27, the auto-player stocks its winter, balance.md R104: the whole use through the halt from HABITS.winterAhead weeks
+// before it, a halted food's cover the halt's weeks fewer from the forecast, the stall's pre-winter bundles and their gold kept, no slot copy
+// nobody fills): the first change is an End week snapshot of the first stocking weeks, seed 1 week 4, 2 week 3, 3 week 3, 4 week 3, 5 week 5
+// (gold 7 -> 27, wood 3.4 -> 4.4: the Farm's empty slot copies not bought), 6 week 4; regenerated; no seed stuck in 60 weeks.
 // unstaffed base value, D-0490) is the only reason to regenerate: `npx tsx test/wp-golden-gen.ts --write`, with a decision saying why.
 // Subset while working: WP_GOLDEN_SEEDS=1,2 npx vitest run test/wp-golden.test.ts (the full check takes ~4 min).
 import { readFileSync } from 'node:fs';
