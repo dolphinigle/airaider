@@ -335,9 +335,11 @@ The designer, verbatim: "add todo for release: difficulty settings: game is bala
 
 ## FT-037 — A world map
 
-**Status:** idea, not designed; with factions (FT-006) or the final game · **Reported:** 2026-11-25 (D-1103 point 335)
+**Status:** designed, draft for review (D-1103 point 451); built with factions (FT-006) · **Reported:** 2026-11-25 (D-1103 point 335)
 
 The designer, verbatim, on what RimWorld has that we lack: "a world map i guess". In RimWorld the world map holds the factions' settlements, biomes and travel by caravan. For airaider, Claude's reading: the week's quests are pins on a map, with distance (travel weeks), regions by danger and biome, faction lands and towns to trade with. The quest board becomes a view of the map. Not designed.
+
+**2026-11-26 (D-1103 point 451), designed:** "the main goal is for visuals, looks nice. gameplay wise its minimal." Distance does not matter; one map per scenario; the player clicks the base's spot and its biome gives ±10% to two gatherers (Plains none); after the pick, an AI call places every LOCATION and faction home; faction homes are event-only LOCATIONs; in v5 the base's spot is random. The design is on the World Map page.
 
 ## FT-038 — Memories and the chronicle: one system
 

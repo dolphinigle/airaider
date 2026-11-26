@@ -64,96 +64,165 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 </style>
 <div class="wrap">
 <header class="top">
-  <div class="eyebrow">airaider · core page · idea pool</div>
+  <div class="eyebrow">airaider · core page · design draft</div>
   <h1>World Map</h1>
-  <p class="lede">Every place a quest can go is a point on one painted map, with the company's base and each faction's home on it too. Sending a squad shows the mercs walking there. Each scenario has its own map.</p>
+  <p class="lede">One painted map per scenario, the backdrop the whole game happens on. Every place a quest goes is a pin on it, along with the company's base and each faction's home. It exists to look good and to give the story a "where". In play it does very little: distance never matters, and the only thing it affects is the biome of the base's spot, a small production bonus.</p>
   <div class="meta">
-    <span class="chip">Status <b>not designed</b></span>
-    <span class="chip">Records <b>FT-037 · D-1103 points 335, 337, 338</b></span>
-    <span class="chip">With <b>Factions, Events</b></span>
+    <span class="chip">Status <b>designed, draft for review</b></span>
+    <span class="chip">Records <b>FT-037 · D-1103 points 335, 337, 338, 451</b></span>
+    <span class="chip">With <b>Factions, Events, the base's rooms</b></span>
   </div>
-  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#rimworld">RimWorld's map</a><a href="#pipeline">Making a map</a><a href="#base">The base</a><a href="#rule">No repeats</a><a href="#play">In play</a><a href="#ideas">Ideas</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
+  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#goals">Goals</a><a href="#games">Games</a><a href="#biomes">Biomes</a><a href="#making">Making a map</a><a href="#pins">Pins</a><a href="#homes">Faction homes</a><a href="#base">The base</a><a href="#play">In play</a><a href="#v5">In v5</a><a href="#cut">Left out</a><a href="#questions">Open question</a><a href="#pool">Idea dump</a></nav>
 </header>
 
 <section id="decided" class="decided">
   <h2>Decided by the designer</h2>
   <blockquote>"each LOCATION should be a POINT in the world map. AI draws the world map in a relatively large canvas, then haiku is asked to pinpoint the 220+ locations,a s well as the home bases for each faction. idea is dispatching a merc shows a cute animation of them walking from your base to there. your base is also a point there. for now just ask ai to pick too, later can maek you pick it. the map is different per scenario."<cite>the designer, 2026-11-25 (D-1103 point 337)</cite></blockquote>
+  <blockquote>"(1) goal: its mainly for RP ing. (2) distance doesnot matter. (3) once per scenario. (4) player is fre to click a base spot,t hen HAIKU determines what biome it is. have a fixed set of biome list, e.g., "waterside", etc. plains have no effect. other biomes have bonus/penalty combination to certain production buildings. for example, forest can add +10% to hunting grounds but -10% to mines. Plains +10% to farms but -10% to hunting grounds, etc. (5) once player determines the location, ask haiku/sonnet to place the other 220 locations as points in the map, including the home locations of the factions (which should be LOCATIONs as well, need to be added later, used only for special quests from events such as a war asking u to raid another faction by another faction). (6) for v5 just pick the base location randomly, we dont have character creator in v5." / "the main goal is for visuals, looks nice. gameplay wise its minimal."<cite>the designer, 2026-11-26 (D-1103 point 451)</cite></blockquote>
   <ul>
-    <li><b>Points:</b> each of the 230 LOCATIONs, each faction's home base, and the company's base.</li>
-    <li><b>Drawing:</b> the AI draws the map on a large canvas, and Haiku pins the points.</li>
-    <li><b>The base's spot:</b> the AI picks it for now; later the player picks it.</li>
-    <li><b>Dispatching a squad</b> shows a cute animation of the mercs walking from the base to the quest's point.</li>
-    <li><b>One map per scenario.</b></li>
+    <li><b>The goal:</b> visuals and roleplay. The map should look good; its effect on play is minimal.</li>
+    <li><b>Distance does not matter.</b></li>
+    <li><b>One map per scenario,</b> the same for every player.</li>
+    <li><b>The base's spot:</b> the player clicks it, and its biome, from a fixed list, gives small bonuses and penalties to production buildings. Plains has no effect.</li>
+    <li><b>The pins are placed after the base:</b> the AI places the other locations and the faction homes around the chosen spot.</li>
+    <li><b>Faction homes are LOCATIONs,</b> added later. They are used only by event quests, such as a war in which one faction asks you to raid another.</li>
+    <li><b>In v5</b> the base's spot is picked at random, since v5 has no character creator.</li>
   </ul>
 </section>
 
-<section id="rimworld">
-  <h2>RimWorld's map, the starting point</h2>
-  <p>RimWorld's world is a sphere of hex tiles, each with a biome, terrain, rivers and roads. Faction settlements sit on tiles. Quest sites appear as temporary map objects. Caravans travel tile by tile, and travel time depends on terrain, roads, season and load. The player picks the colony's starting tile before the game begins.</p>
-  <p>What carries over for us: a map that says where things are, and how far. What does not: caravan travel and supply management. In our game a quest takes its week whatever the distance (see the open questions).</p>
+<section id="goals">
+  <h2>Goals</h2>
+  <div class="grid">
+    <div class="card"><b>1. Looks nice</b><span>One beautiful painted map, full screen: the backdrop the game happens on. Everything else on it (names, pins, borders, walking mercs) is drawn by the game, so it stays crisp.</span></div>
+    <div class="card"><b>2. A world with a "where"</b><span>For roleplay: your base sits in a forest by a river, the Drowned Temple is in the marsh to the south, the orcs hold the wastes. The places, the homes and your history all have a spot.</span></div>
+    <div class="card"><b>3. Minimal play</b><span>No travel, distance or logistics. The one choice is the base's spot, and its biome is a small production bonus, never a puzzle.</span></div>
+    <div class="card"><b>4. Never wrong</b><span>A pin never lands in the sea or on the base, and a desert ruin never sits in a snowfield. Code guarantees this, with the AI choosing within the rules.</span></div>
+    <div class="card"><b>5. Not annoying</b><span>Picking a spot takes one click, the walk is a few seconds and can be skipped, and the map opens instantly.</span></div>
+  </div>
 </section>
 
-<section id="pipeline">
-  <h2>Making a map</h2>
-  <p>One map per scenario, made once when the scenario is made and kept with it. It follows the preload rule: computed ahead and shown complete.</p>
+<section id="games">
+  <h2>Games surveyed</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>Game</th><th>Its map</th><th>What we take</th></tr></thead>
+    <tbody>
+      <tr><td>Song of Syx</td><td>The player picks a start tile on a world map, and the region's climate and fertility change what grows.</td><td>The base's spot sets small production leanings, our guiding game's way.</td></tr>
+      <tr><td>Against the Storm</td><td>Each biome changes which resources are rich.</td><td>One biome, a plus and a minus. We keep it far smaller.</td></tr>
+      <tr><td>Dwarf Fortress</td><td>An embark-site picker that shows the biome and its resources before you settle.</td><td>Show the biome's effect on the spot before the click is final.</td></tr>
+      <tr><td>RimWorld</td><td>Pick a tile, and the biome sets growing season and wildlife. Settlements sit on tiles, and caravans travel.</td><td>The start-tile pick and faction settlements. Not the caravans.</td></tr>
+      <tr><td>Civilization</td><td>The starting spot's terrain sets your yields.</td><td>A start bonus that reads at a glance.</td></tr>
+      <tr><td>Wildermyth</td><td>A hand-painted region map that carries the story: places fill with your heroes' history.</td><td>The map as the roleplay picture: won quests leave marks.</td></tr>
+      <tr><td>Darkest Dungeon</td><td>The regions are points on a painted map, and travel is a cutscene.</td><td>Points on a painting, travel shown and never simulated.</td></tr>
+      <tr><td>The Banner Saga</td><td>A painted world map with the caravan walking across it.</td><td>The walking mercs, small and cute on a big painting.</td></tr>
+      <tr><td>Crusader Kings III</td><td>A painted terrain map with realm borders drawn on top.</td><td>Faction lands tinted by code, never painted.</td></tr>
+      <tr><td>Battle Brothers</td><td>Travel, food and distance shape every contract.</td><td>The counterexample: what we leave out.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="biomes">
+  <h2>Biomes: the one effect</h2>
+  <p>A fixed list of 8 land biomes. Every land cell of a map is one of them, and so is the base's spot. A biome other than Plains gives +10% to one gatherer and −10% to another. Only the five gatherers are touched (Farm, Pasture, Hunter's Lodge, Work Yard, Mine), so the effect stays small and easy to read.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Biome</th><th>Bonus</th><th>Penalty</th><th>Location types it hosts</th></tr></thead>
+    <tbody>
+      <tr><td><b>Plains</b></td><td colspan="2">none</td><td>Wilderness, any built place</td></tr>
+      <tr><td><b>Forest</b></td><td>Hunter's Lodge +10%</td><td>Mine −10%</td><td>Wilderness</td></tr>
+      <tr><td><b>Riverlands</b></td><td>Farm +10%</td><td>Hunter's Lodge −10%</td><td>Waterside, Wilderness</td></tr>
+      <tr><td><b>Hills</b></td><td>Pasture +10%</td><td>Farm −10%</td><td>Wilderness, Caves</td></tr>
+      <tr><td><b>Mountains</b></td><td>Mine +10%</td><td>Pasture −10%</td><td>Mountains, Caves</td></tr>
+      <tr><td><b>Waterside</b> (coast, lakeshore)</td><td>Work Yard +10% (water, sand, clay)</td><td>Pasture −10%</td><td>Waterside</td></tr>
+      <tr><td><b>Marsh</b></td><td>Work Yard +10%</td><td>Farm −10%</td><td>Waterside, Wilderness</td></tr>
+      <tr><td><b>Frozen</b> (tundra, snow)</td><td>Hunter's Lodge +10% (furs)</td><td>Farm −10%</td><td>Mountains / Frozen North</td></tr>
+      <tr><td><b>Wastes</b> (desert, badlands)</td><td>Mine +10%</td><td>Farm −10%</td><td>Wastes</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Ruins, Settlement, Stronghold and Sanctum go on any land biome, and so do Caves / Undercity (under hills, mountains or a town) and Otherworld (rifts). Water, the sea and lakes, is not a biome and holds no pin. In balance terms the effect is a multiplier on that building's yield (the designer's ±10%), so the base budget is unchanged: a player who builds into the bonus gains about 10% on one of roughly 15 production buildings.</p>
+  <p class="note">The base's rooms could take the biome's look later (a timber hall in the Forest, sandstone in the Wastes). That costs extra images per biome, so it stays an idea.</p>
+</section>
+
+<section id="making">
+  <h2>Making a map: once per scenario, by us</h2>
+  <p>Each map is made once, when the scenario is made, and ships with the game. Every player sees the same painting.</p>
   <div class="scroll"><table>
     <thead><tr><th>Step</th><th>What happens</th><th>Who</th></tr></thead>
     <tbody>
-      <tr><td>1. Brief</td><td>The scenario lists its regions: the 10 location types it uses (Wilderness, Mountains / Frozen North, Caves / Undercity, Waterside, Wastes, Ruins, Settlement, Stronghold, Sanctum, Otherworld; 23 places each today) and each faction's homeland. Code writes the map prompt from that list, giving each region a share of land by how many places it holds. <b>The brief must leave room for every location to fit</b> (point 338): code first works out how much ground the pins need (the place count x the spacing, per region), then sizes the canvas and each region from that, and the read in step 3 rejects a map whose regions came out too small.</td><td>code</td></tr>
-      <tr><td>2. Draw</td><td>The image model paints the map at its largest landscape size, with no text. Names, pins and borders are drawn by the game, so they stay readable and can change. Then it is upscaled for full screen.</td><td>image model</td></tr>
-      <tr><td>3. Read</td><td>Haiku reads the painted map once, as a grid (for example 24 x 16 cells): each cell's terrain and region. This is the same idea as E-0399's one vision read per image.</td><td>Haiku</td></tr>
-      <tr><td>4. Pin</td><td>Code places each location in a cell of its type, with a minimum spacing and the places of one enemy kept together. Each faction's home goes in its homeland, and the company's base on open ground near the middle. A fixed seed per scenario keeps the map the same for every player.</td><td>code</td></tr>
-      <tr><td>5. Check</td><td>Code checks every location is placed, spacing holds and every type has room. The designer sees one overlay of the pins on the map.</td><td>code, then the designer</td></tr>
+      <tr><td>1. Brief</td><td>The scenario lists its biomes and how much land each needs. Code works this out from the places each biome must host (the location-type column above, plus the 9 faction homes) multiplied by the pin spacing, then writes the painting prompt with each biome's share. <b>The brief leaves room for every location</b> (point 338), including future ones: FT-040 adds 100 more.</td><td>code</td></tr>
+      <tr><td>2. Paint</td><td>The image model paints the map at its largest landscape size, with no text, then it is upscaled for full screen.</td><td>image model</td></tr>
+      <tr><td>3. Read</td><td>Haiku reads the painting into a biome grid fine enough for every pin to have a cell (for example 48 × 32), crop by crop, with each cell labelled one of the 8 biomes or water. The grid is stored with the map. <b>This is where Haiku determines the biome:</b> it reads the whole map once, ahead of time, so a player's click is an instant lookup and the same spot is always the same biome.</td><td>Haiku</td></tr>
+      <tr><td>4. Check</td><td>Code checks that every biome has room for what it hosts, and the read rejects a map whose biomes came out too small. The designer sees one overlay of the grid on the painting.</td><td>code, then the designer</td></tr>
     </tbody>
   </table></div>
-  <p class="note">The grid read keeps Haiku's job to what vision models do well, naming what is where. The exact coordinates come from code, so the pins never sit in the sea by accident and spacing is guaranteed. Asking Haiku for exact pin coordinates directly is the fallback to try if the grid looks too coarse.</p>
+</section>
+
+<section id="pins">
+  <h2>Pins: placed once per game, after the base</h2>
+  <p>When the base's spot is chosen, one Sonnet call places every LOCATION and faction home. It reads the stored biome grid as text, never the image, along with each place's name, type and short look. It answers with a cell for each place, so the Drowned Temple goes to a marsh cell and the Frost Barrow to a frozen one. Then code:</p>
+  <ul>
+    <li>keeps each pin on a cell of a biome its type allows, and moves a wrong one to the nearest allowed cell;</li>
+    <li>keeps the base's cell and its ring clear, so the base is never crowded;</li>
+    <li>keeps a minimum spacing between pins, nudging each one inside its cell;</li>
+    <li>places any place the answer missed using the same rules, so the map is always complete.</li>
+  </ul>
+  <p class="note">The AI gives the map its story sense (which marsh suits a temple, where a faction's home looks right), and code makes it always valid. The placement is stored with the save and done during the opening, so the map opens finished (the preload rule). It costs one call per game.</p>
+  <p class="note">Pin style: a small icon by location type. This week's quests light up with their enemy's portrait.</p>
+</section>
+
+<section id="homes">
+  <h2>Faction homes</h2>
+  <ul>
+    <li><b>Nine homes,</b> one per race faction, each a LOCATION with its own image, made later with the factions build. Hostile factions are shelved (Factions page), so they have no home yet.</li>
+    <li><b>In a fitting biome:</b> the placer is told each race's leaning, such as elves in the Forest, orcs in the Wastes, dragonkin in the Mountains and northerners in the Frozen lands.</li>
+    <li><b>Never on the weekly board.</b> A home is used only by event quests, such as one faction at war asking you to raid another's home. What those quests are is for the Events stage.</li>
+    <li><b>Faction lands:</b> code tints the ground around each home, so a border can move with no new image.</li>
+  </ul>
 </section>
 
 <section id="base">
-  <h2>The company's base is a location</h2>
-  <blockquote>"ALSO need a location for the merc base, with each building having its own ROOM. we can use this room too for when we click a building in the real game (simnce everything is full screen)."<cite>the designer, 2026-11-25 (D-1103 point 338)</cite></blockquote>
+  <h2>The company's base</h2>
   <ul>
-    <li><b>A point on the map</b> like any other place, with one room per building: the Kitchen, the Forge, the Inn and the rest. Each room is made like the location rooms.</li>
-    <li><b>The real game's building screen is that room,</b> full screen: clicking a building opens its room with its workers in it.</li>
-    <li><b>The mercs' bedrooms are rooms too,</b> each with its own background, where relationship scenes play (Relationships page). They are designed here, together with each building's own room image (D-1103 point 449): one image per merc when it joins, or a set of room styles dealt by race and background, is still open.</li>
+    <li><b>The pick</b> (later, in character creation): the player moves over the map, and the spot under the cursor shows its biome and effect ("Forest: Hunter's Lodge +10%, Mine −10%"), Dwarf Fortress style. A click settles it, and a water cell cannot be picked. Then the pins are placed.</li>
+    <li><b>A point on the map</b> like any other place, with one room per building (point 338). Clicking a building opens its room full screen.</li>
+    <li><b>The mercs' bedrooms are rooms too</b> (point 449). They are designed with the base's room images, and whether there is one image per merc or a set of styles is still open.</li>
     <li><b>Scenarios restyle the base:</b> a prison scenario's rooms are cells and yards.</li>
   </ul>
 </section>
 
-<section id="rule">
-  <h2>Built in v5: no repeated location on a board</h2>
-  <p>The designer: "add a restriction then that on a ny given weeks, no two same locations can appear as choices" (point 338). Built: no two cards of one week's board share a LOCATION. The enemy type and the place are redrawn only when they clash, so a board with no clash deals exactly as before.</p>
-</section>
-
 <section id="play">
-  <h2>In play</h2>
+  <h2>In play: visuals only</h2>
   <div class="grid">
-    <div class="card"><b>The board on the map</b><span>This week's quests light up as pins. The quest card opens from its pin, so the board becomes a view of the map.</span></div>
-    <div class="card"><b>Walking there</b><span>On dispatch, the squad's mercs walk a dotted path from the base to the pin: small, cute, a few seconds, skippable. Their walk frames come from the unit sheets.</span></div>
-    <div class="card"><b>Coming home</b><span>The return walk plays before the homecoming. A won quest leaves a mark on its pin, so the map fills with the company's history.</span></div>
-    <div class="card"><b>Faction lands</b><span>The game tints each faction's land around its home base (borders drawn in code, never painted), so standing can move a border without a new image.</span></div>
+    <div class="card"><b>The board on the map</b><span>This week's quests light up as pins, and a quest card opens from its pin. The usual board list stays one click away, with the same cards.</span></div>
+    <div class="card"><b>Walking there</b><span>On dispatch the squad walks a dotted path from the base to the pin. The walk takes the same few seconds at any distance, can be skipped, and uses the unit sheets' walk frames.</span></div>
+    <div class="card"><b>Coming home</b><span>The return walk plays before the homecoming. A won quest leaves a small mark on its pin, so the map fills with the company's history. The marks are the memory system's picture (FT-038, designed next).</span></div>
+    <div class="card"><b>Faction lands</b><span>Tinted around each home, they shift as standings change.</span></div>
   </div>
 </section>
 
-<section id="ideas">
-  <h2>Ideas</h2>
+<section id="v5">
+  <h2>In v5</h2>
   <ul>
-    <li><b>Past quests on the map:</b> pins of past quests show their memory star (the memory ledger). The map becomes the chronicle's picture.</li>
-    <li><b>Danger by region:</b> places far from the base or deep in hostile lands deal harder quests; home is safe ground.</li>
-    <li><b>Hostile factions' camps</b> sit on the map; an Enemy at the Gates raid walks from a camp toward the base.</li>
-    <li><b>Map events:</b> a region can be hit by a weekly event, such as a flood on the Waterside places or a blizzard in the north. The forecast shows it on the map.</li>
-    <li><b>Discovering the map:</b> places start hidden and are revealed as the company's standing grows. Open: does this help or just hide content?</li>
-    <li><b>Scenario maps:</b> an abandoned-prison scenario puts the base inside a ruin, and a coastal one has more Waterside.</li>
+    <li><b>One map</b> for the one scenario, painted and read once by us (steps 1 to 4).</li>
+    <li><b>The base's spot is random:</b> a random land cell at game start (point 451), at least a few cells from the map's edge. The opening shows the biome and its effect.</li>
+    <li><b>Pins</b> are placed by the Sonnet call during the opening. Faction homes are added with the factions build.</li>
+    <li><b>The biome effect</b> is one multiplier on the two gatherers' yield.</li>
+    <li><b>The text game</b> keeps parity: the base's biome and effect are shown on the base screen, and the map itself is a picture only (text-UI parity).</li>
+  </ul>
+</section>
+
+<section id="cut">
+  <h2>Left out, to keep play minimal</h2>
+  <ul>
+    <li><b>Danger by region</b> and <b>travel time:</b> distance does not matter.</li>
+    <li><b>Hidden map, revealed by standing:</b> it hides content and adds no fun.</li>
+    <li><b>Map events by region</b> (a flood on the Waterside): this is for the Events stage, if anywhere.</li>
+    <li><b>A raid walking from a camp:</b> it goes with the hostile factions, which are shelved.</li>
   </ul>
 </section>
 
 <section id="questions">
-  <h2>Open questions</h2>
+  <h2>Open question</h2>
   <ul>
-    <li>Does distance matter in play (more weeks away, a travel cost, harder quests), or is it presentation only, as the walk is today?</li>
-    <li>Is a map drawn per scenario (fixed, the same for everyone), or per game from the scenario's brief?</li>
-    <li>How the player picks the base's spot later: at game start, or as part of character creation?</li>
-    <li>Pin style: by location type, by enemy, or by faction?</li>
+    <li><b>Plains:</b> the designer wrote both "plains have no effect" and "Plains +10% to farms but −10% to hunting grounds". This draft keeps Plains neutral and gives that farm bonus to Riverlands. Is that the intent?</li>
   </ul>
 </section>
 
@@ -163,9 +232,10 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <ul>
     <li><span class="d">2026-11-25</span>Page started from D-1103 points 335 and 337.</li>
     <li><span class="d">2026-11-25</span>The painting must fit every location; no repeated location on a board (built); the base is a location with a room per building (point 338).</li>
+    <li><span class="d">2026-11-26</span>Point 451: the goal is visuals and roleplay, distance does not matter, one map per scenario, biomes from the base's spot, pins placed after the base, faction homes as event-only LOCATIONs, a random base in v5.</li>
   </ul>
 </section>
 
-<footer>Source: <code>docs/design/world-map.artifact.html</code>. Linked from <code>docs/README.md</code>. Related: Factions, Events, the Final Game Blueprint.</footer>
+<footer>Source: <code>docs/design/world-map.artifact.html</code>. Linked from <code>docs/README.md</code>. Related: Factions, Events, Relationships, the Final Game Blueprint.</footer>
 
 </div>
