@@ -1194,6 +1194,14 @@ innRows: [
     debtLine: -10,           // D-1103 points 488, 490: a faction at or below -10 is "in debt" (the events system's Debt Collectors read it)
   },
 
+  // ------------------------------------------------------------ the world map (D-1125; docs/design/world-map.artifact.html, D-1103 points 451-464)
+  worldMap: {
+    bonus: 0.1,              // D-1103 point 451 ("forest can add +10% to hunting grounds but -10% to mines"): the base's biome's gatherer, x1.1 on its goods
+    penalty: 0.1,            // point 451: and its other gatherer, x0.9 on its goods (data/worldmap.ts BIOMES; Plains none)
+    baseEdge: 3,             // the page's "In v5" ("at least a few cells from the map's edge"): the random base's cell is at least this many cells in (the World Map Grid mock's randomBase)
+    landRadius: 3.5,         // D-1125: Claude's placeholder, no formula (presentation only): the web map tints the land within this many cells of a home in its faction's colour, the nearest home's
+  },
+
   // ------------------------------------------------------------ the Inventory: consumables and the Warehouse (D-0968, D-0970 to D-0976; docs/design/currency.md)
   inventory: {
     building: 'Warehouse',   // D-0968: its building; built, it opens the Inventory

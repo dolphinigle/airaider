@@ -28,6 +28,7 @@ import './board.css';
 import { SkillIcon } from '../SkillIcon';
 import { PosterWindow } from '../present/PosterWindow';
 import { Briefing, type BriefingHandle } from '../present/Briefing';
+import { MapWalk } from './Map';
 
 type Send = ScreenProps['send'];
 const SKULLS: Record<string, number> = { easy: 1, medium: 2, hard: 3, nightmare: 4 };
@@ -345,9 +346,11 @@ export function Board({ s, cs, send }: ScreenProps) {
   const plan = s.quest.plan, sel = s.quest.board.find(q => q.id === plan.quest);
   const skip = byId(cs, 'skip'), wp = byId(cs, 'weekplan'), pick = (q: Quest) => findChoice(cs, 'selectQuest', x => x.quest === q.id);
   const brief = useRef<BriefingHandle>(null);
+  const [walk, setWalk] = useState<{ quest: string; go: () => void } | null>(null); // D-1125: the map walk after the send-off
+  const mapC = byId(cs, 'map');
   const t = s.quest.target, targetOn = targetingOpen(s) && t.kinds.length > 0, wv = worldView(s), locked = lockedPlaces(s);
   // what the screen shows itself (the tray holds the unit card); the rest of the list stays reachable in Rest
-  const shown = new Set(['weekplan', 'skip', 'ok', 'fill']);
+  const shown = new Set(['weekplan', 'skip', 'ok', 'fill', 'map']);
   for (const c of cs) if (c.cmd.t === 'open' && c.cmd.screen === 'merc') shown.add(c.id); // level-up stays in Rest (the tray's photos carry no buttons)
   return (
     <section className="screen qb-screen">
@@ -357,6 +360,7 @@ export function Board({ s, cs, send }: ScreenProps) {
         {targetOn && <span data-testid="target-chip"><Chip icon="🎯" text={t.kinds.map(k => KIND_ICON[k] ?? (k === 'gold' ? '🪙' : k === 'goods' ? '📦' : k)).join(' ')}
           tip={['War Room target', `next week's loot leans to: ${t.kinds.join(', ') || 'none'}`, 'set it on the War Room\'s card']} /></span>}
         {wp && <Act c={wp} send={send} kind="small" testid="weekplan">Week plan</Act>}
+        {mapC && <Act c={mapC} send={send} kind="small" testid="map-open">🗺️ Map</Act>}
         {!sel && <Act c={skip} send={send} kind="small" testid="skip" tipLines={skip ? [skip.label] : undefined}>Skip</Act>}
       </>} />
       <LibraryGuide s={s} cs={cs} send={send} />
@@ -368,8 +372,9 @@ export function Board({ s, cs, send }: ScreenProps) {
             <span className="qb-tabs">{s.quest.board.filter(q => q.id !== sel.id).map(q => <QuestTab key={q.id} s={s} q={q} c={pick(q)} send={send} />)}
               {locked.map(l => <LockedCard key={l.difficulty} l={l} small />)}</span>
           </div>
-          <SquadPanel s={s} q={sel} cs={cs} send={send} onSend={go => (brief.current ? brief.current.sendOff(go) : go())} />
+          <SquadPanel s={s} q={sel} cs={cs} send={send} onSend={go => { const w = () => setWalk({ quest: sel.id, go }); if (brief.current) brief.current.sendOff(w); else w(); }} />
           <Rest cs={cs} send={send} handled={HANDLED} skip={[...shown]} />
+          {walk && <MapWalk s={s} quest={walk.quest} onDone={() => { const g = walk.go; setWalk(null); g(); }} />}
         </>
       ) : (
         <>

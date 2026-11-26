@@ -52,7 +52,7 @@ const partFig = (p: BuildingKey['parts'][number]): string => (p.kind === 'base' 
  */
 function AddsUp({ s, name, k }: { s: GameState; name: string; k: BuildingKey }) {
   const parts = k.parts.filter(p => Math.abs(p.value) > 1e-9), pf = k.kind === 'prestige' ? prestigeFormula(s, name) : null, does = workDoes(s, name);
-  if (!parts.length && !pf && !does) return null;
+  if (!parts.length && !pf && !does && !k.goodsWhy) return null;
   return (
     <div className="bs-adds" data-testid="adds-up">
       <b className="bs-addsh">How it adds up</b>
@@ -69,6 +69,7 @@ function AddsUp({ s, name, k }: { s: GameState; name: string; k: BuildingKey }) 
           {parts.map((p, i) => <li key={i}><span className="fig">{partFig(p)}</span><span>{p.label}<small> {p.source}</small></span></li>)}
         </ul>
       )}
+      {k.goodsWhy && <ul className="bs-addsl" data-testid="adds-biome"><li><span className="fig">{k.goodsWhy.split(' ')[0]}</span><span>{k.goodsWhy.slice(k.goodsWhy.indexOf(' ') + 1)}</span></li></ul>}
     </div>
   );
 }

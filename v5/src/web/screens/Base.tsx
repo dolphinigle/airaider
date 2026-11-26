@@ -10,7 +10,7 @@ import type { BuildingState, Choice, Command, GameEvent, GameState } from '../..
 import { BUILDINGS, DREADS, JOBS } from '../../engine/data';
 import type { SkillName } from '../../engine/data/content';
 import { GoodIcon } from '../GoodIcon';
-import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, needName, nodeRecipes, inventoryLine, inventoryOpen, starCap, awayIds, basePlots, buildCost, buildable, buildingKey, buildingTree, laneOf, costView, eventBanner, relicIn, skillGlyph, slotOpen } from '../../engine/index';
+import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, baseBiomeLine, needName, nodeRecipes, inventoryLine, inventoryOpen, starCap, awayIds, basePlots, buildCost, buildable, buildingKey, buildingTree, laneOf, costView, eventBanner, relicIn, skillGlyph, slotOpen } from '../../engine/index';
 import { buildingImg, byId, findChoice, unitById } from '../look';
 import { Badge, Chip, Drawer, IconBtn, NodeCard, PortraitCard, Slot, num, tip, useNarrow, type BadgeSpec, type NodeState } from '../kit';
 import { EventBannerBox, LibraryGuide, RecipeNote } from './common';
@@ -26,7 +26,7 @@ import { SkillIcon } from '../SkillIcon';
 /** The doors with no cell of their own (ui-language.md: names in the tips). D-0596: Quests (the quest board) and Research are doors;
  *  the Library's cell opens its own card. */
 const DOORS: [string, string, string][] = [
-  ['board', 'Quests', '⚔️'], ['research', 'Research', '🌳'], ['weekplan', 'Week plan', '📋'], ['jobs', 'Jobs', '🧰'], ['roster', 'Roster', '👥'], ['unknowns', 'Unknowns', '❔'], ['inventory', 'Inventory', '🎒'], ['needs', 'Needs', '🍲'], ['stock', 'Stock', '📦'], ['prestige', 'Prestige', '◆'],
+  ['board', 'Quests', '⚔️'], ['research', 'Research', '🌳'], ['weekplan', 'Week plan', '📋'], ['jobs', 'Jobs', '🧰'], ['roster', 'Roster', '👥'], ['unknowns', 'Unknowns', '❔'], ['inventory', 'Inventory', '🎒'], ['needs', 'Needs', '🍲'], ['stock', 'Stock', '📦'], ['prestige', 'Prestige', '◆'], ['map', 'World map', '🗺️'],
 ];
 /** A building that owns a screen opens it from its cell (the base screen's listed open choice); the ⋯ opens its card. */
 const SCREEN_OF: Record<string, string> = {
@@ -308,6 +308,7 @@ export function BaseGrid({ s, cs, send, act, toast }: ScreenProps) {
   return (
     <section className="screen bscreen">
       <div className="bguide"><LibraryGuide s={s} cs={cs} send={send} /></div>
+      <p className="note" data-testid="base-biome">🗺️ {baseBiomeLine(s)}</p>
       <EventBannerBox s={s} cs={cs} send={send} />
       <div className="bwrap">
         <nav className="bdoors" data-testid="doors" aria-label="Doors">

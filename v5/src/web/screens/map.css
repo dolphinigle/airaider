@@ -1,0 +1,29 @@
+/* D-1125: the world map, plain (layout goes to playtest). The painting fills the width at its own 3:2; the code-drawn layer sits on it
+   in cell units. Labels carry a dark halo so they read on any ground (UI readability: contrast on every surface). */
+.wm-base { font-weight: 600; }
+.wm-frame { position: relative; width: 100%; aspect-ratio: 3 / 2; max-width: calc((100vh - 150px) * 1.5); margin: 0 auto; background: #2f5f86; border-radius: 6px; overflow: hidden; }
+.wm-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; user-select: none; }
+.wm-over { position: absolute; inset: 0; width: 100%; height: 100%; }
+.wm-tint { opacity: 0.22; pointer-events: none; }
+.wm-hover { fill: none; stroke: #fff8e0; stroke-width: 0.09; stroke-linejoin: round; pointer-events: none; }
+.wm-label { font-family: "Source Sans 3", sans-serif; fill: #fffaf0; stroke: rgba(20, 16, 10, 0.88); stroke-width: 0.09; paint-order: stroke; pointer-events: none; }
+.wm-label.b { font-weight: 700; }
+.wm-ring { fill: #fffaf0; stroke: rgba(20, 16, 10, 0.8); stroke-width: 0.05; }
+.wm-pin.d-medium .wm-ring { fill: #e8c25a; }
+.wm-pin.d-hard .wm-ring { fill: #d9672b; }
+.wm-pin.d-nightmare .wm-ring { fill: #a3332b; }
+.wm-pin.go .wm-ring { stroke: #fff; stroke-width: 0.12; }
+.wm-won circle { fill: #3f6b3a; stroke: #fffaf0; stroke-width: 0.05; }
+.wm-won text { fill: #fffaf0; font-weight: 700; font-family: "Source Sans 3", sans-serif; }
+.wm-basepin circle { fill: #c99a1c; stroke: #fffaf0; stroke-width: 0.08; }
+.wm-basepin > text { fill: #fffaf0; }
+.wm-home rect { pointer-events: none; }
+.wm-foot { margin-top: 6px; }
+.wm-walk { position: fixed; inset: 0; z-index: 60; background: rgba(10, 8, 5, 0.82); display: flex; align-items: center; justify-content: center; padding: 24px; cursor: pointer; }
+.wm-walk .wm-frame { max-width: calc((100vh - 48px) * 1.5); }
+.wm-path { stroke: #fffaf0; stroke-width: 0.1; stroke-dasharray: 0.25 0.22; stroke-linecap: round; opacity: 0.55; }
+.wm-path.done { opacity: 1; stroke: #e8c25a; }
+.wm-from { fill: #c99a1c; stroke: #fffaf0; stroke-width: 0.07; }
+.wm-token circle { fill: #23201b; stroke: #e8c25a; stroke-width: 0.08; }
+.wm-token text { fill: #e8c25a; }
+.wm-skip { position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); background: rgba(20, 16, 10, 0.85); color: #fffaf0; padding: 4px 12px; border-radius: 12px; font-size: 0.95rem; }

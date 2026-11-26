@@ -12,4 +12,5 @@ export * from './inventory';
 export * from './factions';
 export * from './chronicle';
 export * from './relations';
+export * from './world';
 export type { RngState } from '../rng';
