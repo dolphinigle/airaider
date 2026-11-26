@@ -862,3 +862,24 @@ So:
 - **Where a weekly squad pair settles** (weekly gain × 12, held to ±100): +58 at chemistry +10 (+77 with a shared building, Best friend); +36 / +48 at +5; +14 / +19 at 0; −29 / −38 at −10 (Rival).
 - **100 is for couples and kin,** through their fixed parts (lovers +35, a sibling +20).
 - **The first friendship** comes after about five quests together.
+
+441. **Great matches bond without a quest together: the pairing math.** The designer, verbatim: "ok i want the system so that, witht he bias thing, two mercs that have perfect chemistry may stil develop relationship even though they never go on quests etc." / "pls math it out."
+
+Claude's math (tools/relationships-pairing-math.py, expected values):
+- **Traits alone give almost no range:** 68% of pairs are at 0, and +6 is 0.5%. So chemistry gains a pair **spark**, a hidden roll made once per pair (2d6 − 7, so −5 to +5), like RimWorld's hidden compatibility. It also gains +1 for the same race.
+- **The spread then:** 3% of pairs reach +6 or more, 0.7% +8 or more. A merc's best match among 9 is typically +4 or +5; a quarter have +6 or better.
+- **Every interaction is size 6.** A shared building is one interaction every 3 weeks; the expected value is unchanged.
+- **Who starts a pairing:** each merc starts one each week with a chance set by its ties: 100% / 75% / 50% / 25% / 10% at 0 / 1 / 2 / 3 / 4+.
+- **With whom:** a partner weighs 2^(|chem| ÷ 2) × (1 + |opinion| ÷ 20), ×¼ for an untied pair when either has 3+ ties.
+- **Result for a pair meeting only through pairings,** both with no other ties:
+
+  | Chemistry | Tie | Settles at |
+  |---|---|---|
+  | +10 | Friend by week 6 | +51 |
+  | +8 | Friend by week 8 | +38 |
+  | +6 | Friend by week 16 | +21 |
+  | +5 or less | none | short of Friend |
+  | −10 | Rival by week 13 | −24 |
+  | −8 | none | −17 |
+
+  If both already hold 3 ties, even +10 stays at +9. So the busy start nothing new, and mercs settle at about 3 ties.
