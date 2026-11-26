@@ -28,6 +28,7 @@ import { seedRng } from '../rng';
 import { adoptPrep, checkPrep, keepPrep, prepMark } from './prep';
 import { P } from '../params';
 import { combineWeek, inventoryOpen } from '../inventory';
+import { factionWeek, factionsOpen, isFavourKey } from '../factions';
 
 export { weekPlan } from './plan';
 export { prepPending, reportPending } from './prep';
@@ -142,9 +143,9 @@ export function prestigeBreakdown(s: GameState) {
 }
 
 /** Screens that open from the base grid (D-0320). 'building' and 'merc' take an id. */
-const BASE_SCREENS: ScreenName[] = ['weekplan', 'jobs', 'training', 'contracts', 'forge', 'dorm', 'cells', 'pens', 'roster', 'unknowns', 'inventory', 'needs', 'stock', 'market', 'research'];
+const BASE_SCREENS: ScreenName[] = ['weekplan', 'jobs', 'training', 'contracts', 'forge', 'dorm', 'cells', 'pens', 'roster', 'unknowns', 'inventory', 'needs', 'stock', 'market', 'research', 'factions'];
 const LABEL: Partial<Record<ScreenName, string>> = {
-  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', contracts: 'Contracts Office', forge: 'Forge', dorm: 'Dormitory', cells: 'Prison', pens: 'Pens (Prison)', roster: 'Roster', unknowns: 'Unknowns', inventory: 'Inventory (consumables)', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research',
+  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', contracts: 'Contracts Office', forge: 'Forge', dorm: 'Dormitory', cells: 'Prison', pens: 'Pens (Prison)', roster: 'Roster', unknowns: 'Unknowns', inventory: 'Inventory (consumables)', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research', factions: 'Factions (favour)',
 };
 
 /** The phase's main screen, where `back` returns. */
@@ -168,7 +169,7 @@ export function weekChoices(s: GameState): Choice[] {
     if (sc === 'base') {
       out.push(endChoice(s));
       out.push({ id: 'board', label: 'Back to the quest board (change the plan)', group: 'open', cmd: { t: 'open', screen: 'board' } });
-      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Prison']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office'] || s.base.buildings[BROKER]) && (name !== 'forge' || forgeOpen(s)) && (name !== 'pens' || pensOpen(s)) && (name !== 'inventory' || inventoryOpen(s))) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
+      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Prison']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office'] || s.base.buildings[BROKER]) && (name !== 'forge' || forgeOpen(s)) && (name !== 'pens' || pensOpen(s)) && (name !== 'inventory' || inventoryOpen(s)) && (name !== 'factions' || factionsOpen(s))) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
       Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos).forEach((b, i) => out.push({ id: `b${i + 1}`, label: `Open ${b.name}`, group: 'open', cmd: { t: 'open', screen: 'building', id: b.name } }));
     }
     if (sc === 'board' || sc === 'roster') s.roster.mercs.forEach((m, i) => out.push({ id: `m${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
@@ -309,12 +310,13 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   for (const m of allUnits(s)) { const from = lv0.get(m.id) ?? m.level; if (m.level > from) { leveled[m.id] = { from, to: m.level }; tally(s, 'levelUp', m.level - from); } }
   const metLines = metWeekEnd(s, ev);             // 7d. D-0605: a met Stranger whose wait is up leaves
   const decay = decayWeek(s);                     // 7e. D-0790: the stock and the gold held decay, on what the week left
+  const factionLines = factionWeek(s, ev);        // 7f. D-1122: favour decays by its ladder step; the factions' lanes fill and their rewards arrive
 
   const made: Record<string, number> = {};
   for (const w of work) for (const [g, n] of Object.entries(w.made)) made[g] = (made[g] ?? 0) + n;
   const run = away.length ? s.quest.run : null;
   const net: Record<string, number> = {}; // the designer (2026-11-09): the report's overall plus and minus of each good
-  for (const g of new Set([...Object.keys(stock0), ...Object.keys(s.stock)])) { const d = (s.stock[g] ?? 0) - (stock0[g] ?? 0); if (Math.abs(d) > 1e-9) net[g] = d; }
+  for (const g of new Set([...Object.keys(stock0), ...Object.keys(s.stock)])) { const d = (s.stock[g] ?? 0) - (stock0[g] ?? 0); if (Math.abs(d) > 1e-9 && !isFavourKey(g)) net[g] = d; } // D-1122: favour is not a goods line
   const skillUps = reportSkillUps(s, ev.slice(ev0)); // D-0543: the skills raised this week (work, lessons, quest use, loans)
   const skillXp = reportSkillXp(s, ev.slice(ev0), skillUps); // D-1020: every skill trained this week, its source and its bar
   const report: WeekReport = {
@@ -330,7 +332,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     rungs: ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.rung ? [e.rung] : [])), // D-0593: the rungs paid this week, for the popup
     forged: forged ? { relic: forged.relic, reforged: forged.reforged, by: forged.by } : null, // D-0802: the relic the Forge made (or re-forged), for the reveal
     combined: combined ? { relic: combined.relic } : null, // D-0968: the combined relic, for the foresee copy's AI name
-    lines: [`Gold ${gold0} → ${s.gold}.`, ...forgeLines, ...combineLines, ...wardLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...lessonSummary(s, work, gone)],
+    lines: [`Gold ${gold0} → ${s.gold}.`, ...forgeLines, ...combineLines, ...wardLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...factionLines, ...lessonSummary(s, work, gone)],
   };
   report.notes = weekNotes(s, report, away, ev.slice(ev0)); // D-0600, D-0607: the week's speakers, one list for the stock lines and the AI (flavor, D-0467)
   s.report = report;
@@ -529,7 +531,7 @@ export interface StockGroupView { name: string; total: number; change: number; w
  */
 export function stockView(s: GameState, expected: WeekPreview | null = previewWeek(s)): { goods: GoodLine[]; groups: StockGroupView[] } {
   const f = new Map((expected?.goods ?? []).map(g => [g.good, g]));
-  const goods = [...new Set([...Object.keys(s.stock), ...f.keys()])].filter(g => (s.stock[g] ?? 0) > 0.05 || f.has(g))
+  const goods = [...new Set([...Object.keys(s.stock), ...f.keys()])].filter(g => !isFavourKey(g) && ((s.stock[g] ?? 0) > 0.05 || f.has(g))) // D-1122: favour shows on Factions
     .sort((a, b) => (GOODS[a]?.tier ?? 9) - (GOODS[b]?.tier ?? 9) || a.localeCompare(b))
     .map((good): GoodLine => {
       const x = f.get(good), stock = s.stock[good] ?? 0, net = x?.net ?? 0, weeks = lastsWeeks(stock, net);

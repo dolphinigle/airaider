@@ -10,11 +10,13 @@ import type { BuildingState, GameState, TilePlan, TileRow } from '../types';
 import { haltsGood } from '../calendar';
 import { activeNodes } from './rules';
 import { goodValue, isProduction, recipesAt, treeOf, unitWork, inputUnits } from './tree';
+import { EMBASSY, FAVOUR_KEYS } from '../factions/keys';
 
 const EPS = 1e-9;
 
 /** The goods a production building may make now: its starting goods plus its active yield upgrades (D-0303). */
 export function unlockedGoods(s: GameState, b: BuildingState, act = activeNodes(s, b)): string[] {
+  if (b.name === EMBASSY) return [...FAVOUR_KEYS]; // D-1122: every faction's favour, from Build (each tile set to the faction it lobbies)
   const def = BUILDINGS[b.name]!;
   return [...def.base.goods, ...treeOf(b.name).filter(n => n.kind === 'yield' && act[n.id]).map(n => n.good!)];
 }
@@ -52,6 +54,7 @@ export const keysCheapFirst = (building: string, good: string): string[] =>
 /** D-0549: a new production building's tiles: P.base.tile.start, painted with its starting goods in turn (each its cheapest recipe). */
 export function startTiles(name: string): (string | null)[] {
   if (!isProduction(name)) return [];
+  if (name === EMBASSY) return Array<string | null>(P.base.tile.start).fill(null); // D-1122: the player picks whom to lobby
   const goods = BUILDINGS[name]!.base.goods;
   return Array.from({ length: P.base.tile.start }, (_, i) => { const g = goods[i % goods.length]; return g ? keysCheapFirst(name, g)[0]! : null; });
 }
@@ -62,7 +65,7 @@ const tileCost = (_name: string, k: number): number => P.base.tile.goldBase + P.
 export const tilePrice = (b: BuildingState): number => tileCost(b.name, Math.max(0, b.tiles.length - P.base.tile.start));
 /** The paint a bought tile copies: the last painted tile's (else the building's first starting good, its cheapest recipe). */
 export const lastGood = (b: BuildingState): string | null => {
-  const g = BUILDINGS[b.name]?.base.goods[0];
+  const g = BUILDINGS[b.name]?.base.goods[0]; // the Embassy has none: a bought tile copies the last faction painted, else stays empty
   return [...b.tiles].reverse().find((k): k is string => !!k) ?? (g ? keysCheapFirst(b.name, g)[0]! : null);
 };
 /** D-0549: the gold every tile bought so far cost (each at its price then), over the base: the bench's tile sink. */

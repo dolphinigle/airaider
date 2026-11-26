@@ -9,4 +9,5 @@ export * from './text';
 export * from './events';
 export * from './contracts';
 export * from './inventory';
+export * from './factions';
 export type { RngState } from '../rng';

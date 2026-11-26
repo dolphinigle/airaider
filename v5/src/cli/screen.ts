@@ -5,6 +5,7 @@
 import type { Choice, GameEvent, GameState } from '../engine/types';
 import { NEED_OF, P, decayText, itemMoment, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, injuryLabel, worstInjury, isHalt, isPlaceNode, levelNote, levelSummary, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, rationView, reportTalk, topBar } from '../engine/index';
 import { BATTLE_ITEMS, BUILDINGS, JOBS } from '../engine/data';
+import { factionLines } from '../engine/index';
 import { r1, skillXpLines, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
 import { RESEARCH_INLINE } from './screens/research';
@@ -63,7 +64,7 @@ function effectOf(s: GameState, building: string, w?: { unit: string; note?: str
   // a gatherer or workshop whose work made no goods says so (E-0042 r7: a T1 Smithy's Smith read "→ its effect" for weeks)
   const cat = BUILDINGS[building]?.category;
   if (cat === 'Gatherers' || cat === 'Workshops') return 'made nothing (no ticked good it can make now: see its card)';
-  return ({ Inn: 'recruits (Strangers at the Inn next week)', Market: 'opens the full stall: recruits and other Unknowns, premiums', 'Training Ground': 'teaches its students', 'Training Pit': 'trains the Trainees and the captives\' lessons', 'Contracts Office': 'raises what next week\'s offers pay' } as Record<string, string>)[building] ?? 'its effect';
+  return ({ Inn: 'recruits (Strangers at the Inn next week)', Embassy: 'made no favour (set its tiles to the factions it lobbies: see its card)', 'Training Ground': 'teaches its students', 'Training Pit': 'trains the Trainees and the captives\' lessons', 'Contracts Office': 'raises what next week\'s offers pay' } as Record<string, string>)[building] ?? 'its effect';
 }
 
 const arrow = (d: number): string => (d > 0.05 ? ` ▲${r1(d)}` : d < -0.05 ? ` ▼${r1(-d)}` : '');
@@ -131,7 +132,7 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
   },
 };
 
-const RENDER: Partial<Record<GameState['screen']['name'], Render>> = { ...WEEK_SCREENS, ...BASE_SCREENS, ...ROSTER_SCREENS, ...QUEST_SCREENS, ...CONTRACT_SCREENS };
+const RENDER: Partial<Record<GameState['screen']['name'], Render>> = { ...WEEK_SCREENS, ...BASE_SCREENS, ...ROSTER_SCREENS, ...QUEST_SCREENS, ...CONTRACT_SCREENS, factions: factionLines }; // D-1122: the engine words the Factions screen
 
 /** The whole screen: header, the screen's lines (generic fallback: the screen name), numbered choices. */
 export function renderScreen(s: GameState, cs: Choice[], view?: string[]): string {

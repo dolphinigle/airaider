@@ -38,6 +38,7 @@ import {
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
+import { EMBASSY, decayAt, favourKey } from '../engine/factions';
 import { TOGGLE_LIFT, baseSlots, goodLevel, levelCap, hasWorkerJob, workerW, workerWp, itemDrawShare, rationDraw, needItems, needServing, openSlots, seedGold, servedItems, toggleCap, toggleLevel, toggleUnits, unlockedGoods } from '../engine/base';
 
 // ------------------------------------------------------------ the policy's own knobs (a player's habits, not game rules)
@@ -55,13 +56,18 @@ export const HABITS = {
   riskyWin: 0.9,          // ... with a badly hurt merc in the squad, only this sure and with nobody expected down
   wageReserveWeeks: 1,    // keeps this many weeks of wages in gold after a gold purchase
   pileWeeks: 15,          // gold above this many weeks of wages is spare (the Market, forging)
-  traderTicketSlot: 40,   // E-0353: the Trader's place ranks here while a ticket would have a place and gold (above a hand that would idle at 35)
+  // D-1122 (the Embassy, D-1103 points 351, 356): a sensible simple habit, no balancing: research it once the Market stands at tier 2 or
+  // more (embassyWant), staff one Envoy (embassySlot, above an idle hand's 11 and below every short good's maker), and lobby the one faction
+  // whose lean it likes, the Gold lean, up to its value step and its week's decay (so the value lane pays); D-1122 removed the Trader's habits
+  embassyWant: 30,
+  embassySlot: 30,
+  embassyFaction: 'kingdom',
+  embassyHold: 40,
   premiumWeeks: 4,        // B2 (E-0110): a premium ticket is bought from gold past the goal's own and this many weeks of wages (it was pileWeeks: the Trader almost never worked)
   levelWeeks: 6,           // D-0931 (E-0368): a good's spending level goes up a step while Morale walls a unit and the stock holds this many weeks of the raised draw; down when under levelLow weeks
   levelLow: 2,
   liftWant: 70,            // D-0929: a portions node while a unit is Morale-walled (else 25)
   urgentWeeks: 2,         // a maker of the goal's goods keeps making a used good only while it has under this many weeks of use
-  traderWeeks: 4,         // a goal short of goods puts a Trader to work once gold covers its gold plus this many weeks of wages
   prestigeMargin: 0.03,   // keeps this share of Prestige held free (goers take no Prestige Job, so dips are small)
   minScore: 20,           // a purchase scored below this is never wanted
   replaceMargin: 2,       // a recruit replaces the weakest merc when it scores this much higher
@@ -1084,14 +1090,7 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
   // recruits are the main gacha (D-0291); with rooms full and every built Job covered, it only fishes for upgrades
   if (b === CAPTIVE_MARKET) return !copy && (wantsCaptive(s) || (!!s.base.buildings[BROKER] && freePens(s) > 0 && !HABITS.ignoreOptional)) ? HABITS.slaverSlot : 0; // D-1095: a Trafficker (a free captive a week) while another captive is wanted: a thrall, or the Broker's Hall's stock
   if (b === 'Inn') return fighterShort(s) ? 97 : freeRooms(s) > 0 || x.jobGap ? 88 : 50;
-  // spare gold and a goal short of goods the small stock does not cover: the Trader turns the gold into the goods (D-0308: the
-  // Market replaces day labor; D-0329: the small stock sells without one) (E-0039 r3: at 15 weeks of wages the Trader stayed
-  // home while 1.3k gold sat and the goal waited on goods for months); a pile staffs one too (the full stall, premium tickets)
-  // D-0795: an Unknown on the stall sells to whoever looks, so no Trader is staffed only to buy one (the premium habit of B2 and the bodies habit of D-0788 are gone)
-  // E-0353 (D-0795: an Unknown shows 10% of weeks with nobody at the stall, 35% with a Trader, and premiums only with one): a hand that
-  // would idle works the stall while a ticket would have a place (a free room, a free pen) and the gold past the goal's to buy it
-  const ticketRoom = (freeRooms(s) > 0 && fitsMine(s, 'merc')) || (freePens(s) > 0 && !HABITS.ignoreOptional); // D-0813: the manpower limit as a full house
-  if (b === 'Market') return x.goodsWall && s.gold > HABITS.traderWeeks * wages + x.goalGold ? 91 : s.gold > HABITS.pileWeeks * wages ? 55 : ticketRoom && s.gold > HABITS.premiumWeeks * wages + x.goalGold ? HABITS.traderTicketSlot : 15;
+  if (b === EMBASSY) return copy ? 0 : HABITS.embassySlot; // D-1122: one Envoy (the Market's Trader is gone, D-1103 point 356)
   if (b === PIT) return s.roster.pens.length && !HABITS.ignoreOptional ? (openRequests(s).length ? HABITS.pitHallSlot : HABITS.pitSlot) : 20; // D-0428: the Trainer's WP are the captives' lessons; D-1094 point 32 (3): with requests open a Trainer earns as a quest does
   if (b === 'Training Ground') return 20;
   return 20;
@@ -1777,6 +1776,7 @@ function seekAct(s: GameState): Act | null {
  * Workshop spread one worker over seven goods and made about 0.1 clay a week while every tier-4 step waited on clay).
  */
 function wantedTicks(s: GameState, b: string): Set<string> | null {
+  if (b === EMBASSY) return new Set([favourKey(HABITS.embassyFaction)]); // D-1122: the one faction it lobbies
   const bs = s.base.buildings[b]!, goods = unlockedGoods(s, bs), top = wantedGoal(s);
   const wall = new Set(top?.short.includes('goods') ? top.materials : []), now = nowGoods(s), next = wantedGoods(s);
   // the goal's materials, and their recipe inputs while short of what the goal needs made (E-0039 r6)
@@ -1863,8 +1863,8 @@ function targetsAct(s: GameState): Act | null {
   for (const b of Object.values(s.base.buildings)) {
     if (!b.tiles.length) continue;
     const at: Target = { screen: 'building', id: b.name };
-    for (const g of unlockedGoods(s, b)) { // a dimmed tier's goods can't take a target
-      const cur = b.targets?.[g], n = enoughOf(s, g);
+    for (const g of b.name === EMBASSY ? [favourKey(HABITS.embassyFaction)] : unlockedGoods(s, b)) { // a dimmed tier's goods can't take a target
+      const cur = b.targets?.[g], n = b.name === EMBASSY ? Math.ceil(HABITS.embassyHold + decayAt(HABITS.embassyHold)) : enoughOf(s, g); // D-1122: hold the value step
       // re-set when it should make more, or when the target is well above what is enough (a goal bought, use fallen)
       // E-0368: lowered only by more than targetLowerGap units too (x5 seed 1 week 96: iron ore 1 <-> 4 with the goal, for 5,000 picks)
       if (cur == null || n > cur || (n < HABITS.targetSlack * cur && cur - n > HABITS.targetLowerGap)) return { at, cmd: { t: 'makeUntil', building: b.name, good: g, n } };
@@ -2252,6 +2252,7 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   // production: goods served now (or the next cost rung's materials) first; the next need tier's goods later
   else if (sec === 'Gatherers' || sec === 'Workshops') v = starvesNeed(s, id) ? HABITS.starvedNeed : makesWanted(id, nowGoods(s)) ? 60 : makesWanted(id, wanted) ? 35 : 12;
   else if (id === 'Training Ground') v = 25;
+  else if (id === EMBASSY) v = (s.base.buildings.Market?.tier ?? 0) >= 2 ? HABITS.embassyWant : 0; // D-1122: factions at the start of T2
   // E-0376 round 5 (D-1050's WALK_OFFICE, D-1053): the walkthrough buys it at Lv 2: its first board needs no hand and an offer's surplus
   // (contracts.surplusWp, about 1 WP a week at Lv 2) pays a T1 price back in about three weeks, so a sensible player opens it right after the Mess Hall
   // (and "finish what it started" does not hold it back: rawCandidates)

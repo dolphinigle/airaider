@@ -12,13 +12,14 @@
 import { P } from '../params';
 import { float, pick, weighted, type RngState } from '../rng';
 import { GOODS } from '../data';
-import type { Drop, GameEvent, GameState, Item, Lootbox, Ticket } from '../types';
+import type { Drop, GameEvent, GameState, Item, Lean, Lootbox, Ticket } from '../types';
 import { goodValue } from '../base/tree';
 import { forgeOpen } from '../roster/forge';
 import { pensOpen } from '../roster/captives';
 import { promiseLean } from '../roster/tickets';
 import { valueStar } from '../roster/value';
 import { newTicket, prepareUnit } from '../roster';
+import { ticketLine } from '../text';
 import { giveItem, itemName, withSkill } from '../inventory';
 import { RARITY, boxIr, itemStars, itemValue, levelTier, lootTable, revealStars, tierOdds, unitTicketValue, type LootOption, type LootRow } from './table';
 import { tally } from '../util';
@@ -34,6 +35,11 @@ export interface LootOpts {
   lean?: readonly string[]; // rows leaned (the War Room, D-1099 points 6, 17): each row's weight x leanMult
   leanMult?: number;       // the lean's multiplier (P.loot.leanMult; the War Room's super lean P.loot.superLeanMult)
   inBox?: boolean;         // a lootbox's contents: no box row (D-1099 points 2, 20: gold is drawn inside)
+  // D-1122 (D-1103 points 398, 426-430): a faction's own table (factions/loot.ts factionLootRows), its favoured goods (each weighing
+  // P.factions.leanWeight in a goods draw) and its race (every recruit and captive ticket of it)
+  rows?: readonly LootRow[];
+  goods?: readonly string[];
+  race?: string;
 }
 /** A pull: the things and the gold the rest was paid in. */
 export interface LootPull { drops: Drop[]; gold: number }
@@ -87,12 +93,16 @@ function make(s: GameState, row: LootRow, o: LootOption, tier: number, left: num
   switch (o.thing) {
     case 'gold': return { drop: null, took: 0, ends: true };
     case 'goods': {
-      const good = pick(r, goodsOf(o.goodsTier).filter(g => unitGold(g) * price <= left)), per = unitGold(good) * price, qty = Math.floor(left / per);
+      const fits = goodsOf(o.goodsTier).filter(g => unitGold(g) * price <= left);
+      const good = opts.goods?.length ? weighted(r, fits, g => (opts.goods!.includes(g) ? P.factions.leanWeight : 1)) : pick(r, fits); // D-1122: a faction's goods weigh 5
+      const per = unitGold(good) * price, qty = Math.floor(left / per);
       return { drop: { kind: 'goods', good, qty, value: Math.round(qty * per), tier }, took: qty * per, ends: true };
     }
     case 'recruit': case 'captive': {
       // a unit ticket's star is its leans' (roster unitTicketStar): one Guaranteed lean at the drawn star makes it that star (Claude's; a 1★ is plain)
-      const t = newTicket(s, o.thing, o.star, opts.level, opts.from, o.star >= 1.5 ? [promiseLean(r, o.star)] : [], false), v = unitTicketValue(o.star);
+      const race: Lean[] = opts.race ? [{ group: 'Trait', kind: 'race', name: opts.race, strength: 'guaranteed' }] : []; // D-1122: a faction's tickets are of its race
+      const t = newTicket(s, o.thing, o.star, opts.level, opts.from, [...(o.star >= 1.5 ? [promiseLean(r, o.star)] : []), ...race], false), v = unitTicketValue(o.star);
+      if (race.length) { t.star = o.star; t.text = ticketLine(s, t); } // the race lean is the faction's promise, not a star of its own
       return { drop: { kind: 'ticket', ticket: t, value: Math.round(v * price), tier }, took: v * price, ends: false };
     }
     case 'material': {
@@ -108,7 +118,7 @@ function make(s: GameState, row: LootRow, o: LootOption, tier: number, left: num
     case 'item': {
       let it: Item = o.item;
       if (o.budgetStar) { const fits = itemStars(it.kind, it.form).filter(x => itemValue({ ...it, star: x }) * price <= left); it = { ...it, star: fits.at(-1)! }; }
-      it = withSkill(r, it);
+      it = row.skills?.length ? { ...it, skill: pick(r, row.skills) as Item['skill'] } : withSkill(r, it); // D-1122: a faction's own row names one of its skills
       const v = itemValue(it);
       return { drop: { kind: 'item', item: it, value: Math.round(v * price), tier }, took: v * price, ends: false };
     }
@@ -117,7 +127,7 @@ function make(s: GameState, row: LootRow, o: LootOption, tier: number, left: num
 
 /** The pull (design/loot.md "The pull"): fills all of `budget`; the drops in the order drawn and the rest in gold. */
 export function loot(s: GameState, budget: number, opts: LootOpts): LootPull {
-  const r = s.rng, L = P.loot, rows = lootTable(), drops: Drop[] = [];
+  const r = s.rng, L = P.loot, rows = opts.rows ?? lootTable(), drops: Drop[] = [];
   let left = Math.max(0, budget), gold = 0, nonGold = 0;
   while (left >= 1 && nonGold < L.draws) {
     left *= 1 + (float(r) * 2 - 1) * L.variance; // D-1098 point 32: each draw the budget left x the ±10% variance

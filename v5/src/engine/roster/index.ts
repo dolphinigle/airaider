@@ -958,49 +958,41 @@ export function rowMeanStar(steps: number, rows: number[][] = P.quest.innRows): 
   return w > 0 ? row.reduce((a, x, i) => a + (1 + 0.5 * i) * x, 0) / w : 1;
 }
 
-/** D-0300, D-0329, D-0795: the full goods stall needs the Market's Trader in its Job; the small stock (goods), any Unknown on the stall and selling never do. */
-/** A Trader at work this week: one not away on the planned quest (an away worker's slot idles, as every Job's; playtest round 6). */
-export const traderAtWork = (s: GameState): boolean => {
-  const away = new Set(s.phase === 'plan' ? s.quest.plan.squad : []), b = s.base.buildings.Market;
-  if (!b) return false;
-  return b.jobs[0]!.workers.slice(0, activeSlots(activeNodes(s, b), 0, 'Market')).some(id => !away.has(id)); // D-0780: a Trader in a closed place is no Trader
-};
+/** D-1122 (D-1103 point 356): the Market has no Trader: with the Market built (or a Travelling Merchant's stall) every ware sells. */
+export const stallOpen = (s: GameState): boolean => !!s.base.buildings.Market;
 
-/** The Market Unknowns' quality-star row steps: as the Inn's, one up per P.quest.innRowPerOutput of Trader output above 1 (D-0300: quality, never price; D-0770). */
-export const marketSteps = (s: GameState): number => Math.max(0, (buildingOutput(s, 'Market') - 1) / P.quest.innRowPerOutput);
-/** D-0770: the table and steps a Market ware's star is read from: with the Trader's work (or `up` rows above, a premium) the Inn's table;
- *  with no Trader at work and no rows up, the old no-Trader row (P.quest.marketNoTrader), as before. */
-export function marketTable(s: GameState, up = 0): { steps: number; rows: number[][] } {
-  return buildingOutput(s, 'Market') > 0 || up > 0 ? { steps: marketSteps(s) + up, rows: P.quest.innRows } : { steps: 0, rows: [P.quest.marketNoTrader] };
+/** D-1122 (D-1103 point 356: no Effectiveness; "its upgrades raise the tiers of the items it offers"): the table and steps a Market
+ *  Unknown's star is read from, by the Market's tier: tier 1 the old stall row (P.quest.marketNoTrader), each tier step above it a row
+ *  of the Inn's table (D-0770's Trader rows, now read at the tier: tier 2 the first). Was the Trader's work (D-0770). */
+export function marketTable(s: GameState): { steps: number; rows: number[][] } {
+  const mt = s.base.buildings.Market?.tier ?? 1;
+  return mt >= 2 ? { steps: mt - 2, rows: P.quest.innRows } : { steps: 0, rows: [P.quest.marketNoTrader] };
 }
 
 /**
- * The week's stall (D-0300, D-0305, D-0320, D-0329, D-0795; balance.md "Market"): P.start.marketWares goods bundles (goods of tier ≤
- * the base's highest tier + 1, most of them goods the base uses or builds with) and the standing goods. D-0795: by chance one of the
- * week's wares is instead a plain Unknown of any kind at the roster's median level (P.roster.marketTicket.none when no Trader worked
- * the stall this week, .trader when one did: worked is read as the star row reads it, the Market's output), and each Market tier's
- * premium shows by chance (.premium), only when a Trader worked it. A good's price is its tier's P.quest.goodsMarkup × value (D-1025), an Unknown's P.quest.marketMarkup × value (premium:
- * P.quest.premiumMarkup), so a bought Unknown always costs more than it sells for (D-0300). An Unknown on the stall sells to whoever
- * looks; the small stock (needsTrader false) is the goods among the first P.roster.marketSmallWares wares and the standing goods up
- * to P.roster.marketSmallGoodTier at the smallest bundle (D-0329).
+ * The week's stall (D-0300, D-0305, D-0320, D-0795; balance.md "Market"; D-1122, D-1103 point 356: no Trader, no toggles, no
+ * Effectiveness, no premium Unknowns): P.start.marketWares goods bundles (goods of tier <= the Market's tier, most of them goods the base
+ * uses or builds with) and the standing goods (the tier-1 goods, the build materials and the built need buildings' goods up to its tier,
+ * in the tier's bundle). By chance one of the week's wares is instead a plain Unknown of any kind at the roster's median level:
+ * P.roster.marketTicket.none at tier 1, .trader by tier from tier 2 (D-0811's staffed odds, now the tier's). A good's price is its
+ * tier's P.quest.goodsMarkup x value (D-1025), an Unknown's P.quest.marketMarkup x value, so a bought Unknown always costs more than
+ * it sells for (D-0300). Every ware sells to whoever looks (`needsTrader` false, `premium` false, `small` null).
  */
 export function restockMarket(s: GameState): Ware[] {
   const r = s.rng, q = P.quest, ro = P.roster, levels = s.roster.mercs.map(m => m.level).sort((a, b) => a - b);
-  const level = levels.length ? levels[Math.floor(levels.length / 2)]! : 1, top = levels.at(-1) ?? 1;
-  const topTier = Math.max(1, ...Object.values(s.base.buildings).map(b => b.tier));
-  const goods = Object.values(GOODS).filter(g => g.tier <= topTier + 1);
+  const level = levels.length ? levels[Math.floor(levels.length / 2)]! : 1;
+  const mt = s.base.buildings.Market?.tier ?? 1;
+  const goods = Object.values(GOODS).filter(g => g.tier <= mt); // D-1122: the Market's tier is the top tier of the goods it offers
   // E-0039 round 2: the base's own goods fill most goods wares, so gold can buy the bulk it builds with (D-0308: the Market replaces day labor)
   const own = ownGoods(s), mine = goods.filter(g => own.has(g.name));
-  const ware = (w: Pick<Ware, 'kind' | 'ticket' | 'good' | 'qty' | 'price'> & Partial<Ware>): Ware => ({ id: newId(s, 'w'), sold: false, needsTrader: true, premium: false, small: null, ...w });
-  // D-0795: an Unknown on the stall can be bought by whoever looks (the Trader's part is that one turns up)
-  const ticketWare = (t: Ticket, markup = q.marketMarkup): Ware => ware({ kind: 'ticket', ticket: t, good: null, qty: 1, price: Math.round(markup * ticketValue(t)), needsTrader: false });
+  const ware = (w: Pick<Ware, 'kind' | 'ticket' | 'good' | 'qty' | 'price'> & Partial<Ware>): Ware => ({ id: newId(s, 'w'), sold: false, needsTrader: false, premium: false, small: null, ...w });
+  const ticketWare = (t: Ticket, markup = q.marketMarkup): Ware => ware({ kind: 'ticket', ticket: t, good: null, qty: 1, price: Math.round(markup * ticketValue(t)) });
   // D-0426: food costs P.calendar.winterFoodMult times as much in a halt week (winter), the week the stall is stocked; D-0800: on goodValue, the one value
   const goodsPrice = (g: string, qty: number): number => Math.round(qty * stallGold(g) * marketMult(s, g)); // D-1025: the tier's markup
   const out: Ware[] = [];
   // quests.md Open details "Market stock" (Claude's reading, E-0039 r4, ruling e): the stall always stocks the tier-1 goods,
   // wood first, and the build materials up to its own tier, each a bundle that deepens with its tier, so gold always has a use
-  // (r3: gold piled to 1,290 while every build waited on wood the stall never offered)
-  const mt = s.base.buildings.Market?.tier ?? 1, qty = ro.marketStandingQty[Math.min(ro.marketStandingQty.length, mt) - 1]!, smallQty = ro.marketStandingQty[0]!;
+  const qty = ro.marketStandingQty[Math.min(ro.marketStandingQty.length, mt) - 1]!;
   // E-0039 r5: from Market T2, also the goods of the built need buildings' items up to its tier, so gold buys Morale without a
   // production chain (playtest 4: gold piled from week 20 while tier-2 items waited on a Farm or a Workshop)
   const needGoods = Object.keys(s.base.buildings).filter(b => NEED_OF[b]).flatMap(b => needItems(NEED_OF[b]!)).filter(i => i.tier >= 2 && i.tier <= mt && mt >= ro.marketNeedFrom).flatMap(i => i.goods).filter(g => (GOODS[g]?.tier ?? 9) <= mt);
@@ -1009,17 +1001,11 @@ export function restockMarket(s: GameState): Ware[] {
   const ars = s.base.buildings[P.items.building], arsAct = ars ? activeNodes(s, ars) : {};
   const itemGoods = BATTLE_ITEMS.filter(d => (arsAct[`special:${d.unlock}`] ?? 0) > 0).flatMap(d => d.goods);
   const standing = [...new Set(['wood', ...Object.values(GOODS).filter(g => g.tier === 1).map(g => g.name), ...Object.entries(LEDGER.buildMaterials).filter(([, t]) => t <= mt).map(([g]) => g), ...needGoods])];
-  // D-0329 ("SMALL amount of items"): without a Trader only the low-tier standing goods sell, in the smallest bundle; the Trader
-  // opens the rest and the tier's bundle
-  for (const g of standing) {
-    const small = (GOODS[g]?.tier ?? 1) <= ro.marketSmallGoodTier;
-    out.push(ware({ kind: 'goods', ticket: null, good: g, qty, price: goodsPrice(g, qty), needsTrader: !small, small: small && qty > smallQty ? { qty: smallQty, price: goodsPrice(g, smallQty) } : null }));
-  }
-  // E-0371: an unlocked item's good not already standing: a pack's small bundle (P.roster.marketItemQty), no Trader needed
-  for (const g of [...new Set(itemGoods)].filter(x => !standing.includes(x))) { standing.push(g); out.push(ware({ kind: 'goods', ticket: null, good: g, qty: ro.marketItemQty, price: goodsPrice(g, ro.marketItemQty), needsTrader: false })); }
-  const worked = buildingOutput(s, 'Market') > 0, odds = ro.marketTicket;
+  for (const g of standing) out.push(ware({ kind: 'goods', ticket: null, good: g, qty, price: goodsPrice(g, qty) }));
+  // E-0371: an unlocked item's good not already standing: a pack's small bundle (P.roster.marketItemQty)
+  for (const g of [...new Set(itemGoods)].filter(x => !standing.includes(x))) { standing.push(g); out.push(ware({ kind: 'goods', ticket: null, good: g, qty: ro.marketItemQty, price: goodsPrice(g, ro.marketItemQty) })); }
   // D-0795: at most one plain Unknown a week, by chance; it takes the last of the week's wares' places
-  const ticketAt = chance(r, worked ? traderTicketChance(mt) : odds.none) ? P.start.marketWares - 1 : -1; // D-0811: by the Market's tier with a Trader
+  const ticketAt = chance(r, marketTicketChance(mt)) ? P.start.marketWares - 1 : -1;
   // E-0353 (D-0802): the week's wares are distinct goods, none already on the stall (the standing goods included); a repeat only
   // when fewer goods are eligible than wares (a tier-3 stall had sold "Water x5" three times)
   const onStall = new Set<string>(standing), fresh = (xs: typeof goods): typeof goods => xs.filter(g => !onStall.has(g.name));
@@ -1032,29 +1018,18 @@ export function restockMarket(s: GameState): Ware[] {
       const pool = mine.length && chance(r, ro.marketOwnGoods) ? (fresh(mine).length ? fresh(mine) : fresh(goods)) : fresh(goods);
       const g = pick(r, pool.length ? pool : goods);
       onStall.add(g.name);
-      out.push(ware({ kind: 'goods', ticket: null, good: g.name, qty: ro.marketGoodsQty, price: goodsPrice(g.name, ro.marketGoodsQty), needsTrader: i >= ro.marketSmallWares })); // D-0329: the first few are the small stock
+      out.push(ware({ kind: 'goods', ticket: null, good: g.name, qty: ro.marketGoodsQty, price: goodsPrice(g.name, ro.marketGoodsQty) }));
     }
-  }
-  // D-0329: premium tickets, the late gold sink: at the roster's top level, the quality-star row P.roster.premiumRows above the wares'
-  // and P.roster.premiumStarUp on top, so a premium is always better than the same row's plain ware (never a 5★ floor). D-0795: each
-  // Market tier's by chance, only when a Trader worked the stall
-  for (let i = 0; worked && i < mt; i++) {
-    if (!chance(r, odds.premium)) continue;
-    const kind = drawKind(s);
-    const pt = marketTable(s, ro.premiumRows), star = Math.min(4.5, rowStar(s, pt.steps, pt.rows) + ro.premiumStarUp);
-    // a unit premium promises its star (roster's promiseLean, D-0464 item 3 with D-0466), so it is never the plain 1★; a Material's star is inherent
-    out.push({ ...ticketWare(newTicket(s, kind, star, top, 'market', kind === 'material' ? [] : [promiseLean(s.rng, star)]), q.premiumMarkup), premium: true });
   }
   return out;
 }
-/** D-0811: the chance a Trader at work brings the week's plain Unknown, by the Market's tier (P.roster.marketTicket.trader for tiers 2 / 3 / 4; below tier 2 the first). */
-export const traderTicketChance = (tier: number): number => { const t = P.roster.marketTicket.trader; return t[Math.min(t.length - 1, Math.max(0, tier - 2))]!; };
+/** D-0795, D-0811, D-1122: the chance the week's plain Unknown turns up, by the Market's tier (P.roster.marketTicket: `none` at tier 1, `trader` for tiers 2 / 3 / 4). */
+export const marketTicketChance = (tier: number): number => { const o = P.roster.marketTicket; return tier < 2 ? o.none : o.trader[Math.min(o.trader.length - 1, tier - 2)]!; };
 /** D-0795, D-0811: the stall's line on how often an Unknown turns up, for both UIs (the numbers are P.roster.marketTicket's; with a state, this Market tier's chance). */
 export const marketTicketText = (s?: GameState): string => {
   const o = P.roster.marketTicket, pc = (x: number): string => `${Math.round(x * 100)}%`, tier = s?.base.buildings.Market?.tier;
-  const byTier = o.trader.map((x, k) => `${pc(x)} at tier ${k + 2}`).join(', ');
-  const now = tier != null && tier >= placeTier('Market') ? ` (this Market, tier ${tier}: ${pc(traderTicketChance(tier))})` : '';
-  return `Strangers turn up rarely without a Trader, often with one: an Unknown ${pc(o.none)} of weeks with no Trader; with one ${byTier}${now}; with a Trader each Market tier also brings a premium ${pc(o.premium)} of weeks. Anyone can buy one that shows.`;
+  const byTier = [o.none, ...o.trader].map((x, k) => `${pc(x)} at tier ${k + 1}`).join(', ');
+  return `An Unknown turns up on the stall some weeks: ${byTier}${tier != null ? ` (this Market, tier ${tier}: ${pc(marketTicketChance(tier))})` : ''}; each tier step also raises its star and the tier of the goods sold. Anyone can buy one that shows.`;
 };
 
 /**
@@ -1082,15 +1057,12 @@ export function openForge(s: GameState, ev: GameEvent[]): void {
 }
 
 /**
- * What a ware sells for now (D-0300, D-0329), for both UIs and the buy: the full bundle with a Trader at work, a standing
- * good's small bundle without one; `why` names what stops the buy (null: it can be bought). Loop.md checklist 16: gold ≥ 0 and ≥ the price.
+ * What a ware sells for now (D-0300; D-1122: every ware sells, no Trader), for both UIs and the buy: `why` names what stops the buy
+ * (null: it can be bought). Loop.md checklist 16: gold >= 0 and >= the price.
  */
 export function wareOffer(s: GameState, w: Ware): { qty: number; price: number; why: string | null } {
-  const trader = traderAtWork(s), o = !trader && w.small ? w.small : { qty: w.qty, price: w.price };
-  const away = !trader && (s.base.buildings.Market?.jobs[0]?.workers.length ?? 0) > 0;
-  const why = w.sold ? 'sold' : w.needsTrader && !trader ? (away ? 'needs the Trader (away on the quest)' : 'needs the Trader')
-    : s.gold < 0 ? 'in debt' : s.gold < o.price ? 'not enough gold' : null;
-  return { ...o, why };
+  const why = w.sold ? 'sold' : s.gold < 0 ? 'in debt' : s.gold < w.price ? 'not enough gold' : null;
+  return { qty: w.qty, price: w.price, why };
 }
 /** Buy one ware (D-0300, D-0329). An Unknown joins the Unknowns; goods the stock. */
 export const canBuyWare = (s: GameState, w: Ware): boolean => wareOffer(s, w).why === null;

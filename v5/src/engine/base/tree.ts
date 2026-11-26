@@ -5,6 +5,7 @@
 import { P } from '../params';
 import { BUILDINGS, DREADS, GOODS, JOBS, LEDGER, NEED_BUILDING, RESEARCH_NODES, type JobDef } from '../data';
 import balanceJson from '../data/balance.json';
+import { EMBASSY, FAVOUR_KEYS, T5_NODE, isFavourKey } from '../factions/keys';
 
 // ------------------------------------------------------------ groups
 
@@ -12,7 +13,8 @@ import balanceJson from '../data/balance.json';
 export const PRISON = 'Prison';
 export const HOUSING: Record<string, number[]> = { Dormitory: P.base.dormRooms, [PRISON]: P.base.cells }; // D-0300
 export const isHousing = (name: string): boolean => name === 'Dormitory' || name === PRISON;
-export const isProduction = (name: string): boolean => ['Gatherers', 'Workshops'].includes(BUILDINGS[name]?.category ?? '');
+// D-1122: the Embassy is a production building too (D-1103 point 351: its tiles make favour, a good), listed last in the ledger
+export const isProduction = (name: string): boolean => ['Gatherers', 'Workshops'].includes(BUILDINGS[name]?.category ?? '') || name === EMBASSY;
 export const isPrestigeBuilding = (name: string): boolean => BUILDINGS[name]?.category === 'Prestige';
 /** Production runs first (gatherers, then workshops), then the rest, in ledger order: never by grid position (D-0317). */
 export const WORK_ORDER: string[] = [
@@ -56,6 +58,7 @@ const recipeRow = (good: string, recipe: string[]) => BALANCE[good]?.sources.fin
 
 /** A good's value in WP a unit (data/balance.json). Every price in WP or gold reads it. */
 export function goodValue(good: string): number {
+  if (isFavourKey(good)) return P.factions.favourWp; // D-1122 (D-1103 point 377): a favour point is worth 0.5 WP, so a tile makes 2 a WP
   return BALANCE[good]?.value ?? 1;
 }
 /** D-1025: a good's Market price a unit in gold: its value × its tier's P.quest.goodsMarkup (1.5 / 2 / 3 / 4×, D-1085), at the peg. Every goods
@@ -172,7 +175,9 @@ function buildTree(name: string): NodeDef[] {
     // D-0760: a Morale building's bought worker places open no earlier than its first place
     const copyTiers = (j.max == null ? P.base.slotCopyTiers : slotTiers(name, j, j.max)) // D-1066 (the designer: "actually for worker slot it should be T1 T1 T1 T2 T2 T3 T3 T4 T4 T5..."): an unlimited slot's copies by P.base.slotCopyTiers, every further one at its last (T5 not made yet)
       .map(t => (j.kind === 'worker' ? Math.max(t, P.base.placeTier[name] ?? 1) : t));
-    out.push({ id: `slot${k}`, label: `${j.name} slot`, kind: 'slot', tier: copyTiers[0] ?? 1, parent: tierParent(copyTiers[0] ?? 1), max: j.max == null ? null : j.max - initial, job: k, copyTiers });
+    // D-1122 (D-1103 point 352): the Embassy's unlimited Job is capped at half the factions in workers (priced as any unlimited Job's copies)
+    const max = j.max == null ? (name === EMBASSY ? Math.floor(FAVOUR_KEYS.length * P.factions.workerShare) - initial : null) : j.max - initial;
+    out.push({ id: `slot${k}`, label: `${j.name} slot`, kind: 'slot', tier: copyTiers[0] ?? 1, parent: tierParent(copyTiers[0] ?? 1), max, job: k, copyTiers });
   });
   const need = NEED_OF[name];
   for (const u of def.upgrades) {
@@ -190,6 +195,8 @@ function buildTree(name: string): NodeDef[] {
   // D-1023: the supplies upgrade of tier 3 / 4 lets the building's switched-on goods be raised to that tier's step (their -/+ bars)
   for (let t = 3; t <= 4; t++) if (out.some(n => n.kind === 'toggle' && !n.item && n.tier < t)) out.push({ id: TOGGLE_LIFT(t), label: SUPPLIES_NAME(t), kind: 'special', tier: t, parent: tierParent(t), max: 1 });
   // the tier-1 step (balance-numbers.md "The target split over the sources": a step a tier, T1 to T4): a named tier-1 upgrade, last so the other nodes keep their places
+  // D-1122 (D-1103 point 368): every building's one T5 upgrade, +P.factions.t5Mod Effectiveness, bought at tier 4 once its blueprint is owned; last, so every other node keeps its place
+  out.push({ id: T5_NODE, label: 'T5 upgrade', kind: 'special', tier: 4, parent: 't4', max: 1 });
   return out;
 }
 /** The tier-1 step: an upgrade that adds a tier step's Effectiveness (P.base.tierStepMod) without raising the tier. Every building whose
@@ -251,7 +258,7 @@ export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
       // D-1066 (the designer: "the slot prices should increase each time, so when i say T1 T1 T1, should be like T1 early, T1 mid, T1
       // late, ..."): an unlimited Job's copy k costs P.base.cost.slotCopy[k] (the key table's price at the level of that step), from the
       // first step at or above the building's build tier, the last for every further copy; materials of its step's tier; no Prestige
-      if (n.kind === 'slot' && n.max == null) {
+      if (n.kind === 'slot' && JOBS[building]?.[n.job ?? 0]?.max == null) { // D-1122: the Embassy's capped copies price as an unlimited Job's
         const ts = P.base.slotCopyTiers, k0 = Math.max(0, ts.findIndex(x => x >= buildTier(building))), k = Math.min(ts.length - 1, k0 + copies);
         return priced(c.slotCopy![k]!, ts[k]!, 1, 0);
       }
@@ -291,7 +298,7 @@ const BOOST_GOODS = new Map<string, string[]>();
 export function boostGoods(name: string): string[] {
   let g = BOOST_GOODS.get(name);
   if (!g) {
-    g = isProduction(name) ? [...new Set([...(BUILDINGS[name]?.base.goods ?? []), ...treeOf(name).filter(n => n.kind === 'yield').map(n => n.good!)])] : [];
+    g = name === EMBASSY ? [...FAVOUR_KEYS] : isProduction(name) ? [...new Set([...(BUILDINGS[name]?.base.goods ?? []), ...treeOf(name).filter(n => n.kind === 'yield').map(n => n.good!)])] : []; // D-1122: a gold level per faction lobbied
     BOOST_GOODS.set(name, g);
   }
   return g;
@@ -322,7 +329,7 @@ export const RELIC_NODE = 'Relic slots';
 /** D-0802, D-0803: the Forge, the relic forge's own building (one Forger, one Material place; roster's forgeOpen is "it stands"). */
 export const FORGE = 'Forge';
 /** D-0803: the Forge's named upgrades (one a tier, no goods drawn): each adds P.forge.upgradeMod to its mods for good. */
-export const isForgeUpgrade = (building: string, n: Pick<NodeDef, 'kind'>): boolean => building === FORGE && n.kind === 'special';
+export const isForgeUpgrade = (building: string, n: Pick<NodeDef, 'kind' | 'id'>): boolean => building === FORGE && n.kind === 'special' && n.id !== T5_NODE;
 /** D-0799: the Infirmary's tier-1 upgrade that opens its Patient beds (rules' activeSlots; none before it). */
 export const BEDS_NODE = 'special:Patient beds';
 /** D-0857 (D-0799: a named upgrade the player clicks): the Captive Yard's tier-1 Interrogation Room, which opens its Warden place (rules' activeSlots; none before it). */

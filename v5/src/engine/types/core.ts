@@ -11,6 +11,7 @@ import type { AiState, TextCommand } from './text';
 import type { EventsState } from './events';
 import type { BrokerState, ContractsCommand, ContractsEvent, ContractsState } from './contracts';
 import type { InventoryCommand, InventoryEvent, InventoryState } from './inventory';
+import type { FactionsCommand, FactionsState } from './factions';
 
 // ------------------------------------------------------------ the weekly path (loop.md, ui-ai.md, D-0320)
 
@@ -20,7 +21,7 @@ import type { InventoryCommand, InventoryEvent, InventoryState } from './invento
  */
 export type ScreenName =
   | 'board' | 'base' | 'run' | 'reward' | 'report'
-  | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige' | 'training' | 'contracts' | 'weekplan' | 'forge' | 'pens' | 'inventory';
+  | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige' | 'training' | 'contracts' | 'weekplan' | 'forge' | 'pens' | 'inventory' | 'factions';
 /** `id`: the open building's name (building), the merc's or thrall's id (merc), the research tab or building tree (research). `forge` (D-0427, D-0802): the Forge building's screen (its Forger, Material place and order). `pens` (D-0428): the captives in the Captive Yard. */
 export interface Screen { name: ScreenName; id?: string; from?: ScreenName } // from: where `back` returns (board or base)
 
@@ -58,6 +59,7 @@ export interface GameState {
   inv?: InventoryState;    // D-0970, D-0976: the consumables held (the Inventory, opened by the Warehouse) and the combinator (engine/inventory)
   prep?: PrepWeek;         // D-0720, D-0721: next week, prepared at the End week click and hidden until the report is left (week/prep.ts)
   opened?: Lootbox[];      // D-1099: the lootboxes opened this week, in order (both UIs' gacha reveal shows each once); reset each week
+  factions?: FactionsState; // D-1122: the factions' lanes and blueprints (engine/factions); favour itself is a good in `stock`
 }
 
 /**
@@ -96,7 +98,7 @@ export type WeekCommand =
   | { t: 'continue' };                             // reward → report → next week's board
 
 /** Every player action, tagged by `t`. index.ts routes each tag to its module (ROUTE). */
-export type Command = WeekCommand | BaseCommand | RosterCommand | QuestCommand | TextCommand | ContractsCommand | InventoryCommand;
+export type Command = WeekCommand | BaseCommand | RosterCommand | QuestCommand | TextCommand | ContractsCommand | InventoryCommand | FactionsCommand;
 export type CommandTag = Command['t'];
 
 /** One legal action: a complete command plus what the player must see before picking it (D-0323). */

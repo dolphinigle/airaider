@@ -7,6 +7,7 @@ import { COMMON_SKILLS, JOBS, RELIC_TYPES, TYPE_SKILLS, type JobDef, type RelicT
 import type { BuildingState, GameState, Merc, Relic, RelicSlotRef, Want, WardOrder } from '../types';
 import { effLevel, roomEffect, hasTrait, maxHp, slotScore, teacherSkill, valueBonus } from '../roster';
 import { allUnits } from '../util';
+import { T5_NODE } from '../factions/keys';
 import { BEDS_NODE, PLACE_NODE, WARD_NODE, FORGE, hasPlaceNode, baseSlots, copyTier, goodValue, isForgeUpgrade, isHousing, stallGold, treeOf, RELIC_NODE, type Cost } from './tree';
 
 // ------------------------------------------------------------ the base's own goods (E-0039 round 2)
@@ -247,6 +248,8 @@ export function buildingModParts(s: GameState, b: BuildingState, act: Record<str
     ...(ups.length ? [{ label: 'Upgrades', value: ups.reduce((a, n) => a + P.forge.upgradeMod * (ne[n.id] ?? 1), 0), source: ups.map(n => n.label).join(', ') }] : []),
     { label: 'Switched-on goods', value: togglesRun, source: 'goods consumed for more output' },
     { label: 'Relic', value: rel, source: relic ? relic.name : 'no relic' },
+    // D-1122 (D-1103 point 368): the T5 upgrade, bought behind its blueprint, +10% flat at its node's efficiency
+    ...(act[T5_NODE] ? [{ label: 'T5 upgrade', value: P.factions.t5Mod * (ne[T5_NODE] ?? 1), source: 'its blueprint' }] : []),
   ];
 }
 /** The mods' sum, left to right (the order the parts list them). */

@@ -69,7 +69,7 @@ export type LootOption =
   | { thing: 'goods'; goodsTier: number }
   | { thing: 'recruit' | 'captive' | 'material' | 'box'; star: number }
   | { thing: 'item'; item: Item; budgetStar: boolean }; // budgetStar: a Skill XP item or a healing potion, its star the highest that fits (D-1097 point 28, D-1103 point 413)
-export interface LootRow { row: string; price: number; weight: number; unlock: 'always' | 'goods' | 'prison' | 'forge'; cells: Record<number, LootOption[]> }
+export interface LootRow { row: string; price: number; weight: number; unlock: 'always' | 'goods' | 'prison' | 'forge'; cells: Record<number, LootOption[]>; skills?: readonly string[] } // skills: D-1122, a faction's own raise and Skill XP rows name one of its skills
 
 function parseOption(x: string): LootOption {
   const [a, b, c, d] = x.split(':');
@@ -83,12 +83,22 @@ function parseOption(x: string): LootOption {
 }
 /** An 'item:kind[:form][:star]' entry as its item (the loot table's spelling; P.prestige.ladder.rewards), or null for any other. */
 export const parseItem = (x: string): Item | null => { const o = parseOption(x); return o.thing === 'item' ? o.item : null; };
-let parsed: { src: unknown; cells: Record<number, LootOption[]>[] } | null = null;
+type RawRow = { row: string; cells: Record<number, string[]> };
+const parsedRows = new Map<readonly RawRow[], Record<number, LootOption[]>[]>();
+const cellsOf = (rows: readonly RawRow[]): Record<number, LootOption[]>[] => {
+  let c = parsedRows.get(rows);
+  if (!c) { c = rows.map(r => Object.fromEntries(Object.entries(r.cells).map(([t, xs]) => [Number(t), xs.map(parseOption)]))); parsedRows.set(rows, c); }
+  return c;
+};
 /** The loot table (P.loot.rows) with its cells parsed; price, weight and unlock read live from the params. */
 export function lootTable(): LootRow[] {
-  const rows = P.loot.rows;
-  if (!parsed || parsed.src !== rows) parsed = { src: rows, cells: rows.map(r => Object.fromEntries(Object.entries(r.cells).map(([t, xs]) => [Number(t), xs.map(parseOption)]))) };
-  return rows.map((r, i) => ({ row: r.row, price: r.price, weight: P.loot.ticketWeights[r.row] ?? r.weight, unlock: r.unlock, cells: parsed!.cells[i]! })); // the ticket rows' fitted weights (D-1098 point 37)
+  const rows = P.loot.rows, cells = cellsOf(rows);
+  return rows.map((r, i) => ({ row: r.row, price: r.price, weight: P.loot.ticketWeights[r.row] ?? r.weight, unlock: r.unlock, cells: cells[i]! })); // the ticket rows' fitted weights (D-1098 point 37)
+}
+/** D-1122 (D-1103 points 397, 399): the rows only a faction deals (P.factions.lootRows: its specific raise and Skill XP), parsed; no skills named yet. */
+export function factionOnlyRows(): LootRow[] {
+  const rows = P.factions.lootRows, cells = cellsOf(rows);
+  return rows.map((r, i) => ({ row: r.row, price: r.price, weight: r.weight, unlock: r.unlock, cells: cells[i]! }));
 }
 
 // ------------------------------------------------------------ values (D-1097, D-1094 point 32)
@@ -127,13 +137,14 @@ export const unitTicketValue = (star: number): number => Math.round(P.loot.ticke
 
 /** An item's rarity tier: the lowest tier whose cell lists it (a Skill XP item by its form, D-1097 point 33). Not in the table: 0. */
 export function itemTierOf(it: Item): number {
-  for (const r of lootTable()) for (const [t, xs] of Object.entries(r.cells)) {
+  const all = [...lootTable(), ...factionOnlyRows()]; // D-1122: a faction's specific raise and Skill XP keep their rarity
+  for (const r of all) for (const [t, xs] of Object.entries(r.cells)) {
     if (xs.some(o => o.thing === 'item' && o.item.kind === it.kind && (o.item.form ?? '') === (it.form ?? '') && (o.budgetStar || o.item.star == null || o.item.star === it.star))) return Number(t);
   }
   // D-1103 point 3: a star the table does not deal (the ladder's 2★ generic raise): its family's nearest dealt star's tier, a tier a half star
   if (it.star != null) {
     let best: [number, number] | null = null;
-    for (const r of lootTable()) for (const [t, xs] of Object.entries(r.cells)) for (const o of xs) {
+    for (const r of all) for (const [t, xs] of Object.entries(r.cells)) for (const o of xs) {
       if (o.thing !== 'item' || o.item.kind !== it.kind || (o.item.form ?? '') !== (it.form ?? '') || o.item.star == null) continue;
       if (!best || Math.abs(o.item.star - it.star) < Math.abs(best[0] - it.star)) best = [o.item.star, Number(t)];
     }

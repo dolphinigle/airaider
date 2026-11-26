@@ -9,7 +9,7 @@ import { P } from '../params';
 import { boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp, placeTier, prestigeCovers } from '../base/rules';
 import { goodValue, inputUnits, isPrestigeBuilding } from '../base/tree';
-import { buildingTicketOdds, ticketIr, overLost, innLookFor, looksLines, marketTicketText, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
+import { buildingTicketOdds, ticketIr, overLost, innLookFor, looksLines, marketTable, marketTicketText, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { payRule } from '../contracts';
@@ -674,19 +674,15 @@ export function workDoes(s: GameState, name: string): string[] | null {
     ];
   }
   if (name !== 'Market') return null;
-  // D-0770: the Market reads the Inn's table at the Trader's work; with no Trader (work 0) its old no-Trader row
-  const wp = buildingKey(s, name).wp, idle = wp <= 0;
-  const rows = idle ? [P.quest.marketNoTrader] : P.quest.innRows, steps = Math.max(0, wp - 1);
+  // D-1122 (D-1103 point 356): no Trader and no Effectiveness: the Market's tier sets its Unknowns' star row (roster marketTable) and its goods' tiers
+  const t = marketTable(s), tier = s.base.buildings.Market?.tier ?? 1;
   const star = (k: number): string => `${1 + Math.floor(k / 2)}${k % 2 ? '½' : ''}★`;
   const pc = (x: number): string => `${x >= 1 ? Math.round(x * 10) / 10 : Math.round(x * 100) / 100}%`; // a tiny chance keeps two decimals (0.01%), never "0%"
-  const odds = (st: number): string => starRow(st, rows).map((x, k) => (x >= 0.005 ? `${star(k)} ${pc(x)}` : '')).filter(Boolean).join(' · ');
-  const next = Math.floor(steps) + 1; // the next whole row; between two rows the odds blend, so every bit of work counts (D-0667)
+  const odds = (st: number, rows: number[][]): string => starRow(st, rows).map((x, k) => (x >= 0.005 ? `${star(k)} ${pc(x)}` : '')).filter(Boolean).join(' · ');
   return [
-    `The Trader's work raises the quality of the Unknowns on the stall, never their price. ${marketTicketText(s)}`, // D-0795
-    `This week's work ${figText(wp)}: ${odds(steps)}.`,
-    // D-0780: while the Trader place is closed, when it opens
-    ...((s.base.buildings.Market?.tier ?? 1) < placeTier('Market') ? [`The Trader place opens at Tier ${placeTier('Market')}; until then the stall sells the small stock of goods, and an Unknown turns up only rarely.`] : []),
-    ...(idle ? [`With a Trader at work the odds read the Inn's table: at work 1: ${starRow(0).map((x, k) => (x >= 0.005 ? `${star(k)} ${pc(x)}` : '')).filter(Boolean).join(' · ')}.`] : [`At work ${next + 1}: ${odds(next)}. In between, the odds move smoothly.`]),
+    `No Trader: every ware sells to whoever looks. Each tier step raises the tier of the goods it sells (tier ${tier}: up to tier-${tier} goods) and the star of its Unknowns. ${marketTicketText(s)}`, // D-0795
+    `An Unknown's star at tier ${tier}: ${odds(t.steps, t.rows)}.`,
+    ...(tier < 4 ? [`At tier ${tier + 1}: ${odds(tier + 1 - 2, P.quest.innRows)}.`] : []),
   ];
 }
 

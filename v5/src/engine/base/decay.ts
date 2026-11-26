@@ -9,6 +9,7 @@ import { GOODS } from '../data';
 import type { FlowLine, GameState } from '../types';
 import { activeNodes, activeTier, buildingRelicMod } from './rules';
 import { DECAY_NODE } from './tree';
+import { isFavourKey } from '../factions/keys';
 
 /** The decay research's active levels (its Prestige entries dimmed take theirs off). */
 export function decayLevels(s: GameState): number {
@@ -42,6 +43,7 @@ export function decayText(d: { goods: Record<string, number>; gold: number } | u
 export function decayWeek(s: GameState): { goods: Record<string, number>; gold: number } {
   const goods: Record<string, number> = {};
   for (const [g, n] of Object.entries(s.stock)) {
+    if (isFavourKey(g)) continue; // D-1122 (D-1103 point 377): favour decays by its ladder step's fixed amount (factions/factionWeek), never a share
     const loss = goodDecay(s, g, n);
     if (loss > 1e-9) {
       s.stock[g] = n - loss; goods[g] = loss;

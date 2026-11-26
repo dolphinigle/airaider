@@ -9,6 +9,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc, RelicSlotRef } from '../../engine/types';
 import { ATTRS, ATTR_NAME, JOBS, PASSIVE_MODS, typeLabel, raceLabel, traitGlyph, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
+import { originText } from '../../engine/index';
 import {
   controlView, defianceOf,
   P, awayIds, jobOf, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captivePrice, marketSale, captiveWants, lessonsFor, lessonStatus, skillXpNeed, costView, effLevel, fightMerc,
@@ -508,6 +509,7 @@ export function MercCard({ s, cs, send }: ScreenProps) {
           {pb && <p className="row" data-testid="to-pens"><ChoiceBtn c={pb} send={send} kind="small" title={pb.label}>↩ Back to the pens</ChoiceBtn><span className="note small"> free: keeps its skills and traits, loses its level; frees its cell</span></p>}
           <SpeechBubble m={m} line={mercCardLine(s, m)} testid="merc-say" />
           <Bio m={m} />
+          <p className="note small" data-testid="merc-origin" {...tip(['Origin', 'the faction this unit comes from: flavour (D-1122)'])}>Origin: {originText(s, m)}</p>
           <LevelBlock s={s} m={m} lv={lv} send={send} />
           <Vitals m={m} />
           <Attrs m={m} />

@@ -173,7 +173,7 @@ export const P = {
     // D-1066 (the designer: "actually for worker slot it should be T1 T1 T1 T2 T2 T3 T3 T4 T4 T5..."; T5 not made yet, so T4): the tier whose one
     // price an unlimited Job's slot copy k (0-based) costs; every further copy the last
     slotCopyTiers: [1, 1, 1, 2, 2, 3, 3, 4, 4] as number[],
-    placeTier: { 'Mess Hall': 2, Tavern: 2, Bathhouse: 2, Laundry: 2, Infirmary: 2, 'Common Room': 2, Market: 2 } as Record<string, number>,
+    placeTier: { 'Mess Hall': 2, Tavern: 2, Bathhouse: 2, Laundry: 2, Infirmary: 2, 'Common Room': 2 } as Record<string, number>, // D-1122: the Market's Trader is gone (D-1103 point 356)
     // D-0790 (the designer: "add song of syx style of resource "decay", including gold (inflation decay), with perishable decaying more ...
     // it should be very small so its not noticable early game but becomes more noticable at end game"): a week's share of the stock lost
     // (perishable: GoodDef.perishable, the food and drink) and of the gold held (rounded down; a debt does not decay). First values, the balancer's
@@ -283,6 +283,7 @@ export const P = {
       // D-1103 point 311: the Warehouse is tier 1 (was 2, D-0968), so the items a quest brings home can be used from the start
       // D-0802, D-0803: the Forge builds with the tier-3 price (the balancer sets when it is first reached) // D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
       Prison: 2, 'Captive Yard': 2, 'Captive Market': 2, // D-1068: the Captive Market builds at the tier-2 price
+      Embassy: 2, // D-1122 (D-1103 point 364): a T2 building, priced as the other T2 buildings (its research too, actions.ts researchCost)
       'Torture Chamber': 2, 'Thrall Mess': 2, 'Discipline Yard': 2, 'Training Ground': 2, 'Training Pit': 2, Colosseum: 2, // D-0409: builds with goods and gold only (the research holds the Prestige)
       // D-0644: the Contracts Office builds at tier 1 (was 2: 3 wood + 120 g; now 2 wood + 25 g): it opens small and its tier steps carry the cost
       // E-0043 r8b: the Market builds at tier 1 (was 2: 3 WP + 120 g), the early bridge from gold to goods (E-0042: tier-1 wood
@@ -1018,13 +1019,15 @@ innRows: [
       { row: 'recruit', price: 1, weight: 0.5, unlock: 'always', cells: { 1: ['recruit:1'], 2: ['recruit:1.5'], 3: ['recruit:2'], 4: ['recruit:2.5'], 5: ['recruit:3'], 6: ['recruit:3.5'], 7: ['recruit:4'], 8: ['recruit:4.5'], 9: ['recruit:5'] } },
       { row: 'captive', price: 1, weight: 0.3, unlock: 'prison', cells: { 2: ['captive:1'], 3: ['captive:1.5'], 4: ['captive:2'], 5: ['captive:2.5'], 6: ['captive:3'], 7: ['captive:3.5'], 8: ['captive:4'], 9: ['captive:4.5'], 10: ['captive:5'] } },
       { row: 'material', price: 1, weight: 0.2, unlock: 'forge', cells: { 2: ['material:1'], 3: ['material:1.5'], 4: ['material:2'], 5: ['material:2.5'], 6: ['material:3'], 7: ['material:3.5'], 8: ['material:4'], 9: ['material:4.5'], 10: ['material:5'] } },
-      { row: 'skillXp', price: 1, weight: 1, unlock: 'always', cells: { 2: ['item:skillXp:random'], 3: ['item:skillXp:random', 'item:skillXp:specific'], 4: ['item:skillXp:specific', 'item:skillXp:generic'], 5: ['item:skillXp:generic'] } },
+      // D-1122 (D-1103 points 397, 399, 427): the specific Skill XP and the specific raise left this table: only a faction deals them
+      // (P.factions.lootRows, at the cells they held here); was 3: random + specific, 4: specific + generic
+      { row: 'skillXp', price: 1, weight: 1, unlock: 'always', cells: { 2: ['item:skillXp:random'], 3: ['item:skillXp:random'], 4: ['item:skillXp:generic'], 5: ['item:skillXp:generic'] } },
       // D-1120 (FT-035): the best-skill raise ('raise:best') sits a tier (half a rarity word) below the specific raise of its star
       { row: 'raise', price: 1, weight: 1, unlock: 'always', cells: {
         4: ['item:raise:best:2.5'],
-        5: ['item:raise:specific:2.5', 'item:raise:volatile:2.5', 'item:raise:best:3'], 6: ['item:raise:specific:3', 'item:raise:volatile:3', 'item:raise:best:3.5'],
-        7: ['item:raise:specific:3.5', 'item:raise:volatile:3.5', 'item:raise:generic:2.5', 'item:raise:best:4'], 8: ['item:raise:specific:4', 'item:raise:volatile:4', 'item:raise:generic:3', 'item:raise:best:4.5'],
-        9: ['item:raise:specific:4.5', 'item:raise:volatile:4.5', 'item:raise:generic:3.5', 'item:raise:best:5'], 10: ['item:raise:specific:5', 'item:raise:volatile:5', 'item:raise:generic:4'],
+        5: ['item:raise:volatile:2.5', 'item:raise:best:3'], 6: ['item:raise:volatile:3', 'item:raise:best:3.5'],
+        7: ['item:raise:volatile:3.5', 'item:raise:generic:2.5', 'item:raise:best:4'], 8: ['item:raise:volatile:4', 'item:raise:generic:3', 'item:raise:best:4.5'],
+        9: ['item:raise:volatile:4.5', 'item:raise:generic:3.5', 'item:raise:best:5'], 10: ['item:raise:volatile:5', 'item:raise:generic:4'],
         11: ['item:raise:generic:4.5'], 12: ['item:raise:generic:5'] } },
       { row: 'addSkill', price: 1, weight: 1, unlock: 'always', cells: {
         4: ['item:addSkill:craft:1', 'item:addSkill:martial:1'], 5: ['item:addSkill:craft:1.5', 'item:addSkill:martial:1.5'], 6: ['item:addSkill:craft:2', 'item:addSkill:martial:2'],
@@ -1038,6 +1041,53 @@ innRows: [
       { row: 'rerollAttack', price: 1, weight: 1, unlock: 'always', cells: { 6: ['item:rerollAttack'], 7: ['item:rerollAttack'] } },
       { row: 'annul', price: 1, weight: 1, unlock: 'always', cells: { 6: ['item:annul'], 7: ['item:annul'] } },
       { row: 'box', price: 0.9, weight: 1, unlock: 'always', cells: { 1: ['box:1'], 2: ['box:1.5'], 3: ['box:2'], 4: ['box:2.5'], 5: ['box:3'], 6: ['box:3.5'], 7: ['box:4'], 8: ['box:4.5'], 9: ['box:5'] } },
+    ] as { row: string; price: number; weight: number; unlock: 'always' | 'goods' | 'prison' | 'forge'; cells: Record<number, string[]> }[],
+  },
+
+  // ------------------------------------------------------------ factions, part 1: the favour economy (D-1122; docs/design/factions.artifact.html "The math")
+  factions: {
+    building: 'Embassy',     // D-1103 points 351, 355, 364: the T2 Negotiation production building whose tiles make favour; building it opens factions (D-0799)
+    favourWp: 0.5,           // D-1103 point 377: a favour point is a good worth 0.5 WP (5 gold at P.base.wpToGold); the Embassy makes 1 / favourWp = 2 a WP, no penalty (point 379)
+    debtWp: 0.25,            // D-1103 point 369: a point below 0 is worth half (shown only: debt has no recovery of its own, point 380)
+    workerShare: 0.5,        // D-1103 point 352: the Embassy takes at most half the factions in workers (9 factions: 4)
+    // D-1103 point 375 (the ladder) and the page's table (total decay in favour a week, points 370-382); point 425: from 10, 1 a week,
+    // never below 10. A fixed amount of the reached step, never a share (point 377); below 0 none (debt, point 380)
+    ladder: [10, 20, 40, 80, 160, 320, 640, 1000] as number[],
+    decay: [1, 0.8, 18.8, 19.8, 39.2, 41.1, 80.7, 84.7] as number[],
+    floor: 10,               // D-1103 point 375: decay never takes favour below 10
+    questsAt: 10,            // D-1103 point 375: at 10 the faction's quests open (part 2 reads it)
+    // D-1103 points 375, 381-382, 427: the value lane (40 / 160 / 640, T2 / T3 / T4): its meter fills by the step's WP a week toward one
+    // loot pull worth `weeks` of it (72 / 150 / 308 WP), at the difficulty's odds and gold chance; Lv the tier's jump row (the pull's goods and Unknowns)
+    value: [
+      { step: 40, wp: 9, difficulty: 'medium', level: 11 },
+      { step: 160, wp: 18.7, difficulty: 'hard', level: 16 },
+      { step: 640, wp: 38.5, difficulty: 'nightmare', level: 21 },
+    ] as { step: number; wp: number; difficulty: string; level: number }[],
+    valueWeeks: 8,           // D-1103 point 382: a value reward is 8 weeks of its step's WP
+    // D-1103 points 383, 429-430: the free lane (20 / 80 / 320 / 1000) counts weeks: a unit of the faction's race at the step's usual star,
+    // or half a star above one time in 4; 10½ weeks for the usual star, 16½ for the better (12 on average); a blueprint 12. Lv as the value lane's rows
+    free: [
+      { step: 20, star: 2.5, level: 6 },
+      { step: 80, star: 3, level: 11 },
+      { step: 320, star: 3.5, level: 16 },
+      { step: 1000, star: 4, level: 21 },
+    ] as { step: number; star: number; level: number }[],
+    freeWeeks: { usual: 10.5, better: 16.5, blueprint: 12 },
+    betterChance: 0.25,      // D-1103 point 429: one time in 4 half a star above
+    // D-1103 points 428-429: recruit : captive 2 : 1 (the designer's "captives half of the recruits"), its loot lean 5 (Recruit lean 5 : 1,
+    // Captive lean 2 : 5); with no pens always a recruit
+    unitWeights: { recruit: 2, captive: 1 },
+    leanWeight: 5,           // D-1103 point 429: everything a faction leans weighs 5 (its loot lean, its own raise and Skill XP rows, its goods)
+    blueprintChance: 0.9,    // D-1103 point 399 (the page: 90% of the lane's draw while not owned): the race search and the T5 blueprints
+    t5Mod: 0.1,              // D-1103 point 368: every building's T5 upgrade, +10% Effectiveness flat, behind its blueprint
+    // D-1122: Claude's placeholder, no formula (point 425 "merc having origin faction"): a merc's origin is its race's faction, or the
+    // factionless this share of the time (a flavour line on the merc's card)
+    factionless: 0.2,
+    // D-1103 points 397, 399, 427: the two rows only a faction deals, the specific Raise a skill and the specific Skill XP of its skills, at
+    // the cells they held in the general table (P.loot.rows; the page's tools/faction-lane-odds.ts reads them there), each weighing leanWeight
+    lootRows: [
+      { row: 'itsRaise', price: 1, weight: 5, unlock: 'always', cells: { 5: ['item:raise:specific:2.5'], 6: ['item:raise:specific:3'], 7: ['item:raise:specific:3.5'], 8: ['item:raise:specific:4'], 9: ['item:raise:specific:4.5'], 10: ['item:raise:specific:5'] } },
+      { row: 'itsXp', price: 1, weight: 5, unlock: 'always', cells: { 3: ['item:skillXp:specific'], 4: ['item:skillXp:specific'] } },
     ] as { row: string; price: number; weight: number; unlock: 'always' | 'goods' | 'prison' | 'forge'; cells: Record<number, string[]> }[],
   },
 

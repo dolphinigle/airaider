@@ -25,6 +25,8 @@ import { PORTIONS_NAME, buildTier as nodeBuildTier, isDread, itemDrawShare, item
 import { NEED_BUILDING, needName } from '../data';
 import { buildingWp, staffOf, workerWp, wpCtx } from './wp';
 import { autoNodeReady, autoOn, boostMods, lastGood, startTiles, tileGood, tileKeys, tileLabel, tilePrice, tileRecipe } from './tiles';
+import { T5_NODE, hasBlueprint, raceSearched, t5Blueprint } from '../factions/keys';
+import { FACTION_OF_RACE } from '../data/factions';
 
 // ------------------------------------------------------------ reads the screens share
 
@@ -74,6 +76,7 @@ export function nodeState(s: GameState, b: BuildingState, n: NodeDef, act = acti
   else if (n.kind === 'slot' && JOBS[b.name]?.[n.job!]?.kind === 'patient' && !act[BEDS_NODE]) blocked = 'needs Patient beds'; // D-0799: a second bed after the first
   else if (n.kind === 'slot' && JOBS[b.name]?.[n.job!]?.kind === 'worker' && hasPlaceNode(b.name) && !act[PLACE_NODE]) blocked = `needs ${placeName(b.name)}`; // D-1016: a second place after the first
   else if (needTier(n, copies) > activeTier(act)) blocked = `opens at T${needTier(n, copies)}`;
+  else if (n.id === T5_NODE && !hasBlueprint(s, t5Blueprint(b.name))) blocked = `needs the ${b.name} T5 blueprint (a faction's gift at favour 1000)`; // D-1122 (D-1103 points 368, 409)
   else if (!libraryOpen(s)) blocked = 'build the Library first'; // D-0307: Prestige opens with the Library
   else { const sh = shortOf(s, cost); if (sh.length) blocked = `short of ${sh.join(', ')}`; }
   return { copies, cost, blocked };
@@ -435,7 +438,7 @@ function buildingChoices(s: GameState, b: BuildingState): Choice[] {
   // Unknown of its kind, kso: its own only); with the Sharp and Exact notices its strength (kst<n>, n its place in kinStrengths)
   if (kinOpen(s, b.name)) {
     const k = kinOf(s, b.name), noun = KIN_BUILDINGS[b.name]!.noun, odds = timesText(kinStrength(s, b.name));
-    RACES.forEach((r, i) => { const on = k.races.includes(r); out.push({ id: `rc${i + 1}`, label: `${on ? 'Untick' : 'Tick'} ${raceLabel(r)} (now ${on ? 'ticked' : 'not'}; a ${noun} leans to a ticked race ${odds})`, group: 'kin', cmd: { t: 'kinTick', building: b.name, axis: 'race', value: r, on: !on } }); });
+    RACES.forEach((r, i) => { const on = k.races.includes(r); if (!on && !raceSearched(s, r)) return; out.push({ id: `rc${i + 1}`, label: `${on ? 'Untick' : 'Tick'} ${raceLabel(r)} (now ${on ? 'ticked' : 'not'}; a ${noun} leans to a ticked race ${odds})`, group: 'kin', cmd: { t: 'kinTick', building: b.name, axis: 'race', value: r, on: !on } }); });
     GENDERS.forEach((g, i) => { const on = k.genders.includes(g); out.push({ id: `gd${i + 1}`, label: `${on ? 'Untick' : 'Tick'} ${gendersWord(g)} (now ${on ? 'ticked' : 'not'}; a ${noun} leans to a ticked gender ${odds})`, group: 'kin', cmd: { t: 'kinTick', building: b.name, axis: 'gender', value: g, on: !on } }); });
     out.push(k.all
       ? { id: 'kso', label: `Lean ${b.name === 'Inn' ? 'the Inn\'s recruits' : `the ${b.name}'s captives`} only (now every ${noun} Unknown)`, group: 'kin', cmd: { t: 'kinScope', building: b.name, all: false } }
@@ -808,6 +811,8 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (cmd.t === 'kinTick') {
         const all: readonly string[] = cmd.axis === 'race' ? RACES : GENDERS, list = cmd.axis === 'race' ? 'races' : 'genders';
         if (!all.includes(cmd.value)) return err(ev, `No ${cmd.axis} ${cmd.value}.`);
+        // D-1122 (D-1103 point 385): a race is ticked only once its free search is bought (its blueprint from its faction's free lane)
+        if (cmd.axis === 'race' && cmd.on && !raceSearched(s, cmd.value)) return err(ev, `The ${raceLabel(cmd.value)} search needs its blueprint (from the ${FACTION_OF_RACE[cmd.value as keyof typeof FACTION_OF_RACE]?.name ?? 'race\'s faction'}).`);
         k[list] = cmd.on ? [...k[list].filter(x => x !== cmd.value), cmd.value] : k[list].filter(x => x !== cmd.value);
         const word = cmd.axis === 'race' ? raceLabel(cmd.value) : gendersWord(cmd.value);
         return info(ev, `${cmd.building}: ${word} ${cmd.on ? 'ticked' : 'unticked'} on the Kin notice.`);

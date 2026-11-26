@@ -10,7 +10,7 @@ import { useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc, Ticket, Ware } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import { P, TYPE_GLYPH, awayIds, placeTier, choices, isHalt, marketMult, merchantStall, projectDims, slotName, ticketNo, unitStar, unplacePreview, starColor } from '../../engine/index';
-import { traderAtWork, wareOffer } from '../../engine/roster';
+import { wareOffer } from '../../engine/roster';
 import { KIND_ICON, buildingImg, cap, findChoice, goodIcon } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TypeIcon } from '../TypeIcon';
@@ -39,31 +39,6 @@ const ticketTip = (t: Ticket, no?: number): string[] => [`${no ? `#${no} ` : ''}
 
 // ------------------------------------------------------------ the head row
 
-/** The Market's Job as one Slot: the Trader's face (dimmed while away), or empty with 🤝; the rule in its tip. */
-function TraderSlot({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
-  const b = s.base.buildings.Market, job = JOBS.Market?.[0], id = b?.jobs[0]?.workers[0];
-  const m = id ? [...s.roster.mercs, ...s.roster.thralls].find(x => x.id === id) : undefined;
-  const away = !!id && awayIds(s).includes(id);
-  const open = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'building' && c.cmd.id === 'Market');
-  const closed = !!b && b.tier < placeTier('Market'); // D-0780: no Trader place below its tier
-  if (closed) return (
-    <span className="mk-trader" data-testid="market-trader">
-      <Slot state="locked" size="sm" icon="🤝" label={`Trader at Tier ${placeTier('Market')}`} tip={['Trader', `The Trader place opens at Tier ${placeTier('Market')}`, 'until then the stall sells the small stock of goods', 'Strangers turn up rarely, more often with a Trader']} />
-    </span>
-  );
-  const lines: TipLines = [
-    job?.name ?? 'Trader', m ? `${m.name}${away ? ', away on the quest' : ''}` : 'empty', `🤝 ${job?.skill ?? 'Negotiation'}`,
-    'A Trader at work opens the full goods stall; Strangers turn up rarely, more often with a Trader; their work raises the quality, never the price.', open ? 'Tap to open the Market' : null,
-  ];
-  return (
-    <span className="mk-trader" data-testid="market-trader">
-      <Slot state={m ? 'filled' : 'empty'} size="sm" icon="🤝" label={job?.name ?? 'Trader'} tip={lines} onClick={open ? () => send(open) : undefined}>
-        {m && <PortraitCard m={m} size="sm" name={false} dim={away} tip={[]} />}
-      </Slot>
-    </span>
-  );
-}
-
 /** The waiting Unknowns as a fan of card backs, ×n and a link to the Unknowns screen, where they open (D-1102 point 6); the met Strangers wait there too. */
 function Fan({ s, cs, send, act }: Pick<ScreenProps, 's' | 'cs' | 'send' | 'act'>) {
   const ts = s.roster.tickets, met = s.roster.met.length, back = cs.find(c => c.id === 'back');
@@ -84,38 +59,29 @@ function Fan({ s, cs, send, act }: Pick<ScreenProps, 's' | 'cs' | 'send' | 'act'
 // ------------------------------------------------------------ the stall
 
 function WareCard({ s, w, c, send }: { s: GameState; w: Ware; c: Choice | undefined; send: Send }) {
-  const o = wareOffer(s, w), trading = traderAtWork(s), t = w.ticket;
+  const o = wareOffer(s, w), t = w.ticket;
   const state: NodeState = w.sold ? 'owned' : c ? 'ready' : 'short';
   const winter = w.good ? marketMult(s, w.good) : 1;
   const lines: TipLines = t ? ticketTip(t) : [
-    `${cap(w.good ?? '')} ×${num(o.qty)}`, !trading && w.small ? `${w.qty} with the Trader` : null, winter > 1 ? `winter price ×${num(winter)}` : null,
+    `${cap(w.good ?? '')} ×${num(o.qty)}`, winter > 1 ? `winter price ×${num(winter)}` : null,
   ];
   return (
-    <span className={`mk-ware${w.premium ? ' prem' : ''}`}>
-      <NodeCard size="sm" state={state} testid={`ware-${w.kind}`} tip={w.premium ? [...lines, 'Premium'] : lines}
+    <span className="mk-ware">
+      <NodeCard size="sm" state={state} testid={`ware-${w.kind}`} tip={lines}
         icon={t ? <TicketBack t={t} /> : <GoodIcon good={w.good ?? ''} />}
-        badge={w.premium && !w.sold ? { kind: 'new', tip: ['Premium', 'a better star than the plain wares'] } : undefined}
         title={t ? <><span className="mk-wname" data-testid="ware-name">{cap(t.kind)} Unknown</span><LeanChips leans={t.leans} material={t.kind === 'material'} /></> : <><span className="mk-wname" data-testid="ware-name">{cap(w.good ?? '')}</span><span className="mk-qty">×{num(o.qty)}</span></>}
         effect={w.sold ? undefined : <ChoiceBtn c={c} send={send} kind={`small${c ? ' go' : ''}`} why={o.why ?? 'Not now'}>🪙{o.price}</ChoiceBtn>} />
     </span>
   );
 }
 
+// D-1122 (D-1103 point 356): no Trader: every ware sells, one shelf
 function Stall({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
-  const trading = traderAtWork(s), mb = s.base.buildings.Market, closed = !!mb && mb.tier < placeTier('Market'), traders = closed ? 0 : mb?.jobs[0]?.workers.length ?? 0;
-  const ws = s.quest.market, locked = ws.filter(w => !w.sold && w.needsTrader && !trading), open = ws.filter(w => !locked.includes(w));
+  const ws = s.quest.market;
   const card = (w: Ware) => <WareCard key={w.id} s={s} w={w} c={findChoice(cs, 'buyWare', x => x.ware === w.id)} send={send} />;
   return (
     <Panel testid="market-stall">
-      {ws.length ? <>
-        {open.length > 0 && <div className="mk-shelf">{open.map(card)}</div>}
-        {locked.length > 0 && <>
-          <div className="mk-lock" data-testid="market-lock" {...tip(['Needs the Trader', 'the full goods stall needs a Trader at work', closed ? `the Trader place opens at Tier ${placeTier('Market')}` : traders ? 'the Trader is away on the quest this week' : 'put a worker on the Market\'s Job'])}>
-            🔒 {locked.length} more: {closed ? `the Trader place opens at Tier ${placeTier('Market')}` : traders ? 'the Trader is away' : 'put a Trader to work'}
-          </div>
-          <div className="mk-shelf dim">{locked.map(card)}</div>
-        </>}
-      </> : <p className="st-empty">🛒 Empty until the week turns</p>}
+      {ws.length ? <div className="mk-shelf">{ws.map(card)}</div> : <p className="st-empty">🛒 Empty until the week turns</p>}
     </Panel>
   );
 }
@@ -218,9 +184,8 @@ export function Market({ s, cs, send, act }: ScreenProps) {
       <WorkDoes s={s} name="Market" />
       <div className="mk-head">
         <span className="mk-hl">
-          {b && <TraderSlot s={s} cs={cs} send={send} />}
           {isHalt(s) && <span data-testid="market-winter"><Chip icon="❄️" text={`🍞 ×${num(P.calendar.winterFoodMult)}`} tone="warn" tip={['Winter', `food costs ×${num(P.calendar.winterFoodMult)} this week`, 'no food is gathered']} /></span>}
-          {merchantStall(s) && <Chip icon="🧳" text="Merchant" tip={['Travelling Merchant', 'every ware sells this week, no Trader needed']} />}
+          {merchantStall(s) && <Chip icon="🧳" text="Merchant" tip={['Travelling Merchant', 'a stall stands this week, Market or not']} />}
           {(b || s.quest.market.length > 0) && <Chip icon="↻" tip={['Restock', 'new wares when the week turns']} />}
         </span>
         <Fan s={s} cs={cs} send={send} act={act} />

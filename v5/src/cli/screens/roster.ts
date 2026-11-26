@@ -2,6 +2,7 @@
 
 import type { GameState, Merc, RelicSlotRef } from '../../engine/types';
 import { ALL_SKILLS, ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
+import { originText } from '../../engine/index';
 import {
   P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, controlView, defianceOf, joinBlock, manpowerWarn, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, skillXpNeed, captivePrice, marketSale, captiveWants, brokerLines, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
@@ -75,6 +76,7 @@ function mercCard(s: GameState, m: Merc): string[] {
     ...moraleLines(s, m),
     ...hungerStatus(m).map(h => `  ${h.text}`),
     `  ${m.backstory}`,
+    `  Origin: ${originText(s, m)} (flavour, D-1122)`,
     ...(m.persona ? [`  ${m.persona}`] : []),
     ...(mercCardLine(s, m) ? [`  “${mercCardLine(s, m)}”`] : []),
     `  Attributes: ${ATTRS.map(a => `${a} ${attrText(m, a)}${attrTenths(m, a, false) !== m.attrs[a] ? `, rolled ${tenths(m.attrs[a])}` : ''}`).join(' · ')}`, // D-0457: one decimal, the relic's part apart

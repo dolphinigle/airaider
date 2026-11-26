@@ -1,4 +1,5 @@
 // D-0348: display-only sums of stock units, shared by both top bars.
+import { isFavourKey } from './factions/keys';
 import { BASIC_NEEDS, BUILDINGS, GOODS, LEDGER, NEED_BUILDING } from './data';
 import type { GameState } from './types';
 
@@ -36,6 +37,7 @@ export interface StockGroup { name: string; total: number; goods: { name: string
 export function stockSummary(s: Pick<GameState, 'stock' | 'base'>): StockGroup[] {
   const groups = new Map<string, StockGroup>();
   for (const name of new Set([...Object.keys(GOODS), ...Object.keys(s.stock)])) {
+    if (isFavourKey(name)) continue; // D-1122 (D-1103 point 356): favour is shown as each faction's favour, never as a goods line
     const group = groupOf(name);
     if (!groups.has(group)) groups.set(group, { name: group, total: 0, goods: [] });
     const row = groups.get(group)!, amount = s.stock[name] ?? 0;

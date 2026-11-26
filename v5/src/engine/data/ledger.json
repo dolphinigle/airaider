@@ -6208,46 +6208,14 @@
    "category": "Quest and other",
    "name": "Market",
    "status": "settled",
-   "jobs": [
-    {
-     "name": "Trader",
-     "skill": "Negotiation",
-     "slots": 1,
-     "note": ""
-    }
-   ],
+   "jobs": [],
    "base": {
     "goods": [],
-    "text": "Buy recruit, captive and material Unknowns, and goods at a markup. Output raises the quality of wares, never a discount. Selling relics, thralls and Materials always works."
+    "text": "Buy recruit, captive and material Unknowns, and goods at a markup. point 356: no Trader, no toggles, no Effectiveness and no premium Unknowns; its tier steps raise the tiers of the goods it offers and the stars of its Unknowns. Selling relics, thralls and Materials always works."
    },
-   "upgrades": [
-    {
-     "kind": "toggle",
-     "name": "Awnings",
-     "tier": 2,
-     "consumes": [
-      "linen"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Scales",
-     "tier": 3,
-     "consumes": [
-      "iron tools"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Dyed Banners",
-     "tier": 4,
-     "consumes": [
-      "dye"
-     ]
-    }
-   ],
+   "upgrades": [],
    "prestigeBonus": "",
-   "note": ": Dyed Banners (dye) replaced Display Cases (glassware, a tier-3 good)."
+   "note": ": built before the Embassy (its research sits under the Market), so Negotiation keeps a Job."
   },
   {
    "category": "Quest and other",
@@ -6341,6 +6309,26 @@
    ],
    "prestigeBonus": "",
    "note": "Its research is its own root, in the Prestige lane beside the Forge."
+  },
+  {
+   "category": "Quest and other",
+   "name": "Embassy",
+   "status": "draft",
+   "jobs": [
+    {
+     "name": "Envoy",
+     "skill": "Negotiation",
+     "slots": null,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": " points 351-355, 364, 379: a T2 production building whose tiles make favour, a good shown as each faction's favour: each tile is set to the faction it lobbies, one WP makes 2 favour, no penalty; workers, tiles, Effectiveness, tiers, gold levels, bought tiles, make-until targets and Auto as at any workshop. At most half the factions in workers (4 of 9). Building it opens factions."
+   },
+   "upgrades": [],
+   "prestigeBonus": "",
+   "note": "Its research sits under the Market. It is listed last so the other buildings keep their places."
   }
  ]
 }

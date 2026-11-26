@@ -12,6 +12,7 @@ import { applyQuestCommand, makeBoard, newQuestState, questChoices } from './que
 import { BROKER, OFFICE, applyContractsCommand, brokerChoices, contractsChoices, dealBoard, dealBroker, newContracts } from './contracts';
 import { applyAiText, pruneAi, recruitRequest } from './text';
 import { applyInventoryCommand, inventoryChoices, newInventory } from './inventory';
+import { applyFactionsCommand, factionsChoices } from './factions';
 
 export * from './types';
 export { P, levelRow, levelValue, workW } from './params';
@@ -43,7 +44,7 @@ export {
   metLastWeek, metWeeksLeft, // D-0605
   INJURY_STARS, dealtStar, downCostText, downText, injuryCap, injuryFee, injuryLabel, injuryStarText, injuryTenths, worstInjury, // D-1112 (roster/injury.ts)
   INN_SEEK_NODE, KIN_BUILDINGS, KIN_STRENGTHS, captiveMarketOpen, captiveMarketTicket, buildingTicketOdds, meanTicketStar, ticketIr, gendersWord, innLookFor, innLooks, innSeek, innSeekOpen, innLeans, kinLeans, kinOf, kinOpen, kinStrength, kinStrengths, kinWords, lookFor, looksLines, seekLeans, seekOf, seekOpen, timesText, // D-0669, D-0690, D-0939: the Inn's notices
-  attackOf, bestSkill, improvisedAttack, improvisedClass, styleOf, styleText, ticketValue, topSkill, traderAtWork, trainedLevel, baseLevel, lessonWeeks, skillCap, skillCapWhy, skillXpToReach, unitSummary, wage, wareOffer, marketTicketText, openForge, relicSlotGuide, relicSlotState, forgeStep, ticketFrom, forgeNotice, workingLevel, xpBar, skillBar, supportLevel, supported, moraleNeed, overLost,
+  attackOf, bestSkill, improvisedAttack, improvisedClass, styleOf, styleText, ticketValue, topSkill, stallOpen, marketTicketChance, trainedLevel, baseLevel, lessonWeeks, skillCap, skillCapWhy, skillXpToReach, unitSummary, wage, wareOffer, marketTicketText, openForge, relicSlotGuide, relicSlotState, forgeStep, ticketFrom, forgeNotice, workingLevel, xpBar, skillBar, supportLevel, supported, moraleNeed, overLost,
 } from './roster';
 export { LESSON_BUILDINGS, TRAINING, activeLessons, capNote, isTrainer, learnable, lessonFor, lessonLine, lessonNote, lessonScreen, lessonStatus, lessonsFor, lessonsOf, paceRule, studentsOf, teachable, trainerAt, trainerOutput, trainerPlaces, trainerPlacesLocked, trainersOf, traineeOf, weeksText } from './base';
 export type { LessonStatus } from './base';
@@ -103,12 +104,18 @@ export type { EventBanner, EventChip, EventDef } from './events';
 export { aiRequests, auditAi, checkReply, modLabel, planRunRequest, starText } from './text';
 export { mercCardLine, greetingOf, rewardComment, sendOffLine, reportComment, reportTalk, type ReportTalk } from './quest/dialogue';
 export { weekNotes } from './week/notes';
+// D-1122 (engine/factions): factions, part 1: the roster, favour, the ladder, the lanes, each faction's loot table, a unit's origin
+export {
+  EMBASSY, FACTION, FACTIONS, FACTION_OF_RACE, FAVOUR_KEYS, NO_FACTION, T5_NODE, addFavour, decayAt, deliverReward, factionLines, factionLoot, factionLootRows, factionGoldChance,
+  factionView, factionWeek, factionsOpen, favour, favourKey, favourWp, freeLaneRow, hasBlueprint, isFavourKey, nextStep, originOf, originText, questsOpen, raceBlueprint, raceSearched,
+  stepAt, t5Blueprint, valueLaneRow, type FactionDef, type FactionView, type LaneView,
+} from './factions';
 // D-0628 (week/summary.ts): the End week confirmation's content, both UIs
 export { PLAN_LANES, endWeekSummary } from './week/summary';
 export type { EndWeekGood, EndWeekLane, EndWeekSummary } from './week/summary';
 
 /** Which module applies each command tag. Exhaustive: a new tag fails typecheck until it is routed. */
-const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 'contracts' | 'inventory'> = {
+const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 'contracts' | 'inventory' | 'factions'> = {
   open: 'week', back: 'week', endWeek: 'week', continue: 'week',
   build: 'base', buy: 'base', boost: 'base', goldLevel: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', toggleLevel: 'base', level: 'base', innSeek: 'base', kinTick: 'base', kinScope: 'base', kinStrength: 'base', paint: 'base', buyTile: 'base', tileMode: 'base', assign: 'base', unassign: 'base',
   lesson: 'base', endLesson: 'base', access: 'base', placeRelic: 'base', unplaceRelic: 'base', theme: 'base', makeUntil: 'base', place: 'base',
@@ -118,6 +125,7 @@ const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 
   aiText: 'text',
   offer: 'contracts', declineOffer: 'contracts', cancelLoan: 'contracts', brokerFill: 'contracts', brokerReroll: 'contracts', brokerLevel: 'contracts', brokerLean: 'contracts', relicMenu: 'contracts', relicFill: 'contracts',
   useItem: 'inventory', combine: 'inventory', sellItem: 'inventory',
+  raceSearch: 'factions',
 };
 /** Commands that carry free text or come from the AI: never listed in choices(); their module checks them (v4's rename / aiText). */
 const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil', 'place', 'paint']); // free text; D-0324's make-until target, a base plot and D-0549's tile paint take any number (any tile, any good)
@@ -161,6 +169,7 @@ export function step(input: GameState, cmd: Command, listed?: Choice[]): StepRes
     case 'contracts': applyContractsCommand(s, cmd as Parameters<typeof applyContractsCommand>[1], ev); break;
     case 'text': applyAiText(s, cmd as Extract<Command, { t: 'aiText' }>, ev); break;
     case 'inventory': applyInventoryCommand(s, cmd as Parameters<typeof applyInventoryCommand>[1], ev); break;
+    case 'factions': applyFactionsCommand(s, cmd as Parameters<typeof applyFactionsCommand>[1], ev); break;
     default: err(ev, `unrouted command ${cmd.t}`);
   }
   if (ev.some(e => e.t === 'error')) return { state: input, events: ev }; // a module refused: nothing changes
@@ -175,5 +184,5 @@ export function step(input: GameState, cmd: Command, listed?: Choice[]): StepRes
 
 /** Every legal command right now: the open screen's system choices first, navigation last. */
 export function choices(s: GameState): Choice[] {
-  return [...questChoices(s), ...baseChoices(s), ...rosterChoices(s), ...contractsChoices(s), ...brokerChoices(s), ...inventoryChoices(s), ...weekChoices(s)]; // ids are unique across modules (test/engine.test.ts)
+  return [...questChoices(s), ...baseChoices(s), ...rosterChoices(s), ...contractsChoices(s), ...brokerChoices(s), ...inventoryChoices(s), ...factionsChoices(s), ...weekChoices(s)]; // ids are unique across modules (test/engine.test.ts)
 }
