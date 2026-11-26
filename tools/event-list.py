@@ -71,13 +71,15 @@ r = [('Winter Comes', H, '2★', 'on the calendar all year', 'condition: Winter,
      ('The New Year', N, '1★', 'on the calendar', 'the front page: "Year N in review", the year\'s rarest memories', 'new')]
 G.append(('cal', 'The calendar', 'Winter as an event and a condition (point 478: "a good idea").', r, 'reviewed'))
 r = [('The Inn Opens', H, '3★', 'none', 'gives two recruit tickets', ''),
-     ('Market Day', H, '3★', 'none', 'its gift was the Travelling Merchant\'s stall, now obsolete: cut it, or give a Market ticket? (open)', ''),
+     ('Market Day', '—', '—', '—', 'cut (point 479): its gift was the Travelling Merchant\'s stall, now obsolete', 'cut'),
      ('The Warehouse Opens', H, '3★', 'none', 'gives one Uncommon consumable', ''),
      ('The Embassy Opens', H, '3★', 'none', 'gives +10 favour with the faction of the race your mercs are most of (a random one on a tie)', 'new')]
 G.append(('keys', 'Milestones (once a game)', 'v5\'s three, plus the Embassy (point 478).', r, 'reviewed'))
 r = [('Raiders Sighted', H, '3★', '2 weeks', 'deals the raid, a special quest due in 2 weeks; the raider is a faction in debt, or bandits', 'new'),
      ('Raid Beaten', N, '3★', 'none', 'the next raid comes a step harder', 'new'),
      ('Raided', H, '3★', 'none', 'the raid left or lost: gold taken; gives everyone the "Raided" moodlet', 'new')]
+r = [('Escape Attempt', H, '3★', R1, 'a captive or thrall breaks out: deals a special quest to catch them, due in 1 week; left or lost, they are gone. Only while the company holds captives or thralls', 'new')]
+G.append(('cells', 'Captives and thralls', 'Accepted with the escape attempt only (point 479; the ransom offer is out). It is the one event that can cost a unit, through its special quest: an exception to "no unit lost to an event", for the designer to confirm.', r, 'reviewed'))
 G.append(('raids', 'Raids and special quests', 'To go through later, one category at a time (point 478).', r, 'later'))
 r = []
 for s, w in [('War', 'combat quests'), ('Military Alliance', 'combat quests'), ('Trade War', 'goods and relic requests'), ('Trade Alliance', 'goods and relic requests'), ('Cold War', 'loans and captive sales'), ('Intelligence Alliance', 'loans and captive sales')]:
@@ -106,12 +108,22 @@ r = [('Joined the company', O, 'the recruit\'s star', 'none', 'none', ''), ('A c
 G.append(('company', 'The company', 'Notices. To go through later (point 478).', r, 'later'))
 
 PROPOSED = '''<section>
-<h2>Proposed new categories</h2>
-<p class="note">Claude's proposals, for the designer (point 478 asked for any others).</p>
+<h2>Event categories: ideas</h2>
+<p class="note">Point 479: as many category ideas as possible now. Each is one family of events, with a first example or two. Claude's, for the designer to keep or cut.</p>
 <div class="scroll"><table>
-<thead><tr><th>Category</th><th>What it is</th><th>First examples</th></tr></thead><tbody>
-<tr><td><b>Great events</b></td><td>Rare, 4★ to 5★, several weeks, company-wide: the late game's scary events, with an occasional good one. They carry the "high tiers are scary" rule beyond one building.</td><td>The Long Night (all quests foes +30% and rewards +30%, 4 weeks); Famine Year (all food goods −50%, 6 weeks); A Golden Age (all production +25%, 4 weeks, the rare good one)</td></tr>
-<tr><td><b>Captives and thralls</b></td><td>Events about the cells, only once the company holds captives or thralls.</td><td>An escape attempt (a special quest to catch them); a ransom offer for a captive (an offer on the board); a thrall's kin come looking</td></tr>
+<thead><tr><th>Category</th><th>What it is</th><th>First examples</th><th>Status</th></tr></thead><tbody>
+<tr><td><b>Great events</b></td><td>Rare, 4★ to 5★, company-wide for several weeks; mostly scary.</td><td>The Long Night; Famine Year; A Golden Age</td><td>postponed (point 479)</td></tr>
+<tr><td><b>Monster outbreaks</b></td><td>An enemy type spreads for some weeks: more of its quests on the board, paying more, and tougher.</td><td>The Spider Brood Spreads; The Dead Walk in the North</td><td>idea</td></tr>
+<tr><td><b>Personal quests</b></td><td>A merc's own story turns up as a special quest: their kin, their origin, their past. Winning rewards that merc most.</td><td>Avenge my Brother; Bring Back my Father's Sword</td><td>idea</td></tr>
+<tr><td><b>The board</b></td><td>Changes to the week's work itself.</td><td>A Busy Season (one more quest card); A Rich Contract (one card pays double); A Nightmare Bounty (a nightmare special quest with a big prize, no consequence)</td><td>idea</td></tr>
+<tr><td><b>Festivals</b></td><td>Fixed dates on the calendar, one or two a season, each a company-wide good week.</td><td>Midsummer Fair (Entertainment met free); Harvest Festival (Food met free); the Winter Vigil</td><td>idea</td></tr>
+<tr><td><b>Fame</b></td><td>The world answers your Prestige, good and bad: the gated tickets are one; more of the same kind.</td><td>A Bard Sings of You (better recruits for some weeks); Challengers at the Gate (a duel special quest); Pilgrims of the Famous</td><td>idea</td></tr>
+<tr><td><b>Rival companies</b></td><td>Another mercenary company works the same land.</td><td>A Rival Takes the Contract (a quest card gone); A Rival Hires Away (a merc gets an offer to leave, kept by a raise, as an offer on the board)</td><td>idea</td></tr>
+<tr><td><b>Market prices</b></td><td>One good's price moves for a few weeks.</td><td>Iron Shortage (iron sells ×2); A Glut of Grain (grain sells ×½)</td><td>idea (price moves were dropped once for trade events, point 391)</td></tr>
+<tr><td><b>Teachers and training</b></td><td>Someone passes through who teaches.</td><td>A Master Swordsman Visits (Skill XP in one skill for everyone in training, 1 week)</td><td>idea</td></tr>
+<tr><td><b>Finds</b></td><td>Things turn up around the base or on the road.</td><td>An Old Map (a quest's loot one tier up); A Buried Strongbox (gold)</td><td>idea</td></tr>
+<tr><td><b>Company mood</b></td><td>Company-wide moodlets from the life of the base.</td><td>Payday Grumbles (everyone −3 after a short pay week); A Good Season (everyone +3 after many wins)</td><td>idea</td></tr>
+<tr><td><b>Omens</b></td><td>Strange signs that foretell something, flavour first, sometimes a rumour of a great event.</td><td>A Comet Over the Hills; The Wells Run Red</td><td>idea</td></tr>
 </tbody></table></div>
 </section>
 '''
