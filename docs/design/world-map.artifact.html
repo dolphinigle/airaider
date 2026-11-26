@@ -68,8 +68,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <h1>World Map</h1>
   <p class="lede">One painted map per scenario, the backdrop the whole game happens on. Every place a quest goes is a pin on it, along with the company's base and each faction's home. It exists to look good and to give the story a "where". In play it does very little: distance never matters, and the only thing it affects is the biome of the base's spot, a small production bonus.</p>
   <div class="meta">
-    <span class="chip">Status <b>designed, draft for review</b></span>
-    <span class="chip">Records <b>FT-037 · D-1103 points 335, 337, 338, 451</b></span>
+    <span class="chip">Status <b>designed; painting recipe settled for now</b></span>
+    <span class="chip">Records <b>FT-037 · D-1103 points 335-338, 451-462 · E-0408</b></span>
     <span class="chip">With <b>Factions, Events, the base's rooms</b></span>
   </div>
   <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#goals">Goals</a><a href="#games">Games</a><a href="#biomes">Biomes</a><a href="#making">Making a map</a><a href="#pins">Territories</a><a href="#homes">Faction homes</a><a href="#base">The base</a><a href="#play">In play</a><a href="#v5">In v5</a><a href="#cut">Left out</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
@@ -168,6 +168,16 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <p>The prompt is short and in plain words, with the layout image doing the placing:</p>
   <blockquote style="font-style:normal">Paint this colour layout as a hand-painted fantasy world map, seen from high above at a slight angle, in the game's painted style (the art-style line). Each colour is one kind of land: (one line per biome, for example "white is snowy tundra", "dark teal is snowy pine forest", "deep green is jungle", "dark red is volcanic rock with lava", "blue is sea and lakes"). Keep the shapes of the layout. At each red dot, paint a small settlement seen from above: (one line per home, for example "a walled stone city on a hill", "an elven city in giant trees", "an orc war camp of hide tents and spikes"). (A few region hints, for example "the eastern forest is dark and hung with webs".) Small scattered details: roads, villages, ruins, lone towers. No text, letters, labels, borders, grid, compass rose, frame or legend.</blockquote>
   <p class="note">This is how the faction homes come out naturally: each is a dot in its homeland on the layout and a named landmark in the prompt, so it gets painted where its territory is and in a fitting look. The game draws the name, the border tint and the pin. The small scattered ruins and towers have no meaning; they make the map feel lived in. Claude would trial this on two or three paintings within the gpt-image cap (point 200).</p>
+  <h3>The recipe, settled for now (E-0408, points 455-462)</h3>
+  <ul>
+    <li><b>Canvas:</b> 3072 × 2048, the input drawn at the same size. The larger canvas is what fixed the scale (point 457).</li>
+    <li><b>Input:</b> biome colours, every territory outlined, each place's plain map look in tiny text ("frozen vampire ice palace"), and each faction city as a red circle sized to the city (point 457: the orc camp was as big as the castle).</li>
+    <li><b>Data:</b> each LOCATION's <code>biome</code> and <code>mapLook</code> in <code>locations.json</code>, from one Sonnet pass (point 459). The World Map Grid mock builds from them: each biome's land is in proportion to its places, and one enemy's places sit together.</li>
+    <li><b>Prompt:</b> what each mark means, each city's size word and landmark line, and a scale ladder from specks to cities (point 460).</li>
+    <li><b>Quality:</b> high, about $0.11 a map. The designer accepted the current painting (point 462).</li>
+    <li><b>Known limits:</b> a forest is about 20 trees across, since wording cannot shrink the trees (point 461). Many places come out as generic towers and temples, and the fit is within 1 to 2 cells. The next lever, ready but parked: repaint 4 overlapping quarters at full size and blend them (about 5460 × 3640).</li>
+  </ul>
+  <p class="note">Gallery of every round: <a href="https://claude.ai/artifact/GTonsN5UCF53LcnhR72GKM">World Map Painting Trial</a>.</p>
   <h3>Region hints (the spider forest)</h3>
   <p><b>The painter is told clearly about every special place</b> (point 454). Each faction home gets a dot on the layout and a fixed landmark line written once per race (Faction homes, below). Each themed region gets an outline on the layout and one mood line. Both are named in the prompt by their marks ("at the red dot in the north-west…", "inside the purple outline…") and never by map coordinates.</p>
   <p>Hints are by region, never per place. A cell is about 50 px of the painting, too small to paint one place's landmark reliably, and the game draws each place's name and pin anyway. Since Haiku groups each enemy type's places, some regions end up with one theme, such as five spider places in one forest. Each such group of 4 or more territories gives the painter one short mood line: "this forest is dark and hung with webs", "these ruins are overgrown and haunted", "this marsh glows with green ooze". That makes at most about 10 hints per map. The mood comes from what the places were painted for (their own room images already look that way), so it never contradicts them, even though each place also hosts other enemy types (E-0404). The game can name the region too ("the Webwood"), drawn in text and never painted.</p>
@@ -266,6 +276,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <ul>
     <li><span class="d">2026-11-25</span>Page started from D-1103 points 335 and 337.</li>
     <li><span class="d">2026-11-25</span>The painting must fit every location; no repeated location on a board (built); the base is a location with a room per building (point 338).</li>
+    <li><span class="d">2026-11-26</span>Points 455-462: the painting trial (E-0408); the recipe settled for now, the current painting accepted.</li>
     <li><span class="d">2026-11-26</span>Point 454: the homes sit at their compass points (3 × 3), each painting its homeland; the painter is told clearly about each home and themed region by its mark on the layout.</li>
     <li><span class="d">2026-11-26</span>Point 453: Sea and Lake as decoration-only biomes; 13 land biomes (Jungle, Desert, Savanna, Taiga, Tundra, Volcanic added); territories assigned once per scenario; a 30 × 20 grid; territories assigned before painting so the painter gets region hints. Mock: World Map Grid.</li>
     <li><span class="d">2026-11-26</span>Point 452: code draws a colour layout with the homes as dots, and the image model paints over it; a 36 × 24 grid of territories, with Haiku giving every land cell to a LOCATION; each LOCATION has one biome from its look; 9 biomes.</li>

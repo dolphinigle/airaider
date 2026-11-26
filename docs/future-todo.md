@@ -341,6 +341,8 @@ The designer, verbatim, on what RimWorld has that we lack: "a world map i guess"
 
 **2026-11-26 (D-1103 point 451), designed:** "the main goal is for visuals, looks nice. gameplay wise its minimal." Distance does not matter; one map per scenario; the player clicks the base's spot and its biome gives ±10% to two gatherers (Plains none); after the pick, an AI call places every LOCATION and faction home; faction homes are event-only LOCATIONs; in v5 the base's spot is random. The design is on the World Map page.
 
+**2026-11-26 (D-1103 points 452-462), the painting:** E-0408 settled the recipe for now. Code draws the layout (30 × 20 territories, each LOCATION on its own `biome` with its plain `mapLook`, city circles sized to the cities), and gpt-image-2.5-sunburst paints over it at 3072 × 2048, high, about $0.11 a map. Parked: repainting 4 quarters at full size for a grander scale (the scripts are ready). The design is on the World Map page; the mock is World Map Grid.
+
 ## FT-038 — Memories and the chronicle: one system
 
 **Status:** wanted, not designed; the ledger is cheap, the full system is likely after 1.0 · **Reported:** 2026-11-25 (D-1103 point 336)
