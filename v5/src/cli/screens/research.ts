@@ -23,7 +23,7 @@ const mark = (n: RNode): string => (n.branch === 'gold' ? `[oo Lv${n.copies}]` :
 /** A cost as chips in words: "◆2 · 🪵 wood 1.5 · 🪙 60", a short chip with what is held. */
 export function chipsText(items: readonly CostItem[]): string {
   return items.map(it => {
-    const what = it.kind === 'prestige' ? `◆${r1(it.need)}` : it.kind === 'gold' ? `🪙 ${r1(it.need)}` : `${it.icons.join('')} ${it.tip[0] === 'Build materials' ? `${it.tip[2]?.replace(/^any of /, '') ?? ''} worth` : it.tip[0]!.replace(/ \(the seed\)$/, '')} ${r1(it.need)}`;
+    const what = it.kind === 'prestige' ? `◆${r1(it.need)}` : it.kind === 'gold' ? `🪙 ${r1(it.need)}` : `${it.icons.join('')} ${it.tip[0] === 'Build materials' ? `${it.tip[2]?.replace(/^any (mix )?of /, '') ?? ''} worth` : it.tip[0]!.replace(/ \(the seed\)$/, '')} ${r1(it.need)}`;
     return it.short ? `${what} (have ${r1(it.have)})` : what;
   }).join(' · ');
 }

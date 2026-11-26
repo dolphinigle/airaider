@@ -515,12 +515,12 @@ export function consumeNeeds(s: GameState, ev: GameEvent[], fed?: FedShares): Re
 }
 
 /**
- * D-0546: did a merc's basket meet its need this week? Food: it gives Food Morale (D-0307, D-0456 item 2: the ration alone does not,
- * as before); any other need: it gives Morale or the merc got some of its goods (a ration drawn counts, D-0451; met free counts).
+ * D-0546: did a merc's basket meet its need this week? It gives Morale or the merc got some of its goods (a ration drawn counts, D-0451;
+ * met free counts). D-1103 point 497: Food follows the same rule (unmet only when the merc got none of its goods), one rule for all.
  */
 function isMet(b: Basket): boolean {
   if ((b.unit.needs[b.need] ?? 0) > EPS) return true;
-  return b.need !== 'Food' && (!!b.free || b.items.some(i => i.good && i.cover > EPS));
+  return !!b.free || b.items.some(i => i.good && i.cover > EPS);
 }
 
 /**

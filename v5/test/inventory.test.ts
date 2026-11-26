@@ -41,8 +41,8 @@ describe('rarity (D-0971 to D-0975)', () => {
   it('thirteen tiers; whole stars at the designer\'s words, a half star at the "+" tier between', () => {
     expect(RARITY).toHaveLength(13);
     expect(RARITY[12]).toBe('Mythic++');
-    expect(rarityWord({ kind: 'raise', form: 'specific', star: 3, skill: 'Cooking' })).toBe('Epic'); // D-1097 point 25: raises from 2½★
-    expect(rarityWord({ kind: 'raise', form: 'specific', star: 2.5, skill: 'Cooking' })).toBe('Rare+');
+    expect(rarityWord({ kind: 'raise', form: 'specific', star: 3, skill: 'Cooking' })).toBe('Rare+'); // D-1097 point 25: raises from 2½★; D-1103 point 399: the specific raise half a tier lower
+    expect(rarityWord({ kind: 'raise', form: 'specific', star: 2.5, skill: 'Cooking' })).toBe('Rare');
     expect(rarityWord({ kind: 'raise', form: 'generic', star: 5 })).toBe('Mythic++');
     expect(rarityWord({ kind: 'raise', form: 'generic', star: 4.5 })).toBe('Mythic+');
     expect(rarityWord({ kind: 'addSkill', form: 'volatile', star: 4 })).toBe('Mythic++');
