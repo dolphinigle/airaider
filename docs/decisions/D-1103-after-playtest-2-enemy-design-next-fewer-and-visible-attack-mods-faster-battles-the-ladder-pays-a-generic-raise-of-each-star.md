@@ -883,3 +883,18 @@ Claude's math (tools/relationships-pairing-math.py, expected values):
   | −8 | none | −17 |
 
   If both already hold 3 ties, even +10 stays at +9. So the busy start nothing new, and mercs settle at about 3 ties.
+
+442. **Relationship effects: slight, mostly flavour, never a chore; moodlets scale by level; statuses touch chemistry.** The designer, verbatim: "ok relationship effect should be: (1) friends going together or in the same workplace gives moodlet. (2) having a lover / spouse give a PERMANENT moodlet, the moodlet depends on the OPINION. if negative opinion it can be negative (unhappy marriage). (3) certain traits simply increase opinion, eg "handsome" on matching sexuality. (4) wrong sexuality does not diqualify relationship, just lower its probability significantly. (5) moodlet morale amount should SCALE on the merc level. NOT percentage, i took it back. instead it should be a multiplier, multiplied by that level's base morale or something (pls see core balancing table). (6) going with rivals on a quest gives a slight combat bonus (eg +3% damage), but gives negative moodlet. similarly rivals in the same workplace gives a slight production bonus (+3% efficiency for the involved mercs only), but give moodlet penalty. the mood penatly should be slight btw so its not "annoying" to micromanage. the moodlet penalty is mostly just flavor. same for friendship, gives a slight bonus (+1%), less, but gives positive moodlet instead. same for workplace efficiency. -- ok the above one your formulas look fine, record it. more importantly do record the goals, in particular, it shouldnt become annoying (eg happens each turn or something). btw status should affect chemistry a bit, eg.., "father/son" have +1 chemistry. ex-lovers have -2 chemistry, etc"
+
+So:
+- **The pairing math of point 441 is accepted.**
+- **The goals are set,** with a new goal 5, "Never a chore", as the test for every rule: nothing fires every turn for the player, no prompts, and penalties are slight. Only status changes reach the week's report.
+- **Effects:**
+  - On a quest together, friends get +1% damage and rivals +3%.
+  - On the same building, friends get +1% Effectiveness and rivals +3%, for those two mercs only.
+  - The moodlets that come with these are friends +1 and rivals −1, each kind counted once a week.
+  - A lover or spouse gives a permanent moodlet of opinion ÷ 25 points (−4 to +4; an unhappy marriage is negative).
+- **Traits add to opinion's fixed part** (Claude's list): Handsome or Beautiful +10 (Very +20) when the other is attracted to them, Ugly −10 (Very −20) the same way; Kind +5 and Cruel −5 with everyone.
+- **Orientation:** a mismatch is ×0.1 on romance, never barred; Asexual ×0.1 too.
+- **Moodlet size** is a multiplier on the Core Balancing Table's trait point (P.morale.traitShare: 1 point = 5% of the Morale to reach the next level, Optimist's +1). That is 0.25 Morale at Lv 2 and 8.6 at Lv 19. The list is in points: +1, −1, 2, 4.
+- **Statuses touch chemistry:** kin +1 and ex-lovers or ex-spouses −2 (the designer's); lovers and spouses +1 (Claude's).
