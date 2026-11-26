@@ -69,7 +69,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <p class="lede">Two mechanisms. <b>Conditions</b> are the buffs and debuffs in force, one list the player can always read. <b>Events</b> are what happens on a week: they spawn conditions, put work on the board, hand things over and write memories. The week's paper shows them as the week opens, and the calendar shows what is coming.</p>
   <div class="meta">
     <span class="chip">Status <b>system proposed, for the designer's review</b></span>
-    <span class="chip">Records <b>FT-003, FT-013, FT-018, FT-023, FT-024, FT-041, FT-044 · D-1103 points 345-392, 434, 467-475</b></span>
+    <span class="chip">Records <b>FT-003, FT-013, FT-018, FT-023, FT-024, FT-041, FT-044 · D-1103 points 345-392, 434, 467-476</b></span>
     <span class="chip">Built today <b>design/events.md (D-0406, D-0417)</b></span>
   </div>
   <nav class="jump" aria-label="On this page"><a href="#glance">At a glance</a><a href="#conditions">Conditions</a><a href="#events">Events</a><a href="#seeing">Seeing it</a><a href="#kinds">What events do</a><a href="#rules">Rules</a><a href="#goals">The goals</a><a href="#v5">In v5</a><a href="#notes">Notes and decisions</a><a href="#background">Background</a><a href="#pool">Idea dump</a></nav>
@@ -80,8 +80,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <div class="scroll"><table>
     <thead><tr><th>Piece</th><th>What it is</th><th>Where the player sees it</th></tr></thead>
     <tbody>
-      <tr><td><b>Conditions</b></td><td>The buffs and debuffs in force: "Shaft Collapse: Mine goods −50%, 1 week". The moodlets are the conditions on a merc.</td><td>The Conditions panel; each merc's card; a strip on the board and the base</td></tr>
-      <tr><td><b>Events</b></td><td>What happens on a week. Each spawns conditions, deals work, gives things, writes a memory. Each has a star (how big) and a class (how loudly it shows).</td><td>The week's paper; a popup for headlines</td></tr>
+      <tr><td><b>Conditions</b></td><td>The buffs and debuffs in force on the company: "Shaft Collapse: Mine goods −50%, 1 week". Moodlets are their own thing; an event can give them.</td><td>The Conditions panel; a strip on the board and the base</td></tr>
+      <tr><td><b>Events</b></td><td>What happens on a week. Each can spawn conditions, deal work, give things (moodlets included) and write a memory. Each has a star (how big) and a class (how loudly it shows).</td><td>The week's paper; a popup for headlines</td></tr>
       <tr><td><b>Who posts events</b></td><td>The director (the week's random conditions), the calendar (seasons), milestones (key events), and the other systems: raids, factions, relationships.</td><td>Each on its own clock</td></tr>
       <tr><td><b>The forecast</b></td><td>Bad events are announced ahead and always come true.</td><td>The paper's "Coming up"; the calendar</td></tr>
       <tr><td><b>Special quests</b></td><td>Work an event puts on the board: its own slot, a deadline, harder, a printed consequence.</td><td>The board</td></tr>
@@ -92,33 +92,29 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 
 <section id="conditions">
   <h2>1. Conditions: the buffs and debuffs in force</h2>
-  <p>A condition is one buff or debuff on the company, a building, a merc or the quests, for some weeks. The game keeps one list of them, and the player can always read it (point 472).</p>
+  <p>A condition is one buff or debuff on the company, a building, the Market, the Inn or the quests, for some weeks. The game keeps one list of them, and the player can always read it (point 472). Moodlets are not conditions: an event that gives everyone a moodlet is just an event giving moodlets (point 476).</p>
   <div class="scroll"><table>
     <thead><tr><th>A condition has</th><th>Example</th></tr></thead>
     <tbody>
       <tr><td><b>A name,</b> and whether it is a buff or a debuff</td><td>Shaft Collapse, a debuff</td></tr>
       <tr><td><b>What it changes,</b> in plain numbers</td><td>Mine goods −50%</td></tr>
       <tr><td><b>How long</b>, or "while" something holds</td><td>1 week; Heartbroken 12 weeks; My love, while the lover stays</td></tr>
-      <tr><td><b>Whether it fades:</b> full size then gone, or shrinking week by week (the moodlets)</td><td>full size</td></tr>
       <tr><td><b>Where it came from</b></td><td>the event Shaft Collapse</td></tr>
     </tbody>
   </table></div>
-  <p><b>What a condition can change:</b> a building's goods, how fast a need is used, the Market's stock, the Inn's recruits, the quests' foes and pay (all quests, one region's, or one faction's), how often a faction's work comes, a merc's Morale, and what two mercs think of each other.</p>
+  <p><b>What a condition can change:</b> a building's goods, how fast a need is used, the Market's stock, the Inn's recruits, the quests' foes and pay (all quests, one region's, or one faction's), and how often a faction's work comes.</p>
   <ul>
     <li><b>Stacking:</b> the same condition again refreshes it. Different conditions add up; nothing drops below zero.</li>
     <li><b>The why:</b> every number the player sees names the conditions behind it, so the Mine's 12 → 6 says "Shaft Collapse −50%".</li>
-    <li><b>Moodlets</b> are the conditions on a merc's Morale and keep the settled size rule (point 444): points × 1% × the Morale the merc's level expects. Items that act on moodlets come later (point 469).</li>
-    <li><b>The Conditions panel:</b> the company's list, buffs and debuffs apart, each line with its name, what it changes, where it came from and the weeks left. Each merc's card lists its own (its moodlets in the Morale list).</li>
+    <li><b>The Conditions panel:</b> the company's list, buffs and debuffs apart, each line with its name, what it changes, where it came from and the weeks left.</li>
   </ul>
   <h3>Who spawns conditions</h3>
   <div class="scroll"><table>
     <thead><tr><th>Spawner</th><th>Conditions</th></tr></thead>
     <tbody>
       <tr><td><b>Events</b></td><td>Each event lists what it spawns. Shaft Collapse spawns "Mine −50%, 1 week"; a war breaking out spawns "War between A and B: +0.5 of their quests a week, 10 weeks".</td></tr>
-      <tr><td><b>Relationships</b></td><td>The moodlets and the opinion changes (the Relationships page's table).</td></tr>
       <tr><td><b>The calendar</b></td><td>Winter: the gatherers' food −100% for its 3 weeks.</td></tr>
-      <tr><td><b>Raids</b></td><td>A raid left or lost: "Raided" on everyone (point 470).</td></tr>
-      <tr><td><b>Later</b></td><td>Items for moodlets, scenario rules, difficulty.</td></tr>
+      <tr><td><b>Later</b></td><td>Scenario rules, difficulty.</td></tr>
     </tbody>
   </table></div>
 </section>
@@ -136,7 +132,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
       <tr><td><b>Faction, place, people</b></td><td>Whose it is ("no faction" before the Embassy), where (a place or a region of the world map), and which mercs it casts.</td></tr>
       <tr><td><b>What it spawns</b></td><td>Conditions, each with its target, size and weeks.</td></tr>
       <tr><td><b>What it deals</b></td><td>Work on the board: a special quest or a request, with its deadline and its consequence.</td></tr>
-      <tr><td><b>What it gives</b></td><td>A recruit, an item, a blueprint, a faction's gift (point 381; gifts are events, point 468).</td></tr>
+      <tr><td><b>What it gives</b></td><td>A recruit, an item, a blueprint, a faction's gift (point 381; gifts are events, point 468), moodlets for some mercs or everyone (point 476).</td></tr>
       <tr><td><b>A memory</b></td><td>The entry it writes in the memories.</td></tr>
       <tr><td><b>Its words</b></td><td>A fixed title and line; the AI's flavour line and one merc's comment, written ahead.</td></tr>
     </tbody>
@@ -149,8 +145,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
       <tr><td>Raiders sighted (forecast 2 weeks)</td><td>none</td><td>the raid, a special quest due in 2 weeks</td><td>none</td><td>headline</td></tr>
       <tr><td>War breaks out (forecast 3 weeks)</td><td>War between A and B, 10 weeks</td><td>none (the condition raises their work)</td><td>none</td><td>headline</td></tr>
       <tr><td>A gift from the Elves</td><td>none</td><td>none</td><td>the lane's prize</td><td>news</td></tr>
-      <tr><td>Bera and Tomas marry</td><td>Got married on both (+20, 24 weeks); At the wedding on the rest (+3, 4 weeks)</td><td>none</td><td>none</td><td>news</td></tr>
-      <tr><td>Bera and Tomas fall in love</td><td>Fell in love on both (+10, 6 weeks)</td><td>none</td><td>none</td><td>notice</td></tr>
+      <tr><td>Bera and Tomas marry</td><td>none</td><td>none</td><td>moodlets: Got married to both (+20, 24 weeks), At the wedding to the rest (+3, 4 weeks)</td><td>news</td></tr>
+      <tr><td>Bera and Tomas fall in love</td><td>none</td><td>none</td><td>moodlets: Fell in love to both (+10, 6 weeks)</td><td>notice</td></tr>
     </tbody>
   </table></div>
 
@@ -221,7 +217,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   </ul>
   <h3>Raids: attention that grows with the company (point 345)</h3>
   <ul>
-    <li><b>A raid is a special quest.</b> Left or lost, the raiders take gold (Claude's reading: about the raid's pay) and everyone gets the "Raided" moodlet (point 470). Never units or buildings.</li>
+    <li><b>A raid is a special quest.</b> Left or lost, the raiders take gold (Claude's reading: about the raid's pay) and the event gives everyone the "Raided" moodlet (point 470). Never units or buildings.</li>
     <li><b>Its own clock:</b> raids start once the company holds a set Prestige (about week 10), then come every 6 to 8 weeks, each announced 2 weeks ahead.</li>
     <li><b>A ladder</b> (Songs of Syx): beat one and the next is a step harder; lose or ignore one and the next is a step easier and later. It reads the company's level, never its stockpile.</li>
     <li><b>Who raids:</b> a faction in debt, by the size of its debt (point 357), otherwise bandits (the hostile factions are shelved).</li>
@@ -234,7 +230,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   </ul>
   <h3>People (FT-018)</h3>
   <ul>
-    <li><b>Merc moments:</b> events that cast mercs by a relationship, a trait, their origin faction or their kin. They spawn moodlets and write memories. Rare.</li>
+    <li><b>Merc moments:</b> events that cast mercs by a relationship, a trait, their origin faction or their kin. They give moodlets and write memories. Rare.</li>
     <li><b>Comments:</b> the paper's front page carries one merc's comment on the week's headline.</li>
   </ul>
   <h3>Regional conditions (the World Map)</h3>
@@ -268,7 +264,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
       <tr><td><b>1. The world moves every week</b>: something happens that the company did not cause</td><td>The director's conditions each week; relation events and their news, before the Embassy too; raids; the paper's front page and "Abroad".</td></tr>
       <tr><td><b>2. Choices, never chores</b>: events change what the week's choices are worth</td><td>Conditions re-price buildings, stock and quests (regional ones pick which quest); special quests are optional, with printed stakes; no yes/no popups.</td></tr>
       <tr><td><b>3. Seen coming</b>: the player can prepare</td><td>The forecast that always comes true; the paper's "Coming up"; the calendar; the answer on every bad event; the why on every number.</td></tr>
-      <tr><td><b>4. Two mechanisms, each one system</b>: everything in force in one list, everything that happens in one list</td><td>Conditions, with every spawner using them (events, relationships, winter, raids); events, with every poster using them (faction gifts included).</td></tr>
+      <tr><td><b>4. Two mechanisms, each one system</b>: everything in force in one list, everything that happens in one list</td><td>Conditions, spawned by events and the calendar; events, with every poster using them (faction gifts and moodlet-giving moments included).</td></tr>
       <tr><td><b>5. Every system adds its own</b>: no system needs its own event engine</td><td>Raids, factions, relationships, the calendar and scenarios each post events and spawn conditions through the same two lists.</td></tr>
       <tr><td><b>6. Big things loud, small things quiet</b></td><td>The class on each event: one headline popup a week at most, news in the paper, notices in a column.</td></tr>
       <tr><td><b>7. The engine decides, the AI tells it</b></td><td>Every condition and number is the engine's; the AI writes the flavour line and the merc's comment ahead of time.</td></tr>
@@ -279,9 +275,9 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 <section id="v5">
   <h2>In v5, and later</h2>
   <ul>
-    <li><b>In v5:</b> the conditions list and its panel (relationships need the moodlets); events with star and class; the week's paper; the forecast and the calendar with year numbers; special quests; raids on the attention ladder; relation events with their forecast and news; gifts as events; regional conditions; Refugees; the weekly comment; memory entries.</li>
+    <li><b>In v5:</b> the conditions list and its panel; events with star and class; the week's paper; the forecast and the calendar with year numbers; special quests; raids on the attention ladder; relation events with their forecast and news; gifts as events; regional conditions; Refugees; the weekly comment; memory entries.</li>
     <li><b>Later:</b> items for moodlets, picking a storyteller, scenario dates (rent), crises, feasts and leaders, the peoples' demands, events shown on the map, quests that reward events (FT-013).</li>
-    <li><b>Next to design:</b> the event list itself (the new events, and v5's 85 as events spawning conditions, each with a star and a class), then their numbers on paper.</li>
+    <li><b>The event list:</b> every event, by who posts it, on its own page: <a href="https://claude.ai/artifact/FHdHbqoVxrTotMvbRzeox4">Event List</a> (<code>docs/design/event-list.artifact.html</code>). Then their numbers on paper.</li>
   </ul>
 </section>
 
@@ -301,7 +297,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
       <tr><td>Attention, the Songs of Syx raider ladder (point 345)</td><td>Raids on their own clock and ladder.</td></tr>
       <tr><td>Long-lasting world events (FT-041, point 346)</td><td>Relation events as 10-week conditions now; crises, feasts and leaders later. The price moves were dropped for trade events (point 391).</td></tr>
       <tr><td>Relation events: forecast, start rate, before the Embassy (point 392)</td><td>3 weeks ahead; about 15% a week while fewer than 2 run; news and no-faction work before the Embassy.</td></tr>
-      <tr><td>Moodlets: one system for temporary effects (FT-044, point 434)</td><td>Conditions (point 472); the settled size rule; items later (point 469).</td></tr>
+      <tr><td>Moodlets (FT-044, point 434)</td><td>Their own system (Relationships page; the settled size rule, point 444); events give them (point 476); items later (point 469).</td></tr>
       <tr><td>Bad favour triggers events (point 357)</td><td>A faction in debt becomes the raider.</td></tr>
       <tr><td>Fair pacing is not a core goal; gifts in the one system; classes; the paper (point 468)</td><td>Pacing stays the director's rule; gifts are events; classes; the week's paper.</td></tr>
       <tr><td>A star on events; star and class apart; a raid's cost (points 469, 470)</td><td>Star and class fields; gold and the Raided moodlet.</td></tr>
@@ -363,6 +359,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <h2>Idea dump</h2>
   <p class="note">New ideas land here first, dated, then move up once settled.</p>
   <ul>
+    <li><span class="d">2026-11-26</span>Point 476: conditions do not fade; moodlets are not conditions, an event gives them; the full event list next (Event List page).</li>
     <li><span class="d">2026-11-26</span>Point 475: the page rewritten to open with the system, then how it serves the goals; notes and decisions in one table; the background last.</li>
     <li><span class="d">2026-11-26</span>Point 474: engine detail taken off the page.</li>
     <li><span class="d">2026-11-26</span>Point 473: special quests: their own slot, a deadline, harder, ordinary rewards, a printed consequence.</li>

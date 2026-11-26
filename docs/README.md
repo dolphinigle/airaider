@@ -47,6 +47,7 @@ Every live page, at claude.ai/artifact/&lt;id&gt;; the same list as one page wit
 | World Map Grid (mock) | [DmDqpAbLqcPKHxL3ninZsf](https://claude.ai/artifact/DmDqpAbLqcPKHxL3ninZsf) | design/world-map-grid.artifact.html |
 | Memories and Chronicle | [X3KLmcpimJLiysXriHD4d1](https://claude.ai/artifact/X3KLmcpimJLiysXriHD4d1) | design/memories.artifact.html |
 | Events Redesign | [KxhVDYd6LoNg5pK9AswFXZ](https://claude.ai/artifact/KxhVDYd6LoNg5pK9AswFXZ) | design/events.artifact.html |
+| Event List | [FHdHbqoVxrTotMvbRzeox4](https://claude.ai/artifact/FHdHbqoVxrTotMvbRzeox4) | design/event-list.artifact.html |
 | Quest Play | [9vTR4x1u9P2BFGgMpFFnka](https://claude.ai/artifact/9vTR4x1u9P2BFGgMpFFnka) | design/quest-play.artifact.html |
 | Foe Archetypes | [WBVCxrsRuj9LB9Z81KsYk7](https://claude.ai/artifact/WBVCxrsRuj9LB9Z81KsYk7) | design/foe-archetypes.artifact.html |
 | Enemy Mods | [PwsoTFfzSgQnbsFKBcdMxG](https://claude.ai/artifact/PwsoTFfzSgQnbsFKBcdMxG) | design/enemy-mods.artifact.html |
