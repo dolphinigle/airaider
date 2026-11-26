@@ -669,6 +669,21 @@ export const P = {
     revealStar: 4,
   },
 
+  // ------------------------------------------------------------ memories and the chronicle (D-1121; design/memories.artifact.html, D-1103 points 336-338, 464-466)
+  // Every number is a tier of the rarity table (loot/table RARITY: 0 Common, 2 Uncommon, 4 Rare, 6 Epic, 8 Legendary, 10 Mythic, 12 Mythic++).
+  // Display only: nothing in the game reads a memory's rarity (point 336: never Morale).
+  memories: {
+    // the kinds table (point 466's page): quest_won, quest_lost "easy Common to nightmare Epic" (Claude's reading: a word a step)
+    questTier: { easy: 0, medium: 2, hard: 4, nightmare: 6 } as Record<string, number>,
+    bossUp: 1,               // the kinds table: boss_beaten is "the quest's, one tier up"
+    // the kinds table: first is "Mythic tiers" (Claude's spread: the first win of all and of medium Mythic, hard Mythic+, nightmare Mythic++)
+    firstTier: { won: 10, medium: 10, hard: 11, nightmare: 12 } as Record<string, number>,
+    // the kinds table: tie "by weight: friends Uncommon to married Legendary" (the Relationships system writes ties with remember())
+    tieTier: { friends: 2, married: 8 } as Record<string, number>,
+    chronicleFrom: 4,        // the page's "In v5": the chronicle shows Rare and up (a boss memory is written when it reaches this, D-1121)
+    foldWord: 0,             // the page's "In v5": a merc's Common entries fold by season (the Common word: Common and Common+)
+  },
+
   // ------------------------------------------------------------ quests, board, tickets, Market (quests.md, D-0305; balance.md "Quests")
   quest: {
     // D-1019 (balance-numbers.md "Quest reward budgets"; balance.md section 3 step 3 "Quest reward balancing"): a quest's reward budget (WP) =

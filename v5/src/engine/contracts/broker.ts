@@ -26,7 +26,7 @@ import { chance, pick, shuffle } from '../rng';
 import { err, idNum, newId, tally } from '../util';
 import { activeNodes, buildingEff, slotName } from '../base';
 import { TARGET_KINDS } from '../quest/board';
-import { OBEDIENCE, baseLevel, captivePrice, forgeOpen, forgeUpgradeShare, forgedValue, isLocked, lessonWeeksAt, pensOpen, pickRace, skillXpTo, thingPrice, valueRow, valueStar } from '../roster';
+import { OBEDIENCE, baseLevel, captivePrice, forgeOpen, goneCard, forgeUpgradeShare, forgedValue, isLocked, lessonWeeksAt, pensOpen, pickRace, skillXpTo, thingPrice, valueRow, valueStar } from '../roster';
 import { starText } from '../text';
 import { difficultyOdds, dropWords, goldChance, grantDrops, loot } from '../loot';
 import { goldShare } from '../loot/table';
@@ -350,6 +350,7 @@ export function applyBrokerCommand(s: GameState, cmd: Extract<ContractsCommand, 
   const c = (s.roster.pens ?? []).find(x => x.id === cmd.unit);
   if (!c || !requestMatches(s, r).some(x => x.id === c.id)) return err(ev, 'That captive does not fill the request.');
   const p = requestPay(r, c);
+  s.roster.fallen.push(goneCard(s, c, 'sold')); // D-1121: a captive sold keeps its card
   s.roster.pens = s.roster.pens.filter(x => x.id !== c.id);
   s.base.lessons = (s.base.lessons ?? []).filter(l => l.student !== c.id);
   const gold = p.gold + grantDrops(s, r.pay.drops, ev);
@@ -358,7 +359,7 @@ export function applyBrokerCommand(s: GameState, cmd: Extract<ContractsCommand, 
   r.result = `Sold ${c.name} to ${r.client} (${requestAskText(r)}) for ${requestPayWords(r)} + ${p.rest} gold.`;
   b.taken.captive++; b.taken.gold += gold;
   tally(s, 'contract');
-  ev.push({ t: 'contract', offer: r.id, kind: 'captive', gold, text: `${r.result} (gold ${s.gold})` });
+  ev.push({ t: 'contract', offer: r.id, kind: 'captive', gold, unit: c.id, text: `${r.result} (gold ${s.gold})` });
 }
 
 /** The requests screen's lines for the Hall (both UIs; the CLI prints them). */

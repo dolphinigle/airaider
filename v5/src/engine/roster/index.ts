@@ -19,7 +19,7 @@ import {
   type WorkSkill,
 } from '../data';
 import type {
-  AbilityMod, BattleSkillState, Choice, GameEvent, GameState, Lean, Merc, Relic, RosterCommand, RosterState, SkillXpWhy, Strength, Ticket, TicketKind, Trait, Want, Ware, WorkLine, WornEffect,
+  AbilityMod, BattleSkillState, Choice, GameEvent, GameState, GoneCard, Lean, Merc, Relic, RosterCommand, RosterState, SkillXpWhy, Strength, Ticket, TicketKind, Trait, Want, Ware, WorkLine, WornEffect,
 } from '../types';
 import { allUnits, clamp, err, findUnit, hash, idNum, newId, round1, signedTenths, tally, tenths } from '../util';
 import { modFits } from '../fight/abilities';
@@ -786,6 +786,8 @@ export function sellThing(s: GameState, kind: SellKind, id: string, ev: GameEven
   if (kind === 'relic') ro.relics = ro.relics.filter(x => x.id !== id);
   if (kind === 'material') { ro.materials = ro.materials.filter(x => x.id !== id); if (ro.draft?.material === id) ro.draft = null; }
   if (kind === 'ticket') ro.tickets = ro.tickets.filter(x => x.id !== id);
+  const gone = kind === 'thrall' ? ro.thralls.find(c => c.id === id) : kind === 'captive' ? ro.pens.find(c => c.id === id) : undefined; // D-1121: a met captive never joined: no card
+  if (gone) ro.fallen.push(goneCard(s, gone, 'sold'));
   if (kind === 'thrall') {
     if (ro.thralls.some(c => c.id === id)) evictUnit(s, id);
     ro.thralls = ro.thralls.filter(c => c.id !== id);
@@ -1129,6 +1131,7 @@ function reveal(s: GameState, t: Ticket, ev: GameEvent[], no: number): void {
     const ready = ro.hidden?.[t.id], m = ready ?? ticketUnit(s, t); // D-0428: a captive, kept into a pen
     if (ready) delete ro.hidden![t.id];
     if ([...allUnits(s), ...(ro.pens ?? []), ...ro.met].some(u => u.name === m.name)) m.name = fallbackName(s, m.id, m.traits.find(t => t.kind === 'race')?.name, m.traits.find(t => t.kind === 'gender')?.name); // rolled before a namesake joined
+    m.origin = { from: t.from, week: t.week }; // D-1121: where it came from (the chronicle's joined and captured entries)
     m.metWeek = s.report?.week === s.week ? s.week + 1 : s.week; // D-0605: met after this week resolved (the Reward, the report): its wait starts next week
     ro.met.push(m);
     if (!ready) recruitRequest(s, m, false); // ui-ai.md: one reveal call per ticket (asked at the reveal: its facts frozen from now, D-0721)
@@ -1409,6 +1412,11 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
   }
 }
 
+/** D-1121 (point 465): the small card a unit keeps when it goes (so the chronicle's ids resolve): name, race, portrait, star, how and when. */
+export function goneCard(s: GameState, m: Merc, cause: GoneCard['cause']): GoneCard {
+  return { id: m.id, name: m.name, week: s.week, cause, was: m.captive ? 'captive' : m.thrall ? 'thrall' : 'merc', race: m.traits.find(t => t.kind === 'race')?.name ?? '', art: artKey(m), star: unitStar(m), joined: m.joined };
+}
+
 /** A unit leaves for good (dismissal, or the Food or Drink leave from roster/hunger.ts, D-0426, D-0449, D-0291): out of its Job, room and the plan's squad. */
 export function removeUnit(s: GameState, id: string, cause: 'dismissed' | 'hunger' | 'thirst', ev: GameEvent[]): void {
   const ro = s.roster, m = findUnit(s, id);
@@ -1418,7 +1426,7 @@ export function removeUnit(s: GameState, id: string, cause: 'dismissed' | 'hunge
   ro.mercs = ro.mercs.filter(x => x.id !== id);
   ro.thralls = ro.thralls.filter(x => x.id !== id);
   s.quest.plan.squad = s.quest.plan.squad.filter(x => x !== id);
-  ro.fallen.push({ id, name: m.name, week: s.week, cause });
+  ro.fallen.push(goneCard(s, m, cause));
   tally(s, cause === 'dismissed' ? 'dismiss' : 'leave');
   ev.push(cause === 'hunger' ? { t: 'leave', unit: id, text: `${m.name} leaves for good: Food was short ${m.hunger ?? P.food.leaveAt} weeks in a row.` }
     : cause === 'thirst' ? { t: 'leave', unit: id, text: `${m.name} leaves for good: Drink was short ${m.thirst ?? P.food.leaveAt} weeks in a row.` }

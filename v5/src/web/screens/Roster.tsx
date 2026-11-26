@@ -95,7 +95,7 @@ function Card({ s, m, away, cs, send }: { s: GameState; m: Merc; away: boolean; 
 }
 
 const CAUSE: Record<string, { icon: string; word: string }> = {
-  injury: { icon: '🪦', word: 'died' }, dismissed: { icon: '🚪', word: 'dismissed' }, hunger: { icon: '🚪', word: 'left: Food short' }, thirst: { icon: '🚪', word: 'left: Drink short' },
+  injury: { icon: '🪦', word: 'died' }, dismissed: { icon: '🚪', word: 'dismissed' }, hunger: { icon: '🚪', word: 'left: Food short' }, thirst: { icon: '🚪', word: 'left: Drink short' }, sold: { icon: '🪙', word: 'sold' },
 };
 
 export function Roster({ s, cs, send }: ScreenProps) {
@@ -104,6 +104,7 @@ export function Roster({ s, cs, send }: ScreenProps) {
   const [fallen, setFallen] = useState(false);
   const ro = s.roster, away = new Set(awayIds(s));
   const pens = findChoice(cs, 'open', c => c.screen === 'pens'), held = ro.pens?.length ?? 0;
+  const chronicle = findChoice(cs, 'open', c => c.screen === 'chronicle'); // D-1121
   const val = (m: Merc): number | string => (key === 'name' ? m.name : key === 'level' ? m.level * 1000 + xpBar(m).xp : key === 'power' ? (m.thrall ? -1 : power(s, m)) : key === 'morale' ? m.morale : unitStar(m));
   const sort = (xs: Merc[]): Merc[] => [...xs].sort((a, b) => { const x = val(a), y = val(b); return typeof x === 'string' ? x.localeCompare(String(y)) : (y as number) - x; });
   const shown = side === 'thralls' && ro.thralls.length ? ro.thralls : ro.mercs;
@@ -123,6 +124,7 @@ export function Roster({ s, cs, send }: ScreenProps) {
         <Tabs items={units} value={shown === ro.thralls ? 'thralls' : 'mercs'} onChange={k => (k === 'captives' ? pens && send(pens) : setSide(k as Side))} />
         {!pens && held > 0 && <span data-testid="roster-captives"><Chip icon="🔒" n={held} tip={['Captives', `${num(held)} held in the pens`, 'open the pens from the base']} /></span>}
         {ro.fallen.length > 0 && <button type="button" className="ro-fbtn" data-testid="fallen" onClick={() => setFallen(true)}>▸ Fallen ({ro.fallen.length})</button>}
+        {chronicle && <button type="button" className="ro-fbtn" data-testid="chronicle-open" onClick={() => send(chronicle)}>📜 Chronicle</button>}
       </div>
       {shown === ro.thralls && (() => { const h = controlView(s); return <p className={h.share < 1 ? 'warnline' : 'note'} data-testid="thrall-control">🔗 {h.text}</p>; })()}
       <div className="ro-grid" data-testid="roster-cards">

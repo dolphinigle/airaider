@@ -47,7 +47,7 @@ export type ContractsCommand =
   | { t: 'relicMenu'; type?: RelicType; difficulty?: RequestDifficulty; star?: number } // the relic request's "looking for" menu (a change: a new request next week)
   | { t: 'relicFill'; relic: string };                            // sell a relic to the standing relic request
 
-export type ContractsEvent = { t: 'contract'; offer: string; kind: OfferKind | 'captive' | 'relic'; gold: number; text: string }; // captive, relic: a Broker's Hall sale
+export type ContractsEvent = { t: 'contract'; offer: string; kind: OfferKind | 'captive' | 'relic'; gold: number; unit?: string; text: string }; // captive, relic: a Broker's Hall sale; unit: the captive sold (D-1121)
 
 // ------------------------------------------------------------ the Broker's Hall (D-1094 points 25 to 35; design/captives.md section 4)
 

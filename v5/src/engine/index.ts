@@ -13,12 +13,13 @@ import { BROKER, OFFICE, applyContractsCommand, brokerChoices, contractsChoices,
 import { applyAiText, pruneAi, recruitRequest } from './text';
 import { applyInventoryCommand, inventoryChoices, newInventory } from './inventory';
 import { applyFactionsCommand, factionsChoices } from './factions';
+import { chronicleStep, rememberFounders } from './chronicle';
 
 export * from './types';
 export { P, levelRow, levelValue, workW } from './params';
 export { clone, moraleArrow, moraleArrowText, signedTenths, tenths, voiceExamples, type ArrowParts } from './util';
 export { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockSummary, usedAt } from './stock';
-export { FOOD_GOODS, calendarView, haltsGood, isHalt, marketMult, nextHalt, seasonAt, yearWeek } from './calendar';
+export { FOOD_GOODS, calendarView, haltsGood, isHalt, marketMult, nextHalt, seasonAt, seasonKey, seasonLabel, yearWeek } from './calendar';
 export type { CalendarView } from './calendar';
 // read helpers for the UIs (they never compute rules themselves)
 export {
@@ -110,6 +111,8 @@ export {
   factionView, factionWeek, factionsOpen, favour, favourKey, favourWp, freeLaneRow, hasBlueprint, isFavourKey, nextStep, originOf, originText, questsOpen, raceBlueprint, raceSearched,
   stepAt, t5Blueprint, valueLaneRow, type FactionDef, type FactionView, type LaneView,
 } from './factions';
+// D-1121 (engine/chronicle): memories and the chronicle: the kinds table, remember() (other systems' writer), the reads both UIs show
+export { MEMORY_KINDS, chronicleView, memoriesOf, memoryRarity, memoryRows, memoryText, namesText, personName, remember, sharedMemories, type ChronicleView, type MemorialCard, type MemoryInput, type MemoryKind, type MemoryRow } from './chronicle';
 // D-0628 (week/summary.ts): the End week confirmation's content, both UIs
 export { PLAN_LANES, endWeekSummary } from './week/summary';
 export type { EndWeekGood, EndWeekLane, EndWeekSummary } from './week/summary';
@@ -144,6 +147,7 @@ export function newGame(opts: NewGameOpts): GameState {
   for (const m of s.roster.mercs) recruitRequest(s, m, true); // ui-ai.md Open details: starters get the reveal call (their skills fixed)
   recountPrestige(s, []); // D-0292: the starting base's small sources (prestige.md Open details)
   s.quest.board = makeBoard(s);
+  rememberFounders(s); // D-1121: the chronicle opens with the founders joining
   return s;
 }
 
@@ -155,7 +159,8 @@ export function step(input: GameState, cmd: Command, listed?: Choice[]): StepRes
     return { state: input, events: [{ t: 'error', text: `Illegal command: ${JSON.stringify(cmd)}` }] };
   }
   // history lines are never changed once written, so they are shared, not copied (the save grows by one line a week)
-  const s: GameState = { ...clone({ ...input, history: [] }), history: input.history.slice() }, ev: GameEvent[] = [];
+  // D-1121: the chronicle's entries likewise (written once, never changed)
+  const s: GameState = { ...clone({ ...input, history: [], chronicle: [] }), history: input.history.slice(), chronicle: (input.chronicle ?? []).slice() }, ev: GameEvent[] = [];
   syncOver(s); // D-0840: a state made or loaded outside step carries the overage it has now
   switch (ROUTE[cmd.t]) {
     case 'week': applyWeekCommand(s, cmd as Extract<Command, { t: 'open' | 'back' | 'endWeek' | 'continue' }>, ev); break;
@@ -178,6 +183,7 @@ export function step(input: GameState, cmd: Command, listed?: Choice[]): StepRes
   settle(s, ev);
   syncWorn(s);
   syncOver(s);
+  chronicleStep(input, s, ev); // D-1121: the step's memories, from its events and what changed on the units
   pruneAi(s);
   return { state: s, events: ev };
 }

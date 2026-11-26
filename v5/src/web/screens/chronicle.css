@@ -1,0 +1,7 @@
+/* D-1121: the chronicle and a unit's memories, plain rows (layout goes to playtest). */
+.chr-h { margin: 12px 0 4px; font-size: 1rem; }
+.chr-list { list-style: none; margin: 0; padding: 0; }
+.chr-row { display: flex; gap: 8px; align-items: baseline; padding: 3px 0; border-bottom: 1px solid var(--line, rgba(127, 127, 127, 0.2)); }
+.chr-when { flex: none; width: 5.5em; opacity: 0.75; font-variant-numeric: tabular-nums; }
+.chr-text { flex: 1; }
+.chr-mem { margin-top: 10px; }

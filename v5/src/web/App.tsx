@@ -25,6 +25,7 @@ import { Roster } from './screens/Roster';
 import { EndGroup, Tray } from './tray/Tray';
 import { TrayDragProvider } from './tray/drag';
 import { MercCard } from './screens/Merc';
+import { Chronicle } from './screens/Chronicle';
 import { Unknowns } from './screens/Unknowns';
 import { Needs } from './screens/Needs';
 import { Stock } from './screens/Stock';
@@ -69,7 +70,7 @@ export function loadSave(): GameState | null {
 /** The GUI's screen per engine screen (the run is drawn apart: it plays its events out). Stub covers any screen without its own file. */
 const SCREENS: Partial<Record<ScreenName, (p: ScreenProps) => JSX.Element>> = {
   board: Board, base: BaseGrid, reward: Reward, report: Report,
-  jobs: Jobs, building: Building, dorm: Housing, cells: Housing, roster: Roster, merc: MercCard, unknowns: Unknowns, needs: Needs, stock: Stock, market: Market, research: Research, prestige: Prestige, training: Training, contracts: Contracts, weekplan: WeekPlan, forge: Forge, pens: Pens, inventory: Inventory, factions: Factions,
+  jobs: Jobs, building: Building, dorm: Housing, cells: Housing, roster: Roster, merc: MercCard, unknowns: Unknowns, needs: Needs, stock: Stock, market: Market, research: Research, prestige: Prestige, training: Training, contracts: Contracts, weekplan: WeekPlan, forge: Forge, pens: Pens, chronicle: Chronicle, inventory: Inventory, factions: Factions,
 };
 
 /** The page's hash: `#kit` opens the kit gallery (ui-language.md section 3) in place of the game. */

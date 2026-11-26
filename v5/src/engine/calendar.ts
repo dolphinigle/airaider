@@ -30,6 +30,11 @@ export function seasonAt(s: Pick<GameState, 'calendar'>, week: number): SeasonAt
   const last = ss[ss.length - 1]!; // the seasons sum short of the year: the rest is the last season
   return { name: last.name, index: ss.length - 1, week: last.weeks, weeks: last.weeks, halt: last.halt };
 }
+/** D-1121: a week's season as a short label ("Y1 Spr"), and a number that is the same for every week of one season of one year (the
+ *  chronicle groups and folds by it). */
+export const seasonLabel = (s: Pick<GameState, 'calendar'>, week: number): string => `Y${yearOf(s, week)} ${seasonAt(s, week).name.slice(0, 3)}`;
+export const seasonKey = (s: Pick<GameState, 'calendar'>, week: number): number => yearOf(s, week) * P.calendar.seasons.length + seasonAt(s, week).index;
+
 /** A halt week (winter): food gathering stops. */
 export const isHalt = (s: Pick<GameState, 'calendar' | 'week'>, week = s.week): boolean => seasonAt(s, week).halt;
 
