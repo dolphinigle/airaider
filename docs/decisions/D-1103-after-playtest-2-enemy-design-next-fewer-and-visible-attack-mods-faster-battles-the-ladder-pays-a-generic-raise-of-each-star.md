@@ -941,3 +941,5 @@ Next on this stage: the memory ledger (rarities, fading) and each merc's room im
 - **The Bio** is written before the hire, so it never mentions the tie; the blurb carries it.
 - **Postponed:** the memory ledger, its own system (FT-038). Merc rooms are folded into each building's own room image (World Map page, the base as a location).
 The relationship design is done; its engine build comes with the factions build.
+
+450. **The order after relationships.** The designer, verbatim: "(1) bio: it's fine. (2) ok ready for /compact. next we design world map. after that, we need to design the memory/chronicle system." So point 449's Bio rule stands (written before the hire, never naming the tie). Next, after the compaction: the world map (World Map page, goals first, as for factions and relationships). After it: the memory and chronicle system (FT-038).

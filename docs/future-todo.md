@@ -356,6 +356,8 @@ The designer, verbatim: "memories is a good idea. putting them into morale is no
 
 **2026-11-26 (D-1103 point 449):** "memory ledger should be postponed, its its own system." So it is designed on its own later, not with relationships. The Relationships page keeps its notes and first rarity readings.
 
+**2026-11-26 (D-1103 point 450):** "next we design world map. after that, we need to design the memory/chronicle system." So it is designed right after the world map.
+
 ## FT-039 — An ending
 
 **Status:** wanted; the simple form any time · **Reported:** 2026-11-25 (D-1103 point 336)
