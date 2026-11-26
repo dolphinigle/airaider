@@ -388,3 +388,17 @@ The designer, verbatim: "leader is defo a todo. it requires a NPC mechanic which
 **Status:** todo, postgame; v5 has only the stand-in T5 upgrade · **Reported:** 2026-11-25 (D-1103 point 368)
 
 The designer, verbatim: "(wait im wrong. blueprint should be for T5 buldings, which is "future todo")" and "for POSTGAME buildings". So past the Lv 21 cap, T5 buildings open with blueprints, a faction's final-step present. Until then each building's one T5 upgrade (+10% Effectiveness flat, behind a blueprint) stands in. More blueprint sources are needed before every building can reach T5.
+
+## FT-044 — Moodlets: one system for temporary effects, designed with the events rework
+
+**Status:** todo, designed in the events rework; relationships assume it exists · **Reported:** 2026-11-26 (D-1103 point 434)
+
+The designer, verbatim: "i think we are at the point where we need to add MOODLETS. for example, say you dismiss a merc's lover. then, they get morale penalty that lasts for several weeks. like in rimworld. things to consider: - how to make them scale with level? percentage penalty? - need items related to them, e.g., to halve moodlet effects for a few weeks, etc. - need a PROPER system for this, in particular, the system is basically to cover temporary effects. this should be folded with EVENTS design since it share similarity. - ok just put this in the same TODO with events design. for now assume it exists and we can use it for relationships."
+
+- **What it is:** a timed effect on a unit (RimWorld's moodlets, or "thoughts"): a named line, a size and a number of weeks, shown in the Morale list.
+- **To design then:**
+  - How a moodlet scales with level. Claude's lean: its size is a share of the Morale the merc's level needs, so "small" means the same at Lv 3 and Lv 19.
+  - How moodlets stack and refresh.
+  - Items that act on them, such as halving moodlet effects for a few weeks.
+  - How they sit beside the week's events and the timed base buffs (FT-016), which are the base's own temporary effects. One system for both is the aim.
+- **First users:** relationships (the Relationships page lists its moodlets by size and weeks).
