@@ -157,8 +157,9 @@ export const P = {
     } as Record<'bad' | 'good', Record<string, number>>, // D-0406's weights; D-1129: the new shapes and the escape derived (above)
     // D-0406: heavier events come later (default: from the first deal). D-1129 (R110): a gate 10 weeks a star from the two gates with a star
     // (the 2★ strong output at week 10, the 2½★ Blood Moon at 15): -100% and +100% (3★) from week 20, the 4½★ catastrophe from 35 (was 15,
-    // 20, 15: D-1126's placeholders). Dread Fog's 20 is D-0406's own (its 2★ star, D-1126's, sits off the line)
-    minWeek: { bad: { outputStrong: 10, bloodMoon: 15, dreadFog: 20, outputHuge: 20, outputDisaster: 35 }, good: { outputStrong: 10, outputHuge: 20 } } as Record<'bad' | 'good', Record<string, number>>,
+    // 20, 15: D-1126's placeholders); Refugees (2★, new in D-1126) from week 10 (E-0410). Dread Fog's 20 and the free tickets' none are D-0406's
+    // own (Dread Fog's 2★ star, D-1126's, sits off the line; the free recruit had no gate)
+    minWeek: { bad: { outputStrong: 10, bloodMoon: 15, dreadFog: 20, outputHuge: 20, outputDisaster: 35 }, good: { outputStrong: 10, outputHuge: 20, refugees: 10 } } as Record<'bad' | 'good', Record<string, number>>,
     scariness: { outputMild: 0, needDrain: 0, marketBad: 0, regionBad: 0, outputStrong: 1, bloodMoon: 2, dreadFog: 2, outputHuge: 2, outputDisaster: 3 } as Record<string, number>, // sketch: a bad type's scariness tier
     scarinessWeightCurve: [1, 1, 1, 1], // sketch: a bad type's weight factor by scariness tier (the balancer's "how scary" knob)
     // magnitudes (D-0406 families; D-1103 point 478)

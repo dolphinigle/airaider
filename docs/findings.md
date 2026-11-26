@@ -186,6 +186,7 @@ Rules:
 - **Haiku reads particle sources off a gridded image, with a code check.** It found torches, embers, mist and water on 40 images; a bright-warm-pixel check drops its false flames on sunlit leaves. (E-0398)
 - **Pick sounds by measuring the audio, not by file name.** Name-only picks from the Sonniss and Kenney packs gave the designer 'weird' takes twice (an electric arc that read as an error sound, a wood creek that was all foreground). For one-shots, measure the trimmed length, attack, spectral flatness, centroid and a narrow-band buzz index. For ambience beds, measure the short-term loudness range, crest factor, onsets a minute and foreground prominence; a bed passes at range <= 6 dB, crest <= 24 dB, <= 6 onsets/min and foreground <= 7 dB. (E-0405)
 - **An image model keeps a code-drawn colour layout given as a reference image: gpt-image-2.5-sunburst painted a world map within about a cell of the layout, with each marked landmark and region mood where its dot or outline was, and painted none of the marks.** (E-0408)
+- **A zero-context audit that re-derives a pass's numbers by hand catches stale formula reads the pass's own check copies (the quests' fights from a dead key; four derivation slips in the events pass)** (E-0410)
 
 ## Doesn't work
 

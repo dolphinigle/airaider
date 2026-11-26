@@ -272,24 +272,22 @@ describe('D-1123 a seeded game: the week step', () => {
     for (let guard = 0; s.history.length < 30 && guard < 20000; guard++) s = step(s, autoPick(s, choices(s))!.cmd).state;
     const ties = (s.chronicle ?? []).filter(e => e.kind === 'tie').map(e => `${e.week} ${memoryText(s, e)}`);
     // D-1130: the real opening (D-1128's 6.34 / 7.14 / 11.24): the auto-player stocks its first winter (7.2 vegetables at week 9) and the
-    // company lives (it emptied by week 15 before; D-1128 had pinned the old opening here): a kin found, a couple by week 29
+    // company lives (it emptied by week 15 before; D-1128 had pinned the old opening here). D-1129 (the director's star scheme: Refugees from
+    // week 10, the 3★ shapes from 20, the 4½★ from 35; the escape's weight, a debtor's chance, a quest danger's foes on HP only): seed 2's
+    // director draws differently from week 3 (no Refugees before week 10), so its company and its ties differ: a rivalry, Quin Crane and Daphne Doukas
     expect(ties).toEqual([
       '5 Pell Fallow and Lian Zhao became friends (a good time at the base).',
       '6 Pell Fallow and Gale Vale became friends (a good time at the base).',
-      '7 Jisung Zhao turned out to be kin of Lian Zhao (cousin).',
-      '17 Gale Vale and Quin Vale became friends (a good time at the base).',
-      '18 Pell Fallow and Lian Zhao drifted apart.',
-      '20 Gale Vale and Quin Vale drifted apart.',
-      '23 Lian Zhao and Quin Vale became friends (a good time at the base).',
-      '26 Pell Fallow and Gale Vale became good friends (a good time at the base).',
-      '28 Lian Zhao and Quin Vale drifted apart.',
-      '29 Pell Fallow and Gale Vale fell in love.',
-      '29 Gale Vale and Quin Vale became friends (a good time at the base).',
+      '8 Lian Zhao and Gale Vale became rivals (a bad time at the base).',
+      '12 Gale Vale and Quin Crane became friends (a good time at the base).',
+      '20 Pell Fallow and Lian Zhao drifted apart.',
+      '23 Lian Zhao and Quin Crane became friends (a good time at the base).',
+      '24 Lian Zhao and Daphne Doukas became friends (a good time at the base).',
     ]);
     expect(s.report!.company).toBeUndefined(); // week 30 posted nothing
     expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      'lover of Gale Vale · 97 · 7 · good at the base (week 30)',
-      'on bad terms with Lian Zhao · -5 · -4 · bad at the base (week 30)',
+      'friend of Gale Vale · 40 · 6 · good at the base (week 30)',
+      'on bad terms with Daphne Doukas · -12 · -3 · bad on the quest "Hunt in the crusade camp" (week 30)',
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {

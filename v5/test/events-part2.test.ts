@@ -94,7 +94,7 @@ describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
 });
 
 describe('D-1127 threats: the debt collectors (points 481, 486-488)', () => {
-  it('a faction at −10 raids at 1 in 18 a week, none while its card is up, half the time with its weird mod; it pays no favour', () => {
+  it('a faction at −10 raids at 1 in 15 a week (D-1129, R113: one raid in 18 weeks with its card standing 4), none while its card is up, half the time with its weird mod; it pays no favour', () => {
     let cards = 0, weird = 0, weeks = 0;
     for (let seed = 1; seed <= 4; seed++) {
       const s = newGame({ seed });
@@ -283,7 +283,7 @@ const RAID_LINE = 'THREAT RAID: 4 weeks left, one try; if left by Y2 Summer 1 (w
 const RAID_RANGE: [number, number] = [36, 54];
 const RAIDED_TAKE = 42; // its pay 18 x 2.33
 const RAIDED_LINE = 'The raiders came unopposed and took 42 gold. Everyone is Raided (−10 Morale points, fading over 8 weeks).';
-const DEBT_COUNTS = [360, 24, 12]; // 24 cards in 360 weeks (1 in 18 of the weeks with none up), 12 with the weird mod
+const DEBT_COUNTS = [360, 26, 13]; // 26 cards in 360 weeks (1 in 15 of the weeks with none up: D-1129, R113; was 24 at 1 in 18), 13 with the weird mod
 const SOLO_N = 37;
 const SOLO_FIRST: [number, string, string][] = [[2, 'solo.comrade', 'm3'], [3, 'solo.comrade', 'm1'], [7, 'solo.comrade', 'm2'], [8, 'solo.comrade', 'm3']];
 const MOMENT_LINE = 'Hugh and Ines worked well together at the Farm.';

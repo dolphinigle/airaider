@@ -39,7 +39,7 @@ for n, d, f in TNEED:
     r += [(d, H, '1½★', R1, f'thralls\' {n} used ×2, 1 week', 'new'), (f, H, '1½★', 'none', f'thralls\' {n} met free, 1 week', 'new')]
 G.append(('needs', 'The director: needs', 'The mercs\' six needs, and the thralls\' three, which come only once the company holds thralls (point 478).', r, 'reviewed'))
 r = [('Blood Moon', H, '2½★', R1, 'all quests: foes +40%, rewards +40%, 1 week', ''),
-     ('Dread Fog', H, '2★', R1, 'all quests: the squad starts at half HP, rewards +30%, 1 week', '')]
+     ('Dread Fog', H, '2★', R1, 'all quests: the squad starts at half HP, rewards +100%, 1 week (D-1129: half HP is twice the threat)', '')]
 REG = [('the north (tundra, taiga)', 'Blizzard', 'Thaw Roads'), ('the mountains (mountains, volcanic)', 'Rockfall Season', 'Ore Rush'),
        ('the woods (forest, jungle)', 'Overgrowth', 'Hunting Season'), ('the dry lands (desert, savanna)', 'Sandstorm', 'Caravan Season'),
        ('the waters (riverlands, marsh, waterside)', 'Floods', 'Fishing Fair'), ('the open lands (plains, hills)', 'Bandit Summer', 'Harvest Fair')]

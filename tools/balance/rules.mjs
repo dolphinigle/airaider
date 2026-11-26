@@ -127,11 +127,12 @@ export function checkRules(D, C, ops) {
     if (!ok.includes(r.wq.d) || ok.some(d => quest(d, r.L).expected > r.wq.expected + 1e-9)) bad('R44', `Lv ${r.L}: the weekly quest ${r.wq.d} is not the best the company can pack for`, 'weeklyQuest');
     if (r.L < D.boardFrom[r.wq.d]) bad('R44', `Lv ${r.L}: the weekly quest ${r.wq.d} comes before the board deals it (Lv ${D.boardFrom[r.wq.d]}, its War Room upgrade's tier)`, 'WALK_MEDIUM or the War Room tree'); }
   // R45: the surplus over the 1x part, against quantities computed apart: the 1x part from the squad, the card's level and the pack (R42's
-  // formula), the gold's keep from the engine's fights (P.quest.length, read as derive.mjs quest() reads it: absent since E-0387 Build 2 moved it to
-  // P.foes.fights, so 1 fight, no keep, until the paper models the new line), the drops' keep from the board's placing (one drop on the boss node)
+  // formula), the gold's keep from the engine's fights (P.foes.fights: the mean of (f - 1) / (2f) over the fights dealt; D-1129, E-0410), the
+  // drops' keep from the board's placing (every drop in the chest after the last fight: none on a loss)
   for (const r of D.rows) { const q = r.wq, d = q.d, Lc = q.Lc, oneX = T.SQUAD(d, r.L) * P(Lc) + packAt(d) * P(Lc) / ARSENAL_E(Lc);
-    const f = C.P.quest.length?.[d]?.fights ?? 1, keep = (f - 1) / (2 * f), odds = T.QUEST[d].odds, payF = odds + (1 - odds) * keep, lt = q.loot, dv = lt.goods + lt.kind;
-    const dropF = dv > 1e-12 ? odds + ((1 - odds) * keep * (lt.mv / 2)) / dv : payF, pay = payF * (oneX * T.QUEST[d].mult * T.COIN_SHARE[d] + lt.gold) + dropF * dv;
+    const [f0, f1] = C.P.foes.fights[d] ?? [1, 1], fs = Array.from({ length: f1 - f0 + 1 }, (_, i) => f0 + i), keep = fs.reduce((a, f) => a + (f - 1) / (2 * f), 0) / fs.length;
+    const odds = T.QUEST[d].odds, payF = odds + (1 - odds) * keep, lt = q.loot, dv = lt.goods + lt.kind;
+    const dropF = dv > 1e-12 ? odds : payF, pay = payF * (oneX * T.QUEST[d].mult * T.COIN_SHARE[d] + lt.gold) + dropF * dv;
     if (!near(q.expected, pay - oneX, 1e-6)) bad('R45', `Lv ${r.L}: the quest surplus ${r2(q.expected)}, its pay over the 1x part computed apart ${r2(pay - oneX)}`, 'quest()');
     if (q.expected > q.win + 1e-9 || q.win > T.QUEST[d].mult * oneX * 1.5) bad('R45', `Lv ${r.L}: the expected surplus ${r2(q.expected)} over the win's ${r2(q.win)}, or the win over the budget`, 'quest()'); }
   // R46 (also derive.mjs): side incomes ½ the surplus from the office
@@ -183,8 +184,8 @@ export function checkRules(D, C, ops) {
   { const want = { goods: 0.8, recruit: 1, captive: 1, material: 1, box: 0.9 }; if (C.loot.rows.some(r => r.row === 'gold')) bad('R62', 'the loot rows hold a gold row (D-1100 point 28: gold is its own tier)', 'P.loot.rows'); for (const r of C.loot.rows) { const p = want[r.row] ?? 1; if (r.price !== p) bad('R62', `the ${r.row} row's price ${r.price}, the designer's ${p}`, 'P.loot.rows'); } }
   // R63: the engine runs the fitted weights (the counts a game are the fit's)
   { const wr = W('loot.ticketWeights'), cur = C.P.loot.ticketWeights; for (const k of ['recruit', 'captive', 'material', 'box']) if (!near(cur?.[k] ?? -1, wr[k], 0.03)) bad('R63', `params.ts runs the ${k} weight ${cur?.[k]}, the fit ${wr[k]}: the engine deals other counts than the paper's ${r2(lo.game.rec)} / ${r2(lo.game.cap)} / ${r2(lo.game.mat)}`, 'balance-apply'); }
-  // R64: the drops a loss keeps (one on the boss node, banked only on a win)
-  for (const r of D.rows) { const q = r.wq; if (q.dropF > q.payF + 1e-9 || q.dropF < q.odds - 1e-9) bad('R64', `Lv ${r.L}: the drops' keep ${r2(q.dropF)} outside [odds ${q.odds}, the gold's ${r2(q.payF)}]`, 'quest()'); }
+  // R64 (D-1129): the drops a loss keeps: none (every drop in the chest after the last fight), so the drops' keep is the odds
+  for (const r of D.rows) { const q = r.wq; if (Math.abs(q.dropF - q.odds) > 1e-9 && q.loot.goods + q.loot.kind > 1e-12) bad('R64', `Lv ${r.L}: the drops' keep ${r2(q.dropF)} is not the odds ${q.odds}`, 'quest()'); }
   // R65: the leans
   if (C.P.loot.leanMult !== 3 || C.P.loot.superLeanMult !== 5) bad('R65', 'a lean is not 3 (5)', 'P.loot.leanMult');
   // R66: item levels (D-1097): Raise from Lv 11, Annul and Add a skill at Lv 16, Skill XP from Lv 1; the 1★ Random and Specific Skill XP at half
@@ -284,7 +285,8 @@ export function checkRules(D, C, ops) {
   if (X.first.week < 8 || X.first.week > 12) bad('R114', `the raid clock opens at week ${X.first.week} (rung ${X.first.rung}), not about week 10`, 'P.threats.raidFromRungs');
   // R116: company mood is about even (good and bad evenly, D-1103 point 494): its expected points a merc-week with no calm within +-0.1
   if (Math.abs(X.mood.perMerc(0)) > 0.1) bad('R116', `company mood gives ${r2(X.mood.perMerc(0))} points a merc-week with no calm, not about 0`, 'P.events.mood / the mood rows');
-  // R117: every quest danger pays its threat's share: the threat on R95's budget (the foes' HP) equals its pay
-  for (const x of X.dangers) if (!close(x.threat, x.pay, 0.005)) bad('R117', `${x.name}: x ${r2(x.threat)} the threat for x ${r2(x.pay)} the pay`, x.name === 'Dread Fog' ? 'balance-apply (events.dreadFogRewards)' : 'P.events');
+  // R117: every quest danger pays its threat's share on one fight: the threat on R95's budget (the foes' HP) equals its pay (on 2-3 fights the
+  // normal fights' wear adds to it: shown in the events block, section 6 point 19)
+  for (const x of X.dangers) if (!close(x.byFights[0], x.pay, 0.005)) bad('R117', `${x.name}: x ${r2(x.threat)} the threat for x ${r2(x.pay)} the pay`, x.name === 'Dread Fog' ? 'balance-apply (events.dreadFogRewards)' : 'P.events');
 }
 const sum0 = xs => xs.reduce((a, x) => a + x, 0);

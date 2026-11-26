@@ -115,6 +115,7 @@ export function writes(D, C) {
     ...['outputHuge', 'freeTicketRare', 'freeTicketTop'].map(k => ({ path: `events.weights.good.${k}`, value: D.events.scheme.good[k], cite: `${doc('events')}: R110` })),
     ...['outputHuge', 'outputDisaster'].map(k => ({ path: `events.minWeek.bad.${k}`, value: D.events.scheme.gate.bad[k], cite: `${doc('events')}: R110` })),
     { path: 'events.minWeek.good.outputHuge', value: D.events.scheme.gate.good.outputHuge, cite: `${doc('events')}: R110` },
+    { path: 'events.minWeek.good.refugees', value: D.events.scheme.gate.good.refugees, cite: `${doc('events')}: R110` },
     { path: 'events.weights.bad.escape', value: D.events.escapeW, cite: `${doc('events')}: R112` },
     { path: 'threats.debtChance', value: D.events.debtChance, cite: `${doc('events')}: R113` },
     { path: 'events.dreadFogRewards', value: D.events.dreadFogRewards, cite: `${doc('events')}: R117, rewards +(1 / dreadFogHp - 1): half HP is x 2 the threat (R101: HP x damage), so x 2 the pay a budget keeps the share (D-1129)` },

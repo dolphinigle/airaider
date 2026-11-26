@@ -74,7 +74,7 @@ describe('D-1126: the tables (the Event list tab, as reviewed)', () => {
     expect(['danger.moon', 'danger.fog', 'region.north.bad', 'market.closed', 'free.recruit', 'free.recruit.rare', 'free.recruit.top', 'free.refugees'].map(star)).toEqual([2.5, 2, 1.5, 1, 2, 3, 4, 2]);
     // point 478: Blood Moon's extra foe is cut; every danger that strengthens foes raises the rewards by the same share
     expect(condOf('danger.moon').effect).toEqual({ kind: 'quest', foes: 0.4, rewards: 0.4 });
-    expect(condOf('danger.fog').effect).toEqual({ kind: 'quest', startHp: 0.5, rewards: 0.3 });
+    expect(condOf('danger.fog').effect).toEqual({ kind: 'quest', startHp: 0.5, rewards: 1 }); // D-1129 (balance.md R117): half HP is x 2 the threat, so +100%
     expect(condOf('region.north.bad').effect).toEqual({ kind: 'quest', region: 'north', foes: 0.25, rewards: 0.25 });
     expect(condOf('region.north.good').effect).toEqual({ kind: 'quest', region: 'north', gold: 0.25 });
   });
@@ -158,7 +158,7 @@ describe('D-0406, D-1126: the director (drawn ahead, the pacing kept)', () => {
     const s = newGame({ seed: 1 });
     expect(starts(s, 5, true)[5]).toHaveLength(1);
   });
-  it('scarier is rarer and later: the type weights order the picks; -100% from week 15, the 4½★ catastrophe from 20', () => {
+  it('scarier is rarer and later: the type weights order the picks; -100% from week 20, the 4½★ catastrophe from 35 (D-1129, balance.md R110: 10 weeks a star)', () => {
     const count = (week: number, good: boolean): Record<string, number> => {
       const c: Record<string, number> = {}, s = mid(1, week);
       for (let i = 0; i < 2000; i++) { s.rng = seedRng(i + 1); const e = pickEvent(s, good, new Set(), false); if (e) c[e.key] = (c[e.key] ?? 0) + 1; }
@@ -171,11 +171,11 @@ describe('D-0406, D-1126: the director (drawn ahead, the pacing kept)', () => {
     expect(late.bloodMoon!).toBeGreaterThan(late.dreadFog!);
     expect(late.dreadFog!).toBeGreaterThan(late.outputDisaster!);
     expect(late.outputDisaster!).toBeGreaterThan(0);
-    expect(count(14, false).outputHuge).toBeUndefined();
-    expect(count(15, false).outputHuge).toBeGreaterThan(0);
-    expect(count(19, false).outputDisaster).toBeUndefined();
+    expect(count(19, false).outputHuge).toBeUndefined();
+    expect(count(20, false).outputHuge).toBeGreaterThan(0);
+    expect(count(34, false).outputDisaster).toBeUndefined();
     expect(count(9, true).outputStrong).toBeUndefined();
-    expect(count(14, true).outputHuge).toBeUndefined();
+    expect(count(19, true).outputHuge).toBeUndefined();
     const g = count(40, true);
     expect(g.outputMild!).toBeGreaterThan(g.outputHuge!); // the good +100% is the occasional one
   });

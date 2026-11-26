@@ -45,7 +45,7 @@ export const ARSENAL_E = L => 1 + lerp(T.STEPS, L) + lerp({ 1: 0, 6: 0, ...Objec
 
 // the engine's quest rules the table models (D-1055; read from params.ts by derive(), absent: none): the card's level offset, the fights
 // (a loss keeps the gold banked so far)
-let QP = null, DEC = null; // DEC: the decay share at a level (E-0380)
+let QP = null, FIGHTS = null, DEC = null; // DEC: the decay share at a level (E-0380)
 // E-0382 step 4: the loot engine's expectation (tools/balance/loot.mjs, the engine's own table): LM the model of this pass (built from the
 // previous pass's goods values and the fitted ticket weights), BT the build tiers that unlock the captive and Material rows
 let LM = null, BT = {}, LGP = 0.8, PREVFIT = null, QG = null; // QG: each difficulty's gold part (D-1099 point 16), the previous pass's fit
@@ -75,13 +75,15 @@ export function quest(d, L) {
   // D-1105: the squad is the difficulty's (easy 2, medium and harder 3; R9), its pack one item a merc (R42)
   const q = T.QUEST[d], p = P(L), n = T.SQUAD(d, L), off = QP?.levelOffset?.[d] ?? 0, Lc = Math.min(T.MAX_LEVEL, Math.max(1, L + off)), pc = P(Lc);
   const it = sum(q.pack.map(t => T.ITEM_WP[t - 1] * pc)) / ARSENAL_E(Lc), budget = (n * pc + it) * q.mult, oneX = budget / q.mult, spent = n * p + it;
-  const fights = QP?.length?.[d]?.fights ?? 1, lossKeep = QP ? (fights - 1) / (2 * fights) : 0, payF = q.odds + (1 - q.odds) * lossKeep;
+  // D-1129 (E-0410's audit: the fights were read from P.quest.length, gone since E-0387 moved them to P.foes.fights, so every quest had 1 fight
+  // and no keep): the engine's fights (easy 1, medium 2, hard 2 or 3 at random, nightmare 3), a loss equally likely at each, so the gold a loss
+  // keeps is the mean of (f - 1) / (2f) over the fights dealt (the fights but the last pay their share as won: quest/board.ts fillRewards)
+  const fr = QP ? (FIGHTS?.[d] ?? [1, 1]) : [1, 1], fs = Array.from({ length: fr[1] - fr[0] + 1 }, (_, i) => fr[0] + i), lossKeep = QP ? sum(fs.map(f => (f - 1) / (2 * f))) / fs.length : 0, payF = q.odds + (1 - q.odds) * lossKeep;
   const share = T.COIN_SHARE[d], half = budget * share, lt = lootWp(d, budget - half, Lc); // D-1100 (D-1099 point 16): the card pays COIN_SHARE of its budget in gold, the rest goes to the loot engine
-  // E-0383 (R64): the drops a loss keeps are what the engine banks. The board puts one drop on the boss node (banked only on a win) and the
-  // others on the nodes before it (quest/board.ts fillRewards), so a pull of one drop keeps nothing on a loss and a pull of two keeps the
-  // drop off the boss node as the fights' gold is kept (lossKeep), half the pair's value: dropF = odds + (1 - odds) x lossKeep x (the value
-  // in pulls of two or more / 2) / the drops' value. The pull's gold joins the fights' gold (payF).
-  const dropV = lt.goods + lt.kind, dropF = dropV > 1e-12 ? q.odds + ((1 - q.odds) * lossKeep * (lt.mv / 2)) / dropV : payF;
+  // R64, the drops a loss keeps are what the engine banks. The pull's gold joins the fights' gold (payF). D-1129 (E-0410; was E-0383's one drop
+  // on the boss node and the rest before it): every drop sits in the chest after the last fight (R101; fillRewards), so a loss keeps none (the reward check's prize,
+  // passed before a loss, is section 6 point 7's open question)
+  const dropV = lt.goods + lt.kind, dropF = dropV > 1e-12 ? q.odds : payF;
   // E-0383 (R45, D-1058, D-1100 point 10): the surplus is the whole expected pay over its 1x part (budget / mult: the squad's WP at the card's
   // level and its pack), in whatever form it is paid; the 1x part is the squad's week, which the Core Balancing Table counts in consumption (R1)
   const paid = payF * (half + lt.gold) + dropF * dropV;
@@ -209,7 +211,7 @@ export function skillXpScale(C) {
   return Object.fromEntries(['specific', 'random', 'generic'].map(f => { const lv = C.P.loot.itemLevel[`skillXp:${f}`]?.[4]; return [f, Math.min(5, Math.floor(((Math.floor(part) - 0.5) / Math.round(quest('easy', lv).budget * T.WP_TO_GOLD)) * 1e4) / 1e4)]; })); // the whole-gold value rounds under the draw
 }
 function deriveOnce(C) {
-  QP = C.P.quest; // D-1055: the engine's quest rules the table models
+  QP = C.P.quest; FIGHTS = C.P.foes?.fights ?? null; // D-1055: the engine's quest rules the table models; D-1129: its fights (P.foes.fights, R88)
   // E-0380: the decay share: the mean of the goods and perishable rates (the designer: "average the
   // perishable/non perishables") over the Warehouse's Effectiveness on the table (from its build tier: the Arsenal's formula, D-1069, plus the
   // Guild Vaults levels the time table counts in T4, T.UNLIMITED_COUNT x perLevel by Lv 21; none before: E 1)
@@ -1123,7 +1125,7 @@ function deriveOnce(C) {
     const scheme = {
       bad: { outputHuge: wAt(W0.bad.outputMild, 1, starOf('outputHuge', false)), outputDisaster: wAt(W0.bad.outputMild, 1, starOf('outputDisaster', false)) },
       good: { outputHuge: wAt(W0.good.outputMild, 1, starOf('outputHuge', true)), freeTicketRare: wAt(W0.good.freeTicket, starOf('freeTicket', true), starOf('freeTicketRare', true)), freeTicketTop: wAt(W0.good.freeTicket, starOf('freeTicket', true), starOf('freeTicketTop', true)) },
-      gate: { bad: { outputHuge: gateAt(starOf('outputHuge', false)), outputDisaster: gateAt(starOf('outputDisaster', false)) }, good: { outputHuge: gateAt(starOf('outputHuge', true)) } },
+      gate: { bad: { outputHuge: gateAt(starOf('outputHuge', false)), outputDisaster: gateAt(starOf('outputDisaster', false)) }, good: { outputHuge: gateAt(starOf('outputHuge', true)), refugees: gateAt(starOf('refugees', true)) } },
     };
     // R112: the escape attempt "1 every 24 weeks, can be less", sharing the bad pool (D-1103 point 487): the bad roll deals an event on an eligible
     // week with q = c W / (W + n) (c its chance, W the pool's weights, n the none weight); the 2-week spacing makes a bad week's next one
@@ -1164,9 +1166,10 @@ function deriveOnce(C) {
     const q = (W, chance) => { const w = sum(Object.values(W)); return chance * w / (w + n); };
     // the calm (D-0406: "the week after a lost quest, an injury or debt skips the bad slot"; isHardWeek) on paper: R95 / R100 step 5 price the
     // balanced quest at about one down (edgeMargin 0.85: a squad needs x 1.77-1.87 the table to lose none), so every week from medium on is
-    // hard; easy's one fight with its leeway u (R95: the front merc takes 1.5 u² of its HP at the edge, x edgeMargin) falls for u past
-    // sqrt(1 / (1.5 edgeMargin)). hLoss reads the calm on a lost quest or debt only (the unwinnable share): the open question
-    const [u0, u1] = FO.leeway ?? [0.8, 1], uStar = Math.sqrt(1 / (1.5 * FO.edgeMargin)), pDownEasy = Math.max(0, Math.min(1, (u1 - uStar) / (u1 - u0)));
+    // hard; easy's one fight with its leeway u on the budget: the foes' HP x u, their damage a second not (fight/foes.ts: u cancels in it), so
+    // the front merc takes 1.5 u x edgeMargin of its HP (E-0410: R95's 1.5 u² predates R100's derived length) and falls for u past
+    // 1 / (1.5 edgeMargin) = 0.78, under the leeway's 0.8: every easy quest. hLoss reads the calm on a lost quest or debt only: the open question
+    const [u0, u1] = FO.leeway ?? [0.8, 1], uStar = 1 / (1.5 * FO.edgeMargin), pDownEasy = Math.max(0, Math.min(1, (u1 - uStar) / (u1 - u0)));
     const weeklyD = t => Object.keys(T.QUEST)[t - 1];
     const hBuilt = t => (t === 1 ? 1 - T.QUEST.easy.odds * (1 - pDownEasy) : 1), hLoss = t => 1 - T.QUEST[weeklyD(t)].odds;
     const span = t => [t === 1 ? E.rollsFrom : Math.ceil(D.reach[T.TIER_START[t - 1] - 1]), t === 4 ? Math.ceil(D.reach[T.MAX_LEVEL - 1]) : Math.ceil(D.reach[T.TIER_START[t] - 1]) - 1];
@@ -1226,17 +1229,28 @@ function deriveOnce(C) {
     // lets a player spend first), and the threat lands after the week's quest is banked (week/index.ts resolveWeek)
     const cE = (d, L) => { const xs = FO.eLevels, x = Math.min(xs.at(-1), Math.max(xs[0], L)), j = Math.max(1, xs.findIndex(v => v >= x)), at = ys => ys[j - 1] + ((ys[j] - ys[j - 1]) * (x - xs[j - 1])) / (xs[j] - xs[j - 1] || 1);
       return (1 + at(FO.relic)) * (1 + FO.modWorth * at(FO.mods)) * (FO.pack[d] ?? 1) - 1; };
+    // E-0410: a condition that strengthens every fight also wears the squad more in the normal fights, and that wear moves into the boss's edge
+    // state (R101's S ÷ S′, the closed form linear in the state): a threat x f on every fight is x f x S(s) ÷ S(f s) at the boss, S = Σ (n - j + 1) h_j
+    // over the plain line's state (fight/edge.ts state: each normal fight deals its share x N to the front, the survivors heal 15%)
+    const edgeSt = (N, fights, share, start = 1) => { let h = Array(N).fill(start); for (let k = 0; k < fights - 1; k++) { let dmg = share * N, i = 0;
+      while (dmg > 1e-12 && i < h.length) { const tk = Math.min(dmg, h[i]); h[i] -= tk; dmg -= tk; i++; } h = h.filter(x => x > 1e-12).map(x => Math.min(1, x + C.P.fight.healAfterFight)); } return h; };
+    const Ssum = h => h.reduce((a, x, j) => a + (h.length - j) * x, 0), N3 = 3, sF = FO.fightShare;
+    const onAll = (f, fights, N = N3) => { const a = edgeSt(N, fights, sF), b = edgeSt(N, fights, sF * f); return b.length < N ? Infinity : f * Ssum(a) / Ssum(b); }; // Infinity: a merc falls before the boss
+    const fightsOf = d => { const [a, b] = FO.fights[d] ?? [1, 1]; return Array.from({ length: b - a + 1 }, (_, i) => a + i); };
     const rho = (d, L) => (BASE(L + TH.raidLevelUp) / BASE(L)) ** 2 * ((1 + cE(d, L + TH.raidLevelUp)) / (1 + cE(d, L)));
     const first = { rung: TH.raidFromRungs, week: Math.ceil(D.prestige.rungPay[TH.raidFromRungs - 1] - 1e-9) }, takeMean = (TH.raidTake[0] + TH.raidTake[1]) / 2, every = (TH.raidEvery[0] + TH.raidEvery[1]) / 2;
     const raids = [1, 2, 3, 4].map(t => { const due = first.week + TH.raidWeeks - 1, L = t === 1 ? Math.max(T.TIER_MID[0], lvlAt(due)) : T.TIER_MID[t - 1], d = ['easy', 'medium', 'hard', 'hard'][t - 1];
       const rq = quest(d, L), V = rq.budget * rq.share + rq.loot.value, wq = row(L).wq, goldIn = wq.payF * (wq.budget * wq.share + wq.loot.gold);
-      const held = t === 1 ? (D.weekly[due - 1]?.gold ?? 0) : 0, power = 1 / rho(d, L), win = power >= FO.edgeMargin - 1e-9 ? rq.odds : 0;
-      const takeLeft = Math.min(takeMean * V, held + goldIn), keep = rq.lossKeep * rq.budget * rq.share, takeLost = Math.min(takeMean * V, held + keep);
+      // E-0410: the level up's threat on every fight of the card (onAll over its fights); T1's purse at the landing is the weekly ledger's end of
+      // the deadline week less that week's side incomes (the contracts resolve after the raid), its quest gold already in it
+      const fsR = fightsOf(d), rhoF = fsR.map(f => onAll(rho(d, L), f, T.SQUAD(d, L))), win = sum(rhoF.map(x => (1 / x >= FO.edgeMargin - 1e-9 ? rq.odds : 0))) / fsR.length, power = 1 / (sum(rhoF) / fsR.length);
+      const held = t === 1 ? Math.max(0, (D.weekly[due - 1]?.gold ?? 0) - row(L).side) : 0;
+      const takeLeft = Math.min(takeMean * V, held + (t === 1 ? 0 : goldIn)), keep = rq.lossKeep * rq.budget * rq.share, takeLost = Math.min(takeMean * V, held + keep);
       // the downs past the weekly quest's one (R95; its fee inside the table's pay): a win at the bare edge 2-3 down (R100 step 5), a loss the
       // squad of 3, each at the fee its reward deals (D-1112: the highest star whose fee is at most the cap's share of the reward)
       const fees = D.misc.injuryFee, fee = fees[(dealtStar(fees, d, V * T.WP_TO_GOLD) - 1) * 2] / T.WP_TO_GOLD, edgeDowns = 2.5, n3 = T.SQUAD(d, L);
       const leave = wq.expected - takeLeft, answer = win * (V - rq.oneX - (edgeDowns - 1) * fee) + (1 - win) * (keep - rq.oneX - takeLost - (n3 - 1) * fee), best = Math.max(leave, answer);
-      return { t, L, d, V, take: takeMean * V, held, goldIn, takeLeft, power, rho: rho(d, L), win, leave, answer, fee, choice: answer > leave ? 'answer' : 'leave', cost: wq.expected - best, perWeek: (wq.expected - best) / every, ofCompany: (wq.expected - best) / every / row(L).company, ofProgress: (wq.expected - best) / every / row(L).progress, weekly: wq.expected }; });
+      return { t, L, d, V, take: takeMean * V, held, goldIn: t === 1 ? 0 : goldIn, takeLeft, power, rho: rho(d, L), rhoF, win, leave, answer, fee, choice: answer > leave ? 'answer' : 'leave', cost: wq.expected - best, perWeek: (wq.expected - best) / every, ofCompany: (wq.expected - best) / every / row(L).company, ofProgress: (wq.expected - best) / every / row(L).progress, weekly: wq.expected }; });
     // R115 the moodlets in Morale (point 444: a point 1% of the Morale to reach the merc's level, rounded, at least 1; a moodlet fades evenly):
     // each week's Morale, its sum, a point's share of the level's step, and the weeks it holds a merc at the walkthrough's margin (what it gets
     // less what its next level needs)
@@ -1264,8 +1278,11 @@ function deriveOnce(C) {
     // danger adds against its pay, on R101's HP x damage. A condition's "foes +x" is the fight's budget +x, its HP (R95: the budget is the foes'
     // HP; R101's hazards the same), so its rewards +x keep the pay a budget (R96); Dread Fog's start at a share s of HP is the edge's state x s
     // (the closed form linear in it, R101), so x 1 / s the threat and 1 / s - 1 the rewards
-    const dangers = [['Blood Moon', E.bloodMoon, E.bloodMoon], ['a regional danger', E.regionFoes, E.regionFoes]].map(([name, f, rw]) => ({ name, threat: 1 + f, pay: 1 + rw }))
-      .concat([{ name: 'Dread Fog', threat: 1 / E.dreadFogHp, pay: 1 + E.dreadFogRewards }]);
+    // by the quest's fights (1: easy; 2-3 the squad of 3, the normal fights' extra wear in the boss's state, onAll): exact on one fight, short of
+    // the threat on more (section 6 point 19). Dread Fog: the state from a share s of HP (each normal fight's s off the front): S(1) ÷ S(s start)
+    const fog = fights => { const a = edgeSt(N3, fights, sF), b = edgeSt(N3, fights, sF, E.dreadFogHp); return fights === 1 ? 1 / E.dreadFogHp : b.length < N3 ? Infinity : Ssum(a) / Ssum(b); };
+    const dangers = [['Blood Moon', E.bloodMoon, E.bloodMoon], ['a regional danger', E.regionFoes, E.regionFoes]].map(([name, f, rw]) => ({ name, threat: 1 + f, byFights: [1, 2, 3].map(k => onAll(1 + f, k)), pay: 1 + rw }))
+      .concat([{ name: 'Dread Fog', threat: 1 / E.dreadFogHp, byFights: [1, 2, 3].map(fog), pay: 1 + E.dreadFogRewards }]);
     D.events = { halt, STEP, GATE, scheme, escapeW, escapeWas: W0.bad.escape, dreadFogRewards: Math.round((1 / E.dreadFogHp - 1) * 1000) / 1000, debtChance, DEBT_WEEKS, ESCAPE_WEEKS, badW, goodW, gateW, stages, tiers, raids, first, takeMean, every, raided, mood, solo, swings, dangers, RACE, GENDER, WORRIED_WEEKS,
       pDownEasy, uStar, hBuilt: [1, 2, 3, 4].map(hBuilt), hLoss: [1, 2, 3, 4].map(hLoss), tierWeek: [2, 3].map(tierWeek), escapeAt: { built: tiers.map(x => x.cases.built.byBad.escape ?? 0), none: tiers.map(x => x.cases.none.byBad.escape ?? 0) },
       escapeOld: (() => { const Wb = W0b + W0.bad.escape; return (c * W0.bad.escape) / ((1 + c) * Wb + n); })(), debtGapBuilt: 1 / TH.debtChance + (TH.raidWeeks - 1) }; }

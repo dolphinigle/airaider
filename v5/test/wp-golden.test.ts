@@ -39,6 +39,11 @@
 // before it, a halted food's cover the halt's weeks fewer from the forecast, the stall's pre-winter bundles and their gold kept, no slot copy
 // nobody fills): the first change is an End week snapshot of the first stocking weeks, seed 1 week 4, 2 week 3, 3 week 3, 4 week 3, 5 week 5
 // (gold 7 -> 27, wood 3.4 -> 4.4: the Farm's empty slot copies not bought), 6 week 4; regenerated; no seed stuck in 60 weeks.
+// And for D-1129 (2026-11-27, the paper pass part 2, the events: the director's star scheme (the 3★ shapes from week 20, the 4½★ from 35, the
+// good +100% at 1.125, Refugees from week 10), the escape's weight 6.26, a debtor 1 in 15 a week, Dread Fog's rewards +100%, a quest condition's foes on their HP only):
+// with E-0410's audit, Refugees from week 10: the first change is seed 1 week 9 start, 2 week 7 start, 3 week 6 start, 5 week 6 start (the
+// director's draw for a week before 10 without Refugees), 4 week 49 done (a draw past a moved gate), 6 week 8 done (a quest under a regional
+// danger, its foes' hits no longer scaled); regenerated.
 // unstaffed base value, D-0490) is the only reason to regenerate: `npx tsx test/wp-golden-gen.ts --write`, with a decision saying why.
 // Subset while working: WP_GOLDEN_SEEDS=1,2 npx vitest run test/wp-golden.test.ts (the full check takes ~4 min).
 import { readFileSync } from 'node:fs';
